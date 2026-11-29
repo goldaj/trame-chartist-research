@@ -12,3 +12,9 @@ Maintenance : commit 2638c82ae418f63bdcea8b441f8eae20ffe13a54 : empreintes de st
 Contrôle complémentaire : remplacement du test de convergence D1 par une fixture, cache de données isolé pendant les tests, vérificateur local des fichiers de preuves (taille/SHA-256/chemins). Aucun contrôle renforcé de l'identité des données de marché n'est mis en œuvre par ce changement.
 
 Validation finale du code : [run 46293363647](https://github.com/goldaj/trame-chartist-research/actions/runs/46293363647), SHA 50ad96bcdc0f719027d2c0d044b561e40e8639f6 : 21/21 suites, 254 tests, un test D1 réel volontairement exclu. L'API branches ne retourne que main. L'issue #20 a été actualisée sans relancer la recherche. Aucun artefact historique manquant reconstitué ; contrôles de provenance marché et recherches différés.
+
+## 29 novembre 2026 — prochaine orientation scientifique
+
+Utilisateur (résumé, non verbatim) : la prochaine étape est de recommencer l'ensemble du processus de recherche avec davantage de rigueur, en explorant d'autres façons de découper les courbes et de les traduire en éléments de langage. Capitaliser sur le protocole comparatif existant, comparer et documenter toutes les tentatives pour identifier d'éventuels candidats supérieurs.
+
+Décision : SCI-00 / S3-R devient le premier chantier à la reprise. Le [plan](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) intègre les audits de calibration et de sampling, le préenregistrement, la comparaison des représentations et la sélection avant scaling. Aucun résultat anticipé, aucun entraînement lancé, pause et holdout 2026 inchangés.

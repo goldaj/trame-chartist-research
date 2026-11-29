@@ -4,6 +4,8 @@ TRAME étudie si une représentation causale des courbes de marché (rendements,
 
 **Statut au 29 novembre 2026 : recherche en pause après S3.1G.** Des modèles ont été entraînés sur BTC/USD spot Bitstamp en D1/H1/M1. Aucun avantage prédictif robuste, aucun produit Predictive v1, aucun profit ni déploiement démontré. Les résultats négatifs sont conservés. Maintenance technique autorisée ; aucune nouvelle campagne ni ouverture des jeux réservés.
 
+**Prochain chantier scientifique à la reprise : S3-R — repartir de la représentation des courbes et explorer plusieurs familles de langages chartistes réellement distinctes.** Rejouer le cycle complet de qualification et de comparaison, avec le socle expérimental acquis ; aucune grammaire gagnante présupposée. Voir [plan de reprise S3-R](research/token_grammar/NEXT_RESEARCH_CYCLE.md).
+
 ## Lire dans cet ordre
 - [État scientifique et décisions](docs/STATUS.md) — seule synthèse de référence.
 - [Backlog de reprise](docs/BACKLOG.md) — travaux techniques et scientifiques différés.
