@@ -1,3 +1,5 @@
+**Note actuelle :** source publique utilisée dans les campagnes S3 ; les descriptions de disponibilité au 26/10 sont historiques. Le contrôle renforcé d'identité des données est différé. Voir [état](../../docs/STATUS.md).
+
 # TRAME — données BTC/USD publiques, intégration reproductible
 Import initial : 26 octobre 2026. **Source autorisée à être publiée par
 l'utilisateur pour son projet de recherche** ; l'autorisation du

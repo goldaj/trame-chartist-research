@@ -1,11 +1,3 @@
-# Validation technique sans revendication financière
+# Tests techniques
 
-Cette CI exécute uniquement les tests synthétiques préexistants de
-`research/trame_poc0/test_research.py`.
-
-- Aucun jeu de données de marché, protocole gelé, rapport scientifique ou résultat de backtest n'est modifié.
-- Une réussite atteste la stabilité des fonctions testées, pas un pouvoir prédictif, une rentabilité ni une validation hors échantillon.
-- Les dépendances se limitent à Python et NumPy; aucun accès à un compte de trading.
-- Le résultat GitHub Actions doit être consulté après ouverture de PR: tests non exécutés ici.
-
-Voir `AGENTS.md` et `docs/CHATGPT_PROJECT_HISTORY.md` avant toute modification.
+La note du 24 octobre décrivait uniquement la première CI. [Version historique](archive/2026-10/CI_SYNTHETIC_CHECKS.md). Voir [le guide de tests actuel](TESTING.md).

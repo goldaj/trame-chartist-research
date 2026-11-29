@@ -1,0 +1,38 @@
+# Analyses et preuves expérimentales
+
+Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
+
+## Index historique
+- [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
+- [STAGE4_REPORT_20261025.md](../research/benchmark_synthetic/STAGE4_REPORT_20261025.md)
+- [A7_H1_REAL_RESULTS_20261025.md](../research/btc_h1_m1/A7_H1_REAL_RESULTS_20261025.md)
+- [A7_H1_REGIMES_REAL_RESULTS_20261025.md](../research/btc_h1_m1/A7_H1_REGIMES_REAL_RESULTS_20261025.md)
+- [A7_M1_REAL_RESULTS_20261025.md](../research/btc_h1_m1/A7_M1_REAL_RESULTS_20261025.md)
+- [D1_H1_M1_REAL_RESULTS_20261026.md](../research/btc_h1_m1/D1_H1_M1_REAL_RESULTS_20261026.md)
+- [REAL_PUBLIC_BTC_RESULTS_20261026.md](../research/data/REAL_PUBLIC_BTC_RESULTS_20261026.md)
+- [S2B_REAL_PUBLIC_144_RESULTS_20261026.md](../research/data/S2B_REAL_PUBLIC_144_RESULTS_20261026.md)
+- [A5_RESULTS_20261025.md](../research/hybrid_controls/A5_RESULTS_20261025.md)
+- [STAGE3_REPORT_20261025.md](../research/market_data_contract/STAGE3_REPORT_20261025.md)
+- [S1_SIGN_COLLAPSE_REAUDIT_20261026.md](../research/scaling_study/S1_SIGN_COLLAPSE_REAUDIT_20261026.md)
+- [S3_1A_REAL_288_RESULTS_20261026.md](../research/token_grammar/S3_1A_REAL_288_RESULTS_20261026.md)
+- [S3_1B_REAL_432_RESULTS_20261026.md](../research/token_grammar/S3_1B_REAL_432_RESULTS_20261026.md)
+- [S3_1B_REAL_PILOT_RESULTS_20261026.md](../research/token_grammar/S3_1B_REAL_PILOT_RESULTS_20261026.md)
+- [S3_1C_REAL_81_RESULTS_20261026.md](../research/token_grammar/S3_1C_REAL_81_RESULTS_20261026.md)
+- [S3_1D_REAL_135_RESULTS_20261026.md](../research/token_grammar/S3_1D_REAL_135_RESULTS_20261026.md)
+- [S3_1E_REAL_81_RESULTS_20261026.md](../research/token_grammar/S3_1E_REAL_81_RESULTS_20261026.md)
+- [S3_1F_REAL_81_RESULTS_20261026.md](../research/token_grammar/S3_1F_REAL_81_RESULTS_20261026.md)
+- [S3_1G_REAL_108_RESULTS_20261026.md](../research/token_grammar/S3_1G_REAL_108_RESULTS_20261026.md)
+- [S3_1_REAL_PILOT_RESULTS_20261026.md](../research/token_grammar/S3_1_REAL_PILOT_RESULTS_20261026.md)
+- [A8_EVIDENCE_20261025.md](../research/trame_lab/A8_EVIDENCE_20261025.md)
+- [EVIDENCE_REPORT_20261025.md](../research/trame_lab/EVIDENCE_REPORT_20261025.md)
+- [POC0 résultats](../research/trame_poc0/results/summary.json) et [mesures](../research/trame_poc0/results/measurements.json).
+
+## Archives manquantes
+S3.1G : run [40329836255](https://github.com/goldaj/trame-chartist-research/actions/runs/40329836255), code exécuté d2db41a6cce09067e168ab4082c4c713b2d1d153 ; 4/4 jobs success, artefacts non listés lors de la revue du 29/11. Les quatre hashes JSON historiques et le tableau sont dans [le rapport](../research/token_grammar/S3_1G_REAL_108_RESULTS_20261026.md). Les fichiers ZIP historiques (par exemple S3.1F) sont à récupérer auprès de l'agent/poste qui dispose encore des exports ; aucune copie exploitable retrouvée dans la bibliothèque lors de cette passe. Ne pas recréer des résultats manquants ou prétendre les avoir vérifiés.
+
+## Règles pour les prochaines campagnes
+Créer `results/experiments/<date>_<id>/` avec un manifeste, le protocole figé (ou lien SHA), commande exacte, commit propre, versions de Python/bibliothèques, hardware, paramètres/graines, partitions et cohorte, empreintes des données disponibles, poids initiaux et finaux/checkpoints, métriques appariées, couverture, échecs et limites. Utiliser [le modèle de manifeste](manifest.template.json). Conserver sorties détaillées et analyses, pas uniquement une moyenne ou une capture. Séparer résultats artificiels, réels exploratoires et confirmatoires ; distinguer nombre de modèles, checkpoints et scores dépendants.
+
+Pour les petits fichiers publiables : commit sur main après contrôle de confidentialité/licences. Pour poids, archives volumineuses ou sensibles : stockage durable privé approuvé, manifeste public limité aux métadonnées non sensibles et référence privée si autorisée. Les artefacts CI sont temporaires et ne sont jamais l'unique copie. Vérifier SHA-256 des fichiers sources ET archive, taille, accès et relecture avant de déclarer l'archivage achevé. Si absent : état explicite `MISSING`, personne/agent susceptible de le posséder et tâche de récupération ; aucun résultat inventé.
+
+Ne pas publier de données privées, labels réservés, secrets ou données/poids sans droits. Pas de nouvelle campagne sans autorisation.

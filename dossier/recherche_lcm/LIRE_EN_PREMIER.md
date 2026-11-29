@@ -1,3 +1,5 @@
+**Archive scientifique du 16 octobre 2026.** Ce dossier figé ne décrit pas l'état actuel ; consulter [docs/STATUS.md](../../docs/STATUS.md).
+
 # TRAME : dossier scientifique actif
 
 **Édition 2.4 du 16 octobre 2026 : quatorze documents, 102 pages.** Le chapitre 13 précise une sortie générative GPT et présente le nouvel audit réel. Le plan général reste dans 11. P1-D est en révision 0.4 ; P1-B0 est en révision théorique 0.2, qualifiée partiellement et non entraînée.

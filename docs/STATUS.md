@@ -1,0 +1,23 @@
+# État scientifique — 29/11/2026
+
+**Décision : pause scientifique après S3.1G ; maintenance autorisée uniquement.** PR [#30](https://github.com/goldaj/trame-chartist-research/pull/30) intégrée le 29/10, intégrations additionnelles le 30/10, piste LFM3 ajoutée le 03/11. L'audit du 29/11 confirme les 32 branches secondaires ancêtres de main. Ne pas confondre intégration Git et validation des expériences.
+
+| Piste | État | Preuve / limite |
+|---|---|---|
+| POC0, P1-B0, mini-Transformer | Mesures et qualification numérique/synthétique | [POC0](../research/trame_poc0/README.md), [P1-B0](../research/p1b0_numerics/README.md), [mini-GPT](../research/mini_gpt_synthetic/README.md) |
+| Contrats temporels et benchmarks | Tests synthétiques | [Étape 3](../research/market_data_contract/STAGE3_REPORT_20261025.md), [étape 4](../research/benchmark_synthetic/STAGE4_REPORT_20261025.md) |
+| A3/A3c | Comparaisons CPU exploratoires, coûts partiels | [rapport](../research/architecture_comparison/A3C_RESULTS_20261025.md), aucun vainqueur |
+| A4/A5/A6 | Mamba adaptateur non validé GPU ; hybride témoin testé synthétiquement ; registre modèles préentraînés | [A4](../research/mamba_candidates/README.md), [A5](../research/hybrid_controls/A5_RESULTS_20261025.md), [A6](../research/foundation_models/README.md) |
+| A7/S1/S2/S2b | BTC réel D1/H1/M1, baselines, scaling et représentation | [A7](../research/btc_h1_m1/D1_H1_M1_REAL_RESULTS_20261026.md), [S1](../research/scaling_study/S1_REAL_200UPDATES_20261026.md), [S2b](../research/data/S2B_REAL_PUBLIC_144_RESULTS_20261026.md) ; exploratoire, cohortes distinctes |
+| S3.0–S3.1G | Grammaires G0a/G0b/G1/G2, embeddings, convergence, pertes, réconciliation, règles de prix et sélection | [index résultats](../results/README.md) ; dernière campagne S3.1G |
+| A8 | Laboratoire/rapports synthétiques | [preuves](../research/trame_lab/A8_EVIDENCE_20261025.md) |
+| A7.5–7.7 / P1–P4 produit | Validation complète, indépendante, multi-actifs et livraison non terminées | [garde-fous](../research/predictive_product/RELEASE_GATES_20261025.md) |
+| LFM3 / architecture locale | Piste à instruire, aucune expérience | [note du 03/11](RESEARCH_IDEA_LOCAL_TRI_HYBRID_LFM3_20261103.md) |
+
+## Dernière expérience réelle S3.1G
+[Rapport](../research/token_grammar/S3_1G_REAL_108_RESULTS_20261026.md) ; [run 40329836255](https://github.com/goldaj/trame-chartist-research/actions/runs/40329836255) : quatre jobs success vérifiés le 29/11. 9 modèles entraînés, 108 scores dépendants, pas 108 modèles. BA HARD toutes observations D1/H1/M1 : 52,24 / 51,93 / 53,02 %. q90 : 50,00 / 50,39 / 52,50 %, couvertures 7,3 / 11,2 / 4,3 %. SOFT contracte les amplitudes ; pas de gain conjoint sens et magnitude. NO-GO pour preuve d'edge. Les artefacts du run ne sont plus listés ; le rapport transcrit et les hashes historiques restent disponibles.
+
+## Limites scientifiques
+BTC spot ≠ perpétuels ; D1/H1/M1 ont des horizons différents ; cohortes privées et publiques non interchangeables. Ancien DEV 2022–2025 déjà surexploré. Les études récentes TRAIN avant 2020, MONITOR 2020–2021 ont réutilisé les mêmes périodes et échantillons ; leurs graines ne sont pas indépendantes. Holdout 2026 gelé. Aucun gain robuste ni validation financière/multi-actifs. La reprise devra d'abord figer un protocole confirmatoire et auditer la calibration/sampling avant de choisir de nouvelles hypothèses.
+
+Les anciennes dates et consignes sont historiques : [archive](archive/README.md). Toute suite est dans [BACKLOG.md](BACKLOG.md).
