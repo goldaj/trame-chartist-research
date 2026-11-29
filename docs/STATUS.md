@@ -1,6 +1,6 @@
 # État scientifique — 29/11/2026
 
-**Décision : pause scientifique après S3.1G ; maintenance autorisée uniquement.** PR [#30](https://github.com/goldaj/trame-chartist-research/pull/30) intégrée le 29/10, intégrations additionnelles le 30/10, piste LFM3 ajoutée le 03/11. L'audit du 29/11 confirme les 32 branches secondaires ancêtres de main. Ne pas confondre intégration Git et validation des expériences.
+**Décision : pause scientifique après S3.1G ; maintenance autorisée uniquement.** PR [#30](https://github.com/goldaj/trame-chartist-research/pull/30) intégrée le 29/10, intégrations additionnelles le 30/10, piste LFM3 ajoutée le 03/11. L'audit du 29/11 confirme que les 32 branches secondaires étaient ancêtres de main avant leur suppression par le propriétaire ; seule main subsiste. Ne pas confondre intégration Git et validation des expériences.
 
 | Piste | État | Preuve / limite |
 |---|---|---|
