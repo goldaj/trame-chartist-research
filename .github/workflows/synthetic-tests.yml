@@ -1,25 +1,35 @@
-name: TRAME synthetic verification
+name: TRAME offline regression
 
 on:
-  pull_request:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
 
+concurrency:
+  group: trame-offline-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  measurement-fixtures:
+  offline-regression:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install only the test dependency
-        run: python -m pip install 'numpy>=1.26,<3'
-      - name: Verify measurement code on synthetic fixtures
-        working-directory: research/trame_poc0
-        run: python -m unittest -v test_research
-      - name: Verify native-price scorecard on constructed fixtures
-        run: python -m unittest discover -s research/evaluation_sandbox -p 'test_*.py' -v
+      - name: Install pinned CPU test dependencies
+        run: |
+          python -m pip install -r requirements-test.txt
+          python -m pip install 'torch==2.10.0' --index-url https://download.pytorch.org/whl/cpu
+      - name: Verify source code and offline fixtures
+        run: |
+          python -m compileall -q research tools/run_tests.py
+          python tools/run_tests.py

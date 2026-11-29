@@ -1,0 +1,20 @@
+# Tests techniques — 29/11/2026
+
+La seule CI active est [TRAME offline regression](../.github/workflows/synthetic-tests.yml), lancée sur main, PR vers main et manuellement. Les 47 définitions d'origine sont préservées à l'identique dans [archive/workflows](archive/workflows/) (incluant l'ancien synthetic-tests.yml). Pas de campagne de marché automatique, de téléchargement de prix, de GPU ou de secrets.
+
+## Exécuter localement
+Depuis la racine du clone, Python 3.12 et Git disponibles :
+
+~~~bash
+python -m pip install -r requirements-test.txt
+python -m pip install 'torch==2.10.0' --index-url https://download.pytorch.org/whl/cpu
+python tools/run_tests.py
+~~~
+
+Le lanceur découvre les tests `research/test_*.py` et les suites `research/*/test_*.py`, isolées par processus ; une erreur ou un timeout fait échouer la CI. Au moment de la consolidation, 59 modules de test sont inventoriés. Les fixtures incluent des entraînements artificiels courts, les garde-fous temporels et les tests de panel. Le seul test explicitement exclu est `test_vendored_2012_daily_identity_and_complete_range` car il parcourt le CSV réel entier dont les lignes de 2026 ; les autres tests du module restent actifs. Ne réactiver ce test d'intégration qu'avec autorisation et en respectant le gel des données.
+
+## Traçabilité
+S3.1F/G produisent désormais des rapports V2, avec SHA-256 de l'état entraîné à chaque checkpoint (F) ou état final (G), séparé de l'initialisation. Les panels rejettent les empreintes incohérentes et les V1 ; pour lire les anciennes preuves, utiliser le code historique au SHA du run, ne pas leur inventer de champs. La fonction partagée `_source_code_commit` refuse les worktrees sales pour les expériences déclarées réelles ; conserver les sorties hors du clone. Le hash de state_dict couvre paramètres et buffers, non l'optimiseur, et ne remplace pas l'archive du checkpoint.
+
+## Interprétation
+Une CI verte vérifie les assertions effectivement exécutées, pas la qualité financière, la provenance complète des données, les performances GPU ni une réplication scientifique. Vérifier le statut du workflow au SHA courant. Les anciennes campagnes sont archivées ; leur réactivation exige un nouveau protocole et une autorisation explicite.
