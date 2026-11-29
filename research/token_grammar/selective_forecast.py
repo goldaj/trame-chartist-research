@@ -29,6 +29,7 @@ from research.token_grammar.convergence import collect_internal,split_internal_p
 from research.token_grammar.learned_embeddings import CausalTokenProvider,_sha_params
 from research.token_grammar.inference_ablation import (
     RULES,inference_rule_prices)
+from research.traceability import model_state_sha256, STATE_HASH_ALGORITHM
 
 QUANTILES=(("all",0.),("q50",.50),("q75",.75),("q90",.90))
 MAX_STEPS=2000
@@ -195,9 +196,12 @@ def run_cases(train,monitor,*,interval,
             if not bool(torch.isfinite(grad)):
                 raise ArithmeticError("nonfinite model gradients")
             optimizer.step()
+        final_sha=model_state_sha256(model)
         _,_,train_prices=_predictions(model,xt,train_anchor,scale)
         monitor_mu,monitor_prob,monitor_prices=_predictions(
             model,xm,mon_anchor,scale)
+        if model_state_sha256(model)!=final_sha:
+            raise RuntimeError("model state changed during paired evaluation")
         # HARD model magnitude = abs(mu), same train & monitor model.
         abs_train=np.abs(np.log(train_prices["joint_hard"]/train_anchor)*10000)
         abs_monitor=np.abs(monitor_mu)
@@ -221,6 +225,7 @@ def run_cases(train,monitor,*,interval,
                     "selection_sha256":selection_sha,
                     "same_weights_three_rules":True,
                     "initial_weights_sha256":init_sha,
+                    "trained_state_sha256":final_sha,
                     "model_parameters":sum(p.numel() for p in model.parameters()),
                     "model_steps":training_steps,
                     "head_probabilities_diagnostic_only_for_direct":
@@ -229,12 +234,17 @@ def run_cases(train,monitor,*,interval,
                 })
         trajectories.append({
             "seed":seed,"trained_models":1,"steps":training_steps,
-            "same_weights_sha256":init_sha,
+            "initial_weights_sha256":init_sha,
+            "same_weights_sha256":final_sha,
+            "trained_state_sha256":final_sha,
             "train_prediction_thresholds_bps":cutoffs,
             "elapsed_train_seconds":time.perf_counter()-started,
         })
+    if data_origin=="BTC_PUBLIC_REAL" and _source_code_commit(data_origin)!=source_sha:
+        raise RuntimeError("model checkout changed during training")
     return {
-        "experiment":"TRAME_S3_1G_TRAIN_ONLY_SELECTIVE_MAGNITUDE_V1",
+        "experiment":"TRAME_S3_1G_TRAIN_ONLY_SELECTIVE_MAGNITUDE_V2",
+        "model_state_hash_algorithm":STATE_HASH_ALGORITHM,
         "data_origin":data_origin,"interval":interval,
         "created_at_utc":datetime.now(timezone.utc).isoformat(),
         "train_labels_before":"2020-01-01",

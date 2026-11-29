@@ -13,6 +13,7 @@ from pathlib import Path
 from statistics import mean,stdev
 from research.token_grammar.inference_ablation import RULES
 from research.token_grammar.selective_forecast import QUANTILES
+from research.traceability import STATE_HASH_ALGORITHM, is_sha256
 
 METRICS=("mae_native_usd","mae_bps_anchor",
          "absolute_magnitude_error_bps",
@@ -32,7 +33,8 @@ def summarize_numeric(xs):
 
 def validate(x,*,seeds=(20261025,20261026,20261027),
              steps=2000,allow_canary=False):
-    if (x.get("experiment")!="TRAME_S3_1G_TRAIN_ONLY_SELECTIVE_MAGNITUDE_V1"
+    if (x.get("experiment")!="TRAME_S3_1G_TRAIN_ONLY_SELECTIVE_MAGNITUDE_V2"
+        or x.get("model_state_hash_algorithm")!=STATE_HASH_ALGORITHM
         or x.get("interval") not in ("D1","H1","M1")
         or x.get("data_origin") not in ("ARTIFICIAL_FIXTURE","BTC_PUBLIC_REAL")
         or x.get("train_labels_before")!="2020-01-01"
@@ -62,6 +64,7 @@ def validate(x,*,seeds=(20261025,20261026,20261027),
         raise ValueError("not 12 pricing/coverage scores per trained model")
     groups=defaultdict(dict)
     thresholds_by_seed={}
+    states_by_seed={}
     for t in x["trajectories"]:
         seed=t.get("seed")
         if seed not in seeds or seed in thresholds_by_seed or t.get("trained_models")!=1 or t.get("steps")!=steps:
@@ -72,6 +75,11 @@ def validate(x,*,seeds=(20261025,20261026,20261027),
         if not (th["all"]==0<=th["q50"]<=th["q75"]<=th["q90"]):
             raise ValueError("threshold monotonicity or TRAIN leak")
         thresholds_by_seed[seed]=th
+        initial=t.get("initial_weights_sha256")
+        final=t.get("trained_state_sha256")
+        if not is_sha256(initial) or not is_sha256(final) or t.get("same_weights_sha256")!=final:
+            raise ValueError("missing or inconsistent trained state SHA")
+        states_by_seed[seed]=(initial,final)
     for r in x["results"]:
         seed=r.get("seed")
         q=r.get("threshold")
@@ -85,7 +93,8 @@ def validate(x,*,seeds=(20261025,20261026,20261027),
             or r.get("head_probabilities_diagnostic_only_for_direct")
                         is not (rule=="signed_direct_mu")
             or r.get("threshold_train_bps")!=thresholds_by_seed[seed][q]
-            or len(r.get("selection_sha256",""))!=64):
+            or not is_sha256(r.get("selection_sha256"))
+            or (r.get("initial_weights_sha256"),r.get("trained_state_sha256"))!=states_by_seed.get(seed)):
             raise ValueError("wrong shared cohort or source of selection")
         n=r.get("n_selected")
         if type(n)!=int or not 0<=n<=x["monitor_count"]:
@@ -129,8 +138,7 @@ def validate(x,*,seeds=(20261025,20261026,20261027),
                 for q,_ in QUANTILES]
         if not (counts[0]>=counts[1]>=counts[2]>=counts[3]):
             raise ValueError("non-nested selection")
-        if any(groups[(seed,q)]["joint_hard"]["initial_weights_sha256"]!=
-               x["trajectories"][list(seeds).index(seed)]["same_weights_sha256"]
+        if any(groups[(seed,q)]["joint_hard"]["trained_state_sha256"]!=states_by_seed[seed][1]
                for q,_ in QUANTILES):
             raise ValueError("wrong model in postselection")
     return groups
@@ -151,7 +159,8 @@ def panel(reports,*,seeds=(20261025,20261026,20261027),
                         "monitor_count":x["monitor_count"],
                         "train_sha":x["train_origins_sha256"],
                         "monitor_sha":x["monitor_origins_sha256"],
-                        "code_sha":x["model_source_commit"]})
+                        "code_sha":x["model_source_commit"],
+                        "trained_states":[{"seed":t["seed"],"sha256":t["trained_state_sha256"]} for t in x["trajectories"]]})
         for (seed,q),variants in groups.items():
             ref=variants["joint_hard"]
             for rule,r in variants.items():
@@ -186,7 +195,8 @@ def panel(reports,*,seeds=(20261025,20261026,20261027),
         for m in METRICS:out[m+"_delta"]=summarize_numeric([x[m] for x in values])
         delta_rows.append(out)
     return {
-        "report":"TRAME_S3_1G_PRETRAINED_MAGNITUDE_GATES_V1",
+        "report":"TRAME_S3_1G_PRETRAINED_MAGNITUDE_GATES_V2",
+        "model_state_hash_algorithm":STATE_HASH_ALGORITHM,
         "n_models_trained":len(done)*len(seeds),
         "n_threshold_price_rule_scores":len(done)*len(seeds)*len(QUANTILES)*len(RULES),
         "trained_models_not_independent_time_series":True,

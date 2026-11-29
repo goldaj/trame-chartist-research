@@ -23,6 +23,21 @@ class ConditionalPanelTests(unittest.TestCase):
         self.assertFalse(report["external_dev_2022_2025_opened"])
         self.assertFalse(report["holdout_2026_opened"])
 
+    def test_trained_state_provenance(self):
+        trajectory=self.experiment["trajectories"][0]
+        final=trajectory["trained_state_sha256"]
+        self.assertEqual(len(final),64)
+        self.assertEqual({r["trained_state_sha256"] for r in self.experiment["results"]},{final})
+        for field in ("trained_state_sha256","initial_weights_sha256"):
+            sample=deepcopy(self.experiment)
+            sample["results"][0][field]="0"*64
+            with self.assertRaises(ValueError):
+                panel([sample],seeds=(5,),steps=2)
+        sample=deepcopy(self.experiment)
+        del sample["trajectories"][0]["trained_state_sha256"]
+        with self.assertRaises(ValueError):
+            panel([sample],seeds=(5,),steps=2)
+
     def test_refuse_leakage_threshold_drift_and_selected_sample_fraud(self):
         for field,wrong in (
             ("external_2022_2025_used",True),

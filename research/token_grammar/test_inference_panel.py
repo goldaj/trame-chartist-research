@@ -22,6 +22,21 @@ class InferencePanelTests(unittest.TestCase):
         self.assertTrue(p["hard_rule_exactly_previous_served_model"])
         self.assertIn("MAE bps",markdown(p))
 
+    def test_checkpoint_state_provenance(self):
+        states=self.fixture["trajectories"][0]["checkpoint_state_sha256"]
+        self.assertEqual(set(states),{"1","2"})
+        self.assertNotEqual(states["1"],states["2"])
+        for row in self.fixture["results"]:
+            self.assertEqual(row["trained_state_sha256"],states[str(row["step"])])
+        changed=deepcopy(self.fixture)
+        changed["results"][0]["trained_state_sha256"]="0"*64
+        with self.assertRaises(ValueError):
+            panel([changed],seeds=(11,),checkpoints=(1,2))
+        changed=deepcopy(self.fixture)
+        del changed["trajectories"][0]["checkpoint_state_sha256"]
+        with self.assertRaises(ValueError):
+            panel([changed],seeds=(11,),checkpoints=(1,2))
+
     def test_rejects_time_leakage_extra_models_and_mismatched_rules(self):
         for attr,new in (("external_dev_2022_2025_accessed",True),
                          ("holdout_2026_accessed",True),

@@ -30,6 +30,7 @@ from research.scaling_study.metrics import (
 from research.token_grammar.convergence import (
     collect_internal,split_internal_pre2022,CHECKPOINTS)
 from research.token_grammar.learned_embeddings import CausalTokenProvider,_sha_params
+from research.traceability import model_state_sha256, STATE_HASH_ALGORITHM
 
 RULES=("joint_hard","signed_direct_mu","joint_soft_tanh")
 
@@ -154,6 +155,7 @@ def run_cases(train,monitor,*,interval,
         optimizer=torch.optim.AdamW(model.parameters(),lr=.003,weight_decay=.001)
         started=time.perf_counter()
         grad_hist=[]
+        checkpoint_states={}
         for step,batch in enumerate(batches,1):
             model.train()
             optimizer.zero_grad(set_to_none=True)
@@ -169,9 +171,13 @@ def run_cases(train,monitor,*,interval,
             optimizer.step()
             if step not in checkpoints:
                 continue
+            state_sha=model_state_sha256(model)
+            checkpoint_states[str(step)]=state_sha
             variants=evaluate_same_weights(
                 model,xm,monitor,scale=scale,
                 thresholds=threshold,prior=prior)
+            if model_state_sha256(model)!=state_sha:
+                raise RuntimeError("model state changed during paired evaluation")
             recent=grad_hist[-min(50,len(grad_hist)):]
             for rule,score in variants.items():
                 checkpoints_rows.append({
@@ -180,6 +186,7 @@ def run_cases(train,monitor,*,interval,
                     "trained_once_no_reinitialisation":True,
                     "legacy_loss_unchanged":True,
                     "backbone_initial_sha256":initial_sha,
+                    "trained_state_sha256":state_sha,
                     "parameter_count":parameters,
                     "normalizer_std_bps_train_only":scale,
                     "last_train_minibatch_loss":float(loss.detach()),
@@ -191,9 +198,13 @@ def run_cases(train,monitor,*,interval,
                              "trained_steps":checkpoints[-1],
                              "model_init_sha256":initial_sha,
                              "parameters":parameters,
-                             "checkpoint_count":len(checkpoints)})
+                             "checkpoint_count":len(checkpoints),
+                             "checkpoint_state_sha256":checkpoint_states})
+    if data_origin=="BTC_PUBLIC_REAL" and _source_code_commit(data_origin)!=source_sha:
+        raise RuntimeError("model checkout changed during training")
     return {
-        "experiment":"TRAME_S3_1F_INFERENCE_ONLY_RULE_ABLATION_V1",
+        "experiment":"TRAME_S3_1F_INFERENCE_ONLY_RULE_ABLATION_V2",
+        "model_state_hash_algorithm":STATE_HASH_ALGORITHM,
         "interval":interval,"data_origin":data_origin,
         "created_at_utc":datetime.now(timezone.utc).isoformat(),
         "train_labels_before":"2020-01-01",

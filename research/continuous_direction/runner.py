@@ -98,19 +98,12 @@ def _evaluate(model,cases,*,scale_bps,train_prior):
 
 
 def _source_code_commit(data_origin):
-    """Git SHA of model checkout, NOT the surrounding private workflow SHA."""
-    root=Path(__file__).resolve().parents[2]
-    try:
-        proc=subprocess.run(["git","-C",str(root),"rev-parse","HEAD"],
-                            check=False,text=True,capture_output=True,timeout=5)
-        sha=proc.stdout.strip()
-    except (OSError,subprocess.TimeoutExpired):
-        sha=""
-    if not sha or len(sha)!=40 or any(ch not in "0123456789abcdef" for ch in sha):
-        if data_origin in ("BTC_PRIVATE_REAL","BTC_PUBLIC_REAL"):
-            raise RuntimeError("real research requires a traceable Git model checkout")
-        return "unavailable_fixture_only"
-    return sha
+    """Trace actual checkout; real studies require a clean Git worktree."""
+    from research.traceability import source_code_commit
+    return source_code_commit(
+        Path(__file__).resolve().parents[2],
+        require_clean=data_origin in ("BTC_PRIVATE_REAL","BTC_PUBLIC_REAL"),
+    )
 
 
 def run_cases(train,development,*,interval,widths=(16,32),depths=(1,2),

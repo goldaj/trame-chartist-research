@@ -10,6 +10,7 @@ from pathlib import Path
 from statistics import mean,stdev
 
 from research.token_grammar.inference_ablation import RULES
+from research.traceability import STATE_HASH_ALGORITHM, is_sha256
 
 METRICS=("balanced_direction_accuracy","direction_accuracy_all",
          "mae_native_usd","mae_bps_anchor",
@@ -27,7 +28,8 @@ def moments(a):
 
 def validate(run,*,seeds=(20261025,20261026,20261027),
              checkpoints=(200,800,2000),allow_canary=False):
-    if (run.get("experiment")!="TRAME_S3_1F_INFERENCE_ONLY_RULE_ABLATION_V1"
+    if (run.get("experiment")!="TRAME_S3_1F_INFERENCE_ONLY_RULE_ABLATION_V2"
+        or run.get("model_state_hash_algorithm")!=STATE_HASH_ALGORITHM
         or run.get("data_origin") not in ("BTC_PUBLIC_REAL","ARTIFICIAL_FIXTURE")
         or run.get("interval") not in ("D1","H1","M1")
         or run.get("train_labels_before")!="2020-01-01"
@@ -54,6 +56,16 @@ def validate(run,*,seeds=(20261025,20261026,20261027),
         raise ValueError("unexpected number of actual trained models")
     if len(run.get("results",[]))!=len(seeds)*len(checkpoints)*len(RULES):
         raise ValueError("missing price rule evaluations")
+    states={}
+    for t in run["trajectories"]:
+        seed=t.get("seed")
+        checkpoint_states=t.get("checkpoint_state_sha256")
+        if (seed not in seeds or seed in states or not is_sha256(t.get("model_init_sha256"))
+                or not isinstance(checkpoint_states,dict)
+                or set(checkpoint_states)!=set(map(str,checkpoints))
+                or not all(is_sha256(v) for v in checkpoint_states.values())):
+            raise ValueError("missing or inconsistent trained checkpoint SHA")
+        states[seed]=(t["model_init_sha256"],checkpoint_states)
     grouped=defaultdict(dict)
     for row in run["results"]:
         rule=row.get("rule")
@@ -63,7 +75,8 @@ def validate(run,*,seeds=(20261025,20261026,20261027),
                 or row.get("trained_once_no_reinitialisation") is not True
                 or row.get("legacy_loss_unchanged") is not True
                 or row.get("forecast_rows")!=run["monitor_count"]
-                or len(row.get("backbone_initial_sha256",""))!=64):
+                or row.get("backbone_initial_sha256")!=states[row["seed"]][0]
+                or row.get("trained_state_sha256")!=states[row["seed"]][1][str(row["step"])]):
             raise ValueError("nonpaired inference rule or wrong training")
         for k in METRICS+("head_sign_disagreement_fraction",):
             if type(row.get(k)) not in (float,int) or not math.isfinite(row[k]):
@@ -106,6 +119,7 @@ def panel(reports,*,seeds=(20261025,20261026,20261027),
                         "train_sha":report["train_origins_sha256"],
                         "monitor_sha":report["monitor_origins_sha256"],
                         "model_sha":report["model_source_commit"],
+                        "checkpoint_states":[{"seed":t["seed"],"sha256_by_step":t["checkpoint_state_sha256"]} for t in report["trajectories"]],
                         "persistence_mae_bps":
                         report["baseline_scores"]["persistence_flat"]["mae_bps_anchor"]})
         for (seed,step),models in groups.items():
@@ -136,7 +150,8 @@ def panel(reports,*,seeds=(20261025,20261026,20261027),
         for k in METRICS:item[k+"_delta"]=moments([r[k] for r in rows])
         paired.append(item)
     return {
-        "report":"TRAME_S3_1F_SAME_MODEL_THREE_INFERENCE_RULES_V1",
+        "report":"TRAME_S3_1F_SAME_MODEL_THREE_INFERENCE_RULES_V2",
+        "model_state_hash_algorithm":STATE_HASH_ALGORITHM,
         "n_models_trained":len(seen)*len(seeds),
         "n_distinct_checkpoints":len(seen)*len(seeds)*len(checkpoints),
         "n_rule_evaluations":len(seen)*len(seeds)*len(checkpoints)*len(RULES),
