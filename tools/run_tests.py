@@ -9,6 +9,7 @@ from pathlib import Path
 import os
 import subprocess
 import sys
+from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parents[1]
 RESEARCH = ROOT / "research"
@@ -62,14 +63,17 @@ def main():
     env["OMP_NUM_THREADS"] = "1"
     env["MKL_NUM_THREADS"] = "1"
     failures = []
-    for label, cmd, cwd in jobs:
-        print("\n=== " + label + " ===", flush=True)
-        try:
-            result = subprocess.run(cmd, cwd=cwd, env=env, timeout=600)
-            if result.returncode:
-                failures.append((label, result.returncode))
-        except subprocess.TimeoutExpired:
-            failures.append((label, "timeout"))
+    with TemporaryDirectory(prefix="trame-fixture-cache-") as isolated:
+        # Never inherit the user's real Bitcoin cache in a fixture suite.
+        env["TRAME_BTC_CACHE_DIR"] = isolated
+        for label, cmd, cwd in jobs:
+            print("\n=== " + label + " ===", flush=True)
+            try:
+                result = subprocess.run(cmd, cwd=cwd, env=env, timeout=600)
+                if result.returncode:
+                    failures.append((label, result.returncode))
+            except subprocess.TimeoutExpired:
+                failures.append((label, "timeout"))
     print(f"\n{len(jobs)-len(failures)}/{len(jobs)} suites passed; failed: {failures}")
     return int(bool(failures))
 

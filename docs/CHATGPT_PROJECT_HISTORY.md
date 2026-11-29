@@ -8,3 +8,5 @@ Utilisateur (résumé, non verbatim) : conserver main comme seule branche de tra
 La référence de reprise est [l'état scientifique](STATUS.md) et le [backlog](BACKLOG.md). Les futurs changements significatifs doivent être notés ici (date, décision, action et limites), sans verbatim privé ni promesse non vérifiée.
 
 Maintenance : commit 2638c82ae418f63bdcea8b441f8eae20ffe13a54 : empreintes de state_dict entraîné S3.1F/G, panels V2, contrôle Git propre et tests de falsification. CI globale et archive des 47 workflows historiques ; pas de campagne lancée. L'état de la CI doit être vérifié au HEAD effectif. Les runners historiques hors F/G et la récupération des artefacts restent au backlog.
+
+Contrôle complémentaire : remplacement du test de convergence D1 par une fixture, cache de données isolé pendant les tests, vérificateur local des fichiers de preuves (taille/SHA-256/chemins). Aucun contrôle renforcé de l'identité des données de marché n'est mis en œuvre par ce changement.

@@ -31,8 +31,18 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 S3.1G : run [40329836255](https://github.com/goldaj/trame-chartist-research/actions/runs/40329836255), code exécuté d2db41a6cce09067e168ab4082c4c713b2d1d153 ; 4/4 jobs success, artefacts non listés lors de la revue du 29/11. Les quatre hashes JSON historiques et le tableau sont dans [le rapport](../research/token_grammar/S3_1G_REAL_108_RESULTS_20261026.md). Les fichiers ZIP historiques (par exemple S3.1F) sont à récupérer auprès de l'agent/poste qui dispose encore des exports ; aucune copie exploitable retrouvée dans la bibliothèque lors de cette passe. Ne pas recréer des résultats manquants ou prétendre les avoir vérifiés.
 
 ## Règles pour les prochaines campagnes
-Créer `results/experiments/<date>_<id>/` avec un manifeste, le protocole figé (ou lien SHA), commande exacte, commit propre, versions de Python/bibliothèques, hardware, paramètres/graines, partitions et cohorte, empreintes des données disponibles, poids initiaux et finaux/checkpoints, métriques appariées, couverture, échecs et limites. Utiliser [le modèle de manifeste](manifest.template.json). Conserver sorties détaillées et analyses, pas uniquement une moyenne ou une capture. Séparer résultats artificiels, réels exploratoires et confirmatoires ; distinguer nombre de modèles, checkpoints et scores dépendants.
+Créer `results/experiments/<date>_<id>/` avec un manifeste, le protocole figé (ou lien SHA), commande exacte, commit propre, versions de Python/bibliothèques, hardware, paramètres/graines, partitions et cohorte, empreintes des données disponibles, poids initiaux et finaux/checkpoints, métriques appariées, couverture, échecs et limites. Utiliser [le modèle de manifeste](manifest.template.json). Dans `files`, renseigner pour chaque fichier un chemin relatif au dossier des preuves, son nombre d'octets `bytes` et son `sha256` (minuscules). Les chemins doivent être uniques et ne jamais traverser le dossier ni suivre un lien symbolique. Conserver sorties détaillées et analyses, pas uniquement une moyenne ou une capture. Séparer résultats artificiels, réels exploratoires et confirmatoires ; distinguer nombre de modèles, checkpoints et scores dépendants.
 
 Pour les petits fichiers publiables : commit sur main après contrôle de confidentialité/licences. Pour poids, archives volumineuses ou sensibles : stockage durable privé approuvé, manifeste public limité aux métadonnées non sensibles et référence privée si autorisée. Les artefacts CI sont temporaires et ne sont jamais l'unique copie. Vérifier SHA-256 des fichiers sources ET archive, taille, accès et relecture avant de déclarer l'archivage achevé. Si absent : état explicite `MISSING`, personne/agent susceptible de le posséder et tâche de récupération ; aucun résultat inventé.
+
+## Vérification mécanique avant archivage
+
+Pour une copie locale autorisée des preuves, une fois le manifeste rempli :
+
+~~~bash
+python -m research.evidence_archive /chemin/manifest.json --root /chemin/preuves
+~~~
+
+Le vérificateur refuse les listes vides, chemins dangereux, fichiers manquants, tailles et SHA-256 incorrects. Il lit uniquement les fichiers explicitement listés. Il ne valide ni le contenu scientifique, ni la provenance des prix, ni l'existence d'une copie distante. Le contrôle des droits et la relecture depuis le stockage durable restent obligatoires ; inscrire le résultat dans le manifeste. Ne pas exécuter sur un corpus de test gelé ni publier des données sensibles.
 
 Ne pas publier de données privées, labels réservés, secrets ou données/poids sans droits. Pas de nouvelle campagne sans autorisation.

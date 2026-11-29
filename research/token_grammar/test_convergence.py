@@ -65,11 +65,21 @@ class TestConvergence(unittest.TestCase):
         from unittest.mock import patch
         from research.btc_h1_m1.stream import read_bars
         from research.token_grammar.convergence import collect_internal,MONITOR_END
-        from research.btc_h1_m1 import stream
+        from research.btc_h1_m1.release_store import D1_FILES
+        from tempfile import TemporaryDirectory
+        from datetime import date, timedelta
 
-        bars=list(read_bars("D1",Path("research/data/reference"),
-                            stop_before=MONITOR_END))
-        self.assertGreater(len(bars),3000)
+        # Artificial daily candles cross the cutoff; no vendored BTC data.
+        with TemporaryDirectory() as folder:
+            root=Path(folder)
+            start=date(2021,12,29)
+            rows=["datetime_utc,open,high,low,close,volume"]
+            for i in range(5):
+                day=start+timedelta(days=i)
+                rows.append(f"{day.isoformat()}T00:00:00+00:00,100,102,99,101,5")
+            (root/D1_FILES[2]).write_text("\n".join(rows)+"\n",encoding="utf-8")
+            bars=list(read_bars("D1",root,stop_before=MONITOR_END))
+        self.assertEqual(len(bars),3)
         self.assertLess(max(x.started_at for x in bars),MONITOR_END)
 
         def only_early(interval,directory,*,step,train_only,stop_labels_before):
