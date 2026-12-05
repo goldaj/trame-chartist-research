@@ -8,6 +8,9 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 ## Rejeu historique Bitcoin · 5 décembre 2026
 - [CX1 face aux quatre grammaires de S3.1A](experiments/20261205_s3r_btc/REPORT.md) : 432 ajustements appariés sur Bitstamp spot, MONITOR 2020–2021, résultats exploratoires. [Protocole et outils](../research/s3r_btc/README.md). Ni cibles réservées ni nouvelle validation confirmatoire.
 
+## Rejeu en ratios et niveaux relatifs · 5 décembre 2026
+- [Six grammaires refaites en ratios](experiments/20261205_s3r_ratios/REPORT.md) : 576 modèles, mêmes observations Bitcoin et comparaison appariée au rejeu précédent. [Protocole, encodeurs et outils](../research/s3r_ratios/README.md). Aucun test confirmatoire.
+
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
 - [STAGE4_REPORT_20261025.md](../research/benchmark_synthetic/STAGE4_REPORT_20261025.md)

@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "experiment_id": "20261205_s3r_ratios",
+  "status": "COMPLETED",
+  "evidence_kind": "REAL_HISTORICAL_EXPLORATORY",
+  "protocol_ref": "research/s3r_ratios/PROTOCOL.md",
+  "code": {
+    "commit": "f6459a52b5b638c5c67ed1dfbdf6d4bab890c9af",
+    "stage": "previous verified replay plus new pre-run relative runner",
+    "clean_worktree": null,
+    "prerun_source_hash_ref": "prerun.sha256",
+    "runner_sha256": "948112dccea081994c42a3995359b6b06f8b6468014d2cd1f0eccd3bd2d8f0fa"
+  },
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m research.s3r_ratios.run --jobs 6 --reference full/raw_aggregate.json --out ratios-full",
+  "environment": {
+    "python": "3.12.16",
+    "dependencies": {
+      "torch": "2.10.0+cpu",
+      "numpy": "2.3.5"
+    },
+    "hardware": "CPU Linux, six local workers"
+  },
+  "data": {
+    "source_ref": "Panels verified identical to 20261205_s3r_btc archive",
+    "cohort_id": "bitstamp-public-close-20-monitor2020-21",
+    "partitions": "TRAIN <2020; MONITOR 2020–2021; no 2022–2026 labels",
+    "source_sha256": "Recorded asset-by-asset and for the earlier aggregate in metrics.json.gz"
+  },
+  "training": {
+    "seeds": [
+      20261025,
+      20261026,
+      20261027
+    ],
+    "hyperparameters": {
+      "matrix_fits": 576,
+      "steps": 200,
+      "batch_size": 16,
+      "optimizer": "AdamW",
+      "lr": 0.003,
+      "weight_decay": 0.001,
+      "clip": 5
+    },
+    "models": "8 ratios arms × 72 matched settings; state and prediction hashes per fit; no model weights posted.",
+    "model_state_hash_algorithm": "SHA-256 of explicit arrays with dimensions, little-endian bytes."
+  },
+  "metrics": {
+    "definitions_ref": "research/s3r_ratios/PROTOCOL.md",
+    "independent_test": false
+  },
+  "files": [
+    {
+      "path": "MATRIX.md",
+      "bytes": 10674,
+      "sha256": "2ae73b493a81097b67b1228a9abb62df31554f4542611981a90bb763ce64134f"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 5889,
+      "sha256": "ca4b950315da2d9d547e7fe4d278fbf1ac6150b930fa0384cfed767349fe8735"
+    },
+    {
+      "path": "metrics.json.gz",
+      "bytes": 405410,
+      "sha256": "422e086b613fdec504fcb9a6c630924ebfda0a1a48d8cc3694843a8af8f36c78"
+    },
+    {
+      "path": "prerun.sha256",
+      "bytes": 392,
+      "sha256": "cf408a3e316160191655d09e1cf0bfa8993258de7fa92a876d5fbe2dfcde4caf"
+    },
+    {
+      "path": "replay.txt",
+      "bytes": 192,
+      "sha256": "063a0e66f7e36173d1f48f3ee78becc8e376d15e5805a62553a15d85f7ddb05e"
+    },
+    {
+      "path": "tests.txt",
+      "bytes": 93,
+      "sha256": "a6ac3d803df5178393aa6f2bbcf56bb0931be402fdf6748aef0e5dd8e312b784"
+    }
+  ],
+  "storage": {
+    "status": "ARCHIVED",
+    "durable_location": "https://github.com/goldaj/trame-chartist-research/tree/main/results/experiments/20261205_s3r_ratios",
+    "archive_sha256": "422e086b613fdec504fcb9a6c630924ebfda0a1a48d8cc3694843a8af8f36c78",
+    "verified_at": "2026-12-05T15:46:50.596Z",
+    "verification": "Local and Git blob identity checks; branch reread after update."
+  },
+  "limitations": [
+    "Reused MONITOR, not a confirmatory test; month bootstrap descriptive.",
+    "Close-only, 20-return adaptation; volatility and normalization estimated without MONITOR fit.",
+    "Prices and per-case predictions not published."
+  ]
+}
