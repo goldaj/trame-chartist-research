@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "experiment_id": "20261205_s3r_synthetic",
+  "status": "COMPLETED",
+  "evidence_kind": "SYNTHETIC_QUALIFICATION_ONLY",
+  "protocol_ref": "https://github.com/goldaj/trame-chartist-research/blob/2e11337088d17dd8d0c77d2d647a3b479f0233f3/research/s3r_synthetic/PROTOCOL.md",
+  "code": {
+    "commit": "2e11337088d17dd8d0c77d2d647a3b479f0233f3",
+    "local_protocol_commit": "6c13aea21f7f465d34a44e89271ca2fcde74a429",
+    "clean_worktree": null,
+    "tracked_protocol_and_runner_hashes_verified": true
+  },
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_synthetic.run --jobs 4 --out results/experiments/20261205_s3r_synthetic/metrics.json",
+  "environment": {
+    "python": "3.12.16",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0"
+    },
+    "hardware": "CPU Linux, 4 workers, BLAS single-threaded, Cloud Dot"
+  },
+  "data": {
+    "source_ref": "research/s3r_synthetic/codecs.py",
+    "cohort_id": "six-worlds-three-seeds-v1",
+    "partitions": "By independent episode, 12 auxiliary TRAIN, 14 downstream TRAIN, 10 TEST, 70 origins per episode; synthetic only; per-cohort target hashes in metrics.json.gz.",
+    "source_sha256": [
+      "4cd32847a29708f31280ca050d3f13466860ea57fda7f22b7a146b76ca2c71fd"
+    ]
+  },
+  "training": {
+    "seeds": [
+      20261205,
+      83,
+      173
+    ],
+    "hyperparameters": {
+      "trees": 24,
+      "max_depth": 8,
+      "min_samples_leaf": 8,
+      "max_features": 1,
+      "prior_smoothing": 0.03
+    },
+    "models": "27 arms per cohort, state hashes in metrics.json.gz; deterministic tree fits do not use initial weights; no saved binary checkpoints.",
+    "model_state_hash_algorithm": "SHA-256 of explicit dtype little-endian arrays and dimensions; model hashes, prefit and prediction hashes recorded individually."
+  },
+  "metrics": {
+    "definitions_ref": "research/s3r_synthetic/PROTOCOL.md",
+    "independent_test": true,
+    "test_scope": "Independently generated synthetic episodes only; no market confirmation."
+  },
+  "files": [
+    {
+      "path": "CONTRASTS.md",
+      "bytes": 1122,
+      "sha256": "1ca61b3aa891e6c2f6bfa424736bdd6215d894dfcecc3484940a371f30e06d9e"
+    },
+    {
+      "path": "MATRIX.md",
+      "bytes": 18707,
+      "sha256": "e0d598209f083d44d86b55d4316bb4159883e1c5969aa2de7745168d7e79f275"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 7923,
+      "sha256": "34a0d72dbef78c32a299d44fd1a3e7bab1af9499bf0eb1f9284eb9079f068693"
+    },
+    {
+      "path": "metrics.json.gz",
+      "bytes": 147366,
+      "sha256": "066724a3e9b5d145d49566f1827042c76008b69541d0d745e3822d79275d959a"
+    },
+    {
+      "path": "replay.txt",
+      "bytes": 133,
+      "sha256": "5c13f4e5391ad6365f36eb8daa8626e501ebb80b4638fd3bb25b968d19a5ee7e"
+    },
+    {
+      "path": "sonde_complementarite.txt",
+      "bytes": 166,
+      "sha256": "e9f13fb8c70d698ecdd516a509cbaadcaecd4bcb7b83a897f372ad08d507b62b"
+    },
+    {
+      "path": "sonde_copies.json",
+      "bytes": 510,
+      "sha256": "9162e9c91dafcca8959c320461da579d59ec57842dd18e2b27bd282f3c25c067"
+    },
+    {
+      "path": "sondes_mecanismes.json",
+      "bytes": 880,
+      "sha256": "265af1b4ba66d02d7f2d80145d32d3233e2559fd7917fe40abb8c44289b8bb73"
+    },
+    {
+      "path": "tests.txt",
+      "bytes": 1722,
+      "sha256": "f424bf1a5b9ba524093593e092dddb882d138025749771dd8051cbcdf7b25a39"
+    }
+  ],
+  "storage": {
+    "status": "ARCHIVED",
+    "durable_location": "https://github.com/goldaj/trame-chartist-research/tree/main/results/experiments/20261205_s3r_synthetic",
+    "archive_sha256": "066724a3e9b5d145d49566f1827042c76008b69541d0d745e3822d79275d959a",
+    "verified_at": "2026-12-05T15:25:27.558Z",
+    "verification": "Local SHA-256 and Git blob SHA checked before the atomic main update; branch reread verified after update."
+  },
+  "limitations": [
+    "No market data, no frozen partitions, no trading.",
+    "Six deliberately constructed worlds; no overall ranking and no multiplicity correction.",
+    "No neural autoregressive experiment; I1 residual output head not implemented.",
+    "Fixed model hyperparameters do not equalize compute."
+  ]
+}
