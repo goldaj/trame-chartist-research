@@ -5,6 +5,9 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
 
+## Rejeu historique Bitcoin · 5 décembre 2026
+- [CX1 face aux quatre grammaires de S3.1A](experiments/20261205_s3r_btc/REPORT.md) : 432 ajustements appariés sur Bitstamp spot, MONITOR 2020–2021, résultats exploratoires. [Protocole et outils](../research/s3r_btc/README.md). Ni cibles réservées ni nouvelle validation confirmatoire.
+
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
 - [STAGE4_REPORT_20261025.md](../research/benchmark_synthetic/STAGE4_REPORT_20261025.md)

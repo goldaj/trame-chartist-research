@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "experiment_id": "20261205_s3r_btc",
+  "status": "COMPLETED",
+  "evidence_kind": "REAL_HISTORICAL_EXPLORATORY",
+  "protocol_ref": "research/s3r_btc/PROTOCOL.md",
+  "code": {
+    "commit": "7b8997443e843d0a5564427c915b03b948a4d828",
+    "stage": "historic backbone base plus new pinned runner",
+    "clean_worktree": null,
+    "prerun_source_hash_ref": "prerun.sha256",
+    "runner_sha256": "78cce9097c8fc094ecc41359cc9985fa07bef62aef19530d2461c98a9d823e3f"
+  },
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m research.s3r_btc.run --jobs 6 --out /tmp/trame-btc-private",
+  "environment": {
+    "python": "3.12.16",
+    "dependencies": {
+      "torch": "2.10.0+cpu",
+      "numpy": "2.3.5",
+      "scikit_learn": "1.8.0"
+    },
+    "hardware": "CPU Linux, six local workers"
+  },
+  "data": {
+    "source_ref": "Public Bitstamp BTC/USD pinned in research/data/reference/bitstamp_source_manifest.json",
+    "cohort_id": "bitstamp-public-close-20-monitor2020-21",
+    "partitions": "TRAIN <2020; MONITOR 2020–2021; no 2022–2026 labels",
+    "source_sha256": "Recorded asset-by-asset and by horizon in metrics.json.gz"
+  },
+  "training": {
+    "seeds": [
+      20261025,
+      20261026,
+      20261027
+    ],
+    "hyperparameters": {
+      "matrix_fits": 432,
+      "steps": 200,
+      "batch_size": 16,
+      "optimizer": "AdamW",
+      "lr": 0.003,
+      "weight_decay": 0.001,
+      "clip": 5
+    },
+    "models": "6 arms × 72 matched settings; state and prediction hashes per fit; no model weights posted.",
+    "model_state_hash_algorithm": "SHA-256 of explicit arrays with dimensions, little-endian bytes."
+  },
+  "metrics": {
+    "definitions_ref": "research/s3r_btc/PROTOCOL.md",
+    "independent_test": false
+  },
+  "files": [
+    {
+      "path": "MATRIX.md",
+      "bytes": 12458,
+      "sha256": "956444bc41c09c2c342bcbceea9810a051f327eb31b2436b98a270921fe0c48a"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 5510,
+      "sha256": "2e016b76528721027a6299f83fa807b4456647f81f2224b6f1ceeb9bf00506aa"
+    },
+    {
+      "path": "metrics.json.gz",
+      "bytes": 292948,
+      "sha256": "09263e0c2cf1153e9320c8322a2e8a3dbca816da261e278d50c822971a806bd2"
+    },
+    {
+      "path": "prerun.sha256",
+      "bytes": 377,
+      "sha256": "a8fcec7bd23844e50a83d4635dfead836ae7a1974048e84ae32465817b60946e"
+    },
+    {
+      "path": "replay.txt",
+      "bytes": 192,
+      "sha256": "e220b5356490b8a1d9d7414a6ea61e62fc3e585c148ec8a887a9590ced2a27aa"
+    },
+    {
+      "path": "tests.txt",
+      "bytes": 92,
+      "sha256": "8661f5170074fa1d5f4be45e479e9238f424d73b01f8e1af99c298a446186733"
+    }
+  ],
+  "storage": {
+    "status": "ARCHIVED",
+    "durable_location": "https://github.com/goldaj/trame-chartist-research/tree/main/results/experiments/20261205_s3r_btc",
+    "archive_sha256": "09263e0c2cf1153e9320c8322a2e8a3dbca816da261e278d50c822971a806bd2",
+    "verified_at": "2026-12-05T15:36:04.681Z",
+    "verification": "Local SHA-256, Git blob identity and verified branch readback."
+  },
+  "limitations": [
+    "Reused MONITOR; no confirmatory test; month bootstrap descriptive.",
+    "CX1 adapted to 20 returns.",
+    "Per-case predictions and market candles are not published; locally reproducible from the pinned input files."
+  ]
+}
