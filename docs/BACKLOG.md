@@ -1,5 +1,9 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 6 décembre, 20 h 32 : H1-125 et D1-49
+
+Conserver CUT (55,71 %) et TWIN (54,52 %) comme références exploratoires, pas comme modèles confirmés. Priorité : récapituler les comparaisons journalières avec les témoins et dédupliquer les décisions ; privilégier des informations non redondantes. Réserver les futurs essais de capacité au même corpus, avec témoin de même largeur et budget ; ne pas multiplier les variantes de clôture après les diagnostics H1/D1. Ne pas ouvrir les réserves ni changer la cible sur la base de ces diagnostics.
+
 ## 6 décembre, 20 h 05 : diagnostic du prix de départ
 [ANCHORMARK H1-120](../results/experiments/20261206_s3r_exotic_anchormark/REPORT.md) : à modèles figés, le contraste plein–censuré passe de +1,37 à −1,62 point si seul le départ est évalué à la médiane des cinq clôtures M1 ; l’arrivée ne produit pas cet effet. Maintenir le score canonique CUT à 55,71 % et traiter la grille comme diagnostic séparé. Ne rien inférer sur le carnet ou une rentabilité. D1 jusqu’au cycle 43 : meilleur score brut 55,23 %, non confirmé. Aucune réserve ouverte.
 
