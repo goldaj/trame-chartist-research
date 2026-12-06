@@ -1,5 +1,9 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 00 h 31 : chercher de vraies différences de décision
+
+Mesurer la masse de décisions que le candidat modifie avant d'investir dans une famille. Une petite masse exclut un gros gain sur la cohorte étudiée, mais une grande masse ne garantit rien : [119 champs D1](../results/experiments/20261206_s3r_d1_crosscut/REPORT.md) changent 30 % des décisions et perdent face à TWIN. Continuer à isoler des informations nouvelles, privilégier les témoins qui annihilent précisément le mécanisme annoncé et garder intactes les périodes réservées.
+
 ## 6 décembre, 23 h 30 : éviter les alias après audit
 
 Continuer à explorer des familles distinctes. Avant d'augmenter la capacité, isoler une information que le témoin ne reconstruit pas et enregistrer un test qui peut l'infirmer. L'amélioration du Brier d'un événement de volume ne suffit pas pour promouvoir une grammaire de direction. Conserver les mêmes scores, périodes et règles de gel.
