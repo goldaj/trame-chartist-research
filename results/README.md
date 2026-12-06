@@ -65,6 +65,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [87 SWITCHBOARD](experiments/20261206_s3r_exotic_switchboard/REPORT.md) : 55,609 % ; transitions prix-volume sans progrès sur le socle additif.
 - [88 FACET](experiments/20261206_s3r_exotic_facet/REPORT.md) : 55,716 % ; +0,002 point sur CUT sans gain, sous les deux témoins.
 - [89 PEBBLE](experiments/20261206_s3r_exotic_pebble/REPORT.md) : 55,504 % à quatre niveaux, −0,210 point face à CUT continu.
+- [90 RECKON](experiments/20261206_s3r_exotic_reckon/REPORT.md) : audit de 250 vecteurs, 131 directions distinctes ; aucun progrès face à CUT après correction.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
