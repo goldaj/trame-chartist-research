@@ -1,0 +1,150 @@
+{
+  "code_sha256": "fe61c74cab3a14a2f4a311e1ef2e2c96cb720625ca162e6cb57f01471d910125",
+  "column_counts": {
+    "braid1": {
+      "constant": 3,
+      "n": 9,
+      "unique": 7
+    },
+    "braid2": {
+      "constant": 6,
+      "n": 36,
+      "unique": 32
+    },
+    "braid3": {
+      "constant": 9,
+      "n": 117,
+      "unique": 111
+    },
+    "braid3_reversed": {
+      "constant": 9,
+      "n": 117,
+      "unique": 111
+    },
+    "orbit4": {
+      "constant": 0,
+      "n": 4,
+      "unique": 4
+    },
+    "orbit_braid121": {
+      "constant": 9,
+      "n": 121,
+      "unique": 115
+    },
+    "orbit_chord121": {
+      "constant": 9,
+      "n": 121,
+      "unique": 61
+    },
+    "ridge20": {
+      "constant": 0,
+      "n": 20,
+      "unique": 20
+    }
+  },
+  "deltas_ci95": {
+    "braid3_vs_braid3_reversed": [
+      0.0,
+      0.0
+    ],
+    "orbit_braid121_vs_orbit4": [
+      -0.0024739811543259714,
+      0.004563717005261674
+    ],
+    "orbit_braid121_vs_orbit_chord121": [
+      -0.0006322632380401344,
+      0.006052264288395941
+    ]
+  },
+  "monitor_n": 17520,
+  "months": 24,
+  "numpy": "2.3.5",
+  "predictions_content_sha256": "8db8ac803cd2de23d7b010459fa195a008e3cb441f0f77c74a0404d90cbfc6bf",
+  "protocol": "ae3b5839de7f79f61fa6d4daec9292e970b5a0ce",
+  "scores": {
+    "braid1": {
+      "ba": 0.5300377616121745,
+      "ba_target_volume_positive": 0.5300116896849718,
+      "brier": 0.24885544536489,
+      "ci95": [
+        0.5223876812930253,
+        0.537382769387533
+      ]
+    },
+    "braid2": {
+      "ba": 0.5408840603497909,
+      "ba_target_volume_positive": 0.5409167269810493,
+      "brier": 0.2479915315025475,
+      "ci95": [
+        0.5321109565938617,
+        0.5497625297579032
+      ]
+    },
+    "braid3": {
+      "ba": 0.5419830411668418,
+      "ba_target_volume_positive": 0.542015216775668,
+      "brier": 0.24780189259961022,
+      "ci95": [
+        0.5336601650532503,
+        0.5501591127286739
+      ]
+    },
+    "braid3_reversed": {
+      "ba": 0.5419830411668418,
+      "ba_target_volume_positive": 0.542015216775668,
+      "brier": 0.24780189259961022,
+      "ci95": [
+        0.5336601650532503,
+        0.5501591127286739
+      ]
+    },
+    "constant": {
+      "ba": 0.5,
+      "ba_target_volume_positive": 0.5,
+      "brier": 0.2498735874156656,
+      "ci95": [
+        0.5,
+        0.5
+      ]
+    },
+    "orbit4": {
+      "ba": 0.5427869847387816,
+      "ba_target_volume_positive": 0.5428190716907797,
+      "brier": 0.24752499331891292,
+      "ci95": [
+        0.5340440723241425,
+        0.5517538924553125
+      ]
+    },
+    "orbit_braid121": {
+      "ba": 0.5438765455898777,
+      "ba_target_volume_positive": 0.543908857593824,
+      "brier": 0.24748984273346195,
+      "ci95": [
+        0.5354952438689301,
+        0.5522170246803182
+      ]
+    },
+    "orbit_chord121": {
+      "ba": 0.541121906341392,
+      "ba_target_volume_positive": 0.5411538705377821,
+      "brier": 0.2474490863855873,
+      "ci95": [
+        0.5320327264247631,
+        0.5503350454150805
+      ]
+    },
+    "ridge20": {
+      "ba": 0.5313040397207826,
+      "ba_target_volume_positive": 0.5313352810230363,
+      "brier": 0.24923085656344537,
+      "ci95": [
+        0.5234806737241611,
+        0.5393033016144166
+      ]
+    }
+  },
+  "source_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "train_n": 60779,
+  "train_prior": 0.511097583046776
+}
