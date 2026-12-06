@@ -99,6 +99,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [94 RESOLUTION](experiments/20261206_s3r_d1_resolution/REPORT.md) : +1 point injecté détecté dans 14–26 % des simulations à 60 mois ; diagnostic, pas de nouveau modèle.
 - [95 SEAM](experiments/20261206_s3r_d1_seam/REPORT.md) : 54,36 % contre 54,52 % ; isoler la première heure UTC ne bat pas TWIN.
 - [96 CROSSCUT](experiments/20261206_s3r_d1_crosscut/REPORT.md) : 119 champs, 30 % des décisions changent, 53,71 % contre 54,52 % pour TWIN.
+- [97 CARDINAL](experiments/20261206_s3r_d1_cardinal/REPORT.md) : 54,47 % contre 54,52 % ; les cartes prix–volume ne battent pas TWIN.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
