@@ -1,0 +1,190 @@
+{
+  "code_sha256": "eb161e8a7a55b648e2949f00b78d0f127885dc110986a1d4efcd2bdb1d3aa493",
+  "codebooks": {
+    "128": {
+      "codebook_parameters": 1536,
+      "monitor_mse": 0.10201737447117483,
+      "sha256": "bb0ba18b6a9f2e6fc3c8222fea9aad6fc9342fc4574caf9ea4efe48f8f9c119c",
+      "test_cells": 128,
+      "train_cells": 128,
+      "train_mse": 0.10748417826117733
+    },
+    "32": {
+      "codebook_parameters": 384,
+      "monitor_mse": 0.1569723043273882,
+      "sha256": "b873a7f5746b6ddb2b81de7d3f94ef3d8a613826af721bdde238482ff334a71f",
+      "test_cells": 32,
+      "train_cells": 32,
+      "train_mse": 0.16441944706808825
+    },
+    "8": {
+      "codebook_parameters": 96,
+      "monitor_mse": 0.2677083863262143,
+      "sha256": "868f1970297dc8567bbe97c9b576ac38448bf140a43f37828649a392e1a2eb5f",
+      "test_cells": 8,
+      "train_cells": 8,
+      "train_mse": 0.278030504476866
+    }
+  },
+  "column_counts": {
+    "anchor11": {
+      "constant": 0,
+      "n": 11,
+      "unique": 11
+    },
+    "continuous23": {
+      "constant": 0,
+      "n": 23,
+      "unique": 23
+    },
+    "hard128": {
+      "constant": 0,
+      "n": 139,
+      "unique": 139
+    },
+    "hard32": {
+      "constant": 0,
+      "n": 43,
+      "unique": 43
+    },
+    "hard8": {
+      "constant": 0,
+      "n": 19,
+      "unique": 19
+    },
+    "ridge20": {
+      "constant": 0,
+      "n": 20,
+      "unique": 20
+    },
+    "soft128": {
+      "constant": 0,
+      "n": 139,
+      "unique": 139
+    },
+    "soft32": {
+      "constant": 0,
+      "n": 43,
+      "unique": 43
+    },
+    "soft8": {
+      "constant": 0,
+      "n": 19,
+      "unique": 19
+    }
+  },
+  "deltas_ci95": {
+    "soft32_vs_anchor11": [
+      -0.0007350671179587098,
+      -0.00022427400640998027
+    ],
+    "soft32_vs_continuous23": [
+      0.0013895177506565604,
+      0.010698055541203783
+    ],
+    "soft32_vs_hard32": [
+      -0.001918462441975663,
+      0.0031130609925822685
+    ]
+  },
+  "monitor_n": 17520,
+  "months": 24,
+  "numpy": "2.3.5",
+  "predictions_content_sha256": "9a2313f770d0d0779ef1c0199484e5f4a3c6a0cb250a1ae12852ef640d4db1d9",
+  "protocol": "0b17cf087b3234339c8fe00a4e8fd61e375ad2e8",
+  "scores": {
+    "anchor11": {
+      "ba": 0.5466657746925894,
+      "ba_target_volume_positive": 0.5466982299114117,
+      "brier": 0.24741849587217532,
+      "ci95": [
+        0.5378267491420773,
+        0.5559899264759406
+      ]
+    },
+    "constant": {
+      "ba": 0.5,
+      "ba_target_volume_positive": 0.5,
+      "brier": 0.2498735874156656,
+      "ci95": [
+        0.5,
+        0.5
+      ]
+    },
+    "continuous23": {
+      "ba": 0.540011282576801,
+      "ba_target_volume_positive": 0.5400434104473352,
+      "brier": 0.24801233250167162,
+      "ci95": [
+        0.531005404748625,
+        0.5487735150637325
+      ]
+    },
+    "hard128": {
+      "ba": 0.5461005311022439,
+      "ba_target_volume_positive": 0.5461331158964303,
+      "brier": 0.24740121632863232,
+      "ci95": [
+        0.5372987040557303,
+        0.5556764381738095
+      ]
+    },
+    "hard32": {
+      "ba": 0.5455584039127814,
+      "ba_target_volume_positive": 0.5455911796601359,
+      "brier": 0.24745896975609888,
+      "ci95": [
+        0.5361910230313076,
+        0.5554675526700367
+      ]
+    },
+    "hard8": {
+      "ba": 0.5457330611638976,
+      "ba_target_volume_positive": 0.5457663006546605,
+      "brier": 0.24747013507205445,
+      "ci95": [
+        0.5367706874121316,
+        0.5551244219401803
+      ]
+    },
+    "ridge20": {
+      "ba": 0.5313040397207826,
+      "ba_target_volume_positive": 0.5313352810230363,
+      "brier": 0.24923085656344537,
+      "ci95": [
+        0.5234806737241611,
+        0.5393033016144166
+      ]
+    },
+    "soft128": {
+      "ba": 0.5466099524306713,
+      "ba_target_volume_positive": 0.5466424076494937,
+      "brier": 0.2474187396033802,
+      "ci95": [
+        0.537714462279048,
+        0.5559345539368546
+      ]
+    },
+    "soft32": {
+      "ba": 0.546211491130284,
+      "ba_target_volume_positive": 0.5462439258898383,
+      "brier": 0.24741933631501448,
+      "ci95": [
+        0.5374740873698208,
+        0.5554762014813887
+      ]
+    },
+    "soft8": {
+      "ba": 0.5462371760201539,
+      "ba_target_volume_positive": 0.5462696789772683,
+      "brier": 0.2474214917994552,
+      "ci95": [
+        0.5375420180114889,
+        0.5555392780062953
+      ]
+    }
+  },
+  "source_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "train_n": 60779,
+  "train_prior": 0.511097583046776
+}
