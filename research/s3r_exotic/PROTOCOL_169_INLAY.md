@@ -1,0 +1,5 @@
+# H1-169 INLAY · Coïncidences des impulsions aux différentes échelles
+
+Vingt rendements connus. Sur les 16 dernières positions, mettre en regard retours H1 et sommes mobiles se terminant à la même position à 2 h et 4 h. Dans chaque couche, impulsion stricte au-delà de sa médiane absolue, par signe. Pour chaque horizon et chaque signe, quatre champs = fréquence de coïncidence moins produit des fréquences marginales. La soustraction est une description d'alignement, pas un test d'indépendance (fenêtres imbriquées). Témoins : fréquence non centrée et mêmes contrastes centrés avec couches agrégées tournées de cinq positions. CUT troisième témoin. Fixture de marges égales avec coïncidences différentes, cas plat, mutation future et échelle.
+
+Même horloge Bitstamp, manifeste H1/M1 et 43 800 origines 2017–21 ; reconstruction CUT exacte, Ridge .1, cinq plis annuels croissants avec embargo 20 h, mêmes seuils, aucune abstention. Brier et BA, 2 000 blocs mensuels appariés (20261206), borne .05/3 et au moins 4/5 plis devant chaque comparatif. Sorties négatives publiées, aucune réserve ni détail individuel.
