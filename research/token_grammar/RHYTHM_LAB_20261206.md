@@ -21,3 +21,5 @@ Les deux fixtures distinguent une phrase de sa transposition. Aucun gain directi
 - [H1 · POLYRHYTHM](../../results/experiments/20261206_s3r_exotic_polyrhythm/REPORT.md) : 55,65 % vs CUT 55,71 %. L'avance des accents de volume est descriptive seulement, pas un gain sur la cible H1. Changer de famille avant une éventuelle nouvelle mise à l'épreuve du rythme.
 
 - [H1 · OMISSION](../../results/experiments/20261206_s3r_exotic_omission/REPORT.md) : l'âge du dernier accent améliore le Brier de prévision de l'activité (−7,47 % contre horloge seule), mais pas la direction du BTC (55,67 % vs CUT 55,71 %). Test distinct des temps forts fixés et des silences plats.
+
+- [D1 · SILENTDAY](../../results/experiments/20261206_s3r_d1_silentday/REPORT.md) : le retard depuis le dernier accent améliore le Brier de volume (−12,7 % contre horloge seule), mais pas la direction du jour suivant (53,80 % vs 54,52 %). Aucune journée à au moins 50 % de probabilité d'impulsion estimée.
