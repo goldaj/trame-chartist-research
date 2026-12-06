@@ -16,6 +16,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [11 SHOCK-D1](experiments/20261206_s3r_d1_shock/REPORT.md) : 53,23 % ; découpage par choc sans gain sur COMPASS-D1.
 - [12 STRATUM](experiments/20261206_s3r_d1_stratum/REPORT.md) : 53,53 % ; les rangs récents ne battent pas les quatre mesures sans rang.
 - [13 SHELF](experiments/20261206_s3r_d1_shelf/REPORT.md) : 53,87 % ; le 54,39 % du témoin décalé empêche l’attribution.
+- [14 BEACON](experiments/20261206_s3r_d1_beacon/REPORT.md) : 53,25 % ; la zone mobile ne bat ni le repère immobile ni COMPASS-D1.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
