@@ -1,0 +1,5 @@
+# H1-173 · TUPLET : surprise du dernier signe dans sa phrase locale
+
+Sur les 59 rendements M1 intérieurs à la dernière heure close, alphabet baisse/neutre/hausse selon dépassement strict de la médiane des amplitudes. Apprendre à l'intérieur de cette heure les transitions vers l'un des trois symboles depuis un mot local de longueur 2, en excluant la dernière transition. Avec pseudo-compte 1 par symbole, mesurer trois écarts à 1/3 et la surprise −log(p du dernier symbole)/log(3), où le dernier signe est déjà connu. Témoin ordre 1 mêmes champs, et témoin rang circulaire des 58 symboles précédents décalé de sept, dernier signe fixé. CUT troisième témoin. Masque commun de jointure de LIQUIDCLOCK. Fixtures de deux contextes et de mutation future, trou, changement d'échelle.
+
+Même horloge Bitstamp, manifeste H1/M1 et 43 800 origines 2017–21 ; reconstruction CUT exacte, Ridge .1, cinq plis annuels croissants avec embargo 20 h, mêmes seuils, aucune abstention. Brier et BA, 2 000 blocs mensuels appariés (20261206), borne .05/3 et au moins 4/5 plis devant chaque comparatif. Sorties négatives publiées, aucune réserve ni détail individuel.
