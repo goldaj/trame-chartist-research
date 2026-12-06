@@ -37,6 +37,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [32 PARALLAX](experiments/20261206_s3r_d1_parallax/REPORT.md) : 52,56 % pour la droite projetée, sous TWIN et les deux témoins.
 - [33 MIRRORDAY](experiments/20261206_s3r_d1_mirrorday/REPORT.md) : 54,28 % contre 54,52 % pour TWIN ; seul le témoin sans signe est battu robustement.
 - [34 SEQUENCE](experiments/20261206_s3r_d1_sequence/REPORT.md) : huit jours ordonnés 50,35 %, permutés 50,74 %, TWIN 54,52 %.
+- [35 RELIC](experiments/20261206_s3r_d1_relic/REPORT.md) : 55,23 % pour l’âge des extrêmes de 30/90 jours, gain non établi.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
