@@ -3,7 +3,7 @@
 Au 29/11/2026. P1 = important pour fiabilité, P2 = utile avant prochaine campagne, P3 = piste ultérieure. Aucun item scientifique n'autorise à lui seul un lancement.
 
 
-**Mise à jour du 6 décembre 2026 :** SCI-00 en cours sur autorisation du propriétaire. Après SPINE, isoler l'effet du choix du segment actif sur les trois rangs de clôture, face aux segments calme, récent, ancien et au témoin non segmenté. Les mêmes cinq plis restent exploratoires. SCI-02 ouvert : aucun candidat franchissant 60 % et aucun test indépendant lancé.
+**Mise à jour du 6 décembre 2026 :** SCI-00 en cours sur autorisation du propriétaire. Après PRISM, tester un lexique de sortie auxiliaire qui combine amplitude et signe pendant l'apprentissage, en gardant la cible principale direction H1, le seuil et toutes les origines. Les mêmes cinq plis restent exploratoires. SCI-02 ouvert : aucun candidat franchissant 60 % et aucun test indépendant lancé.
 
 | ID / priorité | Statut | Travail et critères d'acceptation |
 |---|---|---|
