@@ -60,6 +60,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [55 QUANTILEMAP-D1](experiments/20261206_s3r_d1_quantilemap/REPORT.md) : les déplacements de quantiles horaires donnent 52,88 % contre 54,52 % pour TWIN.
 - [56 PATHMEMORY-D1](experiments/20261206_s3r_d1_pathmemory/REPORT.md) : la persistance du signe donne 53,62 % contre 54,52 % pour TWIN.
 - [57 GAPDAY-D1](experiments/20261206_s3r_d1_gapday/REPORT.md) : les sauts d’ouverture signés à 54,36 % battent le témoin non signé, pas TWIN 54,52 %.
+- [58 VENUE-D1](experiments/20261206_s3r_d1_venue/REPORT.md) : 1 533 jours appariés ; avantage plein–censuré +4,66 points Binance, +3,59 Bitstamp.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
@@ -154,6 +155,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [132 CONTRIBUTION](experiments/20261206_s3r_exotic_contribution/REPORT.md) : +1,05 point sur +1,37 provient des mouvements supérieurs au rythme récent, sans modification de cible.
 - [XV01 CROSSVENUE](experiments/20261206_s3r_exotic_crossvenue/REPORT.md) : 830 heures appariées, 92,41 % d’accord des directions, absence d’avantage plein–censuré sur les deux marchés dans ce petit lot.
 - [133 JOINTSTATE](experiments/20261206_s3r_exotic_jointstate/REPORT.md) : l’alphabet signe × amplitude donne 55,5015 %, sous CUT 55,7143 %.
+- [XV02 Binance](experiments/20261206_s3r_exotic_binance_full/REPORT.md) : 38 110 heures appariées ; avantage plein–censuré +0,68 point Binance, +1,50 Bitstamp.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
