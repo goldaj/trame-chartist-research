@@ -90,6 +90,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [85 GAPMORPH](experiments/20261206_s3r_d1_gapmorph/REPORT.md) : 54,11 % contre 54,52 % ; les trous entre impulsions n'améliorent pas la direction.
 - [86 PRIVATECLOCK](experiments/20261206_s3r_d1_privateclock/REPORT.md) : 54,47 % contre 54,52 % ; les quarts de volume ne battent pas TWIN.
 - [87 ERASER](experiments/20261206_s3r_d1_eraser/REPORT.md) : 54,16 % contre 54,52 % ; les influences par retrait ne font pas mieux qu’une lecture linéaire.
+- [88 METAMER](experiments/20261206_s3r_d1_metamer/REPORT.md) : 54,29 % contre 54,52 % ; les écarts entre distributions horaires n'améliorent pas la direction.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
