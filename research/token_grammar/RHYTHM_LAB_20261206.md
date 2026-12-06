@@ -17,3 +17,5 @@ Ordre proposé : un pilote D1 sur les espacements et un pilote H1 sur les syncop
 - [D1 · EUCLIDRHYTHM](../../results/experiments/20261206_s3r_d1_euclidrhythm/REPORT.md) : 53,96 % vs TWIN 54,52 % ; grille irrégulière 53,93 %.
 
 Les deux fixtures distinguent une phrase de sa transposition. Aucun gain directionnel robuste. Tester séparément, si pertinent, des rythmes superposés issus d'entrées distinctes ; continuer les autres familles sans attendre.
+
+- [H1 · POLYRHYTHM](../../results/experiments/20261206_s3r_exotic_polyrhythm/REPORT.md) : 55,65 % vs CUT 55,71 %. L'avance des accents de volume est descriptive seulement, pas un gain sur la cible H1. Changer de famille avant une éventuelle nouvelle mise à l'épreuve du rythme.
