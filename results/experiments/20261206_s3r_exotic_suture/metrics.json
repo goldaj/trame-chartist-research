@@ -1,0 +1,126 @@
+{
+  "code_sha256": "b605f2ab7f848c35541817684b1fe4706cdaf52b9ed572d51297f5fcf61145b5",
+  "column_counts": {
+    "anchor8": {
+      "constant": 0,
+      "n": 8,
+      "unique": 8
+    },
+    "ridge20": {
+      "constant": 0,
+      "n": 20,
+      "unique": 20
+    },
+    "smooth": {
+      "constant": 1,
+      "n": 18,
+      "unique": 18
+    },
+    "suture3": {
+      "constant": 1,
+      "n": 13,
+      "unique": 13
+    },
+    "suturefoil": {
+      "constant": 1,
+      "n": 21,
+      "unique": 21
+    },
+    "suturefull": {
+      "constant": 1,
+      "n": 21,
+      "unique": 21
+    }
+  },
+  "coverage": {
+    "monitor": 17520,
+    "train": 60779
+  },
+  "deltas_ci95": {
+    "suturefull_vs_anchor8": [
+      -0.005701486574946718,
+      0.00015948272796456484
+    ],
+    "suturefull_vs_smooth": [
+      -0.0038030548525123248,
+      0.0010928891837323899
+    ],
+    "suturefull_vs_suturefoil": [
+      -0.0033000160008924916,
+      0.0013816409516976414
+    ]
+  },
+  "monitor_n": 17520,
+  "months": 24,
+  "numpy": "2.3.5",
+  "predictions_content_sha256": "a31b459b48b51321f616daf0f7ee681b4fc21ee54d82ba2847c5f6222ec8c94e",
+  "protocol": "d8077cf8ae0dcd5431c1e117f51fab00ebc49a68",
+  "scores": {
+    "anchor8": {
+      "ba": 0.5472067023846569,
+      "ba_target_volume_positive": 0.5472392598998193,
+      "brier": 0.2474499700045292,
+      "ci95": [
+        0.5378514399133986,
+        0.5570626271031347
+      ]
+    },
+    "constant": {
+      "ba": 0.5,
+      "ba_target_volume_positive": 0.5,
+      "brier": 0.2498735874156656,
+      "ci95": [
+        0.5,
+        0.5
+      ]
+    },
+    "ridge20": {
+      "ba": 0.5313040397207826,
+      "ba_target_volume_positive": 0.5313352810230363,
+      "brier": 0.24923085656344537,
+      "ci95": [
+        0.5234806737241611,
+        0.5393033016144166
+      ]
+    },
+    "smooth": {
+      "ba": 0.5458034403697445,
+      "ba_target_volume_positive": 0.5458359774256389,
+      "brier": 0.2473842529995539,
+      "ci95": [
+        0.5367128763840775,
+        0.5549269661770759
+      ]
+    },
+    "suture3": {
+      "ba": 0.546244881487115,
+      "ba_target_volume_positive": 0.5462774049034974,
+      "brier": 0.24752692497941534,
+      "ci95": [
+        0.5366583098817658,
+        0.5557620370899774
+      ]
+    },
+    "suturefoil": {
+      "ba": 0.5453858001490532,
+      "ba_target_volume_positive": 0.5454185622568957,
+      "brier": 0.24749270520576072,
+      "ci95": [
+        0.536781236955087,
+        0.5537664436896501
+      ]
+    },
+    "suturefull": {
+      "ba": 0.5444924744641673,
+      "ba_target_volume_positive": 0.5445246432532375,
+      "brier": 0.24745450192615523,
+      "ci95": [
+        0.5358109226728173,
+        0.5530297895322777
+      ]
+    }
+  },
+  "source_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "train_n": 60779,
+  "train_prior": 0.511097583046776
+}
