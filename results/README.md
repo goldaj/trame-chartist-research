@@ -11,6 +11,9 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 ## Rejeu en ratios et niveaux relatifs · 5 décembre 2026
 - [Six grammaires refaites en ratios](experiments/20261205_s3r_ratios/REPORT.md) : 576 modèles, mêmes observations Bitcoin et comparaison appariée au rejeu précédent. [Protocole, encodeurs et outils](../research/s3r_ratios/README.md). Aucun test confirmatoire.
 
+## Grammaires exotiques · 6 décembre 2026
+- [01 DR8 et contrôles](experiments/20261206_s3r_exotic_dr8/REPORT.md), [02 ORBIT](experiments/20261206_s3r_exotic_orbit/REPORT.md), [03 PERSIST-AGE](experiments/20261206_s3r_exotic_persist/REPORT.md). Cohorte horaire causale commune, 17 520 cas MONITOR exploratoires ; meilleur point descriptif 54,28 %. Aucun test indépendant, aucun jeu réservé ouvert. [Protocole général](../research/s3r_exotic/PROTOCOL_01_DR8.md).
+
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
 - [STAGE4_REPORT_20261025.md](../research/benchmark_synthetic/STAGE4_REPORT_20261025.md)
