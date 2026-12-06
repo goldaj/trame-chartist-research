@@ -1,0 +1,7 @@
+# D1-19 · KNOTDAY
+
+Hypothèse : une suffixation imbriquée des mouvements de deux heures peut informer le jour suivant indépendamment de leurs fréquences. Transposition de KNOTWORD, Bitstamp, mêmes 1 826 clôtures cibles 2017–21, cinq plis annuels, embargo 20 jours, Ridge et seuil de prévalence TRAIN; 2022–26 fermées.
+
+Douze rendements de 2 heures du jour t déjà clos (départ = clôture de la veille). Échelle = médiane des 60 amplitudes absolues des mêmes blocs dans les cinq jours précédents (excluant t), plancher 10^-8. Alphabet −2/−1/0/+1/+2, grand strictement au-dessus de l'échelle. Socle : TWIN additif + net ordinal (somme signée sur 24) + part de grands symboles. Ajouter au socle trois champs KNOTWORD (fermetures, fermetures de profondeur >=2, signe cumulé des fermetures de profondeur >=2; rapporter à 12). Témoin file sans pile et témoin mélange (permutation fixe des douze symboles, graine 20261206), mêmes dimensions. Frugal = compteur de fermetures imbriquées seul.
+
+BA/Brier et 2 000 tirages mensuels appariés, graine 20261206. Attribution si borne BA unilatérale strictement positive (0,05/4), et quatre années en faveur de KNOTDAY contre TWIN additif, socle, témoin file et permutation. Fixtures : correspondance pile/file, conservation des groupes chronologiques, seuil causal, échelle et futur, replay exact. Publier code, agrégats, provenance et empreintes. L'objectif 70 % requiert validation indépendante.
