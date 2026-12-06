@@ -1,0 +1,166 @@
+{
+  "baseline": {
+    "censor": {
+      "bal_accuracy": 0.5433966501549853,
+      "brier": 0.24766405114374032
+    },
+    "cut": {
+      "bal_accuracy": 0.5571427244616225,
+      "brier": 0.24564199517231677
+    }
+  },
+  "diagnostic": {
+    "CC": {
+      "annual_flip": {
+        "2017": 0,
+        "2018": 0,
+        "2019": 0,
+        "2020": 0,
+        "2021": 0
+      },
+      "flips": 0,
+      "gap": 0.013746074306637213,
+      "gap_ci95": [
+        0.008450794986848375,
+        0.01856461971431385
+      ],
+      "positive": 0.5139497716894977,
+      "scores": {
+        "censor": {
+          "bal_accuracy": 0.5433966501549853,
+          "brier": 0.24766405114374032
+        },
+        "cut": {
+          "bal_accuracy": 0.5571427244616225,
+          "brier": 0.24564199517231677
+        }
+      }
+    },
+    "CM": {
+      "annual_flip": {
+        "2017": 422,
+        "2018": 416,
+        "2019": 417,
+        "2020": 414,
+        "2021": 330
+      },
+      "flips": 1999,
+      "gap": 0.01388190437074266,
+      "gap_ci95": [
+        0.008003975050802387,
+        0.019269071699436133
+      ],
+      "positive": 0.512420091324201,
+      "scores": {
+        "censor": {
+          "bal_accuracy": 0.5428709848997879,
+          "brier": 0.24778381375962857
+        },
+        "cut": {
+          "bal_accuracy": 0.5567528892705306,
+          "brier": 0.24578417153923188
+        }
+      }
+    },
+    "MC": {
+      "annual_flip": {
+        "2017": 483,
+        "2018": 456,
+        "2019": 502,
+        "2020": 437,
+        "2021": 395
+      },
+      "flips": 2273,
+      "gap": -0.01618766492092416,
+      "gap_ci95": [
+        -0.021693479832094197,
+        -0.01091422748970921
+      ],
+      "positive": 0.5146575342465753,
+      "scores": {
+        "censor": {
+          "bal_accuracy": 0.543374179594584,
+          "brier": 0.24770281945897432
+        },
+        "cut": {
+          "bal_accuracy": 0.5271865146736598,
+          "brier": 0.2507913505227207
+        }
+      }
+    },
+    "MM": {
+      "annual_flip": {
+        "2017": 712,
+        "2018": 693,
+        "2019": 725,
+        "2020": 681,
+        "2021": 565
+      },
+      "flips": 3376,
+      "gap": -0.016321992060603696,
+      "gap_ci95": [
+        -0.02225698148098647,
+        -0.010812636810840976
+      ],
+      "positive": 0.5135388127853882,
+      "scores": {
+        "censor": {
+          "bal_accuracy": 0.5417514675711932,
+          "brier": 0.24787811361974105
+        },
+        "cut": {
+          "bal_accuracy": 0.5254294755105895,
+          "brier": 0.25111139097188906
+        }
+      }
+    }
+  },
+  "impact": {
+    "CM": {
+      "adjusted_ci": [
+        -0.0020497893237948666,
+        0.0023464588034325827
+      ],
+      "ci95": [
+        -0.0017744778012128287,
+        0.0020957853105174557
+      ],
+      "effect": 0.00013583006410544662
+    },
+    "MC": {
+      "adjusted_ci": [
+        -0.032883328188285564,
+        -0.027032798869637383
+      ],
+      "ci95": [
+        -0.032431212242446966,
+        -0.027329587162155996
+      ],
+      "effect": -0.029933739227561373
+    }
+  },
+  "implementation_sha256": "14fdf7ad9b7c240cd04f1897745fce9546773476d4d4aa3e1883ba6b12606160",
+  "minute_hashes": {
+    "BTCUSD_bitstamp_1min_2012.csv.gz": "82463536224f4f9e68bc7ea9146806bba74f8ec88c8870bdf8a3909407bf3471",
+    "BTCUSD_bitstamp_1min_2013.csv.gz": "432471ba212041fedae0edeceffc18b71eb3cdfd60b2a75a59dd92a2de2e3b60",
+    "BTCUSD_bitstamp_1min_2014.csv.gz": "73050e76f337b5dcb6f9580cc02be81847198a2e34a22e94128cbe42ffcbf6e0",
+    "BTCUSD_bitstamp_1min_2015.csv.gz": "e5b3cc33ea278777052e7ca405eb7d937571df40dd48fe9fd2ae46e69699b8c3",
+    "BTCUSD_bitstamp_1min_2016.csv.gz": "c8cd9b559355101b5c7d17d55e6334c9c243c022efadb692356f4fb2693d7335",
+    "BTCUSD_bitstamp_1min_2017.csv.gz": "4c215e549bc5898ef52f299332baf65753384ffa19bd0163ec3b8a3eb3927c5e",
+    "BTCUSD_bitstamp_1min_2018.csv.gz": "5d545a64fe6358f7fad25c60086f91753318c8cff5c213f6dee929efc8eec822",
+    "BTCUSD_bitstamp_1min_2019.csv.gz": "0398e6c1e3989710b5354a32f1da76c6db47cc965e6c0d34a40578f799665e8c",
+    "BTCUSD_bitstamp_1min_2020.csv.gz": "cf00dea50649de3d314e5884b86a36a9744ad8272f0825db0aa7f13389b5c532",
+    "BTCUSD_bitstamp_1min_2021.csv.gz": "3e0a3d9f13ac913e0de20cc0d67e2104c434bb202e045a2638a59395928a2e70"
+  },
+  "n_common": 43800,
+  "n_original": 43800,
+  "n_valid_end": 43800,
+  "n_valid_start": 43800,
+  "numpy": "2.3.5",
+  "protocol": "caedff3d6bca1c223409c2c3fb62ae2d48f1be5c",
+  "source_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "upstream_content_sha256": {
+    "115": "76d9cbb2702706757ae48736c40d96098bfeff491a1f68b63ed3cebefda1faf8",
+    "54": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381"
+  }
+}
