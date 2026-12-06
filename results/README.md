@@ -188,6 +188,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [146 PAV](experiments/20261206_s3r_exotic_pav/REPORT.md) : les projections monotones reconstruisent mieux ; 55,33 % en direction, sous CUT 55,71 %.
 - [147 BISPECTRE](experiments/20261206_s3r_exotic_bispectre/REPORT.md) : les interactions de phase changent une décision sur 43 800 (+0,0023 point), sans gain établi.
 - [148 BISCALE](experiments/20261206_s3r_exotic_biscale/REPORT.md) : standardiser change 2 003 décisions, sans gain de direction (55,56 % contre 55,71 %).
+- [149 TRICOLOUR](experiments/20261206_s3r_exotic_tricolour/REPORT.md) : le vote journalier USD/EUR/USDT donne 55,64 % contre CUT 55,71 %, pas de gain.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
