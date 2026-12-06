@@ -1,0 +1,5 @@
+# H1-100 · CENTURY : bilan à cohorte identique
+Audit rétrospectif des sorties disponibles des cycles 26–99 (ne retenir que les probabilités finies en [0,1] et cohorte identique à CUT incluant dates, cibles et seuils) ; exclure audits 60, 71, 90 et synthétique 91. Inclure témoins, exclure alias exacts côté probabilité et côté direction. Les fichiers absents ou incompatibles sont listés sans imputation.
+- H1 Bitstamp BTC/USD, 43 800 origines de 2017–21 en cinq plis, même cible, unique référence CUT-54.
+- Comparer BA annuelle et agrégée, Brier descriptif. Bootstrap apparié simultané 2 000 répliques par mois et trimestre, graine 20261206 comme RECKON. Requérir borne >0 aux deux granularités et au moins 4 années positives face à CUT. Bornes descriptives pour cette famille seulement, ni confirmation, ni plafond d'un signal BTC.
+- Rejouer à l'identique depuis les sorties privées dont les empreintes sont vérifiées. Publier outil et agrégats, aucune nouvelle ligne de prix consultée, aucune réserve ouverte.
