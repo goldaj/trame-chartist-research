@@ -242,6 +242,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [173 TUPLET](experiments/20261206_s3r_exotic_tuplet/REPORT.md) : surprise du dernier signe, 55,600 % contre 55,714 % pour CUT.
 - [174 COUNTERMOVE](experiments/20261206_s3r_exotic_countermove/REPORT.md) : excursions adverses, 55,692 % contre 55,714 % pour CUT.
 - [175 REFRACT](experiments/20261206_s3r_exotic_refract/REPORT.md) : le désaccord de deux regards donne 55,566 %, sous CUT 55,714 %.
+- [176 ETHLEAD-H1](experiments/20261206_s3r_exotic_ethlead/REPORT.md) : le contexte ETH/BTC donne 55,615 %, sous CUT 55,714 %.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
