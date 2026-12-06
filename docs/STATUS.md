@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 6 décembre, 20 h 32 : H1-125 et D1-49
+
+- **H1** : CUT, 55,71 % sur 43 800 origines, reste la référence. [Pentes sur quantiles](../results/experiments/20261206_s3r_exotic_splinegate/REPORT.md) à 55,60 %, au niveau du témoin linéaire de même largeur. [Diagnostic d'horizon](../results/experiments/20261206_s3r_exotic_persistence_check/REPORT.md) : avantage plein–censuré de +3,57 à +1,37 point à 5 et 60 minutes depuis le vrai close.
+- **D1** : TWIN à 54,52 %, meilleur candidat point 55,23 % (non retenu) et [témoin tourné](../results/experiments/20261206_s3r_d1_clockskew/REPORT.md) 55,37 %, non promu. [Diagnostic d'horizon](../results/experiments/20261206_s3r_d1_pathdecay/REPORT.md) : à prix de départ canonique, le différentiel reste environ +3,3 points de 1 à 24 heures ; effet dépendant du repère, pas de réétiquetage de la cible. [PHASEMAP](../results/experiments/20261206_s3r_d1_phasemap/REPORT.md) à 53,99 %.
+- Les objectifs indépendants 60 % et 70 % ne sont pas atteints et aucune réserve n'a été ouverte.
+
 ## 6 décembre, 20 h 05 : diagnostic du prix de départ
 [ANCHORMARK H1-120](../results/experiments/20261206_s3r_exotic_anchormark/REPORT.md) : à modèles figés, le contraste plein–censuré passe de +1,37 à −1,62 point si seul le départ est évalué à la médiane des cinq clôtures M1 ; l’arrivée ne produit pas cet effet. Maintenir le score canonique CUT à 55,71 % et traiter la grille comme diagnostic séparé. Ne rien inférer sur le carnet ou une rentabilité. D1 jusqu’au cycle 43 : meilleur score brut 55,23 %, non confirmé. Aucune réserve ouverte.
 
