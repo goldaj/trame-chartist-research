@@ -125,6 +125,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [117 LASTPRINT](experiments/20261206_s3r_exotic_lastprint/REPORT.md) : médiane à 54,9413 %, réinjection de l’écart à 54,9774 %, CUT 55,7143 %.
 - [118 TERMINALVOL](experiments/20261206_s3r_exotic_terminalvol/REPORT.md) : 55,5744 % pour le contexte de volume à la clôture contre 55,7143 % pour CUT.
 - [119 MAGNITUDE](experiments/20261206_s3r_exotic_magnitude/REPORT.md) : 55,1584 % pour le décodeur continu calibré contre 55,7143 % pour CUT Ridge.
+- [120 ANCHORMARK](experiments/20261206_s3r_exotic_anchormark/REPORT.md) : le choix du prix de départ fait basculer le contraste +1,37 à −1,62 point ; objectif inchangé.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
