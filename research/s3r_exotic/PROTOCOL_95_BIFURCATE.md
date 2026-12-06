@@ -1,0 +1,7 @@
+# H1-95 · BIFURCATE
+
+Hypothèse : une grammaire des issues peut distinguer la hausse suivant un faible ou fort déplacement sans changer ce qu'on prédit. Même cohorte Bitstamp/CUT de 43 800 origines 2017–21, cinq plis annuels, embargo 20 heures, Ridge, seuil fixe par pli = prévalence TRAIN de la hausse stricte; 2022–26 fermées.
+
+Tous les décodeurs reçoivent le même CUT. Événement « grand » = amplitude absolue log du prochain rendement H1 strictement supérieure à la médiane des amplitudes dans TRAIN du pli. Apprendre trois probabilités par Ridge : « grand » sur TRAIN complet, « hausse » dans chacun des deux sous-ensembles TRAIN (grand et non grand). Recomposer la hausse stricte par combinaison convexe pondérée par la première probabilité ; aucune taille future n’est fournie aux entrées ni ne sert à filtrer SCORE. Témoins : CUT direct ; remplacer le poids par sa fréquence TRAIN ; permuter la taille uniquement pour entraîner la branche de pondération avec graine fixe 20261206 par pli (spécialistes restent entraînés sur sous-ensembles réels).
+
+BA/Brier et 2 000 tirages mensuels appariés, graine 20261206. Attribution si borne BA unilatérale strictement positive (0,05/3), et quatre années en faveur de BIFURCATE contre CUT direct, poids fixe et poids permuté. Compter la taille des branches, fixtures de composition et bornes, seuil TRAIN et invariance des sorties à une modification des cibles hors TRAIN; replay exact. Publier code, agrégats, provenance et empreintes. L'objectif 60 % exige confirmation indépendante.
