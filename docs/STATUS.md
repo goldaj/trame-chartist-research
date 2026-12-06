@@ -3,7 +3,7 @@
 
 ## Mise à jour du 6 décembre 2026 · reprise exploratoire S3-R
 
-Le propriétaire a autorisé les cycles exploratoires BTC en arrière-plan pour viser 60 % de direction équilibrée H1. Après 30 cycles, trois rangs de clôture des segments actifs donnent 55,52 % sur cinq plis historiques (43 800 origines), contre 55,50 % pour RIFT trié ; l'équivalence préspécifiée n'est pas montrée. Aucun jeu réservé ouvert ni 60 % atteint. [Diagnostic SPINE](../results/experiments/20261206_s3r_exotic_spine/REPORT.md).
+Le propriétaire a autorisé les cycles exploratoires BTC en arrière-plan pour viser 60 % de direction équilibrée H1. Après 50 cycles, le meilleur point descriptif des diagnostics comparables vient de PIVOT+WICK : 55,64 % sur cinq plis historiques (43 800 origines). Le mélange chronologique de six grammaires donne 55,36 % sans avantage sur le témoin frugal. [Bilan PRISM](../results/experiments/20261206_s3r_exotic_prism/REPORT.md). Aucun jeu réservé ouvert ni 60 % atteint ou confirmé.
 
 Premiers résultats : Trois cycles terminés sur la même cohorte horaire : DR8 53,35 %, ORBIT-4 54,28 %, PERSIST-AGE primaire 54,04 %. Le 54,28 % est descriptif, non confirmé. Aucune cible 2022–26 lue au cours de cette série. Voir le [registre S3-R](../results/README.md#grammaires-exotiques--6-décembre-2026). La pause ci-dessous est historique pour ce périmètre ; les protections des données réservées et l'absence de preuve de rentabilité restent en vigueur.
 
