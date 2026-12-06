@@ -1,0 +1,5 @@
+# H1-161 LIQUIDCLOCK · Quatre fractions de l'heure active
+
+Transfert du mécanisme D1-86 aux 59 rendements M1 internes à la dernière heure close. Si toutes les minutes existent et la dernière clôture est à moins de 1 pb de la clôture H1 (borne incluse), interpoler les log-clôtures aux quarts de volume cumulé et normaliser les quatre rendements par la variation absolue totale. Mêmes plancher de poids à 10⁻⁹ de la masse moyenne et traitement uniforme sans volume. Témoins poids uniformes, poids décalés circulairement de sept minutes et CUT. Tous les ajouts incluent le même indicateur de validité et sont nuls si l'heure n'est pas jointe. Fixtures : impulsion, échelle, données futures, trou M1 et zone de repli.
+
+Même Bitstamp, manifeste H1/M1 et 43 800 origines 2017–21 ; reconstruction CUT exacte, Ridge .1, cinq plis annuels croissants avec embargo 20 h, mêmes seuils, aucune abstention. Brier et BA, 2 000 blocs mensuels appariés (20261206), borne .05/3 et au moins 4/5 plis devant chaque comparatif. Sorties négatives publiées, aucune réserve ni détail individuel.
