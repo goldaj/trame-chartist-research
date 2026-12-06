@@ -3,7 +3,7 @@
 Au 29/11/2026. P1 = important pour fiabilité, P2 = utile avant prochaine campagne, P3 = piste ultérieure. Aucun item scientifique n'autorise à lui seul un lancement.
 
 
-**Mise à jour du 6 décembre 2026 :** SCI-00 en cours sur autorisation du propriétaire. La prochaine famille teste le rythme des événements vs le temps physique, en gardant ORBIT-4 et les témoins simples. SCI-02 ouvert : aucun candidat franchissant 60 % et aucun test indépendant lancé.
+**Mise à jour du 6 décembre 2026 :** SCI-00 en cours sur autorisation du propriétaire. Après SPINE, isoler l'effet du choix du segment actif sur les trois rangs de clôture, face aux segments calme, récent, ancien et au témoin non segmenté. Les mêmes cinq plis restent exploratoires. SCI-02 ouvert : aucun candidat franchissant 60 % et aucun test indépendant lancé.
 
 | ID / priorité | Statut | Travail et critères d'acceptation |
 |---|---|---|
