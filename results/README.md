@@ -82,6 +82,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [77 CIRCULATION](experiments/20261206_s3r_d1_circulation/REPORT.md) : les cycles orientés donnent 54,02 % contre TWIN 54,52 % ; pas de gain.
 - [78 ECHOAFTER](experiments/20261206_s3r_d1_echoafter/REPORT.md) : les répliques de prix donnent 54,529 % contre TWIN 54,521 %, différence non établie.
 - [79 SHADOW](experiments/20261206_s3r_d1_shadow/REPORT.md) : le résidu de trajectoire donne 53,27 % contre TWIN 54,52 % ; pas de gain.
+- [80 FUNDING](experiments/20261206_s3r_d1_funding/REPORT.md) : les taux réglés du perpétuel donnent 54,26 % contre TWIN 54,52 %, un seul pli ajustable.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
