@@ -1,0 +1,5 @@
+# D1-89 · ROUGHNESS : rugosité directionnelle à deux échelles
+
+Sur les 23 rendements horaires intérieurs du jour clos, sommer les rendements glissants sur 3 h et 6 h. Pour chaque horizon et chaque signe, moyenner l'énergie (carrés, zéro du signe opposé) divisée par horizon × moyenne des carrés à 1 h. Les quatre champs mesurent la rugosité distincte par sens. Zéro si le jour est plat. Témoins : permutation i→7i mod 23 et reconstruction des quatre champs à partir de l'énergie totale 3 h/6 h et la seule fraction haussière d'énergie à 1 h. TWIN seul troisième témoin. Aucun choix de taille après scores.
+
+Fixture d'un même ensemble de retours dont la permutation change l'énergie agrégée, fermeture sous inversion de signe, échelle et mutation future. 1 826 clôtures cibles 2017–21 Bitstamp, Ridge .1, seuil TWIN, cinq plis annuels croissants et embargo 20 j, test apparié mensuel 2 000 blocs (20261206), Brier et BA, 4/5 et borne .05/3. Aucun changement de cible ou de période réservée. Replay et publication des agrégats et du code seulement.
