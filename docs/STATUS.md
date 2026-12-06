@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 6 décembre, 21 h 22 : transfert entre plateformes
+
+- [Binance historique](../results/experiments/20261206_s3r_exotic_binance_full/REPORT.md) : 53 mois BTC/USDT spot pré-2022, 38 110 heures appariées, signe identique 92,21 %. L'écart complet−censuré vaut +0,68 point sur Binance et +1,50 sur Bitstamp. [Journalier](../results/experiments/20261206_s3r_d1_venue/REPORT.md) : 1 533 jours appariés, +4,66 points sur Binance et +3,59 sur Bitstamp.
+- [Coinbase élargi](../results/experiments/20261206_s3r_exotic_coinbase_more/REPORT.md) : 3 320 heures appariées, écart +0,85 point (compatible avec zéro) sur Coinbase et +2,85 sur Bitstamp ; l'atténuation est mesurée malgré une même devise de cotation.
+- [BASIS D1](../results/experiments/20261206_s3r_d1_basis/REPORT.md) : première utilisation de deux lieux comme entrée, 54,81 % contre 54,40 % avec TRAIN égal, gain non établi. Références officielles inchangées (CUT 55,71 %, TWIN 54,52 %). Objectifs non atteints, aucune réserve ouverte.
+
 ## 6 décembre, 20 h 32 : H1-125 et D1-49
 
 - **H1** : CUT, 55,71 % sur 43 800 origines, reste la référence. [Pentes sur quantiles](../results/experiments/20261206_s3r_exotic_splinegate/REPORT.md) à 55,60 %, au niveau du témoin linéaire de même largeur. [Diagnostic d'horizon](../results/experiments/20261206_s3r_exotic_persistence_check/REPORT.md) : avantage plein–censuré de +3,57 à +1,37 point à 5 et 60 minutes depuis le vrai close.
