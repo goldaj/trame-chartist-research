@@ -1,0 +1,5 @@
+# D1-90 · GRAFT : greffe du modèle horaire sur le journalier
+
+Pour chaque origine D1 t, agréger les marges CUT H1-54 hors pli (p−seuil) des émissions t−24 h à t−1 h, en quatre moyennes de six heures chronologiques. Aucune prévision émise à t ou après, et aucun résultat futur. Témoins : mêmes marges retardées de 24 h et fractions des hausses H1 déjà réalisées (fin à l'heure d'émission des prévisions du candidat, moins .5). Couverture commune exacte des 48 émissions successives et de la série réalisée. TWIN seul troisième témoin.
+
+Fixtures : retrouver le quart concerné par une impulsion, mutation des émissions / réalisations futures, trou. 1 826 clôtures cibles 2017–21 Bitstamp, références H1-54 et D1-38 épinglées, greffe mensuelle résiduelle Ridge .1, demi-correction bornée, 90 TRAIN appariés min et embargo 20 j. Repli TWIN, même seuil et aucune abstention. Test apparié mensuel 2 000 blocs (20261206), Brier et BA, 4/5 et borne .05/3. Aucun changement de cible ou de période réservée. Replay et publication des agrégats et du code seulement.
