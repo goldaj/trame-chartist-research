@@ -228,6 +228,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [166 STENCIL](experiments/20261206_s3r_exotic_stencil/REPORT.md) : les noyaux à longue mémoire donnent 55,426 %, sous CUT 55,714 %.
 - [167 ACCELERANDO](experiments/20261206_s3r_exotic_accelerando/REPORT.md) : 55,716 % contre 55,714 % ; accélération des battements sans gain établi.
 - [168 THINWICK](experiments/20261206_s3r_exotic_thinwick/REPORT.md) : mèches séparées par volume, 55,681 % contre 55,714 % pour CUT.
+- [169 INLAY](experiments/20261206_s3r_exotic_inlay/REPORT.md) : coïncidences d’impulsions inter-échelles, 55,691 % contre 55,714 % pour CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
