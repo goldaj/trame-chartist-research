@@ -1,0 +1,7 @@
+# D1-63 · DOUBLEMARK : la supervision par deux places ne bat pas TWIN
+
+[Protocole avant analyse](https://github.com/goldaj/trame-chartist-research/blob/acf94eba2ba6b7026a0bfcb12a601adf54dcdb6c/research/s3r_d1/PROTOCOL_63_DOUBLEMARK_D1.md) · [Code](../../../research/s3r_d1/doublemark.py) · [Mesures](metrics.json).
+
+Sur les mêmes 1 826 origines D1 2017–21, mélanger à parts égales les étiquettes natives Bitstamp et Binance dans TRAIN couvert donne **54,22 %** contre **54,52 %** pour TWIN, écart −0,30 point, IC 95 % apparié [−0,85 ; +0,23]. Mélange à 25 % : 54,27 %, prévalence mensuelle constante 52,96 %, étiquettes Binance permutées dans leur mois 53,00 %. Seule la comparaison avec la prévalence mensuelle franchit le seuil corrigé (+1,26 point, borne +0,21 point, quatre années gagnées). Une seule année gagnée par rapport à TWIN. Brier brut inférieur avec le mélange principal (0,247618 contre 0,247736), sans qualification. Rien n'est promu.
+
+Une entrée et un poids total par jour, cibles et seuils d'évaluation Bitstamp non modifiés. `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_d1.doublemark --private crossvenue02 --out daily63`. Requiert les archives privées Binance XV02 vérifiées. CPU, Python 3.12.16/NumPy 2.3.5, fixtures de jointure, chronologie et données manquantes ; deux replays identiques octet pour octet. Agrégats uniquement. Réserves intactes et aucune action de trading.
