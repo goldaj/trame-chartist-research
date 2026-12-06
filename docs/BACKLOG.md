@@ -1,5 +1,9 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 6 décembre, 22 h 56 : après les pilotes musicaux
+
+Conserver le [laboratoire des rythmes](../research/token_grammar/RHYTHM_LAB_20261206.md), mais poursuivre les familles non musicales en parallèle. Ne pas répéter des transpositions du même motif sans risque testé distinct. Épingler les sources EUR et réseau ; distinguer la date de fin de bougie ou de journée réseau de la disponibilité historique réelle, qui n'est pas prouvée par une capture actuelle. Garder mêmes cibles, réserves et critères. Les transformations qui décrivent mieux le passé doivent toujours battre le témoin sur la prévision, pas uniquement sur une fixture.
+
 ## 6 décembre, 22 h 04 : élargir par famille
 
 [Atlas et témoins](../research/token_grammar/EXOTIC_ATLAS_20261206.md) : premières priorités DIEDRE (H1, ordre des actions) et MOSAÏQUE (D1, graphes de revisites). Changer de famille régulièrement ; comparer à un témoin simplifié et à une destruction de l'information spécifique ; n'augmenter le nombre de paramètres qu'en fonction de ce que le pilote permet d'apprendre. Garder les références et la validation indépendante inchangées.
