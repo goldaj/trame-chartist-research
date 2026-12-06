@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 6 décembre, 22 h 04 : diversification des grammaires
+
+- [Diagnostic Binance du repère de départ H1](../results/experiments/20261206_s3r_exotic_binancemark/REPORT.md) : +1,13 à −0,66 point après lissage de la seule clôture initiale, sur 3 574 heures. [En D1](../results/experiments/20261206_s3r_d1_binancemark/REPORT.md) : +4,66 à +1,51 sur 1 533 jours. Effet de métrique sur cibles diagnostiques, pas de réétiquetage officiel.
+- Pas de gain en ajoutant les [écarts minute](../results/experiments/20261206_s3r_exotic_minutepair/REPORT.md) ni en conditionnant la [prévision H1 au désaccord inter-places](../results/experiments/20261206_s3r_exotic_discordgate/REPORT.md). En D1, [l'accord des signes](../results/experiments/20261206_s3r_d1_agreement/REPORT.md) et la [syntaxe de 24/72 retours](../results/experiments/20261206_s3r_d1_compress/REPORT.md) restent sous TWIN.
+- Repères 55,71 % H1 et 54,52 % D1, objectifs 60 % et 70 % non confirmés, réserves intactes. [Atlas de six familles](../research/token_grammar/EXOTIC_ATLAS_20261206.md) : priorité aux mécanismes distincts, pas aux microvariantes.
+
 ## 6 décembre, 21 h 22 : transfert entre plateformes
 
 - [Binance historique](../results/experiments/20261206_s3r_exotic_binance_full/REPORT.md) : 53 mois BTC/USDT spot pré-2022, 38 110 heures appariées, signe identique 92,21 %. L'écart complet−censuré vaut +0,68 point sur Binance et +1,50 sur Bitstamp. [Journalier](../results/experiments/20261206_s3r_d1_venue/REPORT.md) : 1 533 jours appariés, +4,66 points sur Binance et +3,59 sur Bitstamp.
