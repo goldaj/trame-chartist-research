@@ -1,5 +1,9 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 6 décembre, 22 h 04 : élargir par famille
+
+[Atlas et témoins](../research/token_grammar/EXOTIC_ATLAS_20261206.md) : premières priorités DIEDRE (H1, ordre des actions) et MOSAÏQUE (D1, graphes de revisites). Changer de famille régulièrement ; comparer à un témoin simplifié et à une destruction de l'information spécifique ; n'augmenter le nombre de paramètres qu'en fonction de ce que le pilote permet d'apprendre. Garder les références et la validation indépendante inchangées.
+
 ## 6 décembre, 21 h 22 : transfert entre plateformes
 
 L'utilisateur a autorisé les historiques BTC des dépôts et les nouvelles sources publiques gratuites, avant 2022 uniquement. [Inventaire](../research/data/BTC_VENUE_INVENTORY_20261206.md). Réutiliser les archives vérifiées plutôt que re-télécharger. Prochaine question : les écarts entre places améliorent-ils **la prévision canonique** à seuil, dates et TRAIN comparables ? Garder les contrôles d'heure de disponibilité et les replis sur couverture manquante. Les diagnostics de transfert XV01–03 et VENUE-D1 ne sont pas un test hors période ; ils ne changent ni les objectifs ni les réserves.
