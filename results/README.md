@@ -117,6 +117,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [113 GAP](experiments/20261206_s3r_exotic_gap/REPORT.md) : 55,7104 % pour les sauts d’ouverture H1 contre 55,7143 % pour CUT.
 - [114 IMBALANCE](experiments/20261206_s3r_exotic_imbalance/REPORT.md) : 55,4595 % pour la logistique équilibrée contre 55,7143 % pour CUT Ridge.
 - [115 CENSOR](experiments/20261206_s3r_exotic_censor/REPORT.md) : CUT à 54,3397 % lorsque les cinq dernières minutes sont masquées, contre 55,7143 % au complet.
+- [116 TAIL](experiments/20261206_s3r_exotic_tail/REPORT.md) : restauration frugale à 54,5644 % depuis CENSOR 54,3397 %, CUT 55,7143 %.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
