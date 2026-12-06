@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 6 décembre, 22 h 56 : rythmes, cotations et activité réseau
+
+- [Laboratoire des rythmes](../research/token_grammar/RHYTHM_LAB_20261206.md) : accents réguliers D1 (53,96 %), syncopes H1 (55,67 %) et décalage prix–volume H1 (55,65 %) n'améliorent pas les repères. L’avance descriptive de certains accents de volume sur les mouvements n'est pas une preuve de prévision.
+- [BTC coté en euros](../results/experiments/20261206_s3r_d1_euroview/REPORT.md) : 1 826 jours synchronisés sur Bitstamp ; l'ajout d'écarts entre devises ne progresse pas. [Vote USD/EUR/USDT](../results/experiments/20261206_s3r_exotic_tricolour/REPORT.md) H1 également sous CUT.
+- [Activité publique du réseau](../results/experiments/20261206_s3r_d1_blockclock/REPORT.md) : 2 555 jours BTC validés, agrégats retardés de 72 h ; D1 53,73 %, [H1](../results/experiments/20261206_s3r_exotic_networkgate/REPORT.md) 55,51 %. Pas de gain dans les applications imaginées, pas de test indépendant.
+- Références exploratoires **CUT 55,71 % (H1)** et **TWIN 54,52 % (D1)**. Aucun des objectifs 60 % et 70 % atteint ; aucune réserve ouverte.
+
 ## 6 décembre, 22 h 04 : diversification des grammaires
 
 - [Diagnostic Binance du repère de départ H1](../results/experiments/20261206_s3r_exotic_binancemark/REPORT.md) : +1,13 à −0,66 point après lissage de la seule clôture initiale, sur 3 574 heures. [En D1](../results/experiments/20261206_s3r_d1_binancemark/REPORT.md) : +4,66 à +1,51 sur 1 533 jours. Effet de métrique sur cibles diagnostiques, pas de réétiquetage officiel.
