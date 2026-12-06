@@ -1,5 +1,10 @@
 # État scientifique — 29/11/2026
 
+
+## Mise à jour du 6 décembre 2026 · reprise exploratoire S3-R
+
+Le propriétaire a autorisé les cycles exploratoires BTC en arrière-plan pour viser 60 % de direction équilibrée H1. Trois cycles terminés sur la même cohorte horaire : DR8 53,35 %, ORBIT-4 54,28 %, PERSIST-AGE primaire 54,04 %. Le 54,28 % est descriptif, non confirmé. Aucune cible 2022–26 lue au cours de cette série. Voir le [registre S3-R](../results/README.md#grammaires-exotiques--6-décembre-2026). La pause ci-dessous est historique pour ce périmètre ; les protections des données réservées et l'absence de preuve de rentabilité restent en vigueur.
+
 **Décision : pause scientifique après S3.1G ; maintenance autorisée uniquement.** PR [#30](https://github.com/goldaj/trame-chartist-research/pull/30) intégrée le 29/10, intégrations additionnelles le 30/10, piste LFM3 ajoutée le 03/11. L'audit du 29/11 confirme que les 32 branches secondaires étaient ancêtres de main avant leur suppression par le propriétaire ; seule main subsiste. Ne pas confondre intégration Git et validation des expériences.
 
 | Piste | État | Preuve / limite |
