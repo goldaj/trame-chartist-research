@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 00 h 31 : ce qu'il faudrait changer pour gagner plusieurs points
+
+- [Diagnostic H1](../results/experiments/20261206_s3r_exotic_resolution/REPORT.md) : les trois variantes récentes changent trop peu de décisions. Même si toutes leurs différences étaient justes, le gain maximal sur la cohorte irait de +0,11 à +1,10 point, contre +4,29 points nécessaires pour atteindre 60 % à partir de CUT.
+- [Diagnostic D1](../results/experiments/20261206_s3r_d1_resolution/REPORT.md) : sur 60 mois rééchantillonnés et sous les hypothèses du simulateur, un écart injecté de +1 point n'est détecté que dans 14–26 % des répétitions. Ce n'est pas une borne de performance future.
+- [CROSSCUT-D1](../results/experiments/20261206_s3r_d1_crosscut/REPORT.md) : 14 → 119 champs change 30 % des décisions, mais la précision passe de 54,52 % à 53,71 %. [Le transfert de la prévision D1 vers H1](../results/experiments/20261206_s3r_exotic_backgraft/REPORT.md) donne seulement +0,047 point non confirmé.
+- CUT (55,71 %) et TWIN (54,52 %) restent les références exploratoires, sans objectif atteint ni réserve ouverte.
+
 ## 6 décembre, 23 h 30 : audit des variantes et attentes de volume
 
 - [Audit H1][ledgerh] et [audit D1][ledgerd] : 193 et 106 vecteurs de décisions distincts dans leurs lots respectifs. Aucun gain robuste sur la direction après appariement et contrôle des comparaisons. Les meilleurs scores ponctuels ne remplacent pas CUT (55,71 %) et TWIN (54,52 %).
