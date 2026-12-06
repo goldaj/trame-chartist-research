@@ -1,0 +1,126 @@
+{
+  "code_sha256": "a11dd6c6aa6d18ae62d7bb70905ddca712e279bb23e4ed75d92a980d61001047",
+  "column_counts": {
+    "anchor8": {
+      "constant": 0,
+      "n": 8,
+      "unique": 8
+    },
+    "ridge20": {
+      "constant": 0,
+      "n": 20,
+      "unique": 20
+    },
+    "same_hour1": {
+      "constant": 0,
+      "n": 12,
+      "unique": 12
+    },
+    "same_hour7": {
+      "constant": 0,
+      "n": 20,
+      "unique": 20
+    },
+    "shift_halfday7": {
+      "constant": 0,
+      "n": 20,
+      "unique": 20
+    }
+  },
+  "coverage": {
+    "monitor": {
+      "mean_available": 27.96164383561644,
+      "n_nonempty": 17520
+    },
+    "monitor_shift": {
+      "mean_available": 27.96164383561644,
+      "n_nonempty": 17520
+    },
+    "train": {
+      "mean_available": 27.405748696095692,
+      "n_nonempty": 60732
+    },
+    "train_shift": {
+      "mean_available": 27.39719310946215,
+      "n_nonempty": 60709
+    }
+  },
+  "deltas_ci95": {
+    "same_hour1_vs_anchor8": [
+      -0.002551378866362661,
+      0.0017261610196036416
+    ],
+    "same_hour7_vs_anchor8": [
+      -0.004563780226199829,
+      0.0012308267680356474
+    ],
+    "same_hour7_vs_shift_halfday7": [
+      -0.0026474505597483657,
+      0.0027096881130109682
+    ]
+  },
+  "monitor_n": 17520,
+  "months": 24,
+  "numpy": "2.3.5",
+  "predictions_content_sha256": "576f17a3fe2f98479be038a31fcf12cd05ed8f26c2f091016bf36fb96ce50e76",
+  "protocol": "591e20252301c82aaae74974c230a527d6ec5e7c",
+  "scores": {
+    "anchor8": {
+      "ba": 0.5472067023846569,
+      "ba_target_volume_positive": 0.5472392598998193,
+      "brier": 0.2474499700045292,
+      "ci95": [
+        0.5378514399133986,
+        0.5570626271031347
+      ]
+    },
+    "constant": {
+      "ba": 0.5,
+      "ba_target_volume_positive": 0.5,
+      "brier": 0.2498735874156656,
+      "ci95": [
+        0.5,
+        0.5
+      ]
+    },
+    "ridge20": {
+      "ba": 0.5313040397207826,
+      "ba_target_volume_positive": 0.5313352810230363,
+      "brier": 0.24923085656344537,
+      "ci95": [
+        0.5234806737241611,
+        0.5393033016144166
+      ]
+    },
+    "same_hour1": {
+      "ba": 0.5467608087851085,
+      "ba_target_volume_positive": 0.5467935163349029,
+      "brier": 0.24739091619179077,
+      "ci95": [
+        0.5367525407843446,
+        0.5567557043830264
+      ]
+    },
+    "same_hour7": {
+      "ba": 0.5455135401026073,
+      "ba_target_volume_positive": 0.545546493163618,
+      "brier": 0.24748302788208357,
+      "ci95": [
+        0.5365285948576987,
+        0.5545513277892821
+      ]
+    },
+    "shift_halfday7": {
+      "ba": 0.5454474438847413,
+      "ba_target_volume_positive": 0.5454803696667279,
+      "brier": 0.2474720107647882,
+      "ci95": [
+        0.5364626970015063,
+        0.5547091553090512
+      ]
+    }
+  },
+  "source_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "train_n": 60779,
+  "train_prior": 0.511097583046776
+}
