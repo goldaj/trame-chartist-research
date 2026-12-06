@@ -35,6 +35,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [30 LAYERCHECK](experiments/20261206_s3r_d1_layercheck/REPORT.md) : le léger avantage Brier des 120 jours n’est pas robuste ; direction 54,30 %.
 - [31 FOREWEIGHT](experiments/20261206_s3r_d1_foreweight/REPORT.md) : 52,28 % en privilégiant l’historique récent contre 54,52 % avec TWIN uniforme.
 - [32 PARALLAX](experiments/20261206_s3r_d1_parallax/REPORT.md) : 52,56 % pour la droite projetée, sous TWIN et les deux témoins.
+- [33 MIRRORDAY](experiments/20261206_s3r_d1_mirrorday/REPORT.md) : 54,28 % contre 54,52 % pour TWIN ; seul le témoin sans signe est battu robustement.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
