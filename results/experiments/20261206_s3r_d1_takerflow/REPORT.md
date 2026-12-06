@@ -1,0 +1,7 @@
+# D1-61 · TAKERFLOW : le volume initié à l’achat ne bat pas TWIN
+
+[Protocole avant analyse](https://github.com/goldaj/trame-chartist-research/blob/2ba15bbf837a5c1b38e973d9037a65f7fc0f8693/research/s3r_d1/PROTOCOL_61_TAKERFLOW_D1.md) · [Code](../../../research/s3r_d1/takerflow.py) · [Lecteur d'archives](../../../research/s3r_exotic/binance_flows.py) · [Mesures](metrics.json).
+
+Sur les mêmes 1 826 origines D1 2017–21, ajouter le déséquilibre de volume initiateur Binance Spot sur 6/24/72 heures, avec une heure de marge, donne **54,02 %** de précision équilibrée. TWIN avec TRAIN identique donne 53,82 % (+0,20 point brut pour le flux, IC 95 % apparié [−0,37 ; +0,74]). TWIN complet est à **54,52 %**, le témoin par sens du corps à 54,17 %, le flux retardé à 54,10 %. Aucun critère corrigé franchi. Le témoin sans sens initiateur donne aussi un meilleur Brier brut. Rien n'est promu.
+
+Les bougies vérifiées XV02 sont réutilisées gratuitement ; 0 champs invalides supplémentaires comptabilisés dans les mesures. Le repli TWIN conserve les heures sans couverture ou sans TRAIN suffisant. `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_d1.takerflow --private crossvenue02 --out daily61`. CPU, Python 3.12.16/NumPy 2.3.5, fixtures de sens, volume invalide, trou et retard ; deux répétitions identiques octet pour octet. Agrégats uniquement. Réserves intactes et aucune action de trading.
