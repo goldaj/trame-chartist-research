@@ -1,0 +1,5 @@
+# D1-99 · PRISM-D1 : trois spécialistes de l'efficacité de trajectoire
+
+Sur le jour clos, décrire l'efficacité de déplacement par |log-clôture finale moins initiale| / somme des changements absolus entre les 24 clôtures horaires, zéro si plat. Répartir selon les terciles TRAIN, entraîner trois modèles Ridge .1 sur les 14 champs TWIN dans leur régime respectif (au moins 40 TRAIN par régime), et mélanger à parts égales prévision spécifique et TWIN. En cas de pli sans assez de cas, s'abstenir de corriger, pas de supprimer une cible. Témoins : spécialistes sur efficacité de la veille (jour exact), et Ridge global avec efficacité plus ses 14 produits avec TWIN, moitié/même ancre. TWIN seul troisième témoin. Aucune recherche de seuil ou coefficient de mélange. Fixture alternance contre trajectoire monotone, futur, échelle et mélange.
+
+Même cible, 1 826 clôtures 2017–21 Bitstamp, même seuil et cinq plis annuels croissants avec embargo 20 j. Brier et BA, 2 000 blocs mensuels appariés (20261206), 4/5 et borne .05/3. Aucun changement de cible ou de période réservée. Replay et publication des agrégats et du code seulement.
