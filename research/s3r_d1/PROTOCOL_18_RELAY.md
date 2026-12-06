@@ -1,0 +1,7 @@
+# D1-18 · RELAY
+
+Hypothèse : une activité de volume relative élevée ne s'interprète pas pareil si elle est récente ou persistante. Bitstamp H1, mêmes 1 826 clôtures cibles 2017–21, cinq plis annuels, embargo 20 jours, Ridge et seuil de prévalence TRAIN; 2022–26 fermées.
+
+Calculer le rang de volume de TWIN pour les quatre séances t−3, t−2, t−1 et t (t est le dernier jour déjà clos), chacune avec ses propres cinq références antérieures. Socle TWIN additif intact, ajouter au socle de comparaison la moyenne signée de ces quatre rangs et un drapeau si les quatre rangs sont qualifiés. RELAY ajoute trois champs : longueur de la suite terminale de signes égaux × signe terminal, divisée par quatre; moyenne des trois produits des signes adjacents; rang terminal moins rang initial, divisé par deux. Témoin ordre : échanger l’ordre des trois premiers en [3,1,2], conserver le dernier rang et calculer les trois mêmes champs; socle commun intact. Frugal = longueur signée seule. Si un des quatre rangs est non qualifié, moyenne et trois champs nuls (sans modifier TWIN), drapeau nul. Aucun filtre.
+
+BA/Brier et 2 000 tirages mensuels appariés, graine 20261206. Attribution si borne BA unilatérale strictement positive (0,05/3), et quatre années en faveur de RELAY contre le TWIN additif, le socle de comparaison et le témoin d’ordre. Fixtures : signes contrastés, conservation du dernier rang, effet de l'ordre, neutralité volume absent, échelle/futur, replay exact. Publier code, agrégats, provenance et empreintes. L'objectif 70 % requiert validation indépendante.
