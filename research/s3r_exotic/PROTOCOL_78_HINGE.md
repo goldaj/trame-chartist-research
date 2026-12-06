@@ -1,0 +1,9 @@
+# Cycle H1-78 · HINGE
+
+Hypothèse : décomposer un mouvement clôture-à-clôture en mouvement vers l’ouverture puis corps de bougie apporte une information que le seul mouvement net efface.
+
+- Mêmes BTC Bitstamp H1/M1 et 43 800 origines, cinq plis annuels 2017–21, entraînement cumulé, embargo 20 h. Mêmes Ridge et seuil de prévalence TRAIN; CUT inchangé. Pas de cibles 2022 ou ultérieures. Mission H1 distincte de D1.
+- 60 bougies de l'heure courante complètement connues, grille exacte et raccord de la dernière clôture H1 (1 bp). Pour les 59 couples internes, calculer le rendement log r=clôture/clôture précédente, saut g=ouverture/clôture précédente et corps b=r−g (égalité algébrique avec le log clôture/ouverture). OHLC incomplet ou incohérent rend le bloc nul et masque nul sans filtre d'origine.
+- Pour 10,20,59 couples terminaux, quatre champs : somme des sauts signés divisée par S, part des amplitudes due au saut, part annulée (S−somme |r|)/S, moyenne du signe de g*b. S = somme (|g|+|b|); fenêtre plate rend les champs nuls. Ajouter les douze champs et un masque à CUT. Frugal : deux premiers champs de 10 couples et le masque. Témoins à dimensions égales : faire tourner la série des 59 sauts de 7 ou la permuter avec NumPy seed 20261206, puis reconstruire b=r−g, donc préserver exactement la trajectoire des clôtures et le multiensemble des sauts. Repères constante, ORBIT+heure, PIVOT; G1/G2/CX96 documentés dans BRIDGE sans nouvel ajustement.
+- Précision directionnelle équilibrée et Brier, différences appariées mensuelles, 2 000 tirages et graine 20261206. Exiger une borne BA unilatérale strictement positive (0,05/3) et quatre années en faveur de HINGE contre CUT, rotation et permutation.
+- Fixture : même clôture et variation totale mais ouverture différente, reconstruction, invariance d’échelle et future, neutralité d’une lacune ou d’un OHLC incohérent; replay exact. CPU, code/protocole/résultats agrégés seuls publiés.
