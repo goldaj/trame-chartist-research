@@ -204,6 +204,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [154 LEDGER150](experiments/20261206_s3r_exotic_ledger150/REPORT.md) : 330 vecteurs, 193 décisions distinctes ; aucun gain simultané face à CUT en direction ou Brier.
 - [155 SETTLEMENT](experiments/20261206_s3r_exotic_settlement/REPORT.md) : les taux réglés du perpétuel donnent 55,699 % contre 55,714 % sur la cible spot.
 - [156 HULL](experiments/20261206_s3r_exotic_hull/REPORT.md) : l’enveloppe convexe donne 55,701 % contre 55,714 % pour CUT, sans gain.
+- [157 RESERVOIR](experiments/20261206_s3r_exotic_reservoir/REPORT.md) : les mémoires à 4/16/64 champs donnent 55,28/55,40/55,28 %, sous CUT 55,71 %.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
