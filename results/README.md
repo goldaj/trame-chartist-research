@@ -41,6 +41,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [75 PARITY](experiments/20261206_s3r_exotic_parity/REPORT.md) : 55,65 %, presque identique aux témoins décalé et permuté, sous CUT.
 - [76 ESTUARY](experiments/20261206_s3r_exotic_estuary/REPORT.md) : 55,55 %, les déplacements de quantiles ne dépassent ni le socle regroupé ni CUT.
 - [77 LANTERN](experiments/20261206_s3r_exotic_lantern/REPORT.md) : le graphe riche atteint 55,66 %, le graphe frugal 55,71 % sans dépassement de CUT.
+- [78 HINGE](experiments/20261206_s3r_exotic_hinge/REPORT.md) : 55,713 %, la séparation ouverture/corps ne dépasse pas CUT (55,714 %).
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
