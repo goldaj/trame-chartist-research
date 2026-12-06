@@ -77,6 +77,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [93 OPENWORD](experiments/20261206_s3r_exotic_openword/REPORT.md) : 55,614 % ; les motifs non appariés ne font pas mieux que CUT.
 - [94 HURDLE](experiments/20261206_s3r_exotic_hurdle/REPORT.md) : 55,671 % ; la factorisation mouvement × hausse ne dépasse pas CUT.
 - [95 BIFURCATE](experiments/20261206_s3r_exotic_bifurcate/REPORT.md) : 55,681 % ; séparer les tailles n’améliore pas la cible directionnelle.
+- [96 RIDGEFORM](experiments/20261206_s3r_exotic_ridgeform/REPORT.md) : 55,627 % ; l’ordre des courbures n’améliore pas le sens.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
