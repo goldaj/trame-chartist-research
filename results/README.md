@@ -107,6 +107,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [108 SEQUENCE](experiments/20261206_s3r_exotic_sequence/REPORT.md) : huit tokens, conv à porte 55,1782 %, rotation 55,1885 %, CUT 55,7143 %.
 - [109 CLUSTER](experiments/20261206_s3r_exotic_cluster/REPORT.md) : 55,6575 % pour les grappes horaires contre 55,7143 % pour CUT.
 - [110 COALITION](experiments/20261206_s3r_exotic_coalition/REPORT.md) : les quatre voix moyennées font 55,7019 %, sous CUT 55,7143 %.
+- [111 SADDLE](experiments/20261206_s3r_exotic_saddle/REPORT.md) : 55,7411 % pour le chevauchement H1 contre 55,7143 % pour CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
