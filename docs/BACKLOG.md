@@ -3,7 +3,7 @@
 Au 29/11/2026. P1 = important pour fiabilité, P2 = utile avant prochaine campagne, P3 = piste ultérieure. Aucun item scientifique n'autorise à lui seul un lancement.
 
 
-**Mise à jour du 6 décembre 2026 :** SCI-00 en cours sur autorisation du propriétaire, cycles 1–80 terminés. Garder [CUT](../results/experiments/20261206_s3r_exotic_cut/REPORT.md) comme référence exploratoire (55,71 %). L’analyse GLASS (71) trouve un léger gain de Brier contre CUT pour CAIRN, mais pas contre PIVOT/ARC. Prochaine piste H1 : robustesse de trajectoire sur échantillons de minutes disjoints. Volet D1 (70 %) actif : après trois cycles, tester une interaction entre forme du jour et régime passé, avec témoin causal. SCI-02 ouvert : aucun candidat franchissant 60 % et aucun test indépendant lancé; ne pas utiliser 2022–25 pour sélectionner ni ouvrir 2026.
+**Mise à jour du 6 décembre 2026 :** SCI-00 en cours sur autorisation du propriétaire, cycles 1–86 terminés. Garder [CUT](../results/experiments/20261206_s3r_exotic_cut/REPORT.md) comme référence exploratoire (55,71 %). L’analyse GLASS (71) trouve un léger gain de Brier contre CUT pour CAIRN, mais pas contre PIVOT/ARC. Prochaine piste H1 : transition de régime prix–volume. Volet D1 (70 %) actif : neuf expériences et un audit conjoint terminés, aucune amélioration établie; tester une segmentation par chocs plutôt qu'une nouvelle interaction horaire. SCI-02 ouvert : aucun candidat franchissant 60 % et aucun test indépendant lancé; ne pas utiliser 2022–25 pour sélectionner ni ouvrir 2026.
 
 | ID / priorité | Statut | Travail et critères d'acceptation |
 |---|---|---|
