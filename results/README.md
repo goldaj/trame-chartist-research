@@ -95,6 +95,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [102 RHYTHM](experiments/20261206_s3r_exotic_rhythm/REPORT.md) : 55,7195 % contre 55,7143 % pour CUT, sans gain robuste.
 - [103 BALANCE](experiments/20261206_s3r_exotic_balance/REPORT.md) : 55,4504 % pour les rangs pondérés par volume ; sous CUT et les témoins.
 - [104 SESSION](experiments/20261206_s3r_exotic_session/REPORT.md) : 55,6811 % pour l’heure civile de New York, sous CUT et le témoin local décalé.
+- [105 TURNSTILE](experiments/20261206_s3r_exotic_turnstile/REPORT.md) : 55,6690 % pour le volume relatif hebdomadaire, sous CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
