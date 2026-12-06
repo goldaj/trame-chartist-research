@@ -1,0 +1,5 @@
+# D1-30 · LAYERCHECK : vérifier le gain de Brier du niveau à 120 jours
+D1-29 a fait apparaître un Brier descriptivement inférieur de 0,26 % avec deux champs à 120 jours, mais la BA n'a pas augmenté. Vérifier si c'est attribuable au niveau long, sans réoptimiser la taille, ni confondre probabilité et direction.
+- Rejouer le bras frugal de D1-29 à l'identique, vérifier dates, étiquettes, seuil et vecteur frugal et TWIN bit à bit. Référence TWIN seule et deux témoins de même nombre de champs : fenêtre 24 jours récente et fenêtre 120 jours révolue 30 jours plus tôt. Mêmes masques par fenêtre, mêmes règles D1-29, même Ridge, 1 826 clôtures cibles 2017–21 en cinq plis.
+- Diagnostic : Brier de chaque témoin moins Brier de LAYERCHECK sur les mêmes cas, bootstrap de mois appariés, 2000, graine 20261206, borne corrigée 0,05/3 plus 4/5 années gagnantes sur chaque contraste. Publier aussi BA et intervalles directionnels, aucune substitution à l'objectif de 70 %. Même histoire exploratoire déjà utilisée : pas de confirmation indépendante.
+- Fixtures de LAYERS, reproduire métriques et empreintes à l'identique, aucune réserve ni nouveau corpus, pas de sortie par cas publiée.
