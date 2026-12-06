@@ -1,5 +1,8 @@
 # État scientifique — 29/11/2026
 
+## 6 décembre, 18 h 25 : bilan H1-100 et D1-23
+[Audit des 100 cycles horaires](../results/experiments/20261206_s3r_exotic_century/REPORT.md) : 289 décisions distinctes, aucun gain robuste sur CUT (55,71 %) à cohorte appariée. En journalier, meilleur point exploratoire 54,56 % ; aucun gain établi sur COMPASS-D1 (53,52 %). [Correction par états](../results/experiments/20261206_s3r_d1_residual/REPORT.md) : 50,14 % contre 54,52 % sans correction. Suite : prioriser des informations non redondantes, sans ouvrir de réserve. Objectifs 60 % H1 et 70 % D1 non atteints.
+
 
 ## Mise à jour du 6 décembre 2026 · reprise exploratoire S3-R
 
