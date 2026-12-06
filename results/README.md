@@ -198,6 +198,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [151 POLYRHYTHM](experiments/20261206_s3r_exotic_polyrhythm/REPORT.md) : le décalage prix–volume donne 55,65 %, sous CUT 55,71 %.
 - [152 NETWORKGATE](experiments/20261206_s3r_exotic_networkgate/REPORT.md) : le régime d’activité on-chain donne 55,51 %, sous CUT 55,71 %.
 - [153 OMISSION](experiments/20261206_s3r_exotic_omission/REPORT.md) : le modèle prévoit mieux les impulsions de volume ; 55,67 % en direction, sous CUT 55,71 %.
+- [154 LEDGER150](experiments/20261206_s3r_exotic_ledger150/REPORT.md) : 330 vecteurs, 193 décisions distinctes ; aucun gain simultané face à CUT en direction ou Brier.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
