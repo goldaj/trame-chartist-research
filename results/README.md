@@ -16,6 +16,8 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 
 - [04 PULSE](experiments/20261206_s3r_exotic_pulse/REPORT.md), [05 MOSAIC](experiments/20261206_s3r_exotic_mosaic/REPORT.md), [06 BRIDGE](experiments/20261206_s3r_exotic_bridge/REPORT.md), [07 ECHO](experiments/20261206_s3r_exotic_echo/REPORT.md) et [08 BRAID](experiments/20261206_s3r_exotic_braid/REPORT.md). Les quatre rangs restent la référence compacte. BRAID + ORBIT donne 54,39 % en exploratoire, +0,11 point (intervalle incluant zéro). Aucun seuil confirmé.
 
+- Cycles 09–20 : [9 WEAVE](experiments/20261206_s3r_exotic_weave/REPORT.md), [10 MINUTE](experiments/20261206_s3r_exotic_minute/REPORT.md), [11 TIDE](experiments/20261206_s3r_exotic_tide/REPORT.md), [12 TIDECHECK](experiments/20261206_s3r_exotic_tidecheck/REPORT.md), [13 TAU](experiments/20261206_s3r_exotic_tau/REPORT.md), [14 ATLAS](experiments/20261206_s3r_exotic_atlas/REPORT.md), [15 CALENDAR](experiments/20261206_s3r_exotic_calendar/REPORT.md), [16 REACT](experiments/20261206_s3r_exotic_react/REPORT.md), [17 PHASE](experiments/20261206_s3r_exotic_phase/REPORT.md), [18 ECHO24](experiments/20261206_s3r_exotic_echo24/REPORT.md), [19 SPRING](experiments/20261206_s3r_exotic_spring/REPORT.md), [20 SHEAF](experiments/20261206_s3r_exotic_sheaf/REPORT.md). Sur les 17 520 heures, ancre quatre rangs + heure UTC : 54,72 %. Vérification rétrospective distincte sur 43 800 origines : 55,01 %, attribué surtout à l’heure plutôt qu’à la semaine. SHEAF à 195 073 paramètres : 53,84 %. Aucun seuil de 60 % atteint ou confirmé.
+
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
 - [STAGE4_REPORT_20261025.md](../research/benchmark_synthetic/STAGE4_REPORT_20261025.md)
