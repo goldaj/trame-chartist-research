@@ -1,0 +1,7 @@
+# D1-54 · TWINTASK : l'amplitude auxiliaire ne qualifie pas le réseau
+
+[Protocole gelé](https://github.com/goldaj/trame-chartist-research/blob/20158318bda4ea40ee13c121c323795c43f93aa8/research/s3r_d1/PROTOCOL_54_TWINTASK_D1.md) · [Code](../../../research/s3r_d1/twintask.py) · [Mesures](metrics.json) · [Temps par bras, cinq plis](timing.json).
+
+Même cible et 1 826 origines D1 2017–21. Avec une tête auxiliaire d'amplitude à l'entraînement seul, le réseau à 546 paramètres atteint **53,48 %** de précision équilibrée contre **54,52 %** pour TWIN Ridge (−1,04 point, IC 95 % apparié [−2,51 ; +0,44]). Même réseau direction seul à 53,16 %, auxiliaire permuté à 53,40 %. Le gain brut face à direction seule est de +0,32 point et quatre années sur cinq, mais aucun seuil corrigé ne passe et TWIN reste devant. Le Brier est plus faible pour TWIN. Entraînement mono-thread cumulé (trois graines × cinq plis) par variante : 1.26 s auxiliaire, 1.27 s direction seule, 1.26 s permutation. Pas de nouvel essai sélectionné sur ces scores.
+
+Commande : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_d1.twintask --out daily54`. CPU, Python 3.12.16, NumPy 2.3.5, PyTorch 2.10.0+cpu, Bitstamp historique épinglé. Fixtures de cible causale et contrôle apparié sans perte auxiliaire ; deux répétitions identiques octet pour octet pour métriques et archive privée, chronométrage séparé non déterministe. Agrégats uniquement. Réserves intactes et aucune action de trading.
