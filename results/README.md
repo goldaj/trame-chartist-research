@@ -31,6 +31,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [68 SCALE](experiments/20261206_s3r_exotic_scale/REPORT.md) : le rééquilibrage TRAIN des champs WAKE, CANCEL et CAIRN ne dépasse pas CUT en direction ; test sur fixture positif.
 - [69 TESSERA](experiments/20261206_s3r_exotic_tessera/REPORT.md) : 55,48 % avec la grammaire factorisée, 55,67 % avec les interactions seules, sous CUT.
 - [70 EPILOGUE](experiments/20261206_s3r_exotic_epilogue/REPORT.md) : 55,43 %, apprendre aussi le signe suivant ne dépasse pas le binaire (55,51 %) ni CUT (55,71 %).
+- [71 GLASS](experiments/20261206_s3r_exotic_glass/REPORT.md) : avantage Brier rétrospectif léger de CAIRN original face à CUT, mais pas de gain directionnel ; rééquilibrage non concluant.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
