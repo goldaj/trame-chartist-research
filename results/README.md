@@ -76,6 +76,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [71 TRANSPORT](experiments/20261206_s3r_d1_transport/REPORT.md) : le déplacement temporel des hausses et baisses donne 53,33 %, sous les témoins et TWIN 54,52 %.
 - [72 WAVEPACKET](experiments/20261206_s3r_d1_wavepacket/REPORT.md) : 53,74 %, 53,39 % et 48,46 % à 4, 16 et 64 champs effectifs, tous sous TWIN 54,52 %.
 - [73 EUROVIEW](experiments/20261206_s3r_d1_euroview/REPORT.md) : 1 826 jours EUR/USD synchrones ; 54,53 % contre 54,52 %, aucun gain établi.
+- [74 SANDPILE](experiments/20261206_s3r_d1_sandpile/REPORT.md) : les cascades de grains donnent 52,72 %, sous TWIN 54,52 % et le témoin sans propagation.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
