@@ -1,0 +1,5 @@
+# H1-171 · CROSSCUT-H1 : 22 à 275 champs
+
+Transposer D1-96 aux 22 champs CUT. Passer de 22 à 44 par ajout des carrés de champs centrés par moyenne TRAIN et divisés par max(1, écart type TRAIN), puis à 275 via les 231 produits deux à deux. Témoin riche : produits croisés entre l'origine et 24 h avant, symétrisés comme D1-96, jointure exacte ; zéro pour les produits des deux bras riches si la jointure manque. Les champs originaux et carrés restent présents partout dans les bras augmentés. CUT troisième témoin. Fixture XOR, mutation future et horloge exacte. Rapporter le nombre de différences de décisions et la borne liée à leur masse.
+
+Même horloge Bitstamp, manifeste H1/M1 et 43 800 origines 2017–21 ; reconstruction CUT exacte, Ridge .1, cinq plis annuels croissants avec embargo 20 h, mêmes seuils, aucune abstention. Brier et BA, 2 000 blocs mensuels appariés (20261206), borne .05/3 et au moins 4/5 plis devant chaque comparatif. Sorties négatives publiées, aucune réserve ni détail individuel.
