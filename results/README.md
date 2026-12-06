@@ -55,6 +55,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [82 CADENCE](experiments/20261206_s3r_exotic_cadence/REPORT.md) : 55,606 % contre 55,714 % pour CUT; aucune valeur établie de l’interaction de régime.
 - [83 RARITY](experiments/20261206_s3r_exotic_rarity/REPORT.md) : 55,707 % ; bat la fréquence marginale mais pas CUT.
 - [84 POLAR](experiments/20261206_s3r_exotic_polar/REPORT.md) : 55,601 % ; pas d’effet fiable d’une polarité relative.
+- [85 SILENCE](experiments/20261206_s3r_exotic_silence/REPORT.md) : 55,644 % ; l’ordre réel bat sa permutation sans dépasser CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
