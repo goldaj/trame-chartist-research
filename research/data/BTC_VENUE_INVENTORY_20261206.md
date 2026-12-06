@@ -16,3 +16,7 @@ Pour accroître le contexte, priorité à une jointure exacte par **fin de bougi
 ## Mise à jour D1-73 : Bitstamp BTC/EUR
 
 L'[API officielle Bitstamp](https://www.bitstamp.net/api/) a fourni six captures annuelles D1 pré-2022 (2016–21), 275 634 octets, 2 081 bougies valides et 1 826 jours complets appariés à BTC/USD sur 2017–21. Prix positifs, volumes non nuls, UTC, bornes et hachages vérifiés, pas de rapprochement à une autre date ni de redistribution. Marchés spot de deux devises, sur une même plateforme ; n'est pas une validation indépendante. [Rapport EUROVIEW et manifeste des captures](../../results/experiments/20261206_s3r_d1_euroview/REPORT.md).
+
+## Mise à jour D1-80 : taux du perpétuel Binance BTCUSDT
+
+[Série historique USDⓈ-M et protocole](../../results/experiments/20261206_s3r_d1_funding/REPORT.md) : dérivé, séparé du spot. Vingt-quatre archives janv. 2020–déc. 2021 validées, 2 193 règlements et 731 jours complets. Trois mois 2019 demandés renvoient 404. Capture et valeurs hors dépôt, manifeste par mois dans le rapport. Pas de prise de position ou de frais payés.
