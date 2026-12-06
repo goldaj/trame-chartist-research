@@ -1,0 +1,5 @@
+# D1-85 · GAPMORPH : interruptions dans une journée
+
+Morphologie binaire sur les 23 rendements horaires internes au jour clos (pas de pont interjour). Pour chaque signe, une impulsion dépasse en amplitude la médiane des amplitudes du même jour. Les 4 champs sont les fractions de trous comblables parmi les 23 positions, par signe et avec taille maximale 1 ou 3 h. Ne combler que les interstices entièrement bornés par deux impulsions du même signe, sans prolonger au bord de la journée. Témoin de densité : fractions d'impulsions et leurs carrés par signe ; témoin d'ordre : même morphologie sur permutation i→7i mod 23, amplitudes et signe conservés. Comparer à TWIN seul, même cohorte et cibles.
+
+Fixture de trous contigus et isolés, invariance d'échelle et mutation future. 1 826 clôtures cibles 2017–21 Bitstamp BTC/USD, partitions annuelles croissantes, embargo 20 jours, Ridge λ=.1, seuil TWIN, 2 000 blocs mensuels appariés (20261206), Brier et BA, critères 4/5 et borne .05/3 face aux trois comparatifs. Rejouer à l'identique, publier agrégats et code, aucune réserve ouverte.
