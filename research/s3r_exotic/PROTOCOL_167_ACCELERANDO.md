@@ -1,0 +1,5 @@
+# H1-167 ACCELERANDO · Les battements se rapprochent-ils ?
+
+Pour les 59 rendements M1 internes à la dernière heure close, impulsions strictes de chaque signe au-delà de la médiane des amplitudes. Par signe, si au moins trois impulsions, calculer deux contrastes bornés : (avant-dernier intervalle−dernier)/(somme), et (moyenne des intervalles avant le dernier−dernier)/(somme). Zéro sinon. Témoins : même calcul après permutation i→7i mod 59 ; densité horaire et espacement moyen relatif aux 59 minutes pour chaque signe. Toutes représentations incluent le même masque d'admissibilité M1 et sont nulles sans jointure. Exactement la jointure minute de LIQUIDCLOCK. Fixtures accélération/ralentissement à mêmes impulsions en nombre, échelle et mutation future.
+
+Même horloge Bitstamp, manifeste H1/M1 et 43 800 origines 2017–21 ; reconstruction CUT exacte, Ridge .1, cinq plis annuels croissants avec embargo 20 h, mêmes seuils, aucune abstention. Brier et BA, 2 000 blocs mensuels appariés (20261206), borne .05/3 et au moins 4/5 plis devant chaque comparatif. Sorties négatives publiées, aucune réserve ni détail individuel.
