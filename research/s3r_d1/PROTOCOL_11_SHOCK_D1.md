@@ -1,0 +1,7 @@
+# D1-11 · SHOCK-D1
+
+Hypothèse : une séance se structure en avant/après un mouvement extrême, plutôt qu'en quarts UTC. Même cohorte Bitstamp de 1 826 clôtures cibles 2017–21, cinq plis annuels, embargo 20 jours, Ridge et seuil de prévalence TRAIN; 2022–26 fermées.
+
+Utiliser les 24 rendements H1 du jour clos incluant l'écart de la clôture précédente à la première H1. Normaliser par la variation absolue (0 si plate). Retenir le plus grand absolu des 21 premiers rendements (égalité : le dernier indice); les trois dernières heures assurent un après-choc observable dans le jour clos. Six champs : choc signé, indice divisé par 23, net avant, net après, variation absolue après, et net après × opposé du signe du choc (récupération). Socle COMPASS-D1. Journée plate : six zéros. Frugal : choc signé et récupération. Témoin milieu : même construction en prenant la 12e heure comme pivot. Témoin randomisé : permutation fixe des 21 premiers rendements, graine 20261206, avant de calculer les six champs, garder les trois derniers rendements et COMPASS-D1 inchangés. Aucun réglage supplémentaire.
+
+BA/Brier et 2 000 tirages mensuels appariés, graine 20261206. Attribution si borne BA unilatérale strictement positive (0,05/3), et quatre années en faveur de SHOCK-D1 contre COMPASS-D1, milieu et permutation. Fixtures : pivot à égalité connu, signe de récupération, conservation du net, échelle/futur, replay exact. Publier code, agrégats et empreintes. L'objectif 70 % requiert validation indépendante.
