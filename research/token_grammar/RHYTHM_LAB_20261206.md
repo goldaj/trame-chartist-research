@@ -10,3 +10,10 @@ Jason propose de s'inspirer de la musique, sans interrompre les autres pistes. L
 | **D1 · SILENCES ET PHRASÉS** | Encoder les longueurs de silences relatifs entre chocs et la phase à laquelle chaque motif se termine. Un motif peut mélanger quelques chocs forts et des plages de quasi-immobilité. | Même distribution des intensités et des durées en échangeant l'ordre. Ne pas répéter STREAK, COMPRESS ou PATHMEMORY sous un autre nom : isoler le tempo et pas seulement les chaînes de signes. |
 
 Ordre proposé : un pilote D1 sur les espacements et un pilote H1 sur les syncopes, chacun préenregistré. Pour toute figure, commencer par deux suites synthétiques de mêmes retours comme multiensemble, dont une sonne sur les temps forts et l'autre à contretemps. Un token qui les distingue a réussi un test de représentation, pas un test de prévision. Rapporter la part des changements, la précision équilibrée et le Brier, puis changer de famille si le motif n'apporte rien. [Atlas général](EXOTIC_ATLAS_20261206.md).
+
+## Pilotes achevés
+
+- [H1 · SYNCOPATION](../../results/experiments/20261206_s3r_exotic_syncopation/REPORT.md) : 55,67 % vs CUT 55,71 % ; décaler les impulsions donne 55,73 %, témoin non promu.
+- [D1 · EUCLIDRHYTHM](../../results/experiments/20261206_s3r_d1_euclidrhythm/REPORT.md) : 53,96 % vs TWIN 54,52 % ; grille irrégulière 53,93 %.
+
+Les deux fixtures distinguent une phrase de sa transposition. Aucun gain directionnel robuste. Tester séparément, si pertinent, des rythmes superposés issus d'entrées distinctes ; continuer les autres familles sans attendre.
