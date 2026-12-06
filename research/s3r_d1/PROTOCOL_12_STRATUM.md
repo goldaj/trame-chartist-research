@@ -1,0 +1,7 @@
+# D1-12 · STRATUM
+
+Hypothèse : la position du jour dans une distribution récente est une meilleure description que sa variation prise seule. Même 1 826 clôtures cibles 2017–21, Bitstamp, cinq plis annuels, embargo 20 jours, Ridge et seuil de prévalence TRAIN; 2022–26 fermées.
+
+Décrire chaque jour avec quatre mesures : log-rendement du jour (dernière clôture sur celle de la veille), somme des valeurs absolues des 24 rendements H1 incluant le départ à la clôture de la veille, étendue log-prix des 24 closes H1, contraste de semivariance (somme des carrés pondérés par signe / somme des carrés; zéro si plate). Pour le jour courant déjà clos, calculer pour chaque mesure la moyenne des signes de sa différence avec les 19 jours précédents (excluant le jour courant), et ajouter ces quatre rangs à COMPASS-D1. Frugal = rang du net et de la variation absolue. Témoin médiane = mêmes quatre mesures, écart à la médiane des mêmes 19 jours divisé par leur écart absolu médian (plancher 10^-8, borne ±8). Témoin brut = valeurs des quatre mesures sans référence adaptative (transformations log et ratio identiques). Aucun réglage supplémentaire.
+
+BA/Brier et 2 000 tirages mensuels appariés, graine 20261206. Attribution si borne BA unilatérale strictement positive (0,05/3), et quatre années en faveur de STRATUM contre COMPASS-D1, témoin médiane et brut. Fixtures : rang connu, jour plat, aucun accès futur ni au jour courant dans son historique, invariance prix, replay exact. Publier code, agrégats et empreintes. L'objectif 70 % requiert validation indépendante.
