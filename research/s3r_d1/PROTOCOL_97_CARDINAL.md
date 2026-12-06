@@ -1,0 +1,5 @@
+# D1-97 · CARDINAL : carte de présence prix et volume
+
+Jour UTC clos. Répartir 24 clôtures horaires en quatre étages de log-prix à largeur égale sur l'étendue réalisée, et quatre classes de volume par quartiles à rang moyen des égalités. Jour plat au second étage. Former deux cartes 4 × 4 : proportions de observations horaires par paire de classes sur la journée et ses six dernières heures. Encodeur 32 champs ajouté à TWIN. Témoins : carte extérieure des deux marginales, et volume tourné de sept heures avec classes inchangées. TWIN seul troisième témoin. Aucune sélection de largeur ni de fenêtres.
+
+Fixture : mêmes distributions marginales mais association inverse, cas plat, unités et mutation future. 1 826 clôtures cibles 2017–21 Bitstamp, Ridge .1, seuil TWIN, cinq plis annuels croissants et embargo 20 j, test apparié mensuel 2 000 blocs (20261206), Brier et BA, 4/5 et borne .05/3. Aucun changement de cible ou de période réservée. Replay et publication des agrégats et du code seulement.
