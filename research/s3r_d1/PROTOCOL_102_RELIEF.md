@@ -1,0 +1,5 @@
+# D1-102 · RELIEF : deux étages séparés par un seuil adaptatif
+
+Sur les 21 dernières clôtures connues, normaliser les log-prix sur l'étendue. Trouver la coupure entre niveaux triés distincts maximisant la variance entre deux groupes, c.-à-d. produit des fractions de groupe × carré de l'écart de leurs moyennes. Départager avec la première position. Quatre champs : distance signée à la coupure du dernier prix, fraction au-dessus, fraction de bascules entre groupes, longueur relative de la dernière séquence au même étage. Prix plat : niveau relatif .5 et seuil .5. Témoins : coupure médiane, et ordre intérieur permuté par graine 20261206 avec ancien et dernier prix fixés, même coupure adaptative. TWIN seul troisième témoin.
+
+Fixture : groupes asymétriques, prix plat, échelle et mutation future. 1 826 clôtures cibles 2017–21 Bitstamp, Ridge .1, seuil TWIN, cinq plis annuels croissants et embargo 20 j, test apparié mensuel 2 000 blocs (20261206), Brier et BA, 4/5 et borne .05/3. Aucun changement de cible ou de période réservée. Replay et publication des agrégats et du code seulement.
