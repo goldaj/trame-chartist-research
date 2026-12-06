@@ -156,6 +156,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [XV01 CROSSVENUE](experiments/20261206_s3r_exotic_crossvenue/REPORT.md) : 830 heures appariées, 92,41 % d’accord des directions, absence d’avantage plein–censuré sur les deux marchés dans ce petit lot.
 - [133 JOINTSTATE](experiments/20261206_s3r_exotic_jointstate/REPORT.md) : l’alphabet signe × amplitude donne 55,5015 %, sous CUT 55,7143 %.
 - [XV02 Binance](experiments/20261206_s3r_exotic_binance_full/REPORT.md) : 38 110 heures appariées ; avantage plein–censuré +0,68 point Binance, +1,50 Bitstamp.
+- [XV03 Coinbase](experiments/20261206_s3r_exotic_coinbase_more/REPORT.md) : 3 320 heures supplémentaires appariées ; avantage +0,85 point Coinbase, +2,85 Bitstamp.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
