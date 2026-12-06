@@ -28,6 +28,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [65 TACET](experiments/20261206_s3r_exotic_tacet/REPORT.md) : 55,68 %, associer les pauses aux transitions de signe ne dépasse ni les réaffectations ni CUT.
 - [66 CANCEL](experiments/20261206_s3r_exotic_cancel/REPORT.md) : 55,721 % contre 55,714 % pour CUT, sans gain établi ; dépasse le témoin permuté mais pas les fenêtres décalées de façon fiable.
 - [67 CAIRN](experiments/20261206_s3r_exotic_cairn/REPORT.md) : 55,68 %, pas de gain directionnel ; meilleur Brier ponctuel que CUT, sans test de ce gain.
+- [68 SCALE](experiments/20261206_s3r_exotic_scale/REPORT.md) : le rééquilibrage TRAIN des champs WAKE, CANCEL et CAIRN ne dépasse pas CUT en direction ; test sur fixture positif.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
