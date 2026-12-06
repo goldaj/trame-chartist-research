@@ -54,6 +54,10 @@ def main():
         rel = suite.relative_to(ROOT).as_posix()
         if suite.name == "data":
             cmd = [sys.executable, "-c", DATA_TESTS, EXCLUDED]
+        elif suite.name in {"s3r_btc", "s3r_ratios", "s3r_synthetic"}:
+            # Keep relative imports resolvable in the S3-R test packages.
+            cmd = [sys.executable, "-m", "unittest", "discover",
+                   "-s", rel, "-t", ".", "-p", "test_*.py", "-v"]
         else:
             cmd = [sys.executable, "-m", "unittest", "discover",
                    "-s", rel, "-p", "test_*.py", "-v"]
