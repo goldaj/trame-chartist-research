@@ -1,0 +1,5 @@
+# D1-93 · JIGSAW : les quatre parties de la journée ont-elles la même forme ?
+
+Quatre blocs disjoints de six clôtures H1 dans le jour clos. Dans chaque bloc, prendre les quatre log-prix intérieurs moins la corde, puis normaliser par leur norme L2 (zéro pour une corde exacte). Quatre champs : cosinus moyen entre blocs voisins, cosinus du dernier face aux trois précédents, composante signée moyenne et composante signée du dernier. Témoins : enrouler les cinq retours intérieurs de chaque bloc de respectivement 1/2/3/4 positions, conservant les extrémités ; ou remplacer les quatre coordonnées de chaque bloc par la moitié du signe du rendement terminal avant les mêmes agrégations. TWIN seul troisième témoin. Aucun choix de taille après scores.
+
+Fixture de deux jours aux mêmes clôtures aux bordures mais aux formes alternées versus alignées, échelle et mutation future. 1 826 clôtures cibles 2017–21 Bitstamp, Ridge .1, seuil TWIN, cinq plis annuels croissants et embargo 20 j, test apparié mensuel 2 000 blocs (20261206), Brier et BA, 4/5 et borne .05/3. Aucun changement de cible ou de période réservée. Replay et publication des agrégats et du code seulement.
