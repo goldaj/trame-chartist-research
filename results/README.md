@@ -25,6 +25,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [62 SLUICE](experiments/20261206_s3r_exotic_sluice/REPORT.md) : 55,59 % avec l’ordre réel, contre 55,67 % avec l’ordre canonique et 55,71 % pour CUT.
 - [63 ARROW](experiments/20261206_s3r_exotic_arrow/REPORT.md) : 55,64 %, les contrastes orientés ne dépassent ni les fréquences sans orientation ni CUT.
 - [64 WAKE](experiments/20261206_s3r_exotic_wake/REPORT.md) : 55,71 %, aucune amélioration de l’aire signée prix–volume face à CUT ou aux témoins.
+- [65 TACET](experiments/20261206_s3r_exotic_tacet/REPORT.md) : 55,68 %, associer les pauses aux transitions de signe ne dépasse ni les réaffectations ni CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
