@@ -1,0 +1,7 @@
+# D1-08 · STREAK
+
+Hypothèse : une série d'heures dans le même sens porte une information que le bilan des hausses et baisses du jour ne contient pas. Bitstamp, même 1 826 clôtures cibles 2017–21, cinq plis annuels, embargo 20 jours, Ridge et seuil de prévalence TRAIN; 2022–26 fermées.
+
+Prendre les 24 rendements log H1 du dernier jour achevé, départ depuis la clôture du précédent. Alphabet +, 0 et −. Socle additif : COMPASS-D1, net sur variation absolue (0 si plate), part d'heures en hausse, part en baisse. Ajouter cinq champs : plus longue séquence + et −, chacune divisée par 24; fraction des 23 paires horaires adjacentes qui passent directement de + à − ou l'inverse (0 interrompt); durée consécutive du dernier état × son signe et divisée par 24; rendement net du dernier épisode (contigu au dernier signe) divisé par variation absolue du jour. Frugal = dernier net seul. Témoin ordre : permuter les 23 premiers rendements par graine fixe 20261206 avant de calculer les cinq champs, garder le dernier rendement et tout le socle additif d'origine. Aucun seuil optimisé.
+
+BA/Brier et 2 000 tirages mensuels appariés, graine 20261206. Attribution si borne BA unilatérale strictement positive (0,05/3), et quatre années en faveur de STREAK contre socle additif, frugal et ordre détruit. Fixtures : séries plates et avec bascules/zéros connus, permutation du multiensemble et même signe terminal, invariance prix/futur, replay exact. Publier code, agrégats et empreintes. L'objectif 70 % requiert validation indépendante.
