@@ -176,6 +176,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [140 MINUTEPAIR](experiments/20261206_s3r_exotic_minutepair/REPORT.md) : sur 1 778 heures ajustables, 55,94 % contre CUT 56,24 % ; écart minute Binance sans gain établi.
 - [141 DISCORDGATE](experiments/20261206_s3r_exotic_discordgate/REPORT.md) : 55,731 % vs 55,714 %, ni gain au-dessus de CUT ni amélioration sur le témoin décalé.
 - [142 DIEDRE](experiments/20261206_s3r_exotic_diedre/REPORT.md) : le token non commutatif distingue l'ordre en fixture ; 55,67 % sur BTC contre 55,71 % pour CUT.
+- [143 ACCORDAGE](experiments/20261206_s3r_exotic_accordage/REPORT.md) : l’arche se réduit à une mesure de courbure centrale ; +0,0023 point face à CUT, aucun gain établi.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
