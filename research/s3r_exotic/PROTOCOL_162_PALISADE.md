@@ -1,0 +1,5 @@
+# H1-162 PALISADE · Les sorties qui rentrent
+
+Sur les 21 dernières clôtures connues, poser les deux frontières aux extrema des onze premières. Normaliser par leur amplitude, avec zéro si amplitude nulle. Dans les dix dernières clôtures : temps passé au-dessus et au-dessous, fraction de transitions qui reviennent de chaque côté (y compris une traversée complète de la bande). Quatre champs. Témoins : ordre des dix derniers retours tourné de trois places, et niveaux seuls (fractions haute/basse, relative terminale bornée et excès moyen absolu borné à deux amplitudes). CUT constitue la référence. Fixture : deux fins de trajectoire aux mêmes niveaux triés mais retours différents derrière les frontières, mutation future et changement d'échelle.
+
+Même horloge Bitstamp, manifeste H1/M1 et 43 800 origines 2017–21 ; reconstruction CUT exacte, Ridge .1, cinq plis annuels croissants avec embargo 20 h, mêmes seuils, aucune abstention. Brier et BA, 2 000 blocs mensuels appariés (20261206), borne .05/3 et au moins 4/5 plis devant chaque comparatif. Sorties négatives publiées, aucune réserve ni détail individuel.
