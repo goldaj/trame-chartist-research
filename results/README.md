@@ -85,6 +85,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [97 HARMONIC](experiments/20261206_s3r_exotic_harmonic/REPORT.md) : 55,677 % ; la concordance entre heures ne fait pas mieux que CUT.
 - [98 ACCEL](experiments/20261206_s3r_exotic_accel/REPORT.md) : 55,463 % ; accélération relative sous la référence CUT.
 - [99 TESSERACT](experiments/20261206_s3r_exotic_tesseract/REPORT.md) : 54,592 % à 4 096 mots théoriques ; seuls 217 à 243 apparaissent par pli TRAIN.
+- [100 CENTURY](experiments/20261206_s3r_exotic_century/REPORT.md) : 289 décisions distinctes, aucun gain robuste sur CUT (55,71 %).
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
