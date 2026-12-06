@@ -192,6 +192,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [148 BISCALE](experiments/20261206_s3r_exotic_biscale/REPORT.md) : standardiser change 2 003 décisions, sans gain de direction (55,56 % contre 55,71 %).
 - [149 TRICOLOUR](experiments/20261206_s3r_exotic_tricolour/REPORT.md) : le vote journalier USD/EUR/USDT donne 55,64 % contre CUT 55,71 %, pas de gain.
 - [150 SYNCOPATION](experiments/20261206_s3r_exotic_syncopation/REPORT.md) : les accents à contretemps donnent 55,67 % contre CUT 55,71 %.
+- [151 POLYRHYTHM](experiments/20261206_s3r_exotic_polyrhythm/REPORT.md) : le décalage prix–volume donne 55,65 %, sous CUT 55,71 %.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
