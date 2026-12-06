@@ -27,6 +27,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [22 LEXICON](experiments/20261206_s3r_d1_lexicon/REPORT.md) : 51,06 % à 512 mots ; les fréquences lissées ne dépassent pas TWIN additif.
 - [23 RESIDUAL](experiments/20261206_s3r_d1_residual/REPORT.md) : la correction par 64 mots retombe à 50,14 % ; TWIN additif reste à 54,52 %.
 - [24 CAPACITY](experiments/20261206_s3r_d1_capacity/REPORT.md) : 54,60 % au meilleur checkpoint contre 54,52 % Ridge ; 52,61 % pour grand et long, aucun gain établi.
+- [25 WEEKSHAPE](experiments/20261206_s3r_d1_weekshape/REPORT.md) : tirer parti de j−7 et j−14 donne 51,24 %, TWIN garde 54,52 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
@@ -87,6 +88,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [98 ACCEL](experiments/20261206_s3r_exotic_accel/REPORT.md) : 55,463 % ; accélération relative sous la référence CUT.
 - [99 TESSERACT](experiments/20261206_s3r_exotic_tesseract/REPORT.md) : 54,592 % à 4 096 mots théoriques ; seuls 217 à 243 apparaissent par pli TRAIN.
 - [100 CENTURY](experiments/20261206_s3r_exotic_century/REPORT.md) : 289 décisions distinctes, aucun gain robuste sur CUT (55,71 %).
+- [101 CAPACITY](experiments/20261206_s3r_exotic_capacity/REPORT.md) : meilleur réseau à 55,625 %, sous CUT Ridge à 55,714 % ; 3 tailles × 3 durées.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
