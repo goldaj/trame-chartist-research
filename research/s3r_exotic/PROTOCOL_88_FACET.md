@@ -1,0 +1,7 @@
+# H1-88 · FACET
+
+Hypothèse : comparer finement l'heure close à un trajet projeté depuis les heures précédentes informe plus que son mouvement brut. Cohorte CUT 43 800 origines, cinq plis annuels 2017–21, embargo de 20 h, Ridge et seuil de prévalence TRAIN; 2022–26 fermées.
+
+Pour une heure qui vient de se terminer, ancre = clôture H1 qui l'a précédée. Des quatre clôtures H1 qui précèdent cette heure, calculer trois pentes par différence log; échelle = somme de leurs valeurs absolues (plancher 10^-8). Projeter la dernière pente à partir de l'ancre aux minutes 15, 30, 45, 60 (fractions 1/4, 1/2, 3/4, 1). Résidus sur les log-closes M1 jointes divisés par l'échelle et bornés à ±8. FACET : ajouter à CUT et drapeau de jointure les quatre résidus, leur proportion strictement >0 et le résidu terminal moins la médiane des quatre résidus. Frugal = résidu terminal seul et drapeau. Témoin horizontal : pente zéro, même échelle; témoin retardé : pente la plus ancienne des trois, même ancre et mêmes points M1. Jointure invalide sur minute manquante ou dernier close M1 hors 1 bp du H1: champs et drapeau zéro; aucun filtrage.
+
+BA/Brier et 2 000 tirages mensuels appariés, graine 20261206. Attribution si borne BA unilatérale strictement positive (0,05/3), et quatre années en faveur de FACET contre CUT, horizontal et retardé. Fixtures : rampe connue, dernière pente calculée sur heures closes avant le trajet, invariance prix/futur, lacune et replay exact. Publier code, agrégats, provenance et empreintes. L'objectif 60 % exige confirmation indépendante.
