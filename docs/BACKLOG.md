@@ -3,7 +3,7 @@
 Au 29/11/2026. P1 = important pour fiabilité, P2 = utile avant prochaine campagne, P3 = piste ultérieure. Aucun item scientifique n'autorise à lui seul un lancement.
 
 
-**Mise à jour du 6 décembre 2026 :** SCI-00 en cours sur autorisation du propriétaire, cycles 1–62 terminés. Garder [CUT](../results/experiments/20261206_s3r_exotic_cut/REPORT.md) comme référence exploratoire (55,71 %). Prochaine piste : comparer motifs ordinaux orientés et motifs invariants au retournement du temps. SCI-02 ouvert : aucun candidat franchissant 60 % et aucun test indépendant lancé; ne pas utiliser 2022–25 pour sélectionner ni ouvrir 2026.
+**Mise à jour du 6 décembre 2026 :** SCI-00 en cours sur autorisation du propriétaire, cycles 1–70 terminés. Garder [CUT](../results/experiments/20261206_s3r_exotic_cut/REPORT.md) comme référence exploratoire (55,71 %). Prochaine piste : vérifier par blocs la stabilité du Brier de CAIRN sur les archives, sans entraînement; puis nouvelle grammaire. SCI-02 ouvert : aucun candidat franchissant 60 % et aucun test indépendant lancé; ne pas utiliser 2022–25 pour sélectionner ni ouvrir 2026.
 
 | ID / priorité | Statut | Travail et critères d'acceptation |
 |---|---|---|
