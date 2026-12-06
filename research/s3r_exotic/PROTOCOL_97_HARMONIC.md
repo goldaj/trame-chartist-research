@@ -1,0 +1,7 @@
+# H1-97 · HARMONIC
+
+Hypothèse : une courbure se lit différemment si elle se reproduit au même endroit dans l'heure précédente. Même Bitstamp/CUT sur 43 800 origines 2017–21, cinq plis annuels, embargo 20 heures, Ridge, seuil de prévalence TRAIN; 2022–26 fermées.
+
+Calculer les quatre courbures RIDGEFORM sur chacune des deux dernières heures déjà closes, même normalisation par la variation absolue propre de l'heure. Socle additif : CUT + quatre courbures de chaque heure + drapeau de jointure des deux heures. HARMONIC ajoute quatre produits des courbures à la même position ainsi que la moyenne des produits des signes homologues. Témoin phase : tourner les quatre courbures de l'heure ancienne d'une position vers la droite uniquement pour calculer les cinq interactions; socle inchangé. Frugal = moyenne des quatre produits de courbure seule. Si l'une des jointures échoue (minute manquante ou dernier close M1 hors 1 bp du H1), tous ces ajouts y compris drapeau valent zéro et l'origine reste évaluée.
+
+BA/Brier et 2 000 tirages mensuels appariés, graine 20261206. Attribution si borne BA unilatérale strictement positive (0,05/3), et quatre années en faveur de HARMONIC contre CUT, additif et phase. Fixtures : alignement et anti-alignement, conservation des marginales par déphasage, aucune utilisation d'une minute future, lacune sur les deux heures, échelle, replay exact. Publier code, agrégats, provenance et empreintes. L'objectif 60 % exige confirmation indépendante.
