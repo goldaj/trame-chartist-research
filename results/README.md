@@ -56,6 +56,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [51 CROSSLEVEL-D1](experiments/20261206_s3r_d1_crosslevel/REPORT.md) : transfert de 24 prévisions H1 à 52,35 % contre 54,52 % pour TWIN.
 - [52 CROSSMASK-D1](experiments/20261206_s3r_d1_crossmask/REPORT.md) : le masque seul reproduit la baisse du transfert ; pas de gain robuste pour les résumés H1.
 - [53 ENERGYPATH-D1](experiments/20261206_s3r_d1_energypath/REPORT.md) : 53,94 % pour l’horloge de variation contre 54,52 % pour TWIN.
+- [54 TWINTASK-D1](experiments/20261206_s3r_d1_twintask/REPORT.md) : 53,48 % avec une deuxième tête d’amplitude, sous 54,52 % pour TWIN Ridge.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
