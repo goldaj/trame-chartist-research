@@ -1,0 +1,5 @@
+# D1-88 · METAMER : surprise de la distribution des rendements
+
+Sur les 23 rendements horaires intérieurs du jour clos, coder quatre classes de signe et amplitude par rapport à la médiane des amplitudes sur les 20 jours antérieurs. Utiliser une pseudo-observation par case. Comparer histogramme du jour à celui du jour précédent et à celui, groupé, des cinq jours précédents, à la même échelle. Deux champs par comparaison : divergence de Jensen–Shannon normalisée, et part des rendements positifs moins celle du groupe de référence. Un témoin remplace la divergence par la distance L1 divisée par deux; un témoin retarde de cinq jours les deux références. TWIN seul troisième témoin. Aucun choix de taille après scores.
+
+Fixture d'identité/symétrie de la divergence et de deux histogrammes de mêmes volumes et part de hausses mais amplitude différente; échelle et mutation future. 1 826 clôtures cibles 2017–21 Bitstamp, Ridge .1, seuil TWIN, cinq plis annuels croissants et embargo 20 j, test apparié mensuel 2 000 blocs (20261206), Brier et BA, 4/5 et borne .05/3. Aucun changement de cible ou de période réservée. Replay et publication des agrégats et du code seulement.
