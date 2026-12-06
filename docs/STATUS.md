@@ -1,5 +1,18 @@
 # État scientifique — 29/11/2026
 
+## 6 décembre, 23 h 30 : audit des variantes et attentes de volume
+
+- [Audit H1][ledgerh] et [audit D1][ledgerd] : 193 et 106 vecteurs de décisions distincts dans leurs lots respectifs. Aucun gain robuste sur la direction après appariement et contrôle des comparaisons. Les meilleurs scores ponctuels ne remplacent pas CUT (55,71 %) et TWIN (54,52 %).
+- [Pulsations de volume H1][omission] et [D1][silentday] : Brier de l'événement volume en recul de 7,47 % et 12,7 % face au calendrier seul, mais aucune amélioration de la direction dans ces deux applications. Prédire l'activité et prédire le signe restent deux tâches distinctes.
+- [Mémoire des erreurs H1][errorhour] et [D1][errorday] : les corrections fondées sur les dernières erreurs connues restent sous les références. Les réserves demeurent intactes.
+
+[ledgerh]: ../results/experiments/20261206_s3r_exotic_ledger150/REPORT.md
+[ledgerd]: ../results/experiments/20261206_s3r_d1_ledger80/REPORT.md
+[omission]: ../results/experiments/20261206_s3r_exotic_omission/REPORT.md
+[silentday]: ../results/experiments/20261206_s3r_d1_silentday/REPORT.md
+[errorhour]: ../results/experiments/20261206_s3r_exotic_errormemory/REPORT.md
+[errorday]: ../results/experiments/20261206_s3r_d1_errormemory/REPORT.md
+
 ## 6 décembre, 22 h 56 : rythmes, cotations et activité réseau
 
 - [Laboratoire des rythmes](../research/token_grammar/RHYTHM_LAB_20261206.md) : accents réguliers D1 (53,96 %), syncopes H1 (55,67 %) et décalage prix–volume H1 (55,65 %) n'améliorent pas les repères. L’avance descriptive de certains accents de volume sur les mouvements n'est pas une preuve de prévision.
