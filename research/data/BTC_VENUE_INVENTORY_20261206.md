@@ -12,3 +12,7 @@
 | [Coinbase Exchange XV01](../../results/experiments/20261206_s3r_exotic_crossvenue/REPORT.md) | Nouvelle capture privée BTC/USD H1 : 5 semaines et 830 heures appariées, 92,41 % de signes identiques à Bitstamp. | Diagnostic utile mais sous-dimensionné pour attribuer l'écart de clôture. |
 
 Pour accroître le contexte, priorité à une jointure exacte par **fin de bougie UTC** et à une comparaison « mêmes dates et même modèle » avant toute supervision multisource. Utiliser une nouvelle série comme variable explicative disponible à l'origine, ou comme réplique distincte, pas en répétant mécaniquement la même heure dans l'échantillon de validation. Une comparaison entre bourses ne remplace jamais une période indépendante.
+
+## Mise à jour D1-73 : Bitstamp BTC/EUR
+
+L'[API officielle Bitstamp](https://www.bitstamp.net/api/) a fourni six captures annuelles D1 pré-2022 (2016–21), 275 634 octets, 2 081 bougies valides et 1 826 jours complets appariés à BTC/USD sur 2017–21. Prix positifs, volumes non nuls, UTC, bornes et hachages vérifiés, pas de rapprochement à une autre date ni de redistribution. Marchés spot de deux devises, sur une même plateforme ; n'est pas une validation indépendante. [Rapport EUROVIEW et manifeste des captures](../../results/experiments/20261206_s3r_d1_euroview/REPORT.md).
