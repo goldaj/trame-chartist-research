@@ -33,6 +33,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [70 EPILOGUE](experiments/20261206_s3r_exotic_epilogue/REPORT.md) : 55,43 %, apprendre aussi le signe suivant ne dépasse pas le binaire (55,51 %) ni CUT (55,71 %).
 - [71 GLASS](experiments/20261206_s3r_exotic_glass/REPORT.md) : avantage Brier rétrospectif léger de CAIRN original face à CUT, mais pas de gain directionnel ; rééquilibrage non concluant.
 - [72 RETURN](experiments/20261206_s3r_exotic_return/REPORT.md) : 55,724 %, sous le témoin à trajectoire retournée (55,751 %), sans gain attribué face à CUT.
+- [73 TERRACE](experiments/20261206_s3r_exotic_terrace/REPORT.md) : 55,66 % ; les plages haut–bas véritables font moins bien que les témoins à plages modifiées.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
