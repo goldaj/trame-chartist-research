@@ -1,5 +1,8 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 6 décembre, 20 h 05 : diagnostic du prix de départ
+[ANCHORMARK H1-120](../results/experiments/20261206_s3r_exotic_anchormark/REPORT.md) : à modèles figés, le contraste plein–censuré passe de +1,37 à −1,62 point si seul le départ est évalué à la médiane des cinq clôtures M1 ; l’arrivée ne produit pas cet effet. Maintenir le score canonique CUT à 55,71 % et traiter la grille comme diagnostic séparé. Ne rien inférer sur le carnet ou une rentabilité. D1 jusqu’au cycle 43 : meilleur score brut 55,23 %, non confirmé. Aucune réserve ouverte.
+
 ## 6 décembre, 18 h 25 : bilan H1-100 et D1-23
 [Audit des 100 cycles horaires](../results/experiments/20261206_s3r_exotic_century/REPORT.md) : 289 décisions distinctes, aucun gain robuste sur CUT (55,71 %) à cohorte appariée. En journalier, meilleur point exploratoire 54,56 % ; aucun gain établi sur COMPASS-D1 (53,52 %). [Correction par états](../results/experiments/20261206_s3r_d1_residual/REPORT.md) : 50,14 % contre 54,52 % sans correction. Suite : prioriser des informations non redondantes, sans ouvrir de réserve. Objectifs 60 % H1 et 70 % D1 non atteints.
 
