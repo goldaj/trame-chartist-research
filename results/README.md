@@ -101,6 +101,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [105 TURNSTILE](experiments/20261206_s3r_exotic_turnstile/REPORT.md) : 55,6690 % pour le volume relatif hebdomadaire, sous CUT.
 - [106 LATTICE](experiments/20261206_s3r_exotic_lattice/REPORT.md) : 55,6583 % sur l’ordre des blocs, sous les deux témoins ; multiscale exploratoire 55,7290 %.
 - [107 LATTICECHECK](experiments/20261206_s3r_exotic_latticecheck/REPORT.md) : le multi-échelles bat l’ordre inversé, mais ne bat pas robustement CUT ni le tri.
+- [108 SEQUENCE](experiments/20261206_s3r_exotic_sequence/REPORT.md) : huit tokens, conv à porte 55,1782 %, rotation 55,1885 %, CUT 55,7143 %.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
