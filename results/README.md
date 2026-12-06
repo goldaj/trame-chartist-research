@@ -123,6 +123,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [116 TAIL](experiments/20261206_s3r_exotic_tail/REPORT.md) : restauration frugale à 54,5644 % depuis CENSOR 54,3397 %, CUT 55,7143 %.
 - [117 LASTPRINT](experiments/20261206_s3r_exotic_lastprint/REPORT.md) : médiane à 54,9413 %, réinjection de l’écart à 54,9774 %, CUT 55,7143 %.
 - [118 TERMINALVOL](experiments/20261206_s3r_exotic_terminalvol/REPORT.md) : 55,5744 % pour le contexte de volume à la clôture contre 55,7143 % pour CUT.
+- [119 MAGNITUDE](experiments/20261206_s3r_exotic_magnitude/REPORT.md) : 55,1584 % pour le décodeur continu calibré contre 55,7143 % pour CUT Ridge.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
