@@ -1,0 +1,5 @@
+# H1-165 BACKGRAFT · Contexte journalier pour la direction horaire
+
+Greffe réciproque de D1-90. Pour chaque origine H1, prendre la dernière émission quotidienne TWIN D1-38 disponible strictement avant l'origine. Exiger une émission exacte de la dernière borne UTC ainsi définie, son analogue 1 j avant et le signe D1 réalisé à l'émission. Quatre champs : marge quotidienne ×10, produit avec âge en fraction de jour, produit avec marge horaire ×10, et dernier produit ×âge. Témoins : marge D1 de l'émission précédente et signe du jour déjà résolu à l'émission (codé ±.25 après mise à l'échelle). Même couverture ; repli sur CUT en dehors. À minuit pile on ne lit pas le jour qui vient de se terminer ni la nouvelle émission D1. Fixtures des deux côtés de minuit, trou exact et mutations futures.
+
+CUT gelé, 43 800 origines Bitstamp H1 2017–21 ; overlay résiduel mensuel demi-correction Ridge .1, 720 TRAIN appariés minimum et embargo de 20 h. BA/Brier et 2 000 blocs mensuels appariés, graine 20261206, borne corrigée .05/3 et 4/5 plis contre les trois comparatifs. Replay identique, publie agrégats, ni réserve ni ordre.
