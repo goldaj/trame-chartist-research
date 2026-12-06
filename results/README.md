@@ -93,6 +93,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [88 METAMER](experiments/20261206_s3r_d1_metamer/REPORT.md) : 54,29 % contre 54,52 % ; les écarts entre distributions horaires n'améliorent pas la direction.
 - [89 ROUGHNESS](experiments/20261206_s3r_d1_roughness/REPORT.md) : 53,42 % contre 54,52 % ; l’énergie par signe aux échelles 3 h/6 h ne bat pas TWIN.
 - [90 GRAFT](experiments/20261206_s3r_d1_graft/REPORT.md) : 54,42 % contre 54,52 % ; les prévisions H1 passées ne battent pas TWIN en D1.
+- [91 BIFURCATE-D1](experiments/20261206_s3r_d1_bifurcate/REPORT.md) : 54,537 % contre 54,521 % ; écart non robuste et Brier détérioré.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
