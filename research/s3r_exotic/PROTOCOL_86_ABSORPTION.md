@@ -1,0 +1,7 @@
+# H1-86 · ABSORPTION
+
+Hypothèse : une minute plate malgré du volume n'équivaut pas à une minute plate sans activité. Cohorte CUT 43 800 origines, cinq plis annuels 2017–21, embargo de 20 h, Ridge et seuil de prévalence TRAIN; 2022–26 fermées.
+
+Même jointure M1 et socle activité que SILENCE (CUT + fréquence plate, fréquence volume strictement positif, concentration de volume, drapeau). Dans les fenêtres des 20 et 59 dernières minutes de rendement M1, mesurer fraction de volume porté par les minutes de retour nul (0 si somme nulle) et la fraction de toutes les minutes ayant retour nul mais volume positif. Ajouter quatre champs. Frugal = fraction de volume plat sur 59. Témoins : reconstruire exactement les mêmes champs en tournant le vecteur des 59 volumes de sept minutes à droite, ou en le permutant par la graine fixe 20261206. Garder les rendements et tout le socle original dans les deux cas. À jointure invalide, champs, activité et drapeau zéro; pas de filtrage.
+
+BA/Brier et 2 000 tirages mensuels appariés, graine 20261206. Attribution si borne BA unilatérale strictement positive (0,05/4), et quatre années en faveur d’ABSORPTION contre CUT, activité, rotation et permutation. Fixtures : même fréquence plate et masses de volume mais alignement différent, absence de volume, échelle et futur, lacune et replay exact. Publier code, agrégats, provenance et empreintes. L'objectif 60 % exige confirmation indépendante.
