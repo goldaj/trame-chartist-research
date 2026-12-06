@@ -214,6 +214,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [159 SHADOWBRIDGE](experiments/20261206_s3r_exotic_shadowbridge/REPORT.md) : les ponts inclinés obtiennent 55,710 %, à 0,004 point sous CUT.
 - [160 TRIMETRE](experiments/20261206_s3r_exotic_trimetre/REPORT.md) : l’asymétrie des retards entre places donne 55,703 %, sous CUT 55,714 %.
 - [161 LIQUIDCLOCK](experiments/20261206_s3r_exotic_liquidclock/REPORT.md) : les quarts de volume de l’heure donnent 55,661 %, sous CUT 55,714 %.
+- [162 PALISADE](experiments/20261206_s3r_exotic_palisade/REPORT.md) : les sorties et retours dans la bande donnent 55,592 %, sous CUT 55,714 %.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
