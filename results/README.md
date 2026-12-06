@@ -162,6 +162,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [XV03 Coinbase](experiments/20261206_s3r_exotic_coinbase_more/REPORT.md) : 3 320 heures supplémentaires appariées ; avantage +0,85 point Coinbase, +2,85 Bitstamp.
 - [134 BASIS-H1](experiments/20261206_s3r_exotic_basis_h1/REPORT.md) : les écarts Binance donnent 55,09 %, contre 55,11 % avec TRAIN égal et 55,71 % pour CUT complet.
 - [135 BASISCORR-H1](experiments/20261206_s3r_exotic_basiscorr_h1/REPORT.md) : correction interplaces de CUT à 55,7638 % (+0,0495 point), gain non établi.
+- [136 TAKERFLOW-H1](experiments/20261206_s3r_exotic_takerflow_h1/REPORT.md) : le flux initiateur Binance donne 55,6735 % contre 55,7143 % pour CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
