@@ -70,6 +70,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [65 BINANCEMARK-D1](experiments/20261206_s3r_d1_binancemark/REPORT.md) : l’écart plein–censuré passe de +4,66 à +1,51 points si seul le départ Binance est lissé.
 - [66 AGREEMENT](experiments/20261206_s3r_d1_agreement/REPORT.md) : 54,38 % vs TWIN 54,52 %, la synchronisation horaire Binance–Bitstamp n’améliore pas la direction du jour suivant.
 - [67 COMPRESS](experiments/20261206_s3r_d1_compress/REPORT.md) : 53,03 % avec l’entropie et la syntaxe des signes, contre 54,52 % pour TWIN.
+- [68 MOSAÏQUE](experiments/20261206_s3r_d1_mosaic/REPORT.md) : les triangles de revisite donnent 54,36 %, sous TWIN 54,52 % et le témoin rebranché 54,41 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
