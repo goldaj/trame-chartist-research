@@ -48,6 +48,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [43 ENVELOPE](experiments/20261206_s3r_d1_envelope/REPORT.md) : 54,00 % pour les bornes horaires natives, contre 54,52 % pour TWIN.
 - [44 ANCHORMARK-D1](experiments/20261206_s3r_d1_anchormark/REPORT.md) : lisser le départ réduit l’écart plein–censuré de +3,35 à +1,16 point, objectif inchangé.
 - [45 MAGNITUDE-D1](experiments/20261206_s3r_d1_magnitude/REPORT.md) : le décodeur continu calibré atteint 50,04 % contre 54,52 % pour TWIN.
+- [46 PATHDECAY-D1](experiments/20261206_s3r_d1_pathdecay/REPORT.md) : écart plein–censuré stable autour de 3,3 points depuis la clôture vraie ; profil différent depuis la médiane.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
