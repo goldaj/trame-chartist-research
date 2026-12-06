@@ -129,6 +129,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [119 MAGNITUDE](experiments/20261206_s3r_exotic_magnitude/REPORT.md) : 55,1584 % pour le décodeur continu calibré contre 55,7143 % pour CUT Ridge.
 - [120 ANCHORMARK](experiments/20261206_s3r_exotic_anchormark/REPORT.md) : le choix du prix de départ fait basculer le contraste +1,37 à −1,62 point ; objectif inchangé.
 - [121 MARKBASE](experiments/20261206_s3r_exotic_markbase/REPORT.md) : écart de clôture frugal 55,0373 % contre base 55,0115 % et CUT 55,7143 %.
+- [122 PERSISTENCE](experiments/20261206_s3r_exotic_persistence_check/REPORT.md) : le contraste plein–censuré depuis la vraie clôture passe de +3,57 (à 5 min) à +1,37 point (à 60 min).
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
