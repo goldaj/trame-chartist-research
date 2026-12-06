@@ -78,6 +78,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [73 EUROVIEW](experiments/20261206_s3r_d1_euroview/REPORT.md) : 1 826 jours EUR/USD synchrones ; 54,53 % contre 54,52 %, aucun gain établi.
 - [74 SANDPILE](experiments/20261206_s3r_d1_sandpile/REPORT.md) : les cascades de grains donnent 52,72 %, sous TWIN 54,52 % et le témoin sans propagation.
 - [75 EUCLIDRHYTHM](experiments/20261206_s3r_d1_euclidrhythm/REPORT.md) : les accents 6 ou 9 fois par jour donnent 53,96 %, sous TWIN 54,52 %.
+- [76 BLOCKCLOCK](experiments/20261206_s3r_d1_blockclock/REPORT.md) : l’activité Bitcoin agrégée donne 53,73 % contre TWIN 54,52 % ; pas de gain.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
