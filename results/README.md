@@ -196,6 +196,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [150 SYNCOPATION](experiments/20261206_s3r_exotic_syncopation/REPORT.md) : les accents à contretemps donnent 55,67 % contre CUT 55,71 %.
 - [151 POLYRHYTHM](experiments/20261206_s3r_exotic_polyrhythm/REPORT.md) : le décalage prix–volume donne 55,65 %, sous CUT 55,71 %.
 - [152 NETWORKGATE](experiments/20261206_s3r_exotic_networkgate/REPORT.md) : le régime d’activité on-chain donne 55,51 %, sous CUT 55,71 %.
+- [153 OMISSION](experiments/20261206_s3r_exotic_omission/REPORT.md) : le modèle prévoit mieux les impulsions de volume ; 55,67 % en direction, sous CUT 55,71 %.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
