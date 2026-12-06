@@ -1,0 +1,5 @@
+# H1-168 THINWICK · Mèches par régime de volume à l'intérieur de l'heure
+
+Utiliser l'anatomie en log-prix des 60 bougies M1 closes, comme SHADOWMASS mais ne pas pondérer par le volume : séparer les minutes strictement au-dessus de la médiane du volume horaire des autres minutes. Pour les deux groupes, calculer le rapport somme(mèche basse−haute)/somme(amplitudes) et somme(mèches)/somme(amplitudes). Zéro si le groupe est vide ou plat. Témoins : retourner les volumes avant de former les groupes, ou séparer simplement la première et la deuxième demi-heure. Même masque d'admissibilité de SHADOWMASS, CUT troisième témoin. Fixture à anatomies et volumes marginaux constants où la permutation change l'information.
+
+Même horloge Bitstamp, manifeste H1/M1 et 43 800 origines 2017–21 ; reconstruction CUT exacte, Ridge .1, cinq plis annuels croissants avec embargo 20 h, mêmes seuils, aucune abstention. Brier et BA, 2 000 blocs mensuels appariés (20261206), borne .05/3 et au moins 4/5 plis devant chaque comparatif. Sorties négatives publiées, aucune réserve ni détail individuel.
