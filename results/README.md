@@ -141,6 +141,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [125 SPLINEGATE](experiments/20261206_s3r_exotic_splinegate/REPORT.md) : plus de pentes sur CUT donne 55,5980 %, sous 55,7143 % et au niveau de la duplication linéaire appariée.
 - [126 PACKET](experiments/20261206_s3r_exotic_packet/REPORT.md) : détails M1 multirésolution à 55,6572 %, sous CUT 55,7143 %.
 - [127 SHADOWMASS](experiments/20261206_s3r_exotic_shadowmass/REPORT.md) : mèches M1 pondérées, 55,6804 %, sous CUT et les deux témoins.
+- [128 REVISIT](experiments/20261206_s3r_exotic_revisit/REPORT.md) : les retours aux bandes autour du prix actuel donnent 55,6073 % contre 55,7143 % pour CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
