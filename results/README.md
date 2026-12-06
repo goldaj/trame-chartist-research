@@ -49,6 +49,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [79 AFTERSHOCK](experiments/20261206_s3r_exotic_aftershock/REPORT.md) : 55,62 %, les volumes post-choc ne dépassent ni les réaffectations ni CUT.
 - [80 CORRIDOR](experiments/20261206_s3r_exotic_corridor/REPORT.md) : 55,669 % ; l'ordre causal bat son témoin permuté, mais pas CUT.
 - [81 QUORUM](experiments/20261206_s3r_exotic_quorum/REPORT.md) : 55,479 % contre 55,714 % pour CUT; la moyenne des sous-échantillons fait moins mal que le token riche.
+- [82 CADENCE](experiments/20261206_s3r_exotic_cadence/REPORT.md) : 55,606 % contre 55,714 % pour CUT; aucune valeur établie de l’interaction de régime.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
