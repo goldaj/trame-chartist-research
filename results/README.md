@@ -145,6 +145,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [127 SHADOWMASS](experiments/20261206_s3r_exotic_shadowmass/REPORT.md) : mèches M1 pondérées, 55,6804 %, sous CUT et les deux témoins.
 - [128 REVISIT](experiments/20261206_s3r_exotic_revisit/REPORT.md) : les retours aux bandes autour du prix actuel donnent 55,6073 % contre 55,7143 % pour CUT.
 - [129 DRIFTGRID](experiments/20261206_s3r_exotic_driftgrid/REPORT.md) : les droites causales multifenêtres donnent 55,5049 % contre 55,7143 % pour CUT.
+- [130 NOISEWEIGHT](experiments/20261206_s3r_exotic_noiseweight/REPORT.md) : 55,6904 % en pondérant les heures calmes contre 55,7143 % pour CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
