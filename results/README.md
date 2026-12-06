@@ -29,6 +29,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [66 CANCEL](experiments/20261206_s3r_exotic_cancel/REPORT.md) : 55,721 % contre 55,714 % pour CUT, sans gain établi ; dépasse le témoin permuté mais pas les fenêtres décalées de façon fiable.
 - [67 CAIRN](experiments/20261206_s3r_exotic_cairn/REPORT.md) : 55,68 %, pas de gain directionnel ; meilleur Brier ponctuel que CUT, sans test de ce gain.
 - [68 SCALE](experiments/20261206_s3r_exotic_scale/REPORT.md) : le rééquilibrage TRAIN des champs WAKE, CANCEL et CAIRN ne dépasse pas CUT en direction ; test sur fixture positif.
+- [69 TESSERA](experiments/20261206_s3r_exotic_tessera/REPORT.md) : 55,48 % avec la grammaire factorisée, 55,67 % avec les interactions seules, sous CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
