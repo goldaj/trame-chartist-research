@@ -206,6 +206,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [155 SETTLEMENT](experiments/20261206_s3r_exotic_settlement/REPORT.md) : les taux réglés du perpétuel donnent 55,699 % contre 55,714 % sur la cible spot.
 - [156 HULL](experiments/20261206_s3r_exotic_hull/REPORT.md) : l’enveloppe convexe donne 55,701 % contre 55,714 % pour CUT, sans gain.
 - [157 RESERVOIR](experiments/20261206_s3r_exotic_reservoir/REPORT.md) : les mémoires à 4/16/64 champs donnent 55,28/55,40/55,28 %, sous CUT 55,71 %.
+- [158 ERRORMEMORY](experiments/20261206_s3r_exotic_errormemory/REPORT.md) : corriger avec les erreurs passées donne 55,654 %, sous CUT 55,714 %.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
