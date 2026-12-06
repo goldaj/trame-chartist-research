@@ -71,6 +71,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [90 RECKON](experiments/20261206_s3r_exotic_reckon/REPORT.md) : audit de 250 vecteurs, 131 directions distinctes ; aucun progrès face à CUT après correction.
 - [91 BRAIDLOOP](experiments/20261206_s3r_exotic_braidloop/REPORT.md) : qualification synthétique d’un jeton de pile, garde-fou nul satisfait ; aucun résultat BTC.
 - [92 KNOTWORD](experiments/20261206_s3r_exotic_knotword/REPORT.md) : 55,708 % sur BTC à horizon H1, sans gain sur CUT.
+- [93 OPENWORD](experiments/20261206_s3r_exotic_openword/REPORT.md) : 55,614 % ; les motifs non appariés ne font pas mieux que CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
