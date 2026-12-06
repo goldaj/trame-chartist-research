@@ -89,6 +89,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [99 TESSERACT](experiments/20261206_s3r_exotic_tesseract/REPORT.md) : 54,592 % à 4 096 mots théoriques ; seuls 217 à 243 apparaissent par pli TRAIN.
 - [100 CENTURY](experiments/20261206_s3r_exotic_century/REPORT.md) : 289 décisions distinctes, aucun gain robuste sur CUT (55,71 %).
 - [101 CAPACITY](experiments/20261206_s3r_exotic_capacity/REPORT.md) : meilleur réseau à 55,625 %, sous CUT Ridge à 55,714 % ; 3 tailles × 3 durées.
+- [102 RHYTHM](experiments/20261206_s3r_exotic_rhythm/REPORT.md) : 55,7195 % contre 55,7143 % pour CUT, sans gain robuste.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
