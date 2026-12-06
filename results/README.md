@@ -238,6 +238,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [171 CROSSCUT-H1](experiments/20261206_s3r_exotic_crosscut/REPORT.md) : 275 champs, 55,658 % contre 55,714 % pour CUT.
 - [172 FEARLAG](experiments/20261206_s3r_exotic_fearlag/REPORT.md) : le VIX retardé donne 55,695 % contre 55,714 % pour CUT.
 - [173 TUPLET](experiments/20261206_s3r_exotic_tuplet/REPORT.md) : surprise du dernier signe, 55,600 % contre 55,714 % pour CUT.
+- [174 COUNTERMOVE](experiments/20261206_s3r_exotic_countermove/REPORT.md) : excursions adverses, 55,692 % contre 55,714 % pour CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
