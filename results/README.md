@@ -153,6 +153,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [131 PREDICTIVEGRAM](experiments/20261206_s3r_exotic_predictivegram/REPORT.md) : les transitions à trois symboles donnent 55,5616 % contre 55,7143 % pour CUT.
 - [132 CONTRIBUTION](experiments/20261206_s3r_exotic_contribution/REPORT.md) : +1,05 point sur +1,37 provient des mouvements supérieurs au rythme récent, sans modification de cible.
 - [XV01 CROSSVENUE](experiments/20261206_s3r_exotic_crossvenue/REPORT.md) : 830 heures appariées, 92,41 % d’accord des directions, absence d’avantage plein–censuré sur les deux marchés dans ce petit lot.
+- [133 JOINTSTATE](experiments/20261206_s3r_exotic_jointstate/REPORT.md) : l’alphabet signe × amplitude donne 55,5015 %, sous CUT 55,7143 %.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
