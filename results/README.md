@@ -40,6 +40,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [35 RELIC](experiments/20261206_s3r_d1_relic/REPORT.md) : 55,23 % pour l’âge des extrêmes de 30/90 jours, gain non établi.
 - [36 RELICCHECK](experiments/20261206_s3r_d1_reliccheck/REPORT.md) : 55,23 % reproduits, avance brute sur les témoins non affines mais gain non établi.
 - [37 TIDELOCK](experiments/20261206_s3r_d1_tidelock/REPORT.md) : 54,82 % pour la modulation des signaux courts, sous le témoin à 54,92 %.
+- [38 FIRSTPASS](experiments/20261206_s3r_d1_firstpass/REPORT.md) : 53,17 % pour le franchissement préfixé, sous TWIN 54,52 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
