@@ -1,0 +1,5 @@
+# H1-163 ODDSINDEX · La conviction du modèle change-t-elle de régime ?
+
+Tester une grammaire des prévisions CUT hors pli, sans utiliser les erreurs ou les cours futurs. À la clôture t, prendre la marge courante au-dessus du seuil d'origine, puis les six marges des prévisions déjà émises (t−1 à t−6), rapportées à leur propre seuil. Quatre champs : marge courante, écart à la médiane des six, écart interquartile des six, fraction du même signe que la marge courante. Deux témoins : mêmes marges historiques retardées de 24 h, et quatre champs de niveau présent (marge, absolue, cube, signe). Exiger les deux fenêtres exactes pour tous les bras, utiliser CUT à défaut.
+
+CUT figé, 43 800 origines Bitstamp H1 2017–21 ; overlay résiduel mensuel demi-correction Ridge .1, 720 TRAIN appariés minimum et embargo de 20 h. Repli CUT. Fixtures : mêmes marges historiques regroupées à des niveaux différents, changement futur et trou. Rapporter BA/Brier et 2 000 blocs mensuels appariés, graine 20261206, borne corrigée .05/3 et 4/5 plis contre CUT et les deux témoins. Replay identique, publie agrégats, ni réserve ni ordre.
