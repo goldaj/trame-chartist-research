@@ -1,0 +1,7 @@
+# D1-07 · ECHO-D1
+
+Hypothèse : une répétition de forme sur deux jours successifs peut être informative même à direction quotidienne égale. BTC Bitstamp, même 1 826 clôtures cibles 2017–21, cinq plis annuels, embargo 20 jours, Ridge et seuil de prévalence TRAIN; 2022–26 fermées.
+
+Obtenir deux séries de 24 rendements H1 des deux jours déjà clos, chaque série débutant à la clôture du jour précédent. Diviser chacune par sa propre variation absolue (0 si plate). Ajouter à COMPASS-D1 le produit des deux rendements nets normalisés : socle quotidien. Pour 3, 6, 12 heures, diviser chaque jour en blocs réguliers, puis ajouter au socle deux mesures par granularité : moyenne des produits des nets des blocs homologues et moyenne des produits de leurs signes (0 pour une composante nulle). Candidat ECHO = six champs. Frugal = produit moyen des nets sur 6 h seul. Témoin de phase : faire pivoter le vecteur des 24 rendements normalisés du premier jour de 6 heures à droite (circulaire), sans toucher au dernier jour, avant de calculer les six champs; conserver le même socle quotidien. Aucun réglage supplémentaire.
+
+BA/Brier et 2 000 tirages mensuels appariés, graine 20261206. Attribution si borne BA unilatérale strictement positive (0,05/3), et quatre années en faveur d’ECHO contre socle quotidien, frugal et rotation. Fixtures : concordance et anti-concordance connues, rotation conserve le multiensemble et rompt une conjonction, invariances prix et futur, replay exact. Publier code, agrégats et empreintes. L'objectif 70 % requiert validation indépendante.
