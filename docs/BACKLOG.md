@@ -1,5 +1,9 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 6 décembre, 21 h 22 : transfert entre plateformes
+
+L'utilisateur a autorisé les historiques BTC des dépôts et les nouvelles sources publiques gratuites, avant 2022 uniquement. [Inventaire](../research/data/BTC_VENUE_INVENTORY_20261206.md). Réutiliser les archives vérifiées plutôt que re-télécharger. Prochaine question : les écarts entre places améliorent-ils **la prévision canonique** à seuil, dates et TRAIN comparables ? Garder les contrôles d'heure de disponibilité et les replis sur couverture manquante. Les diagnostics de transfert XV01–03 et VENUE-D1 ne sont pas un test hors période ; ils ne changent ni les objectifs ni les réserves.
+
 ## 6 décembre, 20 h 32 : H1-125 et D1-49
 
 Conserver CUT (55,71 %) et TWIN (54,52 %) comme références exploratoires, pas comme modèles confirmés. Priorité : récapituler les comparaisons journalières avec les témoins et dédupliquer les décisions ; privilégier des informations non redondantes. Réserver les futurs essais de capacité au même corpus, avec témoin de même largeur et budget ; ne pas multiplier les variantes de clôture après les diagnostics H1/D1. Ne pas ouvrir les réserves ni changer la cible sur la base de ces diagnostics.
