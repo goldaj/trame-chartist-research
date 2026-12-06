@@ -1,0 +1,7 @@
+# D1-14 · BEACON
+
+Hypothèse : une séance se situe par rapport à une zone projetée à partir des journées précédentes, plus informative qu’une zone immobile ou qu'une pente ancienne. Bitstamp, même 1 826 clôtures cibles 2017–21, cinq plis annuels, embargo 20 jours, Ridge et seuil de prévalence TRAIN; 2022–26 fermées.
+
+Médianes log-prix des 24 closes H1 des jours t−6 à t−1; t est le dernier jour déjà clos. Ancre commune : médiane de t−1. Pente principale = (médiane t−1 − médiane t−3)/2. Pente retardée = (médiane t−4 − médiane t−6)/2. Pour l'heure h=1..24 du jour t, centre = ancre + h/24 × pente. Demi-largeur : médiane, pour les six jours passés, de la moitié de leur étendue log-prix; plancher 10^-8. Dans le jour t, quatre champs : résidu terminal normalisé, borné à ±8; fraction des 24 closes au-dessus de la bande, fraction en dessous, fraction des 23 transitions de l'extérieur à l'intérieur (les frontières sont incluses). Ajouter à COMPASS-D1. Témoins : centre immobile (pente nulle) et pente retardée, mêmes ancre et largeur. Frugal = résidu terminal normalisé seul. Aucun réglage supplémentaire.
+
+BA/Brier et 2 000 tirages mensuels appariés, graine 20261206. Attribution si borne BA unilatérale strictement positive (0,05/3), et quatre années en faveur de BEACON contre COMPASS-D1, immobile et retardé. Fixtures : rampe synthétique alignée et variation hors bande, centre calculé sans t, invariance prix/futur, replay exact. Publier code, agrégats et empreintes. L'objectif 70 % requiert validation indépendante.
