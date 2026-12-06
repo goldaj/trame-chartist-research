@@ -26,6 +26,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [63 ARROW](experiments/20261206_s3r_exotic_arrow/REPORT.md) : 55,64 %, les contrastes orientés ne dépassent ni les fréquences sans orientation ni CUT.
 - [64 WAKE](experiments/20261206_s3r_exotic_wake/REPORT.md) : 55,71 %, aucune amélioration de l’aire signée prix–volume face à CUT ou aux témoins.
 - [65 TACET](experiments/20261206_s3r_exotic_tacet/REPORT.md) : 55,68 %, associer les pauses aux transitions de signe ne dépasse ni les réaffectations ni CUT.
+- [66 CANCEL](experiments/20261206_s3r_exotic_cancel/REPORT.md) : 55,721 % contre 55,714 % pour CUT, sans gain établi ; dépasse le témoin permuté mais pas les fenêtres décalées de façon fiable.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
