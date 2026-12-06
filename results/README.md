@@ -220,6 +220,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [162 PALISADE](experiments/20261206_s3r_exotic_palisade/REPORT.md) : les sorties et retours dans la bande donnent 55,592 %, sous CUT 55,714 %.
 - [163 ODDSINDEX](experiments/20261206_s3r_exotic_oddsindex/REPORT.md) : la dynamique de conviction donne 55,710 %, à 0,004 point sous CUT.
 - [164 DAYSHIFT](experiments/20261206_s3r_exotic_dayshift/REPORT.md) : les plages civiles locales donnent 55,648 %, sous CUT 55,714 %.
+- [165 BACKGRAFT](experiments/20261206_s3r_exotic_backgraft/REPORT.md) : le contexte quotidien atteint 55,761 %, +0,047 point non confirmé face à CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
