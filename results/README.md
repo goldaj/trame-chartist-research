@@ -26,6 +26,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [21 LEXNULL](experiments/20261206_s3r_d1_lexnull/REPORT.md) : garde-fou synthétique du vocabulaire ; 70,32 % en réutilisant les labels, 50 % sur un échantillon indépendant.
 - [22 LEXICON](experiments/20261206_s3r_d1_lexicon/REPORT.md) : 51,06 % à 512 mots ; les fréquences lissées ne dépassent pas TWIN additif.
 - [23 RESIDUAL](experiments/20261206_s3r_d1_residual/REPORT.md) : la correction par 64 mots retombe à 50,14 % ; TWIN additif reste à 54,52 %.
+- [24 CAPACITY](experiments/20261206_s3r_d1_capacity/REPORT.md) : 54,60 % au meilleur checkpoint contre 54,52 % Ridge ; 52,61 % pour grand et long, aucun gain établi.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
