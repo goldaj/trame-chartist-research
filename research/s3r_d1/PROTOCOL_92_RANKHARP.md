@@ -1,0 +1,5 @@
+# D1-92 · RANKHARP : faire jouer les mêmes champs en rangs
+
+Refaire les 14 champs continus TWIN en rang empirique centré, par champ avec CDF ajustée uniquement en TRAIN et rang médian des égalités. Bras principal 42 champs : les 14 rangs plus les distances aux quartiles inférieur et supérieur, tronquées à zéro à l'intérieur (charnières). Témoins : rangs 14 seuls ; 42 champs de même forme mais avec une mise à l'échelle affine entre quantiles TRAIN .1 et .9 bornée à [0,1] au lieu de la CDF. TWIN brut troisième témoin. Colonnes constantes codées rang .5 lorsqu'elles restent égales. Pas de sélection de quantiles.
+
+Fixture valeurs répétées, transformation croissante et futur ne modifiant pas les rangs ni les seuils. 1 826 clôtures cibles 2017–21 Bitstamp, Ridge .1, seuil TWIN, cinq plis annuels croissants et embargo 20 j, test apparié mensuel 2 000 blocs (20261206), Brier et BA, 4/5 et borne .05/3. Rapporter rangs effectifs de TRAIN. Aucun changement de cible ou de période réservée. Replay et publication des agrégats et du code seulement.
