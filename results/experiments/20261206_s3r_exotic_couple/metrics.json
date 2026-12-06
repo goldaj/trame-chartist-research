@@ -1,0 +1,147 @@
+{
+  "code_sha256": "529e2138ecb9da88778b2dcebfc19a147143c0abf6482b5935235df96019a607",
+  "column_counts": {
+    "anchor8": {
+      "constant": 0,
+      "n": 8,
+      "unique": 8
+    },
+    "couple10min": {
+      "constant": 1,
+      "n": 13,
+      "unique": 13
+    },
+    "couple_all": {
+      "constant": 1,
+      "n": 21,
+      "unique": 21
+    },
+    "price_only": {
+      "constant": 7,
+      "n": 21,
+      "unique": 16
+    },
+    "ridge20": {
+      "constant": 0,
+      "n": 20,
+      "unique": 20
+    },
+    "rotated_volume": {
+      "constant": 1,
+      "n": 21,
+      "unique": 21
+    }
+  },
+  "coverage": {
+    "monitor_complete": 17520,
+    "monitor_joined": 17520,
+    "train_complete": 60779,
+    "train_joined": 60779
+  },
+  "deltas_ci95": {
+    "couple_all_vs_anchor8": [
+      -0.002285433648110963,
+      0.005287905880561019
+    ],
+    "couple_all_vs_price_only": [
+      -0.0049247651196894365,
+      0.004654895327792646
+    ],
+    "couple_all_vs_rotated_volume": [
+      -0.0025016650126158057,
+      0.004528455290111994
+    ]
+  },
+  "minute_source_sha256": {
+    "BTCUSD_bitstamp_1min_2012.csv.gz": "82463536224f4f9e68bc7ea9146806bba74f8ec88c8870bdf8a3909407bf3471",
+    "BTCUSD_bitstamp_1min_2013.csv.gz": "432471ba212041fedae0edeceffc18b71eb3cdfd60b2a75a59dd92a2de2e3b60",
+    "BTCUSD_bitstamp_1min_2014.csv.gz": "73050e76f337b5dcb6f9580cc02be81847198a2e34a22e94128cbe42ffcbf6e0",
+    "BTCUSD_bitstamp_1min_2015.csv.gz": "e5b3cc33ea278777052e7ca405eb7d937571df40dd48fe9fd2ae46e69699b8c3",
+    "BTCUSD_bitstamp_1min_2016.csv.gz": "c8cd9b559355101b5c7d17d55e6334c9c243c022efadb692356f4fb2693d7335",
+    "BTCUSD_bitstamp_1min_2017.csv.gz": "4c215e549bc5898ef52f299332baf65753384ffa19bd0163ec3b8a3eb3927c5e",
+    "BTCUSD_bitstamp_1min_2018.csv.gz": "5d545a64fe6358f7fad25c60086f91753318c8cff5c213f6dee929efc8eec822",
+    "BTCUSD_bitstamp_1min_2019.csv.gz": "0398e6c1e3989710b5354a32f1da76c6db47cc965e6c0d34a40578f799665e8c",
+    "BTCUSD_bitstamp_1min_2020.csv.gz": "cf00dea50649de3d314e5884b86a36a9744ad8272f0825db0aa7f13389b5c532",
+    "BTCUSD_bitstamp_1min_2021.csv.gz": "3e0a3d9f13ac913e0de20cc0d67e2104c434bb202e045a2638a59395928a2e70"
+  },
+  "monitor_n": 17520,
+  "months": 24,
+  "numpy": "2.3.5",
+  "predictions_content_sha256": "2da6fd724212e8b16b42a225a3720c09cfcdc70c2570c54e8215a16fe4d354fa",
+  "protocol": "6c09676ed646bbea4d3177e5d34105d7b10a1c57",
+  "scores": {
+    "anchor8": {
+      "ba": 0.5472067023846569,
+      "ba_covered": 0.5472067023846569,
+      "ba_target_volume_positive": 0.5472392598998193,
+      "brier": 0.2474499700045292,
+      "ci95": [
+        0.5378514399133986,
+        0.5570626271031347
+      ]
+    },
+    "constant": {
+      "ba": 0.5,
+      "ba_covered": 0.5,
+      "ba_target_volume_positive": 0.5,
+      "brier": 0.2498735874156656,
+      "ci95": [
+        0.5,
+        0.5
+      ]
+    },
+    "couple10min": {
+      "ba": 0.5488909597023505,
+      "ba_covered": 0.5488909597023505,
+      "ba_target_volume_positive": 0.5489233944619047,
+      "brier": 0.2470968952183763,
+      "ci95": [
+        0.5399162500541245,
+        0.5587256554709366
+      ]
+    },
+    "couple_all": {
+      "ba": 0.5487027755105032,
+      "ba_covered": 0.5487027755105032,
+      "ba_target_volume_positive": 0.5487345623932371,
+      "brier": 0.24707654119608247,
+      "ci95": [
+        0.5396456640116333,
+        0.558744732703754
+      ]
+    },
+    "price_only": {
+      "ba": 0.5489390764973074,
+      "ba_covered": 0.5489390764973074,
+      "ba_target_volume_positive": 0.5489714907975938,
+      "brier": 0.2466500317423315,
+      "ci95": [
+        0.5399888875298371,
+        0.5582679611327237
+      ]
+    },
+    "ridge20": {
+      "ba": 0.5313040397207826,
+      "ba_covered": 0.5313040397207826,
+      "ba_target_volume_positive": 0.5313352810230363,
+      "brier": 0.24923085656344537,
+      "ci95": [
+        0.5234806737241611,
+        0.5393033016144166
+      ]
+    },
+    "rotated_volume": {
+      "ba": 0.5477193766978674,
+      "ba_covered": 0.5477193766978674,
+      "ba_target_volume_positive": 0.5477519614920539,
+      "brier": 0.24709828103447884,
+      "ci95": [
+        0.5381561998393753,
+        0.5578885710759003
+      ]
+    }
+  },
+  "source_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "train_n": 60779,
+  "train_prior": 0.511097583046776
+}
