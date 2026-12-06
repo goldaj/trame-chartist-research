@@ -59,6 +59,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [84 POLAR](experiments/20261206_s3r_exotic_polar/REPORT.md) : 55,601 % ; pas d’effet fiable d’une polarité relative.
 - [85 SILENCE](experiments/20261206_s3r_exotic_silence/REPORT.md) : 55,644 % ; l’ordre réel bat sa permutation sans dépasser CUT.
 - [86 ABSORPTION](experiments/20261206_s3r_exotic_absorption/REPORT.md) : 55,656 % ; le volume sur les minutes plates ne bat pas le décalage.
+- [87 SWITCHBOARD](experiments/20261206_s3r_exotic_switchboard/REPORT.md) : 55,609 % ; transitions prix-volume sans progrès sur le socle additif.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
