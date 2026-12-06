@@ -11,6 +11,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [06 PULSE-D1](experiments/20261206_s3r_d1_pulse/REPORT.md) : 53,65 % contre 53,53 % en six heures ; frugal 53,72 %, gain non établi.
 - [07 ECHO-D1](experiments/20261206_s3r_d1_echo/REPORT.md) : 53,40 % ; pas d’avantage sur le produit directionnel quotidien.
 - [08 STREAK](experiments/20261206_s3r_d1_streak/REPORT.md) : 53,60 % ; l’ordre des épisodes ne bat pas le témoin permuté.
+- [09 MASS](experiments/20261206_s3r_d1_mass/REPORT.md) : 53,43 % ; le meilleur 53,98 % vient du témoin redistribué.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
