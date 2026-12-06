@@ -45,6 +45,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [40 TAIL-D1](experiments/20261206_s3r_d1_tail/REPORT.md) : restauration frugale à 53,14 % après censure à 51,17 %, sous TWIN 54,52 %.
 - [41 LASTPRINT-D1](experiments/20261206_s3r_d1_lastprint/REPORT.md) : 52,83 % avec la médiane de clôture contre 54,52 % pour TWIN.
 - [42 SILLS](experiments/20261206_s3r_d1_sills/REPORT.md) : 53,35 % pour la cassure du territoire de la veille contre 54,52 % pour TWIN.
+- [43 ENVELOPE](experiments/20261206_s3r_d1_envelope/REPORT.md) : 54,00 % pour les bornes horaires natives, contre 54,52 % pour TWIN.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
