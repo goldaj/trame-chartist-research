@@ -22,6 +22,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [17 TWIN-CHECK](experiments/20261206_s3r_d1_twin_check/REPORT.md) : 54,52 % reproduits ; bat les rangs retardés mais pas COMPASS-D1 avec certitude.
 - [18 RELAY](experiments/20261206_s3r_d1_relay/REPORT.md) : 53,41 % ; la persistance du volume n’améliore pas la direction.
 - [19 KNOTDAY](experiments/20261206_s3r_d1_knotday/REPORT.md) : 54,17 % ; les fermetures imbriquées ne battent pas leurs témoins ni TWIN additif.
+- [20 LEDGER-PLUS](experiments/20261206_s3r_d1_ledger_plus/REPORT.md) : 132 vecteurs, 68 directions distinctes; aucun gain simultané face à COMPASS-D1 ou TWIN additif.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
