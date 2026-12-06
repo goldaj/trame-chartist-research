@@ -135,6 +135,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [122 PERSISTENCE](experiments/20261206_s3r_exotic_persistence_check/REPORT.md) : le contraste plein–censuré depuis la vraie clôture passe de +3,57 (à 5 min) à +1,37 point (à 60 min).
 - [123 OCCUPANCY](experiments/20261206_s3r_exotic_occupancy/REPORT.md) : 55,6530 % après ajout des durées de séjour, sous CUT 55,7143 %.
 - [124 VOLSEASON](experiments/20261206_s3r_exotic_volseason/REPORT.md) : 55,5405 % avec le volume conditionné aux signes horaires, sous CUT 55,7143 % et les témoins.
+- [125 SPLINEGATE](experiments/20261206_s3r_exotic_splinegate/REPORT.md) : plus de pentes sur CUT donne 55,5980 %, sous 55,7143 % et au niveau de la duplication linéaire appariée.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
