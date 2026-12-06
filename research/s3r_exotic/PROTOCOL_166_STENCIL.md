@@ -1,0 +1,5 @@
+# H1-166 STENCIL · Tampons à mémoire en loi de puissance
+
+Sur les 20 rendements horaires connus, normaliser par leur amplitude absolue moyenne. Quatre champs : moyenne pondérée des rendements normalisés, poids (1+âge)^(−a), a dans {.25,.5,1,2}, âge zéro pour le plus récent. Si l'amplitude est nulle produire zéro. Témoins : reconstruire pour chaque noyau une exponentielle discrète sur 20 points avec le même âge moyen (dichotomie fixée) ; et poids en loi de puissance sur rendements tournés de sept. CUT constitue la référence. Fixture : deux chocs de même amplitude à des dates différentes ; noyaux exponentiels et loi de puissance de même âge mais non identiques ; mutation future et changement d'échelle.
+
+Même horloge Bitstamp, manifeste H1/M1 et 43 800 origines 2017–21 ; reconstruction CUT exacte, Ridge .1, cinq plis annuels croissants avec embargo 20 h, mêmes seuils, aucune abstention. Brier et BA, 2 000 blocs mensuels appariés (20261206), borne .05/3 et au moins 4/5 plis devant chaque comparatif. Sorties négatives publiées, aucune réserve ni détail individuel.
