@@ -15,7 +15,7 @@ DR8 vs signe courant : +0,16 pp, IC apparié [−0,56 ; +0,89] pp. DR8 vs Ridge 
 
 **Cohorte causale.** 60 779 TRAIN et 17 520 MONITOR (24 mois), toutes cibles horaires observables. Trois plats sur MONITOR, un seul cas MONITOR avec volume cible nul, 74 sur TRAIN. Pour DR8, écarter après coup ce cas MONITOR change le point de −0,0025 pp; le nouveau panel complet n'est pas le panel échantillonné historique. H1 était le seul horizon primaire. Aucune cible 2022–26 calculée.
 
-**Reproduction.** Depuis la racine, avec le fichier épinglé du [manifeste](../../research/s3r_btc/README.md) dans `input/`, Python 3.12.16 et NumPy 2.3.5 :
+**Reproduction.** Depuis la racine, avec le fichier épinglé du [manifeste](../../../research/s3r_btc/README.md) dans `input/`, Python 3.12.16 et NumPy 2.3.5 :
 
 ```sh
 OPENBLAS_NUM_THREADS=1 python -m research.s3r_exotic.dr8 --out exotic01 --check-only
