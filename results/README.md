@@ -168,6 +168,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [136 TAKERFLOW-H1](experiments/20261206_s3r_exotic_takerflow_h1/REPORT.md) : le flux initiateur Binance donne 55,6735 % contre 55,7143 % pour CUT.
 - [137 DOUBLEMARK-H1](experiments/20261206_s3r_exotic_doublemark/REPORT.md) : le mélange des labels Bitstamp et Binance donne 55,6323 % contre 55,7143 % pour CUT.
 - [138 COTRAIN-H1](experiments/20261206_s3r_exotic_cotrain/REPORT.md) : deux courbes à TRAIN donnent 54,9859 % contre 55,0115 % pour la même grammaire sur Bitstamp.
+- [139 BINANCEMARK-H1](experiments/20261206_s3r_exotic_binancemark/REPORT.md) : à Binance, l'écart plein–censuré passe de +1,13 à −0,66 point si seul le départ est lissé.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
