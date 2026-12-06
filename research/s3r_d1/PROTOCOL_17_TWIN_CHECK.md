@@ -1,0 +1,7 @@
+# D1-17 · TWIN-CHECK
+
+Diagnostic exploratoire : l'additif TWIN a gagné 1 point brut contre COMPASS-D1. Tester si l'écart tient spécifiquement au rang actuel de l'amplitude et du volume, sans prétendre à une validation indépendante (même cohorte Bitstamp des 1 826 clôtures cibles 2017–21, cinq plis annuels, embargo 20 jours, Ridge et seuil de prévalence TRAIN; 2022–26 fermées).
+
+Candidat primaire : additif TWIN strictement identique, avec COMPASS-D1 + rang d'amplitude u, net relatif, rang de volume v et drapeau. Témoin continu : mêmes deux quantités positives, remplacer chacun des rangs par (valeur du jour − médiane des cinq précédentes) / (valeur du jour + cette médiane), 0 si dénominateur nul, règles de volume et drapeau identiques à TWIN. Témoin retardé : rangs u et v calculés pour t−2 depuis leurs cinq références antérieures, conserver le net relatif au jour t, drapeau de disponibilité du rang retardé. Prix seul et volume seul hérités de TWIN, pas de réoptimisation.
+
+BA/Brier et 2 000 tirages mensuels appariés, graine 20261206. Demander une borne BA unilatérale strictement positive (0,05/3), et quatre années en faveur de TWIN additif contre COMPASS-D1, continu et retardé. Vérifier la prédiction de l’additif octet pour octet par rapport au cycle 16 en local, fixtures de causalité et de rang, échelle et futur, replay exact. Publier code, agrégats, provenance et empreintes. L'objectif 70 % requiert validation indépendante.
