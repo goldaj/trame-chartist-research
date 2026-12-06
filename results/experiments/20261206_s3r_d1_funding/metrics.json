@@ -1,0 +1,522 @@
+{
+  "adjustable": {
+    "n": 365,
+    "paired_month": {
+      "additive": {
+        "ci95": [
+          -0.04606376891880011,
+          0.020797995711822826
+        ],
+        "delta": -0.01350417592982045,
+        "lower_corrected": -0.04830239447612299
+      },
+      "delayed": {
+        "ci95": [
+          -0.017368960200726227,
+          0.05226483570325132
+        ],
+        "delta": 0.0196629213483146,
+        "lower_corrected": -0.02007328434376089
+      },
+      "market": {
+        "ci95": [
+          0.002775674150629526,
+          0.046949306373215004
+        ],
+        "delta": 0.02501051493120221,
+        "lower_corrected": 0.0014341372058264037
+      }
+    },
+    "scores": {
+      "additive": {
+        "ba": 0.5569759057862165,
+        "brier": 0.2499109546486081,
+        "ci95": [
+          0.5178149017558548,
+          0.5962166670081167
+        ]
+      },
+      "constant": {
+        "ba": 0.5,
+        "brier": 0.2506509682124814,
+        "ci95": [
+          0.5,
+          0.5
+        ]
+      },
+      "delayed": {
+        "ba": 0.5238088085080814,
+        "brier": 0.25027721021699234,
+        "ci95": [
+          0.4897240903064494,
+          0.5586902007978721
+        ]
+      },
+      "funding": {
+        "ba": 0.543471729856396,
+        "brier": 0.2502116883349975,
+        "ci95": [
+          0.5082742966477997,
+          0.5785861335083413
+        ]
+      },
+      "market": {
+        "ba": 0.5184612149251938,
+        "brier": 0.2514814294913507,
+        "ci95": [
+          0.48452431398630386,
+          0.5514153304628063
+        ]
+      }
+    }
+  },
+  "folds": {
+    "2017": {
+      "last_calibration_label": null,
+      "matched_test_n": 0,
+      "matched_training_n": 0,
+      "n": 365,
+      "prior": 0.538375350140056,
+      "scores": {
+        "additive": {
+          "ba": 0.555066010711172,
+          "brier": 0.24251650983268772
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.2442181492527174
+        },
+        "delayed": {
+          "ba": 0.555066010711172,
+          "brier": 0.24251650983268772
+        },
+        "funding": {
+          "ba": 0.555066010711172,
+          "brier": 0.24251650983268772
+        },
+        "market": {
+          "ba": 0.555066010711172,
+          "brier": 0.24251650983268772
+        }
+      },
+      "train_n": 0
+    },
+    "2018": {
+      "last_calibration_label": 1512950400,
+      "matched_test_n": 0,
+      "matched_training_n": 0,
+      "n": 365,
+      "prior": 0.5506976744186046,
+      "scores": {
+        "additive": {
+          "ba": 0.4991741741741742,
+          "brier": 0.25369012519989426
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.25326474288212064
+        },
+        "delayed": {
+          "ba": 0.4991741741741742,
+          "brier": 0.25369012519989426
+        },
+        "funding": {
+          "ba": 0.4991741741741742,
+          "brier": 0.25369012519989426
+        },
+        "market": {
+          "ba": 0.4991741741741742,
+          "brier": 0.25369012519989426
+        }
+      },
+      "train_n": 345
+    },
+    "2019": {
+      "last_calibration_label": 1544486400,
+      "matched_test_n": 0,
+      "matched_training_n": 0,
+      "n": 365,
+      "prior": 0.5407554671968191,
+      "scores": {
+        "additive": {
+          "ba": 0.5250030051688905,
+          "brier": 0.24931668919350014
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.25043276114981444
+        },
+        "delayed": {
+          "ba": 0.5250030051688905,
+          "brier": 0.24931668919350014
+        },
+        "funding": {
+          "ba": 0.5250030051688905,
+          "brier": 0.24931668919350014
+        },
+        "market": {
+          "ba": 0.5250030051688905,
+          "brier": 0.24931668919350014
+        }
+      },
+      "train_n": 710
+    },
+    "2020": {
+      "last_calibration_label": 1576022400,
+      "matched_test_n": 337,
+      "matched_training_n": 0,
+      "n": 366,
+      "prior": 0.5385416666666667,
+      "scores": {
+        "additive": {
+          "ba": 0.5665188809050603,
+          "brier": 0.24325712780322326
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24558837445924409
+        },
+        "delayed": {
+          "ba": 0.5665188809050603,
+          "brier": 0.24325712780322326
+        },
+        "funding": {
+          "ba": 0.5665188809050603,
+          "brier": 0.24325712780322326
+        },
+        "market": {
+          "ba": 0.5665188809050603,
+          "brier": 0.24325712780322326
+        }
+      },
+      "train_n": 1075
+    },
+    "2021": {
+      "last_calibration_label": 1607644800,
+      "matched_test_n": 365,
+      "matched_training_n": 317,
+      "n": 365,
+      "prior": 0.5406654343807763,
+      "scores": {
+        "additive": {
+          "ba": 0.5569759057862165,
+          "brier": 0.2499109546486081
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.2506509682124814
+        },
+        "delayed": {
+          "ba": 0.5238088085080814,
+          "brier": 0.25027721021699234
+        },
+        "funding": {
+          "ba": 0.543471729856396,
+          "brier": 0.2502116883349975
+        },
+        "market": {
+          "ba": 0.5184612149251938,
+          "brier": 0.2514814294913507
+        }
+      },
+      "train_n": 1441
+    }
+  },
+  "implementation_sha256": "4e51a36682fd3f8dec73a07f77a93aca5aa8976f75fe4529d41a01f373f245d9",
+  "n_eligible": 702,
+  "numpy": "2.3.5",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "additive": {
+        "ci95": [
+          -0.009284105240455743,
+          0.0039991060826977416
+        ],
+        "delta": -0.0026277078061324177,
+        "lower_corrected": -0.009864156888129557
+      },
+      "delayed": {
+        "ci95": [
+          -0.0029975792212885988,
+          0.011379331058683597
+        ],
+        "delta": 0.004151838671411667,
+        "lower_corrected": -0.003647091140675174
+      },
+      "market": {
+        "ci95": [
+          0.0008410429891753168,
+          0.01035817463728231
+        ],
+        "delta": 0.00516913266937713,
+        "lower_corrected": 0.0005301904774538901
+      }
+    },
+    "passes": false,
+    "scores": {
+      "additive": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "ci95": [
+          0.5239294028203714,
+          0.565561694246448
+        ]
+      },
+      "constant": {
+        "ba": 0.5,
+        "brier": 0.2488292233836458,
+        "ci95": [
+          0.5,
+          0.5
+        ]
+      },
+      "delayed": {
+        "ba": 0.5384260784462795,
+        "brier": 0.2478090382517535,
+        "ci95": [
+          0.5172672299786182,
+          0.5585443234196664
+        ]
+      },
+      "funding": {
+        "ba": 0.5425779171176912,
+        "brier": 0.2477959410519024,
+        "ci95": [
+          0.521077981864085,
+          0.5627550777511188
+        ]
+      },
+      "market": {
+        "ba": 0.5374087844483141,
+        "brier": 0.2480497502096619,
+        "ci95": [
+          0.5163100402011517,
+          0.5575571025908896
+        ]
+      }
+    },
+    "years_positive": {
+      "additive": 0,
+      "delayed": 1,
+      "market": 1
+    }
+  },
+  "predictions_content_sha256": "92e7a7db01f6865ceb5c3c2e00aecbd4dd9ccb80b3fa08fd107c32733b796678",
+  "protocol": "9b7f10f0df7c9b9ad94c8e9338a68a60cee9fab3",
+  "source_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "sources": {
+    "complete_days": 731,
+    "months": {
+      "2019-10": {
+        "bytes": 0,
+        "status": 404,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2019-10.zip"
+      },
+      "2019-11": {
+        "bytes": 0,
+        "status": 404,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2019-11.zip"
+      },
+      "2019-12": {
+        "bytes": 0,
+        "status": 404,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2019-12.zip"
+      },
+      "2020-01": {
+        "bytes": 923,
+        "invalid": 0,
+        "n": 93,
+        "sha256": "7f81b2f3694d13779e7e896b69d60cd61e9444d7b9f9e90df761935e1c1b76e2",
+        "status": 200,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2020-01.zip"
+      },
+      "2020-02": {
+        "bytes": 983,
+        "invalid": 0,
+        "n": 87,
+        "sha256": "6599466d108d120c64a078824326c063ed2d4335b3292e52c5e572f79166533a",
+        "status": 200,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2020-02.zip"
+      },
+      "2020-03": {
+        "bytes": 1026,
+        "invalid": 0,
+        "n": 93,
+        "sha256": "eee845fde6336e29d25889563cba3d2cff2d4d640e51fb1f82ae9b28cedaee77",
+        "status": 200,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2020-03.zip"
+      },
+      "2020-04": {
+        "bytes": 965,
+        "invalid": 0,
+        "n": 90,
+        "sha256": "d009ce034d08c3dcf3e7f874b0f8b0ec76ba507bc6bb4e007e541df537bafbce",
+        "status": 200,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2020-04.zip"
+      },
+      "2020-05": {
+        "bytes": 937,
+        "invalid": 0,
+        "n": 93,
+        "sha256": "3f2b56dd6b9a42457009bb367d0adadd3cf7e2216cd325172d0089e3883125a8",
+        "status": 200,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2020-05.zip"
+      },
+      "2020-06": {
+        "bytes": 889,
+        "invalid": 0,
+        "n": 90,
+        "sha256": "30b3470ff98576578973d75e3c157a5cbf1778b11e4c26b4b4ff70a3cbb348ec",
+        "status": 200,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2020-06.zip"
+      },
+      "2020-07": {
+        "bytes": 810,
+        "invalid": 0,
+        "n": 93,
+        "sha256": "18dae7b11075fc0fba79ad47df46683415cba5d027caa69c66bc2a5c9d9b459a",
+        "status": 200,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2020-07.zip"
+      },
+      "2020-08": {
+        "bytes": 952,
+        "invalid": 0,
+        "n": 93,
+        "sha256": "e6f6d1749f674c85d4766e0eb36af6ea40d91a0674234d30df80eb9876b094e3",
+        "status": 200,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2020-08.zip"
+      },
+      "2020-09": {
+        "bytes": 936,
+        "invalid": 0,
+        "n": 90,
+        "sha256": "7ae9a3b6afb2dc06e46080582908ec8c27063b707a14c7f1e679dc991ff48032",
+        "status": 200,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2020-09.zip"
+      },
+      "2020-10": {
+        "bytes": 926,
+        "invalid": 0,
+        "n": 93,
+        "sha256": "4c55b191c101f39c7fb193a6529665dd9e83302ca21876521e4c93b3902e9fb1",
+        "status": 200,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2020-10.zip"
+      },
+      "2020-11": {
+        "bytes": 952,
+        "invalid": 0,
+        "n": 90,
+        "sha256": "676356a2d075caa51b4f8ada026e9430dc320ffd23d2343b13b7aa25324ed6d1",
+        "status": 200,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2020-11.zip"
+      },
+      "2020-12": {
+        "bytes": 950,
+        "invalid": 0,
+        "n": 93,
+        "sha256": "d7390f90edf54cc4ad9bbe78e2f6b291ae06ad9539f591a2d0fce445873bbd63",
+        "status": 200,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2020-12.zip"
+      },
+      "2021-01": {
+        "bytes": 1079,
+        "invalid": 0,
+        "n": 93,
+        "sha256": "cff916dc4b638ec3de97828e8911cd91cf7d7a3d0836ec0175869c374e66823d",
+        "status": 200,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2021-01.zip"
+      },
+      "2021-02": {
+        "bytes": 1054,
+        "invalid": 0,
+        "n": 84,
+        "sha256": "819a7b107443686adb313fc5fc223302a29f3981e1d1bd9828ad0ade65a8a8af",
+        "status": 200,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2021-02.zip"
+      },
+      "2021-03": {
+        "bytes": 1016,
+        "invalid": 0,
+        "n": 93,
+        "sha256": "2125fd300848938c7b992b8f7b7b5007d5b277a4ff1ebda7da083b40242729da",
+        "status": 200,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2021-03.zip"
+      },
+      "2021-04": {
+        "bytes": 1012,
+        "invalid": 0,
+        "n": 90,
+        "sha256": "9cd888e3b0a1954813d0062c2e60426fdc8e34a7f258f6838371ec67f535b028",
+        "status": 200,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2021-04.zip"
+      },
+      "2021-05": {
+        "bytes": 1058,
+        "invalid": 0,
+        "n": 93,
+        "sha256": "ed934afb9cf84df6ecae742e755147333a84244836a66b51523abc66dd5f63af",
+        "status": 200,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2021-05.zip"
+      },
+      "2021-06": {
+        "bytes": 981,
+        "invalid": 0,
+        "n": 90,
+        "sha256": "7b8d9bfb8816636b800764dafb2aa2307d19166c695bfa245adbf7d01d61f766",
+        "status": 200,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2021-06.zip"
+      },
+      "2021-07": {
+        "bytes": 1071,
+        "invalid": 0,
+        "n": 93,
+        "sha256": "8ab3df641d3bcf40527491f8e26d046ad2b662d1950ead9555ad32975571b7fe",
+        "status": 200,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2021-07.zip"
+      },
+      "2021-08": {
+        "bytes": 879,
+        "invalid": 0,
+        "n": 93,
+        "sha256": "7eb681cc45b94176f4b9192a62c3a1925d79031ba001cea2d8dec6ff6e5b9c35",
+        "status": 200,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2021-08.zip"
+      },
+      "2021-09": {
+        "bytes": 926,
+        "invalid": 0,
+        "n": 90,
+        "sha256": "03f25a7c25eef18d5f5b5b7bb0b664cab7a210b409f37e95a54e141808a0752d",
+        "status": 200,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2021-09.zip"
+      },
+      "2021-10": {
+        "bytes": 1049,
+        "invalid": 0,
+        "n": 93,
+        "sha256": "f25820d6add687addbca3ef43bee58f70853a6da53832a0c1bc22d00dc8ec64a",
+        "status": 200,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2021-10.zip"
+      },
+      "2021-11": {
+        "bytes": 1017,
+        "invalid": 0,
+        "n": 90,
+        "sha256": "e2e6b2d7218607e7e4a38137d50f553c2cfb901275c19edf567024c1cc6de85f",
+        "status": 200,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2021-11.zip"
+      },
+      "2021-12": {
+        "bytes": 913,
+        "invalid": 0,
+        "n": 93,
+        "sha256": "bf3ce484faf41d7dccfd38c5cc3d8de34d8297df30ab10784e874cc10fd1b310",
+        "status": 200,
+        "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2021-12.zip"
+      }
+    },
+    "settlements": 2193
+  },
+  "upstream_content_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b"
+}
