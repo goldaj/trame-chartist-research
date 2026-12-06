@@ -79,6 +79,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [94 HURDLE](experiments/20261206_s3r_exotic_hurdle/REPORT.md) : 55,671 % ; la factorisation mouvement × hausse ne dépasse pas CUT.
 - [95 BIFURCATE](experiments/20261206_s3r_exotic_bifurcate/REPORT.md) : 55,681 % ; séparer les tailles n’améliore pas la cible directionnelle.
 - [96 RIDGEFORM](experiments/20261206_s3r_exotic_ridgeform/REPORT.md) : 55,627 % ; l’ordre des courbures n’améliore pas le sens.
+- [97 HARMONIC](experiments/20261206_s3r_exotic_harmonic/REPORT.md) : 55,677 % ; la concordance entre heures ne fait pas mieux que CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
