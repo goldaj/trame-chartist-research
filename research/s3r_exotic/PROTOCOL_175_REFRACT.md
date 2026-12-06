@@ -1,0 +1,5 @@
+# H1-175 · REFRACT : vocabulaire du désaccord de deux regards
+
+Reprendre la prévision CUT et celle de CENSOR H1-115 min5, émises à la même origine sans lire de résultat futur. Marges signées au seuil commun ×10. Quatre champs : marge CUT, différence de marges, différence × indicateur de signes de décision différents, indicateur de désaccord seul. Témoins : termes simples de niveau (marge CUT, différence, carrés des deux) et même vocabulaire avec le différentiel et le désaccord observés 24 h avant (marge CUT actuelle conservée). Toutes variantes sur couverture d'horloge exacte commune. Référence CUT. Fixture de marges égales en absolu et signes opposés, trou et mutation future.
+
+CUT gelé, 43 800 origines Bitstamp H1 2017–21 ; overlay résiduel mensuel demi-correction Ridge .1, 720 TRAIN appariés min et embargo 20 h. Repli CUT. BA/Brier et 2 000 blocs mensuels appariés (20261206), borne .05/3 et 4/5 plis contre les trois comparatifs. Replay identique, publie agrégats, ni réserve ni ordre.
