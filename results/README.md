@@ -174,6 +174,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [139 BINANCEMARK-H1](experiments/20261206_s3r_exotic_binancemark/REPORT.md) : à Binance, l'écart plein–censuré passe de +1,13 à −0,66 point si seul le départ est lissé.
 - [140 MINUTEPAIR](experiments/20261206_s3r_exotic_minutepair/REPORT.md) : sur 1 778 heures ajustables, 55,94 % contre CUT 56,24 % ; écart minute Binance sans gain établi.
 - [141 DISCORDGATE](experiments/20261206_s3r_exotic_discordgate/REPORT.md) : 55,731 % vs 55,714 %, ni gain au-dessus de CUT ni amélioration sur le témoin décalé.
+- [142 DIEDRE](experiments/20261206_s3r_exotic_diedre/REPORT.md) : le token non commutatif distingue l'ordre en fixture ; 55,67 % sur BTC contre 55,71 % pour CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
