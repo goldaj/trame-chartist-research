@@ -34,6 +34,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [71 GLASS](experiments/20261206_s3r_exotic_glass/REPORT.md) : avantage Brier rétrospectif léger de CAIRN original face à CUT, mais pas de gain directionnel ; rééquilibrage non concluant.
 - [72 RETURN](experiments/20261206_s3r_exotic_return/REPORT.md) : 55,724 %, sous le témoin à trajectoire retournée (55,751 %), sans gain attribué face à CUT.
 - [73 TERRACE](experiments/20261206_s3r_exotic_terrace/REPORT.md) : 55,66 % ; les plages haut–bas véritables font moins bien que les témoins à plages modifiées.
+- [74 WALSH](experiments/20261206_s3r_exotic_walsh/REPORT.md) : 55,51 % à 16 composantes, 55,58 % à quatre et 55,17 % en version reconstructible.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
