@@ -87,6 +87,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [82 LEDGER80](experiments/20261206_s3r_d1_ledger80/REPORT.md) : 196 vecteurs, 106 décisions distinctes ; aucun gain simultané face à TWIN.
 - [83 SILENTDAY](experiments/20261206_s3r_d1_silentday/REPORT.md) : le modèle prévoit mieux les impulsions de volume ; 53,80 % en direction, sous TWIN 54,52 %.
 - [84 ERRORMEMORY](experiments/20261206_s3r_d1_errormemory/REPORT.md) : 53,02 % contre 54,52 % ; les erreurs résolues récentes ne font pas mieux.
+- [85 GAPMORPH](experiments/20261206_s3r_d1_gapmorph/REPORT.md) : 54,11 % contre 54,52 % ; les trous entre impulsions n'améliorent pas la direction.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
