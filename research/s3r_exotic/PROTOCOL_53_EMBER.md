@@ -1,0 +1,7 @@
+# Cycle 53 · EMBER : quelle part du choc est encore présente ?
+
+Mêmes cinq plis BTC/USD Bitstamp H1 (2017–21 ; 43 800 origines), cible, seuil TRAIN, Ridge, embargo 20 h et raccord des archives M1 que CUSHION. Aucun accès aux cibles réservées. Conserver exactement le choix du choc aux échelles w=10,20,40 et la normalisation D de CUSHION. Soient f le choc signé /D, p la somme post-choc /D, a son âge /w. Garder f et a identiques dans tous les tests compacts. Primaire : troisième champ r=sign(f)*clip((f+p)/f,−1,2), zéro si f=0. Ce ratio vaut signe(f) sans récupération, zéro pour compensation exacte et change de signe si le recul dépasse le choc. Ne pas modifier PIVOT ni CUSHION.
+
+Témoins de même dimension : (f,a,p), (f,a,f+p), (f,a,f) comme duplication. Tous les bras emploient l'ancre, PIVOT entier et le masque M1 supplémentaire de CUSHION. Références ancre, PIVOT entier inchangés et CUSHION original à 15 champs. Brier et précision équilibrée annuels/regroupés, bootstrap mensuel apparié 2 000 graine 20261206. Gain du ratio attribué uniquement si les bornes unilatérales corrigées alpha 0,05/3 strictement positives contre les trois témoins de même taille et si le ratio bat (f,a,p) au moins quatre années sur cinq. Ne jamais présenter le meilleur comme indépendant ni changer les règles si aucun candidat ne passe. Pas de validation sur ces mêmes plis.
+
+Fixtures : compensation exacte, prolongement, dépassement et saturation du ratio ; orientation, âge inchangé et choc nul ; futur, masque M1 et parité exacte avec CUSHION pour les bras inchangés ; replay exact.
