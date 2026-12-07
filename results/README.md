@@ -273,6 +273,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [268 LEADSWAP](experiments/20261207_s3r_d1_leadswap/REPORT.md) : avance entre places 54,317 %, TWIN 54,521 %, la rotation fait mieux en brut.
 - [269 COMMONMISS](experiments/20261207_s3r_d1_commonmiss/REPORT.md) : 69 nouvelles corrections théoriques, plafond non causal 70,302 %, aucun 70 % prédictif.
 - [270 COLDVOTE](experiments/20261207_s3r_d1_coldvote/REPORT.md) : sélection causale 54,427 %, 4 corrections et 5 bonnes décisions perdues.
+- [271 KRAKENPAGE](experiments/20261207_s3r_d1_krakenpage/REPORT.md) : première page signée 2019 qualifiée, ~92,5 minutes, aucun fit.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
