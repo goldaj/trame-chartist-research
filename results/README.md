@@ -323,6 +323,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [313 NFCIVINTAGE](experiments/20261207_s3r_d1_nfcivintage/REPORT.md) : les deux exports millésimés répondent 503, aucun ajustement.
 - [314 BLOCKDAY](experiments/20261207_s3r_d1_blockday/REPORT.md) : blocs 54,698 %, témoin de même durée 54,970 %, TWIN 54,521 %, pas de gain établi.
 - [315 JOBREVISION](experiments/20261207_s3r_d1_jobrevision/REPORT.md) : trajectoire d’une observation emploi recoupée entre deux publications, aucun fit.
+- [316 ATTENTIONFLIP](experiments/20261207_s3r_d1_attentionflip/REPORT.md) : ratio de vues FR/EN divergent sur 6 changements parmi 13, aucun fit.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
