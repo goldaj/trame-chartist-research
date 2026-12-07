@@ -1,0 +1,3 @@
+# H1-264 FOOTCLOCK19 — premier semestre du rattrapage CFTC
+
+Étendre au 1er semestre de situation 2019 les contrôles D1-183/D1-187, 26 observations TFF Futures Only épinglées du contrat CME BTC 133741. Réutiliser le même cache, au plus une requête bornée par page absente, ne pas relancer un refus ni une indisponibilité ; exclure les dates non identiques, champs discordants, pieds ambigus et mentions correctives explicites. Décrire les délais entre situation et édition et les ruptures entre situations qualifiées. Comparer descriptivement à trois jours, pas de réindexation d'événements ni minute ni fit. Rejouer sans réseau avec fixtures de référence. Aucun accès prix 2022–26, aucun score ni donnée brute publiée.
