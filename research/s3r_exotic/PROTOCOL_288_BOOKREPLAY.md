@@ -1,0 +1,5 @@
+# H1-288 — BOOKREPLAY
+
+Comparer la première minute UTC du 1er juillet 2020 et 2021 à la fixture historique déjà qualifiée de juillet 2019. Même [replay public Tardis](https://docs.tardis.dev/api/http-api-reference) Bitstamp BTC/USD, offset 0, sliceSize 1, diff_order_book ; au plus deux requêtes, 2 Mio reçus et 8 Mio décompressés chacune, gzip, aucune redirection, clé, compte, frais ou relance. Arrêt après 403/429. Dates et coupures fixées à l'avance : secondes 10, 30, 50. Comptes uniquement : messages, snapshots, deltas avant snapshot, états valides, coupures comparables et coupures où une inclusion selon le timestamp natif fait différer prix ou tailles par rapport à la réception. Documenter les jours non qualifiés ; aucun contenu brut publié.
+
+Mêmes règles H1-285/286 pour schéma, captures, état et ambiguïtés. Maintenir les deux nouveaux jours indépendants comme échantillons techniques et pas comme validation statistique. Rejouer depuis le cache, aucune donnée BTC réservée ni modèle, cibles ou ordres.
