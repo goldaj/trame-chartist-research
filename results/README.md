@@ -151,6 +151,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [146 DENSITY](experiments/20261207_s3r_d1_density/REPORT.md) : les frais par transaction sous densité donnent 53,66 %, sous TWIN 54,52 %.
 - [147 DSTBRIDGE](experiments/20261207_s3r_d1_dstbridge/REPORT.md) : les fenêtres civiles donnent 54,61 % contre 54,52 % pour TWIN, écart non établi.
 - [148 AFTERRELEASE](experiments/20261207_s3r_d1_afterrelease/REPORT.md) : le parcours ancré aux publications GitHub donne 54,90 % contre 54,52 % pour TWIN, écart non établi.
+- [149 QUILT](experiments/20261207_s3r_d1_quilt/REPORT.md) : les coutures de rang prix-volume donnent 53,66 %, sous TWIN 54,52 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
