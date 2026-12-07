@@ -227,6 +227,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [222 MASONRY](experiments/20261207_s3r_d1_masonry/REPORT.md) : densité des niveaux occupés, 53,657 % contre TWIN 54,521 %, 355 décisions changées.
 - [223 CONFIRMATIONCLOCK](experiments/20261207_s3r_d1_confirmationclock/REPORT.md) : le fichier de latence horaire est versionné mais la disponibilité de ses agrégats n’est pas prouvée ; pas de fit.
 - [224 RELAYVOLUME](experiments/20261207_s3r_d1_relayvolume/REPORT.md) : cadence de volume de la veille, 52,775 % contre TWIN 54,521 %, 137 décisions changées.
+- [225 BREATHING](experiments/20261207_s3r_d1_breathing/REPORT.md) : cohérence multi-pas de la trajectoire, 53,521 % contre TWIN 54,521 %, 157 changements.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
