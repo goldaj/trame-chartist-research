@@ -1,0 +1,3 @@
+# D1-340 ECBTAPER17
+
+Sur les huit décisions de 2017 du calendrier D1-326, vérifier communiqué BCE anglais, date, taux MRO/MLF/dépôt, montant mensuel courant explicite et calendrier prospectif de l’APP. Distinguer annonce nouvelle de rappels ; ajouter le communiqué de décembre 2016 comme contrôle d’antériorité pour le passage à 60 Md€. Annoter séparément les changements explicites de la guidance sur les taux (plancher ou asymétrie baissière) ; pas d'inférence de surprise. Garde diagnostique J+2 UTC, jamais heure effective supposée. Lire seulement les sources BCE ; neuf pages au plus à 180 kio chacune, sans données de marché, sans fit. Conserver liens, empreintes et agrégats, exécuter deux fois, contrôler l'interprétation par lecture des passages pertinents.
