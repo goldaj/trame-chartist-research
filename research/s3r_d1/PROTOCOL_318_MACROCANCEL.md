@@ -1,0 +1,5 @@
+# D1-318 MACROCANCEL — front invisible dans un total arrondi
+
+Réconcilier deux lignes du [support de Pat Higgins, Fed d'Atlanta, octobre 2021](https://cabe.ca/wp-content/uploads/2021/10/TABE-Webinar-The-Atlanta-Feds-GDPNow-model-during-the-pandemic.pdf#page=6) (4 et 5 octobre, huit contributions, total GDPNow affiché à une décimale). Travailler en centièmes de point entiers. Comparer somme algébrique, somme des magnitudes, et 1−abs(net)/gross si gross positif ; marquer « aucun mouvement » si gross=0 et ne pas franchir un rollover trimestriel. Étudier une fixture de frontière de 0,50 point brut versus mouvement de total affiché, avec incertitude d'au plus 0,01 point sur chaque différence de composante (deux valeurs arrondies). Témoin d'annulation et témoin sans annulation.
+
+Pour une date de mise à jour uniquement, n'activer à titre conservateur qu'au premier cutoff D1 à minuit UTC après le lendemain 05:00 UTC ; vérifier la frontière, ne pas qualifier d'heure d'annonce H1. L'archive canonique testée par D1-310 reste écartée, et ces deux lignes ne justifient aucun fit ni fréquence d'événements. Relecture déterministe, aucun cours, modèle ou accès réserve.
