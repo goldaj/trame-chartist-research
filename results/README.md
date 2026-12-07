@@ -466,6 +466,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [285 BOOKTICK](experiments/20261207_s3r_exotic_booktick/REPORT.md) : 33 messages de carnet, une arrivée tardive à la coupure ; aucun fit.
 - [286 BOOKSTATE](experiments/20261207_s3r_exotic_bookstate/REPORT.md) : 31 états valides, meilleurs prix et tailles changent si on utilise l'heure exchange ; aucun fit.
 - [287 RECOIL](experiments/20261207_s3r_exotic_recoil/REPORT.md) : retour après l'extrême 55,649 %, sous CUT.
+- [288 BOOKREPLAY](experiments/20261207_s3r_exotic_bookreplay/REPORT.md) : prix/tailles différents à 6/8 coupures ; perte de l'état valide en 2021, aucun fit.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
