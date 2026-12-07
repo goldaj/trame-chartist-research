@@ -412,6 +412,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [258 CIVILSHIFT](experiments/20261207_s3r_exotic_civilshift/REPORT.md) : heures civiles et saison 55,669 % contre 55,714 % CUT ; les horaires d'hiver fixes font mieux.
 - [259 NEEDLE](experiments/20261207_s3r_exotic_needle/REPORT.md) : excursions autour d'une droite, 55,607 % contre 55,714 % CUT ; moyennes témoin devant.
 - [260 TRUSTCLOCK](experiments/20261207_s3r_exotic_trustclock/REPORT.md) : trois 8-K GBTC rapprochés, délai EDGAR qualifié comme hypothèse ; aucun backtest.
+- [261 REED](experiments/20261207_s3r_exotic_reed/REPORT.md) : douze accents aux phases 3/5/7, 55,689 % contre 55,714 % CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
