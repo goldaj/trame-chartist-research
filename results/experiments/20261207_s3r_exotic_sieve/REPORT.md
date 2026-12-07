@@ -1,0 +1,7 @@
+# H1-205 SIEVE-BLOCK : vérifier le sens sans chaque bloc local ne bat pas CUT
+
+**55,669 %** contre **55,714 %** (−0,045 point ; intervalle apparié [−0,186 ; +0,096] point) ; retrait espacé 55,609 %, série complète 55,731 % sans gain établi. Brier du candidat 0,245594 contre 0,245642 ; le témoin sans suppression fait un peu mieux (0,245560). Enlever un bloc ne bat donc ni CUT ni la règle plus simple.
+
+43 800 origines, dont 42 384 ajustables ; 1 090 décisions changent (2,49 % pondérées), 22 des 58 mois ajustables dépassent CUT. À distinguer du [tamis morphologique H1-145](../20261206_s3r_exotic_sieve/REPORT.md), inchangé. Ici on retire des heures uniquement d'une représentation de l'historique déjà observé ; le score ne démontre ni contrôle d'un événement historique ni comportement sur une cohorte indépendante.
+
+[Protocole avant score](../../../research/s3r_exotic/PROTOCOL_205_SIEVE.md) · [Code](../../../research/s3r_exotic/sieve_h1_205.py) · [Agrégats et empreintes](metrics.json). Deux exécutions identiques, fixtures causalité et trous OK. Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_exotic.sieve_h1_205 --out exotic205`. Réserves 2022–26 intactes.
