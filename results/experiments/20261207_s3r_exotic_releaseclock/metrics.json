@@ -1,0 +1,2492 @@
+{
+  "adjustable": {
+    "n": 1584,
+    "paired_month": {
+      "additive": {
+        "ci95": [
+          -0.001778046102359232,
+          0.013854550015389799
+        ],
+        "delta": 0.006288265306122476,
+        "lower_corrected": -0.002076861553817133
+      },
+      "fortnight": {
+        "ci95": [
+          -0.0024453275342198985,
+          0.013729333472943703
+        ],
+        "delta": 0.005663265306122489,
+        "lower_corrected": -0.003289442697046848
+      },
+      "week": {
+        "ci95": [
+          -0.0019493644319777486,
+          0.013252292691926041
+        ],
+        "delta": 0.005637755102040898,
+        "lower_corrected": -0.0025489721078776734
+      }
+    },
+    "scores": {
+      "additive": {
+        "ba": 0.5559948979591837,
+        "brier": 0.24503846602110013,
+        "ci95": [
+          0.5346394718516954,
+          0.5807018705855463
+        ]
+      },
+      "constant": {
+        "ba": 0.5,
+        "brier": 0.250088179408259,
+        "ci95": [
+          0.5,
+          0.5
+        ]
+      },
+      "fortnight": {
+        "ba": 0.5566198979591837,
+        "brier": 0.24503252670697057,
+        "ci95": [
+          0.534917479941278,
+          0.5819952335138721
+        ]
+      },
+      "releaseclock": {
+        "ba": 0.5622831632653061,
+        "brier": 0.24503955950790926,
+        "ci95": [
+          0.5401700164342865,
+          0.5867954060027409
+        ]
+      },
+      "week": {
+        "ba": 0.5566454081632652,
+        "brier": 0.24506367066686915,
+        "ci95": [
+          0.535235976395559,
+          0.5814345052981299
+        ]
+      }
+    }
+  },
+  "eligible_mass": 0.03946621331127286,
+  "folds": {
+    "2017-01": {
+      "last_calibration_label": null,
+      "matched_test_n": {
+        "fortnight": 72,
+        "releaseclock": 72,
+        "week": 72
+      },
+      "matched_training_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "n": 744,
+      "prior": 0.5074393108848865,
+      "scores": {
+        "additive": {
+          "ba": 0.5447096000871745,
+          "brier": 0.24552289223779564
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24951539336286158
+        },
+        "fortnight": {
+          "ba": 0.5447096000871745,
+          "brier": 0.24552289223779564
+        },
+        "releaseclock": {
+          "ba": 0.5447096000871745,
+          "brier": 0.24552289223779564
+        },
+        "week": {
+          "ba": 0.5447096000871745,
+          "brier": 0.24552289223779564
+        }
+      },
+      "train_n": 0
+    },
+    "2017-02": {
+      "last_calibration_label": 1485831600,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 72,
+        "releaseclock": 72,
+        "week": 72
+      },
+      "n": 672,
+      "prior": 0.5074393108848865,
+      "scores": {
+        "additive": {
+          "ba": 0.5083144368858654,
+          "brier": 0.2525859990443215
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24912542948583125
+        },
+        "fortnight": {
+          "ba": 0.5083144368858654,
+          "brier": 0.2525859990443215
+        },
+        "releaseclock": {
+          "ba": 0.5083144368858654,
+          "brier": 0.2525859990443215
+        },
+        "week": {
+          "ba": 0.5083144368858654,
+          "brier": 0.2525859990443215
+        }
+      },
+      "train_n": 724
+    },
+    "2017-03": {
+      "last_calibration_label": 1488250800,
+      "matched_test_n": {
+        "fortnight": 72,
+        "releaseclock": 72,
+        "week": 72
+      },
+      "matched_training_n": {
+        "fortnight": 72,
+        "releaseclock": 72,
+        "week": 72
+      },
+      "n": 744,
+      "prior": 0.5074393108848865,
+      "scores": {
+        "additive": {
+          "ba": 0.5178183398522381,
+          "brier": 0.24936300661517685
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24969537669072173
+        },
+        "fortnight": {
+          "ba": 0.5178183398522381,
+          "brier": 0.24936300661517685
+        },
+        "releaseclock": {
+          "ba": 0.5178183398522381,
+          "brier": 0.24936300661517685
+        },
+        "week": {
+          "ba": 0.5178183398522381,
+          "brier": 0.24936300661517685
+        }
+      },
+      "train_n": 1396
+    },
+    "2017-04": {
+      "last_calibration_label": 1490929200,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 72,
+        "week": 31
+      },
+      "matched_training_n": {
+        "fortnight": 144,
+        "releaseclock": 144,
+        "week": 144
+      },
+      "n": 720,
+      "prior": 0.5074393108848865,
+      "scores": {
+        "additive": {
+          "ba": 0.5464433971097724,
+          "brier": 0.24639531868960599
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.2492700827530374
+        },
+        "fortnight": {
+          "ba": 0.5464433971097724,
+          "brier": 0.24639531868960599
+        },
+        "releaseclock": {
+          "ba": 0.5476996785168077,
+          "brier": 0.2465116971976715
+        },
+        "week": {
+          "ba": 0.5448906020787165,
+          "brier": 0.24643082554507117
+        }
+      },
+      "train_n": 2140
+    },
+    "2017-05": {
+      "last_calibration_label": 1493521200,
+      "matched_test_n": {
+        "fortnight": 72,
+        "releaseclock": 0,
+        "week": 41
+      },
+      "matched_training_n": {
+        "fortnight": 144,
+        "releaseclock": 216,
+        "week": 155
+      },
+      "n": 744,
+      "prior": 0.5074393108848865,
+      "scores": {
+        "additive": {
+          "ba": 0.5236935584282418,
+          "brier": 0.2517489182226104
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.2491954230022213
+        },
+        "fortnight": {
+          "ba": 0.5248983777053503,
+          "brier": 0.2521442951579214
+        },
+        "releaseclock": {
+          "ba": 0.5236935584282418,
+          "brier": 0.2517489182226104
+        },
+        "week": {
+          "ba": 0.5236935584282418,
+          "brier": 0.25187241360026974
+        }
+      },
+      "train_n": 2860
+    },
+    "2017-06": {
+      "last_calibration_label": 1496199600,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 72,
+        "week": 72
+      },
+      "matched_training_n": {
+        "fortnight": 216,
+        "releaseclock": 216,
+        "week": 216
+      },
+      "n": 720,
+      "prior": 0.5074393108848865,
+      "scores": {
+        "additive": {
+          "ba": 0.5109987279327356,
+          "brier": 0.2501526566129341
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24951805978253358
+        },
+        "fortnight": {
+          "ba": 0.5109987279327356,
+          "brier": 0.2501526566129341
+        },
+        "releaseclock": {
+          "ba": 0.5167850826843722,
+          "brier": 0.2504575314686298
+        },
+        "week": {
+          "ba": 0.5139927399087835,
+          "brier": 0.25032196729874634
+        }
+      },
+      "train_n": 3604
+    },
+    "2017-07": {
+      "last_calibration_label": 1498791600,
+      "matched_test_n": {
+        "fortnight": 72,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 216,
+        "releaseclock": 288,
+        "week": 288
+      },
+      "n": 744,
+      "prior": 0.5074393108848865,
+      "scores": {
+        "additive": {
+          "ba": 0.5683500343667475,
+          "brier": 0.24597506419068557
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24979536742842184
+        },
+        "fortnight": {
+          "ba": 0.5683500343667475,
+          "brier": 0.24611337143705156
+        },
+        "releaseclock": {
+          "ba": 0.5683500343667475,
+          "brier": 0.24597506419068557
+        },
+        "week": {
+          "ba": 0.5683500343667475,
+          "brier": 0.24597506419068557
+        }
+      },
+      "train_n": 4324
+    },
+    "2017-08": {
+      "last_calibration_label": 1501470000,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 288,
+        "releaseclock": 288,
+        "week": 288
+      },
+      "n": 744,
+      "prior": 0.5074393108848865,
+      "scores": {
+        "additive": {
+          "ba": 0.5348981772972816,
+          "brier": 0.2486947768478176
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24947539706778152
+        },
+        "fortnight": {
+          "ba": 0.5348981772972816,
+          "brier": 0.2486947768478176
+        },
+        "releaseclock": {
+          "ba": 0.5348981772972816,
+          "brier": 0.2486947768478176
+        },
+        "week": {
+          "ba": 0.5348981772972816,
+          "brier": 0.2486947768478176
+        }
+      },
+      "train_n": 5068
+    },
+    "2017-09": {
+      "last_calibration_label": 1504148400,
+      "matched_test_n": {
+        "fortnight": 55,
+        "releaseclock": 144,
+        "week": 144
+      },
+      "matched_training_n": {
+        "fortnight": 288,
+        "releaseclock": 288,
+        "week": 288
+      },
+      "n": 720,
+      "prior": 0.5074393108848865,
+      "scores": {
+        "additive": {
+          "ba": 0.5415396488520161,
+          "brier": 0.2467712677339584
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24995201958415195
+        },
+        "fortnight": {
+          "ba": 0.5429095118657148,
+          "brier": 0.24678653813539028
+        },
+        "releaseclock": {
+          "ba": 0.5429095118657148,
+          "brier": 0.24670269601752867
+        },
+        "week": {
+          "ba": 0.5428323364846614,
+          "brier": 0.24657640749989393
+        }
+      },
+      "train_n": 5812
+    },
+    "2017-10": {
+      "last_calibration_label": 1506740400,
+      "matched_test_n": {
+        "fortnight": 89,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 323,
+        "releaseclock": 432,
+        "week": 432
+      },
+      "n": 744,
+      "prior": 0.5074393108848865,
+      "scores": {
+        "additive": {
+          "ba": 0.5599366327979898,
+          "brier": 0.24509218058803323
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24939540447762149
+        },
+        "fortnight": {
+          "ba": 0.5616519174041298,
+          "brier": 0.24511577092030662
+        },
+        "releaseclock": {
+          "ba": 0.5599366327979898,
+          "brier": 0.24509218058803323
+        },
+        "week": {
+          "ba": 0.5599366327979898,
+          "brier": 0.24509218058803323
+        }
+      },
+      "train_n": 6532
+    },
+    "2017-11": {
+      "last_calibration_label": 1509418800,
+      "matched_test_n": {
+        "fortnight": 72,
+        "releaseclock": 72,
+        "week": 72
+      },
+      "matched_training_n": {
+        "fortnight": 432,
+        "releaseclock": 432,
+        "week": 432
+      },
+      "n": 720,
+      "prior": 0.5074393108848865,
+      "scores": {
+        "additive": {
+          "ba": 0.541518460901039,
+          "brier": 0.2498132721262871
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.2492080884956633
+        },
+        "fortnight": {
+          "ba": 0.5402715781080215,
+          "brier": 0.24976075087270544
+        },
+        "releaseclock": {
+          "ba": 0.539024695315004,
+          "brier": 0.249638673283097
+        },
+        "week": {
+          "ba": 0.5399510627819166,
+          "brier": 0.24953681781368448
+        }
+      },
+      "train_n": 7276
+    },
+    "2017-12": {
+      "last_calibration_label": 1512010800,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 504,
+        "releaseclock": 504,
+        "week": 504
+      },
+      "n": 744,
+      "prior": 0.5074393108848865,
+      "scores": {
+        "additive": {
+          "ba": 0.543853661370436,
+          "brier": 0.2516149141513606
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24953539151040158
+        },
+        "fortnight": {
+          "ba": 0.543853661370436,
+          "brier": 0.2516149141513606
+        },
+        "releaseclock": {
+          "ba": 0.543853661370436,
+          "brier": 0.2516149141513606
+        },
+        "week": {
+          "ba": 0.543853661370436,
+          "brier": 0.2516149141513606
+        }
+      },
+      "train_n": 7996
+    },
+    "2018-01": {
+      "last_calibration_label": 1514689200,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 504,
+        "releaseclock": 504,
+        "week": 504
+      },
+      "n": 744,
+      "prior": 0.5139804343301186,
+      "scores": {
+        "additive": {
+          "ba": 0.537031683626272,
+          "brier": 0.2487949339320986
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.25004512529319733
+        },
+        "fortnight": {
+          "ba": 0.537031683626272,
+          "brier": 0.2487949339320986
+        },
+        "releaseclock": {
+          "ba": 0.537031683626272,
+          "brier": 0.2487949339320986
+        },
+        "week": {
+          "ba": 0.537031683626272,
+          "brier": 0.2487949339320986
+        }
+      },
+      "train_n": 8740
+    },
+    "2018-02": {
+      "last_calibration_label": 1517367600,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 58,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 504,
+        "releaseclock": 504,
+        "week": 504
+      },
+      "n": 672,
+      "prior": 0.5139804343301186,
+      "scores": {
+        "additive": {
+          "ba": 0.5293533749290982,
+          "brier": 0.2500023124520104
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24986258506000836
+        },
+        "fortnight": {
+          "ba": 0.5293533749290982,
+          "brier": 0.2500023124520104
+        },
+        "releaseclock": {
+          "ba": 0.5322603516732842,
+          "brier": 0.24975092716113506
+        },
+        "week": {
+          "ba": 0.5293533749290982,
+          "brier": 0.2500023124520104
+        }
+      },
+      "train_n": 9484
+    },
+    "2018-03": {
+      "last_calibration_label": 1519786800,
+      "matched_test_n": {
+        "fortnight": 72,
+        "releaseclock": 14,
+        "week": 72
+      },
+      "matched_training_n": {
+        "fortnight": 504,
+        "releaseclock": 542,
+        "week": 504
+      },
+      "n": 744,
+      "prior": 0.5139804343301186,
+      "scores": {
+        "additive": {
+          "ba": 0.5889773179466773,
+          "brier": 0.24459992380696857
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.25068401610935864
+        },
+        "fortnight": {
+          "ba": 0.5930615345657129,
+          "brier": 0.2447280588146662
+        },
+        "releaseclock": {
+          "ba": 0.5889773179466773,
+          "brier": 0.24459907926514993
+        },
+        "week": {
+          "ba": 0.5888832615852114,
+          "brier": 0.24456653753026997
+        }
+      },
+      "train_n": 10156
+    },
+    "2018-04": {
+      "last_calibration_label": 1522465200,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 576,
+        "releaseclock": 576,
+        "week": 576
+      },
+      "n": 720,
+      "prior": 0.5139804343301186,
+      "scores": {
+        "additive": {
+          "ba": 0.5611308729234021,
+          "brier": 0.24246007676533954
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.25015661800425293
+        },
+        "fortnight": {
+          "ba": 0.5611308729234021,
+          "brier": 0.24246007676533954
+        },
+        "releaseclock": {
+          "ba": 0.5611308729234021,
+          "brier": 0.24246007676533954
+        },
+        "week": {
+          "ba": 0.5611308729234021,
+          "brier": 0.24246007676533954
+        }
+      },
+      "train_n": 10900
+    },
+    "2018-05": {
+      "last_calibration_label": 1525057200,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 576,
+        "releaseclock": 576,
+        "week": 576
+      },
+      "n": 744,
+      "prior": 0.5139804343301186,
+      "scores": {
+        "additive": {
+          "ba": 0.5892531876138434,
+          "brier": 0.2427427651413685
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.25042094342035104
+        },
+        "fortnight": {
+          "ba": 0.5892531876138434,
+          "brier": 0.2427427651413685
+        },
+        "releaseclock": {
+          "ba": 0.5892531876138434,
+          "brier": 0.2427427651413685
+        },
+        "week": {
+          "ba": 0.5892531876138434,
+          "brier": 0.2427427651413685
+        }
+      },
+      "train_n": 11620
+    },
+    "2018-06": {
+      "last_calibration_label": 1527735600,
+      "matched_test_n": {
+        "fortnight": 29,
+        "releaseclock": 72,
+        "week": 72
+      },
+      "matched_training_n": {
+        "fortnight": 576,
+        "releaseclock": 576,
+        "week": 576
+      },
+      "n": 720,
+      "prior": 0.5139804343301186,
+      "scores": {
+        "additive": {
+          "ba": 0.5744953788136379,
+          "brier": 0.24475441589755234
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.2507391361013412
+        },
+        "fortnight": {
+          "ba": 0.5744953788136379,
+          "brier": 0.2447420743782984
+        },
+        "releaseclock": {
+          "ba": 0.5717133937127137,
+          "brier": 0.2445853216356316
+        },
+        "week": {
+          "ba": 0.570160118698031,
+          "brier": 0.24484141190185613
+        }
+      },
+      "train_n": 12364
+    },
+    "2018-07": {
+      "last_calibration_label": 1530327600,
+      "matched_test_n": {
+        "fortnight": 43,
+        "releaseclock": 52,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 585,
+        "releaseclock": 648,
+        "week": 648
+      },
+      "n": 744,
+      "prior": 0.5139804343301186,
+      "scores": {
+        "additive": {
+          "ba": 0.583692385676527,
+          "brier": 0.24262129710332986
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24955656172789745
+        },
+        "fortnight": {
+          "ba": 0.583692385676527,
+          "brier": 0.24265347911231916
+        },
+        "releaseclock": {
+          "ba": 0.5824070386328253,
+          "brier": 0.24287228816979128
+        },
+        "week": {
+          "ba": 0.583692385676527,
+          "brier": 0.24262129710332986
+        }
+      },
+      "train_n": 13084
+    },
+    "2018-08": {
+      "last_calibration_label": 1533006000,
+      "matched_test_n": {
+        "fortnight": 72,
+        "releaseclock": 20,
+        "week": 72
+      },
+      "matched_training_n": {
+        "fortnight": 648,
+        "releaseclock": 680,
+        "week": 648
+      },
+      "n": 744,
+      "prior": 0.5139804343301186,
+      "scores": {
+        "additive": {
+          "ba": 0.595440092498916,
+          "brier": 0.24230536490736607
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.2501202889186281
+        },
+        "fortnight": {
+          "ba": 0.595440092498916,
+          "brier": 0.24237509783771152
+        },
+        "releaseclock": {
+          "ba": 0.595440092498916,
+          "brier": 0.24231102938360055
+        },
+        "week": {
+          "ba": 0.5967914438502674,
+          "brier": 0.24239321844388986
+        }
+      },
+      "train_n": 13828
+    },
+    "2018-09": {
+      "last_calibration_label": 1535684400,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 126,
+        "week": 72
+      },
+      "matched_training_n": {
+        "fortnight": 720,
+        "releaseclock": 720,
+        "week": 720
+      },
+      "n": 720,
+      "prior": 0.5139804343301186,
+      "scores": {
+        "additive": {
+          "ba": 0.5482940726843166,
+          "brier": 0.2442296190017288
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24984594168580582
+        },
+        "fortnight": {
+          "ba": 0.5482940726843166,
+          "brier": 0.2442296190017288
+        },
+        "releaseclock": {
+          "ba": 0.5510040997845875,
+          "brier": 0.24435569379466449
+        },
+        "week": {
+          "ba": 0.5509346119102216,
+          "brier": 0.24414686790118345
+        }
+      },
+      "train_n": 14572
+    },
+    "2018-10": {
+      "last_calibration_label": 1538276400,
+      "matched_test_n": {
+        "fortnight": 216,
+        "releaseclock": 90,
+        "week": 144
+      },
+      "matched_training_n": {
+        "fortnight": 720,
+        "releaseclock": 826,
+        "week": 792
+      },
+      "n": 744,
+      "prior": 0.5139804343301186,
+      "scores": {
+        "additive": {
+          "ba": 0.6088541666666667,
+          "brier": 0.2404158511974173
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.2506464342966433
+        },
+        "fortnight": {
+          "ba": 0.6090277777777777,
+          "brier": 0.24042155873974108
+        },
+        "releaseclock": {
+          "ba": 0.6088541666666667,
+          "brier": 0.2403605120808289
+        },
+        "week": {
+          "ba": 0.6021701388888889,
+          "brier": 0.2403242553544754
+        }
+      },
+      "train_n": 15292
+    },
+    "2018-11": {
+      "last_calibration_label": 1540954800,
+      "matched_test_n": {
+        "fortnight": 72,
+        "releaseclock": 72,
+        "week": 72
+      },
+      "matched_training_n": {
+        "fortnight": 936,
+        "releaseclock": 936,
+        "week": 936
+      },
+      "n": 720,
+      "prior": 0.5139804343301186,
+      "scores": {
+        "additive": {
+          "ba": 0.5628133909187134,
+          "brier": 0.24410020790860656
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.2507003015615353
+        },
+        "fortnight": {
+          "ba": 0.561472908344987,
+          "brier": 0.24409673624047434
+        },
+        "releaseclock": {
+          "ba": 0.5628133909187134,
+          "brier": 0.24411988067910514
+        },
+        "week": {
+          "ba": 0.5641538734924401,
+          "brier": 0.24400844068237212
+        }
+      },
+      "train_n": 16036
+    },
+    "2018-12": {
+      "last_calibration_label": 1543546800,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 72,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1008,
+        "releaseclock": 1008,
+        "week": 1008
+      },
+      "n": 744,
+      "prior": 0.5139804343301186,
+      "scores": {
+        "additive": {
+          "ba": 0.5959699280731557,
+          "brier": 0.24143445916565245
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.25045852523306644
+        },
+        "fortnight": {
+          "ba": 0.5959699280731557,
+          "brier": 0.24143445916565245
+        },
+        "releaseclock": {
+          "ba": 0.5946506668594354,
+          "brier": 0.24138473521751955
+        },
+        "week": {
+          "ba": 0.5959699280731557,
+          "brier": 0.24143445916565245
+        }
+      },
+      "train_n": 16756
+    },
+    "2019-01": {
+      "last_calibration_label": 1546225200,
+      "matched_test_n": {
+        "fortnight": 72,
+        "releaseclock": 0,
+        "week": 72
+      },
+      "matched_training_n": {
+        "fortnight": 1008,
+        "releaseclock": 1080,
+        "week": 1008
+      },
+      "n": 744,
+      "prior": 0.5111444450854824,
+      "scores": {
+        "additive": {
+          "ba": 0.6206156048675734,
+          "brier": 0.2349760572031832
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24985457498484037
+        },
+        "fortnight": {
+          "ba": 0.6192381943992538,
+          "brier": 0.2349916650944001
+        },
+        "releaseclock": {
+          "ba": 0.6206156048675734,
+          "brier": 0.2349760572031832
+        },
+        "week": {
+          "ba": 0.6180560074618773,
+          "brier": 0.23499990679342408
+        }
+      },
+      "train_n": 17500
+    },
+    "2019-02": {
+      "last_calibration_label": 1548903600,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1080,
+        "releaseclock": 1080,
+        "week": 1080
+      },
+      "n": 672,
+      "prior": 0.5111444450854824,
+      "scores": {
+        "additive": {
+          "ba": 0.5852311141159307,
+          "brier": 0.24408699338721168
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24939450284709486
+        },
+        "fortnight": {
+          "ba": 0.5852311141159307,
+          "brier": 0.24408699338721168
+        },
+        "releaseclock": {
+          "ba": 0.5852311141159307,
+          "brier": 0.24408699338721168
+        },
+        "week": {
+          "ba": 0.5852311141159307,
+          "brier": 0.24408699338721168
+        }
+      },
+      "train_n": 18244
+    },
+    "2019-03": {
+      "last_calibration_label": 1551322800,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1080,
+        "releaseclock": 1080,
+        "week": 1080
+      },
+      "n": 744,
+      "prior": 0.5111444450854824,
+      "scores": {
+        "additive": {
+          "ba": 0.5535547291272482,
+          "brier": 0.24437143604977835
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.2494950767562764
+        },
+        "fortnight": {
+          "ba": 0.5535547291272482,
+          "brier": 0.24437143604977835
+        },
+        "releaseclock": {
+          "ba": 0.5535547291272482,
+          "brier": 0.24437143604977835
+        },
+        "week": {
+          "ba": 0.5535547291272482,
+          "brier": 0.24437143604977835
+        }
+      },
+      "train_n": 18916
+    },
+    "2019-04": {
+      "last_calibration_label": 1554001200,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1080,
+        "releaseclock": 1080,
+        "week": 1080
+      },
+      "n": 720,
+      "prior": 0.5111444450854824,
+      "scores": {
+        "additive": {
+          "ba": 0.5537113913070417,
+          "brier": 0.24486678231728054
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24944314923437275
+        },
+        "fortnight": {
+          "ba": 0.5537113913070417,
+          "brier": 0.24486678231728054
+        },
+        "releaseclock": {
+          "ba": 0.5537113913070417,
+          "brier": 0.24486678231728054
+        },
+        "week": {
+          "ba": 0.5537113913070417,
+          "brier": 0.24486678231728054
+        }
+      },
+      "train_n": 19660
+    },
+    "2019-05": {
+      "last_calibration_label": 1556593200,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 72,
+        "week": 72
+      },
+      "matched_training_n": {
+        "fortnight": 1080,
+        "releaseclock": 1080,
+        "week": 1080
+      },
+      "n": 744,
+      "prior": 0.5111444450854824,
+      "scores": {
+        "additive": {
+          "ba": 0.556844850065189,
+          "brier": 0.24480432842807393
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.2495849513134174
+        },
+        "fortnight": {
+          "ba": 0.556844850065189,
+          "brier": 0.24480432842807393
+        },
+        "releaseclock": {
+          "ba": 0.556844850065189,
+          "brier": 0.24454211997665626
+        },
+        "week": {
+          "ba": 0.5581269013472403,
+          "brier": 0.2448432652564319
+        }
+      },
+      "train_n": 20380
+    },
+    "2019-06": {
+      "last_calibration_label": 1559271600,
+      "matched_test_n": {
+        "fortnight": 72,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1080,
+        "releaseclock": 1152,
+        "week": 1152
+      },
+      "n": 720,
+      "prior": 0.5111444450854824,
+      "scores": {
+        "additive": {
+          "ba": 0.5551269625896491,
+          "brier": 0.24454620958938633
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24935027885866037
+        },
+        "fortnight": {
+          "ba": 0.5551269625896491,
+          "brier": 0.2445565738264894
+        },
+        "releaseclock": {
+          "ba": 0.5551269625896491,
+          "brier": 0.24454620958938633
+        },
+        "week": {
+          "ba": 0.5551269625896491,
+          "brier": 0.24454620958938633
+        }
+      },
+      "train_n": 21124
+    },
+    "2019-07": {
+      "last_calibration_label": 1561863600,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1152,
+        "releaseclock": 1152,
+        "week": 1152
+      },
+      "n": 744,
+      "prior": 0.5111444450854824,
+      "scores": {
+        "additive": {
+          "ba": 0.5787019579405366,
+          "brier": 0.24356844159426874
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24946511857056278
+        },
+        "fortnight": {
+          "ba": 0.5787019579405366,
+          "brier": 0.24356844159426874
+        },
+        "releaseclock": {
+          "ba": 0.5787019579405366,
+          "brier": 0.24356844159426874
+        },
+        "week": {
+          "ba": 0.5787019579405366,
+          "brier": 0.24356844159426874
+        }
+      },
+      "train_n": 21844
+    },
+    "2019-08": {
+      "last_calibration_label": 1564542000,
+      "matched_test_n": {
+        "fortnight": 72,
+        "releaseclock": 72,
+        "week": 72
+      },
+      "matched_training_n": {
+        "fortnight": 1152,
+        "releaseclock": 1152,
+        "week": 1152
+      },
+      "n": 744,
+      "prior": 0.5111444450854824,
+      "scores": {
+        "additive": {
+          "ba": 0.5700679288914583,
+          "brier": 0.24310010542740149
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.25018411502769067
+        },
+        "fortnight": {
+          "ba": 0.5700679288914583,
+          "brier": 0.24312897700801506
+        },
+        "releaseclock": {
+          "ba": 0.5700679288914583,
+          "brier": 0.24328188347146068
+        },
+        "week": {
+          "ba": 0.5687310304957364,
+          "brier": 0.24298260013214246
+        }
+      },
+      "train_n": 22588
+    },
+    "2019-09": {
+      "last_calibration_label": 1567220400,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1224,
+        "releaseclock": 1224,
+        "week": 1224
+      },
+      "n": 720,
+      "prior": 0.5111444450854824,
+      "scores": {
+        "additive": {
+          "ba": 0.5493277362991419,
+          "brier": 0.247823550183387
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.2508052480781539
+        },
+        "fortnight": {
+          "ba": 0.5493277362991419,
+          "brier": 0.247823550183387
+        },
+        "releaseclock": {
+          "ba": 0.5493277362991419,
+          "brier": 0.247823550183387
+        },
+        "week": {
+          "ba": 0.5493277362991419,
+          "brier": 0.247823550183387
+        }
+      },
+      "train_n": 23332
+    },
+    "2019-10": {
+      "last_calibration_label": 1569812400,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1224,
+        "releaseclock": 1224,
+        "week": 1224
+      },
+      "n": 744,
+      "prior": 0.5111444450854824,
+      "scores": {
+        "additive": {
+          "ba": 0.5910872756992109,
+          "brier": 0.2415903862101631
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.25045373869911364
+        },
+        "fortnight": {
+          "ba": 0.5910872756992109,
+          "brier": 0.2415903862101631
+        },
+        "releaseclock": {
+          "ba": 0.5910872756992109,
+          "brier": 0.2415903862101631
+        },
+        "week": {
+          "ba": 0.5910872756992109,
+          "brier": 0.2415903862101631
+        }
+      },
+      "train_n": 24052
+    },
+    "2019-11": {
+      "last_calibration_label": 1572490800,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 72,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1224,
+        "releaseclock": 1224,
+        "week": 1224
+      },
+      "n": 720,
+      "prior": 0.5111444450854824,
+      "scores": {
+        "additive": {
+          "ba": 0.5632800981852706,
+          "brier": 0.24457893553909826
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.25034089619959216
+        },
+        "fortnight": {
+          "ba": 0.5632800981852706,
+          "brier": 0.24457893553909826
+        },
+        "releaseclock": {
+          "ba": 0.5618636675903699,
+          "brier": 0.24453975114463208
+        },
+        "week": {
+          "ba": 0.5632800981852706,
+          "brier": 0.24457893553909826
+        }
+      },
+      "train_n": 24796
+    },
+    "2019-12": {
+      "last_calibration_label": 1575082800,
+      "matched_test_n": {
+        "fortnight": 72,
+        "releaseclock": 0,
+        "week": 72
+      },
+      "matched_training_n": {
+        "fortnight": 1224,
+        "releaseclock": 1296,
+        "week": 1224
+      },
+      "n": 744,
+      "prior": 0.5111444450854824,
+      "scores": {
+        "additive": {
+          "ba": 0.6102150537634409,
+          "brier": 0.23974048524727534
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.25012419865626334
+        },
+        "fortnight": {
+          "ba": 0.6088709677419355,
+          "brier": 0.23972528200170837
+        },
+        "releaseclock": {
+          "ba": 0.6102150537634409,
+          "brier": 0.23974048524727534
+        },
+        "week": {
+          "ba": 0.6088709677419355,
+          "brier": 0.23967737854701893
+        }
+      },
+      "train_n": 25516
+    },
+    "2020-01": {
+      "last_calibration_label": 1577761200,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1296,
+        "releaseclock": 1296,
+        "week": 1296
+      },
+      "n": 744,
+      "prior": 0.5110847775638178,
+      "scores": {
+        "additive": {
+          "ba": 0.5776460381723539,
+          "brier": 0.2421724095873123
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.249884489980439
+        },
+        "fortnight": {
+          "ba": 0.5776460381723539,
+          "brier": 0.2421724095873123
+        },
+        "releaseclock": {
+          "ba": 0.5776460381723539,
+          "brier": 0.2421724095873123
+        },
+        "week": {
+          "ba": 0.5776460381723539,
+          "brier": 0.2421724095873123
+        }
+      },
+      "train_n": 26260
+    },
+    "2020-02": {
+      "last_calibration_label": 1580439600,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1296,
+        "releaseclock": 1296,
+        "week": 1296
+      },
+      "n": 696,
+      "prior": 0.5110847775638178,
+      "scores": {
+        "additive": {
+          "ba": 0.5350897490992033,
+          "brier": 0.2496315651499869
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.2504414003845536
+        },
+        "fortnight": {
+          "ba": 0.5350897490992033,
+          "brier": 0.2496315651499869
+        },
+        "releaseclock": {
+          "ba": 0.5350897490992033,
+          "brier": 0.2496315651499869
+        },
+        "week": {
+          "ba": 0.5350897490992033,
+          "brier": 0.2496315651499869
+        }
+      },
+      "train_n": 27004
+    },
+    "2020-03": {
+      "last_calibration_label": 1582945200,
+      "matched_test_n": {
+        "fortnight": 72,
+        "releaseclock": 72,
+        "week": 72
+      },
+      "matched_training_n": {
+        "fortnight": 1296,
+        "releaseclock": 1296,
+        "week": 1296
+      },
+      "n": 744,
+      "prior": 0.5110847775638178,
+      "scores": {
+        "additive": {
+          "ba": 0.5322819621419641,
+          "brier": 0.2496127415169193
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24997388334788906
+        },
+        "fortnight": {
+          "ba": 0.5322819621419641,
+          "brier": 0.24963951658247813
+        },
+        "releaseclock": {
+          "ba": 0.5349344820358632,
+          "brier": 0.2495071892258952
+        },
+        "week": {
+          "ba": 0.5336082220889136,
+          "brier": 0.24968534249622615
+        }
+      },
+      "train_n": 27700
+    },
+    "2020-04": {
+      "last_calibration_label": 1585623600,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1368,
+        "releaseclock": 1368,
+        "week": 1368
+      },
+      "n": 696,
+      "prior": 0.5110847775638178,
+      "scores": {
+        "additive": {
+          "ba": 0.5612647729628861,
+          "brier": 0.24486555460077702
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24939025768453643
+        },
+        "fortnight": {
+          "ba": 0.5612647729628861,
+          "brier": 0.24486555460077702
+        },
+        "releaseclock": {
+          "ba": 0.5612647729628861,
+          "brier": 0.24486555460077702
+        },
+        "week": {
+          "ba": 0.5612647729628861,
+          "brier": 0.24486555460077702
+        }
+      },
+      "train_n": 28444
+    },
+    "2020-05": {
+      "last_calibration_label": 1588215600,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1368,
+        "releaseclock": 1368,
+        "week": 1368
+      },
+      "n": 744,
+      "prior": 0.5110847775638178,
+      "scores": {
+        "additive": {
+          "ba": 0.5807631160572337,
+          "brier": 0.240837919091988
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.25006327671533923
+        },
+        "fortnight": {
+          "ba": 0.5807631160572337,
+          "brier": 0.240837919091988
+        },
+        "releaseclock": {
+          "ba": 0.5807631160572337,
+          "brier": 0.240837919091988
+        },
+        "week": {
+          "ba": 0.5807631160572337,
+          "brier": 0.240837919091988
+        }
+      },
+      "train_n": 29140
+    },
+    "2020-06": {
+      "last_calibration_label": 1590894000,
+      "matched_test_n": {
+        "fortnight": 72,
+        "releaseclock": 72,
+        "week": 72
+      },
+      "matched_training_n": {
+        "fortnight": 1368,
+        "releaseclock": 1368,
+        "week": 1368
+      },
+      "n": 720,
+      "prior": 0.5110847775638178,
+      "scores": {
+        "additive": {
+          "ba": 0.5874645017903445,
+          "brier": 0.24136853263636052
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.2499997080984858
+        },
+        "fortnight": {
+          "ba": 0.5860908754167181,
+          "brier": 0.24138006207287133
+        },
+        "releaseclock": {
+          "ba": 0.5888381281639709,
+          "brier": 0.2413279569101177
+        },
+        "week": {
+          "ba": 0.5902734905543894,
+          "brier": 0.2414219152795768
+        }
+      },
+      "train_n": 29884
+    },
+    "2020-07": {
+      "last_calibration_label": 1593486000,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1440,
+        "releaseclock": 1440,
+        "week": 1440
+      },
+      "n": 744,
+      "prior": 0.5110847775638178,
+      "scores": {
+        "additive": {
+          "ba": 0.5825766338924234,
+          "brier": 0.24204547763881967
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.2498844899804389
+        },
+        "fortnight": {
+          "ba": 0.5825766338924234,
+          "brier": 0.24204547763881967
+        },
+        "releaseclock": {
+          "ba": 0.5825766338924234,
+          "brier": 0.24204547763881967
+        },
+        "week": {
+          "ba": 0.5825766338924234,
+          "brier": 0.24204547763881967
+        }
+      },
+      "train_n": 30604
+    },
+    "2020-08": {
+      "last_calibration_label": 1596164400,
+      "matched_test_n": {
+        "fortnight": 72,
+        "releaseclock": 72,
+        "week": 72
+      },
+      "matched_training_n": {
+        "fortnight": 1440,
+        "releaseclock": 1440,
+        "week": 1440
+      },
+      "n": 744,
+      "prior": 0.5110847775638178,
+      "scores": {
+        "additive": {
+          "ba": 0.5857721226142278,
+          "brier": 0.24288830355072355
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24988448998043894
+        },
+        "fortnight": {
+          "ba": 0.5843984962406015,
+          "brier": 0.2429030946366397
+        },
+        "releaseclock": {
+          "ba": 0.587087912087912,
+          "brier": 0.2428997323737096
+        },
+        "week": {
+          "ba": 0.5871457489878542,
+          "brier": 0.24299241401192262
+        }
+      },
+      "train_n": 31348
+    },
+    "2020-09": {
+      "last_calibration_label": 1598842800,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1512,
+        "releaseclock": 1512,
+        "week": 1512
+      },
+      "n": 720,
+      "prior": 0.5110847775638178,
+      "scores": {
+        "additive": {
+          "ba": 0.563742852512906,
+          "brier": 0.2452364687811568
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.25003049914727415
+        },
+        "fortnight": {
+          "ba": 0.563742852512906,
+          "brier": 0.2452364687811568
+        },
+        "releaseclock": {
+          "ba": 0.563742852512906,
+          "brier": 0.2452364687811568
+        },
+        "week": {
+          "ba": 0.563742852512906,
+          "brier": 0.2452364687811568
+        }
+      },
+      "train_n": 32092
+    },
+    "2020-10": {
+      "last_calibration_label": 1601434800,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1512,
+        "releaseclock": 1512,
+        "week": 1512
+      },
+      "n": 744,
+      "prior": 0.5110847775638178,
+      "scores": {
+        "additive": {
+          "ba": 0.5769835035349568,
+          "brier": 0.24248255160611218
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.2492289386191379
+        },
+        "fortnight": {
+          "ba": 0.5769835035349568,
+          "brier": 0.24248255160611218
+        },
+        "releaseclock": {
+          "ba": 0.5769835035349568,
+          "brier": 0.24248255160611218
+        },
+        "week": {
+          "ba": 0.5769835035349568,
+          "brier": 0.24248255160611218
+        }
+      },
+      "train_n": 32812
+    },
+    "2020-11": {
+      "last_calibration_label": 1604113200,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1512,
+        "releaseclock": 1512,
+        "week": 1512
+      },
+      "n": 720,
+      "prior": 0.5110847775638178,
+      "scores": {
+        "additive": {
+          "ba": 0.5593559806235251,
+          "brier": 0.24628234475296307
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24926072292756463
+        },
+        "fortnight": {
+          "ba": 0.5593559806235251,
+          "brier": 0.24628234475296307
+        },
+        "releaseclock": {
+          "ba": 0.5593559806235251,
+          "brier": 0.24628234475296307
+        },
+        "week": {
+          "ba": 0.5593559806235251,
+          "brier": 0.24628234475296307
+        }
+      },
+      "train_n": 33556
+    },
+    "2020-12": {
+      "last_calibration_label": 1606705200,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1512,
+        "releaseclock": 1512,
+        "week": 1512
+      },
+      "n": 744,
+      "prior": 0.5110847775638178,
+      "scores": {
+        "additive": {
+          "ba": 0.5824670371581127,
+          "brier": 0.24389772142945562
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24931833198658807
+        },
+        "fortnight": {
+          "ba": 0.5824670371581127,
+          "brier": 0.24389772142945562
+        },
+        "releaseclock": {
+          "ba": 0.5824670371581127,
+          "brier": 0.24389772142945562
+        },
+        "week": {
+          "ba": 0.5824670371581127,
+          "brier": 0.24389772142945562
+        }
+      },
+      "train_n": 34276
+    },
+    "2021-01": {
+      "last_calibration_label": 1609383600,
+      "matched_test_n": {
+        "fortnight": 50,
+        "releaseclock": 72,
+        "week": 72
+      },
+      "matched_training_n": {
+        "fortnight": 1512,
+        "releaseclock": 1512,
+        "week": 1512
+      },
+      "n": 744,
+      "prior": 0.511658683237676,
+      "scores": {
+        "additive": {
+          "ba": 0.5241319444444444,
+          "brier": 0.2496056942158789
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24975983833878243
+        },
+        "fortnight": {
+          "ba": 0.5254340277777778,
+          "brier": 0.2495813416820618
+        },
+        "releaseclock": {
+          "ba": 0.5254340277777778,
+          "brier": 0.24950686370106437
+        },
+        "week": {
+          "ba": 0.5241319444444444,
+          "brier": 0.24960236379417727
+        }
+      },
+      "train_n": 35020
+    },
+    "2021-02": {
+      "last_calibration_label": 1612062000,
+      "matched_test_n": {
+        "fortnight": 22,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1542,
+        "releaseclock": 1584,
+        "week": 1584
+      },
+      "n": 672,
+      "prior": 0.511658683237676,
+      "scores": {
+        "additive": {
+          "ba": 0.5238095238095238,
+          "brier": 0.24945651590317736
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24940725719248172
+        },
+        "fortnight": {
+          "ba": 0.5238095238095238,
+          "brier": 0.24944782826634213
+        },
+        "releaseclock": {
+          "ba": 0.5238095238095238,
+          "brier": 0.24945651590317736
+        },
+        "week": {
+          "ba": 0.5238095238095238,
+          "brier": 0.24945651590317736
+        }
+      },
+      "train_n": 35764
+    },
+    "2021-03": {
+      "last_calibration_label": 1614481200,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1584,
+        "releaseclock": 1584,
+        "week": 1584
+      },
+      "n": 744,
+      "prior": 0.511658683237676,
+      "scores": {
+        "additive": {
+          "ba": 0.5412281019912226,
+          "brier": 0.24639698205749871
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.2494150923290662
+        },
+        "fortnight": {
+          "ba": 0.5412281019912226,
+          "brier": 0.24639698205749871
+        },
+        "releaseclock": {
+          "ba": 0.5412281019912226,
+          "brier": 0.24639698205749871
+        },
+        "week": {
+          "ba": 0.5412281019912226,
+          "brier": 0.24639698205749871
+        }
+      },
+      "train_n": 36436
+    },
+    "2021-04": {
+      "last_calibration_label": 1617159600,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1584,
+        "releaseclock": 1584,
+        "week": 1584
+      },
+      "n": 720,
+      "prior": 0.511658683237676,
+      "scores": {
+        "additive": {
+          "ba": 0.5220840149387327,
+          "brier": 0.2501730453048706
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.25007115443240496
+        },
+        "fortnight": {
+          "ba": 0.5220840149387327,
+          "brier": 0.2501730453048706
+        },
+        "releaseclock": {
+          "ba": 0.5220840149387327,
+          "brier": 0.2501730453048706
+        },
+        "week": {
+          "ba": 0.5220840149387327,
+          "brier": 0.2501730453048706
+        }
+      },
+      "train_n": 37180
+    },
+    "2021-05": {
+      "last_calibration_label": 1619751600,
+      "matched_test_n": {
+        "fortnight": 72,
+        "releaseclock": 72,
+        "week": 72
+      },
+      "matched_training_n": {
+        "fortnight": 1584,
+        "releaseclock": 1584,
+        "week": 1584
+      },
+      "n": 744,
+      "prior": 0.511658683237676,
+      "scores": {
+        "additive": {
+          "ba": 0.5197774046950532,
+          "brier": 0.24735042560496268
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.25057469254356624
+        },
+        "fortnight": {
+          "ba": 0.5197774046950532,
+          "brier": 0.2473601059903043
+        },
+        "releaseclock": {
+          "ba": 0.521072741482618,
+          "brier": 0.2474598511131138
+        },
+        "week": {
+          "ba": 0.5197774046950532,
+          "brier": 0.24716399300693565
+        }
+      },
+      "train_n": 37900
+    },
+    "2021-06": {
+      "last_calibration_label": 1622430000,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1656,
+        "releaseclock": 1656,
+        "week": 1656
+      },
+      "n": 720,
+      "prior": 0.511658683237676,
+      "scores": {
+        "additive": {
+          "ba": 0.5321435462087594,
+          "brier": 0.2489548037350605
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.25029785105091534
+        },
+        "fortnight": {
+          "ba": 0.5321435462087594,
+          "brier": 0.2489548037350605
+        },
+        "releaseclock": {
+          "ba": 0.5321435462087594,
+          "brier": 0.2489548037350605
+        },
+        "week": {
+          "ba": 0.5321435462087594,
+          "brier": 0.2489548037350605
+        }
+      },
+      "train_n": 38644
+    },
+    "2021-07": {
+      "last_calibration_label": 1625022000,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1656,
+        "releaseclock": 1656,
+        "week": 1656
+      },
+      "n": 744,
+      "prior": 0.511658683237676,
+      "scores": {
+        "additive": {
+          "ba": 0.5445356437148503,
+          "brier": 0.24864048509436085
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.24966581669976892
+        },
+        "fortnight": {
+          "ba": 0.5445356437148503,
+          "brier": 0.24864048509436085
+        },
+        "releaseclock": {
+          "ba": 0.5445356437148503,
+          "brier": 0.24864048509436085
+        },
+        "week": {
+          "ba": 0.5445356437148503,
+          "brier": 0.24864048509436085
+        }
+      },
+      "train_n": 39364
+    },
+    "2021-08": {
+      "last_calibration_label": 1627700400,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1656,
+        "releaseclock": 1656,
+        "week": 1656
+      },
+      "n": 744,
+      "prior": 0.511658683237676,
+      "scores": {
+        "additive": {
+          "ba": 0.5142729834882592,
+          "brier": 0.2492391658827452
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.2495404545144175
+        },
+        "fortnight": {
+          "ba": 0.5142729834882592,
+          "brier": 0.2492391658827452
+        },
+        "releaseclock": {
+          "ba": 0.5142729834882592,
+          "brier": 0.2492391658827452
+        },
+        "week": {
+          "ba": 0.5142729834882592,
+          "brier": 0.2492391658827452
+        }
+      },
+      "train_n": 40108
+    },
+    "2021-09": {
+      "last_calibration_label": 1630378800,
+      "matched_test_n": {
+        "fortnight": 58,
+        "releaseclock": 72,
+        "week": 72
+      },
+      "matched_training_n": {
+        "fortnight": 1656,
+        "releaseclock": 1656,
+        "week": 1656
+      },
+      "n": 720,
+      "prior": 0.511658683237676,
+      "scores": {
+        "additive": {
+          "ba": 0.5583011583011583,
+          "brier": 0.24666023362133466
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.2498120725826788
+        },
+        "fortnight": {
+          "ba": 0.5569498069498069,
+          "brier": 0.24664131800659558
+        },
+        "releaseclock": {
+          "ba": 0.5597297297297297,
+          "brier": 0.24683594088961996
+        },
+        "week": {
+          "ba": 0.5567953667953668,
+          "brier": 0.24681153827737182
+        }
+      },
+      "train_n": 40852
+    },
+    "2021-10": {
+      "last_calibration_label": 1632970800,
+      "matched_test_n": {
+        "fortnight": 14,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1694,
+        "releaseclock": 1728,
+        "week": 1728
+      },
+      "n": 744,
+      "prior": 0.511658683237676,
+      "scores": {
+        "additive": {
+          "ba": 0.5618464695808012,
+          "brier": 0.2450738548720747
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.25010458434849864
+        },
+        "fortnight": {
+          "ba": 0.5618464695808012,
+          "brier": 0.24508521808934866
+        },
+        "releaseclock": {
+          "ba": 0.5618464695808012,
+          "brier": 0.2450738548720747
+        },
+        "week": {
+          "ba": 0.5618464695808012,
+          "brier": 0.2450738548720747
+        }
+      },
+      "train_n": 41572
+    },
+    "2021-11": {
+      "last_calibration_label": 1635649200,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1728,
+        "releaseclock": 1728,
+        "week": 1728
+      },
+      "n": 720,
+      "prior": 0.511658683237676,
+      "scores": {
+        "additive": {
+          "ba": 0.5549404702119276,
+          "brier": 0.25035600580009854
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.2505569329006414
+        },
+        "fortnight": {
+          "ba": 0.5549404702119276,
+          "brier": 0.25035600580009854
+        },
+        "releaseclock": {
+          "ba": 0.5549404702119276,
+          "brier": 0.25035600580009854
+        },
+        "week": {
+          "ba": 0.5549404702119276,
+          "brier": 0.25035600580009854
+        }
+      },
+      "train_n": 42316
+    },
+    "2021-12": {
+      "last_calibration_label": 1638241200,
+      "matched_test_n": {
+        "fortnight": 0,
+        "releaseclock": 0,
+        "week": 0
+      },
+      "matched_training_n": {
+        "fortnight": 1728,
+        "releaseclock": 1728,
+        "week": 1728
+      },
+      "n": 744,
+      "prior": 0.511658683237676,
+      "scores": {
+        "additive": {
+          "ba": 0.5655751930809059,
+          "brier": 0.24696323844679133
+        },
+        "constant": {
+          "ba": 0.5,
+          "brier": 0.2504493303582148
+        },
+        "fortnight": {
+          "ba": 0.5655751930809059,
+          "brier": 0.24696323844679133
+        },
+        "releaseclock": {
+          "ba": 0.5655751930809059,
+          "brier": 0.24696323844679133
+        },
+        "week": {
+          "ba": 0.5655751930809059,
+          "brier": 0.24696323844679133
+        }
+      },
+      "train_n": 43036
+    }
+  },
+  "implementation_sha256": "15059747b55983f228974177421cb6471be2eebd6043a7ca07e6e1c222c893c1",
+  "n_eligible": {
+    "fortnight": 1728,
+    "releaseclock": 1728,
+    "week": 1728
+  },
+  "numpy": "2.3.5",
+  "pooled": {
+    "absolute_delta_bound": 0.0009545513105435738,
+    "annual_ba": {
+      "2017": {
+        "additive": 0.5363269969103927,
+        "constant": 0.5,
+        "fortnight": 0.5365745829465403,
+        "releaseclock": 0.5368042857294943,
+        "week": 0.5363971401688861
+      },
+      "2018": {
+        "additive": 0.5728810898181718,
+        "constant": 0.5,
+        "fortnight": 0.5731131603375844,
+        "releaseclock": 0.5728835919261979,
+        "week": 0.5724232040494116
+      },
+      "2019": {
+        "additive": 0.572819121531791,
+        "constant": 0.5,
+        "fortnight": 0.5725906989995458,
+        "releaseclock": 0.5727074396019274,
+        "week": 0.5724790170696821
+      },
+      "2020": {
+        "additive": 0.5683036918060322,
+        "constant": 0.5,
+        "fortnight": 0.5680751609733619,
+        "releaseclock": 0.5687465616023122,
+        "week": 0.5687678494059033
+      },
+      "2021": {
+        "additive": 0.5380713320941349,
+        "constant": 0.5,
+        "fortnight": 0.5380713320941349,
+        "releaseclock": 0.5384154544268219,
+        "week": 0.5379523842716935
+      }
+    },
+    "decisions_changed": {
+      "additive": 0,
+      "constant": 22011,
+      "fortnight": 22,
+      "releaseclock": 42,
+      "week": 95
+    },
+    "n": 43800,
+    "paired_month": {
+      "additive": {
+        "ci95": [
+          -4.707888859991904e-05,
+          0.0005223442227551722
+        ],
+        "delta": 0.00022593846578256027,
+        "lower_corrected": -6.7613209634045e-05
+      },
+      "fortnight": {
+        "ci95": [
+          -0.00013574549622618338,
+          0.0005745785443002831
+        ],
+        "delta": 0.00022848835408106893,
+        "lower_corrected": -0.00015875719205665773
+      },
+      "week": {
+        "ci95": [
+          -4.606654532565701e-06,
+          0.000665155706590564
+        ],
+        "delta": 0.00029639738823084016,
+        "lower_corrected": -3.0175708697923376e-05
+      }
+    },
+    "passes": false,
+    "scores": {
+      "additive": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "ci95": [
+          0.550234231623011,
+          0.563761684888212
+        ]
+      },
+      "constant": {
+        "ba": 0.5,
+        "brier": 0.24987557135219446,
+        "ci95": [
+          0.5,
+          0.5
+        ]
+      },
+      "fortnight": {
+        "ba": 0.557140174573324,
+        "brier": 0.24565565637543674,
+        "ci95": [
+          0.5502509782948795,
+          0.5637737634704905
+        ]
+      },
+      "releaseclock": {
+        "ba": 0.5573686629274051,
+        "brier": 0.2456420347175932,
+        "ci95": [
+          0.550545216114947,
+          0.563934206253997
+        ]
+      },
+      "week": {
+        "ba": 0.5570722655391742,
+        "brier": 0.24563878433282754,
+        "ci95": [
+          0.5502795585179291,
+          0.5636658505401402
+        ]
+      }
+    },
+    "years_positive": {
+      "additive": 4,
+      "fortnight": 4,
+      "week": 4
+    }
+  },
+  "predictions_content_sha256": "1c314faf50cd2abeaa76b52ebd3ed5badab3e5b3fceb253b832d1304d757301b",
+  "protocol": "9da8bbfa64f2910ae8d38d728b285071e24721cd",
+  "source_meta_sha256": "e48eb2fb2323b7f23a0af2e0ab30805a603b6e224c9eac527671d95e042ab17e",
+  "source_raw_sha256": "78c4eded80ea3adf879530db01d0db2ebc8b7e85c548e6e6355ed2004a854ae7",
+  "source_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "source_url": "https://api.github.com/repos/bitcoin/bitcoin/releases?per_page=100&page=1",
+  "upstream_content_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381"
+}
