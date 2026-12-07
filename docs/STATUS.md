@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 12 h 57 : 314 cycles horaires et 241 quotidiens
+
+- 555 cycles numérotés à ce relevé ; audits compris. **55,714 % CUT H1** et **54,521 % TWIN D1** restent les références, aucun 60 %/70 % confirmé, réserves intactes.
+- [TAPELOT3](../results/experiments/20261207_s3r_exotic_tapelot3/REPORT.md) : 240 heures total sur dix dates vérifiées, sept dans le [calendrier gelé](../results/experiments/20261207_s3r_exotic_tapecalendar/REPORT.md). Le 4 juillet n'a pas franchi le plafond 8 MiB. À ce stade au plus 138 origines TRAIN et 23 MONITOR, insuffisant. Les [rafales](../results/experiments/20261207_s3r_exotic_runprint/REPORT.md) ajoutent du détail descriptif sensible aux égalités de timestamp, pas une preuve prédictive.
+- [DEEPINK](../results/experiments/20261207_s3r_exotic_deepink/REPORT.md) : largeur 1 217 et 80 pas à 55,451 %, sous CUT et sous le court de même largeur. [PHRASEBOOK](../results/experiments/20261207_s3r_d1_phrasebook/REPORT.md) : +0,119 point brut sur quatre décisions, non confirmé. [CODEGAIN](../results/experiments/20261207_s3r_d1_codegain/REPORT.md) : 393 décisions après standardisation, 52,402 %. [WEEKNUL](../results/experiments/20261207_s3r_d1_weeknul/REPORT.md) : 469/499 rotations égalent ou dépassent le petit meilleur gain relatif sur dix bras ; ce n’est pas un test confirmatoire.
+- Aucun ordre, aucune réserve 2022–26, aucun lancement GPU.
+
 ## 7 décembre, 11 h 37 : 300 cycles horaires et 226 quotidiens
 
 - 526 cycles numérotés, dont des audits et qualifications, pas 526 grammaires. Références inchangées **55,714 % CUT H1** et **54,521 % TWIN D1** ; aucun seuil 60 %/70 % confirmé, réserves intactes.
