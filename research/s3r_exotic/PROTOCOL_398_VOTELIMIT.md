@@ -1,0 +1,5 @@
+# H1-398 VOTELIMIT — capacité même idéale des sept familles à réparer les erreurs
+
+Pas de nouveau modèle. Prendre CUT et les sept bras par famille de WHOLEFUSION (artefact épinglé par H1-397), même origine et seuil. Pour k=1,2,3,4,7, compter les décisions où au moins k familles proposent le signe opposé à CUT ; leur intersection avec les erreurs CUT donne une borne oracle de la précision équilibrée si on réparait toutes ces erreurs sans jamais dégrader une décision correcte. Le calcul connaît le vrai futur **uniquement pour le diagnostic** ; ni les corrections parfaites ni leur masque ne sont une prévision, un signal utilisable ou un plafond de tous les modèles possibles. Mesurer aussi le vrai basculement systématique, sans choisir le k gagnant, et le maximum théorique par famille seule.
+
+43 800 origines pré-2022, même poids par classe et aucun filtrage du panel. Calcul et fixtures de déséquilibre de classes et monotonicité de bornes, deux replays CPU identiques. Aucun fit, marché extérieur ni réserve.
