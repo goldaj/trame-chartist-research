@@ -1,0 +1,7 @@
+# H1-249 DAMPER : une pédale de sustain pour deux directions
+
+**55,648 %** sur 43 800 origines H1 2017–21, contre **55,714 %** pour CUT. Écart -0,066 point, intervalle 95 % apparié mensuel [-0,147 ; 0,013]. Contrôles : volume tourné 55,669 %, retenue opposée fixe 55,693 %. Brier 0,245610 contre 0,245642 pour CUT. 305 décisions modifiées (masse 0,699 %) ; 24/59 mois ajustables au-dessus de CUT. Gain et seuil 60 % non établis.
+
+Analogie musicale : la mémoire qui porte le sens inverse s'efface plus vite quand le volume relatif est fort ; l'autre ne s'efface pas davantage. Le témoin fixe isole la mémoire directionnelle, le témoin tourné garde chaque rang mais détache le volume du choc. Comparer les parts de somme absolue du chemin, trois résumés nets et une masse finale. Les données de la fenêtre complète ne peuvent servir avant sa fin. Fixtures volume constant, déplacement de volume, échelle et futur, trou et séparation de SCORE ; rejeu exact des métriques et de l'archive privée, aucun prix ni prévision horaire publié.
+
+[Protocole avant exécution](https://github.com/goldaj/trame-chartist-research/blob/8a2db59877753f9f6afb51912cd26d950ee6da45/research/s3r_exotic/PROTOCOL_249_DAMPER.md). Rejouer avec données Bitstamp et CUT54 : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_exotic.damper_h1_249 --out exotic249`. Réserves 2022–26 fermées ; pas d'ordres ni extrapolation de rentabilité.
