@@ -6,6 +6,8 @@
 
 ### Nouvelle source à qualifier : CFTC 133741
 
+[Qualification H1-257](../results/experiments/20261207_s3r_exotic_cotfootnote/REPORT.md) : exploiter les dates de mise à jour de la page TFF, pas l’index par date de situation. Cinq exemples vérifiés ; collecte exhaustive et contrôle des révisions à faire avant tout fit.
+
 [Positions TFF CME Bitcoin, contrat 133741](https://publicreporting.cftc.gov/Commitments-of-Traders/TFF-Futures-Only/gpe5-46if). Une seule étude frugale pré-2022 : longs moins shorts des fonds à levier rapportés à l'intérêt ouvert, changement entre deux rapports effectivement disponibles. Contrôles date/âge sans positions, et un rapport de retard. Distinguer dates de situation (souvent mardi) et disponibilité ; le [calendrier de rattrapage 2019](https://www.cftc.gov/PressRoom/PressReleases/7864-19) invalide un retard constant de trois jours. Vérifier dates et horodatages avant d'utiliser la série ; exclure les plages non prouvées ou les traiter séparément par une disponibilité conventionnelle conservatrice explicitement étiquetée. Le code concurrent Cboe n'est pas le CME. Aucun gain mesuré, pas de signal de marché actuel.
 
 ## 7 décembre, 06 h 38 : ne pas confondre variété des votes et correctabilité réelle
