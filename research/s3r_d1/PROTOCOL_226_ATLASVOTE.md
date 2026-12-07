@@ -1,0 +1,5 @@
+# D1-226 ATLASVOTE : complémentarité décisionnelle de 22 nouveaux essais
+
+Audit sans ajustement, successeur de COVERAGE. Choisir le bras annoncé, pas le meilleur du rapport, de chaque cycle D1 201–225 muni d’une prédiction comparable ; exclure D1-213 et 223 sans fit, et D1-221 dont le bras principal reproduit D1-220. D1-205 clé historique dither = ERRORCARRY, D1-206 choisir a priori la taille et la durée maximales w32_t120 demandées dans le volet capacité. Vérifier dates, cibles, seuil et TWIN exacts, hachage de chaque métrique. Si des vecteurs de décision sont identiques, compter et voter sur un seul profil.
+
+Rapporter aux seuils ≥1, ≥2, ≥3, ≥5 et majorité stricte : masse équilibrée de désaccords, erreurs de TWIN touchées, bascule de vote réelle et plafond oracle isolé (connaît la vérité). Pour 70 %, fraction des erreurs accessibles à corriger sans introduire d’erreur ; ne pas ajuster de méta-modèle ni choisir le seuil sur cet audit. Vérifier l’algèbre par fixture et deux replays de la cohorte historique 2017–21, agrégats seulement. Les réserves restent fermées et les anciennes conclusions ne sont pas modifiées.
