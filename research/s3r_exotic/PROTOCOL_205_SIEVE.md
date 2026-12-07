@@ -1,0 +1,7 @@
+# H1-205 SIEVE : vérifier le sens sans chaque bloc local
+
+Hypothèse : une tendance dont le sens survit à la suppression de n'importe quelle séquence courte diffère d'une tendance portée par un seul épisode. Sel/poivre : même quantité d'information retirée, mais heures espacées.
+
+- Bitstamp BTC/USD, 25 clôtures consécutives avant ou à l'origine. Sur les fenêtres de 12 et 24 rendements log arrondis à 12 décimales, éliminer à tour de rôle un bloc contigu de 3 heures sans boucler. Calculer à chaque retrait la somme restante divisée par la somme initiale des amplitudes. Par fenêtre : quantiles 25 et 75 (interpolation linéaire), proportion strictement positive et proportion strictement négative. Si tout est plat, quatre zéros.
+- Témoins : en prenant trois heures espacées de trois au lieu du bloc (pas de circularité, mêmes quatre résumés), ou en ne retirant rien (rapporter à la somme initiale et reporter les quantiles et signes du unique résultat). CUT gelé. Une fixture comprenant un épisode local opposé confirme que la perturbation intervient ; trous, multiplication des prix et prix/cibles futurs testés.
+- 43 800 origines H1 2017–21 ; overlay résiduel mensuel TRAIN seul et embargo 25 h, lambda 0,1, minimum 720 origines, écart-type plancher 1, demi-correction bornée, même seuil que CUT. BA/Brier et masse des décisions, 2 000 blocs mensuels appariés ; borne basse unilatérale corrigée >0 et gains ≥80 % des mois ajustables pour chacun des trois témoins pour attribution. Rejeu exact ; réserves 2022–26 intactes ; pas de trading.
