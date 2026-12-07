@@ -722,6 +722,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [416 AMBIGUT](experiments/20261207_s3r_exotic_ambigut/REPORT.md) : deux analyses en parallèle, 55,627 % sous CUT 55,714 % et témoin transporté.
 - [417 COLLIDEFIX](experiments/20261207_s3r_exotic_collidefix/REPORT.md) : éclatement filtré 55,558 %, pas d’avantage sur éclatement universel ni CUT.
 - [418 RRPQ2](experiments/20261207_s3r_exotic_rrpq2/REPORT.md) : 63 opérations ordinaires, un lastUpdated en 2023, aucune heure d’annonce certifiée.
+- [419 GRAMMARSHIFT](experiments/20261207_s3r_exotic_grammarshift/REPORT.md) : les tokens précédents sélectionnent la coupe, 55,629 % contre alternance 55,612 % et CUT 55,714 %, sans gain établi.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
