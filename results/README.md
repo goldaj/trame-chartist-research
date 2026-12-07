@@ -584,6 +584,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [346 TAPELOT19](experiments/20261207_s3r_exotic_tapelot19/REPORT.md) : 24 h exactes MONITOR, 124,44 MiB, revue suivante.
 - [348 TAPELOT20](experiments/20261207_s3r_exotic_tapelot20/REPORT.md) : 24 h exactes le 19 décembre, 130,81 MiB au total, aucun modèle.
 - [349 TAPELOT21](experiments/20261207_s3r_exotic_tapelot21/REPORT.md) : 48 h exactes TRAIN, 136,65 MiB, pas de fit.
+- [350 TAPELOT22](experiments/20261207_s3r_exotic_tapelot22/REPORT.md) : 48 h exactes TRAIN, 143,80 MiB, pas de fit.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
