@@ -388,6 +388,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [246 LOTSIZE](experiments/20261207_s3r_exotic_lotsize/REPORT.md) : 55,626 % contre 55,714 % CUT ; les tailles relatives à même heure ne battent pas leurs témoins.
 - [247 HUBERCAL](experiments/20261207_s3r_exotic_hubercal/REPORT.md) : 55,192 % contre 55,714 % CUT ; les poids robustes changent 6 328 décisions mais dégradent le résultat.
 - [248 PHASEJUMP](experiments/20261207_s3r_exotic_phasejump/REPORT.md) : 55,617 % contre 55,714 % CUT ; les deux grands chocs ETH/BTC ne battent pas les témoins.
+- [249 DAMPER](experiments/20261207_s3r_exotic_damper/REPORT.md) : 55,648 % contre 55,714 % CUT ; les mémoires sans modulation par le volume font mieux.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
