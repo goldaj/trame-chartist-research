@@ -307,6 +307,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [297 M2CALENDAR](experiments/20261207_s3r_d1_m2calendar/REPORT.md) : index statique sans dates historiques ; calendrier chargé par releaseDates.json, aucun fit.
 - [298 M2MANIFEST](experiments/20261207_s3r_d1_m2manifest/REPORT.md) : 226 communiqués datés, dont seulement 11 après passage au format mensuel ; aucun score.
 - [299 WHOLEFUSION](experiments/20261207_s3r_d1_wholefusion/REPORT.md) : 23 sorties, sept familles, moyenne 54,054 % et interaction 52,080 % contre TWIN 54,521 %.
+- [300 ADSVINTAGE](experiments/20261207_s3r_d1_adsvintage/REPORT.md) : archive macro au-delà de 8 Mio ; arrêt au plafond, aucun millésime qualifié ni score.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
