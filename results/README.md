@@ -697,6 +697,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [403 ISSUETENSION](experiments/20261207_s3r_exotic_issuetension/REPORT.md) : frais et subvention 55,578 %, CUT 55,714 %, témoin de subvention fixe devant.
 - [404 REPOWING](experiments/20261207_s3r_exotic_repowing/REPORT.md) : six séances de dispersion SOFR, 16–212 pb, aucun fit.
 - [405 REPOGAP](experiments/20261207_s3r_exotic_repogap/REPORT.md) : 935 séances conformes, deux trous explicites, calendrier d’annonce restant à qualifier.
+- [406 CENSUS](experiments/20261207_s3r_exotic_census/REPORT.md) : frontière par couverture d'un alphabet, 55,654 % ridge contre 55,714 % CUT.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
