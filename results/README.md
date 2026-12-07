@@ -274,6 +274,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [269 COMMONMISS](experiments/20261207_s3r_d1_commonmiss/REPORT.md) : 69 nouvelles corrections théoriques, plafond non causal 70,302 %, aucun 70 % prédictif.
 - [270 COLDVOTE](experiments/20261207_s3r_d1_coldvote/REPORT.md) : sélection causale 54,427 %, 4 corrections et 5 bonnes décisions perdues.
 - [271 KRAKENPAGE](experiments/20261207_s3r_d1_krakenpage/REPORT.md) : première page signée 2019 qualifiée, ~92,5 minutes, aucun fit.
+- [272 KRAKENBLOCK](experiments/20261207_s3r_d1_krakenblock/REPORT.md) : Chevauchement inclusif d'une ligne, critère strict non rempli, aucun fit.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
@@ -586,6 +587,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [348 TAPELOT20](experiments/20261207_s3r_exotic_tapelot20/REPORT.md) : 24 h exactes le 19 décembre, 130,81 MiB au total, aucun modèle.
 - [349 TAPELOT21](experiments/20261207_s3r_exotic_tapelot21/REPORT.md) : 48 h exactes TRAIN, 136,65 MiB, pas de fit.
 - [350 TAPELOT22](experiments/20261207_s3r_exotic_tapelot22/REPORT.md) : 48 h exactes TRAIN, 143,80 MiB, pas de fit.
+- [351 TAPELOT23](experiments/20261207_s3r_exotic_tapelot23/REPORT.md) : 24 h exactes le 23 mai, 27 juin hors plafond, 150,28 MiB.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
