@@ -1,0 +1,7 @@
+# D1-129 LEXICON : réutiliser les suffixes d'un langage de courbes
+
+Hypothèse : une fin de « phrase » plus longue n'aide que si elle existe assez souvent. Tester explicitement un lexique à recul variable, au lieu de changer la largeur d'un ridge.
+
+- 25 clôtures H1 Bitstamp BTC/USD exactes ; 24 log-rendements arrondis à 12 décimales divisés en quatre blocs de 6 h. Un mot par bloc : mouvement net du bloc divisé par la somme quotidienne des amplitudes horaires, symbole hausse/baisse si dépasse ±1/8, neutre sinon. Aucun vocabulaire quantile appris sur les réserves.
+- Par mois, TRAIN seul (embargo 20 jours, minimum 90 jours), apprendre la somme des résidus `y - probabilité TWIN` par suffixe 1–4. Utiliser le plus long suffixe observé au moins 12 fois, diviser la somme de ses résidus par compte +12, appliquer la moitié à TWIN en bornant [0,1]. Sans suffixe qualifié ni fenêtre complète, ne rien modifier. Témoins : uniquement le dernier symbole, ou compte non ordonné des trois symboles sur les quatre blocs (même seuil, même lissage et sans suffixe de secours), plus TWIN gelé. Mesurer l'utilisation de chaque longueur sur le test, pas de changement du seuil ni abstention.
+- 1 826 clôtures cibles 2017–21 ; tester symboles, suffixe de secours, causalité et trous. BA, Brier, différences et masse des décisions, 2 000 blocs mensuels appariés ; borne basse corrigée >0 et gains ≥80 % des mois ajustables pour chacun des trois témoins pour retenir le mécanisme. Rejeu exact des agrégats et sorties privées ; réserves 2022–26 fermées, pas de trading.
