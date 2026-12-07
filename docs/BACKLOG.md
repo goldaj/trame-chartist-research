@@ -1,5 +1,11 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 15 h 00 : conserver les contrôles de départ et ouvrir d'autres mécanismes
+
+- [FIRSTPEAK](../results/experiments/20261207_s3r_exotic_firstpeak/REPORT.md) isole la chronologie des deux extrêmes à OHLCV inchangé ; échec directionnel H1. Ne pas chercher de permutation gagnante. Un transfert D1 sans réglage peut clore cette famille avant une idée indépendante. Ne pas répéter WICKCHOIR ni SWITCHBACK.
+- H1 bande Binance : 648 h qualifiées, 91,43 MiB après le point de revue H1-334. Prochaine date dans l’ordre gelé, 21 mars 2019, vérification unitaire sous limite 8 MiB et budget dur de 192 MiB inchangés, puis recenser les coûts. Ne pas rouvrir ni remplacer les refus.
+- D1 : [TAPEGATE](../results/experiments/20261207_s3r_d1_tapegate/REPORT.md) suspend le calendrier Bitfinex, pas la recherche D1. Priorité à un vrai capteur dense ou un mécanisme orthogonal. Toutes les réserves restent fermées.
+
 ## 7 décembre, 14 h 57 : suspendre le calendrier sparse D1
 
 - [TAPEGATE](../results/experiments/20261207_s3r_d1_tapegate/REPORT.md) : arrêter les GET Bitfinex date par date pour le quotidien. Le plafond de 52 origines même optimiste ne permet pas le seuil de 90. Chercher une source quotidienne plus dense et causale ; continuer les grammaires exotiques et le multi-échelle. H1 tape distincte : 648 h, 91,43 MiB, limites inchangées.
