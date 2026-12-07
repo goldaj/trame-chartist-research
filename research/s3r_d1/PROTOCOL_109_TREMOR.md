@@ -1,0 +1,5 @@
+# D1-109 · TREMOR : vibration au-dessus ou au-dessous de la trajectoire locale
+
+Pour chaque journée UTC déjà close, prendre les 24 log-clôtures horaires. Demi-largeurs k=1 et 3 : sur les positions ayant deux voisins, résidu e = 2 p_i−p_(i−k)−p_(i+k). Deux champs par échelle : somme e² signée par e, divisée par somme e² (0 si nulle) ; et somme |e| divisée par somme (|p_i−p_(i−k)|+|p_(i+k)−p_i|), 0 si nulle. Ajouter les quatre champs à TWIN. Témoins : retourner la phase de cinq crans des retours clos, conserver endpoints et histogramme ; substituer à e la corde p_(i+k)−p_(i−k), mêmes normalisations et champs ; TWIN seul. Fixture droite log-affine sans vibration, oscillation, changement d'échelle et avenir.
+
+Cohorte officielle Bitstamp BTC/USD de 1 826 clôtures cible 2017–21 ; même cible, cinq plis annuels croissants, embargo 20 j, Ridge .1, même seuil TWIN, pas d'abstention. BA et Brier, 2 000 blocs mensuels appariés (20261206), 4/5 et borne .05/3. Masse de décisions, agrégats, source et replay exact ; réserves intactes.
