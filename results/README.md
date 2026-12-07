@@ -225,6 +225,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [220 CLOCKFACE](experiments/20261207_s3r_d1_clockface/REPORT.md) : 54,377 % contre 54,521 % TWIN, 22 changements ; le témoin de rotation est un alias.
 - [221 PHASEKEY](experiments/20261207_s3r_d1_phasekey/REPORT.md) : le déphasage variable corrige le témoin, 50 décisions changées ; CLOCKFACE reste à 54,377 %, sous TWIN.
 - [222 MASONRY](experiments/20261207_s3r_d1_masonry/REPORT.md) : densité des niveaux occupés, 53,657 % contre TWIN 54,521 %, 355 décisions changées.
+- [223 CONFIRMATIONCLOCK](experiments/20261207_s3r_d1_confirmationclock/REPORT.md) : le fichier de latence horaire est versionné mais la disponibilité de ses agrégats n’est pas prouvée ; pas de fit.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
