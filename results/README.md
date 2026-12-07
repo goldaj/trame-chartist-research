@@ -432,6 +432,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [268 FLOWCLOCK](experiments/20261207_s3r_exotic_flowclock/REPORT.md) : prix lu aux octiles de volume, 55,529 % contre 55,714 % CUT.
 - [269 FOOTCLOCK20B](experiments/20261207_s3r_exotic_footclock20b/REPORT.md) : 26/26 éditions CFTC appariées au S2 2020, 140/143 situations 2018–20 ; aucun score.
 - [270 FOOTCLOCK21A](experiments/20261207_s3r_exotic_footclock21a/REPORT.md) : 25/26 archives appariées, cumul 165/169 ; aucun fit.
+- [271 LATCH](experiments/20261207_s3r_exotic_latch/REPORT.md) : 55,686 %, sous CUT, 888 décisions changées.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
