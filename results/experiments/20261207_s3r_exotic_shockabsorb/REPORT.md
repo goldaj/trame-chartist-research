@@ -1,0 +1,7 @@
+# H1-203 SHOCKABSORB : enrichir le token après un choc ne bat pas CUT
+
+**55,555 %** pour 44 champs contre **55,624 %** pour 8 champs et **55,714 %** pour CUT. L'écart apparié riche − CUT vaut −0,159 point [−0,305 ; −0,017]. Le contrôle riche avant-choc obtient 55,557 %. Brier du candidat riche 0,245656 contre 0,245642 ; aucun avantage établi sur le compact ni sur le témoin. Les produits supplémentaires permettent d'exprimer plus d'interactions, mais n'ajoutent pas de nouvelles observations.
+
+43 800 origines, dont 42 384 ajustables ; 1 196 décisions changent (2,73 % pondérés). Seuls 21 des 58 mois ajustables battent CUT. Le témoin pré-choc peut observer une fenêtre plus courte quand le choc est proche du début, ce qui empêche une interprétation stricte en termes de longueur identique.
+
+[Protocole avant score](../../../research/s3r_exotic/PROTOCOL_203_SHOCKABSORB.md) · [Code](../../../research/s3r_exotic/shockabsorb.py) · [Agrégats et empreintes](metrics.json). Deux exécutions identiques, fixtures causalité et trous OK. Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_exotic.shockabsorb --out exotic203`. Réserves 2022–26 intactes.
