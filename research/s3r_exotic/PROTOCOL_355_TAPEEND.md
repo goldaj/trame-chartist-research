@@ -1,0 +1,3 @@
+# H1-355 TAPEEND — revue de fin de campagne avant 176 MiB
+
+Rejouer les lots vérifiés de H1-353 plus H1-354, hors réseau. Budget dur 192 MiB, par date 8, aucune hausse. Vérifier empreintes y compris l’incomplet, dates restantes par partition, marge admissible, coût nominal et p90, et borne par prochaine date. Après cette revue, si possible, les prochains lots doivent rester unitaires dans l'ordre gelé, mais s’arrêtent immédiatement dès le seuil de couverture atteint ou si la borne de la requête suivante dépasse 192, que le calendrier devient impossible ou qu'un refus HTTP interdit de continuer le lot. Aucun remplacement ou réessai. Deux lectures identiques, aucune cible ou modèle.
