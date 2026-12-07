@@ -127,6 +127,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [122 BEND](experiments/20261207_s3r_d1_bend/REPORT.md) : les queues séparées changent 586 décisions et donnent 52,77 % contre 54,52 % pour TWIN.
 - [123 TRADEPRINT](experiments/20261207_s3r_d1_tradeprint/REPORT.md) : 54,66 % contre 54,52 % ; les séparations par volume et nombre font mieux, sans gain confirmé.
 - [124 RESTNOTE](experiments/20261207_s3r_d1_restnote/REPORT.md) : le mouvement après une mesure calme donne 53,91 % contre 54,52 % pour TWIN.
+- [125 WATERSHED](experiments/20261207_s3r_d1_watershed/REPORT.md) : les bassins versants du prix donnent 54,11 % contre 54,52 % pour TWIN.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
