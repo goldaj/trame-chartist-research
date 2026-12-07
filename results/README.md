@@ -254,6 +254,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [179 SLIP-H1](experiments/20261207_s3r_exotic_slip/REPORT.md) : l'ordre relatif des impulsions donne 55,684 % contre 55,714 % pour CUT.
 - [180 HAMMING](experiments/20261207_s3r_exotic_hamming/REPORT.md) : le dictionnaire correcteur donne 55,603 % contre 55,714 % pour CUT.
 - [181 POLARITY](experiments/20261207_s3r_exotic_polarity/REPORT.md) : divergences entre prix et flux initiateur Binance, 55,700 % contre 55,714 % pour CUT.
+- [182 TESSELLA](experiments/20261207_s3r_exotic_tessella/REPORT.md) : les rangs relatifs à la volatilité donnent 55,542 % contre 55,714 % pour CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
