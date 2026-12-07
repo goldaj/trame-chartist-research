@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 14 h 00 : 325 cycles horaires et 250 quotidiens
+
+- 575 cycles numérotés à ce relevé. [LINEAGE](../results/experiments/20261207_s3r_d1_lineage/REPORT.md) : sur D1-201 à 249, 284 vecteurs de probabilité pour 123 décisions binaires distinctes sur la cohorte, non 123 grammaires. **55,714 % CUT H1** et **54,521 % TWIN D1** restent les références ; objectifs 60 %/70 % non confirmés.
+- [TAPELOT9](../results/experiments/20261207_s3r_exotic_tapelot9/REPORT.md) : 21 jours Binance, 504 heures recoupées sur neuf champs ; seulement 18 dates du calendrier pourraient alimenter le pilote, au plus 322 TRAIN et 92 MONITOR. 65,10 MiB débités ; aucun fit. Les 4 et 11 juillet trop volumineux ont été arrêtés avant lecture.
+- [TWOSIDEHOUR](../results/experiments/20261207_s3r_d1_twosidehour/REPORT.md) : première heure Bitfinex–Binance appariée, signes concordants sur 3/6 tranches ; pas de conclusion directionnelle ni de mesure d'heure de réception. [LONGRUN](../results/experiments/20261207_s3r_d1_longrun/REPORT.md) D1 54,800 % brut, 26 décisions ; [ablation](../results/experiments/20261207_s3r_d1_marginrun/REPORT.md) 54,554 % en persistance seule ; [transfert horaire](../results/experiments/20261207_s3r_exotic_longhour/REPORT.md) 55,669 %. Aucun gain attribué ni validation indépendante.
+- Réserves 2022–26 fermées, aucun ordre ni GPU.
+
 ## 7 décembre, 12 h 57 : 314 cycles horaires et 241 quotidiens
 
 - 555 cycles numérotés à ce relevé ; audits compris. **55,714 % CUT H1** et **54,521 % TWIN D1** restent les références, aucun 60 %/70 % confirmé, réserves intactes.
