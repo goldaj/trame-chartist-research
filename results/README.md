@@ -732,6 +732,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [421 NESTEDCHILD](experiments/20261207_s3r_exotic_nestedchild/REPORT.md) : H1 ouvre M1, 55,605 % contre 55,634 % témoin et 55,714 % CUT.
 - [422 GRAMMARBRAID](experiments/20261207_s3r_exotic_grammarbraid/REPORT.md) : deux grammaires parallèles et liens entre elles, 55,589 % sous CUT 55,714 %.
 - [423 REPOQ3](experiments/20261207_s3r_exotic_repoq3/REPORT.md) : 64 ON RRP en juillet–septembre 2021 ; le plafond double sans variation du taux. Aucun score.
+- [424 FREEWORD](experiments/20261207_s3r_exotic_freeword/REPORT.md) : annulation symbolique raccourcit les mots (7,57 contre 8,05), sans gain de direction (55,633 %).
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
