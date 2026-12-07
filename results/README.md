@@ -358,6 +358,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [231 SPECTRALCUT](experiments/20261207_s3r_exotic_spectralcut/REPORT.md) : 16 et 128 projections donnent 55,594 % et 55,463 %, sous CUT 55,714 %.
 - [232 CUSTODY](experiments/20261207_s3r_exotic_custody/REPORT.md) : l’arbitre marque–indice donne 55,728 % contre 55,714 % pour CUT, sans gain établi.
 - [233 ZEROATOM](experiments/20261207_s3r_exotic_zeroatom/REPORT.md) : isoler les 49 égalités donne 55,256 %, sous CUT 55,714 %.
+- [234 ORTHOGRAPH](experiments/20261207_s3r_exotic_orthograph/REPORT.md) : 55,480 % contre 55,714 % CUT ; les signes autour des changements d’amplitude n’apportent pas de gain.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
