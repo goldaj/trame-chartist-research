@@ -1,0 +1,3 @@
+# H1-345 TAPELOT18 — 19 septembre TRAIN et 17 octobre MONITOR
+
+Deux dates suivantes du calendrier, à 107,07 MiB avant lot (pire cas 123,07 sous 128). Références H1 Binance SHA-256 `2aaaf6e4d0455b889225ca1cfde23a15e2359850f803bc9998df30ac1bbef63f` et `d44a2b3e463683c8bfc61c2f15f156665dc3dd3835e69c2ea3b49a518ca14b43`. 8 MiB/date et 192 supplémentaires inchangés. Un checksum et un ZIP par date, sans redirection, réessai ou substitution ; arrêt du lot au refus HTTP. Contrôler SHA-256, continuité et neuf champs des bougies ; descriptif RUNPRINT avec ordre inversé. Deux relectures identiques. Aucun fit, score, cible, réserve, ou publication des transactions brutes.
