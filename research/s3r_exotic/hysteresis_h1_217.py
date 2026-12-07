@@ -168,4 +168,3 @@ if __name__=="__main__":
     p.add_argument("--root",type=Path,default=Path("."))
     cli=p.parse_args()
     run(cli.data,cli.out,cli.root)
-
