@@ -184,6 +184,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [179 MASSWALK](experiments/20261207_s3r_d1_masswalk/REPORT.md) : volume par rang de prix, 54,52 % comme TWIN ; le poids du volume ne prouve aucun gain.
 - [180 GAPMAP](experiments/20261207_s3r_d1_gapmap/REPORT.md) : audit du budget d'erreurs, aucun quintile de volatilité ne permet 70 % à lui seul même avec un oracle ; pas de nouveau modèle.
 - [181 PAPERFOLD](experiments/20261207_s3r_d1_paperfold/REPORT.md) : journée repliée sur midi, 51,20 % contre 54,52 % TWIN ; 434 décisions changées.
+- [182 HOURRELAY](experiments/20261207_s3r_d1_hourrelay/REPORT.md) : surprises horaires, 53,04 % contre 54,52 % TWIN ; le simple prior fait mieux en brut.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
