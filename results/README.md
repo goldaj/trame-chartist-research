@@ -342,6 +342,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [223 SETTLESHADOW](experiments/20261207_s3r_exotic_settleshadow/REPORT.md) : l’âge de la surprise de financement donne 55,691 %, sous CUT 55,714 %.
 - [224 FOLDBACK](experiments/20261207_s3r_exotic_foldback/REPORT.md) : les écarts à la corde donnent 55,687 %, sous CUT 55,714 %, avec 26 décisions modifiées.
 - [225 PRINTTIME](experiments/20261207_s3r_exotic_printtime/REPORT.md) : le parcours ancré aux publications CPI donne 55,665 %, sous CUT 55,714 %.
+- [226 CPILETTER](experiments/20261207_s3r_exotic_cpiletter/REPORT.md) : le chiffre publié du CPI donne 55,733 % contre 55,714 % pour CUT, écart non établi.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
