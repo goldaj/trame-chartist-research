@@ -1,0 +1,5 @@
+# H1-397 WEEKHEDGE — recombiner des familles selon leur erreur récente
+
+Un mécanisme de décodage distinct sur sept prévisions déjà disponibles et chronologiquement appariées dans WHOLEFUSION (artefact SHA-256 56d8e63dd10294e440a67c094a70204201403bbb3f2f72825cc8c9be9260a1a9). Ne pas les réentraîner. Pour chaque heure cible, calculer sur la fenêtre éligible de 168 résultats terminant à cible−20 h la moyenne des erreurs quadratiques de chaque famille, puis pondérer ses probabilités courantes par exp(−32 × erreur moyenne), poids normalisés. Comparer à moyenne uniforme des mêmes probabilités et au même système dont la fenêtre de pertes est décalée de 168 h supplémentaires. Aucun paramètre balayé. CUT reste le repli hors des trois fenêtres ajustables contiguës et le seuil reste la prévalence TRAIN de chaque origine.
+
+43 800 origines, mêmes bras sur le masque commun, précision équilibrée, Brier et écarts appariés par mois, ajout d'un témoin de pertes constantes sur fixture, causalité d'édition future y compris embargo. Deux relectures CPU, agrégats seulement ; aucun ajustement sur réserve ni estimation de trading.
