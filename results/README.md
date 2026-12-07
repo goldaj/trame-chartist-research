@@ -485,6 +485,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [294 ENVELOPE](experiments/20261207_s3r_exotic_envelope/REPORT.md) : 55,653 % contre 55,714 % CUT, 273 changements ; pas de gain.
 - [295 COUNTERVOICE](experiments/20261207_s3r_exotic_countervoice/REPORT.md) : interaction entre prix et flux initiateur, 55,640 % contre 55,714 % CUT ; 551 décisions changées.
 - [296 DRYADMAP](experiments/20261207_s3r_exotic_dryadmap/REPORT.md) : archives 2018–19 et dérivés identifiés ; risque temporel dans la jointure publiée, pas de fit.
+- [297 GYROSCOPE](experiments/20261207_s3r_exotic_gyroscope/REPORT.md) : angles dans le plan des retours, 55,670 % contre 55,714 % CUT ; 131 décisions changées.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
