@@ -470,6 +470,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [287 RECOIL](experiments/20261207_s3r_exotic_recoil/REPORT.md) : retour après l'extrême 55,649 %, sous CUT.
 - [288 BOOKREPLAY](experiments/20261207_s3r_exotic_bookreplay/REPORT.md) : prix/tailles différents à 6/8 coupures ; perte de l'état valide en 2021, aucun fit.
 - [289 BOOKFAULT](experiments/20261207_s3r_exotic_bookfault/REPORT.md) : meilleurs prix reconstruits croisés en 2021 ; état invalidé sans réparation supposée.
+- [290 CROSSCUT](experiments/20261207_s3r_exotic_crosscut/REPORT.md) : retournements pondérés 55,657 %, sous CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
