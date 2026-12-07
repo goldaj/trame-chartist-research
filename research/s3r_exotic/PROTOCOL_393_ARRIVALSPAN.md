@@ -1,0 +1,5 @@
+# H1-393 ARRIVALSPAN — mesurer la couverture d'un observateur avant le backtest
+
+Une seule tentative de téléchargement du journal ZMQ public déjà vérifié localement (source 0xb10c_memo-old du dépôt Bitcoin Block Arrival Time Dataset, blob ec064a8a543acdace0d93c162f8f2a73ee68ec0c), sans suivi de redirection, plafond 7 Mio + 1 octet. Vérifier au byte près le hash du blob Git ; conserver localement si valide. Retenir exclusivement événements dont la date déclarée d'observation est avant 2022. Vérifier schéma, retirer de l'analyse les hauteurs ambiguës (plusieurs lignes), compter intervalle de dates, trous et longs écarts de temps. Définir par hauteur le plus long tronçon si continuité de hauteur, observation non décroissante et délai ≤3 heures ; c'est un filtre indicatif, non preuve d'absence de réorg. Les prix et cibles ne sont jamais lus ici.
+
+Deux relectures sur le cache, petits contrôles de lacune, duplication et date plafond. Si le corpus n'inclut pas 2017–21, ne pas choisir rétrospectivement une meilleure époque et ne pas annoncer un résultat sur la cohorte entière. Publier seulement agrégats et empreintes. Alterner ensuite avec une autre famille.
