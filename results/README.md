@@ -285,6 +285,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [280 ETHSUPPLY](experiments/20261207_s3r_d1_ethsupply/REPORT.md) : Le bloc ancien n’est pas servi par cette route publique, pas d’appel au contrat.
 - [281 MIDTHREAD](experiments/20261207_s3r_d1_midthread/REPORT.md) : lisser les entrées 53,478 % contre TWIN 54,521 %, cible inchangée.
 - [282 PATHAMBIG](experiments/20261207_s3r_d1_pathambig/REPORT.md) : les deux chemins supposés se réduisent à des ratios OHLC, aucun fit.
+- [283 TWINSHORE](experiments/20261207_s3r_d1_twinshore/REPORT.md) : divergence des masses signées à 54,156 % contre TWIN 54,521 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
@@ -610,6 +611,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [361 ARCBEND](experiments/20261207_s3r_exotic_arcbend/REPORT.md) : courbure à 55,701 %, CUT 55,714 %, écart non établi.
 - [362 RANKFALL](experiments/20261207_s3r_exotic_rankfall/REPORT.md) : antériorité des paires 55,693 %, CUT 55,714 %.
 - [363 MIDTHREAD](experiments/20261207_s3r_exotic_midthread/REPORT.md) : medianes M1 55,625 % contre CUT 55,714 %, étiquettes inchangées.
+- [364 SEAM](experiments/20261207_s3r_exotic_seam/REPORT.md) : couture M1 55,713 %, comparable à CUT et à l’ordre permuté.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
