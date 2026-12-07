@@ -320,6 +320,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [310 NOWCANON](experiments/20261207_s3r_d1_nowcanon/REPORT.md) : destination canonique vers page introuvable, route écartée.
 - [311 ERASEHOUR](experiments/20261207_s3r_d1_erasehour/REPORT.md) : fragilité contre-factuelle 53,605 %, sous TWIN 54,521 %.
 - [312 OBLIQUE](experiments/20261207_s3r_d1_oblique/REPORT.md) : arbre oblique 52,640 %, axes 51,404 %, sous TWIN 54,521 %.
+- [313 NFCIVINTAGE](experiments/20261207_s3r_d1_nfcivintage/REPORT.md) : les deux exports millésimés répondent 503, aucun ajustement.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
