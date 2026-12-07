@@ -503,6 +503,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [303 HAARRELAY](experiments/20261207_s3r_exotic_haarrelay/REPORT.md) : transfert amplitude D1 à 55,643 % contre CUT 55,714 % ; témoin réordonné 55,775 % brut non confirmé.
 - [304 PRINTSPAN](experiments/20261207_s3r_exotic_printspan/REPORT.md) : deux autres journées Binance, 48/48 heures concordent ; mesures de taille et cadence, pas de fit.
 - [305 PRINTPROXY](experiments/20261207_s3r_exotic_printproxy/REPORT.md) : cadence minute à 55,726 % contre 55,866 % CUT sur 2 855 heures ajustables ; aucun gain.
+- [306 RUNPRINT](experiments/20261207_s3r_exotic_runprint/REPORT.md) : le signe des rafales diffère du flux net sur 23/72 heures ; sensibilité aux timestamps, pas de fit.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
