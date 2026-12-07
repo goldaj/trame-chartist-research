@@ -162,6 +162,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [157 RESIDUALNET](experiments/20261207_s3r_d1_residualnet/REPORT.md) : le plus grand réseau entraîné plus longtemps donne 53,16 %, sous TWIN 54,52 %.
 - [158 TIMBRE](experiments/20261207_s3r_d1_timbre/REPORT.md) : les enveloppes d’intensité donnent 54,09 %, sous TWIN 54,52 % et volume uniforme 54,19 %.
 - [159 FUNDINGECHO](experiments/20261207_s3r_d1_fundingecho/REPORT.md) : le croisement de la prime et du financement donne 54,58 % contre 54,52 % pour TWIN, gain non établi.
+- [160 SCALEREVERSAL](experiments/20261207_s3r_d1_scalereversal/REPORT.md) : 53,26 % contre 54,52 % TWIN ; la plus forte impulsion et son groupe n’améliorent pas la direction.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
