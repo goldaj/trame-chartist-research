@@ -1,0 +1,5 @@
+# H1-293 SPIDERSILK : structure d’un graphe de récurrences
+
+Les 32 retours horaires terminés forment 32 sommets ordonnés. Deux retours sont reliés si leurs niveaux, transformés en rangs moyens locaux, sont distants d’au plus quatre rangs. Mesurer la densité des arêtes à des écarts de 1, 2, 4, 8 et 16 heures, plus trois taux de triangles temporels contigus à pas 1, 2 et 4. Hypothèse : une texture de récurrence sépare les trajectoires impulsives des cycles, au-delà de CUT.
+
+Témoins de même dimension : permutation fixe des sommets paires puis impaires, graphe sur le rang des amplitudes au lieu des retours signés, et CUT seul. Ne pas traiter les ex æquo comme un ordre arbitraire. Bitstamp H1 antérieur à 2022, cohorte CUT de 43 800 origines, même surcouche mensuelle ridge et embargo 20 h, aucun retuning. Balanced accuracy, Brier, couverture, bascules, IC appariés par mois et bornes corrigées. Fixtures causalité, échelle, trous, ex æquo et distinction des témoins ; deux calculs CPU identiques. Réserves intactes et aucune sortie privée publiée.
