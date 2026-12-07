@@ -594,6 +594,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [352 TAPELOT24](experiments/20261207_s3r_exotic_tapelot24/REPORT.md) : 24 h exactes le 25 juillet, 155,38 MiB, bilan avant 160.
 - [353 TAPEFINALGATE](experiments/20261207_s3r_exotic_tapefinalgate/REPORT.md) : 155,38 MiB, encore 4/5 dates TRAIN et 1/4 MONITOR.
 - [354 TAPELOT25](experiments/20261207_s3r_exotic_tapelot25/REPORT.md) : 48 h exactes, 168,39 MiB ; revue avant lot suivant.
+- [355 TAPEEND](experiments/20261207_s3r_exotic_tapeend/REPORT.md) : 168,39 MiB, encore 2/3 jours TRAIN et 1/4 MONITOR, aucun modèle.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
