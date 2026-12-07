@@ -165,6 +165,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [160 SCALEREVERSAL](experiments/20261207_s3r_d1_scalereversal/REPORT.md) : 53,26 % contre 54,52 % TWIN ; la plus forte impulsion et son groupe n’améliorent pas la direction.
 - [161 FEARTWIST](experiments/20261207_s3r_d1_feartwist/REPORT.md) : 53,16 % contre 54,52 % TWIN ; le retournement de VIX/VIX3M n’améliore pas la direction.
 - [162 BACKSTITCH](experiments/20261207_s3r_d1_backstitch/REPORT.md) : 53,76 % contre 54,52 % TWIN ; la rotation à 54,15 % bat l’alignement réel.
+- [163 CROSSFADE](experiments/20261207_s3r_d1_crossfade/REPORT.md) : 54,42 % contre 54,52 % TWIN ; la compression par le volume ne change que deux décisions.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
