@@ -354,6 +354,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [229 WORKPRINT](experiments/20261207_s3r_exotic_workprint/REPORT.md) : emploi et chômage publiés donnent 55,695 %, sous CUT 55,714 %.
 - [230 PERPDISTANCE](experiments/20261207_s3r_exotic_perpdistance/REPORT.md) : l’écart marque–indice natif donne 55,681 %, sous CUT 55,714 %.
 - [231 SPECTRALCUT](experiments/20261207_s3r_exotic_spectralcut/REPORT.md) : 16 et 128 projections donnent 55,594 % et 55,463 %, sous CUT 55,714 %.
+- [232 CUSTODY](experiments/20261207_s3r_exotic_custody/REPORT.md) : l’arbitre marque–indice donne 55,728 % contre 55,714 % pour CUT, sans gain établi.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
