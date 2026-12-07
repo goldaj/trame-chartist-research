@@ -1,0 +1,7 @@
+# H1-239 COVWORD : sens du prochain mouvement et covariance des mots
+
+**55,211 %** sur les 43 800 origines H1 2017–21, contre **55,714 %** pour CUT. Écart -0,503 point, intervalle 95 % apparié mensuel [-0,790 ; -0,208]. Covariances diagonales 55,305 %, diagonale commune 55,337 %. Brier 0,246488 contre 0,245642 pour CUT. 3319 décisions modifiées (masse 7,584 %) ; 0/4 années ajustables au-dessus de CUT. Gain et seuil 60 % non établis.
+
+Même 17 champs et même mélange avec CUT ; les moments classés avec la covariance complète représentent 341 paramètres (a priori de classe inclus, standardisation commune non comptée), contre 69 sans covariances entre champs et 52 avec diagonale commune. Modèles gaussiens régularisés, pas d'ajustement à l'année évaluée, 2017 conservé en CUT faute d'historique de probabilités. La fixture montre des marges et moyennes égales avec dépendances de signe opposé : le modèle complet voit la différence, les diagonaux restent à 50 %. Tests bornes, unité et futur, rejet d'une heure manquante, deux exécutions identiques octet pour octet ; prix et prédictions par date privés.
+
+[Protocole avant exécution](https://github.com/goldaj/trame-chartist-research/blob/6c1053bdfb75ea486d3c1293be5ff0cdfa5cc216/research/s3r_exotic/PROTOCOL_239_COVWORD.md). Rejouer avec données Bitstamp et CUT54 : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_exotic.covword_h1_239 --out exotic239`. Réserves 2022–26 fermées ; pas d'ordres ni extrapolation de rentabilité.
