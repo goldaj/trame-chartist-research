@@ -1,0 +1,7 @@
+# D1-197 — Qualification du dernier semestre de positions CFTC
+
+**25/26 rapports** au S2 2021 sont appariés et tous 25 entrent avant 2022 avec les conventions +1 et +2 jours calendaires après la date du pied (minuit New York). Écarts entre date de situation et pied : 22 à trois jours, trois à six jours. L'unique exclusion est la situation du 2021-12-28, pied du 2022-01-03. Pas de trou interne entre états S2 qualifiés : les 24 intervalles font sept jours.
+
+Bilan des lots séquentiels : **190/195 qualifiés (97,44 %)** d'avril 2018 à décembre 2021. Quatre manquants ou non concordants, un hors fenêtre. Le dénominateur compte les rapports, pas les journées de marché ni les prévisions. Le champ `Updated` n'est pas une preuve de l'heure initiale ni de l'intégralité des versions. N'utiliser que l'état identifiable, disponible selon une convention prudente, et laisser les trous. Premier test à préenregistrer séparément, sans lire les réserves, avec contrôles d'âge seuls et de positions retardées.
+
+Protocole avant acquisition `2819bcc264db6d08708cc55c51f700b44b5f30f7`. Tests du parseur, des minuits été/hiver et du passage 2022 ; rejeu byte-à-byte sur cache. Commande `python -m research.s3r_d1.footclock21b_d1_197 --out daily197` (ajouter `--fetch` uniquement pour acquérir les pages officielles manquantes). [Métadonnées, sources et empreintes](metrics.json), sans diffusion des pages ni des positions brutes. Aucun fit, score de marché ou lecture de prix.
