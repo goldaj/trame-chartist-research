@@ -1,0 +1,7 @@
+# D1-291 MACROSEED — M2 tel qu’il était publié, pas tel qu’il est révisé
+
+[Protocole](../../../research/s3r_d1/PROTOCOL_291_MACROSEED.md) · [Code](../../../research/token_grammar/macroseed_d1.py) · [Mesures](metrics.json) · [Plan des deux horizons](../../../research/data/MACRO_VINTAGES_20261207.md)
+
+Les deux éditions [H.6 du 23 novembre](https://www.federalreserve.gov/releases/H6/20211123/) et [du 28 décembre 2021](https://www.federalreserve.gov/releases/H6/20211228/) sont accessibles. M2 désaisonnalisé : octobre à **+0,919 %** m/m dans l'édition de novembre et **+0,918 %** dans celle de décembre ; novembre à **+1,176 %** dans l'édition de décembre et absent de celle de novembre. Deux dates de publication, pas deux scores ni preuve que M2 prédit le BTC.
+
+Le premier parseur attendait l'intitulé de table dans ses cellules, alors qu'il est hors des cellules. Sa réponse valide a été conservée sans nouvelle requête. Le parseur final vérifie la légende de la page et la table 1 séparément. Deux GET au total, puis relecture locale identique. Pour l'emploi, [le communiqué BLS](https://www.bls.gov/news.release/archives/empsit_12032021.htm) fournit par exemple des chiffres de novembre datés du 3 décembre, pas un consensus. Les essais historiques WORKPRINT et POLICYMIX n'ont pas établi d'amélioration ; le prochain test qualifiera d'autres dimensions et les trous de 2020. Aucun fit ni jeu réservé ouvert.
