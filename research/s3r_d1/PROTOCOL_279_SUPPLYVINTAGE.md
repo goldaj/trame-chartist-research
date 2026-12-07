@@ -1,0 +1,3 @@
+# D1-279 SUPPLYVINTAGE — existe-t-il un dépôt historique contemporain ?
+
+Vérifier uniquement les métadonnées publiques de [coinmetrics/data](https://github.com/coinmetrics/data), qui décrit des CSV communautaires. Comparer date de création du dépôt, historique Geo GitHub avant 2022 si le dépôt existait et présence d'un millésime correspondant alors. Si création postérieure, le dépôt seul ne peut dater la disponibilité publique ; ne pas assimiler un commit ancien importé à une publication ancienne. Aucun téléchargement de CSV complet, donnée cible, réserve, entraînement, ni redistribution. Rappeler CC BY-NC 4.0 et ne pas extrapoler une autorisation d'usage commercial. Si le test échoue, chercher d'autres preuves sans simuler un délai de publication arbitraire.
