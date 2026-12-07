@@ -1,0 +1,7 @@
+# H1-207 PARALLAX : la tâche auxiliaire H3 n'aide pas la direction H1
+
+**55,302 %** avec la supervision H3 et le modèle compact (482 paramètres, 60 mises à jour), **55,238 %** avec 1 922 paramètres et 180 mises à jour, contre **55,714 %** pour CUT. Le modèle compact prend exactement les mêmes décisions sans auxiliaire ou avec auxiliaire permuté. Le modèle plus large n'en change qu'une face à son témoin sans auxiliaire et deux face au témoin permuté. Ce n'est donc pas un test où un réseau plus riche aurait utilisé davantage d'information H3 exploitable.
+
+43 800 origines, 35 040 ajustées pendant 2018–21 ; 2017 revient à CUT faute de prédictions CUT antérieures appariées. Le candidat plus large modifie 2 907 décisions par rapport à CUT (6,64 % pondérés) mais ne dépasse CUT sur aucune des quatre années ajustées ; Brier 0,246106 contre 0,245642. Les résultats s'appliquent à ces budgets CPU, cette loss et ce token seulement, pas à tout apprentissage multihorizon.
+
+[Protocole avant score](../../../research/s3r_exotic/PROTOCOL_207_PARALLAX.md) · [Code](../../../research/s3r_exotic/parallax_h1_207.py) · [Agrégats et empreintes](metrics.json). Deux exécutions identiques, fixtures causalité et trous OK. Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_exotic.parallax_h1_207 --out exotic207`. Réserves 2022–26 intactes.
