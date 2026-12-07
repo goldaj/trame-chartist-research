@@ -1,5 +1,10 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 20 h 15 : 392 cycles horaires et 310 quotidiens
+
+- 702 cycles numérotés et audits. Références inchangées : CUT 55,714 %, TWIN 54,521 %. Ni le découpage par volume ([H1](../results/experiments/20261207_s3r_exotic_liquidclock/REPORT.md), [D1](../results/experiments/20261207_s3r_d1_liquidclock/REPORT.md)) ni le couplage direct prix/positions CFTC ([H1](../results/experiments/20261207_s3r_exotic_footreact/REPORT.md), [D1](../results/experiments/20261207_s3r_d1_footreact/REPORT.md)) n'améliorent le repère.
+- [Arrivées Bitcoin](../results/experiments/20261207_s3r_exotic_blockpilot/REPORT.md) : 119 hauteurs communes sans trou dans un échantillon, 19 segments de six blocs de 25 à 111 minutes, pas de signal testé. [M2](../results/experiments/20261207_s3r_d1_m2arrival/REPORT.md) : nouvelle observation visible puis révisée à l'édition suivante. [GDPNow](../results/experiments/20261207_s3r_d1_nowcanon/REPORT.md) : route d'archive testée écartée, aucun fit. Réserve fermée.
+
 ## 7 décembre, 19 h 30 : 384 cycles horaires et 303 quotidiens
 
 - 687 cycles numérotés et audits. [Frontière de volatilité H1](../results/experiments/20261207_s3r_exotic_breathcut/REPORT.md) : 55,670 %, sous le découpage fixe 55,711 % et CUT 55,714 %. [D1](../results/experiments/20261207_s3r_d1_breathcut/REPORT.md) : 54,368 %, fixe 54,419 %, TWIN 54,521 %. Aucune cible atteinte, réserve fermée.
