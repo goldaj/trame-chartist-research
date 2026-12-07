@@ -1,0 +1,5 @@
+# H1-402 MARGINCAL — ajuster le seuil utile plutôt que le résidu de niveau
+
+Sur les mêmes 12 champs TRISCOPE 6/24/168 heures que FOURIERMAP, comparer Ridge résiduel et correction logistique pondérée par classe. Variables centrées/standardisées TRAIN, plancher écart type 0,1. Offset m = logit(CUT)−logit(seuil TRAIN), avec clip probabilités [1e-6,1−1e-6]. Apprendre la correction à m (intercepte + 12 champs) par 8 pas Newton amortis ×0,5, ridge 0,1 sur tous les coefficients, départ nul, gradient pondéré 0,5/n par classe du mois d'apprentissage cumulatif. Pour remettre la correction sur l'échelle de probabilité, p' = sigmoid(logit(CUT) + correction) et même seuil CUT. Témoin intercepte seul avec même objectif et Ridge résiduel apparié. Pas de balayage de paramètres.
+
+43 800 origines, embargo 20 heures, minimum TRAIN 720 heures, même disponibilité et repli CUT. Tester pondération et récupérabilité d'un signal artificiel et invariance au futur. Rapporter l'impact sur les décisions, précision équilibrée et Brier, différences appariées par mois. Deux relectures CPU, aucun appel ni jeu réservé ouvert.
