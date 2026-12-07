@@ -245,6 +245,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [240 WEEKNUL](experiments/20261207_s3r_d1_weeknul/REPORT.md) : 469/499 rotations de labels égalent le micro-gain relatif du meilleur des dix bras, aucun recalibrage.
 - [241 HEATBAND](experiments/20261207_s3r_d1_heatband/REPORT.md) : chocs après accalmie à 53,919 % contre TWIN 54,521 %, 47 changements.
 - [242 PERISCOPE](experiments/20261207_s3r_d1_periscope/REPORT.md) : énergie par moitié de journée à 54,343 % contre TWIN 54,521 %, 135 changements.
+- [243 LONGRUN](experiments/20261207_s3r_d1_longrun/REPORT.md) : persistance du flux horaire à 54,800 % contre TWIN 54,521 %, 26 changements et gain non confirmé.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
