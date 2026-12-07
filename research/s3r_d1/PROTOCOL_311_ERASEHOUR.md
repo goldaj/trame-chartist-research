@@ -1,0 +1,5 @@
+# D1-311 ERASEHOUR — contre-épreuves internes au token quotidien
+
+Pour le parcours des 24 rendements horaires clos du jour, étudier combien de fois son signe net change si on retire **une** heure ; ne jamais modifier le vrai prix de départ ni les cibles. Valeurs en ratios : net signé / variation absolue, fraction d'omissions changeant le signe (égalité distincte), différence des taux de bascule au cours des 12 dernières et 12 premières omissions, et part de bascules pondérée par volume. Témoin: tourner simultanément les couples rendement-volume de sept heures dans la fenêtre (qui conserve exactement signe net, bascules non ordonnées et volume pondéré, mais change leur localisation). Témoin frugal : deux premiers champs seulement. Aucune permutation entre jours, aucun futur.
+
+Cohorte de 1 826 origines pré-2022, même seuil TWIN, Ridge résiduel, embargo 20 jours et minimum 90. Fixtures de collision à rendements identiques triés, unité/causalité et invariants de rotation ; deux calculs CPU et mesures par blocs mensuels, réserve fermée. Ne pas interpréter une omission comme un trade exécutable.
