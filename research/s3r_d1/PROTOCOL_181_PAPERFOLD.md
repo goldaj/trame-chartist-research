@@ -1,0 +1,5 @@
+# D1-181 PAPERFOLD — replier une journée au milieu
+
+Sur la journée finie, huit log-rendements non chevauchants de trois heures (le premier part de la clôture de la veille). Plier l'axe du temps à midi UTC : appariement de [00–03,03–06,06–09,09–12] avec [21–24,18–21,15–18,12–15]. Pour chaque paire (a,b), calculer (|a+b|−|a−b|)/(|a|+|b|) et (b−a)/(|a|+|b|), zéro si dénominateur nul. Huit champs. Hypothèse : une symétrie autour du milieu de journée atténue ou confirme la trajectoire ; ce n'est pas la comparaison de la forme de deux jours du cycle 178.
+
+Témoins de même dimension : paire séparée de douze heures (sans miroir) et miroir dont le second côté est tourné d'une tranche (jonction synthétique). TWIN seul. Ajustement annuel ridge D1-177, 1 826 dates UTC Bitstamp 2017–21, embargo 20 jours, même TWIN/labels/priors gelés. Fixtures de signe et alignement, invariances prix/futur, lacune. BA/Brier et bascules, bootstrap apparié mensuel seed 20261206 et 2 000 tirages, 5 % corrigé pour trois, 4/5 années gagnées. Deux passes, aucune réserve ni sortie par cas publiée.
