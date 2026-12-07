@@ -1,0 +1,5 @@
+# H1-366 PRISM — orientation des triples corps, mèche, volume
+
+24 bougies H1 closes de Bitstamp. Chaque bougie est un point 3D : corps signé / range, mèche basse moins haute / range, volume / volume de la fenêtre. Si un dénominateur est nul, rapport nul. Chaque triple consécutif fournit un déterminant signé ; prendre séparément les 11 premiers et 11 derniers, moyenne et médiane signées (quatre champs). Contrôle amplitude : mêmes résumés en valeur absolue. Contrôle désynchronisé : rotation fixe de six heures du seul canal volume, gardant mêmes distributions, corps et mèches en ordre réel. Une fixture à vecteurs de base doit distinguer deux orientations de même module, une fenêtre plate rester nulle, et une modification après la coupure ne doit pas changer le token.
+
+Cohorte CUT 43 800 origines, source épinglée, aucun accès aux réserves. Fit Ridge mensuel en résidu et mêmes seuils, embargo 20 heures, minimum TRAIN 720. CUT exact sur les origines non ajustables. Comparer BA, Brier et deltas par blocs mensuels avec borne corrigée >0 contre les trois contrôles. Deux relectures CPU identiques, aucun ordre ni score de rentabilité.
