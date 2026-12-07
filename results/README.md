@@ -517,6 +517,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [310 TAPECALENDAR](experiments/20261207_s3r_exotic_tapecalendar/REPORT.md) : 52 jours fixés ; 40 jours valides supplémentaires requis au minimum avant un fit.
 - [311 TAPELOT1](experiments/20261207_s3r_exotic_tapelot1/REPORT.md) : deux jours TRAIN qualifiés, 48/48 bougies concordent ; 5,10 MiB, aucun fit.
 - [312 HOURISOBAR](experiments/20261207_s3r_exotic_hourisobar/REPORT.md) : horloge d’activité à 55,666 % contre CUT 55,714 %, 277 changements.
+- [313 TAPELOT2](experiments/20261207_s3r_exotic_tapelot2/REPORT.md) : deux autres jours TRAIN, 48/48 heures concordent ; 10,46 MiB cumulés, aucun fit.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
