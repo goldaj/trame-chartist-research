@@ -1,0 +1,5 @@
+# D1-208 — SLIDECODE
+
+Le langage des amplitudes peut être relatif aux mêmes heures des jours précédents et non à toute la journée. Pour chacun des rendements H1 du jour UTC achevé, moyenne des signes de sa différence avec les rendements de la même heure des sept jours achevés précédents (égalité à 1e-12 près = zéro). Agréger en quatre blocs de six : moyenne du rang centré et fréquence de rang absolu ≥5/7. Témoins : heure de référence décalée de sept places circulaires dans chacun des jours précédents ; ou comparer à toutes les 168 observations antérieures sans notion d'heure (même seuil de rang). TWIN sans ajout.
+
+Fixture heures de référence ayant même histogramme mais phase différente, zéro et égalités, refus d'un trou et invariance d'échelle/futur. Évaluation appariée D1-207, 1 826 clôtures 2017–21, seuil TRAIN et embargo de 20 jours. BA, Brier, changements, bootstrap mensuel ; borne corrigée positive contre les trois contrôles et au moins 4/5 années devant chacun. Double calcul, aucun téléchargement, réserve ni ordre.
