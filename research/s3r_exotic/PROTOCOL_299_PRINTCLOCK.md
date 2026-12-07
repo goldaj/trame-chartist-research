@@ -1,0 +1,3 @@
+# H1-299 PRINTCLOCK : preuve d’une archive des transactions Binance antérieure à 2022
+
+Premier jalon d’un capteur de taille et cadence des transactions agrégées. Lire la documentation officielle Binance. Faire au plus une requête publique sans clé et sans redirection : fichier CHECKSUM du lot spot BTCUSDT aggTrades du 1 janvier 2019, voie officielle data.binance.vision. Limite 2 KiB ; ne pas télécharger le ZIP, ne pas suivre un renvoi, ni essayer d’autre hôte ou date. Vérifier format SHA-256 et nom exact. Documenter les horloges déclarées ainsi que leur différence avec le temps de réception. Aucune preuve de couverture en partant du seul CHECKSUM, aucune prédiction, aucune réserve ouverte.
