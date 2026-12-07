@@ -1,0 +1,3 @@
+# D1-274 KRAKENCOST — combien coûte réellement un corpus de jours ?
+
+Sans réseau ni cibles, compter le coût du bloc D1-273 et extrapoler mécaniquement à 90 dates de fit + 30 dates de diagnostic distinctes. Donner scénarios 1, observé et 5 pages par date, coût à taille moyenne mesurée et borne maximale à 512 KiB/page. Exprimer l’écart avec le calendrier de 52 jeudis déjà rejeté. Une mesure de bloc ne dit rien sur la distribution des tailles (notamment les périodes chargées). Pas d'autorisation de nouvelles requêtes ou d’achat, ni de réduction du seuil à six heures par cas. Énoncer à part les conditions d’un calendrier faisable (dates fixes, lieu distinct, horloge d’exécution, réserve fermée, coût et taux d'échec). Deux relectures identiques.
