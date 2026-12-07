@@ -1,0 +1,5 @@
+# D1-134 ANTIPHONY : la réponse musicale ne change aucune direction
+
+**54,52 %**, exactement les mêmes 1 826 décisions que TWIN et que les deux témoins. Brier 0,24773574 contre 0,24773583 pour TWIN, écart négligeable. 1 706 jours ajustables, aucun mois gagné parmi 56. La géométrie des accents a bien changé dans la fixture, mais l'overlay régularisé à l'échelle fixée change à peine les probabilités. Ce test n'établit pas l'absence d'effet pour un encodeur ou un budget différent et ne justifie pas un réglage après score.
+
+[Protocole avant score](../../../research/s3r_d1/PROTOCOL_134_ANTIPHONY.md) · [Code](../../../research/s3r_d1/antiphony_d1_134.py) · [Agrégats et empreintes](metrics.json). Deux exécutions identiques, fixtures causalité et trous OK. Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_d1.antiphony_d1_134 --out daily134`. Réserves 2022–26 intactes.
