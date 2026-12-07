@@ -489,6 +489,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [296 DRYADMAP](experiments/20261207_s3r_exotic_dryadmap/REPORT.md) : archives 2018–19 et dérivés identifiés ; risque temporel dans la jointure publiée, pas de fit.
 - [297 GYROSCOPE](experiments/20261207_s3r_exotic_gyroscope/REPORT.md) : angles dans le plan des retours, 55,670 % contre 55,714 % CUT ; 131 décisions changées.
 - [298 PRISMFIELD](experiments/20261207_s3r_exotic_prismfield/REPORT.md) : 128 champs à 55,646 %, 16 à 55,594 %, CUT 55,714 %. La largeur dupliquée donne le même résultat que 16.
+- [299 PRINTCLOCK](experiments/20261207_s3r_exotic_printclock/REPORT.md) : manifeste d’une archive publique Binance BTC/USDT au 1/01/2019 vérifié ; pas de ZIP ni de fit.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
