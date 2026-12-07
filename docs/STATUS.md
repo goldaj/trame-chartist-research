@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 22 h 52 : 421 cycles horaires et 337 quotidiens
+
+- 758 cycles et audits ; CUT 55,714 % et TWIN 54,521 %, réserve fermée, cibles inchangées.
+- [Sélection conditionnelle H1](../results/experiments/20261207_s3r_exotic_grammarpick/REPORT.md) : 41 candidats, 64,642 % oracle et 55,695 % causal. [D1](../results/experiments/20261207_s3r_d1_grammarrout/REPORT.md) : 40 candidats, 81,659 % oracle et 54,122 % causal. Ce sont des plafonds avec labels connus ; pas de gain de routage établi. [Apprentissage sur désaccord D1](../results/experiments/20261207_s3r_d1_dispute/REPORT.md) : 52,750 %.
+- [Bascule H1](../results/experiments/20261207_s3r_exotic_grammarshift/REPORT.md) : 55,629 % contre 55,612 % en alternance, aucun gain établi. Grammaires emboîtées [H1](../results/experiments/20261207_s3r_exotic_nestedchild/REPORT.md) et [D1](../results/experiments/20261207_s3r_d1_nestedday/REPORT.md) : 55,605 % et 52,648 %, sous les repères et témoins.
+- Macro : [63 opérations ON RRP](../results/experiments/20261207_s3r_exotic_rrpq2/REPORT.md), horloge d'annonce non certifiée ; [huit communiqués BCE 2021](../results/experiments/20261207_s3r_d1_ecbpace/REPORT.md), distinction d'une répétition de rythme d'une annonce nouvelle.
+
 ## 7 décembre, 22 h 15 : 415 cycles horaires et 330 quotidiens
 
 - 745 cycles et audits, repères CUT 55,714 % et TWIN 54,521 %, réserve fermée, cibles non atteintes.
