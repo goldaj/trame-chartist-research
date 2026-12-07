@@ -464,6 +464,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [284 BLOCKBEAT](experiments/20261207_s3r_exotic_blockbeat/REPORT.md) : alternance des métriques réseau 55,639 %, sous CUT.
 - [285 BOOKTICK](experiments/20261207_s3r_exotic_booktick/REPORT.md) : 33 messages de carnet, une arrivée tardive à la coupure ; aucun fit.
 - [286 BOOKSTATE](experiments/20261207_s3r_exotic_bookstate/REPORT.md) : 31 états valides, meilleurs prix et tailles changent si on utilise l'heure exchange ; aucun fit.
+- [287 RECOIL](experiments/20261207_s3r_exotic_recoil/REPORT.md) : retour après l'extrême 55,649 %, sous CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
