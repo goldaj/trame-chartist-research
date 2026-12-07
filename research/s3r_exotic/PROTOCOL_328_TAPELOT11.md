@@ -1,0 +1,5 @@
+# H1-328 TAPELOT11 — Banque de transactions, fin du deuxième tour
+
+Deux dates TRAIN, 14 novembre puis 12 décembre 2019, imposées par l’ordre calendrier après [H1-326](../../results/experiments/20261207_s3r_exotic_tapelot10/REPORT.md). Les bougies H1 Binance utilisées pour la comparaison sont épinglées SHA-256 `63572600e87350f1d5679049a44e8338cf7b692d0c67220dc316267a91af108b` (novembre) et `87267b84d9f0e64ec94799d62de6730825c6a44f154ada5ed8c2dd267df78481` (décembre).
+
+Par date, un fichier CHECKSUM (2 KiB max) puis un ZIP public Binance BTCUSDT aggTrades (8 MiB max), sans redirection ni réessai. Un refus HTTP arrête le lot. Avec 75,49 MiB au départ et 16 MiB au pire pour les ZIP, ce lot ne franchit pas la revue à 96 MiB. Stopper/revoir avant le prochain lot si sa borne max franchit cette revue. Ne pas substituer une date refusée. Vérifier SHA-256, continuité et reconstruction exacte des neuf champs sur 24 heures ; examiner les contrôles d’ordre de RUNPRINT sans accès aux cibles. Rejouer localement sans requête. Publier mesures agrégées seules. Aucun entraînement, aucune réserve, aucun changement de modèle, d’objectif ou de seuil.
