@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 17 h 00 : 359 cycles horaires et 279 quotidiens
+
+- 638 cycles numérotés, audits compris. CUT H1 **55,714 %**, TWIN D1 **54,521 %**, cibles non confirmées. [MASSFERRY H1](../results/experiments/20261207_s3r_exotic_massferry/REPORT.md) : 55,669 %, aucun gain vérifié.
+- [TAPELOT28](../results/experiments/20261207_s3r_exotic_tapelot28/REPORT.md) : collecte arrêtée selon le garde-fou, 184,80 MiB, 30 dates TRAIN et 12 MONITOR. 690 origines TRAIN au maximum, 720 requises. Aucun fit ; les autres familles sont actives.
+- D1 : [SUPPLYMAP](../results/experiments/20261207_s3r_d1_supplymap/REPORT.md) 1 094 dates communes ; [SUPPLYCLOCK](../results/experiments/20261207_s3r_d1_supplyclock/REPORT.md) et [SUPPLYVINTAGE](../results/experiments/20261207_s3r_d1_supplyvintage/REPORT.md) n’établissent pas de millésime d’époque pour entraîner le duo. Aucun score ni réserve ouverte.
+
 ## 7 décembre, 16 h 30 : 353 cycles horaires et 273 quotidiens
 
 - 626 cycles numérotés, audits compris. CUT H1 **55,714 %**, TWIN D1 **54,521 %**, cibles non confirmées.
