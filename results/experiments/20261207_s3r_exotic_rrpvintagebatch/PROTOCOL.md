@@ -1,0 +1,3 @@
+# H1-433 RRPVINTAGEBATCH
+
+Après le succès partiel H1-430, reprendre uniquement les cinq paires date×millésime dont la requête avait expiré ; ne pas relancer les trois téléchargements valides. Une tentative par paire, au plus deux en parallèle, délai 22 s et 32 Kio chacune. Garder la route ciblée et les mêmes contrôles et cellules manquantes que dans H1-430 (en-tête, dates, égalité décimale, provenance), support complet antérieur à 2022. Compiler les huit résultats avec les trois corps en cache inchangés, deux replays identiques. Une absence de réponse n'est jamais une absence d'observation et ne justifie pas une nouvelle répétition de cette voie sans une source indépendante. Aucun chiffre brut republié, aucun fit ni accès aux cours.
