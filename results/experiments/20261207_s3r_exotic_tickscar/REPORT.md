@@ -1,0 +1,7 @@
+# H1-240 TICKSCAR : les terminaisons de clôture portent-elles une cicatrice ?
+
+**55,675 %** sur 43 800 origines H1 2017–21, contre **55,714 %** pour CUT. Écart -0,039 point, intervalle 95 % apparié mensuel [-0,109 ; 0,027]. Contrôles : grille décalée de 8 cents 55,710 %, décalée de 17 cents 55,700 %. Brier 0,245639 contre 0,245642 pour CUT. 241 décisions modifiées (masse 0,551 %) ; 20/59 mois ajustables au-dessus de CUT. Gain et seuil 60 % non établis.
+
+La clôture d'origine tombe sur une maille exacte dans 11,97 % des cas, contre 3,52 % et 3,50 % pour les phases décalées. Cette concentration de fins de prix n'est pas une preuve de prévision. Quatre champs de fréquence, dernier état, direction après anciens contacts et interaction avec CUT. Le troisième champ ne lit que les transitions déjà terminées avant la décision. Fixtures : égalité réelle et prix hors cent, phase décalée, changement conjoint d'unité et de maille, futur, trou et SCORE absent de l'ajustement. Rejeu exact des métriques et de l'archive privée, aucun prix ni prévision horaire publié.
+
+[Protocole avant exécution](https://github.com/goldaj/trame-chartist-research/blob/e3dccef9d90c57c5a978ccdf371b76cdaf203642/research/s3r_exotic/PROTOCOL_240_TICKSCAR.md). Rejouer avec données Bitstamp et CUT54 : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_exotic.tickscar_h1_240 --out exotic240`. Réserves 2022–26 fermées ; pas d'ordres ni extrapolation de rentabilité.
