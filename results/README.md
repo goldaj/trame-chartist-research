@@ -306,6 +306,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [296 M2SEAM](experiments/20261207_s3r_d1_m2seam/REPORT.md) : M2 de janvier 2021 déjà publié dans l’édition hebdomadaire ; ne pas compter la parution mensuelle comme nouveau choc. Pas de fit.
 - [297 M2CALENDAR](experiments/20261207_s3r_d1_m2calendar/REPORT.md) : index statique sans dates historiques ; calendrier chargé par releaseDates.json, aucun fit.
 - [298 M2MANIFEST](experiments/20261207_s3r_d1_m2manifest/REPORT.md) : 226 communiqués datés, dont seulement 11 après passage au format mensuel ; aucun score.
+- [299 WHOLEFUSION](experiments/20261207_s3r_d1_wholefusion/REPORT.md) : 23 sorties, sept familles, moyenne 54,054 % et interaction 52,080 % contre TWIN 54,521 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
@@ -646,6 +647,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [376 HEIGHTLOCK](experiments/20261207_s3r_exotic_heightlock/REPORT.md) : route plage 404 ; phase halving arithmétique validée, horloge non qualifiée, aucun fit.
 - [377 HEIGHTPAGE](experiments/20261207_s3r_exotic_heightpage/REPORT.md) : huit en-têtes autour de 630000 validés, convention de cutoff distinguée de la réception ; aucun fit.
 - [378 CHRONOGATE](experiments/20261207_s3r_exotic_chronogate/REPORT.md) : adaptatif 52,986 % (+0,705 point vs fixe apparié), sous CUT 55,714 %, écart d'âge seul non établi.
+- [379 WHOLEFUSION](experiments/20261207_s3r_exotic_wholefusion/REPORT.md) : 22 sorties, sept familles, interaction 55,650 % contre CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
