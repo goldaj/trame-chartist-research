@@ -1,0 +1,5 @@
+# H1-278 — RIVET
+
+Sur quatre groupes contigus de huit clôtures connues, calculer une ancre : moyenne des sept premiers log-prix pondérée par leurs volumes horaires, sans le huitième. Inclure deux champs par groupe : (8e log-prix−ancre)/étendue des huit log-prix, et moyenne des signes des huit écarts à l'ancre (zéro sur égalité à 1e-12 près). L'ancre représente des clôtures pondérées, pas un VWAP de transactions. Poids uniformes si les sept volumes valent zéro. Témoins : uniformes partout (pas d'ancre de volume), ou rouler les sept poids de trois places sans bouger les prix, et CUT seul.
+
+Fixture : même prix, volume concentré de part et d'autre ; séparation des témoins, invariance du prix et de l'unité de volume, trou et futur. Cache Bitstamp et CUT gelés 43 800 origines 2017–21 ; fit résiduel mensuel H1-273 (720 cas TRAIN, embargo 20 heures, ridge et mêmes seuils). BA, Brier, changements, bootstrap mensuel apparié, borne corrigée contre les trois contrôles et au moins 80 % des mois utilisables. Rejouer deux fois, sans accès aux réserves ni ordre.
