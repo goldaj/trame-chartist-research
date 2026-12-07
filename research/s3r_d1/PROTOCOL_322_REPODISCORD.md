@@ -1,0 +1,7 @@
+# D1-322 REPODISCORD — les ailes des pensions apportent-elles plus que leur médiane ?
+
+Sur le cache officiel H1-405, trier les 937 dates de valeur et maintenir les deux `NA` comme trous. Vérifier l'intervalle maximal entre dates de valeur ≤5 jours avant ajustement. Éligibilité **simulée** au minuit UTC six jours calendaires après la date de valeur, pas une heure ou un millésime attestés. Ce retard évite toute lecture du jour même, des week-ends et des révisions habituelles à court délai ; il ne valide pas les états historiques d'époque. Pas de test événementiel.
+
+Par séance disponible, coder écart du niveau médian à la médiane des 10 séances précédentes, divisé par 0,1 point de taux puis tanh ; coder de même l'écart de déséquilibre d'ailes, en mêmes unités. Exiger les 11 dates toutes numériques, sans traverser les deux trous. Comparer TWIN, médiane seule, ailes seules, additif des deux et leurs deux champs + produit. Placebo : mêmes champs interactifs provenant de la dernière date disponible une semaine civile supplémentaire avant l'origine. Même masque où les deux fenêtres existent et restent dans l'archive, aucune imputation, repli TWIN ailleurs.
+
+1 826 origines D1 UTC, minimum TRAIN 90 jours éligibles et 40 dates SOFR distinctes, embargo 20 jours. BA, Brier et écarts par mois, décompter dates distinctes. Fixtures de garde de six jours, trous, fenêtre future ; relecture exacte. Aucun appel réseau, réserve fermée, diagnostic rétrospectif seulement.
