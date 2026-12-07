@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 21 h 45 : 409 cycles horaires et 325 quotidiens
+
+- 734 cycles numérotés et audits. Repères CUT 55,714 % et TWIN 54,521 %, réserve fermée, cibles 60 % et 70 % non atteintes.
+- [CENSUS H1](../results/experiments/20261207_s3r_exotic_census/REPORT.md) 55,654 %, [ORDERLOOM H1](../results/experiments/20261207_s3r_exotic_orderloom/REPORT.md) 55,630 %, [WICKVETO D1](../results/experiments/20261207_s3r_d1_wickveto/REPORT.md) 53,732 % : les découpages et l'association rendement-volume ne dépassent pas les repères.
+- [SOFR D1](../results/experiments/20261207_s3r_d1_repodiscord/REPORT.md) 54,140 % avec retard simulé, [pénalité entre cadrages D1](../results/experiments/20261207_s3r_d1_pairpenalty/REPORT.md) 54,258 %, aucun gain établi. [BCE](../results/experiments/20261207_s3r_d1_ecbfork/REPORT.md) : quatre décisions qualifiées, pas de fit. [Contrôle géomagnétique H1](../results/experiments/20261207_s3r_exotic_magplacebo/REPORT.md) 55,675 %, pas de signal établi.
+
 ## 7 décembre, 21 h 15 : 403 cycles horaires et 319 quotidiens
 
 - 722 cycles numérotés et audits. Repères CUT 55,714 % et TWIN 54,521 %, réserve fermée. [VOTELIMIT](../results/experiments/20261207_s3r_exotic_votelimit/REPORT.md) : à H+1, 57,753 % est une borne oracle pour les sept décisions binaires existantes, pas une prédiction ni une borne de TRAME.
