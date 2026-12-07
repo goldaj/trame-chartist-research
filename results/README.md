@@ -675,6 +675,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [392 BLOCKPILOT](experiments/20261207_s3r_exotic_blockpilot/REPORT.md) : 19 segments de six blocs entre 24,8 et 111,0 minutes ; aucun modèle.
 - [393 ARRIVALSPAN](experiments/20261207_s3r_exotic_arrivalspan/REPORT.md) : 72 693 blocs observés en 2019–20, 13 hauteurs manquantes, aucun fit.
 - [394 BLOCKCLOCK](experiments/20261207_s3r_exotic_blockclock/REPORT.md) : 55,7197 % ; 55,7196 % pour le témoin de même durée, aucun gain établi.
+- [395 RANKLAG](experiments/20261207_s3r_exotic_ranklag/REPORT.md) : concordance retardée 55,518 %, témoin simultané 55,700 %, CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
