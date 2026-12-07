@@ -1,0 +1,69 @@
+{
+  "cycle": "D1-359",
+  "fit": false,
+  "implementation_sha256": "15d622bdda03a58dfffc861f30ce1bb222f3cc5dc60a31411acfcec0039befc1",
+  "pages": {
+    "20200312": {
+      "eligible_utc": "2020-03-14",
+      "header_time": null,
+      "labels": {
+        "assets": "Total assets",
+        "reserves": "Reserve balances with Federal Reserve Banks",
+        "reverse_repo": "Reverse repurchase agreements 12",
+        "tga": "U.S. Treasury, General Account"
+      },
+      "passed": true,
+      "sha256": "cb4268d43c4fc6d2473153d61a521d3a6347878b16a0edcfcbe7784b73fc0ce0",
+      "source": "https://www.federalreserve.gov/releases/h41/20200312/h41.htm",
+      "wednesday": "2020-03-11"
+    },
+    "20200319": {
+      "eligible_utc": "2020-03-21",
+      "header_time": "16:30 America/New_York (annonc\u00e9e, non observ\u00e9e)",
+      "labels": {
+        "assets": "Total assets",
+        "reserves": "Reserve balances with Federal Reserve Banks",
+        "reverse_repo": "Reverse repurchase agreements 12",
+        "tga": "U.S. Treasury, General Account"
+      },
+      "passed": true,
+      "sha256": "4e9e58b82a2e73f506717799690f39a6bb755e621b8039055c152d52eac50357",
+      "source": "https://www.federalreserve.gov/releases/h41/20200319/h41.htm",
+      "wednesday": "2020-03-18"
+    },
+    "20200326": {
+      "eligible_utc": "2020-03-28",
+      "header_time": null,
+      "labels": {
+        "assets": "Total assets",
+        "reserves": "Reserve balances with Federal Reserve Banks",
+        "reverse_repo": "Reverse repurchase agreements 12",
+        "tga": "U.S. Treasury, General Account"
+      },
+      "passed": true,
+      "sha256": "0b5f9bd801770a7b303521fe0fec5b26a9c41f765e75b3d3c6d613364ab54eb9",
+      "source": "https://www.federalreserve.gov/releases/h41/20200326/h41.htm",
+      "wednesday": "2020-03-25"
+    }
+  },
+  "pairs": {
+    "20200312:20200319": {
+      "delta_residual_usd_millions": {
+        "reserves": 0,
+        "reverse_repo": 0,
+        "tga": 0
+      },
+      "passes_rounding": true
+    },
+    "20200319:20200326": {
+      "delta_residual_usd_millions": {
+        "reserves": 0,
+        "reverse_repo": 0,
+        "tga": 0
+      },
+      "passes_rounding": true
+    }
+  },
+  "prior_metrics_sha256": "a03505877947d43986a11dceea41b135acbe1dde668ea1e3c974a441ee964d9c",
+  "protocol": "b20685c4f26cf8533d9fb1d7f9066f724f5b3992"
+}
