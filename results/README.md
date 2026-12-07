@@ -635,6 +635,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [373 REFUGEOPEN](experiments/20261207_s3r_exotic_refugeopen/REPORT.md) : SP500 export 503, lien GLD XLSX confirmé par HEAD, aucun corpus ni fit.
 - [374 TWOPULSE](experiments/20261207_s3r_exotic_twopulse/REPORT.md) : factoriel frontières × modèle, adaptatif 52,618 % Bayes et 52,914 % Ridge, témoin fixe apparié 53,444 %.
 - [375 EVENTRESERVOIR](experiments/20261207_s3r_exotic_eventreservoir/REPORT.md) : réseau non bayésien, fixe 53,417 %, adaptatif 52,800 %, CUT 55,714 %.
+- [376 HEIGHTLOCK](experiments/20261207_s3r_exotic_heightlock/REPORT.md) : route plage 404 ; phase halving arithmétique validée, horloge non qualifiée, aucun fit.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
