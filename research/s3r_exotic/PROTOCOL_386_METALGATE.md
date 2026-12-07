@@ -1,0 +1,5 @@
+# H1-386 METALGATE — distinguer clôture or/ETF, publication et droits
+
+Contrôler le périmètre publiable et la résolution temporelle de GLD à partir des documents publics déjà repérés : [sponsor](https://www.spdrgoldshares.com/usa/gld/), [conditions](https://www.spdrgoldshares.com/terms-and-conditions/), [horaires NYSE](https://www.nyse.com/trade/trading-information). Évaluer une source de remplacement lente avec une édition authentifiée du Pink Sheet et les annonces contemporaines de la Banque mondiale ; aucune valeur de prix n'est extraite ici. Aucun usage d'un nouveau fichier de cotations, pas de requête à l'archive XLSX, pas de demande adressée aux fournisseurs.
+
+Sur une annonce seulement datée, tester un sas conventionnel : date affichée + un jour civil complet, éligibilité à 00:00 UTC du surlendemain (prudence pour un fuseau de publication non déclaré). Sur dates de mars–mai 2019, illustrer les compteurs d'éditions distinctes, pas de briques H1 indépendantes. Qualifier la provenance du champ et interdire fit si les droits de réutilisation spécifiques à la série de tiers ne sont pas établis. Ce cycle n'est ni une mesure de corrélation ni un modèle BTC.
