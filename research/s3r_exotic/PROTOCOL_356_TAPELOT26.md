@@ -1,0 +1,3 @@
+# H1-356 TAPELOT26 — 24 octobre 2019 MONITOR
+
+Prochaine date du calendrier, à 168,39 MiB avant lot et 176,39 au pire, revue H1-355 effectuée. Référence H1 Binance SHA-256 `d44a2b3e463683c8bfc61c2f15f156665dc3dd3835e69c2ea3b49a518ca14b43`. 8 MiB/date et 192 supplémentaires inchangés. Un checksum puis un ZIP, pas de redirection, réessai ou substitution. Contrôler SHA-256, continuité et neuf champs des bougies ; descriptif RUNPRINT avec ordre inversé. Deux relectures identiques. Aucun fit, score, cible, réserve, ou publication des transactions brutes. Vérifier dépense réelle et marge des deux partitions avant une autre date.
