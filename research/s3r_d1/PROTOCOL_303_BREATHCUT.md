@@ -1,0 +1,5 @@
+# D1-303 BREATHCUT — frontière interne de changement d'amplitude
+
+Sur les 24 rendements H1 observables à la clôture du jour UTC (25 clôtures nécessaires), choisir la position k de 6 à 18 qui maximise |part de variation quadratique cumulée − k/24|. En cas d'égalité, k le plus proche de 12, puis le plus petit. La coupe est interne à un jour déjà clos, jamais imputée aux dates intrajournalières antérieures. Coder séparément de part et d'autre le rendement net / somme des rendements absolus et la part de variation quadratique gauche moins part du temps. Pas de valeur brute.
+
+Tester Ridge résiduel à TWIN suivant MISALIGN-D1 : pli mensuel cumulatif, embargo 20 jours, minimum 90. Comparer à TWIN, coupe fixe 12 et coupe miroir 24−k sur les mêmes données et avec trois champs. Contrôles de collision (mêmes amplitudes triées, pic déplacé), d'unité et de modification future. Publier précision équilibrée, Brier et écarts par blocs mensuels sur 1 826 origines pré-2022, deux relectures CPU. Aucune réserve ni publication par cas.
