@@ -122,6 +122,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [117 CONDUCTOR](experiments/20261207_s3r_d1_conductor/REPORT.md) : les erreurs horaires résolues donnent 53,86 % contre 54,52 % pour TWIN.
 - [118 WINDING](experiments/20261207_s3r_d1_winding/REPORT.md) : les tours de la courbe prix-volume donnent 54,19 % contre 54,52 % pour TWIN.
 - [119 CALDERA](experiments/20261207_s3r_d1_caldera/REPORT.md) : la coupure à rupture d’amplitude donne 53,92 % contre 54,52 % pour TWIN.
+- [120 TREASURY](experiments/20261207_s3r_d1_treasury/REPORT.md) : la pente et courbure des taux USD donnent 54,10 % contre 54,52 % pour TWIN.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
