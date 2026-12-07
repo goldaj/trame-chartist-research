@@ -629,6 +629,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [370 SHADOWLINK](experiments/20261207_s3r_exotic_shadowlink/REPORT.md) : recouvrement des mèches, 55,699 % contre CUT 55,714 %, écart non établi.
 - [371 CARRYTURN](experiments/20261207_s3r_exotic_carryturn/REPORT.md) : écart de financement ETH–BTC à 55,688 % contre CUT 55,714 %, écart non établi.
 - [372 JOBSEAM](experiments/20261207_s3r_exotic_jobseam/REPORT.md) : fuseau BLS avant/après été confirmé ; deux archives corrigées ne donnent pas un millésime initial certifié. Aucun fit.
+- [373 REFUGEOPEN](experiments/20261207_s3r_exotic_refugeopen/REPORT.md) : SP500 export 503, lien GLD XLSX confirmé par HEAD, aucun corpus ni fit.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
