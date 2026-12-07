@@ -1,0 +1,5 @@
+# H1-388 PREANCHOR — ancre de hauteur avant le premier pli de mesure
+
+Fixer la hauteur 440 000 avant requête, distincte du halving examiné en H1-377. Au plus deux GET HTTPS bornés (64 Kio chacun) à l'API Esplora Blockstream, pages finissant à 439 996 et 440 006, sans redirection ni reprise. Vérifier 20 hauteurs consécutives, liens de hash, dates déclarées en 2016, puis comparer la médiane des 11 timestamps d'en-tête (bloc compris) au champ médiantime pour 440 000–440 006. Une ancre éligible par convention attend le maximum déclaré entre les hauteurs 440 000 et 440 006, plus une heure ; son timestamp n'est pas une réception réseau.
+
+Vérifier phase modulo 210 000 et tests de rupture synthétique si validation réussie. Publier empreintes et agrégats, pas de chronologie de prix, de récupération massive ni d'inférence de signal BTC. Cette ancre précède MONITOR 2017, pas nécessairement les données du modèle de base ; aucun ajustement antérieur à disponibilité si utilisée plus tard. Deux relectures depuis le cache. Réserve fermée.
