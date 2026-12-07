@@ -159,6 +159,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [154 PRODUCTBANK](experiments/20261207_s3r_d1_productbank/REPORT.md) : les 119 champs de produits donnent 53,83 %, sous TWIN 54,52 %, malgré 510 directions modifiées.
 - [155 POLICYMIX](experiments/20261207_s3r_d1_policymix/REPORT.md) : le croisement CPI–emploi donne 54,12 %, sous TWIN 54,52 %.
 - [156 MARKTILT](experiments/20261207_s3r_d1_marktilt/REPORT.md) : l’écart marque–indice par demi-journée donne 54,41 %, sous TWIN 54,52 %.
+- [157 RESIDUALNET](experiments/20261207_s3r_d1_residualnet/REPORT.md) : le plus grand réseau entraîné plus longtemps donne 53,16 %, sous TWIN 54,52 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
