@@ -1,0 +1,7 @@
+# D1-131 PALIMPSEST : surpondérer les grands mouvements dégrade la direction
+
+**51,24 %** contre **54,52 %** (−3,28 points ; intervalle apparié [−4,70 ; −1,92] points), sans année gagnante face à TWIN. Surpondérer les mouvements les plus calmes fait 53,86 %, le témoin permuté 53,37 %. Le Brier monte à 0,249323 pour la variante chocs, mais baisse à 0,246871 pour la variante calme (contre 0,247736). La variante calme ne bat pas la direction de TWIN et n'a pas été sélectionnée comme candidate.
+
+1 826 clôtures cibles 2017–21 ; 251 décisions changent (13,59 % pondérées). Même token, même étiquette binaire et mêmes priors : seule la pondération pendant l'apprentissage change. Les cibles et amplitudes de test n'interviennent ni dans les poids ni dans le seuil ni dans le choix d'appliquer une décision. Ceci ne teste pas toutes les pertes et ne justifie pas d'écarter les jours agités du test.
+
+[Protocole avant score](../../../research/s3r_d1/PROTOCOL_131_PALIMPSEST.md) · [Code](../../../research/s3r_d1/palimpsest_d1_131.py) · [Agrégats et empreintes](metrics.json). Deux exécutions identiques, référence TWIN reproduite bit à bit, fixtures OK. Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_d1.palimpsest_d1_131 --out daily131`. Réserves 2022–26 intactes.
