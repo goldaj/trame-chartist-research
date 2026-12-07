@@ -1,0 +1,5 @@
+# H1-178 · QUARRY-H1 : signes de coefficients stables à l'heure
+
+Transposer exactement D1-103 aux 22 champs CUT. Trier le TRAIN chronologiquement et le diviser en trois parts consécutives ; normalisation TRAIN commune, Ridge .1, intercept local. Dans le modèle TRAIN complet, ne conserver que les coefficients dont le signe n'est pas nul et concorde dans les trois parts, tolérance 1e-10. Intercept prévalence TRAIN globale. Témoins : même nombre de coefficients parmi les plus grands en valeur absolue, et dernier tiers du passé (intercept global). CUT seul troisième témoin. Fixtures de signe opposé, constante et mutation future. Rapporter nombre de champs retenus et masse de décisions différentes.
+
+Même horloge Bitstamp, manifeste H1/M1 et 43 800 origines 2017–21 ; reconstruction CUT exacte, Ridge .1, cinq plis annuels croissants avec embargo 20 h, mêmes seuils, aucune abstention. Brier et BA, 2 000 blocs mensuels appariés (20261206), borne .05/3 et au moins 4/5 plis devant chaque comparatif. Sorties négatives publiées, aucune réserve ni détail individuel.
