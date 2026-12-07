@@ -1,0 +1,5 @@
+# D1-212 — STRATUM
+
+Grouper les huit dernières journées UTC connues dans l'ordre de leur étendue log-prix ouverture comprise × fraction du volume dans les six dernières heures du jour. Traiter les journées par quatre paires adjacentes dans cet ordre. Huit champs : par paire, moyenne des signes du déplacement total et moyenne de l'efficacité signée (déplacement divisé par somme des amplitudes horaires, zéro si plate). Tri stable chronologique pour les égalités, fraction nulle pour un jour sans volume. Témoins : classement par étendue seule, ou fraction de volume décalée circulairement d'un jour entre les huit jours connus ; TWIN seul. Ne pas traiter les jours triés comme un ordre temporel.
+
+Même protocole D1-209, 1 826 clôtures 2017–21 ; ridge identique, seuil TRAIN et embargo de 20 jours. BA, Brier, différences de décisions, bootstrap mensuel apparié. Vérifier deux calendriers aux mêmes trajectoires mais volumes différents, échelle, trou et futur, et double exécution exacte. Gain si borne corrigée positive contre les trois contrôles et au moins 4/5 années devant chacun. Cache uniquement, réserves intactes et pas d'ordre.
