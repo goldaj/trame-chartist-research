@@ -1,0 +1,5 @@
+# D1-195 PATCHWORK — un token qui réunit six lectures différentes
+
+Construire un seul token de contexte en concaténant les champs originaux des expériences D1-178 ANTIPODE, 179 MASSWALK, 181 PAPERFOLD, 184 LADDER, 188 DYCKWALK et 193 OFFBEAT, dans cet ordre. Aucune sélection de colonne par score : prenant les six premiers champs de chaque donne 36 ; deux premiers de chaque donne 12. Ajouter à TWIN les 36, les 12, ou les 12 répétés trois fois et divisés par sqrt(3) (36 champs nominaux avec même échelle). TWIN seul est le troisième témoin : même décodeur, aucune sélection sur TEST. L'hypothèse est la complémentarité de représentations insuffisantes seules, pas le vote des sorties.
+
+1 826 dates UTC Bitstamp 2017–21 ; même ridge annuel et embargo 20 jours du cycle 177, mêmes y/t/prior/TWIN. Vérifier dépendances, invariance du futur et égalité numérique compact/duplicata à 1e-12. BA/Brier et bascules, bootstrap apparié mensuel 2 000 seed 20261206, correction à trois témoins 5 % et 4/5 années gagnées. Deux passes, aucune réserve ni sortie par cas publiée.
