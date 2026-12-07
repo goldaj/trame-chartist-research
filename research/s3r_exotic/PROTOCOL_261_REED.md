@@ -1,0 +1,5 @@
+# H1-261 REED — phase des accents forts signés
+
+Sur les 48 rendements horaires finis, retenir les 12 plus grands en valeur absolue, départager les ex aequo par ordre ancien d'abord. Convertir en impulsions ±1 ou 0 avec le signe puis calculer cosinus et sinus projetés aux cycles 3, 5, 7 par 48 heures, avec normalisation par 12. Six champs. Il ne s'agit pas de compter deux et trois temps à l'intérieur d'un bloc comme HEMIOLA, mais de conserver le déphasage de quelques retours relativement forts.
+
+Témoins de même dimension : essai sans signes (positions des accents préservées) et déplacement des impulsions de 1, 3, 5, 7 positions dans les quatre quarts du bloc respectivement (pas de rotation globale absorbable par le modèle). CUT seul. H1-244 overlay mensuel inchangé avec embargo 20h, 720 TRAIN minimum, ridge .1, facteur .5 et seuil CUT ; 43 800 origines Bitstamp 2017–21. Fixture qui isole un harmonique, perturbation des signes, échelle/futur/lacune. BA/Brier et bascules, bootstrap apparié mensuel 2 000, seed 20261206, correction à trois témoins 5 %, 80 % des mois pour avancer. Deux passages identiques, réserves et prédictions par cas privées.
