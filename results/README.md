@@ -566,6 +566,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [336 FIRSTPEAK](experiments/20261207_s3r_exotic_firstpeak/REPORT.md) : ordre du haut et du bas, 55,565 % contre CUT 55,714 %, témoin comparable.
 - [337 TAPELOT14](experiments/20261207_s3r_exotic_tapelot14/REPORT.md) : 24 heures exactes, 94,87 MiB au total, aucun modèle.
 - [338 SKYBRIDGE](experiments/20261207_s3r_exotic_skybridge/REPORT.md) : +0,00038 point brut contre CUT, 20 décisions, aucun gain établi.
+- [339 TAPELOT15](experiments/20261207_s3r_exotic_tapelot15/REPORT.md) : 24 heures exactes, 97,33 MiB au total, revue avant toute nouvelle archive.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
