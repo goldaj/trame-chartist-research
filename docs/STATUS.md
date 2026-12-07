@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 07 h 38 : 255 cycles horaires et 181 quotidiens documentés
+
+- Références inchangées : **55,714 % CUT H1** et **54,521 % TWIN D1**. Pas de nouveau gain robuste confirmé. Réserves 2022–26 fermées.
+- [GAPMAP D1-180](../results/experiments/20261207_s3r_d1_gapmap/REPORT.md) : les erreurs sont réparties sur tous les régimes. Même corrigé sans faute, le quintile portant le plus d'erreurs plafonne à 69,08 % ; utiliser les deux plus volatils demanderait encore de corriger 60,84 % de leurs erreurs sans en créer. Ce sont des bornes d'audit, pas des résultats prédictifs.
+- [PAPERFOLD D1-181](../results/experiments/20261207_s3r_d1_paperfold/REPORT.md) change 434 décisions sans amélioration (51,20 %, −3,32 points) ; [MASSWALK D1-179](../results/experiments/20261207_s3r_d1_masswalk/REPORT.md) change 86 décisions et reste à 54,52 %. [HEMIOLA H1-253](../results/experiments/20261207_s3r_exotic_hemiola/REPORT.md) utilise deux lectures rythmiques des mêmes six heures : 55,691 %, ni la rotation ni le témoin unitaire ne sont dépassés de façon probante. [PINWHEEL H1-255](../results/experiments/20261207_s3r_exotic_pinwheel/REPORT.md) n'améliore pas CUT et perd face à la rotation des volumes.
+- [CFTCCLOCK H1-251](../results/experiments/20261207_s3r_exotic_cftcclock/REPORT.md) épingle 195 observations du contrat CME BTC mais ne les utilise pas dans un score : date de situation et première disponibilité historique ne sont pas interchangeables. Suite : une source ou un contexte non redondant, puis réplication avec mêmes cibles et calendrier causal.
+
 ## 7 décembre, 06 h 38 : 244 cycles horaires et 170 quotidiens documentés
 
 - Références inchangées : **55,714 % CUT H1** et **54,521 % TWIN D1**. Pas de nouveau gain robuste confirmé. Réserves 2022–26 fermées.
