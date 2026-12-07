@@ -253,6 +253,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [248 TWOSIDESOURCE](experiments/20261207_s3r_d1_twosidesource/REPORT.md) : minute Bitfinex de 2019 vérifiée, 33 trades et deux signes ; aucun fit.
 - [249 TWOSIDEHOUR](experiments/20261207_s3r_d1_twosidehour/REPORT.md) : première heure appariée, 3/6 signes concordants, aucun fit.
 - [250 LINEAGE](experiments/20261207_s3r_d1_lineage/REPORT.md) : sur 49 cycles récents, 284 vecteurs donnent 123 profils de décisions distincts ; ce ne sont pas des grammaires uniques.
+- [251 TRISCOPE](experiments/20261207_s3r_d1_triscope/REPORT.md) : H1/D1/W1 ensemble 53,817 % contre TWIN 54,521 %, aucun gain directionnel.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
@@ -541,6 +542,8 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [323 TAPELOT8](experiments/20261207_s3r_exotic_tapelot8/REPORT.md) : deux jeudis TRAIN de plus ; 480 heures qualifiées, 60,23 MiB cumulés.
 - [324 HOURMARK](experiments/20261207_s3r_exotic_hourmark/REPORT.md) : comparaison à la semaine à 55,591 % contre CUT 55,714 %, 1 666 changements.
 - [325 TAPELOT9](experiments/20261207_s3r_exotic_tapelot9/REPORT.md) : un jour qualifié et un fichier arrêté au plafond ; 504 heures vérifiées au total, aucun fit.
+- [326 TAPELOT10](experiments/20261207_s3r_exotic_tapelot10/REPORT.md) : 48 heures supplémentaires qualifiées, 552 h cumulées, aucun fit.
+- [327 TRISCOPE](experiments/20261207_s3r_exotic_triscope/REPORT.md) : M1/H1/D1 ensemble 55,720 % contre CUT 55,714 %, écart non robuste.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
