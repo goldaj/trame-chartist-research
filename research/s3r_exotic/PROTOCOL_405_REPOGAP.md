@@ -1,0 +1,5 @@
+# H1-405 REPOGAP — distinguer une absence de quantiles d'un zéro
+
+Relire sans réseau le cache D1-321, SHA-256 f74e470802d92a89ea4557e5b1cfd1e5cf93c292e16510ac1d055366fa3b789d. Conserver les lignes où les cinq quantiles sont numériques et ordonnés ; autoriser uniquement l'absence des quatre ailes sur les 31 mai 2019 et 5 août 2021 si l'API porte une indication de note ou un marqueur explicite, sans remplir. Rejeter date supplémentaire, quantile manquant partiel ou volume non positif sur une ligne ordinaire. Comptabiliser dates exclues, marqueur et fréquences de notes ; rapprocher exactement les six lignes H1-404 et publier quartiles agrégés sur la couverture admissible. Une référence officielle documente la contingence des pensions le 31 mai 2019 : [support NY Fed](https://www.newyorkfed.org/medialibrary/Microsites/arrc/files/2019/arrc_contingency_methodology.pdf#page=3). Ne pas attribuer automatiquement la même cause au 5 août 2021.
+
+Fixtures de trou et absence partielle, relecture exacte. Peut qualifier schéma et dates de valeur, pas calendrier de publication complet. Pas de BTC, modèle ni réserve.
