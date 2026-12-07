@@ -1,0 +1,3 @@
+# H1-281 — TRUSTSPAN
+
+Après TRUSTLEDGER (trois annonces datées), contrôler si les 10-Q GBTC officiels de juin et septembre 2021 augmentent le total cumulé des émissions ou changent le nombre de parts. Relever les dates d'acceptation et les totaux de création/cumul, et distinguer un trimestre sans émission d'un calendrier d'événements prouvé. Si aucune émission supplémentaire avant fin septembre, classer les créations 2021 déjà qualifiées comme source trop rare pour un fit multi-mois ; ne pas répéter des heures/jours comme observations indépendantes. Pas de lecture du trimestre final publié l'année suivante dans ce lot, de données de marché, d'accès aux réserves ni de fit. Vérifier la réconciliation des totaux et une fixture de rupture.
