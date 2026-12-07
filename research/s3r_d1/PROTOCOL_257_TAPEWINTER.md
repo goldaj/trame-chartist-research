@@ -1,0 +1,3 @@
+# D1-257 TAPEWINTER — vérifier un autre régime de couverture
+
+Comparer 17 janvier et 14 février 2019, 18–24 h UTC, avec le protocole TAPEPAIR inchangé. Dates fixées par les archives Binance validées et déjà disponibles ; aucune cible lue. ZIP Binance SHA-256 `e357bcabe83133b936313a3c3c7ba2edf7fb6f83625e23017fd52fea470419f7` et `2156d1aade83f3350c7f24817fa266907badee3c013146e0b0e15b7208ab9dea`. Aucun réessai ni substitution de décembre. Deux requêtes au maximum, 10 000 lignes/1 MiB par date, refus HTTP arrête le lot. Garder les témoins −1 h et sans dernière seconde, exactement six heures peuplées. Relecture locale, mesures seules, jamais de fit ni réserve, pas de signal inféré sur une petite bande.
