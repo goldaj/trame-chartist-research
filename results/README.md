@@ -418,6 +418,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [261 REED](experiments/20261207_s3r_exotic_reed/REPORT.md) : douze accents aux phases 3/5/7, 55,689 % contre 55,714 % CUT.
 - [262 PAIRWISE](experiments/20261207_s3r_exotic_pairwise/REPORT.md) : pertes par duels, 55,546 % contre 55,714 % CUT et 1 295 décisions changées.
 - [263 TACTILE](experiments/20261207_s3r_exotic_tactile/REPORT.md) : déplacement et volume minute, 55,683 % contre 55,714 % CUT.
+- [264 FOOTCLOCK19](experiments/20261207_s3r_exotic_footclock19/REPORT.md) : 25/25 éditions CFTC appariées au S1 2019, neuf écarts autres que trois jours ; aucun score.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
