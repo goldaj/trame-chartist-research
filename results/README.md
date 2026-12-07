@@ -372,6 +372,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [238 PEGSTRESS](experiments/20261207_s3r_exotic_pegstress/REPORT.md) : 55,701 % contre 55,714 % CUT ; les 24 archives USDC/USDT sont épinglées, aucun gain établi.
 - [239 COVWORD](experiments/20261207_s3r_exotic_covword/REPORT.md) : 55,211 % contre 55,714 % CUT ; les 341 paramètres ne battent pas les versions diagonales.
 - [240 TICKSCAR](experiments/20261207_s3r_exotic_tickscar/REPORT.md) : 55,675 % contre 55,714 % CUT ; les fins de prix se concentrent sur la grille sans améliorer la direction.
+- [241 APPOGGIATURA](experiments/20261207_s3r_exotic_appoggiatura/REPORT.md) : 55,680 % contre 55,714 % CUT ; les petites oppositions entre deux accents ne battent pas le témoin tourné.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
