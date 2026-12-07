@@ -286,6 +286,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [195 TREASURY-H1](experiments/20261207_s3r_exotic_treasury/REPORT.md) : le contexte de taux modulé par BTC donne 55,757 % contre 55,714 % pour CUT, sans gain établi.
 - [196 ELASTIC-H1](experiments/20261207_s3r_exotic_elastic/REPORT.md) : l’alignement déformable des motifs minutes donne 55,545 % contre 55,714 % pour CUT.
 - [197 TRADEFOOT](experiments/20261207_s3r_exotic_tradefoot/REPORT.md) : le flux selon la taille moyenne des échanges donne 55,684 % contre 55,714 % pour CUT.
+- [198 SURVIVAL](experiments/20261207_s3r_exotic_survival/REPORT.md) : l’âge du régime autour de la médiane donne 55,573 % contre 55,714 % pour CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
