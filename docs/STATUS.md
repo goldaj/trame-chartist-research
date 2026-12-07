@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 01 h 33 : audit D1 étendu et comparaison des transformations
+
+- [CENTURY-D1](../results/experiments/20261206_s3r_d1_century/REPORT.md) : 293 profils de décisions distincts sur 1 826 clôtures communes. Aucun gain robuste sur TWIN. Le meilleur score ponctuel, 55,37 %, vient d'un témoin et ne se confirme pas. 197 profils changent trop peu de décisions pour atteindre 70 % sur cette cohorte, même toutes corrigées ; les 96 autres ont assez de marge théorique, sans l'exploiter.
+- [TESSELLA-H1](../results/experiments/20261207_s3r_exotic_tessella/REPORT.md) et [TESSELLA-D1](../results/experiments/20261207_s3r_d1_tessella/REPORT.md) changent environ 5,22 % et 15,64 % de masse équilibrée de décisions, mais baissent à 55,54 % et 53,85 %. Des décisions différentes ne sont pas forcément de meilleures décisions.
+- Ni la divergence [prix et flux initiateur Binance](../results/experiments/20261207_s3r_exotic_polarity/REPORT.md) en H1 ni la [localisation de la dispersion entre plateformes](../results/experiments/20261207_s3r_d1_accord/REPORT.md) en D1 n'améliorent la référence. Les tests VIX et ETH/BTC ne la dépassent pas non plus aux deux horizons.
+- 183 cycles H1 et 109 D1 indexés hors annexes XV. Références de précision équilibrée inchangées : CUT 55,71 % et TWIN 54,52 %. Aucun seuil atteint, réserves préservées. Les cycles ne sont pas des validations indépendantes.
+
 ## 7 décembre, 00 h 31 : ce qu'il faudrait changer pour gagner plusieurs points
 
 - [Diagnostic H1](../results/experiments/20261206_s3r_exotic_resolution/REPORT.md) : les trois variantes récentes changent trop peu de décisions. Même si toutes leurs différences étaient justes, le gain maximal sur la cohorte irait de +0,11 à +1,10 point, contre +4,29 points nécessaires pour atteindre 60 % à partir de CUT.
