@@ -1,5 +1,10 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 21 h 15 : nouvelles décisions plutôt que nouveau vote
+
+- Ne pas optimiser un sélecteur entre les sept décisions existantes pour atteindre 60 %. Essayer un capteur/une segmentation proposant de nouvelles décisions et mesurer les erreurs réparées et dégradées par opposition aux seuls taux de changement.
+- Ne pas réoptimiser MARGINCAL, BLOCKMIN, BLOCKDAY ou ISSUETENSION sur le même panel. Pour GDPNow, ne pas refaire NOWCANON ni modéliser les deux exemples choisis ; obtenir une archive des mises à jour de composantes, horloges et droits. Les vues de Wikipédia ont une couverture temporelle de collecte vérifiée mais pas un millésime de disponibilité.
+
 ## 7 décembre, 20 h 15 : horloge de blocs et sources alternatives
 
 - Étendre prudemment la qualification des heures d'arrivée avant tout backtest ; garder explicitement six confirmations versus six successeurs, compter les trous et comparer à une horloge fixe appariée. Ne pas prendre un seul épisode de halving pour une réplication.
