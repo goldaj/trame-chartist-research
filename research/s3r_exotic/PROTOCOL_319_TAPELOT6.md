@@ -1,0 +1,3 @@
+# H1-319 TAPELOT6 : reprise de l’ordre global après le tour des mois
+
+Tous les mois ont été tentés au moins une fois ; le 4 juillet reste écarté à la limite par fichier. Dans le calendrier TAPECALENDAR, prochains jours non tentés : 3 octobre 2019 (MONITOR) et 10 janvier 2019 (TRAIN), dans cet ordre. Quatre requêtes officielles max (manifeste ≤2 KiB puis ZIP jusqu’à 8 MiB par date), pas de renvoi ni retry. Total 192 MiB, bilan d'étape à 48 MiB ; si atteint par ce lot, audit de budget avant autre téléchargement. Vérifier les neuf champs des bougies XV02 et reproduire RUNPRINT strict, mêmes contrôles et mêmes bornes. Aucun fit ni label MONITOR utilisé ; seulement qualification des sources. Deux replays exacts. Aucune réserve ni publication individuelle.
