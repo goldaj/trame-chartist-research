@@ -1,0 +1,3 @@
+# H1-329 TAPEREVIEW — audit préventif à 85,22 MiB
+
+Après TAPELOT11, vérifier en cache les hashes et la couverture de H1-308, 311, 313, 314, 316, 317, 319, 322, 323, 325, 326 et 328. Exclure H1-308 du budget supplémentaire comme dans H1-320, mais compter ses dates qualifiées. Audit avant le lot suivant (borne pire cas 16 MiB > marge au seuil 96). Rapport : jours distincts par partition, échec plafonné, origines max, jours nécessaires pour les portes 720 TRAIN/10 MONITOR sur deux mois, charges moyenne/médiane/p90, seuil de moyenne restant et borne défavorable. Maintenir 192 MiB au total et 8 MiB par date ; ne pas relancer les refus ni augmenter les budgets. Ni réseau, ni cible, ni modèle, ni réserve. Deux lectures locales identiques.
