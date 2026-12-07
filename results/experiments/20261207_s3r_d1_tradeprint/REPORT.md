@@ -1,0 +1,7 @@
+# D1-123 TRADEPRINT : l'effet n'est pas propre à la taille moyenne
+
+**54,66 %** contre **54,52 %** pour TWIN (+0,14 point, IC apparié [−0,33 ; +0,61] point). Les découpages par volume (54,77 %) et nombre d'exécutions (54,72 %) font descriptivement mieux. Les trois Brier sont voisins : 0,247688 pour TRADEPRINT, 0,247680 pour le volume, 0,247686 pour le nombre, contre 0,247736 pour TWIN. Aucun avantage établi.
+
+1 826 clôtures cibles 2017–21 ; 1 562 jointures éligibles, 1 430 jours ajustables et 48 mois utilisables. TRADEPRINT bat TWIN sur six mois et chacun des autres découpages sur un seul mois. 14 décisions changent, au plus 0,80 point de gain théorique sur cette cohorte en conservant exactement ces décisions modifiables. Rien ici ne permet d'atteindre 70 %, ni de conclure sur d'autres grammaires. Un ratio volume/nombre n'est pas une distribution de tailles individuelles, et Binance/BTCUSDT n'est ni le même flux ni la même devise de cotation que Bitstamp/BTCUSD.
+
+[Protocole gelé](../../../research/s3r_d1/PROTOCOL_123_TRADEPRINT.md), [outil](../../../research/s3r_d1/tradeprint.py), [agrégats et empreintes](metrics.json). Deux exécutions identiques (agrégats et prédictions privées), fixtures causalité et trous OK. Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_d1.tradeprint --private crossvenue02 --out daily123`. Réserves 2022–26 intactes.
