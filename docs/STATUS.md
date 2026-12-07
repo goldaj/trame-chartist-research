@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 23 h 14 : 425 cycles horaires et 341 quotidiens
+
+- 766 cycles numérotés et audits. Repères CUT 55,714 % (objectif 60 %) et TWIN 54,521 % (objectif 70 %). Réserve 2022–26 fermée.
+- [H1 FREEWORD](../results/experiments/20261207_s3r_exotic_freeword/REPORT.md) : le plus petit mot conserve 7,57 lettres en moyenne contre 8,05 avec permutation, sans gain de direction (55,633 %). [D1 SHOCKLEASE](../results/experiments/20261207_s3r_d1_shocklease/REPORT.md) : 54,537 % face à 54,521 %, différence non établie. [D1 LEASETREE](../results/experiments/20261207_s3r_d1_leasetree/REPORT.md) : le petit arbre tombe à 52,563 % sur les mêmes paires, le choix du décodeur ne sauve pas cette piste.
+- Macro : [189 ON RRP qualifiés sur T2–T4](../results/experiments/20261207_s3r_exotic_repoq4/REPORT.md), heures de clôture et termes contrôlés, première publication encore à borner. [BCE 2017–2021](../results/experiments/20261207_s3r_d1_ecbtaper17/REPORT.md) : 40 dates régulières parcourues, séparer annonce, rappel, rythme courant et changement de guidance. Aucun score macro nouveau.
+- Reprise confirmée des deux volets par le propriétaire ; conserver les deux cadences. Pour le routage, la prochaine relance utile doit utiliser un contexte réellement nouveau et défini avant le test. Ne pas retoucher les seuils du même sélecteur ni confondre le plafond oracle avec une prédiction disponible.
+
 ## 7 décembre, 22 h 52 : 421 cycles horaires et 337 quotidiens
 
 - 758 cycles et audits ; CUT 55,714 % et TWIN 54,521 %, réserve fermée, cibles inchangées.
