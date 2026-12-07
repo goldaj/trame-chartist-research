@@ -1,0 +1,7 @@
+# H1-188 · UNION : désaccord utile entre grammaires
+
+Panel fixé avant calcul : CUT H1-54, CROSSCUT H1-171 (interactions riches), TESSELLA H1-182 (rangs conditionnels) et MASKLEX H1-183 (lexique à lettre masquée). Ces trois derniers sont retenus ici parce que leur masse de changements est assez grande en principe, non parce qu'ils ont de bons scores. Vérifier empreintes, horloges, labels, seuils et égalité exacte de la référence. Règle principale : si les trois challengers sont unanimement de l'autre côté du seuil que CUT, remplacer le score par leur moyenne ; sinon garder CUT. Témoins : basculer si 2/3 contredisent CUT (moyenne des contradicteurs uniquement) ; moyenne inconditionnelle à poids égaux des quatre probabilités ; CUT seul. Sans réentraînement et sans abstention.
+
+Diagnostic hors prédiction : part de masse équilibrée disputée et meilleur score possible en choisissant la bonne direction par cas quand cette direction existe dans le panel, autrement dit avec les cibles connues. Calculer le plafond exact, distinguer la somme des désaccords du nombre d'erreurs CUT qu'ils pourraient réparer. Ce n'est pas une stratégie, une borne de BTC ou un score hors échantillon. Fixture unanimité, conflit, égalité au seuil et plafonds.
+
+Cohorte officielle H1 43 800 origines 2017–21 ; mêmes seuils, Brier et BA, 2 000 blocs mensuels appariés (20261206), 4/5 et borne .05/3. Replay exact, seules sorties agrégées, réserves préservées.
