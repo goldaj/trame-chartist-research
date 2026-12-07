@@ -1,0 +1,5 @@
+# H1-276 — GRAYTURN
+
+Sur 33 clôtures achevées bornant 32 heures consécutives, cumuler les rendements logarithmiques depuis la première, découper l'étendue observée en huit classes égales (minimum classe 0, maximum 7, plat classe 0), puis affecter à chaque classe son code Gray trois bits. Le token contient pour chacun de quatre groupes successifs de huit transitions la moyenne des distances de Hamming /3, et la même moyenne signée par le mouvement entre classes. Témoin : binaire naturel à trois bits, ou poids constant 1 sur tout changement (même normalisation), ou CUT. Ce langage pèse la transition, pas les mots absolus. Vérifier la frontière binaire 3→4 et les passages multi-classes, contrôle causal futur, prix rééchelonnés, trou.
+
+Cache Bitstamp et CUT gelés 43 800 origines 2017–21 ; fit résiduel mensuel H1-273 (720 cas TRAIN, embargo 20 heures, ridge et mêmes seuils). BA, Brier, changements, bootstrap mensuel apparié, borne corrigée contre les trois contrôles et au moins 80 % des mois utilisables. Rejouer deux fois, sans accès aux réserves ni ordre.
