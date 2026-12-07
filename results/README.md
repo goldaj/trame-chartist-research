@@ -499,6 +499,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [301 PRINTMATCH](experiments/20261207_s3r_exotic_printmatch/REPORT.md) : les neuf champs reconstruits des transactions égalent exactement les 24 bougies H1 de la journée ; aucun fit.
 - [302 TENSILE](experiments/20261207_s3r_exotic_tensile/REPORT.md) : sensibilité de la courbe au retrait de blocs, 55,693 % contre 55,714 % CUT ; 35 changements.
 - [303 HAARRELAY](experiments/20261207_s3r_exotic_haarrelay/REPORT.md) : transfert amplitude D1 à 55,643 % contre CUT 55,714 % ; témoin réordonné 55,775 % brut non confirmé.
+- [304 PRINTSPAN](experiments/20261207_s3r_exotic_printspan/REPORT.md) : deux autres journées Binance, 48/48 heures concordent ; mesures de taille et cadence, pas de fit.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
