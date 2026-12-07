@@ -1,0 +1,7 @@
+# D1-168 RESERVOIR : le jour entier dans une mémoire non linéaire
+
+Sur 1 826 clôtures cibles 2017–21 : **51,92 %** équilibré avec 64 états, contre **54,52 %** pour TWIN, écart -2,602 point (intervalle 95 % apparié mensuel [-5,209 ; -0,222]). 8 états 52,83 %, 64 états décalés 51,00 %. Brier 0,248930 contre 0,247736. 350 décisions modifiées (masse 19,11 %) ; 0/5 années au-dessus de TWIN. Aucun gain établi.
+
+Un réservoir causal démarré à zéro par jour, deux canaux relatifs (rendement, activité), matrices fixes orthogonales, lecture finale. Aucun réentraînement de la mémoire, seuls 22 ou 78 coefficients et la moyenne TRAIN sont estimés. Le témoin déplace les couples prix-volume sans changer leurs marges. La fixture montre options nulles et ordre des impulsions ; invariance d'unité, futur, écart de calendrier, TWIN gelé et deux exécutions identiques octet pour octet. Première passe complète 0,711 s murales sur un thread numérique (tous bras, mesures et exports compris). Prix et prévisions par date privés.
+
+[Protocole avant exécution](https://github.com/goldaj/trame-chartist-research/blob/1e7158cee1dd384522f736e8fcd13c535620a337/research/s3r_d1/PROTOCOL_168_RESERVOIR.md). Rejouer avec données Bitstamp et TWIN38 : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_d1.reservoir_d1_168 --out daily168`. Réserves 2022–26 fermées ; pas d'ordres ni extrapolation de rentabilité.
