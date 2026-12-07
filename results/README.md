@@ -476,6 +476,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [290 CROSSCUT](experiments/20261207_s3r_exotic_crosscut/REPORT.md) : retournements pondérés 55,657 %, sous CUT.
 - [291 AUGMENT](experiments/20261207_s3r_exotic_augment/REPORT.md) : motif à demi-vitesse 55,701 %, pas de gain directionnel.
 - [292 BOOKRECOVER](experiments/20261207_s3r_exotic_bookrecover/REPORT.md) : le replay reste invalide cinq minutes après le croisement, faute d’un snapshot frais ; pas de fit.
+- [293 SPIDERSILK](experiments/20261207_s3r_exotic_spidersilk/REPORT.md) : 55,671 % contre CUT 55,714 % ; 87 décisions changées, pas de gain qualifié.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
