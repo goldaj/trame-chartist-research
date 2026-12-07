@@ -57,9 +57,9 @@ def run(out):
     obs=dict(cross=np.c_[marg,u,d],placebo=np.c_[marg,u,dd],unordered=np.c_[marg,u])
     pred={k:q.copy() for k in ("base",*obs)}
     adj=np.zeros(len(t),bool);mo=tr.month(t)
-    for d in np.unique(mo):
-        start=int(d.astype("datetime64[s]").astype(int))
-        train=ok&(t<start-20*tr.H1); ev=ok&(mo==d)
+    for month in np.unique(mo):
+        start=int(month.astype("datetime64[s]").astype(int))
+        train=ok&(t<start-20*tr.H1); ev=ok&(mo==month)
         if train.sum()<720 or not ev.any(): continue
         adj|=ev
         for k,s in obs.items(): pred[k][ev]=tr.fit(s,q,y,train,ev)
