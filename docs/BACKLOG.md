@@ -1,5 +1,9 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 06 h 38 : ne pas confondre variété des votes et correctabilité réelle
+
+[ROLLCALL](../results/experiments/20261207_s3r_d1_rollcall/REPORT.md) : la règle des trois voix ne peut pas atteindre 70 % même avec sélection parfaite (57,85 %). Tester un nouveau capteur seulement s’il ajoute une masse équilibrée suffisante de décisions ou si un contrôle de disponibilité le distingue réellement ; viser un mécanisme qui corrige les erreurs sans trop abîmer de réponses justes. [CROSSTALK](../results/experiments/20261207_s3r_d1_crosstalk/REPORT.md) est une piste exploratoire, mais refaire la même expérience sur les mêmes dates ne constitue pas un test indépendant. Prix relatifs USDC/USDT, rapport de volatilité des actions et Brent/WTI sont épinglés ; éviter des variations de délai opportunistes. Musique et capacité restent des familles parmi d'autres, conserver les références, les réserves et les contrôles.
+
 ## 7 décembre, 05 h 38 : assez de corrections, pas seulement assez de désaccords
 
 [Audit D1](../results/experiments/20261207_s3r_d1_correctionaudit/REPORT.md) : calculer le potentiel brut et réellement couvert par les erreurs de TWIN avant d'ajouter un arbitre ; pas de sélection à partir des réponses. Les fichiers CPI/emploi permettent la date d'observation d'un chiffre publié, mais pas de consensus, et ne documentent pas toutes les corrections futures. Ne pas répéter des versions court/long de ces grammaires sans donnée nouvelle. Les archives mark/index sont désormais prêtes avec empreintes ; tester un nouveau mécanisme ou une autre observation, pas remuer la même prime après les résultats négatifs. N'augmenter la taille du modèle que sur une comparaison causale et contrôlée. Préserver les partitions et les métriques.
