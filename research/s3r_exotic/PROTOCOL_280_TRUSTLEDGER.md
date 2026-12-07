@@ -1,0 +1,3 @@
+# H1-280 — TRUSTLEDGER (sans fit)
+
+Rapprocher le nombre de parts GBTC du 10-Q SEC au 31 mars 2021 avec les trois Item 3.02 vérifiés dans TRUSTCLOCK. Critères documentaires : vérifier les deux nombres de parts officielles, la ligne sur créations du trimestre et la date d'acceptation du 10-Q, puis calculer la fraction des créations couverte par les événements et un éventuel résidu. Vérifier si une autre déclaration originale date le résidu ; en son absence ne lui attribuer aucune date, aucun zéro de remplacement, aucun achat spot. Un 10-Q ultérieur à la période ne rend aucun chiffre disponible aux dates internes. Calcul reproductible à partir de chiffres et URL primaires, tests du rapprochement et des horloges. Pas de sources de marché, de fit ou de cibles réservées.
