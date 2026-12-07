@@ -1,5 +1,9 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 14 h 57 : suspendre le calendrier sparse D1
+
+- [TAPEGATE](../results/experiments/20261207_s3r_d1_tapegate/REPORT.md) : arrêter les GET Bitfinex date par date pour le quotidien. Le plafond de 52 origines même optimiste ne permet pas le seuil de 90. Chercher une source quotidienne plus dense et causale ; continuer les grammaires exotiques et le multi-échelle. H1 tape distincte : 648 h, 91,43 MiB, limites inchangées.
+
 ## 7 décembre, 14 h 30 : changer le mécanisme des prochains tests
 
 - Multi-échelle : [WICKCHOIR H1](../results/experiments/20261207_s3r_exotic_wickchoir/REPORT.md) et [D1](../results/experiments/20261207_s3r_d1_wickchoir/REPORT.md) n'ont pas battu les références. N'empile pas les mêmes produits : prochaine idée, tester en priorité un passage de régime entre échelles (conditionner, plutôt qu'additionner) sur les mêmes horloges closes et face à un témoin désaligné. Alterner avec les autres pistes.
