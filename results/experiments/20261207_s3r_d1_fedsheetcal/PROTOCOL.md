@@ -1,0 +1,3 @@
+# D1-349 FEDSHEETCAL
+
+Construire le calendrier rétrospectif des éditions hebdomadaires H.4.1 de 2017 à 2021 depuis l'index officiel Federal Reserve, extraire uniquement les dates dans cette plage. Une page, maximum 512 Kio ; vérifier en-têtes annuels, liste, dates uniques, rythme, jours non jeudi et trous inhabituels ; n’assimiler ni le mercredi de mesure, ni le jeudi théorique, ni 16 h 30 par défaut à un horodatage d'époque attesté. Rapprocher la date du 26 novembre 2021 au calendrier officiel du mois et à son en-tête d’époque. Stocker URLs, dates et incertitudes, deux replays identiques. Aucun cours, aucun ajustement, réserve fermée.
