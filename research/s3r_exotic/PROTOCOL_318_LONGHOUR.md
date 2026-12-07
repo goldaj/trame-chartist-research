@@ -1,0 +1,3 @@
+# H1-318 LONGHOUR : transfert de la persistance du flux quotidien
+
+Tester à H+1 les huit champs de D1-243 LONGRUN, sur les mêmes 24 heures Binance BTCUSDT terminées au plus tard une heure avant la décision. Pas de score ni de label D1 réutilisés ; seules les trois syntaxes gelées (ordre naturel, parités par session, signe à deux heures de recul). CUT sur 43 800 origines Bitstamp 2017–21, ridge résiduelle mensuelle, minimum 720, embargo 20 heures. Éligibilité identique par bras, retour exact à CUT ailleurs. Tester pins, causalité, échelle et trou ; BA, Brier, désaccords, IC mensuels. Deux replays exacts. Transfert exploratoire, pas de fit nouveau sur la bande des transactions individuelles, réserves préservées et aucune sortie par cas publiée.
