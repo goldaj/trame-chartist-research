@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 00 h 42 : 443 cycles horaires et 359 quotidiens
+
+- 802 cycles numérotés et audits, pas 802 grammaires uniques. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- H+1 : [décomposition de la lettre](../results/experiments/20261207_s3r_exotic_signgate/REPORT.md), la baisse de perte vient surtout du volume, sans gain de direction ; [distance d’édition](../results/experiments/20261207_s3r_exotic_editgrammar/REPORT.md) 55,633 %, [clauses de fourchettes](../results/experiments/20261207_s3r_exotic_spanclause/REPORT.md) 55,577 %, et [taille moyenne des transactions Binance](../results/experiments/20261207_s3r_exotic_printsize/REPORT.md) 55,630 %, sans gain établi.
+- J+1 : [CUT horaire seul moyenné](../results/experiments/20261207_s3r_d1_hourvoicesaudit/REPORT.md) 54,919 % nominal, contre 54,817 % pour le comité, sans validation indépendante ni preuve d’un progrès sur TWIN. [Clauses à reliquat](../results/experiments/20261207_s3r_d1_debtclause/REPORT.md) 52,520 %, [fusion hiérarchique](../results/experiments/20261207_s3r_d1_wardphrase/REPORT.md) 52,436 %, [échos prix-volume](../results/experiments/20261207_s3r_d1_volumeecho/REPORT.md) 53,301 % en linéaire et 52,877 % en non-linéaire.
+- Sources : [ON RRP du 1er avril 2021](../results/experiments/20261207_s3r_exotic_rrprevbound/REPORT.md) n’apparaît pas dans les millésimes ALFRED sondés jusqu’à fin juin. Le bilan Fed ajoute [dix éditions de janvier 2017–21](../results/experiments/20261207_s3r_d1_fedsheetjan/REPORT.md) et [neuf éditions en mars-avril 2020](../results/experiments/20261207_s3r_d1_fedsheetnotice/REPORT.md), garde J+2, sans score macro nouveau.
+
 ## 8 décembre, 00 h 12 : 437 cycles horaires et 352 quotidiens
 
 - 789 cycles numérotés et audits. Repères CUT 55,714 % et TWIN 54,521 %, objectifs 60 % et 70 % non atteints ; réserve 2022–26 fermée.
