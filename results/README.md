@@ -748,6 +748,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [429 CORRIDORROUTE](experiments/20261207_s3r_exotic_corridorroute/REPORT.md) : choisir la grammaire selon le couloir, 55,613 % contre 55,783 % sans état.
 - [430 RRPVINTAGECSV](experiments/20261207_s3r_exotic_rrpvintagecsv/REPORT.md) : première concordance exacte ALFRED/NY Fed datée du jour de l’opération ; heure inconnue.
 - [431 NOVELPHRASE](experiments/20261207_s3r_exotic_novelphrase/REPORT.md) : grammaire LZ78, 55,646 % contre CUT 55,714 %.
+- [432 FIXEDSHARE](experiments/20261207_s3r_exotic_fixedshare/REPORT.md) : mélange pondéré 55,643 %, CUT 55,714 %, Brier nominalement meilleur.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
