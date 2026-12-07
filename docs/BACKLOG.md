@@ -1,5 +1,9 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 02 h 37 : séparer le potentiel théorique de la capacité à choisir
+
+Le [vote horaire](../results/experiments/20261207_s3r_exotic_union/REPORT.md) et le [vote quotidien](../results/experiments/20261207_s3r_d1_union/REPORT.md) montrent qu'une sélection correcte a posteriori n'est pas nécessairement identifiable avant la décision. Les premiers [arbitres](../results/experiments/20261207_s3r_exotic_arbiter/REPORT.md) ne fournissent pas cette preuve. Ne pas retuner les seuils sur l'historique déjà observé ; tester de nouvelles informations qui séparent les désaccords réellement utiles, avec une date de disponibilité vérifiable. Garder les deux horizons, les tests négatifs et une seule expérience active par horizon.
+
 ## 7 décembre, 01 h 33 : privilégier les nouveaux signaux et les témoins directs
 
 [Audit D1 étendu](../results/experiments/20261206_s3r_d1_century/REPORT.md) : ne pas confondre nombre de scores, nombre de décisions réellement distinctes et nombre d'expériences indépendantes. [TESSELLA](../results/experiments/20261207_s3r_d1_tessella/REPORT.md) suggère qu'une réécriture peut changer suffisamment de décisions sans ajouter de justesse : rechercher une information non réductible au socle et mesurer séparément l'activation du mécanisme, le gain de direction, et le Brier. Laisser les seuils et réserves intacts. Pour les sources publiques, préférer d'abord celles dont l'heure originale de publication peut être documentée.
