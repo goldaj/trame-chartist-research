@@ -1,5 +1,10 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 19 h 30 : prochains contrastes
+
+- Ne pas réoptimiser la coupe BREATHCUT ni la pile ERASURE sur ces mêmes plis. Essayer de véritables frontières événementielles et un autre décodeur plutôt que de déplacer les seuils.
+- GLD : qualifier définition/droits/heure du cours de clôture sponsor avant tout fit. ADS : ne pas reprober le ZIP de 164 Mio ; chercher des éditions séparées ou alterner avec d'autres capteurs. Conserver les pistes originales et les objectifs en parallèle. Réserve fermée.
+
 ## 7 décembre, 19 h 02 : fusion des sorties achevée, fusion des entrées à examiner
 
 - Ne pas réoptimiser WHOLEFUSION. Séparer fusion des prévisions et grammaire commune avec prix, volume et publications intégrés selon horloges observables ; ajouter des sources qualifiées, pas des étiquettes d'absence. Tester apprentissage conjoint et ablations par famille.
