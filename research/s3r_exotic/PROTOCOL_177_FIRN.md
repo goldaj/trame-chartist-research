@@ -1,0 +1,5 @@
+# H1-177 · FIRN : couches de prix qui se recouvrent
+
+Sur les 21 dernières clôtures connues, deux morceaux successifs de n points (n=4 et 8), pris à partir de la clôture récente et sans recouvrement en temps. Quatre champs : fraction d'intersection des intervalles de prix min–max rapportée à leur étendue englobante, et translation signée de leurs milieux, à chaque échelle. Deux intervalles ponctuels identiques donnent recouvrement 1 et translation 0. Témoins : retourner l'ordre interne global via rotation de sept rendements, et étendue du second morceau / étendue englobante avec le retour terminal signé entre les deux fins / même étendue. CUT troisième témoin. Fixtures même dernier prix et recouvrement différent, prix plat, mutation future et échelle.
+
+Même horloge Bitstamp, manifeste H1/M1 et 43 800 origines 2017–21 ; reconstruction CUT exacte, Ridge .1, cinq plis annuels croissants avec embargo 20 h, mêmes seuils, aucune abstention. Brier et BA, 2 000 blocs mensuels appariés (20261206), borne .05/3 et au moins 4/5 plis devant chaque comparatif. Sorties négatives publiées, aucune réserve ni détail individuel.
