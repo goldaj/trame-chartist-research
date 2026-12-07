@@ -1,0 +1,3 @@
+# H1-321 HOURSPOOL : aire du chemin prix–activité maintenant à H+1
+
+Utiliser l'encodeur gelé D1-230 LOOPSPOOL sur les 12 et 24 rendements H1 terminés, avec volume associé à l’heure close. Aire signée, somme des contributions absolues et maximum de leur cumul, six champs. Témoins : volume tourné de cinq heures ou remplacé par amplitudes, mêmes fenêtres et mêmes mesures. Ne réutiliser aucun score ou label D1. CUT gelé, 43 800 origines Bitstamp 2017–21 ; ridge résiduelle mensuelle, minimum TRAIN 720 et embargo 20 h. Vérifier appariement, code amont, échelle, causalité et trou, deux replays CPU exacts ; BA, Brier, désaccords, IC mensuels. Transfert non indépendant, aucun prix ou vecteur individuel publié ni réserve accédée.
