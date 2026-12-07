@@ -770,6 +770,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [440 EDITGRAMMAR](experiments/20261207_s3r_exotic_editgrammar/REPORT.md) : distance d’édition sur six mots 55,633 % contre CUT 55,714 % ; pas de gain.
 - [441 RRPREVBOUND](experiments/20261207_s3r_exotic_rrprevbound/REPORT.md) : absence du ON RRP du 1er avril dans six millésimes sondés jusqu’au 30 juin ; aucun modèle.
 - [442 SPANCLAUSE](experiments/20261207_s3r_exotic_spanclause/REPORT.md) : grammaire des fourchettes 55,577 % contre CUT 55,714 % et témoin 55,593 %.
+- [443 PRINTSIZE](experiments/20261207_s3r_exotic_printsize/REPORT.md) : taille moyenne des transactions Binance 55,630 %, volume simple 55,639 %, CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
