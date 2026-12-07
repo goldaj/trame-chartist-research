@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 14 h 30 : 330 cycles horaires et 253 quotidiens
+
+- 583 cycles numérotés, audits compris. CUT H1 **55,714 %**, TWIN D1 **54,521 %**, cibles 60/70 % non confirmées.
+- [WICKCHOIR H1](../results/experiments/20261207_s3r_exotic_wickchoir/REPORT.md) : mèches/volume multi-échelle 55,657 % ; [D1](../results/experiments/20261207_s3r_d1_wickchoir/REPORT.md) : 54,080 %. Aucun gain face aux références ou aux témoins décalés. Réserves fermées.
+- [TAPEREVIEW](../results/experiments/20261207_s3r_exotic_tapereview/REPORT.md) : 25 jours Binance vérifiés, 22 dans le calendrier (16 TRAIN, 6 MONITOR), 85,22 MiB. [SIXTAPE](../results/experiments/20261207_s3r_d1_sixtape/REPORT.md) : 6 heures communes Bitfinex–Binance, 4 signes concordants. Aucun de ces lots de qualification n'est un modèle.
+
 ## 7 décembre, 14 h 00 : 325 cycles horaires et 250 quotidiens
 
 - 575 cycles numérotés à ce relevé. [LINEAGE](../results/experiments/20261207_s3r_d1_lineage/REPORT.md) : sur D1-201 à 249, 284 vecteurs de probabilité pour 123 décisions binaires distinctes sur la cohorte, non 123 grammaires. **55,714 % CUT H1** et **54,521 % TWIN D1** restent les références ; objectifs 60 %/70 % non confirmés.
