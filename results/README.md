@@ -382,6 +382,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [243 OILBASIS](experiments/20261207_s3r_exotic_oilbasis/REPORT.md) : 55,716 % contre 55,714 % CUT ; seulement cinq décisions modifiées, aucun gain établi.
 - [244 ARCHIPELAGO](experiments/20261207_s3r_exotic_archipelago/REPORT.md) : 55,563 % contre 55,714 % CUT ; les repères plus serrés à l'origine ne battent pas les témoins.
 - [245 CARRYWEDGE](experiments/20261207_s3r_exotic_carrywedge/REPORT.md) : 55,690 % contre 55,714 % CUT ; les taux réglés ETH/BTC n'apportent pas de gain établi.
+- [246 LOTSIZE](experiments/20261207_s3r_exotic_lotsize/REPORT.md) : 55,626 % contre 55,714 % CUT ; les tailles relatives à même heure ne battent pas leurs témoins.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
