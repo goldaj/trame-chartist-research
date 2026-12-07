@@ -458,6 +458,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [281 TRUSTSPAN](experiments/20261207_s3r_exotic_trustspan/REPORT.md) : zéro création GBTC supplémentaire aux T2–T3 2021 selon les 10-Q ; aucun fit.
 - [282 THERMOCLINE](experiments/20261207_s3r_exotic_thermocline/REPORT.md) : accord perp BTC/spot ETHBTC 55,653 %, sous CUT.
 - [283 HOURMESH](experiments/20261207_s3r_exotic_hourmesh/REPORT.md) : transfert de MESH à H+1, 55,680 %, sous CUT.
+- [284 BLOCKBEAT](experiments/20261207_s3r_exotic_blockbeat/REPORT.md) : alternance des métriques réseau 55,639 %, sous CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
