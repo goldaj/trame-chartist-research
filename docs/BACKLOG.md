@@ -1,5 +1,10 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 20 h 15 : horloge de blocs et sources alternatives
+
+- Étendre prudemment la qualification des heures d'arrivée avant tout backtest ; garder explicitement six confirmations versus six successeurs, compter les trous et comparer à une horloge fixe appariée. Ne pas prendre un seul épisode de halving pour une réplication.
+- Fermer les routes actuelles GLD, ADS et GDPNow ; poursuivre M2 et chercher des sources alternatives qualifiables. Ni LIQUIDCLOCK ni FOOTREACT à retuner sur les mêmes plis. Continuer d'alterner modèles, sources et grammaires à chaque horizon.
+
 ## 7 décembre, 19 h 30 : prochains contrastes
 
 - Ne pas réoptimiser la coupe BREATHCUT ni la pile ERASURE sur ces mêmes plis. Essayer de véritables frontières événementielles et un autre décodeur plutôt que de déplacer les seuils.
