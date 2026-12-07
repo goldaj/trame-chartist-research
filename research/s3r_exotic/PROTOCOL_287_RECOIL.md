@@ -1,0 +1,5 @@
+# H1-287 — RECOIL
+
+Quatre blocs contigus de huit heures achevées (33 clôtures, extrémités partagées). Par bloc, identifier le plus grand déplacement absolu depuis son ouverture, première occurrence en cas d'égalité, puis coder : amplitude signée de ce pic rapportée à la variation absolue totale et déplacement du pic à la fin rapporté à la variation absolue après le pic (zéro si aucun changement après). Deux témoins à huit champs : charnière mécanique à la quatrième heure au lieu du pic, ou retourner les huit rendements de chaque bloc avant de trouver le pic. CUT seul. Ne jamais utiliser un pic au-delà de l'origine.
+
+43 800 origines étanches 2017–21 ; fit résiduel mensuel H1-283, 720 TRAIN, embargo 20 heures, mêmes seuils. BA, Brier, changements, bootstrap mensuel apparié, borne corrigée contre les trois contrôles et au moins 80 % des mois utilisables. Fixtures égalité du pic, plat, futur, échelle et trou, labels et reproduction exacte. Données en cache, sans ordre ni ouverture de réserve.
