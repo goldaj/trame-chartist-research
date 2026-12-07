@@ -1,0 +1,5 @@
+# D1-114 · UNION-D1 : potentiel des désaccords
+
+Panel fixé : TWIN D1-38, CROSSCUT D1-96 (interactions riches), QUARRY D1-103 (coefficients stables) et TESSELLA D1-108 (rangs conditionnels). Chaque challenger a changé assez de décisions pour laisser une possibilité théorique, sans gain robuste individuellement. Reprendre exactement le test H1-188 : vérifier les archives et références, remplacer TWIN par la moyenne des challengers seulement si tous les trois contredisent sa direction. Contrôles : 2/3 contredisent et moyenne des contradicteurs, moyenne des quatre, TWIN seul. Ne pas réentraîner. Calculer le diagnostic à cible connue de possibilité de correction par sélection entre ces quatre sens, le poids des cas disputés et les erreurs effectivement corrigeables. Ce diagnostic n'est pas une prévision. Fixtures identiques H1-188.
+
+Cohorte officielle Bitstamp BTC/USD, 1 826 clôtures cible 2017–21, même seuil TWIN, pas d'abstention. Brier et BA, 2 000 blocs mensuels appariés (20261206), 4/5 et borne .05/3. Replay exact, aucune réserve ni détail individuel publié.
