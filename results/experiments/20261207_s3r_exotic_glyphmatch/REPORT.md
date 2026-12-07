@@ -1,0 +1,7 @@
+# H1-213 GLYPHMATCH : lire les motifs dans leur miroir ne bat pas CUT
+
+**55,564 %** contre **55,714 %** (−0,150 point ; intervalle apparié [−0,411 ; +0,097] point). Le dictionnaire non orienté obtient 55,476 % et celui dont l'orientation est retardée 55,507 %. L'avantage sur ces deux témoins est descriptif et ne se retrouve pas face à CUT. Brier du candidat 0,245682 contre 0,245642 ; le miroir n'établit pas de gain.
+
+43 800 origines, 43 056 passées à une phase de calibration, 41 485 dans des cases assez peuplées pour modifier la probabilité, contre 41 463 sans miroir. 2 404 décisions changent (5,49 % pondérés), suffisamment pour un gros mouvement de score en théorie, mais seulement 26 des 59 mois utilisables battent CUT. La symétrie du codage n'implique pas que les hausses et les baisses présentent les mêmes mécanismes.
+
+[Protocole avant score](../../../research/s3r_exotic/PROTOCOL_213_GLYPHMATCH.md) · [Code](../../../research/s3r_exotic/glyphmatch_h1_213.py) · [Agrégats et empreintes](metrics.json). Deux exécutions identiques, inversion, causalité et trous OK. Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_exotic.glyphmatch_h1_213 --out exotic213`. Réserves 2022–26 intactes.
