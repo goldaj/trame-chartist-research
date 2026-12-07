@@ -1,0 +1,85 @@
+{
+  "adjustable": 1706,
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "ff67a8f5ca578734d6e52f18ee4c8810166a11ee5504b69cd5c7bfa02a9f9657",
+  "leaves_distribution": {
+    "cross": {
+      "2": 3,
+      "3": 3,
+      "4": 50
+    },
+    "tree_margins": {
+      "2": 3,
+      "3": 5,
+      "4": 48
+    }
+  },
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.04232281653813111,
+          0.0017461997204377235
+        ],
+        "delta": -0.019574763868323797,
+        "lower_corrected": -0.04516444142042385
+      },
+      "cross-ridge_margins": {
+        "ci95": [
+          -0.03651936134134003,
+          0.0018819452187277584
+        ],
+        "delta": -0.01720047449584816,
+        "lower_corrected": -0.03926374365724622
+      },
+      "cross-ridge_pairs": {
+        "ci95": [
+          -0.036718796014576754,
+          -0.0030412750441372364
+        ],
+        "delta": -0.019743709490761763,
+        "lower_corrected": -0.03904870108454814
+      },
+      "cross-tree_margins": {
+        "ci95": [
+          -0.025021786493838922,
+          0.015055587897171869
+        ],
+        "delta": -0.004662295802063343,
+        "lower_corrected": -0.02759945098593426
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5256308610554998,
+        "brier": 0.24938302378468977,
+        "changed_vs_reference": 344
+      },
+      "ridge_margins": {
+        "ba": 0.542831335551348,
+        "brier": 0.2477470661033048,
+        "changed_vs_reference": 65
+      },
+      "ridge_pairs": {
+        "ba": 0.5453745705462616,
+        "brier": 0.24772088313524732,
+        "changed_vs_reference": 134
+      },
+      "tree_margins": {
+        "ba": 0.5302931568575632,
+        "brier": 0.2487028004553149,
+        "changed_vs_reference": 305
+      }
+    }
+  },
+  "protocol": "06c1ad040d257714e99cd5163fd9bb7c499b41d4",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "ridge_repro_exact": true
+}
