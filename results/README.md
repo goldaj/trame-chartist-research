@@ -442,6 +442,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [273 CHORDLENS](experiments/20261207_s3r_exotic_chordlens/REPORT.md) : moment des aires à 55,568 %, 1 401 changements, aucun gain directionnel.
 - [274 SHELF](experiments/20261207_s3r_exotic_shelf/REPORT.md) : échantillon de carnet renvoie HTTP 302, aucune archive ni fit.
 - [275 SHELFROUTE](experiments/20261207_s3r_exotic_shelfroute/REPORT.md) : destination hors domaine vérifié, aucune redirection suivie.
+- [276 GRAYTURN](experiments/20261207_s3r_exotic_grayturn/REPORT.md) : 55,685 %, 161 décisions changées. Aucun gain.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
