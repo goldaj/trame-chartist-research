@@ -124,6 +124,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [119 CALDERA](experiments/20261207_s3r_d1_caldera/REPORT.md) : la coupure à rupture d’amplitude donne 53,92 % contre 54,52 % pour TWIN.
 - [120 TREASURY](experiments/20261207_s3r_d1_treasury/REPORT.md) : la pente et courbure des taux USD donnent 54,10 % contre 54,52 % pour TWIN.
 - [121 ELASTIC](experiments/20261207_s3r_d1_elastic/REPORT.md) : l’alignement déformable donne 54,84 % contre 54,52 % pour TWIN, sans gain établi.
+- [122 BEND](experiments/20261207_s3r_d1_bend/REPORT.md) : les queues séparées changent 586 décisions et donnent 52,77 % contre 54,52 % pour TWIN.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
