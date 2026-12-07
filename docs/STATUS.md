@@ -1,5 +1,13 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 05 h 38 : 232 cycles horaires et 158 quotidiens documentés
+
+- Références inchangées : **55,714 % CUT H1** et **54,521 % TWIN D1**. Pas de nouveau gain robuste confirmé. Réserves 2022–26 fermées.
+- [Audit D1 101–149](../results/experiments/20261207_s3r_d1_correctionaudit/REPORT.md) : 142 vecteurs de décision distincts (candidats et témoins). 23 modifient assez de décisions pour espérer 70 % et seule la constante touche effectivement assez d'erreurs de TWIN, mais elle en crée trop et termine à 50 %. Aucun gain robuste en direction/Brier après correction.
+- Capacité : [SPECTRALCUT H1](../results/experiments/20261207_s3r_exotic_spectralcut/REPORT.md) 16/128 projections = 55,594 %/55,463 %. [RESIDUALNET D1](../results/experiments/20261207_s3r_d1_residualnet/REPORT.md) petit 8×240 à 53,57 %, grand 64×240 à 53,16 %, résidu linéaire 54,07 %. Plus de colonnes ou de mises à jour ne suffit pas sur ces données.
+- Sources inédites épinglées : [25 annonces Bitcoin Core horodatées](../results/experiments/20261207_s3r_exotic_releaseclock/REPORT.md) ; [56 communiqués CPI qualifiés](../results/experiments/20261207_s3r_exotic_cpiletter/REPORT.md) ; [48 d'emploi](../results/experiments/20261207_s3r_exotic_workprint/REPORT.md) ; [24 archives mark/index du perpétuel BTCUSDT](../results/experiments/20261207_s3r_exotic_perpdistance/REPORT.md). Aucun avantage stable. [AFTERRELEASE D1](../results/experiments/20261207_s3r_d1_afterrelease/REPORT.md) 54,90 %, +0,381 point brut non confirmé. [CUSTODY H1](../results/experiments/20261207_s3r_exotic_custody/REPORT.md) 90 erreurs corrigées et 84 créées ; témoin décalé meilleur.
+- Musique : [RUBATO H1](../results/experiments/20261207_s3r_exotic_rubato/REPORT.md) 55,711 %, sous témoin fixe à 55,722 % ; [TIMBRE D1](../results/experiments/20261207_s3r_d1_timbre/REPORT.md) 54,09 %, sous volume uniforme à 54,19 %. Poursuivre les idées originales sans gonfler les mêmes mécanismes.
+
 ## 7 décembre, 04 h 38 : 220 cycles horaires et 146 quotidiens documentés
 
 - Les références restent **55,714 % CUT H1** et **54,521 % TWIN D1**. Pas de nouveau gain robuste confirmé. Réserves 2022–26 fermées.
