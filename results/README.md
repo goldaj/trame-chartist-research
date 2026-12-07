@@ -334,6 +334,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [219 SPREADSHADOW](experiments/20261207_s3r_exotic_spreadshadow/REPORT.md) : le mouvement relatif ETH/BTC résiduel donne 55,684 %, sous CUT 55,714 %.
 - [220 POLYMETER](experiments/20261207_s3r_exotic_polymeter/REPORT.md) : les horloges prix/volume indépendantes donnent 55,664 %, sous CUT 55,714 %.
 - [221 LENS](experiments/20261207_s3r_exotic_lens/REPORT.md) : les nombres ronds USD donnent 55,681 %, sous CUT 55,714 % et les deux grilles témoins.
+- [222 RELEASECLOCK](experiments/20261207_s3r_exotic_releaseclock/REPORT.md) : l’horodatage GitHub des versions Bitcoin Core donne 55,737 % contre 55,714 % pour CUT, écart non établi.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
