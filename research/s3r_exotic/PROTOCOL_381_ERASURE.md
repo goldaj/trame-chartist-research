@@ -1,0 +1,8 @@
+# H1-381 ERASURE — une grammaire qui efface certains conflits
+
+Tester un mot signé à deux lettres avec annulation de couples inverses adjacents. Contrairement à DIEDRE (groupe fini), le résumé dépend de la profondeur et de l'ordre de la pile, sans table de composition finie ni modèle bayésien. Hypothèse : une hausse puis une baisse comparables en contexte de volume s'effacent, mais une alternance entre contextes ne s'efface pas nécessairement. Ce mécanisme est un codage, pas une hypothèse prouvée du marché.
+
+- Jusqu'à la dernière clôture connue, 24 variations horaires du close. Lettre A si volume courant ≥ volume précédent, B sinon ; signe du rendement, 0 écarté de la pile. Comparaison résumée par fractions par 24 : profondeur résiduelle, somme des signes des trois dernières lettres, signe de la dernière lettre par famille. Trois bras appariés étendent CUT : pile (cross), témoin commutatif depuis le même mot trié par lettre signée, et pile dont l'ordre est permuté par permutation fixe de graine 20261207. Même 24h, même budget Ridge.
+- Fixture : ABab et AaBb (minuscule = inverse) ont même histogramme et même somme, mais profondeurs quatre et zéro. Tolérer lacunes seulement en retombant sur CUT ; aucune bougie ouverte. Tester invariance à l'unité, modification future et uniquement des fenêtres complètes. 
+- Identique à MISALIGN : 43 800 origines Bitstamp H1, pré-2022, TRAIN mensuel cumulatif embargo 20 h et minimum 720, Ridge pénalisé du résidu à CUT et décision au seuil du repère. Balanced accuracy, Brier, différences mensuelles appariées, borne corrigée pour trois items (contre CUT et les deux témoins). Réserve fermée ; pas de claim confirmatoire.
+- Deux relectures CPU, code et scores agrégés seuls publiés.
