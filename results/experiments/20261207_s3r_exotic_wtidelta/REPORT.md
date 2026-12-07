@@ -1,0 +1,7 @@
+# H1-216 WTIDELTA : le pétrole spot ne bat pas CUT
+
+**55,703 %** contre **55,714 %** (−0,012 point ; intervalle apparié [−0,098 ; +0,073] point). Témoin BTC/USD sur les mêmes dates : 55,591 %. WTI retardé : 55,704 %. Brier du candidat 0,245634 contre 0,245642 ; le témoin local fait légèrement mieux (0,245618). L'effet du WTI courant n'est pas isolé du WTI retardé et aucun modèle ne dépasse CUT en direction.
+
+1 743 observations non vides [de la série spot de l'EIA](https://fred.stlouisfed.org/series/DCOILWTICO), instantané épinglé, y compris le prix négatif d'avril 2020. L'encodeur conserve ce signe au lieu de prendre un logarithme impossible. D+10 est une convention de disponibilité, pas une preuve de l'heure des publications historiques. Sur 43 800 origines, 43 056 sont ajustables ; 367 décisions changent (0,84 % pondérés), seulement 22 des 59 mois ajustables dépassent CUT.
+
+[Protocole avant score avec l'URL de téléchargement et le SHA](../../../research/s3r_exotic/PROTOCOL_216_WTIDELTA.md) · [Code](../../../research/s3r_exotic/wtidelta_h1_216.py) · [Agrégats et empreintes](metrics.json). Deux exécutions identiques, causalité et trous OK. Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_exotic.wtidelta_h1_216 --private wti_sources --out exotic216`. Réserves 2022–26 intactes.
