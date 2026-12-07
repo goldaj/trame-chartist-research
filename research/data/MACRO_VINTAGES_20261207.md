@@ -13,3 +13,5 @@ La [Fed](https://www.federalreserve.gov/releases/h6/h6_technical_qa.htm) annonce
 ## Comparaisons avant calcul
 
 CUT/TWIN aux mêmes origines, macro seule, prix seul, combinaison et témoin retardé d'une édition ; distinguer période macro réellement éligible et toutes origines. Pour chocs et états, rapporter nombre d'éditions distinctes par pli et regrouper la dépendance temporelle dans les intervalles. Aucun jeu réservé ouvert. Priorité initiale M2 D1 / fenêtre et provenance emploi H1, puis transferts préenregistrés si utile. Continuer les autres familles en parallèle.
+
+[Atlas étendu : marchés croisés, halvings et pistes exotiques](MACRO_CROSS_ASSET_ATLAS_20261207.md).
