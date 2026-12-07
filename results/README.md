@@ -220,6 +220,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [215 FOG](experiments/20261207_s3r_d1_fog/REPORT.md) : récence du TRAIN 54,054 %, moins bien que TWIN et le témoin uniforme.
 - [216 BRIDGEBEND](experiments/20261207_s3r_d1_bridgebend/REPORT.md) : courbure multirayon 54,190 %, sous TWIN.
 - [217 DOVETAIL](experiments/20261207_s3r_d1_dovetail/REPORT.md) : profil de volume par niveau 53,665 %, sous TWIN.
+- [218 PALINDROME](experiments/20261207_s3r_d1_palindrome/REPORT.md) : le miroir autour de midi donne 53,93 % contre 54,52 % pour TWIN, 192 décisions modifiées.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
