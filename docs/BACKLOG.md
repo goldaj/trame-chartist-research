@@ -1,5 +1,9 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 03 h 36 : qualifier le pouvoir correctif, pas seulement la nouveauté mécanique
+
+[CIRCUIT](../results/experiments/20261207_s3r_exotic_circuit/REPORT.md) : 95 vecteurs ont théoriquement assez de désaccords utiles avec CUT, aucun n'en dispose en pratique sans erreurs nouvelles. [FORKTEST D1](../results/experiments/20261207_s3r_d1_forktest/REPORT.md) fixe le coût illustratif d'alertes fausses sur des décisions justes. Appuyer en priorité les familles qui apportent une information non redondante et vérifiable au moment de la décision. Si un modèle auxiliaire ne modifie presque pas les décisions face au témoin à budget égal, ne pas grossir encore le réseau sans signal différent. Alterner les inspirations musicales et non musicales, documenter les négatifs, garder fenêtre et seuils officiels intacts.
+
 ## 7 décembre, 02 h 37 : séparer le potentiel théorique de la capacité à choisir
 
 Le [vote horaire](../results/experiments/20261207_s3r_exotic_union/REPORT.md) et le [vote quotidien](../results/experiments/20261207_s3r_d1_union/REPORT.md) montrent qu'une sélection correcte a posteriori n'est pas nécessairement identifiable avant la décision. Les premiers [arbitres](../results/experiments/20261207_s3r_exotic_arbiter/REPORT.md) ne fournissent pas cette preuve. Ne pas retuner les seuils sur l'historique déjà observé ; tester de nouvelles informations qui séparent les désaccords réellement utiles, avec une date de disponibilité vérifiable. Garder les deux horizons, les tests négatifs et une seule expérience active par horizon.
