@@ -1,5 +1,10 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 22 h 37 : choisir une grammaire selon la situation
+
+- Tester la demande de Jason sur archives alignées. Un oracle qui voit les labels mesure la complémentarité et ne prédit rien. D1-335 : 40 candidats, plafond oracle 81,66 %, le routage visible avant la clôture donne 54,122 % contre TWIN 54,521 %. Un pool plus large a du potentiel, pas de signal de routage établi.
+- Répliquer le diagnostic sur le pool H1 élargi, distinct de la borne à sept familles H1-398 ; pour la suite, identifier des situations qui expliquent les erreurs résolues, définir les règles avant le test et garder le témoin sans contexte et un témoin désynchronisé. Aucun réglage rétrospectif du premier sélecteur, ne pas abandonner les grammaires emboîtées ou les autres axes.
+
 ## 7 décembre, 22 h 36 : grammaires à état et enchevêtrement
 
 - Demande de Jason : le passé des tokens peut choisir la grammaire du suivant, sans fermer fictivement le fragment ouvert. Premier test : rupture/répétition selon les deux signes des fragments déjà clos, contre règles constantes et alternance indépendante. Mesurer fréquence, durée et stabilité, tester à H+1 et J+1.
