@@ -1,0 +1,7 @@
+# D1-126 RETROGRADE : flèche du temps dans les motifs horaires
+
+Hypothèse : une trajectoire dont les motifs locaux se lisent différemment à l'endroit et à rebours possède une asymétrie utile pour la direction D1. « À rebours » est ici un contrôle descriptif et ne lit aucune cote future.
+
+- 49 clôtures horaires consécutives jusqu'à l'origine, log-ratios à la dernière arrondis à 12 décimales. Triplets ordonnés espacés de 1 et 4 heures. Pour chacun des trois couples de permutations opposées par inversion temporelle, fréquence à l'endroit moins fréquence à l'envers : six champs signés dans un token. Exclure les égalités du numérateur, les garder au dénominateur.
+- Témoins : fréquence totale des mêmes couples (décrivant la forme sans flèche du temps) ; et différences signées après réordonnancement fixe des 48 premiers niveaux par l'indice `17*j mod 48`, dernier niveau conservé. TWIN gelé. Une simple inversion de tous les champs ne serait pas un contrôle indépendant pour un ridge.
+- 1 826 directions UTC Bitstamp 2017–21 ; calibration résiduelle mensuelle TRAIN seul avec demi-correction bornée, lambda 0,1, écart-type plancher 1, embargo 20 jours, minimum 90 éligibles. Aucun retrait d'une décision finale ; trous = pas d'ajustement. Fixtures inversion, niveaux égaux, échelle, étiquettes et prix futurs ; 2 000 blocs mensuels appariés, BA/Brier et masse des décisions, borne inférieure corrigée à trois comparaisons >0 et gains sur ≥80 % des mois ajustables face à chacun pour retenir le mécanisme. Rejeu exact. Réserves 2022–26 fermées, pas de trading.
