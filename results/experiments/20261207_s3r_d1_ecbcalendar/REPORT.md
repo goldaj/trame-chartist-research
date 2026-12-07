@@ -1,0 +1,9 @@
+# D1-326 ECBCALENDAR — 40 réunions prévues et un faux millésime évité
+
+[Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/ecbcalendar_d1.py) · [Agrégats et dates](metrics.json)
+
+Cinq communiqués institutionnels, 8 réunions régulières prévues par an pour 2017–2021, **40 dates**. Ce dénominateur n'inclut ni les décisions d'urgence ni l'heure effective des annonces. Prochaine étape : rapprocher chaque date de son communiqué de décision et ajouter les événements hors calendrier dans un canal distinct.
+
+**Anti-fuite :** la [page datée d'août 2019](https://www.ecb.europa.eu/press/pr/date/2019/html/ecb.pr190809~2d8ae717fa.en.html) affiche aujourd'hui la même date finale (26 janvier 2021) que l'[amendement de juin 2020](https://www.ecb.europa.eu/press/pr/date/2020/html/ecb.pr200610_2~a7e09a3fbe.en.html), qui indique explicitement une date originale au **2 février 2021**. Le champ de durée visible sur la première page est resté à 49 jours alors que la dernière édition indique 42. Par ailleurs, la [page du calendrier 2021](https://www.ecb.europa.eu/press/pr/date/2020/html/ecb.pr200610_1~caa2fc0a02.en.html) marque une fin de période modifiée en note, renvoyant à la [décision publiée le 24 septembre 2021](https://www.ecb.europa.eu/press/govcdec/otherdec/2021/html/ecb.gc210924~d4310aa44a.en.html). L'ancienne fin 2021 n'est pas reconstruite. Ne pas traiter les tableaux en ligne comme des copies immuables ou appliquer leur garde de date aux champs amendés.
+
+Cinq requêtes bornées, parseur vérifié (date hors année, modification et note explicite), deux relectures identiques. Une première exécution a détecté le marqueur de révision et refusé la ligne. Aucun fit, aucune lecture de cibles de réserve. Reproduction : `PYTHONPATH=$PWD python research/token_grammar/ecbcalendar_d1.py urls`, conserver les réponses dans `daily326/private/{nom}.html` et exécuter `PYTHONPATH=$PWD python research/token_grammar/ecbcalendar_d1.py daily326/metrics.json`.
