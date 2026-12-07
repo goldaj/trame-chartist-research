@@ -131,6 +131,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [126 RETROGRADE](experiments/20261207_s3r_d1_retrograde/REPORT.md) : l’asymétrie temporelle des triplets donne 53,53 %, sous TWIN 54,52 %.
 - [127 STRAIN](experiments/20261207_s3r_d1_strain/REPORT.md) : le rapport mouvement/flux donne 54,49 %, sous TWIN 54,52 % ; Brier légèrement meilleur.
 - [128 CHAMBER](experiments/20261207_s3r_d1_chamber/REPORT.md) : la résonance BTC/USD–ETH/BTC donne 53,22 %, sous TWIN 54,52 %.
+- [129 LEXICON-SUFFIX](experiments/20261207_s3r_d1_lexicon/REPORT.md) : le lexique à recul variable donne 53,35 %, sous TWIN 54,52 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
