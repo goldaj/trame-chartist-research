@@ -1,0 +1,7 @@
+# H1-237 ANNULUS : résidu du centre contre sa couronne
+
+**55,611 %** sur 43 800 origines H1 2017–21, contre **55,714 %** pour CUT. Écart -0,103 point, intervalle 95 % apparié mensuel [-0,281 ; 0,073]. Contrôles : centre sans voisinage 55,483 %, voisinage permuté 55,579 %. Brier 0,245799 contre 0,245642 pour CUT. 1556 décisions modifiées (masse 3,551 %) ; 26/59 mois ajustables au-dessus de CUT. Gain et seuil 60 % non établis.
+
+L'encodage utilise deux axes sans unité (marge de probabilité, proportion nette du chemin), en 36 cellules fixes. Soustraire la moyenne régularisée du voisinage ne change aucune cible ; chaque résidu provient d'une heure résolue avant l'embargo de 20 h. Un témoin conserve les mêmes cellules et déforme uniquement leur voisinage par permutation. Fixtures : changement de signe du contraste en changeant les voisins, indépendance du centre seul, même partition sous permutation, invariance d'unité et de futur, refus d'heure manquante, SCORE absent de l'ajustement. Rejeu exact des métriques et de l'archive privée, aucun prix ni prévision horaire publié.
+
+[Protocole avant exécution](https://github.com/goldaj/trame-chartist-research/blob/cd9c714b2c5ce0a9226337bfc2bf616d029a472f/research/s3r_exotic/PROTOCOL_237_ANNULUS.md). Rejouer avec données Bitstamp et CUT54 : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_exotic.annulus_h1_237 --out exotic237`. Réserves 2022–26 fermées ; pas d'ordres ni extrapolation de rentabilité.
