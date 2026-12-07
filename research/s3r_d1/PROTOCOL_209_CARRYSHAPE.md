@@ -1,0 +1,5 @@
+# D1-209 — CARRYSHAPE
+
+Explorer la différence de forme de deux journées malgré des clôtures éloignées. Pour chaque journée déjà finie, calculer les 24 log-prix depuis la clôture précédente, retirer la corde linéaire entre ouverture et clôture. Trier les 24 résidus de chaque jour et apparier les rangs comme dans un transport unidimensionnel. Comparer aujourd'hui à la veille : huit champs, moyenne signée et absolue des différences dans quatre groupes de six rangs, divisées par deux fois le maximum des amplitudes absolues des deux courbes (plat → zéro). Contrôles : appariement par heure sans trier, ou courbe triée vieille de deux jours, et TWIN. Aucun prix absolu, aucun ordre.
+
+1 826 clôtures 2017–21 ; même ridge et embargo 20 jours que D1-208. BA, Brier, différences de décisions, bootstrap mensuel apparié. Vérifier la réorganisation synthétique à mêmes niveaux, l'échelle, le futur, le refus du trou sur quatre jours, deux appels identiques. Gain si borne corrigée positive contre les trois contrôles et au moins 4/5 années devant chacun. Cache uniquement, réserves intactes et pas d'ordre.
