@@ -522,6 +522,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [313 TAPELOT2](experiments/20261207_s3r_exotic_tapelot2/REPORT.md) : deux autres jours TRAIN, 48/48 heures concordent ; 10,46 MiB cumulés, aucun fit.
 - [314 TAPELOT3](experiments/20261207_s3r_exotic_tapelot3/REPORT.md) : un jour complet, un fichier écarté avant lecture (>8 MiB) ; aucun fit.
 - [315 SOFTSPOT](experiments/20261207_s3r_exotic_softspot/REPORT.md) : amortissement des résidus en TRAIN, 55,534 % contre CUT 55,714 %, 763 modifications.
+- [316 TAPELOT4](experiments/20261207_s3r_exotic_tapelot4/REPORT.md) : deux autres jours TRAIN, 48/48 bougies ; 24,81 MiB cumulés, aucun fit.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
