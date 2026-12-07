@@ -1,0 +1,151 @@
+"""NORMALFORM: projection of multi-threshold exceedance probabilities."""
+import argparse
+from hashlib import sha256
+import json
+from pathlib import Path
+import numpy as np
+from research.s3r_exotic.dr8 import H1,SOURCE,read,files,month,confusion,ba
+from research.s3r_exotic.orbit import ridge
+from research.s3r_d1.compass_d1 import daily,cohort,encode as original,DAY,END
+from research.s3r_d1.quarter import check as check_base
+
+from research.s3r_d1 import twin as base_twin
+
+PROTOCOL="4401534e2e40515c33068063f37d6b14acf0a2b1"
+CONTROLS=("additive","wide","nearmean")
+
+
+GRIDS=(np.array([-.20,-.10,-.05,0.,.05,.10,.20]),
+       np.array([-1.,-.50,-.25,0.,.25,.50,1.]))
+
+def pava(row):
+    state=[]
+    for v in row:
+        state.append((v,1))
+        while len(state)>1 and state[-2][0]<state[-1][0]:
+            r,n=state.pop()
+            q,m=state.pop()
+            state.append(((m*q+n*r)/(m+n),m+n))
+    return np.repeat([v for v,_ in state],[n for _,n in state])
+
+def returns(path,ix):
+    p=np.log(path[:,-1])
+    q=p[ix[:,None]+np.arange(-20,1)]
+    s=np.maximum(1e-8,np.median(np.abs(np.diff(q,axis=1)),axis=1))
+    return (p[ix+1]-p[ix])/s
+
+def arms(train,test,y):
+    output={}; counts={}
+    for name,g in zip(("normalform","wide"),GRIDS):
+        p=np.column_stack([ridge(train,test,y>q) for q in g])
+        z=np.apply_along_axis(pava,1,p)
+        output[name]=z[:,3]
+        counts[name]=int((z[:,3]!=p[:,3]).sum())
+        if name=="normalform":
+            output["nearmean"]=p[:,2:5].mean(1)
+            output["rawzero"]=p[:,3]
+    return output,counts
+
+def check():
+    base_twin.check()
+    np.testing.assert_array_equal(pava([.8,.4,.6,.1]),[.8,.5,.5,.1])
+    np.testing.assert_array_equal(pava([.8,.5,.3,.1]),[.8,.5,.3,.1])
+    np.testing.assert_allclose(pava([.1,.2,.3]),[.2,.2,.2],atol=1e-14)
+    assert np.all(np.diff(pava([.24,.31,.28,.8,.2,.06,.12]))<=0.)
+    r=np.random.default_rng(16)
+    x=r.normal(size=(80,14));y=r.normal(size=80)
+    a,_=arms(x[:60],x[60:],y[:60])
+    y[60:]+=100
+    b,_=arms(x[:60],x[60:],y[:60])
+    for k in a:
+        np.testing.assert_array_equal(a[k],b[k])
+
+def report(t,y,prior,pred):
+    months,inv=np.unique(month(t),return_inverse=True)
+    draws=np.random.default_rng(20261206).integers(len(months),size=(2000,len(months)))
+    score={}; boot={}
+    for name,p in pred.items():
+        cm=confusion(y,p,prior)
+        blocks=np.array([cm[inv==i].sum(0) for i in range(len(months))])
+        boot[name]=ba(blocks[draws].sum(1))
+        score[name]=dict(ba=float(ba(cm.sum(0))),brier=float(np.mean((p-y)**2)),
+                         ci95=np.quantile(boot[name],[.025,.975]).tolist())
+    out=dict(n=len(y),scores=score)
+    if len(months)==60:
+        out["paired_month"]={k:dict(ci95=np.quantile(boot["normalform"]-boot[k],[.025,.975]).tolist(),
+                                    lower_corrected=float(np.quantile(boot["normalform"]-boot[k],.05/3)))
+                             for k in CONTROLS}
+    return out
+
+
+def run(folder,out):
+    check()
+    assert sha256(files(folder,"H1")[0].read_bytes()).hexdigest()==SOURCE
+    ts,p,v=read("H1",folder)
+    t,paths=daily(ts,p)
+    vt,volume=daily(ts,v)
+    np.testing.assert_array_equal(t,vt)
+    ix=cohort(t)
+    y=paths[ix+1,-1]>paths[ix,-1]
+    when=t[ix+1]
+    rw=returns(paths,ix)
+    np.testing.assert_array_equal(rw>0,y)
+    inp={k:v for k,v in base_twin.encode(t,paths,ix,volume).items() if k in ("additive","daily","compass")}
+    availability=int(inp["additive"][when>=int(np.datetime64("2017","s").astype(int)),-1].sum())
+    all_preds={k:[] for k in ("constant",*inp,"normalform","wide","nearmean")}
+    all_t=[];all_y=[];all_prior=[];folds={}
+    for year in range(2017,2022):
+        a,b=[int(np.datetime64(str(v),"s").astype(int)) for v in (year,year+1)]
+        train=when<a-20*DAY
+        score=(when>=a)&(when<b)
+        assert when[train].max()+20*DAY<when[score].min() and when[score].max()<END
+        prior=float(y[train].mean())
+        pp={"constant":np.full(score.sum(),prior)}
+        for k,f in inp.items():
+            pp[k]=ridge(f[train],f[score],y[train])
+        x=inp["additive"]
+        extra,counts=arms(x[train],x[score],rw[train])
+        np.testing.assert_array_equal(extra.pop("rawzero"),pp["additive"])
+        pp.update(extra)
+        # Each annual score is descriptive; only the pooled comparison bootstraps.
+        folds[str(year)]={"zero_probability_projected":counts,"n":int(score.sum()),"train_n":int(train.sum()),"prior":prior,
+            "last_training_label":int(when[train].max()),
+            "scores":{k:dict(ba=float(ba(confusion(y[score],p,prior).sum(0))),brier=float(np.mean((p-y[score])**2)))
+                      for k,p in pp.items()}}
+        all_t.append(when[score]);all_y.append(y[score]);all_prior.append(np.full(score.sum(),prior))
+        for k,p in pp.items():
+            all_preds[k].append(p)
+    when,y,p0=map(np.concatenate,(all_t,all_y,all_prior))
+    pp={k:np.concatenate(p) for k,p in all_preds.items()}
+    assert len(when)==1826
+    from research.s3r_d1.anchormark_d1 import record
+    frozen,_=record(Path("."),38)
+    for k,v in (("t",when),("y",y),("prior",p0),("additive",pp["additive"])):
+        np.testing.assert_array_equal(v,frozen[k])
+    joined=report(when,y,p0,pp)
+    joined["flips"]={k:int(np.count_nonzero((v>p0)!=(pp["additive"]>p0))) for k,v in pp.items()}
+    wins={k:sum(f["scores"]["normalform"]["ba"]>f["scores"][k]["ba"] for f in folds.values())
+          for k in CONTROLS}
+    c=(pp["normalform"]>p0)!=(pp["additive"]>p0)
+    joined["absolute_delta_bound"]=float(.5*(c[y].mean()+c[~y].mean()))
+    joined["years_positive"]=wins
+    joined["passes"]=bool(min(wins.values())>=4 and all(v["lower_corrected"]>0 for v in joined["paired_month"].values()))
+    proof={"t":when,"y":y,"prior":p0,**pp}
+    h=sha256()
+    for k,v in proof.items():
+        h.update(k.encode());h.update(v.tobytes())
+    metrics=dict(protocol=PROTOCOL,source_sha256=SOURCE,numpy=np.__version__,available=availability,folds=folds,pooled=joined,
+                 implementation_sha256=sha256(Path(__file__).read_bytes()).hexdigest(),
+                 predictions_content_sha256=h.hexdigest())
+    out.mkdir(parents=True,exist_ok=True)
+    np.savez_compressed(out/"private_predictions.npz",**proof)
+    (out/"metrics.json").write_text(json.dumps(metrics,indent=2,sort_keys=True)+"\n")
+    print(json.dumps(joined,sort_keys=True))
+
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser()
+    p.add_argument("--data",type=Path,default=Path("input"))
+    p.add_argument("--out",type=Path,required=True)
+    cli=p.parse_args()
+    run(cli.data,cli.out)
