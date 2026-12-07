@@ -178,6 +178,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [173 FXBRIDGE](experiments/20261207_s3r_d1_fxbridge/REPORT.md) : 53,78 % contre 54,52 % TWIN ; la conversion BTC/EUR au change H.10 n'améliore pas la direction.
 - [174 PERMUTONE](experiments/20261207_s3r_d1_permutone/REPORT.md) : 54,26 % à six champs, 54,16 % à 36, contre 54,52 % TWIN.
 - [175 CLOSEIMPRINT](experiments/20261207_s3r_d1_closeimprint/REPORT.md) : 53,94 % contre 54,52 % TWIN ; l'empreinte des dernières minutes ne bat pas le témoin d'une heure avant.
+- [176 BLOCKPULSE](experiments/20261207_s3r_d1_blockpulse/REPORT.md) : 53,73 % contre 54,52 % TWIN ; le rapport de croissance de la charge par bloc ne bat pas le témoin plus ancien.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
