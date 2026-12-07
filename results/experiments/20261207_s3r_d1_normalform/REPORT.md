@@ -1,0 +1,7 @@
+# D1-142 NORMALFORM : rendre la distribution cohérente ne change aucune direction
+
+**54,52 %**, exactement les mêmes 1 826 décisions que TWIN et la grille large. La grille rapprochée modifie la probabilité autour de zéro dans **30 cas sur 1 826** (1,64 %) sans franchir le seuil dans aucun cas ; la grille large n'en modifie aucune. La moyenne simple à trois têtes modifie 114 décisions et descend à 53,60 %. Le Brier de la variante rapprochée est pratiquement inchangé (0,24773548 contre 0,24773583).
+
+La plupart des têtes étaient déjà ordonnées autour du zéro. L'absence de changement ne tranche pas sur d'autres distributions, des grilles apprises ou une perte multihorizon. La première fixture a nécessité une tolérance d'arrondi de 1e-14 avant le calcul des scores ; la règle mathématique et les partitions restent inchangées.
+
+[Protocole avant score](../../../research/s3r_d1/PROTOCOL_142_NORMALFORM.md) · [Code](../../../research/s3r_d1/normalform_d1_142.py) · [Agrégats et empreintes](metrics.json). Deux exécutions identiques, TWIN reproduit bit à bit, causalité et monotonie testées. Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_d1.normalform_d1_142 --out daily142`. Réserves 2022–26 intactes.
