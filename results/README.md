@@ -691,6 +691,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [400 ATTENTIONTAPE](experiments/20261207_s3r_exotic_attentiontape/REPORT.md) : 1 855 jours de vues appariés, heure de disponibilité et pouvoir prédictif non établis.
 - [401 VIEWDRIFT](experiments/20261207_s3r_exotic_viewdrift/REPORT.md) : attention FR/EN retardée 55,698 %, CUT 55,714 %, écart non établi.
 - [402 MARGINCAL](experiments/20261207_s3r_exotic_margincal/REPORT.md) : 55,778 % brut, 3 543 décisions changées, gain non établi contre CUT 55,714 %.
+- [403 ISSUETENSION](experiments/20261207_s3r_exotic_issuetension/REPORT.md) : frais et subvention 55,578 %, CUT 55,714 %, témoin de subvention fixe devant.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
