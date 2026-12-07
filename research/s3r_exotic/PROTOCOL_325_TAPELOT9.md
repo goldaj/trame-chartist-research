@@ -1,0 +1,3 @@
+# H1-325 TAPELOT9 : 13 juin et 11 juillet du calendrier
+
+13 juin et 11 juillet 2019, prochaines dates TAPECALENDAR, deux TRAIN. Le 11 juillet était prévu indépendamment du 4 juillet et ne le remplace pas. Bilan H1-320 terminé, plafond 192 MiB inchangé, prochain bilan à 96 MiB. Quatre requêtes officielles max (manifeste ≤2 KiB puis ZIP jusqu’à 8 MiB par date), pas de renvoi ni retry. Vérifier les neuf champs des bougies XV02 et reproduire RUNPRINT strict, mêmes contrôles et mêmes bornes. Aucun fit ni label lu ; seulement qualification des sources. Deux replays exacts. Aucune réserve ni publication individuelle.
