@@ -1,0 +1,106 @@
+{
+  "adjustable": 1706,
+  "closure_types_expired_price_volume_both": {
+    "cross": [
+      72,
+      101,
+      478,
+      5596
+    ],
+    "fixed": [
+      913,
+      602,
+      1560,
+      3749
+    ],
+    "placebo": [
+      47,
+      110,
+      491,
+      5516
+    ],
+    "race": [
+      81,
+      1837,
+      4231,
+      3021
+    ]
+  },
+  "coverage": 1826,
+  "exact_race_fixed_replay": true,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "d3f5c3d4778f7516259bc36e98991f78637e9126f2c213b818f1c0222f1fe33a",
+  "mean_closed_hours": {
+    "cross": 3.850648311189371,
+    "fixed": 4.0,
+    "placebo": 3.922290720311486,
+    "race": 2.754525627044711
+  },
+  "open_origins": 1299,
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.032595713696362445,
+          -0.0018041558951637704
+        ],
+        "delta": -0.017373040381624016,
+        "lower_corrected": -0.034686845244030116
+      },
+      "cross-fixed": {
+        "ci95": [
+          -0.009218002021209173,
+          0.018980425301719527
+        ],
+        "delta": 0.004153648803080667,
+        "lower_corrected": -0.010835144829420934
+      },
+      "cross-placebo": {
+        "ci95": [
+          -0.014109167964420435,
+          0.010018650129140428
+        ],
+        "delta": -0.001781169562273921,
+        "lower_corrected": -0.015685576851147978
+      },
+      "cross-race": {
+        "ci95": [
+          -0.023779359767321918,
+          0.0033863334630320286
+        ],
+        "delta": -0.010340075470423038,
+        "lower_corrected": -0.025694767699471432
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5278325845421996,
+        "brier": 0.24820834706207637,
+        "changed_vs_reference": 227
+      },
+      "fixed": {
+        "ba": 0.523678935739119,
+        "brier": 0.24812759982806523,
+        "changed_vs_reference": 161
+      },
+      "placebo": {
+        "ba": 0.5296137541044735,
+        "brier": 0.2480833414340217,
+        "changed_vs_reference": 227
+      },
+      "race": {
+        "ba": 0.5381726600126227,
+        "brier": 0.24804505248710843,
+        "changed_vs_reference": 250
+      }
+    }
+  },
+  "protocol": "f2d391279e2cd4d5f372b92a8f32aa17d33e34db",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b"
+}
