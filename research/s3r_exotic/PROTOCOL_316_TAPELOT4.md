@@ -1,0 +1,3 @@
+# H1-316 TAPELOT4 : août et septembre selon le calendrier figé
+
+Les jours suivants, 1 août et 5 septembre 2019, comptent pour TRAIN ; ne pas réessayer la journée du 4 juillet arrêtée au plafond. Au plus quatre requêtes officielles Binance (manifeste ≤2 KiB puis ZIP jusqu’à 8 MiB par date), pas de renvoi/saut de date ni tentative supplémentaire. Plafond total 192 MiB, bilan d'étape à 48 MiB. Vérifier hashes des deux ZIP et des bougies mensuelles XV02. Réutiliser neuf champs et couverture des 24 heures, RUNPRINT strict, mêmes contrôles. Un jour incomplet ne compte pas comme jour qualifié. Aucun fit, nouvelle réserve ou publication individuelle. Deux replays exacts.
