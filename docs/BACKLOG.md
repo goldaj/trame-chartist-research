@@ -1,5 +1,10 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 16 h 30 : borne de calendrier H1 et accès à un bloc Kraken
+
+- [TAPEFINALGATE](../results/experiments/20261207_s3r_exotic_tapefinalgate/REPORT.md) : 155,38 MiB, 4/5 TRAIN et 1/4 MONITOR requis. 22 août/26 septembre dans l’ordre, pas de réessai ou substitution, cap 8/192 MiB, point suivant 176. Abandonner le calendrier s’il ne reste plus assez de dates ou de budget.
+- D1 : [KRAKENEDGE](../results/experiments/20261207_s3r_d1_krakenedge/REPORT.md), un bloc qualifié, pas un corpus ; chiffrer coût et couverture avant extension. [COMMONMISS](../results/experiments/20261207_s3r_d1_commonmiss/REPORT.md) trouve de la diversité brute ; la règle [COLDVOTE](../results/experiments/20261207_s3r_d1_coldvote/REPORT.md) n’en fait pas un gain, ne pas réoptimiser ses seuils. Poursuivre les autres essais.
+
 ## 7 décembre, 16 h 00 : bande H1, marge étroite ; D1, diversifier après BENDTIME
 
 - H1 [TAPELIMIT](../results/experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : il faut encore 10/12 TRAIN et 2/5 MONITOR, 67,56 MiB restants. Prochain lot 19 décembre 2019 seul puis coût et couverture avant de continuer. Maintenir 8/192 MiB, revue à 160 et arrêt si impossible. Les échecs ne sont ni remplacés ni réessayés.
