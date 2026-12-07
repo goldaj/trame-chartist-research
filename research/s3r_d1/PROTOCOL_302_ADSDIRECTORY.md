@@ -1,0 +1,5 @@
+# D1-302 ADSDIRECTORY — compter les membres sans télécharger les millésimes
+
+Un seul GET officiel, taille totale de D1-301 attendue 171809792, plage explicite des 65557 derniers octets (EOCD ZIP maximum de 22 + 65535 octets). Pas de redirection ni de nouvelle tentative. Exiger 206, Content-Range exact et identity ; vérifier taille lue. Chercher EOCD valide finissant exactement à la fin, refuser multidisque et ZIP64, vérifier bornes et compte. Si le répertoire entier n'entre pas dans la plage, consigner seulement taille et compte, ne pas refaire de requête. Sinon, énumérer les entrées centrales sans ouvrir de membre, publier histogramme des extensions, tailles et cardinalité, et compter les noms portant une seule année 2017–21 (leur disponibilité reste non qualifiée).
+
+Vérifier sur fixtures ZIP ordinaire, commentaire, corruption/plage trop courte. Pas de décompression, pas de cours ou de valeurs d'ADS, pas d'entraînement ni accès BTC. Rejeu du diagnostic à partir du cache local sans réseau. Si un unique membre exige la quasi-totalité de l'archive, cesser ce chemin et chercher des éditions séparées ou d'autres indicateurs.
