@@ -281,6 +281,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [276 MASSFERRY](experiments/20261207_s3r_d1_massferry/REPORT.md) : transport prix–volume 54,360 % contre TWIN 54,521 %.
 - [277 SUPPLYMAP](experiments/20261207_s3r_d1_supplymap/REPORT.md) : 1 094 jours communs USDC/USDT-ETH, disponibilité publication non prouvée, pas de fit.
 - [278 SUPPLYCLOCK](experiments/20261207_s3r_d1_supplyclock/REPORT.md) : tout USDC achèvement post-2021, 283 dates USDT-ETH sous 48 h, pas de fit.
+- [279 SUPPLYVINTAGE](experiments/20261207_s3r_d1_supplyvintage/REPORT.md) : Aucune version pré-2022 retrouvée pour ces deux chemins, pas de fit.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
@@ -601,6 +602,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [356 TAPELOT26](experiments/20261207_s3r_exotic_tapelot26/REPORT.md) : minimum MONITOR atteint (10 jours), encore 2 TRAIN, 174,32 MiB.
 - [357 TAPELOT27](experiments/20261207_s3r_exotic_tapelot27/REPORT.md) : 11 jours MONITOR, 179,97 MiB, encore deux TRAIN.
 - [358 TAPELOT28](experiments/20261207_s3r_exotic_tapelot28/REPORT.md) : collecte arrêtée à 184,80 MiB, 690 TRAIN max < 720, aucun fit.
+- [359 MASSFERRY](experiments/20261207_s3r_exotic_massferry/REPORT.md) : 55,669 % contre CUT 55,714 %, témoin de volume permuté comparable.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
