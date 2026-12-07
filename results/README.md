@@ -493,6 +493,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [298 PRISMFIELD](experiments/20261207_s3r_exotic_prismfield/REPORT.md) : 128 champs à 55,646 %, 16 à 55,594 %, CUT 55,714 %. La largeur dupliquée donne le même résultat que 16.
 - [299 PRINTCLOCK](experiments/20261207_s3r_exotic_printclock/REPORT.md) : manifeste d’une archive publique Binance BTC/USDT au 1/01/2019 vérifié ; pas de ZIP ni de fit.
 - [300 PRINTTAPE](experiments/20261207_s3r_exotic_printtape/REPORT.md) : 145 484 transactions agrégées sur 1 440 minutes observées ; format vérifié, pas de fit.
+- [301 PRINTMATCH](experiments/20261207_s3r_exotic_printmatch/REPORT.md) : les neuf champs reconstruits des transactions égalent exactement les 24 bougies H1 de la journée ; aucun fit.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
