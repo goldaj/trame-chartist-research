@@ -378,6 +378,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [241 APPOGGIATURA](experiments/20261207_s3r_exotic_appoggiatura/REPORT.md) : 55,680 % contre 55,714 % CUT ; les petites oppositions entre deux accents ne battent pas le témoin tourné.
 - [242 QUOTETRIAD](experiments/20261207_s3r_exotic_quotetriad/REPORT.md) : 55,675 % contre 55,714 % CUT ; convertir nominalement via USDC n’améliore pas la direction.
 - [243 OILBASIS](experiments/20261207_s3r_exotic_oilbasis/REPORT.md) : 55,716 % contre 55,714 % CUT ; seulement cinq décisions modifiées, aucun gain établi.
+- [244 ARCHIPELAGO](experiments/20261207_s3r_exotic_archipelago/REPORT.md) : 55,563 % contre 55,714 % CUT ; les repères plus serrés à l'origine ne battent pas les témoins.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
