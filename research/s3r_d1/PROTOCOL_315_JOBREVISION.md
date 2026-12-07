@@ -1,0 +1,5 @@
+# D1-315 JOBREVISION — une observation d'emploi à travers deux publications
+
+Comparer uniquement les deux préfixes locaux BLS de WORKPRINT (7 septembre, 5 octobre 2018), sans requête réseau. Vérifier dates officielles, en-tête d'embargo et garde de correction déjà utilisée par WORKPRINT. Pour août 2018, comparer la variation totale publiée en septembre à la mention explicite de la révision d'août en octobre. Exiger que la colonne « from » recoupe exactement la variation trouvée dans la première publication, sans prendre la variation de septembre comme révision d'août. Publier tailles/empreintes, écart relatif et validation interne, pas de réutilisation des valeurs non qualifiées. Ne pas confondre l'heure annoncée de l'embargo avec une heure réellement observée.
+
+Fixture de mois différent et de format signé, deux calculs CPU identiques. Ce contrôle n'étend pas la campagne et ne démontre ni la toute première diffusion ni la qualification de toutes les autres éditions. Pas de BTC, de fit ou de réserve.
