@@ -396,6 +396,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [250 CORRECTIONPORT](experiments/20261207_s3r_exotic_correctionport/REPORT.md) : 55,499 % contre 55,714 % CUT ; les douze candidats agrégés corrigent 631 cas mais en dégradent 700.
 - [251 CFTCCLOCK](experiments/20261207_s3r_exotic_cftcclock/REPORT.md) : 195 situations CFTC épinglées ; dates de publication non établies, aucun backtest.
 - [252 BREATHMARK](experiments/20261207_s3r_exotic_breathmark/REPORT.md) : durée, occupation et reprises des niveaux ; 55,612 % contre 55,714 % CUT.
+- [253 HEMIOLA](experiments/20261207_s3r_exotic_hemiola/REPORT.md) : deux temps contre trois, 55,691 % contre 55,714 % CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
