@@ -1,0 +1,3 @@
+# H1-358 TAPELOT28 — 26 décembre 2019 MONITOR
+
+Prochaine date de l’ordre gelé, à 179,97 MiB avant lot et 187,97 au pire, toujours sous 192. Référence H1 Binance SHA-256 `87267b84d9f0e64ec94799d62de6730825c6a44f154ada5ed8c2dd267df78481`. Un checksum puis un ZIP, cap 8 MiB, pas de redirection, réessai ou substitution. Contrôler SHA-256, continuité et neuf champs des bougies ; descriptif RUNPRINT avec ordre inversé. Deux relectures identiques. Aucun fit, score, cible, réserve, ou publication des transactions brutes. Comptabiliser avant la date suivante ; arrêter la collecte si moins de 8 MiB restent, sans cap modulé après coup.
