@@ -454,6 +454,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [279 RIBBON](experiments/20261207_s3r_exotic_ribbon/REPORT.md) : domination alignée 55,469 %, écart −0,245 point contre CUT.
 - [280 TRUSTLEDGER](experiments/20261207_s3r_exotic_trustledger/REPORT.md) : 99,13 % des créations GBTC couvertes en volume, résidu non daté ; aucun modèle.
 - [281 TRUSTSPAN](experiments/20261207_s3r_exotic_trustspan/REPORT.md) : zéro création GBTC supplémentaire aux T2–T3 2021 selon les 10-Q ; aucun fit.
+- [282 THERMOCLINE](experiments/20261207_s3r_exotic_thermocline/REPORT.md) : accord perp BTC/spot ETHBTC 55,653 %, sous CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
