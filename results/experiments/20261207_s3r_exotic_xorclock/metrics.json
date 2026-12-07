@@ -1,0 +1,82 @@
+{
+  "asof_fixture": "passed",
+  "implementation_sha256": "dff5a01d506064a755686aaac981a93e591fb5b4e883e47a087b0f9dfcd0631e",
+  "market_data": false,
+  "n_eval": 2048,
+  "n_train": 2048,
+  "protocol": "babfe903090c6f1cc1aeb17f840f0458aa2393a6",
+  "worlds": {
+    "interaction": {
+      "joint": {
+        "ba": 0.75,
+        "brier": 0.1875
+      },
+      "late": {
+        "ba": 0.5,
+        "brier": 0.25
+      },
+      "macro": {
+        "ba": 0.5,
+        "brier": 0.25
+      },
+      "price": {
+        "ba": 0.5,
+        "brier": 0.25
+      }
+    },
+    "null": {
+      "joint": {
+        "ba": 0.5,
+        "brier": 0.25
+      },
+      "late": {
+        "ba": 0.5,
+        "brier": 0.25
+      },
+      "macro": {
+        "ba": 0.5,
+        "brier": 0.25
+      },
+      "price": {
+        "ba": 0.5,
+        "brier": 0.25
+      }
+    },
+    "price": {
+      "joint": {
+        "ba": 0.75,
+        "brier": 0.1875
+      },
+      "late": {
+        "ba": 0.75,
+        "brier": 0.203125
+      },
+      "macro": {
+        "ba": 0.5,
+        "brier": 0.25
+      },
+      "price": {
+        "ba": 0.75,
+        "brier": 0.1875
+      }
+    },
+    "regime_flip": {
+      "joint": {
+        "ba": 0.25,
+        "brier": 0.4375
+      },
+      "late": {
+        "ba": 0.5,
+        "brier": 0.25
+      },
+      "macro": {
+        "ba": 0.5,
+        "brier": 0.25
+      },
+      "price": {
+        "ba": 0.5,
+        "brier": 0.25
+      }
+    }
+  }
+}
