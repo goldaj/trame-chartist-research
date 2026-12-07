@@ -367,6 +367,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [357 FEDSHEETSHOCK](experiments/20261207_s3r_d1_fedsheetshock/REPORT.md) : 8/9 éditions mars–avril 2020, format du 19 mars mis de côté, aucun modèle.
 - [358 VOLUMEECHO](experiments/20261207_s3r_d1_volumeecho/REPORT.md) : écho prix-volume 53,301 % linéaire et 52,877 % non linéaire, sous TWIN 54,521 %.
 - [359 FEDSHEETNOTICE](experiments/20261207_s3r_d1_fedsheetnotice/REPORT.md) : entête du 19 mars 2020 qualifiée, deltas des deux paires contiguës reproduits, aucun modèle.
+- [360 MARGINLEDGER](experiments/20261207_s3r_d1_marginledger/REPORT.md) : le Brier nominal de la fusion vient des décisions inchangées ; les inversions dégradent le score.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
