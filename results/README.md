@@ -198,6 +198,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [193 OFFBEAT](experiments/20261207_s3r_d1_offbeat/REPORT.md) : accents alternés et volume, 52,18 % contre 54,52 % TWIN.
 - [194 FOOTCLOCK20A](experiments/20261207_s3r_d1_footclock20a/REPORT.md) : 25/26 éditions CFTC appariées au S1 2020, 114/117 sur le périmètre continu audité ; aucun score.
 - [195 PATCHWORK](experiments/20261207_s3r_d1_patchwork/REPORT.md) : six familles dans un token, 50,13 % à 36 champs, 52,51 % à 12, 54,52 % TWIN.
+- [196 PENDULUM](experiments/20261207_s3r_d1_pendulum/REPORT.md) : 54,26 % vs 54,52 %, neuf décisions changées.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
@@ -430,6 +431,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [267 BONDWEAVE](experiments/20261207_s3r_exotic_bondweave/REPORT.md) : interaction taux-dollar, +0,0022 point non établi sur sept décisions.
 - [268 FLOWCLOCK](experiments/20261207_s3r_exotic_flowclock/REPORT.md) : prix lu aux octiles de volume, 55,529 % contre 55,714 % CUT.
 - [269 FOOTCLOCK20B](experiments/20261207_s3r_exotic_footclock20b/REPORT.md) : 26/26 éditions CFTC appariées au S2 2020, 140/143 situations 2018–20 ; aucun score.
+- [270 FOOTCLOCK21A](experiments/20261207_s3r_exotic_footclock21a/REPORT.md) : 25/26 archives appariées, cumul 165/169 ; aucun fit.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
