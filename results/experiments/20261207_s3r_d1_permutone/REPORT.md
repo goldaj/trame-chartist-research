@@ -1,0 +1,7 @@
+# D1-174 PERMUTONE : grammaire des répétitions de motifs ordonnés
+
+Sur 1 826 clôtures cibles 2017–21 : **54,26 %** équilibré, contre **54,52 %** pour TWIN, écart -0,263 point (intervalle 95 % apparié mensuel [-0,599 ; 0,064]). Marges indépendantes 54,36 %, deuxième série de motifs tournée 54,54 %, version riche descriptive à 36 champs 54,16 %. Brier 0,247737 contre 0,247736. 9 décisions modifiées (masse 0,48 %) ; 1/5 années au-dessus de TWIN. Aucun gain établi.
+
+Les six permutations de trois rendements log forment les lettres. Six champs ne comptent que les reprises exactes entre deux triplets successifs disjoints ; 36 champs conservent aussi les autres transitions. Les égalités ne produisent pas de lettre, mais restent dans le dénominateur de 19 et ne suppriment aucune origine. La fixture préserve les marges tout en diminuant les reprises, et refuse les triplets ex æquo ; tests d'échelle, futur, écart de calendrier, TWIN gelé et deux exécutions identiques octet pour octet. Prix et prévisions par date privés.
+
+[Protocole avant exécution](https://github.com/goldaj/trame-chartist-research/blob/f4e9b87d518c0c076e47163a731d88c878a56083/research/s3r_d1/PROTOCOL_174_PERMUTONE.md). Rejouer avec données Bitstamp et TWIN38 : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_d1.permutone_d1_174 --out daily174`. Réserves 2022–26 fermées ; pas d'ordres ni extrapolation de rentabilité.
