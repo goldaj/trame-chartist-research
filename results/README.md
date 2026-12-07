@@ -268,6 +268,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [186 BRIDGEFX](experiments/20261207_s3r_exotic_bridgefx/REPORT.md) : fixtures passées ; source BCE indisponible, aucun score marché.
 - [187 OCTAVE](experiments/20261207_s3r_exotic_octave/REPORT.md) : les rapports d’amplitudes lus par octaves donnent 55,699 % contre 55,714 % pour CUT.
 - [188 UNION](experiments/20261207_s3r_exotic_union/REPORT.md) : le consensus fait 55,647 % contre 55,714 % pour CUT ; plafond du choix à cible connue 61,19 %, pas une prévision.
+- [189 ARBITER](experiments/20261207_s3r_exotic_arbiter/REPORT.md) : +0,045 point non confirmé face à CUT ; 507 corrections et 493 détériorations.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
