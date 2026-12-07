@@ -4,6 +4,10 @@
 
 [GAPMAP](../results/experiments/20261207_s3r_d1_gapmap/REPORT.md) exclut le pari sur un seul quintile de risque pour atteindre 70 % à partir du TWIN actuel, même avec les réponses. [PAPERFOLD](../results/experiments/20261207_s3r_d1_paperfold/REPORT.md) montre le revers : 23,76 % du poids équilibré changé et −3,32 points. Chercher des capteurs aux erreurs différentes, pas seulement des bascules nombreuses ; les contrôles doivent préserver la couverture et casser spécifiquement le mécanisme annoncé. Ne pas sélectionner les régimes sur cet audit ni traiter des témoins légèrement devant comme une validation. Continuer les familles musicales, géométriques et externes en alternance, avec un test causal de disponibilité pour les séries publiques. Aucun accès aux années réservées.
 
+### Source externe en qualification : créations GBTC
+
+[TRUSTCLOCK H1-260](../results/experiments/20261207_s3r_exotic_trustclock/REPORT.md) : 3 dépôts EDGAR originaux, différente date entre période et acceptation, création proportionnelle ≠ achats spot. Inventaire des Item 3.02 et amendements à étendre avant un pilote D1, si couverture suffisante. Prévoir témoin date seule et magnitude permutée, aucun récit sur le flux spot.
+
 ### Nouvelle source à qualifier : CFTC 133741
 
 [Qualification H1-257](../results/experiments/20261207_s3r_exotic_cotfootnote/REPORT.md) : exploiter les dates de mise à jour de la page TFF, pas l’index par date de situation. Cinq exemples vérifiés ; collecte exhaustive et contrôle des révisions à faire avant tout fit.
