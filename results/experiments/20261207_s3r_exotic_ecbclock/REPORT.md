@@ -1,0 +1,7 @@
+# H1-411 ECBCLOCK — l'heure de conférence n'est pas l'heure du communiqué
+
+[Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/ecbclock_h1.py) · [Agrégats](metrics.json) · [Quatre pages d'origine](../20261207_s3r_d1_ecbfork/REPORT.md)
+
+Les quatre métadonnées `article:published_time` ne contiennent que la date ; aucune heure de publication distincte dans les champs vérifiés. Les mentions de 14 h 30 (conférence) et 15 h 30 (communiqués supplémentaires de septembre) ne datent pas la sortie examinée. L'[horaire régulier 13 h 45](https://www.ecb.europa.eu/press/govcdec/otherdec/2022/html/ecb.gc220722~c3e7c3af1f.en.html) documente la procédure, pas la réception. Le [protocole de l'étude de la BCE](https://www.ecb.europa.eu/pub/pdf/annex/Appendix_Measuring_Euro_Area_Monetary_Policy.pdf#page=8) sépare décision et conférence.
+
+En traitant l'horaire comme heure locale de Francfort et avec une garde de 60 min, l'origine hypothétique serait 14:00 UTC le 7 mars 2019, 13:00 UTC le 12 septembre 2019 et le 4 juin 2020. Aucune hypothèse d'horaire régulier appliquée au PEPP du 18 mars 2020. Ces heures ne rendent pas les cas éligibles à un modèle événementiel H1 ; il faut une preuve indépendante d'émission ou une simulation clairement étiquetée. Le pilote D1 garde son traitement date seule. Deux répétitions identiques et fixtures CET/CEST, aucun prix, aucun fit, réserve fermée. Commande : `PYTHONPATH=$PWD python research/token_grammar/ecbclock_h1.py exotic411/metrics.json`, en réutilisant les quatre réponses du cycle D1-325.
