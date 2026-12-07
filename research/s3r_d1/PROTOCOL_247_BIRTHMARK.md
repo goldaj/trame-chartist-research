@@ -1,0 +1,3 @@
+# D1-247 BIRTHMARK : un mot journalier par rapport à ses sept derniers homologues
+
+Pour chaque session UTC de six heures du jour terminé, calculer son efficacité signée (net / variation absolue). Ajouter son écart à la moyenne des sept sessions correspondantes des jours précédents et son rang centré (ex æquo mi-rang). Huit champs. Témoins : historique des sessions décalé circulairement d'une session ; historique de toutes les 28 sessions, mêmes huit sorties. Fenêtres complètes, aucune donnée future, TWIN et 1 826 jours Bitstamp 2017–21 ; mêmes plis, ridge, même seuil et embargo 20 jours. Cas plat, rang avec égalités, échelle, trou et causalité en fixture. BA, Brier, désaccords, IC mensuels. Deux replays exacts. Aucune réserve ni publication par cas.
