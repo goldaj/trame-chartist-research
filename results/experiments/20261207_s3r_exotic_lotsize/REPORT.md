@@ -1,0 +1,7 @@
+# H1-246 LOTSIZE : une taille inhabituelle à cette heure de la journée ?
+
+**55,626 %** sur 43 800 origines H1 2017–21, contre **55,714 %** pour CUT. Écart -0,088 point, intervalle 95 % apparié mensuel [-0,190 ; 0,006]. Contrôles : volume seul 55,665 %, nombre seul 55,641 %. Brier 0,245658 contre 0,245642 pour CUT. 445 décisions modifiées (masse 1,015 %) ; 18/50 mois ajustables au-dessus de CUT. Gain et seuil 60 % non établis.
+
+[Archives spot Binance](https://github.com/binance/binance-public-data) épinglées depuis XV02 ; 53 mois vérifiés, 38166 lignes auxiliaires lues. Volume BTC par échange Binance, pas un volume moyen d'ordre utilisateur : une bougie regroupe des transactions. Rang à même heure UTC sur les sept jours précédents, trois fenêtres, seul dernier état modulé par le signe de la bougie. Aucun flux signé par type d'acheteur. 35082 origines de jointure complète et 33625 ajustées ; délai nominal d'une heure. Tests : taille constante malgré compte variable, choc de volume, échelle, futur, trou et séparation de SCORE ; rejeu exact des métriques et de l'archive privée, aucun prix ni prévision horaire publié.
+
+[Protocole avant exécution](https://github.com/goldaj/trame-chartist-research/blob/52365c411d5308d1e2fcbe5561ced32bbfc82656/research/s3r_exotic/PROTOCOL_246_LOTSIZE.md). Rejouer avec données CUT54 et archives et manifeste XV02 : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_exotic.lotsize_h1_246 --out exotic246`. Réserves 2022–26 fermées ; pas d'ordres ni extrapolation de rentabilité.
