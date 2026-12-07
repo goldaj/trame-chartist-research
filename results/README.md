@@ -509,6 +509,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [306 RUNPRINT](experiments/20261207_s3r_exotic_runprint/REPORT.md) : le signe des rafales diffère du flux net sur 23/72 heures ; sensibilité aux timestamps, pas de fit.
 - [307 DEEPINK](experiments/20261207_s3r_exotic_deepink/REPORT.md) : réseau 1 217 paramètres à 55,507 % en 20 pas et 55,451 % en 80 ; CUT 55,714 %.
 - [308 TAPESEASONS](experiments/20261207_s3r_exotic_tapeseasons/REPORT.md) : total 120/120 heures de flux qualifiées sur cinq dates ; rafales distinctes sur 34 heures, aucun fit.
+- [309 HOURMOSAIC](experiments/20261207_s3r_exotic_hourmosaic/REPORT.md) : carte fine 55,639 %, carte grossière 55,623 %, CUT 55,714 % ; 682 changements.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
