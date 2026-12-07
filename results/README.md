@@ -314,6 +314,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [304 FOOTREACT](experiments/20261207_s3r_d1_footreact/REPORT.md) : interaction prix/CFTC 54,385 %, sous le placebo 54,444 % et TWIN 54,521 %.
 - [305 FOURIERMAP](experiments/20261207_s3r_d1_fouriermap/REPORT.md) : sin/cos 53,402 %, linéaire 52,105 %, TWIN 54,521 % ; gain non établi.
 - [306 M2FIRSTLOT](experiments/20261207_s3r_d1_m2firstlot/REPORT.md) : trois éditions hebdomadaires sans nouveau mois M2, deux petites révisions de décembre.
+- [307 M2ARRIVAL](experiments/20261207_s3r_d1_m2arrival/REPORT.md) : janvier 2017 visible le 16 février, révisé le 23 ; un seul nouveau mois.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
