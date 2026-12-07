@@ -1,0 +1,3 @@
+# D1-320 VIEWDRIFT — diagnostic journalier sur le même capteur retardé
+
+Transférer strictement [H1-401](../s3r_exotic/PROTOCOL_401_VIEWDRIFT.md) sans modifier les quatre sources, fenêtres, transformation, anglais/français, produit ou témoin décalé. L'accès simulé aux agrégats reste sept **jours complets** après le jour observé, non qualifié comme disponible à l'époque ; pas de claim ex ante, de signal d'annonce ou de valeur économique. Cible D1 inchangée, TWIN et seuil D1, 1 826 origines, embargo 20 jours, minimum TRAIN 90 jours et 30 jours de source distincts, mêmes contrôles et deux relectures CPU. Aucun téléchargement, aucune réserve.
