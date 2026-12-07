@@ -1,5 +1,10 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 18 h 35 : frontières, grammaires et types de modèles
+
+- [Laboratoire segmentation](../research/token_grammar/SEGMENTATION_LAB_20261207.md) : construire un pilote distinct après TWOPULSE (double horloge semi-markovienne ou parseur d'arbre causal), pas une variation de seuil rechoisie. Isoler découpage et décodeur avec bras appariés, segments ouverts sans fuite et cible fixe.
+- Les deux boucles alternent avec la macro, les nouveaux capteurs et les autres grammaires. Ne pas traiter des millions de bougies répétant le même état macro comme millions d'observations indépendantes. Ne pas modifier le budget ni la réserve.
+
 ## 7 décembre, 18 h 27 : macro élargie en parallèle
 
 - [Atlas macro étendu](../research/data/MACRO_CROSS_ASSET_ATLAS_20261207.md). Qualifier S&P 500 et GLD à leurs vraies horloges, macro datée (M2, emploi), adjudications et horloge de hauteur/difficulté BTC ; variations inattendues à tester séparément avant interactions. Ne pas traiter les multiples bougies autour d'un seul halving comme des observations indépendantes de halvings.
