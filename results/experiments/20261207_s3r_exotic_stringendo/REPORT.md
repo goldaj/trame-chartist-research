@@ -1,0 +1,7 @@
+# H1-236 STRINGENDO : les accents se rapprochent-ils ?
+
+**55,697 %** sur 43 800 origines H1 2017–21, contre **55,714 %** pour CUT. Écart -0,018 point, intervalle 95 % apparié mensuel [-0,138 ; 0,110]. Contrôles : intervalles en rotation 55,731 %, intervalles triés 55,708 %, même nombre d'accents et mêmes intervalles. Brier 0,245665 contre 0,245642 pour CUT. 500 décisions modifiées (masse 1,143 %) ; 23/59 mois ajustables au-dessus de CUT. Gain et seuil 60 % non établis.
+
+Analogie musicale : quatre accents sont les quatre rendements absolus les plus élevés dans 32 heures terminées ; deux contrastes sans unité sur leurs trois écarts temporels et deux produits par le dernier signe. Ne dépend pas du volume ni d'une grille UTC répétitive ; les témoins préservent les temps entre accents comme multiensemble. Une fixture oppose écarts 7,4,2 à 2,4,7 avec mêmes amplitudes, dernier signe et témoins triés. Autres contrôles : futur, échelle, écart d'heure exact, SCORE absent de l'ajustement, CUT inchangé en dehors du support. Deux exécutions identiques octet pour octet ; prix et prédictions non diffusés.
+
+[Protocole avant exécution](https://github.com/goldaj/trame-chartist-research/blob/f8203e5744f24e5ac069415e1f5a9bfaab66b53e/research/s3r_exotic/PROTOCOL_236_STRINGENDO.md). Rejouer avec données Bitstamp et CUT54 épinglées : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_exotic.stringendo_h1_236 --out exotic236`. Réserves 2022–26 fermées ; pas d'ordres ni extrapolation de rentabilité.
