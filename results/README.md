@@ -544,6 +544,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [325 TAPELOT9](experiments/20261207_s3r_exotic_tapelot9/REPORT.md) : un jour qualifié et un fichier arrêté au plafond ; 504 heures vérifiées au total, aucun fit.
 - [326 TAPELOT10](experiments/20261207_s3r_exotic_tapelot10/REPORT.md) : 48 heures supplémentaires qualifiées, 552 h cumulées, aucun fit.
 - [327 TRISCOPE](experiments/20261207_s3r_exotic_triscope/REPORT.md) : M1/H1/D1 ensemble 55,720 % contre CUT 55,714 %, écart non robuste.
+- [328 TAPELOT11](experiments/20261207_s3r_exotic_tapelot11/REPORT.md) : 48 heures exactes, 600 h cumulées, audit du budget avant le prochain lot.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
