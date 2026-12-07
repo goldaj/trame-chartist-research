@@ -1,0 +1,3 @@
+# H1-338 SKYBRIDGE — ponts de visibilité transposés à l’heure suivante
+
+Transférer D1-261 sans réglage : 24 rendements H1 révolus normalisés par amplitude absolue moyenne ; mêmes graphes de visibilité horizontale au-dessus et au-dessous, mêmes ratios et mêmes témoins (marges et permutation des deux blocs centraux). Cible CUT sur 43 800 origines, fit mensuel minimum 720, embargo 20 heures. Causalité, trous, fixture bosse/creux, échelle via tests partagés. Intervalles mensuels appariés, correction des comparaisons, Brier et bascules. Deux exécutions identiques, aucune réserve, ni ajustement ou promotion a posteriori.
