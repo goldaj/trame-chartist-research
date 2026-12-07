@@ -1,0 +1,3 @@
+# H1-349 TAPELOT21 — 24 janvier puis 28 février 2019 TRAIN
+
+Deux dates suivantes du calendrier, à 130,81 MiB avant lot (pire cas 146,81 sous 160 et 192). Références H1 Binance SHA-256 `41cb84ccff03d5372f22e7502a1c563dd7b3b15347fe086b16daa98aced7a179` et `fc054507a0f33b54bcc2f292243b8caa765927572e92731283f42498c64dc4e6`. 8 MiB/date et 192 supplémentaires inchangés. Un checksum et un ZIP par date, sans redirection, réessai ou substitution ; arrêt du lot au refus HTTP. Contrôler SHA-256, continuité et neuf champs des bougies ; descriptif RUNPRINT avec ordre inversé. Deux relectures identiques. Aucun fit, score, cible, réserve, ou publication des transactions brutes.
