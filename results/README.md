@@ -462,6 +462,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [283 HOURMESH](experiments/20261207_s3r_exotic_hourmesh/REPORT.md) : transfert de MESH à H+1, 55,680 %, sous CUT.
 - [284 BLOCKBEAT](experiments/20261207_s3r_exotic_blockbeat/REPORT.md) : alternance des métriques réseau 55,639 %, sous CUT.
 - [285 BOOKTICK](experiments/20261207_s3r_exotic_booktick/REPORT.md) : 33 messages de carnet, une arrivée tardive à la coupure ; aucun fit.
+- [286 BOOKSTATE](experiments/20261207_s3r_exotic_bookstate/REPORT.md) : 31 états valides, meilleurs prix et tailles changent si on utilise l'heure exchange ; aucun fit.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
