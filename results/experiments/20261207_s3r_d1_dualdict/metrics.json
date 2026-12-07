@@ -1,0 +1,87 @@
+{
+  "adjustable": 1706,
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "56d07a62b25fbc035e136ec38c10c33977208b6486e440f03590edba7b02f2e8",
+  "mean_last_phrase_length": {
+    "cross": 1.9079718640093786,
+    "placebo": 1.962485345838218,
+    "price": 2.175849941383353
+  },
+  "mean_unique_closed_phrases": {
+    "cross": 9.977139507620164,
+    "placebo": 9.985932004689332,
+    "price": 8.922626025791324
+  },
+  "open_origins": {
+    "cross": 831,
+    "placebo": 875,
+    "price": 975
+  },
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.012179699538862368,
+          0.009652400312952652
+        ],
+        "delta": -0.0012707124316222451,
+        "lower_corrected": -0.014173936693924857
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.012250626490442793,
+          0.006083007143765574
+        ],
+        "delta": -0.002882936371458311,
+        "lower_corrected": -0.013915618819346451
+      },
+      "cross-placebo": {
+        "ci95": [
+          -0.013188882850356225,
+          0.008627416525908115
+        ],
+        "delta": -0.001950115184711776,
+        "lower_corrected": -0.015190178125931285
+      },
+      "cross-price": {
+        "ci95": [
+          -0.001906513337732832,
+          0.01945919010005111
+        ],
+        "delta": 0.008389960285711262,
+        "lower_corrected": -0.0030770755196923407
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5439349124922014,
+        "brier": 0.24797863509017004,
+        "changed_vs_reference": 96
+      },
+      "margins": {
+        "ba": 0.5468178488636597,
+        "brier": 0.24780313776640853,
+        "changed_vs_reference": 52
+      },
+      "placebo": {
+        "ba": 0.5458850276769132,
+        "brier": 0.2478202422561667,
+        "changed_vs_reference": 104
+      },
+      "price": {
+        "ba": 0.5355449522064901,
+        "brier": 0.24798583115937486,
+        "changed_vs_reference": 133
+      }
+    }
+  },
+  "protocol": "87781190e3015ffb6cd85d0574f650bc860f3ed5",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b"
+}
