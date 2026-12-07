@@ -274,6 +274,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [189 ARBITER](experiments/20261207_s3r_exotic_arbiter/REPORT.md) : +0,045 point non confirmé face à CUT ; 507 corrections et 493 détériorations.
 - [190 ETHPHASE](experiments/20261207_s3r_exotic_ethphase/REPORT.md) : ETH/BTC horaire 55,637 % contre 55,714 % pour CUT, 24 mois vérifiés.
 - [191 DITHER-H1](experiments/20261207_s3r_exotic_dither/REPORT.md) : le bruit partagé des clôtures M1 donne 55,682 % contre 55,714 % pour CUT.
+- [192 REWIND](experiments/20261207_s3r_exotic_rewind/REPORT.md) : les rangs aux heures correspondantes donnent 55,624 % contre 55,714 % pour CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
