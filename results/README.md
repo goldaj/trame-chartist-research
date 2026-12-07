@@ -608,6 +608,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [360 BENDTIME](experiments/20261207_s3r_exotic_bendtime/REPORT.md) : 55,551 % contre CUT 55,714 %, cadence fixe meilleure.
 - [361 ARCBEND](experiments/20261207_s3r_exotic_arcbend/REPORT.md) : courbure à 55,701 %, CUT 55,714 %, écart non établi.
 - [362 RANKFALL](experiments/20261207_s3r_exotic_rankfall/REPORT.md) : antériorité des paires 55,693 %, CUT 55,714 %.
+- [363 MIDTHREAD](experiments/20261207_s3r_exotic_midthread/REPORT.md) : medianes M1 55,625 % contre CUT 55,714 %, étiquettes inchangées.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
