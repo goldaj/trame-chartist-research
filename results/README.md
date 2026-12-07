@@ -316,6 +316,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [210 LIMEN](experiments/20261207_s3r_exotic_limen/REPORT.md) : le flux Binance reconnaît 240 erreurs mais dégrade 238 réponses ; 55,722 % contre 55,714 % sans gain établi.
 - [211 DOLLARPULSE](experiments/20261207_s3r_exotic_dollarpulse/REPORT.md) : le dollar large de la Fed donne 55,666 % contre 55,714 % pour CUT.
 - [212 BACKPRESSURE](experiments/20261207_s3r_exotic_backpressure/REPORT.md) : les séries de désaccords prix–flux donnent 55,679 % contre 55,714 % pour CUT.
+- [213 GLYPHMATCH](experiments/20261207_s3r_exotic_glyphmatch/REPORT.md) : le dictionnaire symétrique donne 55,564 % contre 55,714 % pour CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
