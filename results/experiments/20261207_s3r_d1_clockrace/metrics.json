@@ -1,0 +1,98 @@
+{
+  "adjustable": 1706,
+  "closure_types_expired_price_volume_both": {
+    "cross": [
+      81,
+      1837,
+      4231,
+      3021
+    ],
+    "fixed": [
+      913,
+      602,
+      1560,
+      3749
+    ],
+    "placebo": [
+      64,
+      2256,
+      4700,
+      2564
+    ]
+  },
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "231d6311c489755721f777fc17672116f52dab95fb2996a0e8184dea867020e0",
+  "mean_closed_hours": {
+    "cross": 2.754525627044711,
+    "fixed": 4.0,
+    "placebo": 2.6904215358931554
+  },
+  "open_origins": 1104,
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.02269454977634855,
+          0.008448512556965417
+        ],
+        "delta": -0.0070329649112009784,
+        "lower_corrected": -0.024518002956567697
+      },
+      "cross-fixed": {
+        "ci95": [
+          -0.001136000558079786,
+          0.029737533165585087
+        ],
+        "delta": 0.014493724273503705,
+        "lower_corrected": -0.0028112439585771185
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.0054863814066248105,
+          0.02241301266611687
+        ],
+        "delta": 0.008307297606161113,
+        "lower_corrected": -0.00733543457076438
+      },
+      "cross-placebo": {
+        "ci95": [
+          -0.006417627686773919,
+          0.027162441893489733
+        ],
+        "delta": 0.01025379252753511,
+        "lower_corrected": -0.008428990709526026
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5381726600126227,
+        "brier": 0.24804505248710843,
+        "changed_vs_reference": 250
+      },
+      "fixed": {
+        "ba": 0.523678935739119,
+        "brier": 0.24812759982806523,
+        "changed_vs_reference": 161
+      },
+      "margins": {
+        "ba": 0.5298653624064615,
+        "brier": 0.2478832431122816,
+        "changed_vs_reference": 90
+      },
+      "placebo": {
+        "ba": 0.5279188674850875,
+        "brier": 0.24757204078080677,
+        "changed_vs_reference": 294
+      }
+    }
+  },
+  "protocol": "7a0a88601559049c967377031a83c0230055f760",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b"
+}
