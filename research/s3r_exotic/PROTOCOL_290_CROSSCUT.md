@@ -1,0 +1,5 @@
+# H1-290 — CROSSCUT
+
+Par groupe de huit rendements H1 achevés (quatre groupes), considérer sept paires voisines. Un retournement a lieu si les deux rendements ont strictement des signes opposés. Poids du retournement = deux fois le plus petit des deux modules, sinon zéro. Deux champs : somme des poids et somme des poids signés par le second rendement, toutes deux divisées par la somme des modules des 14 éléments des sept paires (zéro si plate). L'idée est de distinguer de petits changements de signe d'un fort mouvement qui efface réellement le précédent. Témoins : fréquence signée/non signée de retournements sans amplitude ; ou même pondération avec rendements de chaque bloc tournés de deux places. CUT gelé seul.
+
+43 800 origines étanches 2017–21 ; fit résiduel mensuel H1-287, 720 TRAIN, embargo 20 heures, mêmes seuils. BA, Brier, changements, bootstrap mensuel apparié, borne corrigée contre les trois contrôles et au moins 80 % des mois utilisables. Fixtures même ordre de signes, amplitudes différentes ; témoin décalé, zéro, futur, échelle, trou, labels et reproduction exacte. Données en cache, sans ordre ni ouverture de réserve.
