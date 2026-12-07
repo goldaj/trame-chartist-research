@@ -302,6 +302,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [203 SHOCKABSORB](experiments/20261207_s3r_exotic_shockabsorb/REPORT.md) : 44 champs sur la réponse au choc 55,555 %, 8 champs 55,624 %, CUT 55,714 %.
 - [204 CAMSHAFT](experiments/20261207_s3r_exotic_camshaft/REPORT.md) : le nombre d’exécutions comme horloge donne 55,676 % contre 55,714 % pour CUT.
 - [205 SIEVE-BLOCK](experiments/20261207_s3r_exotic_sieve/REPORT.md) : le retrait de blocs donne 55,669 % contre 55,714 % pour CUT.
+- [206 SLIPKNOT](experiments/20261207_s3r_exotic_slipknot/REPORT.md) : le dénouement des écarts entre places donne 55,673 % contre 55,714 % pour CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
