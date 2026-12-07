@@ -532,6 +532,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [318 LONGHOUR](experiments/20261207_s3r_exotic_longhour/REPORT.md) : transfert du flux persistant à 55,669 % contre CUT 55,714 %, 135 changements.
 - [319 TAPELOT6](experiments/20261207_s3r_exotic_tapelot6/REPORT.md) : deux jours supplémentaires ; 46,40 MiB cumulés, bilan de budget avant le prochain lot.
 - [320 TAPEBUDGET](experiments/20261207_s3r_exotic_tapebudget/REPORT.md) : 46,41 MiB utilisés, 29 jours valides manquent, plafond inchangé et second bilan à 96 MiB.
+- [321 HOURSPOOL](experiments/20261207_s3r_exotic_hourspool/REPORT.md) : aire prix–activité à 55,685 % contre CUT 55,714 %, 41 changements.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
