@@ -169,6 +169,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [164 PEGSCAR](experiments/20261207_s3r_d1_pegscar/REPORT.md) : 54,45 % contre 54,52 % TWIN ; le témoin un jour plus ancien atteint 54,95 % sans validation.
 - [165 CIPHER](experiments/20261207_s3r_d1_cipher/REPORT.md) : 53,94 % contre 54,52 % TWIN ; la surprise signée ne bat pas le comptage simple.
 - [166 TWOWORLDS](experiments/20261207_s3r_d1_twoworlds/REPORT.md) : 53,27 % contre 54,52 % TWIN ; la volatilité signée ne bat pas la calibration seule.
+- [167 CROSSTALK](experiments/20261207_s3r_d1_crosstalk/REPORT.md) : 54,83 % contre 54,52 % TWIN ; avance brute, non établie, malgré bonne séparation des deux témoins.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
