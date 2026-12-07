@@ -1,0 +1,88 @@
+{
+  "adjustable": 1583,
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "d63aea654a20c5149f04944d0300f2da8805d8b33067cd775e7750b1b3ce49e3",
+  "letter_bpc": [
+    2.851726500378161,
+    2.7076382355654443,
+    2.7970918507348737
+  ],
+  "letter_cases": 20604,
+  "letter_order": [
+    "unigram",
+    "recent_suffix",
+    "older_suffix"
+  ],
+  "letter_top1": [
+    0.21413317802368473,
+    0.24019607843137256,
+    0.2199087555814405
+  ],
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.022052903525265392,
+          0.0020283841820468765
+        ],
+        "delta": -0.009743335396883435,
+        "lower_corrected": -0.02397373722505706
+      },
+      "cross-inventory": {
+        "ci95": [
+          -0.019563741467742524,
+          0.003541995309814495
+        ],
+        "delta": -0.008388150154042262,
+        "lower_corrected": -0.021320391248066867
+      },
+      "cross-lagged": {
+        "ci95": [
+          -0.015082632839640609,
+          0.011234211328596571
+        ],
+        "delta": -0.0016948866193859935,
+        "lower_corrected": -0.01708230489737085
+      },
+      "cross-unigram": {
+        "ci95": [
+          -0.01916463643416393,
+          0.002686329691124861
+        ],
+        "delta": -0.007881313286728475,
+        "lower_corrected": -0.02060373502805317
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5354622895269402,
+        "brier": 0.24789147284526752,
+        "changed_vs_reference": 148
+      },
+      "inventory": {
+        "ba": 0.5438504396809825,
+        "brier": 0.24771489790736367,
+        "changed_vs_reference": 60
+      },
+      "lagged": {
+        "ba": 0.5371571761463262,
+        "brier": 0.24801732796576337,
+        "changed_vs_reference": 125
+      },
+      "unigram": {
+        "ba": 0.5433436028136687,
+        "brier": 0.2478577583334578,
+        "changed_vs_reference": 96
+      }
+    }
+  },
+  "protocol": "5f7cdfcb010b226a7609ec493e10499c2809ae1c",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b"
+}
