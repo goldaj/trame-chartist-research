@@ -1,0 +1,7 @@
+# D1-328 ECBRECONCILE — huit décisions régulières de 2019 appariées
+
+[Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/ecbreconcile_d1.py) · [Agrégats et huit liens BCE](metrics.json)
+
+Les huit dates du [calendrier annoncé](https://www.ecb.europa.eu/press/pr/date/2018/html/ecb.pr180711.en.html) correspondent à un communiqué BCE avec date affichée et métadonnée concordantes. Les huit triplets [MRO, facilité de prêt marginal, dépôt] sont résolus. MRO = 0 pb et prêt marginal = 25 pb toute l'année ; la fréquence du seul changement de dépôt observé est **1 transition sur 7** (−10 pb le [12 septembre](https://www.ecb.europa.eu/press/pr/date/2019/html/ecb.mp190912~08de50b4d2.en.html), de −40 à −50 pb). On ne suppose pas de changement à la première observation de janvier. La TLTRO-III du [7 mars](https://www.ecb.europa.eu/press/pr/date/2019/html/ecb.mp190307~7d8a9d2665.en.html) illustre la limite de ce triplet : un taux inchangé n'implique pas une annonce sans nouveauté. Les mots-clés dans le fichier sont uniquement des mentions.
+
+Six requêtes bornées et deux pages réutilisées. Deux répétitions identiques, garde D+2 UTC simulée, aucune minute d'émission certifiée ; ne pas assimiler réunion et heure de décision. Le lot n'inclut pas les décisions d'urgence et est trop pauvre pour ajuster convenablement une seule coupe de taux. Aucun modèle, aucun prix BTC ni réserve. Commande : `PYTHONPATH=$PWD python research/token_grammar/ecbreconcile_d1.py daily328/metrics.json`, après récupération selon `urls` et conservation des caches D1-325/326.
