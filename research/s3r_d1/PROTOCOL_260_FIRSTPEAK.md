@@ -1,0 +1,5 @@
+# D1-260 FIRSTPEAK — ordre des extrêmes H1 pour la cible quotidienne
+
+Transfert de H1-336 sans réglage : 22 H1 closes de la dernière journée UTC, arrêt à t−2 h. Ordre unique haut/bas signé, 0 si ambigu ; rang final sur amplitude. TWIN, rang aveugle, rang et ordre réel, rang et ordre permuté par origine (graine 336, première et cinq dernières H1 fixées). HC OHLCV fourni par la même source H1 pré-2022 épinglée. La permutation ne change ni les valeurs de cible, ni les résumés, ni TWIN. Même 1 826 origines, fit mensuel résiduel, min. 90, embargo 20 jours. Cas synthétique à OHLCV égal et ordre inversé, trou, causalité et borne commune.
+
+Diagnostic sans réentraînement : conserver les mêmes prédictions et seuils, déplacer uniquement le prix de départ à la médiane des cinq clôtures H1 immédiatement antérieures à la décision (clôture d'origine incluse), sur les dates avec ces cinq barres présentes. Comparer à l’étiquette originale dans le même masque. Exactitude équilibrée, Brier, différences appariées mensuelles corrigées, relecture identique. Ce contrôle de robustesse ne remplace pas la cible et ne change aucun seuil. Aucun réglage ni réserve ouverte.
