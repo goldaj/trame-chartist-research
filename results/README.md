@@ -335,6 +335,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [325 ECBFORK](experiments/20261207_s3r_d1_ecbfork/REPORT.md) : quatre décisions BCE qualifiées, horloges et unités distinctes, aucun fit.
 - [326 ECBCALENDAR](experiments/20261207_s3r_d1_ecbcalendar/REPORT.md) : 40 dates prévues ; une révision écrasée dans la page ancienne est documentée.
 - [327 DAYSTENCIL](experiments/20261207_s3r_d1_daystencil/REPORT.md) : recouvrement par créneau, 52,682 % contre 54,521 % TWIN.
+- [328 ECBRECONCILE](experiments/20261207_s3r_d1_ecbreconcile/REPORT.md) : huit communiqués BCE 2019 appariés, une variation de taux sur sept transitions.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
