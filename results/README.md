@@ -176,6 +176,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [171 CARRYCHOIR](experiments/20261207_s3r_d1_carrychoir/REPORT.md) : 53,95 % contre 54,52 % TWIN ; la dominance relative des changements de financement ne bat pas les témoins.
 - [172 ZUGPAUSE](experiments/20261207_s3r_d1_zugpause/REPORT.md) : 54,65 % contre 54,52 % TWIN ; l'avance des pauses directionnelles n'est pas établie.
 - [173 FXBRIDGE](experiments/20261207_s3r_d1_fxbridge/REPORT.md) : 53,78 % contre 54,52 % TWIN ; la conversion BTC/EUR au change H.10 n'améliore pas la direction.
+- [174 PERMUTONE](experiments/20261207_s3r_d1_permutone/REPORT.md) : 54,26 % à six champs, 54,16 % à 36, contre 54,52 % TWIN.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
