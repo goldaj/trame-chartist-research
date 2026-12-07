@@ -326,6 +326,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [316 ATTENTIONFLIP](experiments/20261207_s3r_d1_attentionflip/REPORT.md) : ratio de vues FR/EN divergent sur 6 changements parmi 13, aucun fit.
 - [317 ATTENTIONBILING](experiments/20261207_s3r_d1_attentionbiling/REPORT.md) : 1 855 jours FR/EN, directions des ratios différentes sur 44,12 %, aucun fit.
 - [318 MACROCANCEL](experiments/20261207_s3r_d1_macrocancel/REPORT.md) : total GDPNow affiché identique, 0,62 point de mouvements opposés dans une fixture ; aucun fit.
+- [319 MARGINCAL](experiments/20261207_s3r_d1_margincal/REPORT.md) : logistique 51,749 %, TWIN 54,521 %, 410 décisions changées.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
