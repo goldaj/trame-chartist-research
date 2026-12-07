@@ -648,6 +648,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [377 HEIGHTPAGE](experiments/20261207_s3r_exotic_heightpage/REPORT.md) : huit en-têtes autour de 630000 validés, convention de cutoff distinguée de la réception ; aucun fit.
 - [378 CHRONOGATE](experiments/20261207_s3r_exotic_chronogate/REPORT.md) : adaptatif 52,986 % (+0,705 point vs fixe apparié), sous CUT 55,714 %, écart d'âge seul non établi.
 - [379 WHOLEFUSION](experiments/20261207_s3r_exotic_wholefusion/REPORT.md) : 22 sorties, sept familles, interaction 55,650 % contre CUT 55,714 %.
+- [380 XORCLOCK](experiments/20261207_s3r_exotic_xorclock/REPORT.md) : interaction synthétique repérée et renversement de régime falsifiable, aucun score BTC.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
