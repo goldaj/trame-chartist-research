@@ -1,0 +1,3 @@
+# D1-258 TAPESPRING — les deux seconds jeudis suivants en cache
+
+14 mars et 11 avril 2019, 18–24 h UTC, choisis par continuité avec février et par archives Binance déjà qualifiées, non par étiquette. ZIP épinglés `2d8eaedb2e952d077f098d46751cd46e8f01856eac52cfadfd0f5df875ff3378` et `b9df7d5e689eabca43b293c4ebe97ab1ca1b49d6f06158475a5152f84fddb823`. Méthode TAPEPAIR fixe : une requête publique Bitfinex BTCUSD par date, max 10 000 lignes/1 MiB, sans redirection ni réessai, arrêt au refus HTTP. Étendre uniquement les agrégats, avec témoin −1 h et marge une seconde ; ne jamais mélanger USD et USDT. Garder les dates manquantes, rejouer hors réseau. Aucun fit, cible ou réserve, sans inférence sur la prédiction du jour suivant.
