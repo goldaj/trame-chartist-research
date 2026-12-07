@@ -776,6 +776,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [443 PRINTSIZE](experiments/20261207_s3r_exotic_printsize/REPORT.md) : taille moyenne des transactions Binance 55,630 %, volume simple 55,639 %, CUT 55,714 %.
 - [444 MARGINLEDGER](experiments/20261207_s3r_exotic_marginledger/REPORT.md) : les baisses de Brier de trois candidats en retrait viennent des cas sans changement de direction.
 - [445 TWINSPAN](experiments/20261207_s3r_exotic_twinspan/REPORT.md) : fourchettes Binance–Bitstamp 55,646 %, marges seules 55,651 %, aucun gain.
+- [446 DIRHINGE](experiments/20261207_s3r_exotic_dirhinge/REPORT.md) : perte directionnelle à marge 55,519 %, Ridge 55,577 %, CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
