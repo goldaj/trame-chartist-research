@@ -661,6 +661,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [384 BREATHCUT](experiments/20261207_s3r_exotic_breathcut/REPORT.md) : frontière adaptative 55,670 %, fixe 55,711 %, CUT 55,714 %.
 - [385 SUFFIXINK](experiments/20261207_s3r_exotic_suffixink/REPORT.md) : parseur 55,703 %, CUT 55,714 %, 19 décisions changées.
 - [386 METALGATE](experiments/20261207_s3r_exotic_metalgate/REPORT.md) : route GLD suspendue, trois éditions mensuelles Pink Sheet datées, aucun fit.
+- [387 FOOTREACT](experiments/20261207_s3r_exotic_footreact/REPORT.md) : interaction 55,673 % comme placebo, sous CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
