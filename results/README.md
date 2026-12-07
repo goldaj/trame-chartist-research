@@ -134,6 +134,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [129 LEXICON-SUFFIX](experiments/20261207_s3r_d1_lexicon/REPORT.md) : le lexique à recul variable donne 53,35 %, sous TWIN 54,52 %.
 - [130 CHRONOPATH](experiments/20261207_s3r_d1_chronopath/REPORT.md) : l’alignement réseau et prix donne 53,96 %, sous TWIN 54,52 %.
 - [131 PALIMPSEST](experiments/20261207_s3r_d1_palimpsest/REPORT.md) : surpondérer les mouvements forts pendant l’apprentissage donne 51,24 % contre 54,52 % pour TWIN.
+- [132 FORKTEST](experiments/20261207_s3r_d1_forktest/REPORT.md) : les 70 % exigeraient, sur les désaccords d’UNION, environ 80 % d’erreurs corrigées si 90 % des réponses justes sont préservées ; simulation, pas une grammaire validée.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
