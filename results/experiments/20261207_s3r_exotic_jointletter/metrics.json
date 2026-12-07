@@ -1,0 +1,72 @@
+{
+  "adjustable": 43056,
+  "coverage": 43800,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "2f9c0abe31143c0649ba88a0b6e139ebc222b8d96680cc0d5843fdb474537a0b",
+  "letter_bpc": {
+    "cross": 2.9081995174809627,
+    "lagged": 2.9899723245245684,
+    "price": 2.938176186576827,
+    "unigram": 2.9689806358822954
+  },
+  "letter_top1": {
+    "cross": 0.20178372352285395,
+    "lagged": 0.15774804905239687,
+    "price": 0.18580453363062058,
+    "unigram": 0.16531958379784467
+  },
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.007111945533909614,
+          -0.0020392746755782355
+        ],
+        "delta": -0.004553329483363733,
+        "lower_corrected": -0.007371004178478227
+      },
+      "cross-lagged": {
+        "ci95": [
+          -0.0068071016222188835,
+          -0.0012256606198750245
+        ],
+        "delta": -0.003990933047927303,
+        "lower_corrected": -0.007004660517587935
+      },
+      "cross-price": {
+        "ci95": [
+          -0.0027050772392228834,
+          -0.00021581687684299475
+        ],
+        "delta": -0.0014587009522282202,
+        "lower_corrected": -0.002807860211663654
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5525893949782588,
+        "brier": 0.2463440128186119,
+        "changed_vs_reference": 3447
+      },
+      "lagged": {
+        "ba": 0.5565803280261861,
+        "brier": 0.24588120913091882,
+        "changed_vs_reference": 2714
+      },
+      "price": {
+        "ba": 0.554048095930487,
+        "brier": 0.24617872120510242,
+        "changed_vs_reference": 3271
+      }
+    }
+  },
+  "protocol": "40c3bcd594dc112cff9aaeacadde757bbcf961fc",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "sign_labels_exact": true
+}
