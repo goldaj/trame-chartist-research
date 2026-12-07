@@ -1,0 +1,3 @@
+# H1-357 TAPELOT27 — 28 novembre 2019 MONITOR
+
+Prochaine date de l’ordre gelé, à 174,32 MiB avant lot et 182,32 au pire, toujours sous 192. Référence H1 Binance SHA-256 `63572600e87350f1d5679049a44e8338cf7b692d0c67220dc316267a91af108b`. 8 MiB/date et 192 supplémentaires inchangés. Un checksum puis un ZIP, pas de redirection, réessai ou substitution. Contrôler SHA-256, continuité et neuf champs des bougies ; descriptif RUNPRINT avec ordre inversé. Deux relectures identiques. Aucun fit, score, cible, réserve, ou publication des transactions brutes. Vérifier dépense réelle et marge des deux partitions avant une autre date.
