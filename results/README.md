@@ -625,6 +625,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [368 WAKEMETER](experiments/20261207_s3r_exotic_wakemeter/REPORT.md) : les erreurs récentes donnent 55,693 % contre CUT 55,714 %, écart non établi.
 - [369 MUFFLE](experiments/20261207_s3r_exotic_muffle/REPORT.md) : contractions actives M1 55,692 % contre CUT 55,714 %, écart non établi.
 - [370 SHADOWLINK](experiments/20261207_s3r_exotic_shadowlink/REPORT.md) : recouvrement des mèches, 55,699 % contre CUT 55,714 %, écart non établi.
+- [371 CARRYTURN](experiments/20261207_s3r_exotic_carryturn/REPORT.md) : écart de financement ETH–BTC à 55,688 % contre CUT 55,714 %, écart non établi.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
