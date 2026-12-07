@@ -1,5 +1,11 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 09 h 37 : passer à d'autres sources sans rejouer les mêmes impasses
+
+- CFTC : qualification et tests initiaux H1/D1 terminés, pas de signal directionnel établi. Ne pas réoptimiser la représentation sur les mêmes dates sans mécanisme réellement différent.
+- Carnet de Bitstamp : attendre une identification officielle du domaine de distribution ou une source indépendante en accès libre. Ne pas répéter le GET qui renvoie la redirection. Préserver la distinction réception/exchange et interdire la publication du carnet.
+- Priorités : GBTC, uniquement après preuve de couverture et d'heure de disponibilité ; tests de nouvelles grammaires et nouvelles données orthogonales. D1 : éviter de concentrer l'arbitrage dans les seuls désaccords multiples des mêmes candidats. Garder la recherche de taille/durée appariée, pas de réutilisation des réserves.
+
 ## 7 décembre, 08 h 38 : passer de la variété à des données datables
 
 Étendre la qualification CFTC aux millésimes 2020–21 dans des lots frugaux, garder les trous et ne pas traiter le pied d'archive comme l'horodatage de la première diffusion. Piste GBTC séparée : vérifier l'exhaustivité des Item 3.02, versions et disponibilité avant fit. Si couverture insuffisante, continuer à chercher un capteur orthogonal plutôt que d'élargir un modèle sur les mêmes champs. La [surcouche de largeur](../results/experiments/20261207_s3r_d1_wideband/REPORT.md) ne gagne pas en direction et les [retours à l'équilibre](../results/experiments/20261207_s3r_d1_dyckwalk/REPORT.md) ne battent pas leurs témoins. Conserver les réserves, seuils et horizons.
