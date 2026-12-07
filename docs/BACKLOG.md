@@ -1,5 +1,10 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 16 h 00 : bande H1, marge étroite ; D1, diversifier après BENDTIME
+
+- H1 [TAPELIMIT](../results/experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : il faut encore 10/12 TRAIN et 2/5 MONITOR, 67,56 MiB restants. Prochain lot 19 décembre 2019 seul puis coût et couverture avant de continuer. Maintenir 8/192 MiB, revue à 160 et arrêt si impossible. Les échecs ne sont ni remplacés ni réessayés.
+- D1 : [BENDTIME](../results/experiments/20261207_s3r_d1_bendtime/REPORT.md) et [QUEUEWALK](../results/experiments/20261207_s3r_d1_queuewalk/REPORT.md) sous TWIN. Garder les sorties multi-échelles comme contrepoints et inventer un autre capteur ou mécanisme, sans régler l’arbitrage sur la même cohorte. Poursuivre les deux familles en parallèle ; réserves fermées.
+
 ## 7 décembre, 15 h 30 : chercher des décisions nouvelles, pas un arbitrage impossible
 
 - [MULTIGATE H1](../results/experiments/20261207_s3r_exotic_multigate/REPORT.md) et [D1](../results/experiments/20261207_s3r_d1_multigate/REPORT.md) : aucun sélecteur entre les six sorties par horizon n’atteint l’objectif même en connaissant la réponse sur la cohorte. Ne pas optimiser cet arbitrage. Essayer des représentations ou données susceptibles de changer des décisions que toutes ces sorties partagent ; ne jamais utiliser les erreurs du mois évalué dans l’encodeur. Continuer les pistes exotiques et multi-échelles en parallèle.
