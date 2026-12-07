@@ -1,0 +1,5 @@
+# D1-201 — QUADSHIFT
+
+Quatre fenêtres non recouvrantes de six heures du jour UTC déjà achevé (bords partagés). Pour chacune, prendre les log-prix aux rangs 0, 2, 4, 6, notés a, b, c, d. Comparer les espacements par les produits A=(b−a)(d−c), B=(c−a)(d−b) et encoder (A−B)/(|A|+|B|), zéro si dénominateur nul, plus déplacement (d−a) divisé par la variation absolue des trois segments. Témoins : substituer le degré d'inflexion linéaire [premier segment moins dernier]/variation, ou permuter b et c en conservant le second champ original, ou TWIN sans ajout. Huit champs dans chaque bras. Tester même clôture et multiensemble des segments mais ordre différent, trou, échelle et futur.
+
+Cohorte et fit identiques D1-199 : 1 826 clôtures cibles 2017–21, TWIN gelé et reproduit, même ridge, embargo de vingt jours, 2 000 blocs mensuels appariés, Brier et changements. Critère : borne corrigée positive contre les trois contrôles et au moins 4/5 années devant chacun. Double calcul, cache préexistant seulement, réserves intactes et aucun ordre.
