@@ -294,6 +294,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [199 COUNTERPOINT](experiments/20261207_s3r_exotic_counterpoint/REPORT.md) : le flux en réponse au prix donne 55,695 % contre 55,714 % pour CUT.
 - [200 CIRCUIT](experiments/20261207_s3r_exotic_circuit/REPORT.md) : 617 suites de décisions distinctes, 95 pouvant en théorie corriger assez d’erreurs, aucun gain établi.
 - [201 BLINDSPOT](experiments/20261207_s3r_exotic_blindspot/REPORT.md) : la mémoire causale des erreurs donne 55,626 % contre 55,714 % pour CUT.
+- [202 BIFURCATION](experiments/20261207_s3r_exotic_bifurcation/REPORT.md) : les rapports entre branches donnent 55,622 % contre 55,714 % pour CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
