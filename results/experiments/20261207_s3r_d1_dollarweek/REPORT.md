@@ -1,0 +1,7 @@
+# D1-137 DOLLARWEEK : les paquets hebdomadaires de dollar large ne battent pas TWIN
+
+**53,42 %** contre **54,52 %** (−1,10 point ; intervalle apparié [−2,38 ; +0,10] points). Témoin BTC/USD sur les mêmes dates : 53,46 %. Dollar quatre semaines plus ancien : 53,58 %. Le Brier monte à 0,248164 contre 0,247736. Aucun gain du calendrier hebdomadaire pour la direction D1 dans ce test.
+
+Sur 1 826 clôtures cibles 2017–21, 1 044 fenêtres sont éligibles et 915 jours sont ajustables. 98 décisions changent (5,42 % de masse équilibrée), 11 des 30 mois ajustables dépassent TWIN. La [série officielle FRED](https://fred.stlouisfed.org/series/DTWEXBGS) et la [cadence H.10](https://www.federalreserve.gov/releases/h10/) sont les mêmes que dans H1-211 ; on ne dispose pas ici de chaque millésime tel que publié à l'époque. Ne pas traiter les deux horizons comme deux validations indépendantes.
+
+[Protocole avant score](../../../research/s3r_d1/PROTOCOL_137_DOLLARWEEK.md) · [Code](../../../research/s3r_d1/dollarweek_d1_137.py) · [Agrégats et empreintes](metrics.json). Deux exécutions identiques, fixtures causalité et semaines absentes OK. Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_d1.dollarweek_d1_137 --private dollar_sources --out daily137`. Réserves 2022–26 intactes.
