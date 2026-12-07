@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 15 h 00 : 336 cycles horaires et 259 quotidiens
+
+- 595 cycles numérotés, audits compris. CUT H1 **55,714 %**, TWIN D1 **54,521 %**, objectifs 60/70 % non confirmés.
+- [FIRSTPEAK](../results/experiments/20261207_s3r_exotic_firstpeak/REPORT.md) : l’ordre haut/bas extrait des minutes ne bat ni CUT ni le témoin permuté de manière démontrée, y compris au départ lissé. [SWITCHBACK H1](../results/experiments/20261207_s3r_exotic_switchback/REPORT.md) et [D1](../results/experiments/20261207_s3r_d1_switchback/REPORT.md) n'améliorent pas les références. Les autres familles restent actives.
+- [TAPELOT13](../results/experiments/20261207_s3r_exotic_tapelot13/REPORT.md) : 648 h Binance, 91,43 MiB, 18 jours TRAIN/6 MONITOR dans le calendrier. [TAPEGATE](../results/experiments/20261207_s3r_d1_tapegate/REPORT.md) : acquisition individuelle Bitfinex suspendue pour D1 car même le calendrier parfait ne donne que 52 origines contre le minimum 90. Aucun de ces lots ne mesure la direction. Réserve fermée.
+
 ## 7 décembre, 14 h 30 : 330 cycles horaires et 253 quotidiens
 
 - 583 cycles numérotés, audits compris. CUT H1 **55,714 %**, TWIN D1 **54,521 %**, cibles 60/70 % non confirmées.
