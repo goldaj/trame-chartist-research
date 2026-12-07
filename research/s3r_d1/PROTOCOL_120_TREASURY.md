@@ -1,0 +1,7 @@
+# D1-120 · TREASURY : courbure des taux USD en contexte BTC
+
+Source officielle U.S. Treasury « Daily Treasury Par Yield Curve Rates », six extractions XML annuelles 2016–21 bornées (<2 Mo chacune), provenance et SHA de cache avant score. Utiliser uniquement 2, 5 et 10 ans, en points de pourcentage. Première date admissible de chaque ligne : D+3 à 00 h UTC, marge conservatrice, pas de déduction sur la disponibilité historique réelle du snapshot. Aucun remplissage des jours fériés : reprendre la dernière séance publiée si âgée de ≤8 jours civils, ancrer 11 séances pour les trois bras, fallback TWIN si trou d'un instrument.
+
+Construire pente 10Y−2Y et courbure 10Y+2Y−2×5Y. Pour chacune, deux champs : variation entre deux séances, bornée ±1 point de taux, et rang signé courant face aux cinq séances antérieures. Témoins : substituer le niveau 2Y et 10Y (mêmes opérateurs et largeur) ; utiliser pente et courbure retardées de cinq séances, même masque. TWIN seul troisième témoin. Fixtures choc parallèle, rotation vraie, jours manquants, heure d'admission et futur.
+
+Cohorte officielle Bitstamp BTC/USD 1 826 clôtures cible 2017–21 ; overlay annuel croissant à minimum 90 cas TRAIN, embargo 20 j, Ridge .1, demi-correction et seuil TWIN, pas d'abstention. Brier et BA, 2 000 blocs mensuels appariés (20261206), 4/5 et borne .05/3. Masse de décisions, provenance, replay exact. Agrégats uniquement et aucune réserve ouverte. [Documentation officielle](https://home.treasury.gov/treasury-daily-interest-rate-xml-feed).
