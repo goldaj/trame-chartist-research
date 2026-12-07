@@ -136,6 +136,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [131 PALIMPSEST](experiments/20261207_s3r_d1_palimpsest/REPORT.md) : surpondérer les mouvements forts pendant l’apprentissage donne 51,24 % contre 54,52 % pour TWIN.
 - [132 FORKTEST](experiments/20261207_s3r_d1_forktest/REPORT.md) : les 70 % exigeraient, sur les désaccords d’UNION, environ 80 % d’erreurs corrigées si 90 % des réponses justes sont préservées ; simulation, pas une grammaire validée.
 - [133 CAPILLARY](experiments/20261207_s3r_d1_capillary/REPORT.md) : la mémoire à débordement donne 54,21 %, sous TWIN 54,52 %.
+- [134 ANTIPHONY](experiments/20261207_s3r_d1_antiphony/REPORT.md) : le mouvement après un accent de volume conserve les mêmes décisions que TWIN à 54,52 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
