@@ -1,0 +1,7 @@
+# D1-162 BACKSTITCH : quand trois journées se dépassent
+
+Sur 1 826 clôtures cibles 2017–21, **53,76 %** équilibré, contre **54,52 %** pour TWIN, écart -0,763 point (intervalle 95 % apparié mensuel [-1,646 ; 0,155]). Rotation 54,15 %, permutation 53,57 %. Brier 0,247794 contre 0,247736. 76 décisions modifiées (masse 4,14 %) ; 2/5 années au-dessus de TWIN. Aucun gain établi.
+
+Quatre champs sur les dépassements des trois dernières courbes renormalisées individuellement par la variation absolue : deux dérives nettes d'ordre, une simultanéité signée, une concordance de rang. Les dérives nettes se ramènent aux extrémités ; c'est surtout la simultanéité qui distingue les deux chemins de la fixture à histogramme et fin égaux. Les témoins anciens déplacent six heures ou permutent, sans changer l'histogramme, et le jour récent n'est jamais permuté. Causalité par jours contigus (exactement 24 h par fenêtre), invariance unité et futur, rejet d'écart de calendrier, référence TWIN identique et deux exécutions identiques octet pour octet. Prix et prévisions par date privés.
+
+[Protocole avant exécution](https://github.com/goldaj/trame-chartist-research/blob/21980ad84e70b5071b83441a6802e6b6ef69b12e/research/s3r_d1/PROTOCOL_162_BACKSTITCH.md). Rejouer avec données Bitstamp et TWIN38 : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_d1.backstitch_d1_162 --out daily162`. Réserves 2022–26 fermées ; pas d'ordres ni extrapolation de rentabilité.
