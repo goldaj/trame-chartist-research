@@ -1,0 +1,7 @@
+# D1-127 STRAIN : le rapport mouvement/flux ne bat pas TWIN en direction
+
+**54,49 %** contre **54,52 %** (−0,03 point ; intervalle apparié [−1,91 ; +1,81] point). Sans le quotient (témoin conservant le signe du flux), 54,71 % ; avec flux réordonné, 54,61 %. Brier du candidat 0,247092 contre 0,247736 pour TWIN, soit −0,26 % descriptif seulement ; le Brier n'est pas le critère de direction et ce petit écart n'a pas de validation confirmatoire.
+
+Sur 1 826 clôtures cibles 2017–21, 1 562 ont une fenêtre complète et 1 430 sont ajustables. 218 décisions changent (11,98 % de masse équilibrée), pas assez pour porter ce même mécanisme à 70 % même en supposant une correction parfaite. 25 des 48 mois dépassent TWIN. Il s'agit d'un ratio entre agrégats de deux marchés différents, pas d'une estimation de l'impact d'un ordre individuel.
+
+[Protocole avant score](../../../research/s3r_d1/PROTOCOL_127_STRAIN.md) · [Code](../../../research/s3r_d1/strain.py) · [Agrégats et empreintes](metrics.json). Deux exécutions identiques, fixtures causalité et trous OK. Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_d1.strain --private crossvenue02 --out daily127`. Réserves 2022–26 intactes.
