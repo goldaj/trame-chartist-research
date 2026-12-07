@@ -235,6 +235,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [230 LOOPSPOOL](experiments/20261207_s3r_d1_loopspool/REPORT.md) : aire du chemin prix–activité 54,283 % contre TWIN 54,521 %, neuf changements.
 - [231 KITE](experiments/20261207_s3r_d1_kite/REPORT.md) : les transitions prix–volume donnent 54,063 % contre TWIN 54,521 %, 16 changements.
 - [232 PHRASEBOOK](experiments/20261207_s3r_d1_phrasebook/REPORT.md) : huit prototypes appris seulement sur TRAIN, 54,639 % contre TWIN 54,521 %, quatre changements non confirmés.
+- [233 CODEGAIN](experiments/20261207_s3r_d1_codegain/REPORT.md) : lexique standardisé 52,402 % (393 changements) contre 54,639 % original (4), TWIN 54,521 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
