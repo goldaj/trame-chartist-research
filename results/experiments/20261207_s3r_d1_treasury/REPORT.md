@@ -1,0 +1,7 @@
+# D1-120 · TREASURY
+
+**54,10 %** avec la pente et la courbure des taux USD, contre **54,52 %** pour TWIN, écart −0,42 point (IC apparié mensuel 95 % [−1,52 ; +0,66]). Une seule année devant TWIN. Les niveaux de taux à 2 et 10 ans donnent 53,96 %, la pente et courbure retardées 53,45 %. Aucun avantage robuste sur les témoins. Brier du candidat 0,247678 contre 0,247736 pour TWIN.
+
+Les six archives annuelles du Trésor américain comptent 1 501 séances 2016–21 ; 1 826 origines admissibles et 1 461 ajustables. 128 décisions changent (7,00 % de masse équilibrée), trop peu pour combler 15,48 points sur cette cohorte, même toutes corrigées. Disponibilité simulée avec trois jours de retard, pas de preuve que le snapshot reflète exactement les données connues historiquement. Fixtures choc parallèle, rotation, délai, future mutation ; TWIN et replay bit à bit. Aucun gain promu, aucune réserve ni sortie individuelle publiée.
+
+[Protocole avant analyse](../../../research/s3r_d1/PROTOCOL_120_TREASURY.md) · [Code](../../../research/s3r_d1/treasury.py) · [Empreintes gelées](../../../research/s3r_d1/treasury_pins.json) · [Agrégats](metrics.json) · [Flux XML officiel du Trésor américain](https://home.treasury.gov/treasury-daily-interest-rate-xml-feed). Commande : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_d1.treasury --private treasury_sources --out daily120`. Télécharger les six archives aux URL épinglées en premier lieu et reconstituer TWIN D1-38.
