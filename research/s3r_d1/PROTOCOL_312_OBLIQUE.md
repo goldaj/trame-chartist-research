@@ -1,0 +1,5 @@
+# D1-312 OBLIQUE — un arbre à une coupure, sur la même grammaire
+
+Utiliser strictement les 12 champs d'entrée FOURIERMAP (quatre TRISCOPE sur 6, 24 et 168 heures). Standardiser sur TRAIN (plancher d'écart type 0,1). Modèle non bayésien : chercher une unique coupure parmi 12 axes et 12 projections obliques (vecteurs gaussiens graine 20261207 divisés par sqrt(12)). Pour chaque projection, tester seuil médian TRAIN seulement ; choisir baisse d'erreur quadratique in-sample du résidu y−TWIN via deux moyennes empiriques, minimum 20 origines par feuille. Les deux sorties de correction sont multipliées par 0,5 et bornées entre 0 et 1 après addition. Ordre de liste en cas d'égalité, repli TWIN si aucune feuille valide. Témoins : uniquement les 12 axes, et Ridge standard sur les mêmes 12 champs. Un résultat sous TWIN n'est pas réoptimisé.
+
+1 826 origines pré-2022, embargo 20 jours, minimum TRAIN 90 par pli mensuel et même seuil TWIN, comparatif équilibré et Brier, écarts appariés par mois. Tests de TRAIN seul, marge, seuil et causalité des entrées déjà qualifiées. Deux relectures CPU, agrégats seuls, aucune réserve.
