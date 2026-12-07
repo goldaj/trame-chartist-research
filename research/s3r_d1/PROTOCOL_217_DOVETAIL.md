@@ -1,0 +1,5 @@
+# D1-217 — DOVETAIL
+
+Classer les 24 clôtures horaires de la journée déjà connue dans quatre bandes égales de son étendue logarithmique (bornes aux quarts de l'étendue, maximum dans la bande supérieure, plat dans la basse). Par bande, deux champs : fraction des volumes de la journée et fraction signée par le rendement de l'heure sur le même dénominateur, y compris le rendement entre clôture de la veille et première heure. Volume nul → huit zéros. Témoins : heure à poids uniforme et volumes tournés de sept heures. Les volumes sont associés au prix de clôture de la bougie, pas au vrai niveau d'exécution de chaque transaction. TWIN seul comme repère.
+
+1 826 clôtures 2017–21 ; mêmes ridge et embargo de 20 jours que D1-216. BA, Brier, différences de décisions, bootstrap mensuel apparié. Vérifier masse, même trajectoire à volumes déplacés, signe, plat, futur, échelle et trou. Deux reproductions identiques. Gain si borne corrigée positive contre les trois contrôles et au moins 4/5 années devant chacun. Cache uniquement, réserves intactes et pas d'ordre.
