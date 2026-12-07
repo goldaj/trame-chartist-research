@@ -613,6 +613,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [362 RANKFALL](experiments/20261207_s3r_exotic_rankfall/REPORT.md) : antériorité des paires 55,693 %, CUT 55,714 %.
 - [363 MIDTHREAD](experiments/20261207_s3r_exotic_midthread/REPORT.md) : medianes M1 55,625 % contre CUT 55,714 %, étiquettes inchangées.
 - [364 SEAM](experiments/20261207_s3r_exotic_seam/REPORT.md) : couture M1 55,713 %, comparable à CUT et à l’ordre permuté.
+- [365 TWINSHORE](experiments/20261207_s3r_exotic_twinshore/REPORT.md) : transfert à H+1, 55,687 % contre CUT 55,714 %, écart non établi.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
