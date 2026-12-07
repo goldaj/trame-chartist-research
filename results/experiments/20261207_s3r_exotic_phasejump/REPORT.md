@@ -1,0 +1,7 @@
+# H1-248 PHASEJUMP : réponse du BTC autour des deux impulsions relatives dominantes
+
+**55,617 %** sur 43 800 origines H1 2017–21, contre **55,714 %** pour CUT. Écart -0,097 point, intervalle 95 % apparié mensuel [-0,190 ; -0,011]. Contrôles : ETH décalé dans sa fenêtre 55,690 %, BTC seul 55,652 %. Brier 0,245640 contre 0,245642 pour CUT. 331 décisions modifiées (masse 0,757 %) ; 6/22 mois ajustables au-dessus de CUT. Gain et seuil 60 % non établis.
+
+[Archives spot Binance ETH/BTC](https://github.com/binance/binance-public-data) épinglées depuis H1-190, 24 mois ; BTC/USD Bitstamp distinct. Deux plus fortes impulsions parmi douze positions encadrées, comparaison de deux heures avant et deux heures après. Toutes les closes sont déjà terminées au plus tard t−1h ; 17225 origines de jointure complète et 15843 ajustées. Famille similaire au D1-167, autre cadence, autre largeur et autre mécanisme, donc ni répétition à l'identique ni validation indépendante. Fixtures : ordre du choc, échelle et futur, trou et séparation de SCORE ; rejeu exact des métriques et de l'archive privée, aucun prix ni prévision horaire publié.
+
+[Protocole avant exécution](https://github.com/goldaj/trame-chartist-research/blob/e6220627bb8ec52d48ecb71d7479b63099666557/research/s3r_exotic/PROTOCOL_248_PHASEJUMP.md). Rejouer avec données Bitstamp, CUT54 et archives ETH/BTC épinglées : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_exotic.phasejump_h1_248 --out exotic248`. Réserves 2022–26 fermées ; pas d'ordres ni extrapolation de rentabilité.
