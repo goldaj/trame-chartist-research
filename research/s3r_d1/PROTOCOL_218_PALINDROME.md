@@ -1,0 +1,5 @@
+# D1-218 PALINDROME : la courbe se reflète-t-elle autour de midi ?
+
+Hypothèse : si les chocs des douze premières heures persistent ou s'inversent à des heures miroir après midi, la symétrie du mot journalier peut informer la direction au prochain jour UTC. Pour des paires symétriques (h, 23−h), faire moyenne de produits signés et de leur contraste d'amplitude normalisé, dans trois bandes de 4 paires. Six champs causaux et sans unité, ajoutés à TWIN avec sa ridge fixe. Témoins : deux moitiés alignées sans miroir, miroir après rotation horaire de cinq heures, TWIN seul. Même dimension pour les extensions et même cohorte.
+
+Même Bitstamp H1 antérieur à 2022, mêmes 1 826 jours 2017–21, cinq plis annuels, TRAIN embargo 20 jours, causalité future, prix rescalés, aucune abstention. Score équilibré, Brier, différences appariées par mois avec seuil corrigé, gain dans quatre années et sur chaque témoin. Rejeu exact des sorties privées et résultats agrégés seulement ; pas de réutilisation 2022–25 et pas de 2026.
