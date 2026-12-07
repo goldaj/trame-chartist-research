@@ -1,0 +1,5 @@
+# D1-207 — SCALEECHO
+
+Les mouvements H1 de la journée clôturée peuvent s'annuler ou s'additionner à des échelles différentes. Regrouper les 24 log-rendements en blocs contigus de b=2,3,6, sommer chaque bloc, puis restituer les parts d'énergie haute et basse : somme des carrés de blocs de chaque signe sur b×somme des carrés horaires ; zéro pour une journée plate. Six champs distincts des seuls plus grands mouvements. Témoins : ratio analogue avec amplitudes non carrées (sans b au dénominateur), et décalage d'une heure de la phase de groupement via rotation de la journée déjà close ; TWIN seul.
+
+Tester alternances ayant même clôture et multiensemble mais énergie de blocs différente, borne, invariance d'échelle, trou et futur. Même protocole D1-205 (1 826 dates 2017–21, ridge, 20 jours d'embargo, Brier, BA, changements, bootstrap mensuel apparié). Gain seulement si borne corrigée positive contre les trois contrôles et au moins 4/5 années devant chacun. Double calcul, cache existant, réserves intactes et pas d'ordre.
