@@ -1,0 +1,3 @@
+# D1-223 CONFIRMATIONCLOCK : qualification de l’horodatage des délais de confirmation
+
+Audit documentaire. Suite de DRYADMAP pour la petite série latencies_hourly.rds. Chercher attribution, manifeste et hachage auprès du dépôt des auteurs, et dans le papier et le code la définition explicite de la population de chaque heure, condition d’observabilité et début/fin du bucket. Ne pas traiter une durée calculée après confirmation comme connue à l'annonce. Si aucune preuve du groupement et du délai ne se dégage, ne pas fitter : recommander la reconstruction à partir de confirmations et première observation, avec fenêtre bornée. Aucun téléchargement de données ni accès à la réserve.
