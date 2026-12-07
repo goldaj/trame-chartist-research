@@ -576,6 +576,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [342 TAPELOT16](experiments/20261207_s3r_exotic_tapelot16/REPORT.md) : 24 h exactes, un troisième trou de taille, 102,15 MiB.
 - [343 IMPACTRANK](experiments/20261207_s3r_exotic_impactrank/REPORT.md) : prix–volume 55,609 % contre CUT 55,714 %.
 - [344 TAPELOT17](experiments/20261207_s3r_exotic_tapelot17/REPORT.md) : un fichier hors cap, un jour partiel, 107,07 MiB.
+- [345 TAPELOT18](experiments/20261207_s3r_exotic_tapelot18/REPORT.md) : 48 h exactes, 118,29 MiB, pas de fit.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
