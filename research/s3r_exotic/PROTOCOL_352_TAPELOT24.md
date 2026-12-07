@@ -1,0 +1,3 @@
+# H1-352 TAPELOT24 — 25 juillet 2019 TRAIN
+
+Prochaine date du calendrier, à 150,28 MiB avant lot (pire cas 158,28 sous 160 et 192). Référence H1 Binance SHA-256 `f45beec30a4812d42b8eb3a34da3f75e5dee0433032a06ba57ff48644ee7c2f9`. 8 MiB/date et 192 supplémentaires inchangés. Un checksum puis un ZIP, sans redirection, réessai ou substitution ; arrêt au refus HTTP. Contrôler SHA-256, continuité et neuf champs des bougies ; descriptif RUNPRINT avec ordre inversé. Deux relectures identiques. Aucun fit, score, cible, réserve, ou publication des transactions brutes. Vérifier immédiatement la porte des dates TRAIN après ce lot.
