@@ -1,0 +1,3 @@
+# H1-334 TAPEBRAKE — recalcul avant le prochain ZIP
+
+Après TAPELOT12, revalider en cache les mêmes 12 lots que H1-329 plus H1-331. Partition figée 1er octobre 2019, mêmes portes scientifiques, budget supplémentaire dur 192 MiB, par date 8 MiB. Comparer le plafond restant pour les jours minimaux requis, les scénarios moyenne, médiane, p90, et la possibilité de finir si chaque nouveau ZIP réussi coûte 8 MiB. Il s’agit d’un bilan avant le point de revue de 96 MiB : aucun réseau dans ce cycle, aucun changement de plafond, pas de réessai, pas de score. Relecture identique. Après bilan, si la moyenne rentre et qu'il reste des dates fixées, faire au plus une date au prochain lot ; inscrire son coût réel avant un autre lot.
