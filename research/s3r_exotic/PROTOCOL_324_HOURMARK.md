@@ -1,0 +1,3 @@
+# H1-324 HOURMARK : l’efficacité de sessions mobiles face à la semaine précédente
+
+Prendre les 192 derniers rendements horaires terminés. Les huit jours mobiles de 24 h se divisent en quatre sessions de six heures. Réutiliser les rangs et écarts de D1-247 BIRTHMARK (huit champs) au terme de chaque heure, sans label ni score D1. Témoins : renouvellement par phase précédente d'une session ou historique fusionné, même fenêtre et dimension. CUT, 43 800 origines Bitstamp 2017–21, ridge résiduelle mensuelle, minimum 720, embargo 20 heures. Vérifier code amont, trous, échelle et causalité ; deux replays CPU exacts, scores et IC agrégés. Transfert non indépendant, aucune réserve ni publication par cas.
