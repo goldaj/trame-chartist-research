@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 11 h 37 : 300 cycles horaires et 226 quotidiens
+
+- 526 cycles numérotés, dont des audits et qualifications, pas 526 grammaires. Références inchangées **55,714 % CUT H1** et **54,521 % TWIN D1** ; aucun seuil 60 %/70 % confirmé, réserves intactes.
+- [PRINTTAPE](../results/experiments/20261207_s3r_exotic_printtape/REPORT.md) : première journée spot BTC/USDT au 1/01/2019, 1 440 minutes présentes, empreinte du ZIP vérifiée, 145 484 lignes agrégées. Pas d'horloge de réception ni de prévision. [BOOKRECOVER](../results/experiments/20261207_s3r_exotic_bookrecover/REPORT.md) : aucun nouveau snapshot dans les cinq minutes après un croisement, conserver l'invalidation.
+- [PRISMFIELD](../results/experiments/20261207_s3r_exotic_prismfield/REPORT.md) : largeur harmonique 16→128, +0,051 point descriptif, toujours sous CUT et 8× la mémoire des champs. [ATLASVOTE](../results/experiments/20261207_s3r_d1_atlasvote/REPORT.md) : 22 profils, majorité à 54,198 % et plafond oracle 69,378 % si au moins deux désaccords, ce qui ne borne pas les capteurs futurs.
+- [DRYADMAP](../results/experiments/20261207_s3r_exotic_dryadmap/REPORT.md) et [CONFIRMATIONCLOCK](../results/experiments/20261207_s3r_d1_confirmationclock/REPORT.md) qualifient les sources sans fit : horodatage d'observation non prouvé. Ne pas utiliser la table de régression publiée comme historique causal.
+
 ## 7 décembre, 10 h 37 : 291 cycles horaires et 216 quotidiens
 
 - [500e cycle vérifié au comptage](../results/experiments/20261207_s3r_d1_milestone/REPORT.md), depuis dépassé (507 numérotés). Ce ne sont pas 507 grammaires distinctes. Références inchangées **55,714 % CUT H1** et **54,521 % TWIN D1** ; pas de seuil 60 %/70 % confirmé, réserves intactes.
