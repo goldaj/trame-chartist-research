@@ -1,5 +1,13 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 09 h 37 : 279 cycles horaires et 204 quotidiens documentés
+
+- Références inchangées : **55,714 % CUT H1**, **54,521 % TWIN D1**. Pas de preuve à 60 % ou 70 %. Ni réserve ouverte ni ordre. 483 cycles indexés, incluant audits et qualifications.
+- 190 des 195 rapports CFTC ont été rapprochés. Leur premier test sous horloges prudentes ne gagne pas : [55,681 % H1](../results/experiments/20261207_s3r_exotic_cotmargin/REPORT.md), [54,326 % D1](../results/experiments/20261207_s3r_d1_cotswing/REPORT.md). Les témoins horloge seule restent meilleurs en direction.
+- [RIVET](../results/experiments/20261207_s3r_exotic_rivet/REPORT.md) : +0,030 point H1 brut, non confirmé. [NETTING](../results/experiments/20261207_s3r_d1_netting/REPORT.md) : pression seule à 54,681 % D1, témoin sans confirmation. Aucun changement de référence.
+- [Le vote de neuf variantes D1](../results/experiments/20261207_s3r_d1_coverage/REPORT.md) est à 54,41 %. Même en connaissant les réponses, un sélecteur limité à leurs désaccords multiples plafonnerait à 64,74 %. Cela ne borne pas les recherches futures.
+- [Le premier échantillon de carnet](../results/experiments/20261207_s3r_exotic_shelfroute/REPORT.md) renvoie vers un domaine de distribution non vérifié. Aucun carnet reçu, aucun score.
+
 ## 7 décembre, 08 h 38 : 267 cycles horaires et 193 quotidiens documentés
 
 - Références inchangées : **55,714 % CUT H1** et **54,521 % TWIN D1**. Pas de nouveau gain robuste confirmé. Réserves 2022–26 fermées.
