@@ -1,0 +1,7 @@
+# H1-280 — TRUSTLEDGER : 99,13 % des créations GBTC du T1 rapprochées, reliquat non daté
+
+Le [10-Q de mars 2021](https://www.sec.gov/Archives/edgar/data/1588489/000156459021025329/gbtc-10q_20210331.htm) indique 638 906 600 parts au 31 décembre 2020, 692 370 100 au 31 mars 2021 et 53 463 500 parts créées au trimestre, ce qui concorde. Les [trois Item 3.02 déjà datés](../20261207_s3r_exotic_trustclock/sources.json) expliquent 52 999 600 parts, soit **99,13 % du volume de créations**, mais seulement trois événements. Le reliquat de 463 900 parts n'est pas daté par les sources vérifiées. Le [8-K du 10 mars](https://www.sec.gov/Archives/edgar/data/1588489/0001564590-21-011911-index.htm) ne contient pas d'Item 3.02 : ce n'est pas une date de création identifiée ici.
+
+Le 10-Q a été accepté le 7 mai 2021 à 08:40:58, heure de New York (12:40:58 UTC), d'après la [fiche EDGAR](https://www.sec.gov/Archives/edgar/data/1588489/000156459021025329/0001564590-21-025329-index.htm). Son total trimestriel ne peut pas être reporté dans les tokens de mars. L'exhaustivité en dates n'est pas établie, et les parts ne mesurent pas des achats spot de BTC. Pas assez d'événements pour conclure, aucun modèle ajusté.
+
+Protocole `08953f39eab99c27e3b5520bff527d6585bbb1a5`. Fixture d'erreur d'une part, chaîne de continuité et horloges validées ; second calcul stable dans le moteur d'analyse. Code `research/s3r_exotic/trustledger_h1_280.cjs`. [Rapprochement et sources](metrics.json).
