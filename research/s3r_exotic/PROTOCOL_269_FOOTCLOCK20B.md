@@ -1,0 +1,3 @@
+# H1-269 FOOTCLOCK20B — deuxième semestre de situation 2020
+
+Compléter la qualification D1-194 pour juillet–décembre 2020, TFF Futures Only épinglé, CME Bitcoin 133741. Reprendre D1-183/D1-187 : cache partagé, page absente demandée une fois au plus, limite de taille, pas de réessai ni de contournement. Vérifier type et date, pied unique, contrat, position longue/courte fonds à levier et intérêt ouvert, rejeter une mention correctrice visible. Publier l'état et les délais, garder les trous et dates d'édition hors horizon. Aucune première minute ou version initiale déduite d'un pied de page. Pas de bougies BTC ni fit ; replay par cache, aucun HTML brut redistribué.
