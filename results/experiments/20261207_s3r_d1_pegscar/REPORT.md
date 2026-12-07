@@ -1,0 +1,7 @@
+# D1-164 PEGSCAR : fréquence ou persistance de la tension entre pièces stables
+
+Sur 1 826 clôtures cibles 2017–21 : **54,45 %** équilibré, contre **54,52 %** pour TWIN, écart -0,068 point (intervalle 95 % apparié mensuel [-1,340 ; 1,121]). Médiane locale 54,25 %, décalage d'un jour 54,95 %. Brier 0,247608 contre 0,247736. 83 décisions modifiées (masse 4,51 %) ; 10/20 mois ajustables au-dessus de TWIN. Aucun gain établi.
+
+[Spot Binance USDC/USDT](https://github.com/binance/binance-public-data), 17508 clôtures H1 avec transactions dans 24 archives 2020–21 vérifiées en H1-238. 699 origines de jointure complète et 590 ajustées ; délai nominal d'une heure et 48 closes contiguës, avec retour automatique à TWIN ailleurs. Comparaison de fréquence, persistance, changement en cours de fenêtre et dernier état. Sur la fixture, les mêmes fréquences et dernier état laissent la persistance distinguer six heures continues d'alternances. Tests : ancre alternative, futur, trou, TRAIN séparé de SCORE, deux exécutions identiques octet pour octet. Prix et prévisions par date privés.
+
+[Protocole avant exécution](https://github.com/goldaj/trame-chartist-research/blob/d6932cdf0405ac99964aed5ca16c9d92e0a4b744/research/s3r_d1/PROTOCOL_164_PEGSCAR.md). Rejouer avec données Bitstamp, TWIN38 et source épinglée H1-238 : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_d1.pegscar_d1_164 --out daily164`. Le croisement ne permet pas de confirmer des parités USD. Réserves 2022–26 fermées ; pas d'ordres ni extrapolation de rentabilité.
