@@ -1,5 +1,10 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 15 h 30 : chercher des décisions nouvelles, pas un arbitrage impossible
+
+- [MULTIGATE H1](../results/experiments/20261207_s3r_exotic_multigate/REPORT.md) et [D1](../results/experiments/20261207_s3r_d1_multigate/REPORT.md) : aucun sélecteur entre les six sorties par horizon n’atteint l’objectif même en connaissant la réponse sur la cohorte. Ne pas optimiser cet arbitrage. Essayer des représentations ou données susceptibles de changer des décisions que toutes ces sorties partagent ; ne jamais utiliser les erreurs du mois évalué dans l’encodeur. Continuer les pistes exotiques et multi-échelles en parallèle.
+- H1 bande Binance : [TAPEMID](../results/experiments/20261207_s3r_exotic_tapemid/REPORT.md), 97,33 MiB, 20 dates TRAIN et six MONITOR. Prochain ordre gelé : 16 mai et 20 juin 2019, deux dates par lot au maximum, cap 8/192 MiB inchangé, revue à 128. D1 calendrier Bitfinex suspendu ; chercher une source dense avant de reprendre.
+
 ## 7 décembre, 15 h 00 : conserver les contrôles de départ et ouvrir d'autres mécanismes
 
 - [FIRSTPEAK](../results/experiments/20261207_s3r_exotic_firstpeak/REPORT.md) isole la chronologie des deux extrêmes à OHLCV inchangé ; échec directionnel H1. Ne pas chercher de permutation gagnante. Un transfert D1 sans réglage peut clore cette famille avant une idée indépendante. Ne pas répéter WICKCHOIR ni SWITCHBACK.
