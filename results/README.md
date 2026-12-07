@@ -338,6 +338,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [221 LENS](experiments/20261207_s3r_exotic_lens/REPORT.md) : les nombres ronds USD donnent 55,681 %, sous CUT 55,714 % et les deux grilles témoins.
 - [222 RELEASECLOCK](experiments/20261207_s3r_exotic_releaseclock/REPORT.md) : l’horodatage GitHub des versions Bitcoin Core donne 55,737 % contre 55,714 % pour CUT, écart non établi.
 - [223 SETTLESHADOW](experiments/20261207_s3r_exotic_settleshadow/REPORT.md) : l’âge de la surprise de financement donne 55,691 %, sous CUT 55,714 %.
+- [224 FOLDBACK](experiments/20261207_s3r_exotic_foldback/REPORT.md) : les écarts à la corde donnent 55,687 %, sous CUT 55,714 %, avec 26 décisions modifiées.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
