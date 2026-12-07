@@ -1,0 +1,5 @@
+# D1-296 M2SEAM — distinguer la rupture M1 et le calendrier M2
+
+Deux éditions Fed H.6 préfixées : [11 février 2021](https://www.federalreserve.gov/releases/h6/20210211/) et [23 février 2021](https://www.federalreserve.gov/releases/h6/20210223/), 2 GET maximum sans reprise/redirection, 12 s et 512 KiB par édition. Vérifier Table 1, unités, en-têtes mensuels corrigés des variations saisonnières, extraire novembre et décembre 2020 et janvier 2021 si présent. Comparer les révisions d'époque en pourcentages, M1 en témoin de rupture de définition, M2 en mesure analysée. Le protocole porte sur deux seules éditions, pas de généralisation en absence d'argent nouveau. Documenter [FAQ Fed](https://www.federalreserve.gov/releases/h6/h6_technical_qa.htm) et dater l'usage au lendemain UTC pour l'état lent, pas d'annonce à l'heure sans preuve.
+
+Calcul des taux exclusivement au sein de leur millésime. Deux relectures hors réseau, pas de révision actuelle, de comparaison BTC, d'ajustement, d'ordre ou de réserve. Aucun document officiel intégral redistribué.
