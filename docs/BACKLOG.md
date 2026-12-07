@@ -1,5 +1,10 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 17 h 50 : changer de mécanisme après SEAM, TWINSHORE et ISLANDFLOOD
+
+- H1 : ne pas régler a posteriori les coutures minute ni la divergence des masses. Alterner un axe multi-échelle et un capteur orthogonal, témoins appariés, en gardant la campagne de bande TAPELOT28 close.
+- D1 : une décision différente sur 1 826 pour ISLANDFLOOD ne justifie pas de recherche de seuil sur la même évaluation. Diversifier la structure de décision ou qualifier un millésime d'époque avant tout apport stablecoin. Cibles et réserves inchangées.
+
 ## 7 décembre, 17 h 00 : collecte H1 close ; D1, exiger un millésime
 
 - H1 : [TAPELOT28](../results/experiments/20261207_s3r_exotic_tapelot28/REPORT.md) clôt la collecte. Ne pas déclencher le fit de rafales prévu, ne pas demander le 31 janvier dans cette campagne, ne pas modifier les caps. Priorité à de nouveaux mécanismes exotiques/multi-échelles ou à une source réellement différente. Toute réutilisation des heures tape doit partir d'une nouvelle hypothèse et ne pas reprendre le seuil ou les résultats promis par cet essai incomplet.
