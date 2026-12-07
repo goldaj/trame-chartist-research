@@ -1,0 +1,7 @@
+# D1-165 CIPHER : combien de surprise signée ?
+
+Sur 1 826 clôtures cibles 2017–21 : **53,94 %** équilibré, contre **54,52 %** pour TWIN, écart -0,576 point (intervalle 95 % apparié mensuel [-1,028 ; -0,144]). Unigramme 54,26 %, ordre historique permuté 54,16 %. Brier 0,247761 contre 0,247736. 16 décisions modifiées (masse 0,90 %) ; 0/5 années au-dessus de TWIN. Aucun gain établi.
+
+Un dictionnaire de transition appris sur les 48 signes anciens d'une fenêtre mesure la surprise des 24 signes récents sans être ajusté dessus ; l'historique est borné strictement avant la journée confirmée. Pivot initial identique dans tous les bras. La surprise est calculée en bits puis normalisée ; trois champs conservent le sens du mouvement, en plus de la surprise moyenne brute. Des historiques de mêmes marges mais d'ordre différent produisent même témoin unigramme et surprise d'ordre 1 différente. Tests d'échelle, futur, écart de calendrier, TWIN gelé et deux exécutions identiques octet pour octet. Prix et prévisions par date privés.
+
+[Protocole avant exécution](https://github.com/goldaj/trame-chartist-research/blob/5e614a354c703a1ebafa791279a1d713bb5e5907/research/s3r_d1/PROTOCOL_165_CIPHER.md). Rejouer avec données Bitstamp et TWIN38 : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_d1.cipher_d1_165 --out daily165`. Réserves 2022–26 fermées ; pas d'ordres ni extrapolation de rentabilité.
