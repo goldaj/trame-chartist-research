@@ -292,6 +292,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [287 MISALIGN](experiments/20261207_s3r_d1_misalign/REPORT.md) : 6h/24h/7j roulantes, fusion 53,232 % contre TWIN 54,521 %, sous chaque échelle seule.
 - [288 MUFFLE](experiments/20261207_s3r_d1_muffle/REPORT.md) : contraction avec volume 54,606 %, TWIN 54,521 %, témoin corps seul 54,970 % sans gain établi.
 - [289 SHADOWLINK](experiments/20261207_s3r_d1_shadowlink/REPORT.md) : recouvrement des mèches 53,876 %, sous TWIN 54,521 % et les deux témoins.
+- [290 CARRYTURN](experiments/20261207_s3r_d1_carryturn/REPORT.md) : écart de financement ETH–BTC à 53,665 % contre TWIN 54,521 %, sous les contrôles.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
