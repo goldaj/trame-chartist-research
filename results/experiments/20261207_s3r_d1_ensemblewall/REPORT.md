@@ -1,0 +1,7 @@
+# D1-140 ENSEMBLEWALL : le financement améliore à peine l'arbitrage
+
+**54,62 %** contre **54,52 %** (+0,10 point ; intervalle apparié [−0,28 ; +0,47] point). ENSEMBLEWALL corrige 13 erreurs mais perd 11 bonnes réponses. Le témoin à marge seule ne retourne rien (54,52 %) ; le témoin à financement ancien corrige et perd trois réponses (54,51 %). Brier 0,247689 contre 0,247736. Aucun avantage confirmé du financement courant.
+
+Sur 1 826 clôtures cibles 2017–21, 708 ont les deux fenêtres de financement et 305 sont aussi en désaccord. Le candidat ne change que 24 directions (1,32 % de masse équilibrée), seulement quatre des 21 mois ajustables dépassent TWIN. Même en corrigeant parfaitement ces 24 cas, ce mécanisme resterait loin des 70 %. L'analyse ne mesure pas les liquidations ni l'effet économique des règlements.
+
+[Protocole avant score](../../../research/s3r_d1/PROTOCOL_140_ENSEMBLEWALL.md) · [Code](../../../research/s3r_d1/ensemblewall_d1_140.py) · [Agrégats et empreintes](metrics.json). Deux exécutions identiques ; fixtures causalité et trous OK. Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_d1.ensemblewall_d1_140 --private funding_sources --out daily140`. Réserves 2022–26 intactes.
