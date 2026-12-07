@@ -1,0 +1,7 @@
+# H1-201 BLINDSPOT : mémoire des erreurs réellement connues
+
+Après CIRCUIT, hypothèse distincte de l'arbitre entre modèles : CUT commet-il une série d'erreurs persistante pour **le même côté et le même degré d'assurance**, assez longtemps pour que ses prévisions déjà résolues puissent informer la prochaine ? Ne lit ni les corrections idéales ni les modèles vainqueurs a posteriori.
+
+- CUT gelé H1-54 et 43 800 origines Bitstamp H1 2017–21. Une case = côté relatif au seuil CUT, marge absolue ≤ 0,025 ou > 0,025. Pour chaque horizon 24 h et 168 h, somme des résidus (résultat binaire moins décision CUT) des cases identiques à la case courante, divisée par le nombre de correspondances plus 8. Ne consommer que les cibles au moins deux heures avant l'échéance courante et exiger les fenêtres complètes pour tous les bras.
+- Témoins : conditionner par côté seul (avec mêmes fenêtres et division), ou par case mais sur les fenêtres plus anciennes de sept jours (mêmes longueurs), plus CUT intact. Fixtures cas d'erreur, absence, trou et éditions d'étiquettes/prévisions futures. Les étiquettes futures sont entièrement exclues de l'encodage.
+- Correction résiduelle de moitié, ridge lambda 0,1 ajusté mensuellement sur prévisions CUT clôturées, écart-type plancher 1, embargo 20 heures, minimum 720 origines éligibles, aucune abstention. BA/Brier et masse des décisions, 2 000 blocs appariés, borne basse unilatérale corrigée sur trois comparaisons >0 et gains sur ≥80 % des mois ajustables face à chacun. Pas d'accès 2022–26, double exécution exacte, pas de trading.
