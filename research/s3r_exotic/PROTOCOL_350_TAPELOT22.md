@@ -1,0 +1,3 @@
+# H1-350 TAPELOT22 — 28 mars puis 25 avril 2019 TRAIN
+
+Deux dates suivantes du calendrier, à 136,65 MiB avant lot (pire cas 152,65 sous 160 et 192). Références H1 Binance SHA-256 `2c4a969908c2570299052b4faf27b4a39561b1043babc7a65a846a6a65abaa2e` et `d37e1150e8f4556a22cb2ed98d9b6eefe7b5df3be9f06587e273baea2bbf960e`. 8 MiB/date et 192 supplémentaires inchangés. Un checksum et un ZIP par date, sans redirection, réessai ou substitution ; arrêt du lot au refus HTTP. Contrôler SHA-256, continuité et neuf champs des bougies ; descriptif RUNPRINT avec ordre inversé. Deux relectures identiques. Aucun fit, score, cible, réserve, ou publication des transactions brutes.
