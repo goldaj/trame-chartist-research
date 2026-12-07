@@ -1,0 +1,7 @@
+# D1-175 CLOSEIMPRINT : empreinte minute avant la clôture
+
+Sur 1 826 clôtures cibles 2017–21 : **53,94 %** équilibré, contre **54,52 %** pour TWIN, écart -0,576 point (intervalle 95 % apparié mensuel [-1,168 ; -0,037]). Contrôles : fenêtre terminée cinq minutes avant 53,34 %, une heure avant 54,18 %. Brier 0,247827 contre 0,247736. 23 décisions modifiées (masse 1,24 %) ; 5/56 mois ajustables au-dessus de TWIN. Aucun gain établi.
+
+Lire le profil des 30 dernières minutes à l'origine; comparer à deux fenêtres antérieures de même longueur. Activer les trois uniquement sur support identique et après comparaison à la clôture H1 (écart ≤1 bp logarithmique). Labels et probabilité TWIN d'origine inchangés ; 1826 origines de jointure complète et 1706 ajustées. Tests : choc tardif visible seulement dans le candidat, échelles et futur, heure exacte de disponibilité, trou et rejet M1/H1, SCORE et TRAIN séparés, deux exécutions identiques octet pour octet. Prix et prévisions par date privés.
+
+[Protocole avant exécution](https://github.com/goldaj/trame-chartist-research/blob/456ecb54e5fd37891de9753921221ccc30a515cc/research/s3r_d1/PROTOCOL_175_CLOSEIMPRINT.md). Rejouer avec données Bitstamp, manifeste H1/M1 et TWIN38 : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_d1.closeimprint_d1_175 --manifest input-manifest.json --out daily175`. Réserves 2022–26 fermées ; pas d'ordres ni extrapolation de rentabilité.
