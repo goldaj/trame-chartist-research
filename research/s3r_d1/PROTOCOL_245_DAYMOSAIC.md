@@ -1,0 +1,3 @@
+# D1-245 DAYMOSAIC : tester une carte de niveau à J+1
+
+Adapter HOURMOSAIC aux 24 rendements H1 terminés de la journée : cumuler depuis l’ancre, normaliser par le range (ancre incluse) et encoder les visites. Carte 6×6 = 36 champs, témoin 4×3 = 12 champs ; fréquences par tranche divisées par la racine du nombre de tranches. Témoin à 36 champs : points cumulés réordonnés pairs puis impairs avant discrétisation temporelle, sans déplacer leurs valeurs. Cas plat au niveau zéro. Même TWIN, cinq plis annuels 2017–21, ridge, seuil et embargo 20 jours ; 1 826 jours Bitstamp. Fixtures de conservation, échelle, parité, trou et causalité. BA, Brier, désaccords, IC mensuels. Deux replays exacts. Transfert non indépendant, réserve fermée et aucune publication par cas.
