@@ -1,0 +1,7 @@
+# H1-299 PRINTCLOCK : manifeste Binance d’une journée pré-2022 vérifié
+
+[Protocole](../../../research/s3r_exotic/PROTOCOL_299_PRINTCLOCK.md), gelé à `f43ec4d898b98ca86e9b6aa92af839e787958a0d`. Le CHECKSUM de `BTCUSDT-aggTrades-2019-01-01.zip` a été obtenu par une seule requête publique, retour 200 sans redirection : 98 octets et nom exact. Le ZIP attendu a l’empreinte `ae158a6eff5368388da371cd12e9379ed56c837f7c0ce0375d01b76dbbcbfae5`. Aucun transfert de l’archive elle-même.
+
+La [documentation Binance](https://github.com/binance/binance-public-data/blob/master/README.md) (blob `e01e34a0b0cd91d62386a5a237190a3167138bae`) décrit des transactions agrégées avec premier et dernier identifiants, quantité, instant et indicateur acheteur teneur. L'instant est celui de la transaction selon l'échange, pas son temps de réception ; le fichier ne doit donc pas être traité comme une capture à la microseconde. Le public quotidien reste utile pour un test d'horloge avec marge, comparaison à une heure de retard et témoin prix seul. Ni taille réelle, ni couverture, ni schéma du fichier reçu ne sont encore établis. Étape suivante autorisée dans un protocole séparé : une seule journée plafonnée, vérification de l’empreinte, ordre/horloge et continuité, avant tout fit.
+
+`python -m research.s3r_exotic.printclock_h1_299 --out exotic299` ; deux replays de la réponse locale identiques. Aucun fit, aucune donnée par cas, réserves préservées.
