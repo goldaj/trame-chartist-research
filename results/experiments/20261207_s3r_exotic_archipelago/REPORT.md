@@ -1,0 +1,7 @@
+# H1-244 ARCHIPELAGO : serrer les repères en s’approchant de l’origine
+
+**55,563 %** sur 43 800 origines H1 2017–21, contre **55,714 %** pour CUT. Écart -0,152 point, intervalle 95 % apparié mensuel [-0,286 ; -0,010]. Contrôles : 16 h régulières 55,618 %, étagement inversé 55,624 %. Brier 0,245533 contre 0,245642 pour CUT. 1225 décisions modifiées (masse 2,797 %) ; 16/59 mois ajustables au-dessus de CUT. Gain et seuil 60 % non établis.
+
+Huit rendements non recouvrants, mêmes début et fin ; seuls les écarts entre points de mesure changent. La division par racine de durée est une convention de comparaison, pas une hypothèse statistique adoptée sur le BTC. Modifier la clôture t−1 d'un chemin synthétique change les deux intervalles horaires du candidat mais pas les témoins. Changement d'unité et coupure du futur sans effet, trou interne refusé même s'il n'atteint aucun repère, SCORE absent de l'ajustement. Rejeu exact des métriques et de l'archive privée, aucun prix ni prévision horaire publié.
+
+[Protocole avant exécution](https://github.com/goldaj/trame-chartist-research/blob/0f5c06365c5b31e1ffad60330fe09dc72875c1ca/research/s3r_exotic/PROTOCOL_244_ARCHIPELAGO.md). Rejouer avec données Bitstamp et CUT54 : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_exotic.archipelago_h1_244 --out exotic244`. Réserves 2022–26 fermées ; pas d'ordres ni extrapolation de rentabilité.
