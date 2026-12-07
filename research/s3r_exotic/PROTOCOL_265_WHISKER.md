@@ -1,0 +1,5 @@
+# H1-265 WHISKER — excursion dominante à plusieurs granularités
+
+À partir de 33 clôtures horaires contiguës jusqu'à t, agréger les 32 rendements log en blocs non chevauchants de 1, 2, 4 et 8 heures. Pour chaque largeur, calculer la somme signée des carrés rapportée à la somme des carrés et la fraction signée de cette somme portée par le plus grand bloc absolu (premier en cas d'ex aequo). Huit champs. Les fenêtres sans variation donnent zéro. HYPOTHÈSE : un mouvement dominant observé à plusieurs granularités n'est pas équivalent à une simple addition signée.
+
+Témoins de même dimension : même construction en amplitude absolue sans mise au carré, et rotation circulaire de trois rendements avant agrégation, plus CUT22. Cohorte de 43 800 origines Bitstamp H1 2017–21 ; overlay mensuel H1-244 minimum 720 TRAIN, embargo 20h, facteur .5 et seuil CUT. Fixtures impulsion connue, ex aequo, échelle/futur et trou. BA/Brier et bascules, bootstrap apparié mensuel 2 000 seed 20261206, borne corrigée pour trois témoins 5 % et 80 % des mois utilisables. Rejouer deux fois ; aucune année réservée ni sortie par cas publiée.
