@@ -255,6 +255,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [250 LINEAGE](experiments/20261207_s3r_d1_lineage/REPORT.md) : sur 49 cycles récents, 284 vecteurs donnent 123 profils de décisions distincts ; ce ne sont pas des grammaires uniques.
 - [251 TRISCOPE](experiments/20261207_s3r_d1_triscope/REPORT.md) : H1/D1/W1 ensemble 53,817 % contre TWIN 54,521 %, aucun gain directionnel.
 - [252 SIXTAPE](experiments/20261207_s3r_d1_sixtape/REPORT.md) : 6 heures comparables Bitfinex/Binance, 4 signes concordants, aucun modèle.
+- [253 WICKCHOIR](experiments/20261207_s3r_d1_wickchoir/REPORT.md) : mèches/volume multi-échelle 54,080 % contre TWIN 54,521 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
@@ -547,6 +548,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [327 TRISCOPE](experiments/20261207_s3r_exotic_triscope/REPORT.md) : M1/H1/D1 ensemble 55,720 % contre CUT 55,714 %, écart non robuste.
 - [328 TAPELOT11](experiments/20261207_s3r_exotic_tapelot11/REPORT.md) : 48 heures exactes, 600 h cumulées, audit du budget avant le prochain lot.
 - [329 TAPEREVIEW](experiments/20261207_s3r_exotic_tapereview/REPORT.md) : 16 jours TRAIN et 6 MONITOR, 85,22 MiB ; budget serré pour les grosses dates, aucun modèle.
+- [330 WICKCHOIR](experiments/20261207_s3r_exotic_wickchoir/REPORT.md) : mèches/volume multi-échelle 55,657 % contre CUT 55,714 %.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
