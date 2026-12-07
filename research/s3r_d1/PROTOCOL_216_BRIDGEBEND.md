@@ -1,0 +1,5 @@
+# D1-216 — BRIDGEBEND
+
+Pour les 25 log-clôtures connues d'une journée, compter les courbures locales aux trois rayons 1, 2 et 4 heures. À chaque rayon, pour tous triplets alignés dont centre est à égale distance des bords, comparer deux fois le centre moins les extrémités, divisé par la variation absolue des deux jambes. Zéro si plate. Les six champs du token sont, par rayon, les moyennes du ratio signé et de son module. Témoins : uniquement le signe de chaque courbure (mêmes moyennes), ou courbures des rendements tournés de cinq heures à l'intérieur de la journée déjà close, et TWIN. Aucun prix absolu, aucun ordre.
+
+1 826 clôtures 2017–21 ; mêmes ridge et embargo de 20 jours que D1-212. BA, Brier, différences de décisions, bootstrap mensuel apparié. Vérifier deux chemins de même signe courant mais retour effaçant des proportions distinctes, plateau, futur, échelle et trou. Deux reproductions identiques. Gain si borne corrigée positive contre les trois contrôles et au moins 4/5 années devant chacun. Cache uniquement, réserves intactes et pas d'ordre.
