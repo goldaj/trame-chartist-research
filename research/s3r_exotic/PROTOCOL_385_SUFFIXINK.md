@@ -1,0 +1,5 @@
+# H1-385 SUFFIXINK — expressions récurrentes et suffixe censuré
+
+Sur les 24 rendements H1 terminant à l'origine, construire un mot : signe du rendement (incluant zéro). Parseur glouton LZ78 à dictionnaire initial vide : concaténer le signe à la phrase courante ; si la phrase est inédite l'ajouter et recommencer. Une phrase finale déjà connue reste ouverte, aucune prochaine lettre n'est consultée. Coder : nombre de phrases complètes/24, maximum des longueurs complètes/24, longueur du suffixe/24, somme signée du suffixe/24. Même mot trié et même mot permuté par graine 20261207 comme témoins. Comparer à CUT sans retoucher l'encodeur ni le décodeur.
+
+Sur la cohorte commune de 43 800 origines, Ridge résiduel mensuel cumulatif de MISALIGN-H1, même seuil et embargo 20 heures, minimum TRAIN 720. Fixture deux mots de mêmes signes comptés mais parsés différemment, zéro, lacunes, unité et invariance au futur. Précision équilibrée, Brier et écarts appariés par mois, deux calculs CPU identiques requis. Pas de donnée nouvelle ni réserve, pas de résultat confirmatoire.
