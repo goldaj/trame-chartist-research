@@ -271,6 +271,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [266 ARCBEND](experiments/20261207_s3r_d1_arcbend/REPORT.md) : courbure discrète 54,249 % contre TWIN 54,521 %.
 - [267 BENDTIME](experiments/20261207_s3r_d1_bendtime/REPORT.md) : silhouettes à vitesse variable 53,834 % contre TWIN 54,521 %.
 - [268 LEADSWAP](experiments/20261207_s3r_d1_leadswap/REPORT.md) : avance entre places 54,317 %, TWIN 54,521 %, la rotation fait mieux en brut.
+- [269 COMMONMISS](experiments/20261207_s3r_d1_commonmiss/REPORT.md) : 69 nouvelles corrections théoriques, plafond non causal 70,302 %, aucun 70 % prédictif.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
@@ -580,6 +581,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [344 TAPELOT17](experiments/20261207_s3r_exotic_tapelot17/REPORT.md) : un fichier hors cap, un jour partiel, 107,07 MiB.
 - [345 TAPELOT18](experiments/20261207_s3r_exotic_tapelot18/REPORT.md) : 48 h exactes, 118,29 MiB, pas de fit.
 - [346 TAPELOT19](experiments/20261207_s3r_exotic_tapelot19/REPORT.md) : 24 h exactes MONITOR, 124,44 MiB, revue suivante.
+- [348 TAPELOT20](experiments/20261207_s3r_exotic_tapelot20/REPORT.md) : 24 h exactes le 19 décembre, 130,81 MiB au total, aucun modèle.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
