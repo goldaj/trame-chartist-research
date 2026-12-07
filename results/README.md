@@ -474,6 +474,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [289 BOOKFAULT](experiments/20261207_s3r_exotic_bookfault/REPORT.md) : meilleurs prix reconstruits croisés en 2021 ; état invalidé sans réparation supposée.
 - [290 CROSSCUT](experiments/20261207_s3r_exotic_crosscut/REPORT.md) : retournements pondérés 55,657 %, sous CUT.
 - [291 AUGMENT](experiments/20261207_s3r_exotic_augment/REPORT.md) : motif à demi-vitesse 55,701 %, pas de gain directionnel.
+- [292 BOOKRECOVER](experiments/20261207_s3r_exotic_bookrecover/REPORT.md) : le replay reste invalide cinq minutes après le croisement, faute d’un snapshot frais ; pas de fit.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
