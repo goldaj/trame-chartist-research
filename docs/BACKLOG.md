@@ -1,5 +1,11 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 14 h 00 : qualifier deux horloges sans promettre de signal
+
+- Poursuivre les lots Binance 2019 par deux : 65,10 MiB sur 192, audit à 96, max 8 MiB par date ; 18 jours TRAIN et six MONITOR restent nécessaires au minimum. Aucun remplacement du 4 ou 11 juillet ; noter les coûts et trous. Prochains jeudis : 8 août et 12 septembre, puis les autres dates du tour selon calendrier. Le cap peut sous-représenter les jours de forte activité, à documenter plutôt que relâcher pour obtenir un score.
+- D1 : [Bitfinex](../results/experiments/20261207_s3r_d1_twosidehour/REPORT.md) fournit la deuxième bande signée ; avant FLOW-D1 vérifier la couverture de six heures terminées sur dates prédéfinies, distinguer temps d’exécution et réception, et comparer ratios par place sans additionner USD et USDT. Témoin de même dimension sans signe ; porte de 5 % de désaccords pondérés vérifiée sur TRAIN seulement. Si la couverture ne permet pas l’essai, ne pas substituer un proxy non signé.
+- Le nombre de cycles et le nombre de bras ne disent pas combien de tests sont indépendants. Dédoublonner les décisions et conserver la comparaison brute vs confirmation. Réserves fermées.
+
 ## 7 décembre, 12 h 57 : continuer les lots annoncés et ne pas optimiser sur les réserves
 
 - Calendrier 2019 [TAPECALENDAR](../results/experiments/20261207_s3r_exotic_tapecalendar/REPORT.md) : 39 jeudis TRAIN et 13 MONITOR, 23 origines au plus par jour, structure fixe. Plafond 8 MiB/date et 192 MiB supplémentaires, 15,61 MiB transférés à ce relevé ; bilan à 48 MiB. Garder la date du 4 juillet comme non qualifiée sans la remplacer ni réessayer. Prochain ordre : premier jeudi d’août puis de septembre (avril et octobre déjà qualifiés), ensuite premier jeudi de novembre puis décembre, selon cadence/alternance déclarée.
