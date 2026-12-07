@@ -264,6 +264,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [259 TAPEGATE](experiments/20261207_s3r_d1_tapegate/REPORT.md) : au plus 6 origines D1 ; 52 même si tous les jeudis réussissaient, < 90. Acquisition D1 suspendue.
 - [260 FIRSTPEAK](experiments/20261207_s3r_d1_firstpeak/REPORT.md) : ordre haut/bas 53,580 % contre TWIN 54,521 %.
 - [261 SKYBRIDGE](experiments/20261207_s3r_d1_skybridge/REPORT.md) : visibilité sur et sous la courbe, 54,182 % contre TWIN 54,521 %.
+- [262 SEAM](experiments/20261207_s3r_d1_seam/REPORT.md) : coutures H1 53,266 % contre TWIN 54,521 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
