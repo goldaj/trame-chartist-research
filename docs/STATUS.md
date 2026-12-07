@@ -1,5 +1,10 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 18 h 35 : première grille frontières × modèles
+
+- 374 cycles H1 et 293 D1, soit 667 cycles numérotés et audits. [TWOPULSE](../results/experiments/20261207_s3r_exotic_twopulse/REPORT.md) : Bayes adaptatif 52,618 %, fixe apparié 53,444 %, CUT 55,714 %. TWIN D1 54,521 %, cibles non confirmées.
+- [REFUGEOPEN](../results/experiments/20261207_s3r_exotic_refugeopen/REPORT.md) : fichier GLD signalé, export FRED 503 ; aucun ajustement. [DEALERSTAMP](../results/experiments/20261207_s3r_d1_dealerstamp/REPORT.md) : trois lignes d'API et première concordance avec un communiqué ; aucun entraînement. Réserves fermées.
+
 ## 7 décembre, 18 h 20 : 371 cycles horaires et 290 quotidiens
 
 - 661 cycles numérotés, audits compris. CUT H1 **55,714 %**, TWIN D1 **54,521 %**, cibles non confirmées.
