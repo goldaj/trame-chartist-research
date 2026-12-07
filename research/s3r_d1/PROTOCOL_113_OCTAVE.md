@@ -1,0 +1,5 @@
+# D1-113 · OCTAVE-D1 : intervalles dans la journée close
+
+Transposer l'opérateur H1-187 aux 23 rendements horaires du jour UTC déjà clos, en gardant la cible du lendemain. Pour retards de 1 et 3 h, comparer les amplitudes des paires en périodisant le log du ratio à un facteur deux près. Quatre champs identiques à H1-187 (poids × signe récent et poids × accord des signes) en plus de TWIN. Même témoin non périodique exp(−log2(ratio)²) et même témoin à première impulsion tournée de cinq positions. TWIN seul troisième témoin. Le test H1 ne valide pas cette cible ; mêmes familles à deux horizons, pas deux validations indépendantes. Fixtures rapports 2, 4, √2, signe, silence, unités et futur.
+
+Cohorte officielle Bitstamp BTC/USD, 1 826 clôtures cible 2017–21, cinq plis annuels croissants, embargo 20 j, Ridge .1, même seuil et aucune abstention. Brier et BA, 2 000 blocs mensuels appariés (20261206), 4/5 et borne .05/3. Masse de décisions, code et résultats agrégés ; replay exact, aucune réserve ouverte.
