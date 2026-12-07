@@ -1,0 +1,3 @@
+# D1-275 RANKFALL — antériorité des grands et petits mouvements
+
+Sur 24 H1 closes, prendre les paires non ordonnées d'indices i<j. Quatre champs : moyenne de signe(rj−ri), moyenne de signe(|rj|−|ri|), bilan signé d'antériorité pour paires des deux signes opposés, et proportion de ces paires. Valeurs relatives, zéro en cas d’égalité. Comparer à TWIN, aux quatre marges directionnelles sans ordre, au témoin à deux blocs centraux intervertis. Cohorte de 1 826 jours ; mêmes fit résiduel mensuel, min. 90, embargo 20 jours. Cas de marges égales avec ordre inversé, échelle, trous, futur et replay identique. BA, Brier, différences mensuelles appariées corrigées. Pré-2022, pas de réglage, ouverture de réserve ou promotion.
