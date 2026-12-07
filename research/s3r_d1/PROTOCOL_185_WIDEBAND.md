@@ -1,0 +1,5 @@
+# D1-185 WIDEBAND — plus de paramètres, mêmes données
+
+Test de capacité CPU sans ajouter de l'information : prendre les 14 coordonnées du token TWIN, normaliser par moyenne et écart-type du TRAIN du pli (plancher d'écart-type 1e-8), borner à ±4. Projeter par 64 directions normales générées une seule fois (NumPy PCG64 seed 20261207), facteur 1/sqrt(14), puis ajouter les cosinus et sinus, chacun divisé par sqrt(nombre de directions), aux champs TWIN originaux. Décodage ridge et seuil originaux, donc 128 coefficients supplémentaires mais pas de recherche de réglage.
+
+Témoins : les huit premières directions (16 coefficients), le même compact répliqué huit fois et divisé par sqrt(8) (128 coefficients nominaux, même norme et pas d'information nouvelle), et TWIN seul. Vérifier égalité numérique des prédictions compact/dupliqué à 1e-12 ; aucune normalisation utilisant TEST. Mêmes 1 826 dates UTC Bitstamp 2017–21, cinq plis annuels, embargo 20 jours, même TWIN, BA/Brier et bascules. Bootstrap apparié mensuel 2 000, seed 20261206, borne corrigée pour trois témoins à 5 % et 4/5 années gagnées. Deux passes, aucune réserve ni sortie par cas publiée.
