@@ -1,0 +1,3 @@
+# H1-296 DRYADMAP : qualifier une alternative au replay minute par minute
+
+Audit documentaire uniquement. Pour les sources d'archives Bitstamp et inter-places repérées, vérifier accès sans compte, granularité, fenêtre pré-2022, taille et définition de l'horodatage. Consulter la fiche de dépôt [Dryad](https://doi.org/10.5061/dryad.q2bvq83rn) et le code des auteurs avant de proposer un usage causal. Écarter toute archive en masse ou route nécessitant identifiants ; identifier des dérivés de quelques Mo qui ne dépendent pas de transactions futures. Distinguer heure de clôture de la mesure et heure à laquelle elle aurait été observable. Ne télécharger aucun fichier de données et n'entraîner aucun modèle dans ce cycle.
