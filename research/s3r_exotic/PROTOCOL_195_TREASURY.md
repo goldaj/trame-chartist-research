@@ -1,0 +1,5 @@
+# H1-195 · TREASURY-H1 : le contexte des taux modifie-t-il le sens d'une impulsion BTC ?
+
+Réutiliser les six archives du Trésor américain 2016–21 (1501 séances, publications à partir de D+3 simulé) et l'encodeur D1-120 de pente et de courbure. Candidat : multiplier ses quatre champs par le signe du rendement de la dernière heure BTC/USD déjà terminée à l'origine. Témoins : quatre champs non conditionnés ; même interaction avec pente et courbure retardées de cinq séances. Même masque entre tous les bras, délai BCE non concerné et aucun téléchargement nouveau. CUT seul troisième témoin. Fixtures interaction de signes, retard du premier point admissible, trous et mutation future. La cible reste sur le spot Bitstamp, aucune évaluation de titres financiers.
+
+Cohorte CUT officielle 43 800 origines 2017–21 ; overlay annuel croissant à minimum 720 origines TRAIN, embargo 20 h, Ridge .1, demi-correction et seuil CUT. Brier et BA, 2 000 blocs mensuels appariés (20261206), 4/5 et borne .05/3. Rapporter masse changée et couverture, reproductibilité exacte, préserver réserves et ne publier que les agrégats. Les résultats D1 ne forment pas une validation indépendante.
