@@ -1,0 +1,3 @@
+# D1-192 FOOTCLOCK19B — compléter le millésime CFTC 2019
+
+Deuxième semestre de situation 2019 du TFF Futures Only épinglé (contrat CME BTC 133741), après H1-264 pour le premier. Même cache, une seule requête bornée par page absente, pas de réessai, pas de contournement de refus. Mêmes contrôles contrat, rubrique, date, intérêt ouvert, longs/courts, pied unique et mentions correctives explicites. Donner inventaire des écarts et couverture avant toute jointure. Aucun prix ni entraînement ; pied de mise à jour distinct de la première diffusion, à la minute comme au jour. Réexécuter sans réseau sur cache immuable et publier code/métadonnées uniquement.
