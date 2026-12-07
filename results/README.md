@@ -280,6 +280,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [192 REWIND](experiments/20261207_s3r_exotic_rewind/REPORT.md) : les rangs aux heures correspondantes donnent 55,624 % contre 55,714 % pour CUT.
 - [193 MINIMAX-H1](experiments/20261207_s3r_exotic_minimax/REPORT.md) : les poids par période difficile donnent 55,583 % contre 55,714 % pour CUT.
 - [194 WINDING-H1](experiments/20261207_s3r_exotic_winding/REPORT.md) : les tours du chemin minute prix-volume donnent 55,449 % contre 55,714 % pour CUT.
+- [195 TREASURY-H1](experiments/20261207_s3r_exotic_treasury/REPORT.md) : le contexte de taux modulé par BTC donne 55,757 % contre 55,714 % pour CUT, sans gain établi.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
