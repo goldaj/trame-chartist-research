@@ -1,0 +1,5 @@
+# H1-332 SWITCHBACK — lexique horaire conditionné par les jours clos
+
+Transfert sans réglage de D1-255 : les mêmes trois états (efficacité nette/variation <−0,25 ; [−0,25,+0,25] ; >+0,25) sont ici des états de sept jours UTC clos. Transformer le même token TRISCOPE M1 (30 jusqu'à t−2 min)/H1 (6 jusqu'à t)/D1 (7 jours clos), en routant les huit champs fins/natifs vers un lexique par état (24 champs routés + quatre grossiers). Témoin à états retardés de sept jours sans changer les autres champs. Comparer à CUT, trois échelles seules, concaténation simple et alias de largeur. Couverture commune incluant le décalage. Épingler archives M1/H1 et référence comme TRISCOPE, aucun recours à la réserve.
+
+Expérience exploratoire sur 43 800 origines, fit résiduel mensuel, 20 h d’embargo, minimum 720, mêmes fonctions. Rapporter exactitude équilibrée sur toutes les origines, Brier, bascules, IC mensuel apparié contre tous les bras, deux relectures identiques. Tester états aux seuils, collision entre lexiques, causalité, jours clos avec lag entier, alias. Pas de chasse aux fenêtres ou aux facteurs de régularisation. Aucun modèle promu sans preuve indépendante.
