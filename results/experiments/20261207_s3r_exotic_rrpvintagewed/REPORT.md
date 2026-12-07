@@ -1,0 +1,7 @@
+# H1-436 · RRPVINTAGEWED : les quatre mercredis de juillet concordent
+
+Le jour de semaine est la seule règle de sélection dans ce lot : 7, 14, 21, 28 juillet 2021. Les huit exports donnent bien la série RRPONTSYD, une colonne au millésime demandé et aucune observation au-delà de celui-ci. Les **quatre montants du jour même** sont strictement égaux à l’[archive NY Fed du trimestre](https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2021-07-01&endDate=2021-09-30) après conversion en dollars. Aucun des quatre millésimes de la veille ne contient la ligne du lendemain. Exemple : [export du 7 juillet au millésime du jour](https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=RRPONTSYD&cosd=2021-07-04&coed=2021-07-07&vintage_date=2021-07-07&revision_date=2021-07-07).
+
+Avec [H1-433](../20261207_s3r_exotic_rrpvintagebatch/REPORT.md), cela donne six concordances au jour même et deux observations absentes à cette date, sur **deux petits lots non représentatifs**. Les deux dates négatives empêchent d’assimiler publication NY Fed et disponibilité ALFRED, et aucun de ces CSV ne qualifie une heure. Un élargissement ciblé autour des calendriers atypiques est plus utile qu’une généralisation à tous les jours ouvrés.
+
+[Code](../../../research/token_grammar/rrpvintagewed_h1.py), [protocole](PROTOCOL.md), [statuts et empreintes](metrics.json). Deux répliques identiques ; aucun montant ALFRED republié, aucun cours lu, aucun score.
