@@ -726,6 +726,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [418 RRPQ2](experiments/20261207_s3r_exotic_rrpq2/REPORT.md) : 63 opérations ordinaires, un lastUpdated en 2023, aucune heure d’annonce certifiée.
 - [419 GRAMMARSHIFT](experiments/20261207_s3r_exotic_grammarshift/REPORT.md) : les tokens précédents sélectionnent la coupe, 55,629 % contre alternance 55,612 % et CUT 55,714 %, sans gain établi.
 - [420 GRAMMARPICK](experiments/20261207_s3r_exotic_grammarpick/REPORT.md) : 41 candidats, 64,642 % oracle ; sélecteur causal 55,695 % sous CUT 55,714 %.
+- [421 NESTEDCHILD](experiments/20261207_s3r_exotic_nestedchild/REPORT.md) : H1 ouvre M1, 55,605 % contre 55,634 % témoin et 55,714 % CUT.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
