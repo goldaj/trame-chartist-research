@@ -1,0 +1,7 @@
+# D1-129 LEXICON-SUFFIX : le suffixe le plus long fréquent ne bat pas TWIN
+
+**53,35 %** contre **54,52 %** (−1,17 point ; intervalle apparié [−3,38 ; +1,10] points). Dernier symbole seul 53,61 %, ensemble non ordonné des symboles 52,19 %. Le Brier monte à 0,249394 contre 0,247736. Le suffixe à longueur variable ne montre pas de gain robuste, même s'il est descriptivement meilleur que la grammaire qui oublie l'ordre. À distinguer du [lexique de 8–512 classes D1-22](../20261206_s3r_d1_lexicon/REPORT.md), dont le code est laissé intact : ici les suffixes sont imbriqués selon l'ordre intrajournalier et le repli dépend du nombre d'occurrences résolues dans TRAIN.
+
+Sur 1 826 clôtures cibles 2017–21, la longueur retenue est 0, 1, 2, 3 ou 4 respectivement 125, 55, 126, 228 et 1 292 fois. La longueur 0 inclut les mois de début sans entraînement suffisant. 394 décisions changent (21,56 % de masse équilibrée), donc la grammaire sait modifier largement le résultat, mais pas le corriger. 22 des 56 mois ajustables dépassent TWIN. Ce test n'aborde pas un lexique de symboles appris, ni l'optimisation d'un langage naturel.
+
+[Protocole avant score](../../../research/s3r_d1/PROTOCOL_129_LEXICON.md) · [Code](../../../research/s3r_d1/lexicon_d1_129.py) · [Agrégats et empreintes](metrics.json). Deux exécutions identiques, fixtures suffixe, causalité et trous OK. Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_d1.lexicon_d1_129 --out daily129`. Réserves 2022–26 intactes.
