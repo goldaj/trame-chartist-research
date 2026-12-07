@@ -1,5 +1,11 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 14 h 12 : multi-échelle en parallèle, pas en remplacement
+
+- H1 et D1 : alterner les familles exotiques et les sources indépendantes avec le chantier multi-échelle. [TRISCOPE H1](../results/experiments/20261207_s3r_exotic_triscope/REPORT.md) ne dépasse pas CUT de manière robuste ; [TRISCOPE D1](../results/experiments/20261207_s3r_d1_triscope/REPORT.md) est sous TWIN. Aucun changement de référence.
+- Prochain essai multi-échelle : ratios de mèches et volumes normalisés par lieu/échelle, signal de concordance ou désaccord entre échelles sur clôtures disponibles uniquement. Comparer à l’échelle native, aux fenêtres fines/grosses, à l’identité de largeur et à un témoin qui casse les interactions. Pas de réglage sur la réserve 2022–2026.
+- Poursuivre les autres chemins : H1 tape vérifiée à 552 h, 75,49 MiB, prochain lot 14 novembre et 12 décembre 2019, revue à 96 MiB ; D1 qualification de bande signée puis capteurs réellement complémentaires, sans changer les portes de couverture.
+
 ## 7 décembre, 14 h 00 : qualifier deux horloges sans promettre de signal
 
 - Poursuivre les lots Binance 2019 par deux : 65,10 MiB sur 192, audit à 96, max 8 MiB par date ; 18 jours TRAIN et six MONITOR restent nécessaires au minimum. Aucun remplacement du 4 ou 11 juillet ; noter les coûts et trous. Prochains jeudis : 8 août et 12 septembre, puis les autres dates du tour selon calendrier. Le cap peut sous-représenter les jours de forte activité, à documenter plutôt que relâcher pour obtenir un score.
