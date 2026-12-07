@@ -1,0 +1,3 @@
+# H1-436 RRPVINTAGEWED
+
+Sortir des seules anomalies choisies de H1-433 : prendre tous les mercredis de juillet 2021 (7, 14, 21, 28), retenus uniquement par jour du calendrier avant lecture des millésimes. Route CSV ciblée H1-430, comparer millésime de la veille et du jour, 8 réponses maximum (32 Kio et 22 s chacune, max 2 en parallèle). Comparer décimalement RRPONTSYD à l’agrégat officiel ON RRP en cache T3 après contrôle des en-têtes et dates ; n’inférer ni généralisation hors mercredi/ce mois ni heures exactes. Tout échec de transport sera séparé d'une colonne valide sans cellule. Vérifier replay deux fois, publier uniquement statuts/liens/empreintes, aucun cours lu, ni modèle, ni données après 2021.
