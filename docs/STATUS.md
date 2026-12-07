@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 04 h 38 : 220 cycles horaires et 146 quotidiens documentés
+
+- Les références restent **55,714 % CUT H1** et **54,521 % TWIN D1**. Pas de nouveau gain robuste confirmé. Réserves 2022–26 fermées.
+- Musique : [POLYMETER](../results/experiments/20261207_s3r_exotic_polymeter/REPORT.md) utilise deux horloges relancées par les accents, 55,664 % en H1 contre 55,718 % en décalant la phase du volume (écart vs CUT non établi) ; [OVERTONE](../results/experiments/20261207_s3r_d1_overtone/REPORT.md) atteint 54,37 % en D1 et ne change que 15 directions. Un rythme irrégulier donne le même score global.
+- Géométrie : [PALIMPSESTGRID](../results/experiments/20261207_s3r_d1_palimpsestgrid/REPORT.md) change 307 directions D1, une masse suffisante sur le papier, mais tombe à 53,28 % face à TWIN. [NORMALFORM](../results/experiments/20261207_s3r_d1_normalform/REPORT.md) change 30 probabilités et aucune direction.
+- Contexte : [WTI spot H1](../results/experiments/20261207_s3r_exotic_wtidelta/REPORT.md) 55,703 %, [WTI D1](../results/experiments/20261207_s3r_d1_oilbreath/REPORT.md) 53,24 %, [résidu ETH/BTC H1](../results/experiments/20261207_s3r_exotic_spreadshadow/REPORT.md) 55,684 % ; aucun ne dépasse sa référence. Archives revues, pas de garantie sur le vintage original pour le WTI. [DENSITY D1](../results/experiments/20261207_s3r_d1_density/REPORT.md) donne 53,66 % : l'activité relative des blocs ne corrige pas les erreurs. Favoriser désormais des signaux nouveaux dont la première disponibilité est documentée et des témoins plus économiques.
+
 ## 7 décembre, 03 h 36 : 208 cycles horaires et 133 quotidiens documentés
 
 - Les références de direction sur les cohortes historiques 2017–21 restent **55,714 %** (CUT H1) et **54,521 %** (TWIN D1). Aucun objectif confirmé. [CIRCUIT](../results/experiments/20261207_s3r_exotic_circuit/REPORT.md) réduit 1 131 vecteurs horaires éligibles à 617 suites de décisions distinctes, sur les mêmes données. Aucune variante ne bat CUT après correction simultanée de la direction ou du Brier.
