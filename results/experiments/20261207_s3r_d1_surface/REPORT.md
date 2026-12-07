@@ -1,0 +1,7 @@
+# D1-138 SURFACE : la grille temps × niveau ne dépasse pas TWIN
+
+**54,156 %** avec 64 champs contre **54,148 %** pour 4 champs et **54,521 %** pour TWIN. La version 16 champs obtient 54,029 % ; celle de 64 champs avec niveaux réordonnés 54,080 %. Différence de la version riche avec TWIN : −0,365 point, intervalle apparié [−0,970 ; +0,135] point. Avec le compact : +0,008 point, intervalle [−0,920 ; +0,927]. Régulariser des champs plus nombreux ne teste pas toutes les façons d'exploiter l'information ; ici il n'y a pas de gain établi.
+
+1 826 clôtures cibles 2017–21 ; 1 706 ajustables, 25 décisions changent (1,38 % de masse équilibrée), sept mois sur 56 battent TWIN. Le Brier est quasiment inchangé (0,247753 contre 0,247736). Les champs de la grille fine permettent de reconstituer les quatre sommes de la grille compacte, mais pas de retrouver chaque niveau original.
+
+[Protocole avant score](../../../research/s3r_d1/PROTOCOL_138_SURFACE.md) · [Code](../../../research/s3r_d1/surface_d1_138.py) · [Agrégats et empreintes](metrics.json). Deux exécutions identiques, regroupement des champs, causalité et trous OK. Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_d1.surface_d1_138 --out daily138`. Réserves 2022–26 intactes.
