@@ -1,5 +1,9 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 08 h 38 : passer de la variété à des données datables
+
+Étendre la qualification CFTC aux millésimes 2020–21 dans des lots frugaux, garder les trous et ne pas traiter le pied d'archive comme l'horodatage de la première diffusion. Piste GBTC séparée : vérifier l'exhaustivité des Item 3.02, versions et disponibilité avant fit. Si couverture insuffisante, continuer à chercher un capteur orthogonal plutôt que d'élargir un modèle sur les mêmes champs. La [surcouche de largeur](../results/experiments/20261207_s3r_d1_wideband/REPORT.md) ne gagne pas en direction et les [retours à l'équilibre](../results/experiments/20261207_s3r_d1_dyckwalk/REPORT.md) ne battent pas leurs témoins. Conserver les réserves, seuils et horizons.
+
 ## 7 décembre, 07 h 38 : une grande marge de changement peut aussi coûter des points
 
 [GAPMAP](../results/experiments/20261207_s3r_d1_gapmap/REPORT.md) exclut le pari sur un seul quintile de risque pour atteindre 70 % à partir du TWIN actuel, même avec les réponses. [PAPERFOLD](../results/experiments/20261207_s3r_d1_paperfold/REPORT.md) montre le revers : 23,76 % du poids équilibré changé et −3,32 points. Chercher des capteurs aux erreurs différentes, pas seulement des bascules nombreuses ; les contrôles doivent préserver la couverture et casser spécifiquement le mécanisme annoncé. Ne pas sélectionner les régimes sur cet audit ni traiter des témoins légèrement devant comme une validation. Continuer les familles musicales, géométriques et externes en alternance, avec un test causal de disponibilité pour les séries publiques. Aucun accès aux années réservées.
