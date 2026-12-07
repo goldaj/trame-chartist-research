@@ -621,6 +621,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [366 PRISM-PATH](experiments/20261207_s3r_exotic_prismpath/REPORT.md) : corps, mèches et volume, 55,714 % partout, aucune décision changée.
 - [367 MISALIGN](experiments/20261207_s3r_exotic_misalign/REPORT.md) : H1/H4/24h roulantes, désaccord 55,479 % contre CUT 55,714 %, sous chaque échelle seule.
 - [368 WAKEMETER](experiments/20261207_s3r_exotic_wakemeter/REPORT.md) : les erreurs récentes donnent 55,693 % contre CUT 55,714 %, écart non établi.
+- [369 MUFFLE](experiments/20261207_s3r_exotic_muffle/REPORT.md) : contractions actives M1 55,692 % contre CUT 55,714 %, écart non établi.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
