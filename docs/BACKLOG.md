@@ -1,5 +1,9 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 05 h 38 : assez de corrections, pas seulement assez de désaccords
+
+[Audit D1](../results/experiments/20261207_s3r_d1_correctionaudit/REPORT.md) : calculer le potentiel brut et réellement couvert par les erreurs de TWIN avant d'ajouter un arbitre ; pas de sélection à partir des réponses. Les fichiers CPI/emploi permettent la date d'observation d'un chiffre publié, mais pas de consensus, et ne documentent pas toutes les corrections futures. Ne pas répéter des versions court/long de ces grammaires sans donnée nouvelle. Les archives mark/index sont désormais prêtes avec empreintes ; tester un nouveau mécanisme ou une autre observation, pas remuer la même prime après les résultats négatifs. N'augmenter la taille du modèle que sur une comparaison causale et contrôlée. Préserver les partitions et les métriques.
+
 ## 7 décembre, 04 h 38 : vérifier l'information avant de complexifier le token
 
 Les deux contrôles musicaux [POLYMETER](../results/experiments/20261207_s3r_exotic_polymeter/REPORT.md) et [OVERTONE](../results/experiments/20261207_s3r_d1_overtone/REPORT.md) n'isolent pas un rythme directionnel. Ajouter un autre rythme seulement s'il a une différence mesurable, notamment avec de nouvelles données horodatées. Les [traversées D1](../results/experiments/20261207_s3r_d1_palimpsestgrid/REPORT.md) touchent assez de décisions mais dans le mauvais sens. Privilégier un nouveau capteur documentant le moment où l'information devient réellement observable. Des signaux retardés WTI, ETH/BTC et frais réseau sont déjà testés ; ne pas les balayer à nouveau sans mécanisme différent. Garder les deux horizons, les tests causaux et la réserve fermée.
