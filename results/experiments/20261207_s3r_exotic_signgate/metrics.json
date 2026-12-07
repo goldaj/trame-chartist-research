@@ -1,0 +1,93 @@
+{
+  "adjustable": 43056,
+  "coverage": 43800,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "0e43fb58e551d89684fe6b4dafb03f047a1ddfd7b64badeedbd3f0e5b1f74556",
+  "letter_bpc_components": {
+    "cross": [
+      0.9928681580946276,
+      1.0152630214217042,
+      0.8981538128326344
+    ],
+    "joint": [
+      0.9947826832266198,
+      1.0152630214217044,
+      0.8981538128326344
+    ],
+    "stale": [
+      0.9997710292737408,
+      1.0152630214217047,
+      0.8981538128326346
+    ],
+    "unigram": [
+      0.9996011191776145,
+      1.0102183811796572,
+      0.9591611355250732
+    ]
+  },
+  "letter_bpc_components_order": [
+    "sign",
+    "price_type_given_sign",
+    "volume_given_type"
+  ],
+  "letter_top1": {
+    "cross": 0.20303790412486064,
+    "joint": 0.20178372352285395,
+    "stale": 0.19730118914901523,
+    "unigram": 0.16531958379784467
+  },
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.007128766423210822,
+          -0.0013216984255908018
+        ],
+        "delta": -0.004092527942753721,
+        "lower_corrected": -0.0073998433596552575
+      },
+      "cross-joint": {
+        "ci95": [
+          -0.0016895923712714283,
+          0.0025931647970741734
+        ],
+        "delta": 0.0004608015406100119,
+        "lower_corrected": -0.0018628506051048563
+      },
+      "cross-stale": {
+        "ci95": [
+          -0.0062942976191424525,
+          -4.878688211823842e-05
+        ],
+        "delta": -0.0030154453181994167,
+        "lower_corrected": -0.006646081313009824
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5530501965188688,
+        "brier": 0.2459907010125993,
+        "changed_vs_reference": 3157
+      },
+      "joint": {
+        "ba": 0.5525893949782588,
+        "brier": 0.2463440128186119,
+        "changed_vs_reference": 3447
+      },
+      "stale": {
+        "ba": 0.5560656418370682,
+        "brier": 0.2456522165436618,
+        "changed_vs_reference": 727
+      }
+    }
+  },
+  "protocol": "46a92f18aa286fe6da3e895b8534d86cbcc11c37",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "sign_labels_exact": true
+}
