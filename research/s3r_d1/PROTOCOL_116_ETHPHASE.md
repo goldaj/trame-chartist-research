@@ -1,0 +1,5 @@
+# D1-116 · ETHPHASE-D1 : rotation relative au sein d'une journée
+
+Réutiliser les 24 archives horaires Binance spot ETH/BTC épinglées H1-190, 2020–21 seulement et sans nouveau téléchargement. À la clôture D1 Bitstamp BTC/USD, prendre les 24 rendements H1 terminés au moins une heure avant la décision. Encoder les proportions de 4 combinaisons de signes stricts ETH/BTC × BTC/USD (les signes nuls restent au dénominateur). Témoins : quatre proportions marginales séparées ; paires ETH d'il y a 24 h avec BTC courant ; TWIN. Exiger 49 clôtures exactes et contiguës dans les deux séries, masque commun. Différent D1-101, qui ne regarde que la seule clôture ETH/BTC au jour, et H1-190 à cible horaire. Fixtures marges identiques mais couplage opposé, trous et avenir.
+
+Cohorte D1 Bitstamp BTC/USD 1 826 clôtures cible 2017–21 ; overlay mensuel croissant si 90 observations TRAIN appariées, embargo 20 j, Ridge .1, demi-correction et seuil TWIN, fallback sans abstention. Brier et BA, 2 000 blocs mensuels appariés (20261206), 4/5 des mois ajustables et borne .05/3. Montrer couverture et masse des décisions, replay exact, aucune réserve et agrégats seulement.
