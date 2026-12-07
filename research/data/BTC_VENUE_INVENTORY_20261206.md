@@ -28,3 +28,7 @@ La [source primaire Cboe](https://www.cboe.com/tradable-products/vix/vix-histori
 ## Contexte relatif spot : Bitstamp ETH/BTC
 
 L'[API OHLC primaire](https://www.bitstamp.net/api/) a retourné 1 599 cotations D1 valides sur 2016–21 (aucune en 2016, 138 en 2017, 2018–21 complets). Six archives bornées sous cache privé, empreintes et requêtes dans [les agrégats D1-101](../../results/experiments/20261206_s3r_d1_ethlead/metrics.json). Cette paire a le BTC comme devise de cotation ; ce n'est pas un substitut à BTC/USD ni un historique calculé en divisant des prix d'autres lieux. Lag minimum 24 h, pas de gain dans les [pilotes D1](../../results/experiments/20261206_s3r_d1_ethlead/REPORT.md) et [H1](../../results/experiments/20261206_s3r_exotic_ethlead/REPORT.md). Aucun détail de prix redistribué.
+
+## ETH/BTC Binance H1 (7 décembre, complément distinct)
+
+[ETHPHASE H1-190](../../results/experiments/20261207_s3r_exotic_ethphase/REPORT.md) : 24 mois spot horaires 2020–21, 17 507 clôtures valides, 6 incomplètes, 1 invalide, aucun doublon. Couple ETH/BTC direct, pas ETH/USD implicitement normalisé, et pas de duplication des cibles BTC/USD. Empreintes figées avant ajustement dans [ethphase_pins.json](../s3r_exotic/ethphase_pins.json) ; le cache de données brutes reste privé.
