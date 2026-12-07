@@ -1,0 +1,5 @@
+# H1-373 REFUGEOPEN — qualifier S&P et le fichier GLD, sans modèle
+
+S&P : un GET de l'export borné FRED SP500 du 4 au 15 mars 2019 (10 séances normales potentielles, changement d'heure le 10). Contrôler présence/type/format, dates, positifs et absence de week-end. Ne jamais publier les valeurs ; seulement nombres, empreinte et géométrie horaire. Vérifier calcul 16h New York avant/après passage à l'été, puis publication hypothétique prudente au jour UTC suivant pour un usage d'état, pas validation d'un flux H1 as-of. Distinguer heure de clôture de la disponibilité du fournisseur.
+
+GLD : le sponsor indique un XLSX historique et distingue prix de la part de NAV et fixing LBMA. Une requête HEAD au lien exact de la fiche officielle pour taille/type ; pas de GET du fichier intégral, pas de suivi d'une redirection ni lecture du cours récent, ne pas qualifier par extension seule. Note les droits (ne pas redistribuer S&P ni benchmark LBMA) et aucune tentative si refus. GET plafonné 32 KiB, deux requêtes au total, 12 s chacune, relecture locale identique. Ce cycle ne teste pas une corrélation, ne lit aucun BTC et n'ouvre aucune réserve.
