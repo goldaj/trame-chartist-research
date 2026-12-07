@@ -526,6 +526,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [315 SOFTSPOT](experiments/20261207_s3r_exotic_softspot/REPORT.md) : amortissement des résidus en TRAIN, 55,534 % contre CUT 55,714 %, 763 modifications.
 - [316 TAPELOT4](experiments/20261207_s3r_exotic_tapelot4/REPORT.md) : deux autres jours TRAIN, 48/48 bougies ; 24,81 MiB cumulés, aucun fit.
 - [317 TAPELOT5](experiments/20261207_s3r_exotic_tapelot5/REPORT.md) : novembre et décembre ajoutent deux journées MONITOR qualifiées, 36,88 MiB cumulés, aucun fit.
+- [318 LONGHOUR](experiments/20261207_s3r_exotic_longhour/REPORT.md) : transfert du flux persistant à 55,669 % contre CUT 55,714 %, 135 changements.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
