@@ -256,6 +256,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [180 HAMMING](experiments/20261207_s3r_exotic_hamming/REPORT.md) : le dictionnaire correcteur donne 55,603 % contre 55,714 % pour CUT.
 - [181 POLARITY](experiments/20261207_s3r_exotic_polarity/REPORT.md) : divergences entre prix et flux initiateur Binance, 55,700 % contre 55,714 % pour CUT.
 - [182 TESSELLA](experiments/20261207_s3r_exotic_tessella/REPORT.md) : les rangs relatifs à la volatilité donnent 55,542 % contre 55,714 % pour CUT.
+- [183 MASKLEX](experiments/20261207_s3r_exotic_masklex/REPORT.md) : le lexique par mots masqués donne 55,426 % contre 55,714 % pour CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
