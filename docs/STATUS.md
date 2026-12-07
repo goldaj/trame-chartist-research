@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 10 h 37 : 291 cycles horaires et 216 quotidiens
+
+- [500e cycle vérifié au comptage](../results/experiments/20261207_s3r_d1_milestone/REPORT.md), depuis dépassé (507 numérotés). Ce ne sont pas 507 grammaires distinctes. Références inchangées **55,714 % CUT H1** et **54,521 % TWIN D1** ; pas de seuil 60 %/70 % confirmé, réserves intactes.
+- L'[API de replay publique](../results/experiments/20261207_s3r_exotic_booktick/REPORT.md) fournit le canal de carnet, même si le lien CSV a redirigé hors domaine vérifié. Sur [trois minutes distinctes](../results/experiments/20261207_s3r_exotic_bookreplay/REPORT.md), six des huit coupures comparables changent les meilleurs prix et tailles en utilisant l'horloge exchange au lieu de la réception. [Un carnet reconstruit croisé](../results/experiments/20261207_s3r_exotic_bookfault/REPORT.md) est invalidé, sans réparation supposée. Aucune prévision de carnet testée.
+- [GBTC](../results/experiments/20261207_s3r_exotic_trustspan/REPORT.md) : trois annonces datées, aucune création supplémentaire aux T2–T3 selon les 10-Q ; trop peu d'événements pour ajuster. [CALNET](../results/experiments/20261207_s3r_d1_calnet/REPORT.md) : 160 paramètres/120 étapes à 53,285 %, ne bat pas TWIN à information identique. [AUGMENT](../results/experiments/20261207_s3r_exotic_augment/REPORT.md) : motif musical à demi-tempo 55,701 %, pas de gain directionnel.
+
 ## 7 décembre, 09 h 37 : 279 cycles horaires et 204 quotidiens documentés
 
 - Références inchangées : **55,714 % CUT H1**, **54,521 % TWIN D1**. Pas de preuve à 60 % ou 70 %. Ni réserve ouverte ni ordre. 483 cycles indexés, incluant audits et qualifications.
