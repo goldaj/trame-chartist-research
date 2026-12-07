@@ -1,0 +1,3 @@
+# H1-342 TAPELOT16 — 16 mai puis 20 juin 2019
+
+Deux dates TRAIN suivantes du calendrier, 97,33 MiB chargés, borne du lot 16 MiB sous la prochaine revue à 128. Références H1 Binance SHA-256 `ddffd71adc100760d31ab5ea0fb8d8ccf5f3c80a06a31808a024324b4a693799` et `079b0071aaf0642d3608bca3ee14e50e394550176da3e4029d22761e288466e8`. Limites inchangées 8 MiB/date et 192 supplémentaires. Un checksum et un ZIP par date, sans redirection, réessai ou substitution ; arrêt du lot au refus HTTP. Contrôler SHA-256, continuité et neuf champs des bougies ; descriptif RUNPRINT avec ordre inversé. Deux relectures identiques. Aucun fit, score, cible, réserve, ou publication des transactions brutes.
