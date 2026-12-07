@@ -707,6 +707,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [408 MAGPLACEBO](experiments/20261207_s3r_exotic_magplacebo/REPORT.md) : contrôle exogène 55,675 % contre CUT 55,714 %, témoin retardé devant.
 - [409 ORDERLOOM](experiments/20261207_s3r_exotic_orderloom/REPORT.md) : association des rangs rendement/volume, 55,630 % contre CUT 55,714 %.
 - [410 MARGINPAIR](experiments/20261207_s3r_exotic_marginpair/REPORT.md) : charnière par paires 55,266 %, sous la charnière individuelle, Ridge et CUT.
+- [411 ECBCLOCK](experiments/20261207_s3r_exotic_ecbclock/REPORT.md) : les quatre métadonnées BCE donnent la date mais pas l'heure, aucun fit.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
