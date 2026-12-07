@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 21 h 15 : 403 cycles horaires et 319 quotidiens
+
+- 722 cycles numérotés et audits. Repères CUT 55,714 % et TWIN 54,521 %, réserve fermée. [VOTELIMIT](../results/experiments/20261207_s3r_exotic_votelimit/REPORT.md) : à H+1, 57,753 % est une borne oracle pour les sept décisions binaires existantes, pas une prédiction ni une borne de TRAME.
+- [Logistique de marge H1](../results/experiments/20261207_s3r_exotic_margincal/REPORT.md) : 55,778 % brut (+0,064 point non établi), 3 543 décisions modifiées. [D1](../results/experiments/20261207_s3r_d1_margincal/REPORT.md) : 51,749 %. [Attention Wikipédia H1](../results/experiments/20261207_s3r_exotic_viewdrift/REPORT.md) : 55,698 % avec hypothèse de retard, pas de signal établi.
+- [Cycle des blocs à la minute](../results/experiments/20261207_s3r_exotic_blockmin/REPORT.md), [cycle des blocs D1](../results/experiments/20261207_s3r_d1_blockday/REPORT.md) et [frais/subvention](../results/experiments/20261207_s3r_exotic_issuetension/REPORT.md) : pas d'avantage sur la référence et les témoins. [Annulation GDPNow](../results/experiments/20261207_s3r_d1_macrocancel/REPORT.md) : mécanisme de frontière illustré sur deux éditions, pas de score marché.
+
 ## 7 décembre, 20 h 15 : 392 cycles horaires et 310 quotidiens
 
 - 702 cycles numérotés et audits. Références inchangées : CUT 55,714 %, TWIN 54,521 %. Ni le découpage par volume ([H1](../results/experiments/20261207_s3r_exotic_liquidclock/REPORT.md), [D1](../results/experiments/20261207_s3r_d1_liquidclock/REPORT.md)) ni le couplage direct prix/positions CFTC ([H1](../results/experiments/20261207_s3r_exotic_footreact/REPORT.md), [D1](../results/experiments/20261207_s3r_d1_footreact/REPORT.md)) n'améliorent le repère.
