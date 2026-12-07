@@ -156,6 +156,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [151 CPIWINDOW](experiments/20261207_s3r_d1_cpiwindow/REPORT.md) : l’efficacité du parcours après CPI donne 54,56 % contre 54,52 % pour TWIN, écart non établi.
 - [152 FERMATA](experiments/20261207_s3r_d1_fermata/REPORT.md) : la pause conjointe prix-volume donne 54,04 %, sous TWIN 54,52 %.
 - [153 CPISTATE](experiments/20261207_s3r_d1_cpistate/REPORT.md) : le régime CPI publié donne 54,39 %, sous TWIN 54,52 %.
+- [154 PRODUCTBANK](experiments/20261207_s3r_d1_productbank/REPORT.md) : les 119 champs de produits donnent 53,83 %, sous TWIN 54,52 %, malgré 510 directions modifiées.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
