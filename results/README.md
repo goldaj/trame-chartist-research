@@ -679,6 +679,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [394 BLOCKCLOCK](experiments/20261207_s3r_exotic_blockclock/REPORT.md) : 55,7197 % ; 55,7196 % pour le témoin de même durée, aucun gain établi.
 - [395 RANKLAG](experiments/20261207_s3r_exotic_ranklag/REPORT.md) : concordance retardée 55,518 %, témoin simultané 55,700 %, CUT 55,714 %.
 - [396 BLOCKMIN](experiments/20261207_s3r_exotic_blockmin/REPORT.md) : 0 fragment aplati contre 7 877 à l’heure, aucun gain établi.
+- [397 WEEKHEDGE](experiments/20261207_s3r_exotic_weekhedge/REPORT.md) : pertes récentes 55,675 % comme moyenne uniforme, CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
