@@ -571,6 +571,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [339 TAPELOT15](experiments/20261207_s3r_exotic_tapelot15/REPORT.md) : 24 heures exactes, 97,33 MiB au total, revue avant toute nouvelle archive.
 - [340 MULTIGATE](experiments/20261207_s3r_exotic_multigate/REPORT.md) : oracle plafonné à 59,291 % entre CUT et cinq prédictions multi-échelles.
 - [341 TAPEMID](experiments/20261207_s3r_exotic_tapemid/REPORT.md) : 97,33 MiB, encore 16 dates au minimum, aucun modèle.
+- [342 TAPELOT16](experiments/20261207_s3r_exotic_tapelot16/REPORT.md) : 24 h exactes, un troisième trou de taille, 102,15 MiB.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
