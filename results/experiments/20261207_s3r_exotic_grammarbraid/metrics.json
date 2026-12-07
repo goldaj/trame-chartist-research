@@ -1,0 +1,122 @@
+{
+  "adjustable": 43056,
+  "coverage": 43800,
+  "disagree_last": 16876,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "6faeaf89ab53cb98551167c534d3b272ece078be8cfec6decf8f9d0ad2a79ee5",
+  "logscore_bits": {
+    "base": 0.987348575245948,
+    "concat": 0.9872135156936852,
+    "cross": 0.9871901677321462,
+    "repetition": 0.9871830056419321,
+    "rupture": 0.987312414088102,
+    "stale": 0.9872834930185421
+  },
+  "overlap_mean": 0.31917773752012885,
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0028272041598158522,
+          0.0002715859339896118
+        ],
+        "delta": -0.0012551105254612338,
+        "lower_corrected": -0.0031316164492742895
+      },
+      "cross-concat": {
+        "ci95": [
+          -0.0009714059807800907,
+          0.0004938466240735536
+        ],
+        "delta": -0.00023030061102646826,
+        "lower_corrected": -0.0010874895212193913
+      },
+      "cross-repetition": {
+        "ci95": [
+          -0.0014669876534249531,
+          0.0008129183946240981
+        ],
+        "delta": -0.0003464572042908287,
+        "lower_corrected": -0.0016914808030001516
+      },
+      "cross-rupture": {
+        "ci95": [
+          -0.002759339915653211,
+          -0.00015670151306552887
+        ],
+        "delta": -0.0014588376279103255,
+        "lower_corrected": -0.002935039868666037
+      },
+      "cross-stale": {
+        "ci95": [
+          -0.0008793431071314167,
+          0.0010396079114378509
+        ],
+        "delta": 0.0001174315374137258,
+        "lower_corrected": -0.0010250580003625252
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "concat": {
+        "ba": 0.5561179145471877,
+        "brier": 0.24559553092859543,
+        "changed_vs_reference": 1491
+      },
+      "cross": {
+        "ba": 0.5558876139361613,
+        "brier": 0.24558748235857067,
+        "changed_vs_reference": 1532
+      },
+      "repetition": {
+        "ba": 0.5562340711404521,
+        "brier": 0.24558538484427955,
+        "changed_vs_reference": 1304
+      },
+      "rupture": {
+        "ba": 0.5573464515640716,
+        "brier": 0.24562937221138129,
+        "changed_vs_reference": 865
+      },
+      "stale": {
+        "ba": 0.5557701823987475,
+        "brier": 0.24561900065006104,
+        "changed_vs_reference": 1533
+      }
+    }
+  },
+  "protocol": "7a4aac8211da83b0d9cd8f66aa8ee74050819d22",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "repairs_damages": {
+    "base": [
+      0,
+      0
+    ],
+    "concat": [
+      722,
+      769
+    ],
+    "cross": [
+      737,
+      795
+    ],
+    "repetition": [
+      631,
+      673
+    ],
+    "rupture": [
+      437,
+      428
+    ],
+    "stale": [
+      735,
+      798
+    ]
+  },
+  "stale_overlap_mean": 0.4480086841499885
+}
