@@ -309,6 +309,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [299 WHOLEFUSION](experiments/20261207_s3r_d1_wholefusion/REPORT.md) : 23 sorties, sept familles, moyenne 54,054 % et interaction 52,080 % contre TWIN 54,521 %.
 - [300 ADSVINTAGE](experiments/20261207_s3r_d1_adsvintage/REPORT.md) : archive macro au-delà de 8 Mio ; arrêt au plafond, aucun millésime qualifié ni score.
 - [301 ADSRANGE](experiments/20261207_s3r_d1_adsrange/REPORT.md) : préfixe ZIP vérifié par plage de 4 Kio, 164 Mio annoncés, aucun millésime qualifié.
+- [302 ADSDIRECTORY](experiments/20261207_s3r_d1_adsdirectory/REPORT.md) : un seul XLSX d’environ 164 Mio compressé ; route écartée pour ce budget.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
