@@ -1,0 +1,7 @@
+# D1-133 CAPILLARY : une mémoire qui déborde
+
+Hypothèse : une série de petits mouvements de même sens « remplit » une mémoire bornée différemment d'une alternance de grands mouvements. Les débordements rendent l'ordre non commutatif ; les états finaux et la part de débordements constituent le token.
+
+- Bitstamp BTC/USD, 169 clôtures H1 contiguës, 28 rendements de 6 h (log, arrondi à 12 décimales) jusqu'à l'origine. Normaliser par la médiane des amplitudes sur ces blocs, plancher 1e-8, borne ±4. Deux réservoirs démarrés à zéro, capacité [−2,+2], fuite de facteur 1/2 ou 4/5 avant chaque apport. Pour chaque facteur : état final/2 et proportion signée de débordements (positifs moins négatifs, sur les 28 blocs).
+- Témoins : sans couper l'état transmis (mêmes champs, indicateur de dépassement calculé aussi), et avec coupe mais permutation des apports `(9*j+2) mod 28`. TWIN gelé. Une fixture doit montrer l'effet de la coupe et de l'ordre. Multiplication des prix, trou et futur testés.
+- 1 826 clôtures cibles 2017–21 ; overlay résiduel mensuel TRAIN seul et embargo 20 jours, lambda 0,1, minimum 90 cas éligibles, écart-type plancher 1, demi-correction bornée, pas d'abstention. BA et Brier, différences de décisions et masse pondérée, 2 000 blocs mensuels appariés ; borne basse unilatérale corrigée >0 et gain sur ≥80 % des mois ajustables face aux trois témoins pour attribution. Rejeu exact ; réserves 2022–26 intactes ; pas de trading.
