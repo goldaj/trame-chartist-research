@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 00 h 12 : 437 cycles horaires et 352 quotidiens
+
+- 789 cycles numérotés et audits. Repères CUT 55,714 % et TWIN 54,521 %, objectifs 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [Croisement H1→D1](../results/experiments/20261207_s3r_d1_hourvoices/REPORT.md) : 54,970 % brut pour les moyennes des votes horaires, mais seulement 28 décisions diffèrent de TWIN et le Brier est moins bon ; sans confirmation. Le découpage du désaccord fait 54,394 %. [D1→H1](../results/experiments/20261207_s3r_exotic_dayvoices/REPORT.md) : 55,734 %, à égalité d’arrondi avec le témoin retardé d’une semaine.
+- [H1](../results/experiments/20261207_s3r_exotic_jointletter/REPORT.md) : prochaine lettre 20,18 % contre 16,53 %, mais 55,259 % en direction. [D1](../results/experiments/20261207_s3r_d1_lettergap/REPORT.md) : lettre intrajournalière 24,02 % contre 21,41 %, mais 53,546 % en direction le lendemain. Dans les deux essais, mieux prédire le symbole ne fait pas mieux prédire la cible BTC. [Pondération continue H1](../results/experiments/20261207_s3r_exotic_fixedshare/REPORT.md) et [D1](../results/experiments/20261207_s3r_d1_fixedshare/REPORT.md) : Brier nominalement meilleur, direction inférieure au repère.
+- [261 publications du bilan Fed](../results/experiments/20261207_s3r_d1_fedsheetcal/REPORT.md), certaines décalées de [jusqu’à quatre jours après le jeudi théorique](../results/experiments/20261207_s3r_d1_fedsheethol/REPORT.md). [Millésimes ON RRP](../results/experiments/20261207_s3r_exotic_rrpvintagewed/REPORT.md) : six opérations retrouvées le jour même sur huit sondées, pas d’horloge intrajournalière qualifiée.
+
 ## 7 décembre, 23 h 42 : 431 cycles horaires et 346 quotidiens
 
 - 777 cycles numérotés et audits. Repères CUT 55,714 % et TWIN 54,521 %, objectifs 60 % et 70 % non atteints ; réserve 2022–26 fermée.
