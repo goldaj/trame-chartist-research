@@ -1,5 +1,9 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 04 h 38 : vérifier l'information avant de complexifier le token
+
+Les deux contrôles musicaux [POLYMETER](../results/experiments/20261207_s3r_exotic_polymeter/REPORT.md) et [OVERTONE](../results/experiments/20261207_s3r_d1_overtone/REPORT.md) n'isolent pas un rythme directionnel. Ajouter un autre rythme seulement s'il a une différence mesurable, notamment avec de nouvelles données horodatées. Les [traversées D1](../results/experiments/20261207_s3r_d1_palimpsestgrid/REPORT.md) touchent assez de décisions mais dans le mauvais sens. Privilégier un nouveau capteur documentant le moment où l'information devient réellement observable. Des signaux retardés WTI, ETH/BTC et frais réseau sont déjà testés ; ne pas les balayer à nouveau sans mécanisme différent. Garder les deux horizons, les tests causaux et la réserve fermée.
+
 ## 7 décembre, 03 h 36 : qualifier le pouvoir correctif, pas seulement la nouveauté mécanique
 
 [CIRCUIT](../results/experiments/20261207_s3r_exotic_circuit/REPORT.md) : 95 vecteurs ont théoriquement assez de désaccords utiles avec CUT, aucun n'en dispose en pratique sans erreurs nouvelles. [FORKTEST D1](../results/experiments/20261207_s3r_d1_forktest/REPORT.md) fixe le coût illustratif d'alertes fausses sur des décisions justes. Appuyer en priorité les familles qui apportent une information non redondante et vérifiable au moment de la décision. Si un modèle auxiliaire ne modifie presque pas les décisions face au témoin à budget égal, ne pas grossir encore le réseau sans signal différent. Alterner les inspirations musicales et non musicales, documenter les négatifs, garder fenêtre et seuils officiels intacts.
