@@ -1,0 +1,3 @@
+# H1-344 TAPELOT17 — 18 juillet puis 15 août 2019
+
+Deux dates TRAIN suivantes du calendrier, 102,15 MiB chargés, borne du lot 16 MiB sous la revue à 128. Références H1 Binance SHA-256 `f45beec30a4812d42b8eb3a34da3f75e5dee0433032a06ba57ff48644ee7c2f9` et `50b058b5774190b577f1bc45767aeb33f4e947dc00e8d143f6c4afa0f5a3cd34`. Limites inchangées 8 MiB/date et 192 supplémentaires. Un checksum et un ZIP par date, sans redirection, réessai ou substitution ; arrêt du lot au refus HTTP. Contrôler SHA-256, continuité et neuf champs des bougies ; descriptif RUNPRINT avec ordre inversé. Deux relectures identiques. Aucun fit, score, cible, réserve, ou publication des transactions brutes.
