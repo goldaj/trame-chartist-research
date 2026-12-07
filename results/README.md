@@ -644,6 +644,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [375 EVENTRESERVOIR](experiments/20261207_s3r_exotic_eventreservoir/REPORT.md) : réseau non bayésien, fixe 53,417 %, adaptatif 52,800 %, CUT 55,714 %.
 - [376 HEIGHTLOCK](experiments/20261207_s3r_exotic_heightlock/REPORT.md) : route plage 404 ; phase halving arithmétique validée, horloge non qualifiée, aucun fit.
 - [377 HEIGHTPAGE](experiments/20261207_s3r_exotic_heightpage/REPORT.md) : huit en-têtes autour de 630000 validés, convention de cutoff distinguée de la réception ; aucun fit.
+- [378 CHRONOGATE](experiments/20261207_s3r_exotic_chronogate/REPORT.md) : adaptatif 52,986 % (+0,705 point vs fixe apparié), sous CUT 55,714 %, écart d'âge seul non établi.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
