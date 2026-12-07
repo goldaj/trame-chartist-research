@@ -1,0 +1,5 @@
+# D1-182 HOURRELAY — les surprises horaires éclairent-elles le lendemain ?
+
+À l'origine D1 à t minuit UTC, rejoindre les 23 clôtures H1 t−23h à t−1h du jour achevé, délai d'une heure. Une surprise signée est y_H1−p_CUT (l'issue est donc déjà connue). Agréger la moyenne signée sur tranches 8/8/7 et multiplier par quatre, trois champs. Témoins à dimensions et dates égales : remplacer p_CUT par son prior horaire ou prendre la surprise CUT du jour précédent. Exiger les deux jours exacts avant d'ajuster, avec repli inchangé TWIN et cohorte globale. Aucun y D1 avant sa clôture ; aucun label horaire du jour à prédire.
+
+Reprendre D1-176 monthly overlay (embargo 20 jours, 90 TRAIN fini, ridge .1, facteur .5 et seuil TWIN), 1 826 dates UTC 2017–21. Empreintes CUT54 et TWIN38, fixtures pour heures manquantes et l'heure t inadmissible. BA/Brier et bascules, bootstrap apparié mensuel 2 000 seed 20261206, borne corrigée pour trois témoins 5 % et 80 % des mois utilisables. Deux reproductions identiques. Aucun changement de cible, réserve fermée, aucune donnée par cas publiée.
