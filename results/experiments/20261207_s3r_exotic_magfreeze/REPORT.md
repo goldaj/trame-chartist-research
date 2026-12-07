@@ -1,0 +1,7 @@
+# H1-407 MAGFREEZE — le nowcast archivé n'est pas le premier paquet
+
+[Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/magfreeze_h1.py) · [Agrégats](metrics.json)
+
+Exemple de capteur exogène pour **contrôle négatif**, pas d'hypothèse de causalité solaire sur BTC. Les [deux séries GFZ](https://doi.org/10.5880/Kp.0001), archivées en [WDC fixe](https://datapub.gfz.de/download/10.5880.Kp.0001/kp_index_data_description_20210311.pdf#page=3), couvrent les **2 920 plages de trois heures en 2019** sans trou. Le nowcast archivé diffère du définitif sur **904 plages (31,0 %)**, avec un écart maximal de 2/3 d'unité. À Kp≥5, 18 plages communes, 2 nowcast seulement, 3 définitif seulement. Ce n'est pas une série indépendante du calendrier et aucune qualification ne transforme ces plages en observations BTC.
+
+Selon la [description de production](https://doi.org/10.1029/2020SW002641), le nowcast précoce est révisé en cours de période et les données de l'archive sont figées lors de la mise à jour mensuelle, généralement la semaine suivante. Un futur test devra employer une horloge d'archive documentée ou déclarer explicitement un retard de simulation, hors protocole de prévision opérationnelle. Aucun fit ni réserve ouverte. Deux requêtes bornées à 32 Kio, empreintes et agrégats reproduits ; données de GFZ sous CC BY 4.0, crédit Matzka et al., DOI ci-dessus. Reproduction : mettre `Kp_now2019.wdc` et `Kp_def2019.wdc` dans `exotic407/private/` sous `now.wdc` et `def.wdc`, puis `python research/token_grammar/magfreeze_h1.py exotic407/metrics.json`.
