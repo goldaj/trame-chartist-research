@@ -711,6 +711,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [410 MARGINPAIR](experiments/20261207_s3r_exotic_marginpair/REPORT.md) : charnière par paires 55,266 %, sous la charnière individuelle, Ridge et CUT.
 - [411 ECBCLOCK](experiments/20261207_s3r_exotic_ecbclock/REPORT.md) : les quatre métadonnées BCE donnent la date mais pas l'heure, aucun fit.
 - [412 FACTORTOKEN](experiments/20261207_s3r_exotic_factortoken/REPORT.md) : token factorisé, 55,684 % avec liaisons contre 55,714 % CUT ; 55,735 % brut sans liaison.
+- [413 TYPECHECK](experiments/20261207_s3r_exotic_typecheck/REPORT.md) : substitution et détection de fermeture antidatée sur deux fixtures, pas de score marché.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
