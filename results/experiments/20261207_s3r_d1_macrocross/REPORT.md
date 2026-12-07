@@ -1,0 +1,7 @@
+# D1-141 MACROCROSS : croiser dollar et volatilité ne bat pas TWIN
+
+**53,05 %** contre **54,52 %** (−1,47 point ; intervalle apparié [−2,63 ; −0,45] points). Sans interactions dollar–VIX : 53,44 %. VIX retardé de cinq séances : 52,94 %. Le Brier monte à 0,248287 contre 0,247736. Les interactions n'aident pas la direction dans cet encodage.
+
+737 dates strictement communes au [dollar large de la Fed](https://fred.stlouisfed.org/series/DTWEXBGS) et au [VIX de Cboe](https://www.cboe.com/tradable_products/vix/vix_historical_data/) ; sur 1 826 clôtures cibles 2017–21, 1 063 fenêtres éligibles, 945 ajustables, 108 décisions changent (5,92 % de masse équilibrée), six mois ajustables sur 31 dépassent TWIN. La convention D+10 est prudente sans établir un historique exact des publications. Le résultat ne généralise pas à d'autres actifs ni horizons.
+
+[Protocole avant score](../../../research/s3r_d1/PROTOCOL_141_MACROCROSS.md) · [Code](../../../research/s3r_d1/macrocross_d1_141.py) · [Agrégats et empreintes](metrics.json). Deux exécutions identiques, jointure et causalité OK. Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_d1.macrocross_d1_141 --out daily141`. Réserves 2022–26 intactes.
