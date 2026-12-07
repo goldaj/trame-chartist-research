@@ -213,6 +213,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [208 SLIDECODE](experiments/20261207_s3r_d1_slidecode/REPORT.md) : rang à la même heure 52,419 %, sous TWIN et les témoins.
 - [209 CARRYSHAPE](experiments/20261207_s3r_d1_carryshape/REPORT.md) : comparaison détendancée par rangs 53,834 %, sous TWIN.
 - [210 FIATWEATHER](experiments/20261207_s3r_d1_fiatweather/REPORT.md) : interaction USD/EUR 53,071 %, sous TWIN.
+- [211 BULKTAIL](experiments/20261207_s3r_d1_bulktail/REPORT.md) : poids des grands mouvements en TRAIN, 54,241 %, sous TWIN.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
