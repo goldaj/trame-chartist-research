@@ -740,6 +740,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [425 REPOQ4](experiments/20261207_s3r_exotic_repoq4/REPORT.md) : 62 ON RRP en T4, décalage d’heure UTC et termes 1–4 jours, pas de score.
 - [426 REENTRY](experiments/20261207_s3r_exotic_reentry/REPORT.md) : excursions minute dans un couloir horaire, 55,704 % contre CUT 55,714 %.
 - [427 REENTRYORDER](experiments/20261207_s3r_exotic_reentryorder/REPORT.md) : durées appariées, vrai ordre 55,697 % contre 55,674 % désordonné, aucun gain établi.
+- [428 RRPVINTAGE](experiments/20261207_s3r_exotic_rrpvintage/REPORT.md) : route ALFRED tronquée ; une date demandée 2021 renvoie un en-tête 2026. Aucun score.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
