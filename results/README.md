@@ -194,6 +194,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [189 TOLLGATE](experiments/20261207_s3r_d1_tollgate/REPORT.md) : frais réseau sur volume Bitstamp, 53,01 % contre 54,52 % TWIN.
 - [190 FEEDBACK](experiments/20261207_s3r_d1_feedback/REPORT.md) : historique des erreurs TWIN, 53,95 % contre 54,52 %, aucun gain établi.
 - [191 COUNTERLEG](experiments/20261207_s3r_d1_counterleg/REPORT.md) : ETH/USD implicite, 54,470 % contre 54,521 % TWIN ; trois bascules.
+- [192 FOOTCLOCK19B](experiments/20261207_s3r_d1_footclock19b/REPORT.md) : 26/27 éditions CFTC appariées au S2 2019, 51/52 sur l'année ; aucun score.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
