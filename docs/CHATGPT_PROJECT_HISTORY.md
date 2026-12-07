@@ -1,5 +1,9 @@
 # Journal de projet TRAME
 
+## 7 décembre 2026 · Cinq découpages et lecture des sous-bougies
+
+À la demande du propriétaire, essai de cinq familles autonomes changeant à la fois les frontières du motif et son décodeur, avec témoins périodiques et retardés. Une sixième expérience examine la géométrie à l'intérieur de la bougie. Les deux exécutions de chaque expérience, les scores indépendants et les tests synthétiques ont été vérifiés. [Résultats](../results/experiments/20261207_boundary_grammars/REPORT.md) · [Sous-bougies](../results/experiments/20261207_boundary_grammars_intrabar/REPORT.md)
+
 Le journal du 24–30 octobre est conservé [sans réécriture](archive/2026-10/CHATGPT_PROJECT_HISTORY.md). Pour les consignes actuelles, lire [AGENTS.md](../AGENTS.md).
 
 ## 29 novembre 2026 — consolidation et maintenance

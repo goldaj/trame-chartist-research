@@ -1,5 +1,9 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre 2026 · Cinq découpages et lecture des sous-bougies
+
+Sur 43 800 prévisions H+1, appliquer les ruptures de couloir à leur date gagne 0,827 point sur les mêmes frontières retardées de 31 heures (borne corrigée +0,221). Score des couloirs seuls 54,702 %, combinés avec leur lecture à cinq minutes 55,065 %, contre CUT 55,714 %. À J+1, moyenne des cinq grammaires 53,241 % sur 1 826 origines, contre TWIN additif 54,521 %. Les cinq modèles autonomes et le transfert d'échelle restent exploratoires. [Cinq grammaires](../results/experiments/20261207_boundary_grammars/REPORT.md) · [Sous-bougies](../results/experiments/20261207_boundary_grammars_intrabar/REPORT.md)
+
 ## 7 décembre, 18 h 35 : première grille frontières × modèles
 
 - 374 cycles H1 et 293 D1, soit 667 cycles numérotés et audits. [TWOPULSE](../results/experiments/20261207_s3r_exotic_twopulse/REPORT.md) : Bayes adaptatif 52,618 %, fixe apparié 53,444 %, CUT 55,714 %. TWIN D1 54,521 %, cibles non confirmées.

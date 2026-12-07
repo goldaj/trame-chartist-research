@@ -1,5 +1,10 @@
 # Analyses et preuves expérimentales
 
+## Grammaires indépendantes et frontières de motifs
+
+- [Cinq découpages, H+1 et J+1](experiments/20261207_boundary_grammars/REPORT.md), couloirs, phrases de surprise, horloges, fils non contigus et régimes appris. Contrôle de durée par des frontières retardées.
+- [Géométrie intrabougie](experiments/20261207_boundary_grammars_intrabar/REPORT.md), lecture des trajectoires en cinq minutes et en heures, testée avec une couverture complète aux deux horizons.
+
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1

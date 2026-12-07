@@ -1,5 +1,9 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre 2026 · Cinq découpages et lecture des sous-bougies
+
+Conserver le contraste de synchronisation des couloirs horaires (+0,827 point face au retard) comme hypothèse pour une réplication sur une cohorte indépendante à définir. Les sous-bougies ont déjà été testées, avec 100 % de couverture sur les deux horizons. Le modèle à deux échelles n'a franchi le seuil de qualification à aucun horizon. Les comparaisons de géométrie à venir doivent distinguer un gain de synchronisation d'un gain sur CUT. [Résultats](../results/experiments/20261207_boundary_grammars/REPORT.md) · [Transfert d'échelle](../results/experiments/20261207_boundary_grammars_intrabar/REPORT.md)
+
 ## 7 décembre, 18 h 35 : frontières, grammaires et types de modèles
 
 - [Laboratoire segmentation](../research/token_grammar/SEGMENTATION_LAB_20261207.md) : construire un pilote distinct après TWOPULSE (double horloge semi-markovienne ou parseur d'arbre causal), pas une variation de seuil rechoisie. Isoler découpage et décodeur avec bras appariés, segments ouverts sans fuite et cible fixe.
