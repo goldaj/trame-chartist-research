@@ -481,6 +481,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [292 BOOKRECOVER](experiments/20261207_s3r_exotic_bookrecover/REPORT.md) : le replay reste invalide cinq minutes après le croisement, faute d’un snapshot frais ; pas de fit.
 - [293 SPIDERSILK](experiments/20261207_s3r_exotic_spidersilk/REPORT.md) : 55,671 % contre CUT 55,714 % ; 87 décisions changées, pas de gain qualifié.
 - [294 ENVELOPE](experiments/20261207_s3r_exotic_envelope/REPORT.md) : 55,653 % contre 55,714 % CUT, 273 changements ; pas de gain.
+- [295 COUNTERVOICE](experiments/20261207_s3r_exotic_countervoice/REPORT.md) : interaction entre prix et flux initiateur, 55,640 % contre 55,714 % CUT ; 551 décisions changées.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
