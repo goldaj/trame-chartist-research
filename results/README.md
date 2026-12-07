@@ -308,6 +308,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [206 SLIPKNOT](experiments/20261207_s3r_exotic_slipknot/REPORT.md) : le dénouement des écarts entre places donne 55,673 % contre 55,714 % pour CUT.
 - [207 PARALLAX](experiments/20261207_s3r_exotic_parallax/REPORT.md) : supervision auxiliaire H3 ; modèles compact 55,302 % et large 55,238 %, sous CUT 55,714 %.
 - [208 FRICTIONGATE](experiments/20261207_s3r_exotic_frictiongate/REPORT.md) : le couplage relatif prix–volume donne 55,659 % contre 55,714 % pour CUT.
+- [209 HARMONIC](experiments/20261207_s3r_exotic_harmonic/REPORT.md) : le tempo entre accents donne 55,612 % contre 55,714 % pour CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
