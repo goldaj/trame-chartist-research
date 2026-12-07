@@ -320,6 +320,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [212 BACKPRESSURE](experiments/20261207_s3r_exotic_backpressure/REPORT.md) : les séries de désaccords prix–flux donnent 55,679 % contre 55,714 % pour CUT.
 - [213 GLYPHMATCH](experiments/20261207_s3r_exotic_glyphmatch/REPORT.md) : le dictionnaire symétrique donne 55,564 % contre 55,714 % pour CUT.
 - [214 FRACTURE](experiments/20261207_s3r_exotic_fracture/REPORT.md) : le volume à la rupture de prix donne 55,686 % contre 55,714 % pour CUT.
+- [215 CALENDARFOLD](experiments/20261207_s3r_exotic_calendarfold/REPORT.md) : le contexte de bord du mois UTC donne 55,645 % contre 55,714 % pour CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
