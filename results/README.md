@@ -304,6 +304,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [294 DIAPHRASE](experiments/20261207_s3r_d1_diaphrase/REPORT.md) : deux frontières adaptatives, mélange 51,055 % et Ridge 50,927 %, sans gain sur TWIN 54,521 %.
 - [295 BRANCHE](experiments/20261207_s3r_d1_branche/REPORT.md) : arbre adaptatif non bayésien 49,987 % par analogie et 50,376 % Ridge, TWIN 54,521 %.
 - [296 M2SEAM](experiments/20261207_s3r_d1_m2seam/REPORT.md) : M2 de janvier 2021 déjà publié dans l’édition hebdomadaire ; ne pas compter la parution mensuelle comme nouveau choc. Pas de fit.
+- [297 M2CALENDAR](experiments/20261207_s3r_d1_m2calendar/REPORT.md) : index statique sans dates historiques ; calendrier chargé par releaseDates.json, aucun fit.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
