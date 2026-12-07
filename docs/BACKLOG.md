@@ -1,5 +1,11 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 11 h 37 : distinguer exécutions, profondeur et disponibilité
+
+- [PRINTTAPE](../results/experiments/20261207_s3r_exotic_printtape/REPORT.md) qualifie une journée spot de 2019. Tester le recoupement OHLCV avant d’étendre avec un petit calendrier fixé de jours pré-2022, quotas et tailles bornés. Mesurer taille des lots, nombre d’impressions et proportions signées ; conserver horloge exchange seulement et témoins de délais. Une journée ne suffit pas pour entraîner ; le flux de transactions n'est pas un carnet.
+- Veiller à ce que les témoins cassent le mécanisme de l'expérience et pas seulement sa notation : [PHASEKEY](../results/experiments/20261207_s3r_d1_phasekey/REPORT.md) résout l'alias de rotation globale ; [PRISMFIELD](../results/experiments/20261207_s3r_exotic_prismfield/REPORT.md) utilise au contraire un alias volontaire pour contrôler la fausse largeur.
+- Écarter les archives de carnet massives et les agrégats de latence dont la disponibilité n'est pas prouvée. En D1, les votes récents n'ajoutent pas de signal ; privilégier des capteurs aux erreurs différentes. Aucun accès aux réserves ni réglage sur elles.
+
 ## 7 décembre, 10 h 37 : couverture du carnet et priorité aux signaux indépendants
 
 - Carnet : privilégier la qualification métrique de l'API replay publique plutôt qu'un deuxième essai du CSV. Une reconstruction peut perdre son état au milieu d'une minute ; avant un fit, estimer trous et réinitialisations sur des dates fixées, avec les temps de réception, sans republier données brutes ni extrapoler. Aucun contournement de refus ni source payante.
