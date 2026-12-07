@@ -1,0 +1,3 @@
+# D1-321 REPOSPAN — couverture des quantiles de pensions depuis le lancement
+
+Un seul GET officiel NY Fed, SOFR du 2018-04-02 au 2021-12-29 (dates de valeur), ≤512 Kio, pas de suivi ni de relance. Vérifier dates uniques, calendrier de jours de semaine, quantiles ordonnés et volumes positifs ; rapprocher les six valeurs (aucune tolérance de différence sur champs normalisés) de H1-404. Rapporter nombre par année, compte des cas révisés signalés et quantiles de déséquilibre d'ailes, sans taux par date. Le calendrier de valeur extrait ne certifie pas une heure ou une date effective de publication ni l'absence de révisions. Aucune hypothèse de disponibilité dans un modèle, aucun fit, aucun prix BTC ou réserve. Fixtures et deux relectures CPU.
