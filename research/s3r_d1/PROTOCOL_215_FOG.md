@@ -1,0 +1,5 @@
+# D1-215 — FOG
+
+Comparer trois mémoires de calibration pour savoir si les anciens régimes de marché diluent l'information utile. Même trois marges courantes bornées (×10, ±1) de TWIN/Daily/Compass, même retrait .5, ridge .1, même seuil et cible. Bras principal : pondération des résidus TRAIN par demi-vie temporelle de 180 jours, ancrée à la dernière cible TRAIN admissible, sans modifier la mesure test. Témoins : historique croissant uniforme, et fenêtre dure des 365 derniers jours civils TRAIN (par rapport à la même dernière date), TWIN gelé. Centre et échelle calculés avec tout le TRAIN non pondéré pour garder la normalisation commune. Tous bras conservent TWIN tant que la fenêtre dure n'a pas 90 jours éligibles.
+
+Évaluation mensuelle sur 1 826 clôtures 2017–21 ; embargo de 20 jours, Brier, BA, changements, bootstrap mensuel apparié, borne corrigée positive contre les trois contrôles et au moins 80 % des mois actifs devant chacun. Contrôler les poids à 180 jours, l'équivalence du témoin uniforme et la perturbation des labels test. Rejouer deux fois. Cache uniquement, réserves intactes et aucun ordre.
