@@ -1,0 +1,3 @@
+# H1-339 TAPELOT15 — 18 avril 2019 uniquement
+
+Premier jour non traité du calendrier après le 21 mars, partition TRAIN, référence H1 Binance SHA-256 `d37e1150e8f4556a22cb2ed98d9b6eefe7b5df3be9f06587e273baea2bbf960e`. Revue préventive H1-334 déjà effectuée ; 94,87 MiB après H1-337. Laisser les limites 8 MiB par date et 192 supplémentaires. Un CHECKSUM et un ZIP, sans redirection, réessai ni substitution. Contrôler SHA-256, continuité et neuf champs des 24 heures ; rapport descriptif des rafales et du témoin de permutation intra-minute. Deux relectures identiques. Refaire le bilan de couverture si le coût réel dépasse le point de revue de 96. Pas de score, fit, cible, réserve, ou publication des transactions brutes.
