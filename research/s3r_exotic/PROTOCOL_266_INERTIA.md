@@ -1,0 +1,5 @@
+# H1-266 INERTIA — pénaliser une correction qui s'affole
+
+Reprendre exactement cinq marges/interactions H1-262. Pour apprendre la correction résiduelle x·w de CUT, ajouter à la perte quadratique ordinaire une pénalité .25 × moyenne des carrés de (x_t−x_{t−1h})·w, uniquement sur paires exactes dans TRAIN standardisé. Aucun lissage en test ni pénalité sur le score CUT en tant que tel. Témoins : même coefficient mais différences à 24 heures et même régression sans pénalité temporelle ; CUT seul. Tous conservent ridge .1, facteur .5 et seuil CUT. Hypothèse : une correction insensible aux variations horaires non persistantes généralise mieux. Ce n'est pas une façon de changer la cible.
+
+43 800 origines H1 Bitstamp 2017–21, overlay mensuel minimum 720 TRAIN, embargo 20 heures. Contrôler les paires exactes, invariance aux labels TEST et équivalence sans pénalité. Exactitude équilibrée, Brier et bascules ; 2 000 tirages mensuels appariés seed 20261206, correction à trois témoins 5 % et 80 % des mois pour avancer. Deux passages identiques, aucune année réservée ni données par cas publiées.
