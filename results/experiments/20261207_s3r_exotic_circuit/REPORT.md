@@ -1,0 +1,11 @@
+# H1-200 CIRCUIT : le 200e cycle audite les choix, pas seulement les scores
+
+Sur **163 archives H1 compatibles** parmi les cycles 1–199, 1 131 vecteurs (témoins inclus) se ramènent à **617 suites de décisions distinctes** et 622 vecteurs de probabilités. Elles partagent les mêmes 43 800 origines Bitstamp 2017–21 ; ce ne sont donc pas des preuves indépendantes. Les 36 cycles absents ou non comparables sont listés dans les agrégats.
+
+- **412 sur 617** changent trop peu de décisions pour combler les **4,29 points** séparant CUT des 60 %, même avant de regarder si elles sont bien changées. La masse médiane des changements est **2,36 %**.
+- Parmi les **205** variantes qui changent au moins ces 4,29 points, seulement **95** changent assez d'**erreurs** de CUT pour atteindre 60 % avec un oracle qui corrigerait les erreurs et interdirait toute nouvelle erreur. Aucune variante réelle n'approche ce scénario.
+- En laissant l'oracle choisir parmi **toutes** les variantes à chaque heure avec la réponse correcte déjà en main, la borne monte à **99,29 %**. Ce plafond artificiel illustre surtout qu'une grande collection de réponses contradictoires rend presque toujours les deux réponses disponibles. Ce n'est pas un modèle et ne justifie pas un vote ni un arbitre.
+
+Le meilleur score brut, **55,788 %** pour le témoin de marge de H1-189, devance CUT (**55,714 %**) de 0,073 point, mais la borne simultanée de son gain est −0,98 point. Aucune variante ne bat CUT avec correction sur la direction ni sur le Brier. L'enveloppe haute descriptive du meilleur score de la famille auditée est 56,72 % ; ce n'est pas une borne pour d'autres données ou des modèles futurs. Les 60 % ne sont pas atteints ; priorité aux informations nouvelles qui distinguent erreurs et bonnes décisions, pas à l'empilement de variantes sur les mêmes heures.
+
+[Protocole avant score](../../../research/s3r_exotic/PROTOCOL_200_CIRCUIT.md) · [Code](../../../research/s3r_exotic/circuit.py) · [Agrégats et empreintes](metrics.json). Fixtures et second calcul identique. Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_exotic.circuit --out exotic200`. Réserves 2022–26 intactes.
