@@ -210,6 +210,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [205 ERRORCARRY](experiments/20261207_s3r_d1_errorcarry/REPORT.md) : 53,851 %, mémoire d'arrondi sans gain.
 - [206 CALNET](experiments/20261207_s3r_d1_calnet/REPORT.md) : 160 paramètres, 120 étapes à 53,285 % ; aucun des quatre bras ne bat TWIN.
 - [207 SCALEECHO](experiments/20261207_s3r_d1_scaleecho/REPORT.md) : 53,860 %, sous TWIN, au score du témoin d'amplitude.
+- [208 SLIDECODE](experiments/20261207_s3r_d1_slidecode/REPORT.md) : rang à la même heure 52,419 %, sous TWIN et les témoins.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
