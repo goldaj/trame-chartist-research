@@ -1,0 +1,5 @@
+# D1-184 LADDER — l'escalier caché parmi les clôtures
+
+À l'origine UTC, dans les clôtures horaires du jour fini, chercher la plus longue sous-suite strictement croissante et la plus longue décroissante en autorisant à ignorer des observations, sans jamais réordonner les points. Calculer leurs longueurs divisées par la longueur de la fenêtre sur la journée entière et sur chaque demi-journée, six champs. Ne pas traiter les ex aequo comme stricts. Hypothèse : une progression interrompue peut survivre aux contre-mouvements, au-delà de la simple fréquence des hausses ou des baisses. Témoins : fréquence des hausses/baisses adjacentes aux trois échelles et rotation de trois positions des dix points intérieurs de chacune des demi-journées (préserve extrémités et valeurs), ainsi que TWIN seul.
+
+Standard D1-177, 1 826 dates UTC Bitstamp 2017–21, ridge annuel expansif, embargo 20 jours, mêmes y/t/prior/TWIN. Fixtures montée stricte, plateau, rangs intermittents, futur et unité. BA, Brier, bascules, bootstrap par mois apparié seed 20261206, 2 000, borne corrigée pour trois témoins à 5 % et 4/5 années gagnées. Deux passes, pas de réserves ni sortie par cas publiée.
