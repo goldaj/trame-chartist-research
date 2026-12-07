@@ -310,6 +310,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [207 PARALLAX](experiments/20261207_s3r_exotic_parallax/REPORT.md) : supervision auxiliaire H3 ; modèles compact 55,302 % et large 55,238 %, sous CUT 55,714 %.
 - [208 FRICTIONGATE](experiments/20261207_s3r_exotic_frictiongate/REPORT.md) : le couplage relatif prix–volume donne 55,659 % contre 55,714 % pour CUT.
 - [209 HARMONIC](experiments/20261207_s3r_exotic_harmonic/REPORT.md) : le tempo entre accents donne 55,612 % contre 55,714 % pour CUT.
+- [210 LIMEN](experiments/20261207_s3r_exotic_limen/REPORT.md) : le flux Binance reconnaît 240 erreurs mais dégrade 238 réponses ; 55,722 % contre 55,714 % sans gain établi.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
