@@ -1,0 +1,7 @@
+# H1-198 SURVIVAL : l'ancienneté relative du régime ne bat pas CUT
+
+**55,573 %** contre **55,714 %** (−0,141 point ; IC apparié [−0,256 ; −0,028] point). Séparer le côté et la durée donne 55,700 % ; déplacer les signes antérieurs sans changer celui d'aujourd'hui donne 55,644 %. Les Brier du candidat et de CUT sont presque égaux (0,245640 et 0,245642). L'ordre temporel combiné au côté n'apporte pas de gain dans cette forme.
+
+43 800 origines horaires Bitstamp, 42 384 ajustables ; 871 décisions changent (masse pondérée 1,99 %). 17 des 58 mois ajustables battent CUT, 23 le témoin séparé, 24 le témoin rotatif. Les 60 % ne sont pas atteints ; même en corrigeant parfaitement ces 871 choix, le plafond sur les mêmes décisions modifiables serait 57,70 %. La médiane est calculée en log-prix (milieu géométrique des deux valeurs centrales), sans arrondi avant l'écart ; l'arrondi s'applique ensuite. La conclusion ne vaut pas pour toutes les définitions de régime ou tous les modèles.
+
+[Protocole avant score](../../../research/s3r_exotic/PROTOCOL_198_SURVIVAL.md) · [Code](../../../research/s3r_exotic/survival.py) · [Agrégats et empreintes](metrics.json). Deux exécutions identiques, fixtures causalité et trous OK. Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_exotic.survival --out exotic198`. Réserves 2022–26 intactes.
