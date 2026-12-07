@@ -240,6 +240,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [235 AMPHEAD](experiments/20261207_s3r_d1_amphead/REPORT.md) : amplitude auxiliaire sans changement contre les deux témoins réseau, 54,328 % contre TWIN 54,521 %.
 - [236 ISOBARS](experiments/20261207_s3r_d1_isobars/REPORT.md) : quatre tranches d’activité égale à 54,224 % contre TWIN 54,521 %, 44 décisions changées.
 - [237 COASTLINE](experiments/20261207_s3r_d1_coastline/REPORT.md) : franchir les quartiles de la veille donne 53,046 % contre 54,521 % TWIN, 166 changements.
+- [238 NESTEDKITE](experiments/20261207_s3r_d1_nestedkite/REPORT.md) : 64 triplets à 54,360 % contre 16 paires à 54,063 % et TWIN 54,521 % ; trois changements.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
