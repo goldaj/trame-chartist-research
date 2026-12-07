@@ -1,0 +1,143 @@
+{
+  "annual": {
+    "2017": {
+      "additive": 0.555066010711172,
+      "coverage": [
+        56,
+        56
+      ],
+      "fedday": 0.5495391705069124,
+      "inverted": 0.5460051064889775,
+      "shifted": 0.5605928509154317
+    },
+    "2018": {
+      "additive": 0.4991741741741742,
+      "coverage": [
+        56,
+        53
+      ],
+      "fedday": 0.501951951951952,
+      "inverted": 0.4966966966966967,
+      "shifted": 0.49654654654654656
+    },
+    "2019": {
+      "additive": 0.5250030051688905,
+      "coverage": [
+        56,
+        59
+      ],
+      "fedday": 0.5273320110590215,
+      "inverted": 0.5333122971510998,
+      "shifted": 0.5057248467363866
+    },
+    "2020": {
+      "additive": 0.5665188809050603,
+      "coverage": [
+        49,
+        49
+      ],
+      "fedday": 0.570402079192784,
+      "inverted": 0.5706008255618407,
+      "shifted": 0.5736278856443968
+    },
+    "2021": {
+      "additive": 0.5569759057862165,
+      "coverage": [
+        56,
+        56
+      ],
+      "fedday": 0.5541669170221715,
+      "inverted": 0.5492248993570871,
+      "shifted": 0.5486841314666826
+    }
+  },
+  "calendar_count": 39,
+  "calendar_sha256": "23fde3f993bfb0a405cd42c2dc515044cc33869ca65c740755705f44c12ed0a3",
+  "frozen_twin": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "implementation_sha256": "dbf3571192fc30c3db86247ab3778edc8c2387b37ff40cc9334931520ce6e62b",
+  "n_control": 273,
+  "n_covered": 273,
+  "numpy": "2.3.5",
+  "pooled": {
+    "absolute_delta_bound": 0.02076462375206506,
+    "n": 1826,
+    "n_changed": 38,
+    "paired_month": {
+      "additive": {
+        "ci95": [
+          -0.005943297647157381,
+          0.006744488559048105
+        ],
+        "delta": 0.0004259843194327484,
+        "lower_corrected": -0.006537666676189195
+      },
+      "inverted": {
+        "ci95": [
+          -0.006804179550908579,
+          0.010272667034600171
+        ],
+        "delta": 0.001951925316380887,
+        "lower_corrected": -0.007733990313302321
+      },
+      "shifted": {
+        "ci95": [
+          -0.0069109826743880744,
+          0.013731540944438056
+        ],
+        "delta": 0.00440887736840645,
+        "lower_corrected": -0.008007023244780618
+      }
+    },
+    "passes": false,
+    "scores": {
+      "additive": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "ci95": [
+          0.5239294028203714,
+          0.565561694246448
+        ]
+      },
+      "fedday": {
+        "ba": 0.5456316092432564,
+        "brier": 0.24771576657240832,
+        "ci95": [
+          0.5246096386656124,
+          0.5643347710926793
+        ]
+      },
+      "inverted": {
+        "ba": 0.5436796839268755,
+        "brier": 0.24780345482591612,
+        "ci95": [
+          0.5230686799676398,
+          0.563523662264502
+        ]
+      },
+      "shifted": {
+        "ba": 0.5412227318748499,
+        "brier": 0.24766483040836962,
+        "ci95": [
+          0.5194724210097355,
+          0.5615112704990649
+        ]
+      }
+    },
+    "years_positive": {
+      "additive": 3,
+      "inverted": 3,
+      "shifted": 3
+    }
+  },
+  "predictions_content_sha256": "121bb27c6a76cb6907e02ed5b927b735043db18ba3dd04bd3c4f08e57e65556b",
+  "protocol": "ef57ef8ccb0496d54add099d406863628a740e8a",
+  "source_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "sources": [
+    "https://www.federalreserve.gov/monetarypolicy/fomchistorical2017.htm",
+    "https://www.federalreserve.gov/monetarypolicy/fomchistorical2018.htm",
+    "https://www.federalreserve.gov/monetarypolicy/fomchistorical2019.htm",
+    "https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm",
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "https://www.federalreserve.gov/econres/feds/files/2025048pap.pdf"
+  ]
+}
