@@ -1,0 +1,3 @@
+# D1-317 ATTENTIONBILING — vérifier les vues françaises sur toute la fenêtre
+
+Deux appels séquentiels à Wikimedia Analytics, projet FR, Bitcoin et Or, du 1er décembre 2016 au 29 décembre 2021 inclus, ≤512 Kio par réponse, pas de suivi ni de relance. Vérifier dates entières contiguës, titres, agent user et all-access ; les mêmes 14 jours du pilote D1-316 doivent concorder exactement. Réutiliser les deux séries EN de H1-400 déjà en cache et épinglées ; comparer le ratio de ratios par quantiles et proportions de directions quotidiennes discordantes, sans publier de jour individuel. Deux relectures CPU, aucune série de marché ni réserve lue. Un contraste persistant entre langues n'est pas un indice de prévision, ni un horodatage de publication.
