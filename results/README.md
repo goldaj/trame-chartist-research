@@ -685,6 +685,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [397 WEEKHEDGE](experiments/20261207_s3r_exotic_weekhedge/REPORT.md) : pertes récentes 55,675 % comme moyenne uniforme, CUT 55,714 %.
 - [398 VOTELIMIT](experiments/20261207_s3r_exotic_votelimit/REPORT.md) : sélection parfaite parmi CUT et sept choix binaires plafonnée à 57,753 %, pas un score prédit.
 - [399 ATTENTIONPAIR](experiments/20261207_s3r_exotic_attentionpair/REPORT.md) : 14 jours appariés de vues publiques Bitcoin et Gold, aucune prévision.
+- [400 ATTENTIONTAPE](experiments/20261207_s3r_exotic_attentiontape/REPORT.md) : 1 855 jours de vues appariés, heure de disponibilité et pouvoir prédictif non établis.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
