@@ -357,6 +357,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [347 DUALDICT](experiments/20261207_s3r_d1_dualdict/REPORT.md) : dictionnaire prix-volume 54,393 % contre TWIN 54,521 %, aucun gain établi.
 - [348 FIXEDSHARE](experiments/20261207_s3r_d1_fixedshare/REPORT.md) : pondération continue 54,038 %, TWIN 54,521 %, Brier nominalement meilleur.
 - [349 FEDSHEETCAL](experiments/20261207_s3r_d1_fedsheetcal/REPORT.md) : 261 éditions du bilan Fed 2017–21, dont sept hors jeudi ; aucun score.
+- [350 LETTERGAP](experiments/20261207_s3r_d1_lettergap/REPORT.md) : lettre suivante 24,02 % contre 21,41 %, direction 53,546 % contre TWIN 54,521 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
