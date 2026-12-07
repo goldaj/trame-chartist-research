@@ -1,5 +1,10 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 19 h 02 : 379 cycles horaires et 299 quotidiens
+
+- 678 cycles numérotés et audits. [Fusion H1](../results/experiments/20261207_s3r_exotic_wholefusion/REPORT.md) : 22 sorties de sept familles, interaction 55,650 %, CUT 55,714 %. [Fusion D1](../results/experiments/20261207_s3r_d1_wholefusion/REPORT.md) : 23 sorties, moyenne à parts égales 54,054 %, interactions 52,080 %, TWIN 54,521 %. Pas de gain établi ou de réserve ouverte.
+- [CHRONOGATE H1](../results/experiments/20261207_s3r_exotic_chronogate/REPORT.md) : +0,705 point contre son témoin fixe mais 52,986 % absolu. [BRANCHE D1](../results/experiments/20261207_s3r_d1_branche/REPORT.md) : l'analogie via motifs d'arbres ne dépasse pas TWIN. Nouveaux découpages, autres modèles et macro en parallèle.
+
 ## 7 décembre 2026 · Cinq découpages et lecture des sous-bougies
 
 Sur 43 800 prévisions H+1, appliquer les ruptures de couloir à leur date gagne 0,827 point sur les mêmes frontières retardées de 31 heures (borne corrigée +0,221). Score des couloirs seuls 54,702 %, combinés avec leur lecture à cinq minutes 55,065 %, contre CUT 55,714 %. À J+1, moyenne des cinq grammaires 53,241 % sur 1 826 origines, contre TWIN additif 54,521 %. Les cinq modèles autonomes et le transfert d'échelle restent exploratoires. [Cinq grammaires](../results/experiments/20261207_boundary_grammars/REPORT.md) · [Sous-bougies](../results/experiments/20261207_boundary_grammars_intrabar/REPORT.md)
