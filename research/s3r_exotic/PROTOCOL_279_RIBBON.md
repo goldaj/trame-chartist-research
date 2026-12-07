@@ -1,0 +1,5 @@
+# H1-279 — RIBBON
+
+Hypothèse : comparer deux périodes à phase alignée donne un autre token qu'une domination sans ordre. Sur 32 clôtures H1 contiguës, scinder en deux moitiés de 16 puis en quatre blocs de quatre au sein de chaque moitié. Pour chaque bloc homologue, moyenne des quatre signes log-prix récent moins ancien à même position ; signe nul pour une différence à 1e-12 près. Contrôles quatre champs : les 16 comparaisons toutes paires (invariance à l'ordre dans chaque bloc), ou une rotation d'une place du bloc récent en conservant tous les niveaux. CUT inchangé. Fixture mêmes multiensembles mais domination alignée différente, échelle, trou, futur et labels test.
+
+Cache Bitstamp et CUT gelés 43 800 origines 2017–21 ; fit résiduel mensuel H1-278 (720 cas TRAIN, embargo 20 heures, ridge et mêmes seuils). BA, Brier, changements, bootstrap mensuel apparié, borne corrigée contre les trois contrôles et au moins 80 % des mois utilisables. Rejouer deux fois, sans accès aux réserves ni ordre.
