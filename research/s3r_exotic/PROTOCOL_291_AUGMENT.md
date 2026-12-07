@@ -1,0 +1,5 @@
+# H1-291 — AUGMENT
+
+Analogue à un motif rejoué à demi-tempo : comparer les quatre derniers rendements H1 à chacune de trois phrases plus anciennes de huit heures, transformées en quatre sommes de paires adjacentes. Partir de 32 rendements achevés ; les trois histoires sont les 24 plus anciennes et quatre heures séparent leur fin du motif final. Pour chaque comparaison, similarité cosinus et produit moyen des signes (six champs), zéro si motif plat. Témoins : sans dilatation en utilisant les quatre dernières heures de chaque ancien bloc, ou phrase lente lue à l'envers après agrégation. CUT gelé seul. Comparer les ordres dans une fixture à motifs identiques sous dilatation, mais distincts des témoins, puis futur, échelle, trou et labels.
+
+43 800 origines étanches 2017–21 ; fit résiduel mensuel H1-287, 720 TRAIN, embargo 20 heures, seuils communs. BA, Brier, changements, bootstrap mensuel apparié, borne corrigée contre les trois contrôles et au moins 80 % des mois utilisables. Rejouer deux fois, uniquement cache, sans ordre ni ouverture de réserve.
