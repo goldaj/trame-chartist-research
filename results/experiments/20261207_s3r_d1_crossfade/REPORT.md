@@ -1,0 +1,7 @@
+# D1-163 CROSSFADE : baisser le prix quand le volume joue fort ?
+
+Sur 1 826 clôtures cibles 2017–21 : **54,42 %** équilibré, contre **54,52 %** pour TWIN, écart -0,102 point (intervalle 95 % apparié mensuel [-0,260 ; 0,000]). Rotation 54,63 %, permutation 54,47 %. Brier 0,247731 contre 0,247736. 2 décisions modifiées (masse 0,10 %) ; 0/5 années au-dessus de TWIN. Aucun gain établi.
+
+L'équivalent sonore d'une compression latérale : forte activité fait mécaniquement baisser un gain, centré ensuite dans sa journée ; quatre blocs de six heures lisent les parts signées du mouvement à travers ce gain variable. Les témoins font coïncider exactement les mêmes valeurs ailleurs dans le jour, sans changer les prix. La fixture fait passer le signe de contribution de la même impulsion du négatif au positif en retardant le volume ; le gain constant neutralise le champ. Tests d'échelle des prix et volumes, futur, écart de calendrier, TWIN gelé et deux exécutions identiques octet pour octet. Prix et prévisions par date privés.
+
+[Protocole avant exécution](https://github.com/goldaj/trame-chartist-research/blob/d2f1a4b41fb96214b6e088a7c9d4d26c2fb249df/research/s3r_d1/PROTOCOL_163_CROSSFADE.md). Rejouer avec données Bitstamp et TWIN38 : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_d1.crossfade_d1_163 --out daily163`. Réserves 2022–26 fermées ; pas d'ordres ni extrapolation de rentabilité.
