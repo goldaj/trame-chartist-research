@@ -1,0 +1,5 @@
+# D1-202 — MESH
+
+Dans quatre groupes consécutifs de six heures du jour UTC déjà clos, comparer volume de l'heure × rendement de l'heure suivante et rendement de l'heure × volume de l'heure suivante, sommés sur cinq paires internes. Le token contient quatre différences, chacune divisée par somme des volumes × somme des amplitudes du bloc, zéro si produit nul. Asymétrie temporelle, pas causalité entre volume et prix. Contrôles de dimension égale : sommes plutôt que différences (symétrique) et volume tourné de deux places au sein du bloc (asymétrique, histogramme intact). TWIN sans ajout comme référence. Fixture réordonnant uniquement volume, vérification que témoins ne sont pas un simple changement de signe, échelle, trou, futur.
+
+Même TWIN, ridge, métrique, 20 jours d'embargo et bootstrap mensuel que D1-201 ; mêmes 1 826 clôtures 2017–21 ; deux calculs identiques. Gain si borne corrigée positive contre les trois contrôles et au moins 4/5 années devant chacun. Aucun téléchargement, réserve ni ordre.
