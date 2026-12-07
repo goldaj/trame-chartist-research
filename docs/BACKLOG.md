@@ -1,5 +1,11 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 14 h 30 : changer le mécanisme des prochains tests
+
+- Multi-échelle : [WICKCHOIR H1](../results/experiments/20261207_s3r_exotic_wickchoir/REPORT.md) et [D1](../results/experiments/20261207_s3r_d1_wickchoir/REPORT.md) n'ont pas battu les références. N'empile pas les mêmes produits : prochaine idée, tester en priorité un passage de régime entre échelles (conditionner, plutôt qu'additionner) sur les mêmes horloges closes et face à un témoin désaligné. Alterner avec les autres pistes.
+- H1 bande Binance : [audit](../results/experiments/20261207_s3r_exotic_tapereview/REPORT.md) effectué à 85,22 MiB, 16 jours TRAIN et 6 MONITOR. Une seule nouvelle date de l’ordre gelé, 17 janvier 2019, tient sous 96 MiB en pire cas ; refaire le point avant tout lot excédant la prochaine marge. Ne pas traiter novembre/décembre comme TRAIN.
+- D1 : [SIXTAPE](../results/experiments/20261207_s3r_d1_sixtape/REPORT.md) qualifie une fenêtre, pas une grammaire. Figer un petit calendrier apparié avant d’étendre sur Bitfinex ; pas de mélange des quotes, pas de fit sans couverture prévue.
+
 ## 7 décembre, 14 h 12 : multi-échelle en parallèle, pas en remplacement
 
 - H1 et D1 : alterner les familles exotiques et les sources indépendantes avec le chantier multi-échelle. [TRISCOPE H1](../results/experiments/20261207_s3r_exotic_triscope/REPORT.md) ne dépasse pas CUT de manière robuste ; [TRISCOPE D1](../results/experiments/20261207_s3r_d1_triscope/REPORT.md) est sous TWIN. Aucun changement de référence.
