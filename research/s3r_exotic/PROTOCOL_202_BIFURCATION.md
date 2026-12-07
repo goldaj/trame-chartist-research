@@ -1,0 +1,7 @@
+# H1-202 BIFURCATION : branches dominantes sur l'arbre de la courbe
+
+Hypothèse : la dominance orientée des mouvements entre les deux moitiés d'une fenêtre en arbre apporte un contexte différent de la seule activité. Ce n'est pas une nouvelle fréquence d'échantillonnage, ni un ajustement sur le prix futur.
+
+- 33 clôtures Bitstamp H1 exactes jusqu'à l'origine, 32 log-rendements arrondis à 12 décimales. Prendre les 32 derniers rendements et les découper chronologiquement en paires contiguës de deux blocs de largeur 2, 4 ou 8 heures. A/B sont les deux sommes (plus ancienne, plus récente). Par largeur, deux champs : moyenne de `sign(B)*(|B|-|A|)/(|A|+|B|)` séparément sur les paires A*B strictement négatif et strictement positif (paires neutres laissent zéro au numérateur ; dénominateur commun du nombre total de paires).
+- Témoins : sans orientation `sign(B)`, et même arbre avec permutation affine des rendements `(13*j+7) mod 32`. Avec CUT gelé, trois comparaisons. Fixtures sur la bifurcation, invariance de niveau, données futures et trous.
+- 43 800 origines H1 2017–21 ; overlay résiduel mensuel TRAIN seul et embargo 33 h, lambda 0,1, minimum 720 cas éligibles, écart-type plancher 1, demi-correction bornée et seuil inchangé. BA et Brier, différences et masse des décisions, 2 000 blocs mensuels appariés, borne basse unilatérale corrigée >0 et gain sur ≥80 % des mois ajustables face à chacun pour retenir la représentation. Double exécution exacte. Réserves 2022–26 intactes et pas d'ordres.
