@@ -1,0 +1,7 @@
+# H1-213 GLYPHMATCH : lire une phrase de prix dans son miroir
+
+Hypothèse : une même forme peut se répéter vers la hausse et vers la baisse. Apprendre un dictionnaire unique en orientant sa lecture peut augmenter le nombre d'occurrences utiles, mais l'asymétrie réelle des marchés peut contredire cette symétrie.
+
+- Sur 14 clôtures Bitstamp H1 exactes, 13 rendements log arrondis à 12 décimales ; quatre blocs de 3 h sur les 12 derniers. Chaque somme orientée, divisée par la somme des 12 amplitudes, devient symbole négatif/neutre/positif selon ±1/8 (neutre si égalité). Orientation du candidat = signe du dernier rendement, +1 si nul. Clé parmi 81, même place d'un motif et de son miroir ; le résidu TRAIN est orienté du même côté, et la correction à l'inférence revient au côté original. Témoin non orienté, et témoin aligné sur l'avant-dernière heure. CUT gelé.
+- Pour chaque mois, calculer la moyenne lissée du résidu par case sur TRAIN seulement (au moins 720 cas éligibles, embargo de 20 h) ; somme / (nombre+20), exiger 24 observations d'une case avant d'appliquer la demi-correction bornée, pas de changement du seuil ni abstention. Mesurer aussi la couverture de correction et les décisions qui changent.
+- 43 800 origines H1 2017–21 ; BA/Brier et masse des décisions, 2 000 blocs mensuels appariés ; borne basse unilatérale corrigée >0 et gain sur ≥80 % des mois ajustables face aux trois témoins pour attribution. Fixtures d'inversion, échelle, trous, futurs ; rejeu exact ; réserves 2022–26 intactes ; pas de trading.
