@@ -1,0 +1,5 @@
+# H1-389 HEIGHTBOUND — contrôler le cumul de blocs sans ancre au halving
+
+Comparer les deux ancres indépendantes H1-388 (440000, 22 novembre 2016 UTC) et H1-377 (630000, 11 mai 2020 UTC), au cache Coin Metrics [Network Data](https://docs.coinmetrics.io/getting-started) pré-2022 déjà utilisé par NETWORKGATE. Aucun appel réseau, empreinte du cache vérifiée. Retenir uniquement BlkCnt journalier sur la fenêtre inclusive. Un jour manquant, dupliqué, non entier ou non minuit UTC invalide.
+
+Sous l'hypothèse à qualifier que ces étiquettes correspondent aux jours des ancres, la différence de hauteurs doit être dans le cumul des jours strictement intermédiaires plus une quantité comprise entre 0 et les deux jours frontières réunis. Rapporter l'intervalle de comptes, l'incertitude sur le décalage d'origine et l'effet en fraction du cycle de 210000. Une concordance d'intervalle ne prouve ni causalité, ni égalité de conventions de temps ni disponibilité. Ne pas utiliser l'ancre tardive pour corriger l'état historique, ni faire de fit. Deux relectures et fixtures de trouvaille/écart et d'absence.
