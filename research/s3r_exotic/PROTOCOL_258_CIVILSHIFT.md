@@ -1,0 +1,5 @@
+# H1-258 CIVILSHIFT — phases locales de semaine vs UTC fixe
+
+Hypothèse : une partie de la structure horaire du BTC suit l'heure civile de deux places plutôt que l'heure UTC. À chaque origine, construire quatre indicateurs (samedi et dimanche à zéro) : phases conventionnelles 09–11 et 15–17 locales à New York et Londres, intervalles semi-ouverts. Ce sont des créneaux théoriques, sans calendrier boursier ni jours fériés. Ajouter les quatre interactions avec la marge CUT centrée sur son seuil, multipliée par dix. Témoins de même dimension : horloges fixes UTC−5/UTC+0 et UTC−4/UTC+1 sans changement saisonnier. CUT seul. Utiliser uniquement des dates historiques et empreintes des fichiers zoneinfo.
+
+H1-244 overlay mensuel inchangé, 20h d'embargo et 720 observations TRAIN ; 43 800 origines Bitstamp 2017–21, seuil CUT. Fixtures : même 13 h UTC en hiver/été, semaine désynchronisée et samedi. BA, Brier, bascules, différence des calendriers (nombre de lignes), et bootstrap apparié mensuel 2 000 seed 20261206, correction à trois témoins 5 % et 80 % des mois gagnés. Deux passes, pas d'accès aux réserves ni données par cas publiées.
