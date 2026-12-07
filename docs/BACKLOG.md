@@ -1,5 +1,10 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 18 h 20 : capteurs nouveaux, pas de retouche des références
+
+- Ne pas réoptimiser MISALIGN, MUFFLE, SHADOWLINK ou CARRYTURN sur les mêmes plis. Maintenir les deux volets, avec des essais multi-échelles en parallèle des autres familles ; tester en priorité une information non réductible au dernier cours ou une règle de décision réellement différente.
+- Ne pas relancer la route Blockscout refusée dans LOGWINDOW. Exiger une source gratuite distincte avec disponibilité datée et provenance vérifiable. Réserves, cohortes de comparaison et objectifs inchangés.
+
 ## 7 décembre, 17 h 50 : changer de mécanisme après SEAM, TWINSHORE et ISLANDFLOOD
 
 - H1 : ne pas régler a posteriori les coutures minute ni la divergence des masses. Alterner un axe multi-échelle et un capteur orthogonal, témoins appariés, en gardant la campagne de bande TAPELOT28 close.
