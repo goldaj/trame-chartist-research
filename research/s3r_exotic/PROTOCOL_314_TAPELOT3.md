@@ -1,0 +1,3 @@
+# H1-314 TAPELOT3 : troisième lot du calendrier transactionnel
+
+Deux jours suivants dans l’ordre TAPECALENDAR : 6 juin et 4 juillet 2019 (TRAIN). Les dates demeurent fixées même si un ZIP est trop volumineux. Au plus quatre requêtes officielles (CHECKSUM ≤2 KiB puis ZIP jusqu’à 8 MiB par date), pas de renvoi/saut de date ni tentative supplémentaire. Les deux jours comptent dans le plafond 192 MiB, bilan d'étape à 48 MiB. Vérifier hashes des deux ZIP et des bougies mensuelles XV02. Réutiliser neuf champs et couverture des 24 heures, RUNPRINT strict, même contrôle des égalités. Un jour incomplet ne compte pas comme jour qualifié. Aucun fit, nouvelle réserve ou publication individuelle. Deux replays exacts.
