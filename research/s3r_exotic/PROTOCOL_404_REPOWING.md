@@ -1,0 +1,5 @@
+# H1-404 REPOWING — dispersion des pensions au-delà du taux médian
+
+Tester une petite réponse officielle NY Fed SOFR pour dates de valeur du 13 au 20 septembre 2019, un GET ≤64 Kio, pas de suivi ni de relance. Vérifier type, dates de valeur, ordre p1 ≤ p25 ≤ médiane ≤ p75 ≤ p99 et volume agrégé, chercher l'indicateur de révision. Rapporter seulement couverture, extrêmes agrégés du déséquilibre des ailes (p99−médiane)−(médiane−p1) en points de base, et un exemple de l'heure prudente du jour ouvrable suivant ; pas d'usage des taux du même jour de valeur.
+
+[Politiques de la Fed de New York](https://www.newyorkfed.org/markets/reference-rates/additional-information-about-reference-rates) : publication le jour ouvrable suivant et révisions possibles l'après-midi. Pour ce pilote de calendrier borné sans jours fériés, calculer convention 15 h New York le prochain jour de semaine ; ne pas assimiler à heure constatée ni au calendrier général. L'API actuelle n'est pas preuve d'un état de première diffusion. Fixtures de monotonie et passage vendredi/lundi ; deux relectures CPU, aucun fit, aucun prix BTC ni réserve.
