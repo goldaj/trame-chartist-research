@@ -1,0 +1,268 @@
+{
+  "adjustable": 43056,
+  "coverage": 43800,
+  "disagreements_vs_feedback": {
+    "alternate": 1102,
+    "base": 942,
+    "cross": 0,
+    "fixed": 1256,
+    "repetition": 1354,
+    "rupture": 1131
+  },
+  "geometry": {
+    "alternate": {
+      "emitted_mode_counts": {
+        "0": 7998,
+        "1": 7999
+      },
+      "last_duration_counts": [
+        21813,
+        11549,
+        10438
+      ],
+      "mean_covered_hours": 10.950114155251141,
+      "mean_open_age_hours": 0.9914611872146118
+    },
+    "feedback": {
+      "emitted_mode_counts": {
+        "0": 8542,
+        "1": 7389
+      },
+      "last_duration_counts": [
+        21591,
+        11527,
+        10682
+      ],
+      "mean_covered_hours": 11.000159817351598,
+      "mean_open_age_hours": 0.9982191780821917
+    },
+    "fixed": {
+      "emitted_mode_counts": {
+        "-1": 14608
+      },
+      "last_duration_counts": [
+        0,
+        43800,
+        0
+      ],
+      "mean_covered_hours": 12.0,
+      "mean_open_age_hours": 1.0
+    },
+    "repetition": {
+      "emitted_mode_counts": {
+        "0": 15542
+      },
+      "last_duration_counts": [
+        20279,
+        11148,
+        12373
+      ],
+      "mean_covered_hours": 11.280319634703197,
+      "mean_open_age_hours": 1.035821917808219
+    },
+    "rupture": {
+      "emitted_mode_counts": {
+        "1": 16522
+      },
+      "last_duration_counts": [
+        23779,
+        11472,
+        8549
+      ],
+      "mean_covered_hours": 10.606963470319634,
+      "mean_open_age_hours": 0.9428082191780822
+    }
+  },
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "0fba55e2fdf1b597876f6411a417706a8f96de652136633022c10f8e52021dd9",
+  "logscore_bits": {
+    "alternate": 0.9873012920646153,
+    "base": 0.987348575245948,
+    "cross": 0.9873147654327387,
+    "fixed": 0.9872084359235376,
+    "repetition": 0.9871830056419321,
+    "rupture": 0.987312414088102
+  },
+  "matched": {
+    "n": 43056,
+    "paired_month": {
+      "cross-alternate": {
+        "ci95": [
+          -0.0013373295908588212,
+          0.0016794019276298255
+        ],
+        "delta": 0.00017080901562038786,
+        "lower_corrected": -0.0016214691973460726
+      },
+      "cross-base": {
+        "ci95": [
+          -0.0022847147903638176,
+          0.0005704967996554869
+        ],
+        "delta": -0.0008670008590200284,
+        "lower_corrected": -0.0025515915079521666
+      },
+      "cross-fixed": {
+        "ci95": [
+          -0.0019348534836649057,
+          0.0011257235710825288
+        ],
+        "delta": -0.00035187900972777353,
+        "lower_corrected": -0.0022566972503235204
+      },
+      "cross-repetition": {
+        "ci95": [
+          -0.0016327910373607035,
+          0.00169117825471667
+        ],
+        "delta": 5.8750147868713576e-05,
+        "lower_corrected": -0.0019093298140206304
+      },
+      "cross-rupture": {
+        "ci95": [
+          -0.002359213234879781,
+          0.000133350106687421
+        ],
+        "delta": -0.0010742933537051247,
+        "lower_corrected": -0.0025990163698160406
+      }
+    },
+    "scores": {
+      "alternate": {
+        "ba": 0.5563386279061027,
+        "brier": 0.24562760020229554,
+        "changed_vs_reference": 872
+      },
+      "base": {
+        "ba": 0.5573764377807431,
+        "brier": 0.24564405324978064,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.556509436921723,
+        "brier": 0.24563151711776685,
+        "changed_vs_reference": 942
+      },
+      "fixed": {
+        "ba": 0.5568613159314508,
+        "brier": 0.24559541407325572,
+        "changed_vs_reference": 1128
+      },
+      "repetition": {
+        "ba": 0.5564506867738543,
+        "brier": 0.24558646470537265,
+        "changed_vs_reference": 1304
+      },
+      "rupture": {
+        "ba": 0.5575837302754282,
+        "brier": 0.24563121216633177,
+        "changed_vs_reference": 865
+      }
+    }
+  },
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-alternate": {
+        "ci95": [
+          -0.0012668330501814373,
+          0.0016463850122101131
+        ],
+        "delta": 0.00016749135347371436,
+        "lower_corrected": -0.0016147728886683431
+      },
+      "cross-base": {
+        "ci95": [
+          -0.0021977678666650125,
+          0.0005144385492847259
+        ],
+        "delta": -0.0008531567342742186,
+        "lower_corrected": -0.0024208791278695764
+      },
+      "cross-fixed": {
+        "ci95": [
+          -0.0019535912319880193,
+          0.0010729665028383286
+        ],
+        "delta": -0.0003466575228479041,
+        "lower_corrected": -0.002133747813894957
+      },
+      "cross-repetition": {
+        "ci95": [
+          -0.0015175090618945507,
+          0.001716818359108276
+        ],
+        "delta": 5.549658689618653e-05,
+        "lower_corrected": -0.0018090310749688965
+      },
+      "cross-rupture": {
+        "ci95": [
+          -0.0022653143148732902,
+          0.00011485142772836275
+        ],
+        "delta": -0.0010568838367233102,
+        "lower_corrected": -0.0024213963146316807
+      }
+    },
+    "scores": {
+      "alternate": {
+        "ba": 0.5561220763738746,
+        "brier": 0.24562582160125473,
+        "changed_vs_reference": 872
+      },
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5562895677273483,
+        "brier": 0.24562967198281943,
+        "changed_vs_reference": 942
+      },
+      "fixed": {
+        "ba": 0.5566362252501962,
+        "brier": 0.2455941821955027,
+        "changed_vs_reference": 1128
+      },
+      "repetition": {
+        "ba": 0.5562340711404521,
+        "brier": 0.24558538484427955,
+        "changed_vs_reference": 1304
+      },
+      "rupture": {
+        "ba": 0.5573464515640716,
+        "brier": 0.24562937221138129,
+        "changed_vs_reference": 865
+      }
+    }
+  },
+  "protocol": "8176468cc7a8c421f68ef8590c66344ddb2bcff4",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "repairs_damages": {
+    "alternate": [
+      414,
+      458
+    ],
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      453,
+      489
+    ],
+    "fixed": [
+      553,
+      575
+    ],
+    "repetition": [
+      631,
+      673
+    ],
+    "rupture": [
+      437,
+      428
+    ]
+  }
+}
