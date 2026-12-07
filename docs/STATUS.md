@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 16 h 00 : 347 cycles horaires et 267 quotidiens
+
+- 614 cycles numérotés, audits compris. CUT H1 **55,714 %**, TWIN D1 **54,521 %**, cibles non confirmées.
+- [IMPACTRANK H1](../results/experiments/20261207_s3r_exotic_impactrank/REPORT.md) : 55,609 %. [BENDTIME D1](../results/experiments/20261207_s3r_d1_bendtime/REPORT.md) : 53,834 %, la cadence fixe est comparable. Pas de nouveau repère.
+- H1 archives Binance 792 h de jours complets, 16 h partielles hors seuil. [Revue](../results/experiments/20261207_s3r_exotic_tapelimit/REPORT.md) à 124,44 MiB : encore 10/12 dates TRAIN et 2/5 MONITOR à qualifier. Aucune réserve ni modification des références.
+
 ## 7 décembre, 15 h 30 : 341 cycles horaires et 264 quotidiens
 
 - 605 cycles numérotés, audits compris. CUT H1 **55,714 %**, TWIN D1 **54,521 %**, cibles non confirmées.
