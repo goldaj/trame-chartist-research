@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 16 h 30 : 353 cycles horaires et 273 quotidiens
+
+- 626 cycles numérotés, audits compris. CUT H1 **55,714 %**, TWIN D1 **54,521 %**, cibles non confirmées.
+- [COMMONMISS](../results/experiments/20261207_s3r_d1_commonmiss/REPORT.md) : 69 erreurs supplémentaires réparables et **70,302 % de plafond D1** si on connaît les réponses avant de choisir. [COLDVOTE](../results/experiments/20261207_s3r_d1_coldvote/REPORT.md) sans accès au futur : **54,427 %**, aucun gain. Aucun 70 % prédictif.
+- H1 : 960 h complètes, [revue](../results/experiments/20261207_s3r_exotic_tapefinalgate/REPORT.md) à 155,38 MiB, 4/5 dates TRAIN et 1/4 MONITOR encore requises. D1 : [Kraken](../results/experiments/20261207_s3r_d1_krakenedge/REPORT.md) un bloc de six heures qualifié, aucun modèle. Réserve fermée.
+
 ## 7 décembre, 16 h 00 : 347 cycles horaires et 267 quotidiens
 
 - 614 cycles numérotés, audits compris. CUT H1 **55,714 %**, TWIN D1 **54,521 %**, cibles non confirmées.
