@@ -1,5 +1,9 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 22 h 06 : la grille de grammaire devient prioritaire
+
+- Prioriser le guide sur les deux horizons sans interrompre les autres axes, ni changer leur cadence. Le premier pilote factorisé n'a pas trouvé de gain attribuable aux liaisons. Étape suivante : règles typées transférables entre formes de surface inédites, avec contrôle de durée et d'ordre apparié. S'appuyer sur les deux tests synthétiques TYPECHECK, pas sur leur score comme preuve de marché.
+
 ## 7 décembre, 22 h : critères de grammaire et prochain pilote
 
 - Lire la [grille et les tutos de grammaire](../research/token_grammar/GUIDE_BONNE_GRAMMAIRE_20261207.md). Dans les prochains cycles, en parallèle de macro et des nouvelles grammaires, préenregistrer le pilote de token factorisé : primitive + contexte + syntaxe, coupe fixe/adaptative croisée avec ordre réel/témoin, décodeur et budget identiques. Utiliser les critères causaux comme veto ; publier le prochain token séparément de la direction, et suivre le log-score en bits/origine si des probabilités comparables sont disponibles.
