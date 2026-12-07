@@ -1,0 +1,5 @@
+# D1-197 — FOOTCLOCK21B, qualification CFTC sans modèle
+
+Dernier lot de qualification des rapports CME Bitcoin 133741 TFF Futures Only : du 1er juillet au 31 décembre 2021. Comparer les jours de situation, tableau, trois positions et pied `Updated` à l'export gelé H1-251. Même rejet des marqueurs de révision et plafonds que H1-270 : une page officielle par date, au plus 160 Kio, cache réutilisé, aucun contournement de refus ni relance de requête échouée.
+
+En plus des statuts et retards éditoriaux, compter les jours suivants admissibles en 2021 : date du pied +1 jour local NY, et sensibilité +2 jours (conversion vers UTC, à minuit NY). Exclure les dates d'entrée situées en 2022 ou plus tard. Il s'agit d'une convention, pas de l'heure réelle de première diffusion. Critère documentaire ≥90 % de pages concordantes, les trous demeurent des trous et aucune interpolation. Comparer deux exécutions dont une sur cache, tests d'identité amont. Aucun téléchargement du corpus BTC, aucun prix, fit, score ou ordre. Les feuilles officielles et positions brutes restent hors du dépôt.
