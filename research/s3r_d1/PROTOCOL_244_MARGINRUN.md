@@ -1,0 +1,3 @@
+# D1-244 MARGINRUN : l'avantage brut de LONGRUN vient-il des suites ou des marges ?
+
+Réutiliser les huit champs de D1-243 sur les mêmes dates : quatre différentiels de prolongement d'un signe, quatre marges de session. Tester chacun seul, face à la version conjointe inchangée et à TWIN. Exiger reproduction exacte de LONGRUN et aucun changement de couverture ou de seuil. Même 1 826 jours Bitstamp 2017–21, fenêtres Binance et retard 1 h, ridge mensuelle, minimum TRAIN 90, embargo 20 jours. Comparer décision, BA/Brier et IC mensuels. Il s’agit d’une ablation après un petit gain exploratoire, pas d'une validation indépendante. Deux replays exacts. Aucun téléchargement, réserve ni sortie par cas publiée.
