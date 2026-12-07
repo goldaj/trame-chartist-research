@@ -1,0 +1,247 @@
+{
+  "adjustable": 1706,
+  "coverage": 1826,
+  "geometry": {
+    "adaptive": {
+      "last_duration_counts": [
+        1007,
+        468,
+        351
+      ],
+      "mean_covered_hours": 21.222343921139103,
+      "mean_open_age_hours": 0.9835706462212487
+    },
+    "fixed": {
+      "last_duration_counts": [
+        0,
+        1826,
+        0
+      ],
+      "mean_covered_hours": 24.0,
+      "mean_open_age_hours": 0.0
+    }
+  },
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "58432c6c92e86f2ea5f6fd10bd2e029aa0a9f33bea3bb72ed031e92b65ad5d16",
+  "logscore_bits": {
+    "adaptive_bare": 0.9968139900349899,
+    "adaptive_placebo": 0.9971935543248035,
+    "base": 0.9934643390220473,
+    "cross": 0.9977076195774388,
+    "fixed_bare": 0.9968812797151897,
+    "fixed_placebo": 0.9969247039057835,
+    "fixed_true": 0.9970827838036443
+  },
+  "matched": {
+    "n": 1706,
+    "paired_month": {
+      "cross-adaptive_bare": {
+        "ci95": [
+          -0.012052531352494723,
+          0.006765574823549903
+        ],
+        "delta": -0.0022730783660317444,
+        "lower_corrected": -0.013882997587525035
+      },
+      "cross-adaptive_placebo": {
+        "ci95": [
+          -0.020563227154630704,
+          -0.0027554592721685924
+        ],
+        "delta": -0.011544700196411628,
+        "lower_corrected": -0.02292492436291183
+      },
+      "cross-base": {
+        "ci95": [
+          -0.05037566662376,
+          -0.001678405674423197
+        ],
+        "delta": -0.02575281927923545,
+        "lower_corrected": -0.05525866110620129
+      },
+      "cross-fixed_bare": {
+        "ci95": [
+          -0.026969649050301102,
+          0.016457569590656477
+        ],
+        "delta": -0.006234413965087282,
+        "lower_corrected": -0.03197061428023637
+      },
+      "cross-fixed_placebo": {
+        "ci95": [
+          -0.025244001179570576,
+          0.01980385743583264
+        ],
+        "delta": -0.0035296162249243146,
+        "lower_corrected": -0.030215591794533283
+      },
+      "cross-fixed_true": {
+        "ci95": [
+          -0.020406565554364216,
+          0.02315440961074013
+        ],
+        "delta": 0.0009655065875135982,
+        "lower_corrected": -0.024118597542921397
+      }
+    },
+    "scores": {
+      "adaptive_bare": {
+        "ba": 0.5193970273431465,
+        "brier": 0.24961971155634927,
+        "changed_vs_reference": 416
+      },
+      "adaptive_placebo": {
+        "ba": 0.5286686491735264,
+        "brier": 0.24975220443422064,
+        "changed_vs_reference": 430
+      },
+      "base": {
+        "ba": 0.5428767682563502,
+        "brier": 0.2484032162366839,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5171239489771148,
+        "brier": 0.24994472039673613,
+        "changed_vs_reference": 421
+      },
+      "fixed_bare": {
+        "ba": 0.5233583629422021,
+        "brier": 0.24965095067746632,
+        "changed_vs_reference": 381
+      },
+      "fixed_placebo": {
+        "ba": 0.5206535652020391,
+        "brier": 0.249660711729854,
+        "changed_vs_reference": 379
+      },
+      "fixed_true": {
+        "ba": 0.5161584423896012,
+        "brier": 0.2497230140588025,
+        "changed_vs_reference": 353
+      }
+    }
+  },
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-adaptive_bare": {
+        "ci95": [
+          -0.011145460900333073,
+          0.006782652180469709
+        ],
+        "delta": -0.001951925316380776,
+        "lower_corrected": -0.012556335358059304
+      },
+      "cross-adaptive_placebo": {
+        "ci95": [
+          -0.019110847808444974,
+          -0.002569433149098241
+        ],
+        "delta": -0.01059711416741782,
+        "lower_corrected": -0.021134360630989075
+      },
+      "cross-base": {
+        "ci95": [
+          -0.04742136183730448,
+          -0.0006607928639461464
+        ],
+        "delta": -0.02423705967038703,
+        "lower_corrected": -0.053339680841062866
+      },
+      "cross-fixed_bare": {
+        "ci95": [
+          -0.02619990918349592,
+          0.015205209016604299
+        ],
+        "delta": -0.005931198102016477,
+        "lower_corrected": -0.03078410481884964
+      },
+      "cross-fixed_placebo": {
+        "ci95": [
+          -0.024208480579487955,
+          0.017637297820380815
+        ],
+        "delta": -0.0033053004275530595,
+        "lower_corrected": -0.028362561713822936
+      },
+      "cross-fixed_true": {
+        "ci95": [
+          -0.01954718368773712,
+          0.02203843979158436
+        ],
+        "delta": 0.0008483483755276078,
+        "lower_corrected": -0.02427046266330921
+      }
+    },
+    "scores": {
+      "adaptive_bare": {
+        "ba": 0.5229204905698174,
+        "brier": 0.24887237764544948,
+        "changed_vs_reference": 416
+      },
+      "adaptive_placebo": {
+        "ba": 0.5315656794208544,
+        "brier": 0.248996163433866,
+        "changed_vs_reference": 430
+      },
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5209685652534366,
+        "brier": 0.2491760277449566,
+        "changed_vs_reference": 421
+      },
+      "fixed_bare": {
+        "ba": 0.5268997633554531,
+        "brier": 0.24890156381227627,
+        "changed_vs_reference": 381
+      },
+      "fixed_placebo": {
+        "ba": 0.5242738656809897,
+        "brier": 0.24891068339353223,
+        "changed_vs_reference": 379
+      },
+      "fixed_true": {
+        "ba": 0.520120216877909,
+        "brier": 0.2489688913744666,
+        "changed_vs_reference": 353
+      }
+    }
+  },
+  "protocol": "1584bd8e72dc49852e2302088576991eff5e6a82",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "repairs_damages": {
+    "adaptive_bare": [
+      189,
+      227
+    ],
+    "adaptive_placebo": [
+      204,
+      226
+    ],
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      189,
+      232
+    ],
+    "fixed_bare": [
+      174,
+      207
+    ],
+    "fixed_placebo": [
+      171,
+      208
+    ],
+    "fixed_true": [
+      154,
+      199
+    ]
+  }
+}
