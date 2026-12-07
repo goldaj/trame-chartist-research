@@ -1,5 +1,11 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 12 h 57 : continuer les lots annoncés et ne pas optimiser sur les réserves
+
+- Calendrier 2019 [TAPECALENDAR](../results/experiments/20261207_s3r_exotic_tapecalendar/REPORT.md) : 39 jeudis TRAIN et 13 MONITOR, 23 origines au plus par jour, structure fixe. Plafond 8 MiB/date et 192 MiB supplémentaires, 15,61 MiB transférés à ce relevé ; bilan à 48 MiB. Garder la date du 4 juillet comme non qualifiée sans la remplacer ni réessayer. Prochain ordre : premier jeudi d’août puis de septembre (avril et octobre déjà qualifiés), ensuite premier jeudi de novembre puis décembre, selon cadence/alternance déclarée.
+- Faire un registre de budget avant de dépasser 48 MiB, et reporter la date d'acquisition, les empreintes, les refus et les trous. Seuil minimum 720 origines TRAIN et dix journées MONITOR sur au moins deux mois. Le pilote de rafales doit comparer marges horaires, ordre intra-minute perturbé et véritable retard d’une heure ; pas d'horloge de réception inventée.
+- Ne pas promouvoir les petit gains de lexique ni régler la puissance sur les mêmes données en boucle. Diversifier les capteurs D1. Les réserves demeurent fermées ; la réussite future doit se constater en confirmation indépendante et non à partir du maximum exploratoire.
+
 ## 7 décembre, 11 h 37 : distinguer exécutions, profondeur et disponibilité
 
 - [PRINTTAPE](../results/experiments/20261207_s3r_exotic_printtape/REPORT.md) qualifie une journée spot de 2019. Tester le recoupement OHLCV avant d’étendre avec un petit calendrier fixé de jours pré-2022, quotas et tailles bornés. Mesurer taille des lots, nombre d’impressions et proportions signées ; conserver horloge exchange seulement et témoins de délais. Une journée ne suffit pas pour entraîner ; le flux de transactions n'est pas un carnet.
