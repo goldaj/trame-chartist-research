@@ -290,6 +290,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [197 TRADEFOOT](experiments/20261207_s3r_exotic_tradefoot/REPORT.md) : le flux selon la taille moyenne des échanges donne 55,684 % contre 55,714 % pour CUT.
 - [198 SURVIVAL](experiments/20261207_s3r_exotic_survival/REPORT.md) : l’âge du régime autour de la médiane donne 55,573 % contre 55,714 % pour CUT.
 - [199 COUNTERPOINT](experiments/20261207_s3r_exotic_counterpoint/REPORT.md) : le flux en réponse au prix donne 55,695 % contre 55,714 % pour CUT.
+- [200 CIRCUIT](experiments/20261207_s3r_exotic_circuit/REPORT.md) : 617 suites de décisions distinctes, 95 pouvant en théorie corriger assez d’erreurs, aucun gain établi.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
