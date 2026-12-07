@@ -1,0 +1,3 @@
+# H1-301 PRINTMATCH : réconcilier la bande avec les chandelles du même marché
+
+Sans réseau, joindre l'archive aggTrades du 1/01/2019 H1-300 à l'archive mensuelle H1 Binance BTCUSDT de janvier 2019 déjà épinglée. Pour chaque heure UTC, comparer ouverture, haut, bas et clôture en décimal exact, quantités et volume d'achat initiateur en décimal, nombre source via last_id−first_id+1. La bougie utilise ouverture incluse/fin exclusive. Vérifier couverture et compter les écarts, sans imprimer prix ni volume. Deux replays exacts. Contrôle synthétique : trade sur frontière, même timestamp, maker vs taker et regroupement de plusieurs identifiants. Cela teste la cohérence interne de la source, pas l'arrivée des données ni une validation indépendante. Aucun fit ni réserve ouverte.
