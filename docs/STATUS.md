@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 17 h 50 : 365 cycles horaires et 284 quotidiens
+
+- 649 cycles numérotés, audits compris. CUT H1 **55,714 %**, TWIN D1 **54,521 %**, cibles non confirmées.
+- [SEAM H1](../results/experiments/20261207_s3r_exotic_seam/REPORT.md) : 55,713 %, comparable à CUT et à la permutation. [TWINSHORE H1](../results/experiments/20261207_s3r_exotic_twinshore/REPORT.md) : 55,687 %, aucun gain vérifié.
+- [ISLANDFLOOD D1](../results/experiments/20261207_s3r_d1_islandflood/REPORT.md) : 54,580 %, mais une seule décision différente contre TWIN et borne corrigée nulle ; pas de promotion. Réserves fermées.
+
 ## 7 décembre, 17 h 00 : 359 cycles horaires et 279 quotidiens
 
 - 638 cycles numérotés, audits compris. CUT H1 **55,714 %**, TWIN D1 **54,521 %**, cibles non confirmées. [MASSFERRY H1](../results/experiments/20261207_s3r_exotic_massferry/REPORT.md) : 55,669 %, aucun gain vérifié.
