@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 23 h 42 : 431 cycles horaires et 346 quotidiens
+
+- 777 cycles numérotés et audits. Repères CUT 55,714 % et TWIN 54,521 %, objectifs 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [Couloir multi-échelles](../results/experiments/20261207_s3r_exotic_reentry/REPORT.md) H1 55,704 % ; à durées appariées, [l'ordre](../results/experiments/20261207_s3r_exotic_reentryorder/REPORT.md) reste sans gain. Utiliser cet état pour [choisir parmi les 41 candidats archivés](../results/experiments/20261207_s3r_exotic_corridorroute/REPORT.md) fait 55,613 % contre 55,783 % sans état. Ce dernier point reproduit le même score sur le même lot, pas une confirmation.
+- [Fermeture de phrase par nouveauté LZ78](../results/experiments/20261207_s3r_exotic_novelphrase/REPORT.md) H1 55,646 % ; [course prix-volume](../results/experiments/20261207_s3r_d1_clockrace/REPORT.md) D1 53,817 %, [attente des deux seuils](../results/experiments/20261207_s3r_d1_clockconfirm/REPORT.md) 52,783 %. Aucune nouvelle grammaire qualifiée.
+- Macro : [40 dates BCE régulières réunies](../results/experiments/20261207_s3r_d1_ecbregister/REPORT.md), [premier essai du calendrier](../results/experiments/20261207_s3r_d1_ecbpulse/REPORT.md) D1 54,487 % contre TWIN 54,521 %. [Bilan Fed](../results/experiments/20261207_s3r_d1_fedsheet/REPORT.md) : cinq éditions contrôlées. [ON RRP](../results/experiments/20261207_s3r_exotic_rrpvintagecsv/REPORT.md) : une concordance exacte de millésime d'époque confirmée, sans heure intrajournalière ni couverture suffisante pour ajuster un modèle.
+
 ## 7 décembre, 23 h 14 : 425 cycles horaires et 341 quotidiens
 
 - 766 cycles numérotés et audits. Repères CUT 55,714 % (objectif 60 %) et TWIN 54,521 % (objectif 70 %). Réserve 2022–26 fermée.
