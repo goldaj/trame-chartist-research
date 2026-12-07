@@ -143,6 +143,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [138 SURFACE](experiments/20261207_s3r_d1_surface/REPORT.md) : 64 champs donnent 54,156 %, 4 en donnent 54,148 %, sous TWIN 54,521 %.
 - [139 PHASELOCK](experiments/20261207_s3r_d1_phaselock/REPORT.md) : le décalage du gabarit donne 53,73 %, sous le témoin horaire fixe (54,00 %) et TWIN (54,52 %).
 - [140 ENSEMBLEWALL](experiments/20261207_s3r_d1_ensemblewall/REPORT.md) : le financement corrige 13 décisions et en dégrade 11 ; 54,62 % contre 54,52 %, sans gain établi.
+- [141 MACROCROSS](experiments/20261207_s3r_d1_macrocross/REPORT.md) : le croisement dollar et VIX donne 53,05 %, sous TWIN 54,52 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
