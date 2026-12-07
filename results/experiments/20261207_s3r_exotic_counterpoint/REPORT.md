@@ -1,0 +1,7 @@
+# H1-199 COUNTERPOINT : le flux décalé ne bat pas CUT
+
+**55,695 %** contre **55,714 %** (−0,019 point ; intervalle apparié [−0,047 ; +0,003] point), Brier 0,245651 contre 0,245642. L'appariement simultané donne 55,681 % et l'ordre inverse 55,686 %. Le petit écart favorable au candidat face à la synchronie seule ne se retrouve pas face à CUT ; 8 des 51 mois ajustables battent CUT, et seulement 6 battent chacun des témoins, tous écarts compris. Cela n'établit pas quelle voix informe l'autre.
+
+43 800 origines Bitstamp H1, 37 404 jointures éligibles, 36 386 ajustables. 41 décisions changent, au plus 0,0935 point de gain théorique sur cette cohorte en maintenant exactement ces décisions modifiables. Utilise des agrégats horaires pour deux plateformes ; aucun délai de transaction individuelle ni disponibilité point en temps réel démontrés. La première fixture périodique était non discriminante ; elle a été remplacée avant tout calcul réel par un flux impulsionnel et deux mouvements explicitement opposés. Le protocole est intact.
+
+[Protocole avant score](../../../research/s3r_exotic/PROTOCOL_199_COUNTERPOINT.md) · [Code](../../../research/s3r_exotic/counterpoint.py) · [Agrégats et empreintes](metrics.json). Deux exécutions identiques, fixtures causalité et trous OK. Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_exotic.counterpoint --private crossvenue02 --out exotic199`. Réserves 2022–26 intactes.
