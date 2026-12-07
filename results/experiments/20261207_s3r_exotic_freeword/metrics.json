@@ -1,0 +1,64 @@
+{
+  "adjustable": 43056,
+  "coverage": 43800,
+  "empty_permuted": 407,
+  "empty_words": 453,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "19a0e8b9c25c9f758a0cea43ed050451738c0eb7582f8fefe0c3bec17d3705eb",
+  "mean_nonzero_symbols": 15.982905982905983,
+  "mean_permuted_length": 8.04909884801189,
+  "mean_word_length": 7.569258639910814,
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0022996154475233175,
+          0.0008138269481980817
+        ],
+        "delta": -0.000808533689050206,
+        "lower_corrected": -0.0024192834026014113
+      },
+      "cross-inventory": {
+        "ci95": [
+          -0.002343624869049074,
+          0.000656447186707869
+        ],
+        "delta": -0.0008828174439461378,
+        "lower_corrected": -0.002457931497387056
+      },
+      "cross-permuted": {
+        "ci95": [
+          -0.001742432728159432,
+          0.0020119157376028095
+        ],
+        "delta": 8.737019062765583e-05,
+        "lower_corrected": -0.0018990217478976168
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5563341907725723,
+        "brier": 0.24562845704036076,
+        "changed_vs_reference": 898
+      },
+      "inventory": {
+        "ba": 0.5572170082165184,
+        "brier": 0.24564138124367013,
+        "changed_vs_reference": 119
+      },
+      "permuted": {
+        "ba": 0.5562468205819446,
+        "brier": 0.2456659681557885,
+        "changed_vs_reference": 890
+      }
+    }
+  },
+  "protocol": "3110c80df54a99148f6ed187df75e6f874c0b490",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381"
+}
