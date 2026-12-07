@@ -1,0 +1,3 @@
+# D1-278 SUPPLYCLOCK — vérifier l’existence d’une horloge mesurable
+
+Une requête Community Coin Metrics `AssetEODCompletionTime`, `usdc,usdt_eth`, plage 2019-01-01–2021-12-29 UTC, ≤512 KiB, aucune clé, redirection, pagination, réessai ou substitution. Se référer à la [documentation d’availability](https://docs.coinmetrics.io/network-data/network-data-overview/availability). Décrire format et couverture, distinguer l'achèvement de calcul par actif, première publication d'une métrique spécifique et révisions. Ne jamais supposer que la date d'une série est une heure de publication. Comparer couverture à SUPPLYMAP, relecture identique. Un refus est un résultat, pas permission de contourner. Aucun fit, score, cible ni réserve.
