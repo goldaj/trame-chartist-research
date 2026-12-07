@@ -1,5 +1,9 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 01 h 33 : privilégier les nouveaux signaux et les témoins directs
+
+[Audit D1 étendu](../results/experiments/20261206_s3r_d1_century/REPORT.md) : ne pas confondre nombre de scores, nombre de décisions réellement distinctes et nombre d'expériences indépendantes. [TESSELLA](../results/experiments/20261207_s3r_d1_tessella/REPORT.md) suggère qu'une réécriture peut changer suffisamment de décisions sans ajouter de justesse : rechercher une information non réductible au socle et mesurer séparément l'activation du mécanisme, le gain de direction, et le Brier. Laisser les seuils et réserves intacts. Pour les sources publiques, préférer d'abord celles dont l'heure originale de publication peut être documentée.
+
 ## 7 décembre, 00 h 31 : chercher de vraies différences de décision
 
 Mesurer la masse de décisions que le candidat modifie avant d'investir dans une famille. Une petite masse exclut un gros gain sur la cohorte étudiée, mais une grande masse ne garantit rien : [119 champs D1](../results/experiments/20261206_s3r_d1_crosscut/REPORT.md) changent 30 % des décisions et perdent face à TWIN. Continuer à isoler des informations nouvelles, privilégier les témoins qui annihilent précisément le mécanisme annoncé et garder intactes les périodes réservées.
