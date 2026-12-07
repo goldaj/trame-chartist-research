@@ -328,6 +328,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [216 WTIDELTA](experiments/20261207_s3r_exotic_wtidelta/REPORT.md) : le pétrole spot WTI donne 55,703 % contre 55,714 % pour CUT.
 - [217 HYSTERESIS](experiments/20261207_s3r_exotic_hysteresis/REPORT.md) : le dernier choc hors seuil donne 55,606 % contre 55,714 % pour CUT.
 - [218 HALFWAVE](experiments/20261207_s3r_exotic_halfwave/REPORT.md) : l’énergie dissymétrique pondérée par activité donne 55,669 %, sous CUT 55,714 %.
+- [219 SPREADSHADOW](experiments/20261207_s3r_exotic_spreadshadow/REPORT.md) : le mouvement relatif ETH/BTC résiduel donne 55,684 %, sous CUT 55,714 %.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
