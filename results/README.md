@@ -668,6 +668,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [388 PREANCHOR](experiments/20261207_s3r_exotic_preanchor/REPORT.md) : ancre 440 000 et sept temps médians vérifiés, pas de signal testé.
 - [389 HEIGHTBOUND](experiments/20261207_s3r_exotic_heightbound/REPORT.md) : cumul journalier compatible avec deux ancres, pas de hauteur exacte ni de fit.
 - [390 LIQUIDCLOCK](experiments/20261207_s3r_exotic_liquidclock/REPORT.md) : coupe volume 55,678 %, fixe 55,707 %, CUT 55,714 %.
+- [391 ARRIVALFIX](experiments/20261207_s3r_exotic_arrivalfix/REPORT.md) : huit hashes concordants et seuil H1 différent selon la convention de profondeur ; aucun score.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
