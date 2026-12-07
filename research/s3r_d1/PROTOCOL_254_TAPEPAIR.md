@@ -1,0 +1,5 @@
+# D1-254 TAPEPAIR — qualifier deux nouvelles fenêtres avant tout fit
+
+Dates fixées sans cible : les deux nouvelles journées dont Binance a qualifié la couverture dans H1-328, 14 novembre et 12 décembre 2019. Même fenêtre 18–24 h UTC que SIXTAPE. Les ZIP Binance déjà en cache ont les SHA-256 `c9b8e640cd4e1206ee558d016c0417ba756d8752bcbd248b27dba2f72a46e63a` et `aafefc98a77e2e299cbc36b4fedee89226e4abbd57290b968545f359fe8bd67a`. Un GET Bitfinex BTCUSD public par date, 1 MiB et 10 000 lignes maximum, sans redirection ni réessai. Un refus HTTP arrête le lot. Garder les dates refusées comme manquantes, pas de remplacement.
+
+Vérifier six heures peuplées, heures dans la fenêtre, ordre temporel, identifiants uniques, absence d'atteinte du plafond. Comparer les signes par heure, puis avec la dernière seconde exclue des deux places. Inclure un témoin avec retard d'une heure de Binance (mêmes horizons, cinq appariements au plus). Pas de mélange de notionnels, horaire d'exécution uniquement. Publier couverture et agrégats, jamais les transactions ; relecture locale identique. Ce lot n'ouvre aucune cible, ne teste pas une performance et ne déclenche pas d'entraînement.
