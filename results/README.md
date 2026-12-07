@@ -734,6 +734,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [422 GRAMMARBRAID](experiments/20261207_s3r_exotic_grammarbraid/REPORT.md) : deux grammaires parallèles et liens entre elles, 55,589 % sous CUT 55,714 %.
 - [423 REPOQ3](experiments/20261207_s3r_exotic_repoq3/REPORT.md) : 64 ON RRP en juillet–septembre 2021 ; le plafond double sans variation du taux. Aucun score.
 - [424 FREEWORD](experiments/20261207_s3r_exotic_freeword/REPORT.md) : annulation symbolique raccourcit les mots (7,57 contre 8,05), sans gain de direction (55,633 %).
+- [425 REPOQ4](experiments/20261207_s3r_exotic_repoq4/REPORT.md) : 62 ON RRP en T4, décalage d’heure UTC et termes 1–4 jours, pas de score.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
