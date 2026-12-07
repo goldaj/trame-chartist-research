@@ -268,6 +268,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [263 MULTIGATE](experiments/20261207_s3r_d1_multigate/REPORT.md) : oracle plafonné à 66,437 % en choisissant entre TWIN et cinq prédictions multi-échelles existantes.
 - [264 IMPACTRANK](experiments/20261207_s3r_d1_impactrank/REPORT.md) : couplage prix–volume 53,478 % contre TWIN 54,521 %.
 - [265 QUEUEWALK](experiments/20261207_s3r_d1_queuewalk/REPORT.md) : chemin d’activité réseau à 52,774 % contre TWIN 54,521 %.
+- [266 ARCBEND](experiments/20261207_s3r_d1_arcbend/REPORT.md) : courbure discrète 54,249 % contre TWIN 54,521 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
