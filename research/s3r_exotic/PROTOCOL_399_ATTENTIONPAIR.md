@@ -1,0 +1,5 @@
+# H1-399 ATTENTIONPAIR — attention publique relative Bitcoin/or
+
+Deux requêtes séquentielles, une par article Bitcoin et Gold sur Wikipédia anglophone (all-access/user/daily) du 12 au 25 février 2018 inclus, ≤32 Kio chacune, sans redirection ni reprise. Respecter l'[accès Wikimedia Analytics](https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/documentation/access-policy.html), sans transmettre de données personnelles. Vérifier tuples article/projet/agent et 14 dates UTC consécutives, volumes agrégés entiers non négatifs. Rapporter uniquement couverture, empreintes et quantiles du ratio +1/+1, aucun détail de consultation par jour. Une vue d'article n'est ni un lecteur unique ni un sentiment ; titres canoniques/renvois et dénominateur de vues du projet à vérifier ensuite. Le timestamp du jour ne fixe pas l'heure de disponibilité historique.
+
+Deux relectures CPU, tests de date/agent erroné et de trou, pas de BTC ni d'ajustement. Pas de tentative d'utiliser les chiffres intrajournaliers ou d'ouvrir la réserve.
