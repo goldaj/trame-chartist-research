@@ -1,0 +1,7 @@
+# H1-428 · RRPVINTAGE : la date demandée ne suffit pas
+
+Tentative de confronter la série [RRPONTSYD d’ALFRED](https://alfred.stlouisfed.org/series?seid=RRPONTSYD) aux agrégats NY Fed, sur les trois dates aux mises à jour tardives et le 31 décembre 2021. Les quatre vues ont atteint le plafond prévu de 192 Kio en déroulant l’énumération des dates de publication, avant la ligne de la série. Les captures n'ont pas servi à conclure à l'absence de données et aucune comparaison numérique n'a été effectuée.
+
+Trois en-têtes affichent bien la date demandée. La vue demandée au **31 décembre 2021** affiche une **édition du 7 décembre 2026** dans l’en-tête conservé. La query seule ne prouve donc pas le millésime ; cette réponse est rejetée. Aucun chiffre issu de cette édition n’a été lu ni employé. Une vraie ligne datée établirait au mieux une borne calendaire, pas l’heure intrajournalière. La prochaine voie est un export ciblé par série et millésime, pas la répétition de cette URL volumineuse.
+
+Deux relectures identiques via [le script](../../../research/token_grammar/rrpvintage_h1.py) sur les quatre captures bornées privées ; [empreintes et indicateurs](metrics.json), [protocole](PROTOCOL.md). Aucun cours BTC, aucun modèle, aucun score.
