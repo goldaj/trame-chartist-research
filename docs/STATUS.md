@@ -1,5 +1,13 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 06 h 38 : 244 cycles horaires et 170 quotidiens documentés
+
+- Références inchangées : **55,714 % CUT H1** et **54,521 % TWIN D1**. Pas de nouveau gain robuste confirmé. Réserves 2022–26 fermées.
+- [Vote D1-170 ROLLCALL](../results/experiments/20261207_s3r_d1_rollcall/REPORT.md) : les 12 candidats principaux 158–169 votent ; à trois dissidents, 53,33 % avec 61 corrections et 81 erreurs nouvelles. Même en connaissant les réponses, cette zone plafonne à 57,85 % ; la zone étendue à un vote a un plafond de 70,81 %, mais le remplacement à chaque désaccord obtient 50,92 %. Il faudrait corriger environ 95 % des erreurs atteignables par ce second ensemble sans en créer pour viser 70 %.
+- [ETH/BTC D1-167](../results/experiments/20261207_s3r_d1_crosstalk/REPORT.md) : 54,83 %, +0,305 point brut sur TWIN, intervalle 95 % [−0,180 ; +0,785]. Les deux témoins perdent, mais le gain sur TWIN n'est pas établi, 32 décisions changées. [USDC H1-238](../results/experiments/20261207_s3r_exotic_pegstress/REPORT.md) archive 2020–21 épinglée, 55,701 %, et la [conversion nominale H1-242](../results/experiments/20261207_s3r_exotic_quotetriad/REPORT.md) n'améliore pas le score. [Brent–WTI H1-243](../results/experiments/20261207_s3r_exotic_oilbasis/REPORT.md) ne modifie que cinq décisions, sans avantage établi.
+- Musique : [STRINGENDO H1](../results/experiments/20261207_s3r_exotic_stringendo/REPORT.md) à 55,697 % ne bat pas le décalage des intervalles ; [APPOGGIATURA H1](../results/experiments/20261207_s3r_exotic_appoggiatura/REPORT.md) 55,680 %, et [CROSSFADE D1](../results/experiments/20261207_s3r_d1_crossfade/REPORT.md) à 54,42 % ne change que deux décisions.
+- Capacité : [COVWORD H1](../results/experiments/20261207_s3r_exotic_covword/REPORT.md) 55,211 % avec 341 paramètres contre 55,305 % avec 69 ; [RESERVOIR D1](../results/experiments/20261207_s3r_d1_reservoir/REPORT.md) 51,92 % avec 64 états contre 52,83 % avec huit. Références simples toujours devant.
+
 ## 7 décembre, 05 h 38 : 232 cycles horaires et 158 quotidiens documentés
 
 - Références inchangées : **55,714 % CUT H1** et **54,521 % TWIN D1**. Pas de nouveau gain robuste confirmé. Réserves 2022–26 fermées.
