@@ -1,5 +1,10 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 21 h 45 : nouvelles sources et découpages
+
+- BCE : inventorier les décisions, conserver horloges et unités distinctes et comparer les événements à une cadence appariée, sans ajuster sur les quatre cas pilotes choisis ni employer un bulletin rétrospectif comme donnée d'époque.
+- SOFR : ne pas réoptimiser REPODISCORD ; conserver explicitement les trous, distinguer publication et valeur, utiliser les éditions d'époque si disponibles. Le contrôle Kp a fait son travail, ne pas optimiser de retard. Pour les grammaires, abandonner le retuning de CENSUS/WICKVETO/ORDERLOOM sur la même cohorte et tester un autre principe.
+
 ## 7 décembre, 21 h 15 : nouvelles décisions plutôt que nouveau vote
 
 - Ne pas optimiser un sélecteur entre les sept décisions existantes pour atteindre 60 %. Essayer un capteur/une segmentation proposant de nouvelles décisions et mesurer les erreurs réparées et dégradées par opposition aux seuls taux de changement.
