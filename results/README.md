@@ -316,6 +316,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [306 M2FIRSTLOT](experiments/20261207_s3r_d1_m2firstlot/REPORT.md) : trois éditions hebdomadaires sans nouveau mois M2, deux petites révisions de décembre.
 - [307 M2ARRIVAL](experiments/20261207_s3r_d1_m2arrival/REPORT.md) : janvier 2017 visible le 16 février, révisé le 23 ; un seul nouveau mois.
 - [308 LIQUIDCLOCK](experiments/20261207_s3r_d1_liquidclock/REPORT.md) : coupe par volume 53,902 %, placebo 54,707 %, TWIN 54,521 %.
+- [309 NOWBOOK](experiments/20261207_s3r_d1_nowbook/REPORT.md) : lien GDPNow redirigé vers le domaine officiel actuel, classeur non lu.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
