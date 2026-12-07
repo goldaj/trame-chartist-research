@@ -266,6 +266,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [185 FEDPULSE](experiments/20261207_s3r_exotic_fedpulse/REPORT.md) : après 39 réunions ordinaires du FOMC, +0,009 point non confirmé face à CUT ; 12 décisions changées.
 - [186 BRIDGEFX](experiments/20261207_s3r_exotic_bridgefx/REPORT.md) : fixtures passées ; source BCE indisponible, aucun score marché.
 - [187 OCTAVE](experiments/20261207_s3r_exotic_octave/REPORT.md) : les rapports d’amplitudes lus par octaves donnent 55,699 % contre 55,714 % pour CUT.
+- [188 UNION](experiments/20261207_s3r_exotic_union/REPORT.md) : le consensus fait 55,647 % contre 55,714 % pour CUT ; plafond du choix à cible connue 61,19 %, pas une prévision.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
