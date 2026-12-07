@@ -578,6 +578,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [343 IMPACTRANK](experiments/20261207_s3r_exotic_impactrank/REPORT.md) : prix–volume 55,609 % contre CUT 55,714 %.
 - [344 TAPELOT17](experiments/20261207_s3r_exotic_tapelot17/REPORT.md) : un fichier hors cap, un jour partiel, 107,07 MiB.
 - [345 TAPELOT18](experiments/20261207_s3r_exotic_tapelot18/REPORT.md) : 48 h exactes, 118,29 MiB, pas de fit.
+- [346 TAPELOT19](experiments/20261207_s3r_exotic_tapelot19/REPORT.md) : 24 h exactes MONITOR, 124,44 MiB, revue suivante.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
