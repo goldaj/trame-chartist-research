@@ -398,6 +398,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [251 CFTCCLOCK](experiments/20261207_s3r_exotic_cftcclock/REPORT.md) : 195 situations CFTC épinglées ; dates de publication non établies, aucun backtest.
 - [252 BREATHMARK](experiments/20261207_s3r_exotic_breathmark/REPORT.md) : durée, occupation et reprises des niveaux ; 55,612 % contre 55,714 % CUT.
 - [253 HEMIOLA](experiments/20261207_s3r_exotic_hemiola/REPORT.md) : deux temps contre trois, 55,691 % contre 55,714 % CUT.
+- [254 ECHOCHAMBER](experiments/20261207_s3r_exotic_echochamber/REPORT.md) : échos d'amplitude 55,622 % contre 55,714 % CUT ; les successeurs décalés font mieux.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
