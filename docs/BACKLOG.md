@@ -1,5 +1,9 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 07 h 38 : une grande marge de changement peut aussi coûter des points
+
+[GAPMAP](../results/experiments/20261207_s3r_d1_gapmap/REPORT.md) exclut le pari sur un seul quintile de risque pour atteindre 70 % à partir du TWIN actuel, même avec les réponses. [PAPERFOLD](../results/experiments/20261207_s3r_d1_paperfold/REPORT.md) montre le revers : 23,76 % du poids équilibré changé et −3,32 points. Chercher des capteurs aux erreurs différentes, pas seulement des bascules nombreuses ; les contrôles doivent préserver la couverture et casser spécifiquement le mécanisme annoncé. Ne pas sélectionner les régimes sur cet audit ni traiter des témoins légèrement devant comme une validation. Continuer les familles musicales, géométriques et externes en alternance, avec un test causal de disponibilité pour les séries publiques. Aucun accès aux années réservées.
+
 ### Nouvelle source à qualifier : CFTC 133741
 
 [Positions TFF CME Bitcoin, contrat 133741](https://publicreporting.cftc.gov/Commitments-of-Traders/TFF-Futures-Only/gpe5-46if). Une seule étude frugale pré-2022 : longs moins shorts des fonds à levier rapportés à l'intérêt ouvert, changement entre deux rapports effectivement disponibles. Contrôles date/âge sans positions, et un rapport de retard. Distinguer dates de situation (souvent mardi) et disponibilité ; le [calendrier de rattrapage 2019](https://www.cftc.gov/PressRoom/PressReleases/7864-19) invalide un retard constant de trois jours. Vérifier dates et horodatages avant d'utiliser la série ; exclure les plages non prouvées ou les traiter séparément par une disponibilité conventionnelle conservatrice explicitement étiquetée. Le code concurrent Cboe n'est pas le CME. Aucun gain mesuré, pas de signal de marché actuel.
