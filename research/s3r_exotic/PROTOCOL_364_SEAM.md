@@ -1,0 +1,3 @@
+# H1-364 SEAM — la couture minute, à l’heure suivante
+
+Transposer D1-262 sans réglage aux 25 M1 révolues jusqu’à t−2 min donnant 24 coutures. Quatre ratios comparant corps et dernier prix antérieur ; témoins corps et permutation des coutures par origine, graine 262. Horloge, source minute et cohorte identiques au dernier test sur 43 800 origines, CUT, fit mensuel résiduel, min. 720, embargo 20 heures. Trous, futur et échelle par fixtures. BA, Brier, différences mensuelles appariées corrigées, relecture identique. Un écart à la couture n’est pas un défaut de cotation. Aucun accès aux réserves ni changement de cible ou réglage.
