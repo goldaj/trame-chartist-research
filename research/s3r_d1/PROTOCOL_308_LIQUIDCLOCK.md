@@ -1,0 +1,5 @@
+# D1-308 LIQUIDCLOCK — découper une semaine en quatre parts de volume
+
+À la clôture UTC, regarder les 168 rendements horaires et leurs volumes, tous déjà clos. Découper aux premières heures où le cumul franchit 25/50/75 % du volume total ; le rendement de l'heure qui franchit un seuil reste à gauche, avec fragments vides permis si plusieurs seuils sont franchis. Si volume total zéro, ignorer et replier à TWIN. Aucun évènement intrasegment n'est rétrodaté. Huit champs : rendement net divisé par variation absolue et durée relative pour chaque fragment. Témoin 4×42 h et témoin volume décalé circulairement de 31 h **à l'intérieur** de la même fenêtre visible. Mêmes prix, mêmes volumes totaux, mêmes dimensions.
+
+Cohorte D1 de 1 826 origines ; Ridge résiduel mensuel, embargo 20 jours, minimum TRAIN 90, seuil TWIN, pas de réoptimisation. Vérifier lacunes, unité de prix et volume, indépendance du futur, existence d'une coupe différente sur deux volumes de même multiensemble, fragments vides. Précision équilibrée, Brier et écarts appariés par mois ; deux relectures CPU, aucune série ou prédiction individuelle publiée, réserve fermée.
