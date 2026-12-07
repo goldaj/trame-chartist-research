@@ -1,0 +1,7 @@
+# H1-211 DOLLARPULSE : le dollar large n'améliore pas CUT
+
+**55,666 %** contre **55,714 %** (−0,048 point ; intervalle apparié [−0,115 ; +0,012] point). Témoin BTC/USD sur les mêmes dates : 55,624 %. Dollar encore retardé : 55,704 %. Brier du candidat 0,245660 contre 0,245642 ; aucun avantage établi sur le témoin périmé ni sur CUT.
+
+740 observations non vides [du dollar large de la Fed](https://fred.stlouisfed.org/series/DTWEXBGS) dans le CSV épinglé, source officielle distincte de l'ICE DXY. [La Fed publie H.10 par lots hebdomadaires](https://www.federalreserve.gov/releases/h10/) ; D+10 est une convention prudente, sans reconstituer les millésimes des publications. Sur 43 800 origines, 25 223 sont éligibles, 24 120 ajustables ; 173 décisions changent (0,39 % pondérés), 11 des 33 mois ajustables dépassent CUT. Le faible effet ne démontre ni l'absence de lien dollar/BTC, ni la prévisibilité des annonces à leur heure effective.
+
+[Protocole avant score avec l'URL de téléchargement et le SHA](../../../research/s3r_exotic/PROTOCOL_211_DOLLARPULSE.md) · [Code](../../../research/s3r_exotic/dollarpulse_h1_211.py) · [Agrégats et empreintes](metrics.json). Deux exécutions identiques, causalité et trous OK. Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_exotic.dollarpulse_h1_211 --private dollar_sources --out exotic211`. Réserves 2022–26 intactes.
