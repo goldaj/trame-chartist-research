@@ -756,6 +756,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [433 RRPVINTAGEBATCH](experiments/20261207_s3r_exotic_rrpvintagebatch/REPORT.md) : 2 concordances au jour de l’opération sur les 4 dates diagnostics, règle non universelle.
 - [434 SESSIONDICT](experiments/20261207_s3r_exotic_sessiondict/REPORT.md) : dictionnaire stable à l’intérieur d’une session, 55,704 % contre CUT 55,714 %.
 - [435 JOINTLETTER](experiments/20261207_s3r_exotic_jointletter/REPORT.md) : lettre 20,18 % contre 16,53 %, direction 55,259 % contre CUT 55,714 %.
+- [436 RRPVINTAGEWED](experiments/20261207_s3r_exotic_rrpvintagewed/REPORT.md) : les quatre mercredis de juillet 2021 concordent au jour même, heure non attestée.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
