@@ -1,0 +1,5 @@
+# D1-261 SKYBRIDGE — ponts de visibilité sur la courbe
+
+Reconstituer la trajectoire log à partir des 24 rendements H1 révolus, arrondie à 12 décimales. Deux points distants d’au moins deux pas sont en visibilité horizontale si chacun des points entre eux est strictement sous leur minimum. Construire le graphe aussi sur la trajectoire inversée verticalement. Quatre champs : densité parmi les paires non adjacentes et portée moyenne divisée par 24, séparément par graphe, avec 0 pour graphe vide. Cas synthétique : trajet avec un creux traverse un pont sur le graphe du haut ; trajet de mêmes retours nets avec une bosse ne le traverse que sur le graphe opposé. Vérifier monotonie, invariance de niveau/échelle, trous, futur.
+
+Comparaisons : TWIN, quatre marges directionnelles, SKYBRIDGE vrai et témoin de même dimension permutant les deux blocs centraux de 6 h (0,2,1,3), gardant marges, bords et retour net. Même 1 826 origines, fit résiduel mensuel TRISCOPE, minimum 90 et embargo 20 jours. Exactitude équilibrée, Brier, bascules, intervalles appariés par mois corrigés, deux relectures identiques. Aucun fit sur réserve ni changement des seuils après résultat.
