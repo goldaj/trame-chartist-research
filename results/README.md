@@ -250,6 +250,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [177 FIRN](experiments/20261207_s3r_exotic_firn/REPORT.md) : recouvrement des couches, 55,618 % contre 55,714 % pour CUT.
 - [178 QUARRY-H1](experiments/20261207_s3r_exotic_quarry/REPORT.md) : sélection temporelle de coefficients, 55,529 % contre 55,714 % pour CUT.
 - [179 SLIP-H1](experiments/20261207_s3r_exotic_slip/REPORT.md) : l'ordre relatif des impulsions donne 55,684 % contre 55,714 % pour CUT.
+- [180 HAMMING](experiments/20261207_s3r_exotic_hamming/REPORT.md) : le dictionnaire correcteur donne 55,603 % contre 55,714 % pour CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
