@@ -764,6 +764,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [437 DAYVOICES](experiments/20261207_s3r_exotic_dayvoices/REPORT.md) : comité quotidien utilisé à H+1 55,734 %, identique au témoin à une semaine.
 - [438 SIGNGATE](experiments/20261207_s3r_exotic_signgate/REPORT.md) : le volume porte l’essentiel du gain sur la lettre, signe isolé 55,305 % contre CUT 55,714 %.
 - [439 RRPHOLBOUND](experiments/20261207_s3r_exotic_rrpholbound/REPORT.md) : ON RRP du 1er avril absent de six millésimes ALFRED valides jusqu’au 6 avril ; aucun modèle.
+- [440 EDITGRAMMAR](experiments/20261207_s3r_exotic_editgrammar/REPORT.md) : distance d’édition sur six mots 55,633 % contre CUT 55,714 % ; pas de gain.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
