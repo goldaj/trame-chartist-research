@@ -1,0 +1,7 @@
+# D1-127 STRAIN : déplacement contre effort
+
+Hypothèse : une heure où l'écart de prix Bitstamp résiste à l'initiative d'achat/vente Binance révèle une information pour la clôture du lendemain. On teste un ratio descriptif, pas une causalité de marché. Contrairement à TRADEPRINT, pas de segmentation par taille moyenne.
+
+- 24 rendements H1 Bitstamp BTC/USD, agrégats Binance Spot BTC/USDT alignés sur les mêmes 24 heures achevées avant origine ou à l'origine. Bornage des log-rendements à ±2 % en unités point de pourcentage. Déséquilibre Binance `f=(2*achats initiateurs - volume)/volume`. Deux horizons 6 et 24 h. Quatre champs : moyenne de `r/(0,1+|f|)` masquée séparément sur les signes de f. Témoins : sans division, et division avec décalage circulaire de trois heures du flux au sein de chaque fenêtre ; TWIN inchangé. Tous les bras ont les mêmes couvertures, pas d'imputation des trous, volume positif.
+- ZIP Binance préqualifiés revérifiés dans crossvenue02 et Bitstamp épinglé, aucune nouvelle archive. 1 826 clôtures D1 2017–21 ; fit résiduel mensuel TRAIN seul, 90 jours éligibles, embargo de 20 jours, lambda 0,1, écart-type plancher 1, demi-correction bornée. Aucun ordre, aucun accès 2022–26 ni abstention. Fixtures pour dénominateur, alignement, invariant d'échelle, trous, futur.
+- BA, Brier, différences et masse des décisions, 2 000 blocs mensuels appariés, borne basse unilatérale corrigée sur trois comparaisons >0 et gains ≥80 % des mois ajustables face à chacun pour retenir le mécanisme. Rejeu exact ; prédictions individuelles privées.
