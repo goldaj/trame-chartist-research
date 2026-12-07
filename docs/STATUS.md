@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 18 h 20 : 371 cycles horaires et 290 quotidiens
+
+- 661 cycles numérotés, audits compris. CUT H1 **55,714 %**, TWIN D1 **54,521 %**, cibles non confirmées.
+- [MISALIGN H1](../results/experiments/20261207_s3r_exotic_misalign/REPORT.md) **55,479 %** et [MISALIGN D1](../results/experiments/20261207_s3r_d1_misalign/REPORT.md) **53,232 %** : les positions multi-échelles fusionnées restent sous chaque échelle seule dans les deux essais.
+- [CARRYTURN H1](../results/experiments/20261207_s3r_exotic_carryturn/REPORT.md) **55,688 %**, [D1](../results/experiments/20261207_s3r_d1_carryturn/REPORT.md) **53,665 %** ; financement relatif sans gain établi. [LOGWINDOW](../results/experiments/20261207_s3r_d1_logwindow/REPORT.md) : refus de la route testée. Réserves fermées.
+
 ## 7 décembre, 17 h 50 : 365 cycles horaires et 284 quotidiens
 
 - 649 cycles numérotés, audits compris. CUT H1 **55,714 %**, TWIN D1 **54,521 %**, cibles non confirmées.
