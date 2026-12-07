@@ -1,5 +1,13 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 02 h 37 : une complémentarité théorique, pas encore exploitable
+
+- [UNION-H1](../results/experiments/20261207_s3r_exotic_union/REPORT.md) et [UNION-D1](../results/experiments/20261207_s3r_d1_union/REPORT.md) : le vote unanime donne 55,65 % et 54,57 %. En choisissant seulement *après avoir vu la réponse*, les quatre modèles de chaque panel permettent 61,19 % et 77,00 %. Ces nombres ne sont ni des prévisions ni des plafonds pour le marché.
+- [ARBITER-H1](../results/experiments/20261207_s3r_exotic_arbiter/REPORT.md) et [ARBITER-D1](../results/experiments/20261207_s3r_d1_arbiter/REPORT.md) apprennent des désaccords précédents uniquement. Mesures : 55,76 % (+0,045 point non confirmé face à CUT ; 507 corrections, 493 détériorations), et 53,58 % (70 corrections et 88 détériorations). Le témoin horaire sans nombre de voix est à 55,79 %, non confirmé.
+- [La lecture par octaves](../results/experiments/20261207_s3r_exotic_octave/REPORT.md) ne dépasse les références ni à l'heure ni [au jour](../results/experiments/20261207_s3r_d1_octave/REPORT.md). L'alignement temporel déformable fait 54,84 % [au jour](../results/experiments/20261207_s3r_d1_elastic/REPORT.md) dans quatre années devant TWIN mais sans gain confirmé, et 55,55 % [à l'heure](../results/experiments/20261207_s3r_exotic_elastic/REPORT.md), sous CUT.
+- [24 mois d'ETH/BTC horaire](../results/experiments/20261207_s3r_exotic_ethphase/REPORT.md), [le calendrier FOMC](../results/experiments/20261207_s3r_exotic_fedpulse/REPORT.md) et [six années de courbe des taux USD](../results/experiments/20261207_s3r_d1_treasury/REPORT.md) sont épinglés en complément. Résultats négatifs ou non confirmés. [Le pilote EUR/USD BCE](../results/experiments/20261207_s3r_exotic_bridgefx/REPORT.md) n'a qu'un résultat de fixture, faute de CSV accessible.
+- Au point 196 H1 / 121 D1 dans l'index, références CUT 55,71 % et TWIN 54,52 %. Objectifs non atteints, aucune réserve ouverte.
+
 ## 7 décembre, 01 h 33 : audit D1 étendu et comparaison des transformations
 
 - [CENTURY-D1](../results/experiments/20261206_s3r_d1_century/REPORT.md) : 293 profils de décisions distincts sur 1 826 clôtures communes. Aucun gain robuste sur TWIN. Le meilleur score ponctuel, 55,37 %, vient d'un témoin et ne se confirme pas. 197 profils changent trop peu de décisions pour atteindre 70 % sur cette cohorte, même toutes corrigées ; les 96 autres ont assez de marge théorique, sans l'exploiter.
