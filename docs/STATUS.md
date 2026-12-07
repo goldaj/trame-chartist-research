@@ -1,5 +1,10 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 19 h 30 : 384 cycles horaires et 303 quotidiens
+
+- 687 cycles numérotés et audits. [Frontière de volatilité H1](../results/experiments/20261207_s3r_exotic_breathcut/REPORT.md) : 55,670 %, sous le découpage fixe 55,711 % et CUT 55,714 %. [D1](../results/experiments/20261207_s3r_d1_breathcut/REPORT.md) : 54,368 %, fixe 54,419 %, TWIN 54,521 %. Aucune cible atteinte, réserve fermée.
+- [GLD](../results/experiments/20261207_s3r_exotic_gldheader/REPORT.md) : clôture de la part distincte de NAV et prix indicatif, définition et disponibilité à qualifier. [ADS](../results/experiments/20261207_s3r_d1_adsdirectory/REPORT.md) : archive unique hors budget, pas de mesure candidate ni de modèle.
+
 ## 7 décembre, 19 h 02 : 379 cycles horaires et 299 quotidiens
 
 - 678 cycles numérotés et audits. [Fusion H1](../results/experiments/20261207_s3r_exotic_wholefusion/REPORT.md) : 22 sorties de sept familles, interaction 55,650 %, CUT 55,714 %. [Fusion D1](../results/experiments/20261207_s3r_d1_wholefusion/REPORT.md) : 23 sorties, moyenne à parts égales 54,054 %, interactions 52,080 %, TWIN 54,521 %. Pas de gain établi ou de réserve ouverte.
