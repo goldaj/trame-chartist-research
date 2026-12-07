@@ -1,0 +1,5 @@
+# D1-262 SEAM — la couture entre deux bougies H1
+
+Sur les 24 coutures du dernier jour achevé, calculer log(ouverture H1 / clôture H1 précédente), distinct du corps log(clôture H1 / ouverture H1). Bougies épinglées Bitstamp H1 ; exiger 25 H1 closes consécutives. Pour chaque séquence, quatre champs : somme signée / somme absolue, part absolue dans (coutures+corps), accord des signes avec l’autre séquence, déplacement signé des six dernières heures rapporté à la somme absolue du jour (zéro si dénominateur nul). Bras TWIN, coutures, corps (échange des rôles à même dimension), et coutures permutées à l’intérieur de 24 h par origine (graine 262 et corps non bougés). L'effet probable d'une couture est microstructure/agrégation, pas un trou de cotation ou signal d'ordre. Fixture : mêmes clôtures, ouvertures distinctes ; vérifier invariance de niveau, causalité, trous et replay identique.
+
+1 826 origines D1, même masque, ridge mensuel TRISCOPE, minimum 90, embargo 20 jours. Exactitude équilibrée sur toutes, Brier, bascules, écart apparié mensuel corrigé et taux des coutures non nulles. Pas de scores sur réserve ni adaptation de la grammaire après résultat.
