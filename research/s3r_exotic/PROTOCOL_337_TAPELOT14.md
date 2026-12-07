@@ -1,0 +1,3 @@
+# H1-337 TAPELOT14 — 21 mars 2019 uniquement
+
+Premier jour non traité du calendrier après le 21 février. Une date TRAIN, Binance BTCUSDT ; référence H1 SHA-256 `2c4a969908c2570299052b4faf27b4a39561b1043babc7a65a846a6a65abaa2e`. Revue effectuée au cycle H1-334 ; après H1-335, 91,43 MiB transférés. Ne pas changer les limites 8 MiB par date et 192 supplémentaires. Un CHECKSUM et un ZIP, pas de redirection ni réessai, pas de date de substitution. Contrôler SHA-256, continuité et neuf champs des 24 heures ; rapport descriptif des rafales et du témoin de permutation intra-minute. Relecture hors réseau et recenser le coût avant une autre date. Pas de score, fit, cible, réserve, ou publication des transactions brutes.
