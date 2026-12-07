@@ -1,0 +1,3 @@
+# D1-307 M2ARRIVAL — poursuivre jusqu'à la parution du mois
+
+Suite de D1-306, uniquement les éditions du 16 et 23 février 2017 (≤512 Kio par GET, un par date, pas de redirection ni de relance), plus le cache vérifié du 9 février. Même validation de date et Table 1 ; vérifier décembre et janvier 2017, et marqueurs de proposition/provisoire dans la ligne de janvier s'il en existe. Comparer les révisions d'un mois inchangé et signaler le premier mois nouveau visible dans l'enchaînement. Date seule conservatrice : 00:00 UTC du surlendemain ; ce n'est pas une heure d'annonce. Pas de BTC ou dépenses ; publier outils, SHA et évolutions relatives seulement, replay exact depuis le cache.
