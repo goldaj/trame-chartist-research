@@ -1,0 +1,7 @@
+# H1-195 · TREASURY-H1
+
+**55,757 %** avec la pente et la courbure des taux USD modulées par le dernier mouvement du BTC, contre **55,714 %** pour CUT. L'écart de +0,043 point n'est pas établi (IC apparié mensuel 95 % [−0,042 ; +0,131]), 3 années devant CUT. Le taux non conditionné obtient 55,675 %, et le taux retardé de cinq séances 55,652 %. Brier du candidat 0,245630 contre 0,245642 pour CUT ; le témoin retardé est descriptivement un peu meilleur en Brier.
+
+43 800 origines appariées, 35 040 ajustables ; 484 décisions changent (1,11 % de masse équilibrée), trop peu pour combler les 4,286 points jusqu'à 60 %. Les archives du Trésor sont celles déjà vérifiées et [épinglées](../../../research/s3r_d1/treasury_pins.json) par D1-120, avec délai D+3 simulé. Fixtures d'interaction de signes, coupure temporelle, trou et futur ; référence et replay bit à bit. Aucun gain promu, aucune réserve ni sortie individuelle publiée.
+
+[Protocole avant analyse](../../../research/s3r_exotic/PROTOCOL_195_TREASURY.md) · [Code](../../../research/s3r_exotic/treasury.py) · [Agrégats et empreintes](metrics.json) · [Source officielle XML](https://home.treasury.gov/treasury-daily-interest-rate-xml-feed). Commande : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_exotic.treasury --private treasury_sources --out exotic195`. Reconstituer auparavant CUT H1-54 et le cache D1-120.
