@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 15 h 30 : 341 cycles horaires et 264 quotidiens
+
+- 605 cycles numérotés, audits compris. CUT H1 **55,714 %**, TWIN D1 **54,521 %**, cibles non confirmées.
+- [MULTIGATE H1](../results/experiments/20261207_s3r_exotic_multigate/REPORT.md) et [D1](../results/experiments/20261207_s3r_d1_multigate/REPORT.md) : plafonds non causaux respectifs **59,291 %** et **66,437 %** si on ne fait que choisir entre les variantes multi-échelles déjà produites et la référence. Ni score possible en pratique ni borne de nouveaux modèles.
+- H1 archives Binance 696 h cumulées, 26 dates au calendrier gelé, 97,33 MiB, [revue](../results/experiments/20261207_s3r_exotic_tapemid/REPORT.md) faite. Aucune réserve ni modification des références.
+
 ## 7 décembre, 15 h 00 : 336 cycles horaires et 259 quotidiens
 
 - 595 cycles numérotés, audits compris. CUT H1 **55,714 %**, TWIN D1 **54,521 %**, objectifs 60/70 % non confirmés.
