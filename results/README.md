@@ -426,6 +426,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [265 WHISKER](experiments/20261207_s3r_exotic_whisker/REPORT.md) : énergie signée à quatre échelles, 55,644 % contre 55,714 % CUT.
 - [266 INERTIA](experiments/20261207_s3r_exotic_inertia/REPORT.md) : frein sur les corrections, 55,687 % contre 55,714 % CUT.
 - [267 BONDWEAVE](experiments/20261207_s3r_exotic_bondweave/REPORT.md) : interaction taux-dollar, +0,0022 point non établi sur sept décisions.
+- [268 FLOWCLOCK](experiments/20261207_s3r_exotic_flowclock/REPORT.md) : prix lu aux octiles de volume, 55,529 % contre 55,714 % CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
