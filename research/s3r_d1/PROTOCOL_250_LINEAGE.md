@@ -1,0 +1,3 @@
+# D1-250 LINEAGE : compter les décisions distinctes des cycles récents
+
+À 250 cycles quotidiens, inventorier D1-201 à D1-249 uniquement. Pour chaque archive prédictive, exiger dates, labels et seuils identiques à TWIN 38 et empreinte historique vérifiée. Retenir les vecteurs float de probabilités sur la cohorte entière, exclure métadonnées et masques. Dédoublonner les 1 826 décisions binaires au seuil gelé ; compter aussi les profils différents de TWIN et le nombre de bras avec moins de 1 % des dates modifiées. Ce sont des profils observés, pas un nombre de grammaires ni des preuves indépendantes. Les audits sans prédictions sont comptés séparément. Aucun ajustement, sélection, étiquette de la réserve ou publication par cas. Deux replays exacts.
