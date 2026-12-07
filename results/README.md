@@ -521,6 +521,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [312 HOURISOBAR](experiments/20261207_s3r_exotic_hourisobar/REPORT.md) : horloge d’activité à 55,666 % contre CUT 55,714 %, 277 changements.
 - [313 TAPELOT2](experiments/20261207_s3r_exotic_tapelot2/REPORT.md) : deux autres jours TRAIN, 48/48 heures concordent ; 10,46 MiB cumulés, aucun fit.
 - [314 TAPELOT3](experiments/20261207_s3r_exotic_tapelot3/REPORT.md) : un jour complet, un fichier écarté avant lecture (>8 MiB) ; aucun fit.
+- [315 SOFTSPOT](experiments/20261207_s3r_exotic_softspot/REPORT.md) : amortissement des résidus en TRAIN, 55,534 % contre CUT 55,714 %, 763 modifications.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
