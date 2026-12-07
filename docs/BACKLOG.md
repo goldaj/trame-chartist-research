@@ -1,5 +1,10 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 18 h 27 : macro élargie en parallèle
+
+- [Atlas macro étendu](../research/data/MACRO_CROSS_ASSET_ATLAS_20261207.md). Qualifier S&P 500 et GLD à leurs vraies horloges, macro datée (M2, emploi), adjudications et horloge de hauteur/difficulté BTC ; variations inattendues à tester séparément avant interactions. Ne pas traiter les multiples bougies autour d'un seul halving comme des observations indépendantes de halvings.
+- [TWOPRESS D1](../results/experiments/20261207_s3r_d1_twopress/REPORT.md) : 52,859 %, sous TWIN et sous les sources seules. Pas de retouche des seuils. Maintenir les essais exotiques et multi-échelles.
+
 ## 7 décembre, 18 h 20 : capteurs nouveaux, pas de retouche des références
 
 - Ne pas réoptimiser MISALIGN, MUFFLE, SHADOWLINK ou CARRYTURN sur les mêmes plis. Maintenir les deux volets, avec des essais multi-échelles en parallèle des autres familles ; tester en priorité une information non réductible au dernier cours ou une règle de décision réellement différente.
