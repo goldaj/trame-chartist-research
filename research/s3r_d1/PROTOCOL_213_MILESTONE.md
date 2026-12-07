@@ -1,0 +1,3 @@
+# D1-213 — MILESTONE
+
+Audit du nombre de cycles : geler le blob de l'index précédant ce lot, compter numéros et chemins de rapports de chaque série, détecter trous, doublons et collisions de libellés, vérifier les lignes groupées et exclure XV. Calculer le compteur après ajout de ce rapport et le vérifier en relisant GitHub. Ne pas traiter des cycles, qualifications, audits ou bras comme des grammaires uniques ou des validations indépendantes. Rejouer une fixture avec trou, deux liens de même libellé et une comparaison XV exclue. Associer l'état de la référence et les limites prouvées aux rapports existants, sans score supplémentaire, prix, fit, téléchargement de données ou réserve.
