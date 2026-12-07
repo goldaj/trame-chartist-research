@@ -1,0 +1,5 @@
+# D1-211 — BULKTAIL
+
+Les mini-variations proches de zéro peuvent bruyamment dominer l'apprentissage de la direction. Même cible officielle pour toutes les journées, sans abstention ni changement de seuil. En calibration TRAIN uniquement, rang centré (milieu des ex æquo) de la valeur absolue du rendement réalisé, entre 0 et 1. Comparer poids `0,5 + rang` (plus pour grands mouvements), `1,5 − rang` (contrôle opposé), et poids 1 ; quatrième bras TWIN exact. Aucune amplitude réalisée ni aucun label TEST ne doit entrer dans une pondération ou dans le modèle au moment de la prédiction.
+
+Ajustement mensuel résiduel TWIN sur les trois marges TWIN/Daily/Compass (×10, bornées ±1). Centre/échelle TRAIN communs, ridge .1, retrait .5, minimum 90 dates TRAIN, embargo 20 jours. Sur 1 826 clôtures 2017–21 comparer BA/Brier et changements sans repondérer le test, bootstrap mensuel apparié. Gain si borne corrigée positive contre les trois contrôles et au moins 80 % des mois utilisables. Fixtures égalités et échelle du rang, témoin uniforme exact, masquer les amplitudes et directions d'évaluation. Rejouer deux fois, uniquement cache, aucune réserve ni ordre.
