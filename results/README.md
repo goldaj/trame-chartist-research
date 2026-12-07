@@ -448,6 +448,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [276 GRAYTURN](experiments/20261207_s3r_exotic_grayturn/REPORT.md) : 55,685 %, 161 décisions changées. Aucun gain.
 - [277 PRISM](experiments/20261207_s3r_exotic_prism/REPORT.md) : 19 champs cubiques à 55,622 %, Brier légèrement meilleur, direction en retrait.
 - [278 RIVET](experiments/20261207_s3r_exotic_rivet/REPORT.md) : 55,744 %, petit écart brut non confirmé contre CUT.
+- [279 RIBBON](experiments/20261207_s3r_exotic_ribbon/REPORT.md) : domination alignée 55,469 %, écart −0,245 point contre CUT.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
