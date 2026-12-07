@@ -24,3 +24,7 @@ L'[API officielle Bitstamp](https://www.bitstamp.net/api/) a fourni six captures
 ## Contexte externe distinct : Cboe VIX
 
 La [source primaire Cboe](https://www.cboe.com/tradable-products/vix/vix-historical-data) fournit 1 763 clôtures quotidiennes archivées du 2 janvier 2015 au 31 décembre 2021. Collecte [bornée](../../research/s3r_exotic/vix_source.py), cache filtré privé SHA-256 `89240e92f156d99b81dae156c1affd4b7842467dc7db1bfc96378255250f7679`. Disponible à D+3 UTC dans les essais ; approximation conservatrice, pas de suivi point-en-temps de révisions. Ceci n'est ni une cotation BTC ni un dérivé BTC. Le VIX ne bat pas le modèle de direction en [H1-172](../../results/experiments/20261206_s3r_exotic_fearlag/REPORT.md) ni en [D1-98](../../results/experiments/20261206_s3r_d1_fearlag/REPORT.md). Aucun détail de prix redistribué.
+
+## Contexte relatif spot : Bitstamp ETH/BTC
+
+L'[API OHLC primaire](https://www.bitstamp.net/api/) a retourné 1 599 cotations D1 valides sur 2016–21 (aucune en 2016, 138 en 2017, 2018–21 complets). Six archives bornées sous cache privé, empreintes et requêtes dans [les agrégats D1-101](../../results/experiments/20261206_s3r_d1_ethlead/metrics.json). Cette paire a le BTC comme devise de cotation ; ce n'est pas un substitut à BTC/USD ni un historique calculé en divisant des prix d'autres lieux. Lag minimum 24 h, pas de gain dans les [pilotes D1](../../results/experiments/20261206_s3r_d1_ethlead/REPORT.md) et [H1](../../results/experiments/20261206_s3r_exotic_ethlead/REPORT.md). Aucun détail de prix redistribué.
