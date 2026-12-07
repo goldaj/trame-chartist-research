@@ -1,5 +1,13 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 08 h 38 : 267 cycles horaires et 193 quotidiens documentés
+
+- Références inchangées : **55,714 % CUT H1** et **54,521 % TWIN D1**. Pas de nouveau gain robuste confirmé. Réserves 2022–26 fermées.
+- [DAYRELAY H1-256](../results/experiments/20261207_s3r_exotic_dayrelay/REPORT.md) : le score quotidien déjà disponible donne 55,751 %, +0,036 point brut avec un intervalle [−0,089 ; +0,158]. Le transfert inverse [HOURRELAY D1-182](../results/experiments/20261207_s3r_d1_hourrelay/REPORT.md) donne 53,04 %, sous TWIN. [BONDWEAVE H1-267](../results/experiments/20261207_s3r_exotic_bondweave/REPORT.md) n'ajoute que sept décisions modifiées, identiques en score avec un témoin sans interaction.
+- [REED H1-261](../results/experiments/20261207_s3r_exotic_reed/REPORT.md) : 55,689 % sur les phases des accents ; [OFFBEAT D1-193](../results/experiments/20261207_s3r_d1_offbeat/REPORT.md) change 348 décisions mais tombe à 52,18 %. En largeur, [WIDEBAND D1-185](../results/experiments/20261207_s3r_d1_wideband/REPORT.md) obtient 53,62 % à 128 champs supplémentaires contre 53,59 % à 16, sous TWIN.
+- Horloges institutionnelles : [38/39 éditions CFTC 2018 appariées](../results/experiments/20261207_s3r_d1_footclock18/REPORT.md), [51/52 en 2019](../results/experiments/20261207_s3r_d1_footclock19b/REPORT.md), éditions retardées et trous publiés sans score. [TRUSTCLOCK H1-260](../results/experiments/20261207_s3r_exotic_trustclock/REPORT.md) vérifie trois 8-K GBTC, dates d'acceptation et créations, sans les confondre avec des achats spot ni un signal validé.
+- [CENSUSMAP D1-186](../results/experiments/20261207_s3r_d1_censusmap/REPORT.md) vérifie 445 cycles au moment de figer son index ; les cycles incluent audits et qualifications. Vecteurs de décision, noms, évaluations et représentations sont des unités différentes.
+
 ## 7 décembre, 07 h 38 : 255 cycles horaires et 181 quotidiens documentés
 
 - Références inchangées : **55,714 % CUT H1** et **54,521 % TWIN D1**. Pas de nouveau gain robuste confirmé. Réserves 2022–26 fermées.
