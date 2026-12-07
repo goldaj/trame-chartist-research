@@ -1,0 +1,7 @@
+# D1-136 LATTICE : compresser ne suffit pas pour dépasser TWIN
+
+En conservant les 14 champs initiaux, **32 axes** pour remplacer 105 extensions conservent **95,57–95,67 %** de variance sur TRAIN. Le score de direction atteint **54,01 %** (projection aléatoire : 53,49 %), contre **53,71 %** pour CROSSCUT complet et **54,52 %** pour TWIN. La différence de +0,31 point contre CROSSCUT se retrouve sur quatre ans sur cinq, mais la borne corrigée reste négative (−0,37 point). La configuration en huit axes conserve 59,89–61,03 % de variance sur TRAIN et ne donne que 53,10 %.
+
+1 826 clôtures cibles 2017–21 ; 542 décisions changent avec 32 axes (29,63 % de masse équilibrée), 474 avec huit axes (25,93 %). Brier 0,247508 avec 32 axes et 0,247736 pour TWIN, mais le témoin aléatoire 32 fait légèrement mieux (0,247492). Une grande part de variance conservée ne garantit ni information utile à la direction ni supériorité sur un token simple.
+
+[Protocole avant score](../../../research/s3r_d1/PROTOCOL_136_LATTICE.md) · [Code](../../../research/s3r_d1/lattice_d1_136.py) · [Agrégats et empreintes](metrics.json). Deux exécutions identiques, TWIN et CROSSCUT reproduits bit à bit, axes adaptés à TRAIN seul. Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_d1.lattice_d1_136 --out daily136`. Réserves 2022–26 intactes.
