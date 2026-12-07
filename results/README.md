@@ -438,6 +438,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [271 LATCH](experiments/20261207_s3r_exotic_latch/REPORT.md) : 55,686 %, sous CUT, 888 décisions changées.
 - [272 COTMARGIN](experiments/20261207_s3r_exotic_cotmargin/REPORT.md) : positions CFTC 55,681 %, 151 décisions changées. Aucun gain.
 - [273 CHORDLENS](experiments/20261207_s3r_exotic_chordlens/REPORT.md) : moment des aires à 55,568 %, 1 401 changements, aucun gain directionnel.
+- [274 SHELF](experiments/20261207_s3r_exotic_shelf/REPORT.md) : échantillon de carnet renvoie HTTP 302, aucune archive ni fit.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
