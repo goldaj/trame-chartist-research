@@ -1,5 +1,10 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 22 h 36 : grammaires à état et enchevêtrement
+
+- Demande de Jason : le passé des tokens peut choisir la grammaire du suivant, sans fermer fictivement le fragment ouvert. Premier test : rupture/répétition selon les deux signes des fragments déjà clos, contre règles constantes et alternance indépendante. Mesurer fréquence, durée et stabilité, tester à H+1 et J+1.
+- Distinguer ensuite trois mécanismes : **bascule** (état causal du parseur, hystérésis ou durée minimale), **emboîtement** (une règle parent ouvre une sous-lecture sur bougies plus fines, sans effet rétroactif), **enchevêtrement** (deux grammaires lisent en parallèle, leur désaccord est une entrée, sans choisir le résultat après coup). Pour isoler chaque effet, contrôler coûts, support, durées et fréquences, même modèle et même cible, comparer au même ensemble avec routage fixe/indépendant. Suivre règles jamais utilisées, temps ouvert, désaccord et corrections réelles. Cela reste dans l’axe prioritaire sans interrompre macro, multi-échelles ou les autres modèles.
+
 ## 7 décembre, 22 h 06 : la grille de grammaire devient prioritaire
 
 - Prioriser le guide sur les deux horizons sans interrompre les autres axes, ni changer leur cadence. Le premier pilote factorisé n'a pas trouvé de gain attribuable aux liaisons. Étape suivante : règles typées transférables entre formes de surface inédites, avec contrôle de durée et d'ordre apparié. S'appuyer sur les deux tests synthétiques TYPECHECK, pas sur leur score comme preuve de marché.
