@@ -550,6 +550,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [328 TAPELOT11](experiments/20261207_s3r_exotic_tapelot11/REPORT.md) : 48 heures exactes, 600 h cumulées, audit du budget avant le prochain lot.
 - [329 TAPEREVIEW](experiments/20261207_s3r_exotic_tapereview/REPORT.md) : 16 jours TRAIN et 6 MONITOR, 85,22 MiB ; budget serré pour les grosses dates, aucun modèle.
 - [330 WICKCHOIR](experiments/20261207_s3r_exotic_wickchoir/REPORT.md) : mèches/volume multi-échelle 55,657 % contre CUT 55,714 %.
+- [331 TAPELOT12](experiments/20261207_s3r_exotic_tapelot12/REPORT.md) : 24 heures exactes, 88,37 MiB avant la revue, aucun modèle.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
