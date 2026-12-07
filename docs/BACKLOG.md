@@ -1,5 +1,11 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 10 h 37 : couverture du carnet et priorité aux signaux indépendants
+
+- Carnet : privilégier la qualification métrique de l'API replay publique plutôt qu'un deuxième essai du CSV. Une reconstruction peut perdre son état au milieu d'une minute ; avant un fit, estimer trous et réinitialisations sur des dates fixées, avec les temps de réception, sans republier données brutes ni extrapoler. Aucun contournement de refus ni source payante.
+- GBTC : les deux trimestres appariés ne fournissent aucune nouvelle émission ; ne pas convertir un agrégat trimestriel en événement disponible avant publication ni prendre ces parts pour des achats spot. Éviter les essais sans couverture suffisante.
+- Nommer chaque expérience par ID et mécanisme pour éviter la confusion (PRISM et STRATUM réutilisés comme libellés, mécanismes distincts) ; vérifier tôt qu'un témoin n'est pas algébriquement identique. Conserver le plan de confirmation indépendant et le suivi de taille/durée apparié.
+
 ## 7 décembre, 09 h 37 : passer à d'autres sources sans rejouer les mêmes impasses
 
 - CFTC : qualification et tests initiaux H1/D1 terminés, pas de signal directionnel établi. Ne pas réoptimiser la représentation sur les mêmes dates sans mécanisme réellement différent.
