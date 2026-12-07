@@ -1,0 +1,7 @@
+# D1-128 CHAMBER : la résonance BTC/USD et ETH/BTC ne bat pas TWIN
+
+**53,22 %** contre **54,52 %** (−1,31 point ; intervalle apparié [−2,61 ; −0,21] points). Sans phase, le témoin d'amplitude obtient 54,14 % ; avec fenêtre déformée, 53,71 %. Le Brier monte à 0,247990 (TWIN 0,247736) pour le candidat. Sur le sous-ensemble ajustable, TWIN atteint 55,75 % et CHAMBER 51,77 % : le manque de couverture ne suffit pas à expliquer la baisse.
+
+Sur 1 826 clôtures cibles 2017–21, 713 ont une fenêtre complète et 599 sont ajustables. 66 décisions changent (3,58 % de masse équilibrée), 6 des 20 mois ajustables dépassent TWIN. Deux fréquences et un autre instrument n'établissent ni une cyclicité stable ni l'orientation d'un lien causal. La période de disponibilité des archives ETH/BTC n'est pas une période indépendante pour la sélection.
+
+[Protocole avant score](../../../research/s3r_d1/PROTOCOL_128_CHAMBER.md) · [Code](../../../research/s3r_d1/chamber.py) · [Agrégats et empreintes](metrics.json). Deux exécutions identiques, fixtures causalité et trous OK. Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_d1.chamber --private ethphase_sources --out daily128`. Réserves 2022–26 intactes.
