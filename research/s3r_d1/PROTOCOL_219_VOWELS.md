@@ -1,0 +1,5 @@
+# D1-219 VOWELS : distinguer direction et énergie dans le mot quotidien
+
+Analogie phonétique : consonnes = signes des retours, voyelles = leurs amplitudes relatives. Découper en six groupes causaux de quatre heures complètes. Dans chaque groupe, calculer le signe moyen, le retour signé divisé par la variation absolue totale et leur écart. Comparer le produit signe moyen × écart (interaction) et l'écart (total 12 champs) à deux témoins de 12 champs : signe moyen plus écart sans produit, et produit après déphasage de deux heures circulaire du mot quotidien. TWIN seul comme référence ; jamais d'heure postérieure à la clôture. Les interactions ne sont pas un pari de gain sans témoin.
+
+Même historique pré-2022, cohorte fixe 1 826 jours Bitstamp 2017–21, cinq plis annuels, ridge et embargo 20 jours de TWIN. Balanced accuracy, Brier, désaccords, IC mensuels appariés et hypothèses concordantes sur quatre années pour qualifier. Fixture d’égalité des amplitudes, déphasage, rescalage et modification future. Rejeu CPU exact sur données autorisées, pas de sortie par cas ni de nouvelle validation indépendante.
