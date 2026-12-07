@@ -1,5 +1,10 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 7 décembre, 19 h 02 : fusion des sorties achevée, fusion des entrées à examiner
+
+- Ne pas réoptimiser WHOLEFUSION. Séparer fusion des prévisions et grammaire commune avec prix, volume et publications intégrés selon horloges observables ; ajouter des sources qualifiées, pas des étiquettes d'absence. Tester apprentissage conjoint et ablations par famille.
+- Conserver les branches nouveaux découpages et modèles, macro, multi-échelles et capteurs exotiques en parallèle. M2 : [226 publications datées](../results/experiments/20261207_s3r_d1_m2manifest/REPORT.md) mais pas autant de mesures nouvelles ; halving : [en-têtes d'un repère vérifiés](../results/experiments/20261207_s3r_exotic_heightpage/REPORT.md), hauteur continue à qualifier.
+
 ## 7 décembre 2026 · Cinq découpages et lecture des sous-bougies
 
 Conserver le contraste de synchronisation des couloirs horaires (+0,827 point face au retard) comme hypothèse pour une réplication sur une cohorte indépendante à définir. Les sous-bougies ont déjà été testées, avec 100 % de couverture sur les deux horizons. Le modèle à deux échelles n'a franchi le seuil de qualification à aucun horizon. Les comparaisons de géométrie à venir doivent distinguer un gain de synchronisation d'un gain sur CUT. [Résultats](../results/experiments/20261207_boundary_grammars/REPORT.md) · [Transfert d'échelle](../results/experiments/20261207_boundary_grammars_intrabar/REPORT.md)
