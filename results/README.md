@@ -368,6 +368,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [236 STRINGENDO](experiments/20261207_s3r_exotic_stringendo/REPORT.md) : 55,697 % contre 55,714 % CUT ; les intervalles en rotation font aussi bien.
 - [237 ANNULUS](experiments/20261207_s3r_exotic_annulus/REPORT.md) : 55,611 % contre 55,714 % CUT ; le contraste centre–couronne ne qualifie pas de gain.
 - [238 PEGSTRESS](experiments/20261207_s3r_exotic_pegstress/REPORT.md) : 55,701 % contre 55,714 % CUT ; les 24 archives USDC/USDT sont épinglées, aucun gain établi.
+- [239 COVWORD](experiments/20261207_s3r_exotic_covword/REPORT.md) : 55,211 % contre 55,714 % CUT ; les 341 paramètres ne battent pas les versions diagonales.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
