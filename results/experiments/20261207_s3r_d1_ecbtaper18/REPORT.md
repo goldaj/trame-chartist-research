@@ -1,6 +1,6 @@
 # D1-338 · ECBTAPER18 : annoncer n’est pas mettre en œuvre
 
-Les huit décisions monétaires du [calendrier BCE 2018](https://www.ecb.europa.eu/press/pr/date/2016/html/ecb.pr161219.en.html) ont un communiqué original associé. Le triplet des taux reste inchangé à 0 / 25 / −40 pb sur les huit : une grammaire des seuls taux aurait manqué la transition des achats nets.
+Les huit décisions monétaires du [calendrier BCE 2018](https://www.ecb.europa.eu/press/pr/date/2016/html/pr160914.en.html) ont un communiqué original associé. Le triplet des taux reste inchangé à 0 / 25 / −40 pb sur les huit : une grammaire des seuls taux aurait manqué la transition des achats nets.
 
 | Communiqué d’époque | APP courant déclaré (Md€/mois) | Passage à 15 | Fin des achats nets |
 |---|---:|---|---|
