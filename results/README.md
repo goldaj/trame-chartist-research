@@ -362,6 +362,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [233 ZEROATOM](experiments/20261207_s3r_exotic_zeroatom/REPORT.md) : isoler les 49 égalités donne 55,256 %, sous CUT 55,714 %.
 - [234 ORTHOGRAPH](experiments/20261207_s3r_exotic_orthograph/REPORT.md) : 55,480 % contre 55,714 % CUT ; les signes autour des changements d’amplitude n’apportent pas de gain.
 - [235 RISKDIFFUSE](experiments/20261207_s3r_exotic_riskdiffuse/REPORT.md) : 55,693 % contre 55,714 % CUT ; les deux horizons de volatilité pris séparément font mieux.
+- [236 STRINGENDO](experiments/20261207_s3r_exotic_stringendo/REPORT.md) : 55,697 % contre 55,714 % CUT ; les intervalles en rotation font aussi bien.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
