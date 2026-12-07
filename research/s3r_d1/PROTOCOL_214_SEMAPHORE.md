@@ -1,0 +1,5 @@
+# D1-214 — SEMAPHORE
+
+Traiter les signes du trio de marges gelées TWIN/Daily/Compass (strictement au-dessus ou non du seuil TRAIN) comme un alphabet sur trois bits. Ajouter aux trois marges courantes bornées (×10, ±1) : fraction de mots identiques au mot courant sur les sept jours achevés précédents, fraction moyenne de bits identiques, et longueur du suffixe contigu du mot courant divisée par sept (sans compter aujourd'hui). Témoins : marges courantes seules, ou calcul des trois statistiques sur les jours 8 à 14 précédents, et TWIN. Même couverture sur quinze origines contiguës, TWIN exact sinon ; aucune donnée de marché future ni aucun label employé pour former ces champs.
+
+1 826 clôtures 2017–21 ; fit résiduel mensuel D1-211, minimum 90 dates TRAIN de l'intersection et embargo de 20 jours. Brier, BA, changements, bootstrap mensuel apparié, borne corrigée positive contre les trois contrôles et au moins 80 % des mois actifs devant chacun. Fixtures permutations de mots, trou, futur et masquage des labels test ; rejeu exact. Aucun téléchargement, réserve ni ordre.
