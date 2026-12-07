@@ -1,0 +1,5 @@
+# H1-382 GLDZIP — archive sponsor sans lire les cours
+
+Suite de REFUGEOPEN, HEAD 200 XLSX mais sans taille annoncée. Un GET sur la même URL sponsor, `Range: bytes=0-4095`, encodage identity, sans redirection ni reprise réseau. Si HTTP 206, accepter au plus 4 Kio et mesurer plage/total/signature. Si HTTP 200, vérifier au maximum 2 Mio plus un octet pour savoir si le classeur complet tient dans le budget ; refuser formellement toute taille déclarée supérieure. Pour XLSX complet, inspecter répertoire ZIP et, si ≤128 Kio, seulement `xl/workbook.xml` pour inventaire des feuilles et empreinte. Ne pas ouvrir les feuilles, les valeurs, ni publier le classeur. Pas de second appel. Rejouer le verdict local et vérifier par fixtures la borne et l'absence de lecture des cellules.
+
+GLD action ETF distincte de l'or spot/LBMA et de la valeur liquidative. Ne pas attribuer une heure ou un vintage à une observation avant examen des métadonnées de publication. Aucun prix BTC, aucune corrélation ni modélisation, réserve fermée.
