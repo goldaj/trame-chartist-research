@@ -1,0 +1,6 @@
+# D1-136 LATTICE : compression contrôlée d'un token enrichi
+
+Hypothèse : préserver les combinaisons qui expliquent le plus de variance parmi les 105 extensions de CROSSCUT peut être plus utile que donner chaque interaction au décodeur. Une variance préservée n'est pas un gain de direction.
+
+- Repartir du token TWIN 14 et des 105 carrés/produits D1-96 calculés sur la même grille, normalisation D1-96 dans TRAIN seulement. Conserver intégralement les 14 champs initiaux. Représenter les 105 autres par les 8 ou 32 premiers axes PCA centrés TRAIN, pas de blanchiment. Comparer à une projection orthonormale aléatoire sur le même nombre de dimensions (QR fixe, seed 20261206), à CROSSCUT complet reproduit bit à bit, et TWIN gelé. Diagnostics de rang et part de variance TRAIN préservée pour chacun. Aucun choix d'axes avec les cibles.
+- 1 826 clôtures cibles 2017–21 ; même TRAIN annuel expansif, embargo 20 jours, ridge 0,1, mêmes seuils et prédictions de référence. BA/Brier et masse des décisions, 2 000 blocs mensuels appariés ; six contrastes préétablis (trois témoins pour chacune des deux largeurs) et borne basse unilatérale corrigée >0, ≥4/5 années gagnées. Fixtures faible rang et absence d'effet de l'édition du test sur les axes, rejeu exact ; réserves 2022–26 intactes ; pas de trading.
