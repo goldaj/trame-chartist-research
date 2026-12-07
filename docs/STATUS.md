@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 03 h 36 : 208 cycles horaires et 133 quotidiens documentés
+
+- Les références de direction sur les cohortes historiques 2017–21 restent **55,714 %** (CUT H1) et **54,521 %** (TWIN D1). Aucun objectif confirmé. [CIRCUIT](../results/experiments/20261207_s3r_exotic_circuit/REPORT.md) réduit 1 131 vecteurs horaires éligibles à 617 suites de décisions distinctes, sur les mêmes données. Aucune variante ne bat CUT après correction simultanée de la direction ou du Brier.
+- [FORKTEST](../results/experiments/20261207_s3r_d1_forktest/REPORT.md) chiffre les erreurs à éviter : sur les désaccords d'UNION-D1, 80 % des erreurs de TWIN à corriger si 90 % de ses bonnes réponses sont préservées, pour atteindre 70 % en moyenne sur cette cohorte **avec un capteur artificiel**. Ce n'est pas une grammaire validée.
+- [PARALLAX H1](../results/experiments/20261207_s3r_exotic_parallax/REPORT.md) : réseau 482 paramètres, 60 mises à jour, 55,302 % ; 1 922 paramètres, 180 mises à jour, 55,238 %. L'auxiliaire H3 ne modifie que zéro à deux décisions face aux témoins de même largeur. [CHAMBER D1](../results/experiments/20261207_s3r_d1_chamber/REPORT.md) : la résonance BTC/USD et ETH/BTC 53,22 %, sans gain. [LEXICON-SUFFIX](../results/experiments/20261207_s3r_d1_lexicon/REPORT.md) change 394 décisions, mais reste sous TWIN. Les réserves 2022–26 restent fermées.
+
 ## 7 décembre, 02 h 37 : une complémentarité théorique, pas encore exploitable
 
 - [UNION-H1](../results/experiments/20261207_s3r_exotic_union/REPORT.md) et [UNION-D1](../results/experiments/20261207_s3r_d1_union/REPORT.md) : le vote unanime donne 55,65 % et 54,57 %. En choisissant seulement *après avoir vu la réponse*, les quatre modèles de chaque panel permettent 61,19 % et 77,00 %. Ces nombres ne sont ni des prévisions ni des plafonds pour le marché.
