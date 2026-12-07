@@ -1,0 +1,3 @@
+# D1-194 FOOTCLOCK20A — premier semestre de situation 2020
+
+Contrôler les pages originales du TFF Futures Only pour le CME BTC, contrat 133741, du 1er janvier au 30 juin 2020 selon l'instantané épinglé, dans la continuité de D1-187, H1-264 et D1-192. Une requête maximum par page absente, cache, aucun nouvel essai après erreur ou refus, limite de taille. Vérifier type et date de situation, pied unique et chiffres du contrat, exclure toute mention explicite de correction ou révision ; conserver les trous. Calculer nombre apparié, motifs des exclusions, délais d'édition et ruptures de continuité. Le pied ne prouve pas une première publication. Aucun score, aucun entraînement, aucune bougie réservée. Replay métriques par cache exact et publication sans HTML brut.
