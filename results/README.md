@@ -262,6 +262,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [183 MASKLEX](experiments/20261207_s3r_exotic_masklex/REPORT.md) : le lexique par mots masqués donne 55,426 % contre 55,714 % pour CUT.
 - [184 CARRYCLASH](experiments/20261207_s3r_exotic_carryclash/REPORT.md) : le couplage prix spot–financement donne 55,677 % contre 55,714 % pour CUT.
 - [185 FEDPULSE](experiments/20261207_s3r_exotic_fedpulse/REPORT.md) : après 39 réunions ordinaires du FOMC, +0,009 point non confirmé face à CUT ; 12 décisions changées.
+- [186 BRIDGEFX](experiments/20261207_s3r_exotic_bridgefx/REPORT.md) : fixtures passées ; source BCE indisponible, aucun score marché.
 
 ## Index historique
 - [A3C_RESULTS_20261025.md](../research/architecture_comparison/A3C_RESULTS_20261025.md)
