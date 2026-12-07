@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 7 décembre, 22 h 15 : 415 cycles horaires et 330 quotidiens
+
+- 745 cycles et audits, repères CUT 55,714 % et TWIN 54,521 %, réserve fermée, cibles non atteintes.
+- [Guide prioritaire](../research/token_grammar/GUIDE_BONNE_GRAMMAIRE_20261207.md). [Token factorisé H1](../results/experiments/20261207_s3r_exotic_factortoken/REPORT.md) : liaisons 55,684 %, sans liaison 55,735 % brut, aucun gain établi. [D1](../results/experiments/20261207_s3r_d1_factorphrase/REPORT.md) : 52,097 %, sous TWIN. [Transfert de formes H1](../results/experiments/20261207_s3r_exotic_surfacetransfer/REPORT.md) : couverture 100 % des transitions inédites contre 34,01 % de surface, sans gain de direction.
+- [Budget de représentation D1](../results/experiments/20261207_s3r_d1_tokenbudget/REPORT.md) : −33,5 % de bits adaptatifs, même précision quantifiée et aucun fit. Macro : [huit communiqués BCE 2019](../results/experiments/20261207_s3r_d1_ecbreconcile/REPORT.md) et [cinq opérations ON RRP](../results/experiments/20261207_s3r_exotic_rrpwindow/REPORT.md) qualifiées, horloges exactes de publication non établies.
+
 ## 7 décembre, 21 h 45 : 409 cycles horaires et 325 quotidiens
 
 - 734 cycles numérotés et audits. Repères CUT 55,714 % et TWIN 54,521 %, réserve fermée, cibles 60 % et 70 % non atteintes.
