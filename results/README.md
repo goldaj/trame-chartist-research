@@ -238,6 +238,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [233 CODEGAIN](experiments/20261207_s3r_d1_codegain/REPORT.md) : lexique standardisé 52,402 % (393 changements) contre 54,639 % original (4), TWIN 54,521 %.
 - [234 SOFTEDGE](experiments/20261207_s3r_d1_softedge/REPORT.md) : amortissement des petites variations en TRAIN, 52,750 % contre TWIN 54,521 %, cible d’évaluation inchangée.
 - [235 AMPHEAD](experiments/20261207_s3r_d1_amphead/REPORT.md) : amplitude auxiliaire sans changement contre les deux témoins réseau, 54,328 % contre TWIN 54,521 %.
+- [236 ISOBARS](experiments/20261207_s3r_d1_isobars/REPORT.md) : quatre tranches d’activité égale à 54,224 % contre TWIN 54,521 %, 44 décisions changées.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
