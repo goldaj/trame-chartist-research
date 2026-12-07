@@ -1,0 +1,7 @@
+# H1-286 — BOOKSTATE : une arrivée tardive change réellement le carnet reconstruit
+
+Sur la [minute de replay vérifiée](../20261207_s3r_exotic_booktick/REPORT.md), un snapshot explicitement généré initialise la reconstruction. Avant lui, un delta a dû être ignoré. Sur 31 deltas, 30 ont pu être appliqués après le snapshot, donnant 31 états valides en comptant le snapshot. 425 mises à zéro, dont 413 niveaux déjà présents retirés. Après le premier état, 27 changements des meilleurs prix et un changement des quantités à mêmes meilleurs prix.
+
+À la 30e seconde, il y a 17 messages dans le préfixe reçu, contre 18 si on admet les deltas d'après leur horloge exchange. Les deux états sont syntaxiquement valides, mais **les meilleurs prix et les quantités diffèrent**. Il faut donc reconstruire selon la réception et refuser tout état avant un snapshot. Ce contrôle n'établit pas l'origine du retard, ni l'exactitude de chaque niveau par rapport à une source indépendante.
+
+Aucun nouvel appel et aucun résultat directionnel. Tests synthétiques de retrait, remplacement, retard, déconnexion et récupération ; reproduction exacte. Protocole `ae40a579f7e1dcb51cd74464cec00378be7d86bc`. Code `research/s3r_exotic/bookstate_h1_286.py` ; `python -m research.s3r_exotic.bookstate_h1_286 --out exotic286`. [Compteurs et empreintes](metrics.json), sans messages, prix ou tailles bruts. Réserves intactes et aucun ordre.
