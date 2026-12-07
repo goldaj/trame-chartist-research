@@ -1,0 +1,7 @@
+# H1-210 LIMEN : le flux Binance ne reconnaît pas mieux les erreurs de CUT
+
+**55,722 %** contre **55,714 %** (+0,007 point ; intervalle apparié [−0,105 ; +0,108] point). Le candidat corrige 240 erreurs mais dégrade 238 bonnes réponses. Le témoin à marge seule donne 55,725 % (102 corrigées, 99 dégradées), celui à flux ancien 55,710 % (99 et 99). Aucun avantage établi pour le flux courant, ni gain sur le Brier au-delà du témoin de marge (0,245639 contre 0,245638).
+
+43 800 origines, 37 668 fenêtres de flux communes et 4 182 désaccords éligibles. 478 décisions changent (1,09 % pondéré). Le candidat gagne uniquement en 2021 face à CUT ; ce n'est pas une validation. La première fixture avec toutes les cases éligibles ne créait aucun avantage sous pondération équilibrée ; elle a été rendue discriminante avant calcul des scores réels. Les métriques et empreintes d'entrée ont ensuite été complétées sans changer la règle gelée.
+
+[Protocole avant score](../../../research/s3r_exotic/PROTOCOL_210_LIMEN.md) · [Code](../../../research/s3r_exotic/limen_h1_210.py) · [Agrégats et empreintes](metrics.json). Deux exécutions identiques, causalité et trous OK. Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.s3r_exotic.limen_h1_210 --private crossvenue02 --out exotic210`. Réserves 2022–26 intactes.
