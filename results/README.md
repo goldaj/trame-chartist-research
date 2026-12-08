@@ -1277,6 +1277,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [694 BOJREALIZED](experiments/20261208_s3r_exotic_bojrealized/REPORT.md) : achats −20,74 % d’un mois à l’autre, régime opérationnel 13 jours après annonce ; 0 h quotidienne qualifiée.
 - [695 ADAPTALIGN](experiments/20261208_s3r_exotic_adaptalign/REPORT.md) : alignement horaire des phrases 55,6587 %, sans heure 55,6580 %, CUT 55,7143 %.
 - [696 INKHIERARCHY](experiments/20261208_s3r_exotic_inkhierarchy/REPORT.md) : aucune fusion de 8 ou 16, 55,694 % contre CUT 55,714 %, aucun gain établi.
+- [697 GRIDCLOCK](experiments/20261208_s3r_exotic_gridclock/REPORT.md) : la demande ERCOT imputée peut égaler la prévision par construction ; 0/3 paires d’époque qualifiées.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
