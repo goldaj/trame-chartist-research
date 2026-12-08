@@ -1,0 +1,3 @@
+# H1-576 WEATHERCLOCK — qualification uniquement
+
+Nouvelle source macro exogène candidate : NOAA/CPC 6–10 Day Temperature Outlook, non températures réalisées, non séries EIA. Vérifier la nature des probabilités, les dates de lancement vs période visée, horloge ET et caractère officiel/archivé. Échantillon fixé : un bulletin de février 2021 avant le froid du Texas (11 ou 12 février, d'abord le 11), un en heure d'été (15 mars 2021, sinon 16). Chercher pièces NOAA originales, éventuellement heure d'en-tête horodatée à ne pas confondre avec première réception ; en cas d'heure inconnue indiquer un jour local complet après date vérifiée et pas de fit. Maximum six pièces courtes. Réserve fermée, aucun calcul de direction ni ordre.
