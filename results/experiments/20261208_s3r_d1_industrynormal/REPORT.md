@@ -1,0 +1,7 @@
+# D1-520 · INDUSTRYNORMAL
+
+Les douze éditions ordinaires de 2019 du [calendrier G.17 de la Fed](https://www.federalreserve.gov/releases/g17/release_dates.htm) ont été recoupées sur leurs tables d’origine. 36/60 éditions ordinaires 2017–21 sont auditées en intégrant 2020 et 2021. Douze embargos confirmés à 09 h 15 Eastern ; après 1 h de marge, première origine D1 à 00 h UTC le lendemain. Il ne s’agit pas d’une attestation de réception heure par heure.
+
+Huit annonces sur douze ont un secteur évoluant dans le sens opposé au total, avec étendue médiane intersectorielle de 2,9 points. Deux inversions sur 44 comparaisons entre première valeur et édition suivante : services publics de janvier +0,4 % → −0,9 % ([15 mars](https://www.federalreserve.gov/releases/g17/20190315/g17.pdf#page=1)), production totale de mars −0,1 % → +0,2 % ([15 mai](https://www.federalreserve.gov/releases/g17/20190515/g17.pdf#page=1)). Deux autres changements impliquent exactement zéro au niveau d’arrondi publié. En avril, la publication donnait la première lecture de mars ; le changement de mai ne pouvait pas servir à cette origine. Cette tranche constitue un point de comparaison pré-pandémique, pas une preuve d’effet BTC.
+
+Deux replays déterministes : `python -m research.token_grammar.industrynormal_d1`. Aucun fit ; réserve fermée. [Protocole](PROTOCOL.md) · [Métriques et sources](metrics.json) · [Code](../../../research/token_grammar/industrynormal_d1.py)
