@@ -655,6 +655,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [645 STUMPPHRASE](experiments/20261209_s3r_d1_stumpphrase/REPORT.md) : quatre souches sur ordre 52,294 %, Ridge ordre 53,054 %, TWIN 54,521 %.
 - [646 FUELDIVERGENCE](experiments/20261209_s3r_d1_fueldivergence/REPORT.md) : deux chocs régionaux 2016–17, même signe d’aval mais signe d’amont opposé ; aucun fit.
 - [647 WEEKRULER](experiments/20261209_s3r_d1_weekruler/REPORT.md) : amplitude H4 classée selon la semaine 52,732 %, rangs internes 53,317 %, TWIN 54,521 %.
+- [648 ECBREFERENCECLOCK](experiments/20261209_s3r_d1_ecbreferenceclock/REPORT.md) : deux PDF BCE constatés, publication retardée de 90 min à partir du 1er juillet 2016 ; aucun fit.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
