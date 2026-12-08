@@ -1,0 +1,5 @@
+# H1-651 WORDDIFFUSION — partager une erreur entre mots qui ne diffèrent que d’un signe
+
+Sur les huit signes de corps H1 clos avec garde 1 h, créer le graphe exhaustif de 3^8 mots. Relier les deux substitutions possibles par position. Chaque pli entraîne seulement le compte et la somme des résidus y−CUT en TRAIN pour chaque mot. Appliquer quatre pas du noyau moitié identité/moitié voisins, poids sur les positions 1 à 8 (récent plus lourd). Diffuser séparément les comptes et les sommes avant division, régularisation constante +1 au dénominateur, ajouter la moitié du résidu à CUT et borner dans [0,1]. Témoins : poids inversés à même graphe, poids uniformes, mêmes mots sans diffusion, et Ridge sur les huit signes. Aucune valeur cible de test pour lisser les voisins. Pas de sélection de profondeur ou de poids. Mesurer mots inédits dans TRAIN et désaccords, et vérifier que la diffusion conserve masse et écarte symétriquement l'ordre dans la fixture. Source, repli exact hors masque et invariance au futur.
+
+43 800 origines, min720, embargo20 h, précision équilibrée, Brier et IC mensuel, deux replays exacts. Aucun marché au-delà de 2021.
