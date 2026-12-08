@@ -4,10 +4,10 @@ Le [calendrier historique de la Fed](https://www.federalreserve.gov/releases/g17
 
 | Édition originale | Mois | Total | Manufact. | Mines | Énergie et services publics |
 |---|---|---:|---:|---:|---:|
-| [20210915](https://www.federalreserve.gov/releases/g17/20210915/g17.pdf#page=1) | 2021-08 | +0,2 % | -0,6 % | +0,4 % | +3,3 % |
-| [20211018](https://www.federalreserve.gov/releases/g17/20211018/g17.pdf#page=1) | 2021-09 | -0,7 % | -2,3 % | -1,3 % | -3,6 % |
-| [20211116](https://www.federalreserve.gov/releases/g17/20211116/g17.pdf#page=1) | 2021-10 | +1,2 % | +4,1 % | +1,6 % | +1,2 % |
-| [20211216](https://www.federalreserve.gov/releases/g17/20211216/g17.pdf#page=1) | 2021-11 | +0,7 % | +0,7 % | +0,5 % | -0,8 % |
+| [20210915](https://www.federalreserve.gov/releases/g17/20210915/g17.pdf#page=1) | 2021-08 | +0,4 % | +0,2 % | -0,6 % | +3,3 % |
+| [20211018](https://www.federalreserve.gov/releases/g17/20211018/g17.pdf#page=1) | 2021-09 | -1,3 % | -0,7 % | -2,3 % | -3,6 % |
+| [20211116](https://www.federalreserve.gov/releases/g17/20211116/g17.pdf#page=1) | 2021-10 | +1,6 % | +1,2 % | +4,1 % | +1,2 % |
+| [20211216](https://www.federalreserve.gov/releases/g17/20211216/g17.pdf#page=1) | 2021-11 | +0,5 % | +0,7 % | +0,7 % | -0,8 % |
 
 Les composantes s’opposent au total dans deux des quatre annonces : mines en août et services publics en novembre. Sur 12 couples première valeur / valeur imprimée dans l’édition suivante, **deux inversions** : août, total +0,4 % → −0,1 % et fabrication +0,2 % → −0,4 %, connus seulement à l’édition d’octobre. Le choc Ida peut expliquer des variations groupées ; ce n’est ni une mesure de surprise (pas de consensus) ni une preuve de prévision BTC. La prochaine étape est d'étendre l’extraction aux 60 éditions originales en distinguant estimation initiale et révision du même mois.
 
