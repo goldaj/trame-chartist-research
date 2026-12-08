@@ -1,0 +1,9 @@
+# H1-663 ACCENTTIES — deux accents de même heure n’ont pas d’ordre observé
+
+Sur **43 056 fenêtres Bitstamp** de H1-657, **30 923** contiennent au moins une heure où les deux prédicats sont vrais. Inverser le parcours logiciel de prix→volume à volume→prix ne change aucune paire pour la priorité ancienne, mais change l’identité des paires dans **18 004 fenêtres (41,8 %)** pour la priorité récente. Le nombre de paires change dans 2 224 de ces fenêtres et les champs finaux dans 15 901.
+
+Avec une convention commune, qui traite les deux événements de même heure comme une paire non ordonnée réservée à cette heure, le contraste ancien/récent passe de **16 165 à 6 484 fenêtres** aux paires différentes (37,5 % → 15,1 %). Il reste 548 fenêtres au nombre différent et 6 203 aux champs différents. L’hypothèse n’était donc ni un pur artefact ni isolée du mode de lecture. La nouvelle convention rend les deux parcours logiciels équivalents, sans prétendre que des transactions sous-jacentes se sont réellement produites en même temps.
+
+Sur 43 054 couples de fenêtres à une heure d’écart, même après exclusion des paires traversant leurs limites, repartir à la frontière suivante change des paires au cœur des onze heures communes dans 3 792 cas pour la priorité ancienne (8,8 %), 2 457 pour la récente (5,7 %). Un parseur de fenêtre et un état continu ne sont pas interchangeables. Le résultat synthétique connu 0 / 2 228 / 706 sur 4 096 historiques est reproduit ; la fixture A–B–A démontre pourquoi localement. Pas de nouveau fit ni lecture des cibles ; aucun score ne change.
+
+[Protocole](PROTOCOL.md), [métriques](metrics.json), [outil](../../../research/token_grammar/accentties_h1.py). Deux replays exacts : `PYTHONPATH=$PWD/deps:$PWD:$PWD/research/token_grammar python research/token_grammar/accentties_h1.py`, grille H1-657 épinglée, réserve fermée.
