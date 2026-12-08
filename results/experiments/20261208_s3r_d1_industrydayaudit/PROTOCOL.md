@@ -1,0 +1,3 @@
+# D1-524 · INDUSTRYDAYAUDIT
+
+Audit sans fit de D1-522. Vérifier les 258 jours ajustés alignés, 43 éditions à six jours. Regrouper en tranches 0–1, 2–3, 4–5 jours UTC depuis la première origine admissible, sans choix de sous-fenêtre. Compter réparations/dommages, nombre d'éditions ayant des changements, BA et Brier différentiels par âge et année contre TWIN, additif et titre. Diagnostic leave-one-edition-out sans recalcul et exclusion de 2020 descriptifs, plus rendement de score sans baisse de Brier non garanti. Rejouer les agrégats deux fois. Pas de nouveau modèle ni réserve, données par cas privées.
