@@ -559,6 +559,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [549 BORDERREBOUND](experiments/20261208_s3r_d1_borderrebound/REPORT.md) : douze éditions import/export 2020 complètes, 24 avec 2021 ; aucun ajustement.
 - [550 AMPLITUDEMIX](experiments/20261208_s3r_d1_amplitudemix/REPORT.md) : deux corrections pondérées par amplitude prévue, 51,820 % contre 51,964 % poids constant et 54,521 % TWIN.
 - [551 BORDERBEFORE](experiments/20261208_s3r_d1_borderbefore/REPORT.md) : six MXP de 2019, tous après PPI et avant G.17 à H+1 ; 30 éditions au total, aucun fit.
+- [552 VENUEAGGREGATION](experiments/20261208_s3r_d1_venueaggregation/REPORT.md) : sur les mêmes jours UTC, 7,79 % des heures contre 2,35 % des jours diffèrent de signe entre places ; aucun fit.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
