@@ -1,0 +1,98 @@
+{
+  "adjustable": 43056,
+  "coverage": 43800,
+  "feature_rows_changed": {
+    "even": 43056,
+    "mixed": 43056
+  },
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "6935bf21f9adbd288207f6c586e979ccfe6bca4ea0b5c513f21ecab7e31d5fca",
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.002747493366984821,
+          0.0007132112925192596
+        ],
+        "delta": -0.0009914610479971886,
+        "lower_corrected": -0.0030783943770142097
+      },
+      "cross-even": {
+        "ci95": [
+          -0.0004551194383810686,
+          0.0007112706459589556
+        ],
+        "delta": 0.0001378306438017951,
+        "lower_corrected": -0.0005398882627938639
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.0006578876109225556,
+          0.0005757383990797195
+        ],
+        "delta": -0.000024023620278867952,
+        "lower_corrected": -0.0007338029598454712
+      },
+      "cross-mixed": {
+        "ci95": [
+          -0.00022985711236528372,
+          0.0005739283629255159
+        ],
+        "delta": 0.00018406562741402066,
+        "lower_corrected": -0.0002768068561910447
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5561512634136253,
+        "brier": 0.24555803578316113,
+        "changed_vs_reference": 1471
+      },
+      "even": {
+        "ba": 0.5560134327698235,
+        "brier": 0.24556367054720737,
+        "changed_vs_reference": 1310
+      },
+      "margins": {
+        "ba": 0.5561752870339042,
+        "brier": 0.24555953150898818,
+        "changed_vs_reference": 1301
+      },
+      "mixed": {
+        "ba": 0.5559671977862113,
+        "brier": 0.245564531867959,
+        "changed_vs_reference": 1479
+      }
+    }
+  },
+  "protocol": "1fa1f2008f30de0e1429ac5f84e7f1679e3c685d",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "repairs_harms": {
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      711,
+      760
+    ],
+    "even": [
+      628,
+      682
+    ],
+    "margins": [
+      627,
+      674
+    ],
+    "mixed": [
+      711,
+      768
+    ]
+  }
+}
