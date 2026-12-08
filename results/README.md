@@ -539,6 +539,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [529 PANELMAX](experiments/20261208_s3r_d1_panelmax/REPORT.md) : neuf bras récents comparés ; D1-522 +0,254 point, borne simultanée −1,885, aucun gain établi.
 - [530 PRINTMETER](experiments/20261208_s3r_d1_printmeter/REPORT.md) : ETH choisit le seuil de découpage BTC, 54,250 % vs TWIN 54,521 % global.
 - [531 CLAIMCALENDARCHECK](experiments/20261208_s3r_d1_claimcalendarcheck/REPORT.md) : douze dates ALFRED hors jeudi, sept communiqués horodatés, pas de fit.
+- [532 REPRISE](experiments/20261208_s3r_d1_reprise/REPORT.md) : regroupement temporel d'annulations de corps, 52,402 % contre 52,944 % témoin et 54,521 % TWIN.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
