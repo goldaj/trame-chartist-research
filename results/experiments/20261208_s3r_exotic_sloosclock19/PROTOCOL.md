@@ -1,0 +1,3 @@
+# H1-474 SLOOSCLOCK19 — protocole gelé
+Recouper les premières pages des quatre PDF reliés depuis les résumés 2019 avec D1-389. Extraire uniquement l'heure/date ET imprimée, convertir America/New_York vers UTC et prendre l'heure entière suivante comme borne horaire conservatrice; comparer dates HTML. Une heure imprimée n'est pas une première livraison mesurée. Si l'édition d'avril a un tableau C&I complet dans son PDF, comparer en plus les 5 effectifs et le total de chacune des deux classes à son tableau HTML. Documenter séparément absence ou divergence; ne pas imputer.
+Deux relectures des mêmes captures doivent produire le même agrégat SHA-256. Aucun entraînement, aucune jointure avec BTC, réserve fermée.
