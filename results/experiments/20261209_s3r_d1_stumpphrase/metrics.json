@@ -1,0 +1,104 @@
+{
+  "adjustable": 1706,
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "c753976e2e20f6d91e6de94cd3ed6461ea044e1f7944adfe2aeba43cd6468a19",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.040117736896831464,
+          -0.002864787909492875
+        ],
+        "delta": -0.022268843168985364,
+        "lower_corrected": -0.04350273963447816
+      },
+      "cross-ordered_ridge": {
+        "ci95": [
+          -0.02387019496421543,
+          0.009051944370576447
+        ],
+        "delta": -0.007607983404712693,
+        "lower_corrected": -0.026319049258769055
+      },
+      "cross-sorted_boost": {
+        "ci95": [
+          -0.028010000437186367,
+          0.0011412861751569317
+        ],
+        "delta": -0.013895174068294991,
+        "lower_corrected": -0.03086331268313414
+      },
+      "cross-sorted_ridge": {
+        "ci95": [
+          -0.03701012392319109,
+          0.0036340567569997954
+        ],
+        "delta": -0.016335834935299776,
+        "lower_corrected": -0.039601694304540205
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5229367817548383,
+        "brier": 0.2482149114392,
+        "changed_vs_reference": 235
+      },
+      "ordered_ridge": {
+        "ba": 0.530544765159551,
+        "brier": 0.24827431606125785,
+        "changed_vs_reference": 214
+      },
+      "sorted_boost": {
+        "ba": 0.5368319558231333,
+        "brier": 0.2482186340188343,
+        "changed_vs_reference": 214
+      },
+      "sorted_ridge": {
+        "ba": 0.539272616690138,
+        "brier": 0.24783728208520497,
+        "changed_vs_reference": 139
+      }
+    }
+  },
+  "protocol": "46cfd1e8460e7d3e6fb8a14b243dd71c0e38e7b9",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "repairs_harms": {
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      103,
+      132
+    ],
+    "ordered_ridge": [
+      94,
+      120
+    ],
+    "sorted_boost": [
+      104,
+      110
+    ],
+    "sorted_ridge": [
+      64,
+      75
+    ]
+  },
+  "stages": {
+    "cross": [
+      4,
+      4
+    ],
+    "sorted_boost": [
+      4,
+      4
+    ]
+  }
+}
