@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 03 h 13 : 473 cycles horaires et 389 quotidiens
+
+- 862 cycles et audits numérotés. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- Macro : [sept bulletins Fed avec heure déclarée](../results/experiments/20261208_s3r_exotic_sloosclock21/REPORT.md) et [onze éditions avec les deux catégories de crédit](../results/experiments/20261208_s3r_d1_sloos2019/REPORT.md). La date affichée du tableau d’avril 2019 est 31 jours après celle du résumé ; ne pas assimiler mise à jour et disponibilité initiale. [Deux paires du Trésor à taux fixe](../results/experiments/20261208_s3r_exotic_fixedpairclock/REPORT.md) ont 91 et 92 minutes d'écart en XML, fuseau non établi.
+- H+1 : [découpage par niveau commun](../results/experiments/20261208_s3r_exotic_commonground/REPORT.md), frontières modifiées dans 99,54 % des fenêtres selon le nombre de coupes, sans gain ; [pile d’inclusions](../results/experiments/20261208_s3r_exotic_nestspan/REPORT.md) 55,513 % derrière le témoin permuté et CUT.
+- J+1 : [parité des séries](../results/experiments/20261208_s3r_d1_runmeter/REPORT.md) 52,486 % contre 52,902 % pour la durée ; [clôture sur accord multi-échelles](../results/experiments/20261208_s3r_d1_scalechorus/REPORT.md) 53,004 %. Aucun gain directionnel.
+
 ## 8 décembre, 02 h 42 : 467 cycles horaires et 383 quotidiens
 
 - 850 cycles et audits numérotés. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
