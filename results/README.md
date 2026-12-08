@@ -624,6 +624,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [614 PHASEGRID](experiments/20261208_s3r_d1_phasegrid/REPORT.md) : phase UTC constante 53,597 %, créneaux tournants 53,758 %, TWIN 54,521 %.
 - [615 FREIGHTVINTAGE](experiments/20261208_s3r_d1_freightvintage/REPORT.md) : trois premières éditions BTS et leurs révisions ; septembre 2021 passe de +1,3 à +0,7 %, pas de fit.
 - [616 FREIGHTARCHIVE](experiments/20261208_s3r_d1_freightarchive/REPORT.md) : six variations vérifiées, dont trois titres officiels de 2010 ; 27 mois maximum avant 2017 via ALFRED, aucun score.
+- [617 EXCURSIONCLAUSE](experiments/20261208_s3r_d1_excursionclause/REPORT.md) : retour après sortie 53,495 %, première sortie 53,478 %, TWIN 54,521 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
