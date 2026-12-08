@@ -820,6 +820,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [465 GAPREPAIR](experiments/20261208_s3r_exotic_gaprepair/REPORT.md) : mèche ou clôture 55,470 %, clôture seule 55,473 %, CUT 55,714 %.
 - [466 WEEKTRANSFER](experiments/20261208_s3r_exotic_weektransfer/REPORT.md) : transfert semaine/week-end 55,593 %, même type 55,599 %, CUT 55,714 %.
 - [467 AUCTIONPAIRONE](experiments/20261208_s3r_exotic_auctionpairone/REPORT.md) : paire 2019 à 90 minutes d’écart, deux ans à taux variable contre sept ans à taux fixe.
+- [468 COMMONGROUND](experiments/20261208_s3r_exotic_commonground/REPORT.md) : presque toutes les coupes changent, direction 55,510 %, CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
