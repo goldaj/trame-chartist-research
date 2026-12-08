@@ -1,0 +1,4 @@
+# H1-589 · FRICTIONLEXEME
+Un corps actif sans volume actif et un volume actif sans corps actif font deux lettres distinctes. Les seuils de chaque canal proviennent des huit premières heures closes, avant le mot testé. Les paires opposées successives sont comparées aux mêmes lettres et signes tournés intérieurement.
+Sur 43 800 origines, **55,656 %** de précision équilibrée contre **55,654 %** rotation, **55,654 %** marges seules et **55,714 % CUT**. Écart −0,058 point contre CUT, IC95 mensuel [−0,121 ; +0,007]. Brier 0,245639, pratiquement égal aux marges (0,245638) et à CUT (0,245642).
+8 904 mots contiennent au moins une alternance stricte ; 7 227 diffèrent de la rotation, mais seules 17 décisions changent et 9 face aux marges. La distinction fournit une syntaxe réelle, mais ne s'est pas traduite en gain de direction. [Protocole](PROTOCOL.md), [mesures et empreintes](metrics.json), deux replays exacts. Réserve fermée ; aucun ordre.
