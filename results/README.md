@@ -572,6 +572,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [562 DURATIONFEEDBACK](experiments/20261208_s3r_d1_durationfeedback/REPORT.md) : le dernier mot choisit le seuil suivant ; 51,978 % contre 51,953 % alternance et 54,521 % TWIN.
 - [563 JOBFLOWPILOT](experiments/20261208_s3r_d1_jobflowpilot/REPORT.md) : les taux JOLTS 54,668 % contre prix + horloge 57,257 % sur les mêmes 114 jours ; pas de gain.
 - [564 REVERSALBUDGET](experiments/20261208_s3r_d1_reversalbudget/REPORT.md) : 69,6 % des mots inversables en retirant 1–2 heures ; aucune amélioration de direction (52,572 %).
+- [565 CESREJECTAUDIT](experiments/20261208_s3r_d1_cesrejectaudit/REPORT.md) : 1 correction du titre, 5 notes de réémission d’autres tables, 6 formats non reconnus ; aucun chiffre promu.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
