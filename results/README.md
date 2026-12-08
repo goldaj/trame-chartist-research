@@ -1043,6 +1043,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [577 MONOTONEPLURAL](experiments/20261208_s3r_exotic_monotoneplural/REPORT.md) : compter les analyses optimales donne 55,661 %, sous CUT et longueurs seules.
 - [578 COTGROSSPULSE](experiments/20261208_s3r_exotic_cotgrosspulse/REPORT.md) : composition CFTC × prix 55,717 %, écart non établi sur CUT.
 - [579 LEXICALGAPS](experiments/20261208_s3r_exotic_lexicalgaps/REPORT.md) : paires possibles jamais adjacentes, 55,678 % contre CUT 55,714 %.
+- [580 NEWSDISPERSION](experiments/20261208_s3r_exotic_newsdispersion/REPORT.md) : GDELT, quatre archives inaccessibles depuis le cloud, aucun fit.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
