@@ -808,6 +808,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [459 AUCTIONXML](experiments/20261208_s3r_exotic_auctionxml/REPORT.md) : les deux XML déclarent 13:02, distinct de la clôture 13:00 ; fuseau de diffusion à qualifier.
 - [460 PARENTPATH](experiments/20261208_s3r_exotic_parentpath/REPORT.md) : ancêtre proche 55,583 %, maximum antérieur 55,595 %, CUT 55,714 %.
 - [461 AUCTIONZONE](experiments/20261208_s3r_exotic_auctionzone/REPORT.md) : deux autres XML, hiver/été, même 13:02 déclaré ; le schéma ne précise pas le fuseau.
+- [462 MINESCAPE](experiments/20261208_s3r_exotic_minescape/REPORT.md) : coût de lecture réduit de 11,5 % face au glouton, direction 55,561 % contre CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
