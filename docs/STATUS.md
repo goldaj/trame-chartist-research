@@ -1,5 +1,13 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 20 h 24 : 679 cycles horaires et 594 quotidiens
+
+- 1 273 cycles et audits numérotés (+12 depuis 19 h 54), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : flux à frontières irréversibles](../results/experiments/20261208_s3r_exotic_lyndonseal/REPORT.md), aucune nouvelle frontière en 2017–21 sans plafond sur le flux démarré en 2012. [Variante plafonnée 32 h](../results/experiments/20261208_s3r_exotic_lyndonreset/REPORT.md), 55,595 % avec queue ouverte contre 55,661 % sans elle, sous CUT. [Désaccord 3 h/5 h](../results/experiments/20261208_s3r_exotic_scalehysteresis/REPORT.md) à 55,687 %.
+- [Stockage physique Cushing](../results/experiments/20261208_s3r_exotic_cushingpilot/REPORT.md) : 53,082 % sur 792 h/11 annonces, avec ou sans valeurs macro. [Fret AAR](../results/experiments/20261208_s3r_d1_railrotation/REPORT.md) : deux dates admissibles ; [horloge du STB](../results/experiments/20261208_s3r_d1_railgate/REPORT.md) non qualifiée.
+- Capacité et durée : [H+1](../results/experiments/20261208_s3r_exotic_randomwidth/REPORT.md) 24/96 projections gelées et 4/32 pas, meilleur 55,627 % sous CUT. [J+1](../results/experiments/20261208_s3r_d1_trainablewidth/REPORT.md) 55,064 % brut à 16×8, 53,828 % à 64×64 et aucune décision changée face au même réseau gelé.
+- [Sélecteur J+1 sur désaccords mûrs](../results/experiments/20261208_s3r_d1_disagreementledger/REPORT.md) : 54,928 % contre TWIN 54,521 %, gain non établi ; seulement 73 désaccords entre le réseau frugal et TWIN, plafond rétrospectif du couple 56,767 %.
+
 ## 8 décembre, 19 h 54 : 673 cycles horaires et 588 quotidiens
 
 - 1 261 cycles et audits numérotés (+8 depuis 19 h 34), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
