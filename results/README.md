@@ -491,6 +491,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [481 PRINTTEXTURE](experiments/20261208_s3r_d1_printtexture/REPORT.md) : divergences volume/nombre 52,099 % contre TWIN 53,896 % sur le même support.
 - [482 SPANCOHORT](experiments/20261208_s3r_d1_spancohort/REPORT.md) : arcs entre médianes et fourchettes 53,893 %, sous TWIN.
 - [483 SPANDIFFUSION](experiments/20261208_s3r_d1_spandiffusion/REPORT.md) : deux pas de diffusion 53,461 %, sous graphe témoin et TWIN.
+- [484 INVPAIRCLOCK](experiments/20261208_s3r_d1_invpairclock/REPORT.md) : 76,4 % des paires de moniteurs changent d’heure d’admission, pas de modèle.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
