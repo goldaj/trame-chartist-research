@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 22 h 04 : 699 cycles horaires et 614 quotidiens
+
+- 1 313 cycles et audits numérotés (+8 depuis 21 h 44), pas un décompte de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- À H+1 : [pointeurs arrière typés](../results/experiments/20261208_s3r_exotic_backquote/REPORT.md), +0,067 point sur les marges mais 55,659 % sous CUT ; [désaccord amplitude/volume](../results/experiments/20261208_s3r_exotic_impactcomma/REPORT.md), 55,609 % derrière le volume seul ; [hiérarchie dyadique](../results/experiments/20261208_s3r_exotic_inkhierarchy/REPORT.md), aucun bloc de 8 ou 16 heures émis. [ERCOT/EIA](../results/experiments/20261208_s3r_exotic_gridclock/REPORT.md) : la demande imputée peut égaler la prévision par construction, aucun premier tirage apparié vérifié.
+- À J+1 : [ponctuation par les mèches](../results/experiments/20261208_s3r_d1_wickpunct/REPORT.md) à 53,368 %, [phase horaire constante](../results/experiments/20261208_s3r_d1_phasegrid/REPORT.md) à 53,597 %, toutes deux derrière leur témoin et TWIN. [Filtres aléatoires](../results/experiments/20261208_s3r_d1_kernelchoir/REPORT.md) : 53,029 % à 8, 51,547 % à 128, pas de conclusion sur des filtres appris. [Compression locale](../results/experiments/20261208_s3r_d1_codecostdialect/REPORT.md) : précision du prochain symbole et perte d'encodage divergent ; 54,402 % sur la direction.
+
 ## 8 décembre, 21 h 44 : 695 cycles horaires et 610 quotidiens
 
 - 1 305 cycles et audits numérotés (+8 depuis 21 h 24), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
