@@ -1,0 +1,7 @@
+# D1-574 DIALECTSWITCH — le mot choisit l'alphabet suivant
+
+Faire choisir à chaque mot le prochain alphabet donne **52,020 %** de précision équilibrée, contre **52,029 %** quand l’aiguillage consulte toujours les corps, 51,986 % pour l’alternance fixe, 51,156 % pour les corps seuls et 52,555 % pour les mèches après le premier groupe. Le témoin sans ce découpage, avec les marges seules, atteint 53,563 % et **TWIN 54,521 %**. Delta de −0,008 point face à l’aiguillage sans rétroaction (IC mensuel [−0,906 ; +0,903]) et −2,500 points face à TWIN (IC [−4,989 ; −0,019]).
+
+La rétroaction change le parcours de 94 fenêtres ajustées et 64 décisions finales face à l’aiguillage sur corps seul. Elle choisit les mèches dans 669 des 6 824 positions de groupe (9,8 %), contre 681 avec aiguillage fixe au type « corps », 3 412 en alternance et 5 118 en mèches après le premier groupe. Même nombre de groupes, pas même proportion d’alphabets : l’alternance ne neutralise pas cet effet. La comparaison la plus proche reste celle qui consulte toujours les corps. Aucune amélioration établie, réserve fermée.
+
+Deux replays CPU exacts et fixtures causales : `PYTHONPATH=$PWD/deps:$PWD:$PWD/research/token_grammar OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python research/token_grammar/dialectswitch_d1.py daily574/a`. [Protocole](PROTOCOL.md), [métriques](metrics.json), [outil](../../../research/token_grammar/dialectswitch_d1.py).
