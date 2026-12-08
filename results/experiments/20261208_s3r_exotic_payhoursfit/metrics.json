@@ -1,0 +1,103 @@
+{
+  "adjustable": 1824,
+  "adjusted_days": 114,
+  "adjusted_editions": 38,
+  "coverage": 2544,
+  "decisions_weekly_vs_hourly_cross": 13,
+  "evidence_sha256": "a33f26eb093f6066ba4845e12352b0fdc9fbbaaa0c6b0d172d650d4ff3286f4c",
+  "implementation_sha256": "72c5d9c6294a38bd9c72d2b2576f31f19818ff77b5961c8488473759065881f1",
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          4.426086058893497e-05,
+          0.0005039244214670252
+        ],
+        "delta": 0.0002741860248971495,
+        "lower_corrected": 2.6350481441145264e-06
+      },
+      "cross-clock": {
+        "ci95": [
+          2.4405506584637694e-05,
+          0.00030548364199932117
+        ],
+        "delta": 0.0001605793199312977,
+        "lower_corrected": 3.51692310325465e-06
+      },
+      "cross-hourly": {
+        "ci95": [
+          -2.5046809081413768e-05,
+          0.00023763060959519628
+        ],
+        "delta": 9.394522993089183e-05,
+        "lower_corrected": -4.470582291531041e-05
+      },
+      "cross-hourly_cross": {
+        "ci95": [
+          -1.6070520375449647e-05,
+          0.0002728532406256201
+        ],
+        "delta": 0.00011615659326436045,
+        "lower_corrected": -4.069740821061596e-05
+      },
+      "cross-stale": {
+        "ci95": [
+          -8.765820652955337e-05,
+          0.0001355431969367632
+        ],
+        "delta": 2.3486307482611934e-05,
+        "lower_corrected": -0.00010966829580759118
+      },
+      "cross-weekly": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "lower_corrected": 0.0
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "clock": {
+        "ba": 0.5572563311665883,
+        "brier": 0.2456540199886046,
+        "changed_vs_reference": 21
+      },
+      "cross": {
+        "ba": 0.5574169104865196,
+        "brier": 0.24565545540592182,
+        "changed_vs_reference": 28
+      },
+      "hourly": {
+        "ba": 0.5573229652565888,
+        "brier": 0.24565539127105085,
+        "changed_vs_reference": 22
+      },
+      "hourly_cross": {
+        "ba": 0.5573007538932553,
+        "brier": 0.24565546632048016,
+        "changed_vs_reference": 21
+      },
+      "stale": {
+        "ba": 0.557393424179037,
+        "brier": 0.24565501645186189,
+        "changed_vs_reference": 21
+      },
+      "weekly": {
+        "ba": 0.5574169104865196,
+        "brier": 0.24565550010170747,
+        "changed_vs_reference": 28
+      }
+    }
+  },
+  "protocol": "6fb1fab80aa9ff521715085f049d1753bd4e31aa",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "source_editions": 54,
+  "wage_weekly_direction_diff_editions": 9
+}
