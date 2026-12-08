@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 01 h 42 : 455 cycles horaires et 371 quotidiens
+
+- 826 cycles numérotés et audits. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [Transfert de règle entre polarités H1](../results/experiments/20261208_s3r_exotic_polarlearn/REPORT.md) : 55,533 %, soit −0,181 point contre CUT. Le modèle appris dans sa propre orientation atteint 55,757 % en brut, sans gain établi. Les [boucles emboîtées](../results/experiments/20261208_s3r_exotic_loopnest/REPORT.md) restent en retrait.
+- [Mots rares à fragments connus D1](../results/experiments/20261208_s3r_d1_rareclause/REPORT.md) : 0,53 % des mots ; direction 52,707 %, identique aux marges. La [grammaire de retour confirmée](../results/experiments/20261208_s3r_d1_bridgeword/REPORT.md) ne fait pas mieux que les contrôles.
+- Données macro : [trois éditions EIA et leur CSV d’époque](../results/experiments/20261208_s3r_d1_wpsrfirst/REPORT.md) concordent sur les stocks. [Quatre publications reportées au jeudi](../results/experiments/20261208_s3r_exotic_eiaheddate/REPORT.md) vérifiées, heure d’époque absente. Pas de score macro nouveau.
+
 ## 8 décembre, 01 h 12 : 449 cycles horaires et 365 quotidiens
 
 - 814 cycles numérotés et audits. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
