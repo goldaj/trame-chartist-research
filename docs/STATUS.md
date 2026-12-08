@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 02 h 12 : 461 cycles horaires et 377 quotidiens
+
+- 838 cycles et audits numérotés. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [Hiérarchie horaire](../results/experiments/20261208_s3r_exotic_parentpath/REPORT.md) : le parent de la dernière bougie change dans 74,77 % des cas, sans gain (55,583 %). [Hiérarchie à quatre heures](../results/experiments/20261208_s3r_d1_blockparent/REPORT.md) : 41,15 % de liens finaux changent, 53,173 % en direction. [Paires intercalées](../results/experiments/20261208_s3r_exotic_interlace/REPORT.md) et [décodeur à interactions](../results/experiments/20261208_s3r_exotic_agreekernel/REPORT.md) restent sous CUT.
+- [Clauses à confirmation](../results/experiments/20261208_s3r_d1_claimclock/REPORT.md) : 1,14 heure de délai moyen mais 52,410 % en direction, contre 53,614 % à délai fixe. [Cycles de majorité](../results/experiments/20261208_s3r_d1_cycletype/REPORT.md) : 52,902 %, sans gain établi.
+- Macro : [11 éditions EIA de stocks vérifiées](../results/experiments/20261208_s3r_d1_wpsrpairs/REPORT.md). [18 adjudications américaines à maturité initiale de dix ans](../results/experiments/20261208_s3r_d1_auctionyear/REPORT.md) inventoriées, dont 12 nominales et 6 indexées ; ratios reproduits. [Quatre résultats XML](../results/experiments/20261208_s3r_exotic_auctionzone/REPORT.md) portent une heure distincte de la clôture mais le schéma ne précise pas le fuseau. Aucun nouveau backtest macro.
+
 ## 8 décembre, 01 h 42 : 455 cycles horaires et 371 quotidiens
 
 - 826 cycles numérotés et audits. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
