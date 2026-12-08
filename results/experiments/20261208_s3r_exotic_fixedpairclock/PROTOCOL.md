@@ -1,0 +1,3 @@
+# H1-469 · FIXEDPAIRCLOCK : comparer les deux seules paires à taux fixe
+
+Les deux dates 2/7 ans du lot D1-383 avec `floating_rate=No` pour les deux titres sont déterminées avant les téléchargements : 27 novembre 2017 et 28 mai 2019. Au plus quatre petites requêtes XML officielles correspondant aux références D1-383. Vérifier format, statut et URL, CUSIP, date, ratio et balise de taux fixe ; comparer l’heure brute de publication et de clôture des deux maturités uniquement si la paire est complète. Rapporter erreurs ou captures manquantes individuellement, sans substituer une autre date. Pas de jointure UTC sans déclaration du fuseau, aucun modèle, donnée BTC, ordre ou réserve. Publier empreintes et relecture déterministe.
