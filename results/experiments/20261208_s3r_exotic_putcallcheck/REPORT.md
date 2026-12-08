@@ -1,0 +1,7 @@
+# H1-447 · PUTCALLCHECK : 694 journées Cboe appariées, horloge inconnue
+
+Les deux archives [Cboe des options](https://www.cboe.com/us/options/market_statistics/historical_data/) contiennent 3 253 dates uniques du 1er novembre 2006 au 4 octobre 2019. Sur la partie utile à TRAME (2017 à octobre 2019) : 694 dates exactement communes, aucune en week-end et aucune incohérence entre calls, puts, volume total et ratio publié à deux décimales. Les deux catégories diffèrent : options sur actions contre options d’indices à règlement en espèces, hors produits cotés en bourse selon les notes d’archive. Les ratios reflètent les volumes déclarés dans le fichier, pas des positions nettes.
+
+Le lot est une archive constituée après les séances, pas une preuve de l’heure de disponibilité ou des chiffres exactement publiés à l’époque. La route s’arrête en octobre 2019 ; ne pas étendre ces résultats à 2020–21 ni remplir les week-ends. Aucune valeur brute n’est diffusée, en cohérence avec les [conditions Cboe](https://www.cboe.com/terms/). Avant tout test BTC, il reste à établir le droit d’usage de ce lot pour l’expérience envisagée et à qualifier une horloge ou un retard appuyé par des preuves. Aucun modèle.
+
+[Protocole](PROTOCOL.md), [code](../../../research/token_grammar/putcallcheck_h1.py), [agrégats et empreintes](metrics.json). Deux répliques identiques ; inversion des colonnes et doublon contrôlés sur données synthétiques. `PYTHONPATH=$PWD python research/token_grammar/putcallcheck_h1.py exotic447/private`. Réserve fermée.
