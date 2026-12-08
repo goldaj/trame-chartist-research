@@ -956,6 +956,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [533 ORDERGRID](experiments/20261208_s3r_exotic_ordergrid/REPORT.md) : 3 923 ordres de touches retrouvés sur 3 927 cas ; aucun score.
 - [534 ORDERFIT](experiments/20261208_s3r_exotic_orderfit/REPORT.md) : 55,659 % ; l’ordre retrouvé ne gagne pas en prédiction.
 - [535 CONDITIONALLEX](experiments/20261208_s3r_exotic_conditionallex/REPORT.md) : 55,649 % ; lexique à repli sans avantage directionnel.
+- [536 VENUEDRIFT](experiments/20261208_s3r_exotic_venuedrift/REPORT.md) : 55,702 % ; trois décisions changent face aux marges.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
