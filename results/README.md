@@ -587,6 +587,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [577 EXPECTATIONPRELUDE](experiments/20261208_s3r_d1_expectationprelude/REPORT.md) : six parutions originales de début 2019, 30 SCE vérifiées au total ; aucun fit.
 - [578 EXPECTATIONREADY](experiments/20261208_s3r_d1_expectationready/REPORT.md) : 36 premières parutions SCE ; médianes sur deux ans MONITOR (1 440 h/114 j), incertitude trop rare à J+1. Aucun fit.
 - [579 EXPECTATIONPILOT](experiments/20261208_s3r_d1_expectationpilot/REPORT.md) : SCE et forme des prix 52,034 % contre 49,969 % prix+horloge et 56,148 % TWIN, mêmes 114 j ; aucun gain établi.
+- [580 ANTIPODE](experiments/20261208_s3r_d1_antipode/REPORT.md) : emprunter au mot inverse 54,266 %, mieux que l’exact 52,200 %, sous TWIN 54,521 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
