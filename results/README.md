@@ -595,6 +595,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [585 CLAUSECART](experiments/20261208_s3r_d1_clausecart/REPORT.md) : arbre libre 52,124 %, arbre récent 53,522 %, Ridge 53,673 %, TWIN 54,521 %.
 - [586 CUSHINGONSET](experiments/20261208_s3r_d1_cushingonset/REPORT.md) : première ligne distincte le 15 avril, rupture de base et au plus 90 annonces avant réserve ; pas de fit.
 - [587 LYNDONCUT](experiments/20261208_s3r_d1_lyndoncut/REPORT.md) : facteurs lexicaux 53,792 % ; le témoin d’alphabet à 54,597 % est nominal, TWIN 54,521 %.
+- [588 DOUBLECADENCE](experiments/20261208_s3r_d1_doublecadence/REPORT.md) : deux compteurs indépendants à 53,029 %, compteur commun 54,046 %, TWIN 54,521 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
