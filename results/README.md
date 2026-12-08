@@ -1328,6 +1328,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [719 OOFSEED](experiments/20261208_s3r_exotic_oofseed/REPORT.md) : quatre grammaires sur 34 320 heures hors pli avant 2017 ; moyenne 53,711 %, rangs 55,035 %, scores internes.
 - [720 PORTFOLIOBUDGET](experiments/20261208_s3r_exotic_portfoliobudget/REPORT.md) : sélection pré-2017 50,178 %, moyenne gelée 54,011 %, CUT 55,714 %.
 - [721 COPYEDIT](experiments/20261208_s3r_exotic_copyedit/REPORT.md) : pivot effaçable 55,698 %, sans filtre 55,694 %, CUT 55,714 %.
+- [722 ANCHORDIALECT](experiments/20261209_s3r_exotic_anchordialect/REPORT.md) : ancre du préfixe 55,484 %, ancre décalée 55,619 %, CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
