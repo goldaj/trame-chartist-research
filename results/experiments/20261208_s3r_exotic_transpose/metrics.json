@@ -1,0 +1,83 @@
+{
+  "adjustable": 43056,
+  "coverage": 43800,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "hamming_resolved_mean_pct": {
+    "current": 38.87108218926085,
+    "fixed": 25.598315489271457,
+    "rotated": 34.4946142852358
+  },
+  "implementation_sha256": "d4ea69a9b58629170a6fbdda7c047ba849e4faa7123db90eb8398b2158ce4e83",
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0009505096860475487,
+          0.0010893396453027606
+        ],
+        "delta": 4.07982127761386e-05,
+        "lower_corrected": -0.0010858799402661142
+      },
+      "cross-fixed": {
+        "ci95": [
+          -0.0004102858427505129,
+          0.000903716424636074
+        ],
+        "delta": 0.0002601616392554629,
+        "lower_corrected": -0.00047709028620924603
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.0007669292238526332,
+          0.0005266846297416278
+        ],
+        "delta": -0.00013581806829943144,
+        "lower_corrected": -0.0008669510477527801
+      },
+      "cross-rotated": {
+        "ci95": [
+          -0.00028721478255818724,
+          0.001126420885998075
+        ],
+        "delta": 0.00043094051238101727,
+        "lower_corrected": -0.00037295586659967934
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5571835226743986,
+        "brier": 0.2456651252191034,
+        "changed_vs_reference": 492
+      },
+      "fixed": {
+        "ba": 0.5569233610351432,
+        "brier": 0.245666492350705,
+        "changed_vs_reference": 456
+      },
+      "margins": {
+        "ba": 0.5573193407426981,
+        "brier": 0.24565770206228396,
+        "changed_vs_reference": 398
+      },
+      "rotated": {
+        "ba": 0.5567525821620176,
+        "brier": 0.24565884088781326,
+        "changed_vs_reference": 473
+      }
+    }
+  },
+  "protocol": "b2fb356efbd2d25161335c02d3dd6c34e4c128ec",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "window_diff_vs_fixed_pct": 56.684318097361576,
+  "windows_any_pct": {
+    "current": 87.68115942028986,
+    "fixed": 72.32209215904868,
+    "rotated": 82.0443143812709
+  }
+}
