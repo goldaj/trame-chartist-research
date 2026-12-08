@@ -1185,6 +1185,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [648 JOBFLOWSUPPORT](experiments/20261208_s3r_exotic_jobflowsupport/REPORT.md) : le dernier CES est toujours plus récent que celui du même mois, mais le filtre de titres ne laisse qu’une année ; aucun fit.
 - [649 RANKCYCLE](experiments/20261208_s3r_exotic_rankcycle/REPORT.md) : cycles à même distance de rang, 55,595 % contre 55,676 % témoin et CUT 55,714 %.
 - [650 JOBFLOWPILOTHOUR](experiments/20261208_s3r_exotic_jobflowpilothour/REPORT.md) : 53,336 % JOLTS contre 53,266 % prix/horloge et retardé sur 1 440 h ; gain non établi.
+- [651 WORDDIFFUSION](experiments/20261208_s3r_exotic_worddiffusion/REPORT.md) : +0,442 point face au dictionnaire exact, mais 55,535 % sous Ridge et CUT.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
