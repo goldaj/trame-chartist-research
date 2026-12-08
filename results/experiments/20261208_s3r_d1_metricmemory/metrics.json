@@ -1,0 +1,92 @@
+{
+  "adjustable": 1706,
+  "changed_vs_diagonal": 12,
+  "changed_vs_uniform": 31,
+  "coverage": 1826,
+  "effective_train_fraction_median": {
+    "cross": 0.9367788414654984,
+    "diagonal": 0.9366494799234009,
+    "euclid": 0.9049767750913319
+  },
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "d5ad94d1d58031db95c83d1dc40fbfe083ef953c37d14e8e22e7cff844347aa8",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.031264180770336956,
+          0.0011586886931051882
+        ],
+        "delta": -0.01548205616476539,
+        "lower_corrected": -0.03387943712664684
+      },
+      "cross-diagonal": {
+        "ci95": [
+          -0.0013201375251131102,
+          0.005306703569702712
+        ],
+        "delta": 0.001950115184711887,
+        "lower_corrected": -0.001823688578193382
+      },
+      "cross-euclid": {
+        "ci95": [
+          -0.0073629395296994585,
+          0.003579511008374857
+        ],
+        "delta": -0.001777549298935921,
+        "lower_corrected": -0.008333483635139331
+      },
+      "cross-ridge": {
+        "ci95": [
+          -0.020347247087195586,
+          0.018315681148854165
+        ],
+        "delta": -0.001245370588256467,
+        "lower_corrected": -0.024018511402455235
+      },
+      "cross-uniform": {
+        "ci95": [
+          -0.007684847672104117,
+          0.002119345219992039
+        ],
+        "delta": -0.0025396147315754902,
+        "lower_corrected": -0.008702130518867238
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5297235687590582,
+        "brier": 0.24829692109393733,
+        "changed_vs_reference": 211
+      },
+      "diagonal": {
+        "ba": 0.5277734535743464,
+        "brier": 0.24827754218483744,
+        "changed_vs_reference": 207
+      },
+      "euclid": {
+        "ba": 0.5315011180579942,
+        "brier": 0.24828041640605453,
+        "changed_vs_reference": 205
+      },
+      "ridge": {
+        "ba": 0.5309689393473147,
+        "brier": 0.24814742442025417,
+        "changed_vs_reference": 181
+      },
+      "uniform": {
+        "ba": 0.5322631834906337,
+        "brier": 0.24820901162743422,
+        "changed_vs_reference": 190
+      }
+    }
+  },
+  "protocol": "e99c2d4c9d4546438400c7d5db0de3550d839076",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b"
+}
