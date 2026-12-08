@@ -1127,6 +1127,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [619 PPICRISISCLOCK](experiments/20261208_s3r_exotic_ppicrisisclock/REPORT.md), six éditions PPI du premier semestre 2020, décalage d'entrée −119 à +145 h contre G.17 et révision de décembre isolée.
 - [620 MIRRORDIALECT](experiments/20261208_s3r_exotic_mirrordialect/REPORT.md), partage des coefficients entre figures miroir, 55,627 % contre 55,631 % témoin et 55,714 % CUT.
 - [621 BRIDGECOST](experiments/20261208_s3r_exotic_bridgecost/REPORT.md), distance entre plages disjointes non nulle à 30 jonctions sur 129 168 ; zéro décision distincte du témoin.
+- [622 PPIPRECRISIS](experiments/20261208_s3r_exotic_ppiprecrisis/REPORT.md), six nouvelles paires 2019, dont trois embargos PPI–chômage simultanés, sans modèle.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
