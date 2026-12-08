@@ -1,0 +1,122 @@
+{
+  "adjustable": 1706,
+  "changed_from_cross": {
+    "base": 252,
+    "local": 193,
+    "shift": 61,
+    "unconditional": 62
+  },
+  "coverage": 1826,
+  "descriptive_encoding": {
+    "cross": {
+      "bits": 1.3847655215007333,
+      "map_accuracy": 0.5043962485345839,
+      "suffix_symbols": 6824
+    },
+    "local": {
+      "bits": 1.613169823923037,
+      "map_accuracy": 0.4248241500586166,
+      "suffix_symbols": 6824
+    },
+    "shift": {
+      "bits": 1.4060425051892755,
+      "map_accuracy": 0.466295427901524,
+      "suffix_symbols": 6824
+    },
+    "unconditional": {
+      "bits": 1.4032628803465736,
+      "map_accuracy": 0.466295427901524,
+      "suffix_symbols": 6824
+    }
+  },
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "9a7d9820c3d44cb933a5d885c8844fc7e3d20104d3dc5a29dd97e918477bf9c4",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.023119223717148772,
+          0.007243930583061336
+        ],
+        "delta": -0.008300057079485224,
+        "lower_corrected": -0.026188710046325336
+      },
+      "cross-local": {
+        "ci95": [
+          -0.01700900380600063,
+          0.01453028770954476
+        ],
+        "delta": -0.0008429179805204967,
+        "lower_corrected": -0.01904870954079517
+      },
+      "cross-shift": {
+        "ci95": [
+          -0.00029637578118439916,
+          0.01497243435028401
+        ],
+        "delta": 0.007288193476526872,
+        "lower_corrected": -0.0011470911307822546
+      },
+      "cross-unconditional": {
+        "ci95": [
+          -0.0022997647578023,
+          0.015209330869062634
+        ],
+        "delta": 0.006357182421449448,
+        "lower_corrected": -0.0033308338448141002
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5369055678443384,
+        "brier": 0.24754249812172255,
+        "changed_vs_reference": 252
+      },
+      "local": {
+        "ba": 0.5377484858248589,
+        "brier": 0.2472539278948659,
+        "changed_vs_reference": 297
+      },
+      "shift": {
+        "ba": 0.5296173743678115,
+        "brier": 0.24755284419062465,
+        "changed_vs_reference": 251
+      },
+      "unconditional": {
+        "ba": 0.530548385422889,
+        "brier": 0.2475834602386524,
+        "changed_vs_reference": 252
+      }
+    }
+  },
+  "protocol": "bb78fbbeecba299213c62068c72ee28ce7892325",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "repairs_harms": {
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      120,
+      132
+    ],
+    "local": [
+      142,
+      155
+    ],
+    "shift": [
+      113,
+      138
+    ],
+    "unconditional": [
+      114,
+      138
+    ]
+  }
+}
