@@ -1,0 +1,16 @@
+# H1-603 · INDUSTRYCLOCK
+
+Huit éditions ordinaires G.17 de janvier à août 2021 auditées sur [calendrier Fed](https://www.federalreserve.gov/releases/g17/release_dates.htm) et documents originaux. Avec les quatre de [D1-517](../20261208_s3r_d1_industrialmix/REPORT.md), toutes les 12 annonces ordinaires de 2021 sont maintenant identifiées (observations décembre 2020 à novembre 2021). Les huit du lot portent 09 h 15 Eastern, 14 h 15 UTC en janvier-février puis 13 h 15 UTC. Première origine H1 strictement après marge 1 h : 16 h puis 15 h UTC. L'heure de diffusion imprimée ne démontre pas la latence de réception.
+
+- [20210115](https://www.federalreserve.gov/releases/g17/20210115/g17.pdf#page=1) : mois 2020-12, première origine candidate 16:00 UTC ; [tableau](https://www.federalreserve.gov/releases/g17/20210115/table0.htm).
+- [20210217](https://www.federalreserve.gov/releases/g17/20210217/g17.pdf#page=1) : mois 2021-01, première origine candidate 16:00 UTC ; [tableau](https://www.federalreserve.gov/releases/g17/20210217/table0.htm).
+- [20210316](https://www.federalreserve.gov/releases/g17/20210316/g17.pdf#page=1) : mois 2021-02, première origine candidate 15:00 UTC ; [tableau](https://www.federalreserve.gov/releases/g17/20210316/table0.htm).
+- [20210415](https://www.federalreserve.gov/releases/g17/20210415/g17.pdf#page=1) : mois 2021-03, première origine candidate 15:00 UTC ; [tableau](https://www.federalreserve.gov/releases/g17/20210415/table0.htm).
+- [20210514](https://www.federalreserve.gov/releases/g17/20210514/g17.pdf#page=1) : mois 2021-04, première origine candidate 15:00 UTC ; [tableau](https://www.federalreserve.gov/releases/g17/20210514/table0.htm).
+- [20210615](https://www.federalreserve.gov/releases/g17/20210615/g17.pdf#page=1) : mois 2021-05, première origine candidate 15:00 UTC ; [tableau](https://www.federalreserve.gov/releases/g17/20210615/table0.htm).
+- [20210715](https://www.federalreserve.gov/releases/g17/20210715/g17.pdf#page=1) : mois 2021-06, première origine candidate 15:00 UTC ; [tableau](https://www.federalreserve.gov/releases/g17/20210715/table0.htm).
+- [20210817](https://www.federalreserve.gov/releases/g17/20210817/g17.pdf#page=1) : mois 2021-07, première origine candidate 15:00 UTC ; [tableau](https://www.federalreserve.gov/releases/g17/20210817/table0.htm).
+
+Dans cinq des huit communiqués une composante évolue en sens opposé au total ; quatre fois les services publics, une fois la fabrication. Les 28 paires comparables entre éditions ordinaires voisines contiennent trois inversions : fabrication d’avril +0,4 % → −0,1 %, mines d’avril +0,7 % → −0,4 %, services publics de mai +0,2 % → −0,8 %. Les deux premières comparaisons traversent la [révision annuelle publiée le 28 mai 2021](https://www.federalreserve.gov/feeds/g17.html), avec changement de base et reclassement sectoriel. Elles ne représentent ni une simple correction mensuelle, ni la date nécessairement la plus ancienne à laquelle la nouvelle valeur est devenue publique. Garder les régimes séparés et auditer le document annuel avant une utilisation horaire de ces deux corrections. Pas de BTC ajusté ni réservé ouvert.
+
+Deux replays déterministes : `python -m research.token_grammar.industryclock_h1`. [Protocole](PROTOCOL.md) · [Métriques](metrics.json) · [Code](../../../research/token_grammar/industryclock_h1.py)
