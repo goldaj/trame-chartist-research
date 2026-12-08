@@ -1,0 +1,7 @@
+# D1-556 VENUEECHO — le type de résolution n’explique pas le gain nominal
+
+Sur 1 429 jours ajustables (1 560 à entrées complètes), **2 013** oppositions horaires des deux places sont suivies d’un accord ; **1 000 jours** en contiennent au moins une. Attribuer l’accord au signe précédent Binance ou Bitstamp modifie **192 tokens mais une seule décision** face au témoin qui permute les signes de clôture parmi les seules résolutions. Les deux densités par type s’additionnent à la densité totale déjà fournie. Attribution descriptive, pas de causalité entre places ni de conversion USD/USDT.
+
+Sur les mêmes 1 429 jours : **54,290 %** contre **54,357 %** témoin, **54,364 %** marges seules et **54,150 %** TWIN. Sur les **1 826 jours**, repli exact TWIN : **54,631 %** contre **54,690 %** marges et **54,521 %** TWIN. L’avance nominale sur TWIN (+0,110 point, IC95 mensuel [−0,495 ; +0,693]) ne tient pas face aux marges et le Brier est plus mauvais que TWIN. Pas de progrès établi.
+
+[Protocole préalable](PROTOCOL.md), [métriques](metrics.json), [empreintes Binance](../20261208_s3r_exotic_basiswalk/metrics.json) et [outil](../../../research/token_grammar/venueecho_d1.py). Deux replays exacts (métriques et prédictions privées) par `PYTHONPATH=$PWD/deps:$PWD:$PWD/research/token_grammar OPENBLAS_NUM_THREADS=1 python -m research.token_grammar.venueecho_d1 daily556/a`. Fixture de résolution, permutation des rôles et test futur. Réserve fermée.
