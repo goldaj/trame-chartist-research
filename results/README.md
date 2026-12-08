@@ -890,6 +890,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [500 FRONTIER500](experiments/20261208_s3r_exotic_frontier500/REPORT.md), panneau fixe de onze candidats : le meilleur écart de +0,004 point ne justifie aucune promotion.
 - [501 CROWDCARRY](experiments/20261208_s3r_exotic_crowdcarry/REPORT.md), positions CFTC et écarts de financement : 55,696 %, une décision changée par leur produit.
 - [502 BENDKIN](experiments/20261208_s3r_exotic_bendkin/REPORT.md), courbures parent–enfants à 55,554 %, avantage non établi sur les parents tournés.
+- [503 WICKFERRY](experiments/20261208_s3r_exotic_wickferry/REPORT.md), distance temporelle corps–mèches à 55,497 %, sans avantage sur le témoin tourné.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
