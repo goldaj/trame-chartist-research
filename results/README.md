@@ -1075,6 +1075,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [593 QUOTETURNOVER](experiments/20261208_s3r_exotic_quoteturnover/REPORT.md) : frontière entre accords de primes, 53,901 % face à CUT 54,025 % sur même support.
 - [594 ATTENTIONHOURCLOCK](experiments/20261208_s3r_exotic_attentionhourclock/REPORT.md) : Wikimedia nomme la fin d’heure, trois métadonnées injoignables, aucun fit.
 - [595 LEXICALWEAVE](experiments/20261208_s3r_exotic_lexicalweave/REPORT.md) : 34 champs de quatre familles avant décodage, 55,548 % croisé contre 55,557 % additif.
+- [596 RECOVERABLEBASIS](experiments/20261208_s3r_exotic_recoverablebasis/REPORT.md) : même décision après compression du TRAIN, mais pas de reconstruction garantie hors TRAIN.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
