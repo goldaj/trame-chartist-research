@@ -1,0 +1,5 @@
+# H1-586 · RETARGETPULSE
+Le rythme court entre arrivées de blocs est comparé aux intervalles précédents, puis croisé avec la progression dans l'époque de difficulté calculée uniquement sur la dernière hauteur observée. 9 940 heures ajustées, 31 époques représentées, apprentissage donnant le même poids total à chaque époque.
+**55,672 %** global contre **55,714 % CUT** et **55,672 % marges**. Aux mêmes 9 940 heures : **56,906 %** contre CUT **57,094 %**. Brier commun 0,243937 contre 0,243848 CUT. 20 décisions diffèrent des seules marges.
+Le témoin « décalé » n'est pas une permutation indépendante : ses deux colonnes sont +cos(phase)×rythme et −cos(phase)×rythme. Il ne contient qu'un seul axe et duplique sa pénalisation effective ; 16 décisions diffèrent. On retient l'ablation des interactions comme contrôle principal de la lecture, sans gain établi face à elle ou à CUT. L'arrivée observée dans cette archive n'est pas une horloge universelle.
+[Protocole](PROTOCOL.md), [mesures et empreintes](metrics.json), deux replays exacts. Réserve fermée ; aucun ordre.
