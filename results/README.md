@@ -1010,6 +1010,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [560 MIRRORAXIS](experiments/20261208_s3r_exotic_mirroraxis/REPORT.md) : corps/mèches réfléchis 55,741 %, écart +0,027 point sur CUT non établi.
 - [561 FLOWECHO](experiments/20261208_s3r_exotic_flowecho/REPORT.md) : écho flux-prix à la minute 55,515 % contre 55,794 % CUT sur support commun.
 - [562 SUFFIXWITNESS](experiments/20261208_s3r_exotic_suffixwitness/REPORT.md) : suffixe attesté dans le passé 55,669 %, aucun gain du successeur ancien.
+- [563 STRETCHGAP](experiments/20261208_s3r_exotic_stretchgap/REPORT.md) : co-élargissement mark–indice–spot 53,859 % contre CUT 54,025 % sur le même support.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
