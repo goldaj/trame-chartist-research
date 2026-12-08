@@ -832,6 +832,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [471 SLOOSCLOCK](experiments/20261208_s3r_exotic_sloosclock/REPORT.md) : trois heures déclarées 14 h ET, qui valent 18 ou 19 h UTC ; pas encore de score.
 - [472 SLOOSCLOCK21](experiments/20261208_s3r_exotic_sloosclock21/REPORT.md) : quatre PDF à 14 h ET ; juillet a été annoncé le 2 août et non le 3.
 - [473 NESTSPAN](experiments/20261208_s3r_exotic_nestspan/REPORT.md), la pile d’inclusions change la profondeur dans 79,28 % des fenêtres sans améliorer CUT.
+- [474 SLOOSCLOCK19](experiments/20261208_s3r_exotic_sloosclock19/REPORT.md), quatre heures officielles ; les effectifs d’avril figurent déjà dans le PDF du 6 mai.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
