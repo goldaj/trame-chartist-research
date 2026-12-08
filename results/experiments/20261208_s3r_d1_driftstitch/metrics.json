@@ -1,0 +1,75 @@
+{
+  "adjustable": 1706,
+  "coverage": 1826,
+  "decisions_vs_zero": 155,
+  "differing_terminal_vs_zero": 244,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "2194005051aa4b4f53c3517886610547d9e4c5d963819886eb75e465654c423f",
+  "mean_shift": 0.30276544618149376,
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.041159050431034204,
+          -0.002262684869392861
+        ],
+        "delta": -0.021524879053035684,
+        "lower_corrected": -0.04508886145949001
+      },
+      "cross-lag": {
+        "ci95": [
+          -0.008410558121576308,
+          0.02062516926043891
+        ],
+        "delta": 0.006017481044904516,
+        "lower_corrected": -0.01082365259170413
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.012922029818020656,
+          0.009214079212404509
+        ],
+        "delta": -0.001948305053042887,
+        "lower_corrected": -0.014106815553135005
+      },
+      "cross-zero": {
+        "ci95": [
+          -0.0021804812249866133,
+          0.021966996639960795
+        ],
+        "delta": 0.009322781472457575,
+        "lower_corrected": -0.003963185302253107
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.523680745870788,
+        "brier": 0.24837594112046096,
+        "changed_vs_reference": 274
+      },
+      "lag": {
+        "ba": 0.5176632648258834,
+        "brier": 0.2481709090102135,
+        "changed_vs_reference": 269
+      },
+      "margins": {
+        "ba": 0.5256290509238308,
+        "brier": 0.24798541819045453,
+        "changed_vs_reference": 217
+      },
+      "zero": {
+        "ba": 0.5143579643983304,
+        "brier": 0.24819507055095705,
+        "changed_vs_reference": 289
+      }
+    }
+  },
+  "protocol": "ca85e387d3f4d947e682db6e92712a67e58dd410",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b"
+}
