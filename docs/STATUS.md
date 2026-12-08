@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 09 h 33 : 549 cycles horaires et 465 quotidiens
+
+- 1 014 cycles et audits numérotés (+8 depuis 09 h 13), pas 1 014 grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [H+1 : rythme acheteur Binance](../results/experiments/20261208_s3r_exotic_flowhalf_fit/REPORT.md) : 54,951 % contre CUT 55,097 % sur les mêmes 2 078 heures. [Double record](../results/experiments/20261208_s3r_exotic_recordpunct/REPORT.md) change 88,7 % des mots mais ne bat pas la coupe fixe. Son [décodeur à groupes](../results/experiments/20261208_s3r_exotic_sparsepunct/REPORT.md) ne garde que 5 groupes sur 177 possibilités et 20 bascules contre 541 pour Ridge, sans battre CUT.
+- [J+1 : frontière corps/mèches opposés](../results/experiments/20261208_s3r_d1_dualdebt/REPORT.md) : 54,580 %, soit +0,059 point contre TWIN (IC95 [−1,362 ; +1,421]), Brier moins bon. [Saillies courtes](../results/experiments/20261208_s3r_d1_spikeprint/REPORT.md) : 52,834 %. [Pondération des classes à token fixe](../results/experiments/20261208_s3r_d1_equalchoir/REPORT.md) : 53,563 % contre 53,834 % uniforme.
+- Sources : [14 blocs réconciliés autour de deux changements de difficulté](../results/experiments/20261208_s3r_exotic_retargetarrival/REPORT.md), sans différence de bougie admissible avec la garde choisie ; [FINRA](../results/experiments/20261208_s3r_d1_marginvintage/REPORT.md), deux captures à 45 jours d’écart affichent le même dernier mois. Aucune de ces deux qualifications ne donne un score.
+
 ## 8 décembre, 09 h 13 : 545 cycles horaires et 461 quotidiens
 
 - 1 006 cycles et audits numérotés (+6 depuis 09 h 00). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
