@@ -1,0 +1,3 @@
+# D1-475 STRESSVERSIONS — qualification macro
+
+Vérifier la chronologie des versions du St. Louis Fed Financial Stress Index autour de mars 2020 et leur provenance, sans mélanger STLFSI, STLFSI2, STLFSI3 ou STLFSI4. Rechercher la date primaire de bascule et un exemple où ancien et nouveau index racontent différente amplitude au même point avant le remplacement. Distinguer estimation publiée à l'époque, séries rétropolées et données historiques révisées aujourd'hui ; établir si série possède de vrais millésimes avant 2022 et une règle d’admission (à défaut de réception, un jour local complet après date publiée). Budget jusqu'à quatre petites pièces, pas de fit, réserve fermée, aucun ordre. Ne chercher pas de transaction ou PnL.
