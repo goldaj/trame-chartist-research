@@ -1,0 +1,7 @@
+# H1-527 ASYNCMINUTES
+
+Audit minute/heure sur cinq mois de novembre 2017–21 des archives spot Binance en cache. Dix empreintes CHECKSUM vérifiées. 3 586 des 3 600 heures (99,61 %) sont complètes et le nombre d'échanges des minutes concorde avec l'heure. Douze heures manquent aux deux résolutions (720 minutes) ; deux heures en novembre 2019 contiennent encore un total horaire identique à la somme des minutes observées malgré 23 minutes absentes. Aucune contradiction de compte ni déficit positif observé. Cinq séries de trous suivies d'un retour, dont une de 420 minutes. Les archives codent aussi explicitement zéro échange dans 1 645 minutes présentes, dont 1 642 en novembre 2017.
+
+**Conséquence pour les tokens :** une minute présente à zéro, une minute absente compatible avec zéro et une heure absente aux deux échelles sont trois types distincts. Aucune absence n'est assimilée à du silence de marché : ces archives ne contiennent ni instant de réception ni confirmation indépendante du flux. Cinq retours ne suffisent pas pour entraîner un modèle d'interruption sur ce lot. Ce cycle ne calcule aucun score et ne publie aucune cotation.
+
+[Protocole avant examen](PROTOCOL.md) · [Agrégats et empreintes](metrics.json) · [Code](../../../research/token_grammar/asyncminutes_h1.py). Quatre cas synthétiques contrastés et compte des reprises, deux sorties identiques. Réserve 2022–26 fermée. Commande : `python research/token_grammar/asyncminutes_h1.py exotic527/a` puis répéter vers `exotic527/b` et comparer les métriques.
