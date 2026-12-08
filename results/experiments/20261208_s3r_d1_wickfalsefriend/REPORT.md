@@ -1,0 +1,4 @@
+# D1-502 · WICKFALSEFRIEND
+Un parent H4 est reconstruit exactement à partir de quatre bougies H1. On compare le côté dominant de sa mèche à celui de la somme des mèches H1, sans confondre les deux échelles.
+Sur 1 826 jours pré-2022 (1 706 ajustés), **53,097 %** de précision équilibrée contre **53,402 %** parents décalés, **53,537 %** marges seules et **54,521 % TWIN**. Écart −1,424 point vs TWIN, IC95 apparié mensuel [−2,754 ; −0,090]. Brier 0,248147 contre 0,247736 TWIN.
+1 316 jours ajustés montrent au moins une contradiction et 1 687 au moins un accord. 822 mots et 138 décisions diffèrent du témoin. La contradiction multi-échelle existe et est fréquente, mais n’améliore pas la direction dans cet essai. [Protocole](PROTOCOL.md), [mesures et empreintes](metrics.json), deux replays exacts. Réserve fermée ; aucun ordre.
