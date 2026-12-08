@@ -1,0 +1,95 @@
+{
+  "adjustable": 1706,
+  "boundaries": {
+    "current": {
+      "confirmed": 5027,
+      "early": 4950,
+      "n": 5063,
+      "non_consensus": 36,
+      "windows_with_open": 1376
+    },
+    "stale": {
+      "confirmed": 2694,
+      "early": 4949,
+      "n": 5062,
+      "non_consensus": 2368,
+      "windows_with_open": 1376
+    },
+    "two_scales": {
+      "confirmed": 4303,
+      "early": 5516,
+      "n": 5545,
+      "non_consensus": 1242,
+      "windows_with_open": 1179
+    }
+  },
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "84cdffcedfa1ae9c959e9358edd56bc38683066eddd8f910386238322d05c4f5",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.032200476923635264,
+          0.0019001166251267681
+        ],
+        "delta": -0.015165886499917347,
+        "lower_corrected": -0.03418742457408117
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.009118266664412672,
+          0.015801046373491157
+        ],
+        "delta": 0.0029728395776841277,
+        "lower_corrected": -0.010550465272827244
+      },
+      "cross-stale": {
+        "ci95": [
+          -0.0193293610686637,
+          0.011103173346348597
+        ],
+        "delta": -0.004234501350961595,
+        "lower_corrected": -0.021260270595216145
+      },
+      "cross-two_scales": {
+        "ci95": [
+          -0.01430834351217499,
+          0.013071851157315809
+        ],
+        "delta": -0.0008447281121894967,
+        "lower_corrected": -0.016343316783512987
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5300397384239063,
+        "brier": 0.2478801719953908,
+        "changed_vs_reference": 267
+      },
+      "margins": {
+        "ba": 0.5270668988462222,
+        "brier": 0.24777370722741016,
+        "changed_vs_reference": 188
+      },
+      "stale": {
+        "ba": 0.5342742397748679,
+        "brier": 0.2478011544697189,
+        "changed_vs_reference": 211
+      },
+      "two_scales": {
+        "ba": 0.5308844665360958,
+        "brier": 0.2476921359661537,
+        "changed_vs_reference": 283
+      }
+    }
+  },
+  "protocol": "62d5caa5fca02b206fec1eee295d6d7adaa5c5b2",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b"
+}
