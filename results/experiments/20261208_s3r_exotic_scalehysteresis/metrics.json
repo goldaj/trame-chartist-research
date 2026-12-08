@@ -1,0 +1,76 @@
+{
+  "adjustable": 43056,
+  "changed_vs_neutral": 240,
+  "coverage": 43800,
+  "different_fields": 12527,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "9681005e2641f748341fd66b6a1d76450f549e6006ed41fecfa671f3d79fa964",
+  "opened": 19111,
+  "opened_at_end": 5663,
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0010732087995091871,
+          0.0005970517688580784
+        ],
+        "delta": -0.0002685489355042092,
+        "lower_corrected": -0.0012056418903595378
+      },
+      "cross-lag": {
+        "ci95": [
+          -0.0010832059221622032,
+          0.0006940135732899632
+        ],
+        "delta": -0.00023358813067808626,
+        "lower_corrected": -0.0012792827436423544
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.00040816095537899165,
+          0.000565792582080854
+        ],
+        "delta": 0.0001008572634734195,
+        "lower_corrected": -0.0004808029653044846
+      },
+      "cross-neutral": {
+        "ci95": [
+          -0.00011792963793307018,
+          0.0010918458731275559
+        ],
+        "delta": 0.0004911998816351515,
+        "lower_corrected": -0.00023900332410405206
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5568741755261183,
+        "brier": 0.24565972526465282,
+        "changed_vs_reference": 327
+      },
+      "lag": {
+        "ba": 0.5571077636567964,
+        "brier": 0.24564475119016502,
+        "changed_vs_reference": 593
+      },
+      "margins": {
+        "ba": 0.5567733182626449,
+        "brier": 0.24564827898729819,
+        "changed_vs_reference": 192
+      },
+      "neutral": {
+        "ba": 0.5563829756444831,
+        "brier": 0.24565430008628095,
+        "changed_vs_reference": 235
+      }
+    }
+  },
+  "protocol": "4b882dc6345379f9790b4eff6068512cc4280ae2",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381"
+}
