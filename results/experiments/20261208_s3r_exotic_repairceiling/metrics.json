@@ -1,0 +1,112 @@
+{
+  "archives": {
+    "670": "5c1ab81ea19464fc828ccd964a0187095a511038fafd5d9784b2a0acdf7e6e89",
+    "672": "31d842940708d5af5693fa0de6602b7c4363a338789211bb6208ceca36fe723a",
+    "673": "4a74f861e1983cc83140885e5b27ad7a16dfb4dffe1874302eee1f43b5998235",
+    "676": "60414a42b3d06eb073faa088a822cf0c427d3313fc6d47815b9f6e2deff0a38f",
+    "677": "a839a0bd2c800e2381507cc21cc70045de6847f9abcaaeabb011dcaefa95ffcf",
+    "678": "54d92dc399f676a5bd96e16071610845232a70dbecb655daa8a1d9de7cdf366b",
+    "679": "2da1d1d24f4aaa0c9f248f0f3fd6055b1824d57cfdc9b92c1c4b3baae79fac24",
+    "680": "3040ce4cae8a3d4b59f2d2f336691289cce688ea7a73d10475e784ab3f7d1fb7"
+  },
+  "changes": {
+    "majority": [
+      136,
+      144
+    ],
+    "mean": [
+      231,
+      250
+    ]
+  },
+  "exclusive_repairs": {
+    "670": 141,
+    "672": 118,
+    "673": 49,
+    "676": 15,
+    "677": 15,
+    "678": 233,
+    "679": 16,
+    "680": 29
+  },
+  "implementation_sha256": "e463bf61ff9889c38f6932578afaa3c2288c71d4661928d164ab8d5de5fa8533",
+  "individual_repair_counts": {
+    "670": 645,
+    "672": 499,
+    "673": 449,
+    "676": 27,
+    "677": 299,
+    "678": 759,
+    "679": 158,
+    "680": 237
+  },
+  "oracle_ba": 0.5884971640494988,
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0013228333248125,
+          0.0005928492194032792
+        ],
+        "delta": -0.00039396713205253064,
+        "lower_corrected": -0.0013228333248125
+      },
+      "cross-majority": {
+        "ci95": [
+          -0.0008428584795364513,
+          0.0004641408153799039
+        ],
+        "delta": -0.00022520083442945094,
+        "lower_corrected": -0.0008428584795364513
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.55674875732957,
+        "brier": 0.2455809425206207,
+        "changed_vs_reference": 481
+      },
+      "majority": {
+        "ba": 0.5569739581639994,
+        "brier": 0.24557805341095404,
+        "changed_vs_reference": 280
+      }
+    }
+  },
+  "protocol": "0e69841a9091f7775b5981a5deabf9803be9ffe4",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "repair_union": 1371,
+  "subset_by_year": {
+    "2017": {
+      "maximum_ba": 0.5807448810236605,
+      "n": 8760,
+      "repaired": 389
+    },
+    "2018": {
+      "maximum_ba": 0.6126743031003621,
+      "n": 8760,
+      "repaired": 349
+    },
+    "2019": {
+      "maximum_ba": 0.6045138169817132,
+      "n": 8760,
+      "repaired": 277
+    },
+    "2020": {
+      "maximum_ba": 0.5879005759394391,
+      "n": 8760,
+      "repaired": 172
+    },
+    "2021": {
+      "maximum_ba": 0.5590640717150837,
+      "n": 8760,
+      "repaired": 184
+    }
+  }
+}
