@@ -409,6 +409,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [399 VENUECLAUSE](experiments/20261208_s3r_d1_venueclause/REPORT.md), mots de désaccord Binance–Bitstamp 53,63 %, sous le témoin retardé et TWIN.
 - [400 FRONTIER400](experiments/20261208_s3r_d1_frontier400/REPORT.md), audit de dix bras récents : au moins un changement sur 40,03 % des jours, aucun gain établi.
 - [401 FRONTIERGATE](experiments/20261208_s3r_d1_frontiergate/REPORT.md), choisir parmi dix modèles selon leurs désaccords récents donne 52,95 %, contre 54,52 % TWIN.
+- [402 TARGETSEAM](experiments/20261208_s3r_d1_targetseam/REPORT.md), seulement 5 jours divergent entre signe du corps et cible clôture à clôture.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
