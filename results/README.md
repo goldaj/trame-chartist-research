@@ -1167,6 +1167,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [639 BOOLEANSTOP](experiments/20261208_s3r_exotic_booleanstop/REPORT.md) : le préfixe choisit si un ou deux événements ferment le mot, 55,652 % contre 55,705 % rotation et 55,714 % CUT.
 - [640 BORDERFUSIONHOUR](experiments/20261208_s3r_exotic_borderfusionhour/REPORT.md) : 52,858 % avec MXP contre 53,002 % sans et 53,465 % CUT sur 1 440 heures appariées.
 - [641 NECKLACEPHASE](experiments/20261208_s3r_exotic_necklacephase/REPORT.md) : 6,34 % de motifs sans ancrage unique ; phase moyennée 55,665 %, CUT 55,714 %.
+- [642 QUOTIENTPHASE](experiments/20261208_s3r_exotic_quotientphase/REPORT.md) : reconstruction exhaustive des 6 561 mots ternaires ; 55,641 % vs 55,665 % phase d’origine et CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
