@@ -1291,6 +1291,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [701 REPAIRATTRIBUTION](experiments/20261208_s3r_exotic_repairattribution/REPORT.md) : +311/−325 pour l’ordre strict hors désaccord de l’ancien panel ; des flips aléatoires donnent 60,256 % avec connaissance de la réponse, sans preuve prédictive.
 - [702 AGREEMENTTABLE](experiments/20261208_s3r_exotic_agreementtable/REPORT.md) : table jointe 55,592 %, moyenne des tables 55,702 %, CUT 55,714 %.
 - [703 FUTURESGATE](experiments/20261208_s3r_exotic_futuresgate/REPORT.md) : trois ouvertures programmées de dérivés vérifiées, 0 h de première exécution attestée, aucun score.
+- [704 BODYSTROBE](experiments/20261208_s3r_exotic_bodystrobe/REPORT.md) : le corps annonce quand lire la mèche, 55,700 %, sous le masque décalé et CUT.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
