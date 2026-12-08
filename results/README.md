@@ -1143,6 +1143,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [627 CLOCKDRIFT](experiments/20261208_s3r_exotic_clockdrift/REPORT.md), désalignement des heures civiles, 55,672 % contre 55,678 % décalé et 55,714 % CUT.
 - [628 PPIWAITTOKEN](experiments/20261208_s3r_exotic_ppiwaittoken/REPORT.md), PPI avant G.17 54,222 % contre 54,306 % précédent et 54,821 % CUT sur 1 530 h.
 - [629 BASISWALK](experiments/20261208_s3r_exotic_basiswalk/REPORT.md), retours inter-places 55,938 % contre 56,143 % CUT à support identique.
+- [630 BORDERREOPEN](experiments/20261208_s3r_exotic_borderreopen/REPORT.md), quatre éditions MXP à +24 h face au PPI, 8/12 de 2021, aucun fit.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
