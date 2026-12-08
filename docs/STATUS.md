@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 10 h 13 : 557 cycles horaires et 473 quotidiens
+
+- 1 030 cycles et audits numérotés (+8 depuis 09 h 53), pas 1 030 grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [H+1 : rythme de réception des blocs](../results/experiments/20261208_s3r_exotic_blockprosody/REPORT.md) : 56,918 % contre CUT 56,919 % sur les mêmes 10 660 heures. [Deux phases minute](../results/experiments/20261208_s3r_exotic_phasealias/REPORT.md) : 86 % de conflits de signes, direction 55,656 %.
+- [J+1 : débit de blocs qui choisit la coupe](../results/experiments/20261208_s3r_d1_networkdialect/REPORT.md) : 52,563 % contre 58,214 % sur les mêmes 339 jours. [Découpages alternants](../results/experiments/20261208_s3r_d1_parsebreadth/REPORT.md) : 802 fenêtres grammaticales contre 27 à coupe fixe, direction 52,885 %. [Fragilité de virages](../results/experiments/20261208_s3r_d1_leaveglyph/REPORT.md) : 52,944 %. [Ordre des chocs prix/volume](../results/experiments/20261208_s3r_d1_countdown/REPORT.md) : 53,402 %.
+- Accès à deux sources à poursuivre autrement : [mark–indice–spot](../results/experiments/20261208_s3r_exotic_markbasis/REPORT.md), archives Binance non confirmées, et [USDT/USD traité](../results/experiments/20261208_s3r_exotic_fiatpeg/REPORT.md), API de deux places expirées. Le test d'unités réussit ; il ne valide pas le jeu de marché. Ne pas répéter en boucle les mêmes requêtes.
+
 ## 8 décembre, 09 h 53 : 553 cycles horaires et 469 quotidiens
 
 - 1 022 cycles et audits numérotés (+8 depuis 09 h 33), pas 1 022 grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
