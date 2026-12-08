@@ -876,6 +876,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [493 TRANSPOSE](experiments/20261208_s3r_exotic_transpose/REPORT.md), 38,87 % des désaccords résolus par échanges locaux, sans gain de direction établi.
 - [494 REPOPUBCLOCK](experiments/20261208_s3r_exotic_repopubclock/REPORT.md), quatre dates de parution SOFR recoupées ; les heures restent une convention, aucun ajustement.
 - [495 DEBTWORD](experiments/20261208_s3r_exotic_debtword/REPORT.md), clôture sur annulation du solde, 55,475 % contre 55,714 % CUT.
+- [496 ALIASCLOCK](experiments/20261208_s3r_exotic_aliasclock/REPORT.md), 278 archives alignées ; 974 suites de décisions distinctes sur 1 157 variantes et témoins.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
