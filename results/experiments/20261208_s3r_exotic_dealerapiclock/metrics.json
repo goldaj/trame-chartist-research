@@ -1,0 +1,77 @@
+{
+  "asof_means_observation_key": true,
+  "cadence_indicative": "Thursday 16:15, previous week's statistics",
+  "coverage_description_start": "1998-01-28",
+  "cycle": "H1-450",
+  "docs": {
+    "code_examples": {
+      "pd-asof-dates-record": [
+        "SBN2015"
+      ],
+      "pd-seriesbreak-record": [
+        "SBN2013"
+      ],
+      "pd-timeseries-record": [
+        "SBN2013",
+        "PDSORA-OC"
+      ],
+      "pd-timeseries-set-record": [
+        "PDTRMBS-TOT"
+      ]
+    },
+    "paths": [
+      "/api/pd/latest/{seriesbreak}.{format}",
+      "/api/pd/get/all/timeseries.csv",
+      "/api/pd/list/timeseries.{format}",
+      "/api/pd/list/asof.{format}",
+      "/api/pd/list/seriesbreaks.{format}",
+      "/api/pd/get/asof/{date}.{format}",
+      "/api/pd/get/{timeseries}.{format}",
+      "/api/pd/get/{seriesbreak}/timeseries/{timeseries}.{format}"
+    ],
+    "records": {
+      "pd-asof-dates-record": [
+        "asof",
+        "seriesbreak"
+      ],
+      "pd-seriesbreak-record": [
+        "label",
+        "seriesbreak",
+        "startdate",
+        "enddate"
+      ],
+      "pd-timeseries-record": [
+        "seriesbreak",
+        "keyid",
+        "description"
+      ],
+      "pd-timeseries-set-record": [
+        "asofdate",
+        "keyid",
+        "value"
+      ]
+    }
+  },
+  "feeds_fetched": 0,
+  "first_publication_verified": false,
+  "fit": false,
+  "implementation_sha256": "675f7a56307a472a327a20c9b2fa6ff57a4eaf027e4618f4ff28e38cf0410759",
+  "protocol": "f8265655026e834e6924bddc94ed0c15e363ac56",
+  "source": {
+    "api.html": {
+      "bytes": 6404,
+      "sha256": "c1ab76a0e006e7f16c5ba4660716f2ade0f8a76e58dbbe7124d73a9fbf98cd2c",
+      "url": "https://markets.newyorkfed.org/static/docs/markets-api.html"
+    },
+    "dealers.html": {
+      "bytes": 103113,
+      "sha256": "a21748d853a27c529e40635a128682f6f5d658800af2855e5cbae3645bcd2a3c",
+      "url": "https://www.newyorkfed.org/markets/counterparties/primary-dealers-statistics"
+    },
+    "markets-api.yml": {
+      "bytes": 143746,
+      "sha256": "5dbb331d86b91bfc115be9b5fe9c46735833a4f7280d33e4327e8acf7ad30d2b",
+      "url": "https://markets.newyorkfed.org/static/docs/markets-api.yml"
+    }
+  }
+}
