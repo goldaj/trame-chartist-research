@@ -930,6 +930,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [520 SWITCHBUDGET](experiments/20261208_s3r_exotic_switchbudget/REPORT.md), plafond descriptif 60,070 % pour 13 candidats récents, 58,445 % dès deux avis requis ; ce ne sont pas des scores prédits.
 - [521 PATHCLOCK](experiments/20261208_s3r_exotic_pathclock/REPORT.md), transfert Bitstamp→Binance à 55,641 % ; témoin local Bitstamp 55,636 %, CUT 55,714 %.
 - [522 CAUSALPHASE](experiments/20261208_s3r_exotic_causalphase/REPORT.md), pic de volume choisissant la phase 3×5 : 55,656 %, aucun gain établi sur témoins ou CUT.
+- [523 EXCHANGEGAP](experiments/20261208_s3r_exotic_exchangegap/REPORT.md), correction de devise apprise : 55,680 %, écart quadratique +5,24 % au lieu de se réduire.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
