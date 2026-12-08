@@ -1,0 +1,108 @@
+{
+  "adjustable": 43056,
+  "changed_words_vs_lag": 39637,
+  "coverage": 43800,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "4efdda47caaae02da697522a51f72aa429dd0b2ad593c2361f426252bdcc4b2d",
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0027856585996450466,
+          0.00035308450410300157
+        ],
+        "delta": -0.0012483988104758925,
+        "lower_corrected": -0.0030880885308377025
+      },
+      "cross-immediate": {
+        "ci95": [
+          -0.0008739368094220767,
+          0.0008232140902122515
+        ],
+        "delta": -5.079744741331993e-05,
+        "lower_corrected": -0.001059067969413232
+      },
+      "cross-lag": {
+        "ci95": [
+          -0.001010087080709271,
+          0.0008767975926371453
+        ],
+        "delta": -9.394522993089183e-05,
+        "lower_corrected": -0.0012079015622829669
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.0009596599647482357,
+          0.0008841271714170205
+        ],
+        "delta": -8.193341979145785e-05,
+        "lower_corrected": -0.0011452335400841873
+      },
+      "cross-two": {
+        "ci95": [
+          -0.0015017259521856203,
+          0.0009351972697235919
+        ],
+        "delta": -0.00023868790727510358,
+        "lower_corrected": -0.0018473551919785103
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5558943256511466,
+        "brier": 0.24557333265243678,
+        "changed_vs_reference": 1023
+      },
+      "immediate": {
+        "ba": 0.5559451230985599,
+        "brier": 0.24556922875007475,
+        "changed_vs_reference": 965
+      },
+      "lag": {
+        "ba": 0.5559882708810775,
+        "brier": 0.24557692311482185,
+        "changed_vs_reference": 941
+      },
+      "margins": {
+        "ba": 0.5559762590709381,
+        "brier": 0.24557087038902647,
+        "changed_vs_reference": 922
+      },
+      "two": {
+        "ba": 0.5561330135584217,
+        "brier": 0.24555458435018362,
+        "changed_vs_reference": 1085
+      }
+    }
+  },
+  "protocol": "7706238fc39d84abc025d00b01ab030649baf442",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "states": {
+    "cross": {
+      "canceled": 1.6316425120772946,
+      "closed": 4.599057041991824,
+      "pending": 9870
+    },
+    "immediate": {
+      "canceled": 0.0,
+      "closed": 8.08895392047566,
+      "pending": 0
+    },
+    "lag": {
+      "canceled": 1.4794221479004088,
+      "closed": 4.930880713489409,
+      "pending": 8639
+    },
+    "two": {
+      "canceled": 2.6098337049424005,
+      "closed": 2.515770159791899,
+      "pending": 15411
+    }
+  }
+}
