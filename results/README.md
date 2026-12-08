@@ -584,6 +584,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [574 DIALECTSWITCH](experiments/20261208_s3r_d1_dialectswitch/REPORT.md) : le mot choisit l’alphabet suivant, 52,020 % contre 52,029 % sans rétroaction et 54,521 % TWIN.
 - [575 EXPECTATIONCRISIS](experiments/20261208_s3r_d1_expectationcrisis/REPORT.md) : six parutions 2020 ; quatre tranches de mars publiées ensemble en avril. Aucun fit.
 - [576 CERTAINTYCLAUSE](experiments/20261208_s3r_d1_certaintyclause/REPORT.md) : fermer sur une majorité irréversible 51,970 % contre 53,258 % coupe fixe et 54,521 % TWIN.
+- [577 EXPECTATIONPRELUDE](experiments/20261208_s3r_d1_expectationprelude/REPORT.md) : six parutions originales de début 2019, 30 SCE vérifiées au total ; aucun fit.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
