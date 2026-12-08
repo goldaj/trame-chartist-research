@@ -1,0 +1,7 @@
+# D1-557 BRIDGEBOTTLENECK — l’alphabet auxiliaire ne transfère pas
+
+Apprendre, en TRAIN seulement, deux coordonnées des anciens corps pour expliquer la seconde moitié des mèches. L’alphabet, appris sans les cibles de direction, modifie **163 décisions** face à la compression PCA et **186** face au décalage d’un exemple des paires TRAIN. Mais l’erreur quadratique sur les signes de mèche hors TRAIN est **0,99559** contre **0,99095** pour la moyenne TRAIN, **0,98902** pour les seules marges et **0,99281** pour PCA. Rien ne confirme d’abord la traduction auxiliaire avec ce modèle.
+
+Sur **1 826 jours**, **51,792 %** de précision équilibrée contre **52,851 %** PCA, **52,783 %** décalage, **52,893 %** deux positions fixes, **53,877 %** marges seules et **54,521 %** TWIN. Écart apparié vs TWIN −2,729 points (IC95 mensuel [−4,453 ; −0,973]). Brier 0,248261 contre 0,247736 TWIN. Ne pas confondre échec de ce goulot linéaire de rang deux avec impossibilité de liaison corps/mèches ou d’une autre tâche auxiliaire.
+
+[Protocole préalable](PROTOCOL.md), [métriques](metrics.json), [outil](../../../research/token_grammar/bridgebottleneck_d1.py). Deux replays exacts (métriques et prédictions privées) par `PYTHONPATH=$PWD/deps:$PWD:$PWD/research/token_grammar OPENBLAS_NUM_THREADS=1 python -m research.token_grammar.bridgebottleneck_d1 daily557/a`. Fixture de covariance perturbée et test futur. Réserve fermée.
