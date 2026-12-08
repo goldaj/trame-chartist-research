@@ -529,6 +529,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [519 FUSIONFOOTPRINT](experiments/20261208_s3r_d1_fusionfootprint/REPORT.md) : 9 décisions changées, aucune sur les 23 jours du terme triple ; pas de nouveau fit.
 - [520 INDUSTRYNORMAL](experiments/20261208_s3r_d1_industrynormal/REPORT.md) : douze éditions originales 2019, secteurs opposés dans 8/12, 36 éditions totales, aucun fit.
 - [521 INDUSTRYORIGINS](experiments/20261208_s3r_d1_industryorigins/REPORT.md) : douze éditions 2017, 60/60 dates ordinaires 2017–21 validées, aucun fit.
+- [522 INDUSTRYDAY](experiments/20261208_s3r_d1_industryday/REPORT.md) : 43 annonces, 57,846 % contre 55,952 % TWIN sur support, gain non établi.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
