@@ -1,0 +1,90 @@
+{
+  "adjustable": 43056,
+  "adjustable_hours": 688896,
+  "coverage": 43800,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "5062b2194936ecd5d77d19ede49d0a0101801d801e8aab4200ab1191a1be3fac",
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.003703639427236802,
+          -0.0012212935891531193
+        ],
+        "delta": -0.0024390881399960485,
+        "lower_corrected": -0.003913808099869282
+      },
+      "cross-close_only": {
+        "ci95": [
+          -0.0001397330388385576,
+          9.016955330354847e-05
+        ],
+        "delta": -2.4761251631977288e-05,
+        "lower_corrected": -0.00015910863994023083
+      },
+      "cross-margins": {
+        "ci95": [
+          -9.480123460747225e-05,
+          0.00022117654002688775
+        ],
+        "delta": 6.28092575527539e-05,
+        "lower_corrected": -0.00011719702551831468
+      },
+      "cross-shuffled": {
+        "ci95": [
+          -4.650789675630096e-05,
+          0.0001794756984346557
+        ],
+        "delta": 6.66340900005169e-05,
+        "lower_corrected": -5.014734701832834e-05
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "close_only": {
+        "ba": 0.5547283975732584,
+        "brier": 0.24564281972044158,
+        "changed_vs_reference": 846
+      },
+      "cross": {
+        "ba": 0.5547036363216264,
+        "brier": 0.24564154805118973,
+        "changed_vs_reference": 847
+      },
+      "margins": {
+        "ba": 0.5546408270640737,
+        "brier": 0.24564265598099835,
+        "changed_vs_reference": 838
+      },
+      "shuffled": {
+        "ba": 0.5546370022316259,
+        "brier": 0.24564137104737224,
+        "changed_vs_reference": 844
+      }
+    }
+  },
+  "protocol": "889a42a5b94041ec0ff7630e668d846f3fcc7a9e",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "states": {
+    "close_only": {
+      "closed": 5120,
+      "intact": 7080,
+      "touch": 0
+    },
+    "current": {
+      "closed": 5120,
+      "intact": 1728,
+      "touch": 5352
+    },
+    "shuffled": {
+      "closed": 3574,
+      "intact": 4423,
+      "touch": 4203
+    }
+  }
+}
