@@ -1,0 +1,5 @@
+# D1-570 SUBVOTE — vote en trois clauses contiguës, non associatif
+
+Neuf derniers corps H1 clos avec garde de deux heures, alphabet −1/0/+1 (neutre si |corps| ≤10 % de l'amplitude). Chacune des trois clauses de trois signes vote par signe de leur somme. Le mot contient vote à la racine, proportion de clauses mêlant + et −, et différence entre les votes des première et dernière clauses divisée par deux. Témoin principal : mêmes feuilles et même arbre, clauses en chassé-croisé (transpose 3×3). Témoin plat : marges seules, vote direct, efficacité signée, rang du dernier signe et masses +/−. Les blocs de même taille et leur transposition sont fixés avant données, aucune règle dynamique. Exiger existence de deux mots aux mêmes marges (+/−/0, même dernier signe) de votes racine opposés, vérifier exhaustivement 3⁹ mots et symétrie du signe, puis non-réécriture à modification du futur.
+
+Même 1 826 jours/TWIN D1, pré-2022, Ridge résiduel, min90 TRAIN et embargo20j, Brier/BA/IC mensuels, deux replays CPU exacts. L’audit de reconstruction n’établit pas le pouvoir prédictif ; ne pas assimiler 3⁹ fixtures à des observations indépendantes. Pas de réserve ni ordre.
