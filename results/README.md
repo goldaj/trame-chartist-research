@@ -1205,6 +1205,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [658 FERRYDICTIONARY](experiments/20261208_s3r_exotic_ferrydictionary/REPORT.md) : 16 prototypes et distance temporelle 55,702 %, témoins à 55,659–55,683 %, CUT 55,714 %.
 - [659 EXPECTATIONYEAR](experiments/20261208_s3r_exotic_expectationyear/REPORT.md) : douze premières publications SCE de 2021, deux divergences pente-incertitude à trois ans ; aucun fit.
 - [660 DUALABACUS](experiments/20261208_s3r_exotic_dualabacus/REPORT.md) : deux réserves de fractions émettent plus, 55,601 % contre 55,618 % sans mémoire et 55,714 % CUT.
+- [661 EXPECTATIONCONTINUITY](experiments/20261208_s3r_exotic_expectationcontinuity/REPORT.md) : 24 premières parutions SCE, couverture testable sur 2021 seulement, aucun fit.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
