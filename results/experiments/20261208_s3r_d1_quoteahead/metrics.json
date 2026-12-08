@@ -1,0 +1,104 @@
+{
+  "adjustable": 1706,
+  "auxiliary": {
+    "context": {
+      "accuracy": 0.4859320046893318,
+      "counts_true_row_guess_col": [
+        [
+          0,
+          293,
+          0
+        ],
+        [
+          0,
+          829,
+          0
+        ],
+        [
+          0,
+          584,
+          0
+        ]
+      ],
+      "log_loss_bits": 1.4797936238319742
+    },
+    "pool": {
+      "accuracy": 0.4859320046893318,
+      "counts_true_row_guess_col": [
+        [
+          0,
+          293,
+          0
+        ],
+        [
+          0,
+          829,
+          0
+        ],
+        [
+          0,
+          584,
+          0
+        ]
+      ],
+      "log_loss_bits": 1.4740005971096328
+    }
+  },
+  "changed_vs_pooled": 8,
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "b0b7a643be948e983f19b408996c0a669b68194023e870506d6cd1464351ea43",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.018168163383127857,
+          0.008397758983307874
+        ],
+        "delta": -0.00551064417759084,
+        "lower_corrected": -0.019590961037459723
+      },
+      "cross-pool": {
+        "ci95": [
+          -0.003379687674216361,
+          0.0032390230419971767
+        ],
+        "delta": 0,
+        "lower_corrected": -0.003799758959920254
+      },
+      "cross-quote": {
+        "ci95": [
+          -0.0051509785475094385,
+          0.0027896651887279232
+        ],
+        "delta": -0.0012725225632912451,
+        "lower_corrected": -0.0055670543029056885
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5396949807462328,
+        "brier": 0.24763527519421275,
+        "changed_vs_reference": 139
+      },
+      "pool": {
+        "ba": 0.5396949807462328,
+        "brier": 0.24761756719426511,
+        "changed_vs_reference": 137
+      },
+      "quote": {
+        "ba": 0.540967503309524,
+        "brier": 0.24762668563296186,
+        "changed_vs_reference": 138
+      }
+    }
+  },
+  "protocol": "a625d4024982858d17ca69a0c93ee1e264547750",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b"
+}
