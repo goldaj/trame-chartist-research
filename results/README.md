@@ -1344,6 +1344,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [727 FIMACLOCK](experiments/20261209_s3r_exotic_fimaclock/REPORT.md) : quatre horloges de communiqués, deux H.4.1, distinguer annonce FIMA, encours et swaps ; aucun fit.
 - [728 OPENSEAM](experiments/20261209_s3r_exotic_openseam/REPORT.md) : 3,81 % de fenêtres avec sauts d’ouverture concordants, 56,042 % direction, CUT apparié 56,143 %.
 - [729 TEMPOCARRY](experiments/20261209_s3r_exotic_tempocarry/REPORT.md) : cadence de deux accents 55,677 %, même nombre d’heures récentes 55,673 %, CUT 55,714 %.
+- [730 OILREBASE](experiments/20261209_s3r_exotic_oilrebase/REPORT.md) : deux changements de définition WPSR en 2016, dont retrait de 31 M barils (~6,2 %) à identifiant inchangé ; aucun fit.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
