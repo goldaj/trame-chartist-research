@@ -1227,6 +1227,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [669 QUOTELEXICON](experiments/20261208_s3r_exotic_quotelexicon/REPORT.md) : même longueur de vocabulaire, plus de citations mais 55,645 %, sous CUT 55,714 %.
 - [670 SEAMPHASE](experiments/20261208_s3r_exotic_seamphase/REPORT.md) : retournements confirmés sur plusieurs découpes 55,642 %, témoin 55,653 %, CUT 55,714 %.
 - [671 CUSHINGVINTAGE](experiments/20261208_s3r_exotic_cushingvintage/REPORT.md) : trois éditions EIA, deux paires Cushing/national et une révision masquée par l’arrondi ; pas de fit.
+- [672 SUCCESSORQUOTIENT](experiments/20261208_s3r_exotic_successorquotient/REPORT.md) : 81 mots compressés en neuf types, 55,679 % vs CUT 55,714 % ; le suffixe prédit mieux le prochain symbole en bits.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
