@@ -1,0 +1,4 @@
+# D1-509 · WEEKLYMOOD
+La semaine précédant la journée choisit la règle qui ferme une phrase horaire : deux signes identiques si le mouvement hebdomadaire est assez directionnel, deux signes contraires sinon. La règle est choisie avant de lire les seize heures ; le label J+1 ne change pas.
+Sur 1 826 jours, **53,563 %** de précision équilibrée contre **52,868 %** avec la semaine précédente, **52,885 %** en répétition fixe, **53,486 %** en opposition fixe, **53,605 %** pour les seules marges et **54,521 % TWIN**. Écart −0,958 point vs TWIN, IC95 [−2,524 ; +0,545]. Brier 0,247971 contre 0,247736 TWIN.
+1 706 phrases admissibles toutes closes; 799 frontières différentes et 77 décisions changées contre le décalage d'une semaine. La règle adaptative ne gagne pas face au témoin simple ni à TWIN. [Protocole](PROTOCOL.md), [mesures et empreintes](metrics.json), deux replays exacts. Réserve fermée ; aucun ordre.
