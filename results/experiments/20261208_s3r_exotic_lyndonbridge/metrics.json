@@ -1,0 +1,96 @@
+{
+  "adjustable": 43056,
+  "coverage": 43800,
+  "decisions_vs_rotate": 506,
+  "different_cuts": {
+    "rotate": 40553,
+    "selfwick": 42337
+  },
+  "different_fields": {
+    "rotate": 40337,
+    "selfbody": 42531,
+    "selfwick": 42327
+  },
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "22d64c0cb5a4e6104118afea6d199010289a53591f9d10717b2455196e3e2b56",
+  "mean_factors": 3.774781679672984,
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0023917115526708916,
+          0.0003175259580015655
+        ],
+        "delta": -0.0010166229367432056,
+        "lower_corrected": -0.002671226890402035
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.0017748705681418925,
+          0.0002085075264560571
+        ],
+        "delta": -0.0007477370069999267,
+        "lower_corrected": -0.001932079319582325
+      },
+      "cross-rotate": {
+        "ci95": [
+          -0.0012056551167270613,
+          0.0009347966074289473
+        ],
+        "delta": -0.00014091784489644876,
+        "lower_corrected": -0.001403558592477544
+      },
+      "cross-selfbody": {
+        "ci95": [
+          -0.0005314151993078525,
+          0.0005844109725677969
+        ],
+        "delta": 3.549811762204591e-05,
+        "lower_corrected": -0.0006392241283851286
+      },
+      "cross-selfwick": {
+        "ci95": [
+          -0.002128499738047104,
+          -6.577572333215758e-05
+        ],
+        "delta": -0.0010923819543453561,
+        "lower_corrected": -0.0023428320241764364
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5561261015248793,
+        "brier": 0.2455580304329209,
+        "changed_vs_reference": 944
+      },
+      "margins": {
+        "ba": 0.5568738385318792,
+        "brier": 0.24560298552673482,
+        "changed_vs_reference": 644
+      },
+      "rotate": {
+        "ba": 0.5562670193697757,
+        "brier": 0.24559108992154818,
+        "changed_vs_reference": 802
+      },
+      "selfbody": {
+        "ba": 0.5560906034072572,
+        "brier": 0.24555185201420407,
+        "changed_vs_reference": 968
+      },
+      "selfwick": {
+        "ba": 0.5572184834792246,
+        "brier": 0.24560333379891586,
+        "changed_vs_reference": 663
+      }
+    }
+  },
+  "protocol": "8b67dc3b9bf7072f9f99b847e887214a6e2a8fa5",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381"
+}
