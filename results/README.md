@@ -569,6 +569,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [559 MAJORITYFLIP](experiments/20261208_s3r_d1_majorityflip/REPORT.md) : retirer l’heure dominante résout 97,8 % des oppositions de vote, sans gain de direction (53,783 %).
 - [560 JOBFLOWREBOUND](experiments/20261208_s3r_d1_jobflowrebound/REPORT.md) : 24 éditions JOLTS ; rebond du ratio en mai connu le 7 juillet, aucun fit.
 - [561 JOBFLOWREOPEN](experiments/20261208_s3r_d1_jobflowreopen/REPORT.md) : 30 éditions ; ratios 1,57 à 2,70, essentiellement baisse des licenciements, aucun fit.
+- [562 DURATIONFEEDBACK](experiments/20261208_s3r_d1_durationfeedback/REPORT.md) : le dernier mot choisit le seuil suivant ; 51,978 % contre 51,953 % alternance et 54,521 % TWIN.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
