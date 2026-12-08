@@ -575,6 +575,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [565 CESREJECTAUDIT](experiments/20261208_s3r_d1_cesrejectaudit/REPORT.md) : 1 correction du titre, 5 notes de réémission d’autres tables, 6 formats non reconnus ; aucun chiffre promu.
 - [566 CESMILLION](experiments/20261208_s3r_d1_cesmillion/REPORT.md) : quatre variations au millier près concordent avec les synthèses CES du jour, filtre non réécrit.
 - [567 BARRIERBOUNDS](experiments/20261208_s3r_d1_barrierbounds/REPORT.md) : ambiguïté d’alternances sur 12,0 % des fenêtres ; 52,580 % sous les deux ordres fixes et TWIN.
+- [568 CESPARENTHESIS](experiments/20261208_s3r_d1_cesparenthesis/REPORT.md) : deux premières éditions CES réintégrables, +75 000 et +49 000 ; aucun fit.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
