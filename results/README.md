@@ -1039,6 +1039,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [575 MONOTONEEDIT](experiments/20261208_s3r_exotic_monotoneedit/REPORT.md) : plus longues sous-suites monotones 55,675 %, à égalité avec le témoin contigu, sous CUT.
 - [576 WEATHERCLOCK](experiments/20261208_s3r_exotic_weatherclock/REPORT.md) : horloge NOAA et identifiant PMDMRD identifiés, deux cartes 2021 non récupérées, pas de fit.
 - [577 MONOTONEPLURAL](experiments/20261208_s3r_exotic_monotoneplural/REPORT.md) : compter les analyses optimales donne 55,661 %, sous CUT et longueurs seules.
+- [578 COTGROSSPULSE](experiments/20261208_s3r_exotic_cotgrosspulse/REPORT.md) : composition CFTC × prix 55,717 %, écart non établi sur CUT.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
