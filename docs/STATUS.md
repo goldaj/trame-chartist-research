@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 08 h 14 : 533 cycles horaires et 449 quotidiens
+
+- 982 cycles et audits numérotés (+12 depuis 07 h 43). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [H+1 : ordre masqué par la bougie horaire](../results/experiments/20261208_s3r_exotic_ordergrid/REPORT.md). Sur 43 016 heures Bitstamp réconciliées, 3 927 constituent des doubles touches ambiguës ; les minutes résolvent 3 923 cas, contre 815 ordres inversés et 87 non détectés si on lit seulement les clôtures minute. [Contrôle Binance](../results/experiments/20261208_s3r_exotic_orderwitness/REPORT.md) : 323 sur 324 résolus. Ce sont des audits d'information, pas des scores. Jetons locaux prêts pour le test H+1.
+- [J+1 : ordre masqué par la bougie journalière](../results/experiments/20261208_s3r_d1_daywitness/REPORT.md) : 137 doubles touches résolues sur 145 ; 42 ordres inversés avec les clôtures H1 seules. [Première expérience prédictive](../results/experiments/20261208_s3r_d1_dayorderfit/REPORT.md) : 52,724 % avec une journée de garde ; 12 bascules vs âge et masque sans le signe.
+- [Le ratio ETH/BTC choisit la coupe](../results/experiments/20261208_s3r_d1_ethpunct/REPORT.md) : 48 % des frontières changent par rapport au témoin retardé, mais 54,114 % contre 54,385 % pour la coupe fixe. [Transfert calme→expansion H+1](../results/experiments/20261208_s3r_exotic_allomorph/REPORT.md) : 56,232 % en expansion contre CUT 56,423 % sur les mêmes heures.
+
 ## 8 décembre, 07 h 43 : 527 cycles horaires et 443 quotidiens
 
 - 970 cycles et audits numérotés (+12 depuis 07 h 13), pas 970 grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
