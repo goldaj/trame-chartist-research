@@ -1,5 +1,13 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 06 h 13 : 509 cycles horaires et 425 quotidiens
+
+- 934 cycles et audits numérotés. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [H+1 : prévoir la prochaine lettre](../results/experiments/20261208_s3r_exotic_shapebigram/REPORT.md) atteint 35,05 % contre 33,36 % sans contexte, mais permuter l'ordre conserve le score. La direction reste à 55,47 %. [Un arbre à un seuil](../results/experiments/20261208_s3r_exotic_motifband/REPORT.md) ignore 3 champs sur 4 et atteint 55,63 %.
+- [Nombre et taille des échanges Binance](../results/experiments/20261208_s3r_exotic_lotsplit/REPORT.md) : le déphasage change 68,68 % des mots ; le score (55,66 %) reste sous les marges (55,69 %) et CUT. [Masse de volume et découpage](../results/experiments/20261208_s3r_exotic_massguide/REPORT.md) : 55,49 %.
+- [J+1 : découper à la perte d'une intersection](../results/experiments/20261208_s3r_d1_rangebracket/REPORT.md) change 99,12 % des frontières face à la permutation et atteint 53,52 %. [Surpondérer l'apprentissage près du seuil](../results/experiments/20261208_s3r_d1_rubberridge/REPORT.md) atteint 53,39 % et corrige 50 prévisions, en dégrade 70. [Accents inter-marchés](../results/experiments/20261208_s3r_d1_volumeaccenteth/REPORT.md) : 52,89 %.
+- [Emploi US et rémunération hebdomadaire](../results/experiments/20261208_s3r_exotic_payhoursfit/REPORT.md) : 55,742 % à H+1 contre 55,739 % avec l'édition précédente, Brier dégradé et aucun avantage propre établi. [Régime lissé à J+1](../results/experiments/20261208_s3r_d1_payregime/REPORT.md) : 54,325 %.
+
 ## 8 décembre, 05 h 43 : 503 cycles horaires et 419 quotidiens
 
 - 922 cycles et audits numérotés. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
