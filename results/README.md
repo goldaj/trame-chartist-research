@@ -1189,6 +1189,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [650 JOBFLOWPILOTHOUR](experiments/20261208_s3r_exotic_jobflowpilothour/REPORT.md) : 53,336 % JOLTS contre 53,266 % prix/horloge et retardé sur 1 440 h ; gain non établi.
 - [651 WORDDIFFUSION](experiments/20261208_s3r_exotic_worddiffusion/REPORT.md) : +0,442 point face au dictionnaire exact, mais 55,535 % sous Ridge et CUT.
 - [652 JOBFLOWRESOLUTION](experiments/20261208_s3r_exotic_jobflowresolution/REPORT.md) : 24 révisions d’effectifs invisibles dans les taux, un sens apparent renversé ; aucun modèle.
+- [653 ANCHOREDIT](experiments/20261208_s3r_exotic_anchoredit/REPORT.md) : le mot précédent guide le voisinage, 55,375 % contre 55,426 % rotation et 55,714 % CUT.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
