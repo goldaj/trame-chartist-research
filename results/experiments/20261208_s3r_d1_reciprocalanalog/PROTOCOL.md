@@ -1,0 +1,5 @@
+# D1-589 RECIPROCALANALOG — analogie réciproque plutôt que voisins imposés
+
+Token à huit ratios : sur 16 H1 closes avec garde 2 h, quatre blocs de quatre, moyennes corps log / amplitude log et (mèche haute log − basse log) / amplitude log. Amplitude nulle donne zéro. Pour chaque TRAIN historique, mémoriser le rayon euclidien carré jusqu'au 16e voisin TRAIN autre que lui. Pour une origine d'évaluation, chercher ses 16 voisins TRAIN (égalités au plus ancien) et ne retenir que ceux dont le rayon propre inclut cette requête. Le voisin ne reçoit aucune mise à jour par la requête. Correction : TWIN + 0,5 × somme des résidus retenus/(effectif+1), clip [0,1] ; repli TWIN si vide.
+
+Témoins : les mêmes 16 analogues sans filtre, le rayon TRAIN décalé circulairement de 37 lignes (même histogramme), Ridge sur huit champs et TWIN. Même 1 826 jours, ≥90 TRAIN, 20 j d'embargo. Distance arrondie à 12 décimales pour règle d'égalité stable. Fixture : duplicats, singleton isolé et égalité au rayon, indépendance du prix futur ; deux replays privés exacts. Reporter taux d'acceptation/fallback, BA/Brier et IC blocs mensuels sans sélection de k. Aucune réserve ni ordre.
