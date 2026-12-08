@@ -1026,6 +1026,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [568 INVFANOUT](experiments/20261208_s3r_exotic_invfanout/REPORT.md) : 34 643 fenêtres KIT distinctes, 903 répétitions, heure de parution non attestée ; pas de modèle.
 - [569 STASISBREAKER](experiments/20261208_s3r_exotic_stasisbreaker/REPORT.md) : coupe au triplé 55,688 %, aucun gain établi.
 - [570 QUANTILECHASE](experiments/20261208_s3r_exotic_quantilechase/REPORT.md) : quartiles temporels prix–volume 55,666 %, sous CUT et rotation.
+- [571 GRAYCYCLE](experiments/20261208_s3r_exotic_graycycle/REPORT.md) : flux orienté corps–mèches 55,629 %, sous CUT.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
