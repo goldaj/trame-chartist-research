@@ -556,6 +556,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [546 MASKEDRHYMES](experiments/20261208_s3r_d1_maskedrhymes/REPORT.md) : association des rimes corps–mèches 52,283 % contre 52,495 % témoin et 54,521 % TWIN.
 - [547 DUALVENUEDAY](experiments/20261208_s3r_d1_dualvenueday/REPORT.md) : 36 signes divergents sur 1 533 jours entre places ; D1-546 reste sous TWIN avec les deux labels.
 - [548 ECHOINSIDE](experiments/20261208_s3r_d1_echoinside/REPORT.md) : retour après excès de mèche 53,097 % contre 52,529 % témoin et 54,521 % TWIN.
+- [549 BORDERREBOUND](experiments/20261208_s3r_d1_borderrebound/REPORT.md) : douze éditions import/export 2020 complètes, 24 avec 2021 ; aucun ajustement.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
