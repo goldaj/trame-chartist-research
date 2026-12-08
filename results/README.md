@@ -516,6 +516,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [506 PAYROLLSEASONAL](experiments/20261208_s3r_d1_payrollseasonal/REPORT.md) : 94 corrections ajustées recoupées, catégorie différente dans 35,1 % des mois sans correction saisonnière.
 - [507 PAYROLLVINTAGELEVELS](experiments/20261208_s3r_d1_payrollvintagelevels/REPORT.md) : juillet 2021 non ajusté, deux étapes directement recoupées, troisième conditionnelle.
 - [508 BRANCHBUDGET](experiments/20261208_s3r_d1_branchbudget/REPORT.md) : arbres plus nombreux, 54,471 % à deux contre 53,548 % à huit, TWIN 54,521 %.
+- [509 WEEKLYMOOD](experiments/20261208_s3r_d1_weeklymood/REPORT.md) : grammaire horaire choisie par la semaine, 53,563 % contre TWIN 54,521 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
