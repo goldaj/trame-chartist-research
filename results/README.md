@@ -1045,6 +1045,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [578 COTGROSSPULSE](experiments/20261208_s3r_exotic_cotgrosspulse/REPORT.md) : composition CFTC × prix 55,717 %, écart non établi sur CUT.
 - [579 LEXICALGAPS](experiments/20261208_s3r_exotic_lexicalgaps/REPORT.md) : paires possibles jamais adjacentes, 55,678 % contre CUT 55,714 %.
 - [580 NEWSDISPERSION](experiments/20261208_s3r_exotic_newsdispersion/REPORT.md) : GDELT, quatre archives inaccessibles depuis le cloud, aucun fit.
+- [581 GAPBUCKET](experiments/20261208_s3r_exotic_gapbucket/REPORT.md) : table de seize clés, 55,763 % contre CUT 55,714 %, écart non établi.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
