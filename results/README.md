@@ -924,6 +924,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [517 CUBICRAMP](experiments/20261208_s3r_exotic_cubicramp/REPORT.md), largeur et durée de réseau : 55,688 % pour 80 poids/20 pas, sous CUT et 20 poids/5 pas.
 - [518 ATLASBRIDGE](experiments/20261208_s3r_exotic_atlasbridge/REPORT.md), fusion de quatre familles dans un token : 55,633 %, sous additif, déphasage et CUT.
 - [519 TYPEDCHORD](experiments/20261208_s3r_exotic_typedchord/REPORT.md), centre et extrémités d’une triade : 55,636 %, sans gain établi.
+- [520 SWITCHBUDGET](experiments/20261208_s3r_exotic_switchbudget/REPORT.md), plafond descriptif 60,070 % pour 13 candidats récents, 58,445 % dès deux avis requis ; ce ne sont pas des scores prédits.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
