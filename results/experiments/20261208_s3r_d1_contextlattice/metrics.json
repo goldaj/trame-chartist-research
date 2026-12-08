@@ -1,0 +1,142 @@
+{
+  "adjustable": 1706,
+  "changed_from_cross": {
+    "alternating": 50,
+    "base": 259,
+    "fixed": 51,
+    "margins": 47,
+    "reverse": 78
+  },
+  "choices": {
+    "adapt": [
+      662,
+      705,
+      339
+    ],
+    "alternating": [
+      569,
+      569,
+      568
+    ],
+    "reverse": [
+      339,
+      705,
+      662
+    ]
+  },
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "0ea6f062e868d6b499cda804b867e9f4c6b90e3dcc677ba5549fb91b445c504e",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-alternating": {
+        "ci95": [
+          -0.0001599726416863706,
+          0.015547296363376812
+        ],
+        "delta": 0.007627894853071582,
+        "lower_corrected": -0.0018567728778866475
+      },
+      "cross-base": {
+        "ci95": [
+          -0.03156237457259148,
+          0.006164973240282108
+        ],
+        "delta": -0.013131298503986533,
+        "lower_corrected": -0.03561568212330208
+      },
+      "cross-fixed": {
+        "ci95": [
+          -0.0003776464184921585,
+          0.013397373693111633
+        ],
+        "delta": 0.006355372289780337,
+        "lower_corrected": -0.0014561652573202876
+      },
+      "cross-margins": {
+        "ci95": [
+          0.0028810280961864307,
+          0.017225216062342646
+        ],
+        "delta": 0.009660672717333396,
+        "lower_corrected": 0.0015329466804733705
+      },
+      "cross-reverse": {
+        "ci95": [
+          0.002516192325020511,
+          0.020823377059853966
+        ],
+        "delta": 0.01169707084493321,
+        "lower_corrected": 0.0005172091480919018
+      }
+    },
+    "scores": {
+      "alternating": {
+        "ba": 0.5244464315667655,
+        "brier": 0.24812477569183314,
+        "changed_vs_reference": 259
+      },
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5320743264198371,
+        "brier": 0.2480511517942445,
+        "changed_vs_reference": 259
+      },
+      "fixed": {
+        "ba": 0.5257189541300568,
+        "brier": 0.24813103539448736,
+        "changed_vs_reference": 264
+      },
+      "margins": {
+        "ba": 0.5224136537025037,
+        "brier": 0.24807068339744753,
+        "changed_vs_reference": 260
+      },
+      "reverse": {
+        "ba": 0.5203772555749039,
+        "brier": 0.24802209944153525,
+        "changed_vs_reference": 279
+      }
+    }
+  },
+  "protocol": "26c6859ad2a543055d402fb4d2f4dc50cec86d26",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "repairs_harms": {
+    "alternating": [
+      112,
+      147
+    ],
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      119,
+      140
+    ],
+    "fixed": [
+      116,
+      148
+    ],
+    "margins": [
+      111,
+      149
+    ],
+    "reverse": [
+      118,
+      161
+    ]
+  },
+  "width": {
+    "alternating": 14,
+    "cross": 14,
+    "fixed": 14,
+    "margins": 10,
+    "reverse": 14
+  }
+}
