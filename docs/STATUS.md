@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 15 h 19 : 618 cycles horaires et 532 quotidiens
+
+- 1 150 cycles et audits numérotés (+9 depuis 14 h 54), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- H+1 : [12 éditions de prix producteurs 2021](../results/experiments/20261208_s3r_exotic_ppicalendar21/REPORT.md) et [six paires demandes chômage/production 2019](../results/experiments/20261208_s3r_exotic_claimindustrygap/REPORT.md) qualifiées, sans modèle. [Retour au niveau effectif](../results/experiments/20261208_s3r_exotic_reprisegap/REPORT.md) : 55,655 %, une décision distincte du témoin.
+- J+1 : [neuf variantes comparées ensemble](../results/experiments/20261208_s3r_d1_panelmax/REPORT.md), aucune avance après correction de sélection ; [compteur rythmé par l’autre marché](../results/experiments/20261208_s3r_d1_printmeter/REPORT.md) 54,250 % ; [rythme des annulations](../results/experiments/20261208_s3r_d1_reprise/REPORT.md) 52,402 %. [Dates du chômage atypiques](../results/experiments/20261208_s3r_d1_claimcalendarcheck/REPORT.md) : sept éditions exactes parmi douze dates à vérifier.
+
 ## 8 décembre, 14 h 54 : 613 cycles horaires et 528 quotidiens
 
 - 1 141 cycles et audits numérotés (+8 depuis 14 h 34), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
