@@ -1,0 +1,4 @@
+# H1-593 · QUOTETURNOVER
+Les écarts mark–indice et indice–spot de même signe émettent une lettre. La première lettre opposée met fin à la clause, ou la laisse ouverte faute de bascule. Les deux écarts n'incluent pas un prix de transaction perp. Une clause peut changer sans déplacer la décision finale.
+Sur 43 800 origines, **55,695 %** BA contre **55,714 % CUT**. Sur les **7 153 heures** communes ajustées : **53,901 %** contre **54,025 % CUT**, **53,901 %** marges seules, **53,874 %** témoin tourné et **53,791 %** coupe fixe. Écart −0,124 point contre CUT commun, IC95 [−0,435 ; +0,178]. Brier commun 0,248156 vs 0,248050 CUT.
+876 clauses closes, 715 mots différents de la rotation, 30 décisions modifiées contre elle, 52 contre les marges. La frontière adaptative ne donne aucun gain établi. [Protocole](PROTOCOL.md), [mesures et empreintes](metrics.json), deux replays exacts. Réserve fermée ; aucun ordre.
