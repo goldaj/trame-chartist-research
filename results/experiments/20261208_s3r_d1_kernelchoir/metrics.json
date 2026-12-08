@@ -1,0 +1,130 @@
+{
+  "adjustable": 1706,
+  "changed_features_by_permutation": 1826,
+  "changed_from_cross": {
+    "base": 430,
+    "frugal": 300,
+    "margins": 390,
+    "permute": 493,
+    "wide": 358
+  },
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "87659bddc075eafb38990dfedcdb9ec5020ca98f835a24d3720efe25f17bbcd8",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.042096949512913186,
+          0.006962238427486716
+        ],
+        "delta": -0.01685715285596545,
+        "lower_corrected": -0.04621082792755658
+      },
+      "cross-frugal": {
+        "ci95": [
+          -0.021804326637060955,
+          0.018305352266595454
+        ],
+        "delta": -0.001946494921373887,
+        "lower_corrected": -0.026447000460894238
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.0297370899318834,
+          0.013291009840411693
+        ],
+        "delta": -0.007620654326395693,
+        "lower_corrected": -0.0332449895941462
+      },
+      "cross-permute": {
+        "ci95": [
+          -0.008245036616490526,
+          0.04086894875614797
+        ],
+        "delta": 0.017123242211305123,
+        "lower_corrected": -0.013143699000871293
+      },
+      "cross-wide": {
+        "ci95": [
+          -0.011295213207160043,
+          0.03629361896104523
+        ],
+        "delta": 0.012883310465336528,
+        "lower_corrected": -0.01467597152453131
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5283484720678582,
+        "brier": 0.24852665403448373,
+        "changed_vs_reference": 430
+      },
+      "frugal": {
+        "ba": 0.5302949669892321,
+        "brier": 0.24798101778766773,
+        "changed_vs_reference": 270
+      },
+      "margins": {
+        "ba": 0.5359691263942539,
+        "brier": 0.24777218816731794,
+        "changed_vs_reference": 158
+      },
+      "permute": {
+        "ba": 0.511225229856553,
+        "brier": 0.24847234755283962,
+        "changed_vs_reference": 383
+      },
+      "wide": {
+        "ba": 0.5154651616025216,
+        "brier": 0.2513178822660839,
+        "changed_vs_reference": 582
+      }
+    }
+  },
+  "protocol": "2d491dc87e20822777ba949e2230269d9b2bc7d8",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "repairs_harms": {
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      202,
+      228
+    ],
+    "frugal": [
+      123,
+      147
+    ],
+    "margins": [
+      71,
+      87
+    ],
+    "permute": [
+      162,
+      221
+    ],
+    "wide": [
+      266,
+      316
+    ]
+  },
+  "seeds": [
+    20261208,
+    20261209
+  ],
+  "width": {
+    "cross": 72,
+    "frugal": 24,
+    "margins": 8,
+    "permute": 72,
+    "wide": 264
+  }
+}
