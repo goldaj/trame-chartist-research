@@ -1,0 +1,79 @@
+{
+  "adjustable": 43056,
+  "coverage": 43800,
+  "decisions_vs_ridge": 1,
+  "decisions_vs_rotate": 6,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "74530932ec0b87e919d22cfa2dae862aeaf0cb8507dbe3f6f28c486bdae770e5",
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0011217470513295552,
+          0.0004516981214399325
+        ],
+        "delta": -0.00033827022659926875,
+        "lower_corrected": -0.001202615369348553
+      },
+      "cross-ridge": {
+        "ci95": [
+          0.0,
+          7.107051167251077e-05
+        ],
+        "delta": 2.3486307482722957e-05,
+        "lower_corrected": 0.0
+      },
+      "cross-rotate": {
+        "ci95": [
+          -9.150851870664279e-05,
+          8.844489553020695e-05
+        ],
+        "delta": -1.2749441491433089e-06,
+        "lower_corrected": -9.28662108854413e-05
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5568044542350232,
+        "brier": 0.24564472518680874,
+        "changed_vs_reference": 305
+      },
+      "ridge": {
+        "ba": 0.5567809679275405,
+        "brier": 0.245644701918959,
+        "changed_vs_reference": 306
+      },
+      "rotate": {
+        "ba": 0.5568057291791724,
+        "brier": 0.2456436544020731,
+        "changed_vs_reference": 301
+      }
+    }
+  },
+  "protocol": "4b886733456dab1bc247ff2ef5b5da7fe427aa24",
+  "recall": {
+    "base": {
+      "nonup": 0.556202733806191,
+      "up": 0.5580827151170539
+    },
+    "cross": {
+      "nonup": 0.5560148433463291,
+      "up": 0.5575940651237173
+    },
+    "ridge": {
+      "nonup": 0.5559678707313637,
+      "up": 0.5575940651237173
+    },
+    "rotate": {
+      "nonup": 0.5560618159612946,
+      "up": 0.5575496423970503
+    }
+  },
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381"
+}
