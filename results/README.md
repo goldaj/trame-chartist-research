@@ -1171,6 +1171,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [641 NECKLACEPHASE](experiments/20261208_s3r_exotic_necklacephase/REPORT.md) : 6,34 % de motifs sans ancrage unique ; phase moyennée 55,665 %, CUT 55,714 %.
 - [642 QUOTIENTPHASE](experiments/20261208_s3r_exotic_quotientphase/REPORT.md) : reconstruction exhaustive des 6 561 mots ternaires ; 55,641 % vs 55,665 % phase d’origine et CUT 55,714 %.
 - [643 JOBFLOWCLOCK](experiments/20261208_s3r_exotic_jobflowclock/REPORT.md) : six JOLTS originaux, disponibles 32–42 jours après CES pour même mois ; quatre révisions adjacentes, aucun fit.
+- [644 EULERORDER](experiments/20261208_s3r_exotic_eulerorder/REPORT.md) : 95,6 % de chemins non uniques pour les mêmes transitions ; 55,618 % contre 55,714 % CUT.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
