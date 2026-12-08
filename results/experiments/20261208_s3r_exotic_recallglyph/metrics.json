@@ -1,0 +1,87 @@
+{
+  "adjustable": 43056,
+  "coverage": 43800,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "930b8b0a8b49a736db41d688ce71e181c88bec5f75dd160cf7b3c511d569696a",
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0029935700221672356,
+          -0.0003909473526185406
+        ],
+        "delta": -0.0016684021383097658,
+        "lower_corrected": -0.0031914080070399877
+      },
+      "cross-body_only": {
+        "ci95": [
+          -5.000479411726711e-05,
+          0.0005599926717559877
+        ],
+        "delta": 0.0002481498291160289,
+        "lower_corrected": -7.693145748915441e-05
+      },
+      "cross-lagged": {
+        "ci95": [
+          -0.000964621064176191,
+          0.0002459775616924368
+        ],
+        "delta": -0.0003262584164598348,
+        "lower_corrected": -0.001039966449990075
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.00011286510088619195,
+          0.0003683868282093466
+        ],
+        "delta": 0.00013581806829932042,
+        "lower_corrected": -0.00013797828739338242
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "body_only": {
+        "ba": 0.5552261724941967,
+        "brier": 0.24565354175722232,
+        "changed_vs_reference": 880
+      },
+      "cross": {
+        "ba": 0.5554743223233127,
+        "brier": 0.24565743835091647,
+        "changed_vs_reference": 867
+      },
+      "lagged": {
+        "ba": 0.5558005807397726,
+        "brier": 0.24564732739610246,
+        "changed_vs_reference": 889
+      },
+      "margins": {
+        "ba": 0.5553385042550134,
+        "brier": 0.24565365159364022,
+        "changed_vs_reference": 875
+      }
+    }
+  },
+  "protocol": "eceeb9c3128196aa0894b86a89b9e920107c8aa0",
+  "recurrence": {
+    "body_only": {
+      "hit_pct": 87.42930718134522,
+      "terminal": 99.9326458565589
+    },
+    "current": {
+      "hit_pct": 75.04703177257525,
+      "terminal": 98.19769602378298
+    },
+    "lagged": {
+      "hit_pct": 68.94291736343366,
+      "terminal": 98.08389074693422
+    }
+  },
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "terminal_age_changed_pct": 47.68208844295801
+}
