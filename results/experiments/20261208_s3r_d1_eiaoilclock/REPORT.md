@@ -1,0 +1,7 @@
+# D1-368 · EIAOILCLOCK : dater un commentaire ne date pas la statistique
+
+Le [registre TWIP de l’EIA](https://www.eia.gov/petroleum/weekly/includes/archive.php) et les trois éditions imprimées concordent. Les semaines closes le 27 août et le 10 septembre ont été commentées le mercredi suivant. Celle close le 3 septembre 2021 apparaît dans [l’édition du jeudi 9](https://www.eia.gov/petroleum/weekly/archive/2021/210909/includes/analysis_print.php), soit un jour après le mercredi théorique pendant la semaine de Labor Day. La valeur du commentaire ne peut pas être imputée au mercredi précédent.
+
+L’édition du 9 décrit les stocks de brut de la côte du Golfe (PADD 3) et contient des prévisions STEO ; elle ne donne pas une ligne explicite du stock de brut national hors réserve stratégique. Les trois éditions décrivent les stocks de propane/propylène, qui constituent une autre série. La date de publication du commentaire est vérifiée ; ni l’heure du commentaire ni la première publication de la valeur nationale du rapport statistique WPSR ne le sont. Le lien du commentaire vers le WPSR est générique. Ne pas substituer une région ou une prévision à la série nationale.
+
+[Protocole](PROTOCOL.md), [code de contrôle](../../../research/s3r_d1/eiaoilclock_d1_368.py), [dates et empreintes](metrics.json). Deux répliques identiques ; `python research/s3r_d1/eiaoilclock_d1_368.py daily368/private`. Aucun accès au canal sécurisé, aucune série brute diffusée ni aucun modèle. Réserve fermée.
