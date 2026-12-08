@@ -794,6 +794,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [452 SYNCWORD](experiments/20261208_s3r_exotic_syncword/REPORT.md) : états multiples 55,630 %, état initial nul 55,608 %, CUT 55,714 %.
 - [453 LOOPNEST](experiments/20261208_s3r_exotic_loopnest/REPORT.md) : boucles emboîtées 55,593 %, local 55,581 %, CUT 55,714 %.
 - [454 POLARLEARN](experiments/20261208_s3r_exotic_polarlearn/REPORT.md) : transfert hausse–baisse 55,533 %, même sens 55,757 % nominal, CUT 55,714 %.
+- [455 EIAHEDDATE](experiments/20261208_s3r_exotic_eiaheddate/REPORT.md) : quatre jeudis WPSR confirmés, pas d’heure historique dans les réponses HTTP.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
