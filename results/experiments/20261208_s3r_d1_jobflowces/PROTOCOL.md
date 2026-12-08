@@ -1,0 +1,5 @@
+# D1-571 JOBFLOWCES — réplique de méthode à J+1
+
+Adapter H1-656, sans choix selon son résultat : mêmes états de l’emploi CES à la première édition et rapport log(démissions/licenciements) JOLTS en effectifs, six jours suivant la porte D1, dernier CES réellement publié, pas de repli sur un bulletin plus ancien si une valeur est non qualifiée. Échelle CES fixe 100 000, transformée asinh, témoin prix+horloge D1-563 normalisé par six. Bras : prix+horloge, prix+CES, prix+ratio, addition CES+ratio, produit en plus (candidat), même produit avec ratio passé ou taux arrondis contemporains. Les branches partagent origines et la même information de timing. Aucun changement après score.
+
+Valider le masque D1 de H1-655 avant tout fit : 114 jours, 19 éditions, deux années MONITOR et seuil min90/15 épisodes TRAIN complets sous embargo 20 j. TWIN et seuil directionnel constants sur 1 826 jours ; TWIN hors masque. Évaluer delta, IC mensuels, calibration Brier, corrections et dégradations ; contrôle de causalité et deux replays privés CPU identiques. Les jours multi-horizons ne constituent pas une validation indépendante. Ne pas ouvrir la réserve 2022–26.
