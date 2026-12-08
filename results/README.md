@@ -464,6 +464,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [454 FINEROBUST](experiments/20261208_s3r_d1_finerobust/REPORT.md) : le +0,407 point nominal du bras fin tombe à +0,024 sans 2017.
 - [455 LAPLACEGRID](experiments/20261208_s3r_d1_laplacegrid/REPORT.md) : 53,885 % ; décodeur non linéaire sous TWIN.
 - [456 SUBWORDGAP](experiments/20261208_s3r_d1_subwordgap/REPORT.md) : 53,258 % ; écart variable sous l’écart fixe.
+- [457 COTDIALECT](experiments/20261208_s3r_d1_cotdialect/REPORT.md) : 53,868 % ; la sélection de lecture CFTC ne bat pas les lectures fixes.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
