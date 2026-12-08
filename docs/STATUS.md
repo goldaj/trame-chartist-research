@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 19 h 14 : 665 cycles horaires et 580 quotidiens
+
+- 1 245 cycles et audits numérotés (+8 depuis 18 h 54), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- [36 communiqués d’inflation attendue](../results/experiments/20261208_s3r_d1_expectationready/REPORT.md), deux années testables pour les médianes. [H+1](../results/experiments/20261208_s3r_exotic_expectationpilot/REPORT.md), 54,580 % contre CUT 54,806 % sur 1 440 h ; [J+1](../results/experiments/20261208_s3r_d1_expectationpilot/REPORT.md), 52,034 % contre TWIN 56,148 % sur 114 j. Pas d’amélioration établie.
+- [Égalités prix-volume](../results/experiments/20261208_s3r_exotic_accentties/REPORT.md) : l’ordre logiciel change les paires dans 41,8 % des fenêtres pour la priorité récente. [État continu aux mêmes égalités](../results/experiments/20261208_s3r_exotic_accentstream/REPORT.md), 55,611 % contre 55,615 % parseur local, sous CUT.
+- [Alignement corps-mèches](../results/experiments/20261208_s3r_exotic_shuttlewarp/REPORT.md), 55,686 % contre 55,700 % diagonal. [Mot antipodal à J+1](../results/experiments/20261208_s3r_d1_antipode/REPORT.md), 54,266 % contre 52,200 % sans partage (gain établi face à ce seul contrôle), et 54,521 % TWIN.
+
 ## 8 décembre, 18 h 54 : 661 cycles horaires et 576 quotidiens
 
 - 1 237 cycles et audits numérotés (+8 depuis 18 h 34), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
