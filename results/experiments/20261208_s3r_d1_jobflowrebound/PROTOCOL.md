@@ -1,0 +1,3 @@
+# D1-560 JOBFLOWREBOUND — le retour des flux après le choc 2020
+
+Vérifier six communiqués JOLTS parus entre juillet et décembre 2020 et coller au bloc antérieur pour obtenir 24 mois d’observation contigus. Embargo 10 h New York à vérifier par édition, tables nationales CVS 1/2/4/5, ratio des taux démissions/licenciements, valeurs du mois précédent réimprimées à comparer sans réécriture rétroactive. Apparier au CES du même mois par date d’embargo et mesurer le retard aux filtres H1/D1 (+1 h puis pas strict), sans imputer un chiffre CES ou une heure de réception. Identifier première réapparition d’un ratio >1 après la première chute sous 1 et dissocier calendriers et révisions. Aucun prix, modèle ni réserve. Deux replays exacts.
