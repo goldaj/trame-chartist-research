@@ -1,0 +1,5 @@
+# H1-550 COPULASHIFT — résultat exploratoire
+
+Apparier les rangs de corps et de mèches issus des mêmes bougies change **42 941/43 056 mots** face au déphasage qui conserve les marges. La décision change 162 fois face au déphasage, 114 fois face aux marges. Précision équilibrée **55,671 %**, contre 55,676 % déphasage, 55,702 % marges et 55,714 % CUT. Écart vs CUT −0,043 point, IC95 [−0,137 ; +0,049]. Brier 0,245625 contre 0,245618 pour les marges. L’information d’appariement est distincte mais ne produit pas d’avantage établi.
+
+[Protocole préalable](PROTOCOL.md) · [Métriques](metrics.json) · [Code](../../../research/token_grammar/copulashift_h1.py). Bitstamp BTC/USD, 43 800 origines, réserve 2022–26 fermée. Relecture : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python research/token_grammar/copulashift_h1.py exotic550/a` et dossier `b`, fichiers identiques. SHA-256 des prévisions privées `ec9be76f9662233dac0604be740cc5fc9c7553374fc5a04b96ec9b64d5b1ae59`. Aucun ordre.
