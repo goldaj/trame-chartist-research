@@ -1,0 +1,2 @@
+# H1-476 SLOOSCLOCK18 — protocole gelé
+Rejouer H1-474 sur les quatre PDF Fed liés dans D1-391. Relever heure/date ET déclarée sur la première page et la première heure UTC entière suivante, sans supposer la première disponibilité réseau. Comparer les dates d'avril entre les deux HTML et le PDF; comparer les cinq effectifs et le total des deux premières classes C&I dans PDF et tableau HTML, sans imputation. Hachages, rejouabilité sur captures, rapport sans entraînement ni jointure BTC; réserve fermée.
