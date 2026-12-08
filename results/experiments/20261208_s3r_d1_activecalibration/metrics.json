@@ -1,0 +1,68 @@
+{
+  "decisions_vs_inverse": 29,
+  "decisions_vs_uniform": 18,
+  "evidence_sha256": {
+    "daily490/a/private_predictions.npz": "b8f369774a059adc64e6094489bc46bd2625143f7dd7030b46ce1f3fa158a078",
+    "daily491/a/private_predictions.npz": "ebd9a1b80bceb1e3e4cdeb6d01988e7c58d174710288057d10e535b36543730e",
+    "daily493/a/private_predictions.npz": "18972238eeae71a0e07b130edb1d6c8e88902a1ddbc179b49f99b1dd2dfdbe74",
+    "daily494/a/private_predictions.npz": "d366f97011d8571729805558e887c1a90049db1b6833567fd3b7b838195dfc42",
+    "daily495/a/private_predictions.npz": "44dd01577d47f544cebe924ee61e9e80c93735062b93eb75c0df42c528e0e419",
+    "daily498/a/private_predictions.npz": "879597035b14582c81670f2502e4aab74784c188903a6fd4d97199fe010ecfcf",
+    "daily499/a/private_2.npz": "8f66ff313defb7751ae831af5dbd185ba297b4df799ec2873402ab4f31843baf"
+  },
+  "implementation_sha256": "9a37d5099eebc3a5ebfebcef0171881603c92c8a40bc69ca3c130f5049777cb3",
+  "multiactive": 1614,
+  "n_adjusted": 1614,
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.010857453576439158,
+          0.007495917040159731
+        ],
+        "delta": -0.0020345879959308144,
+        "lower_corrected": -0.011655502680036768
+      },
+      "cross-inverse": {
+        "ci95": [
+          -0.005409229303104765,
+          0.006592607331066255
+        ],
+        "delta": 0.0005931198102016033,
+        "lower_corrected": -0.005725086376694026
+      },
+      "cross-uniform": {
+        "ci95": [
+          -0.003046849125459136,
+          0.0053121015332278
+        ],
+        "delta": 0.0010172939979654627,
+        "lower_corrected": -0.0033210496760358956
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5431710369278928,
+        "brier": 0.2476852262992638,
+        "changed_vs_reference": 80
+      },
+      "inverse": {
+        "ba": 0.5425779171176912,
+        "brier": 0.24770839533549813,
+        "changed_vs_reference": 59
+      },
+      "uniform": {
+        "ba": 0.5421537429299274,
+        "brier": 0.247685746721262,
+        "changed_vs_reference": 66
+      }
+    }
+  },
+  "protocol": "965a67ed5eb983cc9bac13a1d6658d3b7db476cd"
+}
