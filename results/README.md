@@ -872,6 +872,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [491 BLOCKMEDIAN](experiments/20261208_s3r_exotic_blockmedian/REPORT.md), 20/20 temps médians reconstruits autour du halving 2016, sans heure réseau.
 - [492 INTERVALPOSET](experiments/20261208_s3r_exotic_intervalposet/REPORT.md), 64,08 % des plages non ordonnables ; 55,495 %, sous CUT et les clôtures.
 - [493 TRANSPOSE](experiments/20261208_s3r_exotic_transpose/REPORT.md), 38,87 % des désaccords résolus par échanges locaux, sans gain de direction établi.
+- [494 REPOPUBCLOCK](experiments/20261208_s3r_exotic_repopubclock/REPORT.md), quatre dates de parution SOFR recoupées ; les heures restent une convention, aucun ajustement.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
