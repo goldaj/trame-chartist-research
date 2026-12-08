@@ -1137,6 +1137,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [624 GAPDIALECT](experiments/20261208_s3r_exotic_gapdialect/REPORT.md), régime de 8 H1 choisissant alphabet corps ou raccords, 55,584 % contre 55,659 % raccords fixes et CUT 55,714 %.
 - [625 PPIFUSIONHOUR](experiments/20261208_s3r_exotic_ppifusionhour/REPORT.md), fusion PPI–production 53,687 % contre 53,464 % CUT et 54,036 % retardé sur 1 440 h ; gain non établi.
 - [626 QUERYSUFFIX](experiments/20261208_s3r_exotic_querysuffix/REPORT.md), attention aux successeurs proches, 55,660 % contre 55,681 % témoin et 55,714 % CUT.
+- [627 CLOCKDRIFT](experiments/20261208_s3r_exotic_clockdrift/REPORT.md), désalignement des heures civiles, 55,672 % contre 55,678 % décalé et 55,714 % CUT.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
