@@ -1,0 +1,9 @@
+# D1-561 JOBFLOWREOPEN — même ratio, deux sources de variation
+
+**30 mois d’observation contigus**, dont les six nouveaux (novembre 2020 à avril 2021) publiés de janvier à juin 2021. Retard de **32–39 jours** sur le CES du même mois (769–938 heures avec le filtre H1). Aucune de ces six dates UTC ne coïncide avec un bulletin CES archivé. Dix réimpressions d’un taux du mois précédent ont changé ; les valeurs d’origine sont conservées.
+
+Le ratio des taux arrondis démissions/licenciements passe de **1,57 à 2,70**. En variation logarithmique, la baisse du taux de licenciements explique **62 %** de cette hausse, la hausse du taux de démissions **38 %**. Mais le dernier pas, de 2,40 à 2,70 entre mars et avril, vient exclusivement de la hausse du taux de démissions, les licenciements restant à 1 %. Conserver séparément les deux composantes avant de tester. La hausse de ce ratio n’établit aucun effet sur le BTC ni réception en temps réel.
+
+Archives BLS (embargo + tables 1/2/4/5) : [janvier](https://www.bls.gov/news.release/archives/jolts_01122021.htm), [février](https://www.bls.gov/news.release/archives/jolts_02092021.htm), [mars](https://www.bls.gov/news.release/archives/jolts_03112021.htm), [avril](https://www.bls.gov/news.release/archives/jolts_04062021.htm), [mai](https://www.bls.gov/news.release/archives/jolts_05112021.htm), [juin](https://www.bls.gov/news.release/archives/jolts_06082021.htm). Détails CES et empreintes dans les [métriques](metrics.json), [bloc précédent](../20261208_s3r_d1_jobflowrebound/REPORT.md).
+
+[Protocole préalable](PROTOCOL.md), [outil](../../../research/token_grammar/jobflowreopen_d1.py). Deux replays exacts : `PYTHONPATH=$PWD/deps:$PWD:$PWD/research/token_grammar python -m research.token_grammar.jobflowreopen_d1` avec le cache historique CES. Aucun marché, modèle ni réserve.
