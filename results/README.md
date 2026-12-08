@@ -1151,6 +1151,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [631 SUBCLAUSEFIT](experiments/20261208_s3r_exotic_subclausefit/REPORT.md), liaison mèches 4 h et rang H1, 55,593 % contre 55,628 % témoin et 55,714 % CUT.
 - [632 DUALVENUEAUDIT](experiments/20261208_s3r_exotic_dualvenueaudit/REPORT.md), 7,4 % de signes discordants entre places, 37,3 % sous 5 pb ; même avec signes concordants, BASISWALK ne bat pas CUT.
 - [633 REFRACTORY](experiments/20261208_s3r_exotic_refractory/REPORT.md), silence après accent 55,583 % contre 55,607 % témoin et 55,714 % CUT.
+- [634 BORDERCRISIS](experiments/20261208_s3r_exotic_bordercrisis/REPORT.md), six premières éditions MXP 2020, écarts −120 à +120 h face au PPI, 18 éditions au total, aucun fit.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
