@@ -1,0 +1,74 @@
+{
+  "adjustable": 42365,
+  "coverage": 43764,
+  "decisions_vs_margins": 224,
+  "differing_word_vs_rotate": 42158,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "2b6b6d43739edcfe4c2f73c1f5865048b9c72ceb00360fb2a8d23efd112856da",
+  "m1_source_sha256": {
+    "BTCUSD_bitstamp_1min_2012.csv.gz": "82463536224f4f9e68bc7ea9146806bba74f8ec88c8870bdf8a3909407bf3471",
+    "BTCUSD_bitstamp_1min_2013.csv.gz": "432471ba212041fedae0edeceffc18b71eb3cdfd60b2a75a59dd92a2de2e3b60",
+    "BTCUSD_bitstamp_1min_2014.csv.gz": "73050e76f337b5dcb6f9580cc02be81847198a2e34a22e94128cbe42ffcbf6e0",
+    "BTCUSD_bitstamp_1min_2015.csv.gz": "e5b3cc33ea278777052e7ca405eb7d937571df40dd48fe9fd2ae46e69699b8c3",
+    "BTCUSD_bitstamp_1min_2016.csv.gz": "c8cd9b559355101b5c7d17d55e6334c9c243c022efadb692356f4fb2693d7335",
+    "BTCUSD_bitstamp_1min_2017.csv.gz": "4c215e549bc5898ef52f299332baf65753384ffa19bd0163ec3b8a3eb3927c5e",
+    "BTCUSD_bitstamp_1min_2018.csv.gz": "5d545a64fe6358f7fad25c60086f91753318c8cff5c213f6dee929efc8eec822",
+    "BTCUSD_bitstamp_1min_2019.csv.gz": "0398e6c1e3989710b5354a32f1da76c6db47cc965e6c0d34a40578f799665e8c",
+    "BTCUSD_bitstamp_1min_2020.csv.gz": "cf00dea50649de3d314e5884b86a36a9744ad8272f0825db0aa7f13389b5c532",
+    "BTCUSD_bitstamp_1min_2021.csv.gz": "3e0a3d9f13ac913e0de20cc0d67e2104c434bb202e045a2638a59395928a2e70"
+  },
+  "near_all_quartiles": 5338,
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0013629773916663478,
+          0.0003730476006290833
+        ],
+        "delta": -0.0004806633342020472,
+        "lower_corrected": -0.0014328616319638833
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.00017432085370829576,
+          0.0012637356780233588
+        ],
+        "delta": 0.0005128739321723641,
+        "lower_corrected": -0.0002354566695626781
+      },
+      "cross-rotate": {
+        "ci95": [
+          -0.0012856353724034237,
+          0.000751855965542275
+        ],
+        "delta": -0.0002647241030564462,
+        "lower_corrected": -0.0013624549676121366
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5566620611274204,
+        "brier": 0.2456069649119487,
+        "changed_vs_reference": 493
+      },
+      "margins": {
+        "ba": 0.5561491871952481,
+        "brier": 0.24561518020966844,
+        "changed_vs_reference": 405
+      },
+      "rotate": {
+        "ba": 0.5569267852304769,
+        "brier": 0.2456047660402671,
+        "changed_vs_reference": 624
+      }
+    }
+  },
+  "protocol": "350eb962a4c0c0d74771bb8e7118d8eeec608e60",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381"
+}
