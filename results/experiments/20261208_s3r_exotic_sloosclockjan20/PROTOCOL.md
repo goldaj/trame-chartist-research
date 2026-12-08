@@ -1,0 +1,3 @@
+# H1-488 SLOOSCLOCKJAN20 — protocole gelé
+Reprendre janvier 2020, qualifié comparable dans D1-403. Suivre le lien PDF officiel, relever l'heure et la date de diffusion déclarées, convertir seulement si ET explicite et calculer la borne de l'heure entière suivante. Vérifier les cinq effectifs et le total pour chacune des deux classes C&I dans PDF et tableau HTML, hachage du tableau déjà contrôlé. Distinguer dates affichées et disponibilité réseau, ne pas qualifier septembre comme édition régulière.
+Deux relectures des mêmes captures identiques, aucun ajustement ni modification des pilotes H1-479 et D1-394, réserve fermée.
