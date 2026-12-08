@@ -868,6 +868,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [489 CANCELWALL](experiments/20261208_s3r_exotic_cancelwall/REPORT.md), annuler entre couches donne 55,47 %, sous le découpage cloisonné et CUT.
 - [490 VENUEACCENT](experiments/20261208_s3r_exotic_venueaccent/REPORT.md), les accents de volume communs sont plus fréquents sans mieux prédire le signe.
 - [491 BLOCKMEDIAN](experiments/20261208_s3r_exotic_blockmedian/REPORT.md), 20/20 temps médians reconstruits autour du halving 2016, sans heure réseau.
+- [492 INTERVALPOSET](experiments/20261208_s3r_exotic_intervalposet/REPORT.md), 64,08 % des plages non ordonnables ; 55,495 %, sous CUT et les clôtures.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
