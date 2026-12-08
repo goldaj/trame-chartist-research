@@ -1,0 +1,128 @@
+{
+  "adjustable": 1706,
+  "boundary_mean": {
+    "current": 0.7198124267291911,
+    "phase": 7.733880422039859
+  },
+  "closed_clause": {
+    "current": 291,
+    "phase": 1704
+  },
+  "coverage": 1826,
+  "eur_sources": {
+    "2016": {
+      "bytes": 33061,
+      "invalid": 6,
+      "query": "https://www.bitstamp.net/api/v2/ohlc/btceur/?step=86400&limit=366&end=1483228799&exclude_current_candle=true",
+      "sha256": "f87675d721c5b414baaeed3682629013b4ece6931ebd16c2ae1972ccafd9b9f4",
+      "valid": 254
+    },
+    "2017": {
+      "bytes": 47971,
+      "invalid": 0,
+      "query": "https://www.bitstamp.net/api/v2/ohlc/btceur/?step=86400&limit=365&end=1514764799&exclude_current_candle=true",
+      "sha256": "5f39142ed83b4f445678e1406fa3e6d995521ed5d3034e65fe8bbade8c3a640a",
+      "valid": 365
+    },
+    "2018": {
+      "bytes": 48207,
+      "invalid": 0,
+      "query": "https://www.bitstamp.net/api/v2/ohlc/btceur/?step=86400&limit=365&end=1546300799&exclude_current_candle=true",
+      "sha256": "c9cf9040f9af965c71fe3ffae3dd4f002df0766105320b4e2fc03bed984aed3d",
+      "valid": 365
+    },
+    "2019": {
+      "bytes": 48193,
+      "invalid": 0,
+      "query": "https://www.bitstamp.net/api/v2/ohlc/btceur/?step=86400&limit=365&end=1577836799&exclude_current_candle=true",
+      "sha256": "03e330eda8b8dbf4062faac4474ba2d959df7a59f4cae62664ab00fbe146ff9d",
+      "valid": 365
+    },
+    "2020": {
+      "bytes": 48622,
+      "invalid": 0,
+      "query": "https://www.bitstamp.net/api/v2/ohlc/btceur/?step=86400&limit=366&end=1609459199&exclude_current_candle=true",
+      "sha256": "400ff6c4896af6a91b3e32e66a9a8754423d55ee62df29acd790f774388cdb2f",
+      "valid": 366
+    },
+    "2021": {
+      "bytes": 49580,
+      "invalid": 0,
+      "query": "https://www.bitstamp.net/api/v2/ohlc/btceur/?step=86400&limit=365&end=1640995199&exclude_current_candle=true",
+      "sha256": "1610dc2787d8859398e6e99e2f7f2f0c59f4f9ff1cd380d2c220079efb0070be",
+      "valid": 365
+    }
+  },
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "4b67b5bedf19e31633334baf5a373652953b607e7c9e48f401c0409a19e94f73",
+  "no_boundary": {
+    "current": 887,
+    "phase": 0
+  },
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.045735982763837155,
+          -0.00639339396203955
+        ],
+        "delta": -0.02568757851446113,
+        "lower_corrected": -0.04885671226224039
+      },
+      "cross-count": {
+        "ci95": [
+          -0.01950179904503376,
+          0.00868499382938439
+        ],
+        "delta": -0.005178183327721908,
+        "lower_corrected": -0.0216259140586684
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.018209119950530258,
+          0.008030743252029609
+        ],
+        "delta": -0.004924764894065015,
+        "lower_corrected": -0.02071095875370885
+      },
+      "cross-phase": {
+        "ci95": [
+          -0.026544222759873143,
+          0.007424157455524453
+        ],
+        "delta": -0.008823185131819788,
+        "lower_corrected": -0.029583459607621206
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "count": {
+        "ba": 0.5246962297370844,
+        "brier": 0.24797879771895895,
+        "changed_vs_reference": 243
+      },
+      "cross": {
+        "ba": 0.5195180464093625,
+        "brier": 0.24830444952187322,
+        "changed_vs_reference": 323
+      },
+      "margins": {
+        "ba": 0.5244428113034275,
+        "brier": 0.24798796967175576,
+        "changed_vs_reference": 243
+      },
+      "phase": {
+        "ba": 0.5283412315411823,
+        "brier": 0.24830161645155274,
+        "changed_vs_reference": 250
+      }
+    }
+  },
+  "protocol": "c7ae30ea45feee3639062ff05019ec4533c041c6",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b"
+}
