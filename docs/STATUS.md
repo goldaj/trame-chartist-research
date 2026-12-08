@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 11 h 54 : 577 cycles horaires et 492 quotidiens
+
+- 1 069 cycles et audits numérotés (+8 depuis 11 h 34), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- H+1 : [boosting aux mêmes champs](../results/experiments/20261208_s3r_exotic_grayboost/REPORT.md) 55,588 % sous Ridge ; [sous-suites monotones](../results/experiments/20261208_s3r_exotic_monotoneedit/REPORT.md) 55,675 % au niveau de la version contiguë ; [compter les analyses optimales](../results/experiments/20261208_s3r_exotic_monotoneplural/REPORT.md) 55,661 % sous les longueurs seules. [Météo NOAA](../results/experiments/20261208_s3r_exotic_weatherclock/REPORT.md) : route d’archives identifiée, deux cartes 2021 non récupérées.
+- J+1 : [frontière à double preuve](../results/experiments/20261208_s3r_d1_bandpassport/REPORT.md) 53,521 %. [Positions CFTC](../results/experiments/20261208_s3r_d1_cotgrossclause/REPORT.md) 54,385 % contre TWIN 54,521 %. [Audit probabiliste CFTC](../results/experiments/20261208_s3r_d1_cotprobability/REPORT.md) : gain nominal en bits, non établi par blocs de mois ou d’éditions. [Stockage EIA](../results/experiments/20261208_s3r_d1_gasvintagetape/REPORT.md) : divergences entre bulletin d’époque et historique courant, pas de modèle.
+
 ## 8 décembre, 11 h 34 : 573 cycles horaires et 488 quotidiens
 
 - 1 061 cycles et audits numérotés (+7 depuis 11 h 14), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
