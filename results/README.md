@@ -986,6 +986,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [548 RETARGETARRIVAL](experiments/20261208_s3r_exotic_retargetarrival/REPORT.md) : 14 blocs réconciliés, aucune différence d’origine admissible sur les deux frontières.
 - [549 SPARSEPUNCT](experiments/20261208_s3r_exotic_sparsepunct/REPORT.md) : 5 groupes actifs sur 177, 55,710 % sous CUT.
 - [550 COPULASHIFT](experiments/20261208_s3r_exotic_copulashift/REPORT.md) : association des rangs corps/mèches 55,671 %, sous les marges et CUT.
+- [551 INVERTIBLECOMPAND](experiments/20261208_s3r_exotic_invertiblecompand/REPORT.md) : recodage réversible 55,698 %, sous CUT, sans gain établi face à l'affine.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
