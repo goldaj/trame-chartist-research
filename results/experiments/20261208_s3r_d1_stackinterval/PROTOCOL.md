@@ -1,0 +1,5 @@
+# D1-598 STACKINTERVAL — encoder la fourchette de syntaxe plutôt que choisir un ordre
+
+Sur la pile corps/mèches stricte de D1-595, calculer les bornes exactes de D1-596 pour le nombre de paires sur 16 H1 gardées 2 h. Ajouter centre et largeur de l'intervalle /16 aux huit marges communes. Témoins : centre/largeur des deux conventions uniformes, centre exact seul, marges seules, et moyenne/2×écart-type rapportés à 16 si chaque barre choisit une convention à probabilité 1/2 indépendamment. Cette distribution est une hypothèse contrefactuelle, non une observation de l'ordre. Sa programmation dynamique accumule les nombres de chemins par pile et dérive les fermetures comme nombre d'ouvertures moins longueur de la pile. Vérifier exactitude des bornes et distribution sur fixture à convention non uniforme, futur modifié.
+
+Les bornes d'ordre ne sont pas une cible de prévision. TWIN et seuil inchangés, mêmes 1 826 jours, ≥90 TRAIN, embargo 20 j, Ridge résiduel, BA/Brier et IC blocs mensuels, deux replays privés exacts. Aucun marché, ordre ou réserve.
