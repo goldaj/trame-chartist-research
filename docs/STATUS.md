@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 09 h 53 : 553 cycles horaires et 469 quotidiens
+
+- 1 022 cycles et audits numérotés (+8 depuis 09 h 33), pas 1 022 grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [H+1 : soutien des décisions nouvelles](../results/experiments/20261208_s3r_exotic_orthosupport/REPORT.md). Sept candidats modifient au moins une décision sur 1 486 heures, mais seules 90 ajoutent un désaccord au panel précédent. 96,8 % des 1 486 heures sont à un point de probabilité du seuil CUT. Il s’agit d’un audit rétrospectif, pas d'une prévision.
+- [Rangs corps/mèches](../results/experiments/20261208_s3r_exotic_copulashift/REPORT.md) : 55,671 % ; [recodage réversible](../results/experiments/20261208_s3r_exotic_invertiblecompand/REPORT.md) 55,698 %, ni l'un ni l'autre ne dépasse CUT.
+- [J+1 : accord ETH/BTC à plusieurs échelles](../results/experiments/20261208_s3r_d1_scalechiasm/REPORT.md) : 54,326 % ; [décodeur à frontières obliques](../results/experiments/20261208_s3r_d1_obliquespline/REPORT.md) 54,046 %. [BRI](../results/experiments/20261208_s3r_d1_dollarplumbing/REPORT.md) : cinq annonces de crédit à 117–120 jours de la fin du trimestre. [Texas](../results/experiments/20261208_s3r_d1_texasvintage/REPORT.md) : trois éditions d'époque, écart attentes/production fluctuant. [Hiver Texas](../results/experiments/20261208_s3r_exotic_texaswinter/REPORT.md) : heure indicative seulement, fichiers de janvier pas récupérés. Aucun de ces audits macro n'est un backtest.
+
 ## 8 décembre, 09 h 33 : 549 cycles horaires et 465 quotidiens
 
 - 1 014 cycles et audits numérotés (+8 depuis 09 h 13), pas 1 014 grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
