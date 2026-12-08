@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 10 h 34 : 561 cycles horaires et 477 quotidiens
+
+- 1 038 cycles et audits numérotés (+8 depuis 10 h 13), pas 1 038 grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- H+1 : [symétrie corps/mèches](../results/experiments/20261208_s3r_exotic_mirroraxis/REPORT.md) 55,741 %, +0,027 point sur CUT non établi ; [flux puis prix minute](../results/experiments/20261208_s3r_exotic_flowecho/REPORT.md) 55,515 % contre 55,794 % sur le même support. Seulement 13 décisions changent contre la rotation malgré 2 468 tokens différents.
+- J+1 : [deux piles de niveaux](../results/experiments/20261208_s3r_d1_frontierstack/REPORT.md) 54,097 % et [automate mémoire corps/mèches](../results/experiments/20261208_s3r_d1_wickclutch/REPORT.md) 53,741 %, tous deux sous TWIN. [Indice de stress](../results/experiments/20261208_s3r_d1_stressversions/REPORT.md) : versions non interchangeables, aucun modèle.
+
 ## 8 décembre, 10 h 13 : 557 cycles horaires et 473 quotidiens
 
 - 1 030 cycles et audits numérotés (+8 depuis 09 h 53), pas 1 030 grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
