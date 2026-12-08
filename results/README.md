@@ -601,6 +601,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [591 RAILGATE](experiments/20261208_s3r_d1_railgate/REPORT.md) : trois dates de rapport STB, aucune première diffusion vérifiée ; aucun fit.
 - [592 CANDLEPARLIAMENT](experiments/20261208_s3r_d1_candleparliament/REPORT.md) : cycles majoritaires sur 16,5 % des jours ; 52,097 % contre 52,216 % ordre transitif et TWIN 54,521 %.
 - [593 TRAINABLEWIDTH](experiments/20261208_s3r_d1_trainablewidth/REPORT.md) : 55,064 % brut à 16×8, 53,828 % à 64×64 gelé ou entraînable ; TWIN 54,521 %, pas de confirmation.
+- [594 DISAGREEMENTLEDGER](experiments/20261208_s3r_d1_disagreementledger/REPORT.md) : routage 54,928 %, réseau fixe 55,064 % brut, plafond rétrospectif des deux 56,767 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
