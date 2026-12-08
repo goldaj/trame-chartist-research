@@ -1059,6 +1059,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [585 WICKDIRECTIVE](experiments/20261208_s3r_exotic_wickdirective/REPORT.md) : mèche H1 choisit le découpage M1, 55,694 % contre CUT 55,714 %.
 - [586 RETARGETPULSE](experiments/20261208_s3r_exotic_retargetpulse/REPORT.md) : rythme des blocs et phase de difficulté, 55,672 %, au niveau des marges et sous CUT.
 - [587 SPECTRALBUDGET](experiments/20261208_s3r_exotic_spectralbudget/REPORT.md) : l’entraînement spectral plus long baisse la précision de 55,743 % à 55,663 %, CUT 55,714 %.
+- [588 REFUGECLOSE](experiments/20261208_s3r_exotic_refugeclose/REPORT.md) : S&P–GLD, horloges de six séances vérifiées, archive GLD non vérifiée, aucun fit.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
