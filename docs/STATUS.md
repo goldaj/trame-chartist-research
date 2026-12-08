@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 19 h 34 : 669 cycles horaires et 584 quotidiens
+
+- 1 253 cycles et audits numérotés (+8 depuis 19 h 14), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- [JOLTS et SCE connu](../results/experiments/20261208_s3r_d1_expectationjobclock/REPORT.md), deux horloges testables successivement mais pas comme deux annonces fraîches. [H+1](../results/experiments/20261208_s3r_exotic_expectationjobmix/REPORT.md), 53,333 % contre 53,471 % sans interaction sur 1 440 h ; [J+1](../results/experiments/20261208_s3r_d1_expectationjobmix/REPORT.md), 48,593 % contre TWIN 60,166 % sur 114 j.
+- H+1 : [dictionnaire par contexte](../results/experiments/20261208_s3r_exotic_quotelexicon/REPORT.md) 54,4 % de lettres citées contre 44,6 % local mais direction 55,645 % ; [jury trimestriel](../results/experiments/20261208_s3r_exotic_quarterjury/REPORT.md) 55,454 % ; [mot antipodal](../results/experiments/20261208_s3r_exotic_antipodefactor/REPORT.md) 55,585 %, inversion seule 55,757 % nominal, gain non établi.
+- J+1 : [citations qui choisissent les frontières](../results/experiments/20261208_s3r_d1_quoteparse/REPORT.md) 54,097 %. [Next token séparé](../results/experiments/20261208_s3r_d1_quoteahead/REPORT.md) 48,59 % avec ou sans contexte ; perte logarithmique moins bonne avec contexte, direction 53,969 % sous TWIN.
+
 ## 8 décembre, 19 h 14 : 665 cycles horaires et 580 quotidiens
 
 - 1 245 cycles et audits numérotés (+8 depuis 18 h 54), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
