@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 16 h 53 : 637 cycles horaires et 552 quotidiens
+
+- 1 189 cycles et audits numérotés (+8 depuis 16 h 33), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- [36 éditions MXP initiales](../results/experiments/20261208_s3r_exotic_borderlate19/REPORT.md), appariement par mois réel et non par date de publication ; en 2019, MXP tombe toujours après PPI et avant G.17 à H+1. Reste à qualifier le support sur deux années MONITOR après embargo.
+- [Même lot inter-places aux deux échelles](../results/experiments/20261208_s3r_d1_venueaggregation/REPORT.md) : 7,79 % de signes discordants sur les heures contre 2,35 % sur les jours, support identique. Un vote horaire contredit la direction du jour sur plus d’un quart des jours de chaque place.
+- Exotiques : [le préfixe choisit quand la phrase se ferme](../results/experiments/20261208_s3r_exotic_breathrule/REPORT.md), 55,562 % contre 55,599 % contexte témoin ; [mélange par amplitude future prévue](../results/experiments/20261208_s3r_d1_amplitudemix/REPORT.md), 51,820 % contre 51,964 % mélange constant. Ni l’un ni l’autre ne bat son repère.
+
 ## 8 décembre, 16 h 33 : 633 cycles horaires et 548 quotidiens
 
 - 1 181 cycles et audits numérotés (+8 depuis 16 h 13), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
