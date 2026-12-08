@@ -1,0 +1,7 @@
+# H1-578 COTGROSSPULSE
+
+[Protocole préalable](PROTOCOL.md), [mesures](metrics.json), [outil](../../../research/token_grammar/cotgrosspulse_h1.py). Fusion de l’état longues/courtes [D1-491](../20261208_s3r_d1_cotgrossclause/REPORT.md) et de l’efficacité des prix sur quatre et huit heures. Garde CFTC de deux jours NY, modèle pondéré par édition. Seul l’état dans les produits est remplacé par l’état de l’édition précédente chez le témoin. Une fixture oppose les états avec le même parcours ; une nouvelle valeur future ne change pas la lecture. Un premier lancement a détecté un import absent, corrigé avant ajustement.
+
+28 321 origines couvertes, 26 070 ajustées, **159** éditions. 16 529 états diffèrent du témoin retardé, mais seulement **176 décisions** ; 71 face aux marges. Précision équilibrée sur support **56,020 %**, retard **56,050 %**, marges 55,978 %, CUT **56,015 %**. Delta sur CUT +0,005 point, IC95 % par mois [−0,154 ; +0,178]. Sur les 43 800 origines, **55,717 % vs 55,714 % CUT**, écart non établi. Brier sur support 0,245179, CUT 0,245197 et marges 0,245169. Les heures d’une même édition ne constituent pas des observations de publication indépendantes.
+
+Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.token_grammar.cotgrosspulse_h1 exotic578/a`. Deux exécutions, agrégats et sorties privées identiques octet pour octet. Réserve fermée, aucun ordre.
