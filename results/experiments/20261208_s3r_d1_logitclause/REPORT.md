@@ -1,0 +1,5 @@
+# D1-474 LOGITCLAUSE — résultat exploratoire
+
+Même token que PARSEBREADTH, perte logistique avec TWIN comme offset. **56 décisions** changent par rapport au Ridge d'origine ; **aucune** entre un seul pas Newton et dix pas. Les probabilités changent légèrement, pas la décision. Précision équilibrée **53,529 %** pour les deux, contre 52,885 % Ridge et **54,521 % TWIN**. Écart vs Ridge +0,644 point, IC95 [−0,091 ; +1,437] ; vs TWIN −0,992 point, IC95 [−2,301 ; +0,213]. Brier logistique 0,247738 contre 0,247736 TWIN, pas de gain établi. Dans cet essai, itérer davantage ne change pas la décision.
+
+[Protocole préalable](PROTOCOL.md) · [Métriques](metrics.json) · [Code](../../../research/token_grammar/logitclause_d1.py). Bitstamp BTC/USD, 1 826 origines, seuil et repli inchangés. Relecture : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python research/token_grammar/logitclause_d1.py daily474/a` et dossier `b`, fichiers identiques. SHA-256 des prévisions privées `cd921c0ed3887b9f639b914d02ee6b6eb08865d7676ded605da88e2985909ae4`. Réserve 2022–26 fermée, aucun ordre.
