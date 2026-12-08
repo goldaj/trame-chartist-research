@@ -1,0 +1,2 @@
+# H1-477 SLOOSCLOCK17 — protocole gelé
+Suivre les liens PDF intégraux des quatre résumés D1-392, vérifier l'heure et la date déclarées sur la première page, comparer aux dates HTML. Convertir America/New_York en UTC seulement si ET est explicite et conserver la première heure UTC entière suivante comme borne. Cas non qualifié signalé, sans imputation. Pas de jointure BTC, pas d'ajustement, réserve fermée. Deux analyses des mêmes captures identiques.
