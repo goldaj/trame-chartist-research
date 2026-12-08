@@ -1,0 +1,6 @@
+# D1-500 · DISAGREEMENTPARTS
+Audit de sept candidats récents, un par cycle ayant produit des prévisions entre 490 et 499. Les labels, dates, seuils et TWIN sont alignés et identiques. Aucun modèle ajusté.
+- Au moins un candidat diffère sur **696 des 1 826 jours**. Le quart des marges TWIN les plus faibles concentre **337/696** de ces jours (48 %). Le désaccord n'y est donc pas limité.
+- Sur les 330 erreurs de TWIN où au moins un candidat a trouvé la bonne direction après coup, 194 ne sont corrigées que par un seul candidat. Les deux branches emploi BLS et positions CFTC trouvent **73 corrections** absentes des cinq autres modèles (prix, découpage et écho ETH/BTC). Avec l'autre garde BLS, ce nombre est 68.
+- La première garde de l'emploi corrige 22 décisions et en dégrade 16 ; la deuxième, 14 et 7. Le découpage PARSECHORD corrige 121 décisions mais en dégrade 151. Des erreurs différentes ne donnent pas un moyen de choisir à l'avance lequel a raison.
+Les comptes rétrospectifs ne sont ni un score de prévision, ni un argument pour activer un routeur. [Protocole](PROTOCOL.md), [agrégats et empreintes](metrics.json), deux replays exacts. Réserve fermée.
