@@ -1,0 +1,107 @@
+{
+  "adjustable": 1706,
+  "changed_features_by_permutation": 1794,
+  "changed_from_cross": {
+    "base": 307,
+    "fixed": 273,
+    "margins": 241,
+    "rotated": 273
+  },
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "148baf110edb3047c0418e3012eea17f9ed583fe79067459649aa0d6eb118053",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.02871462695701574,
+          0.005692501889726624
+        ],
+        "delta": -0.011522694827488356,
+        "lower_corrected": -0.03142199491956461
+      },
+      "cross-fixed": {
+        "ci95": [
+          -0.016792559319717387,
+          0.015070613640087488
+        ],
+        "delta": -0.0010999566775152791,
+        "lower_corrected": -0.018427158278199247
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.018039824479572784,
+          0.01360260542548333
+        ],
+        "delta": -0.002286196297918597,
+        "lower_corrected": -0.020069971751904437
+      },
+      "cross-rotated": {
+        "ci95": [
+          -0.015915910990540023,
+          0.016822619863576485
+        ],
+        "delta": 0.0006812128847586418,
+        "lower_corrected": -0.01909964400555434
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5336829300963353,
+        "brier": 0.2474368157513799,
+        "changed_vs_reference": 307
+      },
+      "fixed": {
+        "ba": 0.5347828867738506,
+        "brier": 0.24809373580718005,
+        "changed_vs_reference": 192
+      },
+      "margins": {
+        "ba": 0.5359691263942539,
+        "brier": 0.24777218816731794,
+        "changed_vs_reference": 158
+      },
+      "rotated": {
+        "ba": 0.5330017172115766,
+        "brier": 0.24841457663853866,
+        "changed_vs_reference": 192
+      }
+    }
+  },
+  "protocol": "86d8c58a7ecabe58d0a87bf343da60c4fdf54e05",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "repairs_harms": {
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      144,
+      163
+    ],
+    "fixed": [
+      87,
+      105
+    ],
+    "margins": [
+      71,
+      87
+    ],
+    "rotated": [
+      85,
+      107
+    ]
+  },
+  "width": {
+    "cross": 15,
+    "fixed": 15,
+    "margins": 8,
+    "rotated": 15
+  }
+}
