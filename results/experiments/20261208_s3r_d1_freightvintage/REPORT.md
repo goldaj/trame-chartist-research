@@ -1,0 +1,15 @@
+# D1-615 FREIGHTVINTAGE — le fret BTS comme état macro retardé
+
+**Trois premières éditions retrouvées et trois révisions du niveau vérifiées.** Aucune heure de première mise en ligne vérifiée sur les trois pages. Le fret est un indice désaisonnalisé de volumes physiques transportés pour compte d'autrui : route, rail, navigation intérieure, pipelines et aérien. Ce n'est ni le TSI voyageurs, ni l'indice combiné, ni la seule composante camionnage. [Méthode BTS](https://www.bts.gov/learn-about-bts-and-our-work/statistical-methods-and-policies/technical-note-tsi-documentation).
+
+| Mois de fret | Première édition | Variation mensuelle imprimée | Édition suivante : niveau et révision | Première origine D1 prudente |
+|---|---|---:|---|---|
+| Mai 2018 | [12 juillet](https://www.bts.gov/newsroom/may-2018-freight-transportation-services-index-tsi) | +1,0 % | [8 août](https://www.bts.gov/newsroom/june-2018-freight-transportation-services-index-tsi) : 135,6 → 135,9 ; pas de pourcentage révisé imprimé vérifié dans cette passe | 14 juillet 00:00Z |
+| Avril 2020 | [10 juin](https://www.bts.gov/newsroom/reduction-april-2020-freight-movement-largest-2009-recession) | −7,7 % | [9 juillet](https://www.bts.gov/newsroom/may-2020-freight-index-tsi-16-largest-one-month-rise-two-years) : 125,1 → 125,4 ; −7,5 % | 12 juin 00:00Z |
+| Septembre 2021 | [12 novembre](https://www.bts.gov/newsroom/september-2021-freight-transportation-services-index-tsi) | +1,3 % | [8 décembre](https://www.bts.gov/newsroom/october-2021-freight-transportation-services-index-tsi) : 135,8 → 135,0 ; +0,7 % | 14 novembre 00:00Z |
+
+Le chiffre de septembre 2021 est publié **43 jours** après la fin du mois et sa variation est réduite de **0,6 point** au tirage suivant. Les deux autres premiers tirages arrivent 42 et 41 jours après la fin du mois. La révision d'avril illustre le risque des estimations aériennes et le communiqué distingue explicitement fret, voyageurs et combiné. Les révisions simultanées de désaisonnalisation sont mentionnées dans l'édition de mai 2018. Prendre le pourcentage imprimé plutôt que recalculer la variation sur des niveaux arrondis.
+
+[ALFRED TSIFRGHT](https://alfred.stlouisfed.org/series?seid=TSIFRGHT) propose des millésimes, à recouper individuellement avec les éditions BTS : ni début de série observée ni date de métadonnée ne garantit une archive de premiers tirages. Des [communiqués antérieurs](https://www.bts.gov/newsroom/freight-shipments-rose-10-december-november) existent et peuvent compléter les millésimes manquants ; couverture 2010–21 encore à vérifier. Prochaine étape raisonnable : registre `observed_month / vintage / first_available_utc / level / printed_mom / revision / source`, contrôler discontinuités de méthode et états estimés, et compter les annonces indépendantes, pas chaque répétition quotidienne. Pas de nouvelle série collectée intégralement, ni fit, score BTC ou ouverture de la réserve.
+
+[Protocole préalable](PROTOCOL.md) · [Données d'audit](metrics.json).
