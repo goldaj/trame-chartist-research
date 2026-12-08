@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 00 h 05 : 723 cycles horaires et 638 quotidiens
+
+- 1 361 cycles et audits numérotés (+8 depuis 23 h 45). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- H+1 : [sélection pré-2017 sur log-loss](../results/experiments/20261208_s3r_exotic_portfoliobudget/REPORT.md), 50,178 % contre 54,011 % pour la moyenne de quatre bras gelés. [Accord de mots Binance/Bitstamp](../results/experiments/20261209_s3r_exotic_venueglyph/REPORT.md) 56,028 % contre 56,154 % CUT à support identique. [Pivot faible](../results/experiments/20261208_s3r_exotic_copyedit/REPORT.md) 55,698 % et [ancre par préfixe](../results/experiments/20261209_s3r_exotic_anchordialect/REPORT.md) 55,484 %.
+- J+1 : [choix gelé](../results/experiments/20261208_s3r_d1_portfoliobudget/REPORT.md) 51,819 %, moyenne gelée 51,124 %. [Change norvégien](../results/experiments/20261208_s3r_d1_petrocrown/REPORT.md) : deux révisions. [Transition 2014](../results/experiments/20261208_s3r_d1_crownflip/REPORT.md) : cinq annonces, une transition de signe. [Coupe accord–conflit](../results/experiments/20261209_s3r_d1_parleyclose/REPORT.md) donne 53,707 %, fixe 52,893 %, écart non établi.
+
 ## 8 décembre, 23 h 45 : 719 cycles horaires et 634 quotidiens
 
 - 1 353 cycles et audits numérotés (+7 depuis 23 h 30), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
