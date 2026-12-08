@@ -1,0 +1,88 @@
+{
+  "adjustable": 1706,
+  "changed_features_by_permutation": 1826,
+  "changed_from_cross": {
+    "base": 203,
+    "margins": 78,
+    "rotated": 111
+  },
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "015d677abd6eb8ee6ecc4e08a6fb53604d5624e9a376f7c5d21a74e212a14cac",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.023634184031280883,
+          0.005144518861437502
+        ],
+        "delta": -0.009234688397900759,
+        "lower_corrected": -0.02465025999990315
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.01114188972378267,
+          0.0053461367752065305
+        ],
+        "delta": -0.0029637889193393496,
+        "lower_corrected": -0.011776563450819117
+      },
+      "cross-rotated": {
+        "ci95": [
+          -0.00963639230139349,
+          0.00669198005057056
+        ],
+        "delta": -0.001606793544829177,
+        "lower_corrected": -0.01014852197418573
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5359709365259229,
+        "brier": 0.24802030782615525,
+        "changed_vs_reference": 203
+      },
+      "margins": {
+        "ba": 0.5389347254452622,
+        "brier": 0.2477178380373275,
+        "changed_vs_reference": 173
+      },
+      "rotated": {
+        "ba": 0.537577730070752,
+        "brier": 0.24791400988261655,
+        "changed_vs_reference": 194
+      }
+    }
+  },
+  "protocol": "df178602bc2be24db876289930ca94c8c5415d97",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "repairs_harms": {
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      94,
+      109
+    ],
+    "margins": [
+      81,
+      92
+    ],
+    "rotated": [
+      90,
+      104
+    ]
+  },
+  "width": {
+    "cross": 16,
+    "margins": 12,
+    "rotated": 16
+  }
+}
