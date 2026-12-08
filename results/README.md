@@ -784,6 +784,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [447 PUTCALLCHECK](experiments/20261208_s3r_exotic_putcallcheck/REPORT.md) : 694 journées Cboe indices/actions appariées, horloge et millésime non attestés, aucun modèle.
 - [448 TYPEPILE](experiments/20261208_s3r_exotic_typepile/REPORT.md) : composition typée 55,640 %, sous CUT 55,714 % et pas d’effet confirmé face aux témoins.
 - [449 FIBPHRASE](experiments/20261208_s3r_exotic_fibphrase/REPORT.md) : extensions adaptatives 55,610 %, coupes retardées 55,617 %, CUT 55,714 %.
+- [450 DEALERAPICLOCK](experiments/20261208_s3r_exotic_dealerapiclock/REPORT.md) : API NY Fed des primary dealers, observation datée sans champ de publication ou révision.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
