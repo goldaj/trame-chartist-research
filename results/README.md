@@ -788,6 +788,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [449 FIBPHRASE](experiments/20261208_s3r_exotic_fibphrase/REPORT.md) : extensions adaptatives 55,610 %, coupes retardées 55,617 %, CUT 55,714 %.
 - [450 DEALERAPICLOCK](experiments/20261208_s3r_exotic_dealerapiclock/REPORT.md) : API NY Fed des primary dealers, observation datée sans champ de publication ou révision.
 - [451 DEALERWEEKS](experiments/20261208_s3r_exotic_dealerweeks/REPORT.md) : trois relevés NY Fed, 745 clés communes, aucun champ de première édition.
+- [452 SYNCWORD](experiments/20261208_s3r_exotic_syncword/REPORT.md) : états multiples 55,630 %, état initial nul 55,608 %, CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
