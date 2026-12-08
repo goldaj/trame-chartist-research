@@ -1,0 +1,77 @@
+{
+  "adjustable": 43056,
+  "coverage": 43800,
+  "decisions_vs_margins": 1,
+  "decisions_vs_rotate": 219,
+  "difference_vs_plain": 42895,
+  "differing_word_vs_rotate": 20150,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "532f50d0e68d878965ce5d0240ad16c890b6615b0aacf13ff8fe5cb35f635302",
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0019568026537737453,
+          0.00027400098112953915
+        ],
+        "delta": -0.0008613437119657785,
+        "lower_corrected": -0.0020782271199227265
+      },
+      "cross-margins": {
+        "ci95": [
+          0.0,
+          6.720783928357566e-05
+        ],
+        "delta": 2.2211363333468626e-05,
+        "lower_corrected": 0.0
+      },
+      "cross-rotate": {
+        "ci95": [
+          -9.077890889388484e-05,
+          0.0011130529390801641
+        ],
+        "delta": 0.0005236107981626548,
+        "lower_corrected": -0.0001680160822964377
+      },
+      "cross-unconstrained": {
+        "ci95": [
+          -0.0013318296076321179,
+          0.001016224520967107
+        ],
+        "delta": -0.00016185426408066306,
+        "lower_corrected": -0.001507591191696861
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5562813807496567,
+        "brier": 0.24558131979436207,
+        "changed_vs_reference": 501
+      },
+      "margins": {
+        "ba": 0.5562591693863232,
+        "brier": 0.24558170636334045,
+        "changed_vs_reference": 500
+      },
+      "rotate": {
+        "ba": 0.5557577699514941,
+        "brier": 0.24556858122841865,
+        "changed_vs_reference": 618
+      },
+      "unconstrained": {
+        "ba": 0.5564432350137374,
+        "brier": 0.24554124416234538,
+        "changed_vs_reference": 994
+      }
+    }
+  },
+  "protocol": "c03823d9c3a055acc85b92a163cdfc29d0f472b2",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "some_swaps": 49
+}
