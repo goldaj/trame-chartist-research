@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 17 h 13 : 641 cycles horaires et 556 quotidiens
+
+- 1 197 cycles et audits numérotés (+8 depuis 16 h 53), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- Les prix import/export n’ajoutent pas de gain aux annonces PPI/G.17 : [H+1](../results/experiments/20261208_s3r_exotic_borderfusionhour/REPORT.md), 52,858 % avec contre 53,002 % sans sur 1 440 h ; [J+1](../results/experiments/20261208_s3r_d1_borderfusion/REPORT.md), 50,877 % avec ou sans sur 114 j. L’audit d’horloges ne permet pas de comparer les trois effets séparément.
+- Grammaires : [fermeture à un ou deux signaux](../results/experiments/20261208_s3r_exotic_booleanstop/REPORT.md) 55,652 % ; [phase circulaire H1](../results/experiments/20261208_s3r_exotic_necklacephase/REPORT.md) 55,665 % ; [édition de clauses D1](../results/experiments/20261208_s3r_d1_editclause/REPORT.md) 54,114 %. Pas de dépassement établi.
+- [Résolution inter-places à J+1](../results/experiments/20261208_s3r_d1_venueecho/REPORT.md) : 54,631 % nominal sur tout le lot, mais moins bien que les marges seules à 54,690 % ; une seule décision face à la rotation.
+
 ## 8 décembre, 16 h 53 : 637 cycles horaires et 552 quotidiens
 
 - 1 189 cycles et audits numérotés (+8 depuis 16 h 33), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
