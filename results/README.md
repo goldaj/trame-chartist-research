@@ -546,6 +546,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [536 PPISUPPORT](experiments/20261208_s3r_d1_ppisupport/REPORT.md) : sur 24 paires, 8 éditions / 48 jours testables tous en 2021, aucun ajustement.
 - [537 TURNQUOTA](experiments/20261208_s3r_d1_turnquota/REPORT.md) : frontières après deux bascules, 53,503 % contre 54,105 % témoin et 54,521 % TWIN.
 - [538 PPIFUSION](experiments/20261208_s3r_d1_ppifusion/REPORT.md) : première fusion prix–production, 19 éditions / 114 jours ; 50,711 % contre 58,058 % TWIN sur support commun.
+- [539 NOTCHCLOCK](experiments/20261208_s3r_d1_notchclock/REPORT.md) : suffixe après première sortie de couloir, 52,436 % contre 52,453 % à durée identique et 54,521 % TWIN.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
