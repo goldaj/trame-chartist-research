@@ -1295,6 +1295,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [703 FUTURESGATE](experiments/20261208_s3r_exotic_futuresgate/REPORT.md) : trois ouvertures programmées de dérivés vérifiées, 0 h de première exécution attestée, aucun score.
 - [704 BODYSTROBE](experiments/20261208_s3r_exotic_bodystrobe/REPORT.md) : le corps annonce quand lire la mèche, 55,700 %, sous le masque décalé et CUT.
 - [705 FLOWCASTSPLIT](experiments/20261208_s3r_exotic_flowcastsplit/REPORT.md) : +0,036 point contre CUT à support égal, intervalle recouvrant zéro ; 55,745 % au total.
+- [706 MIRRORFENCE](experiments/20261208_s3r_exotic_mirrorfence/REPORT.md) : miroir 55,676 % contre parallèle 55,745 % nominal et CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
