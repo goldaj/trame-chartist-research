@@ -1,0 +1,7 @@
+# H1-455 · EIAHEDDATE : quatre jeudis confirmés, pas d’heure historique
+
+Les archives WPSR de la semaine de Labor Day en [2017](https://www.eia.gov/petroleum/supply/weekly/archive/2017/2017_09_07/wpsr_2017_09_07.php), [2018](https://www.eia.gov/petroleum/supply/weekly/archive/2018/2018_09_06/wpsr_2018_09_06.php), [2019](https://www.eia.gov/petroleum/supply/weekly/archive/2019/2019_09_05/wpsr_2019_09_05.php) et [2020](https://www.eia.gov/petroleum/supply/weekly/archive/2020/2020_09_10/wpsr_2020_09_10.php) portent toutes leur date d’édition du jeudi, six jours après leur vendredi d’observation. Toutes renvoient vers le tableau statistique officiel. Ce constat est cohérent avec le jeudi identifié en 2021 dans [D1-369](../20261208_s3r_d1_wpsrfirst/REPORT.md), sans extrapoler aux autres jours fériés.
+
+Aucune des quatre réponses HTTP ne fournit d’en-tête `Last-Modified`. L’en-tête `Date` est contemporain de la consultation, pas de la mise en ligne historique. Les dates seules peuvent servir à préserver une garde conservatrice, pas à calculer une réaction H+1 autour d’une heure estimée. Aucune valeur de stock n’a été lue ni téléchargée pour ce lot.
+
+[Protocole](PROTOCOL.md), [code de contrôle](../../../research/token_grammar/eiaheddate_h1.py), [dates et empreintes](metrics.json). Deux répliques identiques ; contrôle du bloc d’en-têtes après connexion et du changement de jour UTC/ET. `PYTHONPATH=$PWD python research/token_grammar/eiaheddate_h1.py`. Aucun modèle ajusté, réserve fermée.
