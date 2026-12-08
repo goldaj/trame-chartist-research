@@ -1,0 +1,3 @@
+# H1-622 PPIPRECRISIS — remonter avant 2020 sans révisions
+
+Élargir la base de D1-536 avec les six publications ordinaires PPI de janvier–juin 2019, mois de référence décembre 2018 à mai 2019, vérifiées sur les communiqués BLS d'origine. Enregistrer date, embargo, variation mensuelle CVS demande finale, biens, services, hors aliments énergie et services de commerce. Joindre les six éditions G.17 de D1-520 pour le même mois de référence. Calculer ordre vrai, jour d'entrée et heure d'entrée (première heure entière après marge stricte +1h), garder les chiffres précédents à part si révisés. Ne jamais injecter une édition rétrospective, ne pas remplacer un mois absent. Deux replays exacts, aucune lecture des prix/cibles ni de la réserve.
