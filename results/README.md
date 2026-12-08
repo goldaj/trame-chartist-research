@@ -638,6 +638,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [628 RIDGECLOCK](experiments/20261208_s3r_d1_ridgeclock/REPORT.md) : les transitions du pic de volume donnent 52,792 %, sous l’ordre inversé 53,682 % et TWIN 54,521 %.
 - [629 TRIMMEDPULSE](experiments/20261208_s3r_d1_trimmedpulse/REPORT.md) : deux millésimes Dallas datés et trois heures BEA ; PCE avril 2020 −5,5 % global et +1,4 % tronqué en rythme annualisé, sans fit.
 - [630 TRANSFERLEX](experiments/20261208_s3r_d1_transferlex/REPORT.md) : symbole 48,04 % contre 46,63 % unigramme, direction 52,826 % vs 54,521 % TWIN.
+- [631 TRAININGLEDGER](experiments/20261208_s3r_d1_trainingledger/REPORT.md) : 457 archives, toutes MONITOR 2017–21 ; aucune prévision de TRAIN repérée aux chemins canoniques.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
