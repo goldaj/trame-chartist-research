@@ -1,0 +1,7 @@
+# H1-646 EXTREMEPUNCTUATION — seul le détail minute donne l’ordre, pas le gain
+
+Deux trajets de la fixture donnent la même bougie horaire mais des ordres haut/bas inversés. Sur **43 056 fenêtres ajustables**, 25 ont les deux extrêmes dans la même minute et restent ambiguës ; les 11 953 signatures et 767 décisions qui changent par rapport au témoin montrent une différence exploitable de représentation, sans établir de signal. Le témoin garde les deux instants mais attribue la direction selon la première demi-heure.
+
+Sur **43 800 origines**, précision équilibrée **55,662 %** contre **55,564 %** témoin de demi-heure, **55,613 %** marges, **55,662 %** corps/mèche sans chronologie fine et **55,714 % CUT**. Face à CUT : −0,052 point (IC95 mensuel [−0,192 ; +0,087]). Brier 0,245580 contre 0,245642 CUT ; l’égalité pratique avec la géométrie seule en direction ne soutient pas l’ajout de l’ordre minute. On ne déduit pas la trajectoire des ticks à partir de la minute.
+
+[Protocole préalable](PROTOCOL.md), [métriques et empreintes M1](metrics.json), [outil](../../../research/token_grammar/extremepunctuation_h1.py). Deux replays exacts (métriques et prédictions privées) par `PYTHONPATH=$PWD/deps:$PWD:$PWD/research/token_grammar OPENBLAS_NUM_THREADS=1 python -m research.token_grammar.extremepunctuation_h1 exotic646/a`. Archives M1 à timestamps strictement croissants et heures complètes, fixture sans futur. Réserve fermée.
