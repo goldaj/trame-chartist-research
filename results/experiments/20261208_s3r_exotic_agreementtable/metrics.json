@@ -1,0 +1,104 @@
+{
+  "adjustable": 43056,
+  "changed_from_cross": {
+    "additive": 1774,
+    "base": 2399,
+    "cross": 0,
+    "reversed": 2449,
+    "ridge": 2036
+  },
+  "coverage": 43800,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "e4f3a8e90f5395bb57f639ed31d1ae01d8d63a789844fb8248856315535082b5",
+  "less_than_30": 406,
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-additive": {
+        "ci95": [
+          -0.0028826189678205494,
+          0.0006576592698987606
+        ],
+        "delta": -0.0010974180880675144,
+        "lower_corrected": -0.003073122351051194
+      },
+      "cross-base": {
+        "ci95": [
+          -0.0034552286048034815,
+          0.001142394381998634
+        ],
+        "delta": -0.0012250303988106115,
+        "lower_corrected": -0.0037713285818824897
+      },
+      "cross-reversed": {
+        "ci95": [
+          -0.0034250098802138585,
+          0.0012347943900967997
+        ],
+        "delta": -0.0011368046810122934,
+        "lower_corrected": -0.0037928874126562984
+      },
+      "cross-ridge": {
+        "ci95": [
+          -0.002600712947791561,
+          0.0008473886819385904
+        ],
+        "delta": -0.0008438127082506242,
+        "lower_corrected": -0.0028274353012402676
+      }
+    },
+    "scores": {
+      "additive": {
+        "ba": 0.5570151121508794,
+        "brier": 0.2455660082792476,
+        "changed_vs_reference": 1433
+      },
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5559176940628119,
+        "brier": 0.24563572336052156,
+        "changed_vs_reference": 2399
+      },
+      "reversed": {
+        "ba": 0.5570544987438242,
+        "brier": 0.24568963902974475,
+        "changed_vs_reference": 2186
+      },
+      "ridge": {
+        "ba": 0.5567615067710625,
+        "brier": 0.2456086443242464,
+        "changed_vs_reference": 1307
+      }
+    }
+  },
+  "protocol": "7fb89ab3e9625583557b24a88a833338f399c904",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "repairs_harms": {
+    "additive": [
+      733,
+      700
+    ],
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      1189,
+      1210
+    ],
+    "reversed": [
+      1107,
+      1079
+    ],
+    "ridge": [
+      644,
+      663
+    ]
+  },
+  "states_observed": 27,
+  "unobserved": 0
+}
