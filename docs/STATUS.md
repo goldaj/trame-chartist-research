@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 13 h 34 : 597 cycles horaires et 512 quotidiens
+
+- 1 109 cycles et audits numérotés (+8 depuis 13 h 13), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- H+1 : [quatre grammaires en entrée](../results/experiments/20261208_s3r_exotic_lexicalweave/REPORT.md), 55,548 % croisé contre 55,557 % additif ; [compression](../results/experiments/20261208_s3r_exotic_recoverablebasis/REPORT.md), mêmes décisions mais pas de reconstruction garantie hors TRAIN. [Chômage hebdomadaire US](../results/experiments/20261208_s3r_exotic_claimrelease/REPORT.md), six éditions vérifiées, deux mercredis, un signe renversé par une révision.
+- J+1 : [semaine choisissant la ponctuation](../results/experiments/20261208_s3r_d1_weeklymood/REPORT.md), 53,563 %. [Attente de bloc censurée](../results/experiments/20261208_s3r_d1_blockcensor/REPORT.md), 54,453 % global. [Rupture d'ajustement des dossiers chômage](../results/experiments/20261208_s3r_d1_claimsvintagerule/REPORT.md), deux directions changent si on injecte un tableau publié dix mois après. Aucun entraînement sur cette source.
+
 ## 8 décembre, 13 h 13 : 593 cycles horaires et 508 quotidiens
 
 - 1 101 cycles et audits numérotés (+8 depuis 12 h 54), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
