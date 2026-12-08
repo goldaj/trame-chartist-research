@@ -564,6 +564,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [554 BORDERFUSION](experiments/20261208_s3r_d1_borderfusion/REPORT.md) : 50,877 % avec et sans MXP, contre 57,895 % TWIN sur les mêmes 114 jours.
 - [555 EDITCLAUSE](experiments/20261208_s3r_d1_editclause/REPORT.md) : comparaison d’édition des deux mots, 54,114 % contre 54,215 % rotation et 54,521 % TWIN.
 - [556 VENUEECHO](experiments/20261208_s3r_d1_venueecho/REPORT.md) : 2 013 résolutions inter-places ; 54,631 % global nominal, inférieur aux marges et pas de progrès établi.
+- [557 BRIDGEBOTTLENECK](experiments/20261208_s3r_d1_bridgebottleneck/REPORT.md) : alphabet appris par traduction corps–mèches 51,792 % contre 52,851 % PCA et 54,521 % TWIN.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
