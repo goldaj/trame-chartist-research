@@ -1,0 +1,3 @@
+# D1-549 BORDERREBOUND — compléter l'année MXP du choc 2020
+
+Vérifier six éditions BLS MXP de juillet–décembre 2020 (mois de référence juin–novembre). Dates et heures imprimées, quatre champs mensuels premiers non CVS, mêmes horloges H1/J+1 après marge +1 h, appariement PPI 2020 de D1-535. Compter signes opposés par type, ordre, changements de régime horaire et révisions adjacentes sans réécrire les premières valeurs. Assembler le total 2020 et 2021 par éditions, pas de jointure sur le mois comme date de disponibilité. Ne pas déduire une surprise de consensus, ni déduire un gain de prévision. Deux replays exacts. Aucun marché, ajustement ou réserve.
