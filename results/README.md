@@ -978,6 +978,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [544 ATTENUATE](experiments/20261208_s3r_exotic_attenuate/REPORT.md) : 55,728 %, sous la rotation 55,733 % et les marges 55,760 % ; aucun gain établi.
 - [545 FLOWHALVES](experiments/20261208_s3r_exotic_flowhalves/REPORT.md) : 3 586 heures réconciliées, temps des achats initiateurs au sein de l'heure ; aucun modèle.
 - [546 FLOWHALF-FIT](experiments/20261208_s3r_exotic_flowhalf_fit/REPORT.md) : 54,951 % sur 2 078 heures ajustées, sous CUT 55,097 % à support égal.
+- [547 RECORDPUNCT](experiments/20261208_s3r_exotic_recordpunct/REPORT.md) : la ponctuation au double record change 88,7 % des mots ; 55,704 % sous CUT.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
