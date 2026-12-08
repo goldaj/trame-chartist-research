@@ -1,5 +1,9 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 8 décembre, 02 h 41 : distinguer taux fixe et variable avant l’appariement
+
+- [H1-467](../results/experiments/20261208_s3r_exotic_auctionpairone/REPORT.md) détecte un deux ans à taux variable associé à un sept ans à taux fixe. Le filtre `Note` non indexé n’exclut pas les FRN. Avant modèle, refaire l’inventaire D1-379 en séparant `floating_rate` et recalculer les âges/événements communs. Ne pas convertir les heures XML en UTC sans qualification suffisante.
+
 ## 7 décembre, 22 h 37 : choisir une grammaire selon la situation
 
 - Tester la demande de Jason sur archives alignées. Un oracle qui voit les labels mesure la complémentarité et ne prédit rien. D1-335 : 40 candidats, plafond oracle 81,66 %, le routage visible avant la clôture donne 54,122 % contre TWIN 54,521 %. Un pool plus large a du potentiel, pas de signal de routage établi.
