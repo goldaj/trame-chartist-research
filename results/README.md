@@ -375,6 +375,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [365 FEDSHEETMIX](experiments/20261208_s3r_d1_fedsheetmix/REPORT.md) : composition d’actifs qualifiée dans 14 éditions, rôles différents des swaps et titres ; aucun modèle.
 - [366 VOLUMEHULL](experiments/20261208_s3r_d1_volumehull/REPORT.md) : enveloppe en temps de volume 52,902 %, horloge régulière 53,512 %, TWIN 54,521 %.
 - [367 KNOTWORD](experiments/20261208_s3r_d1_knotword/REPORT.md) : deux nœuds adaptatifs 53,470 %, deux nœuds fixes 52,461 %, sous TWIN 54,521 %.
+- [368 EIAOILCLOCK](experiments/20261208_s3r_d1_eiaoilclock/REPORT.md) : trois commentaires EIA datés, dont un jeudi ; pas de millésime national WPSR établi.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
