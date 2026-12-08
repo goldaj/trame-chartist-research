@@ -850,6 +850,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [480 CHANNELWEAVE](experiments/20261208_s3r_exotic_channelweave/REPORT.md), deux caractères choisissent le canal suivant ; 55,51 %, sous alternance fixe et CUT.
 - [481 PRICEECHO](experiments/20261208_s3r_exotic_priceecho/REPORT.md), interroger les fourchettes historiques au prix courant donne 55,50 %, sans gain établi.
 - [482 CASEBOOK](experiments/20261208_s3r_exotic_casebook/REPORT.md), table conjointe de 27 situations 55,628 %, tables séparées 55,623 %, sous CUT.
+- [483 VENUERANK](experiments/20261208_s3r_exotic_venuerank/REPORT.md), positions relatives synchrones entre Binance et Bitstamp : 55,61 %, sans gain établi.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
