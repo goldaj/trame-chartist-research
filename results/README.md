@@ -613,6 +613,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [603 TICOFFSETS](experiments/20261208_s3r_d1_ticoffsets/REPORT.md) : 3/4 oppositions au total après agrégation privé + officiel ; ampleurs corrigées, aucun fit.
 - [604 CRUDEGASCLOCK](experiments/20261208_s3r_d1_crudegasclock/REPORT.md) : 261 dates EIA, 39 hors mercredi ; 9 tableaux vérifiés, quatre couples de signes, aucun fit.
 - [605 GAPQUOTATION](experiments/20261208_s3r_d1_gapquotation/REPORT.md) : motifs espacés 54,114 %, projections non linéaires 53,267 %, TWIN 54,521 %.
+- [606 FIVEFRIDAYS](experiments/20261208_s3r_d1_fivefridays/REPORT.md) : cinq dates EIA exceptionnelles, 0 h d’annonce qualifiée ; mercredi imputé admet le signal deux jours trop tôt.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
