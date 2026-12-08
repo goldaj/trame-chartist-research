@@ -1,0 +1,4 @@
+# H1-591 · RECALLBALANCE
+On rend les poids TRAIN des deux classes égaux en masse sans changer la cible ni le seuil. Contrôle Ridge uniforme sur les mêmes douze champs, plus rotation mensuelle des poids à l'histogramme inchangé.
+Sur 43 800 origines, **55,6804 %** BA contre **55,6781 %** Ridge uniforme, **55,6806 %** poids tournés et **55,7143 % CUT**. Une seule décision diffère de Ridge : elle améliore le rappel non-hausse, de 55,5968 % à 55,6015 % ; le rappel hausse reste 55,7594 %. Six décisions diffèrent du témoin tourné. Brier 0,24564473 contre 0,24564470 uniforme et 0,24564200 CUT.
+L'ajustement à la métrique de rappel n'apporte pas de gain établi. Les classes étant déjà proches sur ces origines, les poids effectifs modifient peu les prévisions. [Protocole](PROTOCOL.md), [mesures et empreintes](metrics.json), deux replays exacts. Réserve fermée ; aucun ordre.
