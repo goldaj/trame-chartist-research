@@ -1,0 +1,4 @@
+# H1-579 · LEXICALGAPS
+Sur 16 bougies closes, quatre lettres distinguent signe du corps et domination des mèches. L'alphabet secondaire mesure, pour quatre classes, les paires possibles mais jamais consécutives. La rotation intérieure conserve supports, fréquences et extrémités.
+Sur 43 800 origines pré-2022 (43 056 ajustées), **55,678 %** de précision équilibrée contre **55,727 %** pour le témoin tourné, **55,684 %** aux seules marges et **55,714 %** CUT. Écart −0,036 point contre CUT, IC 95 % apparié mensuel [−0,117 ; +0,044]. Brier 0,245645 contre 0,245642 CUT.
+42 717 mots ont des trous ; 29 467 diffèrent du témoin, mais seulement 225 décisions (266 contre marges). Les absences sont récupérables et non synonymes du témoin, sans gain établi. Deux replays exacts. [Protocole](PROTOCOL.md), [agrégat et SHA](metrics.json). Réserve fermée ; aucun ordre.
