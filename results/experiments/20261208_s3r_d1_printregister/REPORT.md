@@ -1,0 +1,4 @@
+# D1-505 · PRINTREGISTER
+Une bougie avec plus d'échanges mais de taille moyenne plus petite et la situation inverse sont deux lettres opposées. La première lettre non nulle fixe le registre. Sa première inversion clôt la clause ; le reste reste ouvert faute de bascule observée.
+Sur 1 826 jours, **52,715 %** de précision équilibrée contre **52,690 %** rotation, **52,495 %** coupe fixe, **53,825 %** marges seules et **54,521 % TWIN**. Sur les **1 443** origines ajustées : **51,817 %** contre **51,821 %** rotation et **54,124 %** TWIN. Écart de −2,307 points vs TWIN commun, IC95 [−4,140 ; −0,410]. Brier commun 0,249066 contre 0,249017.
+556 bascules, 467 frontières différentes après rotation, 159 décisions changées. Face à TWIN, 74 corrections et 108 dégradations. La nouvelle frontière change les décisions sans améliorer la direction. [Protocole](PROTOCOL.md), [mesures et empreintes](metrics.json), deux replays exacts. Réserve fermée ; aucun ordre.
