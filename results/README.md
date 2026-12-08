@@ -649,6 +649,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [639 FUZZYMEMORY](experiments/20261209_s3r_d1_fuzzymemory/REPORT.md) : 32 analogues ordonnés 54,742 % contre TWIN 54,521 %, écart non établi.
 - [640 FUZZYMATCHED](experiments/20261209_s3r_d1_fuzzymatched/REPORT.md) : candidats à 54,742 %, témoins d’âge 54,004 % et 53,530 %, attribution non établie.
 - [641 VENUELEXICON](experiments/20261209_s3r_d1_venuelexicon/REPORT.md) : transfert sur 1 443 jours communs 53,138 %, TWIN apparié 54,124 %, pas de gain.
+- [642 SWITCHEAR](experiments/20261209_s3r_d1_switchear/REPORT.md) : choisir le canal sur préfixe 52,927 %, corps fixe 53,911 %, TWIN 54,521 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
