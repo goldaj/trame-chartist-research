@@ -1,0 +1,82 @@
+{
+  "adjustable": 1706,
+  "boundaries_diff_vs_lagged_pct": 100.0,
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "88671933a4bb53cb11d41124597f9cfe75c24a2599d1874b02ea9e77edf73b7c",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.028150336459786946,
+          0.0014976132926843905
+        ],
+        "delta": -0.013052256087774494,
+        "lower_corrected": -0.03027978976006631
+      },
+      "cross-fixed": {
+        "ci95": [
+          -0.011604255740532412,
+          0.016249180766820692
+        ],
+        "delta": 0.001950115184711887,
+        "lower_corrected": -0.013327896667315734
+      },
+      "cross-lagged": {
+        "ci95": [
+          -0.0035337583309185652,
+          0.025209709110849663
+        ],
+        "delta": 0.010676156583629859,
+        "lower_corrected": -0.005758575963032428
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.005231152588469396,
+          0.016000543353625284
+        ],
+        "delta": 0.0050864699898269805,
+        "lower_corrected": -0.006776059448674634
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5321533688360491,
+        "brier": 0.24779850036402212,
+        "changed_vs_reference": 192
+      },
+      "fixed": {
+        "ba": 0.5302032536513372,
+        "brier": 0.24791222579558497,
+        "changed_vs_reference": 234
+      },
+      "lagged": {
+        "ba": 0.5214772122524193,
+        "brier": 0.24795082110461278,
+        "changed_vs_reference": 206
+      },
+      "margins": {
+        "ba": 0.5270668988462222,
+        "brier": 0.24777370722741016,
+        "changed_vs_reference": 188
+      }
+    }
+  },
+  "protocol": "bd74ab5db7d2232d58c1ac9e57aacc2c11d84251",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "unfinished_pct": {
+    "current": 27.256740914419698,
+    "fixed": 0.0,
+    "lagged": 60.78546307151231
+  },
+  "width4_mean_window_pct": {
+    "current": 47.95204600011164,
+    "lagged": 35.200692234689896
+  }
+}
