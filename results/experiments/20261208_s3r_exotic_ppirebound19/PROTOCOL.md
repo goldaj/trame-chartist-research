@@ -1,0 +1,3 @@
+# H1-623 PPIREBOUND19 — compléter l'année 2019
+
+Suite unique de H1-622 : six éditions PPI de juillet–décembre 2019, mois de référence juin–novembre. Vérifier chaque première édition (heure et quatre variations CVS : titre, biens, services, hors aliments énergie et commerce). Apparier G.17 du même mois aux horloges H1 et D1 gelées ; calculer le bilan 2019, et détecter tout embargo identique parmi les seules douze annonces chômage déjà qualifiées H1-617/D1-533, sans préjuger du calendrier hebdomadaire complet. Citer et séparer les révisions d'une édition ultérieure. Deux exécutions exactes, aucun prix, entraînement ou accès réserve.
