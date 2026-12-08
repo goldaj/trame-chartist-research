@@ -1,0 +1,77 @@
+{
+  "adjustable": 43056,
+  "bound_diff": 43056,
+  "coverage": 43800,
+  "decisions_vs_margins": 32,
+  "decisions_vs_rotate": 36,
+  "differing_word_vs_rotate": 41475,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "d2be55d182b936a3de1b52d1a8dfa7b0785f2d9043a87f7f4b73b434a71b6928",
+  "multiple_analysis": 42853,
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.001956028270102986,
+          0.0008807662848332806
+        ],
+        "delta": -0.0005292478875558171,
+        "lower_corrected": -0.0020866406356594954
+      },
+      "cross-bound": {
+        "ci95": [
+          -0.0007646403466689405,
+          6.295849365667849e-05
+        ],
+        "delta": -0.0003262584164598348,
+        "lower_corrected": -0.000830953668925248
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.00041516178610292445,
+          0.00013998239925318553
+        ],
+        "delta": -0.00013709301244868577,
+        "lower_corrected": -0.0004565528000241972
+      },
+      "cross-rotate": {
+        "ci95": [
+          -0.0003614334739442504,
+          0.0001773146365683707
+        ],
+        "delta": -9.26702857816375e-05,
+        "lower_corrected": -0.0003916973515956046
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "bound": {
+        "ba": 0.5569397349905265,
+        "brier": 0.24554028467811737,
+        "changed_vs_reference": 1072
+      },
+      "cross": {
+        "ba": 0.5566134765740667,
+        "brier": 0.24554460831985175,
+        "changed_vs_reference": 1054
+      },
+      "margins": {
+        "ba": 0.5567505695865154,
+        "brier": 0.245545267122517,
+        "changed_vs_reference": 1048
+      },
+      "rotate": {
+        "ba": 0.5567061468598483,
+        "brier": 0.24554465530513597,
+        "changed_vs_reference": 1048
+      }
+    }
+  },
+  "protocol": "3e432c0e01932df653aaa6f9e5238020bcf447ed",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381"
+}
