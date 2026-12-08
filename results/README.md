@@ -400,6 +400,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [390 WICKDISPUTE](experiments/20261208_s3r_d1_wickdispute/REPORT.md), le désaccord entre corps horaires et mèche 4 h fait 53,35 %, sous TWIN.
 - [391 SLOOS2018](experiments/20261208_s3r_d1_sloos2018/REPORT.md), quatre tableaux ; deux pages sur avril 2018 affichent juin 2019.
 - [392 SLOOS2017](experiments/20261208_s3r_d1_sloos2017/REPORT.md), quatre tableaux d’archives ; les noms de fichier ne donnent pas la date de publication.
+- [393 RANGEBALLOT](experiments/20261208_s3r_d1_rangeballot/REPORT.md), faire voter les hauts et bas par paires donne 52,38 %, sous TWIN.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
