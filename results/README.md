@@ -1237,6 +1237,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [674 CUSHINGCOVERAGE](experiments/20261208_s3r_exotic_cushingcoverage/REPORT.md) : 22 premières éditions, 792 h théoriquement testables sur 11 annonces en 2021 ; pas de fit.
 - [675 LYNDONSEAL](experiments/20261208_s3r_exotic_lyndonseal/REPORT.md) : le flux strict ne ferme plus de facteur en 2017–21 ; plafond de 32 h change la grammaire, aucun fit.
 - [676 CUSHINGPILOT](experiments/20261208_s3r_exotic_cushingpilot/REPORT.md) : 53,082 % sur 792 h avec ou sans valeurs macro, CUT 51,235 % apparié ; pas de gain attribué au stockage.
+- [677 LYNDONRESET](experiments/20261208_s3r_exotic_lyndonreset/REPORT.md) : facteurs scellés + queue ouverte 55,595 %, scellés seuls 55,661 %, CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
