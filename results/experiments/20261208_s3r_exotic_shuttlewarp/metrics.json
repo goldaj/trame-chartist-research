@@ -1,0 +1,76 @@
+{
+  "adjustable": 43056,
+  "changed_vs_diagonal": 252,
+  "coverage": 43800,
+  "different_words": 39949,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "9e251af268b948e0c8edb4b83e0f75106ff78c493f20c477444e0718ce5268fd",
+  "mean_signed_lag": -0.019183942734667375,
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0011975603926539901,
+          0.0006432294193156458
+        ],
+        "delta": -0.00028747277918605985,
+        "lower_corrected": -0.001350193499255191
+      },
+      "cross-diagonal": {
+        "ci95": [
+          -0.0009140310108495614,
+          0.0006825178659452646
+        ],
+        "delta": -0.00014856750979197475,
+        "lower_corrected": -0.0010462164082183478
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.0009269550886952139,
+          0.000633982534210764
+        ],
+        "delta": -0.00014856750979197475,
+        "lower_corrected": -0.0010456336554246714
+      },
+      "cross-swapped": {
+        "ci95": [
+          -0.0002284030108360896,
+          0.0011753981882911644
+        ],
+        "delta": 0.00047153840660019153,
+        "lower_corrected": -0.0003072841645858387
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5568552516824364,
+        "brier": 0.24563570936271825,
+        "changed_vs_reference": 485
+      },
+      "diagonal": {
+        "ba": 0.5570038191922284,
+        "brier": 0.24562594251678582,
+        "changed_vs_reference": 411
+      },
+      "margins": {
+        "ba": 0.5570038191922284,
+        "brier": 0.2456252637202627,
+        "changed_vs_reference": 417
+      },
+      "swapped": {
+        "ba": 0.5563837132758362,
+        "brier": 0.24563694979449102,
+        "changed_vs_reference": 440
+      }
+    }
+  },
+  "protocol": "dd98480f2dba22ea189ea3451d23dac9b3e28750",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "warped_windows": 38039
+}
