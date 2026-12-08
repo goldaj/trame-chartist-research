@@ -1197,6 +1197,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [654 HELDREST](experiments/20261208_s3r_exotic_heldrest/REPORT.md) : rattacher le silence au mot suivant 55,596 %, au mot précédent 55,600 %, sans gain face à CUT.
 - [655 CESRESTOREDSUPPORT](experiments/20261208_s3r_exotic_cesrestoredsupport/REPORT.md) : 1 368 h/114 j compatibles avec le dernier CES, sur deux ans MONITOR ; aucun fit.
 - [656 JOBFLOWCES](experiments/20261208_s3r_exotic_jobflowces/REPORT.md) : ratio JOLTS × CES, 52,935 % vs prix+horloge 53,220 % sur 1 368 h ; aucun gain.
+- [657 ACCENTSYNC](experiments/20261208_s3r_exotic_accentsync/REPORT.md) : accents prix-volume appariés, 55,624 % contre 55,615 % priorité récente et 55,714 % CUT.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
