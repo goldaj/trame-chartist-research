@@ -579,6 +579,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [569 CESHOUSEHOLD](experiments/20261208_s3r_d1_ceshousehold/REPORT.md) : cinq premières valeurs CES corroborées malgré des réémissions de tableaux ménages ; 11/12 rejets résolus, aucun fit.
 - [570 SUBVOTE](experiments/20261208_s3r_d1_subvote/REPORT.md) : le vote des clauses contiguës 52,207 %, sous les clauses entrelacées 53,741 % et TWIN 54,521 %.
 - [571 JOBFLOWCES](experiments/20261208_s3r_d1_jobflowces/REPORT.md) : ratio JOLTS × CES, 53,996 % contre prix+horloge 55,435 % et TWIN 60,166 % sur 114 j ; aucun gain.
+- [572 WALKBACK](experiments/20261208_s3r_d1_walkback/REPORT.md) : retracement exact 53,071 % contre 52,495 % ordre direct et TWIN 54,521 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
