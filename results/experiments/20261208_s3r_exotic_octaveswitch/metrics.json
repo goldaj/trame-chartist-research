@@ -1,0 +1,91 @@
+{
+  "adjustable": 43056,
+  "branch_disagreements": 20856,
+  "coverage": 43800,
+  "different_words_vs_lag": 20809,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "c3c1d99d0f07f5b569ac236ad08f530c0022d089616406741339c41708f4ff72",
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.002299328722141558,
+          0.00048083166229450876
+        ],
+        "delta": -0.0008828174439461378,
+        "lower_corrected": -0.002476838460924149
+      },
+      "cross-lag": {
+        "ci95": [
+          -0.0010376671500231527,
+          0.0009244287232173436
+        ],
+        "delta": -4.6972614965445914e-05,
+        "lower_corrected": -0.0011885421883022418
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.0016135425078550758,
+          0.0011977154858768316
+        ],
+        "delta": -0.00019044034816040334,
+        "lower_corrected": -0.001814097285468963
+      },
+      "cross-one": {
+        "ci95": [
+          -0.0005258496135929352,
+          0.0011337787944190765
+        ],
+        "delta": 0.00028311063394215186,
+        "lower_corrected": -0.0006979761799346473
+      },
+      "cross-two": {
+        "ci95": [
+          -0.0012727207384950422,
+          0.001053917521539192
+        ],
+        "delta": -0.00010085726347330848,
+        "lower_corrected": -0.0014473863930916041
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5562599070176764,
+        "brier": 0.24562397490862048,
+        "changed_vs_reference": 921
+      },
+      "lag": {
+        "ba": 0.5563068796326418,
+        "brier": 0.24559186479499384,
+        "changed_vs_reference": 877
+      },
+      "margins": {
+        "ba": 0.5564503473658368,
+        "brier": 0.2456581298484989,
+        "changed_vs_reference": 305
+      },
+      "one": {
+        "ba": 0.5559767963837342,
+        "brier": 0.24559854121271044,
+        "changed_vs_reference": 957
+      },
+      "two": {
+        "ba": 0.5563607642811497,
+        "brier": 0.2456263290180767,
+        "changed_vs_reference": 726
+      }
+    }
+  },
+  "protocol": "a175be96d58825901111aedd5fa891798fa74da5",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "selects_two": {
+    "current": 25341,
+    "lag": 25321
+  }
+}
