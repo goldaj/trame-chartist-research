@@ -1000,6 +1000,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [555 FIATPEG](experiments/20261208_s3r_exotic_fiatpeg/REPORT.md) : distinction conversion et prix USDT/USD échangé ; API expirées, fixture uniquement.
 - [556 PHASEALIAS](experiments/20261208_s3r_exotic_phasealias/REPORT.md) : conflit des phases minute dans 86 % des fenêtres ; 55,656 %, sous CUT.
 - [557 BLOCKPROSODY](experiments/20261208_s3r_exotic_blockprosody/REPORT.md) : rythme des blocs à 56,918 % contre CUT 56,919 % sur les mêmes 10 660 heures.
+- [558 ORPHANCLOSE](experiments/20261208_s3r_exotic_orphanclose/REPORT.md) : 41,8 % de clôtures sans référence ; 55,627 %, sans gain lié à l’âge.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
