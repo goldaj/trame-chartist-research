@@ -1,0 +1,76 @@
+{
+  "adjustable": 43056,
+  "coverage": 43800,
+  "decisions_vs_margins": 284,
+  "differing_from_local": 27387,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "c6259e61f74a05f22c5f35b082a4ceb2169fc237d5aa12a2cbfc02c634172161",
+  "mean_inherited": 0.3677681391675957,
+  "mean_strong": 0.3478870540691193,
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0011726099640203102,
+          0.0005670685267337327
+        ],
+        "delta": -0.0002856605222406605,
+        "lower_corrected": -0.001311201165576377
+      },
+      "cross-local": {
+        "ci95": [
+          -0.0008781060418165454,
+          0.0006856998854172228
+        ],
+        "delta": -0.00013709301244857475,
+        "lower_corrected": -0.0009944926529276323
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.0008161312212650762,
+          0.0007463131589118447
+        ],
+        "delta": -4.8247559114700245e-05,
+        "lower_corrected": -0.0009045914706596644
+      },
+      "cross-rotate": {
+        "ci95": [
+          -0.001238081212801595,
+          0.0007596764869332631
+        ],
+        "delta": -0.00023231318652883193,
+        "lower_corrected": -0.001393147189913352
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5568570639393818,
+        "brier": 0.24563403974103765,
+        "changed_vs_reference": 376
+      },
+      "local": {
+        "ba": 0.5569941569518304,
+        "brier": 0.2456378230750601,
+        "changed_vs_reference": 226
+      },
+      "margins": {
+        "ba": 0.5569053114984965,
+        "brier": 0.24563965062305432,
+        "changed_vs_reference": 190
+      },
+      "rotate": {
+        "ba": 0.5570893771259107,
+        "brier": 0.24563195839282928,
+        "changed_vs_reference": 344
+      }
+    }
+  },
+  "protocol": "10d51b0e293ac43e3b1dd4e2a6351c594b7d5c7b",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381"
+}
