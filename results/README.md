@@ -1193,6 +1193,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [652 JOBFLOWRESOLUTION](experiments/20261208_s3r_exotic_jobflowresolution/REPORT.md) : 24 révisions d’effectifs invisibles dans les taux, un sens apparent renversé ; aucun modèle.
 - [653 ANCHOREDIT](experiments/20261208_s3r_exotic_anchoredit/REPORT.md) : le mot précédent guide le voisinage, 55,375 % contre 55,426 % rotation et 55,714 % CUT.
 - [654 HELDREST](experiments/20261208_s3r_exotic_heldrest/REPORT.md) : rattacher le silence au mot suivant 55,596 %, au mot précédent 55,600 %, sans gain face à CUT.
+- [655 CESRESTOREDSUPPORT](experiments/20261208_s3r_exotic_cesrestoredsupport/REPORT.md) : 1 368 h/114 j compatibles avec le dernier CES, sur deux ans MONITOR ; aucun fit.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
