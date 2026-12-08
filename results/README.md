@@ -535,6 +535,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [525 INDUSTRYCONCORD](experiments/20261208_s3r_d1_industryconcord/REPORT.md) : 43 annonces communes H+1/J+1, aucune convergence établie, aucun nouveau fit.
 - [526 METRICMEMORY](experiments/20261208_s3r_d1_metricmemory/REPORT.md) : distance d'analogie avec covariance, 52,972 % contre TWIN 54,521 %.
 - [527 SYNTHETICMONTH](experiments/20261208_s3r_d1_syntheticmonth/REPORT.md) : horloge placebo choisissant les coupes, 53,131 % contre 53,114 % fixe et TWIN 54,521 %.
+- [528 AUCTIONGRAMMAR](experiments/20261208_s3r_d1_auctiongrammar/REPORT.md) : horloges 7/10 ans choisissant une sous-clause, 53,919 % sous TWIN 54,521 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
