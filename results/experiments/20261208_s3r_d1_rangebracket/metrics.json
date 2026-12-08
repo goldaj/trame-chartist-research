@@ -1,0 +1,96 @@
+{
+  "adjustable": 1706,
+  "coverage": 1826,
+  "different_boundaries": 1691,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "cdaf894b5162a2d4ebc9c35b46d16151900ed24227e6f88a839e5f36b1004d04",
+  "mean_boundaries": {
+    "cross": 2.69284876905041,
+    "fixed": 3.0,
+    "permuted": 5.300703399765533
+  },
+  "permutation": [
+    13,
+    12,
+    6,
+    5,
+    4,
+    9,
+    8,
+    0,
+    7,
+    14,
+    11,
+    10,
+    3,
+    1,
+    2,
+    15
+  ],
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.021904833344600666,
+          0.0013400818842931703
+        ],
+        "delta": -0.010000374093878217,
+        "lower_corrected": -0.024151054149854134
+      },
+      "cross-fixed": {
+        "ci95": [
+          -0.007152206208439174,
+          0.011089590718742747
+        ],
+        "delta": 0.002119060807149742,
+        "lower_corrected": -0.008372138872228574
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.0145800996949234,
+          0.0037200140412214392
+        ],
+        "delta": -0.0050846598581579805,
+        "lower_corrected": -0.015419467479320256
+      },
+      "cross-permuted": {
+        "ci95": [
+          -0.0172772427382646,
+          0.005967323448731956
+        ],
+        "delta": -0.0050864699898269805,
+        "lower_corrected": -0.018663807273526314
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5352052508299454,
+        "brier": 0.247759678290101,
+        "changed_vs_reference": 124
+      },
+      "fixed": {
+        "ba": 0.5330861900227957,
+        "brier": 0.24774139024232114,
+        "changed_vs_reference": 110
+      },
+      "margins": {
+        "ba": 0.5402899106881034,
+        "brier": 0.24770023233008884,
+        "changed_vs_reference": 93
+      },
+      "permuted": {
+        "ba": 0.5402917208197724,
+        "brier": 0.24767850811757167,
+        "changed_vs_reference": 134
+      }
+    }
+  },
+  "protocol": "1b11d5d93814c34bbe2123def6d062b56bb7345e",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b"
+}
