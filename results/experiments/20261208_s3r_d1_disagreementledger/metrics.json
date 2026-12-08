@@ -1,0 +1,108 @@
+{
+  "archive_sha256": "242ee9e4eee22b36d8c8d0ead0dd562c02c4ff7553f93511f8bdaeae9fe5de07",
+  "coverage": 1826,
+  "degrades_fixed": 29,
+  "disagreements": 73,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "d6e240ccad7971b521a5fbb90120cf636092c890878857217b1d98e951eb7fe8",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0024446639051831837,
+          0.011025100970232522
+        ],
+        "delta": 0.004072796255199629,
+        "lower_corrected": -0.0033259640377107103
+      },
+      "cross-fixed": {
+        "ci95": [
+          -0.007436551379637044,
+          0.004091348998812761
+        ],
+        "delta": -0.0013606156378481726,
+        "lower_corrected": -0.008382092221581752
+      },
+      "cross-global": {
+        "ci95": [
+          -0.004456075416757355,
+          0.003218437586590997
+        ],
+        "delta": -0.0003397013765448209,
+        "lower_corrected": -0.005222290382705887
+      },
+      "cross-mean": {
+        "ci95": [
+          0.0017005116968280165,
+          0.01327129050161825
+        ],
+        "delta": 0.007372666287745799,
+        "lower_corrected": 0.0008858272976507432
+      },
+      "cross-opp": {
+        "ci95": [
+          -0.003405191931285348,
+          0.0009300042437743016
+        ],
+        "delta": -0.0011862396204033177,
+        "lower_corrected": -0.0039421483228442465
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5492784211790233,
+        "brier": 0.24770677789486967,
+        "changed_vs_reference": 34
+      },
+      "fixed": {
+        "ba": 0.5506390368168714,
+        "brier": 0.24784115674489332,
+        "changed_vs_reference": 73
+      },
+      "global": {
+        "ba": 0.5496181225555681,
+        "brier": 0.24769391206852623,
+        "changed_vs_reference": 41
+      },
+      "mean": {
+        "ba": 0.5419057548912775,
+        "brier": 0.24777986159455812,
+        "changed_vs_reference": 43
+      },
+      "opp": {
+        "ba": 0.5504646607994266,
+        "brier": 0.24769695861012767,
+        "changed_vs_reference": 32
+      }
+    }
+  },
+  "protocol": "4ae35946282a96b3a07fcaeac9a8abce3d18466a",
+  "repairs_fixed": 44,
+  "retrospective_oracle": 0.5676705656902816,
+  "support_and_repairs": {
+    "cross": {
+      "degrades": 12,
+      "repairs": 22,
+      "support": 45,
+      "takes": 34
+    },
+    "global": {
+      "degrades": 15,
+      "repairs": 26,
+      "support": 52,
+      "takes": 41
+    },
+    "opp": {
+      "degrades": 10,
+      "repairs": 22,
+      "support": 41,
+      "takes": 32
+    }
+  }
+}
