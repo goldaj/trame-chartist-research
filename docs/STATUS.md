@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 13 h 13 : 593 cycles horaires et 508 quotidiens
+
+- 1 101 cycles et audits numérotés (+8 depuis 12 h 54), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- H+1 : [mémoire choisie par ETH/BTC](../results/experiments/20261208_s3r_exotic_ethswitchclock/REPORT.md), 55,623 % contre fixe 55,666 % ; [réécriture d'intervalles](../results/experiments/20261208_s3r_exotic_tracenormal/REPORT.md), 49 fenêtres avec permutation ; [frontière mark–indice–spot](../results/experiments/20261208_s3r_exotic_quoteturnover/REPORT.md), 53,901 % contre 54,025 % sur même support.
+- J+1 : [94 corrections BLS recoupées](../results/experiments/20261208_s3r_d1_payrollseasonal/REPORT.md), avec mot différent dans 35,1 % des mois sans ajustement saisonnier. [Vérification d'une édition](../results/experiments/20261208_s3r_d1_payrollvintagelevels/REPORT.md), étape 3 conditionnelle, aucun fit non ajusté. [Taille × durée des arbres](../results/experiments/20261208_s3r_d1_branchbudget/REPORT.md), profondeur 3 : 54,471 % à deux arbres, 53,548 % à huit.
+
 ## 8 décembre, 12 h 54 : 589 cycles horaires et 504 quotidiens
 
 - 1 093 cycles et audits numérotés (+8 depuis 12 h 33), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
