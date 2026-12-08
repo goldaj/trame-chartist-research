@@ -1,0 +1,7 @@
+# H1-651 WORDDIFFUSION — partager entre mots proches bat le dictionnaire isolé, pas CUT
+
+Le lissage propage comptes et résidus séparément dans un graphe de **6 561 mots**. Sur les fenêtres ajustées, 280 mots n’avaient encore jamais été vus dans leur TRAIN ; les 280 reçoivent une correction non nulle à partir de voisins. La diffusion change **4 067 décisions** face au dictionnaire exact et **945** face aux poids inversés.
+
+Sur 43 800 origines, **55,535 %** de précision équilibrée contre **55,093 %** dictionnaire sans diffusion, soit +0,442 point (IC95 mensuel [+0,104 ; +0,789], borne corrigée +0,032). Mais **55,557 %** pour les poids uniformes, **55,592 %** Ridge sur les mêmes huit signes et **55,714 % CUT**. Face à CUT : −0,179 point (IC95 [−0,370 ; +0,016]). Le Brier est meilleur que le dictionnaire exact, moins bon que CUT ou Ridge. Conclusion : partager l’information limite ici la faiblesse du dictionnaire isolé ; la priorité aux mots qui partagent les mêmes heures récentes et une amélioration du repère ne sont pas établies.
+
+[Protocole préalable](PROTOCOL.md), [métriques](metrics.json), [outil](../../../research/token_grammar/worddiffusion_h1.py). Deux replays exacts (métriques et prédictions privées) par `PYTHONPATH=$PWD/deps:$PWD:$PWD/research/token_grammar OPENBLAS_NUM_THREADS=1 python -m research.token_grammar.worddiffusion_h1 exotic651/a`. Fixtures de conservation de masse, de poids inversés et d’invariance au futur. Réserve fermée.
