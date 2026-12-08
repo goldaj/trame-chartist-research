@@ -1,0 +1,3 @@
+# D1-387 · SLOOS2021 : étendre les standards de prêt aux quatre éditions de 2021
+
+Même question 1, même calcul net et mêmes contrôles de dénominateurs que D1-386, cohorte fixe janvier/avril/juillet/octobre 2021. Lire synthèse et son Tableau 1 lié (jusqu’à huit petites réponses officielles), vérifier la date imprimée dans les deux et consigner le lien du bulletin intégral s’il est disponible pour qualification ultérieure de l’heure. Les données de cette édition ne sont pas une mesure de montant de prêt, ni un panel fixe. Décrire le changement de signe du net entre éditions comparables sans relier la donnée au mois de l’enquête. Deux relectures des mêmes captures. Aucun score modèle, marché, ordre ou réserve ; empreintes et agrégats seulement.
