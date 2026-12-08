@@ -1097,6 +1097,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [604 INDUSTRYCRISIS](experiments/20261208_s3r_exotic_industrycrisis/REPORT.md) : douze éditions G.17 de 2020, choc et désaccord sectoriel distincts ; 24/60 recoupées au total.
 - [605 AFFINEGLYPH](experiments/20261208_s3r_exotic_affineglyph/REPORT.md) : registre chronologique à sept états, 55,628 % contre CUT 55,714 %, écart non établi.
 - [606 INDUSTRYBASE](experiments/20261208_s3r_exotic_industrybase/REPORT.md) : douze éditions originales 2018, 48/60 au total, huit inversions de révision, aucun fit.
+- [607 INDUSTRYPULSE](experiments/20261208_s3r_exotic_industrypulse/REPORT.md) : 44 annonces G.17 ajustées, 55,508 % vs CUT 55,205 % sur support, écart non établi.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
