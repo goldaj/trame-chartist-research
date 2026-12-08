@@ -499,6 +499,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [489 GASVINTAGETAPE](experiments/20261208_s3r_d1_gasvintagetape/REPORT.md) : 1 746 contre 1 750 Bcf pour le 19 mars 2021 ; pas de bande d’éditions qualifiée.
 - [490 BANDPASSPORT](experiments/20261208_s3r_d1_bandpassport/REPORT.md) : double franchissement 53,521 %, sous TWIN.
 - [491 COTGROSSCLAUSE](experiments/20261208_s3r_d1_cotgrossclause/REPORT.md) : composition longues/courtes 54,385 %, meilleure que retard mais sous TWIN.
+- [492 COTPROBABILITY](experiments/20261208_s3r_d1_cotprobability/REPORT.md) : +1,330 milli-bit/jour contre TWIN, intervalle recouvre zéro même par éditions.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
