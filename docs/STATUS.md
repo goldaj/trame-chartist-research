@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 13 h 54 : 601 cycles horaires et 516 quotidiens
+
+- 1 117 cycles et audits numérotés (+8 depuis 13 h 34), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- H+1 : [mèches imbriquées](../results/experiments/20261208_s3r_exotic_bracketpolyphony/REPORT.md) 55,703 %, [successeur d’un bigramme](../results/experiments/20261208_s3r_exotic_suffixecho/REPORT.md) 55,598 %, [flux ETH/BTC × BTC/USDT](../results/experiments/20261208_s3r_exotic_flowtriangle/REPORT.md) 55,269 % vs 55,297 % CUT à support égal. [Chômage hebdomadaire printemps 2020](../results/experiments/20261208_s3r_exotic_claimshock/REPORT.md) : six éditions d’origine, trois désaccords, pas de fit.
+- J+1 : [huit communiqués chômage recoupés](../results/experiments/20261208_s3r_d1_claimarchive/REPORT.md) avec deux chemins officiels, pas de couverture intégrale attestée ; [retrait d’une sous-phrase](../results/experiments/20261208_s3r_d1_omissionprosody/REPORT.md) 52,156 % ; [écho de flux](../results/experiments/20261208_s3r_d1_flowsideecho/REPORT.md) 54,612 % vs 55,629 % TWIN à support égal, gain Brier nominal sans gain de direction.
+
 ## 8 décembre, 13 h 34 : 597 cycles horaires et 512 quotidiens
 
 - 1 109 cycles et audits numérotés (+8 depuis 13 h 13), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
