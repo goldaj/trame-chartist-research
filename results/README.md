@@ -970,6 +970,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [540 RESTCADENCE](experiments/20261208_s3r_exotic_restcadence/REPORT.md) : 55,697 % ; la durée du silence ne change aucune décision.
 - [541 LATENTCLAUSE](experiments/20261208_s3r_exotic_latentclause/REPORT.md) : type mieux prédit, direction 55,657 % sans gain.
 - [542 MARKRANK](experiments/20261208_s3r_exotic_markrank/REPORT.md) : 55,625 % ; rang de la marque récente sous le témoin retardé.
+- [543 RETARGETCLOCK](experiments/20261208_s3r_exotic_retargetclock/REPORT.md) : quatre frontières vérifiées, en-tête et médiane distants de 29 à 58 minutes.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
