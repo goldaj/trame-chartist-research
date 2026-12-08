@@ -908,6 +908,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [509 LOTSPLIT](experiments/20261208_s3r_exotic_lotsplit/REPORT.md), précédence entre nombre et taille des échanges : 55,659 %, sous marges et CUT.
 - [510 GATEWICKS](experiments/20261208_s3r_exotic_gatewicks/REPORT.md), franchissements ordonnés et ambiguïté des mèches : 55,627 %, sans avantage sur marges ou CUT.
 - [511 PHASEWEAVE](experiments/20261208_s3r_exotic_phaseweave/REPORT.md), polyrythme de 3 et 5 heures : 55,645 %, aucun avantage des produits.
+- [512 TAPESHUT](experiments/20261208_s3r_exotic_tapeshut/REPORT.md), retirer le pas minute extrême : 55,566 %, sous CUT, contraste avec témoins non établi.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
