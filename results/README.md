@@ -1111,6 +1111,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [611 PRINTTEXTURE](experiments/20261208_s3r_exotic_printtexture/REPORT.md) : fréquence et taille des échanges BTC/ETH, 55,730 % contre CUT 55,714 %, écart non établi.
 - [612 AUCTIONPHASE](experiments/20261208_s3r_exotic_auctionphase/REPORT.md) : horloges 7/10 ans et réouverture, 55,609 % contre CUT 55,714 %, écart non établi.
 - [613 RELAYWITNESS](experiments/20261208_s3r_exotic_relaywitness/REPORT.md) : 530 décisions modifiées à graphe fixe, 55,643 % contre témoin 55,559 %, écart non établi.
+- [614 PPIOUTPUTLEAD](experiments/20261208_s3r_exotic_ppioutputlead/REPORT.md) : prix producteurs vs industrie, 49–169 h de décalage sur quatre éditions, pas de fit.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
