@@ -1,0 +1,9 @@
+# H1-576 WEATHERCLOCK — ne pas confondre prévision et météo réalisée
+
+[Protocole préalable](PROTOCOL.md). Le [CPC de NOAA](https://www.cpc.ncep.noaa.gov/products/predictions/610day/) publie des probabilités par catégorie de température ou précipitation pour une période future. La date d'émission et les dates auxquelles porte la carte sont deux champs différents : joindre au début de la période visée n'est pas un substitut à une heure de diffusion. Il ne s'agit pas de degrés réalisés, de prix du gaz, de consommation électrique ou de charge minière.
+
+- Le [catalogue](https://www.cpc.ncep.noaa.gov/products/archives/short_range/srarc.ind.php) annonce des archives par **date d'émission** depuis décembre 2001. Le [catalogue SIG](https://www.cpc.ncep.noaa.gov/products/GIS/GIS_DATA/us_tempprcpfcst/) donne des exemples d'URL datées. Les requêtes bornées à 8 s pour les ZIP température **11 février** et **15 mars 2021** ainsi que pour le formulaire ont expiré ; aucune carte d’époque n'a été récupérée. Ne pas répéter ces mêmes requêtes sans autre accès.
+- Un [avis NOAA de 2018](https://www.weather.gov/media/notification/pdfs/scn18-81cpc_mixed_case.pdf) identifie le texte AWIPS **PMDMRD**. C'est une route différente pour récupérer l'original, pas l'équivalent automatique de la carte SIG. Les deux pages journalières IEM consultées n'étaient pas accessibles par recherche ; pas de copie validée.
+- Fenêtre générique d'émission du CPC 15–16 h ET. **Conversion de contrôle, pas attestations des bulletins** : plafond le 11 février = 21 h UTC, le 15 mars = 20 h UTC. Un garde hypothétique +1 h donne 22 h et 21 h UTC, respectivement, sans prouver une réception. Sans document daté ni fichier source, aucune origine admise. Une future pièce date seule nécessitera un jour local complet après sa date, puis une vérification de concordance texte/carte.
+
+Aucun modèle ni score. Réserve fermée, aucun ordre.
