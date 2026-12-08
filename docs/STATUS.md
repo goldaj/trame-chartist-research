@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 17 h 53 : 649 cycles horaires et 564 quotidiens
+
+- 1 213 cycles et audits numérotés (+8 depuis 17 h 33), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- [36 premières éditions JOLTS](../results/experiments/20261208_s3r_exotic_jobflowfull/REPORT.md), la qualification des titres du dernier CES [ne laisse qu’une année](../results/experiments/20261208_s3r_exotic_jobflowsupport/REPORT.md). [Pilote J+1 sans CES](../results/experiments/20261208_s3r_d1_jobflowpilot/REPORT.md) : 54,668 % avec JOLTS, 57,257 % prix + horloge et 56,873 % JOLTS précédent, mêmes 114 jours.
+- H+1 : [ordre minute des extrêmes](../results/experiments/20261208_s3r_exotic_extremepunctuation/REPORT.md) 55,662 %, identique à la géométrie seule à l’arrondi ; [permutations de rang](../results/experiments/20261208_s3r_exotic_rankcycle/REPORT.md) 55,595 % contre 55,676 % témoin. Aucun dépassement de CUT.
+- J+1 : [durée du mot choisissant le seuil](../results/experiments/20261208_s3r_d1_durationfeedback/REPORT.md) 51,978 % ≈ alternance 51,953 %, [preuve de fragilité du mot](../results/experiments/20261208_s3r_d1_reversalbudget/REPORT.md) 52,572 %, sous TWIN.
+
 ## 8 décembre, 17 h 33 : 645 cycles horaires et 560 quotidiens
 
 - 1 205 cycles et audits numérotés (+8 depuis 17 h 13), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
