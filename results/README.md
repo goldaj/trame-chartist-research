@@ -1287,6 +1287,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [699 IMPACTCOMMA](experiments/20261208_s3r_exotic_impactcomma/REPORT.md) : ponctuation amplitude/volume 55,609 %, volume seul 55,637 %, CUT 55,714 %.
 - [700 EXTREMAVOLCLOCK](experiments/20261208_s3r_exotic_extremavolclock/REPORT.md) : 474 décisions changent, 55,633 % en volume contre 55,640 % en temps et 55,714 % CUT.
 - [701 REPAIRATTRIBUTION](experiments/20261208_s3r_exotic_repairattribution/REPORT.md) : +311/−325 pour l’ordre strict hors désaccord de l’ancien panel ; des flips aléatoires donnent 60,256 % avec connaissance de la réponse, sans preuve prédictive.
+- [702 AGREEMENTTABLE](experiments/20261208_s3r_exotic_agreementtable/REPORT.md) : table jointe 55,592 %, moyenne des tables 55,702 %, CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
