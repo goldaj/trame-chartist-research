@@ -1,0 +1,77 @@
+{
+  "adjustable": 43056,
+  "coverage": 43800,
+  "decisions_vs_fixed": 438,
+  "decisions_vs_margins": 243,
+  "differing_word_vs_fixed": 38211,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "ae3947e910069d0b92fe023431938bdfdf11bcb70a645422ed02ce27b328f0cc",
+  "opened": 37213,
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0011478197958972396,
+          0.0009324553697769768
+        ],
+        "delta": -9.958231932416517e-05,
+        "lower_corrected": -0.0012752151716820149
+      },
+      "cross-fixed": {
+        "ci95": [
+          -0.0010758334579108908,
+          0.0008310602395129983
+        ],
+        "delta": -9.777006237876584e-05,
+        "lower_corrected": -0.0012014362700240727
+      },
+      "cross-lag": {
+        "ci95": [
+          -0.00043485265434523577,
+          0.0013468065703446633
+        ],
+        "delta": 0.0005243484295157641,
+        "lower_corrected": -0.0005657346183903733
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.0004267115180862591,
+          0.0009833567778935485
+        ],
+        "delta": 0.00026344915890708087,
+        "lower_corrected": -0.0005257400052669156
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5570431421422983,
+        "brier": 0.2456312214032497,
+        "changed_vs_reference": 541
+      },
+      "fixed": {
+        "ba": 0.5571409122046771,
+        "brier": 0.2455889049871655,
+        "changed_vs_reference": 659
+      },
+      "lag": {
+        "ba": 0.5565187937127826,
+        "brier": 0.24563000461805834,
+        "changed_vs_reference": 583
+      },
+      "margins": {
+        "ba": 0.5567796929833913,
+        "brier": 0.24561516380304085,
+        "changed_vs_reference": 504
+      }
+    }
+  },
+  "protocol": "68d3605847c925b9e51aa7c2e37dae682edf00b2",
+  "record_latest": 10530,
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381"
+}
