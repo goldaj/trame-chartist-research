@@ -1334,6 +1334,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [722 ANCHORDIALECT](experiments/20261209_s3r_exotic_anchordialect/REPORT.md) : ancre du préfixe 55,484 %, ancre décalée 55,619 %, CUT 55,714 %.
 - [723 VENUEGLYPH](experiments/20261209_s3r_exotic_venueglyph/REPORT.md) : accord de symboles 56,028 % sur 36 639 heures communes, CUT apparié 56,154 %.
 - [724 PRIORPARTITION](experiments/20261209_s3r_exotic_priorpartition/REPORT.md) : le gain Brier pré-2017 des corps/mèches vient surtout de l’alignement des moyennes mensuelles, pas de la discrimination intra-mois.
+- [725 RANKPARTITION](experiments/20261209_s3r_exotic_rankpartition/REPORT.md) : AUROC intra-mois 56,900 % rangs, 50,954 % corps/mèches, exclusivement pré-2017.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
