@@ -1,0 +1,7 @@
+# H1-561 FLOWECHO
+
+[Protocole préalable](PROTOCOL.md), [mesures](metrics.json), [outil](../../../research/token_grammar/flowecho_h1.py). Le signe du déséquilibre d'achat agressif Binance est apparié au corps de la minute suivante, **à l'intérieur d'une heure déjà close**, sans interprétation en effet causal. Le témoin tourne uniquement les réponses à histogramme identique ; témoin supplémentaire à la même minute. Cellules incomplètes ou non rapprochées exclues de tous les bras ajustés, repli commun. Fixture sépare appariements et repousse une insertion postérieure à la source. Hashes des dix sources et du validateur dans les mesures.
+
+Sur 3 586 heures jointes, 2 866 ajustables : le token change dans 2 468, mais 13 décisions seulement contre la rotation et 11 contre les marges. Sur ce support : **55,515 %**, 55,759 % rotation, 55,620 % marges, 55,515 % synchrone et 55,794 % CUT. Delta sur CUT −0,279 point, IC95 % [−0,465 ; +0,099] point. Seuls quelques blocs de novembre, non indépendants à l'heure près ; intervalle exploratoire. Sur toutes les 43 800 origines, **55,696 % contre 55,714 % CUT**. Brier sur le support 0,246353 contre 0,246294 CUT. Aucun gain établi.
+
+Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.token_grammar.flowecho_h1 exotic561/a`. Deux exécutions, sorties agrégées et privées identiques octet pour octet. Réserve fermée, aucun ordre.
