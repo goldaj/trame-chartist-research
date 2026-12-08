@@ -1,0 +1,7 @@
+# D1-491 COTGROSSCLAUSE
+
+[Protocole préalable](PROTOCOL.md), [mesures](metrics.json), [outil](../../../research/token_grammar/cotgrossclause_d1.py). Le même déplacement de la position nette peut correspondre à deux composantes qui augmentent ou diminuent ensemble. Fixture avec variation nette identique et état contraire. On compare positions rapportées à l'intérêt ouvert, pas flux d'ordres ni levier effectif. Même contrôle d'horloge COTMARGIN, garde deux jours NY, témoin d'une édition antérieure sur mêmes marges actuelles. La première exécution a arrêté la ligne d’agrégation à cause d'un nom de variable réutilisé ; correction locale sans changement du modèle ni des critères et deux sorties identiques.
+
+1 826 jours, 1 182 couverts, 1 059 ajustés avec **155 éditions** distinctes. Témoin retardé : 734 tokens et 250 décisions différents ; 172 décisions face aux marges. Précision équilibrée **54,385 %**, retard **52,707 %**, marges **54,038 %**, TWIN **54,521 %**. Delta sur TWIN −0,135 point, IC95 % par mois [−1,658 ; +1,440] ; sur retard +1,678 point [ +0,229 ; +3,327 ], mais gain de +0,348 sur marges non établi. Brier 0,247273 contre 0,247736 TWIN, écart descriptif ; séparer évaluation des probabilités du score directionnel. **Pas de nouveau repère.**
+
+Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.token_grammar.cotgrossclause_d1 daily491/a`. Empreintes des preuves dans les mesures, sorties privées non publiées. Réserve fermée, aucun ordre.
