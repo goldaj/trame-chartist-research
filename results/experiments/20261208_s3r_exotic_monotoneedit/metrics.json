@@ -1,0 +1,77 @@
+{
+  "adjustable": 43056,
+  "coverage": 43800,
+  "decisions_vs_contiguous": 76,
+  "decisions_vs_margins": 46,
+  "decisions_vs_rotate": 71,
+  "differing_word_vs_rotate": 41608,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "1c8eddcbe34c3f91723f935d12cb9f743fea89e3e75654345f286af00c557eb2",
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0017899110188841021,
+          0.0009681053229140641
+        ],
+        "delta": -0.0003921548751071313,
+        "lower_corrected": -0.0018998444796349296
+      },
+      "cross-contiguous": {
+        "ci95": [
+          -0.0004363708550183837,
+          0.00043717251327610965
+        ],
+        "delta": -2.5498882985086624e-06,
+        "lower_corrected": -0.0005026138651882603
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.00022768890466264013,
+          0.0003992331640390694
+        ],
+        "delta": 9.139534163249419e-05,
+        "lower_corrected": -0.0002751094068416032
+      },
+      "cross-rotate": {
+        "ci95": [
+          -0.0002493617010641713,
+          0.0005051014719360451
+        ],
+        "delta": 0.00011488164911521714,
+        "lower_corrected": -0.0003184752783883249
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "contiguous": {
+        "ba": 0.5567531194748139,
+        "brier": 0.24554190762788253,
+        "changed_vs_reference": 1066
+      },
+      "cross": {
+        "ba": 0.5567505695865154,
+        "brier": 0.245545267122517,
+        "changed_vs_reference": 1048
+      },
+      "margins": {
+        "ba": 0.5566591742448829,
+        "brier": 0.24554536981386163,
+        "changed_vs_reference": 1050
+      },
+      "rotate": {
+        "ba": 0.5566356879374001,
+        "brier": 0.24554493067272357,
+        "changed_vs_reference": 1053
+      }
+    }
+  },
+  "protocol": "6e2724679ba067690269edb2efb569466397ecbc",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "strictly_longer_than_contiguous": 43032
+}
