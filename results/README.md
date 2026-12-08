@@ -952,6 +952,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [531 ALLOMORPH](experiments/20261208_s3r_exotic_allomorph/REPORT.md) : 55,649 % ; transfert calme→expansion sous CUT.
 - [532 ORDERWITNESS](experiments/20261208_s3r_exotic_orderwitness/REPORT.md) : les minutes résolvent 323 doubles touches sur 324 ; aucun score.
 - [533 ORDERGRID](experiments/20261208_s3r_exotic_ordergrid/REPORT.md) : 3 923 ordres de touches retrouvés sur 3 927 cas ; aucun score.
+- [534 ORDERFIT](experiments/20261208_s3r_exotic_orderfit/REPORT.md) : 55,659 % ; l’ordre retrouvé ne gagne pas en prédiction.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
