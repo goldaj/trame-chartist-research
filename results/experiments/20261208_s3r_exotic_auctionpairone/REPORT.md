@@ -1,0 +1,7 @@
+# H1-467 · AUCTIONPAIRONE : deux résultats le même jour, mais deux produits et 90 minutes d’écart
+
+Le [XML à deux ans](https://www.treasurydirect.gov/xml/R_20190129_1.xml) déclare 11:31 et le [sept ans](https://www.treasurydirect.gov/xml/R_20190129_3.xml) 13:01 le 29 janvier 2019. Leurs clôtures compétitives sont respectivement 11:30 et 13:00, et les ratios 2,89 et 2,54 concordent avec les données Fiscal Data. Les heures brutes ne portent toujours pas de fuseau qualifié.
+
+Surtout, le [bulletin officiel à deux ans](https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/R_20190129_1.pdf) et le XML identifient un titre à **taux variable**, tandis que le sept ans porte `FloatingRate=N`. Filtrer seulement `Note`, maturité initiale et absence d’indexation sur l’inflation, comme dans [D1-379](../20261208_s3r_d1_auctionladder/REPORT.md), ne suffit donc pas pour comparer des titres à taux fixe. Il faut séparer les taux variables, puis recalculer la couverture et les âges, avant de tester un écart de demande. La paire montre un cas de non-simultanéité, pas une règle universelle.
+
+[Protocole](PROTOCOL.md), [code](../../../research/s3r_exotic/auctionpairone_h1_467.py), [empreintes et agrégats](metrics.json). Deux répliques identiques ; `python research/s3r_exotic/auctionpairone_h1_467.py` nécessite les deux nouvelles captures, le XML H1-464 et l’inventaire D1-379. Aucun nouveau backtest BTC ni jointure UTC ; réserve fermée.
