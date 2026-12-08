@@ -1231,6 +1231,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [671 CUSHINGVINTAGE](experiments/20261208_s3r_exotic_cushingvintage/REPORT.md) : trois éditions EIA, deux paires Cushing/national et une révision masquée par l’arrondi ; pas de fit.
 - [672 SUCCESSORQUOTIENT](experiments/20261208_s3r_exotic_successorquotient/REPORT.md) : 81 mots compressés en neuf types, 55,679 % vs CUT 55,714 % ; le suffixe prédit mieux le prochain symbole en bits.
 - [673 LYNDONBRIDGE](experiments/20261208_s3r_exotic_lyndonbridge/REPORT.md) : les mèches sur frontières du corps 55,613 %, frontières propres 55,722 % brut, CUT 55,714 %.
+- [674 CUSHINGCOVERAGE](experiments/20261208_s3r_exotic_cushingcoverage/REPORT.md) : 22 premières éditions, 792 h théoriquement testables sur 11 annonces en 2021 ; pas de fit.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
