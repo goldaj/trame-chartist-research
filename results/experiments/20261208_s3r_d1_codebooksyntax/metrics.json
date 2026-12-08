@@ -1,0 +1,83 @@
+{
+  "adjustable": 1706,
+  "coverage": 1826,
+  "decisions_vs_margins": 153,
+  "decisions_vs_rotate": 219,
+  "differing_word_vs_fixed": 1418,
+  "differing_word_vs_rotate": 1706,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "1d0fad763677ca3f4d977e7f963cb1450088aba9f4bfca41c8f6b7b5ce3dd1e1",
+  "lexeme_counts_foldwise": [
+    813,
+    1065,
+    744,
+    790
+  ],
+  "months_all_classes": 56,
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.025944403530173615,
+          0.004895464777546441
+        ],
+        "delta": -0.010165699452978294,
+        "lower_corrected": -0.028408187394663137
+      },
+      "cross-fixed": {
+        "ci95": [
+          -0.015220295584517865,
+          0.008732668082015572
+        ],
+        "delta": -0.003050071862227277,
+        "lower_corrected": -0.016547998987008598
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.011587696839368621,
+          0.011071576355168195
+        ],
+        "delta": -0.0003360811132069319,
+        "lower_corrected": -0.013720789965092638
+      },
+      "cross-rotate": {
+        "ci95": [
+          -0.014035471779460027,
+          0.01502877603017844
+        ],
+        "delta": 0.0005086469989825648,
+        "lower_corrected": -0.015919599827401664
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5350399254708453,
+        "brier": 0.2480999741966307,
+        "changed_vs_reference": 198
+      },
+      "fixed": {
+        "ba": 0.5380899973330726,
+        "brier": 0.24812463027159223,
+        "changed_vs_reference": 155
+      },
+      "margins": {
+        "ba": 0.5353760065840523,
+        "brier": 0.24787924816765666,
+        "changed_vs_reference": 119
+      },
+      "rotate": {
+        "ba": 0.5345312784718628,
+        "brier": 0.24812101546003967,
+        "changed_vs_reference": 195
+      }
+    }
+  },
+  "protocol": "56079d066c645f338e93eb3c8e16220f01091fee",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b"
+}
