@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 04 h 43 : 491 cycles horaires et 407 quotidiens
+
+- 898 cycles et audits numérotés. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- Auxiliaire : [le signe du corps](../results/experiments/20261208_s3r_exotic_targetseam/REPORT.md) diffère de la cible d'1h dans 3,34 % des cas, contre [0,27 % à J+1](../results/experiments/20261208_s3r_d1_targetseam/REPORT.md). La règle auxiliaire seule atteint 53,55 % sur la cible H+1 ; [le transfert d'une forme de bougie à l'autre](../results/experiments/20261208_s3r_exotic_surfacetype/REPORT.md) n'améliore pas CUT.
+- Macro et chaîne : [vingt enquêtes de crédit Fed horodatées](../results/experiments/20261208_s3r_exotic_sloosclockjan20/REPORT.md). Au [halving de 2020](../results/experiments/20261208_s3r_d1_halvingwindow/REPORT.md), deux horloges de bloc divergent de 55 min ; sur [l'extrait de 2016](../results/experiments/20261208_s3r_exotic_blockmedian/REPORT.md), les 20 médianes calculables concordent avec l'archive, sans horloge de réception. Aucun ajustement sur les halvings.
+- Tests : [accents de volume interplaces](../results/experiments/20261208_s3r_exotic_venueaccent/REPORT.md) 55,609 % ; [annulations ordonnées J+1](../results/experiments/20261208_s3r_d1_cancelage/REPORT.md) 53,801 % ; [projections non linéaires](../results/experiments/20261208_s3r_d1_waveballot/REPORT.md) 53,334 % ; [composition volume/prix](../results/experiments/20261208_s3r_d1_shearword/REPORT.md) 52,817 %, deux témoins algébriquement équivalents. Aucun gain robuste.
+
 ## 8 décembre, 04 h 13 : 485 cycles horaires et 401 quotidiens
 
 - 886 cycles et audits numérotés. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
