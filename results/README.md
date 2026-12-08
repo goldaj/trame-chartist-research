@@ -635,6 +635,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [625 CONTINUATIONFILTER](experiments/20261208_s3r_d1_continuationfilter/REPORT.md) : le filtre appris donne 53,877 % contre corps seuls 53,826 %, TWIN 54,521 %.
 - [626 EXPECTILEBRACKET](experiments/20261208_s3r_d1_expectilebracket/REPORT.md) : porte d’accord, milieu et Ridge donnent les mêmes directions à 53,995 %, sous TWIN 54,521 %.
 - [627 CARRYBRIDGE](experiments/20261208_s3r_d1_carrybridge/REPORT.md) : ETH/BTC autour des règlements 53,790 % sur 600 jours, TWIN 55,497 % à support égal.
+- [628 RIDGECLOCK](experiments/20261208_s3r_d1_ridgeclock/REPORT.md) : les transitions du pic de volume donnent 52,792 %, sous l’ordre inversé 53,682 % et TWIN 54,521 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
