@@ -1,0 +1,81 @@
+{
+  "corrections_rms": {
+    "base": 0,
+    "cross": 0.01121492712145389,
+    "old": 0.011250398036511773,
+    "unsupervised": 0.0020059747944827875
+  },
+  "coverage": 43126,
+  "implementation_sha256": "be6435e6c29c16c150f3d3c77c6d5f2baa00c79ad722d32e86ca850d4ad80cb9",
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0020601739357212793,
+          0.001597398592165518
+        ],
+        "delta": -0.0002139266556431263,
+        "lower_corrected": -0.0021859845300783
+      },
+      "cross-old": {
+        "ci95": [
+          -0.0011465635395141367,
+          0.002852727284501671
+        ],
+        "delta": 0.0009254279136677868,
+        "lower_corrected": -0.0012958973826900256
+      },
+      "cross-unsupervised": {
+        "ci95": [
+          -0.0019533623000393017,
+          0.0010197304770860594
+        ],
+        "delta": -0.0004224165404500546,
+        "lower_corrected": -0.002068378621832941
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5569287978059794,
+        "brier": 0.24543679883116254,
+        "changed_vs_reference": 1933
+      },
+      "old": {
+        "ba": 0.5560033698923116,
+        "brier": 0.2454790872897411,
+        "changed_vs_reference": 1951
+      },
+      "unsupervised": {
+        "ba": 0.5573512143464294,
+        "brier": 0.24558570451534725,
+        "changed_vs_reference": 354
+      }
+    }
+  },
+  "protocol": "3524eb5b420eec654df49b1dd7f7b0a8ec521487",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "repairs_harms": {
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      962,
+      971
+    ],
+    "old": [
+      951,
+      1000
+    ],
+    "unsupervised": [
+      180,
+      174
+    ]
+  }
+}
