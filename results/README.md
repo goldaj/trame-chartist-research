@@ -946,6 +946,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [528 YEARJURY](experiments/20261208_s3r_exotic_yearjury/REPORT.md) : 55,670 % ; jury par année sans gain établi.
 - [529 OTANCHOR](experiments/20261208_s3r_exotic_otanchor/REPORT.md) : 55,575 % ; le transport temporel n’apporte pas de gain.
 - [530 VENUEPHRASE](experiments/20261208_s3r_exotic_venuephrase/REPORT.md) : 55,672 % ; les désaccords inter-places ne battent pas les marges.
+- [531 ALLOMORPH](experiments/20261208_s3r_exotic_allomorph/REPORT.md) : 55,649 % ; transfert calme→expansion sous CUT.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
