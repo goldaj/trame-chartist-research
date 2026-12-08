@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 21 h 24 : 691 cycles horaires et 606 quotidiens
+
+- 1 297 cycles et audits numérotés (+8 depuis 21 h 04), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- [Douze candidats horaires](../results/experiments/20261208_s3r_exotic_repairextension/REPORT.md) : +447 erreurs réparables distinctes, 59,874 % comme plafond rétrospectif, pas une prévision. Moyenne 55,699 %, arbitrage à 55,710 %. [Géométrie des extrêmes](../results/experiments/20261208_s3r_exotic_bracketgeometry/REPORT.md) : 676 changements face au témoin strict, 55,640 % contre 55,638 %, sans gain établi.
+- [Motifs espacés à J+1](../results/experiments/20261208_s3r_d1_gapquotation/REPORT.md) : 54,114 % en linéaire et 53,267 % avec projections non linéaires. [Archives brut/essence EIA](../results/experiments/20261208_s3r_d1_crudegasclock/REPORT.md) : 261 dates, 39 hors mercredi, neuf tableaux vérifiés ; [vendredis exceptionnels](../results/experiments/20261208_s3r_d1_fivefridays/REPORT.md) : cinq dates, aucune heure formelle vérifiée, pas d'essai prix.
+
 ## 8 décembre, 21 h 04 : 687 cycles horaires et 602 quotidiens
 
 - 1 289 cycles et audits numérotés (+8 depuis 20 h 44), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
