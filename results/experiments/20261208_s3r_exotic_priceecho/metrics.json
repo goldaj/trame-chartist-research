@@ -1,0 +1,87 @@
+{
+  "adjustable": 43056,
+  "coverage": 43800,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "a0e428c82cbd6275b21a57d97ecfcb4c1f669b0e2dab699d8f8fad4c673ce180",
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.003431537909290866,
+          -0.0009655035905436907
+        ],
+        "delta": -0.0021647017965418236,
+        "lower_corrected": -0.003619218176018657
+      },
+      "cross-body": {
+        "ci95": [
+          -0.0005492550689986774,
+          0.0012443729237698376
+        ],
+        "delta": 0.0003375325952461594,
+        "lower_corrected": -0.0006373184530972812
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.0005547731003346712,
+          0.0009011068454029295
+        ],
+        "delta": 0.00017661628107557004,
+        "lower_corrected": -0.0006213164452078867
+      },
+      "cross-median": {
+        "ci95": [
+          -0.000929392261007761,
+          0.000761375876944456
+        ],
+        "delta": -0.00011085649811048981,
+        "lower_corrected": -0.0010292119759419086
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "body": {
+        "ba": 0.5546404900698345,
+        "brier": 0.24564365455879192,
+        "changed_vs_reference": 961
+      },
+      "cross": {
+        "ba": 0.5549780226650807,
+        "brier": 0.2456524519316519,
+        "changed_vs_reference": 875
+      },
+      "margins": {
+        "ba": 0.5548014063840051,
+        "brier": 0.2456464855520449,
+        "changed_vs_reference": 825
+      },
+      "median": {
+        "ba": 0.5550888791631912,
+        "brier": 0.24562835062983795,
+        "changed_vs_reference": 868
+      }
+    }
+  },
+  "protocol": "df212565efd9eedc2fb7823f65fd2705bfd2065f",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "touch": {
+    "body": {
+      "hit_pct": 14.395825591477765,
+      "window_no_hit_pct": 21.79951690821256
+    },
+    "current": {
+      "hit_pct": 30.78672736281432,
+      "window_no_hit_pct": 9.724544778892605
+    },
+    "median": {
+      "hit_pct": 40.14322432800694,
+      "window_no_hit_pct": 0.0
+    }
+  },
+  "window_diff_vs_body_pct": 81.47064288368637
+}
