@@ -393,6 +393,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [383 AUCTIONFIXED](experiments/20261208_s3r_d1_auctionfixed/REPORT.md) : 61 deux ans à taux variable ; 2 dates 2/7 ans communes au lieu de 18 en taux fixe seul.
 - [384 GROUNDLENGTH](experiments/20261208_s3r_d1_groundlength/REPORT.md) : même durée et ordre différent, 52,783 % contre témoin 53,199 % et TWIN 54,521 %.
 - [385 SCALECHORUS](experiments/20261208_s3r_d1_scalechorus/REPORT.md) : accord 1/2/4 heures, 53,004 %, règle de la veille 53,427 %, TWIN 54,521 %.
+- [386 SLOOSVINTAGE](experiments/20261208_s3r_d1_sloosvintage/REPORT.md) : 3 tableaux Fed de standards de prêt vérifiés, datés le mois suivant l’enquête ; pas de score.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
