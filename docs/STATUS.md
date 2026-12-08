@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 12 h 54 : 589 cycles horaires et 504 quotidiens
+
+- 1 093 cycles et audits numérotés (+8 depuis 12 h 33), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- H+1 : [taille × durée](../results/experiments/20261208_s3r_exotic_spectralbudget/REPORT.md), largeur 64, 55,743 % en 4 pas contre 55,663 % en 24 ; pas d'amélioration établie sur CUT. [Horaires S&P–GLD](../results/experiments/20261208_s3r_exotic_refugeclose/REPORT.md) : six séances vérifiées, classeur du sponsor non récupéré. [Ordre prix/volume](../results/experiments/20261208_s3r_exotic_frictionlexeme/REPORT.md), 55,656 %.
+- J+1 : [fusion parmi modèles actifs](../results/experiments/20261208_s3r_d1_activecalibration/REPORT.md), 54,317 % contre 54,215 % uniforme et 54,521 % TWIN. [Fusion de trois familles dans le token](../results/experiments/20261208_s3r_d1_trifamilytoken/REPORT.md), 52,275 % contre 52,555 % additif ; seulement 23 termes triples non nuls.
+
 ## 8 décembre, 12 h 33 : 585 cycles horaires et 500 quotidiens
 
 - 1 085 cycles et audits numérotés (+8 depuis 12 h 13), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
