@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 23 h 04 : 711 cycles horaires et 626 quotidiens
+
+- 1 337 cycles et audits numérotés (+8 depuis 22 h 44), pas un décompte de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- H+1 : [arbitrage des désaccords](../results/experiments/20261208_s3r_exotic_disagreementrisk/REPORT.md), 25 changements, +10/−15 ; [audit du vote](../results/experiments/20261208_s3r_exotic_votestability/REPORT.md), +0,035 point, IC [−0,039 ; +0,112]. [Inspections publiques ETP](../results/experiments/20261208_s3r_exotic_etfdecisionclock/REPORT.md), trois horloges sur deux dossiers ; [ISM décembre 2016](../results/experiments/20261208_s3r_exotic_ismpretrain/REPORT.md) publié en janvier 2017, pas de fit.
+- J+1 : [fenêtre ETH/BTC](../results/experiments/20261208_s3r_d1_rotationshelter/REPORT.md), +0,608 point sur 605 jours, non établi ; [échelle dépendant du contexte quotidien](../results/experiments/20261208_s3r_d1_contextlattice/REPORT.md), 53,207 %, sous TWIN. [Filtre appris](../results/experiments/20261208_s3r_d1_continuationfilter/REPORT.md), 53,877 % contre 53,826 % sans mèches. [Porte d'expectiles](../results/experiments/20261208_s3r_d1_expectilebracket/REPORT.md), mêmes décisions que Ridge à 53,995 %, sous TWIN.
+
 ## 8 décembre, 22 h 44 : 707 cycles horaires et 622 quotidiens
 
 - 1 329 cycles et audits numérotés (+8 depuis 22 h 24), pas un décompte de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
