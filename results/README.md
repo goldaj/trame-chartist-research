@@ -1215,6 +1215,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [663 ACCENTTIES](experiments/20261208_s3r_exotic_accentties/REPORT.md) : l’ordre logiciel change 41,8 % des appariements récents ; convention commune laisse 15,1 % de différences ancien/récent, sans fit.
 - [664 EXPECTATIONPILOT](experiments/20261208_s3r_exotic_expectationpilot/REPORT.md) : SCE et forme des prix 54,580 % contre 54,539 % prix+horloge et 54,806 % CUT, mêmes 1 440 h ; aucun gain.
 - [665 ACCENTSTREAM](experiments/20261208_s3r_exotic_accentstream/REPORT.md) : parseur continu 55,611 % contre 55,615 % fenêtre locale et 55,714 % CUT, sans gain.
+- [666 ANTIPODEFACTOR](experiments/20261208_s3r_exotic_antipodefactor/REPORT.md) : antipode 55,585 %, exact 55,652 %, inversion seule 55,757 % sans gain établi face à CUT.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
