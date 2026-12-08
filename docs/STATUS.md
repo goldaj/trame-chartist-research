@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 01 h 12 : 449 cycles horaires et 365 quotidiens
+
+- 814 cycles numérotés et audits. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [Audit H+1](../results/experiments/20261207_s3r_exotic_marginledger/REPORT.md) et [J+1](../results/experiments/20261207_s3r_d1_marginledger/REPORT.md) : les meilleurs Brier de plusieurs candidats en retrait viennent des prévisions dont la direction n’a pas changé. Remplacer la perte par une perte directionnelle n’a pas aidé : [H1-446](../results/experiments/20261207_s3r_exotic_dirhinge/REPORT.md) 55,519 % ; [D1-363](../results/experiments/20261208_s3r_d1_dirhinge/REPORT.md) 54,436 %, seulement 19 décisions modifiées.
+- Grammaires et découpes : [pile d’annulations H1](../results/experiments/20261208_s3r_exotic_typepile/REPORT.md) 55,640 %, [transfert entre types D1](../results/experiments/20261208_s3r_d1_pileshift/REPORT.md) 52,538 %, [extensions Fibonacci H1](../results/experiments/20261208_s3r_exotic_fibphrase/REPORT.md) 55,610 %, comparable à une coupe retardée. [Fourchettes Binance–Bitstamp H1](../results/experiments/20261207_s3r_exotic_twinspan/REPORT.md) 55,646 % ; [coupe à deux seuils D1](../results/experiments/20261207_s3r_d1_suturevenue/REPORT.md) 53,369 %, sous les marges seules (54,826 % nominal).
+- Sources : [694 séances Cboe](../results/experiments/20261208_s3r_exotic_putcallcheck/REPORT.md) appariées, mais heure et version d'époque non vérifiées. [40 bilans Fed distincts](../results/experiments/20261207_s3r_d1_fedsheetoct/REPORT.md) qualifiés, dont [14 décomposés](../results/experiments/20261208_s3r_d1_fedsheetmix/REPORT.md) par catégories d’actifs, pas de nouveau backtest macro. Pour la suite privilégier des signaux nouveaux et des témoins à information égale, plutôt que réoptimiser les mêmes frontières.
+
 ## 8 décembre, 00 h 42 : 443 cycles horaires et 359 quotidiens
 
 - 802 cycles numérotés et audits, pas 802 grammaires uniques. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
