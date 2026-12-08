@@ -1,0 +1,79 @@
+{
+  "adjustable": 43056,
+  "coverage": 43800,
+  "cut_choices": {
+    "(0, -0.25)": 11,
+    "(0, 0.25)": 47,
+    "None": 1
+  },
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "harms": 716,
+  "implementation_sha256": "6037ce6a8f13b05ffb02ba89fb2392d0924b82bd1fb8f943bf7d68f0d9360ed0",
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0025507757183019174,
+          0.0008868492097289244
+        ],
+        "delta": -0.0008903846861021414,
+        "lower_corrected": -0.0028056041981615876
+      },
+      "cross-intercept": {
+        "ci95": [
+          -0.0019606423921654597,
+          0.0009087935588374612
+        ],
+        "delta": -0.000558708278670883,
+        "lower_corrected": -0.002116889664453665
+      },
+      "cross-lag": {
+        "ci95": [
+          -0.0021309021924117906,
+          0.0010444048608608263
+        ],
+        "delta": -0.000542334323287541,
+        "lower_corrected": -0.0023163131426499547
+      },
+      "cross-ridge": {
+        "ci95": [
+          -0.00229390559130159,
+          0.0008423914678276736
+        ],
+        "delta": -0.000761141657106057,
+        "lower_corrected": -0.0024771852428239886
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5562523397755204,
+        "brier": 0.24557180826944996,
+        "changed_vs_reference": 1424
+      },
+      "intercept": {
+        "ba": 0.5568110480541912,
+        "brier": 0.24560814171600936,
+        "changed_vs_reference": 1273
+      },
+      "lag": {
+        "ba": 0.5567946740988079,
+        "brier": 0.24562278255206835,
+        "changed_vs_reference": 1233
+      },
+      "ridge": {
+        "ba": 0.5570134814326264,
+        "brier": 0.24560934066893036,
+        "changed_vs_reference": 492
+      }
+    }
+  },
+  "protocol": "e459b0feb90772e6c65e39669f59f013bcdbbed1",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "repairs": 708
+}
