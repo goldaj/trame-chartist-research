@@ -1,0 +1,58 @@
+{
+  "availability_simulation": {
+    "age_days": {
+      "2-Year": {
+        "max": 23,
+        "median": 14,
+        "min": 4,
+        "n": 61
+      },
+      "7-Year": {
+        "max": 23,
+        "median": 13,
+        "min": 8,
+        "n": 61
+      }
+    },
+    "both_available": 61,
+    "reference_events": 62
+  },
+  "cycle": "D1-379",
+  "endpoint": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query",
+  "fields": "auction_date,cusip,security_type,inflation_index_security,original_security_term,reopening,xml_filenm_comp_results,bid_to_cover_ratio",
+  "filter": "auction_date:gte:2017-01-01,auction_date:lte:2021-12-31,security_type:eq:Note,inflation_index_security:eq:No,original_security_term:in:(2-Year,7-Year,10-Year)",
+  "fit": false,
+  "hour_verified": false,
+  "http": 200,
+  "implementation_sha256": "918ab9f62e4df937e12ce7b832d147e50d3172b845421a9be68f12e1275d91be",
+  "known_matches": 2,
+  "protocol": "3ba3fd62610b78c6c8b9de0abb55b18d18262130",
+  "rows": 246,
+  "sha256": "dd715a09308a28b7414eb2cf8203a33b94009e8adab8560cce29d1299baeaed7",
+  "tenors": {
+    "10-Year": {
+      "count": 62,
+      "max_events_per_covered_month": 2,
+      "min_events_per_covered_month": 1,
+      "months": 60,
+      "reopenings": 42,
+      "with_result_xml": 62
+    },
+    "2-Year": {
+      "count": 117,
+      "max_events_per_covered_month": 3,
+      "min_events_per_covered_month": 1,
+      "months": 60,
+      "reopenings": 41,
+      "with_result_xml": 117
+    },
+    "7-Year": {
+      "count": 67,
+      "max_events_per_covered_month": 3,
+      "min_events_per_covered_month": 1,
+      "months": 60,
+      "reopenings": 7,
+      "with_result_xml": 67
+    }
+  }
+}
