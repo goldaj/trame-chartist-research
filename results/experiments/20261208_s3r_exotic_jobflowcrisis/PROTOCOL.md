@@ -1,0 +1,3 @@
+# H1-645 JOBFLOWCRISIS — flux du travail avant et pendant le choc de 2020
+
+Qualifier six anciennes parutions JOLTS de janvier à juin 2020, mêmes taux nationaux CVS (tables 1, 2, 4, 5), heures et dates d'embargo et délais vs CES du mois apparié. Étendre les 12 parutions 2019 sans réécrire leurs valeurs initiales. Isoler changement de méthode/benchmark, réimpressions du mois précédent accessibles seulement à leur nouveau timestamp, première bascule du ratio arrondi démissions/licenciements de >1 à <1 s'il y en a une. Date de parution, pas le mois de référence, pour qualifier le premier instant admissible ; pas de claim de réception. Deux replays exacts. Aucun marché, modèle ni réserve.
