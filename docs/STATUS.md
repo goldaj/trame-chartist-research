@@ -1,5 +1,13 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 07 h 13 : 521 cycles horaires et 437 quotidiens
+
+- 958 cycles et audits numérotés. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [H+1 : soutien des décisions différentes](../results/experiments/20261208_s3r_exotic_switchbudget/REPORT.md). Sur treize modèles, au moins 1 881 bonnes bascules sur 1 912 possibles (98,38 %) seraient nécessaires pour atteindre 60 % sans dégradation. Avec deux avis exigés, plafond rétrospectif 58,445 %, aucun score prédictif à 60 %.
+- [J+1 : sélectionner les désaccords à quota apparié](../results/experiments/20261208_s3r_d1_flipfirst/REPORT.md) : 51,555 %, 130 corrections et 182 dégradations ; plafond du sous-ensemble ajustable 69,463 %. [Élargir de dix à vingt-et-un candidats](../results/experiments/20261208_s3r_d1_newsupport/REPORT.md) accroît de 382 les jours de désaccord, dont 328 après le démarrage commun. Le plafond rétrospectif ajustable monte à 77,938 %, mais le nouveau routeur à contraste fait 53,550 %, sous TWIN.
+- [Taille × durée H+1](../results/experiments/20261208_s3r_exotic_cubicramp/REPORT.md) : 55,688 % avec 80 poids et 20 pas, contre 55,708 % avec 20 poids et 5 pas. [Fusion de quatre familles à la source](../results/experiments/20261208_s3r_exotic_atlasbridge/REPORT.md) à 33 champs : 55,633 %, contre 55,659 % sans interactions. [Transfert du décodeur Bitstamp→Binance](../results/experiments/20261208_s3r_exotic_pathclock/REPORT.md) : 55,641 %, contre 55,636 % sur Bitstamp.
+- [J+1 : union des plages](../results/experiments/20261208_s3r_d1_uniondepth/REPORT.md) : une seule intersection change par rapport à l'enveloppe sur 1 706 fenêtres. [Canada](../results/experiments/20261208_s3r_d1_canadarates/REPORT.md) : réconciliation des huit variations 2017–21 ; baisse de mars annoncée trois jours avant prise d'effet, aucun entraînement.
+
 ## 8 décembre, 06 h 43 : 515 cycles horaires et 431 quotidiens
 
 - 946 cycles et audits numérotés. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
