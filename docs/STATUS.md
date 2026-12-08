@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 19 h 54 : 673 cycles horaires et 588 quotidiens
+
+- 1 261 cycles et audits numérotés (+8 depuis 19 h 34), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- [Capacité physique EIA, H+1](../results/experiments/20261208_s3r_exotic_cushingvintage/REPORT.md) et [J+1](../results/experiments/20261208_s3r_d1_cushingonset/REPORT.md) : sept paires Cushing/États-Unis ; révision du niveau national de −1,666 point sur la semaine du 22 mai 2020, trop peu d'annonces indépendantes pour un fit événementiel J+1.
+- H+1 : [coupes glissantes](../results/experiments/20261208_s3r_exotic_seamphase/REPORT.md) 55,642 %, [81 mots en neuf types](../results/experiments/20261208_s3r_exotic_successorquotient/REPORT.md) 55,679 %, [frontières du corps pour les mèches](../results/experiments/20261208_s3r_exotic_lyndonbridge/REPORT.md) 55,613 %, bras autonome à 55,722 % brut non confirmé.
+- J+1 : [arbre sur token fixe](../results/experiments/20261208_s3r_d1_clausecart/REPORT.md) 52,124 %, [ordre lexical](../results/experiments/20261208_s3r_d1_lyndoncut/REPORT.md) 53,792 % (alphabet témoin 54,597 % brut), [coupes à double compteur](../results/experiments/20261208_s3r_d1_doublecadence/REPORT.md) 53,029 % contre 54,046 % au compteur combiné.
+
 ## 8 décembre, 19 h 34 : 669 cycles horaires et 584 quotidiens
 
 - 1 253 cycles et audits numérotés (+8 depuis 19 h 14), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
