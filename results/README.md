@@ -1241,6 +1241,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [676 CUSHINGPILOT](experiments/20261208_s3r_exotic_cushingpilot/REPORT.md) : 53,082 % sur 792 h avec ou sans valeurs macro, CUT 51,235 % apparié ; pas de gain attribué au stockage.
 - [677 LYNDONRESET](experiments/20261208_s3r_exotic_lyndonreset/REPORT.md) : facteurs scellés + queue ouverte 55,595 %, scellés seuls 55,661 %, CUT 55,714 %.
 - [678 RANDOMWIDTH](experiments/20261208_s3r_exotic_randomwidth/REPORT.md) : 24/96 neurones et 4/32 pas, meilleur 55,627 %, Ridge 55,664 % et CUT 55,714 %.
+- [679 SCALEHYSTERESIS](experiments/20261208_s3r_exotic_scalehysteresis/REPORT.md) : clause de désaccord maintenue 55,687 %, témoin décalé 55,711 %, CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
