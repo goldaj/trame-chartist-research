@@ -1,5 +1,16 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 8 décembre, 07 h 29 : élargir les grammaires, frontières et alphabets en parallèle
+
+Jason demande de poursuivre les deux horizons en parallèle et d'explorer aussi les idées qu'il n'a pas proposées. Ne pas remplacer macro, musique, multi-échelles, routage ou variantes de décodeurs. Les axes ci-dessous sont des hypothèses à préenregistrer et à confronter à l'index, pas des résultats. Sans nouvelle tâche ni changement de cadence.
+
+- **Frontières — CROSSREF (priorité H+1).** Une bougie peut écrire un « renvoi » vers une plage de prix quittée auparavant. Fermer un segment uniquement quand un retour observé réactive la plage ; s'il y a plusieurs plages, comparer une priorité FIFO à une priorité par recouvrement, fixées avant lecture. Témoin à mêmes âges et densité de frontières, mais références permutées dans le passé. Compter les renvois qui restent ouverts et vérifier que les deux règles produisent de vraies différences avant d'entraîner.
+- **Alphabet — COUNTERFACT (priorité J+1).** Encoder les types de clauses qui résistent à une petite modification de leur bougie d'ancrage : remplacer une clôture d'entrée par une médiane de bougies fines déjà closes, ou retirer le pas dominant. Le token garde la clause et un masque de stabilité par échelle, non les labels modifiés. Cible et repère inchangés. Témoin de masque à taux de stabilité apparié, retardé ; contrôle de l'ablation de l'ancrage et de la stabilité seule. Séparer de TAPESHUT : on mesure ici la stabilité du **type de clause**, pas celle du signe d'un rendement.
+- **Syntaxe — SPLITVOTE.** Décrire un même passé par deux analyses concurrentes, sans les réduire à un vote sur la prévision. Le token conserve les petites séquences où les deux analyses s'accordent et le coût requis pour transformer l'une en l'autre. Témoin : mêmes unités, longueurs et vocabulaires, ordre des correspondances permuté. Mesurer l'information ajoutée au-delà des deux lectures seules.
+- **Information nouvelle — ASYNC.** Traiter l'âge d'une observation sur une autre place, son absence et le retour après silence comme des types distincts. Avant tout score, distinguer interruption du flux et absence réelle d'échanges ; si l'horloge de réception n'est pas attestée, rester en qualification. Comparer à un masque retardé et à une fusion sans âge. Ne jamais combler un trou avec une observation future.
+
+Pour chaque essai : générer d'abord deux exemples synthétiques que le témoin confond et que le candidat sépare, puis tester séparément frontière, alphabet et décodeur sur la même information. Interrompre les retouches qui ne changent que les scores à la marge sans nouveau mécanisme. Les objectifs demeurent 60 % H+1 et 70 % J+1, réserve 2022–26 fermée.
+
 ## 8 décembre, 02 h 41 : distinguer taux fixe et variable avant l’appariement
 
 - [H1-467](../results/experiments/20261208_s3r_exotic_auctionpairone/REPORT.md) détecte un deux ans à taux variable associé à un sept ans à taux fixe. Le filtre `Note` non indexé n’exclut pas les FRN. Avant modèle, refaire l’inventaire D1-379 en séparant `floating_rate` et recalculer les âges/événements communs. Ne pas convertir les heures XML en UTC sans qualification suffisante.
