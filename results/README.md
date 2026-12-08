@@ -1117,6 +1117,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [614 PPIOUTPUTLEAD](experiments/20261208_s3r_exotic_ppioutputlead/REPORT.md) : prix producteurs vs industrie, 49–169 h de décalage sur quatre éditions, pas de fit.
 - [615 PPICALENDAR21](experiments/20261208_s3r_exotic_ppicalendar21/REPORT.md) : 12/12 PPI 2021 ; trois G.17 le même jour mais une heure après dans le protocole.
 - [616 REPAIRLEDGER](experiments/20261208_s3r_exotic_repairledger/REPORT.md) : réparer les préfixes, 55,582 % contre 55,583 % marges et 55,714 % CUT.
+- [617 CLAIMINDUSTRYGAP](experiments/20261208_s3r_exotic_claimindustrygap/REPORT.md), six paires DOL–Fed de 2019, écart d'admissibilité de 25 à 145 heures, aucun modèle.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
