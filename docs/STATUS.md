@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 14 h 34 : 609 cycles horaires et 524 quotidiens
+
+- 1 133 cycles et audits numérotés (+8 depuis 14 h 14), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- Macro : [60 annonces originales G.17](../results/experiments/20261208_s3r_d1_industryorigins/REPORT.md) vérifiées pour 2017–21. [Pilote H+1](../results/experiments/20261208_s3r_exotic_industrypulse/REPORT.md) 55,508 % vs 55,205 % CUT sur support ; [audit](../results/experiments/20261208_s3r_exotic_industryepisode/REPORT.md), avantage nominal concentré à 48–71 h. [Pilote J+1](../results/experiments/20261208_s3r_d1_industryday/REPORT.md) 57,846 % vs 55,952 % TWIN sur support ; [audit](../results/experiments/20261208_s3r_d1_industrydayaudit/REPORT.md), dépendance à 2019 et jours 2–3, Brier dégradé. Aucune avance établie sur les repères.
+- Autres grammaires : [suspension et résolution H+1](../results/experiments/20261208_s3r_exotic_cadenceresolve/REPORT.md) 55,637 %, [pont de plages J+1](../results/experiments/20261208_s3r_d1_rangeglue/REPORT.md) 53,215 % et zéro décision distincte du témoin retardé.
+
 ## 8 décembre, 14 h 14 : 605 cycles horaires et 520 quotidiens
 
 - 1 125 cycles et audits numérotés (+8 depuis 13 h 54), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
