@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 22 h 44 : 707 cycles horaires et 622 quotidiens
+
+- 1 329 cycles et audits numérotés (+8 depuis 22 h 24), pas un décompte de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- H+1 : [activité et taille des transactions](../results/experiments/20261208_s3r_exotic_flowcastsplit/REPORT.md), +0,036 point non établi sur 36 611 heures appariées. [Lecture conditionnelle des mèches](../results/experiments/20261208_s3r_exotic_bodystrobe/REPORT.md) 55,700 %, [miroir](../results/experiments/20261208_s3r_exotic_mirrorfence/REPORT.md) 55,676 %, [circulation des trois signes](../results/experiments/20261208_s3r_exotic_ternaryvortex/REPORT.md) 55,7095 %.
+- J+1 : [code local](../results/experiments/20261208_s3r_d1_wickcaption/REPORT.md) plus coûteux conditionnellement à la mèche. [Code partagé](../results/experiments/20261208_s3r_d1_frozencaption/REPORT.md) réduit 1,403 à 1,385 bit par corps avec la mèche, mais 53,691 % en direction. [ISM](../results/experiments/20261208_s3r_d1_supplyparadox/REPORT.md) : trois vintages manufacturiers, [services](../results/experiments/20261208_s3r_d1_supplyrelay/REPORT.md) publiés 48–96 h après ; huit origines ne connaissent que l'industrie du mois courant. Aucun score macro de ces vérifications.
+
 ## 8 décembre, 22 h 24 : 703 cycles horaires et 618 quotidiens
 
 - 1 321 cycles et audits numérotés (+8 depuis 22 h 04), pas un décompte de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
