@@ -1,0 +1,1 @@
+Le témoin synchrone utilise les trois heures destinataires (même budget temporel). Si les deux places ont simultanément un choc de même signe, le type A ou B est attribué à celle de la plus grande amplitude rapportée à sa médiane propre (égalité : aucun type). Rapporter fréquences signées moyennes et statut terminal dans le même ordre de champs. Aucun score n’a été lu.
