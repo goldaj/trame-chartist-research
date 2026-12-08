@@ -480,6 +480,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [470 COUNTDOWN](experiments/20261208_s3r_d1_countdown/REPORT.md) : ordre entre chocs de prix/volume 53,402 %, sous TWIN.
 - [471 LEAVEGLYPH](experiments/20261208_s3r_d1_leaveglyph/REPORT.md) : retrait de clôtures intérieures, 52,944 % sans gain sur témoin tourné ou TWIN.
 - [472 PARSEBREADTH](experiments/20261208_s3r_d1_parsebreadth/REPORT.md) : 802 fenêtres grammaticales contre 27 à coupe fixe ; 52,885 % sous TWIN.
+- [473 NETWORKDIALECT](experiments/20261208_s3r_d1_networkdialect/REPORT.md) : le débit des blocs choisit la coupe, 52,563 % contre TWIN 58,214 % sur les mêmes 339 jours.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
