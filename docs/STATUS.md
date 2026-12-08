@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 17 h 33 : 645 cycles horaires et 560 quotidiens
+
+- 1 205 cycles et audits numérotés (+8 depuis 17 h 13), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- [24 JOLTS d’époque, publications 2019–20](../results/experiments/20261208_s3r_d1_jobflowrebound/REPORT.md). Ratio démissions/licenciements de mars 2020 sous 1 seulement imprimé le 15 mai ; repasse au-dessus pour mai, première publication le 7 juillet. Aucune prévision, extension à 2021 avant qualification des plis.
+- [Phase circulaire réversible](../results/experiments/20261208_s3r_exotic_quotientphase/REPORT.md) sur 6 561 mots, 55,641 % contre 55,665 % ancienne phase ; [chemins aux mêmes transitions](../results/experiments/20261208_s3r_exotic_eulerorder/REPORT.md), ambiguïté 95,6 %, précision 55,618 %. Aucun gain face à CUT.
+- J+1 : [alphabet auxiliaire corps–mèches](../results/experiments/20261208_s3r_d1_bridgebottleneck/REPORT.md) 51,792 % sans amélioration auxiliaire ; [heure dominante](../results/experiments/20261208_s3r_d1_majorityflip/REPORT.md) explique 409/418 désaccords H1/H4, 53,783 % sans amélioration de direction.
+
 ## 8 décembre, 17 h 13 : 641 cycles horaires et 556 quotidiens
 
 - 1 197 cycles et audits numérotés (+8 depuis 16 h 53), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
