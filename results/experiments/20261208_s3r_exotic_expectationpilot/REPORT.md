@@ -1,0 +1,7 @@
+# H1-664 EXPECTATIONPILOT — pente de l’inflation attendue × forme du prix
+
+Sur les mêmes **1 440 heures, 20 communiqués**, le modèle avec niveau et pente SCE plus interaction atteint **54,580 %**, contre **54,539 %** pour prix+horloge seuls, **54,600 %** avec la parution précédente, **54,649 %** pour la pente seule et **54,806 %** pour CUT. L’avantage sur prix+horloge (+0,041 point) n’est pas établi : IC mensuel [−0,697 ; +0,724]. Le niveau seul donne 54,313 %, les deux sans interaction 54,301 % ; les quatre décisions corrigées face à l’addition ne prouvent aucun avantage de l’information macro. Le Brier du candidat est 0,246061, contre 0,245981 pour le témoin prix+horloge et 0,245887 pour CUT.
+
+Sur les 43 800 origines, avec repli CUT hors lot : **55,708 %** contre **55,714 % CUT**. Face à CUT : 19 décisions corrigées, 21 dégradées ; aucune amélioration de direction établie. Les heures de chaque communiqué ne constituent pas des observations indépendantes. Les deux années restent exploratoires.
+
+[Premières éditions SCE](../20261208_s3r_d1_expectationready/REPORT.md), [protocole](PROTOCOL.md), [métriques](metrics.json), [outil](../../../research/token_grammar/expectationpilot_h1.py). Médianes imprimées seulement, pas de variations d’apparence issues de l’arrondi, pas d’heure historique inventée ni de réserve. Deux replays exacts : `PYTHONPATH=$PWD/deps:$PWD:$PWD/research/token_grammar OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python research/token_grammar/expectationpilot_h1.py exotic664/a`.
