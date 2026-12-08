@@ -381,6 +381,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [371 RARECLAUSE](experiments/20261208_s3r_d1_rareclause/REPORT.md) : 118 mots rares à fragments connus, 52,707 %, égal aux marges, TWIN 54,521 %.
 - [372 WPSRPAIRS](experiments/20261208_s3r_d1_wpsrpairs/REPORT.md) : huit éditions EIA, quatre paires commerciales exactes, 11 éditions distinctes avec 2021 ; pas de score.
 - [373 CYCLETYPE](experiments/20261208_s3r_d1_cycletype/REPORT.md) : cycles de majorité 52,902 %, marges 52,842 %, TWIN 54,521 %.
+- [374 AUCTIONLEGACY](experiments/20261208_s3r_d1_auctionlegacy/REPORT.md) : API ancienne 2/2 adjudications concordantes, deux références XML, heure de diffusion inconnue.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
