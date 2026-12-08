@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 21 h 44 : 695 cycles horaires et 610 quotidiens
+
+- 1 305 cycles et audits numérotés (+8 depuis 21 h 24), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- [Coupe flux–prix](../results/experiments/20261208_s3r_exotic_flowdivot/REPORT.md) : +0,013 point non établi sur 36 611 heures appariées. [Alignement de découpages concurrents](../results/experiments/20261208_s3r_exotic_adaptalign/REPORT.md) : 55,659 % contre 55,658 % sans proximité horaire.
+- [Budget de flux](../results/experiments/20261208_s3r_d1_flowbudget/REPORT.md) : 54,188 % contre 54,376 % pour TWIN sur support égal. [Effacement syntaxique J+1](../results/experiments/20261208_s3r_d1_erasuresyntax/REPORT.md) : 1 825 signatures différentes de la neutralisation, seulement sept décisions divergentes, 53,546 %.
+- Sources : [achats ETF BOJ](../results/experiments/20261208_s3r_exotic_bojrealized/REPORT.md), délai de 13 jours entre annonce 2021 et application ; [fonds BitMEX](../results/experiments/20261208_s3r_d1_fundclock/REPORT.md), ne pas confondre solde et exécutions ; [échéances IRS](../results/experiments/20261208_s3r_d1_taxpulse/REPORT.md), calendrier confirmé mais pas les valeurs d’époque sur les trois dates. Aucun score macro de ces vérifications.
+
 ## 8 décembre, 21 h 24 : 691 cycles horaires et 606 quotidiens
 
 - 1 297 cycles et audits numérotés (+8 depuis 21 h 04), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
