@@ -604,6 +604,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [594 DISAGREEMENTLEDGER](experiments/20261208_s3r_d1_disagreementledger/REPORT.md) : routage 54,928 %, réseau fixe 55,064 % brut, plafond rétrospectif des deux 56,767 %.
 - [595 TYPEDSTACK](experiments/20261208_s3r_d1_typedstack/REPORT.md) : pile stricte 53,749 %, saut compatible 53,529 %, TWIN 54,521 %, aucun gain établi.
 - [596 STACKAMBIGUITY](experiments/20261208_s3r_d1_stackambiguity/REPORT.md) : l’ordre intrabar modifie le compte sur 1 823 fenêtres sur 1 826 ; deux conventions uniformes ne bornent pas l’incertitude.
+- [597 CARRYLOOP](experiments/20261208_s3r_d1_carryloop/REPORT.md) : trajectoire du financement 53,447 % contre TWIN 55,434 % sur 610 jours appariés.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
