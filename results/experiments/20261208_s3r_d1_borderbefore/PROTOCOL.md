@@ -1,0 +1,3 @@
+# D1-551 BORDERBEFORE — remonter avant 2020 pour les prix frontière
+
+Vérifier six communiqués BLS MXP de janvier–juin 2019 (référence décembre 2018 à mai 2019). Original d'époque, quatre taux mensuels non CVS, heure ET imprimée, premier pas H1 et D1 strict après marge +1 h, appariement aux dates des premières publications PPI H1-622 et G.17 D1-520 pour le même mois. Quantifier coannonces quotidiennes et ordres différents H1, sans imputer réception réseau. Isoler révisions des titres adjacents, pas de réinjecter celles-ci dans le passé. Si une édition manque, enregistrer absence et ne pas la remplacer. Deux replays exacts. Aucun prix ou label BTC ni ajustement ni réserve.
