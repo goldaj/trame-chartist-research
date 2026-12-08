@@ -407,6 +407,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [397 SLOOSVINTAGE21](experiments/20261208_s3r_d1_sloosvintage21/REPORT.md), 48 effectifs concordants entre PDF et HTML ; juillet 2021 recoupé.
 - [398 CASEBACK](experiments/20261208_s3r_d1_caseback/REPORT.md), repli progressif 51,98 %, trois tables séparées 54,62 % nominal.
 - [399 VENUECLAUSE](experiments/20261208_s3r_d1_venueclause/REPORT.md), mots de désaccord Binance–Bitstamp 53,63 %, sous le témoin retardé et TWIN.
+- [400 FRONTIER400](experiments/20261208_s3r_d1_frontier400/REPORT.md), audit de dix bras récents : au moins un changement sur 40,03 % des jours, aucun gain établi.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
