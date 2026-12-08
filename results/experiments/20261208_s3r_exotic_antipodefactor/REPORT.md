@@ -1,0 +1,7 @@
+# H1-666 ANTIPODEFACTOR — le bon contraste n'est pas le même à l'heure et au jour
+
+En H+1, partager une correction avec le mot renversé **et** de polarité opposée donne **55,585 %**, contre **55,652 %** pour le dictionnaire exact, **55,584 %** pour le partage de même signe, **55,617 %** Ridge et **55,714 % CUT**. Face au dictionnaire exact −0,067 point, IC mensuel [−0,237 ; +0,115] : l’avantage observé à J+1 n’est pas reproduit entre ces deux décodeurs. 1 938 décisions changent entre exact et antipode et 2 253 selon le signe du partage. Aucune preuve de progrès directionnel.
+
+Isoler les facteurs donne 55,656 % pour la polarité seule et **55,757 %** nominal pour l’ordre temporel inversé seul, soit +0,043 point contre CUT (IC [−0,114 ; +0,212], borne corrigée −0,150). Ce témoin préspécifié ne remplace donc pas le repère. Les mots fixes sous l’antipode représentent 11 335/43 056 fenêtres ajustées (26,3 %), où sa correction est nulle. Aucune correction ne se rapporte à un mot absent du TRAIN après maturité.
+
+Deux replays CPU exacts : `PYTHONPATH=$PWD/deps:$PWD:$PWD/research/token_grammar OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python research/token_grammar/antipodefactor_h1.py exotic666/a`. Diagnostic inverse/CUT recalculé dans l’archive locale avec `wickchoir.summary` en utilisant inverse comme candidat et en gardant tous les bras. [Protocole](PROTOCOL.md), [métriques](metrics.json), [outil](../../../research/token_grammar/antipodefactor_h1.py). Réserve fermée.
