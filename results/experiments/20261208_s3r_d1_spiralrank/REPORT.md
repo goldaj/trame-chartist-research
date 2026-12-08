@@ -1,0 +1,4 @@
+# D1-510 · SPIRALRANK
+Huit paires de bougies sont lues des bords au centre temporel. Un mot distingue le sens relatif des clôtures et des amplitudes. Rotation partielle dans le seul canal d'amplitude et appariement adjacent forment deux lectures alternatives.
+Sur 1 826 jours, **54,088 %** de précision équilibrée contre **54,216 %** pour les amplitudes tournées, **53,385 %** paires adjacentes, **53,521 %** marges seules et **54,521 % TWIN**. Brier 0,248029 contre 0,247736 TWIN, écart directionnel à TWIN −0,432 point (IC95 mensuel [−2,135 ; +1,367]).
+443 mots et 34 décisions diffèrent de la rotation, 87 décisions des marges. La lecture miroir dépasse nominalement la lecture adjacente, mais pas le témoin d'amplitude ni TWIN. [Protocole](PROTOCOL.md), [mesures et empreintes](metrics.json), deux replays exacts. Réserve fermée ; aucun ordre.
