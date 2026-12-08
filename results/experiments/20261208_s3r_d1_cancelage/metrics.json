@@ -1,0 +1,78 @@
+{
+  "adjustable": 1706,
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "1804702e9fa6b8aa3292c83ab33bb7ab7fca0baaea2e99e9392489e8da815c94",
+  "mean_survivor_age_hours": {
+    "fifo": 3.3292619764628983,
+    "lifo": 5.530810504335885,
+    "shuffled": 5.318540539857066
+  },
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.022106841250793898,
+          0.00807860203694515
+        ],
+        "delta": -0.007198290270300944,
+        "lower_corrected": -0.024248740236370043
+      },
+      "cross-fifo": {
+        "ci95": [
+          -0.00038711838872274853,
+          0.018449920647468462
+        ],
+        "delta": 0.008902227548031827,
+        "lower_corrected": -0.002064347627543564
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.005255704693087046,
+          0.022818421082321006
+        ],
+        "delta": 0.00839720081238704,
+        "lower_corrected": -0.0072135390219887794
+      },
+      "cross-shuffled": {
+        "ci95": [
+          -0.004741160071922345,
+          0.02376657216304705
+        ],
+        "delta": 0.009835048734778362,
+        "lower_corrected": -0.0065575355349181425
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5380073346535227,
+        "brier": 0.247417829915655,
+        "changed_vs_reference": 234
+      },
+      "fifo": {
+        "ba": 0.5291051071054909,
+        "brier": 0.24757559154614525,
+        "changed_vs_reference": 210
+      },
+      "margins": {
+        "ba": 0.5296101338411356,
+        "brier": 0.2476606235539289,
+        "changed_vs_reference": 185
+      },
+      "shuffled": {
+        "ba": 0.5281722859187443,
+        "brier": 0.2477930990790814,
+        "changed_vs_reference": 210
+      }
+    }
+  },
+  "protocol": "e8c68e3eaabe2f3622dfcc35e35a3055efbb80ee",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "residual_age_changed_pct": 82.063305978898
+}
