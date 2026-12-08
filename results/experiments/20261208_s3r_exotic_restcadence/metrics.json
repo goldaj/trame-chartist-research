@@ -1,0 +1,76 @@
+{
+  "adjustable": 43056,
+  "coverage": 43800,
+  "decisions_vs_margins": 28,
+  "differing_from_rotation": 9332,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "bfd63902456783fd5fff1d35abebba36176198cacda5db966327f60934eaae6f",
+  "mean_rest": 0.06448288275733928,
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0008245296259116492,
+          0.0005567910342805625
+        ],
+        "delta": -0.00017386607422009703,
+        "lower_corrected": -0.0009177211154232798
+      },
+      "cross-margins": {
+        "ci95": [
+          -6.12641466629954e-05,
+          0.0004364222123431237
+        ],
+        "delta": 0.00018789045986189468,
+        "lower_corrected": -8.435838144692787e-05
+      },
+      "cross-no_weight": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "lower_corrected": 0.0
+      },
+      "cross-rotate": {
+        "ci95": [
+          2.8641259774525586e-05,
+          0.00046346988523905946
+        ],
+        "delta": 0.00023358813067819728,
+        "lower_corrected": 1.072617575497842e-05
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5569688583874024,
+        "brier": 0.24563732291546894,
+        "changed_vs_reference": 200
+      },
+      "margins": {
+        "ba": 0.5567809679275405,
+        "brier": 0.24564232658757704,
+        "changed_vs_reference": 190
+      },
+      "no_weight": {
+        "ba": 0.5569688583874024,
+        "brier": 0.24563734722451963,
+        "changed_vs_reference": 200
+      },
+      "rotate": {
+        "ba": 0.5567352702567242,
+        "brier": 0.2456412497860469,
+        "changed_vs_reference": 200
+      }
+    }
+  },
+  "protocol": "0085cd9c08c3d1df13f74246c6d4d477422a4cf5",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "terminal_rest": 3156
+}
