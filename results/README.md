@@ -652,6 +652,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [642 SWITCHEAR](experiments/20261209_s3r_d1_switchear/REPORT.md) : choisir le canal sur préfixe 52,927 %, corps fixe 53,911 %, TWIN 54,521 %.
 - [643 FIMAUSAGE](experiments/20261209_s3r_d1_fimausage/REPORT.md) : deux encours FIMA positifs sur quatre éditions séparées, moins de 0,00046 % des swaps, aucun fit.
 - [644 PHASEINHERIT](experiments/20261209_s3r_d1_phaseinherit/REPORT.md) : phase héritée 53,546 %, fixe 53,724 %, TWIN 54,521 %.
+- [645 STUMPPHRASE](experiments/20261209_s3r_d1_stumpphrase/REPORT.md) : quatre souches sur ordre 52,294 %, Ridge ordre 53,054 %, TWIN 54,521 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
