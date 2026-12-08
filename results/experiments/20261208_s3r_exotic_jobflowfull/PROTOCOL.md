@@ -1,0 +1,3 @@
+# H1-647 JOBFLOWFULL — fermer l’inventaire JOLTS 2019–2021
+
+Vérifier six communiqués JOLTS parus entre juillet et décembre 2021, tables nationales CVS 1/2/4/5, embargo ET et délais aux filtres H1/D1 face au CES du même mois. Isoler réimpressions du mois antérieur et décomposer le changement du ratio démissions/licenciements en contributions logarithmiques des deux taux initiaux. Vérifier 36 observations contiguës, discrétisation des taux et aucune valeur disponible à une date future utilisée. Chercher tout jour de publication CES partagé et garder les mois d’observation séparés s’il y en a. Deux replays exacts. Aucun marché, modèle ni réserve. Le support apparié après embargo fera l’objet d’un essai séparé.
