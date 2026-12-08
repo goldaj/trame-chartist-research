@@ -1,0 +1,3 @@
+# D1-535 PPICRISISLATE — distinguer le rebond des prix et des quantités
+
+Étendre H1-619 à tous les six communiqués BLS PPI de juillet à décembre 2020, mois de référence juin–novembre. Sources d'époque : heure, première variation mensuelle CVS demande finale, biens, services, hors aliments, énergie et services de commerce ; appariement G.17 H1-604 sur le même mois de référence mais accès D1 au prochain jour UTC. Signes concordants, opposés ou zéro, ordres des éditions, collisions D1 et écart d'heure après garde H1 strictement supérieure à une heure ; bilan 12/12 par addition des mesures H1-619. Aucun remplissage ni révision rétroactive. Deux replays exacts. Pas d'ajustement à BTC, aucune lecture de la réserve.
