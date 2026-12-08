@@ -804,6 +804,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [457 AGREEKERNEL](experiments/20261208_s3r_exotic_agreekernel/REPORT.md) : produits contemporains 55,549 %, additif 55,554 %, CUT 55,714 %.
 - [458 AUCTIONCLOCK](experiments/20261208_s3r_exotic_auctionclock/REPORT.md) : deux adjudications du Trésor authentifiées par PDF, API v2 vide pour le filtre, heure non vérifiée.
 - [459 AUCTIONXML](experiments/20261208_s3r_exotic_auctionxml/REPORT.md) : les deux XML déclarent 13:02, distinct de la clôture 13:00 ; fuseau de diffusion à qualifier.
+- [460 PARENTPATH](experiments/20261208_s3r_exotic_parentpath/REPORT.md) : ancêtre proche 55,583 %, maximum antérieur 55,595 %, CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
