@@ -1083,6 +1083,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [597 CLAIMRELEASE](experiments/20261208_s3r_exotic_claimrelease/REPORT.md) : six éditions hebdomadaires du chômage, deux mercredis, un signe renversé par révision.
 - [598 BRACKETPOLYPHONY](experiments/20261208_s3r_exotic_bracketpolyphony/REPORT.md) : emboîtement de deux voix de mèches, 55,703 % vs CUT 55,714 %.
 - [599 CLAIMSHOCK](experiments/20261208_s3r_exotic_claimshock/REPORT.md) : six éditions chômage printemps 2020, sens opposés dans trois annonces, aucun fit.
+- [600 SUFFIXECHO](experiments/20261208_s3r_exotic_suffixecho/REPORT.md) : le successeur d’un bigramme, 55,598 % contre CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
