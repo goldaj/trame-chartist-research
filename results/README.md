@@ -496,6 +496,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [486 GASVINTAGE](experiments/20261208_s3r_d1_gasvintage/REPORT.md) : deux chiffres EIA de stockage datés, exception Thanksgiving 2021 non confirmée ; pas de modèle.
 - [487 PRINTBUDGET](experiments/20261208_s3r_d1_printbudget/REPORT.md) : les transactions Binance fixent les coupes Bitstamp, 52,985 % contre TWIN 54,124 % sur même support.
 - [488 SPANPHANTOM](experiments/20261208_s3r_d1_spanphantom/REPORT.md) : arcs portés par les mèches 53,571 %, sous TWIN.
+- [489 GASVINTAGETAPE](experiments/20261208_s3r_d1_gasvintagetape/REPORT.md) : 1 746 contre 1 750 Bcf pour le 19 mars 2021 ; pas de bande d’éditions qualifiée.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
