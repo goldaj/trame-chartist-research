@@ -1,0 +1,9 @@
+# H1-555 FIATPEG — qualification partielle
+
+[Kraken](https://blog.kraken.com/product/kraken-announces-support-for-crypto-dollar) a annoncé le marché USDT/USD au 29 mars 2017 ; [Bitfinex](https://medium.com/bitfinex/bitfinex-announces-tether-neutrality-and-launches-new-stablecoin-pairs-a84b7ccbfd86) n’a introduit sa paire réellement échangée qu’au 27 novembre 2018, remplaçant une conversion administrative à parité. Pour octobre 2018, le canal Bitfinex est structurellement manquant. Une conversion nominale ne fournit donc aucune seconde opinion sur un écart observé ailleurs.
+
+Une cotation USDT/USD directe permet, contrairement à un ratio USDC/USDT, de détecter un mouvement commun des deux jetons contre le dollar. Dans la **fixture synthétique**, si le BTC vaut 20 000 USD et l’USDT 0,98 USD, comparer BTC/USDT et BTC/USD sans corriger l’unité crée un écart apparent de **2,0203 points de pourcentage logarithmiques**. La conversion par multiplication l’annule à la précision numérique. Une seconde place à 1,02 n’est pas un accord sous prétexte que la moyenne vaut 1.
+
+Les deux requêtes bornées du pilote 1–7 juillet 2019 ont expiré sans fichier. Pas de deuxième page Kraken puisque aucun curseur n’a été obtenu ; pas de couverture mesurée, de reconstruction impossible imputée à zéro ou de score. [API Kraken](https://support.kraken.com/articles/advanced-api-faq) · [API bougies Bitfinex](https://docs.bitfinex.com/reference/rest-public-candles). Prochain essai uniquement avec une autre source vérifiable sur ce créneau, par exemple un échantillon jour 1 de [l’archive Kraken Tardis](https://docs.tardis.dev/historical-data-details/kraken), sous réserve de disponibilité de l’instrument, horloge et droits. Ne pas télécharger un historique mélangeant réserve et TRAIN.
+
+[Protocole préalable](PROTOCOL.md) · [Fixture d’unités et de données manquantes](../../../research/token_grammar/fiatpeg_h1.py). Aucun modèle, aucune réserve ouverte ni ordre.
