@@ -812,6 +812,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [461 AUCTIONZONE](experiments/20261208_s3r_exotic_auctionzone/REPORT.md) : deux autres XML, hiver/été, même 13:02 déclaré ; le schéma ne précise pas le fuseau.
 - [462 MINESCAPE](experiments/20261208_s3r_exotic_minescape/REPORT.md) : coût de lecture réduit de 11,5 % face au glouton, direction 55,561 % contre CUT 55,714 %.
 - [463 GRAMMARDUEL](experiments/20261208_s3r_exotic_grammarduel/REPORT.md) : deux tables de transition 55,699 %, 39 décisions changées, CUT 55,714 %.
+- [464 AUCTIONPAIRS](experiments/20261208_s3r_exotic_auctionpairs/REPORT.md) : 18 dates communes deux/sept ans ; un XML capturé, pas de paire complète ni de score.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
