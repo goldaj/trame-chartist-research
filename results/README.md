@@ -1155,6 +1155,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [633 REFRACTORY](experiments/20261208_s3r_exotic_refractory/REPORT.md), silence après accent 55,583 % contre 55,607 % témoin et 55,714 % CUT.
 - [634 BORDERCRISIS](experiments/20261208_s3r_exotic_bordercrisis/REPORT.md), six premières éditions MXP 2020, écarts −120 à +120 h face au PPI, 18 éditions au total, aucun fit.
 - [635 BORDERSUPPORT](experiments/20261208_s3r_exotic_bordersupport/REPORT.md), MXP/PPI/G.17 : maximum 8 épisodes horaires et 7 quotidiens tous en 2021 ; aucun ajustement.
+- [636 BREATHRULE](experiments/20261208_s3r_exotic_breathrule/REPORT.md), règle de fermeture choisie par préfixe 55,562 % contre 55,599 % témoin et 55,714 % CUT.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
