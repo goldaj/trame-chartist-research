@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 10 h 54 : 565 cycles horaires et 481 quotidiens
+
+- 1 046 cycles et audits numérotés (+8 depuis 10 h 34), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- H+1 : [amplitudes relatives par place](../results/experiments/20261208_s3r_exotic_venuerelay/REPORT.md) 55,722 % (+0,008 point sur CUT, non établi) ; [rythme des quatre accents](../results/experiments/20261208_s3r_exotic_swinggaps/REPORT.md) 55,540 %, sous témoins ; [suffixes attestés](../results/experiments/20261208_s3r_exotic_suffixwitness/REPORT.md) 55,669 %.
+- [Mark–indice–spot à H+1](../results/experiments/20261208_s3r_exotic_stretchgap/REPORT.md) 53,859 % contre CUT 54,025 % sur 7 153 heures ; [à J+1](../results/experiments/20261208_s3r_d1_triplequote/REPORT.md) 52,104 % contre TWIN 56,209 % sur 240 jours. Qualification du cache 2021, pas de qualification 2020 ni de prix effectivement traité du perpétuel.
+- J+1 : [frontière au quatrième type](../results/experiments/20261208_s3r_d1_ordinalquota/REPORT.md) 53,885 % (coupe fixe 54,004 %), [décodeur à pondération](../results/experiments/20261208_s3r_d1_quotaloss/REPORT.md) 53,784 % sur le même token et [discordance volume–nombre](../results/experiments/20261208_s3r_d1_printtexture/REPORT.md) 52,099 % contre TWIN 53,896 % sur 1 451 jours.
+
 ## 8 décembre, 10 h 34 : 561 cycles horaires et 477 quotidiens
 
 - 1 038 cycles et audits numérotés (+8 depuis 10 h 13), pas 1 038 grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
