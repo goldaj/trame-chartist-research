@@ -1,0 +1,7 @@
+# H1-573 CARRYPREMARK
+
+[Protocole préalable](PROTOCOL.md), [mesures](metrics.json), [outil](../../../research/token_grammar/carrypremark_h1.py). Le différentiel de financement ETH–BTC est croisé avec les deux primes mark–indice et indice–spot BTCUSDT, connues une heure avant chacune des quatre échéances. Deux heures de garde après règlement. Rotation conjointe des primes, mêmes marges et même ordre relatif entre les deux séries de primes ; le témoin change leur appariement aux règlements. Les fixtures séparent les produits, vérifient également qu’un règlement manquant invalide la fenêtre et qu’une observation future est ignorée. Mark n'est pas prix effectivement traité.
+
+8 525 origines couvertes, 7 144 ajustées et **894** derniers règlements distincts en 2021. Rotation : 3 811 tokens et 188 décisions différents. Sur support commun, précision équilibrée **53,804 %**, rotation 53,608 %, marges 53,819 %, CUT **54,081 %**. Delta sur CUT −0,277 point, IC95 % par mois [−0,673 ; +0,169]. L’écart à la rotation +0,196 point n’est pas établi non plus. Sur 43 800 origines, **55,672 % contre 55,714 % CUT**. Brier sur support 0,247977 contre 0,247969. Aucun gain établi.
+
+Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.token_grammar.carrypremark_h1 exotic573/a`. Deux exécutions, agrégats et sorties privées identiques octet pour octet. Réserve fermée, aucun ordre.
