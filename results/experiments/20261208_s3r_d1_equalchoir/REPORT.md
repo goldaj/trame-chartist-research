@@ -1,0 +1,5 @@
+# D1-463 EQUALCHOIR — résultat exploratoire
+
+Même token que FORKCOST, décodeur modifié : la perte TRAIN donne le même poids total aux hausses et non-hausses. Le témoin uniforme reproduit **53,834 %** ; l'équilibrage donne **53,563 %**, témoin de poids tournés **53,469 %**, TWIN **54,521 %**. Neuf décisions changent face à l'uniforme, trente face aux poids tournés. Écart vs uniforme −0,271 point, IC95 [−0,602 ; +0,006]. Brier 0,247932 contre 0,247915 uniforme et 0,247736 TWIN. Aucun gain du décodeur testé.
+
+[Protocole préalable](PROTOCOL.md) · [Métriques](metrics.json) · [Code](../../../research/token_grammar/equalchoir_d1.py). Bitstamp BTC/USD, 1 826 origines et 1 706 ajustables, seuil et repli inchangés. Relecture : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python research/token_grammar/equalchoir_d1.py daily463/a` et dossier `b`, fichiers identiques. SHA-256 des prévisions privées `4c84b68338914d77b680b73cc5d748fb0aadfa611c8247cd676bd110998d8468`. Réserve 2022–26 fermée, aucun ordre.
