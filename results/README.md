@@ -916,6 +916,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [513 OCTAVESWITCH](experiments/20261208_s3r_exotic_octaveswitch/REPORT.md), préfixe choisissant la résolution : 55,626 %, aucun avantage sur fixe ni décalé.
 - [514 OILCOAST](experiments/20261208_s3r_exotic_oilcoast/REPORT.md), croisement Brent–WTI et corps/mèches : 55,567 %, sans avantage sur OHLC ou CUT.
 - [515 NEGATIONCLOSE](experiments/20261208_s3r_exotic_negationclose/REPORT.md), confirmation adaptative des oppositions : 55,589 %, sous les témoins et CUT.
+- [516 KURTOSISFOLD](experiments/20261208_s3r_exotic_kurtosisfold/REPORT.md), amplitude avant/après des paires : 55,657 %, aucun gain établi sur témoins ou CUT.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
