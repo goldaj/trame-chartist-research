@@ -1,0 +1,5 @@
+# H1-674 CUSHINGCOVERAGE — vérifier deux séquences comparables sans lire les prix
+
+Étendre H1-671 et D1-586 aux 22 annonces EIA WPSR consécutives du 15 avril au 24 juin 2020 et du 14 avril au 23 juin 2021 (11 par an d'après l'index officiel). Vérifier que le classeur de chaque édition contient la paire Cushing/national étiquetée à la semaine correspondante, à sa propre capacité, sans remplir les absences. Épingler octets et dates ; consigner ruptures de capacité entre deux premières éditions, ne pas transformer une transition de dénominateur en choc physique.
+
+Mesurer couverture théorique H1 pour 72 h consécutives à partir de la première heure UTC strictement après minuit NY suivant chaque parution, sans chevauchement ni cibles BTC lues. Compter heures et annonces distinctes, nombre après 720 origines TRAIN et 20 h d'embargo strict au début du mois. Pas de score à ce stade. Budget maximum 1 Mio par fichier, 22 fichiers ; réutiliser les anciens classeurs. Fixture heure NY été/hiver et vérification stocks nets / capacité = ratio. Deux replays exacts. Aucun marché ni réserve.
