@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 18 h 54 : 661 cycles horaires et 576 quotidiens
+
+- 1 237 cycles et audits numérotés (+8 depuis 18 h 34), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- [Anticipations d’inflation Fed NY](../results/experiments/20261208_s3r_exotic_expectationcontinuity/REPORT.md) : 24 premières parutions couvrent 2020 et 2021, mais 576 h / 42 j chronologiquement testables en 2021 seulement. [Les quatre tranches de mars 2020](../results/experiments/20261208_s3r_d1_expectationcrisis/REPORT.md) ont été publiées toutes ensemble en avril. Aucun fit.
+- H+1 : [décodeur à seize prototypes](../results/experiments/20261208_s3r_exotic_ferrydictionary/REPORT.md), 55,702 % ; [réserves de fractions](../results/experiments/20261208_s3r_exotic_dualabacus/REPORT.md), 55,601 % avec 37,28 % des barres qui émettent contre 19,38 % pour une réserve. Aucun gain sur CUT.
+- J+1 : [alphabet choisi par le mot précédent](../results/experiments/20261208_s3r_d1_dialectswitch/REPORT.md), 52,020 % contre 52,029 % sans rétroaction ; [majorité certaine à trois lettres](../results/experiments/20261208_s3r_d1_certaintyclause/REPORT.md), 51,970 % contre 53,258 % coupe fixe. Pas de dépassement de TWIN.
+
 ## 8 décembre, 18 h 34 : 657 cycles horaires et 572 quotidiens
 
 - 1 229 cycles et audits numérotés (+8 depuis 18 h 14), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
