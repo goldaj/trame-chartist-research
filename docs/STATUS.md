@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 15 h 33 : 621 cycles horaires et 536 quotidiens
+
+- 1 157 cycles et audits numérotés (+7 depuis 15 h 19). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- Macro : [24 communiqués d'époque PPI 2020–21](../results/experiments/20261208_s3r_d1_ppicrisislate/REPORT.md), mais [huit paires testables, toutes en 2021](../results/experiments/20261208_s3r_d1_ppisupport/REPORT.md) après minimum TRAIN et embargo. Étendre avant 2020 plutôt que baisser les garde-fous.
+- H+1 : [dialectes miroir](../results/experiments/20261208_s3r_exotic_mirrordialect/REPORT.md) 55,627 % ; [coût de raccord](../results/experiments/20261208_s3r_exotic_bridgecost/REPORT.md) actif dans 0,023 % des jonctions, zéro décision distincte du témoin.
+- J+1 : [scellement anticipé](../results/experiments/20261208_s3r_d1_sealclock/REPORT.md) 53,546 % contre 53,817 % pour le témoin ; aucun gain.
+
 ## 8 décembre, 15 h 19 : 618 cycles horaires et 532 quotidiens
 
 - 1 150 cycles et audits numérotés (+9 depuis 14 h 54), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
