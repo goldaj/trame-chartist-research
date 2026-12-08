@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 22 h 24 : 703 cycles horaires et 618 quotidiens
+
+- 1 321 cycles et audits numérotés (+8 depuis 22 h 04), pas un décompte de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- H+1 : [audit de l'ordre des extrêmes](../results/experiments/20261208_s3r_exotic_repairattribution/REPORT.md), 311 corrections nouvelles mais 325 dégradations ; un témoin aléatoire apparié atteint 60,256 % avec connaissance de la réponse, donc un plafond ne prouve aucun signal. [Horloge de volume](../results/experiments/20261208_s3r_exotic_extremavolclock/REPORT.md), 55,633 % contre 55,640 % temps. [Table jointe](../results/experiments/20261208_s3r_exotic_agreementtable/REPORT.md), 55,592 % contre 55,702 % additive. [Ouvertures de dérivés](../results/experiments/20261208_s3r_exotic_futuresgate/REPORT.md), trois horaires calendaires, aucun premier trade précisément attesté.
+- J+1 : [fret BTS](../results/experiments/20261208_s3r_d1_freightvintage/REPORT.md), trois révisions, et [six variations anciennes](../results/experiments/20261208_s3r_d1_freightarchive/REPORT.md), pas de backtest. [Retour après sortie](../results/experiments/20261208_s3r_d1_excursionclause/REPORT.md), 53,495 % contre 53,478 % à la sortie. [Stabilité des coutures](../results/experiments/20261208_s3r_d1_seamrobust/REPORT.md), 51,368 % contre 53,851 % phase 0 seule.
+
 ## 8 décembre, 22 h 04 : 699 cycles horaires et 614 quotidiens
 
 - 1 313 cycles et audits numérotés (+8 depuis 21 h 44), pas un décompte de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
