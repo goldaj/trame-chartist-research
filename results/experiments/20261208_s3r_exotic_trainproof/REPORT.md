@@ -1,0 +1,6 @@
+# H1-718 TRAINPROOF : 34 320 heures de validation interne possibles
+Sur 717 numéros, 529 archives à un chemin canonique : 506 datées (toutes 43 800 origines MONITOR), 23 sans `t`. 188 numéros n'ont pas d'archive au chemin vérifié ; aucune paire `t_train/pred_train` dans les 529. Cela ne prouve pas l'absence de fichiers à d'autres emplacements.
+
+Le corpus H1 épinglé fournit 43 831 heures cibles avant 2017 avec le contexte contigu demandé. Si l'on impose un an de cibles de fit, 47 plis internes permettent 34 320 prévisions hors pli (de février 2013 à décembre 2016, chronologie et 20 h d'embargo). Avec 4 380 et 720 cibles minimales, respectivement 38 736 et 42 408 heures sur 53 et 58 mois. Les heures ne sont pas indépendantes et la cadence du CSV ne qualifie pas les transactions ni la représentativité des données. Cet audit ouvre la possibilité de produire un catalogue hors pli de TRAIN ; il ne valide aucun modèle.
+
+[Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/trainproof_h1.py) · [Métriques](metrics.json). Deux exécutions identiques (1,99 et 0,89 s), aucune étiquette ni donnée de prix chargée dans l'audit. `PYTHONPATH=$PWD/deps:$PWD python research/token_grammar/trainproof_h1.py OUT`. Réserve fermée.
