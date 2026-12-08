@@ -1121,6 +1121,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [616 REPAIRLEDGER](experiments/20261208_s3r_exotic_repairledger/REPORT.md) : réparer les préfixes, 55,582 % contre 55,583 % marges et 55,714 % CUT.
 - [617 CLAIMINDUSTRYGAP](experiments/20261208_s3r_exotic_claimindustrygap/REPORT.md), six paires DOL–Fed de 2019, écart d'admissibilité de 25 à 145 heures, aucun modèle.
 - [618 REPRISEGAP](experiments/20261208_s3r_exotic_reprisegap/REPORT.md), retours effectifs vs somme des corps, 55,655 % contre 55,714 % CUT, une décision distincte du témoin.
+- [619 PPICRISISCLOCK](experiments/20261208_s3r_exotic_ppicrisisclock/REPORT.md), six éditions PPI du premier semestre 2020, décalage d'entrée −119 à +145 h contre G.17 et révision de décembre isolée.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
