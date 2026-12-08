@@ -610,6 +610,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [600 DOMINANCEPHRASE](experiments/20261208_s3r_d1_dominancephrase/REPORT.md) : corps dominants 53,326 %, rotation 53,385 %, marges 53,554 %, TWIN 54,521 %.
 - [601 TICREGIME](experiments/20261208_s3r_d1_ticregime/REPORT.md) : 144 dates, dont 84 avant 2017 ; lignes 5/8 privées, 10/13 officielles. Correction de libellé D1-599.
 - [602 IDENTITYSTOP](experiments/20261208_s3r_d1_identitystop/REPORT.md) : frontière au retour à l’identité 53,766 %, commutatif 52,970 %, TWIN 54,521 %, aucun gain établi.
+- [603 TICOFFSETS](experiments/20261208_s3r_d1_ticoffsets/REPORT.md) : 3/4 oppositions au total après agrégation privé + officiel ; ampleurs corrigées, aucun fit.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
