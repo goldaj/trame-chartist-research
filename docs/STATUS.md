@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 15 h 53 : 625 cycles horaires et 540 quotidiens
+
+- 1 165 cycles et audits numérotés (+8 depuis 15 h 33), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- [36 paires PPI–G.17 d'époque 2019–21](../results/experiments/20261208_s3r_exotic_ppirebound19/REPORT.md). [Fusion H+1](../results/experiments/20261208_s3r_exotic_ppifusionhour/REPORT.md) 53,687 % vs 53,464 % CUT et 54,036 % retardé sur 1 440 h. [Fusion J+1](../results/experiments/20261208_s3r_d1_ppifusion/REPORT.md) 50,711 % vs 58,058 % TWIN sur 114 j. [Audit commun](../results/experiments/20261208_s3r_d1_ppiconcord/REPORT.md) : une édition positive aux deux horizons sur 19, cinq négatives, aucune convergence établie.
+- Grammaires : [choix d'alphabet](../results/experiments/20261208_s3r_exotic_gapdialect/REPORT.md) 55,584 % H+1 ; [mot fermé au deuxième changement de signe](../results/experiments/20261208_s3r_d1_turnquota/REPORT.md) 53,503 % J+1 ; [franchissement de couloir](../results/experiments/20261208_s3r_d1_notchclock/REPORT.md) 52,436 % J+1. Aucun gain établi.
+
 ## 8 décembre, 15 h 33 : 621 cycles horaires et 536 quotidiens
 
 - 1 157 cycles et audits numérotés (+7 depuis 15 h 19). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
