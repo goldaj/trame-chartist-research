@@ -1,0 +1,5 @@
+# H1-650 JOBFLOWPILOTHOUR — premières éditions JOLTS à horloge constante
+
+Répliquer le contraste D1-563 à H+1. Embargo JOLTS +1 h, première heure pleine UTC strictement après, 72 origines strictement suivantes, première édition exclue. Sur 43 800 origines, plier par mois avec embargo de 20 h, min15 éditions entièrement couvertes et 720 h TRAIN. Veto avant fit si moins de 720 origines appariées ou moins de deux années. Mêmes heures et même âge d’annonce noté /72 ; marges communes efficacité et dernier signe des 16 corps H1 clos avec garde 1 h. Comparer les quatre taux originaux en log, l’édition précédente aux mêmes dates, marges prix/horloge seules, variante log-ratio (trois champs) et CUT sec. Repli exact CUT hors fenêtre. Mêmes critères précision équilibrée, Brier, corrections/dégradations, IC mensuel et stabilité annuelle.
+
+Comme à J+1, le témoin récent CES est absent à cause d’H1-648 ; conclure seulement sur les témoins mesurés. Pas d’utilisation de révisions ni recette de trading. Fixture de frontière/calendrier et de première valeur encore inconnue, deux replays exacts. Aucune réserve.
