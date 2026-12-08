@@ -1,0 +1,3 @@
+# D1-450 CREDITCLOCK
+
+Qualifier sans valeurs de marché ni modèle trois sources de crédit pour 2017–21 : indice de haut rendement ICE sur FRED (couverture et redistribution), Corporate Bond Market Distress Index NY Fed (date réelle de publication régulière et distinction entre exemple rétrospectif et instantané), Excess Bond Premium Board (date d'origine du service, révisions et horloge). Ne compter ni date associée à une valeur ni premier historique affiché comme première disponibilité. Établir uniquement un tableau source/horloge/limites et une route alternative s'il en existe une. Aucun contournement de droits ou achat ; réserve 2022–26 fermée et jamais d'ordres.
