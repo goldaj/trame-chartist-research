@@ -386,6 +386,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [376 AUCTIONYEAR](experiments/20261208_s3r_d1_auctionyear/REPORT.md) : 18 adjudications 2021, nominales et indexées, 18 ratios reproduits sans SOMA ; pas de score.
 - [377 BLOCKPARENT](experiments/20261208_s3r_d1_blockparent/REPORT.md) : parenté par pic horaire 53,173 %, par mouvement net 53,478 %, TWIN 54,521 %.
 - [378 VOLUMEESCAPE](experiments/20261208_s3r_d1_volumeescape/REPORT.md) : le coût pondéré change 36,05 % des multiplicités, direction 52,605 % contre TWIN 54,521 %.
+- [379 AUCTIONLADDER](experiments/20261208_s3r_d1_auctionladder/REPORT.md) : 246 adjudications nominales 2017–21 ; appariement simulé 61/62, âge médian 13–14 jours.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
