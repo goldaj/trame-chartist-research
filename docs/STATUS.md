@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 12 h 33 : 585 cycles horaires et 500 quotidiens
+
+- 1 085 cycles et audits numérotés (+8 depuis 12 h 13), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- H+1 : [découpe M1 gouvernée par une mèche H1](../results/experiments/20261208_s3r_exotic_wickdirective/REPORT.md), 55,694 %, découpage différent de son miroir mais sans gain. [Révisions emploi](../results/experiments/20261208_s3r_exotic_payrollcounter/REPORT.md), 55,718 % et 55,750 % avec deux gardes, sans avantage établi.
+- J+1 : [trajectoire des révisions emploi](../results/experiments/20261208_s3r_d1_payrollinertia/REPORT.md), 54,809 % et 54,885 % (32 éditions indépendantes au sens du comptage, pas deux cohortes indépendantes), écart non établi. [Audit de désaccords](../results/experiments/20261208_s3r_d1_disagreementparts/REPORT.md) : 73 corrections propres aux branches emploi/positions sur le panel, rétrospectives uniquement.
+
 ## 8 décembre, 12 h 13 : 581 cycles horaires et 496 quotidiens
 
 - 1 077 cycles et audits numérotés (+8 depuis 11 h 54), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
