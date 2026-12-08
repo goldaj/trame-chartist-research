@@ -1,0 +1,7 @@
+# H1-612 · AUCTIONPHASE
+
+Le calendrier des adjudications nominales américaines à 7 et 10 ans est croisé avec la forme horaire récente. Le seul statut ajouté est « réouverture » ou émission nouvelle. Aucun montant ni ratio de demande ; mince hypothèse d'information disponible à minuit UTC deux dates civiles plus tard, sans recourir à des heures de diffusion non prouvées. [Données officielles du Trésor](https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/) et [validation D1-379](../20261208_s3r_d1_auctionladder/REPORT.md). 41 594 heures ajustables couvrent 65 adjudications à 7 ans et 60 à 10 ans, pas 41 594 événements indépendants.
+
+**55,609 %** contre **55,714 % CUT** sur toutes les origines. Sur les mêmes 41 594 heures : 55,774 % vs 55,885 % CUT, 55,812 % additif, 55,771 % horloges seules, 55,770 % statut de l’adjudication antérieure. 561 décisions divergent du statut retardé, 423 contre horloges seules, sans gain établi ; le témoin retardé a le meilleur Brier. L’écart vs CUT sur support est −0,110 point, IC95 [−0,268 ; +0,053]. Le test ne conclut pas sur les proportions de demande qui ne sont pas entrées dans le modèle.
+
+Deux replays identiques et causalité passée ; prix et prédictions par cas privés. `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.token_grammar.auctionphase_h1 exotic612/a` après D1-379. Réserve fermée. [Protocole](PROTOCOL.md) · [Métriques](metrics.json) · [Code](../../../research/token_grammar/auctionphase_h1.py)
