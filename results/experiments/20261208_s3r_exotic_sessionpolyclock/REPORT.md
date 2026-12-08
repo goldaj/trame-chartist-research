@@ -1,0 +1,14 @@
+# H1-688 SESSIONPOLYCLOCK — la clôture ne désigne pas la même heure partout
+
+[Protocole](PROTOCOL.md) gelé avant l’audit (a9bcf9f6e9da71ca43322ac3696f41c07f4ffbf6). Le [calendrier NYSE publié le 4 décembre 2018](https://ir.theice.com/press/news-details/2018/NYSE-Group-Announces-2019-2020-and-2021-Holiday-and-Early-Closings-Calendar/default.aspx) fixe 13 h ET pour la séance actions principale lors des trois vendredis Thanksgiving étudiés. Les options éligibles et séances tardives sont distinctes et non jointes. Le 2 juillet 2020, le calendrier ne prévoit pas de fermeture anticipée actions (fermeture complète le lendemain) : 16 h ET est **inféré** de ce calendrier et de [l’horaire de séance principal](https://www.nyse.com/trade/hours-calendars), pas vérifié dans un flux de transactions.
+
+| Date | NYSE principal | Recommandation SIFMA | Première H1 NYSE / SIFMA (UTC) | Témoin 16 h ET (UTC) |
+|---|---:|---:|---:|---:|
+| 29 nov. 2019 | 13 h ET | [14 h ET](https://www.sifma.org/wp-content/uploads/2018/12/2019-Outlook-FINAL.pdf#page=46) | 19 h / 20 h | 22 h |
+| 2 juil. 2020 | 16 h ET (inféré) | [14 h ET](https://www.sifma.org/news/press-releases/sifma-recommends-an-early-market-close-on-july-2-and-a-full-market-close-on-july-3-in-the-u-s-in-observance-of-the-independence-day-holiday) | 21 h / 19 h | 21 h |
+| 27 nov. 2020 | 13 h ET | [14 h ET](https://www.sifma.org/wp-content/uploads/2019/12/2020-SIFMA-Outlook.pdf#page=48) | 19 h / 20 h | 22 h |
+| 26 nov. 2021 | 13 h ET | [14 h ET](https://www.sifma.org/news/press-releases/sifma-recommends-a-full-market-close-on-november-25-and-an-early-market-close-on-november-26-in-the-u-s-in-observance-of-the-thanksgiving-day-holiday) | 19 h / 20 h | 22 h |
+
+Horaires SIFMA corroborés par [l’archive](https://www.sifma.org/resources/general/us-holiday-archive), recommandations de négoce obligataire en USD, pas une fermeture contraignante ni un horaire de règlement. Les communiqués datent du 23 juin 2020 et du 15 novembre 2021 ; pour 2019/2020 Thanksgiving, les rapports annuels prévisionnels donnent le calendrier, mais l’instant exact de la première annonce n’a pas été vérifié. Les heures de la table sont des premières frontières de bougie strictement postérieures aux **horaires planifiés**, pas des heures de première réception de cours : pas de S&P 500 ou d’or joint ici.
+
+Thanksgiving : **une heure entre les deux horloges**, et fermeture actions trois heures avant le témoin fixe. En juillet l’ordre prévu s’inverse : les taux sont recommandés fermés deux heures avant les actions. Une grammaire peut donc garder deux états séparés, sans traiter la recommandation comme prix ni multiplier quatre séances en observations indépendantes. [Métriques](metrics.json), rejeu identique : `node research/token_grammar/sessionpolyclock_h1.mjs`. Aucun essai BTC, aucune réserve.
