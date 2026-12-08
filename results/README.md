@@ -934,6 +934,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [522 CAUSALPHASE](experiments/20261208_s3r_exotic_causalphase/REPORT.md), pic de volume choisissant la phase 3×5 : 55,656 %, aucun gain établi sur témoins ou CUT.
 - [523 EXCHANGEGAP](experiments/20261208_s3r_exotic_exchangegap/REPORT.md), correction de devise apprise : 55,680 %, écart quadratique +5,24 % au lieu de se réduire.
 - [524 RANKCLAUSE](experiments/20261208_s3r_exotic_rankclause/REPORT.md) : 55,611 % ; transitions de rang sans avantage établi.
+- [525 CROSSREF](experiments/20261208_s3r_exotic_crossref/REPORT.md) : 55,592 % ; les retours sur niveaux ne battent pas CUT.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
