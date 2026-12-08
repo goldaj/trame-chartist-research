@@ -1,0 +1,3 @@
+# D1-486 GASVINTAGE — qualification sans modèle
+
+Explorer le gaz physique (stockage hebdomadaire EIA, WNGSR), distinct de WTI/Brent et du WPSR pétrole. Trois éditions 2021 fixées avant consultation : semaine observée au 19 février (tempête), au 12 mars (changement DST proche) et au 19 novembre (Thanksgiving). Chercher pièces primaires datées, heure annoncée et révisions éventuelles, semaines de référence et variation US en Bcf. Comparer calendrier régulier et exception Thanksgiving ; à défaut de preuve d'heure utiliser un jour local complet après la date vérifiée, ne jamais joindre sur l'observation. Limiter à six petites pièces primaires, pas de labels, pas de fit, réserve fermée, aucun ordre.
