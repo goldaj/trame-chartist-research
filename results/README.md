@@ -842,6 +842,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [476 SLOOSCLOCK18](experiments/20261208_s3r_exotic_sloosclock18/REPORT.md), PDF d’avril daté 394 jours avant les pages, avec les mêmes 12 effectifs.
 - [477 SLOOSCLOCK17](experiments/20261208_s3r_exotic_sloosclock17/REPORT.md), quatre horaires de plus ; 19 bulletins datés et horodatés sur 2017–21.
 - [478 RECALLGLYPH](experiments/20261208_s3r_exotic_recallglyph/REPORT.md), l’âge du retour du glyphe corps–mèche vaut 55,55 %, sans amélioration.
+- [479 CREDITPULSE](experiments/20261208_s3r_exotic_creditpulse/REPORT.md), impulsion de crédit Fed sur 48h, 7 prédictions changées, aucun gain sur CUT.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
