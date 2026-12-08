@@ -798,6 +798,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [454 POLARLEARN](experiments/20261208_s3r_exotic_polarlearn/REPORT.md) : transfert hausse–baisse 55,533 %, même sens 55,757 % nominal, CUT 55,714 %.
 - [455 EIAHEDDATE](experiments/20261208_s3r_exotic_eiaheddate/REPORT.md) : quatre jeudis WPSR confirmés, pas d’heure historique dans les réponses HTTP.
 - [456 INTERLACE](experiments/20261208_s3r_exotic_interlace/REPORT.md) : paires intercalées 55,572 %, coupe contiguë 55,599 %, CUT 55,714 %.
+- [457 AGREEKERNEL](experiments/20261208_s3r_exotic_agreekernel/REPORT.md) : produits contemporains 55,549 %, additif 55,554 %, CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
