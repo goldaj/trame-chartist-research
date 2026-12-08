@@ -526,6 +526,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [516 FLOWSIDEECHO](experiments/20261208_s3r_d1_flowsideecho/REPORT.md) : écho ETH vers BTC sur 606 jours, 54,612 % contre TWIN 55,629 % sur support identique.
 - [517 INDUSTRIALMIX](experiments/20261208_s3r_d1_industrialmix/REPORT.md) : 60 dates G.17 recensées, quatre éditions qualifiées, deux inversions de signe après révision, pas de fit.
 - [518 PHASEINHERIT](experiments/20261208_s3r_d1_phaseinherit/REPORT.md) : le plus fort corps d'un jour dicte le découpage du suivant, 51,605 % sous TWIN et les témoins.
+- [519 FUSIONFOOTPRINT](experiments/20261208_s3r_d1_fusionfootprint/REPORT.md) : 9 décisions changées, aucune sur les 23 jours du terme triple ; pas de nouveau fit.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
