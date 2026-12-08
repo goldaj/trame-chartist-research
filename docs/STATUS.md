@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 20 h 44 : 683 cycles horaires et 598 quotidiens
+
+- 1 281 cycles et audits numérotés (+8 depuis 20 h 24), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- [Fusion des huit derniers candidats horaires](../results/experiments/20261208_s3r_exotic_repairceiling/REPORT.md) : 1 371 erreurs réparables distinctes, 58,850 % maximum rétrospectif dans ce lot ; moyenne 55,675 %, vote 55,697 %. [Rythme anticipé](../results/experiments/20261208_s3r_exotic_accentdebt/REPORT.md) 55,686 % et [régime D1 choisissant les coupes H1](../results/experiments/20261208_s3r_exotic_scalegear/REPORT.md) 55,705 %.
+- [Ordre des extrêmes observé en minutes](../results/experiments/20261208_s3r_exotic_extremabracket/REPORT.md) : 10 429 blocs ambigus, 55,638 % contre 55,648 % pour les champs OHLC simples. À J+1, [l'ordre intrabar potentiel](../results/experiments/20261208_s3r_d1_stackambiguity/REPORT.md) change le nombre de paires sur 1 823 des 1 826 fenêtres ; [coder la fourchette exacte](../results/experiments/20261208_s3r_d1_stackinterval/REPORT.md) donne 53,817 %, sous TWIN.
+- [Taux de financement ETH–BTC](../results/experiments/20261208_s3r_d1_carryloop/REPORT.md) : la trajectoire à deux taux donne 53,447 % contre TWIN 55,434 % sur les mêmes 610 jours.
+
 ## 8 décembre, 20 h 24 : 679 cycles horaires et 594 quotidiens
 
 - 1 273 cycles et audits numérotés (+12 depuis 19 h 54), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
