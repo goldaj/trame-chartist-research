@@ -1,5 +1,13 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 06 h 43 : 515 cycles horaires et 431 quotidiens
+
+- 946 cycles et audits numérotés. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [H+1 : le passé choisit la résolution](../results/experiments/20261208_s3r_exotic_octaveswitch/REPORT.md) : 55,626 % contre 55,631 % si le préfixe est retardé de 24 h, malgré des fréquences presque identiques de coupe (58,86 % et 58,81 % de blocs de deux heures). [Négation provisoire](../results/experiments/20261208_s3r_exotic_negationclose/REPORT.md) : 22,92 % de fragments ouverts et 55,589 %. [Polyrythme](../results/experiments/20261208_s3r_exotic_phaseweave/REPORT.md) : produits 55,645 %, additif 55,646 %.
+- [H+1 : retirer le pas minute extrême](../results/experiments/20261208_s3r_exotic_tapeshut/REPORT.md) fait changer le signe du canal ajouté dans 44,16 % des fenêtres sans améliorer CUT, inchangé dans le test. [Brent–WTI et corps/mèches](../results/experiments/20261208_s3r_exotic_oilcoast/REPORT.md) : 55,567 %, que le témoin prix seul dépasse.
+- [J+1 : activité du réseau Bitcoin](../results/experiments/20261208_s3r_d1_latticetone/REPORT.md) : 54,512 %, aucun gain établi face à TWIN. [Vote de 32 voisins](../results/experiments/20261208_s3r_d1_ballotage/REPORT.md) : 51,259 %. [Découpage au désaccord USD/EUR](../results/experiments/20261208_s3r_d1_crosstongue/REPORT.md) ferme une clause dans 17,1 % des fenêtres, direction 51,952 %. [Pentes entre échelles](../results/experiments/20261208_s3r_d1_lenspair/REPORT.md) : 53,987 % ; [concentration du nombre d'échanges](../results/experiments/20261208_s3r_d1_tapecrowd/REPORT.md) : 53,122 %, aucun gain sur le volume.
+- [Nouveau volet Banque du Canada](../results/experiments/20261208_s3r_d1_canadaclock/REPORT.md) : trois décisions et taux recoupés, dont une hors calendrier sans heure attestée ; garde locale explicite et aucun entraînement à ce stade.
+
 ## 8 décembre, 06 h 13 : 509 cycles horaires et 425 quotidiens
 
 - 934 cycles et audits numérotés. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
