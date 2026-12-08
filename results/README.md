@@ -420,6 +420,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [410 ECHOQUORUM](experiments/20261208_s3r_d1_echoquorum/REPORT.md), deux confirmations voisines avant clôture, 52,334 % contre 54,521 % TWIN.
 - [411 CREDITCROWD](experiments/20261208_s3r_d1_creditcrowd/REPORT.md), fusion crédit Fed et positions à levier ; 54,512 %, aucune décision changée par l’interaction.
 - [412 THERMOGRAPH](experiments/20261208_s3r_d1_thermograph/REPORT.md), diffusion des signes sur un graphe volume, 53,199 %, témoin décalé à 53,606 %.
+- [413 CLAUSEFORECAST](experiments/20261208_s3r_d1_clauseforecast/REPORT.md), symbole 48,03 % sous la majorité 48,41 %, direction 52,33 % sous TWIN.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
