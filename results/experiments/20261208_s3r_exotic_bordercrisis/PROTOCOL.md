@@ -1,0 +1,3 @@
+# H1-634 BORDERCRISIS — regarder les prix à la frontière avant 2021
+
+Vérifier six communiqués BLS MXP de janvier–juin 2020 (mois de référence décembre 2019 à mai 2020). Quatre taux mensuels non CVS (imports et hors carburant, exports et hors agriculture), heure d'embargo et garde stricte +1 h, comparer première heure et jour admissibles aux éditions PPI du même mois H1-619. Signaler le cas du changement d'heure, les signes opposés par type et les révisions d'une parution ultérieure, sans les attribuer à un premier mois. Source officielle publiée, pas estimation du consensus. Aucun ajustement, prix BTC ni ouverture de réserve. Deux replays exacts.
