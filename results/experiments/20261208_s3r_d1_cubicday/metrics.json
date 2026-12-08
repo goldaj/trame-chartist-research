@@ -1,0 +1,95 @@
+{
+  "adjustable": 1706,
+  "coverage": 1826,
+  "decisions_duration": {
+    "w32": 98,
+    "w4": 24
+  },
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "e526b41aa990e818a193bb40c3a62724eee096fcf8c625511401bb8706b2be4c",
+  "parameter_counts": {
+    "w32": 160,
+    "w4": 20
+  },
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.018038926279334486,
+          0.005576670989655516
+        ],
+        "delta": -0.006946681968313051,
+        "lower_corrected": -0.019851432442787448
+      },
+      "cross-ridge": {
+        "ci95": [
+          -0.009198046835870652,
+          0.00966425318828295
+        ],
+        "delta": 1.8101316688889924e-06,
+        "lower_corrected": -0.01073790331507288
+      },
+      "cross-w32_s5": {
+        "ci95": [
+          -0.009846881623305794,
+          0.011181850173755522
+        ],
+        "delta": 0.00025703869699478243,
+        "lower_corrected": -0.011561760137705471
+      },
+      "cross-w4_s5": {
+        "ci95": [
+          -0.015926507069942857,
+          0.0071338011585355505
+        ],
+        "delta": -0.00516732253770813,
+        "lower_corrected": -0.017684148620410355
+      },
+      "cross-w4_s60": {
+        "ci95": [
+          -0.01473360330592735,
+          0.008626933220999885
+        ],
+        "delta": -0.003555098597871953,
+        "lower_corrected": -0.016516762474168292
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5382589429555106,
+        "brier": 0.24789739375324207,
+        "changed_vs_reference": 167
+      },
+      "ridge": {
+        "ba": 0.5382571328238417,
+        "brier": 0.24776657913989145,
+        "changed_vs_reference": 108
+      },
+      "w32_s5": {
+        "ba": 0.5380019042585158,
+        "brier": 0.2477105786728407,
+        "changed_vs_reference": 75
+      },
+      "w4_s5": {
+        "ba": 0.5434262654932187,
+        "brier": 0.24774185831608894,
+        "changed_vs_reference": 7
+      },
+      "w4_s60": {
+        "ba": 0.5418140415533825,
+        "brier": 0.2477904105508298,
+        "changed_vs_reference": 31
+      }
+    }
+  },
+  "protocol": "899ee6ddeb4b834362ebe0e11a8e9a2b8ca752d8",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "token_code_sha256": "6037ce6a8f13b05ffb02ba89fb2392d0924b82bd1fb8f943bf7d68f0d9360ed0",
+  "total_steps_per_fold": 120
+}
