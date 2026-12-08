@@ -1,0 +1,3 @@
+# D1-514 · CLAIMARCHIVE
+
+Évaluer la couverture des annonces DOL hebdomadaires de chômage archives originales, extension de H1-597/H1-599 et D1-512, pas un fit. Chercher l’index ETA des PDFs annuels 2017–2021, inspecter pour chacun liens datés et structure. Tranche de validation fixée : première et dernière annonce de janvier, première et dernière de décembre 2019 et 2021 si l’index les expose. Vérifier dates en UTC, comparer chemin explicite et date de publication imprimée quand accessibles, et compter la couverture exacte de l’index sans déduire une réception. Instruments de dons, PUA et pages révisées ne remplacent pas une annonce manquante. Sans téléchargement lourd ni réserve ; noter si l’index échoue et n’interpoler aucun chiffre.
