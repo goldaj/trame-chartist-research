@@ -1,0 +1,7 @@
+# H1-574 GRAYBOOST
+
+[Protocole préalable](PROTOCOL.md), [mesures](metrics.json), [outil](../../../research/token_grammar/grayboost_h1.py). Les onze champs de [GRAYCYCLE](../20261208_s3r_exotic_graycycle/REPORT.md) sont inchangés. Quatre arbres à un seuil se succèdent pour corriger le résidu TRAIN ; le témoin utilise les mêmes quartiles avec des corrections choisies et estimées en parallèle. Avant toute lecture du corpus, la fixture a révélé que deux quartiles numériques pouvaient scinder exactement les mêmes lignes : on conserve le seuil inférieur par champ dans ce cas. Le test vérifie l’effet de la correction séquentielle et ignore les labels TEST.
+
+43 800 origines, 43 056 ajustées. **1 983** décisions diffèrent du Ridge à champs identiques, **923** du témoin parallèle et **525** du modèle à ordre tourné. Précision équilibrée **55,588 %**, corrections parallèles 55,537 %, Ridge **55,629 %**, boost tourné 55,635 %, CUT **55,714 %**. Delta sur CUT −0,126 point, IC95 % par mois [−0,318 ; +0,082]. Le décodeur plus flexible ne donne pas de gain directionnel établi. Brier 0,245604, mieux que parallèle 0,245717 mais moins bien que Ridge 0,245592.
+
+Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.token_grammar.grayboost_h1 exotic574/a`. Deux exécutions, agrégats et sorties privées identiques octet pour octet. Réserve fermée, aucun ordre.
