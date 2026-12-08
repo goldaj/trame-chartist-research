@@ -1129,6 +1129,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [620 MIRRORDIALECT](experiments/20261208_s3r_exotic_mirrordialect/REPORT.md), partage des coefficients entre figures miroir, 55,627 % contre 55,631 % témoin et 55,714 % CUT.
 - [621 BRIDGECOST](experiments/20261208_s3r_exotic_bridgecost/REPORT.md), distance entre plages disjointes non nulle à 30 jonctions sur 129 168 ; zéro décision distincte du témoin.
 - [622 PPIPRECRISIS](experiments/20261208_s3r_exotic_ppiprecrisis/REPORT.md), six nouvelles paires 2019, dont trois embargos PPI–chômage simultanés, sans modèle.
+- [623 PPIREBOUND19](experiments/20261208_s3r_exotic_ppirebound19/REPORT.md), PPI 2019 complet : 36 paires sur 2019–21, cinq embargos simultanés parmi douze DOL 2019 vérifiés.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
