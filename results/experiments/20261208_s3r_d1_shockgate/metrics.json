@@ -1,0 +1,81 @@
+{
+  "archive_sha256": "b71bdc1aca47b71c59792ffd71c62cdb10f298e94dc0317919f8e2375c2b409c",
+  "effects": {
+    "base": {
+      "corrected": 0,
+      "harmed": 0
+    },
+    "cross": {
+      "corrected": 3,
+      "harmed": 2
+    },
+    "stale": {
+      "corrected": 5,
+      "harmed": 4
+    },
+    "uniform": {
+      "corrected": 11,
+      "harmed": 7
+    }
+  },
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "0706611735de08770cb0d6eea353143226d907a5f1318af0d78eab512e2611a7",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.00151672189632511,
+          0.0028233572537626726
+        ],
+        "delta": 0.0005931198102017143,
+        "lower_corrected": -0.001548575019170188
+      },
+      "cross-stale": {
+        "ci95": [
+          -0.0027276000063535337,
+          0.0031420465076144695
+        ],
+        "delta": 8.447281121903849e-05,
+        "lower_corrected": -0.0031326223096972325
+      },
+      "cross-uniform": {
+        "ci95": [
+          -0.005445762115530941,
+          0.0020107154919198253
+        ],
+        "delta": -0.001610413808166955,
+        "lower_corrected": -0.005900829798525776
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5457987447340253,
+        "brier": 0.2477417755637161,
+        "changed_vs_reference": 5
+      },
+      "stale": {
+        "ba": 0.5457142719228063,
+        "brier": 0.24773642650247482,
+        "changed_vs_reference": 9
+      },
+      "uniform": {
+        "ba": 0.5474091585421923,
+        "brier": 0.24778173370941334,
+        "changed_vs_reference": 18
+      }
+    }
+  },
+  "protocol": "b1d7222c7daa95ba5d8c155b68827e8eafea787d",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "routed": {
+    "cross": 450,
+    "stale": 450,
+    "uniform": 1581
+  }
+}
