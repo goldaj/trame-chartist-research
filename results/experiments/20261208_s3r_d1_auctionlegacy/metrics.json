@@ -1,0 +1,60 @@
+{
+  "cycle": "D1-374",
+  "fit": false,
+  "implementation_sha256": "1617472a26de8ecd47eb9de78cfbbdecda1b8c1fbf969a1bd3bb18ea499fe8e2",
+  "original_pdfs_sha256": {
+    "2021-11-09": "fd56bfe89feca37deb58961410ff4b1a58e403132f87a6608a37def608ec2962",
+    "2021-12-08": "abec0e92c0ea369fc6d308ba7bd1adda0abd5a897de7693c04e510ed00805b8c"
+  },
+  "protocol": "3659910160f046be8771afb4fb7483f6162ebabc",
+  "publication_hour_verified": false,
+  "requests": {
+    "legacy": {
+      "endpoint": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query",
+      "filter": "cusip:eq:91282CDJ7,auction_date:in:(2021-11-09,2021-12-08)",
+      "http": 200,
+      "matched_events": [
+        {
+          "auction_date": "2021-11-09",
+          "bid_to_cover_matches_pdf": true,
+          "competitive_clock_fields": {
+            "closing_time_comp": "01:00 PM",
+            "closing_time_noncomp": "12:00 PM"
+          },
+          "result_xml_candidates": [
+            "R_20211109_1.xml"
+          ]
+        },
+        {
+          "auction_date": "2021-12-08",
+          "bid_to_cover_matches_pdf": true,
+          "competitive_clock_fields": {
+            "closing_time_comp": "01:00 PM",
+            "closing_time_noncomp": "12:00 PM"
+          },
+          "result_xml_candidates": [
+            "R_20211208_2.xml"
+          ]
+        }
+      ],
+      "row_count": 2,
+      "schema_clock_fields": [
+        "closing_time_comp",
+        "closing_time_noncomp"
+      ],
+      "sha256": "6164e1c4f4235dd5be92a6a063157d7b07700cff8e9c730dc66971e3512523be"
+    },
+    "updated_2021": {
+      "endpoint": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/treasury_securities_auctions_v2",
+      "filter": "cusip:eq:91282CDJ7,record_date:gte:2021-01-01,record_date:lte:2021-12-31",
+      "http": 200,
+      "matched_events": [],
+      "row_count": 0,
+      "schema_clock_fields": [
+        "comp_auction_close_time",
+        "noncomp_auction_close_time"
+      ],
+      "sha256": "b13aeb684d3a396faba8e6af5c39f090abee95a15d35654642fa0aa913340eb2"
+    }
+  }
+}
