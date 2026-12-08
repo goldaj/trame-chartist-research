@@ -1,0 +1,9 @@
+# H1-552 ORTHOSUPPORT — audit, pas de nouveau modèle
+
+Sept candidats récents, un bras principal chacun, changent au moins une décision de CUT sur **1 486 heures**. Seulement **90 heures (6,1 %)** sont absentes des désaccords du panel H1-520 à treize candidats. Parmi ces 90 : **40 corrections possibles et 50 dégradations possibles**, selon les cibles observées. Sur les 1 486 bascules possibles, **1 438 (96,8 %)** se trouvent à un point de probabilité ou moins du seuil CUT ; seulement deux au-delà de trois points. Les 90 heures nouvelles relèvent des trois bandes dans les proportions 74, 14 et 2.
+
+Le plafond d'un **oracle rétrospectif qui connaît la réponse** augmente de **60,070 % à 60,161 %**, pas un résultat prédictif. Le test Binance sur le flux ajoute deux bascules nouvelles, dont une bonne ; le recodage réversible en ajoute 48, dont 23 bonnes. Cela mesure les décisions effectivement produites par ces décodeurs, pas toute l'information contenue dans les entrées. Ce dernier contraste illustre pourquoi un champ neuf peut être corrélé aux corrections existantes, tandis qu’une géométrie neuve peut changer des décisions sans ajouter de donnée.
+
+Conséquence : dans les nouveaux essais, publier le soutien incrémental et le changement de scores probabilistes à couverture égale avant de juger la complémentarité. Ne pas sélectionner sur les labels de cet audit ni retoucher les grammaires pour maximiser artificiellement les désaccords.
+
+[Protocole préalable](PROTOCOL.md) · [Métriques](metrics.json) · [Code](../../../research/token_grammar/orthosupport_h1.py). 43 800 origines appariées, archives d’entrée privées épinglées. Relecture : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python research/token_grammar/orthosupport_h1.py exotic552/a` et dossier `b`, fichiers identiques. Réserve fermée ; aucun ordre.
