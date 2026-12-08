@@ -1,0 +1,90 @@
+{
+  "active_days": 529,
+  "active_days_lag": 529,
+  "active_event_count": 8,
+  "adjustable": 1706,
+  "cache_sha256": "f0e64eccc88eece11b1399e142f4c74a4cde56891ccdbb2de742266673f83e35",
+  "coverage": 1826,
+  "decisions_vs_additive": 31,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "6dc24992233c0111cdfafb0711eb526bf6619e736e93722fd20df2a2190d4115",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-additive": {
+        "ci95": [
+          -0.01121231396613244,
+          0.001453367725020065
+        ],
+        "delta": -0.004577822990844416,
+        "lower_corrected": -0.012440951291871847
+      },
+      "cross-base": {
+        "ci95": [
+          -0.03514189298304097,
+          0.002194967076964555
+        ],
+        "delta": -0.01576081644178806,
+        "lower_corrected": -0.038307847670148866
+      },
+      "cross-lag": {
+        "ci95": [
+          -0.014557876552905141,
+          0.01069031415635551
+        ],
+        "delta": -0.0013606156378482837,
+        "lower_corrected": -0.01655778961697517
+      },
+      "cross-macro": {
+        "ci95": [
+          -0.02138260301186979,
+          0.012312364616747161
+        ],
+        "delta": -0.004744958481613271,
+        "lower_corrected": -0.024317712711234445
+      },
+      "cross-price": {
+        "ci95": [
+          -0.017582217440105262,
+          0.010532124010221727
+        ],
+        "delta": -0.002877505976451533,
+        "lower_corrected": -0.020224776979756685
+      }
+    },
+    "scores": {
+      "additive": {
+        "ba": 0.53402263147288,
+        "brier": 0.24818133391627106,
+        "changed_vs_reference": 212
+      },
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5294448084820356,
+        "brier": 0.24831643599218722,
+        "changed_vs_reference": 213
+      },
+      "lag": {
+        "ba": 0.5308054241198839,
+        "brier": 0.24821541052674076,
+        "changed_vs_reference": 242
+      },
+      "macro": {
+        "ba": 0.5341897669636488,
+        "brier": 0.24790077353292295,
+        "changed_vs_reference": 93
+      },
+      "price": {
+        "ba": 0.5323223144584871,
+        "brier": 0.24803208149659653,
+        "changed_vs_reference": 176
+      }
+    }
+  },
+  "protocol": "eba58f448f99df295d184b8197e4de32194404db",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b"
+}
