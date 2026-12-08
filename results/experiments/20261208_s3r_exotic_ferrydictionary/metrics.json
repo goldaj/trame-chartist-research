@@ -1,0 +1,76 @@
+{
+  "adjustable": 43056,
+  "changed_vs_flat": 105,
+  "coverage": 43800,
+  "different_chronology": 43056,
+  "different_words": 43056,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "c25aabb2249692b4856aa055fbb38a5f982404b6ce5528bedef17dae7dec2478",
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0008255560870010948,
+          0.0005516381705459142
+        ],
+        "delta": -0.0001256185151055078,
+        "lower_corrected": -0.00093231143590463
+      },
+      "cross-flat": {
+        "ci95": [
+          -0.00010069434160320245,
+          0.0009588338141483048
+        ],
+        "delta": 0.00042711567993314326,
+        "lower_corrected": -0.0001655128701477604
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.00026684967487437263,
+          0.0006686441526794781
+        ],
+        "delta": 0.00018406562741402066,
+        "lower_corrected": -0.0003447480314591828
+      },
+      "cross-swapped": {
+        "ci95": [
+          -0.00017598183970773119,
+          0.0005645771015800159
+        ],
+        "delta": 0.00019044034816029232,
+        "lower_corrected": -0.00021467742537703698
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.557017105946517,
+        "brier": 0.2456381610651934,
+        "changed_vs_reference": 256
+      },
+      "flat": {
+        "ba": 0.5565899902665838,
+        "brier": 0.24563395541583902,
+        "changed_vs_reference": 271
+      },
+      "margins": {
+        "ba": 0.556833040319103,
+        "brier": 0.24563514512035672,
+        "changed_vs_reference": 216
+      },
+      "swapped": {
+        "ba": 0.5568266655983567,
+        "brier": 0.2456379273475204,
+        "changed_vs_reference": 242
+      }
+    }
+  },
+  "protocol": "a13a3cd0c0b9c374058ef0976282c2ba32929174",
+  "prototype_count": 16,
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381"
+}
