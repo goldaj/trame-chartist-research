@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 00 h 25 : 727 cycles horaires et 642 quotidiens
+
+- 1 369 cycles et audits numérotés (+8 depuis 00 h 05). Les références de direction restent CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- H+1 : [décomposition Brier](../results/experiments/20261209_s3r_exotic_priorpartition/REPORT.md) et [AUROC locale](../results/experiments/20261209_s3r_exotic_rankpartition/REPORT.md) isolent un contraste entre correction de fréquence et discrimination horaire. La [correction causale](../results/experiments/20261209_s3r_exotic_priorshift/REPORT.md) donne un Brier descriptivement meilleur (0,245437 vs 0,245642), mais direction 55,693 %. [FIMA](../results/experiments/20261209_s3r_exotic_fimaclock/REPORT.md) : quatre horloges et deux éditions H.4.1.
+- J+1 : [analogues ordonnés](../results/experiments/20261209_s3r_d1_fuzzymemory/REPORT.md) 54,742 %, +0,221 point non établi, [témoins du même âge](../results/experiments/20261209_s3r_d1_fuzzymatched/REPORT.md) 54,004 % et 53,530 %. [Transfert de lexique entre places](../results/experiments/20261209_s3r_d1_venuelexicon/REPORT.md) 53,138 % contre TWIN apparié 54,124 % ; [choix du canal par préfixe](../results/experiments/20261209_s3r_d1_switchear/REPORT.md) 52,927 %.
+
 ## 9 décembre, 00 h 05 : 723 cycles horaires et 638 quotidiens
 
 - 1 361 cycles et audits numérotés (+8 depuis 23 h 45). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
