@@ -1,0 +1,11 @@
+# D1-591 RAILGATE : le calendrier réglementaire ne date pas la première mise en ligne
+
+Après [RAILROTATION](../20261208_s3r_d1_railrotation/REPORT.md), la congestion ferroviaire chez les opérateurs et au passage de Chicago pourrait compléter les volumes de l'AAR. Mais les sources n'ont pas la même horloge.
+
+- L'[index STB](https://www.stb.gov/reports-data/rail-service-data/) référence des rapports et fichiers datés du 7, du 14 et du 21 avril 2021, dans des tableaux par opérateur, avec une série PDF et XLSX. L'index de recherche a livré les six libellés, mais la lecture directe de la page a expiré et n'a pas permis de résoudre les liens individuels ni d'attribuer formellement la paire à Chicago. Un intitulé ne prouve ni le premier dépôt ni une publication le même jour.
+- Le [texte initial, § 1250.1 et 1250.2](https://public-inspection.federalregister.gov/2016-29131.pdf#page=51) fixe le mercredi à 17 h Eastern comme échéance de déclaration et prévoit que les données soient rendues publiques par le STB. Ce ne sont pas un horodatage ni une garantie de mise en ligne à cette heure. Les [avis STB](https://www.stb.gov/reports-data/rail-service-data/) documentent aussi des corrections rétrospectives, donc un classeur consolidé actuel n'est pas une copie prouvée du premier état.
+- La [vue EP 724 du portail STB](https://opendata.stb.gov/explore/assets/ep724-public-data/view/?ct=col&vt=chart) est accessible ; son indexation expose début et fin de période, y compris les versions analytiques. Aucun champ reconnu de première mise à disposition dans le schéma visible. Cela ne démontre pas son absence dans tout le système.
+
+Trois dates d'index, **zéro origine J+1 qualifiée** pour un test événementiel sur ces rapports. Prochaine preuve utile : fichier d'époque individuel attribué, et capture de première diffusion ou période conservatrice bornée dont le vintage initial est vérifiable. En attendant ne pas mélanger le signal avec des volumes AAR réputés contemporains.
+
+[Protocole avant analyse](PROTOCOL.md), [mesures](metrics.json), [outil de contrôle des libellés et champs](../../../research/token_grammar/railgate_d1.mjs). Le parseur est rejoué deux fois sur les textes indexés, et reconnaît un champ explicite sur une fixture. Il ne valide pas l'absence de champs non visibles. Aucun fit, prix ou accès aux réserves.
