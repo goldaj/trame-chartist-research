@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 05 h 43 : 503 cycles horaires et 419 quotidiens
+
+- 922 cycles et audits numérotés. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- Au [500e cycle horaire](../results/experiments/20261208_s3r_exotic_frontier500/REPORT.md), l'audit de onze candidats donne +0,004 point au maximum, inférieur à 9 294 des 9 999 maxima simulés ou égal. [Six champs équivalent aux huit de SEAMWORD](../results/experiments/20261208_s3r_exotic_seampenalty/REPORT.md) une fois la pénalité adaptée ; les deux champs supplémentaires ne contiennent aucune information nouvelle.
+- Grammaires : [courbures multi-échelles](../results/experiments/20261208_s3r_exotic_bendkin/REPORT.md) 55,554 % et [transport corps–mèches](../results/experiments/20261208_s3r_exotic_wickferry/REPORT.md) 55,497 % à H+1. À J+1, [regrouper les rotations](../results/experiments/20261208_s3r_d1_necklace/REPORT.md) réduit les formes inédites de 176 à 11 ; [le décodeur hiérarchique](../results/experiments/20261208_s3r_d1_necklex/REPORT.md) rattache 165 mots inédits sur 176, sans gain de direction.
+- Macro et marchés : [positions CFTC × financement](../results/experiments/20261208_s3r_exotic_crowdcarry/REPORT.md) 55,696 % à H+1, une décision changée par le produit ; [CFTC × ETH/BTC](../results/experiments/20261208_s3r_d1_rotationcrowd/REPORT.md) 54,114 % à J+1, zéro décision changée. [Cinq communiqués BLS de décembre](../results/experiments/20261208_s3r_d1_payhours/REPORT.md) : +0,220 % de salaire horaire mais −0,071 % de produit hebdomadaire en 2018. Aucun modèle sur ce lot.
+
 ## 8 décembre, 05 h 13 : 497 cycles horaires et 413 quotidiens
 
 - 910 cycles et audits numérotés. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
