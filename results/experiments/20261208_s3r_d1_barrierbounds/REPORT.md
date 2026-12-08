@@ -1,0 +1,7 @@
+# D1-567 BARRIERBOUNDS — représenter l’ordre inconnu ne rehausse pas la direction
+
+Une heure peut dépasser les deux bords d’un couloir sans évoquer l’ordre dans lequel elle les a dépassés. Pour la grammaire qui émet au plus un symbole par bord par heure, on calcule les bornes exactes de nombre d’alternances plutôt que d’imposer un ordre. Sur 1 706 fenêtres ajustables, **205 (12,0 %)** ont plus d’un nombre d’alternances possible et **28** plusieurs signes terminaux possibles. L’écart maximal est de six alternances dans cette grammaire. Le test ne borne pas le nombre de touches de la vraie trajectoire intrahoraire.
+
+Sur **1 826 jours**, **52,580 %** de précision équilibrée contre **52,766 %** haut puis bas, **52,690 %** bas puis haut, **51,953 %** marges seules et **54,521 %** TWIN. Écart face à TWIN −1,941 point (IC95 mensuel [−3,431 ; −0,372]). Face à l’ordre haut puis bas, 21 décisions changent ; le Brier est comparable à TWIN (0,247711 vs 0,247736) et moins bon que le témoin bas puis haut. Pas d’amélioration attribuable au traitement de l’ambiguïté.
+
+[Protocole préalable](PROTOCOL.md), [métriques](metrics.json), [outil](../../../research/token_grammar/barrierbounds_d1.py). Deux replays exacts (métriques et prédictions privées) par `PYTHONPATH=$PWD/deps:$PWD:$PWD/research/token_grammar OPENBLAS_NUM_THREADS=1 python -m research.token_grammar.barrierbounds_d1 daily567/a`. Vérification exhaustive des **1 024** motifs de cinq barres et de leurs analyses, test futur. Réserve fermée.
