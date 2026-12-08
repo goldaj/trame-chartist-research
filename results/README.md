@@ -543,6 +543,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [533 CLAIMINDUSTRYSAME](experiments/20261208_s3r_d1_claimindustrysame/REPORT.md) : deux collisions J+1 séquentielles en H+1 parmi six paires 2019, aucun modèle.
 - [534 SEALCLOCK](experiments/20261208_s3r_d1_sealclock/REPORT.md) : lettre irréversible à 3 h, 53,546 % contre 53,817 % témoin et 54,521 % TWIN.
 - [535 PPICRISISLATE](experiments/20261208_s3r_d1_ppicrisislate/REPORT.md) : 12 paires PPI–production 2020 complètes, 5 signes opposés et aucune collision quotidienne, sans modèle.
+- [536 PPISUPPORT](experiments/20261208_s3r_d1_ppisupport/REPORT.md) : sur 24 paires, 8 éditions / 48 jours testables tous en 2021, aucun ajustement.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
