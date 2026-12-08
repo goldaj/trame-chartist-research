@@ -1,0 +1,6 @@
+# D1-512 · CLAIMSVINTAGERULE
+Le DOL annonce le passage à des facteurs saisonniers additifs dans l'[édition du 3 septembre 2020](https://www.dol.gov/newsroom/releases/eta/eta20200903#page=1). Le [tableau paru le 8 juillet 2021](https://www.dol.gov/newsroom/releases/eta/eta20210708#page=6) porte sur les mêmes semaines mais ne peut pas être utilisé comme source de prévision en 2020.
+- Semaine au 22 août : −13,32 % de niveau entre l'[annonce du 27 août](https://www.dol.gov/newsroom/releases/eta/eta20200827) et le tableau ultérieur, direction baisse dans les deux.
+- Semaine au 29 août : −130 000 dans la première édition, +3 000 dans le tableau ultérieur, malgré seulement −0,68 % de différence de niveau.
+- Semaine au 5 septembre : [variation nulle annoncée](https://www.dol.gov/newsroom/releases/eta/eta20200910#page=1), puis +6 000 dans le tableau de juillet.
+Le premier écart de niveau et les deux changements de signe/catégorie satisfont le test de fuite de millésime. Les révisions déjà annoncées la semaine suivante (+5 000 et +3 000) sont distinctes des données de juillet. Ne pas attribuer toute différence à la seule méthodologie. Aucune mesure sur BTC. [Protocole](PROTOCOL.md), [preuves et empreintes](metrics.json), deux replays exacts. Réserve fermée.
