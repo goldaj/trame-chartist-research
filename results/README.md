@@ -1071,6 +1071,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [591 RECALLBALANCE](experiments/20261208_s3r_exotic_recallbalance/REPORT.md) : équilibrage TRAIN, une décision changée contre Ridge, 55,680 %.
 - [592 TRACENORMAL](experiments/20261208_s3r_exotic_tracenormal/REPORT.md) : permutation autorisée dans 49 fenêtres, 55,628 %, une décision face aux marges.
 - [593 QUOTETURNOVER](experiments/20261208_s3r_exotic_quoteturnover/REPORT.md) : frontière entre accords de primes, 53,901 % face à CUT 54,025 % sur même support.
+- [594 ATTENTIONHOURCLOCK](experiments/20261208_s3r_exotic_attentionhourclock/REPORT.md) : Wikimedia nomme la fin d’heure, trois métadonnées injoignables, aucun fit.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
