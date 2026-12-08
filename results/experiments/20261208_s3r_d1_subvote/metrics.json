@@ -1,0 +1,69 @@
+{
+  "adjustable": 1706,
+  "changed_vs_margins": 151,
+  "changed_vs_rotation": 290,
+  "coverage": 1826,
+  "different_words": 1441,
+  "fixtures": {
+    "root_order_differs": 4842,
+    "root_vs_flat_differs": 3348,
+    "words": 19683
+  },
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "553fd9ba5910c9373c29dc41f047241789e86a6d3d797c7cd898d093e935ba20",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.04114007763468746,
+          -0.005260926689872152
+        ],
+        "delta": -0.02313710299287175,
+        "lower_corrected": -0.04245893071511544
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.02207452378172788,
+          0.006552538965702396
+        ],
+        "delta": -0.007457139098964727,
+        "lower_corrected": -0.02323388422330178
+      },
+      "cross-rotate": {
+        "ci95": [
+          -0.03227037720239852,
+          0.0016288465553406504
+        ],
+        "delta": -0.015343882780700091,
+        "lower_corrected": -0.033432746558791845
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5220685219309519,
+        "brier": 0.24805377589834965,
+        "changed_vs_reference": 196
+      },
+      "margins": {
+        "ba": 0.5295256610299166,
+        "brier": 0.24794778394264225,
+        "changed_vs_reference": 173
+      },
+      "rotate": {
+        "ba": 0.537412404711652,
+        "brier": 0.2471865775148956,
+        "changed_vs_reference": 320
+      }
+    }
+  },
+  "protocol": "89783ed5cc27e8c7ee354153a47668c4ff3a4c3f",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "root_differs_vs_flat": 308,
+  "root_differs_vs_transpose": 443
+}
