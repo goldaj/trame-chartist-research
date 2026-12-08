@@ -1273,6 +1273,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [692 FLOWDIVOT](experiments/20261208_s3r_exotic_flowdivot/REPORT.md) : ponctuation flux–prix 56,156 % sur support, CUT 56,143 %, +0,013 point non établi.
 - [693 ASIAPOLICYETF](experiments/20261208_s3r_exotic_asiapolicyetf/REPORT.md) : même plafond BOJ en 2020/21, mandat et éligibilité différents ; pas de score.
 - [694 BOJREALIZED](experiments/20261208_s3r_exotic_bojrealized/REPORT.md) : achats −20,74 % d’un mois à l’autre, régime opérationnel 13 jours après annonce ; 0 h quotidienne qualifiée.
+- [695 ADAPTALIGN](experiments/20261208_s3r_exotic_adaptalign/REPORT.md) : alignement horaire des phrases 55,6587 %, sans heure 55,6580 %, CUT 55,7143 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
