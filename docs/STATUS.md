@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 02 h 42 : 467 cycles horaires et 383 quotidiens
+
+- 850 cycles et audits numérotés. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- Macro : [246 adjudications classées](../results/experiments/20261208_s3r_d1_auctionfixed/REPORT.md). Une fois les deux ans à taux variable exclus, seulement 2 dates à deux/sept ans coïncident (18 sans filtre) ; 57/62 événements à dix ans ont une comparaison décalée de deux et sept ans. [Un couple de résultats XML](../results/experiments/20261208_s3r_exotic_auctionpairone/REPORT.md) est à 90 minutes d’écart, pas de fusion horaire avec fuseau non établi.
+- H+1 : [écarts d’ouverture](../results/experiments/20261208_s3r_exotic_gaprepair/REPORT.md) 55,470 % ; [transfert entre semaine et week-end](../results/experiments/20261208_s3r_exotic_weektransfer/REPORT.md) 55,593 %. [Modèle de transitions](../results/experiments/20261208_s3r_exotic_grammarduel/REPORT.md) 55,699 %, 39 décisions changées. Aucun gain établi.
+- J+1 : [vote horaire pondéré](../results/experiments/20261208_s3r_d1_hourskill/REPORT.md) 54,809 % contre 54,860 % à poids égaux ; [audit](../results/experiments/20261208_s3r_d1_clockaudit/REPORT.md) : trois décisions diffèrent, une corrigée, deux dégradées. [Crédits de volume](../results/experiments/20261208_s3r_d1_volumevoucher/REPORT.md) 53,894 %, pas mieux que le témoin permuté de façon établie.
+
 ## 8 décembre, 02 h 12 : 461 cycles horaires et 377 quotidiens
 
 - 838 cycles et audits numérotés. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
