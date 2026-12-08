@@ -1,0 +1,7 @@
+# D1-580 ANTIPODE — emprunter la correction du chemin inverse
+
+Mutualiser les exemples d’un mot et de son inverse, avec signe opposé, donne **54,266 %**, contre **52,200 %** pour le dictionnaire exact, **53,463 %** pour le partage de même signe, **53,673 %** pour Ridge et **54,521 % TWIN**. Le gain sur dictionnaire exact est +2,066 points, IC mensuel [+0,588 ; +3,608] (borne corrigée +0,452). Il ne prouve pas l’utilité face à TWIN (−0,255 point, IC [−2,033 ; +1,694]), ni même un avantage établi du signe opposé face au partage simple. Le Brier vaut 0,247569 contre 0,247736 TWIN, sans en déduire une amélioration confirmée.
+
+Les 81 mots forment 45 classes, dont 9 invariantes par changement d’ordre et de signe. Ces mots auto-antipodaux représentent 456/1 706 fenêtres ajustées ; leur correction directionnelle est nulle par construction. Aucun mot inédit n’apparaît après maturité d’un pli : le gain face au dictionnaire exact vient donc de la contrainte et du partage, pas de la couverture d’un nouveau vocabulaire. 283 décisions changent face au dictionnaire exact et 471 face au partage de même signe.
+
+Deux replays CPU exacts : `PYTHONPATH=$PWD/deps:$PWD:$PWD/research/token_grammar OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python research/token_grammar/antipode_d1.py daily580/a`. [Protocole](PROTOCOL.md), [métriques](metrics.json), [outil](../../../research/token_grammar/antipode_d1.py). Réserve fermée.
