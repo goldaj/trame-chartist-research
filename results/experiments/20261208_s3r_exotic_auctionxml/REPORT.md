@@ -1,0 +1,7 @@
+# H1-459 · AUCTIONXML : les résultats déclarent une heure distincte de la clôture
+
+Les deux résultats originaux de TreasuryDirect, [9 novembre 2021](https://www.treasurydirect.gov/xml/R_20211109_1.xml) et [8 décembre 2021](https://www.treasurydirect.gov/xml/R_20211208_2.xml), portent tous deux `ReleaseTime=13:02` et `CompetitiveClosingTime=13:00`. Date, CUSIP et ratio concordent avec [les PDF et l’ancienne API](../20261208_s3r_d1_auctionlegacy/REPORT.md). L’en-tête HTTP Last-Modified date de 2026 pour les deux fichiers : il ne date pas la diffusion initiale.
+
+La [chronologie officielle](https://www.treasurydirect.gov/research-center/timeline/auctions/) distingue la publication du dépôt des soumissions et décrit l’envoi XML au serveur de la Fed. La [documentation du Trésor](https://www.treasurydirect.gov/research-center/history-of-marketable-securities/auctions/auctions-indepth/) donne la clôture usuelle en heure de l’Est ; les deux XML ne portent cependant ni fuseau ni décalage explicite pour `ReleaseTime`. Cela rend l’heure de l’Est plausible, pas qualifiée directement pour ce champ. La jointure UTC reste bloquée ; aucun score BTC.
+
+[Protocole](PROTOCOL.md), [code](../../../research/s3r_exotic/auctionxml_h1_459.py), [empreintes et agrégats](metrics.json). Deux répliques identiques. `python research/s3r_exotic/auctionxml_h1_459.py` nécessite les réponses D1-374 et les XML en cache ; `--fetch` relance uniquement les deux GET XML.
