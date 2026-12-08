@@ -1,0 +1,9 @@
+# D1-596 STACKAMBIGUITY : les deux ordres intrabar fixes ne bornent pas cette grammaire
+
+Un corps ouvre un motif, une mèche peut fermer le sommet compatible. Quand les deux sont issus d'une même bougie H1, leur ordre n'est pas observé dans OHLC. On explore les deux conventions pour chaque barre, sans supposer que tous leurs enchaînements seraient physiquement réalisés. À pile de signes identique, la suite produira la même évolution relative : conserver seulement le minimum et le maximum déjà atteint suffit.
+
+Sur **1 826 fenêtres**, le nombre final de paires varie avec la convention dans **1 823 cas (99,84 %)**. La fourchette médiane couvre cinq paires, et peut en couvrir onze. Dans 1 707 fenêtres (93,48 %), les deux conventions uniformes du test précédent ratent au moins une des bornes ; dans 275 cas elles s'accordent même sur le nombre de paires alors que d'autres conventions en produisent un autre. La recherche a jusqu'à 321 états de pile distincts sur une fenêtre (médiane des maxima : 24).
+
+Ce résultat n'invalide pas les scores de [D1-595](../20261208_s3r_d1_typedstack/REPORT.md), qui étaient des tests de conventions déterministes. Il interdit de considérer ces conventions comme un encadrement du déroulement réel. Une représentation à bornes explicites peut tester une hypothèse robuste sans feindre d'observer l'ordre ; pour reconstruire une chronologie il faudrait une source plus fine et la qualifier.
+
+[Protocole avant analyse](PROTOCOL.md), [métriques](metrics.json), [outil](../../../research/token_grammar/stackambiguity_d1.py). Rejeu : régénérer `daily595/a`, puis `python research/token_grammar/stackambiguity_d1.py` avec dépendances projet et BLAS mono-thread. Les 6 561 mots synthétiques de 4 barres concordent avec énumération indépendante, futur altéré stable ; deux replays exacts. L'archive privée n'est lue que pour ses horodatages. Aucun ajustement, score, label ni accès aux réserves ou marchés.
