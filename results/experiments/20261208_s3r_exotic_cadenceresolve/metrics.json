@@ -1,0 +1,78 @@
+{
+  "adjustable": 43056,
+  "body_cedes": 23637,
+  "changed_vs_rotate": 456,
+  "changed_vs_timing": 348,
+  "closed": 43042,
+  "closed_rotate": 43051,
+  "coverage": 43800,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "0fe4ae68b249ad14e018ce2366c7c78099530e639661ef201b2113ccd2c636d2",
+  "opened": 43056,
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.002108269237969096,
+          0.0006740795864187682
+        ],
+        "delta": -0.0007679357948309207,
+        "lower_corrected": -0.002328864503802752
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.00041852419902806414,
+          0.0012592994307045898
+        ],
+        "delta": 0.0004125539814952006,
+        "lower_corrected": -0.0005519964760791792
+      },
+      "cross-rotate": {
+        "ci95": [
+          -3.846115440790387e-05,
+          0.0012479628426108
+        ],
+        "delta": 0.0005940697206108236,
+        "lower_corrected": -0.00011535343781408358
+      },
+      "cross-timing": {
+        "ci95": [
+          -0.00022967650691952112,
+          0.001492867961993482
+        ],
+        "delta": 0.000591519832312426,
+        "lower_corrected": -0.0003707032328733109
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5563747886667916,
+        "brier": 0.24558194520636212,
+        "changed_vs_reference": 996
+      },
+      "margins": {
+        "ba": 0.5559622346852964,
+        "brier": 0.24558052781485656,
+        "changed_vs_reference": 932
+      },
+      "rotate": {
+        "ba": 0.5557807189461808,
+        "brier": 0.24558928294794555,
+        "changed_vs_reference": 1016
+      },
+      "timing": {
+        "ba": 0.5557832688344791,
+        "brier": 0.24557914034757589,
+        "changed_vs_reference": 936
+      }
+    }
+  },
+  "protocol": "d1b3107b293c77737aeb644009e9f4135069e149",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381"
+}
