@@ -1,0 +1,123 @@
+{
+  "adjustable": 1706,
+  "changed_from_cross": {
+    "base": 297,
+    "margins": 217,
+    "shift": 221,
+    "unconditional": 156
+  },
+  "coverage": 1826,
+  "descriptive_encoding": {
+    "cross": {
+      "bits": 1.6117872192063576,
+      "map_accuracy": 0.42579408543263964,
+      "suffix_symbols": 7304
+    },
+    "shift": {
+      "bits": 1.6356797260926688,
+      "map_accuracy": 0.4141566265060241,
+      "suffix_symbols": 7304
+    },
+    "unconditional": {
+      "bits": 1.5088296843072049,
+      "map_accuracy": 0.4293537787513691,
+      "suffix_symbols": 7304
+    }
+  },
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "90b9905f27f22fcab0950d3beb7dacea033eb58215d4ec573d8f5811de98462e",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.023975097861790775,
+          0.009762423474414918
+        ],
+        "delta": -0.007457139098964727,
+        "lower_corrected": -0.025252362982647707
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.013145249678497586,
+          0.017666181565223003
+        ],
+        "delta": 0.001779359430605032,
+        "lower_corrected": -0.014588942080263923
+      },
+      "cross-shift": {
+        "ci95": [
+          -0.016665075442577473,
+          0.016760019885976925
+        ],
+        "delta": -0.00025884882866378245,
+        "lower_corrected": -0.018840706669902924
+      },
+      "cross-unconditional": {
+        "ci95": [
+          -0.012912280165766368,
+          0.015507599835437928
+        ],
+        "delta": 0.0006757824897516418,
+        "lower_corrected": -0.015304144506344057
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5377484858248589,
+        "brier": 0.2472539278948659,
+        "changed_vs_reference": 297
+      },
+      "margins": {
+        "ba": 0.5359691263942539,
+        "brier": 0.24777218816731794,
+        "changed_vs_reference": 158
+      },
+      "shift": {
+        "ba": 0.5380073346535227,
+        "brier": 0.24781352990528585,
+        "changed_vs_reference": 242
+      },
+      "unconditional": {
+        "ba": 0.5370727033351073,
+        "brier": 0.2473621716699068,
+        "changed_vs_reference": 275
+      }
+    }
+  },
+  "protocol": "c9950bbd49f70250591735eb29dafaebdcf126b8",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "repairs_harms": {
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      142,
+      155
+    ],
+    "margins": [
+      71,
+      87
+    ],
+    "shift": [
+      116,
+      126
+    ],
+    "unconditional": [
+      131,
+      144
+    ]
+  },
+  "width": {
+    "cross": 10,
+    "margins": 8,
+    "shift": 10,
+    "unconditional": 10
+  }
+}
