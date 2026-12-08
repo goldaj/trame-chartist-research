@@ -1,0 +1,77 @@
+{
+  "adjustable": 1706,
+  "coverage": 1826,
+  "decisions_vs_margins": 64,
+  "decisions_vs_one": 17,
+  "decisions_vs_rotate": 42,
+  "differing_word_vs_rotate": 1333,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "35f163bbd604ac54ec0f61c4df7cc287d8e84c6334afd4fdae5c2d03480422b9",
+  "nontrivial_second_step": 1392,
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.02139017751483362,
+          4.677009613035111e-05
+        ],
+        "delta": -0.010593493904079931,
+        "lower_corrected": -0.022539571431423766
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.009894335491367725,
+          0.007598632212551523
+        ],
+        "delta": -0.0011017668091843902,
+        "lower_corrected": -0.011215962097057837
+      },
+      "cross-one": {
+        "ci95": [
+          -0.004973602579966823,
+          0.004739324900433716
+        ],
+        "delta": 0.0002552285653257824,
+        "lower_corrected": -0.005580896236634223
+      },
+      "cross-rotate": {
+        "ci95": [
+          -0.009706633718160548,
+          0.002863060465078817
+        ],
+        "delta": -0.0033053004275530595,
+        "lower_corrected": -0.01048533587687486
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5346121310197437,
+        "brier": 0.24790230981797465,
+        "changed_vs_reference": 113
+      },
+      "margins": {
+        "ba": 0.5357138978289281,
+        "brier": 0.24787026578997,
+        "changed_vs_reference": 87
+      },
+      "one": {
+        "ba": 0.5343569024544179,
+        "brier": 0.2479194019073258,
+        "changed_vs_reference": 116
+      },
+      "rotate": {
+        "ba": 0.5379174314472968,
+        "brier": 0.2479264352621128,
+        "changed_vs_reference": 109
+      }
+    }
+  },
+  "protocol": "60f407580d40c24bee79b815f29257d4075be850",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b"
+}
