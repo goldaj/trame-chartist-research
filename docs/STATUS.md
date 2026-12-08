@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 14 h 14 : 605 cycles horaires et 520 quotidiens
+
+- 1 125 cycles et audits numérotés (+8 depuis 13 h 54), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- H+1 : [pondération des cas difficiles](../results/experiments/20261208_s3r_exotic_groupstress/REPORT.md), 55,689 %, et [registre à sept états](../results/experiments/20261208_s3r_exotic_affineglyph/REPORT.md), 55,628 %, sans gain établi. [Heures G.17](../results/experiments/20261208_s3r_exotic_industryclock/REPORT.md) et [lot de crise](../results/experiments/20261208_s3r_exotic_industrycrisis/REPORT.md) : 24 communiqués 2020–21 vérifiés.
+- J+1 : [découpage hérité du jour passé](../results/experiments/20261208_s3r_d1_phaseinherit/REPORT.md), 51,605 %. [Audit de fusion](../results/experiments/20261208_s3r_d1_fusionfootprint/REPORT.md) : aucune des neuf décisions modifiées n’est sur les 23 jours du terme triple, trois sont hors de tout terme actif. [G.17 2019](../results/experiments/20261208_s3r_d1_industrynormal/REPORT.md) : 12 communiqués de plus, 36/60 qualifiés, pas de fit.
+
 ## 8 décembre, 13 h 54 : 601 cycles horaires et 516 quotidiens
 
 - 1 117 cycles et audits numérotés (+8 depuis 13 h 34), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
