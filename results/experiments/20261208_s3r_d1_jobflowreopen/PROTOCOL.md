@@ -1,0 +1,3 @@
+# D1-561 JOBFLOWREOPEN — six premières parutions JOLTS 2021
+
+Qualifier janvier–juin 2021, mêmes quatre taux CVS, embargos et appariement CES du mois d’observation avec filtres H1/D1 conservateurs. Décompter les 30 mois d’observation contigus, les réimpressions du mois antérieur, et étudier si une hausse du ratio des taux démissions/licenciements vient plutôt de la hausse du premier ou de la baisse du deuxième, sans assimiler révision à information passée. Distinguer une première parution en année civile 2021 de la date d’observation. Ne pas traiter les six communiqués seuls comme un backtest ; aucun prix, modèle ni réserve. Deux replays exacts.
