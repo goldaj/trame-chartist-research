@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 09 h 13 : 545 cycles horaires et 461 quotidiens
+
+- 1 006 cycles et audits numérotés (+6 depuis 09 h 00). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [H+1 : flux initiateur Binance par demi-heure](../results/experiments/20261208_s3r_exotic_flowhalves/REPORT.md). 3 586 heures réconciliées au cent-millionième de BTC ; le signe de variation entre les moitiés diffère de celui du flux net de l'heure dans 50 % des cas. Pas de score prédictif ; prochain contrôle à support commun et avec garde horaire. [Atténuation du mouvement](../results/experiments/20261208_s3r_exotic_attenuate/REPORT.md) : 55,728 %, sous la rotation et les marges. [Horloge de difficulté](../results/experiments/20261208_s3r_exotic_retargetclock/REPORT.md) : quatre frontières, datations divergentes ; aucun fit.
+- [J+1 : coût d’édition vers une rupture unique](../results/experiments/20261208_s3r_d1_forkcost/REPORT.md) : 53,834 %, devant le témoin tourné mais sous marges et TWIN. [Mèches opposées](../results/experiments/20261208_s3r_d1_wickseesaw/REPORT.md) : 54,258 %, un champ redondant. [Écarts à une pente causale](../results/experiments/20261208_s3r_d1_driftstitch/REPORT.md) : 52,368 %.
+
 ## 8 décembre, 09 h 00 : 542 cycles horaires et 458 quotidiens
 
 - 1 000 cycles et audits numérotés (+6 depuis 08 h 43), pas 1 000 grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
