@@ -1315,6 +1315,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [713 INTERVALTENSE](experiments/20261208_s3r_exotic_intervaltense/REPORT.md) : inclusion 55,656 %, largeur seule 55,728 % nominal, CUT 55,714 %.
 - [714 VOLUMELEDGE](experiments/20261208_s3r_exotic_volumeledge/REPORT.md) : volume des clôtures proches des bords 55,657 %, fréquence simple 55,571 %, CUT 55,714 %.
 - [715 GRIDCARRY](experiments/20261208_s3r_exotic_gridcarry/REPORT.md) : franchissements ordonnés 55,682 %, permutés 55,704 %, CUT 55,714 %.
+- [716 ROUNDTRIPSTABILITY](experiments/20261208_s3r_exotic_roundtripstability/REPORT.md) : fragilité d'arrondi 55,680 %, proximité 55,701 %, CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
