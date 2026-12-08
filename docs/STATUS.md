@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 23 h 30 : 716 cycles horaires et 630 quotidiens
+
+- 1 346 cycles et audits numérotés (+9 depuis 23 h 04), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- H+1 : [stable à l'arrondi](../results/experiments/20261208_s3r_exotic_roundtripstability/REPORT.md) 55,680 %, témoin de proximité 55,701 %. [Franchissements en grille](../results/experiments/20261208_s3r_exotic_gridcarry/REPORT.md) 55,682 %, contrôle permuté 55,704 %. [Volumes près des bords](../results/experiments/20261208_s3r_exotic_volumeledge/REPORT.md) 55,657 %.
+- J+1 : [transfert de syntaxe](../results/experiments/20261208_s3r_d1_transferlex/REPORT.md) 48,04 % sur les symboles contre 46,63 % aux fréquences, mais 52,826 % direction ; [inflation tronquée](../results/experiments/20261208_s3r_d1_trimmedpulse/REPORT.md), deux tirages Dallas datés sans heure, aucun fit.
+- Les [trois pistes méta](../research/token_grammar/META_LAB_20261208.md) tournent en alternance dans les deux recherches existantes, sans remplacer les autres familles.
+
 ## 8 décembre, 23 h 04 : 711 cycles horaires et 626 quotidiens
 
 - 1 337 cycles et audits numérotés (+8 depuis 22 h 44), pas un décompte de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
