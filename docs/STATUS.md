@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 18 h 34 : 657 cycles horaires et 572 quotidiens
+
+- 1 229 cycles et audits numérotés (+8 depuis 18 h 14), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- [Onze premières valeurs CES corroborées](../results/experiments/20261208_s3r_d1_ceshousehold/REPORT.md), deux années de [support rétabli](../results/experiments/20261208_s3r_exotic_cesrestoredsupport/REPORT.md). La fusion ne bat pas prix+horloge : [H+1](../results/experiments/20261208_s3r_exotic_jobflowces/REPORT.md) 52,935 % contre 53,220 % sur 1 368 h ; [J+1](../results/experiments/20261208_s3r_d1_jobflowces/REPORT.md) 53,996 % contre 55,435 % sur 114 j. Les effectifs exacts et les taux arrondis donnent les mêmes décisions ici.
+- H+1 : [attachement des silences](../results/experiments/20261208_s3r_exotic_heldrest/REPORT.md), 55,596 % ; [appariement prix-volume](../results/experiments/20261208_s3r_exotic_accentsync/REPORT.md), 55,624 %, 284 décisions changent selon la priorité mais aucune règle ne dépasse CUT.
+- J+1 : [regroupement du vote](../results/experiments/20261208_s3r_d1_subvote/REPORT.md), 52,207 % contre 53,741 % entrelacé ; [retracement exact](../results/experiments/20261208_s3r_d1_walkback/REPORT.md), 53,071 %, sous TWIN.
+
 ## 8 décembre, 18 h 14 : 653 cycles horaires et 568 quotidiens
 
 - 1 221 cycles et audits numérotés (+8 depuis 17 h 53), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
