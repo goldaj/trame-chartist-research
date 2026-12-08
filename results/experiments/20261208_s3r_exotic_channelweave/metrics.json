@@ -1,0 +1,79 @@
+{
+  "adjustable": 43056,
+  "coverage": 43800,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "9a62855fa7a13ee303c0819d783dca928315675769d9fbafbbfafc9ee2a61ee2",
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.003072317354616605,
+          -0.0010187443436052328
+        ],
+        "delta": -0.0020574698123221324,
+        "lower_corrected": -0.003206478235387414
+      },
+      "cross-body_gate": {
+        "ci95": [
+          -0.0008913408048615041,
+          0.001284457551536854
+        ],
+        "delta": 0.0002297632982304343,
+        "lower_corrected": -0.001043840455999674
+      },
+      "cross-fixed": {
+        "ci95": [
+          -0.0021525053046945798,
+          0.00041740687895783923
+        ],
+        "delta": -0.0008986540865332238,
+        "lower_corrected": -0.002314048128832133
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.0011782961000925518,
+          0.0006205756700226928
+        ],
+        "delta": -0.0002532496057130462,
+        "lower_corrected": -0.001362286822301563
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "body_gate": {
+        "ba": 0.5548554913510699,
+        "brier": 0.2456589607311907,
+        "changed_vs_reference": 980
+      },
+      "cross": {
+        "ba": 0.5550852546493004,
+        "brier": 0.24564700025008246,
+        "changed_vs_reference": 962
+      },
+      "fixed": {
+        "ba": 0.5559839087358336,
+        "brier": 0.2455828692900799,
+        "changed_vs_reference": 1054
+      },
+      "margins": {
+        "ba": 0.5553385042550134,
+        "brier": 0.24565365159364022,
+        "changed_vs_reference": 875
+      }
+    }
+  },
+  "protocol": "124f536e146693da5632ed75bb637ba0e4eb2269",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "terminal_sign_changed_vs_body_gate_pct": 21.25836120401338,
+  "wick_channel_pct": {
+    "body_gate": 40.216665505388335,
+    "feedback": 43.291440217391305,
+    "fixed": 50.0
+  },
+  "window_any_sign_changed_vs_body_gate_pct": 92.05453363062058
+}
