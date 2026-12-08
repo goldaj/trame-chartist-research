@@ -1,0 +1,98 @@
+{
+  "adjustable": 1706,
+  "coverage": 1826,
+  "different_interactions_vs_lag": 1651,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "538888b75eec4ba38edcf08e5f736a8a598cd440978c071db5803074fa3c6266",
+  "mean_signed_products": {
+    "current": [
+      0.04337631887456037,
+      -0.004249706916764361,
+      0.03238569753810082
+    ],
+    "lag": [
+      -0.03238569753810082,
+      -0.011430246189917937,
+      -0.03150644783118406
+    ],
+    "product_margins": [
+      0.005275498241500586,
+      0.0014287807737397421,
+      0.0025644783118405627
+    ]
+  },
+  "network": {
+    "bytes": 294562,
+    "expected": 2555,
+    "query": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=BlkCnt%2CTxCnt%2CFeeTotNtv&frequency=1d&start_time=2015-01-01&end_time=2021-12-29&page_size=10000",
+    "rows": 2555,
+    "sha256": "d0f9aee7dd93223712a6800768f82b4eed24b716adcce0ac00421b47f4742d43",
+    "valid": 2555
+  },
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.01492126351739793,
+          0.014885670563247001
+        ],
+        "delta": -8.447281121892747e-05,
+        "lower_corrected": -0.016941747314496075
+      },
+      "cross-lag": {
+        "ci95": [
+          -0.01139722497147518,
+          0.020948832002711748
+        ],
+        "delta": 0.004748578744951271,
+        "lower_corrected": -0.013499114315087175
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.0056709859546858945,
+          0.016695181401401766
+        ],
+        "delta": 0.005679589800028806,
+        "lower_corrected": -0.00725213542692441
+      },
+      "cross-product_margins": {
+        "ci95": [
+          -0.004632986777571485,
+          0.017618038203635663
+        ],
+        "delta": 0.0066968837979941576,
+        "lower_corrected": -0.005730748146327932
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5451211521126047,
+        "brier": 0.2477058003475574,
+        "changed_vs_reference": 186
+      },
+      "lag": {
+        "ba": 0.5403725733676534,
+        "brier": 0.24767727165166947,
+        "changed_vs_reference": 164
+      },
+      "margins": {
+        "ba": 0.5394415623125759,
+        "brier": 0.2476815585940113,
+        "changed_vs_reference": 137
+      },
+      "product_margins": {
+        "ba": 0.5384242683146105,
+        "brier": 0.24769215746569342,
+        "changed_vs_reference": 139
+      }
+    }
+  },
+  "protocol": "2339f6a170ff3a6f45d15262f41f36e108239ffd",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b"
+}
