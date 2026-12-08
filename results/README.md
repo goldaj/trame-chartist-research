@@ -445,6 +445,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [435 HOLLOWWORD](experiments/20261208_s3r_d1_hollowword/REPORT.md), mots non contigus et délais de silence : 52,970 %, sous TWIN et le témoin tourné.
 - [436 FLIPFIRST](experiments/20261208_s3r_d1_flipfirst/REPORT.md), bascule à quota apparié : 51,555 %, plafond théorique 69,463 % sur le support ajustable.
 - [437 NEWSUPPORT](experiments/20261208_s3r_d1_newsupport/REPORT.md), nouveaux désaccords : plafond descriptif 77,938 %, routeur causal 53,550 %.
+- [438 SHEARWEIGHT](experiments/20261208_s3r_d1_shearweight/REPORT.md), lacet corps–mèches : 52,919 %, aucun gain établi sur témoins ou TWIN.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
