@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 04 h 13 : 485 cycles horaires et 401 quotidiens
+
+- 886 cycles et audits numérotés. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- J+1 : [dix variantes récentes](../results/experiments/20261208_s3r_d1_frontier400/REPORT.md) contredisent au moins une fois TWIN sur 40,03 % des jours ; 325 corrections possibles et 406 dégradations après coup. [Sélecteur causal à dix modèles](../results/experiments/20261208_s3r_d1_frontiergate/REPORT.md) : 146 corrections, 172 dégradations, 52,953 %, vote majoritaire 54,080 %. [Repli de table conjointe](../results/experiments/20261208_s3r_d1_caseback/REPORT.md) 51,978 %, tables séparées 54,622 % nominal.
+- H+1 : [désaccord entre deux modèles](../results/experiments/20261208_s3r_exotic_replaygate/REPORT.md) rare (1,08 %), pas assez d'exemples dans les sept derniers jours pour choisir. [Visibilité avec mèches](../results/experiments/20261208_s3r_exotic_wickbridge/REPORT.md) modifie 99,64 % des graphes, score 55,461 %.
+- Sources : [PDF et tableaux Fed 2021](../results/experiments/20261208_s3r_d1_sloosvintage21/REPORT.md) concordent sur 48 effectifs ; juillet est recoupé sans modifier les pilotes antérieurs. [Rangs Binance/Bitstamp](../results/experiments/20261208_s3r_exotic_venuerank/REPORT.md) proches mais sans gain établi ; [mots de désaccord à J+1](../results/experiments/20261208_s3r_d1_venueclause/REPORT.md) à 53,630 %.
+
 ## 8 décembre, 03 h 43 : 479 cycles horaires et 395 quotidiens
 
 - 874 cycles et audits numérotés. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
