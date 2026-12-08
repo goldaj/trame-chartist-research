@@ -1,0 +1,3 @@
+# H1-472 · SLOOSCLOCK21 : trancher la discordance de juillet sur le document de diffusion
+
+Lire les quatre PDF officiels déjà liés par les synthèses 2021 et enregistrés en D1-387 (au plus quatre petits GET, maximum 2 Mio chacun). Vérifier sur la première page titre d’édition, date, mention de diffusion déclarée et zone explicite. Comparer séparément à la date du tableau et à celle du résumé ; signaler un éventuel jour de révision sans en inférer la cause. Pour ET convertir via America/New_York et proposer la première heure UTC pleine strictement postérieure, sans jointure. Aucun ajustement, prix BTC, ordre ou réserve ; empreintes, états et deux relectures des mêmes captures.
