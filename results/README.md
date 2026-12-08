@@ -966,6 +966,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [538 TYPEINHERIT](experiments/20261208_s3r_exotic_typeinherit/REPORT.md) : 55,686 % ; transmettre le type fort ne bat pas le parent voisin.
 - [539 PRINTMETRE](experiments/20261208_s3r_exotic_printmetre/REPORT.md) : 55,724 % ; borne face à CUT inclut zéro, volume 55,740 % nominal.
 - [540 RESTCADENCE](experiments/20261208_s3r_exotic_restcadence/REPORT.md) : 55,697 % ; la durée du silence ne change aucune décision.
+- [541 LATENTCLAUSE](experiments/20261208_s3r_exotic_latentclause/REPORT.md) : type mieux prédit, direction 55,657 % sans gain.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
