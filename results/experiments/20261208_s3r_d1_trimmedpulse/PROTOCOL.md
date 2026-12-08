@@ -1,0 +1,3 @@
+# D1-629 TRIMMEDPULSE — PCE global et inflation tronquée de Dallas
+
+Trois mois fixés avant collecte : avril 2020, avril 2021, octobre 2021. Retrouver par source primaire la version d'époque de la publication Dallas Fed Trimmed Mean PCE et l'heure/date du PCE BEA, distinguer variation mensuelle annualisée de 12 mois. Documenter direction/tranche de l'écart et horloge du canal de Dallas ; ne pas affecter l'heure du BEA au calcul Dallas sans preuve. Si les données d'époque n'apparaissent que dans un commentaire Dallas postérieur, conserver son propre retard sans l'appeler première édition. À D1, premier minuit UTC strictement après l'annonce quand l'heure est attestée, sinon J+2 depuis date US. Pas de score, de données BTC, réserve 2022–26, ordres ni rentabilité.
