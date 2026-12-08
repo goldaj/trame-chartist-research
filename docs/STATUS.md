@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 14 h 54 : 613 cycles horaires et 528 quotidiens
+
+- 1 141 cycles et audits numérotés (+8 depuis 14 h 34), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- H+1 : [signes déplacés à graphe fixe](../results/experiments/20261208_s3r_exotic_relaywitness/REPORT.md) 55,643 %, sans gain établi ; [taille et nombre des échanges](../results/experiments/20261208_s3r_exotic_printtexture/REPORT.md) 55,730 %, écart +0,015 point non établi ; [horloges du Trésor 7/10 ans](../results/experiments/20261208_s3r_exotic_auctionphase/REPORT.md) 55,609 %.
+- J+1 : [43 annonces G.17 alignées aux deux horizons](../results/experiments/20261208_s3r_d1_industryconcord/REPORT.md) sans convergence établie ; [analogues pondérés](../results/experiments/20261208_s3r_d1_metricmemory/REPORT.md) 52,972 %, [horloge placebo](../results/experiments/20261208_s3r_d1_syntheticmonth/REPORT.md) 53,131 %, [calendrier du Trésor choisissant la coupe](../results/experiments/20261208_s3r_d1_auctiongrammar/REPORT.md) 53,919 % : aucune ne dépasse TWIN.
+
 ## 8 décembre, 14 h 34 : 609 cycles horaires et 524 quotidiens
 
 - 1 133 cycles et audits numérotés (+8 depuis 14 h 14), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
