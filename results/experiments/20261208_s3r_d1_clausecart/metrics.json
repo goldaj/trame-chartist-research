@@ -1,0 +1,133 @@
+{
+  "adjustable": 1706,
+  "changes": {
+    "base": {
+      "degrades": 188,
+      "repairs": 153
+    },
+    "early": {
+      "degrades": 155,
+      "repairs": 133
+    },
+    "recent": {
+      "degrades": 74,
+      "repairs": 47
+    },
+    "ridge": {
+      "degrades": 142,
+      "repairs": 123
+    }
+  },
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "e3a31cf95eb7cfb364fac25c5f87ba8016b2c2fe16de36279c2f4574e3deac18",
+  "leaves": {
+    "cross": [
+      0,
+      0,
+      0,
+      56
+    ],
+    "early": [
+      0,
+      0,
+      0,
+      56
+    ],
+    "recent": [
+      0,
+      0,
+      0,
+      56
+    ]
+  },
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.04448191555290073,
+          -0.004422051753692316
+        ],
+        "delta": -0.023969160183378357,
+        "lower_corrected": -0.04890230242190617
+      },
+      "cross-early": {
+        "ci95": [
+          -0.02760840099915052,
+          0.007220691788238024
+        ],
+        "delta": -0.009585250564459358,
+        "lower_corrected": -0.030459187156016837
+      },
+      "cross-recent": {
+        "ci95": [
+          -0.025381106672579784,
+          -0.003398624882486464
+        ],
+        "delta": -0.013986887406189918,
+        "lower_corrected": -0.02690813931745928
+      },
+      "cross-ridge": {
+        "ci95": [
+          -0.029590567576469322,
+          -0.0012564929167054929
+        ],
+        "delta": -0.015492916954779279,
+        "lower_corrected": -0.03193164708877418
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5212364647404453,
+        "brier": 0.24866656021491626,
+        "changed_vs_reference": 341
+      },
+      "early": {
+        "ba": 0.5308217153049046,
+        "brier": 0.2485579392863149,
+        "changed_vs_reference": 221
+      },
+      "recent": {
+        "ba": 0.5352233521466352,
+        "brier": 0.24823811812018312,
+        "changed_vs_reference": 320
+      },
+      "ridge": {
+        "ba": 0.5367293816952245,
+        "brier": 0.24813674335112829,
+        "changed_vs_reference": 250
+      }
+    }
+  },
+  "protocol": "1d24628cb53426592ada21490ec4f5c3919e2018",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "roots": {
+    "cross": [
+      7,
+      1,
+      25,
+      23,
+      0
+    ],
+    "early": [
+      56,
+      0,
+      0,
+      0,
+      0
+    ],
+    "recent": [
+      0,
+      0,
+      0,
+      56,
+      0
+    ]
+  }
+}
