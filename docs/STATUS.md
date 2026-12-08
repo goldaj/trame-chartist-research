@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 09 h 00 : 542 cycles horaires et 458 quotidiens
+
+- 1 000 cycles et audits numérotés (+6 depuis 08 h 43), pas 1 000 grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [H+1 : prévoir le prochain type](../results/experiments/20261208_s3r_exotic_latentclause/REPORT.md) : 29,02 % d'exactitude du symbole contre 27,15 % sur fréquences. Ce progrès descriptif ne se transmet pas à la direction (55,657 % contre 55,678 % avec fréquences). [Musique : silence et reprise](../results/experiments/20261208_s3r_exotic_restcadence/REPORT.md) : 55,697 %, poids de durée sans changement de décision. [Rang du prix minute](../results/experiments/20261208_s3r_exotic_markrank/REPORT.md) à origine−2 min : 55,625 %, sous le témoin retardé (55,705 %).
+- [J+1 : liaisons variables](../results/experiments/20261208_s3r_d1_subwordgap/REPORT.md) : 53,258 % contre 53,800 % fixe ; un champ algébriquement redondant. [Contexte CFTC qui choisit la lecture](../results/experiments/20261208_s3r_d1_cotdialect/REPORT.md) : 53,868 % sur 155 éditions distinctes, sous les corps seuls (54,046 %). [Lettre réapparue après interruption](../results/experiments/20261208_s3r_d1_threadmemory/REPORT.md) : 53,453 %.
+- Direction de la suite : garder les découpages exotiques et les différents décodeurs, mais déplacer une part de l'effort vers des sources qui ajoutent une mesure indépendante (réception, activité, données externes d'époque), plutôt que multiplier les variantes de prix. Exiger dès le départ un contrôle à couverture identique et distinguer une meilleure lecture du passé, un gain exploratoire et une confirmation indépendante.
+
 ## 8 décembre, 08 h 43 : 539 cycles horaires et 455 quotidiens
 
 - 994 cycles et audits numérotés (+12 depuis 08 h 14). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
