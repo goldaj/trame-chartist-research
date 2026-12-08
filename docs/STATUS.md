@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 21 h 04 : 687 cycles horaires et 602 quotidiens
+
+- 1 289 cycles et audits numérotés (+8 depuis 20 h 44), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- [Coupe horaire par pente commune](../results/experiments/20261208_s3r_exotic_slopeband/REPORT.md) : 55,627 % contre 55,668 % à coupe fixe. [Grammaire quotidienne des corps dominants](../results/experiments/20261208_s3r_d1_dominancephrase/REPORT.md) : 53,326 %. [Retour à l’identité](../results/experiments/20261208_s3r_d1_identitystop/REPORT.md) : 53,766 % vs 52,970 % commutatif, écart non établi et sous TWIN.
+- [H.4.1 Fed](../results/experiments/20261208_s3r_exotic_swapcalendar/REPORT.md) : la première H1 retenue à Thanksgiving 2021 est 25 h plus tard qu’avec l’horaire du jeudi fixe. [Audit TIC](../results/experiments/20261208_s3r_d1_ticregime/REPORT.md) : 144 publications datées 2010–21, dont 84 avant 2017 ; correction de la distinction privé/officiel, pas de test BTC.
+- [Pannes Coinbase](../results/experiments/20261208_s3r_exotic_venuestatusclock/REPORT.md) : 0/3 premiers bulletins d’époque horodatés vérifiés, ne pas utiliser l’heure du récit rétrospectif.
+
 ## 8 décembre, 20 h 44 : 683 cycles horaires et 598 quotidiens
 
 - 1 281 cycles et audits numérotés (+8 depuis 20 h 24), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
