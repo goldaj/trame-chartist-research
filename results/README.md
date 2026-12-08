@@ -643,6 +643,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [633 TRAINFOLDCAPACITY](experiments/20261208_s3r_d1_trainfoldcapacity/REPORT.md) : 1 402 origines internes pré-2017 avec 365 cibles de fit minimum, aucun modèle ajusté.
 - [634 OOFSEED](experiments/20261208_s3r_d1_oofseed/REPORT.md) : quatre grammaires sur 1 402 origines hors pli avant 2017, moyenne 51,662 % interne, aucun test MONITOR.
 - [635 PORTFOLIOBUDGET](experiments/20261208_s3r_d1_portfoliobudget/REPORT.md) : la pénalité ne change pas le choix ; 51,819 %, moyenne gelée 51,124 %, TWIN 54,521 %.
+- [636 PETROCROWN](experiments/20261208_s3r_d1_petrocrown/REPORT.md) : deux révisions norvégiennes, quatre heures officielles, série mensuelle insuffisante, aucun fit.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
