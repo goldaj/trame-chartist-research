@@ -1,0 +1,3 @@
+# H1-461 · AUCTIONZONE : éprouver le fuseau des résultats sur deux saisons
+
+Trois requêtes publiques bornées : le XSD officiel précisément référencé en H1-459, puis les XML compétitifs du 12 janvier et du 12 juillet 2021 tels que nommés dans D1-376, tous deux nominaux. Vérifier type et annotations de ReleaseTime dans le schéma s’il est disponible, concordance XML/date/CUSIP/ratio avec Fiscal Data, et différence entre ReleaseTime et CompetitiveClosingTime. Chercher fuseau/décalage explicite, comparer aux disponibilités connues en heure de l’Est uniquement comme indice. Les en-têtes HTTP ne datent pas la diffusion originale. Ni conversion UTC pour la jointure ni fit sans preuve primaire suffisante, pas d’ordre ni d’accès aux réserves. Deux relectures des mêmes captures.
