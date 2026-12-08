@@ -1219,6 +1219,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [665 ACCENTSTREAM](experiments/20261208_s3r_exotic_accentstream/REPORT.md) : parseur continu 55,611 % contre 55,615 % fenêtre locale et 55,714 % CUT, sans gain.
 - [666 ANTIPODEFACTOR](experiments/20261208_s3r_exotic_antipodefactor/REPORT.md) : antipode 55,585 %, exact 55,652 %, inversion seule 55,757 % sans gain établi face à CUT.
 - [667 EXPECTATIONJOBMIX](experiments/20261208_s3r_exotic_expectationjobmix/REPORT.md) : JOLTS et SCE connu, 53,333 % contre 53,471 % sans interaction et 52,849 % CUT sur 1 440 h ; aucun gain établi.
+- [668 QUARTERJURY](experiments/20261208_s3r_exotic_quarterjury/REPORT.md) : médiane trimestrielle 55,454 % contre moyennes 55,509 % et CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
