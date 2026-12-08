@@ -1,0 +1,52 @@
+{
+  "calendar_availability_fixed_only": {
+    "age_days": {
+      "2-Year": {
+        "max": 24,
+        "median": 15,
+        "min": 9,
+        "n": 57
+      },
+      "7-Year": {
+        "max": 23,
+        "median": 13,
+        "min": 8,
+        "n": 61
+      }
+    },
+    "both": 57,
+    "reference": 62
+  },
+  "calendar_common_2_7_fixed_only": 2,
+  "common_values_changed": 0,
+  "cycle": "D1-383",
+  "endpoint": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query",
+  "fields": "auction_date,cusip,security_type,inflation_index_security,original_security_term,reopening,xml_filenm_comp_results,bid_to_cover_ratio,floating_rate",
+  "filter": "auction_date:gte:2017-01-01,auction_date:lte:2021-12-31,security_type:eq:Note,inflation_index_security:eq:No,original_security_term:in:(2-Year,7-Year,10-Year)",
+  "fit": false,
+  "hour_verified": false,
+  "http": 200,
+  "implementation_sha256": "f4e32028ebca22fe5a807bfe72f98d1d7eb9193278857292e862394764e0f6f3",
+  "kept_keys": 246,
+  "known_pair_agrees": {
+    "2-Year": true,
+    "7-Year": true
+  },
+  "missing_keys": 0,
+  "new_keys": 0,
+  "previous_sha256": "dd715a09308a28b7414eb2cf8203a33b94009e8adab8560cce29d1299baeaed7",
+  "protocol": "bdd1df7e11f3458a6d9815186d8c82b4d70a31b7",
+  "sha256": "0860b33afe0000b63863e07f9643b4d0412040b7c793667fba1f03609b213243",
+  "types": {
+    "10-Year": {
+      "No": 62
+    },
+    "2-Year": {
+      "No": 56,
+      "Yes": 61
+    },
+    "7-Year": {
+      "No": 67
+    }
+  }
+}
