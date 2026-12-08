@@ -1175,6 +1175,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [643 JOBFLOWCLOCK](experiments/20261208_s3r_exotic_jobflowclock/REPORT.md) : six JOLTS originaux, disponibles 32–42 jours après CES pour même mois ; quatre révisions adjacentes, aucun fit.
 - [644 EULERORDER](experiments/20261208_s3r_exotic_eulerorder/REPORT.md) : 95,6 % de chemins non uniques pour les mêmes transitions ; 55,618 % contre 55,714 % CUT.
 - [645 JOBFLOWCRISIS](experiments/20261208_s3r_exotic_jobflowcrisis/REPORT.md) : 18 éditions JOLTS, bascule sous 1 pour mars 2020 publiée seulement le 15 mai ; aucun fit.
+- [646 EXTREMEPUNCTUATION](experiments/20261208_s3r_exotic_extremepunctuation/REPORT.md) : l’ordre M1 change 767 décisions face au témoin mais égale la géométrie seule à 55,662 %, CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
