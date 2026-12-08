@@ -1,0 +1,7 @@
+# H1-668 QUARTERJURY — limiter le poids des trimestres les plus denses
+
+Donner à chaque mot la médiane de ses corrections trimestrielles atteint **55,454 %**, contre **55,509 %** pour la moyenne égale et **55,509 %** pour la moyenne pondérée par effectif sur le même support. Face à CUT (**55,714 %**), l’écart est −0,261 point, IC mensuel [−0,407 ; −0,112]. Face à la moyenne égale, −0,055 point, IC [−0,154 ; +0,045]. Dictionnaire exact H1-666 sur tous les exemples TRAIN 55,652 %, Ridge 55,617 %. La médiane change 649 décisions face à la moyenne égale, mais n’améliore pas la direction ni le Brier.
+
+La condition des quatre trimestres laisse **34 296** fenêtres ajustables par les trois variantes appariées, 6 624 n’ayant qu’une à trois voix. Les fréquences de votes correspondent ici aux blocs de calendrier : la restriction retire surtout les débuts de l’historique, pas un îlot de mots rares. Le témoin exact exploite plus de données, donc les témoins propres de la médiane sont les deux moyennes au support identique. Un trimestre en cours n’entre jamais dans le jury.
+
+Deux replays CPU exacts : `PYTHONPATH=$PWD/deps:$PWD:$PWD/research/token_grammar OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python research/token_grammar/quarterjury_h1.py exotic668/a`. [Protocole](PROTOCOL.md), [métriques](metrics.json), [outil](../../../research/token_grammar/quarterjury_h1.py). Réserve fermée.
