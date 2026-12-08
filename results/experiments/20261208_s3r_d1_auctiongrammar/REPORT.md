@@ -1,0 +1,7 @@
+# D1-528 · AUCTIONGRAMMAR
+
+Avant la première bougie de la fenêtre de 16 heures, l'ordre des adjudications américaines 7/10 ans choisit une dernière clause de 4h si le 7 ans est le plus récent, sinon 12h. Candidat fixé par dates du [Trésor](https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/) déjà contrôlées dans [H1-612](../20261208_s3r_exotic_auctionphase/REPORT.md), avec publication disponible au plus tôt au minuit UTC date+2. Aucun montant ni ratio d’enchère utilisé. Sur 1 643 jours ajustés, 737 clauses courtes ; 755 coupes et 120 décisions diffèrent du témoin à horloge retardée d’une semaine.
+
+**53,919 % contre 54,521 % TWIN** sur l’ensemble. Sur les mêmes 1 643 jours : 53,435 % vs 54,046 % TWIN, 53,371 % retardé, 52,966 % coupe 8h, 53,339 % horloges seules. Écart face à TWIN −0,611 point, IC95 [−2,414 ; +1,202]. Le Brier nominal s’améliore face aux témoins sur support, mais aucune avance directionnelle. Ni le découpage ni la précision des probabilités ne sont validés indépendamment.
+
+Deux replays identiques et causalité passée ; prix et prédictions par cas privés. `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.token_grammar.auctiongrammar_d1 daily528/a` après D1-379. Réserve fermée. [Protocole](PROTOCOL.md) · [Métriques](metrics.json) · [Code](../../../research/token_grammar/auctiongrammar_d1.py)
