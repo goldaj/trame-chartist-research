@@ -828,6 +828,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [469 FIXEDPAIRCLOCK](experiments/20261208_s3r_exotic_fixedpairclock/REPORT.md) : les deux paires fixes sont distantes de 91 à 92 min ; pas de fuseau qualifié ni de score.
 - [470 SHOCKRELAY](experiments/20261208_s3r_exotic_shockrelay/REPORT.md) : choc relayé 55,625 %, simultané 55,603 %, CUT 55,714 %.
 - [471 SLOOSCLOCK](experiments/20261208_s3r_exotic_sloosclock/REPORT.md) : trois heures déclarées 14 h ET, qui valent 18 ou 19 h UTC ; pas encore de score.
+- [472 SLOOSCLOCK21](experiments/20261208_s3r_exotic_sloosclock21/REPORT.md) : quatre PDF à 14 h ET ; juillet a été annoncé le 2 août et non le 3.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
