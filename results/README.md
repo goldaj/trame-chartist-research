@@ -894,6 +894,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [502 BENDKIN](experiments/20261208_s3r_exotic_bendkin/REPORT.md), courbures parent–enfants à 55,554 %, avantage non établi sur les parents tournés.
 - [503 WICKFERRY](experiments/20261208_s3r_exotic_wickferry/REPORT.md), distance temporelle corps–mèches à 55,497 %, sans avantage sur le témoin tourné.
 - [504 PAYHOURSWIDE](experiments/20261208_s3r_exotic_payhourswide/REPORT.md), 56 éditions BLS qualifiées, 11 changements de signe salaire horaire/hebdomadaire, aucun fit.
+- [505 PAYHOURSFIT](experiments/20261208_s3r_exotic_payhoursfit/REPORT.md), produit salaire × durée à 55,742 %, édition précédente 55,739 % ; aucun avantage propre établi.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
