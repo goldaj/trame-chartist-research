@@ -1,0 +1,82 @@
+{
+  "counts": {
+    "a_mean": {
+      "harms": 357,
+      "repairs": 283
+    },
+    "base": {
+      "harms": 0,
+      "repairs": 0
+    },
+    "cross": {
+      "harms": 95,
+      "repairs": 77
+    },
+    "lagged": {
+      "harms": 0,
+      "repairs": 3
+    }
+  },
+  "disagreement_any": 1399,
+  "disagreement_unanimous": 172,
+  "evidence_sha256": {
+    "492": "7d85e24bf9f19c33f14ea03020b8d8f208203e89b963add77e8c5f02b578286d",
+    "493": "88271a7ac80044ffd6e394594e9df82bbdc241df2950556319a316c8a73d1e38",
+    "495": "c183c113ebb2afaeaf43656866efe91d75a0323d1d44ff77accce37ca7fd4b87"
+  },
+  "implementation_sha256": "5e3c4d960b87809cb3b8e839e15a1dd544f23e27e098e3a59a1afc9b17ce3292",
+  "matched": 43056,
+  "n": 43800,
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-a_mean": {
+        "ci95": [
+          0.00023042577664719732,
+          0.0022913288844059096
+        ],
+        "delta": 0.0012476611791226722,
+        "lower_corrected": 0.00011813574216738368
+      },
+      "cross-base": {
+        "ci95": [
+          -0.0009340674072179728,
+          0.00011998020115708388
+        ],
+        "delta": -0.00039342981925649667,
+        "lower_corrected": -0.000989999644855675
+      },
+      "cross-lagged": {
+        "ci95": [
+          -0.001004654344843678,
+          7.737731660022958e-05
+        ],
+        "delta": -0.0004613388534061569,
+        "lower_corrected": -0.0010659635035149735
+      }
+    },
+    "scores": {
+      "a_mean": {
+        "ba": 0.5555016334632433,
+        "brier": 0.2456399975040005,
+        "changed_vs_reference": 640
+      },
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.556749294642366,
+        "brier": 0.2456436450040514,
+        "changed_vs_reference": 172
+      },
+      "lagged": {
+        "ba": 0.5572106334957722,
+        "brier": 0.24564167240817783,
+        "changed_vs_reference": 3
+      }
+    }
+  },
+  "protocol": "2b8b82c213ea180def862a935c38bb64502a4566"
+}
