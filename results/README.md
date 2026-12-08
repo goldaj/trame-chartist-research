@@ -520,6 +520,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [510 SPIRALRANK](experiments/20261208_s3r_d1_spiralrank/REPORT.md) : paires miroir prix/amplitude, 54,088 % contre TWIN 54,521 %.
 - [511 BLOCKCENSOR](experiments/20261208_s3r_d1_blockcensor/REPORT.md) : attente de bloc censurée, 54,453 % global contre TWIN 54,521 %.
 - [512 CLAIMSVINTAGERULE](experiments/20261208_s3r_d1_claimsvintagerule/REPORT.md) : chômage hebdomadaire, changement de signe dans deux premières éditions comparées au millésime ultérieur.
+- [513 BRACKETPOLYPHONY](experiments/20261208_s3r_d1_bracketpolyphony/REPORT.md) : emboîtement de deux voix de mèches, 53,190 % vs TWIN 54,521 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
@@ -1079,6 +1080,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [595 LEXICALWEAVE](experiments/20261208_s3r_exotic_lexicalweave/REPORT.md) : 34 champs de quatre familles avant décodage, 55,548 % croisé contre 55,557 % additif.
 - [596 RECOVERABLEBASIS](experiments/20261208_s3r_exotic_recoverablebasis/REPORT.md) : même décision après compression du TRAIN, mais pas de reconstruction garantie hors TRAIN.
 - [597 CLAIMRELEASE](experiments/20261208_s3r_exotic_claimrelease/REPORT.md) : six éditions hebdomadaires du chômage, deux mercredis, un signe renversé par révision.
+- [598 BRACKETPOLYPHONY](experiments/20261208_s3r_exotic_bracketpolyphony/REPORT.md) : emboîtement de deux voix de mèches, 55,703 % vs CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
