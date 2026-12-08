@@ -1322,6 +1322,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [716 ROUNDTRIPSTABILITY](experiments/20261208_s3r_exotic_roundtripstability/REPORT.md) : fragilité d'arrondi 55,680 %, proximité 55,701 %, CUT 55,714 %.
 - [717 CUTSTABILITY](experiments/20261208_s3r_exotic_cutstability/REPORT.md) : accord de phases 55,661 %, proximité continue 55,668 %, CUT 55,714 %.
 - [718 TRAINPROOF](experiments/20261208_s3r_exotic_trainproof/REPORT.md) : 529 archives sans trace TRAIN explicite ; 34 320 origines possibles avant 2017 pour reconstruire les prévisions hors pli.
+- [719 OOFSEED](experiments/20261208_s3r_exotic_oofseed/REPORT.md) : quatre grammaires sur 34 320 heures hors pli avant 2017 ; moyenne 53,711 %, rangs 55,035 %, scores internes.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
