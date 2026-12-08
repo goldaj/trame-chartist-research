@@ -551,6 +551,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [541 MARGINTHERMOSTAT](experiments/20261208_s3r_d1_marginthermostat/REPORT.md) : correction résiduelle en 12 cellules, 52,395 % contre Ridge 54,258 % et TWIN 54,521 %.
 - [542 PPIWAITMASK](experiments/20261208_s3r_d1_ppiwaitmask/REPORT.md) : avant G.17, cap 24 h/2 j limité à 24 heures et zéro jour testable ; aucun fit.
 - [543 PARTIALORDER](experiments/20261208_s3r_d1_partialorder/REPORT.md) : plusieurs ordres valides dans 92,3 % des fenêtres ; 53,046 % contre 54,521 % TWIN.
+- [544 BORDERPRICE](experiments/20261208_s3r_d1_borderprice/REPORT.md) : quatre éditions des prix import/export non désaisonnalisés, horloges distinctes du PPI ; aucun fit.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
