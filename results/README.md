@@ -459,6 +459,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [449 DAYORDERFIT](experiments/20261208_s3r_d1_dayorderfit/REPORT.md) : 52,724 % ; l’ordre retrouvé avec garde d’un jour n’améliore pas la direction.
 - [450 CREDITCLOCK](experiments/20261208_s3r_d1_creditclock/REPORT.md) : trois horloges crédit, aucune série d’époque prête à l’emploi.
 - [451 EBPARCHIVE](experiments/20261208_s3r_d1_ebparchive/REPORT.md) : deux millésimes 2018 et 2020 vérifiés ; pas de couverture mensuelle.
+- [452 CLOCKFOLD](experiments/20261208_s3r_d1_clockfold/REPORT.md) : 53,571 % ; la coupe métrique ne bat pas la coupe fixe.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
