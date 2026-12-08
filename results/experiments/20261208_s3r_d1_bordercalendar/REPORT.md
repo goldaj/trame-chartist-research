@@ -2,7 +2,7 @@
 
 [Protocole](PROTOCOL.md) · [Mesures](metrics.json) · [Outil](../../../research/token_grammar/bordercalendar_d1.py) · [Archive BLS](https://www.bls.gov/bls/news-release/ximpim.htm)
 
-Quatre nouvelles publications à 8 h 30 ET, jusqu'en décembre 2021. Comparaison MXP mensuel non CVS / PPI mensuel CVS, sans les confondre. Les 12 paires 2021 sont maintenant complètes : MXP entre en premier une fois, plus tard onze fois, aucun jour commun. La seule opposition du signe imports–PPI est août. Sept premières lectures de titres sont touchées par les ajustements listés dans les quatre nouvelles éditions, avec deux dates distinctes pour le titre export de septembre.
+Quatre nouvelles publications à 8 h 30 ET, jusqu'en décembre 2021. Comparaison MXP mensuel non CVS / PPI mensuel CVS, sans les confondre. Les 12 paires 2021 sont maintenant complètes : MXP entre en premier une fois, plus tard onze fois, aucun jour commun. La seule opposition du signe imports–PPI est août. Sept révisions de titres touchent six observations initiales, dont le titre export de septembre révisé à deux dates distinctes.
 
 | Mois de référence | Imports %, total / hors carburants | Exports %, total / hors agriculture | Entrée MXP − PPI |
 |---|---:|---:|---:|
