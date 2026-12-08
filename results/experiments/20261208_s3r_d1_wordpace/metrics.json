@@ -1,0 +1,90 @@
+{
+  "adjustable": 1706,
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "acd37811e0911cb0788b2680f1d69d46b6b2a7e31033db7412d3a148df09b59f",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.03741749636153632,
+          -0.004055267600609281
+        ],
+        "delta": -0.021186987808159863,
+        "lower_corrected": -0.039211486242437935
+      },
+      "cross-fixed": {
+        "ci95": [
+          -0.012259512387496587,
+          0.017197532469736397
+        ],
+        "delta": 0.001950115184711887,
+        "lower_corrected": -0.014469118937770104
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.01723346793268514,
+          0.012616092994371601
+        ],
+        "delta": -0.003048261730558388,
+        "lower_corrected": -0.019572836028881723
+      },
+      "cross-stale": {
+        "ci95": [
+          -0.025830469099723325,
+          0.009139059143455976
+        ],
+        "delta": -0.008307297606161224,
+        "lower_corrected": -0.028817734267067453
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5240186371156638,
+        "brier": 0.24801735620480525,
+        "changed_vs_reference": 212
+      },
+      "fixed": {
+        "ba": 0.5220685219309519,
+        "brier": 0.24794979766471933,
+        "changed_vs_reference": 234
+      },
+      "margins": {
+        "ba": 0.5270668988462222,
+        "brier": 0.24777370722741016,
+        "changed_vs_reference": 188
+      },
+      "stale": {
+        "ba": 0.532325934721825,
+        "brier": 0.24786984524916328,
+        "changed_vs_reference": 244
+      }
+    }
+  },
+  "protocol": "d58cb54e6d1780a2025836734d3e3357dcdd9eac",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "window_closed_count_diff_vs_stale_pct": 63.36459554513482,
+  "words": {
+    "current": {
+      "closed": 10267,
+      "four_hours": 2882,
+      "mean_open": 0.5849941383352872
+    },
+    "fixed": {
+      "closed": 13648,
+      "four_hours": 0,
+      "mean_open": 0.0
+    },
+    "stale": {
+      "closed": 10266,
+      "four_hours": 2883,
+      "mean_open": 0.5849941383352872
+    }
+  }
+}
