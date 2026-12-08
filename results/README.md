@@ -1181,6 +1181,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [646 EXTREMEPUNCTUATION](experiments/20261208_s3r_exotic_extremepunctuation/REPORT.md) : l’ordre M1 change 767 décisions face au témoin mais égale la géométrie seule à 55,662 %, CUT 55,714 %.
 - [647 JOBFLOWFULL](experiments/20261208_s3r_exotic_jobflowfull/REPORT.md) : 36 premières parutions 2019–21, aucune coannonce CES UTC ; neuf réimpressions changées sur les six dernières ; pas de fit.
 - [648 JOBFLOWSUPPORT](experiments/20261208_s3r_exotic_jobflowsupport/REPORT.md) : le dernier CES est toujours plus récent que celui du même mois, mais le filtre de titres ne laisse qu’une année ; aucun fit.
+- [649 RANKCYCLE](experiments/20261208_s3r_exotic_rankcycle/REPORT.md) : cycles à même distance de rang, 55,595 % contre 55,676 % témoin et CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
