@@ -1267,6 +1267,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [689 LATTICERETURN](experiments/20261208_s3r_exotic_latticereturn/REPORT.md) : retour conjoint corps/mèches 55,7128 %, CUT 55,7143 %, pas de gain.
 - [690 REPAIREXTENSION](experiments/20261208_s3r_exotic_repairextension/REPORT.md) : +447 erreurs réparables distinctes, plafond non prédictif 59,874 %, moyenne 55,699 %, CUT 55,714 %.
 - [691 BRACKETGEOMETRY](experiments/20261208_s3r_exotic_bracketgeometry/REPORT.md) : intervalles d’extrêmes minute 55,640 %, strict 55,638 %, CUT 55,714 %, aucun gain établi.
+- [692 FLOWDIVOT](experiments/20261208_s3r_exotic_flowdivot/REPORT.md) : ponctuation flux–prix 56,156 % sur support, CUT 56,143 %, +0,013 point non établi.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
