@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 12 h 13 : 581 cycles horaires et 496 quotidiens
+
+- 1 077 cycles et audits numérotés (+8 depuis 11 h 54), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- H+1 : [GAPBUCKET](../results/experiments/20261208_s3r_exotic_gapbucket/REPORT.md), table à seize clés, 55,763 % contre 55,714 % CUT (+0,048 point, IC95 [−0,101 ; +0,205]). [GDELT](../results/experiments/20261208_s3r_exotic_newsdispersion/REPORT.md) : les quatre ZIP ont expiré depuis le cloud, aucun fit.
+- J+1 : [découpages parallèles](../results/experiments/20261208_s3r_d1_parsechord/REPORT.md), 52,783 % ; [révisions emploi](../results/experiments/20261208_s3r_d1_payrollfootnote/REPORT.md), 20 éditions sur 50 avec corrections de sens opposés, aucun fit. Les rééditions signalées ont été exclues.
+
 ## 8 décembre, 11 h 54 : 577 cycles horaires et 492 quotidiens
 
 - 1 069 cycles et audits numérotés (+8 depuis 11 h 34), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
