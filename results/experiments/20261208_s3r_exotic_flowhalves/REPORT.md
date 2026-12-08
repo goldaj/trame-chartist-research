@@ -1,0 +1,9 @@
+# H1-545 FLOWHALVES — audit du flux initiateur Binance
+
+**3 586 heures sur 3 600 (99,61 %) sont réconciliées exactement** sur le volume BTC total, le volume initié à l'achat et le nombre de transactions. Les 14 autres sont incomplètes ; aucune heure complète remplissant les contrôles ne contredit les totaux. Cinq mois de novembre 2017–21, dix archives locales épinglées au SHA-256, aucune nouvelle collecte. L’interprétation du champ est celle de la [documentation du producteur](https://github.com/binance/binance-public-data#klines).
+
+- La part initiée à l'achat monte entre les moitiés de l'heure dans **1826** cas et recule dans **1760**. Le signe de cette variation n’est pas celui du flux net de l’heure dans **1793/3 586 (50,0 %)**, ni celui de la variation du volume signé par la couleur des bougies minute dans **1258/3 586 (35,1 %)**.
+- Le témoin inverse les moitiés, renverse les signes de variation (par construction) et garde exactement les totaux. La fixture montre que deux historiques OHLCV égaux peuvent différer par leur chronologie de flux.
+- Ces mesures portent sur le contenu des archives, pas sur l'heure réelle de réception ni sur la direction du BTC. Aucun modèle ajusté. Étape suivante : vérifier le recouvrement avec les origines CUT et le seuil 720 en TRAIN, lancer un test seulement avec témoin partagé, garde d'une heure entière, marge de flux horaire et contrôle couleur. Octobre/décembre ne sont pas assimilés à novembre, ni utilisés pour combler les lacunes.
+
+[Protocole préalable](PROTOCOL.md) · [Métriques](metrics.json) · [Code](../../../research/token_grammar/flowhalves_h1.py). Deux relectures identiques via `python research/token_grammar/flowhalves_h1.py exotic545/a` et dossier `b`, sans prix ni séries par heure publiés. Pas d'ordre ni d'ouverture de la réserve.
