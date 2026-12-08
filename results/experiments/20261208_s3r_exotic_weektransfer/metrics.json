@@ -1,0 +1,83 @@
+{
+  "adjustable": 42384,
+  "by_origin": {
+    "weekday": {
+      "balanced_accuracy": {
+        "base": 0.5555056175417776,
+        "cross": 0.5546641711607614,
+        "mixed": 0.5544723911441178,
+        "same": 0.5550706104069496
+      },
+      "n": 31319
+    },
+    "weekend": {
+      "balanced_accuracy": {
+        "base": 0.5613233634199902,
+        "cross": 0.5591660203087631,
+        "mixed": 0.5568483912250666,
+        "same": 0.5583698044601033
+      },
+      "n": 12481
+    }
+  },
+  "coverage": 43800,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "96abfcaa0c27e1d102c6a4bc436c2e624fd8ab68825a25d4fe6ae33495b4993a",
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0032078978574443195,
+          0.0006513223660910446
+        ],
+        "delta": -0.00121417563700299,
+        "lower_corrected": -0.003345712688008636
+      },
+      "cross-mixed": {
+        "ci95": [
+          -0.0005290540111204416,
+          0.002082494199863984
+        ],
+        "delta": 0.000796521878910772,
+        "lower_corrected": -0.000627359207826737
+      },
+      "cross-same": {
+        "ci95": [
+          -0.0017870728590519609,
+          0.0015927772618146816
+        ],
+        "delta": -6.227194475649789e-05,
+        "lower_corrected": -0.001927991034184732
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5559285488246195,
+        "brier": 0.245632821722002,
+        "changed_vs_reference": 1621
+      },
+      "mixed": {
+        "ba": 0.5551320269457087,
+        "brier": 0.24559406775706505,
+        "changed_vs_reference": 1338
+      },
+      "same": {
+        "ba": 0.555990820769376,
+        "brier": 0.24558823493495496,
+        "changed_vs_reference": 1307
+      }
+    }
+  },
+  "protocol": "5a29cb149ffb38caadfb100c254f5ab6e3c80330",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "training_n_minmax": [
+    409,
+    12289
+  ]
+}
