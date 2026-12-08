@@ -1161,6 +1161,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [636 BREATHRULE](experiments/20261208_s3r_exotic_breathrule/REPORT.md), règle de fermeture choisie par préfixe 55,562 % contre 55,599 % témoin et 55,714 % CUT.
 - [637 BORDERLATE19](experiments/20261208_s3r_exotic_borderlate19/REPORT.md) : 36 MXP d’époque ; en 2019 toujours entre PPI et G.17, trois journées communes Fed, aucun fit.
 - [638 BORDERFULLSUPPORT](experiments/20261208_s3r_exotic_borderfullsupport/REPORT.md) : après toutes les annonces, plafond 1 440 h / 114 j ; intersection des horloges nulle après le filtre TRAIN.
+- [639 BOOLEANSTOP](experiments/20261208_s3r_exotic_booleanstop/REPORT.md) : le préfixe choisit si un ou deux événements ferment le mot, 55,652 % contre 55,705 % rotation et 55,714 % CUT.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
