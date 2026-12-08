@@ -1141,6 +1141,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [626 QUERYSUFFIX](experiments/20261208_s3r_exotic_querysuffix/REPORT.md), attention aux successeurs proches, 55,660 % contre 55,681 % témoin et 55,714 % CUT.
 - [627 CLOCKDRIFT](experiments/20261208_s3r_exotic_clockdrift/REPORT.md), désalignement des heures civiles, 55,672 % contre 55,678 % décalé et 55,714 % CUT.
 - [628 PPIWAITTOKEN](experiments/20261208_s3r_exotic_ppiwaittoken/REPORT.md), PPI avant G.17 54,222 % contre 54,306 % précédent et 54,821 % CUT sur 1 530 h.
+- [629 BASISWALK](experiments/20261208_s3r_exotic_basiswalk/REPORT.md), retours inter-places 55,938 % contre 56,143 % CUT à support identique.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
