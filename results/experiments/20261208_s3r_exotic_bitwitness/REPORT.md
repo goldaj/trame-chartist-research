@@ -1,0 +1,9 @@
+# H1-572 BITWITNESS — les probabilités face au témoin d’ordre
+
+[Protocole préalable](PROTOCOL.md), [mesures](metrics.json), [outil](../../../research/token_grammar/bitwitness_h1.py). Dix pilotes figés, mêmes 43 800 origines, labels, seuil et vecteur CUT. Gain en bits = log-perte du témoin moins celle du candidat, positif si le candidat attribue en moyenne plus de probabilité à la classe réalisée. Intervalles individuels par les mêmes 2 000 rééchantillonnages mensuels, sans correction de multiplicité ni sélection d’un bras.
+
+- Face à CUT : **8/10** gains ponctuels en bits, dont 2 intervalles individuels entièrement positifs (SWINGGAPS, GRAYCYCLE), 1 entièrement négatif (STRETCHGAP). Brier : 8/10 positifs, 3 intervalles individuels entièrement positifs, 1 entièrement négatif.
+- Face à leur **propre rotation**, seulement **2/10** gains ponctuels en bits et en Brier, **aucun intervalle entièrement positif**, pour l'une ou l'autre métrique. Les deux positifs ponctuels sont FLOWECHO et VENUERELAY ; leurs intervalles contiennent zéro. Le gain apparent de probabilité face à CUT n'établit donc pas que la syntaxe d’ordre soit à l'origine de ce gain.
+- Pour SWINGGAPS et GRAYCYCLE, gains vs CUT de 0,148 et 0,146 milli-bit/origine. Sur les cas à direction inchangée : +0,164 et +0,167 ; sur les cas ayant changé de direction : −0,016 et −0,021 (les contributions rapportées à la cohorte s'additionnent). Le nombre de décisions correctes nettes baisse également : 478 réparées/554 dégradées, 384/422. Pas de nouvelle référence.
+
+Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.token_grammar.bitwitness_h1 exotic572/a`. Fixtures et deux agrégats byte-identiques. Aucun fit, aucune donnée par origine publiée, réserve fermée, aucun ordre.
