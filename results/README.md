@@ -1133,6 +1133,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [622 PPIPRECRISIS](experiments/20261208_s3r_exotic_ppiprecrisis/REPORT.md), six nouvelles paires 2019, dont trois embargos PPI–chômage simultanés, sans modèle.
 - [623 PPIREBOUND19](experiments/20261208_s3r_exotic_ppirebound19/REPORT.md), PPI 2019 complet : 36 paires sur 2019–21, cinq embargos simultanés parmi douze DOL 2019 vérifiés.
 - [624 GAPDIALECT](experiments/20261208_s3r_exotic_gapdialect/REPORT.md), régime de 8 H1 choisissant alphabet corps ou raccords, 55,584 % contre 55,659 % raccords fixes et CUT 55,714 %.
+- [625 PPIFUSIONHOUR](experiments/20261208_s3r_exotic_ppifusionhour/REPORT.md), fusion PPI–production 53,687 % contre 53,464 % CUT et 54,036 % retardé sur 1 440 h ; gain non établi.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
