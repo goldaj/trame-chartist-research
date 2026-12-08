@@ -974,6 +974,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [542 MARKRANK](experiments/20261208_s3r_exotic_markrank/REPORT.md) : 55,625 % ; rang de la marque récente sous le témoin retardé.
 - [543 RETARGETCLOCK](experiments/20261208_s3r_exotic_retargetclock/REPORT.md) : quatre frontières vérifiées, en-tête et médiane distants de 29 à 58 minutes.
 - [544 ATTENUATE](experiments/20261208_s3r_exotic_attenuate/REPORT.md) : 55,728 %, sous la rotation 55,733 % et les marges 55,760 % ; aucun gain établi.
+- [545 FLOWHALVES](experiments/20261208_s3r_exotic_flowhalves/REPORT.md) : 3 586 heures réconciliées, temps des achats initiateurs au sein de l'heure ; aucun modèle.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
