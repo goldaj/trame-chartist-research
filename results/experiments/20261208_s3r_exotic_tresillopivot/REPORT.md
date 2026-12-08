@@ -1,0 +1,4 @@
+# H1-583 · TRESILLOPIVOT
+Le plus grand corps de la première mesure fixe le départ du rythme 3–3–2 de la seconde. Les deux mesures sont closes avant l'origine. Témoins : départ fixe, rythme renversé et marges partagées (signes, amplitude directionnelle et phase).
+Sur 43 800 origines, **55,588 %** BA contre **55,632 %** départ fixe, **55,620 %** motif renversé, **55,590 %** marges et **55,714 % CUT**. Écart −0,126 point contre CUT (IC95 mensuel [−0,297 ; +0,043]). Brier 0,245583, légèrement meilleur que CUT (0,245642), mais moins bon que les marges (0,245573) ou le départ fixe (0,245558).
+37 310 mots changent face à la grille fixe, 404 décisions changent ; 270 face au rythme renversé. Une mesure peut choisir la phase suivante sans connaître la suite, mais l'adaptation n'aide pas ici. [Protocole](PROTOCOL.md), [mesures et empreintes](metrics.json). Fixtures et replays byte à byte ; réserve fermée, aucun ordre.
