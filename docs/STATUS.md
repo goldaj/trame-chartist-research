@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 08 h 43 : 539 cycles horaires et 455 quotidiens
+
+- 994 cycles et audits numérotés (+12 depuis 08 h 14). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [H+1 : ordre retrouvé, puis prévision](../results/experiments/20261208_s3r_exotic_orderfit/REPORT.md). 55,659 % avec le côté retrouvé contre 55,656 % à masque et âge identiques sans côté. La lecture plus fidèle n'améliore pas la direction dans ce test. [Clause à budget de transactions](../results/experiments/20261208_s3r_exotic_printmetre/REPORT.md) : 55,724 %, devant la coupe fixe mais à égalité statistique avec CUT et l'horloge par volume.
+- [J+1 : deux champs fins](../results/experiments/20261208_s3r_d1_finerobust/REPORT.md) à 54,928 % après 85 corrections et 75 dégradations ; avance de +0,407 point avec IC95 [−1,118 ; +1,890], qui tombe à +0,024 point sans 2017. Le [découpage 3+5 ou 5+3](../results/experiments/20261208_s3r_d1_clockfold/REPORT.md) change 48 % des frontières sans battre 4+4. Le [décodeur à noyau](../results/experiments/20261208_s3r_d1_laplacegrid/REPORT.md) atteint 53,885 %.
+- [Crédit macro](../results/experiments/20261208_s3r_d1_ebparchive/REPORT.md) : deux millésimes EBP authentiques vérifiés, toutes les lignes communes sont imprimées différemment entre 2018 et 2020. [Inventaire](../results/experiments/20261208_s3r_exotic_ebpcoverage/REPORT.md) : 12 captures, 11 mois sur 60 et un trou de 437 jours. Aucun modèle avec cette source.
+
 ## 8 décembre, 08 h 14 : 533 cycles horaires et 449 quotidiens
 
 - 982 cycles et audits numérotés (+12 depuis 07 h 43). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
