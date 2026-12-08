@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 11 h 34 : 573 cycles horaires et 488 quotidiens
+
+- 1 061 cycles et audits numérotés (+7 depuis 11 h 14), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [Audit de dix prédictions probabilistes H+1](../results/experiments/20261208_s3r_exotic_bitwitness/REPORT.md) : 8/10 gains nominaux en bits contre CUT, aucun gain établi contre le témoin d’ordre propre à chaque grammaire. [Primes et financement](../results/experiments/20261208_s3r_exotic_carrypremark/REPORT.md) 53,804 % contre CUT 54,081 % sur le même support. [Quartiles prix–volume](../results/experiments/20261208_s3r_exotic_quantilechase/REPORT.md) 55,666 % et [transitions de quatre lettres](../results/experiments/20261208_s3r_exotic_graycycle/REPORT.md) 55,629 %.
+- J+1 : [coupes par les transactions](../results/experiments/20261208_s3r_d1_printbudget/REPORT.md) 52,985 % contre TWIN 54,124 % sur 1 443 jours, [arcs de mèches](../results/experiments/20261208_s3r_d1_spanphantom/REPORT.md) 53,571 %, [stockage de gaz EIA](../results/experiments/20261208_s3r_d1_gasvintage/REPORT.md) deux publications datées, aucun modèle.
+
 ## 8 décembre, 11 h 14 : 569 cycles horaires et 485 quotidiens
 
 - 1 054 cycles et audits numérotés (+8 depuis 10 h 54), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
