@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 11 h 14 : 569 cycles horaires et 485 quotidiens
+
+- 1 054 cycles et audits numérotés (+8 depuis 10 h 54), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [Audit KIT](../results/experiments/20261208_s3r_exotic_invfanout/REPORT.md) : 34 643 fenêtres distinctes, 903 répétitions ; toutes les fins sont hors heure ronde. [Deux moniteurs](../results/experiments/20261208_s3r_d1_invpairclock/REPORT.md) : 76,4 % des paires recouvrantes n’ont pas la même heure d’admission, pas de modèle tant que l’heure de publication n’est pas attestée.
+- [H+1 : coupe au triplé](../results/experiments/20261208_s3r_exotic_stasisbreaker/REPORT.md) 55,688 % ; [blocs reçus et prix](../results/experiments/20261208_s3r_exotic_dualclockaccent/REPORT.md) 56,806 % contre CUT 56,912 % sur même support ; [rangs des places](../results/experiments/20261208_s3r_exotic_relayrank/REPORT.md) 55,656 %.
+- [J+1 : le premier mot choisit l’alphabet du suivant](../results/experiments/20261208_s3r_d1_dialectband/REPORT.md) 54,317 %, en dessous de TWIN. [Chaînes entre médianes et fourchettes](../results/experiments/20261208_s3r_d1_spancohort/REPORT.md) 53,893 % ; [propagation en deux pas](../results/experiments/20261208_s3r_d1_spandiffusion/REPORT.md) 53,461 %.
+
 ## 8 décembre, 10 h 54 : 565 cycles horaires et 481 quotidiens
 
 - 1 046 cycles et audits numérotés (+8 depuis 10 h 34), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %. Objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
