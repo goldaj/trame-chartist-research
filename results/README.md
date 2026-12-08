@@ -403,6 +403,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [393 RANGEBALLOT](experiments/20261208_s3r_d1_rangeballot/REPORT.md), faire voter les hauts et bas par paires donne 52,38 %, sous TWIN.
 - [394 CREDITSTATE](experiments/20261208_s3r_d1_creditstate/REPORT.md), régime de crédit Fed 54,58 %, édition retardée 54,55 %, aucun gain établi.
 - [395 SHOCKGATE](experiments/20261208_s3r_d1_shockgate/REPORT.md), sélectionner le vote après un mouvement concentré ne fait pas mieux que le témoin précédant.
+- [396 WORDPACE](experiments/20261208_s3r_d1_wordpace/REPORT.md), deux mots choisissent 2h ou 4h pour le suivant, 52,40 %, sous TWIN.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
