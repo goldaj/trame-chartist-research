@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 07 h 43 : 527 cycles horaires et 443 quotidiens
+
+- 970 cycles et audits numérotés (+12 depuis 07 h 13), pas 970 grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [H+1 : retours sur niveaux](../results/experiments/20261208_s3r_exotic_crossref/REPORT.md) ferment une clause dans 75,08 % des fenêtres mais donnent 55,592 %. [Accord de deux lectures](../results/experiments/20261208_s3r_exotic_splitvote/REPORT.md) change 89 % des fenêtres face au témoin, mais 55,706 % contre 55,707 % déphasé. [Audit minute/heure Binance](../results/experiments/20261208_s3r_exotic_asyncminutes/REPORT.md) : 1 645 minutes présentes à zéro, 743 absentes et cinq retours, sans preuve de réception ni entraînement.
+- [J+1 : lettres robustes à leur point d’ancrage](../results/experiments/20261208_s3r_d1_counterfact/REPORT.md) : 52,927 % contre 54,631 % pour le masque retardé, qui n'est pas une amélioration validée. [Trois juges](../results/experiments/20261208_s3r_d1_threejudges/REPORT.md) : un cycle dans 1 706 fenêtres et mêmes décisions que les marges, 54,495 %. [Écho du taux canadien](../results/experiments/20261208_s3r_d1_canadaecho/REPORT.md) : huit décisions, 529 jours actifs qui ne sont pas indépendants, 52,944 %. [Taille × durée](../results/experiments/20261208_s3r_d1_cubicday/REPORT.md) : 53,826 % avec 160 poids et 60 pas, sous 54,343 % avec 20 poids et 5 pas.
+
 ## 8 décembre, 07 h 13 : 521 cycles horaires et 437 quotidiens
 
 - 958 cycles et audits numérotés. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
