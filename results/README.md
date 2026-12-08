@@ -1207,6 +1207,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [659 EXPECTATIONYEAR](experiments/20261208_s3r_exotic_expectationyear/REPORT.md) : douze premières publications SCE de 2021, deux divergences pente-incertitude à trois ans ; aucun fit.
 - [660 DUALABACUS](experiments/20261208_s3r_exotic_dualabacus/REPORT.md) : deux réserves de fractions émettent plus, 55,601 % contre 55,618 % sans mémoire et 55,714 % CUT.
 - [661 EXPECTATIONCONTINUITY](experiments/20261208_s3r_exotic_expectationcontinuity/REPORT.md) : 24 premières parutions SCE, couverture testable sur 2021 seulement, aucun fit.
+- [662 SHUTTLEWARP](experiments/20261208_s3r_exotic_shuttlewarp/REPORT.md) : l’alignement déformable des corps et mèches donne 55,686 %, sous le diagonal 55,700 % et CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
