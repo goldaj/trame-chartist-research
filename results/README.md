@@ -1259,6 +1259,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [685 SWAPCALENDAR](experiments/20261208_s3r_exotic_swapcalendar/REPORT.md) : observation mercredi, édition vendredi ; Thanksgiving 2021 décale la première H1 de 25 h vs jeudi fixe.
 - [686 SLOPEBAND](experiments/20261208_s3r_exotic_slopeband/REPORT.md) : coupes par pente commune 55,627 %, fixe 55,668 %, CUT 55,714 %.
 - [687 VENUESTATUSCLOCK](experiments/20261208_s3r_exotic_venuestatusclock/REPORT.md) : 0/3 premiers bulletins Coinbase horodatés qualifiés ; chronologie racontée non utilisable comme temps d’annonce.
+- [688 SESSIONPOLYCLOCK](experiments/20261208_s3r_exotic_sessionpolyclock/REPORT.md) : actions/taux à Thanksgiving séparés d’une heure ; ordre des horloges inversé en juillet 2020.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
