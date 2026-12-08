@@ -1,0 +1,5 @@
+# H1-681 REPAIRCEILING — les derniers modèles corrigent-ils assez d’erreurs différentes ?
+
+Audit et fusion sans nouveau fit. Inclure CUT et le seul bras candidat préspécifié (cross) de chacun des cycles H1-670 à H1-680 ayant produit des prévisions (670, 672, 673, 676, 677, 678, 679, 680). Le choix des cycles est chronologique et non fondé sur leur score. Confirmer l'égalité des horodatages, labels, seuil et CUT sur les 43 800 origines. Fusion opérationnelle exploratoire : moyenne non pondérée des neuf probabilités et vote majoritaire des huit candidats (égalité → CUT ; amplitude = moyenne des marges absolues à leur seuil, appliquée dans le sens voté et bornée [0,1]). Compare à CUT, baisse/hausse, BA/Brier et IC blocs mensuels.
+
+Plafond strictement rétrospectif : chaque fois qu'un bras présent avait raison, lui donner le choix. Dénombrer union des erreurs CUT réparables, réparations uniques par modèle et répartition par année. Ne pas traiter cela comme score prédit ni plafond du programme. Tester fixture de complémentarité et adversité, deux replays privés exacts. Aucun marché, ordre, nouvelle source ni réserve.
