@@ -1,0 +1,7 @@
+# H1-639 BOOLEANSTOP — attendre les deux signaux ou fermer au premier
+
+Quand les directions du corps et des mèches du préfixe s’accordent, le mot attend les deux événements successifs ; sinon il se ferme dès le premier. Sur 43 056 fenêtres ajustables, 18 031 exigent les deux signaux (41,9 %) et 18 074 se terminent avec un dernier fragment ouvert (42,0 %). La rotation de la piste mèche change 32 226 signatures et 255 décisions. Les tests synthétiques vérifient que les événements non simultanés peuvent former une conjonction et qu’une fermeture acquise n’est pas réécrite.
+
+Sur 43 800 origines : **55,652 %** de précision équilibrée, contre **55,705 %** mèche tournée, **55,701 %** toujours ET, **55,646 %** toujours OU, **55,671 %** marges seules et **55,714 % CUT**. Écart vs CUT −0,062 point, IC95 mensuel [−0,226 ; +0,106]. Brier légèrement meilleur que CUT (0,245521 vs 0,245642), mais le témoin OU est également meilleur sur ce critère et ne confirme pas la contribution du routage. Pas de progrès directionnel établi.
+
+[Protocole préalable](PROTOCOL.md), [métriques](metrics.json), [outil](../../../research/token_grammar/booleanstop_h1.py). Deux replays exacts (métriques et prédictions privées) par `PYTHONPATH=$PWD/deps:$PWD:$PWD/research/token_grammar OPENBLAS_NUM_THREADS=1 python -m research.token_grammar.booleanstop_h1 exotic639/a`. Calendrier/périmètre antérieurs à 2022, aucune réserve.
