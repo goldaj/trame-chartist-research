@@ -1,0 +1,102 @@
+{
+  "adjustable": 1706,
+  "alphabet_observed": {
+    "bracelet": 30,
+    "necklace": 36,
+    "phase": 8,
+    "raw": 254
+  },
+  "alphabet_possible": {
+    "bracelet": 30,
+    "necklace": 36,
+    "phase": 8,
+    "raw": 256
+  },
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "03f4b41f8ba08ef89eb9e4456a0d368ef9e7794b6fea3bd9519d1a9eeec9e2c1",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.03145570085752663,
+          0.0007696325278311577
+        ],
+        "delta": -0.014995130745810381,
+        "lower_corrected": -0.035313469556641164
+      },
+      "cross-bracelet": {
+        "ci95": [
+          -0.004916687567586592,
+          0.01433704559266843
+        ],
+        "delta": 0.004744958481613271,
+        "lower_corrected": -0.006310088529916516
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.010352584502941742,
+          0.017947569873515538
+        ],
+        "delta": 0.0031435953317910936,
+        "lower_corrected": -0.013091199563016258
+      },
+      "cross-phase": {
+        "ci95": [
+          -0.015451065526736621,
+          0.022086393841635323
+        ],
+        "delta": 0.0029692193143463497,
+        "lower_corrected": -0.019309190847530973
+      },
+      "cross-raw": {
+        "ci95": [
+          -0.006550263099761061,
+          0.0198732584848984
+        ],
+        "delta": 0.006955732626658051,
+        "lower_corrected": -0.008774576718019532
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "bracelet": {
+        "ba": 0.5254655356964,
+        "brier": 0.24789743320654312,
+        "changed_vs_reference": 300
+      },
+      "cross": {
+        "ba": 0.5302104941780132,
+        "brier": 0.24795694277671845,
+        "changed_vs_reference": 286
+      },
+      "margins": {
+        "ba": 0.5270668988462222,
+        "brier": 0.24777370722741016,
+        "changed_vs_reference": 188
+      },
+      "phase": {
+        "ba": 0.5272412748636669,
+        "brier": 0.24791813753749065,
+        "changed_vs_reference": 377
+      },
+      "raw": {
+        "ba": 0.5232547615513552,
+        "brier": 0.24791186154382164,
+        "changed_vs_reference": 220
+      }
+    }
+  },
+  "protocol": "e9259f8e5b29d3c50116c3c189fb538afcc97904",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "unseen_training_origins": {
+    "bracelet": 6,
+    "necklace": 11,
+    "raw": 176
+  }
+}
