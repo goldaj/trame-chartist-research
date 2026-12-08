@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 05 h 13 : 497 cycles horaires et 413 quotidiens
+
+- 910 cycles et audits numérotés. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- Diversité des décisions : [974 suites H+1](../results/experiments/20261208_s3r_exotic_aliasclock/REPORT.md) sur 1 157 variantes et témoins et [927 suites J+1](../results/experiments/20261208_s3r_d1_aliaslegacy/REPORT.md) sur 1 457. Ce ne sont pas des nombres de grammaires uniques. [L’accord de trois grammaires H+1 contre CUT](../results/experiments/20261208_s3r_exotic_shapejury/REPORT.md) corrige 77 fois et dégrade 95 fois.
+- Découpages : [transpositions corps–mèches H+1](../results/experiments/20261208_s3r_exotic_transpose/REPORT.md) 55,718 %, aucun gain établi ; [annulation du solde](../results/experiments/20261208_s3r_exotic_debtword/REPORT.md) 55,475 %. [Premier mot J+1](../results/experiments/20261208_s3r_d1_clauseforecast/REPORT.md) : symbole 48,03 % contre 48,41 % majoritaire, direction 52,33 %. [Graphe de volume](../results/experiments/20261208_s3r_d1_thermograph/REPORT.md) 53,20 %, sous son témoin décalé.
+- Macro : [quatre dates de publication SOFR recoupées](../results/experiments/20261208_s3r_exotic_repopubclock/REPORT.md), sans horodatage historique complet. [Crédit Fed et positions à levier CFTC](../results/experiments/20261208_s3r_d1_creditcrowd/REPORT.md) : 54,512 %, aucune décision changée par l'interaction au-delà de la fusion additive.
+
 ## 8 décembre, 04 h 43 : 491 cycles horaires et 407 quotidiens
 
 - 898 cycles et audits numérotés. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
