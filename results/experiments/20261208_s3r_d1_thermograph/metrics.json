@@ -1,0 +1,74 @@
+{
+  "adjustable": 1706,
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "1e74484a212b66dd62be0696bdfa7429c4aaf8971874ebb89c2f69950b4ee99b",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.02760888033112589,
+          0.0009787975990977675
+        ],
+        "delta": -0.01321939157854346,
+        "lower_corrected": -0.029630008194772628
+      },
+      "cross-fixed": {
+        "ci95": [
+          -0.004109786832709133,
+          0.010316556280084923
+        ],
+        "delta": 0.0031345446734462046,
+        "lower_corrected": -0.005388496731762819
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.00719996741468856,
+          0.016802561671930377
+        ],
+        "delta": 0.0049193344990580146,
+        "lower_corrected": -0.009319892833433468
+      },
+      "cross-rotated": {
+        "ci95": [
+          -0.01493582420098236,
+          0.007601561516089351
+        ],
+        "delta": -0.00406917599186174,
+        "lower_corrected": -0.016834125769025328
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5319862333452802,
+        "brier": 0.2479542176324931,
+        "changed_vs_reference": 229
+      },
+      "fixed": {
+        "ba": 0.528851688671834,
+        "brier": 0.2479147247602145,
+        "changed_vs_reference": 226
+      },
+      "margins": {
+        "ba": 0.5270668988462222,
+        "brier": 0.24777370722741016,
+        "changed_vs_reference": 188
+      },
+      "rotated": {
+        "ba": 0.5360554093371419,
+        "brier": 0.2477160006467359,
+        "changed_vs_reference": 247
+      }
+    }
+  },
+  "protocol": "cd95ebe4e8ea97e57e9faa8090173df2b255d75f",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "terminal_second_diff_vs_fixed_pct": 96.71746776084407,
+  "terminal_second_sign_changed_vs_fixed_pct": 2.5205158264947247
+}
