@@ -1249,6 +1249,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [680 ACCENTDEBT](experiments/20261208_s3r_exotic_accentdebt/REPORT.md) : attendre l’accent suivant 55,686 %, intervalle fixe 55,681 %, CUT 55,714 %.
 - [681 REPAIRCEILING](experiments/20261208_s3r_exotic_repairceiling/REPORT.md) : huit candidats récents, fusion 55,675 %, CUT 55,714 %, plafond oracle 58,850 %.
 - [682 EXTREMABRACKET](experiments/20261208_s3r_exotic_extremabracket/REPORT.md) : ordre certifié M1 55,638 %, première touche 55,593 %, OHLC seul 55,648 %, CUT 55,714 %.
+- [683 SCALEGEAR](experiments/20261208_s3r_exotic_scalegear/REPORT.md) : le régime du jour choisit les coupes, 55,705 %, marges 55,718 % brut, CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
