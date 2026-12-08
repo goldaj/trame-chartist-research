@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 16 h 33 : 633 cycles horaires et 548 quotidiens
+
+- 1 181 cycles et audits numérotés (+8 depuis 16 h 13), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- [Douze éditions prix import/export 2021](../results/experiments/20261208_s3r_d1_bordercalendar/REPORT.md), onze après PPI et une avant, aucune collision quotidienne et pas de fit.
+- Diagnostics inter-places : [H+1](../results/experiments/20261208_s3r_exotic_dualvenueaudit/REPORT.md) 7,4 % de signes discordants, 37,3 % sous 0,05 % d'amplitude ; [J+1](../results/experiments/20261208_s3r_d1_dualvenueday/REPORT.md) 2,35 % sur support distinct. Les grammaires testées ne battent pas leurs repères même sur signes concordants.
+- Exotiques : [liaison parent 4h/enfant H1](../results/experiments/20261208_s3r_exotic_subclausefit/REPORT.md) 55,593 %, [silence après accent](../results/experiments/20261208_s3r_exotic_refractory/REPORT.md) 55,583 %, [rimes de corps et de mèches](../results/experiments/20261208_s3r_d1_maskedrhymes/REPORT.md) 52,283 %, [mèche puis retour confirmé](../results/experiments/20261208_s3r_d1_echoinside/REPORT.md) 53,097 %. Aucun gain établi.
+
 ## 8 décembre, 16 h 13 : 629 cycles horaires et 544 quotidiens
 
 - 1 173 cycles et audits numérotés (+8 depuis 15 h 53), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
