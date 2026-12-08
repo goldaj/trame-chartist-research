@@ -1,0 +1,5 @@
+# D1-469 OBLIQUESPLINE — résultat exploratoire
+
+Même token que SCALECHIASM, avec hyperplans obliques et deux charnières par projection. Le bras oblique change **29 décisions** contre l’original, **25** contre les mêmes charnières sur les axes natifs. Précision équilibrée **54,046 %** contre 54,419 % axes, 54,122 % duplication linéaire, 54,326 % original reproduit, et 54,521 % TWIN. Écart vs axes −0,373 point, IC95 [−0,970 ; +0,260]. Brier nominal 0,246840, moins bon que les axes ou la duplication linéaire ; aucun gain établi attribuable à l’obliquité.
+
+[Protocole préalable](PROTOCOL.md) · [Métriques](metrics.json) · [Code](../../../research/token_grammar/obliquespline_d1.py). 1 826 origines, 605 ajustables, seuil et repli inchangés. Relecture : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python research/token_grammar/obliquespline_d1.py daily469/a` et dossier `b`, fichiers identiques. SHA-256 des prévisions privées `7467b03fa3c517896a040b736435b7fce9b8a604cbbbb3618cf14bd8a0e31b77`. Réserve 2022–26 fermée, aucun ordre.
