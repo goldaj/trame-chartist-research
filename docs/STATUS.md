@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 16 h 13 : 629 cycles horaires et 544 quotidiens
+
+- 1 173 cycles et audits numérotés (+8 depuis 15 h 53), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- [Qualification avant l'annonce industrielle](../results/experiments/20261208_s3r_d1_ppiwaitmask/REPORT.md) : le cap laisse 24 h à H1, zéro jour à J+1. [Fenêtre H1 entière](../results/experiments/20261208_s3r_exotic_ppiwaittoken/REPORT.md) : 54,222 % contre 54,306 % PPI précédent et 54,821 % CUT sur 1 530 h. [Premières éditions import/export](../results/experiments/20261208_s3r_d1_borderprice/REPORT.md) : quatre sources et horloges distinctes, aucun fit.
+- H+1 : [lecture par analogie du successeur](../results/experiments/20261208_s3r_exotic_querysuffix/REPORT.md) 55,660 % ; [retours inter-places](../results/experiments/20261208_s3r_exotic_basiswalk/REPORT.md) 55,938 % contre 56,143 % CUT à couverture identique.
+- J+1 : [calibration par cellules forme–confiance](../results/experiments/20261208_s3r_d1_marginthermostat/REPORT.md) 52,395 %, sous Ridge et TWIN. [Toutes les lectures valides](../results/experiments/20261208_s3r_d1_partialorder/REPORT.md) 53,046 %, contre 52,377 % lecture unique ; pas de gain établi.
+
 ## 8 décembre, 15 h 53 : 625 cycles horaires et 540 quotidiens
 
 - 1 165 cycles et audits numérotés (+8 depuis 15 h 33), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
