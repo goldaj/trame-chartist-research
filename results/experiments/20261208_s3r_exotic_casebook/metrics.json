@@ -1,0 +1,65 @@
+{
+  "adjustable": 43056,
+  "coverage": 43800,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "13fb04f36237dcb37bc0a0ded622e86b0b5109382d4615af7f5c9c5019af6f83",
+  "observed_full_states": 27,
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.002518163725068559,
+          0.0008401514929076231
+        ],
+        "delta": -0.0008642305945034678,
+        "lower_corrected": -0.0026562355140673658
+      },
+      "cross-lagged": {
+        "ci95": [
+          -0.0007677941307928093,
+          0.002715669074616805
+        ],
+        "delta": 0.0009403902492196581,
+        "lower_corrected": -0.0008959840300962104
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.001609759164180663,
+          0.0017115301450533874
+        ],
+        "delta": 5.2810022915572574e-05,
+        "lower_corrected": -0.0017828579596778065
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.556278493867119,
+        "brier": 0.24570159920913504,
+        "changed_vs_reference": 1298
+      },
+      "lagged": {
+        "ba": 0.5553381036178994,
+        "brier": 0.24569584415640744,
+        "changed_vs_reference": 1031
+      },
+      "margins": {
+        "ba": 0.5562256838442035,
+        "brier": 0.24563652901065502,
+        "changed_vs_reference": 351
+      }
+    }
+  },
+  "protocol": "418cf0c7b0dc90749a0cabd82041d8110a10c231",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "supported": {
+    "cross": 41639,
+    "lagged": 41637,
+    "margins": 42962
+  }
+}
