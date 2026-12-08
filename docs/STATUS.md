@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 23 h 45 : 719 cycles horaires et 634 quotidiens
+
+- 1 353 cycles et audits numérotés (+7 depuis 23 h 30), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- H+1 : [stabilité des coupes](../results/experiments/20261208_s3r_exotic_cutstability/REPORT.md) 55,661 %, contrôle continu 55,668 %. [Audit TRAIN](../results/experiments/20261208_s3r_exotic_trainproof/REPORT.md) : 529 archives sans trace explicite de TRAIN. Quatre familles [reconstruites](../results/experiments/20261208_s3r_exotic_oofseed/REPORT.md) sur 34 320 heures hors pli avant 2017, moyenne 53,711 % en interne ; ne pas comparer à CUT.
+- J+1 : [transfert entre H1 et H2](../results/experiments/20261208_s3r_d1_scalelexicon/REPORT.md), légère différence descriptive du coût par symbole, mais 53,216 % de direction. [457 archives](../results/experiments/20261208_s3r_d1_trainingledger/REPORT.md) ne couvrent que MONITOR ; la [reconstruction interne](../results/experiments/20261208_s3r_d1_oofseed/REPORT.md) donne 1 402 origines et quatre grammaires, aucun test MONITOR. Prochain pas : préspécifier la sélection et les témoins à partir de ces prévisions internes.
+
 ## 8 décembre, 23 h 30 : 716 cycles horaires et 630 quotidiens
 
 - 1 346 cycles et audits numérotés (+9 depuis 23 h 04), pas autant de grammaires uniques. CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
