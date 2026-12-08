@@ -982,6 +982,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [546 FLOWHALF-FIT](experiments/20261208_s3r_exotic_flowhalf_fit/REPORT.md) : 54,951 % sur 2 078 heures ajustées, sous CUT 55,097 % à support égal.
 - [547 RECORDPUNCT](experiments/20261208_s3r_exotic_recordpunct/REPORT.md) : la ponctuation au double record change 88,7 % des mots ; 55,704 % sous CUT.
 - [548 RETARGETARRIVAL](experiments/20261208_s3r_exotic_retargetarrival/REPORT.md) : 14 blocs réconciliés, aucune différence d’origine admissible sur les deux frontières.
+- [549 SPARSEPUNCT](experiments/20261208_s3r_exotic_sparsepunct/REPORT.md) : 5 groupes actifs sur 177, 55,710 % sous CUT.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
