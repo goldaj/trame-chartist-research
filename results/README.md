@@ -414,6 +414,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [404 CANCELAGE](experiments/20261208_s3r_d1_cancelage/REPORT.md), deux ordres d’annulation conservent le même net ; 53,80 % pour la pile, sous TWIN.
 - [405 WAVEBALLOT](experiments/20261208_s3r_d1_waveballot/REPORT.md), projections non linéaires 53,33 % contre 52,38 % en linéaire et 54,52 % TWIN.
 - [406 HALVINGWINDOW](experiments/20261208_s3r_d1_halvingwindow/REPORT.md), deux horloges de bloc divergent de 55 minutes autour du halving de 2020.
+- [407 SHEARWORD](experiments/20261208_s3r_d1_shearword/REPORT.md), deux contrôles d’ordre algébriquement équivalents, aucun gain sur TWIN.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
