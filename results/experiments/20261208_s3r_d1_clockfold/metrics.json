@@ -1,0 +1,79 @@
+{
+  "adjustable": 1706,
+  "boundary_different_vs_lag": 824,
+  "coverage": 1826,
+  "decisions_vs_fixed": 86,
+  "fraction_short": {
+    "current": 0.597303634232122,
+    "lag": 0.597303634232122
+  },
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "ed34a8bac81257212983aecef1cb0797ed3401a78a67dc64f3dc6f49774f572a",
+  "mean_absolute_ratio_difference": 0.705289988694444,
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0240750878955033,
+          0.005734063804348785
+        ],
+        "delta": -0.009493537226564541,
+        "lower_corrected": -0.026029807757701355
+      },
+      "cross-fixed": {
+        "ci95": [
+          -0.013269377757961772,
+          0.010140550535983296
+        ],
+        "delta": -0.0013551852428412836,
+        "lower_corrected": -0.015121379235071678
+      },
+      "cross-lag": {
+        "ci95": [
+          -0.006790587070890222,
+          0.016210710362810812
+        ],
+        "delta": 0.004917524367389126,
+        "lower_corrected": -0.008099383600906934
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.01625390135366906,
+          0.008087020456703597
+        ],
+        "delta": -0.0038139474265358464,
+        "lower_corrected": -0.018714907810811025
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5357120876972591,
+        "brier": 0.24801884641412497,
+        "changed_vs_reference": 120
+      },
+      "fixed": {
+        "ba": 0.5370672729401004,
+        "brier": 0.24794877615861796,
+        "changed_vs_reference": 138
+      },
+      "lag": {
+        "ba": 0.53079456332987,
+        "brier": 0.2478339349463944,
+        "changed_vs_reference": 170
+      },
+      "margins": {
+        "ba": 0.5395260351237949,
+        "brier": 0.24774021029100657,
+        "changed_vs_reference": 109
+      }
+    }
+  },
+  "protocol": "3bb87c15f5e58865f735638742cb4f4e067386e9",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b"
+}
