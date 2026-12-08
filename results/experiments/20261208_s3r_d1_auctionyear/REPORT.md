@@ -1,0 +1,7 @@
+# D1-376 · AUCTIONYEAR : 18 adjudications, deux familles à ne pas mélanger
+
+L’[ancienne API Fiscal Data](https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/) renvoie 18 adjudications à échéance initiale de dix ans en 2021, sur 12 mois et sept titres distincts. Douze sont nominales et six indexées sur l’inflation : le type `Note` seul ne les sépare pas. Sur l’ensemble, six adjudications sont initiales et douze sont des réouvertures.
+
+Les 18 ratios publiés sont reproduits en excluant les soumissions et allocations SOMA du numérateur et du dénominateur, avec arrondi à deux décimales. Dans 18/18 lignes, la somme des allocations acceptées des trois classes égale le montant compétitif accepté. La part indirecte agrégée par adjudication s’étend de 56,8 % à 77,2 % ; cette dispersion mélange les deux familles et ne mesure aucune capacité prédictive. Les 18 couples de noms PDF/XML sont présents et les deux cas [déjà recoupés](../20261208_s3r_d1_auctionlegacy/REPORT.md) concordent. Les 16 autres éditions et leurs heures ne sont pas authentifiées par ce cycle.
+
+[Protocole](PROTOCOL.md), [code](../../../research/s3r_d1/auctionyear_d1_376.py), [empreintes et agrégats](metrics.json). Deux relectures identiques. `python research/s3r_d1/auctionyear_d1_376.py` nécessite les réponses D1-374 et D1-376 en cache ; `--fetch` relance seulement la requête annuelle bornée. Aucun ajustement ou score BTC ; réserve fermée.
