@@ -1,0 +1,5 @@
+# D1-464 SPIKEPRINT — résultat exploratoire
+
+Retenir les pics et creux trop courts pour survivre à un filtre de largeur trois produit un alphabet différent du résidu à la médiane locale : **1 687/1 706 mots changent**, mais seulement **18 décisions**. Précision équilibrée **52,834 %** contre 52,622 % médiane, 52,563 % marges et 54,521 % TWIN. Écart −1,686 point contre TWIN, IC95 [−3,359 ; −0,049]. Brier 0,247952, moins bon que TWIN 0,247736. Aucun gain du mécanisme à cette résolution ni de raison de le réoptimiser sur les mêmes jours.
+
+[Protocole préalable](PROTOCOL.md) · [Métriques](metrics.json) · [Code](../../../research/token_grammar/spikeprint_d1.py). Bitstamp BTC/USD, 1 826 origines et 1 706 ajustables, seuil et repli inchangés. Relecture : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python research/token_grammar/spikeprint_d1.py daily464/a` et dossier `b`, fichiers identiques. SHA-256 des prévisions privées `2e7d237f520c0d9d92a2a8f7b5fbf8481bfa2a9615fd70abcb7668272a016723`. Réserve 2022–26 fermée, aucun ordre.
