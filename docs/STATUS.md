@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 00 h 45 : 730 cycles horaires et 645 quotidiens
+
+- 1 375 cycles et audits numérotés (+6 depuis 00 h 25, les réveils ne garantissent pas un calcul continu). Les références de direction restent CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- H+1 : [sauts d’ouverture](../results/experiments/20261209_s3r_exotic_openseam/REPORT.md), accord sur 3,81 % des fenêtres ; [cadence à deux accents](../results/experiments/20261209_s3r_exotic_tempocarry/REPORT.md) 55,677 %, témoin de récence 55,673 %. [EIA](../results/experiments/20261209_s3r_exotic_oilrebase/REPORT.md), deux ruptures de méthode pré-2017, pas de fit.
+- J+1 : [encours FIMA](../results/experiments/20261209_s3r_d1_fimausage/REPORT.md), deux éditions non nulles au million près ; [phase héritée](../results/experiments/20261209_s3r_d1_phaseinherit/REPORT.md) 53,546 %, fixe 53,724 % ; [quatre souches de boosting](../results/experiments/20261209_s3r_d1_stumpphrase/REPORT.md) 52,294 % sur même ordre que Ridge 53,054 %.
+
 ## 9 décembre, 00 h 25 : 727 cycles horaires et 642 quotidiens
 
 - 1 369 cycles et audits numérotés (+8 depuis 00 h 05). Les références de direction restent CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
