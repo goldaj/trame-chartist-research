@@ -1,0 +1,3 @@
+# H1-467 · AUCTIONPAIRONE : terminer la seule paire déjà commencée
+
+Reprendre uniquement le 29 janvier 2019, où H1-464 dispose déjà d’un sept ans authentifié. Une nouvelle requête XML TreasuryDirect `R_20190129_1.xml` pour le deux ans et, comme témoin documentaire de date/ratio si besoin, une requête PDF officiel homonyme dans l’archive 2019. Réutiliser le sept ans H1-464, contrôler l’empreinte, CUSIP, date et ratio D1-379, comparer les heures brutes de clôture et de résultat si les deux champs existent. Le PDF ne supplée pas une heure XML manquante. Sans fuseau indiqué, pas de jointure UTC ; ne pas généraliser à d’autres paires. Publier état, empreintes et relecture déterministe. Aucun modèle, données BTC, ordres ou réserve.
