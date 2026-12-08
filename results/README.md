@@ -1263,6 +1263,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [687 VENUESTATUSCLOCK](experiments/20261208_s3r_exotic_venuestatusclock/REPORT.md) : 0/3 premiers bulletins Coinbase horodatés qualifiés ; chronologie racontée non utilisable comme temps d’annonce.
 - [688 SESSIONPOLYCLOCK](experiments/20261208_s3r_exotic_sessionpolyclock/REPORT.md) : actions/taux à Thanksgiving séparés d’une heure ; ordre des horloges inversé en juillet 2020.
 - [689 LATTICERETURN](experiments/20261208_s3r_exotic_latticereturn/REPORT.md) : retour conjoint corps/mèches 55,7128 %, CUT 55,7143 %, pas de gain.
+- [690 REPAIREXTENSION](experiments/20261208_s3r_exotic_repairextension/REPORT.md) : +447 erreurs réparables distinctes, plafond non prédictif 59,874 %, moyenne 55,699 %, CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
