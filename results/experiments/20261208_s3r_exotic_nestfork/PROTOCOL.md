@@ -1,0 +1,4 @@
+# H1-475 NESTFORK — protocole gelé
+H1-473 n'a pas amélioré CUT avec Ridge. Hypothèse indépendante du réglage Ridge : une règle non linéaire peu profonde détecte une sous-situation où l'inclusion compte. Figer les six traits d'inclusion et quatre marges de NESTSPAN sur les mêmes 43 800 origines.
+Bras principal : arbre de régression résiduelle y−q, profondeur maximale 2, au moins 300 par feuille, graine 20261208. Centrer la sortie de l'arbre par sa moyenne TRAIN, l'atténuer par 1/2 comme la correction Ridge et clipper à [0,1]. Témoins : même arbre avec les marges seules, arbre avec grammaire des largeurs, Ridge sur les inclusions, CUT inchangé. Pas de balayage. Entraînement mensuel sur passé, min 720/embargo 20h, repli identique.
+Rapporter BA, Brier, différences de décisions, CI groupé par mois, décompte des premières divisions de l'arbre. Vérification des sources, fixtures, double replay exact. Aucun fit sur 2022–26 ni PnL.
