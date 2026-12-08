@@ -1301,6 +1301,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [706 MIRRORFENCE](experiments/20261208_s3r_exotic_mirrorfence/REPORT.md) : miroir 55,676 % contre parallèle 55,745 % nominal et CUT 55,714 %.
 - [707 TERNARYVORTEX](experiments/20261208_s3r_exotic_ternaryvortex/REPORT.md) : croisement des voix 55,7095 %, voix séparées 55,7093 %, CUT 55,7143 %.
 - [708 DISAGREEMENTRISK](experiments/20261208_s3r_exotic_disagreementrisk/REPORT.md) : l’arbitre prudent change 25 décisions, 10 corrections et 15 dégradations, sous CUT.
+- [709 ETFDECISIONCLOCK](experiments/20261208_s3r_exotic_etfdecisionclock/REPORT.md) : trois inspections publiques horodatées sur deux dossiers ETP spot, première publication SEC non attestée, pas de fit.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
