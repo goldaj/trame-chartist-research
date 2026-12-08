@@ -1,0 +1,77 @@
+{
+  "adjustable": 1706,
+  "bridge_count": 6,
+  "bridged_days": 6,
+  "changed_vs_lag": 0,
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "98e5908cae13e1f20699c30e607253891503eb422a0a7b9fddf0b4ce011d4b96",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.028575964481349622,
+          0.0018796677818029904
+        ],
+        "delta": -0.013052256087774494,
+        "lower_corrected": -0.03056415557101276
+      },
+      "cross-lag": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "lower_corrected": 0.0
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.006096566399808346,
+          0.00434089869234788
+        ],
+        "delta": -0.0005931198102017143,
+        "lower_corrected": -0.006474379455162689
+      },
+      "cross-unbridged": {
+        "ci95": [
+          -0.0005974432783866473,
+          0.004519901832962652
+        ],
+        "delta": 0.001779359430604921,
+        "lower_corrected": -0.0006258117087314149
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5321533688360491,
+        "brier": 0.24755909532897494,
+        "changed_vs_reference": 198
+      },
+      "lag": {
+        "ba": 0.5321533688360491,
+        "brier": 0.24756712161827038,
+        "changed_vs_reference": 198
+      },
+      "margins": {
+        "ba": 0.5327464886462508,
+        "brier": 0.24757309093042043,
+        "changed_vs_reference": 193
+      },
+      "unbridged": {
+        "ba": 0.5303740094054442,
+        "brier": 0.2475547050107713,
+        "changed_vs_reference": 201
+      }
+    }
+  },
+  "protocol": "d727ec7bde3d28b1a3205ad67f44e15c7fc2d364",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "stale_count": 3,
+  "word_diff": 3
+}
