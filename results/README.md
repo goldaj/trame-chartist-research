@@ -616,6 +616,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [606 FIVEFRIDAYS](experiments/20261208_s3r_d1_fivefridays/REPORT.md) : cinq dates EIA exceptionnelles, 0 h d’annonce qualifiée ; mercredi imputé admet le signal deux jours trop tôt.
 - [607 FLOWBUDGET](experiments/20261208_s3r_d1_flowbudget/REPORT.md) : coupe à budget flux 54,188 % sur support, marges 54,202 %, TWIN 54,376 %.
 - [608 FUNDCLOCK](experiments/20261208_s3r_d1_fundclock/REPORT.md) : solde d’assurance BitMEX distinct des ordres et exécutions, 0/3 snapshots contemporains qualifiés.
+- [609 ERASURESYNTAX](experiments/20261208_s3r_d1_erasuresyntax/REPORT.md) : 1 825 fenêtres sensibles à l’effacement, sept décisions changées vs neutralisation ; 53,546 % sous TWIN.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
