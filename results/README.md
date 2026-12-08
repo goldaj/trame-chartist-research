@@ -1305,6 +1305,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [708 DISAGREEMENTRISK](experiments/20261208_s3r_exotic_disagreementrisk/REPORT.md) : l’arbitre prudent change 25 décisions, 10 corrections et 15 dégradations, sous CUT.
 - [709 ETFDECISIONCLOCK](experiments/20261208_s3r_exotic_etfdecisionclock/REPORT.md) : trois inspections publiques horodatées sur deux dossiers ETP spot, première publication SEC non attestée, pas de fit.
 - [710 VOTESTABILITY](experiments/20261208_s3r_exotic_votestability/REPORT.md) : vote strict reproduit à 55,749 %, +0,035 point vs CUT ; intervalle [−0,039 ; +0,112] point.
+- [711 ISMPRETRAIN](experiments/20261208_s3r_exotic_ismpretrain/REPORT.md) : trois mois ISM 2016, mais décembre publié en janvier 2017, donc hors TRAIN initial ; pas de score.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
