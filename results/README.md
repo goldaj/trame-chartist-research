@@ -1309,6 +1309,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [710 VOTESTABILITY](experiments/20261208_s3r_exotic_votestability/REPORT.md) : vote strict reproduit à 55,749 %, +0,035 point vs CUT ; intervalle [−0,039 ; +0,112] point.
 - [711 ISMPRETRAIN](experiments/20261208_s3r_exotic_ismpretrain/REPORT.md) : trois mois ISM 2016, mais décembre publié en janvier 2017, donc hors TRAIN initial ; pas de score.
 - [712 INKTURNSTILE](experiments/20261208_s3r_exotic_inkturnstile/REPORT.md) : lire après un sommet d’amplitude, 55,741 % contre CUT 55,714 %, écart non établi.
+- [713 INTERVALTENSE](experiments/20261208_s3r_exotic_intervaltense/REPORT.md) : inclusion 55,656 %, largeur seule 55,728 % nominal, CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
