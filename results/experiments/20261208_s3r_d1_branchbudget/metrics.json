@@ -1,0 +1,89 @@
+{
+  "adjustable": 1706,
+  "coverage": 1826,
+  "decisions_vs_shallow": 180,
+  "decisions_vs_short": 182,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "eb6d4b6d52fb0b33630e40cf45d66ffb98865cb001eff58d4bbd13be12985ed7",
+  "numpy": "2.3.5",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.028870710497116953,
+          0.00981818304244771
+        ],
+        "delta": -0.009727044211862657,
+        "lower_corrected": -0.03186882774363355
+      },
+      "cross-ridge": {
+        "ci95": [
+          -0.016624362179027498,
+          0.025760616677314194
+        ],
+        "delta": 0.004509641364646266,
+        "lower_corrected": -0.020015216992872724
+      },
+      "cross-tree1s2": {
+        "ci95": [
+          -0.024973398502063662,
+          0.00843462407596999
+        ],
+        "delta": -0.008294626684478446,
+        "lower_corrected": -0.02765668692903312
+      },
+      "cross-tree1s8": {
+        "ci95": [
+          -0.011033619342044929,
+          0.01740007078132045
+        ],
+        "delta": 0.0033053004275530595,
+        "lower_corrected": -0.013453566567533697
+      },
+      "cross-tree3s2": {
+        "ci95": [
+          -0.023832612156068946,
+          0.005803000409788164
+        ],
+        "delta": -0.009229258002893759,
+        "lower_corrected": -0.0263080150895506
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.535478580711961,
+        "brier": 0.24799605838896954,
+        "changed_vs_reference": 313
+      },
+      "ridge": {
+        "ba": 0.5309689393473147,
+        "brier": 0.24814742442025417,
+        "changed_vs_reference": 181
+      },
+      "tree1s2": {
+        "ba": 0.5437732073964394,
+        "brier": 0.2477791186946654,
+        "changed_vs_reference": 98
+      },
+      "tree1s8": {
+        "ba": 0.5321732802844079,
+        "brier": 0.24803536980745336,
+        "changed_vs_reference": 207
+      },
+      "tree3s2": {
+        "ba": 0.5447078387148547,
+        "brier": 0.24756597441212,
+        "changed_vs_reference": 151
+      }
+    }
+  },
+  "protocol": "ead7276625a6f7997eda7661dd7184063f329714",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "sklearn": "1.8.0"
+}
