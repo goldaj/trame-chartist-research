@@ -862,6 +862,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [486 SURFACETYPE](experiments/20261208_s3r_exotic_surfacetype/REPORT.md), transfert de syntaxe entre surfaces : corps auxiliaire mieux prévu, mais direction BTC à 55,43 %, sous CUT.
 - [487 TARGETSEAM](experiments/20261208_s3r_exotic_targetseam/REPORT.md), 3,34 % de labels horaires divergent ; la lecture auxiliaire donne 53,55 % sur la cible officielle.
 - [488 SLOOSCLOCKJAN20](experiments/20261208_s3r_exotic_sloosclockjan20/REPORT.md), janvier 2020 recoupé : 20 éditions horodatées, ne pas utiliser la date HTML antérieure.
+- [489 CANCELWALL](experiments/20261208_s3r_exotic_cancelwall/REPORT.md), annuler entre couches donne 55,47 %, sous le découpage cloisonné et CUT.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
