@@ -1,0 +1,7 @@
+# H1-654 HELDREST — le silence au début ou à la fin du mot
+
+Un silence entre signes opposés peut être rattaché au groupe suivant (**55,596 %**) ou au précédent (**55,600 %**). À frontières identiques, 22 735 des 43 056 fenêtres ajustées changent de description, mais seulement **184** décisions diffèrent. Écart −0,004 point, IC mensuel [−0,057 ; +0,055] point. Omettre les silences des durées donne 55,606 %, les marges seules 55,634 % et CUT 55,714 % sur les mêmes 43 800 origines. Aucun bénéfice directionnel établi. Brier 0,245576 contre 0,245642 pour CUT, sans preuve de gain.
+
+307 795 clôtures de groupes comptées sur fenêtres chevauchantes (pas des événements indépendants). 5 033 fenêtres avec silence terminal en attente ; aucun zéro attribué à un groupe futur avant de l’observer. Les tests vérifient la conservation des positions sur chaque préfixe et l’absence de redécoupage d’un groupe émis. Un diagnostic de comptage initial a été corrigé : l’inversion bit à bit d’un entier 0/1 donnait un total négatif. Remplacé par un compte explicite des silences en attente ; les archives de prévision sont strictement identiques avant/après, puis deux replays finaux appariés.
+
+[Protocole](PROTOCOL.md), [métriques](metrics.json), [outil](../../../research/token_grammar/heldrest_h1.py). Commande : `PYTHONPATH=$PWD/deps:$PWD:$PWD/research/token_grammar OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python research/token_grammar/heldrest_h1.py exotic654/a`. Pré-2022 uniquement ; réserve et prédictions privées inchangées.
