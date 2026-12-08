@@ -1,0 +1,7 @@
+# H1-667 EXPECTATIONJOBMIX — deux signaux macro, mais une seule annonce fraîche
+
+Autour de **20 JOLTS (1 440 heures)**, ajouter les anticipations d’inflation déjà connues avec une interaction donne **53,333 %**. Témoins sur les mêmes heures : **53,471 %** sans interaction, **53,405 %** JOLTS seul, **53,263 %** SCE seul, **53,196 %** prix et deux horloges, **53,126 %** avec le SCE précédent, **52,849 %** CUT. Le gain apparent de +0,485 point sur CUT a un IC mensuel de [−0,278 ; +1,252]. Pas de gain établi face aux horloges, à CUT, ni de bénéfice de l’interaction par rapport à l’addition.
+
+Le candidat répare 31 décisions et en dégrade 24 face à CUT ; face aux prix et horloges 25 et 23 ; face à l’addition 1 et 3. Brier 0,248031 contre 0,248126 CUT sur le même lot. Avec repli CUT ailleurs, **55,730 %** contre **55,714 %**, delta +0,016 point et IC [−0,008 ; +0,041]. Les cinq changements d’édition SCE en cours de fenêtre brute ont été vérifiés ; la jointure ne fait qu’utiliser l’état disponible à chaque décision. Rien n'est dit sur l’interaction de deux annonces fraîches, pour laquelle le support ne passe pas.
+
+[Calendrier initial](../20261208_s3r_d1_expectationjobclock/REPORT.md), [protocole](PROTOCOL.md), [métriques](metrics.json), [outil](../../../research/token_grammar/expectationjobmix_h1.py). Deux replays exacts : `PYTHONPATH=$PWD/deps:$PWD:$PWD/research/token_grammar OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python research/token_grammar/expectationjobmix_h1.py exotic667/a`. Pas d’ordre, pas de réserve.
