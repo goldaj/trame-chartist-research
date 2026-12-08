@@ -1,0 +1,3 @@
+# D1-451 EBPARCHIVE
+
+Suite de CREDITCLOCK : sonder des éditions publiques du CSV Board de l'EBP (URL permanente) autour du 6 et du 12 juillet 2018, puis deux points préspécifiés fin 2019 et printemps 2020. Routes autorisées : index Wayback / disponibilité, page du Board, recherche ALFRED par titre ; pas de compte, frais ou contournement. Retenir preuve d'un millésime uniquement si horodatage de capture, URL de source et contenu de l'édition correspondent, et jamais comme horodatage de première diffusion. Une capture hors de la période n'est pas une édition d'époque de la période demandée. Rapporter routes interrogées, statut, couverture et limites. Ne pas publier valeurs ou données sous droits, aucun entraînement, ni lecture de réserve, ni ordre.
