@@ -1,0 +1,4 @@
+# D1-511 · BLOCKCENSOR
+L'attente déjà écoulée est classée parmi seize temps d'attente terminés. On ne suppose ni que l'attente courante est complète, ni quand le prochain bloc sera reçu. On compare au rang du dernier intervalle effectivement clos, et aux marges contenant âge brut et rythme moyen.
+Sur 1 826 jours, **54,453 %** de précision équilibrée contre **54,521 % TWIN**. Sur les **386 jours** ajustés : **57,787 %** contre **58,117 %** TWIN, **58,685 %** dernier délai clos et **59,299 %** marges seules. Brier commun 0,243750 contre 0,245609 TWIN mais 0,243566 au témoin du dernier délai. Le 59,299 % est sur un sous-ensemble, pas un score global.
+365 mots diffèrent du témoin, 27 décisions changent ; 17 attentes dépassent toutes les durées historiques locales. L'attente censurée se distingue sans apporter de gain établi. [Protocole](PROTOCOL.md), [mesures et empreintes](metrics.json), deux replays exacts. Réserve fermée ; aucun ordre.
