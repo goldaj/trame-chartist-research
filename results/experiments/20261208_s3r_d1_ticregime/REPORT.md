@@ -1,0 +1,13 @@
+# D1-601 TICREGIME — compter les premières publications et lire le bon sous-total
+
+[Protocole](PROTOCOL.md) gelé avant l’audit (967fca616aee415df2114415855a6e0a6e7e6a8a). L’[index officiel TIC](https://home.treasury.gov/archives-of-tic-monthly-data-releases) donne **144 dates de publication distinctes** de janvier 2010 à décembre 2021, 12 par année, avec mois observés distincts. Selon les dates d’édition : **84** avant 2017, **60** de 2017 à 2021. Ce sont des plafonds d’événements pour cette tranche, pas la couverture de valeurs ni des labels de prix : 84 reste sous le minimum de 90 TRAIN d’un essai événementiel avant le premier mois MONITOR. Une publication mensuelle répétée sur chaque journée ne crée pas de nouveaux événements. Les liens ZIP historiques n’ont pas été lisibles via l’outil de consultation ; les trois communiqués HTML officiels des mêmes dates l’ont été. Aucune heure de première réception n’est établie.
+
+| Première édition | Mois d’observation | Treasuries privés / officiels | Actions US privées / officielles | Flux TIC total |
+|---|---|---:|---:|---:|
+| [2011-01-18](https://home.treasury.gov/news/press-releases/tg1026) | 2010-11 | 50.6 / 11.1 | 14.5 / -1.3 | 39 |
+| [2016-01-19](https://home.treasury.gov/news/press-releases/jl0324) | 2015-11 | 37.5 / 0.9 | -13.4 / -2.9 | -3.2 |
+| [2021-01-19](https://home.treasury.gov/news/press-releases/sm1240) | 2020-11 | 30.8 / -21.2 | 60.2 / 1.7 | 214.1 |
+
+**Correction de libellé à [D1-599](../20261208_s3r_d1_ticcomposition/REPORT.md).** Dans les trois jalons, lignes 5/8 = achats étrangers **privés**, lignes 10/13 = achats étrangers **officiels**, total TIC = ligne 30. L’erreur ne change pas les nombres relevés par D1-599, mais limite leur interprétation aux sous-composantes privées ; le résultat « trois sur quatre » ne s’étend pas aux composantes combinées sans les relire. Le [communiqué d’octobre 2021](https://home.treasury.gov/news/press-releases/jy0537) confirme aussi cette hiérarchie. Une composante étrangère réunissant les deux catégories doit additionner les lignes, sans confondre cette somme avec le total TIC. Par exemple en novembre 2020, Treasuries privés +30,8 et officiels −21,2 Md$ donnent +9,6 Md$. La stabilité de numérotation sur trois jalons ne prouve pas l’équivalence conceptuelle sur toute la série.
+
+Rejeu : `node research/token_grammar/ticregime_d1.mjs results/experiments/20261208_s3r_d1_ticregime/calendar.json`. Vérifie unicité, absence de 2022, couverture des mois et sommes. Deux calculs identiques. [Dates seules](calendar.json) et [métriques](metrics.json). Aucun backtest BTC. Pour ouvrir une piste prévisionnelle, qualifier des éditions antérieures ou préspécifier un modèle d’état lent en comptant les dates effectivement distinctes.
