@@ -1,0 +1,247 @@
+{
+  "adjusted_edition_signs": {
+    "0": 0,
+    "1": 16,
+    "-1": 4
+  },
+  "adjusted_editions": 20,
+  "changed_vs_additive": 28,
+  "changed_vs_stale": 53,
+  "eligible_editions": 35,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "a215dca07346dce2c149476848e1343bda5502e8ce13085de8301decbc43e18c",
+  "matched": {
+    "n": 1440,
+    "paired_month": {
+      "cross-additive": {
+        "ci95": [
+          -0.0015364658117646367,
+          0.010352279626827766
+        ],
+        "delta": 0.00423728813559332,
+        "lower_corrected": -0.0025956473353853423
+      },
+      "cross-base": {
+        "ci95": [
+          -0.006945958257066115,
+          0.01236337785803027
+        ],
+        "delta": 0.0022344169676762338,
+        "lower_corrected": -0.009028952826548408
+      },
+      "cross-macro": {
+        "ci95": [
+          -0.004964793922809255,
+          0.020750760650506114
+        ],
+        "delta": 0.008995554320644694,
+        "lower_corrected": -0.007026405300262409
+      },
+      "cross-price": {
+        "ci95": [
+          -0.0053034560729892325,
+          0.010872573049595782
+        ],
+        "delta": 0.002327035287579937,
+        "lower_corrected": -0.006469139532096846
+      },
+      "cross-stale": {
+        "ci95": [
+          -0.012279024446473292,
+          0.0034953012277774914
+        ],
+        "delta": -0.0034847642863758965,
+        "lower_corrected": -0.014428970253495935
+      }
+    },
+    "scores": {
+      "additive": {
+        "ba": 0.5326363804760581,
+        "brier": 0.24803640640837557,
+        "changed_vs_reference": 87
+      },
+      "base": {
+        "ba": 0.5346392516439752,
+        "brier": 0.247639742167305,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5368736686116514,
+        "brier": 0.24803321470743236,
+        "changed_vs_reference": 103
+      },
+      "macro": {
+        "ba": 0.5278781142910067,
+        "brier": 0.24819946507432933,
+        "changed_vs_reference": 72
+      },
+      "price": {
+        "ba": 0.5345466333240715,
+        "brier": 0.24747963378433846,
+        "changed_vs_reference": 66
+      },
+      "stale": {
+        "ba": 0.5403584328980273,
+        "brier": 0.2480349217895719,
+        "changed_vs_reference": 88
+      }
+    }
+  },
+  "min_train_editions": 15,
+  "per_year": {
+    "2020": {
+      "editions": 8,
+      "scores": {
+        "additive": {
+          "ba": 0.5687678213917369,
+          "brier": 0.24495101186386303,
+          "changed_vs_reference": 48
+        },
+        "base": {
+          "ba": 0.5696050476248256,
+          "brier": 0.24320512820682627,
+          "changed_vs_reference": 0
+        },
+        "cross": {
+          "ba": 0.5728204817084268,
+          "brier": 0.24509751720999823,
+          "changed_vs_reference": 62
+        },
+        "macro": {
+          "ba": 0.5736577079415155,
+          "brier": 0.24496500127905574,
+          "changed_vs_reference": 42
+        },
+        "price": {
+          "ba": 0.5658314627191652,
+          "brier": 0.24316712283491626,
+          "changed_vs_reference": 26
+        },
+        "stale": {
+          "ba": 0.5803676515197476,
+          "brier": 0.2445671163979925,
+          "changed_vs_reference": 48
+        }
+      },
+      "support": 576
+    },
+    "2021": {
+      "editions": 12,
+      "scores": {
+        "additive": {
+          "ba": 0.5109542473847606,
+          "brier": 0.2500933361047172,
+          "changed_vs_reference": 39
+        },
+        "base": {
+          "ba": 0.5148120941754288,
+          "brier": 0.2505961514742908,
+          "changed_vs_reference": 0
+        },
+        "cross": {
+          "ba": 0.5155279003554902,
+          "brier": 0.24999034637238846,
+          "changed_vs_reference": 41
+        },
+        "macro": {
+          "ba": 0.5005603127027447,
+          "brier": 0.2503557742711784,
+          "changed_vs_reference": 30
+        },
+        "price": {
+          "ba": 0.5173053516565417,
+          "brier": 0.25035464108395333,
+          "changed_vs_reference": 40
+        },
+        "stale": {
+          "ba": 0.5167745290960467,
+          "brier": 0.2503467920506249,
+          "changed_vs_reference": 40
+        }
+      },
+      "support": 864
+    }
+  },
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-additive": {
+        "ci95": [
+          -0.00004586588521366397,
+          0.00035127000738658645
+        ],
+        "delta": 0.00014091784489644876,
+        "lower_corrected": -0.00008699114831419607
+      },
+      "cross-base": {
+        "ci95": [
+          -0.00022697117602176186,
+          0.00038760930713482015
+        ],
+        "delta": 0.00007683364319444053,
+        "lower_corrected": -0.00029436149581136824
+      },
+      "cross-macro": {
+        "ci95": [
+          -0.00012702555195793775,
+          0.0007248166851894829
+        ],
+        "delta": 0.0002951224440814748,
+        "lower_corrected": -0.00019743457163613697
+      },
+      "cross-price": {
+        "ci95": [
+          -0.0001633060067644493,
+          0.00033335754682773386
+        ],
+        "delta": 0.00008193341979145785,
+        "lower_corrected": -0.0001964761508831392
+      },
+      "cross-stale": {
+        "ci95": [
+          -0.0004122492515462456,
+          0.0001225689516337057
+        ],
+        "delta": -0.00011488164911521714,
+        "lower_corrected": -0.0004636388505868627
+      }
+    },
+    "scores": {
+      "additive": {
+        "ba": 0.5570786402599205,
+        "brier": 0.24565503618846157,
+        "changed_vs_reference": 87
+      },
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5572195581048169,
+        "brier": 0.24565493125582782,
+        "changed_vs_reference": 103
+      },
+      "macro": {
+        "ba": 0.5569244356607355,
+        "brier": 0.24566039702131484,
+        "changed_vs_reference": 72
+      },
+      "price": {
+        "ba": 0.5571376246850255,
+        "brier": 0.24563673133506855,
+        "changed_vs_reference": 66
+      },
+      "stale": {
+        "ba": 0.5573344397539322,
+        "brier": 0.24565498737907626,
+        "changed_vs_reference": 88
+      }
+    }
+  },
+  "ppi_later_adjusted": 0,
+  "ppi_later_all": 1,
+  "protocol": "ee8376ba16dc7f07765cd381266b1c5b140a28a3",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "source_series_sha256": "1bab032d5be0867fea99eb741f5aa0603607bc70af69f979b4dcbb753a301735"
+}
