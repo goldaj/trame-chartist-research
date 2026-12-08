@@ -467,6 +467,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [457 COTDIALECT](experiments/20261208_s3r_d1_cotdialect/REPORT.md) : 53,868 % ; la sélection de lecture CFTC ne bat pas les lectures fixes.
 - [458 THREADMEMORY](experiments/20261208_s3r_d1_threadmemory/REPORT.md) : 53,453 % ; le retour d’une lettre n’aide pas.
 - [459 DRIFTSTITCH](experiments/20261208_s3r_d1_driftstitch/REPORT.md) : 52,368 % ; les écarts à une pente causale n’aident pas.
+- [460 WICKSEESAW](experiments/20261208_s3r_d1_wickseesaw/REPORT.md) : 54,258 %, sous les marges 54,554 % et TWIN 54,521 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
@@ -972,6 +973,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [541 LATENTCLAUSE](experiments/20261208_s3r_exotic_latentclause/REPORT.md) : type mieux prédit, direction 55,657 % sans gain.
 - [542 MARKRANK](experiments/20261208_s3r_exotic_markrank/REPORT.md) : 55,625 % ; rang de la marque récente sous le témoin retardé.
 - [543 RETARGETCLOCK](experiments/20261208_s3r_exotic_retargetclock/REPORT.md) : quatre frontières vérifiées, en-tête et médiane distants de 29 à 58 minutes.
+- [544 ATTENUATE](experiments/20261208_s3r_exotic_attenuate/REPORT.md) : 55,728 %, sous la rotation 55,733 % et les marges 55,760 % ; aucun gain établi.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
