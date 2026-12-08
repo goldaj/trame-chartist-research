@@ -1,0 +1,5 @@
+# D1-471 LEAVEGLYPH — résultat exploratoire
+
+Retirer tour à tour une clôture interne permet de repérer des virages fragiles sans altérer la cible. Face au témoin à mêmes effets mais positions tournées, **1 251/1 706 mots changent**, et 145 décisions. Le token complet obtient **52,944 %**, contre 52,893 % témoin tourné, 51,766 % marges et 54,521 % TWIN. Écart vs témoin +0,051 point, IC95 [−1,146 ; +1,235]. Devance nominalement les marges, mais le contraste ne résiste pas à la correction et ne suffit pas face à TWIN. Brier 0,247951 contre 0,247736 TWIN.
+
+[Protocole préalable](PROTOCOL.md) · [Métriques](metrics.json) · [Code](../../../research/token_grammar/leaveglyph_d1.py). Bitstamp BTC/USD, 1 826 origines, seuil et repli inchangés. Relecture : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python research/token_grammar/leaveglyph_d1.py daily471/a` et dossier `b`, fichiers identiques. SHA-256 des prévisions privées `1fe4767c3451e616ddb2f3e5cd1a04481405a796f9abbccb105920fab6546eff`. Réserve 2022–26 fermée, aucun ordre.
