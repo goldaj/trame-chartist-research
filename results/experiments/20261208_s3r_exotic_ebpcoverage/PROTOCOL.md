@@ -1,0 +1,3 @@
+# H1-537 EBPCOVERAGE
+
+Prolonger D1-451 et inventorier la couverture de 60 mois d'archives EBP 2017–21 sans lire les valeurs du CSV ni lancer de modèle. Interroger l'index Wayback CDX par URL exacte, ancien chemin /econresdata/notes/feds-notes/2016/files/ebp_csv.csv et chemin courant /econres/notes/feds-notes/ebp_csv.csv, bornes 2017–21, statuscode 200. Agréger timestamps par mois et nombre de digests uniques, sans les confondre avec des éditions mensuelles ou première mise en ligne. Si le CDX est inaccessible, utiliser API de disponibilité pour les cinq fins d'années, ancien chemin seulement, plus avril 2020 pour distinguer le timeout du cycle antérieur. Publier dates de capture, écarts et limites, aucun prix, aucun contournement, aucun label ni ordre.
