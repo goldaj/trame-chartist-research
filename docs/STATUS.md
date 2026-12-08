@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 8 décembre, 03 h 43 : 479 cycles horaires et 395 quotidiens
+
+- 874 cycles et audits numérotés. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- Crédit Fed : [19 bulletins horodatés](../results/experiments/20261208_s3r_exotic_sloosclock17/REPORT.md). Les PDF d’[avril 2018](../results/experiments/20261208_s3r_exotic_sloosclock18/REPORT.md) et d’[avril 2019](../results/experiments/20261208_s3r_exotic_sloosclock19/REPORT.md) contiennent les mêmes effectifs que les tableaux HTML datés 394 et 31 jours plus tard. [À J+1](../results/experiments/20261208_s3r_d1_creditstate/REPORT.md), 54,580 % contre 54,555 % en décalant d'une édition ; seules 11 éditions sont évaluées. [À H+1](../results/experiments/20261208_s3r_exotic_creditpulse/REPORT.md), sept décisions changées sur 384 heures issues de huit annonces, aucun gain.
+- H+1 : [arbre d’inclusions](../results/experiments/20261208_s3r_exotic_nestfork/REPORT.md) 55,473 %, sous Ridge et CUT ; [récurrence corps–mèche](../results/experiments/20261208_s3r_exotic_recallglyph/REPORT.md) 55,547 %, témoin décalé à 55,580 %.
+- J+1 : [votes des extrêmes](../results/experiments/20261208_s3r_d1_rangeballot/REPORT.md) 52,377 %, [choix par concentration du mouvement](../results/experiments/20261208_s3r_d1_shockgate/REPORT.md) 54,580 % contre 54,571 % avec la veille, et 54,741 % sans sélection sur le masque commun. Aucun gain robuste.
+
 ## 8 décembre, 03 h 13 : 473 cycles horaires et 389 quotidiens
 
 - 862 cycles et audits numérotés. Repères CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
