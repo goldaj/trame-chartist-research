@@ -884,6 +884,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [497 SHAPEJURY](experiments/20261208_s3r_exotic_shapejury/REPORT.md), 172 désaccords unanimes entraînent 77 corrections et 95 dégradations, sous CUT.
 - [498 SEAMWORD](experiments/20261208_s3r_exotic_seamword/REPORT.md), coutures 4 h à 55,613 %, presque identiques au témoin décalé, sous CUT.
 - [499 SEAMPENALTY](experiments/20261208_s3r_exotic_seampenalty/REPORT.md), six champs et pénalité induite reproduisent à 10⁻¹⁶ près les huit champs.
+- [500 FRONTIER500](experiments/20261208_s3r_exotic_frontier500/REPORT.md), panneau fixe de onze candidats : le meilleur écart de +0,004 point ne justifie aucune promotion.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
