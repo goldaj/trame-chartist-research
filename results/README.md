@@ -432,6 +432,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [422 PAYREGIME](experiments/20261208_s3r_d1_payregime/REPORT.md), paie hebdomadaire sur trois annonces à 54,325 %, sous TWIN, pas de gain établi sur le retard.
 - [423 VOLUMEACCENTETH](experiments/20261208_s3r_d1_volumeaccenteth/REPORT.md), accents de volume BTC croisés avec ETH/BTC : 52,894 %, sous le témoin décalé et TWIN.
 - [424 RANGEBRACKET](experiments/20261208_s3r_d1_rangebracket/REPORT.md), fermer à la perte d’intersection : 53,521 %, sous TWIN et le témoin permuté.
+- [425 RUBBERRIDGE](experiments/20261208_s3r_d1_rubberridge/REPORT.md), surpondérer les hésitations : 53,393 %, baisse face à TWIN, effet propre du poids non isolé.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
