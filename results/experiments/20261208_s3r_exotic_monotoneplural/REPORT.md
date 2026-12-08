@@ -1,0 +1,7 @@
+# H1-577 MONOTONEPLURAL
+
+[Protocole préalable](PROTOCOL.md), [mesures](metrics.json), [outil](../../../research/token_grammar/monotoneplural_h1.py). Même fenêtre que [MONOTONEEDIT](../20261208_s3r_exotic_monotoneedit/REPORT.md), mais on compte les analyses optimales de chaque sens au lieu de conserver seulement leur longueur. Les témoins utilisent les comptes tournés ou des bornes combinatoires déduites uniquement des vraies longueurs. Sur les 120 permutations de cinq niveaux, la programmation dynamique retrouve les comptes exhaustifs ; plusieurs chemins aux mêmes quatre longueurs ont des comptes différents. La mutation future est sans effet.
+
+43 800 origines, 43 056 ajustées. Plusieurs analyses optimales pour au moins un des quatre champs dans **42 853 fenêtres** (99,53 %). La rotation change 41 475 tokens mais **36 décisions** ; l'ablation des comptes (vraies longueurs seules avec marges) change **32 décisions**. Précision équilibrée **55,661 %**, rotation 55,671 %, bornes 55,694 %, vraies longueurs seules 55,675 %, CUT **55,714 %**. Delta sur CUT −0,053 point, IC95 % par mois [−0,196 ; +0,088]. Brier 0,2455446, du même ordre que rotation 0,2455447. Ambiguïté largement mesurée, gain directionnel non établi.
+
+Commande : `PYTHONPATH=$PWD/deps:$PWD OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m research.token_grammar.monotoneplural_h1 exotic577/a`. Deux exécutions, agrégats et sorties privées identiques octet pour octet. Réserve fermée, aucun ordre.
