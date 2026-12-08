@@ -1,0 +1,220 @@
+{
+  "adjusted_editions": 20,
+  "changed_vs_additive": 23,
+  "changed_vs_stale": 21,
+  "decisions": {
+    "additive": {
+      "degrades": 11,
+      "repairs": 12
+    },
+    "base": {
+      "degrades": 14,
+      "repairs": 21
+    },
+    "stale": {
+      "degrades": 10,
+      "repairs": 11
+    }
+  },
+  "eligible_editions": 35,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "80610ffa92f3966d8e0d4373378d528efd28dd566279a6c83a869e44b0bb33f5",
+  "matched": {
+    "n": 1440,
+    "paired_month": {
+      "cross-additive": {
+        "ci95": [
+          -0.0029503450008475872,
+          0.004168042951844836
+        ],
+        "delta": 0.000696378830083666,
+        "lower_corrected": -0.003611003861003864
+      },
+      "cross-base": {
+        "ci95": [
+          -4.6302191278088656e-05,
+          0.009627668334981155
+        ],
+        "delta": 0.004870793756124647,
+        "lower_corrected": -0.000747843121254857
+      },
+      "cross-ratio": {
+        "ci95": [
+          -0.002953316837516112,
+          0.003931091948994878
+        ],
+        "delta": -1.5432217841171436e-05,
+        "lower_corrected": -0.003537949121581034
+      },
+      "cross-stale": {
+        "ci95": [
+          -0.002836677599845727,
+          0.004180803428980794
+        ],
+        "delta": 0.0007002368845439033,
+        "lower_corrected": -0.0035490574691679558
+      }
+    },
+    "scores": {
+      "additive": {
+        "ba": 0.5326603600336421,
+        "brier": 0.24805792485609723,
+        "changed_vs_reference": 22
+      },
+      "base": {
+        "ba": 0.5284859451076012,
+        "brier": 0.2481264652732319,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5333567388637258,
+        "brier": 0.248028363806322,
+        "changed_vs_reference": 35
+      },
+      "ratio": {
+        "ba": 0.533372171081567,
+        "brier": 0.2480338243077551,
+        "changed_vs_reference": 41
+      },
+      "stale": {
+        "ba": 0.5326565019791819,
+        "brier": 0.24808378751108434,
+        "changed_vs_reference": 22
+      }
+    }
+  },
+  "min_train_editions": 15,
+  "no_latest_ces": true,
+  "per_year": {
+    "2020": {
+      "editions": 8,
+      "scores": {
+        "additive": {
+          "ba": 0.5661442006269592,
+          "brier": 0.24423019445927854,
+          "changed_vs_reference": 9
+        },
+        "base": {
+          "ba": 0.560899445382204,
+          "brier": 0.2442411453413605,
+          "changed_vs_reference": 0
+        },
+        "cross": {
+          "ba": 0.5662165420786109,
+          "brier": 0.24403335084223357,
+          "changed_vs_reference": 21
+        },
+        "ratio": {
+          "ba": 0.5663129973474801,
+          "brier": 0.24400389316575824,
+          "changed_vs_reference": 27
+        },
+        "stale": {
+          "ba": 0.5643959488787075,
+          "brier": 0.24422865827240786,
+          "changed_vs_reference": 10
+        }
+      },
+      "support": 576
+    },
+    "2021": {
+      "editions": 12,
+      "scores": {
+        "additive": {
+          "ba": 0.5104166666666666,
+          "brier": 0.250609745120643,
+          "changed_vs_reference": 13
+        },
+        "base": {
+          "ba": 0.5069444444444444,
+          "brier": 0.25071667856114616,
+          "changed_vs_reference": 0
+        },
+        "cross": {
+          "ba": 0.5115740740740741,
+          "brier": 0.2506917057823809,
+          "changed_vs_reference": 14
+        },
+        "ratio": {
+          "ba": 0.5115740740740741,
+          "brier": 0.2507204450690864,
+          "changed_vs_reference": 14
+        },
+        "stale": {
+          "ba": 0.5115740740740741,
+          "brier": 0.25065387367020203,
+          "changed_vs_reference": 12
+        }
+      },
+      "support": 864
+    }
+  },
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-additive": {
+        "ci95": [
+          -9.931986996635223e-05,
+          0.00014784275493170948
+        ],
+        "delta": 2.3486307482722957e-05,
+        "lower_corrected": -0.00012095695282147573
+      },
+      "cross-base": {
+        "ci95": [
+          -3.3412731499760085e-06,
+          0.00033420386893318884
+        ],
+        "delta": 0.00016312920822980637,
+        "lower_corrected": -2.5249433387232455e-05
+      },
+      "cross-ratio": {
+        "ci95": [
+          -0.00010201725144592111,
+          0.00010860140323071531
+        ],
+        "delta": -5.099776597017325e-06,
+        "lower_corrected": -0.00012341714283281568
+      },
+      "cross-stale": {
+        "ci95": [
+          -9.743327600665041e-05,
+          0.0001475261172573683
+        ],
+        "delta": 2.4761251631977288e-05,
+        "lower_corrected": -0.00011913575543110456
+      }
+    },
+    "scores": {
+      "additive": {
+        "ba": 0.5572823673623696,
+        "brier": 0.2456397417887398,
+        "changed_vs_reference": 22
+      },
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5573058536698523,
+        "brier": 0.24563876991861014,
+        "changed_vs_reference": 35
+      },
+      "ratio": {
+        "ba": 0.5573109534464493,
+        "brier": 0.24563894944194495,
+        "changed_vs_reference": 41
+      },
+      "stale": {
+        "ba": 0.5572810924182203,
+        "brier": 0.24564059206780783,
+        "changed_vs_reference": 22
+      }
+    }
+  },
+  "protocol": "1eb2beb6083ced33a4b4c13e376c9fa9fa54a362",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "reserve_opened": false,
+  "source_series_sha256": "ee55a736f743f9a4c40e643ade05437f7e2d65bf530579b4fd0198ae87111136"
+}
