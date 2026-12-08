@@ -630,6 +630,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [620 FROZENCAPTION](experiments/20261208_s3r_d1_frozencaption/REPORT.md) : dictionnaire partagé 50,44 % de reconstruction contre 46,63 % sans mèche, mais 53,691 % en BTC J+1 sous TWIN.
 - [621 SUPPLYPARADOX](experiments/20261208_s3r_d1_supplyparadox/REPORT.md) : trois éditions ISM horodatées, deux désaccords commandes/délais ; aucun score.
 - [622 SUPPLYRELAY](experiments/20261208_s3r_d1_supplyrelay/REPORT.md) : trois paires industrie/services, 48–96 h de décalage et huit origines D1 sans services, aucun score.
+- [623 ROTATIONSHELTER](experiments/20261208_s3r_d1_rotationshelter/REPORT.md) : sélection ETH/BTC, +0,608 point sur 605 jours appariés, non établi ; 54,724 % au total.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
