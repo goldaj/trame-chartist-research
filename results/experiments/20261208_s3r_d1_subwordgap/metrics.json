@@ -1,0 +1,79 @@
+{
+  "adjustable": 1706,
+  "boundary_different_vs_lag": 836,
+  "coverage": 1826,
+  "decisions_vs_fixed": 110,
+  "fraction_short": {
+    "current": 0.447831184056272,
+    "lag": 0.447831184056272
+  },
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "7345bab34e6be1e230d879e558b4f7954074d0431e8ee1b41795a9f554496875",
+  "mean_long_type": 0.552168815943728,
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.02557202490424572,
+          0.0008040750510680571
+        ],
+        "delta": -0.012628081900010746,
+        "lower_corrected": -0.027482778350734764
+      },
+      "cross-fixed": {
+        "ci95": [
+          -0.01444718745002222,
+          0.0038070590734018105
+        ],
+        "delta": -0.005424361234702912,
+        "lower_corrected": -0.015884301054093622
+      },
+      "cross-lag": {
+        "ci95": [
+          -0.008810493045786183,
+          0.011969183381292731
+        ],
+        "delta": 0.0012707124316222451,
+        "lower_corrected": -0.010031244409927597
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.01454526505268782,
+          0.0025301171518358426
+        ],
+        "delta": -0.006188236799011371,
+        "lower_corrected": -0.015645519993447616
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5325775430238129,
+        "brier": 0.24810252188327003,
+        "changed_vs_reference": 145
+      },
+      "fixed": {
+        "ba": 0.5380019042585158,
+        "brier": 0.24797177201762188,
+        "changed_vs_reference": 127
+      },
+      "lag": {
+        "ba": 0.5313068305921906,
+        "brier": 0.24798819094547753,
+        "changed_vs_reference": 167
+      },
+      "margins": {
+        "ba": 0.5387657798228243,
+        "brier": 0.24782772039668058,
+        "changed_vs_reference": 103
+      }
+    }
+  },
+  "protocol": "aaa6f10efa5e3dd45de6d73f0998251220e82604",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b"
+}
