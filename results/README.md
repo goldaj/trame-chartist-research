@@ -856,6 +856,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [483 VENUERANK](experiments/20261208_s3r_exotic_venuerank/REPORT.md), positions relatives synchrones entre Binance et Bitstamp : 55,61 %, sans gain établi.
 - [484 REPLAYGATE](experiments/20261208_s3r_exotic_replaygate/REPORT.md), deux désaccords récents en médiane ; le sélecteur n’a jamais assez d’observations pour changer CUT.
 - [485 WICKBRIDGE](experiments/20261208_s3r_exotic_wickbridge/REPORT.md), la visibilité avec mèches change le graphe mais n'améliore pas la direction.
+- [486 SURFACETYPE](experiments/20261208_s3r_exotic_surfacetype/REPORT.md), transfert de syntaxe entre surfaces : corps auxiliaire mieux prévu, mais direction BTC à 55,43 %, sous CUT.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
