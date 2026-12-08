@@ -1107,6 +1107,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [609 INDUSTRYEPISODE](experiments/20261208_s3r_exotic_industryepisode/REPORT.md) : avantage H1-607 sur CUT concentré aux dernières 24 h, aucun nouveau fit ni choix de fenêtre.
 - [610 RELAYPATH](experiments/20261208_s3r_exotic_relaypath/REPORT.md) : chemins de plages atteignables, 55,643 % contre CUT 55,714 %, témoin de même score après arrondi.
 - [611 PRINTTEXTURE](experiments/20261208_s3r_exotic_printtexture/REPORT.md) : fréquence et taille des échanges BTC/ETH, 55,730 % contre CUT 55,714 %, écart non établi.
+- [612 AUCTIONPHASE](experiments/20261208_s3r_exotic_auctionphase/REPORT.md) : horloges 7/10 ans et réouverture, 55,609 % contre CUT 55,714 %, écart non établi.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
