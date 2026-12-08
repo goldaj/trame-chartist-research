@@ -1,0 +1,3 @@
+# H1-451 · DEALERWEEKS
+
+Après H1-450, sonder uniquement trois mercredis pré-2022 (premier mercredi d'octobre 2019, 2020, 2021 : 2, 7, 6), par la route officielle par date d'observation, max trois réponses 512 KiB, deux simultanées. Vérifier dates effectivement retournées, schéma, unicité des clés, entrées sans nombre et champs éventuels de version/heure de première publication. Comparer intersection des clés et changements de vocabulaire, en aucun cas prendre les montants pour des millésimes d'époque ou fonder un ajustement sur trois relevés. Si une réponse est invalide la consigner sans élargir le lot. Garder empreintes et agrégats, jamais les valeurs brutes. Vérifier parseur par fixture à date erronée et doublon ; deux répliques ; réserve fermée, aucun modèle.
