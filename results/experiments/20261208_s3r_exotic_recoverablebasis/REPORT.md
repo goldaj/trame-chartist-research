@@ -1,0 +1,5 @@
+# H1-596 · RECOVERABLEBASIS
+Sur les 34 champs additifs LEXICALWEAVE, une base apprise uniquement dans chaque TRAIN garde 29 ou 30 axes. Elle restitue TRAIN à 2,65×10⁻¹⁰ près, mais l'erreur maximale sur les champs hors échantillon atteint **0,333** : un axe muet durant l'apprentissage peut porter de l'information ensuite. Il ne faut donc pas déclarer la compression sans perte pour la grammaire future.
+Cela ne change aucune des 43 800 décisions du Ridge d'origine : son coefficient sur un axe sans variation TRAIN est déjà nul. Écart maximal de probabilité 1,11×10⁻¹⁶. **55,557 %** pour les deux versions à pénalité équivalente contre **55,714 % CUT**.
+Réamplifier les axes de faible variance donne **55,465 %**, 1 316 décisions différentes du Ridge, et Brier 0,245609 contre 0,245510 Ridge. Les huit premiers axes gardent 86,9 % de la variance TRAIN médiane et donnent **55,463 %**. Aucune amélioration directionnelle ou probabiliste établie vs Ridge grâce à la repondération.
+[Protocole](PROTOCOL.md), [mesures et empreintes](metrics.json), deux replays exacts. Réserve fermée ; aucun ordre.
