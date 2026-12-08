@@ -1,0 +1,108 @@
+{
+  "adjustable": 1706,
+  "changed_vs_bodyroute": 64,
+  "changed_vs_margins": 277,
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "64a88e1b814f0b3b4ea80e37445db2c09553594a2fdced14f9cf84d01e405955",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-alternate": {
+        "ci95": [
+          -0.020690010413440194,
+          0.020608192922035216
+        ],
+        "delta": 0.0003397013765448209,
+        "lower_corrected": -0.026341042970490475
+      },
+      "cross-base": {
+        "ci95": [
+          -0.04988884667745668,
+          -0.0001926174574669864
+        ],
+        "delta": -0.025002745366364598,
+        "lower_corrected": -0.05379475146586136
+      },
+      "cross-bodyonly": {
+        "ci95": [
+          -0.007558493192326871,
+          0.025315584633299425
+        ],
+        "delta": 0.008646998982706045,
+        "lower_corrected": -0.01065273089731553
+      },
+      "cross-bodyroute": {
+        "ci95": [
+          -0.009063753037052324,
+          0.009029447803053927
+        ],
+        "delta": -0.00008447281121892747,
+        "lower_corrected": -0.010695961199426823
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.03361568787381166,
+          0.0031374694860940165
+        ],
+        "delta": -0.01542654546025013,
+        "lower_corrected": -0.03767999865548262
+      },
+      "cross-wickonly": {
+        "ci95": [
+          -0.02400694768232104,
+          0.014533442640937309
+        ],
+        "delta": -0.005343508686821874,
+        "lower_corrected": -0.02865423780666355
+      }
+    },
+    "scores": {
+      "alternate": {
+        "ba": 0.5198631781809142,
+        "brier": 0.24876085298669565,
+        "changed_vs_reference": 357
+      },
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "bodyonly": {
+        "ba": 0.511555880574753,
+        "brier": 0.24900724590993237,
+        "changed_vs_reference": 309
+      },
+      "bodyroute": {
+        "ba": 0.520287352368678,
+        "brier": 0.24856619527289397,
+        "changed_vs_reference": 362
+      },
+      "cross": {
+        "ba": 0.520202879557459,
+        "brier": 0.24862276421592358,
+        "changed_vs_reference": 348
+      },
+      "margins": {
+        "ba": 0.5356294250177092,
+        "brier": 0.2477925479847629,
+        "changed_vs_reference": 205
+      },
+      "wickonly": {
+        "ba": 0.5255463882442809,
+        "brier": 0.24831521123801098,
+        "changed_vs_reference": 326
+      }
+    }
+  },
+  "protocol": "0026251e71f1eabed1684e372697791cd0576d4c",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "self_vs_bodyroute_diff": 94,
+  "wick_fields": {
+    "alternate": 3412,
+    "bodyonly": 0,
+    "bodyroute": 681,
+    "self": 669,
+    "wickonly": 5118
+  }
+}
