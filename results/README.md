@@ -1051,6 +1051,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [581 GAPBUCKET](experiments/20261208_s3r_exotic_gapbucket/REPORT.md) : table de seize clés, 55,763 % contre CUT 55,714 %, écart non établi.
 - [582 VENUEHANDOFF](experiments/20261208_s3r_exotic_venuehandoff/REPORT.md) : absorption des divergences interplaces, 55,692 % contre CUT 55,714 %.
 - [583 TRESILLOPIVOT](experiments/20261208_s3r_exotic_tresillopivot/REPORT.md) : phase musicale héritée, 55,588 % contre 55,632 % fixe et CUT 55,714 %.
+- [584 PAYROLLCOUNTER](experiments/20261208_s3r_exotic_payrollcounter/REPORT.md) : composition des révisions emploi, 55,718 % et 55,750 % selon garde, sans avantage établi.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
