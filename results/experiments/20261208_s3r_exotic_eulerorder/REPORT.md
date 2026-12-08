@@ -1,0 +1,7 @@
+# H1-644 EULERORDER — mêmes transitions, chemins différents
+
+Les **6 561 mots ternaires** se répartissent en 1 578 classes à exactement mêmes transitions et extrémités. Sur **43 056 fenêtres ajustables**, 41 145 (95,6 %) appartiennent à une classe de plusieurs chemins ; la classe médiane a huit chemins, maximum vingt. Même en conservant les comptes et les extrémités, le témoin lexicographique change 41 139 signatures d’aire et d’extrêmes et 172 décisions. Cela vérifie que les descripteurs ne se réduisent pas aux transitions ; ils ne garantissent pas la reconstruction du mot.
+
+Sur les **43 800 origines**, précision équilibrée **55,618 %** contre **55,591 %** témoin, **55,607 %** transitions et marges seules, et **55,714 % CUT**. Face à CUT : −0,096 point (IC95 mensuel [−0,235 ; +0,047]). Face aux marges : +0,012 point (IC95 [−0,050 ; +0,076]). Brier 0,245576 contre 0,245642 CUT, mais à égalité pratique avec les marges (0,245575). Pas de gain attribuable à l’ordre résiduel. Le témoin respecte les classes mais pas les fréquences empiriques d’ordre dans chacune.
+
+[Protocole préalable](PROTOCOL.md), [métriques](metrics.json), [outil](../../../research/token_grammar/eulerorder_h1.py). Deux replays exacts (métriques et prédictions privées) par `PYTHONPATH=$PWD/deps:$PWD:$PWD/research/token_grammar OPENBLAS_NUM_THREADS=1 python -m research.token_grammar.eulerorder_h1 exotic644/a`. Fixture, bijectivité du témoin et invariance au futur vérifiées. Réserve fermée.
