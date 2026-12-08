@@ -866,6 +866,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [488 SLOOSCLOCKJAN20](experiments/20261208_s3r_exotic_sloosclockjan20/REPORT.md), janvier 2020 recoupé : 20 éditions horodatées, ne pas utiliser la date HTML antérieure.
 - [489 CANCELWALL](experiments/20261208_s3r_exotic_cancelwall/REPORT.md), annuler entre couches donne 55,47 %, sous le découpage cloisonné et CUT.
 - [490 VENUEACCENT](experiments/20261208_s3r_exotic_venueaccent/REPORT.md), les accents de volume communs sont plus fréquents sans mieux prédire le signe.
+- [491 BLOCKMEDIAN](experiments/20261208_s3r_exotic_blockmedian/REPORT.md), 20/20 temps médians reconstruits autour du halving 2016, sans heure réseau.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
