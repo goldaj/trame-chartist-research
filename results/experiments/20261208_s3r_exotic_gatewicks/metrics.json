@@ -1,0 +1,90 @@
+{
+  "adjustable": 43056,
+  "coverage": 43800,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "1ff13c8afd84b8a982f3bbc256e489a30dfe24a61f826e1ef54dd7b34e852247",
+  "order_words_differ": 24569,
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0018188589988844595,
+          0.00011273893250529762
+        ],
+        "delta": -0.0008751677790506118,
+        "lower_corrected": -0.0019551311890360383
+      },
+      "cross-close": {
+        "ci95": [
+          -0.0010600080474085978,
+          0.000761819748932532
+        ],
+        "delta": -0.00010615735862740117,
+        "lower_corrected": -0.0011950754339126706
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.0010584945879828001,
+          0.00047537686732389284
+        ],
+        "delta": -0.0002780108573450235,
+        "lower_corrected": -0.0011911109116415574
+      },
+      "cross-reverse": {
+        "ci95": [
+          -0.001075217255037117,
+          0.0007604749107219837
+        ],
+        "delta": -0.00017896585081711436,
+        "lower_corrected": -0.0012172418780957248
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "close": {
+        "ba": 0.5563737140411993,
+        "brier": 0.24561660138012062,
+        "changed_vs_reference": 830
+      },
+      "cross": {
+        "ba": 0.5562675566825719,
+        "brier": 0.24562209158409287,
+        "changed_vs_reference": 673
+      },
+      "margins": {
+        "ba": 0.5565455675399169,
+        "brier": 0.24561691328438906,
+        "changed_vs_reference": 617
+      },
+      "reverse": {
+        "ba": 0.556446522533389,
+        "brier": 0.2456235911523102,
+        "changed_vs_reference": 723
+      }
+    }
+  },
+  "protocol": "7913c112cc49bfed369cf66abdede0306dba8fed",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "states": {
+    "close": {
+      "first_dual": 0,
+      "first_hit": 26614,
+      "two_sides_known_order": 1137
+    },
+    "cross": {
+      "first_dual": 368,
+      "first_hit": 34171,
+      "two_sides_known_order": 4036
+    },
+    "reverse": {
+      "first_dual": 254,
+      "first_hit": 34171,
+      "two_sides_known_order": 4150
+    }
+  }
+}
