@@ -1,0 +1,3 @@
+# D1-558 JOBFLOWLATE19 — compléter les premières parutions JOLTS de 2019
+
+Vérifier six communiqués publiés juillet–décembre 2019. Même quatre taux nationaux CVS des tables 1/2/4/5 et mêmes comparaisons que H1-643. Appariement aux CES du mois d’observation, selon premiers pas stricts H1/D1 après embargo +1 h, et noter les cas publiés le même jour qu’un CES concernant un autre mois si aperçus (sans assimiler les observations). Vérifier que les 12 mois de référence sont distincts et contigus, publier les révisions adjacentes uniquement à leur date et les ratios des premières valeurs. Ne pas estimer de surprise ni inférer de réception réseau. Aucun prix, modèle ou réserve. Deux replays exacts.
