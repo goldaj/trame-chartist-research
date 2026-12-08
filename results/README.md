@@ -816,6 +816,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [463 GRAMMARDUEL](experiments/20261208_s3r_exotic_grammarduel/REPORT.md) : deux tables de transition 55,699 %, 39 décisions changées, CUT 55,714 %.
 - [464 AUCTIONPAIRS](experiments/20261208_s3r_exotic_auctionpairs/REPORT.md) : 18 dates communes deux/sept ans ; un XML capturé, pas de paire complète ni de score.
 - [465 GAPREPAIR](experiments/20261208_s3r_exotic_gaprepair/REPORT.md) : mèche ou clôture 55,470 %, clôture seule 55,473 %, CUT 55,714 %.
+- [466 WEEKTRANSFER](experiments/20261208_s3r_exotic_weektransfer/REPORT.md) : transfert semaine/week-end 55,593 %, même type 55,599 %, CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
