@@ -1101,6 +1101,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [606 INDUSTRYBASE](experiments/20261208_s3r_exotic_industrybase/REPORT.md) : douze éditions originales 2018, 48/60 au total, huit inversions de révision, aucun fit.
 - [607 INDUSTRYPULSE](experiments/20261208_s3r_exotic_industrypulse/REPORT.md) : 44 annonces G.17 ajustées, 55,508 % vs CUT 55,205 % sur support, écart non établi.
 - [608 CADENCERESOLVE](experiments/20261208_s3r_exotic_cadenceresolve/REPORT.md) : résolution d'une suspension prix/mèches, 55,637 % contre CUT 55,714 %, écart non établi.
+- [609 INDUSTRYEPISODE](experiments/20261208_s3r_exotic_industryepisode/REPORT.md) : avantage H1-607 sur CUT concentré aux dernières 24 h, aucun nouveau fit ni choix de fenêtre.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
