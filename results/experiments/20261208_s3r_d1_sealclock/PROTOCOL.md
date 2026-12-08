@@ -1,0 +1,5 @@
+# D1-534 SEALCLOCK — émettre une lettre avant la fin de la clause
+
+Sur les 16 bougies closes avec garde 2 h, quatre clauses de 4 h, corps ternaires après arrondi log à 12 décimales. La lettre typée vaut le signe de la somme des quatre votes. Elle est scellée dès que le total partiel absolu excède le nombre de votes restants : il est impossible de changer son signe même avec les votes extrêmes. Une égalité finale se scelle en fin de clause, non plus tôt. Aucune durée future dans le journal ; tester l'invariance de tout événement déjà émis aux mutations du suffixe. Comparer les totaux de clause et le multiensemble des âges de scellement aux mêmes marges augmentées d'un lien lettre–âge réel vs âges roulés d'une clause. Fixture même marges mais placements d'âges différents.
+
+Mesurer 1 826 origines communes, mêmes plis TRAIN avant mois −20 j, minimum 90, repli TWIN, Ridge résiduel, Brier et IC blocs mensuels. Compter les scellements précoces et les réelles décisions différentes du témoin. Deux replays exacts, aucune réserve ni transaction.
