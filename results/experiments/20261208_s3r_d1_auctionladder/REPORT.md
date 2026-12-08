@@ -1,0 +1,7 @@
+# D1-379 · AUCTIONLADDER : les comparaisons entre maturités arrivent avec deux semaines de décalage
+
+L’[ancienne API Fiscal Data](https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/) renvoie 246 adjudications nominales pour les maturités **initiales** sélectionnées : 117 à deux ans, 67 à sept ans et 62 à dix ans. Les trois séries couvrent les 60 mois de 2017 à 2021 et livrent un nom de résultat XML pour chacun des 246 événements, sans vérifier chaque fichier à ce stade. Les deux cas authentifiés dans D1-374 concordent ; les autres lignes restent des données API à qualifier.
+
+En simulant une disponibilité deux jours après chaque date d’adjudication et une limite d’âge de 35 jours, les séries deux et sept ans ont toutes deux un antécédent dans 61 des 62 cas à dix ans. Âge médian : 14 jours pour le deux ans et 13 pour le sept ans, maximum 23 pour chacun. Le rapprochement est donc faisable mais ne représente pas des annonces simultanées. Vérifier dates et résultats d’époque avant tout modèle ; distinguer réouvertures, maturité initiale et terme effectivement offert.
+
+[Protocole](PROTOCOL.md), [code](../../../research/s3r_d1/auctionladder_d1_379.py), [empreintes et agrégats](metrics.json). Deux répliques identiques ; seuils 2/35 jours et refus du futur contrôlés. `python research/s3r_d1/auctionladder_d1_379.py` nécessite les réponses D1-374 et D1-379 ; `--fetch` relance seulement le GET projeté. Aucun score BTC ; réserve fermée.
