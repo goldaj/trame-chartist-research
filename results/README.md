@@ -395,6 +395,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [385 SCALECHORUS](experiments/20261208_s3r_d1_scalechorus/REPORT.md) : accord 1/2/4 heures, 53,004 %, règle de la veille 53,427 %, TWIN 54,521 %.
 - [386 SLOOSVINTAGE](experiments/20261208_s3r_d1_sloosvintage/REPORT.md) : 3 tableaux Fed de standards de prêt vérifiés, datés le mois suivant l’enquête ; pas de score.
 - [387 SLOOS2021](experiments/20261208_s3r_d1_sloos2021/REPORT.md) : quatre tableaux Fed ; en juillet, le tableau et son résumé affichent des dates différentes.
+- [388 RUNMETER](experiments/20261208_s3r_d1_runmeter/REPORT.md), la parité des séries de signes ne dépasse ni leur durée ni TWIN.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
