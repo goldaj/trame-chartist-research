@@ -904,6 +904,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [507 SHAPEBIGRAM](experiments/20261208_s3r_exotic_shapebigram/REPORT.md), symbole 35,05 % contre 33,36 % sans contexte, ordre sans avantage, direction 55,470 %.
 - [508 MOTIFBAND](experiments/20261208_s3r_exotic_motifband/REPORT.md), arbre à un seuil à 55,625 %, sous le token retardé, Ridge et CUT.
 - [509 LOTSPLIT](experiments/20261208_s3r_exotic_lotsplit/REPORT.md), précédence entre nombre et taille des échanges : 55,659 %, sous marges et CUT.
+- [510 GATEWICKS](experiments/20261208_s3r_exotic_gatewicks/REPORT.md), franchissements ordonnés et ambiguïté des mèches : 55,627 %, sans avantage sur marges ou CUT.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
