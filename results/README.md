@@ -992,6 +992,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [551 INVERTIBLECOMPAND](experiments/20261208_s3r_exotic_invertiblecompand/REPORT.md) : recodage réversible 55,698 %, sous CUT, sans gain établi face à l'affine.
 - [552 ORTHOSUPPORT](experiments/20261208_s3r_exotic_orthosupport/REPORT.md) : 90 heures de désaccord nouvelles sur 1 486 ; plafond oracle 60,161 %, aucun score.
 - [553 TEXASWINTER](experiments/20261208_s3r_exotic_texaswinter/REPORT.md) : horaire indicatif différent hiver/été, révisions non calculées.
+- [554 MARKBASIS](experiments/20261208_s3r_exotic_markbasis/REPORT.md) : comparaison mark–indice–spot, chemins d’archive non vérifiés, pas de fit.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
