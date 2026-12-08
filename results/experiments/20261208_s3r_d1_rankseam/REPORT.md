@@ -1,0 +1,4 @@
+# D1-493 · RANKSEAM
+Sur huit bougies closes, une frontière émet un signe quand le corps et la somme des mèches changent en sens opposés. La syntaxe distingue répétitions, alternances et solde récent. Les marges seules ignorent ces voisins ; le témoin tourne les cinq frontières intérieures et préserve exactement les fréquences.
+Sur 1 826 jours pré-2022 (1 706 ajustés, repli TWIN sinon), **53,597 %** de précision équilibrée contre **54,292 %** avec la rotation, **54,029 %** aux seules marges et **54,521 %** pour TWIN. Écart −0,924 point vs TWIN, IC 95 % apparié par mois [−2,001 ; +0,259] points. Brier 0,247925 vs 0,247736 TWIN.
+1 511 mots diffèrent de la rotation et 86 décisions changent ; 45 décisions changent face aux marges. La syntaxe est distincte mais sans avantage ici. Contrôle causal, deux exécutions identiques octet pour octet. Sources et SHA dans [l'agrégat](metrics.json), [protocole gelé](PROTOCOL.md). Réserve fermée ; aucun ordre.
