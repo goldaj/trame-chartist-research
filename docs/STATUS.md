@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 12 h 14 Strasbourg : 206 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **206 grammaires vérifiées**, distinctes des **1 647 cycles et audits** (866 horaires, 781 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : îles de prix raccordées](../results/experiments/20261209_s3r_exotic_islandsuture/REPORT.md), 1 640 occurrences mais 55,651 % sous CUT. [Frais en attente](../results/experiments/20261209_s3r_exotic_queuebands/REPORT.md), quatre fenêtres sans bandes historiques vérifiées : pas de fit.
+- [J+1 : désaccord de dictionnaires](../results/experiments/20261209_s3r_d1_dictionpatch/REPORT.md), des différences sur le prochain symbole minute qui ne donnent pas de gain de direction le lendemain. [Amplitude pondérée en TRAIN](../results/experiments/20261209_s3r_d1_marginlang/REPORT.md), privilégier les grands mouvements n’aide pas ces deux grammaires.
+
 ## 9 décembre, 12 h 04 Strasbourg : 204 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **204 grammaires vérifiées**, distinctes des **1 643 cycles et audits** (864 horaires, 779 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
