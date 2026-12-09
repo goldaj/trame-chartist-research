@@ -1474,6 +1474,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [802 HNFRONT](experiments/20261209_s3r_exotic_hnfront/REPORT.md) : horloges de création Hacker News concordantes sur huit contrôles, recherche non exhaustive, aucun fit.
 - [803 GOLDNUMERAIRE](experiments/20261209_s3r_exotic_goldnumeraire/REPORT.md) : BTC en once PAXG, 54,187 % contre USDT 54,108 % et CUT 54,276 % sur 10 041 h, aucun gain établi.
 - [804 ECBGOLDANCHOR](experiments/20261209_s3r_exotic_ecbgoldanchor/REPORT.md) : huit réévaluations BCE vérifiées avant PAXG, pas de cours continu ni de score.
+- [805 TANDEMLOCK](experiments/20261209_s3r_exotic_tandemlock/REPORT.md) : 74,36 % de coupes différentes du témoin, 55,624 % contre CUT 55,714 % ; variante or sans gain établi.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
