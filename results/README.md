@@ -1484,6 +1484,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [807 VIEWWORST](experiments/20261209_s3r_exotic_viewworst/REPORT.md) : écart entre lectures −65,5 %, 56,069 % sous CUT 56,144 % ; or +0,045 point vs CUT, non établi.
 - [808 SCALELEX](experiments/20261209_s3r_exotic_scalelex/REPORT.md) : transfert H2→H1 55,628 %, H1 natif 55,635 %, CUT 55,714 % ; or et partage sans gain établi.
 - [809 GOLDCOTCLOCK](experiments/20261209_s3r_exotic_goldcotclock/REPORT.md) : neuf situations or COMEX avant PAXG, gérants et producteurs opposés dans 9/9, délais de publication planifiés 14–39 jours pendant le rattrapage.
+- [810 BOTTLENECK](experiments/20261209_s3r_exotic_bottleneck/REPORT.md) : le minimum change 99,79 % des tokens, 55,616 % contre CUT 55,714 % et produit 55,596 %, gain non établi.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
