@@ -1802,3 +1802,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-839 [WORLDTOKEN](experiments/20261209_s3r_d1_worldtoken/REPORT.md) : première prévision exacte sur cinq blocs, 6/274 contre 1/274, aucun des 17 jours d’annonce macro. Cible distincte de la direction BTC.
 
 - H1-926 [CPITIMETABLE](experiments/20261209_s3r_exotic_cpitimetable/REPORT.md) : 6/9 éditions CPI qualifiées retrouvées par calendrier, 9/9 en recoupant trois sources officielles ; aucune prévision de contenu.
+
+- D1-840 [WORLDCALENDAR](experiments/20261209_s3r_d1_worldcalendar/REPORT.md) : IPC prévu à l’heure annoncée, 8/8 mises à jour contre 0/8 ; six tokens exacts inchangés.
