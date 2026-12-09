@@ -1659,6 +1659,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [895 MUTESWAP](experiments/20261209_s3r_exotic_muteswap/REPORT.md) : même phrase, type de pause inversé ; 55,700 % contre 55,714 % CUT.
 - [896 WINDINGCANCEL](experiments/20261209_s3r_exotic_windingcancel/REPORT.md) : boucle compensée au retour à l’ancre, 55,666 % contre 55,714 % CUT.
 - [897 COINBASETRANSPORT](experiments/20261209_s3r_exotic_coinbasetransport/REPORT.md) : deux semaines sondées ; accord de classe entre places sur 148/279 fenêtres communes, qualification sans fit.
+- [898 SWAPORIENTATION](experiments/20261209_s3r_exotic_swaporientation/REPORT.md) : signe local robuste à tout échange adjacent unique ; 55,702 % contre CUT 55,714 %.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
