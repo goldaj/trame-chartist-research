@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 16 h 53 Strasbourg : 265 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **265 grammaires**, **1 758 cycles et audits** (922 horaires, 836 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN**, et ni 60 % ni 70 % ne sont confirmés. Réserve 2022–26 fermée.
+- [H+1 : MEDIANESCAPE](../results/experiments/20261209_s3r_exotic_medianescape/REPORT.md), 27 953 fermetures M1 et 55,674 %. [M2GAPCHECK](../results/experiments/20261209_s3r_exotic_m2gapcheck/REPORT.md), juin et septembre 2020 vérifiés en éditions originales : +1 342 heures et +54 jours TRAIN, dates d’évaluation inchangées.
+- [J+1 : MACRORESTORE](../results/experiments/20261209_s3r_d1_macrorestore/REPORT.md), **57,827 %** contre **56,348 % TWIN** sur 261 jours communs ; **+1,480 point**, IC [−3,038 ; +6,035], sans avantage établi. [QUOTEFLIP](../results/experiments/20261209_s3r_d1_quoteflip/REPORT.md) est défavorable à 48,720 % contre 56,345 %.
+
 ## 9 décembre, 16 h 41 Strasbourg : 263 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **263 grammaires**, **1 753 cycles et audits** (920 horaires, 833 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN**, objectifs 60 %/70 % non atteints, réserve 2022–26 fermée.
