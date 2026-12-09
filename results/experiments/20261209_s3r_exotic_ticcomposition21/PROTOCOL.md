@@ -1,0 +1,3 @@
+# H1-777 · TICCOMPOSITION21
+
+Qualifier les dix premières annonces mensuelles janvier–octobre 2021 avant clôture de la réserve au 1er janvier 2022. Lignes 30–32 (net, privé, officiel), révision dans l’annonce suivante seulement si celle-ci est antérieure à 2022. Pour juillet–octobre recouper la ligne 30 avec D1-599, qui a évalué les lignes 5/8 et non les lignes 31/32. Calculer l’écart d’arrondi et la compensation sans fusionner avec les achats de long terme. Documenter date, heure nominale 16 h New York, changement d'heure, et différence entre premiere heure strictement postérieure nominale et +1 h de stress. Ne pas lire les éditions 2022 ; aucun BTC ni modèle.
