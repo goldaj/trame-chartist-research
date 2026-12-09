@@ -1,0 +1,7 @@
+# H1-742 · SECONDMENTION — la répétition comme ponctuation causale
+
+**55,658 %**, contre 55,637 % avec coupe fixe, 55,609 % en reportant les frontières de la veille et 55,714 % CUT. Même cohorte de 43 800 origines. Écart face à CUT : −0,056 point, intervalle mensuel [−0,233 ; +0,128]. 722 corrections, 752 dégradations ; Brier 0,245546 contre 0,245642. La légère avance sur les témoins ne résiste pas aux intervalles.
+
+3,5958 phrases fermées en moyenne contre 3,5962 pour le report d'hier (4 exactement à coupe fixe). Les frontières changent selon une règle causale plutôt qu'une simple modification du nombre moyen de fragments. Le cap à huit est connu d'avance ; une phrase fermée est irrévocable à l'intérieur d'une fenêtre ancrée. La fenêtre suivante repart avec un autre ancrage : aucune revendication de phase stable à travers les fenêtres roulantes. Pas de durée future affectée au fragment ouvert.
+
+[Protocole](PROTOCOL.md), [agrégats et histogrammes](metrics.json), [outil](../../../research/token_grammar/secondmention_h1_742.py). Une collision technique du nom de sortie `prior` a été résolue en renommant uniquement le bras `prior_mask`, puis deux replays complets exactement identiques. Aucun accès aux réserves. Commande : `PYTHONPATH=$PWD/deps:$PWD:$PWD/research/token_grammar OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python research/token_grammar/secondmention_h1_742.py exotic742/a`.
