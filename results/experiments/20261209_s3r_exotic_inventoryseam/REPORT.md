@@ -1,0 +1,7 @@
+# H1-769 · INVENTORYSEAM — calendrier causal des stocks 2016–2021
+
+**63 éditions originales**, 6 diffusées avant 2017, 57 de 2017 à 2021. Novembre 2018, janvier et février 2019 sont explicitement absents d'après le [registre du Census](https://www.census.gov/econ/indicators/historical_data.html). Aucun faux événement inséré. Délai publié de **24 à 58 jours après la fin du mois** ; écart maximum **91 jours entre deux émissions**. Auto et hors auto divergent de signe dans **16/63** éditions. La plus forte distance absolue (13,5 points, mai 2020) survient malgré deux signes identiques.
+
+Le calcul utilise l'heure ET imprimée convertie en UTC, puis le premier instant discret strictement ultérieur (H1, D1). Pour tout test, garder +1 h/+1 j en robustesse et compter au niveau de la *publication*. Les réponses d'époque ne prouvent pas la première réception. Le [gros de décembre 2018](https://www.census.gov/econ/indicators/2018/12/advance_report.pdf) est marqué duplication connue du bulletin du 25 février, pas un choc du 27. Cela ne garantit pas que toutes les autres composantes sont inédites : les notes de recalage sont conservées.
+
+Le prochain pilote peut comparer, sur les mêmes annonces, signe du total et contraste auto−hors auto, et distinguer magnitude et direction. Avec six éditions avant 2017, n'entraîner aucun sélecteur flexible ; envisager un contraste frugal préspécifié et une mesure par annonce. Pas de BTC lu, pas de fit, aucune réserve. `python check_corpus.py` vérifie dates, omissions, identités de niveau, décomptes et clés.
