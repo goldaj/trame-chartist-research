@@ -1,0 +1,3 @@
+# H1-769 · INVENTORYSEAM
+
+Assembler les six lots d'éditions Census H1-760/766/768/758, D1-683/684 ; période observée juin 2016 à novembre 2021. Lire seulement les données publiées avant 2022. Trois omissions officielles, jamais imputées. Pour chaque véritable annonce, dériver première clôture H1 strictement postérieure, premier minuit suivant, distance à l'annonce précédente et délai fin du mois→parution. Conserver les notices de recalage et la non-nouveauté du gros fin 2018, sans présumer l'heure des sous-publications non vérifiées. Grouper par date réelle de publication (<2017 TRAIN, puis MONITOR) ; vérifier intégrité, support, ratio auto/détail et décomptes de divergences. Sorties publiques seulement ; pas de BTC ni fit ni réserve.
