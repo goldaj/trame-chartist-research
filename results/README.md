@@ -689,6 +689,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [699 REFLECTMIX](experiments/20261209_s3r_d1_reflectmix/REPORT.md) : le miroir supprime les champs pairs mais tombe à 51,750 %, contre 52,376 % Ridge naturel et 54,521 % TWIN.
 - [700 RESIDUALPLACEBO](experiments/20261209_s3r_d1_residualplacebo/REPORT.md) : 3/8 décalages d’apprentissage battent le Ridge en brut, jusqu’à +1,315 point, aucun ne bat TWIN en direction.
 - [701 CANCELPYRAMID](experiments/20261209_s3r_d1_cancelpyramid/REPORT.md) : annulations orientées à cinq échelles, 54,173 % sous les marges, le témoin tourné et TWIN.
+- [702 TGACLOCK](experiments/20261209_s3r_d1_tgaclock/REPORT.md) : copie ancienne de caisse TGA, composition soldes/dette distincte, aucun millésime de diffusion qualifié.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
