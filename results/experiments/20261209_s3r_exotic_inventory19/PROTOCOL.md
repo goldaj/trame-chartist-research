@@ -1,0 +1,3 @@
+# H1-768 · INVENTORY19
+
+Relever les dix éditions originales Census sur mars–décembre 2019, dont la reprise après omission officielle janvier/février 2019. Même table désaisonnalisée des stocks que H1-766 et D1-683 : niveaux principaux, variations, poids auto et divergence de direction. Relever première date imprimée effective et fuseau, notes de révision et de comparaison. Aucune valeur imputée dans le trou ni double comptage avec un autre bulletin. H1 première clôture strictement après, stress +1 h, J+1 premier minuit suivant. Aucun entraînement, aucune clôture BTC lue, 2022–26 fermée.
