@@ -1,0 +1,5 @@
+# H1-754 · VOTETREE — l'arbre de lecture peut-il contredire ses feuilles ?
+
+Fenêtre 16 heures terminée à t−2, typage corps/mèche TYPEDSTACK, deux blocs successifs de huit par canal. Pour chaque bloc: arbre binaire adjacent à trois niveaux qui ramène à son signe la somme de deux sous-signatures ; lecture à plat signe de la somme des huit ; témoin permutation fixe 0,4,1,5,2,6,3,7 avant arbre. Au-dessus du même socle (moyennes signées/absolues par bloc), comparer quatre coordonnées de désaccord arbre−vote, arbre mélangé−vote, lecture à plat et arbre brut. Mesurer fréquence des origines et coordonnées modifiées, et fréquence de signes opposés. Les deux arbres ont même profondeur, alphabet et coût ; la permutation conserve les marges mais change parentés et voisinages. Fixture mêmes marges, arbre différent ; vérifier append causal. Pas de nouvelle donnée.
+
+Même baseline CUT, repli, seuil, 43 800 origines, TRAIN 1 440 h au maximum / seuil 720 avant embargo 20 h, Ridge .1, bootstrap par mois apparié, BA et Brier, corrections et dégradations, replay exact. Pas de comparaison G1/G2/CX96 sans cohortes égales. Réserve 2022–26 fermée.
