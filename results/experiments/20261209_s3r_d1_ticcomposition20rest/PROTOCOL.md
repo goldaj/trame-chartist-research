@@ -1,0 +1,3 @@
+# D1-697 · TICCOMPOSITION20REST
+
+Compléter 2020 sans rejouer mars–août : premières publications et premières révisions des observations janvier, février, septembre, octobre, novembre, décembre (total privé/officiel ligne 30–32 par libellé et colonne si numérotation cassée). Date réelle de publication, 16 h ET nominales et stress à jour ET entier. Vérifier la frontière d'échantillon et la continuation de l'archive, sans entrer en 2022. Les six complètent le lot de transport de 24 annonces 2018–19 déjà qualifiées, et n'entrent ni dans les 22 TRAIN ni les 30 des pilotes. Pas de BTC, de score ni de fit.
