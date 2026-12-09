@@ -1,0 +1,94 @@
+{
+  "adjustable": 1706,
+  "changed_vs_cross": {
+    "base": 226,
+    "cross": 0,
+    "rotate": 48,
+    "uniform": 40
+  },
+  "coefficients_effective_sample_range": [
+    0.9587137395475335,
+    0.9680838449151707
+  ],
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "95e6bca3f886839754dab8022b2f73a2fc8dc26da631e78d075aca6367019809",
+  "novelty_quantiles": [
+    0.0,
+    0.25,
+    0.375,
+    0.375,
+    0.625
+  ],
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.027950446409761322,
+          0.005913361484903693
+        ],
+        "delta": -0.011105761166400607,
+        "lower_corrected": -0.02978896404310532
+      },
+      "cross-rotate": {
+        "ci95": [
+          -0.009828796942718118,
+          0.005493895135636563
+        ],
+        "delta": -0.0020345879959308144,
+        "lower_corrected": -0.010361660442431584
+      },
+      "cross-uniform": {
+        "ci95": [
+          -0.00693846074595858,
+          0.007379126037678631
+        ],
+        "delta": 8.447281121892747e-05,
+        "lower_corrected": -0.007529220391485079
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.534099863757423,
+        "brier": 0.24783651676757848,
+        "changed_vs_reference": 226
+      },
+      "rotate": {
+        "ba": 0.5361344517533538,
+        "brier": 0.2478101165094138,
+        "changed_vs_reference": 230
+      },
+      "uniform": {
+        "ba": 0.5340153909462041,
+        "brier": 0.2477311116696906,
+        "changed_vs_reference": 232
+      }
+    }
+  },
+  "protocol": "5ed9e12c6b2b5d5ceaef537a90f46d40230da290",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "repairs_harms": {
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      102,
+      124
+    ],
+    "rotate": [
+      106,
+      124
+    ],
+    "uniform": [
+      105,
+      127
+    ]
+  }
+}
