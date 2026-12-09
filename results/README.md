@@ -696,6 +696,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [706 REPOTENOR](experiments/20261209_s3r_d1_repotenor/REPORT.md) : +46,8 % d’octrois et −45,5 % de demande overnight le 26 septembre, huit opérations contrôlées ; aucun score.
 - [707 PHASEDICTIONARY](experiments/20261209_s3r_d1_phasedictionary/REPORT.md) : 2,60 % des préfixes à trois lettres connus, zéro mot complet en phase, 53,207 %, aucun gain.
 - [708 EXTREMESHEAD](experiments/20261209_s3r_d1_extremeshead/REPORT.md) : apprendre l’ordre des extrema avec la direction 54,622 %, TWIN 54,521 %, seulement deux corrections nettes et gain non établi.
+- [709 SWAPTENOR](experiments/20261209_s3r_d1_swaptenor/REPORT.md) : huit tirages USD, 69,95 % à 84 jours, deux dates d’opération à un seul règlement ; calendrier Japon recoupé, aucun score.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
