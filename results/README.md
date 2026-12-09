@@ -1376,6 +1376,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [743 ORDERCAL](experiments/20261209_s3r_exotic_ordercal/REPORT.md) : correction monotone 55,687 % sous CUT 55,714 %, Brier nominalement meilleur.
 - [744 VOLUMEPLACEMENT](experiments/20261209_s3r_exotic_volumeplacement/REPORT.md) : volume par rang de clôture M1, 55,623 % contre 55,620 % décalé et 55,714 % CUT.
 - [745 STORMDISPATCH](experiments/20261209_s3r_exotic_stormdispatch/REPORT.md) : deux chocs côtiers et bulletins NHC vérifiés ; nom de fichier Ida diffère de l'heure du texte, pas de fit.
+- [746 ORDERCALPARTS](experiments/20261209_s3r_exotic_ordercalparts/REPORT.md) : le gain Brier de 743 vient du niveau ; forme centrée seule dégrade le Brier, aucune direction ne bat CUT.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
