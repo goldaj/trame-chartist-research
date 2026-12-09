@@ -1,0 +1,3 @@
+# D1-685 — garde chronologique de l'origine retardée
+
+La première exécution a été arrêtée avant calcul MONITOR : l'ultime annonce TRAIN est le 29 décembre 2016, origine principale le 30 et cible le 31 admissible. À +1 jour, origine le 31, cible le 1er janvier 2017, non admissible pour ajuster. Exclure explicitement cette cible retardée. Préserver six annonces en principal, cinq en stress, et les 57 annonces MONITOR dans les deux bras. Le test de retard change aussi légèrement l'apprentissage ; pas de lecture ou imputation de cette cible dans TRAIN. Aucun score n'avait été calculé avant cet addendum.
