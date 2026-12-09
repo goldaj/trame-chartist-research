@@ -1786,3 +1786,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-835 [QUOTEFLIP](experiments/20261209_s3r_d1_quoteflip/REPORT.md) : première inversion après changement d’unité ETH, 48,720 % contre 56,345 % TWIN sur les mêmes 275 jours.
 
 - H1-922 [M2GAPCHECK](experiments/20261209_s3r_exotic_m2gapcheck/REPORT.md) : deux publications originales retrouvées ; +1 342 heures et +54 jours TRAIN, cohorte J+1 d’avril désormais admissible. Aucun fit.
+
+- D1-836 [MACRORESTORE](experiments/20261209_s3r_d1_macrorestore/REPORT.md) : M2+CPI et BTC/ETH 57,827 % contre 56,348 % TWIN à 261 dates communes ; précision non confirmée et sensibilité juillet négative.
