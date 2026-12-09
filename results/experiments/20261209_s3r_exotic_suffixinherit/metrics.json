@@ -1,0 +1,96 @@
+{
+  "adjustable": 43056,
+  "coverage": 43800,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "fc07e45962bc94c4ed3afd1c4c9befb375f23b168af360a6eae90181729234ea",
+  "median_leaf_train_count": 0.0,
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.008968646660369145,
+          -0.0016948861811961825
+        ],
+        "delta": -0.005311930642103557,
+        "lower_corrected": -0.009343181921498512
+      },
+      "cross-flat": {
+        "ci95": [
+          -0.00810977992985489,
+          -0.0010639724420698974
+        ],
+        "delta": -0.004649214255989853,
+        "lower_corrected": -0.008606696818748042
+      },
+      "cross-parallel": {
+        "ci95": [
+          -0.007465948419340751,
+          -0.0011720129587381178
+        ],
+        "delta": -0.004353891493351303,
+        "lower_corrected": -0.007825151363508195
+      },
+      "cross-prefix": {
+        "ci95": [
+          -0.0006436330036300786,
+          0.006765921445433184
+        ],
+        "delta": 0.002970148284497154,
+        "lower_corrected": -0.001257187560241206
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5518307938195189,
+        "brier": 0.24628488065828158,
+        "changed_vs_reference": 6270
+      },
+      "flat": {
+        "ba": 0.5564800080755088,
+        "brier": 0.24570612427148963,
+        "changed_vs_reference": 882
+      },
+      "parallel": {
+        "ba": 0.5561846853128702,
+        "brier": 0.24549169626455822,
+        "changed_vs_reference": 2071
+      },
+      "prefix": {
+        "ba": 0.5488606455350218,
+        "brier": 0.24653600712183502,
+        "changed_vs_reference": 6222
+      }
+    }
+  },
+  "protocol": "98251cbc6ee41a6b30a390ee584c2784d539a61c",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "repairs_harms": {
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      3023,
+      3247
+    ],
+    "flat": [
+      427,
+      455
+    ],
+    "parallel": [
+      1016,
+      1055
+    ],
+    "prefix": [
+      2933,
+      3289
+    ]
+  },
+  "unseen_leaves": 25177
+}
