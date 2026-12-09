@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 14 h 04 Strasbourg : 233 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **233 grammaires**, **1 691 cycles et audits** (888 horaires, 803 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : PROJECTIVEHINGE](../results/experiments/20261209_s3r_exotic_projectivehinge/REPORT.md), la frontière compare le rapport des espacements de quatre records en temps et en log-prix : 55,757 % contre 55,714 %, écart non établi. [NEXTHEAD](../results/experiments/20261209_s3r_exotic_nexthead/REPORT.md), l’auxiliaire prédit un peu mieux la lettre, pas la direction.
+- [J+1 : FROZENROUTER](../results/experiments/20261209_s3r_d1_frozenrouter/REPORT.md), l’aiguillage par heure de sortie ne bat pas le choix fixe. [GASVINTAGE](../results/experiments/20261209_s3r_d1_gasvintage/REPORT.md), les révisions d’EIA modifient huit différences hebdomadaires de niveaux sur douze comparables, pas d’ajustement BTC.
+
 ## 9 décembre, 13 h 54 Strasbourg : 232 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **232 grammaires**, **1 687 cycles et audits** (886 horaires, 801 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
