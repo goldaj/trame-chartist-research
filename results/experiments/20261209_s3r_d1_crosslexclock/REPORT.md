@@ -11,7 +11,7 @@ Chaque fenêtre apprend ses transitions dans ses **72 premières heures**, puis 
 | Témoin H2 inversé | 25,41 % | 2,280 | 53,657 % |
 | TWIN | — | — | 54,521 % |
  
-Le mélange devine davantage de symboles au classement strict, mais leur attribue des probabilités moins bien calibrées que les fréquences seules. Les 40 944 évaluations de lettres se chevauchent entre origines : elles ne constituent pas autant d’observations indépendantes. Le transfert H2→H1 fait 48 corrections et 68 dégradations directionnelles face à TWIN.
+Le mélange devine davantage de symboles au classement strict, mais a une perte logarithmique supérieure à celle des fréquences seules. Les 40 944 évaluations viennent de 1 706 fenêtres et les dictionnaires réutilisent des heures : elles ne constituent pas autant d’observations indépendantes. Le transfert H2→H1 fait 48 corrections et 68 dégradations directionnelles face à TWIN.
  
 **Variante or, 337 mêmes jours : 55,943 % BTC/PAXG contre 51,955 % BTC/USDT et 56,785 % TWIN.** Écart or–USDT +3,988 points, IC95 % par mois **−1,255 à +9,348**. Brier 0,248507 contre 0,250331 en USDT et 0,249145 pour TWIN sur ce support. Résultat exploratoire, pas de gain établi et aucune nouvelle référence. Même cible BTC/USD, pas de cours avant le listing PAXG, aucune sélection sur la période évaluée. Deux sorties métriques et deux archives privées identiques octet pour octet ; aucun prix ou résultat individuel republié. Réserve fermée, aucun ordre.
  
