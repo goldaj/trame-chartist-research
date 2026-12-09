@@ -1822,3 +1822,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-844 [DUALAGENDA](experiments/20261209_s3r_d1_dualagenda/REPORT.md) : les calendriers M2/CPI repèrent 17/17 dates qualifiées, six tokens complets inchangés.
 
 - H1-931 [FLOWVETO](experiments/20261209_s3r_exotic_flowveto/REPORT.md) : contradiction prix/volume robuste à sa principale bougie, 7 342 fermetures et 55,750 % contre CUT 55,714 %, écart non établi.
+
+- D1-845 [WORLDCOPULA](experiments/20261209_s3r_d1_worldcopula/REPORT.md) : couplage de BTC/ETH/PAXG sans gain de perte ni d’exactitude sur 274 tokens entiers.
