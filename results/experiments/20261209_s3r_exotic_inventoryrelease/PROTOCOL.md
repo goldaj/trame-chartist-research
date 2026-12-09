@@ -1,0 +1,5 @@
+# H1-771 · INVENTORYRELEASE — contraste de croissance, pilote H+1
+
+Même corpus horodaté H1-769, blob 56ef9f1192a90ed4a7550ff3d009e602a694457c, et mêmes quatre bras que D1-685 : contraste auto−hors auto (/2, borné ±1), signe seul, croissance du détail total (/2, borné), contraste périmé. Six annonces TRAIN, un seul coefficient Ridge à pénalité **1** comme D1-685, intercept de moyenne uniquement pour centrer, correction score ×.25 bornée ±.05 ajoutée à CUT. Aucune sélection ou optimisation de la recette sur MONITOR. Origines première clôture H1 strictement après la publication, cible la clôture 1h suivante ; stress +1h avec modèle séparé appris sur décalages TRAIN. Ne jamais admettre un label qui tombe à la frontière ni remplir un événement absent. 
+
+Comparer 57 annonces par horaire si présentes dans la cohorte officielle et 43 800 origines totales avec repli CUT. Chronologie, t−1→t concordant, BA/Brier et IC blocs trimestre à l'annonce, réparations/torts, deux replays privés/agrégés identiques. Cutoff 2022–26 intact, aucun ordre, ne pas interpréter le modèle frugal entraîné sur six dates comme conclusion générale.
