@@ -805,6 +805,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [815 GRAYMASK](experiments/20261209_s3r_d1_graymask/REPORT.md) : superposer les interruptions 2015–16 passe de 69,32 % à 0,82 % de fermetures en 2021 ; diagnostic sans prédiction.
 - [816 NEUTRALHINGE](experiments/20261209_s3r_d1_neutralhinge/REPORT.md) : ponctuation typée, 208 fermetures M1 mais seulement 3 en TRAIN long ; aucun ajustement.
 - [817 RETAILTILT](experiments/20261209_s3r_d1_retailtilt/REPORT.md) : trois éditions originales du Census, même total +0,6 %, écart par canal de −0,1 à −2,1 points ; sans prévision.
+- [818 WORLDSTATE](experiments/20261209_s3r_d1_worldstate/REPORT.md) : transfert à trois blocs, 57,42 % contre TWIN 56,34 % sur 275 jours ; gain non établi.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
