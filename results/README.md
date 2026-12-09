@@ -1816,3 +1816,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - H1-929 [EVIDENCESEAM](experiments/20261209_s3r_exotic_evidenceseam/REPORT.md) : 661 bascules entre deux lectures ; bits lexicaux 3,416 vs 3,654, direction 55,724 % contre CUT 55,714 %.
 
 - D1-843 [DIALECTSWAP](experiments/20261209_s3r_d1_dialectswap/REPORT.md) : le dernier token horaire règle le prochain découpage, 53,081 % contre 54,521 % TWIN.
+
+- H1-930 [PUBLICCLOSE](experiments/20261209_s3r_exotic_publicclose/REPORT.md) : dépêche de clôture SPX admissible 67 h avant le fichier Cboe sur une séance ; une mise à jour d’article peut sinon antidater le chiffre. Aucun historique importé.
