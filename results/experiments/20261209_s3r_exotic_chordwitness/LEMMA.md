@@ -1,0 +1,5 @@
+# H1-832 · Lemme avant lecture des cours
+
+Le candidat strict est structurellement impossible avec des préfixes adjacents. Quand la pente de la corde change de δ, un résidu ancien à l'indice i devient r_i−iδ. Si r_i change strictement de signe, son nouvel écart absolu est strictement inférieur à i|δ|. Or l'ancienne dernière clôture, à l'indice j>i, avait un résidu nul et peut maintenant servir de témoin intérieur ; son nouvel écart est exactement j|δ| et domine strictement i|δ|. Donc l'ancien témoin peut traverser la corde mais ne peut pas rester celui de plus grand écart à ce même instant. Aucun motif strict ne doit être attendu à précision exacte.
+
+Vérifier la fixture de traversée avec changement de témoin et faire le diagnostic prévu des deux témoins non stricts, sans promouvoir le bras strict ni remplacer sa définition. Une éventuelle fermeture stricte numérique doit être traitée comme erreur de calcul, pas comme un motif. Les bras sans identité/exigence de voisin restent ceux déjà annoncés dans le protocole.
