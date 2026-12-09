@@ -721,6 +721,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [731 SEAMCONFIRM](experiments/20261209_s3r_d1_seamconfirm/REPORT.md) : 1 026 confirmations minute/heure, 54,056 % contre TWIN 54,521 %, témoin minute retardé 54,029 %.
 - [732 ANAGRAMCUT](experiments/20261209_s3r_d1_anagramcut/REPORT.md) : même inventaire de symboles, ordre différent ; 54,013 % en TRAIN long contre 53,021 % court et TWIN 54,521 %.
 - [733 GOLDMINUTECLOCK](experiments/20261209_s3r_d1_goldminuteclock/REPORT.md) : archives PAXG 1m attestées dès le 28/08/2020 à midi UTC ; 12,23–98,19 % des variations à deux extrémités échangées sur quatre jours, aucun score.
+- [734 TEMPOFALSIFY](experiments/20261209_s3r_d1_tempofalsify/REPORT.md) : couper quand aucun des quatre tempos ne tient ; 52,275 % contre TWIN 54,521 %, variante écartée.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
