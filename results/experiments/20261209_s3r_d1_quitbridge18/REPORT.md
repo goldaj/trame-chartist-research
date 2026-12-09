@@ -1,0 +1,7 @@
+# D1-671 · QUITBRIDGE18 — douze éditions JOLTS 2018
+
+Les douze périodes, heures nominales de 10 h New York (14 h UTC de mars à octobre, 15 h UTC de novembre à février) et les deux colonnes mois précédent/courant de chacune des deux tables désaisonnalisées ont été vérifiées sur les éditions du [BLS](https://www.bls.gov/bls/news-release/jolts.htm). Les bulletins des deux derniers mois d'observation paraissent en janvier et février 2019. [L'édition du 16 mars](https://www.bls.gov/news.release/archives/jolts_03162018.htm) intègre la révision annuelle (pas de pont brut avec décembre 2017).
+
+Entre 11 paires d'éditions consécutives, **18 révisions de niveau sur 22 sont invisibles dans le taux arrondi** (10/11 pour les démissions, 8/11 pour les licenciements). En 2017, les onze révisions des licenciements étaient positives ; en 2018, **6/11** le sont, sans valeur nulle. Il ne faut donc pas supposer que le signe observé dans le lot 2017 se maintient. Exemple en juillet 2018 : 1 723→1 652 milliers à l'édition suivante, **−4,12 %** et taux révisé de 1,2 à 1,1 %.
+
+Les éditions constituent des candidats pour une comparaison distincte taux/niveau relatif, sans considérer les jours intercalaires comme des annonces supplémentaires. Première heure strictement postérieure à la diffusion nominale (+1h en robustesse), premier minuit UTC suivant pour J+1. Pas de preuve de réception effective, pas de fit, pas de réserve lue. Sources et nombres dans `editions.json`, reproduction par `python summarize.py`.
