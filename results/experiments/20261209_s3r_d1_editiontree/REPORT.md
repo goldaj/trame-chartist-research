@@ -1,0 +1,8 @@
+# D1-842 · EDITIONTREE
+Même représentation et mêmes **261 jours** que le test macro restauré ; on change le décodeur directionnel. Un arbre symétrique applique la même coupure à toutes ses branches d’un niveau. En version principale, chaque couple de publications M2/CPI pèse autant, qu’il dure longtemps ou non. [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/editiontree_d1_842.py) · [Agrégats](metrics.json).
+
+- **TWIN 56,348 %** ; modèle Ridge macro **57,827 %** (exactement reproduit). **Arbre pondéré à deux niveaux : 49,803 %**, écart −6,544 points versus TWIN (IC mois [−15,240 ; +1,242]). L’arbre à un niveau donne **52,557 %** ; aucun troisième niveau admissible à gain positif sous la contrainte de 12 jours par feuille. Pondérer les jours de façon uniforme donne **49,768 %**.
+- Le modèle principal prend uniquement l’âge de M2 (seuil 6 jours) et un champ de fermeture du mot ETH. Retirer les chiffres, ou donner ceux de l’édition précédente, produit **exactement le même arbre et les mêmes scores**. En pondération uniforme, la coupure CPI est apprise à partir de deux couples d’éditions seulement pour chacune des deux petites feuilles. Une feuille de 28 jours n’équivaut donc pas à 28 observations indépendantes de la macro.
+- La perte logarithmique du principal est **1,0153** bit/jour contre **1,0002** TWIN. Aucun gain de direction ; la profondeur n’extrait pas d’information nouvelle dans ce test. Ne pas généraliser à tous les arbres ni en faire un test du prochain token complet.
+
+Même 217 jours TRAIN, onze couples (sept éditions par série) ; aucune sélection sur MONITOR. Tests d’indépendance aux labels d’évaluation ; deux replays privés et agrégés identiques. Réserve fermée, aucun nouvel identifiant de grammaire.
