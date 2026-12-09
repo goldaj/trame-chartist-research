@@ -1,0 +1,3 @@
+# D1-674 · QUITBRIDGE20
+
+Douze mois d'observation de 2020. Tables 4/5 de l'édition originale JOLTS, total national désaisonnalisé, niveaux et taux des deux mois les plus récents, vérification ET/UTC et premier jour pleinement admissible. Comme D1-672, compter niveau révisé à taux affiché inchangé, mais comparer aussi la plus forte révision de niveau relatif pour chaque série afin de détecter une rupture en 2020. Isoler révisions annuelles. Pas de série révisée actuelle, d'imputation, de cibles BTC et pas de fit. Les horaires du bulletin sont nominals ; H1 instant strictement postérieur et témoin +1 h, J+1 premier minuit suivant.
