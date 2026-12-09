@@ -1,0 +1,9 @@
+# D1-675 · QUITBRIDGE21 — fin du lot JOLTS pré-2022
+
+Dix éditions originales « janvier à octobre 2021 » de l'[archive BLS](https://www.bls.gov/bls/news-release/jolts.htm) sont disponibles avant la coupure de publication, dont [octobre publié le 8 décembre](https://www.bls.gov/news.release/archives/jolts_12082021.htm). Les observations novembre et décembre sont exclues parce que publiées après la coupure ; pas de document 2022 lu. L'édition [janvier publiée le 11 mars](https://www.bls.gov/news.release/archives/jolts_03112021.htm) porte la révision annuelle et tombe **avant** le passage saisonnier à l'heure d'été : embargo 15 h UTC, pas 14 h comme les éditions de mars des quatre années précédentes. La conversion tient compte de la date, non du mois observé.
+
+- 13 révisions invisibles parmi 17 révisions de niveau non nulles (5/8 démissions, 8/9 licenciements). Un niveau ne change pas dans les 18 comparaisons possibles.
+- **58 premières éditions** couvrent désormais les observations 2017–21 effectivement publiées avant 2022. Avec les 22 éditions déjà qualifiées avant 2017, cela fait **80 éditions**. Les deux observations de fin 2016 parues en début 2017 ne font pas partie de cette sélection : il ne s'agit pas encore d'une suite exhaustive de *dates de diffusion*. Parmi les comparaisons intra-annuelles 2017–21, **85/104** révisions non nulles (81,73 %) ne changent pas le taux affiché ; on ne suppose pas ce ratio stable par régime.
+- Prochaine étape : combler la jonction 2016/17, contrôler heure et décalage d'une annonce, puis geler une recette taux versus niveaux relatifs contre témoins strictement antérieurs. Ne pas traiter les 58 éditions comme des milliers d'événements en conservant la même information jour après jour.
+
+Horodatages nominaux, pas de capture temps réel. Pas de BTC, de fit ou de réserve lue ; aucun résultat de prévision.
