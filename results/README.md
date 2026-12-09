@@ -772,6 +772,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [782 FIATREJOIN](experiments/20261209_s3r_d1_fiatrejoin/REPORT.md) : +0,392 point nominal pour la réconciliation cotations USD/EUR, 12 choix, pas de gain établi.
 - [783 CDFOPPOSE](experiments/20261209_s3r_d1_cdfoppose/REPORT.md) : opposer les distributions compte et volume sur trois niveaux, 240 cas, aucun gain établi.
 - [784 PREFIXWITNESS](experiments/20261209_s3r_d1_prefixwitness/REPORT.md) : 1 781 certifications M1, 53,842 % vs TWIN 54,521 %.
+- [785 WITNESSDECODER](experiments/20261209_s3r_d1_witnessdecoder/REPORT.md) : à grammaire fixe, additif non linéaire 54,139 %, interactions 53,902 %, TWIN 54,521 %.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
