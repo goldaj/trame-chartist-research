@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 12 h 52 Strasbourg : 215 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **215 grammaires**, **1 662 cycles et audits** (874 horaires, 788 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : horloges alignées](../results/experiments/20261209_s3r_exotic_haarclockmatch/REPORT.md), la fréquence de la fracture de tendance devient similaire (175 M1 ou 172 M5), mais seulement dix heures sont communes ; aucun gain établi.
+- [J+1 : deux couloirs USDT et PAXG](../results/experiments/20261209_s3r_d1_ouncecorridor/REPORT.md), 27 sorties et retours propres à PAXG, neuf en TRAIN donc aucun modèle ajusté. [Attestation inter-échelles](../results/experiments/20261209_s3r_d1_rankbridge/REPORT.md), quatre attestations fines–grossières en évaluation et aucune en TRAIN.
+
 ## 9 décembre, 12 h 41 Strasbourg : 214 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **214 grammaires**, **1 658 cycles et audits** (872 horaires, 786 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
