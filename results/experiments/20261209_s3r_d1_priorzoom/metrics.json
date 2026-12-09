@@ -1,0 +1,104 @@
+{
+  "adjustable": 1706,
+  "changed_vs_cross": {
+    "base": 235,
+    "cross": 0,
+    "fixed": 268,
+    "lagged": 224,
+    "reversed": 344
+  },
+  "coverage": 1826,
+  "early_zoom": 758,
+  "early_zoom_lagged": 763,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "28488b5070b75b8335277efb51b66f4920591e9e87ae1ef071d2f80a7e066e78",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.027456395813195346,
+          0.009614455859009541
+        ],
+        "delta": -0.008478053360268079,
+        "lower_corrected": -0.03063398422815762
+      },
+      "cross-fixed": {
+        "ci95": [
+          -0.01382249301471517,
+          0.023771771755468133
+        ],
+        "delta": 0.00440706723673745,
+        "lower_corrected": -0.01664618883709231
+      },
+      "cross-lagged": {
+        "ci95": [
+          -0.010639957735767114,
+          0.023674638317872674
+        ],
+        "delta": 0.0066914534029872685,
+        "lower_corrected": -0.012475136630723964
+      },
+      "cross-reversed": {
+        "ci95": [
+          -0.0070871986109879576,
+          0.03166943871260157
+        ],
+        "delta": 0.012541798957122818,
+        "lower_corrected": -0.009350273854323717
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5367275715635555,
+        "brier": 0.2479208565387742,
+        "changed_vs_reference": 235
+      },
+      "fixed": {
+        "ba": 0.5323205043268181,
+        "brier": 0.24782844228108056,
+        "changed_vs_reference": 233
+      },
+      "lagged": {
+        "ba": 0.5300361181605683,
+        "brier": 0.24782147837707735,
+        "changed_vs_reference": 269
+      },
+      "reversed": {
+        "ba": 0.5241857726064327,
+        "brier": 0.24786583755071104,
+        "changed_vs_reference": 297
+      }
+    }
+  },
+  "protocol": "dd9c4b03e53e086dfc894d239a15c218f10224a4",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "repairs_harms": {
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      109,
+      126
+    ],
+    "fixed": [
+      104,
+      129
+    ],
+    "lagged": [
+      121,
+      148
+    ],
+    "reversed": [
+      129,
+      168
+    ]
+  },
+  "switches_from_lag": 877
+}
