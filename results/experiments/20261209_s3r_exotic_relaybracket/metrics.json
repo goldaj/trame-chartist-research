@@ -1,0 +1,107 @@
+{
+  "adjustable": 43056,
+  "changed_vs_cross": {
+    "anonymous": 513,
+    "base": 876,
+    "cross": 0,
+    "margins": 591,
+    "rotated": 776
+  },
+  "counts_by_agreement_type": [
+    44934,
+    52882,
+    39298
+  ],
+  "coverage": 43800,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "31be71940234fb0def209524fa5af96e15a0cdcff3deed3abd1c236c87cdefa0",
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-anonymous": {
+        "ci95": [
+          -0.0009033737589029922,
+          0.0009934938637786745
+        ],
+        "delta": 5.2609704358608234e-05,
+        "lower_corrected": -0.0010500841612390884
+      },
+      "cross-base": {
+        "ci95": [
+          -0.0019318433763592046,
+          0.0008525863637176691
+        ],
+        "delta": -0.0004937497699336602,
+        "lower_corrected": -0.0021301000892491317
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.0020008754463396615,
+          3.9934899661767e-05
+        ],
+        "delta": -0.0009907870595188273,
+        "lower_corrected": -0.0021182911140152027
+      },
+      "cross-rotated": {
+        "ci95": [
+          -0.0009618311162526511,
+          0.0016338438119787096
+        ],
+        "delta": 0.0002905599802806025,
+        "lower_corrected": -0.0010742701234252277
+      }
+    },
+    "scores": {
+      "anonymous": {
+        "ba": 0.5565963649873302,
+        "brier": 0.24565514964357402,
+        "changed_vs_reference": 843
+      },
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5566489746916888,
+        "brier": 0.245643470418485,
+        "changed_vs_reference": 876
+      },
+      "margins": {
+        "ba": 0.5576397617512077,
+        "brier": 0.24563168000485858,
+        "changed_vs_reference": 609
+      },
+      "rotated": {
+        "ba": 0.5563584147114082,
+        "brier": 0.2456403543248529,
+        "changed_vs_reference": 900
+      }
+    }
+  },
+  "protocol": "7f176e0b1127963092ebf529d7deef2105c3f6bf",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "repairs_harms": {
+    "anonymous": [
+      409,
+      434
+    ],
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      427,
+      449
+    ],
+    "margins": [
+      315,
+      294
+    ],
+    "rotated": [
+      432,
+      468
+    ]
+  },
+  "windows_with_open_suffix": 30886
+}
