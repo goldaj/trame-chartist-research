@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 15 h 54 Strasbourg : 255 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **255 grammaires**, **1 734 cycles et audits** (910 horaires, 824 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : EQUITYCLOCK](../results/experiments/20261209_s3r_exotic_equityclock/REPORT.md), heures NYSE vérifiées sur 19 dates sans prix ancien importé. [RANKCLASH](../results/experiments/20261209_s3r_exotic_rankclash/REPORT.md), inversion de dominance des amplitudes après croisement ; 55,702 %.
+- [J+1 : TILEVERDICT](../results/experiments/20261209_s3r_d1_tileverdict/REPORT.md), pavage unique ajusté, 51,555 %. [MACROSYNC](../results/experiments/20261209_s3r_d1_macrosync/REPORT.md), 280 dates 2021 ne donnent que 18 couples M2/CPI, antidater M2 falsifie 230 disponibilités, aucun fit.
+
 ## 9 décembre, 15 h 44 Strasbourg : 253 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **253 grammaires**, **1 730 cycles et audits** (908 horaires, 822 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
