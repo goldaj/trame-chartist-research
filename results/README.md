@@ -680,6 +680,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [690 TICCOMPOSITION20](experiments/20261209_s3r_d1_ticcomposition20/REPORT.md) : 6 premières éditions 2020, le net de mai change de signe seulement à la quatrième diffusion, pas de fit.
 - [691 MIRRORCITATION](experiments/20261209_s3r_d1_mirrorcitation/REPORT.md) : le reflet domine 50,29 % des rappels, mais exactitude 51,860 % contre TWIN 54,521 %.
 - [692 TICCOMPOSITION15](experiments/20261209_s3r_d1_ticcomposition15/REPORT.md) : 12 premières éditions, signe du privé bascule à la révision de février, 22 éditions pré-2017 qualifiées au total.
+- [693 TICCOMPOSITION17](experiments/20261209_s3r_d1_ticcomposition17/REPORT.md) : 12 premières éditions ; le solde de mars bascule de −0,7 à +9,3 Md$ à la première révision. Aucun fit.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
