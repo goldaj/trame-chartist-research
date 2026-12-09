@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 05 h 05 : 782 cycles horaires et 697 quotidiens
+
+- 1 479 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- TIC : [J+1 pilote](../results/experiments/20261209_s3r_d1_ticrelease/REPORT.md) 54,444 %, report prudent 54,580 % pour une décision ; [H+1 sur 30 autres annonces](../results/experiments/20261209_s3r_exotic_tictransport/REPORT.md), la composition et le net relatif prennent exactement les mêmes directions aux deux délais, deux corrections nominales contre CUT et pas de progrès établi. Archives de [2018](../results/experiments/20261209_s3r_d1_ticcomposition18/REPORT.md), [2019](../results/experiments/20261209_s3r_exotic_ticcomposition19/REPORT.md) et [fin du lot 2020](../results/experiments/20261209_s3r_d1_ticcomposition20rest/REPORT.md).
+- H+1 : [niveau par touches successives](../results/experiments/20261209_s3r_exotic_persistentlevel/REPORT.md) 55,559 %, comme le témoin réordonné ; [phases à 24/96 projections](../results/experiments/20261209_s3r_exotic_phasecoupler/REPORT.md) 55,600/55,603 %. J+1 : [parenthésage par amplitude](../results/experiments/20261209_s3r_d1_bindingorder/REPORT.md) 54,173 %, comme les marges seules.
+
 ## 9 décembre, 04 h 45 : 778 cycles horaires et 693 quotidiens
 
 - 1 471 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
