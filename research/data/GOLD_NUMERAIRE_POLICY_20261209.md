@@ -8,3 +8,5 @@
 - **Résultat acquis.** Lire en or n’a pas donné de gain de direction confirmé dans le premier pilote. Le sujet reste ouvert pour les autres familles et pour une source historique qualifiée ; ne pas relancer à l’identique. Pas d’accès à la réserve 2022–26, aucun changement de stratégie de trading.
 
 Matrice de suivi à utiliser dans les prochains rapports : famille / horizon / source et première date vérifiée / fraîcheur / prix, écart ou interaction / support commun / témoin USD / résultat et intervalle.
+
+**Audit minute, D1-733.** [PAXG/USDT 1m](../../results/experiments/20261209_s3r_d1_goldminuteclock/REPORT.md) vérifié à partir de la minute ouvrant le 28/08/2020 à midi UTC. Sur quatre dates appariées, 12,23–98,19 % des variations ont des échanges aux deux extrémités, 79,15–100 % avec dernier échange âgé d’au plus cinq minutes. Inscrire âge et support, conserver variantes strictes et à retard plafonné, ne pas traiter le report comme transaction. Étude non commerciale ; aucune série brute redistribuée.
