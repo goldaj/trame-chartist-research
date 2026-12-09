@@ -1,0 +1,9 @@
+# H1-766 · INVENTORY17 — deux révisions annuelles des stocks, à des dates distinctes
+
+Treize [éditions originales du Census](https://www.census.gov/econ/indicators/historical_data.html), observations décembre 2016 à décembre 2017, publiées du 26 janvier 2017 au 26 janvier 2018. Toutes annoncent **08 h 30 New York** : 12 h 30 ou 13 h 30 UTC. Décembre 2016 est donc hors TRAIN même si le mois porte « 2016 » ; décembre 2017 donne une annonce en 2018. Le lot couvrant les publications de 2017 comporte douze dates.
+
+- Le [rapport de février](https://www.census.gov/econ/indicators/2017/02/advance_report.pdf), paru le 28 mars, incorpore la révision du gros publiée le 24 mars. Celui [de mars](https://www.census.gov/econ/indicators/2017/03/advance_report.pdf), paru le 27 avril, incorpore la révision annuelle du détail publiée la veille. Les niveaux de gros et de détail ne se révisent donc pas lors de la même édition.
+- La méthode de comparaison du **commerce de biens** change séparément à la [publication d'avril le 25 mai](https://www.census.gov/econ/indicators/2017/04/advance_report.pdf) : saisonnalité recalculée aussi sur les périodes comparées dans la table 1. Ne pas traiter une différence de millésime comme un changement contemporain.
+- **2/12** observations de 2017 opposent le signe auto et hors auto (3 cas ont un zéro dans l'un des deux champs). [Septembre](https://www.census.gov/econ/indicators/2017/09/advance_report.pdf) : l'auto se contracte de 2,6 % contre 0,1 % hors auto, soit −2,5 points d'écart. 2021 reste un autre régime descriptif (8/11 divergences), pas une preuve d'effet sur le BTC.
+
+Les notices sont encodées séparément dans `editions.json`, pas d'estimation des influences de marché. À H1 la règle reste la première clôture après embargo nominal + stress à une heure ; J+1 premier minuit suivant. Aucune réserve ni clôture BTC lue.
