@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 16 h 24 Strasbourg : 259 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **259 grammaires**, **1 746 cycles et audits** (916 horaires, 830 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : WORLDMACRO](../results/experiments/20261209_s3r_exotic_worldmacro/REPORT.md), M2+CPI **53,862 %** en additif contre **53,651 % CUT** sur 6 164 heures communes, sans gain établi ; les interactions donnent 53,439 %. S&P 500 pas encore inclus faute de prix historique qualifié.
+- [J+1 : TRANSITIVEGAP](../results/experiments/20261209_s3r_d1_transitivegap/REPORT.md), première majorité cyclique entre trois ratios, 1 526 fermetures M1 ; **54,037 %** contre **54,521 % TWIN**.
+
 ## 9 décembre, 16 h 10 Strasbourg : 257 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **257 grammaires**, **1 740 cycles et audits** (913 horaires, 827 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
