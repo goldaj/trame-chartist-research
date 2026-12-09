@@ -752,6 +752,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [762 ROLECOMMON](experiments/20261209_s3r_d1_rolecommon/REPORT.md) : +0,949 point 5 min vs M1 aux 677 corrections communes, +0,008 aux 154 preuves simultanées ; aucun gain sur TWIN.
 - [763 NESTEDCONTRAST](experiments/20261209_s3r_d1_nestedcontrast/REPORT.md) : enveloppe intérieure et cœur extérieur, 144 fermetures M1 ; 54,436 % contre 54,521 % TWIN.
 - [764 XAUSEPARATE](experiments/20261209_s3r_d1_xauseparate/REPORT.md) : sur 46 nouveaux jours, l’or séparé ne reproduit pas l’avantage brut : 46,230 % contre 56,944 % TWIN.
+- [765 PRINTDIALECT](experiments/20261209_s3r_d1_printdialect/REPORT.md) : le régime de densité ne change pas la résolution choisie ; 54,495 % contre TWIN 54,521 %.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
