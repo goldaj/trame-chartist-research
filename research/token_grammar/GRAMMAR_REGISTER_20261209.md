@@ -1,4 +1,4 @@
-# Registre · 226 grammaires distinctes vérifiées au sens retenu
+# Registre · 227 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -260,3 +260,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - H1-880 [CODERACE](../../results/experiments/20261209_s3r_exotic_coderace/REPORT.md) · Deux codeurs adaptatifs des mêmes signes, conditionnés par deux types différents, échangent l’avantage de coût cumulé.
 - H1-881 [OUNCEORBIT](../../results/experiments/20261209_s3r_exotic_ounceorbit/REPORT.md) · Ferme quand les signes de deux marchés font un tour complet des quadrants dans un seul sens sans sauter.
 - H1-882 [CYCLEBALLOT](../../results/experiments/20261209_s3r_exotic_cycleballot/REPORT.md) · Le préfixe du troisième acte ferme lorsque trois votes de morphologie forment une majorité cyclique entre actes.
+- D1-797 [FORBIDDENPHRASE](../../results/experiments/20261209_s3r_d1_forbiddenphrase/REPORT.md) · Le préfixe absent du dictionnaire forme un mot seulement quand ses deux facteurs maximaux sont chacun connus dans le passé.
