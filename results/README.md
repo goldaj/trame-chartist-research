@@ -675,6 +675,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [665 OPENBLOCKGAP](experiments/20261209_s3r_d1_openblockgap/REPORT.md) : attente réseau encore ouverte 54,655 %, TWIN 57,911 % sur 384 jours appariés.
 - [666 COARSENERASURE](experiments/20261209_s3r_d1_coarsenerasure/REPORT.md) : signature des détours effacés à 2/4/8 h, 52,461 %, sous TWIN 54,521 %.
 - [667 VOLPUBLICBRIDGE](experiments/20261209_s3r_d1_volpublicbridge/REPORT.md) : liens Cboe officiels, réutilisation et heure non établies ; aucune acquisition.
+- [671 QUITBRIDGE18](experiments/20261209_s3r_d1_quitbridge18/REPORT.md) : douze éditions JOLTS 2018, 18/22 révisions de niveaux invisibles dans les taux, aucun fit.
 - [670 LEXICALACCENT](experiments/20261209_s3r_d1_lexicalaccent/REPORT.md) : transfert H2→H1 proche du codage natif, 54,470 % contre TWIN 54,521 % à J+1.
 - [669 QUITBRIDGE17](experiments/20261209_s3r_d1_quitbridge17/REPORT.md) : douze éditions JOLTS 2017, 18 révisions sur 22 invisibles dans les taux arrondis ; aucun score.
 - [668 QUITBRIDGE15](experiments/20261209_s3r_d1_quitbridge15/REPORT.md) : douze éditions 2015, 18/22 révisions invisibles dans les taux arrondis ; 22 éditions pré-2017 avec 2016.
