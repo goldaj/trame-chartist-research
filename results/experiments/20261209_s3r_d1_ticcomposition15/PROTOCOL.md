@@ -1,0 +1,3 @@
+# D1-692 · TICCOMPOSITION15
+
+Qualifier les douze éditions d’observation 2015, lignes 30–32 (net publié, privé net, officiel net). Vérifier sur l’archive officielle les dates et sur les en-têtes les colonnes du mois ; relever la première édition et la mise à jour dans l’édition suivante, jamais l’historique actuel. Comparer signes, fréquence et ampleur des révisions et contraste 1−|net|/(|privé|+|officiel|) sans modifier les seuils définis en 689/690. Documenter les sources indisponibles et choisir le PDF officiel de même édition si nécessaire, sans imputations. Éditions publiées 2015 et début 2016, uniquement qualification du corpus antérieur à 2017, aucun fit, aucun score, aucun BTC ni réserve.
