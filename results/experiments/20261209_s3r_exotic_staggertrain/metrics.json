@@ -1,0 +1,210 @@
+{
+  "diagnostics": {
+    "long": {
+      "adjacent_phase_disagreement": [
+        0.28792692613185067,
+        0.2875297855440826,
+        0.2946783161239079
+      ],
+      "assigned_phase_histogram": [
+        617,
+        633,
+        631,
+        637
+      ],
+      "clone_max_error": 4.440892098500626e-16,
+      "discrepant_groups": 1559,
+      "groups": 2518,
+      "nonmatching_canonical_at_zero": 0,
+      "previous_historical_closed": 15738,
+      "raw_labels_four": 10072,
+      "rows_with_quarter_input_and_label": 34302
+    },
+    "short": {
+      "adjacent_phase_disagreement": [
+        0.2969786293294031,
+        0.3087693441414886,
+        0.3058216654384672
+      ],
+      "assigned_phase_histogram": [
+        336,
+        334,
+        335,
+        352
+      ],
+      "clone_max_error": 6.661338147750939e-16,
+      "discrepant_groups": 861,
+      "groups": 1357,
+      "nonmatching_canonical_at_zero": 0,
+      "previous_historical_closed": 8406,
+      "raw_labels_four": 5428,
+      "rows_with_quarter_input_and_label": 17412
+    }
+  },
+  "first_monitor_target": 1483228800,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "c4f7a23df52a4fa35dc76156adb174ef32aa0bddd4bc60ea1f9ca3d5b8694f66",
+  "latest_train_close": 1483155900,
+  "matched": {
+    "n": 43800,
+    "paired_month": {
+      "cross-a_long": {
+        "ci95": [
+          0.0005784183160999545,
+          0.002933898095307981
+        ],
+        "delta": 0.001703025948896486,
+        "lower_corrected": 0.00016173703368669199
+      },
+      "cross-a_short": {
+        "ci95": [
+          0.00040767403907469857,
+          0.0034977320964992807
+        ],
+        "delta": 0.001962650275355915,
+        "lower_corrected": -0.000018419412813531735
+      },
+      "cross-b_long": {
+        "ci95": [
+          0.0005784183160999545,
+          0.002933898095307981
+        ],
+        "delta": 0.001703025948896486,
+        "lower_corrected": 0.00016173703368669199
+      },
+      "cross-b_short": {
+        "ci95": [
+          0.00040767403907469857,
+          0.0034977320964992807
+        ],
+        "delta": 0.001962650275355915,
+        "lower_corrected": -0.000018419412813531735
+      },
+      "cross-base": {
+        "ci95": [
+          -0.0011653756343928457,
+          0.00048409345540979527
+        ],
+        "delta": -0.0003566567574849744,
+        "lower_corrected": -0.0014669119206267777
+      },
+      "cross-c_long": {
+        "ci95": [
+          -0.0010356539795015635,
+          0.0004173063109893986
+        ],
+        "delta": -0.0003255207851066144,
+        "lower_corrected": -0.0012699480265828116
+      },
+      "cross-c_short": {
+        "ci95": [
+          -0.0013427686514069005,
+          0.0011239135040440947
+        ],
+        "delta": -0.00010904424116497946,
+        "lower_corrected": -0.0017526615695447028
+      },
+      "cross-d_short": {
+        "ci95": [
+          -0.0005988749548365369,
+          0.0005481264302582389
+        ],
+        "delta": -0.000020936419184214294,
+        "lower_corrected": -0.0008164231580424924
+      },
+      "cross-prior_grammar_long": {
+        "ci95": [
+          -0.00029376624639443073,
+          0.000359242903059645
+        ],
+        "delta": 0.00002476125163208831,
+        "lower_corrected": -0.00040007355029070377
+      },
+      "cross-prior_grammar_short": {
+        "ci95": [
+          -0.00036542735880409346,
+          0.0007186265638986378
+        ],
+        "delta": 0.0001669540406777914,
+        "lower_corrected": -0.0005204821680371024
+      }
+    },
+    "scores": {
+      "a_long": {
+        "ba": 0.555083041755241,
+        "brier": 0.24567458704913933,
+        "changed_vs_reference": 1151
+      },
+      "a_short": {
+        "ba": 0.5548234174287816,
+        "brier": 0.24572004993109384,
+        "changed_vs_reference": 1728
+      },
+      "b_long": {
+        "ba": 0.555083041755241,
+        "brier": 0.24567458704913933,
+        "changed_vs_reference": 1151
+      },
+      "b_short": {
+        "ba": 0.5548234174287816,
+        "brier": 0.24572004993109384,
+        "changed_vs_reference": 1728
+      },
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "c_long": {
+        "ba": 0.5571115884892441,
+        "brier": 0.24564323547376843,
+        "changed_vs_reference": 73
+      },
+      "c_short": {
+        "ba": 0.5568951119453025,
+        "brier": 0.24565900289485557,
+        "changed_vs_reference": 720
+      },
+      "cross": {
+        "ba": 0.5567860677041375,
+        "brier": 0.24564388124521536,
+        "changed_vs_reference": 276
+      },
+      "d_short": {
+        "ba": 0.5568070041233217,
+        "brier": 0.24564185726161414,
+        "changed_vs_reference": 135
+      },
+      "prior_grammar_long": {
+        "ba": 0.5567613064525054,
+        "brier": 0.24564367414974864,
+        "changed_vs_reference": 305
+      },
+      "prior_grammar_short": {
+        "ba": 0.5566191136634597,
+        "brier": 0.24564503007965258,
+        "changed_vs_reference": 395
+      }
+    }
+  },
+  "minute_pins": {
+    "BTCUSD_bitstamp_1min_2012.csv.gz": "82463536224f4f9e68bc7ea9146806bba74f8ec88c8870bdf8a3909407bf3471",
+    "BTCUSD_bitstamp_1min_2013.csv.gz": "432471ba212041fedae0edeceffc18b71eb3cdfd60b2a75a59dd92a2de2e3b60",
+    "BTCUSD_bitstamp_1min_2014.csv.gz": "73050e76f337b5dcb6f9580cc02be81847198a2e34a22e94128cbe42ffcbf6e0",
+    "BTCUSD_bitstamp_1min_2015.csv.gz": "e5b3cc33ea278777052e7ca405eb7d937571df40dd48fe9fd2ae46e69699b8c3",
+    "BTCUSD_bitstamp_1min_2016.csv.gz": "c8cd9b559355101b5c7d17d55e6334c9c243c022efadb692356f4fb2693d7335",
+    "BTCUSD_bitstamp_1min_2017.csv.gz": "4c215e549bc5898ef52f299332baf65753384ffa19bd0163ec3b8a3eb3927c5e",
+    "BTCUSD_bitstamp_1min_2018.csv.gz": "5d545a64fe6358f7fad25c60086f91753318c8cff5c213f6dee929efc8eec822",
+    "BTCUSD_bitstamp_1min_2019.csv.gz": "0398e6c1e3989710b5354a32f1da76c6db47cc965e6c0d34a40578f799665e8c",
+    "BTCUSD_bitstamp_1min_2020.csv.gz": "cf00dea50649de3d314e5884b86a36a9744ad8272f0825db0aa7f13389b5c532",
+    "BTCUSD_bitstamp_1min_2021.csv.gz": "3e0a3d9f13ac913e0de20cc0d67e2104c434bb202e045a2638a59395928a2e70"
+  },
+  "monitor_closed": 31597,
+  "protocol": "a07c3e69c74ccad855dc667cd8712c751add206f",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "repairs_cross_a_long": {
+    "degrades": 401,
+    "repairs": 474
+  },
+  "train_embargo": 1483156800
+}
