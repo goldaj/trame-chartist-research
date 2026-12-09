@@ -1,0 +1,7 @@
+# H1-935 · MONOTONEPARADOX
+
+Première coupe quand les corps successifs excluent **les deux** sens d’un parcours monotone, alors que les plages complètes les admettent encore. Le certificat compare chaque intervalle aux minima/maxima déjà connus, sans interpolation future. Un trajet possible dans chaque sens ne prouve pas l’existence de ces trajets dans les cotations sous-jacentes. Le test synthétique distingue des corps ponctuels allant de 2 à 3 puis à 1, avec plages larges, du même parcours sans mèches. Modifier la fin de la fenêtre ne change pas la preuve antérieure.
+
+Sur **43 800 origines** 2017–21, **12 307** émettent le token (28,10 %, médiane 5 h) contre 39 273 corps seuls, 28 549 avec milieu des corps et 9 128 en H2. Prix d'entrée du décodeur inchangé, fin de fenêtre à t−3 h où t est la clôture cible. La précision équilibrée passe de **55,714 % CUT à 55,677 %** avec la règle H1 sur TRAIN long, un écart de −0,037 point (IC apparié mensuel 95 % [−0,086 ; +0,009] point), 129 décisions changées. TRAIN court : 55,669 %. Témoins longs : 55,735 % corps seuls, 55,666 % corps réduits à leur milieu, 55,723 % en H2. Aucun gain confirmé ; le Brier du bras complet est quasi inchangé (0,245642 à six chiffres).
+
+Deux relectures CPU identiques sur les agrégats et les sorties privées non publiées. [Protocole](PROTOCOL.md), [code](../../../research/token_grammar/monotoneparadox_h1_935.py), [agrégats](metrics.json). Réserve fermée, aucun ordre, comparatif or non réalisé.
