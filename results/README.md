@@ -1766,3 +1766,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-830 [TRANSITIVEGAP](experiments/20261209_s3r_d1_transitivegap/REPORT.md) : première majorité cyclique entre trois ratios, 54,037 % contre 54,521 % TWIN (1 526 fermetures M1).
 
 - H1-917 [JOINBACK](experiments/20261209_s3r_exotic_joinback/REPORT.md) : les lectures concurrentes convergent, 6 267 fermetures M1 ; 55,675 % contre 55,714 % CUT.
+
+- D1-831 [MACROLEAD](experiments/20261209_s3r_d1_macrolead/REPORT.md) : cohorte d’avril non ajustée (5 mois M2), sensibilité juillet 51,824 % sans PAXG ou 50,083 % avec sur 170 jours, contre 54,404 % TWIN.
