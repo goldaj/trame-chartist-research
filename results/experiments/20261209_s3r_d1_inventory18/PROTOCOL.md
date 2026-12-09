@@ -1,0 +1,3 @@
+# D1-683 · INVENTORY18
+
+Qualifier les 11 éditions originales Census Advance Economic Indicators disponibles sur les observations 2018 ; noter novembre explicitement omis pour interruption budgétaire, ne pas interpoler l'annonce. Tables 2 désaisonnalisées, mêmes champs que H1-766, dates et heures ET/UTC, premier horaire après et premier minuit suivant. Priorité au trou de parution : vérifier combien de jours séparent les deux éditions encadrantes, et si le chiffre de novembre est publié en tant que révision plutôt que première édition. Traiter séparément toute révision annuelle de méthode mentionnée. Pas de BTC, de fit ni réserve.
