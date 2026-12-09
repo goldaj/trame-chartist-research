@@ -1412,6 +1412,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [751 BITBUDGET](experiments/20261209_s3r_exotic_bitbudget/REPORT.md) : frontière à huit bits de surprise, 55,658 %, témoin fixe 55,637 %, CUT 55,714 %.
 - [772 DVOLCLOCK](experiments/20261209_s3r_exotic_dvolclock/REPORT.md) : indice lancé mars 2021, exemples API 2020 non probants, dérivé lancé 2023, aucune acquisition ni fit.
 - [773 JOINTSEAM](experiments/20261209_s3r_exotic_jointseam/REPORT.md) : 55,600 %, identique aux champs fixes à l’arrondi, CUT 55,714 %.
+- [774 ERASEJOINT](experiments/20261209_s3r_exotic_erasejoint/REPORT.md) : fragilité jointe des répétitions 55,456 %, sous les bigrammes seuls et CUT.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
