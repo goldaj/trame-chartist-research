@@ -1505,6 +1505,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [818 RANGECROWD](experiments/20261209_s3r_exotic_rangecrowd/REPORT.md) : frontière médiane à 6 min contre 20 min en 5m ; 55,631 %, sous CUT 55,714 %.
 - [819 REACHWORD](experiments/20261209_s3r_exotic_reachword/REPORT.md) : les quatre états s’atteignent en 13 minutes médianes contre 10 pour leur présence ; 55,663 %, sous CUT 55,714 %.
 - [820 UNIQUEREPAIR](experiments/20261209_s3r_exotic_uniquerepair/REPORT.md) : pivot unique dans 37,45 % des heures ; 55,678 % contre CUT 55,714 %, témoin corps seul sans gain établi.
+- [821 GOLDRANKFLIP](experiments/20261209_s3r_exotic_goldrankflip/REPORT.md) : l’or change le classement sans changer le signe dans 20,23 % des fenêtres ; 54,017 % contre CUT 54,250 % sur le même support.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
