@@ -1,4 +1,4 @@
-# Registre · 198 grammaires distinctes vérifiées au sens retenu
+# Registre · 199 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -232,3 +232,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - H1-857 [DOUBLEMANDATE](../../results/experiments/20261209_s3r_exotic_doublemandate/REPORT.md) · Fermer dès que deux jurys antagonistes sont tous deux irrévocables face à tout suffixe admissible.
 - H1-858 [NUMERARYREPAIR](../../results/experiments/20261209_s3r_exotic_numeraryrepair/REPORT.md) · Fermer par incompatibilité grammaticale de deux unités, inversion dans l’une mais répétition dans l’autre au même instant.
 - D1-773 [PARETOANTIPHON](../../results/experiments/20261209_s3r_d1_paretoantiphon/REPORT.md) · Une réponse M1 oppose le dernier appel M3 du même lexique à témoins distribués, jamais sur sa propre demi-heure.
+- H1-860 [RECORDRELAY](../../results/experiments/20261209_s3r_exotic_recordrelay/REPORT.md) · Un record de volume seul répond en sens opposé au dernier record valide de corps seul.
