@@ -1,0 +1,132 @@
+{
+  "closures": {
+    "first": {
+      "btc_to_eth": null,
+      "evaluation": 4216,
+      "fitted": true,
+      "train": 3428,
+      "typical_age": 7.0
+    },
+    "full": {
+      "btc_to_eth": 47,
+      "evaluation": 141,
+      "fitted": true,
+      "train": 102,
+      "typical_age": 14.0
+    },
+    "lag": {
+      "btc_to_eth": 95,
+      "evaluation": 144,
+      "fitted": true,
+      "train": 161,
+      "typical_age": 13.5
+    },
+    "last": {
+      "btc_to_eth": null,
+      "evaluation": 2215,
+      "fitted": true,
+      "train": 1725,
+      "typical_age": 16.0
+    }
+  },
+  "ethbtc_pins": {
+    "2020-01": "fddbc9222544b523d5970f05019a7267d1deab35f7b0ec3f9224c84a599a4f79",
+    "2020-02": "77470756401d58aafabd2778d0e5957c29bdb5e7f7d008911827ec142d5b829c",
+    "2020-03": "218a8d0e26027fd2c8026627b1db2373d27c15c2190c29c0ac4012ebd20b9f93",
+    "2020-04": "9c225d5d0b3e612a32ffae43dcaa6ba0b076d3f1b0f4b9765be03d23d464fc46",
+    "2020-05": "cba6f9c6cd0747301f8be056d6daf7452a07a1b8dfafbdfb435c21f2b4a57ac0",
+    "2020-06": "efa06b46b75322b870a612e35db95941c69a523aff419ce302d118b7b861da29",
+    "2020-07": "01a2becf3ff338424fb0ad2d67612b607e2d1268b8e239564f3dde1bcca42651",
+    "2020-08": "b6762e8694a53a5f9f7db3e38eb46fe830aca8b2088c0fe78ff1a379f11e1878",
+    "2020-09": "805069b6edc8b9bba8ccd7e0f827668bb7d14c0dc9b9ff8e53fa6e6d2da320db",
+    "2020-10": "cee6b7785ff1ee7f7b8527b0bb5c0842c79d255ec61cc2fd5deb16496d2200c9",
+    "2020-11": "a866d51b1393e4828ecf2a80e7d264545fe813215411973854f806a86910668b",
+    "2020-12": "bd208d392758c2bfee339c308aab053ff8ecbdd196767c312ae6d65de68b9705",
+    "2021-01": "07afa7317bf71a9c38911385eb8dcf4fedcfcb27cd2c3b661393a31aacd1ac8c",
+    "2021-02": "a36e2c8c4620ebdb5effac8ff30480667222a15cb1b97a7581a3a4a7994df709",
+    "2021-03": "a4255dc404a0f288631a4d65805adabc8364e65efe67f1dc4f4295fa1da37321",
+    "2021-04": "0fe2a06a6838ae872b8660978752e5c7a286411370eb997d3bd3b5a06ed89294",
+    "2021-05": "6bb379b0c0ba47fb394cce5c6e8ebe3af912989be66b091148874f1889baf0ba",
+    "2021-06": "e665b0b3c66e1afc44cda05c91c9b7ee5a9e0f4810a5f3fb4b0e76aea0dc9026",
+    "2021-07": "42f01d2781d6d30e64e4b0b36920702bee51ea9807fdb904a70caa02f6244b95",
+    "2021-08": "2527d67b75b1b4af7ab7389ee328fb99fa431f503164d1178583be94c39cfa8f",
+    "2021-09": "bd734cd8ec87090cce6f58f72f3568f239292feab11422232e6186911d9df478",
+    "2021-10": "880918594c67380dff8db43b091d1d912ef7f06efe950186fc91e133b68e62a8",
+    "2021-11": "3eeb4629a2ee94f6b202abb329e27dca8e5ea88bcf22205f4eb70518995b3caa",
+    "2021-12": "3f64ffab7785ae726c0a1fab68a0382519fa8d163e6c6b0c534b4e7205426e3f"
+  },
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "06f475ce38dad13eebd56ba6e3825decad3276c5928fcbfbf513132ee2143465",
+  "matched": {
+    "n": 8488,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0011636151479162387,
+          0.0003512054905007775
+        ],
+        "delta": -0.000458262543625354,
+        "lower_corrected": -0.001198948730956162
+      },
+      "cross-first": {
+        "ci95": [
+          -0.0013479249173474178,
+          0.0012705940748903796
+        ],
+        "delta": -9.564488445346075e-05,
+        "lower_corrected": -0.0014975284417889424
+      },
+      "cross-lag": {
+        "ci95": [
+          -0.0009449043778826244,
+          0.0005938038757052732
+        ],
+        "delta": -0.00021999711593889693,
+        "lower_corrected": -0.0010614687680771118
+      },
+      "cross-last": {
+        "ci95": [
+          -0.000977239979087252,
+          0.002678165608379349
+        ],
+        "delta": 0.0008313192380815515,
+        "lower_corrected": -0.0012712354844656674
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5374383229312234,
+        "brier": 0.2481900634925844,
+        "changed_vs_reference": 0,
+        "log_loss_bits": 0.9947641100920585
+      },
+      "cross": {
+        "ba": 0.536980060387598,
+        "brier": 0.2482368007944425,
+        "changed_vs_reference": 16,
+        "log_loss_bits": 0.9948980542550511
+      },
+      "first": {
+        "ba": 0.5370757052720515,
+        "brier": 0.24819839611557795,
+        "changed_vs_reference": 35,
+        "log_loss_bits": 0.9947893925327812
+      },
+      "lag": {
+        "ba": 0.5372000575035369,
+        "brier": 0.24819394866407132,
+        "changed_vs_reference": 4,
+        "log_loss_bits": 0.9947755364407679
+      },
+      "last": {
+        "ba": 0.5361487411495165,
+        "brier": 0.24820446280703792,
+        "changed_vs_reference": 55,
+        "log_loss_bits": 0.994811030110281
+      }
+    }
+  },
+  "protocol": "418318590adfa201944830d05a5f6a8edb30c23e",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "training": 8402
+}
