@@ -1,6 +1,6 @@
-# Registre · 133 grammaires distinctes vérifiées au sens retenu
+# Registre · 145 grammaires distinctes vérifiées au sens retenu
 
-**Borne basse, pas le total historique.** Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
+**Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
 Deux inventaires ont relevé 35 familles horaires et 30 quotidiennes dans leurs blocs anciens. On **ne les additionne pas** : rangs, horloges au cumul, bandes et KNOTDAY/KNOTWORD se recouvrent, ou sont conservés ambigus. Le registre n’ajoute à l’horaire que les huit mécanismes D1 jugés suffisamment séparés, puis trois mécanismes récents. Les autres candidats restent à arbitrer. Les dates, seuils, numéraires et replays ne créent pas un identifiant.
 
@@ -159,3 +159,20 @@ Les 80 rapports par horizon ont été examinés. Dix ajouts H1 et sept ajouts D1
 - D1-476 [FRONTIERSTACK](../../results/experiments/20261208_s3r_d1_frontierstack/REPORT.md) : deux piles monotones de niveaux non dominés dans leur suffixe.
 - D1-502 [WICKFALSEFRIEND](../../results/experiments/20261208_s3r_d1_wickfalsefriend/REPORT.md) : écart entre mèche agrégée du parent et somme des mèches enfants.
 - D1-511 [BLOCKCENSOR](../../results/experiments/20261208_s3r_d1_blockcensor/REPORT.md) : rang d’une attente encore censurée parmi les intervalles terminés.
+
+## Clôture du premier balayage : 12 mécanismes supplémentaires
+
+Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651–813. Ne pas additionner H1-673 au D1-587 LYNDON ; D1-576 inclut l’idée D1-534. D1-574 rapproché de H1-624, D1-713 laissé proche de D1-543 pour le périmètre strict ; H1-657 rapproché de D1-382 (file FIFO). Les variantes H1-814/D1-729 changent la résolution ou la profondeur de TRAIN d’une même frontière par excursion : pas deux nouvelles grammaires. Exemples restant à arbitrer : D1-562 durée précédente comme seuil contre WORDPACE ; D1-595 pile typée contre KNOTWORD ; D1-638 ouverture sur accord contre DIAPHRASE/SHOCKLEASE ; H1-696 arbre dynamique contre BRANCHE ; H1-698 rappel exact à âge contre analogues. Aucun score n’est promu sur ce critère.
+
+- H1-742 [SECONDMENTION](../../results/experiments/20261209_s3r_exotic_secondmention/REPORT.md) : clôture à la deuxième occurrence d’une paire, non nécessairement contiguë.
+- D1-543 [PARTIALORDER](../../results/experiments/20261208_s3r_d1_partialorder/REPORT.md) : ordre de Pareto et lecture de l’ensemble des extensions linéaires admissibles.
+- D1-564 [REVERSALBUDGET](../../results/experiments/20261208_s3r_d1_reversalbudget/REPORT.md) : plus petit sous-ensemble à ôter pour renverser le signe, typé par taille, position et masse.
+- D1-567 [BARRIERBOUNDS](../../results/experiments/20261208_s3r_d1_barrierbounds/REPORT.md) : propagation exacte des scénarios OHLC à ordre interne inconnu pour borner les franchissements.
+- D1-572 [WALKBACK](../../results/experiments/20261208_s3r_d1_walkback/REPORT.md) : clôture sur le renversement chronologique et le changement de signe du premier demi-mot.
+- D1-576 [CERTAINTYCLAUSE](../../results/experiments/20261208_s3r_d1_certaintyclause/REPORT.md) : sceller une clause et en ouvrir une nouvelle quand le futur restant ne peut plus renverser la majorité.
+- D1-587 [LYNDONCUT](../../results/experiments/20261208_s3r_d1_lyndoncut/REPORT.md) : factorisation lexicographique de Lyndon par l’algorithme de Duval.
+- D1-602 [IDENTITYSTOP](../../results/experiments/20261208_s3r_d1_identitystop/REPORT.md) : émettre une frontière quand un produit non commutatif revient à l’identité.
+- D1-613 [WICKPUNCT](../../results/experiments/20261208_s3r_d1_wickpunct/REPORT.md) : un changement de signe de mèche ponctue la lecture avant le corps suivant.
+- D1-660 [SYMBOLSCORESWITCH](../../results/experiments/20261209_s3r_d1_symbolscoreswitch/REPORT.md) : les erreurs hors préfixe du prochain symbole choisissent la ponctuation du prochain fragment.
+- D1-687 [LEVELSEAM](../../results/experiments/20261209_s3r_d1_levelseam/REPORT.md) : frontière au minimum de densité de liens dans le graphe de niveaux.
+- D1-695 [BINDINGORDER](../../results/experiments/20261209_s3r_d1_bindingorder/REPORT.md) : la similarité des amplitudes choisit l’ordre de liaison d’une réduction non associative.
