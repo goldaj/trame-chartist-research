@@ -1,4 +1,4 @@
-# Registre · 111 grammaires distinctes vérifiées au sens retenu
+# Registre · 133 grammaires distinctes vérifiées au sens retenu
 
 **Borne basse, pas le total historique.** Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -132,3 +132,30 @@ Les 80 rapports par horizon ont été examinés. Dix ajouts H1 et sept ajouts D1
 - D1-377 [BLOCKPARENT](../../results/experiments/20261208_s3r_d1_blockparent/REPORT.md) : lien vers le bloc précédent de taille strictement supérieure le plus proche.
 - D1-382 [VOLUMEVOUCHER](../../results/experiments/20261208_s3r_d1_volumevoucher/REPORT.md) : bons de volume FIFO, consommables une seule fois et expirants.
 - D1-396 [WORDPACE](../../results/experiments/20261208_s3r_d1_wordpace/REPORT.md) : les deux symboles précédents fixent la durée du prochain mot.
+
+## Extension H1-526–813 et D1-401–525 : 22 mécanismes supplémentaires
+
+413 rapports indexés parcourus, lecture ciblée des preuves d’encodage et d’exécution. Doublons retenus : emballage modulo rotation D1-417 avec H1-641 ; bracket polyphonique D1-513 avec H1-598 ; intersection commune D1-424/498 avec H1-468 ; H1-613 est un nouveau témoin de H1-610. Par prudence, la file prix-volume H1-657 reste rapprochée du bon FIFO D1-382, les variantes de choix du prédicat et de budget en phase sont rapprochées des familles H1-419 et D1-344, et les sources sans test causal fiable ne s’ajoutent pas. LYNDON : candidat à inscrire en une seule entrée avec D1-587 (bloc suivant). Reste à clôturer : D1-526–729.
+
+- H1-547 [RECORDPUNCT](../../results/experiments/20261208_s3r_exotic_recordpunct/REPORT.md) : frontière au double record interne au mot.
+- H1-592 [TRACENORMAL](../../results/experiments/20261208_s3r_exotic_tracenormal/REPORT.md) : forme normale obtenue par échanges adjacents seulement entre plages disjointes.
+- H1-598 [BRACKETPOLYPHONY](../../results/experiments/20261208_s3r_exotic_bracketpolyphony/REPORT.md) : grammaire d’intervalles à deux voix séparant inclusion, croisement et frontière commune.
+- H1-610 [RELAYPATH](../../results/experiments/20261208_s3r_exotic_relaypath/REPORT.md) : accessibilité et chemin le plus court parmi les plages passées qui se touchent.
+- H1-616 [REPAIRLEDGER](../../results/experiments/20261208_s3r_exotic_repairledger/REPORT.md) : inversions en ligne pour rendre chaque préfixe valide.
+- H1-624 [GAPDIALECT](../../results/experiments/20261208_s3r_exotic_gapdialect/REPORT.md) : préfixe choisissant le lexique corps-raccords indépendamment des frontières.
+- H1-633 [REFRACTORY](../../results/experiments/20261208_s3r_exotic_refractory/REPORT.md) : période réfractaire interdisant un accent juste après l’émission.
+- H1-641 [NECKLACEPHASE](../../results/experiments/20261208_s3r_exotic_necklacephase/REPORT.md) : mot quotient par rotation avec traitement des ancrages multiples.
+- H1-644 [EULERORDER](../../results/experiments/20261208_s3r_exotic_eulerorder/REPORT.md) : ordre résiduel parmi les mots aux mêmes transitions et extrémités.
+- H1-649 [RANKCYCLE](../../results/experiments/20261208_s3r_exotic_rankcycle/REPORT.md) : cycles de permutation entre deux ordres de rangs.
+- H1-672 [SUCCESSORQUOTIENT](../../results/experiments/20261208_s3r_exotic_successorquotient/REPORT.md) : regrouper les lettres par proximité de leurs distributions de successeurs mûrs.
+- H1-686 [SLOPEBAND](../../results/experiments/20261208_s3r_exotic_slopeband/REPORT.md) : clôture quand aucune pente ne traverse les bandes causales.
+- H1-753 [MINWITNESS](../../results/experiments/20261209_s3r_exotic_minwitness/REPORT.md) : suffixe minimal suffisant pour retrouver la signature complète dans les prolongements attestés.
+- H1-770 [TRAFFICGLYPH](../../results/experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : automate de blocage en deux voies de symboles.
+- H1-799 [TREEEDIT](../../results/experiments/20261209_s3r_exotic_treeedit/REPORT.md) : composition de deux arbres orientés par coût minimal d’édition.
+- D1-420 [NOVELWORD](../../results/experiments/20261208_s3r_d1_novelword/REPORT.md) : la première apparition d’une paire passée engage la longueur du prochain mot.
+- D1-440 [FULCRUM](../../results/experiments/20261208_s3r_d1_fulcrum/REPORT.md) : premier retour à zéro du chemin cumulé dans le sens décidé par le préfixe.
+- D1-456 [SUBWORDGAP](../../results/experiments/20261208_s3r_d1_subwordgap/REPORT.md) : préfixe engageant la distance entre lettres non contiguës.
+- D1-472 [PARSEBREADTH](../../results/experiments/20261208_s3r_d1_parsebreadth/REPORT.md) : compter tous les découpages admissibles d’un langage alternant.
+- D1-476 [FRONTIERSTACK](../../results/experiments/20261208_s3r_d1_frontierstack/REPORT.md) : deux piles monotones de niveaux non dominés dans leur suffixe.
+- D1-502 [WICKFALSEFRIEND](../../results/experiments/20261208_s3r_d1_wickfalsefriend/REPORT.md) : écart entre mèche agrégée du parent et somme des mèches enfants.
+- D1-511 [BLOCKCENSOR](../../results/experiments/20261208_s3r_d1_blockcensor/REPORT.md) : rang d’une attente encore censurée parmi les intervalles terminés.
