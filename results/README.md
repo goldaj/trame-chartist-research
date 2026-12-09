@@ -1563,6 +1563,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [847 INFIXSTRESS](experiments/20261209_s3r_exotic_infixstress/REPORT.md) : substitution centrale à accent de volume conservé, 55,710 % contre 55,714 % CUT.
 - [848 LOCKOVERLAP](experiments/20261209_s3r_exotic_lockoverlap/REPORT.md) : recouvrement ordonné prix-volume, 12 décisions changées et 55,728 % nominal contre 55,714 % CUT.
 - [849 TIMELAGSEAM](experiments/20261209_s3r_exotic_timelagseam/REPORT.md) : attendre −1 min vs −120 à 5 855 fermetures appariées donne −0,081 point sans gain établi.
+- [850 THINCOUNTER](experiments/20261209_s3r_exotic_thincounter/REPORT.md) : plus longue course mais plus faible volume au milieu, 228 choix modifiés et 55,714 % comme CUT à l’arrondi.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
