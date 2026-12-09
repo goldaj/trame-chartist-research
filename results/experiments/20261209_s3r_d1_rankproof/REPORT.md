@@ -1,0 +1,6 @@
+# D1-846 · RANKPROOF
+Fermer quand il est possible de dire si les corps déjà vus penchent vers le haut ou vers le bas **quelle que soit la transformation croissante de leurs amplitudes** (positive sur les amplitudes non nulles). La preuve vient des suffixes de rang : le signe du préfixe entier est strict, et quand on augmente le poids d’un rang et de tous les rangs supérieurs, leur bilan va dans le même sens ou reste nul. Les amplitudes égales restent groupées. [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/rankproof_d1_846.py) · [Agrégats](metrics.json).
+
+Sur **1 826 jours**, **1 826 fermetures M1**, en moyenne à 9,02 min du début de la fenêtre. La règle donne **53,062 %** avec le TRAIN long et **53,426 %** avec le court, contre **54,521 % TWIN**. Écart long −1,459 point, IC par mois [−2,928 ; +0,137]. Le témoin qui coupe en se fondant sur la somme réelle est à 53,002 % et celui sur simple majorité à 53,045 %. La grammaire M5 ferme plus tard (44,31 min en moyenne), atteint 54,173 % ; pas d’avantage établi.
+
+Stabilité sous remappages testée avec six exposants, closes irrévocables et égalités conservées. C’est une invariance du **préfixe vu**, pas une preuve sur la direction suivante. Les deux replays finaux sont identiques octet pour octet ; données et prévisions par origine privées, réserve 2022–26 fermée.
