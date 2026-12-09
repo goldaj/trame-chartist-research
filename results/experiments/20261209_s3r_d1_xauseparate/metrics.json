@@ -1,0 +1,580 @@
+{
+  "coverage": {
+    "long": 60,
+    "monitor": 46,
+    "short": 48,
+    "weeks": 18
+  },
+  "fit": true,
+  "implementation_sha256": "9f4a7df60e0ed01a3ad63db13706058d3bac81bee326693ee69441efa7407e52",
+  "input_btc_sha": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "input_xau_sha": {
+    "2013_01": "2f99c6a645ea360d9ddfa92ac0506c7be7b6719a77dcb14421025c6ffc5b0a63",
+    "2014_06": "27799f2566ab9fe687540b624e7b92e7a86f2d8b67d4438c407bace9bfaf6094",
+    "2015_03": "e56abc200190d9dd86f12ccb89c468b5306302ac208e13f275b7f53a35c36e37",
+    "2016_03": "9928c1fac4b85af3acb1dddc2b83e31758a1b2eb2f1c07b010989db9f0305189",
+    "2016_10": "e4c38fe65a116ab981d248a2f3926fadb7de59a43a9c877962fb4941f1375101",
+    "2017_02": "b653fef03cac5032598deffbc590afe33bb0dd882736b75ffbdd5aad46e5b190",
+    "2018_03": "83870d4065f0ca26a4afdec029603b93098c3ad1f1567bdd298fa0f0cdb00b9c",
+    "2019_10": "5796528586f06335d03ab940bc5d2314b35b76751919e3a0c17266f4294b2565",
+    "2021_06": "120591390b227a1a12c09ef77d8c1cdf25149f15139326c6440f6ac136fc825b"
+  },
+  "matched": {
+    "n": 46,
+    "paired_descriptive": {
+      "gold_long-base": {
+        "ci95": [
+          -0.1428571428571428,
+          0.05555555555555547
+        ],
+        "delta": -0.02777777777777779
+      },
+      "gold_long-btc_long": {
+        "ci95": [
+          -0.15740740740740733,
+          0.1339403195488722
+        ],
+        "delta": -0.003968253968254065
+      },
+      "gold_long-btc_short": {
+        "ci95": [
+          -0.13393562030075196,
+          0.12519107744107735
+        ],
+        "delta": 0.005952380952380931
+      },
+      "gold_long-cal_long": {
+        "ci95": [
+          -0.17843487394957974,
+          0.16804606625258742
+        ],
+        "delta": -0.001984126984127088
+      },
+      "separate_long-base": {
+        "ci95": [
+          -0.34567489072923857,
+          0.09999999999999998
+        ],
+        "delta": -0.1071428571428571
+      },
+      "separate_long-btc_long": {
+        "ci95": [
+          -0.2435991379310345,
+          0.07532926245210719
+        ],
+        "delta": -0.08333333333333337
+      },
+      "separate_long-btc_short": {
+        "ci95": [
+          -0.23811507936507936,
+          0.08333333333333326
+        ],
+        "delta": -0.07341269841269837
+      },
+      "separate_long-cal_long": {
+        "ci95": [
+          -0.27084173387096777,
+          0.0951465806092288
+        ],
+        "delta": -0.0813492063492064
+      },
+      "separate_short-base": {
+        "ci95": [
+          -0.34567489072923857,
+          0.09999999999999998
+        ],
+        "delta": -0.1071428571428571
+      },
+      "separate_short-btc_long": {
+        "ci95": [
+          -0.2435991379310345,
+          0.07532926245210719
+        ],
+        "delta": -0.08333333333333337
+      },
+      "separate_short-btc_short": {
+        "ci95": [
+          -0.23811507936507936,
+          0.08333333333333326
+        ],
+        "delta": -0.07341269841269837
+      },
+      "separate_short-cal_long": {
+        "ci95": [
+          -0.27084173387096777,
+          0.0951465806092288
+        ],
+        "delta": -0.0813492063492064
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5694444444444444,
+        "brier": 0.2540620512544643,
+        "changed": 0
+      },
+      "btc_long": {
+        "ba": 0.5456349206349207,
+        "brier": 0.2576250265896768,
+        "changed": 15
+      },
+      "btc_short": {
+        "ba": 0.5357142857142857,
+        "brier": 0.2564806788016824,
+        "changed": 13
+      },
+      "cal_long": {
+        "ba": 0.5436507936507937,
+        "brier": 0.26261422836138687,
+        "changed": 16
+      },
+      "cal_short": {
+        "ba": 0.5436507936507937,
+        "brier": 0.2623331891141507,
+        "changed": 16
+      },
+      "gold_long": {
+        "ba": 0.5416666666666666,
+        "brier": 0.253711902471036,
+        "changed": 3
+      },
+      "gold_short": {
+        "ba": 0.5515873015873016,
+        "brier": 0.25414962243686834,
+        "changed": 3
+      },
+      "lagged_long": {
+        "ba": 0.49603174603174605,
+        "brier": 0.2545687724156796,
+        "changed": 3
+      },
+      "lagged_short": {
+        "ba": 0.49603174603174605,
+        "brier": 0.2556196659683749,
+        "changed": 9
+      },
+      "separate_long": {
+        "ba": 0.4623015873015873,
+        "brier": 0.26368120915087984,
+        "changed": 22
+      },
+      "separate_short": {
+        "ba": 0.4623015873015873,
+        "brier": 0.26326348363598073,
+        "changed": 22
+      }
+    },
+    "weeks": 18
+  },
+  "monthly": {
+    "2017-02": {
+      "ba": {
+        "base": 0.30952380952380953,
+        "btc_long": 0.45238095238095233,
+        "btc_short": 0.45238095238095233,
+        "cal_long": 0.5476190476190476,
+        "cal_short": 0.5476190476190476,
+        "gold_long": 0.38095238095238093,
+        "gold_short": 0.38095238095238093,
+        "lagged_long": 0.30952380952380953,
+        "lagged_short": 0.5476190476190476,
+        "separate_long": 0.7857142857142857,
+        "separate_short": 0.7857142857142857
+      },
+      "n": 10
+    },
+    "2018-03": {
+      "ba": {
+        "base": 0.5,
+        "btc_long": 0.6944444444444444,
+        "btc_short": 0.4444444444444444,
+        "cal_long": 0.5833333333333333,
+        "cal_short": 0.5833333333333333,
+        "gold_long": 0.5,
+        "gold_short": 0.5,
+        "lagged_long": 0.5,
+        "lagged_short": 0.4444444444444444,
+        "separate_long": 0.4722222222222222,
+        "separate_short": 0.4722222222222222
+      },
+      "n": 11
+    },
+    "2019-10": {
+      "ba": {
+        "base": 0.6166666666666667,
+        "btc_long": 0.5666666666666667,
+        "btc_short": 0.65,
+        "cal_long": 0.43333333333333335,
+        "cal_short": 0.43333333333333335,
+        "gold_long": 0.6166666666666667,
+        "gold_short": 0.5333333333333333,
+        "lagged_long": 0.43333333333333335,
+        "lagged_short": 0.43333333333333335,
+        "separate_long": 0.6166666666666667,
+        "separate_short": 0.6166666666666667
+      },
+      "n": 11
+    },
+    "2019-11": {
+      "ba": {
+        "base": 0.5,
+        "btc_long": 0,
+        "btc_short": 0,
+        "cal_long": 0.5,
+        "cal_short": 0.5,
+        "gold_long": 0,
+        "gold_short": 0,
+        "lagged_long": 0,
+        "lagged_short": 0,
+        "separate_long": 0,
+        "separate_short": 0
+      },
+      "n": 2
+    },
+    "2021-06": {
+      "ba": {
+        "base": 0.6458333333333333,
+        "btc_long": 0.35416666666666663,
+        "btc_short": 0.35416666666666663,
+        "cal_long": 0.7083333333333333,
+        "cal_short": 0.7083333333333333,
+        "gold_long": 0.47916666666666663,
+        "gold_short": 0.6458333333333333,
+        "lagged_long": 0.6458333333333333,
+        "lagged_short": 0.47916666666666663,
+        "separate_long": 0.125,
+        "separate_short": 0.125
+      },
+      "n": 11
+    },
+    "2021-07": {
+      "ba": {
+        "base": null,
+        "btc_long": null,
+        "btc_short": null,
+        "cal_long": null,
+        "cal_short": null,
+        "gold_long": null,
+        "gold_short": null,
+        "lagged_long": null,
+        "lagged_short": null,
+        "separate_long": null,
+        "separate_short": null
+      },
+      "n": 1
+    }
+  },
+  "n_long": 60,
+  "n_short": 48,
+  "new_bytes": 10823440,
+  "new_sha": {
+    "2016_03": "9928c1fac4b85af3acb1dddc2b83e31758a1b2eb2f1c07b010989db9f0305189",
+    "2017_02": "b653fef03cac5032598deffbc590afe33bb0dd882736b75ffbdd5aad46e5b190",
+    "2018_03": "83870d4065f0ca26a4afdec029603b93098c3ad1f1567bdd298fa0f0cdb00b9c",
+    "2019_10": "5796528586f06335d03ab940bc5d2314b35b76751919e3a0c17266f4294b2565",
+    "2021_06": "120591390b227a1a12c09ef77d8c1cdf25149f15139326c6440f6ac136fc825b"
+  },
+  "pooled": {
+    "base": {
+      "ba": 0.5452056249238236,
+      "brier": 0.247735827253692
+    },
+    "btc_long": {
+      "ba": 0.5431728470595618,
+      "brier": 0.247825584573199
+    },
+    "btc_short": {
+      "ba": 0.5432573198707807,
+      "brier": 0.24779675653472819
+    },
+    "cal_long": {
+      "ba": 0.5439349124922014,
+      "brier": 0.24795127092670322
+    },
+    "cal_short": {
+      "ba": 0.5439349124922014,
+      "brier": 0.24794419107710142
+    },
+    "gold_long": {
+      "ba": 0.544696977924841,
+      "brier": 0.2477270064190602
+    },
+    "gold_short": {
+      "ba": 0.5446125051136219,
+      "brier": 0.24773803331852803
+    },
+    "lagged_long": {
+      "ba": 0.5435952111156566,
+      "brier": 0.24774859240890337
+    },
+    "lagged_short": {
+      "ba": 0.5435952111156566,
+      "brier": 0.24777506617857695
+    },
+    "separate_long": {
+      "ba": 0.5416469060626137,
+      "brier": 0.24797814996083065
+    },
+    "separate_short": {
+      "ba": 0.5416469060626137,
+      "brier": 0.24796762675508838
+    }
+  },
+  "protocol": "d0e16cecaf58ee2903e3ccfb5958ad48ff76d698",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "requested_monitor": [
+    "2017_02",
+    "2018_03",
+    "2019_10",
+    "2021_06"
+  ],
+  "requested_train": [
+    "2013_04",
+    "2014_10",
+    "2015_09",
+    "2016_03"
+  ],
+  "source": "https://github.com/kevingtlin/Market-Data-Lab/tree/b60bd71d0e34a42cb962daf688ff252e73f409ca/xauusd/bid/m1",
+  "source_audit": {
+    "2016_03": {
+      "any_movement": 507,
+      "exact_hours": 744,
+      "fresh_chains": {
+        "1": [
+          507,
+          484
+        ],
+        "5": [
+          417,
+          395
+        ],
+        "12": [
+          263,
+          241
+        ]
+      },
+      "hourly_total": 744,
+      "last5_movement": 507,
+      "minutes_movement": 30411,
+      "weekday_any_movement": {
+        "Fri": 65,
+        "Mon": 92,
+        "Sat": 0,
+        "Sun": 7,
+        "Thu": 113,
+        "Tue": 115,
+        "Wed": 115
+      },
+      "weekday_exact": {
+        "Fri": 96,
+        "Mon": 96,
+        "Sat": 96,
+        "Sun": 96,
+        "Thu": 120,
+        "Tue": 120,
+        "Wed": 120
+      },
+      "weekday_last5": {
+        "Fri": 65,
+        "Mon": 92,
+        "Sat": 0,
+        "Sun": 7,
+        "Thu": 113,
+        "Tue": 115,
+        "Wed": 115
+      }
+    },
+    "2017_02": {
+      "any_movement": 456,
+      "exact_hours": 672,
+      "fresh_chains": {
+        "1": [
+          455,
+          434
+        ],
+        "5": [
+          374,
+          354
+        ],
+        "12": [
+          234,
+          214
+        ]
+      },
+      "hourly_total": 672,
+      "last5_movement": 455,
+      "minutes_movement": 27293,
+      "weekday_any_movement": {
+        "Fri": 88,
+        "Mon": 88,
+        "Sat": 0,
+        "Sun": 4,
+        "Thu": 92,
+        "Tue": 92,
+        "Wed": 92
+      },
+      "weekday_exact": {
+        "Fri": 96,
+        "Mon": 96,
+        "Sat": 96,
+        "Sun": 96,
+        "Thu": 96,
+        "Tue": 96,
+        "Wed": 96
+      },
+      "weekday_last5": {
+        "Fri": 88,
+        "Mon": 87,
+        "Sat": 0,
+        "Sun": 4,
+        "Thu": 92,
+        "Tue": 92,
+        "Wed": 92
+      }
+    },
+    "2018_03": {
+      "any_movement": 482,
+      "exact_hours": 744,
+      "fresh_chains": {
+        "1": [
+          482,
+          461
+        ],
+        "5": [
+          398,
+          377
+        ],
+        "12": [
+          251,
+          230
+        ]
+      },
+      "hourly_total": 744,
+      "last5_movement": 482,
+      "minutes_movement": 28869,
+      "weekday_any_movement": {
+        "Fri": 86,
+        "Mon": 92,
+        "Sat": 0,
+        "Sun": 7,
+        "Thu": 113,
+        "Tue": 92,
+        "Wed": 92
+      },
+      "weekday_exact": {
+        "Fri": 120,
+        "Mon": 96,
+        "Sat": 120,
+        "Sun": 96,
+        "Thu": 120,
+        "Tue": 96,
+        "Wed": 96
+      },
+      "weekday_last5": {
+        "Fri": 86,
+        "Mon": 92,
+        "Sat": 0,
+        "Sun": 7,
+        "Thu": 113,
+        "Tue": 92,
+        "Wed": 92
+      }
+    },
+    "2019_10": {
+      "any_movement": 529,
+      "exact_hours": 744,
+      "fresh_chains": {
+        "1": [
+          529,
+          505
+        ],
+        "5": [
+          435,
+          412
+        ],
+        "12": [
+          274,
+          251
+        ]
+      },
+      "hourly_total": 744,
+      "last5_movement": 529,
+      "minutes_movement": 31566,
+      "weekday_any_movement": {
+        "Fri": 84,
+        "Mon": 92,
+        "Sat": 0,
+        "Sun": 8,
+        "Thu": 115,
+        "Tue": 115,
+        "Wed": 115
+      },
+      "weekday_exact": {
+        "Fri": 96,
+        "Mon": 96,
+        "Sat": 96,
+        "Sun": 96,
+        "Thu": 120,
+        "Tue": 120,
+        "Wed": 120
+      },
+      "weekday_last5": {
+        "Fri": 84,
+        "Mon": 92,
+        "Sat": 0,
+        "Sun": 8,
+        "Thu": 115,
+        "Tue": 115,
+        "Wed": 115
+      }
+    },
+    "2021_06": {
+      "any_movement": 506,
+      "exact_hours": 720,
+      "fresh_chains": {
+        "1": [
+          506,
+          483
+        ],
+        "5": [
+          416,
+          394
+        ],
+        "12": [
+          262,
+          240
+        ]
+      },
+      "hourly_total": 720,
+      "last5_movement": 506,
+      "minutes_movement": 30309,
+      "weekday_any_movement": {
+        "Fri": 84,
+        "Mon": 92,
+        "Sat": 0,
+        "Sun": 8,
+        "Thu": 92,
+        "Tue": 115,
+        "Wed": 115
+      },
+      "weekday_exact": {
+        "Fri": 96,
+        "Mon": 96,
+        "Sat": 96,
+        "Sun": 96,
+        "Thu": 96,
+        "Tue": 120,
+        "Wed": 120
+      },
+      "weekday_last5": {
+        "Fri": 84,
+        "Mon": 92,
+        "Sat": 0,
+        "Sun": 8,
+        "Thu": 92,
+        "Tue": 115,
+        "Wed": 115
+      }
+    }
+  }
+}
