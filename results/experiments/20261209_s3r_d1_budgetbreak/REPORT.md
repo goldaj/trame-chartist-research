@@ -1,0 +1,7 @@
+# D1-655 · BUDGETBREAK — découper avec un budget connu à l'avance
+
+**Pas de gain à J+1.** 52,750 % contre 53,690 % pour la coupe fixe au milieu, 52,809 % pour la durée réutilisée de la veille et 54,521 % pour TWIN, sur les mêmes 1 826 jours. Écart contre TWIN −1,771 point, intervalle par mois [−3,633 ; +0,002] points. 130 corrections, 160 dégradations ; Brier 0,248160 contre 0,247736. Face à la durée de la veille, −0,059 point, intervalle [−1,079 ; +0,983].
+
+Sur 1 706 origines ajustables, 234 (13,72 %) ont un préfixe de 16 heures sans suffixe observable contre 1 avec la durée de la veille. Ce nombre inclut seuil atteint sur la dernière heure **et** seuil non atteint : le pilote ne leur invente pas de suffixe et ne tente pas de les séparer. Le seuil est la moitié du volume de la fenêtre homologue précédente ; fixé avant la fenêtre, il ne dépend pas du volume futur. Le témoin fixe contrôle la segmentation ; les durées des bras ne sont pas distribuées à l'identique, ce qui empêche d'attribuer l'écart exclusivement à la règle de frontière.
+
+[Protocole](PROTOCOL.md), [agrégats et distribution](metrics.json), [outil](../../../research/token_grammar/budgetbreak_d1_655.py). Causalité, invariance d'unité et suffixes vides testés ; deux replays identiques octet pour octet ; aucune réserve ouverte. Commande : `PYTHONPATH=$PWD/deps:$PWD:$PWD/research/token_grammar OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python research/token_grammar/budgetbreak_d1_655.py daily655/a`.
