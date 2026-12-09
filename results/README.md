@@ -1398,6 +1398,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [749 ACCENTLAG](experiments/20261209_s3r_exotic_accentlag/REPORT.md) : interaction dirigée volume/prix 55,468 % contre CUT 55,714 % ; déficit apparié.
 - [750 VOLMATURITYCLOCK](experiments/20261209_s3r_exotic_volmaturityclock/REPORT.md) : indice Cboe à 9 jours diffusé depuis 2013, pas 2011 ; VIX1D exclu avant 2022.
 - [751 BITBUDGET](experiments/20261209_s3r_exotic_bitbudget/REPORT.md) : frontière à huit bits de surprise, 55,658 %, témoin fixe 55,637 %, CUT 55,714 %.
+- [762 RANKFRAY](experiments/20261209_s3r_exotic_rankfray/REPORT.md) : concordance de rangs corps/mèche par distance 55,621 %, CUT 55,714 %.
 - [761 JOLTSRELEASE](experiments/20261209_s3r_exotic_joltsrelease/REPORT.md) : +1,61 point sur 55 annonces, intervalle compatible avec zéro et témoin d'époque précédente meilleur en brut.
 - [760 INVENTORY16](experiments/20261209_s3r_exotic_inventory16/REPORT.md) : première édition Census combinée le 28 juillet 2016 ; six dates pré-2017, 0/6 directions stocks auto/hors auto opposées, sans fit.
 - [759 WITNESSDIALECT](experiments/20261209_s3r_exotic_witnessdialect/REPORT.md) : traduction par percentile 56,126 % vs CUT 56,154 % sur support commun.
