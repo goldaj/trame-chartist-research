@@ -709,6 +709,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [719 GOLDNUMERAIRE](experiments/20261209_s3r_d1_goldnumeraire/REPORT.md) : BTC en once PAXG, 51,460 % contre USDT 50,882 % et TWIN 55,466 % sur 334 jours.
 - [720 GOLDLEXEME](experiments/20261209_s3r_d1_goldlexeme/REPORT.md) : 21 divergences USD/or sur 334 jours ; 53,027 % contre 55,466 % TWIN.
 - [721 GEOMAGCLOCK](experiments/20261209_s3r_d1_geomagclock/REPORT.md) : six bulletins météo spatiale et une date interne divergente de 15 minutes ; 6/8 prévisions modifiées, aucun score.
+- [722 PHASERESET](experiments/20261209_s3r_d1_phasereset/REPORT.md) : un changement de phase sur 77,78 % des jours ajustés, 53,826 % sous TWIN 54,521 %, variante or sans gain établi.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
