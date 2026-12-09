@@ -1804,3 +1804,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - H1-926 [CPITIMETABLE](experiments/20261209_s3r_exotic_cpitimetable/REPORT.md) : 6/9 éditions CPI qualifiées retrouvées par calendrier, 9/9 en recoupant trois sources officielles ; aucune prévision de contenu.
 
 - D1-840 [WORLDCALENDAR](experiments/20261209_s3r_d1_worldcalendar/REPORT.md) : IPC prévu à l’heure annoncée, 8/8 mises à jour contre 0/8 ; six tokens exacts inchangés.
+
+- H1-927 [MIRRORCROSS](experiments/20261209_s3r_exotic_mirrorcross/REPORT.md) : première inversion de l’avantage miroir/direct, 29 711 fermetures M1 et 55,688 % contre CUT 55,714 %.
