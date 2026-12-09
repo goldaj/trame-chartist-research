@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 01 h 25 : 738 cycles horaires et 653 quotidiens
+
+- 1 391 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- H+1 : [résistance à la suppression](../results/experiments/20261209_s3r_exotic_deletionvote/REPORT.md), 55,607 % ; [écarts de saillance Bitstamp/Binance](../results/experiments/20261209_s3r_exotic_venuestretch/REPORT.md), 56,132 % contre 56,154 % sur les mêmes heures.
+- J+1 : [syntaxe H2→H8](../results/experiments/20261209_s3r_d1_scalelexicon/REPORT.md), 52,503 % ; [pondération par le tort ajouté](../results/experiments/20261209_s3r_d1_regretmonth/REPORT.md), 53,783 %, sous TWIN. [Indice mondial non disponible avant 2022](../results/experiments/20261209_s3r_d1_supplychainvintage/REPORT.md), [deux paires régionales datées](../results/experiments/20261209_s3r_exotic_supplierclock/REPORT.md), pas de prévision macro.
+
 ## 9 décembre, 01 h 05 : 734 cycles horaires et 649 quotidiens
 
 - 1 383 cycles et audits numérotés (+8). Références de direction CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
