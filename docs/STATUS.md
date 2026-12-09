@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 06 h 25 : 798 cycles horaires et 713 quotidiens
+
+- 1 511 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [H+1 ETHTEACHER](../results/experiments/20261209_s3r_exotic_ethteacher/REPORT.md) : appris sur ETH/USDT natif, testé sur BTC/USD, 57,114 % contre CUT 57,103 % sur 7 203 heures 2020, et témoin décalé 57,345 % brut. Aucun gain établi. [Lecture parcimonieuse](../results/experiments/20261209_s3r_exotic_sparseclause/REPORT.md) : ignore au moins une clause sur 22,19 % des fenêtres ajustées, 55,634 %.
+- [Cotation horaire EUR/USD du même BTC](../results/experiments/20261209_s3r_exotic_eurhourpanel/REPORT.md) : cinq semaines hors pilote, 9,58 % de signes opposés le week-end contre 10,25 % en semaine ; l'effet initial n'est pas stable. [J+1 QUOTEWEEKEND](../results/experiments/20261209_s3r_d1_quoteweekend/REPORT.md) : 53,943 %, sous TWIN.
+- J+1 : [mutualiser la perte haussière/baissière](../results/experiments/20261209_s3r_d1_balancedhead/REPORT.md) produit six changements par rapport à la version à extrema d'origine, 54,605 % contre 54,622 % nominal ; [choisir le zoom la veille](../results/experiments/20261209_s3r_d1_priorzoom/REPORT.md) 53,673 % ; [front des bougies non dominées](../results/experiments/20261209_s3r_d1_antichain/REPORT.md) 53,774 %.
+
 ## 9 décembre, 06 h 05 : 794 cycles horaires et 709 quotidiens
 
 - 1 503 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
