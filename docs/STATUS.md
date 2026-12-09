@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 11 h 54 Strasbourg : 201 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **201 grammaires vérifiées**, distinctes des **1 639 cycles et audits** (862 horaires, 777 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : historique Bitstamp 2012](../results/experiments/20261209_s3r_exotic_agehour/REPORT.md), seulement douze heures à ≥30 minutes négociées ; pas d’amélioration avec l’ajout filtré. [Contrôle Kraken ancien](../results/experiments/20261209_s3r_exotic_krakenearly/REPORT.md), voie d’accès vérifiée, couverture plus faible sur six heures appariées.
+- [J+1 : cycle impair de lettres](../results/experiments/20261209_s3r_d1_oddletter/REPORT.md), 32 frontières différentes du triangle, score sous TWIN. [Fusion choisie hors entraînement](../results/experiments/20261209_s3r_d1_outofvoice/REPORT.md), 54,207 %, au même niveau que la voix préchoisie, sous TWIN.
+
 ## 9 décembre, 11 h 44 Strasbourg : 200 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **200 grammaires vérifiées**, distinctes des **1 635 cycles et audits** (860 horaires, 775 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
