@@ -1,0 +1,11 @@
+# D1-702 · TGACLOCK
+
+**Une copie datée retrouvée, aucun historique de première publication qualifié.** Le [Daily Treasury Statement du 15 juin 2020](https://indianz.com/covid19/wp-content/uploads/2020/06/20061500.pdf) porte la source Bureau of the Fiscal Service, mais est hébergé par un miroir tiers. Le pied du document d'époque indique une disponibilité au plus tard à 16 h le jour ouvré suivant. Le [Trésor](https://home.treasury.gov/data/receipts-outlays) donne la même règle. Ni l'un ni l'autre n'atteste une heure de réception effective ou que ce fichier n'a jamais été corrigé.
+
+- Tableau I : ouverture **1 541 349 M$**, clôture **1 597 571 M$**, écart **+56 222 M$** entre chiffres arrondis.
+- Tableau II : dépôts **119 100 M$**, retraits **62 877 M$**, solde publié **+56 223 M$** ; différence de 1 M$ avec le tableau I cohérente avec l'arrondi. Tableau III-B : dette encaissée 92 967 M$ moins dette remboursée 28 668 M$ = **+64 299 M$** ; le reste des flux ramène la hausse de caisse à **−8 076 M$** par rapport à la seule dette. Cette composition est distincte du seul solde TGA.
+- Les PDF officiels datés demandés (15–16 juin 2020 et 23 déc. 2021) et les anciennes routes PDF testées ne sont pas accessibles via la recherche utilisée. Le 16 juin et le 23 décembre n'ont pas de copie qualifiée ici. Le [24 décembre 2021](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/) était férié au niveau fédéral. Appliquer la règle du jour ouvré au 23 donnerait une échéance indicative le lundi 27 et une origine D1 au plus tôt le mardi 28 UTC si 16 h Washington ; **pas** de confirmation de cette date dans une publication retrouvée.
+
+Le [dictionnaire Fiscal Data](https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/) documente le changement de libellé de *Federal Reserve Account* vers *Treasury General Account* au 1er octobre 2021 et une restructuration ultérieure de l'API. Une date de relevé ou un nom de fichier n'est pas un millésime de diffusion. Ne pas traiter la série actuelle comme une première édition. Priorité suivante : trouver un index d'archive d'époque pour constituer une cohorte, plutôt que reconstruire une série avec les montants d'aujourd'hui.
+
+[Protocole](PROTOCOL.md) · [Champs et contrôles](metrics.json). Aucun cours BTC, ajustement, score ni ouverture de réserve.
