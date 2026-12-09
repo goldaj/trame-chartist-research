@@ -1,0 +1,98 @@
+{
+  "adjustable": 43056,
+  "coverage": 43800,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "25b10dc7ded24b86e8b87206720b80c2530447c5adc2d78bef9c01bcf5cf6837",
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.002682772519813617,
+          0.0006852642152766703
+        ],
+        "delta": -0.001009710903200789,
+        "lower_corrected": -0.0028785842884852158
+      },
+      "cross-fields": {
+        "ci95": [
+          -0.0002047937312343512,
+          0.0004732828844731111
+        ],
+        "delta": 0.0001345431241501771,
+        "lower_corrected": -0.0002528519537264476
+      },
+      "cross-rotated": {
+        "ci95": [
+          -0.00046379597587171696,
+          0.00036444342888935485
+        ],
+        "delta": -4.9522503263954576e-05,
+        "lower_corrected": -0.0005300684728717503
+      },
+      "cross-uncoupled": {
+        "ci95": [
+          -0.0006909036639498433,
+          0.000299093671437822
+        ],
+        "delta": -0.00020755193489685464,
+        "lower_corrected": -0.0007370361987407176
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5561330135584217,
+        "brier": 0.24561699272268406,
+        "changed_vs_reference": 1269
+      },
+      "fields": {
+        "ba": 0.5559984704342715,
+        "brier": 0.24561726311763918,
+        "changed_vs_reference": 1259
+      },
+      "rotated": {
+        "ba": 0.5561825360616857,
+        "brier": 0.24561843337396483,
+        "changed_vs_reference": 1261
+      },
+      "uncoupled": {
+        "ba": 0.5563405654933186,
+        "brier": 0.24561650654906647,
+        "changed_vs_reference": 1272
+      }
+    }
+  },
+  "protocol": "91dd03aebeac9db879480143a747257d88aec5a8",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "relative_change": {
+    "rotated": 0.8854282794500186,
+    "uncoupled": 0.9163182831661093
+  },
+  "repairs_harms": {
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      612,
+      657
+    ],
+    "fields": [
+      604,
+      655
+    ],
+    "rotated": [
+      609,
+      652
+    ],
+    "uncoupled": [
+      618,
+      654
+    ]
+  }
+}
