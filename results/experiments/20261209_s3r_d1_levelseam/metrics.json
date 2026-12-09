@@ -1,0 +1,100 @@
+{
+  "adjustable": 1706,
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "a0614a2d5d43347d0ec14f186ad747c8340042b93d65ec34a12eefc4a332df4f",
+  "mean_density": {
+    "cross": 0.19632318516770453,
+    "fixed": 0.3329517145369285,
+    "rotated": 0.32451035169565356
+  },
+  "noncentral": 0.9003516998827668,
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.029661261560396352,
+          -0.001035411803248816
+        ],
+        "delta": -0.015167696631586347,
+        "lower_corrected": -0.031594411516014116
+      },
+      "cross-fixed": {
+        "ci95": [
+          -0.010131890625327567,
+          0.004245709695747592
+        ],
+        "delta": -0.0029655990510083496,
+        "lower_corrected": -0.011278073603752197
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.0212362534599334,
+          -0.0011219476640974468
+        ],
+        "delta": -0.01101766809184379,
+        "lower_corrected": -0.022989015359278865
+      },
+      "cross-rotated": {
+        "ci95": [
+          -0.015138109437260513,
+          0.0012534809328218044
+        ],
+        "delta": -0.0068640192887631235,
+        "lower_corrected": -0.016699774668400363
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5300379282922373,
+        "brier": 0.24790704770592065,
+        "changed_vs_reference": 170
+      },
+      "fixed": {
+        "ba": 0.5330035273432456,
+        "brier": 0.24784644989601015,
+        "changed_vs_reference": 159
+      },
+      "margins": {
+        "ba": 0.5410555963840811,
+        "brier": 0.24770598105251704,
+        "changed_vs_reference": 156
+      },
+      "rotated": {
+        "ba": 0.5369019475810004,
+        "brier": 0.24782004099620442,
+        "changed_vs_reference": 160
+      }
+    }
+  },
+  "protocol": "f736dace2aafbc61a916dcb455881aac4ede3782",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "repairs_harms": {
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      72,
+      98
+    ],
+    "fixed": [
+      69,
+      90
+    ],
+    "margins": [
+      75,
+      81
+    ],
+    "rotated": [
+      73,
+      87
+    ]
+  }
+}
