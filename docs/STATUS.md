@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 17 h 13 Strasbourg : 268 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **268 grammaires**, **1 766 cycles et audits** (926 horaires, 840 quotidiens). Les références de direction restent 55,714 % CUT et 54,521 % TWIN ; objectifs non confirmés, réserve fermée.
+- [H+1 : PARETOSWEEP](../results/experiments/20261209_s3r_exotic_paretosweep/REPORT.md), coupe quand deux points de frontière disparaissent sans record marginal : 55,711 %. [CPITIMETABLE](../results/experiments/20261209_s3r_exotic_cpitimetable/REPORT.md), 6/9 calendriers et trois recoupements officiels documentent les dates CPI à l’avance, indépendamment du contenu.
+- [J+1 : WORLDTOKEN](../results/experiments/20261209_s3r_d1_worldtoken/REPORT.md), cinq blocs entiers, exact **6/274** contre **1/274** pour le témoin. [WORLDCALENDAR](../results/experiments/20261209_s3r_d1_worldcalendar/REPORT.md), calendrier causal CPI repère **8/8** mises à jour qualifiées contre 0/8, mais six tokens exacts inchangés. [MACROCUTOUT](../results/experiments/20261209_s3r_d1_macrocutout/REPORT.md), 58,978 % direction BTC contre 56,348 % sur 261 jours, pas de gain établi.
+
 ## 9 décembre, 16 h 53 Strasbourg : 265 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **265 grammaires**, **1 758 cycles et audits** (922 horaires, 836 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN**, et ni 60 % ni 70 % ne sont confirmés. Réserve 2022–26 fermée.
