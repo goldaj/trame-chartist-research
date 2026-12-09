@@ -675,6 +675,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [665 OPENBLOCKGAP](experiments/20261209_s3r_d1_openblockgap/REPORT.md) : attente réseau encore ouverte 54,655 %, TWIN 57,911 % sur 384 jours appariés.
 - [666 COARSENERASURE](experiments/20261209_s3r_d1_coarsenerasure/REPORT.md) : signature des détours effacés à 2/4/8 h, 52,461 %, sous TWIN 54,521 %.
 - [667 VOLPUBLICBRIDGE](experiments/20261209_s3r_d1_volpublicbridge/REPORT.md) : liens Cboe officiels, réutilisation et heure non établies ; aucune acquisition.
+- [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
 - [684 INVENTORY20](experiments/20261209_s3r_d1_inventory20/REPORT.md) : douze éditions 2020, grandes divergences de magnitude malgré même signe ; 63 éditions au total, aucun fit.
