@@ -1,0 +1,99 @@
+{
+  "adjustable": 43056,
+  "coverage": 43800,
+  "fraction_both_present": 0.9352238944630249,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "3e301adfefd3cfb2fc644755dec5005224c85082208be002a6287a9b967ef80f",
+  "median_cell_occurrences": [
+    7.0,
+    6.0
+  ],
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.006514664056898897,
+          -0.0020715890587040477
+        ],
+        "delta": -0.004229147285281121,
+        "lower_corrected": -0.007083224814066558
+      },
+      "cross-mirror_only": {
+        "ci95": [
+          -0.0005108374144155075,
+          0.004403903742650268
+        ],
+        "delta": 0.0019203767998734467,
+        "lower_corrected": -0.0007632909933302526
+      },
+      "cross-no_mirror": {
+        "ci95": [
+          -0.002193296192696109,
+          0.0026911906123802966
+        ],
+        "delta": 0.00031552155046976615,
+        "lower_corrected": -0.002541210989979724
+      },
+      "cross-wick_mirror": {
+        "ci95": [
+          -0.0037807877019375826,
+          0.0004932843159241078
+        ],
+        "delta": -0.0016172676966572652,
+        "lower_corrected": -0.004009998491245908
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5529135771763414,
+        "brier": 0.24596447327585372,
+        "changed_vs_reference": 3173
+      },
+      "mirror_only": {
+        "ba": 0.5509932003764679,
+        "brier": 0.2466585567073218,
+        "changed_vs_reference": 4483
+      },
+      "no_mirror": {
+        "ba": 0.5525980556258716,
+        "brier": 0.24601355525423038,
+        "changed_vs_reference": 4532
+      },
+      "wick_mirror": {
+        "ba": 0.5545308448729986,
+        "brier": 0.24588376630851033,
+        "changed_vs_reference": 2993
+      }
+    }
+  },
+  "protocol": "7a5c4df11d4456d7703e3b43873f3cbfa6efd372",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "repairs_harms": {
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      1495,
+      1678
+    ],
+    "mirror_only": [
+      2107,
+      2376
+    ],
+    "no_mirror": [
+      2168,
+      2364
+    ],
+    "wick_mirror": [
+      1440,
+      1553
+    ]
+  }
+}
