@@ -1774,3 +1774,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-832 [PIERCEGAP](experiments/20261209_s3r_d1_piercegap/REPORT.md) : trois niveaux pour les corps, deux pour les mèches ; 1 800 fermetures M1, 53,275 % contre 54,521 % TWIN.
 
 - H1-919 [LEADHANDOFF](experiments/20261209_s3r_exotic_leadhandoff/REPORT.md) : 141 changements de meneur BTC/ETH contre 144 avec ETH retardé, 53,698 % contre 53,744 % CUT à heures communes.
+
+- D1-833 [ORBITKEY](experiments/20261209_s3r_d1_orbitkey/REPORT.md) : rotation corps/mèche unique, 53,043 % en M1 avec TRAIN long, 55,394 % court contre 54,521 % TWIN ; gain non établi.
