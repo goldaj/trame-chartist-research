@@ -1521,6 +1521,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [826 GAPRETURN](experiments/20261209_s3r_exotic_gapreturn/REPORT.md) : sauter le même échelon non clôturé en sens inverse ; 55,676 % contre CUT 55,714 %.
 - [827 ERAWEIGHT](experiments/20261209_s3r_exotic_eraweight/REPORT.md) : rapprocher amplitude et liquidité du TRAIN récent ne bat pas une réduction uniforme de même masse.
 - [828 CLOCKRESYNC](experiments/20261209_s3r_exotic_clockresync/REPORT.md) : les horloges civile et d’activité retrouvent le même mot ; 55,629 % contre CUT 55,714 %.
+- [829 SIMPSONCUT](experiments/20261209_s3r_exotic_simpsoncut/REPORT.md) : l'association s’inverse en stratifiant 3,45 % des fenêtres ; 34 décisions changent, même 55,714 % que CUT.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
