@@ -1,0 +1,6 @@
+# D1-830 · TRANSITIVEGAP
+Une bougie donne un classement cohérent de trois ratios (corps, mèche, variation de clôture). Mais le vote cumulé des bougies peut donner A > B, B > C et C > A. Le token ferme au premier tel cycle, sans relire le futur. [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/transitivegap_d1_830.py) · [Agrégats](metrics.json).
+
+Sur les mêmes **1 826 jours**, variante M1 entraînée sur 2013–2016 : **54,037 %** (1 526 fermetures) contre **54,521 %** pour TWIN, écart −0,483 point, intervalle par mois [−1,494 ; +0,462]. En entraînement court (2015–2016) : 53,723 %. M5 longue : 53,674 % (522 fermetures). Témoins longs : 52,987 % en fermant aux premières préférences strictes, 52,987 % en échangeant deux voies une observation sur deux. Sur les 445 jours fermés aux deux échelles, M1 53,946 %, M5 52,899 %, et TWIN 54,783 %. Le comptage cyclique et la profondeur historique ne donnent pas d’avantage établi.
+
+Partitions chronologiques, repère TWIN inchangé les jours sans fermeture, 776 fermetures en TRAIN long contre 435 en court ; fenêtre M1/M5 commune et même direction cible. Deux replays CPU identiques octet pour octet ; aucun fichier individuel publié, aucune utilisation de 2022–26.
