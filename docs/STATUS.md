@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 17 h 26 Strasbourg : 271 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **271 grammaires**, **1 771 cycles et audits** (929 horaires, 842 quotidiens). Les références de direction restent 55,714 % CUT et 54,521 % TWIN, objectifs non confirmés et réserve fermée.
+- [H+1 : WORLDHOUR](../results/experiments/20261209_s3r_exotic_worldhour/REPORT.md), cinq blocs entiers, exact **143/6 599** contre **42/6 599** pour le calendrier/fréquences ; aucune des 17 annonces macro. [EVIDENCESEAM](../results/experiments/20261209_s3r_exotic_evidenceseam/REPORT.md), gain lexical 3,416 vs 3,654 bits, direction 55,724 % contre 55,714 %, écart non établi.
+- [J+1 : AFFINEBREAK](../results/experiments/20261209_s3r_d1_affinebreak/REPORT.md), rupture de la règle affine locale unique : 53,207 %. [EDITIONTREE](../results/experiments/20261209_s3r_d1_editiontree/REPORT.md), arbre pondéré 49,803 % contre TWIN 56,348 % sur 261 jours ; les chiffres macro ne changent pas le résultat.
+
 ## 9 décembre, 17 h 13 Strasbourg : 268 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **268 grammaires**, **1 766 cycles et audits** (926 horaires, 840 quotidiens). Les références de direction restent 55,714 % CUT et 54,521 % TWIN ; objectifs non confirmés, réserve fermée.
