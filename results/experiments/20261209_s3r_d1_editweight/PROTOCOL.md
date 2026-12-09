@@ -1,0 +1,8 @@
+# D1-705 EDITWEIGHT · Des exemples qui introduisent un mot nouveau
+
+Hypothèse méta : si les motifs récents se répètent, entraîner un décodeur en donnant plus de poids aux transitions lexicales nouvelles peut réduire la redondance plutôt que d'ajouter un champ au token. Sans sélection sur MONITOR.
+
+- Huit descripteurs ratios de quatre tronçons de six heures du jour fini : variation nette sur variation absolue et part d'amplitude due à la mèche sur somme des amplitudes. Représentation Ridge fixe pour toutes les variantes. Dialecte discret par seuils fixes −1/3, +1/3 et moitié de la plage; nouveauté égale à la plus petite distance de Hamming normalisée des sept mots des jours précédents, dont la clôture est connue.
+- Poids TRAIN proposé 0,5 + 2 fois la nouveauté, normalisé sur TRAIN. Témoin : même multiensemble de poids décalé de 31 exemples en TRAIN, sans réassociation d'un poids à MONITOR. Second témoin : poids unitaires. Référence TWIN. La pondération ne s'applique pas au score et aucun exemple évalué n'est retiré.
+- Bitstamp, références et partitions D1 identiques: 1 826 clôtures cible 2017–21, validation mensuelle d'un Ridge résiduel, min. 90 TRAIN, embargo de 20 jours, données/réserve 2022–26 non utilisées. Ajustement aux sites compatibles et TWIN ailleurs. Comparer couverture, poids effectifs, directions modifiées (réparations/dégradations), précision équilibrée, Brier et IC blocs mensuels.
+- Collision synthétique (répéter un mot ou introduire le mot opposé avec le même vocabulaire); invariance d'un préfixe lorsque ses bougies futures sont changées. Deux exécutions localement identiques, SHA des références et du code, seulement statistiques publiées. Aucun seuil à optimiser, une passe CPU, pas d'ordre ni de frais.
