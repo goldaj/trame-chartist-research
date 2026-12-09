@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 06 h 45 : 802 cycles horaires et 717 quotidiens
+
+- 1 519 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [H+1 AMPLITUDEHEAD](../results/experiments/20261209_s3r_exotic_amplitudehead/REPORT.md) : 55,678 % à quatre classes, deux directions différentes du leurre. [Arbre corps/mèches](../results/experiments/20261209_s3r_exotic_treeedit/REPORT.md) : 55,601 %, 19 directions changées contre les arbres séparés ; [cohérence de place](../results/experiments/20261209_s3r_exotic_venueinvariant/REPORT.md) : −13,7 % d'écart d'ajustement entre places, 56,098 % contre CUT 56,150 % sur support identique.
+- [J+1 SAMEQUOTETEACHER](../results/experiments/20261209_s3r_d1_samequoteteacher/REPORT.md) : entraînement ETH/USD sur la même place 55,391 %, TWIN 56,317 %, fusion 56,320 % nominal. [Entraînement sur Brent/WTI](../results/experiments/20261209_s3r_d1_oilteacher/REPORT.md) : 53,418/52,456 % contre 56,317 % sur 731 jours. [Horloges causales](../results/experiments/20261209_s3r_d1_clockaugment/REPORT.md) : −70 % d'écart de lecture mais 54,325 % sous TWIN. [Accents dans les alternances](../results/experiments/20261209_s3r_d1_tripletstress/REPORT.md) : 52,547 %, témoin décalé 53,123 %.
+- [H+1 HNFRONT](../results/experiments/20261209_s3r_exotic_hnfront/REPORT.md) : premier audit Hacker News, huit heures de création concordantes entre deux interfaces mais couverture et premier accès non attestés. Aucun score.
+
 ## 9 décembre, 06 h 25 : 798 cycles horaires et 713 quotidiens
 
 - 1 511 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
