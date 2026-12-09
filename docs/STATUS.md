@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 07 h 53 Strasbourg : 145 grammaires distinctes vérifiées
+ 
+- [Registre canonique](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **145 règles** de segmentation, alphabet ou composition déjà testées sur historique, après balayage de l’index H1-1–814 et D1-1–729 et dédoublonnage conservateur. Cas ambigus exclus ; pas un compte de variantes ni de modèles. Le total de **1 543 cycles et audits** a un autre sens.
+- Priorité aux **nouvelles frontières causales et grammaires originales**. Tester résolution minute et profondeur de TRAIN séparément, sans enlever l’or ni les autres axes. [Inventaire minute](../research/data/minute_inventory_20261209.json) : 5 260 319 barres Bitstamp 2012–21, environ 95 % sans échange en 2012 ; ne pas assimiler ces barres à des observations indépendantes.
+- [H+1 M1 × ancienneté](../results/experiments/20261209_s3r_exotic_minutelength/REPORT.md) : 34 608 contre 17 414 heures TRAIN, 8 970 déclenchements minute en plus ; 55,665 % contre CUT 55,714 %. [J+1](../results/experiments/20261209_s3r_d1_minutelength/REPORT.md) : 1 435 contre 706 jours TRAIN, 167 déclenchements supplémentaires ; 53,961 % contre TWIN 54,521 %. Même MONITOR et aucune amélioration établie.
+- [Or H+1](../results/experiments/20261209_s3r_exotic_goldbeta/REPORT.md) : retirer une fraction estimée donne 54,237 % contre CUT 54,276 % sur 10 041 h, sans gain établi. [COMEX or/argent/cuivre](../results/experiments/20261209_s3r_d1_metalrotation/REPORT.md) : neuf dates de situation, pas des cours ni un signal BTC vérifié. Réserve 2022–26 fermée, objectifs inchangés.
+
 ## 9 décembre, 07 h 24 Strasbourg : 809 cycles horaires et 725 quotidiens
 
 - **1 534 cycles et audits** numérotés (+8), pas autant de grammaires uniques. CUT **55,714 %**, TWIN **54,521 %**, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
