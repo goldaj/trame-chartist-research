@@ -706,6 +706,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [716 OILTEACHER](experiments/20261209_s3r_d1_oilteacher/REPORT.md) : transfert de décodeurs Brent/WTI 53,418/52,456 %, sous TWIN 56,317 % sur les mêmes 731 jours BTC.
 - [717 CLOCKAUGMENT](experiments/20261209_s3r_d1_clockaugment/REPORT.md) : −70,0 % d’écart entre horloges, précision 54,325 % contre TWIN 54,521 %, pas de gain établi.
 - [718 LOWVARIANCE](experiments/20261209_s3r_d1_lowvariance/REPORT.md) : les quatre axes à 12,72 % d’énergie prédisent à 54,300 %, devant ceux à 83,77 % mais sous TWIN 54,521 %.
+- [719 GOLDNUMERAIRE](experiments/20261209_s3r_d1_goldnumeraire/REPORT.md) : BTC en once PAXG, 51,460 % contre USDT 50,882 % et TWIN 55,466 % sur 334 jours.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
@@ -1470,6 +1471,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [800 AMPLITUDEHEAD](experiments/20261209_s3r_exotic_amplitudehead/REPORT.md) : sens × amplitude 55,678 %, binaire 55,715 %, exactement deux directions de différence avec le décalage d’amplitude, aucun gain.
 - [801 VENUEINVARIANT](experiments/20261209_s3r_exotic_venueinvariant/REPORT.md) : écart des ajustements entre places −13,7 %, précision 56,098 % contre CUT 56,150 % sur 36 640 heures.
 - [802 HNFRONT](experiments/20261209_s3r_exotic_hnfront/REPORT.md) : horloges de création Hacker News concordantes sur huit contrôles, recherche non exhaustive, aucun fit.
+- [803 GOLDNUMERAIRE](experiments/20261209_s3r_exotic_goldnumeraire/REPORT.md) : BTC en once PAXG, 54,187 % contre USDT 54,108 % et CUT 54,276 % sur 10 041 h, aucun gain établi.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
