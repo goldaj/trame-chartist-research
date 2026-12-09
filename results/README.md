@@ -693,6 +693,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [703 MARGINORTHOGONAL](experiments/20261209_s3r_d1_marginorthogonal/REPORT.md) : enlever la confiance TWIN du token 51,792 %, sous les 52,376 % bruts et TWIN.
 - [704 DAYFACTOR](experiments/20261209_s3r_d1_dayfactor/REPORT.md) : deux demi-journées alignées 53,945 %, témoin de même information identique au jour entier, aucun gain sur TWIN.
 - [705 EDITWEIGHT](experiments/20261209_s3r_d1_editweight/REPORT.md) : poids par nouveauté des mots 53,410 %, poids uniformes 53,402 %, décalés 53,613 %, aucun gain établi.
+- [706 REPOTENOR](experiments/20261209_s3r_d1_repotenor/REPORT.md) : +46,8 % d’octrois et −45,5 % de demande overnight le 26 septembre, huit opérations contrôlées ; aucun score.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
