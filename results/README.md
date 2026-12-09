@@ -1605,6 +1605,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [868 PIVOTALCAST](experiments/20261209_s3r_exotic_pivotalcast/REPORT.md) : 20 585 pivots uniques, 55,733 % nominal vs CUT 55,714 % ; pas de gain établi.
 - [869 CIRCULATION](experiments/20261209_s3r_exotic_circulation/REPORT.md) : 3 367 complétions, 53,608 % vs CUT 53,721 % sur 7 952 h communes.
 - [870 TRIAXIALENTRY](experiments/20261209_s3r_exotic_triaxialentry/REPORT.md) : 26 213 entrées strictes, 55,705 % vs CUT 55,714 %.
+- [871 DUALREST](experiments/20261209_s3r_exotic_dualrest/REPORT.md) : 1 987 silences conjoints M1, 55,703 % vs CUT 55,714 %.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
