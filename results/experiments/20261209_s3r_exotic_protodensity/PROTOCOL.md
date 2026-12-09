@@ -1,0 +1,5 @@
+# H1-788 · PROTODENSITY
+
+Après PROTOSPREAD, demander si réduire l’erreur de représentation améliore vraiment la prévision. Mêmes lettres typées, horloges, huit marges, poids Ridge et seuil CUT ; mêmes 8 ou 32 centres de départ H1-787. Dans chaque historique mensuel seulement, effectuer **deux** passes de regroupement par médoïdes Hamming : assigner au plus proche (égalité premier), puis choisir dans chaque groupe le mot observé qui minimise la variation totale de Hamming (égalité plus ancien, indice gardé si groupe vide). Aucun label ni mois d’évaluation n’ajuste les médoïdes. Appliquer le vecteur de distances à chaque origine. Comparer aux centres initiaux et aux mots espacés temporellement, même largeur et décodeur. Distinguer distance moyenne au plus proche, distribution de l’occupation et score H+1 ; ne pas sélectionner de budget après examen.
+
+Fixture où coût de l’apprentissage diminue ou reste égal, invariance du choix des centres aux observations futures, budget 720–1 440 et embargo 20 h. Mêmes 43 800 origines, Brier, corrections et dégradations, IC mensuels. Deux relectures CPU exactes, aucune donnée 2022–26.
