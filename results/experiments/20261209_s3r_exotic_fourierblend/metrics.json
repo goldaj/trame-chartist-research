@@ -1,0 +1,214 @@
+{
+  "coverage": 43795,
+  "fields": 28,
+  "grammar_sha256": {
+    "research.token_grammar.linecert_d1_768": "cbe6023a9ee5adba5bdefb4c9f8236744a867029406d666983e975aa62db8066",
+    "research.token_grammar.linetransfer_h1_854": "e47f7d54ab389325be7c16c15c44b7aec22bbd3af15424acba55a8981feb6aa6",
+    "research.token_grammar.mediancommon_h1_852": "5f51f8f78992f5bc3de30c8ee56725fa31a8d65953b3f7e372eb6a39ef43b4d7",
+    "research.token_grammar.tripareto_h1_855": "60fb58c5ce3b104c7b2557f5d16c61c96551d2794ebb5d7f54fbf6ba37846048"
+  },
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "a56a9a70d907e8831d4b90b60e6b4f716248175843a56b79c411bff50659ebc6",
+  "matched": {
+    "n": 43795,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.00173018905375798,
+          0.0004366420695533573
+        ],
+        "delta": -0.0006358000987277679,
+        "lower_corrected": -0.002047635272751285
+      },
+      "cross-fourier_16_128": {
+        "ci95": [
+          -0.0004472494465234511,
+          0.0012411459534949203
+        ],
+        "delta": 0.00037692240255671194,
+        "lower_corrected": -0.0006631830570742144
+      },
+      "cross-fourier_16_16": {
+        "ci95": [
+          -0.00035541236979859945,
+          0.0014202558574779975
+        ],
+        "delta": 0.0005063857743706768,
+        "lower_corrected": -0.000546907367033204
+      },
+      "cross-fourier_64_16": {
+        "ci95": [
+          -0.0006664691640757697,
+          0.0005294314556554767
+        ],
+        "delta": -6.226731208058833e-05,
+        "lower_corrected": -0.0007880762517843171
+      },
+      "cross-fourier_64_direct": {
+        "ci95": [
+          -0.000297032350487475,
+          4.570168916237516e-05
+        ],
+        "delta": -0.00011489418994181655,
+        "lower_corrected": -0.00033329176086602984
+      },
+      "cross-ridge": {
+        "ci95": [
+          -0.0006008910342576362,
+          0.0011626161651327649
+        ],
+        "delta": 0.0002957102492964214,
+        "lower_corrected": -0.0007966385168111166
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571616168559755,
+        "brier": 0.24563848806871458,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5565258167572478,
+        "brier": 0.24568392486631574,
+        "changed_vs_reference": 665
+      },
+      "fourier_16_128": {
+        "ba": 0.5561488943546911,
+        "brier": 0.24565422596465908,
+        "changed_vs_reference": 449
+      },
+      "fourier_16_16": {
+        "ba": 0.5560194309828771,
+        "brier": 0.24565167681048997,
+        "changed_vs_reference": 417
+      },
+      "fourier_64_16": {
+        "ba": 0.5565880840693284,
+        "brier": 0.24566637819735507,
+        "changed_vs_reference": 525
+      },
+      "fourier_64_direct": {
+        "ba": 0.5566407109471896,
+        "brier": 0.24568479677902288,
+        "changed_vs_reference": 672
+      },
+      "ridge": {
+        "ba": 0.5562301065079513,
+        "brier": 0.2456756401368855,
+        "changed_vs_reference": 719
+      }
+    }
+  },
+  "minute_pins": {
+    "BTCUSD_bitstamp_1min_2012.csv.gz": "82463536224f4f9e68bc7ea9146806bba74f8ec88c8870bdf8a3909407bf3471",
+    "BTCUSD_bitstamp_1min_2013.csv.gz": "432471ba212041fedae0edeceffc18b71eb3cdfd60b2a75a59dd92a2de2e3b60",
+    "BTCUSD_bitstamp_1min_2014.csv.gz": "73050e76f337b5dcb6f9580cc02be81847198a2e34a22e94128cbe42ffcbf6e0",
+    "BTCUSD_bitstamp_1min_2015.csv.gz": "e5b3cc33ea278777052e7ca405eb7d937571df40dd48fe9fd2ae46e69699b8c3",
+    "BTCUSD_bitstamp_1min_2016.csv.gz": "c8cd9b559355101b5c7d17d55e6334c9c243c022efadb692356f4fb2693d7335",
+    "BTCUSD_bitstamp_1min_2017.csv.gz": "4c215e549bc5898ef52f299332baf65753384ffa19bd0163ec3b8a3eb3927c5e",
+    "BTCUSD_bitstamp_1min_2018.csv.gz": "5d545a64fe6358f7fad25c60086f91753318c8cff5c213f6dee929efc8eec822",
+    "BTCUSD_bitstamp_1min_2019.csv.gz": "0398e6c1e3989710b5354a32f1da76c6db47cc965e6c0d34a40578f799665e8c",
+    "BTCUSD_bitstamp_1min_2020.csv.gz": "cf00dea50649de3d314e5884b86a36a9744ad8272f0825db0aa7f13389b5c532",
+    "BTCUSD_bitstamp_1min_2021.csv.gz": "3e0a3d9f13ac913e0de20cc0d67e2104c434bb202e045a2638a59395928a2e70"
+  },
+  "n_train": 34455,
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0017302127834315033,
+          0.00043638657397296213
+        ],
+        "delta": -0.000635805883297258,
+        "lower_corrected": -0.0020475249887134876
+      },
+      "cross-fourier_16_128": {
+        "ci95": [
+          -0.00044722851597578937,
+          0.0012411200310336456
+        ],
+        "delta": 0.0003768555453159683,
+        "lower_corrected": -0.0006631664858937921
+      },
+      "cross-fourier_16_16": {
+        "ci95": [
+          -0.0003555223413463621,
+          0.001419889981177502
+        ],
+        "delta": 0.0005062988928691281,
+        "lower_corrected": -0.0005469977179361124
+      },
+      "cross-fourier_64_16": {
+        "ci95": [
+          -0.0006664016967660696,
+          0.0005293318498631624
+        ],
+        "delta": -6.227194475660891e-05,
+        "lower_corrected": -0.0007880714388106576
+      },
+      "cross-fourier_64_direct": {
+        "ci95": [
+          -0.000297006396996774,
+          4.569853603836327e-05
+        ],
+        "delta": -0.00011488164911521714,
+        "lower_corrected": -0.0003332453378422418
+      },
+      "cross-ridge": {
+        "ci95": [
+          -0.0006008700980985992,
+          0.0011626084832418722
+        ],
+        "delta": 0.0002956597568776198,
+        "lower_corrected": -0.0007965344151755631
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5565069185783252,
+        "brier": 0.24568742678306893,
+        "changed_vs_reference": 665
+      },
+      "fourier_16_128": {
+        "ba": 0.5561300630330093,
+        "brier": 0.24565773127169782,
+        "changed_vs_reference": 449
+      },
+      "fourier_16_16": {
+        "ba": 0.5560006196854561,
+        "brier": 0.24565518240852804,
+        "changed_vs_reference": 417
+      },
+      "fourier_64_16": {
+        "ba": 0.5565691905230818,
+        "brier": 0.24566988211715265,
+        "changed_vs_reference": 525
+      },
+      "fourier_64_direct": {
+        "ba": 0.5566218002274405,
+        "brier": 0.24568829859624264,
+        "changed_vs_reference": 672
+      },
+      "ridge": {
+        "ba": 0.5562112588214476,
+        "brier": 0.24567914299938406,
+        "changed_vs_reference": 719
+      }
+    }
+  },
+  "protocol": "021894dd7e79b97e77e3ec898a6ff93a78acc772",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "train_mse": {
+    "cross": 0.24966501471763894,
+    "fourier_16_128": 0.2498374921272877,
+    "fourier_16_16": 0.24984798805241829,
+    "fourier_64_16": 0.24978109468546847,
+    "fourier_64_direct": 0.24965714481288573
+  }
+}
