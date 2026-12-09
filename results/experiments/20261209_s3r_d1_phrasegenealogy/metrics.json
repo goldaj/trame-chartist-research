@@ -1,0 +1,78 @@
+{
+  "adjustable": 1706,
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "75c45e2b54b0e35d1ab296d9ba3423ab7c93d51d026567850fcfc84eafb6cbfc",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.02952170398562485,
+          0.006273239991389001
+        ],
+        "delta": -0.0113519390733815,
+        "lower_corrected": -0.03130965902125121
+      },
+      "cross-frequency": {
+        "ci95": [
+          -0.0132318319958688,
+          0.004658505776719262
+        ],
+        "delta": -0.004320784293849522,
+        "lower_corrected": -0.014178221471321252
+      },
+      "cross-reverse": {
+        "ci95": [
+          -0.0136584940115766,
+          0.0063699055322731495
+        ],
+        "delta": -0.003387963107102987,
+        "lower_corrected": -0.014892357894571332
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5338536858504421,
+        "brier": 0.24809817922281094,
+        "changed_vs_reference": 272
+      },
+      "frequency": {
+        "ba": 0.5381744701442917,
+        "brier": 0.2481057243731497,
+        "changed_vs_reference": 241
+      },
+      "reverse": {
+        "ba": 0.5372416489575451,
+        "brier": 0.24819582192378434,
+        "changed_vs_reference": 263
+      }
+    }
+  },
+  "protocol": "5f25fbac6287c669a11ab721957f1cbb20ecb842",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "repairs_harms": {
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      127,
+      145
+    ],
+    "frequency": [
+      115,
+      126
+    ],
+    "reverse": [
+      125,
+      138
+    ]
+  },
+  "rows_age_changed": 1449
+}
