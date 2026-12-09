@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 08 h 13 Strasbourg : 151 grammaires distinctes
+
+- Le [registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) contient **151 mécanismes documentés**, dont 145 dans le balayage initial. À côté : **1 550 cycles et audits** (818 H+1 et 732 J+1). Les deux recherches restent actives. Les repères ne bougent pas (CUT **55,714 %**, TWIN **54,521 %**) ; objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : trois plages sans inclusion](../results/experiments/20261209_s3r_exotic_rangecrowd/REPORT.md). La coupe intervient à 6 minutes médianes contre 20 minutes à la résolution de 5 min ; 55,631 % avec TRAIN long contre 55,653 % court, sans gain sur CUT. [Boucles](../results/experiments/20261209_s3r_exotic_jointloop/REPORT.md) : aire non nulle sur 99,71 % des heures en 1 min contre 65,59 % en 5 min, mais signe presque toujours négatif ; diagnostic sans prévision.
+- [J+1 : frontière par anagramme](../results/experiments/20261209_s3r_d1_anagramcut/REPORT.md), deux mots adjacents avec les mêmes quantités de symboles dans un ordre différent. Avec 1 433 jours d’entraînement au lieu de 705, 54,013 % contre 53,021 %, gain nominal compatible avec zéro et encore sous TWIN. [Confirmation entre échelles](../results/experiments/20261209_s3r_d1_seamconfirm/REPORT.md) : 54,056 %, sans gain établi.
+
 ## 9 décembre, 07 h 53 Strasbourg : 145 grammaires distinctes vérifiées
  
 - [Registre canonique](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **145 règles** de segmentation, alphabet ou composition déjà testées sur historique, après balayage de l’index H1-1–814 et D1-1–729 et dédoublonnage conservateur. Cas ambigus exclus ; pas un compte de variantes ni de modèles. Le total de **1 543 cycles et audits** a un autre sens.
