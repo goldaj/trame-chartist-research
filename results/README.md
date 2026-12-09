@@ -1792,3 +1792,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - H1-923 [MACRORESTORE-H1](experiments/20261209_s3r_exotic_macrorestoreh/REPORT.md) : +1 342 heures TRAIN, additif 53,684 % contre 53,651 % CUT sur 6 164 heures ; aucun gain établi.
 
 - D1-837 [SHEARDUEL](experiments/20261209_s3r_d1_shearduel/REPORT.md) : composition de matrices dans les deux sens, 1 288 fermetures M1 et 53,199 % contre 54,521 % TWIN.
+
+- H1-924 [RHYTHMFORK](experiments/20261209_s3r_exotic_rhythmfork/REPORT.md) : deux rythmes séparés incompatibles ; M1 non ajusté (10 fermetures TRAIN), M5 55,708 % contre CUT 55,714 %.
