@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 14 h 44 Strasbourg : 243 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **243 grammaires**, **1 707 cycles et audits** (896 horaires, 811 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : MUTESWAP](../results/experiments/20261209_s3r_exotic_muteswap/REPORT.md), la phrase se répète, la pause change de nature ; 201 heures. [WINDINGCANCEL](../results/experiments/20261209_s3r_exotic_windingcancel/REPORT.md), retour à l’ancre après compensation des tours orientés ; 55,666 %.
+- [J+1 : SPLITBUDGET](../results/experiments/20261209_s3r_d1_splitbudget/REPORT.md), augmenter la taille ou le nombre d'itérations d'arbres ne bat pas TWIN avec les champs gelés. [LEADPHRASE](../results/experiments/20261209_s3r_d1_leadphrase/REPORT.md), quatre signes d’avance ETH/BTC reproduits dans BTC/USD ; 54,071 %.
+
 ## 9 décembre, 14 h 34 Strasbourg : 240 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **240 grammaires**, **1 703 cycles et audits** (894 horaires, 809 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
