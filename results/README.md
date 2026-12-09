@@ -675,6 +675,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [665 OPENBLOCKGAP](experiments/20261209_s3r_d1_openblockgap/REPORT.md) : attente réseau encore ouverte 54,655 %, TWIN 57,911 % sur 384 jours appariés.
 - [666 COARSENERASURE](experiments/20261209_s3r_d1_coarsenerasure/REPORT.md) : signature des détours effacés à 2/4/8 h, 52,461 %, sous TWIN 54,521 %.
 - [667 VOLPUBLICBRIDGE](experiments/20261209_s3r_d1_volpublicbridge/REPORT.md) : liens Cboe officiels, réutilisation et heure non établies ; aucune acquisition.
+- [681 RELAYGATE](experiments/20261209_s3r_d1_relaygate/REPORT.md) : aucune case au seuil, relais identique aux rangs à 50,631 %, TWIN 54,521 %.
 - [680 RELAYSEED](experiments/20261209_s3r_d1_relayseed/REPORT.md) : 1 430 jours hors pli avant 2017, 558 désaccords ; aucun sélecteur évalué.
 - [679 BLINDSPOTLEDGER](experiments/20261209_s3r_d1_blindspotledger/REPORT.md) : 55 nouvelles corrections avec la réponse, plafond explicatif 72,404 % ; vote faisable 54,732 %, pas de gain établi.
 - [678 QUADRANTSILENCE](experiments/20261209_s3r_d1_quadrantsilence/REPORT.md) : âge conjoint corps×volume 53,512 %, TWIN 54,521 %.
