@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 13 h 11 Strasbourg : 221 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **221 grammaires**, **1 670 cycles et audits** (878 horaires, 792 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : prix de départ pris sur l’autre place](../results/experiments/20261209_s3r_exotic_crossanchor/REPORT.md), sur 3 292 heures le contraste plein–censuré passe de +2,377 à +1,178 point à arrivée identique, différence non concluante. [Relais d’amplitude](../results/experiments/20261209_s3r_exotic_relayusd/REPORT.md), aucun gain sur la cible native ni les labels croisés.
+- [J+1 : relais du prix direct et relatif](../results/experiments/20261209_s3r_d1_ethrelay/REPORT.md), 14 décisions changées, même score. [Quarts de l’énergie passée](../results/experiments/20261209_s3r_d1_variationbank/REPORT.md), 465 coupes M1, sous TWIN.
+
 ## 9 décembre, 13 h 01 Strasbourg : 218 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **218 grammaires**, **1 666 cycles et audits** (876 horaires, 790 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
