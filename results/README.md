@@ -1834,3 +1834,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-847 [NOWCASTSOURCE](experiments/20261209_s3r_d1_nowcastsource/REPORT.md) : route mensuelle Fed de Cleveland vérifiée en métadonnées, pas encore de vintage pré-2022 qualifié. Aucun fit.
 
 - H1-934 [FORCEPARITY](experiments/20261209_s3r_exotic_forceparity/REPORT.md) : force de correction égale, 192 caractéristiques 53,569 % contre CUT 53,651 % ; aucun gain établi.
+
+- D1-848 [FOURTHCORNER](experiments/20261209_s3r_d1_fourthcorner/REPORT.md) : le sommet manquant d’un rectangle corps/mèche ferme le token ; 54,088 % contre 54,521 % TWIN.
