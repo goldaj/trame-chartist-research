@@ -1806,3 +1806,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-840 [WORLDCALENDAR](experiments/20261209_s3r_d1_worldcalendar/REPORT.md) : IPC prévu à l’heure annoncée, 8/8 mises à jour contre 0/8 ; six tokens exacts inchangés.
 
 - H1-927 [MIRRORCROSS](experiments/20261209_s3r_exotic_mirrorcross/REPORT.md) : première inversion de l’avantage miroir/direct, 29 711 fermetures M1 et 55,688 % contre CUT 55,714 %.
+
+- D1-841 [AFFINEBREAK](experiments/20261209_s3r_d1_affinebreak/REPORT.md) : première exception à une règle locale unique ; 989 fermetures à la minute et 53,207 % contre TWIN 54,521 %.
