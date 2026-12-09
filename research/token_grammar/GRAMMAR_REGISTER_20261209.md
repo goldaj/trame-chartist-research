@@ -182,3 +182,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - H1-815 [VOIDORVOICE](../../results/experiments/20261209_s3r_exotic_voidorvoice/REPORT.md) : première reprise après plateau, type distinguant clôture inchangée avec ou sans volume.
 - D1-730 [JOINTMISREAD](../../results/experiments/20261209_s3r_d1_jointmisread/REPORT.md) : clôture au premier échec réalisé de deux lectures concordantes de la bougie précédente.
 - D1-731 [SEAMCONFIRM](../../results/experiments/20261209_s3r_d1_seamconfirm/REPORT.md) : clôture à la réattestation sur deux préfixes consécutifs d’une rupture commune à deux résolutions.
+- H1-817 [JOINTLOOP](../../results/experiments/20261209_s3r_exotic_jointloop/REPORT.md) : clôture d’une clause au retour à un état joint dans une pile, contenu orienté ; diagnostic historique sans score directionnel.
