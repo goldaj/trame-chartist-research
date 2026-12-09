@@ -1790,3 +1790,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-836 [MACRORESTORE](experiments/20261209_s3r_d1_macrorestore/REPORT.md) : M2+CPI et BTC/ETH 57,827 % contre 56,348 % TWIN à 261 dates communes ; précision non confirmée et sensibilité juillet négative.
 
 - H1-923 [MACRORESTORE-H1](experiments/20261209_s3r_exotic_macrorestoreh/REPORT.md) : +1 342 heures TRAIN, additif 53,684 % contre 53,651 % CUT sur 6 164 heures ; aucun gain établi.
+
+- D1-837 [SHEARDUEL](experiments/20261209_s3r_d1_shearduel/REPORT.md) : composition de matrices dans les deux sens, 1 288 fermetures M1 et 53,199 % contre 54,521 % TWIN.
