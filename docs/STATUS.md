@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 04 h 45 : 778 cycles horaires et 693 quotidiens
+
+- 1 471 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [TICRELEASE H+1](../results/experiments/20261209_s3r_exotic_ticrelease/REPORT.md), 5 corrections sur 30 heures d'annonce contre 3 pour le net seul, +0,011 point global et pas de gain établi sur les témoins. 22 annonces pré-2017 et 30 exploratoires, qui incluent [2015](../results/experiments/20261209_s3r_d1_ticcomposition15/REPORT.md), [2017](../results/experiments/20261209_s3r_d1_ticcomposition17/REPORT.md), [2020](../results/experiments/20261209_s3r_d1_ticcomposition20/REPORT.md) et [2021](../results/experiments/20261209_s3r_exotic_ticcomposition21/REPORT.md).
+- H+1 : [convergence entre les places](../results/experiments/20261209_s3r_exotic_venuecatch/REPORT.md) 56,085 % vs 56,154 % CUT à support égal ; [deux vues alternées](../results/experiments/20261209_s3r_exotic_viewcontract/REPORT.md) 55,628 %, sous la demi-moyenne et CUT. J+1 : [rappel par symétrie](../results/experiments/20261209_s3r_d1_mirrorcitation/REPORT.md) 51,860 %.
+
 ## 9 décembre, 04 h 25 : 774 cycles horaires et 689 quotidiens
 
 - 1 463 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
