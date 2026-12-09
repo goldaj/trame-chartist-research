@@ -1,0 +1,8 @@
+# D1-836 · MACRORESTORE
+Grâce aux deux [éditions M2 originales retrouvées](../20261209_s3r_exotic_m2gapcheck/REPORT.md), la cohorte principale annoncée avant D1-831 peut enfin être ajustée, sans relâcher le seuil de publications. [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/macrorestore_d1_836.py) · [Agrégats](metrics.json).
+
+Sur **261 jours communs** d’avril à décembre 2021, l’ordre de publication et les croisements de M2/CPI dans les mots BTC/ETH atteignent **57,827 %** contre **56,348 % TWIN**, soit **+1,480 point** (IC par mois **−3,038 à +6,035**). Marchés seuls 52,921 %, calendriers seuls 54,480 %, M2+CPI en additif 55,540 %, valeurs retardées d’une publication 55,622 %. Le candidat change 96 décisions, mais sa perte logarithmique (1,00084 bit/jour) n’est pas meilleure que TWIN (1,00018), ni que le retardé (0,99358). Le résultat ne bat pas TWIN de façon établie, et 57,827 % n’est pas une estimation comparable à la référence de 54,521 % sur toute la période.
+
+Le résultat ne se maintient pas sur la spécification de juillet, distincte mais chevauchante : **50,361 %** sans PAXG, **50,472 %** avec, sur les mêmes 170 jours contre **54,404 % TWIN**. On ne compare pas ces chiffres à avril comme si seul PAXG changeait. Sur le principal, 217 jours TRAIN, sept mois M2, sept CPI et onze couples ; neuf/neuf sur le lot de 261 jours. Ce sont ces nombres d’éditions, pas 261 annonces indépendantes.
+
+Pas de changement de modèle, d’heure d’origine, de sélection de date ou d’accès aux réserves. Les deux nouvelles éditions n’affectent que TRAIN et la cohorte du test principal est celle fixée avant ce fit. Deux replays identiques octet pour octet ; données et prévisions par origine privées. Pas de nouvelle grammaire.
