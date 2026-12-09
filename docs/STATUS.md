@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 04 h 05 : 770 cycles horaires et 685 quotidiens
+
+- 1 455 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- Taille et temps du décodeur : [H+1](../results/experiments/20261209_s3r_exotic_rankboost/REPORT.md) deux seuils 55,572 % à 8 pas / 55,640 % à 32 ; un seuil 32 pas 55,752 % brut sans preuve. [J+1](../results/experiments/20261209_s3r_d1_muxboost/REPORT.md) deux seuils 53,488 % à 8 pas / 52,421 % à 32. [Circulation de lettres](../results/experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) 55,613 %.
+- [Stocks Census](../results/experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions originales, 6 avant 2017, 57 ensuite, trois omissions. [Premier test J+1](../results/experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi, y compris au décalage d'un jour.
+
 ## 9 décembre, 03 h 45 : 766 cycles horaires et 681 quotidiens
 
 - 1 447 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
