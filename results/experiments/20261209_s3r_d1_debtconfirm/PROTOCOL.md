@@ -1,0 +1,7 @@
+# D1-775 · DEBTCONFIRM
+
+Suivi de NESTEDDEBT, jamais une retouche du résultat D1-774 (zéro fermeture sur 1 826 jours). Une voix ouvre seulement si sa dette cumulée entière atteint ±2 votes ; elle ferme au premier retour à zéro après cette confirmation. Prix doit toujours **strictement contenir** activité. Contrairement au seuil ±1, le simple vote non nul initial ne rend pas les ouvertures simultanées par construction. Codes, demi-heure UTC et fenêtre M1 exactes identiques à NESTEDDEBT. Témoins : original seuil ±1 et ordre strict ; seuil ±1 avec ouverture simultanée permise mais fermeture strictement imbriquée ; seuil ±2 et ouverture simultanée permise ; seuil ±2 sur bougies M5. Pas de balayage des seuils.
+
+Fixture votes prix [1,1,1,1,−1,−1,−1,−1], activité [1,−1,1,1,−1,−1,0,0]. Prix confirmé à 2, retourne à 8 ; activité confirmée à 4 et retourne à 6 ; le seuil ±2 ferme à 8, le seuil ±1 strict ne ferme pas. Mesurer à support identique les ouvertures simultanées parmi blocs où les deux voix ferment, et les nouvelles fermetures avec seuil plus élevé ou avec traitement de l'égalité uniquement. Si le primaire émet seul la famille devient confirmée comme testée, pas deux mécanismes pour deux seuils.
+
+TRAIN 2013–16 et 2015–16, embargo 20j ; MONITOR 2017–21 ; fin des entrées à cible−2j ; 24h+30min M1 exactes. Ridge .1, résidu×.5 sur origines ayant fermé seulement, BA/Brier et IC blocs mois, deux répliques ; réserve 2022–26 fermée, aucun ordre.
