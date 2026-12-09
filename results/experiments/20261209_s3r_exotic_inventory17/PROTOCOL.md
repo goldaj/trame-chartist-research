@@ -1,0 +1,3 @@
+# H1-766 · INVENTORY17
+
+Sur Census Advance Economic Indicators, qualifier décembre 2016 et les douze mois d'observation de 2017 (13 PDF, horaire et mois d'origine, section désaisonnalisée de table 2), sans confusion avec date de diffusion. Même variables que H1-758/760 : stocks de gros/détail/auto/hors auto, variations, différence de croissance et poids. Pour chaque début de journée aligner à première clôture H1 après la publication éventuelle et stress +1 h, J+1 après minuit. Qualifier présence réelle et mettre à part toute note de méthodologie. Comparaison descriptive seulement ; aucun BTC ni modèle, aucune réserve.
