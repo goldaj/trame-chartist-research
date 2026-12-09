@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 08 h 36 Strasbourg : 158 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **158 grammaires vérifiées**. **1 559 cycles et audits** au total (822 horaires et 737 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN**, et les objectifs 60 %/70 % ne sont pas atteints. Réserve 2022–26 fermée.
+- [H+1 : permutation des médianes](../results/experiments/20261209_s3r_exotic_medianbraid/REPORT.md), coupe dans 8,52 % des fenêtres minute contre seulement trois en 5 min ; 55,692 % avec TRAIN long contre 55,668 % court et CUT 55,714 %. [Couper sur l’inversion de classement en or](../results/experiments/20261209_s3r_exotic_goldrankflip/REPORT.md) : 54,017 % contre 54,250 % CUT sur 9 919 heures strictement appariées.
+- [J+1 : coupe par anagramme](../results/experiments/20261209_s3r_d1_anagramcut/REPORT.md), 53,021 % avec TRAIN 2015–16, 54,013 % à partir de 2013, gain nominal non établi. [Économie de description](../results/experiments/20261209_s3r_d1_codebreak/REPORT.md) à 51,639 %, écart sous TWIN. [Capacité du décodeur](../results/experiments/20261209_s3r_d1_inversionforest/REPORT.md) : 4,27 fois le calcul sans amélioration pour la forêt profonde ; pas une nouvelle grammaire.
+
 ## 9 décembre, 08 h 24 Strasbourg : 155 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **155 grammaires vérifiées**. **1 555 cycles et audits** au total (820 horaires, 735 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN**, et les objectifs 60 %/70 % ne sont pas atteints. Réserve 2022–26 fermée.
