@@ -1491,6 +1491,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [811 INSURANCECLOCK](experiments/20261209_s3r_exotic_insuranceclock/REPORT.md) : le solde BitMEX est annoncé à 13 h 01, pas minuit ; API 403, aucun relevé ni score.
 - [812 GOLDBETA](experiments/20261209_s3r_exotic_goldbeta/REPORT.md) : composante or estimée 54,237 %, once 54,187 %, CUT 54,276 % sur 10 041 h ; aucun gain établi.
 - [813 FORBIDDENWORD](experiments/20261209_s3r_exotic_forbiddenword/REPORT.md) : au moins un mot absent admissible dans 69,41 % des fenêtres ajustées ; 55,572 % sous CUT 55,714 %.
+- [814 MINUTELENGTH](experiments/20261209_s3r_exotic_minutelength/REPORT.md) : 34 608 contre 17 414 heures TRAIN, 8 970 déclenchements minute en plus ; aucun gain sur CUT.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
