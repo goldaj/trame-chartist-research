@@ -1818,3 +1818,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-843 [DIALECTSWAP](experiments/20261209_s3r_d1_dialectswap/REPORT.md) : le dernier token horaire règle le prochain découpage, 53,081 % contre 54,521 % TWIN.
 
 - H1-930 [PUBLICCLOSE](experiments/20261209_s3r_exotic_publicclose/REPORT.md) : dépêche de clôture SPX admissible 67 h avant le fichier Cboe sur une séance ; une mise à jour d’article peut sinon antidater le chiffre. Aucun historique importé.
+
+- D1-844 [DUALAGENDA](experiments/20261209_s3r_d1_dualagenda/REPORT.md) : les calendriers M2/CPI repèrent 17/17 dates qualifiées, six tokens complets inchangés.
