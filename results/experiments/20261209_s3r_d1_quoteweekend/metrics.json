@@ -1,0 +1,148 @@
+{
+  "adjustable": 1706,
+  "changed_vs_cross": {
+    "base": 158,
+    "cross": 0,
+    "halves": 20,
+    "margins": 39,
+    "shift": 33
+  },
+  "coverage": 1826,
+  "eur_sources": {
+    "2016": {
+      "bytes": 33061,
+      "invalid": 6,
+      "query": "https://www.bitstamp.net/api/v2/ohlc/btceur/?step=86400&limit=366&end=1483228799&exclude_current_candle=true",
+      "sha256": "f87675d721c5b414baaeed3682629013b4ece6931ebd16c2ae1972ccafd9b9f4",
+      "valid": 254
+    },
+    "2017": {
+      "bytes": 47971,
+      "invalid": 0,
+      "query": "https://www.bitstamp.net/api/v2/ohlc/btceur/?step=86400&limit=365&end=1514764799&exclude_current_candle=true",
+      "sha256": "5f39142ed83b4f445678e1406fa3e6d995521ed5d3034e65fe8bbade8c3a640a",
+      "valid": 365
+    },
+    "2018": {
+      "bytes": 48207,
+      "invalid": 0,
+      "query": "https://www.bitstamp.net/api/v2/ohlc/btceur/?step=86400&limit=365&end=1546300799&exclude_current_candle=true",
+      "sha256": "c9cf9040f9af965c71fe3ffae3dd4f002df0766105320b4e2fc03bed984aed3d",
+      "valid": 365
+    },
+    "2019": {
+      "bytes": 48193,
+      "invalid": 0,
+      "query": "https://www.bitstamp.net/api/v2/ohlc/btceur/?step=86400&limit=365&end=1577836799&exclude_current_candle=true",
+      "sha256": "03e330eda8b8dbf4062faac4474ba2d959df7a59f4cae62664ab00fbe146ff9d",
+      "valid": 365
+    },
+    "2020": {
+      "bytes": 48622,
+      "invalid": 0,
+      "query": "https://www.bitstamp.net/api/v2/ohlc/btceur/?step=86400&limit=366&end=1609459199&exclude_current_candle=true",
+      "sha256": "400ff6c4896af6a91b3e32e66a9a8754423d55ee62df29acd790f774388cdb2f",
+      "valid": 366
+    },
+    "2021": {
+      "bytes": 49580,
+      "invalid": 0,
+      "query": "https://www.bitstamp.net/api/v2/ohlc/btceur/?step=86400&limit=365&end=1640995199&exclude_current_candle=true",
+      "sha256": "1610dc2787d8859398e6e99e2f7f2f0c59f4f9ff1cd380d2c220079efb0070be",
+      "valid": 365
+    }
+  },
+  "fraction_weekend_larger": 0.17031763417305587,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "ea9b74649e6130562b457be0232452c4515930c780e96553e4d269113f742880",
+  "median_weekday_absolute_normalized": 0.13498614505409628,
+  "median_weekend_absolute_normalized": 0.0688529831101326,
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.02039695169127461,
+          0.009079260763290945
+        ],
+        "delta": -0.005773113269592511,
+        "lower_corrected": -0.023202810197329893
+      },
+      "cross-halves": {
+        "ci95": [
+          -0.00866755339804523,
+          0.0013846049732815695
+        ],
+        "delta": -0.0029674091826772386,
+        "lower_corrected": -0.009751426076347543
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.007171789737079978,
+          0.006576103956239936
+        ],
+        "delta": -0.0004277944511016374,
+        "lower_corrected": -0.008127484837924812
+      },
+      "cross-shift": {
+        "ci95": [
+          -0.005161409435670783,
+          0.006387048893925447
+        ],
+        "delta": 0.0005931198102017143,
+        "lower_corrected": -0.006076835439308511
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5394325116542311,
+        "brier": 0.24782969980324526,
+        "changed_vs_reference": 158
+      },
+      "halves": {
+        "ba": 0.5423999208369084,
+        "brier": 0.2478185615283231,
+        "changed_vs_reference": 158
+      },
+      "margins": {
+        "ba": 0.5398603061053328,
+        "brier": 0.2478035153582422,
+        "changed_vs_reference": 139
+      },
+      "shift": {
+        "ba": 0.5388393918440294,
+        "brier": 0.2478276355843908,
+        "changed_vs_reference": 155
+      }
+    }
+  },
+  "protocol": "d63a5c709cab416ab9813f62844c7f9297c27261",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "repairs_harms": {
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      71,
+      87
+    ],
+    "halves": [
+      74,
+      84
+    ],
+    "margins": [
+      63,
+      76
+    ],
+    "shift": [
+      69,
+      86
+    ]
+  }
+}
