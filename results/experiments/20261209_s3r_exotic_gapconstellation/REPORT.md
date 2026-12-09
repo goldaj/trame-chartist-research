@@ -1,0 +1,7 @@
+# H1-741 · GAPCONSTELLATION — ordre des arrivées de blocs
+
+**Pas de gain.** À H+1, 57,024 % contre 57,121 % pour CUT sur **les mêmes 9 930 heures** (14 mois, 31 époques). Écart −0,097 point, intervalle par mois [−0,314 ; +0,128]. 79 corrections et 89 dégradations ; Brier 0,243823 contre 0,243843, et 0,243819 pour les marges. Avec repli CUT : 55,693 % sur 43 800 origines, contre 55,714 % CUT.
+
+Intercaler les moitiés des douze derniers écarts préserve le nombre d'écarts longs et modifie les champs sur 6 232 heures, mais ne change que 17 décisions face au candidat. Le candidat obtient 57,024 %, le témoin par permutation 57,014 % et les marges seules 57,032 %. Ce sont des différences descriptives, pas un effet directionnel établi. Causalité par dernière arrivée disponible avec une heure de marge, seuil défini par les douze intervalles précédents, séquences contiguës, rejet des lacunes. Un seul observateur, pas une horloge universelle.
+
+[Protocole](PROTOCOL.md), [agrégats et empreintes](metrics.json), [outil](../../../research/token_grammar/gapconstellation_h1_741.py). Source d'arrivées de [H1-393](../20261207_s3r_exotic_arrivalspan/REPORT.md), deux replays identiques octet pour octet, aucune réserve ouverte. Commande : `PYTHONPATH=$PWD/deps:$PWD:$PWD/research/token_grammar OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python research/token_grammar/gapconstellation_h1_741.py --out exotic741/a --cache exotic393/private/tape.csv`.
