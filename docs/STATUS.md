@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 02 h 05 : 746 cycles horaires et 661 quotidiens
+
+- 1 407 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- H+1 : [décomposition de la calibration](../results/experiments/20261209_s3r_exotic_ordercalparts/REPORT.md), léger gain de Brier attribuable au déplacement uniforme, pas au rang ; [volume-minute par rang de clôture](../results/experiments/20261209_s3r_exotic_volumeplacement/REPORT.md) 55,623 % ; [bulletins NHC](../results/experiments/20261209_s3r_exotic_stormdispatch/REPORT.md), deux vérifications, aucun fit.
+- J+1 : [rotation ETH/BTC × USDC/USDT](../results/experiments/20261209_s3r_d1_pegrotation/REPORT.md) 53,811 % contre TWIN apparié 55,552 % ; [choix du ponctuateur](../results/experiments/20261209_s3r_d1_symbolscoreswitch/REPORT.md) 52,385 % ; [frontières du week-end UTC](../results/experiments/20261209_s3r_d1_weekseam/REPORT.md) 53,758 %.
+
 ## 9 décembre, 01 h 45 : 742 cycles horaires et 657 quotidiens
 
 - 1 399 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
