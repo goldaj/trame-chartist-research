@@ -1458,6 +1458,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [794 SWAPCLOCKJP](experiments/20261209_s3r_exotic_swapclockjp/REPORT.md) : neuf tirages Japon recoupés 9/9, résultat prévu vers 02:45 UTC, pas de capture de diffusion ni de score.
 - [795 SPARSECLAUSE](experiments/20261209_s3r_exotic_sparseclause/REPORT.md) : au moins une clause ignorée dans 22,19 % des cas, 55,634 % contre CUT 55,714 %.
 - [796 EURHOUR](experiments/20261209_s3r_exotic_eurhour/REPORT.md) : 168 heures BTC/USD et BTC/EUR, 38 signes strictement opposés sur 167 rendements et six ouvertures USD divergentes du cache ; aucun fit.
+- [797 EURHOURPANEL](experiments/20261209_s3r_exotic_eurhourpanel/REPORT.md) : sur cinq autres semaines, contradictions EUR/USD 9,58 % le week-end contre 10,25 % en semaine ; 840 clôtures USD recoupées, aucun fit.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
