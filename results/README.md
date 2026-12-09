@@ -1824,3 +1824,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - H1-931 [FLOWVETO](experiments/20261209_s3r_exotic_flowveto/REPORT.md) : contradiction prix/volume robuste à sa principale bougie, 7 342 fermetures et 55,750 % contre CUT 55,714 %, écart non établi.
 
 - D1-845 [WORLDCOPULA](experiments/20261209_s3r_d1_worldcopula/REPORT.md) : couplage de BTC/ETH/PAXG sans gain de perte ni d’exactitude sur 274 tokens entiers.
+
+- H1-932 [GROUNDCLOCK](experiments/20261209_s3r_exotic_groundclock/REPORT.md) : IPC 8/8, M2 2/9 à l’heure Fed ou 7/9 à minuit UTC ; 143 tokens exacts inchangés.
