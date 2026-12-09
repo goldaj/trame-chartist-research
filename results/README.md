@@ -682,6 +682,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [692 TICCOMPOSITION15](experiments/20261209_s3r_d1_ticcomposition15/REPORT.md) : 12 premières éditions, signe du privé bascule à la révision de février, 22 éditions pré-2017 qualifiées au total.
 - [693 TICCOMPOSITION17](experiments/20261209_s3r_d1_ticcomposition17/REPORT.md) : 12 premières éditions ; le solde de mars bascule de −0,7 à +9,3 Md$ à la première révision. Aucun fit.
 - [694 TICRELEASE](experiments/20261209_s3r_d1_ticrelease/REPORT.md) : composition 54,444 % global contre TWIN 54,521 %, report prudent 54,580 % pour une seule décision.
+- [695 BINDINGORDER](experiments/20261209_s3r_d1_bindingorder/REPORT.md) : le parenthésage par amplitude change le signe de racine dans 41,32 % des fenêtres vs arbre fixe ; 54,173 %, sous TWIN.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
