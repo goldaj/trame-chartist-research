@@ -1,0 +1,8 @@
+# D1-833 · ORBITKEY
+Les mots « corps » et « mèche » partagent-ils les mêmes signes dans le même ordre circulaire, mais avec un seul décalage non nul possible ? Le premier préfixe de quatre à huit bougies qui le prouve ferme le token. Le témoin sans ordre ne garde que les histogrammes ; le témoin direct exige les mêmes signes aux mêmes places. [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/orbitkey_d1_833.py) · [Agrégats](metrics.json) · [Contraste secondaire TRAIN court](short_contrasts.json).
+
+- **M1, TRAIN long (principal) : 53,043 %**, contre **54,521 % TWIN**, 769 fermetures sur 1 826 jours ; −1,477 point (IC mois −2,929 à +0,116). Le témoin histogrammes donne 53,221 % et l’alignement direct 54,597 %.
+- **TRAIN court : 55,394 %**, +0,873 point par rapport à TWIN (IC −0,639 à +2,462). La version courte bat la longue sur ces mêmes dates (écart +2,351 points, IC [+0,596 ; +4,070]), mais ce n’est pas une amélioration établie sur TWIN. Le sens de l’écart entre durées invite à tester en chronologie stricte si la relation a changé, sans sélectionner la durée sur ce lot.
+- M5 longue : 53,630 %. Sur 624 dates où M1 et M5 ferment, M1 courte 56,168 %, M1 longue 52,096 %, M5 longue 52,144 % et TWIN 53,449 %. Cette coupe n’est pas un nouveau test indépendant.
+
+Même cible et TWIN en l’absence de fermeture, normalisation des valeurs entre résolutions, et traitement des témoins sur les mêmes jours. Les deux taux marginaux identiques sous une rotation ne créent pas deux sources d’information. Deux replays identiques octet pour octet ; le fichier secondaire reprend le même bootstrap mensuel avec `full_short` en candidat, sur le même replay. Aucune prévision individuelle publiée, réserve 2022–26 intacte.
