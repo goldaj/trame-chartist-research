@@ -1382,6 +1382,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [746 ORDERCALPARTS](experiments/20261209_s3r_exotic_ordercalparts/REPORT.md) : le gain Brier de 743 vient du niveau ; forme centrée seule dégrade le Brier, aucune direction ne bat CUT.
 - [747 SUFFIXINHERIT](experiments/20261209_s3r_exotic_suffixinherit/REPORT.md) : héritage du suffixe 55,183 %, feuille plate 55,648 %, CUT 55,714 % ; 58,47 % des feuilles non vues.
 - [748 QUITSCALENDAR](experiments/20261209_s3r_exotic_quitscalendar/REPORT.md) : 12 en-têtes JOLTS vérifiés, 10 éditions disponibles avant 2017 ; délai de 36 à 46 jours, pas de fit.
+- [749 ACCENTLAG](experiments/20261209_s3r_exotic_accentlag/REPORT.md) : interaction dirigée volume/prix 55,468 % contre CUT 55,714 % ; déficit apparié.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
