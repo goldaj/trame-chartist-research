@@ -1,0 +1,288 @@
+{
+  "analyses": {
+    "matched": {
+      "fit": {
+        "long": {
+          "conditional": {
+            "n": 677,
+            "paired_month": {
+              "cross-base": {
+                "ci95": [
+                  -0.020939808074410142,
+                  0.018328573191266986
+                ],
+                "delta": -0.0008857747223691703,
+                "lower_corrected": -0.020939808074410142
+              },
+              "cross-minute": {
+                "ci95": [
+                  -0.00801228111036656,
+                  0.06460110626737584
+                ],
+                "delta": 0.02622950819672132,
+                "lower_corrected": -0.00801228111036656
+              }
+            },
+            "scores": {
+              "base": {
+                "ba": 0.5446236559139785,
+                "brier": 0.24612603282456336,
+                "changed_vs_reference": 0
+              },
+              "cross": {
+                "ba": 0.5437378811916094,
+                "brier": 0.24610078627733378,
+                "changed_vs_reference": 44
+              },
+              "minute": {
+                "ba": 0.517508372994888,
+                "brier": 0.24610228747759616,
+                "changed_vs_reference": 98
+              }
+            }
+          },
+          "m5_degrades": 41,
+          "m5_repairs": 57,
+          "pooled": {
+            "n": 1826,
+            "paired_month": {
+              "cross-base": {
+                "ci95": [
+                  -0.007522936383602708,
+                  0.006730013632557054
+                ],
+                "delta": -0.0002534184336567824,
+                "lower_corrected": -0.007522936383602708
+              },
+              "cross-minute": {
+                "ci95": [
+                  -0.003149186545662058,
+                  0.023607597272656357
+                ],
+                "delta": 0.009489916963226652,
+                "lower_corrected": -0.003149186545662058
+              }
+            },
+            "scores": {
+              "base": {
+                "ba": 0.5452056249238236,
+                "brier": 0.247735827253692,
+                "changed_vs_reference": 0
+              },
+              "cross": {
+                "ba": 0.5449522064901668,
+                "brier": 0.2477264669511321,
+                "changed_vs_reference": 44
+              },
+              "minute": {
+                "ba": 0.5354622895269402,
+                "brier": 0.24772702352976164,
+                "changed_vs_reference": 98
+              }
+            }
+          }
+        },
+        "short": {
+          "conditional": {
+            "n": 677,
+            "paired_month": {
+              "cross-base": {
+                "ci95": [
+                  -0.04546476654767613,
+                  0.006467221524520636
+                ],
+                "delta": -0.02055790586991013,
+                "lower_corrected": -0.04546476654767613
+              },
+              "cross-minute": {
+                "ci95": [
+                  -0.016343066052407602,
+                  0.04702112280742686
+                ],
+                "delta": 0.01426493918561611,
+                "lower_corrected": -0.016343066052407602
+              }
+            },
+            "scores": {
+              "base": {
+                "ba": 0.5446236559139785,
+                "brier": 0.24612603282456336,
+                "changed_vs_reference": 0
+              },
+              "cross": {
+                "ba": 0.5240657500440684,
+                "brier": 0.2470293410920223,
+                "changed_vs_reference": 88
+              },
+              "minute": {
+                "ba": 0.5098008108584523,
+                "brier": 0.2478056498766799,
+                "changed_vs_reference": 140
+              }
+            }
+          },
+          "m5_degrades": 63,
+          "m5_repairs": 69,
+          "pooled": {
+            "n": 1826,
+            "paired_month": {
+              "cross-base": {
+                "ci95": [
+                  -0.01664587435586011,
+                  0.0026027907795009926
+                ],
+                "delta": -0.007370856156076799,
+                "lower_corrected": -0.01664587435586011
+              },
+              "cross-minute": {
+                "ci95": [
+                  -0.0068551195047592915,
+                  0.01693214402581702
+                ],
+                "delta": 0.004825811029494198,
+                "lower_corrected": -0.0068551195047592915
+              }
+            },
+            "scores": {
+              "base": {
+                "ba": 0.5452056249238236,
+                "brier": 0.247735827253692,
+                "changed_vs_reference": 0
+              },
+              "cross": {
+                "ba": 0.5378347687677468,
+                "brier": 0.24807073398812227,
+                "changed_vs_reference": 88
+              },
+              "minute": {
+                "ba": 0.5330089577382526,
+                "brier": 0.2483585549340222,
+                "changed_vs_reference": 140
+              }
+            }
+          }
+        }
+      },
+      "n": 677,
+      "train": {
+        "long": 557,
+        "short": 280
+      }
+    },
+    "same_time": {
+      "fit": {
+        "long": {
+          "conditional": {
+            "n": 154,
+            "paired_month": {
+              "cross-base": {
+                "ci95": [
+                  -0.0784035335445653,
+                  0.06997619655370146
+                ],
+                "delta": -0.006222990492653402,
+                "lower_corrected": -0.0784035335445653
+              },
+              "cross-minute": {
+                "ci95": [
+                  -0.049045892469117225,
+                  0.0584415584415583
+                ],
+                "delta": 0.0020743301642177636,
+                "lower_corrected": -0.049045892469117225
+              }
+            },
+            "scores": {
+              "base": {
+                "ba": 0.5513396715643907,
+                "brier": 0.24257926956438,
+                "changed_vs_reference": 0
+              },
+              "cross": {
+                "ba": 0.5451166810717373,
+                "brier": 0.24160881668086465,
+                "changed_vs_reference": 30
+              },
+              "minute": {
+                "ba": 0.5430423509075195,
+                "brier": 0.24072028958256356,
+                "changed_vs_reference": 42
+              }
+            }
+          },
+          "m5_degrades": 9,
+          "m5_repairs": 9,
+          "pooled": {
+            "n": 1826,
+            "paired_month": {
+              "cross-base": {
+                "ci95": [
+                  -0.005802358952046604,
+                  0.00537286377706351
+                ],
+                "delta": -0.0002534184336567824,
+                "lower_corrected": -0.005802358952046604
+              },
+              "cross-minute": {
+                "ci95": [
+                  -0.004332263237050124,
+                  0.004856582337242364
+                ],
+                "delta": 0.00008447281121903849,
+                "lower_corrected": -0.004332263237050124
+              }
+            },
+            "scores": {
+              "base": {
+                "ba": 0.5452056249238236,
+                "brier": 0.247735827253692,
+                "changed_vs_reference": 0
+              },
+              "cross": {
+                "ba": 0.5449522064901668,
+                "brier": 0.24765398182978107,
+                "changed_vs_reference": 30
+              },
+              "minute": {
+                "ba": 0.5448677336789478,
+                "brier": 0.24757904580944243,
+                "changed_vs_reference": 42
+              }
+            }
+          }
+        }
+      },
+      "n": 154,
+      "train": {
+        "long": 133,
+        "short": 59
+      }
+    }
+  },
+  "counts": {
+    "both": 677,
+    "m1_only": 381,
+    "m5_only": 370,
+    "same": 154
+  },
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "f1b317ffcf5b48ac4ef183491d9ab6a50bcc2633197f44dcf6dbaeb5026f863d",
+  "minute_pins": {
+    "BTCUSD_bitstamp_1min_2012.csv.gz": "82463536224f4f9e68bc7ea9146806bba74f8ec88c8870bdf8a3909407bf3471",
+    "BTCUSD_bitstamp_1min_2013.csv.gz": "432471ba212041fedae0edeceffc18b71eb3cdfd60b2a75a59dd92a2de2e3b60",
+    "BTCUSD_bitstamp_1min_2014.csv.gz": "73050e76f337b5dcb6f9580cc02be81847198a2e34a22e94128cbe42ffcbf6e0",
+    "BTCUSD_bitstamp_1min_2015.csv.gz": "e5b3cc33ea278777052e7ca405eb7d937571df40dd48fe9fd2ae46e69699b8c3",
+    "BTCUSD_bitstamp_1min_2016.csv.gz": "c8cd9b559355101b5c7d17d55e6334c9c243c022efadb692356f4fb2693d7335",
+    "BTCUSD_bitstamp_1min_2017.csv.gz": "4c215e549bc5898ef52f299332baf65753384ffa19bd0163ec3b8a3eb3927c5e",
+    "BTCUSD_bitstamp_1min_2018.csv.gz": "5d545a64fe6358f7fad25c60086f91753318c8cff5c213f6dee929efc8eec822",
+    "BTCUSD_bitstamp_1min_2019.csv.gz": "0398e6c1e3989710b5354a32f1da76c6db47cc965e6c0d34a40578f799665e8c",
+    "BTCUSD_bitstamp_1min_2020.csv.gz": "cf00dea50649de3d314e5884b86a36a9744ad8272f0825db0aa7f13389b5c532",
+    "BTCUSD_bitstamp_1min_2021.csv.gz": "3e0a3d9f13ac913e0de20cc0d67e2104c434bb202e045a2638a59395928a2e70"
+  },
+  "n_long": 1433,
+  "n_short": 705,
+  "parent_protocol": "6568f3f6ba4a2fa1d4dc4506cb3a736d3d1b2d75",
+  "protocol": "1815da04b18cc189f7cde00397511defac5b5ca5",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b"
+}
