@@ -1,0 +1,258 @@
+{
+  "cutoff_log_range": 0.012479894691328042,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "707936f489daf142ea96fee82ecae8aef3ef873906f922f4d53bdee61706862b",
+  "internal": [
+    {
+      "brier": [
+        0.2500194628869954,
+        0.25000477629966994
+      ],
+      "n": 3490
+    },
+    {
+      "brier": [
+        0.24931502007621698,
+        0.24930120465852074
+      ],
+      "n": 815
+    }
+  ],
+  "internal_global": {
+    "brier": [
+      0.2498861014721794,
+      0.24987157981011454
+    ],
+    "n": 4305
+  },
+  "matched": {
+    "n": 18454,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.001415466587779171,
+          0.00039954691214903737
+        ],
+        "delta": -0.0005279831045407191,
+        "lower_corrected": -0.0015595982565739213
+      },
+      "cross-equal": {
+        "ci95": [
+          -0.0011317975256881386,
+          0.00045250275836782863
+        ],
+        "delta": -0.00035816342746142205,
+        "lower_corrected": -0.00126655471800066
+      },
+      "cross-moment": {
+        "ci95": [
+          0,
+          0
+        ],
+        "delta": 0,
+        "lower_corrected": 0
+      },
+      "cross-old_state": {
+        "ci95": [
+          0,
+          0
+        ],
+        "delta": 0,
+        "lower_corrected": 0
+      },
+      "cross-seam": {
+        "ci95": [
+          -0.0018865061913175634,
+          0.0006362776605725233
+        ],
+        "delta": -0.0006164426068731022,
+        "lower_corrected": -0.002178055775325462
+      },
+      "cross-universal": {
+        "ci95": [
+          0,
+          0
+        ],
+        "delta": 0,
+        "lower_corrected": 0
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5575954577467769,
+        "brier": 0.24557341276839398,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5570674746422362,
+        "brier": 0.24557426273201496,
+        "changed_vs_reference": 80
+      },
+      "equal": {
+        "ba": 0.5574256380696976,
+        "brier": 0.24557862502181513,
+        "changed_vs_reference": 39
+      },
+      "moment": {
+        "ba": 0.5570674746422362,
+        "brier": 0.24557426273201496,
+        "changed_vs_reference": 80
+      },
+      "old_state": {
+        "ba": 0.5570674746422362,
+        "brier": 0.24557426273201496,
+        "changed_vs_reference": 80
+      },
+      "seam": {
+        "ba": 0.5576839172491093,
+        "brier": 0.24558391096239168,
+        "changed_vs_reference": 58
+      },
+      "universal": {
+        "ba": 0.5570674746422362,
+        "brier": 0.24557426273201496,
+        "changed_vs_reference": 80
+      }
+    }
+  },
+  "minute_pins": {
+    "BTCUSD_bitstamp_1min_2012.csv.gz": "82463536224f4f9e68bc7ea9146806bba74f8ec88c8870bdf8a3909407bf3471",
+    "BTCUSD_bitstamp_1min_2013.csv.gz": "432471ba212041fedae0edeceffc18b71eb3cdfd60b2a75a59dd92a2de2e3b60",
+    "BTCUSD_bitstamp_1min_2014.csv.gz": "73050e76f337b5dcb6f9580cc02be81847198a2e34a22e94128cbe42ffcbf6e0",
+    "BTCUSD_bitstamp_1min_2015.csv.gz": "e5b3cc33ea278777052e7ca405eb7d937571df40dd48fe9fd2ae46e69699b8c3",
+    "BTCUSD_bitstamp_1min_2016.csv.gz": "c8cd9b559355101b5c7d17d55e6334c9c243c022efadb692356f4fb2693d7335",
+    "BTCUSD_bitstamp_1min_2017.csv.gz": "4c215e549bc5898ef52f299332baf65753384ffa19bd0163ec3b8a3eb3927c5e",
+    "BTCUSD_bitstamp_1min_2018.csv.gz": "5d545a64fe6358f7fad25c60086f91753318c8cff5c213f6dee929efc8eec822",
+    "BTCUSD_bitstamp_1min_2019.csv.gz": "0398e6c1e3989710b5354a32f1da76c6db47cc965e6c0d34a40578f799665e8c",
+    "BTCUSD_bitstamp_1min_2020.csv.gz": "cf00dea50649de3d314e5884b86a36a9744ad8272f0825db0aa7f13389b5c532",
+    "BTCUSD_bitstamp_1min_2021.csv.gz": "3e0a3d9f13ac913e0de20cc0d67e2104c434bb202e045a2638a59395928a2e70"
+  },
+  "monitor_choices": [
+    0,
+    18454
+  ],
+  "n_full": 7806,
+  "n_internal": 4305,
+  "n_monitor": 18454,
+  "n_train": 3495,
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0005911312903109977,
+          0.0001686058610831123
+        ],
+        "delta": -0.0002221136333349083,
+        "lower_corrected": -0.0006687234523391428
+      },
+      "cross-equal": {
+        "ci95": [
+          -0.0004806558982953735,
+          0.0001897288228973809
+        ],
+        "delta": -0.00015037976673737408,
+        "lower_corrected": -0.0005368561235526019
+      },
+      "cross-moment": {
+        "ci95": [
+          0,
+          0
+        ],
+        "delta": 0,
+        "lower_corrected": 0
+      },
+      "cross-old_state": {
+        "ci95": [
+          0,
+          0
+        ],
+        "delta": 0,
+        "lower_corrected": 0
+      },
+      "cross-seam": {
+        "ci95": [
+          -0.0007950636393263932,
+          0.0002698899265761941
+        ],
+        "delta": -0.00025888669510631956,
+        "lower_corrected": -0.0009158030043528183
+      },
+      "cross-universal": {
+        "ci95": [
+          0,
+          0
+        ],
+        "delta": 0,
+        "lower_corrected": 0
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5569206108282876,
+        "brier": 0.24564235328256023,
+        "changed_vs_reference": 80
+      },
+      "equal": {
+        "ba": 0.557070990595025,
+        "brier": 0.24564419122082443,
+        "changed_vs_reference": 39
+      },
+      "moment": {
+        "ba": 0.5569206108282876,
+        "brier": 0.24564235328256023,
+        "changed_vs_reference": 80
+      },
+      "old_state": {
+        "ba": 0.5569206108282876,
+        "brier": 0.24564235328256023,
+        "changed_vs_reference": 80
+      },
+      "seam": {
+        "ba": 0.5571794975233939,
+        "brier": 0.24564641831551393,
+        "changed_vs_reference": 58
+      },
+      "universal": {
+        "ba": 0.5569206108282876,
+        "brier": 0.24564235328256023,
+        "changed_vs_reference": 80
+      }
+    }
+  },
+  "protocol": "976e1c0fa4a7a8cf90c746daf9cdeccdf4adaf8a",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "repairs": {
+    "base": {
+      "changes": 80,
+      "degrades": 45,
+      "repairs": 35
+    },
+    "equal": {
+      "changes": 55,
+      "degrades": 31,
+      "repairs": 24
+    },
+    "old_state": {
+      "changes": 0,
+      "degrades": 0,
+      "repairs": 0
+    },
+    "universal": {
+      "changes": 0,
+      "degrades": 0,
+      "repairs": 0
+    }
+  },
+  "route": [
+    1,
+    1
+  ],
+  "route_vs_lag": 0,
+  "universal": 1
+}
