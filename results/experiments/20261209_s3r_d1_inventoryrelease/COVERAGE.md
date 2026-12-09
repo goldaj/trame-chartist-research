@@ -1,0 +1,3 @@
+# D1-685 — cible retardée au bord de la réserve
+
+La dernière annonce de mesure, 29 décembre 2021, a une cible principale du 31 décembre 2021 ; la version retardée aurait une cible au 1er janvier 2022 qui n'appartient pas à TWIN avant réserve. Le test retardé s'arrête sur ce contrôle et n'ouvre pas cette cible. Correction uniquement de la jointure : 57 cas principaux et 56 au décalage. Tous les bras d'un même horaire conservent le même support. Aucun seuil, transformation ou règle de décision n'est modifié.
