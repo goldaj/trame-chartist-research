@@ -1,4 +1,4 @@
-# Registre · 204 grammaires distinctes vérifiées au sens retenu
+# Registre · 205 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -238,3 +238,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - H1-863 [UNSEENQUARTERS](../../results/experiments/20261209_s3r_exotic_unseenquarters/REPORT.md) · Les corps couvrent des quarts de plage dont au moins deux ne reçoivent aucune clôture.
 - D1-778 [AUCTIONREVERSAL](../../results/experiments/20261209_s3r_d1_auctionreversal/REPORT.md) · Deux clôtures centrales masquent un basculement de la majorité de volume entre zones externes.
 - H1-864 [TRIANGLEECHO](../../results/experiments/20261209_s3r_exotic_triangleecho/REPORT.md) · Retour en bande d’un écart direct/synthétique à trois marchés après ouverture et éventuelle réouverture sur saut de signe.
+- D1-780 [DICTIONPATCH](../../results/experiments/20261209_s3r_d1_dictionpatch/REPORT.md) · Première divergence confiante entre prédicteurs figés à un et deux signes, puis lecture du token de désaccord.
