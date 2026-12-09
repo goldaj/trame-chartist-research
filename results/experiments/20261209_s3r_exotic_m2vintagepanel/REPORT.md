@@ -1,5 +1,7 @@
 # H1-908 · M2VINTAGEPANEL
 
+> Addendum du 9 décembre : [D1-826](../20261209_s3r_d1_m2seamrepair/REPORT.md) vérifie que le format hebdomadaire du 11 février 2021 contenait déjà la mesure mensuelle de janvier. Le périmètre et les résultats de ce rapport restent ceux du panel initial.
+
 **Onze éditions mensuelles d’origine de H.6 vérifiées, de février à décembre 2021.** Elles couvrent les mois mesurés janvier à novembre, avec le mois précédent et l’avant-dernier mois lus dans la même édition. Le calcul utilise les niveaux M2 désaisonnalisés, pas M1 ni une série révisée téléchargée aujourd’hui. [Archives et cadence de la Fed](https://www.federalreserve.gov/releases/h6/) · [fiche technique du passage à la publication mensuelle](https://www.federalreserve.gov/releases/h6/h6_technical_qa.htm).
 
 Quatre éditions donnent une heure explicite dans l’en-tête, donc première origine admissible une heure plus tard : février et novembre **19 h UTC**, mars et août **18 h UTC**. Pour les sept autres, le test ne suppose pas que l’heure « généralement 13 h Eastern » a été respectée et attend minuit UTC le lendemain de la date imprimée. Aucun de ces délais ne prouve l’heure de première réception machine. L’écart entre fin du mois observé et publication est de 22 à 28 jours : joindre sur le mois lui-même introduirait de l’information future.
