@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 05 h 25 : 786 cycles horaires et 701 quotidiens
+
+- 1 487 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [TIC J+1 sur 30 autres annonces](../results/experiments/20261209_s3r_d1_tictransport/REPORT.md) : 54,402 % global, TWIN 54,521 % ; aucun gain aux deux délais.
+- Témoins négatifs [H+1](../results/experiments/20261209_s3r_exotic_hashplacebo/REPORT.md) : 3/8 bits arbitraires de hashes dépassent CUT en brut jusqu'à +0,177 point sur support, aucun gain établi ; [J+1](../results/experiments/20261209_s3r_d1_residualplacebo/REPORT.md), trois décalages de réponses dépassent le Ridge naturel, aucun TWIN en direction.
+- H+1 : [relais corps/mèches](../results/experiments/20261209_s3r_exotic_relaybracket/REPORT.md) 55,665 % ; [taille×flux Binance](../results/experiments/20261209_s3r_exotic_ticketflow/REPORT.md) 55,925 % contre CUT 56,154 % à support égal ; [minutes plates](../results/experiments/20261209_s3r_exotic_stillnessclass/REPORT.md) 55,606 %, 6 différences au témoin. J+1 : [augmentation miroir](../results/experiments/20261209_s3r_d1_reflectmix/REPORT.md) 51,750 %, [annulations multi-échelle](../results/experiments/20261209_s3r_d1_cancelpyramid/REPORT.md) 54,173 %.
+
 ## 9 décembre, 05 h 05 : 782 cycles horaires et 697 quotidiens
 
 - 1 479 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
