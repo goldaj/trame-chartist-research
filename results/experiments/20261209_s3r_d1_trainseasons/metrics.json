@@ -1,0 +1,220 @@
+{
+  "draws": 32,
+  "grammar_sha256": {
+    "rangeswap": "3499c99b60684f33e034085b45af0a59db556f591f35361d2def334262d3d6d3",
+    "returnload": "23da24a8673c5cf48ed5fc7fe35e439cb63ee37efac43cfbc1f9bcf2e650e46e"
+  },
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "a520d0ed7b23e6cfc94f0b74127b60cffbb7206826d2820e7e1f3aac6ae215d9",
+  "minute_pins": {
+    "BTCUSD_bitstamp_1min_2012.csv.gz": "82463536224f4f9e68bc7ea9146806bba74f8ec88c8870bdf8a3909407bf3471",
+    "BTCUSD_bitstamp_1min_2013.csv.gz": "432471ba212041fedae0edeceffc18b71eb3cdfd60b2a75a59dd92a2de2e3b60",
+    "BTCUSD_bitstamp_1min_2014.csv.gz": "73050e76f337b5dcb6f9580cc02be81847198a2e34a22e94128cbe42ffcbf6e0",
+    "BTCUSD_bitstamp_1min_2015.csv.gz": "e5b3cc33ea278777052e7ca405eb7d937571df40dd48fe9fd2ae46e69699b8c3",
+    "BTCUSD_bitstamp_1min_2016.csv.gz": "c8cd9b559355101b5c7d17d55e6334c9c243c022efadb692356f4fb2693d7335",
+    "BTCUSD_bitstamp_1min_2017.csv.gz": "4c215e549bc5898ef52f299332baf65753384ffa19bd0163ec3b8a3eb3927c5e",
+    "BTCUSD_bitstamp_1min_2018.csv.gz": "5d545a64fe6358f7fad25c60086f91753318c8cff5c213f6dee929efc8eec822",
+    "BTCUSD_bitstamp_1min_2019.csv.gz": "0398e6c1e3989710b5354a32f1da76c6db47cc965e6c0d34a40578f799665e8c",
+    "BTCUSD_bitstamp_1min_2020.csv.gz": "cf00dea50649de3d314e5884b86a36a9744ad8272f0825db0aa7f13389b5c532",
+    "BTCUSD_bitstamp_1min_2021.csv.gz": "3e0a3d9f13ac913e0de20cc0d67e2104c434bb202e045a2638a59395928a2e70"
+  },
+  "panels": {
+    "rangeswap": {
+      "matched_per_month": [
+        46,
+        44,
+        52,
+        56,
+        60,
+        56,
+        56,
+        58,
+        52,
+        56,
+        54,
+        40
+      ],
+      "n_closed": 1622,
+      "n_matched": 630,
+      "n_old": 653,
+      "n_recent": 669,
+      "results": {
+        "n": 1826,
+        "paired_month": {
+          "cross-all_long": {
+            "ci95": [
+              0.003168386129666512,
+              0.011506417254271576
+            ],
+            "delta": 0.007119247854089017,
+            "lower_corrected": 0.0025360139232151967
+          },
+          "cross-all_recent": {
+            "ci95": [
+              -0.004891650979151618,
+              0.03789092418105916
+            ],
+            "delta": 0.016772680044746413,
+            "lower_corrected": -0.007583884460831772
+          },
+          "cross-base": {
+            "ci95": [
+              -0.010155478498765722,
+              0.00607900999135844
+            ],
+            "delta": -0.001946494921373887,
+            "lower_corrected": -0.011437500790183203
+          },
+          "cross-old": {
+            "ci95": [
+              -0.0019900868803009258,
+              0.038092193890638705
+            ],
+            "delta": 0.018562900265365334,
+            "lower_corrected": -0.005097934848651845
+          },
+          "cross-recent": {
+            "ci95": [
+              -0.004181672451653703,
+              0.03822410179711764
+            ],
+            "delta": 0.0172813270437292,
+            "lower_corrected": -0.0070753512044492255
+          }
+        },
+        "scores": {
+          "all_long": {
+            "ba": 0.5361398821483607,
+            "brier": 0.2477560787158636,
+            "changed_vs_reference": 67
+          },
+          "all_recent": {
+            "ba": 0.5264864499577033,
+            "brier": 0.24814168485256455,
+            "changed_vs_reference": 332
+          },
+          "base": {
+            "ba": 0.5452056249238236,
+            "brier": 0.247735827253692,
+            "changed_vs_reference": 0
+          },
+          "cross": {
+            "ba": 0.5432591300024497,
+            "brier": 0.24775187596667766,
+            "changed_vs_reference": 48
+          },
+          "old": {
+            "ba": 0.5246962297370844,
+            "brier": 0.24793397445373916,
+            "changed_vs_reference": 341
+          },
+          "recent": {
+            "ba": 0.5259778029587205,
+            "brier": 0.24814621962020733,
+            "changed_vs_reference": 333
+          }
+        }
+      }
+    },
+    "returnload": {
+      "matched_per_month": [
+        30,
+        30,
+        40,
+        30,
+        34,
+        30,
+        34,
+        34,
+        40,
+        30,
+        28,
+        24
+      ],
+      "n_closed": 635,
+      "n_matched": 384,
+      "n_old": 415,
+      "n_recent": 448,
+      "results": {
+        "n": 1826,
+        "paired_month": {
+          "cross-all_long": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "delta": 0.0,
+            "lower_corrected": 0.0
+          },
+          "cross-all_recent": {
+            "ci95": [
+              -0.004668886540425648,
+              0.012766627330185439
+            ],
+            "delta": 0.0038139474265357354,
+            "lower_corrected": -0.006064319604520777
+          },
+          "cross-base": {
+            "ci95": [
+              -0.003547968146910771,
+              0.008397643273087368
+            ],
+            "delta": 0.0020327778642618144,
+            "lower_corrected": -0.00424796772832395
+          },
+          "cross-old": {
+            "ci95": [
+              -0.0009773206250803578,
+              0.016682574987633102
+            ],
+            "delta": 0.007710557532621509,
+            "lower_corrected": -0.002385808155715975
+          },
+          "cross-recent": {
+            "ci95": [
+              -0.003433747926609243,
+              0.011849546072287642
+            ],
+            "delta": 0.003898420237754774,
+            "lower_corrected": -0.004617016015814746
+          }
+        },
+        "scores": {
+          "all_long": {
+            "ba": 0.5472384027880854,
+            "brier": 0.24768815705272276,
+            "changed_vs_reference": 29
+          },
+          "all_recent": {
+            "ba": 0.5434244553615497,
+            "brier": 0.2476819490112411,
+            "changed_vs_reference": 42
+          },
+          "base": {
+            "ba": 0.5452056249238236,
+            "brier": 0.247735827253692,
+            "changed_vs_reference": 0
+          },
+          "cross": {
+            "ba": 0.5472384027880854,
+            "brier": 0.24768405038271168,
+            "changed_vs_reference": 29
+          },
+          "old": {
+            "ba": 0.5395278452554639,
+            "brier": 0.24774343824136116,
+            "changed_vs_reference": 76
+          },
+          "recent": {
+            "ba": 0.5433399825503307,
+            "brier": 0.24768202487008165,
+            "changed_vs_reference": 34
+          }
+        }
+      }
+    }
+  },
+  "protocol": "cac985484f58cd61aae203e557a99bec2242b671",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "seed": 20261209
+}
