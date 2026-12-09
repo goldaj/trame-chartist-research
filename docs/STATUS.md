@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 14 h 34 Strasbourg : 240 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **240 grammaires**, **1 703 cycles et audits** (894 horaires, 809 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : MINUTEGAPFORK](../results/experiments/20261209_s3r_exotic_minutegapfork/REPORT.md), la discordance de 2015 se retrouve entre résolutions Coinbase natives ; inactivité bornée, 62 fenêtres communes contre 3 strictes. [TEMPOSTRETCH](../results/experiments/20261209_s3r_exotic_tempostretch/REPORT.md), motif proportionnel au changement de tempo, M1 trop rare en TRAIN pour être ajusté, M5 long 55,707 %.
+- [J+1 : JOINTTIGHTEN](../results/experiments/20261209_s3r_d1_jointtighten/REPORT.md), baisse de l’entropie jointe quand les marginales montent, dégradation en TRAIN long. [GOLDSTRAIGHTEN](../results/experiments/20261209_s3r_d1_goldstraighten/REPORT.md), la lecture la plus droite passe d’USDT à PAXG, 54,173 % sans gain établi.
+
 ## 9 décembre, 14 h 24 Strasbourg : 237 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **237 grammaires**, **1 699 cycles et audits** (892 horaires, 807 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
