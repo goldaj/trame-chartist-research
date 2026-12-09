@@ -757,6 +757,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [767 RETURNLOAD](experiments/20261209_s3r_d1_returnload/REPORT.md) : 54,724 % nominal contre TWIN 54,521 %, intervalle incluant zéro.
 - [768 LINECERT](experiments/20261209_s3r_d1_linecert/REPORT.md) : le certificat à trois bougies perd 2,162 points par rapport aux mêmes coupes avec horloge seule.
 - [769 TRAINSEASONS](experiments/20261209_s3r_d1_trainseasons/REPORT.md) : mêler les époques gagne 0,390 point nominal sur RETURNLOAD à taille et saison fixes, sans gain établi.
+- [770 FIXINGVOTE](experiments/20261209_s3r_d1_fixingvote/REPORT.md) : le proxy à 16 h Londres atteint 53,909 % contre TWIN 55,062 % à support égal.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
