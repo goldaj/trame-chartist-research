@@ -780,6 +780,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [790 SYNCWORD](experiments/20261209_s3r_d1_syncword/REPORT.md) : 1 560 convergences d’automate M1, 53,222 % face à TWIN 54,521 %.
 - [791 ETHRELAY](experiments/20261209_s3r_d1_ethrelay/REPORT.md) : 45 relais BTC/USDT–ETH/BTC, 14 décisions modifiées et même score que TWIN.
 - [792 VARIATIONBANK](experiments/20261209_s3r_d1_variationbank/REPORT.md) : 465 renversements M1 par quarts d’énergie passée ; 54,335 % vs TWIN 54,521 %.
+- [793 GAPREPAY](experiments/20261209_s3r_d1_gaprepay/REPORT.md) : continuité après une pause dans 91,7 % des jours TRAIN vs 23,9 % en MONITOR ; 53,817 % sous TWIN.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
