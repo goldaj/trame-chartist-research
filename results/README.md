@@ -1770,3 +1770,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-831 [MACROLEAD](experiments/20261209_s3r_d1_macrolead/REPORT.md) : cohorte d’avril non ajustée (5 mois M2), sensibilité juillet 51,824 % sans PAXG ou 50,083 % avec sur 170 jours, contre 54,404 % TWIN.
 
 - H1-918 [FILECLOCK](experiments/20261209_s3r_exotic_fileclock/REPORT.md) : sur 12 séances, clôture +1 h précède de 476 heures la première grille compatible avec le fichier SPX du lendemain. Aucun cours ni fit.
+
+- D1-832 [PIERCEGAP](experiments/20261209_s3r_d1_piercegap/REPORT.md) : trois niveaux pour les corps, deux pour les mèches ; 1 800 fermetures M1, 53,275 % contre 54,521 % TWIN.
