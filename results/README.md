@@ -1495,6 +1495,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [813 FORBIDDENWORD](experiments/20261209_s3r_exotic_forbiddenword/REPORT.md) : au moins un mot absent admissible dans 69,41 % des fenêtres ajustées ; 55,572 % sous CUT 55,714 %.
 - [814 MINUTELENGTH](experiments/20261209_s3r_exotic_minutelength/REPORT.md) : 34 608 contre 17 414 heures TRAIN, 8 970 déclenchements minute en plus ; aucun gain sur CUT.
 - [815 VOIDORVOICE](experiments/20261209_s3r_exotic_voidorvoice/REPORT.md) : 11 100 plateaux avec du volume, fenêtre longue 55,707 % contre CUT 55,714 %.
+- [816 PRINTFILTER](experiments/20261209_s3r_exotic_printfilter/REPORT.md) : 2 548 origines 2012 exploitables ; 55,638 % avec TRAIN long contre 55,712 % sans 2012, écart non établi.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
