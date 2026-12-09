@@ -1,0 +1,3 @@
+# D1-684 · INVENTORY20
+
+Douze éditions originales Census pour les observations 2020. Tables 2 désaisonnalisées, grossistes/détail/auto/hors auto, niveaux en millions et variations percentuelles du mois initial, heure imprimée, date ET/UTC ; contrôler notable changement méthodologique ou modification d'horloge en 2020. Comptage des signes opposés et extrêmes de différence au sein du lot, pas d'inférence directionnelle. Chaque date réelle compte une fois, ne pas remplir les trous. Premier minuit suivant pour J+1, premier horaire après et stress +1 h H1. Pas de BTC ni d'entraînement, aucune réserve lue.
