@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 03 h 45 : 766 cycles horaires et 681 quotidiens
+
+- 1 447 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- Audit méta : [H+1](../results/experiments/20261209_s3r_exotic_blindspotledger/REPORT.md) 925 nouvelles erreurs corrigibles avec les réponses, plafond rétrospectif 65,178 %, vote réel 55,729 %. [J+1](../results/experiments/20261209_s3r_d1_blindspotledger/REPORT.md) 55 nouvelles corrections avec les réponses, plafond 72,404 %, vote réel 54,732 %. Aucun gain établi.
+- Relais gelés pré-2017 : [H+1](../results/experiments/20261209_s3r_exotic_relaygate/REPORT.md) et [J+1](../results/experiments/20261209_s3r_d1_relaygate/REPORT.md), aucune situation n'atteint le seuil fixé de 54 % sur désaccords ; aucune bascule. [Stocks Census 2017](../results/experiments/20261209_s3r_exotic_inventory17/REPORT.md) : treize éditions et horloges, recalages du gros et du détail distincts.
+
 ## 9 décembre, 03 h 25 : 762 cycles horaires et 677 quotidiens
 
 - 1 439 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
