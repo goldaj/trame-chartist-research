@@ -1,0 +1,106 @@
+{
+  "adjustable": 1706,
+  "changed_vs_cross": {
+    "balanced": 99,
+    "base": 147,
+    "cross": 0,
+    "margins": 75,
+    "rotated": 158
+  },
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "c4efbc5101e5ad5bb37545115c1aed3217f731309ce7e90b587d3103497fcfe5",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-balanced": {
+        "ci95": [
+          -0.011093896911245738,
+          0.014925825634622924
+        ],
+        "delta": 0.001610413808167066,
+        "lower_corrected": -0.013244660138036605
+      },
+      "cross-base": {
+        "ci95": [
+          -0.018770838329011115,
+          0.012962876102302097
+        ],
+        "delta": -0.0034760561816600255,
+        "lower_corrected": -0.02074442339502363
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.010260379189068945,
+          0.010493132164296586
+        ],
+        "delta": 1.8101316688889924e-06,
+        "lower_corrected": -0.012154722212170765
+      },
+      "cross-rotated": {
+        "ci95": [
+          -0.008779000504911483,
+          0.021207316167192326
+        ],
+        "delta": 0.005931198102016588,
+        "lower_corrected": -0.010604781550996253
+      }
+    },
+    "scores": {
+      "balanced": {
+        "ba": 0.5401191549339965,
+        "brier": 0.24801247417676037,
+        "changed_vs_reference": 138
+      },
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5417295687421636,
+        "brier": 0.24781791800590347,
+        "changed_vs_reference": 147
+      },
+      "margins": {
+        "ba": 0.5417277586104947,
+        "brier": 0.2477878896012431,
+        "changed_vs_reference": 112
+      },
+      "rotated": {
+        "ba": 0.535798370640147,
+        "brier": 0.24790782792548743,
+        "changed_vs_reference": 203
+      }
+    }
+  },
+  "protocol": "93bdff586ceccf6e9255e6db61487ce88fe9cf48",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "repairs_harms": {
+    "balanced": [
+      64,
+      74
+    ],
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      70,
+      77
+    ],
+    "margins": [
+      52,
+      60
+    ],
+    "rotated": [
+      93,
+      110
+    ]
+  },
+  "root_difference": {
+    "balanced": 0.41324736225087927,
+    "cross": 0.0,
+    "rotated": 0.5234466588511137
+  }
+}
