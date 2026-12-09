@@ -1511,6 +1511,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [821 GOLDRANKFLIP](experiments/20261209_s3r_exotic_goldrankflip/REPORT.md) : l’or change le classement sans changer le signe dans 20,23 % des fenêtres ; 54,017 % contre CUT 54,250 % sur le même support.
 - [822 MEDIANBRAID](experiments/20261209_s3r_exotic_medianbraid/REPORT.md) : les médianes civile et pondérée par volume s’échangent dans 8,52 % des fenêtres ; 55,692 % contre CUT 55,714 %.
 - [823 OPENSEMANTICS](experiments/20261209_s3r_exotic_opensemantics/REPORT.md) : isoler les fragments clos change l’attribution des décisions, sans gain établi face à CUT.
+- [824 CROPCLOCK](experiments/20261209_s3r_exotic_cropclock/REPORT.md) : quatre éditions USDA maïs/soja rapprochées ; janvier 2019 officiellement absent, heure de réception non attestée, aucun score.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
