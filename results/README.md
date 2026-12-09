@@ -1794,3 +1794,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-837 [SHEARDUEL](experiments/20261209_s3r_d1_shearduel/REPORT.md) : composition de matrices dans les deux sens, 1 288 fermetures M1 et 53,199 % contre 54,521 % TWIN.
 
 - H1-924 [RHYTHMFORK](experiments/20261209_s3r_exotic_rhythmfork/REPORT.md) : deux rythmes séparés incompatibles ; M1 non ajusté (10 fermetures TRAIN), M5 55,708 % contre CUT 55,714 %.
+
+- D1-838 [MACROCUTOUT](experiments/20261209_s3r_d1_macrocutout/REPORT.md) : retraits M2/CPI 6/11 au-dessus de TWIN ; moyenne 58,978 % contre 56,348 %, sans gain établi.
