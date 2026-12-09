@@ -1,0 +1,288 @@
+{
+  "coverage": {
+    "long": 48,
+    "monitor": 37,
+    "short": 24,
+    "weeks": 14
+  },
+  "fit": true,
+  "implementation_sha256": "46f6dc5e17d23a274dfe2d5d09d53e8c4785245f4e0b6f87abfecb972e87426e",
+  "input_btc_sha": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "input_xau_sha": {
+    "2013_01": "2f99c6a645ea360d9ddfa92ac0506c7be7b6719a77dcb14421025c6ffc5b0a63",
+    "2014_06": "27799f2566ab9fe687540b624e7b92e7a86f2d8b67d4438c407bace9bfaf6094",
+    "2015_03": "e56abc200190d9dd86f12ccb89c468b5306302ac208e13f275b7f53a35c36e37",
+    "2016_10": "e4c38fe65a116ab981d248a2f3926fadb7de59a43a9c877962fb4941f1375101",
+    "2018_11": "817c9754a946005db249b67f2ad4e757ccec066ca54603141bacc33285e7170b",
+    "2019_07": "fb91c6b00a9314ddfcfbe7366e12000ad3565d16d97622c07a7e569678b2f64c",
+    "2020_09": "30f059a05f615ff0c224abd908079115bbdec1c42b210ca59791b01f23ff7a78"
+  },
+  "matched": {
+    "n": 37,
+    "paired_descriptive": {
+      "gold_long-base": {
+        "ci95": [
+          -0.07692307692307687,
+          0
+        ],
+        "delta": -0.02499999999999991
+      },
+      "gold_long-btc_long": {
+        "ci95": [
+          -0.1845982142857143,
+          0.14285714285714285
+        ],
+        "delta": -0.013235294117647012
+      },
+      "gold_long-btc_short": {
+        "ci95": [
+          -0.016470211988304114,
+          0.3104575163398693
+        ],
+        "delta": 0.15000000000000002
+      },
+      "gold_long-cal_long": {
+        "ci95": [
+          -0.18987060041407866,
+          0.040139411027568815
+        ],
+        "delta": -0.07205882352941173
+      },
+      "gold_short-base": {
+        "ci95": [
+          -0.32500897129186607,
+          0.03811034940291901
+        ],
+        "delta": -0.14558823529411757
+      },
+      "gold_short-btc_long": {
+        "ci95": [
+          -0.3808823529411765,
+          0.10003623188405775
+        ],
+        "delta": -0.13382352941176467
+      },
+      "gold_short-btc_short": {
+        "ci95": [
+          -0.007440476190476192,
+          0.09090909090909088
+        ],
+        "delta": 0.02941176470588236
+      },
+      "gold_short-cal_long": {
+        "ci95": [
+          -0.39474893575851394,
+          0
+        ],
+        "delta": -0.1926470588235294
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.513235294117647,
+        "brier": 0.25426774126033275,
+        "changed": 0
+      },
+      "btc_long": {
+        "ba": 0.5014705882352941,
+        "brier": 0.25420440922128273,
+        "changed": 9
+      },
+      "btc_short": {
+        "ba": 0.3382352941176471,
+        "brier": 0.2661958094015992,
+        "changed": 13
+      },
+      "cal_long": {
+        "ba": 0.5602941176470588,
+        "brier": 0.26360345921421163,
+        "changed": 9
+      },
+      "cal_short": {
+        "ba": 0.5602941176470588,
+        "brier": 0.2610742004011794,
+        "changed": 9
+      },
+      "gold_long": {
+        "ba": 0.4882352941176471,
+        "brier": 0.2551158345017727,
+        "changed": 1
+      },
+      "gold_short": {
+        "ba": 0.36764705882352944,
+        "brier": 0.269601299872671,
+        "changed": 14
+      },
+      "lagged_long": {
+        "ba": 0.5764705882352942,
+        "brier": 0.25262431980644723,
+        "changed": 4
+      },
+      "lagged_short": {
+        "ba": 0.49264705882352944,
+        "brier": 0.26102939364990957,
+        "changed": 9
+      },
+      "separate_long": {
+        "ba": 0.6441176470588235,
+        "brier": 0.24310400839467472,
+        "changed": 14
+      },
+      "separate_short": {
+        "ba": 0.5897058823529412,
+        "brier": 0.2511660372296065,
+        "changed": 14
+      }
+    },
+    "weeks": 14
+  },
+  "monthly": {
+    "2018-11": {
+      "ba": {
+        "base": 0.42857142857142855,
+        "btc_long": 0.35714285714285715,
+        "btc_short": 0.5238095238095238,
+        "cal_long": 0.45238095238095233,
+        "cal_short": 0.45238095238095233,
+        "gold_long": 0.42857142857142855,
+        "gold_short": 0.5238095238095238,
+        "lagged_long": 0.35714285714285715,
+        "lagged_short": 0.5952380952380952,
+        "separate_long": 0.5238095238095238,
+        "separate_short": 0.5952380952380952
+      },
+      "n": 10
+    },
+    "2018-12": {
+      "ba": {
+        "base": 0.5,
+        "btc_long": 0.5,
+        "btc_short": 0.5,
+        "cal_long": 0.5,
+        "cal_short": 0.5,
+        "gold_long": 0.5,
+        "gold_short": 0.5,
+        "lagged_long": 0.5,
+        "lagged_short": 0.5,
+        "separate_long": 1,
+        "separate_short": 0.5
+      },
+      "n": 2
+    },
+    "2019-07": {
+      "ba": {
+        "base": 0.5285714285714286,
+        "btc_long": 0.7571428571428571,
+        "btc_short": 0.14285714285714285,
+        "cal_long": 0.6571428571428571,
+        "cal_short": 0.6571428571428571,
+        "gold_long": 0.4571428571428572,
+        "gold_short": 0.21428571428571427,
+        "lagged_long": 0.7285714285714285,
+        "lagged_short": 0.35714285714285715,
+        "separate_long": 0.6571428571428571,
+        "separate_short": 0.5857142857142856
+      },
+      "n": 12
+    },
+    "2019-08": {
+      "ba": {
+        "base": null,
+        "btc_long": null,
+        "btc_short": null,
+        "cal_long": null,
+        "cal_short": null,
+        "gold_long": null,
+        "gold_short": null,
+        "lagged_long": null,
+        "lagged_short": null,
+        "separate_long": null,
+        "separate_short": null
+      },
+      "n": 1
+    },
+    "2020-09": {
+      "ba": {
+        "base": 0.5178571428571428,
+        "btc_long": 0.26785714285714285,
+        "btc_short": 0.19642857142857142,
+        "cal_long": 0.5892857142857143,
+        "cal_short": 0.5892857142857143,
+        "gold_long": 0.5178571428571428,
+        "gold_short": 0.14285714285714285,
+        "lagged_long": 0.5892857142857143,
+        "lagged_short": 0.39285714285714285,
+        "separate_long": 0.5357142857142857,
+        "separate_short": 0.4107142857142857
+      },
+      "n": 11
+    },
+    "2020-10": {
+      "ba": {
+        "base": null,
+        "btc_long": null,
+        "btc_short": null,
+        "cal_long": null,
+        "cal_short": null,
+        "gold_long": null,
+        "gold_short": null,
+        "lagged_long": null,
+        "lagged_short": null,
+        "separate_long": null,
+        "separate_short": null
+      },
+      "n": 1
+    }
+  },
+  "n_long": 48,
+  "n_short": 24,
+  "pooled": {
+    "base": {
+      "ba": 0.5452056249238236,
+      "brier": 0.247735827253692
+    },
+    "btc_long": {
+      "ba": 0.5443590866799651,
+      "brier": 0.2477345439648394
+    },
+    "btc_short": {
+      "ba": 0.5410537862524121,
+      "brier": 0.24797752414373958
+    },
+    "cal_long": {
+      "ba": 0.5453763806779306,
+      "brier": 0.24792499568977827
+    },
+    "cal_short": {
+      "ba": 0.5453763806779306,
+      "brier": 0.24787374564811224
+    },
+    "gold_long": {
+      "ba": 0.5446125051136219,
+      "brier": 0.2477530120565032
+    },
+    "gold_short": {
+      "ba": 0.5415624332513947,
+      "brier": 0.24804652915328484
+    },
+    "lagged_long": {
+      "ba": 0.54613844611057,
+      "brier": 0.24770252681897473
+    },
+    "lagged_short": {
+      "ba": 0.5445280323024031,
+      "brier": 0.24787283773475136
+    },
+    "separate_long": {
+      "ba": 0.5469867944860975,
+      "brier": 0.247509617989711
+    },
+    "separate_short": {
+      "ba": 0.5458850276769132,
+      "brier": 0.24767297782919206
+    }
+  },
+  "protocol": "04a6f8f2861ec23a10684367e91089909978f932",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "source": "https://github.com/kevingtlin/Market-Data-Lab/tree/b60bd71d0e34a42cb962daf688ff252e73f409ca/xauusd/bid/m1"
+}
