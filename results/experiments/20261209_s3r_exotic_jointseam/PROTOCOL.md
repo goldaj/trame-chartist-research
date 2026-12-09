@@ -1,0 +1,7 @@
+# H1-773 · JOINTSEAM
+
+Hypothèse : une frontière commune aux lettres du corps et des mèches révèle un changement de syntaxe plus utile qu’une coupe centrée. Chaque origine émet son propre token de fenêtre rétrospective, jamais une révision d’un token émis. Même source Bitstamp et mêmes 43 800 origines MONITOR 2017–21 que CUT; fenêtre de 16 heures terminée à t−2h, corpus et référence épinglés, réserve 2022–26 fermée.
+
+Sur les lettres ternaires typées existantes, choisir le k dans {4,…,12} qui maximise k(16−k)/64 multiplié par la somme des deux différences de moyenne au carré. Égalités au plus proche de 8 puis au k inférieur. Token : quatre moyennes signées, quatre taux d'activité; chaque bras reçoit d'abord les huit champs fixes de la coupe à 8. Comparatifs au même budget Ridge : même coupe fixe, coupe réfléchie 16−k (même paire de longueurs), coupe sur le corps seul, et copies des moyennes fixes avec indicateur de longueur k/16 seul. CUT inchangé. La longueur n’entre pas dans le token primaire; aucun choix sur les scores.
+
+Tester un mot synthétique où le changement de mèche seul fixe k=4 et où une mutation future ne change pas les champs déjà émis. Fit de résidus mensuel sur au plus 1 440 observations, minimum 720, embargo de 20h; la référence reste utilisée hors couverture. Bal. accuracy, Brier, corrections/dégradations, décisions d’ordre et IC apparié par blocs mois (2 000, correction de sélection existante) ; deux relectures CPU déterministes et prédictions par origine privées. Pas de changement de cible, de rentabilité ni d’ordre.
