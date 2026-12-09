@@ -1,0 +1,169 @@
+{
+  "coverage": 1826,
+  "experiments": {
+    "ballot": {
+      "closed_monitor": 485,
+      "counts": {
+        "all12": {
+          "added12": 256,
+          "closed12": 43,
+          "closed_train": 463,
+          "train": 1689
+        },
+        "cross": {
+          "added12": 117,
+          "closed12": 23,
+          "closed_train": 443,
+          "train": 1550
+        },
+        "long": {
+          "added12": 0,
+          "closed12": 0,
+          "closed_train": 420,
+          "train": 1433
+        }
+      },
+      "pooled": {
+        "n": 1826,
+        "paired_month": {
+          "cross-all12": {
+            "ci95": [
+              -0.005430292918446431,
+              0.0020163843677484155
+            ],
+            "delta": -0.0016948866193859935,
+            "lower_corrected": -0.005581619559625047
+          },
+          "cross-base": {
+            "ci95": [
+              -0.002823431577901869,
+              0.009711688930979914
+            ],
+            "delta": 0.0033053004275530595,
+            "lower_corrected": -0.0034465308122875347
+          },
+          "cross-long": {
+            "ci95": [
+              0.0011394625717895486,
+              0.008905757900806027
+            ],
+            "delta": 0.004831241424501198,
+            "lower_corrected": 0.000988041644986487
+          }
+        },
+        "scores": {
+          "all12": {
+            "ba": 0.5502058119707627,
+            "brier": 0.24762992465230468,
+            "changed_vs_reference": 29
+          },
+          "base": {
+            "ba": 0.5452056249238236,
+            "brier": 0.247735827253692,
+            "changed_vs_reference": 0
+          },
+          "cross": {
+            "ba": 0.5485109253513767,
+            "brier": 0.24761177153853542,
+            "changed_vs_reference": 26
+          },
+          "long": {
+            "ba": 0.5436796839268755,
+            "brier": 0.2476116069232061,
+            "changed_vs_reference": 35
+          }
+        }
+      }
+    },
+    "inversion": {
+      "closed_monitor": 1823,
+      "counts": {
+        "all12": {
+          "added12": 256,
+          "closed12": 243,
+          "closed_train": 1676,
+          "train": 1689
+        },
+        "cross": {
+          "added12": 117,
+          "closed12": 116,
+          "closed_train": 1549,
+          "train": 1550
+        },
+        "long": {
+          "added12": 0,
+          "closed12": 0,
+          "closed_train": 1433,
+          "train": 1433
+        }
+      },
+      "pooled": {
+        "n": 1826,
+        "paired_month": {
+          "cross-all12": {
+            "ci95": [
+              -0.001966780838242879,
+              0.0035549498391662304
+            ],
+            "delta": 0.0007620654326396803,
+            "lower_corrected": -0.0020428197968134386
+          },
+          "cross-base": {
+            "ci95": [
+              -0.019839005433042463,
+              0.003298316400733419
+            ],
+            "delta": -0.008224634926611185,
+            "lower_corrected": -0.021540614658479788
+          },
+          "cross-long": {
+            "ci95": [
+              -0.0055920286855139865,
+              -0.00022161692059762117
+            ],
+            "delta": -0.0027966534285703837,
+            "lower_corrected": -0.005792575558110887
+          }
+        },
+        "scores": {
+          "all12": {
+            "ba": 0.5362189245645728,
+            "brier": 0.2477660688163474,
+            "changed_vs_reference": 102
+          },
+          "base": {
+            "ba": 0.5452056249238236,
+            "brier": 0.247735827253692,
+            "changed_vs_reference": 0
+          },
+          "cross": {
+            "ba": 0.5369809899972124,
+            "brier": 0.24776893084708126,
+            "changed_vs_reference": 111
+          },
+          "long": {
+            "ba": 0.5397776434257828,
+            "brier": 0.2477637123361993,
+            "changed_vs_reference": 112
+          }
+        }
+      }
+    }
+  },
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "90db8af1e7222e524adfa625183c4dd3d93fa31c4c34729bd037d851248371ec",
+  "minute_pins": {
+    "BTCUSD_bitstamp_1min_2012.csv.gz": "82463536224f4f9e68bc7ea9146806bba74f8ec88c8870bdf8a3909407bf3471",
+    "BTCUSD_bitstamp_1min_2013.csv.gz": "432471ba212041fedae0edeceffc18b71eb3cdfd60b2a75a59dd92a2de2e3b60",
+    "BTCUSD_bitstamp_1min_2014.csv.gz": "73050e76f337b5dcb6f9580cc02be81847198a2e34a22e94128cbe42ffcbf6e0",
+    "BTCUSD_bitstamp_1min_2015.csv.gz": "e5b3cc33ea278777052e7ca405eb7d937571df40dd48fe9fd2ae46e69699b8c3",
+    "BTCUSD_bitstamp_1min_2016.csv.gz": "c8cd9b559355101b5c7d17d55e6334c9c243c022efadb692356f4fb2693d7335",
+    "BTCUSD_bitstamp_1min_2017.csv.gz": "4c215e549bc5898ef52f299332baf65753384ffa19bd0163ec3b8a3eb3927c5e",
+    "BTCUSD_bitstamp_1min_2018.csv.gz": "5d545a64fe6358f7fad25c60086f91753318c8cff5c213f6dee929efc8eec822",
+    "BTCUSD_bitstamp_1min_2019.csv.gz": "0398e6c1e3989710b5354a32f1da76c6db47cc965e6c0d34a40578f799665e8c",
+    "BTCUSD_bitstamp_1min_2020.csv.gz": "cf00dea50649de3d314e5884b86a36a9744ad8272f0825db0aa7f13389b5c532",
+    "BTCUSD_bitstamp_1min_2021.csv.gz": "3e0a3d9f13ac913e0de20cc0d67e2104c434bb202e045a2638a59395928a2e70"
+  },
+  "protocol": "6489110265c6103aa1223365601c70cc4aab5014",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b"
+}
