@@ -677,6 +677,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [667 VOLPUBLICBRIDGE](experiments/20261209_s3r_d1_volpublicbridge/REPORT.md) : liens Cboe officiels, réutilisation et heure non établies ; aucune acquisition.
 - [688 TICCOMPOSITION](experiments/20261209_s3r_d1_ticcomposition/REPORT.md) : trois éditions TIC 2016, même signe net mais compensation public/privé très différente ; aucun fit.
 - [689 TICCOMPOSITION16](experiments/20261209_s3r_d1_ticcomposition16/REPORT.md) : 9 premières éditions historiques, 6 oppositions privé/officiel, 8 révisions du niveau net, aucun score.
+- [690 TICCOMPOSITION20](experiments/20261209_s3r_d1_ticcomposition20/REPORT.md) : 6 premières éditions 2020, le net de mai change de signe seulement à la quatrième diffusion, pas de fit.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
