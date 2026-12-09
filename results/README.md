@@ -788,6 +788,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [798 CROSSANCHOR-D1](experiments/20261209_s3r_d1_crossanchor/REPORT.md) : un label sur 100 change au départ croisé ; pas de transfert établi de l’effet horaire.
 - [799 PARIKHRETURN](experiments/20261209_s3r_d1_parikhreturn/REPORT.md) : histogrammes réconciliés entre deux lectures, ordre différent ; 53,783 % contre TWIN 54,521 %.
 - [800 GOLDRECORDSPLIT](experiments/20261209_s3r_d1_goldrecordsplit/REPORT.md) : le record se sépare selon l’unité de compte, 54,241 % contre TWIN 54,521 %.
+- [801 NINTHHOLE](experiments/20261209_s3r_d1_ninthhole/REPORT.md) : revisite du miroir de la dernière case vide ; M1 long 53,936 % contre TWIN 54,521 %.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
