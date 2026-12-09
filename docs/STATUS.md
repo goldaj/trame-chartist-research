@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 14 h 24 Strasbourg : 237 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **237 grammaires**, **1 699 cycles et audits** (892 horaires, 807 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : DIAMONDSEAL](../results/experiments/20261209_s3r_exotic_diamondseal/REPORT.md), la classe du mot peut être figée une minute plus tôt sans gain de direction. [Coinbase TRAIN](../results/experiments/20261209_s3r_exotic_coinbasetrainweeks/REPORT.md) : deux semaines, seulement trois fenêtres de 30 minutes toutes négociées sur les deux places ; une discordance ancienne à qualifier avant d’entraîner.
+- [J+1 : GASERRORCLOCK](../results/experiments/20261209_s3r_d1_gaserrorclock/REPORT.md), les incertitudes du gaz figurent régulièrement dans l’édition de janvier 2017, pas dans les semaines 2015 qu’elles décrivent. [BRACKETTRUCE](../results/experiments/20261209_s3r_d1_brackettruce/REPORT.md), les différentes parenthésations se réconcilient, 54,029 % sans gain établi.
+
 ## 9 décembre, 14 h 14 Strasbourg : 235 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **235 grammaires**, **1 695 cycles et audits** (890 horaires, 805 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
