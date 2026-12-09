@@ -1,0 +1,211 @@
+{
+  "archive_with_supplement_matches": 9,
+  "attempts": {
+    "01": {
+      "bytes": 57845,
+      "sha256": "8c7a38facaef133fcb7c79be215f9323623ddb87d7db42dfde49f5a23bc5cd36",
+      "url": "https://www.bls.gov/schedule/2021/01_sched_list.htm"
+    },
+    "02": {
+      "bytes": 57155,
+      "sha256": "740dee998a7efde0375213baad5a4f39dcfaef18eedfd0ee7f8a5fd581da0abc",
+      "url": "https://www.bls.gov/schedule/2021/02_sched_list.htm"
+    },
+    "03": {
+      "error": "URLError",
+      "status": null,
+      "url": "https://www.bls.gov/schedule/2021/03_sched_list.htm"
+    },
+    "04": {
+      "error": "URLError",
+      "status": null,
+      "url": "https://www.bls.gov/schedule/2021/04_sched_list.htm"
+    },
+    "05": {
+      "bytes": 57044,
+      "sha256": "41dfb72b3cb5b6eaf69057fed2f96b7b7132d6cdddb1d8698d2fde73a9c7cd69",
+      "url": "https://www.bls.gov/schedule/2021/05_sched_list.htm"
+    },
+    "06": {
+      "bytes": 57167,
+      "sha256": "15b71888a05cf002d09d843c8ca43658a343c0ed0d08bad4183319cc26f94a2c",
+      "url": "https://www.bls.gov/schedule/2021/06_sched_list.htm"
+    },
+    "07": {
+      "bytes": 58290,
+      "sha256": "414d861e8cf5c46862f86453d5e6220b21ea879ea022deada437bce64e058cff",
+      "url": "https://www.bls.gov/schedule/2021/07_sched_list.htm"
+    },
+    "08": {
+      "bytes": 57869,
+      "sha256": "631998e72b5d532ee1bf6e3ada8d99f493afe97ea24489729a3195847c5e8cdd",
+      "url": "https://www.bls.gov/schedule/2021/08_sched_list.htm"
+    },
+    "09": {
+      "bytes": 57925,
+      "sha256": "44f00e708268cb226a1adf9327e3a1db7191b77642babde24dcc2f75161d53c4",
+      "url": "https://www.bls.gov/schedule/2021/09_sched_list.htm"
+    },
+    "10": {
+      "bytes": 57162,
+      "sha256": "a938238e849c8543742d2a0b6fd50b99fb10ac176e08f0ecac3288dfec51179e",
+      "url": "https://www.bls.gov/schedule/2021/10_sched_list.htm"
+    },
+    "11": {
+      "bytes": 58158,
+      "sha256": "f0ae072a5b9966b6d00853807cabfe3810552e95ae745ee123a980066b36fec9",
+      "url": "https://www.bls.gov/schedule/2021/11_sched_list.htm"
+    },
+    "12": {
+      "bytes": 58130,
+      "sha256": "e035e6401988d38525651d8f3b65423d3961b2527b4de63b878c7a29050b8291",
+      "url": "https://www.bls.gov/schedule/2021/12_sched_list.htm"
+    },
+    "prior": {
+      "error": "AssertionError",
+      "status": null,
+      "url": "https://www.bls.gov/news.release/archives/cpi_08112021.htm"
+    }
+  },
+  "early_but_payload_unqualified": 1,
+  "fit": false,
+  "horizon_fixture": {
+    "1": {
+      "calendar_hits_without_qualified_payload": 1,
+      "correct": 6,
+      "events": 9,
+      "missing": 3
+    },
+    "24": {
+      "calendar_hits_without_qualified_payload": 1,
+      "correct": 6,
+      "events": 9,
+      "missing": 3
+    }
+  },
+  "implementation_sha256": "9f382f63c608b02fc3a027f934403f680d8b6a6235f3acd6eea1f6282380d3e8",
+  "malformed_calendar_cells": 0,
+  "manual_spot": {
+    "matches_cached_month": true,
+    "observed_text_advertises": "2021-09-14T12:30:00+00:00",
+    "source": "https://www.bls.gov/news.release/archives/cpi_08112021.htm"
+  },
+  "manual_supplement": [
+    {
+      "asof": "2021-02-12T05:00:00+00:00",
+      "assumed_payload_gate": "2021-03-10T15:00:00+00:00",
+      "observation": "2021-03-10T13:30:00+00:00",
+      "source": "https://www.bls.gov/news.release/archives/cpi_02102021.htm"
+    },
+    {
+      "asof": "2021-04-07T04:00:00+00:00",
+      "assumed_payload_gate": "2021-04-13T14:00:00+00:00",
+      "observation": "2021-04-13T12:30:00+00:00",
+      "source": "https://www.bls.gov/schedule/2021/04_sched_list.htm"
+    },
+    {
+      "asof": "2021-07-14T04:00:00+00:00",
+      "assumed_payload_gate": "2021-08-11T14:00:00+00:00",
+      "observation": "2021-08-11T12:30:00+00:00",
+      "source": "https://www.bls.gov/news.release/archives/cpi_07132021.htm"
+    }
+  ],
+  "matches_all_observed_before_filter": 7,
+  "n_confirmed_payloads": 9,
+  "payload_sha256": "4fa39bb404546a881ac631ab395e69ee854fa81305335102f7115f07b7fdc717",
+  "protocol": "33606192c4e51a489555adb88d0efc19ae2ec70d",
+  "schedule": {
+    "01": {
+      "advance": false,
+      "asof": "2021-03-12T05:00:00+00:00",
+      "assumed_payload_gate": "2021-01-13T15:00:00+00:00",
+      "modified": "March 11, 2021",
+      "observation": "2021-01-13T13:30:00+00:00",
+      "payload_in_pinned_corpus": false,
+      "reference": "Consumer Price Index for December 2020"
+    },
+    "02": {
+      "advance": false,
+      "asof": "2021-03-12T05:00:00+00:00",
+      "assumed_payload_gate": "2021-02-10T15:00:00+00:00",
+      "modified": "March 11, 2021",
+      "observation": "2021-02-10T13:30:00+00:00",
+      "payload_in_pinned_corpus": false,
+      "reference": "Consumer Price Index for January 2021"
+    },
+    "05": {
+      "advance": true,
+      "asof": "2021-04-29T04:00:00+00:00",
+      "assumed_payload_gate": "2021-05-12T14:00:00+00:00",
+      "modified": "April 28, 2021",
+      "observation": "2021-05-12T12:30:00+00:00",
+      "payload_in_pinned_corpus": true,
+      "reference": "Consumer Price Index for April 2021"
+    },
+    "06": {
+      "advance": true,
+      "asof": "2021-06-09T04:00:00+00:00",
+      "assumed_payload_gate": "2021-06-10T14:00:00+00:00",
+      "modified": "June 08, 2021",
+      "observation": "2021-06-10T12:30:00+00:00",
+      "payload_in_pinned_corpus": true,
+      "reference": "Consumer Price Index for May 2021"
+    },
+    "07": {
+      "advance": true,
+      "asof": "2021-07-09T04:00:00+00:00",
+      "assumed_payload_gate": "2021-07-13T14:00:00+00:00",
+      "modified": "July 08, 2021",
+      "observation": "2021-07-13T12:30:00+00:00",
+      "payload_in_pinned_corpus": true,
+      "reference": "Consumer Price Index for June 2021"
+    },
+    "08": {
+      "advance": false,
+      "asof": "2021-08-17T04:00:00+00:00",
+      "assumed_payload_gate": "2021-08-11T14:00:00+00:00",
+      "modified": "August 16, 2021",
+      "observation": "2021-08-11T12:30:00+00:00",
+      "payload_in_pinned_corpus": true,
+      "reference": "Consumer Price Index for July 2021"
+    },
+    "09": {
+      "advance": true,
+      "asof": "2021-07-16T04:00:00+00:00",
+      "assumed_payload_gate": "2021-09-14T14:00:00+00:00",
+      "modified": "July 15, 2021",
+      "observation": "2021-09-14T12:30:00+00:00",
+      "payload_in_pinned_corpus": true,
+      "reference": "Consumer Price Index for August 2021"
+    },
+    "10": {
+      "advance": true,
+      "asof": "2021-09-03T04:00:00+00:00",
+      "assumed_payload_gate": "2021-10-13T14:00:00+00:00",
+      "modified": "September 02, 2021",
+      "observation": "2021-10-13T12:30:00+00:00",
+      "payload_in_pinned_corpus": true,
+      "reference": "Consumer Price Index for September 2021"
+    },
+    "11": {
+      "advance": true,
+      "asof": "2021-10-29T04:00:00+00:00",
+      "assumed_payload_gate": "2021-11-10T15:00:00+00:00",
+      "modified": "October 28, 2021",
+      "observation": "2021-11-10T13:30:00+00:00",
+      "payload_in_pinned_corpus": true,
+      "reference": "Consumer Price Index for October 2021"
+    },
+    "12": {
+      "advance": true,
+      "asof": "2021-09-18T04:00:00+00:00",
+      "assumed_payload_gate": "2021-12-10T15:00:00+00:00",
+      "modified": "September 17, 2021",
+      "observation": "2021-12-10T13:30:00+00:00",
+      "payload_in_pinned_corpus": false,
+      "reference": "Consumer Price Index for November 2021"
+    }
+  },
+  "spot": null,
+  "verified_advance_match": 6
+}
