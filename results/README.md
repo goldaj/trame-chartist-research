@@ -762,6 +762,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [772 BONDNOTCH](experiments/20261209_s3r_d1_bondnotch/REPORT.md) : 289 mots bruts sur 1 481 changements de courbe des taux ; aucun robuste à la borne d’arrondi, pas de fit.
 - [773 PARETOANTIPHON](experiments/20261209_s3r_d1_paretoantiphon/REPORT.md) : 225 dialogues M1/M3, 53,673 % contre TWIN 54,521 %.
 - [774 NESTEDDEBT](experiments/20261209_s3r_d1_nesteddebt/REPORT.md) : aucune fermeture du candidat ; TWIN inchangé, seul le témoin inverse émet.
+- [775 DEBTCONFIRM](experiments/20261209_s3r_d1_debtconfirm/REPORT.md) : le seuil 2 rend possible 1 270 fermetures minute, score équivalent à TWIN.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
