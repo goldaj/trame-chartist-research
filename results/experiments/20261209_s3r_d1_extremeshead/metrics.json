@@ -1,0 +1,89 @@
+{
+  "adjustable": 1706,
+  "auxiliary_clear": 1826,
+  "auxiliary_distribution": [
+    874,
+    20,
+    932
+  ],
+  "changed_vs_cross": {
+    "base": 106,
+    "binary": 55,
+    "cross": 0,
+    "shifted": 60
+  },
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "340afb0a42e5f9f00a7859e8cff6a349f5587ed7e2b1625babb3cc3b66b718de",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.01162337514412957,
+          0.013046392920771404
+        ],
+        "delta": 0.0010172939979654627,
+        "lower_corrected": -0.012547294837222027
+      },
+      "cross-binary": {
+        "ci95": [
+          -0.004611616674888624,
+          0.01159404936881752
+        ],
+        "delta": 0.003902040501092774,
+        "lower_corrected": -0.005466485821491657
+      },
+      "cross-shifted": {
+        "ci95": [
+          -0.0034332842022221977,
+          0.01368200918294713
+        ],
+        "delta": 0.005170942801046019,
+        "lower_corrected": -0.004392693893609597
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "binary": {
+        "ba": 0.5423208784206963,
+        "brier": 0.24767964143611995,
+        "changed_vs_reference": 99
+      },
+      "cross": {
+        "ba": 0.5462229189217891,
+        "brier": 0.24760469687582998,
+        "changed_vs_reference": 106
+      },
+      "shifted": {
+        "ba": 0.5410519761207431,
+        "brier": 0.24771267879198808,
+        "changed_vs_reference": 68
+      }
+    }
+  },
+  "protocol": "b34af341f204358d8dd7c5141ed553ed176326f5",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "repairs_harms": {
+    "base": [
+      0,
+      0
+    ],
+    "binary": [
+      46,
+      53
+    ],
+    "cross": [
+      54,
+      52
+    ],
+    "shifted": [
+      30,
+      38
+    ]
+  }
+}
