@@ -1,0 +1,3 @@
+# D1-693 · TICCOMPOSITION17
+
+Qualifier les douze éditions d’observation 2017 (total net, privé et officiel lignes 30–32). Vérifier que les colonnes appartiennent au mois observé, conserver les dates de diffusion, et obtenir la révision directe à la première édition suivante, avec janvier 2018 seulement comme source de la révision de décembre. Pour D1, calculer deux origines : premier minuit UTC après l’heure nominale de 16 h New York et premier minuit UTC après la fin du jour ET de publication, sans supposer la première réception à cette heure. Appliquer le contraste antérieur, conserver l'arrondi publié. Pas de BTC, fit, score ou réserve ouverte.
