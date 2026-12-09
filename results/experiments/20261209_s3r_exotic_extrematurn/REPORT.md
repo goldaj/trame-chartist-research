@@ -1,0 +1,6 @@
+# H1-933 · EXTREMATURN
+Deux bougies gardent la même direction de corps, alors que l’ordre haut/bas, certifié par leurs bougies à la minute, s’inverse. Le token ferme à cette opposition. Quand le haut et le bas ne sont pas strictement ordonnés à la minute (notamment si des extrêmes se chevauchent), il ne devine rien. [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/extrematurn_h1_933.py) · [Agrégats](metrics.json).
+
+Sur **43 800 origines** : **14 150 fermetures** M5 construites avec l’ordre réel M1. **55,660 %** contre **55,714 % CUT**, −0,054 point (IC mois [−0,128 ; +0,011]). En raccourcissant le TRAIN, 55,611 %. Le témoin sans condition sur le corps donne 55,714 % ; la substitution d’un signe de la bougie centrale donne 55,575 %. Le regroupement 10 min (8 161 fermetures) donne **55,741 %**, sans gain établi, et seulement 3 181 heures ferment aux deux résolutions. Les chiffres ne valident pas cette règle de direction.
+
+3 763 fermetures en TRAIN long, 2 054 en court. Bougies de même plage mais ordres différents correctement distinguées ; aucune révision d’un préfixe clos. Replays CPU deux fois identiques, sans données ou projections individuelles publiées et sans ouverture de la réserve.
