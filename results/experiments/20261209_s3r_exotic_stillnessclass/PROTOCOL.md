@@ -1,0 +1,5 @@
+# H1-786 · STILLNESSCLASS
+
+Distinguer une minute plate (haut = bas) malgré volume positif d’une minute plate à volume nul. Explorer les 60 closes M1 consécutifs Bitstamp arrêtés à t−1h−1m. Les minutes manquantes rendent la fenêtre inéligible, ne sont jamais imputées à zéro ; un volume nul présent n’est pas assimilé à absence de marché ou preuve de réception. Marquer pour chaque type sa fréquence, la profondeur terminale consécutive, et le bilan signé de la première bougie non plate qui suit immédiatement une minute plate de ce type, si déjà close. Socle commun : mêmes trois descripteurs pour toute minute plate sans distinction, rendement relatif au range et part du volume des 15 dernières minutes. Variantes : distinction typée, distinction portant les mêmes étiquettes mais tournées d’un cran uniquement parmi les minutes plates de chaque fenêtre, socle, CUT.
+
+Mêmes 43 800 origines, fit mensuel résiduel 720–1 440, embargo 20h, repli CUT. Tester étiquettes, causalité, conservation des histogrammes, exactitude équilibrée, Brier, corrections et dégradations, IC mensuels. Valider empreintes M1 et deux relectures CPU exactes ; réserve 2022–26 fermée.
