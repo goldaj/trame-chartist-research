@@ -1,0 +1,5 @@
+# H1-767 · RANKBOOST — décoder les inversions de rang autrement
+
+Transférer le décodeur MUXBOOST D1-682 en conservant exactement sa recette déterministe (médianes TRAIN, feuilles min 16, pénalité 16, pas .1, correction multipliée par .5). Croiser profondeur 1 vs 2 et 8 vs 32 itérations, candidat principal profondeur 2 et 8 pas. Grammaire H1-762 RANKFRAY, mêmes 12 champs, fenêtre terminée à t−2 dans tous les bras ; les douze paires circulaires d'axes adjacents conservent le même nombre de candidats que les douze stumps (nombre de coefficients différents). Baseline CUT, témoin Ridge H1-762. TRAIN mensuel dernières 1 440 heures admissibles avant embargo 20 h, min 720 ; même seuil et repli CUT. 
+
+Rapporter BA/Brier et IC blocs mensuels, corrections et dégradations, nombre maximal de feuilles et temps CPU de la matrice. Fixture de non-linéarité XOR, tests de causalité de RANKFRAY et du booster. Deux replays exacts, aucune réserve ni ordre.
