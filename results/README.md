@@ -1400,6 +1400,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [749 ACCENTLAG](experiments/20261209_s3r_exotic_accentlag/REPORT.md) : interaction dirigée volume/prix 55,468 % contre CUT 55,714 % ; déficit apparié.
 - [750 VOLMATURITYCLOCK](experiments/20261209_s3r_exotic_volmaturityclock/REPORT.md) : indice Cboe à 9 jours diffusé depuis 2013, pas 2011 ; VIX1D exclu avant 2022.
 - [751 BITBUDGET](experiments/20261209_s3r_exotic_bitbudget/REPORT.md) : frontière à huit bits de surprise, 55,658 %, témoin fixe 55,637 %, CUT 55,714 %.
+- [764 RELAYSEED](experiments/20261209_s3r_exotic_relayseed/REPORT.md) : 42 408 origines hors pli avant 2017, 19 752 désaccords, aucun sélecteur encore testé.
 - [763 BLINDSPOTLEDGER](experiments/20261209_s3r_exotic_blindspotledger/REPORT.md) : 925 autres erreurs théoriquement récupérables, vote réel majoritaire 55,729 %, sans gain établi.
 - [762 RANKFRAY](experiments/20261209_s3r_exotic_rankfray/REPORT.md) : concordance de rangs corps/mèche par distance 55,621 %, CUT 55,714 %.
 - [761 JOLTSRELEASE](experiments/20261209_s3r_exotic_joltsrelease/REPORT.md) : +1,61 point sur 55 annonces, intervalle compatible avec zéro et témoin d'époque précédente meilleur en brut.
