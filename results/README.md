@@ -1579,6 +1579,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [855 TRIPARETO](experiments/20261209_s3r_exotic_tripareto/REPORT.md) : 3 428 coupes à trois témoins, 55,727 % nominal vs CUT 55,714 %, écart non établi.
 - [856 FOURIERBLEND](experiments/20261209_s3r_exotic_fourierblend/REPORT.md) : 64×128 sur 28 champs, 55,653 % et sous CUT à support égal.
 - [857 DOUBLEMANDATE](experiments/20261209_s3r_exotic_doublemandate/REPORT.md) : décision deux minutes plus tôt en médiane sur les mêmes 19 110 fenêtres, aucun gain établi.
+- [858 NUMERARYREPAIR](experiments/20261209_s3r_exotic_numeraryrepair/REPORT.md) : 406 inversions réinterprétées en or, 55,526 % vs CUT 55,799 % sur le même support.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
