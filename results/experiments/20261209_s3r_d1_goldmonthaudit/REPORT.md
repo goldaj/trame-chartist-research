@@ -1,0 +1,9 @@
+# D1-725 GOLDMONTHAUDIT · Le résultat or n’est pas seulement le mois de mai, mais ne bat pas TWIN
+ 
+Audit sans réentraînement des **337 jours de 2021** utilisés dans [D1-724](../20261209_s3r_d1_crosslexclock/REPORT.md). L’écart d’exactitude équilibrée **or–USDT est +3,988 points**. Retirer un mois quelconque laisse **+2,119 à +5,352 points** ; retirer un trimestre quelconque laisse **+1,754 à +5,169 points**. Mai représente **52,9 %** de l’écart pondéré, mais les contributions sont positives dans huit mois, négatives dans deux et nulles dans deux. Ce résultat décrit la sensibilité sur le même lot ; ce n’est ni une réplication, ni une borne de confiance.
+ 
+Le comparateur important est **TWIN, à 56,785 %**, contre **55,943 %** pour l’or. TWIN reste devant dans 10 des 12 retraits mensuels et 3 des 4 retraits trimestriels. Face à TWIN, **17 corrections pour 20 dégradations**, dont 12 jours corrigent une erreur des deux témoins. Le Brier recule de 0,000638 contre TWIN ; **67,7 %** de ce recul vient de la dispersion des erreurs en moyenne à l’intérieur des mois, et non de leur seule moyenne mensuelle. Cette décomposition ne rend pas le gain significatif.
+ 
+**À retenir :** l’or améliore nominalement cette lecture face à un témoin USDT faible, sans établir de meilleure direction face au repère. Ne pas traiter les retraits comme douze ou quatre tests indépendants et ne pas choisir un mois à exclure. Même cible et mêmes prévisions archivées, deux replays identiques, aucun cours ou résultat journalier republié. Réserve fermée ; aucun ordre.
+ 
+[Protocole](PROTOCOL.md) · [Mesures](metrics.json) · [Code](../../../research/token_grammar/goldmonthaudit_d1_725.py) : `python research/token_grammar/goldmonthaudit_d1_725.py cross724/a/private_predictions.npz` dans le même environnement NumPy que D1-724.
