@@ -1,0 +1,58 @@
+{
+  "evidence": {
+    "inflation-charting": {
+      "bytes": 237773,
+      "chart_archive_links": [
+        "https://www.clevelandfed.org/-/media/files/webcharts/inflationcharting/inflationcharting.zip?sc_lang=en&hash=D8B130E46FE2AB430B140DC14C42F946"
+      ],
+      "routes": [],
+      "sha256": "773f59dc6e367631b0831de011eb952bd821fc17755a1b0164d79c65e5983333"
+    },
+    "inflation-nowcasting": {
+      "bytes": 198579,
+      "chart_archive_links": [],
+      "routes": [
+        {
+          "endpoint": "https://www.clevelandfed.org/-/media/files/webcharts/inflationnowcasting/nowcast_quarter.json?sc_lang=en",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "series": "quarter"
+        },
+        {
+          "endpoint": "https://www.clevelandfed.org/-/media/files/webcharts/inflationnowcasting/nowcast_month.json?sc_lang=en",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "series": "month"
+        },
+        {
+          "endpoint": "https://www.clevelandfed.org/-/media/files/webcharts/inflationnowcasting/nowcast_year.json?sc_lang=en",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "series": "year"
+        }
+      ],
+      "sha256": "6d1ae7227fe3878fcdbe2fd4782ee73f8b2289a90247e7d836306a6458202bb5"
+    }
+  },
+  "fit": false,
+  "fixture": {
+    "not_yet_published_allowed": false,
+    "prior_business_day_allowed": true,
+    "release_day_after_print_allowed": false,
+    "wrong_month_allowed": false
+  },
+  "implementation_sha256": "1d5ddbbaa5c6356b38a08e80f39e634be513b3d707e78241f1f6de302960272a",
+  "metadata_only": {
+    "byte_range_advertised": true,
+    "content_length": 7730058,
+    "http_ok": true
+  },
+  "native_monthly_route": {
+    "endpoint": "https://www.clevelandfed.org/-/media/files/webcharts/inflationnowcasting/nowcast_month.json?sc_lang=en",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "series": "month"
+  },
+  "protocol": "176d3f57f6feec08b7ffff39a83fe265b9d525ed",
+  "raw_rows_verified": 0,
+  "sources": [
+    "https://www.clevelandfed.org/publications/economic-commentary/2023/ec-202306-real-time-assessment-inflation-nowcasting-cleveland-fed",
+    "https://www.clevelandfed.org/collections/press-releases/2014/pr-20140520-inflation-nowcasts-now-available-from-frbc"
+  ]
+}
