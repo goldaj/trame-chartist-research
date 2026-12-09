@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 08 h 24 Strasbourg : 155 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **155 grammaires vérifiées**. **1 555 cycles et audits** au total (820 horaires, 735 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN**, et les objectifs 60 %/70 % ne sont pas atteints. Réserve 2022–26 fermée.
+- [H+1 : graphe des transitions](../results/experiments/20261209_s3r_exotic_reachword/REPORT.md), coupe médiane 13 min, 55,663 %. [Pivot unique corps et mèches](../results/experiments/20261209_s3r_exotic_uniquerepair/REPORT.md), 37,45 % des heures fermées et 55,678 % ; témoin corps seul à 55,726 %, écart non établi. Aucun gain du TRAIN long confirmé.
+- [J+1 : épuisement des tempos](../results/experiments/20261209_s3r_d1_tempofalsify/REPORT.md), 52,275 % contre TWIN ; variante écartée. [Chaîne de trois amplitudes opposées](../results/experiments/20261209_s3r_d1_inversionchain/REPORT.md), 53,945 % en TRAIN 2013–16 contre 54,088 % en 2015–16, même MONITOR. Pas d’avantage établi.
+- [Or minute](../results/experiments/20261209_s3r_d1_goldminuteclock/REPORT.md) : première barre PAXG/USDT au 28 août 2020 à midi UTC. Sur quatre dates tests, 12,23–98,19 % des variations ont deux extrémités réellement échangées ; les barres vides ne sont pas des prix neufs. Diagnostic sans prévision.
+
 ## 9 décembre, 08 h 13 Strasbourg : 151 grammaires distinctes
 
 - Le [registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) contient **151 mécanismes documentés**, dont 145 dans le balayage initial. À côté : **1 550 cycles et audits** (818 H+1 et 732 J+1). Les deux recherches restent actives. Les repères ne bougent pas (CUT **55,714 %**, TWIN **54,521 %**) ; objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
