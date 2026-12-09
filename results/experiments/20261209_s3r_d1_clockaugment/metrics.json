@@ -1,0 +1,115 @@
+{
+  "adjustable": 1706,
+  "augmentation_equivalence_max_error": 2.636779683484747e-16,
+  "bitstamp_h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "causal_view_lags": [
+    0,
+    1,
+    2,
+    4,
+    8
+  ],
+  "changed_vs_cross": {
+    "augment": 56,
+    "base": 105,
+    "cross": 0,
+    "mean": 151,
+    "single": 172
+  },
+  "coverage": 1826,
+  "implementation_sha256": "212db695d755d49f89363512a0cbb0c0603663c3336134017b4b430b747d3e12",
+  "mean_abs_adjustment_view_difference": {
+    "augment": 0.010867530350548282,
+    "cross": 0.005854454775320001,
+    "mean": 0.019538309154986493,
+    "single": 0.017709585061365198
+  },
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-augment": {
+        "ci95": [
+          -0.004022334389426061,
+          0.013071419465779294
+        ],
+        "delta": 0.00440706723673745,
+        "lower_corrected": -0.005292836139726889
+      },
+      "cross-base": {
+        "ci95": [
+          -0.012758457875474393,
+          0.008936222832182605
+        ],
+        "delta": -0.001951925316380887,
+        "lower_corrected": -0.014318382885264071
+      },
+      "cross-mean": {
+        "ci95": [
+          -0.006182913174993571,
+          0.014844168086918135
+        ],
+        "delta": 0.003986513312311701,
+        "lower_corrected": -0.007652324381195753
+      },
+      "cross-single": {
+        "ci95": [
+          -0.001489279635400953,
+          0.0243924648675154
+        ],
+        "delta": 0.01169707084493321,
+        "lower_corrected": -0.0025967451774835406
+      }
+    },
+    "scores": {
+      "augment": {
+        "ba": 0.5388466323707053,
+        "brier": 0.247712981411793,
+        "changed_vs_reference": 147
+      },
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5432536996074427,
+        "brier": 0.24771884399922736,
+        "changed_vs_reference": 105
+      },
+      "mean": {
+        "ba": 0.539267186295131,
+        "brier": 0.2477597717579536,
+        "changed_vs_reference": 230
+      },
+      "single": {
+        "ba": 0.5315566287625095,
+        "brier": 0.2477077998498074,
+        "changed_vs_reference": 227
+      }
+    }
+  },
+  "protocol": "304e6081aac496f42b172b8e3250b2c5fc46aa10",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "repairs_harms": {
+    "augment": [
+      67,
+      80
+    ],
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      50,
+      55
+    ],
+    "mean": [
+      108,
+      122
+    ],
+    "single": [
+      100,
+      127
+    ]
+  }
+}
