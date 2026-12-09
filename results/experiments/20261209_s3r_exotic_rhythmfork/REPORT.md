@@ -1,0 +1,7 @@
+# H1-924 · RHYTHMFORK
+Deux voix (corps et mèche) peuvent chacune répéter un rythme, mais sans période commune encore compatible avec leurs préfixes. La grammaire coupe à cette incompatibilité, pas au simple fait qu’une voix soit irrégulière. Par exemple, après six symboles, `+-+-+-` et `++-++-` ont respectivement des périodes de deux et trois sans période commune ayant au moins deux cycles observés. [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/rhythmfork_h1_924.py) · [Agrégats](metrics.json).
+
+- **M1** : 86 fermetures sur 43 800 origines, mais seulement 10 fermetures TRAIN long (7 court), sous le seuil 40. Aucun modèle M1 principal ajusté ; le score identique à CUT est un repli. « Pas de période commune », sans exiger deux rythmes attestés, ferme 43 792 fois et donne 55,704 % TRAIN long. « Deux rythmes quelconques » ferme 2 521 fois et donne 55,695 %.
+- **M5** : 172 fermetures et 41 exemples TRAIN long, ce qui autorise l’ajustement du même mécanisme. **55,708 %** contre **55,714 % CUT** sur toutes les origines. M5 court reste sous le seuil (26) ; aucune fermeture partagée M1/M5 sur MONITOR. Pas d’avantage établi.
+
+Le critère porte sur les périodes compatibles avec les observations disponibles, pas sur l’existence d’un multiple commun théorique. Il est strict et dépend de la résolution. Double audit déterministe contre une énumération indépendante, puis deux replays CPU octet pour octet ; données et prévisions par origine privées, réserve fermée. Une nouvelle grammaire testée au registre via M5 seulement.
