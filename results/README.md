@@ -1450,6 +1450,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [790 REPORATION](experiments/20261209_s3r_exotic_reporation/REPORT.md) : cinq repos New York Fed, refus hypothécaires 100 % puis 0 % à plafond constant ; aucune heure publique ni score.
 - [791 SIGNEDLOOP](experiments/20261209_s3r_exotic_signedloop/REPORT.md) : aire orientée corps/mèches 55,690 %, aire absolue 55,747 % nominal, aucun gain établi sur CUT.
 - [792 JOINTNULL](experiments/20261209_s3r_exotic_jointnull/REPORT.md) : 2/15 variantes au-dessus de CUT, maximum +0,011 point, 94,8 % des simulations communes dépassent ce maximum.
+- [793 LOOPTRANSFER](experiments/20261209_s3r_exotic_looptransfer/REPORT.md) : transfert Bitstamp→Binance 56,096 % contre 55,998 % sans aire, CUT 56,150 % sur 36 640 heures, pas de nouveau repère.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
