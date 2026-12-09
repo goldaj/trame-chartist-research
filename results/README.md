@@ -1356,6 +1356,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [733 SCALELEXICON](experiments/20261209_s3r_exotic_scalelexicon/REPORT.md) : H1→H2 1,40106 bit/symbole ; direction horaire 55,546 % contre 55,714 % CUT.
 - [734 GAPDIALOGUE](experiments/20261209_s3r_exotic_gapdialogue/REPORT.md) : correspondances corps/mèches avec sauts, 55,620 % contre 55,714 % CUT ; pas de gain établi.
 - [735 MISSINGPHRASE](experiments/20261209_s3r_exotic_missingphrase/REPORT.md) : rareté d'un couple corps/mèche, 55,559 % contre 55,714 % CUT ; les marges indépendantes codent mieux les couples.
+- [736 SUPPLIERCLOCK](experiments/20261209_s3r_exotic_supplierclock/REPORT.md) : quatre éditions des Fed régionales ; divergence de délais vérifiée, couverture non qualifiée, pas de fit.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
