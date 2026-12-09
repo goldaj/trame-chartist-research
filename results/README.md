@@ -1768,3 +1768,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - H1-917 [JOINBACK](experiments/20261209_s3r_exotic_joinback/REPORT.md) : les lectures concurrentes convergent, 6 267 fermetures M1 ; 55,675 % contre 55,714 % CUT.
 
 - D1-831 [MACROLEAD](experiments/20261209_s3r_d1_macrolead/REPORT.md) : cohorte d’avril non ajustée (5 mois M2), sensibilité juillet 51,824 % sans PAXG ou 50,083 % avec sur 170 jours, contre 54,404 % TWIN.
+
+- H1-918 [FILECLOCK](experiments/20261209_s3r_exotic_fileclock/REPORT.md) : sur 12 séances, clôture +1 h précède de 476 heures la première grille compatible avec le fichier SPX du lendemain. Aucun cours ni fit.
