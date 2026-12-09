@@ -1,0 +1,109 @@
+"""D1-833: a unique nonzero cyclic shift identifies the prefix boundary."""
+import json,sys
+from hashlib import sha256
+from pathlib import Path
+import numpy as np
+from research.token_grammar import triscope as tr
+from research.token_grammar.wickchoir import read,summary
+from research.token_grammar.minutelength_h1_814 import gather,fit
+from research.token_grammar.halfplaneseal_h1_915 import fields
+
+PROTOCOL="89cfea8c6ff19853c74550908cab225ddabb34a1"
+
+def orbit(x,y,step):
+    out={m:np.zeros((len(x),9)) for m in ("full","hist","direct")}
+    for j in range(4,min(x.shape[1],8)+1):
+        a,b=x[:,:j],y[:,:j]
+        ordinary=(a==b).all(1)
+        nonconstant=(a[:,:1]!=a).any(1)&(b[:,:1]!=b).any(1)
+        first=np.stack([(a==np.roll(b,k,1)).all(1) for k in range(j)],1)
+        unique=first.sum(1)==1
+        hist=(np.sort(a,axis=1)==np.sort(b,axis=1)).all(1)
+        for k,r in (("full",unique&~ordinary),("hist",hist),("direct",ordinary)):
+            good=r&nonconstant&(out[k][:,0]==0)
+            q=np.where(k=="full",first[good].argmax(1),0)
+            u=np.where(k=="full",q/j,np.zeros(len(q))) if k=="full" else np.zeros(int(good.sum()))
+            z=u*2*np.pi
+            out[k][good]=np.c_[np.ones(int(good.sum())),np.full(int(good.sum()),j*step/360),u,
+                np.sin(z),np.cos(z),a[good].mean(1),abs(a[good]).mean(1),
+                abs(b[good]).mean(1),a[good,-1]]
+    return out
+
+def check():
+    a=np.array([[1,1,-1,0,1,-1]])
+    b=np.array([[-1,0,1,1,1,-1]])
+    r=orbit(a,b,1)
+    assert r["full"][0,1]==4/360 and r["full"][0,2]==.5
+    np.testing.assert_array_equal(r["full"],orbit(a[:,:4],b[:,:4],1)["full"])
+    s=np.array([[1,-1,1,-1]])
+    p=orbit(s,-s,1)
+    assert not p["full"].any() and p["hist"].any()
+    assert orbit(s,s,1)["direct"].any() and not orbit(s,s,1)["full"].any()
+    assert not any(v.any() for v in orbit(np.zeros_like(s),np.zeros_like(s),1).values())
+
+def phrase(x,step):
+    a=fields(x.reshape(-1,60,5),step)
+    return orbit(*np.sign(np.round(a,12)).transpose(2,0,1),step)
+
+def forms(ts,x,end):
+    hits={k:np.zeros((len(end),9)) for k in ("full","coarse","hist","direct")}
+    valid=np.zeros(len(end),bool)
+    for a in range(0,len(end),96):
+        s=slice(a,a+96)
+        expected=end[s,None]-60*np.arange(359,-1,-1)
+        ix=np.minimum(np.searchsorted(ts,expected),len(ts)-1)
+        x0=x[ix]
+        valid[s]=(ts[ix]==expected).all(1)&np.isfinite(x0).all((1,2))
+        u=phrase(x0,1)
+        u["coarse"]=phrase(x0,5)["full"]
+        for k,r in u.items():
+            z=r.reshape(len(x0),6,9);flag=z[:,:,0]>0
+            j=flag.argmax(1);f=z[np.arange(len(z)),j]
+            f[:,1]+=j/6
+            f[~flag.any(1)]=0
+            hits[k][s]=f
+    return hits,valid
+
+def run(out):
+    check();root=Path(".");f=root/"input"
+    pins=tr.validate_minute_sources(f,root/"input-manifest.json")
+    assert sha256(tr.files(f,"H1")[0].read_bytes()).hexdigest()==tr.SOURCE
+    dt,base=tr.daily_record(root,38);t,y,p,q=(dt[n] for n in ("t","y","prior","additive"))
+    assert len(t)==1826 and t.max()<tr.END
+    ht,hx=read("H1",f,tr.H1);mt,mx=read("M1",f,60)
+    stamp=lambda x:int(np.datetime64(x,"s").astype(int))
+    ts=ht[(ht>=stamp("2013-01-01"))&(ht%tr.DAY==0)]
+    old,oo=gather(ht,np.log(hx[:,3]),ts,tr.DAY,1);yy=old[:,-1]>old[:,0]
+    ii=np.searchsorted(ts,t)
+    assert np.array_equal(ts[ii],t) and np.array_equal(yy[ii],y)
+    end=ts-2*tr.DAY
+    a,v=forms(mt,mx,end)
+    good=oo&v
+    embargo=stamp("2017-01-01")-20*tr.DAY
+    short=(ts>=stamp("2015-01-01"))&(ts<embargo)&good
+    rich=(ts<embargo)&good
+    adj=good[ii];pp={"base":q.copy()};counts={};age={}
+    assert rich.sum()>short.sum()>500 and adj.any()
+    train_emissions={}
+    mat=a
+    for name,qx in mat.items():
+        sel=ii[adj];closed=qx[sel,0]>0
+        counts[name]=int(closed.sum());age[name]=float(360*np.mean(qx[sel,1][closed])) if closed.any() else None
+        for label,train in (("short",short),("long",rich)):
+            k=name+"_"+label
+            c=adj&(qx[ii,0]>0);eligible=train&(qx[:,0]>0)
+            pp[k]=q.copy();train_emissions[k]=int(eligible.sum())
+            if eligible.sum()>=40 and c.any():pp[k][c]=np.clip(q[c]+.5*fit(qx,yy,eligible,ii[c]),0,1)
+    pp["cross"]=pp.pop("full_long")
+    primary=adj&(mat["full"][ii,0]>0);overlap=primary&(mat["coarse"][ii,0]>0)
+    sub=lambda keep: summary(t[keep],y[keep],p[keep],{k:v[keep] for k,v in pp.items()}) if keep.sum()>=40 and np.unique(y[keep]).size==2 else None
+    result=dict(protocol=PROTOCOL,implementation_sha256=sha256(Path(__file__).read_bytes()).hexdigest(),
+      minute_pins=pins,h1_sha256=tr.SOURCE,reference_sha256=base,n_short=int(short.sum()),n_long=int(rich.sum()),
+      coverage=int(adj.sum()),counts=counts,train_emissions=train_emissions,mean_close_minutes=age,
+      shared_closed=sub(overlap),n_shared=int(overlap.sum()),primary_closed=sub(primary),
+      matched=summary(t[adj],y[adj],p[adj],{k:v[adj] for k,v in pp.items()}),pooled=summary(t,y,p,pp))
+    out.mkdir(parents=True,exist_ok=True)
+    (out/"metrics.json").write_text(json.dumps(result,sort_keys=True,indent=2)+"\n")
+    np.savez_compressed(out/"private_predictions.npz",t=t,y=y,prior=p,adjustable=adj,**pp)
+if __name__=="__main__":
+    run(Path(sys.argv[1]))
