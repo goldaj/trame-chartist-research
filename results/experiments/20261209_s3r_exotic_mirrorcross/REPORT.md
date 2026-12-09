@@ -1,0 +1,6 @@
+# H1-927 · MIRRORCROSS
+Le token ferme quand ce qui ressemblait davantage à une lecture corps/mèche en ordre direct ressemble ensuite davantage à une lecture inversée, ou l’inverse. Pour être certifiée, une orientation doit avoir au moins deux concordances de plus. Toutes les bougies du préfixe sont déjà fermées au moment de la comparaison. [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/mirrorcross_h1_927.py) · [Agrégats](metrics.json).
+
+Sur **43 800 origines** : **29 711** fermetures M1, 15 minutes en médiane. **55,688 %** avec le TRAIN long, contre **55,714 % CUT**, écart −0,026 point (IC mois [−0,095 ; +0,039]). En TRAIN court, 55,713 %. La première certification seule donne 55,696 % (43 471 fermetures), le témoin par décalage d’un cran 55,691 % (8 613 fermetures). Aucune de ces comparaisons n’établit une amélioration.
+
+M5 TRAIN long **55,679 %** et 1 715 fermetures, dont 1 226 aux mêmes origines que M1. Même repère lorsque le token ne ferme pas. Les tests contrôlent le miroir entre les deux voies, la première orientation opposée et l’invariance sous prolongation. Deux replays CPU finaux identiques octet pour octet ; données et prévisions par origine privées, réserve 2022–26 fermée.
