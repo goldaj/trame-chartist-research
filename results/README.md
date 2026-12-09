@@ -719,6 +719,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [729 MINUTELENGTH-D1](experiments/20261209_s3r_d1_minutelength/REPORT.md) : 1 435 contre 706 jours TRAIN, 167 déclenchements minute en plus ; aucun gain établi sur TWIN.
 - [730 JOINTMISREAD](experiments/20261209_s3r_d1_jointmisread/REPORT.md) : première erreur conjointe H1/M1, 53,088 % contre lecture H1 seule 53,893 % et TWIN 54,521 %.
 - [731 SEAMCONFIRM](experiments/20261209_s3r_d1_seamconfirm/REPORT.md) : 1 026 confirmations minute/heure, 54,056 % contre TWIN 54,521 %, témoin minute retardé 54,029 %.
+- [732 ANAGRAMCUT](experiments/20261209_s3r_d1_anagramcut/REPORT.md) : même inventaire de symboles, ordre différent ; 54,013 % en TRAIN long contre 53,021 % court et TWIN 54,521 %.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
