@@ -1388,6 +1388,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [749 ACCENTLAG](experiments/20261209_s3r_exotic_accentlag/REPORT.md) : interaction dirigée volume/prix 55,468 % contre CUT 55,714 % ; déficit apparié.
 - [750 VOLMATURITYCLOCK](experiments/20261209_s3r_exotic_volmaturityclock/REPORT.md) : indice Cboe à 9 jours diffusé depuis 2013, pas 2011 ; VIX1D exclu avant 2022.
 - [751 BITBUDGET](experiments/20261209_s3r_exotic_bitbudget/REPORT.md) : frontière à huit bits de surprise, 55,658 %, témoin fixe 55,637 %, CUT 55,714 %.
+- [752 GRAMMARINNOVATION](experiments/20261209_s3r_exotic_grammarinnovation/REPORT.md) : reconstruction corps −0,96 % d’erreur, innovation directionnelle 55,357 % contre CUT 55,714 %.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
