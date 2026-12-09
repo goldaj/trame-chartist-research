@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 02 h 45 : 754 cycles horaires et 669 quotidiens
+
+- 1 423 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- H+1 : [longueur du suffixe certifié](../results/experiments/20261209_s3r_exotic_minwitness/REPORT.md) : 12 h médianes, 55,722 % sans avantage établi. [Arbre de vote](../results/experiments/20261209_s3r_exotic_votetree/REPORT.md) : 55,450 % contre 55,719 % avec ordre permuté.
+- J+1 : [éditions JOLTS 2015](../results/experiments/20261209_s3r_d1_quitbridge15/REPORT.md) et [2017](../results/experiments/20261209_s3r_d1_quitbridge17/REPORT.md). 22 premières éditions d'avant 2017 pour l'historique et 12 du millésime d'observation 2017 pour la qualification de mesure, sans fit. En 2017, 18 révisions de niveau sur 22 sont invisibles dans les taux arrondis.
+
 ## 9 décembre, 02 h 25 : 750 cycles horaires et 665 quotidiens
 
 - 1 415 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
