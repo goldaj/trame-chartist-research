@@ -1800,3 +1800,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - H1-925 [PARETOSWEEP](experiments/20261209_s3r_exotic_paretosweep/REPORT.md) : 1 919 fermetures M1 quand deux compromis sortent sans record, 55,711 % contre 55,714 % CUT.
 
 - D1-839 [WORLDTOKEN](experiments/20261209_s3r_d1_worldtoken/REPORT.md) : première prévision exacte sur cinq blocs, 6/274 contre 1/274, aucun des 17 jours d’annonce macro. Cible distincte de la direction BTC.
+
+- H1-926 [CPITIMETABLE](experiments/20261209_s3r_exotic_cpitimetable/REPORT.md) : 6/9 éditions CPI qualifiées retrouvées par calendrier, 9/9 en recoupant trois sources officielles ; aucune prévision de contenu.
