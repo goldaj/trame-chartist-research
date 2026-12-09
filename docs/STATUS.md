@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 08 h 54 Strasbourg : 162 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **162 grammaires vérifiées** ; **1 567 cycles et audits** au total (826 horaires, 741 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN**, et les objectifs 60 %/70 % ne sont pas atteints. Réserve 2022–26 fermée.
+- [H+1 : rupture entre cours et résidence](../results/experiments/20261209_s3r_exotic_residencebreak/REPORT.md), minute 55,656 %, témoin 5 min 55,732 % sans gain établi. [Double saut d’échelon](../results/experiments/20261209_s3r_exotic_gapreturn/REPORT.md), minute 55,676 %. [Clauses ouvertes](../results/experiments/20261209_s3r_exotic_opensemantics/REPORT.md), expliciter le repli CUT empêche une correction sur des clauses non closes, sans gain établi.
+- [J+1 : même effectif, âge différent](../results/experiments/20261209_s3r_d1_agematch/REPORT.md), deux choix de 705 jours d’âges voisins donnent 51,471 % ou 53,750 %, pas d’attribution à l’âge seul. [Écho de trajets opposés](../results/experiments/20261209_s3r_d1_antiphon/REPORT.md), 43 fermetures TRAIN anciennes, zéro en MONITOR. [Résolution d’un vote cyclique](../results/experiments/20261209_s3r_d1_ballotresolve/REPORT.md), 54,970 % court et 54,368 % long, avantage non établi.
+- [Macro agricole](../results/experiments/20261209_s3r_exotic_cropclock/REPORT.md) et [prolongement pré-2017](../results/experiments/20261209_s3r_d1_cropold/REPORT.md) : huit éditions originales USDA 2013–21 contrôlées ; octobre 2013 et janvier 2019 officiellement absents ; pas d’horloge de première réception ni de prévision.
+
 ## 9 décembre, 08 h 36 Strasbourg : 158 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **158 grammaires vérifiées**. **1 559 cycles et audits** au total (822 horaires et 737 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN**, et les objectifs 60 %/70 % ne sont pas atteints. Réserve 2022–26 fermée.
