@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 15 h 04 Strasbourg : 247 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **247 grammaires**, **1 715 cycles et audits** (900 horaires, 815 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : RECOVERABLEMIX](../results/experiments/20261209_s3r_exotic_recoverablemix/REPORT.md), 45 champs récupérables par token, 55,380 %. [AREARETURN](../results/experiments/20261209_s3r_exotic_areareturn/REPORT.md), 7 031 boucles corps/mèche à aire non nulle, 55,729 % et écart non établi.
+- [J+1 : GRAYCHORD](../results/experiments/20261209_s3r_d1_graychord/REPORT.md), quatre arêtes orientées suivies d’un saut, seulement 12 fermetures M1 en apprentissage long. [GRAYMASK](../results/experiments/20261209_s3r_d1_graymask/REPORT.md), les interruptions historiques 2015–16 descendent de 69,32 % à 0,82 % de fermetures sur les fenêtres hôtes 2021 ; diagnostic sans prédiction.
+
 ## 9 décembre, 14 h 54 Strasbourg : 245 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **245 grammaires**, **1 711 cycles et audits** (898 horaires, 813 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
