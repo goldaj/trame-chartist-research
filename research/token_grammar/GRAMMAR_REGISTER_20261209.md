@@ -1,4 +1,4 @@
-# Registre · 234 grammaires distinctes vérifiées au sens retenu
+# Registre · 235 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -275,3 +275,5 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - H1-888 [PROJECTIVEHINGE](../../results/experiments/20261209_s3r_exotic_projectivehinge/REPORT.md) · Ferme au premier renversement du signe séparant les birapports temporel et de log-prix des quatre derniers records de même côté.
 
 - D1-804 [PALIPULSE](../../results/experiments/20261209_s3r_d1_palipulse/REPORT.md) · Après preuve de quatre courses closes, ponctue un palindrome de durées avec asymétries d’intensité du volume de signes opposés entre paires intérieure et extérieure.
+
+- D1-805 [WICKRESOLVE](../../results/experiments/20261209_s3r_d1_wickresolve/REPORT.md) · Ferme lorsque le côté du dernier franchissement ambigu de deux barrières devient observable, avec une clôture encore intérieure.
