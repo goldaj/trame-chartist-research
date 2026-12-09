@@ -812,6 +812,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [822 WORLDCPIHEAD](experiments/20261209_s3r_d1_worldcpihead/REPORT.md) : inflation initiale, 6 éditions TRAIN et 6 d’évaluation ; 49,68 % contre TWIN 54,40 % sur 170 dates.
 - [823 TILEVERDICT](experiments/20261209_s3r_d1_tileverdict/REPORT.md) : pavage corps et mèches, règle principale trop rare ; classe unique ajustée à 51,555 % contre TWIN 54,521 %.
 - [824 MACROSYNC](experiments/20261209_s3r_d1_macrosync/REPORT.md) : 280 dates mais seulement 18 couples M2/CPI, antidater M2 falsifie 230 disponibilités ; aucun ajustement.
+- [825 CARRYFRACTURE](experiments/20261209_s3r_d1_carryfracture/REPORT.md) : les restes se retournent sur retenue exclusive sans inversion des niveaux, 53,478 % contre TWIN 54,521 %.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
