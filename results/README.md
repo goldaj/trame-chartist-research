@@ -809,6 +809,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [819 WORLDVOL](experiments/20261209_s3r_d1_worldvol/REPORT.md) : le quatrième bloc VIX3M/VIX fait 51,62 %, contre 57,42 % pour trois marchés, mêmes 275 dates.
 - [820 SUFFIXVERDICT](experiments/20261209_s3r_d1_suffixverdict/REPORT.md) : les meilleures lectures communes s’allongent et n’ont plus qu’une fin, 52,894 % contre 54,521 %.
 - [821 WORLDCPI](experiments/20261209_s3r_d1_worldcpi/REPORT.md) : 122 dates en support TRAIN ne représentent que quatre éditions CPI admissibles, aucun ajustement.
+- [822 WORLDCPIHEAD](experiments/20261209_s3r_d1_worldcpihead/REPORT.md) : inflation initiale, 6 éditions TRAIN et 6 d’évaluation ; 49,68 % contre TWIN 54,40 % sur 170 dates.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
