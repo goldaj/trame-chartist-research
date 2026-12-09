@@ -1,0 +1,3 @@
+# D1-676 · JOLTSSEAM
+
+Compléter seulement observations novembre/décembre 2016, originales sorties début 2017, tables 4/5, niveaux et taux désaisonnalisés, dates et heures. Assembler les 7 lots précédents (D1-664, 668–669, 671–672, 674–675) et les deux nouvelles éditions, trier par publication, vérifier mois continu et heure. Marquer à part les révisions d'une édition annuelle, et définir la variable de révision uniquement par deux éditions adjacentes, jamais à la date d'observation. Étiqueter TRAIN pour dates de publication strictement pré-2017, MONITOR après ; pour les deux horizons, première origine strictement postérieure à la publication nominale, stress +1 h horaire. Aucun fit ni label BTC ; aucun bulletin 2022.
