@@ -1,0 +1,131 @@
+{
+  "additional_native_passes": 2,
+  "attempts": {
+    "2019-04-10.native.json": {
+      "bytes": 13234,
+      "sha256": "345f3fa62dfdc1faf77c2f8ff48f96f7508971beaf13986c9a42f92d1cf47f7c"
+    },
+    "2021-02-10.parquet": {
+      "bytes": 50197,
+      "sha256": "ad30cf212dfc638e21afac95298b347554b89a5601729b96a0dfbe1594239816"
+    }
+  },
+  "details": {
+    "2019-04-10": {
+      "aggregate_3600": {
+        "field_agreements": [
+          24,
+          24,
+          24,
+          24,
+          24
+        ],
+        "first_only": 0,
+        "n_overlap": 24,
+        "other_only": 0
+      },
+      "anchor_3600_sha256": "b16b92517e0dd19f966d247de984269bf40f78a52919c4e2e86c7f0e0df9abe8",
+      "minute_native": {
+        "field_agreements": [
+          240,
+          240,
+          240,
+          240,
+          240
+        ],
+        "first_only": 0,
+        "n_overlap": 240,
+        "other_only": 0
+      },
+      "mirror_day_rows": 1440,
+      "mirror_sha256": "078d1a7738df87e26e69535c718fec12eff7c3f53ddf7bf9db837252362493ad",
+      "native_metadata": {
+        "idempotent_duplicates": 0,
+        "outside": 1,
+        "zero_volume": 0
+      },
+      "native_pass": true,
+      "native_sha256": "345f3fa62dfdc1faf77c2f8ff48f96f7508971beaf13986c9a42f92d1cf47f7c",
+      "parquet_metadata": {
+        "idempotent_duplicates": 0,
+        "outside": 0,
+        "zero_volume": 0
+      },
+      "schema": {
+        "close": "DOUBLE",
+        "high": "DOUBLE",
+        "low": "DOUBLE",
+        "open": "DOUBLE",
+        "time": "TIMESTAMP WITH TIME ZONE",
+        "volume": "DOUBLE"
+      }
+    },
+    "2021-02-10": {
+      "aggregate_300": {
+        "field_agreements": [
+          288,
+          288,
+          288,
+          288,
+          288
+        ],
+        "first_only": 0,
+        "n_overlap": 288,
+        "other_only": 0
+      },
+      "aggregate_3600": {
+        "field_agreements": [
+          24,
+          24,
+          24,
+          24,
+          24
+        ],
+        "first_only": 0,
+        "n_overlap": 24,
+        "other_only": 0
+      },
+      "anchor_300_sha256": "63bd50a99da2e89784a362a35d00653fb38c6bdd15ee9491ea256c9c185479a6",
+      "anchor_3600_sha256": "dab174b492cd590301860963e3124e823783d4dd6350018367975f1b94f34636",
+      "minute_native": {
+        "field_agreements": [
+          240,
+          240,
+          240,
+          240,
+          240
+        ],
+        "first_only": 0,
+        "n_overlap": 240,
+        "other_only": 0
+      },
+      "mirror_day_rows": 1440,
+      "mirror_sha256": "ad30cf212dfc638e21afac95298b347554b89a5601729b96a0dfbe1594239816",
+      "native_metadata": {
+        "idempotent_duplicates": 0,
+        "outside": 1,
+        "zero_volume": 0
+      },
+      "native_pass": true,
+      "native_sha256": "a42ae98ff1043e96750cbfce9f735ea6a304608fd879aeaed217adbe8274ebe7",
+      "parquet_metadata": {
+        "idempotent_duplicates": 0,
+        "outside": 0,
+        "zero_volume": 0
+      },
+      "schema": {
+        "close": "DOUBLE",
+        "high": "DOUBLE",
+        "low": "DOUBLE",
+        "open": "DOUBLE",
+        "time": "TIMESTAMP WITH TIME ZONE",
+        "volume": "DOUBLE"
+      }
+    }
+  },
+  "duckdb": "1.4.3",
+  "implementation_sha256": "91cd81bab88652fb9d52a3ccbd0eda5bc256be9b2d57cf04143c529fe757a77f",
+  "protocol": "cb53dff0147848633001bea93f2f2e2069403894",
+  "revision": "36fcf0e36b2fc8db0ad876079f924e269d33966f",
+  "trained": false
+}
