@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 09 h 19 Strasbourg : 166 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **166 mécanismes vérifiés**. **1 577 cycles et audits** au total (831 horaires, 746 quotidiens), objectifs inchangés. CUT **55,714 %**, TWIN **54,521 %**, 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : inversion de Simpson](../results/experiments/20261209_s3r_exotic_simpsoncut/REPORT.md), 1 512 frontières, 34 décisions modifiées et score exactement égal à CUT. [Resynchronisation des horloges](../results/experiments/20261209_s3r_exotic_clockresync/REPORT.md), 55,629 % contre CUT. [Or bid avant PAXG](../results/experiments/20261209_s3r_exotic_xaubrokerclock/REPORT.md), archive H1 disponible sur le catalogue mais binaire non obtenu, trois mois M1 vérifiés et toutes les heures des samedis plates. [Pilote](../results/experiments/20261209_s3r_exotic_xauminipilot/REPORT.md), 54,669 % contre BTC seul 55,361 % et CUT 55,781 % sur 455 heures identiques, pas de gain.
+- [J+1 : filtre strict sur 2012](../results/experiments/20261209_s3r_d1_earliestcarry/REPORT.md), 87 fermetures TRAIN anciennes en plus, 54,690 % contre 54,351 % sans 2012 et TWIN 54,521 % ; gain nominal, pas confirmé contre TWIN. [Pivot d’effort](../results/experiments/20261209_s3r_d1_effortpivot/REPORT.md), 54,080 % avec TRAIN long. [Token enrichi](../results/experiments/20261209_s3r_d1_ballotrich/REPORT.md), reconstructibilité 485/485 et pas de progrès directionnel. [Prochain symbole](../results/experiments/20261209_s3r_d1_ballotnext/REPORT.md), 73,44 % brut en disant toujours « ouvert » ; le token riche ne bat pas les fréquences.
+
 ## 9 décembre, 08 h 54 Strasbourg : 162 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **162 grammaires vérifiées** ; **1 567 cycles et audits** au total (826 horaires, 741 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN**, et les objectifs 60 %/70 % ne sont pas atteints. Réserve 2022–26 fermée.
