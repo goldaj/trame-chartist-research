@@ -716,6 +716,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [726 SMAPUBLIC](experiments/20261209_s3r_d1_smapublic/REPORT.md) : cinq enquêtes BCE 2021, résultats 20–22 jours après collecte selon les fichiers ; millésime public d’origine non recoupé, aucun score.
 - [727 STUDENTHEAD](experiments/20261209_s3r_d1_studenthead/REPORT.md) : direction dérivée du rendement 53,605 %, Student fixe 53,631 %, sous TWIN 54,521 %, variante or sans gain.
 - [728 METALROTATION](experiments/20261209_s3r_d1_metalrotation/REPORT.md) : sur neuf éditions COMEX, tensions nettes or/cuivre dans 5/8 transitions, or/argent 1/8, aucun score.
+- [729 MINUTELENGTH-D1](experiments/20261209_s3r_d1_minutelength/REPORT.md) : 1 435 contre 706 jours TRAIN, 167 déclenchements minute en plus ; aucun gain établi sur TWIN.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
