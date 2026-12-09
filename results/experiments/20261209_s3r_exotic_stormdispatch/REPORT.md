@@ -1,0 +1,10 @@
+# H1-745 · STORMDISPATCH — retenir l'heure publiée, pas le nom du fichier
+
+| Source d'époque | Émission nominale UTC | Heure physique de la réanalyse | Première clôture H1 strictement après, sans puis avec marge d'une heure |
+|---|---|---|---|
+| [Harvey, bulletin 23](https://www.nhc.noaa.gov/archive/2017/al09/al092017.public.023.shtml) | 26 août 2017, 03 h 00 | [26 août, 03 h 00](https://www.nhc.noaa.gov/data/tcr/AL092017_Harvey.pdf#page=3) | 04 h 00 / 05 h 00 |
+| [Ida, mise à jour spéciale](https://www.nhc.noaa.gov/archive/2021/al09/al092021.update.08291653.shtml) | 29 août 2021, 16 h 55 | [29 août, 16 h 55](https://www.nhc.noaa.gov/data/tcr/AL092021_Ida.pdf#page=4) | 17 h 00 / 18 h 00 |
+
+L'heure nominale et la meilleure estimation physique coïncident ici. Cela ne garantit ni diffusion effective à la minute, ni première réception. Le nom de fichier d'Ida contient `08291653` alors que le texte officiel donne 16 h 55 UTC. C'est l'heure du corps d'édition qui fixe le repère conservateur. Le [bulletin Harvey de 21 h UTC](https://www.nhc.noaa.gov/archive/2017/al09/al092017.public.022.shtml) évoquait déjà l'arrivée prévue : ne pas confondre anticipation publique, constat d'arrivée et effet que le marché aurait déjà intégré. Une [discussion ultérieure d'Ida à 21 h UTC](https://www.nhc.noaa.gov/archive/2021/al09/al092021.discus.015.shtml?lang=en) reprend le constat, mais n'est pas le premier bulletin vérifié ici.
+
+**Qualification ponctuelle, pas de signal BTC testé.** Deux événements ne suffisent pas. Une étude exploitable définirait avant le test une liste complète de zones portuaires, joindrait d'abord un indicateur contemporain de perturbation physique/WTI hors marché fermé, et comparerait aux origines de même saison hors événement. Distinguer annonce exceptionnelle, attente préalable et activité effectivement interrompue ; ne pas convertir des répétitions horaires du même bulletin en nouveaux événements. [Protocole](PROTOCOL.md) gelé avant l'audit, aucune réserve ouverte.
