@@ -1,4 +1,4 @@
-# Registre · 176 grammaires distinctes vérifiées au sens retenu
+# Registre · 177 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -210,3 +210,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - D1-752 [QUOTEHANDOFF](../../results/experiments/20261209_s3r_d1_quotehandoff/REPORT.md) : couper quand le terme dominant bascule entre deux séries cotées sans que leurs signes opposés changent.
 - H1-838 [ALTLADDER](../../results/experiments/20261209_s3r_exotic_altladder/REPORT.md) : fermer lors du basculement de la plus longue sous-suite alternée entre une progression d’amplitude croissante et décroissante.
 - D1-753 [CLIPTREE](../../results/experiments/20261209_s3r_d1_cliptree/REPORT.md) : couper à la première divergence de signe entre la saturation cumulée et l’arbre équilibré ; activée à 5 min.
+- D1-755 [TAILRANK](../../results/experiments/20261209_s3r_d1_tailrank/REPORT.md) : couper lorsqu’ôter la fin de deux heures change leur ordre de rang, sans inverser leurs signes individuels.
