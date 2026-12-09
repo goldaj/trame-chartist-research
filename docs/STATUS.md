@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 06 h 05 : 794 cycles horaires et 709 quotidiens
+
+- 1 503 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [H+1 JOINTNULL](../results/experiments/20261209_s3r_exotic_jointnull/REPORT.md) : 2/15 variantes principales devant CUT, meilleur +0,011 point ; la simulation commune dépasse ce meilleur écart dans 94,8 % des tirages. [Transfert de l'aire](../results/experiments/20261209_s3r_exotic_looptransfer/REPORT.md) : 56,096 % vs marges 55,998 % et CUT 56,150 % sur 36 640 heures appariées, aucun nouveau repère.
+- [J+1 EXTREMESHEAD](../results/experiments/20261209_s3r_d1_extremeshead/REPORT.md) : apprendre l'ordre des extrema avec la direction 54,622 %, contre TWIN 54,521 %, deux corrections nettes et gain non établi. [Dictionnaire de phase](../results/experiments/20261209_s3r_d1_phasedictionary/REPORT.md) : 53,207 %, aucun mot entier retrouvé dans 7 304 tranches.
+- [Tirages de dollars offshore](../results/experiments/20261209_s3r_d1_swaptenor/REPORT.md) : huit tirages sur deux dates d'opération pour un règlement, 69,95 % à 84 jours. [Contrôle japonais](../results/experiments/20261209_s3r_exotic_swapclockjp/REPORT.md) : neuf montants et échéances recoupés après changement de cadence ; heure publique effective non vérifiée. [Repos fin septembre 2019](../results/experiments/20261209_s3r_d1_repotenor/REPORT.md) : accorder +46,8 % au total ne signifie pas davantage de demande overnight (−45,5 %). Audits de source sans score.
+
 ## 9 décembre, 05 h 45 : 790 cycles horaires et 705 quotidiens
 
 - 1 495 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
