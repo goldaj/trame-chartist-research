@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 16 h 41 Strasbourg : 263 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **263 grammaires**, **1 753 cycles et audits** (920 horaires, 833 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN**, objectifs 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : LEADHANDOFF](../results/experiments/20261209_s3r_exotic_leadhandoff/REPORT.md), 141 inversions du meneur avec ETH synchronisé contre 144 avec ETH retardé ; 53,698 % contre 53,744 % CUT à heures communes. [WORLDCAPACITY](../results/experiments/20261209_s3r_exotic_worldcapacity/REPORT.md), entraînement plus long et réseau plus large ne changent aucune décision CUT après pénalisation.
+- [J+1 : PIERCEGAP](../results/experiments/20261209_s3r_d1_piercegap/REPORT.md), 1 800 fermetures M1 par couverture de niveaux corps/mèches, 53,275 %. [ORBITKEY](../results/experiments/20261209_s3r_d1_orbitkey/REPORT.md), rotation unique corps/mèche : 55,394 % en TRAIN court contre 53,043 % en TRAIN long, sans amélioration établie sur TWIN.
+
 ## 9 décembre, 16 h 33 Strasbourg : 260 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **260 grammaires**, **1 749 cycles et audits** (918 horaires, 831 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN**, objectifs 60 %/70 % non atteints et réserve 2022–26 fermée.
