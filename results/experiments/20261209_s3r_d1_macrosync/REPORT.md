@@ -1,5 +1,7 @@
 # D1-824 · MACROSYNC
 
+> Addendum du 9 décembre : [D1-826](../20261209_s3r_d1_m2seamrepair/REPORT.md) vérifie que le format hebdomadaire du 11 février 2021 contenait déjà la mesure mensuelle de janvier. Le périmètre et les résultats de ce rapport restent ceux du panel initial.
+
 **Le token monde compose les éditions connues, pas les événements simultanés.** Les horloges distinctes de [M2, Fed H.6](https://www.federalreserve.gov/releases/h6/) et de [CPI-U, BLS](https://www.bls.gov/bls/news-release/cpi.htm) ne donnent **aucune publication exactement simultanée** dans le lot. Garder la dernière version réellement disponible de chaque côté (au plus 35 jours) fournit **280 jours communs** en 2021 sur le support BTC/ETH/BTC/PAXG, mais seulement **18 couples distincts**, 10 éditions M2 et 9 CPI. L’apprentissage joint d’origine, avant avril 2021 et après purge, ne contient aucun jour avec les deux blocs : le M2 mensuel débute en février, et une édition CPI alors admissible arrive trop tard pour cette coupure. Pas d’ajustement.
 
 | Jointe sur les mêmes historiques | Ce qui change |
