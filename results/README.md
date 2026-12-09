@@ -1462,6 +1462,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [796 EURHOUR](experiments/20261209_s3r_exotic_eurhour/REPORT.md) : 168 heures BTC/USD et BTC/EUR, 38 signes strictement opposés sur 167 rendements et six ouvertures USD divergentes du cache ; aucun fit.
 - [797 EURHOURPANEL](experiments/20261209_s3r_exotic_eurhourpanel/REPORT.md) : sur cinq autres semaines, contradictions EUR/USD 9,58 % le week-end contre 10,25 % en semaine ; 840 clôtures USD recoupées, aucun fit.
 - [798 ETHTEACHER](experiments/20261209_s3r_exotic_ethteacher/REPORT.md) : entraînement sur ETH natif 57,114 %, entraînement BTC 57,109 %, CUT 57,103 % sur 7 203 heures ; témoin décalé devant en brut.
+- [799 TREEEDIT](experiments/20261209_s3r_exotic_treeedit/REPORT.md) : une voix corps et mèches augmente le coût dans 89,69 % des fenêtres ; 55,601 % contre CUT 55,714 %.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
