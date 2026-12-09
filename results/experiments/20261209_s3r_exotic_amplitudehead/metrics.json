@@ -1,0 +1,103 @@
+{
+  "adjustable": 43056,
+  "auxiliary_count_above": 21217,
+  "auxiliary_total": 43800,
+  "changed_vs_cross": {
+    "base": 72,
+    "binary": 70,
+    "cross": 0,
+    "shifted": 2
+  },
+  "coverage": 43800,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "a5eb16211c001c7de1b08587e1eb5afa7109d3fa8fa7038630276ff218eac75f",
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0007094838771520978,
+          -1.891818848381582e-05
+        ],
+        "delta": -0.00035920664578359407,
+        "lower_corrected": -0.000746487138007194
+      },
+      "cross-binary": {
+        "ci95": [
+          -0.0007299588132234607,
+          -2.456437100969713e-05
+        ],
+        "delta": -0.00037068114312677203,
+        "lower_corrected": -0.0007551468680394376
+      },
+      "cross-shifted": {
+        "ci95": [
+          0.0,
+          0.00011486735909533307
+        ],
+        "delta": 4.569767081608056e-05,
+        "lower_corrected": 0.0
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "binary": {
+        "ba": 0.5571541989589657,
+        "brier": 0.24562461627655902,
+        "changed_vs_reference": 142
+      },
+      "cross": {
+        "ba": 0.5567835178158389,
+        "brier": 0.2456328134341443,
+        "changed_vs_reference": 72
+      },
+      "shifted": {
+        "ba": 0.5567378201450228,
+        "brier": 0.24563294766829788,
+        "changed_vs_reference": 72
+      }
+    }
+  },
+  "protocol": "7332cebef384282c4e636992d3d0c5fef6e1822d",
+  "recall_nonup_up": {
+    "base": [
+      0.556202733806191,
+      0.5580827151170539
+    ],
+    "binary": [
+      0.5566254873408802,
+      0.5576829105770512
+    ],
+    "cross": [
+      0.5560618159612946,
+      0.5575052196703834
+    ],
+    "shifted": [
+      0.5560148433463291,
+      0.5574607969437164
+    ]
+  },
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "repairs_harms": {
+    "base": [
+      0,
+      0
+    ],
+    "binary": [
+      71,
+      71
+    ],
+    "cross": [
+      28,
+      44
+    ],
+    "shifted": [
+      27,
+      45
+    ]
+  }
+}
