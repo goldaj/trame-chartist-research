@@ -1826,3 +1826,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-845 [WORLDCOPULA](experiments/20261209_s3r_d1_worldcopula/REPORT.md) : couplage de BTC/ETH/PAXG sans gain de perte ni d’exactitude sur 274 tokens entiers.
 
 - H1-932 [GROUNDCLOCK](experiments/20261209_s3r_exotic_groundclock/REPORT.md) : IPC 8/8, M2 2/9 à l’heure Fed ou 7/9 à minuit UTC ; 143 tokens exacts inchangés.
+
+- D1-846 [RANKPROOF](experiments/20261209_s3r_d1_rankproof/REPORT.md) : signe invariant à la transformation de rang, 53,062 % contre 54,521 % TWIN.
