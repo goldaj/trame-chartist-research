@@ -673,6 +673,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [663 KERNELBRAID](experiments/20261209_s3r_d1_kernelbraid/REPORT.md) : noyau produit 53,656 %, additif 53,665 %, TWIN 54,521 % ; aucun gain établi.
 - [664 QUITBRIDGE](experiments/20261209_s3r_d1_quitbridge/REPORT.md) : dix éditions JOLTS 2016, taux inchangés dans 14 des 18 révisions de niveau ; pas de prévision.
 - [665 OPENBLOCKGAP](experiments/20261209_s3r_d1_openblockgap/REPORT.md) : attente réseau encore ouverte 54,655 %, TWIN 57,911 % sur 384 jours appariés.
+- [666 COARSENERASURE](experiments/20261209_s3r_d1_coarsenerasure/REPORT.md) : signature des détours effacés à 2/4/8 h, 52,461 %, sous TWIN 54,521 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
