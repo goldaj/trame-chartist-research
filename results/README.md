@@ -711,6 +711,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [721 GEOMAGCLOCK](experiments/20261209_s3r_d1_geomagclock/REPORT.md) : six bulletins météo spatiale et une date interne divergente de 15 minutes ; 6/8 prévisions modifiées, aucun score.
 - [722 PHASERESET](experiments/20261209_s3r_d1_phasereset/REPORT.md) : un changement de phase sur 77,78 % des jours ajustés, 53,826 % sous TWIN 54,521 %, variante or sans gain établi.
 - [723 POWERCLOCK](experiments/20261209_s3r_d1_powerclock/REPORT.md) : les quatre marchés NYISO et deux archives renvoient 503, calendrier 23/25 heures confirmé sans lignes de marché.
+- [724 CROSSLEXCLOCK](experiments/20261209_s3r_d1_crosslexclock/REPORT.md) : transfert H2→H1 53,317 % contre TWIN 54,521 %, variante or nominale mais non établie sur 337 jours.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
