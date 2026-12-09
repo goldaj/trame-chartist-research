@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 17 h 48 Strasbourg : 275 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **275 grammaires**, **1 780 cycles et audits** (933 horaires, 847 quotidiens). Les références de direction restent 55,714 % CUT et 54,521 % TWIN ; objectifs non confirmés et réserve fermée.
+- [H+1 : EXTREMATURN](../results/experiments/20261209_s3r_exotic_extrematurn/REPORT.md), deux corps de même signe malgré l’inversion de l’ordre haut/bas certifié en M1 : 55,660 %. [GROUNDCLOCK](../results/experiments/20261209_s3r_exotic_groundclock/REPORT.md) : à l’heure, 8/8 CPI, 2/9 M2 à l’heure Fed ou 7/9 à minuit conventionnel, aucun gain exact du token.
+- [J+1 : RANKPROOF](../results/experiments/20261209_s3r_d1_rankproof/REPORT.md) : preuve de signe invariante au remappage, 53,062 %. [NOWCASTSOURCE](../results/experiments/20261209_s3r_d1_nowcastsource/REPORT.md) : route mensuelle de la Fed Cleveland vérifiée en métadonnées, pas encore d’extrait vintage avant CPI admissible.
+
 ## 9 décembre, 17 h 38 Strasbourg : 273 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **273 grammaires**, **1 776 cycles et audits** (931 horaires, 845 quotidiens). Les références de direction restent 55,714 % CUT et 54,521 % TWIN, objectifs non confirmés et réserve fermée.
