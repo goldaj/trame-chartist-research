@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 12 h 04 Strasbourg : 204 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **204 grammaires vérifiées**, distinctes des **1 643 cycles et audits** (864 horaires, 779 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : trois paires spot](../results/experiments/20261209_s3r_exotic_triangleecho/REPORT.md), recul d’un écart direct/synthétique, 53,608 % contre CUT 53,722 % sur 7 952 heures. Juin/août couverts, juillet 2021 absent.
+- [J+1 : expérience de fréquence d’observation](../results/experiments/20261209_s3r_d1_quarterclock/REPORT.md), passer de 130 à 873 fermetures uniquement en comptant moins de clôtures, sans gain de direction. [Inversion de majorité externe](../results/experiments/20261209_s3r_d1_auctionreversal/REPORT.md) : 25 fermetures, huit décisions changées.
+
 ## 9 décembre, 11 h 54 Strasbourg : 201 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **201 grammaires vérifiées**, distinctes des **1 639 cycles et audits** (862 horaires, 777 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
