@@ -1619,6 +1619,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [875 VINTAGESPLIT](experiments/20261209_s3r_exotic_vintagesplit/REPORT.md) : 50 accords sur 20 585 coupes entre quatre têtes historiques ; un seul choix modifié.
 - [876 GAPMETER](experiments/20261209_s3r_exotic_gapmeter/REPORT.md) : les jointures l’emportent sur les corps dans 24 039 heures M1, sans gain sur CUT.
 - [877 CROSSANCHOR](experiments/20261209_s3r_exotic_crossanchor/REPORT.md) : sur 3 292 h, changer seulement la place du départ réduit le contraste de 1,199 point nominal ; aucune cible officielle modifiée.
+- [878 RELAYUSD](experiments/20261209_s3r_exotic_relayusd/REPORT.md) : 1 015 relais entre places BTC/USD ; 54,679 % vs CUT 55,664 % sur support apparié.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
