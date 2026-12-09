@@ -1,0 +1,105 @@
+{
+  "attempts": {
+    "2015-07-20.native.json": {
+      "bytes": 11222,
+      "sha256": "28d940900247f8915fed740b9f113109970b4ae551aee0d5014e3b8364d484d1"
+    },
+    "2015-07-20.parquet": {
+      "bytes": 26971,
+      "sha256": "bb82b18e1fc9a3c2ae1499b3f96a006bbd06471bb6e154d198b6205d4039e8c5"
+    },
+    "2019-04-10.native.json": {
+      "error": "URLError",
+      "http": null
+    },
+    "2019-04-10.parquet": {
+      "bytes": 44722,
+      "sha256": "078d1a7738df87e26e69535c718fec12eff7c3f53ddf7bf9db837252362493ad"
+    },
+    "2021-02-10.native.json": {
+      "bytes": 14305,
+      "sha256": "a42ae98ff1043e96750cbfce9f735ea6a304608fd879aeaed217adbe8274ebe7"
+    },
+    "2021-02-10.parquet": {
+      "error": "URLError",
+      "http": null
+    }
+  },
+  "details": {
+    "2015-07-20": {
+      "minute_gaps": 220,
+      "minute_native": {
+        "field_agreements": [
+          192,
+          192,
+          192,
+          192,
+          192
+        ],
+        "first_only": 0,
+        "n_overlap": 192,
+        "other_only": 0
+      },
+      "mirror_bytes": 26971,
+      "mirror_sha256": "bb82b18e1fc9a3c2ae1499b3f96a006bbd06471bb6e154d198b6205d4039e8c5",
+      "native_metadata": {
+        "idempotent_duplicates": 0,
+        "outside": 1,
+        "zero_volume": 48
+      },
+      "parquet_metadata": {
+        "idempotent_duplicates": 0,
+        "outside": 0,
+        "zero_volume": 0
+      },
+      "rows": 1220,
+      "schema": {
+        "close": "DOUBLE",
+        "high": "DOUBLE",
+        "low": "DOUBLE",
+        "open": "DOUBLE",
+        "time": "TIMESTAMP WITH TIME ZONE",
+        "volume": "DOUBLE"
+      }
+    },
+    "2019-04-10": {
+      "aggregate_3600": {
+        "field_agreements": [
+          24,
+          24,
+          24,
+          24,
+          24
+        ],
+        "first_only": 0,
+        "n_overlap": 24,
+        "other_only": 0
+      },
+      "anchor_3600_sha256": "b16b92517e0dd19f966d247de984269bf40f78a52919c4e2e86c7f0e0df9abe8",
+      "minute_gaps": 0,
+      "mirror_bytes": 44722,
+      "mirror_sha256": "078d1a7738df87e26e69535c718fec12eff7c3f53ddf7bf9db837252362493ad",
+      "parquet_metadata": {
+        "idempotent_duplicates": 0,
+        "outside": 0,
+        "zero_volume": 0
+      },
+      "rows": 1440,
+      "schema": {
+        "close": "DOUBLE",
+        "high": "DOUBLE",
+        "low": "DOUBLE",
+        "open": "DOUBLE",
+        "time": "TIMESTAMP WITH TIME ZONE",
+        "volume": "DOUBLE"
+      }
+    },
+    "2021-02-10": {}
+  },
+  "implementation_sha256": "c22dc4966f0ebbb6577c50c639182f9575dd76617a4ea62906233fe521f48101",
+  "native_matched_days": 1,
+  "protocol": "66933a442545c1f948f1923cc0e3ec42a08e0a52",
+  "revision": "36fcf0e36b2fc8db0ad876079f924e269d33966f",
+  "scope": "3 chosen historical days; not proof of entire archive, cadence, or feed receipt",
+  "trained": false
+}
