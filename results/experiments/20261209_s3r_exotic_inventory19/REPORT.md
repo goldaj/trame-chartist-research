@@ -1,0 +1,7 @@
+# H1-768 · INVENTORY19 — le signal reprend le 3 mai, pas fin avril
+
+L'[archive Census](https://www.census.gov/econ/indicators/historical_data.html) omet volontairement janvier et février 2019 après interruption budgétaire. Les dix éditions sont vérifiées de [mars, publiée le 3 mai à 12 h 30 UTC](https://www.census.gov/econ/indicators/2019/03/advance_report.pdf), à décembre, publiée le 29 janvier 2020 à 13 h 30 UTC. Entre l'édition de décembre 2018 parue le 27 février et la reprise, **65 jours**. Le rapport donne une valeur pour février dans la colonne antérieure ; elle ne qualifie pas une annonce avancée de février.
+
+**1/10** observations de 2019 où auto et hors auto évoluent dans des sens opposés : [octobre](https://www.census.gov/econ/indicators/2019/10/advance_report.pdf), −0,1 % auto contre +0,6 % hors auto. Le total de décembre et ses deux sous-composantes arrondissent à 0,0 % ; ne pas assimiler un zéro arrondi à une quantité exactement nulle. L'édition [mai](https://www.census.gov/econ/indicators/2019/05/advance_report.pdf), parue le 26 juin, incorpore les révisions du détail annoncées le 25 juin : distinguer l'innovation de l'annonce de la reprise du chiffre déjà connu.
+
+Fichiers des premières éditions, heures nominales vérifiées. Pour la future mesure, traiter les mois omis comme silence avec âge du dernier état, pas comme annonce zéro ; première heure strictement postérieure plus marge d'1 h ; J+1 après le premier minuit suivant. Aucun modèle, pas de réserve lue.
