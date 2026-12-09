@@ -1,0 +1,3 @@
+# H1-760 · INVENTORY16
+
+Qualifier les six observations juin–novembre 2016, depuis l'ouverture apparente de l'archive Advance Economic Indicators. Même tableau désaisonnalisé que H1-758, croissance du mois et niveau auto/hors auto, heure imprimée, date réelle du premier bulletin. Identifier l'antécédent si l'indicateur en trois parties diffère du bulletin commerce préexistant. Lister les éditions effectivement parues avant 2017, ne pas considérer six annonces comme suffisant pour un modèle de sélection. Comparer proportion de signes opposés au lot figé 2021 uniquement à titre descriptif. Pas de BTC ni d'ajustement, aucune réserve lue.
