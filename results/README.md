@@ -738,6 +738,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [748 PHASEHANDOFF](experiments/20261209_s3r_d1_phasehandoff/REPORT.md) : fermer quand la voix minute concordante bascule entre deux heures polarisées ; 53,402 % contre TWIN 54,521 %.
 - [749 RECIPROCALECHO](experiments/20261209_s3r_d1_reciprocalecho/REPORT.md) : heures voisines mutuelles, 53,911 % avec TRAIN long contre 54,521 % TWIN.
 - [750 BRACKETPARDON](experiments/20261209_s3r_d1_bracketpardon/REPORT.md) : raccord par la queue du contradicteur, 54,309 % en TRAIN long contre 54,521 % TWIN.
+- [751 BRACKETMATCH](experiments/20261209_s3r_d1_bracketmatch/REPORT.md) : le gain face à la contradiction tombe à +0,068 point lorsqu’elle corrige strictement les mêmes jours ; aucun gain sur TWIN.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
