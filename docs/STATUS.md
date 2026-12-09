@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 03 h 25 : 762 cycles horaires et 677 quotidiens
+
+- 1 439 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- H+1 : [durée traduite entre places](../results/experiments/20261209_s3r_exotic_witnessdialect/REPORT.md) 56,126 % contre CUT 56,154 % sur support commun ; [inversions corps/mèches par distance](../results/experiments/20261209_s3r_exotic_rankfray/REPORT.md) 55,621 %. [Six éditions Census pré-2017 qualifiées](../results/experiments/20261209_s3r_exotic_inventory16/REPORT.md).
+- [Corpus JOLTS](../results/experiments/20261209_s3r_d1_joltsseam/REPORT.md) désormais continu avec 82 anciennes éditions. [H1](../results/experiments/20261209_s3r_exotic_joltsrelease/REPORT.md) : +1,61 point sur 55 annonces, intervalle large et témoin d'édition précédente supérieur en brut ; [D1](../results/experiments/20261209_s3r_d1_joltsrelease/REPORT.md) : −4,55 points à l'origine prévue et +6,70 au décalage d'un jour, tous deux non établis. TWIN et CUT restent les références.
+
 ## 9 décembre, 03 h 05 : 758 cycles horaires et 673 quotidiens
 
 - 1 431 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
