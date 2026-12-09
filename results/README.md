@@ -791,6 +791,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [801 NINTHHOLE](experiments/20261209_s3r_d1_ninthhole/REPORT.md) : revisite du miroir de la dernière case vide ; M1 long 53,936 % contre TWIN 54,521 %.
 - [802 FROZENROUTER](experiments/20261209_s3r_d1_frozenrouter/REPORT.md) : sélection d’une des deux têtes gelées, 53,350 % contre 53,452 % choix global et TWIN 54,521 %.
 - [803 GASVINTAGE](experiments/20261209_s3r_d1_gasvintage/REPORT.md) : quatre révisions officielles des stocks de gaz ; huit différences de niveaux modifiées, aucun ajustement BTC.
+- [804 PALIPULSE](experiments/20261209_s3r_d1_palipulse/REPORT.md) : durées en miroir, accents de volume opposés ; 53,429 % contre TWIN 54,521 %.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
