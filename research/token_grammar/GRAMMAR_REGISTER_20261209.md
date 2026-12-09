@@ -1,4 +1,4 @@
-# Registre · 246 grammaires distinctes vérifiées au sens retenu
+# Registre · 247 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -299,3 +299,5 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - D1-813 [ENVELOPESHEAR](../../results/experiments/20261209_s3r_d1_envelopeshear/REPORT.md) · Ferme quand les enveloppes en temps des plus hauts et plus bas perdent chacune le même nombre de sommets, au moins deux, à la nouvelle bougie.
 
 - D1-814 [GRAYCHORD](../../results/experiments/20261209_s3r_d1_graychord/REPORT.md) · Ferme au premier saut diagonal après couverture complète des arêtes de l’anneau Gray dans un seul sens ; fit M5, pas M1.
+
+- H1-900 [AREARETURN](../../results/experiments/20261209_s3r_exotic_areareturn/REPORT.md) · Ferme au premier retour d’une marche entière corps/mèche dont l’aire orientée n’est pas nulle.
