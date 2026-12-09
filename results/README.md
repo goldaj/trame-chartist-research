@@ -1501,6 +1501,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [816 PRINTFILTER](experiments/20261209_s3r_exotic_printfilter/REPORT.md) : 2 548 origines 2012 exploitables ; 55,638 % avec TRAIN long contre 55,712 % sans 2012, écart non établi.
 - [817 JOINTLOOP](experiments/20261209_s3r_exotic_jointloop/REPORT.md) : aire non nulle sur 99,71 % des heures en 1 min contre 65,59 % en 5 min ; orientation presque toujours négative, pas de cible.
 - [818 RANGECROWD](experiments/20261209_s3r_exotic_rangecrowd/REPORT.md) : frontière médiane à 6 min contre 20 min en 5m ; 55,631 %, sous CUT 55,714 %.
+- [819 REACHWORD](experiments/20261209_s3r_exotic_reachword/REPORT.md) : les quatre états s’atteignent en 13 minutes médianes contre 10 pour leur présence ; 55,663 %, sous CUT 55,714 %.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
