@@ -1784,3 +1784,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - H1-921 [MEDIANESCAPE](experiments/20261209_s3r_exotic_medianescape/REPORT.md) : médiane des deux voies hors de l’intervalle marginal, 27 953 fermetures M1 et 55,674 % contre CUT 55,714 %.
 
 - D1-835 [QUOTEFLIP](experiments/20261209_s3r_d1_quoteflip/REPORT.md) : première inversion après changement d’unité ETH, 48,720 % contre 56,345 % TWIN sur les mêmes 275 jours.
+
+- H1-922 [M2GAPCHECK](experiments/20261209_s3r_exotic_m2gapcheck/REPORT.md) : deux publications originales retrouvées ; +1 342 heures et +54 jours TRAIN, cohorte J+1 d’avril désormais admissible. Aucun fit.
