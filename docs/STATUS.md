@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 15 h 34 Strasbourg : 252 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **252 grammaires**, **1 726 cycles et audits** (906 horaires, 820 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : TEMPOCROWN](../results/experiments/20261209_s3r_exotic_tempocrown/REPORT.md), deux rythmes et prise de tête exclusive, 55,740 % et écart non établi. [WORLDBLOCK](../results/experiments/20261209_s3r_exotic_worldblock/REPORT.md), un bloc on-chain à horloge de réception et six successeurs, 55,995 % contre 57,159 % CUT à cohortes communes.
+- [J+1 : WORLDVOL](../results/experiments/20261209_s3r_d1_worldvol/REPORT.md), quatrième bloc VIX3M/VIX, 51,62 % contre 57,42 % sans ce bloc sur 275 jours. [SUFFIXVERDICT](../results/experiments/20261209_s3r_d1_suffixverdict/REPORT.md), fins unanimes des meilleures sous-séquences, 52,894 %.
+
 ## 9 décembre, 15 h 24 Strasbourg : 250 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **250 grammaires**, **1 722 cycles et audits** (904 horaires, 818 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
