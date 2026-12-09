@@ -1762,3 +1762,5 @@ Le vérificateur refuse les listes vides, chemins dangereux, fichiers manquants,
 Ne pas publier de données privées, labels réservés, secrets ou données/poids sans droits. Pas de nouvelle campagne sans autorisation.
 
 - H1-916 [WORLDMACRO](experiments/20261209_s3r_exotic_worldmacro/REPORT.md) : M2+CPI 53,862 % en additif, 53,439 % avec interactions contre CUT 53,651 % sur 6 164 heures communes ; pas de gain établi.
+
+- D1-830 [TRANSITIVEGAP](experiments/20261209_s3r_d1_transitivegap/REPORT.md) : première majorité cyclique entre trois ratios, 54,037 % contre 54,521 % TWIN (1 526 fermetures M1).
