@@ -742,6 +742,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [752 QUOTEHANDOFF](experiments/20261209_s3r_d1_quotehandoff/REPORT.md) : passage de dominance BTC/USD–ETH/BTC, 54,807 % contre 55,941 % TWIN sur 358 jours appariés.
 - [753 CLIPTREE](experiments/20261209_s3r_d1_cliptree/REPORT.md) : zéro fermeture minute, 123 en 5 min, 54,368 % en TRAIN long contre 54,521 % TWIN.
 - [754 SPFCURVE](experiments/20261209_s3r_d1_spfcurve/REPORT.md) : 36 dates, 8 PDF vérifiés dans le budget ; seuil d’éditions non atteint, aucun fit.
+- [755 TAILRANK](experiments/20261209_s3r_d1_tailrank/REPORT.md) : le rang s’inverse sans inversion de signe ; 53,656 % avec TRAIN long, sous TWIN 54,521 %.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
