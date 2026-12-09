@@ -1,0 +1,3 @@
+# D1-696 · TICCOMPOSITION18
+
+Avant toute application du modèle TIC déjà gelé, qualifier les douze mois d’observation 2018 sur les lignes 30–32 (total net, privé et officiel), les premières éditions et la première révision. Lire janvier 2019 uniquement pour compléter la révision de décembre. Vérifier les dates effectivement retrouvées, spécialement les décalages de diffusion début 2019, indépendamment de la règle nominale 16 h ET. Inscrire première origine J+1 après annonce nominale et premier minuit UTC après fin du jour ET. Les annonces hors lot initial restent un lot de transport exploratoire pré-2022, pas une confirmation indépendante. Aucun prix BTC, fit, score ni réserve.
