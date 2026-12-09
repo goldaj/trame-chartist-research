@@ -1,0 +1,9 @@
+# D1-726 SMAPUBLIC · Attentes avant réunion, résultats publics après
+ 
+Les cinq éditions 2021 de l’enquête BCE sont identifiées, de [juin](https://www.ecb.europa.eu/stats/ecb_surveys/sma/shared/pdf/ecb.smar210618_june_2021_results.en.pdf#page=7) à [décembre](https://www.ecb.europa.eu/stats/ecb_surveys/sma/shared/pdf/ecb.smar211222_december.en.pdf#page=7). Entre la fin de la collecte et la date indiquée dans le nom des archives, **20 à 22 jours** ; entre la réunion et cette date, **6 à 8 jours**. Le [processus BCE](https://www.ecb.europa.eu/stats/ecb_surveys/sma/html/index.en.html) confirme que la publication du questionnaire et celle des réponses agrégées sont distinctes. Les dates de fichier ne sont pas un journal de première réception. Un moteur qui injecterait les résultats le jour du sondage, ou même le jour de la réunion, verrait un document qui n’était pas encore public.
+ 
+Dans les cinq versions consultées, la médiane et l’intervalle entre les 25e et 75e percentiles de l’attente du taux de dépôt **à fin 2022** ne bougent pas ; intervalle de largeur nulle dans 5/5 éditions. Les 24 à 27 participants ne sont pas des événements distincts. Cela ne démontre ni consensus sur tous les horizons, ni absence de dispersion dans les queues, ni signal sur BTC.
+ 
+**Limite de millésime :** toutes les copies consultables portent une version du **13 juin 2022**. La [BCE indique](https://www.ecb.europa.eu/stats/ecb_surveys/sma/html/all-releases.en.html) qu’elle a alors ajouté des identifiants de série aux PDF 2021 ; le premier millésime chiffré n’a pas été recoupé. Les cinq téléchargements locaux ont dépassé le plafond par fichier, mais les tables et dates de collecte ont été lues dans les PDF officiels indexés. Pas d’ajustement, de cours ou de score BTC, réserve fermée, aucun ordre.
+ 
+[Protocole](PROTOCOL.md) · [Sources et dates](metrics.json) · [Calcul](audit.mjs) : `node audit.mjs`, deux sorties égales.
