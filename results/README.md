@@ -663,6 +663,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [653 REGRETMONTH](experiments/20261209_s3r_d1_regretmonth/REPORT.md) : poids par excès d'erreur sur TWIN, 53,783 % contre 52,936 % par erreur brute et 54,521 % pour TWIN.
 - [654 PHILLYCLOCKBREAK](experiments/20261209_s3r_d1_phillyclockbreak/REPORT.md) : trois éditions 2015 ; supposer 08 h 30 ET en octobre anticipe de deux clôtures H1, sans changer D1.
 - [655 BUDGETBREAK](experiments/20261209_s3r_d1_budgetbreak/REPORT.md) : frontière au volume de la veille 52,750 %, coupe fixe 53,690 %, TWIN 54,521 %.
+- [656 METAHEADROOM](experiments/20261209_s3r_d1_metaheadroom/REPORT.md) : vote de cinq familles 54,521 %, même en connaissant la réponse le plafond de ces choix est 69,403 %, sous 70 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
