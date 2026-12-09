@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 05 h 45 : 790 cycles horaires et 705 quotidiens
+
+- 1 495 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [H+1 REPORATION](../results/experiments/20261209_s3r_exotic_reporation/REPORT.md) : cinq opérations Fed confirmées ; à plafond accepté identique, la part des refus sur titres hypothécaires d'agence passe de 100 % à 0 % sur trois séances. Le premier résultat a été décalé dans une autre heure UTC par un incident ; aucune heure de première publication ni prévision qualifiée.
+- [J+1 EDITWEIGHT](../results/experiments/20261209_s3r_d1_editweight/REPORT.md) : pondérer les nouveaux mots 53,410 %, poids uniformes 53,402 %, décalés 53,613 %. [J+1 DAYFACTOR](../results/experiments/20261209_s3r_d1_dayfactor/REPORT.md) : 53,945 % pour demi-journées alignées ; deux sorties à information égale sont équivalentes au jour entier. Aucun gain sur TWIN.
+- [H+1 RECURRENCEACCENT](../results/experiments/20261209_s3r_exotic_recurrenceaccent/REPORT.md) : 55,695 % ; [H+1, 32 prototypes](../results/experiments/20261209_s3r_exotic_protodensity/REPORT.md) : deux passes changent une seule décision, sans gain établi.
+
 ## 9 décembre, 05 h 25 : 786 cycles horaires et 701 quotidiens
 
 - 1 487 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
