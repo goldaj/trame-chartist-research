@@ -1,0 +1,9 @@
+# H1-809 GOLDCOTCLOCK · Le positionnement or existe avant PAXG, pas au même rythme
+ 
+**Neuf situations** de décembre 2018 à février 2019 vérifiées via le [rapport CFTC Disaggregated – Futures Only](https://publicreporting.cftc.gov/Commitments-of-Traders/Disaggregated-Futures-Only/72hh-3qpy), contrat COMEX 088691 de 100 onces troy. Les gestionnaires et les producteurs ont des positions nettes de signes opposés dans **9/9** situations. Leurs variations rapportées à l’intérêt ouvert sont opposées dans **7/8** transitions. Ce sont des positions de deux groupes dans un même marché, pas un prix d’or ni deux sources indépendantes.
+ 
+Le [communiqué CFTC du 29 janvier 2019](https://www.cftc.gov/PressRoom/PressReleases/7864-19) annonce une interruption puis un rattrapage mardi/vendredi à partir du 1er février. Le délai planifié sur les situations retardées est de **14 à 39 jours**, contre trois jours pour l’édition du 18 décembre. Les pieds d’archive de la famille *Traders in Financial Futures* étudiés en [H1-257](../20261207_s3r_exotic_cotfootnote/REPORT.md) corroborent les dates du 1er et du 8 février au niveau de la journée, pas l’heure ou le millésime des positions or. Une jointure à la date de situation introduirait le futur. On ne peut pas substituer l’archive actuelle au premier bulletin émis.
+ 
+Hypothèse distincte à qualifier si les premières éditions sont recoupées : un token lent de positionnement (gérants vs producteurs), non une reconstruction de BTC/or. Deux requêtes SODA dont une HTTP 400, puis une réponse valide de 61 292 octets (filtre code 088691 et dates du protocole, tri croissant), aucune ligne brute republiée. Deux sorties identiques, aucun cours lu, aucun score BTC, réserve fermée, aucun ordre.
+ 
+[Protocole](PROTOCOL.md) · [Mesures](metrics.json) · [Code](../../../research/token_grammar/goldcotclock_h1_809.py) : `python research/token_grammar/goldcotclock_h1_809.py goldcot809/source/gold.json`.
