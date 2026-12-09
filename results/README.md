@@ -1627,6 +1627,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [879 RUNRESILIENCE](experiments/20261209_s3r_exotic_runresilience/REPORT.md) : 37 069 passages vers une direction robuste au retrait d’une paire, 55,715 % vs CUT 55,714 %.
 - [880 CODERACE](experiments/20261209_s3r_exotic_coderace/REPORT.md) : 11 277 inversions du code gagnant, 55,717 % vs CUT 55,714 %.
 - [881 OUNCEORBIT](experiments/20261209_s3r_exotic_ounceorbit/REPORT.md) : 433 rotations BTC–PAXG ; score sous CUT sur support commun.
+- [882 CYCLEBALLOT](experiments/20261209_s3r_exotic_cycleballot/REPORT.md) : 6 921 majorités circulaires M1, 55,688 % vs CUT 55,714 %.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
