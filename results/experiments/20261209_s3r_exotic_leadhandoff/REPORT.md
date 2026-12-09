@@ -1,0 +1,6 @@
+# H1-919 · LEADHANDOFF
+Le token ferme quand, après un préfixe où les signes d’un marché précèdent ceux de l’autre, la structure inverse devient à son tour la seule gagnante avec deux concordances de marge. Ce « meneur » est une description de la fenêtre, pas une causalité économique. [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/leadhandoff_h1_919.py) · [Agrégats](metrics.json).
+
+Sur **8 488 heures communes**, la règle ferme **141** fois (47 BTC→ETH) contre **144** (95 BTC→ETH) pour le témoin ETH retardé d’un jour. Premier certificat : 4 216 fermetures ; certificat à la fin de la fenêtre : 2 215. La direction équilibrée donne **53,698 %** contre **53,744 %** pour CUT (−0,046 point, IC par mois de −0,116 à +0,035) et **53,720 %** avec ETH retardé. La perte logarithmique augmente légèrement face à CUT (0,994898 contre 0,994764). Aucun gain établi ; la fréquence du mécanisme à elle seule ne distingue pas la synchronisation vraie et retardée.
+
+102 fermetures en TRAIN sur 8 402 heures, modèle figé avant 2021 ; mêmes origines pour les témoins, CUT si aucun mot émis, cible BTC et non prochain symbole. Les vérifications synthétiques contrôlent le miroir BTC↔ETH et l’immutabilité après fermeture. Deux replays identiques octet pour octet ; aucun fichier individuel publié, réserve 2022–26 fermée.
