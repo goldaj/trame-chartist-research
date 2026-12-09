@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 11 h 24 Strasbourg : 195 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **195 grammaires vérifiées**, distinctes des **1 627 cycles et audits** (856 horaires, 771 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : trois témoins sans dominateur unique](../results/experiments/20261209_s3r_exotic_tripareto/REPORT.md), 55,727 % nominal vs CUT, écart non établi. [Combinaison à 28 champs](../results/experiments/20261209_s3r_exotic_fourierblend/REPORT.md) : ni 16/64 dimensions supplémentaires, ni plus d’itérations, ni solution directe ne battent CUT.
+- [J+1 : âge et taille d’entraînement séparés](../results/experiments/20261209_s3r_d1_trainseasons/REPORT.md), effets nominaux du mélange de 2013–14 et 2015–16 mais intervalles incluant zéro. [Rythmes 3 / 5 min](../results/experiments/20261209_s3r_d1_polybeat/REPORT.md), 53,360 % contre TWIN.
+
 ## 9 décembre, 11 h 09 Strasbourg : 192 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **192 grammaires vérifiées**, distinctes des **1 621 cycles et audits** (853 horaires, 768 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
