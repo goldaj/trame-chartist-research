@@ -764,6 +764,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [774 NESTEDDEBT](experiments/20261209_s3r_d1_nesteddebt/REPORT.md) : aucune fermeture du candidat ; TWIN inchangé, seul le témoin inverse émet.
 - [775 DEBTCONFIRM](experiments/20261209_s3r_d1_debtconfirm/REPORT.md) : le seuil 2 rend possible 1 270 fermetures minute, score équivalent à TWIN.
 - [776 ODDLETTER](experiments/20261209_s3r_d1_oddletter/REPORT.md) : le cycle impair change 32 frontières face au triangle, sans battre TWIN.
+- [777 OUTOFVOICE](experiments/20261209_s3r_d1_outofvoice/REPORT.md) : le mix appris donne 54,207 % comme la voix choisie sur TRAIN, sous TWIN 54,521 %.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
