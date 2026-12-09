@@ -1836,3 +1836,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - H1-934 [FORCEPARITY](experiments/20261209_s3r_exotic_forceparity/REPORT.md) : force de correction égale, 192 caractéristiques 53,569 % contre CUT 53,651 % ; aucun gain établi.
 
 - D1-848 [FOURTHCORNER](experiments/20261209_s3r_d1_fourthcorner/REPORT.md) : le sommet manquant d’un rectangle corps/mèche ferme le token ; 54,088 % contre 54,521 % TWIN.
+
+- H1-935 [MONOTONEPARADOX](experiments/20261209_s3r_exotic_monotoneparadox/REPORT.md) : les corps ne permettent aucun chemin monotone alors que les plages en permettent deux ; 55,677 % contre 55,714 % CUT.
