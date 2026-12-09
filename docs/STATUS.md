@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 14 h 54 Strasbourg : 245 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **245 grammaires**, **1 711 cycles et audits** (898 horaires, 813 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : COINBASETRANSPORT](../results/experiments/20261209_s3r_exotic_coinbasetransport/REPORT.md), la classe issue de DIAMONDSEAL concorde sur 148 fenêtres communes sur 279, sans prédiction ajustée. [SWAPORIENTATION](../results/experiments/20261209_s3r_exotic_swaporientation/REPORT.md), 22 761 fermetures M1 robustes à une transposition adjacente, 55,702 %.
+- [J+1 : FAMILIARITYGATE](../results/experiments/20261209_s3r_d1_familiaritygate/REPORT.md), filtrage par voisinage TRAIN, ne bat pas TWIN. [ENVELOPESHEAR](../results/experiments/20261209_s3r_d1_envelopeshear/REPORT.md), suppression de sommets des enveloppes haute et basse, 53,639 % ; contre-exemple confirmé de l’hypothèse du témoin.
+
 ## 9 décembre, 14 h 44 Strasbourg : 243 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **243 grammaires**, **1 707 cycles et audits** (896 horaires, 811 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
