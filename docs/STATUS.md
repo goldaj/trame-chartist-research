@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 11 h 09 Strasbourg : 192 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **192 grammaires vérifiées**, distinctes des **1 621 cycles et audits** (853 horaires, 768 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : médianes à horloge appariée](../results/experiments/20261209_s3r_exotic_mediancommon/REPORT.md), la fréquence d’observation explique une forte partie de la différence de fermeture M1/M5. [Volume par nombre ou taille](../results/experiments/20261209_s3r_exotic_driverswap/REPORT.md), 55,917 % comme CUT sur le support commun.
+- [J+1 : aller-retour atypique](../results/experiments/20261209_s3r_d1_returnload/REPORT.md), 54,724 % nominal mais 29 choix modifiés et intervalle incluant zéro. [Certificat d’impossibilité affine](../results/experiments/20261209_s3r_d1_linecert/REPORT.md), la géométrie est confirmée ; le certificat dégrade la prédiction de 2,162 points par rapport aux mêmes coupes seules.
+
 ## 9 décembre, 10 h 59 Strasbourg : 189 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **189 grammaires vérifiées**, distinctes des **1 617 cycles et audits** (851 horaires, 766 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
