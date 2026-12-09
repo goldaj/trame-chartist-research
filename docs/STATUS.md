@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 13 h 01 Strasbourg : 218 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **218 grammaires**, **1 666 cycles et audits** (876 horaires, 790 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : jointures entre bougies](../results/experiments/20261209_s3r_exotic_gapmeter/REPORT.md), la coupe M1 ferme 54,9 % des heures et n’améliore pas CUT. [Décodage par année](../results/experiments/20261209_s3r_exotic_vintagesplit/REPORT.md), l’unanimité des quatre têtes n’affecte qu’un choix.
+- [J+1 : changement de dialecte](../results/experiments/20261209_s3r_d1_wickdialect/REPORT.md), bascule sur 95,8 % des jours ; 53,233 % sous TWIN. [Mot synchronisant](../results/experiments/20261209_s3r_d1_syncword/REPORT.md), l’automate atteint un état connu sur 85,4 % des jours en M1 sans gain sur la direction.
+
 ## 9 décembre, 12 h 52 Strasbourg : 215 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **215 grammaires**, **1 662 cycles et audits** (874 horaires, 788 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
