@@ -1,0 +1,3 @@
+# H1-772 · DVOLCLOCK
+
+Identifier la première diffusion officielle de l'indice de volatilité implicite BTC Deribit DVOL et distinguer valeurs d'indice calculées, heures de publication, backfill, prix du futur DVOL. Chercher doc/annonce officielles, résolution et fenêtre de l'API historique, méthode (options, maturité) et date de récupération admissible. Aucun téléchargement massif, compte, frais ou utilisation de data sous droits non qualifiés ; aucun accès à la réserve ni scores. Conclure si une piste à publication réellement antérieure à 2022 est prouvée, pas si une API actuelle peut fournir arbitrairement un chiffre vieux.
