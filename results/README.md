@@ -1404,6 +1404,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [749 ACCENTLAG](experiments/20261209_s3r_exotic_accentlag/REPORT.md) : interaction dirigée volume/prix 55,468 % contre CUT 55,714 % ; déficit apparié.
 - [750 VOLMATURITYCLOCK](experiments/20261209_s3r_exotic_volmaturityclock/REPORT.md) : indice Cboe à 9 jours diffusé depuis 2013, pas 2011 ; VIX1D exclu avant 2022.
 - [751 BITBUDGET](experiments/20261209_s3r_exotic_bitbudget/REPORT.md) : frontière à huit bits de surprise, 55,658 %, témoin fixe 55,637 %, CUT 55,714 %.
+- [768 INVENTORY19](experiments/20261209_s3r_exotic_inventory19/REPORT.md) : dix éditions, reprise après 65 jours et révision du détail décalée ; aucun fit.
 - [767 RANKBOOST](experiments/20261209_s3r_exotic_rankboost/REPORT.md) : deux seuils 55,572 % à 8 pas, 55,640 % à 32, CUT 55,714 % ; un seuil 32 pas à 55,752 % nominal.
 - [766 INVENTORY17](experiments/20261209_s3r_exotic_inventory17/REPORT.md) : treize éditions, deux révisions de stocks parues à des dates différentes ; aucun fit.
 - [765 RELAYGATE](experiments/20261209_s3r_exotic_relaygate/REPORT.md) : aucune case TRAIN au-dessus du seuil, aucune bascule, rangs et relais à 52,322 %.
