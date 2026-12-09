@@ -1,0 +1,8 @@
+# D1-838 · MACROCUTOUT
+Le résultat nominal d’avril de MACRORESTORE tient-il si l’apprentissage perd ponctuellement une édition M2 ou CPI ? Aucun événement de MONITOR n’est retiré, toutes les comparaisons portent sur les mêmes **261 jours**, et aucune suppression n’est choisie après les scores. [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/macrocutout_d1_838.py) · [Agrégats](metrics.json).
+
+- Retirer tour à tour un des **11 couples** M2/CPI de TRAIN donne **53,235 % à 58,230 %**, médiane **56,682 %** et seulement **6/11** au-dessus de TWIN (56,348 %). En retirant un mois de M2 seul, seulement 2/7 l’emportent ; pareil pour les retraits CPI seuls (2/7). Les variantes ne sont pas indépendantes.
+- La moyenne préspécifiée des probabilités des onze modèles donne **58,978 %**, soit **+2,631 points** face à TWIN, mais IC mensuel de **−2,620 à +8,000**. Face au modèle complet (57,827 %), cet écart ne vient que de **trois décisions modifiées**. Perte logarithmique : 0,99930 bit/j contre 1,00018 TWIN et 1,00084 pour le complet, différences descriptives.
+- 51 réparations et 44 dégradations de décisions TWIN pour la moyenne (50 et 46 pour l’ajustement complet). La moyenne ne transforme pas ce lot en confirmation et n’atteint pas 70 %. Le résultat dépend de la composition de TRAIN dans ce petit univers de publications.
+
+217 jours TRAIN avant retrait et douze comparaisons déclarées sans sélection après observation (onze retraits de couples et leur moyenne ; M2/CPI retirés séparément comme diagnostics). Le modèle complet est répliqué à l’identique, deux replays finaux octet pour octet ; aucun fichier individuel publié, réserve 2022–26 fermée.
