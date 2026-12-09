@@ -1,0 +1,5 @@
+# D1-698 · TICTRANSPORT
+
+Porter sans réajuster l'ensemble D1-694 sur les 30 annonces de transport épinglées par H1-782 (blob 0404531b241b4621ba63d3eedfa5b4aa5ccdc3ea, 2018, 2019, six mois de 2020). Aucun chevauchement avec les 52 annonces antérieures, contrôle à la date et aux origines. Charger coefficients du sceau D1-694 et vérifier leur empreinte publiée avant lecture des cibles ; composition, net relatif seul, net et compensation sans identité, net borné par 100 Md$, TWIN. Mêmes horloges D1, premier minuit UTC après 16 h ET nominales et premier minuit UTC après fin du jour ET, deux sceaux. Même amplitude résiduelle et seuil TWIN, repli TWIN ailleurs. Aucune réestimation sur ces 30 annonces.
+
+Exactitude équilibrée sur annonces et 1 826 jours, Brier, corrections et dégradations, IC appariés par trimestre / mois, différences de directions composition/net et deux lectures CPU exactes. Pas de confirmation indépendante hors période historique, ni d'accès aux réserves ou de suivi financier.
