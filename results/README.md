@@ -1352,6 +1352,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [731 MIRRORPARITY](experiments/20261209_s3r_exotic_mirrorparity/REPORT.md) : projection impaire 55,615 %, couche mixte 55,597 %, CUT 55,714 %.
 - [732 VOLUMETORSION](experiments/20261209_s3r_exotic_volumetorsion/REPORT.md) : corps M1 × variation volume 55,574 %, décalé 55,578 %, CUT 55,714 %.
 - [733 SCALELEXICON](experiments/20261209_s3r_exotic_scalelexicon/REPORT.md) : H1→H2 1,40106 bit/symbole ; direction horaire 55,546 % contre 55,714 % CUT.
+- [734 GAPDIALOGUE](experiments/20261209_s3r_exotic_gapdialogue/REPORT.md) : correspondances corps/mèches avec sauts, 55,620 % contre 55,714 % CUT ; pas de gain établi.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
