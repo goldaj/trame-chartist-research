@@ -1535,6 +1535,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [833 FIXEDCHORD](experiments/20261209_s3r_exotic_fixedchord/REPORT.md) : témoins fixes, 1 408 fermetures minute et six décisions modifiées ; même 55,714 % que CUT à l’arrondi.
 - [834 RECENCYTURN](experiments/20261209_s3r_exotic_recencyturn/REPORT.md) : malgré 36,21 % de fermetures à la minute, 55,709 % avec TRAIN long contre 55,714 % CUT sur toutes les origines.
 - [835 QUEUEDUEL](experiments/20261209_s3r_exotic_queueduel/REPORT.md) : deux ordres d’annulation se contredisent dans 42,79 % des fenêtres M1 ; 55,701 % contre CUT 55,714 %.
+- [836 LIVINGSTONGATE](experiments/20261209_s3r_exotic_livingstongate/REPORT.md) : huit éditions macro, quatre signes de révision masqués par la pente ; heure inconnue, aucun fit.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
