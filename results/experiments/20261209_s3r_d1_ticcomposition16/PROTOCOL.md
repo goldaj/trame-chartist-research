@@ -1,0 +1,3 @@
+# D1-689 · TICCOMPOSITION16
+
+Qualifier les neuf premières éditions des flux TIC d’observation janvier–septembre 2016, une fois chacune à sa date de publication (lignes 30–32 officielles). Relever les totaux, composantes et valeurs remises à jour de la colonne immédiatement suivante si disponible. Contraste = 1−|net|/(|privé|+|officiel|), comptabiliser les oppositions de signe et changements absolus du net. La date de publication et le calendrier nominal 16 h ET priment sur la période observée. Ne pas combler un mois non vérifié, ni interpréter une valeur révisée comme connue à la première édition. Aucune donnée crypto, aucun fit, aucun score. Complément de l'essai D1-688 avant toute jointure causale.
