@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 11 h 44 Strasbourg : 200 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **200 grammaires vérifiées**, distinctes des **1 635 cycles et audits** (860 horaires, 775 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : alternance choisie en TRAIN](../results/experiments/20261209_s3r_exotic_grammarcoach/REPORT.md), deux branches réellement utilisées mais moins bonnes que la règle fixe. [Relais de records distincts](../results/experiments/20261209_s3r_exotic_recordrelay/REPORT.md), 10 576 fermetures minute, 55,713 % vs CUT 55,714 %.
+- [J+1 : ouverture confirmée à deux votes](../results/experiments/20261209_s3r_d1_debtconfirm/REPORT.md), 1 270 fermetures à une minute contre zéro dans la variante initiale ; résultat équivalent à TWIN avec TRAIN long.
+
 ## 9 décembre, 11 h 34 Strasbourg : 198 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **198 grammaires vérifiées**, distinctes des **1 631 cycles et audits** (858 horaires, 773 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
