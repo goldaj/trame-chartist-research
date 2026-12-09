@@ -1438,6 +1438,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [784 HASHPLACEBO](experiments/20261209_s3r_exotic_hashplacebo/REPORT.md) : 3/8 bits placebo battent CUT en brut de jusqu’à +0,177 point sur support, 0/8 après contrôle.
 - [785 TICKETFLOW](experiments/20261209_s3r_exotic_ticketflow/REPORT.md) : covariance taille×flux, 55,925 % contre CUT 56,154 % sur 36 639 heures, sept écarts aux marges.
 - [786 STILLNESSCLASS](experiments/20261209_s3r_exotic_stillnessclass/REPORT.md) : minute plate active ou sans volume, 55,606 %, six prévisions différentes du témoin étiquettes tournées, aucun gain.
+- [787 PROTOSPREAD](experiments/20261209_s3r_exotic_protospread/REPORT.md) : 8/32 prototypes par diversité, 55,589/55,566 %, sous les mots espacés et CUT.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
