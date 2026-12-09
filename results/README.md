@@ -729,6 +729,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [739 AGEMATCH](experiments/20261209_s3r_d1_agematch/REPORT.md) : à 705 jours et proportions d’âge proches, 51,471 % ou 53,750 % suivant les dates ; aucune preuve isolée d’un effet de l’ancienneté.
 - [740 CROPOLD](experiments/20261209_s3r_d1_cropold/REPORT.md) : quatre éditions USDA 2013/2016, deux divergences maïs-soja et octobre 2013 officiellement absent ; aucun fit.
 - [741 BALLOTRESOLVE](experiments/20261209_s3r_d1_ballotresolve/REPORT.md) : fermer lorsqu'un cycle de votes se résout ; 54,970 % en TRAIN court, 54,368 % long, aucune amélioration établie sur TWIN.
+- [742 DIALECTCARRY](experiments/20261209_s3r_d1_dialectcarry/REPORT.md) : le token de la veille sélectionne la relation de fermeture ; 54,351 % contre TWIN 54,521 %, pas de gain établi.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
