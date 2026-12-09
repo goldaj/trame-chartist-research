@@ -1649,6 +1649,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [890 COINBASEMINUTECROSSCHECK](experiments/20261209_s3r_exotic_coinbaseminutecrosscheck/REPORT.md) : 480 nouvelles minutes natives conformes et 288 agrégats M5, pas d’ajustement.
 - [891 DIAMONDSEAL](experiments/20261209_s3r_exotic_diamondseal/REPORT.md) : certificat d’une classe dominante sans regarder la fin, pas de gain de direction.
 - [892 COINBASETRAINWEEKS](experiments/20261209_s3r_exotic_coinbasetrainweeks/REPORT.md) : deux semaines TRAIN ; seulement trois origines communes de trente minutes positives sur les deux places, et discordance ancienne à qualifier.
+- [893 MINUTEGAPFORK](experiments/20261209_s3r_exotic_minutegapfork/REPORT.md) : écart expliqué comme discordance des granularités natives ; 62 fenêtres communes tolérantes contre 3 strictes, pas de fit.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
