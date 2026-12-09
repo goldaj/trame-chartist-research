@@ -675,6 +675,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [665 OPENBLOCKGAP](experiments/20261209_s3r_d1_openblockgap/REPORT.md) : attente réseau encore ouverte 54,655 %, TWIN 57,911 % sur 384 jours appariés.
 - [666 COARSENERASURE](experiments/20261209_s3r_d1_coarsenerasure/REPORT.md) : signature des détours effacés à 2/4/8 h, 52,461 %, sous TWIN 54,521 %.
 - [667 VOLPUBLICBRIDGE](experiments/20261209_s3r_d1_volpublicbridge/REPORT.md) : liens Cboe officiels, réutilisation et heure non établies ; aucune acquisition.
+- [675 QUITBRIDGE21](experiments/20261209_s3r_d1_quitbridge21/REPORT.md) : dix éditions JOLTS 2021, 58 sur les observations 2017–21 parues avant 2022, aucun fit.
 - [674 QUITBRIDGE20](experiments/20261209_s3r_d1_quitbridge20/REPORT.md) : douze éditions JOLTS 2020, 16/21 révisions de niveau invisibles dans les taux, aucun fit.
 - [673 BREATHBEAT](experiments/20261209_s3r_d1_breathbeat/REPORT.md) : alignement souple 52,859 %, témoin renversé 54,122 %, TWIN 54,521 %.
 - [672 QUITBRIDGE19](experiments/20261209_s3r_d1_quitbridge19/REPORT.md) : douze éditions JOLTS 2019, 20/22 révisions de niveau invisibles dans les taux, aucun fit.
