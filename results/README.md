@@ -684,6 +684,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [694 TICRELEASE](experiments/20261209_s3r_d1_ticrelease/REPORT.md) : composition 54,444 % global contre TWIN 54,521 %, report prudent 54,580 % pour une seule décision.
 - [695 BINDINGORDER](experiments/20261209_s3r_d1_bindingorder/REPORT.md) : le parenthésage par amplitude change le signe de racine dans 41,32 % des fenêtres vs arbre fixe ; 54,173 %, sous TWIN.
 - [696 TICCOMPOSITION18](experiments/20261209_s3r_d1_ticcomposition18/REPORT.md) : 12 annonces supplémentaires ; parution de novembre décalée de 15 jours, aucune prévision.
+- [697 TICCOMPOSITION20REST](experiments/20261209_s3r_d1_ticcomposition20rest/REPORT.md) : les six éditions manquantes de 2020 complètent 30 annonces de transport ; le net de décembre s'inverse à la révision.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
