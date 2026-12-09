@@ -1,4 +1,4 @@
-# Registre · 257 grammaires distinctes vérifiées au sens retenu
+# Registre · 258 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -321,3 +321,5 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - D1-825 [CARRYFRACTURE](../../results/experiments/20261209_s3r_d1_carryfracture/REPORT.md) · Ferme quand les unités de deux compteurs inversent leur ordre sur une retenue exclusive, sans inversion de l’ordre des niveaux.
 
 - D1-827 [WICKSUM](../../results/experiments/20261209_s3r_d1_wicksum/REPORT.md) · Ferme quand un intervalle de mèche réalise la somme de deux inter-tics du corps attestée avant son départ.
+
+- H1-915 [HALFPLANESEAL](../../results/experiments/20261209_s3r_exotic_halfplaneseal/REPORT.md) · Coupe quand les vecteurs corps/mèche ne tiennent dans aucun demi-plan même après suppression d’un vecteur.
