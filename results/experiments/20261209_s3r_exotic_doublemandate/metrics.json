@@ -1,0 +1,283 @@
+{
+  "coverage": 43800,
+  "diagnostics": {
+    "coarse": {
+      "closed": 12814,
+      "median_min": 30.0,
+      "median_price_lead": 0.3333333333333333,
+      "train_closed_long": 10956,
+      "train_closed_short": 5486
+    },
+    "early": {
+      "closed": 40276,
+      "median_min": 3.0,
+      "median_price_lead": 0.03333333333333333,
+      "train_closed_long": 27538,
+      "train_closed_short": 14323
+    },
+    "full": {
+      "closed": 19110,
+      "median_min": 28.0,
+      "median_price_lead": 0.13333333333333333,
+      "train_closed_long": 14094,
+      "train_closed_short": 7156
+    },
+    "term": {
+      "closed": 19110,
+      "median_min": 30.0,
+      "median_price_lead": 0.13333333333333333,
+      "train_closed_long": 14094,
+      "train_closed_short": 7156
+    }
+  },
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "8f709cde63d6685fbea88084d999936fc3c7554b0371387b5734597fa48157d4",
+  "matched": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0017297899942302492,
+          0.00025175187372989495
+        ],
+        "delta": -0.00075008657674136,
+        "lower_corrected": -0.0019713977135355615
+      },
+      "cross-coarse_long": {
+        "ci95": [
+          -0.0016550898318585167,
+          0.00031803893342486304
+        ],
+        "delta": -0.0006599661792581202,
+        "lower_corrected": -0.0018963743539362123
+      },
+      "cross-coarse_short": {
+        "ci95": [
+          -0.0016849580166858641,
+          0.0002726043498353809
+        ],
+        "delta": -0.0007018390176265488,
+        "lower_corrected": -0.0018989306861934153
+      },
+      "cross-early_long": {
+        "ci95": [
+          -0.000784967100910397,
+          0.001154200132859917
+        ],
+        "delta": 0.00017440338701624203,
+        "lower_corrected": -0.0010551100298528543
+      },
+      "cross-early_short": {
+        "ci95": [
+          -0.0002625850857855522,
+          0.0016756245926712098
+        ],
+        "delta": 0.0007080134198158561,
+        "lower_corrected": -0.0004964944607116315
+      },
+      "cross-full_short": {
+        "ci95": [
+          -0.0004791388733785734,
+          0.0009822398724303792
+        ],
+        "delta": 0.00028747277918605985,
+        "lower_corrected": -0.0006690066822868781
+      },
+      "cross-term_long": {
+        "ci95": [
+          -8.82715675941087e-05,
+          0.00031600000304115027
+        ],
+        "delta": 0.00011360670496596281,
+        "lower_corrected": -0.00011488590804830598
+      },
+      "cross-term_short": {
+        "ci95": [
+          -0.0006731159981761437,
+          0.0009130518127742761
+        ],
+        "delta": 0.00015037976673737408,
+        "lower_corrected": -0.0009014604377643135
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "coarse_long": {
+        "ba": 0.5570526040641393,
+        "brier": 0.24564300685236934,
+        "changed_vs_reference": 38
+      },
+      "coarse_short": {
+        "ba": 0.5570944769025077,
+        "brier": 0.24564304990607558,
+        "changed_vs_reference": 30
+      },
+      "cross": {
+        "ba": 0.5563926378848811,
+        "brier": 0.24566360197761183,
+        "changed_vs_reference": 420
+      },
+      "early_long": {
+        "ba": 0.5562182344978649,
+        "brier": 0.24566448957442702,
+        "changed_vs_reference": 381
+      },
+      "early_short": {
+        "ba": 0.5556846244650653,
+        "brier": 0.24568624943565695,
+        "changed_vs_reference": 722
+      },
+      "full_short": {
+        "ba": 0.5561051651056951,
+        "brier": 0.24569847073850418,
+        "changed_vs_reference": 781
+      },
+      "term_long": {
+        "ba": 0.5562790311799152,
+        "brier": 0.2456636719996916,
+        "changed_vs_reference": 419
+      },
+      "term_short": {
+        "ba": 0.5562422581181438,
+        "brier": 0.2456987862005822,
+        "changed_vs_reference": 789
+      }
+    }
+  },
+  "minute_pins": {
+    "BTCUSD_bitstamp_1min_2012.csv.gz": "82463536224f4f9e68bc7ea9146806bba74f8ec88c8870bdf8a3909407bf3471",
+    "BTCUSD_bitstamp_1min_2013.csv.gz": "432471ba212041fedae0edeceffc18b71eb3cdfd60b2a75a59dd92a2de2e3b60",
+    "BTCUSD_bitstamp_1min_2014.csv.gz": "73050e76f337b5dcb6f9580cc02be81847198a2e34a22e94128cbe42ffcbf6e0",
+    "BTCUSD_bitstamp_1min_2015.csv.gz": "e5b3cc33ea278777052e7ca405eb7d937571df40dd48fe9fd2ae46e69699b8c3",
+    "BTCUSD_bitstamp_1min_2016.csv.gz": "c8cd9b559355101b5c7d17d55e6334c9c243c022efadb692356f4fb2693d7335",
+    "BTCUSD_bitstamp_1min_2017.csv.gz": "4c215e549bc5898ef52f299332baf65753384ffa19bd0163ec3b8a3eb3927c5e",
+    "BTCUSD_bitstamp_1min_2018.csv.gz": "5d545a64fe6358f7fad25c60086f91753318c8cff5c213f6dee929efc8eec822",
+    "BTCUSD_bitstamp_1min_2019.csv.gz": "0398e6c1e3989710b5354a32f1da76c6db47cc965e6c0d34a40578f799665e8c",
+    "BTCUSD_bitstamp_1min_2020.csv.gz": "cf00dea50649de3d314e5884b86a36a9744ad8272f0825db0aa7f13389b5c532",
+    "BTCUSD_bitstamp_1min_2021.csv.gz": "3e0a3d9f13ac913e0de20cc0d67e2104c434bb202e045a2638a59395928a2e70"
+  },
+  "n_long": 35044,
+  "n_short": 17524,
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0017297899942302492,
+          0.00025175187372989495
+        ],
+        "delta": -0.00075008657674136,
+        "lower_corrected": -0.0019713977135355615
+      },
+      "cross-coarse_long": {
+        "ci95": [
+          -0.0016550898318585167,
+          0.00031803893342486304
+        ],
+        "delta": -0.0006599661792581202,
+        "lower_corrected": -0.0018963743539362123
+      },
+      "cross-coarse_short": {
+        "ci95": [
+          -0.0016849580166858641,
+          0.0002726043498353809
+        ],
+        "delta": -0.0007018390176265488,
+        "lower_corrected": -0.0018989306861934153
+      },
+      "cross-early_long": {
+        "ci95": [
+          -0.000784967100910397,
+          0.001154200132859917
+        ],
+        "delta": 0.00017440338701624203,
+        "lower_corrected": -0.0010551100298528543
+      },
+      "cross-early_short": {
+        "ci95": [
+          -0.0002625850857855522,
+          0.0016756245926712098
+        ],
+        "delta": 0.0007080134198158561,
+        "lower_corrected": -0.0004964944607116315
+      },
+      "cross-full_short": {
+        "ci95": [
+          -0.0004791388733785734,
+          0.0009822398724303792
+        ],
+        "delta": 0.00028747277918605985,
+        "lower_corrected": -0.0006690066822868781
+      },
+      "cross-term_long": {
+        "ci95": [
+          -8.82715675941087e-05,
+          0.00031600000304115027
+        ],
+        "delta": 0.00011360670496596281,
+        "lower_corrected": -0.00011488590804830598
+      },
+      "cross-term_short": {
+        "ci95": [
+          -0.0006731159981761437,
+          0.0009130518127742761
+        ],
+        "delta": 0.00015037976673737408,
+        "lower_corrected": -0.0009014604377643135
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "coarse_long": {
+        "ba": 0.5570526040641393,
+        "brier": 0.24564300685236934,
+        "changed_vs_reference": 38
+      },
+      "coarse_short": {
+        "ba": 0.5570944769025077,
+        "brier": 0.24564304990607558,
+        "changed_vs_reference": 30
+      },
+      "cross": {
+        "ba": 0.5563926378848811,
+        "brier": 0.24566360197761183,
+        "changed_vs_reference": 420
+      },
+      "early_long": {
+        "ba": 0.5562182344978649,
+        "brier": 0.24566448957442702,
+        "changed_vs_reference": 381
+      },
+      "early_short": {
+        "ba": 0.5556846244650653,
+        "brier": 0.24568624943565695,
+        "changed_vs_reference": 722
+      },
+      "full_short": {
+        "ba": 0.5561051651056951,
+        "brier": 0.24569847073850418,
+        "changed_vs_reference": 781
+      },
+      "term_long": {
+        "ba": 0.5562790311799152,
+        "brier": 0.2456636719996916,
+        "changed_vs_reference": 419
+      },
+      "term_short": {
+        "ba": 0.5562422581181438,
+        "brier": 0.2456987862005822,
+        "changed_vs_reference": 789
+      }
+    }
+  },
+  "protocol": "e0b9ad4533613f2d1b7a82d443a16fe6d1f82ccb",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381"
+}
