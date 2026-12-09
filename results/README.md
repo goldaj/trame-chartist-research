@@ -1587,6 +1587,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [859 GRAMMARCOACH](experiments/20261209_s3r_exotic_grammarcoach/REPORT.md) : sélection effective des deux grammaires, 55,657 % vs 55,727 % pour la règle fixe choisie sur TRAIN.
 - [860 RECORDRELAY](experiments/20261209_s3r_exotic_recordrelay/REPORT.md) : 10 576 fermetures minute, 55,713 % vs CUT 55,714 %.
 - [861 AGEHOUR](experiments/20261209_s3r_exotic_agehour/REPORT.md) : sur 8 779 heures 2012 candidates, 12 seulement ont ≥30 minutes à volume positif.
+- [862 KRAKENEARLY](experiments/20261209_s3r_exotic_krakenearly/REPORT.md) : six heures 2013–16 : 26 minutes Kraken vs 209 Bitstamp avec transactions ; aucun fit.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
