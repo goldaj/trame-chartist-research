@@ -1551,6 +1551,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [841 MOMENTSEAM](experiments/20261209_s3r_exotic_momentseam/REPORT.md) : les deux ordres temporels se contredisent ; 55,676 % contre CUT 55,714 %.
 - [842 STAGGERTRAIN](experiments/20261209_s3r_exotic_staggertrain/REPORT.md) : quatre phases TRAIN +0,170 point contre :00 à support égal, mais 55,679 % sous CUT ; une phase tournante 55,711 % nominal.
 - [843 SEAMLEDGER](experiments/20261209_s3r_exotic_seamledger/REPORT.md) : le cumul des écarts d’ouverture s’inverse sans le corps ni le total, 55,703 % contre 55,714 % CUT.
+- [844 XAUSYNCEXT](experiments/20261209_s3r_exotic_xausyncext/REPORT.md) : ratio BTC/or synchrone, 55,964 % contre CUT 56,098 % sur 1 384 heures appariées.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
