@@ -1814,3 +1814,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-842 [EDITIONTREE](experiments/20261209_s3r_d1_editiontree/REPORT.md) : arbres pondérés par annonces 49,803 % contre TWIN 56,348 % sur 261 jours ; mêmes décisions sans chiffres macro.
 
 - H1-929 [EVIDENCESEAM](experiments/20261209_s3r_exotic_evidenceseam/REPORT.md) : 661 bascules entre deux lectures ; bits lexicaux 3,416 vs 3,654, direction 55,724 % contre CUT 55,714 %.
+
+- D1-843 [DIALECTSWAP](experiments/20261209_s3r_d1_dialectswap/REPORT.md) : le dernier token horaire règle le prochain découpage, 53,081 % contre 54,521 % TWIN.
