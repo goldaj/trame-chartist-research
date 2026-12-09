@@ -1,0 +1,101 @@
+{
+  "adjustable": 1706,
+  "coverage": 1826,
+  "different_boundary_rows": {
+    "body": 796,
+    "delayed": 213,
+    "wick": 691
+  },
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "57eab65e2524edf9a68766f4c4452b52ed83b4a914e9ef85a521017c5d696b17",
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.04130202304564291,
+          -0.0019629457039756198
+        ],
+        "delta": -0.02135412329892883,
+        "lower_corrected": -0.04458771101218773
+      },
+      "cross-body": {
+        "ci95": [
+          -0.014529462494296336,
+          0.008344178869228995
+        ],
+        "delta": -0.003558718861210064,
+        "lower_corrected": -0.0160344229084615
+      },
+      "cross-delayed": {
+        "ci95": [
+          -0.012998963552997544,
+          0.0026573440845545546
+        ],
+        "delta": -0.005000187046939164,
+        "lower_corrected": -0.014197653065601836
+      },
+      "cross-wick": {
+        "ci95": [
+          -0.019941522062210598,
+          0.0052393792490264815
+        ],
+        "delta": -0.007372666287745799,
+        "lower_corrected": -0.021653593624824705
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "body": {
+        "ba": 0.5274102204861049,
+        "brier": 0.2482861903398013,
+        "changed_vs_reference": 269
+      },
+      "cross": {
+        "ba": 0.5238515016248948,
+        "brier": 0.24843153336280066,
+        "changed_vs_reference": 261
+      },
+      "delayed": {
+        "ba": 0.528851688671834,
+        "brier": 0.2484675692409701,
+        "changed_vs_reference": 250
+      },
+      "wick": {
+        "ba": 0.5312241679126406,
+        "brier": 0.24833571239641464,
+        "changed_vs_reference": 286
+      }
+    }
+  },
+  "protocol": "c2b02c1056bd11380b089281cc8be09913a80575",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "repairs_harms": {
+    "base": [
+      0,
+      0
+    ],
+    "body": [
+      119,
+      150
+    ],
+    "cross": [
+      112,
+      149
+    ],
+    "delayed": [
+      111,
+      139
+    ],
+    "wick": [
+      131,
+      155
+    ]
+  },
+  "selector_disagrees_lag": 245,
+  "wick_selected": 913
+}
