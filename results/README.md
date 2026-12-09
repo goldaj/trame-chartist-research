@@ -667,6 +667,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [657 REALCURVEVINTAGE](experiments/20261209_s3r_d1_realcurvevintage/REPORT.md) : rupture de méthode le 6 décembre 2021, plus marquée pour les taux réels ; disponibilité non qualifiée.
 - [658 PEGEXCURSION](experiments/20261209_s3r_d1_pegexcursion/REPORT.md) : durées hors zone 53,420 %, TWIN 55,905 % sur 590 jours ; redondances algébriques identifiées.
 - [659 PEGROTATION](experiments/20261209_s3r_d1_pegrotation/REPORT.md) : interaction ETH/BTC–USDC/USDT 53,811 %, témoin permuté 53,834 %, TWIN 55,552 % sur 605 jours.
+- [660 SYMBOLSCORESWITCH](experiments/20261209_s3r_d1_symbolscoreswitch/REPORT.md) : choisir la coupe par prédiction passée de symboles, 52,385 %, sous toutes les coupes témoins et TWIN 54,521 %.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
