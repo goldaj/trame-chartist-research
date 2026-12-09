@@ -1,0 +1,7 @@
+# D1-674 · QUITBRIDGE20 — mesurer les révisions d'époque en 2020
+
+Douze mois d'observation qualifiés sur les éditions originales de l'[archive BLS](https://www.bls.gov/bls/news-release/jolts.htm). Les sept derniers en-têtes remplacent la mention EDT/EST par *ET*, sans changer l'heure locale (10 h). Conversion par la zone America/New_York : 14 h UTC de mars à octobre, 15 h UTC de novembre à février. L'édition [janvier publiée le 17 mars](https://www.bls.gov/news.release/archives/jolts_03172020.htm) intègre le recalage annuel et ne se raccorde pas brut à décembre 2019.
+
+- **16 sur 21** révisions de niveau non nulles invisibles dans le taux arrondi (9/10 démissions, 7/11 licenciements). Le niveau révise parfois notablement sans indiquer une nouvelle direction au taux : démissions d'avril +5,10 % révisées en juillet, taux inchangé à 1,4 %.
+- Novembre publie d'abord 1 333 milliers de licenciements pour octobre ; [décembre](https://www.bls.gov/news.release/archives/jolts_12092020.htm) les révise à 1 437 milliers, **+7,80 %**, avec le taux de 0,9 à 1,0 %. C'est la plus grande révision relative des licenciements dans ce lot, pas une hausse d'octobre à novembre.
+- Après D1-672, **48 premières éditions** couvrent désormais les observations 2017–2020. J+1 premier minuit suivant ; H+1 premier horaire strictement postérieur et témoin à +1 h. Elles ne prouvent pas la première réception. Pas de BTC ni d'ajustement à cette étape, aucune réserve lue.
