@@ -1529,6 +1529,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [830 XAUBROKERCLOCK](experiments/20261209_s3r_exotic_xaubrokerclock/REPORT.md) : trois mois du miroir or bid, 67,39 % d’heures avec mouvement en fin de fenêtre ; ZIP non vérifiée, aucun fit.
 - [831 XAUMINIPILOT](experiments/20261209_s3r_exotic_xauminipilot/REPORT.md) : sur 455 heures communes, correction par or bid retardé 54,669 % contre BTC seul 55,361 % et CUT 55,781 %.
 - [832 CHORDWITNESS](experiments/20261209_s3r_exotic_chordwitness/REPORT.md) : le même écart maximal ne peut pas changer de côté d’une corde sur préfixes adjacents ; preuve et zéro coupe stricte.
+- [833 FIXEDCHORD](experiments/20261209_s3r_exotic_fixedchord/REPORT.md) : témoins fixes, 1 408 fermetures minute et six décisions modifiées ; même 55,714 % que CUT à l’arrondi.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
