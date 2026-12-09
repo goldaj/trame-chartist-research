@@ -777,6 +777,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [787 RANKBRIDGE](experiments/20261209_s3r_d1_rankbridge/REPORT.md) : 4 attestations exactes minute–cinq minutes, zéro en TRAIN ; pas de décodeur ajusté.
 - [788 OUNCECORRIDOR](experiments/20261209_s3r_d1_ouncecorridor/REPORT.md) : 27 renouvellements en PAXG seuls, neuf en TRAIN ; le mécanisme à deux couloirs reste non ajusté.
 - [789 WICKDIALECT](experiments/20261209_s3r_d1_wickdialect/REPORT.md) : 1 749 jours avec bascule de grammaire, 53,233 % vs TWIN 54,521 %.
+- [790 SYNCWORD](experiments/20261209_s3r_d1_syncword/REPORT.md) : 1 560 convergences d’automate M1, 53,222 % face à TWIN 54,521 %.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
