@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 01 h 05 : 734 cycles horaires et 649 quotidiens
+
+- 1 383 cycles et audits numérotés (+8). Références de direction CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- H+1 : [dictionnaire par échelle](../results/experiments/20261209_s3r_exotic_scalelexicon/REPORT.md), grammaire transférée 1,40106 bits/symbole contre 1,40001 en natif ; [alignement corps/mèches avec sauts](../results/experiments/20261209_s3r_exotic_gapdialogue/REPORT.md), 55,620 % contre 55,714 % CUT.
+- J+1 : fenêtre de rangs de taille H4 et contexte de la semaine précédente, 52,732 % ; [pont BCE](../results/experiments/20261209_s3r_d1_ecbreferencebridge/REPORT.md), requête SDMX sans réponse, pas de prévision.
+
 ## 9 décembre, 00 h 45 : 730 cycles horaires et 645 quotidiens
 
 - 1 375 cycles et audits numérotés (+6 depuis 00 h 25, les réveils ne garantissent pas un calcul continu). Les références de direction restent CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
