@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 02 h 25 : 750 cycles horaires et 665 quotidiens
+
+- 1 415 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- H+1 : [héritage du suffixe](../results/experiments/20261209_s3r_exotic_suffixinherit/REPORT.md), 55,183 %, 58,47 % des feuilles non vues ; [accents prix/volume](../results/experiments/20261209_s3r_exotic_accentlag/REPORT.md), 55,468 %. [VIX9D](../results/experiments/20261209_s3r_exotic_volmaturityclock/REPORT.md), première diffusion en 2013, pas de fit.
+- J+1 : [noyau à deux fenêtres](../results/experiments/20261209_s3r_d1_kernelbraid/REPORT.md), 53,656 % ; [attente d'un bloc](../results/experiments/20261209_s3r_d1_openblockgap/REPORT.md), 54,655 % contre 57,911 % TWIN sur support égal. [Dix éditions JOLTS](../results/experiments/20261209_s3r_d1_quitbridge/REPORT.md), 14 des 18 révisions des niveaux invisibles dans les taux arrondis.
+
 ## 9 décembre, 02 h 05 : 746 cycles horaires et 661 quotidiens
 
 - 1 407 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
