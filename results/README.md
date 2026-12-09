@@ -669,6 +669,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [659 PEGROTATION](experiments/20261209_s3r_d1_pegrotation/REPORT.md) : interaction ETH/BTC–USDC/USDT 53,811 %, témoin permuté 53,834 %, TWIN 55,552 % sur 605 jours.
 - [660 SYMBOLSCORESWITCH](experiments/20261209_s3r_d1_symbolscoreswitch/REPORT.md) : choisir la coupe par prédiction passée de symboles, 52,385 %, sous toutes les coupes témoins et TWIN 54,521 %.
 - [661 WEEKSEAM](experiments/20261209_s3r_d1_weekseam/REPORT.md) : interaction des frontières weekend UTC, 53,758 % contre 53,673 % décalé et 54,521 % TWIN.
+- [662 QUITSVINTAGE](experiments/20261209_s3r_d1_quitsvintage/REPORT.md) : quatre premières éditions JOLTS ; deux révisions de niveau laissent les taux arrondis inchangés, pas de fit.
 
 ## Prochain cycle S3-R
 Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) impose une fiche et un identifiant par candidat, une matrice comparative appariée, un registre des essais positifs/négatifs/abandonnés et une décision de sélection argumentée. Les futures preuves suivront les règles d'archivage ci-dessous. Le [pilote synthétique S3-R du 5 décembre 2026](experiments/20261205_s3r_synthetic/REPORT.md) compare CX1 et les autres familles sur données artificielles. Il inclut [hypothèses, outils et commandes](../research/s3r_synthetic/README.md), matrice et manifeste. Aucun nouveau résultat sur données de marché.
