@@ -1,0 +1,8 @@
+# D1-669 · QUITBRIDGE17 — douze éditions originales du millésime d'observation 2017
+
+Les douze éditions ont une heure nominale de **10 h New York**, soit **14 h UTC de mars à octobre 2017**, **15 h UTC de novembre 2017 à février 2018**. Provenance : [index BLS](https://www.bls.gov/bls/news-release/jolts.htm) et liens de chaque édition dans `editions.json`. Les douze périodes, heures, et les colonnes mois précédent/courant de chacune des deux tables désaisonnalisées ont été contrôlées. L'[édition de janvier, publiée le 16 mars](https://www.bls.gov/news.release/archives/jolts_03162017.htm) intègre la révision annuelle de l'emploi et des facteurs saisonniers ; aucun raccord brut avec une précédente édition de 2016 dans ce test.
+
+- 11 paires consécutives, deux séries. 22 révisions de niveau non nulles ; **18 sur 22 (81,82 %) n'apparaissent pas dans les taux arrondis**, dont 9/11 dans chaque série.
+- Les onze révisions des licenciements sont positives ; la plus forte est juillet, de 1 701 à 1 806 milliers (**+6,17 %**, taux inchangé à 1,2 %). Cela peut refléter le processus de révision en 2017, pas un choc exogène. Ces rapports utilisent pour dénominateur la première estimation publiée, pas un effectif révisé ultérieurement.
+- Préférer un état « dernière édition connue » et une composante « jour de publication » en parallèle ; tester séparément niveau relatif et taux pour isoler l'information perdue à l'arrondi. Même événement BTC compté une seule fois dans la mesure de l'effet d'annonce.
+- Pas de modèle ni score BTC. Premier minuit UTC strictement après la publication nominale pour J+1. Pour H+1 premier horaire strictement postérieur et témoin à +1 h ; les archives ne prouvent pas le premier instant de réception. Aucun accès aux années réservées.
