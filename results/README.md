@@ -1672,6 +1672,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [902 WICKSTITCH](experiments/20261209_s3r_exotic_wickstitch/REPORT.md) : première mèche raccordant deux régions disjointes de corps, 55,699 % contre CUT 55,714 %.
 - [903 INVERSEBREAK](experiments/20261209_s3r_exotic_inversebreak/REPORT.md) : première réfutation des deux décodeurs corps/mèche en deux temps, 55,626 %, référence 55,714 %.
 - [904 WORLDSTATE](experiments/20261209_s3r_exotic_worldstate/REPORT.md) : token BTC/ETH/BTC et PAXG sur 8 642 heures communes, 53,51 % additif contre CUT 53,67 %, aucun gain établi.
+- [905 TEMPOCROWN](experiments/20261209_s3r_exotic_tempocrown/REPORT.md) : le nouveau tempo prend la tête sur son propre tic, 55,740 % contre 55,714 %, écart non établi.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
