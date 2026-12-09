@@ -1643,6 +1643,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [887 NEXTHEAD](experiments/20261209_s3r_exotic_nexthead/REPORT.md) : auxiliaire prochain token, deux tailles et durées ; aucune amélioration de direction.
 - [888 PROJECTIVEHINGE](experiments/20261209_s3r_exotic_projectivehinge/REPORT.md) : retournement du birapport temps-prix, 55,757 % contre CUT 55,714 %, écart non établi.
 - [889 COINBASEMINUTEPIN](experiments/20261209_s3r_exotic_coinbaseminutepin/REPORT.md) : 192 minutes conformes contre la source native en 2015 et 24 heures agrégées en 2019 ; pas de fit.
+- [890 COINBASEMINUTECROSSCHECK](experiments/20261209_s3r_exotic_coinbaseminutecrosscheck/REPORT.md) : 480 nouvelles minutes natives conformes et 288 agrégats M5, pas d’ajustement.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
