@@ -1690,6 +1690,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [911 WORLDSUFFIX](experiments/20261209_s3r_exotic_worldsuffix/REPORT.md) : le suffixe à neuf signes fait 1,018 bit contre 1,004 pour BTC seul ; pas de test de direction.
 - [912 RECENTFRONTIER](experiments/20261209_s3r_exotic_recentfrontier/REPORT.md) : dix grammaires, aucune avance simultanée ; route annuelle 56,233 % contre CUT 56,282 % au même support.
 - [913 BORROWLEX](experiments/20261209_s3r_exotic_borrowlex/REPORT.md) : dictionnaire de mots doubles appris sur ETH/BTC transféré au BTC/USD, 53,849 % contre 53,839 % CUT à dates communes.
+- [914 WORLDFACTOR](experiments/20261209_s3r_exotic_worldfactor/REPORT.md) : 1,00542 bit après factorisation contre tuple 1,01847 et BTC seul 1,00353 ; pas de test de direction.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
