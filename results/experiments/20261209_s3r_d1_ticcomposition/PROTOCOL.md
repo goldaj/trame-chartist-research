@@ -1,0 +1,3 @@
+# D1-688 · TICCOMPOSITION
+
+Chercher deux bulletins mensuels TIC successifs du U.S. Treasury pour des observations 2016 ou 2017, communiqués d'origine (pas séries révisées modernes) : date publiée, heure/délai si explicite, flux net signé total et décomposition privé/officiel, évolution de la convention. Vérifier si l'ordre relatif et les signes se cachent dans le total et s'il est possible de retrouver une première estimation reliée à sa révision. Si seule la date est attestée, proposer premier minuit UTC après la fin de journée America/New_York pour J+1 (sans lire les bougies du jour de publication). Aucun achat, compte, BTC, fit ou réserve. Isoler les cas où les deux bulletins manquent plutôt que remplir.
