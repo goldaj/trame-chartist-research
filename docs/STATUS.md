@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 13 h 32 Strasbourg : 226 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **226 grammaires**, **1 678 cycles et audits** (882 horaires, 796 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : tour des quadrants BTC–PAXG](../results/experiments/20261209_s3r_exotic_ounceorbit/REPORT.md), 433 tours, pas de gain. [Vote de majorité circulaire](../results/experiments/20261209_s3r_exotic_cycleballot/REPORT.md), 6 921 coupes M1, sous CUT.
+- [J+1 : qualification des stocks EIA](../results/experiments/20261209_s3r_d1_petroleumcalendar/REPORT.md), 23 éditions sur six ans ; le signe du brut masque la majorité des variations des produits dans huit éditions. Disponibilité à la date seulement, aucun test BTC.
+
 ## 9 décembre, 13 h 22 Strasbourg : 224 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **224 grammaires**, **1 674 cycles et audits** (880 horaires, 794 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
