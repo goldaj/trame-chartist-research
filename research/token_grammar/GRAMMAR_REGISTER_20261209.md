@@ -1,4 +1,4 @@
-# Registre · 223 grammaires distinctes vérifiées au sens retenu
+# Registre · 224 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -257,3 +257,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - H1-878 [RELAYUSD](../../results/experiments/20261209_s3r_exotic_relayusd/REPORT.md) · Deux prix directs concordent en direction, mais le marché à la plus grande amplitude change sans inverser ce signe.
 - D1-793 [GAPREPAY](../../results/experiments/20261209_s3r_d1_gaprepay/REPORT.md) · Ferme quand une reprise de l’activité comporte autant de barres négociées consécutives que la pause a duré de barres sans volume.
 - H1-879 [RUNRESILIENCE](../../results/experiments/20261209_s3r_exotic_runresilience/REPORT.md) · Le préfixe acquiert la propriété de conserver son signe même au retrait de sa paire de bougies adjacentes la plus décisive.
+- H1-880 [CODERACE](../../results/experiments/20261209_s3r_exotic_coderace/REPORT.md) · Deux codeurs adaptatifs des mêmes signes, conditionnés par deux types différents, échangent l’avantage de coût cumulé.
