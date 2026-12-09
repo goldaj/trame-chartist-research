@@ -1,0 +1,3 @@
+# D1-675 · QUITBRIDGE21
+
+Janvier à octobre 2021 inclus : seules observations JOLTS 2021 publiées avant le 1er janvier 2022. Mêmes champs et contrôles que D1-674 : tables désaisonnalisées 4/5 nationales, niveau et taux de deux mois, heure ET/UTC, premiers instants admissibles, éditions intermédiaires et recalage annuel à part. Si l'index donne par erreur un PDF à la place du lien HTML, utiliser ce PDF officiel ; sinon n'imputer ni jour ni valeur. Consigner le nombre total de premières éditions et de révisions quantifiables. Aucun bulletin publié depuis 2022, aucune donnée BTC et aucun modèle ajusté.
