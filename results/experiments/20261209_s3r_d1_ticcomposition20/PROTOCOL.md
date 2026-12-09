@@ -1,0 +1,3 @@
+# D1-690 · TICCOMPOSITION20
+
+Dans les premières éditions d’observation mars à août 2020, qualifier le total et les composantes privée/officielle des lignes 30–32 (ou retrouver leur correspondance explicite si la numérotation a changé). Vérifier l’horodatage nominal, la date d’annonce, les révisions d’un mois à l’autre (septembre comme témoin d’août seulement) et si un changement de signe du total survient. Estimer la part de compensation 1−|net|/(|privé|+|officiel|) et les directions des composantes, sans mélanger avec les flux longs. Comparaison descriptive à 2016, pas d’inférence BTC, pas d’ajustement, pas d’accès à la réserve.
