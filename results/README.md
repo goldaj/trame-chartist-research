@@ -769,6 +769,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [779 QUARTERCLOCK](experiments/20261209_s3r_d1_quarterclock/REPORT.md) : à corps identiques, observer moins de clôtures fait passer de 130 à 873 jours de coupe ; pas de gain.
 - [780 DICTIONPATCH](experiments/20261209_s3r_d1_dictionpatch/REPORT.md) : le dictionnaire à deux signes prédit davantage de symboles minute là où les règles divergent, mais reste sous TWIN pour BTC J+1.
 - [781 MARGINLANG](experiments/20261209_s3r_d1_marginlang/REPORT.md) : privilégier les grands mouvements en TRAIN n’aide ni POLYBEAT ni ODDLETTER.
+- [782 FIATREJOIN](experiments/20261209_s3r_d1_fiatrejoin/REPORT.md) : +0,392 point nominal pour la réconciliation cotations USD/EUR, 12 choix, pas de gain établi.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
