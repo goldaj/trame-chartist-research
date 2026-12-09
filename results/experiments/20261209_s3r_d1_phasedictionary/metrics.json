@@ -1,0 +1,119 @@
+{
+  "adjustable": 1706,
+  "changed_vs_cross": {
+    "base": 222,
+    "cross": 0,
+    "margins": 37,
+    "phase": 56,
+    "shuffle": 41
+  },
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "bb37292fcdd18afe8dc78584395a7cf00296e8968a420d08940a37237fa04dda",
+  "phase_slots": 7304,
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.029375255054492934,
+          0.0019424691518296201
+        ],
+        "delta": -0.013140349162331422,
+        "lower_corrected": -0.032396175046354315
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.005043164791502861,
+          0.0069551004228329575
+        ],
+        "delta": 0.0006775926214205308,
+        "lower_corrected": -0.005779878017171278
+      },
+      "cross-phase": {
+        "ci95": [
+          -0.007902015058938516,
+          0.006871181607340138
+        ],
+        "delta": -0.0006794027530896418,
+        "lower_corrected": -0.009222422982579529
+      },
+      "cross-shuffle": {
+        "ci95": [
+          -0.007335887690507817,
+          0.005221552670255266
+        ],
+        "delta": -0.0011880497520723177,
+        "lower_corrected": -0.00821713225103957
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5320652757614922,
+        "brier": 0.24777536912694723,
+        "changed_vs_reference": 222
+      },
+      "margins": {
+        "ba": 0.5313876831400717,
+        "brier": 0.24773722055088399,
+        "changed_vs_reference": 223
+      },
+      "phase": {
+        "ba": 0.5327446785145818,
+        "brier": 0.24773971283497967,
+        "changed_vs_reference": 224
+      },
+      "shuffle": {
+        "ba": 0.5332533255135645,
+        "brier": 0.24776246535919697,
+        "changed_vs_reference": 223
+      }
+    }
+  },
+  "prefix_coverage": {
+    "current": [
+      4717,
+      190,
+      0
+    ],
+    "opposite": [
+      4708,
+      174,
+      1
+    ],
+    "permuted": [
+      4655,
+      165,
+      0
+    ]
+  },
+  "protocol": "bc1584ced229d1a8b4255d0539250565972c99c3",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "repairs_harms": {
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      98,
+      124
+    ],
+    "margins": [
+      98,
+      125
+    ],
+    "phase": [
+      100,
+      124
+    ],
+    "shuffle": [
+      100,
+      123
+    ]
+  }
+}
