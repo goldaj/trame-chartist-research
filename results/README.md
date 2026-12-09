@@ -1597,6 +1597,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [864 TRIANGLEECHO](experiments/20261209_s3r_exotic_triangleecho/REPORT.md) : 3 505 retours d’écart entre trois paires, 53,608 % contre CUT 53,722 % sur le même support.
 - [865 QUEUEBANDS](experiments/20261209_s3r_exotic_queuebands/REPORT.md) : quatre fenêtres de frais en attente, aucun instantané à bandes qualifié ; pas de fit.
 - [866 ISLANDSUTURE](experiments/20261209_s3r_exotic_islandsuture/REPORT.md) : 1 640 raccordements minute de deux îles, score sous CUT.
+- [867 MANDATELAG](experiments/20261209_s3r_exotic_mandatelag/REPORT.md) : +0,551 point nominal à −1 vs −120 min sur 4 843 fermetures appariées, non reproduit sur le support complet.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
