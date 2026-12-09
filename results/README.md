@@ -1428,6 +1428,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [779 PERSISTENTLEVEL](experiments/20261209_s3r_exotic_persistentlevel/REPORT.md) : plus longue séquence de touches 55,559 %, comme le passé réordonné et sous CUT.
 - [780 PHASECOUPLER](experiments/20261209_s3r_exotic_phasecoupler/REPORT.md) : 24/96 projections, 55,600/55,603 %, tous deux sous les marges et CUT.
 - [781 TICCOMPOSITION19](experiments/20261209_s3r_exotic_ticcomposition19/REPORT.md) : douze annonces supplémentaires, onze révisions du niveau net, et deux éditions où le libellé remplace la numérotation.
+- [782 TICTRANSPORT](experiments/20261209_s3r_exotic_tictransport/REPORT.md) : sur 30 autres annonces, composition et net simple prennent exactement les mêmes directions aux deux délais.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
