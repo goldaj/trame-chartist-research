@@ -1468,6 +1468,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [799 TREEEDIT](experiments/20261209_s3r_exotic_treeedit/REPORT.md) : une voix corps et mèches augmente le coût dans 89,69 % des fenêtres ; 55,601 % contre CUT 55,714 %.
 - [800 AMPLITUDEHEAD](experiments/20261209_s3r_exotic_amplitudehead/REPORT.md) : sens × amplitude 55,678 %, binaire 55,715 %, exactement deux directions de différence avec le décalage d’amplitude, aucun gain.
 - [801 VENUEINVARIANT](experiments/20261209_s3r_exotic_venueinvariant/REPORT.md) : écart des ajustements entre places −13,7 %, précision 56,098 % contre CUT 56,150 % sur 36 640 heures.
+- [802 HNFRONT](experiments/20261209_s3r_exotic_hnfront/REPORT.md) : horloges de création Hacker News concordantes sur huit contrôles, recherche non exhaustive, aucun fit.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
