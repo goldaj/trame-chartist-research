@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 13 h 54 Strasbourg : 232 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **232 grammaires**, **1 687 cycles et audits** (886 horaires, 801 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : ERAQUOTA](../results/experiments/20261209_s3r_exotic_eraquota/REPORT.md), doubler les effectifs TRAIN à composition comparable ne donne pas de gain établi sur deux grammaires M1. [TYPECAPTURE](../results/experiments/20261209_s3r_exotic_typecapture/REPORT.md), un troisième type emprunte un rôle existant ; 6 230 fermetures M1 et 55,674 %.
+- [J+1 : GOLDRECORDSPLIT](../results/experiments/20261209_s3r_d1_goldrecordsplit/REPORT.md), décalage de record entre unités de compte sans inversion du signe, 54,241 %. [NINTHHOLE](../results/experiments/20261209_s3r_d1_ninthhole/REPORT.md), revisite du symétrique de la case manquante, 664 fermetures M1 et 53,936 %.
+
 ## 9 décembre, 13 h 44 Strasbourg : 229 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **229 grammaires**, **1 683 cycles et audits** (884 horaires, 799 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
