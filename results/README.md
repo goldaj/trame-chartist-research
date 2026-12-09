@@ -1772,3 +1772,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - H1-918 [FILECLOCK](experiments/20261209_s3r_exotic_fileclock/REPORT.md) : sur 12 séances, clôture +1 h précède de 476 heures la première grille compatible avec le fichier SPX du lendemain. Aucun cours ni fit.
 
 - D1-832 [PIERCEGAP](experiments/20261209_s3r_d1_piercegap/REPORT.md) : trois niveaux pour les corps, deux pour les mèches ; 1 800 fermetures M1, 53,275 % contre 54,521 % TWIN.
+
+- H1-919 [LEADHANDOFF](experiments/20261209_s3r_exotic_leadhandoff/REPORT.md) : 141 changements de meneur BTC/ETH contre 144 avec ETH retardé, 53,698 % contre 53,744 % CUT à heures communes.
