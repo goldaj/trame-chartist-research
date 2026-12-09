@@ -704,6 +704,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [714 SAMEQUOTETEACHER](experiments/20261209_s3r_d1_samequoteteacher/REPORT.md) : ETH/USD Bitstamp vers BTC/USD 55,391 %, TWIN 56,317 % même lot 731 jours ; fusion 56,320 % nominal.
 - [715 TRIPLETSTRESS](experiments/20261209_s3r_d1_tripletstress/REPORT.md) : accent au milieu des alternances 52,547 %, témoin décalé 53,123 %, TWIN 54,521 %, aucun gain établi.
 - [716 OILTEACHER](experiments/20261209_s3r_d1_oilteacher/REPORT.md) : transfert de décodeurs Brent/WTI 53,418/52,456 %, sous TWIN 56,317 % sur les mêmes 731 jours BTC.
+- [717 CLOCKAUGMENT](experiments/20261209_s3r_d1_clockaugment/REPORT.md) : −70,0 % d’écart entre horloges, précision 54,325 % contre TWIN 54,521 %, pas de gain établi.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
