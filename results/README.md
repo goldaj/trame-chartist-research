@@ -1832,3 +1832,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - H1-933 [EXTREMATURN](experiments/20261209_s3r_exotic_extrematurn/REPORT.md) : l’ordre haut/bas établi à la minute s’inverse à corps concordants ; 55,660 % contre 55,714 % CUT.
 
 - D1-847 [NOWCASTSOURCE](experiments/20261209_s3r_d1_nowcastsource/REPORT.md) : route mensuelle Fed de Cleveland vérifiée en métadonnées, pas encore de vintage pré-2022 qualifié. Aucun fit.
+
+- H1-934 [FORCEPARITY](experiments/20261209_s3r_exotic_forceparity/REPORT.md) : force de correction égale, 192 caractéristiques 53,569 % contre CUT 53,651 % ; aucun gain établi.
