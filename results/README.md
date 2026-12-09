@@ -1454,6 +1454,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [792 JOINTNULL](experiments/20261209_s3r_exotic_jointnull/REPORT.md) : 2/15 variantes au-dessus de CUT, maximum +0,011 point, 94,8 % des simulations communes dépassent ce maximum.
 - [793 LOOPTRANSFER](experiments/20261209_s3r_exotic_looptransfer/REPORT.md) : transfert Bitstamp→Binance 56,096 % contre 55,998 % sans aire, CUT 56,150 % sur 36 640 heures, pas de nouveau repère.
 - [794 SWAPCLOCKJP](experiments/20261209_s3r_exotic_swapclockjp/REPORT.md) : neuf tirages Japon recoupés 9/9, résultat prévu vers 02:45 UTC, pas de capture de diffusion ni de score.
+- [795 SPARSECLAUSE](experiments/20261209_s3r_exotic_sparseclause/REPORT.md) : au moins une clause ignorée dans 22,19 % des cas, 55,634 % contre CUT 55,714 %.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
