@@ -1,4 +1,4 @@
-# Registre · 208 grammaires distinctes vérifiées au sens retenu
+# Registre · 209 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -242,3 +242,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - H1-866 [ISLANDSUTURE](../../results/experiments/20261209_s3r_exotic_islandsuture/REPORT.md) · Un corps raccorde deux îles de plages disjointes sans créer de nouvel extrême.
 - D1-782 [FIATREJOIN](../../results/experiments/20261209_s3r_d1_fiatrejoin/REPORT.md) · Une grammaire accord-désaccord-réconciliation suit le carnet monnaie relativement plus actif lors du désaccord.
 - H1-868 [PIVOTALCAST](../../results/experiments/20261209_s3r_exotic_pivotalcast/REPORT.md) · Un seul pivot peut renverser la majorité pondérée qui s’oppose à la majorité au nombre.
+- D1-783 [CDFOPPOSE](../../results/experiments/20261209_s3r_d1_cdfoppose/REPORT.md) · Deux demi-heures dominent en sens opposés selon répartition au nombre et au volume sur trois seuils de prix.
