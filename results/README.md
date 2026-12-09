@@ -732,6 +732,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [742 DIALECTCARRY](experiments/20261209_s3r_d1_dialectcarry/REPORT.md) : le token de la veille sélectionne la relation de fermeture ; 54,351 % contre TWIN 54,521 %, pas de gain établi.
 - [743 BALLOTRICH](experiments/20261209_s3r_d1_ballotrich/REPORT.md) : 485 votes reconstructibles sur 485, mais 32 champs ne battent pas 5, sans changement de découpe.
 - [744 BALLOTNEXT](experiments/20261209_s3r_d1_ballotnext/REPORT.md) : 73,44 % de classe ouverte mais aucune fermeture prédite ; 1,1113 bit/jour en token riche contre 1,1044 aux fréquences.
+- [745 EFFORTPIVOT](experiments/20261209_s3r_d1_effortpivot/REPORT.md) : fermer quand retirer l’heure au trajet minute maximal inverse le signe ; 54,080 % contre TWIN 54,521 %.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
