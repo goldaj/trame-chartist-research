@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 03 h 05 : 758 cycles horaires et 673 quotidiens
+
+- 1 431 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- H+1 : [transport du suffixe](../results/experiments/20261209_s3r_exotic_witnesstransfer/REPORT.md) 56,096 % contre CUT 56,154 % sur les mêmes 36 639 heures. [Pondération par les erreurs](../results/experiments/20261209_s3r_exotic_errorcovseal/REPORT.md) : améliore le Brier interne pré-2017, mais tombe à 50,772 % sur 2017–21 contre 54,011 % en poids égaux. [Stocks américains 2021](../results/experiments/20261209_s3r_exotic_inventory21/REPORT.md) : 11 dates qualifiées, sans fit.
+- J+1 : [lexique H2→H1](../results/experiments/20261209_s3r_d1_lexicalaccent/REPORT.md) 54,470 % contre TWIN. [Rythme avec omission](../results/experiments/20261209_s3r_d1_breathbeat/REPORT.md) 52,859 %. [JOLTS 2019](../results/experiments/20261209_s3r_d1_quitbridge19/REPORT.md) : 36 premières éditions 2017–2019 au total ; aucune prévision macro.
+
 ## 9 décembre, 02 h 45 : 754 cycles horaires et 669 quotidiens
 
 - 1 423 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
