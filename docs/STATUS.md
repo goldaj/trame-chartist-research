@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 10 h 24 Strasbourg : 182 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **182 mécanismes vérifiés**, distincts des **1 603 cycles et audits** (844 horaires, 759 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : apprentissage à quatre départs](../results/experiments/20261209_s3r_exotic_staggertrain/REPORT.md), +0,170 point face à :00 à support égal, sans battre CUT ni une seule phase tournante. [Or synchronisé](../results/experiments/20261209_s3r_exotic_xausyncext/REPORT.md), 1 384 heures en commun sur 15 semaines ; 55,964 % contre CUT 56,098 %.
+- [J+1 : quatre départs à six heures d’écart](../results/experiments/20261209_s3r_d1_daystagger/REPORT.md), +1,330 point face à minuit apparié mais à 53,978 %, en dessous de TWIN et sans avantage établi. [Échange extrema/effort](../results/experiments/20261209_s3r_d1_rolebraid/REPORT.md), 53,843 % à la minute, témoin 5 min 54,732 % nominal sans gain établi.
+
 ## 9 décembre, 10 h 09 Strasbourg : 179 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **179 mécanismes vérifiés**, distincts des **1 597 cycles et audits** (841 horaires, 756 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
