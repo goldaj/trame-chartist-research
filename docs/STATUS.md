@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 07 h 24 Strasbourg : 809 cycles horaires et 725 quotidiens
+
+- **1 534 cycles et audits** numérotés (+8), pas autant de grammaires uniques. CUT **55,714 %**, TWIN **54,521 %**, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [H+1 robuste entre places](../results/experiments/20261209_s3r_exotic_viewworst/REPORT.md) : écart moyen −65,5 %, 56,069 % contre CUT 56,144 % sur la même intersection ; +0,045 point nominal en or sans avantage établi. [Transfert du double tempo](../results/experiments/20261209_s3r_exotic_scalelex/REPORT.md) : H2→H1 55,628 % contre H1 natif 55,635 % et CUT 55,714 %.
+- [J+1, autoriser un contretemps](../results/experiments/20261209_s3r_d1_phasereset/REPORT.md) : 53,826 % contre TWIN. [Lexique local](../results/experiments/20261209_s3r_d1_crosslexclock/REPORT.md) : devine davantage de symboles en fusion, pas davantage de directions. [Audit par mois](../results/experiments/20261209_s3r_d1_goldmonthaudit/REPORT.md) : à 337 jours, l’or bat nominalement le témoin USDT même en retirant chaque mois, mais reste sous TWIN 56,785 % (17 corrections, 20 dégradations).
+- Sources : [IODA](../results/experiments/20261209_s3r_exotic_iodaclock/REPORT.md), zéro événement pays malgré une interruption opérateur confirmée ; [NYISO](../results/experiments/20261209_s3r_d1_powerclock/REPORT.md), archives HTTP 503 et changement d’heure vérifié sans valeurs ; [or COMEX](../results/experiments/20261209_s3r_exotic_goldcotclock/REPORT.md), neuf situations antérieures à PAXG, gérants et producteurs opposés dans 9/9 ; échéances historiques de rattrapage, première diffusion non attestée. Aucun score pour ces audits.
+
 ## 9 décembre, 07 h 03 Strasbourg : 805 cycles horaires et 721 quotidiens
 
 - **1 526 cycles et audits** numérotés (+7), pas autant de grammaires uniques. Références inchangées : CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
