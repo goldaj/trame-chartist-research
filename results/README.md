@@ -1830,3 +1830,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-846 [RANKPROOF](experiments/20261209_s3r_d1_rankproof/REPORT.md) : signe invariant à la transformation de rang, 53,062 % contre 54,521 % TWIN.
 
 - H1-933 [EXTREMATURN](experiments/20261209_s3r_exotic_extrematurn/REPORT.md) : l’ordre haut/bas établi à la minute s’inverse à corps concordants ; 55,660 % contre 55,714 % CUT.
+
+- D1-847 [NOWCASTSOURCE](experiments/20261209_s3r_d1_nowcastsource/REPORT.md) : route mensuelle Fed de Cleveland vérifiée en métadonnées, pas encore de vintage pré-2022 qualifié. Aucun fit.
