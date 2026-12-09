@@ -1545,6 +1545,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [838 ALTLADDER](experiments/20261209_s3r_exotic_altladder/REPORT.md) : première inversion entre chaînes alternées d’amplitudes croissantes et décroissantes ; 55,707 % contre CUT 55,714 %.
 - [839 RECESSSHAPE](experiments/20261209_s3r_exotic_recessshape/REPORT.md) : huit éditions SPF, 24 correspondances à trimestre fixe ; quatre éditions mixtes, heure non attestée et aucun fit.
 - [840 LADDERCAPACITY](experiments/20261209_s3r_exotic_laddercapacity/REPORT.md) : 8/48 neurones et 12/80 passes à grammaire fixe, 55,708 % principal contre 55,714 % CUT.
+- [841 MOMENTSEAM](experiments/20261209_s3r_exotic_momentseam/REPORT.md) : les deux ordres temporels se contredisent ; 55,676 % contre CUT 55,714 %.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
