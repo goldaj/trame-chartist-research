@@ -1,4 +1,4 @@
-# Registre · 157 grammaires distinctes vérifiées au sens retenu
+# Registre · 158 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -191,3 +191,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - D1-735 [INVERSIONCHAIN](../../results/experiments/20261209_s3r_d1_inversionchain/REPORT.md) : couper quand une heure complète une sous-suite chronologique de trois heures dont les amplitudes sont strictement ordonnées en sens opposés entre deux lectures.
 - H1-821 [GOLDRANKFLIP](../../results/experiments/20261209_s3r_exotic_goldrankflip/REPORT.md) : couper quand l’ordre de deux mouvements adjacents s’inverse entre deux unités de quotation, sans exiger de changement de signe.
 - H1-822 [MEDIANBRAID](../../results/experiments/20261209_s3r_exotic_medianbraid/REPORT.md) : frontière au second passage entre deux médianes après inversion de leur ordre, une pondérée par le volume et l’autre non.
+- D1-737 [CODEBREAK](../../results/experiments/20261209_s3r_d1_codebreak/REPORT.md) : coupure lorsqu’un changement de mode économise assez de bits pour payer son index et la pénalité de déclaration.
