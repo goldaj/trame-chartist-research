@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 15 h 44 Strasbourg : 253 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **253 grammaires**, **1 730 cycles et audits** (908 horaires, 822 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : PARITYSNARL](../results/experiments/20261209_s3r_exotic_paritysnarl/REPORT.md), cycles de contraintes de forme et volume, 55,686 %. [M2VINTAGEPANEL](../results/experiments/20261209_s3r_exotic_m2vintagepanel/REPORT.md), 11 éditions H.6 de 2021 et une accélération reclassée après révision ; sans prédiction.
+- [J+1 : WORLDCPI](../results/experiments/20261209_s3r_d1_worldcpi/REPORT.md), 4 éditions d’apprentissage, aucun ajustement. [WORLDCPIHEAD](../results/experiments/20261209_s3r_d1_worldcpihead/REPORT.md), 6 éditions par pli sans rétablir les archives corrigées, 49,68 % contre TWIN 54,40 % sur les mêmes 170 jours.
+
 ## 9 décembre, 15 h 34 Strasbourg : 252 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **252 grammaires**, **1 726 cycles et audits** (906 horaires, 820 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
