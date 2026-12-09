@@ -1,0 +1,265 @@
+{
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "d8b1386f5bba829bc0a218daedd39f7ea54bc04baf217137ebd8ab9ccf7f6613",
+  "interaction": -0.003562339124547953,
+  "latest_train": 1481414400,
+  "matched": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.019291689672315145,
+          0.00842478208495282
+        ],
+        "delta": -0.005591496725471767,
+        "lower_corrected": -0.02442271916716269
+      },
+      "cross-hour_event_long": {
+        "ci95": [
+          -0.005665636369742794,
+          0.011807550100653754
+        ],
+        "delta": 0.0033071105592220595,
+        "lower_corrected": -0.007936829121478601
+      },
+      "cross-hour_event_short": {
+        "ci95": [
+          -0.004302396664332406,
+          0.020688301625563264
+        ],
+        "delta": 0.008138351983723369,
+        "lower_corrected": -0.007379472322232168
+      },
+      "cross-hour_fixed_long": {
+        "ci95": [
+          -0.014361528522536684,
+          0.014513088179736365
+        ],
+        "delta": 0.0005104571306516759,
+        "lower_corrected": -0.019434060406287233
+      },
+      "cross-hour_fixed_short": {
+        "ci95": [
+          -0.00519725344534328,
+          0.019307248459878856
+        ],
+        "delta": 0.007627894853071693,
+        "lower_corrected": -0.008551978365844462
+      },
+      "cross-minute_event_short": {
+        "ci95": [
+          -0.004952701875087145,
+          0.007728927049807557
+        ],
+        "delta": 0.0012689022999533561,
+        "lower_corrected": -0.006563458894676553
+      },
+      "cross-minute_fixed_long": {
+        "ci95": [
+          -0.019291689672315145,
+          0.00842478208495282
+        ],
+        "delta": -0.005591496725471767,
+        "lower_corrected": -0.02442271916716269
+      },
+      "cross-minute_fixed_short": {
+        "ci95": [
+          -0.020048153164932376,
+          0.006961382902844794
+        ],
+        "delta": -0.0066932635346561575,
+        "lower_corrected": -0.02502507348324084
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5396141281983519,
+        "brier": 0.24757514036654646,
+        "changed_vs_reference": 123
+      },
+      "hour_event_long": {
+        "ba": 0.5363070176391298,
+        "brier": 0.2477024512695039,
+        "changed_vs_reference": 98
+      },
+      "hour_event_short": {
+        "ba": 0.5314757762146285,
+        "brier": 0.24774211676744376,
+        "changed_vs_reference": 83
+      },
+      "hour_fixed_long": {
+        "ba": 0.5391036710677002,
+        "brier": 0.24777653405619252,
+        "changed_vs_reference": 29
+      },
+      "hour_fixed_short": {
+        "ba": 0.5319862333452802,
+        "brier": 0.2477696392341118,
+        "changed_vs_reference": 79
+      },
+      "minute_event_short": {
+        "ba": 0.5383452258983985,
+        "brier": 0.2475402836658704,
+        "changed_vs_reference": 160
+      },
+      "minute_fixed_long": {
+        "ba": 0.5452056249238236,
+        "brier": 0.24773623648192378,
+        "changed_vs_reference": 0
+      },
+      "minute_fixed_short": {
+        "ba": 0.546307391733008,
+        "brier": 0.24773559448297514,
+        "changed_vs_reference": 2
+      }
+    }
+  },
+  "min_train_long": 1356998400,
+  "minute_effect_long": 0.0033071105592220595,
+  "minute_effect_short": 0.0068694496837700125,
+  "minute_pins": {
+    "BTCUSD_bitstamp_1min_2012.csv.gz": "82463536224f4f9e68bc7ea9146806bba74f8ec88c8870bdf8a3909407bf3471",
+    "BTCUSD_bitstamp_1min_2013.csv.gz": "432471ba212041fedae0edeceffc18b71eb3cdfd60b2a75a59dd92a2de2e3b60",
+    "BTCUSD_bitstamp_1min_2014.csv.gz": "73050e76f337b5dcb6f9580cc02be81847198a2e34a22e94128cbe42ffcbf6e0",
+    "BTCUSD_bitstamp_1min_2015.csv.gz": "e5b3cc33ea278777052e7ca405eb7d937571df40dd48fe9fd2ae46e69699b8c3",
+    "BTCUSD_bitstamp_1min_2016.csv.gz": "c8cd9b559355101b5c7d17d55e6334c9c243c022efadb692356f4fb2693d7335",
+    "BTCUSD_bitstamp_1min_2017.csv.gz": "4c215e549bc5898ef52f299332baf65753384ffa19bd0163ec3b8a3eb3927c5e",
+    "BTCUSD_bitstamp_1min_2018.csv.gz": "5d545a64fe6358f7fad25c60086f91753318c8cff5c213f6dee929efc8eec822",
+    "BTCUSD_bitstamp_1min_2019.csv.gz": "0398e6c1e3989710b5354a32f1da76c6db47cc965e6c0d34a40578f799665e8c",
+    "BTCUSD_bitstamp_1min_2020.csv.gz": "cf00dea50649de3d314e5884b86a36a9744ad8272f0825db0aa7f13389b5c532",
+    "BTCUSD_bitstamp_1min_2021.csv.gz": "3e0a3d9f13ac913e0de20cc0d67e2104c434bb202e045a2638a59395928a2e70"
+  },
+  "n_long": 1435,
+  "n_short": 706,
+  "new_minute_boundaries": 167,
+  "observed_boundary": {
+    "hour": 0.5197152245345017,
+    "minute": 0.6111719605695509
+  },
+  "oldest_short": 1420070400,
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.019291689672315145,
+          0.00842478208495282
+        ],
+        "delta": -0.005591496725471767,
+        "lower_corrected": -0.02442271916716269
+      },
+      "cross-hour_event_long": {
+        "ci95": [
+          -0.005665636369742794,
+          0.011807550100653754
+        ],
+        "delta": 0.0033071105592220595,
+        "lower_corrected": -0.007936829121478601
+      },
+      "cross-hour_event_short": {
+        "ci95": [
+          -0.004302396664332406,
+          0.020688301625563264
+        ],
+        "delta": 0.008138351983723369,
+        "lower_corrected": -0.007379472322232168
+      },
+      "cross-hour_fixed_long": {
+        "ci95": [
+          -0.014361528522536684,
+          0.014513088179736365
+        ],
+        "delta": 0.0005104571306516759,
+        "lower_corrected": -0.019434060406287233
+      },
+      "cross-hour_fixed_short": {
+        "ci95": [
+          -0.00519725344534328,
+          0.019307248459878856
+        ],
+        "delta": 0.007627894853071693,
+        "lower_corrected": -0.008551978365844462
+      },
+      "cross-minute_event_short": {
+        "ci95": [
+          -0.004952701875087145,
+          0.007728927049807557
+        ],
+        "delta": 0.0012689022999533561,
+        "lower_corrected": -0.006563458894676553
+      },
+      "cross-minute_fixed_long": {
+        "ci95": [
+          -0.019291689672315145,
+          0.00842478208495282
+        ],
+        "delta": -0.005591496725471767,
+        "lower_corrected": -0.02442271916716269
+      },
+      "cross-minute_fixed_short": {
+        "ci95": [
+          -0.020048153164932376,
+          0.006961382902844794
+        ],
+        "delta": -0.0066932635346561575,
+        "lower_corrected": -0.02502507348324084
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5396141281983519,
+        "brier": 0.24757514036654646,
+        "changed_vs_reference": 123
+      },
+      "hour_event_long": {
+        "ba": 0.5363070176391298,
+        "brier": 0.2477024512695039,
+        "changed_vs_reference": 98
+      },
+      "hour_event_short": {
+        "ba": 0.5314757762146285,
+        "brier": 0.24774211676744376,
+        "changed_vs_reference": 83
+      },
+      "hour_fixed_long": {
+        "ba": 0.5391036710677002,
+        "brier": 0.24777653405619252,
+        "changed_vs_reference": 29
+      },
+      "hour_fixed_short": {
+        "ba": 0.5319862333452802,
+        "brier": 0.2477696392341118,
+        "changed_vs_reference": 79
+      },
+      "minute_event_short": {
+        "ba": 0.5383452258983985,
+        "brier": 0.2475402836658704,
+        "changed_vs_reference": 160
+      },
+      "minute_fixed_long": {
+        "ba": 0.5452056249238236,
+        "brier": 0.24773623648192378,
+        "changed_vs_reference": 0
+      },
+      "minute_fixed_short": {
+        "ba": 0.546307391733008,
+        "brier": 0.24773559448297514,
+        "changed_vs_reference": 2
+      }
+    }
+  },
+  "protocol": "216680f8e64d155ad8efe090a6d536cdefc4a7db",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "zero_trade_excluded_in_monitor": 0
+}
