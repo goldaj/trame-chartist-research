@@ -1,0 +1,236 @@
+{
+  "adjustable": 731,
+  "bitstamp_h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "changed_vs_cross": {
+    "base": 136,
+    "btc": 155,
+    "btc_clock": 179,
+    "cross": 0,
+    "oil_blend": 52,
+    "shift": 188,
+    "wti": 112
+  },
+  "implementation_sha256": "730b0ad7f540381e2ebf61356f1810a726ce79493ebc3911b0ff9eb5afc37d27",
+  "matched": {
+    "n": 731,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.06123719144293703,
+          0.004605499312671133
+        ],
+        "delta": -0.028988787782757597,
+        "lower_corrected": -0.0688849163574195
+      },
+      "cross-btc": {
+        "ci95": [
+          -0.03978371599180612,
+          0.011366964353980725
+        ],
+        "delta": -0.014003953702446115,
+        "lower_corrected": -0.04455990165034107
+      },
+      "cross-btc_clock": {
+        "ci95": [
+          -0.041520148764072784,
+          0.01608875636584025
+        ],
+        "delta": -0.012042192946715491,
+        "lower_corrected": -0.04977872542286092
+      },
+      "cross-oil_blend": {
+        "ci95": [
+          -0.015111123028273193,
+          0.02002251383075224
+        ],
+        "delta": 0.002818144777943843,
+        "lower_corrected": -0.01884967628322907
+      },
+      "cross-shift": {
+        "ci95": [
+          -0.04127254095225751,
+          0.012377328048290311
+        ],
+        "delta": -0.013668190803869162,
+        "lower_corrected": -0.04784607247494307
+      },
+      "cross-wti": {
+        "ci95": [
+          -0.012638657057211036,
+          0.0295607830207787
+        ],
+        "delta": 0.009620172936755877,
+        "lower_corrected": -0.01839356687737231
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5631686963345255,
+        "brier": 0.24657949004476284,
+        "changed_vs_reference": 0
+      },
+      "btc": {
+        "ba": 0.548183862254214,
+        "brier": 0.24694425522548846,
+        "changed_vs_reference": 129
+      },
+      "btc_clock": {
+        "ba": 0.5462221014984834,
+        "brier": 0.24693979286025097,
+        "changed_vs_reference": 125
+      },
+      "cross": {
+        "ba": 0.5341799085517679,
+        "brier": 0.2480056479454084,
+        "changed_vs_reference": 136
+      },
+      "oil_blend": {
+        "ba": 0.531361763773824,
+        "brier": 0.2476481496843286,
+        "changed_vs_reference": 150
+      },
+      "shift": {
+        "ba": 0.547848099355637,
+        "brier": 0.24647593967902112,
+        "changed_vs_reference": 78
+      },
+      "wti": {
+        "ba": 0.524559735615012,
+        "brier": 0.2475205704799883,
+        "changed_vs_reference": 178
+      }
+    }
+  },
+  "median_oil_calendar_span_days": 23.0,
+  "oil_pins": {
+    "brent_sources/DCOILBRENTEU-20150101-20211224.csv": "c06b238128a10fa8c994584116e7db9530061dbf2252764871f96cba351a13de",
+    "wti_sources/DCOILWTICO-20150101-20211224.csv": "74c9eb267f33dedbbf86b5fb126b2203369414ffc077ce3a5a7344fb6edb3dfc"
+  },
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.02457382710194835,
+          0.0022068970836138175
+        ],
+        "delta": -0.0113519390733815,
+        "lower_corrected": -0.0284497544849252
+      },
+      "cross-btc": {
+        "ci95": [
+          -0.015875734059801413,
+          0.004319983507950437
+        ],
+        "delta": -0.005507023914252729,
+        "lower_corrected": -0.01839427878590446
+      },
+      "cross-btc_clock": {
+        "ci95": [
+          -0.017299570501064898,
+          0.006691327988702238
+        ],
+        "delta": -0.004831241424501198,
+        "lower_corrected": -0.02022667676598347
+      },
+      "cross-oil_blend": {
+        "ci95": [
+          -0.006030906453257481,
+          0.008220160973096193
+        ],
+        "delta": 0.0012743326949602451,
+        "lower_corrected": -0.007580853405657311
+      },
+      "cross-shift": {
+        "ci95": [
+          -0.016812861257207417,
+          0.006260038598356579
+        ],
+        "delta": -0.005163702274370019,
+        "lower_corrected": -0.019155551329607483
+      },
+      "cross-wti": {
+        "ci95": [
+          -0.0044200497225133275,
+          0.01262721916130998
+        ],
+        "delta": 0.004072796255199629,
+        "lower_corrected": -0.006000809095133123
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "btc": {
+        "ba": 0.5393607097646949,
+        "brier": 0.24788185318310627,
+        "changed_vs_reference": 129
+      },
+      "btc_clock": {
+        "ba": 0.5386849272749433,
+        "brier": 0.24788006677073568,
+        "changed_vs_reference": 125
+      },
+      "cross": {
+        "ba": 0.5338536858504421,
+        "brier": 0.24830675903100408,
+        "changed_vs_reference": 136
+      },
+      "oil_blend": {
+        "ba": 0.5325793531554819,
+        "brier": 0.24816364225726406,
+        "changed_vs_reference": 150
+      },
+      "shift": {
+        "ba": 0.5390173881248121,
+        "brier": 0.24769437308208347,
+        "changed_vs_reference": 78
+      },
+      "wti": {
+        "ba": 0.5297808895952425,
+        "brier": 0.24811256865465028,
+        "changed_vs_reference": 178
+      }
+    }
+  },
+  "protocol": "87fbd032cf919c6946e408ce942909d62fc93319",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "repairs_harms": {
+    "base": [
+      0,
+      0
+    ],
+    "btc": [
+      60,
+      69
+    ],
+    "btc_clock": [
+      58,
+      67
+    ],
+    "cross": [
+      59,
+      77
+    ],
+    "oil_blend": [
+      64,
+      86
+    ],
+    "shift": [
+      33,
+      45
+    ],
+    "wti": [
+      75,
+      103
+    ]
+  },
+  "train": 569,
+  "train_native_direction_agreement": {
+    "brent": 0.5026362038664324,
+    "wti": 0.4991212653778559
+  }
+}
