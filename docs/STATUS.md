@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 13 h 44 Strasbourg : 229 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **229 grammaires**, **1 683 cycles et audits** (884 horaires, 799 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : AFFINESEAM](../results/experiments/20261209_s3r_exotic_affineseam/REPORT.md), deux ordres de composition, coupure M1 plus tôt et plus souvent mais 55,649 %. [COINBASETAILMATCH](../results/experiments/20261209_s3r_exotic_coinbasetailmatch/REPORT.md), 239 heures de clôtures M5 vérifiées, diagnostic symétrique sans fit et non concluant.
+- [J+1 : PARIKHRETURN](../results/experiments/20261209_s3r_d1_parikhreturn/REPORT.md), deux lectures d’un paquet, mêmes comptes après divergence mais ordre différent ; 53,783 %. [CROSSANCHOR-D1](../results/experiments/20261209_s3r_d1_crossanchor/REPORT.md) : un seul label sur 100 change lorsqu’on change uniquement le prix de départ, pas de différence en exactitude ordinaire.
+
 ## 9 décembre, 13 h 32 Strasbourg : 226 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **226 grammaires**, **1 678 cycles et audits** (882 horaires, 796 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
