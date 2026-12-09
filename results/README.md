@@ -1684,6 +1684,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [908 M2VINTAGEPANEL](experiments/20261209_s3r_exotic_m2vintagepanel/REPORT.md) : 11 éditions mensuelles H.6 2021, 1 classe d’accélération révisée sur 11 ; aucun ajustement.
 - [909 EQUITYCLOCK](experiments/20261209_s3r_exotic_equityclock/REPORT.md) : horloge actions sur 19 dates témoins, 12 fausses origines de séance dans le calendrier naïf ; aucun cours importé.
 - [910 RANKCLASH](experiments/20261209_s3r_exotic_rankclash/REPORT.md) : première inversion de dominance après croisement des distributions, 55,702 % contre CUT 55,714 %.
+- [911 WORLDSUFFIX](experiments/20261209_s3r_exotic_worldsuffix/REPORT.md) : le suffixe à neuf signes fait 1,018 bit contre 1,004 pour BTC seul ; pas de test de direction.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
