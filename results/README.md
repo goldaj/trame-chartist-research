@@ -760,6 +760,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [770 FIXINGVOTE](experiments/20261209_s3r_d1_fixingvote/REPORT.md) : le proxy à 16 h Londres atteint 53,909 % contre TWIN 55,062 % à support égal.
 - [771 POLYBEAT](experiments/20261209_s3r_d1_polybeat/REPORT.md) : le conflit de rythmes 3 / 5 min obtient 53,360 %, sous TWIN.
 - [772 BONDNOTCH](experiments/20261209_s3r_d1_bondnotch/REPORT.md) : 289 mots bruts sur 1 481 changements de courbe des taux ; aucun robuste à la borne d’arrondi, pas de fit.
+- [773 PARETOANTIPHON](experiments/20261209_s3r_d1_paretoantiphon/REPORT.md) : 225 dialogues M1/M3, 53,673 % contre TWIN 54,521 %.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
