@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 12 h 32 Strasbourg : 212 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **212 grammaires**, **1 654 cycles et audits** (870 horaires, 784 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : triangle rendement–activité](../results/experiments/20261209_s3r_exotic_triaxialentry/REPORT.md), la coupe M1 ferme 59,8 % des heures mais ne fait pas mieux que CUT, même avec plus du double de clauses TRAIN. [Cycle de pression spot](../results/experiments/20261209_s3r_exotic_circulation/REPORT.md), 3 367 complétions, aucun gain sur support commun.
+- [J+1 : préfixe à témoin unique](../results/experiments/20261209_s3r_d1_prefixwitness/REPORT.md), couvre 97,5 % des jours en M1, mais 53,842 % contre TWIN 54,521 %. Le TRAIN plus long n’apporte pas de gain établi.
+
 ## 9 décembre, 12 h 24 Strasbourg : 209 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **209 grammaires vérifiées**, distinctes des **1 651 cycles et audits** (868 horaires, 783 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
