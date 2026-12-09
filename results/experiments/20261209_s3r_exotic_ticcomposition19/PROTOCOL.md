@@ -1,0 +1,3 @@
+# H1-781 · TICCOMPOSITION19
+
+Qualifier les douze mois d’observation 2019 (total, privé, officiel lignes 30–32). Heure nominale 16 h ET, preuve par annonce datée et en-tête mensuel. Conserver les révisions d'une édition à la suivante, compléter décembre avec l'annonce de janvier 2020 sans ajouter celle-ci au lot 2019. Origines H1 à la première heure stricte puis +1 h de stress. Relever les signes opposés, compensation, et écarts d'arrondi ; éviter l'histoire actuelle et la publication à un mois théorique. Corpus d'extrapolation pré-2022 non utilisé dans les deux pilotes TICRELEASE ; aucun BTC ni fit ou score.
