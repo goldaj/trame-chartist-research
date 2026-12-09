@@ -1,4 +1,4 @@
-# Registre · 63 grammaires distinctes vérifiées au sens retenu
+# Registre · 77 grammaires distinctes vérifiées au sens retenu
 
 **Borne basse, pas le total historique.** Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -74,3 +74,22 @@ Les 80 rapports par horizon ont été examinés. Dix ajouts H1 et sept ajouts D1
 - D1-138 [SURFACE](../../results/experiments/20261207_s3r_d1_surface/REPORT.md) : sommes signées dans une grille temps × niveau du prix d’arrivée.
 - D1-152 [FERMATA](../../results/experiments/20261207_s3r_d1_fermata/REPORT.md) : coupure à la plus longue plage calme simultanément en prix et en volume.
 - D1-174 [PERMUTONE](../../results/experiments/20261207_s3r_d1_permutone/REPORT.md) : lettres ordinales par permutations et reprise entre triplets disjoints.
+
+## Extension H1-181–250 et D1-181–250 : 14 mécanismes supplémentaires
+
+140 rapports scannés, protocoles et code ciblés pour les cas distingués. Neuf ajouts H1 et cinq ajouts D1. GLYPHMATCH fusionne deux lexèmes par réflexion de signe, PAPERFOLD compare des positions temporelles opposées sans inverser le signe ; ce sont deux règles. D1-113 (OCTAVE) est déjà recensé ici sous H1-187 ; H1-194 et H1-196 recouvrent D1-WINDING et D1-ELASTIC et sont écartés. Le reste du dépôt n’est pas encore arbitré. Blocs en cours au-delà de 250.
+
+- H1-183 [MASKLEX](../../results/experiments/20261207_s3r_exotic_masklex/REPORT.md) : lexique avec une position effacée.
+- H1-187 [OCTAVE](../../results/experiments/20261207_s3r_exotic_octave/REPORT.md) : classes d’amplitude modulo puissances de deux.
+- H1-205 [SIEVE-BLOCK](../../results/experiments/20261207_s3r_exotic_sieve/REPORT.md) : distribution du signe après suppression successive de blocs contigus.
+- H1-213 [GLYPHMATCH](../../results/experiments/20261207_s3r_exotic_glyphmatch/REPORT.md) : clé lexicale partagée par un motif et son miroir de signe.
+- H1-220 [POLYMETER](../../results/experiments/20261207_s3r_exotic_polymeter/REPORT.md) : compteurs de phase réinitialisés séparément par le prix et le volume.
+- H1-221 [LENS](../../results/experiments/20261207_s3r_exotic_lens/REPORT.md) : niveau sur grille décimale du numéraire.
+- H1-234 [ORTHOGRAPH](../../results/experiments/20261207_s3r_exotic_orthograph/REPORT.md) : type de jonction selon amplitude ordonnée et signes voisins.
+- H1-244 [ARCHIPELAGO](../../results/experiments/20261207_s3r_exotic_archipelago/REPORT.md) : segments non recouvrants de plus en plus courts près de l’origine.
+- H1-249 [DAMPER](../../results/experiments/20261207_s3r_exotic_damper/REPORT.md) : deux mémoires orientées avec effacement partiel sélectif du flux inverse.
+- D1-181 [PAPERFOLD](../../results/experiments/20261207_s3r_d1_paperfold/REPORT.md) : appariement à des positions temporelles miroir autour de midi.
+- D1-184 [LADDER](../../results/experiments/20261207_s3r_d1_ladder/REPORT.md) : plus longues sous-suites monotones non contiguës.
+- D1-199 [MORPH](../../results/experiments/20261207_s3r_d1_morph/REPORT.md) : dilatation et érosion des niveaux avec pénalité d’âge.
+- D1-201 [QUADSHIFT](../../results/experiments/20261207_s3r_d1_quadshift/REPORT.md) : contraste des produits de distances entre quatre niveaux.
+- D1-205 [ERRORCARRY](../../results/experiments/20261207_s3r_d1_errorcarry/REPORT.md) : résidu d’arrondi reporté au symbole suivant.
