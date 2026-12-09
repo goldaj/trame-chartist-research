@@ -1,6 +1,6 @@
-# Registre initial · 46 grammaires distinctes vérifiées au sens retenu
+# Registre · 63 grammaires distinctes vérifiées au sens retenu
 
-**Borne basse, pas le total historique.** Périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
+**Borne basse, pas le total historique.** Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
 Deux inventaires ont relevé 35 familles horaires et 30 quotidiennes dans leurs blocs anciens. On **ne les additionne pas** : rangs, horloges au cumul, bandes et KNOTDAY/KNOTWORD se recouvrent, ou sont conservés ambigus. Le registre n’ajoute à l’horaire que les huit mécanismes D1 jugés suffisamment séparés, puis trois mécanismes récents. Les autres candidats restent à arbitrer. Les dates, seuils, numéraires et replays ne créent pas un identifiant.
 
@@ -52,3 +52,25 @@ Deux inventaires ont relevé 35 familles horaires et 30 quotidiennes dans leurs 
 - D1-722 [PHASERESET](../../results/experiments/20261209_s3r_d1_phasereset/REPORT.md) : inversion de phase avec coupe optimisée.
 
 **À poursuivre :** étendre en priorité aux cycles H1‑101–200 et D1‑101–200, sans recompter les 46 identifiants ; garder une colonne « non résolu ». [Index de l’instantané](https://github.com/goldaj/trame-chartist-research/blob/cb7f71fb915d71c8699da116b7d339e4191ca10a/results/README.md).
+
+## Extension H1-101–180 et D1-101–180 : 17 mécanismes supplémentaires
+
+Les 80 rapports par horizon ont été examinés. Dix ajouts H1 et sept ajouts D1 après comparaison au registre et entre les lots. D1-133 CAPILLARY reste à arbitrer par rapport à la famille d’états latents H1-157 RESERVOIR, donc non ajouté par prudence. Les recouvrements étroits (fibres de bandes, morphologie, même règle transférée d’un horizon à l’autre, tête de sortie, simple ajout de source) ne sont pas comptés. Prochain bloc : 181–250 de chaque horizon.
+
+- H1-131 [PREDICTIVEGRAM](../../results/experiments/20261206_s3r_exotic_predictivegram/REPORT.md) : transitions ternaires ajustées dans chaque heure close, sans labels H1.
+- H1-142 [DIEDRE](../../results/experiments/20261206_s3r_exotic_diedre/REPORT.md) : composition affine diédrique non commutative.
+- H1-146 [PAV](../../results/experiments/20261206_s3r_exotic_pav/REPORT.md) : projection isotone par fusion de blocs.
+- H1-150 [SYNCOPATION](../../results/experiments/20261206_s3r_exotic_syncopation/REPORT.md) : accent faible suivi d’un temps fort sans accent.
+- H1-153 [OMISSION](../../results/experiments/20261206_s3r_exotic_omission/REPORT.md) : surprise conditionnelle d’une impulsion absente.
+- H1-156 [HULL](../../results/experiments/20261206_s3r_exotic_hull/REPORT.md) : enveloppe convexe complète au-dessus et au-dessous.
+- H1-157 [RESERVOIR](../../results/experiments/20261206_s3r_exotic_reservoir/REPORT.md) : état terminal d’un automate récurrent non linéaire.
+- H1-160 [TRIMETRE](../../results/experiments/20261206_s3r_exotic_trimetre/REPORT.md) : avance/retard antisymétrique entre deux marchés sur trois lags.
+- H1-167 [ACCELERANDO](../../results/experiments/20261206_s3r_exotic_accelerando/REPORT.md) : accélération des espacements entre impulsions de même signe.
+- H1-180 [HAMMING](../../results/experiments/20261207_s3r_exotic_hamming/REPORT.md) : archétypes binaires fixes à correction par distance de Hamming.
+- D1-118 [WINDING](../../results/experiments/20261207_s3r_d1_winding/REPORT.md) : angles cumulés d’un chemin fermé autour d’un centre.
+- D1-119 [CALDERA](../../results/experiments/20261207_s3r_d1_caldera/REPORT.md) : frontière optimisant une rupture globale d’amplitude.
+- D1-121 [ELASTIC](../../results/experiments/20261207_s3r_d1_elastic/REPORT.md) : appariement monotone à déformation temporelle locale bornée.
+- D1-125 [WATERSHED](../../results/experiments/20261207_s3r_d1_watershed/REPORT.md) : bassins de creux et de sommets par descente locale.
+- D1-138 [SURFACE](../../results/experiments/20261207_s3r_d1_surface/REPORT.md) : sommes signées dans une grille temps × niveau du prix d’arrivée.
+- D1-152 [FERMATA](../../results/experiments/20261207_s3r_d1_fermata/REPORT.md) : coupure à la plus longue plage calme simultanément en prix et en volume.
+- D1-174 [PERMUTONE](../../results/experiments/20261207_s3r_d1_permutone/REPORT.md) : lettres ordinales par permutations et reprise entre triplets disjoints.
