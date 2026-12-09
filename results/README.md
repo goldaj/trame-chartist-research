@@ -747,6 +747,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [757 DAYSTAGGER](experiments/20261209_s3r_d1_daystagger/REPORT.md) : quatre phases TRAIN, +1,330 point nominal face à minuit apparié et 53,978 % sous TWIN 54,521 %.
 - [758 SYNCREPRISE](experiments/20261209_s3r_d1_syncreprise/REPORT.md) : motif répété avec déplacement de l’accent final, 53,318 % contre TWIN 54,521 %.
 - [759 ROLEBRAID](experiments/20261209_s3r_d1_rolebraid/REPORT.md) : échange de mots extrema/effort, minute 53,843 %, témoin 5 min 54,732 % nominal, TWIN 54,521 %.
+- [760 COUNTERWEIGHT](experiments/20261209_s3r_d1_counterweight/REPORT.md) : classement inversé des volumes et de leur concentration ; 54,461 % contre TWIN 54,521 %.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
