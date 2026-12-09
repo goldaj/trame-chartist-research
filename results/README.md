@@ -1583,6 +1583,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [857 DOUBLEMANDATE](experiments/20261209_s3r_exotic_doublemandate/REPORT.md) : décision deux minutes plus tôt en médiane sur les mêmes 19 110 fenêtres, aucun gain établi.
 - [858 NUMERARYREPAIR](experiments/20261209_s3r_exotic_numeraryrepair/REPORT.md) : 406 inversions réinterprétées en or, 55,526 % vs CUT 55,799 % sur le même support.
 - [859 GRAMMARCOACH](experiments/20261209_s3r_exotic_grammarcoach/REPORT.md) : sélection effective des deux grammaires, 55,657 % vs 55,727 % pour la règle fixe choisie sur TRAIN.
+- [860 RECORDRELAY](experiments/20261209_s3r_exotic_recordrelay/REPORT.md) : 10 576 fermetures minute, 55,713 % vs CUT 55,714 %.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
