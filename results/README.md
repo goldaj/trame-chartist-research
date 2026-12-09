@@ -736,6 +736,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [746 EARLIESTCARRY](experiments/20261209_s3r_d1_earliestcarry/REPORT.md) : 87 fermetures TRAIN anciennes avec garde stricte ; 54,690 % contre 54,351 % sans 2012, TWIN 54,521 %, avantage non établi.
 - [747 EARLYTRANSFER](experiments/20261209_s3r_d1_earlytransfer/REPORT.md) : 2012 strict aide BALLOTRESOLVE de +0,483 point et réduit INVERSIONCHAIN de −0,280 ; aucun avantage établi sur TWIN.
 - [748 PHASEHANDOFF](experiments/20261209_s3r_d1_phasehandoff/REPORT.md) : fermer quand la voix minute concordante bascule entre deux heures polarisées ; 53,402 % contre TWIN 54,521 %.
+- [749 RECIPROCALECHO](experiments/20261209_s3r_d1_reciprocalecho/REPORT.md) : heures voisines mutuelles, 53,911 % avec TRAIN long contre 54,521 % TWIN.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
