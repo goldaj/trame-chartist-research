@@ -726,6 +726,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [736 INVERSIONFOREST](experiments/20261209_s3r_d1_inversionforest/REPORT.md) : plus d’arbres et plus de calcul sur les mêmes tokens ; 52,547 % pour le modèle profond, sans gain sur Ridge ou TWIN.
 - [737 CODEBREAK](experiments/20261209_s3r_d1_codebreak/REPORT.md) : frontière lorsque changer de mode économise des bits ; 51,639 % contre TWIN 54,521 %.
 - [738 ANTIPHON](experiments/20261209_s3r_d1_antiphon/REPORT.md) : 43 fermetures TRAIN anciennes, zéro en MONITOR ; 35 changements pourtant produits par les fragments ouverts. Aucun gain.
+- [739 AGEMATCH](experiments/20261209_s3r_d1_agematch/REPORT.md) : à 705 jours et proportions d’âge proches, 51,471 % ou 53,750 % suivant les dates ; aucune preuve isolée d’un effet de l’ancienneté.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
