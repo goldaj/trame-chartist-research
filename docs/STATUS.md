@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 10 h 59 Strasbourg : 189 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **189 grammaires vérifiées**, distinctes des **1 617 cycles et audits** (851 horaires, 766 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : opposition entre vote minute Bitstamp et agression Binance](../results/experiments/20261209_s3r_exotic_flowdefection/REPORT.md), 55,898 % vs 55,943 % sur 26 151 heures. [Course de contre-tendance longue mais mince](../results/experiments/20261209_s3r_exotic_thincounter/REPORT.md) : équivalente à CUT.
+- [J+1 : double franchissement ordonné](../results/experiments/20261209_s3r_d1_rangeswap/REPORT.md), entraîner sur 2013–16 améliore le candidat minute face à 2015–16, mais le laisse à 53,614 % vs TWIN 54,521 %. [Or séparé](../results/experiments/20261209_s3r_d1_xauseparate/REPORT.md) : le résultat prometteur initial ne se reproduit pas sur 46 nouveaux jours.
+
 ## 9 décembre, 10 h 42 Strasbourg : 185 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **185 mécanismes vérifiés**, distincts des **1 610 cycles et audits** (848 horaires, 762 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
