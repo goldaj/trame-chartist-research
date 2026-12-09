@@ -797,6 +797,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [807 BRACKETTRUCE](experiments/20261209_s3r_d1_brackettruce/REPORT.md) : toutes les parenthésations donnent à nouveau la même lettre ; 54,029 % contre TWIN 54,521 %.
 - [808 JOINTTIGHTEN](experiments/20261209_s3r_d1_jointtighten/REPORT.md) : entropies marginales en hausse et jointe en baisse ; 51,801 % en TRAIN long contre 54,521 % TWIN.
 - [809 GOLDSTRAIGHTEN](experiments/20261209_s3r_d1_goldstraighten/REPORT.md) : l’ordre des efficacités en USDT et PAXG s’inverse à direction constante, 54,173 % contre TWIN 54,521 %.
+- [810 SPLITBUDGET](experiments/20261209_s3r_d1_splitbudget/REPORT.md) : arbres boostés, même représentation M1, 51,622 % au contraste principal contre TWIN 54,521 %.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
