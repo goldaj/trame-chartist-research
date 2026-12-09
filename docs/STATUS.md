@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 09 h 49 Strasbourg : 174 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **174 mécanismes vérifiés**, distincts des **1 589 cycles et audits** (837 horaires, 752 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : deux ordres d’annulation](../results/experiments/20261209_s3r_exotic_queueduel/REPORT.md) et [premier cycle du graphe corps/mèches](../results/experiments/20261209_s3r_exotic_gridloop/REPORT.md), deux scores de 55,701 %. [Livingston](../results/experiments/20261209_s3r_exotic_livingstongate/REPORT.md), huit éditions et quatre révisions masquées par la pente ; pas d’horloge attestée ni de prévision.
+- [J+1 : contrôle de couverture du raccord](../results/experiments/20261209_s3r_d1_bracketmatch/REPORT.md), avantage sur un témoin ramené de +2,847 à +0,068 point avec les mêmes jours d’entraînement et de de correction, sans gain sur TWIN. [Basculement inter-cotations](../results/experiments/20261209_s3r_d1_quotehandoff/REPORT.md), 54,807 % contre 55,941 % sur 358 jours appariés.
+
 ## 9 décembre, 09 h 34 Strasbourg : 170 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **170 mécanismes vérifiés**, distincts des **1 583 cycles et audits** (834 horaires, 749 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
