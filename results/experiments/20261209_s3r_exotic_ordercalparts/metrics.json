@@ -1,0 +1,91 @@
+{
+  "adjustable": 43056,
+  "archive_sha256": "aeed65a236f766925c1e7bf5d74a4e71172f30e87f63165ac6565cbff86c2703",
+  "brier_gains": {
+    "cross": 0.00017644519146015059,
+    "interaction": 7.724435729938861e-08,
+    "level": 0.0002236949079585382,
+    "shape": -4.7326960855686995e-05
+  },
+  "clipped": {
+    "cross": 0,
+    "level": 0,
+    "shape": 0
+  },
+  "coverage": 43800,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "9cff1d155f8622d414f5f7ef5f61157a37480027d5777bdfd6b12e4a18e29e45",
+  "mean_train_shift": 0.0024049675055232604,
+  "ordercal_tool_sha256": "9e0c27d1f5714bf8f8bfa6c34317148d225dcaa96946638054237fc0e3f06517",
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.003273337847114116,
+          0.0024456785947484794
+        ],
+        "delta": -0.0002700241982105389,
+        "lower_corrected": -0.0034967262853687585
+      },
+      "cross-level": {
+        "ci95": [
+          -0.001460688030650581,
+          0.003548398302915441
+        ],
+        "delta": 0.0010596340435786722,
+        "lower_corrected": -0.0016599813207231714
+      },
+      "cross-shape": {
+        "ci95": [
+          -0.001742316074499875,
+          0.002917055368875853
+        ],
+        "delta": 0.0006937887156170941,
+        "lower_corrected": -0.0019322384313331497
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.556872700263412,
+        "brier": 0.24546554998085662,
+        "changed_vs_reference": 2821
+      },
+      "level": {
+        "ba": 0.5558130662198333,
+        "brier": 0.24541830026435824,
+        "changed_vs_reference": 2292
+      },
+      "shape": {
+        "ba": 0.5561789115477949,
+        "brier": 0.24568932213317246,
+        "changed_vs_reference": 1783
+      }
+    }
+  },
+  "protocol": "951c3f0acaa8b6ce1a85d25085c994fa530a9f83",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "repairs_harms": {
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      1406,
+      1415
+    ],
+    "level": [
+      1120,
+      1172
+    ],
+    "shape": [
+      869,
+      914
+    ]
+  }
+}
