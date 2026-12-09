@@ -801,6 +801,7 @@ Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable
 - [811 LEADPHRASE](experiments/20261209_s3r_d1_leadphrase/REPORT.md) : quatre signes ETH/BTC observés en avance, 54,071 % contre TWIN 54,521 %.
 - [812 FAMILIARITYGATE](experiments/20261209_s3r_d1_familiaritygate/REPORT.md) : filtrer les corrections hors voisinage TRAIN ne bat pas TWIN ; 52,841 % au seuil principal.
 - [813 ENVELOPESHEAR](experiments/20261209_s3r_d1_envelopeshear/REPORT.md) : paires de suppressions convexes simultanées ; 53,639 % contre TWIN 54,521 % et contre-exemple du témoin.
+- [814 GRAYCHORD](experiments/20261209_s3r_d1_graychord/REPORT.md) : saut diagonal après couverture orientée de l’anneau ; M1 non ajusté, M5 53,589 % contre TWIN 54,521 %.
 - [687 LEVELSEAM](experiments/20261209_s3r_d1_levelseam/REPORT.md) : coupe par densité de liens 53,004 % contre TWIN 54,521 %.
 - [686 BLOCKAFTERTONE](experiments/20261209_s3r_d1_blockaftertone/REPORT.md) : prix déjà connu avant bloc 53,300 % contre TWIN apparié 57,911 %.
 - [685 INVENTORYRELEASE](experiments/20261209_s3r_d1_inventoryrelease/REPORT.md) : contraste auto−hors auto 54,470 % global, TWIN 54,521 % ; aucun gain établi.
