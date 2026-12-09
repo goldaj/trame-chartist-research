@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 04 h 25 : 774 cycles horaires et 689 quotidiens
+
+- 1 463 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- H+1 : [publication DVOL](../results/experiments/20261209_s3r_exotic_dvolclock/REPORT.md) non qualifiée pour réutilisation. [Rupture jointe corps–mèches](../results/experiments/20261209_s3r_exotic_jointseam/REPORT.md) 55,600 %, comme la coupe fixe à l'arrondi ; [fragilité des bigrammes au retrait d'une lettre](../results/experiments/20261209_s3r_exotic_erasejoint/REPORT.md) 55,456 %, sous les fréquences seules.
+- J+1 : [temps interblocs](../results/experiments/20261209_s3r_d1_blockaftertone/REPORT.md) sans gain sur 384 jours ; [segmentation LEVELSEAM](../results/experiments/20261209_s3r_d1_levelseam/REPORT.md) 53,004 %. [Flux TIC](../results/experiments/20261209_s3r_d1_ticcomposition16/REPORT.md) : neuf annonces 2016 supplémentaires, six oppositions privé/officiel et huit révisions du niveau net à l'édition suivante, jusqu'à 33,8 Md$. Pas encore de test prédictif.
+
 ## 9 décembre, 04 h 05 : 770 cycles horaires et 685 quotidiens
 
 - 1 455 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
