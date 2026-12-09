@@ -1635,6 +1635,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [883 COINBASETAILMATCH](experiments/20261209_s3r_exotic_coinbasetailmatch/REPORT.md) : 239 heures appariées, clôtures M5 et H1 identiques sur les deux places ; témoin symétrique sans fit.
 - [884 AFFINESEAM](experiments/20261209_s3r_exotic_affineseam/REPORT.md) : frontière au renversement du signe de l’écart de composition ; M1 55,649 % contre CUT 55,714 %.
 - [885 ERAQUOTA](experiments/20261209_s3r_exotic_eraquota/REPORT.md) : même âge de fermeture et activité comparables entre 2013–14 et 2015–16 ; doubler les effectifs n’apporte pas de gain établi.
+- [886 TYPECAPTURE](experiments/20261209_s3r_exotic_typecapture/REPORT.md) : capture d’un rôle du lexique corps–mèches ; M1 55,674 % contre CUT 55,714 %.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
