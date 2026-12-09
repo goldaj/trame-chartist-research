@@ -1613,6 +1613,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [872 CURVEPUBLICATION](experiments/20261209_s3r_exotic_curvepublication/REPORT.md) : le cache Treasury expose cinq valeurs révisées avant l’annonce H.15 même à +20 jours ; aucun fit.
 - [873 HAARFRACTURE](experiments/20261209_s3r_exotic_haarfracture/REPORT.md) : 1 791 fractures intermédiaires, 55,729 % vs CUT 55,714 %, écart non établi.
 - [874 HAARCLOCKMATCH](experiments/20261209_s3r_exotic_haarclockmatch/REPORT.md) : à horloge appariée, 175 et 172 coupes en M1/M5, seulement 10 communes ; aucun gain.
+- [875 VINTAGESPLIT](experiments/20261209_s3r_exotic_vintagesplit/REPORT.md) : 50 accords sur 20 585 coupes entre quatre têtes historiques ; un seul choix modifié.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
