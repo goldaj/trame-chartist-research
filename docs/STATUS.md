@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 14 h 14 Strasbourg : 235 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **235 grammaires**, **1 695 cycles et audits** (890 horaires, 805 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [H+1 : archive Coinbase M1](../results/experiments/20261209_s3r_exotic_coinbaseminutecrosscheck/REPORT.md), trois jours sondés, 672 minutes natives concordantes, 48 H1 et 288 M5 réagrégés. La première date de 2015 n’est pas complète. Pas de modèle ni de garantie hors de l’échantillon.
+- [J+1 : PALIPULSE](../results/experiments/20261209_s3r_d1_palipulse/REPORT.md), palindrome des durées avec accents de volume opposés, 53,429 %. [WICKRESOLVE](../results/experiments/20261209_s3r_d1_wickresolve/REPORT.md), résolution d’une ambiguïté entre deux barrières, 53,504 %. Pas de gain établi.
+
 ## 9 décembre, 14 h 04 Strasbourg : 233 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **233 grammaires**, **1 691 cycles et audits** (888 horaires, 803 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
