@@ -1366,6 +1366,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [738 VENUESTRETCH](experiments/20261209_s3r_exotic_venuestretch/REPORT.md) : saillance relative des amplitudes par place, 56,132 % contre 56,154 % CUT sur support commun.
 - [739 ANTIMEMORY](experiments/20261209_s3r_exotic_antimemory/REPORT.md) : différence entre une figure et son miroir, 55,291 % contre 55,714 % CUT ; déficit apparié.
 - [740 METAHEADROOM](experiments/20261209_s3r_exotic_metaheadroom/REPORT.md) : cinq familles, plafond avec la réponse 63,069 %, vote unanime réel 55,731 % sans gain établi.
+- [741 GAPCONSTELLATION](experiments/20261209_s3r_exotic_gapconstellation/REPORT.md) : groupement des intervalles entre blocs, 57,024 % contre 57,121 % CUT sur support commun.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
