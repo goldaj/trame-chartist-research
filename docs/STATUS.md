@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 01 h 45 : 742 cycles horaires et 657 quotidiens
+
+- 1 399 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
+- [Audit H+1](../results/experiments/20261209_s3r_exotic_metaheadroom/REPORT.md) : sélection avec la réponse 63,069 %, vote réel 55,731 % sans gain établi. [Répétition comme frontière](../results/experiments/20261209_s3r_exotic_secondmention/REPORT.md) 55,658 %.
+- [Audit J+1](../results/experiments/20261209_s3r_d1_metaheadroom/REPORT.md) : même l'oracle des cinq nouvelles familles et TWIN plafonne à 69,403 %, vote réel 54,521 %. [Frontière de volume](../results/experiments/20261209_s3r_d1_budgetbreak/REPORT.md) 52,750 %. [Taux réels](../results/experiments/20261209_s3r_d1_realcurvevintage/REPORT.md), rupture de méthode vérifiée en 2021, disponibilité non qualifiée.
+
 ## 9 décembre, 01 h 25 : 738 cycles horaires et 653 quotidiens
 
 - 1 391 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
