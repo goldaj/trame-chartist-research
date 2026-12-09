@@ -1362,6 +1362,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [736 SUPPLIERCLOCK](experiments/20261209_s3r_exotic_supplierclock/REPORT.md) : quatre éditions des Fed régionales ; divergence de délais vérifiée, couverture non qualifiée, pas de fit.
 - [737 DELETIONVOTE](experiments/20261209_s3r_exotic_deletionvote/REPORT.md) : suppression et recollement, 55,607 % contre CUT 55,714 % ; masque et lecture intacte équivalents à l'incertitude près.
 - [738 VENUESTRETCH](experiments/20261209_s3r_exotic_venuestretch/REPORT.md) : saillance relative des amplitudes par place, 56,132 % contre 56,154 % CUT sur support commun.
+- [739 ANTIMEMORY](experiments/20261209_s3r_exotic_antimemory/REPORT.md) : différence entre une figure et son miroir, 55,291 % contre 55,714 % CUT ; déficit apparié.
 - [347 TAPELIMIT](experiments/20261207_s3r_exotic_tapelimit/REPORT.md) : 10 des 12 dates TRAIN restantes nécessaires, 124,44 MiB, pas de fit.
 
 ## Index historique
