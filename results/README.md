@@ -1760,3 +1760,5 @@ python -m research.evidence_archive /chemin/manifest.json --root /chemin/preuves
 Le vérificateur refuse les listes vides, chemins dangereux, fichiers manquants, tailles et SHA-256 incorrects. Il lit uniquement les fichiers explicitement listés. Il ne valide ni le contenu scientifique, ni la provenance des prix, ni l'existence d'une copie distante. Le contrôle des droits et la relecture depuis le stockage durable restent obligatoires ; inscrire le résultat dans le manifeste. Ne pas exécuter sur un corpus de test gelé ni publier des données sensibles.
 
 Ne pas publier de données privées, labels réservés, secrets ou données/poids sans droits. Pas de nouvelle campagne sans autorisation.
+
+- H1-916 [WORLDMACRO](experiments/20261209_s3r_exotic_worldmacro/REPORT.md) : M2+CPI 53,862 % en additif, 53,439 % avec interactions contre CUT 53,651 % sur 6 164 heures communes ; pas de gain établi.
