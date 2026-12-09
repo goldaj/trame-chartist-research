@@ -1782,3 +1782,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-834 [ORBITAGE](experiments/20261209_s3r_d1_orbitage/REPORT.md) : le routeur causal 55,402 % ne change que quatre décisions au court fixe 55,394 % ; pas d’avantage établi.
 
 - H1-921 [MEDIANESCAPE](experiments/20261209_s3r_exotic_medianescape/REPORT.md) : médiane des deux voies hors de l’intervalle marginal, 27 953 fermetures M1 et 55,674 % contre CUT 55,714 %.
+
+- D1-835 [QUOTEFLIP](experiments/20261209_s3r_d1_quoteflip/REPORT.md) : première inversion après changement d’unité ETH, 48,720 % contre 56,345 % TWIN sur les mêmes 275 jours.
