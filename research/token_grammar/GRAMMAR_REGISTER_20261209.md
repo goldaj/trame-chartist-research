@@ -1,4 +1,4 @@
-# Registre · 152 grammaires distinctes vérifiées au sens retenu
+# Registre · 153 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -186,3 +186,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - D1-732 [ANAGRAMCUT](../../results/experiments/20261209_s3r_d1_anagramcut/REPORT.md) : coupure au premier réarrangement adjacent du même inventaire de symboles, longueur et ordre causalement choisis.
 - H1-818 [RANGECROWD](../../results/experiments/20261209_s3r_exotic_rangecrowd/REPORT.md) : frontière au premier triplet de plages à noyau commun et sans inclusion par paires.
 - H1-819 [REACHWORD](../../results/experiments/20261209_s3r_exotic_reachword/REPORT.md) : fermer dès que chaque état peut rejoindre tous les autres dans le graphe orienté des transitions observées.
+- D1-734 [TEMPOFALSIFY](../../results/experiments/20261209_s3r_d1_tempofalsify/REPORT.md) : couper à l’élimination causale de la dernière périodicité exacte encore compatible avec le préfixe.
