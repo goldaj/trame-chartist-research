@@ -1571,6 +1571,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [851 FLOWDEFECTION](experiments/20261209_s3r_exotic_flowdefection/REPORT.md) : 55,898 % vs CUT 55,943 % sur 26 151 heures. Pas de gain.
 - [852 MEDIANCOMMON](experiments/20261209_s3r_exotic_mediancommon/REPORT.md) : l’horloge 5 min retire 82,9 % des fermetures minute, sans gain contre CUT.
 - [853 DRIVERSWAP](experiments/20261209_s3r_exotic_driverswap/REPORT.md) : 1 438 fermetures en deux hausses de volume et 55,917 % comme CUT à support égal.
+- [854 LINETRANSFER](experiments/20261209_s3r_exotic_linetransfer/REPORT.md) : le certificat perd 0,042 point contre les mêmes coupes seules, sans gain établi.
 - [771 INVENTORYRELEASE](experiments/20261209_s3r_exotic_inventoryrelease/REPORT.md) : +2,27 points par annonce non établis, global 55,717 % vs CUT 55,714 %.
 - [770 TRAFFICGLYPH](experiments/20261209_s3r_exotic_trafficglyph/REPORT.md) : interaction des lettres 55,613 %, voies indépendantes 55,634 %, CUT 55,714 %.
 - [769 INVENTORYSEAM](experiments/20261209_s3r_exotic_inventoryseam/REPORT.md) : 63 éditions Census alignées, 6 pré-2017 et 57 ensuite ; trois mois explicitement omis.
