@@ -1,0 +1,5 @@
+# H1-867 · MANDATELAG
+
+Transfert du test d’ancienneté H1-849 à DOUBLEMANDATE M1, sans nouvelle grammaire. Fenêtre de 60 minutes (moitié médiane de référence et moitié votes) close à origine−1, −10 ou −120 minutes ; origine = début de l'heure cible figurant dans le test existant, aucun nouvel ancrage ni changement de label. Ne jamais utiliser un cours de l’heure cible dans le token, y compris au témoin à une minute. Mode primaire : à TRAIN et MONITOR, intersection des origines où **le token ferme pour les trois lags**, afin d'isoler le contenu temporel de la différence de support. Chaque bras apprend un Ridge .1, résidu×.5. Secondaire : même comparaison mais chacun sur toutes ses fermetures, CUT intact au-delà. Fermetures, dates et champs conservés ; l’horodatage de barre ne prouve pas l'heure de réception historique, distinguer la minute théorique et le témoin dix minutes. Prix et repère CUT inchangés.
+
+TRAIN 2013–16 et 2015–16 (embargo 20h), MONITOR 2017–21 ; primaire −1 contre −120 sur support fermé commun, comparer aussi −10. BA/Brier et IC blocs mois, deux répliques ; réserve 2022–26 fermée, aucun ordre.
