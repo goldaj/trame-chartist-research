@@ -1,0 +1,7 @@
+# H1-760 · INVENTORY16 — le signal stocks démarre réellement mi-2016
+
+Le [communiqué du Census](https://www.census.gov/newsroom/archives/2016-pr/cb16-tps126.html) confirme que la première édition combinée, commerce extérieur et stocks, a paru le **28 juillet 2016**. [L'avis préalable](https://www.census.gov/foreign-trade/Press-Release/ft900/ft900_1605.pdf#page=3) distingue les estimations avancées du commerce, déjà publiées, des nouvelles estimations de stocks. Les observations antérieures imprimées dans l'édition de lancement n'étaient pas, de ce seul fait, disponibles à leurs propres dates. Ne pas rétropropager.
+
+Six éditions juin–novembre 2016 (mois observés), six effectivement publiées avant 2017, à **08 h 30 New York** : quatre à 12 h 30 UTC, deux à 13 h 30 UTC. Table 2 désaisonnalisée, toutes les identités détail = auto + hors auto vérifiées. **0/6** mois où les variations auto et hors auto ont des signes opposés, contre **8/11** en 2021 dans H1-758, et poids des stocks auto **34,8–35,3 %** des stocks de détail contre **24,2–30,3 %** en 2021. Contraste descriptif, sans attribuer la différence à un événement ni la lire comme preuve directionnelle. Ces observations suffisent pour vérifier le format et l'horloge, pas pour apprendre seul un sélecteur d'annonce. 
+
+Première clôture H1 strictement ultérieure, stress +1 h ; J+1 premier minuit suivant. Aucun entraînement sur ces données, clôture BTC non lue, 2022–26 intacte.
