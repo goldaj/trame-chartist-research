@@ -1,0 +1,99 @@
+{
+  "adjustable": 43056,
+  "coverage": 43800,
+  "feature_rows_changed": {
+    "intact": 43056,
+    "nojoin": 43055
+  },
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "07c6816ff318b2146f39264807df5391b4d901c976b5c3968dfbb254535baeec",
+  "mean_internal_deletion_dispersion": 0.0319648137307686,
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0027292424503151417,
+          0.0005055155776674689
+        ],
+        "delta": -0.0010772193002364094,
+        "lower_corrected": -0.0029067063062739166
+      },
+      "cross-intact": {
+        "ci95": [
+          -0.0002760944661630016,
+          0.00011310410679300773
+        ],
+        "delta": -7.045892244816887e-05,
+        "lower_corrected": -0.00030158287495358067
+      },
+      "cross-margins": {
+        "ci95": [
+          -0.0003841341741055521,
+          0.0001599813359874774
+        ],
+        "delta": -0.0001097818725180888,
+        "lower_corrected": -0.0004275989947107817
+      },
+      "cross-nojoin": {
+        "ci95": [
+          -9.076505247331002e-05,
+          0.0001393779671494982
+        ],
+        "delta": 2.348630748283398e-05,
+        "lower_corrected": -0.00011239678521835217
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5560655051613861,
+        "brier": 0.2455601306057812,
+        "changed_vs_reference": 1304
+      },
+      "intact": {
+        "ba": 0.5561359640838343,
+        "brier": 0.24556027684239407,
+        "changed_vs_reference": 1309
+      },
+      "margins": {
+        "ba": 0.5561752870339042,
+        "brier": 0.24555953150898818,
+        "changed_vs_reference": 1301
+      },
+      "nojoin": {
+        "ba": 0.5560420188539033,
+        "brier": 0.245560038101136,
+        "changed_vs_reference": 1301
+      }
+    }
+  },
+  "protocol": "74b4655ec7eb589c25922760c8909a6e4ffbce21",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "repairs_harms": {
+    "base": [
+      0,
+      0
+    ],
+    "cross": [
+      626,
+      678
+    ],
+    "intact": [
+      630,
+      679
+    ],
+    "margins": [
+      627,
+      674
+    ],
+    "nojoin": [
+      624,
+      677
+    ]
+  }
+}
