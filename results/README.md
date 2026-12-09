@@ -1776,3 +1776,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - H1-919 [LEADHANDOFF](experiments/20261209_s3r_exotic_leadhandoff/REPORT.md) : 141 changements de meneur BTC/ETH contre 144 avec ETH retardé, 53,698 % contre 53,744 % CUT à heures communes.
 
 - D1-833 [ORBITKEY](experiments/20261209_s3r_d1_orbitkey/REPORT.md) : rotation corps/mèche unique, 53,043 % en M1 avec TRAIN long, 55,394 % court contre 54,521 % TWIN ; gain non établi.
+
+- H1-920 [WORLDCAPACITY](experiments/20261209_s3r_exotic_worldcapacity/REPORT.md) : réseau 48 unités et 160 passes revient aux décisions de CUT sur 6 164 heures ; version 8 unités 53,716 %, sans gain établi.
