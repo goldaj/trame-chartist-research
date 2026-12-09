@@ -1,4 +1,4 @@
-# Registre · 77 grammaires distinctes vérifiées au sens retenu
+# Registre · 111 grammaires distinctes vérifiées au sens retenu
 
 **Borne basse, pas le total historique.** Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -93,3 +93,42 @@ Les 80 rapports par horizon ont été examinés. Dix ajouts H1 et sept ajouts D1
 - D1-199 [MORPH](../../results/experiments/20261207_s3r_d1_morph/REPORT.md) : dilatation et érosion des niveaux avec pénalité d’âge.
 - D1-201 [QUADSHIFT](../../results/experiments/20261207_s3r_d1_quadshift/REPORT.md) : contraste des produits de distances entre quatre niveaux.
 - D1-205 [ERRORCARRY](../../results/experiments/20261207_s3r_d1_errorcarry/REPORT.md) : résidu d’arrondi reporté au symbole suivant.
+
+## Extension H1-251–525 et D1-251–400 : 34 mécanismes supplémentaires
+
+425 rapports indexés parcourus, protocoles et code ciblés pour les nouveaux mécanismes. Dédoublonnages inter-horizons ou inter-lots : H1-333 rattaché à D1-256 TROPICAL ; H1-421 à D1-337 NESTEDDAY ; H1-431/434 et D1-347 rattachés au LZ78 de H1-385 ; H1-460 rattaché provisoirement à D1-377 ; H1-424/448/489 rattachés à H1-381. H1-302 (sensibilité aux effacements) et H1-515 (opposition en deux temps) restent en rapprochement avec H1-205 et D1-294. Une simple qualification du flux, fermeture à un autre seuil ou changement d’échelle avec le même moteur n’est pas un ajout. Blocs non clos : H1-526–813 et D1-401–729.
+
+- H1-276 [GRAYTURN](../../results/experiments/20261207_s3r_exotic_grayturn/REPORT.md) : alphabet Gray et activation orientée des bits.
+- H1-366 [PRISM-PATH](../../results/experiments/20261207_s3r_exotic_prismpath/REPORT.md) : déterminant orienté de triplets corps, mèche et volume.
+- H1-374 [TWOPULSE](../../results/experiments/20261207_s3r_exotic_twopulse/REPORT.md) : course de deux masses et phrase de mots clos avec suffixe ouvert.
+- H1-381 [ERASURE](../../results/experiments/20261207_s3r_exotic_erasure/REPORT.md) : pile typée où les inverses s’annulent.
+- H1-385 [SUFFIXINK](../../results/experiments/20261207_s3r_exotic_suffixink/REPORT.md) : phrases inédites LZ78, suffixe non fermé conservé.
+- H1-394 [BLOCKCLOCK](../../results/experiments/20261207_s3r_exotic_blockclock/REPORT.md) : frontière après nombre fixé de blocs effectivement reçus.
+- H1-406 [CENSUS](../../results/experiments/20261207_s3r_exotic_census/REPORT.md) : clôture quand les quatre bigrammes sont couverts.
+- H1-417 [COLLIDEFIX](../../results/experiments/20261207_s3r_exotic_collidefix/REPORT.md) : scission d’une lettre conditionnée à la cohérence du résidu entre sous-TRAIN.
+- H1-419 [GRAMMARSHIFT](../../results/experiments/20261207_s3r_exotic_grammarshift/REPORT.md) : les tokens déjà clos engagent la prochaine règle de fermeture.
+- H1-442 [SPANCLAUSE](../../results/experiments/20261207_s3r_exotic_spanclause/REPORT.md) : clauses de relations consécutives entre intervalles.
+- H1-449 [FIBPHRASE](../../results/experiments/20261208_s3r_exotic_fibphrase/REPORT.md) : prolongation conditionnelle à jalons successifs dans un fragment ouvert.
+- H1-452 [SYNCWORD](../../results/experiments/20261208_s3r_exotic_syncword/REPORT.md) : automate suivi depuis tous ses états initiaux, mot de synchronisation.
+- H1-456 [INTERLACE](../../results/experiments/20261208_s3r_exotic_interlace/REPORT.md) : deux fils de positions intercalées et clause conjointe.
+- H1-462 [MINESCAPE](../../results/experiments/20261208_s3r_exotic_minescape/REPORT.md) : minimiser par programmation dynamique les échappements d’un dictionnaire de mots.
+- H1-468 [COMMONGROUND](../../results/experiments/20261208_s3r_exotic_commonground/REPORT.md) : fermer quand l’intersection commune des intervalles disparaît.
+- H1-480 [CHANNELWEAVE](../../results/experiments/20261208_s3r_exotic_channelweave/REPORT.md) : les caractères émis sélectionnent le canal de la prochaine lecture.
+- H1-492 [INTERVALPOSET](../../results/experiments/20261208_s3r_exotic_intervalposet/REPORT.md) : ordre partiel strict des intervalles.
+- H1-493 [TRANSPOSE](../../results/experiments/20261208_s3r_exotic_transpose/REPORT.md) : appariement corps-mèches avec transpositions locales.
+- H1-506 [MASSGUIDE](../../results/experiments/20261208_s3r_exotic_massguide/REPORT.md) : la cadence volume passée règle à l’avance la frontière lue sur les prix.
+- H1-519 [TYPEDCHORD](../../results/experiments/20261208_s3r_exotic_typedchord/REPORT.md) : le signe conjoint des extrémités déclenche le type du centre.
+- H1-525 [CROSSREF](../../results/experiments/20261208_s3r_exotic_crossref/REPORT.md) : renvoi vers la première ancienne fourchette revisitée.
+- D1-256 [TROPICAL](../../results/experiments/20261207_s3r_d1_tropical/REPORT.md) : sélection max-plus d’intervalles avec coût de durée, dans les deux sens.
+- D1-294 [DIAPHRASE](../../results/experiments/20261207_s3r_d1_diaphrase/REPORT.md) : deux clauses ouvertes indépendamment sur prix et volume avec double opposition.
+- D1-295 [BRANCHE](../../results/experiments/20261207_s3r_d1_branche/REPORT.md) : forêt en ligne de fusions adjacentes par égalité de longueur ou même signe net.
+- D1-323 [WICKVETO](../../results/experiments/20261207_s3r_d1_wickveto/REPORT.md) : clôture sur veto des contradictions corps-mèche.
+- D1-337 [NESTEDDAY](../../results/experiments/20261207_s3r_d1_nestedday/REPORT.md) : lecture enfant activée par un contexte parent d’une échelle supérieure.
+- D1-339 [SHOCKLEASE](../../results/experiments/20261207_s3r_d1_shocklease/REPORT.md) : chocs opposés ferment et ouvrent une clause de durée bornée.
+- D1-344 [CLOCKRACE](../../results/experiments/20261207_s3r_d1_clockrace/REPORT.md) : course entre budgets indépendants, 345 regroupé comme témoin AND.
+- D1-355 [DEBTCLAUSE](../../results/experiments/20261207_s3r_d1_debtclause/REPORT.md) : excédent au-delà du budget reporté dans la clause suivante.
+- D1-356 [WARDPHRASE](../../results/experiments/20261207_s3r_d1_wardphrase/REPORT.md) : fusion adjacente selon coût de Ward.
+- D1-373 [CYCLETYPE](../../results/experiments/20261208_s3r_d1_cycletype/REPORT.md) : cycle non transitif dans un tournoi à majorité de trois ordres.
+- D1-377 [BLOCKPARENT](../../results/experiments/20261208_s3r_d1_blockparent/REPORT.md) : lien vers le bloc précédent de taille strictement supérieure le plus proche.
+- D1-382 [VOLUMEVOUCHER](../../results/experiments/20261208_s3r_d1_volumevoucher/REPORT.md) : bons de volume FIFO, consommables une seule fois et expirants.
+- D1-396 [WORDPACE](../../results/experiments/20261208_s3r_d1_wordpace/REPORT.md) : les deux symboles précédents fixent la durée du prochain mot.
