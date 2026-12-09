@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 15 h 24 Strasbourg : 250 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **250 grammaires**, **1 722 cycles et audits** (904 horaires, 818 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
+- [Token monde](../research/token_grammar/WORLDSTATE_LAB_20261209.md) : [pilote H+1](../results/experiments/20261209_s3r_exotic_worldstate/REPORT.md), trois blocs additifs 53,51 %, relations 53,24 %, CUT 53,67 % sur 8 642 heures communes. [Pilote J+1](../results/experiments/20261209_s3r_d1_worldstate/REPORT.md), avec relations 57,42 % contre TWIN 56,34 % sur 275 jours, écart +1,08 point IC95 % [−5,05 ; +6,45]. Prévision du signe du bloc BTC non améliorée aux deux horizons.
+- [VENUECHANCE](../results/experiments/20261209_s3r_exotic_venuechance/REPORT.md), 53,05 % d’accord de classes Bitstamp/Coinbase contre 27,61 % à heure comparable sur des jours distincts. [WICKSTITCH](../results/experiments/20261209_s3r_exotic_wickstitch/REPORT.md) et [INVERSEBREAK](../results/experiments/20261209_s3r_exotic_inversebreak/REPORT.md), frontières originales sans gain établi.
+- [NEUTRALHINGE](../results/experiments/20261209_s3r_d1_neutralhinge/REPORT.md), ponctuation typée, trop rare à l’apprentissage. [RETAILTILT](../results/experiments/20261209_s3r_d1_retailtilt/REPORT.md), trois titres macro à +0,6 % cachent un écart de composition de −0,1 à −2,1 points ; pas de prévision.
+
 ## 9 décembre, 15 h 04 Strasbourg : 247 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **247 grammaires**, **1 715 cycles et audits** (900 horaires, 815 quotidiens). Les références de direction restent **55,714 % CUT** et **54,521 % TWIN** ; objectifs de 60 %/70 % non atteints, réserve 2022–26 fermée.
