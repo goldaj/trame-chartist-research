@@ -1,5 +1,12 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 07 h 03 Strasbourg : 805 cycles horaires et 721 quotidiens
+
+- **1 526 cycles et audits** numérotés (+7), pas autant de grammaires uniques. Références inchangées : CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints, réserve 2022–26 fermée.
+- [BTC en onces PAXG, H+1](../results/experiments/20261209_s3r_exotic_goldnumeraire/REPORT.md) : 54,187 % contre 54,108 % pour les mêmes champs en USDT et 54,276 % pour CUT, mêmes 10 041 h. [J+1](../results/experiments/20261209_s3r_d1_goldnumeraire/REPORT.md) : 51,460 % contre TWIN 55,466 % sur les mêmes 334 jours. [Mot USD/or](../results/experiments/20261209_s3r_d1_goldlexeme/REPORT.md) : 21 divergences, 53,027 %, aucun gain. [Politique transversale or](../research/data/GOLD_NUMERAIRE_POLICY_20261209.md), sans fabriquer d’historique avant le listing.
+- [Fermeture sur un motif répété](../results/experiments/20261209_s3r_exotic_tandemlock/REPORT.md) : 74,36 % de frontières différentes du témoin à copie tournée ; H+1 55,624 %, sous la coupe fixe et CUT. En or : 39,92 % de coupes différentes de l’USDT Binance, sans gain établi.
+- [Ancrage or BCE](../results/experiments/20261209_s3r_exotic_ecbgoldanchor/REPORT.md) : huit réévaluations 2018–2019 vérifiées, inutilisables pour reconstruire une série continue. [Bulletins NOAA](../results/experiments/20261209_s3r_d1_geomagclock/REPORT.md) : six fichiers, un écart de 15 minutes entre deux horaires internes du même bulletin, six prévisions modifiées sur huit comparaisons. Aucun score pour les deux audits.
+
 ## 9 décembre, 06 h 45 : 802 cycles horaires et 717 quotidiens
 
 - 1 519 cycles et audits numérotés (+8). CUT 55,714 % et TWIN 54,521 %, objectifs de 60 % et 70 % non atteints ; réserve 2022–26 fermée.
