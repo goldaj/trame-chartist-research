@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 17 h 58 Strasbourg : 277 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **277 grammaires**, **1 784 cycles et audits** (935 horaires, 849 quotidiens). Les références de direction restent 55,714 % CUT et 54,521 % TWIN ; objectifs non confirmés et réserve fermée.
+- [H+1 : MONOTONEPARADOX](../results/experiments/20261209_s3r_exotic_monotoneparadox/REPORT.md), deux chemins via les plages, aucun via les corps : 55,677 % sur 43 800 origines.
+- [J+1 : FOURTHCORNER](../results/experiments/20261209_s3r_d1_fourthcorner/REPORT.md) : 54,088 %. [CPICOMPOSITION](../results/experiments/20261209_s3r_d1_cpicomposition/REPORT.md) : 56 éditions BLS, moteur différent sur 78/162 paires à même inflation affichée, aucun score BTC.
+
 ## 9 décembre, 17 h 48 Strasbourg : 275 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **275 grammaires**, **1 780 cycles et audits** (933 horaires, 847 quotidiens). Les références de direction restent 55,714 % CUT et 54,521 % TWIN ; objectifs non confirmés et réserve fermée.
