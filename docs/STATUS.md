@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 9 décembre, 17 h 38 Strasbourg : 273 grammaires distinctes
+
+- [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **273 grammaires**, **1 776 cycles et audits** (931 horaires, 845 quotidiens). Les références de direction restent 55,714 % CUT et 54,521 % TWIN, objectifs non confirmés et réserve fermée.
+- [H+1 : FLOWVETO](../results/experiments/20261209_s3r_exotic_flowveto/REPORT.md), 55,750 % contre 55,714 % CUT, écart non établi. [PUBLICCLOSE](../results/experiments/20261209_s3r_exotic_publicclose/REPORT.md), source publique antérieure au fichier lors d’une séance SPX, sans corpus exploitable.
+- [J+1 : DUALAGENDA](../results/experiments/20261209_s3r_d1_dualagenda/REPORT.md), 17/17 horaires macro quotidiens repérés, six tokens complets exacts inchangés. [WORLDCOPULA](../results/experiments/20261209_s3r_d1_worldcopula/REPORT.md), le décodeur conjoint des marchés ne bat pas le décodeur indépendant sur 274 tokens.
+
 ## 9 décembre, 17 h 26 Strasbourg : 271 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **271 grammaires**, **1 771 cycles et audits** (929 horaires, 842 quotidiens). Les références de direction restent 55,714 % CUT et 54,521 % TWIN, objectifs non confirmés et réserve fermée.
