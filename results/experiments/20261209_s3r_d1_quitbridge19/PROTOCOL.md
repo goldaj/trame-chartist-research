@@ -1,0 +1,3 @@
+# D1-672 · QUITBRIDGE19
+
+Douze mois d'observation de 2019. Comme D1-671, plans de tables 4/5, ligne nationale désaisonnalisée, deux dernières observations et taux, édition originale et heures ET/UTC. Relever variation du signe et taille relative des révisions de niveau non transmises au taux ; isoler coupure des révisions annuelles. Pas d'imputation d'un bulletin manquant, pas de séries contemporaines, pas d'entraînement et aucune clôture BTC lue. Utiliser premier horaire strictement postérieur et témoin +1 h, premier minuit suivant pour J+1. Les horodatages du bulletin sont nominaux, non captures de réception.
