@@ -1,0 +1,5 @@
+# GRAM · Rareté en temps ou en épisodes
+
+Sur les 59 049 mots, la rareté en heures déclenche 18 258 coupes et celle en épisodes contigus 10 362. La seconde retire **9 738** coupes, en ajoute **1 842**, en avance 138 et en retarde 774. La modification vient donc principalement des préfixes sélectionnés ; 912 cas modifient vraiment le moment de la coupe. Exemple d’avance : `0010102210` ferme à la neuvième lettre en épisodes, à la dixième en heures.
+
+Les 1 536 mots sans lettres répétées d’affilée sont strictement identiques dans les deux règles. Dans tous les mots, la règle par épisodes correspond au calcul sur le mot comprimé puis remappé dans les heures d’origine. Ce résultat sépare le nombre d’épisodes de leur durée cumulée, sans faire varier l’horloge de fermeture. Les permutations et le rejeu de chaque préfixe réussissent, deux calculs identiques. Pour un éventuel essai : masque commun, puis témoin durée ; ne pas compter la variante comme une grammaire canonique distincte sans autre mécanisme. Aucun marché. Rejouer : `node research/trame_parallel/gram_recent_runs.js`.
