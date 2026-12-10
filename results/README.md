@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [EFFACEMENT ADJACENT À LA MINUTE](experiments/20261210_s3r_exotic_freeword/REPORT.md) : 55,560 % contre 55,714 % CUT et 55,563 % pour les sommes par famille au même masque.
+
 - [CIRCUITS ENTRELACÉS](experiments/20261210_s3r_exotic_crosscircuit/REPORT.md) : 55,678 % contre 55,714 % CUT et 55,689 % pour la durée seule.
 
 - [CIRCUITS RÉCIPROQUES DISJOINTS](experiments/20261210_s3r_exotic_circuits/REPORT.md) : 55,668 % contre 55,714 % CUT et 55,673 % pour les échanges libres à couverture commune.
