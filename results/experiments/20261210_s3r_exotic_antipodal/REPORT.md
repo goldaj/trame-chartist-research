@@ -1,0 +1,5 @@
+# H1-1059 · Partitions antipodales sans reste
+
+Deux partitions à seuil arrivant aux deux extrémités, avec mêmes durées non ordonnées mais bornes distinctes, ferment 19 391 fenêtres sur 43 800 origines sans reste. Avec reste, on en compte 36 938 mais seulement 55,609 % de précision équilibrée. **55,686 % contre 55,714 % CUT et 55,686 % à masque égal.** La durée seule atteint 55,711 %, et l’égalité de durées sans autre restriction 55,707 % si les restes sont nuls. Delta contre CUT −0,029 point, IC95 % par blocs mensuels [−0,111 ; +0,050]. Aucune amélioration établie.
+
+[Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/antipodal_h1_1059.py) · [Métriques](metrics.json) · [Banc synthétique](../20261210_gram_antipodal_thresholds/REPORT.md). Deux exécutions identiques à un seul CPU, codes et données d’époque épinglés ; cas privés, réserve fermée. Commande : `PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/antipodal_h1_1059.py experiments-local/antipodal_h1_1059/a`.
