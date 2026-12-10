@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [DEUX TRAVERSÉES DU MÊME PIVOT](experiments/20261210_s3r_exotic_pairedpivot/REPORT.md) : 55,700 % contre 55,714 % CUT et 55,712 % avec deux pivots libres.
+
 - [QUASI-ÉGALITÉS D’AMPLITUDE](experiments/20261210_s3r_exotic_deadband/REPORT.md) : 55,741 % contre 55,714 % CUT et 55,752 % sans bande neutre.
 
 - [DOMINANCE DES AMPLITUDES](experiments/20261210_s3r_exotic_dominance/REPORT.md) : 55,752 % contre 55,714 % CUT et 55,764 % pour la durée seule.
