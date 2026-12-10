@@ -1,0 +1,4 @@
+# H1-968 · Chercher le carré dans des lettres espacées
+La règle ferme dès qu'une sous-suite de quatre lettres ordonnées forme son propre carré d'insertion. Elle ferme sur **40 190 des 43 800 origines** (692 de plus que le tableau global). Elle atteint **55,678 %**, contre **55,714 % CUT** et **55,699 % pour le tableau global**. Écart à CUT −0,036 point (IC mensuel [−0,117 ; +0,046]), 411 décisions modifiées. Le témoin à lettres contiguës rejoint pratiquement CUT (55,715 %), sans gain établi.
+
+La différence de frontières a été démontrée d'abord par [la batterie synthétique](../20261210_gram_young_subword/REPORT.md). Sur le marché, la sous-suite ne donne pas une amélioration de direction. Deux replays identiques et aucun accès à la réserve ni sortie individuelle. Rejouer : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=. timeout 60 python research/token_grammar/youngsub_h1_968.py /tmp/youngsub968`.
