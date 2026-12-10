@@ -1,0 +1,3 @@
+# D1-992 · Couverture complémentaire de triplets
+
+Port jour de H1-1092 (version corrigée). Sous-suites de triplets complets dans la réunion mais pas dans une seule voie, après complétion des paires. Bits sur 24 jours de contexte, fenêtre 8 jours, fin t−2j et embargo 20j ; agrégation stricte de 24 clôtures horaires UTC. Témoins durée seule, histogrammes, décalage d'une voix, agrégation sans identités et motifs contigus. TWIN gelé, 1 826 origines 2017–21 ; TRAIN 2013–16 et fenêtres alternatives. Deux passes, 65 536 paires synthétiques, marqueurs minuit. Même famille, aucune réserve et publication d'agrégats seuls.
