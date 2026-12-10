@@ -1,0 +1,3 @@
+# VALID · NULL-BRIDGE reste sous les repères quel que soit le mois retiré
+
+Après retrait de chacun des 12 mois de 2021 sur prévisions gelées, **le bras principal perd dans les douze cas sur les deux horizons**. Écart de précision équilibrée H+1 −0,155 à −0,077 point ; J+1 −1,618 à −0,126 point. Le témoin H+1 ETH/BTC retardé de 24 h, dont le gain brut était de +0,012 point, reste positif dans 9 retraits sur 12, mais varie de −0,037 à +0,052 point. Ces douze calculs se chevauchent ; ce n’est ni douze validations, ni un permis de choisir un mois. Les scores complets ont été reproduits avec le comparateur strict d’origine, les deux replays concordent. Aucun nouveau fit, aucune lecture de la réserve, aucune prévision individuelle publiée.
