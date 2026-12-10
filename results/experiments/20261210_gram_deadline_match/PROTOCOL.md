@@ -1,0 +1,3 @@
+# GRAM · APPARIEMENT-ÉCHÉANCE
+
+Sur tous les mots de longueur 6 à six lettres (signe ±, amplitude ordinale 0/1/2), fermer la première fois à partir de quatre observations qu'existe un appariement parfait entre mouvements opposés. Une paire est admissible si elle est séparée d’au plus trois observations et ses rangs d’amplitude diffèrent d’au plus un. Comparer à l’appariement immédiat au plus proche et à la même recherche globale ignorant les rangs. Le solveur peut réviser les paires tant que le mot n’est pas fermé et jamais retirer une coupe déjà émise. Vérifier témoins constructifs et invariance de préfixe. Pas de marché ni fit.

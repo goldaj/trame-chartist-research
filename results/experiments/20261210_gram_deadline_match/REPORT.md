@@ -1,0 +1,5 @@
+# GRAM · APPARIEMENT-ÉCHÉANCE
+
+Sur 46 656 mots synthétiques, l’appariement exact trouve une coupe **17 384** fois, le rapprochement immédiat **14 452** fois et l’appariement sans amplitude **23 328** fois. Les premières frontières diffèrent dans 3 124 mots face au plus proche et 6 360 face au témoin sans amplitude. Sur `0 0 0 3 3 3`, prendre le plus proche à chaque fois consomme le mauvais partenaire ; trois couples à distance exactement trois sont disponibles en réassignant les paires tant que le mot n’est pas fermé. Sur `0 0 0 3 3 5`, les signes sont les mêmes mais la dernière amplitude rend la coupe impossible. Une fois la coupe émise, elle ne change pas.
+
+Candidat à transférer aux deux horizons avec des bins TRAIN seuls (ou une normalisation glissante prédéfinie), même budget, témoin de fréquence/durée et aucune des trois variantes sélectionnée sur MONITOR. Rejouer : `node research/trame_parallel/gram_deadline_match.js`. Deux sorties identiques, aucun prix ou résultat directionnel.
