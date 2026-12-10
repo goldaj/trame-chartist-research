@@ -1,0 +1,3 @@
+# VALID · Première annulation du moment signé à neuf positions
+
+**262 144 paires** vérifiées ; **16** ont un moment signé nul à la première coupure, nécessairement à neuf positions dans cet ensemble. Témoin `110000001` / `001110000` : la première excursion est équilibrée et égale aux remplacements ; ensuite les deux déplacements signés s'annulent, mais il faut **8 échanges** contre **6 remplacements**, d'où coupure à 9. Ce cas dépasse le périmètre à huit de GRAM : les résultats sont compatibles. Le contrôle par moment signé ne remplace donc pas le coût absolu. [Code et témoins](../../../research/trame_parallel/valid_adjacent_swap_zero_moment.js) ; deux passes concordantes, aucun marché.
