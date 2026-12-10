@@ -1,0 +1,3 @@
+# VALID · COIN-CACHÉ : comparer au témoin à géométrie minimale
+
+La condition d’augmentation d’aire n’est **pas un alias exact** du premier point inédit dans la boîte (56 contre-exemples sur 16 384 mots synthétiques). Mais elle modifie la première frontière seulement **115/43 800 origines H+1 (0,26 %)** et **3/1 826 J+1 (0,16 %)**. Le témoin trouve une coupe là où la surface n’en trouve aucune seulement 77 horaires et une quotidienne. À cette résolution, un ajustement sur toutes les dates ne permettrait guère d’isoler l’effet de la convexité ; mieux vaut soit élargir le mot, soit procéder par comparatif ciblé préenregistré. Aucun fit, deux exécutions identiques, réserve fermée.

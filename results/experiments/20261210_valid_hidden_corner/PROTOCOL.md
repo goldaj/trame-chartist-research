@@ -1,0 +1,2 @@
+# VALID · COIN-CACHÉ
+Avant calcul : sept corps horaires clôturés, seuil 30 pb déjà utilisé. Petit mouvement sur l’axe X, fort sur Y et signe sur sens. Corps nul immobile. Comparer à l’arrivée au premier point inédit dans la boîte courante (mêmes extrêmes), et à la première aire positive. Vérifier invariances, reproduire l’énumération synthétique, mesurer couverture 2017–21 H1/J1 sans cible ni fit.
