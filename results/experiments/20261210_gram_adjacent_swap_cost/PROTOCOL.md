@@ -1,0 +1,3 @@
+# GRAM · Réécrire ou déplacer les impulsions
+
+Deux flux binaires corps et volume. Au premier préfixe de même population de 1, comparer le nombre minimum d'échanges adjacents (déplacer une impulsion d'un pas) au nombre de remplacements positionnels (distance de Hamming). Fermer au premier vrai dépassement par déplacement. Démontrer que le minimum d'échanges est la somme des déséquilibres cumulatifs absolus : chaque frontière doit être franchie par son excès net et le couplage des 1 en ordre atteint cette borne. Vérifier 65 536 paires de mots de huit bits en comparant la formule à l'alignement d'occurrences. Compter aussi les témoins où le déplacement signé est nul. Aucun marché ; témoins égalité de comptes, même durée, et mouvement signé lors du prochain test.
