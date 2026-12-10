@@ -1,0 +1,2 @@
+# GRAM · Les certificats d’omission ne sont pas emboîtés
+Sur des mots de cinq corps entiers −3 à +3, classer conjointement refus de changer de signe après retrait de tout singleton, de toute paire adjacente, ou de toute paire. Exiger un signe strict, et ignorer les mots dont le net est nul. Tester opposition de signe et renversement du mot (états finaux), plus deux contre-exemples courts d’incomparabilité des certificats. Aucune lecture des prix ni refit.
