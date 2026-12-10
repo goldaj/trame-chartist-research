@@ -2,7 +2,7 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **346 grammaires distinctes**, **1 928 cycles et audits** (1011 horaires, 917 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **346 grammaires distinctes**, **1 929 cycles et audits** (1012 horaires, 917 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : COUPE EN PHASE](../results/experiments/20261210_s3r_exotic_coupephasefour/REPORT.md) : 55,711 % contre 55,714 % CUT et 55,719 % sans simultanéité à masque apparié.
 - [H+1 : COIN-MASSE](../results/experiments/20261210_s3r_exotic_hiddenmass/REPORT.md) : 55,709 % contre 55,714 % CUT ; +0,011 point face au point inédit sur mêmes fenêtres.
 - [H+1 : COIN-MASSE FACTORIEL](../results/experiments/20261210_s3r_exotic_hiddenmass_swap/REPORT.md) : les deux croisements donnent 55,704 % et 55,707 % ; aucune composante ne bat CUT.
@@ -10,6 +10,7 @@
 - [H+1 : VOTE CYCLIQUE MULTI-ÉCHELLE](../results/experiments/20261210_s3r_exotic_votecrossscale/REPORT.md) : 55,668 % contre 55,714 % CUT ; 7 343 coupes sur le support complet.
 - [H+1 : COIN-MASSE EN OR](../results/experiments/20261210_s3r_exotic_hiddenmass_gold/REPORT.md) : 53,596 % contre 53,523 % en USDT et 53,666 % CUT sur 8 642 heures communes.
 - [H+1 : BASCULE DE PARITÉ](../results/experiments/20261210_s3r_exotic_paritychoice/REPORT.md) : 55,696 % contre 55,714 % CUT ; strictement le même score que la durée seule.
+- [H+1 : FRONTIÈRE SANS REPLI](../results/experiments/20261210_s3r_exotic_norepli/REPORT.md) : 55,669 % contre 55,714 % CUT et même score que le témoin sur les mêmes fenêtres.
 - [J+1 : SYNCHRO-MIROIR](../results/experiments/20261210_s3r_d1_synchromirror/REPORT.md) : 54,105 % contre 54,521 % pour TWIN, 309 coupes.
 - [H+1 : SYNCHRO-MIROIR](../results/experiments/20261210_s3r_exotic_synchromirror/REPORT.md) : 55,690 % contre 55,714 % CUT et 55,687 % avec la table originale.
 - [J+1 : SYNCHRO-DIRIGÉE](../results/experiments/20261210_s3r_d1_synchrodirection/REPORT.md) : 53,885 % contre 54,521 % pour TWIN, 634 coupes.

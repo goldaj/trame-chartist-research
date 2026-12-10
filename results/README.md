@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [FRONTIÈRE SANS REPLI](experiments/20261210_s3r_exotic_norepli/REPORT.md) : 55,669 % contre 55,714 % CUT et même score que le témoin sur les mêmes fenêtres.
+
 - [BASCULE DE PARITÉ](experiments/20261210_s3r_exotic_paritychoice/REPORT.md) : 55,696 % contre 55,714 % CUT ; strictement le même score que la durée seule.
 
 - [COIN-MASSE EN OR](experiments/20261210_s3r_exotic_hiddenmass_gold/REPORT.md) : 53,596 % contre 53,523 % en USDT et 53,666 % CUT sur 8 642 heures communes.

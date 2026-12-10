@@ -1,0 +1,3 @@
+# H1-1012 · FRONTIÈRE SANS REPLI
+
+Sur 43 800 origines, **55,669 %** contre **55,714 %** CUT (−0,046 point, IC mensuel apparié [−0,138 ; +0,045]). La règle coupe 14 682 fois contre 25 604 pour le premier indice. Restreint aux mêmes fenêtres, ce dernier obtient exactement le même score global (IC de l’écart [−0,0066 ; +0,0067] point). La durée seule fait 55,686 %, la parité reproduit 55,696 %. Le traitement plus rigoureux des égalités ne crée pas de gain. Même famille de coût par majorités locales ; registre inchangé. Deux rejeux et vérification exhaustive synthétique. Rejouer : `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/token_grammar/norepli_h1_1012.py /tmp/trame-h1012`.

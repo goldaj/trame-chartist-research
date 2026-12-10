@@ -1,0 +1,2 @@
+# H1-1012 · FRONTIÈRE SANS REPLI
+Avant fit : même alphabet et coût que H1-1011. À chaque préfixe de longueur 5–9 garder tous les indices de coupure minimisant le coût. Couper à la première perte simultanée de tous les anciens optima. Témoins indice le plus à gauche, indice le plus à gauche à masque identique, durée et bascule parité. Deux entraînements, cohorte CUT complète, deux rejeux, intervalles appariés par mois. Pas de réserve.
