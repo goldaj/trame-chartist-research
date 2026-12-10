@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [DUO DE MESURES](experiments/20261210_s3r_exotic_duomesures/REPORT.md) : 55,688 % contre 55,714 % CUT ; les rythmes complémentaires font 55,767 % à titre exploratoire.
+
 - [TRADUCTION À DEUX DIALECTES](experiments/20261210_s3r_exotic_translate/REPORT.md) : 55,686 % contre 55,714 % CUT ; ni le contexte de mèche ni le veto global ne battent la durée.
 
 - [RÉCURRENCES SANS ORIGINE](experiments/20261210_s3r_exotic_recurrence_origin/REPORT.md) : 55,709 % contre 55,714 % CUT et 55,703 % au code unique.

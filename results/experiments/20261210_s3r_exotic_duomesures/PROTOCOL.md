@@ -1,0 +1,2 @@
+# H1-1016 · DUO DE MESURES
+Avant fit : dix corps horaires clôturés, ±10 pb avec neutralité pause. Deux voix périodiques 011 et 0011, toutes phases au départ. Première prochaine lettre théorique forcée malgré plusieurs lectures encore ouvertes ; comparer aux rythmes complémentaires, à l’état unique, à l’échec, à la durée et aux marginales. Les pau­ses ne provoquent aucune fermeture ; cible BTC indépendante du symbole. Cohorte CUT et TRAIN habituels, deux rejeux, intervalles par mois, aucune réserve.
