@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **388 grammaires distinctes**, **2 073 cycles et audits** (1087 horaires, 986 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **388 grammaires distinctes**, **2 074 cycles et audits** (1087 horaires, 987 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : JEU ET PARITÉ FORCÉE](../results/experiments/20261210_s3r_d1_misere_mixed_paths/REPORT.md) : 215 fermetures reproduites, aucune à deux parités ; échanger les deux voix ne change aucune frontière.
 - [H+1 : JEU ET PARITÉ FORCÉE](../results/experiments/20261210_s3r_exotic_misere_mixed_paths/REPORT.md) : 0 fermeture à deux parités sur 1 048 576 mots synthétiques et 43 800 origines ; aucun fit.
 - [J+1 : JEU NORMAL VERSUS MISÈRE](../results/experiments/20261210_s3r_d1_normal_misere/REPORT.md) : 215 clôtures ; 53,487 % contre 54,521 % TWIN, pas de gain robuste face à la durée seule.
 - [H+1 : JEU NORMAL VERSUS MISÈRE](../results/experiments/20261210_s3r_exotic_normal_misere/REPORT.md) : 4 739 clôtures ; 55,676 % contre 55,714 % CUT et 55,691 % pour la durée seule.
