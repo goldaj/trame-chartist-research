@@ -1,0 +1,2 @@
+# WORLD · Millésimes VIX autour de mars 2020
+Interroger ALFRED sur les dates de millésime préfixées 19, 20, 23 mars 2020 pour VIXCLS et VXVCLS, bornées 16…23 mars. Vérifier le nom de colonne millésimé avant toute lecture de la date, compter les mesures disponibles à cette édition (sans les republier). Ne pas confondre jour millésimé et heure de disponibilité. Si une échéance manque, aucun modèle sur le ratio. Aucun marché prédit. Essais de téléchargement bornés et deux répétitions du diagnostic.
