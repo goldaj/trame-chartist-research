@@ -1,0 +1,3 @@
+# GRAM · Écho entre files de capacités différentes
+
+Deux orientations : traiter + comme arrivée et − comme service puis inverser. Dans chaque orientation, maintenir deux files vides au départ, capacités 1 et 2, entrées strictement causales. Une excursion commence quand la capacité 2 transporte une unité de plus et se termine au retour d’égalité. Fermer au premier terme qui laisse deux dernières excursions finies, disjointes et de durée identique. Témoins : sans égalité de durée et sans contrainte de disjonction. Énumérer tous les mots binaires de 4 à 14 ; chercher collision avec histogrammes, bords et témoins identiques ; vérifier complément et préfixes. Aucun fit ni prix.
