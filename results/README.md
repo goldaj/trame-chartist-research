@@ -1858,3 +1858,4 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 
 - D1-849 [CPICOMPOSITION](experiments/20261209_s3r_d1_cpicomposition/REPORT.md) : 56 éditions originales, composition dominante différente dans 78/162 paires de même titre, aucun fit.
 - WORLD [Prochain moteur IPC](experiments/20261210_world_cpi_leader/REPORT.md) : 7 transitions appariées seulement en 2021 ; arrêt avant ajustement.
+- WORLD [Calendrier IPC complété](experiments/20261210_world_cpi_complete/REPORT.md) : 60 éditions qualifiées avec délais de réédition ; 12 tests, pas de gain de perte probabiliste pour la composition passée.
