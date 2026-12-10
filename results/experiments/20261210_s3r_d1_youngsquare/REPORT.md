@@ -1,0 +1,4 @@
+# D1-879 · Le tableau d'insertion sur une journée n'améliore pas la direction
+Le premier carré 3×3 se ferme sur **1 640 des 1 826 jours**. Le modèle primaire donne **53,843 %** contre **54,521 % TWIN**, et change 141 décisions ; écart −0,678 point (IC mensuel [−2,128 ; +0,799]). À cohorte identique, la règle avec le carré 2×2 donne 53,300 %, la forme sans heure de coupe 53,444 % ; le témoin construit en inversant le mot déjà visible donne **54,775 %**, écart exploratoire qui n'établit pas l'avantage du carré causal primaire. H1-967 et D1-879 restent une seule famille d'encodage.
+
+Précontrôle UTC local passé, protocole publié avant ajustement, deux replays identiques, aucune prévision par date ni ouverture de la réserve. Rejouer : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=. timeout 60 python research/token_grammar/youngsquare_d1_879.py /tmp/youngsquare879`.
