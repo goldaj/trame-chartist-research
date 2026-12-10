@@ -1,0 +1,3 @@
+# GRAM · COUPE EN PHASE
+
+Parmi 16 384 mots, **6 620** ferment avec deux parseurs synchrones contre **12 746** avec deux parseurs du même signe, sans contrainte de simultanéité. Les **6 126** différences sont toutes des coupes supprimées, pas des coupes retardées. En effet, si deux parseurs sont déjà fermés, le dernier ne peut plus former une paire synchrone. Donc c’est un filtre causal sur la première décision du témoin, pas un découpage plus tardif. 112 histogrammes mêlent différentes frontières ; les mots inversés en signe et les préfixes sont vérifiés sur tout l’alphabet. Deux rejeux, aucun marché. Pour un vrai déplacement de frontière, tester un nombre plus grand de parseurs ou une réouverture explicitement causale, avec témoins.
