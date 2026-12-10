@@ -1,0 +1,5 @@
+# H1-1043 — renversement du rang des durées de retour
+
+En reconnaissant les minutes à volume nul comme des repos, **43 800 origines** restent admissibles et le candidat ferme **40 156** fois ; horloge des échanges 39 936, horloge des impulsions 38 224. Score long : **55,674 %** contre **55,714 % CUT**, **55,659 %** pour l’horloge des échanges sur le masque du candidat et **55,652 %** pour la durée seule. Différentiel contre CUT −0,040 point, IC mensuel 95 % [−0,125 ; +0,049] point ; aucun gain net.
+
+Étendre TRAIN de 2013 à 2012 ajoute **8 780** fenêtres connues (35 044 → 43 824), mais fait tomber le candidat à **55,162 %**. Même les statistiques sans découpage baissent à 55,176 % : plus de calendrier ne signifie pas plus d’impulsions utiles. À ne pas confondre avec l’essai du faux palindrome, qui excluait toutes les minutes inactives. [Préenregistrement](https://github.com/goldaj/trame-chartist-research/commit/31e05946dc723236b3fe9f917648aed2f79b2603), deux sorties identiques, réserve fermée. Commande : `PYTHONPATH=. OPENBLAS_NUM_THREADS=1 python research/token_grammar/idlegap_h1_1043.py /tmp/trame-h1043`.
