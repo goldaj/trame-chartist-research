@@ -1,0 +1,5 @@
+# WORLD · Le M2 réel doit associer deux chiffres du même mois
+
+Dans **11** paires de [communiqués M2 H.6](https://www.federalreserve.gov/releases/h6/) et de [CPI BLS archivés](https://www.bls.gov/bls/news-release/cpi.htm), le CPI qualifié arrive avant le M2 à chaque fois. Déflater la croissance de M2 avec le CPI du même mois change le mot nominal dans **2** éditions. En prenant sur 311 dates UTC simplement « le dernier M2 et le dernier CPI », on associe des mois différents **143** fois, ce qui change **31** symboles dont **13** inversions strictes. Les jours répètent quelques éditions ; ce ne sont pas 311 observations de croissance indépendantes. Poser `mois` comme clé de jointure, avec disponibilité au maximum des deux portes ; conserver âge et existence de réédition séparément. Le CPI publié est arrondi et la série étroite ; pas de gain BTC mesuré.
+
+Rejouer : `PYTHONPATH=. python research/trame_parallel/world_m2_real_clock.py`. Deux sorties identiques. Utilise les archives et empreintes des pilotes LEADER/COMPLETE et H.6. Aucun prix ou valeur brute publié.
