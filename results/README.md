@@ -186,6 +186,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [989 CONDUCTANCE STRICTE À QUATRE RANGS](experiments/20261210_s3r_d1_conductance_four_ranks/REPORT.md) : 0 conflit propre à la conductance sur 1 441 origines TRAIN et 1 826 MONITOR ; aucun fit.
 - [988 CONDUCTANCE CONTRE MEILLEUR CHEMIN](experiments/20261210_s3r_d1_parallel_conductance/REPORT.md) : 11 clôtures ; 52,919 % contre 54,521 % TWIN, identique à la durée seule.
 - [987 JEU ET PARITÉ FORCÉE](experiments/20261210_s3r_d1_misere_mixed_paths/REPORT.md) : 215 fermetures reproduites, aucune à deux parités ; échanger les deux voix ne change aucune frontière.
 - [986 JEU NORMAL VERSUS MISÈRE](experiments/20261210_s3r_d1_normal_misere/REPORT.md) : 215 clôtures ; 53,487 % contre 54,521 % TWIN, pas de gain robuste face à la durée seule.
