@@ -1,0 +1,5 @@
+# D1-979 · CHAÎNES À TROIS RANGS
+
+La largeur commune supérieure aux marges ferme **1 640/1 826 jours (89,81 %)** ; seuil trois seul 1 789, permutation 1 692. TRAIN 2013–16 : 53,520 % complet, 53,766 % largeur trois, 53,741 % durée, 53,393 % poids à même frontière après permutation, **54,521 % TWIN**. Écart −1,000 point, IC mensuel 95 % [−1,893 ; −0,147]. Le complet donne 53,300 % sur 2015–16 et 53,715 % sur 2012–16. Deux rejeux identiques, précontrôle UTC sur quatre dates réussi, aucun cas ni réserve. Délais de publication : l’écriture séparée du manifeste a retourné une erreur ; le code et le protocole déjà publiés au commit `970c407a7ad58d084954bad0c449439289c08ebe` ont été comparés octet pour octet avant calcul (SHA-256 du code `53f85f71be3f019a28488316480610fd1d6b87fcb05c831eed349267f8d4b9a8`, du protocole `a4313d0cb670d2b59a737391f1d0470ddc770dc09e41816e60ac2c89f7333ab6`).
+
+`PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/sharedchains3_d1_979.py experiments-local/sharedchains3_d1_979/a`.
