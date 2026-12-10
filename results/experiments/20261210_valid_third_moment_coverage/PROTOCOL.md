@@ -1,0 +1,2 @@
+# VALID — vérifier la couverture de trois moments sur les mêmes bougies
+Les mots de 24 bougies horaire/quotidien des tests H1-1049 et D1-949 restent inchangés. Sur leurs dates épinglées, mesurer premier retour simultané masse et premier moment, puis ajouter moment d'ordre deux. Rejouer les compteurs observés et publier couverture et retards, sans tenir un nombre de fermetures comme preuve directionnelle. Aucun nouveau fit, deux passes exactes, UTC/DST, aucune réserve.
