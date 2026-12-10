@@ -153,6 +153,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [962 SILENCE TERMINAL](experiments/20261210_s3r_d1_echo_terminal/REPORT.md) : 54,360 % contre 53,843 % pour le token riche, mais 54,521 % TWIN.
 - [961 ÉCHO DES FILES](experiments/20261210_s3r_d1_gap_echo/REPORT.md) : 53,843 % contre 54,521 % TWIN et 53,876 % à durée seule.
 - [960 SÉJOURS ANTIPODAUX](experiments/20261210_s3r_d1_antidwell/REPORT.md) : 53,919 % contre 54,521 % TWIN ; masse et maximum seuls font mieux que la combinaison.
 - [959 PARTITIONS ANTIPODALES](experiments/20261210_s3r_d1_antipodal/REPORT.md) : 54,199 % contre 54,521 % TWIN ; le témoin avec reste ne résiste pas au changement de TRAIN.
