@@ -1,0 +1,6 @@
+# GRAM · Deux sommes et dix bits pour la frontière par médiante
+Sur un préfixe, pas besoin de mémoriser l'ordre entier pour émettre la prochaine fermeture : les deux sommes entières et le masque des **10 fractions distinctes** (issues de 16 lettres) suffisent. Le masque fournit les voisines de part et d'autre du rapport. En conservant également l'accumulateur des émissions déjà faites, on peut produire le même résumé sans reparcourir le mot.
+
+Sur les **46 656 mots synthétiques** à six lettres, le masque redonne exactement les émissions de la référence. Les tests à six lettres n'atteignent que 453 états terminaux ; les fermetures « plus proche » et « extrêmes » diffèrent sur 10 224 mots (21,9 %). 4 449 ferment uniquement avec les plus proches, et 3 859 uniquement avec les extrêmes. L'égalité du parseur optimisé est aussi vérifiée sur 10 000 mots de huit lettres tirés dans l'alphabet complet.
+
+Ce n'est pas une minimisation d'automate ni un nouveau signal BTC : optimisation de lecture du préfixe fixé, pas de garantie pour une fenêtre roulante qui oublie une lettre sans conserver de compte. Deux replays identiques. Rejouer : `PYTHONPATH=. python research/trame_parallel/gram_mediant_state.py`.
