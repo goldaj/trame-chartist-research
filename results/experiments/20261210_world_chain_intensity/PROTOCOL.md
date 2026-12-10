@@ -1,0 +1,4 @@
+# WORLD · Transactions par bloc et frais par transaction
+Comparer l’export Coin Metrics quotidien BTC existant 2015–21 à une récupération indépendante bornée 2017–21 : mêmes définitions TxCnt, BlkCnt, FeeTotNtv, dates UTC, sans substituer une révision. Sur leur intersection, rapporter les modifications de valeurs et des mots de changement par seuil ±5 % log. Mesurer aussi l’accord du mot ratios (TxCnt/BlkCnt, FeeTotNtv/TxCnt) avec les changements des composantes brutes. Vérifier les jours contigus et dénominateurs. Ces exports d’aujourd'hui ne font pas un vrai historique de millésimes. Aucun score directionnel, pas de réserve ni diffusion de valeurs brutes. Deux répétitions.
+
+La garde initiale de 1 826 dates communes a échoué avant mesure : l’ancien cache s’arrête le 29 décembre 2021. Comparer les 1 824 dates d’intersection, sans imputer les deux jours absents.

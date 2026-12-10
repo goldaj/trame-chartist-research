@@ -1,0 +1,6 @@
+# WORLD · La congestion par bloc n'est pas le nombre de transactions
+Les deux exports quotidiens Coin Metrics concordent exactement sur **1 824 dates communes** pour les transactions, le nombre de blocs et les frais en BTC. Le cache antérieur se termine le 29 décembre 2021 ; le nouveau récupère aussi les 30 et 31, sans imputation. Cette stabilité entre les deux exports ne donne pas les premiers millésimes ni l'heure de disponibilité réelle. [API Community Coin Metrics](https://github.com/coinmetrics/docs-website/blob/master/api.md).
+
+En codant une hausse, une baisse ou une neutralité (seuil ±0,05 en log), le sens du ratio **transactions par bloc** ne coïncide avec celui des transactions brutes que sur 936/1 823 jours (**51,3 %**). Pour les **frais par transaction**, 1 309/1 823 (**71,8 %**). Le mot à deux champs ne coïncide avec les variations brutes que **38,5 %** du temps. Les ratios sont déductibles des valeurs continues, mais pas des deux signes déjà discrétisés. Préserver un ratio si le token détruit les niveaux, pas en tant que nouvelle observation indépendante.
+
+Rejouer avec `python research/trame_parallel/world_chain_intensity.py ANCIEN_EXPORT NOUVEL_EXPORT`. Empreintes épinglées, deux relectures identiques, aucune prévision de BTC ni donnée brute publiée.
