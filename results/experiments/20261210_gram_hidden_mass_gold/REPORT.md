@@ -1,0 +1,3 @@
+# GRAM · COIN-MASSE en dollars et en or
+
+Un seul choc synthétique de ±15 pb sur l’or suffit à **déplacer 12** premières frontières, **ajouter 316** coupes et **supprimer 416** coupes sur 10 240 comparaisons. Témoin : `[30,−15,−15,−30,−30]` ferme à la quatrième lettre en dollars ; si l’or baisse de 15 pb sur cette lettre, elle ferme à la cinquième avec le même seuil. Les valeurs sont une fixture et ne représentent pas une fréquence de marché. Avant un test : utiliser uniquement les clôtures synchrones et prix d’ouverture documentés sur le support PAXG, jamais de mèches de ratio inventées ; comparer corps BTC/USD, BTC/PAXG, PAXG séparé et PAXG retardé, à mêmes cas et cible BTC/USD. Deux rejeux, aucun marché, même famille de découpage.
