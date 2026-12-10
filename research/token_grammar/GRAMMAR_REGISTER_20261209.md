@@ -1,4 +1,4 @@
-# Registre · 319 grammaires distinctes vérifiées au sens retenu
+# Registre · 320 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -426,3 +426,5 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - H1-975 [HARMONIC-ROOTS](../../results/experiments/20261210_s3r_exotic_harmonic/REPORT.md) · Ferme au premier préfixe dont le polynôme des signes s’annule à la fois en 1 (racine double) et en −1.
 
 - H1-977 [EDIT-ALIGN](../../results/experiments/20261210_s3r_exotic_editalign/REPORT.md) · Ferme au premier préfixe où l’alignement par insertions, suppressions et substitutions rapproche les mots prix/volume davantage que les substitutions synchrones seules.
+
+- H1-979 [RETURN-MESH](../../results/experiments/20261210_s3r_exotic_returnmesh/REPORT.md) · Ferme si un chemin de retour du symbole courant vers l’ancre subsiste après retrait de chacune des arêtes apprises sur le préfixe.
