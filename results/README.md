@@ -1854,6 +1854,7 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - GRAM [JOINCERT](experiments/20261210_gram_joint_certificate/REPORT.md) : deux voix ambiguës, phase commune unique ; même histogramme que le témoin mais 2 064 décisions d’émission différentes, sur synthétique uniquement.
 - GRAM [ROUTESHAPE](experiments/20261210_gram_routeshape/REPORT.md) : les deux derniers mots pilotent la prochaine frontière sans changer les durées sur bruit symétrique. Tests synthétiques uniquement.
 - GRAM [BITGAIN](experiments/20261210_gram_bitgain/REPORT.md) : frontière au premier gain de deux bits de codage contextuel ; 376/4 096 fermetures synthétiques. Aucun essai marché.
+- VALID [Table exacte de BITGAIN](experiments/20261210_valid_bitgain_table/REPORT.md) : même coupe sur 43 824 fenêtres horaires, ~84–110× hors construction ; pas de score marché supplémentaire.
 - GRAM [PHASECONSENSUS](experiments/20261210_gram_phaseconsensus/REPORT.md) : coupe à la résolution de l’ambiguïté d’un parseur ; 4 082/4 096 suites synthétiques ferment. Pas d’essai marché.
 - VALID [Sensibilité d’AFFINEBREAKH](experiments/20261210_valid_affine_blocks/REPORT.md) : l’écart à CUT change de signe sans 2017 ; quatre intervalles incluent zéro. Audit parallèle, pas de nouveau numéro H1.
 - VALID [Décodeur Fourier d’AFFINEBREAKH](experiments/20261210_valid_affine_fourier/REPORT.md) : plus de dimensions et deux longueurs TRAIN, 55,720 % principal contre 55,726 % Ridge. Aucun gain robuste.
