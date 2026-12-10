@@ -1,0 +1,3 @@
+# GRAM · RYTHME-SÉPARATEUR
+
+Sur deux séries binaires de huit pulsations, comparer leurs fréquences cumulées. Chercher dans l’intervalle ouvert le rationnel de plus petit dénominateur, sans en choisir un arbitrairement si plusieurs existent au même rang. Fermer au premier préfixe de longueur ≥4 où le plus petit dénominateur admissible passe de supérieur à 5 ou indéfini vers un dénominateur ≤5 unique. Témoins : franchissement du taux de 1/2, et écart brut au moins 1/3 en remontant sous 1/3 le préfixe précédent. Énumérer tous les 65 536 couples, en utilisant des entiers et un témoin d’ordre à effectifs finaux égaux. Aucun prix ni fit.
