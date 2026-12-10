@@ -1,0 +1,3 @@
+# VALID · Décomposer l’effet de l’arrondi à J+1
+
+Au seuil utilisé dans le backtest, **125 décisions** changent en passant de 10 à 1 pb : 63 corrigées, 62 dégradées. Sur **218 dates dont la frontière change**, seules 11 décisions changent (4 corrigées, 7 dégradées), ce qui contribue −0,195 point au score global. Les dates dont la frontière reste la même portent les 114 autres changements, contribution +0,246 point. Total reproduit : +0,051 point. Le 58 publié initialement comptait les décisions à seuil 0,5 ; correction explicite dans D1-915, aucun score modifié. Diagnostic exploratoire : ces groupes ne séparent pas variation des valeurs et réentraînement. Aucun fit supplémentaire ; UTC, mêmes labels, deux exécutions identiques.
