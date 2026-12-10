@@ -1,0 +1,2 @@
+# D1-954 — milieu de la paire au même découpage
+Port H1-1054 ; frontière quotidienne D1-953 inchangée. À la première paire unique, coder son milieu proportionnel au préfixe et comparer à sa suppression, à son signe seul et au signe orienté par le moment. Contrôles de paire quelconque globale et au masque, même correction Ridge, même 1 826 dates, TRAIN 2013–16 et 2015–16, extension secondaire 2012–16, embargo 20j. Journées UTC complètes avant t−2j, UTC/DST, deux replays, source épinglée. Réserve fermée, aucun prix ou résultat par cas, même famille.
