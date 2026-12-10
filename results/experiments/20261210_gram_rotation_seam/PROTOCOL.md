@@ -1,0 +1,2 @@
+# GRAM · Contact, distance et rotation du volume
+Préenregistrement synthétique : reprendre les premières fermetures à comptes égaux du test à huit positions. Disjoindre le simple contact des bornes ouvertes de l’écart strictement positif. Pour chaque fermeture, tester si une rotation circulaire non triviale du préfixe de la seconde voie, à compte égal et sans symbole futur, restaure une pente commune. Noter s’il est possible que le sens de la séparation se renverse dans un suffixe avant qu’une voie devienne incohérente. Rapporter types et comptes, sans prix ni fit.
