@@ -151,6 +151,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [960 SÉJOURS ANTIPODAUX](experiments/20261210_s3r_d1_antidwell/REPORT.md) : 53,919 % contre 54,521 % TWIN ; masse et maximum seuls font mieux que la combinaison.
 - [959 PARTITIONS ANTIPODALES](experiments/20261210_s3r_d1_antipodal/REPORT.md) : 54,199 % contre 54,521 % TWIN ; le témoin avec reste ne résiste pas au changement de TRAIN.
 - [958 UNE EXCEPTION LOCALE](experiments/20261210_s3r_d1_medianexcept/REPORT.md) : 54,037 % contre 54,521 % TWIN, malgré dix fois plus de clôtures.
 - [957 UNANIMITÉ LOCALE OPPOSÉE](experiments/20261210_s3r_d1_medianminor/REPORT.md) : 54,207 % contre 54,521 % TWIN ; aucun gain établi.
