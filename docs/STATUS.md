@@ -1,5 +1,10 @@
 # État scientifique — 29/11/2026
 
+## 10 décembre : reprise H+1 et J+1
+
+- **278 grammaires distinctes**, **1 785 cycles et audits** (936 horaires, 849 quotidiens). Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : REPAIRWITNESS](../results/experiments/20261210_s3r_exotic_repairwitness/REPORT.md) : 55,667 % contre 55,714 % CUT. À frontière identique, la variante sans descripteurs du témoin atteint 55,708 %.
+
 ## 9 décembre, 17 h 58 Strasbourg : 277 grammaires distinctes
 
 - [Registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md) : **277 grammaires**, **1 784 cycles et audits** (935 horaires, 849 quotidiens). Les références de direction restent 55,714 % CUT et 54,521 % TWIN ; objectifs non confirmés et réserve fermée.

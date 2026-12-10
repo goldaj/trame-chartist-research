@@ -1,0 +1,9 @@
+# H1-936 · REPAIRWITNESS
+
+La première perte de recouvrement commun ne suffit pas à fermer le mot. Il faut qu’une seule bougie **antérieure** puisse être retirée pour rétablir ce recouvrement. Comme le préfixe précédent avait une intersection non vide, toutes ses plages se recoupent deux à deux. La propriété de Helly pour les intervalles implique qu’au premier conflit il y a un témoin réparable exactement quand une seule plage antérieure est disjointe de la nouvelle. La variante sans témoin retient le premier conflit de longueur admissible sans vérifier cette condition.
+
+Sur 43 800 origines de 2017–21, 21 379 émettent le mot (48,81 %, fermeture médiane à 4 h). Avec TRAIN long, précision équilibrée de **55,667 %**, contre **55,714 % CUT**, soit −0,048 point (IC apparié mensuel 95 % [−0,097 ; +0,003] point). **58** décisions réparées, **79** dégradées. Masquer les champs du témoin à frontière identique donne **55,708 %** ; l’écart descriptif du candidat contre cette ablation vaut −0,041 point (IC [−0,073 ; −0,012] point). Le témoin sans condition donne **55,679 %** et les corps **55,698 %**. TRAIN court du candidat **55,671 %**. Brier 0,245649 contre 0,245642 CUT ; aucun gain établi.
+
+Les contrôles synthétiques couvrent le retrait unique, des conflits multiples non réparables en un retrait, l’absence de conflit, l’invariance après la fermeture et la translation. Deux relectures CPU identiques (agrégats et sorties privées). La réserve reste fermée et le comparatif or n’a pas été réalisé. Ce test n’est pas une validation indépendante.
+
+Reproduction depuis le cache H1 épinglé, un thread CPU : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONPATH=. python research/token_grammar/repairwitness_h1_936.py sortie`. [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/repairwitness_h1_936.py) · [Agrégats](metrics.json).
