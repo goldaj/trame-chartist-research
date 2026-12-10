@@ -1,0 +1,2 @@
+# H1-951 · RANKVOTE
+Use the strict majority triangle of chart ranks to close an 8-candle prefix ending t−3 h: abs log body, range/open, volume rank; ties abstain, first chronological triangle breaks simultaneous occurrences by lexicographic indices. Compare to same boundary without orientation, prior-volume witness on simultaneous closure, and a past-block even–odd reorder with same content, on frozen 43,800 hours with CUT fallback. TRAIN 2013–16 and 2015–16, same embargo and half Ridge. Report paired monthly BA/Brier; replay twice, no reserve or trading.

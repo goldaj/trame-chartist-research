@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **297 grammaires distinctes**, **1 814 cycles et audits** (950 horaires, 864 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **298 grammaires distinctes**, **1 815 cycles et audits** (951 horaires, 864 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : RANKVOTE](../results/experiments/20261210_s3r_exotic_rankvote/REPORT.md) : 55,703 % contre 55,714 % CUT, gain non établi.
 - [H+1 : RANKTEAR](../results/experiments/20261210_s3r_exotic_ranktear/REPORT.md) : 55,728 % contre 55,714 % CUT ; aucun gain établi.
 - [H+1 : PHASECANCEL multi-échelle](../results/experiments/20261210_s3r_exotic_phasescale/REPORT.md) : fusion M1/M5/H1 à 55,646 % contre 55,714 % CUT.
 - [H+1 : PERSPECTRUM-GUARD](../results/experiments/20261210_s3r_exotic_perguard/REPORT.md) : 55,723 % contre 55,714 % CUT ; les pertes sous masquage n’établissent pas de gain.
