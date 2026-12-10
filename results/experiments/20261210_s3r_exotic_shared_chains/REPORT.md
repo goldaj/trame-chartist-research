@@ -1,0 +1,6 @@
+# H1-1078 · CHAÎNES COMMUNES
+La frontière ferme **34 840/43 800 origines (79,54 %)** contre 35 637 après permutation du volume à histogramme strictement identique par préfixe. L’automate de largeur concorde avec le calcul exhaustif sur toutes les 4 096 fixtures binaires à six positions, avec contrôle du suffixe. **Alias exact du bras largeur seule (≥3)** : les marges binaires sont de largeur au plus 2, et si elles sont toutes deux de largeur 1, le chemin entier est conjointement non décroissant, donc de largeur 1. Les scores identiques ne sont pas un effet d’arrondi. Le franchissement de largeur conjointe à trois est compté comme une seule grammaire.
+
+TRAIN 2013–16 : 55,695 % complet, 55,709 % durée seule, 55,700 % à frontière fixe après permutation, 55,730 % permutation libre, **55,714 % CUT**. Face à CUT : −0,019 point, IC mensuel 95 % [−0,085 ; +0,045]. Le complet à 55,740 % sur 2015–16 dépasse faiblement CUT, mais durée seule et marges l’y dépassent également ; 2012–16 donne 55,626 %. Aucun gain retenu. Deux rejeux identiques et réserve fermée ; cas privés.
+ 
+`PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/sharedchains_h1_1078.py experiments-local/sharedchains_h1_1078/a`.
