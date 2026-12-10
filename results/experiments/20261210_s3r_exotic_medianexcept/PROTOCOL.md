@@ -1,0 +1,3 @@
+# H1-1058 · Exactement une exception à l’unanimité locale opposée
+
+Après la preuve que l’unanimité stricte réduit H1-1057 à un motif fixe à longueur 7, autoriser exactement une médiane non opposée au signe de la somme, dès 7 signes. Ne pas modifier le nombre de signes par médiane (cinq), la fenêtre de 18, l’ancrage t−3 h, les neutres, les jeux TRAIN et MONITOR ou la tête. Témoin strict, majorité locale, désaccord simple, masque identique, durée et histogramme. Fixture de marges, contrôles d’invariance des préfixes. 43 800 origines, un seul CPU, budget de 60 s au calcul, deux exécutions identiques ; réserve fermée et cas privés. Compter comme variante de la même famille, sans nouvelle entrée.
