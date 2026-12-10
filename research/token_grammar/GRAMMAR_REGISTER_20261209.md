@@ -1,4 +1,4 @@
-# Registre · 325 grammaires distinctes vérifiées au sens retenu
+# Registre · 326 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -435,3 +435,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - H1-982 [MESH-RECIPROCAL](../../results/experiments/20261210_s3r_exotic_meshrecip/REPORT.md) : premier retour soutenu par les arêtes d’orientation opposée du fragment passé, différent d’une répétition sur la même arête.
 - H1-983 [SYNDROME-LOCK](../../results/experiments/20261210_s3r_exotic_syndrome/REPORT.md) : première coïncidence non nulle des empreintes XOR de positions de deux mots simultanés, distincte de l’égalité d’effectifs.
 - H1-985 [APPARIEMENT-ÉCHÉANCE](../../results/experiments/20261210_s3r_exotic_deadlinematch/REPORT.md) : premier appariement parfait entre mouvements de signe opposé, contraint par proximité temporelle et de classe d’amplitude, distinct d’une pile ou d’un rapprochement immédiat.
+- H1-986 [APPARIEMENT-UNIVOQUE](../../results/experiments/20261210_s3r_exotic_deadlineunique/REPORT.md) : fermeture au premier appariement sans cycle alternant, distincte du premier préfixe simplement appariable.

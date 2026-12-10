@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [APPARIEMENT-UNIVOQUE](experiments/20261210_s3r_exotic_deadlineunique/REPORT.md) : 55,617 % contre 55,714 % CUT.
+
 - [APPARIEMENT-ÉCHÉANCE](experiments/20261210_s3r_exotic_deadlinematch/REPORT.md) : frontière d’appariement exact, 55,686 %, sous CUT.
 
 - [SYNDROME-FIXED](experiments/20261210_s3r_exotic_syndromefixed/REPORT.md) : poids figés, écarts de coupe non confirmés.
