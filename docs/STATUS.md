@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **391 grammaires distinctes**, **2 083 cycles et audits** (1092 horaires, 991 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **391 grammaires distinctes**, **2 084 cycles et audits** (1092 horaires, 992 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : COUVERTURE COMPLÉMENTAIRE](../results/experiments/20261210_s3r_d1_complementary_coverage/REPORT.md) : 388 clôtures ; 53,656 % contre 54,521 % TWIN et 53,775 % pour la durée seule.
 - [H+1 : COUVERTURE COMPLÉMENTAIRE](../results/experiments/20261210_s3r_exotic_complementary_coverage/REPORT.md) : 9 105 clôtures ; 55,654 % contre 55,714 % CUT et 55,662 % pour la durée seule.
 - [J+1 : DICTIONNAIRE SANS MOT FACTORISABLE](../results/experiments/20261210_s3r_d1_dictionary_nonfactor/REPORT.md) : 109 clôtures ; 54,147 % contre 54,521 % TWIN, pas de gain robuste sur la durée seule.
 - [H+1 : DICTIONNAIRE SANS MOT FACTORISABLE](../results/experiments/20261210_s3r_exotic_dictionary_nonfactor/REPORT.md) : 2 254 clôtures ; 55,712 % contre 55,714 % CUT, gain non établi contre la durée seule.
