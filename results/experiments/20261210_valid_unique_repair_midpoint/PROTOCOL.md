@@ -1,0 +1,2 @@
+# VALID — le milieu de la paire est-il non redondant sur BTC ?
+Reconstruire les fenêtres historiques H1-1053/D1-953, sans ajustement, et retrouver par recherche scalaire la paire de correction à la première coupe unique. Mesurer position du milieu en trois tiers, retard face à la solution quelconque, et diversité de position à durée, déplacement signé et compte d’impulsions positifs identiques. UTC, fichiers de cohorte et source épinglés, deux passes exactes, aucun prix ou résultat par cas, aucune réserve.
