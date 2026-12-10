@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **324 grammaires distinctes**, **1 877 cycles et audits** (983 horaires, 894 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **324 grammaires distinctes**, **1 878 cycles et audits** (983 horaires, 895 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : SYNDROME-LOCK](../results/experiments/20261210_s3r_d1_syndrome/REPORT.md) : 52,554 % contre 54,521 % TWIN.
 - [H+1 : SYNDROME-LOCK](../results/experiments/20261210_s3r_exotic_syndrome/REPORT.md) : 55,607 % contre 55,714 % CUT.
 - [J+1 : MESH-RECIPROCAL](../results/experiments/20261210_s3r_d1_meshrecip/REPORT.md) : 54,318 % contre 54,521 % TWIN.
 - [H+1 : MESH-RECIPROCAL](../results/experiments/20261210_s3r_exotic_meshrecip/REPORT.md) : 55,619 % contre 55,714 % CUT.
