@@ -1,6 +1,7 @@
 # Analyses et preuves expérimentales
 
 ## Grammaires indépendantes et frontières de motifs
+- [H1-1045 : 15 seuils uniformes](experiments/20261210_s3r_exotic_rationalgrid/REPORT.md) : 55,682 %, aucun gain robuste.
 
 - [BIFURCATION RATIONNELLE](experiments/20261210_s3r_exotic_rational/REPORT.md) : 55,701 % contre 55,714 % CUT et 55,678 % pour les quartiles.
 
