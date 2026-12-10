@@ -2,8 +2,9 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **353 grammaires distinctes**, **1 947 cycles et audits** (1022 horaires, 925 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **353 grammaires distinctes**, **1 948 cycles et audits** (1023 horaires, 925 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : RÉCURRENCES SANS ORIGINE](../results/experiments/20261210_s3r_exotic_recurrence_origin/REPORT.md) : 55,709 % contre 55,714 % CUT et 55,703 % au code unique.
+- [H+1 : CORDE RÉSISTANTE](../results/experiments/20261210_s3r_exotic_chordrobust/REPORT.md) : 55,713 % contre 55,714 % CUT et 55,731 % sans retrait sur le même masque.
 - [J+1 : RARETÉ PAR ÉPISODES](../results/experiments/20261210_s3r_d1_episodic/REPORT.md) : 53,613 % contre 54,521 % pour TWIN, aucun gain robuste.
 - [H+1 : RARETÉ PAR ÉPISODES](../results/experiments/20261210_s3r_exotic_episodic/REPORT.md) : 55,657 % contre 55,714 % CUT et 55,679 % pour les heures ; aucun gain sur deux TRAIN.
 - [J+1 : PIVOTS DE VISIBILITÉ DISJOINTS](../results/experiments/20261210_s3r_d1_dualvis/REPORT.md) : 53,715 % contre 54,521 % pour TWIN, et 54,165 % pour la durée seule.

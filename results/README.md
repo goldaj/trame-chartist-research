@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [CORDE RÉSISTANTE](experiments/20261210_s3r_exotic_chordrobust/REPORT.md) : 55,713 % contre 55,714 % CUT et 55,731 % sans retrait sur le même masque.
+
 - [RARETÉ PAR ÉPISODES](experiments/20261210_s3r_exotic_episodic/REPORT.md) : 55,657 % contre 55,714 % CUT et 55,679 % pour les heures ; aucun gain sur deux TRAIN.
 
 - [PIVOTS DE VISIBILITÉ DISJOINTS](experiments/20261210_s3r_exotic_dualvis/REPORT.md) : 55,720 % contre 55,714 % CUT sur le TRAIN long, mais 55,572 % sur le court et gain non confirmé.

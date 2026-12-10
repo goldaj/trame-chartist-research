@@ -1,0 +1,3 @@
+# H1-1023 · Corde résistante au retrait intérieur
+
+Avant ajustement : port du calcul synthétique et qualifié sur huit bougies, retenir comme principal l'ensemble strict résistant au retrait de tout point intérieur unique, sans toucher aux extrémités. Contrôles : zéro retrait (reproduire H1-1021) et sur masque strict+1, deux retraits, un retrait avec colinéarités admises, durée sous le masque principal, marginales et CUT. Même support de 43 800 origines, retrait t−3 h, deux TRAIN et même correction Ridge, au seuil historique, bootstrap par mois. Deux passages identiques, réserve fermée, même famille canonique.
