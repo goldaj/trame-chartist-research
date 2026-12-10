@@ -1,0 +1,2 @@
+# VALID — couper à la première phase ou attendre la majorité
+Sur les mêmes origines et sorties épinglées de H1-1047/D1-947, comparer majorité et première phase disponible (mêmes nombres de coupes quotidiennes), phase fixe et fixe au masque apparié. Examiner seulement le nombre de décisions différentes, corrections et erreurs nouvelles et écart équilibré. Aucun fit, UTC/DST et deux passes, réserve fermée.
