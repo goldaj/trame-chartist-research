@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **385 grammaires distinctes**, **2 059 cycles et audits** (1080 horaires, 979 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **385 grammaires distinctes**, **2 060 cycles et audits** (1080 horaires, 980 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : FUITE DIAGONALE](../results/experiments/20261210_s3r_d1_diagonal_leak/REPORT.md) : 479 clôtures ; 52,605 % contre 54,521 % TWIN.
 - [H+1 : FUITE DIAGONALE](../results/experiments/20261210_s3r_exotic_diagonal_leak/REPORT.md) : 14 252 clôtures ; 55,673 % contre 55,714 % CUT.
 - [J+1 : CHAÎNES À TROIS RANGS](../results/experiments/20261210_s3r_d1_shared_chains_3/REPORT.md) : 1 640 clôtures ; 53,520 % contre 54,521 % TWIN.
 - [H+1 : CHAÎNES À TROIS RANGS](../results/experiments/20261210_s3r_exotic_shared_chains_3/REPORT.md) : 37 890 clôtures ; 55,641 % contre 55,714 % CUT.
