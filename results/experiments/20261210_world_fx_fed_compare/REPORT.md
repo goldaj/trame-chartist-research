@@ -1,0 +1,7 @@
+# WORLD · Le bloc CHF par USD concorde entre sources, mais leurs horloges diffèrent
+
+La moyenne canadienne croisée et le [taux CHF par USD de la Fed à midi à New York](https://fred.stlouisfed.org/series/DEXSZUS) ont **1 138 dates d’observation communes**. Sur les **1 137 variations appariées**, 1 021 signes sont identiques (89,80 %). Si l’on classe en neutre tout mouvement d’au plus cinq points de base, les trois catégories concordent dans 948 cas (83,38 %) ; parmi les 928 cas non neutres dans les deux séries, 903 concordent (97,31 %). Cette dernière valeur ne s’applique pas au lot entier. Corrélation descriptive des variations : 0,954. Écart absolu médian des niveaux : environ 5,22 points de base.
+
+Les dates appariées sont celles des mesures, **pas** celles de leur disponibilité : la [Fed publie les taux quotidiens de la semaine précédente en bloc](https://www.federalreserve.gov/releases/h10/), tandis que la Banque du Canada publie chaque jour ouvrable, avec retards possibles. Le comparatif BCE est toujours indisponible après nouvelle expiration ; H.10 est un témoin distinct, pas un remplacement de l’horloge BCE. La Fed ne doit pas servir de valeur connue le jour même faute d’horodatage de diffusion correspondant.
+
+Aucun modèle ni score BTC. Deux relectures identiques, réserve fermée. Reproduction : enregistrer la réponse FRED DEXSZUS bornée aux dates du protocole en privé à côté de l’archive Valet, puis `PYTHONPATH=. python research/trame_parallel/world_fx_fed_compare.py`.
