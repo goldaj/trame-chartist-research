@@ -1,0 +1,2 @@
+# WORLD · Le ralentissement corrige-t-il un relevé de change désynchronisé ?
+Sur les mêmes 500 dates appariées BoC, comparer les mots ternaires EUR/CHF à 1, 5 et 20 intervalles de publication, en décalant la même jambe USD/CAD d’une observation à chacune des deux extrémités. Contrôler exactement que la différence de rendement du croisé vaut la différence de deux erreurs d’horloge terminales, et pas leur somme. Bande fixe ±5 points de base, aucun ajustement ni BTC. Fenêtres chevauchantes non indépendantes, ni première publication garantie ni flux direct EUR/CHF.
