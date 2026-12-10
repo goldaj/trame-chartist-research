@@ -1,0 +1,3 @@
+# H1-1005 · COUPE EN PHASE À QUATRE DÉPARTS
+
+Sur 43 800 origines, **55,711 %** contre **55,714 %** CUT (−0,0036 point ; IC mensuel apparié [−0,064 ; +0,060] point). Le témoin à coupe non simultanée sur les mêmes 24 608 fenêtres atteint **55,719 %** (écart programme −0,0085 point, IC [−0,045 ; +0,026]). Durée seule 55,720 %, quatre lettres fixes sur même masque 55,683 %. La règle retarde des coupes mais ne démontre ni gain de découpage ni dépassement de CUT. Deux rejeux identiques et préfixes synthétiques exhaustifs, aucune réserve ni sortie par cas. Rejouer : `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/token_grammar/coupephasefour_h1_1005.py /tmp/trame-h1005`.

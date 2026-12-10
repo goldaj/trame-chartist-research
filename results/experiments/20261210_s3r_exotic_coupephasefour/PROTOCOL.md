@@ -1,0 +1,2 @@
+# H1-1005 · COUPE EN PHASE À QUATRE DÉPARTS
+Avant ajustement : port du code VALID à sept corps horaires, 30 pb, seuil de premier passage ±3, support CUT intégral. Comparer à la paire non simultanée brute, à la même sur le masque causal des fermetures synchrones, à quatre lettres fixes sur ce masque, à la durée seule, au premier parseur et à l’histogramme seul. Mêmes dimensions, mêmes deux fenêtres TRAIN, mêmes seuils et Ridge. Mesurer les retards sans abstention. Contrôle synthétique, UTC, deux rejeux exacts et bootstrap par mois, aucune réserve.
