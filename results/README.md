@@ -1,6 +1,7 @@
 # Analyses et preuves expérimentales
 
 ## Grammaires indépendantes et frontières de motifs
+- [H1-1066 CAUSES DU CODE ORDONNÉ](experiments/20261210_s3r_exotic_ordered_code_causes/REPORT.md) : 55,659 % contre 55,714 % CUT, malgré deux causes séparées.
 - [H1-1065 CODE ORDONNÉ](experiments/20261210_s3r_exotic_ordered_prefix_code/REPORT.md) : 55,663 % contre 55,714 % CUT et 55,663 % sans le montant de la pénalité.
 - [H1-1064 TOURNOI QUADRATIQUE](experiments/20261210_s3r_exotic_quad_tournament/REPORT.md) : 55,689 % contre 55,714 % CUT malgré deux fois plus de clôtures.
 - [H1-1063 TOURNOIS PONDÉRÉS](experiments/20261210_s3r_exotic_recency_tournament/REPORT.md) : 55,691 % contre 55,714 % CUT, même score sur masque comparable.
