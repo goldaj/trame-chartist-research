@@ -1,0 +1,2 @@
+# VALID — synchronisation ou durée à J+1
+Aucun fit. Rejouer les décisions D1-934 au seuil prior figé et ventiler par année de prévision, pour TRAIN long et court. Comparer à TWIN, à la durée sur exactement les mêmes clôtures et compter le nombre de signes changés entre durée et modèle complet. Même cohortes et mêmes cibles, précision équilibrée avec dénominateurs propres à chaque année. Aucun choix de nouvelle règle sur ces années ; cette attribution ne constitue pas un test externe. Réserve fermée et double rejeu.
