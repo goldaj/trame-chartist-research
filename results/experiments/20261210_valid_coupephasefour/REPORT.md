@@ -1,0 +1,3 @@
+# VALID · Quatre départs en phase sur BTC
+
+Sur toutes les origines, **24 608/43 800 (56,2 %)** H+1 et **1 047/1 826 (57,3 %)** J+1 ferment avec la règle synchrone. Par rapport à deux fermetures non simultanées de même signe, **1 362** frontières horaires et **49** quotidiennes sont réellement retardées ; **8 744** et **337** sont supprimées. Les 16 384 fixtures, leur réflexion et leurs préfixes sont reproduits. Pour le fit, comparer à la frontière non simultanée sur le même masque que la règle synchrone afin de dissocier sélection des fenêtres et déplacement de la coupe. Deux exécutions identiques, aucun prix, ajustement ou réserve.
