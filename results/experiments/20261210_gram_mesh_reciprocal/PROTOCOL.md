@@ -1,0 +1,2 @@
+# GRAM · Récurrence des transitions contre réciprocité
+À même mot synthétique de neuf signes à quatre symboles, figer le graphe du premier fragment de quatre signes. Sur le second, comparer le premier chemin de retour qui réutilise des arêtes du premier et le premier qui ne réutilise que des arêtes du premier parcourues en sens inverse. Garder le graphe récent seul en témoin d’ordre (aucune contrainte supplémentaire ne doit fermer plus tôt). Énumérer tous les mots, vérifier causalité de deux contre-exemples, aucun ajustement ni source BTC.
