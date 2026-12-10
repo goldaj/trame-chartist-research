@@ -1,0 +1,3 @@
+# H1-1026 · Désaccord partiel des voix
+
+Avant fit : dix corps horaires à ±10 pb, neutralité = identité, deux voix paires et impaires formées par des cisaillements élémentaires modulo 5. Fermer au premier rang un de la différence AB−BA sur une lettre non neutre. Témoins tout rang non nul, rang deux, rang non nul sur le masque causal principal, durée et marginales. Contrôle modulo 3 purement synthétique (rang un impossible), pas de sélection de module sur les prix. Même 43 800 origines, retrait t−3 h, CUT, deux TRAIN et matrices à dimension égale, seuil historique, bootstrap par mois et double rejeu, réserve fermée.
