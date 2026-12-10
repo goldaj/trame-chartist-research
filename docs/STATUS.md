@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **293 grammaires distinctes**, **1 805 cycles et audits** (945 horaires, 860 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **293 grammaires distinctes**, **1 806 cycles et audits** (946 horaires, 860 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : FORMCUBE-OPEN](../results/experiments/20261210_s3r_exotic_formopen/REPORT.md) : 55,653 % contre 55,714 % CUT sur toutes les origines, aucun gain établi.
 - [H+1 : FORMCUBE](../results/experiments/20261210_s3r_exotic_formcube/REPORT.md) : 55,712 % contre 55,714 % CUT ; clôture rare, aucun gain établi.
 - [H+1 : BITGAIN](../results/experiments/20261210_s3r_exotic_bitgain/REPORT.md) : 55,726 % contre 55,714 % CUT ; gain non établi, même règle qu’à J+1.
 - [H+1 : ROUTESHAPE](../results/experiments/20261210_s3r_exotic_routeshape/REPORT.md) : 55,576 % contre 55,714 % CUT ; ni le hasard ni le routage par les deux derniers mots ne l’améliorent.
