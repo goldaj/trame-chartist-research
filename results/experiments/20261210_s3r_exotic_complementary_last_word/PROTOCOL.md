@@ -1,0 +1,3 @@
+# H1-1093 · Dernier triplet et son donateur
+
+Conserver exactement la frontière de H1-1092. Ajouter un contenu signé uniquement si le triplet manquant (avant fermeture) était unique, mixte et apporté par une seule voie ; signe + volume, − corps, 0 sinon. Conserver le contenu initial monocolore. Témoins ancien contenu sans donateur, présence sans identité, durée, histogrammes, contigu et comptage, donateur retardé à frontières fixes. Vérifier 3 720 occurrences de donateur unique sur les fixtures 65 536 paires, 43 800 origines, CUT/seuil figés, fin t−3 h, embargo 20 h, TRAIN 2013–16 et fenêtres alternatives. Deux replays, réserve fermée, agrégats seuls. Même famille.
