@@ -1,0 +1,2 @@
+# D1-981 · Coins des fuites
+Port à J+1 de H1-1081, même première frontière D1-980 : coins opposés versus même paroi à comptes latéraux fixes. Contrôles ablation, durée, histogramme et volume permuté à frontières fixes et libres. Recompter les types. Vérifier 24 clôtures horaires, la frontière UTC, fixtures et exclusion du futur. TRAIN 2013–16 et fenêtres alternatives définies, 1 826 origines MONITOR, TWIN. Deux rejeux, un CPU sous 60 s au calcul ; prix/cas privés, réserve fermée, port et non nouvel identifiant.
