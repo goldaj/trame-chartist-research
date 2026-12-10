@@ -1,0 +1,3 @@
+# VALID · Lettre récupérable sur BTC
+
+La troisième lettre est retrouvable avec un préfixe encore ambigu dans **10 734/43 800 origines H+1 (24,5 %)** et **449/1 826 J+1 (24,6 %)**. En enlevant le nombre de changements, on ferme 6 403 et 262 fenêtres, avec 12 620 et 527 différences de première coupe. Il s’agit du premier préfixe répondant à une condition de récupération, pas d’une mesure de prédiction. Reproductibilité sur les 6 561 mots synthétiques, fenêtres closes et contrôle UTC, double rejeu, aucune cible ni ajustement. Avant fit, garder un bras qui donne la lettre directement au décodeur sur le même masque.

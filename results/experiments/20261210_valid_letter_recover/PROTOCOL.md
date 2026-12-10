@@ -1,0 +1,2 @@
+# VALID · Qualification de la lettre récupérable
+Avant lecture : huit corps horaires, neutralité |corps| ≤10 pb, signature du banc synthétique (effectifs, premier moment, nombre de changements). Uniquement les 43 800 origines H+1 et 1 826 J+1 communes ; couvrir préfixes à partir de quatre corps, espace complet 3^n. Rapporter distinctement reconstruction d’une lettre, du mot entier et témoin sans alternance. Aucun fit ni label.
