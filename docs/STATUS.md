@@ -2,7 +2,7 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **293 grammaires distinctes**, **1 806 cycles et audits** (946 horaires, 860 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **293 grammaires distinctes**, **1 807 cycles et audits** (946 horaires, 861 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : FORMCUBE-OPEN](../results/experiments/20261210_s3r_exotic_formopen/REPORT.md) : 55,653 % contre 55,714 % CUT sur toutes les origines, aucun gain établi.
 - [H+1 : FORMCUBE](../results/experiments/20261210_s3r_exotic_formcube/REPORT.md) : 55,712 % contre 55,714 % CUT ; clôture rare, aucun gain établi.
 - [H+1 : BITGAIN](../results/experiments/20261210_s3r_exotic_bitgain/REPORT.md) : 55,726 % contre 55,714 % CUT ; gain non établi, même règle qu’à J+1.
@@ -16,6 +16,7 @@
 - [H+1 : REPAIRWITNESS-ALIAS](../results/experiments/20261210_s3r_exotic_repairwitness_alias/REPORT.md) : simplification exacte sur 100 000 cas synthétiques et 43 800 origines ; aucun nouveau score.
 - [J+1 : CRITICALPAIR](../results/experiments/20261210_s3r_d1_criticalpair/REPORT.md) : 54,402 % contre 54,521 % TWIN ; avantage non établi.
 - [J+1 : CRITICALPAIR-ALIAS](../results/experiments/20261210_s3r_d1_criticalpair_alias/REPORT.md) : deux champs déterminés par le dernier symbole ; 729 triplets vérifiés, pas de nouveau score.
+- [J+1 : WICKSHIELD-OPEN](../results/experiments/20261210_s3r_d1_wickopen/REPORT.md) : 51,612 % voisins, 53,249 % Ridge, sous 54,521 % TWIN.
 - [J+1 : WICKSHIELD](../results/experiments/20261210_s3r_d1_wickshield/REPORT.md) : 54,029 % contre 54,521 % TWIN ; 314 fermetures.
 - [J+1 : BOWFLIP](../results/experiments/20261210_s3r_d1_bowflip/REPORT.md) : 54,080 % contre 54,521 % TWIN ; 600 fermetures.
 - [J+1 : CHORDTRI](../results/experiments/20261210_s3r_d1_chordtri/REPORT.md) : 54,393 % contre 54,521 % TWIN ; 45 fermetures.
