@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **315 grammaires distinctes**, **1 855 cycles et audits** (972 horaires, 883 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **316 grammaires distinctes**, **1 856 cycles et audits** (972 horaires, 884 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : SPLICE-PROOF](../results/experiments/20261210_s3r_d1_spliceproof/REPORT.md) : 52,970 % contre 54,521 % TWIN.
 - [J+1 : NULL-BRIDGE](../results/experiments/20261210_s3r_d1_nullbridge/REPORT.md) : 55,565 % contre 56,501 % TWIN sur dates appariées.
 - [H+1 : NULL-BRIDGE](../results/experiments/20261210_s3r_exotic_nullbridge/REPORT.md) : 53,638 % contre 53,744 % CUT sur 8 488 heures appariées.
 - [VALID : DECOUPLE](../results/experiments/20261210_valid_decouple_alias/REPORT.md) : la garde marginale est algébriquement redondante pour une inversion stricte avec ajout unitaire.

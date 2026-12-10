@@ -1,0 +1,6 @@
+# D1-884 · SPLICE-PROOF : la robustesse à une coupure ne prédit pas mieux
+Sur les **1 826 dates** communes 2017–21, la première certification du signe après effacement de n’importe quelle paire horaire adjacente ferme **1 570** fenêtres. Avec le TRAIN 2013–16 (1 441 jours), le modèle donne **52,970 %** contre **54,521 %** pour TWIN, écart −1,551 point (IC par mois [−2,978 ; −0,173]). Il change 161 décisions ; Brier 0,247666 contre 0,247736. À capacité égale, effacer une heure donne 53,589 %, effacer une paire sautant une heure 53,478 %, et ne garder que les statistiques finales 53,470 %. Le TRAIN plus récent 2015–16 (711 jours) donne 51,901 % pour la règle primaire ; la seule longueur du TRAIN n’explique pas l’écart (la composition change aussi).
+
+Fixture : la coupe frugale survient au quatrième événement, la coupe par paire au cinquième ; l’événement futur et l’unité ne changent pas la fermeture. Précontrôle UTC sur trois dates et deux replays privés identiques, aucune prévision individuelle publiée. Réserve fermée, aucun gain établi.
+
+Rejouer : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=. timeout 60 python research/token_grammar/spliceproof_d1_884.py /tmp/spliceproof884`.
