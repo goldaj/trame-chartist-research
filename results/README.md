@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [BLOC-SANS-ISSUE M1](experiments/20261210_s3r_exotic_blockdead/REPORT.md) : 55,577 % contre 55,714 % CUT.
+
 - [RYTHME-PASSEPORT](experiments/20261210_s3r_exotic_rhythmpass/REPORT.md) : 55,689 % contre 55,714 % CUT.
 
 - [RYTHME-SÉPARATEUR](experiments/20261210_s3r_exotic_rhythmsep/REPORT.md) : 55,713 % contre 55,714 % CUT.

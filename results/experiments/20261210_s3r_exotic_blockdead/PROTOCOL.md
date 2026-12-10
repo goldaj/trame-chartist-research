@@ -1,0 +1,5 @@
+# H1-997 · BLOC-SANS-ISSUE M1
+
+Sur les 13 clôtures minute exactement contiguës terminées t−3 h, former 12 rendements ternaires (bande ±1 pb) en trois blocs de quatre. Couper lorsque toutes les permutations intra-bloc sont sorties du couloir ±2, mais dans des sens initiaux encore multiples. Préserver les états absorbants et le mot ouvert après chaque bloc. Témoins : dès que les deux directions sont possibles, dès que le chemin réel sort, sortie forcée en un sens, durée seule ou absence de coupe. Les champs au moment de la coupe ne contiennent que counts et somme du préfixe. Même contexte et fenêtre globale ; vérifier que la coupe robuste est invariante à un renversement dans chaque bloc. Source M1 pin et cahier d’horloge UTC ; rejeter toute minute de trou et conserver le repère sur ses origines.
+
+43 800 origines MONITOR 2017–21 ; TRAIN 2013–16 et 2015–16, embargo 20 heures, CUT et correction Ridge à demi-poids, bootstrap mensuel apparié. Deux rejeux, aucun prix ou cas publié ni accès à la réserve.
