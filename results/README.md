@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [RETOUR CENTRÉ ET REPLI](experiments/20261210_s3r_exotic_centered/REPORT.md) : 55,720 % contre 55,714 % CUT et 55,734 % pour le retour ordinaire.
+
 - [PGCD CONTRE QUATRE IMPULSIONS](experiments/20261210_s3r_exotic_eventgcd/REPORT.md) : 55,752 % contre 55,714 % CUT et 55,750 % pour la quatrième impulsion sur le même masque.
 
 - [DÉSACCORD PARTIEL DES VOIX](experiments/20261210_s3r_exotic_shear/REPORT.md) : 55,675 % contre 55,714 % CUT et 55,686 % pour le témoin au même masque.
