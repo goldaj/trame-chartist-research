@@ -1,0 +1,3 @@
+# D1-984 · Rétroactions cachées concurrentes
+
+Port jour de H1-1084 (même famille canonique). Deux automates à 4 états initiaux admissibles ; premier préfixe de sept bougies où un seul reproduit les signes du corps à partir du volume à classement médian causal, contexte 24. Aucun redécoupage rétrospectif. Comparer à durée seule, histogrammes indépendants, corps décalé d'un jour, contenu décalé au même repère. 24 clôtures horaires exactes par jour UTC, fin des observations t−2j et embargo 20j ; cible hausse à la clôture du lendemain, repère TWIN gelé et 1 826 origines MONITOR 2017–21. TRAIN 2013–16 et fenêtres alternatives 2015–16/2012–16. Deux passes exactes, invariants synthétiques et minuits. Réserve fermée ; agrégats seulement.
