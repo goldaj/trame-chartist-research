@@ -1955,3 +1955,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-880 [CHRONO-PIVOT](experiments/20261210_s3r_d1_chronopivot/REPORT.md) : 53,470 % contre 54,521 % TWIN.
 
 - D1-881 [CHRONO-SETTLE](experiments/20261210_s3r_d1_chronosettle/REPORT.md) : 53,173 % après persistance sur trois heures, contre 54,521 % TWIN.
+
+- D1-882 [DECOUPLE](experiments/20261210_s3r_d1_decouple/REPORT.md) : 54,773 % contre 56,501 % TWIN à cohortes appariées.
