@@ -1,0 +1,3 @@
+# GRAM · Rythme constant en densité, variable en forme
+
+Les six arrangements de deux 0 et deux 1 n’offrent que **deux règles** à phases initiales libres. Les rotations de `0011` donnent exactement toutes les mêmes frontières ; celles de `0101` aussi. En revanche passer d’un groupe à l’autre à densité constante change **866 / 1 024** premières frontières. `0101` coupe 996 fois, dont 474 mots sans coupe pour `0011`, et tend donc à saturer le support. Les voix complémentaires produisent 772 premières frontières différentes du duo original. Pour un essai sur marché, contrôler la densité, comparer aussi sur les fenêtres communes, et ne jamais compter les rotations comme de nouvelles grammaires. Deux rejeux, aucun marché.
