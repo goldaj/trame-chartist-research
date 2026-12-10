@@ -1,0 +1,2 @@
+# WORLD · Pente volatilité en points ou en ratios
+Avec les mêmes clôtures FRED VIXCLS/VXVCLS épinglées, sur dates communes 2017–21 comparer le sens de variation du spread en points et de la pente relative (ratio VIX/VXV, signe comparé exactement en centièmes). Qualifier taux de discordance et inversions strictes, séparer dates adjacentes et trou de calendrier ; contrôler qu’à un instant le signe d’inversion est identique pour les deux unités. Pas de jointure BTC, pas d’heure de première publication attestée, réserve fermée.
