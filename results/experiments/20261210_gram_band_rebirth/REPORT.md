@@ -1,0 +1,5 @@
+# GRAM — la bande peut disparaître et renaître loin de son ancien niveau
+
+Comparer `[0,1] [0,2] [0,1] [0,0] [0,0]` à `[0,1] [1,1] [0,1] [0,0] [0,0]`. Mêmes centres à chaque pas. Dans le premier mot la fenêtre de trois intervalles garde une intersection ; dans le second, elle passe de {1} à vide puis {0}, ce qui ferme à 5. Cinq est minimal : il faut une première intersection, un trou et une seconde intersection. Le retour à une bande superposée, même après un véritable trou, ne ferme pas la variante stricte.
+
+Sur **335 880 mots** synthétiques, le retour libre ferme 54 548 fois et le retour disjoint 48 680. Dans cette seule énumération, les 5 868 différences sont des absences de clôture et non des retards ; ce n’est pas un théorème général. L’invariance des préfixes a été vérifiée jusqu’à longueur 5 et les deux tests se reproduisent exactement. [Protocole avant test](https://github.com/goldaj/trame-chartist-research/commit/6728d311ad2c52a8cb13725e8226530de580eb9d). Pas encore un résultat de marché ; comparer à information commune et ne pas assimiler centre, haut–bas et clôture.
