@@ -140,6 +140,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [949 DOUBLE ÉQUILIBRE AU JOUR](experiments/20261210_s3r_d1_transportday/REPORT.md) : 53,792 % contre 54,521 % TWIN, sous la durée seule.
 - [948 DOUBLE ÉQUILIBRE MASSE ET TEMPS](experiments/20261210_s3r_d1_transport/REPORT.md) : 53,604 % contre 54,521 % TWIN, comme la durée seule.
 - [947 Majorité des phases](experiments/20261210_s3r_d1_xorphase/REPORT.md) : 53,776 %, sous TWIN.
 - [946 Trois voix incohérentes](experiments/20261210_s3r_d1_xorvoices/REPORT.md) : 53,886 %, pas de gain.
