@@ -1896,6 +1896,7 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 
 - H1-948 [PERSPECTRUM-GUARD](experiments/20261210_s3r_exotic_perguard/REPORT.md) : 55,723 % contre 55,714 % CUT ; préfixes à couverture complète.
 
+- H1-963 [MEDIANT-SANDWICH](experiments/20261210_s3r_exotic_mediantsand/REPORT.md) : 55,691 % contre 55,714 % CUT.
 - H1-962 [LOOP-CARRY](experiments/20261210_s3r_exotic_loopcarry/REPORT.md) : 55,695 % contre 55,714 % CUT.
 - H1-961 [LOOP-ERASE](experiments/20261210_s3r_exotic_looperase/REPORT.md) : 55,667 % contre 55,714 % CUT.
 - H1-960 [HALL-OPEN](experiments/20261210_s3r_exotic_hallopen/REPORT.md) : 55,698 % contre 55,714 % CUT.
