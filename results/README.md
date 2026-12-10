@@ -1895,3 +1895,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - H1-947 [FORMCUBE-STOP](experiments/20261210_s3r_exotic_formstop/REPORT.md) : 55,719 % contre 55,714 % CUT ; 7 397 émissions continues.
 
 - H1-948 [PERSPECTRUM-GUARD](experiments/20261210_s3r_exotic_perguard/REPORT.md) : 55,723 % contre 55,714 % CUT ; préfixes à couverture complète.
+
+- H1-949 [PHASECANCEL multi-échelle](experiments/20261210_s3r_exotic_phasescale/REPORT.md) : 55,646 % contre 55,714 % CUT pour la fusion.
