@@ -1,0 +1,3 @@
+# GRAM · Décomposition des flux de tournoi pondéré
+
+Comparer le flux net linéaire et quadratique sur les trois arêtes adjacentes d’un mot ternaire. Vérifier la réapparition exacte des trois flux à partir d’une seule arête et des divergences (télescopage des poids). Pour la pondération linéaire, vérifier que les divergences dépendent seulement des effectifs du mot et des extrémités. Pour la pondération quadratique, chercher une collision qui conserve ces effectifs et bords, le flux linéaire et la première arête quadratique mais change une autre arête. Énumérer tous les mots de longueur 2 à 10. Aucun fit ni prix.
