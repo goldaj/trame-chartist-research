@@ -41,6 +41,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [909 BLOC-SANS-ISSUE M1](experiments/20261210_s3r_d1_blockdead/REPORT.md) : 54,129 % contre 54,521 % TWIN.
 - [908 RYTHME-PASSEPORT](experiments/20261210_s3r_d1_rhythmpass/REPORT.md) : 52,758 % contre 54,521 % TWIN.
 - [907 RYTHME-SÉPARATEUR](experiments/20261210_s3r_d1_rhythmsep/REPORT.md) : 52,952 % contre 54,521 % TWIN.
 - [906 TRANSFERT BARRIÈRES](experiments/20261210_s3r_d1_crossvenuebarrier/REPORT.md) : 54,797 % contre 56,381 % TWIN en dates communes.
