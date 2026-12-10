@@ -1,0 +1,2 @@
+# VALID · SYNCHRO-DIRIGÉE
+Avant calcul : sept corps horaires clôturés, seuil 30 pb. Augmentation faible = 0, baisse faible = 1, augmentation forte = 2, baisse forte = 3, corps nul = identité. Seuil fort inclusif. Comparer les premières coupes unilatérales directe, inverse et bilatérale, et tester la coupure de longueur 2 séparément. Réutiliser les origines H1 et D1 exploratoires et leurs marges habituelles ; aucun fit ni lecture 2022–26.
