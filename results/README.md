@@ -166,6 +166,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [973 ORDRE DES DONATEURS](experiments/20261210_s3r_d1_consensusorder/REPORT.md) : 53,537 % contre 54,521 % TWIN, même découpage.
 - [972 CONSENSUS ABSENT](experiments/20261210_s3r_d1_consensusghost/REPORT.md) : 87 clôtures ; 53,351 % contre 54,521 % TWIN.
 - [971 CONFLIT SUR QUATRE RANGS](experiments/20261210_s3r_d1_loss_split_4/REPORT.md) : 143 clôtures et 53,707 % contre 54,521 % TWIN.
 - [970 CONFLIT DE NORMES](experiments/20261210_s3r_d1_loss_split/REPORT.md) : 11 coupes strictes ; 53,546 % contre 54,521 % TWIN.
