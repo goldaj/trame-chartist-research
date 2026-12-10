@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **387 grammaires distinctes**, **2 070 cycles et audits** (1085 horaires, 985 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **388 grammaires distinctes**, **2 071 cycles et audits** (1086 horaires, 985 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : JEU NORMAL VERSUS MISÈRE](../results/experiments/20261210_s3r_exotic_normal_misere/REPORT.md) : 4 739 clôtures ; 55,676 % contre 55,714 % CUT et 55,691 % pour la durée seule.
 - [J+1 : RÉTROACTIONS À UNE ERREUR](../results/experiments/20261210_s3r_d1_feedback_one_error/REPORT.md) : 1 505 clôtures ; 53,664 % contre 54,521 % TWIN, identique à la durée seule.
 - [H+1 : RÉTROACTIONS À UNE ERREUR](../results/experiments/20261210_s3r_exotic_feedback_one_error/REPORT.md) : 36 569 clôtures ; 55,720 % contre 55,714 % CUT et 55,736 % avec la durée seule.
 - [J+1 : RÉTROACTIONS CACHÉES](../results/experiments/20261210_s3r_d1_hidden_feedback/REPORT.md) : 1 190 clôtures ; 53,173 % contre 54,521 % TWIN et 53,444 % durée seule.
