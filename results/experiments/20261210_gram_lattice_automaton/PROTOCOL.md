@@ -1,0 +1,2 @@
+# GRAM · Automate exact de LATTICEGATE
+Pour les couples entiers dans [-2,2]², réduire l'historique à l'état de rang modulo chaque premier possible dans les déterminants non nuls. Énumérer tous les états accessibles sur l'alphabet de 25 couples, puis construire l'automate quotient par raffinement exact. Mesurer le nombre d'états et l'indispensabilité de chaque premier ; vérifier l'équivalence avec le détecteur par PGCD sur tous les triplets et 1 024 mots à longueur huit. État de fermeture absorbant, aucune donnée de marché ni fit.
