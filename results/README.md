@@ -1847,6 +1847,7 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - GRAM [Réduction de PHASECONSENSUS](experiments/20261210_gram_phase_state/REPORT.md) : décision de coupe exacte à cinq signes binaires après amorçage ; les plats peuvent conserver une ambiguïté au-delà de tout suffixe borné. Aucun score marché.
 - GRAM [PHASECONSENSUS](experiments/20261210_gram_phaseconsensus/REPORT.md) : coupe à la résolution de l’ambiguïté d’un parseur ; 4 082/4 096 suites synthétiques ferment. Pas d’essai marché.
 - VALID [Sensibilité d’AFFINEBREAKH](experiments/20261210_valid_affine_blocks/REPORT.md) : l’écart à CUT change de signe sans 2017 ; quatre intervalles incluent zéro. Audit parallèle, pas de nouveau numéro H1.
+- VALID [Décodeur Fourier d’AFFINEBREAKH](experiments/20261210_valid_affine_fourier/REPORT.md) : plus de dimensions et deux longueurs TRAIN, 55,720 % principal contre 55,726 % Ridge. Aucun gain robuste.
 - D1-850 [CRITICALPAIR](experiments/20261210_s3r_d1_criticalpair/REPORT.md) : 54,402 % contre 54,521 % TWIN ; deux annulations incompatibles ne prédisent pas mieux.
 - D1-851 [CRITICALPAIR-ALIAS](experiments/20261210_s3r_d1_criticalpair_alias/REPORT.md) : même frontière sur 729 triplets et 326 fermetures H1/H2 ; aucun fit ni nouvelle grammaire.
 - D1-852 [VOLUMEVETO](experiments/20261210_s3r_d1_volumeveto/REPORT.md) : 54,334 % contre 54,521 % TWIN ; la robustesse au retrait ne confirme pas de gain.
