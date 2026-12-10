@@ -1,0 +1,3 @@
+# WORLD · Horloge de rareté et devise
+
+Avant calcul : conserver l'algorithme de frontière H1-1020, mais utiliser dix variations clôture-à-clôture (±10 pb log) calculables pour toutes les trois paires, y compris le cours synthétique. Sur les mêmes onze clôtures d'une même place, contrôler ETH/BTC direct contre ETH/USDT − BTC/USDT en log, ETH/USDT direct, et BTC/USDT (sans assimilation à ETH). Distinguer déplacements, créations/disparitions et proportion de lettres différentes. Clôtures et empreintes des archives déjà qualifiées H1-864 ; aucun remplissage, aucune cible ou prévision, 2021 seulement.

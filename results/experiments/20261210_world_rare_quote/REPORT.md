@@ -1,0 +1,5 @@
+# WORLD · Horloge de rareté et devise
+
+Sur 5 782 fenêtres communes Binance de 2021, l’ETH/BTC coté coupe 1 735 fois avec la règle mémoire–rareté. Le cours synthétique ETH/USDT divisé par BTC/USDT est proche mais non interchangeable : **474 fenêtres (8,2 %) changent**, dont 44 déplacements, 231 suppressions et 199 ajouts. Prendre directement l’ETH en USDT change 2 505 fenêtres (43,3 %) ; BTC/USDT seul en change 2 713 (46,9 %). Les lettres ne changent que 1 360 fois sur 57 820 comparaisons entre l’ETH/BTC direct et synthétique : l’effet s’accumule dans le découpage.
+
+Ce contrôle sépare effet du dénominateur, alias de la construction synthétique et repère BTC ; il n’isole pas un effet directionnel. Même onze clôtures vérifiées, aucun remplissage, seuil de corps adapté à dix variations entre clôtures pour obtenir l'équivalent constructible. Les taux décrivent le découpage du jeton, pas l’arbitrage. Deux exécutions identiques, aucun cours brut ni cible BTC. Rejouer : `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/trame_parallel/world_rare_quote.py`.
