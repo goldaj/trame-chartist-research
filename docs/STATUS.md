@@ -2,12 +2,13 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **364 grammaires distinctes**, **1 976 cycles et audits** (1038 horaires, 938 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **365 grammaires distinctes**, **1 977 cycles et audits** (1039 horaires, 938 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : RÉCURRENCES SANS ORIGINE](../results/experiments/20261210_s3r_exotic_recurrence_origin/REPORT.md) : 55,709 % contre 55,714 % CUT et 55,703 % au code unique.
 - [H+1 : SANS PULSATION COMMUNE](../results/experiments/20261210_s3r_exotic_nobeat/REPORT.md) : aucune coupe stricte sur 43 800 origines ; le témoin PGCD simple donne 55,752 % sans gain confirmé.
 - [H+1 : PGCD CONTRE QUATRE IMPULSIONS](../results/experiments/20261210_s3r_exotic_eventgcd/REPORT.md) : 55,752 % contre 55,714 % CUT et 55,750 % pour la quatrième impulsion sur le même masque.
 - [H+1 : RETOUR CENTRÉ ET REPLI](../results/experiments/20261210_s3r_exotic_centered/REPORT.md) : 55,720 % contre 55,714 % CUT et 55,734 % pour le retour ordinaire.
 - [H+1 : DEUX TRAVERSÉES DU MÊME PIVOT](../results/experiments/20261210_s3r_exotic_pairedpivot/REPORT.md) : 55,700 % contre 55,714 % CUT et 55,712 % avec deux pivots libres.
+- [H+1 : RETOUR HORS DE L’ANCIENNE BANDE](../results/experiments/20261210_s3r_exotic_bandrebirth/REPORT.md) : 55,577 % contre 55,714 % CUT et 55,575 % pour le retour libre apparié.
 - [J+1 : QUORUM HÉRITÉ DU MOT PRÉCÉDENT](../results/experiments/20261210_s3r_d1_borrowed/REPORT.md) : 54,461 % contre 54,521 % pour TWIN, et 54,698 % pour le quorum souple.
 - [H+1 : QUORUM HÉRITÉ DU MOT PRÉCÉDENT](../results/experiments/20261210_s3r_exotic_borrowed/REPORT.md) : 55,689 % contre 55,714 % CUT et 55,691 % pour le quorum souple sur le même masque.
 - [J+1 : CYCLE DES ARÊTES IMPAIRES](../results/experiments/20261210_s3r_d1_cycleparity/REPORT.md) : 54,054 % contre 54,521 % pour TWIN, et 54,656 % pour le premier retour simple.
