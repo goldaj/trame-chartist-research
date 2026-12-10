@@ -2,12 +2,13 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **365 grammaires distinctes**, **1 978 cycles et audits** (1039 horaires, 939 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **365 grammaires distinctes**, **1 979 cycles et audits** (1040 horaires, 939 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : RÉCURRENCES SANS ORIGINE](../results/experiments/20261210_s3r_exotic_recurrence_origin/REPORT.md) : 55,709 % contre 55,714 % CUT et 55,703 % au code unique.
 - [H+1 : SANS PULSATION COMMUNE](../results/experiments/20261210_s3r_exotic_nobeat/REPORT.md) : aucune coupe stricte sur 43 800 origines ; le témoin PGCD simple donne 55,752 % sans gain confirmé.
 - [H+1 : PGCD CONTRE QUATRE IMPULSIONS](../results/experiments/20261210_s3r_exotic_eventgcd/REPORT.md) : 55,752 % contre 55,714 % CUT et 55,750 % pour la quatrième impulsion sur le même masque.
 - [H+1 : RETOUR CENTRÉ ET REPLI](../results/experiments/20261210_s3r_exotic_centered/REPORT.md) : 55,720 % contre 55,714 % CUT et 55,734 % pour le retour ordinaire.
 - [H+1 : DEUX TRAVERSÉES DU MÊME PIVOT](../results/experiments/20261210_s3r_exotic_pairedpivot/REPORT.md) : 55,700 % contre 55,714 % CUT et 55,712 % avec deux pivots libres.
+- [H+1 : ARBRES AU MÊME QUORUM](../results/experiments/20261210_s3r_exotic_quorumtree/REPORT.md) : 55,685 % contre 55,714 % CUT et 55,689 % Ridge, probabilités identiques au témoin sans coupe.
 - [J+1 : RETOUR HORS DE L’ANCIENNE BANDE](../results/experiments/20261210_s3r_d1_bandrebirth/REPORT.md) : 54,402 % contre 54,521 % pour TWIN, exactement le score du retour libre.
 - [H+1 : RETOUR HORS DE L’ANCIENNE BANDE](../results/experiments/20261210_s3r_exotic_bandrebirth/REPORT.md) : 55,577 % contre 55,714 % CUT et 55,575 % pour le retour libre apparié.
 - [J+1 : QUORUM HÉRITÉ DU MOT PRÉCÉDENT](../results/experiments/20261210_s3r_d1_borrowed/REPORT.md) : 54,461 % contre 54,521 % pour TWIN, et 54,698 % pour le quorum souple.
