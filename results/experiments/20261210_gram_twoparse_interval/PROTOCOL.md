@@ -1,0 +1,4 @@
+# GRAM · Compacter les états ouverts TWOPARSE sans perte
+Pour une trajectoire strictement positive interne, remplacer l'ensemble des hauteurs atteignables par deux extrémités, en gardant un état vide absorbant. Examiner alphabets ternaires exhaustifs à 8 lettres et 1 024 extensions à 12 lettres (graine 20261210). Comparer au vecteur d'états du code D1-866 sur chaque préfixe et orientation, compter taux d'intervalles vides ou unitaires. Chercher une collision du dernier état parmi les préfixes à historiques différents pour savoir ce qu'on perd si l'on retire les statistiques d'âge. Aucun historique de marché, ni fit.
+
+Correction du diagnostic de collision : comparer également les états finaux avec une orientation éteinte. Conditionner la comparaison à deux orientations encore vivantes impose que les deux l'étaient à tous les préfixes, l'état vide étant absorbant. Ne pas modifier le test d'équivalence de l'encodeur.

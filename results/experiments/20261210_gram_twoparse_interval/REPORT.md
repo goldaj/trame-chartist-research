@@ -1,0 +1,6 @@
+# GRAM · Les états ouverts TWOPARSE tiennent dans deux intervalles
+Une lettre imposée translate l’ensemble des hauteurs d’une unité ; une lettre libre unit l’ensemble et ses deux translatés. Après suppression des hauteurs non positives, un intervalle entier reste un intervalle entier ou devient vide. L’état vide est absorbant. Ainsi, pour chaque orientation, deux bornes (ou le vide) remplacent le vecteur entier sans perdre d’information sur le **présent**. Le minimum, le nombre de hauteurs, le maximum et leur présence ne sont donc pas quatre champs indépendants.
+
+Vérifié contre D1-866 sur **129 552** états de préfixe et orientation, provenant de 6 561 mots de longueur 8 (exhaustif) et 1 024 mots à 12. Le résumé terminal perd en revanche l’histoire : huit baisses, ou une lettre libre puis sept baisses, terminent tous deux à hauteur 8 côté baisse, côté hausse éteint ; seul le second a admis les deux côtés au premier préfixe. Si les deux restent vivants à la fin, ils l'étaient nécessairement à tous les préfixes.
+
+Conséquence : un parseur peut stocker les deux intervalles et, si nécessaire, un compteur séparé de survie conjointe. Ni prédiction de cours, ni nouvelle grammaire comptée. Rejouer avec `PYTHONPATH=. python research/trame_parallel/gram_twoparse_interval.py`.
