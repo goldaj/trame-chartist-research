@@ -138,6 +138,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [947 Majorité des phases](experiments/20261210_s3r_d1_xorphase/REPORT.md) : 53,776 %, sous TWIN.
 - [946 Trois voix incohérentes](experiments/20261210_s3r_d1_xorvoices/REPORT.md) : 53,886 %, pas de gain.
 - [945 15 SEUILS UNIFORMES](experiments/20261210_s3r_d1_rationalgrid/REPORT.md) : 54,826 %, sans confirmation.
 - [944 BIFURCATION RATIONNELLE](experiments/20261210_s3r_d1_rational/REPORT.md) : 54,910 % contre 54,521 % TWIN, sans confirmation.
