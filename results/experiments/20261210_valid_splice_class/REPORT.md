@@ -1,0 +1,4 @@
+# VALID · SPLICE-PROOF détériore surtout les prévisions de baisse
+Sur 843 baisses, le bras par paire adjacente corrige 21 erreurs TWIN mais en ajoute 42 : rappel −2,49 points. Sur 983 hausses, 46 corrections et 52 erreurs ajoutées : −0,61 point. La précision brute baisse elle aussi (54,22 % à 52,74 %), même si le Brier publié diminue légèrement.
+
+Contre le témoin sans la coupe mais avec les mêmes statistiques finales, l’ajout de la frontière gagne trois hausses et perd onze baisses, soit −0,50 point de précision équilibrée. Le retrait d’une seule heure gagne cinq hausses par rapport à TWIN mais perd vingt baisses. Ce sont des comparaisons de décisions appariées, pas des preuves d’un régime baissier durable ni une invitation à changer le seuil. Scores complets reproduits et deux replays privés identiques, aucun ajustement ni accès à la réserve.

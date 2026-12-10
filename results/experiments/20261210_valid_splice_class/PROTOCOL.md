@@ -1,0 +1,2 @@
+# VALID · Attribuer la perte SPLICE-PROOF aux deux classes
+Reprendre les seules probabilités gelées D1-884, seuil strict TWIN, mêmes 1 826 dates (vérifier le score d’origine), comparer par classe les décisions corrigées et cassées. Comparer à TWIN et au modèle à mêmes statistiques finales sans frontière pour isoler l’effet incrémental. Montrer aussi précision brute et fréquence de hausses prédites, sans les confondre avec l’objectif. Aucun refit ni sélection ; publier seulement agrégats, deux replays.
