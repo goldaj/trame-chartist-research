@@ -2,7 +2,7 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **371 grammaires distinctes**, **2003 cycles et audits** (1052 horaires, 951 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **371 grammaires distinctes**, **2 003 cycles et audits** (1052 horaires, 951 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : RÉCURRENCES SANS ORIGINE](../results/experiments/20261210_s3r_exotic_recurrence_origin/REPORT.md) : 55,709 % contre 55,714 % CUT et 55,703 % au code unique.
 - [H+1 : SANS PULSATION COMMUNE](../results/experiments/20261210_s3r_exotic_nobeat/REPORT.md) : aucune coupe stricte sur 43 800 origines ; le témoin PGCD simple donne 55,752 % sans gain confirmé.
 - [H+1 : PGCD CONTRE QUATRE IMPULSIONS](../results/experiments/20261210_s3r_exotic_eventgcd/REPORT.md) : 55,752 % contre 55,714 % CUT et 55,750 % pour la quatrième impulsion sur le même masque.
