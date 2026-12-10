@@ -1,0 +1,5 @@
+# H1-1063 · Tournoi global contre tournoi local pondéré
+
+La pondération rend la transitivité locale possible. Couplée au cycle des paires globales, elle ferme **114 fenêtres sur 43 800 origines** (0,26 %). Le cycle global seul en ferme 1 693 ; donner plus de poids au début du mot en ferme 110. **55,691 % contre 55,714 % CUT, même score sur masque comparable.** Delta contre CUT −0,023 point, IC95 % par blocs mensuels [−0,077 ; +0,030]. Sans cycle global, le témoin local atteint 55,716 % et ferme 26 078 cas ; l’écart au repère n’est pas établi. Le signal mixte est trop rare et n’aide pas dans ce pilote.
+
+[Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/tourn_h1_1063.py) · [Métriques](metrics.json) · [Réfutation du tournoi brut](../20261210_gram_pair_tournament/REPORT.md). Deux exécutions identiques, cas privés, réserve fermée. Commande : `PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/tourn_h1_1063.py experiments-local/tourn_h1_1063/a`.
