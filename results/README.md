@@ -8,6 +8,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [858 CHORDTRI](experiments/20261210_s3r_d1_chordtri/REPORT.md) : 54,393 % contre 54,521 % TWIN ; 45 fermetures par triangle de croisements.
 - [01 COMPASS-D1](experiments/20261206_s3r_d1_compass/REPORT.md) : 53,52 % sur 1 826 clôtures cibles 2017–21, pas de 70 % atteint. Programme quotidien distinct des résultats H1.
 - [02 QUARTER](experiments/20261206_s3r_d1_quarter/REPORT.md) : 53,43 % ; quatre retours frugaux à 53,53 %, aucun gain établi.
 - [03 WEAVE](experiments/20261206_s3r_d1_weave/REPORT.md) : 53,64 % contre 53,70 % pour le témoin de phase; aucun gain établi.

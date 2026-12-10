@@ -1,0 +1,496 @@
+{
+  "counts": {
+    "ablated": 45,
+    "fixed": 1826,
+    "full": 45,
+    "permuted": 42
+  },
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "ee8dff63828e3560c1c668059b4a9f8afc2216478c8d1eb6216c56cc25f4738d",
+  "matched": {
+    "n": 1826,
+    "paired_month": {
+      "cross-ablated_long": {
+        "ci95": [
+          -0.007147652935168641,
+          0.0032099408175828444
+        ],
+        "delta": -0.001779359430604921,
+        "lower_corrected": -0.008683187998033191
+      },
+      "cross-ablated_short": {
+        "ci95": [
+          -0.006427825113091456,
+          0.003684544294884814
+        ],
+        "delta": -0.0012707124316222451,
+        "lower_corrected": -0.008253549186237814
+      },
+      "cross-base": {
+        "ci95": [
+          -0.006427825113091456,
+          0.003684544294884814
+        ],
+        "delta": -0.0012707124316222451,
+        "lower_corrected": -0.008253549186237814
+      },
+      "cross-fixed_long": {
+        "ci95": [
+          -0.0011952861388788982,
+          0.03126283985661029
+        ],
+        "delta": 0.014916088329598454,
+        "lower_corrected": -0.00712638680347696
+      },
+      "cross-fixed_short": {
+        "ci95": [
+          -0.001835444552718457,
+          0.04224658487700525
+        ],
+        "delta": 0.02025235648974444,
+        "lower_corrected": -0.010864512711653816
+      },
+      "cross-full_short": {
+        "ci95": [
+          -0.006427825113091456,
+          0.003684544294884814
+        ],
+        "delta": -0.0012707124316222451,
+        "lower_corrected": -0.008253549186237814
+      },
+      "cross-permuted_long": {
+        "ci95": [
+          -0.006427825113091456,
+          0.003684544294884814
+        ],
+        "delta": -0.0012707124316222451,
+        "lower_corrected": -0.008253549186237814
+      },
+      "cross-permuted_short": {
+        "ci95": [
+          -0.006427825113091456,
+          0.003684544294884814
+        ],
+        "delta": -0.0012707124316222451,
+        "lower_corrected": -0.008253549186237814
+      }
+    },
+    "scores": {
+      "ablated_long": {
+        "ba": 0.5457142719228063,
+        "brier": 0.2477399211733934,
+        "changed_vs_reference": 3
+      },
+      "ablated_short": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5439349124922014,
+        "brier": 0.2479639108950821,
+        "changed_vs_reference": 18
+      },
+      "fixed_long": {
+        "ba": 0.5290188241626029,
+        "brier": 0.2478062945386914,
+        "changed_vs_reference": 205
+      },
+      "fixed_short": {
+        "ba": 0.523682556002457,
+        "brier": 0.2480278078556562,
+        "changed_vs_reference": 445
+      },
+      "full_short": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "permuted_long": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "permuted_short": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      }
+    }
+  },
+  "mean_close_hours": {
+    "ablated": 16.177777777777777,
+    "fixed": 12.0,
+    "full": 16.177777777777777,
+    "permuted": 15.38095238095238
+  },
+  "n_long": 1441,
+  "n_shared": 45,
+  "n_short": 711,
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-ablated_long": {
+        "ci95": [
+          -0.007147652935168641,
+          0.0032099408175828444
+        ],
+        "delta": -0.001779359430604921,
+        "lower_corrected": -0.008683187998033191
+      },
+      "cross-ablated_short": {
+        "ci95": [
+          -0.006427825113091456,
+          0.003684544294884814
+        ],
+        "delta": -0.0012707124316222451,
+        "lower_corrected": -0.008253549186237814
+      },
+      "cross-base": {
+        "ci95": [
+          -0.006427825113091456,
+          0.003684544294884814
+        ],
+        "delta": -0.0012707124316222451,
+        "lower_corrected": -0.008253549186237814
+      },
+      "cross-fixed_long": {
+        "ci95": [
+          -0.0011952861388788982,
+          0.03126283985661029
+        ],
+        "delta": 0.014916088329598454,
+        "lower_corrected": -0.00712638680347696
+      },
+      "cross-fixed_short": {
+        "ci95": [
+          -0.001835444552718457,
+          0.04224658487700525
+        ],
+        "delta": 0.02025235648974444,
+        "lower_corrected": -0.010864512711653816
+      },
+      "cross-full_short": {
+        "ci95": [
+          -0.006427825113091456,
+          0.003684544294884814
+        ],
+        "delta": -0.0012707124316222451,
+        "lower_corrected": -0.008253549186237814
+      },
+      "cross-permuted_long": {
+        "ci95": [
+          -0.006427825113091456,
+          0.003684544294884814
+        ],
+        "delta": -0.0012707124316222451,
+        "lower_corrected": -0.008253549186237814
+      },
+      "cross-permuted_short": {
+        "ci95": [
+          -0.006427825113091456,
+          0.003684544294884814
+        ],
+        "delta": -0.0012707124316222451,
+        "lower_corrected": -0.008253549186237814
+      }
+    },
+    "scores": {
+      "ablated_long": {
+        "ba": 0.5457142719228063,
+        "brier": 0.2477399211733934,
+        "changed_vs_reference": 3
+      },
+      "ablated_short": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5439349124922014,
+        "brier": 0.2479639108950821,
+        "changed_vs_reference": 18
+      },
+      "fixed_long": {
+        "ba": 0.5290188241626029,
+        "brier": 0.2478062945386914,
+        "changed_vs_reference": 205
+      },
+      "fixed_short": {
+        "ba": 0.523682556002457,
+        "brier": 0.2480278078556562,
+        "changed_vs_reference": 445
+      },
+      "full_short": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "permuted_long": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "permuted_short": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      }
+    }
+  },
+  "primary_closed": {
+    "n": 45,
+    "paired_month": {
+      "cross-ablated_long": {
+        "ci95": [
+          -0.27499999999999997,
+          0.15937280701754375
+        ],
+        "delta": -0.06818181818181823,
+        "lower_corrected": -0.3333333333333333
+      },
+      "cross-ablated_short": {
+        "ci95": [
+          -0.24791861188920009,
+          0.17885609527771995
+        ],
+        "delta": -0.04644268774703564,
+        "lower_corrected": -0.3157731681034483
+      },
+      "cross-base": {
+        "ci95": [
+          -0.24791861188920009,
+          0.17885609527771995
+        ],
+        "delta": -0.04644268774703564,
+        "lower_corrected": -0.3157731681034483
+      },
+      "cross-fixed_long": {
+        "ci95": [
+          -0.2569750816993464,
+          0.1542458542601563
+        ],
+        "delta": -0.06719367588932812,
+        "lower_corrected": -0.3320060483870967
+      },
+      "cross-fixed_short": {
+        "ci95": [
+          -0.31818181818181823,
+          0.14256128834933152
+        ],
+        "delta": -0.09090909090909094,
+        "lower_corrected": -0.3769580250578492
+      },
+      "cross-full_short": {
+        "ci95": [
+          -0.24791861188920009,
+          0.17885609527771995
+        ],
+        "delta": -0.04644268774703564,
+        "lower_corrected": -0.3157731681034483
+      },
+      "cross-permuted_long": {
+        "ci95": [
+          -0.24791861188920009,
+          0.17885609527771995
+        ],
+        "delta": -0.04644268774703564,
+        "lower_corrected": -0.3157731681034483
+      },
+      "cross-permuted_short": {
+        "ci95": [
+          -0.24791861188920009,
+          0.17885609527771995
+        ],
+        "delta": -0.04644268774703564,
+        "lower_corrected": -0.3157731681034483
+      }
+    },
+    "scores": {
+      "ablated_long": {
+        "ba": 0.5345849802371542,
+        "brier": 0.24809198646116357,
+        "changed_vs_reference": 3
+      },
+      "ablated_short": {
+        "ba": 0.5128458498023716,
+        "brier": 0.24792586429728106,
+        "changed_vs_reference": 0
+      },
+      "base": {
+        "ba": 0.5128458498023716,
+        "brier": 0.24792586429728106,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.46640316205533594,
+        "brier": 0.25718099161235414,
+        "changed_vs_reference": 18
+      },
+      "fixed_long": {
+        "ba": 0.5335968379446641,
+        "brier": 0.24770722349206617,
+        "changed_vs_reference": 5
+      },
+      "fixed_short": {
+        "ba": 0.5573122529644269,
+        "brier": 0.24872364663240137,
+        "changed_vs_reference": 12
+      },
+      "full_short": {
+        "ba": 0.5128458498023716,
+        "brier": 0.24792586429728106,
+        "changed_vs_reference": 0
+      },
+      "permuted_long": {
+        "ba": 0.5128458498023716,
+        "brier": 0.24792586429728106,
+        "changed_vs_reference": 0
+      },
+      "permuted_short": {
+        "ba": 0.5128458498023716,
+        "brier": 0.24792586429728106,
+        "changed_vs_reference": 0
+      }
+    }
+  },
+  "protocol": "fea6c818272e602129081314fb717433b159dccc",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "shared_closed": {
+    "n": 45,
+    "paired_month": {
+      "cross-ablated_long": {
+        "ci95": [
+          -0.27499999999999997,
+          0.15937280701754375
+        ],
+        "delta": -0.06818181818181823,
+        "lower_corrected": -0.3333333333333333
+      },
+      "cross-ablated_short": {
+        "ci95": [
+          -0.24791861188920009,
+          0.17885609527771995
+        ],
+        "delta": -0.04644268774703564,
+        "lower_corrected": -0.3157731681034483
+      },
+      "cross-base": {
+        "ci95": [
+          -0.24791861188920009,
+          0.17885609527771995
+        ],
+        "delta": -0.04644268774703564,
+        "lower_corrected": -0.3157731681034483
+      },
+      "cross-fixed_long": {
+        "ci95": [
+          -0.2569750816993464,
+          0.1542458542601563
+        ],
+        "delta": -0.06719367588932812,
+        "lower_corrected": -0.3320060483870967
+      },
+      "cross-fixed_short": {
+        "ci95": [
+          -0.31818181818181823,
+          0.14256128834933152
+        ],
+        "delta": -0.09090909090909094,
+        "lower_corrected": -0.3769580250578492
+      },
+      "cross-full_short": {
+        "ci95": [
+          -0.24791861188920009,
+          0.17885609527771995
+        ],
+        "delta": -0.04644268774703564,
+        "lower_corrected": -0.3157731681034483
+      },
+      "cross-permuted_long": {
+        "ci95": [
+          -0.24791861188920009,
+          0.17885609527771995
+        ],
+        "delta": -0.04644268774703564,
+        "lower_corrected": -0.3157731681034483
+      },
+      "cross-permuted_short": {
+        "ci95": [
+          -0.24791861188920009,
+          0.17885609527771995
+        ],
+        "delta": -0.04644268774703564,
+        "lower_corrected": -0.3157731681034483
+      }
+    },
+    "scores": {
+      "ablated_long": {
+        "ba": 0.5345849802371542,
+        "brier": 0.24809198646116357,
+        "changed_vs_reference": 3
+      },
+      "ablated_short": {
+        "ba": 0.5128458498023716,
+        "brier": 0.24792586429728106,
+        "changed_vs_reference": 0
+      },
+      "base": {
+        "ba": 0.5128458498023716,
+        "brier": 0.24792586429728106,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.46640316205533594,
+        "brier": 0.25718099161235414,
+        "changed_vs_reference": 18
+      },
+      "fixed_long": {
+        "ba": 0.5335968379446641,
+        "brier": 0.24770722349206617,
+        "changed_vs_reference": 5
+      },
+      "fixed_short": {
+        "ba": 0.5573122529644269,
+        "brier": 0.24872364663240137,
+        "changed_vs_reference": 12
+      },
+      "full_short": {
+        "ba": 0.5128458498023716,
+        "brier": 0.24792586429728106,
+        "changed_vs_reference": 0
+      },
+      "permuted_long": {
+        "ba": 0.5128458498023716,
+        "brier": 0.24792586429728106,
+        "changed_vs_reference": 0
+      },
+      "permuted_short": {
+        "ba": 0.5128458498023716,
+        "brier": 0.24792586429728106,
+        "changed_vs_reference": 0
+      }
+    }
+  },
+  "train_emissions": {
+    "ablated_long": 42,
+    "ablated_short": 17,
+    "fixed_long": 1441,
+    "fixed_short": 711,
+    "full_long": 42,
+    "full_short": 17,
+    "permuted_long": 30,
+    "permuted_short": 18
+  }
+}

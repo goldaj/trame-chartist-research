@@ -1,4 +1,4 @@
-# Registre · 289 grammaires distinctes vérifiées au sens retenu
+# Registre · 290 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -373,3 +373,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - H1-942 [RETURNDUST](../../results/experiments/20261210_s3r_exotic_returndust/REPORT.md) · Ferme au troisième retour d’une marche entière si ses excursions ne font pas toutes la même taille.
 - H1-943 [ROUTESHAPE](../../results/experiments/20261210_s3r_exotic_routeshape/REPORT.md) · Les deux derniers mots vrais sélectionnent la prochaine frontière de répétition ou de rupture dans le flux causal.
 - D1-857 [BITGAIN](../../results/experiments/20261210_s3r_d1_bitgain/REPORT.md) · Ferme lorsqu'un codeur préquentiel Markov économise deux bits sur les fréquences marginales.
+- D1-858 [CHORDTRI](../../results/experiments/20261210_s3r_d1_chordtri/REPORT.md) · Ferme lorsque trois cordes de récurrences se croisent deux à deux dans la fenêtre causale.
