@@ -1,0 +1,2 @@
+# H1-1017 · Duo à densité constante
+Avant fit : mêmes alphabet, pauses, fenêtres de dix heures, cibles et référence que H1-1016. Remplacer la voix 0011 par 0101, même proportion de chaque symbole. Comparer à l’original, à 0101 sur le masque commun, à 0011 sur ce même masque, à la durée et aux marginales. Contrôler les rotations et reconstituer le bras historique. Même budget, bootstrap par mois et deux rejeux, réserve fermée.

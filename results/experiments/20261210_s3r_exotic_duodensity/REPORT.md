@@ -1,0 +1,3 @@
+# H1-1017 · Duo à densité constante
+
+Le rythme alterné coupe **39 214/43 800 origines (89,5 %)** contre 19 894 pour l’original, toutes incluses. Il donne **55,695 %** contre **55,714 %** CUT (−0,019 point, IC mensuel apparié [−0,125 ; +0,090]). Sur le masque commun, la variante donne 55,684 % contre 55,688 % avec la table originale. Augmenter la couverture par un autre rythme à densité égale n’apporte pas de gain. Identité des rotations, deux rejeux exacts, pas de nouveau mécanisme, réserve fermée. Rejouer : `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/token_grammar/duodensity_h1_1017.py /tmp/trame-h1017`.
