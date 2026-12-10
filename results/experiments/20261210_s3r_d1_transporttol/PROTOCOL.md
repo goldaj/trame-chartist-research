@@ -1,0 +1,2 @@
+# D1-950 — troisième moment à tolérance quotidienne
+Port H1-1050 : 24 bougies D1 UTC à t−2j, masse et moment simple exactement nuls, puis moment quadratique normalisé par longueur au cube sous 1 %. Témoins 2 %, exact, double global et apparié, durée, statistique finale. Même correction Ridge, même 1 826 dates, TRAIN 2013–16 et 2015–16, 2012 secondaire, embargo 20j ; deux replays et UTC/DST. Aucun prix/cas ni réserve, même famille.
