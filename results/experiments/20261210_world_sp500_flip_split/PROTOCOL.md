@@ -1,0 +1,2 @@
+# WORLD · Décomposer les inversions du symbole relatif
+Même source et horloge que WORLD-SP500-REPAINT. Avant calcul, pour chaque inversion stricte de ±10 pb, figer tour à tour le rendement BTC et le rendement S&P à leur valeur précédente. Ventiler en BTC seul, S&P seul, chacun suffit, les deux nécessaires. Répliquer 160 inversions à observation nouvelle et 2 696 à observation inchangée. Aucun ajustement ni inférence causale.

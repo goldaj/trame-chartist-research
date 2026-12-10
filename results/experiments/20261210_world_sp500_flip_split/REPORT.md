@@ -1,0 +1,3 @@
+# WORLD · Décomposition des inversions BTC/S&P
+
+Parmi **160** inversions strictes simultanées à une mise à jour S&P sous l’horloge d’audit, le remplacement du rendement S&P seul suffit dans **101** cas, BTC seul dans **22**, chacun séparément dans **13**, et les deux sont nécessaires dans **24**. Les **2 696** inversions sans nouvelle séance sont toutes reproductibles par le mouvement BTC seul. Résultats vérifiés dans deux exécutions, six cas synthétiques et réflexion, mêmes observations et seuil strict de 10 pb. C’est une décomposition algébrique du symbole, pas un effet causal du S&P, ni une preuve de disponibilité temps réel ou de gain prédictif. Aucun ajustement, prix ou sortie par cas publié.
