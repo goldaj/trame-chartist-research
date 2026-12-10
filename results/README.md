@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : QUARTET RÉSISTANT AU RETRAIT](./experiments/20261210_s3r_exotic_quartet_deletion/REPORT.md) : 5 535 clôtures ; 55,643 % contre 55,714 % CUT.
+
 - [H+1 : QUATRE PHRASES SANS ARBRE](./experiments/20261210_s3r_exotic_quartet_metric/REPORT.md) : 29 679 clôtures ; 55,696 % contre 55,714 % CUT.
 
 - [H+1 : ORDRE DES DONATEURS](./experiments/20261210_s3r_exotic_consensusorder/REPORT.md) : 55,675 % contre 55,714 % CUT ; ni l’ordre ni son ablation ne changent le verdict.
