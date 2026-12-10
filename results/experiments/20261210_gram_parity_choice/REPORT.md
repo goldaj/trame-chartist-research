@@ -1,0 +1,3 @@
+# GRAM · Bascule de parité de coupe
+
+Sur 19 683 mots, le meilleur découpage en deux segments change strictement de parité sur **918** mots, alors qu’un simple changement de préférence, y compris vers ou depuis une égalité, en détecte 14 238. La frontière stricte retarde le témoin sur 474 mots. Deux mots de même longueur et histogramme : `111000000` ne coupe pas ; `001110000` coupe à 8 après la première transition non stricte à 7. Le calcul incrémental des effectifs et le calcul littéral des deux suffixes concordent sur chaque préfixe, avec vérification du renommage et double rejeu. Aucun marché ; avant fit, contrôler aussi le déplacement du meilleur indice sans condition de parité pour séparer réorganisation et parité arbitraire.
