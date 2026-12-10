@@ -1,0 +1,5 @@
+# WORLD · Deux captures Cboe SKEW d’époque retrouvées
+
+En cherchant à la fois l’URL CDN actuelle et l’ancien chemin public Cboe, l’API de métadonnées Internet Archive renvoie **6 décembre 2019** et **6 novembre 2020** pour l’ancien fichier. Rechercher la seule URL actuelle renvoie février 2026 pour les deux dates demandées ; je n’ai ni ouvert cette capture hors période ni utilisé ses valeurs. Il s’agit de captures proches données par l’API, pas d’un inventaire exhaustif et pas encore de fichiers vérifiés.
+
+[Quatre requêtes et dates observées](evidence.json). Prochaine vérification : rejouer uniquement les captures antérieures à 2022 si disponibles, refuser les redirections vers un millésime différent, vérifier période couverte et concordance avec le [dépôt indépendant de 2024](../20261210_world_skew_2024_snapshot/REPORT.md), sans publier la série. Ces captures antérieures au projet de recalcul sont des témoins plus proches de l’époque ; elles ne suffisent pas à prouver l’horodatage de chaque ligne. Aucun ajustement ni accès à la réserve.
