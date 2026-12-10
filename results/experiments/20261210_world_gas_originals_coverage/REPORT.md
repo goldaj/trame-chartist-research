@@ -1,0 +1,5 @@
+# WORLD · Couverture de l'archive des premières valeurs de gaz
+
+La [feuille EIA](https://ir.eia.gov/ngs/revisions.xls) retrouve **28 semaines en 2015** (première date observée 2015-06-19), **53 en 2016**, et **261 lignes en 2017–21**, sans doublon de date hebdomadaire ni trou par rapport aux vendredis dans ces cinq années. Elle ne contient pas les semaines 2013–14. Les notes textuelles 2017–21 couvrent seulement **14** semaines, dont **1** avec un motif horaire. Une date de fin de semaine est une clé d'observation, pas une date ou une heure de diffusion.
+
+Conséquence : assez de valeurs initiales pour préparer un prototype à partir de la seconde moitié de 2015, mais pas de TRAIN complet 2013–16 avec ce fichier seul. Seul un calendrier des éditions d'époque ou des archives originales certifiées justifie H+1 autour des annonces. Référence du [contrôle de neuf valeurs](../20261210_world_gas_revision_first_values/REPORT.md). Deux replays identiques et [code](../../../research/trame_parallel/world_gas_originals_coverage.py) publié ; aucun modèle ni prix BTC utilisé.
