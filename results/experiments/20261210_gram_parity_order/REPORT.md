@@ -1,0 +1,5 @@
+# GRAM · La parité des paires conserve un peu d’ordre, mais une variante est un alias
+
+Deux bits A et B par événement. En arithmétique modulo deux, la parité du produit des deux comptes marginaux vaut la somme des parités A→B, B→A et des co-occurrences dans un même événement. Quand les deux marges sont paires, l’« asymétrie des ordres » est donc **exactement** la parité des co-occurrences. Les deux règles ferment aux mêmes préfixes des **5 328** mots concernés ; inutile de les compter comme différentes.
+
+Exiger plutôt que **les deux** parités ordonnées soient impaires ferme sur 2 984 des 16 384 mots synthétiques. Exemple [0,0,0,1,2,1,2] et [0,0,0,1,1,2,2] ont exactement le même histogramme des paires binaires. Les marges et co-occurrences sont paires dans les deux cas, mais un seul satisfait les deux parités d’ordre impaires. Cinq bits d’état suffisent avec le compteur de longueur. Cette frontière change avec l’ordre, pas avec les seuls comptes. Deux replays, préfixes vérifiés, aucune lecture de marché ni aucune précision attribuée.

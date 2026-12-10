@@ -1,0 +1,2 @@
+# GRAM · Frontière par parité des paires ordonnées
+Deux bits par événement. Mémoriser parités marginales, parité des occurrences simultanées et parités des paires strictement antérieures A→B/B→A. À marges paires, comparer trois premières frontières à partir de quatre événements : deux parités d’ordre impaires, asymétrie d’ordre, simultanéités impaires. Prouver l’identité d’asymétrie et produire une paire de même histogramme séparée par la signature conjointe. Énumérer tous les mots de longueur sept ; aucun BTC ni fit.
