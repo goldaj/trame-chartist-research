@@ -1,0 +1,2 @@
+# GRAM — aplatir l'arbre rationnel en préservant les égalités
+Une profondeur finie partitionne [0,1] par ses médiants et les points exacts d’égalité. Parcours binaire ou grille triée donnent donc le même classement. Tester une bijection sur toutes les fractions intérieures de dénominateur 2–180, profondeurs 1–6, dont profondeur 4 de H1-1044/D1-944. Deux passes et aucun marché. Une grille uniforme n’est pas testée ici.
