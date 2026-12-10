@@ -1,0 +1,3 @@
+# WORLD — le résumé annuel SOMA restitue les mêmes séances que la requête au jour
+
+Sur les trois dates atypiques préspécifiées, la requête détaillée officielle retrouve les **quatre opérations** du résumé annuel ; les sept champs testés, dont clôture, mise à jour et volumes agrégés, concordent exactement. Cela écarte une divergence entre ces deux vues actuelles pour ces cas, **pas une révision historique**. Garder la règle de disponibilité conservatrice avant de tester la valeur. [Protocole](https://github.com/goldaj/trame-chartist-research/commit/d2771ebbeeddb60858429e48ec11f046b416603c), deux replays, empreintes publiées, aucun fit ni réserve.
