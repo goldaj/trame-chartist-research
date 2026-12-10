@@ -1,0 +1,5 @@
+# WORLD · 36 parutions de crédit de marge, datées en UTC
+
+Le [manifeste](manifest.json) relie 36 publications trimestrielles consécutives du T4 2012 au T3 2021, 16 pour TRAIN et 20 pour MONITOR, sans rétropoler la nomenclature. L’horloge est le minuit de New York suivant la parution, soit 04:00 ou 05:00 UTC. Dans huit éditions le niveau du trimestre précédent a changé depuis l’édition d’avant ; au T2 2018 mélanger agrégats de deux sorties fait même passer la variation du positif au négatif. Ce test n’est pas identique à la comparaison, déjà publiée pour le T1 2014, de l’estimation d’un même trimestre entre deux éditions successives.
+
+[Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/world_z1_combined_manifest_v2.js). Deux assemblages identiques, six alias de clef de citation normalisés sans toucher aux données. Aucun fit sur le marché ; seuil et fenêtre d’un futur test seront décidés avant toute lecture de la cible. La taille effective est celle des parutions, non celle des bougies où elles se répètent.
