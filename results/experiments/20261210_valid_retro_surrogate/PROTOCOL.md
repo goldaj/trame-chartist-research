@@ -1,0 +1,2 @@
+# VALID · Écart d’objectif du routeur RETRO-AGE
+Sur les prédictions déjà gelées D1-886, comparer la préférence ex post sous le Brier réel (corrections ajoutées à TWIN) et sous le substitut 0,5 utilisé faute de repère interne. Exclure les probabilités touchant 0/1 pour ne pas reconstruire une correction tronquée. Vérifier l’identité algébrique, préparer une limite méthodologique ; aucune nouvelle case apprise, aucun arbitrage sur MONITOR, aucune lecture de réserve. Agrégats uniquement et deux replays.

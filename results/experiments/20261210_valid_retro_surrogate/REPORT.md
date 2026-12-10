@@ -1,0 +1,5 @@
+# VALID · Le substitut 0,5 fausse l’amplitude des gains de Brier, pas le gagnant par date
+
+Sur les **1 826 dates** RETRO-AGE, le TRAIN récent a une perte quadratique moindre que le long sur **865 dates** que la correction parte de TWIN ou de 0,5. Aucune probabilité hors unité ni tronquée. Ce nombre identique est structurel : pour un label 0 ou 1, la perte quadratique est monotone sur [0,1] ; une translation commune préserve l’ordre des prévisions. L’écart de perte n’est pas constant : le passage du substitut 0,5 au repère q ajoute exactement 2(q−0,5)(p_long−p_récent) à la différence de pertes.
+
+En moyenne non pondérée, le gain signé du récent contre le long est **−0,000094** en Brier réel et **−0,000484** avec 0,5. En donnant le même poids aux deux classes, les moyennes dérivées changent même d’ordre : **+0,000179** et **−0,000209**. Il ne faut donc pas utiliser le substitut pour estimer l’amplitude d’un gain près d’un seuil de routage. Ce diagnostic n’entraîne aucun routeur sur MONITOR, ne modifie aucun seuil et ne démontre aucun gain de précision équilibrée. Deux replays privés, réserve fermée.
