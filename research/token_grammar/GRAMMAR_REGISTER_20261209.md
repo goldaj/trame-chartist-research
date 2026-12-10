@@ -1,4 +1,4 @@
-# Registre · 367 grammaires distinctes vérifiées au sens retenu
+# Registre · 368 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -479,3 +479,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - H1-1039 [RETOUR HORS DE L’ANCIENNE BANDE](../../results/experiments/20261210_s3r_exotic_bandrebirth/REPORT.md) : ferme quand une bande d’intersection sur trois bougies se reforme hors de la dernière bande non vide, après un trou.
 - H1-1041 [FAUX PALINDROME À LA MINUTE](../../results/experiments/20261210_s3r_exotic_revmirror_v2/REPORT.md) : ferme à première égalité non palindromique de deux signatures positionnelles entre préfixe et miroir.
 - H1-1043 [RANG DES DURÉES DE RETOUR](../../results/experiments/20261210_s3r_exotic_idlegap/REPORT.md) : ferme quand le rang des dernières distances de retour des deux impulsions s’inverse en conservant séparément silences observés et corps plats échangés.
+- H1-1044 [BIFURCATION RATIONNELLE](../../results/experiments/20261210_s3r_exotic_rational/REPORT.md) : ferme quand deux proportions cumulées bifurquent dans l’arbre des fractions malgré un accord directionnel au seuil de 1/2.
