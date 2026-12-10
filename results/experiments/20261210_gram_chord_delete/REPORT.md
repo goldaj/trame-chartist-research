@@ -1,0 +1,5 @@
+# GRAM · La corde résiste-t-elle à la perte d'un point ?
+
+Sur 6 561 mots, la règle stricte habituelle ferme 6 372 fois. Exiger que la fermeture résiste à **une** suppression intérieure retarde 4 054 coupes, en supprime 1 030, et laisse 5 342 fermetures. Avec deux suppressions, 3 114 fermetures restent. Version colinéaire admise : 6 238 fermetures au départ, 4 342 après une suppression, 1 744 après deux. L’horloge et les extrémités ne bougent pas.
+
+Règle exacte : pour résister à la perte de `d` points, il faut plus de `d` témoins de chaque condition du test strict (résidu ≥0, ≤0 et non nul). Pour la version colinéaire admise, plus de `d` résidus strictement positifs et plus de `d` strictement négatifs. L'énumération indépendante des suppressions confirme ces deux règles, ainsi que l'inversion et tous les suffixes. Ce n'est pas une imputabilité des bougies manquantes : le chemin cumulé et la droite des extrémités restent intacts. Comparer à durée seule et aux deux règles de base si passage au marché. Deux rejeux, aucun prix ni score. Rejouer : `node research/trame_parallel/gram_chord_delete.js`.
