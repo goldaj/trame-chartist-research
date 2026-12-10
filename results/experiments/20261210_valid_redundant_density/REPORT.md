@@ -1,0 +1,4 @@
+# VALID · La rareté du retour redondant est un effet de fenêtre sur la fixture
+Sous des symboles indépendants équiprobables parmi quatre, la grammaire de retour redondant ferme **0,29 %** des mots de longueur 7, **21,72 %** à 12, **66,18 %** à 18 et **87,53 %** à 24. Ces nombres sont exacts pour le modèle synthétique : l’automate compte par ensemble d’arêtes vues et dernier symbole, et absorbe le mot à sa première fermeture. À 7, résultat recoupé avec l’énumération GRAM : 48 fermetures.
+
+La faible couverture d’une fixture courte n’écarte donc pas la règle. Tester au moins une fenêtre plus longue prédéfinie, contrôler la densité sur TRAIN et garder un témoin de chemin simple de largeur identique. Un corpus à forte répétition ou déséquilibre d’alphabet n’a pas les probabilités calculées ici. Aucun cours, aucune estimation de précision BTC, deux replays privés.

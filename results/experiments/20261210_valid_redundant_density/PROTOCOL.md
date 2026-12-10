@@ -1,0 +1,2 @@
+# VALID · Échéance synthétique de la grammaire de retour redondant
+Prolonger l’énumération GRAM en comptant exactement les mots équiprobables de longueur 7, 12, 18, 24. Fixer le premier symbole à zéro par symétrie, garder seulement (arêtes déjà vues, dernier symbole) des préfixes ouverts et absorber les fermetures. Vérifier masse totale et recoupement de la longueur sept. Il s’agit d’un modèle synthétique équilibré, pas d’une fréquence représentative du BTC, aucun fit ni accès à la réserve.
