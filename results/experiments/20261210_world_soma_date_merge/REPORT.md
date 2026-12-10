@@ -1,0 +1,5 @@
+# WORLD — normaliser le prêt de titres par date, pas par opération
+
+**2 250 dates pour 2 258 adjudications ordinaires** dans les [archives de la Fed de New York](https://www.newyorkfed.org/markets/desk-operations/securities-lending). Les huit dates à double séance nécessitent somme accordée/somme demandée. La moyenne simple est jusqu’à **3,859 points** plus faible sur ces dates, la première opération seule s’écarte au plus de **0,0374 point**. Le champ quotidien doit attendre la dernière séance admissible. Quatre lignes portent un retard de dernière mise à jour >15 minutes, jusqu’à 520 min ; le garde-fou de minuit le lendemain local les couvre dans l’échantillon.
+
+Qualification, pas prévision : les horodatages archivés ne certifient pas une première version et les ratios quotidiens n’ont pas été ajustés à BTC. [Protocole avant test](https://github.com/goldaj/trame-chartist-research/commit/0624c625fd3ed3c33d73c62c012e05515f30d5eb), mêmes empreintes officielles, deux passes, réserve fermée.
