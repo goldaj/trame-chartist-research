@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [RETOUR HORS DE L’ANCIENNE BANDE](experiments/20261210_s3r_exotic_bandrebirth/REPORT.md) : 55,577 % contre 55,714 % CUT et 55,575 % pour le retour libre apparié.
+
 - [QUORUM HÉRITÉ DU MOT PRÉCÉDENT](experiments/20261210_s3r_exotic_borrowed/REPORT.md) : 55,689 % contre 55,714 % CUT et 55,691 % pour le quorum souple sur le même masque.
 
 - [CYCLE DES ARÊTES IMPAIRES](experiments/20261210_s3r_exotic_cycleparity/REPORT.md) : 55,680 % contre 55,714 % CUT et 55,685 % pour le cumul sans annulation sur le même masque.
