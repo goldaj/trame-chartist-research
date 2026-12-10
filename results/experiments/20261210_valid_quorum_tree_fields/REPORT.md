@@ -1,0 +1,5 @@
+# VALID — les petits arbres ne lisent pas le découpage
+
+Les deux arbres de profondeur 2 préspécifiés au quorum adaptatif ne consultent **aucun des quatre champs de frontière** sur le TRAIN 2013–16. H+1 utilise les fréquences et changements de symboles du mot non découpé ; J+1 n’utilise qu’une fréquence de symbole. Leurs probabilités égales à celles des témoins ne prouvent donc pas que le découpage est bon. Le témoin souple global H+1 lit tout de même deux champs de coupe : le dispositif permet de s’en servir, ce n’est pas un défaut d’entrée.
+
+Profondeur 4 : le candidat consomme des champs de coupe dans **4 des 13 nœuds** H+1 et **1 des 11** J+1, mais ses scores baissent à 55,620 % et 53,021 %. Ajouter 2012 ne sauve pas ce résultat. Mieux vaut une coupe utile à information appariée que forcer un gros modèle à la lire. Deux replays reproduisent bit pour bit les anciens fichiers privés. [Protocole avant audit](https://github.com/goldaj/trame-chartist-research/commit/3538f4e546ae2cbd2f457d37ff3cb9eb198bfe61). Aucun nouveau choix de modèle, réserve fermée.
