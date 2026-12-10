@@ -1911,3 +1911,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-866 [TWOPARSE-OPEN](experiments/20261210_s3r_d1_twoparseopen/REPORT.md) : 53,979 % contre 54,521 % TWIN.
 
 - D1-867 [HULLGATE](experiments/20261210_s3r_d1_hullgate/REPORT.md) : 53,885 % contre 54,521 % TWIN.
+
+- D1-868 [HULLALIAS](experiments/20261210_s3r_d1_hullalias/REPORT.md) : triangle et polygone ferment ensemble sur les 1 826 dates.
