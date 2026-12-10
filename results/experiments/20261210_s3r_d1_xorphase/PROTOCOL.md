@@ -1,0 +1,2 @@
+# D1-947 — majorité des phases avant le prochain jour
+Port de H1-1047 à un mot de 24 bougies UTC à t−2j ; appliquer les trois rotations d’arêtes ; arrêt à la deuxième contradiction triangulaire parmi les trois copies. Témoins phase initiale et rotation un, première des trois, phase au masque, répétitions locales, durée et statistiques sans coupe. TWIN et mêmes 1 826 dates, TRAIN 2013–16, 2015–16, extension 2012–16, embargo 20j ; deux passes, UTC/DST, source épinglée. Pas de réserve ni nouveau compte de grammaire.
