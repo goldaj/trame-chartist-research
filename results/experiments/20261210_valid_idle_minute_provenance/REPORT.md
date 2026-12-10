@@ -1,0 +1,5 @@
+# VALID — remonter à 2012 ne signifie pas trouver plus de minutes informatives
+
+Pour H+1 en 2012, **8 780/8 783** fenêtres de 18 minutes sont présentes, mais **une seule** a des échanges à chaque minute, **278** en ont au moins six et **six** seulement comportent au moins deux impulsions de chaque signe. En 2013, les deux derniers comptes passent à 6 499 et 3 669 sur 8 760. Pour J+1 en 2012, 363/365 sont présentes, dix ont au moins six minutes actives, une remplit la condition des deux voix.
+
+Sur ces fenêtres historiques, aucune minute à volume nul n’a d’amplitude intrabougie ou de changement de clôture face à la minute précédente lorsque celle-ci est dans la fenêtre. Il est défendable de les coder comme repos **observés**, pas comme bougies manquantes ni comme impulsions de signe neutre avec transactions. Pour des grammaires exigeant plusieurs impulsions, compter les motifs réellement disponibles plutôt que la seule extension du calendrier. [Protocole avant audit](https://github.com/goldaj/trame-chartist-research/commit/e1fa4dc9f27fb6163602310a2359daddcab6dd5f), deux replays, pas de fit, réserve fermée.
