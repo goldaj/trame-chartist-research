@@ -1,0 +1,2 @@
+# D1-951 — désaccord de mémoires sur bougies D1
+Port H1-1051 ; mot de 24 journées UTC complètes avant t−2j. Même capacité, même calcul de l'écart de signes après accord strict et mêmes témoins (courant/somme, au masque, mémoires terminales même masque/global, durée et statistiques finales). 1 826 dates identiques, TRAIN 2013–16 et 2015–16, extension 2012–16 secondaire, embargo 20j, correction Ridge et seuil TWIN, appariement mensuel et contrôle UTC/DST. Deux passes, source épinglée, aucune réserve. Même famille.
