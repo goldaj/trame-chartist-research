@@ -1,0 +1,2 @@
+# VALID · Échantillon réel de la variante réciproque
+Sans fit, reproduire l’alphabet et l’horloge de H1-980 et D1-892 sur les cohortes déjà ouvertes, vérifier les fermetures usuelles (13 580 et 996), puis compter les fermetures supplémentaires, manquantes ou déplacées lorsque les arêtes du premier fragment sont retournées. Comparer les résultats synthétiques à une vraie distribution sans utiliser les labels ni consulter la réserve. Précontrôle D1 et replays, pas de nouveau décompte canonique tant que pas de backtest.
