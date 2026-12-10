@@ -1,0 +1,3 @@
+# GRAM · Quand trois mots suffisent pour produire deux lectures
+
+**2 048 flux** binaires vérifiés, **440 fermetures**. L'algorithme de suffixes concorde avec le chemin qui reconstruit deux listes d'entrées distinctes ayant la même concaténation. Parmi les fermetures, 72 n'ont même pas une ancienne entrée comme préfixe du nouveau mot. Donc une règle limitée à cette inclusion ignore des cas. [Code et témoins](../../../research/trame_parallel/gram_new_dictionary_collision.js) ; refaire le témoin simple de préfixe sur les mêmes origines lors d'un pilote marché. Deux passes concordantes, aucun fit.
