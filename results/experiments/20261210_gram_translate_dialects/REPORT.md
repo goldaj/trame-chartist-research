@@ -1,0 +1,3 @@
+# GRAM · Traduction à deux dialectes
+
+Sur 59 049 mots à cinq couples, la traduction globale échoue dans 57 600 cas, mais deux contextes restent traduisibles séparément dans **14 220** cas. Au premier conflit, **2 862** cas conservent une fonction globale non injective (deux sources se confondent), et **11 358** rendent la traduction globale ambiguë. Exemple `(2,1),(1,1),(0,0),(0,0),(0,0)` : chaque contexte permet une bijection, mais 1 et 2 convergent globalement vers 1. Les préfixes et le renommage séparé des deux alphabets sont vérifiés en deux rejeux. Avant test sur BTC : remplacer la parité synthétique par un contexte connu à l’instant, et garder la parité comme témoin. Aucun marché ni score.
