@@ -1,0 +1,2 @@
+# WORLD · Cible de l’horloge du halving
+Avant calcul : garder exactement les prévisions produites par WORLD-HALVING-CLOCK et ne changer que la définition de l’événement observé : première apparition du bloc de hauteur 630000 sur la bande, arrivée de son sixième successeur, puis arrivée +1 h de garde utilisée auparavant. Restreindre aux mêmes origines strictement antérieures à la première apparition. Comparer erreurs du compte à rebours et classes sous 24 h. Une bande, un seul halving, diagnostic et non fit.

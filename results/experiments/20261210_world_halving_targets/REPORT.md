@@ -1,0 +1,3 @@
+# WORLD · Quelle occurrence du halving ?
+
+Sur 64 origines antérieures à la première observation du bloc, sans changer l’estimateur, l’arrivée du sixième successeur décale la cible de **1 h 42 min 40 s**. Avec garde elle est décalée de **2 h 42 min 40 s**. L’erreur absolue moyenne du rythme hebdomadaire passe ainsi de 4,91 h pour la première apparition à 3,23 h pour la confirmation et 2,57 h avec garde. Près du seuil 24 h, le classement change : le dernier jour fait 1 erreur contre 4 pour la semaine à première apparition, mais 2 contre 1 avec la garde. Ne pas traiter une définition plus tardive comme un progrès dans la prévision de l’événement lui-même. Une seule bande et un seul événement, deux rejeux exacts, aucun fit ni prix publié.
