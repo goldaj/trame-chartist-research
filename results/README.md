@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [PIVOTS DE VISIBILITÉ DISJOINTS](experiments/20261210_s3r_exotic_dualvis/REPORT.md) : 55,720 % contre 55,714 % CUT sur le TRAIN long, mais 55,572 % sur le court et gain non confirmé.
+
 - [MÉMOIRE CONTRE RARETÉ](experiments/20261210_s3r_exotic_recencyfreq/REPORT.md) : 55,679 % contre 55,714 % CUT ; le témoin rare monte à 55,736 % mais recule sur le TRAIN court.
 
 - [PAVAGES À PARITÉS OPPOSÉES](experiments/20261210_s3r_exotic_tileparity/REPORT.md) : 55,691 % contre 55,714 % CUT ; les 363 coupes ne battent pas l’ambiguïté au même masque.
