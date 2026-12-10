@@ -1,0 +1,3 @@
+# VALID · Équivalence de comptage pour les résistances ternaires
+
+À chaque préfixe, comparer le désaccord chemin optimal vs conductance au certificat de comptage : un seul côté contient une résistance 1 et l'autre possède plus de rangs 2 que 4×les rangs 1 + rangs 2 du premier. Vérifier 3^12 paires de mots sur les six préfixes. Tester aussi le témoin meilleur chemin vs somme arithmétique, au même état d'accord préalable de conductance, sans réentraîner. Si le premier désaccord de conductance est toujours un sous-ensemble des désaccords arithmétiques au même préfixe, tester les deux à support fixe ou distinguer précocité et identité du gagnant ; aucun marché ici.
