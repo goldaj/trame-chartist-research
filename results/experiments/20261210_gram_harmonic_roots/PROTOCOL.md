@@ -1,0 +1,2 @@
+# GRAM · Frontière par zéros simultanés d’un mot polynomial
+Pour chaque préfixe ternaire, prendre P(z)=Σ sᵢzⁱ. Ponctuer au premier événement non nul (≥4 actifs) satisfaisant P(1)=P′(1)=P(−1)=0. L’annulation simple, celle du moment et celle du rythme pair/impair sont témoins. Sur tous les mots de longueur 9, comparer les frontières et vérifier la divisibilité exacte par (z−1)²(z+1), la causalité du préfixe et l’invariance sous inversion de tous les signes. Respecter les zéros comme battements temporels ; aucune lecture BTC ni ajustement.
