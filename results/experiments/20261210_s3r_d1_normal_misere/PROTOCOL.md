@@ -1,0 +1,3 @@
+# D1-986 · Jeu normal versus misère
+
+Port journalier de H1-1086. Deux jeux sur dix bougies au plus ; saut causal de 1 à 3 positions si exactement un signe change, première divergence après accord où un coup est possible. Comparer à durée seule, histogrammes, décalage, gagnant retardé à frontières fixes et désaccord sans attendre d'accord. Fenêtre de 24 jours pour les médianes causales ; fin t−2j et embargo 20j ; agrégation stricte de 24 clôtures horaires UTC. TWIN et seuil gelés ; 1 826 origines 2017–21 ; TRAIN 2013–16 et fenêtres alternatives 2015–16/2012–16. Deux passes, 16 384 mots synthétiques, marqueurs minuit. Même famille, aucune réserve et publication d'agrégats seuls.
