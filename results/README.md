@@ -1930,3 +1930,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-872 [Rejeu UTC](experiments/20261210_s3r_d1_dailyutc/REPORT.md) : quatre scores recalculés après audit, aucun ne dépasse TWIN.
 
 - D1-873 [BRIDGE-UNION](experiments/20261210_s3r_d1_bridgeunion/REPORT.md) : 53,046 % contre 54,521 % TWIN.
+
+- D1-874 [PARETO-RELAY](experiments/20261210_s3r_d1_paretorelay/REPORT.md) : 53,809 % contre 54,521 % TWIN.
