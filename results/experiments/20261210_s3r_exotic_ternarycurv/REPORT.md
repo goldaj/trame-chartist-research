@@ -1,0 +1,3 @@
+# H1-1002 · COURBURE-CORRIGÉE
+
+Sur 43 800 origines, **55,712 %** contre **55,714 %** CUT (−0,003 point ; IC apparié mensuel [−0,098 ; +0,087] point). La règle coupe 40 440 fois contre 40 145 pour l’horloge comprimée, 43 533 sans suppression. Durée seule 55,712 %, horloge comprimée 55,758 %, sans suppression 55,732 % (entraînements longs), donc aucune preuve d’un gain de robustesse. Fixture exhaustive (729 mots), invariance par réflexion et troncature avant le fit, deux rejeux exacts. Aucun prix ni résultat cas par cas publié. Rejouer : `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/token_grammar/ternarycurv_h1_1002.py /tmp/trame-h1002`.

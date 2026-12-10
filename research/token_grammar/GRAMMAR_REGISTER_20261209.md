@@ -1,4 +1,4 @@
-# Registre · 340 grammaires distinctes vérifiées au sens retenu
+# Registre · 341 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -450,3 +450,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - H1-999 [DIALECTE-DE-SEUIL](../../results/experiments/20261210_s3r_exotic_dialect/REPORT.md) : fermeture sur l’incompatibilité d’un seuil global d’amplitude alors que deux seuils contextuels restent bien spécifiés et compatibles.
 - H1-1000 [DIALECTE-TOLÉRANT](../../results/experiments/20261210_s3r_exotic_dialecttol/REPORT.md) : fermeture sur le gain de deux seuils locaux imparfaits contre un seuil global et deux votes majoritaires, distincte de la séparation parfaite.
 - H1-1001 [RING-REACH](../../results/experiments/20261210_s3r_exotic_ringreach/REPORT.md) : frontière causale par connexité mutuelle d’un trajet signé, sans arête orientée répétée.
+- H1-1002 [COURBURE-CORRIGÉE](../../results/experiments/20261210_s3r_exotic_ternarycurv/REPORT.md) : frontière d’alternance de courbure robuste à toute suppression intérieure avec correction du temps écoulé.

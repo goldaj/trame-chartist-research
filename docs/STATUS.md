@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **340 grammaires distinctes**, **1 914 cycles et audits** (1001 horaires, 913 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **341 grammaires distinctes**, **1 915 cycles et audits** (1002 horaires, 913 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : COURBURE-CORRIGÉE](../results/experiments/20261210_s3r_exotic_ternarycurv/REPORT.md) : 55,712 % contre 55,714 % CUT, sans gain face à la durée seule.
 - [J+1 : RING-REACH](../results/experiments/20261210_s3r_d1_ringreach/REPORT.md) : 54,351 % contre 54,521 % pour TWIN, 719 fenêtres coupées.
 - [H+1 : RING-REACH](../results/experiments/20261210_s3r_exotic_ringreach/REPORT.md) : 55,652 % contre 55,714 % CUT ; ni gain de frontière ni gain confirmatoire.
 - [J+1 : DIALECTE-TOLÉRANT](../results/experiments/20261210_s3r_d1_dialecttol/REPORT.md) : 54,419 % contre 54,521 % pour TWIN, 96 coupes contre 42 en dialecte exact.
