@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **392 grammaires distinctes**, **2 088 cycles et audits** (1094 horaires, 994 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **392 grammaires distinctes**, **2 089 cycles et audits** (1095 horaires, 994 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : RETOUR À L’ACCORD OR/XOR](../results/experiments/20261210_s3r_exotic_boolean_xor_healing/REPORT.md) : 3 733 retours ; 55,702 % contre 55,714 % CUT et même score pour la durée seule.
 - [J+1 : RANG OR CONTRE XOR](../results/experiments/20261210_s3r_d1_boolean_xor_rank/REPORT.md) : 167 clôtures ; 53,826 % contre 54,521 % TWIN, identique à la durée seule.
 - [H+1 : RANG OR CONTRE XOR](../results/experiments/20261210_s3r_exotic_boolean_xor_rank/REPORT.md) : 4 460 clôtures ; 55,709 % contre 55,714 % CUT et 55,704 % durée seule.
 - [J+1 : DONATEUR DU DERNIER TRIPLET](../results/experiments/20261210_s3r_d1_complementary_last_word/REPORT.md) : 83 attributions à frontières fixes ; 53,715 % contre 54,521 % TWIN et 53,775 % pour la durée seule.
