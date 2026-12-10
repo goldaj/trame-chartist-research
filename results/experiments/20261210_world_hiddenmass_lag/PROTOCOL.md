@@ -1,0 +1,2 @@
+# WORLD · Stabilité des frontières en or retardé
+Avant calcul : reprendre COIN-MASSE et les mêmes sources. Rapport des corps BTC et PAXG, retards causaux 0, 1, 3, 6, 12, 24 h. Construire l'intersection stricte des sept heures nécessaires à tous les retards, sur 2021 seulement. Comparer chaque frontière au BTC seul et au PAXG synchrone. Sans fit : mesurer la dépendance au calendrier, pas une qualité prédictive.

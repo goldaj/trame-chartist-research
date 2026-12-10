@@ -1,0 +1,3 @@
+# WORLD · Retards de COIN-MASSE en or
+
+Sur **8 558 heures communes à tous les retards**, l’or contemporain déplace ou change l’existence de 1 690 frontières par rapport à BTC/USDT. L’or retardé d’une heure donne 1 728 résultats différents du contemporain (**20,2 %**), mais seulement 93 déplacements quand les deux règles ferment. Le retard de 24 h donne presque autant de différences par rapport à BTC/USDT (1 688) que le contemporain, mais 1 954 par rapport au contemporain lui-même. Une couverture similaire ne signifie pas que les mêmes fenêtres ferment. Comparatif de symboles, aucun choix de retard par score, aucun entraînement, aucune sortie par cas, deux rejeux.
