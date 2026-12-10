@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [RING-REACH](experiments/20261210_s3r_exotic_ringreach/REPORT.md) : 55,652 % contre 55,714 % CUT ; ni gain de frontière ni gain confirmatoire.
+
 - [DIALECTE-TOLÉRANT](experiments/20261210_s3r_exotic_dialecttol/REPORT.md) : 55,693 % contre 55,714 % CUT.
 
 - [DIALECTE-DE-SEUIL](experiments/20261210_s3r_exotic_dialect/REPORT.md) : 55,678 % contre 55,714 % CUT.

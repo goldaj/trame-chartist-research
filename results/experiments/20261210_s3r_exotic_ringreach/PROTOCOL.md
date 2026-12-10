@@ -1,0 +1,2 @@
+# H1-1001 · RING-REACH
+Avant ajustement : utiliser la frontière par connexité de VALID-RING-REACH sur six clôtures. Comparer à CUT sur 43 800 heures, au premier retour au point d'origine, à la durée seule, au même histogramme sans découpage. Mêmes dimensions, horaires, masques, deux tailles d'apprentissage et correction Ridge à demi-poids. Design gelé avant score, 2017–21 exploratoire ; réserve non lue.

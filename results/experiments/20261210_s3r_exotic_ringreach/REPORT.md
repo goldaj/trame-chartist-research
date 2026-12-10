@@ -1,0 +1,3 @@
+# H1-1001 · RING-REACH
+
+Sur 43 800 heures appariées, **55,652 %** contre **55,714 %** CUT, −0,062 point (IC apparié mensuel [−0,125 ; −0,003] point). Premier retour à l’origine 55,691 %, durée seule 55,673 %. La variante d’apprentissage récent donne 55,770 % mais la durée seule fait 55,776 %, sans pouvoir attribuer l’écart à la grammaire. Les 17 155 fenêtres coupées et les 13 831 retours simples reproduisent l’audit VALID. Deux rejeux identiques ; réserve fermée, aucune sortie par cas. Rejouer : `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/token_grammar/ringreach_h1_1001.py /tmp/ringreach-h1`.
