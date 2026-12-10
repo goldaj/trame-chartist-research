@@ -2,9 +2,10 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **354 grammaires distinctes**, **1 953 cycles et audits** (1025 horaires, 928 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **355 grammaires distinctes**, **1 954 cycles et audits** (1026 horaires, 928 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : RÉCURRENCES SANS ORIGINE](../results/experiments/20261210_s3r_exotic_recurrence_origin/REPORT.md) : 55,709 % contre 55,714 % CUT et 55,703 % au code unique.
 - [H+1 : SANS PULSATION COMMUNE](../results/experiments/20261210_s3r_exotic_nobeat/REPORT.md) : aucune coupe stricte sur 43 800 origines ; le témoin PGCD simple donne 55,752 % sans gain confirmé.
+- [H+1 : DÉSACCORD PARTIEL DES VOIX](../results/experiments/20261210_s3r_exotic_shear/REPORT.md) : 55,675 % contre 55,714 % CUT et 55,686 % pour le témoin au même masque.
 - [J+1 : TROIS LEADERS POSSIBLES](../results/experiments/20261210_s3r_d1_hallrank/REPORT.md) : 54,147 % contre 54,521 % pour TWIN.
 - [H+1 : TROIS LEADERS POSSIBLES](../results/experiments/20261210_s3r_exotic_hallrank/REPORT.md) : 55,683 % contre 55,714 % CUT ; les ex æquo n’apportent pas de gain robuste.
 - [J+1 : CORDE RÉSISTANTE](../results/experiments/20261210_s3r_d1_chordrobust/REPORT.md) : 53,944 % contre 54,521 % pour TWIN ; le témoin apparié ne confirme pas son petit excédent.
