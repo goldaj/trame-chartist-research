@@ -1,0 +1,3 @@
+# D1-920 · Médianes non commutatives
+
+Avant tout ajustement : port sans retouche de H1-1008. Comparer les ordres (3,5) et (5,3) des médianes glissantes sur neuf corps horaires terminés au plus tard à t−2 jours. Coupe principale dès une opposition stricte; témoins : toute différence des chaînes, désaccord avec la médiane directe, durée seule et marginales sans découpe. Vérifier les quatre motifs d’opposition dans les 2 187 fixtures et les gardes UTC. Mêmes 1 826 dates, même cible directionnelle et TWIN, mêmes décodeur, seuil, deux TRAIN et intervalles appariés par mois. Deux passages identiques, réserve fermée. Une grammaire existante, pas un nouveau mécanisme.
