@@ -2,8 +2,9 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **353 grammaires distinctes**, **1 945 cycles et audits** (1021 horaires, 924 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **353 grammaires distinctes**, **1 946 cycles et audits** (1022 horaires, 924 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : RÉCURRENCES SANS ORIGINE](../results/experiments/20261210_s3r_exotic_recurrence_origin/REPORT.md) : 55,709 % contre 55,714 % CUT et 55,703 % au code unique.
+- [H+1 : RARETÉ PAR ÉPISODES](../results/experiments/20261210_s3r_exotic_episodic/REPORT.md) : 55,657 % contre 55,714 % CUT et 55,679 % pour les heures ; aucun gain sur deux TRAIN.
 - [J+1 : PIVOTS DE VISIBILITÉ DISJOINTS](../results/experiments/20261210_s3r_d1_dualvis/REPORT.md) : 53,715 % contre 54,521 % pour TWIN, et 54,165 % pour la durée seule.
 - [H+1 : PIVOTS DE VISIBILITÉ DISJOINTS](../results/experiments/20261210_s3r_exotic_dualvis/REPORT.md) : 55,720 % contre 55,714 % CUT sur le TRAIN long, mais 55,572 % sur le court et gain non confirmé.
 - [J+1 : TRADUCTION À DEUX DIALECTES](../results/experiments/20261210_s3r_d1_translate/REPORT.md) : 53,385 % contre 54,521 % pour TWIN, même score que le conflit global sur le masque apparié.
