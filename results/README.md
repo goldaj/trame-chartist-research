@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [RÉCURRENCES EN DÉSACCORD](experiments/20261210_s3r_exotic_recurrence/REPORT.md) : 55,703 % contre 55,714 % CUT et 55,705 % pour la coexistence sur les mêmes fenêtres.
+
 - [FRONTIÈRE SANS REPLI](experiments/20261210_s3r_exotic_norepli/REPORT.md) : 55,669 % contre 55,714 % CUT et même score que le témoin sur les mêmes fenêtres.
 
 - [BASCULE DE PARITÉ](experiments/20261210_s3r_exotic_paritychoice/REPORT.md) : 55,696 % contre 55,714 % CUT ; strictement le même score que la durée seule.

@@ -1,4 +1,4 @@
-# Registre · 346 grammaires distinctes vérifiées au sens retenu
+# Registre · 347 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -456,3 +456,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - H1-1006 [COIN-MASSE](../../results/experiments/20261210_s3r_exotic_hiddenmass/REPORT.md) : coupe par croissance de l’enveloppe convexe à extrêmes fixes, qualifiée avec seuil d’aire et témoin de nouveau point.
 - H1-1008 [MÉDIANES NON COMMUTATIVES](../../results/experiments/20261210_s3r_exotic_mednon/REPORT.md) : frontière par opposition de deux ordres de médianes causales, alias de quatre motifs comptés comme un seul mécanisme.
 - H1-1011 [BASCULE DE PARITÉ](../../results/experiments/20261210_s3r_exotic_paritychoice/REPORT.md) : frontière lorsque la parité du meilleur partitionnement change strictement après un éventuel intervalle d’égalité.
+- H1-1013 [RÉCURRENCES EN DÉSACCORD](../../results/experiments/20261210_s3r_exotic_recurrence/REPORT.md) : frontière au premier désaccord total des continuations permises par deux familles de récurrences encore cohérentes.
