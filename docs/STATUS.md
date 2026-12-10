@@ -2,7 +2,7 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **350 grammaires distinctes**, **1 936 cycles et audits** (1018 horaires, 918 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **350 grammaires distinctes**, **1 937 cycles et audits** (1018 horaires, 919 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : RÉCURRENCES SANS ORIGINE](../results/experiments/20261210_s3r_exotic_recurrence_origin/REPORT.md) : 55,709 % contre 55,714 % CUT et 55,703 % au code unique.
 - [H+1 : TRADUCTION À DEUX DIALECTES](../results/experiments/20261210_s3r_exotic_translate/REPORT.md) : 55,686 % contre 55,714 % CUT ; ni le contexte de mèche ni le veto global ne battent la durée.
 - [H+1 : DUO DE MESURES](../results/experiments/20261210_s3r_exotic_duomesures/REPORT.md) : 55,688 % contre 55,714 % CUT ; les rythmes complémentaires font 55,767 % à titre exploratoire.
@@ -10,6 +10,7 @@
 - [H+1 : LETTRE RÉCUPÉRABLE](../results/experiments/20261210_s3r_exotic_letter/REPORT.md) : 55,675 % contre 55,714 % CUT ; ni le sélectif ni le témoin plus permissif ne montrent de gain robuste.
 - [J+1 : COUPE EN PHASE](../results/experiments/20261210_s3r_d1_coupephasefour/REPORT.md) : 54,037 % contre 54,521 % pour TWIN ; le premier parseur seul donne 54,902 % sans gain confirmé.
 - [H+1 : COUPE EN PHASE](../results/experiments/20261210_s3r_exotic_coupephasefour/REPORT.md) : 55,711 % contre 55,714 % CUT et 55,719 % sans simultanéité à masque apparié.
+- [J+1 : COIN-MASSE](../results/experiments/20261210_s3r_d1_hiddenmass/REPORT.md) : 54,360 % contre 54,521 % pour TWIN ; la géométrie ne dépasse pas le repère.
 - [H+1 : COIN-MASSE](../results/experiments/20261210_s3r_exotic_hiddenmass/REPORT.md) : 55,709 % contre 55,714 % CUT ; +0,011 point face au point inédit sur mêmes fenêtres.
 - [H+1 : COIN-MASSE FACTORIEL](../results/experiments/20261210_s3r_exotic_hiddenmass_swap/REPORT.md) : les deux croisements donnent 55,704 % et 55,707 % ; aucune composante ne bat CUT.
 - [H+1 : MÉDIANES NON COMMUTATIVES](../results/experiments/20261210_s3r_exotic_mednon/REPORT.md) : 55,697 % contre 55,714 % CUT ; 1 344 oppositions strictes.
