@@ -1,0 +1,5 @@
+# GRAM · RÉSIDU-DE-FRANCHISSEMENT : la coupure ne peut pas exister
+
+Le calcul exact ne trouve **aucune** coupe sur 32 768 préfixes. Ce n’est pas une question de volume de données : inverser haut et bas change les franchissements d’une barrière de ±2 seulement si l’ouverture et la clôture sont de part et d’autre. Si elles traversent les deux barrières, l’orientation est la même et les deux changements s’annulent dans la différence. Les deux options de chaque bougie diffèrent donc de 0 ou 2. En les additionnant, on remplit tous les points de la grille de pas 2, entre le minimum et le maximum. Un mot ouvert puis clos dans le couloir est de parité paire et contient donc zéro si ses extrêmes l’encadrent.
+
+425 bougies locales et 64 énumérations des 256 ordres confirment ce résultat pour les chemins modèles O-H-L-C / O-L-H-C, pas pour tout tracé intrabougie. Rejouer : `node research/trame_parallel/gram_crossing_residue.js`. Deux sorties identiques. Ne pas ajouter de cycle de prévision pour une coupe impossible.

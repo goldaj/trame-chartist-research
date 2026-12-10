@@ -1,0 +1,5 @@
+# GRAM · RÉSIDU-DE-FRANCHISSEMENT
+
+Chaîne de huit bougies OHLC synthétiques où l’ouverture reprend la clôture précédente, deux trajectoires simples O-H-L-C ou O-L-H-C par bougie. Deux barrières fixes ±0,5 par rapport à l’ouverture initiale. À chaque préfixe clos dans le couloir, calculer l’ensemble des différences entre nombres de franchissements haut et bas, avec ordre inconnu. Fermer si égalité 0 impossible alors que l’intervalle min–max contient 0. Témoin par min/max, et comparaison à un ordre imposé. Vérifier la récurrence par énumération des 2^8 ordres sur un sous-lot. Aucun prix ou fit. Cela ne borne pas les vrais passages intrabougie, seulement ces deux chemins modèles.
+
+Le premier passage donne zéro déclenchement dans le couloir. Vérifier l'explication structurelle avant tout transfert : chaque bougie décale la différence de possible de 0 ou de ±2 lorsqu'on inverse l'ordre, et les ensembles de chaque préfixe remplissent exactement une grille à pas de deux. Vérifier 32 768 préfixes et toutes les bougies d’un petit espace d’états. Aucun ajustement, pas de nouveau test directionnel.
