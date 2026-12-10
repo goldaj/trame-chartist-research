@@ -1,6 +1,7 @@
 # Analyses et preuves expérimentales
 
 ## Grammaires indépendantes et frontières de motifs
+- [H1-1068 INSERTION UNIQUE](experiments/20261210_s3r_exotic_unique_insertion_echo/REPORT.md) : 55,655 % contre 55,714 % CUT et 55,683 % sans le symbole inséré.
 - [H1-1067 SIMPSON PAR VOLUME](experiments/20261210_s3r_exotic_simpson_volcells/REPORT.md) : 55,662 % contre 55,714 % CUT à seulement 228 clôtures.
 - [H1-1066 CAUSES DU CODE ORDONNÉ](experiments/20261210_s3r_exotic_ordered_code_causes/REPORT.md) : 55,659 % contre 55,714 % CUT, malgré deux causes séparées.
 - [H1-1065 CODE ORDONNÉ](experiments/20261210_s3r_exotic_ordered_prefix_code/REPORT.md) : 55,663 % contre 55,714 % CUT et 55,663 % sans le montant de la pénalité.
