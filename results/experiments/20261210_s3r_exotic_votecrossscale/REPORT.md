@@ -1,0 +1,3 @@
+# H1-1009 · Cinq votes sur trois échelles
+
+La préqualification sans fit donne 7 343 / 43 800 origines coupées et 5 785 / 2 962 coupes TRAIN avant ajustement. L’essai donne **55,668 %** contre **55,714 %** CUT (−0,046 point, IC mensuel apparié [−0,111 ; +0,021] point). Le témoin triplet s’active 22 287 fois et donne 55,706 %, les trois derniers votes 55,677 %, la durée seule 55,659 %. La pluralité des échelles normalisées et des votes ne fournit aucun gain établi. Variante de la famille du vote cyclique, registre inchangé. Deux rejeux, aucun prix ni prédiction par cas, réserve fermée. Rejouer : `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/token_grammar/votecrossscale_h1_1009.py /tmp/trame-h1009`.
