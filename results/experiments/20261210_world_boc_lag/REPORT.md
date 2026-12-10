@@ -1,0 +1,6 @@
+# WORLD · Le bloc devises n’est pas persistant à une semaine
+Sur le calendrier 2017-05-01 à 2021-12-31, le mot à deux champs CHF/USD et EUR/USD (sens de la variation entre deux observations avec zone neutre de ±5 points de base) coïncide à **24,39 %** à H+1 (9 936/40 731) et **24,40 %** à J+1 (414/1 697) avec le mot de l’horloge nominale, lorsque la même source est retardée de sept jours calendaires. La couverture reste élevée mais l’âge médian est de 185,5 h et 171,5 h respectivement ; 1 163 et 1 162 publications distinctes, pas autant d'observations indépendantes que d’heures.
+
+La [Banque du Canada](https://www.bankofcanada.ca/rates/exchange/background-information-on-foreign-exchange-rates/) indique une publication régulière à 16 h 30 ET mais des exceptions, et les dates indiquées dans le [corpus Valet](https://www.bankofcanada.ca/valet/observations/group/FX_RATES_DAILY/json?start_date=2017-05-01&end_date=2021-12-31) ne prouvent pas l’heure réelle. Le retard est un test de sensibilité, ni une borne de disponibilité garantie ni une preuve que le mot nominal était connu. Il ne faut pas substituer aveuglément le mot retardé au mot frais. Pas de modèle BTC ni accès à la réserve.
+
+Rejouer avec `python research/trame_parallel/world_boc_lag.py CHEMIN_DU_JSON_VALET` (corpus épinglé, deux sorties identiques).
