@@ -1,0 +1,3 @@
+# H1-1060 · Durée de séjour entre escales antipodales
+
+Garder exactement les frontières H1-1059. À chaque fermeture sans reste, coder la masse, la plus longue durée et le centre temporel des intervalles entre première et dernière visite de chaque escale de la grille paire, normalisés par longueur. Contrôles à masque, taille et tête identiques : ancien contenu, masse seule, maximum seul, durée et histogramme. Fixture de séjour exact et contrôle que la courbe différence cumule uniquement 0 ou 1 sur fenêtres sans reste. TRAIN prédéfini, CUT, 43 800 origines MONITOR, deux exécutions identiques à un seul CPU dans un budget total de 60 s au calcul. Cas privés, pas de réserve 2022–26. Variante d’encodage, pas de nouvelle frontière canonique.
