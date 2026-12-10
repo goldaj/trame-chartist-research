@@ -1,0 +1,3 @@
+# WORLD · Poids de transition et faux mouvements
+
+Selon le tableau 5 de l'EIA, le poids du nouvel échantillon croît de 1/8 chaque semaine entre le 13 juillet et le 31 août 2018. Isoler l'effet exact du changement de poids sur la différence hebdomadaire, en arithmétique multipliée par huit. Énumérer des scénarios synthétiques avant toute lecture de la série BTC : écarts entre échantillons −20 à +20, variations initiales −10 à +10 et huit incréments. Les scénarios ne sont pas des taux historiques. Identifier l'archive officielle de révisions et ne pas la traiter comme une archive première publication sans examen.
