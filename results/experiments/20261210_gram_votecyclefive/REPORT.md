@@ -1,0 +1,3 @@
+# GRAM · VOTE CYCLIQUE À CINQ CLASSEMENTS
+
+Sur 7 776 mots, **540** donnent un cycle. Dans **six** groupes à mêmes effectifs par gagnant et par parité, certains mots cyclent et d’autres non. Exemple à mêmes marginales : `201,201,102,012,012` ne cycle pas, `210,201,120,012,012` cycle. Les 540 mots cycliques contiennent une sous-séquence cyclique de trois votes, mais parmi les 2 460 mots qui en contiennent une, **1 920 ne cyclent pas** à cinq. Les marginales ne suffisent donc plus, et un triplet cyclique n’est qu’une condition nécessaire sur cette expérience. Renommage conservé, double rejeu, aucun marché. Pour un essai causal, maintenir vote à cinq, témoin triplet et masque de disponibilité appariés.
