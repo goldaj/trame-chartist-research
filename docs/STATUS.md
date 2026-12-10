@@ -2,10 +2,11 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **356 grammaires distinctes**, **1 957 cycles et audits** (1027 horaires, 930 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **356 grammaires distinctes**, **1 958 cycles et audits** (1028 horaires, 930 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : RÉCURRENCES SANS ORIGINE](../results/experiments/20261210_s3r_exotic_recurrence_origin/REPORT.md) : 55,709 % contre 55,714 % CUT et 55,703 % au code unique.
 - [H+1 : SANS PULSATION COMMUNE](../results/experiments/20261210_s3r_exotic_nobeat/REPORT.md) : aucune coupe stricte sur 43 800 origines ; le témoin PGCD simple donne 55,752 % sans gain confirmé.
 - [H+1 : PGCD CONTRE QUATRE IMPULSIONS](../results/experiments/20261210_s3r_exotic_eventgcd/REPORT.md) : 55,752 % contre 55,714 % CUT et 55,750 % pour la quatrième impulsion sur le même masque.
+- [H+1 : RETOUR CENTRÉ ET REPLI](../results/experiments/20261210_s3r_exotic_centered/REPORT.md) : 55,720 % contre 55,714 % CUT et 55,734 % pour le retour ordinaire.
 - [J+1 : RETOUR CENTRÉ ET REPLI](../results/experiments/20261210_s3r_d1_centered/REPORT.md) : 52,885 % contre 54,521 % TWIN.
 - [J+1 : DÉSACCORD PARTIEL DES VOIX](../results/experiments/20261210_s3r_d1_shear/REPORT.md) : 53,724 % contre 54,521 % pour TWIN, pas de gain robuste.
 - [H+1 : DÉSACCORD PARTIEL DES VOIX](../results/experiments/20261210_s3r_exotic_shear/REPORT.md) : 55,675 % contre 55,714 % CUT et 55,686 % pour le témoin au même masque.
