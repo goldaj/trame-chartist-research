@@ -1983,3 +1983,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - H1-976 [ROOT-QUOTIENT](experiments/20261210_s3r_exotic_rootquotient/REPORT.md) : 55,686 % contre 55,714 % CUT.
 
 - D1-888 [HARMONIC-GOLD](experiments/20261210_s3r_d1_harmonicgold/REPORT.md) : 51,919 % contre 56,217 % TWIN sur mêmes dates.
+
+- H1-977 [EDIT-ALIGN](experiments/20261210_s3r_exotic_editalign/REPORT.md) : 55,731 % contre 55,714 % CUT ; gain non établi.
