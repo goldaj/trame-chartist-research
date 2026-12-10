@@ -1,0 +1,3 @@
+# GRAM · Quand quatre résistances séparent enfin les deux agrégations
+
+Sur l'alphabet 1–4, chercher un préfixe où la voie de plus faible résistance minimale est favorisée aussi par la somme arithmétique, mais contredite par la conductance (12/R). Énumérer tous les histogrammes appariés par longueur jusqu'à 16. Distinguer égalité et avantage strict arithmétique ; dériver la plus petite longueur puis construire un ordre causal où chemin minimal et conductance se sont auparavant accordés. Comparer à l'impossibilité stricte pour les rangs 1–3. Aucun marché ; une variante de la même famille, pas une nouvelle grammaire canonique.
