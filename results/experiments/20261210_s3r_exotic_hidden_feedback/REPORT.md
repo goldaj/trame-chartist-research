@@ -1,0 +1,5 @@
+# H1-1084 · RÉTROACTIONS CACHÉES
+
+[Protocole](PROTOCOL.md), [empreintes](FREEZE.sha256) et [code](../../../research/trame_parallel/s3r_exotic_hidden_feedback.py) gelés avant fit. Premier préfixe où un seul des deux automates binaires peut reproduire les signes observés. Deux historiques décalés ne sont jamais traités comme origines indépendantes. Les 16 384 fixtures vérifiées dans GRAM sont revérifiées vectoriellement, et les deux relectures des résultats concordent à l'octet.
+
+**28 902 clôtures** sur 43 800 origines, **55,690 %** de précision équilibrée vs **55,714 %** CUT. Durée seule 55,696 %, histogrammes 55,672 %, corps retardé 55,698 %, gagnant retardé à frontières fixes 55,703 %. Différence contre durée −0,0055 point, intervalle apparié mensuel 95 % [−0,0575 ; +0,0443] point. Avec TRAIN 2015–16, le candidat fait 55,746 % mais le témoin de même durée 55,749 % ; avec 2012–16, 55,454 % contre 55,485 %. Le nouveau découpage ne justifie aucune promotion. Aucun accès à la réserve ni export par cas.
