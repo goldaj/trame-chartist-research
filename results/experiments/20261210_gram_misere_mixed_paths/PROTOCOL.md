@@ -1,0 +1,3 @@
+# GRAM · Jeux normal et misère en présence des deux parités
+
+Sur le même graphe qu'en H1-1086, étiqueter les parités des longueurs de tous les chemins maximaux du premier sommet jusqu'à un état bloqué. S'ils ont tous même parité, le gagnant est forcé quel que soit le choix des coups, et inversé entre normal et misère. Après accord, chercher une divergence stratégique à l'instant où la longueur peut être paire ou impaire. Comparer à l'ancienne coupure. Vérifier 4^9 flux quaternaires, avec parités calculées par masque et par énumération de chemins sur les préfixes des flux qui clôturent. Pas de BTC ni d'ajustement.
