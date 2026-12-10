@@ -2,7 +2,7 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **353 grammaires distinctes**, **1 950 cycles et audits** (1024 horaires, 926 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **353 grammaires distinctes**, **1 951 cycles et audits** (1024 horaires, 927 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : RÉCURRENCES SANS ORIGINE](../results/experiments/20261210_s3r_exotic_recurrence_origin/REPORT.md) : 55,709 % contre 55,714 % CUT et 55,703 % au code unique.
 - [H+1 : SANS PULSATION COMMUNE](../results/experiments/20261210_s3r_exotic_nobeat/REPORT.md) : aucune coupe stricte sur 43 800 origines ; le témoin PGCD simple donne 55,752 % sans gain confirmé.
 - [J+1 : CORDE RÉSISTANTE](../results/experiments/20261210_s3r_d1_chordrobust/REPORT.md) : 53,944 % contre 54,521 % pour TWIN ; le témoin apparié ne confirme pas son petit excédent.
@@ -13,6 +13,7 @@
 - [H+1 : PIVOTS DE VISIBILITÉ DISJOINTS](../results/experiments/20261210_s3r_exotic_dualvis/REPORT.md) : 55,720 % contre 55,714 % CUT sur le TRAIN long, mais 55,572 % sur le court et gain non confirmé.
 - [J+1 : TRADUCTION À DEUX DIALECTES](../results/experiments/20261210_s3r_d1_translate/REPORT.md) : 53,385 % contre 54,521 % pour TWIN, même score que le conflit global sur le masque apparié.
 - [H+1 : TRADUCTION À DEUX DIALECTES](../results/experiments/20261210_s3r_exotic_translate/REPORT.md) : 55,686 % contre 55,714 % CUT ; ni le contexte de mèche ni le veto global ne battent la durée.
+- [J+1 : DUO DE MESURES](../results/experiments/20261210_s3r_d1_duomesures/REPORT.md) : 53,749 % contre 54,521 % pour TWIN, témoin complémentaire 53,181 %.
 - [H+1 : DUO DE MESURES](../results/experiments/20261210_s3r_exotic_duomesures/REPORT.md) : 55,688 % contre 55,714 % CUT ; les rythmes complémentaires font 55,767 % à titre exploratoire.
 - [H+1 : DUO À DENSITÉ CONSTANTE](../results/experiments/20261210_s3r_exotic_duodensity/REPORT.md) : 55,695 % contre 55,714 % CUT ; le rythme coupe près de 90 % des fenêtres.
 - [H+1 : LETTRE RÉCUPÉRABLE](../results/experiments/20261210_s3r_exotic_letter/REPORT.md) : 55,675 % contre 55,714 % CUT ; ni le sélectif ni le témoin plus permissif ne montrent de gain robuste.
