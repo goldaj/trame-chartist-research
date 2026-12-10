@@ -85,6 +85,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [921 FRONTIÈRE SANS REPLI](experiments/20261210_s3r_d1_norepli/REPORT.md) : 54,114 % contre 54,521 % pour TWIN ; la durée seule reste devant.
 - [920 MÉDIANES NON COMMUTATIVES](experiments/20261210_s3r_d1_mednon/REPORT.md) : 54,097 % contre 54,521 % pour TWIN, sur 45 oppositions strictes.
 - [919 COIN-MASSE](experiments/20261210_s3r_d1_hiddenmass/REPORT.md) : 54,360 % contre 54,521 % pour TWIN ; la géométrie ne dépasse pas le repère.
 - [918 COUPE EN PHASE](experiments/20261210_s3r_d1_coupephasefour/REPORT.md) : 54,037 % contre 54,521 % pour TWIN ; le premier parseur seul donne 54,902 % sans gain confirmé.
