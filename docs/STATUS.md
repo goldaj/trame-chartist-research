@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **280 grammaires distinctes**, **1 789 cycles et audits** (937 horaires, 852 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **281 grammaires distinctes**, **1 790 cycles et audits** (938 horaires, 852 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : AFFINEBREAKH](../results/experiments/20261210_s3r_exotic_affinebreak/REPORT.md) : 55,726 % contre 55,714 % CUT ; IC de la différence [−0,034 ; +0,056] point, pas de gain établi.
 - [H+1 : REPAIRWITNESS](../results/experiments/20261210_s3r_exotic_repairwitness/REPORT.md) : 55,667 % contre 55,714 % CUT. À frontière identique, la variante sans descripteurs du témoin atteint 55,708 %.
 - [H+1 : REPAIRWITNESS-ALIAS](../results/experiments/20261210_s3r_exotic_repairwitness_alias/REPORT.md) : simplification exacte sur 100 000 cas synthétiques et 43 800 origines ; aucun nouveau score.
 - [J+1 : CRITICALPAIR](../results/experiments/20261210_s3r_d1_criticalpair/REPORT.md) : 54,402 % contre 54,521 % TWIN ; avantage non établi.
