@@ -1987,3 +1987,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - H1-977 [EDIT-ALIGN](experiments/20261210_s3r_exotic_editalign/REPORT.md) : 55,731 % contre 55,714 % CUT ; gain non établi.
 
 - D1-889 [EDIT-ALIGN](experiments/20261210_s3r_d1_editalign/REPORT.md) : 53,266 % contre 54,521 % TWIN.
+
+- H1-978 [EDIT-BAND](experiments/20261210_s3r_exotic_editband/REPORT.md) : 55,729 % contre 55,714 % CUT ; gain non établi.
