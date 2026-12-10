@@ -1,0 +1,4 @@
+# WORLD · Ce que les signes seuls perdent
+Une table apprise sur 2017–19 récupère **452/731 mots** (61,8 %) sur 2020–21 à partir des signes bruts des transactions, des blocs et des frais quotidiens. En omettant les blocs, elle n’en récupère que 345 (47,2 %), contre 184 (25,2 %) pour le mot fixe. Même à partir des 27 triplets de signes, aucun décodeur déterministe de ce seul triplet ne peut récupérer plus de **472/731 (64,6 %)** sur ce lot : plusieurs mots de ratios partagent le même triplet brut. Conserver les ratios ou assez de précision des valeurs continues si l'on souhaite les reconstruire.
+
+Ce calcul porte sur la restitution contemporaine, pas sur la prévision du BTC ni sur ce qui était publié à une heure donnée. Deux relectures identiques de l’export épinglé par WORLD-CHAIN-INTENSITY, sans diffusion des observations. Rejouer : `PYTHONPATH=. python research/trame_parallel/world_chain_signloss.py EXPORT_COINMETRICS`.
