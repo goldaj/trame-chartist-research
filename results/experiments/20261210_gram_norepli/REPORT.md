@@ -1,0 +1,3 @@
+# GRAM · Frontière sans repli
+
+Quand les deux segments ont plusieurs découpages optimaux, choisir le plus à gauche peut donner une fausse impression de rupture. Sur **19 683** mots, garder toutes les solutions et fermer seulement quand aucune solution précédente ne reste optimale donne **6 804** coupes, contre **11 544** si l’on suit le premier indice. La règle élimine **4 740** coupes et en retarde **216**. Pour `100101100`, le premier indice change à 6, mais l’ensemble des solutions n’est entièrement remplacé qu’à 9. On reproduit aussi les 918 bascules strictes de parité du témoin historique. Double rejeu et contrôle des préfixes. Aucun marché ; avant fit, conserver masque commun et témoin durée.
