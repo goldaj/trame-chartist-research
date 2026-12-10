@@ -1,0 +1,5 @@
+# WORLD · Le rapport USDC/USDT rend la composition symétrique
+
+Une même bande de ±0,5 % environ sur les parts ne donne pas les mêmes symboles selon que l’on lit la part USDC ou la part USDT Ethereum : **296/1 093** désaccords à un jour (27,1 %), 230/1 087 à sept jours (21,2 %), 77/1 064 à trente (7,2 %). Dans chacun, le plus gros stablecoin au début de la fenêtre reste neutre. Le rapport USDC/USDT inverse exactement le signe si l’on inverse les deux actifs, et détecte 83 mouvements quotidiens de composition que les deux parts laissent neutres. Les signes de variation du total et du rapport diffèrent dans 402 cas quotidiens : gardons ces deux champs distincts si la donnée devient admissible à l’horloge du modèle.
+
+Cache Coin Metrics Ethereum seulement, 2019–21. Aucune hypothèse de disponibilité à la date d’observation ni de couverture inter-chaînes. Aucun ajustement ou résultat BTC. Rejouer : `PYTHONPATH=. python research/trame_parallel/world_stable_logodds.py stable_supply_sources`. Deux sorties identiques.
