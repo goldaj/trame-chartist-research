@@ -1,0 +1,3 @@
+# GRAM · Le troisième mot rend le dictionnaire ambigu
+
+Fixer deux entrées à partir des 2 puis 3 premiers symboles d'un préfixe. Si ces deux entrées admettent déjà deux lectures d'une chaîne, s'abstenir. Le troisième mot se construit sur les 3 à 6 symboles suivants ; ignorer un mot identique à une entrée précédente et couper au premier dictionnaire de trois entrées distinctes non uniquement décodable. Détecter par ensemble de suffixes résiduels (critère [Sardinas–Patterson, preuve](https://www.sciencedirect.com/science/article/pii/S001999586380011X)). Vérifier par recherche qui garde les deux suites de mots et reproduit la même chaîne concaténée. Énumérer tous les mots binaires de longueur 11 ; comparer ensuite à simple inclusion de préfixe. Aucun fit ni réserve.
