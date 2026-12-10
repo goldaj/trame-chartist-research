@@ -1,0 +1,3 @@
+# GRAM · LATENCE-MOMENT
+
+Coder la pente temporelle d’un mot de mouvements ternaires par M=Σ(2i−n+1)qᵢ (indices 0…n−1). Les lettres zéro deviennent des signes latents ±1, indépendamment, comme témoin d’incertitude (pas de prix inventé). Le signe global est certifié si tout remplacement garde le signe. Première coupe de longueur ≥4 lorsque le signe du moment s’oppose au signe du cumul mais reste certifié sous tous les remplacements zéro (on ne demande pas la robustesse du cumul). Comparer au moment naïf et au cumul robuste seul. Vérifier les extrêmes exhaustivement sur mots de longueur 6 et les différences de frontière sur 3^8 mots. Aucun prix ni fit.
