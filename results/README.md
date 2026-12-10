@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [DOMINANCE DES AMPLITUDES](experiments/20261210_s3r_exotic_dominance/REPORT.md) : 55,752 % contre 55,714 % CUT et 55,764 % pour la durée seule.
+
 - [RETOUR CENTRÉ ET REPLI](experiments/20261210_s3r_exotic_centered/REPORT.md) : 55,720 % contre 55,714 % CUT et 55,734 % pour le retour ordinaire.
 
 - [PGCD CONTRE QUATRE IMPULSIONS](experiments/20261210_s3r_exotic_eventgcd/REPORT.md) : 55,752 % contre 55,714 % CUT et 55,750 % pour la quatrième impulsion sur le même masque.
