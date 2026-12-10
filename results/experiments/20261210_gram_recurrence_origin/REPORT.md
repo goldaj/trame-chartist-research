@@ -1,0 +1,3 @@
+# GRAM · Récurrences sans origine privilégiée
+
+Dans le codage unique, réfléchir les signes change 648 premières frontières sur 2 187 mots. Exiger un désaccord au même préfixe pour au moins deux des trois translations modulo 3 donne **486 coupes**, autant qu’avec le code unique, mais pas les mêmes : pour `2100000`, aucune coupe avec le code de départ, une à la quatrième lettre avec le vote. La règle agrégée est inchangée pour toutes les six permutations des trois lettres (13 122 contrôles). L’unanimité n’émet aucune coupe dans ce banc d’essai, ce n’est pas une preuve hors de cette longueur. Deux rejeux, aucun marché, même famille. Prochain comparatif : l’ancien code, vote majoritaire et durée sur cohorte identique.
