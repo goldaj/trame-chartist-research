@@ -1,0 +1,5 @@
+# H1-1092 · COUVERTURE COMPLÉMENTAIRE
+
+[Protocole](PROTOCOL.md) et [code](../../../research/trame_parallel/s3r_exotic_complementary_coverage_v2.py). On clôture dès que les deux répertoires incomplets couvrent à eux deux tous les triplets binaires en sous-suites, les deux paires étant complètes. Le premier contrôle a repéré un débordement du masque à 8 bits ; la [correction](MASK_FIX.md) a été gelée avant fit. Les 65 536 cas contrôlés sont ensuite reproduits et les deux replays privés concordent à l'octet.
+
+**9 105 clôtures** sur 43 800 origines, contre 15 431 pour la règle de simple comptage et 1 323 avec motifs contigus. **55,654 %** contre **55,714 %** CUT, **55,662 %** pour la durée seule, 55,668 % pour le comptage et 55,700 % pour les triplets contigus. Différence de −0,0073 point face à durée ; intervalle apparié mensuel 95 % [−0,0258 ; +0,0109] point. Avec TRAIN 2015–16/2012–16, le candidat fait 55,687 % et 55,452 %. Aucun gain robuste, une nouvelle famille et pas d'accès à la réserve ni export par cas.
