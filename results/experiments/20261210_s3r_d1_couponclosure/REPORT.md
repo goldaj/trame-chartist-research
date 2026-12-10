@@ -1,0 +1,4 @@
+# D1-875 · Avoir toutes les lettres ne suffit pas
+COUPON-CLOSURE attend d’avoir vu depuis la coupe précédente les quatre combinaisons hausse/baisse × faible/forte amplitude. La frontière se produit sur **1 818 jours sur 1 826** (99,6 %) ; le modèle donne **53,122 % contre 54,521 % TWIN**, soit −1,399 point (IC mensuel [−2,601 ; −0,222]). Le témoin à coupes fixes obtient 53,215 % et le résumé sans coupe 53,317 %. Tourner les types d’amplitude ramène le témoin à 52,596 %, mais l’écart d’alignement n’est pas établi. Le découpage change 102 décisions et n'améliore pas le sens prévu.
+
+Précontrôle de minuit passé avant ajustement, protocole publié avant fit, sorties identiques aux deux replays et réserve fermée. Rejouer : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=. timeout 60 python research/token_grammar/couponclosure_d1_875.py /tmp/couponclosure875`.
