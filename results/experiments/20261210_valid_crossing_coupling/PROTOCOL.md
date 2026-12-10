@@ -1,0 +1,3 @@
+# VALID · Couplage des deux comptes de franchissements
+
+Dans le même modèle OHLC à deux chemins, conserver cette fois les franchissements haut et bas séparément. Chaque bougie ajoute un minimum fixe, puis éventuellement deux touches sur le haut, le bas, ou les deux ensemble. Déduire la faisabilité d’un couple via un compte partagé, et comparer à la grille rectangulaire qu’on aurait en supposant les barrières indépendantes. Vérifier par programmation dynamique sur 4 096 mots et leurs huit préfixes. Ce sont des comptes de chemins admissibles dans le modèle, pas des touches historiques observées ni des prévisions.
