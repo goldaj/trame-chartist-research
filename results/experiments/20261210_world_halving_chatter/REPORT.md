@@ -1,0 +1,3 @@
+# WORLD · Alertes avant le halving de 2020
+
+Sur 67 heures de suivi (un seul événement), chaque horloge entre une fois dans la zone des 24 h et n’en ressort pas. Exiger deux heures consécutives retarde chaque alerte d’une heure : l’horloge du jour passe de 2 à 1 heures d’alerte prématurée, l’horloge fixe passe de 2 à 3 heures d’alerte tardive et celle de la semaine de 1 à 2. Le filtre ne supprime donc aucun va-et-vient sur ce cas ; il ne fait que décaler le compromis. Heure d’événement selon la même bande confirmée que l’audit d’origine. Deux rejeux, aucun prix, aucun fit, pas de généralisation à d’autres halvings.

@@ -1,0 +1,2 @@
+# WORLD · Stabilité des alertes avant halving
+Avant calcul : reprendre la même bande confirmée (six blocs + une heure), le même objectif de hauteur 630000 et le même support de 1 à 432 blocs de WORLD-HALVING-CLOCK. Reproduire les alertes « ETA ≤24 h » d’après 10 min, dernière journée et dernière semaine ; comparer chaque règle au filtre causal exigeant deux heures de même état pour passer d’un état à l’autre. Compter entrées, sorties, faux positifs/négatifs sur ce seul événement. Aucun ajustement, signal de prix ou extrapolation.
