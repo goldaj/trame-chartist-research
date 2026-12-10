@@ -1,0 +1,5 @@
+# GRAM · Le code ordonné compare quatre paires autorisées
+
+Avec quatre classes et n symboles, le meilleur code libre économise `max(0, 2 × plus grand effectif + deuxième − n)` bits par rapport au code fixe deux bits. Un code ordonné calcule la même économie, mais le premier terme doit venir d’un bord de l’alphabet, et seuls quatre couples orientés sont admissibles : (0,1), (0,3), (3,0), (3,2). Cela reproduit exactement la décision de pénalité sans arbre à reconstruire.
+
+Sur 810 000 histogrammes positifs, 377 790 sont pénalisés ; **88 410 ont pourtant leur maximum unique au bord**. Exemple (1,2,1,3) : le bord haut le plus fréquent n’a pas accès à la seconde classe la plus lourde. Un simple témoin « maximum intérieur » manquerait ces cas. L’information est dans la géométrie des effectifs, pas une syntaxe du chemin à préfixe fixé ; les transitions entre préfixes gardent leur causalité. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/gram_ordered_code_geometry.js) · [Métriques](metrics.json). Deux exécutions identiques, aucun prix ou fit.
