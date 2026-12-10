@@ -1,0 +1,2 @@
+# VALID · Appariement des horloges incompatibles
+Tester H1-1082/D1-982 à seuil inchangé contre la référence, durée, histogramme, égalité seule, conflit sans égalité et volume permuté à frontières fixes ou libres. Compter corrections/erreurs et vérifier si l’égalité de score avec la durée à J+1 correspond réellement aux mêmes décisions (puis probabilités). Aucun réajustement ni réserve, seulement agrégats.
