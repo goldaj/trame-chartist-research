@@ -101,6 +101,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [930 RETOUR CENTRÉ ET REPLI](experiments/20261210_s3r_d1_centered/REPORT.md) : 52,885 % contre 54,521 % TWIN.
 - [929 DÉSACCORD PARTIEL DES VOIX](experiments/20261210_s3r_d1_shear/REPORT.md) : 53,724 % contre 54,521 % pour TWIN, pas de gain robuste.
 - [928 TROIS LEADERS POSSIBLES](experiments/20261210_s3r_d1_hallrank/REPORT.md) : 54,147 % contre 54,521 % pour TWIN.
 - [927 DUO DE MESURES](experiments/20261210_s3r_d1_duomesures/REPORT.md) : 53,749 % contre 54,521 % pour TWIN, témoin complémentaire 53,181 %.
