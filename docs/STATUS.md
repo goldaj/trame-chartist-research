@@ -2,7 +2,7 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **285 grammaires distinctes**, **1 795 cycles et audits** (941 horaires, 854 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **285 grammaires distinctes**, **1 796 cycles et audits** (941 horaires, 855 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : JOINCERT](../results/experiments/20261210_s3r_exotic_joincert/REPORT.md) : 55,706 % contre 55,714 % CUT ; 99,41 % des émissions à trois lettres.
 - [H+1 : PHASECONSENSUS-GATE](../results/experiments/20261210_s3r_exotic_phaseconsensus_gate/REPORT.md) : le précontrôle binaire ne fournit pas le témoin requis à neuf lettres ; aucun ajustement.
 - [H+1 : SOLOQUANT](../results/experiments/20261210_s3r_exotic_soloquant/REPORT.md) : 55,699 % contre 55,714 % CUT, écart non établi.
@@ -11,6 +11,7 @@
 - [H+1 : REPAIRWITNESS-ALIAS](../results/experiments/20261210_s3r_exotic_repairwitness_alias/REPORT.md) : simplification exacte sur 100 000 cas synthétiques et 43 800 origines ; aucun nouveau score.
 - [J+1 : CRITICALPAIR](../results/experiments/20261210_s3r_d1_criticalpair/REPORT.md) : 54,402 % contre 54,521 % TWIN ; avantage non établi.
 - [J+1 : CRITICALPAIR-ALIAS](../results/experiments/20261210_s3r_d1_criticalpair_alias/REPORT.md) : deux champs déterminés par le dernier symbole ; 729 triplets vérifiés, pas de nouveau score.
+- [J+1 : CPIMOTOR](../results/experiments/20261210_s3r_d1_cpimotor/REPORT.md) : 55,226 % contre 56,240 % TWIN sur les mêmes 725 jours.
 - [J+1 : PALIRUN](../results/experiments/20261210_s3r_d1_palirun/REPORT.md) : 53,648 % contre 54,521 % TWIN ; aucun gain.
 - [J+1 : CONDORBAR](../results/experiments/20261210_s3r_d1_condorcet/REPORT.md) : 54,351 % contre 54,521 % TWIN, pas de gain établi.
 - [J+1 : VOLUMEVETO](../results/experiments/20261210_s3r_d1_volumeveto/REPORT.md) : 54,334 % contre 54,521 % TWIN, aucun gain établi.
