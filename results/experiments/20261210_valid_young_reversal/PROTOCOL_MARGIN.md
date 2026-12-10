@@ -1,0 +1,2 @@
+# Sensibilité au voisinage du seuil
+Le premier placebo décale les décisions vers des probabilités du repère potentiellement très éloignées du seuil. Contrôle supplémentaire fixé avant son calcul, après lecture du premier : stratifier de plus par marge absolue (bornes 0,001 / 0,003 / 0,01 / 0,03) et conserver les mêmes labels, candidats, mois et graine. Si la distribution n’est pas centrée près de zéro, ne pas interpréter le comptage comme un test de gain contre le repère. Rapporter le nombre de strates contenant des bascules mixtes, sans tirer de p-valeur. Deux replays.
