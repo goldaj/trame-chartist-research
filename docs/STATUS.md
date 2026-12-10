@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **336 grammaires distinctes**, **1 906 cycles et audits** (997 horaires, 909 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **337 grammaires distinctes**, **1 907 cycles et audits** (998 horaires, 909 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : BLOC-QUORUM M1](../results/experiments/20261210_s3r_exotic_blockquorum/REPORT.md) : 55,604 % contre 55,714 % CUT.
 - [J+1 : BLOC-SANS-ISSUE M1](../results/experiments/20261210_s3r_d1_blockdead/REPORT.md) : 54,129 % contre 54,521 % TWIN.
 - [H+1 : BLOC-SANS-ISSUE M1](../results/experiments/20261210_s3r_exotic_blockdead/REPORT.md) : 55,577 % contre 55,714 % CUT.
 - [J+1 : RYTHME-PASSEPORT](../results/experiments/20261210_s3r_d1_rhythmpass/REPORT.md) : 52,758 % contre 54,521 % TWIN.
