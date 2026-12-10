@@ -1,0 +1,3 @@
+# WORLD · Comparer deux classeurs LMCI sur leur période commune
+
+À partir des classeurs officiels des éditions du 8 décembre 2016 et du 12 novembre 2020, apparier au mois et compter les changements de signe niveau / dynamique sur janvier 2013 à novembre 2016. Conserver dates de publication, empreintes et écarts, sans supposer de disponibilité à la date d'observation. Ne pas réintégrer rétroactivement les valeurs de 2020 dans TRAIN, ne pas utiliser de prix ni ajuster de modèle. Deux répétitions sur les mêmes octets. L'édition d'octobre 2020 a été omise de ce premier rapprochement après expiration du téléchargement.
