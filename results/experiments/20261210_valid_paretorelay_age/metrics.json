@@ -1,0 +1,92 @@
+{
+  "closed_relay": 1022,
+  "counts": {
+    "cross": 1441,
+    "old_equal": 711,
+    "phase_even": 711,
+    "phase_odd": 711,
+    "recent_equal": 711
+  },
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "n_long": 1441,
+  "n_short": 711,
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.018146798342935037,
+          0.003553570874729929
+        ],
+        "delta": -0.007119247854088906,
+        "lower_corrected": -0.020275611730940998
+      },
+      "cross-old_equal": {
+        "ci95": [
+          -0.011371391897755462,
+          0.014106046033559888
+        ],
+        "delta": 0.001608603676498066,
+        "lower_corrected": -0.01396632104314563
+      },
+      "cross-phase_even": {
+        "ci95": [
+          -0.004346537415702653,
+          0.008894650997698393
+        ],
+        "delta": 0.0023724792408066353,
+        "lower_corrected": -0.005439183342971052
+      },
+      "cross-phase_odd": {
+        "ci95": [
+          -0.0006794365275660546,
+          0.009064457662184517
+        ],
+        "delta": 0.004236311482630595,
+        "lower_corrected": -0.001616753734209859
+      },
+      "cross-recent_equal": {
+        "ci95": [
+          0.009104326772728637,
+          0.036428949474686785
+        ],
+        "delta": 0.02272016933178389,
+        "lower_corrected": 0.007316179703618891
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5380863770697347,
+        "brier": 0.24770418106664407,
+        "changed_vs_reference": 81
+      },
+      "old_equal": {
+        "ba": 0.5364777733932367,
+        "brier": 0.24780125745387133,
+        "changed_vs_reference": 163
+      },
+      "phase_even": {
+        "ba": 0.5357138978289281,
+        "brier": 0.2477214483123786,
+        "changed_vs_reference": 73
+      },
+      "phase_odd": {
+        "ba": 0.5338500655871041,
+        "brier": 0.24769623803599347,
+        "changed_vs_reference": 96
+      },
+      "recent_equal": {
+        "ba": 0.5153662077379508,
+        "brier": 0.24775869397073716,
+        "changed_vs_reference": 222
+      }
+    }
+  },
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b"
+}
