@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **377 grammaires distinctes**, **2 023 cycles et audits** (1062 horaires, 961 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **377 grammaires distinctes**, **2 024 cycles et audits** (1062 horaires, 962 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : SILENCE TERMINAL](../results/experiments/20261210_s3r_d1_echo_terminal/REPORT.md) : 54,360 % contre 53,843 % pour le token riche, mais 54,521 % TWIN.
 - [H+1 : SILENCE TERMINAL](../results/experiments/20261210_s3r_exotic_echo_terminal/REPORT.md) : 55,703 % contre 55,714 % CUT et 55,701 % à durée seule.
 - [J+1 : SÉJOURS ANTIPODAUX](../results/experiments/20261210_s3r_d1_antidwell/REPORT.md) : 53,919 % contre 54,521 % TWIN ; masse et maximum seuls font mieux que la combinaison.
 - [J+1 : ÉCHO DES FILES](../results/experiments/20261210_s3r_d1_gap_echo/REPORT.md) : 53,843 % contre 54,521 % TWIN et 53,876 % à durée seule.
