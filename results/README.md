@@ -1896,6 +1896,7 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 
 - H1-948 [PERSPECTRUM-GUARD](experiments/20261210_s3r_exotic_perguard/REPORT.md) : 55,723 % contre 55,714 % CUT ; préfixes à couverture complète.
 
+- H1-953 [BRAIDSQUARE](experiments/20261210_s3r_exotic_braidsquare/REPORT.md) : 55,691 % contre 55,714 % CUT.
 - H1-952 [RANKVETO](experiments/20261210_s3r_exotic_rankveto/REPORT.md) : 55,716 % contre 55,714 % CUT.
 - H1-951 [RANKVOTE](experiments/20261210_s3r_exotic_rankvote/REPORT.md) : 55,703 % contre 55,714 % CUT.
 - H1-950 [RANKTEAR](experiments/20261210_s3r_exotic_ranktear/REPORT.md) : 55,728 % contre 55,714 % CUT ; aucun gain établi.
