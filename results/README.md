@@ -1969,3 +1969,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - [gram_decouple_batch](experiments/20261210_gram_decouple_batch/REPORT.md) : diagnostic sans nouvel ajustement BTC.
 
 - D1-884 [SPLICE-PROOF](experiments/20261210_s3r_d1_spliceproof/REPORT.md) : 52,970 % contre 54,521 % TWIN.
+
+- H1-973 [SPLICE-JOINT](experiments/20261210_s3r_exotic_splicejoint/REPORT.md) : 55,620 % contre 55,714 % CUT.
