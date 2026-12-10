@@ -160,6 +160,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [969 VOISINS DE L’INSERTION](experiments/20261210_s3r_d1_insertion_neighbors/REPORT.md) : 53,961 % contre 54,521 % TWIN ; aucun motif ternaire sur 248 clôtures.
 - [968 INSERTION UNIQUE](experiments/20261210_s3r_d1_unique_insertion_echo/REPORT.md) : 54,419 % contre 54,521 % TWIN ; aucun gain établi.
 - [967 SIMPSON PAR VOLUME](experiments/20261210_s3r_d1_simpson_volcells/REPORT.md) : 11 clôtures et 53,436 % contre 54,521 % TWIN.
 - [966 CAUSES DU CODE ORDONNÉ](experiments/20261210_s3r_d1_ordered_code_causes/REPORT.md) : 53,563 % contre 54,521 % TWIN ; le sous-groupe de bord reste en dessous.
