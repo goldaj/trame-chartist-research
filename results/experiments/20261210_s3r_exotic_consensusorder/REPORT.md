@@ -1,0 +1,4 @@
+# H1-1073 · ORDRE DES DONATEURS
+Frontière inchangée : 1 917/43 800 origines. Le token complet obtient **55,675 %**, l’ancien **55,673 %**, l’ablation **55,677 %**, la parité seule **55,687 %**, la durée seule **55,661 %**, CUT **55,714 %**. Par rapport à CUT : −0,040 point, IC mensuel 95 % [−0,111 ; +0,031], 203 décisions déplacées ; face à l’ancienne représentation +0,002 point [−0,019 ; +0,025]. Le signe inversé donne exactement le même score comme un simple changement de coordonnées possible ; cela ne valide pas l’ordre. Le bras complet obtient 55,676 % avec 2015–16 et 55,393 % avec 2012–16. Deux rejeux identiques. Ne pas raffiner encore ce mécanisme sans information nouvelle ; ni valeur réservée ni ordre, pas de nouveau numéro canonique.
+
+`PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/consensusorder_h1_1073.py /tmp/trame-h1073a`
