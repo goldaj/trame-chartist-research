@@ -1,0 +1,5 @@
+# D1-937 · CYCLE DES ARÊTES IMPAIRES
+
+Sur 1 826 dates, 1 681 fermetures à cycle impair contre 1 770 sans annulation et 1 818 pour le retour ordinaire. Apprentissage long : **54,054 %**, contre **54,521 %** pour TWIN, **53,995 %** pour le cycle sans annulation au masque apparié, **53,741 %** pour la durée et **54,656 %** pour le premier retour simple. Le candidat perd −0,466 point, intervalle apparié mensuel à 95 % [−1,768 ; +0,824] points. La coupe change la couverture, mais son apport n’est pas reconnu à la précision équilibrée ; le témoin simple temporairement meilleur n’est pas une confirmation. Apprentissage court : candidat 53,893 % et témoin apparié 53,893 %. Ce port n'est pas une nouvelle famille.
+
+[Préenregistrement](https://github.com/goldaj/trame-chartist-research/commit/810bd73da348b8f60b60ca943ba78ff99189060e), contrôle UTC sur trois dates et double rejeu à l’identique. Rejouer : `PYTHONPATH=. OPENBLAS_NUM_THREADS=1 python research/token_grammar/cycleparity_d1_937.py /tmp/trame-d937`. Aucun prix ou cas publié, aucune réserve.
