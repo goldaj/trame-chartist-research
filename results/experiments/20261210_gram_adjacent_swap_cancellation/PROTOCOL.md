@@ -1,0 +1,3 @@
+# GRAM · Opposition des transports au même découpage
+
+À la première coupure coût d'échanges supérieur au remplacement, décomposer le coût en flux cumulés positifs et négatifs. Le minimum des deux mesure la part soutenue par des mouvements opposés. Vérifier 262 144 paires sur neuf positions, l'identité avec la demi-différence entre coût absolu et valeur absolue du moment signé, et chercher un cas à durée, coût absolu et remplacements égaux mais annulation différente. Futur contrôle : garder la frontière et les anciennes valeurs, tester l'ajout de l'annulation versus durée/présence. Aucun fit ici.
