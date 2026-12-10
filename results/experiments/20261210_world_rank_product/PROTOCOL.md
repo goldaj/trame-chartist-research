@@ -1,0 +1,3 @@
+# WORLD · Produit des rangs ou des probabilités
+
+Audit sans ajustement : comparer le produit des probabilités des modèles gelés au classement par produit des rangs marginaux croissants (ordre par ID pour ex æquo). Exclure les labels sans masse des propositions ordinales. Même taille 20, même ordre d'ID final, mêmes origines et trois métriques top 1, 5, 20. Mesurer les cinq blocs sur toutes les 6 599 origines H+1 et 274 J+1, et séparément les 17 annonces. Isoler aussi les trois blocs marché sur ces mêmes annonces, comme oracle macro précédent. Aucun choix de règle après lecture, aucune réserve ni direction BTC.
