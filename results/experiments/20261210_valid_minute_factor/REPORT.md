@@ -1,0 +1,4 @@
+# VALID · Séparer les signaux minute évite une partie de la baisse
+Pour COUPON-MINUTE, sur 1 826 dates communes, la fusion des champs avant lecture obtient **52,088 %**. La moyenne fixe des deux modèles qui ne changent chacun qu'un champ obtient **53,148 %** (+1,059 point, IC mensuel non corrigé [+0,196 ; +1,918]), et l'addition de leurs écarts à la lecture horaire **52,817 %**. Les deux s'écartent de la fusion complète sur 72 et 91 dates, respectivement. L'amplitude minute seule fait mieux (**53,597 %**), mais aucune combinaison ne dépasse **54,521 % TWIN**.
+
+La version horaire pure reproduit exactement l'expérience D1-875. L'assemblage après lecture utilise les probabilités gelées, sans entraînement ni sélection ; l'écart de fusion n'isole pas causalement l'effet d'un champ. Deux relectures identiques, aucun détail individuel publié, réserve fermée. Rejouer : `PYTHONPATH=. python research/trame_parallel/valid_minute_factor.py NPZ_D1_876 NPZ_D1_875`.
