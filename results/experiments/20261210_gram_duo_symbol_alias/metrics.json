@@ -1,0 +1,77 @@
+{
+  "alternating": {
+    "full": {
+      "states": 13,
+      "types": {
+        "same": 0,
+        "opposite": 3
+      },
+      "examples": {
+        "opposite": "00"
+      }
+    },
+    "first": {
+      "states": 8,
+      "types": {
+        "same": 0,
+        "opposite": 2
+      },
+      "examples": {
+        "10": {
+          "open": "10"
+        },
+        "11": {
+          "open": "11",
+          "closes": "111"
+        },
+        "opposite": "00",
+        "00": {
+          "closes": "00"
+        },
+        "01": {
+          "open": "01"
+        }
+      }
+    }
+  },
+  "grouped": {
+    "full": {
+      "states": 69,
+      "types": {
+        "same": 1,
+        "opposite": 4
+      },
+      "examples": {
+        "same": "0001",
+        "opposite": "0010"
+      }
+    },
+    "first": {
+      "states": 56,
+      "types": {
+        "same": 1,
+        "opposite": 5
+      },
+      "examples": {
+        "10": {
+          "open": "10",
+          "closes": "0010"
+        },
+        "11": {
+          "open": "11",
+          "closes": "11101011"
+        },
+        "00": {
+          "open": "00",
+          "closes": "0100"
+        },
+        "01": {
+          "open": "01",
+          "closes": "0001"
+        },
+        "same": "0001",
+        "opposite": "0010"
+      }
+    }
+  }
+}
