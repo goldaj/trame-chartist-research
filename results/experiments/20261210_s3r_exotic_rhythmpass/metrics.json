@@ -1,0 +1,222 @@
+{
+  "closures": 32474,
+  "closures_by_arm": {
+    "any": 32497,
+    "duration": 32474,
+    "front": 32474,
+    "lag": 32446,
+    "nonminimal": 28602,
+    "simple": 0,
+    "strict": 27024
+  },
+  "counts": {
+    "any": 43800,
+    "duration": 43800,
+    "front": 43800,
+    "lag": 43800,
+    "nonminimal": 43800,
+    "simple": 43800,
+    "strict": 43800
+  },
+  "coverage": 43800,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "e57700ab5c3809e5b7d88798c1a5c56b26040657d8b9edaa7fe25a083c0c9529",
+  "n_long": 35044,
+  "n_short": 17524,
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-any_long": {
+        "ci95": [
+          -8.988106738330448e-05,
+          0.00014083771726777772
+        ],
+        "delta": 2.4761251631866266e-05,
+        "lower_corrected": -0.00013405282136180673
+      },
+      "cross-any_short": {
+        "ci95": [
+          -0.001280782825217247,
+          0.0011780537007944926
+        ],
+        "delta": -6.972129109517056e-05,
+        "lower_corrected": -0.0019280460819586628
+      },
+      "cross-base": {
+        "ci95": [
+          -0.0010833065367804012,
+          0.0005554436117808867
+        ],
+        "delta": -0.0002521749801209783,
+        "lower_corrected": -0.0013584464929512659
+      },
+      "cross-duration_long": {
+        "ci95": [
+          -0.0002936112277548253,
+          0.0004333142143033624
+        ],
+        "delta": 6.790903414954919e-05,
+        "lower_corrected": -0.00043410991200302585
+      },
+      "cross-duration_short": {
+        "ci95": [
+          -0.0006861199893891335,
+          0.0010523698190544133
+        ],
+        "delta": 0.00017554165548328005,
+        "lower_corrected": -0.0009757978259703362
+      },
+      "cross-front_short": {
+        "ci95": [
+          -0.0012714423728212298,
+          0.0012282951850940244
+        ],
+        "delta": -5.1334760209464925e-05,
+        "lower_corrected": -0.0016820129813463504
+      },
+      "cross-lag_long": {
+        "ci95": [
+          -0.00034357305820204297,
+          0.000582058162105886
+        ],
+        "delta": 0.0001225313140106321,
+        "lower_corrected": -0.0004863139616137645
+      },
+      "cross-lag_short": {
+        "ci95": [
+          -0.000940529632052306,
+          0.0013357989918873461
+        ],
+        "delta": 0.00014930514114497306,
+        "lower_corrected": -0.0014241986089218125
+      },
+      "cross-nonminimal_long": {
+        "ci95": [
+          -0.0004314559612882657,
+          0.00041238365774253486
+        ],
+        "delta": -5.637089393273342e-06,
+        "lower_corrected": -0.0006188047191299867
+      },
+      "cross-nonminimal_short": {
+        "ci95": [
+          -0.00029038041660521264,
+          0.001660859891934674
+        ],
+        "delta": 0.0006705663695660835,
+        "lower_corrected": -0.0006992474262128508
+      },
+      "cross-simple_long": {
+        "ci95": [
+          -0.0002290278005549401,
+          0.0006130224577138104
+        ],
+        "delta": 0.00018151573911562302,
+        "lower_corrected": -0.00041401013138376577
+      },
+      "cross-simple_short": {
+        "ci95": [
+          -0.0008749881021216432,
+          0.0005328703683558086
+        ],
+        "delta": -0.00019057702384261965,
+        "lower_corrected": -0.0011372183590646282
+      },
+      "cross-strict_long": {
+        "ci95": [
+          -0.00015981132731571478,
+          0.0006135268167309914
+        ],
+        "delta": 0.00022976329823021224,
+        "lower_corrected": -0.0002878357237618954
+      },
+      "cross-strict_short": {
+        "ci95": [
+          -0.0007698379743397738,
+          0.0009999773693836283
+        ],
+        "delta": 0.00010615735862729014,
+        "lower_corrected": -0.0011172029609740027
+      }
+    },
+    "scores": {
+      "any_long": {
+        "ba": 0.5568657882298697,
+        "brier": 0.24563347896834498,
+        "changed_vs_reference": 412
+      },
+      "any_short": {
+        "ba": 0.5569602707725967,
+        "brier": 0.2456352331382309,
+        "changed_vs_reference": 675
+      },
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5568905494815015,
+        "brier": 0.24563318895978295,
+        "changed_vs_reference": 407
+      },
+      "duration_long": {
+        "ba": 0.556822640447352,
+        "brier": 0.24563391694842554,
+        "changed_vs_reference": 410
+      },
+      "duration_short": {
+        "ba": 0.5567150078260182,
+        "brier": 0.24563052666288104,
+        "changed_vs_reference": 397
+      },
+      "front_short": {
+        "ba": 0.556941884241711,
+        "brier": 0.24563738254663625,
+        "changed_vs_reference": 708
+      },
+      "lag_long": {
+        "ba": 0.5567680181674909,
+        "brier": 0.24563719966686517,
+        "changed_vs_reference": 448
+      },
+      "lag_short": {
+        "ba": 0.5567412443403565,
+        "brier": 0.24562948165314258,
+        "changed_vs_reference": 578
+      },
+      "nonminimal_long": {
+        "ba": 0.5568961865708948,
+        "brier": 0.24563445862875954,
+        "changed_vs_reference": 442
+      },
+      "nonminimal_short": {
+        "ba": 0.5562199831119354,
+        "brier": 0.2456318682777101,
+        "changed_vs_reference": 439
+      },
+      "simple_long": {
+        "ba": 0.5567090337423859,
+        "brier": 0.24563326476132002,
+        "changed_vs_reference": 399
+      },
+      "simple_short": {
+        "ba": 0.5570811265053441,
+        "brier": 0.2456359176251471,
+        "changed_vs_reference": 418
+      },
+      "strict_long": {
+        "ba": 0.5566607861832713,
+        "brier": 0.24563497887918243,
+        "changed_vs_reference": 393
+      },
+      "strict_short": {
+        "ba": 0.5567843921228742,
+        "brier": 0.24562903368555009,
+        "changed_vs_reference": 370
+      }
+    }
+  },
+  "protocol": "H1-996-local-freeze",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381"
+}
