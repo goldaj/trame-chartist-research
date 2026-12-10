@@ -2,6 +2,9 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [MESH-RECIPROCAL H+1](experiments/20261210_s3r_exotic_meshrecip/REPORT.md) : 55,619 %, pas de gain face à CUT.
+- [GRAM](experiments/20261210_gram_joint_route/REPORT.md) et [VALID](experiments/20261210_valid_joint_route/REPORT.md) : deux retours simultanés ne partagent pas toujours de route.
+
 - [Cinq découpages, H+1 et J+1](experiments/20261207_boundary_grammars/REPORT.md), couloirs, phrases de surprise, horloges, fils non contigus et régimes appris. Contrôle de durée par des frontières retardées.
 - [Géométrie intrabougie](experiments/20261207_boundary_grammars_intrabar/REPORT.md), lecture des trajectoires en cinq minutes et en heures, testée avec une couverture complète aux deux horizons.
 
