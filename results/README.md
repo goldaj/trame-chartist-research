@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [FAUX PALINDROME À LA MINUTE](experiments/20261210_s3r_exotic_revmirror_v2/REPORT.md) : 55,692 % contre 55,714 % CUT et 55,708 % pour la durée seule.
+
 - [ARBRES AU MÊME QUORUM](experiments/20261210_s3r_exotic_quorumtree/REPORT.md) : 55,685 % contre 55,714 % CUT et 55,689 % Ridge, probabilités identiques au témoin sans coupe.
 
 - [RETOUR HORS DE L’ANCIENNE BANDE](experiments/20261210_s3r_exotic_bandrebirth/REPORT.md) : 55,577 % contre 55,714 % CUT et 55,575 % pour le retour libre apparié.
