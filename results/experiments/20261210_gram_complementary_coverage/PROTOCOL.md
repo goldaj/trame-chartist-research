@@ -1,0 +1,3 @@
+# GRAM · Couverture complémentaire de deux répertoires incomplets
+
+Pour les bits corps et volume, accumuler les ensembles des paires et triplets en sous-suites (non contiguës, ordre conservé) du préfixe. Fermer au premier instant où les deux paires sont complètes, aucun canal ne possède les huit triplets, mais l'union les couvre tous. Mémoriser le déséquilibre d'apports exclusifs. Tester face aux triplets contigus, aux histogrammes, à la durée seule et aux deux comptes de triplets sans leurs identités. Vérifier masque incrémental par énumération des indices sur 256 mots de huit bits, puis toutes les paires et un témoin de populations identiques mais coupure différente. Aucun marché.
