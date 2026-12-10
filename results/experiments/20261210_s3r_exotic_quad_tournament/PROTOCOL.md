@@ -1,0 +1,3 @@
+# H1-1064 · Tournoi quadratique, vrai changement de frontière
+
+Test artificiel de précontrôle : parmi les 177 147 mots ternaires de 11 signes, le front linéaire ferme 36, le quadratique 180 ; leurs décisions de frontière diffèrent 144 fois (exemple 00011200010 : aucune fermeture linéaire, quadratique à 11). Tester sur le marché sans ajuster ces paramètres. Même alphabet, fenêtre, TRAIN et témoins que H1-1063 ; comparer à l’ancien front avec son propre encodage, poids décroissant, cycle global à masque commun et seule durée. Normaliser le flux par W^(p+1). CUT, 43 800 origines, deux exécutions identiques à un seul CPU dans un budget total de 60 s au calcul. Cas privés, pas de réserve 2022–26. Variante de pondération, pas de nouvelle frontière canonique.
