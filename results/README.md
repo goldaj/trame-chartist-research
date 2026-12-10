@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [BASCULE DE PARITÉ](experiments/20261210_s3r_exotic_paritychoice/REPORT.md) : 55,696 % contre 55,714 % CUT ; strictement le même score que la durée seule.
+
 - [COIN-MASSE EN OR](experiments/20261210_s3r_exotic_hiddenmass_gold/REPORT.md) : 53,596 % contre 53,523 % en USDT et 53,666 % CUT sur 8 642 heures communes.
 
 - [VOTE CYCLIQUE MULTI-ÉCHELLE](experiments/20261210_s3r_exotic_votecrossscale/REPORT.md) : 55,668 % contre 55,714 % CUT ; 7 343 coupes sur le support complet.

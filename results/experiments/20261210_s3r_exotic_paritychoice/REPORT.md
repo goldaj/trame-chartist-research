@@ -1,0 +1,3 @@
+# H1-1011 · Bascule de parité
+
+Sur 43 800 origines, **55,696 %** contre **55,714 %** CUT (−0,019 point, IC mensuel apparié [−0,115 ; +0,068]). La bascule stricte ferme 1 779 fois ; sa durée seule donne exactement le même score. Le déplacement simple du meilleur indice donne 55,677 % sur son propre masque, 55,698 % sur les mêmes fenêtres que la bascule stricte. La condition n’apporte pas de gain sur le témoin. La fixture retrouve les 918 bascules strictes et 474 retards, avec vérification des préfixes et deux rejeux exacts. Aucune réserve ni sortie individuelle. Rejouer : `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/token_grammar/paritychoice_h1_1011.py /tmp/trame-h1011`.
