@@ -144,6 +144,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [953 PAIRE DE CORRECTION UNIQUE](experiments/20261210_s3r_d1_repair/REPORT.md) : 54,258 % contre 54,521 % TWIN, pas de gain confirmé.
 - [952 ABLATION DU MODULE RAPIDE](experiments/20261210_s3r_d1_leakabl/REPORT.md) : 52,810 % contre 54,521 % TWIN, même découpage.
 - [951 DÉSACCORD DES MÉMOIRES](experiments/20261210_s3r_d1_leak/REPORT.md) : 52,759 % contre 54,521 % TWIN, sous les mémoires terminales.
 - [950 TROISIÈME MOMENT À TOLÉRANCE](experiments/20261210_s3r_d1_transporttol/REPORT.md) : 53,749 % contre 54,521 % TWIN, comme la durée seule.
