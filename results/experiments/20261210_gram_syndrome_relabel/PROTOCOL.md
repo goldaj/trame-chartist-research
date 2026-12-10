@@ -1,0 +1,3 @@
+# GRAM · Quand renommer les positions ne change pas la coupe
+
+Énumérer les 16 384 paires de mots binaires de sept observations. Comparer égalité de syndrome non nul d’origine, permutation commune échangeant 2 et 3, permutation de la seule seconde couche, et transformation linéaire inversible commune des labels à trois bits. Le test porte sur chaque fenêtre : s’il est invariant fenêtre par fenêtre, la première coupe l’est aussi. Vérifier la prédiction exacte : l’échange 2/3 modifie le syndrome d’un mot de XOR 1 si et seulement si ses bits deux et trois diffèrent. Comparer aussi les égalités d’effectifs. Pas de prix ni d’entraînement, double rejeu.
