@@ -1,0 +1,2 @@
+# GRAM · Le premier gain EDIT-ALIGN dépend-il d’un décalage d’une seule heure ?
+Comparer Levenshtein libre et restreint à la bande du chemin |i−j|≤1, coûts d’édition inchangés, sur tous les couples de mots binaires de sept signes. Définir la première fermeture d’après H1-977, vérifier que le témoin restreint ne peut fermer plus tôt, qu’une fermeture ne se réécrit pas et qu’il existe des cas qui exigent un décalage >1. Test synthétique, pas de fit.
