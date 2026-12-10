@@ -1883,3 +1883,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - WORLD [Texture des arrivées de blocs](experiments/20261210_world_block_texture/REPORT.md) : sur 2 999 heures, aucun gain sur le débit on-chain suivant ; aucune direction BTC lue.
 
 - H1-944 [BITGAIN](experiments/20261210_s3r_exotic_bitgain/REPORT.md) : 55,726 % contre 55,714 % CUT ; 4 194 fermetures, transfert de la même grammaire.
+
+- H1-945 [FORMCUBE](experiments/20261210_s3r_exotic_formcube/REPORT.md) : 55,712 % contre 55,714 % CUT ; 464 fermetures.
