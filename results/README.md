@@ -29,6 +29,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [903 LATENCE-MOMENT](experiments/20261210_s3r_d1_neutralmoment/REPORT.md) : 52,893 % contre 54,521 % TWIN.
 - [902 MOT-TARIF](experiments/20261210_s3r_d1_tariff/REPORT.md) : 52,715 % contre 54,521 % TWIN.
 - [901 MOT-REPARTI](experiments/20261210_s3r_d1_reparse/REPORT.md) : 52,825 % contre 54,521 % TWIN.
 - [900 CERCLE-MAJORITÉ](experiments/20261210_s3r_d1_circlemajor/REPORT.md) : 53,020 % contre 54,521 % TWIN.
