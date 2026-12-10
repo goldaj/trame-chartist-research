@@ -1,0 +1,5 @@
+# H1-1040 — arbres de décision et Ridge sur le même quorum
+
+Arbre profondeur 2 préspécifié : **55,685 %** contre **55,714 % CUT** et **55,689 %** pour Ridge avec le même quorum adaptatif. Les probabilités de l'arbre sont **strictement identiques** à celles des deux orientations fixes, de la durée, du souple apparié et du modèle sans coupe. Effet contre CUT −0,029 point, IC mensuel 95 % [−0,153 ; +0,091] point. L'arbre de profondeur 4 à quorum adaptatif fait 55,620 % ; le meilleur témoin souple Ridge fait 55,729 % et ne confirme pas de gain. Ajouter les heures admissibles de 2012 (TRAIN de 33 544 à 33 783 pour ces fenêtres) donne 55,699 % pour l'arbre 2, encore égal à ses cinq témoins, sous CUT.
+
+Même contexte, 43 800 origines, graine et complexités gelées. Pas une nouvelle grammaire. [Préenregistrement](https://github.com/goldaj/trame-chartist-research/commit/0eb523a5cbb056b4794f944af55f2dd12228f799), scikit-learn 1.8.0, deux sorties identiques. Réserve fermée. Commande : `PYTHONPATH=. OPENBLAS_NUM_THREADS=1 python research/token_grammar/quorumtree_h1_1040.py /tmp/trame-h1040`.
