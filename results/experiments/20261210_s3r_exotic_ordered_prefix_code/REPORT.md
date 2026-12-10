@@ -1,0 +1,5 @@
+# H1-1065 · Quand préserver l’ordre coûte un bit
+
+Le passage d’un coût alphabétique identique au code libre à une pénalité positive ferme **16 400 fenêtres sur 43 800 origines**. Sans plafond de majorité, 16 629 ferment ; sans exiger d’égalité préalable, 26 414. **55,663 % contre 55,714 % CUT et 55,663 % sans le montant de la pénalité.** Une rotation fixe n’a pas été ajustée : l’interversion des deux classes centrales, prévue au protocole, atteint 55,677 %. Delta contre CUT −0,051 point, IC95 % par blocs mensuels [−0,115 ; +0,013]. Le mécanisme modifie bien les frontières, sans gain de direction établi.
+
+[Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/ordcode_h1_1065.py) · [Métriques](metrics.json) · [Banc synthétique](../20261210_gram_ordered_prefix_code/REPORT.md). Deux exécutions identiques, cas privés, réserve fermée. Commande : `PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/ordcode_h1_1065.py experiments-local/ordcode_h1_1065/a`.
