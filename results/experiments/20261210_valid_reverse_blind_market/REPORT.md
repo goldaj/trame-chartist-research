@@ -1,0 +1,5 @@
+# VALID — 5 % des faux palindromes ne voient que des emplacements aveugles
+
+On retrouve les **10 243** fermetures H+1 et **430** J+1 du module 35. Parmi elles, **566 (5,53 %)** et **20 (4,65 %)** n’ont de différences que sur des paires dont les poids miroirs sont exactement égaux. À module 77, les frontières changent ou disparaissent sur **12 562** origines H+1 et **493** J+1 ; couverture 5 098 et 198. Comme le changement est bien plus grand que le nombre de cas aveugles, un écart de score ne pourrait pas leur être attribué seuls.
+
+Autre résultat : **toutes les fenêtres minute de MONITOR sont présentes** ; les 10 930 origines horaires et 504 quotidiennes exclues le sont par le filtre de volume positif, pas par l’absence d’un fichier ou d’une minute. Avant d’ajouter des données anciennes, séparer « minute connue sans échange » et « minute absente ». Pas de fit ni interprétation directionnelle ici. [Protocole avant audit](https://github.com/goldaj/trame-chartist-research/commit/2da1b265868edf8fe14153529890cacfc180b1e7), deux replays identiques et réserve fermée.
