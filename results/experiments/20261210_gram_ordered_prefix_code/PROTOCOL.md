@@ -1,0 +1,3 @@
+# GRAM · Quand préserver l’ordre de l’alphabet coûte des bits
+
+Quatre symboles ordinaux, arbres binaires de code dont les feuilles doivent rester ordonnées, comparés à la meilleure permutation des mêmes types d’arbres autorisée pour Huffman. Frontière quand, après un préfixe avec les quatre symboles et zéro pénalité, le coût ordonné excède le coût libre, à condition qu’aucun symbole n’ait la majorité stricte. Témoins : sans filtre de majorité et première pénalité sans condition antérieure. la frontière n’utilise que les préfixes connus, pas une extension ou une distribution réapprise. Énumérer tous les mots de longueur 4 à 8 ; chercher une collision qui conserve bords, marges triées et coût libre. Tester le renversement ordinal et la causalité. Aucun fit ni prix.
