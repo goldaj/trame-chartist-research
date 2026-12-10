@@ -1,0 +1,4 @@
+# WORLD — proxy trimestriel : audit de six éditions originales L.216
+Éditions pré-2022 choisies à dates fixes 2018–2021. Extraire uniquement la ligne de périmètre large de marge chez les courtiers, code FL663067003 dans ces éditions ; vérifier le libellé et dédupliquer au lieu d’additionner les lignes identiques. Garder observation, publication et borne de disponibilité séparées ; calcul de croissance exclusivement entre deux valeurs de la même édition. Première vérification 2019 T2 dans septembre/décembre 2019, garde conservatrice minuit New York le lendemain. Proxy différent de FINRA, aucune imputation, aucune édition 2022–26, aucun fit. Deux passes, sources épinglées.
+
+Erratum avant collecte : BeautifulSoup n’est pas présent sur ce cloud. Extraction équivalente avec bibliothèque standard, mêmes éditions et champs gelés. Aucun montant ni résultat extrait avant cette correction.
