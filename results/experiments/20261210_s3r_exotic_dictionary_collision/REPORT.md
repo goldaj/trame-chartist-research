@@ -1,0 +1,5 @@
+# H1-1090 · DICTIONNAIRE AMBIGU
+
+[Protocole](PROTOCOL.md), [empreintes](FREEZE.sha256) et [code](../../../research/trame_parallel/s3r_exotic_dictionary_collision.py) gelés avant fit. Premier dictionnaire de trois mots qui permet deux lectures ; l'étiquette indique si les trois entrées sont indispensables. Les 2 048 mots synthétiques du pilote et leurs contrôles de préfixe concordent. Deux replays exacts à l'octet.
+
+**8 106 clôtures** sur 43 800 origines, contre 13 592 pour la simple inclusion des préfixes. **55,700 %** de précision équilibrée vs **55,714 %** CUT, **55,701 %** pour la durée seule, 55,676 % pour le seul préfixe et 55,702 % pour le corps retardé. Écart face à durée −0,00025 point, intervalle apparié mensuel 95 % [−0,0141 ; +0,0137]. Pas de gain robuste sur les fenêtres alternatives (55,720 % en 2015–16 dépasse CUT de 0,006 point mais le témoin histogrammes monte à 55,762 % ; 55,455 % pour 2012–16). Aucun gain robuste ni usage de la réserve ; nouvelle famille, aucun partage individuel.
