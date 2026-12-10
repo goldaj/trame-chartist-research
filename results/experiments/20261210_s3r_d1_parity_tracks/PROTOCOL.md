@@ -1,0 +1,2 @@
+# D1-977 · Contrats à deux voies
+Porter les mêmes champs que H1-1077 sur exactement les frontières D1-976 : bit de témoin sur une voie ou deux, ancien token, ablation de ce champ, durée et histogramme. Ventiler les occurrences par longueur ; pour k<7 une seule voie ne peut porter les trois arêtes. Précontrôle UTC, 24 clôtures horaires, aucun futur. TRAIN 2013–16 et fenêtres alternatives définies, 1 826 origines MONITOR, TWIN. Deux rejeux, un CPU sous 60 s au calcul ; prix/cas privés, réserve fermée, port et non nouvel identifiant.
