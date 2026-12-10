@@ -1,0 +1,5 @@
+# WORLD · Franchissements BTC en PAXG à horloges non synchrones
+
+Prendre les barres Binance BTCUSDT/PAXGUSDT exactement appariées, de volume PAXG positif, y compris à l’heure précédente. Ancre fixe : ratio des dernières transactions des deux relevés précédents (sans supposer l’instant identique). Tester les deux barrières symétriques en log à 0,003, 0,006 et 0,012. Si les deux chemins restent dans leurs plages horaires et atteignent leurs extrêmes, la plage extérieure du ratio est [L_B/H_G,H_B/L_G] ; les bornes intérieures aux extrêmes sont min et max des ratios L_B/L_G et H_B/H_G. Comparer les passages séparément compatibles avec l’extérieur à ceux imposés par l’intérieur. Ni prix d’exécution, ni haut/bas exact du croisé, ni réalisation conjointe des passages à partir de ces seules marges. Données avant 2022 seulement, deux rejeux, aucun prix ou cas publié, aucune cible ou fit.
+
+La première exécution a été arrêtée au formatage des agrégats NumPy ; conversion en entiers Python, sans changement des bornes, puis double rejeu.
