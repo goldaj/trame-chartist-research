@@ -1,0 +1,169 @@
+{
+  "counts": {
+    "fusion": 31543,
+    "gateonly": 31543,
+    "hour": 35439,
+    "m1": 22434,
+    "m5": 33427
+  },
+  "coverage": 43800,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "minute_pins": {
+    "BTCUSD_bitstamp_1min_2012.csv.gz": "82463536224f4f9e68bc7ea9146806bba74f8ec88c8870bdf8a3909407bf3471",
+    "BTCUSD_bitstamp_1min_2013.csv.gz": "432471ba212041fedae0edeceffc18b71eb3cdfd60b2a75a59dd92a2de2e3b60",
+    "BTCUSD_bitstamp_1min_2014.csv.gz": "73050e76f337b5dcb6f9580cc02be81847198a2e34a22e94128cbe42ffcbf6e0",
+    "BTCUSD_bitstamp_1min_2015.csv.gz": "e5b3cc33ea278777052e7ca405eb7d937571df40dd48fe9fd2ae46e69699b8c3",
+    "BTCUSD_bitstamp_1min_2016.csv.gz": "c8cd9b559355101b5c7d17d55e6334c9c243c022efadb692356f4fb2693d7335",
+    "BTCUSD_bitstamp_1min_2017.csv.gz": "4c215e549bc5898ef52f299332baf65753384ffa19bd0163ec3b8a3eb3927c5e",
+    "BTCUSD_bitstamp_1min_2018.csv.gz": "5d545a64fe6358f7fad25c60086f91753318c8cff5c213f6dee929efc8eec822",
+    "BTCUSD_bitstamp_1min_2019.csv.gz": "0398e6c1e3989710b5354a32f1da76c6db47cc965e6c0d34a40578f799665e8c",
+    "BTCUSD_bitstamp_1min_2020.csv.gz": "cf00dea50649de3d314e5884b86a36a9744ad8272f0825db0aa7f13389b5c532",
+    "BTCUSD_bitstamp_1min_2021.csv.gz": "3e0a3d9f13ac913e0de20cc0d67e2104c434bb202e045a2638a59395928a2e70"
+  },
+  "n_long": 35044,
+  "n_short": 17524,
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0024808985535859835,
+          -0.0003078798864411762
+        ],
+        "delta": -0.001356969381719697,
+        "lower_corrected": -0.0027488913134900072
+      },
+      "cross-fusion_short": {
+        "ci95": [
+          -0.001023891369028912,
+          0.0004516576948787789
+        ],
+        "delta": -0.00026874925406117356,
+        "lower_corrected": -0.0012968669381804548
+      },
+      "cross-gateonly_long": {
+        "ci95": [
+          -0.0026106087541981128,
+          -0.00020254678947030714
+        ],
+        "delta": -0.001376093543958512,
+        "lower_corrected": -0.0030061401072559515
+      },
+      "cross-gateonly_short": {
+        "ci95": [
+          -0.0024327080354550946,
+          -2.027485600587254e-05
+        ],
+        "delta": -0.0012135016485247396,
+        "lower_corrected": -0.002856166581894808
+      },
+      "cross-hour_long": {
+        "ci95": [
+          -0.0028995962080537703,
+          -0.0006681805974751045
+        ],
+        "delta": -0.001754961664776955,
+        "lower_corrected": -0.0032550335674451803
+      },
+      "cross-hour_short": {
+        "ci95": [
+          -0.0026862484816800036,
+          -0.0005688257661748939
+        ],
+        "delta": -0.0015867326799499093,
+        "lower_corrected": -0.003044833714214607
+      },
+      "cross-m1_long": {
+        "ci95": [
+          -0.0020727915573784616,
+          0.0009157422929668563
+        ],
+        "delta": -0.0005628607154253285,
+        "lower_corrected": -0.0026065061704370804
+      },
+      "cross-m1_short": {
+        "ci95": [
+          -0.0016611186054063308,
+          0.00162100110599932
+        ],
+        "delta": -6.857363269563432e-05,
+        "lower_corrected": -0.0021951000576228043
+      },
+      "cross-m5_long": {
+        "ci95": [
+          -0.0017764966510898984,
+          0.00011118541508154357
+        ],
+        "delta": -0.0008175219409698453,
+        "lower_corrected": -0.0022110578305727783
+      },
+      "cross-m5_short": {
+        "ci95": [
+          -0.0008931248192475427,
+          0.0011763487029905425
+        ],
+        "delta": 0.00014830354836004034,
+        "lower_corrected": -0.0011878352777243595
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5557857550799028,
+        "brier": 0.24568795664235252,
+        "changed_vs_reference": 641
+      },
+      "fusion_short": {
+        "ba": 0.556054504333964,
+        "brier": 0.2456819880195101,
+        "changed_vs_reference": 724
+      },
+      "gateonly_long": {
+        "ba": 0.5571618486238613,
+        "brier": 0.24564157414668353,
+        "changed_vs_reference": 234
+      },
+      "gateonly_short": {
+        "ba": 0.5569992567284275,
+        "brier": 0.2456298718126777,
+        "changed_vs_reference": 366
+      },
+      "hour_long": {
+        "ba": 0.5575407167446798,
+        "brier": 0.24563700612290698,
+        "changed_vs_reference": 173
+      },
+      "hour_short": {
+        "ba": 0.5573724877598527,
+        "brier": 0.24562640104479697,
+        "changed_vs_reference": 258
+      },
+      "m1_long": {
+        "ba": 0.5563486157953281,
+        "brier": 0.24567177988268551,
+        "changed_vs_reference": 592
+      },
+      "m1_short": {
+        "ba": 0.5558543287125984,
+        "brier": 0.24568293812394165,
+        "changed_vs_reference": 555
+      },
+      "m5_long": {
+        "ba": 0.5566032770208726,
+        "brier": 0.2456732260549812,
+        "changed_vs_reference": 388
+      },
+      "m5_short": {
+        "ba": 0.5556374515315428,
+        "brier": 0.24569155294162356,
+        "changed_vs_reference": 598
+      }
+    }
+  },
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381",
+  "train_joint": 13189
+}
