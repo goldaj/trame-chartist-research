@@ -2,8 +2,9 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **380 grammaires distinctes**, **2 035 cycles et audits** (1068 horaires, 967 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **380 grammaires distinctes**, **2 036 cycles et audits** (1068 horaires, 968 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [J+1 : SIMPSON PAR VOLUME](../results/experiments/20261210_s3r_d1_simpson_volcells/REPORT.md) : 11 clôtures et 53,436 % contre 54,521 % TWIN.
+- [J+1 : INSERTION UNIQUE](../results/experiments/20261210_s3r_d1_unique_insertion_echo/REPORT.md) : 54,419 % contre 54,521 % TWIN ; aucun gain établi.
 - [H+1 : INSERTION UNIQUE](../results/experiments/20261210_s3r_exotic_unique_insertion_echo/REPORT.md) : 55,655 % contre 55,714 % CUT et 55,683 % sans le symbole inséré.
 - [H+1 : SIMPSON PAR VOLUME](../results/experiments/20261210_s3r_exotic_simpson_volcells/REPORT.md) : 55,662 % contre 55,714 % CUT à seulement 228 clôtures.
 - [J+1 : CAUSES DU CODE ORDONNÉ](../results/experiments/20261210_s3r_d1_ordered_code_causes/REPORT.md) : 53,563 % contre 54,521 % TWIN ; le sous-groupe de bord reste en dessous.
