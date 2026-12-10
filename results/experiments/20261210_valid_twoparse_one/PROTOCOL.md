@@ -1,0 +1,4 @@
+# VALID · Stabilité annuelle du témoin simple TWOPARSE
+Réutiliser exclusivement les sorties D1-865 gelées. Aucun ajustement ni combinaison de dates. Comparer les témoins « au moins un côté » (long et court) à TWIN par année, avec réparations et dégradations ; vérifier que la sortie primaire est exactement identique à TWIN, puis utiliser le contraste mensuel déjà publié avec correction de multiplicité. Les ratios sont descriptifs ; ne sélectionnent aucune année, horloge ou tête. Pas de sortie par date, de nouvelle cible, de réserve ou de nouveaux ordres.
+
+Détail d'application : retrouver l'intervalle bilatéral du contraste d'origine par inversion, puis recalculer la borne unilatérale dans le sens témoin moins TWIN à 0,05 divisé par le nombre de bras secondaires (8) avec la même graine et les mêmes blocs. Inverser le signe de la borne inférieure d'origine donnerait une borne supérieure, pas ce résultat.

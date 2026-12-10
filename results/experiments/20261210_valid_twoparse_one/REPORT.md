@@ -1,0 +1,4 @@
+# VALID · Le témoin à une seule lecture ne confirme pas son gain
+À J+1, autoriser une seule lecture au lieu de deux donne +0,542 point (entraînement long) et +0,593 point (court) face à TWIN. Les IC mensuels bilatéraux couvrent zéro : [−0,088 ; +1,147] et [−0,048 ; +1,207] point. Avec correction pour huit comparaisons, les bornes unilatérales sont −0,248 et −0,169 point. Les deux variantes améliorent quatre années sur cinq, mais elles perdent en 2017 ; la seule année 2019 apporte 8 réparations et 1 dégradation dans les deux variantes. Ne pas traiter les variantes ou années communes comme réplications indépendantes.
+
+Aucun nouvel entraînement, aucune décision changée par la variante stricte. Comparaison auditée uniquement sur les sorties gelées de [D1-865](../20261210_s3r_d1_twoparse/REPORT.md), deux répétitions identiques. Rejouer : `PYTHONPATH=. python research/trame_parallel/valid_twoparse_one.py PREDICTIONS_D1_865_NPZ METRICS_D1_865_JSON`.
