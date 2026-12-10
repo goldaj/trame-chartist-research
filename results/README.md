@@ -23,6 +23,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [900 CERCLE-MAJORITÉ](experiments/20261210_s3r_d1_circlemajor/REPORT.md) : 53,020 % contre 54,521 % TWIN.
 - [899 CERCLE-PIVOT](experiments/20261210_s3r_d1_circlepivot/REPORT.md) : 52,944 % contre 54,521 % TWIN.
 - [898 APPARIEMENT-UNIVOQUE](experiments/20261210_s3r_d1_deadlineunique/REPORT.md) : 53,181 % contre 54,521 % TWIN.
 - [897 APPARIEMENT-ÉCHÉANCE](experiments/20261210_s3r_d1_deadlinematch/REPORT.md) : 53,317 % contre 54,521 % TWIN.
