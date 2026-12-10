@@ -2,7 +2,7 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **290 grammaires distinctes**, **1 802 cycles et audits** (944 horaires, 858 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **291 grammaires distinctes**, **1 803 cycles et audits** (944 horaires, 859 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : BITGAIN](../results/experiments/20261210_s3r_exotic_bitgain/REPORT.md) : 55,726 % contre 55,714 % CUT ; gain non établi, même règle qu’à J+1.
 - [H+1 : ROUTESHAPE](../results/experiments/20261210_s3r_exotic_routeshape/REPORT.md) : 55,576 % contre 55,714 % CUT ; ni le hasard ni le routage par les deux derniers mots ne l’améliorent.
 - [H+1 : RETURNDUST](../results/experiments/20261210_s3r_exotic_returndust/REPORT.md) : 55,724 % contre 55,714 % CUT ; le placement temporel de l’énergie n’apporte pas de gain.
@@ -14,6 +14,7 @@
 - [H+1 : REPAIRWITNESS-ALIAS](../results/experiments/20261210_s3r_exotic_repairwitness_alias/REPORT.md) : simplification exacte sur 100 000 cas synthétiques et 43 800 origines ; aucun nouveau score.
 - [J+1 : CRITICALPAIR](../results/experiments/20261210_s3r_d1_criticalpair/REPORT.md) : 54,402 % contre 54,521 % TWIN ; avantage non établi.
 - [J+1 : CRITICALPAIR-ALIAS](../results/experiments/20261210_s3r_d1_criticalpair_alias/REPORT.md) : deux champs déterminés par le dernier symbole ; 729 triplets vérifiés, pas de nouveau score.
+- [J+1 : BOWFLIP](../results/experiments/20261210_s3r_d1_bowflip/REPORT.md) : 54,080 % contre 54,521 % TWIN ; 600 fermetures.
 - [J+1 : CHORDTRI](../results/experiments/20261210_s3r_d1_chordtri/REPORT.md) : 54,393 % contre 54,521 % TWIN ; 45 fermetures.
 - [J+1 : BITGAIN](../results/experiments/20261210_s3r_d1_bitgain/REPORT.md) : 55,072 % contre 54,521 % TWIN ; +0,551 point, non établi.
 - [J+1 : PHASEFLAT](../results/experiments/20261210_s3r_d1_phaseflat/REPORT.md) : 53,665 % contre 54,521 % TWIN ; le témoin strict ne change qu’une décision.
