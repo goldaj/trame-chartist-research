@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [MÉMOIRE DE PILE À FRONTIÈRE CONSTANTE](experiments/20261210_s3r_exotic_stackmemory/REPORT.md) : 55,562 % contre 55,714 % CUT, et trois décisions changées face au token inchangé.
+
 - [EFFACEMENT ADJACENT À LA MINUTE](experiments/20261210_s3r_exotic_freeword/REPORT.md) : 55,560 % contre 55,714 % CUT et 55,563 % pour les sommes par famille au même masque.
 
 - [CIRCUITS ENTRELACÉS](experiments/20261210_s3r_exotic_crosscircuit/REPORT.md) : 55,678 % contre 55,714 % CUT et 55,689 % pour la durée seule.
