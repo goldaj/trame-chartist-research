@@ -1,0 +1,5 @@
+# WORLD — deux liaisons améliorent le triplet de signes, pas la direction BTC
+
+BTC/USD, ETH/BTC et PAXG, avec BTC comme parent commun. À H+1, 698/4 416 triplets agrégés exacts contre **617/4 416** à l’indépendance (+1,83 point), 665 pour BTC/ETH seul et 661 pour BTC/or seul. À J+1, 30/184 contre 20, avec 25 et 24 pour chaque liaison seule, trop peu pour confirmer. Il s’agit du **triplet de signes/statuts**, pas de trois payloads intégralement retrouvés ni du token monde à cinq blocs.
+
+En bits sur les trois payloads, à H+1 **9,24975 vs 9,26303** à l’indépendance, mais l’or seul fait **9,24786**, légèrement mieux. À J+1, 8,60108 vs 8,61562. L’additivité des gains de bits est exacte par construction et ne constitue pas une synergie cachée. Les trois marges sont inchangées ; aucun gain de direction BTC. [Protocole avant fit](https://github.com/goldaj/trame-chartist-research/commit/cc45341005d37179ffddbb5c912e8a5fc5fa825b), deux sorties identiques, cohortes historiques déjà explorées et réserve fermée.
