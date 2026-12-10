@@ -1,0 +1,3 @@
+# GRAM — fin anticipée d'un retour centré impossible
+
+Énumérer tous les mots de longueur 12 en signes −1,0,+1. Déclarer un fragment impossible au premier préfixe n'ayant aucune continuation admissible avec au moins quatre impulsions, somme et moment temporel nuls, et clôture sur un signe actif avant l'échéance. Le test ne lit pas le vrai suffixe : il énumère les symboles hypothétiques par état. Contrôles : impossibilité arithmétique naïve (budget de somme et nombre d'impulsions), puis faisabilité exacte du retour ordinaire ignorant le moment. Compter les dates de première impossibilité sur les seuls non-clos synthétiques, et vérifier qu'aucun mot fermé n'est rejeté. Énumération deux fois ; pas d'usage BTC ni ajustement.
