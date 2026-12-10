@@ -55,6 +55,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [917 SYNCHRO-MIROIR](experiments/20261210_s3r_d1_synchromirror/REPORT.md) : 54,105 % contre 54,521 % pour TWIN, 309 coupes.
 - [916 SYNCHRO-DIRIGÉE](experiments/20261210_s3r_d1_synchrodirection/REPORT.md) : 53,885 % contre 54,521 % pour TWIN, 634 coupes.
 - [915 COURBURE-CORRIGÉE](experiments/20261210_s3r_d1_curvfine/REPORT.md) : 1 pb : 53,851 % contre 53,800 % à 10 pb et 54,521 % pour TWIN.
 - [914 COURBURE-CORRIGÉE](experiments/20261210_s3r_d1_ternarycurv/REPORT.md) : 53,800 % contre 54,521 % pour TWIN, 1 685 coupes.
