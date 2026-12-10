@@ -1,0 +1,2 @@
+# VALID — vérifier si la tolérance favorise les fenêtres tardives
+Comparer retours exacts et seuils 1 %/2 % gelés par rapport au double équilibre. Sur mêmes mots de 24 périodes et origines H1-1050/D1-950, comparer longueur médiane, premières fermetures communes et nombre de fermetures à partir de la quinzième observation. L’échelle de normalisation croît au cube ; isoler ce décalage temporel de l’utilité de la règle. Aucun nouveau fit, deux passes exactes et UTC/DST, réserve fermée.
