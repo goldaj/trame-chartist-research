@@ -1,4 +1,4 @@
-# Registre · 349 grammaires distinctes vérifiées au sens retenu
+# Registre · 350 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -459,3 +459,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - H1-1013 [RÉCURRENCES EN DÉSACCORD](../../results/experiments/20261210_s3r_exotic_recurrence/REPORT.md) : frontière au premier désaccord total des continuations permises par deux familles de récurrences encore cohérentes.
 - H1-1015 [TRADUCTION À DEUX DIALECTES](../../results/experiments/20261210_s3r_exotic_translate/REPORT.md) : frontière d’impossibilité d’une bijection prix-volume globale malgré deux bijections locales par contexte de mèche.
 - H1-1016 [DUO DE MESURES](../../results/experiments/20261210_s3r_exotic_duomesures/REPORT.md) : fermeture sur lettre suivante forcée malgré plusieurs lectures par deux voix mélangées et périodiques.
+- H1-1018 [LETTRE RÉCUPÉRABLE](../../results/experiments/20261210_s3r_exotic_letter/REPORT.md) : fermeture au premier préfixe dont la signature contraint une lettre sans identifier la phrase entière.

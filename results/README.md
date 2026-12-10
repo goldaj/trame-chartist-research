@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [LETTRE RÉCUPÉRABLE](experiments/20261210_s3r_exotic_letter/REPORT.md) : 55,675 % contre 55,714 % CUT ; ni le sélectif ni le témoin plus permissif ne montrent de gain robuste.
+
 - [DUO À DENSITÉ CONSTANTE](experiments/20261210_s3r_exotic_duodensity/REPORT.md) : 55,695 % contre 55,714 % CUT ; le rythme coupe près de 90 % des fenêtres.
 
 - [DUO DE MESURES](experiments/20261210_s3r_exotic_duomesures/REPORT.md) : 55,688 % contre 55,714 % CUT ; les rythmes complémentaires font 55,767 % à titre exploratoire.
