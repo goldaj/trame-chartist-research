@@ -147,6 +147,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [956 PARITÉ DES LECTURES](experiments/20261210_s3r_d1_parseparity/REPORT.md) : 54,393 % contre 54,521 % TWIN ; aucun gain établi.
 - [955 JONCTION DE PARETO](experiments/20261210_s3r_d1_pareto_join/REPORT.md) : 53,673 % contre 54,521 % TWIN, aucune amélioration.
 - [954 MILIEU DE LA PAIRE UNIQUE](experiments/20261210_s3r_d1_repairmid/REPORT.md) : 54,038 % contre 54,258 % sans milieu et 54,521 % TWIN.
 - [953 PAIRE DE CORRECTION UNIQUE](experiments/20261210_s3r_d1_repair/REPORT.md) : 54,258 % contre 54,521 % TWIN, pas de gain confirmé.
