@@ -1,0 +1,2 @@
+# H1-1015 · TRADUCTION À DEUX DIALECTES
+Avant fit : cinq couples (sens du corps BTC à ±10 pb, variation du volume à ±5 % par rapport au maximum des deux volumes). Contexte = mèche supérieure ou inférieure dominante, égalité dans la classe supérieure ; témoin contextes alternés. Fermeture à conflit de bijection globale mais possibilité dans chaque contexte, au moins deux couples par contexte. Témoins conflit global sur toutes fenêtres et à masque identique, durée et marginales. Horloges UTC et même protocole CUT, deux rejeux, réserve fermée.

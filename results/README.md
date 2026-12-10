@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [TRADUCTION À DEUX DIALECTES](experiments/20261210_s3r_exotic_translate/REPORT.md) : 55,686 % contre 55,714 % CUT ; ni le contexte de mèche ni le veto global ne battent la durée.
+
 - [RÉCURRENCES SANS ORIGINE](experiments/20261210_s3r_exotic_recurrence_origin/REPORT.md) : 55,709 % contre 55,714 % CUT et 55,703 % au code unique.
 
 - [RÉCURRENCES EN DÉSACCORD](experiments/20261210_s3r_exotic_recurrence/REPORT.md) : 55,703 % contre 55,714 % CUT et 55,705 % pour la coexistence sur les mêmes fenêtres.
