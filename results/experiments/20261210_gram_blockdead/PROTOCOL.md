@@ -1,0 +1,3 @@
+# GRAM · BLOC-SANS-ISSUE
+
+Découper douze mouvements ternaires en trois groupes de quatre closes. Oublier seulement l’ordre dans chaque groupe en conservant tous les mouvements, les comptes et les sommes de fin. Propager les premiers franchissements de la position cumulée ±2 (absorbants) sur tous les ordres compatibles. Couper au premier bloc où plus aucun ordre ne peut rester dans le couloir mais les deux directions du premier passage restent possibles. Témoins : premier passage réellement ordonné, premier bloc où les deux directions sont possibles indépendamment des survivants. Graine fixe, 2 048 mots, vérification exhaustive sur 16 et deux rejeux. Aucun prix ou fit.
