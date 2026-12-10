@@ -1,0 +1,3 @@
+# H1-1091 · Deux phrases ambiguës sans mot factorisable
+
+Même flux préfixé que H1-1090. Arrêter lorsque le dictionnaire entier est ambigu, sans ambiguïté dans une sous-paire et si aucune entrée ne s’écrit comme concaténation des autres. Comme contenu, fraction de « 1 » dans le mot nouveau déjà clôturé. Témoins ancien découpage non restreint, durée seule, histogrammes, inclusion, décalage d'une voix et contenu retardé à frontières fixes. Contrôle du support sur les 2 048 mots synthétiques, couverture 43 800 origines, CUT/seuil figés, fin t−3 h, embargo 20 h, TRAIN 2013–16 et fenêtres alternatives. Deux replays, réserve fermée, agrégats seuls. Variante de la même grammaire canonique.
