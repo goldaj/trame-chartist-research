@@ -1,0 +1,5 @@
+# GRAM · Les coupes optimales du rayon forment un intervalle
+
+Pour un rayon admissible r (écart max–min entier), deux classes distantes de plus de r ne peuvent cohabiter dans un segment. Quand elles existent, une doit précéder intégralement l’autre et leur séparation impose un intervalle de coupures. Croiser toutes ces contraintes donne toujours un intervalle ou l’ensemble vide. Au plus petit r admissible, cet intervalle est exactement l’ensemble des coupes minimax. Le principe s’étend à plus de quatre classes ordinales, sans choisir arbitrairement un optimum.
+
+Vérifié contre toutes les coupures de 86 016 mots quadrinaires. Le rayon optimal est au maximum (3) dans 48 686 cas, et 69 686 mots gardent plusieurs optima au total dans ce banc, qui inclut des mots où un seul découpage est admissible. L’ajout de rangs réduit certaines égalités sans les éliminer. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/gram_loss_split_4_intervals.js) · [Métriques](metrics.json). Deux exécutions identiques, aucun marché ni ajustement.
