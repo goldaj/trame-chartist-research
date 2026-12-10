@@ -1896,6 +1896,7 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 
 - H1-948 [PERSPECTRUM-GUARD](experiments/20261210_s3r_exotic_perguard/REPORT.md) : 55,723 % contre 55,714 % CUT ; préfixes à couverture complète.
 
+- H1-965 [DUEL-REGRET](experiments/20261210_s3r_exotic_duelregret/REPORT.md) : 55,720 % contre 55,714 % CUT, gain non établi.
 - H1-964 [MEDIANT-TREE](experiments/20261210_s3r_exotic_medianttree/REPORT.md) : même frontière, arbres de profondeur 2 et 5 sous CUT.
 - H1-963 [MEDIANT-SANDWICH](experiments/20261210_s3r_exotic_mediantsand/REPORT.md) : 55,691 % contre 55,714 % CUT.
 - H1-962 [LOOP-CARRY](experiments/20261210_s3r_exotic_loopcarry/REPORT.md) : 55,695 % contre 55,714 % CUT.
