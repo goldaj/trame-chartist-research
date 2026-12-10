@@ -1,0 +1,2 @@
+# D1-952 — signe ou amplitude de la mémoire, même coupe
+Port H1-1052 sur D1-951. Garder source et 24 bougies D1 UTC à t−2j, mêmes coupures et même information. Remplacer l'amplitude du filtre rapide par son signe d’amplitude 1/2 ou par zéro, comparer à la valeur inchangée et aux états terminaux sans coupe. Même correction Ridge, même 1 826 dates, TRAIN 2013–16 et 2015–16, extension 2012–16 secondaire, embargo 20j ; seuil TWIN, appariement mensuel, UTC/DST, deux passes exactes. Pas de nouvelle famille ni d’accès à la réserve.
