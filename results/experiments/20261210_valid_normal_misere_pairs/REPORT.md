@@ -1,0 +1,3 @@
+# VALID · Jeu normal versus misère
+
+Face à la durée seule : H+1 127 décisions différentes, 60 réparées / 67 créées ; J+1 26, 16 réparées / 10 créées. Face au désaccord direct, l'accord préalable change 169 décisions à H+1 et 119 à J+1, avec 80 / 52 corrections et 89 / 67 erreurs nouvelles. Les contrôles utilisent les mêmes origines et seuils. L'écart au témoin à durée fixe ne valide pas de meilleur candidat, et le témoin plus permissif reste sous les références. Deux sorties identiques sans accès à la réserve. [Code](../../../research/trame_parallel/valid_normal_misere_pairs.py) et agrégats seulement.
