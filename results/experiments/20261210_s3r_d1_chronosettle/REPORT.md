@@ -1,0 +1,4 @@
+# D1-881 · Attendre la confirmation ne sauve pas CHRONO-PIVOT
+Exiger que prix et volume maintiennent les mêmes signes de désaccord pendant trois clôtures ramène les jours avec un signal à **635**, contre 1 598 pour le basculement immédiat. La règle confirmée atteint **53,173 %** sur les 1 826 jours, contre **53,470 %** en immédiat et **54,521 % TWIN**. Écart au repère −1,347 point (IC mensuel [−2,636 ; −0,037]), 186 décisions modifiées. Le simple délai de deux heures donne 52,927 %, sans avantage établi pour le filtre causal au-delà de ce témoin. Le Brier légèrement meilleur ne corrige pas la direction.
+
+Témoin immédiat reproduit, précontrôle UTC local passé, protocole publié avant fit, deux replays identiques et réserve fermée. Rejouer : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=. timeout 60 python research/token_grammar/chronosettle_d1_881.py /tmp/chronosettle881`.
