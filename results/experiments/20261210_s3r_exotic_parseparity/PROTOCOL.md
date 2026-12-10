@@ -1,0 +1,3 @@
+# H1-1056 · Parité des segmentations concurrentes
+
+Port synthétique GRAM : alternance AB et retour ABA dans un mot de 18 signes de corps horaires clos à t−3 h. Neutres observés ne se parsant pas ; fenêtre avec donnée manquante rejetée. Ferme au premier passage de 2 ou autre multiplicité paire >1 à une multiplicité impaire >1. Témoins : première ambiguïté, même masque, seule durée, histogramme et série locale alternée d’au moins 7 signes. Longueur, polarité et comptage exact, même tête et budget que H1-1055, TRAIN long/court/ancien et 43 800 origines MONITOR. Deux relectures identiques, un CPU sous 60 s au calcul. Cas privés, pas de réserve 2022–26, pas de résultat confirmatoire. Variante or à évaluer seulement sur support apparié d’une source qualifiée.
