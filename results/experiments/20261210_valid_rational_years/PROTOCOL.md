@@ -1,0 +1,2 @@
+# VALID — stabilité annuelle du point J+1 de D1-944
+Aucun modèle ni paramètres modifiés. Décomposer par année la différence appariée entre candidat rationnel TRAIN long et TWIN, durée longue, durée courte et quartiles longs. Comptage des corrections et des nouvelles erreurs et différence équilibrée avec dénominateurs de l’année. N’utiliser que le fichier de D1-944 épinglé, toutes dates communes 2017–2021, ne pas sélectionner le meilleur modèle sur ce MONITOR déjà consulté. Deux passes, UTC, aucun prix ni cas publié.
