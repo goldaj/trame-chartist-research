@@ -1853,6 +1853,7 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-853 [CONDORBAR](experiments/20261210_s3r_d1_condorcet/REPORT.md) : 54,351 % contre 54,521 % TWIN, pas de gain établi.
 - D1-854 [PALIRUN](experiments/20261210_s3r_d1_palirun/REPORT.md) : 53,648 % contre 54,521 % TWIN ; aucun gain.
 - VALID [Scénarios de confirmation à 60 %](experiments/20261210_valid_confirm_margin/REPORT.md) : dispersion indicative H+1/J+1 par taille de lot et durée des blocs, sans nouvelle prévision ni ouverture de réserve.
+- VALID [Audit multimesure](experiments/20261210_valid_multimetric/REPORT.md) : sur quatre candidats gelés, aucun avantage en perte probabiliste établi ; meilleure perte et précision de décision ne coïncident pas.
 - VALID [Réduction de CONDORBAR](experiments/20261210_valid_condor_reduce/REPORT.md) : frontière identique, calcul vectorisé ~40× plus rapide sur ce lot. Audit parallèle, aucun nouveau score.
 
 - D1-849 [CPICOMPOSITION](experiments/20261209_s3r_d1_cpicomposition/REPORT.md) : 56 éditions originales, composition dominante différente dans 78/162 paires de même titre, aucun fit.
