@@ -1,0 +1,2 @@
+# VALID · Éprouver le témoin inversé PAXG sur blocs calendaires
+Utiliser les 358 prévisions appariées figées pour D1-888, seuil strict et score d’origine reproduit. Bootstrap apparié par blocs de calendrier (7, 14, 30 jours à partir du 1 janvier UTC), 2 000 tirages et graines fixes. Conserver les trous à l’intérieur des blocs ; ne calculer que trois contrastes : trajet réel contre TWIN et trajet inversé, et trajet inversé contre TWIN. Comparaison descriptive après l’expérience, ne pas sélectionner un modèle ou une largeur. Aucun refit ni réserve.
