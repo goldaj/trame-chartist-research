@@ -1,0 +1,4 @@
+function exact(w){const f=[1];for(let j=1;j<=w.length;j++){let g=0;if(j>=2&&w[j-2]!==w[j-1])g+=f[j-2];if(j>=3&&w[j-3]===w[j-1]&&w[j-2]!==w[j-1])g+=f[j-3];f.push(g);}return f;}
+function factor(w){let k=0,v=1,prev="",f=[1];const p=[1,0];for(let i=2;i<=w.length;i++)p[i]=p[i-2]+(i>=3?p[i-3]:0);for(const x of w){if(prev===x){v*=p[k];k=0;}prev=x;k++;f.push(v*p[k]);}return f;}
+function audit(){let words=0,prefixes=0,multirun=0,example=null;for(let l=1;l<=15;l++)for(let i=0;i<2**l;i++){const w=i.toString(2).padStart(l,"0"),a=exact(w),b=factor(w);words++;prefixes+=l;if(JSON.stringify(a)!==JSON.stringify(b))throw Error(w);let j=a.findIndex((v,k)=>v>1&&a[k-1]>1&&v%2===1&&a[k-1]%2===0);if(j>0&&/(00|11)/.test(w.slice(0,j))){multirun++;if(!example)example={w,j,a};}}return {words,prefixes,multirun,example};}
+if(typeof process!=="undefined")console.log(JSON.stringify(audit(),null,2));
