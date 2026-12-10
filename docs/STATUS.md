@@ -2,12 +2,13 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **370 grammaires distinctes**, **1 996 cycles et audits** (1048 horaires, 948 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **370 grammaires distinctes**, **1 997 cycles et audits** (1049 horaires, 948 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : RÉCURRENCES SANS ORIGINE](../results/experiments/20261210_s3r_exotic_recurrence_origin/REPORT.md) : 55,709 % contre 55,714 % CUT et 55,703 % au code unique.
 - [H+1 : SANS PULSATION COMMUNE](../results/experiments/20261210_s3r_exotic_nobeat/REPORT.md) : aucune coupe stricte sur 43 800 origines ; le témoin PGCD simple donne 55,752 % sans gain confirmé.
 - [H+1 : PGCD CONTRE QUATRE IMPULSIONS](../results/experiments/20261210_s3r_exotic_eventgcd/REPORT.md) : 55,752 % contre 55,714 % CUT et 55,750 % pour la quatrième impulsion sur le même masque.
 - [H+1 : RETOUR CENTRÉ ET REPLI](../results/experiments/20261210_s3r_exotic_centered/REPORT.md) : 55,720 % contre 55,714 % CUT et 55,734 % pour le retour ordinaire.
 - [H+1 : DEUX TRAVERSÉES DU MÊME PIVOT](../results/experiments/20261210_s3r_exotic_pairedpivot/REPORT.md) : 55,700 % contre 55,714 % CUT et 55,712 % avec deux pivots libres.
+- [H+1 : DOUBLE ÉQUILIBRE À L’HEURE](../results/experiments/20261210_s3r_exotic_transporthour/REPORT.md) : 55,663 % contre 55,714 % CUT.
 - [J+1 : DOUBLE ÉQUILIBRE MASSE ET TEMPS](../results/experiments/20261210_s3r_d1_transport/REPORT.md) : 53,604 % contre 54,521 % TWIN, comme la durée seule.
 - [H+1 : DOUBLE ÉQUILIBRE MASSE ET TEMPS](../results/experiments/20261210_s3r_exotic_transport/REPORT.md) : 55,567 % contre 55,714 % CUT, comme la durée seule.
 - [J+1 : MAJORITÉ DES PHASES](../results/experiments/20261210_s3r_d1_xorphase/REPORT.md) : 53,776 % contre 54,521 % TWIN.
