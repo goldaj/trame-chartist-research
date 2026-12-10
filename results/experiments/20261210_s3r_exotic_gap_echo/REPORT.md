@@ -1,0 +1,5 @@
+# H1-1061 · Écho des files en présence de silence
+
+Le silence qui décharge les deux capacités crée **4 805 fermetures** strictes sur 43 800 origines, contre 20 avec seuls neutres exacts et zéro si le silence ne fait que figer. Dans ce dernier cas, aucune frontière ne permet une correction, mais l’histogramme commun reste celui du témoin. **55,686 % contre 55,714 % CUT ; le témoin sans égalité de durée atteint 55,736 %, sans gain établi.** Candidat moins performant aussi que la durée seule (55,701 %) et le masque apparié (55,693 %). Delta contre CUT −0,028 point, IC95 % par blocs mensuels [−0,104 ; +0,040]. Les 10 989 frontières du témoin sans égalité de durée en font un contrôle différent, pas un score confirmatoire.
+
+[Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/echo_h1_1061.py) · [Métriques](metrics.json) · [Réfutation du binaire](../20261210_gram_capacity_echo/REPORT.md). Deux exécutions identiques, cas privés, réserve fermée. Commande : `PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/echo_h1_1061.py experiments-local/echo_h1_1061/a`.
