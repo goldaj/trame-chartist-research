@@ -1,0 +1,2 @@
+# WORLD · S&P 500 : durée comparable
+Avant calcul : sur la grille horaire 2017–21 comparer le sens relatif BTC/S&P500 à durée identique entre deux séances, indicées au lendemain minuit New York, au témoin soustrayant la variation BTC des 24 dernières heures. Seuil 10 points de base ; distinguer espacement réel 23–25 h et au moins 47 h, aucun fit. Série FRED historique non certifiée en temps réel, ne pas interpréter comme preuve exploitable ni diffuser le CSV.

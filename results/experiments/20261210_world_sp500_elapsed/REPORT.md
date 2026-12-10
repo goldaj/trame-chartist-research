@@ -1,0 +1,3 @@
+# WORLD · Durée comparable BTC/S&P 500
+
+Comparer l’ampleur de deux mouvements sur des fenêtres différentes change le signe de BTC/S&P (seuil ±10 pb). À fenêtres de séances espacées de 23–25 h, il change sur **14 356 / 36 811 heures** (12 302 signes strictement opposés). Pour les interruptions plus longues, **2 831 / 6 912** (2 418 opposés). Les 984 fenêtres qui coïncident exactement produisent toutes le même symbole. Ce sont des heures qui se recouvrent, pas des observations indépendantes. La règle commune prend les clôtures BTC aux deux dates indicées au lendemain minuit New York. C’est une horloge d’audit, pas une preuve de parution à cette heure. Pas d’ajustement, pas de signal temps réel, pas de données de prix publiées. Deux exécutions identiques.
