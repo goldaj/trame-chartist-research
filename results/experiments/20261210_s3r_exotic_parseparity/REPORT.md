@@ -1,0 +1,5 @@
+# H1-1056 · Parité des segmentations concurrentes
+
+Le passage de deux lectures (ou autre effectif pair ambigu) à un effectif impair ambigu ferme 1 693 fenêtres sur 43 800 origines. **55,659 % contre 55,714 % CUT et 55,660 % sur le masque apparié.** La première ambiguïté toute seule ferme 5 953 fenêtres et atteint 55,687 % ; la durée seule au même découpage 55,662 %. Le delta contre CUT est −0,055 point, IC95 % par blocs mensuels [−0,112 ; +0,002]. Pas d’amélioration établie, malgré une frontière originale vérifiée en synthétique.
+
+[Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/parseparity_h1_1056.py) · [Métriques](metrics.json) · [Témoin synthétique](../20261210_gram_parse_parity/REPORT.md). Deux exécutions identiques à un seul CPU, empreintes et données d’époque épinglées ; cas privés, réserve fermée. Commande : `PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/parseparity_h1_1056.py experiments-local/parseparity_h1_1056/a`.
