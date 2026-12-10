@@ -1,0 +1,3 @@
+# GRAM · COIN-CACHÉ
+
+Sur 16 384 mots, **10 480** ferment quand la surface grandit sans dépasser les extrêmes, contre **16 128** pour la toute première surface non nulle. Ce contrôle simple détecte seulement l’apparition d’un deuxième axe ; il est trop facile à battre. Sur **80 histogrammes**, permutations à mêmes comptages et durée donnent des coupes distinctes. Exemple : `[2,1,0,0,0,0,0]` ferme à la troisième lettre ; `[1,2,0,0,0,0,0]` ne ferme pas. Temps et extrema ne suffisent pas. Rotation, réflexion et préfixes vérifiés exhaustivement, deux rejeux exacts. Aucun marché ; avant un fit, ajouter le témoin « nouveau point dans la boîte » qui sépare la surface du simple fait de ne pas battre les extrêmes.
