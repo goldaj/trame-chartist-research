@@ -1,0 +1,6 @@
+# GRAM · BRAIDSQUARE, deux lectures du même mot
+Deux sous-suites qui se partagent les positions peuvent porter le même mot sans être deux blocs contigus ni suivre les fils pairs et impairs. Exemple : `AABABA` se décompose en `ABA` et `ABA` sur les positions 1–3–4 et 2–5–6. À la même longueur, `AAABBA` a le même histogramme et les mêmes extrémités, sans solution. Un simple comptage ne suffit pas.
+
+Deux implémentations indépendantes concordent sur 7 802 mots (longueurs 6 et 8 exhaustives, 512 tirages à longueur 10). À longueur 8, 618/6 561 mots sont eux-mêmes des carrés entrelacés ; l'horloge ferme au premier préfixe pour 1 158/6 561 (810 au sixième signe, 348 au huitième). Le témoin à deux fils fixes n'en reconnaît que 78 comme carrés à longueur 8. Les frontières déjà émises résistent à l’ajout de nouvelles lettres dans les fixtures.
+
+Pour le pilote historique : alphabet ternaire ± log-seuil et neutralité, repli identique au repère. Comparer à l’histogramme de parité, aux fils pair/impair et aux seules durées. Le flux de lettres en attente ne doit jamais utiliser la forme future de l'autre fil. Aucun score prédictif à ce stade. Deux rejouages identiques avec `python research/trame_parallel/gram_braidsquare.py`.
