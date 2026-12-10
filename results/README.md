@@ -125,6 +125,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [939 RETOUR HORS DE L’ANCIENNE BANDE](experiments/20261210_s3r_d1_bandrebirth/REPORT.md) : 54,402 % contre 54,521 % pour TWIN, exactement le score du retour libre.
 - [938 QUORUM HÉRITÉ DU MOT PRÉCÉDENT](experiments/20261210_s3r_d1_borrowed/REPORT.md) : 54,461 % contre 54,521 % pour TWIN, et 54,698 % pour le quorum souple.
 - [937 CYCLE DES ARÊTES IMPAIRES](experiments/20261210_s3r_d1_cycleparity/REPORT.md) : 54,054 % contre 54,521 % pour TWIN, et 54,656 % pour le premier retour simple.
 - [936 CIRCUITS RÉCIPROQUES DISJOINTS](experiments/20261210_s3r_d1_circuits/REPORT.md) : 53,902 % contre 54,521 % pour TWIN, et 54,275 % pour la durée seule.
