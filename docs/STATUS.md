@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **309 grammaires distinctes**, **1 838 cycles et audits** (963 horaires, 875 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **309 grammaires distinctes**, **1 839 cycles et audits** (964 horaires, 875 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : MEDIANT-TREE](../results/experiments/20261210_s3r_exotic_medianttree/REPORT.md) : les arbres ne valident pas la frontière ; primaire 55,664 % contre 55,714 % CUT.
 - [H+1 : MEDIANT-SANDWICH](../results/experiments/20261210_s3r_exotic_mediantsand/REPORT.md) : 55,691 % contre 55,714 % CUT.
 - [H+1 : LOOP-CARRY](../results/experiments/20261210_s3r_exotic_loopcarry/REPORT.md) : 55,695 % contre 55,714 % CUT ; aucun gain établi.
 - [H+1 : LOOP-ERASE](../results/experiments/20261210_s3r_exotic_looperase/REPORT.md) : 55,667 % contre 55,714 % CUT.
