@@ -4,3 +4,5 @@ Bien que le triangle et le polygone soient [distincts sur des exemples construit
 Le remplacement de la règle par le polygone ne change donc pas la **frontière** sur ces données. Déclarer un nouveau modèle directionnel ou une grammaire expérimentale supplémentaire sur cet audit serait trompeur. Un contenu propre au polygone serait une autre hypothèse ; aucun modèle n’a été ajusté ici. Deux rejouages identiques, avant 2022 seulement.
 
 Rejouer : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=. timeout 60 python research/token_grammar/hullalias_d1_868.py`.
+
+**Erratum ultérieur :** [le contrôle D1-864…869](../20261210_valid_daily_clock_sweep/REPORT.md) distingue l’agrégation décalée utilisée ici de son alignement UTC corrigé.
