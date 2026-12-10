@@ -1,0 +1,4 @@
+# VALID · Le panel horaire échoue aussi au placebo apparié par marge
+Pour le panel gelé RANKVETO, BRAIDOPEN, SIMPSON-TEMPO et HALL-OPEN, le meilleur gain observé est **+0,007 point** sur 43 800 origines. Une fois la distance au seuil du repère conservée dans chaque permutation, **121 simulations sur 199** égalent ou dépassent ce gain contre **36 sur 199** auparavant. Le maximum médian des placebos vaut alors **+0,011 point** (contre −0,007 point sans marge). La différence n'est pas due à un nouvel ajustement : les quatre ensembles de changements et leur recouvrement sont conservés par permutation commune.
+
+La conclusion initiale (aucun gain établi) ne change pas. Le nouveau témoin explique pourquoi le premier contrôle pouvait rendre les petits gains trop favorables. Bilan descriptif, non test global après la recherche. Deux relectures identiques, réserve fermée. Rejouer : `python research/trame_parallel/valid_panel_margin.py NPZ_H952 NPZ_H954 NPZ_H955 NPZ_H960`.
