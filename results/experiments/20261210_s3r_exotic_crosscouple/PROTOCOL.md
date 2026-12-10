@@ -1,0 +1,5 @@
+# H1-993 · COUPLAGE-DES-BARRIÈRES
+
+Dix bougies OHLC horaires, fin t−3 h, niveaux fixés à ±0,003 (log) autour de la clôture immédiatement avant le mot, sans connaître sa fin. Les deux chemins modèles O-H-L-C / O-L-H-C donnent les variations admissibles sur les comptes haut et bas. Avec A ambiguïtés en haut seulement, B en bas seulement et C communes, le rectangle supposé indépendant contient (A+C+1)(B+C+1) points, dont C(C+1) sont impossibles. Fermer au premier préfixe d’au moins quatre où C≥2 et la fraction impossible vaut au moins un tiers. Un écart entre clôture et ouverture n’affecte pas les alternatives, et les transitions entre bougies ne sont pas incluses. Aucun nombre de franchissements réels n’est inféré.
+
+Témoins : C≥2 seul, première ambiguïté commune, au moins trois ambiguïtés quelconques, barrière deux fois plus large, durée seule ou absence de coupe. Même 43 800 origines MONITOR 2017–21, données épinglées ; cas OHLC invalides rejetés et laissés à CUT. TRAIN 2013–16 et 2015–16, embargo 20 heures, correction Ridge à demi-poids et bootstrap mensuel apparié. Deux rejeux, aucun prix ou cas publié, aucune réserve.

@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [COUPLAGE-DES-BARRIÈRES](experiments/20261210_s3r_exotic_crosscouple/REPORT.md) : 55,648 % contre 55,714 % CUT.
+
 - [OPPOSITION-JOINTE](experiments/20261210_s3r_exotic_jointmoment/REPORT.md) : 55,644 % contre 55,714 % CUT.
 
 - [LATENCE-MOMENT](experiments/20261210_s3r_exotic_neutralmoment/REPORT.md) : 55,629 % contre 55,714 % CUT sur TRAIN long.
