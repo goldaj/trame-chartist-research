@@ -156,6 +156,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [965 CODE ORDONNÉ](experiments/20261210_s3r_d1_ordered_prefix_code/REPORT.md) : 53,444 % contre 54,521 % TWIN ; la pénalité de code n’aide pas.
 - [964 TOURNOI QUADRATIQUE](experiments/20261210_s3r_d1_quad_tournament/REPORT.md) : 9 clôtures mais même 53,546 % que le bras linéaire, sous TWIN.
 - [963 TOURNOIS PONDÉRÉS](experiments/20261210_s3r_d1_recency_tournament/REPORT.md) : 4 clôtures ; 53,546 % contre 54,521 % TWIN.
 - [962 SILENCE TERMINAL](experiments/20261210_s3r_d1_echo_terminal/REPORT.md) : 54,360 % contre 53,843 % pour le token riche, mais 54,521 % TWIN.
