@@ -1,0 +1,3 @@
+# GRAM · Double lecture sans mot factorisable
+
+Étendre H1-1090 sans changer la définition du flux : continuer jusqu'au premier dictionnaire où aucune paire ne suffit à l'ambiguïté et où aucune entrée n'est la concaténation des deux autres. Vérifier la décomposition d'un mot isolé par programmation dynamique ; une collision entre deux groupes de mots reste alors possible si les deux côtés comptent au moins deux mots. Comparer à l'ambiguïté sans cette condition et compter les coupures perdues ou retardées sur 2 048 flux. Le futur témoin BTC conserve la durée et remplace ce type de certificat. Aucun fit ici.
