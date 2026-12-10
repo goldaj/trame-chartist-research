@@ -1,0 +1,5 @@
+# GRAM · Les suppressions possibles forment une plage d’un même symbole
+
+Lorsqu’il existe une suppression qui rétablit l’écho, le plus à droite des emplacements possibles est le premier désaccord entre les mots (ou le dernier symbole du mot plus long, en cas de préfixe égal). Vérifier le suffixe une fois suffit. Les autres emplacements se trouvent dans la plage contiguë du même symbole qui arrive à ce point : deux suppressions différentes produisent la même chaîne exactement si toute la plage qu’elles séparent est constante. Une insertion unique est donc un symbole isolé.
+
+Vérifié sur 1 793 340 paires ternaires : 6 552 insertions intérieures uniques, dont 3 276 entre deux voisins différents et 3 276 entre voisins identiques. Par exemple `001` → `0021` insère un troisième symbole entre 0 et 1. Sur le marché, mesurer ces deux contextes sans modifier la frontière avant d’ajouter un décodeur plus complexe. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/gram_insertion_run_geometry.js) · [Métriques](metrics.json). Deux exécutions identiques, aucun prix ou fit.
