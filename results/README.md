@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [SYNCHRO-MIROIR](experiments/20261210_s3r_exotic_synchromirror/REPORT.md) : 55,690 % contre 55,714 % CUT et 55,687 % avec la table originale.
+
 - [SYNCHRO-DIRIGÉE](experiments/20261210_s3r_exotic_synchrodirection/REPORT.md) : 55,687 % contre 55,714 % CUT ; ni les coupes d’ordre supérieur ni la durée ne battent la référence.
 
 - [COURBURE-CORRIGÉE](experiments/20261210_s3r_exotic_ternarycurv/REPORT.md) : 55,712 % contre 55,714 % CUT, sans gain face à la durée seule.

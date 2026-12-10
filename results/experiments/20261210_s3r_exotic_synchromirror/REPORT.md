@@ -1,0 +1,3 @@
+# H1-1004 · SYNCHRO-MIROIR
+
+La table miroir élimine les coupes de longueur deux et produit **7 122** fermetures contre 14 331 à l’origine. En prévision sur 43 800 origines, **55,690 %** contre **55,714 %** CUT (−0,025 point, IC mensuel apparié [−0,095 ; +0,046] point) et **55,687 %** pour l’original, reproduit à l’identique (+0,0025 point, IC [−0,082 ; +0,084]). La durée seule fait 55,688 %, les marginales 55,711 %. La symétrie formelle n’améliore pas la décision. Même famille, registre inchangé. Deux rejeux, aucun prix ni cas publié. Rejouer : `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/token_grammar/synchromirror_h1_1004.py /tmp/trame-h1004`.
