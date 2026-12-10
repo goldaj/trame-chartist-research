@@ -1,0 +1,3 @@
+# H1-1007 · COIN-MASSE factoriel
+
+Les deux diagonales reproduisent les prévisions de H1-1006 exactement : boîte/boîte 55,698 %, masse/masse 55,709 %. Sur le même masque des 5 109 coupes et la cohorte complète, **horloge boîte + forme masse 55,704 %**, **horloge masse + forme boîte 55,707 %**. Les deux sont proches de la diagonale masse ; les IC appariés contiennent zéro pour ces écarts. Aucune composante ne fait mieux que **55,714 % CUT**. Une seule nouvelle analyse, pas de grammaire de plus. Préfixes contrôlés, deux rejeux exacts, aucune réserve ni sortie par cas. Rejouer : `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/token_grammar/hiddenmass_swap_h1_1007.py /tmp/trame-h1007`.

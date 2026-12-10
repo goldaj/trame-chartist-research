@@ -1,0 +1,2 @@
+# H1-1007 · COIN-MASSE / Durée et forme
+Avant fit : même masque que H1-1006 et mêmes données. Factoriel 2×2 : horloge de coupure (masse ou boîte) × localisation des descripteurs de forme (masse ou boîte). Croiser sans augmenter les dimensions ni changer les durées, contrôler la reproduction des deux diagonales. Bootstrap mensuel des écarts, mêmes dates et deux rejeux, pas de réserve. Audit d'une grammaire existante.
