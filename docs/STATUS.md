@@ -2,7 +2,7 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **309 grammaires distinctes**, **1 839 cycles et audits** (964 horaires, 875 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **309 grammaires distinctes**, **1 840 cycles et audits** (964 horaires, 876 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : MEDIANT-TREE](../results/experiments/20261210_s3r_exotic_medianttree/REPORT.md) : les arbres ne valident pas la frontière ; primaire 55,664 % contre 55,714 % CUT.
 - [H+1 : MEDIANT-SANDWICH](../results/experiments/20261210_s3r_exotic_mediantsand/REPORT.md) : 55,691 % contre 55,714 % CUT.
 - [H+1 : LOOP-CARRY](../results/experiments/20261210_s3r_exotic_loopcarry/REPORT.md) : 55,695 % contre 55,714 % CUT ; aucun gain établi.
@@ -34,6 +34,7 @@
 - [H+1 : REPAIRWITNESS-ALIAS](../results/experiments/20261210_s3r_exotic_repairwitness_alias/REPORT.md) : simplification exacte sur 100 000 cas synthétiques et 43 800 origines ; aucun nouveau score.
 - [J+1 : CRITICALPAIR](../results/experiments/20261210_s3r_d1_criticalpair/REPORT.md) : 54,402 % contre 54,521 % TWIN ; avantage non établi.
 - [J+1 : CRITICALPAIR-ALIAS](../results/experiments/20261210_s3r_d1_criticalpair_alias/REPORT.md) : deux champs déterminés par le dernier symbole ; 729 triplets vérifiés, pas de nouveau score.
+- [J+1 : COUPON-MINUTE](../results/experiments/20261210_s3r_d1_couponminute/REPORT.md) : 52,088 % en fusion minute ; amplitude minute seule 53,597 %, sous TWIN.
 - [J+1 : COUPON-CLOSURE](../results/experiments/20261210_s3r_d1_couponclosure/REPORT.md) : 53,122 % contre 54,521 % TWIN.
 - [J+1 : PARETO-RELAY](../results/experiments/20261210_s3r_d1_paretorelay/REPORT.md) : 53,809 % contre 54,521 % TWIN, pas de gain établi.
 - [J+1 : BRIDGE-UNION](../results/experiments/20261210_s3r_d1_bridgeunion/REPORT.md) : 53,046 % contre 54,521 % TWIN.

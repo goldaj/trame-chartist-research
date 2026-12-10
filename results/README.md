@@ -1936,3 +1936,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-874 [PARETO-RELAY](experiments/20261210_s3r_d1_paretorelay/REPORT.md) : 53,809 % contre 54,521 % TWIN.
 
 - D1-875 [COUPON-CLOSURE](experiments/20261210_s3r_d1_couponclosure/REPORT.md) : 53,122 % contre 54,521 % TWIN.
+
+- D1-876 [COUPON-MINUTE](experiments/20261210_s3r_d1_couponminute/REPORT.md) : 52,088 % en fusion minute, contre 54,521 % TWIN.
