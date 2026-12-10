@@ -1,0 +1,2 @@
+# WORLD · Deux petits champs réduisent-ils les collisions USDC/USDT ?
+Même support que WORLD-STABLE-ALIAS : mots locaux de variation, 1 et 7 jours, sources et bande fixes. Ajouter l’ordre des poids initiaux, le rang relatif de croissance (comparaison exacte des produits croisés) ou les deux. Apprendre en 2019; appliquer sur les mêmes dates 2020–21 avec mode global TRAIN pour cases non vues. Compter restitutions exactes, plafonds d’oracle de reconstruction sans mémoire, et repli. Aucun projet de prévision, aucun BTC, aucun millésime d’époque établi.
