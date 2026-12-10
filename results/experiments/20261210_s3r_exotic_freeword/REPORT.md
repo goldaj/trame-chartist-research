@@ -1,0 +1,5 @@
+# H1-1035 — effacement adjacent à la minute
+
+Sur **43 800 origines** appariées, 3 730 ferment par pile vide après profondeur deux, 5 074 avec pile vide après quatre signes actifs, et 14 203 avec bilan nul par famille ignorant l'ordre. La nouvelle frontière atteint **55,560 %** en long, sous **55,714 % CUT** et sous **55,563 %** pour les seules sommes sur son masque. IC mensuel de l'écart à CUT **[−0,259 ; −0,048] point**. En TRAIN court elle reste à **55,560 %**, sous le témoin de même masque (55,565 %).
+
+Le résidu d'une pile avait déjà été testé comme résumé de fin de fenêtre dans `freeword_h1.py`. Ici la frontière dépend du premier retour vide, avec données minute et familles prix–volume. La distinction de segmentation est réelle, pas le gain. Manifeste minute et empreinte H1 vérifiés, [protocole avant fit](https://github.com/goldaj/trame-chartist-research/commit/972dc9e17a4a0d4b5900e53c951d9e517dd942f4), deux exécutions identiques, réserve fermée. Reproduction : `PYTHONPATH=. OPENBLAS_NUM_THREADS=1 python research/token_grammar/freeword_h1_1035.py /tmp/trame-h1035`.
