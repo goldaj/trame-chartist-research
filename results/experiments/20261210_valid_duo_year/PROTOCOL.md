@@ -1,0 +1,3 @@
+# VALID · Épreuve annuelle du rythme complémentaire
+
+Sans fit, seuil ni règle modifiés. Rejouer les masques causaux des deux rythmes H1-1016 puis comparer CUT et le témoin complémentaire long et court sur 2017–21, cinq années UTC et quatre masques préfixés : aucun, original seul, complément seul, les deux. Calculer les changements au seuil prior historique, la précision équilibrée et l’intervalle par mois. Le témoin a été repéré après lecture des scores : audit exploratoire uniquement, toutes les fenêtres et variantes rapportées, aucune validation. Une comparaison par strates n’est pas une attribution causale. Réserve fermée ; deux sorties identiques sans publication par cas.
