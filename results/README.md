@@ -1827,6 +1827,7 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 
 - H1-932 [GROUNDCLOCK](experiments/20261209_s3r_exotic_groundclock/REPORT.md) : IPC 8/8, M2 2/9 à l’heure Fed ou 7/9 à minuit UTC ; 143 tokens exacts inchangés.
 - WORLD [Numéraire ETH du token monde](experiments/20261210_world_quote_alias/REPORT.md) : ETH/BTC concorde à 98,64 % avec le rapport synthétique et à 71,68 % avec ETH/USDT ; aucun gain sur le prochain mot BTC. Audit parallèle.
+- WORLD [Âge du dénominateur PAXG](experiments/20261210_world_gold_age/REPORT.md) : à prix exacts, une heure de retard du dénominateur change 34,91 % des mots ; aucun score directionnel.
 
 - D1-846 [RANKPROOF](experiments/20261209_s3r_d1_rankproof/REPORT.md) : signe invariant à la transformation de rang, 53,062 % contre 54,521 % TWIN.
 
