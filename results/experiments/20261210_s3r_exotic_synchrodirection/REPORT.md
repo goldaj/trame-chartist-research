@@ -1,0 +1,3 @@
+# H1-1003 · SYNCHRO-DIRIGÉE
+
+Sur 43 800 origines, **55,687 %** contre **55,714 %** CUT, −0,027 point, IC mensuel apparié [−0,073 ; +0,018] point. Avec seuls les motifs de trois lettres ou plus (10 417 coupes), **55,706 %**, contre 55,692 % avec les 3 914 paires seules et 55,711 % sans coupure. Le témoin bilatéral atteint 55,740 %, petit écart exploratoire ne validant pas la règle directe. Contrôles de préfixe et énumération synthétique, 14 331 coupes directes reproduites et deux rejeux exacts. Aucune réserve ni sortie par cas publiée. Rejouer : `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/token_grammar/synchrodirection_h1_1003.py /tmp/trame-h1003`.

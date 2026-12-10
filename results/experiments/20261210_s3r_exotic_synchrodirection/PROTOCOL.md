@@ -1,0 +1,2 @@
+# H1-1003 · SYNCHRO-DIRIGÉE
+Avant ajustement : utiliser exactement le code contrôlé de VALID-SYNCHRO-DIRIGÉE, sept corps horaires, seuil 30 pb, cohorte CUT de 43 800 origines, TRAIN 2013–16 et 2015–16, réserve fermée. Comparer ordre direct aux témoins inverse, bilatéral, durée seule, histogramme seul, coupe dès deux lettres uniquement et au moins trois lettres uniquement. Même taille du vecteur et même Ridge, sans sélectionner la meilleure variante après coup. Vérifier les fixtures publiées, deux exécutions identiques, bootstrap mensuel apparié.

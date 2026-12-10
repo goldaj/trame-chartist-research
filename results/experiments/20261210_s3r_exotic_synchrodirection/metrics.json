@@ -1,0 +1,222 @@
+{
+  "closures": 14331,
+  "closures_by_arm": {
+    "alt": 13307,
+    "bilateral": 17906,
+    "duration": 14331,
+    "front": 14331,
+    "long_cut": 10417,
+    "short_cut": 3914,
+    "simple": 0
+  },
+  "counts": {
+    "alt": 43800,
+    "bilateral": 43800,
+    "duration": 43800,
+    "front": 43800,
+    "long_cut": 43800,
+    "short_cut": 43800,
+    "simple": 43800
+  },
+  "coverage": 43800,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "4cd323cb52a1302420ec3660be4f62e8f33b9d7726f0bc6a3354445da3290dd4",
+  "n_long": 35044,
+  "n_short": 17524,
+  "pooled": {
+    "n": 43800,
+    "paired_month": {
+      "cross-alt_long": {
+        "ci95": [
+          -0.0005284264567114172,
+          0.0009337873507628269
+        ],
+        "delta": 0.00021083945454858366,
+        "lower_corrected": -0.0008213146661844802
+      },
+      "cross-alt_short": {
+        "ci95": [
+          -0.0006145992548468648,
+          0.0006898768382144454
+        ],
+        "delta": 6.408420170200824e-05,
+        "lower_corrected": -0.0008384177622621495
+      },
+      "cross-base": {
+        "ci95": [
+          -0.0007308779760330037,
+          0.00017917231835665176
+        ],
+        "delta": -0.0002705615110065729,
+        "lower_corrected": -0.0008841747813640642
+      },
+      "cross-bilateral_long": {
+        "ci95": [
+          -0.0010748739468828677,
+          -2.5596698191671118e-05
+        ],
+        "delta": -0.0005248857423119091,
+        "lower_corrected": -0.0012309787947353535
+      },
+      "cross-bilateral_short": {
+        "ci95": [
+          -0.00024709976678497224,
+          0.0017819702157690963
+        ],
+        "delta": 0.000782297174711899,
+        "lower_corrected": -0.0005749446886009623
+      },
+      "cross-duration_long": {
+        "ci95": [
+          -0.00048282004281163804,
+          0.00025698535257884236
+        ],
+        "delta": -9.012039748312883e-05,
+        "lower_corrected": -0.0006373747530542238
+      },
+      "cross-duration_short": {
+        "ci95": [
+          -0.0004415065284810754,
+          0.000927877326198777
+        ],
+        "delta": 0.00025814906375321023,
+        "lower_corrected": -0.0006895708286557528
+      },
+      "cross-front_short": {
+        "ci95": [
+          -0.0004677874874043503,
+          0.0008562798727890673
+        ],
+        "delta": 0.00019533980620045632,
+        "lower_corrected": -0.000724147496245409
+      },
+      "cross-long_cut_long": {
+        "ci95": [
+          -0.0005952437072792638,
+          0.00021959255629257755
+        ],
+        "delta": -0.00019044034816029232,
+        "lower_corrected": -0.0007497958273277776
+      },
+      "cross-long_cut_short": {
+        "ci95": [
+          -0.0007196115267880498,
+          0.0009405790769725691
+        ],
+        "delta": 0.00013380549279706777,
+        "lower_corrected": -0.0009597682330702735
+      },
+      "cross-short_cut_long": {
+        "ci95": [
+          -0.000570963848301817,
+          0.00045287743672549883
+        ],
+        "delta": -5.207239156246324e-05,
+        "lower_corrected": -0.0008298892691189441
+      },
+      "cross-short_cut_short": {
+        "ci95": [
+          -0.0004237459880805705,
+          0.0010021053770516118
+        ],
+        "delta": 0.00029237223722611283,
+        "lower_corrected": -0.0006622574126646717
+      },
+      "cross-simple_long": {
+        "ci95": [
+          -0.0006298760935980585,
+          0.00016624746320069412
+        ],
+        "delta": -0.00023996285142446894,
+        "lower_corrected": -0.0007493188381225214
+      },
+      "cross-simple_short": {
+        "ci95": [
+          -0.0003628181227466748,
+          0.0010514578878154264
+        ],
+        "delta": 0.0003546441819826107,
+        "lower_corrected": -0.0006349852642029704
+      }
+    },
+    "scores": {
+      "alt_long": {
+        "ba": 0.5566613234960673,
+        "brier": 0.24562512170784775,
+        "changed_vs_reference": 346
+      },
+      "alt_short": {
+        "ba": 0.5568080787489139,
+        "brier": 0.24564294484717575,
+        "changed_vs_reference": 407
+      },
+      "base": {
+        "ba": 0.5571427244616225,
+        "brier": 0.24564199517231677,
+        "changed_vs_reference": 0
+      },
+      "bilateral_long": {
+        "ba": 0.5573970486929278,
+        "brier": 0.2456343689058635,
+        "changed_vs_reference": 167
+      },
+      "bilateral_short": {
+        "ba": 0.556089865775904,
+        "brier": 0.24568305038401012,
+        "changed_vs_reference": 413
+      },
+      "cross": {
+        "ba": 0.5568721629506159,
+        "brier": 0.2456362902360333,
+        "changed_vs_reference": 150
+      },
+      "duration_long": {
+        "ba": 0.556962283348099,
+        "brier": 0.24563745317751973,
+        "changed_vs_reference": 126
+      },
+      "duration_short": {
+        "ba": 0.5566140138868627,
+        "brier": 0.24565644246921398,
+        "changed_vs_reference": 227
+      },
+      "front_short": {
+        "ba": 0.5566768231444155,
+        "brier": 0.2456568866638248,
+        "changed_vs_reference": 222
+      },
+      "long_cut_long": {
+        "ba": 0.5570626032987762,
+        "brier": 0.24564019582515112,
+        "changed_vs_reference": 112
+      },
+      "long_cut_short": {
+        "ba": 0.5567383574578189,
+        "brier": 0.24566404580221549,
+        "changed_vs_reference": 261
+      },
+      "short_cut_long": {
+        "ba": 0.5569242353421784,
+        "brier": 0.24564249790666287,
+        "changed_vs_reference": 166
+      },
+      "short_cut_short": {
+        "ba": 0.5565797907133898,
+        "brier": 0.2456615563507841,
+        "changed_vs_reference": 273
+      },
+      "simple_long": {
+        "ba": 0.5571121258020404,
+        "brier": 0.2456402504405465,
+        "changed_vs_reference": 100
+      },
+      "simple_short": {
+        "ba": 0.5565175187686333,
+        "brier": 0.24565834377201157,
+        "changed_vs_reference": 225
+      }
+    }
+  },
+  "protocol": "H1-1003-local-freeze",
+  "reference_sha256": "b6de965a7edb789af86ece1e9d705d916e10db1211d8aca05ad1da678d9b1381"
+}
