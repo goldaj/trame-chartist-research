@@ -1,0 +1,2 @@
+# GRAM · Retirer une colonne sans changer le témoin
+Préenregistrement synthétique : pour les quartets, distinguer trois niveaux : minimum unique, minimum unique après tout retrait de colonne, et même minimum unique après tous les retraits. Vérifier exhaustivement q=2,k=4 et q=3,k=3 l’équivalence du test strict avec l’écart du poids minimal à chaque rival après soustraction de son poids maximal dans une seule colonne. Fixtures distinguant robustesse lâche et stricte. Aucun prix, aucun fit et pas de nouveau numéro canonique.
