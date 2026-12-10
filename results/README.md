@@ -1,6 +1,7 @@
 # Analyses et preuves expérimentales
 
 ## Grammaires indépendantes et frontières de motifs
+- [H1-1062 SILENCE TERMINAL](experiments/20261210_s3r_exotic_echo_terminal/REPORT.md) : 55,703 % contre 55,714 % CUT et 55,701 % à durée seule.
 - [H1-1061 ÉCHO DES FILES](experiments/20261210_s3r_exotic_gap_echo/REPORT.md) : 55,686 % contre 55,714 % CUT ; le témoin sans égalité de durée atteint 55,736 %, sans gain établi.
 - [H1-1060 SÉJOURS ANTIPODAUX](experiments/20261210_s3r_exotic_antidwell/REPORT.md) : 55,648 % contre 55,714 % CUT et 55,711 % à durée seule.
 - [H1-1059 PARTITIONS ANTIPODALES](experiments/20261210_s3r_exotic_antipodal/REPORT.md) : 55,686 % contre 55,714 % CUT et 55,686 % à masque égal.
