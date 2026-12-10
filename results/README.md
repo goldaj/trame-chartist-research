@@ -176,6 +176,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [978 CHAÎNES COMMUNES](experiments/20261210_s3r_d1_shared_chains/REPORT.md) : 1 519 clôtures ; 53,656 % contre 54,521 % TWIN.
 - [977 CONTRATS À DEUX VOIES](experiments/20261210_s3r_d1_parity_tracks/REPORT.md) : 54,334 % contre 54,521 % TWIN ; gain non stable.
 - [976 CONTRATS CENTRE–VOLUME](experiments/20261210_s3r_d1_parity_contract/REPORT.md) : 366 clôtures ; 54,088 % contre 54,521 % TWIN.
 - [975 QUARTET RÉSISTANT AU RETRAIT](experiments/20261210_s3r_d1_quartet_deletion/REPORT.md) : 199 clôtures ; 54,190 % contre 54,521 % TWIN.
