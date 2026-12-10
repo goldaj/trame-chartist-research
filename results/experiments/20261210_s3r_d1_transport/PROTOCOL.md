@@ -1,0 +1,2 @@
+# D1-948 — masse et moment à zéro avant J+1
+Port de H1-1048 sans nouveau compteur : mot de 24 minutes à t−2j UTC, couper au premier retour de la somme des signes et de son aire à zéro après excursion. Minutes de volume nul observé distinctes des données absentes. Témoins retours simples, masque apparié, durée et statistiques finales. TRAIN 2013–16 et 2015–16, extension secondaire 2012–16, embargo 20j ; mêmes 1 826 dates, correction Ridge, seuil TWIN, comparaison mensuelle, deux sorties, UTC/DST, sources minute épinglées. Aucune réserve ni publication par cas.
