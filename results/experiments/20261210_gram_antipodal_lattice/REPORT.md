@@ -1,0 +1,5 @@
+# GRAM · Les deux parses antipodaux vivent sur le même réseau pair
+
+Sans reste, le déplacement total est pair. Les deux lectures visitent alors les mêmes groupes successifs de niveaux pairs, en sens opposés : en avant les bornes sont les **premières visites** de chaque groupe ; en arrière elles sont les **dernières visites**. Les deux parseurs ne découvrent donc pas deux itinéraires : ils mesurent différemment les séjours entre les mêmes escales. On peut les calculer ensemble et remplacer la longueur brute par le séjour si on veut tester une information réellement différente. Aux longueurs ici étudiées, le cas strict ne se limite pas à une inversion de deux pièces : 4 688 sur 6 640 fermetures strictes ont au moins trois segments.
+
+Vérifié sur 265 719 mots ternaires, dont 132 859 de déplacement pair, et deux exécutions identiques. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/gram_antipodal_lattice.js) · [Métriques](metrics.json). Aucun fit ni changement de compteur.
