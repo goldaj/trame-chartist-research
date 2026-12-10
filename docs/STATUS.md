@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **375 grammaires distinctes**, **2 015 cycles et audits** (1058 horaires, 957 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **375 grammaires distinctes**, **2 016 cycles et audits** (1058 horaires, 958 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : UNE EXCEPTION LOCALE](../results/experiments/20261210_s3r_d1_medianexcept/REPORT.md) : 54,037 % contre 54,521 % TWIN, malgré dix fois plus de clôtures.
 - [H+1 : UNE EXCEPTION LOCALE](../results/experiments/20261210_s3r_exotic_medianexcept_v2/REPORT.md) : 55,584 % contre 55,714 % CUT malgré une couverture multipliée par 9,7.
 - [J+1 : JONCTION DE PARETO](../results/experiments/20261210_s3r_d1_pareto_join/REPORT.md) : 53,673 % contre 54,521 % TWIN, aucune amélioration.
 - [J+1 : PARITÉ DES LECTURES](../results/experiments/20261210_s3r_d1_parseparity/REPORT.md) : 54,393 % contre 54,521 % TWIN ; aucun gain établi.
