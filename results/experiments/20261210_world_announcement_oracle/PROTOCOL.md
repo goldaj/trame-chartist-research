@@ -1,0 +1,3 @@
+# WORLD · Le calendrier suffirait-il autour des annonces ?
+
+Audit sur prévisions gelées, sans fit. Sur les 17 fenêtres d'annonce admissibles de chaque horizon, comparer classer les tokens factorisés tels quels, injecter le vrai statut publié/absent des deux blocs macro sans leur valeur, et injecter le vrai statut et la valeur. Les trois blocs de marché restent absolument identiques. Mesurer présence du token dans les listes 1, 5 et 20. Ce sont des oracles diagnostiques rétrospectifs : l'état réel du paquet, et a fortiori sa valeur, ne sont pas un calendrier déployable. Aucun score directionnel, aucune réserve.
