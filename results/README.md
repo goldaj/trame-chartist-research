@@ -1889,3 +1889,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - H1-945 [FORMCUBE](experiments/20261210_s3r_exotic_formcube/REPORT.md) : 55,712 % contre 55,714 % CUT ; 464 fermetures.
 
 - H1-946 [FORMCUBE-OPEN](experiments/20261210_s3r_exotic_formopen/REPORT.md) : 55,653 % contre 55,714 % CUT ; les fragments ouverts couvrent toute la cohorte.
+
+- H1-947 [FORMCUBE-STOP](experiments/20261210_s3r_exotic_formstop/REPORT.md) : 55,719 % contre 55,714 % CUT ; 7 397 émissions continues.

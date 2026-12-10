@@ -1,4 +1,4 @@
-# Registre · 293 grammaires distinctes vérifiées au sens retenu
+# Registre · 294 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -377,3 +377,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - D1-859 [BOWFLIP](../../results/experiments/20261210_s3r_d1_bowflip/REPORT.md) · Ferme quand un aller-retour à extrémité fixe inverse le signe de l’aire relative à la corde causale.
 - H1-945 [FORMCUBE](../../results/experiments/20261210_s3r_exotic_formcube/REPORT.md) · Ferme quand trois blocs de mêmes comptes ont trois formes différentes même modulo renversement.
 - D1-860 [WICKSHIELD](../../results/experiments/20261210_s3r_d1_wickshield/REPORT.md) · Ferme quand aucun masquage d’une seule lettre ne suffit à effacer les motifs ABA certifiés par la mèche centrale.
+- H1-947 [FORMCUBE-STOP](../../results/experiments/20261210_s3r_exotic_formstop/REPORT.md) · Émet une frontière causale dès que toute continuation selon la grammaire devient impossible, puis réinitialise le flux au symbole suivant.
