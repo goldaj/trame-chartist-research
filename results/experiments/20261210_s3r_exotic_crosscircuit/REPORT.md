@@ -1,0 +1,5 @@
+# H1-1034 — circuits entrelacés
+
+Sur 43 800 origines, **4 234** clôtures entrelacées contre 27 282 sans contrainte temporelle ; l'entrelacement produit **887 vrais retards** et **3 347 clôtures simultanées** parmi ces 4 234. La précision équilibrée atteint **55,678 %** contre **55,714 % CUT** et **55,689 %** pour la durée seule. IC mensuel de l'écart à CUT **[−0,083 ; +0,008] point**. Comparé sans contrainte sur le même masque, l'écart long est seulement +0,0023 point. En court, entrelacé **55,694 %**, toujours en deçà de CUT.
+
+Les circuits successifs et emboîtés ferment sur 17 642 et 9 053 fenêtres ; plusieurs types peuvent se réaliser à la suite. La fixture courte sans retards réels sous-estimait l'effet de frontière, mais le mécanisme reste sans gain prédictif confirmé. [Protocole avant fit](https://github.com/goldaj/trame-chartist-research/commit/30ee691fbb13cd71a5765ef6162d3b9426347144), deux exécutions identiques, réserve fermée. Rejouer : `PYTHONPATH=. OPENBLAS_NUM_THREADS=1 python research/token_grammar/crosscircuit_h1_1034.py /tmp/trame-h1034`.
