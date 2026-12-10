@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **380 grammaires distinctes**, **2 037 cycles et audits** (1069 horaires, 968 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **380 grammaires distinctes**, **2 038 cycles et audits** (1069 horaires, 969 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : VOISINS DE L’INSERTION](../results/experiments/20261210_s3r_d1_insertion_neighbors/REPORT.md) : 53,961 % contre 54,521 % TWIN ; aucun motif ternaire sur 248 clôtures.
 - [H+1 : VOISINS DE L’INSERTION](../results/experiments/20261210_s3r_exotic_insertion_neighbors/REPORT.md) : 55,668 % contre 55,714 % CUT ; les vrais motifs ternaires ne sont que 20.
 - [J+1 : SIMPSON PAR VOLUME](../results/experiments/20261210_s3r_d1_simpson_volcells/REPORT.md) : 11 clôtures et 53,436 % contre 54,521 % TWIN.
 - [J+1 : INSERTION UNIQUE](../results/experiments/20261210_s3r_d1_unique_insertion_echo/REPORT.md) : 54,419 % contre 54,521 % TWIN ; aucun gain établi.
