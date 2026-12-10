@@ -1127,6 +1127,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [Six grammaires refaites en ratios](experiments/20261205_s3r_ratios/REPORT.md) : 576 modèles, mêmes observations Bitcoin et comparaison appariée au rejeu précédent. [Protocole, encodeurs et outils](../research/s3r_ratios/README.md). Aucun test confirmatoire.
 
 ## Grammaires exotiques · 6 décembre 2026
+- [1089 CONDUCTANCE STRICTE À QUATRE RANGS](experiments/20261210_s3r_exotic_conductance_four_ranks/REPORT.md) : 0 conflit propre à la conductance sur 35 044 origines TRAIN et 43 800 MONITOR ; aucun fit.
 - [1088 CONDUCTANCE CONTRE MEILLEUR CHEMIN](experiments/20261210_s3r_exotic_parallel_conductance/REPORT.md) : 237 clôtures ; 55,659 % contre 55,714 % CUT, identique à la durée seule.
 - [1087 JEU ET PARITÉ FORCÉE](experiments/20261210_s3r_exotic_misere_mixed_paths/REPORT.md) : 0 fermeture à deux parités sur 1 048 576 mots synthétiques et 43 800 origines ; aucun fit.
 - [1086 JEU NORMAL VERSUS MISÈRE](experiments/20261210_s3r_exotic_normal_misere/REPORT.md) : 4 739 clôtures ; 55,676 % contre 55,714 % CUT et 55,691 % pour la durée seule.
