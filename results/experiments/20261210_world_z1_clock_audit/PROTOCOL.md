@@ -1,0 +1,2 @@
+# WORLD — audit d’horloge du proxy L.216
+Transcription des 26 éditions originales, aucune imputation. Comparer jointure impossible dès le premier jour du trimestre suivant observé et garde stricte au lendemain local de publication. Coût mesuré en nombre de versions et signes immédiatement différents, nombre de publications indépendantes, âge >120 jours. Prendre uniquement les horodatages des mêmes origines BTC pré-2022, aucun prix, aucun fit, aucun usage d'une série révisée d'aujourd'hui. Deux replays, sources et cohortes épinglées.
