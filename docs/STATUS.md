@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **295 grammaires distinctes**, **1 809 cycles et audits** (947 horaires, 862 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **295 grammaires distinctes**, **1 810 cycles et audits** (948 horaires, 862 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : PERSPECTRUM-GUARD](../results/experiments/20261210_s3r_exotic_perguard/REPORT.md) : 55,723 % contre 55,714 % CUT ; les pertes sous masquage n’établissent pas de gain.
 - [H+1 : FORMCUBE-STOP](../results/experiments/20261210_s3r_exotic_formstop/REPORT.md) : 55,719 % contre 55,714 % CUT ; les frontières plus fréquentes n’améliorent pas le score.
 - [H+1 : FORMCUBE-OPEN](../results/experiments/20261210_s3r_exotic_formopen/REPORT.md) : 55,653 % contre 55,714 % CUT sur toutes les origines, aucun gain établi.
 - [H+1 : FORMCUBE](../results/experiments/20261210_s3r_exotic_formcube/REPORT.md) : 55,712 % contre 55,714 % CUT ; clôture rare, aucun gain établi.
