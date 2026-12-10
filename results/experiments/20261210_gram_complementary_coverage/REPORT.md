@@ -1,0 +1,3 @@
+# GRAM · Ce que les deux répertoires couvrent ensemble
+
+**22 560 fermetures** sur **65 536 paires** de mots binaires de huit positions. Le calcul incrémental est contrôlé contre l'énumération des indices ; la version contiguë ferme 3226 fois. 7460 vraies fermetures ont des comptes de triplets égaux dans les deux voies : égalité des tailles ne dit pas si les motifs manquants se recouvrent. Les métriques donnent un témoin de mêmes populations brutes mais de frontières différentes. [Code](../../../research/trame_parallel/gram_complementary_coverage.js) ; deux passes concordantes, aucune prédiction de marché.
