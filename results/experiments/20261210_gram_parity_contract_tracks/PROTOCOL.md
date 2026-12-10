@@ -1,0 +1,2 @@
+# GRAM · Contrats : une voie ou deux ?
+Préenregistrement synthétique. Chaque paire d’extrémités de triplet relie deux positions du même indice modulo 2. À la première incohérence globale avant veto local, distinguer la fermeture dont un seul sous-flux contient déjà les trois arêtes de celle qui nécessite les deux. Vérifier la borne de sept symboles pour une seule voie, les fixtures joint/unique et le décompte sur mots ternaires de longueur sept plus voie binaire centrale. Aucun prix ni fit, pas de nouveau numéro canonique.
