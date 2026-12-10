@@ -1,0 +1,3 @@
+# GRAM · CERCLE-PIVOT
+
+Former un chemin bidimensionnel par cumul de deux lettres ternaires. Sur chaque préfixe, trouver le plus petit cercle couvrant tous les points connus ; choisir deux supports si un diamètre suffit, même si d’autres points sont au bord. Marquer la première transition de trois supports non colinéaires vers deux. Cercle calculé par arithmétique rationnelle entière dans la fixture. Comparer à la première hausse de rayon après trois supports et rechercher deux chemins avec mêmes résumés finaux mais frontières différentes. 4 096 chemins à huit pas, générateur et graine gelés. Pas de marché ni fit, double rejeu.
