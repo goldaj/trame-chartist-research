@@ -1,0 +1,2 @@
+# VALID · Stabilité des décisions RANKTEAR
+Lire deux sorties privées déjà gelées H1-950 et D1-864 ; aucun réentraînement et pas de sélection. Agréger par année civile sur 2017–21 : changements, réparations, dégradations, précision équilibrée appariée et coût Brier. L'horizon ne constitue pas un transfert indépendant (origines calendaires partagées). Vérifier que les cohortes sont intègres et ne publier aucune sortie par cas. Comparer D1 RANKTEAR avec l'ablation déjà publiée uniquement pour vérifier si enlever la classe suffit ; cela n'autorise aucun nouveau modèle.

@@ -1,0 +1,4 @@
+# VALID · Échec de RANKTEAR à J+1 dans les cinq années
+La grammaire complète et son ablation sans classe ont toutes deux une précision équilibrée inférieure à TWIN dans chacune des années 2017–21. La grammaire répare 75 décisions et en dégrade 114 sur l'ensemble quotidien. À H+1, 115 réparations / 109 dégradations ; les différences annuelles sont toutes sous 0,06 point en valeur absolue. La coupe seule ne sauve donc pas la grammaire à J+1, et le résultat horaire n’est pas un gain exploitable. Le score Brier de l’ablation s’améliore à J+1 malgré la perte de précision équilibrée : la qualité des probabilités et la décision au seuil ne sont pas la même chose.
+
+Diagnostic descriptif des sorties préexistantes, sans sélection annuelle ni réentraînement. Les horizons ne sont pas des validations indépendantes. Rejouer avec `python research/trame_parallel/valid_ranktear_transfer.py CHEMIN_H1_NPZ CHEMIN_D1_NPZ`. Deux répétitions identiques.
