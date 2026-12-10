@@ -1,0 +1,2 @@
+# WORLD · Signe contre amplitude dans COIN-MASSE en or
+Avant calcul : mêmes 8 642 origines 2021, bougies strictement alignées de H1-1010. Sans fit : factoriel symbole (signe BTC vs signe BTC/PAXG) × (force BTC vs BTC/PAXG), seuil 30 pb conservé. Le zéro suit la source du signe. Comparer les premières frontières aux deux diagonales, compter la part des changements reproduite par chaque croisement et l'absence de reproduction par aucun. Même garde 24 h et même qualification, aucune sortie par cas.

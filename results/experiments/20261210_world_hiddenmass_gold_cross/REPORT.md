@@ -1,0 +1,3 @@
+# WORLD · Signe et amplitude dans COIN-MASSE en or
+
+Sur les **1 697** frontières qui changent entre BTC/USDT et BTC/PAXG, remplacer seulement l’amplitude reproduit la nouvelle frontière dans **771** cas où remplacer seulement le signe échoue. Le signe seul la reproduit dans **477** cas, chacun séparément dans **205**, aucun des croisements isolés dans **244**. Les deux petites modifications ne sont donc pas interchangeables. Les 8 642 heures et les 1 697 différences de H1-1010 sont reproduites sur le même support. Interprétation limitée au symbole calculé, ni causalité ni amélioration du score. Deux rejeux, aucun prix, ajustement ou réserve.
