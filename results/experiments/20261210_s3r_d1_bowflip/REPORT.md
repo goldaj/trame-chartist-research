@@ -1,5 +1,7 @@
 # D1-859 · BOWFLIP : un aller-retour inverse le déséquilibre d’aire
 
+> **Erratum du 10 décembre :** le score ci-dessous est celui de la somme pondérée écrite au protocole, pas de l’aire trapézoïdale exacte. [Voir la distinction et son effet sur les frontières](../20261210_valid_bowflip_alias/REPORT.md). Aucun score n’a été modifié.
+
 La frontière s’ouvre quand deux pas opposés laissent la même extrémité quantifiée, mais inversent le signe de l’aire entre chemin et corde. Le contrôle exhaustif sur 4 096 suites binaires sépare des suites de mêmes somme et extrémités, vérifie l’invariance à la réflexion et teste la modification du suffixe après chaque clôture. Ce n’est ni un retour au cours exact ni une métrique sur des prix bruts.
 
 Sur **1 826 dates** 2017–21 : **600 fermetures (32,86 %)**, après 15,68 h en moyenne dans le jour clos. 438 fermetures TRAIN long, 215 court.
