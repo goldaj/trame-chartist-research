@@ -1,0 +1,2 @@
+# GRAM · Alias circulaire de l’état terminal DUAL-PARITY
+Sur tous les mots à quatre lettres de longueur sept, garder ceux dont les deux marges finales sont paires. Pour chaque rotation du mot SAISI EN ENTIER, comparer les cinq bits finaux et la position de première fermeture (ou absence). Vérifier que les premiers sont invariants, que la frontière ne l’est pas, et donner une preuve de l’identité. Le contrôle par rotation ne doit jamais être utilisé pour reconstruire un préfixe qui était encore ouvert. Test synthétique seulement.
