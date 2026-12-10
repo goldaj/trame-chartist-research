@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [BIFURCATION RATIONNELLE](experiments/20261210_s3r_exotic_rational/REPORT.md) : 55,701 % contre 55,714 % CUT et 55,678 % pour les quartiles.
+
 - [RANG DES DURÉES DE RETOUR](experiments/20261210_s3r_exotic_idlegap/REPORT.md) : 55,674 % contre 55,714 % CUT et 55,659 % pour l’horloge des échanges appariée.
 
 - [MIROIR SANS PAIRE AVEUGLE](experiments/20261210_s3r_exotic_revmirror77/REPORT.md) : 55,684 % contre 55,714 % CUT et 55,701 % pour le module 35 restreint.
