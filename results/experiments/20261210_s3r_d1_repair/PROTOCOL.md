@@ -1,0 +1,2 @@
+# D1-953 — une paire explique le moment résiduel à J+1
+Port H1-1053 ; mot de 24 journées UTC complètes avant t−2j. À masse équilibrée non triviale et moment signé non nul, distinguer première correction explicable par une paire unique, quelconque ou plusieurs paires ; appariement du masque, durée et statistiques sans coupe. Mêmes 1 826 dates, TRAIN 2013–16 et 2015–16, extension 2012–16 secondaire, embargo 20j, correction Ridge, seuil TWIN, appariement mensuel et UTC/DST. Deux passes, source épinglée, réserve fermée, même famille.
