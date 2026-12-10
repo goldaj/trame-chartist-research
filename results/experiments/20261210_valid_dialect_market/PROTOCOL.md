@@ -1,0 +1,3 @@
+# VALID · DIALECTE-DE-SEUIL sur BTC
+
+Dix corps horaires fermés (t−3h ou t−2d, minuit UTC en D1). Quatre rangs d’amplitude absolue aux seuils log 0,0015/0,003/0,006 ; label de lecture (non futur) : hausse du volume courant d’au moins environ 5 % quand divisée par max(ancien,nouveau). Contextes : dominance de la mèche basse ou l’autre. Compter la première incompatibilité d’un seuil commun avec deux seuils locaux compatibles et renseignés, puis version stricte, échec global seul et contexte arbitraire par parité. Vérifier les origines et la fixture. Deux rejeux, aucun prix ou cible de direction BTC, aucun fit ni réserve.
