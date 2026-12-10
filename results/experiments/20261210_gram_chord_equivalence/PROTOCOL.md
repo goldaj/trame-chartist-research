@@ -1,0 +1,3 @@
+# GRAM · Les pivots disjoints se ramènent-ils au signe de la corde ?
+
+Hypothèse gelée avant calcul : avec une visibilité stricte, chaque trajet impose les points du bord convexe correspondant, colinéarités comprises. Sur un préfixe non affine, les deux bords ne se rencontrent pas intérieurement ; par conséquent, la disjonction est exactement l’existence de valeurs résiduelles de part et d’autre de zéro au sens large, mais non toutes nulles. En mode tolérant : une valeur strictement positive et une strictement négative. Comparer à une énumération indépendante de tous les chemins sur tous les préfixes des mots ternaires de longueur huit, puis sur 512 mots entiers à amplitudes plus fortes. Fixture et justification géométrique, aucun marché.

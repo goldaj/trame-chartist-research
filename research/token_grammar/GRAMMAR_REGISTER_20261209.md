@@ -463,3 +463,5 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - H1-1019 [PAVAGES À PARITÉS OPPOSÉES](../../results/experiments/20261210_s3r_exotic_tileparity/REPORT.md) : ferme quand des pavages palindromiques exacts du même préfixe utilisent des nombres de tuiles de parité opposée.
 - H1-1020 [MÉMOIRE CONTRE RARETÉ](../../results/experiments/20261210_s3r_exotic_recencyfreq/REPORT.md) : ferme au retour du symbole dont la dernière occurrence est la plus ancienne, si un autre est seul le moins fréquent avant ce retour.
 - H1-1021 [PIVOTS DE VISIBILITÉ DISJOINTS](../../results/experiments/20261210_s3r_exotic_dualvis/REPORT.md) : ferme quand les dominants intérieurs de tous les plus courts trajets de deux graphes de visibilité opposés coexistent et sont disjoints.
+
+Équivalence H1-1021 : la fermeture de visibilité est exactement le [test de signes des résidus à la corde](../../results/experiments/20261210_gram_chord_equivalence/REPORT.md). Ne pas compter une implémentation par corde comme nouvelle grammaire.
