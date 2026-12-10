@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [QUORUM HÉRITÉ DU MOT PRÉCÉDENT](experiments/20261210_s3r_exotic_borrowed/REPORT.md) : 55,689 % contre 55,714 % CUT et 55,691 % pour le quorum souple sur le même masque.
+
 - [CYCLE DES ARÊTES IMPAIRES](experiments/20261210_s3r_exotic_cycleparity/REPORT.md) : 55,680 % contre 55,714 % CUT et 55,685 % pour le cumul sans annulation sur le même masque.
 
 - [MÉMOIRE DE PILE À FRONTIÈRE CONSTANTE](experiments/20261210_s3r_exotic_stackmemory/REPORT.md) : 55,562 % contre 55,714 % CUT, et trois décisions changées face au token inchangé.
