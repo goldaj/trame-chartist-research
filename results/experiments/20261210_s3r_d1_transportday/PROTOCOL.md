@@ -1,0 +1,2 @@
+# D1-949 — double transport sur 24 bougies D1
+Contrôle d’échelle de D1-948 (minute) par le même nombre de 24 symboles mais bougies journalières UTC à t−2j, chacune complète (24 bougies H1). Comparer au retour somme, aire, masque apparié, durée et statistiques sans coupe. Mêmes corrections et cible J+1, 1 826 dates, TRAIN 2013–16 et 2015–16, extension secondaire 2012–16, embargo 20j ; deux replays et UTC, source épinglée. Aucun prix/cas, ni réserve. Même grammaire.
