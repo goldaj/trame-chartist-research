@@ -1,0 +1,3 @@
+# GRAM · Retour à l'accord OR/XOR au quatrième motif
+
+Montrer qu'un désaccord demande exactement trois colonnes non nulles distinctes : avec au plus deux, les deux rangs valent le nombre de colonnes distinctes ; avec au moins quatre, ni l'OR de deux générateurs ni un plan XOR ne couvrent plus de trois colonnes non nulles. Vérifier les 128 ensembles et 262 144 flux de six colonnes. Couper lors de la quatrième colonne non nulle distincte seulement si la troisième avait déclenché une divergence. À durée fixe, étiqueter sens et durée du désaccord passé ; comparer à la seule quatrième nouveauté et ne pas compter une nouvelle famille.
