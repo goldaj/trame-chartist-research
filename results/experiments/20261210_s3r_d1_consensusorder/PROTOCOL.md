@@ -1,0 +1,2 @@
+# D1-973 · Ordre des donateurs
+Porter les mêmes champs et témoins H1-1073 sur les mêmes frontières quotidiennes que D1-972 : parité et orientation des premières contributions médianes exclusives, ablation, parité seule, inversion de signe, durée et ancien token. Confirmer l’agrégation UTC sur 24 clôtures et l’exclusion du futur. TRAIN 2013–16 principal, 2015–16 et 2012–16 secondaires, toutes les 1 826 origines. Référence TWIN. Deux rejeux, un CPU, maximum 60 s au calcul. Aucun cas publié ni réserve lue ; variante, pas nouvelle grammaire.
