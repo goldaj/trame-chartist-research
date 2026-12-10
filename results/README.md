@@ -1973,3 +1973,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - H1-973 [SPLICE-JOINT](experiments/20261210_s3r_exotic_splicejoint/REPORT.md) : 55,620 % contre 55,714 % CUT.
 
 - D1-885 [RETROINK](experiments/20261210_s3r_d1_retroink/REPORT.md) : 53,546 % contre 54,521 % TWIN.
+
+- D1-886 [RETRO-AGE](experiments/20261210_s3r_d1_retroage/REPORT.md) : le routeur gelé ne quitte pas TRAIN long (53,546 %).

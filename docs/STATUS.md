@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **317 grammaires distinctes**, **1 858 cycles et audits** (973 horaires, 885 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **317 grammaires distinctes**, **1 859 cycles et audits** (973 horaires, 886 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : RETRO-AGE](../results/experiments/20261210_s3r_d1_retroage/REPORT.md) : le routeur causal ne quitte jamais le TRAIN long ; 53,546 % contre 54,521 % TWIN.
 - [J+1 : RETROINK](../results/experiments/20261210_s3r_d1_retroink/REPORT.md) : 53,546 % contre 54,521 % TWIN.
 - [H+1 : SPLICE-JOINT](../results/experiments/20261210_s3r_exotic_splicejoint/REPORT.md) : 55,620 % contre 55,714 % CUT.
 - [J+1 : SPLICE-PROOF](../results/experiments/20261210_s3r_d1_spliceproof/REPORT.md) : 52,970 % contre 54,521 % TWIN.
