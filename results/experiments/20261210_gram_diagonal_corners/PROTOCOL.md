@@ -1,0 +1,2 @@
+# GRAM · Coins opposés ou même paroi
+Préenregistrement synthétique : décomposer les quatre coins latéraux d’une poche centrale en étanche, un, deux, trois ou quatre accès. Pour exactement deux accès, distinguer même côté, même paroi ou coins opposés. Deux fixtures ont les mêmes comptes gauche/droite mais géométrie différente. Dénombrer les franges possibles et la première poche sur grilles 3×5 ; vérifier invariance de classe sous inversion des voies extérieures. Aucun prix, aucun fit.
