@@ -180,6 +180,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [980 FUITE DIAGONALE](experiments/20261210_s3r_d1_diagonal_leak/REPORT.md) : 479 clôtures ; 52,605 % contre 54,521 % TWIN.
 - [979 CHAÎNES À TROIS RANGS](experiments/20261210_s3r_d1_shared_chains_3/REPORT.md) : 1 640 clôtures ; 53,520 % contre 54,521 % TWIN.
 - [978 CHAÎNES COMMUNES](experiments/20261210_s3r_d1_shared_chains/REPORT.md) : 1 519 clôtures ; 53,656 % contre 54,521 % TWIN.
 - [977 CONTRATS À DEUX VOIES](experiments/20261210_s3r_d1_parity_tracks/REPORT.md) : 54,334 % contre 54,521 % TWIN ; gain non stable.
