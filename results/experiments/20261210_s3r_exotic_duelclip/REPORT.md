@@ -1,0 +1,4 @@
+# H1-966 · Laisser le duel oublier ne suffit pas
+Limiter le score à ±3 rend un changement de leader plus fréquent : **28 746 origines** au lieu de **22 789** pour H1-965. La précision équilibrée reste **55,717 % contre 55,714 % CUT** (écart +0,002 point, IC mensuel [−0,074 ; +0,073]), sur 43 800 origines. La grammaire non bornée retrouve 55,720 % ; le duel sans mémoire 55,672 %, et le résumé sans coupe 55,715 %. Aucun avantage établi pour le bornage, malgré 373 décisions modifiées.
+
+Même alphabet ratio/corps et même horloge que H1-965. Le cas synthétique confirme qu'une série trop ancienne peut masquer la frontière sans bornage ; ce n’est pas une preuve prédictive. Deux replays identiques et réserve fermée. Rejouer : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=. timeout 60 python research/token_grammar/duelclip_h1_966.py /tmp/duelclip966`.
