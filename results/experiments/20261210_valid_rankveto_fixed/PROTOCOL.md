@@ -1,0 +1,2 @@
+# VALID · Grille fixe RANKVETO : audit de stabilité
+Lire les sorties H1-952 gelées, sans nouveau fit. Comparer à CUT la règle principale et les deux durées d'entraînement du témoin à grille fixe. Par année civile, calculer écart de BA, changements de direction et écart de Brier ; reconstruire le contraste apparié mensuel déjà publié et rapporter une borne corrigée pour toutes les variantes. Ne faire aucune sélection annuelle. 43 800 origines de 2017–21 ; aucune valeur individuelle ni accès à la réserve.
