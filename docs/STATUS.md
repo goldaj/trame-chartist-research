@@ -2,8 +2,9 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **376 grammaires distinctes**, **2 020 cycles et audits** (1060 horaires, 960 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **377 grammaires distinctes**, **2 021 cycles et audits** (1061 horaires, 960 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [J+1 : SÉJOURS ANTIPODAUX](../results/experiments/20261210_s3r_d1_antidwell/REPORT.md) : 53,919 % contre 54,521 % TWIN ; masse et maximum seuls font mieux que la combinaison.
+- [H+1 : ÉCHO DES FILES](../results/experiments/20261210_s3r_exotic_gap_echo/REPORT.md) : 55,686 % contre 55,714 % CUT ; le témoin sans égalité de durée atteint 55,736 %, sans gain établi.
 - [H+1 : SÉJOURS ANTIPODAUX](../results/experiments/20261210_s3r_exotic_antidwell/REPORT.md) : 55,648 % contre 55,714 % CUT et 55,711 % à durée seule.
 - [J+1 : UNE EXCEPTION LOCALE](../results/experiments/20261210_s3r_d1_medianexcept/REPORT.md) : 54,037 % contre 54,521 % TWIN, malgré dix fois plus de clôtures.
 - [J+1 : PARTITIONS ANTIPODALES](../results/experiments/20261210_s3r_d1_antipodal/REPORT.md) : 54,199 % contre 54,521 % TWIN ; le témoin avec reste ne résiste pas au changement de TRAIN.
