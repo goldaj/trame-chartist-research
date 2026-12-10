@@ -1,0 +1,5 @@
+# H1-1086 · JEU NORMAL VERSUS MISÈRE
+
+[Protocole](PROTOCOL.md), [empreintes](FREEZE.sha256) et [code](../../../research/trame_parallel/s3r_exotic_normal_misere.py) gelés avant fit. Coupe au premier désaccord de deux règles terminales sur le même graphe de bougies après un accord où le départ avait des coups légaux. Vérification des 16 384 mots synthétiques du pilote GRAM et deux replays de marché exacts à l'octet.
+
+**4 739 clôtures** sur 43 800 origines, contre 38 524 en laissant tomber l'accord préalable. **55,676 %** de précision équilibrée vs **55,714 %** CUT, **55,691 %** pour la durée seule, 55,695 % pour un désaccord direct. Quand TRAIN est réduit à 2015–16, le candidat fait 55,770 % mais les histogrammes font 55,765 % et le retard 55,767 % ; le TRAIN 2012–16 retombe à 55,515 %. Contre durée, −0,015 point (intervalle apparié mensuel 95 % [−0,067 ; +0,038]) au protocole principal. La distinction formelle se traduit en frontières, sans gain robuste de direction. Aucune réserve ni export par cas.
