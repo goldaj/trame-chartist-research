@@ -1,0 +1,4 @@
+# VALID · Changer la taille des blocs ne valide pas les ordres inversés
+Les gains bruts des témoins YOUNG-SQUARE inversés sont de **+0,057 point H+1** et **+0,254 point J+1**. Avec des blocs de 7, 14 ou 30 jours, **les six intervalles** de rééchantillonnage à 95 % incluent zéro. À 14 jours, les écarts compatibles vont de **−0,077 à +0,187 point** à H+1 et de **−0,744 à +1,254 point** à J+1. L'insuffisance de preuves n'est donc pas propre au choix des blocs mensuels.
+
+Rééchantillonnage apparié sur le calendrier UTC, mêmes décisions gelées, recalcul des proportions de classes dans chaque tirage. Les essais sont déjà repérés sur historique : les intervalles sont descriptifs, pas une confirmation indépendante. Deux relectures concordantes, aucun fit ni accès à la réserve. Rejouer : `python research/trame_parallel/valid_young_blocks.py NPZ_H1_967 NPZ_D1_879`.
