@@ -1,4 +1,4 @@
-# Registre · 383 grammaires distinctes vérifiées au sens retenu
+# Registre · 384 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -495,3 +495,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - H1-1070 [CONFLIT DE NORMES](../../results/experiments/20261210_s3r_exotic_loss_split/REPORT.md) : ferme quand les ensembles de découpages optimaux médiane et rayon deviennent disjoints.
 - H1-1072 [CONSENSUS ABSENT](../../results/experiments/20261210_s3r_exotic_consensusghost_v2/REPORT.md) : ferme lorsque la médiane coordonnée de trois phrases est un nouveau mot avec une contribution exclusive de chacune.
 - H1-1074 [QUATRE PHRASES SANS ARBRE](../../results/experiments/20261210_s3r_exotic_quartet_metric/REPORT.md) : ferme au premier préfixe dont les quatre phrases de rangs violent la condition des quatre points L1.
+- H1-1078 [CHAÎNES COMMUNES](../../results/experiments/20261210_s3r_exotic_shared_chains/REPORT.md) : première largeur 3 du poset temporel conjoint de rangs corps/volume ; en binaire l’excès sur les deux marges est un alias exact.
