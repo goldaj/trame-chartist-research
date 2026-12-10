@@ -1,0 +1,3 @@
+# D1-919 · Coin-masse
+
+Hypothèse avant ajustement : déplacer la coupe du premier point intérieur vers la première masse géométrique masquée peut aider à J+1. Rejouer les seuils et sept lettres horaires de H1-1006, sans nouveau réglage, sur les mêmes 1 826 dates quotidiennes UTC et la référence TWIN. Comparer les règles à supports identiques : boîte simple sur tout le corpus et boîte sur les dates de coupe du candidat, masse positive sans géométrie, durée seule et marginales sans découpe. Geler t−2 jours, les deux fenêtres TRAIN, le seuil directionnel et le décodeur Ridge identiques ; contrôle UTC préalable, bootstrap par mois et double rejeu à un fil. Pas d’accès à la réserve 2022–26. Port d’une grammaire existante.
