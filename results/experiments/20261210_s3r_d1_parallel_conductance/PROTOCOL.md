@@ -1,0 +1,3 @@
+# D1-988 · Conductance contre meilleur chemin
+
+Port journalier de H1-1088. Seuils de rang sur 24 clôtures et fenêtre de 12 positions ; meilleur chemin seul, conductance parallèle et témoin d'addition arithmétique avec le même marqueur d'accord, ainsi que l'intersection au même instant, durée seule, histogrammes, décalage. Écarter les égalités ; fin t−2j et embargo 20j ; agrégation stricte de 24 clôtures horaires UTC. TWIN et seuil gelés, 1 826 origines 2017–21 ; TRAIN 2013–16 et fenêtres alternatives 2015–16/2012–16. Deux passes, 531 441 paires synthétiques, marqueurs minuit. Même famille, aucune réserve et publication d'agrégats seuls.
