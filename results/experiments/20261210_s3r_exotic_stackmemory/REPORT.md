@@ -1,0 +1,5 @@
+# H1-1036 — mémoire de pile à frontière constante
+
+Mêmes **3 730** clôtures, 43 800 origines. Ajouter la profondeur, l'aire et les temps d'attente par famille donne **55,562 %** contre **55,560 %** pour le token sans mémoire et **55,714 %** CUT. Le témoin de durée seule donne également **55,562 %**, bien que deux décisions diffèrent. Par rapport au token original, seulement **trois décisions** changent en long et **une** en court. IC mensuel de l'écart long au token d'origine **[−0,005 ; +0,011] point**. En court la mémoire complète descend à 55,558 % contre 55,560 % pour l'original.
+
+Le détail synthétique existe, mais il n'aide pas ce décodeur sur cet historique. Aucun seuil à déplacer ni nouveau mécanisme de segmentation dans le registre. [Protocole avant fit](https://github.com/goldaj/trame-chartist-research/commit/e5e31eebc2bf1d4cf462eebf65433b9b178cd0e8) ; manifestes minute/H1, identités d'aire et deux exécutions identiques. Réserve fermée ; `PYTHONPATH=. OPENBLAS_NUM_THREADS=1 python research/token_grammar/stackmemory_h1_1036.py /tmp/trame-h1036`.
