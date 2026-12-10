@@ -1,0 +1,2 @@
+# VALID · Vérifier deux horloges HARMONIC-ROOTS avant ajustement
+À même mot synthétique de neuf signes, comparer clôture sur horloge physique (zéros comptés) et horloge d’événements (zéros omis) en remontant à la position physique du dernier événement. Tester séparation entre horloges, déplacement exact et invariance à un zéro ajouté au début. Un zéro observé n’est pas une donnée manquante ; les deux horloges sont deux témoins. Aucun ajustement ni donnée de marché.
