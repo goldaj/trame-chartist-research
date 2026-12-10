@@ -1,0 +1,5 @@
+# VALID — une grille commune explique l’essentiel du saut juillet–septembre
+
+En juillet 2021, **4/744** clôtures natives sont égales à celle de l’heure précédente (**0,54 %**). À résolution fixe de 1 USDT, on en obtient **124/744 (16,67 %)** par troncature ou **127/744 (17,07 %)** par arrondi au plus proche. Septembre, déjà presque intégralement sur cette grille, est à **125/712 (17,56 %)** quel que soit le témoin. En juin, le même témoin donne 14,17 % ou 14,58 % contre 0,14 % natif ; la fréquence à grille fixe n’est donc pas constante. C’est une démonstration de sensibilité à la cotation, pas une identification certaine du changement officiel ni une preuve que toutes les différences mensuelles viennent de la grille.
+
+Le champ `identical_input_grid_pair` signifie « les deux clôtures sont déjà des multiples de 1 USDT », pas qu’elles sont égales. [Protocole avant audit](https://github.com/goldaj/trame-chartist-research/commit/b5d602d104c339313cf5fa393c5a987944eda837), deux sorties identiques. Aucun fit, et aucune information sur la réserve.
