@@ -1,0 +1,4 @@
+# H1-962 · La mémoire persistante n'améliore pas LOOP-ERASE
+Sur 43 800 origines, conserver la pile de niveaux entre les heures donne **55,695 %** contre **55,667 %** en repartant à froid (écart +0,028 point ; IC mensuel [−0,043 ; +0,099] point) et **55,714 % CUT**. Brier 0,245638 contre 0,245642 CUT ; 308 décisions changées. La pile retardée de 8 h atteint 55,731 %, et le simple histogramme 55,719 % : l'effet propre d'une mémoire calée sur l'origine n'est pas établi. Même famille que H1-961.
+
+Le parseur ne consomme que des clôtures jusqu'à t−3 h, redémarre aux lacunes, et émet un résumé borné. Préfixes et trous testés sur fixture ; deux rejouages identiques, aucun accès à la réserve ni sortie individuelle publiée. Rejouer depuis la racine : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=. timeout 60 python research/token_grammar/loopcarry_h1_962.py /tmp/loopcarry962`.
