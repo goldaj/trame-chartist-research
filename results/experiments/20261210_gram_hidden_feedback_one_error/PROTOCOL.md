@@ -1,0 +1,3 @@
+# GRAM · Rétroactions à un bit d'erreur
+
+Reprendre les deux machines à 4 graines de H1-1084. Autoriser une seule discordance d'émission dans le préfixe, sans réinitialiser ce budget. Couper au premier instant où exactement l'une des machines conserve une graine de coût ≤1, l'autre étant à distance ≥2. Les erreurs ne modifient pas l'entrée de l'automate. Comparer à l'absence de tolérance. Vérifier exhaustivement 2^16 paires de mots de 8 bits par suivi causal de coûts et énumération de mots de sortie avec distance de Hamming. Relever témoins de disparition, décalage, nouvelle activation et inversion. Le témoin futur de marché utilisera la même durée sans identité du gagnant ; aucun marché ici.
