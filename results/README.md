@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [TRANSFERT BARRIÈRES](experiments/20261210_s3r_exotic_crossvenuebarrier/REPORT.md) : 55,182 % Binance contre 55,276 % CUT, support commun.
+
 - [COUPLAGE-DES-BARRIÈRES](experiments/20261210_s3r_exotic_crosscouple/REPORT.md) : 55,648 % contre 55,714 % CUT.
 
 - [OPPOSITION-JOINTE](experiments/20261210_s3r_exotic_jointmoment/REPORT.md) : 55,644 % contre 55,714 % CUT.

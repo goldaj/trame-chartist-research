@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **333 grammaires distinctes**, **1 898 cycles et audits** (993 horaires, 905 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **333 grammaires distinctes**, **1 899 cycles et audits** (994 horaires, 905 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : TRANSFERT BARRIÈRES](../results/experiments/20261210_s3r_exotic_crossvenuebarrier/REPORT.md) : 55,182 % Binance contre 55,276 % CUT, support commun.
 - [J+1 : COUPLAGE-DES-BARRIÈRES](../results/experiments/20261210_s3r_d1_crosscouple/REPORT.md) : 52,715 % contre 54,521 % TWIN.
 - [H+1 : COUPLAGE-DES-BARRIÈRES](../results/experiments/20261210_s3r_exotic_crosscouple/REPORT.md) : 55,648 % contre 55,714 % CUT.
 - [J+1 : OPPOSITION-JOINTE](../results/experiments/20261210_s3r_d1_jointmoment/REPORT.md) : 52,724 % contre 54,521 % TWIN.
