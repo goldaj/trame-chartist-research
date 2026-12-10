@@ -1,0 +1,5 @@
+# VALID · Sur les fenêtres closes, la phase change la frontière malgré des bits finaux identiques
+
+On reproduit les fenêtres DUAL-PARITY et conserve les marginales finales paires : **10 831** fenêtres H+1 et **434** fenêtres J+1. Une rotation des deux pistes ensemble conserve les bits de parité finaux par construction, mais la première fermeture change avec la phase dans **10 461 (96,6 %)** des fenêtres H+1 et **431 (99,3 %)** des fenêtres J+1 de ce sous-ensemble. Selon la rotation, fermeture et absence de fermeture coexistent dans 7 801 et 324 fenêtres respectivement. Ces proportions ne s’appliquent pas à toutes les origines, seulement à la strate à marges paires.
+
+L’ancrage temporel de la fenêtre compte donc pour cette coupe, même quand les agrégats finaux ne changent pas. Une rotation n’est ici qu’un témoin sur un bloc déjà clos ; ne pas déplacer rétrospectivement une frontière intrafenêtre. Fermetures originales reproduites, précontrôle UTC, source épinglée, aucun label ni fit, deux replays privés, réserve fermée.
