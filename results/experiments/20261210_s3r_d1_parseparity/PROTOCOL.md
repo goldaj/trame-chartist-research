@@ -1,0 +1,3 @@
+# D1-956 · Parité des lectures, port quotidien
+
+Même règle que H1-1056 : chaque mot de 18 corps signés se parse en AB ou ABA avec A≠B ; un neutre brise le mot, une donnée manquante exclut la fenêtre. Ferme au premier changement de multiplicité paire ambiguë à impaire ambiguë ; contrôler par première ambiguïté, même masque, durée, histogramme et alternance locale de longueur 7. Jours UTC exacts reconstruits des heures closes, mot finissant à t−2j. 1 826 dates communes MONITOR non réservées, TWIN et même tête, TRAIN 2013–16 primaire. Précontrôle UTC, deux sorties identiques sous un CPU, timeout global de 60 s au calcul. Aucun cas privé publié, aucune ouverture 2022–26. Port d’une grammaire déjà comptée.
