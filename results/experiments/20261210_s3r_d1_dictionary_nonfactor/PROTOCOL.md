@@ -1,0 +1,3 @@
+# D1-991 · Deux phrases ambiguës sans mot factorisable
+
+Port jour de H1-1091. Dictionnaire entier ambigu mais chaque paire décodable et aucune entrée factorisable ; fraction de « 1 » dans l'entrée nouvelle comme contenu. Comparer à durée seule, ancien découpage non restreint, histogrammes, décalage d'une voix et inclusion de préfixe. Fin t−2j et embargo 20j ; agrégation stricte de 24 clôtures horaires UTC. TWIN gelé, 1 826 origines 2017–21 ; TRAIN 2013–16 et fenêtres alternatives. Deux passes, 2 048 mots synthétiques, marqueurs minuit. Même famille, aucune réserve et publication d'agrégats seuls.
