@@ -1,0 +1,2 @@
+# WORLD · Changements pendant un état S&P500 inchangé
+Avant lecture : sur 2017–21, comparer le ratio standard BTC des 24 dernières heures moins rendement du dernier intervalle entre séances S&P. Compter les changements de polarité stricte successive, en séparant changement de séance connue et même séance, et séparer pour chaque intervalle connu l'existence des deux polarités. Seuil 10 pb ; publication au lendemain minuit New York comme hypothèse d'audit uniquement ; pas de fit, pas de séries republiées.

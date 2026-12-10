@@ -1,0 +1,3 @@
+# WORLD · Retournements avec S&P 500 inchangé
+
+**2 696 des 2 856 retournements stricts** du symbole mixte se produisent sans nouvelle observation S&P 500. Rapporté aux occasions, c’est **6,35 %** des paires consécutives à indice inchangé contre **12,74 %** des paires où une séance est ajoutée. Sur 1 257 intervalles, 936 voient les deux signes stricts au sein de la même observation de l’indice. Le symbole change donc souvent parce que la fenêtre BTC glisse, pas parce que l’indice bouge à nouveau. Ce n’est ni une mesure causale du rôle du S&P ni un score prédictif. Sous l’horloge d’audit New York, dates 2017–21 ; deux rejeux exacts. Aucun prix publié.
