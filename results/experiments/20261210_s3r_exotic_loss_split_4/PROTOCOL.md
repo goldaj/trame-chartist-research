@@ -1,0 +1,3 @@
+# H1-1071 · Le conflit de normes sur quatre rangs
+
+Garder l’idée H1-1070 : fermer lorsque les ensembles optimaux médiane et rayon sont disjoints. Utiliser quatre classes ordinales de corps issues des quartiles causaux au lieu de trois. Conserver le même histogramme ternaire sur tous les bras ; répliquer l’ancien front avec son propre token et contrôler première coupe arbitraire, optima uniques, rayon seul, masque égal et durée. Même tête, données datées, fenêtres causales, TRAIN prédéfini et CUT, 43 800 origines. Deux exécutions identiques à un seul CPU dans un budget total de 60 s au calcul. Cas privés, pas de réserve 2022–26. Variante de l’alphabet, pas de nouveau numéro canonique.
