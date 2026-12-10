@@ -1,0 +1,5 @@
+# WORLD · Le champ daté du flux FR2004 ne prouve pas l’heure de publication
+
+La [spécification officielle Markets API](https://markets.newyorkfed.org/static/docs/markets-api.yml) montre un exemple RSS pour le 16 décembre 2020. Le titre, la route d’enquête et le champ `dc:date` portent tous la date d’observation ; ce dernier indique même 00:00 heure locale. Or la [page de la Fed de New York](https://www.newyorkfed.org/markets/counterparties/primary-dealers-statistics) place les parutions généralement le jeudi suivant à environ 16 h 15. À la règle habituelle, interpréter littéralement `dc:date` comme disponibilité ouvrirait environ **8 jours et 16 h 15** trop tôt pour cet exemple. Ce n’est pas une heure de publication reconstituée ni vérifiée.
+
+Ne pas qualifier le flux actuel comme archive de premières publications sous prétexte qu’il porte une date. Chercher une preuve indépendante de parution quand elle existe et séparer le pilote historique à retard conservateur d’une vraie validation d’époque. Ni valeurs ni fit dans ce contrôle.
