@@ -186,6 +186,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [994 RANG OR CONTRE XOR](experiments/20261210_s3r_d1_boolean_xor_rank/REPORT.md) : 167 clôtures ; 53,826 % contre 54,521 % TWIN, identique à la durée seule.
 - [993 DONATEUR DU DERNIER TRIPLET](experiments/20261210_s3r_d1_complementary_last_word/REPORT.md) : 83 attributions à frontières fixes ; 53,715 % contre 54,521 % TWIN et 53,775 % pour la durée seule.
 - [992 COUVERTURE COMPLÉMENTAIRE](experiments/20261210_s3r_d1_complementary_coverage/REPORT.md) : 388 clôtures ; 53,656 % contre 54,521 % TWIN et 53,775 % pour la durée seule.
 - [991 DICTIONNAIRE SANS MOT FACTORISABLE](experiments/20261210_s3r_d1_dictionary_nonfactor/REPORT.md) : 109 clôtures ; 54,147 % contre 54,521 % TWIN, pas de gain robuste sur la durée seule.
