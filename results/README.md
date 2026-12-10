@@ -1855,3 +1855,4 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - VALID [Réduction de CONDORBAR](experiments/20261210_valid_condor_reduce/REPORT.md) : frontière identique, calcul vectorisé ~40× plus rapide sur ce lot. Audit parallèle, aucun nouveau score.
 
 - D1-849 [CPICOMPOSITION](experiments/20261209_s3r_d1_cpicomposition/REPORT.md) : 56 éditions originales, composition dominante différente dans 78/162 paires de même titre, aucun fit.
+- WORLD [Prochain moteur IPC](experiments/20261210_world_cpi_leader/REPORT.md) : 7 transitions appariées seulement en 2021 ; arrêt avant ajustement.

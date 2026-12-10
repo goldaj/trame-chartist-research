@@ -1,0 +1,6 @@
+# WORLD · Le bloc IPC manque encore d’éditions consécutives
+Le test exige trois éditions consécutives : celle à prédire, celle disponible à l’origine et une antérieure pour le témoin retardé. Les **56** éditions épinglées donnent **43** transitions TRAIN, mais seulement **7** transitions appariées en 2021, sous le seuil technique de 8 fixé dans le code avant exécution. Le calcul s’arrête avant tout ajustement. Huit n’auraient de toute façon pas suffi à conclure : c’est un seuil de faisabilité, pas un seuil de preuve.
+
+Le cache comporte un saut de janvier à mars 2019 et un saut de décembre 2020 à mars 2021. Il ne faut pas lire ces trous comme l’absence réelle de publications, ni concaténer deux éditions éloignées pour augmenter le nombre de cas. Prochaine étape : retrouver les éditions BLS originales manquantes avant 2022, vérifier mois de référence, date et embargo et épingler une nouvelle version du corpus sans remplacer l’ancien. Aucun prix lu, aucune prévision, aucun score directionnel, réserve fermée.
+
+[Protocole](PROTOCOL.md) · [Code du pilote et contrôle](../../../research/trame_parallel/world_cpi_leader.py). À reproduire depuis le dépôt préparé : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONPATH=. python research/trame_parallel/world_cpi_leader.py` ; l’assertion de support est attendue avec ce cache.
