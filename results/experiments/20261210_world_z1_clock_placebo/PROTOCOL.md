@@ -1,0 +1,3 @@
+# WORLD · Prérequis au placebo d’horloge Z.1
+
+Sans lire les cibles ni les bougies : projeter les 36 parutions sur la grille théorique H+1 et J+1 UTC 2013–21, dernière publication et âge ≤120 jours, statut première journée, signe de croissance courant et signe de l’édition précédant celle effectivement visible. Compter les supports et les écarts, sans traiter la grille comme des données disponibles. Aucun ajustement. Source [manifeste](https://github.com/goldaj/trame-chartist-research/blob/4b30b29111dcf145148e2f8521085460dbcde269/results/experiments/20261210_world_z1_combined_manifest_v2/manifest.json).
