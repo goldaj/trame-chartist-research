@@ -1,0 +1,5 @@
+# GRAM — la coupe « disjointe » est forcée pour les trous courts
+
+Si le trou dure **moins de k fenêtres**, chacune de taille k, alors la bande retrouvée est forcément disjointe de celle d’avant. Sinon, un point commun serait présent dans chacun des intervalles des deux fenêtres terminales. Comme ces fenêtres se touchent ou se chevauchent, elles couvrent toutes les fenêtres intermédiaires, qui ne seraient donc pas vides. Borne serrée : k répétitions de {0}, puis {1}, puis encore k répétitions de {0}. Le retour est superposé après exactement k fenêtres vides.
+
+Vérifié par deux rejouages sur **996 624 paires (k, mot)**, k∈{2,3,4}, et les trois témoins explicites. Le résultat explique pourquoi mesurer les trous d’au moins trois fenêtres est indispensable avant de traiter les deux coupes de H1-1039 et D1-939 comme des témoins distincts sur le marché. Il ne prouve pas qu'aucune différence n'y existe. [Protocole avant test](https://github.com/goldaj/trame-chartist-research/commit/190e7512ce5452aacbb668b34a13b8681206b897).
