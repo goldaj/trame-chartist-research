@@ -1,0 +1,4 @@
+# H1-971 · Le basculement d'association BTC–ETH/BTC ne bat pas CUT
+Sur **8 488 heures appariées** de 2021, la première inversion du signe du déterminant de la table de concordances se produit dans **2 662** fenêtres. La tête donne **53,647 %** contre **53,744 % CUT** sur ces mêmes heures (écart −0,096 point, IC mensuel [−0,291 ; +0,088]), avec 86 décisions changées. Retarder ETH/BTC de 24 h donne 53,579 %, et garder seulement les statistiques finales sans frontière 53,696 %.
+
+La condition de stabilité des majorités marginales ne change **aucune des probabilités** de ce lot par rapport au même basculement non filtré. À qualifier algébriquement plutôt que lui attribuer une valeur prédictive séparée. TRAIN 8 402 heures avec embargo, référence sur même support et deux replays privés identiques, réserve fermée. Rejouer : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=. timeout 60 python research/token_grammar/decouple_h1_971.py /tmp/decouple971`.
