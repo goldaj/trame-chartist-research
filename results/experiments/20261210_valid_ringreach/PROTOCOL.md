@@ -1,0 +1,2 @@
+# VALID · RING-REACH
+Avant mesure : signe et taille relative du corps des six dernières heures closes : mouvement nul = symbole 0, corps strictement sous 30 pb d'amplitude = pas ±1, à partir de 30 pb = ±2. Temps des références H1/D1 moins les marges usuelles. Contrôles : premier retour à l'origine après quatre sommets, réflexion, tronquage, fenêtre manquante exclue et jamais codée comme zéro. Couverture et différence seulement, aucune prédiction, réserve fermée.
