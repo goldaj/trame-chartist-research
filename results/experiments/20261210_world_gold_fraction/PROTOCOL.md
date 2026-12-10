@@ -1,0 +1,2 @@
+# WORLD · Sensibilité d’un token à la forme de l’or à rendement net fixe
+Sur les mêmes 11 477 fenêtres exactes que WORLD-GOLD-PATH, partir de la droite du log PAXG, puis ajouter son résidu observé par fractions prédéfinies 0,1/8,…,1. Comparer les neuf mots aux mêmes origines avec extrémités fixes. Compter changements détectés, retours au mot initial et fraction du changement complet visible à 1/4. Le test discret donne une borne basse de sensibilité, ni interpolation de cours ni règles de trading. Aucun fit BTC ni lecture de réserve, deux replays privés.

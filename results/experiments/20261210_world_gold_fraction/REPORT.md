@@ -1,0 +1,4 @@
+# WORLD · La forme de PAXG peut changer le token puis le ramener à son état initial
+Partir du trajet linéaire de PAXG et ajouter son résidu réel par fractions de 1/8, à rendement net inchangé, change au moins une fois **2 382 sur 11 477** mots horaires. **208** changent au moins deux fois ; **24** passent par un autre mot avant de revenir au mot de la droite quand le résidu est entier. Parmi les 2 358 qui divergent entre droite et trajet complet, 665 divergent déjà au quart du résidu (28,2 %). Le nombre de mots différents augmente globalement avec la fraction mais ce n’est donc pas monotone pour chaque fenêtre.
+
+La grille ne détecte pas les changements plus fins entre deux fractions. C’est un témoin de sensibilité calculé sur fenêtres complètement observées, pas une interpolation de cours, une probabilité ni un fit BTC. Mêmes origines et empreintes que WORLD-GOLD-PATH, extrémités vérifiées à chaque pas et deux replays privés, réserve fermée.
