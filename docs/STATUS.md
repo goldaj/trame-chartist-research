@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **389 grammaires distinctes**, **2 076 cycles et audits** (1088 horaires, 988 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **389 grammaires distinctes**, **2 077 cycles et audits** (1089 horaires, 988 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : CONDUCTANCE STRICTE À QUATRE RANGS](../results/experiments/20261210_s3r_exotic_conductance_four_ranks/REPORT.md) : 0 conflit propre à la conductance sur 35 044 origines TRAIN et 43 800 MONITOR ; aucun fit.
 - [J+1 : CONDUCTANCE CONTRE MEILLEUR CHEMIN](../results/experiments/20261210_s3r_d1_parallel_conductance/REPORT.md) : 11 clôtures ; 52,919 % contre 54,521 % TWIN, identique à la durée seule.
 - [H+1 : CONDUCTANCE CONTRE MEILLEUR CHEMIN](../results/experiments/20261210_s3r_exotic_parallel_conductance/REPORT.md) : 237 clôtures ; 55,659 % contre 55,714 % CUT, identique à la durée seule.
 - [J+1 : JEU ET PARITÉ FORCÉE](../results/experiments/20261210_s3r_d1_misere_mixed_paths/REPORT.md) : 215 fermetures reproduites, aucune à deux parités ; échanger les deux voix ne change aucune frontière.
