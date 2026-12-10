@@ -1975,3 +1975,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-885 [RETROINK](experiments/20261210_s3r_d1_retroink/REPORT.md) : 53,546 % contre 54,521 % TWIN.
 
 - D1-886 [RETRO-AGE](experiments/20261210_s3r_d1_retroage/REPORT.md) : le routeur gelé ne quitte pas TRAIN long (53,546 %).
+
+- H1-974 [RETRO-STRICT](experiments/20261210_s3r_exotic_retrostrict/REPORT.md) : 55,624 % contre 55,714 % CUT.
