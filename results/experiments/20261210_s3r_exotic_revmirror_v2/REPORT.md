@@ -1,0 +1,5 @@
+# H1-1041 — faux palindrome à double collision
+
+Candidat **55,692 %** contre **55,714 % CUT**, **55,708 %** pour la durée seule, **55,710 %** pour le modulo 5 et **55,671 %** pour le maximum des deux temps sur le même masque. L’intervalle apparié mensuel 95 % du différentiel contre CUT est [−0,138 ; +0,102] point. Sur 43 800 origines, **32 870** ont 18 minutes toutes observées et à volume positif, et 10 243 ferment avec la règle double. Le cumul de TRAIN depuis 2012 ne fournit **qu'une origine admissible de plus** sous ce filtre strict, donc ce n’est pas une vraie comparaison de longue ancienneté. 55,685 % dans ce bras.
+
+[Protocole initial](https://github.com/goldaj/trame-chartist-research/commit/b9cce295c05f0eab18e5ac297edcc7e1b959f430), [correctif gelé avant rejeu](https://github.com/goldaj/trame-chartist-research/commit/2aa11ccc2630e98d9e4188ffcfef8b94b72cae6e) : une constante de métadonnée manquante avait arrêté la première exécution au rapport ; aucun changement de l’algorithme ou des critères. Deux sorties identiques, réserve fermée. Commande : `PYTHONPATH=. OPENBLAS_NUM_THREADS=1 python research/token_grammar/revmirror_h1_1041_v2.py /tmp/trame-h1041`.
