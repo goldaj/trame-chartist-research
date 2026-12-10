@@ -1,0 +1,3 @@
+# GRAM · VOTE CYCLIQUE
+
+Avec trois canaux et trois classements, un cycle majoritaire équivaut exactement à trois vainqueurs différents **et** une parité commune des trois classements. C’est donc une conjonction détectable sans décompter les votes d’arêtes. Elle coupe **1 140 / 7 776** mots de cinq classements, contre 3 840 pour la diversité des seuls gagnants ; 2 880 frontières diffèrent. On vérifie l’équivalence sur chaque préfixe et le renommage, avec 42 histogrammes donnant des frontières multiples. Contrôle futur : si l’on veut une interaction irréductible à cette conjonction, passer à cinq votes ou quatre canaux et comparer à la parité et à la diversité sur le même support. Deux rejeux, aucun marché.
