@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [COIN-MASSE EN OR](experiments/20261210_s3r_exotic_hiddenmass_gold/REPORT.md) : 53,596 % contre 53,523 % en USDT et 53,666 % CUT sur 8 642 heures communes.
+
 - [VOTE CYCLIQUE MULTI-ÉCHELLE](experiments/20261210_s3r_exotic_votecrossscale/REPORT.md) : 55,668 % contre 55,714 % CUT ; 7 343 coupes sur le support complet.
 
 - [MÉDIANES NON COMMUTATIVES](experiments/20261210_s3r_exotic_mednon/REPORT.md) : 55,697 % contre 55,714 % CUT ; 1 344 oppositions strictes.
