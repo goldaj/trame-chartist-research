@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : CONTRATS CENTRE–VOLUME](./experiments/20261210_s3r_exotic_parity_contract/REPORT.md) : 9 780 clôtures ; 55,637 % contre 55,714 % CUT.
+
 - [H+1 : QUARTET RÉSISTANT AU RETRAIT](./experiments/20261210_s3r_exotic_quartet_deletion/REPORT.md) : 5 535 clôtures ; 55,643 % contre 55,714 % CUT.
 
 - [H+1 : QUATRE PHRASES SANS ARBRE](./experiments/20261210_s3r_exotic_quartet_metric/REPORT.md) : 29 679 clôtures ; 55,696 % contre 55,714 % CUT.
