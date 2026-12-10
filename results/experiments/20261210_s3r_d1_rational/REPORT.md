@@ -1,0 +1,5 @@
+# D1-944 — bifurcation rationnelle
+
+**54,910 %** contre **54,521 %** pour TWIN, soit **+0,390 point** sur 1 826 dates à J+1. Intervalle apparié mensuel à 95 % [−0,888 ; +1,639] points : gain incertain. TRAIN long : durée 54,368 %, quartiles 53,919 %, même masque 53,893 %. Les coupes rationnelles ferment 702 fois, contre 140 quartiles (103 fermetures communes). Les contrôles restent donc imparfaitement appariés : des ORIGINES communes ne signifient pas deux frontières actives à chaque origine. Le TRAIN court candidat ne fait que 54,283 % et sa durée seule fait 54,995 % ; l’extension 2012 donne 54,656 %. Ne pas promouvoir le point isolé ni l’assimiler à une confirmation.
+
+[Préenregistrement et empreintes](https://github.com/goldaj/trame-chartist-research/commit/321b962621fda547ee93480dd820627ad8c78ecd), garde UTC sur trois dates et deux replays identiques. Heure de disponibilité t−2j, aucune réserve ouverte. Même grammaire que H+1. Rejouer : `PYTHONPATH=. OPENBLAS_NUM_THREADS=1 python research/token_grammar/rational_d1_944.py /tmp/trame-d944`.
