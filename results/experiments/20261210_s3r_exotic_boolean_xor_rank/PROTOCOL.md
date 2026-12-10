@@ -1,0 +1,3 @@
+# H1-1094 · Premier désaccord des rangs OR et XOR
+
+Volume, corps logarithmique signé et déséquilibre de mèches divisé par amplitude haute-basse, classés au-dessus ou non de la médiane des 24 bougies précédentes. Sur jusqu'à 8 colonnes, fermer à la première différence entre nombre minimal de générateurs avec réunion OR et dimension linéaire XOR. Le signe est le sens du désaccord. Contrôles durée seule, histogrammes, décalage d'une voie, signe retardé à frontières fixes, première présence de 3 colonnes distinctes hors zéro, rang 3 OR seul ou XOR seul. Vérifier 128 ensembles et 32 768 flux synthétiques ; 43 800 origines, CUT/seuil figés, fin t−3 h, embargo 20 h, TRAIN 2013–16 et fenêtres alternatives. Deux replays, réserve fermée, agrégats seuls.
