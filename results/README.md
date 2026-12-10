@@ -1942,3 +1942,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-876 [COUPON-MINUTE](experiments/20261210_s3r_d1_couponminute/REPORT.md) : 52,088 % en fusion minute, contre 54,521 % TWIN.
 
 - D1-877 [DUEL-REGRET](experiments/20261210_s3r_d1_duelregret/REPORT.md) : 53,826 % contre 54,521 % TWIN.
+
+- D1-878 [DUEL-GOLD](experiments/20261210_s3r_d1_duelgold/REPORT.md) : 52,097 % BTC/PAXG, 54,882 % BTC/USDT et 55,865 % TWIN à cohorte appariée.

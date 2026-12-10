@@ -1,0 +1,4 @@
+# D1-878 · Le duel en unités d’or ne transfère pas de gain
+Sur **321 jours strictement appariés** et testés au fil du temps, le même découpage donne **52,097 % en BTC/PAXG** et **54,882 % en BTC/USDT**, contre **55,865 % TWIN** sur ce sous-ensemble. Les deux numéraires changent 85 décisions entre eux ; l'écart de −2,785 points pour l'or reste incertain (IC mensuel [−9,107 ; +3,692]). L'or en deuxième canal atteint 53,967 %, et le ratio avec l'or retardé de sept jours 52,985 %. Aucun avantage établi.
+
+Sur 449 jours avec tous les cours horaires nécessaires, 321 restent après amorçage et embargo. PAXG reste un proxy d'or borné à sa période réellement observée ; pas d'extension vers les premières années du BTC. Cible BTC inchangée, deux replays identiques et réserve fermée. Rejouer : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=. timeout 60 python research/token_grammar/duelgold_d1_878.py /tmp/duelgold878`.
