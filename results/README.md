@@ -186,6 +186,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [987 JEU ET PARITÉ FORCÉE](experiments/20261210_s3r_d1_misere_mixed_paths/REPORT.md) : 215 fermetures reproduites, aucune à deux parités ; échanger les deux voix ne change aucune frontière.
 - [986 JEU NORMAL VERSUS MISÈRE](experiments/20261210_s3r_d1_normal_misere/REPORT.md) : 215 clôtures ; 53,487 % contre 54,521 % TWIN, pas de gain robuste face à la durée seule.
 - [985 RÉTROACTIONS À UNE ERREUR](experiments/20261210_s3r_d1_feedback_one_error/REPORT.md) : 1 505 clôtures ; 53,664 % contre 54,521 % TWIN, identique à la durée seule.
 - [984 RÉTROACTIONS CACHÉES](experiments/20261210_s3r_d1_hidden_feedback/REPORT.md) : 1 190 clôtures ; 53,173 % contre 54,521 % TWIN et 53,444 % durée seule.
