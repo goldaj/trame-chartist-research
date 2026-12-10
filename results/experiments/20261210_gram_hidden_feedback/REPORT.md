@@ -1,0 +1,3 @@
+# GRAM · Rétroactions cachées concurrentes
+
+Calcul par états survivants reproduit exactement l'énumération des quatre conditions initiales sur **16 384 paires** de longueur 7, deux passages identiques. Histogramme `{"0,0":5472,"3,1":4096,"3,-1":4096,"4,1":1024,"4,-1":1024,"5,1":256,"5,-1":256,"6,1":64,"6,-1":64,"7,1":16,"7,-1":16}` (longueur, gagnant ; 0,0 signifie pas de mot fermé). Exemples x tout zéro : y=010 conserve M0, y=011 conserve M1, y=001 élimine les deux sans fermeture. À causalité fixée, la règle tranche entre deux dynamiques et non entre deux histogrammes ; le premier témoin est irréversible. Voir [code](../../../research/trame_parallel/gram_hidden_feedback.js). Prêt pour un pilote H+1 avec contrôles gelés ; aucune prédiction de marché ici.
