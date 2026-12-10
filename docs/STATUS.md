@@ -2,8 +2,9 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **352 grammaires distinctes**, **1 942 cycles et audits** (1020 horaires, 922 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **352 grammaires distinctes**, **1 943 cycles et audits** (1020 horaires, 923 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : RÉCURRENCES SANS ORIGINE](../results/experiments/20261210_s3r_exotic_recurrence_origin/REPORT.md) : 55,709 % contre 55,714 % CUT et 55,703 % au code unique.
+- [J+1 : TRADUCTION À DEUX DIALECTES](../results/experiments/20261210_s3r_d1_translate/REPORT.md) : 53,385 % contre 54,521 % pour TWIN, même score que le conflit global sur le masque apparié.
 - [H+1 : TRADUCTION À DEUX DIALECTES](../results/experiments/20261210_s3r_exotic_translate/REPORT.md) : 55,686 % contre 55,714 % CUT ; ni le contexte de mèche ni le veto global ne battent la durée.
 - [H+1 : DUO DE MESURES](../results/experiments/20261210_s3r_exotic_duomesures/REPORT.md) : 55,688 % contre 55,714 % CUT ; les rythmes complémentaires font 55,767 % à titre exploratoire.
 - [H+1 : DUO À DENSITÉ CONSTANTE](../results/experiments/20261210_s3r_exotic_duodensity/REPORT.md) : 55,695 % contre 55,714 % CUT ; le rythme coupe près de 90 % des fenêtres.
