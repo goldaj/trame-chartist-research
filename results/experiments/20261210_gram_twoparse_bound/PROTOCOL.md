@@ -1,0 +1,2 @@
+# GRAM · Nécessité de quatre lettres ambiguës pour TWOPARSE
+Pour la clôture double, tester la borne combinatoire suivante : au moins quatre lettres ambiguës, dont les deux extrémités, avec au moins deux lettres imposées. Vérifier exhaustivement les 3^n mots aux longueurs 4…9. Décompter la signature de chaque longueur sur le verdict de fin, pas sur la première clôture. Chercher un contre-exemple à la suffisance et un témoin d'une clôture avec exactement quatre ambiguïtés. Programme indépendant par ensemble d'états, comparé à l'automate déjà publié, sans entraînement ni BTC.

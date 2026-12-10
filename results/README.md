@@ -1901,3 +1901,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - H1-949 [PHASECANCEL multi-échelle](experiments/20261210_s3r_exotic_phasescale/REPORT.md) : 55,646 % contre 55,714 % CUT pour la fusion.
 
 - D1-864 [RANKTEAR](experiments/20261210_s3r_d1_ranktear/REPORT.md) : 52,241 % contre 54,521 % TWIN.
+
+- D1-865 [TWOPARSE](experiments/20261210_s3r_d1_twoparse/REPORT.md) : deux fermetures et aucun changement de décision.
