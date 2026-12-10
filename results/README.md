@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [SYNDROME-FIXED](experiments/20261210_s3r_exotic_syndromefixed/REPORT.md) : poids figés, écarts de coupe non confirmés.
+
 - [SYNDROME-LOCK](experiments/20261210_s3r_exotic_syndrome/REPORT.md) : empreintes de positions synchrones, 55,607 %, sous CUT.
 
 - [MESH-RECIPROCAL H+1](experiments/20261210_s3r_exotic_meshrecip/REPORT.md) : 55,619 %, pas de gain face à CUT.
