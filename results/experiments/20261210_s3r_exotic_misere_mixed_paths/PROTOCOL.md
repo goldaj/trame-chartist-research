@@ -1,0 +1,3 @@
+# H1-1087 · Parité de toutes les parties
+
+La recherche GRAM n'a trouvé aucune fermeture à deux parités possibles jusqu'à 9 positions. Vérifier exhaustivement les 4^10 mots de longueur 10, puis compter cette même condition sur les 43 800 origines H1-1086. Une fermeture exige la divergence après accord jouable, et la coexistence d'une longueur paire et impaire parmi les parties maximales. Partir du même graphe et des mêmes données connues fin t−3 h. Contrôler que les fermetures anciennes sont reproduites sans aucune prédiction, deux replays privés, réserve fermée. S'il n'y a pas de support, rejeter ce bras avant ajustement. Pas de nouvelle famille.
