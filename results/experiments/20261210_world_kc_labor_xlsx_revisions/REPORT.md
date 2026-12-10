@@ -1,0 +1,5 @@
+# WORLD · Les révisions LMCI changent aussi le signe
+
+Appariement des éditions [décembre 2016](https://www.kansascityfed.org/documents/4354/lmcicharts-120816.xlsx) et [novembre 2020](https://www.kansascityfed.org/documents/7680/lmcicharts-111220.xlsx), obtenues dans l'[archive de la Fed de Kansas City](https://www.kansascityfed.org/data-and-trends/lmci/lmci-archive/). **47 mois** communs de janvier 2013 à novembre 2016 ; **1 inversions** du signe du niveau et **0** de celui de la dynamique. Les écarts absolus médians sont 0.031 et 0.342. Certaines cellules ne sont pas au premier jour du mois ; l'alignement par jour échouerait.
+
+Les feuilles ont des lignes vides ou de mise en forme. L'édition décembre 2016 ne constitue pas un millésime de première diffusion pour chaque mois antérieur. Ces deux copies démontrent le risque d'utiliser, dans TRAIN 2013–16, la série visible en 2020. Pour un modèle, il faut une chronologie d'origine ou un échantillon de sensibilité clairement daté. [Code et empreintes](../../../research/trame_parallel/world_kc_labor_xlsx_revisions.py), deux replays concordants ; aucun fit ni BTC.
