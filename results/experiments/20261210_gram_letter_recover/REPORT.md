@@ -1,0 +1,3 @@
+# GRAM · Une lettre retrouvée, pas le mot entier
+
+La signature compacte permet de retrouver la troisième lettre sans retrouver tout le mot dans **1 556 / 6 561** séquences de huit lettres. Sans nombre de changements, elle y parvient dans 866 cas, avec 1 596 différences de première frontière : ajouter une information peut aussi rendre le mot entier identifiable et donc sortir du critère de récupération partielle. L’ordre intervient au-delà des effectifs : 36 histogrammes contiennent plusieurs résultats. Réflexion, préfixes et deux exécutions contrôlés. Le test porte sur la mémoire du token, pas sur sa capacité à prévoir. Avant fit, comparer sur mêmes fenêtres une durée seule et un token qui fournit explicitement la troisième lettre.
