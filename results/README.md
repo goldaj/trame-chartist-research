@@ -1896,6 +1896,10 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 
 - H1-948 [PERSPECTRUM-GUARD](experiments/20261210_s3r_exotic_perguard/REPORT.md) : 55,723 % contre 55,714 % CUT ; préfixes à couverture complète.
 
+- H1-972 [NULL-BRIDGE](experiments/20261210_s3r_exotic_nullbridge/REPORT.md) : 53,638 % contre CUT 53,744 %.
+
+- VALID [Garde DECOUPLE](experiments/20261210_valid_decouple_alias/REPORT.md) : preuve de redondance pour les inversions strictes à pas unitaire.
+
 - H1-971 [DECOUPLE](experiments/20261210_s3r_exotic_decouple/REPORT.md) : 53,647 % contre CUT 53,744 % sur les mêmes heures BTC–ETH.
 - H1-970 [CHRONO-CERT](experiments/20261210_s3r_exotic_chronocert/REPORT.md) : 55,681 % avec certificat, contre 55,714 % CUT.
 - H1-969 [CHRONO-PIVOT](experiments/20261210_s3r_exotic_chronopivot/REPORT.md) : 55,668 % contre 55,714 % CUT.
