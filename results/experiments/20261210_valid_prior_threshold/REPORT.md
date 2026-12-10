@@ -1,0 +1,4 @@
+# VALID · Un seuil à 50 % change le problème
+Aux mêmes probabilités gelées, remplacer le seuil causal du repère par 0,5 modifie **853 décisions sur 1 826** pour TWIN. La proportion de prédictions « hausse » passe de **46,39 % à 93,10 %** : le taux brut monte légèrement (54,22 % → 54,82 %), mais la précision équilibrée chute (**54,52 % → 51,52 %**). À H+1, 2 473 sens changent sur 43 800 origines, et CUT passe de **55,71 % à 55,35 %** en précision équilibrée.
+
+CHRONO-PIVOT perd également en précision équilibrée sous ce seuil fixe. Cette ablation compare les règles de décision pour les mêmes sorties, ne prétend pas optimiser le seuil et ne change aucun résultat historique. Deux relectures identiques, sans données individuelles. Rejouer : `python research/trame_parallel/valid_prior_threshold.py NPZ_H1_969 NPZ_D1_880`.
