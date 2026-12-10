@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [CYCLE DES ARÊTES IMPAIRES](experiments/20261210_s3r_exotic_cycleparity/REPORT.md) : 55,680 % contre 55,714 % CUT et 55,685 % pour le cumul sans annulation sur le même masque.
+
 - [MÉMOIRE DE PILE À FRONTIÈRE CONSTANTE](experiments/20261210_s3r_exotic_stackmemory/REPORT.md) : 55,562 % contre 55,714 % CUT, et trois décisions changées face au token inchangé.
 
 - [EFFACEMENT ADJACENT À LA MINUTE](experiments/20261210_s3r_exotic_freeword/REPORT.md) : 55,560 % contre 55,714 % CUT et 55,563 % pour les sommes par famille au même masque.
