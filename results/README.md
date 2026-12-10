@@ -1,6 +1,7 @@
 # Analyses et preuves expérimentales
 
 ## Grammaires indépendantes et frontières de motifs
+- [H1-1050 : troisième moment à tolérance](experiments/20261210_s3r_exotic_transporttol/REPORT.md) : 55,661 %, comme la durée seule.
 - [H1-1049 : double équilibre à l’heure](experiments/20261210_s3r_exotic_transporthour/REPORT.md) : 55,663 %, comme la durée seule.
 - [H1-1048 : double équilibre](experiments/20261210_s3r_exotic_transport/REPORT.md) : 55,567 %, pas de gain.
 - [H1-1047 : majorité des phases](experiments/20261210_s3r_exotic_xorphase/REPORT.md) : 55,578 %, sous CUT.
