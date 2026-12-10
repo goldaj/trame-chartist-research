@@ -1,6 +1,7 @@
 # Analyses et preuves expérimentales
 
 ## Grammaires indépendantes et frontières de motifs
+- [H1-1054 MILIEU DE LA PAIRE UNIQUE](experiments/20261210_s3r_exotic_repairmid/REPORT.md) : 55,681 %, même score sans milieu à l’arrondi, sous CUT.
 - [H1-1053 : paire de correction unique](experiments/20261210_s3r_exotic_repair/REPORT.md) : 55,681 %, aucun gain établi.
 - [H1-1052 ABLATION DU MODULE RAPIDE](experiments/20261210_s3r_exotic_leakabl/REPORT.md) : 55,713 % contre 55,714 % CUT, comme la valeur avant ablation.
 - [H1-1051 : désaccord des mémoires](experiments/20261210_s3r_exotic_leak/REPORT.md) : 55,713 %, aucun gain établi.
