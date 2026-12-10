@@ -1,0 +1,5 @@
+# WORLD — la page FINRA n’a pas de capture pré-2022 dans le pilote d’index
+
+Sur six dates sondées de 2019 à 2021 pour l’URL exacte de la [page FINRA](https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-statistics), l’[index Wayback](https://archive.org/help/wayback_api.php) renvoie un statut 200 pour la capture la plus proche, mais la date effective est chaque fois hors de la période admissible. Aucune page hors période n’a été ouverte. Ce n’est pas une preuve d’absence d’archives sous une ancienne URL ou chez un autre dépositaire.
+
+Ne pas combler l’horloge par hypothèse. La prochaine voie est un proxy trimestriel distinct, à vérifier sur les [éditions datées Z.1 de la Fed](https://www.federalreserve.gov/releases/z1/release-dates.htm), en conservant séparément observation et publication. [Protocole avant recherche](https://github.com/goldaj/trame-chartist-research/commit/69df7e0824b3987451333b08f108170e81e6cee0), deux sorties identiques à partir des réponses archivées, pas de fit ni réserve.
