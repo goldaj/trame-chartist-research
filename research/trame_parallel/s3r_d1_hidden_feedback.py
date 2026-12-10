@@ -1,0 +1,93 @@
+"""D1-984: causal elimination race between two hidden binary feedback filters."""
+import json,sys
+from hashlib import sha256
+from pathlib import Path
+import numpy as np
+from research.token_grammar import triscope as tr
+from research.token_grammar.wickchoir import read,summary
+from research.token_grammar.minutelength_h1_814 import gather,fit
+PROTOCOL="D1-984-hidden-feedback-pre"
+W=7
+C=24
+def cuts(x,y):
+    n,w=x.shape
+    masks=np.full((2,n),15,np.int16); length=np.zeros(n,int);winner=np.zeros(n,int)
+    lut=np.zeros((2,2,2,16),np.int16)
+    for f in range(2):
+        for u in range(2):
+            for o in range(2):
+                for m in range(16):
+                    for z in range(4):
+                        a,b=z>>1,z&1
+                        if m&(1<<z) and a==o:
+                            lut[f,u,o,m]|=1<<(2*(b^u)+(a^(f*b)))
+    for i in range(w):
+        for f in range(2): masks[f]=lut[f,x[:,i],y[:,i],masks[f]]
+        a,b=masks>0
+        new=(length==0)&(a!=b)
+        length[new]=i+1
+        winner[new]=np.where(a[new],1,-1)
+    return length,winner
+
+def check():
+    y=np.array([[0,1,0],[0,1,1],[0,0,1]])
+    k,s=cuts(y*0,y)
+    np.testing.assert_equal(k,[3,3,0]);np.testing.assert_equal(s,[1,-1,0])
+    table=np.array([list(map(int,np.binary_repr(v,width=7))) for v in range(128)])
+    k,s=cuts(np.repeat(table,128,axis=0),np.tile(table,(128,1)))
+    np.testing.assert_equal(np.bincount(k),[5472,0,0,8192,2048,512,128,32])
+    assert (s==1).sum()==(s==-1).sum()==5456
+
+def make(t,rows,end):
+    days=t[t%tr.DAY==0]; j=np.searchsorted(t,days); g=j[:,None]-np.arange(23,-1,-1)
+    keep=(g[:,0]>=0)&(t[np.maximum(g,0)]==days[:,None]-tr.H1*np.arange(23,-1,-1)).all(1)
+    g=g[keep]; t=days[keep]; rows=np.c_[rows[g[:,0],0],rows[g,1].max(1),rows[g,2].min(1),rows[g[:,-1],3],rows[g,4].sum(1)]
+    grid=end[:,None]-tr.DAY*np.arange(C+W-1,-1,-1)
+    j=np.minimum(np.searchsorted(t,grid),len(t)-1)
+    o,c,v=[rows[j,k] for k in (0,3,4)]
+    valid=(t[j]==grid).all(1)&(o>0).all(1)&(c>0).all(1)&(v>=0).all(1)
+    valid&=np.isfinite(o).all(1)&np.isfinite(c).all(1)&np.isfinite(v).all(1)
+    r=np.where(v[valid]>0,np.log(c[valid]/o[valid]),0.)
+    med=np.median(r[:,:C],axis=1)[:,None]
+    x=(v[valid,C:]>np.median(v[valid,:C],axis=1)[:,None]).astype(int)
+    y=(r[:,C:]>med).astype(int)
+    ylag=(r[:,C-1:-1]>med).astype(int)
+    a,s=cuts(x,y);b,twin=cuts(x,ylag)
+    m=np.c_[np.ones(len(x)),x.mean(1),y.mean(1),np.mean(x[:,1:]!=x[:,:-1],axis=1),np.mean(y[:,1:]!=y[:,:-1],axis=1)]
+    out={}
+    def token(k,sig):
+        zero=np.zeros(len(k))
+        return np.c_[k/W,sig,zero,zero,zero]
+    for name,val in dict(front=token(a,s),lag=token(b,twin),matched=token(a,np.where((b>0)&(b<=a),twin,0)),duration=token(a,0*s),histogram=token(0*a,0*s)).items():
+        z=np.zeros((len(end),m.shape[1]+5));z[valid]=np.c_[m,val];out[name]=z
+    return out,valid,out["front"][:,-5]>0
+
+def run(out):
+    check()
+    root=Path(".");f=root/"input"
+    assert sha256(tr.files(f,"H1")[0].read_bytes()).hexdigest()==tr.SOURCE
+    dt,base=tr.daily_record(root,38);t,y,p,q=(dt[n] for n in ("t","y","prior","additive"))
+    assert len(t)==1826 and t.max()<tr.END
+    ht,hx=read("H1",f,tr.H1)
+    stamp=lambda x:int(np.datetime64(x,"s").astype(int))
+    ts=ht[(ht>=stamp("2012-01-01"))&(ht%tr.DAY==0)]
+    old,oo=gather(ht,np.log(hx[:,3]),ts,tr.DAY,1); yy=old[:,-1]>old[:,0]
+    ii=np.searchsorted(ts,t)
+    assert np.array_equal(ts[ii],t) and np.array_equal(yy[ii],y)
+    mat,complete,active=make(ht,hx,ts-2*tr.DAY);ok=oo&complete
+    emb=stamp("2017-01-01")-20*tr.DAY;early=(ts<emb)&ok;long=early&(ts>=stamp("2013-01-01"));short=long&(ts>=stamp("2015-01-01"))
+    pp={"base":q.copy()};counts={}
+    for name,z in mat.items():
+        has=ok&(z[:,0]>0)
+        mon=has[ii];counts[name]=dict(monitor=int(mon.sum()),long_train=int((long&has).sum()),short_train=int((short&has).sum()))
+        for label,train in (("long",long),("short",short),("early",early)):
+            key=name+"_"+label
+            pp[key]=q.copy()
+            if (train&has).sum()>=40 and mon.any():pp[key][mon]=np.clip(q[mon]+.5*fit(z,yy,train&has,ii[mon]),0,1)
+    pp["cross"]=pp.pop("front_long")
+    out.mkdir(parents=True,exist_ok=True)
+    pack=dict(protocol=PROTOCOL,implementation_sha256=sha256(Path(__file__).read_bytes()).hexdigest(),closures_by_arm={k:int((v[ii,-5]>0).sum()) for k,v in mat.items()},closures=int((ok&active)[ii].sum()),h1_sha256=tr.SOURCE,reference_sha256=base,coverage=int(ok[ii].sum()),counts=counts,n_early=int(early.sum()),n_long=int(long.sum()),n_short=int(short.sum()),pooled=summary(t,y,p,pp))
+    (out/"metrics.json").write_text(json.dumps(pack,indent=2,sort_keys=True)+"\n")
+    np.savez_compressed(out/"private_predictions.npz",t=t,y=y,prior=p,**pp)
+if __name__=="__main__":
+    run(Path(sys.argv[1]))
