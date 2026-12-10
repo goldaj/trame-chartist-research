@@ -1,0 +1,3 @@
+# GRAM · Divergence stratégique ou simple parité forcée ?
+
+Sur **262 144 mots** de longueur neuf, 20 480 déclenchent la règle d'origine ; parmi eux, 0 conservent une coupure lorsqu'on exige qu'une partie puisse être paire ou impaire, dont 0 coupures retardées. Les parités par masque sont identiques à l'énumération des parties sur 159 744 préfixes. Lorsque la parité est unique, aucun contre-exemple à l'inversion mécanique des deux gagnants : le dernier joueur est déterminé sans stratégie. Cette ablation isole les cas où le choix du coup importe ; n'ajoute pas une nouvelle famille et ne dit rien encore sur la direction BTC. [Code et témoins](../../../research/trame_parallel/gram_misere_mixed_paths.js).
