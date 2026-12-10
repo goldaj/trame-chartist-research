@@ -2,9 +2,10 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **375 grammaires distinctes**, **2 013 cycles et audits** (1057 horaires, 956 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **375 grammaires distinctes**, **2 014 cycles et audits** (1057 horaires, 957 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [J+1 : JONCTION DE PARETO](../results/experiments/20261210_s3r_d1_pareto_join/REPORT.md) : 53,673 % contre 54,521 % TWIN, aucune amélioration.
 - [J+1 : PARITÉ DES LECTURES](../results/experiments/20261210_s3r_d1_parseparity/REPORT.md) : 54,393 % contre 54,521 % TWIN ; aucun gain établi.
+- [J+1 : UNANIMITÉ LOCALE OPPOSÉE](../results/experiments/20261210_s3r_d1_medianminor/REPORT.md) : 54,207 % contre 54,521 % TWIN ; aucun gain établi.
 - [H+1 : UNANIMITÉ LOCALE OPPOSÉE](../results/experiments/20261210_s3r_exotic_medianminor/REPORT.md) : 55,650 % contre 55,714 % CUT et même score à masque apparié.
 - [H+1 : PARITÉ DES LECTURES](../results/experiments/20261210_s3r_exotic_parseparity/REPORT.md) : 55,659 % contre 55,714 % CUT et 55,660 % sur le masque apparié.
 - [H+1 : JONCTION DE PARETO](../results/experiments/20261210_s3r_exotic_pareto_join/REPORT.md) : 55,619 % contre 55,714 % CUT et 55,621 % à couverture identique.
