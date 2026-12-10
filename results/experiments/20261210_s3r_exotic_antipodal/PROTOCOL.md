@@ -1,0 +1,3 @@
+# H1-1059 · Partitions antipodales sans reste
+
+Deux lectures du même préfixe, depuis gauche et droite, segmentent dès le déplacement relatif ±2. Le bras principal exige les deux restes nuls, mêmes durées non ordonnées, mais des bornes différentes, au premier préfixe admissible. Contrôles : tolérer reste, égalité simple du multiensemble, égalité sans reste, celle-ci à masque fixe, seule durée et histogramme. Fixture constructive 000100, effet des restes sur 000000, invariance des préfixes et symétrie du signe. Fenêtres horaires de 18 bougies finissant à t−3 h, neutres réels, TRAIN seulement, 43 800 origines, CUT, même tête et budget. Deux exécutions identiques à un seul CPU dans un budget total de 60 s au calcul. Cas privés, pas de réserve 2022–26.
