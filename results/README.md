@@ -1997,3 +1997,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-891 [RETURN-MESH](experiments/20261210_s3r_d1_returnmesh/REPORT.md) : 52,360 % contre 54,521 % TWIN.
 
 - H1-980 [MESH-CONFIRM](experiments/20261210_s3r_exotic_meshconfirm/REPORT.md) : 55,679 % contre 55,714 % CUT.
+
+- D1-892 [MESH-CONFIRM](experiments/20261210_s3r_d1_meshconfirm/REPORT.md) : 53,411 % contre 54,521 % TWIN.
