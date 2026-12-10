@@ -1,0 +1,3 @@
+# GRAM · Duo de mesures
+
+Deux rythmes sont lus en parallèle, sans décider à l’avance quelle voix a émis chaque lettre. Sur 1 024 mots, **522** ont une prochaine lettre forcée alors qu’au moins deux couples de phases restent possibles. L’état unique apparaît sur 661 mots, l’échec sur 614 : ces événements ne sont pas équivalents. À même histogramme, `1000000000` n’a aucune coupe de consensus, tandis que `0100000000` ferme à la quatrième lettre. Deux chemins de calcul (masque et ensembles de phases), préfixes immuables, deux rejeux exacts. Aucun marché ; avant fit, tester les rythmes complémentaires et un effet de cadence seule, pour séparer motif et biais vers un symbole.
