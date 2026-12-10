@@ -1915,3 +1915,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-867 [HULLGATE](experiments/20261210_s3r_d1_hullgate/REPORT.md) : 53,885 % contre 54,521 % TWIN.
 
 - D1-868 [HULLALIAS](experiments/20261210_s3r_d1_hullalias/REPORT.md) : triangle et polygone ferment ensemble sur les 1 826 dates.
+
+- D1-869 [LATTICEGATE](experiments/20261210_s3r_d1_latticedaily/REPORT.md) : 55,657 % contre 54,521 % TWIN ; gain non établi.
