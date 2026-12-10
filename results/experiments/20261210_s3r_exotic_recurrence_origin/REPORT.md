@@ -1,0 +1,3 @@
+# H1-1014 · Récurrences sans origine privilégiée
+
+Sur 43 800 origines, **55,709 %** contre **55,714 %** CUT (−0,005 point, IC mensuel apparié [−0,100 ; +0,083]). Code original **55,703 %**, diffusé à l’identique ; différence du vote +0,007 point, IC [−0,033 ; +0,045]. Le code simplement réfléchi donne 55,722 %, l’écart à CUT est exploratoire et minime. Le vote produit 7 603 coupes contre 8 965, tout en supprimant l’arbitrage du nom des lettres. Aucun gain du mécanisme ni nouvelle grammaire. Deux rejeux, preuve synthétique sur six permutations, réserve fermée. Rejouer : `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/token_grammar/recurrence_origin_h1_1014.py /tmp/trame-h1014`.

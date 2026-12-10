@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **347 grammaires distinctes**, **1 931 cycles et audits** (1013 horaires, 918 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **347 grammaires distinctes**, **1 932 cycles et audits** (1014 horaires, 918 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : RÉCURRENCES SANS ORIGINE](../results/experiments/20261210_s3r_exotic_recurrence_origin/REPORT.md) : 55,709 % contre 55,714 % CUT et 55,703 % au code unique.
 - [J+1 : COUPE EN PHASE](../results/experiments/20261210_s3r_d1_coupephasefour/REPORT.md) : 54,037 % contre 54,521 % pour TWIN ; le premier parseur seul donne 54,902 % sans gain confirmé.
 - [H+1 : COUPE EN PHASE](../results/experiments/20261210_s3r_exotic_coupephasefour/REPORT.md) : 55,711 % contre 55,714 % CUT et 55,719 % sans simultanéité à masque apparié.
 - [H+1 : COIN-MASSE](../results/experiments/20261210_s3r_exotic_hiddenmass/REPORT.md) : 55,709 % contre 55,714 % CUT ; +0,011 point face au point inédit sur mêmes fenêtres.

@@ -1,0 +1,2 @@
+# H1-1014 · Récurrences sans origine privilégiée
+Avant fit : même code et cohorte que H1-1013 ; la frontière réclame deux des trois translations en désaccord au même préfixe. Contrôles original, original réfléchi (alphabet retourné mais contenu calculé sur l'alphabet de départ), majorité à durée seule et marginales. Les six permutations doivent conserver la frontière majoritaire sur le banc synthétique ; aucun changement de données ou de modèle. Deux rejeux, intervalles mensuels et réserve fermée.
