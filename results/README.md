@@ -1846,6 +1846,7 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - H1-940 [PHASECONSENSUS-GATE](experiments/20261210_s3r_exotic_phaseconsensus_gate/REPORT.md) : le précontrôle binaire ne fournit pas le témoin requis à neuf lettres ; aucun ajustement.
 - H1-941 [JOINCERT](experiments/20261210_s3r_exotic_joincert/REPORT.md) : 55,706 % contre 55,714 % CUT ; 99,41 % des émissions à trois lettres.
 - H1-942 [RETURNDUST](experiments/20261210_s3r_exotic_returndust/REPORT.md) : 55,724 % contre 55,714 % CUT ; le placement temporel de l’énergie n’apporte pas de gain.
+- H1-943 [ROUTESHAPE](experiments/20261210_s3r_exotic_routeshape/REPORT.md) : 55,576 % contre 55,714 % CUT ; ni le hasard ni le routage par les deux derniers mots ne l’améliorent.
 - GRAM [Réduction de PHASECONSENSUS](experiments/20261210_gram_phase_state/REPORT.md) : décision de coupe exacte à cinq signes binaires après amorçage ; les plats peuvent conserver une ambiguïté au-delà de tout suffixe borné. Aucun score marché.
 - GRAM [JOINCERT](experiments/20261210_gram_joint_certificate/REPORT.md) : deux voix ambiguës, phase commune unique ; même histogramme que le témoin mais 2 064 décisions d’émission différentes, sur synthétique uniquement.
 - GRAM [ROUTESHAPE](experiments/20261210_gram_routeshape/REPORT.md) : les deux derniers mots pilotent la prochaine frontière sans changer les durées sur bruit symétrique. Tests synthétiques uniquement.
