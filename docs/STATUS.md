@@ -2,7 +2,7 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **360 grammaires distinctes**, **1 965 cycles et audits** (1033 horaires, 932 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **361 grammaires distinctes**, **1 966 cycles et audits** (1034 horaires, 932 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : RÉCURRENCES SANS ORIGINE](../results/experiments/20261210_s3r_exotic_recurrence_origin/REPORT.md) : 55,709 % contre 55,714 % CUT et 55,703 % au code unique.
 - [H+1 : SANS PULSATION COMMUNE](../results/experiments/20261210_s3r_exotic_nobeat/REPORT.md) : aucune coupe stricte sur 43 800 origines ; le témoin PGCD simple donne 55,752 % sans gain confirmé.
 - [H+1 : PGCD CONTRE QUATRE IMPULSIONS](../results/experiments/20261210_s3r_exotic_eventgcd/REPORT.md) : 55,752 % contre 55,714 % CUT et 55,750 % pour la quatrième impulsion sur le même masque.
@@ -10,6 +10,7 @@
 - [H+1 : DEUX TRAVERSÉES DU MÊME PIVOT](../results/experiments/20261210_s3r_exotic_pairedpivot/REPORT.md) : 55,700 % contre 55,714 % CUT et 55,712 % avec deux pivots libres.
 - [H+1 : PIVOTS MIROIRS SYNCHRONES](../results/experiments/20261210_s3r_exotic_syncpivot/REPORT.md) : 55,756 % contre 55,714 % CUT en long, puis 55,664 % en court.
 - [H+1 : CIRCUITS RÉCIPROQUES DISJOINTS](../results/experiments/20261210_s3r_exotic_circuits/REPORT.md) : 55,668 % contre 55,714 % CUT et 55,673 % pour les échanges libres à couverture commune.
+- [H+1 : CIRCUITS ENTRELACÉS](../results/experiments/20261210_s3r_exotic_crosscircuit/REPORT.md) : 55,678 % contre 55,714 % CUT et 55,689 % pour la durée seule.
 - [J+1 : DOMINANCE DES AMPLITUDES](../results/experiments/20261210_s3r_d1_dominance/REPORT.md) : 53,588 % contre 54,521 % pour TWIN, pas de gain robuste.
 - [H+1 : DOMINANCE DES AMPLITUDES](../results/experiments/20261210_s3r_exotic_dominance/REPORT.md) : 55,752 % contre 55,714 % CUT et 55,764 % pour la durée seule.
 - [H+1 : QUASI-ÉGALITÉS D’AMPLITUDE](../results/experiments/20261210_s3r_exotic_deadband/REPORT.md) : 55,741 % contre 55,714 % CUT et 55,752 % sans bande neutre.
