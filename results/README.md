@@ -136,6 +136,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [945 15 SEUILS UNIFORMES](experiments/20261210_s3r_d1_rationalgrid/REPORT.md) : 54,826 %, sans confirmation.
 - [944 BIFURCATION RATIONNELLE](experiments/20261210_s3r_d1_rational/REPORT.md) : 54,910 % contre 54,521 % TWIN, sans confirmation.
 - [943 RANG DES DURÉES DE RETOUR](experiments/20261210_s3r_d1_idlegap/REPORT.md) : 52,987 % contre 54,521 % pour TWIN, et 53,698 % pour la durée seule.
 - [942 MIROIR SANS PAIRE AVEUGLE](experiments/20261210_s3r_d1_revmirror77/REPORT.md) : 53,529 % contre 54,521 % pour TWIN, et 53,775 % pour le module 35 restreint.
