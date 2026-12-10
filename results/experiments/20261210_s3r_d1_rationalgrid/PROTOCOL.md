@@ -1,0 +1,2 @@
+# D1-945 — même nombre de seuils et même machine d’états
+Port de H1-1045 : comparaison de 15 seuils uniformes et 15 médiants non uniformes sans changer la machine d’états. Contrôles à couverture globale/appariée, durée et racine, quartiles et statistiques finales. 20 jours UTC à t−2j, même correction Ridge 0,5, TRAIN 2013–16 et 2015–16, extension 2012–16 secondaire, embargo 20j, 1 826 dates. Deux replays, contrôle DST/UTC, aucune réserve. Même mécanisme, pas d’incrément du registre.
