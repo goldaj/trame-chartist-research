@@ -1,0 +1,3 @@
+# H1-1066 · D’où vient la pénalité de code ?
+
+Garder exactement les frontières H1-1065. Sur ces coupes, remplacer les champs riches par durée + deux indicateurs : maximum unique au bord, maximum unique à l’intérieur ; égalités en référence. Comparer à l’ancien contenu, aux deux indicateurs un par un, aux masques restreints par cause, durée et histogramme. Fixture de causalité inchangée et causalité des quartiles de l’alphabet. TRAIN standard, 43 800 origines, CUT, deux exécutions identiques à un seul CPU dans un budget total de 60 s au calcul. Cas privés, pas de réserve 2022–26. Variante d’encodage, pas de nouvelle frontière canonique.
