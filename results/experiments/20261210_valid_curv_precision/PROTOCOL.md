@@ -1,0 +1,2 @@
+# VALID · Dépendance de la courbure à l’arrondi
+Avant calcul : conserver la même famille causale et les mêmes sept clôtures sur H1/D1. Tester à l'identique des pas de 0,1, 1, 5, 10 et 20 pb. L'arrondi 10 pb est celui du modèle publié, 0,1 pb est un témoin fin (pas la vérité). Comparer premières frontières, absences et différences horloge exacte/comprimée. Sans fit ni cible ; mêmes origines historiques, UTC et contrôle anti-futur.
