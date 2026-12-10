@@ -1,0 +1,3 @@
+# VALID · Budget maximal des pavages et de la lettre récupérable
+
+Contrefactuel préspécifié, a posteriori et sans fit : geler CUT en dehors des différentes fenêtres H1-1019 (strictes, strictes retardées, libre) et sur H1-1018 (lettre sélective). Calculer la borne exacte de précision équilibrée si toute erreur CUT était corrigée à l’intérieur de chaque masque, et l’incrément du masque de pavage ajouté à la lettre sur les mêmes 43 800 origines. Référence et seuil prior inchangés. Aucune prévision réalisable avec un oracle, aucun label en sélection, aucun accès à la réserve ni divulgation par cas.
