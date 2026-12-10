@@ -1,0 +1,3 @@
+# GRAM · Les deux pertes ne veulent pas couper au même endroit
+
+Pour chaque préfixe de longueur ≥8, garder tous les découpages en deux segments d’au moins trois symboles qui minimisent d’une part la somme des écarts absolus aux médianes de segment, d’autre part le plus grand rayon autour du centre optimal (équivalent au plus grand écart min–max). Fermer au premier préfixe où les deux ensembles complets d’optima sont disjoints. Témoin exigeant des optima uniques, et collision à mêmes marges et bords. Énumérer tous les mots ternaires de 8 à 10 ; vérifier réflexion ordinale et immutabilité des décisions historiques. Aucun fit ni prix.
