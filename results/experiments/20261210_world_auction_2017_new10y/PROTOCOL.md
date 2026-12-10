@@ -1,0 +1,2 @@
+# WORLD · Quatre nouvelles émissions à 10 ans, 2017
+Étendre le contrôle aux quatre premières ventes de nouvelles souches à 10 ans dans les trimestres de remboursement 2017 (8 février, 10 mai, 9 août, 8 novembre), sans réouvertures. Vérifier date, terme, et date originale par rapport à la date d’émission. Recalculer ratio publié hors SOMA, ratio total contrefactuel mécanique, et part des indirects parmi les allocations compétitives. Comparer les signes entre nouvelles souches adjacentes, sans inclure les données BTC. Aucun fit ni heure de publication imputée.
