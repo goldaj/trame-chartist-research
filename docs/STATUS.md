@@ -2,7 +2,7 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **350 grammaires distinctes**, **1 937 cycles et audits** (1018 horaires, 919 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **350 grammaires distinctes**, **1 938 cycles et audits** (1018 horaires, 920 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : RÉCURRENCES SANS ORIGINE](../results/experiments/20261210_s3r_exotic_recurrence_origin/REPORT.md) : 55,709 % contre 55,714 % CUT et 55,703 % au code unique.
 - [H+1 : TRADUCTION À DEUX DIALECTES](../results/experiments/20261210_s3r_exotic_translate/REPORT.md) : 55,686 % contre 55,714 % CUT ; ni le contexte de mèche ni le veto global ne battent la durée.
 - [H+1 : DUO DE MESURES](../results/experiments/20261210_s3r_exotic_duomesures/REPORT.md) : 55,688 % contre 55,714 % CUT ; les rythmes complémentaires font 55,767 % à titre exploratoire.
@@ -13,6 +13,7 @@
 - [J+1 : COIN-MASSE](../results/experiments/20261210_s3r_d1_hiddenmass/REPORT.md) : 54,360 % contre 54,521 % pour TWIN ; la géométrie ne dépasse pas le repère.
 - [H+1 : COIN-MASSE](../results/experiments/20261210_s3r_exotic_hiddenmass/REPORT.md) : 55,709 % contre 55,714 % CUT ; +0,011 point face au point inédit sur mêmes fenêtres.
 - [H+1 : COIN-MASSE FACTORIEL](../results/experiments/20261210_s3r_exotic_hiddenmass_swap/REPORT.md) : les deux croisements donnent 55,704 % et 55,707 % ; aucune composante ne bat CUT.
+- [J+1 : MÉDIANES NON COMMUTATIVES](../results/experiments/20261210_s3r_d1_mednon/REPORT.md) : 54,097 % contre 54,521 % pour TWIN, sur 45 oppositions strictes.
 - [H+1 : MÉDIANES NON COMMUTATIVES](../results/experiments/20261210_s3r_exotic_mednon/REPORT.md) : 55,697 % contre 55,714 % CUT ; 1 344 oppositions strictes.
 - [H+1 : VOTE CYCLIQUE MULTI-ÉCHELLE](../results/experiments/20261210_s3r_exotic_votecrossscale/REPORT.md) : 55,668 % contre 55,714 % CUT ; 7 343 coupes sur le support complet.
 - [H+1 : COIN-MASSE EN OR](../results/experiments/20261210_s3r_exotic_hiddenmass_gold/REPORT.md) : 53,596 % contre 53,523 % en USDT et 53,666 % CUT sur 8 642 heures communes.
