@@ -2,7 +2,7 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **297 grammaires distinctes**, **1 813 cycles et audits** (950 horaires, 863 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **297 grammaires distinctes**, **1 814 cycles et audits** (950 horaires, 864 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : RANKTEAR](../results/experiments/20261210_s3r_exotic_ranktear/REPORT.md) : 55,728 % contre 55,714 % CUT ; aucun gain établi.
 - [H+1 : PHASECANCEL multi-échelle](../results/experiments/20261210_s3r_exotic_phasescale/REPORT.md) : fusion M1/M5/H1 à 55,646 % contre 55,714 % CUT.
 - [H+1 : PERSPECTRUM-GUARD](../results/experiments/20261210_s3r_exotic_perguard/REPORT.md) : 55,723 % contre 55,714 % CUT ; les pertes sous masquage n’établissent pas de gain.
@@ -20,6 +20,7 @@
 - [H+1 : REPAIRWITNESS-ALIAS](../results/experiments/20261210_s3r_exotic_repairwitness_alias/REPORT.md) : simplification exacte sur 100 000 cas synthétiques et 43 800 origines ; aucun nouveau score.
 - [J+1 : CRITICALPAIR](../results/experiments/20261210_s3r_d1_criticalpair/REPORT.md) : 54,402 % contre 54,521 % TWIN ; avantage non établi.
 - [J+1 : CRITICALPAIR-ALIAS](../results/experiments/20261210_s3r_d1_criticalpair_alias/REPORT.md) : deux champs déterminés par le dernier symbole ; 729 triplets vérifiés, pas de nouveau score.
+- [J+1 : RANKTEAR](../results/experiments/20261210_s3r_d1_ranktear/REPORT.md) : 52,241 % contre 54,521 % TWIN.
 - [J+1 : PHASECANCEL](../results/experiments/20261210_s3r_d1_phasecancel/REPORT.md) : 54,029 % contre 54,521 % TWIN ; 155 fermetures.
 - [J+1 : PERSPECTRUM](../results/experiments/20261210_s3r_d1_perspectrum/REPORT.md) : 54,343 % contre 54,521 % TWIN ; 374 fermetures.
 - [J+1 : WICKSHIELD-OPEN](../results/experiments/20261210_s3r_d1_wickopen/REPORT.md) : 51,612 % voisins, 53,249 % Ridge, sous 54,521 % TWIN.

@@ -1898,3 +1898,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 
 - H1-950 [RANKTEAR](experiments/20261210_s3r_exotic_ranktear/REPORT.md) : 55,728 % contre 55,714 % CUT ; aucun gain établi.
 - H1-949 [PHASECANCEL multi-échelle](experiments/20261210_s3r_exotic_phasescale/REPORT.md) : 55,646 % contre 55,714 % CUT pour la fusion.
+
+- D1-864 [RANKTEAR](experiments/20261210_s3r_d1_ranktear/REPORT.md) : 52,241 % contre 54,521 % TWIN.
