@@ -1,0 +1,6 @@
+# GRAM · Certifier qu’un préfixe HALLMATCH ne fermera plus
+Deux preuves sont possibles avant la fin. D'une part, chaque nouveau signe ne peut résoudre qu'une unité de dette nette ; s'il en reste trop, la fermeture est impossible. D'autre part, un signe trop ancien pour tout nouveau voisin doit être pris en charge par les voisins connus. Même une réaffectation optimale de ceux-ci doit couvrir tous les signes expirés, sinon aucun suffixe ne peut fermer le mot.
+
+Sur 768 grilles à six signes, 701 n’avaient pas déjà fermé. Les deux tests certifient exactement les **564** cas où l'oracle exhaustif ne trouve aucune complétion d'une ou deux lettres. **120** cas sont prouvés impossibles par l’expiration malgré une dette assez faible pour rester sous le budget. Aucun faux arrêt sur ces exemples ; pas de revendication d’exhaustivité générale au-delà de cette grille. Contrairement à un seuil de temps seul, l’expiration tient compte des réaffectations possibles.
+
+Le test évite de conserver un mot ouvert qu'on sait irréparable. Il ne justifie pas une nouvelle règle de direction ni un gain BTC sans un essai d'horloge causal et une référence appariée. Deux répétitions identiques : `PYTHONPATH=. python research/trame_parallel/gram_hall_expiry.py`.
