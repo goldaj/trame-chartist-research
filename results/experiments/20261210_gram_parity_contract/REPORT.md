@@ -1,0 +1,8 @@
+# GRAM · Contrats de parité incompatibles
+Un triplet dont les rangs extrêmes sont différents impose l’équation phase(a) XOR phase(b) = voie du centre. Les rangs sont des types symboliques, pas les classes à prédire. Si un couple se contredit directement, veto : ce n'est pas le motif cherché. Avec trois rangs et accords locaux, deux arêtes forment une forêt toujours satisfaisable. Avec les trois arêtes, l’assignation existe exactement quand le XOR de leurs trois contraintes vaut zéro. Une assignation se construit en fixant la première phase à 0, puis en propageant les deux premiers contrats ; le troisième vérifie leur cohérence.
+
+Exhaustif sur sept positions : **0/4 096** fermetures non locales avec deux rangs, **6 480/69 984** avec trois, fermeture la plus précoce à cinq positions. Aucun écart entre assignations explicites et raccourci triangulaire, deux exécutions identiques. La fixture `0011220` ferme au dernier triplet avec un seul contrat négatif alors que la même courbe avec tous les contrats positifs ne ferme pas. Une contradiction locale précoce est également différenciée du triangle.
+
+**Pour H+1/J+1** : seuil de volume calculé avant le préfixe et appliqué au centre ; garder la granularité native et une origine unique. Comparer à l’apparition des trois paires sans égard à la voie binaire, au veto local seul, à la durée sur le masque commun, et à un décalage déterministe de la voie conservant ses comptes. Ni données BTC ni score dans cet audit. Vérifier l’originalité canonique face aux graphes de transitions antérieurs après expérimentation.
+
+`node research/trame_parallel/gram_parity_contract.js`
