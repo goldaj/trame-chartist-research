@@ -1,0 +1,6 @@
+# GRAM · La première coupure BRAIDSQUARE protège la lecture dans les tests
+Plusieurs partitions ne veulent pas forcément dire plusieurs mots. À longueur 8 (6 561 mots ternaires exhaustifs), 1 158 entrées ferment à la première frontière ; 828 d'entre elles ont plusieurs partitions, mais chacune a **un seul** demi-mot. Aucune ambiguïté de contenu n’a été observée à la première frontière dans les autres lots testés (binaire exhaustif à 10 et 12 positions, tirages ternaires simples ou construits).
+
+L’ambiguïté existe si l'on attend la fin au lieu de couper au premier résultat. En binaire à longueur 10, 50/318 mots reconnus à leur dernier point ont plusieurs lectures. Par exemple `AAAABAABAA` admet `AAABA` et `AABAA`, mais il fermait déjà avant dix positions. Dans le lot ternaire construit de 12 positions, 124/1 021 mots reconnus à la fin avaient plusieurs contenus.
+
+Ce n'est pas une preuve d’unicité générale. Pour coder un token, conserver un indicateur du nombre de lectures et ne pas choisir arbitrairement une partition quand plusieurs produisent le même mot. Aucun cours ni modèle. Deux répétitions identiques : `PYTHONPATH=. python research/trame_parallel/gram_braidread.py`. [Règle BRAIDSQUARE](../20261210_gram_braidsquare/REPORT.md).
