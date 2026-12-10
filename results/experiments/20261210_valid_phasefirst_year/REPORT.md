@@ -1,0 +1,3 @@
+# VALID · Le premier parseur change avec la période d’apprentissage
+
+À J+1, le premier parseur entraîné sur 2013–16 modifie seulement **43 décisions** : 25 corrections et 18 erreurs supplémentaires. La précision équilibrée gagne dans quatre années sur cinq, mais 2017 contribue à elle seule +0,212 point au +0,381 point total. Avec apprentissage 2015–16, le même parseur modifie **185 décisions**, et recule **dans chacune des cinq années**, −1,865 point sur tout le lot. Il n’est donc pas robuste au choix de la période d’apprentissage ; le gain exploratoire du premier bras n’est pas confirmé. Aucun nouvel ajustement, mêmes sorties et seuil journalier du protocole, deux rejeux exacts. La période réservée n’est pas lue.

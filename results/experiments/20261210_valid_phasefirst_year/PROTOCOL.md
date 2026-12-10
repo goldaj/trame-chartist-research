@@ -1,0 +1,2 @@
+# VALID · Stabilité annuelle du premier parseur
+Avant calcul : réutiliser toutes les sorties de D1-918, sans fit, et comparer le premier parseur long et court à TWIN séparément pour chaque année 2017–21. Reconstituer la précision équilibrée globale par contributions annuelles à dénominateurs globaux ; isoler décisions gagnées et perdues. Ce constat est exploratoire et ne doit pas servir à choisir rétroactivement des années ou réentraîner.
