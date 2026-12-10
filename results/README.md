@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [CIRCUITS ENTRELACÉS](experiments/20261210_s3r_exotic_crosscircuit/REPORT.md) : 55,678 % contre 55,714 % CUT et 55,689 % pour la durée seule.
+
 - [CIRCUITS RÉCIPROQUES DISJOINTS](experiments/20261210_s3r_exotic_circuits/REPORT.md) : 55,668 % contre 55,714 % CUT et 55,673 % pour les échanges libres à couverture commune.
 
 - [PIVOTS MIROIRS SYNCHRONES](experiments/20261210_s3r_exotic_syncpivot/REPORT.md) : 55,756 % contre 55,714 % CUT en long, puis 55,664 % en court.
