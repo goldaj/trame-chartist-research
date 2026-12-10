@@ -1,0 +1,3 @@
+# GRAM · Même coût et durée, mais des trajets opposés
+
+Sur **262 144 paires**, **3 212** fermetures cumulent un transport dans les deux sens et **58 708** dans un seul. Si P et N sont les inerties positives et négatives, le coût absolu vaut P+N, le moment signé P−N, et la part d'opposition vaut min(P,N). Cette identité est vérifiée à chaque coupure. Le témoin dans les agrégats garde durée, coût absolu et coût de remplacement égaux, mais un seul cas a une part d'opposition non nulle. Ce contenu est reconstructible dès qu'on garde aussi le moment signé ; ne pas le présenter comme un signal indépendant de cette paire de champs. [Code et témoins](../../../research/trame_parallel/gram_adjacent_swap_cancellation.js) ; deux replays, aucun marché.
