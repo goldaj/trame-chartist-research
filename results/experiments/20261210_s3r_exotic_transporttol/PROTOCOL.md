@@ -1,0 +1,2 @@
+# H1-1050 — un troisième moment presque neutre
+Même mot horaire H1-1049, retours de masse et premier moment exacts, puis exiger que le moment quadratique normalisé par la longueur au cube soit ≤1 %. Témoins 2 %, moment exactement nul, double retour, double au masque du candidat, durée et statistiques sans coupe. Même correction, délai t−3 h, 43 800 origines, TRAIN 2013–16 et 2015–16, extension secondaire 2012–16, embargo 20 h. Intervalle apparié mensuel, deux sorties, pas de réserve. Ce peigne de tolérance est une variante du même mécanisme.
