@@ -13,3 +13,5 @@ Le premier préfixe dont les aires n'ont plus de diviseur commun ferme sur **1 4
 L'écart ne vient pas d'une amélioration visible contre l'aire unitaire quand on force le même support ; le changement d'origines corrigées mérite un audit séparé. La tête par prototypes donne un Brier plus bas (0,247274) mais moins de décisions correctes au seuil. Exploratoire uniquement, pas de confirmation indépendante ni objectif atteint.
 
 Protocole préenregistré avant fit, source Bitstamp épinglée, deux rejouages identiques, réserve fermée. Commande : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=. timeout 60 python research/token_grammar/latticedaily_d1_869.py /tmp/latticedaily869`.
+
+**Erratum ultérieur :** [l’audit D1-870 a identifié une convention d’horloge différente de celle annoncée](../20261210_s3r_d1_latticexv/REPORT.md#erratum-dhorloge). Le score est conservé pour le découpage réellement utilisé ; il ne valide pas l’horloge annoncée.

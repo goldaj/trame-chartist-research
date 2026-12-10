@@ -1,0 +1,4 @@
+# Diagnostics sans apprentissage
+La garde préenregistrée exigeait plus de 700 dates d’évaluation complètes et communes. Son échec précède tout fit. Ne pas abaisser le seuil après observation. Seule l'intégrité de la couverture, les nombres de frontières et leur accord sont décrits par le script séparé, sans évaluation de direction.
+
+Correction avant tout fit : le lecteur Bitstamp et le lecteur Binance retournent tous deux l'heure de clôture. Il faut donc soustraire une heure aux deux avant d'employer une reconstruction qui attend l'ouverture. Le premier diagnostic avait corrigé Binance seul ; ses accords de segmentation ne sont pas publiés. Le code préenregistré reste inchangé pour traçabilité ; le diagnostic de couverture ci-dessous convertit les deux places, puis réapplique la garde d'origine. Le nombre de dates restait sous cette garde des deux façons.

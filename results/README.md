@@ -1918,3 +1918,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-868 [HULLALIAS](experiments/20261210_s3r_d1_hullalias/REPORT.md) : triangle et polygone ferment ensemble sur les 1 826 dates.
 
 - D1-869 [LATTICEGATE](experiments/20261210_s3r_d1_latticedaily/REPORT.md) : 55,657 % contre 54,521 % TWIN ; gain non établi.
+
+- D1-870 [LATTICE-XV](experiments/20261210_s3r_d1_latticexv/REPORT.md) : garde non satisfaite sur 621 dates ; aucun score.

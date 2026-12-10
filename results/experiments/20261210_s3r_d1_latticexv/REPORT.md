@@ -1,0 +1,9 @@
+# J+1 · LATTICE-XV : couverture insuffisante, aucun nouveau score
+Le protocole exigeait plus de 700 dates d'évaluation appariées. Sur les 731 dates de 2020–21 seulement **621** passent la garde des journées/intrants complets, dont 310 en 2020 et 311 en 2021. TRAIN commun avant embargo : 721 dates. Le programme s’est arrêté avant entraînement ; le seuil n'a pas été abaissé.
+
+Dans le diagnostic hors modèle, on aligne les heures par passage de l'heure de clôture à l'heure d'ouverture sur **les deux** places avant d’agréger en UTC. Bitstamp BTC/USD ferme 549 fois, Binance BTC/USDT 527, dont 505 simultanément sur la même fenêtre. Sur ces 505, la frontière exacte concorde 370 fois (73,3 %) et le mot numérique complet 273 fois (54,1 %). Ni prédiction, ni validation indépendante. L'écart mélange place et monnaie de cotation ; ne pas l'attribuer à l’une seule.
+
+## Erratum d’horloge
+Le lecteur Bitstamp H1 et M1 indexe la **fin** des bougies. Le score publié D1-869 est celui d'agrégats décalés d'une heure par rapport au jour UTC annoncé : ils commencent une heure avant le jour, se terminent à 23 h UTC de ce jour, et n'utilisent donc pas une donnée future au regard de la coupure prévue. Le score est conservé comme mesure de ce découpage décalé, pas comme celui du jour UTC. H1-957 a aussi utilisé une limite fine et horaire non coïncidente : le dernier indice M1 est 59 minutes après le dernier indice H1, tous deux avant l'origine de prévision. Il faut rejouer les deux comparatifs sous la même convention avant d'interpréter le transfert ou l'effet d'échelle. Ce diagnostic a corrigé la conversion pour les deux places mais n'a pas réestimé les scores précédents.
+
+Les empreintes des archives et le contrôle de couverture sans fit sont publiés. Deux exécutions identiques du diagnostic ; aucune réserve ouverte.
