@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **303 grammaires distinctes**, **1 826 cycles et audits** (957 horaires, 869 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **304 grammaires distinctes**, **1 827 cycles et audits** (958 horaires, 869 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : HALLMATCH](../results/experiments/20261210_s3r_exotic_hall/REPORT.md) : 55,725 % contre 55,714 % CUT, gain non établi.
 - [H+1 : LATTICESCALE](../results/experiments/20261210_s3r_exotic_latticescale/REPORT.md) : 55,621 % contre 55,714 % CUT pour la fusion.
 - [H+1 : LATTICEGATE](../results/experiments/20261210_s3r_exotic_lattice/REPORT.md) : 55,754 % contre 55,714 % CUT, gain non établi.
 - [H+1 : SIMPSON-TEMPO](../results/experiments/20261210_s3r_exotic_simpson/REPORT.md) : 55,721 % contre 55,714 % CUT, gain non établi.

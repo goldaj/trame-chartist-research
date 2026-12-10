@@ -1896,6 +1896,7 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 
 - H1-948 [PERSPECTRUM-GUARD](experiments/20261210_s3r_exotic_perguard/REPORT.md) : 55,723 % contre 55,714 % CUT ; préfixes à couverture complète.
 
+- H1-958 [HALLMATCH](experiments/20261210_s3r_exotic_hall/REPORT.md) : 55,725 % contre 55,714 % CUT, gain non établi.
 - H1-957 [LATTICESCALE](experiments/20261210_s3r_exotic_latticescale/REPORT.md) : 55,621 % contre 55,714 % CUT.
 - H1-956 [LATTICEGATE](experiments/20261210_s3r_exotic_lattice/REPORT.md) : 55,754 % contre 55,714 % CUT, gain non établi.
 - H1-955 [SIMPSON-TEMPO](experiments/20261210_s3r_exotic_simpson/REPORT.md) : 55,721 % contre 55,714 % CUT.
