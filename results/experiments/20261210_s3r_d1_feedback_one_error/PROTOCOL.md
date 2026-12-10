@@ -1,0 +1,3 @@
+# D1-985 · Rétroactions à une erreur
+
+Port jour de H1-1085. Les deux machines partent de quatre états chacune, l'étiquette du gagnant requiert qu'une seule reste possible après budget d'une erreur d'émission global. Fenêtre de 8 clôtures, 24 bougies de contexte, fin t−2j et embargo 20j ; agrégation stricte de 24 clôtures horaires UTC. Bras exact, histogrammes, durée, corps retardé, gagnant retardé à frontières fixes. TWIN et seuil gelés, 1 826 origines 2017–21 ; TRAIN 2013–16 et fenêtres alternatives 2015–16/2012–16. Deux passes, 65 536 paires synthétiques, marqueurs minuit. Même famille, aucune réserve et publication d'agrégats seuls.
