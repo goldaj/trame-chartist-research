@@ -1,0 +1,5 @@
+# GRAM · Le tournoi linéaire se comprime à une arête et aux marges
+
+Avec un poids égal à la position de chaque transition j, le bilan sortant du symbole v télescope en : effectif(v) + indicateur(v premier) − (n+1) × indicateur(v dernier). Sur le triangle, connaître les bilans et un seul flux suffit pour reconstruire les trois. Le tournoi local linéaire n’apporte donc pas trois flux indépendants au-delà des bords et de l’histogramme. Avec j², les bilans nécessitent aussi un moment positionnel des symboles intérieurs. Les mots `0020` et `0200` ont mêmes effectifs, bords et flux linéaires ; même première arête quadratique, mais leur dernière arête vaut 7 contre 5.
+
+Vérifié sur 88 569 mots et deux rejouages identiques. La collision démontre du contenu neuf, pas une frontière nouvelle ; avant un fit quadratique, vérifier si le changement fait réellement basculer le tournoi à masque comparable. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/gram_tournament_flux.js) · [Métriques](metrics.json). Aucun fit ni prix.
