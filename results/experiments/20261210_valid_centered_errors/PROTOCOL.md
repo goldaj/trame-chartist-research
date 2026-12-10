@@ -1,0 +1,2 @@
+# VALID — attribution de la baisse de D1-930
+Sans refit, séparer les 1 826 dates historiques entre clôture valide et repli pour impossibilité, selon l'état causal enregistré à t−2 jours. Comparer les décisions déjà gelées aux références TWIN et marges simples, sur les mêmes deux TRAIN. Dénominateurs de classes communs à la cohorte, résultats additifs. Ne pas utiliser cette attribution rétrospective pour sélectionner un routeur ni une règle. Réserve fermée ; deux exécutions identiques.
