@@ -1,0 +1,2 @@
+# WORLD · Cohérence horaire du triangle CHF–EUR via USD
+Sur le fichier BoC épinglé, reconstruire le croisé EUR/CHF par deux jambes contre USD et vérifier l’annulation du facteur USD/CAD commun. Comparer les signes ternaires des variations 2020–21 au même croisé lorsque le USD/CAD d’une seule jambe est celui de la publication précédente (dans les deux orientations). Compter changements, inversions et trous de calendrier. Ce sont des témoins de désynchronisation, ni un taux directement négocié ni une affirmation de disponibilité première, pas de BTC ou d’ajustement.
