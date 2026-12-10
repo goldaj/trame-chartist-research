@@ -1,0 +1,3 @@
+# WORLD · Courbures locales contre coude global
+
+Audit sans ajustement : une seule courbure à 5 ans (interpolation linéaire 2–10 ans) décrit-elle les mêmes états que deux coudes locaux, à 3 ans (2–5) et 7 ans (5–10) ? Seuil ±5 pb identique. Sur mêmes séances 2017–21 des archives XML Treasury épinglées, compter états locaux absents du global, conflits locaux et état scalaire opposé à une lecture locale unanime ; témoins EXACTS : courbe affine, parallèle et bosse symétrique aux nœuds locaux. Les données archivées ne prouvent pas toute leur disponibilité historique : audit de contenu seulement, aucun rattachement BTC, aucun fit, aucun prix/taux brut publié.
