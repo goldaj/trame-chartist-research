@@ -1999,3 +1999,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - H1-980 [MESH-CONFIRM](experiments/20261210_s3r_exotic_meshconfirm/REPORT.md) : 55,679 % contre 55,714 % CUT.
 
 - D1-892 [MESH-CONFIRM](experiments/20261210_s3r_d1_meshconfirm/REPORT.md) : 53,411 % contre 54,521 % TWIN.
+
+- H1-981 [DUAL-PARITY](experiments/20261210_s3r_exotic_dualparity/REPORT.md) : 55,650 % contre 55,714 % CUT.
