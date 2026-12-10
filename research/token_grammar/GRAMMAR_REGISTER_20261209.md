@@ -1,4 +1,4 @@
-# Registre · 281 grammaires distinctes vérifiées au sens retenu
+# Registre · 282 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -365,3 +365,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - D1-850 [CRITICALPAIR](../../results/experiments/20261210_s3r_d1_criticalpair/REPORT.md) · Ferme au premier chevauchement de deux annulations différentes donnant deux survivants possibles.
 - D1-852 [VOLUMEVETO](../../results/experiments/20261210_s3r_d1_volumeveto/REPORT.md) · Ferme quand le vote par bougies et le vote par volume restent opposés sans la bougie la plus volumineuse.
 - H1-938 [AFFINEBREAKH](../../results/experiments/20261210_s3r_exotic_affinebreak/REPORT.md) · Ferme quand un dictionnaire déterministe à deux entrées est complet mais exclut tous les décodeurs affines.
+- H1-939 [SOLOQUANT](../../results/experiments/20261210_s3r_exotic_soloquant/REPORT.md) · Ferme au retour d’un battement simultané après le même nombre non nul de renversements solo sur chaque voie.
