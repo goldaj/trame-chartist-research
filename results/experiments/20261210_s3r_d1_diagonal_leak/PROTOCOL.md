@@ -1,0 +1,2 @@
+# D1-980 · Fuite diagonale
+Porter les mêmes frontières H1-1080 sur seize jours UTC ; rangs des corps, mèches et volumes par rapport à la médiane des 24 jours antérieurs. Même témoins étanche, orthogonal, durée, histogramme et volume permuté par paires complètes à frontière propre ou fixe. Vérifier 24 clôtures horaires, la frontière UTC, fixtures et exclusion du futur. TRAIN 2013–16 et fenêtres alternatives définies, 1 826 origines MONITOR, TWIN. Deux rejeux, un CPU sous 60 s au calcul ; prix/cas privés, réserve fermée, port et non nouvel identifiant.
