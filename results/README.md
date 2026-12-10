@@ -1839,5 +1839,6 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 
 - H1-935 [MONOTONEPARADOX](experiments/20261209_s3r_exotic_monotoneparadox/REPORT.md) : les corps ne permettent aucun chemin monotone alors que les plages en permettent deux ; 55,677 % contre 55,714 % CUT.
 - H1-936 [REPAIRWITNESS](experiments/20261210_s3r_exotic_repairwitness/REPORT.md) : 55,667 % contre 55,714 % CUT ; les champs du témoin n’améliorent pas la même frontière.
+- D1-850 [CRITICALPAIR](experiments/20261210_s3r_d1_criticalpair/REPORT.md) : 54,402 % contre 54,521 % TWIN ; deux annulations incompatibles ne prédisent pas mieux.
 
 - D1-849 [CPICOMPOSITION](experiments/20261209_s3r_d1_cpicomposition/REPORT.md) : 56 éditions originales, composition dominante différente dans 78/162 paires de même titre, aucun fit.
