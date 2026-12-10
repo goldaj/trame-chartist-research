@@ -2,12 +2,13 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **363 grammaires distinctes**, **1 973 cycles et audits** (1037 horaires, 936 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **363 grammaires distinctes**, **1 974 cycles et audits** (1037 horaires, 937 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : RÉCURRENCES SANS ORIGINE](../results/experiments/20261210_s3r_exotic_recurrence_origin/REPORT.md) : 55,709 % contre 55,714 % CUT et 55,703 % au code unique.
 - [H+1 : SANS PULSATION COMMUNE](../results/experiments/20261210_s3r_exotic_nobeat/REPORT.md) : aucune coupe stricte sur 43 800 origines ; le témoin PGCD simple donne 55,752 % sans gain confirmé.
 - [H+1 : PGCD CONTRE QUATRE IMPULSIONS](../results/experiments/20261210_s3r_exotic_eventgcd/REPORT.md) : 55,752 % contre 55,714 % CUT et 55,750 % pour la quatrième impulsion sur le même masque.
 - [H+1 : RETOUR CENTRÉ ET REPLI](../results/experiments/20261210_s3r_exotic_centered/REPORT.md) : 55,720 % contre 55,714 % CUT et 55,734 % pour le retour ordinaire.
 - [H+1 : DEUX TRAVERSÉES DU MÊME PIVOT](../results/experiments/20261210_s3r_exotic_pairedpivot/REPORT.md) : 55,700 % contre 55,714 % CUT et 55,712 % avec deux pivots libres.
+- [J+1 : CYCLE DES ARÊTES IMPAIRES](../results/experiments/20261210_s3r_d1_cycleparity/REPORT.md) : 54,054 % contre 54,521 % pour TWIN, et 54,656 % pour le premier retour simple.
 - [H+1 : CYCLE DES ARÊTES IMPAIRES](../results/experiments/20261210_s3r_exotic_cycleparity/REPORT.md) : 55,680 % contre 55,714 % CUT et 55,685 % pour le cumul sans annulation sur le même masque.
 - [J+1 : MÉMOIRE DE PILE À FRONTIÈRE CONSTANTE](../results/experiments/20261210_s3r_d1_stackmemory/REPORT.md) : 54,334 % contre 54,521 % pour TWIN, et mêmes directions que l’aire totale seule.
 - [H+1 : MÉMOIRE DE PILE À FRONTIÈRE CONSTANTE](../results/experiments/20261210_s3r_exotic_stackmemory/REPORT.md) : 55,562 % contre 55,714 % CUT, et trois décisions changées face au token inchangé.
