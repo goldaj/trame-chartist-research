@@ -1845,6 +1845,7 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - H1-939 [SOLOQUANT](experiments/20261210_s3r_exotic_soloquant/REPORT.md) : 55,699 % contre 55,714 % CUT, écart non établi.
 - H1-940 [PHASECONSENSUS-GATE](experiments/20261210_s3r_exotic_phaseconsensus_gate/REPORT.md) : le précontrôle binaire ne fournit pas le témoin requis à neuf lettres ; aucun ajustement.
 - GRAM [Réduction de PHASECONSENSUS](experiments/20261210_gram_phase_state/REPORT.md) : décision de coupe exacte à cinq signes binaires après amorçage ; les plats peuvent conserver une ambiguïté au-delà de tout suffixe borné. Aucun score marché.
+- GRAM [JOINCERT](experiments/20261210_gram_joint_certificate/REPORT.md) : deux voix ambiguës, phase commune unique ; même histogramme que le témoin mais 2 064 décisions d’émission différentes, sur synthétique uniquement.
 - GRAM [PHASECONSENSUS](experiments/20261210_gram_phaseconsensus/REPORT.md) : coupe à la résolution de l’ambiguïté d’un parseur ; 4 082/4 096 suites synthétiques ferment. Pas d’essai marché.
 - VALID [Sensibilité d’AFFINEBREAKH](experiments/20261210_valid_affine_blocks/REPORT.md) : l’écart à CUT change de signe sans 2017 ; quatre intervalles incluent zéro. Audit parallèle, pas de nouveau numéro H1.
 - VALID [Décodeur Fourier d’AFFINEBREAKH](experiments/20261210_valid_affine_fourier/REPORT.md) : plus de dimensions et deux longueurs TRAIN, 55,720 % principal contre 55,726 % Ridge. Aucun gain robuste.
