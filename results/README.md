@@ -1880,3 +1880,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - WORLD [Prochain moteur IPC](experiments/20261210_world_cpi_leader/REPORT.md) : 7 transitions appariées seulement en 2021 ; arrêt avant ajustement.
 - WORLD [Calendrier IPC complété](experiments/20261210_world_cpi_complete/REPORT.md) : 60 éditions qualifiées avec délais de réédition ; 12 tests, pas de gain de perte probabiliste pour la composition passée.
 - WORLD [Texture des arrivées de blocs](experiments/20261210_world_block_texture/REPORT.md) : sur 2 999 heures, aucun gain sur le débit on-chain suivant ; aucune direction BTC lue.
+
+- H1-944 [BITGAIN](experiments/20261210_s3r_exotic_bitgain/REPORT.md) : 55,726 % contre 55,714 % CUT ; 4 194 fermetures, transfert de la même grammaire.
