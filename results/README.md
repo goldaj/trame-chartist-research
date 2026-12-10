@@ -11,6 +11,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [894 MESH-RECIPROCAL](experiments/20261210_s3r_d1_meshrecip/REPORT.md) : 54,318 % contre 54,521 % TWIN.
 - [863 PHASECANCEL](experiments/20261210_s3r_d1_phasecancel/REPORT.md) : annulation triphasée avec contraste pair/impair, 54,029 % contre 54,521 % TWIN.
 - [862 PERSPECTRUM](experiments/20261210_s3r_d1_perspectrum/REPORT.md) : ferme aux six ordres non contigus, 54,343 % contre 54,521 % TWIN.
 - [861 WICKSHIELD-OPEN](experiments/20261210_s3r_d1_wickopen/REPORT.md) : 51,612 % voisins proches et 53,249 % Ridge, sous TWIN 54,521 %.
