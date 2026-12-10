@@ -1,0 +1,3 @@
+# WORLD · Le contenu d’un CPI et son millésime ne changent pas ensemble
+
+Sur les 56 publications CPI historiques qualifiées dans le lot de base LEADER (sans compléter les rééditions), compter les mois où un nouveau communiqué conserve le même symbole composite (signe du chiffre principal + groupe dominant). Sur la grille D1 de minuit UTC, rapporter l’âge du dernier millésime admissible avec les mêmes dates de publication et marges (+90 min). Comparer vieillissement en jours (31/35) et passage de mois, ne pas remplir les quatre éditions non qualifiées. Ce sont dates de l’archive disponible et catégories, pas inférence de diffusion antérieure ou de pouvoir prédictif. Aucun label, aucun fit, aucune réserve.
