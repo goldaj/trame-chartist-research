@@ -186,6 +186,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [996 DÉPLACER CONTRE REMPLACER](experiments/20261210_s3r_d1_adjacent_swap_cost/REPORT.md) : 447 clôtures ; 54,147 % contre 54,521 % TWIN et même score pour la durée seule.
 - [995 RETOUR À L’ACCORD OR/XOR](experiments/20261210_s3r_d1_boolean_xor_healing/REPORT.md) : 122 retours ; 53,724 % contre 54,521 % TWIN et 53,885 % pour la durée seule.
 - [994 RANG OR CONTRE XOR](experiments/20261210_s3r_d1_boolean_xor_rank/REPORT.md) : 167 clôtures ; 53,826 % contre 54,521 % TWIN, identique à la durée seule.
 - [993 DONATEUR DU DERNIER TRIPLET](experiments/20261210_s3r_d1_complementary_last_word/REPORT.md) : 83 attributions à frontières fixes ; 53,715 % contre 54,521 % TWIN et 53,775 % pour la durée seule.
