@@ -2,7 +2,7 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **288 grammaires distinctes**, **1 799 cycles et audits** (943 horaires, 856 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **289 grammaires distinctes**, **1 800 cycles et audits** (943 horaires, 857 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : ROUTESHAPE](../results/experiments/20261210_s3r_exotic_routeshape/REPORT.md) : 55,576 % contre 55,714 % CUT ; ni le hasard ni le routage par les deux derniers mots ne l’améliorent.
 - [H+1 : RETURNDUST](../results/experiments/20261210_s3r_exotic_returndust/REPORT.md) : 55,724 % contre 55,714 % CUT ; le placement temporel de l’énergie n’apporte pas de gain.
 - [H+1 : JOINCERT](../results/experiments/20261210_s3r_exotic_joincert/REPORT.md) : 55,706 % contre 55,714 % CUT ; 99,41 % des émissions à trois lettres.
@@ -13,6 +13,7 @@
 - [H+1 : REPAIRWITNESS-ALIAS](../results/experiments/20261210_s3r_exotic_repairwitness_alias/REPORT.md) : simplification exacte sur 100 000 cas synthétiques et 43 800 origines ; aucun nouveau score.
 - [J+1 : CRITICALPAIR](../results/experiments/20261210_s3r_d1_criticalpair/REPORT.md) : 54,402 % contre 54,521 % TWIN ; avantage non établi.
 - [J+1 : CRITICALPAIR-ALIAS](../results/experiments/20261210_s3r_d1_criticalpair_alias/REPORT.md) : deux champs déterminés par le dernier symbole ; 729 triplets vérifiés, pas de nouveau score.
+- [J+1 : BITGAIN](../results/experiments/20261210_s3r_d1_bitgain/REPORT.md) : 55,072 % contre 54,521 % TWIN ; +0,551 point, non établi.
 - [J+1 : PHASEFLAT](../results/experiments/20261210_s3r_d1_phaseflat/REPORT.md) : 53,665 % contre 54,521 % TWIN ; le témoin strict ne change qu’une décision.
 - [J+1 : CPIMOTOR](../results/experiments/20261210_s3r_d1_cpimotor/REPORT.md) : 55,226 % contre 56,240 % TWIN sur les mêmes 725 jours.
 - [J+1 : PALIRUN](../results/experiments/20261210_s3r_d1_palirun/REPORT.md) : 53,648 % contre 54,521 % TWIN ; aucun gain.

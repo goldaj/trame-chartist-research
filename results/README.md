@@ -1867,6 +1867,7 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - VALID [Correction de PALIRUN par résidu](experiments/20261210_valid_d1_pali_residual/REPORT.md) : corriger l’erreur de TWIN ne suffit pas à battre TWIN sur 731 jours.
 - D1-855 [CPIMOTOR](experiments/20261210_s3r_d1_cpimotor/REPORT.md) : 55,226 % contre 56,240 % TWIN sur les mêmes 725 jours.
 - D1-856 [PHASEFLAT](experiments/20261210_s3r_d1_phaseflat/REPORT.md) : 53,665 % contre 54,521 % TWIN ; le témoin strict ne change qu’une décision.
+- D1-857 [BITGAIN](experiments/20261210_s3r_d1_bitgain/REPORT.md) : 55,072 % contre 54,521 % TWIN ; +0,551 point, non établi.
 - VALID [CPIMOTOR par édition](experiments/20261210_valid_cpi_edition/REPORT.md) : 23 éditions sont à cheval sur des mois ; regrouper les dates par édition ne change pas la conclusion.
 - VALID [Scénarios de confirmation à 60 %](experiments/20261210_valid_confirm_margin/REPORT.md) : dispersion indicative H+1/J+1 par taille de lot et durée des blocs, sans nouvelle prévision ni ouverture de réserve.
 - VALID [Audit multimesure](experiments/20261210_valid_multimetric/REPORT.md) : sur quatre candidats gelés, aucun avantage en perte probabiliste établi ; meilleure perte et précision de décision ne coïncident pas.
