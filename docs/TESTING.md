@@ -13,6 +13,9 @@ python tools/run_tests.py
 
 Le lanceur découvre les tests `research/test_*.py` et les suites `research/*/test_*.py`, isolées par processus ; une erreur ou un timeout fait échouer la CI. Au moment de la consolidation, 60 modules de test sont inventoriés. Les fixtures incluent des entraînements artificiels courts, les garde-fous temporels et les tests de panel. Le seul test explicitement exclu est `test_vendored_2012_daily_identity_and_complete_range` car il parcourt le CSV réel entier dont les lignes de 2026 ; les autres tests du module restent actifs. Le test de convergence D1 utilise désormais un CSV artificiel à cheval sur la frontière 2022. Le lanceur remplace le cache BTC hérité par un répertoire temporaire vide. Ne réactiver ce test d'intégration qu'avec autorisation et en respectant le gel des données.
 
+## Précontrôle local des fenêtres D1 UTC
+Avant un nouveau fit utilisant les bougies H1 ou M1 regroupées par jour, exécuter `PYTHONPATH=. python research/trame_parallel/valid_midnight_marker.py`. Ne pas substituer les ouvertures aux clôtures : un jour complet sélectionne (minuit, minuit suivant]. Le test indépendant avec marqueurs détecte le décalage d'une heure, rejette les trous et vérifie que le futur ne change pas le jour terminé. Aucune donnée marché ni tâche CI supplémentaire.
+
 ## Traçabilité
 S3.1F/G produisent désormais des rapports V2, avec SHA-256 de l'état entraîné à chaque checkpoint (F) ou état final (G), séparé de l'initialisation. Les panels rejettent les empreintes incohérentes et les V1 ; pour lire les anciennes preuves, utiliser le code historique au SHA du run, ne pas leur inventer de champs. La fonction partagée `_source_code_commit` refuse les worktrees sales pour les expériences déclarées réelles ; conserver les sorties hors du clone. Le hash de state_dict couvre paramètres et buffers, non l'optimiseur, et ne remplace pas l'archive du checkpoint.
 

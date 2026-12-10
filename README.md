@@ -2,9 +2,9 @@
 
 TRAME étudie si une représentation causale des courbes de marché (rendements, tokens, patches, structures de bougies) permet à des modèles temporels/génératifs de prévoir le sens et l'amplitude des variations de prix. Projet scientifique indépendant de tout bot de trading.
 
-**Statut au 29 novembre 2026 : recherche en pause après S3.1G.** Des modèles ont été entraînés sur BTC/USD spot Bitstamp en D1/H1/M1. Aucun avantage prédictif robuste, aucun produit Predictive v1, aucun profit ni déploiement démontré. Les résultats négatifs sont conservés. Maintenance technique autorisée ; aucune nouvelle campagne ni ouverture des jeux réservés.
+**Le 10 décembre 2026, les recherches exploratoires H+1 et J+1 ont repris, après la pause de novembre.** La réserve 2022–2026 reste fermée. Aucun avantage prédictif robuste, aucun produit Predictive v1, aucun profit ni déploiement démontré. Les résultats négatifs sont conservés ; voir [l’état scientifique](docs/STATUS.md) pour les résultats et le périmètre.
 
-**Prochain chantier scientifique à la reprise : S3-R — repartir de la représentation des courbes et explorer plusieurs familles de langages chartistes réellement distinctes.** Rejouer le cycle complet de qualification et de comparaison, avec le socle expérimental acquis ; aucune grammaire gagnante présupposée. Voir [plan de reprise S3-R](research/token_grammar/NEXT_RESEARCH_CYCLE.md).
+**Chantier scientifique : S3-R — repartir de la représentation des courbes et explorer plusieurs familles de langages chartistes réellement distinctes.** Rejouer le cycle complet de qualification et de comparaison, avec le socle expérimental acquis ; aucune grammaire gagnante présupposée. Voir [plan de reprise S3-R](research/token_grammar/NEXT_RESEARCH_CYCLE.md).
 
 ## Lire dans cet ordre
 - [État scientifique et décisions](docs/STATUS.md) — seule synthèse de référence.
