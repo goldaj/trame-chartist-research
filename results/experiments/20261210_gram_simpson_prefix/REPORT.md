@@ -1,0 +1,5 @@
+# GRAM · Une fermeture Simpson stricte demande au moins 19 observations
+
+Sur 319 770 tables positives jusqu’à 22 observations, 328 donnent le renversement strict. Le plus petit exemple demande **19 observations** : strates (1,2,2,3) et (5,2,3,1), déterminants −1 et −1 ; après agrégation, +4. Les deux mille permutations du multiensemble minimal ferment exactement en position 19, sans possibilité de fermeture stricte avant. Une fenêtre de 18 ne peut donc pas détecter cette version de la grammaire.
+
+Pour un port marché, prévoir 36 observations et distinguer l’inversion stricte, la variante sans toutes cellules, et le témoin sur strates décalées. Le port direction précédente/direction courante impose aussi que la population des transitions montantes et descendantes diffère au plus de un : vérifier qu’un témoin se réalise avec cette contrainte avant ajustement. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/gram_simpson_prefix.js) · [Métriques](metrics.json). Deux exécutions identiques, aucun prix ou fit.
