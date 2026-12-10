@@ -1,0 +1,2 @@
+# WORLD — vérifier les versions API des séances SOMA atypiques
+Comparer appel annuel de résumés gelé et requête indépendante détaillée au jour pour trois dates historiquement atypiques (retard extrême, clôture décalée et double séance). Champs : identification, date, ouverture/clôture, dernière mise à jour et total soumis/accepté. Une égalité des vues modernes n’est pas une preuve de la première publication. Conserver le garde-fou du lendemain, ne pas ajuster de modèle ni exposer les données brutes. Deux passes, cache épinglé ; rien de 2022–26.
