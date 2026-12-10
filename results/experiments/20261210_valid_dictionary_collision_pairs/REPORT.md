@@ -1,0 +1,3 @@
+# VALID · Certaines ambiguïtés nécessitent les trois mots
+
+Parmi les **440** fermetures, **244** exigent que les trois entrées soient présentes : chaque sous-paire reste décodable sans ambiguïté. Les 196 autres possèdent une paire déjà ambiguë. Exemple `00 / 001 / 00100` : la chaîne `00100` a deux lectures distinctes documentées, et aucune sous-paire ne suffit. L'inclusion de préfixe impliquant la nouvelle entrée trouve 304 frontières sur des flux qui ne ferment jamais, et précède la vraie fermeture dans 128 cas. Tester l'étiquette « trois entrées nécessaires » à durée identique, plutôt qu'une simple variante de longueur de mot. [Code et témoins](../../../research/trame_parallel/valid_dictionary_collision_pairs.js) ; deux passes concordantes, aucun marché.
