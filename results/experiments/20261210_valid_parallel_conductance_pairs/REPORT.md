@@ -1,0 +1,3 @@
+# VALID · Conductance et somme sur les mêmes origines
+
+Face à la durée seule : H+1 0 décision(s), J+1 0. Face à la première frontière arithmétique : H+1 12 changements (3 réparées / 9 créées), J+1 0 (0 / 0). Écarts maximum des probabilités par rapport à la durée : 0.03164 point H et 0.54370 point J. Égalité des décisions n'implique pas égalité des probabilités, mais ne justifie pas une nouvelle règle de direction. Les agrégats contre CUT/TWIN et les autres témoins sont joints. Deux sorties identiques sans accès à la réserve ni réajustement. [Code](../../../research/trame_parallel/valid_parallel_conductance_pairs.py).
