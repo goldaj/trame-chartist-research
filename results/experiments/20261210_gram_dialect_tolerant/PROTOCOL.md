@@ -1,0 +1,3 @@
+# GRAM · DIALECTE-TOLÉRANT
+
+Comme DIALECTE-DE-SEUIL : quatre rangs, deux labels, deux contextes. Mais trouver la première coupe où deux seuils (un par contexte) font au moins deux erreurs de moins qu’un seuil commun, et au moins une de moins que deux votes majoritaires sans amplitude, même s’il reste des erreurs locales. Exiger les deux labels vus dans chaque contexte. Témoins : sans garde contre les votes majoritaires, et version à seuils locaux parfaits. Vérifier la récurrence par calcul direct pour des mots fixés ; 8 192 mots déterministes de longueur douze, même graine et deux rejeux. Aucun prix ou fit.
