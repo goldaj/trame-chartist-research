@@ -1,0 +1,3 @@
+# VALID · BLOC-SANS-ISSUE depuis 12 vraies minutes
+
+Vérifier la récurrence sans énumérer les permutations sur le marché : depuis une position entière p dans {−1,0,1}, franchissement haut possible si p + nombre de + atteint 2, bas possible si p − nombre de − atteint −2. Survie possible si la fin du bloc reste dans le couloir (alterner les pas autant que nécessaire). Comparer exhaustivement aux permutations pour chacun des 243 états locaux. Sur 13 clôtures M1 contiguës, prendre les 12 rendements ternaires après bande ±1 pb et trois groupes consécutifs de 4. Origines habituelles t−3h et t−2d, rejet du moindre trou. Vérification des sources M1 et du contrôle UTC local ; deux rejeux, aucun prix ou cas publié ni fit.
