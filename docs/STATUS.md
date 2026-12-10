@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **390 grammaires distinctes**, **2 080 cycles et audits** (1090 horaires, 990 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **390 grammaires distinctes**, **2 081 cycles et audits** (1091 horaires, 990 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : DICTIONNAIRE SANS MOT FACTORISABLE](../results/experiments/20261210_s3r_exotic_dictionary_nonfactor/REPORT.md) : 2 254 clôtures ; 55,712 % contre 55,714 % CUT, gain non établi contre la durée seule.
 - [J+1 : DICTIONNAIRE AMBIGU](../results/experiments/20261210_s3r_d1_dictionary_collision/REPORT.md) : 348 clôtures ; 53,554 % contre 54,521 % TWIN et 54,215 % pour la durée seule.
 - [H+1 : DICTIONNAIRE AMBIGU](../results/experiments/20261210_s3r_exotic_dictionary_collision/REPORT.md) : 8 106 clôtures ; 55,700 % contre 55,714 % CUT, quasi identique à la durée seule.
 - [J+1 : CONDUCTANCE STRICTE À QUATRE RANGS](../results/experiments/20261210_s3r_d1_conductance_four_ranks/REPORT.md) : 0 conflit propre à la conductance sur 1 441 origines TRAIN et 1 826 MONITOR ; aucun fit.
