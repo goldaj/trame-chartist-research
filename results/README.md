@@ -129,6 +129,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [941 FAUX PALINDROME À LA MINUTE](experiments/20261210_s3r_d1_revmirror/REPORT.md) : 52,622 % contre 54,521 % pour TWIN, et 52,970 % pour la durée seule.
 - [940 ARBRES AU MÊME QUORUM](experiments/20261210_s3r_d1_quorumtree/REPORT.md) : 54,538 % contre 54,521 % pour TWIN, exactement les mêmes probabilités que les six témoins.
 - [939 RETOUR HORS DE L’ANCIENNE BANDE](experiments/20261210_s3r_d1_bandrebirth/REPORT.md) : 54,402 % contre 54,521 % pour TWIN, exactement le score du retour libre.
 - [938 QUORUM HÉRITÉ DU MOT PRÉCÉDENT](experiments/20261210_s3r_d1_borrowed/REPORT.md) : 54,461 % contre 54,521 % pour TWIN, et 54,698 % pour le quorum souple.
