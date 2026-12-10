@@ -1,4 +1,4 @@
-# Registre · 373 grammaires distinctes vérifiées au sens retenu
+# Registre · 374 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -485,3 +485,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - H1-1051 [DÉSACCORD DES MÉMOIRES](../../results/experiments/20261210_s3r_exotic_leak/REPORT.md) : premier désaccord de signe des accumulateurs de rétentions différentes après accord strict.
 - H1-1053 [PAIRE DE CORRECTION UNIQUE](../../results/experiments/20261210_s3r_exotic_repair/REPORT.md) : premier préfixe équilibré dont le moment résiduel correspond à une seule paire opposée.
 - H1-1055 [JONCTION DE PARETO](../../results/experiments/20261210_s3r_exotic_pareto_join/REPORT.md) : ferme quand des maxima incomparables fusionnent sans nouveau record sur aucun axe.
+- H1-1056 [PARITÉ DES LECTURES](../../results/experiments/20261210_s3r_exotic_parseparity/REPORT.md) : ferme sur parité changeante entre deux multiplicités ambiguës de sous-tokenisations du préfixe.
