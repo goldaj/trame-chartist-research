@@ -1,0 +1,3 @@
+# GRAM · Rétroactions à un bit d'erreur
+
+**65 536 paires** de longueur huit, deux méthodes (coût incrémental, distance aux trajectoires), deux passes identiques. 43680 fermetures exactes contre 55264 avec une erreur tolérée. 18016 fermetures n'existaient pas en exact et 9952 choisissent le gagnant opposé. Parmi celles qui gardent le gagnant, 27296 retardées et 0 avancées ; 6432 fermetures exactes disparaissent. Donc la règle n'est pas réductible à attendre plus longtemps. [Code](../../../research/trame_parallel/gram_hidden_feedback_one_error.js), témoins dans les agrégats. Variante de la même famille, pas de nouveau décompte et aucun ajustement sur marché.
