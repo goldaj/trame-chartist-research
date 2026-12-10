@@ -1,0 +1,2 @@
+# WORLD — captures FINRA : aiguiller l’audit vintage sans interpoler
+Limiter le pilote à six dates 2019–2021 autour de chocs macro, de la FAQ de déclaration et du commentaire d’époque. Interroger l’index public Wayback (métadonnées uniquement), garder seulement la date effective d’une capture pré-2022 et son URL. Ne pas traiter une date demandée comme date de capture, ni absence d’index ou erreur HTTP comme preuve d’absence d’archive. Aucun montant ni prix demandé. Deux sorties sur le même cache, aucun fit, aucun accès à la réserve.
