@@ -1124,6 +1124,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [Six grammaires refaites en ratios](experiments/20261205_s3r_ratios/REPORT.md) : 576 modèles, mêmes observations Bitcoin et comparaison appariée au rejeu précédent. [Protocole, encodeurs et outils](../research/s3r_ratios/README.md). Aucun test confirmatoire.
 
 ## Grammaires exotiques · 6 décembre 2026
+- [1086 JEU NORMAL VERSUS MISÈRE](experiments/20261210_s3r_exotic_normal_misere/REPORT.md) : 4 739 clôtures ; 55,676 % contre 55,714 % CUT et 55,691 % pour la durée seule.
 - [1085 RÉTROACTIONS À UNE ERREUR](experiments/20261210_s3r_exotic_feedback_one_error/REPORT.md) : 36 569 clôtures ; 55,720 % contre 55,714 % CUT et 55,736 % avec la durée seule.
 - [1084 RÉTROACTIONS CACHÉES](experiments/20261210_s3r_exotic_hidden_feedback/REPORT.md) : 28 902 clôtures ; 55,690 % contre 55,714 % CUT et 55,696 % durée seule.
 - [01 DR8 et contrôles](experiments/20261206_s3r_exotic_dr8/REPORT.md), [02 ORBIT](experiments/20261206_s3r_exotic_orbit/REPORT.md), [03 PERSIST-AGE](experiments/20261206_s3r_exotic_persist/REPORT.md). Cohorte horaire causale commune, 17 520 cas MONITOR exploratoires ; meilleur point descriptif 54,28 %. Aucun test indépendant, aucun jeu réservé ouvert. [Protocole général](../research/s3r_exotic/PROTOCOL_01_DR8.md).
