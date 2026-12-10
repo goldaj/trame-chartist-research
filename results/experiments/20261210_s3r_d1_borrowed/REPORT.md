@@ -1,0 +1,5 @@
+# D1-938 · QUORUM HÉRITÉ DU MOT PRÉCÉDENT
+
+Sur 1 826 dates, 517 fermetures héritées, contre 481 et 751 en orientation fixe, 715 en inversion et 1 826 au quorum souple. Apprentissage long : **54,461 %**, contre **54,521 %** pour TWIN, **54,351 %** pour le quorum souple au même masque et **54,308 %** pour la durée. Mais le quorum souple sur tout le support atteint **54,698 %** sans confirmation. Le candidat perd −0,059 point face à TWIN avec 94 décisions différentes ; IC apparié mensuel 95 % [−0,990 ; +0,897] point. Avec l'apprentissage court, candidat et témoin apparié donnent 54,029 % ; l'inversion monte à 54,707 %, ce qui ne valide pas le choix du routeur. Le port conserve la même famille.
+
+[Préenregistrement](https://github.com/goldaj/trame-chartist-research/commit/f07df7969f0f312f5de310984c0f8f7e5fd34ea1), contrôle UTC sur trois dates et double rejeu à l’identique. Rejouer : `PYTHONPATH=. OPENBLAS_NUM_THREADS=1 python research/token_grammar/borrowed_d1_938.py /tmp/trame-d938`. Aucun prix ou cas publié, aucune réserve.
