@@ -2,12 +2,13 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **372 grammaires distinctes**, **2 006 cycles et audits** (1053 horaires, 953 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **372 grammaires distinctes**, **2 007 cycles et audits** (1054 horaires, 953 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : RÉCURRENCES SANS ORIGINE](../results/experiments/20261210_s3r_exotic_recurrence_origin/REPORT.md) : 55,709 % contre 55,714 % CUT et 55,703 % au code unique.
 - [H+1 : SANS PULSATION COMMUNE](../results/experiments/20261210_s3r_exotic_nobeat/REPORT.md) : aucune coupe stricte sur 43 800 origines ; le témoin PGCD simple donne 55,752 % sans gain confirmé.
 - [H+1 : PGCD CONTRE QUATRE IMPULSIONS](../results/experiments/20261210_s3r_exotic_eventgcd/REPORT.md) : 55,752 % contre 55,714 % CUT et 55,750 % pour la quatrième impulsion sur le même masque.
 - [H+1 : RETOUR CENTRÉ ET REPLI](../results/experiments/20261210_s3r_exotic_centered/REPORT.md) : 55,720 % contre 55,714 % CUT et 55,734 % pour le retour ordinaire.
 - [H+1 : DEUX TRAVERSÉES DU MÊME PIVOT](../results/experiments/20261210_s3r_exotic_pairedpivot/REPORT.md) : 55,700 % contre 55,714 % CUT et 55,712 % avec deux pivots libres.
+- [H+1 : MILIEU DE LA PAIRE UNIQUE](../results/experiments/20261210_s3r_exotic_repairmid/REPORT.md) : 55,681 %, même score sans milieu à l’arrondi, sous CUT.
 - [J+1 : PAIRE DE CORRECTION UNIQUE](../results/experiments/20261210_s3r_d1_repair/REPORT.md) : 54,258 % contre 54,521 % TWIN, pas de gain confirmé.
 - [H+1 : PAIRE DE CORRECTION UNIQUE](../results/experiments/20261210_s3r_exotic_repair/REPORT.md) : 55,681 % contre 55,714 % CUT.
 - [J+1 : ABLATION DU MODULE RAPIDE](../results/experiments/20261210_s3r_d1_leakabl/REPORT.md) : 52,810 % contre 54,521 % TWIN, même découpage.
