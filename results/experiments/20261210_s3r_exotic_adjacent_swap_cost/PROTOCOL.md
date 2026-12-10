@@ -1,0 +1,3 @@
+# H1-1096 · Le déplacement devient plus coûteux que le remplacement
+
+Volume et corps signé binarisés par médiane de 24 bougies antérieures. Fenêtre de 12 positions ; attendre le premier retour non trivial à des populations égales avec coût absolu d'échanges adjacents supérieur aux remplacements. Enregistrer leur excès normalisé. Témoins durée, histogrammes, décalage d'une voie, premier retour d'effectifs sans comparer les coûts, remplacement du coût de déplacement absolu par moment signé absolu et moment signé à frontières fixes. Vérifier 262 144 paires synthétiques, mêmes 43 800 origines, CUT/seuil figés, fin t−3 h, embargo 20 h, TRAIN 2013–16 et fenêtres alternatives. Deux replays, réserve fermée, agrégats seuls.
