@@ -1,0 +1,3 @@
+# GRAM · PREMIER-PASSAGE-CROISÉ
+
+Deux bougies synthétiques de deux actifs de même cotation. Chaque bougie peut être parcourue O-H-L-C ou O-L-H-C, sur quatre rangs de temps synchronisés dans cette fixture. Le ratio, normalisé par la première ouverture relative, franchit éventuellement 4/5 ou 5/4. Comparer les quatre ordres du premier passage. Dans six bougies, fermer quand un premier passage signé qui était déterminé à la bougie précédente devient possible par les deux côtés selon l’ordre. Le témoin fixe un ordre haut puis bas sur les deux actifs. Aucun horaire réel, aucune interprétation hors de ces chemins ni ajustement.
