@@ -1,0 +1,2 @@
+# D1-974 · Quatre phrases sans arbre
+Porter les mêmes coupes et témoins H1-1074 sur les journées UTC : 4 phrases de k=2,3,4 rangs chacune, violation ponctuée au minimum unique des trois poids d'appariement 2+2. Durée, histogramme, deux séparations, déphasage à masque égal et à fermeture propre. Vérifier 24 clôtures horaires par jour, le précontrôle minuit, l’exclusion du futur. TRAIN 2013–16 principal, 2015–16/2012–16 secondaires, toutes les 1 826 origines, TWIN. Deux rejeux, un CPU, maximum 60 s au calcul ; prix/cas privés, réserve fermée, port et non nouvel identifiant.
