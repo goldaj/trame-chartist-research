@@ -1810,6 +1810,7 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-841 [AFFINEBREAK](experiments/20261209_s3r_d1_affinebreak/REPORT.md) : première exception à une règle locale unique ; 989 fermetures à la minute et 53,207 % contre TWIN 54,521 %.
 
 - H1-928 [WORLDHOUR](experiments/20261209_s3r_exotic_worldhour/REPORT.md) : token entier 143/6 599 contre 42/6 599, aucune des 17 annonces macro ; direction non lue.
+- WORLD [Attribution des erreurs du token complet](experiments/20261210_world_failure_budget/REPORT.md) : corriger fictivement toute la macro laisse inchangés 143 mots horaires exacts et 6 quotidiens ; erreurs de marché simultanées.
 
 - D1-842 [EDITIONTREE](experiments/20261209_s3r_d1_editiontree/REPORT.md) : arbres pondérés par annonces 49,803 % contre TWIN 56,348 % sur 261 jours ; mêmes décisions sans chiffres macro.
 
