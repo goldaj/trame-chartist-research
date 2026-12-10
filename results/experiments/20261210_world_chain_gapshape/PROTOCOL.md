@@ -1,0 +1,3 @@
+# WORLD · Texture temporelle derrière le compte de blocs
+
+Reprendre la bande BTC observée en 2020, six successeurs et marge d’une heure. Sur chaque heure UTC, compter les confirmations et le plus long silence dans l’heure, avec les deux bords. Trois classes fixées à <15 min, 15–<30, ≥30. Comparer à l’âge depuis la dernière confirmation de l’heure et compter la perte minimale en reconstruisant la classe du silence depuis le nombre exact. Écarter à titre d’audit ±24 h autour des discontinuités de la bande (filtre rétrospectif, pas un signal live). Troncature future vérifiée, deux rejeux, aucun prix, aucun fit ni réserve.
