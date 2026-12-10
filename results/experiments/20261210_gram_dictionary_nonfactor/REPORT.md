@@ -1,0 +1,3 @@
+# GRAM · Deux phrases ambiguës sans mot décomposable
+
+La condition conjointe conserve une fermeture pour **174 sur 440** flux initialement ambigus ; 6 ferment plus tard que dans le premier pilote. Témoin `00 / 001 / 100` : la chaîne `00100` a deux lectures de longueur au moins deux mots, mais aucun mot complet n'est décomposable dans les autres et toutes les paires restent décodables. Deux replays exacts de 2 048 flux. Le candidat sépare bien une ambiguïté de composition d'un simple mot ajouté en doublon. Même famille, aucun marché ; [code](../../../research/trame_parallel/gram_dictionary_nonfactor.js).
