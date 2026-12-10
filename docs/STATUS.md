@@ -2,7 +2,7 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **310 grammaires distinctes**, **1 841 cycles et audits** (965 horaires, 876 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **310 grammaires distinctes**, **1 842 cycles et audits** (965 horaires, 877 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : DUEL-REGRET](../results/experiments/20261210_s3r_exotic_duelregret/REPORT.md) : 55,720 % contre 55,714 % CUT, gain non établi.
 - [H+1 : MEDIANT-TREE](../results/experiments/20261210_s3r_exotic_medianttree/REPORT.md) : les arbres ne valident pas la frontière ; primaire 55,664 % contre 55,714 % CUT.
 - [H+1 : MEDIANT-SANDWICH](../results/experiments/20261210_s3r_exotic_mediantsand/REPORT.md) : 55,691 % contre 55,714 % CUT.
@@ -35,6 +35,7 @@
 - [H+1 : REPAIRWITNESS-ALIAS](../results/experiments/20261210_s3r_exotic_repairwitness_alias/REPORT.md) : simplification exacte sur 100 000 cas synthétiques et 43 800 origines ; aucun nouveau score.
 - [J+1 : CRITICALPAIR](../results/experiments/20261210_s3r_d1_criticalpair/REPORT.md) : 54,402 % contre 54,521 % TWIN ; avantage non établi.
 - [J+1 : CRITICALPAIR-ALIAS](../results/experiments/20261210_s3r_d1_criticalpair_alias/REPORT.md) : deux champs déterminés par le dernier symbole ; 729 triplets vérifiés, pas de nouveau score.
+- [J+1 : DUEL-REGRET](../results/experiments/20261210_s3r_d1_duelregret/REPORT.md) : 53,826 % contre 54,521 % TWIN.
 - [J+1 : COUPON-MINUTE](../results/experiments/20261210_s3r_d1_couponminute/REPORT.md) : 52,088 % en fusion minute ; amplitude minute seule 53,597 %, sous TWIN.
 - [J+1 : COUPON-CLOSURE](../results/experiments/20261210_s3r_d1_couponclosure/REPORT.md) : 53,122 % contre 54,521 % TWIN.
 - [J+1 : PARETO-RELAY](../results/experiments/20261210_s3r_d1_paretorelay/REPORT.md) : 53,809 % contre 54,521 % TWIN, pas de gain établi.

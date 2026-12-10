@@ -1939,3 +1939,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-875 [COUPON-CLOSURE](experiments/20261210_s3r_d1_couponclosure/REPORT.md) : 53,122 % contre 54,521 % TWIN.
 
 - D1-876 [COUPON-MINUTE](experiments/20261210_s3r_d1_couponminute/REPORT.md) : 52,088 % en fusion minute, contre 54,521 % TWIN.
+
+- D1-877 [DUEL-REGRET](experiments/20261210_s3r_d1_duelregret/REPORT.md) : 53,826 % contre 54,521 % TWIN.

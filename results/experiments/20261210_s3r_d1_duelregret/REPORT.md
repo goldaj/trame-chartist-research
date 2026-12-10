@@ -1,0 +1,4 @@
+# D1-877 · Le changement de leader ne se transfère pas en gain quotidien
+DUEL-REGRET trouve au moins un changement de leader sur **1 331 des 1 826 jours**, mais atteint **53,826 %** contre **54,521 % TWIN**, avec 140 décisions modifiées. L’écart de −0,695 point reste incertain (IC mensuel [−2,108 ; +0,752]). Le témoin sans frontière donne **54,105 %** ; repartir à zéro tous les quarts de jour donne **54,080 %**, et ne pas pondérer les duels donne **53,156 %**. Aucune variante ne bat le repère.
+
+Même mécanisme que H1-965, pas de nouveau décompte de grammaire. Précontrôle UTC passé. Une conversion de types a été publiée avant le premier fit ; les sorties des deux rejouages concordent. Réserve fermée. Rejouer : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=. timeout 60 python research/token_grammar/duelregretdaily_d1_877.py /tmp/duelregretdaily877`.
