@@ -1,0 +1,5 @@
+# WORLD · Le RSS officiel porte des heures, mais n'est pas une archive
+
+Le [répertoire TreasuryDirect](https://treasurydirect.gov/rss/) expose un flux de résultats distinct des annonces. Requête publique en lecture, limite 2 Mo et 10 s, type RSS demandé ; réponse HTTP 200 sur l'hôte `www` (406 au premier essai sans `www`). Les **15 entrées** visibles au relevé du 10 décembre 2026 ont toutes un `pubDate` interprétable ; elles sont toutes de **2026**, aucune de 2017–21. Aucune valeur financière de cette période récupérée ou utilisée. Seules les métadonnées agrégées sont sauvegardées. [Code reproductible](../../../research/trame_parallel/world_auction_public_rss_probe.py) ; la fenêtre retournée aujourd'hui peut varier.
+
+Un futur instant RSS est un candidat d'horloge publique, sans équivalence démontrée avec la livraison FRIT. Ce succès technique ne donne pas les horodatages historiques requis pour le backtest. Chercher des captures historiques brutes ou un historique officiel ; ne pas déduire une heure de la page actuelle, ni lancer de fit.
