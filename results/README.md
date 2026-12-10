@@ -1,6 +1,7 @@
 # Analyses et preuves expérimentales
 
 ## Grammaires indépendantes et frontières de motifs
+- [H1-1059 PARTITIONS ANTIPODALES](experiments/20261210_s3r_exotic_antipodal/REPORT.md) : 55,686 % contre 55,714 % CUT et 55,686 % à masque égal.
 - [H1-1058 UNE EXCEPTION LOCALE](experiments/20261210_s3r_exotic_medianexcept_v2/REPORT.md) : 55,584 % contre 55,714 % CUT malgré une couverture multipliée par 9,7.
 - [H1-1057 UNANIMITÉ LOCALE OPPOSÉE](experiments/20261210_s3r_exotic_medianminor/REPORT.md) : 55,650 % contre 55,714 % CUT et même score à masque apparié.
 - [H1-1056 PARITÉ DES LECTURES](experiments/20261210_s3r_exotic_parseparity/REPORT.md) : 55,659 % contre 55,714 % CUT et 55,660 % sur le masque apparié.
