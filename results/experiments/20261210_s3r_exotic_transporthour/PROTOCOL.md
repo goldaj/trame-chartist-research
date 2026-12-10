@@ -1,0 +1,2 @@
+# H1-1049 — double transport à l’horloge horaire
+Contrôle d’échelle du H1-1048 : même nombre de 24 symboles mais bougies d’une heure à t−3 h, sans toucher à la cible H+1. Tous les témoins inchangés : retour masse, retour aire, masse au masque du candidat, durée, statistiques communes. TRAIN 2013–16 et 2015–16, extension secondaire 2012–16, embargo 20h ; mêmes 43 800 origines, score CUT, bloc mensuel, deux passes exactes. Comparer couverture et score à la version minute déjà publiée. Même grammaire, pas de nouveau compteur. Réserve fermée.
