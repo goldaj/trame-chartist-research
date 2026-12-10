@@ -93,6 +93,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [926 CORDE RÉSISTANTE](experiments/20261210_s3r_d1_chordrobust/REPORT.md) : 53,944 % contre 54,521 % pour TWIN ; le témoin apparié ne confirme pas son petit excédent.
 - [925 RARETÉ PAR ÉPISODES](experiments/20261210_s3r_d1_episodic/REPORT.md) : 53,613 % contre 54,521 % pour TWIN, aucun gain robuste.
 - [924 PIVOTS DE VISIBILITÉ DISJOINTS](experiments/20261210_s3r_d1_dualvis/REPORT.md) : 53,715 % contre 54,521 % pour TWIN, et 54,165 % pour la durée seule.
 - [923 TRADUCTION À DEUX DIALECTES](experiments/20261210_s3r_d1_translate/REPORT.md) : 53,385 % contre 54,521 % pour TWIN, même score que le conflit global sur le masque apparié.
