@@ -2,7 +2,7 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **301 grammaires distinctes**, **1 818 cycles et audits** (953 horaires, 865 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **301 grammaires distinctes**, **1 819 cycles et audits** (953 horaires, 866 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : BRAIDSQUARE](../results/experiments/20261210_s3r_exotic_braidsquare/REPORT.md) : 55,691 % contre 55,714 % CUT, gain non établi.
 - [H+1 : RANKVETO](../results/experiments/20261210_s3r_exotic_rankveto/REPORT.md) : 55,716 % contre 55,714 % CUT, gain non établi.
 - [H+1 : RANKVOTE](../results/experiments/20261210_s3r_exotic_rankvote/REPORT.md) : 55,703 % contre 55,714 % CUT, gain non établi.
@@ -23,6 +23,7 @@
 - [H+1 : REPAIRWITNESS-ALIAS](../results/experiments/20261210_s3r_exotic_repairwitness_alias/REPORT.md) : simplification exacte sur 100 000 cas synthétiques et 43 800 origines ; aucun nouveau score.
 - [J+1 : CRITICALPAIR](../results/experiments/20261210_s3r_d1_criticalpair/REPORT.md) : 54,402 % contre 54,521 % TWIN ; avantage non établi.
 - [J+1 : CRITICALPAIR-ALIAS](../results/experiments/20261210_s3r_d1_criticalpair_alias/REPORT.md) : deux champs déterminés par le dernier symbole ; 729 triplets vérifiés, pas de nouveau score.
+- [J+1 : TWOPARSE-OPEN](../results/experiments/20261210_s3r_d1_twoparseopen/REPORT.md) : 53,979 % contre 54,521 % TWIN.
 - [J+1 : TWOPARSE](../results/experiments/20261210_s3r_d1_twoparse/REPORT.md) : deux fermetures, aucun changement de décision.
 - [J+1 : RANKTEAR](../results/experiments/20261210_s3r_d1_ranktear/REPORT.md) : 52,241 % contre 54,521 % TWIN.
 - [J+1 : PHASECANCEL](../results/experiments/20261210_s3r_d1_phasecancel/REPORT.md) : 54,029 % contre 54,521 % TWIN ; 155 fermetures.

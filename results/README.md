@@ -1905,3 +1905,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-864 [RANKTEAR](experiments/20261210_s3r_d1_ranktear/REPORT.md) : 52,241 % contre 54,521 % TWIN.
 
 - D1-865 [TWOPARSE](experiments/20261210_s3r_d1_twoparse/REPORT.md) : deux fermetures et aucun changement de décision.
+
+- D1-866 [TWOPARSE-OPEN](experiments/20261210_s3r_d1_twoparseopen/REPORT.md) : 53,979 % contre 54,521 % TWIN.
