@@ -1,0 +1,5 @@
+# WORLD · Le premier millésime inverse le signe du crédit de marge en 2014Q1
+
+Sur six éditions L.224 consécutives, Q4 2013 à Q1 2015, les deux derniers trimestres sont transcrits dans chaque édition pour calculer la variation sans mélanger les millésimes. Un signal calculé sur l’édition de [juin 2014](https://www.federalreserve.gov/releases/z1/20140605/accessible/l224.htm) aurait vu **+3,69 %** au T1 2014. La révision visible en [septembre](https://www.federalreserve.gov/releases/z1/20140918/z1.pdf#page=124) donne **−5,48 %** pour le même trimestre ; le niveau a baissé de 8,84 % entre les deux éditions. En septembre, la croissance désormais observable du T2 est +17,34 %, comparée au T1 révisé. Une série reconstruite aujourd’hui change donc réellement la décision qu’aurait pu prendre un filtre de signe en juin.
+
+[Transcriptions et variations](evidence.json) · [Raccord documentaire](../20261210_world_z1_security_credit_bridge/REPORT.md). La disponibilité conservatrice reste le minuit new-yorkais postérieur à la date des parutions. Six éditions ne permettent pas une conclusion prédictive ; aucun ajustement sur BTC, aucune réserve ouverte.
