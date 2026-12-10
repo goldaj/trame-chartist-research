@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : CHAÎNES À TROIS RANGS](./experiments/20261210_s3r_exotic_shared_chains_3/REPORT.md) : 37 890 clôtures ; 55,641 % contre 55,714 % CUT.
+
 - [H+1 : CHAÎNES COMMUNES](./experiments/20261210_s3r_exotic_shared_chains/REPORT.md) : 34 840 clôtures ; 55,695 % contre 55,714 % CUT.
 
 - [H+1 : CONTRATS À DEUX VOIES](./experiments/20261210_s3r_exotic_parity_tracks/REPORT.md) : 55,646 % contre 55,714 % CUT ; frontières inchangées.
