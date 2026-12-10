@@ -1,0 +1,5 @@
+# GRAM · Le tournoi adjacent ne peut pas être strict et transitif
+
+Sur 265 719 mots, 3 036 disposent d’un préfixe avec cycle global et 129 348 avec cycle adjacent, mais zéro ferme sur notre combinaison. Les flux orientés nets d’adjacence sur les arêtes 0→1, 1→2, 2→0 diffèrent deux à deux d’au plus une unité : chaque différence est le bilan des entrées/sorties à l’un des trois symboles, et seules les deux extrémités du chemin peuvent déséquilibrer ce bilan. Si les trois flux sont strictement non nuls, ils ne peuvent donc avoir des signes opposés. Le tournoi adjacent est alors toujours cyclique. Le prédicat strict et transitif est impossible, même sur mots plus longs.
+
+Le cycle global n’est pas nul. Pour ne pas réutiliser un témoin impossible, comparer plutôt un cycle global à des votes locaux qui donnent un poids distinct aux dernières transitions (ou à l’ordre des dernières visites), en contrôle séparé de la durée. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/gram_pair_tournament.js) · [Métriques](metrics.json). Deux exécutions identiques, aucun prix ou fit.
