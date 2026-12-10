@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : FUITE DIAGONALE](./experiments/20261210_s3r_exotic_diagonal_leak/REPORT.md) : 14 252 clôtures ; 55,673 % contre 55,714 % CUT.
+
 - [H+1 : CHAÎNES À TROIS RANGS](./experiments/20261210_s3r_exotic_shared_chains_3/REPORT.md) : 37 890 clôtures ; 55,641 % contre 55,714 % CUT.
 
 - [H+1 : CHAÎNES COMMUNES](./experiments/20261210_s3r_exotic_shared_chains/REPORT.md) : 34 840 clôtures ; 55,695 % contre 55,714 % CUT.
