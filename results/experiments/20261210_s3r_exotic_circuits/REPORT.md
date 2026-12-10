@@ -1,0 +1,5 @@
+# H1-1033 — circuits réciproques disjoints
+
+Sur **43 800 origines**, 27 282 clôturent avec deux échanges couvrant les quatre états, 42 167 avec deux échanges libres et 43 750 avec un seul. Le candidat obtient **55,668 %** contre **55,714 %** CUT, et **55,673 %** pour les échanges libres sur le même masque. IC mensuel de l'écart à CUT **[−0,124 ; +0,032] point**. En TRAIN court il fait 55,642 %, toujours sous le témoin apparié (55,648 %) et sous le seuil. Aucun avantage de l'appariement disjoint.
+
+Le nouvel état représente le signe du corps et celui du changement de volume, pas le niveau de volume. Le volume nul ou manquant rejette la fenêtre ; seuls les signes nuls franchissent la chaîne sans émettre d'état. [Protocole avant fit](https://github.com/goldaj/trame-chartist-research/commit/a8615f1b50931be790faeaad872ece5b3047873e) ; deux calculs identiques, aucune réserve. Reproduction : `PYTHONPATH=. OPENBLAS_NUM_THREADS=1 python research/token_grammar/circuits_h1_1033.py /tmp/trame-h1033`.
