@@ -1,0 +1,3 @@
+# H1-1008 · Médianes non commutatives
+
+Sur 43 800 origines, **55,697 %** contre **55,714 %** CUT (−0,017 point ; IC mensuel apparié [−0,108 ; +0,071] point). Avec 1 344 fermetures (3,1 %), le support est supérieur au taux observé dans l’alphabet synthétique uniforme ; 753 et 252 fermetures dans les deux entraînements. Le simple désaccord concerne 5 956 origines et donne 55,704 % ; la divergence à la médiane directe, 17 732 et 55,716 %, soit +0,002 point non concluant. L’alias des quatre motifs est vérifié sur les 2 187 mots courts et n’est pas compté deux fois. Deux rejeux, aucun prix ni sortie par cas, réserve fermée. Rejouer : `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/token_grammar/mednon_h1_1008.py /tmp/trame-h1008`.

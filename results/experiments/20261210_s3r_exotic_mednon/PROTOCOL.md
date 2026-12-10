@@ -1,0 +1,2 @@
+# H1-1008 · MÉDIANES NON COMMUTATIVES
+Avant fit : neuf corps horaires, neutralité |corps| ≤10 pb. Première opposition stricte des chaînes causales 3→5 et 5→3 aux positions 7–9 ; témoins simple désaccord, divergence à la médiane directe, durée seule et marginales. Compter la couverture, reproduire l'alias exact ; si moins de 40 exemples TRAIN, ne pas ajuster le bras concerné et indiquer son repli. Tous les cas CUT et deux fenêtres TRAIN usuelles, intervalle par mois, deux rejeux, réserve fermée.

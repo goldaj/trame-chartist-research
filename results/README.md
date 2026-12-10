@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [MÉDIANES NON COMMUTATIVES](experiments/20261210_s3r_exotic_mednon/REPORT.md) : 55,697 % contre 55,714 % CUT ; 1 344 oppositions strictes.
+
 - [COIN-MASSE FACTORIEL](experiments/20261210_s3r_exotic_hiddenmass_swap/REPORT.md) : les deux croisements donnent 55,704 % et 55,707 % ; aucune composante ne bat CUT.
 
 - [COIN-MASSE](experiments/20261210_s3r_exotic_hiddenmass/REPORT.md) : 55,709 % contre 55,714 % CUT ; +0,011 point face au point inédit sur mêmes fenêtres.
