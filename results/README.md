@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [MOT-REPARTI](experiments/20261210_s3r_exotic_reparse/REPORT.md) : 55,647 % contre 55,714 % CUT.
+
 - [CERCLE-MAJORITÉ](experiments/20261210_s3r_exotic_circlemajor/REPORT.md) : 55,678 % contre 55,714 % CUT sur TRAIN long.
 
 - [CERCLE-PIVOT](experiments/20261210_s3r_exotic_circlepivot/REPORT.md) : 55,633 % contre 55,714 % CUT.

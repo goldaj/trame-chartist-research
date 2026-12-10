@@ -1,4 +1,4 @@
-# Registre · 328 grammaires distinctes vérifiées au sens retenu
+# Registre · 329 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -438,3 +438,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - H1-986 [APPARIEMENT-UNIVOQUE](../../results/experiments/20261210_s3r_exotic_deadlineunique/REPORT.md) : fermeture au premier appariement sans cycle alternant, distincte du premier préfixe simplement appariable.
 - H1-987 [CERCLE-PIVOT](../../results/experiments/20261210_s3r_exotic_circlepivot/REPORT.md) : fermeture au premier retour de trois supports du cercle minimal vers un diamètre admissible sur un chemin cumulé prix–volume.
 - H1-988 [CERCLE-MAJORITÉ](../../results/experiments/20261210_s3r_exotic_circlemajor/REPORT.md) : fermeture au premier pivot du cercle minimal partagé au même préfixe par au moins deux métriques ; distinct d’un pivot seul ou de l’existence de votes non simultanés.
+- H1-989 [MOT-REPARTI](../../results/experiments/20261210_s3r_exotic_reparse/REPORT.md) : premier préfixe où une segmentation globale bat la lecture du plus long motif dans un lexique clairsemé fixé par le fragment antérieur.
