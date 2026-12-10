@@ -1,0 +1,2 @@
+# VALID — le terme de géométrie modifie-t-il vraiment le décodeur ?
+Les deux conditions de fermeture rendent somme et aire signée nulles, il ne reste que durée et aire absolue dans le bloc différentiel. Comparer les têtes gelées avec et sans cette aire absolue sur H1-1048 et D1-948 (même durée et cohorte). Mesurer probabilités non identiques, écart absolu, décisions différentes et précision équilibrée ; trois TRAIN préexistants, aucun nouveau fit. Deux sorties, empreintes, contrôles UTC, aucune réserve.
