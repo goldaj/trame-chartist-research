@@ -1,0 +1,5 @@
+# VALID · Le désaccord de conductance implique un désaccord arithmétique
+
+Avec le rang 3 comme niveau de base, les gains de conductance (6/R) sont 4 et 1 pour les rangs 1 et 2 ; ceux de (-R) sont 2 et 1. S'il n'y a pas un seul côté avec une résistance 1, le meilleur chemin ne peut pas être contredit strictement pour ce schéma ternaire. Si A est seul à posséder un 1, B domine en conductance exactement lorsque son nombre de 2 dépasse (4 n_{A,1}+n_{A,2}), ce qui implique déjà qu'il domine en somme arithmétique. Le premier désaccord exige donc au moins cinq positions.
+
+**3 188 646 préfixes** contrôlés : 200 fermetures de conductance, 11426 arithmétiques au **même** état d'accord préalable. 11226 exclusivement arithmétiques et 160 plus précoces alors que les deux ferment. Avec un autre état d'accord, la relation entre premiers instants n'est pas affirmée. Le test distingue un seuil d'agrégation plus raide, pas un signal sous-jacent indépendant. [Code](../../../research/trame_parallel/valid_parallel_conductance_counts.js); deux sorties identiques, aucun marché.
