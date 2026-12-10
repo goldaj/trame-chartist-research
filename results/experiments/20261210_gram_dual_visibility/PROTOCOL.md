@@ -1,0 +1,3 @@
+# GRAM · Deux visibilités sans pivot commun
+
+Avant calcul : chemins cumulés sur huit lettres ternaires. Dans le graphe orienté du temps, une corde est visible du haut si tous les points intermédiaires sont strictement sous elle, du bas dans le cas inverse. Les pas adjacents sont toujours admis. Marquer chaque sommet traversé par tous les trajets de longueur minimale de gauche à droite, séparément par graphe. Première coupe avec deux ensembles de pivots non vides et disjoints ; comparer à deux ensembles non vides sans condition, et à la même règle qui autorise la colinéarité. Vérifier inversion, translation de pente et suffixes. Fixture seulement.

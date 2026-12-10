@@ -1,0 +1,5 @@
+# GRAM · Deux visibilités sans pivot commun
+
+Pour chaque préfixe, un pivot est un point intérieur emprunté par **tous** les plus courts trajets permis. Quand le trajet « vu d’en haut » et celui « vu d’en bas » imposent chacun des pivots, on attend qu’aucun de ceux-ci ne soit commun. Sur 6 561 mots, **6 372** ferment ainsi. Le témoin sans condition de disjonction ferme 6 543 fois : la condition en conserve 4 356 à la même longueur, en retarde **2 016** et en supprime 171. Un mot affine ne ferme pas la règle principale, même si les deux graphes stricts y ont des pivots.
+
+Autoriser la colinéarité donne 6 238 fermetures : 134 suppressions et 1 450 retards par rapport au strict, aucune avance ni coupe isolée sur cet univers. Les transformations affines de pente, l’inversion et tous les suffixes passent. Deux calculs identiques. Ce mécanisme porte sur les sommets nécessaires, non sur la densité de liens du graphe LANTERN ; une mesure sur les prix et les témoins de durée reste à faire. Aucun marché ici. Rejouer : `node research/trame_parallel/gram_dual_visibility.js`.
