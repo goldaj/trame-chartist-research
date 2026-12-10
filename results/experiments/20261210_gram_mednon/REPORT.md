@@ -1,0 +1,3 @@
+# GRAM · Médianes non commutatives
+
+Les médianes causales 3→5 et 5→3 s’opposent strictement sur **108 / 19 683** mots ternaires de longueur neuf, contre **2 462** détections de désaccord si le zéro compte. Dans cet ensemble, la condition stricte élimine 2 354 coupes et ne retarde aucune première coupe. Une des chaînes diverge de la médiane directe sur 7 232 mots : davantage de couverture, mais ce contrôle mesure une autre propriété. Avec `[1,−1,1,1,−1,−1,−1,−1,−1]`, l’opposition stricte existe à la septième lettre. Réflexion et préfixes vérifiés exhaustivement, deux rejeux exacts. Rareté synthétique, pas une fréquence BTC ; vérifier le support avant tout ajustement.
