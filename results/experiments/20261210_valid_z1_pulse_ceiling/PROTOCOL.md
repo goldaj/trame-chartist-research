@@ -1,0 +1,3 @@
+# VALID · Borne du masque de parution du crédit de marge
+
+Reprendre les empreintes exactes du [pilote](../20261210_world_z1_fixed_pulse/REPORT.md), sans ajustement, seuil retesté ou extension. Confirmer les effectifs par classe et calculer la borne généreuse (toutes origines du masque au poids de la minorité) et la borne exacte (corriger à l’oracle toutes et seulement les erreurs existantes dans le masque ; les autres décisions restent CUT/TWIN). Rien n’est optimisé et aucun cas n’est publié. Deux relectures identiques, un CPU sous 60 s au calcul, réserve 2022–26 fermée. Il s’agit d’une impossibilité sur ces cohortes pour un overlay limité à ce masque, pas de validation d’une prévision ni d’un autre usage du Z.1.
