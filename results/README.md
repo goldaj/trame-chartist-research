@@ -49,6 +49,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [913 RING-REACH](experiments/20261210_s3r_d1_ringreach/REPORT.md) : 54,351 % contre 54,521 % pour TWIN, 719 fenêtres coupées.
 - [912 DIALECTE-TOLÉRANT](experiments/20261210_s3r_d1_dialecttol/REPORT.md) : 54,419 % contre 54,521 % pour TWIN, 96 coupes contre 42 en dialecte exact.
 - [911 DIALECTE-DE-SEUIL](experiments/20261210_s3r_d1_dialect/REPORT.md) : 54,216 % contre 54,521 % TWIN.
 - [910 BLOC-QUORUM M1](experiments/20261210_s3r_d1_blockquorum/REPORT.md) : 54,129 % contre 54,521 % TWIN.
