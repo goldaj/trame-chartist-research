@@ -1,6 +1,7 @@
 # Analyses et preuves expérimentales
 
 ## Grammaires indépendantes et frontières de motifs
+- [H1-1064 TOURNOI QUADRATIQUE](experiments/20261210_s3r_exotic_quad_tournament/REPORT.md) : 55,689 % contre 55,714 % CUT malgré deux fois plus de clôtures.
 - [H1-1063 TOURNOIS PONDÉRÉS](experiments/20261210_s3r_exotic_recency_tournament/REPORT.md) : 55,691 % contre 55,714 % CUT, même score sur masque comparable.
 - [H1-1062 SILENCE TERMINAL](experiments/20261210_s3r_exotic_echo_terminal/REPORT.md) : 55,703 % contre 55,714 % CUT et 55,701 % à durée seule.
 - [H1-1061 ÉCHO DES FILES](experiments/20261210_s3r_exotic_gap_echo/REPORT.md) : 55,686 % contre 55,714 % CUT ; le témoin sans égalité de durée atteint 55,736 %, sans gain établi.
