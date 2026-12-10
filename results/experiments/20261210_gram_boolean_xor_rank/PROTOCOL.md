@@ -1,0 +1,3 @@
+# GRAM · Rang de trois voies : union ou XOR ?
+
+Trois bits contemporains définissent une colonne. Trouver au premier préfixe où le nombre minimal de générateurs avec lesquels chaque colonne est une réunion logique (OR) diffère de la dimension du sous-espace engendré avec XOR. Le rang booléen se calcule en couvrant les supports des colonnes ; générateurs librement choisis, sans contrainte de contiguïté. Contrôler les 128 ensembles de colonnes non nulles contre l'énumération de tous les ensembles de générateurs. Enumérer les 32 768 flux de cinq colonnes, avec témoins pour les deux sens. Futur contrôle marché : durée, rang ou nombre de colonnes distinctes seuls, décalage d'une voie. Aucun marché ici.
