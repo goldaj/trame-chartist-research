@@ -1,0 +1,3 @@
+# D1-987 · Jeu, parité forcée et symétries
+
+Port du contrôle de support H1-1087 aux 1 826 origines D1-986. Reprendre exactement les médianes causales sur 24 jours et jusqu’à dix positions observées fin t−2j. Vérifier la reproduction des 215 fermetures, l'absence ou présence d'une divergence jouable à deux parités possibles des chemins maximaux. Puis permuter les rôles corps/volume et complémenter un seul bit partout : le graphe dépend du nombre de coordonnées changées, donc chaque transformation doit laisser la frontière inchangée. Aucun ajustement, deux replays privés, réserve fermée et test des minuits. Ne pas traiter la symétrie du seul découpage comme une égalité de tous les champs numériques de la tête.
