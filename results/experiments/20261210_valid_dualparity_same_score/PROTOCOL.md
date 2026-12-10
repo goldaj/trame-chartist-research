@@ -1,0 +1,2 @@
+# VALID · Égalité de score et désaccord des décisions DUAL-PARITY
+Reprendre les probabilités gelées H1-981 et D1-893, seuil strict et score complet reproduit. Comparer primaire et contrôle retardé sur mêmes origines, puis chaque bras au repère. Compter décisions corrigées ou dégradées par classe. Aucun réentraînement, aucun seuil choisi et aucun détail par origine publié. Réserve fermée, deux replays privés.
