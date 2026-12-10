@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [PAVAGES À PARITÉS OPPOSÉES](experiments/20261210_s3r_exotic_tileparity/REPORT.md) : 55,691 % contre 55,714 % CUT ; les 363 coupes ne battent pas l’ambiguïté au même masque.
+
 - [LETTRE RÉCUPÉRABLE](experiments/20261210_s3r_exotic_letter/REPORT.md) : 55,675 % contre 55,714 % CUT ; ni le sélectif ni le témoin plus permissif ne montrent de gain robuste.
 
 - [DUO À DENSITÉ CONSTANTE](experiments/20261210_s3r_exotic_duodensity/REPORT.md) : 55,695 % contre 55,714 % CUT ; le rythme coupe près de 90 % des fenêtres.

@@ -1,0 +1,3 @@
+# H1-1019 · Pavages à parités opposées
+
+Avant ajustement : fermer le premier préfixe de dix lettres horaires au plus qui (i) contient au moins deux valeurs, (ii) peut être couvert sans lacune par palindromes de taille deux ou trois et (iii) permet à la fois un nombre pair et un nombre impair de tuiles. Témoins : toute ambiguïté, y compris même parité, sur toutes les dates et sur le masque causal strict ; durée seule ; marginales. Différent de TILEVERDICT : aucune recherche de parse unique ni combinaison corps/mèches. Fixture exhaustive 3^10, parseur scalaire indépendant, invariance à l'inversion des signes et au suffixe. Mêmes 43 800 origines, CUT, deux TRAIN, t−3 h, capacité et seuil, bootstrap par mois et double rejeu, réserve 2022–26 fermée.
