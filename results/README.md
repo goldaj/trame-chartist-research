@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [DIALECTE-DE-SEUIL](experiments/20261210_s3r_exotic_dialect/REPORT.md) : 55,678 % contre 55,714 % CUT.
+
 - [BLOC-QUORUM M1](experiments/20261210_s3r_exotic_blockquorum/REPORT.md) : 55,604 % contre 55,714 % CUT.
 
 - [BLOC-SANS-ISSUE M1](experiments/20261210_s3r_exotic_blockdead/REPORT.md) : 55,577 % contre 55,714 % CUT.
