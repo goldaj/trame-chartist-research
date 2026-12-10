@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **382 grammaires distinctes**, **2 046 cycles et audits** (1073 horaires, 973 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **383 grammaires distinctes**, **2 047 cycles et audits** (1074 horaires, 973 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : QUATRE PHRASES SANS ARBRE](../results/experiments/20261210_s3r_exotic_quartet_metric/REPORT.md) : 29 679 clôtures ; 55,696 % contre 55,714 % CUT.
 - [J+1 : ORDRE DES DONATEURS](../results/experiments/20261210_s3r_d1_consensusorder/REPORT.md) : 53,537 % contre 54,521 % TWIN, même découpage.
 - [H+1 : ORDRE DES DONATEURS](../results/experiments/20261210_s3r_exotic_consensusorder/REPORT.md) : 55,675 % contre 55,714 % CUT ; ni l’ordre ni son ablation ne changent le verdict.
 - [J+1 : CONSENSUS ABSENT](../results/experiments/20261210_s3r_d1_consensusghost/REPORT.md) : 87 clôtures ; 53,351 % contre 54,521 % TWIN.
