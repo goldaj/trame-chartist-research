@@ -1,0 +1,3 @@
+# GRAM · Parité des segmentations concurrentes
+
+Sur mots binaires artificiels de longueur 1 à 14, deux types de sous-token : alternance AB (A≠B) et retour ABA. Compter exactement les partitions admissibles du préfixe. Frontière au premier passage de multiplicité paire >1 à multiplicité impaire >1 sur deux préfixes consécutifs ; comparer à la première ambiguïté. Chercher une collision à longueur, bords, histogramme, première ambiguïté et multiplicité finale identiques ; vérifier la récurrence par parcours indépendant, la symétrie des symboles et l’invariance causale des préfixes. Aucun fit sur le marché ni accès à la réserve.
