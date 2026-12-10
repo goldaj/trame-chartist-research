@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : HORLOGES INCOMPATIBLES](./experiments/20261210_s3r_exotic_rotation_rate_conflict/REPORT.md) : 869 clôtures ; 55,702 % contre 55,714 % CUT.
+
 - [H+1 : COINS DES FUITES](./experiments/20261210_s3r_exotic_diagonal_corners/REPORT.md) : 55,668 % contre 55,714 % CUT ; frontières inchangées.
 
 - [H+1 : FUITE DIAGONALE](./experiments/20261210_s3r_exotic_diagonal_leak/REPORT.md) : 14 252 clôtures ; 55,673 % contre 55,714 % CUT.
