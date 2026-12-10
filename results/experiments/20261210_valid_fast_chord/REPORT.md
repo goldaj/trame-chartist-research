@@ -1,0 +1,5 @@
+# VALID · Équivalence et coût du calcul par corde
+
+Le calcul direct à partir de la corde donne exactement les mêmes fermetures que les graphes sur **43 800 origines H+1 et 1 826 J+1**, trois bras chacun, et sur tous les préfixes des fixtures. Aucun score n’a été recalculé : à architecture fixée ces matrices d'entrée sont inchangées.
+
+Après échauffement, trois mesures sur matrices déjà en mémoire : rapport des temps médians **6,68× à H+1** (155 ms contre 23 ms) et **7,61× à J+1** (8,1 ms contre 1,1 ms) pour ce noyau sur ce poste. Ce ne sont ni des gains d’entraînement ni de performance prédictive. Ordre alterné, mêmes données et même fil, lecture de fichiers hors chrono. L’implémentation peut servir pour des fenêtres plus grandes ou des langues de haute résolution sans réexécuter la grammaire identique. Deux sorties déterministes identiques, aucun ordre, aucun accès à la réserve ni résultat par date. Rejouer : `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/trame_parallel/valid_fast_chord.py --timing`.
