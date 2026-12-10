@@ -1,0 +1,5 @@
+# WORLD · Le signe contemporain diffère du témoin retardé sur 60 % du calendrier
+
+Sur la grille UTC MONITOR, le signe du crédit de marge diffère du signal retardé d’une édition sur 26 274 h théoriques sur 43 824 (60,0 %) et 1 094 jours sur 1 826 (59,9 %). Ce sont des répétitions de **20 annonces**, 12 positives et 8 négatives ; le premier jour n’offre que 480 h et 20 dates UTC théoriques. TRAIN compte 16 annonces, 10 positives, 5 négatives, une neutre. Le placebo est assez différent pour être comparé, mais les événements indépendants restent rares. La grille de 43 824 heures ne doit pas être confondue avec les 43 800 origines du corpus horaire.
+
+La suite devra comparer repère, seule horloge, signe et témoin retardé à cohortes communes, sur les résultats agrégés par événement, sans choisir le poids sur les cibles MONITOR. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/world_z1_clock_placebo.js) · [Métriques](metrics.json). Deux exécutions identiques, aucune bougie ou cible lue, aucun fit.
