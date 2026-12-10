@@ -1,0 +1,3 @@
+# D1-968 · Répétition à insertion unique, port quotidien
+
+Même règle et témoins que H1-1068, 18 jours UTC exacts clos à t−2j. Si la seconde moitié contient un symbole en plus, ne couper que si une unique suppression intérieure rétablit l’écho et que le motif d’origine n’est pas constant. Comparer à ambigu, bords autorisés, répétition exacte, mêmes masques et ablations. 1 826 dates communes MONITOR non réservées, TWIN et même tête, TRAIN 2013–16 primaire. Précontrôle UTC, deux sorties identiques sous un CPU, maximum 60 s au calcul. Aucun cas privé publié, aucune ouverture 2022–26. Port d’une grammaire déjà comptée.
