@@ -1,0 +1,4 @@
+# GRAM · Le carré global ne se ramène pas à une sous-suite carrée
+Chercher quatre lettres formant un carré, en gardant leur ordre mais en sautant les autres, donne une frontière différente de YOUNG-SQUARE. Sur **6 561 mots ternaires de huit lettres**, le petit motif ferme trop tôt dans **125** cas et ferme seul dans **70**. Sur les **5 040 permutations de sept lettres**, on obtient **118** et **132** cas respectivement. Aucune frontière globale sans motif présent dans ces ensembles ; ce n'est pas une preuve pour tous les mots.
+
+Exemple : `0,0,1,2,1,0,1,0` ferme au septième pas avec la sous-suite, contre huit pour la règle du tableau. Garder la sous-suite comme hypothèse distincte de segmentation plutôt que l’utiliser pour simplifier le calcul exact. Aucun score BTC ni prix, deux replays identiques. Rejouer : `PYTHONPATH=. python research/trame_parallel/gram_young_subword.py`.
