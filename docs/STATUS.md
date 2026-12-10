@@ -2,8 +2,9 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **378 grammaires distinctes**, **2 028 cycles et audits** (1064 horaires, 964 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **379 grammaires distinctes**, **2 029 cycles et audits** (1065 horaires, 964 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [J+1 : TOURNOI QUADRATIQUE](../results/experiments/20261210_s3r_d1_quad_tournament/REPORT.md) : 9 clôtures mais même 53,546 % que le bras linéaire, sous TWIN.
+- [H+1 : CODE ORDONNÉ](../results/experiments/20261210_s3r_exotic_ordered_prefix_code/REPORT.md) : 55,663 % contre 55,714 % CUT et 55,663 % sans le montant de la pénalité.
 - [H+1 : TOURNOI QUADRATIQUE](../results/experiments/20261210_s3r_exotic_quad_tournament/REPORT.md) : 55,689 % contre 55,714 % CUT malgré deux fois plus de clôtures.
 - [J+1 : SILENCE TERMINAL](../results/experiments/20261210_s3r_d1_echo_terminal/REPORT.md) : 54,360 % contre 53,843 % pour le token riche, mais 54,521 % TWIN.
 - [J+1 : TOURNOIS PONDÉRÉS](../results/experiments/20261210_s3r_d1_recency_tournament/REPORT.md) : 4 clôtures ; 53,546 % contre 54,521 % TWIN.
