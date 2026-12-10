@@ -1,0 +1,5 @@
+# GRAM — un quorum emprunté change la frontière
+
+Avec le même multiensemble et les mêmes extrémités, `200110` ferme au symbole 4 pour le quorum (3,2) mais jamais pour (2,3) ; `201100` fait exactement l’inverse. Le quorum souple ferme à 4 pour les deux. Le choix de grammaire peut donc changer ce qui ferme, à contenu global égal, pas seulement la quantité de contexte. Définir le choix par une règle déterministe du dernier token clos (jamais d'après la réussite sur le token courant) est une hypothèse distincte à tester.
+
+L’orientation a modifié la frontière ou l’existence d’une clôture sur 35 636 des **87 360 mots synthétiques** ; dans 35 312 cas une seule des deux orientations ferme. Les deux exécutions sont identiques, et le test exhaustif des préfixes jusqu’à longueur 5 préserve toute coupe déjà émise. [Protocole avant test](https://github.com/goldaj/trame-chartist-research/commit/c2d63f253d4f4f167f3c213fde45a49d27e2e0a2). Aucun marché ; comparer à orientation fixe, quorum souple et témoins à couverture commune avant toute conclusion directionnelle.
