@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : ÉCART DE CADENCE STRICT](./experiments/20261210_s3r_exotic_rotation_positive_gap/REPORT.md) : 149 clôtures ; 55,702 % contre 55,714 % CUT.
+
 - [H+1 : HORLOGES INCOMPATIBLES](./experiments/20261210_s3r_exotic_rotation_rate_conflict/REPORT.md) : 869 clôtures ; 55,702 % contre 55,714 % CUT.
 
 - [H+1 : COINS DES FUITES](./experiments/20261210_s3r_exotic_diagonal_corners/REPORT.md) : 55,668 % contre 55,714 % CUT ; frontières inchangées.
