@@ -1,0 +1,10 @@
+# GRAM · BITGAIN : le mot se ferme quand le contexte gagne deux bits
+Le codeur simple connaît les fréquences passées. Le codeur contextuel tient deux compteurs, selon le dernier signe. Chaque nouveau symbole ajoute une probabilité que le codeur avait fixée avant de le voir ; le mot se ferme au premier préfixe dont le rapport contexte/fréquence atteint **4**, soit 2 bits économisés. Cela détecte un changement de structure, pas forcément un signe de hausse. Les cas sous le seuil restent ouverts.
+
+- Sur 4 096 suites binaires de douze lettres : **376 fermetures (9,18 %)** sous le poids uniforme, mais **4,43 %** sous la distribution de référence Beta(1,1) intégrée. Les masses des deux modèles somment exactement à un ; ces taux ne sont pas interchangeables. Théoriquement, sous la seule loi de référence, chaque préfixe de première fermeture a une masse contextuelle d'au moins quatre fois sa masse sous la référence. Les préfixes de première fermeture sont disjoints, donc la masse totale sous la référence est au plus 1/4. Ce plafond ne s’applique pas au marché sans ce modèle de référence.
+- Exemple : `---------+++` ferme, `--------+-++` ne ferme pas. Les deux ont trois signes positifs et finissent sur « + ». Le seuil distingue donc des ordres au-delà du simple compte de signes ; un changement global de signe ne modifie pas la frontière.
+- La fermeture reste identique après ajout de signes ; deux plats initiaux déplacent la fermeture de deux unités d’horloge, sans changer l'évidence calculée sur les lettres actives.
+
+**Pilote proposé, non lancé :** comparer au même CUT/TWIN le gain de code contextualisé, le témoin durée seule aux mêmes frontières, et un contrôle d’ordre par réarrangement causal du préfixe (ne pas calculer le lexique par permutation de toute la fenêtre non encore observée). Préspécifier la résolution et garder le seuil 4 sans sélection MONITOR. Mesurer séparément prochains signes internes et direction BTC à échéance fixe. Aucune réserve ni nouvelle grammaire de marché comptée.
+
+[Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/gram_bitgain.py) · [Métriques](metrics.json). Deux exécutions identiques.
