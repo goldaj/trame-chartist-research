@@ -1,0 +1,3 @@
+# GRAM · Le paradoxe de Simpson devient une frontière causale
+
+Deux tables d’effectifs 2×2 pour deux strates d’une même série. Fermer au premier préfixe où l’association globale est de signe opposé à celle strictement concordante des deux strates, et chaque cellule des deux strates a déjà été observée. Témoin autorisant cellules vides. Énumérer tous les histogrammes positifs jusqu’à 22 observations et 2 000 permutations à graine fixée de la première table admissible minimale ; vérifier symétrie des strates et d’une colonne, causalité des préfixes. Aucun fit ni prix. Le futur port envisage dernière direction, direction précédente et classe de volume comme exemples, toutes connues au même instant historique.
