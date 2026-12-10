@@ -2,13 +2,14 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **351 grammaires distinctes**, **1 940 cycles et audits** (1019 horaires, 921 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **352 grammaires distinctes**, **1 941 cycles et audits** (1020 horaires, 921 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : RÉCURRENCES SANS ORIGINE](../results/experiments/20261210_s3r_exotic_recurrence_origin/REPORT.md) : 55,709 % contre 55,714 % CUT et 55,703 % au code unique.
 - [H+1 : TRADUCTION À DEUX DIALECTES](../results/experiments/20261210_s3r_exotic_translate/REPORT.md) : 55,686 % contre 55,714 % CUT ; ni le contexte de mèche ni le veto global ne battent la durée.
 - [H+1 : DUO DE MESURES](../results/experiments/20261210_s3r_exotic_duomesures/REPORT.md) : 55,688 % contre 55,714 % CUT ; les rythmes complémentaires font 55,767 % à titre exploratoire.
 - [H+1 : DUO À DENSITÉ CONSTANTE](../results/experiments/20261210_s3r_exotic_duodensity/REPORT.md) : 55,695 % contre 55,714 % CUT ; le rythme coupe près de 90 % des fenêtres.
 - [H+1 : LETTRE RÉCUPÉRABLE](../results/experiments/20261210_s3r_exotic_letter/REPORT.md) : 55,675 % contre 55,714 % CUT ; ni le sélectif ni le témoin plus permissif ne montrent de gain robuste.
 - [H+1 : PAVAGES À PARITÉS OPPOSÉES](../results/experiments/20261210_s3r_exotic_tileparity/REPORT.md) : 55,691 % contre 55,714 % CUT ; les 363 coupes ne battent pas l’ambiguïté au même masque.
+- [H+1 : MÉMOIRE CONTRE RARETÉ](../results/experiments/20261210_s3r_exotic_recencyfreq/REPORT.md) : 55,679 % contre 55,714 % CUT ; le témoin rare monte à 55,736 % mais recule sur le TRAIN court.
 - [J+1 : COUPE EN PHASE](../results/experiments/20261210_s3r_d1_coupephasefour/REPORT.md) : 54,037 % contre 54,521 % pour TWIN ; le premier parseur seul donne 54,902 % sans gain confirmé.
 - [H+1 : COUPE EN PHASE](../results/experiments/20261210_s3r_exotic_coupephasefour/REPORT.md) : 55,711 % contre 55,714 % CUT et 55,719 % sans simultanéité à masque apparié.
 - [J+1 : COIN-MASSE](../results/experiments/20261210_s3r_d1_hiddenmass/REPORT.md) : 54,360 % contre 54,521 % pour TWIN ; la géométrie ne dépasse pas le repère.
