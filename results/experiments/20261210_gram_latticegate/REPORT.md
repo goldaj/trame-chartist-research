@@ -1,0 +1,6 @@
+# GRAM · LATTICEGATE, fermer quand les aires n’ont plus de diviseur commun
+Deux bougies codées par des couples d'entiers donnent un déterminant, l'aire orientée qu'elles dessinent. On examine toutes les paires déjà vues et ferme dès que leurs aires non nulles n’ont plus de diviseur commun. Exemple : (2,1), (1,2), (−2,0) produisent les aires absolues 2, 3 et 4. Le mot ferme au troisième signe, sans qu’aucune paire produise une aire de 1. La première paire non colinéaire arrive bien avant cette preuve.
+
+Sur 15 625 triplets exhaustifs, 7 176 ferment, dont 1 440 sans aire unitaire. Sur 1 024 mots synthétiques de six signes, 899 ferment, dont 213 avant toute aire unitaire ou sans aire unitaire. Un oracle modulaire et l’algorithme par PGCD donnent les mêmes premières frontières sur tous les cas. Une transformation entière de déterminant un ne change pas la règle, et l’ajout d’un signe ne réécrit pas les fermetures historiques.
+
+Pour un pilote, rapprocher corps log et déséquilibre de mèches après discrétisation relative ; garder mêmes durées initiales, témoin de premier rang deux, témoin d’aire unitaire et contrôle sans la coupure. Aucun marché testé, pas de signal directionnel annoncé. Rejouer : `python research/trame_parallel/gram_latticegate.py`.
