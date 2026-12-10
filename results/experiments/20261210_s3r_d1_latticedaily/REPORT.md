@@ -15,3 +15,5 @@ L'écart ne vient pas d'une amélioration visible contre l'aire unitaire quand o
 Protocole préenregistré avant fit, source Bitstamp épinglée, deux rejouages identiques, réserve fermée. Commande : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=. timeout 60 python research/token_grammar/latticedaily_d1_869.py /tmp/latticedaily869`.
 
 **Erratum ultérieur :** [l’audit D1-870 a identifié une convention d’horloge différente de celle annoncée](../20261210_s3r_d1_latticexv/REPORT.md#erratum-dhorloge). Le score est conservé pour le découpage réellement utilisé ; il ne valide pas l’horloge annoncée.
+
+**Rejeu à l’heure UTC correcte :** [D1-871](../20261210_s3r_d1_latticeutc/REPORT.md), 53,208 % avec paramètres inchangés.
