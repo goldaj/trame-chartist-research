@@ -1,0 +1,5 @@
+# VALID · Sur les dates J+1, les deux horloges ferment exactement au même endroit
+
+Les deux versions HARMONIC-ROOTS (neutres comptés ou sautés) donnent des frontières **identiques sur les 1 826 dates** J+1 de MONITOR, dont 338 fermetures communes. Elles divergent pourtant sur **16 des 1 441 dates** de TRAIN long (15 fermetures propres à l’événementiel et un déplacement). À J+1, l’écart de score entre variantes ne mesure donc **aucune** différence de frontière en MONITOR ; il reflète les modèles ajustés séparément sur les représentations TRAIN.
+
+À H+1, 18 frontières changent sur 43 800 origines de MONITOR (dont une déplacée), contre 329 sur 35 044 heures de TRAIN long. Les deux règles restent différentes algébriquement, mais cette cohorte en rend l’effet structurel rare. Sur un prochain essai, faire varier séparément l’horloge d’entraînement et l’horloge d’encodage pour isoler leur contribution. Aucun refit dans cet audit, empreinte Bitstamp et précontrôle UTC, deux replays privés, réserve fermée.
