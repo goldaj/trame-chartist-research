@@ -1,0 +1,2 @@
+# VALID — les deux grilles équivalentes en capacité donnent-elles la même décision ?
+Sur les fichiers déjà gelés de H1-1045/D1-945, comparer la grille uniforme aux médiants globalement, aux médiants restreints au masque et à CUT/TWIN. Nombre de directions modifiées, corrections, dégradations, écart équilibré et écart absolu moyen des probabilités. Aucun fit, dates historiques 2017–21, empreintes et deux passes ; aucune réserve. Comparer ces différences à l’effet de couverture sans leur attribuer seules une causalité du découpage.
