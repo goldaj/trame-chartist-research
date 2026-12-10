@@ -170,6 +170,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [975 QUARTET RÉSISTANT AU RETRAIT](experiments/20261210_s3r_d1_quartet_deletion/REPORT.md) : 199 clôtures ; 54,190 % contre 54,521 % TWIN.
 - [974 QUATRE PHRASES SANS ARBRE](experiments/20261210_s3r_d1_quartet_metric/REPORT.md) : 1 246 clôtures ; 53,605 % contre 54,521 % TWIN.
 - [973 ORDRE DES DONATEURS](experiments/20261210_s3r_d1_consensusorder/REPORT.md) : 53,537 % contre 54,521 % TWIN, même découpage.
 - [972 CONSENSUS ABSENT](experiments/20261210_s3r_d1_consensusghost/REPORT.md) : 87 clôtures ; 53,351 % contre 54,521 % TWIN.
