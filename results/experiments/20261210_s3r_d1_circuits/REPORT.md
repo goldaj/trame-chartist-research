@@ -1,0 +1,5 @@
+# D1-936 · CIRCUITS RÉCIPROQUES DISJOINTS
+
+Sur 1 826 dates communes, deux boucles réciproques disjointes ferment sur 953 origines, contre 1 720 pour deux boucles libres et 1 819 pour une. Avec l'apprentissage long, la direction est correcte en moyenne équilibrée à **53,902 %**, contre **54,521 %** pour TWIN, **53,969 %** pour deux boucles libres restreintes aux mêmes 953 origines et **54,275 %** pour la durée seule. Le différentiel face à TWIN est de −0,619 point, IC mensuel à 95 % [−1,611 ; +0,422] points. L'apprentissage court donne 53,699 %. La petite baisse de Brier face à TWIN n'est pas propre à la structure et ne compense pas l'échec sur la direction. Le port conserve la même famille de grammaire qu'à H+1.
+
+[Préenregistrement](https://github.com/goldaj/trame-chartist-research/commit/cd3d7433ef096b940e95f171b4278a8f5ea87b97), contrôle UTC sur trois dates et double rejeu à l’identique. Rejouer : `PYTHONPATH=. OPENBLAS_NUM_THREADS=1 python research/token_grammar/circuits_d1_936.py /tmp/trame-d936`. Aucun prix ou cas publié, aucune réserve.
