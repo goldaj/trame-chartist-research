@@ -1,0 +1,2 @@
+# VALID · Diversité des têtes RETROINK
+À partir des seules prévisions D1-885 figées sur les mêmes jours 2017–21, comparer TWIN, moyenne des cinq têtes TRAIN long, et plafonds à choix oracle par date : cinq têtes TRAIN long seules, plus TWIN, puis plus les cinq têtes TRAIN récent. Mesurer par année et toutes dates en précision équilibrée, seuil strict et score de référence reproduit. Les oracles voient la réponse : diagnostic de diversité, jamais score obtenu ni procédure de sélection. Aucun refit, aucun prix ou résultat par date publié, réserve fermée.
