@@ -1,0 +1,4 @@
+# H1-970 · Certifier le volume change les coupes, pas le score
+La borne ±20 % ne retient que **5 321 origines** avec fermeture contre **22 974** pour la règle nominale. En gardant la représentation, l'horloge et tous les exemples de prévision, elle obtient **55,681 %** contre **55,714 % CUT** (écart −0,033 point, IC mensuel [−0,114 ; +0,042]), sur 43 800 origines. Une marge simple entre centres donne **55,682 %**, la règle nominale 55,668 % et l'absence de frontière 55,697 %. Pas de gain établi du certificat directionnel.
+
+Le stress sur les volumes est un choix artificiel, non une mesure de la précision du flux. Même grammaire canonique que CHRONO-PIVOT. Deux replays identiques et réserve fermée. Rejouer : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=. timeout 60 python research/token_grammar/chronocert_h1_970.py /tmp/chronocert970`.

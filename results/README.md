@@ -1896,6 +1896,7 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 
 - H1-948 [PERSPECTRUM-GUARD](experiments/20261210_s3r_exotic_perguard/REPORT.md) : 55,723 % contre 55,714 % CUT ; préfixes à couverture complète.
 
+- H1-970 [CHRONO-CERT](experiments/20261210_s3r_exotic_chronocert/REPORT.md) : 55,681 % avec certificat, contre 55,714 % CUT.
 - H1-969 [CHRONO-PIVOT](experiments/20261210_s3r_exotic_chronopivot/REPORT.md) : 55,668 % contre 55,714 % CUT.
 - H1-968 [YOUNG-SUB](experiments/20261210_s3r_exotic_youngsub/REPORT.md) : 55,678 % contre 55,714 % CUT.
 - H1-967 [YOUNG-SQUARE](experiments/20261210_s3r_exotic_youngsquare/REPORT.md) : 55,699 % contre 55,714 % CUT.
