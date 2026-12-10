@@ -22,11 +22,12 @@ def make(t,rows,end):
     mats={k:np.zeros((len(end),10)) for k in ("front","simple","quarters","flat")}
     active=np.zeros(len(end),bool)
     for i in np.flatnonzero(ok):
-        ev,z,j=duel(s[i],m[i]);fv,r,k=duel(s[i],np.ones(24,int))
+        sign=tuple(map(int,s[i])); weight=tuple(map(int,m[i]))
+        ev,z,j=duel(sign,weight);fv,r,k=duel(sign,(1,)*24)
         basic=(1.,s[i].mean(),np.count_nonzero(s[i])/24.,m[i].mean()/3.,z/72.,r/24.)
         q=[]
         for a in range(0,24,6):
-            w,_,b=duel(s[i,a:a+6],m[i,a:a+6])
+            w,_,b=duel(sign[a:a+6],weight[a:a+6])
             q.append(desc(w,b,6))
         mats["front"][i]=(*basic,*desc(ev,j,24))
         mats["quarters"][i]=(*basic,*np.mean(q,axis=0))
