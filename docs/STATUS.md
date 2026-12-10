@@ -2,7 +2,7 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **304 grammaires distinctes**, **1 831 cycles et audits** (960 horaires, 871 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **304 grammaires distinctes**, **1 832 cycles et audits** (960 horaires, 872 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [H+1 : HALL-OPEN](../results/experiments/20261210_s3r_exotic_hallopen/REPORT.md) : 55,698 % contre 55,714 % CUT.
 - [H+1 : LATTICECLOCK](../results/experiments/20261210_s3r_exotic_latticeclock/REPORT.md) : horloges réalignées, 55,579 % contre 55,714 % CUT pour la fusion.
 - [H+1 : HALLMATCH](../results/experiments/20261210_s3r_exotic_hall/REPORT.md) : 55,725 % contre 55,714 % CUT, gain non établi.
@@ -30,6 +30,7 @@
 - [H+1 : REPAIRWITNESS-ALIAS](../results/experiments/20261210_s3r_exotic_repairwitness_alias/REPORT.md) : simplification exacte sur 100 000 cas synthétiques et 43 800 origines ; aucun nouveau score.
 - [J+1 : CRITICALPAIR](../results/experiments/20261210_s3r_d1_criticalpair/REPORT.md) : 54,402 % contre 54,521 % TWIN ; avantage non établi.
 - [J+1 : CRITICALPAIR-ALIAS](../results/experiments/20261210_s3r_d1_criticalpair_alias/REPORT.md) : deux champs déterminés par le dernier symbole ; 729 triplets vérifiés, pas de nouveau score.
+- [J+1 : rejeu UTC D1-864…867](../results/experiments/20261210_s3r_d1_dailyutc/REPORT.md) : les quatre modèles corrigés n’excèdent pas TWIN.
 - [J+1 : LATTICE-UTC](../results/experiments/20261210_s3r_d1_latticeutc/REPORT.md) : 53,208 % pour la découpe corrigée, contre 54,521 % TWIN.
 - [J+1 : LATTICE-XV](../results/experiments/20261210_s3r_d1_latticexv/REPORT.md) : 621 dates appariées, garde non satisfaite, aucun fit ; erratum d’horloge.
 - [J+1 : LATTICEGATE](../results/experiments/20261210_s3r_d1_latticedaily/REPORT.md) : 55,657 % avec l’ancienne découpe décalée ; voir le rejeu corrigé.

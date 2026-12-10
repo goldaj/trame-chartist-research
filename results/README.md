@@ -1924,3 +1924,5 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-870 [LATTICE-XV](experiments/20261210_s3r_d1_latticexv/REPORT.md) : garde non satisfaite sur 621 dates ; aucun score.
 
 - D1-871 [LATTICE-UTC](experiments/20261210_s3r_d1_latticeutc/REPORT.md) : 53,208 % après correction d’horloge, contre 54,521 % TWIN.
+
+- D1-872 [Rejeu UTC](experiments/20261210_s3r_d1_dailyutc/REPORT.md) : quatre scores recalculés après audit, aucun ne dépasse TWIN.
