@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **324 grammaires distinctes**, **1 879 cycles et audits** (984 horaires, 895 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **324 grammaires distinctes**, **1 880 cycles et audits** (984 horaires, 896 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : SYNDROME-FIXED](../results/experiments/20261210_s3r_d1_syndromefixed/REPORT.md) : le gain de permutation disparaît à poids fixes.
 - [H+1 : SYNDROME-FIXED](../results/experiments/20261210_s3r_exotic_syndromefixed/REPORT.md) : à poids fixes aucune variante ne bat CUT.
 - [J+1 : SYNDROME-LOCK](../results/experiments/20261210_s3r_d1_syndrome/REPORT.md) : 52,554 % contre 54,521 % TWIN.
 - [H+1 : SYNDROME-LOCK](../results/experiments/20261210_s3r_exotic_syndrome/REPORT.md) : 55,607 % contre 55,714 % CUT.

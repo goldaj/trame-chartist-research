@@ -1,0 +1,5 @@
+# D1-896 · SYNDROME-FIXED
+
+À coefficients fixés sur le découpage naturel, le témoin permuté passe à **52,368 %**, contre **52,554 %** en naturel et **54,521 %** pour TWIN. L’écart permuté−naturel (−0,186 point, IC mensuel à 95 % [−1,064 ; +0,684] point) ne distingue pas les deux coupes. Le gain brut du témoin au cycle D1-895 ne se retrouve donc pas avec la même tête. Durée seule : 52,859 %, autres champs seuls : 52,402 %, token absent : 53,113 % (TRAIN long). Sur les 127 fenêtres où les deux bras ne ferment pas, les sorties des deux lectures sont strictement égales, vérifié aux deux anciennes longueurs de TRAIN.
+
+[Préenregistrement avant ajustement](https://github.com/goldaj/trame-chartist-research/commit/ed38e66c782e155256d48dfe210271991768ed95), contrôle UTC sur trois dates et double rejeu à l’identique. Rejouer : `PYTHONPATH=. OPENBLAS_NUM_THREADS=1 python research/token_grammar/syndromefixed_d1_896.py /tmp/trame-d896`. Aucun prix ou cas publié. Réserve fermée ; pas de nouvelle grammaire.
