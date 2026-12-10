@@ -1,0 +1,3 @@
+# WORLD · Rang vrai du token aux annonces, macro parfaite
+
+Dans les archives épinglées, sans fit, figer les deux valeurs macro à la vérité comme dans le précédent oracle. Classer le vrai couple statut–mot de chaque marché et la combinaison des trois par poids produit et ID croissant. Ventiler les 17 cas de chaque horizon : vérité sans masse, succès top 20, lecteur seul hors top 20, produit des rangs hors top 20 sans lecteur seul hors top 20, ou produit des rangs admissible et rang joint hors top 20. Contrôler la borne et l'ordre des ex æquo avec deux exemples synthétiques et le classement original sur les données. Rien de déployable, aucune sélection, résultat agrégé uniquement.
