@@ -1,0 +1,2 @@
+# VALID · Écart du duel exprimé en or, par blocs de calendrier
+Utiliser uniquement les 321 origines ajustées D1-878 des deux rejouages. Calculer le contraste BTC/PAXG moins BTC/USDT après avoir retiré tour à tour chaque mois UTC de test, sans refit. Rapporter l'intervalle min–max des contrastes, la couverture et le nombre de signes négatifs, et ventiler les 85 désaccords selon le numéraire correct. La suppression d'un mois n'est pas une analyse confirmatoire et ces coupes ne sont pas indépendantes. Aucune prévision par date ni accès à la réserve.
