@@ -1,0 +1,3 @@
+# D1-989 · Conductance stricte à quatre rangs : couverture avant fit
+
+Port du contrôle H1-1089 sur le même support quotidien que D1-988. Considérer 24 bougies de contexte, quartiles et 16 positions de marché ; fin t−2j et embargo 20j, exactement 24 heures par jour UTC. Compter séparément désaccord de conductance, égalité arithmétique et désaccord spécifiquement contraire à l'arithmétique après accord. 1 826 origines MONITOR avant 2022 et TRAIN 2013–16. Seuil de 40 exemples TRAIN stricts avant même d'envisager un nouveau fit ; jamais de fit dans cet audit. Vérifier témoin synthétique et marqueurs minuit, deux replays, pas de sortie individuelle ni de nouvelle famille.
