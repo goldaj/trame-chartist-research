@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **283 grammaires distinctes**, **1 792 cycles et audits** (939 horaires, 853 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **283 grammaires distinctes**, **1 793 cycles et audits** (940 horaires, 853 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : PHASECONSENSUS-GATE](../results/experiments/20261210_s3r_exotic_phaseconsensus_gate/REPORT.md) : le précontrôle binaire ne fournit pas le témoin requis à neuf lettres ; aucun ajustement.
 - [H+1 : SOLOQUANT](../results/experiments/20261210_s3r_exotic_soloquant/REPORT.md) : 55,699 % contre 55,714 % CUT, écart non établi.
 - [H+1 : AFFINEBREAKH](../results/experiments/20261210_s3r_exotic_affinebreak/REPORT.md) : 55,726 % contre 55,714 % CUT ; IC de la différence [−0,034 ; +0,056] point, pas de gain établi.
 - [H+1 : REPAIRWITNESS](../results/experiments/20261210_s3r_exotic_repairwitness/REPORT.md) : 55,667 % contre 55,714 % CUT. À frontière identique, la variante sans descripteurs du témoin atteint 55,708 %.
