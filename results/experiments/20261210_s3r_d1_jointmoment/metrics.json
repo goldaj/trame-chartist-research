@@ -1,0 +1,222 @@
+{
+  "closures": 528,
+  "closures_by_arm": {
+    "both": 500,
+    "duration": 528,
+    "extra": 28,
+    "front": 528,
+    "literal": 502,
+    "marginal": 819,
+    "simple": 0
+  },
+  "counts": {
+    "both": 1826,
+    "duration": 1826,
+    "extra": 1826,
+    "front": 1826,
+    "literal": 1826,
+    "marginal": 1826,
+    "simple": 1826
+  },
+  "coverage": 1826,
+  "h1_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "implementation_sha256": "c512a84f8e6a10c8487788678f9ad6841deb6c22155c5be31c556c612ed1fbe4",
+  "n_long": 1441,
+  "n_short": 711,
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.028661225665649617,
+          -0.007840654394931472
+        ],
+        "delta": -0.01796797032349473,
+        "lower_corrected": -0.03209860325764365
+      },
+      "cross-both_long": {
+        "ci95": [
+          -0.004524280898860597,
+          0.0019574992361408414
+        ],
+        "delta": -0.0011862396204034287,
+        "lower_corrected": -0.0055341648436465695
+      },
+      "cross-both_short": {
+        "ci95": [
+          -0.0004505154916978336,
+          0.02670849770097501
+        ],
+        "delta": 0.012894171255350417,
+        "lower_corrected": -0.00453945170978593
+      },
+      "cross-duration_long": {
+        "ci95": [
+          -0.0038201500964080313,
+          0.0026454686765376013
+        ],
+        "delta": -0.0005931198102017143,
+        "lower_corrected": -0.004877211480670896
+      },
+      "cross-duration_short": {
+        "ci95": [
+          0.0035783228136195637,
+          0.03030477441121761
+        ],
+        "delta": 0.016623645870667225,
+        "lower_corrected": -0.0007292319225510712
+      },
+      "cross-extra_long": {
+        "ci95": [
+          -0.005793231189382441,
+          0.0016792103981885572
+        ],
+        "delta": -0.002119060807149853,
+        "lower_corrected": -0.007416850975685497
+      },
+      "cross-extra_short": {
+        "ci95": [
+          0.0007364482021208597,
+          0.027941702190649426
+        ],
+        "delta": 0.013995938064534807,
+        "lower_corrected": -0.004070755983195357
+      },
+      "cross-front_short": {
+        "ci95": [
+          0.00431815185912153,
+          0.03145276594868611
+        ],
+        "delta": 0.017301238492087867,
+        "lower_corrected": -0.0008300678502442601
+      },
+      "cross-literal_long": {
+        "ci95": [
+          -0.009314848872299867,
+          0.0005114196255443201
+        ],
+        "delta": -0.004238121614299595,
+        "lower_corrected": -0.01183420333573741
+      },
+      "cross-literal_short": {
+        "ci95": [
+          -8.588867590558171e-05,
+          0.02600357631815522
+        ],
+        "delta": 0.01280969844413149,
+        "lower_corrected": -0.00502616782801831
+      },
+      "cross-marginal_long": {
+        "ci95": [
+          -0.007449442628498393,
+          0.0037626318358508657
+        ],
+        "delta": -0.0016948866193861045,
+        "lower_corrected": -0.009353468010068915
+      },
+      "cross-marginal_short": {
+        "ci95": [
+          0.0038176907572599296,
+          0.02924141778807732
+        ],
+        "delta": 0.01577529749513973,
+        "lower_corrected": -0.0006713854915234941
+      },
+      "cross-simple_long": {
+        "ci95": [
+          -0.0049996193151450735,
+          0.001746318410460842
+        ],
+        "delta": -0.0015259409969481386,
+        "lower_corrected": -0.006436804743963011
+      },
+      "cross-simple_short": {
+        "ci95": [
+          0.001240148969737065,
+          0.02816087277726161
+        ],
+        "delta": 0.014504585063517483,
+        "lower_corrected": -0.003330406145391522
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "both_long": {
+        "ba": 0.5284238942207323,
+        "brier": 0.24799516722423914,
+        "changed_vs_reference": 103
+      },
+      "both_short": {
+        "ba": 0.5143434833449785,
+        "brier": 0.2484638416594965,
+        "changed_vs_reference": 245
+      },
+      "cross": {
+        "ba": 0.5272376546003289,
+        "brier": 0.2480181624017443,
+        "changed_vs_reference": 103
+      },
+      "duration_long": {
+        "ba": 0.5278307744105306,
+        "brier": 0.24800513647364783,
+        "changed_vs_reference": 98
+      },
+      "duration_short": {
+        "ba": 0.5106140087296617,
+        "brier": 0.24851194775852228,
+        "changed_vs_reference": 244
+      },
+      "extra_long": {
+        "ba": 0.5293567154074788,
+        "brier": 0.2480161877537345,
+        "changed_vs_reference": 99
+      },
+      "extra_short": {
+        "ba": 0.5132417165357941,
+        "brier": 0.24845857221578022,
+        "changed_vs_reference": 245
+      },
+      "front_short": {
+        "ba": 0.509936416108241,
+        "brier": 0.24852554368073093,
+        "changed_vs_reference": 247
+      },
+      "literal_long": {
+        "ba": 0.5314757762146285,
+        "brier": 0.24797739907754615,
+        "changed_vs_reference": 101
+      },
+      "literal_short": {
+        "ba": 0.5144279561561974,
+        "brier": 0.24844259446132477,
+        "changed_vs_reference": 247
+      },
+      "marginal_long": {
+        "ba": 0.528932541219715,
+        "brier": 0.24808390904085487,
+        "changed_vs_reference": 108
+      },
+      "marginal_short": {
+        "ba": 0.5114623571051892,
+        "brier": 0.24854202141329912,
+        "changed_vs_reference": 246
+      },
+      "simple_long": {
+        "ba": 0.528763595597277,
+        "brier": 0.2480199490207473,
+        "changed_vs_reference": 100
+      },
+      "simple_short": {
+        "ba": 0.5127330695368114,
+        "brier": 0.24846802738553977,
+        "changed_vs_reference": 248
+      }
+    }
+  },
+  "protocol": "D1-904-preregistered",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b"
+}
