@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [COIN-MASSE](experiments/20261210_s3r_exotic_hiddenmass/REPORT.md) : 55,709 % contre 55,714 % CUT ; +0,011 point face au point inédit sur mêmes fenêtres.
+
 - [COUPE EN PHASE](experiments/20261210_s3r_exotic_coupephasefour/REPORT.md) : 55,711 % contre 55,714 % CUT et 55,719 % sans simultanéité à masque apparié.
 
 - [SYNCHRO-MIROIR](experiments/20261210_s3r_exotic_synchromirror/REPORT.md) : 55,690 % contre 55,714 % CUT et 55,687 % avec la table originale.

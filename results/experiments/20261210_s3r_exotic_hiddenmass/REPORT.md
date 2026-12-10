@@ -1,0 +1,3 @@
+# H1-1006 · COIN-MASSE
+
+Sur 43 800 origines, **55,709 %** contre **55,714 %** CUT (−0,0053 point ; IC mensuel apparié [−0,077 ; +0,064] point). Face au point inédit dans la boîte sur les mêmes 5 109 fenêtres actives : 55,698 %, écart **+0,0114 point** (IC [0,0023 ; 0,0224] point). Mais le seuil positif sans masse fait 55,711 %, comme les marginales : le petit avantage sur une ablation n’est pas un gain sur la référence. La règle convexe compte une fois, même famille que COIN-CACHÉ. Deux rejeux, aucun prix ni sortie par cas, réserve fermée. Rejouer : `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/token_grammar/hiddenmass_h1_1006.py /tmp/trame-h1006`.

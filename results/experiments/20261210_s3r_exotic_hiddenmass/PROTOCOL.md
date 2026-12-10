@@ -1,0 +1,2 @@
+# H1-1006 · COIN-MASSE
+Avant fit : partager le code VALID (sept corps, 30 pb, aire doublée +2 sous extrêmes fixes). Mesurer sur toutes les 43 800 origines, comparer au point inédit dans la boîte, à ce témoin sur le masque causal des mêmes clôtures COIN-MASSE, à la coupe à seuil +1, à la durée seule, aux marginales. Deux régimes TRAIN et fit identiques aux expériences précédentes. Deux rejeux, intervalles mensuels appariés, aucune réserve.
