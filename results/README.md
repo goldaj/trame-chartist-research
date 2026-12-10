@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [TROIS LEADERS POSSIBLES](experiments/20261210_s3r_exotic_hallrank/REPORT.md) : 55,683 % contre 55,714 % CUT ; les ex æquo n’apportent pas de gain robuste.
+
 - [SANS PULSATION COMMUNE](experiments/20261210_s3r_exotic_nobeat/REPORT.md) : aucune coupe stricte sur 43 800 origines ; le témoin PGCD simple donne 55,752 % sans gain confirmé.
 
 - [CORDE RÉSISTANTE](experiments/20261210_s3r_exotic_chordrobust/REPORT.md) : 55,713 % contre 55,714 % CUT et 55,731 % sans retrait sur le même masque.
@@ -95,6 +97,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [928 TROIS LEADERS POSSIBLES](experiments/20261210_s3r_d1_hallrank/REPORT.md) : 54,147 % contre 54,521 % pour TWIN.
 - [927 DUO DE MESURES](experiments/20261210_s3r_d1_duomesures/REPORT.md) : 53,749 % contre 54,521 % pour TWIN, témoin complémentaire 53,181 %.
 - [926 CORDE RÉSISTANTE](experiments/20261210_s3r_d1_chordrobust/REPORT.md) : 53,944 % contre 54,521 % pour TWIN ; le témoin apparié ne confirme pas son petit excédent.
 - [925 RARETÉ PAR ÉPISODES](experiments/20261210_s3r_d1_episodic/REPORT.md) : 53,613 % contre 54,521 % pour TWIN, aucun gain robuste.
