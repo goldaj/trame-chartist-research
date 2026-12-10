@@ -1,0 +1,2 @@
+# VALID · Attribuer l’écart d’horloge sans choisir un meilleur horaire
+D1-869/D1-871 et H1-957/H1-959, sous les deux conventions publiées. À étiquettes, repères, seuils et origines identiques, compter les décisions où la correction d’horloge a réparé une erreur et celles où elle l’a créée ; décomposer en mêmes prédictions et bascules. Donner les écarts de BA par année et de Brier global. Les années calendaires voisines ne constituent pas une validation indépendante. Aucun ajustement, nouvel horaire ou publication par cas. Deux répétitions identiques.
