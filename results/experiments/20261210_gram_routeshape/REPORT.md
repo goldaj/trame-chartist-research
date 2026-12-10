@@ -1,0 +1,9 @@
+# GRAM · ROUTESHAPE : le mot précédent change la règle, pas le passé
+Deux mots clos de même signe font passer le prochain mot à **RUPTURE** (chercher une paire de signes opposés). Sinon, le prochain mot reste en **ÉCHO** (chercher une répétition). La règle est fixée avant sa première lettre, les plats ne font qu’avancer l’horloge et une censure ne réécrit rien. À la différence d’un changement d’alphabet sur des tranches fixes, les positions de fermeture peuvent changer.
+
+- Le même suffixe `++-` ferme après deux signes si les deux mots précédents finissaient différemment, après trois si leurs fins étaient égales. Les deux mots antérieurs restent inchangés.
+- Sur 4 096 suites binaires et 6 561 ternaires uniformes, l’histogramme agrégé des durées et censures est **identique** aux trois témoins (deux grammaires fixes et alternance mécanique). Les positions de vraies fermetures diffèrent de l’alternance sur **4 096/4 096** suites binaires et **5 188/6 561** ternaires. **111 500 vérifications** des prolongements passent. Explication : sur ce bruit symétrique, après le premier signe actif, une nouvelle lettre active a une chance sur deux de satisfaire l'une ou l'autre règle, même conditionnellement à l’état déjà lu.
+  
+**Pilote proposé, non lancé :** sur les mêmes origines CUT/TWIN, comparer ROUTESHAPE aux trois témoins et à un routeur qui ignore les deux signes des mots précédents mais reproduit la fréquence des choix et des durées estimée en TRAIN. Coder séparément censure, durée, signe terminal et identité de la règle ; masquer route et frontières par des ablations distinctes. Sur marché, vérifier les écarts de durée plutôt que supposer l’égalité du banc artificiel. L’égalité sous bruit ne constitue pas un signal BTC ni une nouvelle grammaire de marché testée.
+
+[Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/gram_routeshape.py) · [Agrégats synthétiques](metrics.json). Deux exécutions identiques.
