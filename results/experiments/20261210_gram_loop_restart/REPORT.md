@@ -1,0 +1,6 @@
+# GRAM · LOOP-ERASE ne se réamorce pas sur le suffixe seul
+Sur 390 625 marches synthétiques à huit lettres, tronquer le passé à six lettres change **46 094** décisions de fermer la dernière frontière (11,8 %), dont 21 038 fermetures inventées et 25 056 manquées. Pour **9 612 des 15 625 suffixes** à six lettres, le même suffixe peut fermer ou non selon l’historique de deux lettres qui le précède. À quatre lettres de chauffe : 63 082 décisions différentes ; à deux : 79 914. Ces proportions ne valent que pour l'énumération uniforme.
+
+Exemple : le suffixe `−2,−2,−2,−1,+2,+2` ferme son dernier détour si l'état initial relatif contient les niveaux `−3,−2,0`, mais pas s'il contient `+4,+2,0`. La pile relative intégrale suffit à reprendre la lecture : elle code exactement, par translation, tous les niveaux encore candidats au retour. Comparée à une implémentation en niveaux absolus sur les 15 625 mots de longueur six ; deux calculs identiques.
+
+Le pilote H1-961 reste défini par des fenêtres indépendantes : ce n’est pas un erratum de son score. Pour une variante en continu, conserver la pile au point de reprise ou traiter la lecture froide comme un autre modèle à comparer. Aucun prix, aucun fit. Rejouer : `python research/trame_parallel/gram_loop_restart.py`.
