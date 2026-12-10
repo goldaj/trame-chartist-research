@@ -1,0 +1,5 @@
+# WORLD · Le catalogue FR2004 mélange plusieurs calendriers
+
+2015–2021 contient 635 dates de **toutes les catégories**, dont 365 mercredis et 270 autres jours. Il est donc incorrect de les compter comme autant de semaines de stress du Trésor. Dans deux vérifications ciblées, [20 janvier 2015](https://markets.newyorkfed.org/api/pd/get/asof/2015-01-20.json) et [23 mars 2020](https://markets.newyorkfed.org/api/pd/get/asof/2020-03-23.json), les deux clés de règlement hors TIPS sont absentes ; elles sont toutes deux présentes aux mercredis suivants. Les deux régimes pré-2015 ont 105 dates sur l’intervalle, toutes des mercredis. Ces vérifications n’autorisent pas à éliminer toutes les dates non mercredi : filtrer par présence des bonnes clés, et vérifier l’heure réelle avant de joindre au marché.
+
+[Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/world_primary_dealer_calendar_v2.py) · [Métriques et dates](metrics.json). Empreinte de la liste de métadonnées seule ; aucune valeur ni fit. Le premier parseur a échoué parce que la liste et les fiches emploient des noms de clés différents, rectifié avant agrégation.
