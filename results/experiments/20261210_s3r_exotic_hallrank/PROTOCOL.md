@@ -1,0 +1,3 @@
+# H1-1025 · Trois leaders possibles sans consensus
+
+Geler avant fit : douze corps horaires ±10 pb, trois sources (nombre d'heures, nombre d'épisodes contigus, dernière apparition). Première attribution bijective de leurs leaders possibles, sans symbole en tête des trois même en cas d’égalité. Comparer à l'attribution qui autorise un consensus sur toutes les dates et sur le masque strict, aux leaders garantis sans égalité en tête, aux trois rangs stricts, à la durée pure et aux marginales. Conditions de Hall et témoins exacts, même retrait t−3 h, 43 800 origines, CUT, deux TRAIN et tête Ridge, IC par mois et double rejeu, réserve fermée.
