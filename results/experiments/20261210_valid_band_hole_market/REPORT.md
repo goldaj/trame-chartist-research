@@ -1,0 +1,5 @@
+# VALID — les deux retours de bande ferment aux mêmes instants sur BTC
+
+**Aucune différence de frontière** sur 43 800 origines horaires ou 1 826 quotidiennes. Les deux règles ferment 42 426 et 1 817 fois respectivement, sans un seul premier retour superposé. L’identité n’est pas due uniquement à la borne sur les trous courts : **1 224** retours H+1 et **112** J+1 suivent au moins trois fenêtres vides, où une différence était permise mais ne s'est pas produite. Le modèle long H+1 change pourtant sept décisions face au témoin au même masque ; on ne peut pas les attribuer à un changement de la coupe sur les origines évaluées. À J+1, zéro décision diffère.
+
+Il faut distinguer le registre des mécanismes qui diffèrent en général de l'exposition locale à leur différence. Pour ce test, ne pas promouvoir le très petit écart de score comme apport du nouveau découpage. [Protocole avant audit](https://github.com/goldaj/trame-chartist-research/commit/1684e4726da3b9e6747685d151403883c65786ef), contrôle UTC/DST, deux passes identiques, aucun réentraînement et réserve fermée.
