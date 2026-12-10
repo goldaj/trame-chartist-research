@@ -1,0 +1,3 @@
+# H1-1024 · Rythmes sans pulsation commune
+
+Avant ajustement : dans les 96 corps horaires clos t−3 h, un événement est un corps d'amplitude log strictement supérieure à 75 pb. On ferme au premier quatrième événement dont les trois espacements des quatre derniers événements ont un diviseur non trivial chacun deux à deux mais aucun commun aux trois. Témoins : seul PGCD global égal à 1, exactement une paire coprime, PGCD global sur le masque principal, durée seule et marginales. Seuil et fenêtre fixes, aucune retouche pour enrichir un motif rare. Même 43 800 origines, CUT, deux TRAIN et correction Ridge, seuil historique et bootstrap mensuel. Contrôles proches de 31 unités, deux reproductions et réserve fermée.
