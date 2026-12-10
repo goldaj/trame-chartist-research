@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [DÉSACCORD PARTIEL DES VOIX](experiments/20261210_s3r_exotic_shear/REPORT.md) : 55,675 % contre 55,714 % CUT et 55,686 % pour le témoin au même masque.
+
 - [TROIS LEADERS POSSIBLES](experiments/20261210_s3r_exotic_hallrank/REPORT.md) : 55,683 % contre 55,714 % CUT ; les ex æquo n’apportent pas de gain robuste.
 
 - [SANS PULSATION COMMUNE](experiments/20261210_s3r_exotic_nobeat/REPORT.md) : aucune coupe stricte sur 43 800 origines ; le témoin PGCD simple donne 55,752 % sans gain confirmé.
