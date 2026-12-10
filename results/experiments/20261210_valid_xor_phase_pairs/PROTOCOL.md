@@ -1,0 +1,2 @@
+# VALID — dépendance à la phase du triangle multi-échelles
+Comparer, sur les seuls fichiers épinglés H1-1046 et D1-946, les décisions lorsque la phase des trois relations tourne d’un cran. Faire apparaître le groupe principal TRAIN long, TRAIN court préexistant seulement comme contrôle de sensibilité, et comparaison appariée au témoin de répétition locale et à CUT/TWIN. Aucun coefficient choisi ni nouveau fit, dates pré-2022, deux sorties exactes, pas de prévision par cas.
