@@ -1,0 +1,3 @@
+# H1-1069 · Le symbole est-il entouré par deux voisins égaux ?
+
+Conserver strictement le masque de H1-1068. Catégoriser l’insertion unique par voisins égaux ou différents et isoler durée + bit d’égalité. Comparer à l’ancien token, durée seule, histogramme et à des modèles dont le contenu de coupe ne s’allume que dans un des deux contextes. Les mêmes dates sont évaluées (pas d’abstention). TRAIN standard, 43 800 origines, CUT, deux exécutions identiques à un seul CPU dans un budget total de 60 s au calcul. Cas privés, pas de réserve 2022–26. Variante d’encodage, pas de nouvelle frontière canonique.
