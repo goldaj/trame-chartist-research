@@ -1,0 +1,3 @@
+# GRAM · OPPOSITION-JOINTE
+
+Pour les mêmes mots ternaires et poids centrés que LATENCE-MOMENT, examiner l’opposition stricte moment×cumul <0 sous chaque remplacement simultané des neutres par ±1. Contrairement à la double robustesse marginale, cela autorise moment et cumul à changer ensemble de signe. Pour un nombre k fixé de signes positifs latents, le cumul est fixé ; les moments extrêmes sont obtenus en attribuant +1 aux k poids les plus petits ou plus grands. Comparer à l’énumération de toutes les affectations sur les 6 561 mots de longueur huit et leurs préfixes à partir de quatre. Aucun prix ni fit.
