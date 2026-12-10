@@ -11,6 +11,7 @@ from research.token_grammar.minutelength_h1_814 import gather,fit
 
 from research.token_grammar.recencyfreq_h1_1020 import words,coords,W,cuts
 from research.trame_parallel.valid_recent_runs import episode,compare
+from research.trame_parallel.valid_midnight_marker import check_midnight
 PROTOCOL="D1-925-preregistered"
 
 def check():
