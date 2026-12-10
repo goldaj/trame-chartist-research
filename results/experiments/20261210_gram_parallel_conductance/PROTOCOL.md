@@ -1,0 +1,3 @@
+# GRAM · Conductance collective contre meilleure branche
+
+Chaque voie reçoit à chaque pas un nouveau chemin parallèle, de résistance 1, 2 ou 3 issu d'un rang causal. Préférer une voie soit selon le meilleur chemin individuel (résistance minimale), soit selon la conductance totale (somme des inverses). Ignorer les égalités ; attendre un accord strict puis couper au premier désaccord strict. Le gagnant est celui de la conductance. Vérifier contre calcul exact à dénominateur commun sur toutes les paires ternaires de six valeurs. Chercher même multiensemble des résistances mais temps de fermeture différent après réordonnancement. Futur contrôle BTC : durée seule, histogrammes, décalage d'une voie, meilleur chemin vs somme arithmétique. Aucun fit ici.
