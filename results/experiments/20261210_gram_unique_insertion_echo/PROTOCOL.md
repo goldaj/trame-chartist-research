@@ -1,0 +1,3 @@
+# GRAM · Retrouver l’emplacement unique d’une insertion
+
+Au premier préfixe de longueur impaire ≥7, la seconde moitié contient un symbole de plus que la première. Fermer si elle reproduit la première moitié en supprimant exactement un symbole d’intérieur, si cet emplacement est le seul valable, et si le motif d’origine n’est pas constant. Témoins : existence d’une suppression intérieure non nécessairement unique, et suppression incluant les bords. Énumérer tous les mots binaires de longueur impaire 7 à 15, vérifier symétrie du complément et stabilité des décisions sur les préfixes. Chercher même histogramme, bords et témoins avec coupe stricte différente. Aucun fit ni prix.
