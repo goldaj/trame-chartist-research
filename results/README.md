@@ -1,6 +1,7 @@
 # Analyses et preuves expérimentales
 
 ## Grammaires indépendantes et frontières de motifs
+- [H1-1070 CONFLIT DE NORMES](experiments/20261210_s3r_exotic_loss_split/REPORT.md) : 55,654 % contre 55,714 % CUT et 55,656 % à durée seule.
 - [H1-1069 VOISINS DE L’INSERTION](experiments/20261210_s3r_exotic_insertion_neighbors/REPORT.md) : 55,668 % contre 55,714 % CUT ; les vrais motifs ternaires ne sont que 20.
 - [H1-1068 INSERTION UNIQUE](experiments/20261210_s3r_exotic_unique_insertion_echo/REPORT.md) : 55,655 % contre 55,714 % CUT et 55,683 % sans le symbole inséré.
 - [H1-1067 SIMPSON PAR VOLUME](experiments/20261210_s3r_exotic_simpson_volcells/REPORT.md) : 55,662 % contre 55,714 % CUT à seulement 228 clôtures.
