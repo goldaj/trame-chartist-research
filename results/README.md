@@ -121,6 +121,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [937 CYCLE DES ARÊTES IMPAIRES](experiments/20261210_s3r_d1_cycleparity/REPORT.md) : 54,054 % contre 54,521 % pour TWIN, et 54,656 % pour le premier retour simple.
 - [936 CIRCUITS RÉCIPROQUES DISJOINTS](experiments/20261210_s3r_d1_circuits/REPORT.md) : 53,902 % contre 54,521 % pour TWIN, et 54,275 % pour la durée seule.
 - [935 MÉMOIRE DE PILE À FRONTIÈRE CONSTANTE](experiments/20261210_s3r_d1_stackmemory/REPORT.md) : 54,334 % contre 54,521 % pour TWIN, et mêmes directions que l’aire totale seule.
 - [934 PIVOTS MIROIRS SYNCHRONES](experiments/20261210_s3r_d1_syncpivot/REPORT.md) : 54,944 % contre 54,521 % pour TWIN, mais 55,003 % pour la durée seule.
