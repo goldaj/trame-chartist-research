@@ -1,0 +1,2 @@
+# GRAM · En ternaire, l’excès conjoint est-il encore un alias ?
+Préenregistrement synthétique : dénombrer à cinq positions les écarts entre première antichaîne conjointe de taille trois et premier dépassement des deux largeurs marginales. Contrôler chaque préfixe par énumération de sous-ensembles et vérifier l’équivalence opérationnelle avec `largeur≥4 OU (largeur≥3 et aucune sous-suite marginale strictement décroissante de longueur 3)`. Fixture corps 2102 avec volume 1110 ou 0111, histogrammes égaux. Aucun prix ni fit ni entrée canonique supplémentaire.
