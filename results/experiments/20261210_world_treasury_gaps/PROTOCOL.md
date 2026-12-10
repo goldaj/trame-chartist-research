@@ -1,0 +1,2 @@
+# WORLD · Pente et courbure à travers les coupures calendrier
+Sur les fichiers Treasury XML déjà épinglés 2017–21, reprendre les seuils de WORLD-TREASURY-CURVEBEND. Sur les paires successives dont la date finale est en 2020–21, compter transitions de courbure cachées par la pente et séparer écart d’un jour et écart plus grand. Aucun lag appliqué à BTC, aucune garantie de millésime ni heure de première diffusion. Une fixture vendredi–lundi–mardi fixe l’horloge.

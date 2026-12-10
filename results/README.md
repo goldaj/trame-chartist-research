@@ -1961,3 +1961,9 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 - D1-881 [CHRONO-SETTLE](experiments/20261210_s3r_d1_chronosettle/REPORT.md) : 53,173 % après persistance sur trois heures, contre 54,521 % TWIN.
 
 - D1-882 [DECOUPLE](experiments/20261210_s3r_d1_decouple/REPORT.md) : 54,773 % contre 56,501 % TWIN à cohortes appariées.
+
+- D1-883 [NULL-BRIDGE](experiments/20261210_s3r_d1_nullbridge/REPORT.md) : 55,565 % contre 56,501 % TWIN sur dates appariées.
+
+- [world_treasury_gaps](experiments/20261210_world_treasury_gaps/REPORT.md) : diagnostic sans nouvel ajustement BTC.
+
+- [gram_decouple_batch](experiments/20261210_gram_decouple_batch/REPORT.md) : diagnostic sans nouvel ajustement BTC.

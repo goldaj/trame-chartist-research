@@ -1,0 +1,125 @@
+{
+  "examples": {
+    "order_changes_direct_vs_neutral": [
+      {
+        "determinants": [
+          -1,
+          0,
+          1
+        ],
+        "direct": false,
+        "intermediate": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "neutral": true,
+        "table": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "terminal": [
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "determinants": [
+          -1,
+          -1,
+          1
+        ],
+        "direct": true,
+        "intermediate": [
+          0,
+          1,
+          1,
+          2
+        ],
+        "neutral": false,
+        "table": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "terminal": [
+          1,
+          1,
+          1,
+          2
+        ]
+      }
+    ],
+    "two_step_margin_guard_not_automatic": [
+      {
+        "determinants": [
+          -1,
+          0,
+          1
+        ],
+        "direct": false,
+        "intermediate": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "neutral": true,
+        "table": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "terminal": [
+          2,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "determinants": [
+          -1,
+          0,
+          1
+        ],
+        "direct": false,
+        "intermediate": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "neutral": true,
+        "table": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "terminal": [
+          2,
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "groups": {
+    "strict_paths_0;margin_guard_False": 480,
+    "strict_paths_0;margin_guard_True": 212,
+    "strict_paths_1;margin_guard_True": 584,
+    "strict_paths_2;margin_guard_False": 364,
+    "strict_paths_2;margin_guard_True": 2620
+  },
+  "initial_cells_0_to_8": true,
+  "strict_batch_flips": 4260
+}

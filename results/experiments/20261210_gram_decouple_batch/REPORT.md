@@ -1,0 +1,4 @@
+# GRAM · La somme ne conserve pas l’ordre de traversée
+Le même lot de deux observations peut passer par zéro dans un ordre et inverser directement le déterminant dans l’autre : (0,1;1,1) mène à (1,1;1,2) par les chemins −1→0→+1 et −1→−1→+1. Une garde marginale n’est plus automatique quand deux ajouts sont agrégés : (0,1;1,1)→(2,1;1,1) inverse signe et majorités.
+
+Sur les **4 260** inversions strictes aux extrémités, 584 (13,7 %) portent un chemin directement inversé dans un seul des deux ordres, 692 (16,2 %) ne s’inversent directement dans aucun, et 844 (19,8 %) violent la garde marginale si on ne voit que les extrémités. Ce décompte est synthétique, pas une fréquence de marché. Pour un token multi-échelle, conserver un champ d’ambiguïté d’ordre ou les sous-événements réellement horodatés ; ne pas inventer l’ordre à partir du total. Pas de nouvelle grammaire testée sur historique. Rejouer : `PYTHONPATH=. python research/trame_parallel/gram_decouple_batch.py`.

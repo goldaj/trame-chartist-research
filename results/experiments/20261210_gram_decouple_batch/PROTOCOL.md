@@ -1,0 +1,2 @@
+# GRAM · Les frontières dépendent-elles de l’ordre dans un lot ?
+À l’aide de tables synthétiques (quatre cellules initiales 0–8), parcourir les dix paires multiensembles d’ajouts unitaires et leurs deux ordres, sans cours. Lorsque le déterminant global s’inverse strictement, examiner frontière directe et via zéro à entrée/sortie identiques, et vérifier si la garde marginale survit. Fixer un contre-exemple minimal. Aucun ajustement ni accès à la réserve.
