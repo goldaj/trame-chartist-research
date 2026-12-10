@@ -1811,6 +1811,7 @@ Ne pas publier de données privées, labels réservés, secrets ou données/poid
 
 - H1-928 [WORLDHOUR](experiments/20261209_s3r_exotic_worldhour/REPORT.md) : token entier 143/6 599 contre 42/6 599, aucune des 17 annonces macro ; direction non lue.
 - WORLD [Attribution des erreurs du token complet](experiments/20261210_world_failure_budget/REPORT.md) : corriger fictivement toute la macro laisse inchangés 143 mots horaires exacts et 6 quotidiens ; erreurs de marché simultanées.
+- WORLD [Décision conjointe état et contenu](experiments/20261210_world_joint_decision/REPORT.md) : à probabilités inchangées, 145 mots horaires contre 143, 6 quotidiens inchangés. Aucun événement macro exact parmi 20 options.
 
 - D1-842 [EDITIONTREE](experiments/20261209_s3r_d1_editiontree/REPORT.md) : arbres pondérés par annonces 49,803 % contre TWIN 56,348 % sur 261 jours ; mêmes décisions sans chiffres macro.
 
