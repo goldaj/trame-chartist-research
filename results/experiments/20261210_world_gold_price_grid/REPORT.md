@@ -1,0 +1,7 @@
+# WORLD — la grille des clôtures PAXG change bel et bien
+
+Avant août 2021, les écarts non nuls ont un plus grand diviseur commun empirique de **0,01 USDT** ; seulement **10/740** sont des multiples de 1 USDT en juillet. À partir du **28 août**, plus de 90 % des mouvements non nuls sont sur le dollar entier pour au moins sept jours admissibles d’affilée. En septembre **712/712 niveaux de clôture** sont entiers (586/587 mouvements non nuls aussi : le mouvement de raccord peut comparer à une clôture hors de cette sélection). D’octobre à décembre, **1 774/1 774 mouvements non nuls** sont des multiples de 1 USDT. Le taux de clôtures identiques passe de 4/744 en juillet à 125/712 en septembre. Le saut de granularité dans les archives coïncide avec celui du symbole neutre ; ce n’est ni l’arrondi de l’encodeur, ni une preuve que le tick officiel de la place a changé, ni une preuve que la granularité explique à elle seule tous les neutres.
+
+La suite utile est d’évaluer deux témoins **causaux** sur régime commun : grille comparable sur toute la période (coarsen historique avec pas connu à l’origine) et géométrie haute/basse intrabougie qui survit à la même clôture. Un détecteur à sept jours ne peut annoncer la bascule le premier jour qu'a posteriori. Vérifier la formation des niveaux ou l’historique de la source avant de généraliser. Aucun nouveau fit et aucun gain de prévision directionnelle.
+
+[Protocole avant audit](https://github.com/goldaj/trame-chartist-research/commit/57078396dc91d6f92cca19377e46d5d89c681dc0), deux passes identiques, réserve fermée.
