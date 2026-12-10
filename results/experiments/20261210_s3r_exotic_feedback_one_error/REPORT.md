@@ -1,0 +1,5 @@
+# H1-1085 · RÉTROACTIONS À UNE ERREUR
+
+[Protocole](PROTOCOL.md), [empreintes](FREEZE.sha256) et [code](../../../research/trame_parallel/s3r_exotic_feedback_one_error.py) gelés avant fit. Premier préfixe où un seul automate est admissible avec une erreur d'émission au maximum. Contrôles de 65 536 paires synthétiques, deux exécutions identiques à l'octet.
+
+**36 569 clôtures** sur 43 800 origines, contre 28 923 pour l'absence de tolérance. **55,720 %** de précision équilibrée vs **55,714 %** CUT, mais **55,736 %** pour la durée seule et **55,740 %** pour le contenu retardé à frontières fixes. Exact : 55,648 %, histogrammes 55,698 %. Gain brut sur CUT +0,006 point, plus petit que l'écart défavorable à la durée (−0,016 point, intervalle apparié mensuel 95 % [−0,073 ; +0,044]). Fenêtres d'entraînement 2015–16/2012–16 : 55,686 % et 55,397 %, sous CUT. La tolérance permet d'obtenir plus de frontières sans établir un signal utile ; ne pas promouvoir. Pas de nouvelle famille, pas de réserve lue.
