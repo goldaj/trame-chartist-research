@@ -1,0 +1,3 @@
+# GRAM · COUPE EN PHASE À QUATRE DÉPARTS
+
+Avec quatre départs, la simultanéité n’est plus un simple filtre. Sur 16 384 mots, elle **retarde 736** premières fermetures et en **supprime 3 982** par rapport au témoin à fermetures non simultanées. Pour `[-2,-2,+1,-2,-2,-2,-2]`, le premier parseur ferme à 2, le témoin à 4, la paire synchrone à 5. À la différence de trois départs, deux parseurs peuvent rester ouverts après la première fermeture asynchrone d’une paire. Invariance au signe, préfixes et deux exécutions contrôlés. Aucun marché ; avant fit, isoler les retards, les suppressions et un témoin qui coupe à la même cadence sans conditions de simultanéité.
