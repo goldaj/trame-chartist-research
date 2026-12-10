@@ -186,6 +186,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [984 RÉTROACTIONS CACHÉES](experiments/results/experiments/20261210_s3r_d1_hidden_feedback/REPORT.md) : 1 190 clôtures ; 53,173 % contre 54,521 % TWIN et 53,444 % durée seule.
 - [983 ÉCART DE CADENCE STRICT](experiments/results/experiments/20261210_s3r_d1_rotation_positive_gap/REPORT.md) : 4 écarts stricts contre 41 conflits simples ; 53,851 % contre 54,521 % TWIN, identique à la durée seule.
 - [982 HORLOGES INCOMPATIBLES](experiments/20261210_s3r_d1_rotation_rate_conflict/REPORT.md) : 41 clôtures ; 53,851 % contre 54,521 % TWIN.
 - [981 COINS DES FUITES](experiments/20261210_s3r_d1_diagonal_corners/REPORT.md) : 52,656 % contre 54,521 % TWIN.
