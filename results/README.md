@@ -1,6 +1,7 @@
 # Analyses et preuves expérimentales
 
 ## Grammaires indépendantes et frontières de motifs
+- [H1-1048 : double équilibre](experiments/20261210_s3r_exotic_transport/REPORT.md) : 55,567 %, pas de gain.
 - [H1-1047 : majorité des phases](experiments/20261210_s3r_exotic_xorphase/REPORT.md) : 55,578 %, sous CUT.
 - [H1-1046 : trois voix incohérentes](experiments/20261210_s3r_exotic_xorvoices/REPORT.md) : 55,613 %, aucun gain robuste.
 - [H1-1045 : 15 seuils uniformes](experiments/20261210_s3r_exotic_rationalgrid/REPORT.md) : 55,682 %, aucun gain robuste.
