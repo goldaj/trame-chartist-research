@@ -1,4 +1,4 @@
-# Registre · 360 grammaires distinctes vérifiées au sens retenu
+# Registre · 361 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -472,3 +472,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - H1-1031 [DEUX TRAVERSÉES DU MÊME PIVOT](../../results/experiments/20261210_s3r_exotic_pairedpivot/REPORT.md) : clôture sur deux patrons ordinaux partageant exactement une ancre antérieure à leurs deux derniers sommets.
 - H1-1032 [PIVOTS MIROIRS SYNCHRONES](../../results/experiments/20261210_s3r_exotic_syncpivot/REPORT.md) : fermeture conditionnée à la simultanéité des deux premières clôtures de pivots miroirs, et non à leur simple présence.
 - H1-1033 [CIRCUITS RÉCIPROQUES DISJOINTS](../../results/experiments/20261210_s3r_exotic_circuits/REPORT.md) : appariement disjoint complet de quatre états prix–volume par deux échanges réciproques déjà observés.
+- H1-1034 [CIRCUITS ENTRELACÉS](../../results/experiments/20261210_s3r_exotic_crosscircuit/REPORT.md) : appariement réciproque disjoint dont les intervalles historiques d'ouverture et de retour doivent s'entrelacer.
