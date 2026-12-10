@@ -1,0 +1,3 @@
+# VALID · COIN-MASSE sur les fenêtres BTC
+
+Sur les mêmes origines, **5 109 / 43 800 (11,7 %)** à H+1 et **194 / 1 826 (10,6 %)** à J+1 ferment avec COIN-MASSE. Les frontières diffèrent de celles du témoin « point inédit dans la boîte » sur **19 037 (43,5 %)** heures et **799 (43,8 %)** jours. Une grande partie de la différence est une suppression (18 464 et 773) : parmi les fermetures restantes, **573** et **26** sont déplacées. Le contrôle à seuil de masse stricte n’est donc plus un quasi-doublon, mais la différence principale est un filtrage ; tester contre durée et contre le témoin restreint aux mêmes fenêtres. 16 384 fixtures synthétiques, deux rejeux exacts, pas de fit ni réserve.
