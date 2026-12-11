@@ -1,0 +1,3 @@
+# VALID · Période et contexte, sensibilité TRAIN et millésime
+
+Deux audits identiques, aucun réajustement. À J+1, 54,919 % avec TRAIN 2012–16 contre TWIN 54,521 %, soit +0,398 point (IC95 mensuel [−0,520 ; +1,377]). L’écart reste positif en retirant chacune des années à tour de rôle (+0,112 à +0,752 point), mais il n’est pas précis, le Brier est plus mauvais que TWIN et le TRAIN principal reste à 54,029 %. À H+1, TRAIN 2015–16 donne 55,752 % contre 55,714 % CUT (+0,038 point, IC95 [−0,046 ; +0,122]) ; écart positif sans chacune des années mais absent au TRAIN principal. Comme les meilleurs TRAIN diffèrent selon l’horizon, ne pas sélectionner a posteriori et ne pas confondre ce contrôle avec réplication hors échantillon. Réserve fermée.
