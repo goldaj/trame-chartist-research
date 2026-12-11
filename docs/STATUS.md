@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **412 grammaires distinctes**, **2 165 cycles et audits** (1133 horaires, 1032 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **412 grammaires distinctes**, **2 166 cycles et audits** (1133 horaires, 1033 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : UNE SUPPRESSION SURVIVANTE](../results/experiments/20261211_s3r_d1_squarefragile_survivor/REPORT.md) : 30 clôtures, 18 fenêtres disjointes ; aucun ajustement faute de 40 motifs TRAIN.
 - [H+1 : UNE SUPPRESSION SURVIVANTE](../results/experiments/20261211_s3r_exotic_squarefragile_survivor/REPORT.md) : 700 clôtures mais seulement 383 fenêtres disjointes ; 55,713 %, identique à l’indice masqué.
 - [J+1 : FRAGILITÉ SOUS SUPPRESSION](../results/experiments/20261211_s3r_d1_squarefragile/REPORT.md) : 25 clôtures, 19 fenêtres disjointes ; aucun ajustement faute de 40 motifs TRAIN.
 - [H+1 : FRAGILITÉ SOUS SUPPRESSION](../results/experiments/20261211_s3r_exotic_squarefragile/REPORT.md) : 480 clôtures, 385 sans chevauchement ; 55,714910 %, identique à la durée et à l’histogramme.
