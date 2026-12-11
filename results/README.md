@@ -216,6 +216,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [1013 PÉRIODE ET CONTEXTE](experiments/20261211_s3r_d1_second_order_period/REPORT.md) : 84 frontières fixes ; 54,029 %, même score sans les champs.
 - [1012 MÉMOIRE LOCALE RÉPÉTÉE](experiments/20261211_s3r_d1_second_order_repeated/REPORT.md) : 84 clôtures ; 54,029 % contre 54,521 % TWIN.
 - [1011 CERTIFICATS TRIPLES](experiments/20261211_s3r_d1_monotone_triples/REPORT.md) : 25 frontières fixes, chacune à un certificat ; aucune décision changée.
 - [1010 MONOTONE NON ADDITIF](experiments/20261211_s3r_d1_monotone_nonlinear/REPORT.md) : 25 clôtures ; 53,775 % contre 54,521 % TWIN.
