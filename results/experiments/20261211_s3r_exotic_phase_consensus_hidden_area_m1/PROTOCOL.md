@@ -1,0 +1,3 @@
+# H1-1250 — Horaire robuste à ±15 minutes
+
+Sur les mêmes bougies M1, mêmes début, fin et volumes, déplacer les coupes internes de −15, 0, +15 minutes sans ajouter de prix (les blocs aux bords peuvent être partiels). À t−3 h, comparer aires complètes et agrégées aux échéances 120/180 minutes. Token principal = opposition stricte fine/grossière dans les trois lectures. Témoins majorité, union, centre, conflit entre aires grossières, coarse-only, durée seule et toujours-dernière-échéance sur le même support. Paramètres et décodeur inchangés par rapport à H1-1249 : TRAIN long/court/étendu avant 2017, 40 événements minimum, contrôle de 180 minutes, CUT, embargo et seuil identiques, deux replays privés, réserve fermée.
