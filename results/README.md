@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1219](experiments/20261211_s3r_d1_h1_bivariate_median_seal/REPORT.md) : Médianes prix-volume du même paquet après désaccord : 53,284 % contre TWIN 54,521 %, durée seule 53,445 %.
+
 - [H1-1320](experiments/20261211_s3r_exotic_m1_head_block/REPORT.md) : Frontière file-pile : 55,610 % contre CUT 55,714 %, témoin de volume alterné 55,659 %.
 
 - [D1-1218](experiments/20261211_s3r_d1_h1_sixhour_head_block/REPORT.md) : File contre pile sans contournement : 53,335 % contre TWIN 54,521 %, inventaire libre 52,674 %.
