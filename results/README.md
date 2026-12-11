@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1185](experiments/20261211_s3r_d1_warp_ten_neutral/REPORT.md) : Alignements à dix lettres : 50 fermetures TRAIN, ajustement possible mais 54,105 % contre TWIN 54,521 %.
+
 - [H1-1286](experiments/20261211_s3r_exotic_warp_ten_neutral/REPORT.md) : Alignements jusqu’à dix lettres : 55,713 % contre CUT 55,714 %, zéro masqué au même score.
 
 - [D1-1184](experiments/20261211_s3r_d1_periodic_repair_disjoint/REPORT.md) : Réparations rythmiques : 35 fermetures TRAIN long, pas de fit ; historique étendu 53,843 %.
