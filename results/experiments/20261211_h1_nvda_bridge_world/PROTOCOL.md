@@ -1,0 +1,5 @@
+# H+1 · Un démenti d’écart NVIDIA enrichit-il CUT ?
+
+Utiliser les bougies D1 de l’action NVDA/USD [épinglées](../20261211_world_nvda_stock_d1_2017_2021/REPORT.md), pas le CFD. Cible BTC/USD et CUT cycle 54 inchangés. Chaque séance NVDA n’est accessible qu’après 06 h UTC le lendemain calendaire (délai supposé, pas attesté), strictement avant l’origine BTC. Ne rien réviser lorsque l’âge atteint 24 h ; la cohorte appariée exige disponible aussi une séance observée précédente. Jamais de remplissage d’un marché fermé.
+
+Écart = signe ouverture NVDA moins clôture précédente. Si le bas passe strictement sous l’ouverture pour un écart positif, ou le haut strictement au-dessus pour un écart négatif, le bras pont vote l’inverse du signe de l’écart. Témoins : CUT, même masque et signe de la clôture contre l’ouverture, même masque et inverse du signe de l’écart de la séance précédente ; et version où le démenti doit rester visible à la clôture. Valeur zéro ou inconnue : CUT. Comparaison agrégée par année et globale, précision équilibrée et réparations, exactitude du regroupement et deux rejeux, aucun fit ni données réservées.
