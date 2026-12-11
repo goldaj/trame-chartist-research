@@ -1,0 +1,3 @@
+# H1-1296 · protocole
+
+[GRAM](../20261211_gram_switch_revisit_escape/REPORT.md). Les deux derniers tokens terminés décident, par hausse de l'efficacité |net|/masse, entre revisite d'un niveau et franchissement ±3 sur le token suivant. La règle est fixée avant sa première lettre, min 2 max 6. Contrôles : chaque règle fixe, dernier token seul, alternance fixe et tirage indépendant aux fréquences TRAIN ; ablations durée seule et dernier token. Même support après échauffement continu 64 lettres par segment UTC, t−3 h, fit chronologique embargo 20 heures, références CUT et grille 43 800 origines. Témoins orientés pour le temps plutôt que le seuil retenu post hoc ; aucune optimisation sur MONITOR, réserve fermée, deux replays privés.
