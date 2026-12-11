@@ -1,0 +1,5 @@
+# WORLD · Le même taux fixe cache une remontée des frais
+
+[L’archive Freddie Mac](https://www.freddiemac.com/pmms/archive?year=2017) et le [tableau FFIEC](https://www.ffiec.gov/ratespread/mortgagerates.htm) concordent sur trois dates et sept champs (trois taux, trois frais, marge du 5/1). Ils ne sont pas indépendants : FFIEC attribue ces champs à Freddie Mac. Du 19 au 26 janvier, le 30 ans gagne 10 pb, le variable 5/1 perd 1 pb et les frais du fixe 30 ans reculent de 0,1 point. Le 2 février, le taux fixe 30 ans est inchangé, mais les frais du fixe reprennent ces 0,1 point et le variable avance de 3 pb. Un token qui garde seulement le fixe confond le 26 janvier et le 2 février. La marge 5/1 est inchangée dans les trois cas, ce n’est pas le taux variable.
+
+Les originaux n’ont pas été récupérés pour ces trois dates avec les sources testées. La porte d’accès reste donc nulle : ce sont des exemples de structure, pas des données injectées dans le replay ni des résultats BTC. Les deux originaux déjà vérifiés des 5 et 12 janvier sont inchangés. [Protocole](PROTOCOL.md) · [Code](check.js) · [Mesures](metrics.json), deux calculs identiques.
