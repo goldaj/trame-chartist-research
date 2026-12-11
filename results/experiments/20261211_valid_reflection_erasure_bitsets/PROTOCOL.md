@@ -1,0 +1,3 @@
+# VALID · Effacement unique : vérification par masques
+
+Pour chaque préfixe, construire indépendamment les deux masques d’effacement admissible (un bit par position, plus un bit jamais effacé). Les deux axes sont réparables individuellement si les masques sont non vides ; une réparation conjointe existe si leur intersection est non vide. Comparer à la programmation dynamique du test GRAM pour 65 536 mots. Puis exclure aussi les conflits où une vue est déjà palindromique, et compter les changements de frontière. Publier témoin du plus grand coût conjoint aux fermetures. Pas de marché.
