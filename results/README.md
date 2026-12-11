@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1230](experiments/20261211_s3r_exotic_unique_excursion_rephase/REPORT.md) : Excursion à phase unique : 55,692 % contre CUT 55,714 %, 8 646 fermetures. Pas de gain.
+
 - [D1-1128](experiments/20261211_s3r_d1_transport_between_nonmixture/REPORT.md) : Intermédiaire de transport : 54,173 % contre TWIN 54,521 %, 569 fermetures. Pas de gain.
 
 - [H1-1229](experiments/20261211_s3r_exotic_lyndon_sign_countermovement/REPORT.md) : Contre-mouvement de Lyndon : 55,711 % contre CUT 55,714 %, 2 728 fermetures. Pas de gain.
