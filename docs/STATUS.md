@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **533 grammaires distinctes**, **2 442 cycles et audits** (1272 horaires, 1170 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **533 grammaires distinctes**, **2 443 cycles et audits** (1272 horaires, 1171 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1171](../results/experiments/20261211_s3r_d1_phase_paired_jackknife/REPORT.md) : Deux temps : 17 fermetures TRAIN long, pas d’ajustement ; TWIN 54,521 % inchangé.
 - [H1-1272](../results/experiments/20261211_s3r_exotic_phase_paired_jackknife/REPORT.md) : Deux temps : 55,720 % contre CUT 55,714 %, au même score que la durée et l’histogramme seuls.
 - [D1-1170](../results/experiments/20261211_s3r_d1_rounded_debt/REPORT.md) : Dette d’arrondi : 53,716 % contre TWIN 54,521 % ; 54,961 % sur masque fermé, témoin sans pic au même score.
 - [H1-1271](../results/experiments/20261211_s3r_exotic_rounded_debt/REPORT.md) : Dette d’arrondi : 55,686 % contre CUT 55,714 % ; durée et histogramme font mieux que le candidat.
