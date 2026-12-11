@@ -1,0 +1,5 @@
+# D1-1081 · Désaccord entre deux parcours d’une grille
+
+Port exact de [H1-1181](../20261211_s3r_exotic_grid_scan_disagreement/REPORT.md). **238 clôtures sur 1 826 jours** (13,03 %, 153 disjointes), 203 en TRAIN. **54,563 % contre 54,521 % TWIN**, +0,042 point brut (IC mensuel [−1,221 ; +1,312] pp). La route locale complète fait 54,487 % contre durée 54,232 %, sous TWIN. Le parcours seul ne valide aucun gain. La porte sans garde ferme 477 fois, l’opposition des axes seuls 324 fois.
+
+Les témoins **volume 55,572 %** (+1,051 point brut) et **mèche retardée 55,114 %** (+0,593) méritent un audit apparié, pas une promotion. Volume retombe à 53,927 % avec TRAIN court et 54,656 % avec 2012 ; mèche retardée à 54,401 % et 54,673 %. Les 151/87 clôtures des pas 3/4 ont les mêmes contrôles temporels. t−2j, embargo 20j ; précontrôle UTC sur passages heure d’hiver/été réussi. Deux rejeux identiques, pré-2022 seulement. Code `research/token_grammar/grid_scan_disagreement_d1_1081.py`, SHA source BTC `9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8`.
