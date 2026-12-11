@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : RYTHMES LATENTS INCOMPATIBLES](experiments/20261211_s3r_d1_latent_period_joint_conflict/REPORT.md) : 17 clôtures, max 14 cas TRAIN : aucun ajustement du candidat ; TWIN inchangé à 54,521 %.
+
 - [H+1 : RYTHMES LATENTS INCOMPATIBLES](experiments/20261211_s3r_exotic_latent_period_joint_conflict/REPORT.md) : 55,690 % contre CUT 55,714 % ; 206 clôtures ; première opposition simple à 55,732 %.
 
 - [J+1 : LETTRE CRITIQUE CONTOURNÉE](experiments/20261211_s3r_d1_single_vertex_bypass/REPORT.md) : 13 clôtures, 6 cas TRAIN : aucun ajustement du candidat ; TWIN inchangé à 54,521 %.
