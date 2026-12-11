@@ -1,0 +1,3 @@
+# D1-1008 · Fenêtres fractionnées contre contiguës
+
+Port exact de H1-1108. Cinq couples tertile de corps × volume calibrés sur 24 jours ; première coupe où le groupe exige le fractionnement, bien que chaque paire puisse se placer sans fractionnement. Mêmes témoins et champs ; fixture 59 049 mots et 2 673 coupes de groupe. 1 826 origines, agrégation de 24 H1 entières sur UTC, coupe t−2j, embargo 20j, cible et TWIN figés. TRAIN primaire 2013–16 et fenêtres alternatives. Précontrôle UTC, deux replays CPU, intervalles par mois. Réserve fermée. Commande : `PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/split_jobs_d1_1008.py experiments-local/split_jobs_d1_1008/a` et `/b`.
