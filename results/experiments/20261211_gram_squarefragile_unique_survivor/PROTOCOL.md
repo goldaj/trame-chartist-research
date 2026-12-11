@@ -1,0 +1,3 @@
+# GRAM — Une suppression survivante sur mot sans carré
+
+Pré-enregistrement synthétique : même alphabet, fenêtre et longueurs que SQUAREFRAGILE, mais la fermeture exige exactement une suppression intérieure qui conserve l’absence de carré, et au moins un plus petit carré de période >1 parmi les autres suppressions. L’indice de la suppression survivante est l’information à vérifier. Énumérer tous les mots ternaires de 9 lettres, comparer à la règle stricte, leur recouvrement, la permutation des lettres et un contre-exemple à longueur/histogramme de lettres et de périodes identiques. Deux relectures, aucun prix ou fit.
