@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1227](experiments/20261211_s3r_d1_oof_residual_router/REPORT.md) : Correction ciblée hors plis : 52,247 % contre TWIN 54,521 %, 517 décisions changées.
+
 - [D1-1226](experiments/20261211_s3r_d1_h1_ticket_mixed_meter/REPORT.md) : Délais mixtes transférés à J+1 : 0 fermeture TRAIN et 0 sur 1 826 jours ; aucun ajustement.
 
 - [H1-1327](experiments/20261211_s3r_exotic_m1_ticket_mixed_meter/REPORT.md) : Appariement à délais 1/2/4 : bascule possible, 3 clôtures TRAIN et 4 sur 43 800 origines, aucun fit.
