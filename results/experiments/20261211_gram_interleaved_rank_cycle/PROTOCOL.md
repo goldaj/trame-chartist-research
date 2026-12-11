@@ -1,0 +1,3 @@
+# GRAM · Compétition des rangs entre trois voix
+
+Les trois voix reçoivent cycliquement les lettres d’une fenêtre de neuf positions. Sur deux voix, le score est le nombre de comparaisons strictes gagnées moins le nombre perdu ; égalités neutres. Après un premier préfixe avec au moins deux lettres par voix et classement strict transitif, fermer à la première boucle stricte A>B>C>A ou inverse. Témoins : sans garde, allocation par blocs de trois, ordre inversé, et premier début d'inégalité comportant au moins un score pair à zéro. Énumérer tous les mots de neuf lettres sur quatre classes, pas de fit marché.
