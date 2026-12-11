@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1114](experiments/20261211_s3r_d1_robust_excursion_ambiguous_endpoint/REPORT.md) : [J+1 : EXCURSION UNIVERSELLE, FIN AMBIGUË](../results/experiments/20261211_s3r_d1_robust_excursion_ambiguous_endpoint/REPORT.md) : 53,631 % contre TWIN 54,521 % ; 203 fermetures. Aucun gain.
+
 - [H1-1214](experiments/20261211_s3r_exotic_robust_excursion_ambiguous_endpoint/REPORT.md) : [H+1 : EXCURSION UNIVERSELLE, FIN AMBIGUË](../results/experiments/20261211_s3r_exotic_robust_excursion_ambiguous_endpoint/REPORT.md) : 55,685 % contre CUT 55,714 %, 5 273 fermetures. Aucun gain.
 
 - [J+1 : LEADER À PROMOTION GRADUELLE](experiments/20261211_s3r_d1_precedence_list_disagreement/REPORT.md) : 53,258 % contre TWIN 54,521 % ; 1 071 clôtures. Aucun gain établi.
