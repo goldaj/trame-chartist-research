@@ -1,0 +1,3 @@
+# H1-1215 — couloirs à repos cadencé
+
+Chaque lettre ouvre deux voies voisines d'un anneau. Deux lectures avancent en sens opposés avec un repos simple permis mais jamais deux consécutifs. Fermer au premier préfixe à sens unique après coexistence ; coder durée, orientation et nombre de voies survivantes, sans âge constant. Huit lettres closes selon l'amplitude des 24 retours précédents. Témoins : repos libre, déplacement obligatoire, durée seule, histogramme sans segment, réflexion, inversion, volume et mèche retardée. Mêmes 43 800 origines, CUT gelé, TRAIN chronologique avec embargo, veto trois heures et deux replays privés, réserve fermée.
