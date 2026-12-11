@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1161](experiments/20261211_s3r_d1_release_order_running_balance/REPORT.md) : Ordre partiel simulé : 53,512 % contre TWIN 54,521 % ; témoin nominal routé 55,639 % exploratoire.
+
 - [H1-1262](experiments/20261211_s3r_exotic_release_order_running_balance/REPORT.md) : Ordre partiel synthétique : 55,671 % contre CUT 55,714 % ; 11 816 fermetures fragiles.
 
 - [D1-1160](experiments/20261211_s3r_d1_retrieval_metric_fracture/REPORT.md) : Fracture du rappel : 15 fermetures TRAIN long, pas de fit ; TWIN 54,521 % inchangé.
