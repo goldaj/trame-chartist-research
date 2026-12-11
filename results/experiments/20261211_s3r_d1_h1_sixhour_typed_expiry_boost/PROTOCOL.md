@@ -1,0 +1,3 @@
+# D1-1209 · Boosting progressif sur token six heures fixe
+
+Garder la représentation D1-1207. Reporter les paramètres H1-1310 (32/96 stades, quatre feuilles, 32 bacs et 64 observations minimales, pas 0,05, L2 0,3, graine 4417), sans arrêt anticipé sur MONITOR. Cible et référence TWIN sur les mêmes 1 826 jours ; TRAIN 2013–16 (primaire) ou 2015–16 (auxiliaire), embargo 20 jours. Témoins histogramme, durée et Ridge. Précontrôle UTC (72 rendements jusqu'à t−2d), deux relectures privées, réserve fermée.
