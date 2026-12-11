@@ -1,4 +1,4 @@
-# Registre · 490 grammaires distinctes vérifiées au sens retenu
+# Registre · 491 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -610,3 +610,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 Excursion universelle avec extrémité ambiguë : premier franchissement commun aux lectures des signes faibles, position finale non signée.
 Couloirs tournant en sens opposés, premier préfixe à sens unique avec deux repos consécutifs interdits.
 Collision fantôme : première collision du système transparent sans collision du système absorbant, après une collision vivante.
+Rupture minimax pure : premier écart minmax–maxmin positif après un point selle dans une matrice cumulée par phases.
