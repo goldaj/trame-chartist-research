@@ -1,0 +1,3 @@
+# H1-1253 — Première certitude de signe après résumés incomplets
+
+Douze lettres de rendements relatifs dans trois blocs clos de quatre ; garder le minimum, la médiane basse et le maximum. Projeter en intervalle exact du cumul discret compatible, fermer à la première certitude stricte à 8 ou 12 précédée d’un intervalle non certain. Témoins médiane haute par signe opposé, somme naïve des médianes, extrêmes seuls, vrai cumul du même préfixe, présence sans transition, histogramme, durée et ordre inversé. Le signe certifié concerne seulement le passé. Cohorte CUT 43 800 origines, cutoff t−3 h, embargo 20 h, trois fenêtres TRAIN fixées, min. 40 clôtures, deux sorties identiques, réserve fermée.
