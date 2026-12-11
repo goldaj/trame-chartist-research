@@ -1,0 +1,3 @@
+# H1-1222 — ambiguïté de transitions fines
+
+À partir de la quatrième lettre, première ambiguïté fine si la reconstruction des signes reste unique. Comptage tronqué à deux suites distinctes. Coder durée, dernière classe et diversité des lettres ; pas d'âge puisqu'il vaut toujours un. Comparer ambiguïté fine sans filtre, simple branchement, durée, histogramme, inversion, volume et mèches retardées. Fixtures exhaustives, 43 800 origines, CUT gelé, TRAIN chronologique avec embargo, veto t−3 h, réserve fermée.
