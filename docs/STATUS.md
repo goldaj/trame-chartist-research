@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **543 grammaires distinctes**, **2 464 cycles et audits** (1283 horaires, 1181 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **543 grammaires distinctes**, **2 465 cycles et audits** (1283 horaires, 1182 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1182](../results/experiments/20261211_s3r_d1_internal_bridge_repair/REPORT.md) : Réparation du chemin : 53,411 % contre TWIN 54,521 %, histogramme routé devant le candidat routé.
 - [H1-1283](../results/experiments/20261211_s3r_exotic_internal_bridge_repair/REPORT.md) : Réparation du chemin : 55,708 % contre CUT 55,714 %, écart de coût masqué au même score.
 - [D1-1181](../results/experiments/20261211_s3r_d1_nontransitive_block_samples/REPORT.md) : Cycle de distributions : 2 fermetures TRAIN long, pas d’ajustement ; TWIN 54,521 % inchangé.
 - [H1-1282](../results/experiments/20261211_s3r_exotic_nontransitive_block_samples/REPORT.md) : Cycle de distributions : 55,715 % contre CUT 55,714 %, histogramme et durée au même score.
