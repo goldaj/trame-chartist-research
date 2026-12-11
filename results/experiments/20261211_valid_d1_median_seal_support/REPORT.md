@@ -1,0 +1,5 @@
+# VALID · Le vrai volume change les frontières, pas assez les décisions
+
+Sur 1 826 jours, **601** fermetures avec volume réel, **628** avec volume tourné et **104** en substituant l’amplitude. Le volume tourné ferme aussi sur **179** des jours du vrai volume, mais **jamais au même rang de préfixe** : à préfixe fixé, la rotation déplace l’unique position médiane du volume tandis que la position de la médiane prix ne bouge pas. Un taux d’activité similaire ne prouve donc pas un token équivalent.
+
+La perte du primaire contre TWIN (−1,237 point) provient pour **−0,957 point** des jours sans fermeture, où les champs généraux modifient encore les décisions. Mais les jours de fermeture contribuent eux-mêmes **−0,280 point** sur la même échelle globale : appliquer le modèle sur ce seul groupe n’aurait pas suffi, même rétrospectivement. Aucun ajustement, deux replays identiques, réserve fermée. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/valid_d1_median_seal_support.py) · [Agrégats](metrics.json)
