@@ -1,0 +1,5 @@
+# Le premier repo de septembre 2019 a glissé d’une bougie horaire
+
+L’[annonce de la New York Fed](https://www.newyorkfed.org/markets/opolicy/operating_policy_190917) indiquait initialement **9 h 30–9 h 45 ET** le 17 septembre, puis documente le report à **9 h 55–10 h 10 ET** pour difficulté technique. Le report de 25 minutes franchit le bord de l’heure de New York : admissibilité théorique après fin et une minute de marge à **14 h UTC** selon la fenêtre planifiée, contre **15 h UTC au plus tôt** avec la fenêtre effective.
+
+Le **plafond annoncé de 75 milliards de dollars** n’est pas le montant reçu : la [Fed décrit environ 53 milliards](https://www.federalreserve.gov/econres/notes/feds-notes/what-Happened-in-Money-Markets-in-September-2019-20200227.htm), autour de 71 % du plafond. L’heure de première diffusion du résultat n’est pas certifiée et 15 h n’est donc qu’une borne de non-anticipation, pas un horodatage admissible. L’annonce, sa correction, la clôture et le résultat restent quatre événements distincts. Aucun score BTC.
