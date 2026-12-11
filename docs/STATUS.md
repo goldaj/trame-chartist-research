@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **518 grammaires distinctes**, **2 404 cycles et audits** (1253 horaires, 1151 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **518 grammaires distinctes**, **2 405 cycles et audits** (1253 horaires, 1152 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1152](../results/experiments/20261211_s3r_d1_quantile_summary_certainty/REPORT.md) : Certitude de signe avec quantiles J+1 : 53,682 % contre 54,521 % ; 54,690 % sur routage des seules clôtures, non confirmé.
 - [H1-1253](../results/experiments/20261211_s3r_exotic_quantile_summary_certainty/REPORT.md) : Certitude de signe avec quantiles : 55,727 % contre CUT 55,714 %, écart non établi ; extrêmes seuls 55,728 %.
 - [D1-1151](../results/experiments/20261211_s3r_d1_prequential_phrase_transfer/REPORT.md) : Phrase sur bloc distinct à J+1 : 54,232 % contre TWIN 54,521 %, 84 fermetures ; pas de gain.
 - [H1-1252](../results/experiments/20261211_s3r_exotic_prequential_phrase_transfer/REPORT.md) : Phrase validée sur bloc distinct : 55,710 % contre CUT 55,714 %, 2 432 fermetures ; pas de gain.
