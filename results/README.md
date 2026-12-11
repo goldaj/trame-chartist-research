@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : PLACEMENTS ENTRELACÉS](./experiments/20261211_s3r_exotic_shuffle_square_assignments/REPORT.md) : 5 251 fermetures inchangées ; 55,665 % contre 55,674 % pour la durée et 55,714 % CUT. Deux champs, pas de gain..
+
 - [H+1 : DOUBLE LECTURE ENTRELACÉE](./experiments/20261211_s3r_exotic_shuffle_square/REPORT.md) : 5 251 clôtures ; 55,661 % contre 55,714 % CUT.
 
 - [H+1 : PÉRIODE ET CONTEXTE](./experiments/20261211_s3r_exotic_second_order_period/REPORT.md) : 2 704 frontières fixes ; 55,698 % contre 55,714 % CUT.
