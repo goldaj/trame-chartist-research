@@ -1,0 +1,3 @@
+# VALID · Sensibilité à la cible Bitfinex
+
+Prolonger le [transfert sans réajustement](../20261211_valid_d1_nominal_bitfinex/REPORT.md) sur les mêmes 730 jours, mêmes probabilités et même seuil de référence, en remplaçant seulement les étiquettes par le signe du rendement de clôture UTC Bitfinex sur t−1 jour à t. Interdire tout changement de poids, découpage, dates ou seuil en réponse aux étiquettes. Comparer les publications sur étiquettes Bitstamp et Bitfinex et compter les désaccords ; 10 et 25 points de base servent à les caractériser, non à choisir un sous-lot ou ajuster. La source varie mais ni la période ni l'actif ne sont indépendants. Réserve fermée.
