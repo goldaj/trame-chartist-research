@@ -1,0 +1,3 @@
+# Rupture de dominance dans une file de frais
+
+Représenter chaque observation par la courbe de part au-dessus de trois seuils. Geler comme référence la première observation de chaque fenêtre de quatre. Fermer au premier instant où deux seuils suggèrent des directions opposées après qu’une observation précédente a dominé ou été dominée. Token : durée, amplitudes opposées et écart à la dernière comparaison stricte. Témoins : bascule du seuil médian, bascule de la moyenne ordinale, inclure l’absence de garde, ordre inverse. Seize histogrammes synthétiques équipondérés en taille totale, 65 536 mots. Aucun marché.
