@@ -1,0 +1,5 @@
+# GRAM · Le dernier avis ne remplace pas tous les contrats
+
+Sur **1 728** suites d’avis synthétiques, résoudre par contrat diffère du dernier avis entier dans **1 404** cas. **324** cas comportent au moins une contradiction datée à égalité ; le jeton conserve ici un état inconnu. **1 080** cas conservent une modification pour chacun des deux contrats. Le témoin perd son invariance à l’ordre d’ingestion dans **576** cas. La résolution par contrat ne change ni en permutant les entrées, ni en ajoutant un avis reçu après la clôture du jeton.
+
+Cette règle s’applique seulement quand l’archive prouve qu’un avis modifie un contrat donné et que les heures comparées sont fiables. Elle ne tranche pas les vraies circulaires CFE de date égale sur leur seul titre. Aucun gain BTC calculé. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/gram_typed_release_overlay.mjs) · [Métriques](metrics.json).
