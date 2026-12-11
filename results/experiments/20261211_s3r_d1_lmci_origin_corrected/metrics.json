@@ -1,0 +1,118 @@
+{
+  "changed_editions": 60,
+  "editions_test": 61,
+  "editions_train": 29,
+  "input_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8",
+  "matched": 1826,
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "score": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.07540147058823526,
+          -0.0238135075208229
+        ],
+        "delta": -0.049819650548047545,
+        "lower_corrected": -0.08061747530645756
+      },
+      "cross-clock": {
+        "ci95": [
+          -0.06116726781667638,
+          -0.015735846479337023
+        ],
+        "delta": -0.03903910970483998,
+        "lower_corrected": -0.06660622800920404
+      },
+      "cross-delay": {
+        "ci95": [
+          -0.020768171588480263,
+          0.014585934025241483
+        ],
+        "delta": -0.003467005523315081,
+        "lower_corrected": -0.024055015314014803
+      },
+      "cross-delay_clock": {
+        "ci95": [
+          -0.06889081087562617,
+          -0.020179704962630222
+        ],
+        "delta": -0.04372131695526199,
+        "lower_corrected": -0.07365869722756292
+      },
+      "cross-sign": {
+        "ci95": [
+          -0.046879685037445044,
+          -0.0025431179068634326
+        ],
+        "delta": -0.02528271239783314,
+        "lower_corrected": -0.050400509363216155
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "clock": {
+        "ba": 0.5344250840806161,
+        "brier": 0.2477580704371665,
+        "changed_vs_reference": 201
+      },
+      "cross": {
+        "ba": 0.4953859743757761,
+        "brier": 0.262489278953132,
+        "changed_vs_reference": 906
+      },
+      "delay": {
+        "ba": 0.49885297989909116,
+        "brier": 0.2617009289237018,
+        "changed_vs_reference": 754
+      },
+      "delay_clock": {
+        "ba": 0.5391072913310381,
+        "brier": 0.24775482060743925,
+        "changed_vs_reference": 105
+      },
+      "sign": {
+        "ba": 0.5206686867736092,
+        "brier": 0.24852761066027398,
+        "changed_vs_reference": 426
+      }
+    }
+  },
+  "source_pins": {
+    "experiments-local/world_kc_labor_2014_headers/v2b.json": "739a2e13ade6ba681db7d427995efbff8c507895a0e50aa5a49c8f98d88d2ed0",
+    "experiments-local/world_kc_labor_2015_q1_vintages/b.json": "d828a940e8507d197dd766c5231a83e9b6aff27e5251beced52cc8832f364ca8",
+    "experiments-local/world_kc_labor_2015_q2_vintages/b.json": "fdb8c7bd520bee607f9f20e231322910bd850682f2e72c698a2175a327a29a18",
+    "experiments-local/world_kc_labor_2015_q3_vintages/b.json": "b5a9bcfd79c76896d38862873c3315fc1d6d41d024502b43d59a32744ca7eb5f",
+    "experiments-local/world_kc_labor_2015_q4_vintages/b.json": "9c0a09216fd86cd6f752ac83c6176ec3b8c149879acadce5c679bbfc5166a82b",
+    "experiments-local/world_kc_labor_2016_q1_vintages/b.json": "70e9734717666af492dcda6b0b02034215ad69066f21790a74acb28a23a338e3",
+    "experiments-local/world_kc_labor_2016_q2_vintages/b.json": "0d0a0644afa9adb7a3f4b7ba7882df4e01a1ce22bda2e776ecec4e1e0cbebb88",
+    "experiments-local/world_kc_labor_2016_q3_vintages/b.json": "fe62e90454fa134eeecb1e65f6d9ecd345313c0ed9a9c849cd91ca8a2a91d3a8",
+    "experiments-local/world_kc_labor_2016_q4_vintages/b.json": "a797b2280bf740230a962f304941afe311d19200dcb5963907988d03fb418784",
+    "experiments-local/world_kc_labor_2017_q1_vintages/b.json": "e659bddd3832a8741abb2c06758b59a0a8b4d4294c9010ce48e19a74488f0449",
+    "experiments-local/world_kc_labor_2017_q2_vintages/v2b.json": "17170acbf0f563c9de582bc3a7c1084a0a3e05c2f68663dbaefa94b2d4e2268a",
+    "experiments-local/world_kc_labor_2017_q3_vintages/b.json": "7d88d8cb6c81f7721b02a4aff3380991f3ba5cfd11065d1cdef00975bd402fbe",
+    "experiments-local/world_kc_labor_2017_q4_vintages/b.json": "898f01e68357adc2b3114d31f38a6292499b138044ab890b77e8526d97b3dc83",
+    "experiments-local/world_kc_labor_2018_q1_vintages/b.json": "587a87ac3bad97ed24104000b606dba23c5371ebf17122c1405e4858354cf4a6",
+    "experiments-local/world_kc_labor_2018_q2_vintages/b.json": "37f55301a4792a25f6604f559ce8827c43d33b9be515f9f7adaa368d0f2b3324",
+    "experiments-local/world_kc_labor_2018_q3_vintages/b.json": "fc6d31099d0acab8db46a066ead31cd76c8934eeaa1bc18b61206df76551b984",
+    "experiments-local/world_kc_labor_2018_q4_vintages/b.json": "ef78e24bc147a7a6f4d7040a20362fb313939857662fb3e602c96018285e6069",
+    "experiments-local/world_kc_labor_2019_q1_vintages/b.json": "4517b49219f19bea716e5818fa902f3f73826b830019c64f8f6c275eb5844208",
+    "experiments-local/world_kc_labor_2019_q2_vintages/b.json": "82871b482e774a6a4ba68fac989c0e2f315ce7e315dc001c646537b1f00cc96f",
+    "experiments-local/world_kc_labor_2019_q3_vintages/b.json": "00878d0dba8e1d5b063c0f58e997733809a455eb6321aa750099adb23ab5b1d4",
+    "experiments-local/world_kc_labor_2019_q4_vintages/b.json": "c73c2f21cbd99ffd3792d726b96662c59703d075c03e211edaff862e07c48e5d",
+    "experiments-local/world_kc_labor_2020_q1_vintages/b.json": "a1b5261b52044c2f3a6c5b6ec557c544f0f94d52d701f635a760da41a2cd65da",
+    "experiments-local/world_kc_labor_2020_q2_vintages/b.json": "790ae44e22078b38d134efc86871b269b928d620fc743625475bdd77c1b62a85",
+    "experiments-local/world_kc_labor_2020_q3_vintages/b.json": "b5f29d9fa81b6f490d2f17291d5a6f0e42f1673c9da6d74a18541ecd88426193",
+    "experiments-local/world_kc_labor_2020_q4_vintages/b.json": "bc4ac24f3b3fb819e23a42c76a93f291614cf02593ca8224e7faf491c6dae534",
+    "experiments-local/world_kc_labor_2021_q1_vintages/b.json": "19e0fa4875c668bc32008bb25d4c43d712d117c59aaca43724149ab97c9f5bac",
+    "experiments-local/world_kc_labor_2021_q2_vintages/b.json": "7303a46856c698d3abc37ecca6ef4b7639995ec92f1c0d52f2af40ade188dfb3",
+    "experiments-local/world_kc_labor_2021_q3_vintages/b.json": "a9314305a7d4802c55202fb0133d0b3f22e40c4268c1f7b7560598d0e58a25f2",
+    "experiments-local/world_kc_labor_2021_q4_vintages/c.json": "4a0b11d85c60508fe3f191c6ef47946e4c5f90b0981e5208897251ca32c9b88b"
+  },
+  "train": 833,
+  "unavailable_origin_legacy": 60
+}
