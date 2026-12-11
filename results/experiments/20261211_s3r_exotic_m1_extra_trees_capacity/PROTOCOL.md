@@ -1,0 +1,3 @@
+# H1-1302 · protocole
+
+Sur les **mêmes tokens minute** que [H1-1287](../20261211_s3r_exotic_m1_nystrom_landmarks/REPORT.md), comparer une forêt aléatoire de 64 et 192 arbres à la tête linéaire sans changer la représentation. Profondeur 6 et 40 observations par feuille, une graine, un fil CPU, aucune recherche de paramètres. Comparer 2015–16 à 2013–16, contrôler forme complète, durée seule ou information lente, origines identiques et embargo 20 heures. Écart de capacité du modèle, pas nouvelle grammaire. Deux replays, mêmes métriques comparées à CUT, réserve fermée.
