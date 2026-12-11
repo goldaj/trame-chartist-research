@@ -1,0 +1,5 @@
+# WORLD · 48 fenêtres on-chain supplémentaires via un autre nœud
+
+La [source Offing](https://github.com/bitcoin-data/block-arrival-times/blob/main/data/README.md), octobre–décembre 2021, donne **10 927** hauteurs uniques et aucun trou ni retour d’horloge sur le fichier épinglé. Sur 328 fenêtres BTC/S&P/PAXG, **49** sont dans les bornes déclarées et **48** passent l’embargo et la marge de 24 h. Retarder le flux d’une heure change **4** classes, sans opposition stricte. Les 48 ne recoupent pas les 52 fenêtres qualifiées sur le journal antérieur 0xB10C de 2020.
+
+Échantillons **séparés**, observateurs différents ; ce total de fenêtres ne valide pas une bande continue ni la comparabilité des temps des deux nœuds. Pas de score de direction, aucun fit, réserve fermée. Deux relectures via `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/trame_parallel/world_tri_chain_offing_2021.py OFFING_CSV SP500_EPINGLE`. [Protocole](PROTOCOL.md) · [Métriques et empreintes](metrics.json).
