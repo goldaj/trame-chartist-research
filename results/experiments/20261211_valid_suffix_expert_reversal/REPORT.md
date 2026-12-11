@@ -1,0 +1,5 @@
+# VALID · Deux lecteurs : réduire exactement les mots à leurs écarts
+
+[Axe GRAM](../20261211_gram_suffix_expert_reversal/REPORT.md). Pour chaque transition les deux décisions sont égales ou différentes ; le signe observé répète ou inverse le signe précédent. Parmi ces quatre cas, les deux accords entre lecteurs donnent diff=0, et les deux désaccords donnent respectivement ±1. Fixer le signe de départ et le dernier bit secondaire reconstitue un mot : multiplier le poids par quatre. Un mot d'écarts reçoit donc exactement un facteur deux pour chaque zéro, pas le même poids que les autres mots d'écarts.
+
+Le calcul indépendant sur 2 187 suites ternaires pondérées reproduit l'effectif de 65 536, les 2 064 clôtures et les 1 032 par direction. Ne pas prendre 2 187 comme nombre de mots globaux, ni traiter les comparer comme des prédictions de prix futures. La coupe doit ignorer sa prochaine cible et établir son résultat sur une date séparée. Aucun marché utilisé. [Code indépendant](../../../research/trame_parallel/valid_suffix_expert_reversal.py).
