@@ -1,0 +1,5 @@
+# GRAM · Temps de présence et répétitions n’arrivent pas ensemble
+
+Les **16 384** mots synthétiques donnent **6 066** séquences avec confirmation conjointe. **1 286** satisfont la durée sans jamais confirmer conjointement ; **3 790** satisfont le nombre de messages sans jamais confirmer conjointement. Même occupation par signe et mêmes nombres de messages, **130 classes sur 183** admettent plusieurs lectures de l’ordre des seuils. Exemple : `−, silence, −` franchit les deux seuils au troisième tick ; `−, −, silence` franchit d’abord le nombre de messages, malgré les mêmes cinq? Non : ce sont exactement **trois ticks de présence et deux messages** dans les deux cas. Les préfixes et la symétrie passent.
+
+Ce banc ne qualifie ni la fraîcheur d’un carnet réel, qui doit expirer, ni un gain BTC. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/gram_quote_dual_witness_clock.mjs) · [Métriques](metrics.json).
