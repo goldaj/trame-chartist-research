@@ -1,0 +1,3 @@
+# WORLD · Joindre BTC, S&P et or au même intervalle disponible
+
+Limiter aux dates communes après disponibilité réelle de PAXG. Sur les fenêtres successives à horloge prudente S&P déjà épinglée, lire les deux extrémités exactes BTC et PAXG, ainsi que le témoin PAXG retardé d’une heure aux deux extrémités. Aucun dernier cours propagé comme nouvelle observation. États des trois signes (10 points de base), isoler le moment où seul l’or diffère d’un accord BTC–S&P. Rapporter soutien et découpage 23–25 h vs autres. PAXG/USDT = proxy d’or, ni prix spot USD officiel, ni historique 2013–16. Aucun fit ni réserve.
