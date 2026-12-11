@@ -1,0 +1,5 @@
+# GRAM — Deux pertes de reconstruction, deux dates de coupe
+
+Sur une phrase ternaire de longueur 6 à 10, chercher toutes les coupes chronologiques séparant deux blocs d’au moins deux symboles constants reconstruits. Le premier lecteur minimise la somme des écarts absolus aux médianes de bloc, le second la somme des carrés aux moyennes de bloc. Ne fermer qu’au premier préfixe où toutes les coupes optimales du premier tombent strictement avant toutes celles du second (ou inversement). Numérateurs rationnels normalisés par 27 720, aucun départage arbitraire.
+
+Exhaustif sur les 59 049 phrases ternaires de longueur 10, deux relectures. Exiger une collision de polarité sur même histogramme, durée, extrémités et coûts de reconstruction optimaux ; préserver les clôtures sous trois futurs constants. Renversement du préfixe fermé : minima de coût identiques et sens opposé, sans imposer que le premier arrêt sur la série inversée coïncide. Si collision absente, ne pas adapter après observation ; aucun marché.
