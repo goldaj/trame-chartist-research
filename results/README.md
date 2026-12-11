@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1329](experiments/20261211_s3r_h1_taker_flow_factorial/REPORT.md) : Flux Binance H1 : 55,448 % contre CUT 55,940 % sur 26 192 mêmes heures ; +0,025 point brut contre témoin.
+
 - [D1-1228](experiments/20261211_s3r_d1_balanced_repair_gate/REPORT.md) : Verrou équilibré avant 2017 : rejette les deux sens et conserve TWIN 54,521 %, correcteur sans verrou 53,046 %.
 
 - [H1-1328](experiments/20261211_s3r_h1_candle_freshness_paired/REPORT.md) : Fraîcheur à horloge corrigée : 55,362 % à t−5 min, 55,649 % à t−3 h, CUT 55,714 %.
