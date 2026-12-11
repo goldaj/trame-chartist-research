@@ -1,0 +1,3 @@
+# H1-1322 · Sommet révélé, version minute
+
+Reporter D1-1220 sur les 12 rendements de 15 minutes en trois heures M1 terminant à t−3 h. Même règle de premier sommet révélé lorsque la première ancre est exclue, via le certificat par droite. Comparer à la pile sur un rang toutes les 32 lignes de chaque lot, et appliquer la tolérance dans chaque préfixe. Contrôles durée seule, deux ancres, instant fixe et histogramme. Même Bitstamp et mêmes 43 800 origines, CUT et Ridge que H1-1321, TRAIN 2013+ avant 2017 pour le primaire, 2015+ secondaire, aucune réserve. Mesurer précision équilibrée et IC mensuel, deux replays identiques. Pas une nouvelle grammaire.
