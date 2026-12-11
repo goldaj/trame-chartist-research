@@ -1,0 +1,3 @@
+# H1-1221 — rupture de dominance des queues
+
+Vérifier cette grammaire sur un proxy sans mempool : quatre groupes de six heures classées par signe et amplitude par rapport aux 24 heures de précontexte. Distribution de catégorie par groupe. Fermer au premier croisement des trois queues après une dominance stricte par rapport au premier groupe. Coder les amplitudes opposées et l'âge. Comparer seuil médian, moyenne ordinale, sans garde, durée et histogramme agrégé. Variantes mèche retardée, volume et rotation inverse. Rejouer les 65 536 fixtures. 43 800 origines, CUT gelé, TRAIN chronologique avec embargo, veto t−3 h, réserve fermée.
