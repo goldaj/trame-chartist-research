@@ -1,0 +1,3 @@
+# WORLD · Composer H.8 et PMMS sans forcer une date commune
+
+Geler deux portes indépendantes, H.8 premier t horaire après 21:15 UTC prévu au calendrier, PMMS lendemain 06 UTC pour les annonces datées sans heure. À chaque heure de la dernière semaine de 2020, reconstruire le dernier état publiable par source et relever les heures avec nouvel H.8 mais ancien PMMS. Contraster origine horaire et clôture UTC. Aucun marché, seulement horloges déjà qualifiées.
