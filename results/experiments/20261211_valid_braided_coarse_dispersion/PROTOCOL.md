@@ -1,0 +1,1 @@
+Vérifier la majorisation par cumuls triés plutôt que différences d’extrêmes. Sur toutes fenêtres de six lettres et premières fermetures en huit, distinguer la somme des carrés égale et les signes de dispersion. Du fait du total égal, la somme des carrés permet la comparaison des variances sans arrondi. Aucun BTC.
