@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1169](experiments/20261211_s3r_d1_cyclic_transport_slack/REPORT.md) : Transport cyclique : 53,707 % contre TWIN 54,521 %, durée seule au même score.
+
 - [H1-1270](experiments/20261211_s3r_exotic_cyclic_transport_slack/REPORT.md) : Transport cyclique : 55,711 % contre CUT 55,714 %, histogramme seul 55,720 %.
 
 - [D1-1168](experiments/20261211_s3r_d1_suffix_expert_reversal/REPORT.md) : Lecteurs à trois suffixes : 31 fermetures TRAIN long, pas de fit ; TWIN 54,521 % inchangé.
