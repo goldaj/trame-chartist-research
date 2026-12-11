@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1176](experiments/20261211_s3r_d1_async_context_unique/REPORT.md) : Horloge asynchrone : 53,665 % contre TWIN 54,521 %, histogramme routé devant le candidat routé.
+
 - [H1-1277](experiments/20261211_s3r_exotic_async_context_unique/REPORT.md) : Horloge asynchrone : 55,736 % contre CUT 55,714 %, au même score que la durée seule.
 
 - [D1-1175](experiments/20261211_s3r_d1_endpoint_game_sign/REPORT.md) : Jeu des extrémités : 53,495 % contre TWIN 54,521 %, durée seule au même score.
