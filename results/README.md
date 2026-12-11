@@ -188,6 +188,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [999 RANG ABSENT](experiments/20261211_s3r_d1_calibration_missing_rank/REPORT.md) : 254 clôtures inchangées ; 53,791 % contre 53,910 % pour la rotation seule.
 - [998 RENOMMAGE NON INVOLUTIF](experiments/20261211_s3r_d1_calibration_involution/REPORT.md) : 254 clôtures ; 53,910 % contre 54,521 % TWIN, pas de gain robuste sur la durée seule.
 - [997 TRANSPORTS OPPOSÉS](experiments/20261211_s3r_d1_adjacent_swap_cancellation/REPORT.md) : 46 cas à frontières fixes ; 54,147 %, même score sans opposition et sous TWIN.
 - [996 DÉPLACER CONTRE REMPLACER](experiments/20261210_s3r_d1_adjacent_swap_cost/REPORT.md) : 447 clôtures ; 54,147 % contre 54,521 % TWIN et même score pour la durée seule.
