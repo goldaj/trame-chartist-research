@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : DOUBLE DETTE DE CACHE](experiments/20261211_s3r_exotic_dual_cache_debt/REPORT.md) : 20 610 clôtures ; 55,704 % contre 55,714 % CUT, sous la route durée.
+
 - [J+1 : COÛT D’ACCÈS AUX RETOURNEMENTS](experiments/20261211_s3r_d1_reversal_access_gap/REPORT.md) : 1 049 clôtures, 52,995 % contre 54,521 % TWIN ; aucun gain.
 
 - [H+1 : COÛT D’ACCÈS AUX RETOURNEMENTS](experiments/20261211_s3r_exotic_reversal_access_gap/REPORT.md) : 24 904 clôtures ; 55,682 % contre 55,714 % CUT, sous la route durée.
