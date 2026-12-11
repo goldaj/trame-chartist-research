@@ -1,0 +1,3 @@
+# D1-1165 · Taille et durée du décodeur d’arbres, grammaire H1 constante
+
+Transfert gelé de [H1-1266](../20261211_s3r_exotic_m1_hidden_area_boosting/REPORT.md) sur représentation D1-1148 : 72 h de bougies H1 dans trois blocs UTC, t−2 jours, sans substituer M1 au protocole quotidien. Comparaison non bayésienne 4/16 feuilles × 20/80 arbres et Ridge, durée et agrégat témoins, tous les réglages identiques au volet H+1. Cohorte de 1 826 jours, seuil de TWIN et coefficient 0,5 inchangés, TRAIN 2013–16 et embargo 20 jours. Précontrôle UTC, deux relectures mono-fil ≤60 s, réserve fermée, pas de nouvelle grammaire.
