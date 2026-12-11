@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1251](experiments/20261211_s3r_exotic_preclosure_winner_certificate/REPORT.md) : Choix exclusif de parseur à deux pas : 55,710 % contre CUT 55,714 %, 17 998 fermetures ; pas de gain.
+
 - [D1-1149](experiments/20261211_s3r_d1_phase_consensus_hidden_area_h1/REPORT.md) : Aire robuste H1 → J1 : 53,639 % contre TWIN 54,521 %, 95 fermetures unanimes sur 492 au centre ; pas de gain.
 
 - [H1-1250](experiments/20261211_s3r_exotic_phase_consensus_hidden_area_m1/REPORT.md) : Aire M1 robuste à trois découpages : 55,656 % contre CUT 55,714 %, 3 091 fermetures ; pas de gain.
