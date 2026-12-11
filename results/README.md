@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1237](experiments/20261211_s3r_exotic_ordinal_single_repair_loss/REPORT.md) : Perte de réparation ordinale : 55,705 % contre 55,714 % CUT ; 2 943 fermetures, durée seule au niveau de CUT.
+
 - [D1-1135](experiments/20261211_s3r_d1_dictionary_residual_collision/REPORT.md) : Ambiguïté de dictionnaire J+1 : 53,300 % contre TWIN 54,521 %, 149 fermetures, pas de gain de routage.
 
 - [H1-1236](experiments/20261211_s3r_exotic_dictionary_residual_collision/REPORT.md) : Ambiguïté d’un dictionnaire après une phase décodable : 55,726 % contre 55,714 % CUT. Écart compatible avec zéro.
