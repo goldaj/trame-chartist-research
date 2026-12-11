@@ -1,0 +1,3 @@
+# VALID · Support de la séparation ordinale sur BTC
+
+Porter la fixture à des niveaux de clôture non quantifiés (12 valeurs, 15 minutes à H+1 et 6 h à J+1), ancrés à t−3 h ou t−2d. Conserver la règle des deux ordres stricts de longueur ≥3 et leurs supports disjoints. Compter origines fermées, dates et longueurs, TRAIN 2013–16 avec embargo et MONITOR historique. Confrontation aux deux témoins fins. Aucune utilisation des cibles, sélection de seuil ou accès à la réserve.
