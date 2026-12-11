@@ -1,0 +1,3 @@
+# VALID · Registre plutôt que compteur, vérification mécanique
+
+Compter les lignes `- ` du registre, comparer en-tête et STATUS, identifier les lignes sans identifiant H1/D1 et les identifiants principaux répétés. Distinguer une répétition du même lien dans une ligne, une référence d’essai servant à deux mécanismes, et l’identité de deux grammaires ; le contrôle ne décide pas automatiquement les deux derniers cas. Vérifier un faux décalage +6, une ligne multiliens et le registre courant, avec sortie agrégée reproductible. Aucun label, aucun fit.
