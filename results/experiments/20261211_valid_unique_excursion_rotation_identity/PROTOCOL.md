@@ -1,0 +1,1 @@
+Comparer le test du minimum de cumul à l’énumération de toutes les rotations sur chaque préfixe de somme nulle. Inclure la garde causale de cumul positif et compter les suppressions ainsi que les changements de date. Aucun marché.
