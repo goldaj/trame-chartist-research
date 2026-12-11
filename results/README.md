@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : DAMIER ÉQUILIBRÉ MAIS IMPAVABLE](experiments/20261211_s3r_d1_checker_balance_domino_failure/REPORT.md) : 38 clôtures, 19 motifs TRAIN en principal, donc pas de fit ; TWIN inchangé à 54,521 %.
+
 - [H+1 : DAMIER ÉQUILIBRÉ MAIS IMPAVABLE](experiments/20261211_s3r_exotic_checker_balance_domino_failure/REPORT.md) : 55,711 % contre CUT 55,714 % ; 828 clôtures, histogramme et ordre inversé ne sont pas battus.
 
 - [J+1 : AMPLIFICATION PONCTUELLE STABLE](experiments/20261211_s3r_d1_transient_gain_under_stability/REPORT.md) : 53,588 % contre TWIN 54,521 % ; 90 clôtures, variante locale 54,741 % sur 12 changements.
