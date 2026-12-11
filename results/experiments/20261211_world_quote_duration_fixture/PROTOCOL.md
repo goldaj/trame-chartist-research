@@ -1,0 +1,3 @@
+# WORLD · Durée contre nombre de mises à jour
+
+Sans utiliser le protocole H+1 de récupération, qualifier sur données synthétiques un intégrateur de carnet connu à réception, pour une fenêtre donnée. État valide hérité si frais au début ; couverture manquante après une heure d’expiration explicitement configurable ; fenêtre demi-ouverte et derniers messages à timestamp égal groupés en ordre de réception. Ne jamais prolonger un état invalide ni consulter un message postérieur. Construire une inversion entre moyenne par message et pondération par temps, un trou et une perturbation future. Publier le code et les exemples, aucun score ou flux de marché.
