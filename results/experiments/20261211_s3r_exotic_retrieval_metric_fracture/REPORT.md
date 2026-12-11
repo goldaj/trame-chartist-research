@@ -1,0 +1,5 @@
+# H1-1261 · Fracture de rappel ordinal
+
+[Protocole avant ajustement](PROTOCOL.md), deux relectures aux mesures identiques. 471 fermetures sur 43 800 origines, dont 436 blocs gloutons disjoints ; 898 sans exiger d'accord préalable. La règle préspécifiée atteint **55,7264 %** contre CUT **55,7143 %** : +0,0121 pp, IC apparié mensuel exploratoire [−0,0667 ; +0,0895] pp. Brier 0,24564554 contre 0,24564200. Durée seule et bras sans identité du gagnant sont au même score global. Correction sur le masque : 55,7140 % pour le token, 55,7164 % pour la durée ; horloge fixe avec marges 55,7336 % sur cohorte complète. Pas de preuve d'un apport du découpage ; le faible écart n'est pas retenu. Réserve fermée.
+
+[Code](../../../research/token_grammar/retrieval_metric_fracture_h1_1261.py) · [Mesures](metrics.json).
