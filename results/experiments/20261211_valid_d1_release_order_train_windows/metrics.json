@@ -1,0 +1,230 @@
+{
+  "counts": {
+    "early_only": 222,
+    "full": 414,
+    "late": 188,
+    "ordinary": 348
+  },
+  "implementation_sha256": "ae8335a676fc6f69b9a2c608c248eba378169b61863dcf6b41c3f04a6f9f5b5f",
+  "monitor_closures": 493,
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          0.0017902069640852532,
+          0.020398132959497984
+        ],
+        "delta": 0.011188423845950535,
+        "lower_corrected": -0.001025266518973758
+      },
+      "cross-early_only_best_only": {
+        "ci95": [
+          -0.003170701063876724,
+          0.008671550659701216
+        ],
+        "delta": 0.0027948432969013837,
+        "lower_corrected": -0.005223232753273705
+      },
+      "cross-early_only_duration": {
+        "ci95": [
+          0.0028696022766062563,
+          0.022653812029939782
+        ],
+        "delta": 0.012965973144886456,
+        "lower_corrected": -0.0010822138282927242
+      },
+      "cross-early_only_front": {
+        "ci95": [
+          0.0037421993902709756,
+          0.02273288713462224
+        ],
+        "delta": 0.01355909295508817,
+        "lower_corrected": -0.0008227382112497609
+      },
+      "cross-early_only_histogram": {
+        "ci95": [
+          0.001978588496292502,
+          0.02222577461421294
+        ],
+        "delta": 0.012033151958140142,
+        "lower_corrected": -0.002649019282311632
+      },
+      "cross-full_best_only": {
+        "ci95": [
+          0.00041853878044118833,
+          0.013145643694608565
+        ],
+        "delta": 0.0066968837979940465,
+        "lower_corrected": -0.0014985007734081076
+      },
+      "cross-full_duration": {
+        "ci95": [
+          -0.0015237779926439098,
+          0.01833066459821642
+        ],
+        "delta": 0.008646998982705933,
+        "lower_corrected": -0.004600267099791393
+      },
+      "cross-full_front": {
+        "ci95": [
+          -0.0016537056434164559,
+          0.016679112910377523
+        ],
+        "delta": 0.007545232173521654,
+        "lower_corrected": -0.005179259035207762
+      },
+      "cross-full_histogram": {
+        "ci95": [
+          -0.0015819263630287156,
+          0.018885118527266428
+        ],
+        "delta": 0.008731471793924972,
+        "lower_corrected": -0.005108238616739176
+      },
+      "cross-late_best_only": {
+        "ci95": [
+          -0.005856661044714551,
+          0.01758802976333797
+        ],
+        "delta": 0.005764062611247733,
+        "lower_corrected": -0.010027780201875813
+      },
+      "cross-late_duration": {
+        "ci95": [
+          -0.0032257645708092253,
+          0.020485084141332818
+        ],
+        "delta": 0.008476243228599079,
+        "lower_corrected": -0.006926116749656854
+      },
+      "cross-late_front": {
+        "ci95": [
+          -0.004938634761149347,
+          0.01952458712364474
+        ],
+        "delta": 0.0068658294204320125,
+        "lower_corrected": -0.01031847785213184
+      },
+      "cross-late_histogram": {
+        "ci95": [
+          -0.002814369893766408,
+          0.02069282382022954
+        ],
+        "delta": 0.0088159446051439,
+        "lower_corrected": -0.0060815824025111384
+      },
+      "cross-ordinary_duration": {
+        "ci95": [
+          0.0037450230570874434,
+          0.022331792093541122
+        ],
+        "delta": 0.0127988376541176,
+        "lower_corrected": -0.000137380812159988
+      },
+      "cross-ordinary_front": {
+        "ci95": [
+          -0.0008620353191628654,
+          0.017843246122898275
+        ],
+        "delta": 0.008476243228599079,
+        "lower_corrected": -0.004544116711691387
+      },
+      "cross-ordinary_histogram": {
+        "ci95": [
+          0.0013681640626534237,
+          0.02173035285396288
+        ],
+        "delta": 0.01169707084493321,
+        "lower_corrected": -0.0021707356537372475
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5563940487697742,
+        "brier": 0.24772211390412427,
+        "changed_vs_reference": 81
+      },
+      "early_only_best_only": {
+        "ba": 0.5535992054728728,
+        "brier": 0.24773271656003887,
+        "changed_vs_reference": 81
+      },
+      "early_only_duration": {
+        "ba": 0.5434280756248877,
+        "brier": 0.2477099097773952,
+        "changed_vs_reference": 36
+      },
+      "early_only_front": {
+        "ba": 0.542834955814686,
+        "brier": 0.24773801656926173,
+        "changed_vs_reference": 41
+      },
+      "early_only_histogram": {
+        "ba": 0.544360896811634,
+        "brier": 0.2476843197001131,
+        "changed_vs_reference": 32
+      },
+      "full_best_only": {
+        "ba": 0.5496971649717801,
+        "brier": 0.24770751119113696,
+        "changed_vs_reference": 50
+      },
+      "full_duration": {
+        "ba": 0.5477470497870682,
+        "brier": 0.24772246863849642,
+        "changed_vs_reference": 30
+      },
+      "full_front": {
+        "ba": 0.5488488165962525,
+        "brier": 0.24769380867772742,
+        "changed_vs_reference": 36
+      },
+      "full_histogram": {
+        "ba": 0.5476625769758492,
+        "brier": 0.2477140753236442,
+        "changed_vs_reference": 28
+      },
+      "late_best_only": {
+        "ba": 0.5506299861585264,
+        "brier": 0.24763674832636087,
+        "changed_vs_reference": 66
+      },
+      "late_duration": {
+        "ba": 0.5479178055411751,
+        "brier": 0.24768172376437364,
+        "changed_vs_reference": 65
+      },
+      "late_front": {
+        "ba": 0.5495282193493422,
+        "brier": 0.24761253099441746,
+        "changed_vs_reference": 76
+      },
+      "late_histogram": {
+        "ba": 0.5475781041646303,
+        "brier": 0.24768729837226416,
+        "changed_vs_reference": 66
+      },
+      "ordinary_duration": {
+        "ba": 0.5435952111156566,
+        "brier": 0.24771310240154074,
+        "changed_vs_reference": 41
+      },
+      "ordinary_front": {
+        "ba": 0.5479178055411751,
+        "brier": 0.24765656167978903,
+        "changed_vs_reference": 49
+      },
+      "ordinary_histogram": {
+        "ba": 0.544696977924841,
+        "brier": 0.24769450995980802,
+        "changed_vs_reference": 39
+      }
+    }
+  }
+}
