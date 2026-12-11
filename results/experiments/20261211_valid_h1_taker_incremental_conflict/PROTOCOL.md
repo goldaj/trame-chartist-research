@@ -1,0 +1,3 @@
+# VALID · Où le flux d’initiative change-t-il les erreurs ?
+
+Sur mêmes 26 192 heures que H1-1329, sans réentraîner. Redéfinir la dernière bougie qui a fermé 1 h avant l’origine, exclure tout autre timestamp. Regrouper indépendamment des cibles par signe du prix Binance de la bougie, signe du déséquilibre (>+5 %, <−5 %, neutre), et relation opposée, alignée, ou indéterminée. Puis mesurer les décisions ajoutées en passant du témoin récent au bras avec initiative récente et leur contribution au delta équilibré à poids globaux. Donner aussi l’écart du bras contre CUT par groupe, mais ni sélectionner un groupe ni retransformer le seuil. Deux relectures, sources épinglées, aucun résultat par cas, réserve fermée.
