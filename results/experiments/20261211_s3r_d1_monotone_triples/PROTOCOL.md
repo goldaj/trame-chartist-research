@@ -1,0 +1,3 @@
+# D1-1011 · Certificats triples du seuil additif
+
+Port exact de H1-1111, frontières D1-1010 inchangées. Nombre de certificats triples distincts et déséquilibre de leurs signes minoritaires, témoins sans les deux champs ou sans déséquilibre et retards. Fixture 22 triples minimaux et 286 ensembles monotones non additifs. 1 826 origines, agrégation de 24 H1 entières sur UTC, coupe t−2j, embargo 20j, cible et TWIN figés. TRAIN primaire 2013–16 et fenêtres alternatives. Précontrôle UTC, deux replays CPU, intervalles par mois. Réserve fermée. Commande : `PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/monotone_triples_d1_1011.py experiments-local/monotone_triples_d1_1011/a` et `/b`.
