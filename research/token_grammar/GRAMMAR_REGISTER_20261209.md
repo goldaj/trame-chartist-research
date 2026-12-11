@@ -1,4 +1,4 @@
-# Registre · 548 grammaires distinctes vérifiées au sens retenu
+# Registre · 549 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -723,3 +723,5 @@ Retour de faisabilité de contraintes de différence dans un cycle de phases ; l
 - [H1-1289](../../results/experiments/20261211_s3r_exotic_ternary_median_consensus/REPORT.md) Fermeture de consensus des arbres médians ternaires : l’ensemble d’issues du préfixe 5 devient un singleton ancien au préfixe 7. La racine seule est redondante.
 
 - [H1-1290](../../results/experiments/20261211_s3r_exotic_lyndon_clock_desync/REPORT.md) Fermeture de perte d’une seule frontière de Lyndon après accord propre des voix signe/amplitude ; durée et identité contrôlées par la dernière lettre.
+
+- [H1-1291](../../results/experiments/20261211_s3r_exotic_laminar_pairing_gap/REPORT.md) Fermeture de premier déficit du nombre de paires lorsqu’on impose de ne pas croiser les arcs d’appariement typés.
