@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **476 grammaires distinctes**, **2 304 cycles et audits** (1202 horaires, 1102 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **477 grammaires distinctes**, **2 305 cycles et audits** (1203 horaires, 1102 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : RETOUR PROJETÉ, SIGNE CACHÉ](../results/experiments/20261211_s3r_exotic_spin_holonomy/REPORT.md) : 55,715 % contre CUT 55,714 % ; 1 771 clôtures, mais durée seule à 55,720 %.
 - [J+1 : INVERSION RÉSIDUELLE EN PILE](../results/experiments/20261211_s3r_d1_stack_residual_inversion/REPORT.md) : 53,834 % contre TWIN 54,521 %, 965 clôtures. Pas de gain établi.
 - [H+1 : INVERSION RÉSIDUELLE EN PILE](../results/experiments/20261211_s3r_exotic_stack_residual_inversion/REPORT.md) : 55,713 % contre CUT 55,714 % ; 23 326 clôtures. Aucun gain par rapport à la durée.
 - [J+1 : ÉCART DE COUVERTURE À DEMI-POIDS](../results/experiments/20261211_s3r_d1_half_integral_cover/REPORT.md) : 53,529 % contre TWIN 54,521 % et 910 clôtures ; 54,631 % brut avec garde à quatre arêtes, non retenu.
