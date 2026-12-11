@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1154](experiments/20261211_s3r_d1_async_covariance_indefinite/REPORT.md) : Concordances asynchrones J+1 : 54,224 % contre TWIN 54,521 %, 858 événements masqués, aucun en synchronie.
+
 - [H1-1255](experiments/20261211_s3r_exotic_async_covariance_indefinite/REPORT.md) : Concordances asynchrones : 55,708 % contre CUT 55,714 %, 19 923 clôtures sous masque artificiel ; 0 en synchronie.
 
 - [D1-1153](experiments/20261211_s3r_d1_h1_hidden_area_quadratic_decoder/REPORT.md) : Décodeur quadratique H1 → J1 : 51,317 % contre TWIN 54,521 %, linéaire 52,538 % ; capacité accrue sans gain.
