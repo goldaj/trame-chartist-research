@@ -1,0 +1,3 @@
+# H1-1294 · protocole
+
+[GRAM](../20261211_gram_linear_approximation_disjoint/REPORT.md). Fermer au premier préfixe 4–8 où deux ensembles optimaux de découpages linéaires, précédemment non disjoints, ne partagent plus un découpage bien que le nombre minimum de segments sous erreur pic ≤1 ou erreur moyenne ≤0,5 coïncide. Témoins : sans écart de positions, durée, différence de nombre de segments, tout désaccord, histogramme, ordre inverse et volume. Minimum 40 occurrences TRAIN par branche, pas de fit à défaut, aucune modification ad hoc. Standard 43 800 origines, coupure t−3 h, embargo 20 heures, CUT et IC apparié mensuel ; deux replays privés, réserve fermée.
