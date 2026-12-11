@@ -1,0 +1,7 @@
+# H1-1337 · La reconstitution des files ne bat pas le témoin de cadence
+
+Sur les **80 mêmes heures** de quatre dates 2021 fixées à l’avance, le candidat principal obtient **50,197 %** de précision équilibrée. Le témoin prix/spread/fréquence + nombre d'épisodes produit le **même score** (9 corrections, 8 erreurs nouvelles dans les deux cas). CUT fait **49,177 % sur ces mêmes heures**, tandis que le candidat retardé de trois heures fait **52,732 %**. À 5 s, le candidat monte à **51,646 %** sur ce lot, mais reste en dessous du témoin retardé et l'écart est concentré sur la date d’août. Hors lot, garder CUT : sur les 43 800 origines, **55,717 %** pour le candidat principal contre **55,714 %** CUT, un écart minuscule et non transférable en l'état.
+
+80 heures TRAIN sur quatre dates 2020, quatre dates de test distinctes de H1-1336, zéro origine manquante, deux rejeux de fit identiques. Inverser les cibles de MONITOR ne modifie pas les sorties ajustées. Avec seulement quatre blocs, pas de confirmation indépendante possible ici ; le volet n’est pas promu. Ne pas retoucher les seuils sur ce petit lot. La piste d'une [profondeur plus large et plus ancienne](../20261211_world_bitstamp_deep_archive/REPORT.md) reste distincte et demande encore une horloge qualifiée.
+
+[Protocole](PROTOCOL.md) · [Extraction](../../../research/trame_parallel/h1_quote_refill_second_grid_features.py) · [Scoreur](../../../research/token_grammar/h1_quote_refill_second_grid_1337.py) · [Métriques](metrics.json).
