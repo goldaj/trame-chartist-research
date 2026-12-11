@@ -1,0 +1,3 @@
+# D1-1214 · Tour des phases à J+1
+
+Porter la règle H1-1315 en quatre blocs de quatre tranches de 4 h (64 rendements horaires fermés jusqu’à t−2d). Trois leaders uniques distincts, mêmes choix de fermeture, normalisation et garde d’égalités. Témoins histogramme, durée à frontière identique, première permutation et lecture finale. Référence TWIN sur 1 826 jours ; Ridge sur 2013–16 (primaire) ou 2015–16 (auxiliaire), embargo 20 jours. Précontrôle UTC, deux exécutions. Réserve fermée.
