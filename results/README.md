@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : SENS DU CONFLIT DE TRANSPORT](experiments/20261211_s3r_exotic_pulse_transport_side/REPORT.md) : 30 038 clôtures ; l’orientation du conflit ne bat pas CUT, même appliquée aux clôtures seules.
+
 - [J+1 : CONFLIT DE TRANSPORT](experiments/20261211_s3r_d1_pulse_transport_conflict/REPORT.md) : 1 216 clôtures ; 54,275 %, le routeur local ne bat ni TWIN ni l’histogramme.
 
 - [H+1 : CONFLIT DE TRANSPORT](experiments/20261211_s3r_exotic_pulse_transport_conflict/REPORT.md) : 30 038 clôtures ; 55,640 %, le routeur remonte à 55,678 % mais reste sous CUT.
