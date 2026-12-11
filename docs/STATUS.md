@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **464 grammaires distinctes**, **2 278 cycles et audits** (1189 horaires, 1089 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **465 grammaires distinctes**, **2 279 cycles et audits** (1190 horaires, 1089 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : DEUX LECTURES DE MÊME COÛT](../results/experiments/20261211_s3r_exotic_local_equal_cost_parse/REPORT.md) : 55,676 % contre CUT 55,714 % ; 19 291 clôtures, histogramme 55,724 %.
 - [J+1 : RYTHMES LATENTS INCOMPATIBLES](../results/experiments/20261211_s3r_d1_latent_period_joint_conflict/REPORT.md) : 17 clôtures, max 14 cas TRAIN : aucun ajustement du candidat ; TWIN inchangé à 54,521 %.
 - [H+1 : RYTHMES LATENTS INCOMPATIBLES](../results/experiments/20261211_s3r_exotic_latent_period_joint_conflict/REPORT.md) : 55,690 % contre CUT 55,714 % ; 206 clôtures ; première opposition simple à 55,732 %.
 - [J+1 : LETTRE CRITIQUE CONTOURNÉE](../results/experiments/20261211_s3r_d1_single_vertex_bypass/REPORT.md) : 13 clôtures, 6 cas TRAIN : aucun ajustement du candidat ; TWIN inchangé à 54,521 %.
