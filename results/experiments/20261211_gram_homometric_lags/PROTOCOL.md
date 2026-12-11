@@ -1,0 +1,3 @@
+# GRAM — Ambiguïté des distances entre pics
+
+Pour chaque préfixe binaire de longueur 4–14 commençant et finissant sur un pic et contenant au moins quatre pics, former l’histogramme de toutes les distances entre deux pics. Compter les courbes non équivalentes par inversion du temps mais donnant exactement le même histogramme. Fermer au premier préfixe présentant une telle ambiguïté. Préfixes partant d’un pic, aucun regard vers leur continuation. Énumérer tous les mots admissibles, mesurer fermeture et rareté, garder un exemple non miroir et réexécuter. Le futur contrôle devra conserver le nombre de pics et la durée, puis comparer à l’histogramme seul ; aucun prix ou fit ici.
