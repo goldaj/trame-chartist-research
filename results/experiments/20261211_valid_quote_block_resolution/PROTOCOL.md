@@ -1,0 +1,3 @@
+# VALID · Quatre dates, même avec 80 heures, ne donnent que quatre blocages indépendants hypothétiques
+
+Relire uniquement les scores journaliers publiés du premier pilote de carnet. Calculer le delta équilibré par jour, puis un diagnostic de symétrie par les 2^4 permutations de signe des quatre deltas non nuls (jours équipondérés). Calculer la plus petite valeur unilatérale possible pour 4, 5 et 8 jours sous cette hypothèse idéale ; distinguer explicitement jours réellement indépendants et jours simplement distincts. Aucune réestimation et aucun seuil choisi après lecture. La calibration est descriptive, pas un verdict ni une garantie de validité de l’hypothèse de symétrie.
