@@ -1,0 +1,3 @@
+# GRAM · Frontière stable malgré une observation absente
+
+Représenter un rendement observé par +, − ou neutre ; noter séparément une observation absente, sans décider qu'elle est neutre. Grammaire élémentaire : premier passage du solde signé au-dessus de +3 ou en dessous de −3. Une absence ouvre les trois états possibles. Émettre à la première clôture où toutes les lectures ont passé la même borne pour la première fois au même instant ; si elles ne coïncident pas, garder le segment ambigu. Comparer à l’imputation neutre et à la suppression de l’absence. Tester invariance aux suffixes et identité exacte par énumération, aucun marché.
