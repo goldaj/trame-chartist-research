@@ -1,0 +1,3 @@
+# VALID · Éligibilité du signe avant tout nouveau fit
+
+À partir des seuls agrégats H1 de boucles croisées et du plafond des échantillons de carnet, calculer le meilleur score possible sur 43 800 origines si seules les fenêtres comprenant un signe certifié peuvent corriger CUT, et si elles corrigent toutes dans la classe la plus rare. Mesurer aussi la visibilité de fermetures sans orientation et la part de signes non garantis sous l'ordre forcé. Comparer les taux avec la fraction minimale de couverture nécessaire pour 60 %, sans extrapoler le taux mesuré à une autre période. Cas main ETH/BTC, témoin direct ETH/USDT et retardé séparés ; ne pas sommer les supports, n'inclure ni labels ni probas par cas.
