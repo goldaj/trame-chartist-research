@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1213](experiments/20261211_s3r_d1_h1_sixhour_phase_envelope/REPORT.md) : Enveloppes de phase : 51,877 % contre TWIN 54,521 %, histogramme 53,368 %.
+
 - [H1-1314](experiments/20261211_s3r_exotic_m1_phase_envelope_reversal/REPORT.md) : Enveloppes de phase : 55,540 % contre CUT 55,714 %, histogramme 55,672 %.
 
 - [D1-1212](experiments/20261211_s3r_d1_h1_sixhour_boost32_earlier/REPORT.md) : Boosting 32 : TRAIN 2013–14 à 53,411 %, 2012–14 à 53,343 %, TWIN 54,521 %.
