@@ -1,0 +1,3 @@
+# GRAM · Le signe récent contredit le leader à promotion lente
+
+Sur 65 536 mots, 39520 ferment lorsque le signe le plus récent contredit un leader dont la priorité n’avance que d’une place par répétition. Le désaccord contre la limite majoritaire simple change 42432 frontières ; sans accord, 42672 ; ordre inverse, 41264. Une lettre inédite déclenche directement 18384 fermetures, les autres viennent de lettres déjà présentes. Exemple à histogramme identique : [{"w":"32100000","n":0,"app":7,"ung":3,"count":3,"lag":0,"last":null},{"w":"31200000","n":4,"app":3,"ung":4,"count":0,"lag":1,"last":{"a":0,"b":1,"head":3,"pos":-1}}]. Aucun score BTC. Deux relectures synthétiques exactes. [Protocole](PROTOCOL.md) · [Code](check.js) · [Mesures](metrics.json).
