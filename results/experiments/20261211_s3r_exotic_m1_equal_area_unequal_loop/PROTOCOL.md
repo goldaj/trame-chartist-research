@@ -1,0 +1,3 @@
+# H1-1326 · Deux boucles iso-aires à la minute
+
+Port D1-1224 sur les 24 paquets M1 de huit minutes, cutoff t−3 h, mêmes 43 800 origines de H1-1324 et mêmes sources épinglées. Convention d’amorçage identique au port quotidien, sans test de retard. Fermer au troisième passage par un sommet seulement si ses deux dernières boucles ont même aire orientée non nulle mais durées distinctes. Témoins présence/durée seule, même signe ou même durée, histogramme et CUT. Ridge et seuil gelés, TRAIN long/court séparé avant 2017, primaire long, Brier et IC mensuel de précision équilibrée. Deux relectures ; si budget épuisé, finir au réveil H1 suivant sans nouveau candidat. Pas de nouvelle entrée au registre, réserve fermée.
