@@ -1,0 +1,5 @@
+# H1-1164 — perte d'équilibre avec priorité
+
+Deux voix horaires, rendement et asymétrie normalisée des mèches. Sur cinq symboles, trois niveaux par voix : signe seulement si amplitude strictement supérieure à la médiane des 24 précédentes ; sinon neutre. Clés ordonnées par niveau et heure, priorités de mèche ; calculer la hauteur minimale compatible, égalités optimisées, et le témoin glouton à gauche. Première perte d'une hauteur libre optimale à n=4 ou 5 suite à l'arrivée d'une clé strictement intérieure. Témoins histogramme, durée seule, glouton, retard, ablations et remplacement de mèche par volume. [Fixture exhaustive](../20261211_gram_priority_tree_height/REPORT.md).
+
+BTC Bitstamp cache épinglé, CUT, 43 800 origines 2017–21 ; fin d’info t−3H, embargo 20 h, TRAIN 2013–16 et fenêtres 2015–16/2012–16, ≥40 événements actifs avant fit. Même Ridge et budget ; réplication byte à byte des agrégats, aucune prédiction par cas publiée ni accès à la réserve. `PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/priority_tree_height_h1_1164.py experiments-local/priority_tree_height_h1_1164/a`.
