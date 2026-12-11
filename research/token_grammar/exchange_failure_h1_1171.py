@@ -1,0 +1,120 @@
+"""H1-1171: exchange failure of compatible shape sets."""
+import json,sys
+from hashlib import sha256
+from pathlib import Path
+import numpy as np
+from research.token_grammar import triscope as tr
+from research.token_grammar.wickchoir import read,summary
+from research.token_grammar.minutelength_h1_814 import gather,fit
+PROTOCOL="H1-1171-exchange-failure-pre"
+W=5
+C=24
+def cuts(a,b):
+    w=3*a+b
+    e=(a[:,:,None]==a[:,None,:])^(b[:,:,None]==b[:,None,:])
+    f=np.zeros(len(a),int); g=f.copy();s=f.copy();m=f.copy();t=f.copy()
+    for n in range(3,W+1):
+        q=np.zeros((len(a),3),int)
+        j=n-1
+        for i in range(j-1):
+            for k in range(i+1,j):
+                x,y,z=e[:,i,k],e[:,k,j],e[:,i,j]
+                d=(w[:,i]!=w[:,k])&(w[:,i]!=w[:,j])&(w[:,k]!=w[:,j])
+                q[:,0]+=d&x&z&~y;q[:,1]+=d&x&y&~z;q[:,2]+=d&y&z&~x
+        c=q.sum(1)
+        yes=(f==0)&(c>0)
+        f[yes]=n;s[yes]=c[yes];m[yes]=q[yes,2];t[yes]=q[yes,0]-q[yes,1]
+        z=(g==0)&(e[:,:n,:n].sum((1,2))>=4)
+        g[z]=n
+    return f,s,m,t,g
+def check():
+    w=(np.arange(9**W)[:,None]>>0)//(9**np.arange(W))%9
+    f,s,m,t,g=cuts(w//3,w%3)
+    np.testing.assert_equal(np.bincount(f,minlength=6),[10449,0,0,17496,19440,11664])
+    ww=np.array([[3,1,0,0,0],[3,0,0,1,0]])
+    assert cuts(ww//3,ww%3)[0].tolist()==[3,4]
+def symbols(x):
+    med=np.median(np.abs(x[:,:C]),axis=1)
+    z=x[:,C:]
+    return (np.sign(z)*(np.abs(z)>med[:,None])).astype(int)+1
+def disjoint(origins,unit):
+    if len(origins)==0:return 0
+    n=0;last=origins[0]-W*unit
+    for x in origins:
+        if x-last>=W*unit:n+=1;last=x
+    return n
+def make(t,rows,end):
+    grid=end[:,None]-tr.H1*np.arange(C+W,-1,-1)
+    j=np.minimum(np.searchsorted(t,grid),len(t)-1)
+    o,h,l,c,v=[rows[j,k] for k in range(5)]
+    valid=(t[j]==grid).all(1)&(o>0).all(1)&(l>0).all(1)&(c>0).all(1)&(v>=0).all(1)
+    valid&=np.isfinite(o).all(1)&np.isfinite(h).all(1)&np.isfinite(l).all(1)&np.isfinite(c).all(1)&np.isfinite(v).all(1)
+    o,h,l,c,v=[z[valid] for z in (o,h,l,c,v)]
+    log=np.log(c)
+    span=h-l;u=(h-np.maximum(o,c))-(np.minimum(o,c)-l)
+    a=symbols(np.diff(log,axis=1))
+    b=symbols(np.divide(u,span,out=np.zeros_like(u),where=span>0)[:,1:])
+    lagx=symbols(np.diff(np.c_[log[:,:1],log[:,:-1]],axis=1))
+    lagy=symbols(np.divide(u,span,out=np.zeros_like(u),where=span>0)[:,:-1])
+    v=symbols(np.diff(np.log1p(v),axis=1))
+    k,p,m,rank,g=cuts(a,b);l,lp,lm,lr,_=cuts(lagx,lagy);wk,wp,wm,wr,_=cuts(a,v)
+    context=np.c_[np.ones(len(a)),*[np.mean(a*3+b==j,axis=1) for j in range(9)]]
+    out={};zero=np.zeros(len(k),int)
+    def token(t,p,m,rank):return np.c_[t/W,m/6,p/6,rank/6]
+    for name,val in dict(front=token(k,p,m,rank),masked=token(k,p,zero,rank),best_only=token(k,zero,m,rank),eligible=token(g,zero,zero,zero),lag=token(l,lp,lm,lr),duration=token(k,zero,zero,zero),histogram=token(zero,zero,zero,zero),wick=token(wk,wp,wm,wr)).items():
+        z=np.zeros((len(end),context.shape[1]+4));z[valid]=np.c_[context,val];out[name]=z
+    return out,valid,out["front"][:,-4]>0
+
+def run(out):
+    check()
+    root=Path(".");f=root/"input"
+    assert sha256(tr.files(f,"H1")[0].read_bytes()).hexdigest()==tr.SOURCE
+    dt,base=tr.hourly(root,54);t,y,p,q=(dt[n] for n in ("t","y","prior","cut"))
+    assert len(t)==43800 and t.max()<tr.END
+    ht,hx=read("H1",f,tr.H1)
+    stamp=lambda x:int(np.datetime64(x,"s").astype(int))
+    ts=ht[ht>=stamp("2012-01-01")]
+    old,oo=gather(ht,np.log(hx[:,3]),ts,tr.H1,1); yy=old[:,-1]>old[:,0]
+    ii=np.searchsorted(ts,t)
+    assert np.array_equal(ts[ii],t) and np.array_equal(yy[ii],y)
+    mat,complete,active=make(ht,hx,ts-3*tr.H1);ok=oo&complete
+    emb=stamp("2017-01-01")-20*tr.H1;early=(ts<emb)&ok;long=early&(ts>=stamp("2013-01-01"));short=long&(ts>=stamp("2015-01-01"))
+    pp={"base":q.copy()};counts={}
+    for name,z in mat.items():
+        has=ok&(z[:,0]>0)
+        mon=has[ii]; arm_active=has&(z[:,-4]>0); counts[name]=dict(monitor=int(mon.sum()),long_train=int((long&has).sum()),short_train=int((short&has).sum()),active_train=int((long&arm_active).sum()),active_short=int((short&arm_active).sum()),active_early=int((early&arm_active).sum()))
+        for label,train in (("long",long),("short",short),("early",early)):
+            key=name+"_"+label
+            pp[key]=q.copy()
+            if (train&has).sum()>=40 and mon.any() and (name=='histogram' or (train&arm_active).sum()>=40):pp[key][mon]=np.clip(q[mon]+.5*fit(z,yy,train&has,ii[mon]),0,1)
+    local=ok&active
+    mm=local[ii]
+    for name in ("front","masked","best_only","duration","histogram"):
+        w=mat[name];pkey="route_"+name;pp[pkey]=q.copy()
+        if (long&local).sum()>=40 and mm.any():
+            pp[pkey][mm]=np.clip(q[mm]+.5*fit(w,yy,long&local,ii[mm]),0,1)
+    pp["cross"]=pp.pop("front_long")
+    out.mkdir(parents=True,exist_ok=True)
+    pack=dict(protocol=PROTOCOL,implementation_sha256=sha256(Path(__file__).read_bytes()).hexdigest(),closures_by_arm={k:int((v[ii,-4]>0).sum()) for k,v in mat.items()},closures=int((ok&active)[ii].sum()),h1_sha256=tr.SOURCE,reference_sha256=base,length_hist=np.bincount(np.rint(mat["front"][ii,-4]*W).astype(int)).tolist(),disjoint_monitor=disjoint(t[(ok&active)[ii]],tr.H1),disjoint_train=disjoint(ts[long&active],tr.H1),coverage=int(ok[ii].sum()),active_joint=np.bincount(np.rint(mat["front"][ii][(ok&active)[ii],-2]*6).astype(int),minlength=16).tolist(),counts=counts,n_early=int(early.sum()),n_long=int(long.sum()),n_short=int(short.sum()),pooled=summary(t,y,p,pp))
+    (out/"metrics.json").write_text(json.dumps(pack,indent=2,sort_keys=True)+"\n")
+    np.savez_compressed(out/"private_predictions.npz",t=t,y=y,prior=p,**pp)
+if __name__=="__main__":
+    run(Path(sys.argv[1]))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
