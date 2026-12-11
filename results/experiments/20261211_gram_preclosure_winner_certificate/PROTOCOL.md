@@ -1,0 +1,3 @@
+# Choix de grammaire avant la fermeture
+
+Deux parseurs parallèles à seuil gelé : excursion du cumul vers ±4 et troisième alternance de signe. Tant qu'aucun ne ferme, regarder les 64 suffixes de trois lettres théoriquement possibles. Fermer une frontière de décision si un seul parseur peut être premier et si certaines trajectoires le font effectivement fermer ; exclure toute simultanéité possible. Des suffixes peuvent néanmoins n'aboutir à aucune fermeture. Témoins : obligation stricte de fermer partout, majorité des prolongements, simple proximité du seuil. Vraies suites jamais utilisées pour choisir. Fixture exhaustive 4^8, sans cours ni réserve.
