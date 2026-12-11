@@ -1,0 +1,3 @@
+# WORLD · Apprendre le prochain mot par blocs plutôt que par 27 états
+
+Rejouer les 327 transitions du pilote tri-actifs et les mêmes lots : 120 TRAIN avant le 1er mars 2021, 207 MONITOR, aucun recalage. Tête principale : prédire chaque composante depuis sa propre lettre précédente avec repli de dix pseudo-observations, puis recombiner les trois distributions. Témoins : conditionner chaque lettre sur le marché suivant dans l’ordre prédéfini BTC/S&P/PAXG, conditionner chaque lettre sur l’état commun avec même repli, produit marginal sans contexte, fréquences jointes et Markov complet. Perte jointe principale, lettres séparées à titre de diagnostic. Aucun changement de cible BTC, aucune lecture de la prochaine date ni de la réserve.
