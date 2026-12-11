@@ -1,0 +1,3 @@
+# VALID · Certifier le sens de passage malgré une date incertaine
+
+Comparer toutes les complétions ternaires d’un trou et, en témoin, seulement les deux complétions extrêmes. Une date d’émission est la dernière date requise pour que toutes aient effectivement franchi en même sens. Conserver l’intervalle des dates de premier passage, ne pas inscrire l’émission à sa borne ancienne. Vérifier si les extrêmes suffisent par énumération, avec une ou deux lacunes. Aucun ajustement ni marché.
