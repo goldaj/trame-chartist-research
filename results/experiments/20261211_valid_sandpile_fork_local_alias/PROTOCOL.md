@@ -1,0 +1,1 @@
+Tester si la fourche est exactement l’occupation de trois cases consécutives centrées sur l’injection. Vérifier aussi la vague unique comme occupation du centre et voisins vides. Comparer les stabilisations par vagues et en série sur 16 états stables × 4 injections, puis toutes les frontières de mots de longueur 8. Aucun marché.
