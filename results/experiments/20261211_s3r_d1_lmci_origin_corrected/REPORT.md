@@ -1,0 +1,5 @@
+# D1-1238 · Le rejeu LMCI à la décision reste négatif
+
+Le pilote initial avait joint l’édition à la clôture du jour à prédire. Sur **60 des 1 826** origines, cela introduisait une édition pas disponible à la décision selon la garde d’époque. Rejoué à `clôture cible−24 h` : valeurs **49,539 %**, signes **52,067 %**, horloge seule **53,443 %**, TWIN **54,521 %**. Delta valeurs **−4,982 points**, IC95 mensuel [−7,540 ; −2,381]. Les anciennes valeurs ne doivent pas être interprétées comme un backtest causal. Le verdict négatif ne change pas.
+
+29 éditions et 833 origines TRAIN purgées, 61 éditions et 1 826 origines MONITOR, deux replays identiques et réserve fermée. Le code historique est conservé. Son H+1 utilise le même appel à la clôture et nécessite son rejeu propre à `−1 h`. [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/d1_lmci_origin_corrected_1238.py) · [Métriques](metrics.json).
