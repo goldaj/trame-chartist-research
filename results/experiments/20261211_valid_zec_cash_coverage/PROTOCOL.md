@@ -1,0 +1,3 @@
+# VALID · Séparer direction et abstention de l’EMA ZEC
+
+Rejouer les deux cohortes D1 ZEC et l’EMA générique déjà publiée, sans modifier la règle, le chauffage ou les dates. Journaliser les proportions d’appels hausse/baisse du témoin. Transformer les appels baisse en « cash » dans une lecture distincte, sans effectuer de transaction : mesurer exposition et couverture sur les vrais jours de hausse et de baisse, et proportion de hausses parmi les jours exposés. Ne pas assimiler l’abstention à une classe de baisse et ne pas fabriquer de PnL. Vérifier la concordance du score directionnel avec les agrégats gelés et publier les seuls agrégats.
