@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : DEUX VERDICTS FORCÉS OPPOSÉS](experiments/20261211_s3r_d1_forced_pair_majority_conflict/REPORT.md) : 54,232 % contre 54,521 % TWIN ; 628 clôtures. Ordre forcé seul 54,571 %, sans confirmation.
+
 - [H+1 : DEUX VERDICTS FORCÉS OPPOSÉS](experiments/20261211_s3r_exotic_forced_pair_majority_conflict/REPORT.md) : 55,721 % contre CUT 55,714 % ; 14 566 clôtures, durée seule et ordre inverse font mieux nominalement.
 
 - [J+1 : DEUX LECTURES SANS POINT FIXE](experiments/20261211_s3r_d1_route_self_consistency/REPORT.md) : 53,538 % contre 54,521 % TWIN ; 85 clôtures, aucun signal établi.
