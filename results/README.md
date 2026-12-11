@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1220](experiments/20261211_s3r_d1_h1_hull_vertex_exchange/REPORT.md) : Sommet révélé après retrait d’ancre : 53,725 % contre TWIN 54,521 %, durée seule 53,047 %.
+
 - [H1-1321](experiments/20261211_s3r_exotic_m1_bivariate_median_seal/REPORT.md) : Médianes prix-volume transférées : 55,666 % contre CUT 55,714 %, amplitude prix 55,668 %.
 
 - [D1-1219](experiments/20261211_s3r_d1_h1_bivariate_median_seal/REPORT.md) : Médianes prix-volume du même paquet après désaccord : 53,284 % contre TWIN 54,521 %, durée seule 53,445 %.
