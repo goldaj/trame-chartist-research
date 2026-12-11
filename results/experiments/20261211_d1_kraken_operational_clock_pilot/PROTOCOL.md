@@ -1,0 +1,3 @@
+# J+1 · Les coupures de place comme source indépendante : qualification seulement
+
+Avant toute utilisation comme variable de décision, distinguer annonce de maintenance, annulation de la fenêtre, dégradation constatée et retour opérationnel publié, en séparant spot, marge et retraits. Sources primaires Kraken : reports de janvier 2018 et article de février 2021 décrivant janvier. Vérifier si une archive mensuelle directement interrogée pour 2020/21 expose la première annonce horodatée. Retenir la date ou l’heure réellement attestée ; pas d’estimation de durée sur heures absentes, pas de labels BTC, aucune tentative d’authentification.
