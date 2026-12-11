@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **423 grammaires distinctes**, **2 195 cycles et audits** (1148 horaires, 1047 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **423 grammaires distinctes**, **2 196 cycles et audits** (1148 horaires, 1048 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : TRANSPOSITIONS DISJOINTES](../results/experiments/20261211_s3r_d1_disjoint_permutation/REPORT.md) : 190 clôtures ; 53,987 %, sous TWIN. Mèche TRAIN court nominale, à auditer.
 - [H+1 : TRANSPOSITIONS DISJOINTES](../results/experiments/20261211_s3r_exotic_disjoint_permutation/REPORT.md) : 4 256 clôtures ; 55,717 %, indistinguable de CUT et sous le routeur durée seule.
 - [J+1 : CLAUSES PALINDROMIQUES](../results/experiments/20261211_s3r_d1_palindrome_clause_order/REPORT.md) : 351 clôtures ; 53,826 %, sous TWIN même en se limitant aux clôtures.
 - [H+1 : CLAUSES PALINDROMIQUES](../results/experiments/20261211_s3r_exotic_palindrome_clause_order/REPORT.md) : 9 120 clôtures ; 55,713 %, ni gain robuste ni avantage sur l’histogramme global.
