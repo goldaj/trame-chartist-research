@@ -198,6 +198,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [1004 SOMMET COMMUN AUX CYCLES](experiments/20261211_s3r_d1_cycle_vertex_bottleneck/REPORT.md) : 397 clôtures ; 53,639 % contre 54,521 % TWIN.
 - [1003 CHOIX DE RECOLORATION](experiments/20261211_s3r_d1_online_coloring_repairs/REPORT.md) : 1 à 4 réparations possibles ; 53,800 %, mêmes décisions sans le champ.
 - [1002 DETTE DE COLORATION](experiments/20261211_s3r_d1_online_coloring_debt/REPORT.md) : 54 clôtures ; 53,800 % contre 54,521 % TWIN.
 - [1001 TOURS CACHÉS](experiments/20261211_s3r_d1_exclusion_winding/REPORT.md) : 148 tours à frontières fixes ; 53,453 % contre 54,521 % TWIN.
