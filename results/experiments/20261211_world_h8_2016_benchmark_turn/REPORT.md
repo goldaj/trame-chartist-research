@@ -1,0 +1,5 @@
+# WORLD · H.8 : recalage et changement de signe en décembre 2016
+
+Extension à cinq éditions TRAIN consécutives du [2 décembre](https://www.federalreserve.gov/releases/h8/20161202/) au [30 décembre 2016](https://www.federalreserve.gov/releases/h8/20161230/), huit semaines et douze couples de révision. La note du [23 décembre](https://www.federalreserve.gov/releases/h8/20161223/) documente le nouveau benchmark Call Report (juin → septembre 2016) et de nouveaux facteurs saisonniers.
+
+Le mouvement au même millésime est positif deux fois, puis négatif deux fois (−0,388 et −0,090 point). La révision de la dernière semaine commune lors du recalage est positive (+0,024 point), contrairement au recalage de juillet 2020 (−0,119 point). Le marqueur de recalage ne permet donc pas d’inférer le signe de sa correction. Le passage de hausses à baisses ici ne prouve pas qu’il soit causé par le recalage. Conserver cette différence et ne pas traiter le changement d’édition comme une observation supplémentaire du marché. Rejeu `node check.js`, aucun fit ni score BTC.
