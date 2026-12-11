@@ -1,0 +1,3 @@
+# WORLD — Horloge de disponibilité des 89 éditions LMCI
+
+Pré-enregistrement : utiliser les artefacts vérifiés (correctifs 2014/2017 T2 et rejeu 2021 T4 inclus), une édition par date, dernière observation de chaque classeur. Comparer à l’étiquette naïve de fin de mois observé, qui n’est pas une source causale ; compter avec et sans un jour conservateur supplémentaire. La porte causale est minuit Chicago le lendemain de la publication, la fraîcheur expire à 45 jours. Origines horaires et minuits UTC 2014–16 / 2017–21 ; aucune donnée de marché ni date après 2021 consultée. Vérifier dates ordonnées, bornes DST, couverture, édition utilisée et discordance de signe. Deux relectures identiques, SHA256 des fichiers d’entrée. Pas de fit.
