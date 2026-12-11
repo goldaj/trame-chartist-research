@@ -1,0 +1,5 @@
+# VALID · Collision périodique : déficit constant sur les huit lettres
+
+Les résidus manquants et dupliqués ont des sommes congruentes modulo n : la somme des délais est divisible par n, et sans collision la somme des résidus serait celle de 0 à n−1. Un seul résidu manquant est donc impossible. Comme les dates d'arrivée distinctes sont entre 1 et n+3, seuls les résidus 1, 2 et 3 peuvent être dupliqués à n≥4. Si les trois le sont, il faudrait trois résidus manquants hors de {1,2,3} de somme 6 modulo n. Aucun parmi n=4…8 : à n≤5 il n'y a pas trois places ; à n=6 la seule somme est 9 ; à n=7 ou 8 leur somme est soit au plus 2n−3 avec zéro, soit au moins 15 sans zéro, et une énumération exacte des triplettes exclut 6 modulo n. Le déficit à la clôture est donc **toujours 2**, pour les paramètres actuels. Aucune conclusion au-delà de huit lettres.
+
+Rejeu exhaustif des 65 536 mots et des 855 clôtures. Il reste 13 tuples durée/délai moyen/réceptions après le bord ; le déficit n'ajoute pas d'information au masque de clôture. Les scores H+1 et J+1 ne sont pas recalculés. Rejouer `node research/trame_parallel/valid_periodic_residue_deficit.js`.
