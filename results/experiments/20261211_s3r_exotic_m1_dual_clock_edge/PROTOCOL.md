@@ -1,0 +1,3 @@
+# H1-1323 · L’inversion de bord est-elle plus fréquente à l’heure ?
+
+Transférer la règle D1-1221 de bords strictement opposés en temps/volume à douze paquets M1 de 15 minutes en trois heures terminant à t−3 h. Même lot Bitstamp H1/M1 et 43 800 origines que H1-1322. Aucun accès à la réserve. Ridge et seuil identiques, TRAIN long primaire avant 2017, TRAIN court secondaire. CUT, durée, racine du volume, rotation par renversement du volume dans le seul préfixe et histogramme. Séparer couverture et direction, préfixes comparables, deux replays et 32 768 fixtures déjà gelées. Aucun nouveau compte canonique.
