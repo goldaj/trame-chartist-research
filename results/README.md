@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1124](experiments/20261211_s3r_d1_cartesian_equal_depth_fork/REPORT.md) : Arbres de profondeur égale : 53,656 % contre TWIN 54,521 %, 244 fermetures. Pas de gain.
+
 - [H1-1225](experiments/20261211_s3r_exotic_isotonic_boundary_disagreement/REPORT.md) : Frontières isotones : 55,722 % contre CUT 55,714 %, 1 316 fermetures. La durée seule fait pareil.
 
 - [D1-1123](experiments/20261211_s3r_d1_tail_volatility_gate_control/REPORT.md) : Masques comparés à fréquence TRAIN identique : croisement 55,122 %, meilleure dispersion 54,707 %, TWIN 54,521 %. Avantage exploratoire.
