@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : TOURS CACHÉS](./experiments/20261211_s3r_exotic_exclusion_winding/REPORT.md) : 3 258 tours à frontières fixes ; 55,694 % contre 55,714 % CUT.
+
 - [H+1 : RETROUVAILLES D’EXCLUSION](./experiments/20261211_s3r_exotic_exclusion_reunion/REPORT.md) : 24 490 clôtures ; 55,680 % contre 55,714 % CUT.
 
 - [H+1 : RANG ABSENT](./experiments/20261211_s3r_exotic_calibration_missing_rank/REPORT.md) : 5 741 clôtures inchangées ; 55,701 %, pas de gain sur la durée seule.
