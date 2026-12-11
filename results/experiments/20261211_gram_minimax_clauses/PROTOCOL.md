@@ -1,0 +1,3 @@
+# GRAM — Trois clauses, conflits de total et de pic
+
+Pré-fixture : sur tous les 3^9 mots d’impulsions −1/0/+1, chaque préfixe 6–9 est découpé en exactement trois clauses contiguës, chacune d’au moins deux signes. Coût par clause : valeur absolue de l’impulsion nette rapportée à sa durée (arithmétique exacte ×2520). Énumérer tous les optima du total et du plus grand coût. Clore si aucun découpage optimal sur le total n’est optimal sur le pic, au premier préfixe qui le démontre. Témoin de longueur et histogramme identiques, invariance après clôture, deux relectures synthétiques. Ne pas traiter des horizons comme indépendants ni effectuer un fit.
