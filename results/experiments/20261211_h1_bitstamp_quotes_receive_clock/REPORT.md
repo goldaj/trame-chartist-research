@@ -1,0 +1,7 @@
+# H+1 · Deux journées de carnet Bitstamp qualifiées
+
+Les fichiers normalisés gratuits des **1er novembre 2020 et 2021** couvrent **1 440 minutes UTC chacun** (91 395 et 126 099 messages). Toutes les minutes ont au moins une cote valide ; aucun recul de l’horodatage de réception, carnet croisé ou taille nulle. Un timestamp doublé par jour, à conserver dans l’ordre reçu. Temps entre l’horloge de marché et la réception du collecteur : p99 **386 ms** et **298 ms**. Ces différences sont celles de l’archive, pas une promesse de disponibilité pour un autre système.
+
+La route officielle de téléchargement redirige vers le stockage du fichier de même chemin ; la première tentative stricte a rejeté cette redirection avant de lire les données. Le code retient ensuite uniquement ce même chemin sur l’hôte HTTPS observé et publie les empreintes. C’est une qualification de capteur, **pas un score**. Les deux jours ne peuvent pas établir la performance H+1. Prochain pas : comparer pondération par durée et par message sur les fenêtres closes, puis qualifier une couverture de jours distincts.
+
+[Documentation Bitstamp](https://docs.tardis.dev/historical-data-details/bitstamp) · [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/h1_bitstamp_quotes_receive_clock.py) · [Métriques](metrics.json).
