@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **506 grammaires distinctes**, **2 378 cycles et audits** (1240 horaires, 1138 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **506 grammaires distinctes**, **2 379 cycles et audits** (1240 horaires, 1139 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1139](../results/experiments/20261211_s3r_d1_binary_recurrence_order_jump/REPORT.md) : Saut d’ordre de récurrence J+1 : 53,580 % contre TWIN 54,521 %, 216 fermetures. Pas de gain.
 - [H1-1240](../results/experiments/20261211_s3r_exotic_binary_recurrence_order_jump/REPORT.md) : Saut d’ordre minimal de récurrence : 55,693 % contre CUT 55,714 %, 5 353 fermetures, sans gain.
 - [D1-1138](../results/experiments/20261211_s3r_d1_braided_coarse_majorization/REPORT.md) : Majorisation tressée J+1 : 53,673 % contre TWIN 54,521 %, 86 fermetures ; routage exploratoire 54,614 %.
 - [H1-1239](../results/experiments/20261211_s3r_exotic_braided_coarse_majorization/REPORT.md) : Majorisation tressée : 55,706 % contre CUT 55,714 %, 2 005 fermetures ; pas de gain établi.
