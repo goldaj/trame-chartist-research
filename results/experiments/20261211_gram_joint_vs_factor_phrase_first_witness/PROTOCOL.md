@@ -1,0 +1,3 @@
+# GRAM · Les trois dictionnaires se désalignent-ils par simple histogramme ?
+
+Énumérer exactement les 4^7 mots à deux bits. Trouver la première longueur de fermeture par bascule d’exclusivité jointe/séparée et vérifier la possibilité des deux sens. Occurrences valides sans jamais réviser un préfixe. Grouper les mots par histogramme exact des quatre paires ; extraire un couple qui partage l’histogramme et dont un seul ferme. Comparer sous copie et sous complément global du canal volume (relabel bijectif, pas de différence) pour éviter de confondre corrélation brute et syntaxe. Aucun marché ni score.
