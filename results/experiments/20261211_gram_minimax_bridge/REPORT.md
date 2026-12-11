@@ -1,0 +1,3 @@
+# GRAM — Une troisième coupe de compromis
+
+Deux relectures identiques. Parmi les 9 300 mots qui ferment en conflit, **738 (7,94 %) ont déjà un compromis strict**, et 670 en ont un seulement plus tard avant neuf pas. À durée et histogramme identiques, `000022111` et `000111202` ont la même somme optimale (2520) et le même pic optimal (1512), mais seul le second offre un compromis strict. Ce champ ne reproduit donc pas les deux optima. Le retrait des mots avec compromis tardif perdrait de l’information : distinguer frontière réactive et propriété au premier conflit, sans réécrire les anciennes coupes. Proposer d’abord une ablation à support fixe ou à durée appariée, ne pas s’attendre à une hausse de précision si le support est trop réduit. Aucun prix ou fit.
