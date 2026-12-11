@@ -1,0 +1,3 @@
+# GRAM · Pression commune et écart ne suffisent pas à inventer un nouveau signal
+
+Sur un lot jouet apparié, comparer sous Ridge isotrope à échelle commune (spot, perp) au changement de coordonnées orthonormal ((spot+perp)/√2, (spot−perp)/√2). Vérifier que les probabilités restent identiques à précision numérique, y compris si un troisième champ indépendant n'est pas tourné. Contrôle : une règle non linéaire de désaccord des signes (ou énergie différente) ne se réduit pas aux deux coordonnées linéaires ; test sur XOR exactement équilibré contre ajout de la conjonction. Pas de score de marché ; préparer le témoin correct pour le capteur de dérivés.
