@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **485 grammaires distinctes**, **2 322 cycles et audits** (1211 horaires, 1111 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **486 grammaires distinctes**, **2 323 cycles et audits** (1212 horaires, 1111 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : NOUVEAUTÉ CONJOINTE DES TRIGRAMMES](../results/experiments/20261211_s3r_exotic_joint_trigram_novelty/REPORT.md) : 55,672 % contre CUT 55,714 % ; 35 959 clôtures, histogramme et nouveauté simple devant.
 - [J+1 : HORLOGES PRIX/VOLUME CROISÉES](../results/experiments/20261211_s3r_d1_paired_excursion_clocks/REPORT.md) : 38 clôtures et 38 TRAIN principal, pas de fit. Avec 2012 : 53,444 % contre TWIN 54,521 %.
 - [H+1 : HORLOGES PRIX/VOLUME CROISÉES](../results/experiments/20261211_s3r_exotic_paired_excursion_clocks/REPORT.md) : 55,727 % contre CUT 55,714 % ; 912 clôtures aux pas 7 ou 9. Volume retardé devant.
 - [J+1 : DEUX BOUCLES EFFACÉES D’EFFORTS OPPOSÉS](../results/experiments/20261211_s3r_d1_opposite_erased_loops/REPORT.md) : 31 clôtures et 35 TRAIN principal, pas de fit. Avec 2012, 53,766 % contre TWIN 54,521 %.
