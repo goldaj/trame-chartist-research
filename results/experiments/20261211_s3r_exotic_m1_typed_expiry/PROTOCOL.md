@@ -1,0 +1,3 @@
+# H1-1308 · Expiration typée prix–volume
+
+Douze quarts d’heure depuis 180 minutes closes à t−3 h. Canal prix : signe hors ±10 pb. Canal proxy volume : signe de la somme des volumes signés par les variations minute, divisé par volume total, neutralité ±15 %. Deux priorités de rapprochement à expiration de deux pas ; couper à la première différence d’identité, non de somme. Témoins histogrammes, durée, volume retardé d’un quart avec premier symbole neutre et mêmes histogrammes réels. Ridge 2013–16 primaire, 2015–16 auxiliaire, embargo 20 heures, même 43 800 origines et CUT au seuil du prior, bootstrap mensuel. Contrôles de duplication, de polarité, deux replays privés, réserve fermée. Canaux issus de la même place, ne pas les présenter comme actifs indépendants.
