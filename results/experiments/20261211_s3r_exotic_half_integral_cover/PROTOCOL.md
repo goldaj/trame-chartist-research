@@ -1,0 +1,5 @@
+# H1-1201 · Écart de couverture à demi-poids
+
+Hypothèse : une marche de lettres ±1/±2 ajoute une arête entre cinq phases ; la première couverture de sommets à demi-poids moins chère que la couverture binaire identifie un contexte que le cycle impair brut, la durée ou l’histogramme ignorent. Quantification causale après un préfixe de 24 amplitudes, puis huit lettres closes, écart et nombre d’arêtes figés. Témoins : premier cycle impair, quatre arêtes, durée à mêmes frontières, histogramme, ordre inversé, volume, décalage d'une unité, variante au moins quatre arêtes. Validation de tous les 65 536 mots synthétiques directement contre GRAM et deux relectures.
+
+BTC/USD Bitstamp, cibles communes 43 800 origines horaires pré-2022, mêmes probabilités CUT et seuil; fenêtre connue t−3 h. TRAIN 2013–16, témoins 2015–16/2012–16, embargo 20 h. Correcteur Ridge gelé, global et route locale par fermeture, précision équilibrée et Brier, différences appariées par mois. Réserve fermée. Prix et décisions individuelles non publiés. Code généré avant exécution.
