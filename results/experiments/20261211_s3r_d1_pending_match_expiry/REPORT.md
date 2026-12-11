@@ -1,0 +1,5 @@
+# D1-1158 · Appariement de motifs à durée de vie limitée
+
+Transfert [H1-1259](../20261211_s3r_exotic_pending_match_expiry/REPORT.md), sans changement de grammaire. [Protocole préalable](PROTOCOL.md), deux relectures aux mesures identiques ; le contrôle de minuit rejette les heures manquantes et l'usage des données futures sur trois dates. Cohorte de 1 826 jours ; 1 254 fermetures, dont 191 blocs disjoints gloutons. La file atteint 53,758 % de précision équilibrée contre TWIN 54,521 % (−0,763 pp, IC apparié mensuel exploratoire [−2,029 ; +0,468] pp). Brier 0,247643 contre 0,247736. La pile obtient 53,656 %, la durée et le nombre seuls 53,876 %. Sur le masque commun, la file 54,292 % contre 54,648 % pour l’histogramme seul ; l'écart de ce témoin au-dessus de TWIN est exploratoire et ne valide pas la grammaire. Aucun accès à la réserve.
+
+[Code](../../../research/token_grammar/pending_match_expiry_d1_1158.py) · [Mesures](metrics.json).
