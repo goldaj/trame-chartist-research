@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1323](experiments/20261211_s3r_exotic_m1_dual_clock_edge/REPORT.md) : Bords opposés temps/volume à H+1 : 55,646 % contre CUT 55,714 %, même score sans type.
+
 - [D1-1221](experiments/20261211_s3r_d1_h1_dual_clock_edge/REPORT.md) : Bords opposés sous temps/volume : 52,826 % contre TWIN 54,521 %, seulement 25 fermetures.
 
 - [H1-1322](experiments/20261211_s3r_exotic_m1_hull_vertex_exchange/REPORT.md) : Sommet révélé : 55,581 % contre CUT 55,714 %, témoin secondaire deux ancres/short 55,761 % brut, non promu.
