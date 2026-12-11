@@ -1,0 +1,7 @@
+# GRAM · Deux rythmes possibles, impossibles à superposer
+
+Alphabet : mouvement fort + ou −, faible = trou dont on ne fixe pas le signe. Tester les périodes 3 et 4 séparément : deux signes observés de même classe modulo la période doivent coïncider. Exiger une répétition observée pour chacune des périodes. Après un premier préfixe où ces répétitions existent et un prolongement commun est possible, fermer au premier préfixe où **chaque période s’impute encore seule mais plus avec la même imputation**. Pour au moins six temps, le graphe d’égalité imposé par 3 et 4 est connexe : sur six, chemin 3–0–4–1–5–2 (indices dès 0) ; chaque nouveau temps se rattache à un ancien par un saut de 3. La présence des deux signes suffit alors à contredire l’imputation commune. Une contradiction individuelle est absorbante et ne peut pas donner la clôture.
+
+Sur 59 049 mots de dix lettres, 294 clôtures. `+,.,.,+,+,−,−,−,−,−` ferme à six ; `+,+,+,.,.,−,−,−,−,−`, même histogramme, ne ferme pas. L’ordre inverse change la frontière pour 584 mots. À comparer à la seule première alternance après le même garde, à la durée et à l’histogramme ordinaire, ainsi qu’au même masque de trous avec signes inversés temporellement (pas une inversion de tous les signes, qui est une symétrie). Hypothèse différente du PGCD des temps d'impulsion : ici les deux horloges sont fixes et le conflit porte sur l'affectation des signes manquants.
+
+Aucune donnée de marché ni prédiction utilisée. Rejeu `node research/trame_parallel/gram_latent_period_joint_conflict.js`.
