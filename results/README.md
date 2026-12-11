@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : LEADER À PROMOTION GRADUELLE](experiments/20261211_s3r_exotic_precedence_list_disagreement/REPORT.md) : 55,711 % contre CUT 55,714 % ; 26 806 clôtures. Aucun gain établi.
+
 - [J+1 : NOUVEAUTÉ CONJOINTE DES TRIGRAMMES](experiments/20261211_s3r_d1_joint_trigram_novelty/REPORT.md) : 53,834 % contre TWIN 54,521 % ; 1 483 clôtures (81,2 %). Pas de gain établi.
 
 - [H+1 : NOUVEAUTÉ CONJOINTE DES TRIGRAMMES](experiments/20261211_s3r_exotic_joint_trigram_novelty/REPORT.md) : 55,672 % contre CUT 55,714 % ; 35 959 clôtures, histogramme et nouveauté simple devant.
