@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : RÉSIDU DE PARITÉ](experiments/20261211_s3r_exotic_binary_score_residue/REPORT.md) : 832 résidus à quatre colonnes ; 55,715836 %, même score que sans ce champ.
+
 - [J+1 : RANG BINAIRE DES TROIS VOIX](experiments/20261211_s3r_d1_binary_score_rank/REPORT.md) : 164 clôtures, 61 fenêtres disjointes ; 54,224 %, identique après masquage.
 
 - [H+1 : RANG BINAIRE DES TROIS VOIX](experiments/20261211_s3r_exotic_binary_score_rank/REPORT.md) : 4 326 clôtures ; 55,715836 %, même score après masquage des champs.
