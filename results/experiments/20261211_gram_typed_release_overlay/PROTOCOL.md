@@ -1,0 +1,3 @@
+# GRAM · Annonces imbriquées à la même date d’effet
+
+Fixture de trois avis à deux types de contrat et même date d’effet. Une modification se lit uniquement après la date de réception ; à l’effet, résoudre séparément par contrat. Sur même type, prendre la dernière version si l’ordre est attesté ; versions de même heure qui se contredisent restent indécidables ; doublons identiques se condensent. Témoin : garder le dernier avis entier pour tous les contrats. Tester exhaustivement les valeurs ±1 et trois dates de réception (1, 2, 3), les permutations d’ingestion et l’invariance sous ajout après la date de clôture. Aucun document de marché n’est automatiquement résolu par cette fixture ; pas de score, ni compteur.
