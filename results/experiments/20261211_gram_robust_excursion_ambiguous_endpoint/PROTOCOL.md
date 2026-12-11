@@ -1,0 +1,3 @@
+# GRAM · Première excursion certaine, résultat final ambigu
+
+Les lettres fortes gardent leur signe ±2, chaque lettre faible est traitée comme inconnue parmi ±1. Pour chaque affectation possible, relever le premier franchissement absolu de 3. Fermer au premier préfixe d’au moins trois lettres où toutes les affectations ont déjà franchi du même côté initial, mais le niveau final peut encore être strictement positif ou strictement négatif. Aucun état de clôture future. Témoins : premier franchissement pour les signes observés, première excursion unanimement déterminée sans ambiguïté au terme, première ambiguïté de terme seule et ordre inverse. Énumérer tous les mots de huit lettres. Pas de marché.
