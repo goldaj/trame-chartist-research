@@ -1,4 +1,4 @@
-# Registre · 539 grammaires distinctes vérifiées au sens retenu
+# Registre · 540 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -705,3 +705,5 @@ Retour de faisabilité de contraintes de différence dans un cycle de phases ; l
 - [H1-1277](../../results/experiments/20261211_s3r_exotic_async_context_unique/REPORT.md) Une seule table cohérente de contexte signe et force à retards séparés, entre l’autre asynchrone et deux synchrones.
 
 - [H1-1278](../../results/experiments/20261211_s3r_exotic_warp_displacement_tie/REPORT.md) Premier gain d’alignement sur le diagonal avec deux chemins de coût minimal et d’avances cumulées strictement opposées.
+
+- [H1-1280](../../results/experiments/20261211_s3r_exotic_modular_forbidden_letter/REPORT.md) Premier préfixe avec deux récurrences modulaires admissibles séparément mais prédisant ensemble un symbole interdit par l’alphabet.
