@@ -1,0 +1,5 @@
+# WORLD · Le CPI n’est pas 328 observations indépendantes
+
+Ajouter le dernier CPI BLS admissible à **328 intervalles BTC/S&P/PAXG** donne **14 éditions distinctes**, dont **13** ont leur porte de disponibilité dans une fenêtre de marché appariée. Le symbole CPI est identique à l’édition précédente dans quatre de ces treize cas. Retarder le CPI d’un jour change l’identité sur **13/328** fenêtres, la valeur catégorielle sur **9/328 (2,74 %)**. Le dernier CPI conservé dépasse 35 jours sur **44 fenêtres (13,41 %)**. L’âge doit rester visible.
+
+Ce test établit la couverture et évite de confondre état lent, nouveauté de publication et contenu. Il ne valide pas un effet d’inflation sur la direction BTC : aucune étiquette ni aucun ajustement sur ce cycle. Les éditions manquantes ne sont pas inventées ; la cohorte reste celle du proxy PAXG, pas le long historique. Réserve fermée. Deux lectures identiques avec `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/trame_parallel/world_tri_cpi_asof_coverage.py SP500_EPINGLE`. [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
