@@ -5,7 +5,8 @@
 - **Priorité du 11 décembre :** [diagnostic du plateau et prochaine stratégie](../research/token_grammar/PRIORITE_SORTIE_PLATEAU_20261211.md). H+1 : tester l’apport de données réellement distinctes ; J+1 : corriger sélectivement les erreurs du repère, sur validation chronologique stricte.
 
 - **Rectification d’horloge D1** : les scores initiaux de D1-1191, 1194, 1195, 1198 et 1199 sont remplacés par [le rejeu des vraies clôtures UTC](../results/experiments/20261211_valid_d1_close_clock_replay/REPORT.md). Les références et les calculs horaires ne changent pas.
-- **580 grammaires distinctes**, **2 561 cycles et audits** (1331 horaires, 1230 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **580 grammaires distinctes**, **2 562 cycles et audits** (1331 horaires, 1231 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1231](../results/experiments/20261211_s3r_d1_balance_calibration_gate/REPORT.md) : Calibration conditionnée à la volatilité : +6,720 points en 2016, mais 53,317 % contre TWIN 54,521 % ensuite.
 - [H1-1331](../results/experiments/20261211_s3r_h1_spot_perp_flow_1331/REPORT.md) : Flux spot/perpétuel : 53,619 % avec interaction, CUT 53,789 % sur les mêmes 8 735 heures.
 - [D1-1230](../results/experiments/20261211_s3r_d1_spot_flow_balanced_gate/REPORT.md) : Flux spot J+1 : aucune correction qualifiée ; variante libre 56,232 % sur 365 jours, quatre décisions et gain non établi.
 - [H1-1330](../results/experiments/20261211_s3r_h1_m1_flow_5m_factorial/REPORT.md) : Flux Binance minute à 5 min de marge : 53,958 % contre CUT 55,703 % sur 2 136 heures appariées.
