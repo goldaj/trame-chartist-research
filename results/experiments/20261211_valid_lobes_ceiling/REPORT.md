@@ -1,0 +1,3 @@
+# VALID — Les retours neutres ne couvrent pas les erreurs nécessaires
+
+Deux relectures identiques. Si toutes les erreurs de CUT/TWIN sur les seuls lobes exacts étaient corrigées, et aucune ailleurs, la précision équilibrée plafonnerait à **55,795 % à H+1 et 54,571 % à J+1**. Même en autorisant une correction idéale sur tous les retours à aire nulle de la même fenêtre, plafonds **56,369 % et 54,995 %**. Ces plafonds utilisent les vraies cibles après coup ; ce ne sont pas des scores appris ni des validations. Un filtre qui agit seulement dans ces régions ne peut pas suffire pour 60 % sur ce lot. Les versions passées ne sont pas ajustées faute de support ; aucun entraînement dans cet audit.
