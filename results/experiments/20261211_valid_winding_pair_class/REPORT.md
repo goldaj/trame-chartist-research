@@ -1,0 +1,5 @@
+# VALID · classification des paires de tours à huit pas
+
+Sur le réseau carré, atteindre l’origine avec une aire non nulle demande au moins quatre pas. Le retour préalable à aire non nulle et l’annulation qui suit imposent donc deux tours de quatre pas dans une fenêtre de huit. Chaque tour de quatre pas à aire non nulle parcourt exactement un carré unitaire. Le moment total ne peut rester non nul que si les orientations sont opposées et les quadrants différents. Il y a donc **4 × 3 × 2 = 24 mots**, dont 16 avec deux carrés voisins et 8 dans des quadrants diamétralement opposés.
+
+La classification générée retrouve exactement les 24 mots sur les **65 536** vérifiés. Le renversement du mot convertit l’ordre et le signe des tours sans changer cette propriété à huit pas. Il peut servir à tester l’orientation d’un champ, pas la frontière. Le calcul à huit pas peut se faire par table de 24 mots, sans substituer une règle différente ni multiplier les variantes. Aucun fit ni marché. Deux rejeux identiques : `node research/trame_parallel/valid_winding_pair_class.js`.
