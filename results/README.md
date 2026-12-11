@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1285](experiments/20261211_s3r_exotic_periodic_repair_disjoint/REPORT.md) : Réparations rythmiques : 55,729 % contre CUT 55,714 %, écart non établi.
+
 - [D1-1183](experiments/20261211_s3r_d1_gap_contraction_flip/REPORT.md) : Contraction du silence : 1 fermeture TRAIN long, aucun ajustement ; TWIN 54,521 % inchangé.
 
 - [H1-1284](experiments/20261211_s3r_exotic_gap_contraction_flip/REPORT.md) : Contraction du silence : 55,724 % contre CUT 55,714 %, au même score que la durée.
