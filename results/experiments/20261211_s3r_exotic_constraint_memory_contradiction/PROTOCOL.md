@@ -1,0 +1,3 @@
+# H1-1220 — contradiction mémorisée
+
+Trois états, six contraintes en phases, dernière borne vs plus stricte. Fermer au retour à la faisabilité récente à partir du septième pas, encore contredite par l’historique sous la garde. Ajouter déficit et cycle historique, sans âge constant. Comparer durée seule sur ces mêmes dates (exactement le retour de faisabilité), premières contradictions, sans garde, histogramme, inversion, volume et mèche retardée. 43 800 origines, CUT gelé, TRAIN chronologique avec embargo, veto t−3 h ; deux replays privés, réserve fermée.
