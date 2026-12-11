@@ -1,0 +1,3 @@
+# H1-1307 · Rapprochements divergents avec expiration
+
+Utiliser douze rendements de 15 minutes depuis 180 minutes closes à t−3 h, alphabet de signe avec zone neutre de 10 points de base. Deux files compensent des impulsions opposées vieilles de moins de 3 pas ; l’une rapproche l’ancienne, l’autre la récente. Expirer avant compensation. Premier instant d’expiration différente, émettre présence, durée et soldes signés. Témoins histogramme/somme, durée et première expiration FIFO sans comparaison. Ridge 2013–16 primaire, 2015–16 auxiliaire, embargo 20 heures, même 43 800 origines et CUT au seuil du prior, bootstrap mensuel. Contrôles synthétiques dont témoin de même histogramme, deux replays privés, réserve fermée.
