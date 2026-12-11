@@ -1,0 +1,3 @@
+# VALID · Comparer le prochain mot sans confondre longueur et qualité
+
+Audit analytique des deux dictionnaires réversibles sur flux de bits indépendants dont P(1) est fixée. Calculer fréquence permanente des politiques, longueur moyenne et entropie en bits par symbole et par bit entrant. Vérifier si réduire la perte par symbole apporte de l'information réelle. Toute prévision de direction sur horizon fixe reste séparée. Aucun test de marché.
