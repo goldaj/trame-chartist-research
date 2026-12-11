@@ -1,0 +1,3 @@
+# GRAM — Extrémités contre tendance de rang
+
+À partir de quatre bougies complètes, fermer au premier préfixe jusqu’à sept dont le signe dernier–premier est non nul et opposé au signe de Kendall global. Exiger que ce signe global résiste au retrait de chacune des observations prise isolément, sans recalculer la direction dernier–premier. Les égalités valent zéro. Le test doit démontrer un témoin positif, des cas faibles écartés et invariance au renversement ordinal. Fixture exhaustive : 3⁷ mots ternaires. Pour le futur marché : symboles rang de rendements dans une fenêtre passée, ou clôtures ordinales à quantification TRAIN ; témoins inversion faible, durée/retard appariés et suppression du champ intensité, support commun. Aucun ajustement ni accès à la réserve.
