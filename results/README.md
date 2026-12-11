@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1277](experiments/20261211_s3r_exotic_async_context_unique/REPORT.md) : Horloge asynchrone : 55,736 % contre CUT 55,714 %, au même score que la durée seule.
+
 - [D1-1175](experiments/20261211_s3r_d1_endpoint_game_sign/REPORT.md) : Jeu des extrémités : 53,495 % contre TWIN 54,521 %, durée seule au même score.
 
 - [H1-1276](experiments/20261211_s3r_exotic_endpoint_game_sign/REPORT.md) : Jeu des extrémités : 55,692 % contre CUT 55,714 % ; la parité seule donne 55,735 % exploratoires.
