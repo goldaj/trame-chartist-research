@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1230](experiments/20261211_s3r_d1_spot_flow_balanced_gate/REPORT.md) : Flux spot J+1 : aucune correction qualifiée ; variante libre 56,232 % sur 365 jours, quatre décisions et gain non établi.
+
 - [H1-1330](experiments/20261211_s3r_h1_m1_flow_5m_factorial/REPORT.md) : Flux Binance minute à 5 min de marge : 53,958 % contre CUT 55,703 % sur 2 136 heures appariées.
 
 - [D1-1229](experiments/20261211_s3r_d1_funding_concentration_gate/REPORT.md) : Profil des règlements BTC/ETH : aucune correction admise et TWIN 55,698 % sur les mêmes 365 jours de 2021.
