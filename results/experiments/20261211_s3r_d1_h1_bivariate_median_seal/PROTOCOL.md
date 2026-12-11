@@ -1,0 +1,5 @@
+# D1-1219 · Fermer lorsque prix et volume retrouvent le même centre
+
+Pour les préfixes impairs successifs de 3 à 11 paquets de six heures, chaque liste (rendement signé, volume) désigne le paquet qui occupe son rang médian. Le paquet médian doit être unique dans chacune ; une égalité invalide la comparaison du préfixe. Première fermeture quand deux médianes de positions différentes au préfixe précédent (valide) deviennent la même position au préfixe suivant (valide). Enregistrer présence, longueur/12 et signe du rendement de ce paquet. Ce n’est pas une médiane pondérée : deux classements indépendants pointent vers le même paquet.
+
+Même source Bitstamp et 1 826 jours que D1-1218 : 72 clôtures jusqu’à t−2d, garde causale, précontrôle UTC, réserve fermée. Même Ridge, TRAIN 2013+ ou 2015+ avant 2017 ; primaire TRAIN long. Témoins : sans signe, rotation du volume dans chaque préfixe clos, remplacer volume par l’amplitude du rendement, histogramme et TWIN. Fixtures de permutations, extension causale et changement d’unité. Deux relectures identiques, précision équilibrée et IC mensuel. Aucune promotion si support insuffisant.
