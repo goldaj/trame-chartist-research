@@ -1,0 +1,5 @@
+# Le masque J+1 bat trois des quatre décalages de cadence
+
+Même histogramme, 1 798 jours communs après exclusion des 28 premiers jours. Le masque réel apporte **+0,671 point** à TWIN (24 corrections / 12 dégradations ; IC95 % mensuel **[+0,059 ; +1,291]**). Les masques retardés de 7/14/21/28 jours donnent respectivement **+0,060 / −0,571 / −0,496 / −0,703 point**. La comparaison directe avec +7 jours reste incertaine ; les trois décalages plus longs sont en retrait dans ce rejeu.
+
+Les tailles des masques restent proches (580 à 584 sur tout le MONITOR ; 516 à 523 TRAIN), mais l’intervalle est **exploratoire et nominal** : le masque a été retenu après observation de D1-1121 et le support commun raccourci. Il n’ouvre ni la réserve ni une promotion. Le test isole l’importance potentielle du moment, sans prouver que le croisement est la meilleure façon de le détecter. Prochain comparatif : simples masques de volatilité et dispersion, quantiles appris uniquement en TRAIN. Deux exécutions identiques, aucun détail par cas publié.
