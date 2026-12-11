@@ -1,0 +1,1 @@
+Comparer les deux dernières éditions H.6 de 2016 à base interne constante (Table 2). Version brute et ajustée séparées. Comparer à un mélange de millésimes. À défaut d’une heure vérifiée sur l’édition, porte conservatrice au lendemain 00 h America/New_York, soit 05 h UTC en décembre. Aucun BTC.
