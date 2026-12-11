@@ -1,0 +1,3 @@
+# H1-1195 · Deux lectures sans point fixe
+
+Dans les huit mouvements, chaque branche (premier écho fort ou première rupture forte) fige sa propre fermeture. Le signe du cumul codé à cette fermeture confirme écho si même signe que la première lettre, rupture sinon ; zéro indéterminé. Clore quand les deux branches ont émis et chacune confirme l’autre. Champs : durée externe, durée de la première fermeture, laquelle est arrivée avant, part relative absolue du cumul de la branche écho par octiles fixes. Témoins : deux fermetures quelconques, deux fermetures strictes, double auto-cohérence, histogramme, durée, ordre inverse, volume, mèche retardée. Fixture exhaustive 4^8. CUT 43 800 origines, trois TRAIN, t−3 h, embargo 20 h. Rejouer deux fois ; réserve fermée.
