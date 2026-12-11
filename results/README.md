@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : RETOUR PROJETÉ, SIGNE CACHÉ](experiments/20261211_s3r_d1_spin_holonomy/REPORT.md) : 53,622 % contre TWIN 54,521 % sur 1 826 jours ; 102 clôtures. Pas de gain établi.
+
 - [H+1 : RETOUR PROJETÉ, SIGNE CACHÉ](experiments/20261211_s3r_exotic_spin_holonomy/REPORT.md) : 55,715 % contre CUT 55,714 % ; 1 771 clôtures, mais durée seule à 55,720 %.
 
 - [J+1 : INVERSION RÉSIDUELLE EN PILE](experiments/20261211_s3r_d1_stack_residual_inversion/REPORT.md) : 53,834 % contre TWIN 54,521 %, 965 clôtures. Pas de gain établi.
