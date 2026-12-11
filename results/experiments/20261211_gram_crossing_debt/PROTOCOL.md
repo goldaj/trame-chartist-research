@@ -1,0 +1,5 @@
+# GRAM · dette de croisement entre deux voix
+
+Geler 11 décembre 06:23 UTC. État de chaque pas : sens et voix A/B, soit quatre lettres. Appariement intégral entre sens opposés de même voix. Le solveur libre ignore l’ordre, le solveur plan interdit les arcs qui se croisent le long du préfixe. Fermer au premier préfixe pair réalisable en libre mais impossible en plan, après au moins un préfixe pair strictement plus court réalisable en plan. Ce n’est ni un changement de norme ni le comptage de conflits d’arêtes potentielles : on compare la faisabilité d’une couverture entière.
+
+Comparer le DP d’intervalles et la factorielle libre à l’énumération indépendante sur tous les mots pairs jusqu’à 8, et l’inversion à marges fixes. Témoin positif 010213 et négatif 010231, mêmes histogrammes. Avant éventuel fit BTC : même durée et alternance, contrôle libre seul et enchevêtrement en brouillant la voix. Ancrer les deux signes sur données clôturées, sans relecture future. Aucun ajustement, aucun score BTC dans ce cycle.
