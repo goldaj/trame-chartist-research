@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : ÉCART AU FRONT CONVEXE](./experiments/20261211_s3r_exotic_unsupported_mass_gap/REPORT.md) : 791 fermetures inchangées ; même score que sans écarts, 55,714527 %.
+
 - [J+1 : COUPURE NON SOUTENUE](./experiments/20261211_s3r_d1_unsupported_mass_split/REPORT.md) : 26 fermetures ; six motifs en TRAIN principal et aucun ajustement.
 
 - [H+1 : COUPURE NON SOUTENUE](./experiments/20261211_s3r_exotic_unsupported_mass_split/REPORT.md) : 791 fermetures ; 55,715 % à l’arrondi, même score que la durée et aucune amélioration démontrée.
