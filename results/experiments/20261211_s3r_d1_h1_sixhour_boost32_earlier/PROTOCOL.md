@@ -1,0 +1,3 @@
+# D1-1212 · Tranche précoce pour le boosting à 32 stades
+
+Le bras D1-1209 à 32 stades, examiné après l’audit d’effet dominé par 2018, est gardé à protocole identique (découpage D1-1207, boosting 32, même pénalité/graine/seuil). Comparer 2013–14 (primaire de ce test de sensibilité), 2012–14, 2015–16, 2013–16 ; marge de 20 jours avant chaque fin de TRAIN. Pas d’ajustement des hyperparamètres ni de promotion d’un bras après avoir vu MONITOR. Même cohorte, précontrôle UTC, retours 72 h à t−2d, deux replays privés, réserve fermée.
