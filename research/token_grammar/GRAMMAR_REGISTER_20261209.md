@@ -1,4 +1,4 @@
-# Registre · 477 grammaires distinctes vérifiées au sens retenu
+# Registre · 478 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -597,3 +597,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - [H1-1201](../../results/experiments/20261211_s3r_exotic_half_integral_cover/REPORT.md) — première économie de couverture de sommets à demi-poids sur une marche modulaire ; frontière distincte du premier cycle impair.
 - [H1-1202](../../results/experiments/20261211_s3r_exotic_stack_residual_inversion/REPORT.md) — première inversion unique après tri en pile, alias du second passage ; une seule règle.
 - [H1-1203](../../results/experiments/20261211_s3r_exotic_spin_holonomy/REPORT.md) — retour du groupe quaternionique avec signe ordonné opposé au regroupement après accord ; alias exact des deux parités.
+- [H1-1204](../../results/experiments/20261211_s3r_exotic_paired_reflection_erasure/REPORT.md) — première incompatibilité de l’effacement permettant la symétrie sur chacun des canaux signe/amplitude après accord.
