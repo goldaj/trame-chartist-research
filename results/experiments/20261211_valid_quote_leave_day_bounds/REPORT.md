@@ -1,0 +1,5 @@
+# VALID · Le pilote carnet reste derrière CUT si on retire n’importe quelle date
+
+Les agrégats H1-1336 permettent **deux tableaux entiers** compatibles avec les scores journaliers et globaux et les **15** désaccords. Ils donnent les mêmes deltas après retrait d’une date : **−0,223 point** sans janvier, **−6,674** sans avril, **−2,189** sans juillet et **−7,912** sans octobre. Le retrait de janvier amoindrit presque toute la perte ; il n’inverse pas le classement. Pas de raison de promouvoir le bras principal en écartant a posteriori le jour le moins favorable.
+
+Il ne s’agit pas d’un intervalle de confiance : quatre dates restent trop peu pour généraliser. Aucun nouveau fit ni prévision par cas. [Agrégats H1-1336](../20261211_h1_first_directional_quote_pilot/metrics.json) · [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/valid_quote_leave_day_bounds.mjs) · [Métriques](metrics.json).
