@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **535 grammaires distinctes**, **2 446 cycles et audits** (1274 horaires, 1172 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **535 grammaires distinctes**, **2 447 cycles et audits** (1274 horaires, 1173 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1173](../results/experiments/20261211_s3r_d1_orientation_reconstruction/REPORT.md) : Reconstruction orientée : 53,725 % contre TWIN 54,521 %, routage 54,707 % exploratoire.
 - [H1-1274](../results/experiments/20261211_s3r_exotic_orientation_reconstruction/REPORT.md) : Reconstruction orientée : 55,682 % contre CUT 55,714 % ; durée seule 55,687 %.
 - [D1-1172](../results/experiments/20261211_s3r_d1_conditioned_permutation_rank/REPORT.md) : Rang conditionnel : 54,055 % contre TWIN 54,521 %, routage 54,427 %.
 - [H1-1273](../results/experiments/20261211_s3r_exotic_conditioned_permutation_rank/REPORT.md) : Rang conditionnel : 55,699 % contre CUT 55,714 % ; retirer le rang global ne change pas le score.
