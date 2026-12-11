@@ -1,0 +1,3 @@
+# H1-1115 · Placements entrelacés
+
+Frontière inchangée vs H1-1114. Compter les allocations distinctes modulo échange des voies, et le minimum du déséquilibre maximal cumulé. Comparaisons : même contenant sans les deux champs, nombre seul, durée, fenêtre retardée. Fixture : 720 fermetures, allocations {1:126,2:330,3:150,4:72,6:36,10:6}, déséquilibre minimal 2:540,3:180. Aucun accès à 2022–2026. 43 800 origines, CUT/cible figés, t−3 h, embargo 20 h, TRAIN 2013–16 et fenêtres alternatives. Deux replays ; réserve fermée. Commande : `PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/shuffle_square_assignments_h1_1115.py experiments-local/shuffle_square_assignments_h1_1115/a` et `/b`.
