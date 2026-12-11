@@ -1,0 +1,5 @@
+# VALID · Six familles requièrent quatre arcs
+
+Énumérer toutes les 65 535 familles non vides des 16 arcs possibles (huit départs, longueurs 4 ou 5). Répéter un arc ne change ni les tests de paire, ni l’intersection, ni la taille d’un plus petit certificat. 20 735 familles satisfont tous les tests de paire ; 3 068 gardent une phase commune, 17 667 la perdent.
+
+Sur ces 17 667 familles, **17 661 sont certifiables avec trois arcs**, les six autres exigent quatre arcs. Ces six sont exactement les familles de quatre arcs de longueur 5 dont les débuts forment deux paires antipodales. Le cas à quatre se reconnaît ainsi par deux choix parmi quatre axes, sans énumérer toutes les sous-familles. Aucun certificat de taille supérieure n’existe pour ce cadran et ces longueurs ; ce n’est pas un énoncé sur des arcs quelconques. Les 448 clôtures H+1 et 13 J+1 manquantes au témoin à trois arcs correspondent à ce phénomène, mais il n’en découle pas de gain directionnel. Pas de nouvel ajustement. Rejeu `node research/trame_parallel/valid_circle_core_classification.js`.
