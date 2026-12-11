@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1258](experiments/20261211_s3r_exotic_pareto_split_gap/REPORT.md) : Front de découpages discontinu : 55,729 % contre CUT 55,714 %, écart non établi ; durée seule 55,726 %.
+
 - [D1-1156](experiments/20261211_s3r_d1_h1_past_regime_router/REPORT.md) : Routeur de régimes à J+1 : aucun régime validé deux fois ; TWIN 54,521 % inchangé.
 
 - [H1-1257](experiments/20261211_s3r_exotic_m1_past_regime_router/REPORT.md) : Routeur M1 appris avant 2017 : 55,364 % contre CUT 55,714 % ; la sélection ne se transfère pas.
