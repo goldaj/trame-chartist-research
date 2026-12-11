@@ -1,0 +1,5 @@
+# GRAM · Première forme normale ambiguë
+
+Alphabet signé ±1, ±2. Deux lettres adjacentes se réduisent à leur somme si elle reste dans l’alphabet ; somme nulle disparaît. Chaque réduction raccourcit le mot, donc énumération exacte des réductions possibles du seul préfixe clos. Couper à la première pluralité de formes normales, après un préfixe déjà réduit sans ambiguïté. Ce n’est ni un arbre pris parmi les fusions, ni une recherche du meilleur groupe : le désaccord des parcours définit la frontière.
+
+Exemple `−2,+1,−2` : la réduction à gauche laisse `−1,−2`, celle à droite `−2,−1`. Même multiensemble `+1,−2,−2` : les deux premières lettres donnent un préfixe réductible, mais à longueur 3 la forme terminale reste unique. Sur 65 536 mots, 33 680 déclenchent avant ou au 8ᵉ pas. À la première clôture, maximum observé de formes = 2, donc le cardinal n’ajoute rien sur cette fixture. Conserver plutôt la longueur irréductible et la position du premier désaccord ; comparer à durée/histogramme, à la première réduction possible et à l’inversion interne. Aucune donnée BTC utilisée, aucun score. Rejeu `node research/trame_parallel/gram_bounded_normal_form_split.js`.
