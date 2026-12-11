@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : PERTE D’ÉQUILIBRE AVEC PRIORITÉ](experiments/20261211_s3r_d1_priority_tree_height/REPORT.md) : 86 clôtures ; 54,597 %, même score que la durée et sous histogramme.
+
 - [H+1 : PERTE D’ÉQUILIBRE AVEC PRIORITÉ](experiments/20261211_s3r_exotic_priority_tree_height/REPORT.md) : 1 997 clôtures ; 55,727 %, sous durée et histogramme, gain non établi.
 
 - [J+1 : SURCOÛT DE STABILITÉ](experiments/20261211_s3r_d1_stability_price/REPORT.md) : 528 clôtures ; 54,504 % contre 54,521 % TWIN ; témoin libre à auditer.
