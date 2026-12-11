@@ -1,0 +1,108 @@
+{
+  "gates": {
+    "dynamic": {
+      "2015": {
+        "actions": 87,
+        "allowed": false,
+        "gain": -0.01806499360828903,
+        "intercept": 0.0010693024490138173,
+        "lower": -0.05012181594787294
+      },
+      "2016": {
+        "actions": 122,
+        "allowed": true,
+        "gain": 0.049875651551800515,
+        "intercept": 0.0010693024490138173,
+        "lower": 0.009299919727072059
+      }
+    },
+    "lag7": {
+      "2015": {
+        "actions": 80,
+        "allowed": false,
+        "gain": 0.027417075960438686,
+        "intercept": 0.0004876709329822705,
+        "lower": -0.0004453266432638707
+      },
+      "2016": {
+        "actions": 135,
+        "allowed": false,
+        "gain": 0.03616325418185534,
+        "intercept": 0.0004876709329822705,
+        "lower": -0.00863514785233988
+      }
+    }
+  },
+  "n_gate": {
+    "2015": 345,
+    "2016": 346
+  },
+  "n_train": 703,
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "lower_corrected": 0.0
+      },
+      "cross-dynamic_ungated": {
+        "ci95": [
+          0.018199834757099048,
+          0.06368610160942241
+        ],
+        "delta": 0.04146709965016193,
+        "lower_corrected": 0.014888078084266291
+      },
+      "cross-lag7_gated": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "lower_corrected": 0.0
+      },
+      "cross-lag7_ungated": {
+        "ci95": [
+          0.022408713597226317,
+          0.06722107819716676
+        ],
+        "delta": 0.04522010597717541,
+        "lower_corrected": 0.018460879965326655
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "dynamic_ungated": {
+        "ba": 0.5037385252736617,
+        "brier": 0.2492794955871874,
+        "changed_vs_reference": 779
+      },
+      "lag7_gated": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "lag7_ungated": {
+        "ba": 0.4999855189466482,
+        "brier": 0.24872976876729308,
+        "changed_vs_reference": 875
+      }
+    }
+  },
+  "protocol": "D1-1234-margin-uncertainty-gate",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "source_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8"
+}
