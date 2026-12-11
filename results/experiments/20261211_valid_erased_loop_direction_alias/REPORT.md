@@ -1,0 +1,5 @@
+# VALID · Le signe du chemin restant n’ajoute pas de frontière
+
+Sur 65 536 mots, 0 frontières diffèrent face au désaccord direct effort brut/niveau et 0 mots contiennent un préfixe où les signes du chemin restant et du niveau final divergent. Le contre-exemple trouvé jusqu’à dix lettres, s’il existe : null. Ce périmètre suffit pour éviter de compter séparément ces deux frontières dans la fenêtre étudiée ; ce n'est pas une preuve sans limite. Aucune somme effacée impaire (contrôle 0).
+
+La variante à **deux fermetures de boucles d’efforts contraires** produit 1700 frontières, diffère de la première règle sur 8362 mots et donne ce témoin : {"w":"22311000","firstOpp":6,"front":0,"discrepancy":null,"pos":0,"steps":[2,-2],"old":0}. Elle encode quand les boucles se ferment, pas seulement la position finale. Tester celle-ci sur BTC contre première boucle non nulle, désaccord brut/niveau et durée seule ; pas de score marché à ce stade. [Protocole](PROTOCOL.md) · [Code](check.js) · [Mesures](metrics.json), deux relectures synthétiques exactes.
