@@ -1,0 +1,5 @@
+# VALID · Vérification indépendante des collisions de moments
+
+Dénombrer directement les paires d'histogrammes et pondérer par leurs multinomiaux, au lieu de rejouer les mots GRAM. À longueur de demi-bloc quatre : 32 mots exacts et 2 768 mots élargis sur 65 536 (équivaut à 512 et 44 288 lorsque deux lettres libres sont ajoutées). À longueur cinq : 1 200 et 42 480 sur 1 048 576. Les deux décomptes marginaux reproduisent GRAM ; pas de prétention ici sur l'intersection ou une performance marché.
+
+Avec masse et somme égales, poser k = (écart de somme des carrés)/2 et t = écart du nombre de lettres 3. Le vecteur des écarts est exactement (k−t,−2k+3t,k−3t,t) ; l'écart de somme des cubes vaut 6(k+t). La condition « effectifs différents » est donc redondante si la somme des cubes diffère ; l'inversion interne est une identité exacte. Ne pas compter ces réductions comme nouvelles grammaires. L'alias exact ne permet pas de prétendre à une différence de moment pour n’importe quel remappage non affine des lettres. [Code indépendant](../../../research/trame_parallel/valid_alias_moments_histogram.py).
