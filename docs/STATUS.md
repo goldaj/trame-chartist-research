@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **407 grammaires distinctes**, **2 150 cycles et audits** (1125 horaires, 1025 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **408 grammaires distinctes**, **2 151 cycles et audits** (1126 horaires, 1025 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : FLUX DE QUADRUPLETS](../results/experiments/20261211_s3r_exotic_reversal_flux_fourgram/REPORT.md) : 2 398 fermetures ; 55,632 % contre 55,714 % CUT et sous le simple retour.
 - [J+1 : TOPOLOGIE DES CROISEMENTS](../results/experiments/20261211_s3r_d1_lorenz_cross_topology/REPORT.md) : 261 fermetures inchangées ; 54,402 % contre 54,351 % sans les champs, toujours sous TWIN.
 - [H+1 : TOPOLOGIE DES CROISEMENTS](../results/experiments/20261211_s3r_exotic_lorenz_cross_topology/REPORT.md) : 7 636 fermetures inchangées ; 55,692 % contre 55,707 % après ablation.
 - [J+1 : CONCENTRATION CROISÉE](../results/experiments/20261211_s3r_d1_lorenz_sign_cross/REPORT.md) : 261 fermetures ; 54,351 %, sous TWIN. Léger dépassement brut avec 2012 seulement.
