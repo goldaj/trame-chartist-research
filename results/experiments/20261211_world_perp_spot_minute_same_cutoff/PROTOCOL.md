@@ -1,0 +1,3 @@
+# WORLD · Spot et perpétuel minute au même cutoff
+
+Répliquer la qualification horaire sans fit par des agrégats de 15 minutes en novembre 2020 et novembre 2021, où le spot minute est déjà signé. Télécharger seulement deux ZIP USD-M officiels (max 4 Mio chacun) et leurs checksums. Au cutoff avant origine−5 min ou origine−3h, prendre la même fenêtre minute strictement complète dans les deux marchés. Contrôler dates et signes d’initiative pondérée ±5%, taux de désaccord et opposition stricte entre les marchés. Aucun label, aucune fermeture encore ouverte ni comblement de trou. Deux relectures hors réseau, pas de réserve.
