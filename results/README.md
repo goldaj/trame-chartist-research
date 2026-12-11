@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1186](experiments/20261211_s3r_d1_h1_nystrom_landmarks/REPORT.md) : Noyau quotidien : 51,037 % avec 256 repères, 51,308 % avec 64, sous TWIN 54,521 %.
+
 - [H1-1287](experiments/20261211_s3r_exotic_m1_nystrom_landmarks/REPORT.md) : Noyau M1 : 55,573 % avec 256 repères, 55,604 % avec 64, sous CUT 55,714 %.
 
 - [D1-1185](experiments/20261211_s3r_d1_warp_ten_neutral/REPORT.md) : Alignements à dix lettres : 50 fermetures TRAIN, ajustement possible mais 54,105 % contre TWIN 54,521 %.
