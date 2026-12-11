@@ -1,0 +1,3 @@
+# GRAM — Une troisième coupe entre les optima des clauses
+
+Pré-fixture : sur le même conflit somme/pic, définir u = meilleur pic parmi les optimums de somme et v = meilleure somme parmi les optimums de pic. Il existe un compromis strict si une troisième coupe a pic < u et somme < v. Compter son apparition au premier conflit et plus tard avant le plafond neuf, sans réécrire les frontières de l’ancien candidat. Chercher même ordre d’histogramme, même durée et valeurs des deux optima avec/sans compromis. Deux relectures synthétiques des 19 683 mots, aucune cible ou fit. Un filtre qui ferme rarement devra être traité comme diagnostic, pas preuve de marché.
