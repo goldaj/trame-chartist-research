@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : PERTE D’UN SEUL NOYAU](experiments/20261211_s3r_exotic_silent_one_core/REPORT.md) : 3 385 clôtures ; 55,729 %, sous le témoin sans type de perte.
+
 - [J+1 : DEUX PERTES DE RECONSTRUCTION](experiments/20261211_s3r_d1_norm_split_conflict/REPORT.md) : 267 clôtures ; 53,817 %, même score sans écart signé et sous TWIN.
 
 - [H+1 : DEUX PERTES DE RECONSTRUCTION](experiments/20261211_s3r_exotic_norm_split_conflict/REPORT.md) : 6 547 clôtures ; 55,728 %, aucune amélioration établissable contre CUT ou l’histogramme.
