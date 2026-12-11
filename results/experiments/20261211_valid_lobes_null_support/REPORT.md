@@ -1,0 +1,3 @@
+# VALID — Support de la marche à deux lobes sous un nul
+
+Deux énumérations identiques des 1 664 mots admissibles. Sous pas indépendants uniformes, fréquence **0,1587 %** (55,6 motifs attendus sur 35 044 heures, 2,29 sur 1 441 jours). Avec 70 % du poids sur un axe, elle descend à **0,0868 %** (30,4 et 1,25). Un déséquilibre directionnel plus modéré donne 50,6 et 2,08 motifs attendus. Un seuil d’entraînement à 40 motifs peut donc être sensible à l’alphabet même à H+1. Ne pas l’abaisser après observation, publier couverture/longueur réelle et faire un diagnostic sans fit si insuffisant. Il s’agit d’un nul synthétique, pas d’une projection de l’historique BTC ni d’un nombre de fenêtres indépendantes.
