@@ -1,0 +1,3 @@
+# GRAM — désaccord après une traversée neutre
+
+Corriger l'impossibilité du [premier protocole](../20261211_gram_burst_edit_clock/REPORT.md), sans changer les deux étalons. Conserver le dernier accord strict pendant au plus deux préfixes à égalité dans au moins une des distances ; remettre à zéro après un conflit déjà strict. Fermer au premier désaccord strict de 5 à 10 franchissant cet état. Énumérer tous les mots de longueur 5–10, causalité sous suffixe, témoin avec même longueur, même histogramme et même nombre total d'erreurs dans chaque étalon. Aucun test de marché. `node research/trame_parallel/gram_burst_edit_clock_neutral.js`.
