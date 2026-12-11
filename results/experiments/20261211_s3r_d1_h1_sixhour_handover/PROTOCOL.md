@@ -1,0 +1,3 @@
+# D1-1204 · Relais prix-volume par tranches de six heures
+
+Porter la règle de H1-1305 en douze tranches de six heures, ancrées à la clôture UTC t−2d. Vérifier 73 clôtures horaires consécutives, pas de réagrégation à partir d’une fenêtre ouverte. Même tête linéaire et seuil au prior sur 1 826 jours ; TRAIN long primaire (2013–16), court témoin (2015–16), embargo 20 jours. Témoins histogramme, durée et volume retardé d’une tranche, strictement causal. Contrôles synthétiques et précontrôle de minuit avant deux relectures. Volume signé par variation, pas données de carnet. Aucun accès à la réserve ni sélection sur MONITOR.
