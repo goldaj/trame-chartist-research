@@ -1,0 +1,1 @@
+Contrôler la cinématique par égalité explicite des positions, et non par l’équation 2j−i du candidat. Comparer à la deuxième origine de collision transparente distincte. Séparer vieilles particules absorbées, jeunes et les deux. Énumérer tous les mots de longueur 8. Aucun marché.
