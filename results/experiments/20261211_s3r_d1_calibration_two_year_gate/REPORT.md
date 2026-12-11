@@ -1,0 +1,5 @@
+# D1-1232 · Deux bonnes années ne transfèrent pas après 2016
+
+Le correcteur dynamique se qualifie sur 2015 (+7,732 points ; borne +4,604) et 2016 (+7,890 ; borne +4,475), mais perd **0,686 point** sur les 1 826 jours 2017–21 : **53,835 % contre TWIN 54,521 %**, IC95 % apparié [−3,418 ; +1,882], 657 décisions changées. Le filtre statique n'est pas admis et reste au repère. Qualification passée ≠ généralisation ; la calibration de volatilité seule est suspendue. Les deux années antérieures satisfont le filtre mais leur transport vers la période suivante échoue ; ne pas retoucher les seuils sur MONITOR.
+
+703 jours TRAIN, 345 et 346 jours de garde, deux replays identiques, réserve fermée, aucune nouvelle grammaire. [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/d1_two_year_calibration_1232.py) · [Métriques](metrics.json). Commande `python -m research.token_grammar.d1_two_year_calibration_1232 <dossier>`.
