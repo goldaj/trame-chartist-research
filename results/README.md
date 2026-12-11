@@ -206,6 +206,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [1008 CONFLIT DE CONTIGUÏTÉ](experiments/20261211_s3r_d1_split_jobs/REPORT.md) : 61 clôtures ; 54,063 % contre 54,521 % TWIN.
 - [1007 ORDRES QUASI COMPATIBLES](experiments/20261211_s3r_d1_betweenness_repairs/REPORT.md) : 546 frontières fixes ; 53,156 % contre 54,521 % TWIN.
 - [1006 CONTRADICTION ENTRE TRIPLETS](experiments/20261211_s3r_d1_betweenness_obstruction/REPORT.md) : 546 clôtures ; 53,106 % contre 54,521 % TWIN.
 - [1005 TRIANGLES À PIVOT FIXE](experiments/20261211_s3r_d1_cycle_vertex_triangles/REPORT.md) : 258 clôtures avec triangles ; 53,698 % contre 54,521 % TWIN.
