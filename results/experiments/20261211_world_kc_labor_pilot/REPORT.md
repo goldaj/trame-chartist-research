@@ -1,5 +1,7 @@
 # WORLD — LMCI : premier test prédictif, résultat négatif
 
+> Rectification du 11/12 : les tableaux historiques ci-dessous joignaient LMCI à la clôture cible, pas à l’origine. Ne pas les utiliser comme preuve prévisionnelle. Le [rejeu J+1](../20261211_s3r_d1_lmci_origin_corrected/REPORT.md) corrige l’horloge et reste négatif ; le rejeu H+1 reste à publier.
+
 Deux relectures identiques. 29 éditions dans TRAIN, 61 sur MONITOR 2017–21 ; mêmes 43 800 origines H+1 et 1 826 J+1 pour tous les bras. La pondération égalise les éditions d’entraînement ; les heures ne deviennent pas autant d’annonces indépendantes.
 
 | Bras | H+1 | J+1 |
