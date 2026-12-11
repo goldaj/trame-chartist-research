@@ -1,0 +1,5 @@
+# GRAM · tresse non effacée à permutation neutre
+
+Geler 11 décembre 07:08 UTC. Quatre lettres : croisement positif/négatif de deux brins adjacents (A/A⁻¹ et B/B⁻¹) dans un ordre de trois brins. Suivre la permutation et deux comptes nets de chaque type ; multiplier en parallèle deux cisaillements entiers de déterminant un et leurs inverses. Après un premier retour de l’ordre visible, fermer au premier retour de cet ordre avec deux comptes nets nuls, mais une matrice différente de I. La matrice fournit un témoin suffisant de non-annulation dans cette représentation, pas un test complet d’équivalence des tresses. Les comptes A et B sont des gardes sur le mot écrit, pas des invariants sous réécriture générale.
+
+Vérifier sur 65 536 mots à huit pas, relations d’inverse et ABA=BAB, déterminants, mêmes marges et inversion. Différent de BRAIDSQUARE (entrelacement de sous-suites identiques) ou BRAIDLOOP (pile de retours). Contrôles marché ultérieurs : permutation seule et deux comptes nuls, durée, marges et axe décalé, sans ajustement si support insuffisant au seuil. Aucun prix ou score ici.
