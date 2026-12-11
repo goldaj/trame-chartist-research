@@ -1,0 +1,1 @@
+Contrôler la page 1 des quatre PDF originaux de décembre 2016, convertir l’heure imprimée en UTC et comparer le lundi d’observation, la première heure entière après publication et la porte conservatrice au lendemain. Tableau 2, M2 13 semaines, 4 semaines, hebdomadaire ajusté puis brut ; variations au sein de chaque édition. Aucun fit.
