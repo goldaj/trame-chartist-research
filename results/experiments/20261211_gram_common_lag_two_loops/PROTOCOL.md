@@ -1,0 +1,3 @@
+# Deux relations partagent une seule horloge de change
+
+Deux boucles de conversion ont un taux commun et demandent séparément une valeur implicite de ce taux. Chaque taux historique peut être pris à l'une de trois dates causales. Après un premier instant compatible, définir l’instant où chaque boucle possède encore une solution mais aucune date de taux ne satisfait les deux. Simuler 3^9 cas ; témoins date exacte seule, absence de solution locale, deux taux implicites différents, et présence du taux courant dans l’une des deux solutions. Aucun prix, aucun conseil de conversion ou arbitrage, pas de fit. Un futur port doit confirmer la fréquence, l’unité et les vrais reçus de chaque source.
