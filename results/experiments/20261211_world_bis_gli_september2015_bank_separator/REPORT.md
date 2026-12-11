@@ -1,0 +1,9 @@
+# WORLD · Septembre 2015 : isoler le flux bancaire du stock GLI
+
+Comparer trois éditions primaires pour le même trimestre sans assimiler séries distinctes ni introduire un chiffre révisé avant sa parution.
+
+1. **21 janvier 2016** ([index daté](https://www.bis.org/publications?page=4&series%5BIBS%2FGLI%5D=IBS%2FGLI), [PDF de janvier](https://www.bis.org/publications/201601-commentary-ibs-gli_0.pdf)) : créances bancaires transfrontières mondiales, variation trimestrielle ajustée de **−151 Md$** et encours arrondi 27 T$. Pas d'attestation explicite dans ce PDF du stock composé GLI 9,8 T$ au périmètre USD/non-banques hors États-Unis. On ne fait pas entrer ce GLI au 22 janvier.
+2. **5 février 2016** ([communication BRI](https://www.bis.org/media-releases/20160205-signs-global-liquidity-tightening-emerging-markets)) : 9,8 T$ pour les non-banques hors États-Unis à fin septembre ; ce reste la première preuve du périmètre exact retrouvée ici. Date d'entrée conservatrice 6 février 00:00 UTC. Selon [l'audit précédent](../20261211_world_bis_gli_june2015_earlier_witness/REPORT.md), la lecture de juin est déjà attestée le 6 décembre 2015.
+3. **6 mars 2016** ([chapitre statistique](https://www.bis.org/publications/highlights-global-financing-flows-1)) : 7,9 T$ pour le sous-ensemble non financier et 9,8 T$ pour le total non-banque ; réévaluation du flux bancaire global de septembre à **−157 Md$**, au même encours arrondi de 27 T$. Le flux indiqué a reculé de 6 Md$ entre éditions, soit ~4,0 % de sa magnitude publiée en janvier ; c'est un changement de vintage de la mesure de septembre, pas une nouvelle contraction de 6 Md$ en mars.
+
+Schéma de rejeu : clé séparée pour le stock GLI et pour le flux LBS ; deux vintages du flux, aucune actualisation rétroactive. Aucun fit BTC ni modification de la réserve.
