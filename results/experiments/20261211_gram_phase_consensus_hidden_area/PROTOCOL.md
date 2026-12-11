@@ -1,0 +1,3 @@
+# Re-segmenter sans changer début, fin ni données
+
+À chaque préfixe de 6 ou 9 lettres, compare l’aire du trajet fin pondéré à trois aires agrégées. Décale toutes les coupes internes de −1, 0 ou +1, en recroisant toujours avec l’origine et la fin : les fragments peuvent prendre une taille différente, sans ajouter ni jeter de pas. Fermer au premier désaccord de signes dans les trois lectures simultanément. Témoins : centre seul (ancien canon), au moins un, majorité, conflit entre aires grossières seulement. Caractériser quelles fermetures survivent à la segmentation avant tout fit. Fixture seulement. Futur port sur vraies minutes : ±15 minutes et mêmes extrémités, geler avant lecture des résultats.
