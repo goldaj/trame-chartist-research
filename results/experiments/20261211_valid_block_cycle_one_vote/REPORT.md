@@ -1,0 +1,5 @@
+# VALID · Les cycles à trois lettres par acte tiennent à une voix
+
+Sur [GRAM cycles entre distributions](../20261211_gram_nontransitive_block_samples/REPORT.md), réénumération indépendante des histogrammes de six rangs et de leurs multiplicités. Sur **13 824** mots cycliques à trois lettres par acte, **tous** ont au moins une confrontation de marge +1 (en normalisant le sens du cycle) et **aucun** ne conserve le cycle après toutes les suppressions simples possibles. Par ailleurs **2 052** (14,84 %) ont les trois mêmes moyennes, **8 100** utilisent exactement cinq rangs et 5 724 les six. Le score très local n’est donc pas un ordre robuste de distributions.
+
+Un pilote à 9 lettres doit présenter l’effectif par cohorte, la fragilité et le gain face à la durée ; imposer une garde « au moins deux votes d’avance partout » serait vide sur l’alphabet synthétique. Le format 12 lettres n’est pas couvert par cette conclusion ; il peut être testé séparément. [Vérificateur Python](../../../research/trame_parallel/valid_block_cycle_one_vote.py). Sans données BTC, fit ni changement de compteur.
