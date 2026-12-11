@@ -1,0 +1,3 @@
+# WORLD · Collision d’un token de taux sans frais
+
+Comparer trois dates adjacentes de l’archive Freddie Mac 2017 avec le tableau FFIEC en conservant séparément taux, points facturés et marge 5/1. Pour toute date non vérifiée dans un original, porte de publication nulle, même si les deux compilations concordent. Vérifier si le taux 30 ans inchangé masque un changement de frais ou du variable. Aucun fit.
