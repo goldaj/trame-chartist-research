@@ -1,0 +1,3 @@
+# D1-1013 · Période et contexte
+
+Port exact de H1-1113 à frontières D1-1012 inchangées. Période, signe de phase et désaccord avec l’extrapolation des deux derniers signes, témoins sans les trois champs, période seule, signe seul et retards. Fixture 4 096 mots et 208 fermetures. 1 826 origines, agrégation de 24 H1 entières sur UTC, coupe t−2j, embargo 20j, cible et TWIN figés. TRAIN primaire 2013–16 et fenêtres alternatives. Précontrôle UTC, deux replays CPU, intervalles par mois. Réserve fermée. Commande : `PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/second_order_period_d1_1013.py experiments-local/second_order_period_d1_1013/a` et `/b`.
