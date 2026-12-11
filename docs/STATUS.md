@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **469 grammaires distinctes**, **2 289 cycles et audits** (1195 horaires, 1094 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **469 grammaires distinctes**, **2 290 cycles et audits** (1195 horaires, 1095 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : DEUX LECTURES SANS POINT FIXE](../results/experiments/20261211_s3r_d1_route_self_consistency/REPORT.md) : 53,538 % contre 54,521 % TWIN ; 85 clôtures, aucun signal établi.
 - [H+1 : DEUX LECTURES SANS POINT FIXE](../results/experiments/20261211_s3r_exotic_route_self_consistency/REPORT.md) : 55,715 % contre CUT 55,714 % ; 2 315 clôtures, histogramme à 55,720 %.
 - [J+1 : ROUTESHAPE ET TÉMOIN DE PERSISTANCE](../results/experiments/20261211_s3r_d1_routeshape_persistence_control/REPORT.md) : 53,478 % contre TWIN 54,521 % ; témoin des deux signes 53,656 %, écart non établi.
 - [H+1 : ROUTESHAPE ET TÉMOIN DE PERSISTANCE](../results/experiments/20261211_s3r_exotic_routeshape_persistence_control/REPORT.md) : 55,646 % contre CUT 55,714 % ; témoin des deux signes bruts 55,718 %. Famille déjà comptée.
