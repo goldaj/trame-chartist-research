@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1222](experiments/20261211_s3r_d1_h1_phrase_cardinality_swap/REPORT.md) : Bascule LZ joint/séparé : 52,478 % contre TWIN 54,521 %, volume retardé 53,156 %.
+
 - [H1-1323](experiments/20261211_s3r_exotic_m1_dual_clock_edge/REPORT.md) : Bords opposés temps/volume à H+1 : 55,646 % contre CUT 55,714 %, même score sans type.
 
 - [D1-1221](experiments/20261211_s3r_d1_h1_dual_clock_edge/REPORT.md) : Bords opposés sous temps/volume : 52,826 % contre TWIN 54,521 %, seulement 25 fermetures.
