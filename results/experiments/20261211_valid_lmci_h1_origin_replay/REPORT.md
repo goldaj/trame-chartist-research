@@ -1,0 +1,5 @@
+# VALID · LMCI H+1 rejoint une heure avant la clôture cible
+
+Le calcul initial lisait une édition pas encore admise selon la garde d’époque sur **60 des 43 800 origines**. Une seule heure par transition suffit à changer l’édition : le nombre 60 ne veut pas dire que toutes les heures de ces mois étaient touchées. Sur la vraie origine : valeurs **55,030 %**, calendrier seul **55,695 %**, signes **55,610 %**, valeurs avec un jour de retard supplémentaire **55,001 %**, CUT **55,714 %**. Delta primaire **−0,684 point**, IC95 mois [−0,983 ; −0,372]. Aucun renversement du constat négatif.
+
+20 494 TRAIN (29 éditions), 61 éditions de MONITOR, deux replays identiques et réserve fermée. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/valid_lmci_h1_origin_replay.py) · [Métriques](metrics.json).
