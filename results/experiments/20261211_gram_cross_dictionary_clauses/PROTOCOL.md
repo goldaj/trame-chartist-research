@@ -1,0 +1,5 @@
+# GRAM — Transfert asymétrique de deux dictionnaires locaux
+
+Séparer chaque préfixe de longueur 6, 8 et 10 en deux moitiés. Pour reconstruire l’une, demander le nombre minimal de phrases appartenant à l’ensemble des facteurs contigus de l’autre (lettres isolées toujours autorisées). Chaque facteur peut être réutilisé. Fermer au premier préfixe où ces deux coûts diffèrent et où le plus long facteur partagé fait au moins deux lettres. Les deux moitiés sont observées à la clôture ; aucune n’est utilisée avant sa disponibilité. Ce n’est ni la découverte d’une phrase LZ inédite ni la fusion d’un lexique historique.
+
+Fixture exhaustive 59 049 mots ternaires. Exiger une collision de polarité à même durée, histogrammes séparés et extrémités de deux moitiés, longueur du plus long facteur partagé. L’échange des deux moitiés après clôture inverse les coûts et le signe, sans supposer la conservation du premier instant de clôture. Trois futurs constants ne changent aucune clôture. Deux relectures ; si collision absente, ne pas adapter après observation ; aucun marché.
