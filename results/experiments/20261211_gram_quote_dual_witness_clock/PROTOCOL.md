@@ -1,0 +1,3 @@
+# GRAM · Temps de présence ou répétition observable ?
+
+Sur sept ticks synthétiques, alphabet : quote acheteuse, quote vendeuse, état invalidé, silence conservant l’état courant. Un régime confirme une seule fois après **trois ticks de présence et deux messages de même signe**, sans attendre de modification future. Publier l’ordre dans lequel les deux seuils sont franchis, ou égalité ; un changement de signe ou une invalidation efface les compteurs. Comparer à seuil durée seul, seuil messages seul, et au témoin avec mêmes nombres de ticks par signe et mêmes nombres de messages par signe. Énumérer 4^7 mots et vérifier invariance de préfixe et symétrie du signe. Aucun flux réel, apprentissage ou changement de compteur.
