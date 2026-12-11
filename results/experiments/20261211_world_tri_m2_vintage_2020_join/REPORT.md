@@ -1,0 +1,7 @@
+# WORLD · Le M2 réel passe de 11 à 17 mois dans le token tri-actifs
+
+À fenêtre BTC/S&P/PAXG inchangée, les premières éditions M2 2020 font passer la couverture de **211/328 (64,33 %) à 328/328**, mais correspondent à **six mois supplémentaires**, pas à 117 observations macro distinctes. Sur deux fenêtres du panel étendu, la paire M2/CPI a plus de 35 jours. Le contrôle 2021 est rejoué à l’identique ; aucune nouvelle observation de prix n’a été générée.
+
+Deux mois auparavant manquants côté source : [juin](https://www.federalreserve.gov/releases/h6/20200716/h6.pdf#page=1) M2 CVS **+1,734056 %**, réel **+1,127292 %** ; [septembre](https://www.federalreserve.gov/releases/h6/20201015/h6.pdf#page=1) **+1,337179 %** nominal, **+1,134909 %** réel. Dans chaque cas, le bulletin précédent est resté négatif à la vérification d’existence du mois ; porte à 21 h 30 UTC, tampon compris. Les neuf mois attestés dans les archives 2020 ne sont pas tous représentés sur ce support.
+
+Le contrôle de non-réécriture à CPI identique de +0,4 % distingue **+0,127623 % réel** dans la première vue de décembre et **+0,038142 %** après la [révision du 11 février](https://www.federalreserve.gov/releases/h6/20210211/). Le symbole passe de hausse à neutre à la porte de révision, pas rétroactivement. Pas de score de prévision, réserve fermée. Deux relectures via `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/trame_parallel/world_tri_m2_vintage_2020_join.py SP500_EPINGLE`. [Protocole](PROTOCOL.md) · [Métriques et empreintes](metrics.json).
