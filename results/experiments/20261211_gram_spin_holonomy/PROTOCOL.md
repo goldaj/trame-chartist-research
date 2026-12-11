@@ -1,0 +1,3 @@
+# GRAM · Retour visible, signe caché
+
+Les quatre lettres ±1/±2 codent ±i/±j dans le groupe quaternionique. Après un préfixe dont le produit ordonné et celui des mêmes lettres regroupées valent tous deux +1, couper au premier préfixe dont l'ordre réel donne −1 tandis que l’ordre regroupé donne +1. Projetés en ignorant le signe, ces deux produits ont la même phase. Tester les 65 536 mots de huit lettres. Témoins : premier retour projeté, premier −1 sans garde ni comparaison, premier −1 après regroupement et inversion chronologique. Chercher même histogramme avec verdict différent. Simulation synthétique sans prix ni fit.
