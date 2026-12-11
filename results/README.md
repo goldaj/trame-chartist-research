@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : COMPROMIS DE TROIS CLAUSES](experiments/20261211_s3r_exotic_minimax_bridge/REPORT.md) : 1 255 compromis ; 55,716366 % brut, sous le champ masqué.
+
 - [J+1 : CONFLIT DE TROIS CLAUSES](experiments/20261211_s3r_d1_minimax_clauses/REPORT.md) : 932 clôtures ; 53,597 %, sous TWIN et le déplacement masqué.
 
 - [H+1 : CONFLIT DE TROIS CLAUSES](experiments/20261211_s3r_exotic_minimax_clauses/REPORT.md) : 19 703 clôtures ; 55,717822 % brut, identique après masquage du déplacement.
