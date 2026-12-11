@@ -1,0 +1,3 @@
+# Chaîne de réaffectation : contrôle indépendant
+
+Le plus court chemin alternant part de la réponse ajoutée, passe par les liens à déplacer et aboutit à une demande libre. Il donne exactement le minimum de réaffectations trouvé par énumération de tous les appariements optimaux : **49 152** préfixes comparés. Parmi **29 596** gains de cardinalité, **27 300** n’exigent aucun déplacement, **2 176** en exigent un, et **120** en exigent deux. Le témoin « cardinalité seule » ne détecte pas ce dernier phénomène. L’échantillon ne mesure ni effet de marché ni robustesse au départage.
