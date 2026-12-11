@@ -1,0 +1,3 @@
+# H1-1193 · Damier équilibré mais impossible à paver
+
+Les classes signe × force des huit mouvements fixent quelles cases d’une colonne de hauteur trois sont libres (masques 6, 5, 7, 3). Fermer au premier préfixe équilibré en couleurs mais non pavable par dominos, après une possibilité de pavage exacte. Champs : durée, délai depuis premier pavage, nombre de masques de débordement et possibilité ou non d’une réparation par extension. Témoins histogramme, durée, équilibre seul après garde, cellules isolées, substitution de parité du total au damier, ordre inversé, volume et mèche retardée. Fixture exhaustive 4^8, CUT 43 800 origines, trois TRAIN, t−3 h, embargo 20 h. Rejouer deux fois ; ne pas ouvrir la réserve.
