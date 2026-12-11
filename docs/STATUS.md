@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **493 grammaires distinctes**, **2 338 cycles et audits** (1220 horaires, 1118 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **493 grammaires distinctes**, **2 339 cycles et audits** (1220 horaires, 1119 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1119](../results/experiments/20261211_s3r_d1_lead_lag_matching_lock/REPORT.md) : Appariement retardé prix/volume : 54,300 % contre TWIN 54,521 % ; 190 fermetures. Pas de gain.
 - [H1-1220](../results/experiments/20261211_s3r_exotic_constraint_memory_contradiction/REPORT.md) : Retour de faisabilité après contradiction : 55,717 % contre CUT 55,714 %, 4 425 fermetures. L’historique ne bat pas sa durée.
 - [D1-1118](../results/experiments/20261211_s3r_d1_sandpile_wave_fork/REPORT.md) : Fourche d’avalanche : 53,809 % contre TWIN 54,521 % ; 681 fermetures. Pas de gain.
 - [H1-1219](../results/experiments/20261211_s3r_exotic_lead_lag_matching_lock/REPORT.md) : Appariement retardé prix/volume : 55,681 % contre CUT 55,714 %, 4 436 fermetures. Pas de gain.
