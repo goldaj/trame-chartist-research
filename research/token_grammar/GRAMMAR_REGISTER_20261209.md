@@ -1,4 +1,4 @@
-# Registre · 503 grammaires distinctes vérifiées au sens retenu
+# Registre · 504 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -633,3 +633,5 @@ Retour de faisabilité de contraintes de différence dans un cycle de phases ; l
 - [H1-1236](../../results/experiments/20261211_s3r_exotic_dictionary_residual_collision/REPORT.md) **AMBIGUÏTÉ DE DICTIONNAIRE APRÈS CHEVAUCHEMENT** : première perte d’unicité du décodage de mots arbitraires après un dictionnaire à préfixe partagé encore admissible ; distinct du coût de reconstruction croisée des deux moitiés.
 
 - [H1-1237](../../results/experiments/20261211_s3r_exotic_ordinal_single_repair_loss/REPORT.md) **PERTE DE RÉPARATION ORDINALE** : premier motif 132 devenu irréparable par une seule suppression alors qu’aucun triplet adjacent n’est fautif ; distinct d’une paire d’occurrences disjointes et d’une symétrie par effacement.
+
+- [H1-1238](../../results/experiments/20261211_s3r_exotic_longest_chain_anchor_loss/REPORT.md) **PERTE D’ANCRE DE CHAÎNE MAXIMALE** : toutes les positions obligatoires disparaissent à longueur maximale inchangée dans une seule série ordinale ; distinct des chemins de visibilité et des chaînes communes à deux voies.
