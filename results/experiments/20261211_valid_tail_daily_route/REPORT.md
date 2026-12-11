@@ -1,0 +1,5 @@
+# D1-1121 : le masque mérite plus d’attention que le token
+
+Sur les 1 826 jours exploratoires, la correction locale donne **+0,551 point** contre TWIN (24 corrections, 14 dégradations ; IC95 % mensuel **[−0,130 ; +1,236]**). L’histogramme seul aux mêmes dates donne **+0,602 point** (24/13 ; IC **[0,000 ; +1,210]**, borne exactement nulle). Le token complexe contre cet histogramme : **−0,051 point** (4/5 ; IC [−0,369 ; +0,261]). Durée seule +0,390 point, moyenne ordinale sans masque +0,169, sans avantage vérifié.
+
+Les écarts bruts des deux bras centraux restent positifs quand on retire une année à la fois, mais se réduisent à +0,189 point sans 2019. Les sous-échantillons ne sont pas des confirmations indépendantes. La prochaine question est si le masque prédit un régime où une correction simple aide, ou s’il sélectionne des périodes favorables par hasard. Comparer à des masques de même fréquence et cadence définis en TRAIN. Deux exécutions identiques, réserve fermée, pas de promotion.
