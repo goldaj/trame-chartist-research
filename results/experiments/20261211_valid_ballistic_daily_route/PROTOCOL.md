@@ -1,0 +1,1 @@
+Auditer le +0,119 point brut sur 55 décisions changées de D1-1116, sans sélection ni réserve. Copier le protocole D1 et n’ajouter que deux bras de comparaison premier/deuxième choc sur le même masque des clôtures, aux mêmes dates TRAIN/MONITOR. Mesurer les corrections et dégradations, IC95 % par mois et retrait d’une année à la fois. Deux exécutions, agrégats seuls.
