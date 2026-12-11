@@ -1,0 +1,5 @@
+# VALID · Le flux d’initiative ne sauve pas le modèle même quand il contredit le prix
+
+Sur **26 192 heures**, ajouter l’initiative seule au modèle récent change **297 décisions**, **150** corrections et **147** erreurs nouvelles. Lorsque prix et initiative sont opposés (**4 736** fenêtres), le modèle ajoute **38** corrections et **34** erreurs à son propre témoin, seulement **+0,017 point** du delta équilibré global. Avec les deux signes alignés, **73/81** ; lorsque la relation est indéterminée **39/32**. Ces contributions ne sont ni des scores propres de régime ni une sélection.
+
+Le modèle reste moins bon que CUT dans **les trois groupes**. L’opposition de signes n’offre pas à elle seule une règle de routage ; prochain test plutôt sur une source plus fraîche mais réellement disponible, ou un autre marché. Horloge vérifiée, deux replays privés, aucun ajustement et réserve fermée. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/valid_h1_taker_incremental_conflict.py) · [Métriques](metrics.json)
