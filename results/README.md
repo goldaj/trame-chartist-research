@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1160](experiments/20261211_s3r_d1_retrieval_metric_fracture/REPORT.md) : Fracture du rappel : 15 fermetures TRAIN long, pas de fit ; TWIN 54,521 % inchangé.
+
 - [H1-1261](experiments/20261211_s3r_exotic_retrieval_metric_fracture/REPORT.md) : Fracture du rappel : 55,726 % contre CUT 55,714 %, témoin de durée au même score.
 
 - [D1-1159](experiments/20261211_s3r_d1_alias_moments_histogram/REPORT.md) : Alias de moments : 54,105 % contre TWIN 54,521 %, aucune occurrence stricte en TRAIN.
