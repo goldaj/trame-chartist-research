@@ -1,0 +1,3 @@
+# GRAM · Après effacement des boucles, l’effort change de signe
+
+La lettre ±1/±2 déplace un chemin sur les entiers d’autant. Attribuer à ce déplacement un effort signé d’intensité quadratique (±1/±4). Lorsque le chemin revient sur une position encore retenue, supprimer de la mémoire les arêtes depuis cette position sans retirer leur contribution au cumul brut. Après un premier préfixe d’au moins deux lettres où les deux efforts ont même signe non nul, fermer au premier désaccord strict après une boucle. Comparer à l’effort linéaire (déplacement conservé), au signe de la position finale sans effacement, à suppression de l’accord initial, à ordre inversé et histogramme. Énumérer tous les mots de huit lettres. Pas de marché.
