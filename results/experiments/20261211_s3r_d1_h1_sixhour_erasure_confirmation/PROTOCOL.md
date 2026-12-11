@@ -1,0 +1,3 @@
+# D1-1215 · Certification du sens sous masque à J+1
+
+Porter la règle H1-1316 sur les douze tranches de 6 h (72 rendements horaires fermés jusqu’à t−2d). Masque artificiel fixé aux positions 2 et 5 ; distinguer la date de première traversée de la confirmation et du signe. Témoins histogramme et durée, imputation à zéro et lecture privilégiée des signes complets. Contexte commun sans valeurs masquées. TWIN sur 1 826 jours ; Ridge sur 2013–16 (primaire) ou 2015–16 (auxiliaire), embargo 20 jours. Précontrôle UTC, deux replays privés, réserve fermée.
