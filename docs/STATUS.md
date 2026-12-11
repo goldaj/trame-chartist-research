@@ -3,7 +3,8 @@
 ## 10 décembre : reprise H+1 et J+1
 
 - **Rectification d’horloge D1** : les scores initiaux de D1-1191, 1194, 1195, 1198 et 1199 sont remplacés par [le rejeu des vraies clôtures UTC](../results/experiments/20261211_valid_d1_close_clock_replay/REPORT.md). Les références et les calculs horaires ne changent pas.
-- **560 grammaires distinctes**, **2 507 cycles et audits** (1304 horaires, 1203 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **561 grammaires distinctes**, **2 508 cycles et audits** (1305 horaires, 1203 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1305](../results/experiments/20261211_s3r_exotic_m1_quarter_handover/REPORT.md) : Relais orienté prix–volume : 55,707 % contre CUT 55,714 % ; témoin décalé à 55,758 %.
 - [H1-1304](../results/experiments/20261211_s3r_exotic_m1_two_quarter_opposition/REPORT.md) : Deux quarts d’heure d’opposition prix–volume : 55,714 % comme CUT, malgré 740 décisions changées.
 - [D1-1203](../results/experiments/20261211_s3r_d1_h1_conditional_density/REPORT.md) : Mélange génératif : 50,097 % à quatre composantes ; 52,937 % à une, contre TWIN 54,521 %.
 - [D1-1202](../results/experiments/20261211_s3r_d1_h1_extra_trees_capacity/REPORT.md) : Forêt sur token fixe : 52,054 % avec 192 arbres TRAIN long, sous TWIN 54,521 %.
