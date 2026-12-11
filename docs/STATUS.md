@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **475 grammaires distinctes**, **2 301 cycles et audits** (1201 horaires, 1100 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **475 grammaires distinctes**, **2 302 cycles et audits** (1201 horaires, 1101 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : ÉCART DE COUVERTURE À DEMI-POIDS](../results/experiments/20261211_s3r_d1_half_integral_cover/REPORT.md) : 53,529 % contre TWIN 54,521 % et 910 clôtures ; 54,631 % brut avec garde à quatre arêtes, non retenu.
 - [H+1 : ÉCART DE COUVERTURE À DEMI-POIDS](../results/experiments/20261211_s3r_exotic_half_integral_cover/REPORT.md) : 55,690 % contre CUT 55,714 % ; 21 392 clôtures, durée seule 55,692 %.
 - [J+1 : UN SEUL CHANGEMENT HORS OPTIMUM](../results/experiments/20261211_s3r_d1_unsupported_switch_budget/REPORT.md) : 53,512 % contre TWIN 54,521 % ; 730 clôtures. Pas de gain établi.
 - [H+1 : UN SEUL CHANGEMENT HORS OPTIMUM](../results/experiments/20261211_s3r_exotic_unsupported_switch_budget/REPORT.md) : 55,685 % contre CUT 55,714 % ; 18 181 clôtures, meilleure valeur brute sans le garde.
