@@ -1,0 +1,3 @@
+# VALID · Retrouvailles d’exclusion : erreurs déplacées
+
+Double replay identique, aucune réestimation. Face à la durée seule, la version complète change 109 signes sur 43 800 origines horaires (53 erreurs réparées, 56 créées) et 80 sur 1 826 quotidiennes (39 réparées, 41 créées). Face à la seule première séparation : 156 (73/83) et 136 (62/74). L’ajout de l’intervalle entre séparation et réunion à l’état seul change 15 signes horaires (10/5) et 12 quotidiens (6/6) ; l’IC95 mensuel horaire contre état seul inclut zéro selon le rapport d’origine. Les comptes bruts ne remplacent pas la précision équilibrée. Réserve fermée.
