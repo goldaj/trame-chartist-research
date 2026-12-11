@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : TROU DE COMPOSITION ENTRE ALIGNEMENTS](experiments/20261211_s3r_d1_common_subseq_hole/REPORT.md) : 20 clôtures ; au plus 35 en TRAIN, sous le seuil de 40 : aucun ajustement.
+
 - [H+1 : TROU DE COMPOSITION ENTRE ALIGNEMENTS](experiments/20261211_s3r_exotic_common_subseq_hole/REPORT.md) : 837 clôtures ; 55,629 % contre 55,714 % CUT, sous la route durée.
 
 - [J+1 : CONFLIT DU PREMIER ÉTAT STATIONNAIRE](experiments/20261211_s3r_d1_stationary_leader_split/REPORT.md) : 6 clôtures et 5 en TRAIN, sous le seuil de 40 ; aucun ajustement.
