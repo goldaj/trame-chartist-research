@@ -1,0 +1,3 @@
+# VALID · équilibre des comptes et conflit stationnaire
+
+Geler 11 décembre 06:19 UTC, sans nouvel ajustement. Réduire H1-1172 au défaut d’équilibre induit par les extrémités. Pour chaque longueur 2–9, vérifier flux net, proportionnalité stationnaire quand la trajectoire ferme, et effet d'ajouter la dernière transition vers le départ. Comparer les désaccords stricts à ceux après accord antérieur. Plus gros écart de score non recherché. Réserve fermée ; les observations de marché publiées sont les seuls nombres externes au banc.
