@@ -1,0 +1,5 @@
+# D1-1220 · Premier sommet que seule la perte de l’ancre révèle
+
+Les 12 rendements de 6 h donnent 13 points (temps, log-rendement cumulé). Après chaque nouveau point k≥4, comparer les enveloppes strictes supérieure et inférieure du même préfixe, avec et sans le premier point. Fermer au premier instant où **le point immédiatement précédent**, pas le nouveau bout, est un sommet d’une seule enveloppe tronquée alors qu’il n’était pas sur la même enveloppe complète. Type haut/bas, présence, durée/12. Les deux versions sont calculées sur le même passé, sans remplacer le premier point par une estimation. Témoin : enlever deux points, instant fixe six, durée seule et histogramme. Fixture de changement d’unité, ajout de pente et inversion, extension après fermeture.
+
+Bitstamp H1 (72 clôtures jusqu’à t−2d), mêmes 1 826 origines D1-1219, mesure UTC et réserve fermée. Même estimateur en TRAIN (2013+ primaire, 2015+ secondaire, avant 2017) et comparaison TWIN sur support complet, IC mensuel. Deux relectures identiques. Proche de HULL comme représentation mais frontière par retrait causal, ni simple enveloppe complète ni perte de sommets à la nouvelle bougie.
