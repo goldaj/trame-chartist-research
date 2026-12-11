@@ -1,0 +1,7 @@
+# GRAM · Une seule horloge asynchrone explique le texte observé
+
+Les quatre lecteurs apprennent une table du signe de la lettre courante à partir du signe et de la force des lettres passées. Chaque lecteur prend un couple d’âges fixé d’avance : (1,1), (2,2), (1,2), (2,1). La table est incohérente dès qu’un même couple de bits a deux signes de sortie. Fermer au premier mot de 6–8 lettres où **seul (1,2) reste cohérent**, avec au moins trois clés distinctes couvertes. Les sorties qui construisent la table sont internes au mot et déjà observées. Elles ne sont ni la cible H+1/J+1 ni une promesse de prédire une quatrième clé inconnue. Conserver longueur, couverture et résumé du code ; une clôture ne bouge pas avec le suffixe.
+
+Fixture 0·0·2·1·0·0 : (1,2) a 3 clés sans contradiction, les trois témoins ont une collision contradictoire. Sur 65 536 mots, vérification JS indépendante : **6 216** ferment (3 584 à 6, 1 856 à 7, 776 à 8), contre **7 312** si on ne demande pas que le lecteur asynchrone réciproque échoue. La borne de couverture évite de qualifier un seul contexte répété de loi.
+
+Pilote : dictionnaire inversé (2,1), durée/histogramme, même support avec deux horloges sync, garde relâchée et prédiction d’une nouvelle lettre séparée de la direction BTC. Vérifier la puissance de la couverture et le risque de coïncidence sur quatre à six observations. [Fixture Python](../../../research/trame_parallel/gram_async_context_unique.py). Aucun BTC ni fit ni entrée canonique modifiée.
