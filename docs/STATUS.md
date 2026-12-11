@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **407 grammaires distinctes**, **2 147 cycles et audits** (1124 horaires, 1023 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **407 grammaires distinctes**, **2 148 cycles et audits** (1124 horaires, 1024 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : CONCENTRATION CROISÉE](../results/experiments/20261211_s3r_d1_lorenz_sign_cross/REPORT.md) : 261 fermetures ; 54,351 %, sous TWIN. Léger dépassement brut avec 2012 seulement.
 - [H+1 : CONCENTRATION CROISÉE](../results/experiments/20261211_s3r_exotic_lorenz_sign_cross/REPORT.md) : 7 636 fermetures ; 55,707 % contre 55,714 % CUT et 55,707 % masse seule.
 - [J+1 : RÉPARATIONS D’APPARIEMENTS](../results/experiments/20261211_s3r_d1_double_match_repairs/REPORT.md) : 306 fermetures contre 6 ; 53,546 %, sous TWIN et l’ablation des réparations.
 - [H+1 : RÉPARATIONS D’APPARIEMENTS](../results/experiments/20261211_s3r_exotic_double_match_repairs/REPORT.md) : 7 623 fermetures contre 156 ; 55,702 % contre 55,714 % CUT, gain non établi.
