@@ -1,0 +1,3 @@
+# D1-999 · Rang absent au renommage
+
+Port exact de H1-1099 : retenir le rang source absent, à frontières non involutives inchangées de D1-998. Trois indicatrices, comparaison sans ces indicatrices, durée seule et voie retardée à frontière assortie. Fixture 531 441 paires ; cohorte MONITOR 1 826 jours, agrégation de 24 H1 entières, fin t−2j, embargo 20j, cible et TWIN figés. TRAIN primaire 2013–16 et fenêtres alternatives. Précontrôle UTC, deux replays CPU, scores agrégés et intervalles par mois. Réserve fermée. Commande : `PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/calibration_missing_rank_d1_999.py experiments-local/calibration_missing_rank_d1_999/a` et `/b`.
