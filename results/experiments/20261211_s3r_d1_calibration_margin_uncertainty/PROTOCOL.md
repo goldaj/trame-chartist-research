@@ -1,0 +1,3 @@
+# D1-1234 · L’incertitude de TWIN, seule
+
+Même garde passée (2015 et 2016 séparées) et mêmes origines que D1-1232/33. Seules entrées : marge signée p−prior hors pli, valeur absolue, interaction marge×valeur absolue. Témoin : mêmes deux derniers champs retardés sept jours (marge actuelle conservée). Comparer au repère figé lorsque garde invalide, et aux bras sans garde pour diagnostic seulement. Règle préfixée par année : ≥30 changements, gain et borne inférieure mensuelle strictement positifs. Le test complète les trois familles (volatilité, désaccord, puis confiance propre), aucune fusion ni sélection sur 2017–21. Deux replays CPU avant publication. Réserve fermée.
