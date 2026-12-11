@@ -1,0 +1,7 @@
+# WORLD · Trois journaux de nœud encadrent la période du token monde
+
+La [couverture publiée](https://bitcoin-data.github.io/block-arrival-times/) liste 19 sources. Sept recoupent la période septembre 2020–décembre 2021 ; les bornes de **KIT_monitor1, KIT_monitor2 et KIT_monitorB** l’encadrent toutes. Ce sont des bornes d’activité, pas une preuve de complétude sans trous. La bande utilisée récemment finissait le **19 novembre 2020**. Le journal **offing-gcp** couvre du **1er octobre au 13 décembre 2021**, source de contrôle qui ne traverse pas l’entrée de la réserve.
+
+Liens de provenance : [description des sources](https://github.com/bitcoin-data/block-arrival-times/blob/main/data/README.md) et [projet KIT et licence](https://www.dsn.kastel.kit.edu/bitcoin/). Conserver le crédit KIT avant toute réutilisation, sans supposer que la licence générale du dépôt efface les obligations de la source. Une arrivée observée par un nœud n'est pas le timestamp d'en-tête ni une confirmation universelle. Grille suivante : figer le témoin Offing, rechercher une tranche KIT datée antérieure à 2022 et comparer à hauteurs appariées. Ne pas prendre de futures lignes ni réutiliser un historique d'entête comme substitut silencieux.
+
+Uniquement les métadonnées publiques, pas de bandes candidates ni d’ajustement. Deux relectures identiques via `python research/trame_parallel/world_chain_source_candidates.py STATS_JSON`. [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
