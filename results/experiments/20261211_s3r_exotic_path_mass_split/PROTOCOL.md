@@ -1,0 +1,5 @@
+# H1-1156 — Opposition entre le meilleur chemin et la somme des chemins
+
+Port de GRAM : filtre à deux états, poids initiaux égaux, transition maintien/changement 5:1 et poids d’émission [3,2,1] / [1,2,3]. Chercher la première longueur 4–9 où le meilleur chemin et la somme de tous les chemins favorisent des états terminaux opposés. Les paramètres du filtre sont fixes : on ne réestime pas les états sur le marché. Corps ternaire à ±10 % de plage, mèche et retard en témoins.
+
+Token : durée, écarts normalisés de poids entre états pour chaque lecture, dernière lettre du préfixe fermé. Masquer séparément chaque écart à durée et lettre identiques ; comparer à la même durée sans état, au premier accord strict, aux histogrammes/dernière lettre causale, au retard et aux mèches. Routeurs limités aux clôtures. Même Ridge/CUT, 40 motifs minimum, TRAIN 2013–16 et fenêtres alternatives, retard t−3 h, embargo 20 h, 43 800 origines historiques 2017–21. Fixture de 19 683 mots, deux rejeux CPU mono-fil, 60 s au total, IC mois ; réserve fermée, aucun ordre.
