@@ -1,0 +1,3 @@
+# D1-1149 — Aire robuste à trois partitions du même flux H1
+
+Port de H1-1250 v2 après correction synthétique avant calcul marché. Flux fin horaire, extrémités sur trois journées UTC closes, partitions internes −6/0/+6 heures. Unanimité, centre, majorité, union, désaccord des partitions et même support fin fixe. Garder mêmes informations, fenêtre chronologique et embargo 20 jours, jours complets, TWIN et seuil 40. Rejeu double, réserve fermée.
