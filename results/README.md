@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1155](experiments/20261211_s3r_d1_origin_clock_staircase_h1/REPORT.md) : Fraîcheur H1 à cible J+1 : 53,860 % à o−1 h vs TWIN 54,521 %, aucun gain établi.
+
 - [H1-1256](experiments/20261211_s3r_exotic_origin_clock_staircase/REPORT.md) : Fraîcheur M1 : 55,738 % à o−2 min contre CUT 55,714 % ; agrégats au même âge 55,744 %, aucun gain établi.
 
 - [D1-1154](experiments/20261211_s3r_d1_async_covariance_indefinite/REPORT.md) : Concordances asynchrones J+1 : 54,224 % contre TWIN 54,521 %, 858 événements masqués, aucun en synchronie.
