@@ -1,0 +1,3 @@
+# Signe d’aire masqué par l’agrégation des pas
+
+Sur neuf lettres et blocs de trois, comparer aire signée par rapport à la corde globale du chemin à résolution fine contre aire du polygone des fins de blocs. Poids 1/3 d’effort dans les deux cas. Fermer lors de la première opposition stricte à la fin de deux ou trois blocs. Contrôles : poids uniforme, opposer l’aire finale à la somme des résidus locaux au lieu du grossier, renverser les pas à l’intérieur de chaque bloc (mêmes endpoints, même effort par bloc). Vérifier que l’écart d’aires est exactement la somme des résidus locaux. Pas de donnée marché ; le futur port distinguera la résolution réellement plus fine d’une simple représentation de la même fenêtre.
