@@ -1,0 +1,3 @@
+# GRAM · Noter séparément l’horloge et la lettre suivante
+
+La cible est une paire : aucune nouvelle édition ou nouvelle édition (porte), puis symbole seulement lorsqu'une édition arrive. Évaluer l'horloge sur toutes les origines et le contenu conditionnel uniquement sur les éditions effectives, avec une seule contribution par édition. Calculer le log-score joint par identité algébrique, mais ne pas confondre l’amélioration de ce score avec l’amélioration du contenu. Indiquer métrique de contenu et nombre d'éditions même si les fenêtres sont très déséquilibrées. Vérifier la décomposition et inclure un exemple où le calendrier gagne sans meilleur alphabet. Pas de score marché.
