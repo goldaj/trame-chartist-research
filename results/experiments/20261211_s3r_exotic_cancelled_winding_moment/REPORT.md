@@ -1,0 +1,5 @@
+# H1-1178 · Annulation d’aire et reste spatial
+
+Le banc prévoyait 24 mots admissibles sur 65 536 : le mécanisme ne ferme que **5 fois sur 43 800 origines** (0,011 %), dont 4 disjointes. **4 cas en TRAIN principal et étendu**, 2 en court, très loin des 40 requis. Aucun ajustement du candidat : 55,714 % est CUT reconduit, et non le score propre au reliquat spatial. Oublier le reliquat donne 13 annulations ; première boucle sans condition d’annulation couvre 4 129 heures mais reste sous CUT (55,698 %). Le témoin volume a 43 clôtures en MONITOR et fait 55,696 %, sous CUT, sans justifier un élargissement de la fenêtre.
+
+Contrôle de décalage : 12 clôtures ; rotation à contenu constant : 6. Les cinq clôtures du candidat sont au pas huit, conformément au [banc et à la réduction exacte](../20261211_valid_winding_pair_class/REPORT.md). t−3 h, embargo 20 h, pré-2022, deux rejeux identiques. Code `research/token_grammar/cancelled_winding_moment_h1_1178.py`, SHA source BTC `9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8`. Aucun cours ou cas publié.
