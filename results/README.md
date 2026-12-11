@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : UNE SUPPRESSION SURVIVANTE](experiments/20261211_s3r_d1_squarefragile_survivor/REPORT.md) : 30 clôtures, 18 fenêtres disjointes ; aucun ajustement faute de 40 motifs TRAIN.
+
 - [H+1 : UNE SUPPRESSION SURVIVANTE](experiments/20261211_s3r_exotic_squarefragile_survivor/REPORT.md) : 700 clôtures mais seulement 383 fenêtres disjointes ; 55,713 %, identique à l’indice masqué.
 
 - [J+1 : FRAGILITÉ SOUS SUPPRESSION](experiments/20261211_s3r_d1_squarefragile/REPORT.md) : 25 clôtures, 19 fenêtres disjointes ; aucun ajustement faute de 40 motifs TRAIN.
