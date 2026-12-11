@@ -1,0 +1,5 @@
+# H1-1330 · Repousser le tampon à cinq minutes pour un flux distinct
+
+Comparatif 2×2 sur les cinq novembres Binance BTC/USDT minute signés et Bitstamp BTC/USD exact. Faire un agrégat de 15 minutes arrêté à origine−5 min ou origine−3h ; origine = clôture cible CUT−1h et garde anti-fuite pour les deux places. Deux bras de contenu : (rendement, amplitude, volumes et nombre de trades Binance, rendement Bitstamp) ; puis même chose + déséquilibre d’initiative pondéré. TRAIN novembre 2017/18, MONITOR novembre 2019/20/21, strict même intersection des deux délais et deux sources. Aucune interpolation, mêmes origines et CUT comparés sur le sous-lot, Ridge du résidu et demi-delta comme H1-1329.
+
+Le sous-lot n'a que trois mois de test ; publier scores appariés par année et intervalle par mois comme exploratoire uniquement. Contrôles de l’origine, des checksums et d’unités, deux replays sous budget. Pas de nouvelle grammaire, aucune donnée réservée ni ordre. Aucun passage à la campagne suivante si le test de source échoue.
