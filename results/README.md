@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : LOBES OPPOSÉS](experiments/20261211_s3r_exotic_cancelled_lobes/REPORT.md) : 66 clôtures ; 36 motifs TRAIN et 39 avec 2012, aucun ajustement.
+
 - [J+1 : RÉSIDU DE PARITÉ](experiments/20261211_s3r_d1_binary_score_residue/REPORT.md) : 32 résidus à quatre colonnes ; 54,224 %, identique sans ce champ.
 
 - [H+1 : RÉSIDU DE PARITÉ](experiments/20261211_s3r_exotic_binary_score_residue/REPORT.md) : 832 résidus à quatre colonnes ; 55,715836 %, même score que sans ce champ.
