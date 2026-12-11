@@ -1,0 +1,1 @@
+Comparer les éditions originales de mars et juin 2020, fin de collecte, date de publication et comptes questions 8/9. Aucun score BTC ni estimation H+1 avec date seule. Séparer état lent, âge et impulsion de mise à jour.
