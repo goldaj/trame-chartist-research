@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : AMPLIFICATION PONCTUELLE STABLE](experiments/20261211_s3r_d1_transient_gain_under_stability/REPORT.md) : 53,588 % contre TWIN 54,521 % ; 90 clôtures, variante locale 54,741 % sur 12 changements.
+
 - [H+1 : AMPLIFICATION PONCTUELLE STABLE](experiments/20261211_s3r_exotic_transient_gain_under_stability/REPORT.md) : 55,708 % contre CUT 55,714 % ; 2 219 clôtures, histogramme et durée font au moins aussi bien.
 
 - [J+1 : AUTOMATE CERTAIN DANS UN SEUL SENS](experiments/20261211_s3r_d1_automaton_reset_orientation/REPORT.md) : 53,716 % contre TWIN 54,521 % ; route exploratoire 54,775 %, à vérifier.
