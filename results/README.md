@@ -1,5 +1,7 @@
 # Analyses et preuves expérimentales
 
+- [D1-1241](../results/experiments/20261211_s3r_d1_third_source_budget/REPORT.md) : À moitié du plafond précédent, il faut encore au minimum 46–55 nouvelles corrections parfaites.
+
 - [D1-1240](../results/experiments/20261211_s3r_d1_disjoint_sources_upper_envelope/REPORT.md) : Le plafond des deux lots disjoints reste à 59,725–59,784 %, pas une prévision.
 
 - [H1-1336](../results/experiments/20261211_h1_first_directional_quote_pilot/REPORT.md) : Premier carnet Bitstamp 49,499 % contre CUT 53,571 % sur 80 heures appariées.
