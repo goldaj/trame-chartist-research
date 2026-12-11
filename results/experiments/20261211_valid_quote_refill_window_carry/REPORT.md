@@ -1,0 +1,5 @@
+# VALID · Pourquoi diviser les clôtures par les armements ne suffit pas
+
+Sur les fenêtres fraîches de novembre 2020/21, le nombre de bras actifs et de clôtures est évalué séparément. Après bornage des épisodes qui entrent dans la fenêtre déjà armés, le taux de reconstitution **dans la même fenêtre** reste séparé sur ces deux journées : **0–2,80 %** en 2020 et **13,64–18,51 %** en 2021. Mais si l’on autorise les armements encore ouverts à finir après la fenêtre, les bornes larges **0–21,50 %** et **13,64–23,39 %** se chevauchent.
+
+La différence brute ne démontre donc pas une probabilité de reconstitution différente à horizon de suivi fixe. La suite doit apparier les épisodes par identifiant local, délai et cadence, sans lire après l’origine ni transformer un état inconnu en échec. Aucun prix, fit ou score BTC. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/valid_quote_refill_window_carry.mjs) · [Métriques](metrics.json).
