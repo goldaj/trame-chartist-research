@@ -1,0 +1,3 @@
+# VALID · Protéger la décision contre une mauvaise jointure
+
+Écrire une garde commune (H+1/J+1) qui exige l’échéance de la cible, la durée de l’horizon, le retard, et la date de réception (ou date prudente de disponibilité) de la source, en secondes UTC entières. Séparer utilisation strictement avant borne et inclusive seulement quand documentée, délai supplémentaire non négatif et disponibilité non renseignée masquée. Tester par banc exhaustif autour de la borne et par fixture de publication entre décision et échéance ; le contrôle n’affirme pas que les heures sourcées sont vraies. Pas de score ni réécriture des replays existants.
