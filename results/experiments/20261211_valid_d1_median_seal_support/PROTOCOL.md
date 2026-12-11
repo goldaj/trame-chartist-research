@@ -1,0 +1,3 @@
+# VALID · Vérifier si l’accord médian repose sur le volume réel ou la seule règle
+
+Sans réentraînement et sur les mêmes 1 826 origines D1-1219 : recompter la première fermeture à 5/7/9/11 paquets par volume réel, volume tourné à chaque préfixe et amplitude prix. Recompter les frontières et identités communes, joindre uniquement aux décisions déjà figées (contre TWIN), avec vrais horodatages et contrôles exacts de source/probabilités relectures. Cas sans clôture en groupe distinct : conserver dans la mesure et distinguer l’effet induit par les autres champs. Pas de sélection de sous-groupe, aucun prix ou décision unitaire publié. Réserve fermée.
