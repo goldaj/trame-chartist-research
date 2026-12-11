@@ -1,0 +1,1 @@
+Vérifier la borne de masques partagés par complétions binaires explicites sur les préfixes des fixtures. À la première fermeture, compter séparément les voies prix constantes (télescopage), les non constantes sans inconnue intérieure active, et les inconnues intérieures actives. Aucun BTC.
