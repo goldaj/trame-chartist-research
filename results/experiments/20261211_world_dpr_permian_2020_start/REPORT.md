@@ -1,0 +1,5 @@
+# WORLD · Permian, originaux janvier–juin 2020
+
+**6/6 nouvelles éditions EIA** avec URL d’origine, millésime et SHA-256, et décembre 2019 repris à l’identique. Les six révisions contiguës se rapportent chacune au même mois : +16, +13 puis −101, −210, −129, −20 (milliers de barils/jour). Ne pas confondre ces révisions avec le signe de projection imprimé : croissance prévue en janvier–mars puis recul prévu en avril–juin. Le signe imprimé change pour la première fois dans cette extension à l’[édition du 13 avril](https://www.eia.gov/petroleum/drilling/archive/2020/04/), sans contredire les projections toutes positives de 2019. On dispose de 42 éditions MONITOR 2017–juin 2020 à joindre plus tard, sans ajustement ici.
+
+Horloges prudentes du lendemain 06:00 UTC et du surlendemain 00:00 UTC, pas d’heure précise revendiquée. Le registre d’événements reste séparé, avec contrôle d’horloge de juillet 2015 inchangé. Deux sorties identiques ; `PYTHONPATH=. python research/trame_parallel/world_dpr_permian_2020_start.py` sur les archives épinglées. Ni score BTC, ni réserve ouverte.
