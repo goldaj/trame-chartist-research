@@ -3,7 +3,8 @@
 ## 10 décembre : reprise H+1 et J+1
 
 - **Rectification d’horloge D1** : les scores initiaux de D1-1191, 1194, 1195, 1198 et 1199 sont remplacés par [le rejeu des vraies clôtures UTC](../results/experiments/20261211_valid_d1_close_clock_replay/REPORT.md). Les références et les calculs horaires ne changent pas.
-- **567 grammaires distinctes**, **2 522 cycles et audits** (1312 horaires, 1210 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **568 grammaires distinctes**, **2 523 cycles et audits** (1312 horaires, 1211 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1211](../results/experiments/20261211_s3r_d1_h1_sixhour_unique_ordinal_pivot/REPORT.md) : Pivot ordinal unique : 52,784 % contre TWIN 54,521 %, 56 dates distinctes en TRAIN.
 - [H1-1312](../results/experiments/20261211_s3r_exotic_m1_disjoint_ordinal_support/REPORT.md) : Supports ordinaux disjoints : 10 dates TRAIN ; seuil de 40 non atteint, aucun ajustement.
 - [D1-1210](../results/experiments/20261211_s3r_d1_h1_sixhour_nested_all_orders/REPORT.md) : Ordres simultanés : 53,648 % contre TWIN 54,521 %, témoin ignorant les simultanéités 54,495 %.
 - [H1-1311](../results/experiments/20261211_s3r_exotic_m1_nested_all_orders/REPORT.md) : Ordres simultanés compatibles : 55,676 % contre CUT 55,714 % ; 32 572 fermetures.
