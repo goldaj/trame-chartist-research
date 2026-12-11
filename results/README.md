@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : BASCULE D’ÉCHO](./experiments/20261211_s3r_d1_echo_switch_interval/REPORT.md) : 154 fermetures ; 54,063 %, sous le sens seul et TWIN.
+
 - [H+1 : BASCULE D’ÉCHO](./experiments/20261211_s3r_exotic_echo_switch_interval/REPORT.md) : 4 268 fermetures ; 55,664 % contre 55,714 % CUT. L’incertitude de date n’ajoute presque rien.
 
 - [J+1 : ÉCART AU FRONT CONVEXE](./experiments/20261211_s3r_d1_unsupported_mass_gap/REPORT.md) : 26 fermetures inchangées, deux écarts positifs ; aucun ajustement faute de support.
