@@ -1,0 +1,5 @@
+# VALID · L’âge du dictionnaire joint est presque constant
+
+Pour [GRAM dictionnaires désynchronisés](../20261211_gram_async_dictionary_lz/REPORT.md), la permutation globale des lettres par inversion d’un bit binaire (signe, force ou les deux) conserve exactement les frontières et longueurs des trois lecteurs : les tests d’appartenance au dictionnaire sont préservés par bijection. Ce n’est donc pas un témoin indépendant. Faire bouger l’alignement d’une voie sur les seules données déjà connues, ou comparer les longueurs accessibles sous le même masque.
+
+Exhaustif JS indépendant : **11 208 / 11 368** fermetures (98,59 %) laissent un mot joint ouvert âgé d’une seule lettre ; seules **160** en laissent deux, toutes au rang 7 (1,41 % du support fermé, 0,24 % des mots). La variable d’âge ne constitue pas un canal riche sans preuve sur marché. Comparer à l’âge constant et rapporter l’effectif TRAIN exact des deux lettres, sans ajuster si support insuffisant. [Script Python](../../../research/trame_parallel/valid_async_dictionary_age_alias.py). Aucun BTC ni fit ni compteur modifié.
