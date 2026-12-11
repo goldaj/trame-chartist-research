@@ -1,0 +1,5 @@
+# VALID · redondance du déficit à deux lignes
+
+Une insertion ne change qu’une longueur de ligne. Si L croît de 1, la couverture C₂ croît de 1 et le plafond min(n,2L) croît d’au plus 2 ; si L ne croît pas, le plafond ne peut croître que de 1 et C₂ ne diminue pas. Le déficit augmente donc d’au plus une place par lettre. Après un accord préalable, le **premier déficit vaut exactement 2** ; à cet instant la deuxième ligne vaut **min(n,2L)−L−2**. La durée et la première ligne déterminent les deux champs supplémentaires au moment de la clôture.
+
+Vérifié sur **524 288 préfixes**, les **10 329** arrêts synthétiques ont tous le même écart. Cela explique que la route à masque fixe n’ait pas besoin de ces deux champs pour porter toute l’information (les différents encodages peuvent néanmoins changer une tête linéaire régularisée). J+1 : route complète et route première ligne à 54,665 %, sous l’histogramme local. Aucun nouvel ajustement, nouveau score ou nouvel identifiant. Deux résultats identiques (`node research/trame_parallel/valid_two_chain_gap.js`).
