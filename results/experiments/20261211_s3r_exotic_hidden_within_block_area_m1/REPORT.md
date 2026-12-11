@@ -1,0 +1,5 @@
+# H1-1249 — Aire fine M1 contre la trajectoire horaire
+
+Les mêmes bougies minute complètes couvrent les **43 800** origines. **14 299** ferment par opposition des signes des aires (32,65 %). Le candidat donne **55,649 %**, contre **55,714 % CUT** et **55,672 %** pour le témoin voyant uniquement les agrégats. Δ/CUT −0,0654 point, IC mensuel apparié [−0,1879 ; +0,0612]. La durée seule reproduit **55,649 %** : les directions fine/durée ne diffèrent que sur deux origines sur 43 800 ; écart maximal de probabilité 0,038 point. Le témoin à ordre inversé dans chaque heure, préservant volume et déplacement de chaque heure, atteint 55,686 %, et le fixe 55,672 %. Ici, la résolution ajoute une différence géométrique fréquente mais pas de gain directionnel. Ne préjuge pas d’un décodeur mieux conditionné ; le ridge fige la mise à l’échelle et l’effet des aires sur les sorties est minime.
+
+Prix et volumes minute épinglés, vérification des 180 minutes et au moins un volume par bloc, cutoff t−3 h, deux sorties identiques et [contrôle synthétique](../20261211_valid_hidden_within_block_area/REPORT.md). Réserve fermée. [Protocole](PROTOCOL.md) · [Métriques](METRICS.json).
