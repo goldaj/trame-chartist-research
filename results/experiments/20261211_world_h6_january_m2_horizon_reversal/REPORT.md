@@ -1,0 +1,5 @@
+# WORLD · Le M2 hebdomadaire rebondit alors que la moyenne courte baisse
+
+Les originaux [7 janvier](https://www.federalreserve.gov/releases/h6/20210107/) et [14 janvier 2021](https://www.federalreserve.gov/releases/h6/20210114/) fournissent à chaque fois une nouvelle semaine après dix jours. Le 7 janvier, le M2 corrigé hebdomadaire baisse de **0,65 %**, tandis que les moyennes 4 et 13 semaines montent (environ **+0,10 %** et **+0,17 %**). Le 14 janvier, l’hebdomadaire repart de **+0,56 %**, la moyenne 4 semaines baisse de **0,06 %** et la moyenne 13 semaines monte de **0,20 %**. La nouvelle observation change de signe sans changement de cadence ni révision matérielle de la semaine antérieure.
+
+Garder trois mesures distinctes dans le token monde plutôt qu’un seul signe « M2 monte/baisse » ; l’hebdomadaire doit être considéré interrompu selon le [protocole de février](../20261211_world_h6_weekly_monthly_break/REPORT.md). Deux nouvelles éditions de MONITOR ; ce n’est ni une mesure prédictive, ni un ajustement sur BTC. [Protocole](PROTOCOL.md) · [Code](check.js) · [Mesures](metrics.json), deux calculs identiques.
