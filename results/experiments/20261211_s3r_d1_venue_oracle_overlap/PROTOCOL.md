@@ -1,0 +1,3 @@
+# D1-1235 · Deux places corrigent-elles les mêmes erreurs ?
+
+Utiliser uniquement les agrégats publiés du transfert Bitstamp/Bitfinex, 730 jours, pas de réentraînement et pas de prédictions par date. À classe fixée, borne inférieure d’intersection max(0, total des corrections−nombre d’erreurs du repère) ; borne supérieure min des corrections lorsque les deux masques sont actifs, après retrait des corrections exclusives garanties par les bras `only_*`. Énumérer tous les recouvrements entiers possibles pour calculer bornes d’un oracle de deux places et condition nécessaire à 60 %. Ne présenter ni borne supérieure, ni seuil d’oracle comme modèle. Vérifier deux méthodes de calcul de la BA, réserve fermée.
