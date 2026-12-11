@@ -1,0 +1,3 @@
+# VALID · ablation horaire de la rupture d’échange
+
+Geler 11 décembre 06:24 UTC. Sans nouvel ajustement, comparer le bras H1-1171 sans compte total à CUT, puis durée seule et modèle complet par prédictions appariées. Contrôler fenêtres TRAIN courte/étendue, retirer une année de MONITOR à la fois, et quantifier analyses mensuelles avec 12 000 tirages communs. Borne conservatrice 5 %/3 pour la famille des comparaisons du bras principal ; les fenêtres TRAIN secondaires sont des diagnostics, pas des candidats. Ne considérer ni le point brut ni un seul retrait favorable comme une amélioration établie. Vérifier deux archives privées identiques et pré-2022 ; ne publier aucune ligne individuelle.
