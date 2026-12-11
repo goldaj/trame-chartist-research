@@ -1,0 +1,3 @@
+# WORLD · Barrière de millésime pour le changement PMMS
+
+Distinguer source d’enquête d’époque, série reconstruite à partir de demandes de prêts (diffusée en 2022), et calendrier de diffusion actuel. Vérifier la note méthodologique officielle, matérialiser un test qui rejette un taux reconstitué portant une date d’observation pré-2022, et comparer une ancienne heure attestée de diffusion au midi ET moderne. Aucun fit ni lecture de lignes réservées.
