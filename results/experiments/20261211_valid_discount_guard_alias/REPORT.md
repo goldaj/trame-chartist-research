@@ -1,0 +1,5 @@
+# VALID · Accord préalable : périmètre de l’équivalence
+
+Le test direct des polynômes sur 1048576 mots de dix lettres donne 0 frontières différentes en retirant l’accord préalable. Premier témoin de divergence, s’il existe : null. Les nombres de **nouveaux** préfixes fermés par longueur sont 0, 0, 0, 0, 0, 0, 4, 62, 240, 1250, 5798 pour les longueurs 0 à 10 ; ceux précédés d’un accord au pas immédiatement précédent 0, 0, 0, 0, 0, 0, 4, 62, 240, 1246, 5742. L’accord peu avant et un accord au pas précédent restent deux choses distinctes. 1210 nouveaux préfixes ont une marge minimale strictement inférieure à 1/64.
+
+Le changement de signe entre λ=1/2 et 3/4, puis entre 3/4 et 7/8 assure deux racines distinctes sur ces intervalles. La réciproque n’est pas supposée : des racines peuvent ne pas être captées par ces trois points. Les deux lectures du garde ne comptent pas séparément sur le protocole de huit lettres. Pas de score BTC. Deux calculs identiques. [Protocole](PROTOCOL.md) · [Code](check.js) · [Mesures](metrics.json).
