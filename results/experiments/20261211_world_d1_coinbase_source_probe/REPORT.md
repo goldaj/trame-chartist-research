@@ -1,0 +1,9 @@
+# WORLD · Source BTC/USD quotidienne indépendante de Bitstamp : sonde Coinbase
+
+L'[archive officielle Kraken](https://support.kraken.com/ca/articles/360047124832-downloadable-historical-ohlcvt-open-high-low-close-volume-trades-data) référencée actuellement mélange les années réservées dans le téléchargement complet et l'[API REST](https://docs.kraken.com/api-reference/market-data/get-ohlc-data) ne sert que les 720 bougies les plus récentes. Aucune partition spot XBT/USD ne touchant pas à la réserve n'a été confirmée par ce contrôle. Aucun téléchargement Kraken. Chercher un autre flux spot USD sans utiliser un contrat perpétuel.
+
+La sonde [Coinbase Exchange, endpoint public par dates](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-candles) avec granularity=86400 a répondu pour **2020-01-01 → 2020-01-08 UTC**. Huit lignes reçues, sept dates distinctes dans l'intervalle semi-ouvert attendu, toutes à minuit UTC, aucun jour manquant dans cet échantillon. Filtrer systématiquement en local sur [début, fin) même si le serveur renvoie une ligne de bord. Aucun prix publié ; seule l'empreinte de réponse est enregistrée.
+
+Ce test ne qualifie pas encore 731 jours : prochaine étape, récupérer seulement 2019-12 à 2021-12 inclus, en trois fenêtres de moins de 300 jours, vérifier unicité, prix admissibles, fin d'intervalle UTC et 31 jours complets. Couper la requête finale **avant** le début de la réserve même si la fin est inclusive. Fixer le témoin Bitstamp/TWIN et le seuil de plus de 500 origines avant le transfert, distinguer changement de masque et de variable. Si une réponse contient une date de la réserve, rejeter. Pas d'ajustement, ni score ni preuve de portabilité à ce stade.
+
+[Code](../../../research/trame_parallel/world_d1_coinbase_source_probe.py) · [Contrôle agrégé](metrics.json).
