@@ -1,0 +1,7 @@
+# WORLD · 1 259 séances action NVIDIA contrôlées avant 2022
+
+Élargissement du [contrôle de split](../20261211_world_nvda_stock_d1_split_sample/REPORT.md) à la plage fermée 2017–2021. Source : [historique Yahoo Finance / NVDA](https://finance.yahoo.com/quote/NVDA/history/), endpoint borné dans le [code](collect.py). **1 259** lignes action NVDA/USD valides, de 251 à 253 séances par année. Toutes les lignes sont uniques, en semaine, et indexées à **09 h 30 New York** : **830** à 13 h 30 UTC et **429** à 14 h 30 UTC. La fermeture exceptionnelle du [5 décembre 2018](https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2018-98) est absente ; le 24 décembre 2020 est présent mais doit être traité comme séance courte. Ce n'est pas encore une réconciliation exhaustive des séances Nasdaq.
+
+Le résultat autour du split 4:1 de 2021 est identique à l'échantillon court ; aucun rendement clôture à clôture n'a un module de plus de 40 % sur la plage. L’index n’est toujours pas l'heure de disponibilité de la clôture. Un test causal peut étudier une garde conservatrice et une variante à délai supplémentaire, séparées d’une hypothèse de publication instantanée. Ne pas traiter la source comme le CFD, le perpétuel ou les octets du gel privé. Les ratios internes ne requièrent pas une deuxième correction du split.
+
+SHA-256 et agrégats [ici](metrics.json), deux vérifications identiques sur les mêmes octets. Données brutes hors dépôt public ; aucun score, aucune réserve.
