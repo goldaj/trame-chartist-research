@@ -1,0 +1,3 @@
+# WORLD · Participation et chômage, éditions d’origine
+
+Vérifier les trois premières éditions portant sur janvier–mars 2021 du BLS. Enregistrer participation et chômage CVS du tableau A et accroche des créations d’emplois ; utiliser uniquement la colonne de variation même édition. Conserver comme inconnue la variation de janvier laissée vide par A, en documentant à part l’existence de la table C ajustée. 8 h 30 New York et tampon conservateur +1 h, vérifier DST. Aucun remplissage du mois invalide ni entraînement. Utiliser les dates explicites de la publication, pas celles de la période mesurée.
