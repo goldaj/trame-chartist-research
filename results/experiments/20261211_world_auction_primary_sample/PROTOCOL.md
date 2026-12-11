@@ -1,0 +1,3 @@
+# WORLD — Vérification primaire de trois adjudications d’époque
+
+Pré-enregistrement : prendre le premier événement 2015–16 de deux ans hors réouverture, sept ans hors réouverture et dix ans réouvert dans les 91 [lignes épinglées](../20261211_world_auction_ladder_2015_16/REPORT.md). Essayer la référence XML d’archive par date et son PDF voisin sur TreasuryDirect. Vérifier CUSIP et ratio PDF contre l’API ; inventorier les champs XML pertinents si le XML s’ouvre. Pas d’inférence d’heure à partir de la date, de la fenêtre compétitive ou d’un nom de fichier. Deux relectures CPU, pas de BTC, pas d’accès à la réserve ni de redistribution des communiqués.
