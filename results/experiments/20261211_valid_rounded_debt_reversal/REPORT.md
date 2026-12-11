@@ -1,0 +1,7 @@
+# VALID · Dette d’arrondi : involution de la trajectoire
+
+Audit indépendant du [candidat GRAM](../20261211_gram_rounded_debt/REPORT.md). Sur un mot dont le reliquat final est nul, le reliquat du lecteur inversé à son rang j est l’opposé du reliquat direct au rang n−j : ce sont les représentants centrés opposés de sommes de segments opposées modulo 3. En prenant la différence sur un pas autour de la même lettre, on obtient exactement la même correction que dans le direct. Si la dette totale est elle aussi nulle, le pic absolu reste donc identique et avoir au moins deux corrections équivaut à en avoir au moins une. Inverser le mot ne constitue pas un contrôle indépendant de ces champs à **frontière finale donnée**.
+
+La première frontière en ligne n’est pas invariante : sur **17 920** mots dont le solde et le reliquat à 8 sont nuls, **8 192 (45,71 %)** ont un premier instant de fermeture différent après inversion. Exemple (−1,−2,−1,−1,−1,−2,−2,−2) : 8 contre 6. Vérifié par énumération JavaScript ; script Python séparé et reproductible.
+
+Pour le futur pilote, distinguer deux contrôles : lire le même bloc clos à rebours (alias des résumés, à ne pas tester comme grammaire indépendante) et relancer la frontière en ordre inversé sur le même support passé (témoin de segmentation). Aucun BTC ni fit ni compteur modifié. [Code](../../../research/trame_parallel/valid_rounded_debt_reversal.py).
