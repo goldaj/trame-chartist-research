@@ -1,0 +1,5 @@
+# H1-1150 — Première divergence entre deux pertes de reconstruction
+
+Port exact de GRAM : au premier préfixe 6–10 où les minima de la somme des écarts absolus (deux médianes de bloc) et quadratiques (deux moyennes de bloc) sont strictement ordonnés et non recouvrants, fermer. Chaque bloc compte au moins deux lettres. Alphabet ternaire ±10 % de la plage de bougie, coûts exacts à échelle entière 27 720. Token : durée, deux coûts minima, écart signé entre optimiseurs les plus proches. Masquer cet écart à durée/coûts identiques ; comparer aussi durée, histogramme, mèche, retard et à la première coupe d’accord (minimum commun qui améliore les deux pertes par rapport au bloc unique). La lecture d’accord est indépendante de la fermeture de l’autre règle sur les mêmes bougies clôturées. Fixture de 59 049 mots, mêmes 13 264 clôtures et mêmes contre-exemples.
+
+CUT, Ridge, corrections et routeur inchangés ; TRAIN 2013–16 et fenêtres alternatives, retard t−3 h, embargo 20 h, 43 800 origines de MONITOR 2017–21 ; minimum 40 motifs, IC par mois. Deux relectures CPU mono-fil, 60 s au total, réserve fermée, aucun ordre.
