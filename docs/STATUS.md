@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **440 grammaires distinctes**, **2 230 cycles et audits** (1165 horaires, 1065 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **441 grammaires distinctes**, **2 231 cycles et audits** (1166 horaires, 1065 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : RETARD MAXIMAL À SOMME FIXE](../results/experiments/20261211_s3r_exotic_parking_max_delay/REPORT.md) : 9 761 clôtures ; 55,694 % contre 55,714 %, aucun gain établi.
 - [J+1 : DEMANDES PAR PAIRE INCOMPATIBLES](../results/experiments/20261211_s3r_d1_pair_claims/REPORT.md) : 29 clôtures ; 18 en TRAIN et 19 avec 2012, insuffisant pour ajuster.
 - [H+1 : DEMANDES PAR PAIRE INCOMPATIBLES](../results/experiments/20261211_s3r_exotic_pair_claims/REPORT.md) : 812 clôtures ; 55,694 % contre 55,714 %, route indistincte de la durée.
 - [J+1 : PERTE D’ÉQUILIBRE AVEC PRIORITÉ](../results/experiments/20261211_s3r_d1_priority_tree_height/REPORT.md) : 86 clôtures ; 54,597 %, même score que la durée et sous histogramme.
