@@ -1,0 +1,5 @@
+# VALID · Égalités numériques : aucun token de déphasage modifié
+
+La somme des rendements élémentaires et la différence des extrémités produisent exactement les mêmes sorties de frontière dans [H1-1306](../20261211_s3r_exotic_m1_coarsening_frustration/REPORT.md) et [D1-1205](../20261211_s3r_d1_h1_sixhour_coarsening/REPORT.md). Ajouter une zone neutre de 1e−12 en logarithme ne modifie aucune clôture ni orientation : **0/43 800 origines H+1 et 0/1 826 J+1**. Le résultat négatif de ce coupeur ne s’explique pas par ce seuil de précision numérique. Les scores ne sont pas recalculés dans cet audit ; un seuil économiquement significatif serait une autre hypothèse.
+
+Deux lectures identiques, aucune cible réservée, aucun ajustement. `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/trame_parallel/valid_coarsening_numeric_ties.py`. [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
