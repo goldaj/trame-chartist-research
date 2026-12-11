@@ -1,0 +1,3 @@
+# VALID · Le regret disparaît-il sans égalités ?
+
+Recalcul du coût par un état réduit : après une frappe, un curseur est forcément sur la dernière lettre. Le seul état libre est la position de l’autre curseur. Comparer frontière, retard et magnitude du regret à la table 16 états du GRAM. Compter les frontières intervenant sans aucune distance à égalité, celles dépendantes du départage et le contrôle symétrique par réflexion des quatre positions. Énumérer tous les mots ; pas de données marché.
