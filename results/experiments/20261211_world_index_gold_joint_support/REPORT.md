@@ -1,0 +1,5 @@
+# WORLD · BTC, S&P et or : 328 intervalles appariés
+
+Sur 336 intervalles du lot disponible à partir de septembre 2020, **328 (97,62 %)** ont les quatre extrémités PAXG exactes requises pour comparer lecture fraîche et or retardé d’une heure. Aucune propagation de prix pour les huit autres. L’or s’oppose seul à l’accord BTC–S&P dans **72/328 cas (21,95 %)**, aussi fréquent au total avec l’or retardé. Le token complet change pourtant **49 fois (14,94 %)** à une heure de décalage, dont **14** changements de signe stricts de l’or. Un même volume d’occurrences n’implique donc pas les mêmes cas.
+
+PAXG/USDT = proxy d’or. Pas de prix antérieur à la cotation, pas de bougie à la clôture 2022 incluse. Fenêtres BTC/PAXG ancrées à l’horloge de disponibilité prudente de l’indice, pas à l’heure exacte de marché. Pas de données TRAIN 2013–16 pour cette combinaison ; aucun ajustement directionnel. Deux sorties identiques via `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/trame_parallel/world_index_gold_joint_support.py SP500_EPINGLE`. [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
