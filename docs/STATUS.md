@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **394 grammaires distinctes**, **2 097 cycles et audits** (1099 horaires, 998 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **394 grammaires distinctes**, **2 098 cycles et audits** (1099 horaires, 999 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : RANG ABSENT](../results/experiments/20261211_s3r_d1_calibration_missing_rank/REPORT.md) : 254 clôtures inchangées ; 53,791 % contre 53,910 % pour la rotation seule.
 - [H+1 : RANG ABSENT](../results/experiments/20261211_s3r_exotic_calibration_missing_rank/REPORT.md) : 5 741 clôtures inchangées ; 55,701 %, pas de gain sur la durée seule.
 - [J+1 : RENOMMAGE NON INVOLUTIF](../results/experiments/20261211_s3r_d1_calibration_involution/REPORT.md) : 254 clôtures ; 53,910 % contre 54,521 % TWIN, pas de gain robuste sur la durée seule.
 - [H+1 : RENOMMAGE NON INVOLUTIF](../results/experiments/20261211_s3r_exotic_calibration_involution/REPORT.md) : 5 741 clôtures ; 55,699 % contre 55,714 % CUT et 55,701 % pour la durée seule.
