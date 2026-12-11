@@ -3,7 +3,8 @@
 ## 10 décembre : reprise H+1 et J+1
 
 - **Rectification d’horloge D1** : les scores initiaux de D1-1191, 1194, 1195, 1198 et 1199 sont remplacés par [le rejeu des vraies clôtures UTC](../results/experiments/20261211_valid_d1_close_clock_replay/REPORT.md). Les références et les calculs horaires ne changent pas.
-- **579 grammaires distinctes**, **2 551 cycles et audits** (1326 horaires, 1225 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **580 grammaires distinctes**, **2 552 cycles et audits** (1327 horaires, 1225 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1327](../results/experiments/20261211_s3r_exotic_m1_ticket_mixed_meter/REPORT.md) : Appariement à délais 1/2/4 : bascule possible, 3 clôtures TRAIN et 4 sur 43 800 origines, aucun fit.
 - [D1-1225](../results/experiments/20261211_s3r_d1_h1_ticket_interval_ambiguity/REPORT.md) : Appariement à rayon continu : disparition d’ambiguïté impossible, aucun ajustement.
 - [H1-1326](../results/experiments/20261211_s3r_exotic_m1_equal_area_unequal_loop/REPORT.md) : Boucles iso-aires de durées différentes : 55,666 % contre CUT 55,714 %, signe sans égalité d’aire 55,688 %.
 - [D1-1224](../results/experiments/20261211_s3r_d1_h1_trace_lift_collision/REPORT.md) : Deux boucles de même aire, durées différentes : 52,622 % contre TWIN 54,521 %, 73 fermetures.
