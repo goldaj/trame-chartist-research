@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **413 grammaires distinctes**, **2 168 cycles et audits** (1134 horaires, 1034 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **413 grammaires distinctes**, **2 169 cycles et audits** (1135 horaires, 1034 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : PASSAGE OBLIGÉ](../results/experiments/20261211_s3r_exotic_visible_mandatory/REPORT.md) : Le chemin minimal est toujours unique sous visibilité horizontale stricte ; aucun fit.
 - [J+1 : DOUBLE REMISE À ZÉRO](../results/experiments/20261211_s3r_d1_async_reset/REPORT.md) : 629 clôtures ; 54,037 %, sous TWIN mais au-dessus des variantes masquées.
 - [H+1 : DOUBLE REMISE À ZÉRO](../results/experiments/20261211_s3r_exotic_async_reset/REPORT.md) : 15 232 clôtures ; 55,634 %, sous CUT et sous le masque de l’ordre des lecteurs.
 - [J+1 : UNE SUPPRESSION SURVIVANTE](../results/experiments/20261211_s3r_d1_squarefragile_survivor/REPORT.md) : 30 clôtures, 18 fenêtres disjointes ; aucun ajustement faute de 40 motifs TRAIN.
