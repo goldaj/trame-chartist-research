@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1228](experiments/20261211_s3r_d1_balanced_repair_gate/REPORT.md) : Verrou équilibré avant 2017 : rejette les deux sens et conserve TWIN 54,521 %, correcteur sans verrou 53,046 %.
+
 - [H1-1328](experiments/20261211_s3r_h1_candle_freshness_paired/REPORT.md) : Fraîcheur à horloge corrigée : 55,362 % à t−5 min, 55,649 % à t−3 h, CUT 55,714 %.
 
 - [D1-1227](experiments/20261211_s3r_d1_oof_residual_router/REPORT.md) : Correction ciblée hors plis : 52,247 % contre TWIN 54,521 %, 517 décisions changées.
