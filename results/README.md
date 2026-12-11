@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1303](experiments/20261211_s3r_exotic_m1_conditional_density/REPORT.md) : Densités conditionnelles sur tokens minute : 55,244 % avec quatre composantes ; 55,335 % avec une, sous CUT.
+
 - [D1-1201](experiments/20261211_s3r_d1_marginal_alternation_joint_stall/REPORT.md) : Alternance conjointe bloquée : 53,190 % contre TWIN 54,521 %, routage 54,317 %.
 
 - [H1-1302](experiments/20261211_s3r_exotic_m1_extra_trees_capacity/REPORT.md) : Forêt aléatoire sur tokens minute : 55,688 % avec 192 arbres TRAIN long, contre 55,714 % CUT.
