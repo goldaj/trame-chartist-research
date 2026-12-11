@@ -1,0 +1,5 @@
+# VALID · Une marge d’une minute ne corrige pas une barre DVOL prise pour une clôture
+
+Sur la grille [d’avril à décembre 2021](../20261211_d1_deribit_dvol_asof/REPORT.md), la jointure par minuit retient une barre potentiellement non close sur **275/275 origines quotidiennes** et **6 600/6 600 origines horaires**. Si l’étiquette désigne l’ouverture, une barre doit attendre sa fin puis la marge de 60 s : **273/275 jours** et **6 575/6 600 heures** ont alors une observation, chaque fois plus ancienne que dans le modèle à étiquette de clôture. Sur grille complète, le plafond de vieillissement à 48 h ne retire aucune autre origine ; un trou artificiel vérifie qu’il coupe bien le remplissage.
+
+C’est un plafond de prudence conditionnel aux deux conventions, **pas** une preuve de l’heure de publication ou des vintages. Le test ne contient ni valeurs de DVOL ni cibles BTC. Deux calculs concordants. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/valid_dvol_bar_clock.mjs) · [Métriques](metrics.json).
