@@ -1,0 +1,3 @@
+# H1-1229 — contre-mouvement de Lyndon
+
+Après accord des découpages, première lettre qui fait varier le nombre de facteurs en sens opposés entre alphabet fin et signe. Le gain est toujours +1, le côté qui fusionne constant dans les fixtures : durée, amplitude perdue et âge suffisent. Témoins amplitude au lieu du signe, simple désaccord, sans garde, durée et histogramme, inversion, volume et mèches retardées. Variante de LYNDONCUT. 43 800 origines, CUT gelé, TRAIN chronologique avec embargo, veto t−3 h, réserve fermée.
