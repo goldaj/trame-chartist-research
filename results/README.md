@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : AIRE CROISSANTE À BORD FIXE](experiments/20261211_s3r_exotic_lattice_hull_infill/REPORT.md) : 8 910 clôtures ; 55,635 % contre 55,714 % CUT, comme la durée seule.
+
 - [J+1 : DÉSACCORD ENTRE DEUX PARCOURS D’UNE GRILLE](experiments/20261211_s3r_d1_grid_scan_disagreement/REPORT.md) : 238 clôtures ; 54,563 % contre 54,521 % TWIN ; volume nominal à auditer.
 
 - [H+1 : DÉSACCORD ENTRE DEUX PARCOURS D’UNE GRILLE](experiments/20261211_s3r_exotic_grid_scan_disagreement/REPORT.md) : 6 743 clôtures ; 55,626 % contre 55,714 % CUT, sous la route histogramme.
