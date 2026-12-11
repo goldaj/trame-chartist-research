@@ -1,0 +1,138 @@
+{
+  "calendar_month": "12",
+  "source_qualification": {
+    "2020-12-01": {
+      "bytes": 2665560,
+      "counts": {
+        "crossed_or_locked": 0,
+        "negative_latency": 0,
+        "outside_receive_day": 0,
+        "receive_backwards": 0,
+        "receive_equal": 14,
+        "rows": 137496,
+        "zero_size": 0
+      },
+      "header": [
+        "exchange",
+        "symbol",
+        "timestamp",
+        "local_timestamp",
+        "ask_amount",
+        "ask_price",
+        "bid_price",
+        "bid_amount"
+      ],
+      "latency_us_p50": 142817,
+      "latency_us_p99": 266578,
+      "receive_minutes": 1440,
+      "sha256": "29fad277885589ff13540ed6e00aaee2a1b5f0cea62ef9907cbecadbb1516cf3",
+      "valid_receive_minutes": 1440
+    },
+    "2021-12-01": {
+      "bytes": 2393441,
+      "counts": {
+        "crossed_or_locked": 0,
+        "negative_latency": 0,
+        "outside_receive_day": 0,
+        "receive_backwards": 0,
+        "receive_equal": 4,
+        "rows": 114367,
+        "zero_size": 0
+      },
+      "header": [
+        "exchange",
+        "symbol",
+        "timestamp",
+        "local_timestamp",
+        "ask_amount",
+        "ask_price",
+        "bid_price",
+        "bid_amount"
+      ],
+      "latency_us_p50": 174715,
+      "latency_us_p99": 370455,
+      "receive_minutes": 1440,
+      "sha256": "7bcb6087b108cfb05364f5d313b5402d24625ab94ed8a263f76048940d60c2d9",
+      "valid_receive_minutes": 1440
+    }
+  },
+  "diagnostic": {
+    "ndates": 2,
+    "no_labels": true,
+    "pins": {
+      "2020-12-01": "29fad277885589ff13540ed6e00aaee2a1b5f0cea62ef9907cbecadbb1516cf3",
+      "2021-12-01": "7bcb6087b108cfb05364f5d313b5402d24625ab94ed8a263f76048940d60c2d9"
+    },
+    "results": {
+      "2020-12-01": {
+        "fresh": {
+          "median_absolute_mean_difference": 0.02225950638652113,
+          "median_coverage": 1,
+          "median_spread_bp": 6.787169845631469,
+          "median_updates": 1435,
+          "min_coverage": 1,
+          "n": 20,
+          "robust": 20,
+          "sign_reversals": 1
+        },
+        "fresh_lag_sign_reversals": 7,
+        "lag": {
+          "median_absolute_mean_difference": 0.023165689639842016,
+          "median_coverage": 1,
+          "median_spread_bp": 4.649543642177738,
+          "median_updates": 1420,
+          "min_coverage": 1,
+          "n": 20,
+          "robust": 20,
+          "sign_reversals": 1
+        }
+      },
+      "2021-12-01": {
+        "fresh": {
+          "median_absolute_mean_difference": 0.01480190364538899,
+          "median_coverage": 1,
+          "median_spread_bp": 4.006293547047433,
+          "median_updates": 1139,
+          "min_coverage": 1,
+          "n": 20,
+          "robust": 20,
+          "sign_reversals": 2
+        },
+        "fresh_lag_sign_reversals": 10,
+        "lag": {
+          "median_absolute_mean_difference": 0.017561114202705647,
+          "median_coverage": 1,
+          "median_spread_bp": 4.080332789059734,
+          "median_updates": 1158,
+          "min_coverage": 1,
+          "n": 20,
+          "robust": 20,
+          "sign_reversals": 0
+        }
+      },
+      "all": {
+        "fresh": {
+          "median_absolute_mean_difference": 0.016977026572662188,
+          "median_coverage": 1,
+          "median_spread_bp": 4.2874350660692855,
+          "median_updates": 1233,
+          "min_coverage": 1,
+          "n": 40,
+          "robust": 40,
+          "sign_reversals": 3
+        },
+        "fresh_lag_sign_reversals": 17,
+        "lag": {
+          "median_absolute_mean_difference": 0.02031236924233643,
+          "median_coverage": 1,
+          "median_spread_bp": 4.204787569921818,
+          "median_updates": 1257.5,
+          "min_coverage": 1,
+          "n": 40,
+          "robust": 40,
+          "sign_reversals": 1
+        }
+      }
+    }
+  }
+}
