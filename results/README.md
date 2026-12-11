@@ -1,5 +1,7 @@
 # Analyses et preuves expérimentales
 
+- [H1-1336](../results/experiments/20261211_h1_first_directional_quote_pilot/REPORT.md) : Premier carnet Bitstamp 49,499 % contre CUT 53,571 % sur 80 heures appariées.
+
 - [D1-1239](../results/experiments/20261211_s3r_d1_confirmation_interval_asymmetry/REPORT.md) : Le rythme intra-journalier de confirmation est sous TWIN, le témoin local à 60 % ne change qu’une décision.
 
 - [D1-1238](../results/experiments/20261211_s3r_d1_lmci_origin_corrected/REPORT.md) : Horloge LMCI corrigée, 60 éditions prématurées à J+1 ; 49,539 % contre TWIN 54,521 %.
