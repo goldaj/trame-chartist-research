@@ -1,0 +1,3 @@
+# H1-1265 · Majorités contradictoires sous deux horloges hypothétiques
+
+[Fixture](../20261211_gram_interval_schedule_measure/REPORT.md). Bloc de six bougies, signes prix et largeurs simulées depuis l'amplitude de mèche ; ni annonces ni horloge effectivement mesurée. Calcul exact des deux lois sur le même support. Clôture sur bilan nul et désaccord majoritaire strict, deuxième vote ablaté au support fixé. Témoins fragilité sans pondération, égalité d’une majorité, tout bilan nul, largeur retournée, mèche retardée, activité, durée et histogramme. Comparaison toutes les origines avec CUT, t−3 h, 43 800 origines, minimum 40 TRAIN, 2 relectures mono-fil ≤60 s, réserve fermée.
