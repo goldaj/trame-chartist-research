@@ -1,0 +1,1 @@
+Comparer les recalages annuels 2016 et 2017, éditions H.6 datées et tableau 2. Séparer croissance et révision aux trois horizons ajustés et à l'hebdomadaire brut. Tester si le raccord naïf inverse les signes dans chacun. Aucun marché.
