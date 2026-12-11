@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **545 grammaires distinctes**, **2 470 cycles et audits** (1286 horaires, 1184 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **545 grammaires distinctes**, **2 471 cycles et audits** (1286 horaires, 1185 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1185](../results/experiments/20261211_s3r_d1_warp_ten_neutral/REPORT.md) : Alignements à dix lettres : 50 fermetures TRAIN, ajustement possible mais 54,105 % contre TWIN 54,521 %.
 - [H1-1286](../results/experiments/20261211_s3r_exotic_warp_ten_neutral/REPORT.md) : Alignements jusqu’à dix lettres : 55,713 % contre CUT 55,714 %, zéro masqué au même score.
 - [D1-1184](../results/experiments/20261211_s3r_d1_periodic_repair_disjoint/REPORT.md) : Réparations rythmiques : 35 fermetures TRAIN long, pas de fit ; historique étendu 53,843 %.
 - [H1-1285](../results/experiments/20261211_s3r_exotic_periodic_repair_disjoint/REPORT.md) : Réparations rythmiques : 55,729 % contre CUT 55,714 %, écart non établi.
