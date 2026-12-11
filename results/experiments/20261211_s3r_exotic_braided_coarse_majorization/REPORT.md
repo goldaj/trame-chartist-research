@@ -1,0 +1,5 @@
+# H1-1239 — Regroupements de masse incomparables
+
+Trois paires contiguës et trois paires tressées de même masse : fermeture à première majorisation stricte devenue incomparable. [Contrôle par cumuls et variance](../20261211_valid_braided_coarse_dispersion/REPORT.md), deux rejeux identiques. **2 005 des 43 800 origines** ferment (4,58 %), 1 330 cas en TRAIN long. Ce n’est pas encore une fusion d’unités de bougies réelles.
+
+**55,706 % contre 55,714 % CUT**, écart −0,009 point [−0,101 ; +0,088], 342 directions changées. La suppression de la garde conserve ce score brut ; le témoin histogramme fait 55,720 % et la variance renversée 55,669 %. Corriger uniquement sous la fermeture fait 55,728 %, écart exploratoire de +0,014 point. Aucun gain établi, pas de réajustement ni d’ouverture de la réserve.
