@@ -1,0 +1,5 @@
+# H1-1206 · Regret du routage à deux curseurs
+
+Quatre lettres signées indexent quatre positions consécutives. Deux curseurs partent à 0 et 3 ; déplacer le plus proche à la nouvelle lettre (égalité au curseur gauche d’origine) est comparé au coût minimal exact du préfixe, état réduit à l’autre curseur. Après un premier préfixe de longueur au moins trois sans regret de coût positif, fermer au premier regret strict. Token : durée, délai depuis accord, regret, nombre d'égalités. Témoins : sans regret encodé, durée seule, premier regret sans garde, alternance mécanique, départage opposé, aucune égalité, inversion, histogramme, volume et fenêtre décalée. Mêmes fixtures exhaustives GRAM/VALID.
+
+43 800 origines BTC/USD Bitstamp, même cible H+1 et CUT, fenêtres jusqu’à t−3 h, TRAIN 2013–16 et fenêtres alternatives 2015–16/2012–16, embargo 20 h. Correcteur Ridge gelé, Brier et précision équilibrée commune, deux replays CPU exacts, bootstrap mensuel. Aucun prix ou pronostic individuel publié, réserve 2022–26 fermée.
