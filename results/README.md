@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : RANG BINAIRE DES TROIS VOIX](experiments/20261211_s3r_exotic_binary_score_rank/REPORT.md) : 4 326 clôtures ; 55,715836 %, même score après masquage des champs.
+
 - [J+1 : COMPROMIS DE TROIS CLAUSES](experiments/20261211_s3r_d1_minimax_bridge/REPORT.md) : 78 compromis ; 53,428 %, sous TWIN et le champ masqué.
 
 - [H+1 : COMPROMIS DE TROIS CLAUSES](experiments/20261211_s3r_exotic_minimax_bridge/REPORT.md) : 1 255 compromis ; 55,716366 % brut, sous le champ masqué.
