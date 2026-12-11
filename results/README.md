@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1175](experiments/20261211_s3r_d1_endpoint_game_sign/REPORT.md) : Jeu des extrémités : 53,495 % contre TWIN 54,521 %, durée seule au même score.
+
 - [H1-1276](experiments/20261211_s3r_exotic_endpoint_game_sign/REPORT.md) : Jeu des extrémités : 55,692 % contre CUT 55,714 % ; la parité seule donne 55,735 % exploratoires.
 
 - [D1-1174](experiments/20261211_s3r_d1_async_dictionary_lz/REPORT.md) : Dictionnaires désynchronisés : 53,656 % contre TWIN 54,521 %, durée seule au même score.
