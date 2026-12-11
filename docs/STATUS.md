@@ -3,7 +3,8 @@
 ## 10 décembre : reprise H+1 et J+1
 
 - **Rectification d’horloge D1** : les scores initiaux de D1-1191, 1194, 1195, 1198 et 1199 sont remplacés par [le rejeu des vraies clôtures UTC](../results/experiments/20261211_valid_d1_close_clock_replay/REPORT.md). Les références et les calculs horaires ne changent pas.
-- **565 grammaires distinctes**, **2 518 cycles et audits** (1310 horaires, 1208 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **565 grammaires distinctes**, **2 519 cycles et audits** (1310 horaires, 1209 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1209](../results/experiments/20261211_s3r_d1_h1_sixhour_typed_expiry_boost/REPORT.md) : Boosting fixé : 52,962 % à 96 stades, 55,292 % secondaire à 32, TWIN 54,521 % ; gain non établi.
 - [H1-1310](../results/experiments/20261211_s3r_exotic_m1_typed_expiry_boost/REPORT.md) : Boosting sur token fixe : 55,625 % à 96 stades, 55,694 % à 32, CUT 55,714 %.
 - [D1-1208](../results/experiments/20261211_s3r_d1_h1_sixhour_nested_transitions/REPORT.md) : Transitions imbriquées : 54,410 % contre TWIN 54,521 %, seulement 27 fenêtres fermées.
 - [H1-1309](../results/experiments/20261211_s3r_exotic_m1_nested_typed_transitions/REPORT.md) : Transitions imbriquées : 55,630 % contre CUT 55,714 % ; 1 075 fermetures à H+1.
