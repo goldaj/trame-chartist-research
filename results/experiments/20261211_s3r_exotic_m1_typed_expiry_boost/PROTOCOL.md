@@ -1,0 +1,3 @@
+# H1-1310 · Boosting progressif, même token prix–volume
+
+Même représentation et sources que H1-1308. Boosting d’histogrammes : 32 ou 96 stades, quatre feuilles, 32 bacs et 64 observations minimales par feuille, pas 0,05, L2 0,3, graine 4417, sans arrêt anticipé sur MONITOR. Croiser TRAIN 2013–16 et 2015–16, CUT et Ridge du token comme témoins ; histogramme/durée en autres entrées. Primaire : 96 stades sur TRAIN long. Même seuil strict du prior, mêmes 43 800 origines, bootstrap mensuel. Contrôles synthétiques inchangés, deux replays privés, réserve fermée. Même grammaire, pas de nouveau numéro canonique.
