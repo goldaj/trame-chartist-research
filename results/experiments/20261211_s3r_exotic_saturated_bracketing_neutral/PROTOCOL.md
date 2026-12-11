@@ -1,0 +1,5 @@
+# H1-1167 — un parenthésage interne efface le signe
+
+Six rendements signés (−2…2) par magnitude relative à la médiane des 24 précédents ; zéro exact distinct. Addition saturée [−2,+2] à chaque nœud. Fermer au premier préfixe 4–6 où les deux plis extrêmes s’accordent sur signe strict et au moins un parenthésage garde l'ordre mais atteint zéro. Énumération exacte des issues par programmation dynamique; champs durée, signe extrême, nombre d'issues, somme ordinaire. Contrôles histogramme, durée seule, masquage, conflit direct des plis extrêmes, retard et version mèche. [Fixture exhaustive](../20261211_gram_saturated_bracketing_neutral/REPORT.md).
+
+BTC Bitstamp cache épinglé, CUT, 43 800 origines 2017–21 ; fin d’info t−3H, embargo 20 h, TRAIN 2013–16 et fenêtres 2015–16/2012–16, ≥40 événements actifs avant fit. Même Ridge et budget ; réplication byte à byte des agrégats, aucune prédiction par cas publiée ni accès à la réserve. `PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/saturated_bracketing_neutral_h1_1167.py experiments-local/saturated_bracketing_neutral_h1_1167/a`.
