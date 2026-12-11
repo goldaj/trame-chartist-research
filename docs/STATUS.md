@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **494 grammaires distinctes**, **2 343 cycles et audits** (1222 horaires, 1121 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **495 grammaires distinctes**, **2 344 cycles et audits** (1223 horaires, 1121 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1223](../results/experiments/20261211_s3r_exotic_cartesian_equal_depth_fork/REPORT.md) : Arbres de profondeur égale : 55,731 % contre CUT 55,714 %, 5 671 fermetures. Durée seule devant.
 - [D1-1121](../results/experiments/20261211_s3r_d1_fee_queue_tail_incomparability/REPORT.md) : Rupture de dominance : 53,520 % contre TWIN 54,521 %, 580 fermetures. Local brut 55,071 %, mais histogramme 55,122 %.
 - [H1-1222](../results/experiments/20261211_s3r_exotic_euler_bag_ambiguity/REPORT.md) : Ambiguïté de reconstruction des transitions : 55,704 % contre CUT 55,714 %, 4 088 fermetures. Pas de gain.
 - [D1-1120](../results/experiments/20261211_s3r_d1_constraint_memory_contradiction/REPORT.md) : Retour de faisabilité : 53,588 % contre TWIN 54,521 %, 188 fermetures. Pas de gain.
