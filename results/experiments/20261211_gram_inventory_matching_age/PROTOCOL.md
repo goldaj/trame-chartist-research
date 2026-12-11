@@ -1,0 +1,3 @@
+# GRAM · Deux règles de rapprochement à expiration identique
+
+Une impulsion ouvre une unité signée. Une impulsion opposée compense la plus ancienne ou la plus récente en attente suivant le parseur. À chaque pas, expirer avant compensation les unités âgées d’au moins trois clôtures ; une donnée absente casse le motif. Couper à la première différence signée d’expiration entre deux parseurs. Enregistrer durée et signe d’expiration, pas de révision. Contrôles : règle sans expiration, histogramme à support identique, polarité inversée. TTL 3 primaire (2/4 seulement sensibilité synthétique). Aucun ajustement ni signal de marché.
