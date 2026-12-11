@@ -1,0 +1,3 @@
+# H1-1144 — Compensation partielle des lobes
+
+Pré-enregistrement : [fixture](../20261211_gram_partial_lobes/REPORT.md), reprendre l’alphabet du [cas exact](../20261211_s3r_exotic_cancelled_lobes/REPORT.md). Au premier retour à huit ou dix signes, premier lobe non nul et reste de signe opposé, rapport des modules ≤2. Remplacer l’instant final du premier lobe par la double aire résiduelle signée. Témoins lobe exact, résidu masqué, sens masqué, retour neutre, retour simple, même durée, histogramme, flux décalé, CUT. Même TRAIN, 43 800 origines, t−3 h → cible t+1, 40 motifs minimum sans concession, 10 h disjointes, BA/Brier et IC blocs. Fixtures reproduites, deux replays CPU, réserve fermée. Rapport 2:1 figé, aucun réglage après résultats.
