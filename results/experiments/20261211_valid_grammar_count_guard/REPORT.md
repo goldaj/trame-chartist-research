@@ -1,0 +1,5 @@
+# VALID · Contrôle de non-régression du compteur
+
+**574 lignes, 574 en titre, 574 dans STATUS.** Toutes les lignes possèdent un identifiant principal H1/D1 et aucun n’est répété d’une ligne à l’autre. D1-1218 a un même lien deux fois sur une seule ligne, sans double comptage. Le contrôle échoue bien sur une fixture `+6`. Ce test conserve l’identité éditoriale ; il ne substitue pas un identifiant d’essai à la comparaison scientifique de deux grammaires.
+
+Après ajout d’une ligne canonique, calculer le total depuis le fichier, reporter dans les deux titres, puis exécuter `python research/trame_parallel/valid_grammar_count_guard.py research/token_grammar/GRAMMAR_REGISTER_20261209.md docs/STATUS.md`. Aucun score ni accès à la réserve. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/valid_grammar_count_guard.py) · [Métriques](metrics.json).
