@@ -1,0 +1,5 @@
+# Le test géométrique se résume à un croisement dans une même bande
+
+Les abscisses sont entières et chaque arête parcourt une unité horizontale. Deux arêtes croisent strictement leurs intérieurs exactement lorsqu’elles traversent la même bande entre deux entiers et que l’ordre de leurs hauteurs gauche/droite s’inverse strictement. Le contrôle par bandes et le test d’orientation concordent sur **1 376 256 couples**, dont 45 504 croisements (comptes de couples, pas de mots).
+
+Parmi les mots avec au moins un croisement, **21 222** le font avant toute revisite, **3 934** le même pas que la première revisite et **3 072** après. Les 6 144 chevauchements complets et 43 744 contacts de bande à un seul bord ne sont jamais des croisements stricts. La garde a donc un effet propre ; le détecteur par bande est une implémentation équivalente, pas une grammaire de plus. Aucun score BTC.
