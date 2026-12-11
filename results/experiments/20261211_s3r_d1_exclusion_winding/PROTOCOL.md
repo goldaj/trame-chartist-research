@@ -1,0 +1,3 @@
+# D1-1001 · Tours cachés à la réunion
+
+Port exact de H1-1101. À frontières fixes D1-1000, ajouter la différence en tours nets et comparer au témoin sans ce champ, à la durée seule, aux autres témoins causaux. Fixture 65 536 mots et 6 420 tours. 1 826 origines, agrégation de 24 H1 entières sur UTC, coupe t−2j, embargo 20j, cible et TWIN figés. TRAIN primaire 2013–16 et fenêtres alternatives. Précontrôle UTC, deux replays CPU, intervalles par mois. Réserve fermée. Commande : `PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/exclusion_winding_d1_1001.py experiments-local/exclusion_winding_d1_1001/a` et `/b`.
