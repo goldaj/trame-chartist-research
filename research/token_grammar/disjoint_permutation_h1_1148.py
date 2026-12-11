@@ -1,0 +1,115 @@
+"""H1-1148: disjoint supports of transpositions in two reading orders."""
+import json,sys
+from hashlib import sha256
+from pathlib import Path
+import numpy as np
+from research.token_grammar import triscope as tr
+from research.token_grammar.wickchoir import read,summary
+from research.token_grammar.minutelength_h1_814 import gather,fit
+PROTOCOL="H1-1148-disjoint-permutation-pre"
+from functools import lru_cache
+W=9
+C=24
+POW=3**np.arange(W-1,-1,-1)
+@lru_cache(maxsize=None)
+def support(w):
+    a=list(range(4))
+    for x in w:
+        i=int(x);a[i],a[i+1]=a[i+1],a[i]
+    return sum(1<<i for i,x in enumerate(a) if i!=x)
+@lru_cache(maxsize=None)
+def scan(w):
+    e=es=k=s=0
+    for n in (5,7,9):
+        if n>len(w):break
+        z=w[:n];a,b=support(z),support(z[::2]+z[1::2])
+        if a.bit_count()==b.bit_count()==2:
+            if not e:e,es=n,a
+            if (a&b)==0:k,s=n,a;break
+    return k,s,e,es
+def tern(i):
+    w=''
+    for _ in range(W):w=str(i%3)+w;i//=3
+    return w
+TABLE=np.array([scan(tern(i)) for i in range(3**W)])
+def cuts(w):return TABLE[w@POW].T
+def check():
+    np.testing.assert_equal(np.bincount(TABLE[:,0],minlength=W+1),[17943,0,0,0,0,648,0,468,0,624])
+    assert scan('000001022')[:2]==(9,5) and scan('000001202')[:2]==(0,0)
+    assert support('000001022')==support('000001202')==5
+def disjoint(origins,unit):
+    if len(origins)==0:return 0
+    n=0;last=origins[0]-W*unit
+    for x in origins:
+        if x-last>=W*unit:n+=1;last=x
+    return n
+def make(t,rows,end):
+    grid=end[:,None]-tr.H1*np.arange(C+W-1,-1,-1)
+    j=np.minimum(np.searchsorted(t,grid),len(t)-1)
+    o,h,l,c,v=[rows[j,k] for k in range(5)]
+    valid=(t[j]==grid).all(1)&(o>0).all(1)&(l>0).all(1)&(c>0).all(1)&(v>=0).all(1)
+    valid&=np.isfinite(o).all(1)&np.isfinite(h).all(1)&np.isfinite(l).all(1)&np.isfinite(c).all(1)&np.isfinite(v).all(1)
+    o,h,l,c,v=[z[valid] for z in (o,h,l,c,v)]
+    def tert(body,span):
+        return 1+(body>.1*span).astype(int)-(body<-.1*span).astype(int)
+    a=tert(c[:,C:]-o[:,C:],h[:,C:]-l[:,C:])
+    x=tert(c[:,C-1:-1]-o[:,C-1:-1],h[:,C-1:-1]-l[:,C-1:-1])
+    wick_up=h[:,C:]-np.maximum(o[:,C:],c[:,C:])
+    wick_down=np.minimum(o[:,C:],c[:,C:])-l[:,C:]
+    b=tert(wick_up-wick_down,h[:,C:]-l[:,C:])
+    k,d,s,sd=cuts(a);l,ld,_,_=cuts(x);wk,wd,_,_=cuts(b)
+    context=np.c_[np.ones(len(a)),np.mean(a==0,axis=1),np.mean(a==2,axis=1),np.mean(b==0,axis=1),np.mean(b==2,axis=1),np.mean(a!=b,axis=1),np.mean(a[:,1:]!=a[:,:-1],axis=1),np.mean(b[:,1:]!=b[:,:-1],axis=1)]
+    out={};zero=np.zeros(len(k),int)
+    def token(t,d):return np.c_[t/W,(d&1)>0,(d&2)>0,(d&4)>0]
+    for name,val in dict(front=token(k,d),masked=token(k,zero),eligible=token(s,sd),lag=token(l,ld),duration=token(k,zero),histogram=token(zero,zero),wick=token(wk,wd)).items():
+        z=np.zeros((len(end),context.shape[1]+4));z[valid]=np.c_[context,val];out[name]=z
+    return out,valid,out["front"][:,-4]>0
+
+def run(out):
+    check()
+    root=Path(".");f=root/"input"
+    assert sha256(tr.files(f,"H1")[0].read_bytes()).hexdigest()==tr.SOURCE
+    dt,base=tr.hourly(root,54);t,y,p,q=(dt[n] for n in ("t","y","prior","cut"))
+    assert len(t)==43800 and t.max()<tr.END
+    ht,hx=read("H1",f,tr.H1)
+    stamp=lambda x:int(np.datetime64(x,"s").astype(int))
+    ts=ht[ht>=stamp("2012-01-01")]
+    old,oo=gather(ht,np.log(hx[:,3]),ts,tr.H1,1); yy=old[:,-1]>old[:,0]
+    ii=np.searchsorted(ts,t)
+    assert np.array_equal(ts[ii],t) and np.array_equal(yy[ii],y)
+    mat,complete,active=make(ht,hx,ts-3*tr.H1);ok=oo&complete
+    emb=stamp("2017-01-01")-20*tr.H1;early=(ts<emb)&ok;long=early&(ts>=stamp("2013-01-01"));short=long&(ts>=stamp("2015-01-01"))
+    pp={"base":q.copy()};counts={}
+    for name,z in mat.items():
+        has=ok&(z[:,0]>0)
+        mon=has[ii]; arm_active=has&(z[:,-4]>0); counts[name]=dict(monitor=int(mon.sum()),long_train=int((long&has).sum()),short_train=int((short&has).sum()),active_train=int((long&arm_active).sum()),active_short=int((short&arm_active).sum()),active_early=int((early&arm_active).sum()))
+        for label,train in (("long",long),("short",short),("early",early)):
+            key=name+"_"+label
+            pp[key]=q.copy()
+            if (train&has).sum()>=40 and mon.any() and (name=='histogram' or (train&arm_active).sum()>=40):pp[key][mon]=np.clip(q[mon]+.5*fit(z,yy,train&has,ii[mon]),0,1)
+    local=ok&active
+    mm=local[ii]
+    for name in ("front","masked","duration","histogram"):
+        w=mat[name];pkey="route_"+name;pp[pkey]=q.copy()
+        if (long&local).sum()>=40 and mm.any():
+            pp[pkey][mm]=np.clip(q[mm]+.5*fit(w,yy,long&local,ii[mm]),0,1)
+    pp["cross"]=pp.pop("front_long")
+    out.mkdir(parents=True,exist_ok=True)
+    pack=dict(protocol=PROTOCOL,implementation_sha256=sha256(Path(__file__).read_bytes()).hexdigest(),closures_by_arm={k:int((v[ii,-4]>0).sum()) for k,v in mat.items()},closures=int((ok&active)[ii].sum()),h1_sha256=tr.SOURCE,reference_sha256=base,length_hist=np.bincount(np.rint(mat["front"][ii,-4]*W).astype(int)).tolist(),disjoint_monitor=disjoint(t[(ok&active)[ii]],tr.H1),disjoint_train=disjoint(ts[long&active],tr.H1),coverage=int(ok[ii].sum()),active_support=np.bincount((mat["front"][ii][(ok&active)[ii],-3:] @ np.array([1,2,4])).astype(int),minlength=8).tolist(),counts=counts,n_early=int(early.sum()),n_long=int(long.sum()),n_short=int(short.sum()),pooled=summary(t,y,p,pp))
+    (out/"metrics.json").write_text(json.dumps(pack,indent=2,sort_keys=True)+"\n")
+    np.savez_compressed(out/"private_predictions.npz",t=t,y=y,prior=p,**pp)
+if __name__=="__main__":
+    run(Path(sys.argv[1]))
+
+
+
+
+
+
+
+
+
+
+
+
+
