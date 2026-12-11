@@ -1,0 +1,5 @@
+# GRAM · Rapprocher un curseur peut coûter plus cher au prochain pas
+
+L’affectation au curseur le plus proche cesse de minimiser le coût du préfixe observé, après une phase d’accord à coût positif. 23220 mots ferment sur 65 536. Le départage opposé modifie 31234 frontières, l’absence de garde 5120, l’inversion 33432. Contraste à histogramme identique : [{"w":"21000000","n":0,"threshold":3,"rank":3,"lag":0,"seen":0,"cost":0,"tieCount":1},{"w":"20100000","n":4,"threshold":4,"rank":3,"lag":1,"seen":3,"cost":1,"tieCount":1}]. Le minimum est réévalué sur le préfixe clos uniquement : pas de lecture au-delà de l’origine.
+
+Pour BTC, comparer coût optimal, regret, simple durée, alternance mécanique et règle initiale sans garde. Aucun score marché ou nouveau décompte ici. Deux calculs synthétiques identiques. [Protocole](PROTOCOL.md) · [Code](check.js) · [Mesures](metrics.json).
