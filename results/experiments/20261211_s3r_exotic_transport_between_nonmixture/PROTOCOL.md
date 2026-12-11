@@ -1,0 +1,3 @@
+# H1-1228 — intermédiaire de transport sans mélange, proxy prix
+
+Quatre distributions de rangs de marché, six heures par groupe. Les deux premières sont des ancres. Émettre au premier intermédiaire de transport hors des mélanges linéaires. Comparer transport seul, mélange exact, moyenne scalaire et tolérance fixée avant fit : somme des trois mineurs supérieure au plus grand écart cumulatif entre ancres. Durée, histogramme, inversion, volume et mèche retardée, réserve fermée. 43 800 origines, CUT gelé, TRAIN chronologique avec embargo, veto t−3 h.
