@@ -783,3 +783,5 @@ Retour de faisabilité de contraintes de différence dans un cycle de phases ; l
 - [D1-1221](../../results/experiments/20261211_s3r_d1_h1_dual_clock_edge/REPORT.md) — **Bord inversé sous deux horloges** : une même droite du dernier segment est strictement supérieure puis inférieure aux anciens points sous temps et volume cumulés. Contrairement à PULSE, pas de chronologie de coupe par volume atteint.
 
 - [D1-1222](../../results/experiments/20261211_s3r_d1_h1_phrase_cardinality_swap/REPORT.md) — **Exclusivité lexicale jointe/séparée en alternance** : la frontière exige le passage entre les instants où seul le dictionnaire joint ferme et ceux où seuls les deux dictionnaires factorisés ferment ensemble. Distinct de LZ78 plain et RETROINK.
+
+- [D1-1224](../../results/experiments/20261211_s3r_d1_h1_trace_lift_collision/REPORT.md) — **Aire égale, durée différente au troisième passage** : deux dernières boucles du même sommet, même aire orientée non nulle et longueurs distinctes. Ni AREARETURN d’un seul retour ni fusion de lobes opposés.
