@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : ACCORDS SANS CONSENSUS](./experiments/20261211_s3r_exotic_three_way_delete_disagreement/REPORT.md) : 1 525 fermetures ; 55,716 % contre 55,714 % CUT, gain non établi et témoin retardé supérieur.
+
 - [J+1 : DISTANCE AMBIGUË ADJACENTE](./experiments/20261211_s3r_d1_homometric_adjacent_lags/REPORT.md) : 211 fermetures contre 4 ; 53,359 % vs 54,521 % TWIN, écart clairement défavorable.
 
 - [H+1 : DISTANCE AMBIGUË ADJACENTE](./experiments/20261211_s3r_exotic_homometric_adjacent_lags/REPORT.md) : 4 226 fermetures contre 90 ; 55,670 % contre 55,714 % avec la durée seule.
