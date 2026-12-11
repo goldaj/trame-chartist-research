@@ -1,0 +1,5 @@
+# H1-1278 · Alignements optimaux d’avances opposées
+
+Avant fit. Deux moitiés de 3 ou 4 lettres, coût de distance de rang multiplié par 2 et pénalité +1 pour un pas sur un seul axe. Fermer au premier mot dont des chemins de coût minimal ont des avances cumulées strictement opposées et battent le chemin diagonal. [GRAM](../20261211_gram_warp_displacement_tie/REPORT.md), [VALID](../20261211_valid_warp_neutral_gap/REPORT.md). Champs : longueur, gain sur le diagonal, étendue et asymétrie absolue des avances. L’étendue ne suppose pas de trajectoires réalisables entre deux extrêmes. Contrôles : ambiguïté sans gain, gain sans ambiguïté, pénalité doublée, durée, histogramme, inversion, volume et retard.
+
+BTC Bitstamp épinglé, t−3 h, 43 800 origines, TRAIN 2013–16 et fenêtres alternatives, embargo 20 heures. Correction Ridge poids 0,5, CUT gelé, audit mensuel apparié, plancher de 40 fermetures TRAIN, deux rejouages plafonnés à 60 s chacun et un fil ; aucun prix ou résultat par cas publié. Réserve 2022–26 fermée.
