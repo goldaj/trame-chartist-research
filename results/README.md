@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1137](experiments/20261211_s3r_d1_longest_chain_anchor_loss/REPORT.md) : Perte d’ancre des chaînes J+1 : 54,114 % contre TWIN 54,521 %, 1 149 fermetures ; aucune amélioration.
+
 - [H1-1238](experiments/20261211_s3r_exotic_longest_chain_anchor_loss/REPORT.md) : Perte d’ancre des chaînes strictement croissantes : 55,615 % contre CUT 55,714 %, 27 487 fermetures. Sans gain.
 
 - [D1-1136](experiments/20261211_s3r_d1_ordinal_single_repair_loss/REPORT.md) : Perte de réparation ordinale J+1 : 53,182 % contre TWIN 54,521 %, 137 fermetures, dégradation nominale appariée.
