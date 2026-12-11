@@ -1,0 +1,1 @@
+Tester un court prélèvement horaire demandé i=60 : trois jours fixes de janvier pré-2022, 2017/2019/2021. Comparer les origines utilisables selon l’âge avec une disponibilité simulée à t_observation+60 s ; aucun remplissage, aucun fit. Ne pas généraliser à la couverture pluriannuelle.
