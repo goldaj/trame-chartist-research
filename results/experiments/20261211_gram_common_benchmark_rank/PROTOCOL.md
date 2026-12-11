@@ -1,0 +1,3 @@
+# GRAM · Frontières ordinales avec rivaux identiques
+
+Pour un token-monde asynchrone, une rotation premier→dernier de BTC n'est une frontière comparable que si les mêmes rivaux sont observés des deux côtés. Former l'intersection des identités admissibles, pas le rang normalisé de deux univers différents. Variante stricte : deux rivaux partagés sont nécessaires et doivent appuyer la même inversion, sinon état incomplet. Fixture exhaustive : quatre rivaux, chacun au-dessus ou au-dessous de BTC à deux instants, au moins deux rivaux disponibles à chaque instant ; énumérer tous les masques. Distinguer univers disjoints, un seul rival commun, deux ou plus. Les égalités et chronologies non qualifiées restent inconnues hors fixture. Aucun résultat de marché.
