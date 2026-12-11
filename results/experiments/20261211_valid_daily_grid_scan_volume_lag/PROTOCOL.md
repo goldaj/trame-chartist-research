@@ -1,0 +1,3 @@
+# VALID · témoins volume et mèche retardée, parcours de grille
+
+Geler 11 décembre 07:04 UTC. Auditer sur les sorties déjà ajustées D1-1081, sans refit, les deux témoins mis en évidence dans le rapport. Comparer à TWIN, au bras principal et à durée seule sur 1 826 origines communes. Même seuil p>prior. Rapporter 12 000 tirages mensuels appariés, suppression d’une année et fenêtres TRAIN prédéfinies. Borne unilatérale 5 %/38 pour couvrir les 33 bras/taille d’historique et 5 routes explorées au cycle. Les témoins choisis après leur score ne constituent pas une confirmation. Ni réserve ni données individuelles à publier.
