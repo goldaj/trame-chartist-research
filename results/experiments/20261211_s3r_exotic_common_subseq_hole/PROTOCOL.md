@@ -1,0 +1,5 @@
+# H1-1173 · Trou de composition entre alignements
+
+Protocole avant ajustement, 11 décembre 06:20 UTC. [Banc synthétique](../20261211_gram_common_subseq_hole/REPORT.md). Deux voix binaires : hausse stricte entre clôtures, mèche haute plus longue que basse. Dans le préfixe de sept pas au plus, énumérer les contenus possibles des plus longs alignements communs et fermer à la première composition intermédiaire impossible. Champs durée, longueur, nombre de trous, largeur. Contrôles : mêmes histogrammes, durée, longueur et largeur en ôtant le trou, voix retournée au même contenu, retardée d'une heure et volume à la place des mèches. Tester routes actives sur même support, permuter les voix comme invariant et vérifier LUT exhaustive. Aucune nouvelle fenêtre après lecture du score.
+
+BTC/USD Bitstamp, H+1 fixe, caractéristiques achevées t−3 h, 43 800 origines MONITOR 2017–21 ; TRAIN 2013–16 et fenêtres courtes/longues comparées, embargo 20 h. 40 clôtures TRAIN minimum par bras. CUT, Brier, différences mensuelles et borne ajustée. Deux rejeux, aucun prix ou décision individuelle publié, réserve 2022–26 fermée.
