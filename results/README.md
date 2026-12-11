@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : DICTIONNAIRES CROISÉS](experiments/20261211_s3r_exotic_cross_dictionary_clauses/REPORT.md) : 16 475 clôtures ; 55,722 %, moins que l’histogramme des demi-fenêtres.
+
 - [J+1 : PERTE D’UN SEUL NOYAU](experiments/20261211_s3r_d1_silent_one_core/REPORT.md) : 127 clôtures ; 53,783 %, sous TWIN et le type masqué.
 
 - [H+1 : PERTE D’UN SEUL NOYAU](experiments/20261211_s3r_exotic_silent_one_core/REPORT.md) : 3 385 clôtures ; 55,729 %, sous le témoin sans type de perte.
