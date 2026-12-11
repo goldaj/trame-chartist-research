@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **538 grammaires distinctes**, **2 453 cycles et audits** (1277 horaires, 1176 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **539 grammaires distinctes**, **2 454 cycles et audits** (1278 horaires, 1176 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1278](../results/experiments/20261211_s3r_exotic_warp_displacement_tie/REPORT.md) : Alignements opposés : 55,722 % contre CUT 55,714 %, au même score que la durée.
 - [D1-1176](../results/experiments/20261211_s3r_d1_async_context_unique/REPORT.md) : Horloge asynchrone : 53,665 % contre TWIN 54,521 %, histogramme routé devant le candidat routé.
 - [H1-1277](../results/experiments/20261211_s3r_exotic_async_context_unique/REPORT.md) : Horloge asynchrone : 55,736 % contre CUT 55,714 %, au même score que la durée seule.
 - [D1-1175](../results/experiments/20261211_s3r_d1_endpoint_game_sign/REPORT.md) : Jeu des extrémités : 53,495 % contre TWIN 54,521 %, durée seule au même score.
