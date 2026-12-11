@@ -1,0 +1,5 @@
+# WORLD · Le bloc macro commun demande plusieurs horloges
+
+Sur **328** fenêtres BTC/S&P/PAXG, **211** ont les trois champs disponibles et **191 (58,23 %)** ont emploi, CPI et M2 réel âgés d'au plus 35 jours. Ces 191 ne représentent que **27 combinaisons d’éditions**. Exiger un bloc toujours complet retiendrait moins de six fenêtres sur dix. Une règle de 24 h donne **37** fenêtres avec au moins une nouvelle publication admissible (13 emplois, 13 CPI, 11 M2 réel) et **zéro** avec deux à la fois sur ce lot. À distinguer d’un résultat théorique pour toute l’histoire.
+
+Garder masques et âges séparés au lieu d’enlever toutes les fenêtres incomplètes ; distinguer impulsion et état lent. CPI et M2 réel partagent des sources, pas des confirmations indépendantes. Cette qualification ne mesure pas de direction BTC. Deux relectures via `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/trame_parallel/world_tri_joint_macro_age.py SP500_EPINGLE`. [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
