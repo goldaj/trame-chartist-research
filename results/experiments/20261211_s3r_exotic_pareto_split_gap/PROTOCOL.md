@@ -1,0 +1,3 @@
+# H1-1258 — Ensemble discontinu de coupures efficaces
+
+Même alphabet signé relatif. Pour chaque fenêtre de 5 à 8 lettres, comparer les découpages par deux coûts de déséquilibre, rendement et effort. Fermer au premier préfixe avec au moins une coupure inefficace entre deux efficaces. La garde de contiguïté antérieure ne change pas la fixture ; l'omettre par simplicité. Témoins : centre temporel inefficace, pluralité de coupures, minima désaccordés, égalité dans la somme à poids égaux, durée et inversion. CUT sur les mêmes 43 800 origines, cutoff t−3 h, embargo 20 h, trois historiques préfixés, 40 événements TRAIN, deux replays privés, réserve fermée.
