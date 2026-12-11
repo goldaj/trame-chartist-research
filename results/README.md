@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1211](experiments/20261211_s3r_d1_h1_sixhour_unique_ordinal_pivot/REPORT.md) : Pivot ordinal unique : 52,784 % contre TWIN 54,521 %, 56 dates distinctes en TRAIN.
+
 - [H1-1312](experiments/20261211_s3r_exotic_m1_disjoint_ordinal_support/REPORT.md) : Supports ordinaux disjoints : 10 dates TRAIN ; seuil de 40 non atteint, aucun ajustement.
 
 - [D1-1210](experiments/20261211_s3r_d1_h1_sixhour_nested_all_orders/REPORT.md) : Ordres simultanés : 53,648 % contre TWIN 54,521 %, témoin ignorant les simultanéités 54,495 %.
