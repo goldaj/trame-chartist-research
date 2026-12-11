@@ -1,0 +1,3 @@
+# GRAM · Tours cachés entre retrouvailles
+
+Conserver strictement les frontières de l’anneau d’exclusion. À la première occupation commune après divergence, compter le déplacement élémentaire cumulé de chaque voie. Comme les sommes des positions occupées sont identiques modulo quatre à la fin, l’écart de comptage doit être un multiple de quatre. Chercher des tours nets, des signes opposés, et une collision contrôlée à frontières, état final et histogramme du préfixe identiques. Tester toutes les 65 536 entrées et l’invariance à tout changement du suffixe de test. Deux replays, aucun marché. Commande : `node research/trame_parallel/gram_exclusion_winding.js`.
