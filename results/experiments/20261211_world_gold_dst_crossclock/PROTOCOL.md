@@ -1,0 +1,3 @@
+# Décalage saisonnier Londres–New York
+
+Calendrier sans prix : convertir 15:00 Europe/London et 09:30 / 16:00 America/New_York en UTC pour tous les jours lundi–vendredi 2016–2021. Garder les jours fériés potentiels dans le dénominateur, sans les qualifier comme séances. Quantifier erreur du rapprochement codé à 10:00 New York et de l’horodatage 15:00 UTC fixe. La fixation et la diffusion publique sont deux choses distinctes. Pas de score BTC, ni donnée réservée.
