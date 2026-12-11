@@ -1,0 +1,3 @@
+# WORLD — Qualification du brut commercial EIA avant 2017
+
+Quatre éditions consécutives du WPSR (7, 14, 21, 29 décembre 2016). Depuis les archives EIA, exiger dates explicites de semaine et d’édition, lien vers Table 1, cohérence brut commercial/réserve/total et colonne de semaine précédente. Cette présélection couvre une exception de jour férié, pas choisie sur le BTC. Horodatage imprécis : proposer uniquement une disponibilité prudente après +1 jour UTC à 06 h et première origine quotidienne suivante, ne pas prétendre avoir l’heure de diffusion. Reprises sans réseau, sans marché, un fil CPU, limite de 60 s. Aucune valeur brute archivée dans Git ; seulement signes, cohérence et empreintes.
