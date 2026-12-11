@@ -1,0 +1,3 @@
+# H1-1305 · Passage de relais prix–volume
+
+À partir de 180 minutes closes à t−3 h, agréger par quarts. Lire les transitions de signe du rendement et du volume minute signé. Fermer au premier autre canal qui tourne dans le même sens au quart suivant, à condition que l'autre canal ne tourne pas à chacun des deux quarts concernés. Encoder durée, polarité et meneur. Comparer histogramme avec comptes de transitions, durée, et volume retardé d’un quart, même Ridge, TRAIN 2013–16 primaire et 2015–16 auxiliaire, embargo 20 heures. Le témoin doit distinguer entrées simultanées et relais. CUT sur 43 800 origines, bootstrap mensuel, deux replays privés, réserve fermée. Pas d’interprétation du volume proxy en achats du carnet.
