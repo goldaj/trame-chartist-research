@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **536 grammaires distinctes**, **2 449 cycles et audits** (1275 horaires, 1174 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **537 grammaires distinctes**, **2 450 cycles et audits** (1276 horaires, 1174 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1276](../results/experiments/20261211_s3r_exotic_endpoint_game_sign/REPORT.md) : Jeu des extrémités : 55,692 % contre CUT 55,714 % ; la parité seule donne 55,735 % exploratoires.
 - [D1-1174](../results/experiments/20261211_s3r_d1_async_dictionary_lz/REPORT.md) : Dictionnaires désynchronisés : 53,656 % contre TWIN 54,521 %, durée seule au même score.
 - [H1-1275](../results/experiments/20261211_s3r_exotic_async_dictionary_lz/REPORT.md) : Dictionnaires désynchronisés : 55,724 % contre CUT 55,714 % ; ignorer l’âge fait un peu mieux.
 - [D1-1173](../results/experiments/20261211_s3r_d1_orientation_reconstruction/REPORT.md) : Reconstruction orientée : 53,725 % contre TWIN 54,521 %, routage 54,707 % exploratoire.
