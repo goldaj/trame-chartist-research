@@ -1,0 +1,7 @@
+# WORLD · Les bandes de prix XBT révèlent des avis directionnels, pas de nouvelles marges
+
+L'[archive CFE 2019](https://www.cboe.com/us/futures/notices/system/2019/) contient **7 avis sur 6 dates** portant la limite haute ou basse à 20 %, avec **15 mentions d’échéances** (9 hautes, 6 basses). Le 10 janvier, deux avis dans le même sens à 99 secondes d’intervalle couvrent des contrats différents : ne pas les compter comme deux journées. Le [4 juin](https://www.cboe.com/us/futures/notices/390/fstatus/) concerne uniquement XBT/M9 et la borne basse. Les [règles d’époque](https://cdn.cboe.com/resources/regulation/circulars/regulatory/RG-CFE-2018-005.pdf#page=12) relient la bande à un prix de référence et au mouvement déjà observé ; le sens n’est donc pas une anticipation gratuite du prochain mouvement spot.
+
+Les heures sont celles **affichées par l’archive** : aucun fuseau, décalage d’affichage ou délai exact d’arrivée n’est supposé. Ne pas injecter ces heures à H+1 avant qualification ; pour un futur test à J+1, appliquer une marge prudente de date et comparer au mouvement spot déjà clos de même signe/amplitude ainsi qu’à une fenêtre sans événement. Le prix de la marge initiale CFE et l’ajustement de la bande XBT doivent rester deux champs distincts. Il s’agit de notices publiques retrouvées, pas d’un journal exhaustif des activations internes ; pas de score.
+
+[Table transcrite](notices.csv) · [Audit des barèmes](../20261211_world_cfe_xbt_stable_snapshot/REPORT.md).
