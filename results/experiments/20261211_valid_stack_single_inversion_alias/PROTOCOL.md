@@ -1,0 +1,3 @@
+# VALID · Le deuxième passage trie-t-il autre chose qu’une inversion ?
+
+Recalcul indépendant du tri par pile par lecture gauche-droite-racine de l'arbre cartésien maximal de chaque préfixe. Identifier le premier préfixe à sortie non triée réparée par seconde passe et le comparer au premier préfixe avec exactement une inversion résiduelle sans seconde passe. Vérifier exhaustivement les 65 536 mots du protocole GRAM à départage stable et toutes les permutations de 3 à 8 clés distinctes. En cas de divergence, donner le plus petit contre-exemple rencontré ; sinon traiter comme alias dans le périmètre, pas comme théorème général. Pas d'ajustement marché.
