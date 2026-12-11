@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1229](experiments/20261211_s3r_d1_funding_concentration_gate/REPORT.md) : Profil des règlements BTC/ETH : aucune correction admise et TWIN 55,698 % sur les mêmes 365 jours de 2021.
+
 - [H1-1329](experiments/20261211_s3r_h1_taker_flow_factorial/REPORT.md) : Flux Binance H1 : 55,448 % contre CUT 55,940 % sur 26 192 mêmes heures ; +0,025 point brut contre témoin.
 
 - [D1-1228](experiments/20261211_s3r_d1_balanced_repair_gate/REPORT.md) : Verrou équilibré avant 2017 : rejette les deux sens et conserve TWIN 54,521 %, correcteur sans verrou 53,046 %.
