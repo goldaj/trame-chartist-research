@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1294](experiments/20261211_s3r_exotic_linear_approximation_disjoint/REPORT.md) : Coupes linéaires : zéro fermeture pour la règle fine ; témoin de divergence du nombre de coupes 55,629 %.
+
 - [D1-1192](experiments/20261211_s3r_d1_diameter_norm_witness_break/REPORT.md) : Rupture du diamètre commun : 3 fermetures TRAIN, norme max 29 ; aucun des deux modèles ajusté.
 
 - [H1-1293](experiments/20261211_s3r_exotic_diameter_norm_witness_break/REPORT.md) : Rupture du diamètre commun : 55,720 % contre CUT 55,714 % ; décisions identiques à l’histogramme seul.
