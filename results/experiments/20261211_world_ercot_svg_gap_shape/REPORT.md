@@ -1,0 +1,5 @@
+# Le dessin EIA confirme la taille de l’écart, pas la série horaire
+
+Depuis le [SVG EIA du 19 février 2021](https://www.eia.gov/TODAYINENERGY/images/2021.02.19/main.svg) épinglé, la couleur relie chaque courbe à son libellé et l’écart vertical se convertit par les graduations. Deux lectures identiques : environ **28,9 GW** de maximum prévision moins demande, et **29,7 GW** prévision moins production, tous deux dans la même zone du dessin. C’est du même ordre que les 30 GW évoqués dans [l’article contemporain](https://www.eia.gov/TODAYINENERGY/detail.php?id=46836).
+
+La courbe de prévision contient 288 sommets de dessin, la demande 282 et la production 265. Il n’y a pas de bijection garantie entre les sommets et les observations : l’alignement est une interpolation graphique et aucun timestamp de disponibilité n’en découle. Le dixième de GW indique la sortie du calcul, pas une précision de mesure. Ce contrôle ne qualifie ni l’entrée horaire du modèle ni un signal BTC.
