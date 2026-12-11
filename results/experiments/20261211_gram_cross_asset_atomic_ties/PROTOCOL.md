@@ -1,0 +1,5 @@
+# GRAM · Les deux sources bougent en même temps : ne pas inventer d’ordre
+
+Prolonger la frontière du retour croisé au cas de deux directions simultanées dans un même paquet de réception. À un timestamp commun, les deux pas possibles R→U ou U→R ne créent pas de clôture intermédiaire observable. L'aire orientée cumulée est alors un intervalle min–max sur toutes les permutations intra-paquet ; rendre un signe seulement si toutes les permutations partagent le même signe. La clôture d'une phrase est le premier retour au point initial après traitement d'un paquet non nul entier.
+
+Vérifier sur les 9^5 mots de cinq paquets (composantes -1/0/+1, y compris le silence) que les intervalles sont égaux aux extrema d'une énumération indépendante exacte des ordres par paquet. Comparer au témoin imposant toujours l'axe x puis y ; mesurer les fermetures dont le signe ainsi imprimé n'est pas garanti. Vérifier réflexion verticale et préfixes. Aucun flux réel, pas de fit, pas de grammaire ajoutée au registre avant essai sur données.
