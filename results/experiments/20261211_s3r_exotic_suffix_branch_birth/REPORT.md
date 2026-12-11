@@ -1,0 +1,5 @@
+# H1-1243 — Nouvelle suite du contexte long déjà connue au niveau court
+
+Contrôle de 65 536 mots et [lecture explicite](../20261211_valid_suffix_occurrence_control/REPORT.md), deux rejeux identiques. La règle ferme **3 299 des 43 800 origines** (7,53 %), 2 810 en TRAIN long. Ce n’est pas le test d’utilité d’un suffixe pour la direction, qui [a été traité séparément](../20261211_valid_d1_suffix_predictive_pruning/REPORT.md).
+
+**55,727 % contre 55,714 % CUT**, écart +0,013 point [−0,074 ; +0,103]. Le témoin préenregistré excluant le chevauchement monte à **55,761 %**, soit +0,047 point face à CUT [−0,045 ; +0,139] et +0,034 point face à la version avec chevauchement [+0,013 ; +0,057], en analyse appariée descriptive des prévisions déjà gelées. Cela indique que supprimer les occurrences chevauchantes facilite la comparaison, sans établir de gain contre CUT. Pas de promotion ni d’accès à la réserve.
