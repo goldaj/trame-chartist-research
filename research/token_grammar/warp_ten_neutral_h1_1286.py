@@ -40,7 +40,7 @@ def cuts(w,joint=False,mode="main"):
         if mode=="middle":ok&=(n<5)
         if mode=="scalar":ok=np.full(len(w),n==5)
         nz=np.zeros(len(w),int)
-        for i in range(18,47):
+        for i in range(16,49):
             nz+=((bits>>np.uint64(i))&np.uint64(1)).astype(int)
         q=(k==0)&ok;k[q]=2*n;m[q]=(dia-c)[q];g[q]=np.minimum(8,nz[q]);r[q]=neutral[q]
     return out
