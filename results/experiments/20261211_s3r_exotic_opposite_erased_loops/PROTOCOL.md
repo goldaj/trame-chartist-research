@@ -1,0 +1,5 @@
+# H1-1210 · Deux boucles effacées d’efforts opposés
+
+Marcher sur la droite des niveaux avec les pas ±1/±2 et un effort quadratique signé ±1/±4. À la première revisite d’un niveau encore présent, supprimer la boucle et mesurer son effort. Fermer au premier effort effacé dont le signe contredit celui de la première boucle d’effort non nul. Il s’agit du mécanisme temporel qualifié dans VALID, pas du premier GRAM qui se réduit au désaccord direct effort brut/déplacement. Token : durée, délai entre les deux boucles, magnitudes des deux efforts effacés. Témoins : sans première magnitude, durée seule, première boucle non nulle, désaccord brut/déplacement, deuxième boucle sans condition de signe, ordre inverse, volume, histogramme et retard. Fixtures exhaustives.
+
+43 800 origines BTC/USD Bitstamp, même cible H+1 et CUT, fenêtres jusqu’à t−3 h, TRAIN 2013–16 et fenêtres alternatives 2015–16/2012–16, embargo 20 h. Correcteur Ridge gelé, Brier et précision équilibrée commune, deux replays CPU exacts, bootstrap mensuel. Aucun prix ou pronostic individuel publié, réserve 2022–26 fermée.
