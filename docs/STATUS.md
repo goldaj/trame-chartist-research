@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **402 grammaires distinctes**, **2 128 cycles et audits** (1114 horaires, 1014 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **402 grammaires distinctes**, **2 129 cycles et audits** (1115 horaires, 1014 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : PLACEMENTS ENTRELACÉS](../results/experiments/20261211_s3r_exotic_shuffle_square_assignments/REPORT.md) : 5 251 fermetures inchangées ; 55,665 % contre 55,674 % pour la durée et 55,714 % CUT. Deux champs, pas de gain..
 - [J+1 : DOUBLE LECTURE ENTRELACÉE](../results/experiments/20261211_s3r_d1_shuffle_square/REPORT.md) : 195 clôtures ; 54,190 % contre 54,521 % TWIN.
 - [H+1 : DOUBLE LECTURE ENTRELACÉE](../results/experiments/20261211_s3r_exotic_shuffle_square/REPORT.md) : 5 251 clôtures ; 55,661 % contre 55,714 % CUT.
 - [J+1 : PÉRIODE ET CONTEXTE](../results/experiments/20261211_s3r_d1_second_order_period/REPORT.md) : 84 frontières fixes ; 54,029 %, même score sans les champs.
