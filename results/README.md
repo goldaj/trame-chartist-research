@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1117](experiments/20261211_s3r_d1_minimax_gap_phase/REPORT.md) : Rupture minimax : 53,224 % contre TWIN 54,521 % ; 457 fermetures. Pas de gain.
+
 - [H1-1217](experiments/20261211_s3r_exotic_minimax_gap_phase/REPORT.md) : Rupture minimax : 55,690 % contre CUT 55,714 %, 10 307 fermetures. Pas de gain.
 
 - [D1-1116](experiments/20261211_s3r_d1_ballistic_ghost_collision/REPORT.md) : Collision fantôme : 53,605 % contre TWIN 54,521 % ; 529 fermetures. Local 54,639 % brut à auditer.
