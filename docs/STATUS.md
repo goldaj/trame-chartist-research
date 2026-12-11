@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **547 grammaires distinctes**, **2 476 cycles et audits** (1289 horaires, 1187 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **547 grammaires distinctes**, **2 477 cycles et audits** (1289 horaires, 1188 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1188](../results/experiments/20261211_s3r_d1_ternary_median_consensus/REPORT.md) : Consensus ternaire : 54,063 % contre TWIN 54,521 %, durée seule devant le token sur même routage.
 - [H1-1289](../results/experiments/20261211_s3r_exotic_ternary_median_consensus/REPORT.md) : Consensus ternaire : 55,645 % contre CUT 55,714 % ; masque et médiane ne compensent pas.
 - [D1-1187](../results/experiments/20261211_s3r_d1_sort_phase_flip/REPORT.md) : Inversion de phase de tri : 53,766 % contre TWIN 54,521 %, parité 53,826 %.
 - [H1-1288](../results/experiments/20261211_s3r_exotic_sort_phase_flip/REPORT.md) : Inversion de phase de tri : 55,722 % contre CUT 55,714 %, parité au même score et durée seule légèrement devant.
