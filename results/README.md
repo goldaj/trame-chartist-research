@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1159](experiments/20261211_s3r_d1_alias_moments_histogram/REPORT.md) : Alias de moments : 54,105 % contre TWIN 54,521 %, aucune occurrence stricte en TRAIN.
+
 - [H1-1260](experiments/20261211_s3r_exotic_alias_moments_histogram/REPORT.md) : Alias de moments : 55,690 % contre CUT 55,714 % ; durée seule 55,693 %.
 
 - [D1-1158](experiments/20261211_s3r_d1_pending_match_expiry/REPORT.md) : Appariement à expiration : 53,758 % contre TWIN 54,521 %, histogramme routé au-dessus du candidat.
