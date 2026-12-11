@@ -1,0 +1,5 @@
+# H+1 · Octobre qualifié ; huit dates et 160 fenêtres prêtes
+
+Les deux dates d’octobre ajoutent **40** origines appariées. La marge de 5 min et le témoin trois heures changent de signe sur **14/40**, durée et nombre de messages une fois. Le 1er octobre 2021 a **14 minutes UTC** sans mise à jour sur la journée entière ; elles ne sont pas remplies. Les 40 fenêtres évaluées ont un signe robuste au temps absent (couverture fraîche minimale **99,44 %**). 
+
+Le calendrier préfixé est complet : quatre dates de chaque année, **160 fenêtres physiques avant le seuil de couverture du pilote**, 80 au plus en rôle MONITOR. Une relecture reproduit exactement la première ; aucun label ni score. [Calendrier](PROTOCOL.md) · [Code](../../../research/trame_parallel/h1_quote_calendar_expansion_pilot.py) · [Métriques](october.json) · [Protocole directionnel figé](../20261211_h1_first_directional_quote_pilot/PROTOCOL.md).
