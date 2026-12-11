@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1301](experiments/20261211_s3r_exotic_marginal_alternation_joint_stall/REPORT.md) : Alternance conjointe bloquée : 55,657 % contre CUT 55,714 %, histogramme routé devant le token routé.
+
 - [D1-1199](experiments/20261211_s3r_d1_async_world_refresh_barrier/REPORT.md) : Barrière de fraîcheur multiscalaire : 52,861 % contre TWIN 54,521 %, horloge 3 jours 54,360 %.
 
 - [H1-1300](experiments/20261211_s3r_exotic_async_world_refresh_barrier/REPORT.md) : Barrière de fraîcheur multiscalaire : 55,628 % contre CUT 55,714 %, âge seul 55,687 %.
