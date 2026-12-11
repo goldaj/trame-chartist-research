@@ -1,0 +1,5 @@
+# Le témoin d’ordre doit réellement perturber l’ordre
+
+[Protocole](PROTOCOL.md) · [Code](check.py). Rejeu des [743 segments GBTC/BTC](../20261211_gram_async_excursion/REPORT.md), sans labels ni cours GBTC : les dates de cotation déterminent les frontières. Un décalage d'une heure des rendements sans changement de leur somme ni du nombre d'heures échange l'ordre des extrêmes sur **14/743 (1,88 %)** : 12/590 des segments d'un jour, 2/133 des trois-jours, aucun des autres. Il modifie l'excursion dominante sur **48/743 (6,46 %)**. Le témoin de séquence dépend donc aussi du champ excursion : il est trop faible pour attribuer un effet à l'ordre seul, ne pas promouvoir de pilote à ce titre.
+
+En exhaustif sur toutes les suites de 1 à 7 pas ternaires, le renversement simple n'a jamais déplacé l'étiquette d'ordre pour **698** configurations aux deux extrêmes uniques ; **560** contre-exemples pour des extrema répétés (première apparition). Pas de mise en production ni mise à jour des compteurs. Rejeu `PYTHONPATH=. python results/experiments/20261211_valid_async_order_witness/check.py results/experiments/20261211_gram_async_excursion/check.py FICHIER_GBTC_BORNE`.
