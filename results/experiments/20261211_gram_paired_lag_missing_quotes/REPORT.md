@@ -1,0 +1,5 @@
+# Une cotation absente ne doit pas être complétée deux fois
+
+Sur **279 936** mots synthétiques, **51 128 (18,26 %)** ferment : comparer le même signe inconnu lorsqu’il revient dans les deux sommes permet d’établir le signe de la différence, contrairement à un calcul qui autoriserait deux valeurs distinctes pour cette observation. Sans la garde d’ambiguïté au préfixe précédent, on obtient 71 424 fermetures.
+
+Exemple `x = (−1,−1,−1,−1)`, `y = (+1,−1,?,−1)` : la somme couplée est exactement `+2`, tandis que les bornes indépendantes vont de `0` à `4`. Ici le résultat découle simplement des extrémités parce que `x` est constant. Avant de tester le BTC, vérifier par complétion exhaustive et mesurer combien de fermetures subsistent quand une cotation intérieure manquante reste réellement active dans la différence. Pas de score marché.
