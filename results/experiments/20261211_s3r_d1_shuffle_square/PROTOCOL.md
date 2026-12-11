@@ -1,0 +1,3 @@
+# D1-1014 · Double lecture entrelacée
+
+Port exact de H1-1114. Premier préfixe pair en deux sous-suites identiques mais sans décomposition par moitiés ni parités. Nombre et profils des racines, témoins durée, compte, histogramme pair, racine quelconque, découpages fixes, volume et retard. Fixture 6 561 mots et 720 fermetures. 1 826 origines, agrégation de 24 H1 entières sur UTC, coupe t−2j, embargo 20j, cible et TWIN figés. TRAIN primaire 2013–16 et fenêtres alternatives. Précontrôle UTC, deux replays CPU, intervalles par mois. Réserve fermée. Commande : `PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/shuffle_square_d1_1014.py experiments-local/shuffle_square_d1_1014/a` et `/b`.
