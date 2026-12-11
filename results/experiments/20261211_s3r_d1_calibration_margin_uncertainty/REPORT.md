@@ -1,0 +1,5 @@
+# D1-1234 · L’incertitude de TWIN seule ne qualifie pas de correcteur
+
+L’ajustement de la marge gagne **4,988 points** en 2016, mais perd **1,806 point** en 2015. Les deux tests requis ne passent ni pour le candidat ni pour le témoin retardé. Gardés, les deux bras sont identiques à TWIN (**54,521 %**, 1 826 jours) ; sans garde, ils chutent à **50,374 %** et **49,999 %**. La marge de confiance seule ne justifie donc pas un calibrage de direction. Les trois familles directes déjà testées (volatilité, désaccord, confiance propre) sont maintenant couvertes sans preuve de gain. Privilégier ensuite une information qui ne vient pas du même ensemble de prévisions.
+
+Deux replays identiques et réserve fermée. [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/d1_margin_uncertainty_1234.py) · [Métriques](metrics.json). Commande `python -m research.token_grammar.d1_margin_uncertainty_1234 <dossier>`.
