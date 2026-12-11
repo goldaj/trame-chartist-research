@@ -1,0 +1,3 @@
+# WORLD · Permian, originaux juillet–décembre 2021
+
+Geler 11 décembre 06:46 UTC. Repartir du juin 2021 vérifié par HTML, PDF et preuve de disponibilité locale, puis examiner juillet à décembre dans les archives EIA originales. Respecter l’ancien parseur de rangées avec cellules th/td et séparateur vide, capturer seulement « Release Date » et jamais « Next Release Date ». Une double virgule ne se normalise que pour juin préqualifié. Horloges conservatrices H lendemain 06:00 UTC, J surlendemain 00:00 UTC. Si URL, tableaux ou dates divergent, maintenir un trou et séparer les deux fenêtres. Aucun fit ni jointure BTC, réserve fermée.
