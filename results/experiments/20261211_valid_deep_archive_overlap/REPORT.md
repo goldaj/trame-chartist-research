@@ -1,0 +1,5 @@
+# VALID · Le test frais/retardé doit garder le même support
+
+D’après les seuls [agrégats de l’archive Bitstamp profonde](../20261211_world_bitstamp_deep_archive/REPORT.md), sur 7 786 origines, **6 414 à 7 082** passent le critère de 90 % de couverture aux deux décalages si les zéros ambigus sont écartés. Le support commun est de **7 390 à 7 585** si on les accepte. **308 à 976** origines communes dépendent donc du traitement des zéros ; deux configurations compatibles atteignent les bornes. Exactement la même cohorte est requise pour le comparatif de scores ; comparer des bras à couverture différente risquerait de mesurer les trous, pas la profondeur.
+
+Deux calculs identiques, validation exhaustive des bornes d’intersection sur petit univers. Ces heures sont du développement historique, sans preuve de l’instant de réception, sans équivalence au carnet Tardis ni résultat BTC. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/valid_deep_archive_overlap.mjs) · [Métriques](metrics.json).
