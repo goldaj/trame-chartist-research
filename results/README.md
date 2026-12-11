@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : ERREURS UNITAIRES CONTRE RAFALES](experiments/20261211_s3r_exotic_burst_edit_clock_neutral/REPORT.md) : 3 179 clôtures ; 55,732 % contre 55,714 % CUT, écart non établi et pas de gain aux clôtures.
+
 - [J+1 : PERTE DE SIÈGE SUR BUDGET CROISSANT](experiments/20261211_s3r_d1_seat_loss/REPORT.md) : 77 clôtures, 53,978 % contre 54,521 % TWIN ; aucun gain.
 
 - [H+1 : PERTE DE SIÈGE SUR BUDGET CROISSANT](experiments/20261211_s3r_exotic_seat_loss/REPORT.md) : 1 829 clôtures ; 55,703 %, sous CUT et sous son histogramme seul.
