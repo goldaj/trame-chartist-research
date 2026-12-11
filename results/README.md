@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : DEMI-MASSE FRAGMENTÉE](experiments/20261211_s3r_exotic_half_mass_fragment/REPORT.md) : 7 731 clôtures ; 55,679 % contre 55,714 % CUT, route sans gain.
+
 - [J+1 : DIVERGENCE DE RANG MODULAIRE](experiments/20261211_s3r_d1_modular_rank_break/REPORT.md) : 595 clôtures ; 54,046 % contre 54,521 % TWIN, aucun gain établi.
 
 - [H+1 : DIVERGENCE DE RANG MODULAIRE](experiments/20261211_s3r_exotic_modular_rank_break/REPORT.md) : 15 510 clôtures ; 55,710 %, proche de CUT sans gain démontré.
