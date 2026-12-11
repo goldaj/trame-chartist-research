@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1156](experiments/20261211_s3r_d1_h1_past_regime_router/REPORT.md) : Routeur de régimes à J+1 : aucun régime validé deux fois ; TWIN 54,521 % inchangé.
+
 - [H1-1257](experiments/20261211_s3r_exotic_m1_past_regime_router/REPORT.md) : Routeur M1 appris avant 2017 : 55,364 % contre CUT 55,714 % ; la sélection ne se transfère pas.
 
 - [D1-1155](experiments/20261211_s3r_d1_origin_clock_staircase_h1/REPORT.md) : Fraîcheur H1 à cible J+1 : 53,860 % à o−1 h vs TWIN 54,521 %, aucun gain établi.
