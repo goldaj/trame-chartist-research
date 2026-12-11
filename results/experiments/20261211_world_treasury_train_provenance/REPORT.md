@@ -1,0 +1,5 @@
+# WORLD — Deux années Treasury vérifiées pour TRAIN
+
+251 séances distinctes en 2015 et 250 en 2016, les cinq maturités 2/3/5/7/10 ans complètes sur les 501. Toutes les dates appartiennent à l’année de leur [flux XML Treasury](https://home.treasury.gov/treasury-daily-interest-rate-xml-feed), dates extrêmes et SHA256 dans `metrics.json`. Le cache 2016 précédemment disponible est **identique octet pour octet** à l’archive vérifiée, malgré une taille de fichier égale à celle d’un autre cache annuel. Deux relectures concordent après une correction de sérialisation des clés du rapport, sans changer l’extraction.
+
+Les [taux officiels](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_t) reposent sur des cotations indicatives vers 15 h 30 New York ; cela ne prouve pas l’heure de publication ni l’absence de révision. Prendre une porte de publication conservatrice et tester sa sensibilité, avec support matinal/week-end apparié. Archive courante, pas premières éditions. Pas de BTC ni d’ajustement dans ce cycle.
