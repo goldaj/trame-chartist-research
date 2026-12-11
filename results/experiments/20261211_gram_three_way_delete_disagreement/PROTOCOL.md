@@ -1,0 +1,3 @@
+# GRAM — Accords par paires sans accord des trois
+
+Trois lectures binaires simultanées d’une courbe. Pour chaque préfixe de longueur 3–5, construire l’ensemble des mots obtenus en effaçant exactement un symbole de chaque lecture, position libre indépendamment. Fermer au premier préfixe dont toutes les paires ont un mot en commun mais où aucun mot n’est commun aux trois. Vérifier exhaustivement 32³ triplets, vraie fermeture première, témoins et invariance au renommage des voies et à la complémentation simultanée. Pour un port, comparer à durée constante, contexte seul, accord synchrone et première paire ; aucune donnée de marché utilisée ici.
