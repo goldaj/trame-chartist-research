@@ -1,0 +1,5 @@
+# Le même équilibre peut nécessiter un découpage fragmenté
+
+Sur **65 536** mots de huit lettres, **53 229 (81,22 %)** ont une première fermeture exigeant au moins deux changements de poche. 14 403 en exigent au moins trois. Le premier équilibre, indépendamment de l’ordre, et la première fermeture fragmentée diffèrent sur 28 561 mots, données manquantes comprises.
+
+Avec `(2,1,1,2)`, une coupe juste après la deuxième lettre répartit `3/3`. En permutant les mêmes lettres en `(1,1,2,2)`, l’égalité `3/3` existe, mais nécessite au moins deux changements de poche. La durée et l’histogramme seuls ne récupèrent pas cette distinction. Les fermetures vont du quatrième au huitième symbole, sans nécessiter un événement rare. Prochaine vérification : calcul incrémental indépendant et témoin d’ordre conservant la distribution, avant les données BTC.
