@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **489 grammaires distinctes**, **2 330 cycles et audits** (1215 horaires, 1115 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **490 grammaires distinctes**, **2 331 cycles et audits** (1216 horaires, 1115 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1216](../results/experiments/20261211_s3r_exotic_ballistic_ghost_collision/REPORT.md) : Collision fantôme : 55,652 % contre CUT 55,714 %, 12 197 fermetures. Premier et deuxième chocs témoins devant.
 - [D1-1115](../results/experiments/20261211_s3r_d1_rhythm_lane_survival/REPORT.md) : Couloirs à repos cadencé : 53,588 % contre TWIN 54,521 % ; 1 509 fermetures. Pas de gain.
 - [H1-1215](../results/experiments/20261211_s3r_exotic_rhythm_lane_survival/REPORT.md) : Couloirs à repos cadencé : 55,672 % contre CUT 55,714 %, 36 961 fermetures. Pas de gain.
 - [D1-1114](../results/experiments/20261211_s3r_d1_robust_excursion_ambiguous_endpoint/REPORT.md) : [J+1 : EXCURSION UNIVERSELLE, FIN AMBIGUË](../results/experiments/20261211_s3r_d1_robust_excursion_ambiguous_endpoint/REPORT.md) : 53,631 % contre TWIN 54,521 % ; 203 fermetures. Aucun gain.
