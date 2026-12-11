@@ -1,0 +1,3 @@
+# WORLD — Qualification du comptage hebdomadaire d’appareils de forage
+
+Nouvelle source à côté des stocks EIA. Vérifier la FAQ officielle de publication, l’existence et le type de l’archive Bake Hughes « through 2016 », liée depuis le catalogue de l’éditeur. Télécharger uniquement cette archive à taille bornée, contrôler l’empreinte et examiner les 80 premières lignes et dix premières colonnes de chaque feuille pour dates et en-têtes, sans exporter les niveaux. Identifier présence/absence d’heure, différences avec le calendrier type sans imputer les jours fériés, et distinguer l’archive compilée de 2017 d’une suite de premières publications. Deux relectures CPU mono-fil, 60 s au total, aucune donnée BTC et pas de fit.
