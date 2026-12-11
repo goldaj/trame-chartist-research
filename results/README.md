@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : COLLISION PÉRIODIQUE DE RÉCEPTION](experiments/20261211_s3r_d1_periodic_landing_collision/REPORT.md) : 19 clôtures ; 24 cas actifs TRAIN, insuffisants pour ajuster le candidat (TWIN intact à 54,521 %).
+
 - [H+1 : COLLISION PÉRIODIQUE DE RÉCEPTION](experiments/20261211_s3r_exotic_periodic_landing_collision/REPORT.md) : 55,718 % contre CUT 55,714 % ; durée et histogramme 55,720 % ; pas d’avantage établi.
 
 - [J+1 : RETARD DE CHAÎNE À DEUX COORDONNÉES](experiments/20261211_s3r_d1_pareto_chronology_gap/REPORT.md) : 168 clôtures ; 53,910 % contre 54,521 % TWIN ; témoin volume nominal à auditer.
