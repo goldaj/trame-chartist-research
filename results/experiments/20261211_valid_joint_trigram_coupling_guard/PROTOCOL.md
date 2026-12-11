@@ -1,0 +1,3 @@
+# VALID · Le dictionnaire conjoint voit-il une rupture de couplage ?
+
+Fixer 24 lettres de contexte et huit lettres de test. Tirer 25 000 trajectoires binaires avec mêmes générateurs entre régimes. Obtenir le second canal à partir du premier par inversions indépendantes à 0, 1/8 ou 1/2 ; comparer couplage permanent, rupture totale immédiate ou après deux lettres, et passage de 1/8 à 7/8 après deux lettres. Comparer proportion de fenêtres fermées avec garde, sans garde, et première nouveauté conjointe quelconque. C’est un étalon de sensibilité, ni modèle de prix ni optimisation sur marché. Publier les angles morts et ne compter aucune nouvelle grammaire.
