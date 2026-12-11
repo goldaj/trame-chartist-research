@@ -1,0 +1,3 @@
+# VALID — La durée seule du retour primitif ne confirme pas son gain
+
+Deux relectures des mêmes prévisions, aucun réajustement. Durée seule **54,647 %** vs **54,521 % TWIN**, +0,127 point (IC apparié [−0,786 ; +1,038] point). Avec TRAIN court : 53,783 % ; avec 2012 : 54,291 %. Retirer **2018** ou **2020** renverse déjà le signe de l’amélioration (−0,062 et −0,131 point). Le Brier est meilleur qu’avec TWIN sur le lot complet, mais la précision de direction n’est pas robuste. Ne pas promouvoir cette variante ; conserver le résultat dans le registre d’essais, pas comme nouveau canon. Réserve fermée.
