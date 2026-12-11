@@ -1,0 +1,3 @@
+# D1-1148 — Aire perdue H1 → J1
+
+Port de H1-1249 : 72 heures closes formant trois journées UTC consécutives, contre le polygone des fins de journées du même flux H1 ; la résolution fine de cet essai est horaire, pas M1. Cutoff t−2d, comparaison TWIN sur 1 826 dates et mêmes fenêtres TRAIN/embargo 20 jours. Témoin agrégé, durée, inversion intrajour, poids uniforme, résidu et lecture fixe. Contrôle UTC local, au moins 40 cas, deux replays privés, réserve fermée.
