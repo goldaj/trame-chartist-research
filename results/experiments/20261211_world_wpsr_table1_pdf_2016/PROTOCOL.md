@@ -1,0 +1,3 @@
+# WORLD — Voie PDF de Table 1 EIA, 2016
+
+Trois pages déjà récupérées (18 février, 25 mai et 2 juin). Vérifier source, lien explicite vers PDF Table 1, dates de l’en-tête séparées, deux dates de colonnes dans le PDF et unité millions de barils. Exiger les trois lignes total brut, commercial hors SPR et stratégique, puis identité du total et différences résiduelles ≤0,2 million de barils au niveau de l’arrondi du PDF. Adjacent uniquement sur semaines espacées de sept jours, tolérance 0,1 million et à comparer au format d’origine si accessible. Ne pas reconstruire une heure de publication à partir du PDF ; même origine prudente J+2 UTC. Deux rejeux, aucun prix, fit ou réserve, borne 7 s par URL.
