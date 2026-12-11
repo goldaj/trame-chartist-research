@@ -1,0 +1,3 @@
+# VALID · borne d’adjacence des retournements
+
+Geler 11 décembre 06:34 UTC. H1-1175 : un retournement libre conserve les voisinages internes à orientation près et modifie au plus deux coupures entre rangs consécutifs (sentinelles −1 et n). Avec préfixe ancré à gauche, ne compter que la sentinelle droite ; chaque geste change au plus une coupure. Vérifier les minorants sur toutes les permutations n=2–7. Comparer les véritables frontières à la sous-famille certifiée où la borne ancrée dépasse déjà le coût libre exact. Même condition d’accord antérieur. Rapporter retards et fermetures non couvertes, ne pas promouvoir comme approximation si les frontières changent. Pas de nouveau fit ni marché.
