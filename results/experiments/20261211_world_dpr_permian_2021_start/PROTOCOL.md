@@ -1,0 +1,3 @@
+# WORLD · Permian, originaux janvier–juin 2021
+
+Geler 11 décembre 06:36 UTC. Repartir de décembre 2020 désormais vérifié et des éditions EIA originales jusqu’à juin 2021. Contrôler exactement la même table, données et millésime de décembre dans le nouveau répertoire ; prévisions contemporaines et révisions du même mois séparées. Exclure les maillons absents, décodage des deux balisages validés, hashes et heures prudentes H lendemain 06:00 UTC, J surlendemain 00:00 UTC. Ne pas traiter les valeurs comme surprises ni joindre les marchés avant de qualifier tout 2021 et geler le rejeu hors 2019. Aucun fit, 2022–26 fermés.
