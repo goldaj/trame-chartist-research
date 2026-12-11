@@ -1,0 +1,3 @@
+# GRAM · Le conflit de pression persiste-t-il assez pour fermer ?
+
+Test synthétique exact à quatre pas. Un paquet est de type +1 ou −1 si les flux spot et perp sont opposés et on conserve l’orientation spot ; 0 sinon. Fermer au second paquet consécutif de même conflit orienté, au moment du second paquet (pas rétroactif). Une observation manquante réinitialise le souvenir, même si les états qui l’encadrent coïncident. Comparer à un seul conflit et à deux conflits non orientés, sous null iid à deux flux équilibrés. Cas de signal constructif (deux conflits identiques, alternés ou séparés par un trou). Mettre en évidence le coût en délai ou support, pas de fit ni de marché, deux replays.
