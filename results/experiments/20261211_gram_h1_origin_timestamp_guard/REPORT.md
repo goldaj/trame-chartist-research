@@ -1,0 +1,3 @@
+# GRAM · Contrôle réutilisable de l'origine H+1
+
+Le calendrier distingue explicitement la **clôture cible**, l’**origine** (une heure avant) et l’**heure d’admission** d’une clôture. Un tampon de 305 s entraîne une dernière clôture M1 six minutes avant l’origine (jamais arrondie vers le futur). Ajouter par erreur une heure à toute la fenêtre est rejeté ; retirer une minute intermédiaire invalide cette fenêtre sans remplir le trou ; altérer les prix en aval ne change pas la représentation. Deux relectures identiques, aucun ajustement et aucune donnée de marché employée. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/gram_h1_origin_timestamp_guard.py) · [Métriques](metrics.json)
