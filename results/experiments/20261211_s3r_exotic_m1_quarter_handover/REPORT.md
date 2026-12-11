@@ -1,0 +1,5 @@
+# H1-1305 · Passage de relais plutôt qu’opposition de niveau
+
+Le candidat principal atteint **55,707 %** contre **55,714 %** CUT (43 800 origines). Delta **−0,0075 point**, IC95 % apparié mensuel **[−0,116 ; +0,107]** ; il change 664 décisions. Le témoin volume retardé atteint **55,758 %** brut, le contrôle d’histogramme **55,717 %**, durée seule **55,710 %**. Le résultat ne favorise ni la règle de relais ni le bon alignement de ses canaux. 24 663 origines ont une frontière.
+
+La fixture montre qu’un retournement simultané ne suffit pas, et qu’un changement après la frontière ne la redéplace pas. Flux = volumes signés selon les retours minute, pas un carnet. Protocole fixé ; réserve fermée. Deux relectures identiques via `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/token_grammar/m1_quarter_handover_h1_1305.py SORTIE`. [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
