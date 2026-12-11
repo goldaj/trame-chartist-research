@@ -1,0 +1,5 @@
+# H1-1270 · Marge de transport cyclique
+
+Fixé avant exécution. Phrase de 6 puis 8 lettres (fort/faible × signe, seuil médian des 24 heures précédentes). Fermer au premier préfixe où exactement une rotation bat la position d'origine, mais aucune n’atteint l’appariement libre L1. Token : longueur, rotation, écart incompressible et économie effective. Hypothèse : désaccord entre réordonnancement libre et rotation ordonnée. Témoins : sans marge, durée seule, histogramme, rotation multiple, fermeture fixe, inversion, autre canal et retard. Fixture exhaustive 2 130 sur 65 536, témoin 6 654 ; un changement après fermeture ne modifie pas le token. Voir GRAM/VALID cycliques.
+
+Bitstamp épinglé, fenêtrage causal à t−3 h, TRAIN 2013–16/2015–16/2012–16, MONITOR historique commun 43 800 origines, embargo 20 h. Même Ridge et CUT, sans abstention ; précision équilibrée et bootstrap mensuel apparié. Poids 0,5, deux répétitions comparées, 1 CPU et plafond 60 s chacune. Aucun changement de cible ou de benchmark, réserve 2022–26 non consultée. Prix USD, test or séparé seulement si source et périodes communes qualifiées.
