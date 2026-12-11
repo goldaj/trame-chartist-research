@@ -1,0 +1,5 @@
+# Lot Binance de réplication : cinq jours vérifiés, sans lecture des cibles
+
+Les cinq dates de la [grille fixée avant récupération](PROTOCOL.md) sont toutes disponibles, **1 426 timestamps uniques** sur 1 440 théoriques. Les 14 manques sont en novembre 2020 et février 2021. Les 850 doublons sont strictement identiques, et les champs quantité et notionnel sont présents. Les masques manquants sont conservés sans imputation. Aucun label, score ou sélection de dates à la lumière du BTC.
+
+Rejouer `python check.py cache` via l'[archive Binance Vision](https://github.com/binance/binance-public-data/) puis le vérificateur de doublons de la [qualification précédente](../20261211_world_binance_metrics_first/REPORT.md). Les empreintes SHA-256 sont émises avec la couverture. Le volet H+1 peut rejouer son candidat inchangé sur ce lot distinct. Recherche non commerciale ; statistiques dérivées sous [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ; aucune donnée brute, production ou réserve.
