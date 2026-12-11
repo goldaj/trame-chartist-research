@@ -1,0 +1,3 @@
+# Rejeu à tolérance non nulle
+
+Sur trois dates causales d'un taux fictif aux cinq niveaux, deux relations tolèrent chacune ±1. Vérifier la première configuration où elles avaient pu partager une date, ont chacune encore une solution, mais ne peuvent plus partager de date. Séparer recouvrement abstrait des intervalles et absence de valeur effectivement observée dans cette intersection. Aucune cotation réelle, pas de fit.
