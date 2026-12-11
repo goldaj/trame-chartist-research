@@ -1,0 +1,7 @@
+# WORLD · Jonction des taux hypothécaires novembre–décembre 2016
+
+Ajout de deux originaux Freddie Mac, [17 novembre](https://freddiemac.gcs-web.com/news-releases/news-release-details/mortgage-rates-spike/) et [8 décembre](https://freddiemac.gcs-web.com/node/8476/pdf#page=1), à la série avec [23 novembre](https://freddiemac.gcs-web.com/news-releases/news-release-details/mortgage-rates-move-higher-headed-holiday-weekend/). Le 8 décembre confirme les taux (4,08 / 3,34 / 3,15 %) de la semaine du 1er ; ce report ne donne ni l’heure de publication originale ni les frais pour ces trois taux. Ne pas injecter cette ligne comme information du 1er décembre. Le 8 décembre donne des frais ARM de 0,5 point ; le 23 novembre 0,4 point. On ne peut pas dater le changement avec ces seuls originaux.
+
+Entre le 17 et le 23 novembre, malgré la hausse du fixe 30 ans de 9 points de base, sa pente face au fixe 15 ans baisse de 80 à 78 points. La pente 30 ans face à l’ARM augmente au contraire, de 87 à 91 points. Les comparatifs changent donc même quand tous les taux vont dans le même sens. Six dates 2016 directes cumulées ; le 1er décembre reste un trou pour l’insertion. Retard conservateur lendemain 06 UTC sur les trois originaux, jamais un horaire réel supposé. Aucun score BTC ni fit ; deux calculs agrégés identiques.
+
+[Protocole](PROTOCOL.md) · [Code](check.js) · [Mesures](metrics.json).
