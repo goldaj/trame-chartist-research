@@ -1,0 +1,3 @@
+# GRAM — unités d'erreur contre rafales continues
+
+Deux étalons binaires, alternance [0,1] et phase fixe [0,0,1,1,0] répétée. Comparer à chaque préfixe nombre de symboles à corriger et nombre d'intervalles en erreur (rafales maximales contiguës, non pondérées). Première clôture au préfixe 5–10 où les deux classements sont strictement opposés après un préfixe qui les faisait strictement s'accorder. Pas de choix des étalons sur marché. Distinguer Hamming seul, rafales seules, durées et histogramme comme contrôles. Fixture 2^10 mots ; vérifier que le suffixe ne change pas la première clôture, compter soutien par longueur, chercher différence à taille et masse identiques. Aucun fit ni marché. `node research/trame_parallel/gram_burst_edit_clock.js`.
