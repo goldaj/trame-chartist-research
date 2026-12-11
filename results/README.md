@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1226](experiments/20261211_s3r_exotic_queue_concentration_return/REPORT.md) : Retour de concentration : 55,749 % contre CUT 55,714 %, 2 678 fermetures. Écart non confirmé.
+
 - [D1-1124](experiments/20261211_s3r_d1_cartesian_equal_depth_fork/REPORT.md) : Arbres de profondeur égale : 53,656 % contre TWIN 54,521 %, 244 fermetures. Pas de gain.
 
 - [H1-1225](experiments/20261211_s3r_exotic_isotonic_boundary_disagreement/REPORT.md) : Frontières isotones : 55,722 % contre CUT 55,714 %, 1 316 fermetures. La durée seule fait pareil.
