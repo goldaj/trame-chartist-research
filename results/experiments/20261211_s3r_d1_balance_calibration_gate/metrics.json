@@ -1,0 +1,87 @@
+{
+  "gates": {
+    "dynamic": {
+      "actions": 151,
+      "allowed": true,
+      "gain": 0.0671992641297312,
+      "intercept": 0.0012967699026021821,
+      "lower": 0.021332681949553334
+    },
+    "static": {
+      "actions": 30,
+      "allowed": false,
+      "gain": -0.0004769529519980942,
+      "intercept": 0.00001741186224470293,
+      "lower": -0.022392994951203313
+    }
+  },
+  "n_gate": 346,
+  "n_train": 1068,
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.041705391746276,
+          0.017142846024551708
+        ],
+        "delta": -0.012040392484816032,
+        "lower_corrected": -0.04589661982605842
+      },
+      "cross-dynamic_ungated": {
+        "ci95": [
+          0,
+          0
+        ],
+        "delta": 0,
+        "lower_corrected": 0
+      },
+      "cross-static_gated": {
+        "ci95": [
+          -0.041705391746276,
+          0.017142846024551708
+        ],
+        "delta": -0.012040392484816032,
+        "lower_corrected": -0.04589661982605842
+      },
+      "cross-static_ungated": {
+        "ci95": [
+          -0.029605890966010753,
+          0.02316252412696843
+        ],
+        "delta": -0.001986317818091443,
+        "lower_corrected": -0.033371880374279385
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5331652324390076,
+        "brier": 0.24762374731423648,
+        "changed_vs_reference": 705
+      },
+      "dynamic_ungated": {
+        "ba": 0.5331652324390076,
+        "brier": 0.24762374731423648,
+        "changed_vs_reference": 705
+      },
+      "static_gated": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "static_ungated": {
+        "ba": 0.535151550257099,
+        "brier": 0.24870287386356538,
+        "changed_vs_reference": 225
+      }
+    }
+  },
+  "protocol": "D1-1231-balanced-score-recalibration",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "source_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8"
+}
