@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1249](experiments/20261211_s3r_exotic_hidden_within_block_area_m1/REPORT.md) : Aire masquée M1 → H1 sur 43 800 origines : 55,649 % contre CUT 55,714 % ; 14 299 fermetures, durée seule égale en précision.
+
 - [D1-1147](experiments/20261211_s3r_d1_two_clock_chord_area/REPORT.md) : Aire pondérée par volume J+1 : 53,826 % contre TWIN 54,521 %, 108 fermetures ; pas de gain.
 
 - [H1-1248](experiments/20261211_s3r_exotic_two_clock_chord_area/REPORT.md) : Aire pondérée par volume : 55,743 % contre CUT 55,714 %, 2 060 fermetures ; durée seule 55,743 %, aucun gain établi.
