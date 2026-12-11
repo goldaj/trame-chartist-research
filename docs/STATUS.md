@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **473 grammaires distinctes**, **2 298 cycles et audits** (1199 horaires, 1099 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **474 grammaires distinctes**, **2 299 cycles et audits** (1200 horaires, 1099 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : UN SEUL CHANGEMENT HORS OPTIMUM](../results/experiments/20261211_s3r_exotic_unsupported_switch_budget/REPORT.md) : 55,685 % contre CUT 55,714 % ; 18 181 clôtures, meilleure valeur brute sans le garde.
 - [J+1 : DIVISIBILITÉS POLYNOMIALES RÉCIPROQUES](../results/experiments/20261211_s3r_d1_paired_reciprocal_polynomial/REPORT.md) : 20 clôtures et max 16 cas TRAIN, pas de fit du bras principal. TWIN reste 54,521 %.
 - [H+1 : DIVISIBILITÉS POLYNOMIALES RÉCIPROQUES](../results/experiments/20261211_s3r_exotic_paired_reciprocal_polynomial/REPORT.md) : 55,715 % contre CUT 55,714 % ; 548 clôtures, même score que la durée seule.
 - [J+1 : CONFLIT GLOBAL DES PHASES](../results/experiments/20261211_s3r_d1_circular_phase_helly_gap/REPORT.md) : 53,021 % contre 54,521 % TWIN ; 1 011 clôtures. Le témoin triplets est devant le candidat.
