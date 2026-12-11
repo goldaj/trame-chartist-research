@@ -1,0 +1,5 @@
+# H+1 · Événements de liquidation plutôt que cotations statiques
+
+Tester uniquement les échantillons publics [Bybit dérivés de Tardis](https://docs.tardis.dev/historical-data-details/bybit) au 1er mai et 1er septembre 2021 fixés à quatre mois d'écart. Lire les archives PERPETUALS par lots bornés, sans authentification, extraire BTCUSD inverse et ne pas le fusionner avec BTCUSDT linéaire. Les côtés sont des côtés d'exécution de liquidation selon le fournisseur : achat = short liquidé ; vente = long liquidé. L'analyse signée par nombre de messages ne suppose ni montant comparable d'un contrat à l'autre ni exhaustivité.
+
+Vérifier horloges de réception/événement, cohérence des côtés, IDs présents et collisions ; 20 bras frais/retardés par date, fenêtres de 15 minutes strictement avant t−5 min/t−3 h. Le silence n'est pas assimilé à une absence certaine de liquidation sans journal de présence du flux ; publier séparément fenêtres actives et absence de donnée. Tester si plusieurs messages dans un même groupe de réception représentent plusieurs annonces, sans équivalence à des événements indépendants. Aucun score, aucune cible BTC, aucun ordre, aucun achat.
