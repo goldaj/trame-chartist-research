@@ -1,0 +1,5 @@
+# D1-1229 · Le profil des règlements de financement indique-t-il une erreur du repère ?
+
+Rejouer les trois derniers règlements complets (origin−24h, −16h, −8h) BTCUSDT/ETHUSDT Binance avant vraie origine t−1j, SHA des archives, plus d’une heure de marge, aucun remplissage ni réserve. Ajouter au routeur D1-1228 les moyennes BTC et ETH et témoins avec ou sans champs de concentration (amplitude BTC et amplitude ETH, nombre de signes de pression opposés). Cette hypothèse ne reprend pas une simple différence moyenne BTC/ETH. Même support pour tous ; apprentissage janvier–juin 2020 (< 1er juillet moins 2 jours), qualification juillet–décembre (< 1er janvier moins 2 jours), test 2021 seulement. TWIN ajusté par pli et conservé sur dates sans support, aucun usage des 2017–19 pour apprendre ces champs absents.
+
+Logistique pondérée et seuil 0,56, admission par direction (≥30 corrections, gain équilibré et borne bootstrap mensuelle 95 % >0 sur qualification), même code et mêmes seuils que D1-1228. Priorité au verrou ; comparer aussi les bras sans verrou pour diagnostic, sans promotion. Deux relectures CPU, aucun ordre, pas une nouvelle grammaire.
