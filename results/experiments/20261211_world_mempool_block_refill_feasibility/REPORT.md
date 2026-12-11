@@ -1,0 +1,5 @@
+# Mempool après un bloc : bien mesurer l’arrivée avant de parler de régime
+
+Le [journal d’arrivée observée](https://github.com/bitcoin-data/block-arrival-times/tree/main/data) épinglé par WORLD couvre juillet 2019 à novembre 2020, et seulement **2 des 8 semaines du panel**. L’absence de lignes sur les six autres semaines est hors couverture, pas absence de blocs.
+
+Sur 2 116 blocs observés dans les deux semaines qui se recoupent, **690** permettent un avant/après isolé, **459** montrent une baisse de taille, et **56** seulement ont un point de remplissage après 20 à 30 minutes sans nouvelle arrivée. Les 56 remontent à la fois en taille totale et en taille dans les tranches élevées : le signe seul ne les départage pas. Pour une future analyse, comparer la vitesse relative à taille et âge de bloc constants, avec une couverture indépendante plus large. Pas de score BTC ; deux parsings identiques, aucune donnée par cas publiée.
