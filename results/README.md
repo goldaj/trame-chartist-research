@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : CHEMIN OPTIMAL CONTRE MASSE](experiments/20261211_s3r_d1_path_mass_split/REPORT.md) : 948 clôtures ; 52,970 %, aucune amélioration avec le routeur.
+
 - [H+1 : CHEMIN OPTIMAL CONTRE MASSE](experiments/20261211_s3r_exotic_path_mass_split/REPORT.md) : 25 606 clôtures ; 55,663 %, même score sans la lecture du meilleur chemin.
 
 - [J+1 : SCISSION DES LOIS XOR](experiments/20261211_s3r_d1_binary_feedback_split/REPORT.md) : 636 clôtures ; 54,029 % global, 55,029 % nominal aux clôtures, à auditer.
