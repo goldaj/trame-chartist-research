@@ -1,0 +1,3 @@
+# GRAM · Promotion lente, signe récent contraire
+
+Tenir une liste initialement vide. Une nouvelle lettre va en queue ; une lettre connue gagne une place lors de son apparition. L’activation exige au moins trois classes présentes et les deux signes. Après accord entre le signe du leader de la liste et celui de la dernière lettre à une origine admissible, fermer au premier désaccord de signes. Témoins : sans précédent accord, dernière lettre opposée à la majorité de l’histogramme, ordre inverse et rupture sur apparition d’une lettre inédite. Énumérer tous les mots de huit lettres. Pas de marché.
