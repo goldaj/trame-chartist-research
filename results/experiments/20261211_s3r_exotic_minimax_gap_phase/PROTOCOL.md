@@ -1,0 +1,3 @@
+# H1-1217 — rupture minimax
+
+Cumuler les quatre classes de signe-amplitude dans une matrice 2×2 par phase modulo quatre. À partir du quatrième pas, fermeture au premier écart minimax pur strictement positif après un zéro, avec durée, écart et orientation. L’âge depuis le dernier zéro vaut 1 par définition au premier franchissement et est omis. Témoins : sans garde, opposition seule des lignes, autre ordre de phases, durée, histogramme, volume, mèche retardée, lecture inverse. Train antérieur et embargo, veto trois heures, CUT gelé, 43 800 origines, deux replays privés, réserve fermée.
