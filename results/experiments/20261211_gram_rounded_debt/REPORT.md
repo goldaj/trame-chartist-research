@@ -1,0 +1,7 @@
+# GRAM · Annuler une dette d’arrondi
+
+Deux lecteurs quantifient les mêmes lettres ±1, ±2. Le premier arrondit chaque mouvement au multiple de 3 le plus proche. Le second reporte le reliquat (−1, 0 ou +1) sur la lettre suivante. À partir de quatre lettres, fermer au premier préfixe où reliquat et différence de sommes arrondies sont nuls **après au moins deux corrections non nulles**. Alternativement, un lecteur ne voit que la somme finale. Conserver longueur, nombre de corrections et écart cumulé maximal. Un suffixe futur ne redécoupe pas le préfixe déjà fermé.
+
+Sur l’exhaustif synthétique indépendant en JavaScript : **23 040 / 65 536** ferment (8 192 à 4, 8 192 à 6, 6 656 à 8), contre **37376** sans garde. Les mots (2,2,1,1,−1,−1,−2,−2) et (2,1,2,1,−1,−2,−1,−2) ont le même histogramme et la même somme nulle ; seul le premier ferme, à 4. Au terme d’une phrase de somme divisible par 3, le lecteur à report et l’arrondi de la somme donnent algébriquement le même total. Ce total n’est pas un troisième mécanisme ; seules la trajectoire des transferts et sa règle de fermeture sont candidates.
+
+Passage marché proposé : comparer histogramme, durée seule, garde sans correction, inversion et suppression du nombre de corrections. Même budget, références CUT/TWIN et fenêtres causales. Distinguer gain de décodage de phrase et gain directionnel. Pas de donnée BTC ni de fit pour cette preuve ; pas d’incrément du compteur. [Fixture Python reproductible](../../../research/trame_parallel/gram_rounded_debt.py).
