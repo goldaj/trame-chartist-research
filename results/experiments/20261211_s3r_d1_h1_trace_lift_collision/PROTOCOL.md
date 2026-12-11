@@ -1,0 +1,5 @@
+# D1-1224 · Le troisième passage au même sommet relie deux durées
+
+24 paquets H1 de trois heures, prix signe et volume supérieur au paquet précédent, même convention que D1-1222. Les quatre paires deviennent E,N,W,S dans l'ordre binaire. Lors d’une visite à n’importe quel sommet déjà vu, examiner l’aire orientée entière doublée de la boucle depuis la dernière visite ; mémoriser uniquement la dernière boucle de ce sommet. Fermer lors de la première visite qui produit **la même aire orientée non nulle que la boucle immédiatement précédente de ce sommet, avec une durée différente**. Présence, temps/24, signe. Un retour à zéro ou une boucle non nulle seule ne remplit pas ce prédicat. Contrôles : même signe sans égalité d’aire, même signe et même durée, durée seule et histogramme. Fixture de carré avec détour, rotation et réflexion.
+
+Bitstamp H1 et 1 826 dates identiques, dernières données t−2d, garde UTC, TRAIN 2013+ ou 2015+ avant 2017, Ridge et TWIN. Si support TRAIN long inférieur à 40 fermetures, publier le diagnostic sans ajustement ; sinon deux replays et IC mensuel. Jamais de réserve.
