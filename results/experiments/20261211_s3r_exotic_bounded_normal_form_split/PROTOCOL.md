@@ -1,0 +1,3 @@
+# H1-1187 · Formes normales ambiguës
+
+Dès qu’un préfixe clos admet plusieurs formes terminales via réductions adjacentes de sommes dans ±1, ±2 (zéro s’efface), après un préfixe réductible sans ambiguïté, fermer le token. Quantification causale des écarts signés avec 24 bougies antérieures et huit lettres. Figer durée, longueur terminale minimale, premier désaccord entre formes terminales extrêmes, écart des longueurs ; le nombre de formes n’est pas utilisé. Témoins : sans le champ de désaccord, longueur minimale, durée, histogramme, première réduction possible, ambiguïté sans le garde et ordre inversé. Même CUT, 43 800 origines, trois fenêtres TRAIN, t−3 h, embargo 20 h. Rejouer avant publication. Aucun choix sur la période 2022–26.
