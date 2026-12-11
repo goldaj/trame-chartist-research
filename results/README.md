@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1253](experiments/20261211_s3r_exotic_quantile_summary_certainty/REPORT.md) : Certitude de signe avec quantiles : 55,727 % contre CUT 55,714 %, écart non établi ; extrêmes seuls 55,728 %.
+
 - [D1-1151](experiments/20261211_s3r_d1_prequential_phrase_transfer/REPORT.md) : Phrase sur bloc distinct à J+1 : 54,232 % contre TWIN 54,521 %, 84 fermetures ; pas de gain.
 
 - [H1-1252](experiments/20261211_s3r_exotic_prequential_phrase_transfer/REPORT.md) : Phrase validée sur bloc distinct : 55,710 % contre CUT 55,714 %, 2 432 fermetures ; pas de gain.
