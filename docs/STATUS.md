@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **479 grammaires distinctes**, **2 309 cycles et audits** (1205 horaires, 1104 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **479 grammaires distinctes**, **2 310 cycles et audits** (1205 horaires, 1105 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : SIGNE OPPOSÉ DE LA MÉMOIRE INTERMÉDIAIRE](../results/experiments/20261211_s3r_d1_discount_reentrant_sign/REPORT.md) : 14 clôtures et au plus 20 TRAIN : pas de fit du bras principal ; TWIN inchangé à 54,521 %.
 - [H+1 : SIGNE OPPOSÉ DE LA MÉMOIRE INTERMÉDIAIRE](../results/experiments/20261211_s3r_exotic_discount_reentrant_sign/REPORT.md) : 55,718 % contre CUT 55,714 % ; 432 clôtures, histogramme et inversion devant.
 - [J+1 : REFLETS À EFFACEMENTS INCOMPATIBLES](../results/experiments/20261211_s3r_d1_paired_reflection_erasure/REPORT.md) : 53,953 % contre TWIN 54,521 % ; 1 000 clôtures. Aucun gain.
 - [H+1 : REFLETS À EFFACEMENTS INCOMPATIBLES](../results/experiments/20261211_s3r_exotic_paired_reflection_erasure/REPORT.md) : 55,702 % contre CUT 55,714 % ; 23 279 clôtures. La durée seule fait mieux.
