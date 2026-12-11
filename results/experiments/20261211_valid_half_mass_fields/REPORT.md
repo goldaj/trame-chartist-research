@@ -1,0 +1,5 @@
+# VALID — deux champs de demi-masse se déduisent du préfixe
+
+Le nombre de demi-masses possibles et le nombre minimal de positions proviennent de l'histogramme du préfixe, pas de l’ordre : mise à jour des coefficients de `∏(1+x^poids)` et calcul du nombre minimal de termes. Les 13 067 clôtures synthétiques vérifient exactement cette équivalence. À inventaire identique, le nombre minimal de fragments varie encore dans 20 inventaires sur 98 ; 331 clôtures synthétiques, 208 horaires et 13 quotidiennes exigent trois fragments à cardinalité minimale. Ce champ-là contient donc une information d’ordre distincte.
+
+Retirer la multiplicité ne change **aucune direction** sur 43 800 origines horaires ni sur 1 826 quotidiennes, dans la correction globale comme dans la route locale. Cette ablation ne démontre pas à elle seule une absence de signal du nombre de fragments. Un histogramme de la fenêtre complète ne remplace pas l’histogramme du préfixe. Double relecture identique ; pas de nouveau fit ni réserve ouverte. [Protocole](PROTOCOL.md) · [Mesures](metrics.json) · [Code](../../../research/trame_parallel/valid_half_mass_fields.py).
