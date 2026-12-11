@@ -1,0 +1,3 @@
+# Première perte de synchronie commune malgré les trois paires
+
+Chaque intervalle porte trois bits de fraîcheur de source (nouveau reçu attesté, non valeur remplie). Après une publication conjointe déjà observée, fermer quand les trois dernières fenêtres contiennent les trois paires mais aucune fenêtre les trois ensemble. Comparer à l'union des sources, à la règle qui accepte la propagation d'un pas, et au témoin de réception non vide dans la dernière fenêtre. Énumérer 8^6 mots, sans cours ni réserve. Le signal de fraîcheur n’est pas le signe d’un prix. Extension priorité token monde : vrais reçus/horloges avec masques par source, aucun remplacement par le seul jour affiché.
