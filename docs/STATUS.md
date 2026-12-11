@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **500 grammaires distinctes**, **2 367 cycles et audits** (1234 horaires, 1133 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **501 grammaires distinctes**, **2 368 cycles et audits** (1235 horaires, 1133 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1235](../results/experiments/20261211_s3r_exotic_strict_edge_crossing/REPORT.md) : Croisement strict avant revisite : 55,694 % contre CUT 55,714 % ; 15 649 fermetures. Témoins simples au même niveau.
 - [D1-1133](../results/experiments/20261211_s3r_d1_fragmented_mass_balance/REPORT.md) : Équilibre fragmenté J+1 : 53,664 % contre 54,521 % TWIN ; 1 492 fermetures, durée seule meilleure.
 - [H1-1234](../results/experiments/20261211_s3r_exotic_fragmented_mass_balance/REPORT.md) : Équilibre fragmenté : 55,667 % contre 55,714 % CUT ; 35 502 fermetures, histogramme seul meilleur.
 - [D1-1132](../results/experiments/20261211_s3r_d1_cubic_order_return/REPORT.md) : Retour cubique J+1 : 1 fermeture sur 1 826 jours ; 1 en TRAIN long, 3 en étendu. Aucun ajustement, TWIN inchangé.
