@@ -1,0 +1,3 @@
+# VALID · Isoler l’amorçage d’un vrai retard du volume
+
+Reprendre uniquement les origines H1-1324 et le parseur figés, aucun fit/no forecast change. Pour chaque 24 paquet de huit minutes, vérifier la disponibilité de deux paquets volume supplémentaires (−2, −1) dans le passé, même cutoff t−3 h. Comparer quatre bras sur leurs mêmes dates : contemporain amorcé zéro, retardé à deux zéros, contemporain renseigné par v0>v−1, retardé vrai renseigné v−1>v−2 puis v0>v−1. Mesurer présence/instant/type de fermeture, suivre les fenêtres exclues et celles à changement d’état. Distinguer changement d’amorçage à retard constant de contraste contemporain/retard réel. Aucun réentraînement, aucun volume/prix par cas et réserve fermée ; deux relectures sous budget.
