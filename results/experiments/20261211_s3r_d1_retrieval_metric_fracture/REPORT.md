@@ -1,0 +1,5 @@
+# D1-1160 · Fracture de rappel ordinal
+
+[Protocole préalable](PROTOCOL.md), [transfert horaire](../20261211_s3r_exotic_retrieval_metric_fracture/REPORT.md), deux relectures aux mesures identiques et précontrôle UTC sur trois dates. Le candidat strict ne ferme que 15 fois en TRAIN long (17 dans l'historique autorisé le plus long) et 15 en MONITOR. Le minimum de 40 n'est pas atteint : **pas d'ajustement du candidat**, aucune décision changée, TWIN **54,521 %** sur 1 826 jours. Le désaccord final sans accord préalable a 31 fermetures MONITOR et ne remplit pas non plus le seuil TRAIN. Le témoin à fenêtre fixe qui utilise les distances partout donne 53,487 %, l'histogramme 53,555 %. Pas de gain établi ou de relâchement des critères. Réserve fermée.
+
+[Code](../../../research/token_grammar/retrieval_metric_fracture_d1_1160.py) · [Mesures](metrics.json).
