@@ -1,0 +1,119 @@
+"""D1-1161: running balance under hypothetical uncertainty intervals."""
+import json,sys
+from hashlib import sha256
+from pathlib import Path
+import numpy as np
+from research.token_grammar import triscope as tr
+from research.token_grammar.wickchoir import read,summary
+from research.token_grammar.minutelength_h1_814 import gather,fit
+PROTOCOL="D1-1161-release-order-running-balance-pre"
+W=6
+C=24
+from functools import lru_cache
+from research.trame_parallel.gram_release_order_running_balance import classify
+
+@lru_cache(None)
+def tables(n):
+    from itertools import product
+    ans=np.zeros(4**n,int)
+    for u in product(range(4),repeat=n):
+        sign=[2*(x//2)-1 for x in u];width=[2*(x%2) for x in u]
+        if sum(sign): continue
+        ans[sum(x<<(2*k) for k,x in enumerate(u))]={"robust":1,"fragile":2,"invalid":3}[classify(sign,width)]
+    return ans
+def cuts(w,mode="fragile"):
+    k,m,g,r=[np.zeros(len(w),int) for _ in range(4)]
+    for n in (4,6):
+        w0=w[:,:n]
+        sig=w0//2;box=w0%2
+        if mode=="reverse":box=box[:,::-1]
+        z=tables(n)[((2*sig+box)<<(2*np.arange(n))).sum(1)]
+        nominal=((2*sig-1).cumsum(1)>=0).all(1)
+        use=z==2
+        if mode=="nominal":use=(z>0)&nominal
+        if mode=="robust":use=z==1
+        if mode=="balance":use=z>0
+        nxt=(k==0)&use
+        k[nxt]=n;m[nxt]=box[nxt].sum(1);g[nxt]=1+nominal[nxt];r[nxt]=sig[nxt,-1]
+    return k,m,g,r
+def check():
+    t=tables(6)
+    assert [(t==x).sum() for x in (1,2,3)]==[128,520,632]
+    assert cuts(np.array([[0,2,2,0,2,0]]),"nominal")[0].item()==0
+def letters(z):
+    m=np.median(np.abs(z[:,:C]),axis=1)[:,None]
+    p=z[:,-W:];strong=np.abs(p)>m
+    return np.where(p>0,2+strong,1-strong).astype(int)
+def disjoint(origins,unit):
+    if len(origins)==0:return 0
+    n=0;last=origins[0]-W*unit
+    for x in origins:
+        if x-last>=W*unit:n+=1;last=x
+    return n
+def make(t,rows,end):
+    days=t[t%tr.DAY==0]; j=np.searchsorted(t,days); g=j[:,None]-np.arange(23,-1,-1)
+    keep=(g[:,0]>=0)&(t[np.maximum(g,0)]==days[:,None]-tr.H1*np.arange(23,-1,-1)).all(1)
+    g=g[keep]; t=days[keep]; rows=np.c_[rows[g[:,0],0],rows[g,1].max(1),rows[g,2].min(1),rows[g[:,-1],3],rows[g,4].sum(1)]
+    grid=end[:,None]-tr.DAY*np.arange(C+W,-1,-1)
+    j=np.minimum(np.searchsorted(t,grid),len(t)-1)
+    o,h,l,c,v=[rows[j,k] for k in range(5)]
+    valid=(t[j]==grid).all(1)&(o>0).all(1)&(l>0).all(1)&(c>0).all(1)&(v>=0).all(1)
+    valid&=np.isfinite(o).all(1)&np.isfinite(h).all(1)&np.isfinite(l).all(1)&np.isfinite(c).all(1)&np.isfinite(v).all(1)
+    o,h,l,c,v=[z[valid] for z in (o,h,l,c,v)]
+    log=np.log(c)
+    span=h-l;u=(h-np.maximum(o,c))-(np.minimum(o,c)-l)
+    diff=np.diff(log,axis=1)
+    wk=np.divide(u,span,out=np.zeros_like(u),where=span>0)
+    a=letters(diff);b=letters(wk[:,1:]);d=letters(wk[:,:-1])
+    v=letters(np.diff(np.log1p(v),axis=1))
+    mark=lambda x,y: 2*(x>=2)+((y==0)|(y==3))
+    u=mark(a,b);k,m,g,r=cuts(u)
+    context=np.c_[np.ones(len(a)),*[np.mean(z==j,1) for z in (a,b) for j in range(4)]]
+    out={};zero=np.zeros(len(k),int)
+    def token(t,p,m,r):return np.c_[t/W,p/W,m/W,r/W]
+    for name,val in dict(front=token(k,m,g,r),masked=token(k,m,zero,r),best_only=token(*cuts(u,"nominal")),middle=token(*cuts(u,"robust")),scalar=token(*cuts(u,"balance")),lag=token(*cuts(mark(a,d))),wick=token(*cuts(mark(a,v))),duration=token(k,zero,zero,zero),histogram=token(zero,zero,zero,zero),reversed=token(*cuts(u,"reverse"))).items():
+        z=np.zeros((len(end),context.shape[1]+4));z[valid]=np.c_[context,val];out[name]=z
+    return out,valid,out["front"][:,-4]>0
+
+def run(out):
+    check()
+    root=Path(".");f=root/"input"
+    assert sha256(tr.files(f,"H1")[0].read_bytes()).hexdigest()==tr.SOURCE
+    dt,base=tr.daily_record(root,38);t,y,p,q=(dt[n] for n in ("t","y","prior","additive"))
+    assert len(t)==1826 and t.max()<tr.END
+    ht,hx=read("H1",f,tr.H1)
+    stamp=lambda x:int(np.datetime64(x,"s").astype(int))
+    ts=ht[(ht>=stamp("2012-01-01"))&(ht%tr.DAY==0)]
+    old,oo=gather(ht,np.log(hx[:,3]),ts,tr.DAY,1); yy=old[:,-1]>old[:,0]
+    ii=np.searchsorted(ts,t)
+    assert np.array_equal(ts[ii],t) and np.array_equal(yy[ii],y)
+    mat,complete,active=make(ht,hx,ts-3*tr.DAY);ok=oo&complete
+    emb=stamp("2017-01-01")-20*tr.DAY;early=(ts<emb)&ok;long=early&(ts>=stamp("2013-01-01"));short=long&(ts>=stamp("2015-01-01"))
+    pred={"base":q.copy()};counts={}
+    m=ok&active;which=m[ii]
+    windows=dict(full=early,ordinary=long,late=short,early_only=early&(ts<stamp("2015-01-01")-20*tr.DAY))
+    for label,train in windows.items():
+        local=train&m
+        counts[label]=int(local.sum())
+        for name in ("best_only","front","duration","histogram"):
+            key=label+"_"+name
+            pred[key]=q.copy()
+            if local.sum()>=40 and which.any():
+                pred[key][which]=np.clip(q[which]+.5*fit(mat[name],yy,local,ii[which]),0,1)
+    pred["cross"]=pred.pop("ordinary_best_only")
+    pack=dict(pooled=summary(t,y,p,pred),counts=counts,monitor_closures=int(which.sum()),implementation_sha256=sha256(Path(__file__).read_bytes()).hexdigest())
+    out.mkdir(parents=True,exist_ok=True)
+    (out/"metrics.json").write_text(json.dumps(pack,indent=2,sort_keys=True)+"\n")
+if __name__=="__main__":
+    run(Path(sys.argv[1]))
+
+
+
+
+
+
+
+
+
+
+
