@@ -1,0 +1,5 @@
+# GRAM · Le bord opposé entre les horloges impose un record
+
+Comme les deux horloges progressent toujours, une sécante de prix de signe contraire au dernier incrément resterait de signe contraire dans les deux horloges. Elle ne pourrait être « plus rapide » d’un côté et « plus lente » de l’autre. Exiger la bascule pour **toutes** les sécantes implique donc que l’avant-dernier point est un **record strict** dans le sens que le dernier paquet continue. Ce n’est pas suffisant : **636** bascules intégrales sur **65 536** préfixes à deux amplitudes, contre **16 128** records prolongés et **4 096** bascules des deux derniers pas. Chaque bascule intégrale vérifie les deux conditions.
+
+À magnitude unique, l’avant-dernier pas doit partager le signe du dernier (condition de record), donc les deux pas sont collinéaires en temps et le bord strict est impossible. Cela explique l’échec du lot jouet initial de D1-1221. Deux relectures identiques, aucun nouveau score directionnel. [Protocole](PROTOCOL.md) · [Code](witness.js) · [Agrégats](metrics.json)
