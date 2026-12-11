@@ -1,0 +1,7 @@
+# GRAM · Contracter les silences inverse les épisodes dominants
+
+Dans un mot de 5–8 lettres ±1/±2, seules les fortes ±2 sont des impulsions. Sur une première horloge, une lettre faible est un silence séparant deux épisodes de même signe ; sur la seconde, elle est ignorée et ces deux épisodes fusionnent. Dans chaque lecture, compter épisodes positifs moins épisodes négatifs. Fermer au premier mot dont les écarts sont non nuls et de signes opposés. Champs : longueur, deux soldes, nombre de fusions. Le découpage utilise seulement les lettres déjà fermées, pas la longueur future d’un silence.
+
+Fixture : −2,+2,−1,+2,−1,+2,−2. Sur l’horloge complète, les fortes positives forment trois épisodes contre deux négatifs ; sur l’horloge contractée, une seule montée contre deux descentes. Les fortes positives restent en revanche majoritaires en nombre de lettres, donc la frontière ne se réduit pas aux effectifs.
+
+Vérification JS indépendante : **144 / 65 536** fermetures (32 à 7, 112 à 8), contre 34 272 si l’on exige seulement un changement de solde, et 16 cas si les effectifs forts sont aussi neutres. La rareté rend probable un manque de support réel, surtout à J+1 ; ne pas relâcher la règle après lecture des scores. Témoins : longueur, histogramme, suppression simple, garde des prises fortes et horloge brute. [Fixture Python](../../../research/trame_parallel/gram_gap_contraction_flip.py). Sans données BTC ni ajustement ni entrée de grammaire testée.
