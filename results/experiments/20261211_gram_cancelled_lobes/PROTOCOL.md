@@ -1,0 +1,3 @@
+# GRAM — Deux lobes opposés à aire totale nulle
+
+Pré-fixture sur toutes les 4^10 marches de dix pas (est/nord/ouest/sud). Ne considérer que le premier retour à l’origine et le refuser s’il arrive avant huit pas. Mesurer l’aire algébrique exacte (double aire) et le premier sous-cycle d’aire non nulle fermé sur une revisite intérieure. Clore si l’aire totale est nulle mais au moins un tel sous-cycle existe. Témoin retour à aire nulle à histogramme strictement identique, invariance après le premier retour, deux relectures synthétiques. Aucun prix ou fit. La somme des aires n’indique pas ici la présence de lobes opposés.
