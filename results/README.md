@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : RÉPARATIONS D’ACCORD](./experiments/20261211_s3r_d1_three_way_delete_repair/REPORT.md) : 59 fermetures inchangées ; 53,088 % contre 53,326 % sans les champs et 54,521 % TWIN.
+
 - [H+1 : RÉPARATIONS D’ACCORD](./experiments/20261211_s3r_exotic_three_way_delete_repair/REPORT.md) : 1 525 fermetures inchangées ; 55,718 % contre 55,716 % sans les champs, gain non établi.
 
 - [J+1 : ACCORDS SANS CONSENSUS](./experiments/20261211_s3r_d1_three_way_delete_disagreement/REPORT.md) : 59 fermetures ; 53,326 %, même score que la durée et sous TWIN.
