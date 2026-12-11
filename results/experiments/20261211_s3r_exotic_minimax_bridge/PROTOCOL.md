@@ -1,0 +1,3 @@
+# H1-1140 — Compromis strict à frontière inchangée
+
+Pré-enregistrement : [fixture](../20261211_gram_minimax_bridge/REPORT.md). Reprendre exactement les frontières H1-1139. Au premier conflit seulement, encoder l’existence d’une troisième coupe dont pic et somme sont tous deux meilleurs que les regrets croisés des deux optima. Le champ binaire remplace uniquement le déplacement, à durée et regrets croisés identiques. Témoins : original, champ masqué, durée, histogrammes, flux retardé, ouverture et CUT. TRAIN jusqu’en 2016, MONITOR 43 800 origines, données t−3 h → cible t+1, 40 motifs minimum, 9 h disjointes, BA/Brier et IC blocs. Symétrie, fixture et deux relectures CPU, réserve fermée. Champ nouveau sans changement de frontière ni nouveau canon.
