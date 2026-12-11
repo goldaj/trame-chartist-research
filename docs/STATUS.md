@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **457 grammaires distinctes**, **2 264 cycles et audits** (1182 horaires, 1082 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **458 grammaires distinctes**, **2 265 cycles et audits** (1183 horaires, 1082 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : TRESSE À PERMUTATION NEUTRE](../results/experiments/20261211_s3r_exotic_pure_braid_residue/REPORT.md) : 440 clôtures ; 55,698 % contre 55,714 % CUT, comme la durée sur la route.
 - [J+1 : AIRE CROISSANTE À BORD FIXE](../results/experiments/20261211_s3r_d1_lattice_hull_infill/REPORT.md) : 368 clôtures ; 54,487 % contre 54,521 % TWIN ; retard nominal à auditer.
 - [H+1 : AIRE CROISSANTE À BORD FIXE](../results/experiments/20261211_s3r_exotic_lattice_hull_infill/REPORT.md) : 8 910 clôtures ; 55,635 % contre 55,714 % CUT, comme la durée seule.
 - [J+1 : DÉSACCORD ENTRE DEUX PARCOURS D’UNE GRILLE](../results/experiments/20261211_s3r_d1_grid_scan_disagreement/REPORT.md) : 238 clôtures ; 54,563 % contre 54,521 % TWIN ; volume nominal à auditer.
