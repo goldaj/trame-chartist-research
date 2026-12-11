@@ -1,0 +1,3 @@
+# WORLD · Qualifier l'archive horaire Binance au vrai cutoff
+
+Lire uniquement les 53 archives Binance BTC/USDT H1 datées août 2017–décembre 2021, SHA256 et champs d’initiative contrôlés. Arrimer aux timestamps de clôture cible CUT mais origine = cible−1 h. Pour l’origine, prendre l’heure Binance précédente dont la clôture plus cinq minutes est < origine, donc clôture attendue origine−1 h ; témoin une heure plus ancien. Vérifier présence des deux barres et calendrier UTC. Rapporter couverture TRAIN novembre 2017–2018 / MONITOR 2019–21 potentielle, trous, quantités et désaccord prix/initiative. Ne pas traiter la clôture à l’origine ou une barre encore ouverte comme disponible ; aucun ajustement ni réserve. Deux relectures.
