@@ -1,0 +1,5 @@
+# Un retour peut être neutre aux deux premiers ordres, sans être neutre au troisième
+
+Fixture exhaustive : **2 136 fermetures sur 1 048 576 mots** (0,204 %), dont 768 à huit lettres et 1 368 à dix. Les deux signes sont exactement équilibrés dans cette fixture. Les fermetures de simples déplacements et les retours avec termes d’ordre deux nuls sont bien plus fréquents (441 200 et 345 496 mots).
+
+Le motif `A+ A+ A+ A− B+ A− B− B− A− B+` a les termes d’ordre un et deux nuls et le terme d’ordre trois **−2**. Regrouper les mêmes lettres en paires inverses annule tout, y compris au troisième ordre. Même alphabet, même histogramme, même durée et mêmes projections basses terminales : c’est l’ordre qui sépare ces cas. Une borne de dix laisse une couverture potentiellement faible à mesurer sans diminuer le seuil après observation. Aucun score BTC.
