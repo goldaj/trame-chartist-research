@@ -1,0 +1,5 @@
+# VALID · redondance au premier écart d’universalité
+
+Le jour où les deux lettres apparaissent pour la première fois, le facteur F et la sous-suite U atteignent ensemble 1 : l’accord préalable est automatique avant tout écart de deux. Une nouvelle lettre peut finir une seule arche, donc U augmente au plus de 1 ; F ne diminue jamais. Le **premier franchissement vaut exactement U−F=2**. À cet instant, F et U sont des champs affines l’un de l’autre, et l’écart est constant. Pas de nouveau témoin indépendant en gardant les deux sur la même porte.
+
+Vérifié sur **10 240 préfixes** : 528 fermetures inchangées si l’on retire la garde, 374 paires (1,3) et 154 paires (2,4). Sur historique, les routes F seul, U seul et complète ont déjà même score à H+1 (55,687 %) et J+1 (54,283 %). Cette identité de scores n’implique pas que tous les autres masques ou les ajustements globaux coïncident ; le raisonnement vaut au premier arrêt. Aucun nouvel ajustement. Deux résultats identiques (`node research/trame_parallel/valid_universal_gap_relation.js`).
