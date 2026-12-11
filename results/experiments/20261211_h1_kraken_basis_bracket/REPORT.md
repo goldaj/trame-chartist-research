@@ -1,0 +1,7 @@
+# Base future–spot Kraken : première heure retrouvée en juillet 2021
+
+Qualification sans cible. Sept semaines fixes, du lundi 14 juin au lundi 2 août 2021 au pas H1, mêmes contrôles et mêmes limites de charge que la [sonde initiale](../20261211_h1_kraken_basis_coverage/PROTOCOL.md). Les semaines des 14, 21 et 28 juin sont vides ; celle du 5 juillet a **104/168 heures**, première étiquette le **7 juillet à 16 h UTC**. Les trois semaines des 12, 19 et 26 juillet ont chacune 168/168. Total **608 heures supplémentaires** en juillet hors bornes finales, **824 heures** au total sur les fenêtres vérifiées de juillet, août et novembre.
+
+C'est le début observé de la couverture entre juin et août, non une date de lancement ou de première disponibilité. Le champ horaire n'est utilisable qu'après clôture du compartiment, avec marge et témoin retardé ([horloge](../20261211_d1_kraken_basis_clock/REPORT.md)). Ces lots ne justifient pas un apprentissage historique multi-années ; la prochaine étape est un inventaire compact août–décembre et un pilote chronologique explicitement court si la série est assez continue. Pas de score ni de réserve ouverte.
+
+Relance `python check.py`, [API officielle Kraken](https://docs.kraken.com/api-reference/analytics/market-analytics). SHA-256 de la semaine partielle : `7366f0e35d88845f96329c33c8699a376bbf408f35f9da0bd8525e8e7b9d40ff`. Aucun prix ou résultat par cas publié.
