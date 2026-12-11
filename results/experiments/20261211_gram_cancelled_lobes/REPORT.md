@@ -1,0 +1,3 @@
+# GRAM — Deux lobes opposés à aire totale nulle
+
+Deux relectures identiques. Parmi 1 048 576 marches, 14 488 reviennent pour la première fois au bout de 8 ou 10 pas avec aire totale nulle ; **1 664** d’entre elles possèdent un sous-cycle intérieur d’aire non nulle (11,5 % des retours neutres, 0,159 % de toutes les marches). Aucun changement après troncature du futur. `0001133222` et `0001232321` ont même longueur, inventaire de directions et aire totale. Seul le second ferme un lobe intérieur (double aire +2 après quatre pas), annulé par le reste du circuit. La frontière ne se réduit pas aux marges. Étant rare, ne pas forcer un apprentissage faute de support ; comparer à aire nulle et durée en priorité. Aucun prix ou fit.
