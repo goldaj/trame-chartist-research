@@ -1,0 +1,3 @@
+# Première coupure dans l’ensemble des découpages efficaces
+
+Pour chaque préfixe, considérer toutes ses coupures intérieures. Minimiser simultanément le déséquilibre de rendement net et le déséquilibre d’effort absolu entre parties gauche et droite. Garder les coupures non dominées, y compris les égalités. Fermer au premier préfixe 5–8 où deux coupures efficaces encerclent une coupure inefficace, après une frontière contiguë. Témoins : sans garde, minima indépendants désaccordés, plusieurs coupures quelconques, somme à poids égaux pour diagnostiquer la projection. Énumérer 4^8 mots, sans cours ni réserve.
