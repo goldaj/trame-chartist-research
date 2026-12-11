@@ -1,0 +1,3 @@
+# WORLD — Adjudications 2/7/10 ans, corpus 2015–16
+
+Pré-enregistrement : étendre [AUCTIONLADDER](../20261208_s3r_d1_auctionladder/REPORT.md), sans répéter ses données 2017–21. Requête bornée au [jeu officiel d’adjudications](https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/), notes nominales 2015–16, maturités initiales 2,7,10 ans. Vérifier la clé CUSIP-date, terme effectif, réouvertures, noms de résultats compétitifs XML et le ratio 2,72 du [communiqué du 13 mai 2015](https://www.treasurydirect.gov/instit/annceresult/press/preanre/2015/R_20150513_1.pdf). Un premier ancrage ne vérifie pas toutes les lignes ni l’heure ; aucune prévision, pas de BTC ni de données après 2021. Deux relectures CPU avec empreinte.
