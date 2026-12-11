@@ -1,0 +1,7 @@
+# GRAM · Alias de moments, histogrammes distincts
+
+Un alphabet ordinal 0,1,2,3. Deux moitiés de taille égale peuvent partager leur somme et leur somme des carrés, sans porter les mêmes effectifs. Exemple : 0,2,2,2 face à 1,1,1,3 ; les deux sommes valent 6, les deux sommes des carrés 12, mais les sommes des cubes diffèrent. On coupe au premier préfixe de longueur 8 ou 10 avec même somme, écart des sommes des carrés d'au plus 2 et moment cubique non nul. Les moments portent ici sur les lettres ordinales, pas sur les unités de prix. Aucun futur observé.
+
+Énumération : 1 048 576 séquences synthétiques. La règle élargie ferme 44 288 fois à 8, puis 39 352 à 10 parmi les non closes ; la version exacte seule reste rare (512 et 1 200 fenêtres compatibles respectivement, chevauchement non retranché). Pour les deux versions élargies, deux conditions réellement distinctes à contrôler : égalité de la somme seule et désaccord cubique à durée fixée. Témoins histogramme marginal, ponctuation à durée identique, version à moments seulement (masque sans leur signe cubique), ordre interne inversé des deux moitiés comme **identité attendue** et mélange qui modifie l'affectation aux moitiés comme témoin destructeur. Si l'égalité stricte n'a pas assez d'occurrences TRAIN, pas de fit strict. Ni test marché ni gain direction à cette étape.
+
+[Code](../../../research/trame_parallel/gram_alias_moments_histogram.py) · [Comptes](metrics.json).
