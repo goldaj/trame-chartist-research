@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : PHASE DES QUADRUPLETS](./experiments/20261211_s3r_exotic_reversal_flux_phasing/REPORT.md) : 2 398 fermetures inchangées ; 55,634 % contre 55,632 % sans les champs.
+
 - [J+1 : FLUX DE QUADRUPLETS](./experiments/20261211_s3r_d1_reversal_flux_fourgram/REPORT.md) : 83 fermetures ; 53,766 % contre 54,376 % pour le retour simple et 54,521 % TWIN.
 
 - [H+1 : FLUX DE QUADRUPLETS](./experiments/20261211_s3r_exotic_reversal_flux_fourgram/REPORT.md) : 2 398 fermetures ; 55,632 % contre 55,714 % CUT et sous le simple retour.
