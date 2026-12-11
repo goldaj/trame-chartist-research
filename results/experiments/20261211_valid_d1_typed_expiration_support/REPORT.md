@@ -1,0 +1,5 @@
+# VALID · Expiration typée : 37 fenêtres, sept dates d’événement
+
+À huit rendements, le token BTC–ETH ferme sur **37/203 origines TRAIN**, mais sur seulement **7 dates d’expiration distinctes** (quatre d’un signe, trois de l’autre). Sur MONITOR : **41 fenêtres**, **11 dates**. Avec douze rendements, 61 fenêtres TRAIN deviennent seulement huit dates. Le témoin ETH retardé d’un jour donne également sept dates TRAIN à huit rendements ; il n’émet pas sur les mêmes origines. Dupliquer BTC produit **zéro** divergence. Effacer l’identité ne change jamais le total signé à l’expiration observée.
+
+Le minimum préenregistré de 40 dates distinctes n’est pas atteint. Pas de branche entraînée, pas de test de direction ; pas de réserve. Retenir la distinction entre **fenêtre positive** et **nouvel événement** avant de transposer à H+1. Deux relectures via `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/trame_parallel/valid_d1_typed_expiration_support.py`. [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
