@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1149](experiments/20261211_s3r_d1_phase_consensus_hidden_area_h1/REPORT.md) : Aire robuste H1 → J1 : 53,639 % contre TWIN 54,521 %, 95 fermetures unanimes sur 492 au centre ; pas de gain.
+
 - [H1-1250](experiments/20261211_s3r_exotic_phase_consensus_hidden_area_m1/REPORT.md) : Aire M1 robuste à trois découpages : 55,656 % contre CUT 55,714 %, 3 091 fermetures ; pas de gain.
 
 - [D1-1148](experiments/20261211_s3r_d1_hidden_within_block_area_h1/REPORT.md) : Aire masquée H1 → J1 : 53,783 % contre TWIN 54,521 %, 492 fermetures, pas de gain.
