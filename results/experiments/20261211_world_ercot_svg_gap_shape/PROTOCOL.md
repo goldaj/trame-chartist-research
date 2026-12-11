@@ -1,0 +1,1 @@
+Examiner uniquement le SVG EIA d’époque déjà épinglé, légendes par couleurs et étalonnage vertical par graduations. Mesurer l’ordre de grandeur des écarts maximum après interpolation du tracé au même x. Aucun millésime horaire déduit, aucune série de marché ni fit.
