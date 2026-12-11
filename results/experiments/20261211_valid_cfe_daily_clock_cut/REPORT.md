@@ -1,0 +1,5 @@
+# VALID · Deux calendriers CFE de même taille couvrent des jours différents
+
+Sur **53 avis**, « lendemain à minuit UTC » correspond à **5 ou 6 heures avant** la fin du jour américain : 28 fois 5 h, 25 fois 6 h. Sur une grille de décision à minuit UTC, la première origine admissible est donc **un cran quotidien plus tard pour les 53 avis** dans le scénario de disponibilité après la fin du jour Chicago.
+
+La fenêtre **24 h** donne bien **53 jours couverts dans les deux cas**, mais seulement **5 jours communs** ; 48 sortent et 48 entrent. Avec 72 h, **140 jours** dans chaque cas : 112 communs, 28 échanges de part et d’autre. Un même dénominateur ne prouve donc pas une même fenêtre de prévision. D1-1237 utilisait la garde Chicago correcte ; ce contrôle ne modifie aucun résultat. [Calendrier officiel](https://www.cboe.com/us/futures/market_statistics/historical_data/margin_archive/) · [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/valid_cfe_daily_clock_cut.mjs) · [Métriques](metrics.json).
