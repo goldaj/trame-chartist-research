@@ -1,0 +1,3 @@
+# GRAM · Deux boucles de même aire demandent-elles dix pas ?
+
+Pour le carré cardinal D1-1224, chaque boucle fermée non nulle a une longueur paire ≥4. Avec deux longueurs différentes, le premier candidat ne peut fermer avant 10 pas. Examiner exhaustivement les 4^10 mots de longueur 10 et identifier un exemple minimal. Sur chaque clôture de dix pas, vérifier que les deux boucles ont durées 4/6, que l’aire de la plus courte vaut une case, et que la réflexion du carré échange les signes. Comparer à l’ablation qui permet deux longueurs égales (minimum 8), au calcul par prolongation et à la rotation du carré. Aucun fit ni marché.
