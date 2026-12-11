@@ -1,4 +1,4 @@
-# Registre · 498 grammaires distinctes vérifiées au sens retenu
+# Registre · 499 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -623,3 +623,5 @@ Retour de faisabilité de contraintes de différence dans un cycle de phases ; l
 - [H1-1228](../../results/experiments/20261211_s3r_exotic_transport_between_nonmixture/REPORT.md) Intermédiaire au sens de la somme des distances de transport sur les cumuls, sans poids unique de mélange des deux ancres.
 
 - [H1-1230](../../results/experiments/20261211_s3r_exotic_unique_excursion_rephase/REPORT.md) Excursion équilibrée dont une rotation non initiale unique permet un cumul non négatif, après maintien d’un cumul positif préalable.
+
+- [H1-1231](../../results/experiments/20261211_s3r_exotic_augmenting_chain_avalanche/REPORT.md) **CHAÎNE DE RÉAFFECTATION** : une réponse ordinale augmente le maximum d’appariement seulement en déplaçant deux anciens liens déjà figés ; distinct du couplage prix–volume et de la cardinalité seule.
