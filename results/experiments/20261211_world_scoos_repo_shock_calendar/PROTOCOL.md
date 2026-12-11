@@ -1,0 +1,1 @@
+Étude calendrier sur SCOOS septembre 2019 et choc repo : dates d’enquête, événement et publication, questionnaire 8/9. Une date seule ne suffit pas pour l’heure locale de publication. Aucun score BTC ni utilisation contemporaine d’analyses rétrospectives.
