@@ -1,0 +1,5 @@
+# D1-1091 · Automate certain en lecture directe seulement
+
+Port exact de H1-1191 en jours UTC. 455 clôtures sur 1 826 jours ; 348 actives en TRAIN principal. **53,716 % contre 54,521 % pour TWIN**, soit −0,805 point (IC apparié [−2,154 ; +0,423]). TRAIN court 54,368 %, 2012 inclus 53,665 %. Le témoin sans exigence d’orientation fait 53,987 %, durée 53,419 %. La correction limitée aux clôtures monte à 54,775 % sur le support complet (39 décisions modifiées) ; c’est un bras exploratoire, pas un remplacement de TWIN. La différence locale doit être comparée aux autres routes sur les mêmes dates avant rétention.
+
+Deux exécutions identiques, sentinelles UTC réussies. Code `research/token_grammar/automaton_reset_orientation_d1_1091.py` ; t−2j et embargo 20j ; réserve fermée, pas de prévision par cas publiée.
