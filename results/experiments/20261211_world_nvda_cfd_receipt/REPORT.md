@@ -1,0 +1,7 @@
+# WORLD · NVDA CFD : collecte du passage du split non qualifiée
+
+Deux fichiers minute BID visés, 19 et 20 juillet 2021 uniquement, plus le fichier H1 du même mois comme contrôle de disponibilité. Le [flux Dukascopy](https://datafeed.dukascopy.com/datafeed/NVDAUSUSD/2021/06/19/BID_candles_min_1.bi5) a renvoyé HTTP 503. Le [second hôte officiel](https://www.dukascopy.com/datafeed/NVDAUSUSD/2021/06/19/BID_candles_min_1.bi5) a donné un en-tête binaire compatible pour le 19 lors d'une sonde, mais la lecture complète n'a pas fourni deux fichiers avec URL finale vérifiée. Le 20 et le contrôle H1 ont aussi expiré lors de la sonde. Aucun calcul de prix ni comparaison de rendement publiés.
+
+Les [règles officielles CFD](https://www.dukascopy.com/europe/french/cfd/cfd-corporate-actions/) décrivent bien un ajustement des positions au split, **pas** le traitement rétroactif des bougies de l'archive. Elles ne suffisent donc pas à choisir entre une correction par 4 et aucune correction. Ne mélanger ni CFD et action, ni prix corrigés et bruts ; laisser le [contrat précédent](../20261211_world_nvda_split_clock/REPORT.md) inchangé. Prochain pas : récupérer les deux empreintes et données auprès d'un seul fournisseur vérifié, ou utiliser un aperçu action explicitement identifié comme tel. Aucun score, aucune donnée réservée.
+
+[Sonde/décodeur](probe.py), qui échoue volontairement si l'URL finale n'est pas celle autorisée.
