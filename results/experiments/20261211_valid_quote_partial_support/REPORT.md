@@ -1,0 +1,5 @@
+# VALID · Quand le temps manquant peut inverser le signe du carnet
+
+Si le déséquilibre est **+0,10** sur le temps observé, il faut couvrir **plus de 90,91 %** de la fenêtre pour que les instants absents ne puissent pas rendre sa moyenne négative. À **+0,20**, il faut plus de **83,33 %**. Les bornes sont exactes et atteintes sur le banc de **16 384 fenêtres**. Parmi celles où la moyenne observée n’est pas nulle, seules **5 098 sur 12 952** ont un signe robuste au temps absent. Ce taux est synthétique, pas une mesure Bitstamp.
+
+La garde qui vérifie l’ordre du **fichier entier** peut rejeter une origine au vu d’une anomalie future. Garder cette garde comme diagnostic d’archive ; au rejeu décisionnel, transmettre un préfixe de réception attesté, ne pas fabriquer de préfixe par tri rétroactif, et traiter l’anomalie à partir du moment où elle devient visible. Le prochain pilote doit comparer les bras sur le même support et conserver CUT pour les origines non qualifiées. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/valid_quote_partial_support.mjs) · [Métriques](metrics.json).
