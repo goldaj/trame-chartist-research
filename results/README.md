@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : ORDRE DES TRIS PAR VOIX ET PAR TEMPS](experiments/20261211_s3r_exotic_row_column_sort_split/REPORT.md) : 27 734 clôtures ; 55,718 % contre 55,714 %, inférieur à durée et histogramme.
+
 - [J+1 : PARENTHÈSE QUI EFFACE LE SIGNE](experiments/20261211_s3r_d1_saturated_bracketing_neutral/REPORT.md) : 178 clôtures ; 53,851 % contre 54,521 % TWIN, route sous son histogramme.
 
 - [H+1 : PARENTHÈSE QUI EFFACE LE SIGNE](experiments/20261211_s3r_exotic_saturated_bracketing_neutral/REPORT.md) : 4 048 clôtures ; 55,716 % contre 55,714 %, écart non établi ; témoin simple devant en brut.
