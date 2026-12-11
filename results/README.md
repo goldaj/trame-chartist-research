@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : RANG ABSENT](./experiments/20261211_s3r_exotic_calibration_missing_rank/REPORT.md) : 5 741 clôtures inchangées ; 55,701 %, pas de gain sur la durée seule.
+
 - [H+1 : ÉCART DE CADENCE STRICT](./experiments/20261210_s3r_exotic_rotation_positive_gap/REPORT.md) : 149 clôtures ; 55,702 % contre 55,714 % CUT.
 
 - [H+1 : HORLOGES INCOMPATIBLES](./experiments/20261210_s3r_exotic_rotation_rate_conflict/REPORT.md) : 869 clôtures ; 55,702 % contre 55,714 % CUT.
