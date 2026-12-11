@@ -1,0 +1,3 @@
+# Protocole H+1 — plafond conditionnel, pas un modèle
+
+Une phrase GRAM_ASYNC publiée exactement à une origine peut, en théorie, réparer toute erreur CUT sur cette heure (et CUT demeure inchangé ailleurs). Calculer la précision équilibrée de cet oracle sur 43 800 origines H+1 avec référence CUT épinglée, avant réserve. Sensibilité préspécifiée sur 6 heures après émission (incluant l'origine d'émission), fenêtre déjà employée dans le pilote GBTC relatif. Comparer à l'objectif 60 %. Ne réentraîner ni sélectionner, ne publier aucun cas individuel. Le plafond strict ne s'applique pas à un signal diffusé toute la journée ; le plafond large ne prouve en rien qu'une correction réelle est accessible.
