@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1297](experiments/20261211_s3r_exotic_paired_block_vote_phase/REPORT.md) : Vote selon deux phases : 55,717 % contre CUT 55,714 %, décisions identiques à la durée seule.
+
 - [D1-1195](experiments/20261211_s3r_d1_switch_revisit_escape/REPORT.md) : Alternance revisite/échappée : 53,555 % contre TWIN 54,521 %, devant les deux règles fixes mais sans gain global.
 
 - [H1-1296](experiments/20261211_s3r_exotic_switch_revisit_escape/REPORT.md) : Alternance revisite/échappée : 55,598 % contre CUT 55,714 %, sous la règle d’échappée fixe.
