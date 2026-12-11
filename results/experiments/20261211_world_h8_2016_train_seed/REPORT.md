@@ -1,0 +1,5 @@
+# WORLD · H.8 : comparabilité et premiers millésimes avant 2017
+
+Les éditions [2 décembre](https://www.federalreserve.gov/releases/h8/20161202/), [9 décembre](https://www.federalreserve.gov/releases/h8/20161209/) et [16 décembre 2016](https://www.federalreserve.gov/releases/h8/20161216/) donnent six semaines distinctes et six couples de révision. La ligne des **dépôts est 38 en 2016** contre 34 au printemps 2020. La bonne clé est le libellé et le contexte « toutes banques, milliards, désaisonnalisé », pas le numéro de ligne. Les prêts restent ligne 9. On conserve les éditions distinctes, sans faire d’une valeur révisée une donnée publiée plus tôt.
+
+Les deux nouveaux mouvements mesurés dans un millésime unique sont positifs (+0,075 et +0,088 point), contrairement aux neuf transitions du panel de mai–juillet 2020. La révision précédente change de signe (+0,0176, puis −0,0005 point). Cette diversité démontre que le signe n’est pas constant d’un régime à l’autre, pas qu’il aide à prévoir le BTC. Trois éditions en 2016 restent insuffisantes pour calibrer un modèle. Rejeu `node check.js`, pas d’ajustement.
