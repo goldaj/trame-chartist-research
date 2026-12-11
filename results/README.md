@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1123](experiments/20261211_s3r_d1_tail_volatility_gate_control/REPORT.md) : Masques comparés à fréquence TRAIN identique : croisement 55,122 %, meilleure dispersion 54,707 %, TWIN 54,521 %. Avantage exploratoire.
+
 - [H1-1224](experiments/20261211_s3r_exotic_tail_volatility_gate_control/REPORT.md) : Masques comparés à fréquence TRAIN identique : croisement 55,707 % contre CUT 55,714 %, volatilité basse 55,706 %. Aucun gain.
 
 - [D1-1122](experiments/20261211_s3r_d1_euler_bag_ambiguity/REPORT.md) : Ambiguïté de reconstruction : 53,970 % contre TWIN 54,521 %, 258 fermetures. Local brut 54,699 %.
