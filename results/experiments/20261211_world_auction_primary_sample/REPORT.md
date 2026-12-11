@@ -1,0 +1,5 @@
+# WORLD — Trois résultats d’adjudication vérifiés dans les communiqués
+
+Les trois [communiqués TreasuryDirect](https://www.treasurydirect.gov/instit/annceresult/press/preanre/2015/R_20150128_2.pdf) (2 ans 28 janvier 2015, [7 ans 29 janvier](https://www.treasurydirect.gov/instit/annceresult/press/preanre/2015/R_20150129_2.pdf), [10 ans réouvert 13 janvier](https://www.treasurydirect.gov/instit/annceresult/press/preanre/2015/R_20150113_2.pdf)) confirment chacun le CUSIP et le ratio de l’API (3,74 / 2,50 / 2,61). Les trois chemins XML de même nom n’ont donné aucun format XML exploitable dans ce cycle ; ne pas en déduire que les fichiers n’existent pas ailleurs. Le premier téléchargement PDF du deux ans a été transitoirement indisponible, puis deux relectures concordent. Les empreintes et liens sont dans `metrics.json`.
+
+La date est étayée sur ces trois cas, pas l’heure. Les échantillons ne valident pas encore les 91 lignes ni le délai après clôture ; aucun prix ou fit. Le prochain contrôle peut confronter des cellules 2016 et 2017 pour tester la continuité de la clé d’appariement sans lire la réserve.
