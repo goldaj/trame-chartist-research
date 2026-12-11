@@ -1,0 +1,2 @@
+const out=Object.fromEntries([["march","2020-02-25","2020-03-26",2,2,2,0],["june","2020-05-18","2020-06-18",1,16,3,7]].map(([k,end,release,up,down,ru,rd])=>[k,{ageDays:(Date.parse(release)-Date.parse(end))/86400000,net:(up-down)*100/23,gross:(up+down)*100/23,room:(ru-rd)*100/23}]));
+console.log(JSON.stringify(out,null,2));
