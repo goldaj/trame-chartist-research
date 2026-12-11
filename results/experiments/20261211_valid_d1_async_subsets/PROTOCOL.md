@@ -1,0 +1,3 @@
+# Audit VALID — attribution par durée, aucun nouvel ajustement
+
+Rejouer les prévisions gelées du pilote J+1 (249 origines MONITOR 2021 ; mêmes sources, cellules et décisions). Répartir les corrections/erreurs du candidat excursion entre parcours de 1–2 et de ≥3 jours, puis compter leur contribution exacte à la différence de précision équilibrée totale en fixant le poids de chaque classe sur l'ensemble MONITOR. Pas d'optimisation ou de nouvelle piste sur ces sous-groupes. Si la baisse n'est pas uniquement imputable à une durée, ne pas proposer un filtrage par durée à partir de ces observations. Audit descriptif, aucun nouveau score modèle ni données par cas.
