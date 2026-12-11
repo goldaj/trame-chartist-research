@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : SATURATION DE DEUX LIGNES CROISSANTES](experiments/20261211_s3r_d1_two_chain_saturation/REPORT.md) : 304 clôtures, 54,173 % contre 54,521 % TWIN ; histogramme devant la route locale.
+
 - [H+1 : SATURATION DE DEUX LIGNES CROISSANTES](experiments/20261211_s3r_exotic_two_chain_saturation/REPORT.md) : 6 574 clôtures ; 55,725 %, +0,011 point brut, sous durée et première ligne.
 
 - [J+1 : ANNULATION D’AIRE ET RESTE SPATIAL](experiments/20261211_s3r_d1_cancelled_winding_moment/REPORT.md) : 0 clôture, même sans les moments ; aucun ajustement.
