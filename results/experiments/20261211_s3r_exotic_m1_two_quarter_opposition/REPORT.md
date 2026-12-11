@@ -1,0 +1,5 @@
+# H1-1304 · Frontière de deux quarts d’heure prix–volume en opposition
+
+Le candidat principal et CUT arrondissent tous deux à **55,714 %** sur **43 800 origines**. Différence **+0,000087 point**, IC95 % par mois **[−0,103 ; +0,105]**. 740 décisions divergent (1,69 %) et 15 154 origines ont une paire de quarts en opposition ; l’effet sur le score reste nul. Durée seule **55,649 %**, histogramme **55,711 %**, témoin de volume retardé **55,662 %**. TRAIN court **55,768 %**, bras secondaire, sans choix après coup. Brier du candidat 0,245594 vs 0,245642 ; pas de gain directionnel établi.
+
+La frontière synthétique est contrainte à la deuxième opposition consécutive ; le décalage d’un quart la repousse, et modifier les quarts futurs ne la déplace pas. Une clôture est lue à t−3 h ou avant. Le volume est signé par la variation du prix, il ne représente pas les achats agressifs observés. Réserve fermée ; deux sorties identiques via `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/token_grammar/m1_two_quarter_opposition_h1_1304.py SORTIE`. [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
