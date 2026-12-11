@@ -1,0 +1,3 @@
+# D1-1210 · Ordres simultanés compatibles à J+1
+
+Porter la règle H1-1311 sur douze tranches de 6 h (72 rendements/volumes fermés avec ancrage t−2d). Seuils et grammaire inchangés. Témoins histogramme, durée à frontière exacte et recalcul qui écarte les simultanéités dans le même parseur. Référence TWIN sur 1 826 jours ; Ridge sur 2013–16 (primaire) ou 2015–16 (auxiliaire), embargo 20 jours. Précontrôle UTC, égalité d’énumération JS, deux exécutions. Réserve fermée.
