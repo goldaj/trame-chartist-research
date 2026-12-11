@@ -1,0 +1,3 @@
+# GRAM — Une distance déplacée d’un cran
+
+Essai de couverture de la famille des distances de pics ambiguës. Sur mots binaires ancrés aux extrémités, tailles 8 à 10 et au moins quatre pics, deux formes non miroirs se confondent si l’on autorise exactement un déplacement d’une paire d’un décalage d vers d+1, sans modifier aucun autre compte. Première fermeture compatible. Énumérer les signatures plantées, paires distinctes, nombre de frontières de fusion candidates par forme, et fréquence de première fermeture. Pas de score de marché ; prévoir témoin à durée et nombre de pics constants, et seuil TRAIN actif.
