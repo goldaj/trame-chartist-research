@@ -1,0 +1,5 @@
+# WORLD · Stress financier : les valeurs au jour d’origine ne sont pas encore récupérées
+
+[Qualification précédente](../20261211_world_stlfsi_v2_first_clock/REPORT.md). Deux demandes bornées au 6–20 mars 2020 sur la route graphique CSV [ALFRED](https://alfred.stlouisfed.org/help/downloaddata) : STLFSI au vintage 19 mars (expiration de lecture), puis STLFSI2 au vintage 26 mars (processus arrêté à 13 s). Aucune réponse CSV exploitable, aucune supposition sur le format exact du paramètre ou de l'en-tête. Le [premier vintage affiché](https://alfred.stlouisfed.org/series?seid=STLFSI2) établit toujours la date mais pas une table vérifiée. Le billet de lancement confirme un ordre de grandeur, pas l'intégralité des valeurs par semaine et vintage.
+
+Ne pas remplacer par la série révisée dans FRED ni importer un export complet qui mélangerait la réserve. Préserver la règle v1/v2 ; chercher un export explicitement versionné par un autre canal primaire si nécessaire. [Code de sonde](../../../research/trame_parallel/world_stlfsi_v2_first_values.py). Aucun alignement directionnel BTC.
