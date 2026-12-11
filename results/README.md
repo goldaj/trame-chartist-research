@@ -1,5 +1,7 @@
 # Analyses et preuves expérimentales
 
+- [H1-1334](../results/experiments/20261211_s3r_h1_dual_barrier_race/REPORT.md) : Deux retours de barrière 55,592 %, inférieur à CUT 55,714 %.
+
 - [D1-1233](../results/experiments/20261211_s3r_d1_calibration_disagreement_vote/REPORT.md) : Le désaccord prédit hors plis n’admet aucune correction ; TWIN 54,521 % conservé.
 
 - [H1-1333](../results/experiments/20261211_s3r_h1_cancellable_flow_confirm/REPORT.md) : Le désaccord confirmé 53,683 % contre 54,686 % pour l’histogramme et 55,252 % pour CUT.
