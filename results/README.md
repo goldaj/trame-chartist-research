@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1143](experiments/20261211_s3r_d1_paired_lag_sign_bounds/REPORT.md) : Bornes couplées J+1 : 54,012 % contre TWIN 54,521 %, 220 fermetures ; aucune amélioration.
+
 - [H1-1244](experiments/20261211_s3r_exotic_paired_lag_sign_bounds/REPORT.md) : Bornes couplées de concordance : 55,665 % contre CUT 55,714 %, 5 216 fermetures. Pas de gain.
 
 - [D1-1142](experiments/20261211_s3r_d1_suffix_branch_birth/REPORT.md) : Branchement de suffixe J+1 : 53,665 % contre TWIN 54,521 %, 159 fermetures ; non-chevauchement à 53,165 %.
