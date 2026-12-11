@@ -1,0 +1,3 @@
+# GRAM · La meilleure file revient-elle à sa taille au même prix ?
+
+Banc de 6^6 séquences synthétiques formées de deux niveaux de meilleur prix et tailles 1, 2, 4. Armer après une baisse d’au moins moitié au **même prix observé** ; clôturer si la taille d’origine revient au même prix, censurer dès un changement de meilleur prix. Ni exécution ni annulation n’est identifiée par la seule donnée. Témoin : même multiensemble des couples prix/taille et même nombre de changements de prix ; témoin naïf sans obligation de stabilité du prix. Vérifier causalité des événements, conservation de l’ordre des préfixes et unité de taille multipliée par dix. Aucun prix de marché, fit ni grammaire comptée.
