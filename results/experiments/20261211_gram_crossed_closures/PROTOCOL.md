@@ -1,0 +1,3 @@
+# GRAM · Clôtures croisées entre types de mouvements
+
+Interpréter signe positif comme ouverture, signe négatif comme fermeture, amplitude faible/forte comme type. Les deux compteurs par type ne peuvent jamais passer sous zéro. Le parseur commun par pile exige de fermer le dernier type ouvert. Après retour à zéro des deux compteurs sans incident de pile, fermer au premier retour à zéro des deux compteurs après incident de pile. Abandonner un préfixe qui vide un compteur avant son ouverture. Témoins : sans garde, premier retour quelconque à zéro, et ordre inverse avec inversion des signes pour ne pas rendre toute ouverture impossible. Énumérer tous les mots de huit lettres. Pas de marché.
