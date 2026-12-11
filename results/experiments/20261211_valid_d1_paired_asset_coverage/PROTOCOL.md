@@ -1,0 +1,3 @@
+# VALID · Contrôle de présence BTC/ETH avant ajustement
+
+Figer BTC/USD et ETH/USD spot natifs Bitfinex aux SHA des routes qualifiées. Grille UTC exacte de 32 clôtures par paire à t−3 jours, et témoin ETH à t−4 jours. Même grille d’origines et étiquette Bitstamp que TWIN, pas de fit. Rapporter séparément grille, présence et fermetures, TRAIN 2013–16 (embargo 20 jours) et MONITOR 2020–21. Rejouer deux fois, réserve fermée.
