@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1281](experiments/20261211_s3r_exotic_isotone_fusion_break/REPORT.md) : Fusion isotone : 55,722 % contre CUT 55,714 %, au même score que la durée.
+
 - [D1-1179](experiments/20261211_s3r_d1_modular_forbidden_letter/REPORT.md) : Lettre interdite : 53,656 % contre TWIN 54,521 %, au même score que sans marge ni dernier chiffre.
 
 - [H1-1280](experiments/20261211_s3r_exotic_modular_forbidden_letter/REPORT.md) : Lettre interdite : 55,691 % contre CUT 55,714 %, garder 4/5 ne change pas le score.
