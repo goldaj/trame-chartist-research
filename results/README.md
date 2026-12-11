@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : DEUX PERTES DE RECONSTRUCTION](experiments/20261211_s3r_d1_norm_split_conflict/REPORT.md) : 267 clôtures ; 53,817 %, même score sans écart signé et sous TWIN.
+
 - [H+1 : DEUX PERTES DE RECONSTRUCTION](experiments/20261211_s3r_exotic_norm_split_conflict/REPORT.md) : 6 547 clôtures ; 55,728 %, aucune amélioration établissable contre CUT ou l’histogramme.
 
 - [J+1 : EXCURSIONS À TRIGRAMMES CONSERVÉS](experiments/20261211_s3r_d1_trigram_loop_swap/REPORT.md) : Aucune clôture sur les corps, même avec 2012 ; aucun ajustement de cette frontière.
