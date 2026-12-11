@@ -1,0 +1,3 @@
+# Horloge LMCI · 29 éditions d’époque (2014–16)
+
+Deux replays identiques. Date de première disponibilité conservatrice = minuit central suivant le jour d’édition documenté. La fin du mois observé précède cette disponibilité de 149 à 677 h. Avancer les publications à la fin du mois donnerait une édition trop récente dans 8147 heures et 362 minuits sur 21960 et 915. Sous l’horloge conservatrice : 20539 heures et 855 minuits couverts, mais seulement 29 éditions. Signe du niveau inversé lors des éditions 2016-01-13, 2016-03-18, 2016-05-11 ; 0 inversion du momentum. Une date connue ne suffit pas à prouver l’heure de diffusion. Aucun cours ni fit.
