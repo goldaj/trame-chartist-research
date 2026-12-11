@@ -1,0 +1,5 @@
+# H1-1328 · Bougies plus fraîches, pas de gain après remise à l’heure
+
+Sur les mêmes **43 800 origines** et le même décodeur, les 180 minutes de prix se terminant **cinq minutes avant l’origine** donnent **55,362 %**, contre **55,649 %** trois heures avant l’origine et **55,714 % CUT**. Delta primaire contre CUT **−0,352 point**, IC95 % mensuel **[−0,579 ; −0,119]**. 2 415 décisions changent. La fraîcheur déplace réellement les prévisions, mais ne rend pas ce signal prix plus utile.
+
+[Le premier calcul a été écarté pour fuite d’horloge](CLOCK_CORRECTION.md) : le t des archives indexait la clôture cible, pas l’origine. Le rejeu vérifie la fenêtre [origine, clôture cible] pour chaque label et impose l’absence de minutes de cette fenêtre dans les entrées. Deux sorties admissibles identiques, réserve fermée et aucune promotion. Prochaine séparation : ajouter un flux initiateur à un témoin qui sait déjà le prix, le volume total et le nombre de trades. [Protocole](PROTOCOL.md) · [Métriques](metrics.json) · [Code](../../../research/token_grammar/m1_freshness_paired_h1_1328.py).
