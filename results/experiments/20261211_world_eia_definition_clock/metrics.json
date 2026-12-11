@@ -1,0 +1,95 @@
+{
+  "official": {
+    "announcement": "https://www.eia.gov/todayinenergy/detail.php?id=28292",
+    "backcast_link_current_redirect": "https://www.eia.gov/petroleum/supply/weekly/testsite.php",
+    "new_vintage": "https://www.eia.gov/petroleum/supply/weekly/archive/2016/2016_10_13/pdf/table1.pdf"
+  },
+  "archived_backcast_payload_verified": false,
+  "clock": [
+    {
+      "kind": "old_vintage",
+      "day": "2016-10-05",
+      "usable": true,
+      "earliest_hour_if_verified": "2016-10-06T06:00:00.000Z",
+      "first_daily_if_verified": "2016-10-07T00:00:00.000Z"
+    },
+    {
+      "kind": "announcement_only",
+      "day": "2016-10-11",
+      "usable": true,
+      "earliest_hour_if_verified": "2016-10-12T06:00:00.000Z",
+      "first_daily_if_verified": "2016-10-13T00:00:00.000Z"
+    },
+    {
+      "kind": "backcast_payload",
+      "day": "2016-10-11",
+      "usable": false,
+      "earliest_hour_if_verified": "2016-10-12T06:00:00.000Z",
+      "first_daily_if_verified": "2016-10-13T00:00:00.000Z"
+    },
+    {
+      "kind": "first_new_vintage",
+      "day": "2016-10-13",
+      "usable": true,
+      "earliest_hour_if_verified": "2016-10-14T06:00:00.000Z",
+      "first_daily_if_verified": "2016-10-15T00:00:00.000Z"
+    }
+  ],
+  "check": [
+    [
+      "2016-10-12T00:00:00Z",
+      [
+        "old_vintage"
+      ],
+      [
+        "old_vintage"
+      ]
+    ],
+    [
+      "2016-10-12T06:00:00Z",
+      [
+        "old_vintage",
+        "announcement_only"
+      ],
+      [
+        "old_vintage"
+      ]
+    ],
+    [
+      "2016-10-13T00:00:00Z",
+      [
+        "old_vintage",
+        "announcement_only"
+      ],
+      [
+        "old_vintage",
+        "announcement_only"
+      ]
+    ],
+    [
+      "2016-10-14T06:00:00Z",
+      [
+        "old_vintage",
+        "announcement_only",
+        "first_new_vintage"
+      ],
+      [
+        "old_vintage",
+        "announcement_only"
+      ]
+    ],
+    [
+      "2016-10-15T00:00:00Z",
+      [
+        "old_vintage",
+        "announcement_only",
+        "first_new_vintage"
+      ],
+      [
+        "old_vintage",
+        "announcement_only",
+        "first_new_vintage"
+      ]
+    ]
+  ]
+}
