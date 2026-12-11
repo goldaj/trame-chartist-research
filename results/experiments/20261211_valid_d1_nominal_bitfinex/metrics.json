@@ -1,0 +1,227 @@
+{
+  "bitstamp_full_replay": 0.5563940487697742,
+  "changes_by_arm": {
+    "base": {
+      "corrected": 0,
+      "corrected_by_class": [
+        0,
+        0
+      ],
+      "lost_by_class": [
+        0,
+        0
+      ],
+      "new_errors": 0
+    },
+    "bitfinex_on_stamp_mask": {
+      "corrected": 21,
+      "corrected_by_class": [
+        7,
+        14
+      ],
+      "lost_by_class": [
+        6,
+        8
+      ],
+      "new_errors": 14
+    },
+    "both_bitfinex": {
+      "corrected": 19,
+      "corrected_by_class": [
+        6,
+        13
+      ],
+      "lost_by_class": [
+        4,
+        7
+      ],
+      "new_errors": 11
+    },
+    "cross": {
+      "corrected": 20,
+      "corrected_by_class": [
+        7,
+        13
+      ],
+      "lost_by_class": [
+        5,
+        7
+      ],
+      "new_errors": 12
+    },
+    "only_bitfinex": {
+      "corrected": 1,
+      "corrected_by_class": [
+        1,
+        0
+      ],
+      "lost_by_class": [
+        1,
+        0
+      ],
+      "new_errors": 1
+    },
+    "only_stamp": {
+      "corrected": 3,
+      "corrected_by_class": [
+        1,
+        2
+      ],
+      "lost_by_class": [
+        2,
+        0
+      ],
+      "new_errors": 2
+    },
+    "stamp": {
+      "corrected": 23,
+      "corrected_by_class": [
+        8,
+        15
+      ],
+      "lost_by_class": [
+        6,
+        6
+      ],
+      "new_errors": 12
+    },
+    "stamp_on_bitfinex_mask": {
+      "corrected": 20,
+      "corrected_by_class": [
+        7,
+        13
+      ],
+      "lost_by_class": [
+        4,
+        7
+      ],
+      "new_errors": 11
+    }
+  },
+  "class_counts": [
+    332,
+    398
+  ],
+  "common": 730,
+  "counts": {
+    "bitfinex": 203,
+    "bitfinex_only": 19,
+    "both": 184,
+    "both_different_length": 2,
+    "different_frontiers": 50,
+    "stamp": 213,
+    "stamp_only": 29
+  },
+  "pins": {
+    "Bitfinex-daily": "fdd7c0eea7ee5c018446cbf954f9c0864ec42d71de47f196cd1bc8248a44300e",
+    "Bitfinex-raw": "584fa772a8ed417663bc89534d906697e85ee58e0cc421e6d3da05fdf1373ec7"
+  },
+  "pooled": {
+    "n": 730,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.0033225743581767274,
+          0.024901296804831444
+        ],
+        "delta": 0.010549736634982154,
+        "lower_corrected": -0.006347557993723831
+      },
+      "cross-bitfinex_on_stamp_mask": {
+        "ci95": [
+          -0.005202289313926476,
+          0.009607601909463857
+        ],
+        "delta": 0.001506024096385561,
+        "lower_corrected": -0.0057675005883858245
+      },
+      "cross-both_bitfinex": {
+        "ci95": [
+          -0.00455927051671734,
+          0.004477947090892938
+        ],
+        "delta": 0,
+        "lower_corrected": -0.0049180327868852645
+      },
+      "cross-only_bitfinex": {
+        "ci95": [
+          -0.0018430752324096634,
+          0.023371145228829715
+        ],
+        "delta": 0.010549736634982154,
+        "lower_corrected": -0.004646209881709034
+      },
+      "cross-only_stamp": {
+        "ci95": [
+          -0.0047702362644849285,
+          0.024238382097968397
+        ],
+        "delta": 0.009543197917297408,
+        "lower_corrected": -0.007546532699637525
+      },
+      "cross-stamp": {
+        "ci95": [
+          -0.012399513865432968,
+          0.004615740740740597
+        ],
+        "delta": -0.0037688442211055717,
+        "lower_corrected": -0.014798886656496858
+      },
+      "cross-stamp_on_bitfinex_mask": {
+        "ci95": [
+          -0.011258802477828832,
+          0.006764163901045069
+        ],
+        "delta": -0.001506024096385561,
+        "lower_corrected": -0.01481689710700207
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5640325119573772,
+        "brier": 0.24645379279408067,
+        "changed_vs_reference": 0
+      },
+      "bitfinex_on_stamp_mask": {
+        "ba": 0.5730762244959738,
+        "brier": 0.24627258869627658,
+        "changed_vs_reference": 35
+      },
+      "both_bitfinex": {
+        "ba": 0.5745822485923594,
+        "brier": 0.24627234759013955,
+        "changed_vs_reference": 30
+      },
+      "cross": {
+        "ba": 0.5745822485923594,
+        "brier": 0.24612667937258456,
+        "changed_vs_reference": 32
+      },
+      "only_bitfinex": {
+        "ba": 0.5640325119573772,
+        "brier": 0.24630812457652565,
+        "changed_vs_reference": 2
+      },
+      "only_stamp": {
+        "ba": 0.565039050675062,
+        "brier": 0.24640498466517297,
+        "changed_vs_reference": 5
+      },
+      "stamp": {
+        "ba": 0.578351092813465,
+        "brier": 0.2462068189853249,
+        "changed_vs_reference": 35
+      },
+      "stamp_on_bitfinex_mask": {
+        "ba": 0.576088272688745,
+        "brier": 0.2462844083211298,
+        "changed_vs_reference": 31
+      }
+    }
+  },
+  "reference_sha": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "scale_field_changes": 0,
+  "scale_mask_changes": 0,
+  "source_sha256": "54e093dda5330a82ce171ac5b0b5195c73f6df059c444e1bdd34e572e3cca1b2",
+  "weights_sha256": "85de87acedaef0b51a8c24137d36463a44ca88e202659a6b55fde8a065790e36"
+}
