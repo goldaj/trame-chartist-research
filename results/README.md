@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : FORMES NORMALES AMBIGUËS](experiments/20261211_s3r_d1_bounded_normal_form_split/REPORT.md) : 53,961 % contre TWIN 54,521 % ; avec TRAIN court 54,580 %, effet non établi.
+
 - [H+1 : FORMES NORMALES AMBIGUËS](experiments/20261211_s3r_exotic_bounded_normal_form_split/REPORT.md) : 55,665 % contre CUT 55,714 % ; 21 801 clôtures, témoin histogramme 55,720 %.
 
 - [J+1 : COLLISION PÉRIODIQUE DE RÉCEPTION](experiments/20261211_s3r_d1_periodic_landing_collision/REPORT.md) : 19 clôtures ; 24 cas actifs TRAIN, insuffisants pour ajuster le candidat (TWIN intact à 54,521 %).
