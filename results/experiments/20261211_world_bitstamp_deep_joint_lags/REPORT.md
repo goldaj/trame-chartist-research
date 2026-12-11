@@ -1,0 +1,5 @@
+# WORLD · 6 559 fenêtres comparables dans le carnet Bitstamp profond
+
+En écartant les zéros ambigus, **6 559/7 786 origines (84,24 %)** ont ≥90 % de couverture aux deux décalages t−5 min/t−3 h. Avec les zéros, **7 511** ; les **952** origines supplémentaires montrent que la convention de silence modifie fortement le support. **1 850** signes brut du déséquilibre sont opposés entre les deux bras, dont **1 678** restent opposés même si le temps absent était rempli de valeurs adverses.
+
+Un retard hypothétique de **60 s** change le signe frais pour **65/6 484** origines appariées à la référence ; à **300 s**, **278/6 314** (4,40 %). Ces décalages ne démontrent ni le délai réel ni l’effet de prédiction. Ils fixent des témoins pour un futur test si l’horloge est qualifiée. Empreinte officielle confirmée et intersection dans les [bornes calculées séparément](../20261211_valid_deep_archive_overlap/REPORT.md). Aucun prix, signe par cas, label ou score. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/world_bitstamp_deep_joint_lags.py) · [Métriques](metrics.json).
