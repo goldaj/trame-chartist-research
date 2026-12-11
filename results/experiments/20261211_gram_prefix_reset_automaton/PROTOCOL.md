@@ -1,0 +1,3 @@
+# GRAM · Le reset impose-t-il toujours le même dictionnaire ?
+
+Vérifier sur le graphe complet des ensembles d’états, sans prix ni ajustement, si le dictionnaire adaptatif à un mot de H1-1317 se resynchronise nécessairement dans l’état 0. Partir des quatre états, poursuivre les deux transitions de chaque ensemble jusqu’à fermeture. Vérifier la fermeture indépendamment en énumérant les mots jusqu’à longueur 12. Contrôle positif : ajouter un bit de parité basculant sur chaque 1 à l’état initial inconnu (les deux parités ne doivent jamais converger). Autre contrôle : une table jouet à deux états où chacun est un état final possible de synchronisation. Ne pas généraliser à la politique à deux mots ni à la date de clôture de la première synchronisation.
