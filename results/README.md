@@ -220,6 +220,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [1015 PLACEMENTS ENTRELACÉS](experiments/20261211_s3r_d1_shuffle_square_assignments/REPORT.md) : 54,249 % contre 54,122 % durée et 54,521 % TWIN ; différence incertaine ; 195 fermetures..
 - [1014 DOUBLE LECTURE ENTRELACÉE](experiments/20261211_s3r_d1_shuffle_square/REPORT.md) : 195 clôtures ; 54,190 % contre 54,521 % TWIN.
 - [1013 PÉRIODE ET CONTEXTE](experiments/20261211_s3r_d1_second_order_period/REPORT.md) : 84 frontières fixes ; 54,029 %, même score sans les champs.
 - [1012 MÉMOIRE LOCALE RÉPÉTÉE](experiments/20261211_s3r_d1_second_order_repeated/REPORT.md) : 84 clôtures ; 54,029 % contre 54,521 % TWIN.
