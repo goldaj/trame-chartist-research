@@ -1,0 +1,3 @@
+# WORLD — Huit éditions du DPR fin 2016
+
+Étendre la qualification Permian à mai–décembre 2016 dans l’ordre chronologique. Télécharger uniquement les pages de ces mois (décembre déjà en cache), vérifier dates de publication, en-têtes pétrole et mois imprimés, unité et cohérence des deltas selon le lecteur corrigé. Comparer les estimations de la **même période** seulement entre deux éditions consécutives effectivement qualifiées ; pas de jointure sur le mois de publication ni de pont à travers une édition manquante. Signes et écarts de révision seulement, aucune valeur brute. 5 s par page, deux relectures CPU mono-fil, 60 s au total. Aucun ajustement ni accès à la réserve.
