@@ -1,0 +1,5 @@
+# Deux regroupements du même signal peuvent être incomparables
+
+La lecture contiguë et la lecture tressée ont toujours la même masse totale. Une somme maximale d’un côté et une somme minimale plus faible du même côté rendent l’ordre de concentration cohérent ; un déplacement des deux extrêmes dans le même sens le rend ambigu. Sur **65 536** mots, **2 960 (4,52 %)** passent d’un ordre strict à cette incomparabilité, contre 3 040 si l’on retire la garde.
+
+Exemple `(1,3,2,2,3,1,1)`. Avant le dernier pas, la lecture contiguë donne `(4,4,4)` et l’autre `(3,6,3)`. Ensuite on obtient `(5,5,2)` et `(6,3,3)` : leur classement change selon qu’on regarde la plus grosse part ou les deux plus grosses. Inverser les six lettres à l’intérieur d’une fenêtre ne change pas les extrêmes ; inverser une fenêtre de huit change potentiellement l’ordre des états. Aucun BTC ni validation de granularité dans ce premier test.
