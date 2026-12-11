@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1168](experiments/20261211_s3r_d1_suffix_expert_reversal/REPORT.md) : Lecteurs à trois suffixes : 31 fermetures TRAIN long, pas de fit ; TWIN 54,521 % inchangé.
+
 - [H1-1269](experiments/20261211_s3r_exotic_suffix_expert_reversal/REPORT.md) : Lecteurs à trois suffixes : 55,732 % contre CUT 55,714 % ; durée seule égale.
 
 - [D1-1167](experiments/20261211_s3r_d1_prequential_delete_hinge/REPORT.md) : Pivot à suppression unique : 53,682 % contre TWIN 54,521 %, même score sans numéro de pivot.
