@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1274](experiments/20261211_s3r_exotic_orientation_reconstruction/REPORT.md) : Reconstruction orientée : 55,682 % contre CUT 55,714 % ; durée seule 55,687 %.
+
 - [D1-1172](experiments/20261211_s3r_d1_conditioned_permutation_rank/REPORT.md) : Rang conditionnel : 54,055 % contre TWIN 54,521 %, routage 54,427 %.
 
 - [H1-1273](experiments/20261211_s3r_exotic_conditioned_permutation_rank/REPORT.md) : Rang conditionnel : 55,699 % contre CUT 55,714 % ; retirer le rang global ne change pas le score.
