@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1120](experiments/20261211_s3r_d1_constraint_memory_contradiction/REPORT.md) : Retour de faisabilité : 53,588 % contre TWIN 54,521 %, 188 fermetures. Pas de gain.
+
 - [H1-1221](experiments/20261211_s3r_exotic_fee_queue_tail_incomparability/REPORT.md) : Rupture de dominance des distributions de prix : 55,693 % contre CUT 55,714 %, 15 501 fermetures. Pas de gain.
 
 - [D1-1119](experiments/20261211_s3r_d1_lead_lag_matching_lock/REPORT.md) : Appariement retardé prix/volume : 54,300 % contre TWIN 54,521 % ; 190 fermetures. Pas de gain.
