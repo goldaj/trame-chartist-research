@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1275](experiments/20261211_s3r_exotic_async_dictionary_lz/REPORT.md) : Dictionnaires désynchronisés : 55,724 % contre CUT 55,714 % ; ignorer l’âge fait un peu mieux.
+
 - [D1-1173](experiments/20261211_s3r_d1_orientation_reconstruction/REPORT.md) : Reconstruction orientée : 53,725 % contre TWIN 54,521 %, routage 54,707 % exploratoire.
 
 - [H1-1274](experiments/20261211_s3r_exotic_orientation_reconstruction/REPORT.md) : Reconstruction orientée : 55,682 % contre CUT 55,714 % ; durée seule 55,687 %.
