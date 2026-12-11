@@ -1,0 +1,3 @@
+# GRAM · Un pivot commun peut être facultatif
+
+Pour chaque direction, distinguer les dates figurant dans au moins un plus long chemin de celles présentes dans tous. Une date est nécessaire si la supprimer raccourcit le plus long chemin, règle à vérifier par énumération. Comparer première frontière avec un seul pivot commun dans l’union des possibles, et première frontière où ce pivot est aussi nécessaire aux deux directions. Aucun score ni ajustement de marché.
