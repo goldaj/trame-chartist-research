@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **435 grammaires distinctes**, **2 220 cycles et audits** (1160 horaires, 1060 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **436 grammaires distinctes**, **2 221 cycles et audits** (1161 horaires, 1060 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : DIVERGENCE DE RANG MODULAIRE](../results/experiments/20261211_s3r_exotic_modular_rank_break/REPORT.md) : 15 510 clôtures ; 55,710 %, proche de CUT sans gain démontré.
 - [J+1 : ERREURS UNITAIRES CONTRE RAFALES](../results/experiments/20261211_s3r_d1_burst_edit_clock_neutral/REPORT.md) : 149 clôtures ; 53,504 % global, route secondaire à 54,953 % brute, à auditer.
 - [H+1 : ERREURS UNITAIRES CONTRE RAFALES](../results/experiments/20261211_s3r_exotic_burst_edit_clock_neutral/REPORT.md) : 3 179 clôtures ; 55,732 % contre 55,714 % CUT, écart non établi et pas de gain aux clôtures.
 - [J+1 : PERTE DE SIÈGE SUR BUDGET CROISSANT](../results/experiments/20261211_s3r_d1_seat_loss/REPORT.md) : 77 clôtures, 53,978 % contre 54,521 % TWIN ; aucun gain.
