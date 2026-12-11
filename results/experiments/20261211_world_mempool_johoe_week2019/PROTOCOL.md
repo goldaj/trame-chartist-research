@@ -1,0 +1,1 @@
+Sur la première semaine suivant la fenêtre du 3 janvier 2019, une seule requête i=10 bornée à 1,5 Mo. Vérifier la répartition des lignes et l’âge horaire causal (+60 s), puis à support commun comparer le signe de variation de la taille totale et celui de la part ≥40. Deux parsings des mêmes octets. Aucun fit.
