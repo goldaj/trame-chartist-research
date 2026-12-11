@@ -1,0 +1,5 @@
+# D1-1230 · Corrections équilibrées : initiative cumulée et changement de cadence
+
+Reprendre exactement le verrou D1-1228 (seuil 0,56, par sens, 30 inversions avant acceptation, borne mensuelle 95 % >0), et l’origine véritable J+1 = clôture cible−24 h. Les 24 dernières heures Binance spot qualifiées se terminent une heure avant l’origine et toutes au moins cinq minutes avant, sans bougie hors horaire. Champs contrôle : itinéraire Bitstamp déjà disponible, plus rendement, volume et nombre de transactions Binance. Primaire : ajouter le volume initiateur pondéré sur les 24 dernières heures, sur les six dernières heures et leur écart. Faire compétition à même support avec contexte local seul et témoin spot sans initiation.
+
+Apprentissage hors plis 2018–19 avant embargo vingt jours, qualification 2020 avant embargo vingt jours, MONITOR 2021 uniquement, TWIN conservé s’il manque le capteur ou si la qualification ne passe pas. Reporter support et effet sans verrou (diagnostic, ne pas promouvoir), dédupliquer les grammaires. Aucun ordre ni accès réservé, deux replays privés.
