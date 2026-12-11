@@ -1,0 +1,3 @@
+# Longueur minimale pour éviter une fausse simultanéité
+
+Sans vrai triple, une apparition de deux paires distinctes dans une fenêtre de c+1 pas entraîne une union reçue égale aux trois. Pour avoir les trois paires sans que la propagation sur c pas fabrique la simultanéité, au moins 2c+3 pas sont nécessaires. Contre-exemple constructif : placer les trois paires à distance c+1 et mettre des masques vides ailleurs. Vérifier exhaustivement 3–7 fenêtres, c=0–2. Aucune source de marché.
