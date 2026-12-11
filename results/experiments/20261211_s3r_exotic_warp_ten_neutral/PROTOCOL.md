@@ -1,0 +1,5 @@
+# H1-1286 · Jusqu’à dix lettres, la neutralité est réalisable
+
+Avant fit. Extension de la grammaire H1-1278 : mêmes coût et règle d’arrêt à 6/8 lettres, puis autoriser 10 dans un mot dont la première lettre reste la même dans les quatre comparaisons. Propager l’ensemble discret des avances possibles parmi les optima, pas seulement l’intervalle. Mise en œuvre de la fixture à dix lettres de [VALID](../20261211_valid_warp_neutral_gap/REPORT.md). Champs : longueur, gain sur diagonale, nombre (plafonné à 8) d’avances réalisables et indicateur zéro. Témoins : sans zéro dans le token, garde stricte de non-neutralité, fenêtre 6/8 dans le même support de 10, sans gain obligatoire, durée, histogramme et inversion. Le pilote ne répète pas H1-1278 à l’identique ; pas de nouvelle entrée canonique pour l’extension.
+
+BTC Bitstamp épinglé, t−3 h, 43 800 origines, TRAIN 2013–16 et fenêtres alternatives, embargo 20 heures. Correction Ridge poids 0,5, CUT gelé, audit mensuel apparié, plancher de 40 fermetures TRAIN, deux rejouages plafonnés à 60 s chacun et un fil ; aucun prix ou résultat par cas publié. Réserve 2022–26 fermée.
