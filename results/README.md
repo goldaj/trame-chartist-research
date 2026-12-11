@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : PERTE D’ÉQUILIBRE ENTRE FACTEURS](experiments/20261211_s3r_d1_binary_factor_balance/REPORT.md) : 499 clôtures ; 53,927 % contre 54,521 % TWIN, route secondaire à auditer.
+
 - [H+1 : PERTE D’ÉQUILIBRE ENTRE FACTEURS](experiments/20261211_s3r_exotic_binary_factor_balance/REPORT.md) : 12 181 clôtures ; 55,702 % contre 55,714 %, aucun gain établi.
 
 - [J+1 : ORDRE DES TRIS PAR VOIX ET PAR TEMPS](experiments/20261211_s3r_d1_row_column_sort_split/REPORT.md) : 1 055 clôtures ; 53,902 % contre 54,521 % TWIN, même score que la durée.
