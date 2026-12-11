@@ -1,0 +1,3 @@
+# GRAM · Le renommage doit tourner, pas simplement échanger
+
+Sur **531 441 paires ternaires**, **88 572 clôtures**. Le calcul incrémental par deux arcs concorde avec l'énumération des six bijections à chaque préfixe, et deux passes identiques. Une observation `0→1` puis `1→2` laisse possible la rotation `0→1→2→0`, mais rend tout échange symétrique impossible ; une deuxième flèche `1→0` n'aurait pas cet effet. Cette règle garde la cohérence du code au moment où il cesse d'être symétrique, plutôt que de fermer à une contradiction ou une différence de comptes. [Code et témoins](../../../research/trame_parallel/gram_calibration_involution.js) ; aucun marché ni ajustement ici.
