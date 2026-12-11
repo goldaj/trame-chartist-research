@@ -1,0 +1,3 @@
+# GRAM · Couverture demi-entière impossible à arrondir
+
+Un mot de huit lettres ±1/±2 est une marche dans Z/5Z. Chaque pas ajoute une arête non orientée. Comparer couverture minimale de sommets prenant poids dans {0, 1} et {0, 1/2, 1}, avec somme ≥1 le long de chaque arête. Couper au premier préfixe où les demi-poids font mieux. États fermés irrévocables. Témoins : premier cycle impair (non-biparti), ordre inversé, et histogramme. À support identique, la durée seule sépare l’effet de segmentation de celui du contenu. Énumérer tous les mots et chercher un même histogramme avec verdict différent. Tests synthétiques seuls, pas de fit ni de données réservées.
