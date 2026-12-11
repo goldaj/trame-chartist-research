@@ -1,0 +1,3 @@
+# D1-1216 · Dictionnaire choisi par le mot précédent à J+1
+
+Porter la règle H1-1317 sur douze tranches de 6 h (72 rendements horaires fermés jusqu’à t−2d). Garder règle de dictionnaire et état initial par fenêtre, aucune révision du mot ouvert. Témoins histogramme et durée, dictionnaire fixe et alternance au nombre de mots. Référence TWIN sur 1 826 jours ; Ridge sur 2013–16 (primaire) ou 2015–16 (auxiliaire), embargo 20 jours. Précontrôle UTC, confrontation à 512 mots et deux relectures privées. Aucune réserve.
