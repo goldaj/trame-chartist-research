@@ -1,0 +1,3 @@
+# VALID · Les clôtures et les armements sont-ils réellement du même lot ?
+
+Utiliser les agrégats des deux jours de développement et la machine qui n’autorise qu’un épisode en attente par côté. Pour une fenêtre, au plus une clôture peut venir d’un armement antérieur et au plus un armement local peut encore terminer après sa fin. Calculer par côté les bornes du taux de clôture à armement local, d’abord clôture observée dans la même fenêtre, puis toute clôture avec une borne généreuse de sortie après la fenêtre. Comparer les jours sans imputer les statuts. Vérifier la borne sur une petite fixture qui entre ou sort de la fenêtre. Aucune évaluation BTC ni nouveau téléchargement.
