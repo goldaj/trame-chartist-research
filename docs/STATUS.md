@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **404 grammaires distinctes**, **2 138 cycles et audits** (1119 horaires, 1019 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **405 grammaires distinctes**, **2 139 cycles et audits** (1120 horaires, 1019 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : ACCORDS SANS CONSENSUS](../results/experiments/20261211_s3r_exotic_three_way_delete_disagreement/REPORT.md) : 1 525 fermetures ; 55,716 % contre 55,714 % CUT, gain non établi et témoin retardé supérieur.
 - [J+1 : DISTANCE AMBIGUË ADJACENTE](../results/experiments/20261211_s3r_d1_homometric_adjacent_lags/REPORT.md) : 211 fermetures contre 4 ; 53,359 % vs 54,521 % TWIN, écart clairement défavorable.
 - [H+1 : DISTANCE AMBIGUË ADJACENTE](../results/experiments/20261211_s3r_exotic_homometric_adjacent_lags/REPORT.md) : 4 226 fermetures contre 90 ; 55,670 % contre 55,714 % avec la durée seule.
 - [J+1 : DISTANCES DE PICS AMBIGUËS](../results/experiments/20261211_s3r_d1_homometric_lags/REPORT.md) : 4 fermetures ; à peine 6 en TRAIN principal, aucun ajustement du motif.
