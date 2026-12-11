@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : ÉCART D’UNIVERSALITÉ CONTIGUË/SOUS-SUITE](experiments/20261211_s3r_d1_universality_gap/REPORT.md) : 1 035 clôtures, 53,944 % contre 54,521 % TWIN ; route locale identique à durée seule.
+
 - [H+1 : ÉCART D’UNIVERSALITÉ CONTIGUË/SOUS-SUITE](experiments/20261211_s3r_exotic_universality_gap/REPORT.md) : 26 910 clôtures ; 55,634 % contre 55,714 % CUT, sous les histogrammes.
 
 - [J+1 : DOUBLE DETTE DE CACHE](experiments/20261211_s3r_d1_dual_cache_debt/REPORT.md) : 873 clôtures, 53,954 % contre 54,521 % TWIN ; témoin volume +0,339 point brut instable.
