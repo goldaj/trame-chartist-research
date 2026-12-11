@@ -1,0 +1,3 @@
+# D1-1208 · Transitions imbriquées à J+1
+
+Porter la règle de H1-1309 en douze tranches de 6 h (72 rendements/volumes fermés avec ancrage t−2d). Seuils et temporisation inchangés. Témoins histogramme, durée à frontière exacte et recalcul sans identification de fermeture à politique de réouverture identique. TWIN et le candidat sur 1 826 jours ; Ridge sur 2013–16 (primaire) ou 2015–16 (témoin), embargo 20 jours. Précontrôle UTC, égalité d’énumération JS, deux exécutions. Réserve fermée.
