@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : DISPERSION DES FILES](experiments/20261211_s3r_exotic_queue_dispersion/REPORT.md) : 6 099 motifs ; 55,704 %, mieux que l’ablation mais sous CUT et le retour simple.
+
 - [J+1 : BANDE DE VISIBILITÉ](experiments/20261211_s3r_d1_visible_band/REPORT.md) : 392 clôtures, 164 fenêtres disjointes ; 53,928 %, sous TWIN.
 
 - [H+1 : BANDE DE VISIBILITÉ](experiments/20261211_s3r_exotic_visible_band/REPORT.md) : 9 307 clôtures résistantes à ±0,01 dans la fenêtre ; 55,669 %, sous CUT.
