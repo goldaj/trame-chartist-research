@@ -1,0 +1,3 @@
+# GRAM · Regret du routage à deux curseurs
+
+Quatre lettres, quatre positions 0–3. Initialiser les curseurs à 0 et 3. Chaque symbole déplace un curseur à son index (coût distance absolue), l’autre reste. Comparer affectation gloutonne au plus proche, égalités au curseur gauche d’origine, au minimum exact sur les affectations du préfixe déjà connu. Fermer au premier regret strict après un préfixe de longueur ≥3 sans regret mais dont le coût excède zéro. Témoins : sans garde, départage opposé, alternance mécanique, histogramme et ordre inverse. Énumérer tous les mots de longueur huit ; pas de marché.
