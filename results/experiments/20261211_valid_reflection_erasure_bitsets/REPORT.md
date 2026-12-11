@@ -1,0 +1,5 @@
+# VALID · Masques de réparation et identité du défaut
+
+Le test indépendant, par ensemble explicite des positions admissibles à l’effacement, donne 0 frontière différente sur 65 536 mots par rapport aux coûts minimes en programmation dynamique. Il suffit de vérifier deux ensembles non vides mais disjoints pour le verdict de frontière. Ce n’est pas le même signal que les deux coûts minimaux : le coût conjoint va jusqu’à 5 à la fermeture ({"word":"33112200","candidate":[1,1,5],"n":7,"admissible_masks":{"a":64,"b":3}}).
+
+Interdire les cas où un canal est déjà palindromique sans rien effacer change 14832 frontières. 9960 des 34344 clôtures n’offrent qu’une seule position admissible sur chacun des canaux. Le masque permet une implémentation plus frugale du découpage ; le coût conjoint n’est utile que si on choisit de l’encoder. Aucun marché, pas de double comptage. [Protocole](PROTOCOL.md) · [Code](check.js) · [Mesures](metrics.json), deux relectures synthétiques exactes.
