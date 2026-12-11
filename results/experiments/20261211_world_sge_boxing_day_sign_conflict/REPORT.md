@@ -1,0 +1,7 @@
+# WORLD — Boxing Day : le même écart change de signe selon la mesure
+
+Le bulletin SGE [26 décembre 2017](https://en.sge.com.cn/data_DailyReport/542672) comble le jour manquant entre les [25](https://en.sge.com.cn/data_DailyReport/542671) et [27](https://en.sge.com.cn/data_DailyReport/542675). Au passage 25→26, l’écart domestique/international en clôtures **s’élargit de 30.53 points de base** ; aux prix moyens publiés, il **se resserre de 29.31 points de base**. Le volume du contrat international passe de **0.544 %** à **3.246 %** du domestique (volumes SGE issus du même mode de comptage). Une conversion binaire des deux niveaux donnerait donc des directions contradictoires pour la même date.
+
+Le [règlement SGE](https://en.sge.com.cn/upload/file/201703/24/v86eym0qPg4YZJtC.pdf#page=47) sépare les lieux de livraison par compartiment. Ces contrats ne deviennent pas des cotations d’un même carnet et l’écart ne mesure pas uniquement la demande. Pour un futur replay : représenter `close_vs_vwap_agreement` et le volume relatif, puis comparer à l’information de liquidité seule ; traiter la disponibilité du rapport comme inconnue à l’heure près. Le [NYSE Arca](https://ir.theice.com/press/news-details/2016/NYSE-Group-Announces-2017-Holiday-and-Early-Closings-Calendar/default.aspx) est fermé le 25, pas le 26 selon ce calendrier ; ne pas assimiler Boxing Day américain au férié britannique. Aucun gain BTC évalué.
+
+[Métriques](METRICS.json) · [Audit initial](../20261211_world_sge_internal_gold_spread/REPORT.md).
