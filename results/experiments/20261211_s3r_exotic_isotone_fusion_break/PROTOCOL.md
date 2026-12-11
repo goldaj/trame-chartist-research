@@ -1,0 +1,5 @@
+# H1-1281 · Coupure isotone créée par fusion
+
+Avant fit. Séparer chaque lettre ±1/±2 en signe unitaire et excès signé. Fermer au premier mot de 4–8 où la projection du total garde une coupure absente des deux projections séparées. Positions testées de gauche à droite. Calcul exact à partir des extrêmes de moyennes par fractions, mises sur base 840. Champs : durée, rang de coupure, écart de niveau par quarts arrondis au supérieur et côtés sans extrême commun. [GRAM](../20261211_gram_isotone_fusion_break/REPORT.md), [VALID](../20261211_valid_isotone_extremum_witness/REPORT.md). Contrôles durée, histogramme, projection totale seule, coupure manquante dans un seul flux, extrêmes non communs sans exiger la coupure du total, inversion, volume et retard.
+
+BTC Bitstamp épinglé, t−3 h, 43 800 origines, TRAIN 2013–16 et fenêtres alternatives, embargo 20 heures. Correction Ridge poids 0,5, CUT gelé, audit mensuel apparié, plancher de 40 fermetures TRAIN, deux rejouages plafonnés à 60 s chacun et un fil ; aucun prix ou résultat par cas publié. Réserve 2022–26 fermée.
