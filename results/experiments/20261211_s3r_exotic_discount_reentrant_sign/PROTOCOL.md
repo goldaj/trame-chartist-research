@@ -1,0 +1,5 @@
+# H1-1205 · Signe opposé de la mémoire intermédiaire
+
+Les trois intégrateurs causaux à oubli 1/2, 3/4, 7/8 reçoivent les mêmes lettres signées ±1/±2. Après accord antérieur, fermer au premier préfixe dont le signe médian contredit deux signes extrêmes non nuls égaux. Les signes sont calculés par numérateurs dyadiques exacts. Token : durée, faible marge sous 1/64, orientation et ancienneté du premier accord. Témoins : sans orientation, durée seule, premier désaccord des extrêmes, inversion, histogramme, volume, décalage. La suppression de la garde est équivalente à huit lettres d’après VALID ; ne compter le contrôle que pour identifier les champs d'âge, pas comme un autre découpage. Fixtures exhaustives.
+
+43 800 origines BTC/USD Bitstamp, même cible H+1 et CUT, fenêtres jusqu’à t−3 h, TRAIN 2013–16 et fenêtres alternatives 2015–16/2012–16, embargo 20 h. Correcteur Ridge gelé, Brier et précision équilibrée commune, deux replays CPU exacts, bootstrap mensuel. Aucun prix ou pronostic individuel publié, réserve 2022–26 fermée.
