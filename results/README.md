@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1166](experiments/20261211_s3r_d1_absorption_orientation/REPORT.md) : Deux lectures du graphe : 21 fermetures TRAIN long, pas de fit ; TWIN 54,521 % inchangé.
+
 - [H1-1267](experiments/20261211_s3r_exotic_absorption_orientation/REPORT.md) : Deux lectures du graphe : 55,7150 % contre CUT 55,7143 % ; l’histogramme seul fait mieux.
 
 - [D1-1165](experiments/20261211_s3r_d1_h1_hidden_area_boosting/REPORT.md) : Boosting sur grammaire fixe : de 52,614 % (petit, court) à 50,343 % (grand, long), TWIN 54,521 %.
