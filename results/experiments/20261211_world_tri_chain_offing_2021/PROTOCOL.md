@@ -1,0 +1,3 @@
+# WORLD · Qualifier un journal de nœud indépendant, sans fusion
+
+Utiliser uniquement la source Offing publique dont le tableau de couverture s’arrête en décembre 2021. Épingler le Git blob annoncé, rejeter ruptures de hauteur ou retours d’horloge, simuler six successeurs puis heure d’embargo et conserver une marge de 24 h aux bornes des tronçons. Compter les fenêtres BTC/S&P/PAXG appariées. Comparer le symbole du taux de blocs au témoin à -1 heure. Aucun remplissage ni fusion avec 0xB10C, aucun fit et aucune réserve.
