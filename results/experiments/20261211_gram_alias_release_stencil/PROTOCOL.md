@@ -1,0 +1,3 @@
+# Désambiguïsation locale par stencils d’échelles distinctes
+
+Mots de dix signes (2^10). Lecture fine : un signe visible sur trois, dès le premier. Lecture large : majorité causale de chaque triplet fini. Le premier préfixe de taille ≥4 ferme si sa fibre d’observations combinées est un singleton et si les fibres fine seule et large seule sont chacune non singleton. Deux témoins supplémentaires : triplets disjoints et décalage d’un cran des points fins. Compter la taille des fibres par dictionnaire exhaustif et isoler des mots témoins. Candidat pour tester si une granularité complète une autre plutôt que dupliquer son apport ; aucune donnée marché ni réserve.
