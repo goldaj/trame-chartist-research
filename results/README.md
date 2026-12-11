@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1293](experiments/20261211_s3r_exotic_diameter_norm_witness_break/REPORT.md) : Rupture du diamètre commun : 55,720 % contre CUT 55,714 % ; décisions identiques à l’histogramme seul.
+
 - [D1-1191](experiments/20261211_s3r_d1_two_token_scheduled_bands/REPORT.md) : Coupe pilotée par deux tokens : 53,250 % contre TWIN 54,521 %, 265 décisions changées ; tirage sans mémoire 54,335 %.
 
 - [H1-1292](experiments/20261211_s3r_exotic_two_token_scheduled_bands/REPORT.md) : Découpage piloté par deux tokens : 55,581 % contre CUT 55,714 % ; 808 décisions changées, mais pas de gain.
