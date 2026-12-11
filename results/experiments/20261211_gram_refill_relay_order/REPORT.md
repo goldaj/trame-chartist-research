@@ -1,0 +1,5 @@
+# GRAM · Le relais entre côtés n’est pas un simple décompte
+
+Sur **65 536** mots, **42 920** ont au moins un relais. Fixer seulement les comptes laisse **84 classes sur 165** avec plusieurs lectures ; même en fixant chaque transition contiguë, **3 138 classes sur 20 876** restent séparées. Exemple : `vente, silence, achat, silence…` clôture ; `vente, silence, silence, silence, achat, silence…` ne clôture pas à cause du délai, malgré mêmes comptes et mêmes transitions locales sur huit ticks. Aucun événement n’est réutilisé. Les contrôles de symétrie et d’invariance du préfixe passent.
+
+La différence est celle d’une représentation synthétique, pas d’une direction BTC. Vérifier la supportabilité sur des archives de développement avant tout test prédictif. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/gram_refill_relay_order.mjs) · [Métriques](metrics.json).
