@@ -1,0 +1,3 @@
+# WORLD · Cinq premières éditions de l'archive LMCI
+
+Utiliser seulement les cinq liens Data datés de 2014 issus du catalogue officiel. Repérer le dernier mois numérique de chaque classeur, vérifier qu'il n'est pas postérieur au jour d'édition, empreintes et éventuels mois répétés, erreurs d'accès explicitement enregistrées. Comparer uniquement à partir de la date de publication du classeur, pas du mois de référence ; ne pas appeler première estimation une donnée déjà rétropolée lors de la toute première édition. Deux replays à partir des mêmes octets des feuilles disponibles. Aucun marché ni fit.
