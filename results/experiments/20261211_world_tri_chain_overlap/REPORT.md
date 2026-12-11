@@ -1,0 +1,5 @@
+# WORLD · On-chain : 52 fenêtres communes après contrôle de disponibilité
+
+Sur les **328** intervalles BTC/S&P/PAXG, **52 (15,85 %)** disposent aussi de la bande de hauteurs avec six successeurs et une heure d’embargo. 273 sont hors de la plage de cette bande et trois sont trop proches d’un trou. Sur les fenêtres utilisables, retarder d’une heure change **10 classes** du taux, sans renversement strict. Chez les **10** intervalles hors 23–25 h, diviser par 24 au lieu de la durée réelle changerait la classe **huit fois**. La place fermée n’a pas transformé le weekend en séance de 24 h.
+
+Ce lot ne mesure pas un gain, ni une disponibilité universelle de la donnée sur chaîne. Aucun ajustement ou réserve. La prochaine extension doit viser une bande réellement plus longue, pas reproduire les 52 fenêtres. Deux lectures via `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/trame_parallel/world_tri_chain_overlap.py SP500_EPINGLE`. [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
