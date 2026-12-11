@@ -779,3 +779,5 @@ Retour de faisabilité de contraintes de différence dans un cycle de phases ; l
 - [D1-1219](../../results/experiments/20261211_s3r_d1_h1_bivariate_median_seal/REPORT.md) — **Sceau médian bivarié** : deux rangs médians uniques (prix et volume) désignent de nouveau le même paquet après un préfixe valide de désaccord ; distinct de MEDIANBRAID (médiane pondérée).
 
 - [D1-1220](../../results/experiments/20261211_s3r_d1_h1_hull_vertex_exchange/REPORT.md) — **Sommet révélé par retrait d’ancre** : le point immédiatement précédent apparaît sur un bord strict seulement après exclusion du premier point du même préfixe. Ni HULL statique ni ENVELOPESHEAR par ajout.
+
+- [D1-1221](../../results/experiments/20261211_s3r_d1_h1_dual_clock_edge/REPORT.md) — **Bord inversé sous deux horloges** : une même droite du dernier segment est strictement supérieure puis inférieure aux anciens points sous temps et volume cumulés. Contrairement à PULSE, pas de chronologie de coupe par volume atteint.
