@@ -1,0 +1,5 @@
+# H1-1157 — Tempo réadmis après confirmation
+
+Port exact GRAM : première longueur 7–12 où les meilleurs rythmes de même nombre d’impulsions (périodes 2,3,4,5 toutes phases) ont unanimement prévu le dernier bit entrant, coût minimal inchangé, nouvelle grille parmi les meilleures, et opposition du bit suivant entre deux périodes. Impulsion = corps positif supérieur à 10 % de la plage de bougie ; mèche analogue et retard en témoins. Le bit d’après sert seulement à décrire les prévisions des grilles, pas à regarder la bougie qui suit.
+
+Token : durée, coût, nombre de grilles nouvelles et de périodes candidates ; masquer ensemble les deux derniers champs. Témoin de frontière sans la garde d’admission, durée, histogrammes y compris dernier bit causal, retard et mèches. Routeurs limités aux clôtures. Même Ridge/CUT, 40 motifs minimum, TRAIN 2013–16 et fenêtres alternatives, retard t−3 h, embargo 20 h, 43 800 origines historiques 2017–21. Fixture de 4 096 mots et deux relectures CPU mono-fil, 60 s au total, IC mois ; réserve fermée, aucun ordre.
