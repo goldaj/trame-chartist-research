@@ -1,0 +1,3 @@
+# H1-1196 · Verdicts de majorité et d’ordre irrémédiablement opposés
+
+Sur longueur cible dix, coder le signe (zéro dans la classe non positive). À chaque préfixe, borner sur toutes les complétions le signe de majorité et le signe des paires non contiguës, 0→1 moins 1→0. Clore lorsque les signes sont forcés et opposés, après un préfixe auquel un seul des deux signes était forcé. Aucune lettre future observée. Retenir durée, délai depuis le garde, sens de la majorité et distance de la borne de paires à zéro. Témoins majorité seule, ordre seul, deux verdicts sans contrainte d’opposition, durée, histogramme, inversion, volume et mèche retardée. Fixture exhaustive 2^10, CUT 43 800 origines, trois TRAIN, t−3 h, embargo 20 h. Rejouer deux fois ; ne pas ouvrir la réserve.
