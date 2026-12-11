@@ -1,0 +1,3 @@
+# H1-1324 · Bascule de dictionnaire LZ sur les prix et les volumes minute
+
+Même règle que D1-1222 et 24 lettres de prix et d’accélération relative du volume. H+1 utilise 24 paquets de huit minutes, historiques de 192 minutes terminant à t−3 h, origine et cible strictes inchangées. Évaluer à mêmes 43 800 origines, traitement des lacunes, instantané Bitstamp H1/M1 et mêmes CUT/Ridge. Paralléliser le dictionnaire sur les fenêtres (pas sur le temps), vérifier l’algorithme scalaire un rang sur 32 ; témoin volume retardé causal, durée seule, histogramme et copie. TRAIN long primaire avant 2017, court secondaire, deux replays et 16 384 fixtures, réserve fermée. Pas une nouvelle grammaire.
