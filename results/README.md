@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : MÉMOIRE LOCALE RÉPÉTÉE](./experiments/20261211_s3r_exotic_second_order_repeated/REPORT.md) : 2 704 clôtures ; 55,693 % contre 55,714 % CUT.
+
 - [H+1 : CERTIFICATS TRIPLES](./experiments/20261211_s3r_exotic_monotone_triples/REPORT.md) : 515 frontières fixes ; 55,670 %, aucune décision changée.
 
 - [H+1 : MONOTONE NON ADDITIF](./experiments/20261211_s3r_exotic_monotone_nonlinear/REPORT.md) : 515 clôtures ; 55,670 % contre 55,714 % CUT.
