@@ -1,0 +1,3 @@
+# D1-1199 · protocole
+
+Port [H1-1300](../20261211_s3r_exotic_async_world_refresh_barrier/REPORT.md) sur journées UTC complètes. Voix rapide = excursions du BTC quotidien relativement aux 24 jours qui précèdent ; voix lente = blocs complets de trois jours ancrés UTC. Indexer les jours au moment de leur clôture. Garder mêmes témoins (horaire de chaque voix, instantané sans attente, sans ordre, âge seul, bloc individuel), éligibilité commune, t−2 jours, échantillon 1 826 jours, référence TWIN, embargo 20 jours. Précontrôle UTC sur trois dates et deux replays privés, réserve fermée.
