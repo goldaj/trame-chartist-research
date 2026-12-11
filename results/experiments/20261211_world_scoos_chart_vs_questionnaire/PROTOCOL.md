@@ -1,0 +1,1 @@
+Comparer le T3 2016 par colonne entre tableaux accessibles d’octobre 2016, décembre 2016 et mars 2017 ; examiner la question d’origine pour toute discordance numérique. Sep/Dec avec date seulement pour l’instant, pas d’événement H+1. Aucune cible BTC.
