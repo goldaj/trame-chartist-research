@@ -1,5 +1,7 @@
 # Analyses et preuves expérimentales
 
+- [D1-1239](../results/experiments/20261211_s3r_d1_confirmation_interval_asymmetry/REPORT.md) : Le rythme intra-journalier de confirmation est sous TWIN, le témoin local à 60 % ne change qu’une décision.
+
 - [D1-1238](../results/experiments/20261211_s3r_d1_lmci_origin_corrected/REPORT.md) : Horloge LMCI corrigée, 60 éditions prématurées à J+1 ; 49,539 % contre TWIN 54,521 %.
 
 - [D1-1237](../results/experiments/20261211_s3r_d1_cfe_notice_calendar_ceiling/REPORT.md) : Le calendrier CFE donne un plafond oracle de 58,377 %, sans test des montants.
