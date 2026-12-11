@@ -1,0 +1,5 @@
+# D1-1087 · Formes normales ambiguës
+
+Port exact de H1-1187 sur les bougies quotidiennes UTC. 926 clôtures pour 1 826 origines MONITOR ; 693 actives dans le TRAIN principal. **53,961 % contre TWIN 54,521 %**, soit −0,559 point (IC apparié [−1,905 ; +0,793] point). Avec TRAIN court 54,580 %, avec 2012 54,300 %. Durée et ambiguïté sans le garde font chacune 54,411 %, la route locale 54,504 %. Le Brier diminue de 0,247736 à 0,247596, sans amélioration directionnelle, et le témoin de longueur minimale le devance légèrement sur Brier. L’augmentation de couverture par rapport à D1-1086 ne donne donc pas de gain de direction établi.
+
+Deux exécutions identiques, sentinelles UTC réussies. Code `research/token_grammar/bounded_normal_form_split_d1_1087.py` ; trois fenêtres TRAIN, t−2j et embargo 20j ; réserve fermée, pas de prévision par cas publiée.
