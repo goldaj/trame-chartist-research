@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : AUTOMATE CERTAIN DANS UN SEUL SENS](experiments/20261211_s3r_exotic_automaton_reset_orientation/REPORT.md) : 55,718 % contre CUT 55,714 % ; 11 279 clôtures. Même score que la durée seule.
+
 - [J+1 : DEUX LECTURES DE MÊME COÛT](experiments/20261211_s3r_d1_local_equal_cost_parse/REPORT.md) : 54,182 % contre TWIN 54,521 % ; 813 clôtures, 54,699 % avec 2012, non robuste.
 
 - [H+1 : DEUX LECTURES DE MÊME COÛT](experiments/20261211_s3r_exotic_local_equal_cost_parse/REPORT.md) : 55,676 % contre CUT 55,714 % ; 19 291 clôtures, histogramme 55,724 %.
