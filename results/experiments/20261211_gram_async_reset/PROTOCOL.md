@@ -1,0 +1,3 @@
+# GRAM — Synchronisations asynchrones d’automates
+
+Pré-fixture 4 096 mots binaires de longueur 12. Deux lecteurs à trois états commencent dans l’ensemble {0,1,2}. Avec 0, chacun avance cycliquement. Avec 1, l’un rabat 2 vers 0, l’autre 1 vers 0. Une fois singleton, un lecteur ne s’élargit plus. À la première date où les deux sont singletons, clôturer seulement si leurs premiers instants de synchronisation sont séparés d’au moins deux pas et leurs états terminaux diffèrent ; sinon branche morte. Témoins : deux singletons sans condition, longueur et histogramme appariés, invariance après suffixe futur. Deux relectures synthétiques. Aucun prix ni apprentissage. Contraster temps écoulé et effet de l’ordre si support suffisant.
