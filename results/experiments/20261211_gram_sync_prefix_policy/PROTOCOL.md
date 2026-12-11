@@ -1,0 +1,3 @@
+# GRAM · Changer le dictionnaire, mais figer chaque mot ouvert
+
+Tester deux petits dictionnaires binaires sans ambiguïté, 0/10/11 et 1/00/01. Au début d’un mot, choisir le dictionnaire selon l'identité du token précédent, jamais après lecture des prochains bits. L’état d’un mot ouvert peut être sérialisé et repris à travers une frontière de paquet. Vérifier la réversibilité exacte sans proposer de prévision. Témoin : dictionnaire fixe et réinitialisation de la mémoire de paquet. Énumération synthétique.
