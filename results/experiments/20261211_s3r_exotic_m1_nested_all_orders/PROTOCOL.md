@@ -1,0 +1,3 @@
+# H1-1311 · Traiter les quarts simultanés comme des paquets
+
+Même origine t−3 h, douze quarts, seuils prix ±10 pb et proxy volume ±15 % que H1-1309. Lire les deux permutations de chaque quartz simultané et conserver tous les états compatibles, pas un tie-break global. Une date n'est émise que lorsque toutes les lectures survivantes se ferment à cet instant ; si le type extérieur diffère, le masquer et marquer sa neutralité. Témoin qui ignore les simultanéités dans le même parseur, durée seule et histogramme, Ridge TRAIN 2013–16 primaire et 2015–16 auxiliaire. CUT sur 43 800 origines, embargo 20 heures, seuil au prior et bootstrap mensuel. Rejouer l’énumération JS puis deux exécutions, réserve fermée.
