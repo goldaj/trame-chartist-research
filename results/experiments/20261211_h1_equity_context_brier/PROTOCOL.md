@@ -1,0 +1,3 @@
+# H+1 · Les mêmes directions peuvent cacher des probabilités différentes
+
+Rejouer les tables déjà gelées du [contexte actions](../20261211_h1_equity_context_gate/PROTOCOL.md), sans changer de cellule ni de lissage. Exposer uniquement les erreurs de Brier agrégées (moyenne de (p−y)^2, plus bas = mieux) des probabilités lissées. Repli hors cellules admissibles sur la probabilité CUT ; comparaison CUT brute, table CUT seule, S&P, S&P + excès NVDA et excès retardé. Score apparié sur le même MONITOR ; incertitude descriptive par bootstrap des séances actions entières, sans supposer que les heures d’une même séance sont indépendantes. Remplacement des vérités MONITOR ne doit pas changer les probabilités. Ne pas inférer un gain de direction ni chercher un autre seuil.
