@@ -1,0 +1,5 @@
+# WORLD · Le réveillon hérite de deux horloges macro différentes
+
+Selon la [frise H.8 du Fed](../20261211_world_h8_december_holiday_clock/REPORT.md), la publication planifiée du 31 décembre 2020 rend le nouveau bulletin utilisable dans la règle horaire à 22 h UTC. Le [communiqué PMMS du 31 décembre](../20261211_world_freddie_pmms_yearend_fee_state/REPORT.md), daté mais à l’heure exacte non vérifiée, reste à la porte conservatrice du 1ᵉʳ janvier 06 h UTC. **Huit origines horaires** portent donc le nouveau H.8 accompagné du PMMS du 24 décembre. À minuit le 1ᵉʳ janvier, la même dissociation existe en journalier.
+
+Ce sont des états effectivement admis par le protocole conservateur, pas une affirmation de disponibilité réelle plus tardive des données hypothécaires. Une clé de date commune détruirait une transition observable dans le replay et risquerait une anticipation : stocker indépendamment par bloc période observée, publication, porte et âge. Aucun score BTC. [Protocole](PROTOCOL.md) · [Code](check.js) · [Mesures](metrics.json), deux calculs identiques.
