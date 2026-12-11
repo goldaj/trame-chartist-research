@@ -1,0 +1,5 @@
+# D1-1237 · Les dates CFE seules ne couvrent pas assez d’erreurs TWIN
+
+Sur le segment documenté de **455** jours, la fenêtre **72 h après l’avis** couvre 140 origines dont **72 erreurs TWIN**. Même en corrigeant parfaitement ces 72 erreurs et en gardant TWIN partout ailleurs, le plafond sur les **1 826** jours de référence est de **58,377 %** ; le repère est à 54,521 %. La fenêtre de 24 h couvre 53 jours et 24 erreurs, plafond **55,792 %**. À 72 h, substituer la date d’effet donne un plafond de **57,606 %**, décaler la date d’annonce d’une semaine **57,521 %**.
+
+Ce ne sont pas des gains de prévision. Aucun montant de marge ni modèle n’a été utilisé. L’archive est partielle et le filtre d’horloge est une hypothèse conservatrice : élargir le nombre d’éditions et vérifier les valeurs par contrat avant d’évaluer une prévision, plutôt que d’ajuster ce calendrier seul. Deux relectures identiques, réserve fermée. [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/d1_cfe_notice_calendar_ceiling_1237.py) · [Métriques](metrics.json).
