@@ -1,0 +1,1 @@
+Comparer Duval à une partition indépendante qui énumère la première décomposition lexicographiquement non croissante en facteurs strictement minimaux parmi leurs suffixes. Tester les deux alphabets ; mesurer la direction de fusion, l’amplitude gagnée et perdue. Pas de score BTC.
