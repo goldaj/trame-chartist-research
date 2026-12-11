@@ -1,0 +1,3 @@
+# H1-1306 · Regroupements déphasés sur support identique
+
+Scinder 180 minutes closes à t−3 h en douze rendements de 15 minutes. Sur les préfixes pairs de 6 à 12, comparer le vote des signes des rendements de paires et celui des mêmes observations regroupées avec un décalage d’un pas et des singletons aux extrémités. Première opposition stricte : conserver horloge et deux signes. Témoins histogramme et somme, durée seule, et lecture sur dernier préfixe fixé à douze. Même Ridge sur TRAIN 2013–16 primaire, 2015–16 auxiliaire, embargo 20 heures. Évaluer prévisions au seuil du prior et comparer à CUT sur 43 800 origines, bootstrap mensuel. Confronter l’implémentation au coupeur GRAM exhaustivement à six/huit pas, double replay ; pas d’accès à la réserve.
