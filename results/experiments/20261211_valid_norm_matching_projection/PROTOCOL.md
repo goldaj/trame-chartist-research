@@ -1,0 +1,3 @@
+# VALID — Projection et recouvrement des deux appariements
+
+Analyser la fixture Manhattan/Chebyshev sans marché. Vérifier exhaustivement sur les 65 536 quadruplets deux formules indépendantes : différence direct–croisé en Manhattan comme somme des deux écarts 1D valant ±deux fois le recouvrement des intervalles ; Chebyshev comme demi-somme des écarts sur projections x+y et x−y. Parmi les 320 oppositions strictes, compter celles avec quatre points distincts, coordonnées qui varient dans les deux paires, et axes projetés qui contribuent effectivement. Deux relectures ; ce test ne modifie pas le prédicat GRAM et ne constitue pas un signal BTC.
