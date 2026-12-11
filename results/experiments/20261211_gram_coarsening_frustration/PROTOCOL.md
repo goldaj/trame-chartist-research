@@ -1,0 +1,3 @@
+# GRAM · Opposition entre deux regroupements du même préfixe
+
+Comparer vote des signes des groupes par deux à partir de la première observation, et vote des mêmes observations regroupées avec un décalage d’un pas et un singleton de chaque côté. Le support complet doit rester exactement le même : pas d’imputation. Première opposition stricte lors d’un préfixe pair de longueur au moins six. Les segments ouverts n’émettent ni frontière fictive ni sens. Témoins : support et histogramme des mouvements, même durée, et découpage fixe. Exiger une collision synthétique sur histogrammes, invariance à un facteur positif, équivariance au signe, et impossibilité de déplacer une clôture en changeant le futur. Aucun entraînement sur ce cycle.
