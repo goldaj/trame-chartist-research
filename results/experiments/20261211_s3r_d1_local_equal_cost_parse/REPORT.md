@@ -1,0 +1,5 @@
+# D1-1090 · Deux lectures de même coût
+
+Port exact de H1-1190 sur les bougies quotidiennes UTC. 813 clôtures sur 1 826 jours ; 660 motifs actifs en TRAIN principal, condition d’ajustement satisfaite. **54,182 % contre TWIN 54,521 %**, soit −0,339 point (IC apparié [−1,576 ; +1,002]). La version sans égalité de coût obtient 54,275 %, la route locale 54,580 %. Le TRAIN étendu à 2012 passe à 54,699 %, mais le TRAIN court tombe à 53,639 % : signe du gain non reproductible selon le train. Le volume donne 54,495 % et un meilleur Brier sans battre le score directionnel TWIN.
+
+Deux exécutions identiques, sentinelles UTC réussies. Code `research/token_grammar/local_equal_cost_parse_d1_1090.py` ; règle et témoins d’inversion figés, t−2j et embargo 20j ; réserve fermée, pas de prévision par cas publiée.
