@@ -1,5 +1,7 @@
 # Analyses et preuves expérimentales
 
+- [D1-1242](../results/experiments/20261211_s3r_d1_dvol_absorption_gate/REPORT.md) : DVOL 55,586 % contre TWIN 56,355 % sur 264 mêmes jours, deux nouvelles erreurs et aucune correction.
+
 - [H1-1337](../results/experiments/20261211_h1_quote_refill_second_grid/REPORT.md) : Reconstitution Bitstamp 50,197 % comme le témoin de cadence, sous le bras retardé 52,732 % sur 80 heures appariées.
 
 - [D1-1241](../results/experiments/20261211_s3r_d1_third_source_budget/REPORT.md) : À moitié du plafond précédent, il faut encore au minimum 46–55 nouvelles corrections parfaites.
