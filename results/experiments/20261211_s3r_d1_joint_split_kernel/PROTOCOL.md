@@ -1,0 +1,3 @@
+# D1-1223 · Des interactions non linéaires aident-elles le découpage LZ ?
+
+Geler exactement champs et cohortes de D1-1222 : 1 826 jours bonus TWIN sur parcours horaires uniquement jusqu’à t−2d, garde UTC, TRAIN avant 2017, réserve fermée. Comparer Ridge linéaire et Ridge sur approximation à fréquences fixes du noyau gaussien (32, 128, mêmes 32 premières fréquences, graine 20261211, standardisation TRAIN, dimension normalisée, lambda 0,1). Primaire 32 et TRAIN 2013+ ; 128 et TRAIN 2015+ secondaires. Réutiliser témoins de contenu sans changer aucune règle, mêmes familles aux mêmes dimensions et mêmes dates. Score et IC mensuel apparié. Vérifier la réplique du Ridge de D1-1222, deux relectures, CPU à un fil. Un autre décodeur ne crée pas une grammaire.
