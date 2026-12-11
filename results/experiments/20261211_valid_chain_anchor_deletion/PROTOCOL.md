@@ -1,0 +1,1 @@
+Vérifier la perte d’ancre croissante par une définition indépendante : retirer une position, recalculer la longueur maximale par patience, marquer cette position si la longueur baisse. Comparer les premières frontières sur 4^8 mots et quantifier le nombre d’ancres à la veille. Aucun BTC.
