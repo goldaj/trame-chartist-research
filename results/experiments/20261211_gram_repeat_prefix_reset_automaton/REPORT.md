@@ -1,0 +1,5 @@
+# GRAM · Deux mots changent radicalement la resynchronisation
+
+Le dictionnaire de D1-1217 a **14 états accessibles** et **164 sous-ensembles** accessibles avant ou à la première synchronisation. Deux états finaux possibles : dernier symbole 2 après `0011011011` (10 bits), ou dernier symbole 1 après `001100111100` (12 bits). Le dictionnaire courant est 0 dans les deux cas, mais cette valeur **ne suffit pas** pour reconstruire les prochaines transitions. Les deux états ont le même préfixe vide ; `10` ferme le symbole 1 et bascule ensuite de politique seulement si le dernier symbole était déjà 1.
+
+Seuls **61 / 4 096** mots de 12 bits (**1,49 %**) synchronisent toutes les histoires admissibles, contre 3 856 / 4 096 dans le cas à un mot. Cela déconseille de filtrer par synchronisation sans vérifier la couverture historique. Pas de score de marché ; deux sorties identiques. Vérification du parseur littéral sur toutes les longueurs jusqu’à 8 et parcours exhaustif des sous-ensembles. [Protocole](PROTOCOL.md) · [Code](repeat_prefix_reset.js) · [Métriques](metrics.json).
