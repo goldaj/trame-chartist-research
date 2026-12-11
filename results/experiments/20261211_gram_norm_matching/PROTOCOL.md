@@ -1,0 +1,5 @@
+# GRAM — Deux métriques, deux appariements préférés
+
+Sur deux paires temporelles de points bivariés (rangs 0–3), la paire source est constituée des deux premiers points, la paire cible des deux derniers points observés. Appariement direct ou croisé selon la somme sur les deux liens. Premier préfixe 4–5 où les deux sommes d’écarts absolus (Manhattan) et les deux maxima coordonnée par coordonnée (Chebyshev) préfèrent strictement des appariements opposés. Les égalités n’émettent rien ; chacun des deux liens optimaux est observé au moment de la clôture. Contrairement à MIRRORCROSS, l’opposition est simultanée et résulte de métriques différentes, pas d’un basculement temporel de préférence avec une métrique fixe.
+
+Fixture exhaustive de 16⁵ mots ; recenser aussi les neuf combinaisons de signes pour les 16⁴ paires sans trou. Exiger une collision clôture/non-clôture à mêmes deux histogrammes marginaux de chaque paire, et vérifier que permuter les deux cibles inverse les deux écarts, sans modifier une clôture déjà émise par prolongement. Deux relectures ; pas de marché ; pas de réglage si échec.
