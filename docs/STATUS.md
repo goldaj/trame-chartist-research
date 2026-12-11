@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **397 grammaires distinctes**, **2 108 cycles et audits** (1104 horaires, 1004 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **397 grammaires distinctes**, **2 109 cycles et audits** (1105 horaires, 1004 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : TRIANGLES À PIVOT FIXE](../results/experiments/20261211_s3r_exotic_cycle_vertex_triangles/REPORT.md) : 5 414 clôtures avec triangles ; 55,623 % contre 55,714 % CUT.
 - [J+1 : SOMMET COMMUN AUX CYCLES](../results/experiments/20261211_s3r_d1_cycle_vertex_bottleneck/REPORT.md) : 397 clôtures ; 53,639 % contre 54,521 % TWIN.
 - [H+1 : SOMMET COMMUN AUX CYCLES](../results/experiments/20261211_s3r_exotic_cycle_vertex_bottleneck/REPORT.md) : 9 048 clôtures ; 55,637 % contre 55,714 % CUT.
 - [J+1 : CHOIX DE RECOLORATION](../results/experiments/20261211_s3r_d1_online_coloring_repairs/REPORT.md) : 1 à 4 réparations possibles ; 53,800 %, mêmes décisions sans le champ.
