@@ -1,0 +1,1 @@
+Comparer communiqué opérateur, lettre au Congrès et avis de marché ; calculer le retard avec `node check.js`. Pas de modèle ni de score BTC.
