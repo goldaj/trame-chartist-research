@@ -1,0 +1,3 @@
+# VALID · Séparer la position finale et l’historique des boucles
+
+Sur toutes les fenêtres de huit lettres, comparer le signe quadratique du chemin restant avec le signe du niveau final et le premier désaccord brut/niveau avec le GRAM. Rechercher un contre-exemple jusqu’à dix lettres. Contrôle mathématique : une boucle de déplacement nul ne peut emporter qu’un effort quadratique pair, puisque x·|x|−x vaut 0 ou ±2. En plus, qualifier séparément une frontière authentiquement sensible aux instants de fermeture : première boucle à effort enlevé non nul qui contredit une boucle non nulle précédente. Aucun fit marché.
