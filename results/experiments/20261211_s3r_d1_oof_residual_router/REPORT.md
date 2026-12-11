@@ -1,0 +1,5 @@
+# D1-1227 · La première correction ciblée abîme TWIN
+
+Sur **1 826 jours**, après **1 434** dates d’apprentissage hors plis, le risque d’erreur suivi d’une inversion à seuil fixe décide autrement dans **517 cas** et atteint **52,247 %** contre **54,521 % TWIN**. Delta **−2,273 points**, IC95 % mensuel **[−4,419 ; −0,225]**. Contexte décalé sept jours **51,420 %**, marge seule **50,965 %**, Ridge résiduel **49,974 %**. La politique primaire bat ses témoins faibles sans approcher le repère.
+
+Réplique exacte du bras *additive* D1-38 (référence TWIN du projet), embargo vingt jours, origines à J−1 et deux relectures identiques. Nul besoin de rendre le seuil plus flexible sur le lot déjà vu. Le prochain essai devra qualifier la sélectivité et le taux de fausses corrections sur TRAIN/VALID seulement avant de juger l'impact. Aucun résultat confirmé, aucune nouvelle grammaire et réserve fermée. [Protocole](PROTOCOL.md) · [Métriques](metrics.json) · [Code](../../../research/token_grammar/d1_oof_residual_router_1227.py).
