@@ -1,0 +1,3 @@
+# KC Fed LMCI · éditions originales T4 2015
+
+Trois classeurs d’époque relus à l’identique. Octobre publie septembre (niveau −0,100 ; momentum +0,667), novembre publie octobre (−0,056 ; +0,729), et décembre publie novembre (−0,113 ; +0,951). Les premières impressions ne changent donc pas de signe pour le niveau. Il ne faut pas substituer à octobre 2015 une impression plus récente simplement parce qu’elle correspond au même mois d’observation. Les heures de diffusion restent inconnues. Aucun ajustement. [Catalogue primaire](https://www.kansascityfed.org/data-and-trends/labor-market-conditions-indicators/).
