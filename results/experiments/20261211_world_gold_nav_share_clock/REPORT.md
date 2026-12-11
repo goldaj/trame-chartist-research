@@ -1,0 +1,9 @@
+# WORLD — La valeur liquidative n’est ni le fixing ni un prix intrajournalier
+
+Le [10-K GLD 2021, « Critical Accounting Policy »](https://www.sec.gov/Archives/edgar/data/1222333/000119312521340496/d121499d10k.htm) sépare deux calculs : fixation PM (à défaut de prix communiqué avant midi à New York, recours au benchmark le plus récent, sous réserve d’exception) et valeur **par part**, dont le dénominateur est le nombre de parts à la clôture Arca. Il décrit la publication du fonds les jours de séance normale, pas sa première minute d’accès historique. Une valeur liquidative finale tirée d’une archive journalière ne doit donc pas être estampillée à l’heure de début de l’enchère ; sur séance core ordinaire, il y a déjà un écart théorique de **5 à 6 h** jusqu’au dénominateur de clôture.
+
+La [page GLD](https://www.spdrgoldshares.com/usa/gld/) distingue une estimation intraday issue du milieu bid/ask au comptant, la NAV et un cours spot relevé à **16 h 30 New York**. Son libellé de fenêtre de fixation ne qualifie pas le fichier historique comme source temps réel. Autre témoin : le [prospectus WGLD d’avril 2021](https://www.sec.gov/Archives/edgar/data/1799858/000138713121004581/wgld-424b3_041521.htm) décrit un indice WGIX vers **19 h New York**, pas le flux indicatif toutes les 15 secondes ; il précise que les valeurs de WGIX avant le **3 novembre 2020** sont rétrospectives.
+
+Pour le token or, séparer quatre champs : dernier prix de bourse observé, fixing horodaté, NAV finale effectivement observée, indice du jour effectivement diffusé. Les deux derniers restent masqués en intrajournalier tant qu’aucun reçu horodaté ne justifie leur présence. Les bornes théoriques sont des planchers, pas des garanties d’accès. Pas de prix récupéré ou redistribué, pas de test BTC.
+
+[Horloges théoriques](../20261211_world_gold_dst_crossclock/REPORT.md) · [Données d’audit](METRICS.json).
