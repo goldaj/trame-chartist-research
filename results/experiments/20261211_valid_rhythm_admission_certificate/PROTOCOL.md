@@ -1,0 +1,3 @@
+# VALID — Pourquoi la grille nouvellement admise peut survenir
+
+Garder tous les prédicats du test musical, prolonger seulement la fenêtre exhaustive de 12 à 16 lettres sans données BTC. Vérifier pour chaque grille nouvellement admise et optimale qu’elle prévoyait le contraire du dernier bit, possédait exactement une impulsion de trop ou de moins au pas précédent selon ce bit, et aurait coûté une erreur en moins sans cette contrainte antérieure d’égalité des comptes. Distinguer cas où le prochain désaccord dépend effectivement d’une nouvelle grille et cas où les anciennes grilles divergeaient déjà. Vérifier la reproduction exacte des 321 clôtures jusqu’à longueur 12 (pondérées par leurs prolongements). Deux relectures, rapports de soutien synthétique seulement.
