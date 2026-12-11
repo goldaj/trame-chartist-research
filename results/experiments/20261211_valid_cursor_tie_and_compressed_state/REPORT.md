@@ -1,0 +1,5 @@
+# VALID · État réduit et effet du départage à deux curseurs
+
+La table à quatre états (position de l’autre curseur) reproduit l’optimum de la table à 16 paires. Parmi 65 536 mots, 0 divergence de frontière, retard ou regret. L’inversion des coordonnées 0↔3 et 1↔2 avec inversion du départage donne 0 écart de symétrie.
+
+Sans égalité avant frontière, on trouve tout de même 6400 fermetures (exemple {"w":"10010000","n":4,"gap":1,"f":0,"lag":1}). Les deux départages ferment au même endroit sur 6488 mots ; le départage d’origine seul ferme sur 14502, les deux ferment à des endroits différents sur 2230. Répartition des regrets à la fermeture : {"1":23185,"2":35}. Une frontière propre au départage n’est pas à compter comme deux grammaires ; le témoin sans égalité reste important pour juger la dépendance au code. Aucun fit. [Protocole](PROTOCOL.md) · [Code](check.js) · [Mesures](metrics.json), deux relectures synthétiques exactes.
