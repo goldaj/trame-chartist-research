@@ -1,0 +1,1 @@
+Qualification de la disponibilité de deux fenêtres positives pré-2022 de cinq minutes, sans sélection de signal : 18 décembre 2017 et 10 novembre 2021 à 12 h UTC. Compter la couverture, les tailles des tableaux et horodatages ; ne pas exécuter le JavaScript retourné. Aucun fit ; ne pas déduire la sémantique des tranches uniquement de la longueur.
