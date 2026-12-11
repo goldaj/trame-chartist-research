@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **418 grammaires distinctes**, **2 184 cycles et audits** (1142 horaires, 1042 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **419 grammaires distinctes**, **2 185 cycles et audits** (1143 horaires, 1042 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : LOBES OPPOSÉS](../results/experiments/20261211_s3r_exotic_cancelled_lobes/REPORT.md) : 66 clôtures ; 36 motifs TRAIN et 39 avec 2012, aucun ajustement.
 - [J+1 : RÉSIDU DE PARITÉ](../results/experiments/20261211_s3r_d1_binary_score_residue/REPORT.md) : 32 résidus à quatre colonnes ; 54,224 %, identique sans ce champ.
 - [H+1 : RÉSIDU DE PARITÉ](../results/experiments/20261211_s3r_exotic_binary_score_residue/REPORT.md) : 832 résidus à quatre colonnes ; 55,715836 %, même score que sans ce champ.
 - [J+1 : RANG BINAIRE DES TROIS VOIX](../results/experiments/20261211_s3r_d1_binary_score_rank/REPORT.md) : 164 clôtures, 61 fenêtres disjointes ; 54,224 %, identique après masquage.
