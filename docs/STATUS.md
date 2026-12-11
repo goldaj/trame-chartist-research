@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **432 grammaires distinctes**, **2 213 cycles et audits** (1157 horaires, 1056 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **432 grammaires distinctes**, **2 214 cycles et audits** (1157 horaires, 1057 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : TEMPO RÉADMIS APRÈS CONFIRMATION](../results/experiments/20261211_s3r_d1_rhythm_confirmation_fork/REPORT.md) : 167 clôtures ; 53,902 %, même score sans les champs d’admission, sous TWIN.
 - [H+1 : TEMPO RÉADMIS APRÈS CONFIRMATION](../results/experiments/20261211_s3r_exotic_rhythm_confirmation_fork/REPORT.md) : 4 397 clôtures ; 55,652 %, sous CUT et sous le masquage.
 - [J+1 : CHEMIN OPTIMAL CONTRE MASSE](../results/experiments/20261211_s3r_d1_path_mass_split/REPORT.md) : 948 clôtures ; 52,970 %, aucune amélioration avec le routeur.
 - [H+1 : CHEMIN OPTIMAL CONTRE MASSE](../results/experiments/20261211_s3r_exotic_path_mass_split/REPORT.md) : 25 606 clôtures ; 55,663 %, même score sans la lecture du meilleur chemin.
