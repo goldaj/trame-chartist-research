@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1307](experiments/20261211_s3r_exotic_m1_inventory_matching/REPORT.md) : Files à expiration : 55,674 % contre CUT 55,714 % et histogramme 55,686 %.
+
 - [D1-1205](experiments/20261211_s3r_d1_h1_sixhour_coarsening/REPORT.md) : Regroupement par paires déphasées : 52,784 % contre TWIN 54,521 %, histogramme 52,987 %.
 
 - [H1-1306](experiments/20261211_s3r_exotic_m1_coarsening_frustration/REPORT.md) : Regroupements déphasés : 55,575 % contre CUT 55,714 % et témoin fixe 55,637 %.
