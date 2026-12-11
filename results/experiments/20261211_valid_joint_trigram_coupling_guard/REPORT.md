@@ -1,0 +1,5 @@
+# VALID · La garde masque une rupture immédiate du couplage
+
+À couplage parfait constant, aucune vraie nouveauté conjointe dont les deux marges sont connues. Lorsque les canaux deviennent parfaitement opposés dès la première lettre de test, la frontière avec garde apparaît dans **0,00 %** des fenêtres contre **99,80 %** sans garde. Avec le même choc deux lettres plus tard : **97,76 %** avec garde. Le garde écarte ainsi précisément les ruptures qui surviennent avant toute situation reconnue dans le nouveau segment.
+
+À canaux indépendants et sans choc, la garde ferme déjà sur **79,34 %** des trajectoires (sans garde 99,24 %), donc la frontière n’identifie pas un changement de régime à elle seule. Avec bruit stable de 1/8 elle ferme sur 60,76 %, contre 82,49 % après passage à 7/8 au troisième pas. Ces taux synthétiques ne sont pas des taux de prévision. Il faut garder garde, ablation et désynchronisation dans le test marché. [Protocole](PROTOCOL.md) · [Code](check.js) · [Mesures](metrics.json), deux relectures synthétiques exactes.
