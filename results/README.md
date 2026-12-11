@@ -1,5 +1,7 @@
 # Analyses et preuves expérimentales
 
+- [D1-1238](../results/experiments/20261211_s3r_d1_lmci_origin_corrected/REPORT.md) : Horloge LMCI corrigée, 60 éditions prématurées à J+1 ; 49,539 % contre TWIN 54,521 %.
+
 - [D1-1237](../results/experiments/20261211_s3r_d1_cfe_notice_calendar_ceiling/REPORT.md) : Le calendrier CFE donne un plafond oracle de 58,377 %, sans test des montants.
 
 - [D1-1236](../results/experiments/20261211_s3r_d1_venue_oracle_pair_replay/REPORT.md) : 18 corrections communes Bitstamp/Bitfinex, plafond exact de l’oracle 59,769 % sur 730 jours.
