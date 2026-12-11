@@ -1,0 +1,3 @@
+# VALID · appariement planaire par pile d’annulation
+
+Geler 11 décembre 06:29 UTC. Vérifier si la frontière H1-1174/J+1 correspond exactement à un résidu non vide en réduisant de façon adjacente les lettres opposées d’une même voix, à bilan libre nul après un accord antérieur. Banc exhaustif 65 536 mots, chaque préfixe pair ; comparaison sans remplacer la définition de référence. Isoler la taille du résidu aux premières fermetures. Pas de patch de candidats gelés, aucun nouvel ajustement, aucune donnée marché ni réserve.
