@@ -1,0 +1,5 @@
+# Le chiffre public des coupures texanes est arrivé après l’événement
+
+Le [communiqué d’ERCOT](https://www.ercot.com/news/release?id=9c552983-008a-3906-8066-8b76315ed3e7) indique que les coupures tournantes ont commencé vers **1 h 25 CST** le 15 février 2021. Sa [lettre de mars au Congrès](https://www.ercot.com/files/docs/2021/03/23/ERCOT_Response_to_House_Energy__Commerce_Committee_3.18.21.pdf#page=7) précise que le communiqué chiffrant environ **10,5 GW** de charge coupée est sorti à **4 h 37 CST**, soit 192 minutes plus tard. Il a aussi existé des notifications initiales sur l’état d’urgence, mais leur heure exacte et leur contenu ne sont pas établis ici. La lettre atteste l’heure ; elle n’entre pas comme donnée contemporaine du modèle.
+
+Avec une minute de marge et des origines horaires UTC, ce **chiffre** ne peut entrer qu’à **11 h UTC**, et non à **8 h UTC** si on l’adosse à tort à l’événement. Un [avis de marché séparé](https://www.ercot.com/services/comm/mkt_notices/archives/5196) indique aussi une panne de diffusion email ; l’existence d’une page ne prouve pas une réception par email. Aucune conclusion de prédiction BTC.
