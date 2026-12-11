@@ -1,0 +1,3 @@
+# H1-1268 · Une seule lettre ancienne gouverne l’avantage séquentiel
+
+[Fixture](../20261211_gram_prequential_delete_hinge/REPORT.md), [audit](../20261211_valid_prequential_delete_hinge/REPORT.md). Demi-comptes, ordre 1 vs ordre 0, sur la dernière lettre déjà observée (pas la cible BTC), première longueur 5–8. Tester l'inversion par exactement une suppression intérieure qui conserve les extrémités de l'historique. Témoins tout avantage ou toute inversion (pas forcément unique), fenêtre fixe, mot renversé, mèche retardée, activité, histogramme, durée et suppression du numéro de pivot sur même masque. 43 800 origines, CUT à seuil inchangé, t−3 h, coupures TRAIN antérieures à la fenêtre monitorée et réserve fermée, deux relectures mono-fil ≤60 s.
