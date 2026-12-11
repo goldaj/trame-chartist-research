@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1304](experiments/20261211_s3r_exotic_m1_two_quarter_opposition/REPORT.md) : Deux quarts d’heure d’opposition prix–volume : 55,714 % comme CUT, malgré 740 décisions changées.
+
 - [D1-1203](experiments/20261211_s3r_d1_h1_conditional_density/REPORT.md) : Mélange génératif : 50,097 % à quatre composantes ; 52,937 % à une, contre TWIN 54,521 %.
 
 - [D1-1202](experiments/20261211_s3r_d1_h1_extra_trees_capacity/REPORT.md) : Forêt sur token fixe : 52,054 % avec 192 arbres TRAIN long, sous TWIN 54,521 %.
