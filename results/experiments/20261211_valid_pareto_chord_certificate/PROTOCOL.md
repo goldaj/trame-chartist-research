@@ -1,0 +1,3 @@
+# VALID — Certificat géométrique de trois points pour le front non soutenu
+
+Pour chaque point non dominé du test GRAM 0–3, chercher indépendamment une corde reliant deux points de part et d’autre de son abscisse et passant strictement au-dessus. Comparer au calcul d’intervalle des poids exact sur les 65 536 suites, rapporter toute divergence, distinguer strictement corde haute et coïncidence. Vérifier si l’interdiction d’un record marginal est redondante sous les autres conditions du premier arrêt. Rapporter l’écart vertical maximal exact en fraction, et les occurrences par fraction sur les 364 clôtures. Pas de nouvel ajustement ni source de marché ; deux relectures.
