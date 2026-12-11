@@ -1,4 +1,4 @@
-# Registre · 514 grammaires distinctes vérifiées au sens retenu
+# Registre · 515 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -655,3 +655,5 @@ Retour de faisabilité de contraintes de différence dans un cycle de phases ; l
 - [H1-1247](../../results/experiments/20261211_s3r_exotic_alias_release_stencil/REPORT.md) **STENCILS DÉSAMBIGUÏSANTS** : première unicité d’un chemin de signes lisible au croisement d’un échantillonnage fin et de majorités glissantes, dont chacune est ambiguë séparément.
 
 - [H1-1248](../../results/experiments/20261211_s3r_exotic_two_clock_chord_area/REPORT.md) **AIRES DE CORDE À DEUX HORLOGES** : première opposition des aires orientées d’une même trajectoire entre temps régulier et poids de volume, distincte du signe du déplacement et d’un retard des poids.
+
+- [H1-1249](../../results/experiments/20261211_s3r_exotic_hidden_within_block_area_m1/REPORT.md) **AIRE FINE MASQUÉE PAR AGRÉGATION** : première opposition entre l’aire relative à la corde des minutes et celle du polygone des fins d’heures au même volume total, distincte du changement d’horloge du même trajet.
