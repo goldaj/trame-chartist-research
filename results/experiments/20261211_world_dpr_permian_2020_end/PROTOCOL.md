@@ -1,0 +1,3 @@
+# WORLD · Permian, originaux juillet–décembre 2020
+
+Geler 11 décembre 06:26 UTC. Repartir du juin 2020 vérifié puis qualifier juillet à décembre dans les archives EIA originales. Séparer signe déclaré et révision au même mois, avec le signe négatif d’avril–juin comme nouvelle diversité de contexte, pas comme prédiction. Source brute SHA-256, rejet redirection ou millésime inadéquat. Horloges conservatrices H lendemain 06:00 UTC, J surlendemain 00:00 UTC. Ne pas recoller les trous ; ne pas réutiliser 2019 comme nouvelle sélection ; aucune jointure avec BTC ni aucun fit avant qualification séparée. Réserve fermée.
