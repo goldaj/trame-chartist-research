@@ -1,0 +1,5 @@
+# Le signe et l’intensité cessent d’avoir la même mémoire
+
+Avec deux voies binaires (signe et fort/faible), **7 464 des 65 536 mots** ferment : elles expliquaient chacune le passé avec le même nombre de retards, puis une seule en exige au moins deux de plus (11,39 %). Le saut simple d’au moins une voie se produit dans 58 647 mots et le saut exclusif sans la garde 48 346 fois. Les deux voies prennent le rôle du saut à fréquence identique dans cette fixture uniforme, sans préjuger du marché.
+
+Exemple `(3,1,1,0)` : après trois lettres, une récurrence à un retard suffit dans chaque voie ; la dernière exige trois retards pour l’intensité, mais toujours un pour le signe. Cela mesure la mémoire nécessaire pour reproduire des lettres passées, pas la qualité de prédiction. Aucun ajustement ni score BTC.
