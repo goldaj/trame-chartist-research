@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : CLAUSES PALINDROMIQUES](experiments/20261211_s3r_d1_palindrome_clause_order/REPORT.md) : 351 clôtures ; 53,826 %, sous TWIN même en se limitant aux clôtures.
+
 - [H+1 : CLAUSES PALINDROMIQUES](experiments/20261211_s3r_exotic_palindrome_clause_order/REPORT.md) : 9 120 clôtures ; 55,713 %, ni gain robuste ni avantage sur l’histogramme global.
 
 - [J+1 : SENS DU CONFLIT DE TRANSPORT](experiments/20261211_s3r_d1_pulse_transport_side/REPORT.md) : 1 216 clôtures ; 54,393 %, sous TWIN et égal à l’histogramme local.
