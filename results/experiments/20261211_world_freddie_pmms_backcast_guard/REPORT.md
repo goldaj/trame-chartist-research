@@ -1,0 +1,7 @@
+# WORLD · Un taux PMMS daté de 2005 peut être un calcul publié en 2022
+
+La [note méthodologique de Freddie Mac](https://www.freddiemac.com/research/insight/20221103-freddie-macs-newly-enhanced-mortgage-rate-survey) décrit une nouvelle série calculée à partir des demandes de prêts, reconstruite en arrière jusqu’à janvier 2005. La [comparaison officielle](https://www.freddiemac.com/research/pdf/202210-Note-PMMS-07.pdf#page=6) rapporte pour le fixe 30 ans un écart moyen de l’ordre de 6,6 points de base et un écart-type de 7,4 sur 2005–21 entre les méthodes. La date de mesure seule ne rend donc pas cette série admissible au replay.
+
+La [fiche officielle actuelle](https://www.freddiemac.com/pmms) situe la bascule au 17 novembre 2022 et l’arrêt de la publication des taux variables et des frais/points en novembre 2022. Son horaire actuel de midi ET n’est pas à rétroprojeter : notre [preuve pour le 10 décembre 2020](../20261211_world_freddie_pmms_dec10_original_clock/REPORT.md) établissait la diffusion à 10 h EST et une porte prudente à 16 h UTC, une heure avant le midi moderne à cette date. Garder millésime original et heure attestée par publication ; masquer les champs absents au lieu de les recomposer.
+
+Le test de barrière accepte une annonce d’enquête pré-2022 et rejette son homologue rétrospectif même si la date observée est identique. Uniquement métadonnées et énoncé de méthode ; aucune ligne de taux réservée lue, aucun score BTC. Deux exécutions identiques. [Protocole](PROTOCOL.md) · [Code](check.js) · [Mesures](metrics.json).
