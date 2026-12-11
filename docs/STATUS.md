@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **553 grammaires distinctes**, **2 488 cycles et audits** (1295 horaires, 1193 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **553 grammaires distinctes**, **2 489 cycles et audits** (1295 horaires, 1194 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1194](../results/experiments/20261211_s3r_d1_deferred_lexicon_availability/REPORT.md) : Lexique à coupes différées : 51,436 % contre TWIN 54,521 % ; durée et âge seuls 54,317 %.
 - [H1-1295](../results/experiments/20261211_s3r_exotic_deferred_lexicon_availability/REPORT.md) : Lexique à coupes différées : 55,547 % contre CUT 55,714 % ; la dernière lettre seule est plus proche de CUT.
 - [D1-1193](../results/experiments/20261211_s3r_d1_linear_approximation_disjoint/REPORT.md) : Coupes linéaires : zéro fermeture pour la règle fine, contrôle de compte 53,605 % sous TWIN 54,521 %.
 - [H1-1294](../results/experiments/20261211_s3r_exotic_linear_approximation_disjoint/REPORT.md) : Coupes linéaires : zéro fermeture pour la règle fine ; témoin de divergence du nombre de coupes 55,629 %.
