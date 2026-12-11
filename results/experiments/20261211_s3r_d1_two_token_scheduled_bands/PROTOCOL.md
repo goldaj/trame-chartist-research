@@ -1,0 +1,3 @@
+# D1-1191 · protocole
+
+Port exact du modèle séquentiel [H1-1292](../20261211_s3r_exotic_two_token_scheduled_bands/REPORT.md) sur bougies D1 UTC complètes agrégées depuis H1, avec précontrôle de minuit. On garde le même alphabet, les mêmes seuils, le même échauffement 64 observations, les mêmes six politiques et les mêmes ablations. Dernière entrée t−2 journées, éligibilité commune, embargo 20 jours, entraînement 2013–16 et fenêtres alternatives 2012/2015. Cible J+1 (1 826 jours) et comparaison TWIN, pas de réserve ni recherche de paramètres nouveaux. Deux replays identiques sur un fil CPU.
