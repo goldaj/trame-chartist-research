@@ -1,0 +1,5 @@
+# J+1 · À minuit, la barre DVOL commence : elle ne se termine pas
+
+Pour les deux dates fixées du 15 avril et du 15 octobre 2021, les quatre champs OHLC journaliers correspondent **exactement** aux 24 barres horaires qui commencent à partir du timestamp. Aucun des quatre champs ne correspond à la composition de la veille (écart maximum **7,29** et **7,16** points). Ces deux réconciliations directes de l'[API officielle Deribit](https://docs.deribit.com/api-reference/market-data/public-get_volatility_index_data) corroborent que le timestamp est une **ouverture UTC** : rejoindre l'OHLC tel quel à minuit introduirait le reste de la journée. L'[audit d'horloge](../20261211_valid_dvol_bar_clock/REPORT.md) doit être appliqué ; un retard additionnel de diffusion n'est pas mesuré par cette cohérence. Pas de preuve qu'une barre rétrospective n’a jamais été révisée.
+
+Quatre requêtes et quatre empreintes, aucun prix, aucun label ni résultat directionnel. `python research/token_grammar/d1_dvol_hour_day_alignment.py`. [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/d1_dvol_hour_day_alignment.py) · [Métriques](metrics.json).
