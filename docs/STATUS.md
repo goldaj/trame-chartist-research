@@ -3,7 +3,8 @@
 ## 10 décembre : reprise H+1 et J+1
 
 - **Rectification d’horloge D1** : les scores initiaux de D1-1191, 1194, 1195, 1198 et 1199 sont remplacés par [le rejeu des vraies clôtures UTC](../results/experiments/20261211_valid_d1_close_clock_replay/REPORT.md). Les références et les calculs horaires ne changent pas.
-- **568 grammaires distinctes**, **2 525 cycles et audits** (1313 horaires, 1212 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **569 grammaires distinctes**, **2 526 cycles et audits** (1314 horaires, 1212 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1314](../results/experiments/20261211_s3r_exotic_m1_phase_envelope_reversal/REPORT.md) : Enveloppes de phase : 55,540 % contre CUT 55,714 %, histogramme 55,672 %.
 - [D1-1212](../results/experiments/20261211_s3r_d1_h1_sixhour_boost32_earlier/REPORT.md) : Boosting 32 : TRAIN 2013–14 à 53,411 %, 2012–14 à 53,343 %, TWIN 54,521 %.
 - [H1-1313](../results/experiments/20261211_s3r_exotic_m1_unique_ordinal_pivot/REPORT.md) : Pivot ordinal commun : 55,663 % contre CUT 55,714 %, 2 677 dates de fermeture TRAIN.
 - [D1-1211](../results/experiments/20261211_s3r_d1_h1_sixhour_unique_ordinal_pivot/REPORT.md) : Pivot ordinal unique : 52,784 % contre TWIN 54,521 %, 56 dates distinctes en TRAIN.
