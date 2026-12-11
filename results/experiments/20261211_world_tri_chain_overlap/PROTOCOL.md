@@ -1,0 +1,3 @@
+# WORLD · Joindre la cadence on-chain au token tri-actifs
+
+Rejouer les fenêtres de BTC/S&P/PAXG inchangées. Exiger une séquence de hauteurs sans trou et observer seulement les événements dont les six successeurs et une heure d’embargo étaient passés. Comparer le nombre de blocs confirmés par heure réelle dans l’intervalle avec le témoin décalé d’une heure et un taux naïf par 24 h. Classe basse <5,5 et haute >6,5 blocs/h. Mesurer couverture, changement de symbole, et séparer fenêtres 23–25 h des autres. Pas de score ni fit.
