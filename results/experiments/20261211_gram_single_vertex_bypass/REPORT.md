@@ -1,0 +1,7 @@
+# GRAM · Quand le graphe survit à la perte d’une lettre
+
+Convertir les mouvements en quatre lettres. Les transitions entre lettres différentes forment un graphe dirigé, sans pondération ni boucles. Quand les quatre sont présentes, attendre un premier préfixe où toute lettre peut rejoindre toute autre mais où retirer au moins une lettre casse cette propriété. Couper au premier préfixe suivant qui reste fortement connexe après la suppression de **n'importe quelle** lettre et de ses arcs. Ne jamais recoller les transitions après la suppression. Le garde utilise seulement le graphe déjà observé ; la condition finale seule est le premier témoin.
+
+Sur les 1 048 576 mots de dix lettres, 6 432 clôtures, dont 1 344 à neuf lettres et 5 088 à dix. (0323120100) ferme à neuf et (3322110000), même histogramme, ne ferme pas. L’ordre inversé change la frontière pour 2 016 mots sur dix lettres. La rareté (~0,61 %) invite à commencer par H+1 ; ne pas ajuster J+1 si moins de 40 exemples actifs en TRAIN. Compression proposée : âge depuis la première forte connexité, nombre de lettres critiques à cette première étape, et nombre d’arcs distincts à la fermeture. Témoins : longueur, degrés minimums **et nombre d'arcs** sans test de suppression, version inversée et premier graphe fortement connexe sans robustesse. Un trou dans les données ne doit jamais créer une transition en recollant les segments.
+
+Aucune donnée de marché ni prédiction utilisée. Rejeu `node research/trame_parallel/gram_single_vertex_bypass.js`.
