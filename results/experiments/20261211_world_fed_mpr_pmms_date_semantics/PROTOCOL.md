@@ -1,0 +1,3 @@
+# WORLD · Date de graphique Fed et date d’annonce Freddie Mac
+
+Rapprocher trois lignes du graphique de politique monétaire Fed de juin 2016 et trois originaux d’époque de Freddie Mac. Vérifier la parité des niveaux et compter le décalage entre dates historiques de tracé et dates publiées, sans supposer de vraie heure d’annonce. Ne pas généraliser un décalage constant aux semaines fériées. Aucun fit.
