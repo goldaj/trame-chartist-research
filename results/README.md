@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1306](experiments/20261211_s3r_exotic_m1_coarsening_frustration/REPORT.md) : Regroupements déphasés : 55,575 % contre CUT 55,714 % et témoin fixe 55,637 %.
+
 - [D1-1204](experiments/20261211_s3r_d1_h1_sixhour_handover/REPORT.md) : Relais six heures : 53,818 % contre TWIN 54,521 %, témoin retardé 52,631 %.
 
 - [H1-1305](experiments/20261211_s3r_exotic_m1_quarter_handover/REPORT.md) : Relais orienté prix–volume : 55,707 % contre CUT 55,714 % ; témoin décalé à 55,758 %.
