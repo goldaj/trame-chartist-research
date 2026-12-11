@@ -3,7 +3,8 @@
 ## 10 décembre : reprise H+1 et J+1
 
 - **Rectification d’horloge D1** : les scores initiaux de D1-1191, 1194, 1195, 1198 et 1199 sont remplacés par [le rejeu des vraies clôtures UTC](../results/experiments/20261211_valid_d1_close_clock_replay/REPORT.md). Les références et les calculs horaires ne changent pas.
-- **559 grammaires distinctes**, **2 501 cycles et audits** (1301 horaires, 1200 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **559 grammaires distinctes**, **2 502 cycles et audits** (1302 horaires, 1200 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1302](../results/experiments/20261211_s3r_exotic_m1_extra_trees_capacity/REPORT.md) : Forêt aléatoire sur tokens minute : 55,688 % avec 192 arbres TRAIN long, contre 55,714 % CUT.
 - [D1-1200](../results/experiments/20261211_valid_d1_close_clock_replay/REPORT.md) : Horloge UTC corrigée et cinq ports rejoués ; aucun des candidats corrigés ne bat TWIN 54,521 %.
 - [H1-1301](../results/experiments/20261211_s3r_exotic_marginal_alternation_joint_stall/REPORT.md) : Alternance conjointe bloquée : 55,657 % contre CUT 55,714 %, histogramme routé devant le token routé.
 - [D1-1199](../results/experiments/20261211_s3r_d1_async_world_refresh_barrier/REPORT.md) : Résultat initial remplacé : 51,869 % après correction de la clôture UTC (D1-1200).
