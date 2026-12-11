@@ -1,0 +1,3 @@
+# H1-1264 · Priorité à la persistance du relief ordinal
+
+[Fixture](../20261211_gram_persistence_birth_override/REPORT.md), [audit](../20261211_valid_persistence_birth_override/REPORT.md). Premier préfixe 5–8 où un pic fini de naissance plus basse est l'unique plus durable ; taille des creux observée à la frontière connue. Témoin hauteur seule sur les mêmes clôtures (sans durée de vie ni écart de naissance), durée de bloc, plus longue durée unique seule, durées différentes sans condition de hauteur, fenêtre fixe, mot renversé et histogrammes. Comparaison sur la même information : lettres causales et t−3 h, 43 800 origines, CUT, embargo TRAIN habituel. Pas d’ajustement si moins de 40 clôtures TRAIN ; deux relectures limitées à 60 s un fil, réserve fermée.
