@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1219](experiments/20261211_s3r_exotic_lead_lag_matching_lock/REPORT.md) : Appariement retardé prix/volume : 55,681 % contre CUT 55,714 %, 4 436 fermetures. Pas de gain.
+
 - [H1-1218](experiments/20261211_s3r_exotic_sandpile_wave_fork/REPORT.md) : Fourche d’avalanche : 55,630 % contre CUT 55,714 %, 16 884 fermetures. Famille SANDPILE, aucun gain.
 
 - [D1-1117](experiments/20261211_s3r_d1_minimax_gap_phase/REPORT.md) : Rupture minimax : 53,224 % contre TWIN 54,521 % ; 457 fermetures. Pas de gain.
