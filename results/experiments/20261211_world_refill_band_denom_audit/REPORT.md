@@ -1,0 +1,5 @@
+# Le remplissage des tranches supérieures ne part pas d’une file vide
+
+Les empreintes des deux semaines initiales sont retrouvées à l’identique. Après rotation du cache, les quatre semaines d’extension ne sont pas rejouées dans ce lot : 56 cas audités sur 160, deux exécutions identiques. Quel que soit le point de coupe ordinal (20, 28, 33), **0 cas sur 56** a une tranche post-bloc vide et **56 sur 56** affichent une hausse de sa part ensuite. Aucun ratio d’augmentation nette ne sort de [0,1] ici.
+
+La hausse n’est donc pas une conséquence arithmétique d’une part initialement nulle sur ces 56 cas. Cela n’écarte ni le mécanisme de sélection des transactions par frais, ni le biais dû aux 20–30 minutes sans nouveau bloc. Le contrôle sans bloc, apparié sur heure et taille, serait une autre question. Aucun fit ni score BTC.
