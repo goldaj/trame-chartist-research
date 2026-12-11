@@ -1,0 +1,5 @@
+# WORLD · Freddie Mac : Thanksgiving ne suit pas le jeudi mécanique
+
+Les communiqués d’origine du [23 novembre 2016](https://freddiemac.gcs-web.com/news-releases/news-release-details/mortgage-rates-move-higher-headed-holiday-weekend/) et du [25 novembre 2020](https://freddiemac.gcs-web.com/news-releases/news-release-details/mortgage-rates-hold-steady-heading-thanksgiving-holiday/) datent tous deux d’un **mercredi**. Une horloge toujours étiquetée jeudi retarderait le signal d’un jour. Le pilote conserve la borne du lendemain 06 h UTC, pas une heure réelle reconstruite.
+
+En 2016, les taux 30 ans fixe, 15 ans fixe et 5/1 variable changent de +9, +11 et +5 points de base, d’après les valeurs précédentes dans l’édition. En 2020, les deux taux fixes ne bougent pas et le variable monte de 31 points de base ; la pente fixe 30 ans moins variable passe de −13 à −44. Un token « taux fixe seul » ne verrait rien changer. Ce n’est pas une preuve que le variable est plus prédictif ; isoler les frais et la composition de l’enquête avant d’exploiter l’écart. Pas de score BTC. Rejeu `node check.js`.
