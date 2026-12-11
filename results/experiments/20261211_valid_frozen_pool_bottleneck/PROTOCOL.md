@@ -1,0 +1,7 @@
+# VALID · Recul stratégique : la grammaire choisie ou l’information manquante ?
+
+Prendre toutes les sorties primaires des onze expériences horaires H1-1316–1326 et dix quotidiennes D1-1215–1224, à partir des instantanés présents, sans choisir d’après le score. Comparer à CUT/TWIN sur leurs dates et seuils exacts. Si une référence diffère, arrêter sur ce fichier au lieu de normaliser ou choisir. Ne pas prendre de variante secondaire.
+
+Sur 2017–21 : taux d’erreurs de la référence réparables par au moins un primaire, plafond omniscient qui choisit parmi les directions existantes, et corrections exclusives. Ce plafond ne borne ni un nouveau signal ni une sortie de combinaison non soumise au choix discret. Sur 2018–21 : CUT/TWIN, moyenne des probabilités, majorité stricte avec départage à la référence, et routeur causal « meilleure précision équilibrée sur les 90 jours révolus », référence prioritaire en cas d’égalité. Les résultats d’entraînement du routeur n’incluent jamais un label dont la clôture est à t ou après. Pas de réglage sur MONITOR, de GPU, d’ordre ou d’accès à la réserve 2022–26. Mesurer proportion de dates où les experts diffèrent et corrections/dégradations, deux lectures identiques et aucun détail par origine en public.
+
+La suite devra distinguer apport d’une source différente, retrait des latences artificielles et performance réellement hors échantillon. Cet audit reste un diagnostic exploratoire, aucun modèle promu.
