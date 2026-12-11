@@ -1,0 +1,3 @@
+# H1-1198 · Paires de phases compatibles, groupe incompatible
+
+Quatre types de déplacement signés donnent phase accumulée modulo 8, arcs de 4 cases faibles ou 5 forts. Après un premier préfixe de deux arcs distincts ou plus en accord global, fermer lorsqu’il n’existe plus de phase commune malgré l’intersection de toute paire. Masque historique courant, pas d’anticipation. Champs durée, délai depuis le garde, certificat triplet ou plus (quadruplet dans le banc), cardinal de l’intersection juste avant. Témoins histogramme, durée, vide sans test des paires, détection limitée aux triplets, ordre inverse, volume, mèche retardée. Fixture exhaustive 4^8, CUT 43 800 origines, trois TRAIN, t−3 h, embargo 20 h. Rejouer deux fois ; ne pas ouvrir la réserve.
