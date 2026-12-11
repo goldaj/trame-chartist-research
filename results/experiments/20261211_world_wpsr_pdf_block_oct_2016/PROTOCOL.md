@@ -1,0 +1,3 @@
+# WORLD — Bloc EIA continu de fin septembre et octobre 2016
+
+Dates de l’index officiel : 28 septembre, 5, 13, 19 et 26 octobre. Bloc continu autour du jeudi 13 pour éprouver l’horodatage et les valeurs de semaine précédente, sans sélection sur le BTC. Appliquer le parseur PDF Table 1 déjà validé : liens explicites, édition et semaine observée, empreintes, colonnes et identités millions de barils avec seuils inchangés. Pour la comparaison adjacente, exiger sept jours entre semaines observées ; pas d’imputation de dates manquantes ni de changement de format. Au plus 10 requêtes de 5 s, relecture locale, CPU mono-fil, 60 s au total. Pas d’ajustement ni d’heure exacte présumée.
