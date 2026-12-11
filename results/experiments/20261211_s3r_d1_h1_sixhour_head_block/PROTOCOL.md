@@ -1,0 +1,5 @@
+# D1-1218 · Premier blocage tête contre sommet
+
+Lot et cible identiques à D1-1217 : 12 paquets de six clôtures horaires, jusqu’à t−2d, BTC/USD, 1 826 jours, réserve fermée. Signe du rendement du paquet (égalité non-hausse), espèce par volume supérieur au paquet précédent, première espèce fixée à 1. Une arrivée annule uniquement l’exact opposé au bout autorisé (premier en file, dernier en pile) ; sinon elle s’ajoute à l’extrémité. Aucun contournement, aucun budget d’âge. Après avoir constaté deux éléments en attente, fermer au premier instant où une seule structure est vide ; le signe du token vaut +1 pour la file, −1 pour la pile. Fixtures exhaustives 4^6, témoins qui séparent les deux sens, aucune future arrivée n’est décisive au moment courant.
+
+Primaire : ridge frugal sur ajout au TWIN, TRAIN 2013+ avant 2017, 2015+ secondaire, même budget et mêmes origines. Témoins : premier retour d’une collection sans ordre, durée seule, espèce alternée indépendante du volume, histogramme. Si support faible, pas de promotion. Précontrôle UTC sur clôtures (D1-1200) ; précision équilibrée et IC mensuel appariés, deux replays.
