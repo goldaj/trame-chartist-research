@@ -1,0 +1,5 @@
+# D1-1225 · Deux appariements plausibles, puis un seul
+
+Douze paquets H1 de six heures. Un paquet + se marie à un − de la même classe de croissance de volume, écart d'au plus quatre paquets, sans contrainte de priorité. À chaque préfixe pair de taille ≥4, compter les appariements parfaits (saturation à trois), ignorer les préfixes déséquilibrés et remettre à zéro l’état au compte nul. Fermer au premier passage de deux solutions ou plus à exactement une au préfixe équilibré suivant ; coder durée/12, présence et signe du dernier paquet. Contrairement à APPARIEMENT-ÉCHÉANCE, première existence ne déclenche pas la frontière. Témoins : sans type, première solution unique sans condition de bascule, durée seule et histogramme. Fixture de permutations exhaustive jusqu'à six ; contre-vérifier inversion du signe.
+
+Bitstamp H1, 72 clôtures causalement jusqu’à t−2d, 1 826 origines D1-1224, CUT non utilisé, TWIN et Ridge à même budget, deux replays et UTC. Minimum 40 occurrences TRAIN long, sinon publier qualification sans fit ; réserve fermée.
