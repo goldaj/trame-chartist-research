@@ -1,0 +1,3 @@
+# VALID · À minuit UTC, la journée d’avis est-elle terminée ?
+
+Vérifier sur les 53 dates d’avis du relevé CFE la différence entre « lendemain à 00:00 UTC » et « première échée UTC après 00:00 Chicago du lendemain local ». Dans le même calendrier, comparer le support des fenêtres de 24 et 72 heures du témoin naïf et du garde-fou (2017 à fin mars 2018), sans prix ni labels. Produire les décalages en heures et les jours UTC communs/uniques ; contrôler les passages heure d'été/hiver avec fixtures historiques. Ne pas transformer le garde-fou en heure de publication attestée.
