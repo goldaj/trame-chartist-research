@@ -1,0 +1,3 @@
+# VALID · Support de reset selon l’information connue au départ
+
+Sur exactement les 4 096 fenêtres binaires de 12 pas du test GRAM, comparer : tout état possible, uniquement au début d’un mot, frontière et dictionnaire 0 connus, frontière et dictionnaire 1 connus. Dans chaque cas, compter passage au premier singleton et nombre de 1. Calculer le taux théorique sous bits iid de poids 1/4, 1/2, 3/4, et vérifier l’emboîtement des supports des deux derniers cas dans le cas « frontière seule ». Aucun marché, aucun ajustement. Une hypothèse de départ n’est utilisable que si elle est réellement observable. Les définitions et conditions sont gelées avant calcul.
