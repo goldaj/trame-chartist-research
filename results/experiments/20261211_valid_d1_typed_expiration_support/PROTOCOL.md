@@ -1,0 +1,3 @@
+# VALID · Support réel des expirations typées
+
+À origine et horloge identiques au contrôle BTC/ETH quotidien, utiliser les huit rendements récents (cinq et douze témoins) aux signes neutres dans ±10 pb. Appliquer le coupeur typé ; distinguer origines, dates de fermeture, signes et redondance. Contrôler ETH retardé d’un jour et duplication exacte de BTC. Exiger 40 événements distincts et les deux signes en TRAIN pour une branche spécifique. Aucun fit ni réserve.
