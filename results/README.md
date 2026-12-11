@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1164](experiments/20261211_s3r_d1_interval_schedule_measure/REPORT.md) : Deux lois d’horloge : 10 fermetures TRAIN long, pas de fit ; TWIN 54,521 % inchangé.
+
 - [H1-1265](experiments/20261211_s3r_exotic_interval_schedule_measure/REPORT.md) : Deux lois d’horloge : 55,673 % contre CUT 55,714 % ; durée seule au même score.
 
 - [D1-1163](experiments/20261211_s3r_d1_persistence_birth_override/REPORT.md) : Persistance du relief : 24 clôtures TRAIN long, pas de fit ; TWIN 54,521 % inchangé.
