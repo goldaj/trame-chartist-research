@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : CONFLIT DES ANCRES](experiments/20261211_s3r_d1_anchor_conflict/REPORT.md) : 516 clôtures ; 51,690 %, sous TWIN et très proche de la durée.
+
 - [H+1 : CONFLIT DES ANCRES](experiments/20261211_s3r_exotic_anchor_conflict/REPORT.md) : 14 361 clôtures ; 55,703 %, même précision équilibrée que la durée.
 
 - [J+1 : DISPERSION DES FILES](experiments/20261211_s3r_d1_queue_dispersion/REPORT.md) : 224 motifs ; 54,249 %, sous TWIN et le témoin durée à 54,647 % brut.
