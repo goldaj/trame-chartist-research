@@ -1,0 +1,3 @@
+# GRAM · Le retour de taille n’implique pas la reconstitution de la même file
+
+Deux exécutions identiques de la [fixture](../../../research/trame_parallel/gram_refill_age_matched_competing.py) séparent reconstitution, déplacement, expiration, censure et ambiguïté. La taille terminale égale ne distingue pas un retour au même prix après déplacement. Avant la réception de l’issue, les mêmes préfixes donnent le même état. Exécuter `python research/trame_parallel/gram_refill_age_matched_competing.py`. La limite de 5 s entre observations est un paramètre synthétique, pas une règle d’admission sur le carnet. Aucun calcul de marché ni score. [Protocole](PROTOCOL.md).
