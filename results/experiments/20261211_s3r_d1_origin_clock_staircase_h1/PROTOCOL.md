@@ -1,0 +1,3 @@
+# D1-1155 — Fraîcheur horaire à cible journalière fixe
+
+La cible TWIN est le signe de o à o+24 h, o étant l’origine quotidienne UTC. Trois blocs de 24 h H1 complètes avec entrée à o−24 h (ancienne), o−6 h, o−1 h (principal), et o (latence nulle idéalisée). Les deux entrées décalées sont des blocs roulants de 24 h, non des jours de minuit ; comparer uniquement les mêmes origines et mêmes étiquettes. Même grammaire D1-1148 et mêmes témoins aire, agrégats, signes ; embargo de 20 jours, trois historiques préfixés, deux replays privés, réserve fermée. Pas de nouveau canon ni de mesure des latences des archives.
