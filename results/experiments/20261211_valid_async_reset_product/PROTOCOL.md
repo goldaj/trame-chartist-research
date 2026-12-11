@@ -1,0 +1,3 @@
+# VALID — Preuve par produit des automates d’écho synchrone
+
+Avant calcul : explorer l’ensemble des états (sous-ensemble du premier lecteur, sous-ensemble du second, âge saturé à 3 depuis le premier singleton), arrêter à la première double synchronisation et vérifier délai ≥2 et états différents pour toute longueur par fermeture de l’espace atteignable. Contrairement à une énumération de mots de longueur 12, la saturation mémorise exactement les seuils 2 et 3 au-delà desquels la valeur ne peut plus diminuer. Rechercher aussi une collision de longueur et d’histogramme entre délais 2 et ≥3 sur les 4 096 mots précédents. Deux relectures synthétiques ; aucun prix ou fit.
