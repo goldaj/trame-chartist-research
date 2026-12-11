@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : PERTE D’ÉQUILIBRE AVEC PRIORITÉ](experiments/20261211_s3r_exotic_priority_tree_height/REPORT.md) : 1 997 clôtures ; 55,727 %, sous durée et histogramme, gain non établi.
+
 - [J+1 : SURCOÛT DE STABILITÉ](experiments/20261211_s3r_d1_stability_price/REPORT.md) : 528 clôtures ; 54,504 % contre 54,521 % TWIN ; témoin libre à auditer.
 
 - [H+1 : SURCOÛT DE STABILITÉ](experiments/20261211_s3r_exotic_stability_price/REPORT.md) : 12 441 clôtures ; 55,645 % contre 55,714 % CUT, route sous son témoin durée.
