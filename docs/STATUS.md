@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **449 grammaires distinctes**, **2 248 cycles et audits** (1174 horaires, 1074 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **450 grammaires distinctes**, **2 249 cycles et audits** (1175 horaires, 1074 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : COÛT D’ACCÈS AUX RETOURNEMENTS](../results/experiments/20261211_s3r_exotic_reversal_access_gap/REPORT.md) : 24 904 clôtures ; 55,682 % contre 55,714 % CUT, sous la route durée.
 - [J+1 : DETTE DE CROISEMENT ENTRE DEUX VOIX](../results/experiments/20261211_s3r_d1_crossing_debt/REPORT.md) : 26 clôtures, 17 en TRAIN ; aucun ajustement du candidat.
 - [H+1 : DETTE DE CROISEMENT ENTRE DEUX VOIX](../results/experiments/20261211_s3r_exotic_crossing_debt/REPORT.md) : 861 clôtures ; 55,691 % contre 55,714 % CUT, sous la durée seule.
 - [J+1 : TROU DE COMPOSITION ENTRE ALIGNEMENTS](../results/experiments/20261211_s3r_d1_common_subseq_hole/REPORT.md) : 20 clôtures ; au plus 35 en TRAIN, sous le seuil de 40 : aucun ajustement.
