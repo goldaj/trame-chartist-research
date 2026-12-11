@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1147](experiments/20261211_s3r_d1_two_clock_chord_area/REPORT.md) : Aire pondérée par volume J+1 : 53,826 % contre TWIN 54,521 %, 108 fermetures ; pas de gain.
+
 - [H1-1248](experiments/20261211_s3r_exotic_two_clock_chord_area/REPORT.md) : Aire pondérée par volume : 55,743 % contre CUT 55,714 %, 2 060 fermetures ; durée seule 55,743 %, aucun gain établi.
 
 - [D1-1146](experiments/20261211_s3r_d1_alias_release_stencil/REPORT.md) : Désambiguïsation multi-échelle à J+1 : 53,665 % contre TWIN 54,521 %, 935 fermetures ; pas de gain.
