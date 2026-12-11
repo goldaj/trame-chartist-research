@@ -1,0 +1,5 @@
+# WORLD · Le bloc emploi rejoué sur le token tri-actifs
+
+Sur **328** fenêtres BTC/S&P/PAXG, **220** voient les niveaux BLS, **203** voient des variations comparables du tableau A. Cela représente **11** publications uniques, **10** avec variations valides. Dans **103** fenêtres issues de **cinq mois**, le chômage baisse sans hausse de participation ; la composition du token ajoute donc une distinction à la lecture simple du chômage. Âge médian de publication **14,6 jours** ; décaler artificiellement son heure de 24 h changerait l’édition dans **11** fenêtres.
+
+Dans **83** des fenêtres où le mois précédent est suivi, substituer sa dernière révision archivée à la valeur connue apporterait de l’information du futur. Ce sont **quatre mois**, pas 83 nouveautés macro. Garder les millésimes séparés et la porte par publication. Code, empreintes des panneaux, deux replays identiques et réserve fermée ; aucun score directionnel. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/world_tri_bls_labor_asof_2021.py) · [Métriques](metrics.json)
