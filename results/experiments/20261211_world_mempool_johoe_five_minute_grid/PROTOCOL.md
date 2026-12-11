@@ -1,0 +1,1 @@
+Tester i=5 sur six heures par jour pour les mêmes dates que i=60. Si les réponses sont bornées et qualifiées, comparer les origines fraîchement couvertes, à marge d’arrivée de 60 s inchangée. Aucun fit.
