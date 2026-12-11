@@ -1,0 +1,3 @@
+# VALID · Le routage local D1-1106 mérite-t-il une promotion ?
+
+Utiliser les archives de prédictions gelées et vérifier leur égalité entre les deux exécutions. À seuil TRAIN inchangé, comparer la route locale du regret à TWIN, au masque sans champ regret, à la durée et à l’histogramme locaux, et au bras global. Bootstrap apparié sur mois UTC 12 000 tirages, borne par défaut conservatrice à 38 comparaisons comme dans l’audit apparié antérieur ; rapporter aussi retraits d’années. Aucun fit, seuil choisi ou accès au-delà de 2021.
