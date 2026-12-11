@@ -1,0 +1,7 @@
+# D1-129 : valider l’utilité des suffixes plutôt que leur fréquence
+
+Les glyphes de D1-129 restent identiques. Inspiré du [tutoriel sur la mémoire variable](https://cloud.r-project.org/web/packages/transitiontrees/vignettes/transitiontrees.html), le nouveau décodeur sélectionne ses branches sur deux blocs internes à l’apprentissage (2015 et 2016), sur la cible direction J+1. Aucun label du moniteur 2017–21 n’intervient dans le choix ou les probabilités. Tous les bras ajustés utilisent la même conversion de probabilité vers TWIN, qui diffère de la version roulante d’origine. Deux exécutions identiques.
+
+Les huit descendants passant leur test local n’ont **aucun parent admissible au premier niveau** : 2 de profondeur 2, 2 de profondeur 3, 4 de profondeur 4, aucun de profondeur 1. Le décodeur hiérarchique s’abstient de corriger les 1 826 décisions et **laisse TWIN à 54,521 %**, comme le placebo hiérarchique vide. Ce n’est pas une amélioration ni une comparaison informative avec le placebo.
+
+Le plus long suffixe fréquent donne **53,640 %** et change 397 directions ; le premier symbole seul donne **53,673 %** et en change 144. Tous deux réduisent légèrement la log-perte face à TWIN, mais dégradent la précision équilibrée. Une autre question serait l’utilité d’interactions de profondeur supérieure sans effet marginal premier niveau. Elle doit être fixée et examinée séparément sur données non utilisées pour choisir cette conclusion, et non réglée sur le moniteur. Pas de nouveau canon ni d’accès à la réserve.
