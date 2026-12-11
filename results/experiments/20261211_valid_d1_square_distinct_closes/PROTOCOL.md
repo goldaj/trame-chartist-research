@@ -1,0 +1,3 @@
+# VALID · Fenêtres glissantes et clôtures réellement différentes
+
+Rejouer les fenêtres 7/12/24 préenregistrées de la ronde BTC/ETH. Pour un premier retour en position k dans n rendements, inférer son horloge à t−3 jours−(n−k) jours. Compter séparément décisions par origine, horloges distinctes, couples horloge–sens et répétition maximale. Ce n’est pas un comptage d’observations indépendantes. Pas de coefficients ni de métrique de prévision, réserve maintenue fermée.
