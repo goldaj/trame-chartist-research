@@ -1,0 +1,3 @@
+# VALID · Écart dans le compteur de grammaires
+
+Le [registre canonique](../../../research/token_grammar/GRAMMAR_REGISTER_20261209.md), blob `3bebcda728331a1499d607618d67632d1c95cc33`, comporte **574 lignes d’entrée `- `**, cohérentes avec son en-tête **574**. Les six dernières entrées D1-1219, 1220, 1221, 1222, 1224 et H1-1327 y figurent déjà : elles ne justifient pas de passer l’en-tête à 580. D1-1218 comporte deux liens identiques dans **une seule** ligne. Le tableau d’état affiche 580 ; cet écart de six entrées reste à réconcilier via l’historique des ajouts et audits de canonisation, sans modifier rétroactivement les protocoles ni inventer d’entrées. Provisoirement : **574 entrées attestées par le registre, total 580 non réconcilié**. Aucun score n’est affecté.
