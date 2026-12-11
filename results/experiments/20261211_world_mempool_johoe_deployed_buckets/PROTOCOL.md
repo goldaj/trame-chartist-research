@@ -1,0 +1,1 @@
+Lire le fichier de présentation effectivement chargé, sans l’exécuter. Identifier la branche de l’URL étudiée, les unités et tailles, et reconstruire la part de taille au-dessus de libellés fixés 40 et 100 sat/vB sur les deux fenêtres précédentes. Ne pas supposer que la politique actuelle était celle de tous les millésimes. Aucun test de marché.
