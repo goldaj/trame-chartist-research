@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **395 grammaires distinctes**, **2 102 cycles et audits** (1101 horaires, 1001 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **396 grammaires distinctes**, **2 103 cycles et audits** (1102 horaires, 1001 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : DETTE DE COLORATION](../results/experiments/20261211_s3r_exotic_online_coloring_debt/REPORT.md) : 1 570 clôtures ; 55,688 % contre 55,714 % CUT.
 - [J+1 : TOURS CACHÉS](../results/experiments/20261211_s3r_d1_exclusion_winding/REPORT.md) : 148 tours à frontières fixes ; 53,453 % contre 54,521 % TWIN.
 - [H+1 : TOURS CACHÉS](../results/experiments/20261211_s3r_exotic_exclusion_winding/REPORT.md) : 3 258 tours à frontières fixes ; 55,694 % contre 55,714 % CUT.
 - [J+1 : RETROUVAILLES D’EXCLUSION](../results/experiments/20261211_s3r_d1_exclusion_reunion/REPORT.md) : 1 066 clôtures ; 53,342 % contre 54,521 % TWIN.
