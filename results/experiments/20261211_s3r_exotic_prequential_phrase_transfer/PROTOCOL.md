@@ -1,0 +1,3 @@
+# H1-1252 — Phrase apprise puis répétée sur bloc distinct
+
+Alphabet baisse forte / neutre / hausse forte, seuil médian des magnitudes des 24 heures précédentes. Dans les 10 derniers tokens, chercher le premier préfixe de 8–10 lettres dont les quatre dernières répètent deux fois la paire unique choisie sur les 4–6 premières. Le choix n’accède pas à la clause de répétition. Témoins : ABAB sans apprentissage, durée, chevauchement en apprentissage, une occurrence, apprentissage renversé et sélection de paire sur toute la fenêtre déjà close (témoin de contamination de validation interne, jamais candidat). CUT 43 800 origines, cutoff t−3 h, embargo 20 h, trois historiques préfixés, seuil 40, réplicabilité sur deux calculs CPU et réserve fermée.
