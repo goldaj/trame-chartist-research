@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **453 grammaires distinctes**, **2 255 cycles et audits** (1178 horaires, 1077 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **453 grammaires distinctes**, **2 256 cycles et audits** (1178 horaires, 1078 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : ANNULATION D’AIRE ET RESTE SPATIAL](../results/experiments/20261211_s3r_d1_cancelled_winding_moment/REPORT.md) : 0 clôture, même sans les moments ; aucun ajustement.
 - [H+1 : ANNULATION D’AIRE ET RESTE SPATIAL](../results/experiments/20261211_s3r_exotic_cancelled_winding_moment/REPORT.md) : 5 clôtures et 4 en TRAIN, sous le seuil de 40 ; aucun ajustement.
 - [J+1 : ÉCART D’UNIVERSALITÉ CONTIGUË/SOUS-SUITE](../results/experiments/20261211_s3r_d1_universality_gap/REPORT.md) : 1 035 clôtures, 53,944 % contre 54,521 % TWIN ; route locale identique à durée seule.
 - [H+1 : ÉCART D’UNIVERSALITÉ CONTIGUË/SOUS-SUITE](../results/experiments/20261211_s3r_exotic_universality_gap/REPORT.md) : 26 910 clôtures ; 55,634 % contre 55,714 % CUT, sous les histogrammes.
