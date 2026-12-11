@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : APPARIEMENTS MANHATTAN/CHEBYSHEV](experiments/20261211_s3r_exotic_norm_matching/REPORT.md) : 279 clôtures ; 55,655 %, même score que la durée et sous CUT.
+
 - [J+1 : PARETO NON SOUTENU](experiments/20261211_s3r_d1_pareto_unsupported/REPORT.md) : Une seule clôture ; trois en TRAIN principal et cinq avec 2012, aucun ajustement.
 
 - [H+1 : PARETO NON SOUTENU](experiments/20261211_s3r_exotic_pareto_unsupported/REPORT.md) : 110 clôtures ; 55,661 %, même score que durée, histogramme et profondeur masquée.
