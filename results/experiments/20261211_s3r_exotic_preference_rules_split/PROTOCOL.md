@@ -1,0 +1,5 @@
+# H1-1158 — Deux règles de préférence cessent de partager une tête
+
+Port exact GRAM sur des classements de 3 horizons locaux (rendements logarithmiques signés sur 1, 2 et 4 bougies, divisés par la racine du nombre, à chaque date du mot). Le premier au classement 2–1–0 et la meilleure tête des classements par accords pair à pair doivent être uniques et communs juste avant de devenir distincts au premier préfixe 4–7. Un bulletin à égalité ne permet pas de continuer ce préfixe et n’est pas arbitrairement départagé. Le témoin mèche emploie les sommes d’imbalance de mèche signée rapportée à la plage, mêmes durées. Retard d’une bougie sur la lecture de corps.
+
+Encoder durée, tête précédente commune, nouvelle tête 2–1–0 et nouvelle tête pair à pair. Masquer un résultat à la fois, garder en contexte commun tous les comptes par rang de l’alphabet du mot, comparer à la seule durée et au premier accord unique. Routeurs limités aux clôtures. Ridge/CUT, 40 motifs minimum, 43 800 origines historiques, embargo 20 h, données jusqu’à t−3 h, mêmes fenêtres TRAIN. Deux relectures CPU mono-fil, 60 s au total, IC mois ; réserve fermée, aucun ordre.
