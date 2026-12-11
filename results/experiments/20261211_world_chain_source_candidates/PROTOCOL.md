@@ -1,0 +1,3 @@
+# WORLD · Chercher une bande d’arrivées BTC plus longue sans ouvrir la réserve
+
+Lire uniquement les métadonnées de couverture publique et la documentation de collecte. Identifier les sources dont les bornes encadrent septembre 2020 à fin 2021 ou recouvrent une partie utile. Distinguer heure observée par un nœud, entête miné et proxy de pool. Vérifier complémentarité et licence d’origine avant toute ingestion ; aucune ligne de bande future ni nouvelle étiquette BTC ici.
