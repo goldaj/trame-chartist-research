@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : CONFLIT DE CONTIGUÏTÉ](./experiments/20261211_s3r_exotic_split_jobs/REPORT.md) : 1 793 clôtures ; 55,733 %, sous la durée seule.
+
 - [H+1 : ORDRES QUASI COMPATIBLES](./experiments/20261211_s3r_exotic_betweenness_repairs/REPORT.md) : 12 459 frontières fixes ; 55,698 % contre 55,714 % CUT.
 
 - [H+1 : CONTRADICTION ENTRE TRIPLETS](./experiments/20261211_s3r_exotic_betweenness_obstruction/REPORT.md) : 12 459 clôtures ; 55,693 % contre 55,714 % CUT.
