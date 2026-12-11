@@ -1,4 +1,4 @@
-# Registre · 429 grammaires distinctes vérifiées au sens retenu
+# Registre · 430 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -549,3 +549,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - H1-1152 [DICTIONNAIRES CROISÉS](../../results/experiments/20261211_s3r_exotic_cross_dictionary_clauses/REPORT.md) : première asymétrie de nombre minimal de phrases requises pour reconstruire les deux moitiés d’un préfixe à partir du dictionnaire local de l’autre.
 - H1-1153 [PARETO NON SOUTENU](../../results/experiments/20261211_s3r_exotic_pareto_unsupported/REPORT.md) : première entrée d’un nouveau point non dominé sous une corde entre deux points, sans poids linéaire qui le choisisse.
 - H1-1154 [APPARIEMENTS MANHATTAN/CHEBYSHEV](../../results/experiments/20261211_s3r_exotic_norm_matching/REPORT.md) : première opposition stricte direct/croisé entre deux distances calculées sur les mêmes deux paires temporelles.
+- H1-1155 [SCISSION DES LOIS XOR](../../results/experiments/20261211_s3r_exotic_binary_feedback_split/REPORT.md) : première perte d’un minimiseur commun entre modèles binaires affines à trois retards, après accord, avec erreur individuelle bornée.
