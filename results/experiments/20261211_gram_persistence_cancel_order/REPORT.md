@@ -1,0 +1,3 @@
+# GRAM · La confirmation annulable dépend de l’ordre
+
+`+,+,0` clôture ; `+,0,+` ne clôture pas, même longueur et histogramme. Les **6 561** mots de longueur huit respectent l’équivariance de signe et préservent leurs préfixes. 35 histogrammes sur 45 produisent plusieurs suites de signes de clôture ; 4 514 mots ont au moins une émission. Prochaine vérification : témoin conservant également les longueurs des répétitions. Deux résultats identiques, aucun cours ni score du BTC. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/gram_persistence_cancel_order.py) · [Métriques](metrics.json).
