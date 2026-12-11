@@ -1,0 +1,3 @@
+# H1-1216 — collision fantôme
+
+Émettre une particule signée à chaque pas selon les quatre classes de signe-amplitude (médiane absolue des 24 retours précédents). Comparer deux lectures : absorption simultanée des participants, conservation intégrale. Fermer à la première collision d’horloge réellement vide dans la lecture avec absorption après première rencontre vivante. Token : durée, multiplicité, solde d’orientation et âge. Comparer deuxième collision transparente, première collision, durée seule, histogramme sans découpage, réflexion, inversion, volume et mèche retardée. 43 800 origines, CUT gelé, TRAIN chronologique avec embargo, veto trois heures ; mêmes preuves synthétiques, deux replays privés, réserve fermée.
