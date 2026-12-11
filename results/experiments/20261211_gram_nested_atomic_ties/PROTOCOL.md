@@ -1,0 +1,3 @@
+# GRAM · Traiter les événements simultanés comme un paquet
+
+États et cloisonnement du parseur d’imbrication conservés. Comparer deux ordres déterministes du paquet de clôture A→B et B→A ; ce ne sont pas des ordres d’arrivée réels. Fixer la première fermeture de chacun. N'émettre une frontière commune que si ces deux dates coïncident et sont non nulles ; encoder une identité extérieure seulement si elle coïncide également. Sinon garder le paquet ambigu et ne pas changer les frontières antérieures. Comparer au témoin qui écarte les simultanéités, mesurer fermeture et identité séparément. Énumération synthétique, aucune cible.
