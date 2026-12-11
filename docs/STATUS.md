@@ -5,7 +5,8 @@
 - **Priorité du 11 décembre :** [diagnostic du plateau et prochaine stratégie](../research/token_grammar/PRIORITE_SORTIE_PLATEAU_20261211.md). H+1 : tester l’apport de données réellement distinctes ; J+1 : corriger sélectivement les erreurs du repère, sur validation chronologique stricte.
 
 - **Rectification d’horloge D1** : les scores initiaux de D1-1191, 1194, 1195, 1198 et 1199 sont remplacés par [le rejeu des vraies clôtures UTC](../results/experiments/20261211_valid_d1_close_clock_replay/REPORT.md). Les références et les calculs horaires ne changent pas.
-- **580 grammaires distinctes**, **2 558 cycles et audits** (1329 horaires, 1229 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **580 grammaires distinctes**, **2 559 cycles et audits** (1330 horaires, 1229 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1330](../results/experiments/20261211_s3r_h1_m1_flow_5m_factorial/REPORT.md) : Flux Binance minute à 5 min de marge : 53,958 % contre CUT 55,703 % sur 2 136 heures appariées.
 - [D1-1229](../results/experiments/20261211_s3r_d1_funding_concentration_gate/REPORT.md) : Profil des règlements BTC/ETH : aucune correction admise et TWIN 55,698 % sur les mêmes 365 jours de 2021.
 - [H1-1329](../results/experiments/20261211_s3r_h1_taker_flow_factorial/REPORT.md) : Flux Binance H1 : 55,448 % contre CUT 55,940 % sur 26 192 mêmes heures ; +0,025 point brut contre témoin.
 - [D1-1228](../results/experiments/20261211_s3r_d1_balanced_repair_gate/REPORT.md) : Verrou équilibré avant 2017 : rejette les deux sens et conserve TWIN 54,521 %, correcteur sans verrou 53,046 %.
