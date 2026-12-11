@@ -1,0 +1,3 @@
+# VALID · Le dépassement d’horloge est-il vraiment un découpage adaptatif ?
+
+Contrôler la simplification du motif 2/7 contre 4/5 et la parité des premiers franchissements sur tous les mots de longueur huit. Énumérer séparément toutes les extensions d’une lettre pour compter les nouvelles fermetures à neuf, sans y ajuster la mesure BTC. Identifier précisément les champs réduits à des constantes et les rôles encore lisibles. Aucun prix.
