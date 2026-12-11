@@ -1,0 +1,5 @@
+# VALID · Pas assez de fermetures ordinales pour entraîner
+
+Horloge et niveaux exacts, sans arrondis en catégories. À H+1 : **10 dates distinctes d’entraînement sur 35 044 origines** et **9 dates de test sur 43 800 origines**. À J+1 : **zéro** sur 1 441 origines d’entraînement et une sur 1 826 en test. Chez le témoin fin, les deux fenêtres aux mêmes valeurs restent bien séparées par le programme vectorisé. Le faible support est donc un fait du lot et de la règle stricte, pas le cas synthétique qui avait échoué à quatre rangs.
+
+Ne pas ajuster de branche sur ce lot. Pour une autre proposition, préenregistrer une nouvelle règle qui sépare des supports en majorité et un témoin de longueur identique ; ne pas relâcher ce seuil d’après un score. Aucun accès aux cibles réservées. Deux lectures via `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/trame_parallel/valid_ordinal_disjoint_support.py`. [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
