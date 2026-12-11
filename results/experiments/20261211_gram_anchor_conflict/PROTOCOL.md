@@ -1,0 +1,3 @@
+# GRAM — Conflit des ancres optimales entre bigrammes et trigrammes
+
+Pré-fixture 1 024 mots binaires de longueur dix. Une ancre est un ensemble de positions qui doit intersecter au moins une occurrence de chaque facteur distinct de la longueur considérée. Énumérer tous les ensembles optimaux séparément pour bigrammes et trigrammes. Clore au premier préfixe 6–10 où les minima sont égaux et ≥2, mais où aucun ensemble n’est optimal pour les deux. Contrôles : durée, histogramme et même cardinalité, accord entre familles et invariance au suffixe après clôture. Deux relectures synthétiques ; pas de prix ni fit.
