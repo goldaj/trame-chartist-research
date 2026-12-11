@@ -1,0 +1,103 @@
+{
+  "folds": {
+    "2013": {
+      "count": 365,
+      "last_training_label": 1355184000
+    },
+    "2014": {
+      "count": 365,
+      "last_training_label": 1386720000
+    },
+    "2015": {
+      "count": 365,
+      "last_training_label": 1418256000
+    },
+    "2016": {
+      "count": 366,
+      "last_training_label": 1449792000
+    },
+    "2017": {
+      "count": 365,
+      "last_training_label": 1481414400
+    },
+    "2018": {
+      "count": 365,
+      "last_training_label": 1512950400
+    },
+    "2019": {
+      "count": 365,
+      "last_training_label": 1544486400
+    },
+    "2020": {
+      "count": 366,
+      "last_training_label": 1576022400
+    },
+    "2021": {
+      "count": 365,
+      "last_training_label": 1607644800
+    }
+  },
+  "gate_2016": {
+    "False": {
+      "actions": 61,
+      "allowed": false,
+      "breaks": 24,
+      "fixes": 37,
+      "gain": 0.013371716689946522,
+      "lower": -0.01474226028791195
+    },
+    "True": {
+      "actions": 43,
+      "allowed": false,
+      "breaks": 23,
+      "fixes": 20,
+      "gain": 0.008738459441965045,
+      "lower": -0.010182276490014349
+    }
+  },
+  "matched_n": 1826,
+  "n_train": 1068,
+  "n_valid": 346,
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          0,
+          0
+        ],
+        "delta": 0,
+        "lower_corrected": 0
+      },
+      "cross-ungated": {
+        "ci95": [
+          -0.0032891112446387203,
+          0.03279201413288737
+        ],
+        "delta": 0.014743522443822599,
+        "lower_corrected": -0.0032891112446387203
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "ungated": {
+        "ba": 0.530462102480001,
+        "brier": 0.2478268028808676,
+        "changed_vs_reference": 293
+      }
+    }
+  },
+  "protocol": "D1-1228-balanced-repair-gate",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "sklearn": "1.8.0",
+  "source_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8"
+}
