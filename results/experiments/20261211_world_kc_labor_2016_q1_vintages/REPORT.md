@@ -1,0 +1,3 @@
+# KC Fed LMCI · éditions originales T1 2016
+
+Trois classeurs d’époque relus à l’identique depuis le cache. Janvier est arrivé à la deuxième tentative, sans donnée de substitution. Le niveau passe de −0,113 (novembre, édition de décembre) à +0,044 (décembre, édition du 13 janvier), puis +0,093 (janvier, publication du 10 février), avant de repasser à −0,050 pour février (édition du 18 mars). Le bon déclencheur du premier changement est donc l’édition de janvier, pas décembre. Momentum positif dans les trois éditions. Les heures de diffusion restent inconnues. Aucun fit. [Catalogue primaire](https://www.kansascityfed.org/data-and-trends/labor-market-conditions-indicators/).
