@@ -1,0 +1,3 @@
+# WORLD · placebo hors annonce, période 2020–2021
+
+Geler 11 décembre 06:56 UTC. Rejouer le même calcul Permian 2020–2021 avec les **24** dates avancées exactement de sept jours, même jour de semaine et même heure. Pas de nouveau fit ni de réoptimisation du délai : formes, TRAIN, coefficients de révisions et horloges, signes disponibles et seuils identiques. Chaque date déplacée doit être à au moins six jours de toute autre parution/gate. Comparer les changements face aux références contemporaines et au calendrier seul (pas deux taux bruts sur des cibles différentes). Réserve fermée, pas de prix ni de prévisions par cas. Comparer shift=0 au rejeu existant avant d’interpréter shift=7.
