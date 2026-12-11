@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1210](experiments/20261211_s3r_d1_h1_sixhour_nested_all_orders/REPORT.md) : Ordres simultanés : 53,648 % contre TWIN 54,521 %, témoin ignorant les simultanéités 54,495 %.
+
 - [H1-1311](experiments/20261211_s3r_exotic_m1_nested_all_orders/REPORT.md) : Ordres simultanés compatibles : 55,676 % contre CUT 55,714 % ; 32 572 fermetures.
 
 - [D1-1209](experiments/20261211_s3r_d1_h1_sixhour_typed_expiry_boost/REPORT.md) : Boosting fixé : 52,962 % à 96 stades, 55,292 % secondaire à 32, TWIN 54,521 % ; gain non établi.
