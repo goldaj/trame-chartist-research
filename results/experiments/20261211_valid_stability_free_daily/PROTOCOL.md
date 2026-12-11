@@ -1,0 +1,3 @@
+# VALID — audit du témoin optimal sans stabilité
+
+Aucun refit. Comparer le témoin quotidien `eligible_long` (première amélioration de l'affectation libre sur la diagonale) à TWIN, histogramme, retard et candidat stable, sur 1 826 dates. Distinguer corrections où son propre motif a fermé ou non. 40 000 rééchantillonnages mensuels appariés, graine 1063, correction 29 variantes si le manifeste conserve ce nombre, retrait de chacune des cinq années, deux relectures et réserve fermée. Écarter si borne corrigée non positive. `PYTHONPATH=. python research/trame_parallel/valid_stability_free_daily.py a`.
