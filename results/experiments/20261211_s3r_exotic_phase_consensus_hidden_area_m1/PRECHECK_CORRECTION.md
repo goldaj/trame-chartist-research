@@ -1,0 +1,3 @@
+# Correction avant calcul marché
+
+Le contrôle Python H1 a refusé la valeur 934 importée de la version JS de la fixture. La boucle JS tronquait le dernier morceau de la partition décalée de −1. La version v2 de la fixture s’arrête quand elle atteint effectivement l’extrémité. Résultat attendu : 108 unanimis, 36 092 au centre, 93 846 par union, 13 586 par majorité et 61 744 conflits. La géométrie Python utilisait déjà les extrémités exactes ; seuls les nombres attendus du contrôle changent. L’exécution initiale s’est arrêtée dans `check()` avant chargement des cours ou ajustement.
