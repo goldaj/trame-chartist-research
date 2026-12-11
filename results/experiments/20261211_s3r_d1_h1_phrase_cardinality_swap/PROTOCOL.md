@@ -1,0 +1,5 @@
+# D1-1222 · Les phrases de prix et volume se ferment-elles ensemble ?
+
+24 paquets de trois heures en 72 clôtures précédant t−2d. Deux lettres binaires : signe de rendement et volume supérieur au paquet précédent (première lettre de volume fixe à zéro). Trois parseurs LZ78 causalement construits dans leur seule fenêtre : prix, volume et leur paire. Deux événements exclusifs : le joint ferme quand ni prix ni volume ne ferme ; ou prix et volume ferment ensemble et le joint ne ferme pas. Fermer au premier passage d’un type exclusif à l’autre (ignorer les instants neutres), signe du second type et longueur. Ceci ne cherche ni première phrase inédite simple ni son renversement : c’est la relation temporelle entre trois dictionnaires.
+
+Contrôler durée sans type, volume retardé d’un paquet, histogramme et copie du prix dans les deux canaux (événement structurellement impossible). Tester extension causale sur 4^7 parcours. Même Bitstamp H1, UTC, 1 826 origines D1-1221, même Ridge TRAIN 2013+ ou 2015+ avant 2017, TWIN et précision équilibrée / IC mensuel. Deux relectures, réserve fermée.
