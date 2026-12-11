@@ -1,0 +1,3 @@
+# H1-1226 — retour de concentration
+
+Proxy prix en quatre groupes de six heures. Après un écart de concentration d’au moins 1/8 (somme des parts au carré), fermer au premier retour de concentration exact mais avec part des classes supérieures déplacée. Tester retour seul, part seule, moyenne ordinale et tolérance 1/8 fixée d’avance, durée, histogramme, inversion, volume et mèche retardée. 42 875 fixtures triple, 43 800 origines, CUT gelé, TRAIN chronologique avec embargo, veto t−3 h, réserve fermée. Aucun mempool dans ce test.
