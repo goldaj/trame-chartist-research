@@ -1,0 +1,3 @@
+# VALID — matrice de transfert des deux conditions de bord
+
+Construire deux matrices 4×4, transitions de deux bits voisins selon le symbole-majorité produit. Pour chaque chaîne, comparer somme des coefficients (ligne) et trace (anneau) du produit aux comptes par énumération, toutes longueurs 2–10. Sur sorties gelées, quantifier le nombre de clôtures évitées ou retardées par la garde d'antécédent libre et les décisions modifiées entre présence, durée et retrait de comptes. Aucun fit ; réserve fermée, deux relectures. `PYTHONPATH=. python research/trame_parallel/valid_preimage_transfer_matrix.py a`.
