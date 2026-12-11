@@ -1,0 +1,3 @@
+# H1-1118 — Distances de pics ambiguës
+
+Mot 14 positions, pic = rendement dans le tiers supérieur des 24 bougies de calibration antérieures ; mot ancré au premier pic. Première fermeture entre 12 et 14 dont un autre ordre non miroir donne les mêmes distances de paires. Énumération complète gelée ; contrôles même longueur et nombre, durée seule, volume, décalage, et contexte seul. Le token complet ajoute le nombre de formes non miroirs et le centre des pics. Au moins 40 événements TRAIN par bras avant ajustement, sinon CUT. 43 800 origines, t−3 h, embargo 20 h, TRAIN 2013–16 et fenêtres alternatives. Deux replays ; réserve fermée.
