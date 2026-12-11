@@ -1,0 +1,5 @@
+# H1-1154 — Appariements opposés selon la distance
+
+Port du test GRAM et de son identité de projection VALID. Première longueur 4–5 où les deux premiers points et les deux derniers autorisent deux appariements directs/croisés, et où Manhattan et Chebyshev préfèrent strictement des appariements opposés. Les axes et horloges sont ceux de H1-1153 : quartiles du corps signé divisé par la plage et du volume, calibrés sur 24 bougies antérieures au mot ; délai t−3 h et témoin retardé avec sa propre calibration. Témoin mèche pour le premier axe.
+
+Token : durée, signe du désaccord, axe d’origine actif, présence de deux diagonales actives. Les deux amplitudes sont constantes sur la fixture et ne sont pas ajoutées. Masquer les deux champs de structure tout en gardant durée et signe ; comparer à durée, histogrammes, accord strict, mèches et retard. Routeurs limités aux clôtures. Même CUT, Ridge, 40 motifs minimum, TRAIN 2013–16 et fenêtres alternatives, embargo 20 h, 43 800 origines historiques 2017–21. Fixture exhaustive 16⁵, deux rejeux CPU mono-fil, 60 s au total, IC mois ; réserve fermée, aucun ordre.
