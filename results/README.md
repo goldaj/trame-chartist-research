@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : REFLETS À EFFACEMENTS INCOMPATIBLES](experiments/20261211_s3r_d1_paired_reflection_erasure/REPORT.md) : 53,953 % contre TWIN 54,521 % ; 1 000 clôtures. Aucun gain.
+
 - [H+1 : REFLETS À EFFACEMENTS INCOMPATIBLES](experiments/20261211_s3r_exotic_paired_reflection_erasure/REPORT.md) : 55,702 % contre CUT 55,714 % ; 23 279 clôtures. La durée seule fait mieux.
 
 - [J+1 : RETOUR PROJETÉ, SIGNE CACHÉ](experiments/20261211_s3r_d1_spin_holonomy/REPORT.md) : 53,622 % contre TWIN 54,521 % sur 1 826 jours ; 102 clôtures. Pas de gain établi.
