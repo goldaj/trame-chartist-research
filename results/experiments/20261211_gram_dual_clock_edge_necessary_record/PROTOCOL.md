@@ -1,0 +1,3 @@
+# GRAM · Le changement de bord impose-t-il un record strict ?
+
+Sur tous les parcours de 5 paquets, amplitudes signées -2,-1,+1,+2 et volumes 1,4, examiner chaque préfixe de longueur 4 et 5. Comparer le calcul par droite au classement de vitesse finale face à toutes les sécantes allant à l’avant-dernier point, sous temps et volume cumulé. Mesurer : fermeture, respect du record strict avant la dernière bougie prolongé dans le même sens, bascules limitées aux deux derniers pas et bascules globales. Montrer que des bougies à une seule magnitude rendent la fermeture impossible (colinéarité ou signes opposés à l’avant-dernier pas), et que record sans bascule n’est pas suffisant. Aucun marché ni score prédictif.
