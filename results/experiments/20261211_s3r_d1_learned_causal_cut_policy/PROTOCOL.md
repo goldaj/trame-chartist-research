@@ -1,0 +1,3 @@
+# D1-1198 · protocole
+
+Port [H1-1299](../20261211_s3r_exotic_learned_causal_cut_policy/REPORT.md) sur journées UTC complètes. Ne pas modifier le choix à l'ouverture ni la table des 16 politiques. Sélection exclusivement parmi les trois blocs chronologiques internes 2014/2015/2016 avec purge 20 jours, tête finale sur TRAIN, témoin à labels décalés par semaines, politiques fixes et manuelle. Coupure t−2 jours, échantillon 1 826 jours, référence TWIN. Précontrôle UTC et deux replays privés, réserve fermée.
