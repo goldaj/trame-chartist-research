@@ -1,0 +1,3 @@
+# GRAM · Ordres à une contrainte près
+
+Sur les mêmes blocs de contraintes irréductibles, compter tous les ordres (à inversion près) auxquels il manque une seule clause. Les ensembles d’ordres correspondant à la suppression de deux clauses distinctes doivent être disjoints : autrement l’ordre satisferait les trois clauses. Vérifier si le total est constant ou s’il apporte quelque chose au nombre d’ordres possibles avant la dernière clause. Explorer toutes les 60 obstructions et trois choix de dernière clause, deux replays, aucun marché. Commande : `node research/trame_parallel/gram_betweenness_repair_count.js`.
