@@ -1,0 +1,3 @@
+# H+1 · Seconde grille d’évaluation : d’autres dates, pas plus d’heures le même jour
+
+Figer le premier jour UTC de **février, mai, août et décembre** pour 2020 et 2021. Déplacer d’un mois la grille initiale de janvier/avril/juillet/octobre et remplacer novembre (déjà utilisé pour le développement sans cible) par décembre, sans regarder ces cibles. Au moins qualifier dates, empreintes et comparatif entre 5 min/3 h, 15 minutes et expiration 30 secondes comme auparavant. Ne pas mélanger cette grille avec le pilote H1-1336 jusqu’à validation de la nouvelle méthode ; publier les trous tels quels et ne pas sélectionner une date en fonction du résultat. Premier lot borné : février 2020/21, aucun achat, 12 Mio max par jour, zéro label ni fit.
