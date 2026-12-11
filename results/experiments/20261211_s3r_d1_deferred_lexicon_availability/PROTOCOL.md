@@ -1,0 +1,3 @@
+# D1-1194 · protocole
+
+Port [H1-1295](../20261211_s3r_exotic_deferred_lexicon_availability/REPORT.md) avec agrégation H1→D1 UTC complète et précontrôle de minuit. Même apprentissage non supervisé du lexique 6 bigrammes + 6 trigrammes (2013–16 avant embargo), ici sur lettres journalières. À t−2 jours, lire seulement les tokens émis, jamais les coupes rétrodattées. Mêmes témoins et ablations que H+1. Cohorte de 1 826 jours, référence TWIN, fenêtres alternatives de tête 2012 et 2015, embargo 20 jours. Deux replays CPU sans réserve ni recherche de paramètres nouveaux.
