@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : SIGNE OPPOSÉ DE LA MÉMOIRE INTERMÉDIAIRE](experiments/20261211_s3r_d1_discount_reentrant_sign/REPORT.md) : 14 clôtures et au plus 20 TRAIN : pas de fit du bras principal ; TWIN inchangé à 54,521 %.
+
 - [H+1 : SIGNE OPPOSÉ DE LA MÉMOIRE INTERMÉDIAIRE](experiments/20261211_s3r_exotic_discount_reentrant_sign/REPORT.md) : 55,718 % contre CUT 55,714 % ; 432 clôtures, histogramme et inversion devant.
 
 - [J+1 : REFLETS À EFFACEMENTS INCOMPATIBLES](experiments/20261211_s3r_d1_paired_reflection_erasure/REPORT.md) : 53,953 % contre TWIN 54,521 % ; 1 000 clôtures. Aucun gain.
