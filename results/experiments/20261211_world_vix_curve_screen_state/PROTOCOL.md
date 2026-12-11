@@ -1,0 +1,3 @@
+# WORLD · Tension de la courbe au voisinage de zéro
+
+Même VIX/VIX3M et couverture 2017–21 du test d’asynchronie. Mesurer, à l’état zéro autour du ratio 1, ce que change un retard d’une seule séance sur l’une ou l’autre jambe (témoins mixtes et ralentissement conjoint). Seuils relatifs fixés avant lecture : 0 %, 1 %, 3 %, et stratification jour de séance précédente séparé de plusieurs jours. Distinguer accord, états extrêmes perdus et oppositions de signe. Diagnostic d’archive, sans disponibilité temps réel prétendue, label BTC ni ajustement. Deux relectures du cache.
