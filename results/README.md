@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1278](experiments/20261211_s3r_exotic_warp_displacement_tie/REPORT.md) : Alignements opposés : 55,722 % contre CUT 55,714 %, au même score que la durée.
+
 - [D1-1176](experiments/20261211_s3r_d1_async_context_unique/REPORT.md) : Horloge asynchrone : 53,665 % contre TWIN 54,521 %, histogramme routé devant le candidat routé.
 
 - [H1-1277](experiments/20261211_s3r_exotic_async_context_unique/REPORT.md) : Horloge asynchrone : 55,736 % contre CUT 55,714 %, au même score que la durée seule.
