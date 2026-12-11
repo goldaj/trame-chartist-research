@@ -1,0 +1,5 @@
+# GRAM · Retour visible et signe caché
+
+Le produit ordonné de rotations discrètes vaut −1 alors que les mêmes lettres regroupées valent +1 ; on exige un premier retour en accord avant cette divergence. Il y a 2816 fermetures sur 65 536 mots. Le premier retour projeté donne 61440 frontières différentes ; le premier signe négatif sans garde 42496 ; inversion 5120. Contraste à histogramme identique : [{"w":"31100000","n":0,"ung":4,"project":4,"comm":4,"agree":0},{"w":"30101000","n":6,"ung":6,"project":2,"comm":8,"agree":2}].
+
+Ce test isole un effet de l’ordre, pas une information financière. Pour un port BTC : durée seule à frontières appariées, projection seule, simplification sans signe, ordre inversé. Pas de score marché ni de nouveau décompte ici. Deux calculs synthétiques exacts. [Protocole](PROTOCOL.md) · [Code](check.js) · [Mesures](metrics.json).
