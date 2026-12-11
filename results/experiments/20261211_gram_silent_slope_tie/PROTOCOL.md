@@ -1,0 +1,5 @@
+# GRAM — Désaccord muet entre déplacement et vitesse
+
+Marche ternaire en pas −1/0/+1. Dans deux lectures pour chaque direction (hausse/baisse), énumérer les intervalles d’au moins deux pas qui maximisent soit le déplacement signé, soit ce déplacement divisé par la durée. Pour chaque famille d’optima prendre l’intersection des pas, pas l’union. Première clôture au préfixe 5–9 où les meilleurs scores ne bougent pas d’un pas au suivant et où le recouvrement des deux noyaux obligatoires disparaît alors que chacun reste non vide. Une seule direction doit vérifier ce critère ; si les deux, pas de clôture à cet instant. Distinguer d’une intersection de prix haut-bas, les deux ensembles portent sur des indices d’optima concurrents.
+
+Fixture exhaustive 19 683 mots, deux relectures ; vérifier qu’une clôture est possible avec augmentation stricte du nombre de solutions optimales, que le signe s’inverse sous l’inversion de toutes les variations et que trois futurs constants ne changent pas un token déjà fermé. Si aucune clôture, publier l’échec sans desserrer le prédicat. Aucun marché.
