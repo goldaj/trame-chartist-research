@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **557 grammaires distinctes**, **2 496 cycles et audits** (1299 horaires, 1197 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **557 grammaires distinctes**, **2 497 cycles et audits** (1299 horaires, 1198 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1198](../results/experiments/20261211_s3r_d1_learned_causal_cut_policy/REPORT.md) : Coupe apprise sur TRAIN : 53,674 % contre TWIN 54,521 %, durée seule 54,029 %.
 - [H1-1299](../results/experiments/20261211_s3r_exotic_learned_causal_cut_policy/REPORT.md) : Choix de la coupe appris sur TRAIN : 55,633 % contre CUT 55,714 %, au-dessus de la politique manuelle mais sous l’échappée fixe.
 - [D1-1197](../results/experiments/20261211_s3r_d1_cross_lag_joint_reconstruction/REPORT.md) : Deux relations croisées : 53,427 % contre TWIN 54,521 %, routage 54,775 % seulement exploratoire.
 - [H1-1298](../results/experiments/20261211_s3r_exotic_cross_lag_joint_reconstruction/REPORT.md) : Relations croisées nécessaires : 55,684 % contre CUT 55,714 %, au même score que sans polarité.
