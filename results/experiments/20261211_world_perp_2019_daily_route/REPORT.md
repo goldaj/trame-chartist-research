@@ -1,0 +1,3 @@
+# WORLD · La route quotidienne ne sauve pas novembre 2019
+
+Les deux dates visées, **1er et 30 novembre 2019**, renvoient 404 sur la route quotidienne. Le témoin **1er novembre 2020** renvoie 200 ; **1 440 minutes UTC** et somme officielle vérifiées. Pas d’imputation ni d’inférence sur la présence historique du contrat. Pour diversifier le signal, mieux vaut qualifier un autre type d’archive que prolonger ce balayage à l’aveugle. Aucun label, aucun fit. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/world_perp_2019_daily_route.py) · [Métriques](metrics.json).
