@@ -1,0 +1,3 @@
+# WORLD · Changement de fréquence et de définition de H.6
+
+Comparer l’original hebdomadaire du 11 février et le premier original mensuel du 23 février 2021 pour un même mois de mai 2020, en isolant M1 et M2 corrigés. Identifier les trois dates séparées : période observée, annonce préalable, disponibilité effective du nouveau millésime. Empêcher de transporter les hebdomadaires corrigés au-delà de leur dernier observation. Aucun fit.
