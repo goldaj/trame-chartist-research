@@ -1,0 +1,5 @@
+# VALID · Deux parités remplacent le calcul quaternionique
+
+Sur 65536 mots, 0 frontière diffère entre la multiplication et le calcul par comptages. La porte de projection exige des nombres de i et de j tous deux pairs. Grouper toutes les lettres par classe ne change alors pas le signe par rapport au regroupement i puis j : déplacer les j négatifs à travers un nombre pair de i multiplie par +1. Le signe regroupé est donc la parité du nombre de lettres négatives plus la moitié de la longueur courante. La différence de signe ordonné/regroupé est la parité des paires j avant i, chaque échange changeant le signe une fois.
+
+Supprimer l’accord initial modifie 11520 frontières ; retenir tout désaccord de signe au retour projeté sans imposer +1 au regroupé ni l’accord initial en modifie 20992. Ainsi la réduction à des compteurs est exacte, mais la règle complète n'est pas le premier désaccord de parité sans garde. Une seule grammaire à comptabiliser si testée, pas de score marché ici. [Protocole](PROTOCOL.md) · [Code](check.js) · [Mesures](metrics.json), deux relectures synthétiques exactes.
