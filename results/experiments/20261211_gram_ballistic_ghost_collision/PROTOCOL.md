@@ -1,0 +1,3 @@
+# Collision transparente sans collision vivante
+
+À chaque pas émettre en x=0 une particule de vitesse −2, −1, +1 ou +2 selon la lettre. Les rencontres entre particules vivantes suppriment simultanément les deux. En parallèle, la lecture transparente conserve toutes les trajectoires. Fermer au premier instant où seule la lecture transparente rencontre une collision, après une collision vivante. Coder durée, nombre de rencontres, solde des signes et distance depuis la dernière collision vivante. Témoins : première collision vivante, transparente, histogramme à contenu fixe, lecture inverse, réflexion. Énumérer tous les mots de longueur 8. Aucun marché.
