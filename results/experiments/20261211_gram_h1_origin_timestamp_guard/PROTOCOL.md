@@ -1,0 +1,3 @@
+# GRAM · Rendre impossible la confusion entre origine et clôture cible
+
+Validateur réutilisable pour tableaux de clôtures étiquetés. Récupérer l’origine H1 par clôture cible −3 600 s ; calculer le calendrier des bornes M1 avant origine−tampon, sans arrondir en avant et sans ajouter une durée à une horloge déjà en clôture. Un test volontairement fuyant (prendre la cible pour l’origine), une lacune, un tampon positif et une perturbation arbitraire des valeurs après la borne doivent échouer ou rester sans effet selon le cas. Frontières mixtes autorisées si l’état causal est déjà clos et connu à l’origine. Aucun marché, pas d’ajustement, deux exécutions identiques. Ajouter la référence au guide de tests.
