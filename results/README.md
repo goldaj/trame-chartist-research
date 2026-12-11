@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1252](experiments/20261211_s3r_exotic_prequential_phrase_transfer/REPORT.md) : Phrase validée sur bloc distinct : 55,710 % contre CUT 55,714 %, 2 432 fermetures ; pas de gain.
+
 - [D1-1150](experiments/20261211_s3r_d1_preclosure_winner_certificate/REPORT.md) : Choix de parseur à J+1 : 53,648 % contre TWIN 54,521 %, 751 certificats, pas de gain.
 
 - [H1-1251](experiments/20261211_s3r_exotic_preclosure_winner_certificate/REPORT.md) : Choix exclusif de parseur à deux pas : 55,710 % contre CUT 55,714 %, 17 998 fermetures ; pas de gain.
