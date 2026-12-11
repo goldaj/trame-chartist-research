@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **417 grammaires distinctes**, **2 178 cycles et audits** (1139 horaires, 1039 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **417 grammaires distinctes**, **2 179 cycles et audits** (1140 horaires, 1039 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : COMPROMIS DE TROIS CLAUSES](../results/experiments/20261211_s3r_exotic_minimax_bridge/REPORT.md) : 1 255 compromis ; 55,716366 % brut, sous le champ masqué.
 - [J+1 : CONFLIT DE TROIS CLAUSES](../results/experiments/20261211_s3r_d1_minimax_clauses/REPORT.md) : 932 clôtures ; 53,597 %, sous TWIN et le déplacement masqué.
 - [H+1 : CONFLIT DE TROIS CLAUSES](../results/experiments/20261211_s3r_exotic_minimax_clauses/REPORT.md) : 19 703 clôtures ; 55,717822 % brut, identique après masquage du déplacement.
 - [J+1 : CONFLIT DES ANCRES](../results/experiments/20261211_s3r_d1_anchor_conflict/REPORT.md) : 516 clôtures ; 51,690 %, sous TWIN et très proche de la durée.
