@@ -1,0 +1,3 @@
+# WORLD · Qualifier le M2 réel dans un token tri-marchés
+
+Joindre au lot BTC/S&P/PAXG épinglé uniquement les paires M2/CPI d'époque qui décrivent le même mois, après la dernière porte de disponibilité de la paire. Mesurer couverture, âge, différences nominal/réel et erreur du témoin qui emploie le CPI le plus récent d’un autre mois. Compter mois distincts en plus des fenêtres. Pas de direction BTC, aucun ajustement ni réserve.
