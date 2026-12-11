@@ -1,0 +1,5 @@
+# GRAM · Le premier retour FULCRUM n’est pas la barrière réarmée
+
+**4 374 sur 6 561** mots de huit pas (66,67 %) diffèrent sur la première clôture ou son absence, **1 900** produisent plusieurs clôtures de barrière, et un test de symétrie confirme le résultat pour le préfixe négatif. Aucun cas de clôture de barrière en l’absence de clôture FULCRUM dans ce banc : si la trajectoire reste strictement du côté du préfixe, elle ne revient jamais à zéro. L’ordre peut pourtant diverger : pour `+,+,−,−,−,+,−,+`, FULCRUM clôture au 4e pas et la barrière clôture aux 4e, 6e et 8e ; une trajectoire commençant à zéro, puis sortant et revenant plus tard, clôture FULCRUM immédiatement sans armement de barrière.
+
+Deux parcours concordent et les préfixes ne changent pas après ajout d’une suite. Cela exclut l’alias **avec FULCRUM** seul, sans prétendre au gain statistique ni trancher l’ensemble du registre. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/gram_fulcrum_barrier_counterexample.mjs) · [Métriques](metrics.json).
