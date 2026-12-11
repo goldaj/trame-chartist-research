@@ -1,0 +1,3 @@
+# D1-1233 · Désaccord plutôt que volatilité
+
+Sur chronologie, garde et modèle inchangés de D1-1232, remplacer uniquement les variables de volatilité par la fraction des cinq têtes fixes hors pli qui s’opposent au signe de TWIN et l’interaction de cette fraction avec la marge. Faire aussi un témoin de même définition retardé de 7 jours. Admission uniquement par deux validations positives 2015 et 2016, scores inchangés sur même MONITOR 2017–21, TWIN pour toutes les origines si rejet. Un seul fit par bras, aucun recalage au vu de MONITOR, aucune réserve. Deux replays CPU ; pas d’ajout de grammaire.
