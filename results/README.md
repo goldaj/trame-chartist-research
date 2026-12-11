@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : REGRET DU ROUTAGE À DEUX CURSEURS](experiments/20261211_s3r_exotic_two_cursor_regret/REPORT.md) : 55,650 % contre CUT 55,714 % ; 14 029 clôtures. Sans égalité : 55,738 % brut non confirmé.
+
 - [J+1 : SIGNE OPPOSÉ DE LA MÉMOIRE INTERMÉDIAIRE](experiments/20261211_s3r_d1_discount_reentrant_sign/REPORT.md) : 14 clôtures et au plus 20 TRAIN : pas de fit du bras principal ; TWIN inchangé à 54,521 %.
 
 - [H+1 : SIGNE OPPOSÉ DE LA MÉMOIRE INTERMÉDIAIRE](experiments/20261211_s3r_exotic_discount_reentrant_sign/REPORT.md) : 55,718 % contre CUT 55,714 % ; 432 clôtures, histogramme et inversion devant.
