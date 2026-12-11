@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : RETROUVAILLES D’EXCLUSION](./experiments/20261211_s3r_exotic_exclusion_reunion/REPORT.md) : 24 490 clôtures ; 55,680 % contre 55,714 % CUT.
+
 - [H+1 : RANG ABSENT](./experiments/20261211_s3r_exotic_calibration_missing_rank/REPORT.md) : 5 741 clôtures inchangées ; 55,701 %, pas de gain sur la durée seule.
 
 - [H+1 : ÉCART DE CADENCE STRICT](./experiments/20261210_s3r_exotic_rotation_positive_gap/REPORT.md) : 149 clôtures ; 55,702 % contre 55,714 % CUT.
