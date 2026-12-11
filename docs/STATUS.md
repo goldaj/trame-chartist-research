@@ -3,7 +3,8 @@
 ## 10 décembre : reprise H+1 et J+1
 
 - **Rectification d’horloge D1** : les scores initiaux de D1-1191, 1194, 1195, 1198 et 1199 sont remplacés par [le rejeu des vraies clôtures UTC](../results/experiments/20261211_valid_d1_close_clock_replay/REPORT.md). Les références et les calculs horaires ne changent pas.
-- **574 grammaires distinctes**, **2 537 cycles et audits** (1319 horaires, 1218 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **574 grammaires distinctes**, **2 538 cycles et audits** (1320 horaires, 1218 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1320](../results/experiments/20261211_s3r_exotic_m1_head_block/REPORT.md) : Frontière file-pile : 55,610 % contre CUT 55,714 %, témoin de volume alterné 55,659 %.
 - [D1-1218](../results/experiments/20261211_s3r_d1_h1_sixhour_head_block/REPORT.md) : File contre pile sans contournement : 53,335 % contre TWIN 54,521 %, inventaire libre 52,674 %.
 - [H1-1319](../results/experiments/20261211_s3r_exotic_m1_prefix_repeat/REPORT.md) : Dictionnaire à deux mots transféré : 55,640 % contre CUT 55,714 %, fixe 55,639 %.
 - [D1-1217](../results/experiments/20261211_s3r_d1_h1_sixhour_prefix_repeat/REPORT.md) : Dictionnaire après deux mots identiques : 52,334 % contre TWIN 54,521 %, fixe 53,580 %.
