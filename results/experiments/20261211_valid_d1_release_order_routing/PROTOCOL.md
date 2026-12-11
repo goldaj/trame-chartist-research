@@ -1,0 +1,3 @@
+# Audit gelé de D1-1161
+
+Sans nouvel ajustement, comparer le meilleur témoin nominal routé aux quatre autres bras routés et à TWIN avec le bootstrap apparié mensuel déjà défini (2 000 tirages, mêmes groupes et origines). Borne exploratoire corrigée pour cinq comparaisons, décomposition en nombre de corrections/détériorations par classe et année retirée, Brier complet. Les cinq bras ont été observés sur MONITOR, donc un effet positif reste exploratoire. Bloc de 1 826 jours jusqu'à 2021 uniquement ; pas de données, prix et prévisions par cas publiés, réserve fermée.
