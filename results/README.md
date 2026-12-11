@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : DÉSACCORD KENDALL](./experiments/20261211_s3r_d1_kendall_endpoint_leave_one/REPORT.md) : 54,198 % contre 54,521 % TWIN ; 12 fermetures.
+
 - [H+1 : DÉSACCORD KENDALL](./experiments/20261211_s3r_exotic_kendall_endpoint_leave_one/REPORT.md) : 55,701 % contre 55,714 % CUT ; 363 fermetures, marge constante, pas de gain.
 
 - [H+1 : PLACEMENTS ENTRELACÉS](./experiments/20261211_s3r_exotic_shuffle_square_assignments/REPORT.md) : 5 251 fermetures inchangées ; 55,665 % contre 55,674 % pour la durée et 55,714 % CUT. Deux champs, pas de gain..
