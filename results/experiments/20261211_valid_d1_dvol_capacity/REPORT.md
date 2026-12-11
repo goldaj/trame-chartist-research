@@ -1,0 +1,5 @@
+# VALID · La famille de corrections du DVOL est trop étroite sous cette règle
+
+Sur les 36 changements de la règle spot de [D1-1242](../20261211_s3r_d1_dvol_absorption_gate/REPORT.md), seulement 17 corrigent TWIN. Même en sélectionnant les 17 bons et seulement eux, tous dans la classe rare par hypothèse favorable, le plafond est **55,529 %** sur les 1 826 jours. Avec deux changements, couverture de la règle DVOL fixée, le plafond dans des conditions parfaites serait **54,639 %**. Il manque donc des jours corrigibles, pas seulement un meilleur seuil pour en choisir deux.
+
+Sur une sélection de deux cas uniformes parmi ces 36, la probabilité combinatoire de ne corriger aucun des 17 est **27,14 %**. Ce n'est pas une p-value de performance : le choix du DVOL et les dates de marché ne sont pas un tirage uniforme. Le résultat négatif justifie d’écarter ce mécanisme, pas de conclure que le marché des options entier est inutile. Deux calculs concordants, aucun nouveau fit, aucune lecture des cas. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/valid_d1_dvol_capacity.mjs) · [Métriques](metrics.json).
