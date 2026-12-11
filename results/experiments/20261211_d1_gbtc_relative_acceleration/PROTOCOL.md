@@ -1,0 +1,5 @@
+# GBTC J+1 : accélération du rendement relatif, pas de prime
+
+GBTC et BTC à 16 h New York sur séances consécutives, six séances ambiguës et fenêtres adjacentes exclues. Garde hypothétique jusqu'à minuit UTC qui suit la séance, min. 3 h ; aucune prévision alimentée sur les autres origines. Cible : clôture de la prochaine journée UTC Bitstamp, vérifier l'heure et les étiquettes. Règle : token = signe de la différence de l'excès de rendement GBTC/BTC entre deux séances admises consécutives. Témoins : signe de l'excès courant, accélération BTC seule, même token excédentaire une séance auparavant, correction sans signal, TWIN intact. Masque commun à tous.
+
+TRAIN 2019–2020 avec embargo de sept jours avant le 1er janvier 2021 ; MONITOR 2021 avant réserve. Table de correction (direction TWIN, token), somme des résidus/(n+24) avec n≥16, bornage [0,1] et seuil TWIN intact. 2 000 bootstraps appariés par semaine UTC, graine 20261211, différence équilibrée, Brier, corrections et dégradations ; aucun résultat confirmatoire ou prix par cas. Prime réelle distincte et non testée.
