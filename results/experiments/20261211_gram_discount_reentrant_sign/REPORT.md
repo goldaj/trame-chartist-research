@@ -1,0 +1,5 @@
+# GRAM · Les mémoires courte et longue contredisent la médiane
+
+À partir des mêmes lettres, le signe à oubli médian peut être seul à s’opposer après un accord antérieur. L’énumération donne 552 fermetures sur 65 536 mots. Sans accord initial, 0 frontières changent ; l’inversion en déplace 1104. Contraste à histogramme identique : [{"w":"32210000","n":0,"app":3,"ung":0,"split":0,"lag":0,"values":null},{"w":"00322100","n":6,"app":5,"ung":6,"split":3,"lag":1,"values":[-6,50,-7134]}]. Les entiers du témoin sont les numérateurs exacts des trois mémoires.
+
+Un test BTC devra distinguer position de fermeture, simple impulsion récente, fréquence et vraies interactions des mémoires. Aucun score marché ou nouveau décompte ici. Deux calculs synthétiques identiques. [Protocole](PROTOCOL.md) · [Code](check.js) · [Mesures](metrics.json).
