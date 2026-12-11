@@ -1,0 +1,3 @@
+# VALID · La promotion modifie-t-elle le leader plutôt que compter les nouveautés ?
+
+Contrôle indépendant sur les 65 536 mots du seuil GRAM. Comparer à un leader gelé sur la première lettre, à la majorité de fréquence avec même accord préalable, puis interdire de fermer sur une première apparition. Respecter les mêmes conditions d’entrée. Quantifier également l’invariance sous inversion de l’ensemble des signes. Aucun marché ni extrapolation.
