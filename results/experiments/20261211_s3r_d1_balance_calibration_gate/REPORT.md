@@ -1,0 +1,5 @@
+# D1-1231 · Une validation positive sur une seule année ne se transfère pas
+
+Calibration par marge et volatilité : sur **346 jours 2016**, **+6,720 points**, borne inférieure **+2,133**, 151 décisions modifiées. La règle primaire a passé le verrou fixé à l’avance. Sur **1 826 jours 2017–21**, le résultat tombe à **53,317 %** contre **54,521 % TWIN**, delta **−1,204 point**, IC95 % **[−4,171 ; +1,714]** et 705 décisions changées. Le Brier est légèrement meilleur, mais pas le score directionnel visé. La calibration statique est refusée par le verrou.
+
+**1 068** cas TRAIN hors pli ; seuil et règle de qualification n’ont pas été ajustés au score de test. L’année 2016 seule n’était pas un filtre de robustesse suffisant pour arrêter ce modèle. Préférer une validation imbriquée multi-régimes ou plusieurs années pour une nouvelle piste sans reclasser ce résultat. Deux relectures identiques, réserve fermée, aucun déploiement. [Protocole](PROTOCOL.md) · [Métriques](metrics.json) · [Code](../../../research/token_grammar/d1_balance_calibration_gate_1231.py).
