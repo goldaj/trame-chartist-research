@@ -30,3 +30,7 @@ Utiliser [le helper et sa fixture](../results/experiments/20261211_gram_utc_mult
 ## Précontrôle H1 : origine et clôture cible
 
 Pour toute fenêtre d’information proche de l’heure de prévision, lancer `OPENBLAS_NUM_THREADS=1 python research/trame_parallel/gram_h1_origin_timestamp_guard.py`. Dans les archives de résultats, `t` indexe la clôture **cible** et l’origine de H1 est `t - 3600`. Appliquer le tampon à l’origine et tester `audit(t, fenêtres_closes, tampon)`, avant ajustement. [Contrôle](../results/experiments/20261211_gram_h1_origin_timestamp_guard/REPORT.md).
+
+## Garde commune de l’origine pour les sources externes
+
+Lancer `node research/trame_parallel/valid_common_origin_h1_d1_guard.mjs` pour les cas limites. Ne joindre ni un vintage ni une cote sur la clôture cible : calculer d’abord origine = clôture cible moins horizon. [Résultats et limites](../results/experiments/20261211_valid_common_origin_h1_d1_guard/REPORT.md).
