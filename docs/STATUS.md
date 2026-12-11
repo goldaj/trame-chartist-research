@@ -3,7 +3,8 @@
 ## 10 décembre : reprise H+1 et J+1
 
 - **Rectification d’horloge D1** : les scores initiaux de D1-1191, 1194, 1195, 1198 et 1199 sont remplacés par [le rejeu des vraies clôtures UTC](../results/experiments/20261211_valid_d1_close_clock_replay/REPORT.md). Les références et les calculs horaires ne changent pas.
-- **570 grammaires distinctes**, **2 528 cycles et audits** (1315 horaires, 1213 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **570 grammaires distinctes**, **2 529 cycles et audits** (1315 horaires, 1214 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1214](../results/experiments/20261211_s3r_d1_h1_fourhour_phase_tour/REPORT.md) : Tour des phases : 51,801 % contre TWIN 54,521 %, histogramme 52,089 %.
 - [H1-1315](../results/experiments/20261211_s3r_exotic_m1_phase_dominance_tour/REPORT.md) : Tour des trois phases : 55,621 % contre CUT 55,714 %, histogramme 55,657 %.
 - [D1-1213](../results/experiments/20261211_s3r_d1_h1_sixhour_phase_envelope/REPORT.md) : Enveloppes de phase : 51,877 % contre TWIN 54,521 %, histogramme 53,368 %.
 - [H1-1314](../results/experiments/20261211_s3r_exotic_m1_phase_envelope_reversal/REPORT.md) : Enveloppes de phase : 55,540 % contre CUT 55,714 %, histogramme 55,672 %.
