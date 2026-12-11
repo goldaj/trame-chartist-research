@@ -1,0 +1,5 @@
+# H1-1211 · Le volume et le prix échangent le rôle de leader
+
+Former neuf lettres à partir des signes du rendement BTC et de la variation `log(1+volume)`, zéro classé non positif, clôtures synchronisées. Deux marches ±1 ; fermer uniquement à la seconde arrivée absolue à trois si l’ordre strict des deux arrivées à deux est inversé. Neuf lettres et sept comme témoin fixe après contrôle synthétique VALID. Token : durée, identifiant du leader final, deux signes atteints, écart des arrivées hautes. Témoins : sans signes, durée seule, seconde arrivée sans condition, première arrivée, ordre inverse, simple histogramme de référence, volume retardé d’une vraie bougie, paire prix–mèche au lieu de prix–volume. Fixer les comparatifs avant ajustement.
+
+43 800 origines BTC/USD Bitstamp, même cible H+1 et CUT, fenêtres jusqu’à t−3 h, TRAIN 2013–16 et fenêtres alternatives 2015–16/2012–16, embargo 20 h. Correcteur Ridge gelé, Brier et précision équilibrée commune, deux replays CPU exacts, bootstrap mensuel. Aucun prix ou pronostic individuel publié, réserve 2022–26 fermée.
