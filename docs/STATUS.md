@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **426 grammaires distinctes**, **2 201 cycles et audits** (1151 horaires, 1050 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **426 grammaires distinctes**, **2 202 cycles et audits** (1151 horaires, 1051 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : PERTE D’UN SEUL NOYAU](../results/experiments/20261211_s3r_d1_silent_one_core/REPORT.md) : 127 clôtures ; 53,783 %, sous TWIN et le type masqué.
 - [H+1 : PERTE D’UN SEUL NOYAU](../results/experiments/20261211_s3r_exotic_silent_one_core/REPORT.md) : 3 385 clôtures ; 55,729 %, sous le témoin sans type de perte.
 - [J+1 : DEUX PERTES DE RECONSTRUCTION](../results/experiments/20261211_s3r_d1_norm_split_conflict/REPORT.md) : 267 clôtures ; 53,817 %, même score sans écart signé et sous TWIN.
 - [H+1 : DEUX PERTES DE RECONSTRUCTION](../results/experiments/20261211_s3r_exotic_norm_split_conflict/REPORT.md) : 6 547 clôtures ; 55,728 %, aucune amélioration établissable contre CUT ou l’histogramme.
