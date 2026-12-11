@@ -1,4 +1,4 @@
-# Registre · 569 grammaires distinctes vérifiées au sens retenu
+# Registre · 570 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -765,3 +765,5 @@ Retour de faisabilité de contraintes de différence dans un cycle de phases ; l
 - [D1-1211](../../results/experiments/20261211_s3r_d1_h1_sixhour_unique_ordinal_pivot/REPORT.md) — premier préfixe dont les supports des deux chemins ordinaux optimaux ont une unique position commune, et encodage de cette position ; distinct du support disjoint.
 
 - [H1-1314](../../results/experiments/20261211_s3r_exotic_m1_phase_envelope_reversal/REPORT.md) — premier renversement de dominance des amplitudes cumulées de deux phases orthogonales à quatre quarts, normalisé au préfixe.
+
+- [H1-1315](../../results/experiments/20261211_s3r_exotic_m1_phase_dominance_tour/REPORT.md) — premier tour de trois leaders d'amplitudes distincts et consécutifs, fermeture et orientation sans tie-break ; distinct de l'inversion à deux phases.
