@@ -1,0 +1,7 @@
+# VALID · Ce qu’un sélecteur idéal pourrait réparer
+
+À H+1, les quatre sorties longues déjà figées de H1-1309 couvrent 818 décisions distinctes et **392 réparations**. Même en conservant toutes ces réparations et aucune nouvelle erreur après avoir vu les réponses, elles plafonnent à **56,617 %**. À J+1, les quatre sorties de D1-1208 couvrent 240 décisions et **116 réparations** ; avec le même oracle irréalisable, plafond **60,826 %**. Le modèle primaire réel reste à **54,410 %** et ce dépassement par un oracle ne valide ni une prévision ni le seuil. Il mesure seulement le recouvrement des erreurs sur ce lot.
+
+La comparaison qui garde la frontière et réintroduit le type est plus frugale : **82 décisions changées** à H+1 (22 réparations gagnées, 17 perdues) ; **15** à J+1 (3 gagnées, 3 perdues). À J+1, seule **une** réparation du bras typé est exclusive parmi les quatre. L’amplitude de l’oracle n’est pas à attribuer au seul symbole typé.
+
+Deux relectures des prédictions locales, sans ajustement, jamais publiées par cas. `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/trame_parallel/valid_nested_marginal_oracle.py PRED_H1 PRED_D1`. Réserve fermée. [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
