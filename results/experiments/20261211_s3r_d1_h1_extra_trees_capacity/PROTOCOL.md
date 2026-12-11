@@ -1,0 +1,3 @@
+# D1-1202 · protocole
+
+Port [H1-1302](../20261211_s3r_exotic_m1_extra_trees_capacity/REPORT.md), sur la représentation H1→D1 fixe de [D1-1186](../20261211_s3r_d1_h1_nystrom_landmarks/REPORT.md) (pas de M1 ajouté). L'entrée consiste en fenêtres de 24 heures à partir des **clôtures H1**, parcourues en arrière depuis t−2 jours, sans nouvel agrégateur ambigu. Forêt 64/192 arbres, max profondeur 6 et 40 observations min par feuille, un fil et même graine. Comparer durée/échelle lente/tête linéaire et historiques 2015–16/2013–16, embargo 20 jours. Précontrôle UTC, 1 826 origines communes, réserve fermée, deux replays privés, référence TWIN.
