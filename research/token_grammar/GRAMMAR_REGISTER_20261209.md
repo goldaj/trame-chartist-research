@@ -775,3 +775,5 @@ Retour de faisabilité de contraintes de différence dans un cycle de phases ; l
 - [D1-1217](../../results/experiments/20261211_s3r_d1_h1_sixhour_prefix_repeat/REPORT.md) — le dictionnaire du prochain mot dépend de la répétition de deux mots clos identiques, plutôt que d'une identité unique ou du nombre de mots.
 
 - [D1-1218](../../results/experiments/20261211_s3r_d1_h1_sixhour_head_block/REPORT.md) - [D1-1218](../../results/experiments/20261211_s3r_d1_h1_sixhour_head_block/REPORT.md) — **Blocage de tête contre sommet** : première divergence de retour à zéro entre une file et une pile qui n’autorisent strictement aucune recherche ailleurs dans la structure ; opposés du même type volume. Par opposition à H1-1259, pas de choix entre éléments compatibles ni d’échéance.
+
+- [D1-1219](../../results/experiments/20261211_s3r_d1_h1_bivariate_median_seal/REPORT.md) — **Sceau médian bivarié** : deux rangs médians uniques (prix et volume) désignent de nouveau le même paquet après un préfixe valide de désaccord ; distinct de MEDIANBRAID (médiane pondérée).
