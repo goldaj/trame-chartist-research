@@ -1,0 +1,3 @@
+# Apprendre la phrase d’abord, la confirmer ensuite
+
+Premier préfixe de longueur 8 à 10 dont la dernière clause de 4 lettres peut remplacer deux occurrences disjointes d'une paire choisie tout entoamment dans les premières lettres (sans accès à la fin de clause). Sélection = meilleure paire unique et au moins 2 occurrences disjointes au début ; deux remplacements démontrent une compression du bloc test avant frais de dictionnaire. Témoins : support chevauchant, renversement du bloc d’apprentissage, confirmation faible et sélection contaminée sur les deux blocs (contrôle négatif exclusivement). Mots ternaires exhaustifs, aucune série de marché. Ne pas compter ce codage comme nouvelle grammaire BTC avant test.
