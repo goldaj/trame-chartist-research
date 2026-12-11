@@ -1,0 +1,3 @@
+# H1-1303 · protocole
+
+Classification générative sur le même token minute que [H1-1302](../20261211_s3r_exotic_m1_extra_trees_capacity/REPORT.md). Densités conditionnelles par classe : une ou quatre gaussiennes diagonales, régularisation des variances 0,05, tolérance 0,001, un démarrage et 52 itérations maximum, graine fixe. Moyennes/écarts-types, classes et a priori issus uniquement du TRAIN ; correction centréе au prior de cet entraînement et ramenée aux mêmes limites. Comparer 2015–16/2013–16 et linéaire/durée/échelle lente sans changer la représentation, pas de recherche de réglage sur MONITOR. Même grille 43 800 origines, coupure t−3 h, embargo 20 heures, CUT et IC apparié mensuel. Deux replays privés, réserve fermée.
