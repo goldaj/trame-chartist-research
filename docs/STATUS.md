@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **420 grammaires distinctes**, **2 188 cycles et audits** (1144 horaires, 1044 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **421 grammaires distinctes**, **2 189 cycles et audits** (1145 horaires, 1044 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : CONFLIT DE TRANSPORT](../results/experiments/20261211_s3r_exotic_pulse_transport_conflict/REPORT.md) : 30 038 clôtures ; 55,640 %, le routeur remonte à 55,678 % mais reste sous CUT.
 - [J+1 : COMPENSATION PARTIELLE DES LOBES](../results/experiments/20261211_s3r_d1_partial_lobes/REPORT.md) : Huit clôtures, un seul motif TRAIN ; aucun ajustement.
 - [H+1 : COMPENSATION PARTIELLE DES LOBES](../results/experiments/20261211_s3r_exotic_partial_lobes/REPORT.md) : 75 clôtures dont neuf nouvelles ; 55,717547 %, même score que la durée.
 - [J+1 : LOBES OPPOSÉS](../results/experiments/20261211_s3r_d1_cancelled_lobes/REPORT.md) : Trois clôtures, un seul motif TRAIN ; aucun ajustement.
