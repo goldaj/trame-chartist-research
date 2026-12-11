@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : CONCENTRATION CROISÉE](./experiments/20261211_s3r_d1_lorenz_sign_cross/REPORT.md) : 261 fermetures ; 54,351 %, sous TWIN. Léger dépassement brut avec 2012 seulement.
+
 - [H+1 : CONCENTRATION CROISÉE](./experiments/20261211_s3r_exotic_lorenz_sign_cross/REPORT.md) : 7 636 fermetures ; 55,707 % contre 55,714 % CUT et 55,707 % masse seule.
 
 - [J+1 : RÉPARATIONS D’APPARIEMENTS](./experiments/20261211_s3r_d1_double_match_repairs/REPORT.md) : 306 fermetures contre 6 ; 53,546 %, sous TWIN et l’ablation des réparations.
