@@ -1,0 +1,5 @@
+# VALID — localité des décisions de rang modulaire
+
+H+1 : la correction globale change 312 décisions face à CUT ; 202 aux clôtures (103 réparations, 99 nouvelles erreurs) et 110 hors clôture (54, 56). Face aux mêmes durées, ajouter les champs change 74 directions aux clôtures (39, 35) et 47 en dehors (28, 19). La route complète ne change que des clôtures, mais fait 66 réparations contre 68 nouvelles erreurs.
+
+J+1 : 102 changements aux clôtures face à TWIN (55, 47) mais 123 en dehors (53, 70). La route complète ne change que 85 clôtures (42, 43). La variante route sans signe change 93 décisions, avec 49 réparations et 44 erreurs ; faible avantage brut, aucune preuve confirmatoire. Deux relectures concordent. La version v2 applique les deux comparaisons de routes directement à la référence, comme prévu au protocole ; aucun nouveau fit ni réserve ouverte. [Protocole](PROTOCOL.md) · [Mesures](metrics.json) · [Code](../../../research/trame_parallel/valid_modular_rank_decision_locality_v2.py).
