@@ -1,0 +1,3 @@
+# VALID · Le test de droite reproduit les 307 clôtures de l’enveloppe
+
+Les deux calculs donnent **la même sortie sur 16 434 préfixes** (1 826 fenêtres D1-1220), côté compris, et exactement **307 premières fermetures**. **2 187** chemins synthétiques avec plateaux perturbés, zéro différence aux tolérances testées. La simplification peut accélérer un port sans doubler le registre ; elle ne change pas le signal. Ce n’est pas une preuve d’équivalence sur tous les flottants. Deux lectures identiques, aucun ajustement ni accès à la réserve. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/valid_d1_hull_affine_certificate.py) · [Métriques](metrics.json)
