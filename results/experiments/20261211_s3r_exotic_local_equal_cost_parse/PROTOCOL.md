@@ -1,0 +1,3 @@
+# H1-1190 · Deux lectures de même coût
+
+Coder le signe de variation de clôture et construire le dictionnaire des sous-mots contigus de longueur 2 ou 3 à partir des six signes précédant les neuf signes à analyser. Aucun changement de dictionnaire en cours de token. Première ambiguïté au même nombre de fragments après une analyse unique d’au moins deux fragments. Token : durée, âge de l’analyse unique, plus petit coût partagé et nombre d’analyses le réalisant. Témoins : première analyse unique, ambiguïté tous coûts, durée, histogramme, inversion du segment et inversion du dictionnaire séparément, volume et mèche retardée. Fixture de 2^15 couples, deux rejouages. CUT sur 43 800 origines, trois TRAIN, t−3 h, embargo 20 h. Réserve fermée.
