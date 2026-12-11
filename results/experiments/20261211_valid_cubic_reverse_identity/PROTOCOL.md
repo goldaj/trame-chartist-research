@@ -1,0 +1,1 @@
+Vérifier indépendamment le coefficient cubique de GRAM : produit des signes sur les triplets ordonnés A–B–A, sans réutiliser la récurrence pour ce comparateur. Vérifier la réversion sur le même segment terminal puis comparer les deux premières frontières (chronologique et inversée) sur tous les 4^10 mots. Aucune donnée BTC, témoin d’ordre et non déclaration de performance.
