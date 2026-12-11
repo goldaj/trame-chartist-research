@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1199](experiments/20261211_s3r_d1_async_world_refresh_barrier/REPORT.md) : Barrière de fraîcheur multiscalaire : 52,861 % contre TWIN 54,521 %, horloge 3 jours 54,360 %.
+
 - [H1-1300](experiments/20261211_s3r_exotic_async_world_refresh_barrier/REPORT.md) : Barrière de fraîcheur multiscalaire : 55,628 % contre CUT 55,714 %, âge seul 55,687 %.
 
 - [D1-1198](experiments/20261211_s3r_d1_learned_causal_cut_policy/REPORT.md) : Coupe apprise sur TRAIN : 53,674 % contre TWIN 54,521 %, durée seule 54,029 %.
