@@ -1,0 +1,5 @@
+# GRAM · collision de réception au bouclage d’un motif
+
+Geler 11 décembre 07:23 UTC. Chaque lettre fixe un délai entier 1–4, comme un lancer de jonglage : à la position i, le retour est prévu à i+d. Sur un préfixe, comparer l’unicité des dates absolues et l’unicité après repli modulo la durée du motif (sa répétition cyclique). Fermer au premier préfixe sans collision absolue, à stock moyen entier, mais avec collision cyclique, après un préfixe précédent sans collision cyclique d’au moins trois lettres. On ne prédit rien : les réceptions après la fin sont les échéances déjà prescrites par les lettres observées.
+
+Vérifier sur les 65 536 mots complets : repli modulo et répétition explicite sur trois périodes, même histogramme et mot inversé. Distinct d’un état cellulaire sans antécédent ou d’un stationnement optimisé : ici les dates sont imposées, sans choix de place. Contrôles marché ultérieurs : durée, histogramme, exception de stock, collision non cyclique. Aucun prix, fit ni score BTC.
