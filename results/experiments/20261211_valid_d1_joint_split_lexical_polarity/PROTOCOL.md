@@ -1,0 +1,3 @@
+# VALID · La perte de D1-1222 vient-elle d’un seul type de phrase ?
+
+Rejouer les types de fermeture sur les mêmes 1 826 origines D1-1222 sans entraînement supplémentaire. Comparer les erreurs et corrections déjà figées contre TWIN dans les trois groupes exclusifs (pas de fermeture, joint, séparé) et décomposer la perte équilibrée à poids globaux fixes. Relever si volume retardé ferme le même jour, au même instant, et avec le même type (taux et intersections, pas d’optimisation). Quelconque différence par groupe reste un diagnostic, aucune sélection. Vérifier origine UTC et SHA, 1 500 clôtures et deux lectures identiques ; réserve fermée.
