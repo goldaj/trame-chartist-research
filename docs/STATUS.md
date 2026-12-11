@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **517 grammaires distinctes**, **2 402 cycles et audits** (1252 horaires, 1150 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **517 grammaires distinctes**, **2 403 cycles et audits** (1252 horaires, 1151 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1151](../results/experiments/20261211_s3r_d1_prequential_phrase_transfer/REPORT.md) : Phrase sur bloc distinct à J+1 : 54,232 % contre TWIN 54,521 %, 84 fermetures ; pas de gain.
 - [H1-1252](../results/experiments/20261211_s3r_exotic_prequential_phrase_transfer/REPORT.md) : Phrase validée sur bloc distinct : 55,710 % contre CUT 55,714 %, 2 432 fermetures ; pas de gain.
 - [D1-1150](../results/experiments/20261211_s3r_d1_preclosure_winner_certificate/REPORT.md) : Choix de parseur à J+1 : 53,648 % contre TWIN 54,521 %, 751 certificats, pas de gain.
 - [H1-1251](../results/experiments/20261211_s3r_exotic_preclosure_winner_certificate/REPORT.md) : Choix exclusif de parseur à deux pas : 55,710 % contre CUT 55,714 %, 17 998 fermetures ; pas de gain.
