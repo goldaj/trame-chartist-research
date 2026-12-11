@@ -1,0 +1,3 @@
+# GRAM · Confirmation annulable de deux flux
+
+Tester sur symboles synthétiques : une divergence positive/négative ajoute un vote signé à un accumulateur borné à ±2 ; une convergence ramène le vote vers zéro d'un seul pas ; émettre à ±2 puis remettre à zéro. Témoin : histogramme signé et durée identiques, ablation de l'ordre. Comparer +,+,0 et +,0,+ ; exhaustif sur 3^8 séquences avant BTC, contrôler équivariance de signe et préservation de tout préfixe lorsque la suite varie. Prévoir ensuite un témoin conservant également les run-lengths. Pas d'ajustement marché ni nouveau compte canonique.
