@@ -1,0 +1,117 @@
+{
+  "scores": {
+    "base": {
+      "ba": 0.5571427244616225,
+      "brier": 0.24564199517231677,
+      "changed_vs_reference": 0
+    },
+    "cross": {
+      "ba": 0.557145274349921,
+      "brier": 0.2456399153460074,
+      "changed_vs_reference": 198
+    },
+    "front_early": {
+      "ba": 0.5550464877918913,
+      "brier": 0.2457472369453094,
+      "changed_vs_reference": 2285
+    },
+    "front_short": {
+      "ba": 0.5571396372605277,
+      "brier": 0.24563480812409966,
+      "changed_vs_reference": 323
+    },
+    "nogap_early": {
+      "ba": 0.5550464877918913,
+      "brier": 0.24574724950897778,
+      "changed_vs_reference": 2285
+    },
+    "nogap_long": {
+      "ba": 0.557145274349921,
+      "brier": 0.2456399250109029,
+      "changed_vs_reference": 198
+    },
+    "nogap_short": {
+      "ba": 0.5571396372605277,
+      "brier": 0.245634826757168,
+      "changed_vs_reference": 323
+    },
+    "scale16_early": {
+      "ba": 0.5551823058601906,
+      "brier": 0.24574573859289972,
+      "changed_vs_reference": 2289
+    },
+    "scale16_long": {
+      "ba": 0.5570722655391742,
+      "brier": 0.24563867641562973,
+      "changed_vs_reference": 209
+    },
+    "scale16_short": {
+      "ba": 0.5570495168630447,
+      "brier": 0.24563290733098905,
+      "changed_vs_reference": 343
+    },
+    "scale64_early": {
+      "ba": 0.5552070671118225,
+      "brier": 0.24574568947704692,
+      "changed_vs_reference": 2298
+    },
+    "scale64_long": {
+      "ba": 0.557006906393323,
+      "brier": 0.24563833132535057,
+      "changed_vs_reference": 216
+    },
+    "scale64_short": {
+      "ba": 0.5569448347671235,
+      "brier": 0.24563247816456082,
+      "changed_vs_reference": 372
+    }
+  },
+  "ci": {
+    "cross-base": {
+      "ci95": [
+        -0.0006441874417755678,
+        0.0005950159987503308
+      ],
+      "delta": 0.0000025498882985086624,
+      "lower_corrected": -0.0008303808294689139
+    },
+    "cross-nogap_long": {
+      "ci95": [
+        0,
+        0
+      ],
+      "delta": 0,
+      "lower_corrected": 0
+    },
+    "cross-scale16_long": {
+      "ci95": [
+        -0.0001573577322054459,
+        0.0003046330366560655
+      ],
+      "delta": 0.00007300881074678855,
+      "lower_corrected": -0.00022372068370005345
+    },
+    "cross-scale64_long": {
+      "ci95": [
+        -0.0002017872243021912,
+        0.0004860412930592194
+      ],
+      "delta": 0.00013836795659805112,
+      "lower_corrected": -0.00030577459260374004
+    }
+  },
+  "paired": {
+    "scale16_long": [
+      27,
+      0.011718882845966005
+    ],
+    "scale64_long": [
+      52,
+      0.026182631154727076
+    ],
+    "nogap_long": [
+      0,
+      0.00007877365468700326
+    ]
+  }
+}
