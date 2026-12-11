@@ -1,0 +1,5 @@
+# WORLD — l’ensemble des publications Permian de 2017 est épinglé
+
+Les six [archives EIA du second semestre](https://www.eia.gov/petroleum/drilling/archive/2017/07/) sont vérifiées et reliées à juin. Avec le [premier semestre](../20261211_world_dpr_permian_2017_start/REPORT.md), les 12 calendriers de publication et les 11 paires entre éditions sont reconstruits. Neuf paires sur onze contiennent une révision non nulle du même mois. Le signe imprimé de la projection est positif dans les 12 éditions, alors que celui des révisions comporte les deux sens et deux zéros. Le signe imprimé n’offre pas de variation sur cette année.
+
+La date fixée aux deux horizons reste décalée de la publication d’époque pour exclure toute fuite ; les prévisions BTC n’ont pas été ouvertes. Reproduire sur davantage d’éditions MONITOR avant un pilote et compter les annonces, pas les journées où la valeur est recopiée. [Protocole](PROTOCOL.md) · [Mesures](metrics.json) · [Code](../../../research/trame_parallel/world_dpr_permian_2017_end.py).
