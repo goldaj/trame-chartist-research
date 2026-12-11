@@ -1,0 +1,7 @@
+# Sensibilité au retard du token de base Kraken
+
+Audit mécanique, pas une prévision. Entrées historiques vérifiées : [48 heures en août](../20261211_h1_kraken_basis_bounded/REPORT.md), [168 heures en novembre](../20261211_h1_kraken_basis_coverage/REPORT.md). Les fenêtres restent séparées, aucune interpolation. Comparer à une même origine trois lectures : (1) timestamp brut, (2) fin de compartiment, (3) fin de compartiment et une heure additionnelle de prudence. Le premier bras est volontairement non causal, et le deuxième ne garantit pas la disponibilité effective. Voir [l'audit d'horloge](../20261211_d1_kraken_basis_clock/REPORT.md).
+
+Sur 212 origines communes, **75 (35,38 %) changent de signe** lorsqu'on corrige l'interprétation du timestamp (16/46 en août, 59/166 en novembre) ; une heure de garde additionnelle change encore **76 (35,85 %)** par rapport au deuxième bras. Le signe de la variation horaire diffère sur **159/210 (75,71 %)** et **157/210 (74,76 %)** respectivement. Des codes comparés côte à côte sur la même grille et recevant des informations d'âges différents ne sont donc pas des témoins interchangeables. Le bras retardé et la mesure d'âge seront nécessaires ; ni la disponibilité exacte ni un signal prédictif ne sont établis.
+
+Rejouer `python audit.py août.json novembre.json` avec les deux réponses issues des sondes citées, dans l’ordre. Le test vérifie l’invariance des deux jointures causales après suppression des lignes à l’origine ou plus tard. Aucun label, prix, prédiction par cas ou donnée 2022–26.
