@@ -1,0 +1,3 @@
+# Une réponse tardive peut déplacer deux anciens liens
+
+Sur 16 384 mots de trois demandes suivies de quatre réponses, la règle ferme dans **120** cas (0,73 %). Exemple : demandes `(0,2,3)`, réponses `(1,2,0)` ; insérer la réponse `0` permet un lien de plus mais impose de déplacer deux liens déjà attribués. La fermeture peut intervenir avant la quatrième réponse. La règle est causale et diffère de la seule présence d’un appariement plus grand. Aucune mesure sur le BTC ; la rareté et le choix d’ordre en cas d’égalité sont les premiers risques à mesurer.
