@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : BANDE DE VISIBILITÉ](experiments/20261211_s3r_d1_visible_band/REPORT.md) : 392 clôtures, 164 fenêtres disjointes ; 53,928 %, sous TWIN.
+
 - [H+1 : BANDE DE VISIBILITÉ](experiments/20261211_s3r_exotic_visible_band/REPORT.md) : 9 307 clôtures résistantes à ±0,01 dans la fenêtre ; 55,669 %, sous CUT.
 
 - [J+1 : VISIBILITÉ À COÛT DE SAUT](experiments/20261211_s3r_d1_visible_cost/REPORT.md) : 57 clôtures, 47 fenêtres disjointes ; 53,597 %, même score que la durée.
