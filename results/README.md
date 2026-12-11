@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : PREMIÈRE RUPTURE D’ÉCHANGE](experiments/20261211_s3r_exotic_exchange_failure/REPORT.md) : 32 240 clôtures ; 55,752 %, +0,038 point brut, aucun gain établi.
+
 - [J+1 : PERTE D’ANTÉCÉDENT CIRCULAIRE](experiments/20261211_s3r_d1_preimage_boundary/REPORT.md) : 1 127 clôtures ; 53,377 % contre 54,521 % TWIN, sous durée seule.
 
 - [H+1 : PERTE D’ANTÉCÉDENT CIRCULAIRE](experiments/20261211_s3r_exotic_preimage_boundary/REPORT.md) : 27 901 clôtures ; 55,708 % contre 55,714 %, sous histogramme.
