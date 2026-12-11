@@ -1,0 +1,5 @@
+# H1-1175 · Coût d’accès aux retournements
+
+**24 904 clôtures sur 43 800 origines** (56,86 %, 5643 disjointes), dont 19 777 en TRAIN. Le token complet fait **55,682 % contre 55,714 % CUT** (−0,032 point, IC mensuel [-0,108, 0,039] pp), Brier 0.245634 contre 0.245642. Les inversions et la durée seules donnent 55,691 % en correction globale. Sur le même masque actif, la durée seule fait 55,714 %, devant le coût complet à 55,693 %. La version mèches sur TRAIN court fait 55,717 % en brut ; elle retombe à 55,693 % en TRAIN principal et ne justifie pas de sélection.
+
+Premières clôtures aux longueurs 4/5/6/7 : 10 613/7 875/4 014/2 402. Le coût libre seul ouvre 27 726 cas et ne bat pas CUT ; la séquence inversée ferme 24 587 cas, à 55,656 % en TRAIN principal. Le mécanisme transporte bien un ordre nouveau, mais il n’apporte pas de gain directionnel. t−3 h, embargo 20 h, pré-2022, deux rejeux identiques. Code `research/token_grammar/reversal_access_gap_h1_1175.py`, SHA source BTC `9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8`. Aucun cours ou cas publié.
