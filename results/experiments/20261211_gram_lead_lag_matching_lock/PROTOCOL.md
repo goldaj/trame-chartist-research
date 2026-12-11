@@ -1,0 +1,3 @@
+# Verrou directionnel de l’appariement
+
+Deux flux binaires distincts (candidats : franchissement prix et impulsion de la file de frais). À chaque préfixe avec même nombre d’événements, comparer les deux sens d’appariement parfait, délai permis 0 ou 1 dans un seul sens. Fermer au premier préfixe de trois lettres au moins où seul un sens fonctionne après une synchronisation non vide. Coder durée, sens, nombre d’événements décalés et âge depuis la synchronisation. Comparer égalité de compte sans fenêtre, fenêtre de deux, suppression de garde et ordre inverse. Énumérer tous les mots de longueur 8. Aucun marché.
