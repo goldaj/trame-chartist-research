@@ -1,0 +1,3 @@
+# H1-1301 · protocole
+
+[GRAM](../20261211_gram_marginal_alternation_joint_stall/REPORT.md), [VALID](../20261211_valid_marginal_alternation_joint_stall/REPORT.md). Fermer au premier complément local qui fait croître les deux alternances individuelles tandis que la sous-suite conjointe reste bloquée (paire complémentaire entrante en retard). Token : durée, longueur conjointe, retard avant la coupe, polarité de la paire dominante. Témoins : sans polarité, sans retard, durée, complément local seul, une quelconque croissance marginale, hausse conjointe, force par les mèches, retard/ordre inversé. Minimum 40 occurrences TRAIN par branche, 43 800 origines, coupure t−3 h, fit chronologique embargo 20 heures, CUT et IC apparié mensuel ; deux replays privés, réserve fermée.
