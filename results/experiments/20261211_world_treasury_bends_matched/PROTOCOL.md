@@ -1,0 +1,3 @@
+# WORLD — Courbures du Trésor sur support commun vérifié
+
+Pré-enregistrement distinct : la [tentative précédente](../20261211_world_treasury_bends_pilot/REPORT.md) a été arrêtée sans ajustement, car le nombre de séances communes a été surestimé. Les seuils de faisabilité deviennent 350 séances TRAIN et 950 MONITOR, fixés au vu du diagnostic de calendrier sans score (385/984 à J+1). Aucun autre changement : conserver deux horloges, âge 72 h, même corpus, données avant 2022 seulement, support commun, témoins et hyperparamètres. Ne jamais modifier les portes selon les résultats. Deux relectures CPU, agrégats seulement ; attention archive courante plutôt que premières éditions. BA direction exploratoire et Brier, IC blocs mensuels.
