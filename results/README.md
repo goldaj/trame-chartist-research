@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1328](experiments/20261211_s3r_h1_candle_freshness_paired/REPORT.md) : Fraîcheur à horloge corrigée : 55,362 % à t−5 min, 55,649 % à t−3 h, CUT 55,714 %.
+
 - [D1-1227](experiments/20261211_s3r_d1_oof_residual_router/REPORT.md) : Correction ciblée hors plis : 52,247 % contre TWIN 54,521 %, 517 décisions changées.
 
 - [D1-1226](experiments/20261211_s3r_d1_h1_ticket_mixed_meter/REPORT.md) : Délais mixtes transférés à J+1 : 0 fermeture TRAIN et 0 sur 1 826 jours ; aucun ajustement.
