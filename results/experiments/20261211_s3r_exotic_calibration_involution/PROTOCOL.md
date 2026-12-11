@@ -1,0 +1,3 @@
+# H1-1098 · Renommage valide mais non involutif
+
+Volume et corps signé ternaires via 24 bougies antérieures. Fenêtre de 8 positions ; première bijection possible mais non égale à son inverse, sans pouvoir franchir une perte antérieure de toutes les bijections. Sens selon la rotation des trois rangs (+ ou −). Témoins durée seule, histogrammes, décalage d'une voie, signe retardé à frontières fixes, perte de toute bijection, première bijection unique quelle qu'elle soit et besoin d'observer les trois flèches du cycle entier. Vérifier 531 441 paires synthétiques, mêmes 43 800 origines, CUT/seuil figés, fin t−3 h, embargo 20 h, TRAIN 2013–16 et fenêtres alternatives. Deux replays, réserve fermée, agrégats seuls.
