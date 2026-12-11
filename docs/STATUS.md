@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **551 grammaires distinctes**, **2 485 cycles et audits** (1293 horaires, 1192 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **552 grammaires distinctes**, **2 486 cycles et audits** (1294 horaires, 1192 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1294](../results/experiments/20261211_s3r_exotic_linear_approximation_disjoint/REPORT.md) : Coupes linéaires : zéro fermeture pour la règle fine ; témoin de divergence du nombre de coupes 55,629 %.
 - [D1-1192](../results/experiments/20261211_s3r_d1_diameter_norm_witness_break/REPORT.md) : Rupture du diamètre commun : 3 fermetures TRAIN, norme max 29 ; aucun des deux modèles ajusté.
 - [H1-1293](../results/experiments/20261211_s3r_exotic_diameter_norm_witness_break/REPORT.md) : Rupture du diamètre commun : 55,720 % contre CUT 55,714 % ; décisions identiques à l’histogramme seul.
 - [D1-1191](../results/experiments/20261211_s3r_d1_two_token_scheduled_bands/REPORT.md) : Coupe pilotée par deux tokens : 53,250 % contre TWIN 54,521 %, 265 décisions changées ; tirage sans mémoire 54,335 %.
