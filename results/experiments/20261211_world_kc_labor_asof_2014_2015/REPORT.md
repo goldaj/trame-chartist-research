@@ -1,0 +1,3 @@
+# Horloge conservatrice LMCI · 2014–15
+
+Sur 17 éditions, disponibilité conditionnelle au jour d’édition, puis délai conservateur jusqu’au minuit central suivant (heure réelle non attestée). Première valeur au plus tôt 2014-08-29T05:00:00.000Z. La fin du mois observé précède cette disponibilité de 197 à 677 h. Avancer les publications à la fin de leur mois observé montrerait une version plus récente dans 4987 heures et 221 minuits sur 13176 et 549. Couverture sous cette règle : 11755 heures et 489 minuits, mais seulement 17 éditions. Ceci mesure une fenêtre de fuite, pas un effet directionnel. Démonstration sur horloge synthétique ; aucun cours lu, aucun fit.
