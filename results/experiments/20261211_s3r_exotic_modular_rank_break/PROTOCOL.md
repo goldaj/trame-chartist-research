@@ -1,0 +1,5 @@
+# H1-1161 — la dimension apparaît sauf modulo deux
+
+Quatre paires horaires : rendement de clôture et mèche signée divisée par amplitude. Chaque voix est codée en `−2…2` avec seuil de magnitude à la médiane des 24 précédentes dans sa propre unité, égalités en magnitudes faibles. Première sortie de rang 1 rationnel : tous les mineurs pairs et un non divisible par 3. Champs : durée, signe/amplitude du premier mineur non nul. Contrôles : durée seule, signe et amplitude masqués séparément, histogrammes constants, premier rang rationnel, parité seule, retard d’une bougie et substitution de la voix mèche par variation de volume. [Fixture exhaustive](../20261211_gram_modular_rank_break/REPORT.md).
+
+BTC Bitstamp cache épinglé, CUT, 43 800 origines 2017–21 ; fin d’info t−3H, embargo 20 h, TRAIN 2013–16 et fenêtres 2015–16/2012–16, ≥40 événements actifs avant fit. Même Ridge et budget ; réplication byte à byte des agrégats, aucune prédiction par cas publiée ni accès à la réserve. `PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/modular_rank_break_h1_1161.py experiments-local/modular_rank_break_h1_1161/a`.
