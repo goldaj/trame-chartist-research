@@ -1,0 +1,3 @@
+# VALID · Échantillon prospectif : ordre de grandeur, sans données réservées
+
+Utiliser un scénario volontairement idéal : Bernoulli indépendants, classes équilibrées et rappels égaux, cible 60 %, borne unilatérale 95 %. Valeurs de score fixées : 60, 61, 62, 63, 65 %. Calculer la taille de l'échantillon pour que la borne de Wilson du score nominal atteigne 60 %, puis l’ordre de grandeur par approximation normale pour 80 % de puissance sous chacun des mêmes écarts. Donner un scénario de dépendance multiplicative 1, 2 et 4 sur la taille effective, non estimé. Traduire en heures/jours d’origines et distinguer ces calculs illustratifs du vrai plan par blocs. Aucun prix, aucune simulation avant gel de candidat ni ouverture de 2022–26.
