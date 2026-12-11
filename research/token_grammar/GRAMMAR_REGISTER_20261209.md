@@ -1,4 +1,4 @@
-# Registre · 525 grammaires distinctes vérifiées au sens retenu
+# Registre · 526 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -677,3 +677,5 @@ Retour de faisabilité de contraintes de différence dans un cycle de phases ; l
 - [H1-1262](../../results/experiments/20261211_s3r_exotic_release_order_running_balance/REPORT.md) RETOUR FRAGILE EN ORDRE PARTIEL : premier bilan nul dont certaines chronologies admissibles plongent en déficit et d'autres non ; ne se réduit ni au tri nominal ni à la largeur du poset.
 
 - [H1-1263](../../results/experiments/20261211_s3r_exotic_monotone_tie_bridge/REPORT.md) RETOURNEMENT À ÉGALITÉ UNIQUE : première inversion entre deux coûts de suppression monotone après exactement un préfixe égalitaire, distincte d'un simple état monotone.
+
+- [H1-1264](../../results/experiments/20261211_s3r_exotic_persistence_birth_override/REPORT.md) PERSISTANCE QUI CONTREDIT LA HAUTEUR : un pic ordinal né plus bas que le plus haut pic fini survit seul plus longtemps, certificat sur la filtration des composantes.
