@@ -1,0 +1,3 @@
+# H1-1142 — Résidu de parité des trois voix
+
+[Fixture](../20261211_gram_binary_score_residue/REPORT.md) et [audit masqué](../20261211_valid_binary_score_rank_locality/REPORT.md). Remplacer les deux anciens champs (distance et écart de poids) par le nombre de colonnes non annulées par XOR dans le découpage de rang 3. Conserver exactement frontière et sens du rang. Témoins ancien, masque, durée, signe inversé, décalage, histogramme, sans filtre et CUT. Même TRAIN, 43 800 origines, t−3 h → cible t+1, 40 motifs, fenêtres disjointes 15 h, BA/Brier et IC blocs. Fixtures reproduites, deux replays CPU, réserve fermée. Champ seul, pas de nouveau canon.
