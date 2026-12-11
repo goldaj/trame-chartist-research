@@ -1,0 +1,5 @@
+# H1-1162 — la moitié exacte ne tient plus en un morceau
+
+Huit clôtures causales, volumes d'amplitude 1…4 selon seuils stricts 0,5/1/2 fois la médiane des 24 rendements absolus précédents ; aucun choix après marché. Étape initiale : moitié exacte contiguë à un préfixe 3–8 ; puis fermer à la première perte de cette possibilité lorsque des fragments atteignent encore exactement la moitié. Champs durée, plus petit nombre de positions, nombre minimal de fragments à cardinalité minimale, multiplicité. [Fixture](../20261211_gram_half_mass_fragment/REPORT.md). Contrôles : histogramme d'amplitude, durée seule, simple premier témoin contigu, retard, mèche et ablations des champs, route à support identique.
+
+BTC Bitstamp cache épinglé, CUT, 43 800 origines 2017–21 ; fin d’info t−3H, embargo 20 h, TRAIN 2013–16 et fenêtres 2015–16/2012–16, ≥40 événements actifs avant fit. Même Ridge et budget ; réplication byte à byte des agrégats, aucune prédiction par cas publiée ni accès à la réserve. `PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/half_mass_fragment_h1_1162.py experiments-local/half_mass_fragment_h1_1162/a`.
