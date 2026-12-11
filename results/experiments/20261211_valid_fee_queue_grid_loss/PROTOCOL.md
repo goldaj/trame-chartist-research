@@ -1,0 +1,1 @@
+Comparer tous les couples de compositions de quatre unités en cinq tranches. Supprimer le premier et dernier seuil et distinguer l’incomparabilité instantanée du déclenchement séquentiel. Simuler 65 536 fenêtres fixes de quatre histogrammes, comparer garde recalculée et garde pleine. Aucune donnée BTC.
