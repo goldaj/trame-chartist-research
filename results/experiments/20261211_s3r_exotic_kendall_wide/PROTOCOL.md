@@ -1,0 +1,3 @@
+# H1-1117 — Kendall neuf symboles
+
+Étendre sept à neuf symboles sur même alphabet et même historique. Fixture figée 180/192/416 fermetures à 7/8/9 ; première inversion forte, contre durée seule, mêmes champs à durée aplatie, inversion faible, contrôle de fenêtre fixe à neuf, marge masquée et retard. Contrôle histogramme sans motif. Un bras à motif est ajusté uniquement à partir de 40 fermetures TRAIN actives (sinon CUT) ; l'ajustement garde toutes les lignes du contexte et aucun choix de variante n'est fait sur MONITOR. 43 800 origines, TRAIN 2013–16 et fenêtres alternatives t−3 h, embargo 20 h. Rejouer deux fois, réserve fermée.
