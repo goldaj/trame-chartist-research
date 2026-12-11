@@ -1,0 +1,5 @@
+# H1-1285 · Deux réparations rythmiques disjointes
+
+Avant fit. Fermer au premier mot de 6–8 où deux périodes 2 et 3 ont même coût de réparation minimal positif, mais aucune position commune dans les unions d’éditions optimales. [GRAM](../20261211_gram_periodic_repair_disjoint/REPORT.md), [VALID](../20261211_valid_periodic_repair_mode_counts/REPORT.md). Champs : durée, coût, multiplicité période 3 plafonnée à huit, taille globale des lieux de réparation. Témoins coût égal sans garde, dissociation des modifications uniquement forcées, coût égal et modèles uniques, coût et durée seuls, histogramme et inversion. Le choix de vocabulaire et la réparation de chaque phase restent causaux.
+
+BTC Bitstamp épinglé, t−3 h, 43 800 origines, TRAIN 2013–16 et fenêtres alternatives, embargo 20 heures. Correction Ridge poids 0,5, CUT gelé, audit mensuel apparié, plancher de 40 fermetures TRAIN, deux rejouages plafonnés à 60 s chacun et un fil ; aucun prix ou résultat par cas publié. Réserve 2022–26 fermée.
