@@ -1,0 +1,19 @@
+# TRAME · Sortir du plateau
+
+Décision du 11 décembre 2026 après le [diagnostic des candidats figés](../../results/experiments/20261211_valid_frozen_pool_bottleneck/REPORT.md). La cible reste **direction BTC**, précision équilibrée **60 %** aux deux horizons, mêmes CUT/TWIN et mêmes origines. Réserve 2022–2026 fermée. Ne pas prendre un taux de clôture élevé, une meilleure précision du token monde ou un oracle pour une percée directionnelle.
+
+## 1. H+1 : chercher de l'information complémentaire, pas une variante du même capteur
+
+Le lot horaire ne contredit CUT que sur 3,12 % des origines et un choix parfait s’arrête à 57,197 %. Première priorité : préenregistrer un test de fraîcheur 2×2 sur le même lot et la même tête (prix seul, puis prix + un bloc réellement distinct ; fenêtre ancienne contre clôtures récentes obtenues avec délai prudent). Séparer l’avantage dû à la fraîcheur de l’avantage dû au bloc supplémentaire. Les comparaisons de prix récentes sont strictement antérieures à la décision, aucun usage d’une clôture simultanée sans preuve et aucune remise en forme rétroactive. Garder BITSTAMP/CUT comme ancre et le même support complet.
+
+Choisir **un seul** nouveau bloc à la fois, par exemple déséquilibre acheteur-vendeur réellement disponible à l'époque, ou différence d'information entre deux places à horloges vérifiées. Si un historique de microstructure propre n’est pas accessible, utiliser des clôtures synchronisées sur plusieurs places avec témoin de retard et déclarer la limite ; ne pas remonter de nouveaux champs à partir du prix en les appelant nouvelles sources. Soigner la preuve de publication autant que le score. Point de départ : [Makarov–Schoar, découverte des prix entre places](https://www.aeaweb.org/articles?id=10.1257%2Fpandp.20191020) ; ça justifie l’hypothèse, pas un gain à H+1.
+
+## 2. J+1 : prédire où le repère risque de se tromper
+
+Dans ce lot, au moins une alternative corrige 264 des 836 erreurs. Un routeur « meilleur sur les 90 derniers jours clos » perd : 53,504 % contre TWIN 54,014 % sur la même période 2018–21. Prochaine expérience : risque d’erreur de TWIN et correction résiduelle à partir de **trois familles** préspécifiées (incertitude du repère, état de volatilité causal, désaccord des experts). Entrées et probabilités d’apprentissage produites sur des plis antérieurs, jamais des sorties ajustées sur leurs propres cibles. Macro ajoutée ensuite en bras apparié, avec état manquant et âge, pas comme condition de sélection du lot. Témoin : aucune correction, moyenne, routeur 90 j, état retardé causal, puis classifieur de base sans contexte. Pas d’abstention : si le signal ne passe pas sa règle d’activation, aller à TWIN. [Giacomini–White, prévision comparative conditionnelle](https://onlinelibrary.wiley.com/doi/10.1111/j.1468-0262.2006.00718.x).
+
+## 3. Verdict sans choisir le résultat après coup
+
+Trois essais d’apport bien distincts maximum avant bilan ; préenregistrer les comparaisons, dénominateurs, budget et règle de retour au repère. La recherche d'une méthode s'effectue à l'intérieur des blocs d'entraînement ; vérifier robustesse par blocs de temps, comptage des erreurs exclusives et témoins. Les historiques déjà parcourus restent exploratoires. Les candidats prometteurs sont gelés pour un lot prospectif **postérieur à la réserve**, prévisions horodatées avant observation, nombre d'origines et horizon de vérification préfixés, borne inférieure unilatérale par blocs ≥60 % pour confirmer. Pas d’ouverture de 2022–2026 ni de bascule en trading. [White, garde-fou contre la sélection répétée](https://onlinelibrary.wiley.com/doi/10.1111/1468-0262.00152).
+
+Faire tourner les volets existants ; les grammaires nouvelles servent ces questions et ne sont plus un compteur à maximiser. Le token monde et les archives macro continuent à chercher de l’information non redondante.
