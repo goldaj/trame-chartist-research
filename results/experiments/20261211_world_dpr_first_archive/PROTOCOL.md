@@ -1,0 +1,3 @@
+# WORLD — Éditions originales du Drilling Productivity Report
+
+Source EIA distincte du comptage hebdomadaire des appareils et des stocks. Vérifier trois pages mensuelles consécutives du catalogue (novembre 2016, décembre 2016, janvier 2017) : publication explicitement datée, éventuelle date annoncée de l’édition suivante, lien PDF d’origine, présence de Permian, lequel reste un candidat et non un indicateur déjà qualifié. Confronter les annonces « Next Release » et dates effectives voisines, sans confondre mois prévu dans le tableau et date du rapport. Ne pas lire de valeurs de marché ni remplacer un millésime par le rapport actuel. 7 s par URL, deux relectures CPU mono-fil, 60 s au total.
