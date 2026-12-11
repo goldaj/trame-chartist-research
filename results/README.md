@@ -1,5 +1,7 @@
 # Analyses et preuves expérimentales
 
+- [D1-1233](../results/experiments/20261211_s3r_d1_calibration_disagreement_vote/REPORT.md) : Le désaccord prédit hors plis n’admet aucune correction ; TWIN 54,521 % conservé.
+
 - [H1-1333](../results/experiments/20261211_s3r_h1_cancellable_flow_confirm/REPORT.md) : Le désaccord confirmé 53,683 % contre 54,686 % pour l’histogramme et 55,252 % pour CUT.
 
 - [D1-1232](../results/experiments/20261211_s3r_d1_calibration_two_year_gate/REPORT.md) : Le correcteur qualifié sur 2015 et 2016 recule à 53,835 % contre TWIN 54,521 % ensuite.
