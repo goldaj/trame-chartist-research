@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **539 grammaires distinctes**, **2 456 cycles et audits** (1279 horaires, 1177 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **539 grammaires distinctes**, **2 457 cycles et audits** (1279 horaires, 1178 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1178](../results/experiments/20261211_s3r_d1_h1_hidden_area_mlp/REPORT.md) : MLP à représentation H1 fixe : 51,877 % grand/long, 52,326 % grand/court, TWIN 54,521 %.
 - [H1-1279](../results/experiments/20261211_s3r_exotic_m1_hidden_area_mlp/REPORT.md) : MLP sur tokens minute fixes : 54,859 % petit/court à 55,536 % grand/long, sous CUT 55,714 %.
 - [D1-1177](../results/experiments/20261211_s3r_d1_warp_displacement_tie/REPORT.md) : Alignements opposés : 19 fermetures TRAIN long, pas d’ajustement ; TWIN 54,521 % inchangé.
 - [H1-1278](../results/experiments/20261211_s3r_exotic_warp_displacement_tie/REPORT.md) : Alignements opposés : 55,722 % contre CUT 55,714 %, au même score que la durée.
