@@ -1,0 +1,7 @@
+# GBTC : facteur de cours confirmé en 2021, mais changement d’indice à isoler
+
+Validation complémentaire des clôtures de la [série GBTC](../20261211_d1_gbtc_quote_basis/REPORT.md). Les huit extrêmes de clôture des quatre trimestres 2021, comparés à la colonne OTCQX du [10-K GBTC 2021, Secondary Market Trading](https://www.sec.gov/Archives/edgar/data/1588489/000119312522053501/d289251d10k.htm), donnent **90,3342 % à 90,3371 %** (écart 0,0029 point). Le niveau d'échelle du [contrôle 2019–2020](../20261211_valid_gbtc_quote_scale/REPORT.md) est retrouvé. Cela soutient l'usage des rendements relatifs dans la période, pas chaque prix à la séance ni l'heure exacte de disponibilité.
+
+Le même 10-K introduit un autre piège : changement d'indice des actifs par part à compter du **1er février 2022**. Sur décembre 2021, le dossier donne une décote arrondie de **20 % avec le nouvel indice, 22 % avec l'ancien**. Une reconstruction pré-2022 ne doit utiliser que la convention d'époque, même en présence d'un tableau rétrospectif comportant les deux. Seuls faits et valeurs relatifs à la période étudiée sont utilisés ici ; aucun prix ou label de la réserve lu.
+
+Relancer `python audit.py cache-gbtc.json sec-extremes-2021.csv` avec `quarter,high,low` issus des quatre lignes 2021 OTCQX. Prochain pilote éventuel : rendements relatifs sur des fenêtres synchronisées, en distinguant clôture régulière et retard de mise à disposition ; ni prime inventée ni score aujourd'hui.
