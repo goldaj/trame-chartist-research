@@ -1,0 +1,3 @@
+# WORLD · La dispersion des espacements distingue-t-elle les mêmes comptes ?
+
+Même archive Offing 2021 épinglée, même lot tri-actifs, quatre portes 0, 3, 6, 12 successeurs puis +1 h, intersection stricte des 48 fenêtres et pas de mélange entre nœuds. Pour chaque bloc comptable, renseigner l’attente brute avec son prédécesseur observé, non le délai entre deux admissions. Par fenêtre calculer médiane/(intervalle/compteur), et symbole de dispersion interquartile / médiane (<1, 1–1,5, >1,5), deux seuils gelés. Quantifier changement de symbole à compte identique contre d=6 et constater les jours où il n’y a aucun changement ; pas d’optimisation ni modèle. Si la médiane vaut zéro, champ inconnu, distinct de neutre. Réserve fermée. Deux relectures.
