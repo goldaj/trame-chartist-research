@@ -1,0 +1,3 @@
+# VALID · témoin volume de la dette de cache
+
+Geler 11 décembre 06:39 UTC. Sans nouvel ajustement, comparer le témoin volume D1-1076 (`wick` dans les données historiques) à TWIN, au découpage de rendement complet et à durée seule. Chaque intervalle par mois est apparié sur le même TWIN, la même cible J+1 et les 1 826 origines pré-2022. Garder la référence seuil `p > prior`. 12 000 tirages et borne conservatrice 5 %/3 pour la famille principale ; diagnostics de formation en fenêtre courte/étendue et retrait d’une année à la fois. Préserver le protocole de provenance et ne pas lire la réserve. Aucun refit ni prédiction individuelle à publier.
