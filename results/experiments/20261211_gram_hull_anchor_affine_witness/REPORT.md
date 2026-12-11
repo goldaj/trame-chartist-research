@@ -1,0 +1,5 @@
+# GRAM · Le sommet révélé est un test de droite, pas une reconstruction d’enveloppe
+
+L’avant-dernier point est le dernier sommet antérieur à l’extrémité du bord supérieur si tous les points plus anciens sont **strictement sous** la droite prolongeant le dernier segment. Au bord inférieur, inverser le signe. Il apparaît quand on retire la première ancre exactement si celle-ci est seule à violer cette condition. L’égalité compte parmi les violations puisqu’un point collinéaire n’est pas un sommet strict. Pour au moins un point antérieur conservé, les deux bords ne peuvent pas vérifier simultanément des inégalités strictes opposées.
+
+Vérifié contre les piles sur **32 805 préfixes** : **219 haut, 219 bas**, zéro révélation double. Les 438 exemples ternaires sont collinéaires à l’ancre ; ce nombre est propre au lot jouet. L’équivalence mathématique explique la réduction de calcul, elle ne promet pas équivalence numérique des seuils flottants sans essai apparié. Deux sorties identiques. Aucun gain du score BTC ni nouvelle grammaire revendiqués. [Protocole](PROTOCOL.md) · [Code](witness.js) · [Agrégats](metrics.json)
