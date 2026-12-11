@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1129](experiments/20261211_s3r_d1_lyndon_sign_countermovement/REPORT.md) : Contremouvement de Lyndon prix/signe, port J+1 : 53,648 % contre 54,521 % TWIN ; le routage histogramme reste à 54,300 %. Même famille que LYNDONCUT.
+
 - [H1-1230](experiments/20261211_s3r_exotic_unique_excursion_rephase/REPORT.md) : Excursion à phase unique : 55,692 % contre CUT 55,714 %, 8 646 fermetures. Pas de gain.
 
 - [D1-1128](experiments/20261211_s3r_d1_transport_between_nonmixture/REPORT.md) : Intermédiaire de transport : 54,173 % contre TWIN 54,521 %, 569 fermetures. Pas de gain.
