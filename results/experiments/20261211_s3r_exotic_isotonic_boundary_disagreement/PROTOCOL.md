@@ -1,0 +1,3 @@
+# H1-1225 — frontières isotones, nombre de blocs égal
+
+Deux fusions isotones déterministes, moyenne et médiane inférieure. Après accord, premier même nombre de blocs avec frontières différentes. Coder durée, nombre de frontières non partagées, nombre de blocs et délai de garde. Contrôles : médiane supérieure, désaccord sans égalité de nombre, sans garde, durée et histogramme, inversion, volume et mèche retardée. Variante de PAV H1-146, aucun nouveau canon. 43 800 origines, CUT gelé, TRAIN chronologique avec embargo, veto t−3 h, réserve fermée.
