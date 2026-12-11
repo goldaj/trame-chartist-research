@@ -1,0 +1,5 @@
+# VALID · Rythmes latents : deux champs redondants, un garde utile
+
+Sur les 59 049 mots autorisés, les 294 clôtures H1-1189/D1-1089 surviennent toutes au premier signe opposé. En effet, après que les deux répétitions ont été attestées avec un seul signe, elles le restent ; à la première opposition, soit la cohérence individuelle est préservée et l’on ferme immédiatement, soit une incohérence est acquise et on ne fermera plus. Ce premier signe opposé est donc nécessaire, **pas suffisant**. Le contrôle sans phase commune préalable ferme 3 284 fois, soit 2 990 mots de plus et aucun plus tôt parmi les 294 clôtures partagées.
+
+Dans les clôtures de dix lettres au plus, l’évidence observée à la période 4 est toujours une répétition et le nombre de signes forts vaut « répétitions de période 3 + 3 ». On peut donc reconstruire deux champs à partir du troisième et du masque. Il existe à longueur 8 des clôtures avec une et deux répétitions à période 3, donc la durée ne suffit pas à elle seule. Égalités exhaustives pour cet alphabet et ces fenêtres, pas de généralisation automatique. Aucun refit. Rejeu `node research/trame_parallel/valid_latent_period_guard_alias.js`.
