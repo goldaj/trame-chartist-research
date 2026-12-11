@@ -1,0 +1,5 @@
+# H1-1166 — même déplacement total mais retard maximal différent
+
+Cinq rendements signés codés en quintiles par quatre coupures calculées sur les 24 rendements précédents, égalité dans la classe inférieure. Chaque symbole préfère sa place et décale jusqu'à la première place libre vers la droite. Lire simultanément chaque préfixe 1–5 dans le sens direct et inversé. Fermer au premier préfixe 3–5 complet où les deux maxima de délai divergent après un accord. Durée, somme et deux maxima. Contrôles : histogramme, durée seule, somme sans maxima, maxima sans somme, premier débordement (même horloge), retard et mèche. [Fixture exhaustive](../20261211_gram_parking_max_delay/REPORT.md).
+
+BTC Bitstamp cache épinglé, CUT, 43 800 origines 2017–21 ; fin d’info t−3H, embargo 20 h, TRAIN 2013–16 et fenêtres 2015–16/2012–16, ≥40 événements actifs avant fit. Même Ridge et budget ; réplication byte à byte des agrégats, aucune prédiction par cas publiée ni accès à la réserve. `PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/parking_max_delay_h1_1166.py experiments-local/parking_max_delay_h1_1166/a`.
