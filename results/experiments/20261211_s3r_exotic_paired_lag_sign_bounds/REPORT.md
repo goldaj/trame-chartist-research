@@ -1,0 +1,5 @@
+# H1-1244 — Concordance synchrone contre retardée, avec signes masqués
+
+Les classes faibles de mèche sont volontairement masquées. Ce ne sont pas de vraies cotations manquantes : le pilote évalue une représentation, pas une fermeture de marché. [Vérification indépendante des bornes](../20261211_valid_paired_lag_sign_bounds/REPORT.md), deux rejeux, témoin extrémités [corrigé avant fit](CONTROL_CORRECTION.md).
+
+**5 216 fermetures sur 43 800 origines** (11,91 %), 3 294 en TRAIN long. **55,665 % contre 55,714 % CUT**, écart −0,049 point [−0,149 ; +0,055] ; 359 directions changées. Les seuls cas avec observation intérieure active donnent 55,654 %, les extrémités 55,658 % et le routage uniquement sur fermeture 55,721 %, écart exploratoire de +0,007 point. Pas de gain établi ou de preuve transférable à un panier d’actifs ; réserve non consultée.
