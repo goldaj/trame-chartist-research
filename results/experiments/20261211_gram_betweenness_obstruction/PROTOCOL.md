@@ -1,0 +1,3 @@
+# GRAM · Contraintes d’ordre localement compatibles
+
+Quatre objets, douze ordres à inversion près. Une lettre omet l’un des objets puis désigne le milieu des trois autres. Fermer au premier ordre global impossible si les contraintes n’opposent pas directement deux milieux sur le même triplet, et si retirer n’importe quelle clause restaure au moins un ordre. Les répétitions ne sont pas de nouvelles clauses. Vérifier les 4 096 masques et les 248 832 mots de longueur cinq avec invariance après fermeture. Deux replays, aucun marché. Commande : `node research/trame_parallel/gram_betweenness_obstruction.js`.
