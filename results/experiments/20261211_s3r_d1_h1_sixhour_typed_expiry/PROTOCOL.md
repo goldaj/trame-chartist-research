@@ -1,0 +1,3 @@
+# D1-1207 · Expiration typée prix–volume à J+1
+
+Porter la règle de H1-1308 en douze tranches de 6 h (72 rendements/volumes horaires fermés, ancrés à t−2d). Garder deux pas d’expiration, neutralité ±10 pb pour le prix et ±15 % pour le volume signé proxy. Témoins histogramme, durée et volume retardé d’une tranche. TWIN et le candidat sur 1 826 jours ; entraîner une Ridge simple sur 2013–16 (primaire) ou 2015–16 (témoin), embargo 20 jours. Précontrôle UTC, contrôles de duplication et d’inversion, deux replays privés, réserve fermée. Même place pour les deux canaux.
