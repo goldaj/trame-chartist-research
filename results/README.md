@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : TRESSE À PERMUTATION NEUTRE](experiments/20261211_s3r_d1_pure_braid_residue/REPORT.md) : 8 clôtures, au plus 9 en TRAIN, sous le seuil de 40 ; aucun ajustement.
+
 - [H+1 : TRESSE À PERMUTATION NEUTRE](experiments/20261211_s3r_exotic_pure_braid_residue/REPORT.md) : 440 clôtures ; 55,698 % contre 55,714 % CUT, comme la durée sur la route.
 
 - [J+1 : AIRE CROISSANTE À BORD FIXE](experiments/20261211_s3r_d1_lattice_hull_infill/REPORT.md) : 368 clôtures ; 54,487 % contre 54,521 % TWIN ; retard nominal à auditer.
