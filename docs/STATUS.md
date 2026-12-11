@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **540 grammaires distinctes**, **2 458 cycles et audits** (1280 horaires, 1178 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **540 grammaires distinctes**, **2 459 cycles et audits** (1280 horaires, 1179 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1179](../results/experiments/20261211_s3r_d1_modular_forbidden_letter/REPORT.md) : Lettre interdite : 53,656 % contre TWIN 54,521 %, au même score que sans marge ni dernier chiffre.
 - [H1-1280](../results/experiments/20261211_s3r_exotic_modular_forbidden_letter/REPORT.md) : Lettre interdite : 55,691 % contre CUT 55,714 %, garder 4/5 ne change pas le score.
 - [D1-1178](../results/experiments/20261211_s3r_d1_h1_hidden_area_mlp/REPORT.md) : MLP à représentation H1 fixe : 51,877 % grand/long, 52,326 % grand/court, TWIN 54,521 %.
 - [H1-1279](../results/experiments/20261211_s3r_exotic_m1_hidden_area_mlp/REPORT.md) : MLP sur tokens minute fixes : 54,859 % petit/court à 55,536 % grand/long, sous CUT 55,714 %.
