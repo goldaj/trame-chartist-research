@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : SOMMET COMMUN AUX CYCLES](./experiments/20261211_s3r_exotic_cycle_vertex_bottleneck/REPORT.md) : 9 048 clôtures ; 55,637 % contre 55,714 % CUT.
+
 - [H+1 : CHOIX DE RECOLORATION](./experiments/20261211_s3r_exotic_online_coloring_repairs/REPORT.md) : 1 à 4 réparations possibles ; 55,688 %, mêmes décisions sans le champ.
 
 - [H+1 : DETTE DE COLORATION](./experiments/20261211_s3r_exotic_online_coloring_debt/REPORT.md) : 1 570 clôtures ; 55,688 % contre 55,714 % CUT.
