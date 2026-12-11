@@ -1,0 +1,3 @@
+# H1-1120 — Accords par paires sans consensus
+
+Trois canaux binaires : corps relatif, asymétrie des mèches, volume, chacun par rapport à sa médiane des 24 bougies antérieures. Première fermeture parmi 3/4/5 si, après une suppression libre par voie, chaque paire partage un mot mais pas les trois voies. Code : durée, multiplicité des mots témoins, leur déséquilibre binaire relatif. Contrôles : durée seule au même support, première paire corps-mèche, consensus des trois, proximité de Hamming synchrone, retard, contexte seul. Minimum 40 motifs actifs en TRAIN par bras, sinon CUT. 43 800 origines, t−3 h, embargo 20 h, trois fenêtres TRAIN. Deux replays ; réserve fermée.
