@@ -1,0 +1,3 @@
+# Contradiction gardée en mémoire
+
+Trois états, six arêtes pondérées lues en phase fixe : trois sens directs formant une boucle, puis leurs trois inverses. Une lettre affecte une borne x_v − x_u ≤ poids. La mémoire conserve la borne la plus serrée de chaque arête, une lecture alternative conserve la dernière. Fermer au premier préfixe 7 ou 8 où seule la mémoire conserve une contradiction après que les deux l'ont constatée. Utiliser les trois cycles à deux arêtes et les deux cycles à trois arêtes. Comparer première contradiction récente/historique, histogramme et ordre inverse. Énumérer tous les mots de longueur 8. Aucun marché.
