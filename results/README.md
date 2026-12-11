@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1223](experiments/20261211_s3r_d1_joint_split_kernel/REPORT.md) : Décodeur noyau LZ : 52,665 % à 32 fréquences, 53,326 % à 128, TWIN 54,521 %.
+
 - [H1-1324](experiments/20261211_s3r_exotic_m1_joint_split_lexical/REPORT.md) : Bascule LZ joint/séparé : 55,593 % contre CUT 55,714 %, histogramme 55,674 %.
 
 - [D1-1222](experiments/20261211_s3r_d1_h1_phrase_cardinality_swap/REPORT.md) : Bascule LZ joint/séparé : 52,478 % contre TWIN 54,521 %, volume retardé 53,156 %.
