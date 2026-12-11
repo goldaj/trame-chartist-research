@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : PASSAGE OBLIGÉ](experiments/20261211_s3r_exotic_visible_mandatory/REPORT.md) : Le chemin minimal est toujours unique sous visibilité horizontale stricte ; aucun fit.
+
 - [J+1 : DOUBLE REMISE À ZÉRO](experiments/20261211_s3r_d1_async_reset/REPORT.md) : 629 clôtures ; 54,037 %, sous TWIN mais au-dessus des variantes masquées.
 
 - [H+1 : DOUBLE REMISE À ZÉRO](experiments/20261211_s3r_exotic_async_reset/REPORT.md) : 15 232 clôtures ; 55,634 %, sous CUT et sous le masque de l’ordre des lecteurs.
