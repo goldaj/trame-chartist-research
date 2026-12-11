@@ -1,0 +1,5 @@
+# H1-1176 · Double dette de cache
+
+**20 610 clôtures sur 43 800 origines** (47,05 %, 4147 disjointes), 15 886 en TRAIN principal. Le modèle global obtient **55,704 % contre 55,714 % CUT** (écart −0,010 point, IC mensuel [-0,076, 0,057] pp), Brier 0.245638 contre 0.245642. Il a le même score global que la route aux mêmes clôtures qui supprime le surcoût FIFO et que celle qui garde seulement le coût optimal avec la durée. Sur le même masque de correction locale, durée seule **55,717 %** contre 55,714 % pour le token complet. Aucun gain du couple FIFO/LRU. Certaines variantes de TRAIN court ont un gain de l'ordre du centième de point, non retenu.
+
+FIFO seule ferme 25 584 cas, LRU seule 25 270, et volume 22 629. L’inversion n’est pas un ajout au signal : 20 643 clôtures, 55,681 % en principal. Le DP ne consomme que le préfixe soumis au test, sans recoder d’après la suite. t−3 h, embargo 20 h, pré-2022, deux rejeux identiques. Code `research/token_grammar/dual_cache_debt_h1_1176.py`, SHA source BTC `9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8`. Aucun cours ou cas publié.
