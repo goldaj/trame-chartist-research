@@ -1,0 +1,3 @@
+# VALID — croissance de l'arbre prioritaire sous une insertion
+
+Tester la borne d'un niveau par insertion, en énumérant trois niveaux de priorité, toutes les longueurs 1–7 et toutes les positions dans l'ordre des clés. Justifier pourquoi une perte de hauteur ne peut arriver quand la borne libre gagne elle aussi un niveau et que l'arbre précédent était optimal. Sur sorties gelées, dénombrer à chaque horizon les clôtures gloutonnes ajoutées et les directions modifiées face à la présence seule de clôture. Aucun nouveau fit, réserve fermée, deux relectures. `PYTHONPATH=. python research/trame_parallel/valid_priority_tree_insertion.py a`.
