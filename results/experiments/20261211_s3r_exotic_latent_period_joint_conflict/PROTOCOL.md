@@ -1,0 +1,3 @@
+# H1-1189 · Rythmes latents incompatibles
+
+Fenêtre de dix mouvements ; les deux classes fortes gardent leur signe, les deux faibles sont des trous. Périodes fixes 3 et 4, répétitions attestées séparément. Après un premier préfixe réductible à une affectation commune, couper dès que les deux règles restent cohérentes mais exigent des imputations différentes. Token : durée, répétitions observées par classe et nombre de mouvements forts. Témoins : première opposition après le garde sans exiger la cohérence individuelle, conflit sans le garde, durée et histogramme, inversion, volume et mèche retardée. Fixture exhaustive 3^10. CUT, 43 800 origines, trois TRAIN, t−3 h, embargo 20 h. Rejouer deux fois ; pas d’accès à la réserve ni de choix après le score.
