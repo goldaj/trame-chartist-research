@@ -1,0 +1,3 @@
+# VALID — Départs médians du bloc de transport
+
+Deux relectures identiques. Zéro différence sur les **7 988** mots admissibles : le coût de trajet d’un bloc commençant en j vaut la somme des distances de j aux positions des impulsions après retrait de leur rang. Les médianes de ces positions ajustées sont exactement les départs optimaux ; on n’a pas besoin de connaître les pas à venir. Sur 2 424 clôtures synthétiques, l’écart minimal entre placements optimaux est de un pas dans 2 217 cas et de deux dans 207. `000110001011` et `000110010011` partagent longueur, histogramme et les deux coûts, mais leurs écarts valent 1 et 2. Le champ est non redondant sur fixture, pas signal de marché démontré. Aucun fit.
