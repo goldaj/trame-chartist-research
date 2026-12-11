@@ -1,0 +1,3 @@
+# VALID · Réduction de la fermeture quaternionique à deux parités
+
+Comparer l’implémentation algébrique du test GRAM à un calcul par comptages : projection centrale si les deux comptes d’axes sont pairs ; signe de l’ordre regroupé par classe via nombre de négatifs et demi-total ; écart ordonné/regroupé via parité du nombre de paires j avant i. Toutes les lettres précédentes sont observables. Vérifier exhaustivement les 65 536 mots du protocole GRAM, mesurer changement sans accord initial et sans contrainte de signe, puis double rejeu. Aucun ajustement BTC.
