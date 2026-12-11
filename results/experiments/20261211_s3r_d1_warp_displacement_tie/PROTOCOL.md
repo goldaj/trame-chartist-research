@@ -1,0 +1,5 @@
+# D1-1177
+
+Port H1-1278 à la lettre quotidienne : fermeture au premier gain sur le diagonal avec deux alignements optimaux d’avance opposée. Témoins durée, histogramme, gain seul, ambiguïté seule et pénalité doublée.
+
+Source et cohorte D1 gelées (1 826 jours). Ajustement chronologique 2013–16 et fenêtres alternatives 2012/2015, embargo vingt jours, fenêtre causale jusqu'à t−2 jours. UTC complet seulement, minimum 40 TRAIN, contrôle de minuit, deux replays privés, référence TWIN et réserve fermée.
