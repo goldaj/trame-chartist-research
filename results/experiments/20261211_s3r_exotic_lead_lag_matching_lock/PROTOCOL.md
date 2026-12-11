@@ -1,0 +1,3 @@
+# H1-1219 — verrou pris sur deux flux
+
+Impulsions séparées : amplitude des variations de prix et de log1p(volume) au-dessus de leur médiane absolue des 24 retours de contexte. Dans le préfixe de huit lettres, premier appariement à ±1 dont un seul sens reste possible après synchronisation non vide. Coder durée, nombre de paires déplacées (aire d’écart cumulée avec délai un), sens et âge. Comparer délai deux, compte illimité, sans garde, durée et histogramme des deux flux, mèche en alternative et inversion. Ce test n’utilise pas encore le mempool. 43 800 origines, CUT gelé, TRAIN chronologique avec embargo, veto t−3 h ; deux replays privés, réserve fermée.
