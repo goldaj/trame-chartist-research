@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1192](experiments/20261211_s3r_d1_diameter_norm_witness_break/REPORT.md) : Rupture du diamètre commun : 3 fermetures TRAIN, norme max 29 ; aucun des deux modèles ajusté.
+
 - [H1-1293](experiments/20261211_s3r_exotic_diameter_norm_witness_break/REPORT.md) : Rupture du diamètre commun : 55,720 % contre CUT 55,714 % ; décisions identiques à l’histogramme seul.
 
 - [D1-1191](experiments/20261211_s3r_d1_two_token_scheduled_bands/REPORT.md) : Coupe pilotée par deux tokens : 53,250 % contre TWIN 54,521 %, 265 décisions changées ; tirage sans mémoire 54,335 %.
