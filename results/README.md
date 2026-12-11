@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : VISIBILITÉ À COÛT DE SAUT](experiments/20261211_s3r_d1_visible_cost/REPORT.md) : 57 clôtures, 47 fenêtres disjointes ; 53,597 %, même score que la durée.
+
 - [H+1 : PASSAGE OBLIGÉ](experiments/20261211_s3r_exotic_visible_mandatory/REPORT.md) : Le chemin minimal est toujours unique sous visibilité horizontale stricte ; aucun fit.
 
 - [J+1 : DOUBLE REMISE À ZÉRO](experiments/20261211_s3r_d1_async_reset/REPORT.md) : 629 clôtures ; 54,037 %, sous TWIN mais au-dessus des variantes masquées.
