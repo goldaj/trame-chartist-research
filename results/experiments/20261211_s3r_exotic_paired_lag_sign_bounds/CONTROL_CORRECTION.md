@@ -1,0 +1,1 @@
+Correction du témoin avant tout fit : maintenir, dans toutes les variantes, l’ancienne ambiguïté selon les bornes couplées. La première version de la lecture par extrémités mélangeait sa valeur et le rayon couplé pour la garde précédente. Aucun score n’a été lu ; le candidat et les autres témoins restent inchangés.
