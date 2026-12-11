@@ -1,0 +1,5 @@
+# WORLD · Le ratio bancaire baisse malgré la révision de la semaine précédente
+
+Six éditions officielles, 1er mai à 5 juin 2020, [quatre sources initiales](../20261211_world_fed_h8_vintages_may_2020/REPORT.md), [raccord PDF et HTML](../20261211_world_h8_pdf_html_clock/REPORT.md). Pour chaque sortie, séparer la variation totale du ratio des derniers niveaux publiés en (1) variation de semaine aux chiffres du même millésime et (2) révision de la semaine commune. Les cinq mouvements de semaine sont négatifs (−0,671 à −0,308 point de ratio) tandis que les cinq révisions sont positives (+0,007 à +0,037 point). La révision amortit le mouvement apparent mais n’en inverse jamais le signe. Résultat descriptif sur un seul choc macro, pas une preuve de généralité ni mise à jour rétroactive. La bougie de publication et les niveaux observés restent deux signaux séparés ; pas de modèle BTC.
+
+Rejeu `python check.py` depuis ce dossier. Les chiffres par édition viennent des tableaux de la Fed, pas de séries contemporaines révisées.
