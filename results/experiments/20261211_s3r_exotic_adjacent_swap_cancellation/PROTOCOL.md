@@ -1,0 +1,3 @@
+# H1-1097 · Transports opposés aux mêmes frontières
+
+Conserver H1-1096 et ajouter la moitié de la différence entre le coût absolu et la valeur absolue du moment signé ; cela isole les mouvements dans les deux sens, sans supposer que le terme soit indépendant du couple qui le détermine. Témoins ancien contenu, simple présence d'opposition, durée, histogrammes, moment signé et information retardée à même frontière. Masques et 262 144 paires synthétiques, mêmes 43 800 origines, CUT/seuil figés, fin t−3 h, embargo 20 h, TRAIN 2013–16 et fenêtres alternatives. Deux replays, réserve fermée, même famille et agrégats seuls.
