@@ -1,0 +1,7 @@
+# GRAM · Les distributions de trois actes forment un cycle de comparaisons
+
+À 6, 9 ou 12 lettres, découper trois actes égaux (2, 3 ou 4 lettres). Chaque comparaison A/B vote sur **toutes les paires** de rangs, égalités neutres. Fermer au premier mot où A bat B, B bat C et C bat A, ou au cycle inverse. À distinguer d’un tournoi entre trois mesures d’une bougie ou de trois votes alignés dans le temps. Ici, le signal vient de distributions dont l’ordre interne ne compte pas à frontière fixée. Champs : durée, sens du cycle et marges des trois confrontations. Les frontières sont décidées sur le mot déjà connu.
+
+La taille de l’alphabet change le possible : avec quatre rangs, aucun cycle sur trois actes de 3 lettres (**0/262 144**), mais 576 mots sur 4¹² à 4 lettres par acte. Exemple d’actes [0,0,3,3], [0,2,2,2], [1,1,1,3] : mêmes moyennes, marges cycliques +2/+2/+2. Avec six rangs, 13 824 mots sur 6⁹ (0,137 %) donnent un cycle à trois lettres par acte. Dénombrement par histogrammes et multiplicité exacte des permutations ; pas besoin de générer tous les mots à 12 lettres. Les fréquences synthétiques ne sont pas celles de BTC.
+
+Pilote à préspécifier : six lettres = signe et amplitude en trois classes selon les seuls quantiles passés ; si strict trop rare, pas de fit. Comparer à durée/histogramme, signes seuls, et non-transitivité de paires alignées pour distinguer distribution et phasage. [Fixture Python et dénombrement](../../../research/trame_parallel/gram_nontransitive_block_samples.py). Sans données BTC, ajustement ni entrée de grammaire testée.
