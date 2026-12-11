@@ -1,0 +1,5 @@
+# VALID · Le dépassement à huit lettres ferme toujours au septième pas
+
+Pour une marche ±1, l’excursion 2 est atteinte un pas pair, l’excursion 3 un pas impair. Le leader à 2 a un temps inférieur d’au moins deux ; s’il gagne encore à 3, pas de fermeture. Si le poursuivant atteint 3 avant lui, son premier 3 est au plus le pas 5, mais au moins le pas 5 puisqu’il arrive à 2 après le leader. Il doit donc faire 4→5, et le leader 2→7. Cette règle donne 0 divergence sur 65 536 mots. Décaler le rôle prix/volume échange les profils, mais pas la frontière. Les couples de signes à l’arrivée peuvent encore différer : {"-1,-1":192,"-1,1":192,"1,-1":192,"1,1":192}.
+
+Ce n’est **pas une durée adaptative** sur cette fenêtre : c’est un filtre distinct à durée fixe. Sur 262144 extensions à neuf lettres, 4800 nouvelles fermetures se produisent au pas 9 ; ne pas assimiler cette extension à un résultat marché. Pour le port huit lettres, garder signe et rôle, pas les temps constants en tant que « signal ». [Protocole](PROTOCOL.md) · [Code](check.js) · [Mesures](metrics.json), deux relectures synthétiques exactes.
