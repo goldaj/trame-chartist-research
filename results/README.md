@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1247](experiments/20261211_s3r_exotic_alias_release_stencil/REPORT.md) : Désambiguïsation multi-échelle : 55,693 % contre CUT 55,714 %, 23 464 fermetures ; aucune amélioration.
+
 - [D1-1145](experiments/20261211_s3r_d1_disjoint_factorization/REPORT.md) : Deux factorisations disjointes à J+1 : 53,860 % contre TWIN 54,521 %, 402 fermetures ; pas de gain.
 
 - [H1-1246](experiments/20261211_s3r_exotic_disjoint_factorization/REPORT.md) : Deux factorisations disjointes : 55,691 % contre CUT 55,714 %, 10 295 fermetures ; pas de gain.
