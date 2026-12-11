@@ -1,0 +1,3 @@
+# Addendum · Horloge sûre en l’absence d’heure
+
+Pour une date publiée aux États-Unis en heure Eastern sans heure locale vérifiée, le lendemain à 00 h UTC n’est pas garanti après minuit local. Utiliser **le lendemain à 06 h UTC** pour le bloc de décembre 2016, ce qui excède la dernière minute possible de la date indiquée en heure de New York (05 h UTC au passage du lendemain local). Pour des origines quotidiennes à 00 h UTC, n’ouvrir ces valeurs qu’à la première origine qui suit cette borne (deux calendriers UTC après la date indiquée). Ne pas traiter la borne comme heure mesurée. `check_v2.js` corrige uniquement l’horloge pré-fit, sans changer l’extraction ni les écarts. Aucun score n’a utilisé la borne antérieure.
