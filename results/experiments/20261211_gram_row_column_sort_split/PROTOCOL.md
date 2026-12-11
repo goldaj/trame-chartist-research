@@ -1,0 +1,3 @@
+# GRAM — l'ordre des deux tris change le tableau
+
+Deux voix simultanées ternaires sur cinq colonnes de temps. Comparer tri croissant des lignes puis tri des colonnes à l'inverse (toujours conserver les nouvelles positions dans la grille). Fermer au premier préfixe 2–5 où les deux tableaux diffèrent. Comparer à l'inventaire exact dans chaque ligne, au cas où une voix domine toujours l'autre, aux extrêmes et à la masse globale qui doivent coïncider. Champs envisagés : durée, distance L1, premier endroit différent et écart de masse de la ligne haute. Vérifier extension suffixe. Fixture préspécifiée des 3^10 paires; aucun marché. `node research/trame_parallel/gram_row_column_sort_split.js`.
