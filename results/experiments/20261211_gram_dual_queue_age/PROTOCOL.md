@@ -1,0 +1,3 @@
+# GRAM — Deux lectures de l’âge d’une excursion
+
+Pré-fixture sur les 4 096 signes binaires de longueur 12. 1 ouvre une demande, 0 en solde une ; tout déficit tue la branche. À la première date où les comptes reviennent à zéro, comparer l’âge maximal selon FIFO (plus ancienne d’abord) et LIFO (plus récente d’abord). Clôture si LIFO−FIFO≥2, sinon aucun réarmement du même préfixe. L’âge total doit être invariant au choix des paires ; mesurer la différence du coût quadratique. Témoin simple retour et collision à durée/profondeur/histogramme identiques. Invariance au suffixe après retour, deux relectures synthétiques, aucune donnée marché.
