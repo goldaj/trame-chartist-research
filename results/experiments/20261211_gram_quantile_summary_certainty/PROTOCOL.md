@@ -1,0 +1,3 @@
+# Garder le minimum, la médiane basse et le maximum
+
+Sur blocs de quatre lettres aux valeurs −2, −1, +1, +2, n’observer que les statistiques d'ordre min, deuxième, max. La troisième peut varier et donne un intervalle exact pour le cumul des déplacements. Fermer au premier préfixe de deux ou trois blocs où le signe est déterminé après préfixe immédiatement ambigu. Témoins : sans garde, seulement extrêmes, somme des médianes basses, cumul réel. Énumérer des multisets pondérés par leur multiplicité réelle, pas 35 groupes équiprobables. Aucune chaîne de marché, pas de fit.
