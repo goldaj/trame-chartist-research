@@ -1,0 +1,5 @@
+# Mempool : extension calendaire des remplissages
+
+Sur six semaines fixées avant consultation, quatre récupérées ; le **4 novembre 2019 et le 6 janvier 2020** n’ont pas répondu dans les deux limites de connexion. Exclusions pour indisponibilité, pas des semaines nulles ni une sélection sur prix. Deux rejeux identiques.
+
+La part des tranches supérieures augmente dans les **104 nouveaux cas**, soit **160 sur 160** en ajoutant les deux semaines initiales. Le signe à lui seul ne crée donc toujours aucune partition sur cet échantillon sélectionné par les longues attentes entre blocs. La part médiane de la hausse nette va de **47,06 % à 68,34 %** sur les nouvelles semaines, contre **5,45 % à 12,61 %** sur les deux premières. L’intensité varie, mais la taille du support et la dépendance temporelle excluent une décision de régime. Aucun fit ni score BTC. Le [script inchangé](../20261211_world_mempool_refill_relative_speed/replay.py) utilise l’arrivée indépendante, pas l’heure inscrite dans le bloc.
