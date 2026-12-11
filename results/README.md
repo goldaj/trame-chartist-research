@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : CONFLIT DU PREMIER ÉTAT STATIONNAIRE](experiments/20261211_s3r_exotic_stationary_leader_split/REPORT.md) : 68 clôtures ; 55,727 % brut contre 55,714 %, écart non établi.
+
 - [J+1 : PREMIÈRE RUPTURE D’ÉCHANGE](experiments/20261211_s3r_d1_exchange_failure/REPORT.md) : 1 340 clôtures ; 53,461 % contre 54,521 % TWIN, aucun gain.
 
 - [H+1 : PREMIÈRE RUPTURE D’ÉCHANGE](experiments/20261211_s3r_exotic_exchange_failure/REPORT.md) : 32 240 clôtures ; 55,752 %, +0,038 point brut, aucun gain établi.
