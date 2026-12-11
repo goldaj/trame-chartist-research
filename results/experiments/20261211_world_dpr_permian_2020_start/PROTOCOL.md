@@ -1,0 +1,3 @@
+# WORLD · Permian, originaux janvier–juin 2020
+
+Geler 11 décembre 06:21 UTC. Repartir du décembre 2019 vérifié puis qualifier janvier à juin 2020 depuis les éditions EIA originales, en conservant séparément calendrier, signe de projection et révision portant sur le même mois. pinner source/hashes, écarter redirections ou mois incohérents. Fenêtres prudentes : H lendemain 06:00 UTC, J surlendemain 00:00 UTC. Ne pas imput­er de maillon manquant. Évaluer seulement couverture et ruptures de signe, sans fit, sans appariement à BTC, sans ouvrir réserve. Les mois 2019 sont déjà un lot distinct et restent immuables.
