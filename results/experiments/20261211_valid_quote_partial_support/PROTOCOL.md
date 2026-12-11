@@ -1,0 +1,3 @@
+# VALID · Exiger plus que des minutes avec une cote
+
+Pour un déséquilibre borné dans [−1,+1], si proportion c de fenêtre couverte et moyenne m sur le support, conserver l’intervalle de moyenne complète [c m−(1−c), c m+(1−c)]. Tester exhaustivement des fenêtres symboliques courtes et l’atteignabilité des extrêmes. Une direction de quote n’est robuste au temps absent que si zéro est exclu. Vérifier séparément qu’une invalidité constatée après l’origine ne retire pas rétroactivement une origine ; les diagnostics qualité du fichier entier ne peuvent pas servir de filtre causal d’éligibilité. Aucun marché, aucune cible.
