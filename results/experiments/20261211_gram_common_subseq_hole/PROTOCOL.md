@@ -1,0 +1,5 @@
+# GRAM · trou de composition parmi les alignements maximaux
+
+Geler avant le banc synthétique, 11 décembre 2026 à 06:18 UTC. Deux voix binaires disponibles jusqu'à la clôture t. Pour chaque préfixe de sept positions max, collecter les nombres de 1 présents dans toutes les plus longues sous-séquences communes. Couper au premier trou strict entre minimum et maximum. Une lecture à 0 ou 2 sans lecture à 1 distingue une ambiguïté structurée d'une moyenne. Aucun symbole futur.
+
+Vérifier la programmation dynamique bitset par énumération des sous-séquences, tous les couples de mots de sept pas, témoins fixes et inversion simultanée (mêmes histogrammes). Les deux sens de lecture peuvent changer la première coupe ; le couple échangé doit conserver les résultats. Marché ultérieur : sens de clôture et mèche supérieure dominante, contrôle durée seule et composition sans trou, voix permutée, histogrammes à support identique. H et J gardent leurs cibles de direction. Aucun prix, aucun fit, aucun score marché pour GRAM.
