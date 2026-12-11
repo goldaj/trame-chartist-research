@@ -1,4 +1,4 @@
-# Registre · 553 grammaires distinctes vérifiées au sens retenu
+# Registre · 554 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -733,3 +733,5 @@ Retour de faisabilité de contraintes de différence dans un cycle de phases ; l
 - [H1-1294](../../results/experiments/20261211_s3r_exotic_linear_approximation_disjoint/REPORT.md) Une seule règle effectivement évaluée : divergence du nombre de segments optimaux sous contrainte d’erreur pic/moyenne ; le témoin tout désaccord est un alias ici, l’écart à cardinalité égale n’a aucun support.
 
 - [H1-1295](../../results/experiments/20261211_s3r_exotic_deferred_lexicon_availability/REPORT.md) Plus long préfixe du lexique causal TRAIN, clôture connue seulement lors de l’échec du prochain prolongement ; émission datée à l’information réellement disponible.
+
+- [H1-1296](../../results/experiments/20261211_s3r_exotic_switch_revisit_escape/REPORT.md) La variation d'efficacité nette des deux derniers tokens détermine si la prochaine coupe attend une revisite d'un niveau atteint ou une échappée au seuil de déplacement.
