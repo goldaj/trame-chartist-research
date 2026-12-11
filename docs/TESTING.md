@@ -26,3 +26,7 @@ Une CI verte vérifie les assertions effectivement exécutées, pas la qualité 
 ### Contrat commun pour agréger des bougies déjà indexées à leur clôture
 
 Utiliser [le helper et sa fixture](../results/experiments/20261211_gram_utc_multiscale_cut_contract/REPORT.md). Vérifier que le **chemin de code réellement appelé** agrège jusqu'à la clôture incluse, rejette les heures manquantes, et ne change pas si les valeurs après la coupure sont modifiées. L'égalité d'agrégation directe et imbriquée doit être contrôlée pour les nouvelles grammaires multisca­laires. Les cinq anciens ports à horloge décalée sont remplacés par D1-1200.
+
+## Précontrôle H1 : origine et clôture cible
+
+Pour toute fenêtre d’information proche de l’heure de prévision, lancer `OPENBLAS_NUM_THREADS=1 python research/trame_parallel/gram_h1_origin_timestamp_guard.py`. Dans les archives de résultats, `t` indexe la clôture **cible** et l’origine de H1 est `t - 3600`. Appliquer le tampon à l’origine et tester `audit(t, fenêtres_closes, tampon)`, avant ajustement. [Contrôle](../results/experiments/20261211_gram_h1_origin_timestamp_guard/REPORT.md).
