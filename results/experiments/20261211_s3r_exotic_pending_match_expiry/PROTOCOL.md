@@ -1,0 +1,5 @@
+# H1-1259 · Appariement de motifs à durée de vie limitée
+
+Prérequis [GRAM](../20261211_gram_pending_match_expiry/REPORT.md), [VALID](../20261211_valid_pending_match_optimal/REPORT.md). Sur huit bougies closes avant l'origine, un mouvement de clôture fort ouvre un crédit du même signe ; une dominance forte de mèche du même signe consomme le plus ancien crédit non expiré. La force est définie par la médiane des amplitudes sur les 24 bougies précédant le bloc. Prix prioritaire en cas de simultanéité. Expiration après trois pas, sans réécriture du passé. Dans le token : premier instant de clôture, nombre de clôtures, âge et signe de la première paire. Champs tous mesurés dans le bloc déjà clos. Répères : durée et nombre seuls, fréquence marginale, pile, file sans expiration, priorité inverse, mèche retardée, ordre inversé. Mesure globale et routage des bras sur les mêmes clôtures FIFO.
+
+Fenêtres TRAIN 2013–16 et 2012/2015 alternatives, embargo 20 heures, origine t−3 h, 43 800 origines MONITOR, CUT inchangé. Deux exécutions et métriques comparées à l'identique, mono-fil, plafond par exécution, ni données ni choix postérieurs à 2021. Aucun score publié par cas.
