@@ -1,0 +1,3 @@
+# GRAM · Le renommage existe, mais ne s'inverse pas par lui-même
+
+Deux flux de trois symboles. Après chaque paire contemporaine, ne garder que les bijections cohérentes entre les trois rangs. Fermer au premier préfixe où au moins une bijection subsiste mais aucune n'est sa propre inverse ; si toutes sont impossibles avant ce point, il n'y a pas de coupure. Vérifier contre énumération des six permutations. Certificat frugal : la bijection partielle est valide et contient deux arcs successifs a→b→c, c≠a. Sur deux symboles toutes les bijections sont involutives ; ce mécanisme n'est donc pas un renommage binaire. Vérifier toutes les 531 441 paires de mots ternaires de six valeurs et comparer à perte de toute bijection, comptage et durée lors du pilote marché.
