@@ -1,0 +1,3 @@
+# Rejeu de faisabilité des produits de trois signes
+
+Sur une ligne réellement synchrone, AB·AC·BC=1 pour des signes ±1, donc il existe exactement quatre produits conjoints possibles. Résoudre explicitement les quatre poids (1 plus les trois produits moyens multipliés par les signes de l'atome) /4. Tester non-négativité, condition nécessaire et suffisante pour une distribution sur ces quatre cas. Comparer à la condition plus faible du déterminant négatif, sur des effectifs 2–8 par paire. Créer un exemple avec les trois moyennes positives. Aucune donnée ni projection sur un marché réel.
