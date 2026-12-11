@@ -1,0 +1,3 @@
+# H1-1218 — fourche d’avalanche
+
+Casé par signe-amplitude, chaque lettre dépose un grain. Quatre cases, deux exutoires, une case cède deux grains par vague. Clôture quand deux cases cèdent simultanément après une avalanche à vague unique. Champs durée, vagues, effort et flux, sans dupliquer l’âge. Comparer seuil d’effort, sans garde, première avalanche, durée, histogramme sans découpage, volume, mèche retardée et inversion. Variante de la famille SANDPILE (D1-74), pas de nouveau canon. 43 800 origines, CUT gelé, TRAIN chronologique avec embargo, veto trois heures ; deux replays privés, réserve fermée.
