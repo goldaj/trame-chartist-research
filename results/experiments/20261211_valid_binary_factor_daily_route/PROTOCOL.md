@@ -1,0 +1,3 @@
+# VALID — audit du routeur quotidien qui ne garde que le nombre de facteurs
+
+Aucun refit : sur 1 826 dates, comparer le routeur contenant seulement le nombre de témoins et la durée, à TWIN, au routeur complet et aux témoins durée, histogramme et sans multiplicité. Quantifier corrections et erreurs à masque identique de 499 clôtures. Bootstrap 40 000 tirages mensuels appariés, graine 1069, bornes sur tous les bras originaux, retrait d'une année séparément. Ne pas promouvoir si borne corrigée non positive. Double relecture, réserve fermée. `PYTHONPATH=. python research/trame_parallel/valid_binary_factor_daily_route.py a`.
