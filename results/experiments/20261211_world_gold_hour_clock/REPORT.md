@@ -1,0 +1,5 @@
+# WORLD · Or spot haute fréquence : horloge de séance précisée, bytes non récupérés
+
+Le [calendrier technique Dukascopy](https://wiki.dukascopy.com/en/manuals/jforex4-desktop/trading-sessions) indique une séance de l’or 18 h–17 h à New York. Une fin ordinaire à 17 h correspond à **22 h UTC le 12 mars 2021**, puis **21 h UTC le 15 mars** après le changement d’heure. La distance à minuit UTC passe de 2 à 3 heures. Ne pas traiter la pause de séance comme données manquantes ni l’agrégation UTC comme séance fournisseur. Cette conversion ne certifie pas l'heure de diffusion d'un fichier historique ni les exceptions du calendrier.
+
+[Sondes bornées](probe.py) sur juillet 2021 : XAU/USD Yahoo a renvoyé 404 sur le symbole interrogé ; les deux téléchargements H1 BID Dukascopy (XAUUSD et NVDAUSUSD) ont expiré dans ce passage. Aucun fichier de prix H1 certifié. La [qualification D1 spot/future](../20261211_world_gold_spot_future/REPORT.md) reste valide pour les dates seulement. [Calcul d’horloge](clock.py) ; ni fit, ni données réservées, ni score.
