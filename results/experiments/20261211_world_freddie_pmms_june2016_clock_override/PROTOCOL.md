@@ -1,0 +1,3 @@
+# WORLD · Corriger un faux mercredi dans les archives PMMS
+
+Rapprocher le triplet publié dans le communiqué du 30 juin 2016 et le triplet de l’archive annuelle étiqueté 29 juin. Conserver les deux dates, n’activer l’état qu’à la porte conservatrice liée à l’original, et compter la différence sur une grille d’origines horaires. Vérifier séparément la provenance de l’ARM 1 an FFIEC aux deux côtés de la rupture 2017 ; ne pas assimiler au 5/1. Aucun fit ni lecture du BTC réservé.
