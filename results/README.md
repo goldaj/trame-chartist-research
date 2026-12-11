@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1231](experiments/20261211_s3r_d1_balance_calibration_gate/REPORT.md) : Calibration conditionnée à la volatilité : +6,720 points en 2016, mais 53,317 % contre TWIN 54,521 % ensuite.
+
 - [H1-1331](experiments/20261211_s3r_h1_spot_perp_flow_1331/REPORT.md) : Flux spot/perpétuel : 53,619 % avec interaction, CUT 53,789 % sur les mêmes 8 735 heures.
 
 - [D1-1230](experiments/20261211_s3r_d1_spot_flow_balanced_gate/REPORT.md) : Flux spot J+1 : aucune correction qualifiée ; variante libre 56,232 % sur 365 jours, quatre décisions et gain non établi.
