@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1220](experiments/20261211_s3r_exotic_constraint_memory_contradiction/REPORT.md) : Retour de faisabilité après contradiction : 55,717 % contre CUT 55,714 %, 4 425 fermetures. L’historique ne bat pas sa durée.
+
 - [D1-1118](experiments/20261211_s3r_d1_sandpile_wave_fork/REPORT.md) : Fourche d’avalanche : 53,809 % contre TWIN 54,521 % ; 681 fermetures. Pas de gain.
 
 - [H1-1219](experiments/20261211_s3r_exotic_lead_lag_matching_lock/REPORT.md) : Appariement retardé prix/volume : 55,681 % contre CUT 55,714 %, 4 436 fermetures. Pas de gain.
