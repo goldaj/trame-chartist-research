@@ -1,0 +1,5 @@
+# GRAM · Les mouvements se referment mais se croisent
+
+Deux types de mouvements se referment correctement chacun de leur côté. La règle ferme après avoir observé une première fermeture bien imbriquée puis une fermeture où les types se croisent. Sur 65 536 mots, 124 ferment, contre des frontières différentes dans 1096 mots si on supprime la garde initiale. Inverser le parcours et les signes change 232 frontières. Exemple à histogramme identique : [{"w":"33210000","n":0,"app":6,"ung":0,"end":6,"lag":0,"firstConflict":0},{"w":"30231000","n":6,"app":2,"ung":6,"end":2,"lag":4,"firstConflict":5}]. La rareté reste à mesurer sur les bougies ; elle peut rendre le fit non admissible surtout à J+1. Aucun score BTC.
+
+Deux calculs synthétiques identiques. [Protocole](PROTOCOL.md) · [Code](check.js) · [Mesures](metrics.json).
