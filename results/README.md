@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1292](experiments/20261211_s3r_exotic_two_token_scheduled_bands/REPORT.md) : Découpage piloté par deux tokens : 55,581 % contre CUT 55,714 % ; 808 décisions changées, mais pas de gain.
+
 - [D1-1190](experiments/20261211_s3r_d1_laminar_pairing_gap/REPORT.md) : Appariements croisés : 5 cas TRAIN de croisements multiples, pas d’ajustement enrichi ; version simplifiée 53,868 %.
 
 - [H1-1291](experiments/20261211_s3r_exotic_laminar_pairing_gap/REPORT.md) : Appariements croisés forcés : 55,731 % contre CUT 55,714 %, au même score sans croisements multiples.
