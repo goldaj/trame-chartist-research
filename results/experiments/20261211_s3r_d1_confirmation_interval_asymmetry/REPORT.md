@@ -1,0 +1,5 @@
+# D1-1239 · Le rythme des confirmations ne corrige pas TWIN
+
+Sur **140 jours appariés**, TWIN et le témoin par compte **59,412 %** ; l’asymétrie de confirmation **58,824 %** ; la rotation **58,503 %**. Le témoin vieille journée fait **60,000 % sur ce seul sous-lot**, en changeant **une** décision. Sur la cohorte entière avec repli, TWIN **54,521 %**, asymétrie **54,470 %**, témoin ancien **54,571 %** : aucun candidat n’atteint l’objectif. Rien ne justifie de sélectionner le témoin parce que son chiffre local tombe exactement à 60 %.
+
+159 jours TRAIN purgés ; longs intervalles définis par le 90e centile TRAIN (22,9 min). Confirmation six blocs + marge 1 h, horloge du collecteur, pas de prix de marché pour former les variables. Deux replays identiques et réserve fermée. [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/d1_confirmation_interval_asymmetry_1239.py) · [Métriques](metrics.json).
