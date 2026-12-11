@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1142](experiments/20261211_s3r_d1_suffix_branch_birth/REPORT.md) : Branchement de suffixe J+1 : 53,665 % contre TWIN 54,521 %, 159 fermetures ; non-chevauchement à 53,165 %.
+
 - [H1-1243](experiments/20261211_s3r_exotic_suffix_branch_birth/REPORT.md) : Branchement au seul niveau long : 55,727 % contre CUT 55,714 % ; 55,761 % sans chevauchement, non confirmé contre CUT.
 
 - [D1-1141](experiments/20261211_s3r_d1_nested_crossvoice_counterflow/REPORT.md) : Contre-flux J+1 : 9 fermetures sur 1 826 jours ; 13 cas TRAIN long, aucun ajustement. TWIN inchangé.
