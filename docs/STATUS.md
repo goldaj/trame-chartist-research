@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **410 grammaires distinctes**, **2 160 cycles et audits** (1130 horaires, 1030 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **410 grammaires distinctes**, **2 161 cycles et audits** (1131 horaires, 1030 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : TROUS DES DATES D’ÉCHO](../results/experiments/20261211_s3r_exotic_echo_switch_gaps/REPORT.md) : 787 clôtures disjointes sur 4 268 ; 55,662 %, identique à la largeur seule.
 - [J+1 : BASCULE D’ÉCHO](../results/experiments/20261211_s3r_d1_echo_switch_interval/REPORT.md) : 154 fermetures ; 54,063 %, sous le sens seul et TWIN.
 - [H+1 : BASCULE D’ÉCHO](../results/experiments/20261211_s3r_exotic_echo_switch_interval/REPORT.md) : 4 268 fermetures ; 55,664 % contre 55,714 % CUT. L’incertitude de date n’ajoute presque rien.
 - [J+1 : ÉCART AU FRONT CONVEXE](../results/experiments/20261211_s3r_d1_unsupported_mass_gap/REPORT.md) : 26 fermetures inchangées, deux écarts positifs ; aucun ajustement faute de support.
