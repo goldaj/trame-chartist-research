@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **519 grammaires distinctes**, **2 408 cycles et audits** (1255 horaires, 1153 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **519 grammaires distinctes**, **2 409 cycles et audits** (1255 horaires, 1154 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1154](../results/experiments/20261211_s3r_d1_async_covariance_indefinite/REPORT.md) : Concordances asynchrones J+1 : 54,224 % contre TWIN 54,521 %, 858 événements masqués, aucun en synchronie.
 - [H1-1255](../results/experiments/20261211_s3r_exotic_async_covariance_indefinite/REPORT.md) : Concordances asynchrones : 55,708 % contre CUT 55,714 %, 19 923 clôtures sous masque artificiel ; 0 en synchronie.
 - [D1-1153](../results/experiments/20261211_s3r_d1_h1_hidden_area_quadratic_decoder/REPORT.md) : Décodeur quadratique H1 → J1 : 51,317 % contre TWIN 54,521 %, linéaire 52,538 % ; capacité accrue sans gain.
 - [H1-1254](../results/experiments/20261211_s3r_exotic_m1_hidden_area_quadratic_decoder/REPORT.md) : Décodeur quadratique M1 : 55,438 % contre CUT 55,714 % et 55,631 % linéaire ; capacité accrue défavorable.
