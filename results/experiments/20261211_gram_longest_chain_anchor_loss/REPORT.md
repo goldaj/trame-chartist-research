@@ -1,0 +1,5 @@
+# Le dernier point obligatoire disparaît sans changer la longueur
+
+Sur **65 536** mots, la première perte d’ancre des sous-séquences croissantes maximales ferme **40 248 fois (61,41 %)**. Le témoin « apparition d’une autre fin possible » ferme 58 977 fois ; les deux horloges diffèrent dans 25 336 mots, fermetures absentes comprises.
+
+Exemple `(0,1,1,0,1)`. La troisième lettre introduit déjà une autre fin à longueur deux, mais toutes les chaînes passent encore par le premier zéro. Le dernier `1` permet la chaîne formée avec le second zéro : la longueur reste deux et plus aucune position n’est commune à toutes. Les fermetures observées vont de quatre à huit lettres. Le contrôle par suppression d’un sommet doit vérifier indépendamment le statut obligatoire avant un rejeu BTC. Aucun score de direction ici.
