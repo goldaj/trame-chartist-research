@@ -1,0 +1,5 @@
+# WORLD — Deux millésimes pour la production de janvier au Permian
+
+La table pétrolière des éditions [décembre](https://www.eia.gov/petroleum/drilling/archive/2016/12/) et [janvier](https://www.eia.gov/petroleum/drilling/archive/2017/01/) contient le même mois cible, **janvier 2017**, sous deux millésimes. À la précision publiée, l’estimation de janvier est relevée de **1 000 barils par jour** par rapport à la prévision de décembre. Le signe de la variation mensuelle imprimée est positif dans les deux rapports, mais le second compare janvier à février : ces deux deltas ne sont pas la révision du même mois.
+
+Le premier lecteur refusait un en-tête HTML où « Region » précède immédiatement le premier mois. Le [lecteur corrigé](../../../research/trame_parallel/world_dpr_permian_vintage_v2.py) traite uniquement ce libellé et vérifie l’ordre complet des deux groupes de colonnes (pétrole et gaz), l’unité, le mois cible et la ligne Permian. Deux relectures identiques ; les niveaux d’origine ne sont pas republiés. Deux parutions ne suffisent pas à qualifier la série pour un modèle BTC ; pas d’heure exacte imputée.
