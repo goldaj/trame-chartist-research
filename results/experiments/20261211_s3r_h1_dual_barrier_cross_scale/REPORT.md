@@ -1,0 +1,5 @@
+# H1-1335 · Appariement multi-échelle, avantage non établi
+
+Sur **43 800 origines** : appariement causal **55,581 %**, témoin de retard **55,580 %**, comptes sans appariement **55,592 %**, CUT **55,714 %**. Différence avec retard **+0,00051 point** ; IC95 [−0,0432 ; +0,0473]. Les appariements frais existent sur **3 825** origines, contre **2 211** retardées ; les vecteurs diffèrent 3 877 fois. Le changement de frontières est réel, pas une amélioration de prévision. Arrêt des variantes de cette famille sur ce lot.
+
+La première exécution a échoué à l’agrégation parce qu’un nom de variable était réutilisé ; correction purement locale, aucun changement de protocole, puis deux replays identiques. Réserve fermée, pas de nouveau décompte canonique. [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/h1_dual_barrier_cross_scale_1335.py) · [Métriques](metrics.json). Commande `python -m research.token_grammar.h1_dual_barrier_cross_scale_1335`.
