@@ -1,0 +1,5 @@
+# D1 · Le pont d’ouverture ne relève pas la grammaire sur le S&P 500
+
+Sur **1 057 séances appariées**, la règle 2/6 obtient **49,28 %** de précision équilibrée et le bras qui réagit à un écart d’ouverture entièrement effacé **49,27 %**. Témoins : **50,93 %** persistance, **49,61 %** EMA 50/200, **49,07 %** persistance inversée. Le pont détecte **299** comblements stricts de l’écart, mais ne change que **65** directions. Différence règle originale moins pont, bootstrap descriptif mensuel : **[−1,64 ; +1,47] points**. Pas d’amélioration établie.
+
+L’année 2017, limitée à 50 origines après le chauffage, donnait **55,72 %** pour le pont ; en 2019, il atteint **44,02 %**. Ne pas sélectionner sur une seule année. La cible suit la **prochaine séance observée**, à partir de la clôture du jour ; aucune clôture du jour utilisée à l’ouverture. Garde simulée jusqu’à 06 h UTC le lendemain de chaque observation, SHA vérifié, deux rejeux exacts, préfixes par année. Pas de reproduction du bot, de performance économique, de révision du protocole BTC ni de réserve. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Agrégats](metrics.json).
