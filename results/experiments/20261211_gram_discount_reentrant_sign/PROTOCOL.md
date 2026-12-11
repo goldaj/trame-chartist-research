@@ -1,0 +1,3 @@
+# GRAM · Le sens médian contredit deux mémoires
+
+Les mêmes impulsions ±1/±2 alimentent trois intégrateurs causaux S ← λS+x avec λ=1/2, 3/4 et 7/8. Pour conserver des signes exacts, multiplier chaque préfixe par le dénominateur à la puissance longueur−1. Après un premier préfixe d’au moins trois lettres où les trois signes non nuls concordent, fermer quand les deux extrêmes ont même signe non nul mais la mémoire médiane l’opposé. Témoins : sans accord préalable, premier désaccord des extrêmes, ordre inverse et histogramme. Énumérer tous les mots de huit lettres. Pas de donnée de marché.
