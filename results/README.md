@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1302](experiments/20261211_s3r_exotic_m1_extra_trees_capacity/REPORT.md) : Forêt aléatoire sur tokens minute : 55,688 % avec 192 arbres TRAIN long, contre 55,714 % CUT.
+
 - [D1-1200](experiments/20261211_valid_d1_close_clock_replay/REPORT.md) : Horloge UTC corrigée et cinq ports rejoués ; aucun des candidats corrigés ne bat TWIN 54,521 %.
 
 - [H1-1301](experiments/20261211_s3r_exotic_marginal_alternation_joint_stall/REPORT.md) : Alternance conjointe bloquée : 55,657 % contre CUT 55,714 %, histogramme routé devant le token routé.
