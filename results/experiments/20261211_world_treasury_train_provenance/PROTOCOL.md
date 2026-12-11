@@ -1,0 +1,3 @@
+# WORLD — Vérifier les dates des archives Treasury pour TRAIN
+
+Avant toute lecture : deux années distinctes, 2015 et 2016, depuis le [flux XML du Trésor américain](https://home.treasury.gov/treasury-daily-interest-rate-xml-feed). Contrôle obligatoire date dans l’année demandée, unicité, nombre de jours, présence des taux 2/3/5/7/10 ans et empreinte. Auditer en lecture seule le cache plus ancien nommé 2016, sans se fier au nom ; l’isoler s’il ne concorde pas. Deux lectures CPU, deuxième sur cache vérifié. Les fichiers sont une archive institutionnelle courante, pas des clichés de chaque première publication, et l’heure de cotation ≠ heure de publication. Pas de BTC ni d’ajustement, aucune lecture après 2021.
