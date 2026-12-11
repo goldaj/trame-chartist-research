@@ -1,0 +1,5 @@
+# D1-1076 · Double dette de cache
+
+Port de [H1-1176](../20261211_s3r_exotic_dual_cache_debt/REPORT.md). **873 clôtures sur 1 826 jours** (47,81 %, 171 disjointes), 565 en TRAIN. **53,954 % contre 54,521 % TWIN**, soit −0,567 point (IC mensuel [−1,955 ; +0,910] pp). La durée seule fait 54,081 % en global et égale le token complet en route locale (53,775 %). FIFO ou LRU pris séparément n’améliorent pas la direction non plus.
+
+Le témoin qui construit ses lettres sur les variations de volume fait **54,860 %** en TRAIN principal (+0,339 point brut). Les fenêtres alternatives le ramènent à 54,173 % et 53,775 %, sous TWIN. À auditer sans refit, et ne pas traiter comme une amélioration établie. Histogramme des longueurs 4–8 : 182/226/177/152/136. Deux rejeux identiques, précontrôle UTC réussi ; seuil à t−2j et embargo de 20j ; ni réserve ni cours/prévision par cas publiés. Code `research/token_grammar/dual_cache_debt_d1_1076.py`, SHA source BTC `9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8`.
