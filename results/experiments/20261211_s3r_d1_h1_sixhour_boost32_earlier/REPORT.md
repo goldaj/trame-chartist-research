@@ -1,0 +1,5 @@
+# D1-1212 · La tranche précoce ne confirme pas le boosting 32
+
+À modèle et token identiques, sur les mêmes **1 826 jours** : 2013–14 (710 exemples) **53,411 %**, 2012–14 (1 070) **53,343 %**, 2015–16 (706) **54,122 %**, 2013–16 (1 436) **55,292 %** brut, TWIN **54,521 %**. Delta primaire **−1,110 point**, IC95 % mensuel **[−3,114 ; +0,842]**. Plus d’anciennes bougies ne suffit pas : ajouter 2012 à la tranche précoce dégrade légèrement ce bras. La seule tranche au-dessus de TWIN est celle de l’effet exploratoire déjà publié, principalement en 2018 sur MONITOR.
+
+Le score du modèle long est reproduit exactement. Aucune tranche n’est choisie après coup. Précontrôle UTC, deux replays privés, réserve fermée, même grammaire. `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/token_grammar/h1_sixhour_boost32_earlier_d1_1212.py SORTIE`. [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
