@@ -1,0 +1,3 @@
+# VALID · Qualification avant le test de pression spot–perpétuel
+
+Sur les origines H1 2020–21 de CUT, cible → origine −1 h ; prendre les deux dernières H1 admissibles à l’origine (jusqu’à origine−1 h avec tampon 5 min), des deux marchés Binance. Compter la couverture commune, l’opposition stricte (>+5 % contre <−5 %), et la confirmation de deux heures consécutives du même sens, par année et sens. Aucun trou comblé ; exclure les origines dont une heure manque, et ne jamais compter une clôture à l’origine comme connue. Vérifier la décomposition (confirmation incluse dans l’opposition), les hashes et deux relectures sans labels directionnels. Pas d'ajustement, ni nouvelle grammaire, réserve fermée.
