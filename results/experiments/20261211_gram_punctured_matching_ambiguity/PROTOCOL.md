@@ -1,0 +1,3 @@
+# GRAM · Paires rythmiques sans délai pair : l'ambiguïté peut-elle disparaître ?
+
+Après l’impossibilité de D1-1225 à distance ≤4, comparer l’admission des distances 1 ou 3 exclusivement, pour des signes binaires. Énumérer tous les mots jusqu’à 12 pas pour chercher la bascule ≥2 vers 1 entre deux préfixes équilibrés consécutifs (préfixes sans appariement remettent à zéro l’état). Comparer au témoin à rayon continu ≤4 et fournir le plus court exemple, longueur, transitions exactes et une paire croisée dont le décroisement devient interdit. Si {1,3} ne suffit pas, signaler le résultat sans essayer une suite de rayons sur les données. Aucun fit ni marché.
