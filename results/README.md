@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : FRAGILITÉ SOUS SUPPRESSION](experiments/20261211_s3r_exotic_squarefragile/REPORT.md) : 480 clôtures, 385 sans chevauchement ; 55,714910 %, identique à la durée et à l’histogramme.
+
 - [J+1 : TROUS DES DATES D’ÉCHO](experiments/20261211_s3r_d1_echo_switch_gaps/REPORT.md) : 34 clôtures disjointes sur 154 ; 54,173 %, identique à la largeur seule et sous TWIN.
 
 - [H+1 : TROUS DES DATES D’ÉCHO](experiments/20261211_s3r_exotic_echo_switch_gaps/REPORT.md) : 787 clôtures disjointes sur 4 268 ; 55,662 %, identique à la largeur seule.
