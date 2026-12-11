@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : DIVISIBILITÉS POLYNOMIALES RÉCIPROQUES](experiments/20261211_s3r_exotic_paired_reciprocal_polynomial/REPORT.md) : 55,715 % contre CUT 55,714 % ; 548 clôtures, même score que la durée seule.
+
 - [J+1 : CONFLIT GLOBAL DES PHASES](experiments/20261211_s3r_d1_circular_phase_helly_gap/REPORT.md) : 53,021 % contre 54,521 % TWIN ; 1 011 clôtures. Le témoin triplets est devant le candidat.
 
 - [H+1 : CONFLIT GLOBAL DES PHASES](experiments/20261211_s3r_exotic_circular_phase_helly_gap/REPORT.md) : 55,610 % contre CUT 55,714 % ; 22 460 clôtures et témoin des triplets 55,625 %.
