@@ -1,0 +1,7 @@
+# BitMEX J+1 : portée limitée des archives gratuites éparses
+
+Les [six jours vérifiés](../20261211_h1_bitmex_2020_ticker_panel/REPORT.md) ne couvrent que six origines quotidiennes : une capture de jour UTC complet n'informe que la prévision au minuit suivant si l'on n'impute pas les jours vides. Si l'on supposait même que **tous** les premiers de mois entre avril 2019 et décembre 2021 [sont disponibles en accès gratuit](https://docs.tardis.dev/historical-data-details/bitmex), on obtiendrait **33 jours sur 1 826 (1,81 %)**. Le dernier jour de décembre n'exige aucune donnée 2022.
+
+Sur le repère TWIN épinglé (54,52 %, 983 hausses, 843 non-hausses), les erreurs qu'une correction parfaite pourrait réparer sur ces couvertures sont de 4 et 17 respectivement. **Plafonds a posteriori**, pas des scores de prévision : **54,74 %** sur les six jours effectivement récupérés, **55,43 %** dans l'hypothèse des 33 jours. Même sans connaître les erreurs et en les supposant toutes dans la classe minoritaire sur ces 33 jours, le plafond est **56,48 %**. Ces plafonds ne portent que sur une règle qui laisse TWIN intact les jours non couverts, pas sur l'hypothèse d'une future archive continue.
+
+Ne pas multiplier des segments J+1 sur un échantillon structurellement aussi étroit. Garder la piste BitMEX pour H+1 et chercher du quotidien continu réellement disponible avant 2022 pour J+1. Rejouer `PYTHONPATH=. python audit.py` depuis la racine du dépôt avec l'archive TWIN. Aucun prix ou résultat par jour publié.
