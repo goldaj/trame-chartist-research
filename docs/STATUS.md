@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **454 grammaires distinctes**, **2 258 cycles et audits** (1179 horaires, 1079 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **455 grammaires distinctes**, **2 259 cycles et audits** (1180 horaires, 1079 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : DÉSACCORD D’ORDRE ENTRE DEUX CODES](../results/experiments/20261211_s3r_exotic_codec_order_conflict/REPORT.md) : 7 522 clôtures ; 55,684 % contre 55,714 % CUT, sous la route durée.
 - [J+1 : SATURATION DE DEUX LIGNES CROISSANTES](../results/experiments/20261211_s3r_d1_two_chain_saturation/REPORT.md) : 304 clôtures, 54,173 % contre 54,521 % TWIN ; histogramme devant la route locale.
 - [H+1 : SATURATION DE DEUX LIGNES CROISSANTES](../results/experiments/20261211_s3r_exotic_two_chain_saturation/REPORT.md) : 6 574 clôtures ; 55,725 %, +0,011 point brut, sous durée et première ligne.
 - [J+1 : ANNULATION D’AIRE ET RESTE SPATIAL](../results/experiments/20261211_s3r_d1_cancelled_winding_moment/REPORT.md) : 0 clôture, même sans les moments ; aucun ajustement.
