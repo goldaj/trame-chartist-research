@@ -1,0 +1,3 @@
+# WORLD · horloge et PDF Permian de juin 2021
+
+Geler 11 décembre 06:41 UTC. HTML de juin récupéré, son jour de publication a une double virgule. La date de juin annoncée dans l’édition de mai diffère. Épingler les deux HTML et qualifier le PDF officiel, comparer les valeurs Permian du même tableau et repérer date de document et date de métadonnée séparément. Ne pas traiter la création du PDF comme première disponibilité. Sans source de publication indépendante, journaliser le conflit et reporter toute jointure ; traiter les dates plus tardives comme contrôles distincts et non comme modification rétroactive des sources. Rejeu isolé, sans fit ni réserve.
