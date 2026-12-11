@@ -1,0 +1,5 @@
+# VALID · Les avances optimales ont un trou à zéro
+
+Le calcul min/max de [GRAM](../20261211_gram_warp_displacement_tie/REPORT.md) prouve l’existence de deux sens, pas celle des valeurs intermédiaires. Recompter les 13/63 chemins complets par demi-longueur 3/4 dans une implémentation indépendante. Sur **les 942 premières fermetures strictes**, aucune n’admet un chemin optimal dont l’avance cumulée soit nulle. Il y a 622 (66,03 %) ensembles d’exactement deux valeurs distinctes, 256 de trois, et 64 de quatre. Exemple 2·0·2 / 0·2·0 : l’ensemble est {−2,+2}, pas [−2,+2]. La moyenne des extrêmes peut donc être une lecture irréalisable.
+
+Le modèle ne doit pas interpréter le milieu de l’intervalle comme une trajectoire (un résumé numérique est possible s’il est étiqueté). Sur ce domaine énuméré, « exiger l’absence d’avance nulle » est un alias de la règle stricte : ne pas en faire une deuxième grammaire. Comparer à durée, coût diagonal et coût optimal sans garde des deux sens, pas à une version refit sur la même absence. [Vérificateur Python](../../../research/trame_parallel/valid_warp_neutral_gap.py). Aucun BTC ni fit ni compteur modifié.
