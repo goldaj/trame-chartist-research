@@ -1,4 +1,4 @@
-# Registre · 407 grammaires distinctes vérifiées au sens retenu
+# Registre · 408 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -527,3 +527,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - H1-1120 [ACCORDS SANS CONSENSUS](../../results/experiments/20261211_s3r_exotic_three_way_delete_disagreement/REPORT.md) : fermeture si toutes les paires de trois voies ont une sous-suite à un effacement mais aucune sous-suite n’est commune aux trois.
 - H1-1122 [APPARIEMENTS SANS DOUBLE CHEMIN](../../results/experiments/20261211_s3r_exotic_disjoint_match_obstruction/REPORT.md) : premier graphe biparti résistant à la perte d’une arête mais dépourvu de deux appariements disjoints, degré minimal deux.
 - H1-1124 [CONCENTRATION CROISÉE](../../results/experiments/20261211_s3r_exotic_lorenz_sign_cross/REPORT.md) : première égalité d’effectifs des deux signes où les courbes cumulées de masses normalisées changent de signe d’écart entre deux rangs intérieurs.
+- H1-1126 [FLUX DE QUADRUPLETS](../../results/experiments/20261211_s3r_exotic_reversal_flux_fourgram/REPORT.md) : retour de trois signes, paires et triplets invariants au renversement, quadruplets asymétriques.
