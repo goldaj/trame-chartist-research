@@ -1,0 +1,3 @@
+# D1-1144 — Isolement d’une case libre à J+1
+
+15 fermetures sur 1 826 jours (**0,82 %**), seulement 6 en TRAIN long, 4 en court, 7 en étendu. Le minimum fixé est 40 ; aucun ajustement du candidat ni du voisinage diagonal (5 fermetures MONITOR). **TWIN reste à 54,521 %** sans modification de cas ; cet échec de support ne mesure pas une absence d’effet. Les témoins indépendamment ajustables boîte (53,606 %) et revisite (53,631 %) restent sous TWIN. Deux exécutions identiques, précontrôle UTC sur jours de changement d’heure et ordinaire, réserve fermée. Même grammaire que H1-1245. [Protocole](PROTOCOL.md) · [Métriques](METRICS.json).
