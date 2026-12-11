@@ -1,0 +1,5 @@
+# VALID · Deux zéros forcés modifiaient l’effet attribué au retard
+
+Sur **43 783 origines appariées**, prendre les deux vrais paquets volume antérieurs change l’existence de fermeture du bras retardé dans **10 918 cas (24,94 %)** et son mot dans **30 474**. À retard nul, changer seulement le premier bit modifie **6 431** fermetures individuelles, alors que le total varie d’une seule (35 474 à 35 475). Le contraste retardé/contemporain change désormais l’existence de **12 474** fermetures au lieu de **13 831** avec l’amorçage artificiel. Seize origines couvertes auparavant sortent de l’intersection ; leurs trous ne sont pas remplis.
+
+Le témoin précédent reste causal, mais mêlait retard et amorçage. Ce contrôle ne réajuste ni H1-1324 ni H1-1325 et ne change pas leur verdict face à CUT. Pour une nouvelle comparaison de délai, utiliser deux vrais paquets préalables et ce support apparié avant tout fit. Deux relectures identiques, réserve fermée. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/valid_h1_lz_seed_volume_lag.py) · [Métriques](metrics.json)
