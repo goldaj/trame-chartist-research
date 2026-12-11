@@ -1,0 +1,3 @@
+# H1-1214 — excursion universelle, fin ambiguë
+
+Chercher la première clôture dont le premier franchissement ±3 est invariant aux signes des lettres faibles alors que la dernière position peut avoir les deux signes stricts. Alphabet −2, −1, +1, +2, amplitude relative aux 24 retours précédents. Huit lettres closes, veto de trois heures, mêmes 43 800 origines, CUT gelé, TRAIN chronologique avec embargo. Comparer enveloppes, durée, histogramme, signe brut, frontière ambiguë seule, volume, mèches retardées et inversion. Minimum 40 exemples TRAIN par bras. Deux exécutions, seulement agrégats, réserve fermée.
