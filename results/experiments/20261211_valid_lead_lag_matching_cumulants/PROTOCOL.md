@@ -1,0 +1,1 @@
+Comparer l’appariement ordonné aux inégalités des cumuls V(t)≥P(t)≥V(t−L), et symétriquement. Tester durée, sens et garde sur les trois bras avec appariement. Examiner si le nombre de paires déplacées égale le nombre d’impulsions isolées. Aucun marché.
