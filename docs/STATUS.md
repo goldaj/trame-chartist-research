@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **446 grammaires distinctes**, **2 242 cycles et audits** (1171 horaires, 1071 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **447 grammaires distinctes**, **2 243 cycles et audits** (1172 horaires, 1071 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : CONFLIT DU PREMIER ÉTAT STATIONNAIRE](../results/experiments/20261211_s3r_exotic_stationary_leader_split/REPORT.md) : 68 clôtures ; 55,727 % brut contre 55,714 %, écart non établi.
 - [J+1 : PREMIÈRE RUPTURE D’ÉCHANGE](../results/experiments/20261211_s3r_d1_exchange_failure/REPORT.md) : 1 340 clôtures ; 53,461 % contre 54,521 % TWIN, aucun gain.
 - [H+1 : PREMIÈRE RUPTURE D’ÉCHANGE](../results/experiments/20261211_s3r_exotic_exchange_failure/REPORT.md) : 32 240 clôtures ; 55,752 %, +0,038 point brut, aucun gain établi.
 - [J+1 : PERTE D’ANTÉCÉDENT CIRCULAIRE](../results/experiments/20261211_s3r_d1_preimage_boundary/REPORT.md) : 1 127 clôtures ; 53,377 % contre 54,521 % TWIN, sous durée seule.
