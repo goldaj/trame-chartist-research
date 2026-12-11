@@ -1,0 +1,1 @@
+Quatre fenêtres d'une semaine, début fixé : deux TRAIN (3 avril 2017, 1 octobre 2018), deux comparaisons (3 janvier 2019, 5 juillet 2021). Télécharger uniquement ces fenêtres à i=10, une requête bornée 1,5 Mo par semaine, pas de requêtes simultanées ; réutiliser 2019 épinglée. Parser forme et âge, couvrir 168 origines par semaine. Aucun fit dans cette phase.
