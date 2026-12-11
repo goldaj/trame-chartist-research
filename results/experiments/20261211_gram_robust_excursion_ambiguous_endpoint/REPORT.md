@@ -1,0 +1,3 @@
+# GRAM · Première excursion certaine, résultat final ambigu
+
+Sur 65 536 mots, 8648 ferment lorsque le premier franchissement est invariable sous flips des petites amplitudes, alors que le terme est encore ambigu. Première excursion certifiée seule : 23792 frontières différentes ; ambiguïté du terme seule : 44200 ; ordre inverse : 14080. Exemple à histogramme identique : [{"w":"30310000","n":0,"app":0,"edge":5,"point":6,"last":null},{"w":"33100000","n":5,"app":2,"edge":5,"point":2,"last":{"lo":-1,"hi":1,"first":1,"app":2}}]. Le token conserve une information de chemin vérifiable même quand le signe final ne peut pas être certifié. Aucun score BTC. Deux relectures synthétiques exactes. [Protocole](PROTOCOL.md) · [Code](check.js) · [Mesures](metrics.json).
