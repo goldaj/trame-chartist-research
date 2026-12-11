@@ -1,0 +1,7 @@
+# ZEC J+1 · Le gain de 2021 ne se réplique pas en 2020
+
+Sur **137 jours appariés** de ZEC/USDT au comptant, règle fixe 2/6 jours **45,43 %** de précision équilibrée, EMA 50/200 **50,00 %**, persistance **39,88 %**. Le candidat ne bat ni le meilleur témoin ni 50 %. Face à l'EMA : **−4,57 points**, intervalle bootstrap descriptif **[−14,38 ; +7,81]**, 30 réparations pour 42 nouvelles erreurs. Face à la persistance : **+5,56 points**, intervalle **[+3,58 ; +9,35]**, 18 réparations pour 11 nouvelles erreurs. Six blocs mensuels seulement.
+
+En [2021](../20261211_d1_zec_transfer_first_pass/REPORT.md), la même règle obtenait 55,19 % et devançait ses deux témoins. Le gain face à la persistance se retrouve en 2020, mais **pas l'avantage sur le meilleur témoin** : ne pas promouvoir ni réajuster cette règle sur ces périodes. Résultat distinct des recherches BTC et du bot en production.
+
+12 archives spot H1 [Binance](https://github.com/binance/binance-public-data#spot) contrôlées par SHA256 après une relance bornée : 8 764 bougies valides, trois hors grille, 358 journées complètes, un ex æquo cible. Deux relectures aux sorties identiques ; prédictions invariantes au retrait des données à partir de l'origine pour chacun des 137 cas. Aucun entraînement, aucune réserve ni prévision individuelle publiée. [Protocole](PROTOCOL.md) · [Collecte](download.py) · [Rejeu](replay.py) · [Agrégats](metrics.json).
