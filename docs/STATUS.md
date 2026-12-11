@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **460 grammaires distinctes**, **2 269 cycles et audits** (1185 horaires, 1084 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **460 grammaires distinctes**, **2 270 cycles et audits** (1185 horaires, 1085 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : RETARD DE CHAÎNE À DEUX COORDONNÉES](../results/experiments/20261211_s3r_d1_pareto_chronology_gap/REPORT.md) : 168 clôtures ; 53,910 % contre 54,521 % TWIN ; témoin volume nominal à auditer.
 - [H+1 : RETARD DE CHAÎNE À DEUX COORDONNÉES](../results/experiments/20261211_s3r_exotic_pareto_chronology_gap/REPORT.md) : 3 257 clôtures ; 55,632 % contre 55,714 % CUT, route locale identique aux marges.
 - [J+1 : RETENUE HORS CADRE EN CHIFFRES SIGNÉS](../results/experiments/20261211_s3r_d1_binary_carry_overhang/REPORT.md) : 591 clôtures ; 51,953 % contre 54,521 % TWIN, témoin terminal sans gain.
 - [H+1 : RETENUE HORS CADRE EN CHIFFRES SIGNÉS](../results/experiments/20261211_s3r_exotic_binary_carry_overhang/REPORT.md) : 11 277 clôtures ; 55,676 % contre 55,714 % CUT ; l’écart explicite ne change pas le score.
