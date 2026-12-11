@@ -1,0 +1,1 @@
+Tester le changement de base annoncé dans le PDF du 26 janvier 2017. Séparer la dernière semaine connue dans l’édition du 19, sa révision dans l’édition du 26, et la nouvelle semaine du 16. Quatre champs M2 du tableau 2. Contrôle : mélange naïf d’éditions. Aucun marché.
