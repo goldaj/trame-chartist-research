@@ -2,27 +2,27 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **Rectification d’horloge D1** : les scores initiaux de D1-1191, 1194, 1195, 1198 et 1199 sont écartés en attendant le [rejeu des vraies clôtures UTC](../results/experiments/20261211_valid_d1_close_clock_replay/PROTOCOL.md). Les références et les calculs horaires ne changent pas.
+- **Rectification d’horloge D1** : les scores initiaux de D1-1191, 1194, 1195, 1198 et 1199 sont remplacés par [le rejeu des vraies clôtures UTC](../results/experiments/20261211_valid_d1_close_clock_replay/REPORT.md). Les références et les calculs horaires ne changent pas.
 - **559 grammaires distinctes**, **2 501 cycles et audits** (1301 horaires, 1200 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [D1-1200](../results/experiments/20261211_valid_d1_close_clock_replay/REPORT.md) : Horloge UTC corrigée et cinq ports rejoués ; aucun des candidats corrigés ne bat TWIN 54,521 %.
 - [H1-1301](../results/experiments/20261211_s3r_exotic_marginal_alternation_joint_stall/REPORT.md) : Alternance conjointe bloquée : 55,657 % contre CUT 55,714 %, histogramme routé devant le token routé.
-- [D1-1199](../results/experiments/20261211_s3r_d1_async_world_refresh_barrier/REPORT.md) : Barrière de fraîcheur multiscalaire : 52,861 % contre TWIN 54,521 %, horloge 3 jours 54,360 %.
+- [D1-1199](../results/experiments/20261211_s3r_d1_async_world_refresh_barrier/REPORT.md) : Résultat initial remplacé : 51,869 % après correction de la clôture UTC (D1-1200).
 - [H1-1300](../results/experiments/20261211_s3r_exotic_async_world_refresh_barrier/REPORT.md) : Barrière de fraîcheur multiscalaire : 55,628 % contre CUT 55,714 %, âge seul 55,687 %.
-- [D1-1198](../results/experiments/20261211_s3r_d1_learned_causal_cut_policy/REPORT.md) : Coupe apprise sur TRAIN : 53,674 % contre TWIN 54,521 %, durée seule 54,029 %.
+- [D1-1198](../results/experiments/20261211_s3r_d1_learned_causal_cut_policy/REPORT.md) : Résultat initial remplacé : 51,910 % après correction de la clôture UTC (D1-1200).
 - [H1-1299](../results/experiments/20261211_s3r_exotic_learned_causal_cut_policy/REPORT.md) : Choix de la coupe appris sur TRAIN : 55,633 % contre CUT 55,714 %, au-dessus de la politique manuelle mais sous l’échappée fixe.
 - [D1-1197](../results/experiments/20261211_s3r_d1_cross_lag_joint_reconstruction/REPORT.md) : Deux relations croisées : 53,427 % contre TWIN 54,521 %, routage 54,775 % seulement exploratoire.
 - [H1-1298](../results/experiments/20261211_s3r_exotic_cross_lag_joint_reconstruction/REPORT.md) : Relations croisées nécessaires : 55,684 % contre CUT 55,714 %, au même score que sans polarité.
 - [D1-1196](../results/experiments/20261211_s3r_d1_paired_block_vote_phase/REPORT.md) : Vote selon deux phases : quatre fermetures TRAIN, une seule pour le filtre robuste ; aucun ajustement.
 - [H1-1297](../results/experiments/20261211_s3r_exotic_paired_block_vote_phase/REPORT.md) : Vote selon deux phases : 55,717 % contre CUT 55,714 %, décisions identiques à la durée seule.
-- [D1-1195](../results/experiments/20261211_s3r_d1_switch_revisit_escape/REPORT.md) : Alternance revisite/échappée : 53,555 % contre TWIN 54,521 %, devant les deux règles fixes mais sans gain global.
+- [D1-1195](../results/experiments/20261211_s3r_d1_switch_revisit_escape/REPORT.md) : Résultat initial remplacé : 53,343 % après correction de la clôture UTC (D1-1200).
 - [H1-1296](../results/experiments/20261211_s3r_exotic_switch_revisit_escape/REPORT.md) : Alternance revisite/échappée : 55,598 % contre CUT 55,714 %, sous la règle d’échappée fixe.
-- [D1-1194](../results/experiments/20261211_s3r_d1_deferred_lexicon_availability/REPORT.md) : Lexique à coupes différées : 51,436 % contre TWIN 54,521 % ; durée et âge seuls 54,317 %.
+- [D1-1194](../results/experiments/20261211_s3r_d1_deferred_lexicon_availability/REPORT.md) : Résultat initial remplacé : 53,470 % après correction de la clôture UTC (D1-1200).
 - [H1-1295](../results/experiments/20261211_s3r_exotic_deferred_lexicon_availability/REPORT.md) : Lexique à coupes différées : 55,547 % contre CUT 55,714 % ; la dernière lettre seule est plus proche de CUT.
 - [D1-1193](../results/experiments/20261211_s3r_d1_linear_approximation_disjoint/REPORT.md) : Coupes linéaires : zéro fermeture pour la règle fine, contrôle de compte 53,605 % sous TWIN 54,521 %.
 - [H1-1294](../results/experiments/20261211_s3r_exotic_linear_approximation_disjoint/REPORT.md) : Coupes linéaires : zéro fermeture pour la règle fine ; témoin de divergence du nombre de coupes 55,629 %.
 - [D1-1192](../results/experiments/20261211_s3r_d1_diameter_norm_witness_break/REPORT.md) : Rupture du diamètre commun : 3 fermetures TRAIN, norme max 29 ; aucun des deux modèles ajusté.
 - [H1-1293](../results/experiments/20261211_s3r_exotic_diameter_norm_witness_break/REPORT.md) : Rupture du diamètre commun : 55,720 % contre CUT 55,714 % ; décisions identiques à l’histogramme seul.
-- [D1-1191](../results/experiments/20261211_s3r_d1_two_token_scheduled_bands/REPORT.md) : Coupe pilotée par deux tokens : 53,250 % contre TWIN 54,521 %, 265 décisions changées ; tirage sans mémoire 54,335 %.
+- [D1-1191](../results/experiments/20261211_s3r_d1_two_token_scheduled_bands/REPORT.md) : Résultat initial remplacé : 54,275 % après correction de la clôture UTC (D1-1200).
 - [H1-1292](../results/experiments/20261211_s3r_exotic_two_token_scheduled_bands/REPORT.md) : Découpage piloté par deux tokens : 55,581 % contre CUT 55,714 % ; 808 décisions changées, mais pas de gain.
 - [D1-1190](../results/experiments/20261211_s3r_d1_laminar_pairing_gap/REPORT.md) : Appariements croisés : 5 cas TRAIN de croisements multiples, pas d’ajustement enrichi ; version simplifiée 53,868 %.
 - [H1-1291](../results/experiments/20261211_s3r_exotic_laminar_pairing_gap/REPORT.md) : Appariements croisés forcés : 55,731 % contre CUT 55,714 %, au même score sans croisements multiples.
