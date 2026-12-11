@@ -1,0 +1,5 @@
+# VALID · Garde commune : décision et clôture ont des rôles différents
+
+La garde passe **3 856 cas** autour de la borne, avec défaut strict, contrôle des durées et masquage d’une disponibilité inconnue. Dans les fixtures de la fenêtre cible, réutiliser sa clôture comme horloge ferait accepter **34 enregistrements** que la vraie décision doit refuser. Ce nombre est synthétique, il ne mesure pas de nouvelle contamination dans les backtests.
+
+À appliquer aux futurs pilotes et aux relectures des sources externes : convertir d’abord en UTC, calculer `origine = clôture_cible − horizon`, appliquer ensuite le délai à l’origine et tester l’invariance au futur. Un test vert ne prouve pas qu’une date de publication d’archive est correcte. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/valid_common_origin_h1_d1_guard.mjs) · [Métriques](metrics.json).
