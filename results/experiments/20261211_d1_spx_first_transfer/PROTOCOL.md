@@ -1,0 +1,5 @@
+# D1 · Grammaire de séances S&P 500
+
+Source Yahoo indice S&P 500 2017–2021 [corroborée par FRED](../20261211_valid_spx_cross_feed/REPORT.md), SHA épinglé, pas de CFD ou de perpétuel. Exactement la [même horloge que le test NVDA](../20261211_d1_nvda_first_transfer/PROTOCOL.md) : décision à l’ouverture de la séance o, cible clôture(o)→clôture(séance suivante), garde hypothétique jusqu’au lendemain calendaire 06 h UTC. Pas de cibles plates ni écarts de plus de quatre jours, garde stricte, chauffage 200 séances. Témoins : référence constante à 50 %, signe EMA 50/200, persistance, inverse et retard supplémentaire d'une séance de la grammaire.
+
+Bras ajout fixé avant exécution : ne modifier la lecture 2/6 que quand la dernière séance disponible présente un écart d’ouverture non nul, puis clôture strictement de l’autre côté de la clôture précédente (comblement complet confirmé à la clôture) ; dans ce cas adopter le signe du rendement de clôture à clôture. Publier couverture, précision équilibrée et comparaison descriptive bootstrap mensuel sur origines appariées. Aucun ajustement, aucune performance économique, aucune réserve.
