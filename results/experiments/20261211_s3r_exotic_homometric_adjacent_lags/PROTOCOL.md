@@ -1,0 +1,3 @@
+# H1-1119 — Une distance ambiguë d’un cran
+
+Autoriser le déplacement d’exactement une paire de pics entre deux distances entières adjacentes, même histogramme ailleurs. Première fermeture parmi 8–10. Prix dans le tiers supérieur des 24 bougies antérieures ; code complet nombre de pics, nombre de crans plausibles et leur position moyenne. Durée seule, durée et nombre, retard, volume et contexte sans token comme témoins. 40 motifs TRAIN par bras, sinon CUT ; seuil de succès indépendant inchangé. 43 800 origines, t−3 h, embargo 20 h, TRAIN 2013–16 et fenêtres alternatives. Deux replays ; réserve fermée.
