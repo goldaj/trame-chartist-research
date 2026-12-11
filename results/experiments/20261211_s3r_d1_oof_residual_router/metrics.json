@@ -1,0 +1,110 @@
+{
+  "folds": {
+    "2013": {
+      "count": 365,
+      "last_training_label": 1355184000
+    },
+    "2014": {
+      "count": 365,
+      "last_training_label": 1386720000
+    },
+    "2015": {
+      "count": 365,
+      "last_training_label": 1418256000
+    },
+    "2016": {
+      "count": 366,
+      "last_training_label": 1449792000
+    },
+    "2017": {
+      "count": 365,
+      "last_training_label": 1481414400
+    },
+    "2018": {
+      "count": 365,
+      "last_training_label": 1512950400
+    },
+    "2019": {
+      "count": 365,
+      "last_training_label": 1544486400
+    },
+    "2020": {
+      "count": 366,
+      "last_training_label": 1576022400
+    },
+    "2021": {
+      "count": 365,
+      "last_training_label": 1607644800
+    }
+  },
+  "matched_n": 1826,
+  "n_train": 1434,
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.044185295870346995,
+          -0.0022493464839070634
+        ],
+        "delta": -0.022732236876243705,
+        "lower_corrected": -0.046731113526160925
+      },
+      "cross-lag": {
+        "ci95": [
+          -0.0141396896790718,
+          0.02942831875297021
+        ],
+        "delta": 0.008276525367788556,
+        "lower_corrected": -0.016573738329700015
+      },
+      "cross-margin": {
+        "ci95": [
+          -0.008361639178005406,
+          0.033065177632073214
+        ],
+        "delta": 0.012823576120260305,
+        "lower_corrected": -0.012103234371997226
+      },
+      "cross-residual": {
+        "ci95": [
+          -0.01086000241720303,
+          0.05534825090463965
+        ],
+        "delta": 0.022729823367351742,
+        "lower_corrected": -0.01602755445726003
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5224733880475799,
+        "brier": 0.24892016411508502,
+        "changed_vs_reference": 517
+      },
+      "lag": {
+        "ba": 0.5141968626797914,
+        "brier": 0.24912822849038502,
+        "changed_vs_reference": 720
+      },
+      "margin": {
+        "ba": 0.5096498119273196,
+        "brier": 0.2490914296757094,
+        "changed_vs_reference": 894
+      },
+      "residual": {
+        "ba": 0.4997435646802282,
+        "brier": 0.2506719909676169,
+        "changed_vs_reference": 1028
+      }
+    }
+  },
+  "protocol": "D1-1227-oof-error-router",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "sklearn": "1.8.0",
+  "source_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8"
+}
