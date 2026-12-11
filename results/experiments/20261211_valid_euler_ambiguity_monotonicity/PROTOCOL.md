@@ -1,0 +1,1 @@
+Tester la monotonie de l’ambiguïté fine et binaire avec ajout d’une lettre, puis comparer la frontière GRAM à la première ambiguïté fine suivie d'un veto binaire évalué à cette date. Quantifier l’âge redondant et le contrôle de simple branchement. Aucun marché.
