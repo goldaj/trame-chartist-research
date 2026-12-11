@@ -1,0 +1,5 @@
+# H1-1181 · Désaccord entre deux parcours d’une grille
+
+Geler 11 décembre 07:00 UTC. [Banc synthétique](../20261211_gram_grid_scan_disagreement/REPORT.md). Deux axes quantifiés en quatre états signés : rendement de clôture et écart relatif des mèches. Chaque médiane absolue utilise uniquement les 24 valeurs précédentes. Morton contre serpentin : somme signée de comparaisons de toutes les paires chronologiques sur quatre pas. Premier désaccord strict après accord strict. Même grille et mêmes marges pour chaque lecture. Comparer durée, histogrammes, chacun des scores seul, première opposition des axes nus, premier accord, suppression de la garde, mèche retardée, axe alternatif volume, ordre inverse.
+
+BTC/USD Bitstamp, H+1 fixe, fin t−3 h, 43 800 origines MONITOR 2017–21 ; TRAIN 2013–16 et fenêtres courtes/longues comparées, embargo 20 h. 40 clôtures TRAIN minimum par bras. CUT, Brier, différences mensuelles et borne ajustée. Deux rejeux, aucun prix ou décision individuelle publié, réserve 2022–26 fermée.
