@@ -1,0 +1,3 @@
+# WORLD — Deux horloges pour la rupture EIA de 2016
+
+L’annonce du 11 octobre et l’édition du 13 octobre sont des événements distincts. Vérifier si le lien d’origine conduit encore au fichier historique figé ; le traiter comme indisponible si le site de tests a été remplacé par des annonces plus récentes. Ne relever ni modèle ni prix ; proposer contrôle par date +1 jour UTC 06 h comme précédemment, et prochaine origine quotidienne strictement après. L’avis de changement de périmètre est un signal de métadonnée uniquement, pas une valeur de stock. Deux rejeux de cette fixture déterministe ; aucune série moderne substituée.
