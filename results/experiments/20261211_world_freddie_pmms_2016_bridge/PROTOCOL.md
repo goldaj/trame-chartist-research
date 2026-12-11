@@ -1,0 +1,3 @@
+# WORLD · Compléter les premières éditions PMMS 2016
+
+Chercher les éditions originales de la jonction novembre–décembre. Un comparatif « semaine dernière » permet de contrôler le niveau antérieur mais ne qualifie ni l’heure ni les frais; étiqueter séparément et n’attribuer aucune heure d’accès à la ligne reconstituée. Comparer les pentes et les niveaux en points de base, sans fit. Pour source directe datée sans heure, porte conservatrice lendemain à 06 UTC en décembre/novembre EST.
