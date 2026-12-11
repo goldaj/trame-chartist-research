@@ -1,0 +1,3 @@
+# H1-1224 — contrôles simples de la porte du croisement
+
+Comparer l’histogramme actuel routé par le croisement H1-1221 à ce même histogramme routé soit par volatilité des 24 dernières heures, soit par écart interquartile. Pour chacun, haut et bas, seuil figé en TRAIN pour approcher la fréquence de la porte originale. Même horizon, embargo et veto t−3 h, 43 800 origines, deux replays privés, réserve fermée. Comparer à CUT sans changer les dates du benchmark, et rapporter dérive de couverture. Audit seulement.
