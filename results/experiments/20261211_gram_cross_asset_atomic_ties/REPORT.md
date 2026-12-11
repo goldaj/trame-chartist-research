@@ -1,0 +1,5 @@
+# GRAM · Le sens n’est souvent pas identifiable entre mises à jour simultanées
+
+**59 049** mots donnent **14 120** fermetures atomiques : **224** signes non nuls garantis, **4 356** zéros certains, **9 540** signes ambigus. Imposer toujours l’axe prix avant le second axe imprime un signe non nul dans **7 320** des cas ambigus (51,84 % des fermetures). Ce n’est pas une estimation de fréquence de marché : la distribution des paquets est un inventaire exhaustif synthétique. Le calcul de bornes coïncide avec l’énumération des permutations ; réflexion, stabilité des préfixes et deux exécutions identiques vérifiées.
+
+La grammaire de [retour croisé](../20261211_gram_cross_asset_first_return/REPORT.md) doit donc marquer l’orientation inconnue quand les sources partagent une horloge trop grossière. Un futur essai doit rapporter la couverture de signes robustes avant fit et conserver l’état ambigu. Aucun score BTC. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/gram_cross_asset_atomic_ties.mjs) · [Métriques](metrics.json).
