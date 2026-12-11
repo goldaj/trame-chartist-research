@@ -1,5 +1,7 @@
 # Analyses et preuves expérimentales
 
+- [D1-1237](../results/experiments/20261211_s3r_d1_cfe_notice_calendar_ceiling/REPORT.md) : Le calendrier CFE donne un plafond oracle de 58,377 %, sans test des montants.
+
 - [D1-1236](../results/experiments/20261211_s3r_d1_venue_oracle_pair_replay/REPORT.md) : 18 corrections communes Bitstamp/Bitfinex, plafond exact de l’oracle 59,769 % sur 730 jours.
 
 - [D1-1235](../results/experiments/20261211_s3r_d1_venue_oracle_overlap/REPORT.md) : Audit Bitstamp/Bitfinex : recouvrement exact inconnu ; oracle 59,643–62,180 %, pas un score.
