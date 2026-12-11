@@ -1,0 +1,5 @@
+# Le contre-sens recherché est impossible pour ces deux horloges
+
+Aucun des **262 144** mots de neuf lettres ne ferme, même sans exiger d’accord préalable. L’exploration exhaustive de l’automate explique pourquoi : avant un pas, chaque résidu est borné (rapide de −2 à 2, lent de −4 à 4). En partant de `(0,0)`, on visite **39 des 45 états possibles** ; aucune des **156 transitions** ne produit une fermeture lente de signe opposé à un résidu rapide non nul.
+
+La garde et la longueur de fenêtre ne sont donc pas la cause du zéro : c’est la construction sur le même flux et les seuils fixés. Pour sonder un vrai désaccord d’échelles, il faudrait changer le mécanisme (par exemple deux flux mesurés distinctement), pas simplement augmenter la durée. Aucun port marché, aucune nouvelle entrée au registre des grammaires entraînées.
