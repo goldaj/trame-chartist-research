@@ -1,0 +1,3 @@
+# VALID · Concentration calendaire du bras D1 32 stades
+
+Prendre les sorties figées du bras D1-1209 à 32 stades et TRAIN long, et son témoin TRAIN court. Décomposer contributions pondérées par mois, par année, et relecture hors de chaque année. Retirer aussi un ou trois mois de meilleur effet comme test descriptif adversarial, pas comme nouveau test indépendant. Aucun fit ni réserve et pas de sélection de date pour les expériences futures.
