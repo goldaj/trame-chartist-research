@@ -3,7 +3,8 @@
 ## 10 décembre : reprise H+1 et J+1
 
 - **Rectification d’horloge D1** : les scores initiaux de D1-1191, 1194, 1195, 1198 et 1199 sont remplacés par [le rejeu des vraies clôtures UTC](../results/experiments/20261211_valid_d1_close_clock_replay/REPORT.md). Les références et les calculs horaires ne changent pas.
-- **564 grammaires distinctes**, **2 515 cycles et audits** (1308 horaires, 1207 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **565 grammaires distinctes**, **2 516 cycles et audits** (1309 horaires, 1207 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1309](../results/experiments/20261211_s3r_exotic_m1_nested_typed_transitions/REPORT.md) : Transitions imbriquées : 55,630 % contre CUT 55,714 % ; 1 075 fermetures à H+1.
 - [D1-1207](../results/experiments/20261211_s3r_d1_h1_sixhour_typed_expiry/REPORT.md) : Expiration typée : 52,885 % contre TWIN 54,521 %, histogramme 54,377 %.
 - [H1-1308](../results/experiments/20261211_s3r_exotic_m1_typed_expiry/REPORT.md) : Expiration typée : 55,674 % contre CUT 55,714 % ; durée seule 55,707 %.
 - [D1-1206](../results/experiments/20261211_s3r_d1_h1_sixhour_inventory/REPORT.md) : Files à expiration : 53,496 % contre TWIN 54,521 %, durée seule 53,741 %.
