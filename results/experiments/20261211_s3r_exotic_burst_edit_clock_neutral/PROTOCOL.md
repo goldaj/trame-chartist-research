@@ -1,0 +1,5 @@
+# H1-1160 — erreurs unitaires contre rafales, traversée neutre
+
+Préenregistré avant calcul sur BTC : directions positives vs non-positives de dix bougies closes ; alternance `01` et période `00110`, phase fixée au départ de la fenêtre. Garder l’accord strict au plus deux préfixes à égalité ; au premier désaccord strict de longueur 5–10, fermer avec ancienneté et signe du nombre d’erreurs. Contrôles : historique et histogramme identiques, durée seule, poids ou signe masqués, règle Hamming seule (premier changement strict en ignorant les égalités), retard et mèche. [Fixture exhaustive](../20261211_gram_burst_edit_clock_neutral/REPORT.md), deux rejouages et pas de redécoupage a posteriori.
+
+BTC Bitstamp cache épinglé, CUT, 43 800 origines 2017–21 ; fin d’info t−3H, embargo 20 h, TRAIN 2013–16 et fenêtres 2015–16/2012–16, ≥40 événements actifs avant fit. Même Ridge et budget ; réplication byte à byte des agrégats, aucune prédiction par cas publiée ni accès à la réserve. `PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/burst_edit_clock_neutral_h1_1160.py experiments-local/burst_edit_clock_neutral_h1_1160/a`.
