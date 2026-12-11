@@ -1,0 +1,7 @@
+# GRAM · Appariement de motifs sous crédit périssable
+
+Les événements A+/A− ouvrent une créance typée observable ; les événements B+/B− consomment une créance du même signe au moment où ils arrivent. Un crédit expire après trois pas, sans connaître son futur. Le token note l'âge et le signe de la paire, ou absence. Aucun événement passé n'est réécrit. Comparer paiement de la créance la plus ancienne (file) ou récente (pile), à événements et budget identiques.
+
+Sur 78 125 mots synthétiques, 12 122 ont des appariements différents, dont 10 540 aux mêmes dates de fermeture et 1 582 aux horloges différentes. Sans expiration, ces dates sont identiques dans toute la fixture. Deux troncatures contrôlées par mot, pour les deux politiques. Contre-exemple de différence d'horloge : A+, A+, B+, 0, B+ ; la file peut fermer une deuxième paire alors que la pile a laissé expirer l'ouverture ancienne.
+
+Application à geler avant fit : A = signe du mouvement de clôture BTC, B = direction de dominance de mèche de même signe, avec priorité déterministe si les deux apparaissent dans la même bougie et un bras qui inverse cette priorité. Tester aussi le témoin sans expiration et les seuls masque/âge/durée. Ce sont deux champs de la même source, pas deux actifs indépendants. Aucun score de marché à cette étape. [Code](../../../research/trame_parallel/gram_pending_match_expiry.py).
