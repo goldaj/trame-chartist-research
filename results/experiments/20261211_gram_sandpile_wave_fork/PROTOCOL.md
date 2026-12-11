@@ -1,0 +1,3 @@
+# Avalanche en fourche
+
+Quatre cases sur une ligne, extrémités absorbantes, stabilité 0/1. Une lettre ajoute un grain dans sa case. Chaque case avec au moins deux grains cède un grain de chaque côté, simultanément par vagues, jusqu'à stabilité. Fermeture au premier dépôt où deux cases basculent dans une même vague après constat antérieur d'une avalanche à vague unique. Token durée, vagues, effort, flux net et âge. Comparer effort seul, première avalanche, fourche sans garde, inversion, histogramme et réflexion. Énumérer tous les mots de longueur 8. Aucun marché.
