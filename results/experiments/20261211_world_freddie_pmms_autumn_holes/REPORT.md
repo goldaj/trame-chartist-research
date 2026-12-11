@@ -1,0 +1,5 @@
+# WORLD · Taux hypothécaires PMMS : les lacunes d’automne 2016
+
+Deux dates ajoutées : originaux Freddie Mac des [13 octobre](https://freddiemac.gcs-web.com/node/8516/pdf) et [3 novembre](https://freddiemac.gcs-web.com/node/8501/pdf), avant le [17 novembre](https://freddiemac.gcs-web.com/news-releases/news-release-details/mortgage-rates-spike/). Les écarts fixes 30–15 ans valent 71, 70 et 80 points de base ; les écarts 30 ans–ARM valent 65, 67 et 87. Les frais fixes des deux durées ont baissé de 0,6 à 0,5 point entre les deux premiers originaux, alors que le 30 ans est passé de 3,47 à 3,54 %. Ce ne sont **pas des variations hebdomadaires** : espacements 21 et 14 jours, donc les deux calculs semaine-sur-semaine sont explicitement censurés.
+
+La tentative directe des PDF par identifiants voisins n’a pas récupéré les originaux du 10 novembre ni du 1er décembre ; leurs taux dans la colonne « semaine dernière » ne les rendent pas accessibles à l’origine. En tout, huit dates directes 2016 ; aucun fit ni score BTC. Deux calculs identiques. [Protocole](PROTOCOL.md) · [Code](check.js) · [Mesures](metrics.json).
