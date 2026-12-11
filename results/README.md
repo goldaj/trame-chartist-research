@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : TRANSPOSITIONS DISJOINTES](experiments/20261211_s3r_d1_disjoint_permutation/REPORT.md) : 190 clôtures ; 53,987 %, sous TWIN. Mèche TRAIN court nominale, à auditer.
+
 - [H+1 : TRANSPOSITIONS DISJOINTES](experiments/20261211_s3r_exotic_disjoint_permutation/REPORT.md) : 4 256 clôtures ; 55,717 %, indistinguable de CUT et sous le routeur durée seule.
 
 - [J+1 : CLAUSES PALINDROMIQUES](experiments/20261211_s3r_d1_palindrome_clause_order/REPORT.md) : 351 clôtures ; 53,826 %, sous TWIN même en se limitant aux clôtures.
