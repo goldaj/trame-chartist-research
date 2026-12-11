@@ -1,0 +1,3 @@
+# WORLD · Profondeur du compteur Offing sur support identique
+
+Ne pas mélanger de nœuds ni ouvrir la réserve. Rejouer la même archive 2021 épinglée, auprès des mêmes intervalles BTC/S&P/PAXG. Un bloc devient comptable quand le nœud a observé ses d successeurs, plus une heure fixe. Comparer d = 0, 3, 6 (référence), 12, sur intersection de la couverture stricte des quatre bras, avec marge de 24 h et détection de discontinuité de hauteur. Seuils inchangés 5,5 et 6,5 blocs/h. Mesurer changement de classe et revers complet, et quantifier le décalage temporel de profondeur en observant les temps d'arrivée ; aucun modèle prédictif. Deux relectures, SHA et origine conservés.
