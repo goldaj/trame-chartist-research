@@ -1,0 +1,5 @@
+# WORLD · Un roulement masque une hausse de marge CFE
+
+Sur les tableaux CFE [du 4](https://cdn.cboe.com/resources/margin_updates/2020/CFEMargins20200304.pdf), [du 12](https://cdn.cboe.com/resources/margin_updates/2020/CFEMargins20200312.pdf), [du 16](https://cdn.cboe.com/resources/margin_updates/2020/CFEMargins20200316.pdf) et [du 18 mars 2020, édition 2](https://cdn.cboe.com/resources/margin_updates/2020/CFEMargins20200318-2-.pdf), les exigences de marge du même contrat avril changent de **+32,69 %**, **0 %**, puis **+44,20 %**. Juin est stable jusqu’au 16 puis augmente de **109,09 %**. Le témoin premier contrat affiché indique **0 %** du 16 au 18 : le contrat mars disparaît et avril prend sa place. Une série « premier contrat » ferait perdre ce choc.
+
+Il s’agit de quatre documents d’un seul épisode, datés selon leur entrée en vigueur. Aucune heure de publication vérifiée ; cette source ne passe pas encore en backtest. L’exigence de marge est un mécanisme distinct du prix, pas nécessairement un signal statistiquement indépendant. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/world_cfe_margin_fixed_expiry.mjs) · [Métriques](metrics.json).
