@@ -1,0 +1,3 @@
+# VALID — Localité du conflit de trois clauses
+
+Deux relectures des sorties gelées au seuil `prior`. À H+1, rétablir le déplacement des coupes modifie **10 décisions sans aucun gain net** : 3 corrections/3 nouvelles erreurs sur les clôtures et 2/2 ailleurs. Face à CUT : +2 bonnes décisions sur clôture, bilan nul ailleurs, insuffisant pour prouver le gain de BA. À J+1, l’ajout du déplacement corrige 3 erreurs et en crée 2 sur clôture, mais en crée encore 2 hors clôture. Face à TWIN, +4 bonnes décisions sur clôture et −18 ailleurs. Le champ n’apporte pas un gain net ; tout nouveau champ doit être testé à frontières constantes. Les comptes non pondérés ne changent pas le verdict des IC. Pas de nouveau fit ni réserve consultée.
