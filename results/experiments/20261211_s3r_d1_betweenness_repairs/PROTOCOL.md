@@ -1,0 +1,3 @@
+# D1-1007 · Ordres à une contrainte près
+
+Port exact de H1-1107, à frontières D1-1006 fixes. Compter les ordres à inversion près qui satisfont exactement deux des trois clauses ; témoins sans ce champ, durée seule et volume décalé libre ou apparié. Fixture 60 états de fermeture et 248 832 mots ; 1 826 origines, agrégation de 24 H1 entières sur UTC, coupe t−2j, embargo 20j, cible et TWIN figés. TRAIN primaire 2013–16 et fenêtres alternatives. Précontrôle UTC, deux replays CPU, intervalles par mois. Réserve fermée. Commande : `PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/betweenness_repairs_d1_1007.py experiments-local/betweenness_repairs_d1_1007/a` et `/b`.
