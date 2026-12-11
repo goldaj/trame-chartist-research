@@ -1,0 +1,3 @@
+# H1-1321 · Sceau médian bivarié sur les bougies minute
+
+Même frontière que D1-1219 : premier accord d’identité des médianes de rendement signé et de volume après un désaccord au préfixe valide précédent. Pour H+1, 12 paquets de 15 minutes en trois heures M1 terminant à t−3 h ; mêmes 43 800 origines, même provenance Bitstamp, Ridge et CUT que H1-1320. Primaire TRAIN 2013+ avant 2017, 2015+ secondaire, aucune réserve. Témoins durée sans signe, rotation interne du volume sur préfixe clos, médiane de l’amplitude, histogramme. Comparer précision équilibrée et IC par mois. Deux relectures des résultats, tests de permutations et invariance d’unité. L’extension d’horizon n’est pas une nouvelle grammaire.
