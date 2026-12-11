@@ -1,0 +1,1 @@
+Vérifier sur les 327 680 préfixes le minimum et la multiplicité optimale par programmation dynamique incrémentale (état : somme, dernière poche), face au masque exhaustif. Comparer à un tri préalable des huit lettres, uniquement sur une fenêtre déjà close, et non comme transformation causale du préfixe. Aucun fit ni prédiction.
