@@ -1,0 +1,3 @@
+# GRAM · Démenti du pont dans une bougie OHLC
+
+Distinguer ce que le découpage pause-pont peut émettre avec un flux intra-séance de ce qu'une seule bougie D1 permet. Après ouverture, les prix sont exprimés relativement à celle-ci. Énumérer tous les chemins de six pas dans {−1,0,+1}, pour écart d’ouverture positif ou négatif. Un démenti d’un pont positif apparaît dès le premier passage strict sous l’ouverture ; symétrie pour le négatif. Tester existence, heure de premier passage, collisions entre chemins de même OHLC ; comparer au témoin clôture seule. Frontière D1 observable au plus tôt à publication de la bougie, jamais rétroactivement. Aucun fit ni score.
