@@ -1,0 +1,5 @@
+# H1-1213 · Le récent contredit le leader à promotion graduelle
+
+Quatre lettres signées, une liste initialement vide. Une lettre inédite va en queue, une répétition progresse d’une place. Après au moins trois classes et les deux signes présents, attendre un accord entre dernier signe et signe du leader ; fermer au premier désaccord. Token : durée, temps depuis accord, classe du leader et présence d’une lettre inédite. Témoins : sans classe du leader, durée, leader gelé sur la première lettre, majorité des comptages avec garde, sans garde, fermeture réservée aux lettres déjà vues ou aux lettres nouvelles, inversion, volume, histogramme et retard. Fixtures exhaustives GRAM et VALID.
+
+43 800 origines BTC/USD Bitstamp, même cible H+1 et CUT, fenêtres jusqu’à t−3 h, TRAIN 2013–16 et fenêtres alternatives 2015–16/2012–16, embargo 20 h. Correcteur Ridge gelé, Brier et précision équilibrée commune, deux replays CPU exacts, bootstrap mensuel. Aucun prix ou pronostic individuel publié, réserve 2022–26 fermée.
