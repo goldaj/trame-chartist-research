@@ -1,0 +1,7 @@
+# GRAM · Le sens des transitions rend un mot reconstructible
+
+Chaque préfixe de 4 à 8 lettres donne deux signatures avec les mêmes extrémités : inventaire des transitions orientées, puis inventaire des mêmes arêtes sans flèche. Calculer le nombre de mots différents compatibles avec chaque signature. Fermer au premier préfixe où le premier lecteur **reconstruit un seul mot**, alors que le second en voit plusieurs. Conserver la longueur, le nombre d’alternatives sans flèche et un descripteur de la part de transitions qui ne se compensent pas. Une modification du suffixe après fermeture ne modifie pas le token. Le témoin sans unicité ferme dès que lire les flèches réduit les possibilités, même s’il reste plusieurs mots.
+
+Exemple 0·2·1·0 : une fois les flèches retirées, il est indistinguable de 0·1·2·0, mêmes bords et inventaire non orienté. Avec flèches, chacune des deux phrases est unique. Contrairement à EULERORDER, qui cherche de l’ordre résiduel parmi les lectures orientées concurrentes, cette frontière quantifie la perte due à l’effacement de l’orientation.
+
+Énumération indépendante JavaScript : **19 992 / 65 536** ferment (6 144 / 6 144 / 4 608 / 2 208 / 888), contre **42 144** sans garde d’unicité. Pilote futur : durée et histogramme, présence et absence de l’orientation, uniquement flèches non compensées, extrémités ouvertes, inversion et respect du support commun. [Fixture Python et tables](../../../research/trame_parallel/gram_orientation_reconstruction.py). Aucun BTC ni fit ni modification du compteur.
