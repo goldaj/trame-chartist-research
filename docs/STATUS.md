@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **482 grammaires distinctes**, **2 315 cycles et audits** (1208 horaires, 1107 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **482 grammaires distinctes**, **2 316 cycles et audits** (1208 horaires, 1108 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : CLÔTURES CROISÉES ENTRE TYPES](../results/experiments/20261211_s3r_d1_crossed_closures/REPORT.md) : 7 clôtures et au plus 10 TRAIN : pas de fit du bras principal ; TWIN inchangé à 54,521 %.
 - [H+1 : CLÔTURES CROISÉES ENTRE TYPES](../results/experiments/20261211_s3r_exotic_crossed_closures/REPORT.md) : 55,720 % contre CUT 55,714 % ; 94 clôtures, même score que la durée et l’histogramme.
 - [J+1 : CYCLE STRICT ENTRE TROIS DISTRIBUTIONS DE RANGS](../results/experiments/20261211_s3r_d1_interleaved_rank_cycle/REPORT.md) : 12 clôtures et au plus 18 TRAIN : pas de fit du bras principal ; TWIN inchangé à 54,521 %.
 - [H+1 : CYCLE STRICT ENTRE TROIS DISTRIBUTIONS DE RANGS](../results/experiments/20261211_s3r_exotic_interleaved_rank_cycle/REPORT.md) : 55,738 % contre CUT 55,714 % ; 400 clôtures. Le simple classement transitif fait mieux.
