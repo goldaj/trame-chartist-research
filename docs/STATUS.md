@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **550 grammaires distinctes**, **2 482 cycles et audits** (1292 horaires, 1190 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **550 grammaires distinctes**, **2 483 cycles et audits** (1292 horaires, 1191 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1191](../results/experiments/20261211_s3r_d1_two_token_scheduled_bands/REPORT.md) : Coupe pilotée par deux tokens : 53,250 % contre TWIN 54,521 %, 265 décisions changées ; tirage sans mémoire 54,335 %.
 - [H1-1292](../results/experiments/20261211_s3r_exotic_two_token_scheduled_bands/REPORT.md) : Découpage piloté par deux tokens : 55,581 % contre CUT 55,714 % ; 808 décisions changées, mais pas de gain.
 - [D1-1190](../results/experiments/20261211_s3r_d1_laminar_pairing_gap/REPORT.md) : Appariements croisés : 5 cas TRAIN de croisements multiples, pas d’ajustement enrichi ; version simplifiée 53,868 %.
 - [H1-1291](../results/experiments/20261211_s3r_exotic_laminar_pairing_gap/REPORT.md) : Appariements croisés forcés : 55,731 % contre CUT 55,714 %, au même score sans croisements multiples.
