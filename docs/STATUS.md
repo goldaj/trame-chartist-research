@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **520 grammaires distinctes**, **2 414 cycles et audits** (1258 horaires, 1156 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **520 grammaires distinctes**, **2 415 cycles et audits** (1258 horaires, 1157 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1157](../results/experiments/20261211_s3r_d1_pareto_split_gap/REPORT.md) : 53,555 % contre TWIN 54,521 % ; témoin durée 54,292 %.
 - [H1-1258](../results/experiments/20261211_s3r_exotic_pareto_split_gap/REPORT.md) : Front de découpages discontinu : 55,729 % contre CUT 55,714 %, écart non établi ; durée seule 55,726 %.
 - [D1-1156](../results/experiments/20261211_s3r_d1_h1_past_regime_router/REPORT.md) : Routeur de régimes à J+1 : aucun régime validé deux fois ; TWIN 54,521 % inchangé.
 - [H1-1257](../results/experiments/20261211_s3r_exotic_m1_past_regime_router/REPORT.md) : Routeur M1 appris avant 2017 : 55,364 % contre CUT 55,714 % ; la sélection ne se transfère pas.
