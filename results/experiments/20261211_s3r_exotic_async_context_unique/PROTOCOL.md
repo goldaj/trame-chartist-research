@@ -1,0 +1,5 @@
+# H1-1277 · Horloge asynchrone unique
+
+Avant fit. Quatre lecteurs du signe interne : signe et force aux retards (1,2), (2,1), (1,1), (2,2). Fermer au premier mot de 6–8 où seul (1,2) reste cohérent avec au moins 3 clés. [GRAM](../20261211_gram_async_context_unique/REPORT.md), [VALID](../20261211_valid_async_context_ablation/REPORT.md). Champs : durée, clés couvertes, clés haussières, recommandation du signe suivant (masquée si clé inconnue, calculée sans son signe). Témoins simultanéité/non-unicité, asynchronisme réciproque, quatre clés obligatoires, suppression de la recommandation, histogramme, durée et inversion. Le résultat synthétique suivant est mesuré séparément de la cible BTC.
+
+BTC Bitstamp épinglé, t−3 h, 43 800 origines, TRAIN 2013–16 et fenêtres alternatives, embargo 20 heures. Correction Ridge poids 0,5, CUT gelé, audit mensuel apparié, plancher de 40 fermetures TRAIN, deux rejouages plafonnés à 60 s chacun et un fil ; aucun prix ou résultat par cas publié. Réserve 2022–26 fermée.
