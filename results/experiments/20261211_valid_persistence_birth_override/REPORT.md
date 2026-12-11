@@ -1,0 +1,5 @@
+# VALID · Vérification indépendante par chemins entre sommets
+
+[Fixture GRAM](../20261211_gram_persistence_birth_override/REPORT.md). Au lieu de fusionner les composantes, calculer pour chaque pic la meilleure liaison à un pic prioritaire : maximum des minima de hauteur sur les chemins. Sur une ligne, le chemin entre deux positions est unique ; cette valeur est le plus haut seuil auquel la connexion devient possible. Les plateaux sont représentés par leur premier point. Le pic global et les durées nulles n'entrent pas dans le témoin.
+
+1 357 premières clôtures retrouvées, 2 448 préfixes fermables si on ne s'arrête pas au premier. Renverser un bloc achevé conserve les couples naissance/durée pertinents ; renverser le mot entier change l’instant de la première clôture (ou sa présence) dans 1 288 des 65 536 cas. Ne pas traiter ces deux tests d’inversion comme équivalents. Pas de BTC ajusté. [Code indépendant](../../../research/trame_parallel/valid_persistence_birth_override.py).
