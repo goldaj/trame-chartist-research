@@ -1,0 +1,5 @@
+# WORLD · Le redressement variable du 14 juillet 2016
+
+Quatre éditions originales contiguës, [23 juin](https://freddiemac.gcs-web.com/node/8596/pdf#page=1), [30 juin](https://freddiemac.gcs-web.com/news-releases/news-release-details/mortgage-rates-touch-new-2016-lows/), [7 juillet](https://freddiemac.gcs-web.com/node/8586/pdf#page=1) et [14 juillet](https://freddiemac.gcs-web.com/node/8581/pdf). Les trois transitions ont exactement sept jours avec la correction du 30 juin. Les trois taux baissent sur les deux premières semaines ; le 14 juillet, le fixe 30 ans remonte de 1 pb, le fixe 15 ans baisse de 2 pb, le variable 5/1 rebondit de 8 pb et ses frais baissent de 0,1 point. L'écart fixe long-variable recule de 73 à 66 pb en une semaine, alors que l'écart entre fixes monte de 67 à 70.
+
+Ce bloc ajoute trois originaux à celui déjà audité du 30 juin. Date conservatrice lendemain 06 UTC, pas d’heure vraie supposée ; aucun saut entre blocs non observés. Série TRAIN encore trop courte pour conclure à un apport BTC. [Protocole](PROTOCOL.md) · [Code](check.js) · [Mesures](metrics.json), deux calculs identiques.
