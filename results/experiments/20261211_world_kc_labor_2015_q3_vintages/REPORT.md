@@ -1,0 +1,3 @@
+# KC Fed LMCI · éditions originales T3 2015
+
+Trois classeurs d’époque relus à l’identique depuis le cache. Le premier téléchargement de juillet a expiré ; le deuxième a réussi, puis deux lectures complètes concordent. Éditions juillet (niveau −0,275, momentum +1,161), août (−0,221 ; +0,779), septembre (−0,119 ; +1,086). Juillet rompt l’amélioration du niveau du trimestre précédent tandis que le momentum remonte ; aucun basculement de signe dans ce lot. La date de catalogue ne prouve pas l’heure. Aucun ajustement. [Catalogue primaire](https://www.kansascityfed.org/data-and-trends/labor-market-conditions-indicators/).
