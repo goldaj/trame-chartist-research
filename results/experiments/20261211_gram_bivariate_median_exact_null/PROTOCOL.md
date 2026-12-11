@@ -1,0 +1,3 @@
+# GRAM · Accord de deux médianes après désaccord : hasard exact
+
+Pour chaque paire indépendante de permutations de cinq rangs, trouver où sont les médianes uniques sur 3 puis 5 pas. Compter l’événement désaccord à 3 puis accord à 5. Comparer à l’accord à 5 seul et au produit naïf des deux probabilités séparées ; calculer le tableau 3 par 5 d’identité médiane, puis reproduire le résultat via ses carrés (indépendance des deux axes, pas des deux préfixes). Contrôles : copie exacte des classements (aucune fermeture) et classes constantes (médianes non uniques, aucune fermeture). Pas de série de marché ni prédiction.
