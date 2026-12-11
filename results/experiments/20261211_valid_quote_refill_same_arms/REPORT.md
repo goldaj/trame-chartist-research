@@ -1,0 +1,5 @@
+# VALID · Épisodes identiques, même séparation, mais davantage d’inconnues à 5 s
+
+Sur les **977** épisodes communs (191 en 2020, 786 en 2021), le seuil plus strict censure **25** issues connues à 30 s, sans inverser directement d’issue. Il élimine aussi 15 armements exclusivement reconnus à 30 s ; aucun armement exclusif au seuil 5 s sur ces dates. Sur la cohorte commune, les bornes à 5 s restent **3,14–11,52 %** contre **18,58–19,72 %**. La séparation n’est donc pas due à un changement de dénominateur entre les gardes de fraîcheur. Une issue de déplacement est devenue inconnue dans 23 cas, une expiration et un remplissage dans les deux autres.
+
+Cela n'isole pas un effet annuel ni un signal de direction : deux journées et des cadences différentes. La prochaine étape est un test directionnel préenregistré sur d'autres dates avec un témoin de cadence. Aucun label, aucun prix publié ; deux rejeux identiques. `python -m research.trame_parallel.valid_quote_refill_same_arms /chemin/cache`. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/valid_quote_refill_same_arms.py) · [Métriques](metrics.json).
