@@ -1,0 +1,5 @@
+# VALID · Pourquoi quatre niveaux de rang ne font pas tourner les trois voix
+
+La compression en multiensembles couvre les mêmes distributions quel que soit l’ordre d’apparition. Sur quatre classes et des voix de 2 ou 3 lettres, les comptes de cycles stricts par longueur 6 à 9 valent **0, 0, 0, 0**. Retirer la garde ne résout donc pas le problème si ces comptes sont tous nuls. Première fermeture compatible avec un accord transitif antérieur dans l’énumération : {"L":5,"k":8,"w":[0,1,2,3,1,2,3,4],"pre":7}.
+
+L’ordre des rendements non quantifiés du test H1-1207 évite la dégénérescence du vocabulaire à quatre classes. Ce résultat explique la couverture, pas l’absence ou présence d’un signal financier. Aucune réestimation BTC. [Protocole](PROTOCOL.md) · [Code](check.js) · [Mesures](metrics.json), deux relectures synthétiques exactes.
