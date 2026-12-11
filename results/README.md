@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1216](experiments/20261211_s3r_exotic_ballistic_ghost_collision/REPORT.md) : Collision fantôme : 55,652 % contre CUT 55,714 %, 12 197 fermetures. Premier et deuxième chocs témoins devant.
+
 - [D1-1115](experiments/20261211_s3r_d1_rhythm_lane_survival/REPORT.md) : Couloirs à repos cadencé : 53,588 % contre TWIN 54,521 % ; 1 509 fermetures. Pas de gain.
 
 - [H1-1215](experiments/20261211_s3r_exotic_rhythm_lane_survival/REPORT.md) : Couloirs à repos cadencé : 55,672 % contre CUT 55,714 %, 36 961 fermetures. Pas de gain.
