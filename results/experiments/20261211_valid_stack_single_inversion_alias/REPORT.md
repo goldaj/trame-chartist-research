@@ -1,0 +1,9 @@
+# VALID · Le deuxième passage en pile est un alias de l’inversion unique
+
+Découpage **identique** sur les 65 536 mots du protocole GRAM et sur les 46 230 permutations de taille 3 à 8. Avec ou sans second passage, les mêmes 34 349 mots ferment aux mêmes préfixes quand le témoin est « exactement une inversion résiduelle ». L'échec sans condition reste un autre témoin (27 508 frontières différentes).
+
+**Pourquoi l’équivalence vaut pour ce premier préfixe.** Ajouter une clé distincte insère celle-ci dans la sortie du premier passage sans permuter les anciennes clés : on dépile d’abord les plus petites clés au sommet de la pile, puis la nouvelle clé précède celles qui restent. Au premier préfixe dont la sortie n’est pas triée, toutes les inversions proviennent de la nouvelle clé. Rien de plus petit ne la suit (les clés restantes sur la pile sont plus grandes). Deux inversions ou plus donnent donc deux anciennes clés croissantes suivies d’une clé plus petite que les deux, soit un motif 231. Ce motif persiste ensuite, par conservation de l’ordre des anciennes clés.
+
+Une pile ne peut trier une entrée avec un 231 : l’arrivée de la plus grande dépile la première avant l’arrivée de la plus petite. Réciproquement, une inversion en sortie exige qu’une clé plus grande ait dépilé la première clé de l’inversion avant que la seconde n'arrive, formant un 231 en entrée. Une sortie à une inversion n'a pas de 231, donc le deuxième passage la trie. Cela prouve l’équivalence pour le premier préfixe, pas pour un préfixe choisi arbitrairement plus tard. Le départage stable rend les clés distinctes.
+
+Recommandation : si la frontière est portée sur BTC, simuler uniquement le premier passage et vérifier l’inversion résiduelle ; ne pas compter les deux lectures comme deux grammaires. Aucun fit ni score BTC. Deux relectures synthétiques exactes. [Protocole](PROTOCOL.md) · [Code](check.js) · [Mesures](metrics.json).
