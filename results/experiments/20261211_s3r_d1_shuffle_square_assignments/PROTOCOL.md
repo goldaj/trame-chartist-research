@@ -1,0 +1,3 @@
+# D1-1015 · Placements entrelacés
+
+Port exact du mécanisme H1-1115 sur jours complets : frontière D1-1014 inchangée, nombre de placements modulo échange et déséquilibre maximal minimum, ablations à support constant. Corpus réservé fermé. 1 826 origines, agrégation de 24 H1 entières sur UTC, coupe t−2j, embargo 20j, cible et TWIN figés. TRAIN primaire 2013–16 et fenêtres alternatives. Précontrôle UTC, deux replays CPU, intervalles par mois. Réserve fermée. Commande : `PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/shuffle_square_assignments_d1_1015.py experiments-local/shuffle_square_assignments_d1_1015/a` et `/b`.
