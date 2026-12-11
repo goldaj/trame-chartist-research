@@ -1,0 +1,5 @@
+# VALID — les deux amplitudes du tri croisé sont le même champ
+
+Vérifié sur 236 196 préfixes des 59 049 paires. Pour chaque seuil, trier d’abord les lignes aligne les dépassements des deux voix : la ligne haute a le maximum des deux comptes. Trier d’abord les colonnes conserve l'union réelle et son compte est ≥ ce maximum. Leur différence est le minimum des deux comptes qui dépassent le seuil d'un seul côté, par orientation. La somme de ces différences donne l'écart de masse de la ligne haute ; la ligne basse compense exactement. La distance L1 vaut donc deux fois cet écart absolu. Le calcul à partir de l'histogramme joint **du préfixe courant** suffit, sans trier.
+
+La frontière reste sensible à l'ordre dans lequel les préfixes se forment ; l'histogramme de la fenêtre complète ne fixe pas sa date. 43 740 paires ont un croisement brut des deux voix, mais 2 640 ne ferment jamais, parce que les croisements n’atteignent pas un même seuil dans les deux orientations. Aucun nouveau résultat BTC ; pas de refit. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/valid_row_column_crossings.js) · [Mesures](metrics.json).
