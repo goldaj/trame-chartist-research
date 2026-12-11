@@ -1,0 +1,3 @@
+# H1-1327 · Laisser les délais 1, 2 et 4, bloquer 3
+
+Tester une grammaire d'appariement dont les distances autorisées croisent les parités mais excluent 3. À chaque préfixe équilibré de 12 paquets M1 de 15 minutes (t−3h), une paire de signes opposés et même classe volume est admissible si la distance vaut 1,2 ou 4. Fermer au passage du compte ≥2 à 1, zéro remet la mémoire à zéro. Témoins : sans type, première solution unique, durée seule, histogramme et CUT. Avant marché, chercher un témoin exact sur petits mots ; si aucun, publier diagnostic sans fit. Minimum 40 exemples TRAIN long avant 2017 pour ajuster, 43 800 origines de référence, réserve fermée, deux replays et max 55 s par cycle. Ne pas remplacer {1,2,4} après observation du lot.
