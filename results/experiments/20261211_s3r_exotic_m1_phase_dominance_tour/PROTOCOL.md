@@ -1,0 +1,3 @@
+# H1-1315 · Tour des trois phases dominantes
+
+Fenêtre de 160 minutes closes à t−3 h, quatre blocs de quatre bougies de dix minutes ; mesurer les trois amplitudes absolues des contrastes A/B/C et les cumuler bloc par bloc. Première période de trois leaders uniques et tous distincts, encoder durée, orientation du tour, et part du leader. Aucun tie-break en cas d’égalité. Comparer histogramme, durée à frontière identique, première permutation de n’importe quels deux leaders et amplitudes finales fixes. Même Ridge sur TRAIN 2013–16 et 2015–16 auxiliaire, embargo 20 heures, CUT sur 43 800 origines, bootstrap mensuel. Contrôles de causalité et d’échelle, deux relectures, aucune réserve.
