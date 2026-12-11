@@ -1,0 +1,5 @@
+# H1-1246 — Première double factorisation disjointe
+
+Sur 43 800 origines, **55,691 %** vs CUT **55,714 %**, −0,023 point ; IC apparié mensuel [−0,123 ; +0,078] point. 10 295 fermetures (23,50 %), 7 806 en TRAIN long. L’ambiguïté simple ferme sur 13 237 origines, score 55,690 %. Le catalogue complet atteint 55,704 %, la durée seule 55,687 % ; aucune lecture ne démontre de gain. C’est une représentation assez fréquente pour avoir été essayée, ce n’est pas une preuve de pouvoir de prévision. Tertiles historiques et préfixes à informations closes.
+
+[Contrôle indépendant](../20261211_valid_disjoint_factorization_dp/REPORT.md), deux exécutions identiques, réserve fermée. Précision sur le code figé : la case 0 de BIT n’est jamais exposée dans le token principal (le catalogue vide ne peut fermer) et sa valeur est sous les deux seuils des témoins, donc ne change aucune décision ; les champs des témoins au catalogue complet sont exploratoires. [Protocole](PROTOCOL.md) · [Métriques](METRICS.json).
