@@ -1,0 +1,3 @@
+# H1-1297 · protocole
+
+[GRAM](../20261211_gram_paired_block_vote_phase/REPORT.md) et [VALID](../20261211_valid_paired_block_vote_phase/REPORT.md). Fermer à deux votes de signe opposé sur deux phases de paires après accord au préfixe précédent ; positions extrêmes valent une lettre, paires deux, support identique. Témoins : sans polarité, durée, vote non pondéré, opposition instantanée, un vote nul, renversement complet de la fenêtre, histogramme, et fermeture de la version principale conservée avec les deux bris d'égalité. Minimum 40 occurrences TRAIN par branche, ne pas réestimer les seuils. Standard 43 800 origines, coupure t−3 h, embargo 20 heures, CUT et IC apparié mensuel ; deux replays privés, réserve fermée.
