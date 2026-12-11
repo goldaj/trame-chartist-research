@@ -1,0 +1,7 @@
+# BitMEX : le témoin de fin d’échéance fait fuiter le désaccord
+
+Audit non prédictif sur les [captures épinglées du 1er juin 2019 et du 1er novembre 2021](../20261211_world_bitmex_funding_receipt/REPORT.md). Pour chaque heure pleine, prendre la dernière ligne strictement reçue avant cette heure (âge ≤ 60 s) et dont l'échéance est encore future. Comparer à la dernière ligne de la capture pour cette même échéance, volontairement indisponible à l'origine. Pas de report entre les deux jours.
+
+Les **40 origines** appariées ont toutes un témoin de fin postérieur. Le taux principal reste identique aux 40 origines, bien que des changements existaient à la fréquence du flux. En revanche le taux prévu change dans **24/40 cas**, l'intérêt ouvert dans **40/40**, et le signe du désaccord prévu–affiché dans **14/40 (35 %)** : 2/20 en 2019 et 12/20 en 2021. Aucun signe du taux prévu pris seul ne change. L'échantillon ne mesure ni direction du BTC ni fréquence générale ; huit échéances au plus, pas quarante observations indépendantes. Pour auditer la [grammaire de retour A–B–A](../20261211_gram_funding_return_loop/REPORT.md), privilégier les valeurs réellement reçues, avec l'échéance et l'âge du signal.
+
+Rejouer `python audit.py cache/*.csv.gz` après téléchargement par le [script source](../20261211_world_bitmex_funding_receipt/ticker.py). Aucun prix, historique par cas ni réserve publié ou utilisé.
