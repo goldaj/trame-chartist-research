@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **434 grammaires distinctes**, **2 217 cycles et audits** (1159 horaires, 1058 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **434 grammaires distinctes**, **2 218 cycles et audits** (1159 horaires, 1059 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : PERTE DE SIÈGE SUR BUDGET CROISSANT](../results/experiments/20261211_s3r_d1_seat_loss/REPORT.md) : 77 clôtures, 53,978 % contre 54,521 % TWIN ; aucun gain.
 - [H+1 : PERTE DE SIÈGE SUR BUDGET CROISSANT](../results/experiments/20261211_s3r_exotic_seat_loss/REPORT.md) : 1 829 clôtures ; 55,703 %, sous CUT et sous son histogramme seul.
 - [J+1 : DEUX RÈGLES DE PRÉFÉRENCE](../results/experiments/20261211_s3r_d1_preference_rules_split/REPORT.md) : Quatre clôtures et seulement huit en TRAIN principal ; aucun ajustement.
 - [H+1 : DEUX RÈGLES DE PRÉFÉRENCE](../results/experiments/20261211_s3r_exotic_preference_rules_split/REPORT.md) : 200 clôtures ; 55,686 %, même score sans les classements spécifiques.
