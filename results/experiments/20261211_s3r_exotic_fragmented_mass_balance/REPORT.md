@@ -1,0 +1,5 @@
+# H1-1234 — Équilibre fragmenté
+
+Deux exécutions identiques et contrôle synthétique de 65 536 mots. La frontière se produit dans **35 502 des 43 800 origines** (81,05 %), sur le quatrième à huitième symbole. Le seuil TRAIN est largement satisfait (28 068 fenêtres). Une partition exacte existe, mais un seul trait ne permet jamais de la retrouver sur ces fermetures.
+
+**55,667 % contre 55,714 % CUT**, écart −0,047 point [−0,137 ; +0,042], 397 décisions changées. Le témoin histogramme seul fait 55,720 % ; le tri de la fenêtre passée 55,697 % ; la faisabilité seule 55,711 %. Le routage sur la fermeture ne donne pas non plus de gain (55,692 %). Le découpage est réellement différent, mais son contenu supplémentaire ne prédit pas mieux dans cette configuration. Pas de changement de référence ni d’accès à la réserve.
