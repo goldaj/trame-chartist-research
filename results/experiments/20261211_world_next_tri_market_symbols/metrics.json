@@ -1,0 +1,100 @@
+{
+  "joint_nonempty_train": 20,
+  "monitor_n": 207,
+  "paxg_pins": {
+    "2020-09": "3842a60d764cd8565e3dc5278da5dfbfe28814442a3c9955b900e6227368a088",
+    "2020-10": "e69e69f07d2998883e4362a81f84f12b134b477079708d7af153f994675b19e6",
+    "2020-11": "9636337d6724b437f6798c047ab49a9868acec8b5b77b50f1c12d888c1908604",
+    "2020-12": "ee35222e1c40953667e4b5d7300ddf930862b9a5133a6e1ee8825625c9795a5c",
+    "2021-01": "9d9462fc31d39c3c37bfee5f2ab75ebca2c8df8b5fb606de41907e6e1a9ed6c9",
+    "2021-02": "224ee3cc6e41918ed4dec3620f7b1ba6f09019f35fa5c35771493cffd5226aee",
+    "2021-03": "f43b03b27efa870787a602c199ddd96f0acf79b8d95a22dfcd279a4beb593068",
+    "2021-04": "edc247ee04c71a8fc882933f2e8fe893d1779ee13a4a942c4ffbde7df99fb74e",
+    "2021-05": "4936aac26f2eef65362ff6869572e45eb68da5f473538f489bc8e639cf1b9d28",
+    "2021-06": "89da355972c3e924c2b10d05fba974d526d2fdfcd3351f79847a64eb07ac5184",
+    "2021-07": "ddfb07d32e78b23550c0937dcdc3f10555ef8aec75645d24f593d49fe2e74489",
+    "2021-08": "6049f6e8020479b2f1937b60e6300ff60d0bb2f0faa9df32bf2fffb6d977b81e",
+    "2021-09": "5da61a93e0714e4a459a0cd5c638a974ecb0c611f90cca27245820bb5ff6731a",
+    "2021-10": "7fa3da87cf22e5d3d1d147a7a7707776c86a62d917cee054c9034f6d46495764",
+    "2021-11": "709e004a831d36f67a624b11b99a9e2b63de9c31bb6797fa93fbaf08e05e011f",
+    "2021-12": "ef793b66b2ec4b1571295d10842783db186714f3366b4d9b42595930bd288106"
+  },
+  "rare_condition_states": 17,
+  "scores": {
+    "frequency": {
+      "fields": {
+        "BTC": {
+          "bits": 1.2411750972766633,
+          "exact": 0.47342995169082125
+        },
+        "PAXG": {
+          "bits": 1.3484854987101413,
+          "exact": 0.45410628019323673
+        },
+        "SP500": {
+          "bits": 1.3786294977165474,
+          "exact": 0.5314009661835749
+        }
+      },
+      "joint_bits": 3.977342488684578,
+      "joint_exact": 0.1497584541062802
+    },
+    "markov": {
+      "fields": {
+        "BTC": {
+          "bits": 1.2573243787774557,
+          "exact": 0.46859903381642515
+        },
+        "PAXG": {
+          "bits": 1.3436165197671646,
+          "exact": 0.4782608695652174
+        },
+        "SP500": {
+          "bits": 1.3804311126243296,
+          "exact": 0.5410628019323671
+        }
+      },
+      "joint_bits": 4.156677123949298,
+      "joint_exact": 0.14492753623188406
+    },
+    "persistence": {
+      "fields": {
+        "BTC": {
+          "bits": 1.446730780264052,
+          "exact": 0.463768115942029
+        },
+        "PAXG": {
+          "bits": 1.6566718161368152,
+          "exact": 0.40096618357487923
+        },
+        "SP500": {
+          "bits": 1.6550205037234726,
+          "exact": 0.4106280193236715
+        }
+      },
+      "joint_bits": 4.736763835031116,
+      "joint_exact": 0.06763285024154589
+    },
+    "product": {
+      "fields": {
+        "BTC": {
+          "bits": 1.2191053826907472,
+          "exact": 0.47342995169082125
+        },
+        "PAXG": {
+          "bits": 1.344928017704569,
+          "exact": 0.45410628019323673
+        },
+        "SP500": {
+          "bits": 1.3839734789780431,
+          "exact": 0.5314009661835749
+        }
+      },
+      "joint_bits": 3.94800687937336,
+      "joint_exact": 0.14009661835748793
+    }
+  },
+  "symbols": 27,
+  "task": "next eligible market word, conditional on that interval existing, no calendar or BTC native-horizon score",
+  "train_n": 120
+}
