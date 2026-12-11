@@ -1,0 +1,3 @@
+# H1-1256 — Fraîcheur à cible fixe
+
+La cible CUT est le signe de o à o+1 h ; ne lire aucune minute de cet intervalle. Conserver la forme fine et grossière H1-1249, avec 3 h de M1 à quatre points de coupure : o−2 h, o−1 h, o−2 min (principal), o (témoin idéalisé sans latence). À chaque point, mêmes 180 minutes, trois types de lecture : aire d’événement, agrégats, signes bruts. N'utiliser que le support commun exact et comparer la forme à ses témoins au même âge ; conserver l'embargo de 20 h, trois historiques préfixés, même ridge. Le tampon de deux minutes n’est pas une garantie historique de diffusion. Deux replays 60 s chacun, réserve fermée, pas de nouveau canon ni de changement de cible.
