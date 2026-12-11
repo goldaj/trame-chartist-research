@@ -1,0 +1,5 @@
+# H1-1329 · L’initiative acheteuse horaire apporte un signal distinct, pas un gain
+
+Sur **26 192 mêmes heures** 2019–2021, CUT donne **55,940 %**. Le modèle sans initiative : **55,424 %** avec la clôture Binance arrêtée une heure avant l’origine et **55,388 %** avec deux heures. Avec initiative : **55,448 %** et **55,384 %** respectivement. Sur le bras récent, l’apport brut du déséquilibre est **+0,025 point**, IC95 % mensuel **[−0,086 ; +0,139]**. Delta primaire contre CUT **−0,492 point**, IC95 % **[−0,840 ; −0,157]** ; 2 565 décisions changent. Le Brier se dégrade également par rapport à CUT.
+
+**10 087** origines TRAIN passées, embargo, cible BTC/USD Bitstamp, information BTC/USDT Binance, 53 ZIP vérifiés, 56 lignes hors horloge non assimilées. L’heure de coupure a été contrôlée avec origine explicite et tampon 5 min, deux replays identiques et réserve fermée. Résultat apparié, ne modifie pas la référence complète 55,714 %. [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/h1_taker_flow_factorial_1329.py) · [Métriques](metrics.json).
