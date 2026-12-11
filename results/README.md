@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1133](experiments/20261211_s3r_d1_fragmented_mass_balance/REPORT.md) : Équilibre fragmenté J+1 : 53,664 % contre 54,521 % TWIN ; 1 492 fermetures, durée seule meilleure.
+
 - [H1-1234](experiments/20261211_s3r_exotic_fragmented_mass_balance/REPORT.md) : Équilibre fragmenté : 55,667 % contre 55,714 % CUT ; 35 502 fermetures, histogramme seul meilleur.
 
 - [D1-1132](experiments/20261211_s3r_d1_cubic_order_return/REPORT.md) : Retour cubique J+1 : 1 fermeture sur 1 826 jours ; 1 en TRAIN long, 3 en étendu. Aucun ajustement, TWIN inchangé.
