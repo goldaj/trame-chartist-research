@@ -1,0 +1,1 @@
+Vérifier la détection de contradiction par relaxations indépendantes et comparer la frontière gardée au premier retour de faisabilité récente aux pas 7 à 8. Quantifier l’effet de retirer la garde et la stabilité de l’âge. Aucun marché.
