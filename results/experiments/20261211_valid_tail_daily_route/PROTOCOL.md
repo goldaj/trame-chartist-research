@@ -1,0 +1,1 @@
+Rejouer les prévisions D1-1121 sans retoucher aucun bras ni seuil. Sur 1 826 jours, comparer la correction du token, histogramme et durée sur leur même masque avec TWIN, puis moyenne sur support entier. Compter corrections/dégradations, IC95 % apparié mensuel et retrait d’une année pour chacun des deux bras centraux. Deux exécutions, agrégats seulement.
