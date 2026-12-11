@@ -1,0 +1,5 @@
+# GRAM · Mesurer une reconstitution sans confondre deux prix
+
+Sur **46 656 mots**, **7 592** contiennent une taille qui se reconstitue au même prix après une chute d’au moins moitié, et **17 520** contiennent une censure par changement de prix. Autoriser les franchissements de prix change le nombre de clôtures dans **26 156** cas. À histogramme des couples prix/taille et nombre de changements de prix égaux, **676 classes sur 1 528** admettent différents nombres de reconstitutions. Exemple au même prix : `2,2,1,1,1,1` ne se reconstitue pas ; `2,1,2,1,1,1` se reconstitue une fois. Invariance de préfixe et de l’unité des tailles vérifiées.
+
+La grammaire n’identifie aucune annulation ou exécution. Sur des données réelles il faudra en plus une date d’expiration fixe et des cotations ordonnées par réception. Aucun signal BTC mesuré. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/gram_quote_refill_same_price.mjs) · [Métriques](metrics.json).
