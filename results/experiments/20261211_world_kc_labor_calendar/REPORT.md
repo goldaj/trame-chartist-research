@@ -1,0 +1,5 @@
+# WORLD · Calendrier LMCI : 89 éditions originales indexées
+
+L'[archive officielle de la Fed de Kansas City](https://www.kansascityfed.org/data-and-trends/lmci/lmci-archive/) donne **89 éditions** du **2014-08-28** au **2021-12-09** : cinq en 2014, puis douze par an de 2015 à 2021. Chaque entrée possède un lien Release et un lien Data vers le domaine officiel. Les deux dates sentinelles sont présentes et deux extractions du même instantané concordent.
+
+Le [calendrier](calendar.json) donne la disponibilité à la date d'édition, pas l'heure de diffusion ni le mois réellement décrit. Les fichiers d'une édition pourront rattraper des observations antérieures ; ne jamais leur donner leur date de référence comme heure de découverte. Pas de valeur reconstruite avant la première édition indexée. Prochain contrôle : charger les premières éditions d'une année et vérifier la succession du dernier mois disponible, les noms et empreintes des fichiers. [Code](../../../research/trame_parallel/world_kc_labor_calendar.py) ; aucun fit ni données de marché.
