@@ -1,0 +1,3 @@
+# KC Fed LMCI · le bulletin d’avril tranche le jour
+
+Le [bulletin officiel](https://www.kansascityfed.org/documents/4392/lmci_041315_.pdf) porte le **8 avril 2015**, comme le catalogue : « 041315 » dans la route n’est pas sa date d’édition. Niveau de mars −0,262 et momentum +0,92, cohérents avec le classeur. Le niveau de février est réimprimé à −0,330 contre la première valeur arrondie −0,325 du classeur de mars : l’écart de 0,005 ne se réduit pas à leur arrondi à trois décimales. L’heure de diffusion reste inconnue : délai conservateur jusqu’au 9 avril 05 h UTC (minuit central), non une heure de diffusion revendiquée. Deux extractions locales identiques. Aucun fit.
