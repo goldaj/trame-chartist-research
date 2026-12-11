@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1181](experiments/20261211_s3r_d1_nontransitive_block_samples/REPORT.md) : Cycle de distributions : 2 fermetures TRAIN long, pas d’ajustement ; TWIN 54,521 % inchangé.
+
 - [H1-1282](experiments/20261211_s3r_exotic_nontransitive_block_samples/REPORT.md) : Cycle de distributions : 55,715 % contre CUT 55,714 %, histogramme et durée au même score.
 
 - [D1-1180](experiments/20261211_s3r_d1_isotone_fusion_break/REPORT.md) : Fusion isotone : 17 fermetures TRAIN long, pas d’ajustement ; TWIN 54,521 % inchangé.
