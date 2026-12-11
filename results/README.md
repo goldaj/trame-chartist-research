@@ -192,6 +192,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [1001 TOURS CACHÉS](experiments/20261211_s3r_d1_exclusion_winding/REPORT.md) : 148 tours à frontières fixes ; 53,453 % contre 54,521 % TWIN.
 - [1000 RETROUVAILLES D’EXCLUSION](experiments/20261211_s3r_d1_exclusion_reunion/REPORT.md) : 1 066 clôtures ; 53,342 % contre 54,521 % TWIN.
 - [999 RANG ABSENT](experiments/20261211_s3r_d1_calibration_missing_rank/REPORT.md) : 254 clôtures inchangées ; 53,791 % contre 53,910 % pour la rotation seule.
 - [998 RENOMMAGE NON INVOLUTIF](experiments/20261211_s3r_d1_calibration_involution/REPORT.md) : 254 clôtures ; 53,910 % contre 54,521 % TWIN, pas de gain robuste sur la durée seule.
