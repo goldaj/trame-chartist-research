@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **488 grammaires distinctes**, **2 327 cycles et audits** (1214 horaires, 1113 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **488 grammaires distinctes**, **2 328 cycles et audits** (1214 horaires, 1114 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1114](../results/experiments/20261211_s3r_d1_robust_excursion_ambiguous_endpoint/REPORT.md) : [J+1 : EXCURSION UNIVERSELLE, FIN AMBIGUË](../results/experiments/20261211_s3r_d1_robust_excursion_ambiguous_endpoint/REPORT.md) : 53,631 % contre TWIN 54,521 % ; 203 fermetures. Aucun gain.
 - [H1-1214](../results/experiments/20261211_s3r_exotic_robust_excursion_ambiguous_endpoint/REPORT.md) : [H+1 : EXCURSION UNIVERSELLE, FIN AMBIGUË](../results/experiments/20261211_s3r_exotic_robust_excursion_ambiguous_endpoint/REPORT.md) : 55,685 % contre CUT 55,714 %, 5 273 fermetures. Aucun gain.
 - [J+1 : LEADER À PROMOTION GRADUELLE](../results/experiments/20261211_s3r_d1_precedence_list_disagreement/REPORT.md) : 53,258 % contre TWIN 54,521 % ; 1 071 clôtures. Aucun gain établi.
 - [H+1 : LEADER À PROMOTION GRADUELLE](../results/experiments/20261211_s3r_exotic_precedence_list_disagreement/REPORT.md) : 55,711 % contre CUT 55,714 % ; 26 806 clôtures. Aucun gain établi.
