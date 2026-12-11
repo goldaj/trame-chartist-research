@@ -1,0 +1,3 @@
+# GRAM · Nouveauté conjointe de trigrammes ordinaires
+
+Prix et volume signes binaires, une lettre contient les deux. Sur les six premières lettres, geler un dictionnaire de trigrammes conjoints et deux dictionnaires marginaux. Lire trois nouvelles lettres, chacune avec ses deux antécédents. Après un premier trigramme conjoint répertorié dans la nouvelle partie, fermer au premier trigramme conjoint inconnu dont les deux marges sont déjà représentées. Témoins : sans garde, nouveauté conjointe quelconque, suffixe inversé, et contexte avec deuxième canal circulairement retardé pour le dictionnaire conjoint seulement, marges inchangées. Énumérer tous les mots de neuf lettres. Aucun fit marché.
