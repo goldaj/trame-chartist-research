@@ -1,0 +1,3 @@
+# D1-1203 · Densités conditionnelles sur fenêtre horaire fixe
+
+Porter la comparaison 1/4 gaussiennes diagonales de H1-1303 au token horaire de D1-1202. Garder les 72 rendements horaires comptés en arrière depuis la vraie clôture UTC t−2 jours, sans construire de bougies à partir d'heures ouvertes. Même TRAIN court/long, embargo 20 jours, même TWIN et seuil au prior sur 1 826 jours. Comparer correction linéaire et marginales durée/échelle lente. Paramètres gaussiens : régularisation 0,05, tolérance 0,001, un démarrage et 52 itérations maximum, graine 38716 ; moyennes, écarts-types et classes exclusivement TRAIN. Primaire : 4 composantes TRAIN long, non sélectionné sur le résultat. Précontrôle réel, deux replays privés, réserve fermée.
