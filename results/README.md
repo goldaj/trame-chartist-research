@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1228](experiments/20261211_s3r_exotic_transport_between_nonmixture/REPORT.md) : Intermédiaire de transport : 55,694 % contre CUT 55,714 %, 13 228 fermetures. Pas de gain.
+
 - [D1-1126](experiments/20261211_s3r_d1_queue_concentration_return/REPORT.md) : Retour de concentration : 54,198 % contre TWIN 54,521 %, 105 fermetures. Histogramme local 54,860 % brut.
 
 - [H1-1227](experiments/20261211_s3r_exotic_prequential_gain_conflict/REPORT.md) : Gain de code et conflit de signe : 55,706 % contre CUT 55,714 %, 10 655 fermetures. Pas de gain.
