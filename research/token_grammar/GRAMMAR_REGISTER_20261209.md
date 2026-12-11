@@ -1,4 +1,4 @@
-# Registre · 433 grammaires distinctes vérifiées au sens retenu
+# Registre · 434 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -553,3 +553,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - H1-1156 [CHEMIN OPTIMAL CONTRE MASSE](../../results/experiments/20261211_s3r_exotic_path_mass_split/REPORT.md) : première opposition stricte entre état final du chemin le mieux pondéré et état privilégié par la somme des chemins, filtre causal à deux états.
 - H1-1157 [TEMPO RÉADMIS APRÈS CONFIRMATION](../../results/experiments/20261211_s3r_exotic_rhythm_confirmation_fork/REPORT.md) : première divergence de tempos de même coût et même masse après confirmation unanime du bit, avec l’admission d’une grille supplémentaire.
 - H1-1158 [DEUX RÈGLES DE PRÉFÉRENCE](../../results/experiments/20261211_s3r_exotic_preference_rules_split/REPORT.md) : première divergence du gagnant unique par classement 2–1–0 et par maximisation des accords par paires, après accord commun unique.
+- H1-1159 [PERTE DE SIÈGE SUR BUDGET CROISSANT](../../results/experiments/20261211_s3r_exotic_seat_loss/REPORT.md) : première perte d’une phase lors d’allocation de quatre vers cinq sièges par plus forts restes ; grammaire distincte, non variantes de champs.
