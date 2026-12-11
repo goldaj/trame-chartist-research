@@ -1,0 +1,5 @@
+# H1-1250 — Même donnée M1, trois partitions
+
+Sur les **43 800 origines** à couverture identique, la règle centrale détecte 14 299 oppositions, l’unanimité des trois découpages **3 091** (7,06 % des origines, **21,62 %** des fermetures centrales). La majorité en admet 11 369 et l’union 24 887. Le candidat à trois voix donne **55,656 %**, contre **55,714 % CUT**, Δ −0,058 point, IC mensuel apparié [−0,167 ; +0,047]. Durée seule : 55,651 %, toujours dernière échéance au même support 55,651 %, témoin grossier long 55,672 %. La robustesse géométrique ne donne pas un meilleur score, et le découpage reste très sensible aux bornes.
+
+Bougies minute épinglées, coupure t−3 h, volumes et extrémités communs. Les partitions ±15 minutes n’utilisent aucune donnée au-delà de l’échéance évaluée. La [correction pré-fit](PRECHECK_CORRECTION.md) confirme que la fixture initiale omettait un morceau dans une phase, sans effet sur la logique qui a été rejouée. Deux exécutions identiques, réserve fermée. Variante du canon H1-1249. [Protocole](PROTOCOL.md) · [Métriques](METRICS.json).
