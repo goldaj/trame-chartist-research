@@ -1,0 +1,7 @@
+# GRAM · Deux temps : stabilité de l’ordre des paires
+
+Chaque paire de lettres (temps fort et temps faible) alimente une matrice de transitions antisymétrique, gelée dans le code. Les transitions 0→1→2→3 valent +1 ; 3→0 et 2→0/3→1 valent +2, inverses opposés, diagonale nulle. Évaluer à 6 puis 8 lettres. Fermer au premier préfixe dont les deux temps ont exactement le même histogramme, où le solde d’ordre est non nul et dont le signe survit au retrait de **n'importe quelle paire**. Le retrait teste la stabilité du signe, il ne recalcule pas l’égalité des marges. La règle ne se réduit pas aux effectifs ni à une somme des rangs.
+
+Sur 65 536 mots synthétiques, fermeture de **768** (384 à 6 lettres, 384 à 8), contre **1 440** sans test de retrait. Sur (0,2,2,1,1,0), contributions −2, −1, −1, solde −4 et retraits −2, −3, −3 ; sur (0,3,3,1,1,0), contributions −2, +2, −1 et un retrait renverse le solde. Un suffixe futur ne change pas la première clôture. Un premier poids obtenu par simple différence d’amplitude, testé à blanc, donnait exactement 1 392 fermetures avec ou sans garde ; il ne constitue pas un contrôle indépendant.
+
+Pilote à préspécifier : durée, histogrammes à phase fixée, même solde sans retrait, matrice gradient `f(j)-f(i)` (annulation sur marges égales), permutation intra-phase, rotation d’une lettre, garde d’occurrences TRAIN. Les résultats synthétiques ne sont pas un score directionnel, aucun accès BTC ni compteur. [Fixture](../../../research/trame_parallel/gram_phase_paired_jackknife.py).
