@@ -1,0 +1,5 @@
+# WORLD — Adjudications de notes nominales 2015–16
+
+Deux relectures identiques de l’[API officielle Fiscal Data](https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/), sans résultat marché. **91 adjudications** distinctes : 43 à deux ans, 24 à sept ans, 24 à dix ans (maturité initiale). Les 16 réouvertures à deux ans et les 16 à dix ans ont chacune une maturité effective différente du libellé initial ; aucune au sept ans sur ce lot. Les 91 lignes ont une référence XML. Le ratio 2,72 du 10 ans du 13 mai 2015 est confirmé par le [communiqué d’origine](https://www.treasurydirect.gov/instit/annceresult/press/preanre/2015/R_20150513_1.pdf).
+
+C’est une extension de provenance d’AUCTIONLADDER, pas 91 premières publications validées. Le nom XML et l’heure de clôture ne prouvent pas la disponibilité du résultat. Commencer par vérifier quelques XML d’époque, puis conserver un délai de disponibilité conservateur. Ne pas traiter les maturités rapprochées comme simultanées, ni confondre réouvertures et nouvelles émissions. Réserve fermée.
