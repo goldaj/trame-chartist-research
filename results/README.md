@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : DISPERSION DES FILES](experiments/20261211_s3r_d1_queue_dispersion/REPORT.md) : 224 motifs ; 54,249 %, sous TWIN et le témoin durée à 54,647 % brut.
+
 - [H+1 : DISPERSION DES FILES](experiments/20261211_s3r_exotic_queue_dispersion/REPORT.md) : 6 099 motifs ; 55,704 %, mieux que l’ablation mais sous CUT et le retour simple.
 
 - [J+1 : BANDE DE VISIBILITÉ](experiments/20261211_s3r_d1_visible_band/REPORT.md) : 392 clôtures, 164 fenêtres disjointes ; 53,928 %, sous TWIN.
