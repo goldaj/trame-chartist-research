@@ -1,0 +1,3 @@
+# VALID · Séparer contrôle du type, interdiction de répétition et simple profondeur
+
+Garder la présence des deux types dans la pile et croiser deux décisions : contrôle du type à la fermeture, réinitialisation en cas de deuxième ouverture du même type. Rejouer aussi le témoin non typé original, qui exige seulement la profondeur. Compter fermetures communes, exclusives et premières frontières différentes sur tous les mots de longueur huit. Aucun ajustement ni marché.
