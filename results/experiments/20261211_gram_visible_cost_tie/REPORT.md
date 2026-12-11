@@ -1,0 +1,3 @@
+# GRAM — Sensibilité aux égalités de coût de visibilité
+
+Deux relectures identiques. Les 1 062 cas à plusieurs chemins optimaux (longueurs 4 à 8) redeviennent à chemin unique si on applique **+0,01 ou −0,01** aux sauts de plus de deux crans, sans changer aucune arête. La présence d’au moins un passage obligé reste le plus souvent stable : elle change seulement pour deux mots de longueur quatre avec +0,01. Sur `2012`, le coût 2 est atteint par deux chemins ; −0,01 choisit le saut direct, +0,01 impose le passage par l’indice 2. C’est le terme “nombre de chemins” qui est le plus fragile, pas tout le découpage. Les comparaisons entre canaux à coût exact peuvent néanmoins changer ; cela demande un test à frontière appariée distinct. Pas de BTC ni d’ajustement.
