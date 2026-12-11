@@ -1,0 +1,3 @@
+# WORLD · Masques de fraîcheur du token macro commun
+
+Sur les mêmes fenêtres BTC/S&P/PAXG, combiner emplois et chômage BLS, dernier CPI déclaré, paire de M2 réel du même mois après deux portes. Suivre une date et un âge par champ. Rapport par masque causal (acceptable jusqu'à 35 jours) et impulsions dans les 24 heures ; compter combinaisons d’éditions uniques. CPI et M2 réel partagent la source inflation, pas deux confirmations indépendantes. Pas de score ni fit.
