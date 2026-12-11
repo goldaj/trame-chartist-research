@@ -1,0 +1,3 @@
+# GRAM · Réparation par un second passage en pile
+
+Fermeture sur 34349 mots (deux passages trient, mais pas un). L'échec du premier passage seul donne une frontière différente sur 27508 mots ; le renversement modifie 46830. Parmi les fermetures, 34349 laissent une seule inversion après le premier passage. Premier contraste à histogramme identique : [{"w":"21000000","n":0,"f":0,"g":0,"gap":0,"all":0},{"w":"12000000","n":3,"f":3,"g":0,"gap":0,"all":1}]. Le mécanisme est proposé au backtest contre échec premier passage, durée à mêmes frontières et ordre inverse ; aucun score BTC ici, pas encore compté. Deux relectures synthétiques exactes. [Code](check.js) · [Protocole](PROTOCOL.md) · [Mesures](metrics.json).
