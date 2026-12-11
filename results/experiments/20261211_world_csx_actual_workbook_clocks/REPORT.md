@@ -1,0 +1,7 @@
+# WORLD — Les vrais classeurs CSX confirment trois horloges
+
+Les trois fichiers déposés sur le STB ([24/01/2018](https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2018-01-24.xlsx), [25/12/2019](https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2019-12-25.xlsx), [01/01/2020](https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2020-01-01.xlsx)) donnent des fins de période **48 h différentes** entre l’onglet service/chargements et l’onglet commandes de céréales (vendredi vs dimanche chez CSX), à l’intérieur du même fichier. Les deux classeurs des fériés ont une date interne de dernière modification le mardi **avant** leur nom nominal du mercredi ; ni celle-ci ni la date limite réglementaire de jeudi ne prouve l’instant de publication. Les classeurs et leurs empreintes sont identifiés, mais aucune disponibilité horaire n’est déduite.
+
+Deux autres masques sont nécessaires : les chargements utilisent explicitement **0 pour un champ non renseigné**, et « automobile » dans les vitesses est N/A parce qu’il est inclus dans la catégorie mixte. Selon la [méthode CSX fournie au STB](https://www.stb.gov/wp-content/uploads/CSX_Methodology.pdf), une vitesse par type est en outre omise sous quatre trains de ce type. Une case absente ne dit donc pas « activité nulle » ; elle peut venir d'un seuil de reporting ou d'un regroupement de catégories. Rien d’inféré sur la direction BTC.
+
+[Métadonnées et empreintes des trois classeurs](METRICS.json) · [Audit du délai réglementaire](../20261211_world_stb_rail_service_deadline/REPORT.md).
