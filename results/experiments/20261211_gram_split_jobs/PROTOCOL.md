@@ -1,0 +1,3 @@
+# GRAM · Capacité divisible et capacité contiguë
+
+Cinq positions, huit types de tâches : fenêtres et exigences explicites dans l’alphabet. Après chaque préfixe, comparer les occupations permises par tâches fractionnables aux occupations permises si leurs cases doivent être contiguës, une occupation par case. Première coupe si seul l’arrangement fractionné subsiste ; une impossibilité des deux ne peut pas être réparée par une lettre supplémentaire. Tester 8⁵ mots, mutation du suffixe et témoin de coupe où chaque paire reste réalisable en contigu. Deux replays sans marché. Commande : `node research/trame_parallel/gram_split_jobs.js`.
