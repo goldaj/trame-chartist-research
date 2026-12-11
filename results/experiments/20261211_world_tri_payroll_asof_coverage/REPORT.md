@@ -1,0 +1,5 @@
+# WORLD · Emploi américain : 15 éditions dans le token tri-actifs
+
+Le rapprochement de **328 fenêtres BTC/S&P/PAXG** avec le dernier communiqué d’emploi dont l'embargo est vérifié donne **15 éditions distinctes**, dont **14** sont effectivement lancées dans une fenêtre appariée. Le délai placebo de 24 h change le bloc de valeurs dans **13/328 fenêtres (3,96 %)**. En **36 fenêtres (10,98 %)**, le dernier communiqué admissible a plus de 35 jours.
+
+Le signe des créations salariées et le taux de chômage ménages sont conservés comme champs distincts. Aucune révision rebouchée ni extrapolation de valeur avant publication, aucune donnée future. L’expérience mesure la couverture, pas l’effet sur le BTC. Deux sorties identiques via `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/trame_parallel/world_tri_payroll_asof_coverage.py SP500_EPINGLE`. [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
