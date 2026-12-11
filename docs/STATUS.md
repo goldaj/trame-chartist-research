@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **496 grammaires distinctes**, **2 353 cycles et audits** (1227 horaires, 1126 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **497 grammaires distinctes**, **2 354 cycles et audits** (1228 horaires, 1126 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1228](../results/experiments/20261211_s3r_exotic_transport_between_nonmixture/REPORT.md) : Intermédiaire de transport : 55,694 % contre CUT 55,714 %, 13 228 fermetures. Pas de gain.
 - [D1-1126](../results/experiments/20261211_s3r_d1_queue_concentration_return/REPORT.md) : Retour de concentration : 54,198 % contre TWIN 54,521 %, 105 fermetures. Histogramme local 54,860 % brut.
 - [H1-1227](../results/experiments/20261211_s3r_exotic_prequential_gain_conflict/REPORT.md) : Gain de code et conflit de signe : 55,706 % contre CUT 55,714 %, 10 655 fermetures. Pas de gain.
 - [D1-1125](../results/experiments/20261211_s3r_d1_isotonic_boundary_disagreement/REPORT.md) : Frontières isotones : 56 fermetures, 29 cas TRAIN (minimum 40). TWIN inchangé 54,521 % ; pas d’ajustement principal.
