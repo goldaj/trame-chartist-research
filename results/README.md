@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1138](experiments/20261211_s3r_d1_braided_coarse_majorization/REPORT.md) : Majorisation tressée J+1 : 53,673 % contre TWIN 54,521 %, 86 fermetures ; routage exploratoire 54,614 %.
+
 - [H1-1239](experiments/20261211_s3r_exotic_braided_coarse_majorization/REPORT.md) : Majorisation tressée : 55,706 % contre CUT 55,714 %, 2 005 fermetures ; pas de gain établi.
 
 - [D1-1137](experiments/20261211_s3r_d1_longest_chain_anchor_loss/REPORT.md) : Perte d’ancre des chaînes J+1 : 54,114 % contre TWIN 54,521 %, 1 149 fermetures ; aucune amélioration.
