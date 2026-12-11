@@ -3,7 +3,8 @@
 ## 10 décembre : reprise H+1 et J+1
 
 - **Rectification d’horloge D1** : les scores initiaux de D1-1191, 1194, 1195, 1198 et 1199 sont remplacés par [le rejeu des vraies clôtures UTC](../results/experiments/20261211_valid_d1_close_clock_replay/REPORT.md). Les références et les calculs horaires ne changent pas.
-- **559 grammaires distinctes**, **2 505 cycles et audits** (1303 horaires, 1202 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **559 grammaires distinctes**, **2 506 cycles et audits** (1303 horaires, 1203 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1203](../results/experiments/20261211_s3r_d1_h1_conditional_density/REPORT.md) : Mélange génératif : 50,097 % à quatre composantes ; 52,937 % à une, contre TWIN 54,521 %.
 - [D1-1202](../results/experiments/20261211_s3r_d1_h1_extra_trees_capacity/REPORT.md) : Forêt sur token fixe : 52,054 % avec 192 arbres TRAIN long, sous TWIN 54,521 %.
 - [H1-1303](../results/experiments/20261211_s3r_exotic_m1_conditional_density/REPORT.md) : Densités conditionnelles sur tokens minute : 55,244 % avec quatre composantes ; 55,335 % avec une, sous CUT.
 - [D1-1201](../results/experiments/20261211_s3r_d1_marginal_alternation_joint_stall/REPORT.md) : Alternance conjointe bloquée : 53,190 % contre TWIN 54,521 %, routage 54,317 %.
