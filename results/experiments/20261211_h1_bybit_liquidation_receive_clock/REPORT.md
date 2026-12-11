@@ -1,0 +1,7 @@
+# H+1 · Les lignes de liquidation Bybit ne sont pas un flux d’événements frais
+
+Sur les deux [archives Bybit Tardis](https://docs.tardis.dev/historical-data-details/bybit), **10 493 lignes BTCUSD inverse**. **6 448** lignes répètent un identifiant à l’intérieur de leur journée (61,45 %), **8 590** partagent le timestamp de réception de la ligne précédente (81,86 %). Le p99 réception−timestamp déclaré atteint **19 h 16** en mai et **17 h 08** en septembre. Aucune réception ne recule ; cela ne suffit pas à faire de chaque ligne une nouvelle liquidation. Le canal, le sens et l’horodatage sont ceux décrits par le [schéma Tardis](https://docs.tardis.dev/downloadable-csv-files/data-types), pas une preuve d’exhaustivité ni de première annonce par identifiant.
+
+Le bras frais contient **19/40 fenêtres non vides** et le bras retardé **26/40**, avant dédoublonnage. On ne traite pas les autres fenêtres comme un zéro certain. Avant tout score, examiner les premières réceptions hors bord de fichier, le recouvrement par identifiant, la distribution de délai du premier message et le flux de présence. Ne pas apprendre sur le gonflement des répétitions ni sur une heure où l'événement aurait eu lieu mais n'était pas reçu. Les contrats linéaires sont exclus. Empreintes et code reproductible, aucun score ni lecture de cible.
+
+[Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/h1_bybit_liquidation_receive_clock.py) · [Métriques](metrics.json).
