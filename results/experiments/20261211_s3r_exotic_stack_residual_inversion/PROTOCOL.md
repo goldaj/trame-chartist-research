@@ -1,0 +1,5 @@
+# H1-1202 · Inversion résiduelle en pile
+
+Unique implémentation du tri en deux passes qualifié par GRAM et VALID : la fermeture survient au premier préfixe produisant exactement une inversion après dépilement. Le token note sa position et la distance des deux classes. Les classes 0/1 désignent les lettres non positives, 2/3 les positives. Témoins : premier préfixe avec au moins une inversion, même frontière et durée seule, histogramme, ordre inverse, volume et fenêtre décalée. Variante exigeant que l'inversion traverse les deux familles de signe ; première telle fermeture, durée seule, identique au bras sign_cut par construction, ne pas les compter séparément. 24 amplitudes passées puis huit clôtures, fenêtre t−3 h.
+
+43 800 origines BTC/USD Bitstamp, même cible H+1 et CUT, TRAIN 2013–16 et fenêtres alternatives 2015–16/2012–16, embargo 20 h. Correcteur Ridge gelé, Brier et précision équilibrée commune, deux replays CPU identiques, bootstrap mensuel. Aucun prix ou pronostic individuel publié, réserve 2022–26 fermée.
