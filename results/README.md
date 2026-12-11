@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1256](experiments/20261211_s3r_exotic_origin_clock_staircase/REPORT.md) : Fraîcheur M1 : 55,738 % à o−2 min contre CUT 55,714 % ; agrégats au même âge 55,744 %, aucun gain établi.
+
 - [D1-1154](experiments/20261211_s3r_d1_async_covariance_indefinite/REPORT.md) : Concordances asynchrones J+1 : 54,224 % contre TWIN 54,521 %, 858 événements masqués, aucun en synchronie.
 
 - [H1-1255](experiments/20261211_s3r_exotic_async_covariance_indefinite/REPORT.md) : Concordances asynchrones : 55,708 % contre CUT 55,714 %, 19 923 clôtures sous masque artificiel ; 0 en synchronie.
