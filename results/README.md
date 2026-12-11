@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1188](experiments/20261211_s3r_d1_ternary_median_consensus/REPORT.md) : Consensus ternaire : 54,063 % contre TWIN 54,521 %, durée seule devant le token sur même routage.
+
 - [H1-1289](experiments/20261211_s3r_exotic_ternary_median_consensus/REPORT.md) : Consensus ternaire : 55,645 % contre CUT 55,714 % ; masque et médiane ne compensent pas.
 
 - [D1-1187](experiments/20261211_s3r_d1_sort_phase_flip/REPORT.md) : Inversion de phase de tri : 53,766 % contre TWIN 54,521 %, parité 53,826 %.
