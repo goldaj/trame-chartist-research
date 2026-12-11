@@ -1,0 +1,3 @@
+# KC Fed LMCI · Horloge conservatrice 2014–15
+
+Dix-sept éditions épinglées au commit `fc11355b4e1c5e33daf6234943d9e9a4ae5d812b`. Autoriser la première valeur au plus tôt à minuit le lendemain de chaque édition, heure America/Chicago. Expiration 45 jours ; aucune valeur avant la première parution. Simuler une grille UTC horaire et ses minuits du 1er juillet 2014 au 31 décembre 2015 ; comparer au témoin volontairement incorrect qui avance les chiffres à la fin de leur mois observé. Compter dates et éditions, distinguer la couverture des observations indépendantes. Deux replays ; aucun marché, aucun ajustement. Commande : `node research/trame_parallel/world_kc_labor_asof_2014_2015.js`.
