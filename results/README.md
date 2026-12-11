@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1241](experiments/20261211_s3r_exotic_local_global_subtraction/REPORT.md) : Jeu de retraits à trois tas : 55,703 % contre CUT 55,714 %, 20 910 fermetures. Parité et durée plus hautes.
+
 - [D1-1139](experiments/20261211_s3r_d1_binary_recurrence_order_jump/REPORT.md) : Saut d’ordre de récurrence J+1 : 53,580 % contre TWIN 54,521 %, 216 fermetures. Pas de gain.
 
 - [H1-1240](experiments/20261211_s3r_exotic_binary_recurrence_order_jump/REPORT.md) : Saut d’ordre minimal de récurrence : 55,693 % contre CUT 55,714 %, 5 353 fermetures, sans gain.
