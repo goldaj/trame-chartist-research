@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : TEMPO RÉADMIS APRÈS CONFIRMATION](experiments/20261211_s3r_exotic_rhythm_confirmation_fork/REPORT.md) : 4 397 clôtures ; 55,652 %, sous CUT et sous le masquage.
+
 - [J+1 : CHEMIN OPTIMAL CONTRE MASSE](experiments/20261211_s3r_d1_path_mass_split/REPORT.md) : 948 clôtures ; 52,970 %, aucune amélioration avec le routeur.
 
 - [H+1 : CHEMIN OPTIMAL CONTRE MASSE](experiments/20261211_s3r_exotic_path_mass_split/REPORT.md) : 25 606 clôtures ; 55,663 %, même score sans la lecture du meilleur chemin.
