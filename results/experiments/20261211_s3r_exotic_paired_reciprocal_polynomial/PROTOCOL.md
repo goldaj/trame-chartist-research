@@ -1,0 +1,3 @@
+# H1-1199 · Divisibilités polynomiales réciproques
+
+Sur douze signes binaires, les restes modulo x³+x+1 et x³+x²+1 sont suivis en temps causal. Fermer au premier mot non nul qui satisfait les deux tests après avoir satisfait un seul. Token : durée, délai depuis le désaccord, premier filtre satisfait, poids de Hamming. Témoins histogramme, durée, chacun des deux tests seul, conjoint sans garde, inversion, volume et mèche retardée. Fixture exhaustive 2^12, CUT 43 800 origines, trois TRAIN, t−3 h, embargo 20 h. Rejouer deux fois ; ne pas ouvrir la réserve. Ce mécanisme de codage ne met aucune hypothèse de périodicité ou de cryptographie sur le marché.
