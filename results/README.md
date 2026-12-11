@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : CONFLIT GLOBAL DES PHASES](experiments/20261211_s3r_exotic_circular_phase_helly_gap/REPORT.md) : 55,610 % contre CUT 55,714 % ; 22 460 clôtures et témoin des triplets 55,625 %.
+
 - [J+1 : JEU GAGNANT À CAPACITÉ PAIRE](experiments/20261211_s3r_d1_domino_game_parity_gap/REPORT.md) : 53,529 % contre 54,521 % TWIN ; 187 clôtures. Le jeu ne dépasse pas un témoin simple.
 
 - [H+1 : JEU GAGNANT À CAPACITÉ PAIRE](experiments/20261211_s3r_exotic_domino_game_parity_gap/REPORT.md) : 55,704 % contre CUT 55,714 % ; 4 234 clôtures. Le témoin à bande de quatre donne 55,723 %.
