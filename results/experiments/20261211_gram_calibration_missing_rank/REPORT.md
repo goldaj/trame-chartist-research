@@ -1,0 +1,3 @@
+# GRAM · Le rang qui n'a pas encore parlé
+
+Sur les **88 572 fermetures** des 531 441 paires ternaires, exactement deux rangs sources se sont manifestés avant que la rotation soit identifiée. Chaque rang manque dans 29 524 cas sur le corpus symétrique. Le témoin en métriques garde les histogrammes, nombres de transitions, sens de rotation et durée, mais change le rang source absent. Le contenu n'est donc pas reconstructible à partir de ces seuls témoins de fenêtre complète. Le pilotage BTC conserve toutes les frontières, seule l'étiquette change. [Code et témoins](../../../research/trame_parallel/gram_calibration_missing_rank.js) ; deux passes concordantes.
