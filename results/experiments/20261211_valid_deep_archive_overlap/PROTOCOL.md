@@ -1,0 +1,3 @@
+# VALID · Éviter de confondre couverture isolée et support commun
+
+À partir des seuls agrégats WORLD, calculer les bornes sharp d’intersection fraîche×retardée avec et sans zéros ambigus, sur le même univers de 7 786 origines. Puis déduire une borne sur le nombre de fenêtres communes dont la prise en charge dépend de cette convention. Comptes uniquement, sans timestamps ou prix par cas. Vérifier la formule pour toutes les paires de sous-ensembles d’un univers de 6, où la borne doit être atteignable pour toutes les tailles. Distinguer potentiel d'entraînement ancien, comparabilité avec Tardis, et aucune preuve de disponibilité causale ni de gain. Pas de score.
