@@ -1,0 +1,5 @@
+# D1-1228 · Le contrôle avant 2017 protège TWIN
+
+En **2016** sur **346 jours** : la politique pondérée propose **61** inversions vers la hausse (37 réparations, 24 dégradations) et **43** vers la baisse (20/23). Les gains équilibrés respectifs sont **+1,337** et **+0,874 point**, mais les bornes inférieures à 95 % restent **−1,474** et **−1,018 point**. Aucun sens franchit la règle fixée. Sans négocier le seuil a posteriori, le modèle conserve TWIN strictement, **54,521 %** sur 1 826 jours ; sans ce verrou le correcteur aurait donné **53,046 %**, 293 changements. Le verrou protège, ne crée aucun signal.
+
+**1 068 dates d’apprentissage** antérieures à la validation, reconstruction exacte de TWIN, réserve fermée et deux relectures identiques. Prochain candidat : une variable distincte et une évaluation indépendante de la règle de correction, plutôt qu’une autre valeur de seuil. [Protocole](PROTOCOL.md) · [Métriques](metrics.json) · [Code](../../../research/token_grammar/d1_balanced_repair_gate_1228.py).
