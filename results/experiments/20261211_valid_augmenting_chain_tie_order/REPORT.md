@@ -1,0 +1,5 @@
+# H1-1231 : la double réaffectation dépend du départage
+
+Sur **49 152** préfixes et **29 596** gains d’appariement, le départage lexicographique publié ferme **120** fois. Inverser le départage ferme **112** fois, sans recouvrement. Autoriser n’importe quel optimum initial produit 384 fermetures possibles ; en exiger deux réaffectations pour **tout optimum initial** n’en produit **aucune**.
+
+Exemple demandes `(3,2,0)`, réponses `(2,1,0)` : les trois optima avant la dernière réponse exigent respectivement deux, une et zéro réaffectation. Le signal de H1-1231 mesure une dette due à la politique d’attribution, pas une contrainte intrinsèque de l’appariement. Une vraie contrainte mériterait un graphe ou une politique causale différente, pas un départage choisi après le test. Aucune mesure BTC supplémentaire, aucune modification du score publié.
