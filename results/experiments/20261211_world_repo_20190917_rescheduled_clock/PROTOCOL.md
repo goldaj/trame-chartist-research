@@ -1,0 +1,1 @@
+Reconstruire l’horloge de l’opération repo du 17 septembre 2019 sans assimiler cap, soumissions, octroi et disponibilité du résultat. Privilégier le communiqué d’époque pour les fenêtres ; une note ultérieure ne sert qu’à corroborer et n’entre pas à l’origine du modèle. Aucun fit.
