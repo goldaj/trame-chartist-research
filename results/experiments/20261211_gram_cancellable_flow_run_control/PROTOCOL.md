@@ -1,0 +1,3 @@
+# GRAM · Contrôle par suites de répétitions, sans ajustement
+
+Énumérer 3^8 mots ternaires. Règle de confirmation annulable du rapport précédent, sortie mesurée en nombres de clôtures positives/négatives (les colonnes utilisées par H1-1333). Témoin A : multiensemble des runs signés avec longueurs. Témoin B : A plus neuf comptes de transitions dirigées adjacentes. Témoin C : confirmer chaque paire au sein du même run, sans dette du signe précédent. Dénombrer classes que la sortie sépare, désaccords avec C, et fournir un exemple minimal parmi les mots de longueur 8. Vérifier inversion des signes et deux parcours de sens opposé. Aucun score BTC ; ne pas proposer un fit supplémentaire sur le même support si l’effet n’est qu’une autre mesure de runs.
