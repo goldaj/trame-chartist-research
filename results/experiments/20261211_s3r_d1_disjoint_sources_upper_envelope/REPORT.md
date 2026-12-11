@@ -1,0 +1,5 @@
+# D1-1240 · Même réunies, les deux pistes restent sous 60 % dans le meilleur cas
+
+Les fenêtres CFE de D1-1237 et les dates Bitstamp/Bitfinex de D1-1236 sont disjointes. En corrigeant **parfaitement** les 72 erreurs de TWIN couvertes par les avis et les 25 erreurs corrigées par au moins une des deux places, le plafond est **59,725–59,784 %** sur **1 826** jours. La fourchette vient uniquement de la permutation des effectifs de classes que les agrégats ne permettent pas de lever. Il manquerait **quatre à cinq corrections parfaites** dans la classe la plus rare, *après* l’hypothèse irréaliste d’obtenir les 97 bonnes corrections sans erreur nouvelle.
+
+Ce calcul n’entraîne aucun modèle. Le calendrier n’apporte pas le signe de ces erreurs. Le résultat motive la recherche d’un troisième signal différent, pas la promotion d’un sélecteur entre les sources existantes. [Horloge CFE](../20261211_s3r_d1_cfe_notice_calendar_ceiling/REPORT.md) · [Deux places](../20261211_s3r_d1_venue_oracle_pair_replay/REPORT.md) · [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/d1_disjoint_sources_upper_envelope_1240.mjs) · [Métriques](metrics.json).
