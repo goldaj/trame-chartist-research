@@ -1,0 +1,5 @@
+# VALID · facteur d’extrémités du désaccord des codeurs
+
+Soit f le nombre d’occurrences de la première paire et l celui de la dernière dans le préfixe. Si R = probabilité ordre 2 / probabilité ordre 1, **R(direct)/R(inverse) = f(l+1)/[l(f+1)]**. Les numérateurs ordre 2 des triplets sont invariants par renversement. Dans les dénominateurs ordre 2, la lecture directe exclut le dernier contexte et l’inverse exclut le premier. Pour l’ordre 1, c’est le numérateur qui perd respectivement la première ou la dernière paire ; les dénominateurs utilisent les mêmes positions intérieures.
+
+Conséquence : f=l interdit un conflit. S’il y a un strict conflit, le sens du code gagnant est entièrement donné par le signe de f−l. Mais les comptes d’extrémités ne disent pas, à eux seuls, si les deux rapports encadrent 1. Vérifié exactement sur **8 192 préfixes** : 5 076 à f=l, 216 en conflit strict et 168 premières clôtures après accord. Aucun nouvel ajustement, aucune performance ni grammaire supplémentaire. Deux rejeux identiques : `node research/trame_parallel/valid_codec_endpoint_factor.js`.
