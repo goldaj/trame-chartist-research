@@ -1,0 +1,3 @@
+# GRAM · Quand le retrait de l’ancre révèle-t-il l’avant-dernier point ?
+
+Contre le parseur par piles D1-1220, comparer une condition à produit vectoriel sur la droite du dernier segment : le vrai suffixe doit être strictement du bon côté, et le premier point doit être sur cette droite ou du mauvais côté avant retrait. Vérifier exhaustivement sur chacun des chemins de 8 incréments parmi -1, 0, +1, pour chaque préfixe à au moins quatre incréments. Contrôles : cas d’égalité collinéaire, inversion, et aucune double révélation au même préfixe. Si équivalence, le poser en principe pour optimiser un éventuel port, pas comme nouvelle grammaire. Aucun marché.
