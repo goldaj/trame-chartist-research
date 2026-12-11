@@ -1,0 +1,3 @@
+# H1-1141 — Désaccord de rang entre trois voix
+
+[Fixture](../20261211_gram_binary_score_rank/REPORT.md) avant marché. Signes du corps en trois voix par blocs ou distribution à tour de rôle ; premier préfixe 12 ou 15 où il existe un désaccord de rang GF(2) et trois lignes distinctes non nulles des deux côtés. Champs durée, sens du désaccord, différence du plus petit écart de Hamming entre voix, différence de l’étendue de poids des voix. Contrôles : durée seule, rang sans diversité, champs masqués, signe inversé, décalage d’un pas, histogramme, mèches et CUT. TRAIN jusqu’en 2016, MONITOR 43 800 origines, données t−3 h → cible t+1, 40 motifs minimum, 15 h disjointes, BA/Brier et IC blocs. Deux relectures CPU, réserve fermée.
