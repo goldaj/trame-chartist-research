@@ -1,0 +1,3 @@
+# H1-1316 · Certifier le sens quand deux observations sont masquées
+
+Dans les douze quarts d’heure jusqu’à t−3 h, appliquer un masque expérimental fixé aux positions 2 et 5, sans les confondre avec des lacunes réelles. Alphabétiser à ±10 pb et chercher le premier passage à ±3 sous les deux complétions extrêmes. Émettre au plus tardif si les signes coïncident ; coder délai, largeur et signe. Ne pas utiliser les valeurs masquées dans le contexte commun. Témoins histogramme masqué, durée seule, imputation à zéro et lecture du signe complet (témoin privilégié). Ridge TRAIN 2013–16 primaire, 2015–16 auxiliaire, CUT sur 43 800 origines, embargo 20 heures, bootstrap mensuel. Contrôles de neutralité aux valeurs cachées et de polarité. Deux relectures, réserve fermée.
