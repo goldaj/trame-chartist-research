@@ -1,0 +1,3 @@
+# GRAM — Appartenance de l’état du lecteur le plus rapide
+
+Pré-fixture : sur support identique au double arrêt de délai ≥3, pendant les pas où un seul lecteur est en singleton, noter si cet état appartient à l’ensemble encore possible dans l’autre lecteur, sans jamais utiliser le suffixe après fin. Comparer ordre de la trace, retours 0→1 et nombre de changements, à longueur, instants de remise à zéro, états finaux et histogramme de lettres tous identiques. Énumérer tous les mots binaires de longueur 12 et répéter deux fois. Sans données de marché. Si la trace est constante (ou si tout est déterminé par les contrôles), ne pas la traiter comme champ neuf.
