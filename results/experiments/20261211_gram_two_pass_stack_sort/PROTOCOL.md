@@ -1,0 +1,3 @@
+# GRAM · Première réparation au deuxième passage d’une pile
+
+Clés de lettre ordonnées par taille puis rang d'arrivée pour départager. Une pile dépile les sommets strictement inférieurs à la nouvelle clé, empile, puis se vide en fin de préfixe. Le premier préfixe dont la sortie n’est pas triée après un passage mais l’est après deux ferme le token. Comparer à l’échec du premier passage sans deuxième, à l’ordre inversé, et compter les inversions résiduelles pour vérifier si elles se réduisent à une seule. Énumérer tous les mots de longueur huit sur quatre lettres ; aucune donnée de marché ni fit.
