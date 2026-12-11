@@ -1,0 +1,3 @@
+# WORLD · Tension de collatéral à maturité comparable
+
+Source candidate indépendante des prix : circulaires CFE de marges initiales clients spéculatifs VX (VIX futures). Figer quatre dates effectives parmi les originaux retrouvés : 4, 12, 16, 18 mars 2020, dernière édition identifiée lorsque plusieurs portent la même date. Garder la première page et comparer le même contrat avril/juin 2020 d'une édition à la suivante ; témoin naïf du premier contrat listé. Ne jamais confondre date effective, publication et échéance ; sans preuve d'heure de première disponibilité, aucun test de direction BTC. Vérifier montants d'après les tableaux CFE, émettre ratios ou comptes de changements, ne pas qualifier cette période de preuve indépendante.
