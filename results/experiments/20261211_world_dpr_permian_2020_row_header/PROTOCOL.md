@@ -1,0 +1,3 @@
+# WORLD · Permian, étiquette de rangée 2020
+
+Geler 11 décembre 06:31 UTC. Réessayer une seule fois l’édition de novembre (9 s) ; réutiliser sans téléchargement octobre et décembre, qui ont déjà leurs empreintes. Le nouveau parseur n’accepte que la table de production de pétrole de référence, dates doublées pétrole/gaz, unités d’origine, unique rangée Permian de sept cellules, variation égale à la différence à un arrondi près. Autoriser `th` ou `td` pour l’étiquette, vérifier que les nombres obtenus sur octobre sont exactement ceux de l’ancien parseur. Ne pas traiter une biomasse ou la production par forage comme la prévision. Chaîner seulement des éditions adjacentes vérifiées. Horloges conservatrices inchangées ; aucun ajustement ni jointure BTC, réserve fermée.
