@@ -1,0 +1,5 @@
+# VALID · Pourquoi quatre journées ne peuvent pas confirmer le pilote
+
+La moyenne des quatre deltas journaliers équipondérés est **−4,877 points**. Sous l’hypothèse idéale de quatre blocs indépendants dont les signes sont échangeables, il existe seulement **16** configurations : la plus petite valeur unilatérale possible est **6,25 %**, au-dessus de 5 % même avec une direction favorable dans tous les blocs. Le constat négatif observé donne **18,75 %** dans la queue basse de ce diagnostic, pas un test confirmatoire sur le marché.
+
+Avec 5 blocs la résolution théorique devient 3,125 %, avec 8 blocs 0,391 %, sans garantie de puissance ni d’indépendance. Ajouter des heures dans les quatre mêmes dates n’ajoute pas de configuration de signes par date. Priorité à davantage de journées et au maintien du lot prospectif fermé. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/valid_quote_block_resolution.mjs) · [Métriques](metrics.json).
