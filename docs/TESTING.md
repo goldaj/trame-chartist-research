@@ -21,3 +21,8 @@ S3.1F/G produisent désormais des rapports V2, avec SHA-256 de l'état entraîn�
 
 ## Interprétation
 Une CI verte vérifie les assertions effectivement exécutées, pas la qualité financière, la provenance complète des données, les performances GPU ni une réplication scientifique. Première validation complète après isolation du cache et ajout du vérificateur : [run 46293363647](https://github.com/goldaj/trame-chartist-research/actions/runs/46293363647), commit `50ad96bcdc0f719027d2c0d044b561e40e8639f6`, 254 tests dans 21 suites, 21/21 réussies. Les suites S3-R ajoutées en décembre utilisent la découverte en paquet et les dépendances épinglées. Vérification du 6 décembre : [run 47659410126](https://github.com/goldaj/trame-chartist-research/actions/runs/47659410126), 274 tests et 24 suites réussies. Un test D1 réel est volontairement exclu. Vérifier le statut du workflow au SHA courant après chaque changement de code. Les anciennes campagnes sont archivées ; leur réactivation exige un nouveau protocole et une autorisation explicite.
+
+
+### Contrat commun pour agréger des bougies déjà indexées à leur clôture
+
+Utiliser [le helper et sa fixture](../results/experiments/20261211_gram_utc_multiscale_cut_contract/REPORT.md). Vérifier que le **chemin de code réellement appelé** agrège jusqu'à la clôture incluse, rejette les heures manquantes, et ne change pas si les valeurs après la coupure sont modifiées. L'égalité d'agrégation directe et imbriquée doit être contrôlée pour les nouvelles grammaires multisca­laires. Les cinq anciens ports à horloge décalée sont remplacés par D1-1200.
