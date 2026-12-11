@@ -1,0 +1,3 @@
+# WORLD · Qualification avant ajustement de la ronde BTC/ETH
+
+Même clôture et origines que le pilote apparié. Lire les signes des 7, 12 et 24 rendements clos pour compter chaque sens et la concordance avec ETH retardé d’un pas. 12 rendements = scénario principal ; 7/24 décrivent sensibilité sans sélectionner de résultat. Prix non disponibles ou égalité cassent le chemin. Exiger 40 fermetures TRAIN pour envisager un ajustement sur fermetures seulement ; rapporter chevauchement avec témoin. Aucun entraînement ni évaluation des directions futures, aucune réserve.
