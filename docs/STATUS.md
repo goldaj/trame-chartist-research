@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **519 grammaires distinctes**, **2 412 cycles et audits** (1257 horaires, 1155 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **519 grammaires distinctes**, **2 413 cycles et audits** (1257 horaires, 1156 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1156](../results/experiments/20261211_s3r_d1_h1_past_regime_router/REPORT.md) : Routeur de régimes à J+1 : aucun régime validé deux fois ; TWIN 54,521 % inchangé.
 - [H1-1257](../results/experiments/20261211_s3r_exotic_m1_past_regime_router/REPORT.md) : Routeur M1 appris avant 2017 : 55,364 % contre CUT 55,714 % ; la sélection ne se transfère pas.
 - [D1-1155](../results/experiments/20261211_s3r_d1_origin_clock_staircase_h1/REPORT.md) : Fraîcheur H1 à cible J+1 : 53,860 % à o−1 h vs TWIN 54,521 %, aucun gain établi.
 - [H1-1256](../results/experiments/20261211_s3r_exotic_origin_clock_staircase/REPORT.md) : Fraîcheur M1 : 55,738 % à o−2 min contre CUT 55,714 % ; agrégats au même âge 55,744 %, aucun gain établi.
