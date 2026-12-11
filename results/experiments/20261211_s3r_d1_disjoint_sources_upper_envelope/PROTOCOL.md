@@ -1,0 +1,3 @@
+# D1-1240 · Quantifier le potentiel réuni sans simuler un sélecteur fictif
+
+D1-1237 couvre au plus 72 erreurs de TWIN dans les fenêtres CFE 2017–mars 2018 ; D1-1236 fournit les nombres de corrections par classe du couple Bitstamp/Bitfinex 2020–21. Ces dates ne se superposent pas. Retrouver les dénominateurs de la cohorte TWIN via le rapport agrégé base/erreurs, puis la répartition entière des corrections CFE via son delta exact. Rapporter l’oracle combiné, avec prudence si le signe des classes de la cohorte complète n’est pas identifiable (les deux permutations doivent rester présentées). Aucun nouveau modèle ni promesse ; zéro consultation de prix et de réserve. Expliquer quels types d’erreur supplémentaires restent nécessaires.
