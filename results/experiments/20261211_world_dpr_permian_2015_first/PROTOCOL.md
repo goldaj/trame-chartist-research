@@ -1,0 +1,3 @@
+# WORLD — Compléter la première partie de 2015 au Permian
+
+Télécharger les neuf pages du premier au troisième trimestre 2015, avec l’édition d’octobre en cache comme raccord. Même parseur de dates et de production, mêmes exigences d’identité de la cible et de contiguïté pour les révisions. Aucun report de valeur à travers une édition manquante. Les deux approches de signal restent « révision du même mois » et « variation estimée du mois courant vers le suivant ». Repérer les signes et les écarts de révision, ne publier aucun niveau d’origine. 4 s par page, deux relectures CPU mono-fil, 60 s au total, aucun ajustement ni accès à la réserve.
