@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : DISTANCES DE PICS AMBIGUËS](./experiments/20261211_s3r_exotic_homometric_lags/REPORT.md) : 90 fermetures ; 55,695 %, même score que la durée ou le contexte seul, sous CUT.
+
 - [J+1 : KENDALL NEUF](./experiments/20261211_s3r_d1_kendall_wide/REPORT.md) : 49 fermetures contre 12 ; 53,842 % sous TWIN, sans avantage sur la durée seule.
 
 - [H+1 : KENDALL NEUF](./experiments/20261211_s3r_exotic_kendall_wide/REPORT.md) : 1 555 fermetures contre 363 à sept ; 55,697 %, même score que la durée et sous CUT.
