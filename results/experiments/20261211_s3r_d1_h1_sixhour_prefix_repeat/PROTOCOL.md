@@ -1,0 +1,3 @@
+# D1-1217 · Deux mots répétés changent le dictionnaire
+
+Même suite de douze signes six heures que D1-1216, jusqu'à t−2d. Choisir le deuxième code seulement après deux mots clos identiques, sans changer l’état d’un mot ouvert. Comparer à l’état sur un seul mot de D1-1216, au dictionnaire fixe, à l’alternance au nombre de mots, à l’histogramme et à la durée seule. Ridge 2013–16 primaire, 2015–16 auxiliaire, embargo 20 jours, TWIN sur 1 826 jours. Quatre relectures synthétiques sur 512 mots, précontrôle UTC, deux replays privés, réserve fermée.
