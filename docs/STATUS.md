@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **491 grammaires distinctes**, **2 333 cycles et audits** (1217 horaires, 1116 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **491 grammaires distinctes**, **2 334 cycles et audits** (1217 horaires, 1117 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1117](../results/experiments/20261211_s3r_d1_minimax_gap_phase/REPORT.md) : Rupture minimax : 53,224 % contre TWIN 54,521 % ; 457 fermetures. Pas de gain.
 - [H1-1217](../results/experiments/20261211_s3r_exotic_minimax_gap_phase/REPORT.md) : Rupture minimax : 55,690 % contre CUT 55,714 %, 10 307 fermetures. Pas de gain.
 - [D1-1116](../results/experiments/20261211_s3r_d1_ballistic_ghost_collision/REPORT.md) : Collision fantôme : 53,605 % contre TWIN 54,521 % ; 529 fermetures. Local 54,639 % brut à auditer.
 - [H1-1216](../results/experiments/20261211_s3r_exotic_ballistic_ghost_collision/REPORT.md) : Collision fantôme : 55,652 % contre CUT 55,714 %, 12 197 fermetures. Premier et deuxième chocs témoins devant.
