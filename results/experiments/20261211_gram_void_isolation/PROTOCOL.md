@@ -1,0 +1,3 @@
+# Première zone vide isolée dans une trajectoire symbolique
+
+Fixture exhaustive des 4^8 mots. Cumuler leurs pas sur ℤ². Fermer au premier préfixe où au moins une case libre ne rejoint plus l'extérieur via quatre voisins. Témoins : huit voisins, première revisite et première boîte de largeur/hauteur ≥2. Mesurer préfixes distincts et publier contre-exemples. Aucun prix, aucun fit, aucun accès réservé. Exécution Python, un fil, 60 s au plus. Sur BTC ultérieurement : mêmes lettres et endpoint pour durée seule / revisite / voisinage diagonal ; contrôler le taux de fermeture et tester même cohortes à H+1 et J+1.
