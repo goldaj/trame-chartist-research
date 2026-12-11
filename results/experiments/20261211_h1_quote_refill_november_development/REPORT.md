@@ -1,0 +1,5 @@
+# H+1 · Le carnet se reconstitue rarement si on exige le même prix
+
+Sur les **40 fenêtres fraîches** des deux dates de développement, la règle clôture **158** reconstitutions au même prix, contre **5 234** avec le témoin qui tolère les changements de prix. Mais **6** sont observées en novembre 2020 et **152** en novembre 2021 : ce n’est pas un taux stable. Le bilan achats/ventes est non nul dans **18/40** fenêtres. La fréquence d’armement et l’intensité du flux devront servir de témoins séparés avant tout apprentissage.
+
+La qualité des deux fichiers est épinglée ; la prise en compte du futur ne change aucune émission de la fenêtre vérifiée. Le carnet ne permet pas de distinguer consommation, annulation et déplacement du meilleur prix. Deux relectures identiques, aucun label ni réemploi du lot de test de H1-1336. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/h1_quote_refill_november_development.py) · [Métriques](metrics.json).
