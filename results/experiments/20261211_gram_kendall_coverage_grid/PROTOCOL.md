@@ -1,0 +1,3 @@
+# GRAM — Couverture du désaccord Kendall
+
+Figer quatre grilles alphabets × longueurs : (3,7), (3,9), (5,7), (5,8). Pour chaque mot, première inversion faible et première inversion résistante à tout retrait. Vérifier la réplique 20/2 187, invariance ordinale, histogramme des premières fermetures, délai depuis le témoin faible et marge. L'effet de l'alphabet est identifié à longueur fixe ; celui de la longueur à alphabet fixe. Ce calcul est combinatoire et non une estimation de marché. Tout port devra conserver témoin de longueur fixe, fenêtre causale décalée et seuil de couverture TRAIN actif préspécifié ; pas de fit ici ni de lecture du corpus réservé.
