@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1291](experiments/20261211_s3r_exotic_laminar_pairing_gap/REPORT.md) : Appariements croisés forcés : 55,731 % contre CUT 55,714 %, au même score sans croisements multiples.
+
 - [D1-1189](experiments/20261211_s3r_d1_lyndon_clock_desync/REPORT.md) : Perte d’une horloge lexicographique : 53,606 % contre TWIN 54,521 %, routage 54,707 % à l’identique sans l’identité.
 
 - [H1-1290](experiments/20261211_s3r_exotic_lyndon_clock_desync/REPORT.md) : Perte d’une horloge lexicographique : 55,707 % contre CUT 55,714 %, au même score que la lettre seule.
