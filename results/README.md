@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1279](experiments/20261211_s3r_exotic_m1_hidden_area_mlp/REPORT.md) : MLP sur tokens minute fixes : 54,859 % petit/court à 55,536 % grand/long, sous CUT 55,714 %.
+
 - [D1-1177](experiments/20261211_s3r_d1_warp_displacement_tie/REPORT.md) : Alignements opposés : 19 fermetures TRAIN long, pas d’ajustement ; TWIN 54,521 % inchangé.
 
 - [H1-1278](experiments/20261211_s3r_exotic_warp_displacement_tie/REPORT.md) : Alignements opposés : 55,722 % contre CUT 55,714 %, au même score que la durée.
