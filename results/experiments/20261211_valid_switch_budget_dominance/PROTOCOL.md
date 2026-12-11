@@ -1,0 +1,3 @@
+# VALID · Domination des budgets de basculement
+
+Pour chaque mot de huit lettres ±1/±2 et ses préfixes de longueur 3–8, calculer les meilleurs coûts à exactement 0/1/2 sauts par énumération indépendante. Restreindre à c2<c0. Comparer les déficits 2c1>c0+c2 et 2min(c0,c1)>c0+c2, avec la même garde (premier préfixe rentable sans défaut). Chercher séparément un défaut quand c1 améliore déjà c0. Deux relectures synthétiques, aucun marché.
