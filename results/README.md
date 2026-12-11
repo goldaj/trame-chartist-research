@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1144](experiments/20261211_s3r_d1_void_isolation/REPORT.md) : Isolement à J+1 : 15 fermetures, 6 cas TRAIN long ; aucun ajustement du candidat, TWIN 54,521 % inchangé.
+
 - [H1-1245](experiments/20261211_s3r_exotic_void_isolation/REPORT.md) : Isolement d’une case vide : 55,725 % contre CUT 55,714 %, 335 fermetures ; durée seule et lecture inverse légèrement devant.
 
 - [D1-1143](experiments/20261211_s3r_d1_paired_lag_sign_bounds/REPORT.md) : Bornes couplées J+1 : 54,012 % contre TWIN 54,521 %, 220 fermetures ; aucune amélioration.
