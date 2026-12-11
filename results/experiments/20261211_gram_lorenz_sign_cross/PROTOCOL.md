@@ -1,0 +1,3 @@
+# GRAM — Croisement de concentration des impulsions
+
+Comparer l’inégalité interne des amplitudes positives et négatives sans confondre nombre d’impulsions et masse totale. Pour chaque préfixe de longueur 4/6/8 où les deux signes ont même effectif, trier séparément leurs amplitudes en quatre rangs puis normaliser les masses cumulées par leur total. Fermer au premier préfixe dont la différence entre les deux courbes cumulées prend les deux signes stricts à des rangs intérieurs. Fixtures exhaustives sur les paires de multiensembles ; compter les mots pondérés et les cas à masse totale identique. Pour port : garder témoins durée, masse relative, ordre ignoré et décalage. Aucun score marché.
