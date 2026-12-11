@@ -1,0 +1,7 @@
+# D1-1161 · Retour équilibré sous chronologie hypothétique
+
+[Protocole préalable](PROTOCOL.md), [transfert horaire](../20261211_s3r_exotic_release_order_running_balance/REPORT.md), deux relectures aux mesures identiques et précontrôle UTC sur trois dates. 493 fermetures sur 1 826 jours, 348 en TRAIN long. Les intervalles sont simulés à partir des mèches. L'origine retenue conserve l'embargo de trois blocs pour tous les bras.
+
+Précision équilibrée **53,512 %** contre TWIN **54,521 %**, −1,008 pp, intervalle apparié mensuel exploratoire [−2,423 ; +0,425] pp. Brier 0,247583 contre 0,247736. La correction limitée aux fermetures est exploratoire à **54,792 %** contre durée seule **54,360 %**. Le témoin nominal limité au même masque monte à **55,639 %** en changeant 81 directions, mais le bras nominal sur toutes les origines reste à **53,266 %**. Cette comparaison relève d'un témoin parmi plusieurs, sans confirmation et sans sélection ; elle ne valide ni le mécanisme de désordre ni le passage des 60 %. À auditer indépendamment (composantes, relecture TRAIN et témoins sur masque). Aucun accès à la réserve.
+
+[Code](../../../research/token_grammar/release_order_running_balance_d1_1161.py) · [Mesures](metrics.json).
