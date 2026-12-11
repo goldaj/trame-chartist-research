@@ -1,0 +1,3 @@
+# VALID — Localiser les changements du routeur de transport
+
+Deux relectures des sorties gelées, seuil `prior`. Vérification : les trois routeurs ne changent aucune décision hors fermeture. À H+1 le routeur complet corrige **44 erreurs** et introduit **58 erreurs** sur clôture face à CUT ; face à la durée seule, un seul cas favorable change. À J+1 il corrige **14 erreurs** et introduit **22 erreurs** face à TWIN ; l’histogramme seul est meilleur sur ces mêmes clôtures (2 corrections et 6 erreurs nouvelles lorsqu’on passe au complet). Le bras global avait aussi changé des décisions hors motif, absentes ici. Fixer la zone d’action rend l’attribution plus claire, mais les détails du token ne donnent pas de gain robuste. Réserve fermée, aucun fit.
