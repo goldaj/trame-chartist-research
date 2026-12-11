@@ -1,4 +1,4 @@
-# Registre · 507 grammaires distinctes vérifiées au sens retenu
+# Registre · 508 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -641,3 +641,5 @@ Retour de faisabilité de contraintes de différence dans un cycle de phases ; l
 - [H1-1240](../../results/experiments/20261211_s3r_exotic_binary_recurrence_order_jump/REPORT.md) **SAUT D’ORDRE DE RÉCURRENCE** : première hausse exclusive de l’ordre minimal en mémoire binaire après accord des deux voies à profondeur libre ; distinct de l’ajustement d’une loi à trois retards fixes.
 
 - [H1-1241](../../results/experiments/20261211_s3r_exotic_local_global_subtraction/REPORT.md) **JEU DE RETRAITS LOCAL-GLOBAL** : première perte lorsque la masse est distribuée en trois tas mais pas comme un seul tas, après accord gagnant, distinct des retraits de paires adjacentes d’une chaîne.
+
+- [H1-1242](../../results/experiments/20261211_s3r_exotic_nested_crossvoice_counterflow/REPORT.md) **CONTRE-FLUX LENT / OUVERT RAPIDE** : opposition de la mèche encore ouverte au premier franchissement prix après un accord antérieur, deux flux distincts ; ce n’est pas le cas à un flux impossible.
