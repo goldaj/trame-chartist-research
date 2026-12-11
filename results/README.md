@@ -1,5 +1,7 @@
 # Analyses et preuves expérimentales
 
+- [H1-1333](../results/experiments/20261211_s3r_h1_cancellable_flow_confirm/REPORT.md) : Le désaccord confirmé 53,683 % contre 54,686 % pour l’histogramme et 55,252 % pour CUT.
+
 - [D1-1232](../results/experiments/20261211_s3r_d1_calibration_two_year_gate/REPORT.md) : Le correcteur qualifié sur 2015 et 2016 recule à 53,835 % contre TWIN 54,521 % ensuite.
 
 - [H1-1332](../results/experiments/20261211_s3r_h1_m1_spot_perp_1332/REPORT.md) : Flux spot/perpétuel minute : 52,299 % contre CUT 55,252 % sur les mêmes 714 heures de novembre 2021.
