@@ -1,0 +1,7 @@
+# WORLD · Le prochain mot BTC–S&P–or est mieux décrit par ses fréquences
+
+Sur **207 prochains états appariés** (120 transitions d’entraînement), la perte jointe est **3,948 bits/mot** avec des marginales séparées, **3,977** pour les fréquences jointes, **4,157** pour la transition conditionnée au mot précédent, et **4,737** pour la persistance. L’exactitude du mot complet est respectivement **14,01 %**, **14,98 %**, **14,49 %** et **6,76 %**. Les fréquences jointes gagnent un peu en premier choix, mais donnent une distribution moins bien notée que les marginales séparées.
+
+Sur 27 états possibles, **17** ont moins de trois transitions observées depuis cet état en entraînement. Le contexte complet est trop clairsemé pour que le décodeur conditionnel testé améliore ces repères. Ce résultat porte uniquement sur **le contenu du prochain état apparié** ; le modèle n’utilise pas sa date et on ne mesure ni la porte du prochain intervalle ni la direction du BTC à H+1/J+1. PAXG reste un proxy coté en USDT, dates admissibles 2020–21 seulement.
+
+Deux relectures via `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/trame_parallel/world_next_tri_market_symbols.py SP500_EPINGLE`. [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
