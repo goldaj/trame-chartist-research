@@ -1,0 +1,7 @@
+# SCOOS : les réponses d’origine contredisent un zéro du graphique
+
+Pour le T3 2016, **1 des 35 cellules** des trois graphiques comparés diffère entre [l’édition d’octobre](https://www.federalreserve.gov/econresdata/releases/scoos_201609_accessible_data.htm) et [celle de décembre](https://www.federalreserve.gov/econresdata/releases/scoos_201612_accessible_data.htm). Le resserrement net des conditions tarifaires pour les entreprises non financières passe de **0 % à −4,35 %** dans le tableau ; [mars 2017](https://www.federalreserve.gov/data/scoos/scoos_201703_accessible_data.htm) garde −4,35 %.
+
+La [question 35 publiée dès octobre](https://www.federalreserve.gov/econresdata/releases/scoos_201609.htm) comptait déjà **un assouplissement et aucun resserrement sur 23 réponses**. Il s’agit donc d’une incohérence entre sources dans le même millésime ; le chiffre tardif n’est pas nécessaire pour recalculer la bonne valeur à partir du questionnaire. En décembre, [la question 35](https://www.federalreserve.gov/econresdata/releases/scoos_201612.htm) compte deux resserrements sur 23 : **+13,04 points** depuis le T3 avec les comptes, au lieu de **+8,70** si l’on reprend son zéro du graphique. Les quelques centièmes divergent avec les valeurs imprimées à cause de l’arrondi.
+
+Pour le rejeu, préférer les réponses contemporaines et garder le millésime, la question et le dénominateur. L’heure de première publication des pages d’octobre et décembre n’est pas qualifiée ici ; aucune utilisation événementielle H+1, aucun score BTC.
