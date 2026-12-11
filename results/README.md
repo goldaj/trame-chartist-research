@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1125](experiments/20261211_s3r_d1_isotonic_boundary_disagreement/REPORT.md) : Frontières isotones : 56 fermetures, 29 cas TRAIN (minimum 40). TWIN inchangé 54,521 % ; pas d’ajustement principal.
+
 - [H1-1226](experiments/20261211_s3r_exotic_queue_concentration_return/REPORT.md) : Retour de concentration : 55,749 % contre CUT 55,714 %, 2 678 fermetures. Écart non confirmé.
 
 - [D1-1124](experiments/20261211_s3r_d1_cartesian_equal_depth_fork/REPORT.md) : Arbres de profondeur égale : 53,656 % contre TWIN 54,521 %, 244 fermetures. Pas de gain.
