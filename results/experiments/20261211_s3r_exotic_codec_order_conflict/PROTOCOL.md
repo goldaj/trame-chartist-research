@@ -1,0 +1,5 @@
+# H1-1180 · Désaccord d’ordre entre deux codes
+
+Geler 11 décembre 06:55 UTC. [Banc synthétique](../20261211_gram_codec_order_conflict/REPORT.md). Signe binaire de variation de clôture. Sur dix pas, calculer une vraisemblance préquentielle Beta(1,1) à un ou deux signes de contexte, dans les deux sens du préfixe clos. Conditions : deux premières lettres codées à probabilité 1/2 dans chaque bras, puis premier désaccord strict après accord strict. Signe du code gagnant et amplitudes séparés. Contrôles : porte sans accord, premier accord, durée, histogramme, ordre inversé, retard et volume. Le passé du préfixe est relu à sa clôture, pas de révision rétrospective des coupes et pas de label futur.
+
+BTC/USD Bitstamp, H+1 fixe, fin t−3 h, 43 800 origines MONITOR 2017–21 ; TRAIN 2013–16 et fenêtres courtes/longues comparées, embargo 20 h. 40 clôtures TRAIN minimum par bras. CUT, Brier, différences mensuelles et borne ajustée. Deux rejeux, aucun prix ou décision individuelle publié, réserve 2022–26 fermée.
