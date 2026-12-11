@@ -1,0 +1,3 @@
+# WORLD · Ajouter l’emploi américain au token BTC/S&P/or
+
+Rejouer les fenêtres appariées, puis joindre le dernier communiqué d’emploi dont le texte conservé, l’heure d’embargo et la date sont vérifiés. Encoder séparément le signe des emplois salariés et le taux de chômage d’enquête ménages ; ne pas sommer ces chiffres ni inventer d’annonce manquante. Rapporter éditions uniques, fraîcheur à 35 jours et nombre de changements si l’annonce est retardée de vingt-quatre heures. Aucun fit ni réserve.
