@@ -1,0 +1,3 @@
+# VALID · Taille minimale de l’alphabet pour trois voix cycliques
+
+Pour chaque longueur 6–9, grouper les ordres d’apparition par multiensembles des trois voix, puis comparer toutes les paires de valeurs. Énumérer tous les triplets de multiensembles pour trois à six rangs distincts possibles. Chercher un cycle strict sans garde, puis une chronologie compatible avec un préfixe transitif en permutant les occurrences dans chaque voix. Vérifier si l’échec à quatre lettres était dû à la garde ou à l’alphabet. Aucun marché.
