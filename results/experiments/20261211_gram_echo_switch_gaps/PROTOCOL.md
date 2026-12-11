@@ -1,0 +1,3 @@
+# GRAM — Trous dans les dates optimales
+
+Hypothèse : l’intervalle entre les dates extrêmes de bascule d’écho n’est pas nécessairement rempli. Figer les 4 096 mots binaires de longueur 12 et le même premier arrêt (longueur minimale 6, marge ≥2, sens unique, au moins deux dates optimales) que la fixture précédente. Témoins : support inchangé de 324, rechercher une paire avec mêmes durée, sens, gain et extrêmes mais trous distincts ; décrire par longueur et reproduire deux fois. Aucun modèle, aucune donnée marché, pas d’incrément H1/D1. Une issue positive ne qualifie qu’un champ de topologie conditionnel, pas sa valeur prédictive.
