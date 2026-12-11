@@ -1,0 +1,3 @@
+# H1-1192 · CISAILLEMENTS : amplification ponctuelle stable
+
+Quatre cisaillements de déterminant un, produit de huit mouvements et normalisation par 2 à chaque pas. Fermer au premier préfixe stable (critère entier de trace), amplifiant par la norme l1, après un préfixe stable non amplifiant. Champs : durée, délai depuis le garde, dépassement relatif par incréments de 1/8, colonne dominante. Témoins histogramme, durée, norme sans filtre spectral, norme seule, changement en norme par lignes et inversion de produit, volume et mèche retardée. Fixture exhaustive 4^8, CUT 43 800 origines, trois TRAIN, t−3 h, embargo 20 h. Rejouer deux fois ; ne pas ouvrir la réserve.
