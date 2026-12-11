@@ -1,0 +1,3 @@
+# WORLD — Comparateurs d’adjudication par statut de réouverture
+
+Pré-enregistrement : concaténer lots officiels 2015–16 et 2017–21 ; au sein de chaque maturité initiale 2/7/10, comparer le ratio d’une adjudication au dernier événement disponible de cette maturité ou au dernier de même statut (nouveau/réouvert). Prior précis : écart de ≥2 et ≤100 jours civils, jamais un comparateur postérieur ; le résultat courant ne peut à son tour être utilisé avant sa porte conservatrice au jour +2. Compter couverture, âge, changement de signe strict et avec égalité. Pas de BTC/fit, deux relectures CPU. Les archives API ne sont pas toutes vérifiées sur communiqué ; champ de provenance à qualifier sans inférer une heure exacte.
