@@ -1,0 +1,3 @@
+# VALID · Support de la synchronisation du dictionnaire sur BTC
+
+Sur les mêmes fenêtres fixes que H1-1317/D1-1216, démarrer à partir des quatre états possibles. Compter la vitesse de convergence sur 12 signes clos, les états où un mot reste ouvert et le témoin exigeant seulement 00. Aucun ajustement ni segmentation historique réécrite. TRAIN 2013–16 et MONITOR avant réserve, mêmes horloges et origines.
