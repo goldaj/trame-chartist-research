@@ -1,0 +1,3 @@
+# WORLD · Durabilité du mot réseau sous retard
+
+Dans l’archive Coin Metrics déjà épinglée, même fenêtre et mêmes jours pour le mot à deux composantes (variations du nombre de transactions par bloc et frais natifs par transaction), comparer les états disponibles après deux et trois jours UTC de retard ; ce sont des scénarios, pas une preuve d’heure de première publication. Distinguer invariance du mot complet et de chacune des voix, transitions vers/hors neutre, même clef et compte par année. Sans prix, cibles BTC, fit ni réserve. Deux relectures du cache.
