@@ -1,0 +1,5 @@
+# VALID — une matrice de transfert suffit pour compter les préimages
+
+Le produit des matrices 4×4 suit des groupes de deux bits latents consécutifs. La somme de ses cases compte les antécédents libres ; la trace compte les états de départ et d'arrivée identiques, donc les antécédents circulaires. Correspondance exacte avec le dénombrement pour 2 044 mots, de longueur 2 à 10. Les comptes se calculent en avançant un symbole à la fois, sans énumérer tous les mots latents.
+
+La garde ouverte retire 8 137 clôtures horaires et 349 quotidiennes, mais ne retarde aucune clôture commune. Si un préfixe n'a aucun antécédent ouvert, aucun prolongement ne peut en avoir : tronquer un antécédent ouvert du prolongement en donnerait un au préfixe. À masque fixé, conserver les comptes de préimages dans la route ajoute une erreur à H+1 sans réparation, et quatre réparations contre sept erreurs à J+1. Aucun avantage établi. Deux relectures concordantes, aucun fit ni réserve ouverte. [Protocole](PROTOCOL.md) · [Mesures](metrics.json) · [Code](../../../research/trame_parallel/valid_preimage_transfer_matrix.py).
