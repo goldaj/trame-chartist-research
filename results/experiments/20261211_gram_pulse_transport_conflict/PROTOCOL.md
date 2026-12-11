@@ -1,0 +1,3 @@
+# GRAM — Déplacer des impulsions ou raccourcir leur voyage
+
+Pré-fixture : sur tous les 4 096 mots binaires de douze signes, rassembler les signes 1 dans un bloc candidat de même cardinalité. Deux critères : minimiser le nombre d’impulsions à déplacer (maximiser le recouvrement) et minimiser la distance totale de déplacement en gardant leur ordre. Clore au premier préfixe 6–12 où il faut déplacer au moins une impulsion et aucun bloc n’est optimal pour les deux critères. Compter les frontières, vérifier un témoin même durée/histogramme et si possible mêmes deux minima, invariance après clôture, deux relectures synthétiques. Aucun prix ou fit.
