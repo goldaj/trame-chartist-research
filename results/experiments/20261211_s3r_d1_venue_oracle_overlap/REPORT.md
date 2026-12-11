@@ -1,0 +1,5 @@
+# D1-1235 · La complémentarité de deux places reste indéterminée
+
+Sur les 730 jours Bitstamp/Bitfinex, TWIN **56,403 %** et les deux bras corrigent respectivement **23** et **20** erreurs avant leurs nouvelles erreurs. Les agrégats, y compris les masques exclusifs, ne donnent pas leur intersection exacte. Pour un choix omniscient du bon bras ou de TWIN, les configurations non exclues donnent **59,643 à 62,180 %** : une capacité théorique, pas un score de prévision. **Au-delà de 16 corrections partagées**, l’oracle reste sous 60 % ; en deçà, le nombre par classe compte. Les configurations entières ne sont pas équiprobables.
+
+La suite utile est de rejouer le modèle gelé pour mesurer le chevauchement **exact** des corrections, avant d’essayer un autre sélecteur. Aucun ajustement, cible réservée ou nouvelle grammaire. Deux rejouages sur les [agrégats amont](../20261211_valid_d1_nominal_bitfinex/metrics.json), avec définition vérifiée de la précision équilibrée. [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/d1_venue_oracle_overlap_1235.py) · [Métriques](metrics.json).
