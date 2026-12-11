@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **525 grammaires distinctes**, **2 425 cycles et audits** (1263 horaires, 1162 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **526 grammaires distinctes**, **2 426 cycles et audits** (1264 horaires, 1162 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1264](../results/experiments/20261211_s3r_exotic_persistence_birth_override/REPORT.md) : Persistance du relief : 55,727 % contre CUT 55,714 % ; durée seule 55,725 %.
 - [D1-1162](../results/experiments/20261211_s3r_d1_monotone_tie_bridge/REPORT.md) : Retournement à égalité unique : 53,512 % contre TWIN 54,521 % ; 461 fermetures.
 - [H1-1263](../results/experiments/20261211_s3r_exotic_monotone_tie_bridge/REPORT.md) : Retournement à égalité unique : 55,647 % contre CUT 55,714 % ; durée seule 55,666 %.
 - [D1-1161](../results/experiments/20261211_s3r_d1_release_order_running_balance/REPORT.md) : Ordre partiel simulé : 53,512 % contre TWIN 54,521 % ; témoin nominal routé 55,639 % exploratoire.
