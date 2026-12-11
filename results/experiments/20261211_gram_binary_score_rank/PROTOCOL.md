@@ -1,0 +1,3 @@
+# GRAM — Trois voix, deux rangs binaires
+
+Pré-fixture : répartir un préfixe binaire sur trois voix en blocs contigus ou en distribuant les signes à tour de rôle. Les trois lignes doivent être distinctes et non nulles dans chacun des deux tableaux. Clore au premier préfixe de 12 ou 15 signes où leurs rangs sur le corps binaire diffèrent. Comparer à l’histogramme total, au contrôle carré 3×3 (tableaux transposés, donc même rang), à l’inversion des signes et au suffixe après clôture. Tous les 32 768 mots binaires de 15 signes, deux relectures synthétiques. Aucun prix ou fit. Un rang 2 correspond ici à une relation XOR non triviale.
