@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **507 grammaires distinctes**, **2 380 cycles et audits** (1241 horaires, 1139 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **507 grammaires distinctes**, **2 381 cycles et audits** (1241 horaires, 1140 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1140](../results/experiments/20261211_s3r_d1_local_global_subtraction/REPORT.md) : Jeu de retraits J+1 : 53,707 % contre TWIN 54,521 %, 872 fermetures ; témoin décalé à 54,631 % exploratoire.
 - [H1-1241](../results/experiments/20261211_s3r_exotic_local_global_subtraction/REPORT.md) : Jeu de retraits à trois tas : 55,703 % contre CUT 55,714 %, 20 910 fermetures. Parité et durée plus hautes.
 - [D1-1139](../results/experiments/20261211_s3r_d1_binary_recurrence_order_jump/REPORT.md) : Saut d’ordre de récurrence J+1 : 53,580 % contre TWIN 54,521 %, 216 fermetures. Pas de gain.
 - [H1-1240](../results/experiments/20261211_s3r_exotic_binary_recurrence_order_jump/REPORT.md) : Saut d’ordre minimal de récurrence : 55,693 % contre CUT 55,714 %, 5 353 fermetures, sans gain.
