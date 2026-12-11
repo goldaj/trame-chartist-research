@@ -1,0 +1,1 @@
+Comparer le bitset GRAM à une simulation indépendante des états (voie, a déjà pris un repos au pas précédent). Tester symétrie par rotation, retirer le seuil de trois lettres, et quantifier l’âge depuis la dernière coexistence ; sans données de marché.
