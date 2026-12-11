@@ -1,0 +1,5 @@
+# VALID · Huit fenêtres ne donnent qu’une ronde d’entraînement
+
+Les **8 fenêtres** synchrones TRAIN à 12 rendements se rapportent à **une seule date de fermeture**. Les **15** fenêtres synchrones MONITOR se rapportent à **deux dates**. Allonger de 12 à 24 rendements fait passer les fenêtres positives de 8 à 20 en TRAIN et de 15 à 39 en MONITOR, sans ajouter une seule date. Le témoin ETH retardé donne 2 dates TRAIN pour 16 fenêtres et 32 dates MONITOR pour 164 fenêtres à 12 rendements ; cette différence n’est pas un gain prédictif.
+
+Le test de support WORLD était déjà négatif, mais il sous-estimait la répétition du même événement. Le décompte par date distingue le phénomène d'une augmentation de taille du corpus. Il ne prouve pas l'indépendance entre les dates. Pas de fit ni réserve, deux passes identiques. `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/trame_parallel/valid_d1_square_distinct_closes.py`. [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
