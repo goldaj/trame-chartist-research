@@ -1,0 +1,5 @@
+# WORLD · Le déséquilibre d’initiative à la minute est un capteur distinct
+
+Cinq archives BTC/USDT minute signées, 2017–21, **215 257** lignes et **743** minutes absentes. Sur **3 560 heures** appariées, l’état de déséquilibre varie avec la fraîcheur sur **2 185 (61,38 %)**, dont **948** inversions nettes. Dans **932** heures le déséquilibre à cinq minutes de marge est opposé au signe du prix sur le même quart d’heure. Prix et initiative acheteuse ne sont donc pas des champs identiques ; cela ne dit rien encore sur la direction BTC/USD suivante.
+
+Horloge contrôlée : fin donnée en millisecondes et contrainte strictement avant la borne, trous laissés manquants. Les [champs officiels Binance](https://github.com/binance/binance-public-data#kline) séparent volume et volume initié à l’achat ; l’heure de disponibilité réelle n’est pas observée en archive, le tampon est une hypothèse. Contrôle de provenance, deux replays, pas de fit ni réserve. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/world_binance_taker_freshness_pins.py) · [Métriques](metrics.json)
