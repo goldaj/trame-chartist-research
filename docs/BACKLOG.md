@@ -1,5 +1,9 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## Priorité du 11 décembre : tester ce qui peut faire sortir du plateau
+
+Lire le [plan par horizon](../research/token_grammar/PRIORITE_SORTIE_PLATEAU_20261211.md). Priorité aux tests de fraîcheur et de source orthogonale à H+1, au modèle résiduel à J+1, et à la qualification des contrôles. Continuer les volets existants, pas de nouveau décompte de variantes.
+
 ## 8 décembre, 07 h 29 : élargir les grammaires, frontières et alphabets en parallèle
 
 Jason demande de poursuivre les deux horizons en parallèle et d'explorer aussi les idées qu'il n'a pas proposées. Ne pas remplacer macro, musique, multi-échelles, routage ou variantes de décodeurs. Les axes ci-dessous sont des hypothèses à préenregistrer et à confronter à l'index, pas des résultats. Sans nouvelle tâche ni changement de cadence.
