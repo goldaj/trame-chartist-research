@@ -1,0 +1,5 @@
+# VALID · Le gain de la variante 5 s dépend d’août
+
+À 5 s, le candidat H1-1337 semble gagner **+2,633 points** sur son témoin de cadence. Il retombe à **−1,471 point** quand on enlève le **1er août**, mais reste positif quand on retire n'importe laquelle des trois autres dates. Le candidat principal 30 s est à égalité avec son témoin de cadence **après chacun des quatre retraits**. Il n'est devant le bras retardé que si l'on retire février ; il reste derrière quand on retire l’une des trois autres dates.
+
+Reconstruction exacte de l'écart de précision équilibrée sur tout l'ensemble après chaque retrait, sans moyenne naïve des scores par date. Toutes les marges compatibles avec les agrégats donnent les mêmes écarts ci-dessus. Deux calculs concordants, pas de cibles ni de probabilités individuelles lues. Cet audit écarte le choix opportuniste de la variante 5 s. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/valid_quote_refill_leave_day_bounds.mjs) · [Métriques](metrics.json) · [H1-1337](../20261211_h1_quote_refill_second_grid/REPORT.md).
