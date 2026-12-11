@@ -1,0 +1,5 @@
+# WORLD · M2 réel : onze mois, pas 211 observations indépendantes
+
+Sur 328 intervalles BTC/S&P/PAXG, **211 (64,33 %)** disposent d'une paire M2/inflation du même mois, après les deux portes. Cela ne représente que **11 mois distincts**. La correction de l’inflation place la variation réelle dans une autre classe que la variation nominale sur **39 fenêtres**, dues à **deux mois distincts**. Prendre le dernier CPI sans égaler le mois donnerait une période différente dans **88/211 fenêtres** et un symbole différent dans **18/211 (8,53 %)**.
+
+Le lot est limité par la disponibilité du proxy PAXG et des premières éditions, pas de reconstruction rétroactive. Ces valeurs mesurent l’information disponible et la différence de définition, pas un effet directionnel. Pas de score, ni d’ajustement, ni de réserve. Deux lectures identiques avec `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/trame_parallel/world_tri_m2_cpi_asof_coverage.py SP500_EPINGLE`. [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
