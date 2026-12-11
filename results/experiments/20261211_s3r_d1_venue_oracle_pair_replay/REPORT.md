@@ -1,0 +1,5 @@
+# D1-1236 · Les deux places corrigent trop souvent les mêmes erreurs
+
+Le calcul exact sur **730 jours** confirme **18 corrections communes** (6 baisses, 12 hausses) et **25 corrections uniques dans l’union** (9 baisses, 16 hausses). Parmi les 20 corrections Bitfinex, **18 (90 %)** étaient déjà corrigées par Bitstamp. Avec TWIN et ces deux variantes comme seules options, une sélection parfaite a posteriori plafonne à **59,769 %**, TWIN **56,403 %** sur ce lot. **Même la sélection parfaite ne suffit pas** sur l’ensemble ; plafonds annuels descriptifs : **61,624 %** en 2020, **57,610 %** en 2021. Aucun de ces nombres n’est un score de prévision.
+
+Cache Bitfinex reconstitué bit pour bit, poids historiques et compteurs reproduits, deux replays identiques et réserve fermée. Arrêt des variantes de sélecteur entre ces deux bras sur ce lot : chercher une source qui corrige d’autres erreurs. [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/d1_bitfinex_pair_replay_1236.py) · [Métriques](metrics.json).
