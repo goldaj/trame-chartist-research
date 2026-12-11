@@ -1,0 +1,3 @@
+# D1-1226 · Aucun appariement à délais mixtes ne ferme sur J+1
+
+Le témoin synthétique H1-1327 confirme que les distances 1, 2 et 4 autorisent une chute de deux solutions à une dans certains cas. Mais le port quotidien ne trouve **aucune fermeture TRAIN long et aucune sur les 1 826 jours** de contrôle. Seuil minimal 40 : **aucun ajustement, aucun nouveau score directionnel**. Ne pas assouplir les délais en regardant le lot. Transfert de H1-1327 sans nouvelle entrée. Précontrôle UTC, deux replays identiques et réserve fermée. [Protocole](PROTOCOL.md) · [Métriques](metrics.json) · [Code](../../../research/token_grammar/h1_ticket_mixed_meter_d1_1226.py).
