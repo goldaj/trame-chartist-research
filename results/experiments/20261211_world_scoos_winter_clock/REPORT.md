@@ -1,0 +1,7 @@
+# SCOOS : une édition de janvier est estampillée à l’heure d’été
+
+Le [SCOOS](https://www.federalreserve.gov/data/scoos.htm) documente chaque trimestre les conditions de financement sur titres et dérivés. Les couvertures originales de [mars](https://www.federalreserve.gov/econresdata/releases/SCOOS_201603.pdf#page=1) et de [juin 2016](https://www.federalreserve.gov/econresdata/releases/scoos_201606.pdf#page=1) indiquent 14 h EDT, soit 18 h UTC, premières origines de rejeu à 19 h UTC avec une minute de marge. Elles contiennent aussi des dates d’enquête antérieures qui ne doivent jamais servir d’horloge de disponibilité.
+
+La [couverture de décembre 2015](https://www.federalreserve.gov/econresdata/releases/scoos_201512.pdf#page=1) est datée du **5 janvier 2016** et porte elle aussi la mention EDT. Or à New York, 14 h ce jour-là correspond à **19 h UTC** (EST), pas 18 h. L’heure de diffusion effective n’est pas corroborée : exclure cette édition du rejeu événementiel strict. La première origine à 20 h sous l’hypothèse civile est seulement un scénario ; une garde de date à minuit UTC est un autre scénario, pas une preuve d’horodatage.
+
+Ne pas utiliser le fichier téléchargeable contemporain comme substitut aux millésimes d’origine. Deux éditions qualifiables pour le pilote horaire ; aucun ajustement ni score BTC.
