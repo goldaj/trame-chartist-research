@@ -1,0 +1,3 @@
+# VALID · Équivalence numérique du certificat de sommet
+
+Sans réentraînement, comparer D1-1220 (pile, tolérance 1e-10 normalisée dans le préfixe) au test de la dernière droite (même tolérance pour le déterminant). Sur les 1 826 fenêtres D1-1220, comparer chaque préfixe k=4…12, chaque bord et la première fermeture ; passer aussi ±1e-12 autour de plateaux artificiels sans prétendre une équivalence universelle flottante. Contrôle : inverser les signes échange les deux bords, états avec et sans révélation représentés. Toute différence exclut le remplacement sans qualification. Aucune réserve ni publication de lignes individuelles. Deux relectures.
