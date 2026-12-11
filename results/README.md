@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : DÉSACCORD D’ORDRE ENTRE DEUX CODES](experiments/20261211_s3r_exotic_codec_order_conflict/REPORT.md) : 7 522 clôtures ; 55,684 % contre 55,714 % CUT, sous la route durée.
+
 - [J+1 : SATURATION DE DEUX LIGNES CROISSANTES](experiments/20261211_s3r_d1_two_chain_saturation/REPORT.md) : 304 clôtures, 54,173 % contre 54,521 % TWIN ; histogramme devant la route locale.
 
 - [H+1 : SATURATION DE DEUX LIGNES CROISSANTES](experiments/20261211_s3r_exotic_two_chain_saturation/REPORT.md) : 6 574 clôtures ; 55,725 %, +0,011 point brut, sous durée et première ligne.
