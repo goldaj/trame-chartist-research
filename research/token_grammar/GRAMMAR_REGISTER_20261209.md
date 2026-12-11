@@ -1,4 +1,4 @@
-# Registre · 435 grammaires distinctes vérifiées au sens retenu
+# Registre · 436 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -555,3 +555,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - H1-1158 [DEUX RÈGLES DE PRÉFÉRENCE](../../results/experiments/20261211_s3r_exotic_preference_rules_split/REPORT.md) : première divergence du gagnant unique par classement 2–1–0 et par maximisation des accords par paires, après accord commun unique.
 - H1-1159 [PERTE DE SIÈGE SUR BUDGET CROISSANT](../../results/experiments/20261211_s3r_exotic_seat_loss/REPORT.md) : première perte d’une phase lors d’allocation de quatre vers cinq sièges par plus forts restes ; grammaire distincte, non variantes de champs. Port [D1-1059](../../results/experiments/20261211_s3r_d1_seat_loss/REPORT.md).
 - H1-1160 [ERREURS UNITAIRES CONTRE RAFALES](../../results/experiments/20261211_s3r_exotic_burst_edit_clock_neutral/REPORT.md) : première inversion du classement des coûts d'erreur ponctuelle et contiguë après égalité, grammaire distincte. Port [D1-1060](../../results/experiments/20261211_s3r_d1_burst_edit_clock_neutral/REPORT.md).
+- H1-1161 [DIVERGENCE DE RANG MODULAIRE](../../results/experiments/20261211_s3r_exotic_modular_rank_break/REPORT.md) : première augmentation du rang rationnel invisible modulo deux mais visible modulo trois ; grammaire distincte.
