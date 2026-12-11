@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : MAJORITÉS CONTRAIRES PAR BALAYAGE](experiments/20261211_s3r_exotic_pinned_majority_sweep/REPORT.md) : 55,722 % contre CUT 55,714 % ; 4 810 clôtures. Synchrone et ordre inverse font mieux.
+
 - [J+1 : CLÔTURES CROISÉES ENTRE TYPES](experiments/20261211_s3r_d1_crossed_closures/REPORT.md) : 7 clôtures et au plus 10 TRAIN : pas de fit du bras principal ; TWIN inchangé à 54,521 %.
 
 - [H+1 : CLÔTURES CROISÉES ENTRE TYPES](experiments/20261211_s3r_exotic_crossed_closures/REPORT.md) : 55,720 % contre CUT 55,714 % ; 94 clôtures, même score que la durée et l’histogramme.
