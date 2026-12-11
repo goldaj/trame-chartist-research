@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **409 grammaires distinctes**, **2 156 cycles et audits** (1128 horaires, 1028 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **409 grammaires distinctes**, **2 157 cycles et audits** (1129 horaires, 1028 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : ÉCART AU FRONT CONVEXE](../results/experiments/20261211_s3r_exotic_unsupported_mass_gap/REPORT.md) : 791 fermetures inchangées ; même score que sans écarts, 55,714527 %.
 - [J+1 : COUPURE NON SOUTENUE](../results/experiments/20261211_s3r_d1_unsupported_mass_split/REPORT.md) : 26 fermetures ; six motifs en TRAIN principal et aucun ajustement.
 - [H+1 : COUPURE NON SOUTENUE](../results/experiments/20261211_s3r_exotic_unsupported_mass_split/REPORT.md) : 791 fermetures ; 55,715 % à l’arrondi, même score que la durée et aucune amélioration démontrée.
 - [J+1 : PHASE DES QUADRUPLETS](../results/experiments/20261211_s3r_d1_reversal_flux_phasing/REPORT.md) : 83 fermetures inchangées ; 53,969 % contre 53,766 % sans phase, sous TWIN.
