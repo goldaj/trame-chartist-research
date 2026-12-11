@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1310](experiments/20261211_s3r_exotic_m1_typed_expiry_boost/REPORT.md) : Boosting sur token fixe : 55,625 % à 96 stades, 55,694 % à 32, CUT 55,714 %.
+
 - [D1-1208](experiments/20261211_s3r_d1_h1_sixhour_nested_transitions/REPORT.md) : Transitions imbriquées : 54,410 % contre TWIN 54,521 %, seulement 27 fenêtres fermées.
 
 - [H1-1309](experiments/20261211_s3r_exotic_m1_nested_typed_transitions/REPORT.md) : Transitions imbriquées : 55,630 % contre CUT 55,714 % ; 1 075 fermetures à H+1.
