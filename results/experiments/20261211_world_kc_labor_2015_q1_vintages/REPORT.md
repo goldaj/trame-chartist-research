@@ -1,0 +1,3 @@
+# KC Fed LMCI · éditions originales T1 2015
+
+Trois classeurs originaux validés avec double extraction identique. Le 14 janvier publie décembre 2014 (niveau −0,472 ; momentum +1,571), le 11 février publie janvier (−0,334 ; +1,485), le 11 mars publie février (−0,325 ; +1,171). Point commun : niveau négatif et momentum positif, pas une mesure courante à la date d’observation. Les dates ne prouvent pas l’heure. Garder masqué le jour de parution si aucun horodatage n’est confirmé. Aucun calcul de prévision. [Catalogue primaire](https://www.kansascityfed.org/data-and-trends/labor-market-conditions-indicators/).
