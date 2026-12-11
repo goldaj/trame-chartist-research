@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1115](experiments/20261211_s3r_d1_rhythm_lane_survival/REPORT.md) : Couloirs à repos cadencé : 53,588 % contre TWIN 54,521 % ; 1 509 fermetures. Pas de gain.
+
 - [H1-1215](experiments/20261211_s3r_exotic_rhythm_lane_survival/REPORT.md) : Couloirs à repos cadencé : 55,672 % contre CUT 55,714 %, 36 961 fermetures. Pas de gain.
 
 - [D1-1114](experiments/20261211_s3r_d1_robust_excursion_ambiguous_endpoint/REPORT.md) : [J+1 : EXCURSION UNIVERSELLE, FIN AMBIGUË](../results/experiments/20261211_s3r_d1_robust_excursion_ambiguous_endpoint/REPORT.md) : 53,631 % contre TWIN 54,521 % ; 203 fermetures. Aucun gain.
