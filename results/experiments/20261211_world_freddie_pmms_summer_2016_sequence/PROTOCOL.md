@@ -1,0 +1,3 @@
+# WORLD · Quatre éditions originales PMMS autour du Brexit
+
+Compléter le contrôle de juin 2016 par les éditions originales voisines. Traiter le 30 juin comme date publiée malgré la ligne du 29 dans l’archive. Vérifier la continuité sur sept jours, séparer taux et frais, comparer les différences fixe/variable et fixe/fixe. Portes conservatrices lendemain 06 UTC tant que l’heure réelle reste inconnue. Aucun fit.
