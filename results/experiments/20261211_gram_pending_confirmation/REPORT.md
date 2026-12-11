@@ -1,0 +1,7 @@
+# Coupe : une prime amorce, l’intérêt ouvert confirme ou laisse expirer
+
+La [boucle A–B–A](../20261211_gram_bitmex_return_replay/REPORT.md) était trop rare. Nouvelle frontière à deux flux : un changement de signe non nul de la variation de prime commence un motif. Si le signe se maintient, une variation concordante d'intérêt ouvert, reçue lors d'une minute ultérieure, ferme le motif. Un retour à zéro, une inversion ou trois minutes sans confirmation clôturent seulement la possibilité, sans émettre de mot ; aucune rétroaction sur les mots déjà émis. Ces signes mesurent une concordance de variations, pas une identification de positions longues ou courtes. L'âge et la qualification de chaque flux restent distincts.
+
+Fixture exhaustive : **59 049** paires de séquences ternaires de cinq pas, **354 294** contrôles de préfixe. L'ordre des événements change le nombre de coupes dans **3 360 des 8 100** groupes de mêmes fréquences et mêmes extrémités. Décaler le flux de confirmation d'un pas préserve le nombre total de frontières (15 750 dans les deux bras), mais change la trajectoire dans **18 320 cas (31,03 %)**. Le témoin teste donc autre chose qu'une simple hausse du nombre de tokens sur cette fixture.
+
+Rejouer `node audit.js`. Avant tout score marché : même grille que les témoins, ajouter un bras cadence/âges et une coupe fixe, ne pas interpréter le prix de marquage comme une transaction ; couvrir les trous et changements d'échéance par état inconnu. Fixture seulement, pas de nouveau score ni de grammaire marché ajoutée au compteur.
