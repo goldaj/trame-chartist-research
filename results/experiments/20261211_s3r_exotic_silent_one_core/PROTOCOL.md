@@ -1,0 +1,5 @@
+# H1-1151 — Perte d’un seul noyau, optima immobiles
+
+Continuation du test synthétique VALID, sans sélection sur résultats BTC. Première longueur 5–9 telle que, dans une seule direction, toutes ces conditions sont vraies : mêmes maxima de déplacement signé et déplacement par pas qu’à la bougie précédente, intersection auparavant non vide, et exactement un noyau obligatoire devenu vide. Les noyaux sont intersections des intervalles d’au moins deux pas réalisant chacun des optima. Cas doublement vide non admis par le candidat. Alphabet ternaire ±10 % de la plage de bougie, comme H1-1150. Tester témoins synthétiques pour chacun des deux types, et symétrie par inversion.
+
+Le token encode durée, vitesse optimale, direction, lecteur qui perd son noyau. Comparer à champ type masqué (même durée et vitesse/direction), éligibilité à toute perte à scores fixes, histogramme, durée, mèches, retard ; routeur sur seules clôtures. CUT/Ridge fixes, minimum 40 motifs, TRAIN 2013–16 et fenêtres alternatives, retard t−3 h, embargo 20 h, MONITOR 43 800 origines 2017–21 ; IC mois. Deux relectures CPU mono-fil, 60 s au total, réserve fermée, aucun ordre.
