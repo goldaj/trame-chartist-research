@@ -1,0 +1,3 @@
+# H1-1314 · Renversement d’enveloppes de deux phases
+
+Douze quarts d’heure jusqu’à t−3 h, groupés par quatre. Mesurer deux amplitudes de phase orthogonales (signatures +−−+ et +−+−), sommer chaque amplitude jusqu’au bloc clos et couper lors de la première inversion stricte de leur dominance entre deux blocs. Les égalités n’émettent ni sens ni inversion. Le token conserve la position, le contraste signé et le rapport de variation au préfixe. Témoins histogramme/somme, durées, fenêtre fixe, et permutation des deux quarts médians à contenu identique. Ridge TRAIN 2013–16 primaire, 2015–16 auxiliaire, CUT sur 43 800 origines, embargo 20 heures, bootstrap mensuel. Contrôles de causalité et d’échelle, deux replays privés, réserve fermée.
