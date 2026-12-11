@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : CONFLIT DE TRANSPORT](experiments/20261211_s3r_exotic_pulse_transport_conflict/REPORT.md) : 30 038 clôtures ; 55,640 %, le routeur remonte à 55,678 % mais reste sous CUT.
+
 - [J+1 : COMPENSATION PARTIELLE DES LOBES](experiments/20261211_s3r_d1_partial_lobes/REPORT.md) : Huit clôtures, un seul motif TRAIN ; aucun ajustement.
 
 - [H+1 : COMPENSATION PARTIELLE DES LOBES](experiments/20261211_s3r_exotic_partial_lobes/REPORT.md) : 75 clôtures dont neuf nouvelles ; 55,717547 %, même score que la durée.
