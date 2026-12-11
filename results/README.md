@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : CYCLE STRICT ENTRE TROIS DISTRIBUTIONS DE RANGS](experiments/20261211_s3r_d1_interleaved_rank_cycle/REPORT.md) : 12 clôtures et au plus 18 TRAIN : pas de fit du bras principal ; TWIN inchangé à 54,521 %.
+
 - [H+1 : CYCLE STRICT ENTRE TROIS DISTRIBUTIONS DE RANGS](experiments/20261211_s3r_exotic_interleaved_rank_cycle/REPORT.md) : 55,738 % contre CUT 55,714 % ; 400 clôtures. Le simple classement transitif fait mieux.
 
 - [J+1 : REGRET DU ROUTAGE À DEUX CURSEURS](experiments/20261211_s3r_d1_two_cursor_regret/REPORT.md) : 53,360 % contre TWIN 54,521 % ; 588 clôtures. Variante locale 54,843 % brute et non confirmée.
