@@ -1,0 +1,108 @@
+{
+  "gates": {
+    "dynamic": {
+      "2015": {
+        "actions": 117,
+        "allowed": true,
+        "gain": 0.07732288232523717,
+        "intercept": 0.0036363920221486813,
+        "lower": 0.04603753019795094
+      },
+      "2016": {
+        "actions": 120,
+        "allowed": true,
+        "gain": 0.0789016454876844,
+        "intercept": 0.0036363920221486813,
+        "lower": 0.044748104284353704
+      }
+    },
+    "static": {
+      "2015": {
+        "actions": 21,
+        "allowed": false,
+        "gain": 0.012564758124201034,
+        "intercept": 0.0004489059780121303,
+        "lower": -0.005759238504405215
+      },
+      "2016": {
+        "actions": 39,
+        "allowed": false,
+        "gain": -0.0012094164139951624,
+        "intercept": 0.0004489059780121303,
+        "lower": -0.02029751975808306
+      }
+    }
+  },
+  "n_gate": {
+    "2015": 345,
+    "2016": 346
+  },
+  "n_train": 703,
+  "pooled": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.03418218005527239,
+          0.018824889017954056
+        ],
+        "delta": -0.0068585888937561235,
+        "lower_corrected": -0.03685055693041126
+      },
+      "cross-dynamic_ungated": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "lower_corrected": 0.0
+      },
+      "cross-static_gated": {
+        "ci95": [
+          -0.03418218005527239,
+          0.018824889017954056
+        ],
+        "delta": -0.0068585888937561235,
+        "lower_corrected": -0.03685055693041126
+      },
+      "cross-static_ungated": {
+        "ci95": [
+          -0.015819943184346937,
+          0.03827188251025491
+        ],
+        "delta": 0.011660868211553765,
+        "lower_corrected": -0.018754008701650043
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5383470360300675,
+        "brier": 0.2472916968994942,
+        "changed_vs_reference": 657
+      },
+      "dynamic_ungated": {
+        "ba": 0.5383470360300675,
+        "brier": 0.2472916968994942,
+        "changed_vs_reference": 657
+      },
+      "static_gated": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "static_ungated": {
+        "ba": 0.5266861678185137,
+        "brier": 0.24837835572369182,
+        "changed_vs_reference": 295
+      }
+    }
+  },
+  "protocol": "D1-1232-two-year-calibration-gate",
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "source_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8"
+}
