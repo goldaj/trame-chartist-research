@@ -1,0 +1,3 @@
+# GRAM · Fermeture de deux canaux en ordre imbriqué
+
+Deux canaux A/B. Un événement ouvre ou ferme son type. Une fermeture n’est valable que pour le dernier type ouvert ; une mauvaise fermeture ou observation absente réinitialise. Interdire l’ouverture du même type déjà actif. Première fermeture revenant à pile vide après avoir vu les deux types emboîtés. Enregistrer durée et type extérieur. Témoins : support et histogramme identiques, fermeture croisée, et lecture non typée. Vérifier exhaustivement sur huit événements, pas de fit, pas de marché.
