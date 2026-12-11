@@ -1,0 +1,3 @@
+# D1-1232 · Deux validations antérieures, sans réajustement
+
+Reprendre les variables, estimateurs, folds du repère, règle de passage et origine D1-1231. Même apprentissage du correcteur (2013–14 avec purge de 20 jours), même modèle, puis vérifier séparément 2015 et 2016, chacun avec purge finale de 20 jours. Admission uniquement avec au moins 30 changements, gain et borne inférieure mensuelle 95 % strictement positifs **chaque année**. Comparer à TWIN sans abstention sur 2017–21 ; publier les scores des témoins statique/dynamique non filtrés sans les sélectionner. Aucune réserve 2022–26, aucune nouvelle grammaire. Deux replays CPU.
