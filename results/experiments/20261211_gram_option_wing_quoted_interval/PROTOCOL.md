@@ -1,0 +1,5 @@
+# GRAM · Deux ailes, même maturité, trois issues certains/indécidable
+
+Pour chaque paire call/put d'une même échéance, entourer le delta absolu 25 par les deux cotations bilatérales positives et les plus proches strictement en dessous/dessus (une cotation exactement 25 peut suffire). Aucune extrapolation. Toutes les lignes doivent être strictement reçues avant l'origine, à âge maximal 120 s. Interpoler séparément les extrémités bid et ask avec les mêmes poids positifs, puis produire l’intervalle call−put. Un signe strictement positif/négatif est retenu lorsque l'intervalle l'établit ; zéro exact distinct d’une bande qui touche zéro ; absence distincte de l'indécidable. Le côté inversé signe la réflexion. Cela encadre un calcul d’IV interpolée, sans affirmer que le portefeuille est exécutable ni que le sous-jacent est prévisible.
+
+Fixture simple : niveaux d'IV synthétiques, delta symétrique 20/30, spreads variables ; comparer au signe du milieu seul en énumérant 3^8 cotations possibles, vérifier exactitude des extrema en parcourant les coins. Tester refus de maturité différente, extrapolation et futur à l’origine. Aucun prix de marché, fit ni score.
