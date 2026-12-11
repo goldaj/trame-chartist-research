@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : HORLOGES PRIX/VOLUME CROISÉES](experiments/20261211_s3r_exotic_paired_excursion_clocks/REPORT.md) : 55,727 % contre CUT 55,714 % ; 912 clôtures aux pas 7 ou 9. Volume retardé devant.
+
 - [J+1 : DEUX BOUCLES EFFACÉES D’EFFORTS OPPOSÉS](experiments/20261211_s3r_d1_opposite_erased_loops/REPORT.md) : 31 clôtures et 35 TRAIN principal, pas de fit. Avec 2012, 53,766 % contre TWIN 54,521 %.
 
 - [H+1 : DEUX BOUCLES EFFACÉES D’EFFORTS OPPOSÉS](experiments/20261211_s3r_exotic_opposite_erased_loops/REPORT.md) : 55,713 % contre CUT 55,714 %, 1 253 clôtures. Aucun gain.
