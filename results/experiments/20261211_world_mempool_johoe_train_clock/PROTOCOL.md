@@ -1,0 +1,1 @@
+Comparer cinq fenêtres UTC de cinq minutes fixées autour du début documenté du 16 décembre 2016 et de l’embargo TRAIN H+1. Une réponse vide n’est pas un mempool vide. Calculer une borne haute du nombre d’origines TRAIN si le début documenté est confirmé, sans prétendre à une couverture exhaustive. Aucun test de marché.
