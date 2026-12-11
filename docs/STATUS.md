@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **499 grammaires distinctes**, **2 360 cycles et audits** (1231 horaires, 1129 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **499 grammaires distinctes**, **2 361 cycles et audits** (1231 horaires, 1130 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1130](../results/experiments/20261211_s3r_d1_unique_excursion_rephase/REPORT.md) : Excursion réphasée J+1 : 53,639 % contre 54,521 % TWIN ; 318 fermetures. Témoin de durée supérieur au routage du token.
 - [H1-1231](../results/experiments/20261211_s3r_exotic_augmenting_chain_avalanche/REPORT.md) : Chaîne de réaffectation : 55,672 % contre CUT 55,714 % ; 372 fermetures. Port H+1 sans gain.
 - [D1-1129](../results/experiments/20261211_s3r_d1_lyndon_sign_countermovement/REPORT.md) : Contremouvement de Lyndon prix/signe, port J+1 : 53,648 % contre 54,521 % TWIN ; le routage histogramme reste à 54,300 %. Même famille que LYNDONCUT.
 - [H1-1230](../results/experiments/20261211_s3r_exotic_unique_excursion_rephase/REPORT.md) : Excursion à phase unique : 55,692 % contre CUT 55,714 %, 8 646 fermetures. Pas de gain.
