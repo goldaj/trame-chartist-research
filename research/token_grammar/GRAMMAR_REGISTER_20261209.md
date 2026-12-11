@@ -1,4 +1,4 @@
-# Registre · 517 grammaires distinctes vérifiées au sens retenu
+# Registre · 518 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -661,3 +661,5 @@ Retour de faisabilité de contraintes de différence dans un cycle de phases ; l
 - [H1-1251](../../results/experiments/20261211_s3r_exotic_preclosure_winner_certificate/REPORT.md) **CHOIX DE PARSEUR AVANT CLÔTURE** : premier état non terminal où, pour deux prochaines lettres hypothétiques, une seule grammaire peut obtenir la première clôture et aucune égalité n’est possible ; l’absence de clôture reste permise.
 
 - [H1-1252](../../results/experiments/20261211_s3r_exotic_prequential_phrase_transfer/REPORT.md) **TRANSFERT DE PHRASE SUR CLAUSE DISTINCTE** : première fin répétant deux fois une paire unique choisie exclusivement sur son bloc d’apprentissage causal, différente du comptage préquentiel Markov ou de la simple répétition ABAB.
+
+- [H1-1253](../../results/experiments/20261211_s3r_exotic_quantile_summary_certainty/REPORT.md) **CERTITUDE PAR QUANTILES DE BLOCS** : premier signe du cumul déterminé après ambiguïté avec min, médiane basse et max de blocs, distinct des extrema seuls, de la médiane haute et du cumul non compressé.
