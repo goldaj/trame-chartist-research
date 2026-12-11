@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **399 grammaires distinctes**, **2 117 cycles et audits** (1109 horaires, 1008 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **399 grammaires distinctes**, **2 118 cycles et audits** (1109 horaires, 1009 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : PLACEMENTS MINIMAUX](../results/experiments/20261211_s3r_d1_split_jobs_repairs/REPORT.md) : 61 frontières fixes ; 54,063 %, mêmes décisions sans le champ.
 - [H+1 : PLACEMENTS MINIMAUX](../results/experiments/20261211_s3r_exotic_split_jobs_repairs/REPORT.md) : 1 793 frontières fixes ; 55,729 %, sous la durée seule.
 - [J+1 : CONFLIT DE CONTIGUÏTÉ](../results/experiments/20261211_s3r_d1_split_jobs/REPORT.md) : 61 clôtures ; 54,063 % contre 54,521 % TWIN.
 - [H+1 : CONFLIT DE CONTIGUÏTÉ](../results/experiments/20261211_s3r_exotic_split_jobs/REPORT.md) : 1 793 clôtures ; 55,733 %, sous la durée seule.
