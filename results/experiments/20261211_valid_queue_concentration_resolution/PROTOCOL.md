@@ -1,0 +1,1 @@
+Normaliser l’indice de concentration et la part. Vérifier invariance à l’échelle par doublement. Perturber le dernier histogramme par transfert d’une unité vers la tranche adjacente. Comparer égalité stricte à tolérance 1/8, et rapporter l’augmentation brute du nombre de déclenchements. Pas de score BTC.
