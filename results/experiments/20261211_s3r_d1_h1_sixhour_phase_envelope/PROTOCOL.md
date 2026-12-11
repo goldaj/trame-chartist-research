@@ -1,0 +1,3 @@
+# D1-1213 · Renversement des phases à J+1
+
+Porter la règle H1-1314 sur douze tranches de 6 h (72 rendements fermés avec ancrage t−2d). Premières inversions strictes entre phases orthogonales, et normalisation uniquement sur le préfixe. Témoins histogramme, durée, fenêtre fixe et permutation du milieu. Référence TWIN sur 1 826 jours ; Ridge sur 2013–16 (primaire) ou 2015–16 (auxiliaire), embargo 20 jours. Précontrôle UTC, fixture d’absence de fuite, deux exécutions. Réserve fermée.
