@@ -1,0 +1,3 @@
+# Rejeu d’aire par poids avant et après
+
+Sans intégrer les trapèzes, exprimer le coefficient de chaque déplacement comme la somme des durées après lui moins la somme des durées avant lui. Contrôler la même frontière sur tous les mots et préfixes, l’invariance sous changement d’unité temporelle, et l’antisymétrie par renversement simultané des deux suites. Compter aussi tout instant déplacé par la garde d’accord. Aucun ajustement.
