@@ -1,0 +1,5 @@
+# H1-1334 · Deux retours de barrière n’améliorent pas CUT
+
+Sur **43 800 origines** : CUT **55,714 %**, forme seule **55,612 %**, comptes et attente **55,624 %**, règle d’ordre **55,592 %**, témoin de lecture renversée **55,672 %**. Delta primaire −0,122 point, IC mensuel [−0,243 ; +0,001]. **15 501** origines possèdent au moins une boucle close ; **2 685** en ont au moins deux. L’ordre ne bat ni le témoin ni CUT. Ajustement chronologique sur 43 056 origines couvertes, retour à CUT ailleurs. La fixture préserve les émissions d’un préfixe et ne ferme pas une sortie sans retour.
+
+Deux replays identiques et réserve fermée. Nouveau test, **pas d’ajout canonique tant que la distinction avec FULCRUM n’est pas vérifiée**. [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/h1_dual_barrier_race_1334.py) · [Métriques](metrics.json). Commande `python -m research.token_grammar.h1_dual_barrier_race_1334`.
