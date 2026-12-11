@@ -1,0 +1,3 @@
+# D1-129 — Audit descriptif des branches sans parent
+
+Rejouer les deux blocs TRAIN 2015 et 2016, avec 20 jours d'embargo et les portes du premier audit, sans choisir de nouvelle porte. Pour chaque profondeur 2–4 et observation admise dont la première lettre ne franchit pas la porte, comparer perte logarithmique parent de profondeur 1 vs racine, enfant vs ce parent et enfant vs racine. Compter aussi les différences de signe. Les mêmes blocs ayant sélectionné les portes, aucun écart n'est un test de généralisation. Pas de calcul MONITOR ni réserve, pas de nouveau fit hors tables historiques fixées.
