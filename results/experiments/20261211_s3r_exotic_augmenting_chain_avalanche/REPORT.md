@@ -1,0 +1,5 @@
+# H1-1231 — Chaîne de réaffectation
+
+La nouvelle lettre doit rendre possible un lien de plus entre deux voix ordinales, mais seulement en déplaçant au moins deux liens déjà fixés. Le test utilise trois lettres prix en demandes et jusqu’à quatre en réponses, sans bougie future. Le [contrôle indépendant](../20261211_valid_augmenting_chain_avalanche/REPORT.md) accorde le parcours alternant et l’énumération exhaustive. Deux exécutions identiques sur 43 800 origines.
+
+**55,672 % contre 55,714 % pour CUT**, différence −0,042 point [−0,144 ; +0,066]. Les **372 fermetures (0,85 %)** se produisent toutes à la sixième lettre dans cette configuration. Le témoin de durée et l’histogramme ont la même exactitude globale. En ne corrigeant que sous la règle, 55,708 % sur le support complet, 17 décisions changées. Aucun gain établi, pas de réajustement ni d’ouverture de la réserve. Le nombre de réaffectations étant constant au seuil atteint, il ne constitue pas un champ informatif ici.
