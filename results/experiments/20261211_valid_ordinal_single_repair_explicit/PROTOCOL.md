@@ -1,0 +1,1 @@
+Vérifier la perte de réparation de GRAM en retirant explicitement chaque lettre de chaque préfixe et en recherchant les motifs au moyen du minimum à gauche du pic. Tester ensuite la réparation par deux lettres exactement au moment de la première fermeture, et compter la garde adjacente. Aucun BTC.
