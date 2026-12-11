@@ -1,0 +1,3 @@
+# D1-1005 · Triangles à pivot fixe
+
+Port exact de H1-1105. Aux mêmes frontières D1-1004, ajouter réciprocités et triangles orientés, comparer au même mot sans triangles et au mot sans les deux champs. Témoins durée, premier cycle, réciprocité et retard déjà connu. Fixture des 4 096 graphes, 1 826 origines, agrégation de 24 H1 entières sur UTC, coupe t−2j, embargo 20j, cible et TWIN figés. TRAIN primaire 2013–16 et fenêtres alternatives. Précontrôle UTC, deux replays CPU, intervalles par mois. Réserve fermée. Commande : `PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/cycle_vertex_triangles_d1_1005.py experiments-local/cycle_vertex_triangles_d1_1005/a` et `/b`.
