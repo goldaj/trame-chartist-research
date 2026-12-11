@@ -1,0 +1,7 @@
+# GBTC : ne pas supposer que toutes les clôtures sont à 16 h
+
+[Calendrier historique NYSE](https://ir.theice.com/press/news-details/2018/NYSE-Group-Announces-2019-2020-and-2021-Holiday-and-Early-Closings-Calendar/default.aspx) : six séances US écourtées en 2019–2021 figurent dans les [757 cours GBTC récupérés](../20261211_d1_gbtc_quote_basis/REPORT.md), tous étiquetés 9 h 30. Le calendrier NYSE **ne prouve pas** l'horloge du titre OTCQX, et la [source OTC de fin de journée](https://www.otcmarkets.com/market-data/reference-and-pricing-data/end-of-day-data) confirme que la publication du fichier et le moment de la clôture sont distincts. Les six dates sont donc un garde-fou conservateur, pas une reconstruction du marché OTC.
+
+Contraste mécanique : comparer rendement relatif GBTC contre BTC échantillonné à 16 h New York sur toutes les dates, puis à 13 h sur ces six dates uniquement et 16 h ailleurs. Sur les **12 fenêtres** qui touchent ces séances, un signe change et l'écart de rendement relatif atteint **2,12 points** (0,70 point absolu en moyenne). Ce n'est pas un test de prévision, mais cela justifie soit un témoin de sensibilité, soit l'exclusion des deux fenêtres adjacentes aux séances ambiguës pour un pilote sur clôtures normales. La publication réelle du cours utilisé reste à qualifier, ne pas utiliser l'étiquette 9 h 30.
+
+Rejouer `PYTHONPATH=. python audit.py cache-gbtc.json` avec l'archive Bitstamp H1 de TRAME. Timestamps et conversion DST explicites ; aucun prix ou résultat par séance publié, réserve intacte.
