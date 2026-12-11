@@ -1,0 +1,7 @@
+# GRAM · Le dictionnaire local admet deux lectures de même coût
+
+Les six signes immédiatement avant le segment fournissent un dictionnaire figé de leurs sous-mots contigus de longueur 2 ou 3. Dans les neuf signes suivants, compter les segmentations complètes par nombre de fragments, sans lire au-delà du préfixe. Après un premier préfixe à analyse unique d’au moins deux fragments, fermer au premier préfixe qui se lit d’au moins deux façons à **nombre de fragments identique**. Pas de recodage du dictionnaire ni de choix de la lecture après le futur. Ce sont des analyses de dictionnaire, pas des réductions algébriques de lettres.
+
+Dictionnaire `100000` : `00,000,10,100`. Segment `100000000` ferme à cinq, car on peut lire `10|000` ou `100|00` après la lecture unique de `1000`. Son témoin `010000000`, même dictionnaire et même histogramme, ne ferme pas. Sur les 32 768 couples dictionnaire/segment exhaustifs, 13 458 clôtures ; l’inversion du segment (dictionnaire intact) change la frontière pour 13 604 couples. Cas anticipé : ne pas confondre deux analyses de coûts différents avec une ambiguïté à coût égal.
+
+Pour H+1/J+1 : garder durée, âge de la lecture unique, coût commun et nombre de lectures de ce coût ; choisir le plus petit coût en cas de plusieurs ex æquo. Comparer à l’histogramme et la durée, à la première ambiguïté sans égalité de coût, au dictionnaire inversé et au premier retour de parseur sans conflit. Aucune donnée BTC ; rejeu `node research/trame_parallel/gram_local_equal_cost_parse.js`.
