@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **554 grammaires distinctes**, **2 491 cycles et audits** (1296 horaires, 1195 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **555 grammaires distinctes**, **2 492 cycles et audits** (1297 horaires, 1195 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1297](../results/experiments/20261211_s3r_exotic_paired_block_vote_phase/REPORT.md) : Vote selon deux phases : 55,717 % contre CUT 55,714 %, décisions identiques à la durée seule.
 - [D1-1195](../results/experiments/20261211_s3r_d1_switch_revisit_escape/REPORT.md) : Alternance revisite/échappée : 53,555 % contre TWIN 54,521 %, devant les deux règles fixes mais sans gain global.
 - [H1-1296](../results/experiments/20261211_s3r_exotic_switch_revisit_escape/REPORT.md) : Alternance revisite/échappée : 55,598 % contre CUT 55,714 %, sous la règle d’échappée fixe.
 - [D1-1194](../results/experiments/20261211_s3r_d1_deferred_lexicon_availability/REPORT.md) : Lexique à coupes différées : 51,436 % contre TWIN 54,521 % ; durée et âge seuls 54,317 %.
