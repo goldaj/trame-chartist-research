@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1217](experiments/20261211_s3r_d1_h1_sixhour_prefix_repeat/REPORT.md) : Dictionnaire après deux mots identiques : 52,334 % contre TWIN 54,521 %, fixe 53,580 %.
+
 - [H1-1318](experiments/20261211_s3r_exotic_m1_prefix_sync_suffix/REPORT.md) : Suffixe synchronisé : 55,654 % contre CUT 55,714 %, probabilités identiques à l’état initial arbitraire sur le même suffixe.
 
 - [D1-1216](experiments/20261211_s3r_d1_h1_sixhour_adaptive_prefix_lexicon/REPORT.md) : Dictionnaire adaptatif : 52,606 % contre TWIN 54,521 %, dictionnaire fixe 53,580 %.
