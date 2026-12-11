@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : COMPENSATION PARTIELLE DES LOBES](experiments/20261211_s3r_d1_partial_lobes/REPORT.md) : Huit clôtures, un seul motif TRAIN ; aucun ajustement.
+
 - [H+1 : COMPENSATION PARTIELLE DES LOBES](experiments/20261211_s3r_exotic_partial_lobes/REPORT.md) : 75 clôtures dont neuf nouvelles ; 55,717547 %, même score que la durée.
 
 - [J+1 : LOBES OPPOSÉS](experiments/20261211_s3r_d1_cancelled_lobes/REPORT.md) : Trois clôtures, un seul motif TRAIN ; aucun ajustement.
