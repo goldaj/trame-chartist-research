@@ -1,0 +1,3 @@
+# GRAM · Reflets obtenus par des effacements incompatibles
+
+Lire chaque lettre comme un couple (signe, forte/faible amplitude). Un préfixe est réparable sur un canal s’il admet un palindrome après effacement d’au plus une lettre. Même effacement sur les deux canaux équivaut à réparer le mot à quatre lettres. Après un premier préfixe réparable conjointement, fermer au premier préfixe réparable séparément pour les deux canaux, mais impossible conjointement. Fixer la limite à huit lettres, énumérer 65 536 mots et comparer à suppression de l’accord initial, premier échec conjoint et ordre inversé. Chercher même histogramme et frontière différente. Aucune donnée marché.
