@@ -1,0 +1,3 @@
+# Validation par contraintes séquentielles
+
+Compter les mots compatibles avec une programmation dynamique ne portant que les deux derniers bits. Chaque nouvel indice impose le signe fin s’il est observé et la majorité d’un triplet seulement quand celui-ci est clos. Vérifier les cinq projections du protocole GRAM exhaustivement à toutes les longueurs 4–10. Compter les premiers préfixes par phase et les reprises d'ambiguïté. Aucun modèle, aucun marché.
