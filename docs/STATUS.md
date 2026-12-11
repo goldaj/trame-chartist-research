@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **401 grammaires distinctes**, **2 123 cycles et audits** (1112 horaires, 1011 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **401 grammaires distinctes**, **2 124 cycles et audits** (1112 horaires, 1012 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : MÉMOIRE LOCALE RÉPÉTÉE](../results/experiments/20261211_s3r_d1_second_order_repeated/REPORT.md) : 84 clôtures ; 54,029 % contre 54,521 % TWIN.
 - [H+1 : MÉMOIRE LOCALE RÉPÉTÉE](../results/experiments/20261211_s3r_exotic_second_order_repeated/REPORT.md) : 2 704 clôtures ; 55,693 % contre 55,714 % CUT.
 - [J+1 : CERTIFICATS TRIPLES](../results/experiments/20261211_s3r_d1_monotone_triples/REPORT.md) : 25 frontières fixes, chacune à un certificat ; aucune décision changée.
 - [H+1 : CERTIFICATS TRIPLES](../results/experiments/20261211_s3r_exotic_monotone_triples/REPORT.md) : 515 frontières fixes ; 55,670 %, aucune décision changée.
