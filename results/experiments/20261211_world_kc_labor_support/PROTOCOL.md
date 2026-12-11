@@ -1,0 +1,3 @@
+# WORLD — Support des éditions LMCI après 2016
+
+Pré-enregistrement : utiliser les 29 publications TRAIN de 2014–16 et 60 nouvelles publications 2017–21 (la 61e du MONITOR est l’édition de décembre 2016 reportée au 1er janvier). Sans charger le BTC ni relire les cibles, compter par année les couples niveau/momentum hors de leurs bornes marginales, hors de l’enveloppe convexe TRAIN et hors des couples de signes vus. Comparer boîte et enveloppe à tolérance 10⁻¹² dans les unités de la série. Deux relectures CPU. Le diagnostic peut révéler une extrapolation mais ne mesure pas sa responsabilité dans le mauvais score et ne sert pas à sélectionner un nouvel ajustement sur MONITOR.
