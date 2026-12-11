@@ -1,0 +1,5 @@
+# H1-1172 — le symbole le plus reçu perd la première place à long terme
+
+Neuf rendements ternaires : signe uniquement si la magnitude dépasse la médiane des 24 précédents, sinon neutre. Compter transitions lissées d’une unité dans les neuf cellules, puis identifier premier état strict au nombre d'entrées et au poids stationnaire avec lignes normalisées. Première divergence stricte de longueur 4–9 précédée d'un accord strict. Champs durée, deux classements et marge entière ; témoins histogramme, durée seule, premier désaccord sans garde antérieure, retard, mèche et masquages. [Fixture exhaustive](../20261211_gram_stationary_leader_split/REPORT.md), faible soutien : ne pas ajuster sous 40 clôtures TRAIN.
+
+BTC Bitstamp cache épinglé, CUT, 43 800 origines 2017–21 ; fin d’info t−3H, embargo 20 h, TRAIN 2013–16 et fenêtres 2015–16/2012–16. Même Ridge et budget ; réplication byte à byte des agrégats, aucune prédiction par cas publiée ni accès à la réserve. `PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/stationary_leader_split_h1_1172.py experiments-local/stationary_leader_split_h1_1172/a`.
