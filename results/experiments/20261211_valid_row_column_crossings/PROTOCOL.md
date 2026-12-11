@@ -1,0 +1,3 @@
+# VALID — redondance des champs de tri croisé
+
+Sur les 3^10 paires ternaires du test gelé et chaque préfixe 2–5, calculer les tableaux explicites puis le même écart à partir d'un tableau de contingence en comparant les excès des deux côtés aux seuils 1 et 2. Vérifier si L1 est le double du déplacement de la ligne des niveaux hauts, et si présence/ampleur se calculent du seul histogramme joint de ce préfixe. Distinguer d'un histogramme de la fenêtre complète et distinguer l'existence de croisements du même seuil. Pas de nouveau fit ni marché. `node research/trame_parallel/valid_row_column_crossings.js`.
