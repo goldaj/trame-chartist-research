@@ -1,0 +1,3 @@
+# WORLD · Étendre la qualification spot–perpétuel aux 24 mois d’avant réserve
+
+Douze mois 2020 puis douze 2021, sans sélection des mois selon résultats, mêmes archives publiques Binance et champs que le pilote de deux mois. Télécharger ZIP et checksum de chaque mois explicitement pré-2022, taille plafonnée, quatre connexions au plus. Agréger couverture des heures H1, statut et SHA, classes de déséquilibre ±5 % par année et désaccord des deux instruments. Ne pas traiter une archive absente comme un flux nul. Aucune évaluation BTC ou de rentabilité, pas d’ordre, réserve fermée. Relecture sans accès réseau sur sources locales.
