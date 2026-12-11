@@ -1,0 +1,7 @@
+# WORLD — Or de Londres et ouverture NYSE Arca
+
+Sur 1 566 dates en semaine, avant retrait des jours fériés, **100 (6,39 %) ont 90 min** entre l’ouverture américaine théorique et le début de l’enchère londonienne PM, au lieu de **30 min**. Dans cette plage, coder PM systématiquement à 10 h New York avance artificiellement l'enchère d'une heure. Coder toujours 15 h UTC la retarde au contraire d'une heure sur **920 dates (58,75 %)**. La clôture Arca intervient cinq heures après le début d’enchère durant le décalage, six heures sinon. Ces écarts proviennent des règles d’heure d’été différentes, pas d’un changement de marché.
+
+La [LBMA (annonce 2015)](https://www.lbma.org.uk/articles/the-new-lbma-gold-price-successfully-launched-on-20th-march-2015) définit l’horaire de l’enchère ; les [heures Arca](https://www.nyse.com/trade/trading-information) et les règles [britannique](https://www.legislation.gov.uk/uksi/2002/262/made/data.xht) et [américaine](https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst) donnent les horloges. La [FAQ LBMA](https://www.lbma.org.uk/prices-and-data/lbma-gold-price/lbma-gold-price) distingue la mise en ligne publique avec délai jusqu’à minuit le jour de l’enchère : le **début d’enchère ne valide pas la disponibilité d’un prix**. Aucun prix distribué, aucune séance exceptionnelle prédite, aucun score BTC.
+
+[Protocole](PROTOCOL.md) · [Métriques](METRICS.json) · [Code](../../../research/trame_parallel/world_gold_dst_crossclock.js).
