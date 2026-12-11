@@ -1,0 +1,5 @@
+# Mempool : de quoi se compose le remplissage après un bloc ?
+
+Deux exécutions identiques sur les deux semaines qui recoupent le journal d’arrivée indépendant. Après une baisse et sans nouveau bloc pendant 20 à 30 minutes, **la part haute remonte dans les 56 cas**. Son sens ne départage donc aucun des cas, comme le sens de la taille seule. En revanche, la part médiane des tranches élevées dans l’augmentation nette est **12,61 %** en octobre 2019 (35 cas) et **5,45 %** en avril 2020 (21 cas). La part à la fin dépasse celle d’avant le bloc dans 42 cas sur 56 ; ce n’est donc pas systématique.
+
+La différence entre deux semaines ne permet pas de définir un régime. La couverture reste trop petite et sélectionne les intervalles longs entre blocs ; pas de test BTC, pas de nouveau seuil, pas de changement de référence. Calculs et empreintes des archives joints.
