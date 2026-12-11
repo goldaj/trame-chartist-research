@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : DIVERGENCE DE RANG MODULAIRE](experiments/20261211_s3r_exotic_modular_rank_break/REPORT.md) : 15 510 clôtures ; 55,710 %, proche de CUT sans gain démontré.
+
 - [J+1 : ERREURS UNITAIRES CONTRE RAFALES](experiments/20261211_s3r_d1_burst_edit_clock_neutral/REPORT.md) : 149 clôtures ; 53,504 % global, route secondaire à 54,953 % brute, à auditer.
 
 - [H+1 : ERREURS UNITAIRES CONTRE RAFALES](experiments/20261211_s3r_exotic_burst_edit_clock_neutral/REPORT.md) : 3 179 clôtures ; 55,732 % contre 55,714 % CUT, écart non établi et pas de gain aux clôtures.
