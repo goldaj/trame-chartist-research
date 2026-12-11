@@ -1135,6 +1135,7 @@ Le [plan de reprise des langages chartistes](../research/token_grammar/NEXT_RESE
 - [Six grammaires refaites en ratios](experiments/20261205_s3r_ratios/REPORT.md) : 576 modèles, mêmes observations Bitcoin et comparaison appariée au rejeu précédent. [Protocole, encodeurs et outils](../research/s3r_ratios/README.md). Aucun test confirmatoire.
 
 ## Grammaires exotiques · 6 décembre 2026
+- [1097 TRANSPORTS OPPOSÉS](experiments/20261211_s3r_exotic_adjacent_swap_cancellation/REPORT.md) : 951 à frontières fixes ; 55,670 %, même score sans opposition et sous CUT.
 - [1096 DÉPLACER CONTRE REMPLACER](experiments/20261210_s3r_exotic_adjacent_swap_cost/REPORT.md) : 11 361 clôtures ; 55,670 % contre 55,714 % CUT et même score pour la durée seule.
 - [1095 RETOUR À L’ACCORD OR/XOR](experiments/20261210_s3r_exotic_boolean_xor_healing/REPORT.md) : 3 733 retours ; 55,702 % contre 55,714 % CUT et même score pour la durée seule.
 - [1094 RANG OR CONTRE XOR](experiments/20261210_s3r_exotic_boolean_xor_rank/REPORT.md) : 4 460 clôtures ; 55,709 % contre 55,714 % CUT et 55,704 % durée seule.
