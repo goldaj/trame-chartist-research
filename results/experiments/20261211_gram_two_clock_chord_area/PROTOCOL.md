@@ -1,0 +1,3 @@
+# Deux horloges, une trajectoire et deux aires
+
+Cumul de pas directionnels ±1 sur 8 lettres. Mesurer l’aire signée de la trajectoire par rapport à la corde connectant ses deux extrémités, une première fois avec 1 unité d’horloge par pas, une seconde fois avec 1 ou 3 selon la classe d’effort de la lettre. Détecter la première opposition stricte après un accord non nul. Contrôles : retirer la garde, prendre le signe du déplacement à la place de l’aire uniforme, poids d’effort retardé d’un pas. Fixture exhaustive 4^8, sans cours ni réserve. Proposition de port réel : effort encodé par rang de volume déjà connu, métrique principale identique, distinguer poids de volume d'une mesure de temps physique.
