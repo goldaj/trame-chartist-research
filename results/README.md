@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : CONFLIT DU PREMIER ÉTAT STATIONNAIRE](experiments/20261211_s3r_d1_stationary_leader_split/REPORT.md) : 6 clôtures et 5 en TRAIN, sous le seuil de 40 ; aucun ajustement.
+
 - [H+1 : CONFLIT DU PREMIER ÉTAT STATIONNAIRE](experiments/20261211_s3r_exotic_stationary_leader_split/REPORT.md) : 68 clôtures ; 55,727 % brut contre 55,714 %, écart non établi.
 
 - [J+1 : PREMIÈRE RUPTURE D’ÉCHANGE](experiments/20261211_s3r_d1_exchange_failure/REPORT.md) : 1 340 clôtures ; 53,461 % contre 54,521 % TWIN, aucun gain.
