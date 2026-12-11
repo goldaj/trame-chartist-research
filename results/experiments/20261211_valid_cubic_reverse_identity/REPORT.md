@@ -1,0 +1,5 @@
+# Signature cubique : ce que le sens de lecture change réellement
+
+Le calcul indépendant par somme signée des triplets **A–B–A** concorde sur **492 664 préfixes à ordres 1 et 2 nuls**. Un segment fixé et son inverse ont le même terme cubique : l’inversion apparie chaque triplet à un triplet inverse, dont les facteurs sont les mêmes. Elle permute les deux termes du second ordre, donc conserve leur annulation. Tous les 1 048 576 mots vérifient l’identité terminale ; 1 560 ferment au terminal au sens de ce prédicat.
+
+La première frontière en revanche change sur **1 440 mots** ; les deux lectures ferment au moins une fois sur 1 608 mots. Un témoin « inverser le segment déjà fermé » est donc un alias exact et ne teste rien. La lecture inversée d’une fenêtre passée fixe contrôle le choix de frontière, pas le contenu du segment terminal. Pas de données ni de gain BTC.
