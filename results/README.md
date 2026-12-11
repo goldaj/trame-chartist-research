@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1221](experiments/20261211_s3r_exotic_fee_queue_tail_incomparability/REPORT.md) : Rupture de dominance des distributions de prix : 55,693 % contre CUT 55,714 %, 15 501 fermetures. Pas de gain.
+
 - [D1-1119](experiments/20261211_s3r_d1_lead_lag_matching_lock/REPORT.md) : Appariement retardé prix/volume : 54,300 % contre TWIN 54,521 % ; 190 fermetures. Pas de gain.
 
 - [H1-1220](experiments/20261211_s3r_exotic_constraint_memory_contradiction/REPORT.md) : Retour de faisabilité après contradiction : 55,717 % contre CUT 55,714 %, 4 425 fermetures. L’historique ne bat pas sa durée.
