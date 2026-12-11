@@ -1,0 +1,5 @@
+# VALID · L’ordre de toutes les paires est un simple moment temporel
+
+Pour deux signes binaires, la contribution « 0 avant 1 moins 1 avant 0 » de la paire i,j vaut exactement x_j−x_i. En sommant, le score sur le mot de longueur N est donc la somme de (2i−N+1) x_i (indice de départ 0). Cette quantité n’est pas une interaction au deuxième ordre, malgré le nombre de paires. C’est une somme pondérée par le temps. À N=10, les coefficients sont −9, −7, −5, −3, −1, 1, 3, 5, 7, 9. Au préfixe, la borne basse s’obtient en ajoutant tous les coefficients négatifs du suffixe, et la borne haute tous les positifs. Le calcul peut se maintenir en temps constant par lettre avec deux cumuls de table.
+
+Les **10 240 comparaisons préfixe/complétion** reproduisent les bornes, et la fixture donne les mêmes 362 clôtures aux longueurs attendues. La frontière de désaccord avec la majorité reste distincte ; inutile de créer une autre grammaire basée sur le même premier moment sous un nom différent. Aucun nouvel ajustement. Rejeu `node research/trame_parallel/valid_forced_pair_linear_identity.js`.
