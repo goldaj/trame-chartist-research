@@ -1,0 +1,9 @@
+# VALID · Inventaire ciblé des anciens agrégateurs de jour
+
+Suite à [D1-1200](../20261211_valid_d1_close_clock_replay/REPORT.md), recherche de la forme « construire 24 heures en avant à partir de minuit » dans 2 773 scripts Python locaux de recherche. **Douze fichiers** portent le motif ciblé : cinq ports récents rectifiés et sept implémentations historiques. Ce n'est pas un audit exhaustif de toute ambiguïté d'horodatage.
+
+- **D1-864 à 869** : les fonctions utilisent les heures de clôture H1 comme si elles représentaient le début et prennent la veille avec un intervalle de 00 h à 23 h sur ce repère. Elles utilisent une bougie décalée d'une heure par rapport à la journée UTC complète. **Différence avec les quatre ports récents** : les fenêtres ciblent déjà des jours antérieurs à la coupure interne t−2, donc ce motif ne révèle pas la journée cible ; le dernier groupe est même terminé une heure avant la coupure annoncée. Ne pas réutiliser les anciens scores comme strictement UTC sans harmonisation.
+- **D1-871** convertit les timestamps de fin en timestamps d'ouverture par `ht-tr.H1` avant d'utiliser la même technique. Ce n'est pas le même défaut ; c'est la version déjà rectifiée du cadrage lattice.
+- Contrôles ponctuels non concernés par ce motif : D1-1186 contruit ses fenêtres H1 en arrière depuis t−2 jours ; les transferts nominaux Bitstamp et Bitfinex utilisent soit les 24 clôtures finissant à minuit, soit une bougie native dont la clé a été avancée du début à la fin UTC. 
+
+Pour éviter de refaire l'erreur : [contrat des clôtures multi-échelles](../20261211_gram_utc_multiscale_cut_contract/REPORT.md). Les six anciennes archives ne sont pas un candidat retenu pour la cible de 60 %. Rejouer avant toute comparaison qui demanderait leur score normalisé et garder la distinction entre **décalage de bougie** et **anticipation de la cible**.
