@@ -1,0 +1,3 @@
+# H1-1116 — Extrémités contre tendance de rang
+
+Première opposition entre signe dernier–premier et Kendall, dont la tendance Kendall survit au retrait individuel de chacune des observations. Sept symboles de rendement tercilisés sur 24 bougies strictement antérieures. Fixture 20/2 187 ; témoin faible, durée à support constant, fenêtre retardée appariée, marge masquée et contrôle volume. Comparer à CUT sur 43 800 origines, TRAIN 2013–16 et fenêtres alternatives : la rareté des événements limite la conclusion. t−3 h, embargo 20 h, deux rejeux séquentiels, 60 s au plus, réserve 2022–26 fermée. Évaluer uniquement les probabilités agrégées.
