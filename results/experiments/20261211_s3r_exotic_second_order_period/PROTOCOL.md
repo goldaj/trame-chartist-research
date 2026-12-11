@@ -1,0 +1,3 @@
+# H1-1113 · Période et contexte
+
+Aux frontières fixes H1-1112, ajouter plus courte période compatible, signe extrapolé de la période et désaccord avec l’extrapolation des deux derniers signes. Aucun suffixe lu pour ces trois champs. Contrôles mot sans ces champs, période seule, signe de période seul et retard libre/apparié. Fixture 4 096 mots et 208 fermetures, périodes 3/4/7 et 32 divergences. 43 800 origines, CUT/cible figés, t−3 h, embargo 20 h, TRAIN 2013–16 et fenêtres alternatives. Deux replays ; réserve fermée. Commande : `PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/second_order_period_h1_1113.py experiments-local/second_order_period_h1_1113/a` et `/b`.
