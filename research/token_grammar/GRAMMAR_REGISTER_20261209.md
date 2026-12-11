@@ -1,4 +1,4 @@
-# Registre · 551 grammaires distinctes vérifiées au sens retenu
+# Registre · 552 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -729,3 +729,5 @@ Retour de faisabilité de contraintes de différence dans un cycle de phases ; l
 - [H1-1292](../../results/experiments/20261211_s3r_exotic_two_token_scheduled_bands/REPORT.md) Coupe du token suivant fixée à l’ouverture par les deux derniers tokens clos : seuils asymétriques sur répétition de signe, symétriques si opposition ou neutralité.
 
 - [H1-1293](../../results/experiments/20261211_s3r_exotic_diameter_norm_witness_break/REPORT.md) Fermeture de la première perte d'une corde de diamètre commune aux normes euclidienne et de Manhattan, sur une trajectoire diagonale signée/amplitude.
+
+- [H1-1294](../../results/experiments/20261211_s3r_exotic_linear_approximation_disjoint/REPORT.md) Une seule règle effectivement évaluée : divergence du nombre de segments optimaux sous contrainte d’erreur pic/moyenne ; le témoin tout désaccord est un alias ici, l’écart à cardinalité égale n’a aucun support.
