@@ -1,0 +1,3 @@
+# VALID · Vérifier l’horloge LMCI à H+1
+
+Suite indépendante de D1-1238. Conserver les 89 vintages LMCI, leurs preuves de date et la même tête de correction que le pilote neutre, échantillon de 43 800 CUT et rapport après deux relectures CPU. Le `t` du lot supervise le rendement à la clôture ; joindre exclusivement à `t−1 h`, en amont et aussi avec témoin de retard supplémentaire **24 h** (pas 1 h). Compter les éditions inadmissibles du pilote initial puis publier les comparatifs CUT, calendrier, signes, valeurs et retards. Pas de nouvelle sélection ni accès 2022–26 ; ne pas incrémenter un compteur de grammaire.
