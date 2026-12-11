@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **499 grammaires distinctes**, **2 364 cycles et audits** (1233 horaires, 1131 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **499 grammaires distinctes**, **2 365 cycles et audits** (1233 horaires, 1132 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1132](../results/experiments/20261211_s3r_d1_cubic_order_return/REPORT.md) : Retour cubique J+1 : 1 fermeture sur 1 826 jours ; 1 en TRAIN long, 3 en étendu. Aucun ajustement, TWIN inchangé.
 - [H1-1233](../results/experiments/20261211_s3r_exotic_cubic_order_return/REPORT.md) : Retour cubique : 73 fermetures sur 43 800 origines, mais seulement 35 en TRAIN long. Aucun ajustement du token, CUT inchangé.
 - [D1-1131](../results/experiments/20261211_s3r_d1_half_tick_fractional/REPORT.md) : Métronome demi-bougie J+1 : 53,741 % contre TWIN 54,521 %, 166 fermetures ; les gains de routage sont exploratoires et minuscules.
 - [H1-1232](../results/experiments/20261211_s3r_exotic_half_tick_fractional/REPORT.md) : Métronome demi-bougie : 55,664 % contre CUT 55,714 % ; 3 757 fermetures. Le témoin histogramme local bat le token local.
