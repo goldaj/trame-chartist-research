@@ -1,0 +1,5 @@
+# H1-1333 · L’ordre du désaccord ne bat pas son histogramme
+
+Sur **714** heures appariées, CUT **55,252 %**, prix seul **52,961 %**, histogramme frais **54,686 %**, confirmation annulable **53,683 %**, témoin par inversion **53,692 %**. Delta primaire contre CUT −1,568 point, intervalle descriptif de cinq blocs [−2,940 ; −0,255]. Témoin à trois heures 52,877 % avec confirmation. La clôture non linéaire apporte moins que les comptes et ne surclasse pas le témoin renversé. La portée est limitée à un mois par rôle, sans preuve générale.
+
+714 TRAIN, 714 MONITOR, deux replays identiques et réserve fermée. Mécanisme transféré, aucun ajout au compteur en cours de réconciliation. [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/h1_cancellable_flow_1333.py) · [Métriques](metrics.json). Commande `python -m research.token_grammar.h1_cancellable_flow_1333`.
