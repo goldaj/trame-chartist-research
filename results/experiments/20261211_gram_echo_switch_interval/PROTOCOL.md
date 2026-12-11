@@ -1,0 +1,3 @@
+# GRAM — Bascule d’écho certaine, instant incertain
+
+Deux prédicteurs binaires internes : répétition du signe précédent, répétition du signe à deux pas. Sur le préfixe 6–12, calculer les erreurs déjà observables de chacun et toutes les bascules à deux prédictions au moins de chaque côté. Fermer au premier préfixe où une bascule unique améliore de deux erreurs ou plus le meilleur prédicteur fixe, tous les optima ont la même orientation mais au moins deux dates sont ex æquo. Énumérer tous les 4 096 mots et leurs compléments. Les labels sont internes au préfixe terminé, pas les futures directions BTC. Aucun fit ni marché.
