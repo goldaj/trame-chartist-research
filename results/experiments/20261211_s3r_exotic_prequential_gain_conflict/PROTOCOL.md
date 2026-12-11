@@ -1,0 +1,3 @@
+# H1-1227 — gain de code et conflit de signe
+
+Deux codes préquentiels lissés, global et conditionné par l’amplitude précédente, évaluent les signes connus. Fermer au gain de code conditionnel (comparaison entière exacte) avec conflit strict de prochaine orientation, après déficit du code conditionnel. Coder durée, bits arrondis au huitième, signe et âge. Comparer gain seul, conflit seul, sans garde, durée et histogramme, inversion, volume et mèche retardée. 43 800 origines, CUT gelé, TRAIN chronologique avec embargo, veto t−3 h, réserve fermée.
