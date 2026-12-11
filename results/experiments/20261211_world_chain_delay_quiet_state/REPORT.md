@@ -1,0 +1,5 @@
+# WORLD · Le mot réseau change souvent en un jour
+
+Sur **1 822 dates**, le mot à deux composantes ne se répète qu’à **257 (14,11 %)** entre les scénarios de deux et trois jours de retard. Au moins une voix inverse son signe dans **785 cas (43,08 %)**. Le seuil neutre est franchi 166 fois dans chaque sens : un simple taux de couverture ne montre pas la rotation. Accord densité **31,39 %**, frais par transfert **37,10 %**. Aucune conclusion BTC : seule l’heure de publication exacte ou un test robuste aux deux scénarios permettrait une suite prédictive crédible.
+
+La première lecture a rejeté un cache sous une autre empreinte ; le ZIP/JSON utilisé ensuite correspond exactement au pin du protocole d’intensité. Deux relectures identiques, aucun ajustement ni accès à la réserve. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/world_chain_delay_quiet_state.py) · [Métriques](metrics.json).
