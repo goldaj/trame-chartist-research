@@ -3,7 +3,8 @@
 ## 10 décembre : reprise H+1 et J+1
 
 - **Rectification d’horloge D1** : les scores initiaux de D1-1191, 1194, 1195, 1198 et 1199 sont remplacés par [le rejeu des vraies clôtures UTC](../results/experiments/20261211_valid_d1_close_clock_replay/REPORT.md). Les références et les calculs horaires ne changent pas.
-- **577 grammaires distinctes**, **2 543 cycles et audits** (1322 horaires, 1221 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **577 grammaires distinctes**, **2 544 cycles et audits** (1323 horaires, 1221 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1323](../results/experiments/20261211_s3r_exotic_m1_dual_clock_edge/REPORT.md) : Bords opposés temps/volume à H+1 : 55,646 % contre CUT 55,714 %, même score sans type.
 - [D1-1221](../results/experiments/20261211_s3r_d1_h1_dual_clock_edge/REPORT.md) : Bords opposés sous temps/volume : 52,826 % contre TWIN 54,521 %, seulement 25 fermetures.
 - [H1-1322](../results/experiments/20261211_s3r_exotic_m1_hull_vertex_exchange/REPORT.md) : Sommet révélé : 55,581 % contre CUT 55,714 %, témoin secondaire deux ancres/short 55,761 % brut, non promu.
 - [D1-1220](../results/experiments/20261211_s3r_d1_h1_hull_vertex_exchange/REPORT.md) : Sommet révélé après retrait d’ancre : 53,725 % contre TWIN 54,521 %, durée seule 53,047 %.
