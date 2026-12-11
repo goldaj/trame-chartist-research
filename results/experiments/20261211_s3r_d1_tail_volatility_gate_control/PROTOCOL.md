@@ -1,0 +1,3 @@
+# D1-1123 — seuils simples face à la porte du croisement
+
+Comparer l'histogramme actuel routé par D1-1121 au même histogramme routé par volatilité sur 24 jours et écart interquartile, hauts et bas. Seuils fixés sur TRAIN 2013–16 avant MONITOR pour atteindre la fréquence TRAIN du croisement. Ne pas retoucher la fréquence MONITOR ni les autres paramètres. 1 826 jours, veto t−2 jours, TWIN gelé, contrôle UTC strict, embargo et deux replays privés, réserve fermée. Audit, pas de nouveau canon.
