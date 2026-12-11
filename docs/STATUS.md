@@ -5,7 +5,8 @@
 - **Priorité du 11 décembre :** [diagnostic du plateau et prochaine stratégie](../research/token_grammar/PRIORITE_SORTIE_PLATEAU_20261211.md). H+1 : tester l’apport de données réellement distinctes ; J+1 : corriger sélectivement les erreurs du repère, sur validation chronologique stricte.
 
 - **Rectification d’horloge D1** : les scores initiaux de D1-1191, 1194, 1195, 1198 et 1199 sont remplacés par [le rejeu des vraies clôtures UTC](../results/experiments/20261211_valid_d1_close_clock_replay/REPORT.md). Les références et les calculs horaires ne changent pas.
-- **580 grammaires distinctes**, **2 555 cycles et audits** (1328 horaires, 1227 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **580 grammaires distinctes**, **2 556 cycles et audits** (1328 horaires, 1228 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1228](../results/experiments/20261211_s3r_d1_balanced_repair_gate/REPORT.md) : Verrou équilibré avant 2017 : rejette les deux sens et conserve TWIN 54,521 %, correcteur sans verrou 53,046 %.
 - [H1-1328](../results/experiments/20261211_s3r_h1_candle_freshness_paired/REPORT.md) : Fraîcheur à horloge corrigée : 55,362 % à t−5 min, 55,649 % à t−3 h, CUT 55,714 %.
 - [D1-1227](../results/experiments/20261211_s3r_d1_oof_residual_router/REPORT.md) : Correction ciblée hors plis : 52,247 % contre TWIN 54,521 %, 517 décisions changées.
 - [D1-1226](../results/experiments/20261211_s3r_d1_h1_ticket_mixed_meter/REPORT.md) : Délais mixtes transférés à J+1 : 0 fermeture TRAIN et 0 sur 1 826 jours ; aucun ajustement.
