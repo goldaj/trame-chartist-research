@@ -1,0 +1,3 @@
+# GRAM · Rapprochement à source typée, même âge
+
+Deux canaux A/B à grille commune, chacun peut émettre une unité signée. Les oppositions simultanées d’une même bougie se neutralisent d'abord. Une unité règle une position opposée ; priorité à la date la plus ancienne et, seulement en cas d’égalité, à A ou à B selon la lecture. Expirer avant rapprochement à âge deux. Coder la première divergence de soldes d’expiration par source. Une observation manquante réinitialise. Témoins : identités effacées, une source seule, même source dupliquée. Exhaustif sur tous les couples ternaires de longueur cinq ; ne pas proposer d’ajuster si les lectures ne diffèrent que par un alias. Sans données de marché.
