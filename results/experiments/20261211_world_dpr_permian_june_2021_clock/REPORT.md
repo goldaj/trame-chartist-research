@@ -1,0 +1,7 @@
+# WORLD · horloge et PDF Permian de juin 2021
+
+**Juin qualifié au 14 juin local.** L’[archive HTML de l’EIA](https://www.eia.gov/petroleum/drilling/archive/2021/06/) contient une virgule typographique de trop, mais le [PDF officiel](https://www.eia.gov/petroleum/drilling/archive/2021/06/pdf/dpr-full.pdf) confirme les valeurs 4 607 → 4 663 milliers de barils/jour, et un [compte rendu publié le 14 juin à 21 h CDT](https://oilprice.com/Latest-Energy-News/World-News/US-Shale-Oil-Production-Set-To-Grow-By-38000-Bpd-Next-Month.html) rapporte déjà les mêmes chiffres. C’est une borne publique (15 juin 02 h UTC), pas une heure officielle de mise en ligne. L’annonce prospective du 21 juin figurant en mai ne date pas la parution réelle. La date de création du PDF ne sert pas au modèle.
+
+Horloges prudentes : H 15 juin à 06 h UTC, J 16 juin à 00 h UTC. Un contrôle plus retardé autour du 21 juin peut vérifier la sensibilité sans modifier le millésime. La révision inter-éditions de la valeur de juin est +18 milliers de barils/jour : ne pas confondre avec la projection de +56 vers juillet. **54 éditions MONITOR 2017–juin 2021** sont maintenant qualifiées. Aucune jointure avec BTC ni aucun fit ici.
+
+Le premier script exigeait un nom et les chiffres sur la même ligne ; la v2 reconnaît la page Permian avant de vérifier les nombres. Deux sorties identiques ; `PYTHONPATH=. python research/trame_parallel/world_dpr_permian_june_2021_clock_v2.py`. Les fichiers d’origine sont épinglés par SHA-256, non modifiés.
