@@ -1,0 +1,5 @@
+# H1-1149 — Excursions permutées à trigrammes conservés
+
+Port du test GRAM : première lettre neutre puis quatre neutres successifs délimitant les trois intervalles sur au plus onze bougies. Même alphabet ternaire ±10 % de la plage de bougie, comme H1-1148. À la quatrième lettre neutre, échanger les deux intervalles extrêmes de mêmes extrémités, distincts et non vides. Si inversion stricte du signe du moment centré, fermer à cette date, sinon aucune clôture. Token : durée, moment brut, variation après permutation, différence de durée entre les deux intervalles. Masquer la variation (même durée et mêmes autres champs) et comparer à la seule éligibilité, durée, histogramme, retard et mèches. Fixture exhaustive (177 147 mots, 1 016 clôtures).
+
+Même historique épinglé, CUT et Ridge, TRAIN 2013–16 et fenêtres alternatives, retard t−3 h, embargo 20 h, MONITOR 43 800 origines. Minimum de 40 clôtures TRAIN par bras de frontière, sinon pas d’ajustement de ce bras. Deux relectures CPU mono-fil, 60 s au total, IC mois ; réserve fermée, aucun ordre.
