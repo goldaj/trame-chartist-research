@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1223](experiments/20261211_s3r_exotic_cartesian_equal_depth_fork/REPORT.md) : Arbres de profondeur égale : 55,731 % contre CUT 55,714 %, 5 671 fermetures. Durée seule devant.
+
 - [D1-1121](experiments/20261211_s3r_d1_fee_queue_tail_incomparability/REPORT.md) : Rupture de dominance : 53,520 % contre TWIN 54,521 %, 580 fermetures. Local brut 55,071 %, mais histogramme 55,122 %.
 
 - [H1-1222](experiments/20261211_s3r_exotic_euler_bag_ambiguity/REPORT.md) : Ambiguïté de reconstruction des transitions : 55,704 % contre CUT 55,714 %, 4 088 fermetures. Pas de gain.
