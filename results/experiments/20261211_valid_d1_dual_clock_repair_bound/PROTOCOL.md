@@ -1,0 +1,3 @@
+# VALID · Ce que l’on peut gagner en ne modifiant TWIN que sur le motif
+
+Cohorte figée 1 826 jours D1-1221, mêmes prévisions TWIN et seuil par origine, aucun nouveau fit. Recalculer les 25 fermetures à partir de la source égale (UTC, SHA), et la condition plus large de record strict prolongé à un préfixe 4–12. Vérifier l’inclusion. Construire l’oracle purement rétrospectif qui corrige tous les faux TWIN et n’altère rien d’autre, séparément par masque. Comparer à 60 % en précision équilibrée, avec dénominateurs de tous les jours. Mesurer aussi la contribution des corrections/dégradations réellement observées pour le modèle D1-1221 (à l’intérieur et à l’extérieur du motif). Aucun nouveau candidat ni accès aux données réservées. Deux exécutions identiques.
