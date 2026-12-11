@@ -1,0 +1,1 @@
+Comparer les deux trajectoires extrêmes à l'énumération GRAM sur 4^8 mots. Fixer ±2, remplacer chaque lettre faible par les deux orientations possibles. Comparer frontière, première certification et signe, puis contrôler la permutation systématique des deux lettres faibles. Aucun marché.
