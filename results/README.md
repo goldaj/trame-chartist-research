@@ -202,6 +202,7 @@
 Ce répertoire centralise l'index, les analyses nouvelles et l'archivage durable. Les rapports historiques restent au chemin d'origine pour ne pas briser les références. Aucun fichier de résultats brut n'a été reconstitué à partir d'une simple synthèse.
 
 ## Recherche parallèle sur la direction D1
+- [1006 CONTRADICTION ENTRE TRIPLETS](experiments/20261211_s3r_d1_betweenness_obstruction/REPORT.md) : 546 clôtures ; 53,106 % contre 54,521 % TWIN.
 - [1005 TRIANGLES À PIVOT FIXE](experiments/20261211_s3r_d1_cycle_vertex_triangles/REPORT.md) : 258 clôtures avec triangles ; 53,698 % contre 54,521 % TWIN.
 - [1004 SOMMET COMMUN AUX CYCLES](experiments/20261211_s3r_d1_cycle_vertex_bottleneck/REPORT.md) : 397 clôtures ; 53,639 % contre 54,521 % TWIN.
 - [1003 CHOIX DE RECOLORATION](experiments/20261211_s3r_d1_online_coloring_repairs/REPORT.md) : 1 à 4 réparations possibles ; 53,800 %, mêmes décisions sans le champ.
