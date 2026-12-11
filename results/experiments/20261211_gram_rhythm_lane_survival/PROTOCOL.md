@@ -1,0 +1,3 @@
+# Couloirs contre-rotatifs, repos non consécutifs
+
+Chaque lettre ouvre deux voies adjacentes parmi quatre. Deux trajectoires concurrentes tournent en sens opposés ; à un pas elles avancent d'une voie ou se reposent, jamais deux repos de suite. On ferme dès trois lettres si une des deux orientations devient impossible après une lecture commune possible. Enregistrer durée, orientation, multiplicité des voies terminales et délai depuis la dernière coexistence. Comparer repos libres, rotation obligatoire, ordre inversé, histogramme sans découpage. Réflexion : même durée et signe opposé. Énumérer tous les mots de longueur 8. Aucun marché.
