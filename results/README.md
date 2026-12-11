@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1240](experiments/20261211_s3r_exotic_binary_recurrence_order_jump/REPORT.md) : Saut d’ordre minimal de récurrence : 55,693 % contre CUT 55,714 %, 5 353 fermetures, sans gain.
+
 - [D1-1138](experiments/20261211_s3r_d1_braided_coarse_majorization/REPORT.md) : Majorisation tressée J+1 : 53,673 % contre TWIN 54,521 %, 86 fermetures ; routage exploratoire 54,614 %.
 
 - [H1-1239](experiments/20261211_s3r_exotic_braided_coarse_majorization/REPORT.md) : Majorisation tressée : 55,706 % contre CUT 55,714 %, 2 005 fermetures ; pas de gain établi.
