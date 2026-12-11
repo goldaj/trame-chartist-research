@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **511 grammaires distinctes**, **2 389 cycles et audits** (1245 horaires, 1144 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **512 grammaires distinctes**, **2 390 cycles et audits** (1246 horaires, 1144 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1246](../results/experiments/20261211_s3r_exotic_disjoint_factorization/REPORT.md) : Deux factorisations disjointes : 55,691 % contre CUT 55,714 %, 10 295 fermetures ; pas de gain.
 - [D1-1144](../results/experiments/20261211_s3r_d1_void_isolation/REPORT.md) : Isolement à J+1 : 15 fermetures, 6 cas TRAIN long ; aucun ajustement du candidat, TWIN 54,521 % inchangé.
 - [H1-1245](../results/experiments/20261211_s3r_exotic_void_isolation/REPORT.md) : Isolement d’une case vide : 55,725 % contre CUT 55,714 %, 335 fermetures ; durée seule et lecture inverse légèrement devant.
 - [D1-1143](../results/experiments/20261211_s3r_d1_paired_lag_sign_bounds/REPORT.md) : Bornes couplées J+1 : 54,012 % contre TWIN 54,521 %, 220 fermetures ; aucune amélioration.
