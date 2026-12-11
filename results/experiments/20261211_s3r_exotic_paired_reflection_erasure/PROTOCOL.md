@@ -1,0 +1,5 @@
+# H1-1204 · Reflets à effacements incompatibles
+
+Lire chaque lettre comme signe plus amplitude haute/basse. Un canal est réparable s'il peut devenir un palindrome en effaçant au plus une lettre. Après un premier préfixe réparable conjointement, fermer dès que signe et amplitude sont encore réparables séparément mais exigent des suppressions différentes. Encodage durée, retard depuis accord, coût d’effacement conjoint et coûts marginaux codés par deux bits. Témoins : sans coût conjoint ; durée seule ; premier échec conjoint ; conflit sans accord avec et sans contenu ; ordre inverse, histogramme, volume et fenêtre décalée. Fixtures 65 536 mots et portée exhaustive GRAM/VALID.
+
+43 800 origines BTC/USD Bitstamp, même cible H+1 et CUT, fenêtres jusqu’à t−3 h, TRAIN 2013–16 et fenêtres alternatives 2015–16/2012–16, embargo 20 h. Correcteur Ridge gelé, Brier et précision équilibrée commune, deux replays CPU exacts, bootstrap mensuel. Aucun prix ou pronostic individuel publié, réserve 2022–26 fermée.
