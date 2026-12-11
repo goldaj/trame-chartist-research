@@ -1,0 +1,3 @@
+# H1-1130 — Bascule d’écho certaine à date floue
+
+Préfixes de signes corps 6–12. Comparer échos à un et deux pas uniquement sur les signes internes déjà connus. Première bascule qui économise deux erreurs face au meilleur expert fixe, même orientation pour tous les optimums mais plusieurs dates possibles. Code durée, direction, largeur, première date. Contrôles durée seule, direction seule, toutes bascules, orientation unique, date unique, fenêtre retardée, mèche et contexte. 40 motifs minimum TRAIN pour activer la correction, t−3 h, embargo 20 h, trois fenêtres TRAIN, 43 800 origines, deux replays, réserve fermée.
