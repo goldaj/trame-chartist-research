@@ -1,0 +1,3 @@
+# VALID · Désaccord réentrant et accord préalable
+
+Évaluer directement les trois polynômes en base dyadique exacte (au plus dix lettres, aucune approximation flottante de ces fractions). Comparer premier désaccord central avec et sans précédent accord des trois mémoires. Énumérer tous les mots de longueur dix et leurs préfixes ; publier premier contre-exemple le cas échéant. Mesurer aussi la part précédée d’un accord immédiat et le nombre de nouveaux préfixes dont le score le plus proche de zéro est à moins de 1/64. Aucun ajustement marché.
