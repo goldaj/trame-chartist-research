@@ -1,0 +1,3 @@
+# WORLD · Le gain de mémoire dépend-il de la cadence ?
+
+Même BTC–S&P–PAXG, signes avec ±0,1 %, mêmes 120 transitions TRAIN et 207 MONITOR que le test de prochain mot. Comparer produit marginal et Markov épinglés, sans nouvel hyperparamètre. Mesurer bits/mot et précision exacte par durée du dernier mot connu (23–25 h, autre). En audit seulement, croiser avec la durée du mot réellement suivant ; cette durée n’entre jamais dans la décision. Les groupes doivent partitionner les 207 cas et reconstruire les agrégats. Aucun nouveau fit sur MONITOR ni accès à la réserve.
