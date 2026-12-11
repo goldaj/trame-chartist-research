@@ -1,0 +1,3 @@
+# Première matrice de concordance impossible
+
+Trois paires A/B, A/C, B/C sont observées à des instants exclusifs. Une lettre désigne une paire puis un produit de deux signes ±1 ; son estimation est la moyenne des produits disponibles. Quand au moins deux reçus par paire existent, fermer au premier déterminant strictement négatif après un préfixe admissible. La diagonale vaut 1. Témoins : sans garde, triangle des produits négatifs, trois concordances positives. Fixture exhaustive 6^8, invariant : avec exactement les mêmes lignes observées pour les trois actifs, la matrice de moyennes des produits est un Gram et ne peut pas avoir de déterminant négatif. Aucun marché ; le futur port doit séparer fraîcheur réelle, masque synthétique et simple corrélation.
