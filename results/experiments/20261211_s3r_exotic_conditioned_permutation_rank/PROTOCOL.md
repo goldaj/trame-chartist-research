@@ -1,0 +1,5 @@
+# H1-1273 · Rangs conditionnés aux extrémités
+
+Avant fit. Fermer au premier mot de 5 à 8 lettres où le rang centré parmi permutations de même histogramme et le rang à deux extrémités fixées tombent dans des quartiles extrêmes opposés. Classement entier exact ; au moins 6 arrangements intérieurs. Fixe [GRAM](../20261211_gram_conditioned_permutation_rank/REPORT.md), [VALID](../20261211_valid_conditioned_rank_forced_borders/REPORT.md). Champs : durée, rang global et intérieur en huit classes, deux bords codés. Contrôles : mêmes bords/durée sans rangs, intérieur seul avec bords, quartile imposé et non imposé (première fermeture propre de chaque règle), histogramme, durée, médiane, canal et inverse.
+
+BTC Bitstamp épinglé, t−3 h, 43 800 origines, TRAIN 2013–16 et fenêtres alternatives, embargo 20 heures. Correction Ridge poids 0,5, CUT gelé, audit mensuel apparié, plancher de 40 fermetures TRAIN, deux rejouages plafonnés à 60 s chacun et un fil ; aucun prix ou résultat par cas publié. Réserve 2022–26 fermée.
