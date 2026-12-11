@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1315](experiments/20261211_s3r_exotic_m1_phase_dominance_tour/REPORT.md) : Tour des trois phases : 55,621 % contre CUT 55,714 %, histogramme 55,657 %.
+
 - [D1-1213](experiments/20261211_s3r_d1_h1_sixhour_phase_envelope/REPORT.md) : Enveloppes de phase : 51,877 % contre TWIN 54,521 %, histogramme 53,368 %.
 
 - [H1-1314](experiments/20261211_s3r_exotic_m1_phase_envelope_reversal/REPORT.md) : Enveloppes de phase : 55,540 % contre CUT 55,714 %, histogramme 55,672 %.
