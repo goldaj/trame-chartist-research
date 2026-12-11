@@ -1,0 +1,3 @@
+# VALID · Transfert nominal J+1, sans refit
+
+Avant calcul. Mettre en œuvre le [contrat GRAM](../20261211_gram_routed_d1_transfer_contract/PROTOCOL.md), garder le rideau pré-2022 et CTRL de dates UTC. Rejouer le score routé Bitstamp 55,639 %, figer exactement les 348 fermetures TRAIN 2013–16 et le Ridge du bras nominal, vérifier égalité arithmétique et empreinter ses paramètres. Aucun réajustement Binance. Comparer à support 2020–21 apparié : token et masque Bitstamp, puis Binance, deux contrôles à masque fixe croisé et cas discordants, tous sur labels et repère Bitstamp. Contrôle du volume factice, non utilisé par le bras nominal. Réserve fermée. Deux exécutions ≤60 s, mono-fil, scores agrégés seulement. USD/USDT confondu avec la place ; aucune validation hors temps.
