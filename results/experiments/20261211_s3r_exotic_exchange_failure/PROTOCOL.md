@@ -1,0 +1,5 @@
+# H1-1171 — première rupture d'échange
+
+Rendement signé et asymétrie normalisée de mèche ; codage neutre hors amplitudes supérieures à la médiane des 24 précédentes pour chaque voix, cinq bougies. Deux coupes ordinales distinctes se gênent si elles partagent exactement une coordonnée. Fermer au premier préfixe 3–5 où une forme centrale empêche d'ajouter chacun des deux membres d'une paire mutuellement compatible. Champs durée, nombre de témoins et positions relatives des centres. Contrôles histogramme joint, durée seule, premier préfixe avec au moins deux arêtes sans condition de structure, retard, version volume et ablations. [Fixture exhaustive](../20261211_gram_exchange_failure/REPORT.md).
+
+BTC Bitstamp cache épinglé, CUT, 43 800 origines 2017–21 ; fin d’info t−3H, embargo 20 h, TRAIN 2013–16 et fenêtres 2015–16/2012–16, ≥40 événements actifs avant fit. Même Ridge et budget ; réplication byte à byte des agrégats, aucune prédiction par cas publiée ni accès à la réserve. `PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/exchange_failure_h1_1171.py experiments-local/exchange_failure_h1_1171/a`.
