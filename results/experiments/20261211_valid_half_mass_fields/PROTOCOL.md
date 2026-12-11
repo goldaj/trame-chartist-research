@@ -1,0 +1,3 @@
+# VALID — quelles informations apporte vraiment la demi-masse fragmentée ?
+
+Une fois le préfixe nommé, vérifier si le nombre de demi-masses et leur cardinalité minimale se reconstruisent à partir de son seul histogramme par programmation dynamique, exhaustivement sur les 65 536 fixtures. Mesurer si les fragments minimaux y varient aussi à histogramme exact fixé. Diagnostiquer occurrences H+1 et J+1 et différences appariées des prédictions gelées si l’on retire la multiplicité, sans modifier aucun modèle. Attention : l’histogramme du préfixe et celui de la fenêtre complète ne sont pas la même information. Deux relectures, aucune lecture de la réserve. `PYTHONPATH=. python research/trame_parallel/valid_half_mass_fields.py a`.
