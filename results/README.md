@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1295](experiments/20261211_s3r_exotic_deferred_lexicon_availability/REPORT.md) : Lexique à coupes différées : 55,547 % contre CUT 55,714 % ; la dernière lettre seule est plus proche de CUT.
+
 - [D1-1193](experiments/20261211_s3r_d1_linear_approximation_disjoint/REPORT.md) : Coupes linéaires : zéro fermeture pour la règle fine, contrôle de compte 53,605 % sous TWIN 54,521 %.
 
 - [H1-1294](experiments/20261211_s3r_exotic_linear_approximation_disjoint/REPORT.md) : Coupes linéaires : zéro fermeture pour la règle fine ; témoin de divergence du nombre de coupes 55,629 %.
