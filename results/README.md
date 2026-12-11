@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : APPARIEMENTS SANS DOUBLE CHEMIN](./experiments/20261211_s3r_d1_disjoint_match_obstruction/REPORT.md) : 6 fermetures, 2 motifs en TRAIN, retour à TWIN sans ajustement.
+
 - [H+1 : APPARIEMENTS SANS DOUBLE CHEMIN](./experiments/20261211_s3r_exotic_disjoint_match_obstruction/REPORT.md) : 156 fermetures ; 55,658 % contre 55,714 % CUT et même score que les arêtes seules.
 
 - [J+1 : RÉPARATIONS D’ACCORD](./experiments/20261211_s3r_d1_three_way_delete_repair/REPORT.md) : 59 fermetures inchangées ; 53,088 % contre 53,326 % sans les champs et 54,521 % TWIN.
