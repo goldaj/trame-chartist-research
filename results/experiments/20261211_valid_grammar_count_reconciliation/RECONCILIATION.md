@@ -1,0 +1,5 @@
+# Réconciliation du compteur
+
+La divergence **+6** est antérieure aux six dernières entrées : [à 19 h 01 Strasbourg](https://github.com/goldaj/trame-chartist-research/commit/660ccb28f5b109f8690cebba89b6a124d7c7bc5a), il y avait **562** lignes au registre contre **568** au tableau, puis [à 19 h 33](https://github.com/goldaj/trame-chartist-research/commit/e7129f5a1efe2aada73327e906e8790f00ee2798) **568** contre **574**. Les sept instantanés intermédiaires concordent sur cet écart constant. À 05 h 13 les deux comptaient **422**. Cela distingue l’écart accumulé avant 19 h 01 d’un oubli des six ajouts tardifs. Le compteur public revient aux **574 lignes canoniques documentées**. Pour le prochain ajout : compter les lignes canoniques du registre après modification et reporter ce total, sans incrémenter à partir de STATUS ; le nombre de cycles reste indépendant. Les états historiques sont conservés par Git. Aucun résultat de prévision ne change et aucune grammaire n’a été supprimée.
+
+[Audit initial](REPORT.md).
