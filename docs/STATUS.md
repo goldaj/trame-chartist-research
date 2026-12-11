@@ -3,7 +3,8 @@
 ## 10 décembre : reprise H+1 et J+1
 
 - **Rectification d’horloge D1** : les scores initiaux de D1-1191, 1194, 1195, 1198 et 1199 sont remplacés par [le rejeu des vraies clôtures UTC](../results/experiments/20261211_valid_d1_close_clock_replay/REPORT.md). Les références et les calculs horaires ne changent pas.
-- **572 grammaires distinctes**, **2 533 cycles et audits** (1317 horaires, 1216 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **572 grammaires distinctes**, **2 534 cycles et audits** (1318 horaires, 1216 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1318](../results/experiments/20261211_s3r_exotic_m1_prefix_sync_suffix/REPORT.md) : Suffixe synchronisé : 55,654 % contre CUT 55,714 %, probabilités identiques à l’état initial arbitraire sur le même suffixe.
 - [D1-1216](../results/experiments/20261211_s3r_d1_h1_sixhour_adaptive_prefix_lexicon/REPORT.md) : Dictionnaire adaptatif : 52,606 % contre TWIN 54,521 %, dictionnaire fixe 53,580 %.
 - [H1-1317](../results/experiments/20261211_s3r_exotic_m1_adaptive_prefix_lexicon/REPORT.md) : Dictionnaire adaptatif : 55,668 % contre CUT 55,714 %, fixe 55,639 %.
 - [D1-1215](../results/experiments/20261211_s3r_d1_h1_sixhour_erasure_confirmation/REPORT.md) : Confirmation sous masque : 53,250 % contre TWIN 54,521 %, imputation zéro 53,529 %.
