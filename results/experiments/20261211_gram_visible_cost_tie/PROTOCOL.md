@@ -1,0 +1,3 @@
+# GRAM — Stabilité des égalités de chemins pondérés
+
+Pré-fixture : arêtes D1-1035, coût entier multiplié par 100, ajouter −1 ou +1 seulement aux arêtes de longueur >2 pour les deux témoins. Sans changer les graphes de visibilité, énumérer tous les mots ternaires de 4 à 8 lettres. Compter les minima multiples qui disparaissent, les bascules du statut de sommet obligatoire et donner une collision. Il s’agit d’une sensibilité à de petits changements de coût, pas d’une optimisation BTC. Comparaison exacte sans flottants, deux relectures synthétiques. Ne pas traiter les mots de longueurs multiples comme indépendants.
