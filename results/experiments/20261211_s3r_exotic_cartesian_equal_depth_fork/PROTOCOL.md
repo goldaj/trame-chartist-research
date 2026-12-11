@@ -1,0 +1,3 @@
+# H1-1223 — arbres de profondeur égale
+
+Deux arbres cartésiens par rang maximal, départage gauche/droite. Fermer au premier préfixe où la profondeur totale est égale mais celle pondérée par rang diverge, après un préfixe sans divergence de forme. Coder durée, magnitude, sens et âge. Comparer changement de forme seul, écart de poids sans égalité, sans garde, durée, histogramme, inversion, volume et mèches retardées. Fixtures exhaustives ; 43 800 origines, CUT gelé, TRAIN chronologique avec embargo, veto t−3 h, réserve fermée.
