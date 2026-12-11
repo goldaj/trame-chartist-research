@@ -1,0 +1,5 @@
+# H+1 · Carnet : la fraîcheur change le signe, la pondération surtout l’amplitude
+
+**40 origines appariées, seulement deux dates.** En fenêtre de 15 minutes avec marge de cinq minutes, couverture médiane **100 %**, minimum **98,45 %**, et signe robuste au temps absent pour **40/40**. Pondérer par durée plutôt que par message change la moyenne d’un écart absolu médian de **3,87 points**, sans inverser son signe sur ces 40 fenêtres (deux inversions avec l’ancien témoin). Le signe pondéré diffère entre marge de cinq minutes et de trois heures sur **19/40** origines.
+
+Le cache a été reconstitué depuis les URL publiques, puis les deux empreintes et deux relectures ont concordé. Aucun label, score ou preuve que la fraîcheur aide la direction du BTC. Qualifier plusieurs dates par rôle avant un test apparié. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/h1_bitstamp_quote_dwell_matched.py) · [Métriques](metrics.json).
