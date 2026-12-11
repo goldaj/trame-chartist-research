@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **415 grammaires distinctes**, **2 174 cycles et audits** (1137 horaires, 1037 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **416 grammaires distinctes**, **2 175 cycles et audits** (1138 horaires, 1037 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : CONFLIT DES ANCRES](../results/experiments/20261211_s3r_exotic_anchor_conflict/REPORT.md) : 14 361 clôtures ; 55,703 %, même précision équilibrée que la durée.
 - [J+1 : DISPERSION DES FILES](../results/experiments/20261211_s3r_d1_queue_dispersion/REPORT.md) : 224 motifs ; 54,249 %, sous TWIN et le témoin durée à 54,647 % brut.
 - [H+1 : DISPERSION DES FILES](../results/experiments/20261211_s3r_exotic_queue_dispersion/REPORT.md) : 6 099 motifs ; 55,704 %, mieux que l’ablation mais sous CUT et le retour simple.
 - [J+1 : BANDE DE VISIBILITÉ](../results/experiments/20261211_s3r_d1_visible_band/REPORT.md) : 392 clôtures, 164 fenêtres disjointes ; 53,928 %, sous TWIN.
