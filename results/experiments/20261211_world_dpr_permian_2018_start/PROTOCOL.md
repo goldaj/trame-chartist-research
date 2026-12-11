@@ -1,0 +1,3 @@
+# WORLD — suite des éditions MONITOR 2018 du DPR Permian
+
+Épingler janvier–juin 2018 sur les six pages originales EIA, décembre 2017 réutilisé comme pont depuis le cache déjà vérifié. Même protocole que [second semestre 2017](../20261211_world_dpr_permian_2017_end/PROTOCOL.md) : un appel de 7 s par URL, dates et en-tête d’époque, empreinte, uniquement disponibilité +1 jour à 06 UTC ou première clôture UTC quotidienne strictement après. Rapporter séparément signe imprimé et révision du même mois. Aucun fit ni lecture BTC. `PYTHONPATH=. python research/trame_parallel/world_dpr_permian_2018_start.py --fetch`
