@@ -87,9 +87,10 @@ def run(out):
     counts_by_class={}
     yv=y[common].astype(bool)
     for name,pred in arms.items():
-        fixed=(pred>=.5);orig=Q>=.5
+        fixed=(pred>p[common]);orig=Q>p[common]
         win=(fixed==yv)&(orig!=yv);lose=(fixed!=yv)&(orig==yv)
         counts_by_class[name]=dict(corrected=int(win.sum()),new_errors=int(lose.sum()),corrected_by_class=[int((win&(yv==k)).sum()) for k in (0,1)],lost_by_class=[int((lose&(yv==k)).sum()) for k in (0,1)])
+    assert all(v["corrected"]+v["new_errors"]==report["scores"][k]["changed_vs_reference"] for k,v in counts_by_class.items())
     counts=dict(stamp=int(st.sum()),bitfinex=int(bi.sum()),both=int((st&bi).sum()),stamp_only=int((st&~bi).sum()),bitfinex_only=int((bi&~st).sum()),different_frontiers=int(flags.sum()),
                 both_different_length=int((flags&bi&st).sum()))
     result=dict(common=int(common.sum()),pins=PINS,scale_mask_changes=scale_mask_changes,scale_field_changes=scale_field_changes,bitstamp_full_replay=raw,weights_sha256=sha256(np.r_[mu,sd,f].tobytes()).hexdigest(),
