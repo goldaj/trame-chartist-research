@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1299](experiments/20261211_s3r_exotic_learned_causal_cut_policy/REPORT.md) : Choix de la coupe appris sur TRAIN : 55,633 % contre CUT 55,714 %, au-dessus de la politique manuelle mais sous l’échappée fixe.
+
 - [D1-1197](experiments/20261211_s3r_d1_cross_lag_joint_reconstruction/REPORT.md) : Deux relations croisées : 53,427 % contre TWIN 54,521 %, routage 54,775 % seulement exploratoire.
 
 - [H1-1298](experiments/20261211_s3r_exotic_cross_lag_joint_reconstruction/REPORT.md) : Relations croisées nécessaires : 55,684 % contre CUT 55,714 %, au même score que sans polarité.
