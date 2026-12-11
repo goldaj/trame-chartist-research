@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : DEUX LECTURES SANS POINT FIXE](experiments/20261211_s3r_exotic_route_self_consistency/REPORT.md) : 55,715 % contre CUT 55,714 % ; 2 315 clôtures, histogramme à 55,720 %.
+
 - [J+1 : ROUTESHAPE ET TÉMOIN DE PERSISTANCE](experiments/20261211_s3r_d1_routeshape_persistence_control/REPORT.md) : 53,478 % contre TWIN 54,521 % ; témoin des deux signes 53,656 %, écart non établi.
 
 - [H+1 : ROUTESHAPE ET TÉMOIN DE PERSISTANCE](experiments/20261211_s3r_exotic_routeshape_persistence_control/REPORT.md) : 55,646 % contre CUT 55,714 % ; témoin des deux signes bruts 55,718 %. Famille déjà comptée.
