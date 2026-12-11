@@ -1,0 +1,3 @@
+# H+1 · Le flux ZEC apporte-t-il des corrections distinctes ?
+
+Rejouer les sorties gelées [trois votes ZEC/BTC](../20261211_h1_btc_zec_conflict/PROTOCOL.md) et [flux d’achats ZEC](../20261211_h1_zec_flow_conflict/PROTOCOL.md), aucun nouveau modèle. Cible, CUT, garde, sources et dates inchangés. Pour les 43 800 origines, union des réparations existantes, puis ajouter séparément le flux frais, témoin corps seul, et flux retardé. Mesurer réparations uniques restantes, et plafond oracle par classe. Décomposer aussi les ajouts selon qu’ils sont en zone de désaccord d’un vote existant ou hors de cette zone. L’oracle lit la cible et n’est pas une stratégie prédictive. Les tableaux par cas restent en mémoire ou hors dépôt ; aucun fit ni réserve.
