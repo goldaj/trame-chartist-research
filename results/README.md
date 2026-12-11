@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : PARETO NON SOUTENU](experiments/20261211_s3r_exotic_pareto_unsupported/REPORT.md) : 110 clôtures ; 55,661 %, même score que durée, histogramme et profondeur masquée.
+
 - [J+1 : DICTIONNAIRES CROISÉS](experiments/20261211_s3r_d1_cross_dictionary_clauses/REPORT.md) : 705 clôtures ; 53,724 %, même score sans écart des coûts, sous TWIN.
 
 - [H+1 : DICTIONNAIRES CROISÉS](experiments/20261211_s3r_exotic_cross_dictionary_clauses/REPORT.md) : 16 475 clôtures ; 55,722 %, moins que l’histogramme des demi-fenêtres.
