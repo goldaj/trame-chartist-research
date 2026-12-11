@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **523 grammaires distinctes**, **2 421 cycles et audits** (1261 horaires, 1160 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **524 grammaires distinctes**, **2 422 cycles et audits** (1262 horaires, 1160 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1262](../results/experiments/20261211_s3r_exotic_release_order_running_balance/REPORT.md) : Ordre partiel synthétique : 55,671 % contre CUT 55,714 % ; 11 816 fermetures fragiles.
 - [D1-1160](../results/experiments/20261211_s3r_d1_retrieval_metric_fracture/REPORT.md) : Fracture du rappel : 15 fermetures TRAIN long, pas de fit ; TWIN 54,521 % inchangé.
 - [H1-1261](../results/experiments/20261211_s3r_exotic_retrieval_metric_fracture/REPORT.md) : Fracture du rappel : 55,726 % contre CUT 55,714 %, témoin de durée au même score.
 - [D1-1159](../results/experiments/20261211_s3r_d1_alias_moments_histogram/REPORT.md) : Alias de moments : 54,105 % contre TWIN 54,521 %, aucune occurrence stricte en TRAIN.
