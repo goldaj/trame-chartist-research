@@ -1,0 +1,7 @@
+# WORLD · Profondeur Bitstamp ancienne : beaucoup plus d’heures, une horloge à vérifier
+
+Le [CSV CC BY 4.0 du collecteur](https://bitcoinpricedata.com/downloads/#bayesdata_bitstamp) correspond à l’empreinte officielle : **3 390 136** lignes, aucun doublon temporel ni retour arrière, du **17 décembre 2014 à 20:22 UTC** au **7 novembre 2015 à 09:29:25 UTC**. On observe 7 673 heures distinctes ; le plus long trou dépasse quatre jours et demi. Sur 7 786 origines candidates, avec validité maximale 30 s, **7 082** fenêtres fraîches (t−5 min) couvrent ≥90 % si l’on retire les ratios zéro ambigus, contre **7 585** si on les garde. Au témoin t−3 h, **7 118** contre **7 591**. Il y a **60 704** zéros, dont on ignore lesquels représentent une panne. On ne prolonge pas un échantillon à travers un trou.
+
+Ce ratio porte sur les 60 niveaux par côté, non sur la meilleure cotation de Tardis. La [méthode du collecteur](https://bitcoinpricedata.com/methodology/) fournit une date d’échantillon à la seconde, mais ne suffit pas à prouver l’instant où la profondeur était effectivement reçue. Le fichier est une édition rétrospective, à traiter séparément. Point ouvert avant toute prévision : retrouver l’ordre précis de lecture ticker/profondeur/écriture et vérifier compatibilité des pièces. Aucun BTC cible lu, aucun fit ni score, fichier brut non publié.
+
+`python research/trame_parallel/world_bitstamp_deep_archive.py /chemin/cache.csv.gz` · [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/world_bitstamp_deep_archive.py) · [Métriques](metrics.json).
