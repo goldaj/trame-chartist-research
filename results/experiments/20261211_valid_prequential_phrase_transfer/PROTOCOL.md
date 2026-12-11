@@ -1,0 +1,3 @@
+# Rejeu indépendant par runs et motifs de fin
+
+Pour une paire non homogène, les occurrences de la même paire ne se chevauchent pas ; pour AA, sommer les moitiés entières des runs homogènes. Avec quatre lettres de validation, deux occurrences non chevauchantes ne sont possibles que dans la forme ABAB. Former les préfixes acceptés sans simulation du scan initial, puis compter les fermetures et contrôler la fréquence d'ABAB sans apprentissage. Aucune donnée marché.
