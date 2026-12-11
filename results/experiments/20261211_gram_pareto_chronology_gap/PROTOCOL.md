@@ -1,0 +1,5 @@
+# GRAM · retard de chaîne de dominance à deux coordonnées
+
+Geler 11 décembre 07:18 UTC. Chaque lettre est un point de grille 4×4. Une chaîne avance sur au moins un axe sans reculer sur l’autre, et aucun doublon ne l’allonge. Dans un préfixe, comparer la plus longue chaîne en gardant l’ordre temporel et celle obtenue en réordonnant les points déjà vus. Fermer au premier retard chronologique d’au moins deux pas après une égalité antérieure de longueur ≥2. Les points ne sont jamais pris hors du préfixe, même en mode réordonné. Ni recherche d’un Pareto non soutenu ni deux registres à la suite d’un ordre scalaire : le nouveau test porte sur la perte à respecter l’ordre temporel dans une relation partielle.
+
+Vérifier sur les 16^5 mots à cinq lettres : tous les ensembles non vides atteints, DP et énumération, échantillon de vérification des chronologies, témoin mêmes marges et inversion. Contrôles marché ultérieurs : durée, histogramme, deux longueurs séparées, sens des axes contrôlé et voie retardée. Aucun prix, fit ou score BTC.
