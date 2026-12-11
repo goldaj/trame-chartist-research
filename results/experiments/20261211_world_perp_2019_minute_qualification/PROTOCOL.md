@@ -1,0 +1,3 @@
+# Qualification de novembre 2019 côté futures
+
+Seul mois choisi : 2019-11, pour retrouver une fenêtre indépendante antérieure aux deux novembre 2020–21 déjà étudiés et correspondant au cache spot. Vérifier archives Binance `BTCUSDT` USD-M/spot et checksums, unité de temps, sens des volumes, trous et frontières UTC. Acquisition bornée à 4 Mio pour un ZIP et 2 ko pour checksum. Intersection et décompte uniquement, aucun label ni accès 2022–26, ne prolonger aucun trou. Deux relectures du cache si archivage réussi. Ne vaut pas validation directionnelle.
