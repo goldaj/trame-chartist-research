@@ -1,0 +1,9 @@
+# WORLD · RECESS : au T4 2013, le retard n’est pas un choc de prévision
+
+Suite de [l'audit 2019–20](../20261211_world_spf_recess_vintage_clock/REPORT.md), ici sur la fenêtre historique TRAIN. Comparer les publications d'origine à date de marché, pas aux séries contemporaines agrégées.
+
+- Le [fichier d'horloge de la Philadelphia Fed](https://www.philadelphiafed.org/-/media/frbp/assets/surveys-and-data/survey-of-professional-forecasters/spf-release-dates.txt) date le **dépôt au 18 novembre 2013, la publication au 25**. Le shutdown a retardé cette édition, identifiée comme telle dans les notes historiques. Un calendrier « deuxième vendredi de novembre » aurait imputé les nouvelles données au 8 novembre, 17 jours trop tôt ; il s'agit d'un témoin naïf, pas d'une ancienne date annoncée.
+- Au [16 août 2013](https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/survey-of-professional-forecasters/2013/spfQ313.pdf?sc_lang=en#page=6), la moyenne de probabilité de croissance négative vaut 11,2 % pour T4 2013 et 11,7 % pour T1 2014. Au [25 novembre](https://www.philadelphiafed.org/-/media/frbp/assets/surveys-and-data/survey-of-professional-forecasters/2013/spfq413.pdf?la=en#page=6), 11,3 % et 11,1 % : le risque courant de T4 ne bouge que de +0,1 point à cible fixe ; celui de T1 est revu de −0,6 point. Comparer 11,2 % à 11,1 % sans dire que la cible a tourné n'est pas cette révision.
+- Au [14 février 2014](https://www.philadelphiafed.org/-/media/frbp/assets/surveys-and-data/survey-of-professional-forecasters/2014/spfq114.pdf?la=en#page=15), le risque de T1 2014 est 11,3 %, +0,2 point. Les éditions restent distinctes, âge du dernier signal calculé sur diffusion réelle, entrée au lendemain à minuit New York faute d'heure officielle attestée ici.
+
+Le fort retard du T4 2013 n'implique pas une forte surprise ; séparer âge, date de publication et contenu. Aucun ajustement BTC ni réserve.
