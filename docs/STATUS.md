@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **521 grammaires distinctes**, **2 416 cycles et audits** (1259 horaires, 1157 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **521 grammaires distinctes**, **2 417 cycles et audits** (1259 horaires, 1158 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1158](../results/experiments/20261211_s3r_d1_pending_match_expiry/REPORT.md) : Appariement à expiration : 53,758 % contre TWIN 54,521 %, histogramme routé au-dessus du candidat.
 - [H1-1259](../results/experiments/20261211_s3r_exotic_pending_match_expiry/REPORT.md) : Appariement à expiration : 55,735 % contre CUT 55,714 %, écart non établi ; pile au même score.
 - [D1-1157](../results/experiments/20261211_s3r_d1_pareto_split_gap/REPORT.md) : 53,555 % contre TWIN 54,521 % ; témoin durée 54,292 %.
 - [H1-1258](../results/experiments/20261211_s3r_exotic_pareto_split_gap/REPORT.md) : Front de découpages discontinu : 55,729 % contre CUT 55,714 %, écart non établi ; durée seule 55,726 %.
