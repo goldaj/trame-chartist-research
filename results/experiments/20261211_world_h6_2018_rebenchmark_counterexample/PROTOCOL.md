@@ -1,0 +1,1 @@
+Reprendre les quatre champs M2 du tableau 2 des éditions originales 18 et 25 janvier 2018 et comparer la variation semaine-sur-semaine par millésime et par raccord. Chercher un contre-exemple à l’inversion systématique des trois horizons ajustés observée en janvier 2016 et 2017. Aucun marché.
