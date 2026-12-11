@@ -1,0 +1,1 @@
+Vérifier sur les 13^3 états à trois tas le XOR de valeurs contre le résultat calculé directement à partir de tous les coups légaux. Vérifier la période sur les masses utilisées et un témoin parité avec garde identique. Fixture exhaustive 4^8, pas de prix ni fit.
