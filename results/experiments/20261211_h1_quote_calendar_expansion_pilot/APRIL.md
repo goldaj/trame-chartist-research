@@ -1,0 +1,5 @@
+# H+1 · Avril : la fraîcheur change la lecture sur 24 fenêtres
+
+Les deux nouveaux jours ont **40 fenêtres appariées**, chacune avec signe frais robuste au temps absent (couverture minimale **98,61 %**). La marge de 5 minutes et le témoin à trois heures divergent sur **24/40** signes, contre **8/40** les deux jours de janvier. La pondération par temps et par messages s’oppose trois fois, toutes en avril 2020. L’écart d’horloge marché/réception au 99e centile atteint **2,45 s** en avril 2020, contre **0,325 s** en avril 2021 ; garder l’horodatage de réception.
+
+Deux relectures identiques, aucun label ni ajustement. Quatre dates d’évaluation qualifiées sur huit prévues ; prochaines dates préfixées en juillet et octobre. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/h1_quote_calendar_expansion_pilot.py) · [Métriques](april.json).
