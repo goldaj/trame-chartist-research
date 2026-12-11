@@ -2,6 +2,7 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
+- **Rectification d’horloge D1** : les scores initiaux de D1-1191, 1194, 1195, 1198 et 1199 sont écartés en attendant le [rejeu des vraies clôtures UTC](../results/experiments/20261211_valid_d1_close_clock_replay/PROTOCOL.md). Les références et les calculs horaires ne changent pas.
 - **558 grammaires distinctes**, **2 499 cycles et audits** (1300 horaires, 1199 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
 - [D1-1199](../results/experiments/20261211_s3r_d1_async_world_refresh_barrier/REPORT.md) : Barrière de fraîcheur multiscalaire : 52,861 % contre TWIN 54,521 %, horloge 3 jours 54,360 %.
 - [H1-1300](../results/experiments/20261211_s3r_exotic_async_world_refresh_barrier/REPORT.md) : Barrière de fraîcheur multiscalaire : 55,628 % contre CUT 55,714 %, âge seul 55,687 %.
