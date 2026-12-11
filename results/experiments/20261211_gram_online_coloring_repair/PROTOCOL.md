@@ -1,0 +1,3 @@
+# GRAM · Réparer une coloration déjà engagée
+
+Dans les mêmes six intervalles et mêmes coupes, calculer le minimum exact de réaffectations d’intervalles pour rentrer dans les canaux 0…h−1, où h est le recouvrement maximal. La réaffectation du tout nouveau canal seule ne suffit pas : son intervalle touche déjà un intervalle dans chaque canal antérieur. Vérifier exhaustivement 6⁷ mots, la borne d’au moins deux modifications et chercher deux préfixes à même histogramme, longueur et recouvrement, mais un coût différent. Rejouer deux fois ; aucun marché. Commande : `node research/trame_parallel/gram_online_coloring_repair.js`.
