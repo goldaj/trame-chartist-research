@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **495 grammaires distinctes**, **2 349 cycles et audits** (1225 horaires, 1124 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **496 grammaires distinctes**, **2 350 cycles et audits** (1226 horaires, 1124 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1226](../results/experiments/20261211_s3r_exotic_queue_concentration_return/REPORT.md) : Retour de concentration : 55,749 % contre CUT 55,714 %, 2 678 fermetures. Écart non confirmé.
 - [D1-1124](../results/experiments/20261211_s3r_d1_cartesian_equal_depth_fork/REPORT.md) : Arbres de profondeur égale : 53,656 % contre TWIN 54,521 %, 244 fermetures. Pas de gain.
 - [H1-1225](../results/experiments/20261211_s3r_exotic_isotonic_boundary_disagreement/REPORT.md) : Frontières isotones : 55,722 % contre CUT 55,714 %, 1 316 fermetures. La durée seule fait pareil.
 - [D1-1123](../results/experiments/20261211_s3r_d1_tail_volatility_gate_control/REPORT.md) : Masques comparés à fréquence TRAIN identique : croisement 55,122 %, meilleure dispersion 54,707 %, TWIN 54,521 %. Avantage exploratoire.
