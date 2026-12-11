@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1135](experiments/20261211_s3r_d1_dictionary_residual_collision/REPORT.md) : Ambiguïté de dictionnaire J+1 : 53,300 % contre TWIN 54,521 %, 149 fermetures, pas de gain de routage.
+
 - [H1-1236](experiments/20261211_s3r_exotic_dictionary_residual_collision/REPORT.md) : Ambiguïté d’un dictionnaire après une phase décodable : 55,726 % contre 55,714 % CUT. Écart compatible avec zéro.
 
 - [D1-1134](experiments/20261211_s3r_d1_strict_edge_crossing/REPORT.md) : Croisement strict J+1 : 53,360 % contre TWIN 54,521 %, 634 fermetures. Dégradation nominale appariée.
