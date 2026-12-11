@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1284](experiments/20261211_s3r_exotic_gap_contraction_flip/REPORT.md) : Contraction du silence : 55,724 % contre CUT 55,714 %, au même score que la durée.
+
 - [D1-1182](experiments/20261211_s3r_d1_internal_bridge_repair/REPORT.md) : Réparation du chemin : 53,411 % contre TWIN 54,521 %, histogramme routé devant le candidat routé.
 
 - [H1-1283](experiments/20261211_s3r_exotic_internal_bridge_repair/REPORT.md) : Réparation du chemin : 55,708 % contre CUT 55,714 %, écart de coût masqué au même score.
