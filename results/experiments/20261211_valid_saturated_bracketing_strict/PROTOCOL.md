@@ -1,0 +1,3 @@
+# VALID — jusqu'où l'annulation peut aller sans être vue par les plis extrêmes ?
+
+Tester la variante stricte déjà écartée sur toutes les longueurs 6, 7 et 8 sur cinq symboles. Dénombrer séparément l'annulation et le renversement tandis que les deux plis extrêmes restent du même signe, sans changer l'alphabet ni réentraîner. Sur les seules sorties H+1 gelées, auditer le témoin des plis extrêmes à 55,740 % face à CUT, histogramme et candidat, avec 20 000 tirages mensuels appariés et correction pour les 29 bras originaux. Réserve fermée, deux relectures. `PYTHONPATH=. python research/trame_parallel/valid_saturated_bracketing_strict.py a`.
