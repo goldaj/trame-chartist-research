@@ -1,0 +1,5 @@
+# VALID · Plafond de combinaison des quatre lectures d’opposition
+
+Avec CUT et les quatre bras TRAIN long de [H1-1304](../20261211_s3r_exotic_m1_two_quarter_opposition/REPORT.md), sur les 43 800 origines communes, **1 004 décisions** diffèrent de CUT dans au moins un bras. Il y a **501 corrections distinctes**. Un choix après coup qui garde toutes ces réparations, et jamais une dégradation, plafonne à **56,852 %** (CUT **55,714 %**). La cible 60 % demanderait au minimum **1 825** corrections parfaitement choisies de poids maximal. Le token complet apporte **108 corrections exclusives** aux autres bras, mais inflige aussi 368 nouvelles erreurs contre CUT quand on le prend seul.
+
+Le plafond ne concerne que ces sorties figées, pas une tête inédite ou un autre signal. Décisions au seuil strict du prior, poids égaux par classe. Aucun ajustement, pas de réserve ; deux calculs identiques. `PYTHONPATH=. python research/trame_parallel/valid_h1_quarter_opposition_budget.py PREVISIONS_PRIVEES_H1304`. [Métriques](metrics.json).
