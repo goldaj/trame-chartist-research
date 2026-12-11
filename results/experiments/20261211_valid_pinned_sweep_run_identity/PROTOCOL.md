@@ -1,0 +1,3 @@
+# VALID · Réduire les balayages à des runs alternants
+
+Dans un préfixe, marquer une lettre faible intérieure initialement flippable quand ses deux voisines l'entourent d'un signe opposé. Calculer directement les contributions communes des suites contiguës impaires de lettres flippables et les contributions antisymétriques des suites paires. Comparer les deux sommes au recalcul pas à pas sur les 65 536 mots et tous leurs préfixes. Tester l'invariance de niveau et l'inversion du signe d'asymétrie pour chaque préfixe renversé, puis le témoin un run pair quelconque. Aucun prix.
