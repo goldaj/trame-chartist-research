@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1224](experiments/20261211_s3r_d1_h1_trace_lift_collision/REPORT.md) : Deux boucles de même aire, durées différentes : 52,622 % contre TWIN 54,521 %, 73 fermetures.
+
 - [H1-1325](experiments/20261211_s3r_exotic_m1_joint_split_kernel/REPORT.md) : Noyau LZ à H+1 : 55,658 % à 32 fréquences, 55,662 % à 128, CUT 55,714 %.
 
 - [D1-1223](experiments/20261211_s3r_d1_joint_split_kernel/REPORT.md) : Décodeur noyau LZ : 52,665 % à 32 fréquences, 53,326 % à 128, TWIN 54,521 %.
