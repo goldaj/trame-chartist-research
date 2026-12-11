@@ -1,0 +1,3 @@
+# VALID · Borne des réparations des transitions imbriquées
+
+Sans réajuster ni lire de nouvelles étiquettes, comparer les décisions déjà émises H1-1309/D1-1208 de quatre bras longs. Calculer corrections exclusives et perdues en passant de la durée (frontière à l’identique) au token typé. Calculer le plafond a posteriori d’un sélecteur entre les quatre bras et CUT/TWIN aux poids par classe et seuils identiques. Réserve fermée.
