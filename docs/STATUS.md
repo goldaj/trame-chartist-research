@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **515 grammaires distinctes**, **2 397 cycles et audits** (1249 horaires, 1148 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **515 grammaires distinctes**, **2 398 cycles et audits** (1250 horaires, 1148 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1250](../results/experiments/20261211_s3r_exotic_phase_consensus_hidden_area_m1/REPORT.md) : Aire M1 robuste à trois découpages : 55,656 % contre CUT 55,714 %, 3 091 fermetures ; pas de gain.
 - [D1-1148](../results/experiments/20261211_s3r_d1_hidden_within_block_area_h1/REPORT.md) : Aire masquée H1 → J1 : 53,783 % contre TWIN 54,521 %, 492 fermetures, pas de gain.
 - [H1-1249](../results/experiments/20261211_s3r_exotic_hidden_within_block_area_m1/REPORT.md) : Aire masquée M1 → H1 sur 43 800 origines : 55,649 % contre CUT 55,714 % ; 14 299 fermetures, durée seule égale en précision.
 - [D1-1147](../results/experiments/20261211_s3r_d1_two_clock_chord_area/REPORT.md) : Aire pondérée par volume J+1 : 53,826 % contre TWIN 54,521 %, 108 fermetures ; pas de gain.
