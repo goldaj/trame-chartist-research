@@ -1,0 +1,5 @@
+# WORLD · Le prochain mot s’apprend moins mal par blocs, mais le contexte ne gagne pas
+
+Sur **207 mots de test** : marginales sans contexte **3,948 bits/mot** ; contexte du marché suivant **3,974** ; propre lettre précédente (primaire) **3,993** ; état commun factorisé **3,994** ; transition jointe **4,157**. Factoriser l’état entier réduit la perte face à la transition jointe, sans faire mieux que le repère simple sans contexte. L’exactitude du mot complet est 12,08 % pour le primaire, 14,01 % sans contexte, 14,98 % pour le témoin croisé. Le faible nombre de cas et les états peu fréquents rendent une différence de quelques centièmes insuffisante pour choisir après coup.
+
+Le lot est conditionnel à la présence du prochain mot apparié. On ne prédit pas sa date, on ne change pas la cible BTC et on n’ouvre pas la réserve. Deux relectures via `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python research/trame_parallel/world_next_tri_factorized_context.py SP500_EPINGLE`. [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
