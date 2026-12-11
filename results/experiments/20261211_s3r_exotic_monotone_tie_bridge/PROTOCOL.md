@@ -1,0 +1,3 @@
+# H1-1263 · Retournement ordinal à égalité intermédiaire unique
+
+[Fixture](../20261211_gram_monotone_tie_bridge/REPORT.md). Seuils et coûts déterministes, premier préfixe 5–8 qui inverse le sens de la plus longue sous-suite monotone avec une seule durée à l'équilibre. Comparatifs : toute durée à l'équilibre, égalité seule, état final homogène, inverser le mot, mèche retardée, activité, histogrammes, masque/durée et suppression du gagnant à masque identique. Une direction au moins doit être strictement choisie avant et après. Gel de l'heure t−3 h, minimum 40 TRAIN, 43 800 origines MONITOR, deux relectures limitées à 60 s un fil, CUT, aucune réserve.
