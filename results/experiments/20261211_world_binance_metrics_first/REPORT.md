@@ -7,3 +7,9 @@ Sept dates fixes sondées dans la [collection officielle](https://github.com/bin
 - `create_time` ne documente pas la première réception. Le fichier quotidien publié après coup ne prouve pas l'heure historique de disponibilité du flux, encore moins la causalité du dernier point. Qualifier horloge et continuité avant fit, et conserver distincts USD-M, BitMEX inverse et BTC/USD au comptant.
 
 Rejouer `python audit.py cache` puis `python duplicates.py cache/*.zip`. Les scripts bornent la taille et la date, vérifient les checksums et ne redistribuent aucune valeur individuelle. Aucun résultat de prédiction.
+
+## Extension : borne de couverture et conditions d'utilisation
+
+Les fichiers quotidiens USD-M des **1er et 31 juillet, 1er et 31 août 2020** renvoient tous 404, y compris le jour précédant le premier fichier présent vérifié (1er septembre). Sondage par les URLs officielles bornées, sans inventaire non documenté ni requête de réserve. Ce n'est pas une preuve d'absence à toute date plus ancienne. Pour reproduire la sonde, substituer ces quatre dates à la constante `dates` dans `audit.py`.
+
+Attribution : **Binance Vision**, collection de données publiques. Les statistiques dérivées de cette collection sont communes aux rapports de qualification et restent sous [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) selon les [conditions Vision](https://github.com/binance/binance-public-data/blob/master/TERMS_AND_CONDITIONS.md). Recherche TRAME non commerciale, non productive : aucune archive redistribuée, aucune intégration commerciale, diffusion de signaux rémunérée ou exécution d'ordres. Ne pas exporter données ni modèle issu de ces données vers le bot. Cette notice ne change pas la licence du code TRAME indépendant.
