@@ -1,0 +1,3 @@
+# D1-1211 · Chercher l’unique pivot ordinal commun
+
+Nouvelle hypothèse, distincte du support disjoint sans observations : sur douze niveaux de clôture 6 h jusqu’à t−2d, couper au premier préfixe où les positions des plus longues sous-séquences croissante et décroissante (chacune ≥3) ont exactement un pivot commun. Encoder la position du pivot, la durée et les longueurs. Comparer histogramme, durée seule, mêmes longueurs sans le pivot et fenêtre fixe. Minimum de 40 dates de frontière distinctes en TRAIN avant ajustement ; Ridge TRAIN 2013–16 primaire, 2015–16 auxiliaire, embargo 20 jours. TWIN et cohorte 1 826 jours ; précontrôle UTC, double replay, aucune réserve.
