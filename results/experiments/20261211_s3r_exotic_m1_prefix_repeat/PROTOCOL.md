@@ -1,0 +1,3 @@
+# H1-1319 · Transfert de la politique des deux mots à H+1
+
+Hypothèse D1-1217 sur douze signes de 15 minutes en trois heures M1 terminant à t−3 h. Même lot Bitstamp H1-1317, TRAIN 2013+ ou 2015+ avant 2017 avec marge, MONITOR 43 800 origines 2017–21, réserve fermée. Même décodeur et budget. Après deux mots égaux, sélectionner le second dictionnaire. Comparer à un mot, découpe fixe, alternance, durée seule, histogramme et CUT. Primaire deux mots TRAIN long, précision équilibrée et IC par blocs du delta contre CUT, mêmes cibles. Deux relectures hors réserve. Transfert : pas une nouvelle grammaire.
