@@ -1,0 +1,5 @@
+# H1-1208 · Deux types de clôtures qui se croisent
+
+Signe positif ouvre un mouvement ; signe négatif ferme le type faible/fort correspondant. Interdire tout sous-solde d’un type. Une pile commune ferme le type ouvert le plus récemment. Après un premier retour conjoint à zéro sans conflit de pile, fermer au premier retour conjoint après conflit de pile. Token : durée, distance du premier retour, délai depuis conflit, profondeur maximale. Comparer à durée seule, premier retour quelconque à zéro, suppression de la garde, inversion de l’ordre **et** des signes, volume, histogramme et retard. Fixtures exhaustives GRAM.
+
+43 800 origines BTC/USD Bitstamp, même cible H+1 et CUT, fenêtres jusqu’à t−3 h, TRAIN 2013–16 et fenêtres alternatives 2015–16/2012–16, embargo 20 h. Correcteur Ridge gelé, Brier et précision équilibrée commune, deux replays CPU exacts, bootstrap mensuel. Aucun prix ou pronostic individuel publié, réserve 2022–26 fermée.
