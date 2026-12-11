@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1162](experiments/20261211_s3r_d1_monotone_tie_bridge/REPORT.md) : Retournement à égalité unique : 53,512 % contre TWIN 54,521 % ; 461 fermetures.
+
 - [H1-1263](experiments/20261211_s3r_exotic_monotone_tie_bridge/REPORT.md) : Retournement à égalité unique : 55,647 % contre CUT 55,714 % ; durée seule 55,666 %.
 
 - [D1-1161](experiments/20261211_s3r_d1_release_order_running_balance/REPORT.md) : Ordre partiel simulé : 53,512 % contre TWIN 54,521 % ; témoin nominal routé 55,639 % exploratoire.
