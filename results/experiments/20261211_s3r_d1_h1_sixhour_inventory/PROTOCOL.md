@@ -1,0 +1,3 @@
+# D1-1206 · Expiration des impulsions à J+1
+
+Porter la règle de H1-1307 en douze rendements de 6 h (72 rendements horaires clôturés, ancrés à t−2d). Garder trois pas pour l’expiration, neutralité de 10 points de base, histogramme, durée et premier FIFO. Cible et référence TWIN sur les mêmes 1 826 jours ; entraîner une Ridge simple sur 2013–16 (primaire) ou 2015–16 (témoin), embargo 20 jours. Précontrôle UTC, contrôle des deux ordres sur histogrammes identiques, double replay, réserve fermée.
