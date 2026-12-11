@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1242](experiments/20261211_s3r_exotic_nested_crossvoice_counterflow/REPORT.md) : Contre-flux mèches/prix : 55,716 % contre CUT 55,714 %, 169 fermetures. Score compatible avec zéro gain.
+
 - [D1-1140](experiments/20261211_s3r_d1_local_global_subtraction/REPORT.md) : Jeu de retraits J+1 : 53,707 % contre TWIN 54,521 %, 872 fermetures ; témoin décalé à 54,631 % exploratoire.
 
 - [H1-1241](experiments/20261211_s3r_exotic_local_global_subtraction/REPORT.md) : Jeu de retraits à trois tas : 55,703 % contre CUT 55,714 %, 20 910 fermetures. Parité et durée plus hautes.
