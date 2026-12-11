@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **471 grammaires distinctes**, **2 294 cycles et audits** (1197 horaires, 1097 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **472 grammaires distinctes**, **2 295 cycles et audits** (1198 horaires, 1097 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : CONFLIT GLOBAL DES PHASES](../results/experiments/20261211_s3r_exotic_circular_phase_helly_gap/REPORT.md) : 55,610 % contre CUT 55,714 % ; 22 460 clôtures et témoin des triplets 55,625 %.
 - [J+1 : JEU GAGNANT À CAPACITÉ PAIRE](../results/experiments/20261211_s3r_d1_domino_game_parity_gap/REPORT.md) : 53,529 % contre 54,521 % TWIN ; 187 clôtures. Le jeu ne dépasse pas un témoin simple.
 - [H+1 : JEU GAGNANT À CAPACITÉ PAIRE](../results/experiments/20261211_s3r_exotic_domino_game_parity_gap/REPORT.md) : 55,704 % contre CUT 55,714 % ; 4 234 clôtures. Le témoin à bande de quatre donne 55,723 %.
 - [J+1 : DEUX VERDICTS FORCÉS OPPOSÉS](../results/experiments/20261211_s3r_d1_forced_pair_majority_conflict/REPORT.md) : 54,232 % contre 54,521 % TWIN ; 628 clôtures. Ordre forcé seul 54,571 %, sans confirmation.
