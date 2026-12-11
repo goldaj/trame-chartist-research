@@ -1,0 +1,3 @@
+# VALID · Robustesse de D1-1161 à l'historique d'ajustement
+
+Règle, origine, support MONITOR, masque fragile, base TWIN et facteur de correction inchangés. Nouveau diagnostic seulement : réajuster l'architecture nominale et ses trois témoins (front, durée, histogramme) sur 2012–2016, 2013–2016, 2015–2016, et 2012–2014 en conservant l'embargo de 20 jours à chaque fin d'entraînement. Pas de sélection de la meilleure fenêtre, 40 clôtures minimales, mêmes 1 826 jours pré-2022, deux replays à un fil. Tout éventuel avantage reste exploratoire sur ce lot déjà étudié ; réserve fermée.
