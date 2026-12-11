@@ -1,0 +1,5 @@
+# GBTC H+1 : rendement excédentaire de clôture à clôture
+
+Cours GBTC 2019–2021 d'échelle contrôlée, Bitstamp horaire. Comparer les rendements de deux séances successives GBTC et BTC à 16 h New York, conversion DST. Exclure les fenêtres touchant aux [six séances potentiellement écourtées](../20261211_valid_gbtc_short_sessions/REPORT.md), y compris le témoin retardé. Ne jamais appeler ce rendement relatif une prime. Projeter le signal seulement aux six origines de 00 à 05 h UTC le lendemain de la séance, soit un retard d'au moins trois heures après clôture, hypothèse conservatrice et non preuve de publication du fournisseur. Pas de report sur un jour de marché fermé. Cible : prochaine clôture H1 BTC/USD, CUT intact.
+
+Règle sans ajustement : l'excès de rendement vote dans son propre sens si sa valeur absolue atteint 1 %, garder CUT sinon. Témoins : variation GBTC seule au même seuil, BTC seul au même seuil, excès de la séance de référence précédente, CUT. Origines identiques, analyse par année, fixes/harms, différence de précision équilibrée et intervalle descriptif de bloc séance. Aucun score confirmatoire, prix publié ni réserve.
