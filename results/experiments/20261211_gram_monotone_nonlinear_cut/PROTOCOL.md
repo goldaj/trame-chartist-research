@@ -1,0 +1,3 @@
+# GRAM · Séparable sans addition
+
+Sur une grille 4×4, qualifier des labels positifs/négatifs compatibles avec un ordre monotone (aucun positif dominé par un négatif), mais incompatibles avec tout seuil de somme pondérée positive. Chaque frontière de ratio de poids est une fraction dont le numérateur et le dénominateur valent au plus trois ; les médiantes entre frontières adjacentes suffisent, avec les axes, donc des poids entiers allant de 0 à 7 couvrent tous les ordres pertinents. Tester les 29 120 ensembles étiquetés de quatre points distincts, et vérifier si un sous-ensemble a déjà l’obstruction. Deux replays, aucun marché. Commande : `node research/trame_parallel/gram_monotone_nonlinear_cut.js`.
