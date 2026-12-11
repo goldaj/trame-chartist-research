@@ -1,0 +1,1 @@
+Comparer les questions SCOOS 8 (levier utilisé) et 9 (levier disponible mais non utilisé) de mars et juin 2017, calculer net et brut avec comptes en vigueur, ne pas remplir une cellule du graphique. Qualification de contenu uniquement, heures non certifiées et aucune cible BTC.
