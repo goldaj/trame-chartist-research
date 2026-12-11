@@ -1,0 +1,5 @@
+# D1-1233 · Le désaccord des têtes ne qualifie pas la correction
+
+Le désaccord frais refuse les deux années : **27 changements** en 2015 malgré +2,399 points et borne positive, puis 47 changements en 2016 mais une borne **−3,355 points**. Le témoin à sept jours passe 2016 seulement. Les deux portes fermées conservent **54,521 %**, 1 826 mêmes jours et zéro décision modifiée. À titre d’ablation, le correcteur brut descend à **53,701 %** et son témoin retardé à **52,572 %**. Aucun gain ni preuve que des têtes issues de la même famille procurent des erreurs complémentaires stables.
+
+703 TRAIN, 345 et 346 gardes, deux replays identiques et réserve fermée. [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/d1_disagreement_calibration_1233.py) · [Métriques](metrics.json). Commande `python -m research.token_grammar.d1_disagreement_calibration_1233 <dossier>`.
