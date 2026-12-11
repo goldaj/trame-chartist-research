@@ -1,0 +1,1 @@
+Récupérer `main.svg` et `chart2.svg` depuis les deux images de l’article EIA du 19 février 2021 (liens dans le rapport). `python inspect.py main.svg chart2.svg`. Vérifie l’empreinte et la structure, sans exécuter le SVG ni interpréter une coordonnée comme donnée brute.
