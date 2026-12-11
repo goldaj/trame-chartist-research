@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : KENDALL NEUF](./experiments/20261211_s3r_exotic_kendall_wide/REPORT.md) : 1 555 fermetures contre 363 à sept ; 55,697 %, même score que la durée et sous CUT.
+
 - [J+1 : DÉSACCORD KENDALL](./experiments/20261211_s3r_d1_kendall_endpoint_leave_one/REPORT.md) : 54,198 % contre 54,521 % TWIN ; 12 fermetures.
 
 - [H+1 : DÉSACCORD KENDALL](./experiments/20261211_s3r_exotic_kendall_endpoint_leave_one/REPORT.md) : 55,701 % contre 55,714 % CUT ; 363 fermetures, marge constante, pas de gain.
