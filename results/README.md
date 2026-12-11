@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : CONFLIT DE TROIS CLAUSES](experiments/20261211_s3r_d1_minimax_clauses/REPORT.md) : 932 clôtures ; 53,597 %, sous TWIN et le déplacement masqué.
+
 - [H+1 : CONFLIT DE TROIS CLAUSES](experiments/20261211_s3r_exotic_minimax_clauses/REPORT.md) : 19 703 clôtures ; 55,717822 % brut, identique après masquage du déplacement.
 
 - [J+1 : CONFLIT DES ANCRES](experiments/20261211_s3r_d1_anchor_conflict/REPORT.md) : 516 clôtures ; 51,690 %, sous TWIN et très proche de la durée.
