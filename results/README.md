@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1195](experiments/20261211_s3r_d1_switch_revisit_escape/REPORT.md) : Alternance revisite/échappée : 53,555 % contre TWIN 54,521 %, devant les deux règles fixes mais sans gain global.
+
 - [H1-1296](experiments/20261211_s3r_exotic_switch_revisit_escape/REPORT.md) : Alternance revisite/échappée : 55,598 % contre CUT 55,714 %, sous la règle d’échappée fixe.
 
 - [D1-1194](experiments/20261211_s3r_d1_deferred_lexicon_availability/REPORT.md) : Lexique à coupes différées : 51,436 % contre TWIN 54,521 % ; durée et âge seuls 54,317 %.
