@@ -1,0 +1,3 @@
+# GRAM · Retrouver l’état d’un dictionnaire continu sans réécrire
+
+Construire l’automate de décision des deux dictionnaires et des préfixes incomplets. Rejouer chaque mot à partir de tous les états initiaux. Marquer la première date où les états courants deviennent égaux ; seules les frontières postérieures à cette date sont communes sans supposer un état de départ. Chercher le plus court mot de synchronisation et vérifier l’invariance sous ajout d’un suffixe. Aucun score de BTC.
