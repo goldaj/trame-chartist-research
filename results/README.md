@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : DISTANCE AMBIGUË ADJACENTE](./experiments/20261211_s3r_d1_homometric_adjacent_lags/REPORT.md) : 211 fermetures contre 4 ; 53,359 % vs 54,521 % TWIN, écart clairement défavorable.
+
 - [H+1 : DISTANCE AMBIGUË ADJACENTE](./experiments/20261211_s3r_exotic_homometric_adjacent_lags/REPORT.md) : 4 226 fermetures contre 90 ; 55,670 % contre 55,714 % avec la durée seule.
 
 - [J+1 : DISTANCES DE PICS AMBIGUËS](./experiments/20261211_s3r_d1_homometric_lags/REPORT.md) : 4 fermetures ; à peine 6 en TRAIN principal, aucun ajustement du motif.
