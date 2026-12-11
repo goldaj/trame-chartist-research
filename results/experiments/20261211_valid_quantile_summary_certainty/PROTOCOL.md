@@ -1,0 +1,3 @@
+# Rejeu des quantiles par complétions réellement distinctes
+
+Grouper les mots d'un bloc ayant même min/deuxième/max, conserver toutes les sommes possibles, puis composer trois blocs. Vérifier leurs véritables extrema, distinguer joint large avec signe ambigu sans zéro atteignable et somme réellement nulle. Comparer aussi les fermetures à la médiane haute obtenue par signe miroir, sur la masse exacte des mots. Fixture seulement.
