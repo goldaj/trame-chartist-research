@@ -1,0 +1,3 @@
+# VALID — Localité du rang des trois voix
+
+Deux relectures complètes, décisions au seuil `prior`. En gardant la frontière et le sens du rang, le masquage des champs de distance et de poids **ne change aucune décision**, ni à H+1 ni à J+1. Face à la durée seule, le rang change 14 décisions horaires sur clôture (8 corrections, 6 erreurs nouvelles), zéro ailleurs. Trois décisions quotidiennes changent favorablement face à durée : deux sur clôture et une hors clôture. L’effet est ténu et ne bat pas de façon robuste CUT/TWIN. Le nouveau résidu devra faire mieux qu’un témoin à frontière et sens fixes. Aucun ajustement ni accès à la réserve.
