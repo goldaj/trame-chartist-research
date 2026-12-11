@@ -1,0 +1,3 @@
+# WORLD — construire un panneau Permian point-in-time
+
+Réassembler les 48 éditions de janvier 2015 à décembre 2018 depuis les rapports préexistants, reparser chaque table originale et vérifier son empreinte, les correspondances entre deux mois/éditions et les doublons de source. L'observation est une seule ligne par édition, jamais une ligne par heure recopiée. Dates limites H+1 lendemain 06 UTC et J+1 première clôture UTC strictement après. 2015–16 TRAIN, 2017–18 MONITOR, aucune cible BTC lue. Un futur pilote doit comparer signe ou ampleur de révision sur support strict avec l'horloge seule, signe de projection et retard d'une édition, avec régularisation fixe (petit échantillon). `PYTHONPATH=. python research/trame_parallel/world_dpr_permian_event_panel.py`.
