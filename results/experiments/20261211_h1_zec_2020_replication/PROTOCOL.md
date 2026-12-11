@@ -1,0 +1,3 @@
+# ZEC H+1 · réplication sur 2020
+
+Rejeu à paramètres inchangés du [premier pilote H+1](../20261211_h1_zec_transfer_first_pass/REPORT.md), sur les 12 archives H1 gelées et authentifiées de la [réplication quotidienne](../20261211_d1_zec_2020_replication/metrics.json). 2020 seulement ; ne pas consulter la réserve. Même filtre de continuité, même garde de clôture d'une heure, même règle 2/6 h, même EMA 50/200 H4, même persistance et mêmes ex æquo exclus. Ajouter les témoins fixes anti-persistance et niveau 50 %, sans sélection après observation. Précision équilibrée, changements et bootstrap mensuel apparié descriptif. Vérifier deux rejeux exacts et un préfixe par mois. Aucun fit, prix ni résultats par cas publiés, aucun lien avec les ordres ou le bot en service.
