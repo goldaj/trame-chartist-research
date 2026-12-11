@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **502 grammaires distinctes**, **2 371 cycles et audits** (1236 horaires, 1135 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **503 grammaires distinctes**, **2 372 cycles et audits** (1237 horaires, 1135 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1237](../results/experiments/20261211_s3r_exotic_ordinal_single_repair_loss/REPORT.md) : Perte de réparation ordinale : 55,705 % contre 55,714 % CUT ; 2 943 fermetures, durée seule au niveau de CUT.
 - [D1-1135](../results/experiments/20261211_s3r_d1_dictionary_residual_collision/REPORT.md) : Ambiguïté de dictionnaire J+1 : 53,300 % contre TWIN 54,521 %, 149 fermetures, pas de gain de routage.
 - [H1-1236](../results/experiments/20261211_s3r_exotic_dictionary_residual_collision/REPORT.md) : Ambiguïté d’un dictionnaire après une phase décodable : 55,726 % contre 55,714 % CUT. Écart compatible avec zéro.
 - [D1-1134](../results/experiments/20261211_s3r_d1_strict_edge_crossing/REPORT.md) : Croisement strict J+1 : 53,360 % contre TWIN 54,521 %, 634 fermetures. Dégradation nominale appariée.
