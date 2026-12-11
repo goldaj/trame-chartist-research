@@ -1,0 +1,3 @@
+# WORLD — premières éditions MONITOR du DPR Permian
+
+Épingler janvier à juin 2017 sur les six pages originales de l'EIA, janvier réutilisé seulement à partir du cache officiel. Un appel de 8 s maximum par source manquante. Valider date, page exacte sans substitution, empreinte et en-tête des deux mois ; refuser les pages reconstruites ou sans cohérence de table. Séparer projection imprimée et révision du même mois entre deux éditions successives ; sans heure originale certifiée, ne desservir le flux qu’à compter du lendemain à 06 UTC, ou la première clôture UTC quotidienne strictement après. Aucun accès aux cibles réservées, aucun fit ni lecture BTC. `PYTHONPATH=. python research/trame_parallel/world_dpr_permian_2017_start.py --fetch`
