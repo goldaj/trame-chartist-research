@@ -1,0 +1,5 @@
+# GRAM · Le côté qui domine dépend des épisodes comparés
+
+Fixture : le ratio brut indique **26,36 %** côté acheteur, **73,64 %** côté vendeur. Mais le premier côté se reconstitue davantage à cadence lente **et** rapide : après équilibrage de ces strates, **55 % contre 45 %**. Le dénominateur brut mélangeait des cases dont le taux de base diffère. Ajouter des issues encore inconnues laisse l’écart compatible avec **−18,30 à +18,22 points** : le jeton ne peut plus décider du signe.
+
+Contrôles réussis : une strate vide reste manquante, l’ordre d’ingestion ne change pas le bilan, un armement futur n’affecte pas le passé. En données réelles, la cadence doit être définie sur le passé au moment de l’armement et les issues censurées ne sont pas imputées. Aucun score BTC. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/gram_refill_risk_set_strata.mjs) · [Métriques](metrics.json).
