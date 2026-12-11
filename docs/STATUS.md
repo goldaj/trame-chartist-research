@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **558 grammaires distinctes**, **2 498 cycles et audits** (1300 horaires, 1198 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **558 grammaires distinctes**, **2 499 cycles et audits** (1300 horaires, 1199 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1199](../results/experiments/20261211_s3r_d1_async_world_refresh_barrier/REPORT.md) : Barrière de fraîcheur multiscalaire : 52,861 % contre TWIN 54,521 %, horloge 3 jours 54,360 %.
 - [H1-1300](../results/experiments/20261211_s3r_exotic_async_world_refresh_barrier/REPORT.md) : Barrière de fraîcheur multiscalaire : 55,628 % contre CUT 55,714 %, âge seul 55,687 %.
 - [D1-1198](../results/experiments/20261211_s3r_d1_learned_causal_cut_policy/REPORT.md) : Coupe apprise sur TRAIN : 53,674 % contre TWIN 54,521 %, durée seule 54,029 %.
 - [H1-1299](../results/experiments/20261211_s3r_exotic_learned_causal_cut_policy/REPORT.md) : Choix de la coupe appris sur TRAIN : 55,633 % contre CUT 55,714 %, au-dessus de la politique manuelle mais sous l’échappée fixe.
