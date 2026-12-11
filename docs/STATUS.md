@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **510 grammaires distinctes**, **2 386 cycles et audits** (1244 horaires, 1142 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **510 grammaires distinctes**, **2 387 cycles et audits** (1244 horaires, 1143 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1143](../results/experiments/20261211_s3r_d1_paired_lag_sign_bounds/REPORT.md) : Bornes couplées J+1 : 54,012 % contre TWIN 54,521 %, 220 fermetures ; aucune amélioration.
 - [H1-1244](../results/experiments/20261211_s3r_exotic_paired_lag_sign_bounds/REPORT.md) : Bornes couplées de concordance : 55,665 % contre CUT 55,714 %, 5 216 fermetures. Pas de gain.
 - [D1-1142](../results/experiments/20261211_s3r_d1_suffix_branch_birth/REPORT.md) : Branchement de suffixe J+1 : 53,665 % contre TWIN 54,521 %, 159 fermetures ; non-chevauchement à 53,165 %.
 - [H1-1243](../results/experiments/20261211_s3r_exotic_suffix_branch_birth/REPORT.md) : Branchement au seul niveau long : 55,727 % contre CUT 55,714 % ; 55,761 % sans chevauchement, non confirmé contre CUT.
