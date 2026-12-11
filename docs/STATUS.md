@@ -5,7 +5,8 @@
 - **Priorité du 11 décembre :** [diagnostic du plateau et prochaine stratégie](../research/token_grammar/PRIORITE_SORTIE_PLATEAU_20261211.md). H+1 : tester l’apport de données réellement distinctes ; J+1 : corriger sélectivement les erreurs du repère, sur validation chronologique stricte.
 
 - **Rectification d’horloge D1** : les scores initiaux de D1-1191, 1194, 1195, 1198 et 1199 sont remplacés par [le rejeu des vraies clôtures UTC](../results/experiments/20261211_valid_d1_close_clock_replay/REPORT.md). Les références et les calculs horaires ne changent pas.
-- **580 grammaires distinctes**, **2 553 cycles et audits** (1327 horaires, 1226 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **580 grammaires distinctes**, **2 554 cycles et audits** (1327 horaires, 1227 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1227](../results/experiments/20261211_s3r_d1_oof_residual_router/REPORT.md) : Correction ciblée hors plis : 52,247 % contre TWIN 54,521 %, 517 décisions changées.
 - [D1-1226](../results/experiments/20261211_s3r_d1_h1_ticket_mixed_meter/REPORT.md) : Délais mixtes transférés à J+1 : 0 fermeture TRAIN et 0 sur 1 826 jours ; aucun ajustement.
 - [H1-1327](../results/experiments/20261211_s3r_exotic_m1_ticket_mixed_meter/REPORT.md) : Appariement à délais 1/2/4 : bascule possible, 3 clôtures TRAIN et 4 sur 43 800 origines, aucun fit.
 - [D1-1225](../results/experiments/20261211_s3r_d1_h1_ticket_interval_ambiguity/REPORT.md) : Appariement à rayon continu : disparition d’ambiguïté impossible, aucun ajustement.
