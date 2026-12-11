@@ -1,0 +1,3 @@
+# Deux factorisations sans type en commun
+
+Lettres 0–2 activent progressivement les coupures 2,3,5 d'un catalogue ; lettres 3–5 accroissent la demande de 1,2,3. Par origine et préfixe, la demande doit admettre deux combinaisons non ordonnées dont les supports actifs sont disjoints. Fermer au premier tel préfixe, sur 6^7 mots. Témoins : deux combinaisons quelconques (pas leurs permutations), catalogue complet dès le départ. Chercher des contre-exemples de frontières et contrôler la durée lors d'un futur port BTC. Aucun fit ni réserve.
