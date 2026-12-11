@@ -1,0 +1,1 @@
+Vérifier la première fermeture par lecture directe de chaque occurrence et de sa suite antérieure, sans état mémorisé. Mesurer aussi la perte au moment de la clôture si l’on exige que l’occurrence enfant et sa suite soient complètement disjointes du motif courant. Aucun BTC.
