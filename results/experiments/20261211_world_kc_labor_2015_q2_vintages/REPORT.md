@@ -1,0 +1,3 @@
+# KC Fed LMCI · éditions originales T2 2015
+
+Trois classeurs d’époque relus à l’identique. Édition d’avril : mars (niveau −0,262 ; momentum +0,918), mai : avril (−0,252 ; +0,919), juin : mai (−0,184 ; +0,993). Le catalogue et le nom du classeur donnent le 8 avril, tandis que le chemin du bulletin contient 041315 : ni l’un ni l’autre ne démontre à lui seul la première heure ou date de diffusion. Conserver avril hors jointure jusqu’à lecture du bulletin. Les autres heures ne sont pas prouvées non plus. Aucun ajustement. [Catalogue primaire](https://www.kansascityfed.org/data-and-trends/labor-market-conditions-indicators/).
