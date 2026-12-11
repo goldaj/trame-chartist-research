@@ -1,0 +1,3 @@
+# D1-1156 — Le routeur de régimes à J+1
+
+Mêmes trois représentations de D1-1155 à une heure de l’origine, même cible UTC et même support. Sous-catégories définies par événement fin/grossier et médiane de volume apprise. Validation 2015 et 2016, modèles entraînés strictement en amont et embargo de vingt jours. Minimum prédéfini 40 cas dans chaque régime/bloc, avantage simultané Brier et direction dans les deux blocs, aucun choix sur 2017–21 ; sinon TWIN inchangé. À même masque, appliquer aussi agrégats et forme comme témoins. Deux replays identiques et contrôle UTC, réserve fermée, aucun ajout canonique.
