@@ -1,0 +1,5 @@
+# Le SCOOS de septembre 2019 ne mesurait pas la crise repo de septembre
+
+L’[édition originale](https://www.federalreserve.gov/data/scoos/scoos-201909.htm) est datée du 26 septembre, mais les réponses ont été collectées du 13 au **28 août**, 29 jours avant la publication. Le choc repo des **16–17 septembre** est survenu 19–20 jours après la clôture du sondage, et 9–10 jours avant sa diffusion. L’[analyse rétrospective de la Fed](https://www.federalreserve.gov/econres/notes/feds-notes/what-Happened-in-Money-Markets-in-September-2019-20200227.htm) date le choc ; elle n’est pas une source disponible en septembre 2019.
+
+La question sur l’usage du levier donne **−4,55 % net** (un répondant en baisse sur 22) et la marge inutilisée **+13,64 % net** (trois sur 22). On ne peut pas appeler ces chiffres une réaction au choc. Pour le token monde, garder séparément âge depuis collecte, âge depuis publication et régimes observables entre les deux. L’heure de publication n’est pas attestée ici. Si l’on ne connaît que la date locale, attendre au moins minuit le lendemain à New York avant l’arrondi UTC, pas simplement minuit UTC. Aucun score BTC.
