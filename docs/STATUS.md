@@ -3,7 +3,8 @@
 ## 10 décembre : reprise H+1 et J+1
 
 - **Rectification d’horloge D1** : les scores initiaux de D1-1191, 1194, 1195, 1198 et 1199 sont remplacés par [le rejeu des vraies clôtures UTC](../results/experiments/20261211_valid_d1_close_clock_replay/REPORT.md). Les références et les calculs horaires ne changent pas.
-- **562 grammaires distinctes**, **2 510 cycles et audits** (1306 horaires, 1204 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **562 grammaires distinctes**, **2 511 cycles et audits** (1306 horaires, 1205 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1205](../results/experiments/20261211_s3r_d1_h1_sixhour_coarsening/REPORT.md) : Regroupement par paires déphasées : 52,784 % contre TWIN 54,521 %, histogramme 52,987 %.
 - [H1-1306](../results/experiments/20261211_s3r_exotic_m1_coarsening_frustration/REPORT.md) : Regroupements déphasés : 55,575 % contre CUT 55,714 % et témoin fixe 55,637 %.
 - [D1-1204](../results/experiments/20261211_s3r_d1_h1_sixhour_handover/REPORT.md) : Relais six heures : 53,818 % contre TWIN 54,521 %, témoin retardé 52,631 %.
 - [H1-1305](../results/experiments/20261211_s3r_exotic_m1_quarter_handover/REPORT.md) : Relais orienté prix–volume : 55,707 % contre CUT 55,714 % ; témoin décalé à 55,758 %.
