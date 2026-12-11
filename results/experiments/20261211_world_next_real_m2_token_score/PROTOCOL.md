@@ -1,0 +1,3 @@
+# WORLD · Mesurer le prochain jeton M2 réel séparément de BTC
+
+Sur une grille quotidienne UTC régulière (pas une sélection des seules séances), annoncer si une nouvelle paire M2/CPI du même mois sera admissible dans les prochaines 24 heures puis son signe réel (baisse/neutre/hausse, ±0,05 point). TRAIN fréquences lissées en 2020 ; MONITOR 2021, pas de 2022. Comparer horloge uniforme 1/30 et règle d’âge fixée (10 % si âge ≥22 jours, 0,5 % sinon), contenu fréquences TRAIN ou dernière lettre (80 %). Pour le score conditionnel ne compter qu’une fois chaque première édition, jamais les 30 jours de reconduction. Présenter perte jointe, porte et contenu séparés. Aucune prévision de BTC, aucune étiquette future donnée au modèle.
