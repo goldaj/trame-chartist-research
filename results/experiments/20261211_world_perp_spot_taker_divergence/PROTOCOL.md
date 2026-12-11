@@ -1,0 +1,3 @@
+# WORLD · Le flux d’initiative du perpétuel diffère-t-il de celui du spot ?
+
+Binance BTC/USDT au comptant et perpétuel USD-M, mêmes ouvertures et clôtures UTC de bougies H1, janvier 2020 et novembre 2021 fixés avant lecture. Archive publique, SHA originel et champs documentés, pas de réassemblage des trous. Comparer les déséquilibres signés de base, seuil ±5 %, cas de signes strictement opposés et frais d’horloge (tampon H1 utilisé lors d’un futur test). Pas de score ni jointure de labels. Si une source est indisponible, documenter factuellement sans remplacer la période ni toucher aux données réservées.
