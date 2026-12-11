@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1311](experiments/20261211_s3r_exotic_m1_nested_all_orders/REPORT.md) : Ordres simultanés compatibles : 55,676 % contre CUT 55,714 % ; 32 572 fermetures.
+
 - [D1-1209](experiments/20261211_s3r_d1_h1_sixhour_typed_expiry_boost/REPORT.md) : Boosting fixé : 52,962 % à 96 stades, 55,292 % secondaire à 32, TWIN 54,521 % ; gain non établi.
 
 - [H1-1310](experiments/20261211_s3r_exotic_m1_typed_expiry_boost/REPORT.md) : Boosting sur token fixe : 55,625 % à 96 stades, 55,694 % à 32, CUT 55,714 %.
