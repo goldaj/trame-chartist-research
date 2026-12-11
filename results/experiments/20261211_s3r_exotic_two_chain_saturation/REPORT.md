@@ -1,0 +1,5 @@
+# H1-1179 · Saturation de deux lignes croissantes
+
+**6 574 clôtures sur 43 800 origines** (15,01 %, 2748 disjointes), 5 185 en TRAIN principal. **55,725 % contre 55,714 % CUT**, +0,011 point brut (IC mensuel [-0,055, 0,079] pp), Brier 0.245636 contre 0.245642. La durée (55,727 %) et la première ligne seule (55,732 %) font légèrement mieux en brut, sans preuve de gain. À masque actif constant, token complet 55,701 %, durée 55,699 %. TRAIN plus court ou plus long pénalisent le candidat ; aucune raison de le retenir.
+
+Premières clôtures aux longueurs 6/7/8 : 962/476/5 136. Porte première résiduelle 31 305, porte deuxième ligne utile de longueur au moins deux 39 274. L’inversion seule change le mécanisme mais ne bat pas CUT (55,695 % TRAIN principal). Vérification des 65 536 mots du banc, t−3 h, embargo 20 h, pré-2022 et deux rejeux identiques. Code `research/token_grammar/two_chain_saturation_h1_1179.py`, SHA source BTC `9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8`. Aucun cours ou cas publié.
