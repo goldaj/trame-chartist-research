@@ -777,3 +777,5 @@ Retour de faisabilité de contraintes de différence dans un cycle de phases ; l
 - [D1-1218](../../results/experiments/20261211_s3r_d1_h1_sixhour_head_block/REPORT.md) - [D1-1218](../../results/experiments/20261211_s3r_d1_h1_sixhour_head_block/REPORT.md) — **Blocage de tête contre sommet** : première divergence de retour à zéro entre une file et une pile qui n’autorisent strictement aucune recherche ailleurs dans la structure ; opposés du même type volume. Par opposition à H1-1259, pas de choix entre éléments compatibles ni d’échéance.
 
 - [D1-1219](../../results/experiments/20261211_s3r_d1_h1_bivariate_median_seal/REPORT.md) — **Sceau médian bivarié** : deux rangs médians uniques (prix et volume) désignent de nouveau le même paquet après un préfixe valide de désaccord ; distinct de MEDIANBRAID (médiane pondérée).
+
+- [D1-1220](../../results/experiments/20261211_s3r_d1_h1_hull_vertex_exchange/REPORT.md) — **Sommet révélé par retrait d’ancre** : le point immédiatement précédent apparaît sur un bord strict seulement après exclusion du premier point du même préfixe. Ni HULL statique ni ENVELOPESHEAR par ajout.
