@@ -1,0 +1,3 @@
+# WORLD · Prédire le prochain mot BTC/S&P/or
+
+Rejouer les 328 états préqualifiés, puis encoder chacun par les signes des trois rendements (±10 pb). À chaque état, prédire le **prochain état apparié** sans lire sa date, son âge ni son contenu. Ce test conditionné à une fenêtre appariée ne prédit ni sa disponibilité ni la direction Bitcoin à H+1/J+1. TRAIN avant le 1er mars 2021 (publication figée des paramètres), MONITOR jusqu’à décembre 2021 ; aucun choix après coup. Comparer produit des marginales lissées, fréquences jointes, persistance à moitié et transition conditionnelle avec repli de dix pseudo-observations. Présenter perte jointe, exactitude et trois marginales. Réserve fermée.
