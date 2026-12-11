@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1259](experiments/20261211_s3r_exotic_pending_match_expiry/REPORT.md) : Appariement à expiration : 55,735 % contre CUT 55,714 %, écart non établi ; pile au même score.
+
 - [D1-1157](experiments/20261211_s3r_d1_pareto_split_gap/REPORT.md) : 53,555 % contre TWIN 54,521 % ; témoin durée 54,292 %.
 
 - [H1-1258](experiments/20261211_s3r_exotic_pareto_split_gap/REPORT.md) : Front de découpages discontinu : 55,729 % contre CUT 55,714 %, écart non établi ; durée seule 55,726 %.
