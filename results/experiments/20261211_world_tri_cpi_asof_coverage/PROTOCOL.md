@@ -1,0 +1,3 @@
+# WORLD · Ajouter l’inflation sans compter 328 annonces
+
+Rejouer les fenêtres appariées BTC/S&P/PAXG publiées et le corpus CPI BLS déjà épinglé à portes causales. Affecter à la fin de chaque fenêtre le dernier CPI réellement disponible ; distinguer édition, alphabet CPI et âge. Comparer CPI retardé d’un jour et production réellement dans l’intervalle. Compter les éditions uniques et les répétitions. Si une édition manque, ne pas interpoler : vieillir l'état existant et le mesurer. Sans score de BTC, sans réserve, pas de nouveau fit.
