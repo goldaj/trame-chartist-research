@@ -1,0 +1,3 @@
+# Découpage par retard d’entrée à cible fixe
+
+Garder la cible publiée au temps t (baisse/hausse de clôture t−1 à t), origine réelle o=t−1. Comparer à entrée égale les derniers ensembles de bougies strictement complètes à o−2 h, o−1 h et o−2 min sur M1. Une clôture H1 exactement à o n’est qu'un témoin à latence nulle, pas le candidat opérationnel. Contrôler M1 au même retard que H1 et des témoins signes seuls. La fixture prouve la différence clôture/réception et la fuite si une barre est horodatée à l’ouverture. Aucun fit, heures de réception synthétiques et réserve fermée. S’appuyer sur la convention source close=open+step de wickchoir.py.
