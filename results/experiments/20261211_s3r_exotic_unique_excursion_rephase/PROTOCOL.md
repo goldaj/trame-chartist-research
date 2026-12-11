@@ -1,0 +1,3 @@
+# H1-1230 — excursion à phase unique
+
+Après cumul positif dès le pas 2, premier préfixe de somme nulle à partir du pas 4 ayant un minimum unique hors de la phase initiale. Durée, décalage et profondeur ; le champ unicité est constant. Contrôles retour seul, unicité seule, décalage seul, sans garde, durée et histogramme, inversion, volume et mèches retardées. 43 800 origines, CUT gelé, TRAIN chronologique avec embargo, veto t−3 h, réserve fermée.
