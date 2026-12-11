@@ -1,0 +1,5 @@
+# H1-1155 — Deux voies cessent de partager une loi XOR
+
+Port exact de GRAM : première longueur 7–9 où les ensembles de meilleures récurrences XOR affines à trois retards cessent de se recouvrir, avec au plus une erreur par voie, deux bits observés parmi les lettres reconstruites, et au moins un minimiseur commun juste avant. Corps : clôture strictement au-dessus de l’ouverture ; mèche : mèche haute strictement supérieure à la basse ; égalités à zéro. Le contrôle volume remplace la mèche par volume au-dessus de la médiane des 24 bougies avant le mot, et le retard décale les deux voies.
+
+Token : durée, surcoût d’une loi commune, nombre de voies qui exigent un troisième retard, coût total individuel. Masquer surcoût et profondeur à coût individuel identique, comparer à la récurrence à deux retards évaluée sur exactement les mêmes lignes, et aux témoins durée, histogrammes, retard et volume. Routeurs aux seules clôtures. 43 800 origines, TRAIN 2013–16 et fenêtres alternatives, retard t−3 h, embargo 20 h, mêmes CUT et Ridge, 40 motifs minimum, IC mois. Deux relectures CPU mono-fil, 60 s au total, réserve fermée, aucun ordre.
