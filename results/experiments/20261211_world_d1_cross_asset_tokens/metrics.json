@@ -1,0 +1,138 @@
+{
+  "closure_fit": false,
+  "comparisons": {
+    "vs_add": {
+      "ba": 0.5093130709234925,
+      "brier": 0.2512323470985682,
+      "changed_vs_reference": 163
+    },
+    "vs_btc": {
+      "ba": 0.5093130709234925,
+      "brier": 0.2512323470985682,
+      "changed_vs_reference": 193
+    },
+    "vs_delay": {
+      "ba": 0.5093130709234925,
+      "brier": 0.2512323470985682,
+      "changed_vs_reference": 268
+    }
+  },
+  "implementation_sha256": "8842b0190a5df4b34478a682339ba4430d3ae7b558aa2139487b6b0813261eff",
+  "pooled": {
+    "n": 729,
+    "paired_month": {
+      "cross-add": {
+        "ci95": [
+          -0.053138771917154555,
+          0.015948330313841397
+        ],
+        "delta": -0.018345421990227817,
+        "lower_corrected": -0.06067155718255823
+      },
+      "cross-base": {
+        "ci95": [
+          -0.09080285940714088,
+          -0.01850825022606996
+        ],
+        "delta": -0.055415617128463435,
+        "lower_corrected": -0.09634125067026927
+      },
+      "cross-first": {
+        "ci95": [
+          -0.06497052865848314,
+          0.008399627327010616
+        ],
+        "delta": -0.02990045825619858,
+        "lower_corrected": -0.07441399749026352
+      },
+      "cross-lag": {
+        "ci95": [
+          -0.05648124369497405,
+          -0.0007075210631038908
+        ],
+        "delta": -0.030420169342356695,
+        "lower_corrected": -0.06253829059975985
+      },
+      "cross-ratio": {
+        "ci95": [
+          -0.0805609334283891,
+          -0.005296897317216937
+        ],
+        "delta": -0.04386058086249278,
+        "lower_corrected": -0.08671976288507645
+      },
+      "cross-second": {
+        "ci95": [
+          -0.05550881976933959,
+          0.009962582201499374
+        ],
+        "delta": -0.024581955024126634,
+        "lower_corrected": -0.06007270445908159
+      }
+    },
+    "scores": {
+      "add": {
+        "ba": 0.5276584929137204,
+        "brier": 0.24874657716628004,
+        "changed_vs_reference": 141
+      },
+      "base": {
+        "ba": 0.564728688051956,
+        "brier": 0.246478624611025,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5093130709234925,
+        "brier": 0.2512323470985682,
+        "changed_vs_reference": 202
+      },
+      "first": {
+        "ba": 0.5392135291796911,
+        "brier": 0.2477486466828067,
+        "changed_vs_reference": 119
+      },
+      "lag": {
+        "ba": 0.5397332402658492,
+        "brier": 0.2478666516485872,
+        "changed_vs_reference": 250
+      },
+      "ratio": {
+        "ba": 0.5531736517859853,
+        "brier": 0.2466321462555836,
+        "changed_vs_reference": 12
+      },
+      "second": {
+        "ba": 0.5338950259476192,
+        "brier": 0.24766279850777848,
+        "changed_vs_reference": 97
+      }
+    }
+  },
+  "reference_sha256": "d3a7e4f0c5a511cc44ee367ad127800241e4e583b856468f699481f81c94ec2b",
+  "spans": {
+    "monitor": {
+      "BTC": 729,
+      "ETH": 730,
+      "closures": 25,
+      "eligible": 729,
+      "grid": 729,
+      "lag_grid": 729
+    },
+    "train": {
+      "BTC": 1279,
+      "ETH": 205,
+      "closures": 3,
+      "eligible": 203,
+      "grid": 205,
+      "lag_grid": 203
+    }
+  },
+  "weights_sha256": {
+    "add": "4dd18df8196cf2aff7b527b073390e5cb660b3063a1ea7c9ad34e0e0a5798dcd",
+    "cross": "dfdfc516bcf01dcdd4e93b1c121a74c7233d831dfd31b137757cfbe3974008c4",
+    "first": "53d311cda2f1326b959df121ad699a2d3874b033b8f0dcf35fd662036d9badf4",
+    "lag": "32befa5f9df33265c324764d36b907e4c18a3bb5ca88c041d074d0a8a5147372",
+    "ratio": "aaa933dd0c2efd9ddcccbbbebf0b2bd2581291c3cb3ecc9145fc03c65fdf2fac",
+    "second": "ec8d2df65e52adb563e19f93bb7a0352327ed743e3396fda47faa75342a15a54"
+  }
+}
