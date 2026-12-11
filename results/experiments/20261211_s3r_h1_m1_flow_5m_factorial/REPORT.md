@@ -1,0 +1,5 @@
+# H1-1330 · Rapprocher le flux d’initiative de la décision ne suffit pas
+
+Sur **2 136 heures** de trois novembres (2019–2021), CUT **55,703 %**. À cinq minutes de marge, **53,545 %** sans initiative et **53,958 %** avec (+0,413 point brut). À trois heures, **53,900 %** sans et **53,947 %** avec. Le meilleur bras du test reste sous CUT ; ni effet de fraîcheur isolé ni gain du flux établi. Les **1 420 origines TRAIN** viennent de novembre 2017 et 2018. Ce sous-lot ne remplace pas l’étalon complet.
+
+Le score est identique dans deux relectures. Pour le diagnostic par blocs, utiliser le mois de l’**origine** : cela évite de considérer la clôture cible du dernier soir comme un quatrième mois d’un seul exemple ; le recalcul ne modifie aucun score ni aucune prédiction. Trois blocs seulement ne fournissent pas une preuve indépendante. Contrôle UTC/horloges du prix et du volume, réserve fermée. [Protocole](PROTOCOL.md) · [Métriques](metrics.json) · [Code](../../../research/token_grammar/m1_taker_flow_factorial_1330.py).
