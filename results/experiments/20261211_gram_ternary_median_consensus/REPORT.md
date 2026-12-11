@@ -1,0 +1,7 @@
+# GRAM · Consensus des arbres médians ternaires
+
+Chaque réduction fusionne trois segments contigus, sans permutation, et conserve la médiane de leurs lettres. L'ensemble des racines est pris sur **tous** les arbres ternaires ordonnés légaux d'un préfixe de longueur impaire. À l'arrivée de deux lettres, fermer si un ensemble auparavant multiple redevient singleton et conserve une valeur auparavant possible. Pas de modification d'une fermeture passée.
+
+Sur 16 384 mots synthétiques, fermeture de consensus **824 fois (5,03 %)**, exclusivement à sept lettres. Parmi 952 passages d'un ensemble multiple à un singleton, 128 aboutissent à une valeur nouvelle : ne pas confondre remplacement et stabilisation. La première expansion de l'ensemble, contrôle distinct, apparaît 9 560 fois. Deux mots de même histogramme total : 0001010 garde {0} → {0} ; 0001100 ferme {0,1} → {0}. Deux exécutions identiques, aucune donnée de marché.
+
+Pivot proposé avant tout fit : durée au même masque, racine finale seule, nœuds à parenthésage gauche fixe, simple singleton sans contrainte de racine ancienne, expansion et ordre inversé. Comparer à l'histogramme total et à la médiane totale pour détecter les redondances. UTC complet et coupure chronologique sur le protocole S3-R ; si n actif TRAIN <40, pas de fit. [Code](../../../research/trame_parallel/gram_ternary_median_consensus.py) · [Métriques](metrics.json).
