@@ -1,0 +1,3 @@
+# WORLD — Horloge de disponibilité des adjudications par phase
+
+Pré-enregistrement : utiliser les deux lots déjà épinglés et la comparaison de [même statut](../20261211_world_auction_reopening_comparators/REPORT.md). Jour +2 ou +3 à 23 h 59 New York comme bornes conservatrices conventionnelles, fraîcheur ≤35 jours depuis la date source locale. Pour chaque 2/7/10 ans, état présent seulement si un comparateur de même statut existe entre 2 et 100 jours avant sa date. Compter minuits UTC 2015–16/2017–21, support commun et nombre de séances distinctes, plus changement de date source. Ne pas injecter d’heure précise ni prix, deux relectures CPU, pas de fit.
