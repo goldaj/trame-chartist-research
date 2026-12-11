@@ -1,0 +1,7 @@
+# J+1 · Une maintenance annoncée ne donne pas une panne connue à l’avance
+
+- **6 janvier 2018 :** [l’avis de maintenance prévu](https://blog.kraken.com/news/system-upgrade-on-saturday-january-6) contient maintenant un report. Le site ne donne pas l’heure précise de mise en ligne de ce changement ; ne pas le rétroagir dans un historique.
+- **11–13 janvier 2018 :** [l’avis du 10 janvier](https://blog.kraken.com/news/system-upgrade) prévoyait un départ le 11 vers 05 h UTC et une durée indicative de deux heures. Le [communiqué du 13](https://blog.kraken.com/news/kraken-returns-with-free-trading) annonce le retour du spot mais décrit des restrictions séparées sur les retraits et la marge. Une seule variable « tout fonctionne » confondrait des états distincts ; l’heure exacte du retour n’est pas datée ici.
+- **29 janvier 2021 :** le [bilan Kraken du 2 février](https://blog.kraken.com/news/kraken-deploys-system-upgrades-after-surge-in-crypto-interest) confirme des indisponibilités intermittentes, mais vient après l’événement. Les vues historiques mensuelles février/mai 2021 et novembre 2020 n’ont pas fourni de chronologie officielle exploitable dans ce contrôle. Un billet rétrospectif ne remplace pas un statut connu à l’époque.
+
+Conclusion : source potentiellement distincte, mais couverture ponctuelle et preuve de disponibilité insuffisante pour un backtest directionnel. Conserver séparément `annonce`, `dégradation confirmée`, `retour par service`, et `statut inconnu`. Ne pas considérer l’absence d’avis comme absence d’incident. [Protocole](PROTOCOL.md).
