@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1218](experiments/20261211_s3r_d1_h1_sixhour_head_block/REPORT.md) : File contre pile sans contournement : 53,335 % contre TWIN 54,521 %, inventaire libre 52,674 %.
+
 - [H1-1319](experiments/20261211_s3r_exotic_m1_prefix_repeat/REPORT.md) : Dictionnaire à deux mots transféré : 55,640 % contre CUT 55,714 %, fixe 55,639 %.
 
 - [D1-1217](experiments/20261211_s3r_d1_h1_sixhour_prefix_repeat/REPORT.md) : Dictionnaire après deux mots identiques : 52,334 % contre TWIN 54,521 %, fixe 53,580 %.
