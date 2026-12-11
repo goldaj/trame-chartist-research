@@ -1,0 +1,3 @@
+# KC Fed LMCI · éditions originales T2 2017
+
+Trois classeurs d’époque relus à l’identique en V2. Le niveau passe de +0,280 (édition du 12 avril) à +0,396 (10 mai) puis +0,426 (7 juin). Le momentum passe de +1,450 à +1,341 puis +1,208. En juin, `zero` est en C et le vrai momentum en F : le premier extracteur provisoire lisait le mauvais champ. La valeur de F arrondit bien à 1,21 dans le [bulletin officiel](https://www.kansascityfed.org/documents/4042/2017-lmci_060717.pdf). Contrôler les en-têtes de tous les classeurs déjà pris en charge avant de consolider la suite. Aucun ajustement, heures inconnues.
