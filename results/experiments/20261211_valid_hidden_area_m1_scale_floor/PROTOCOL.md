@@ -1,0 +1,3 @@
+# VALID — Isoler l’amortissement de l’aire M1
+
+Rejouer les caractéristiques figées H1-1249 une seule fois avec le plan original et un seul changement préfixé : plancher de standardisation 0,001 pour les trois champs géométriques seulement, au lieu de 1. Estimer les écarts-types et coefficients sur TRAIN long avant 2017, mêmes cohortes, poids 0,5, ridge 0,1 et mêmes seuils. Frontière, durée, risque de choix a posteriori et données restent figés. Le témoin agrégé, ordre inversé, fixe et horloge uniforme utilisent le même plancher. Publier écart-types, basculements, comparaison CUT et comparaison locale au témoin à durée seule. Double rejeu 60 s chacun, aucune sélection sur historique de surveillance, réserve fermée.
