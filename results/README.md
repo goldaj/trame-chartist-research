@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1327](experiments/20261211_s3r_exotic_m1_ticket_mixed_meter/REPORT.md) : Appariement à délais 1/2/4 : bascule possible, 3 clôtures TRAIN et 4 sur 43 800 origines, aucun fit.
+
 - [D1-1225](experiments/20261211_s3r_d1_h1_ticket_interval_ambiguity/REPORT.md) : Appariement à rayon continu : disparition d’ambiguïté impossible, aucun ajustement.
 
 - [H1-1326](experiments/20261211_s3r_exotic_m1_equal_area_unequal_loop/REPORT.md) : Boucles iso-aires de durées différentes : 55,666 % contre CUT 55,714 %, signe sans égalité d’aire 55,688 %.
