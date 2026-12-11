@@ -1,0 +1,5 @@
+# H1-1259 · Appariement de motifs à durée de vie limitée
+
+[Protocole préalable](PROTOCOL.md), deux relectures aux mesures identiques, aucun accès à la réserve. Les politiques file et pile ferment leur première paire aux mêmes origines (29 528 fenêtres closes sur 43 800, dont 4 586 blocs disjoints gloutons). Ce sont les paires et les fermetures ultérieures qui peuvent diverger. La file retrouve 55,735 % de précision équilibrée contre CUT 55,714 % : +0,0208 pp, intervalle apparié mensuel exploratoire [−0,0709 ; +0,1157] pp, Brier 0,245650 contre 0,245642. La pile obtient le même score global à précision non arrondie ; durée et nombre seuls 55,733 %. Quand l'apport est restreint aux seules fenêtres closes, file 55,701 %, durée 55,708 %. Aucun avantage retenu, aucune montée en capacité.
+
+[Code](../../../research/token_grammar/pending_match_expiry_h1_1259.py) · [Mesures](metrics.json).
