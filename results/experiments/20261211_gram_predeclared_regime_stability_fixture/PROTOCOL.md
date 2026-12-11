@@ -1,0 +1,3 @@
+# GRAM · Les critères d’admission d’un token doivent résister à plusieurs régimes
+
+Construire deux régimes synthétiques avec le même débit, équilibre de classes, mêmes symboles et signal parfaitement causal, mais dont la relation à la cible s’inverse. Pour une grammaire et un candidat figés, comparer bootstrap exact de blocs du premier régime seul et critère de stabilité préenregistré sur deux périodes (gain positif et borne >0 dans chaque période ; pas de choix d’année). Contrôles : cas stable et cas absent confirmant que refuser l’exemple en rupture ne revient pas à refuser tout candidat. Sorties jouets, aucun marché et aucun ajustement.
