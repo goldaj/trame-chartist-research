@@ -1,0 +1,3 @@
+# GRAM · Le décalage d’un canal crée-t-il à lui seul une frontière ?
+
+Appliquer la bascule D1-1222 à deux canaux binaires synthétiques, sur n=4…8. Comparer canaux indépendants et canal volume simple copie du prix retardée d’un pas avec état initial équiprobable et indépendant : deux alphabets et marginales identiques, aucune source d’information durable supplémentaire. Comparer exacts complémentaires instantanés (renommage sans seuil) comme contrôle zéro. Tous les cas énumérés, vérifier probabilité marginale de 1 à chaque pas et distribution des types et premiers délais. Aucun ajustement ni données de marché ; ne pas assimiler différences de couverture et prédiction.
