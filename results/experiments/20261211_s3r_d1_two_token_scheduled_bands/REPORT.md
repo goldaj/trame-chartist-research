@@ -1,5 +1,7 @@
 # D1-1191 · La paire précédente choisit la prochaine coupe
 
+> **Rectification UTC 2026-12-11 :** score ci-dessous invalide à cause de l'agrégation des horaires de clôture. Score corrigé pour la comparaison principale : **54,275 %**. [Rejeu D1-1200](../20261211_valid_d1_close_clock_replay/REPORT.md).
+
 [Protocole](PROTOCOL.md) · [Code partagé](../../../research/token_grammar/two_token_scheduled_bands_h1_1292.py). Port [H1-1292](../20261211_s3r_exotic_two_token_scheduled_bands/REPORT.md), sans nouvelle règle canonique. Journées UTC complètes, fin des entrées à t−2 jours, embargo 20 jours. Précontrôle de minuit sur trois dates et deux calculs identiques.
 
 - **53,250 % contre 54,521 %** pour TWIN, Δ −1,271 point ; IC95 % apparié [−3,043;+0,619] point, Brier 0,248175 contre 0,247736. 265 décisions changées sur 1 826 (14,51 %), contrairement aux petites corrections locales, mais sans gain.
