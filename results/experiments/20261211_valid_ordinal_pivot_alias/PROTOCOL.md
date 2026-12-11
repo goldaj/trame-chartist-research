@@ -1,0 +1,3 @@
+# VALID · Séparer pivot possible et pivot nécessaire avant ajustement
+
+Même suite de douze clôtures que le test ordinal. Comparer à support exact la première frontière de D1-1211 et la première frontière dont la position est nécessaire aux deux directions, vérifiée par suppression du point. Compter frontières perdues et retardées, TRAIN 2013–16 et MONITOR intact ; ne pas ajuster de tête ni ouvrir la réserve. Fixture d'un pivot facultatif et d'un indispensable.
