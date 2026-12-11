@@ -5,7 +5,9 @@
 - **Priorité du 11 décembre :** [diagnostic du plateau et prochaine stratégie](../research/token_grammar/PRIORITE_SORTIE_PLATEAU_20261211.md). H+1 : tester l’apport de données réellement distinctes ; J+1 : corriger sélectivement les erreurs du repère, sur validation chronologique stricte.
 
 - **Rectification d’horloge D1** : les scores initiaux de D1-1191, 1194, 1195, 1198 et 1199 sont remplacés par [le rejeu des vraies clôtures UTC](../results/experiments/20261211_valid_d1_close_clock_replay/REPORT.md). Les références et les calculs horaires ne changent pas.
-- **574 grammaires distinctes** ([registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md), [compteur réconcilié](../results/experiments/20261211_valid_grammar_count_reconciliation/RECONCILIATION.md)), **2 577 cycles et audits** (1336 horaires, 1241 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **574 grammaires distinctes** ([registre](../research/token_grammar/GRAMMAR_REGISTER_20261209.md), [compteur réconcilié](../results/experiments/20261211_valid_grammar_count_reconciliation/RECONCILIATION.md)), **2 578 cycles et audits** (1337 horaires, 1241 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1337](../results/experiments/20261211_h1_quote_refill_second_grid/REPORT.md) : Reconstitution Bitstamp 50,197 % comme le témoin de cadence, sous le bras retardé 52,732 % sur 80 heures appariées.
+
 - [D1-1241](../results/experiments/20261211_s3r_d1_third_source_budget/REPORT.md) : À moitié du plafond précédent, il faut encore au minimum 46–55 nouvelles corrections parfaites.
 
 - [D1-1240](../results/experiments/20261211_s3r_d1_disjoint_sources_upper_envelope/REPORT.md) : Le plafond des deux lots disjoints reste à 59,725–59,784 %, pas une prévision.
