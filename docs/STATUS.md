@@ -3,7 +3,8 @@
 ## 10 décembre : reprise H+1 et J+1
 
 - **Rectification d’horloge D1** : les scores initiaux de D1-1191, 1194, 1195, 1198 et 1199 sont remplacés par [le rejeu des vraies clôtures UTC](../results/experiments/20261211_valid_d1_close_clock_replay/REPORT.md). Les références et les calculs horaires ne changent pas.
-- **566 grammaires distinctes**, **2 521 cycles et audits** (1311 horaires, 1210 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **567 grammaires distinctes**, **2 522 cycles et audits** (1312 horaires, 1210 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1312](../results/experiments/20261211_s3r_exotic_m1_disjoint_ordinal_support/REPORT.md) : Supports ordinaux disjoints : 10 dates TRAIN ; seuil de 40 non atteint, aucun ajustement.
 - [D1-1210](../results/experiments/20261211_s3r_d1_h1_sixhour_nested_all_orders/REPORT.md) : Ordres simultanés : 53,648 % contre TWIN 54,521 %, témoin ignorant les simultanéités 54,495 %.
 - [H1-1311](../results/experiments/20261211_s3r_exotic_m1_nested_all_orders/REPORT.md) : Ordres simultanés compatibles : 55,676 % contre CUT 55,714 % ; 32 572 fermetures.
 - [D1-1209](../results/experiments/20261211_s3r_d1_h1_sixhour_typed_expiry_boost/REPORT.md) : Boosting fixé : 52,962 % à 96 stades, 55,292 % secondaire à 32, TWIN 54,521 % ; gain non établi.
