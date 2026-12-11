@@ -1,0 +1,3 @@
+# D1-1195 · protocole
+
+Port [H1-1296](../20261211_s3r_exotic_switch_revisit_escape/REPORT.md) sur journées UTC complètes. Ne pas modifier le choix à l'ouverture, les conditions revisite et échappée, le minimum ni le maximum de durée. Comparer les règles fixes, le choix précédent seul, le témoin périodique et le tirage aux fréquences TRAIN. Même éligibilité commune, t−2 jours, échantillon 1 826 jours, référence TWIN, embargo 20 jours. Précontrôle UTC et deux replays privés, réserve fermée.
