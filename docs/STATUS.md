@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **548 grammaires distinctes**, **2 478 cycles et audits** (1290 horaires, 1188 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **548 grammaires distinctes**, **2 479 cycles et audits** (1290 horaires, 1189 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1189](../results/experiments/20261211_s3r_d1_lyndon_clock_desync/REPORT.md) : Perte d’une horloge lexicographique : 53,606 % contre TWIN 54,521 %, routage 54,707 % à l’identique sans l’identité.
 - [H1-1290](../results/experiments/20261211_s3r_exotic_lyndon_clock_desync/REPORT.md) : Perte d’une horloge lexicographique : 55,707 % contre CUT 55,714 %, au même score que la lettre seule.
 - [D1-1188](../results/experiments/20261211_s3r_d1_ternary_median_consensus/REPORT.md) : Consensus ternaire : 54,063 % contre TWIN 54,521 %, durée seule devant le token sur même routage.
 - [H1-1289](../results/experiments/20261211_s3r_exotic_ternary_median_consensus/REPORT.md) : Consensus ternaire : 55,645 % contre CUT 55,714 % ; masque et médiane ne compensent pas.
