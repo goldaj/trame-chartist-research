@@ -1,0 +1,5 @@
+# D1-1123 : quantiles glissants et fréquence comparable
+
+**55,122 %** pour le routage histogramme par croisement, **54,521 %** pour TWIN, sur les mêmes 1 826 jours. Meilleur témoin simple : dispersion faible sur quantiles glissants, **54,885 %**. Différentiel du croisement contre ce témoin **+0,237 point**, IC95 % [−0,452 ; +0,982]. Volatilité faible couvre 584 jours contre 580 pour le croisement, mais fait **54,512 %**. Les bras hauts font moins bien et couvrent 708 à 838 dates.
+
+La fréquence de ciblage est fixée en TRAIN, les quantiles sont calculés sur l'année écoulée sans la date courante. Le meilleur témoin reste assez proche et tous ces écarts restent exploratoires. Les seuils simples ne suffisent pas à répliquer le masque, mais rien ne démontre encore que sa complexité aide durablement. Deux exécutions identiques, réserve fermée.
