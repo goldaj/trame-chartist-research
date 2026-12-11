@@ -1,0 +1,5 @@
+# H1-1272 · Deux temps et retrait de paire
+
+Avant fit. Fermer au premier mot de 6 ou 8 lettres équilibrant les histogrammes pairs et impairs, dont la somme antisymétrique non nulle garde son signe après retrait de chaque paire. Matrice gelée [GRAM](../20261211_gram_phase_paired_jackknife/REPORT.md), audit des 48 configurations mixtes [VALID](../20261211_valid_phase_paired_cycles/REPORT.md). Champs : durée, signe, pire marge et solde absolu. Contrôles : unanimité des votes non nuls, pas de garde de retrait, rotation interne des lettres d’un seul temps préservant ses marges, histogramme, durée et inversion. Le contrôle gradient est une identité synthétique, pas une grammaire candidate.
+
+BTC Bitstamp épinglé, t−3 h, 43 800 origines, TRAIN 2013–16 et fenêtres alternatives, embargo 20 heures. Correction Ridge poids 0,5, CUT gelé, audit mensuel apparié, plancher de 40 fermetures TRAIN, deux rejouages plafonnés à 60 s chacun et un fil ; aucun prix ou résultat par cas publié. Réserve 2022–26 fermée.
