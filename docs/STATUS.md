@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **529 grammaires distinctes**, **2 434 cycles et audits** (1268 horaires, 1166 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **529 grammaires distinctes**, **2 435 cycles et audits** (1268 horaires, 1167 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1167](../results/experiments/20261211_s3r_d1_prequential_delete_hinge/REPORT.md) : Pivot à suppression unique : 53,682 % contre TWIN 54,521 %, même score sans numéro de pivot.
 - [H1-1268](../results/experiments/20261211_s3r_exotic_prequential_delete_hinge/REPORT.md) : Pivot à suppression unique : 55,704 % contre CUT 55,714 % ; retirer le pivot aide légèrement.
 - [D1-1166](../results/experiments/20261211_s3r_d1_absorption_orientation/REPORT.md) : Deux lectures du graphe : 21 fermetures TRAIN long, pas de fit ; TWIN 54,521 % inchangé.
 - [H1-1267](../results/experiments/20261211_s3r_exotic_absorption_orientation/REPORT.md) : Deux lectures du graphe : 55,7150 % contre CUT 55,7143 % ; l’histogramme seul fait mieux.
