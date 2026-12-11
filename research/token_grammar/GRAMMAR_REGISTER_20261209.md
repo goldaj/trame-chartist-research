@@ -1,4 +1,4 @@
-# Registre · 393 grammaires distinctes vérifiées au sens retenu
+# Registre · 394 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -505,3 +505,4 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - H1-1092 [COUVERTURE COMPLÉMENTAIRE](../../results/experiments/20261210_s3r_exotic_complementary_coverage/REPORT.md) : première couverture complète des triplets ordonnés par union de deux voies individuellement incomplètes, après saturation des paires.
 - H1-1094 [RANG OR CONTRE XOR](../../results/experiments/20261210_s3r_exotic_boolean_xor_rank/REPORT.md) : premier désaccord de dimension entre génération des colonnes par union et par XOR sur trois voies binaires.
 - H1-1096 [DÉPLACER CONTRE REMPLACER](../../results/experiments/20261210_s3r_exotic_adjacent_swap_cost/REPORT.md) : premier retour aux effectifs égaux où la distance d’échange adjacent dépasse le coût de remplacement positionnel, distinct du retour à moment signé nul.
+- H1-1098 [RENOMMAGE NON INVOLUTIF](../../results/experiments/20261211_s3r_exotic_calibration_involution/REPORT.md) : première continuité du renommage injectif entre deux rangs alors que toute permutation auto-inverse devient incompatible.
