@@ -1,0 +1,1 @@
+Tester i=10 sur les mêmes trois fenêtres de six heures qu’i=5. Borne de 150 Ko et filtre des échantillons disponibles depuis au moins une minute. Comparer fraîcheur et volume ; vérifier l’explication des deux niveaux dans le code public du serveur. Aucun fit.
