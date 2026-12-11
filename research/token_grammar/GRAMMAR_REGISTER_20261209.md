@@ -1,4 +1,4 @@
-# Registre · 400 grammaires distinctes vérifiées au sens retenu
+# Registre · 401 grammaires distinctes vérifiées au sens retenu
 
 **Résultat du premier balayage : 145 mécanismes canoniques attestés.** L’ensemble des entrées H1-1–814 et D1-1–729 a été parcouru par blocs. Les candidats et leurs alias ont été examinés dans les rapports ou protocoles; les rapprochements insuffisamment tranchés sont laissés hors compte, donc 145 est un total strict documenté et une borne basse d’un décompte plus permissif. Premier périmètre au 9 décembre à 07 h 45 Strasbourg : les 100 premiers rapports de chaque horizon, les protocoles nécessaires à l’identité, et trois essais récents choisis pour leurs mécanismes vérifiables. Règle de comptage : [recensement](GRAMMAR_CENSUS_20261209.md). Les lignes de cette section sont des familles d’encodage confirmées comme testées sur historique, pas des modèles qui ont atteint les objectifs.
 
@@ -178,6 +178,8 @@ Périmètre complémentaire : D1-526–729 et reprise des recouvrements H1-651�
 - D1-695 [BINDINGORDER](../../results/experiments/20261209_s3r_d1_bindingorder/REPORT.md) : la similarité des amplitudes choisit l’ordre de liaison d’une réduction non associative.
 
 ## Ajouts vérifiés après le recensement initial
+
+- H1-1112 [MÉMOIRE LOCALE RÉPÉTÉE](../../results/experiments/20261211_s3r_exotic_second_order_repeated/REPORT.md) : premier préfixe où deux historiques de longueur deux, répétés et sans exception, sont nécessaires pour distinguer deux successeurs d’un même symbole.
 
 - H1-1110 [MONOTONE NON ADDITIF](../../results/experiments/20261211_s3r_exotic_monotone_nonlinear/REPORT.md) : premières étiquettes compatibles avec une frontière monotone mais pas avec un quelconque seuil de somme pondérée positive.
 
