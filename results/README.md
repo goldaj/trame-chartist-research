@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1317](experiments/20261211_s3r_exotic_m1_adaptive_prefix_lexicon/REPORT.md) : Dictionnaire adaptatif : 55,668 % contre CUT 55,714 %, fixe 55,639 %.
+
 - [D1-1215](experiments/20261211_s3r_d1_h1_sixhour_erasure_confirmation/REPORT.md) : Confirmation sous masque : 53,250 % contre TWIN 54,521 %, imputation zéro 53,529 %.
 
 - [H1-1316](experiments/20261211_s3r_exotic_m1_erasure_confirmation/REPORT.md) : Confirmation sous masque : 55,665 % contre CUT 55,714 %, imputation zéro 55,617 %.
