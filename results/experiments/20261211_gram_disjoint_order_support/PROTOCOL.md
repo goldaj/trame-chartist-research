@@ -1,0 +1,3 @@
+# GRAM · Couper quand les trajectoires ordinales se séparent
+
+Sur chaque préfixe, calculer les plus longues sous-séquences strictement croissantes et décroissantes, quitte à sauter des observations. Pour chaque famille, retenir l’ensemble des dates qui appartiennent à au moins une sous-séquence optimale. Première clôture quand les deux longueurs sont ≥3 et que leurs ensembles de dates sont disjoints. Encoder durée et tailles, jamais le meilleur chemin futur. Témoins : taille seulement, histogramme et même durée. Énumérer tous les mots de longueur sept sur quatre rangs ; chercher deux mots de mêmes marges et longueurs finales mais de différentes frontières. Aucun marché dans ce cycle.
