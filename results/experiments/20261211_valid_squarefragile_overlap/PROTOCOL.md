@@ -1,0 +1,3 @@
+# VALID — Dépendance des fermetures fragiles par chevauchement
+
+Pré-enregistrement synthétique : l’événement testé est la fermeture définie par GRAM sur un mot de neuf lettres. Calculer exactement les probabilités conditionnelles pour des débuts séparés de 1 à 9 positions sous lettres ternaires i.i.d. uniformes. Deux mots admissibles doivent avoir suffixe et préfixe égaux sur la zone commune ; dénominateur 180 × 3^d. Le décalage 9 est le témoin d’indépendance. Comparer à l’incidence marginale 180/19 683. Deux relectures, aucun prix, aucun fit. Ne pas importer les valeurs i.i.d comme fréquences de marché.
