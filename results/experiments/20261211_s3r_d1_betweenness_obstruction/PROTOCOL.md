@@ -1,0 +1,3 @@
+# D1-1006 · Contradiction globale entre triplets
+
+Port exact de H1-1106. Quartile signé et tertile de volume calibrés sur 24 jours ; huit lettres, premier préfixe de trois contraintes irréductibles, sans conflit direct sur un triplet. Champs et témoins H1-1106 inchangés. Fixture des 4 096 états et 248 832 mots ; 1 826 origines, agrégation de 24 H1 entières sur UTC, coupe t−2j, embargo 20j, cible et TWIN figés. TRAIN primaire 2013–16 et fenêtres alternatives. Précontrôle UTC, deux replays CPU, intervalles par mois. Réserve fermée. Commande : `PYTHONPATH=. MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python research/token_grammar/betweenness_obstruction_d1_1006.py experiments-local/betweenness_obstruction_d1_1006/a` et `/b`.
