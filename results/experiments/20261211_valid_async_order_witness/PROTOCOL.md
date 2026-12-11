@@ -1,0 +1,3 @@
+# Préenregistrement VALID — témoin d’ordre des extrêmes
+
+À information d'entrée et 743 segments identiques au rejeu GRAM asynchrone (mêmes clôtures BTC et dates de cotation GBTC), comparer l'ordre des extrêmes (première apparition, ancre incluse) au témoin à décalage circulaire d'un seul rendement horaire, dernière heure placée en tête. Fixé avant rejeu, pas de graines ; somme, multiensemble, longueur identiques, même frontière et aucun prix futur. Contrôler aussi le témoin GRAM par recherche exhaustive de suites courtes : pour des extrema uniques, l'ordre doit rester identique sous renversement simple ; avec des extrema répétés chercher une collision qui réfute la généralisation. Pas de labels, pas de sélection ni registre.
