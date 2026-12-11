@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **487 grammaires distinctes**, **2 325 cycles et audits** (1213 horaires, 1112 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **487 grammaires distinctes**, **2 326 cycles et audits** (1213 horaires, 1113 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : LEADER À PROMOTION GRADUELLE](../results/experiments/20261211_s3r_d1_precedence_list_disagreement/REPORT.md) : 53,258 % contre TWIN 54,521 % ; 1 071 clôtures. Aucun gain établi.
 - [H+1 : LEADER À PROMOTION GRADUELLE](../results/experiments/20261211_s3r_exotic_precedence_list_disagreement/REPORT.md) : 55,711 % contre CUT 55,714 % ; 26 806 clôtures. Aucun gain établi.
 - [J+1 : NOUVEAUTÉ CONJOINTE DES TRIGRAMMES](../results/experiments/20261211_s3r_d1_joint_trigram_novelty/REPORT.md) : 53,834 % contre TWIN 54,521 % ; 1 483 clôtures (81,2 %). Pas de gain établi.
 - [H+1 : NOUVEAUTÉ CONJOINTE DES TRIGRAMMES](../results/experiments/20261211_s3r_exotic_joint_trigram_novelty/REPORT.md) : 55,672 % contre CUT 55,714 % ; 35 959 clôtures, histogramme et nouveauté simple devant.
