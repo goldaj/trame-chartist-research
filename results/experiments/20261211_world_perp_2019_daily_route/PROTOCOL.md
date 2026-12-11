@@ -1,0 +1,3 @@
+# WORLD · Route quotidienne Binance après absence du ZIP mensuel
+
+Le ZIP mensuel USD-M 1m de novembre 2019 renvoie 404. Vérifier les dates 2019-11-01 et 2019-11-30 par la route quotidienne officiellement documentée ; ajouter 2020-11-01 comme témoin positif. Un appel borné par archive, checksum si succès, vérifier fenêtre UTC et structure. Aucun label, aucun fit, aucun prix publié, aucune réserve. Une absence n'établit pas une date de lancement.
