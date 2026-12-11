@@ -1,0 +1,3 @@
+# H1-1289
+
+[GRAM](../20261211_gram_ternary_median_consensus/REPORT.md) et [VALID](../20261211_valid_ternary_consensus/REPORT.md) établissent la frontière synthétique. Tester la contraction en ajoutant deux lettres : racine, quantité et dispersion des racines antérieures sur le masque. Comparer à l'orientation masquée, à la racine seule (égale à la médiane lorsque tous les arbres sont d'accord), durée, histogramme, expansion, retour singleton sans condition, parenthésage fixe et ordre inversé. Même grille H+1 (43 800 origines), t−3 h, fit TRAIN chronologique avec embargo 20 heures, support actif minimum 40, contrôle CUT, incertitude par mois, deux exécutions sur un fil, aucun accès à la réserve.
