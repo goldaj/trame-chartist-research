@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : DEUX RÈGLES DE PRÉFÉRENCE](experiments/20261211_s3r_exotic_preference_rules_split/REPORT.md) : 200 clôtures ; 55,686 %, même score sans les classements spécifiques.
+
 - [J+1 : TEMPO RÉADMIS APRÈS CONFIRMATION](experiments/20261211_s3r_d1_rhythm_confirmation_fork/REPORT.md) : 167 clôtures ; 53,902 %, même score sans les champs d’admission, sous TWIN.
 
 - [H+1 : TEMPO RÉADMIS APRÈS CONFIRMATION](experiments/20261211_s3r_exotic_rhythm_confirmation_fork/REPORT.md) : 4 397 clôtures ; 55,652 %, sous CUT et sous le masquage.
