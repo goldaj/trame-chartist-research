@@ -1,0 +1,5 @@
+# VALID — le comptage des témoins ne prouve pas d'avantage sur TWIN
+
+Le routeur sans orientation ni longueur spécifique fait **54,783 %** contre **54,521 %** pour TWIN, +0,263 point brut. Sur 1 826 dates, 17 réparations et 12 nouvelles erreurs, toutes sur les 499 clôtures. L’écart garde son signe sans une année à la fois, mais son IC mensuel est [−0,292 ; +0,850] point, et la borne unilatérale corrigée pour 29 bras est −0,562. Aucun gain validé.
+
+Face au routeur qui supprime le comptage, six réparations et aucune nouvelle erreur (borne corrigée +0,048 point sur ce contraste). Face à la simple durée au même masque, seulement cinq différences (4 réparations, 1 erreur) et borne corrigée négative. Cette petite séparation entre deux modèles faibles ne constitue pas un gain exploitable face à la meilleure référence. Deux relectures concordantes, aucun fit ni réserve ouverte. [Protocole](PROTOCOL.md) · [Mesures](metrics.json) · [Code](../../../research/trame_parallel/valid_binary_factor_daily_route.py).
