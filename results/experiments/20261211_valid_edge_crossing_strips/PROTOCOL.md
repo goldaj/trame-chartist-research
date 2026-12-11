@@ -1,0 +1,1 @@
+Vérifier sur tous les couples d’arêtes non adjacentes des 4^8 mots le test d’orientation contre un second test par bandes verticales : même x minimal, ordre relatif des hauteurs gauche/droite inversé strictement. Distinguer égalité de bord et chevauchement. Décomposer la perte de la garde selon la première revisite concomitante ou antérieure. Aucun ajustement ni résultat BTC.
