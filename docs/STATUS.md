@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **451 grammaires distinctes**, **2 251 cycles et audits** (1176 horaires, 1075 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **451 grammaires distinctes**, **2 252 cycles et audits** (1176 horaires, 1076 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : DOUBLE DETTE DE CACHE](../results/experiments/20261211_s3r_d1_dual_cache_debt/REPORT.md) : 873 clôtures, 53,954 % contre 54,521 % TWIN ; témoin volume +0,339 point brut instable.
 - [H+1 : DOUBLE DETTE DE CACHE](../results/experiments/20261211_s3r_exotic_dual_cache_debt/REPORT.md) : 20 610 clôtures ; 55,704 % contre 55,714 % CUT, sous la route durée.
 - [J+1 : COÛT D’ACCÈS AUX RETOURNEMENTS](../results/experiments/20261211_s3r_d1_reversal_access_gap/REPORT.md) : 1 049 clôtures, 52,995 % contre 54,521 % TWIN ; aucun gain.
 - [H+1 : COÛT D’ACCÈS AUX RETOURNEMENTS](../results/experiments/20261211_s3r_exotic_reversal_access_gap/REPORT.md) : 24 904 clôtures ; 55,682 % contre 55,714 % CUT, sous la route durée.
