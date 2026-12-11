@@ -1,0 +1,3 @@
+# H1-1325 · Non-linéarité du décodeur à grammaire minute constante
+
+Grammaire H1-1324 et cohorte 43 800 identiques ; seuls linéaire et 32/128 fréquences gaussiennes D1-1223 sont comparés, mêmes fenêtres TRAIN long/court, mêmes familles et CUT. Primaire 32 / long avant 2017, 128 secondaire, aucune nouvelle information ni réserve. Décodeur à un thread, seuil et échelles TRAIN, graine figée. Vérifier la stricte réplique linéaire de H1-1324, mesurer précision équilibrée et IC par mois, deux replays ; si les deux relectures ne tiennent pas dans le budget d’un cycle, conserver le protocole et finir une relecture au prochain réveil H1. Aucune nouvelle grammaire.
