@@ -1,0 +1,1 @@
+Remplacer le différentiel flottant de bits par comparaison de produits entiers exacts et tester les quatre bras. Comparer la frontière principale au conflit sans CRC de gain (mêmes priors et même garde) et quantifier suppressions/déplacements. Aucun marché.
