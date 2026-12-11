@@ -1,0 +1,3 @@
+# WORLD — Même mois de production, deux éditions du DPR
+
+Reprendre les deux pages EIA déjà épinglées : décembre 2016 et janvier 2017. Exiger l’en-tête « Oil production » en milliers de barils par jour, les deux mois de la première table de production, la ligne Permian et la différence imprimée cohérente à une unité. Mesurer la révision du niveau de **janvier 2017** entre la prévision précédente et l’estimation de janvier, et séparer cette révision des différences mensuelles affichées dans chaque édition. Les graphiques ou fichiers recalculés d’aujourd’hui ne servent pas. Pas d’heure de première publication imputée, aucun marché ; deux relectures CPU mono-fil, 60 s au total.
