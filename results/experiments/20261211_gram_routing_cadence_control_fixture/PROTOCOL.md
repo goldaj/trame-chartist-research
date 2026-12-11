@@ -1,0 +1,1 @@
+Pour D1-1121, proposer quatre masques causaux décalés d’un nombre entier de semaines (7, 14, 21, 28 jours), et un support commun après 28 jours. Vérifier sur synthétique qu’ils conservent cadence et couverture à peu près, sans renormaliser selon les résultats. Comparer à un enroulement circulaire qui conserve exactement les fréquences mais lit le futur. Aucun marché.
