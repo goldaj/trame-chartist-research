@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **499 grammaires distinctes**, **2 362 cycles et audits** (1232 horaires, 1130 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **499 grammaires distinctes**, **2 363 cycles et audits** (1232 horaires, 1131 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1131](../results/experiments/20261211_s3r_d1_half_tick_fractional/REPORT.md) : Métronome demi-bougie J+1 : 53,741 % contre TWIN 54,521 %, 166 fermetures ; les gains de routage sont exploratoires et minuscules.
 - [H1-1232](../results/experiments/20261211_s3r_exotic_half_tick_fractional/REPORT.md) : Métronome demi-bougie : 55,664 % contre CUT 55,714 % ; 3 757 fermetures. Le témoin histogramme local bat le token local.
 - [D1-1130](../results/experiments/20261211_s3r_d1_unique_excursion_rephase/REPORT.md) : Excursion réphasée J+1 : 53,639 % contre 54,521 % TWIN ; 318 fermetures. Témoin de durée supérieur au routage du token.
 - [H1-1231](../results/experiments/20261211_s3r_exotic_augmenting_chain_avalanche/REPORT.md) : Chaîne de réaffectation : 55,672 % contre CUT 55,714 % ; 372 fermetures. Port H+1 sans gain.
