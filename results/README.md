@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : ÉCART DE COUVERTURE À DEMI-POIDS](experiments/20261211_s3r_exotic_half_integral_cover/REPORT.md) : 55,690 % contre CUT 55,714 % ; 21 392 clôtures, durée seule 55,692 %.
+
 - [J+1 : UN SEUL CHANGEMENT HORS OPTIMUM](experiments/20261211_s3r_d1_unsupported_switch_budget/REPORT.md) : 53,512 % contre TWIN 54,521 % ; 730 clôtures. Pas de gain établi.
 
 - [H+1 : UN SEUL CHANGEMENT HORS OPTIMUM](experiments/20261211_s3r_exotic_unsupported_switch_budget/REPORT.md) : 55,685 % contre CUT 55,714 % ; 18 181 clôtures, meilleure valeur brute sans le garde.
