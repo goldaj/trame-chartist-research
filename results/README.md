@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1224](experiments/20261211_s3r_exotic_tail_volatility_gate_control/REPORT.md) : Masques comparés à fréquence TRAIN identique : croisement 55,707 % contre CUT 55,714 %, volatilité basse 55,706 %. Aucun gain.
+
 - [D1-1122](experiments/20261211_s3r_d1_euler_bag_ambiguity/REPORT.md) : Ambiguïté de reconstruction : 53,970 % contre TWIN 54,521 %, 258 fermetures. Local brut 54,699 %.
 
 - [H1-1223](experiments/20261211_s3r_exotic_cartesian_equal_depth_fork/REPORT.md) : Arbres de profondeur égale : 55,731 % contre CUT 55,714 %, 5 671 fermetures. Durée seule devant.
