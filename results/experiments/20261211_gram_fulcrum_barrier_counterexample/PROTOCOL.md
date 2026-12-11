@@ -1,0 +1,3 @@
+# GRAM · Alias ou nouvelle frontière de retour ?
+
+Comparer le code FULCRUM D1-440 (premier cumul `<=0` ou `>=0`, sens imposé par le préfixe) à H1-1334 (armement après franchissement, clôtures multiples). Banc exhaustif 3^8 de pas ±1/0, bande 1, même préfixe positif ou négatif pour FULCRUM. Distinguer accord première clôture, absence FULCRUM mais event de barrière, et multiples clôtures. Tester symétrie du signe et non-influence du futur. Pas de nouvelle série de scores ni de décompte canonique sur ce seul test de paire.
