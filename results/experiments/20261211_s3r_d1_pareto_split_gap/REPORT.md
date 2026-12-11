@@ -1,0 +1,5 @@
+# D1-1157 · Coupe entre deux points de Pareto
+
+Transfert de [H1-1258](../20261211_s3r_exotic_pareto_split_gap/REPORT.md). Chaque front choisit ses coupes sur le passé puis compare dispersion et effort ; la forme de la coupe seule n’est pas assimilée à la direction. Le [protocole](PROTOCOL.md) précède les deux relectures identiques.
+
+Sur 1 826 jours, exactitude équilibrée **53,555 %** (Brier 0,247661) vs TWIN **54,521 %** (0,247736), écart −0,966 pp, intervalle apparié mensuel exploratoire [−2,067 ; +0,117] pp. Témoin durée routé 54,292 %, histogramme routé 54,402 %. La meilleure variante exploratoire (front TRAIN court, 54,639 %) ne constitue pas un gain retenu. Aucun ajustement post-hoc ni accès à la réserve. [Mesures](metrics.json) · [Code](../../../research/token_grammar/pareto_split_gap_d1_1157.py).
