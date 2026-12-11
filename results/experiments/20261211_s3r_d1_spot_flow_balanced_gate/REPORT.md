@@ -1,0 +1,5 @@
+# D1-1230 · Le flux spot change quelques décisions, pas le verdict à J+1
+
+**694 jours TRAIN**, **340 en qualification 2020**, **358/365** support commun en 2021. Avec le flux, seulement **8** inversions vers la hausse et **7** vers la baisse en qualification, sous le seuil **30**, bornes négatives. Le primaire conserve donc **TWIN 55,698 %** sur les 365 jours. Sans le verrou, le bras flux donne **56,232 %** (+0,535 point brut, compatible avec zéro), avec quatre décisions changées seulement ; le témoin prix/volume Binance sans initiative donne **55,698 %**. Ne pas transformer ce diagnostic en gain ni en nouveau repère. Le modèle sans bloc spot et sans verrou fait **52,889 %**.
+
+SOURCE H1 qualifiée, vraie origine t−1j, pas de trous remplis, deux replays et réserve fermée. Le changement du flux 6h−24h est une transformation des deux agrégats, pas une troisième source indépendante. [Protocole](PROTOCOL.md) · [Métriques](metrics.json) · [Code](../../../research/token_grammar/d1_spot_flow_balanced_gate_1230.py).
