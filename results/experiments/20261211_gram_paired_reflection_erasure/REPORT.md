@@ -1,0 +1,5 @@
+# GRAM · Reflets et effacements incompatibles
+
+Signe et amplitude peuvent tous deux retrouver un palindrome par un effacement, mais pas par **le même** effacement. Après un préfixe réparable conjointement, le premier désaccord clôt. L’énumération donne 34344 fermetures sur 65 536. Sans accord initial, 24576 frontières changent ; premier échec conjoint 47136 ; inversion 44192. Contraste à histogramme identique : [{"w":"31000000","n":0,"age":0,"last":null,"app":0,"unguarded":3,"firstJointFailure":3},{"w":"30100000","n":5,"age":1,"last":[1,0,2],"app":4,"unguarded":3,"firstJointFailure":3}]. Les classes de coûts aux fermetures sont consignées dans les mesures.
+
+Le test de marché devrait comparer les deux vues jointes à la durée seule, à l’ordre inversé et aux propriétés déjà visibles dans les coûts marginaux. Ce n’est ni un score BTC ni une grammaire comptabilisée avant le test. Deux calculs synthétiques identiques. [Protocole](PROTOCOL.md) · [Code](check.js) · [Mesures](metrics.json).
