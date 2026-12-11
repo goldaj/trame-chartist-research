@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1262](experiments/20261211_s3r_exotic_release_order_running_balance/REPORT.md) : Ordre partiel synthétique : 55,671 % contre CUT 55,714 % ; 11 816 fermetures fragiles.
+
 - [D1-1160](experiments/20261211_s3r_d1_retrieval_metric_fracture/REPORT.md) : Fracture du rappel : 15 fermetures TRAIN long, pas de fit ; TWIN 54,521 % inchangé.
 
 - [H1-1261](experiments/20261211_s3r_exotic_retrieval_metric_fracture/REPORT.md) : Fracture du rappel : 55,726 % contre CUT 55,714 %, témoin de durée au même score.
