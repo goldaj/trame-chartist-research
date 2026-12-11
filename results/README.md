@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1171](experiments/20261211_s3r_d1_phase_paired_jackknife/REPORT.md) : Deux temps : 17 fermetures TRAIN long, pas d’ajustement ; TWIN 54,521 % inchangé.
+
 - [H1-1272](experiments/20261211_s3r_exotic_phase_paired_jackknife/REPORT.md) : Deux temps : 55,720 % contre CUT 55,714 %, au même score que la durée et l’histogramme seuls.
 
 - [D1-1170](experiments/20261211_s3r_d1_rounded_debt/REPORT.md) : Dette d’arrondi : 53,716 % contre TWIN 54,521 % ; 54,961 % sur masque fermé, témoin sans pic au même score.
