@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : COUPURE NON SOUTENUE](./experiments/20261211_s3r_d1_unsupported_mass_split/REPORT.md) : 26 fermetures ; six motifs en TRAIN principal et aucun ajustement.
+
 - [H+1 : COUPURE NON SOUTENUE](./experiments/20261211_s3r_exotic_unsupported_mass_split/REPORT.md) : 791 fermetures ; 55,715 % à l’arrondi, même score que la durée et aucune amélioration démontrée.
 
 - [J+1 : PHASE DES QUADRUPLETS](./experiments/20261211_s3r_d1_reversal_flux_phasing/REPORT.md) : 83 fermetures inchangées ; 53,969 % contre 53,766 % sans phase, sous TWIN.
