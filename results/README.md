@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H1-1309](experiments/20261211_s3r_exotic_m1_nested_typed_transitions/REPORT.md) : Transitions imbriquées : 55,630 % contre CUT 55,714 % ; 1 075 fermetures à H+1.
+
 - [D1-1207](experiments/20261211_s3r_d1_h1_sixhour_typed_expiry/REPORT.md) : Expiration typée : 52,885 % contre TWIN 54,521 %, histogramme 54,377 %.
 
 - [H1-1308](experiments/20261211_s3r_exotic_m1_typed_expiry/REPORT.md) : Expiration typée : 55,674 % contre CUT 55,714 % ; durée seule 55,707 %.
