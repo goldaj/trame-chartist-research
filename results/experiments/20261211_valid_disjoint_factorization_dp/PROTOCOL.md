@@ -1,0 +1,3 @@
+# Rejeu indépendant par partitions
+
+Pour chaque montant 0–21 et catalogue, construire la table de sommes atteignables par récurrence. Une paire de factorisations sans coupure commune existe si un bipartage du catalogue laisse le montant atteignable de part et d'autre : toute coupure non utilisée peut être assignée arbitrairement à un côté. Exclure la demande nulle. Confronter la table à l’énumération des combinaisons publiée par GRAM et rejouer les préfixes. Mesurer aussi les retours à l’état non ambigu et la part de premières clôtures sur une activation de coupure, sans augmentation de demande. Synthétique seulement.
