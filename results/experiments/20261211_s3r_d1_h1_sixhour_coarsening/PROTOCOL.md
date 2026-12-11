@@ -1,0 +1,3 @@
+# D1-1205 · Regroupement déphasé à J+1
+
+Porter la règle de H1-1306 en douze rendements de 6 h (72 rendements horaires clôturés, ancrés à t−2d). Exactement le même support à chaque préfixe pair de 6 à 12. Cible et référence TWIN sur les mêmes 1 826 jours ; entraîner une Ridge simple sur 2013–16 (primaire) ou 2015–16 (témoin), embargo 20 jours. Témoins histogramme, durée et coupe fixe à douze. Précontrôle UTC, confrontation au coupeur GRAM exhaustivement à six/huit pas, double replay, réserve fermée.
