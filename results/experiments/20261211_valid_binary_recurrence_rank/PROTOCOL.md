@@ -1,0 +1,1 @@
+Vérifier l’ordre minimal de récurrence par stabilité de rang du système binaire, indépendante de l’énumération des coefficients. Pour chaque saut vérifié sur n≤8, comparer le nouvel ordre à n moins l’ancien ordre. Indiquer l’information redondante dans le token. Aucun score BTC.
