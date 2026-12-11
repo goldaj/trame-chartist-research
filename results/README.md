@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1170](experiments/20261211_s3r_d1_rounded_debt/REPORT.md) : Dette d’arrondi : 53,716 % contre TWIN 54,521 % ; 54,961 % sur masque fermé, témoin sans pic au même score.
+
 - [H1-1271](experiments/20261211_s3r_exotic_rounded_debt/REPORT.md) : Dette d’arrondi : 55,686 % contre CUT 55,714 % ; durée et histogramme font mieux que le candidat.
 
 - [D1-1169](experiments/20261211_s3r_d1_cyclic_transport_slack/REPORT.md) : Transport cyclique : 53,707 % contre TWIN 54,521 %, durée seule au même score.
