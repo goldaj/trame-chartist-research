@@ -1,0 +1,3 @@
+# WORLD · Ajouter les premières éditions M2 de 2020
+
+Vérifier l’absence du mois dans l’édition précédente et la première disponibilité attestée dans les archives Fed pour juin et septembre 2020. Figer les deux PDF et leurs portes à 16 h 30 New York +1 h ; réutiliser les anciens millésimes déjà épinglés. Comparer à l’analyse 2021 inchangée sur BTC/S&P/PAXG (mêmes 328 fenêtres). Vérifier que la révision de décembre 2020 ne change pas un jeton émis avant son arrivée. Mesurer seulement couverture et mois uniques, pas de fit ni réserve.
