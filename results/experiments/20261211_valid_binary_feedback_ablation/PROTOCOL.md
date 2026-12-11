@@ -1,0 +1,3 @@
+# VALID — Le troisième retard explique-t-il la scission XOR ?
+
+Reprendre exactement la fixture GRAM, mêmes préfixes et mêmes lettres ajustées. Contrôler une grammaire qui interdit le coefficient du troisième retard mais évalue exactement les mêmes lignes, afin de ne pas confondre changement de famille et changement de données. Compter dates identiques, nouvelles, plus tôt ou plus tard. Parmi les clôtures d’origine, compter le nombre de voies dont tout minimiseur utilise le troisième retard. Vérifier la borne sur le surcoût d’une loi commune : somme du surcoût et des hausses des deux erreurs individuelles ≤2 (une nouvelle lettre par voie et loi auparavant commune). Deux relectures, aucun marché.
