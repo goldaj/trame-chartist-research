@@ -1,0 +1,3 @@
+# H1-1313 · Pivot ordinal commun à H+1
+
+Porter la règle D1-1211, douze niveaux de clôture de 15 minutes jusqu’à t−3 h. Le pivot est unique dans l’intersection des supports possibles, non nécessaire à tous les chemins. Lire présence, durée, longueurs, et la position. Témoins histogramme, durée seule, mêmes longueurs sans position et fenêtre fixe. Minimum de 40 dates distinctes de fermeture TRAIN ; Ridge TRAIN 2013–16 primaire, 2015–16 auxiliaire, embargo 20 heures. CUT et cohorte 43 800 origines, bootstrap mensuel, deux lectures, aucune réserve.
