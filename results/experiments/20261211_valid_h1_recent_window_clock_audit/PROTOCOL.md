@@ -1,0 +1,3 @@
+# VALID · Vérifier si l'erreur de H1-1328 contamine les 11 expériences comparées
+
+Examiner les formules de fenêtre M1 des 11 codes publiés H1-1316–1326 qui alimentent le diagnostic de plateau. Vérifier pour le seul calendrier d'extraction des intrants, par référence à DR8 et au contrat H1 : temps de clôture cible moins une heure = origine ; si la dernière valeur est avant l'origine, aucune minute de la cible ne peut entrer dans cette fenêtre. Enregistrer pour chaque fichier la formule, marge minimale et blob SHA, résister à une substitution test où ts−3h deviendrait ts−5m ; ne pas déclarer un audit exhaustif de toutes les colonnes externes ou de tout le dépôt. Réserve fermée ; deux lectures, aucun fit.
