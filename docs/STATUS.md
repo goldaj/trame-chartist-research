@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **438 grammaires distinctes**, **2 225 cycles et audits** (1163 horaires, 1062 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **438 grammaires distinctes**, **2 226 cycles et audits** (1163 horaires, 1063 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : SURCOÛT DE STABILITÉ](../results/experiments/20261211_s3r_d1_stability_price/REPORT.md) : 528 clôtures ; 54,504 % contre 54,521 % TWIN ; témoin libre à auditer.
 - [H+1 : SURCOÛT DE STABILITÉ](../results/experiments/20261211_s3r_exotic_stability_price/REPORT.md) : 12 441 clôtures ; 55,645 % contre 55,714 % CUT, route sous son témoin durée.
 - [J+1 : DEMI-MASSE FRAGMENTÉE](../results/experiments/20261211_s3r_d1_half_mass_fragment/REPORT.md) : 325 clôtures ; 53,800 % contre 54,521 % TWIN, route sous le repère.
 - [H+1 : DEMI-MASSE FRAGMENTÉE](../results/experiments/20261211_s3r_exotic_half_mass_fragment/REPORT.md) : 7 731 clôtures ; 55,679 % contre 55,714 % CUT, route sans gain.
