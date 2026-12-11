@@ -1,0 +1,7 @@
+# Coupe GBTC : sortie d’une décote après changement de zone
+
+Le dénominateur de décote est reconstruit avec [BTC par part estimé après le dépôt](../20261211_h1_gbtc_daily_coin_per_share/REPORT.md), [échelle historique des cours](../20261211_valid_gbtc_quote_scale/REPORT.md) et [approximations de l’ancien indice](../20261211_d1_gbtc_old_index_proxy/REPORT.md). La coupe s'arme seulement sous **−10 %**, puis émet un mot lors du retour au-dessus de **−5 %** ; entre les deux, elle maintient l'état sans recouper le passé. Trois bras : spot, moyenne des 24 heures, et accord des deux moyennes 24 h sous stress hypothétique de ±1 % du dénominateur. Cette marge n'est pas une borne garantie ; une séance absente ou possiblement écourtée annule l'état, les jours non cotés ne créent pas de nouveaux tokens.
+
+Après le 5 mars 2021 : **208 séances admissibles**. Le spot produit **0** sortie, la moyenne **2**, le bras sous stress **1** (l'une des deux sorties de la moyenne). Contrôles de préfixe réussis pour les trois bras. Trop peu d'événements pour apprendre ou apprécier le mécanisme ; ne pas relâcher les seuils pour créer un score. L'indice réel de prime reste distinct du proxy et la disponibilité du cours au repère n'est pas prouvée.
+
+Rejouer `PYTHONPATH=. python run.py cache-gbtc.json` avec la [série GBTC épinglée](../20261211_d1_gbtc_quote_basis/REPORT.md) et l'archive Bitstamp H1. Pas de prix ni d'événement par séance publié, aucun label ou donnée de réserve utilisé.
