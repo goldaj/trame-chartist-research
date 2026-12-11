@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [D1-1203](experiments/20261211_s3r_d1_h1_conditional_density/REPORT.md) : Mélange génératif : 50,097 % à quatre composantes ; 52,937 % à une, contre TWIN 54,521 %.
+
 - [D1-1202](experiments/20261211_s3r_d1_h1_extra_trees_capacity/REPORT.md) : Forêt sur token fixe : 52,054 % avec 192 arbres TRAIN long, sous TWIN 54,521 %.
 
 - [H1-1303](experiments/20261211_s3r_exotic_m1_conditional_density/REPORT.md) : Densités conditionnelles sur tokens minute : 55,244 % avec quatre composantes ; 55,335 % avec une, sous CUT.
