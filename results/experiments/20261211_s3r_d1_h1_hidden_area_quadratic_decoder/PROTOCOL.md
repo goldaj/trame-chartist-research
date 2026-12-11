@@ -1,0 +1,3 @@
+# D1-1153 — Décodeur à interactions sur D1-1148 figée
+
+Mêmes bougies H1→J1, 72 heures closes, même TWIN, mêmes tokens et témoins. Comparer 11 colonnes linéaires à 77 colonnes quadratiques régularisées, paramètres H1-1254 inchangés, standardisation TRAIN et trois fenêtres fixées. 20 jours d’embargo et données jusqu’à t−2d, seul H1 pré-2022. Deux sorties identiques et précontrôle UTC ; aucun ajout au registre des grammaires.
