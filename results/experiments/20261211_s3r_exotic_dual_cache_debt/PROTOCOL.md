@@ -1,0 +1,5 @@
+# H1-1176 · Double dette de cache
+
+Geler 11 décembre 06:35 UTC. Validation synthétique [GRAM](../20261211_gram_dual_cache_debt/REPORT.md). Quatre symboles de rendement relatifs à la médiane des 24 déplacements antérieurs. Fenêtre de 8 pas. Cache vide à deux places : fermer au premier préfixe où FIFO et LRU ont chacun strictement plus de défauts que le meilleur historique sur le seul préfixe clos. DP ne voit qu’une lettre à la fois, sans information après l’origine. Champs durée, défauts optimaux, surcoûts FIFO/LRU. Contrôles durée, optimum sans surcoûts, FIFO seule/LRU seule, histogramme, voix volume, retard et ordre inversé. Couverture et support de route identiques avant comparaison.
+
+BTC/USD Bitstamp, H+1 fixe, fin t−3 h, 43 800 origines MONITOR 2017–21 ; TRAIN 2013–16 et fenêtres courtes/longues comparées, embargo 20 h. 40 clôtures TRAIN minimum par bras. CUT, Brier, différences mensuelles et borne ajustée. Deux rejeux, aucun prix ou décision individuelle publié, réserve 2022–26 fermée.
