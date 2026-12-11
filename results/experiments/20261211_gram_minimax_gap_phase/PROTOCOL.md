@@ -1,0 +1,3 @@
+# Rupture minimax en quatre phases
+
+Accumuler les lettres signées dans une matrice 2×2, phase chronologique modulo quatre et somme entière par cellule. Comparer max des mins par ligne et min des max par colonne, à partir de la quatrième lettre. Fermer au premier préfixe à écart strictement positif après un préfixe à écart nul. Token : durée, écart, orientation de la première ligne et âge depuis le dernier zéro. Témoins : sans garde, opposition des lignes seule, remappage fixe des phases, histogramme, inversion. Énumérer tous les mots de longueur 8. Aucun marché.
