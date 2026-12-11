@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : DOUBLE LECTURE ENTRELACÉE](./experiments/20261211_s3r_exotic_shuffle_square/REPORT.md) : 5 251 clôtures ; 55,661 % contre 55,714 % CUT.
+
 - [H+1 : PÉRIODE ET CONTEXTE](./experiments/20261211_s3r_exotic_second_order_period/REPORT.md) : 2 704 frontières fixes ; 55,698 % contre 55,714 % CUT.
 
 - [H+1 : MÉMOIRE LOCALE RÉPÉTÉE](./experiments/20261211_s3r_exotic_second_order_repeated/REPORT.md) : 2 704 clôtures ; 55,693 % contre 55,714 % CUT.
