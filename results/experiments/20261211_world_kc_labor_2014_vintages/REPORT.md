@@ -1,0 +1,5 @@
+# WORLD · Cinq premières valeurs LMCI de juillet à novembre 2014
+
+Les cinq premières feuilles Data du [catalogue](../20261211_world_kc_labor_calendar/calendar.json) sont validées, de la publication **28 août** à celle du **10 décembre 2014**. Le dernier mois présent est à chaque fois le mois civil précédent, de juillet à novembre. Le fichier d'août 2014 contient des observations dès 1992 : cette profondeur est une rétropolation disponible à partir de cette édition, pas un signal supposé disponible en 1992 ou dans TRAIN 2013. Aucune valeur issue de cette source n'est affectée avant le premier millésime documenté.
+
+La feuille de novembre code ses mois en texte `YYYY:MM` : [correctif étroit](FORMAT_FIX.md) et deux replays concordants. Les [agrégats et empreintes](metrics.json) permettent d'amorcer un premier vecteur publiable par dates d'éditions ; l'heure reste non vérifiée. Étendre par lots à 2015–16 pour le premier TRAIN compatible, puis 2017–21 ; pas de fit, marché ni accès réserve. [Code](../../../research/trame_parallel/world_kc_labor_2014_vintages_v2.py).
