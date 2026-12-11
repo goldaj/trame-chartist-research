@@ -1,0 +1,3 @@
+# WORLD · Retrouver la date de communication CFE avant tout rejeu
+
+Inventorier exclusivement les rubriques officielles CFE 2017 et 2018 ; extraire date de l'avis et date d'effet sans fusionner les contrats. Calculer nombre d'avis, dates d'effet identiques, différence en jours calendaires et éventuels ordres inversés. Traiter l'index comme preuve du jour d'avis, pas de l'heure ou de la première diffusion intra-journalière. Vérifier si le PDF cumulatif couvre réellement 2020 ou remonte simplement à la création. Pas de score, pas de nouvelles séries de prix.
