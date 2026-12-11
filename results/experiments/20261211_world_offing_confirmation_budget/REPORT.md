@@ -1,0 +1,5 @@
+# WORLD · La profondeur n’ajoute aucun signal à ce compteur
+
+Sur **48 fenêtres appariées**, 0, 3, 6 et 12 successeurs donnent **exactement les mêmes comptes** de blocs et symboles. Ce résultat est structurel si les hauteurs sont contiguës, les deux bornes internes et le retard d’une heure identique : le rang de chaque borne diminue de d, donc leur différence ne change pas. Ne pas compter les variantes comme quatre sources ni rechercher un meilleur d pour ce champ. Cela n’implique rien sur les délais fixes variables, les réorganisations, un trou de données ni l’identité des blocs.
+
+L’âge du contenu attaché aux blocs, lui, change : retard de profondeur médian **25,65 / 54,43 / 112,78 min** pour 3/6/12, avant l’heure fixe. Ce serait utile pour un autre champ portant un attribut des blocs, pas pour le débit du compteur. Deux relectures identiques, aucun ajustement, réserve fermée. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/world_offing_confirmation_budget.py) · [Métriques](metrics.json)
