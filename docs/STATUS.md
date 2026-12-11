@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **404 grammaires distinctes**, **2 135 cycles et audits** (1118 horaires, 1017 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **404 grammaires distinctes**, **2 136 cycles et audits** (1118 horaires, 1018 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [J+1 : DISTANCES DE PICS AMBIGUËS](../results/experiments/20261211_s3r_d1_homometric_lags/REPORT.md) : 4 fermetures ; à peine 6 en TRAIN principal, aucun ajustement du motif.
 - [H+1 : DISTANCES DE PICS AMBIGUËS](../results/experiments/20261211_s3r_exotic_homometric_lags/REPORT.md) : 90 fermetures ; 55,695 %, même score que la durée ou le contexte seul, sous CUT.
 - [J+1 : KENDALL NEUF](../results/experiments/20261211_s3r_d1_kendall_wide/REPORT.md) : 49 fermetures contre 12 ; 53,842 % sous TWIN, sans avantage sur la durée seule.
 - [H+1 : KENDALL NEUF](../results/experiments/20261211_s3r_exotic_kendall_wide/REPORT.md) : 1 555 fermetures contre 363 à sept ; 55,697 %, même score que la durée et sous CUT.
