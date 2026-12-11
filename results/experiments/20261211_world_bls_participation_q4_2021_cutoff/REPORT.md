@@ -1,0 +1,5 @@
+# WORLD · Onze éditions BLS disponibles en 2021 avant le cutoff
+
+[Octobre](https://www.bls.gov/news.release/archives/empsit_11052021.htm) : participation **stable**, chômage **−0,2 point**, premier emploi **+531 000**. Admis **13 h 30 UTC** le 5 novembre. [Novembre](https://www.bls.gov/news.release/archives/empsit_12032021.htm) : participation **+0,2 point**, chômage **−0,4 point**, premier emploi **+210 000** ; admis **14 h 30 UTC** le 3 décembre. La différence d’une heure est le changement d’heure, pas une publication BLS plus tardive localement.
+
+Septembre est passé de **+194 000** à **+312 000**, puis **+379 000** (+95,4 % par rapport à la première valeur). Le contrôle interdit toute réécriture rétroactive ; les deux valeurs d’octobre 531 et 546 milliers restent séparées. Mois de décembre 2021 absent par arrêt des publications au 31 décembre UTC, pas imputé. Onze dates en cumul T1–T4, aucun fit ni ouverture de la réserve. Deux relectures identiques. [Protocole](PROTOCOL.md) · [Code](../../../research/trame_parallel/world_bls_participation_q4_2021_cutoff.js) · [Métriques](metrics.json)
