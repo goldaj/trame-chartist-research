@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [J+1 : RETARD MAXIMAL À SOMME FIXE](experiments/20261211_s3r_d1_parking_max_delay/REPORT.md) : 408 clôtures ; 53,225 % contre 54,521 % TWIN, route secondaire à auditer.
+
 - [H+1 : RETARD MAXIMAL À SOMME FIXE](experiments/20261211_s3r_exotic_parking_max_delay/REPORT.md) : 9 761 clôtures ; 55,694 % contre 55,714 %, aucun gain établi.
 
 - [J+1 : DEMANDES PAR PAIRE INCOMPATIBLES](experiments/20261211_s3r_d1_pair_claims/REPORT.md) : 29 clôtures ; 18 en TRAIN et 19 avec 2012, insuffisant pour ajuster.
