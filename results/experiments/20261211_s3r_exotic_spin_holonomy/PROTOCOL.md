@@ -1,0 +1,5 @@
+# H1-1203 · Retour projeté, signe caché
+
+Appliquer l’alias causal prouvé par VALID du retour quaternionique : avec deux axes i/j, lorsque les deux comptes d’axes sont pairs, le signe regroupé dépend du nombre de négatifs et du demi-total. La parité du nombre de paires j avant i décide si le signe chronologique est opposé. Fermer au premier retour de produit ordonné −1 et regroupé +1 après un retour +1 en accord. Token : durée, délai depuis l’accord, nombre de lettres i, nombre de paires j avant i. Témoins : premier retour projeté, même frontière et durée seule, sans accord initial (durée seule et avec contenu), histogramme, inversion, volume et fenêtre décalée.
+
+43 800 origines BTC/USD Bitstamp, même cible H+1 et CUT, fenêtres jusqu’à t−3 h, TRAIN 2013–16 et fenêtres alternatives 2015–16/2012–16, embargo 20 h. Correcteur Ridge gelé, Brier et précision équilibrée commune, deux replays CPU exacts, bootstrap mensuel. Aucun prix ou pronostic individuel publié, réserve 2022–26 fermée.
