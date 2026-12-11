@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **483 grammaires distinctes**, **2 318 cycles et audits** (1209 horaires, 1109 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **484 grammaires distinctes**, **2 319 cycles et audits** (1210 horaires, 1109 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H+1 : DEUX BOUCLES EFFACÉES D’EFFORTS OPPOSÉS](../results/experiments/20261211_s3r_exotic_opposite_erased_loops/REPORT.md) : 55,713 % contre CUT 55,714 %, 1 253 clôtures. Aucun gain.
 - [J+1 : MAJORITÉS CONTRAIRES PAR BALAYAGE](../results/experiments/20261211_s3r_d1_pinned_majority_sweep/REPORT.md) : 53,860 % contre TWIN 54,521 %, 189 clôtures. Pas de gain établi.
 - [H+1 : MAJORITÉS CONTRAIRES PAR BALAYAGE](../results/experiments/20261211_s3r_exotic_pinned_majority_sweep/REPORT.md) : 55,722 % contre CUT 55,714 % ; 4 810 clôtures. Synchrone et ordre inverse font mieux.
 - [J+1 : CLÔTURES CROISÉES ENTRE TYPES](../results/experiments/20261211_s3r_d1_crossed_closures/REPORT.md) : 7 clôtures et au plus 10 TRAIN : pas de fit du bras principal ; TWIN inchangé à 54,521 %.
