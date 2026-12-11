@@ -1,0 +1,1 @@
+Étendre à tous les histogrammes de quatre unités en quatre classes (35, contre 16 précédemment). Tester l’existence d’un mélange linéaire strictement interne et comparer au nombre prévu par le PGCD des variations de cumuls. Vérifier également l’absence de mélanges sur la grille d’origine. Aucun marché.
