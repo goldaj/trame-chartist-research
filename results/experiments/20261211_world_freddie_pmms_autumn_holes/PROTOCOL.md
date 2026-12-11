@@ -1,0 +1,3 @@
+# WORLD · Éditions d’automne PMMS 2016 et lacunes
+
+Vérifier des originaux d’octobre et début novembre pour un bloc TRAIN. Comparer pente fixe/variable et frais séparément. Exclure les évolutions hebdomadaires si deux originaux sont distants de plus de huit jours ; documenter les documents introuvables sans déduire leur absence historique. Date vérifiée sans heure : lendemain 06 UTC, conservateur durant EDT et EST. Aucun fit.
