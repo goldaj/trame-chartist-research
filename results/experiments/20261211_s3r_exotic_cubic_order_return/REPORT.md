@@ -1,0 +1,5 @@
+# H1-1233 — Retour cubique après annulation des ordres inférieurs
+
+Deux exécutions identiques, contrôlées par 4^10 mots synthétiques. Sur les **43 800 heures** de comparaison, **73 fermetures** (0,167 %), dont 20 à huit lettres et 53 à dix. Le TRAIN long n’en compte que **35**, le court 25 et l’étendu 37 : tous sous le minimum de 40 fixé avant calcul.
+
+La variante cubique **n’a donc pas été ajustée**. Son 55,714 % est exactement CUT, sans aucune prédiction différente, et non un score propre à la représentation. Les deux contrôles d’ordre inférieur, qui couvrent assez de fenêtres, restent sous CUT (55,693 % et 55,697 %). Réserve fermée. Enregistrer ce cycle comme étude de faisabilité, sans entrée canonique parmi les grammaires entraînées ; ne pas diminuer le seuil ou choisir une longueur supplémentaire après coup pour faire entrer ces cas.
