@@ -1,0 +1,5 @@
+# VALID — Fusion gelée des deux derniers découpages
+
+Prendre les sorties déjà gelées des deux dernières grammaires (pertes L1/L2 et un seul noyau perdu), H1-1150/1151 et D1-1050/1051. Pas de nouvel ajustement. Exiger origines, étiquettes, seuil prédéfini et référence exactement égaux. Comparer les deux modèles globaux, leur moyenne de scores à poids égal (critère primaire), consensus n’appliquant la correction que lorsque les deux modèles changent la décision de la référence, moyenne aux champs masqués et moyenne des deux routeurs de clôture. Scores, Brier et IC apparié par mois.
+
+Décomposer les décisions révisées en intersection et différences symétriques, et donner un plafond oracle de **choix parmi les trois décisions globales gelées** (référence, A, B) si on connaissait rétrospectivement la réponse. Ce plafond ne contraint pas les nouvelles représentations ni les nouvelles décisions hors de leur union. Aucune sortie par cas, deux relectures CPU mono-fil, 60 s au total, réserve fermée.
