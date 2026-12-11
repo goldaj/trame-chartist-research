@@ -1,0 +1,5 @@
+# H1-1336 · Le premier test du carnet ne bat pas CUT
+
+Sur les **80 mêmes heures** (quatre dates 2021), CUT **53,571 %**. Témoin prix/spread/fréquence **50,815 %**, et avec ajout du déséquilibre frais pondéré par durée **49,499 %** : 15 décisions changées, **6 réparées et 9 dégradées**. Le bras par messages a le même score et les mêmes comptes, le retard trois heures **51,065 %**. Le signal seul et sa correction fixe restent à **53,571 %** : ils ne font pas mieux que CUT. Repli hors échantillon : **55,707 %** contre **55,714 %** sur les 43 800 origines de référence ; ne pas assimiler cet effet dilué à un transfert démontré.
+
+80 heures TRAIN sur quatre dates 2020, quatre dates test 2021, deux replays identiques et réserve fermée. Échantillon trop court pour rejeter toute la source, mais ne justifie ni promotion, ni modification du même lot. Prochain pas : vérifier sur davantage de jours ou tester un autre signal de carnet figé (reconstitution au même prix). [Protocole](PROTOCOL.md) · [Code](../../../research/token_grammar/h1_first_directional_quote_pilot_1336.py) · [Métriques](metrics.json).
