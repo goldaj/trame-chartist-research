@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **546 grammaires distinctes**, **2 474 cycles et audits** (1288 horaires, 1186 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **546 grammaires distinctes**, **2 475 cycles et audits** (1288 horaires, 1187 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [D1-1187](../results/experiments/20261211_s3r_d1_sort_phase_flip/REPORT.md) : Inversion de phase de tri : 53,766 % contre TWIN 54,521 %, parité 53,826 %.
 - [H1-1288](../results/experiments/20261211_s3r_exotic_sort_phase_flip/REPORT.md) : Inversion de phase de tri : 55,722 % contre CUT 55,714 %, parité au même score et durée seule légèrement devant.
 - [D1-1186](../results/experiments/20261211_s3r_d1_h1_nystrom_landmarks/REPORT.md) : Noyau quotidien : 51,037 % avec 256 repères, 51,308 % avec 64, sous TWIN 54,521 %.
 - [H1-1287](../results/experiments/20261211_s3r_exotic_m1_nystrom_landmarks/REPORT.md) : Noyau M1 : 55,573 % avec 256 repères, 55,604 % avec 64, sous CUT 55,714 %.
