@@ -1,0 +1,3 @@
+# GRAM · Lire les deux ordres de chaque paquet, sans en imposer un globalement
+
+Conserver les états de pile compatibles avec chaque ordre interne des deux événements simultanés. Écarter toute lecture invalide au sein d’un paquet ; si aucune ne subsiste, recommencer à la prochaine observation complète. Une fin de segment admissible mémorise son heure. Émettre seulement si toutes les lectures survivantes ont fermé dans le paquet courant ; refuser une clôture confirmée après coup. L’identité extérieure reste neutre si les lectures se contredisent. Vérifier la symétrie des canaux et comparer au témoin qui écarte les simultanéités. Un résultat est certain au sens de la grammaire, pas une preuve de l’ordre réel des événements. Fixture uniquement.
