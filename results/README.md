@@ -2,6 +2,8 @@
 
 ## Grammaires indépendantes et frontières de motifs
 
+- [H+1 : UN SEUL CHANGEMENT HORS OPTIMUM](experiments/20261211_s3r_exotic_unsupported_switch_budget/REPORT.md) : 55,685 % contre CUT 55,714 % ; 18 181 clôtures, meilleure valeur brute sans le garde.
+
 - [J+1 : DIVISIBILITÉS POLYNOMIALES RÉCIPROQUES](experiments/20261211_s3r_d1_paired_reciprocal_polynomial/REPORT.md) : 20 clôtures et max 16 cas TRAIN, pas de fit du bras principal. TWIN reste 54,521 %.
 
 - [H+1 : DIVISIBILITÉS POLYNOMIALES RÉCIPROQUES](experiments/20261211_s3r_exotic_paired_reciprocal_polynomial/REPORT.md) : 55,715 % contre CUT 55,714 % ; 548 clôtures, même score que la durée seule.
