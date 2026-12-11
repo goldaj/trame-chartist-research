@@ -1,0 +1,3 @@
+# H1-1318 · Lire seulement le suffixe après synchronisation
+
+Sur les mêmes 12 quarts jusqu’à t−3 h, faire évoluer les quatre états possibles du dictionnaire adaptatif. À la première date de convergence, conserver état certain et ne produire que les mots fermés après cette date. Comparer rationnellement la même longueur lue avec état initial arbitraire, dictionnaire fixe et fenêtre entière forcée. Histogramme et durée seuls, mêmes entrées brutes, ne pas récupérer des mots antérieurs à la convergence. Ridge TRAIN 2013–16 primaire, 2015–16 auxiliaire, CUT aux 43 800 origines, embargo 20 heures. Contrôles sur 512 mots, bootstrap mensuel, deux lectures, réserve fermée.
