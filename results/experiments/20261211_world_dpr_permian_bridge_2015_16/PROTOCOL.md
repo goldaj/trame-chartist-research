@@ -1,0 +1,3 @@
+# WORLD — Continuité Permian de septembre 2015 à mai 2016
+
+Étendre en amont la qualification de la table pétrole tout en conservant le lecteur d’octobre 2016 corrigé pour signes entre parenthèses. Huit éditions supplémentaires prédéfinies (septembre–décembre 2015 et janvier–avril 2016), plus la jonction à mai déjà épinglée. Pour chaque parution, dater l’édition sans rétrodatation au mois estimé ; vérifier dans la table courante/prochaine les unités, mois, libellé et différence affichée. Comparer les révisions seulement à date de cible identique entre éditions contiguës, ne pas interpoler les manquants. 5 s par page, deux relectures CPU mono-fil, 60 s au total, aucun prix ou ajustement.
