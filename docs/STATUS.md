@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **541 grammaires distinctes**, **2 461 cycles et audits** (1281 horaires, 1180 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **542 grammaires distinctes**, **2 462 cycles et audits** (1282 horaires, 1180 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1282](../results/experiments/20261211_s3r_exotic_nontransitive_block_samples/REPORT.md) : Cycle de distributions : 55,715 % contre CUT 55,714 %, histogramme et durée au même score.
 - [D1-1180](../results/experiments/20261211_s3r_d1_isotone_fusion_break/REPORT.md) : Fusion isotone : 17 fermetures TRAIN long, pas d’ajustement ; TWIN 54,521 % inchangé.
 - [H1-1281](../results/experiments/20261211_s3r_exotic_isotone_fusion_break/REPORT.md) : Fusion isotone : 55,722 % contre CUT 55,714 %, au même score que la durée.
 - [D1-1179](../results/experiments/20261211_s3r_d1_modular_forbidden_letter/REPORT.md) : Lettre interdite : 53,656 % contre TWIN 54,521 %, au même score que sans marge ni dernier chiffre.
