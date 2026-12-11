@@ -2,7 +2,8 @@
 
 ## 10 décembre : reprise H+1 et J+1
 
-- **513 grammaires distinctes**, **2 393 cycles et audits** (1247 horaires, 1146 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- **514 grammaires distinctes**, **2 394 cycles et audits** (1248 horaires, 1146 quotidiens). Les deux horizons visent désormais 60 % de précision équilibrée. Les références restent 55,714 % CUT et 54,521 % TWIN ; réserve fermée.
+- [H1-1248](../results/experiments/20261211_s3r_exotic_two_clock_chord_area/REPORT.md) : Aire pondérée par volume : 55,743 % contre CUT 55,714 %, 2 060 fermetures ; durée seule 55,743 %, aucun gain établi.
 - [D1-1146](../results/experiments/20261211_s3r_d1_alias_release_stencil/REPORT.md) : Désambiguïsation multi-échelle à J+1 : 53,665 % contre TWIN 54,521 %, 935 fermetures ; pas de gain.
 - [H1-1247](../results/experiments/20261211_s3r_exotic_alias_release_stencil/REPORT.md) : Désambiguïsation multi-échelle : 55,693 % contre CUT 55,714 %, 23 464 fermetures ; aucune amélioration.
 - [D1-1145](../results/experiments/20261211_s3r_d1_disjoint_factorization/REPORT.md) : Deux factorisations disjointes à J+1 : 53,860 % contre TWIN 54,521 %, 402 fermetures ; pas de gain.
