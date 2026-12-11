@@ -1,0 +1,5 @@
+# VALID · Égalité de coût ne veut pas dire égalité de certitude
+
+Pour [GRAM périodes réparées](../20261211_gram_periodic_repair_disjoint/REPORT.md), réénumération JS des 16 et 64 modèles périodiques complets (au lieu de sélectionner les modes phase par phase). Les **1 512** premières fermetures ont toutes un seul modèle optimal à période 2. À période 3, 1 152 en ont quatre (6 lettres), 336 en ont deux (7 ou 8 lettres) et seulement 24 en ont un (8 lettres). La période 3 est donc ambiguë dans **98,41 %** des fermetures, malgré le même coût de réparation. Les deux unions restent disjointes au sens fort.
+
+Le coût vaut 2 lettres dans 1 368 cas et 3 dans 144. Ne pas traiter les mêmes coûts comme la même certitude de structure ; isoler le contrôle durée/coût et le nombre de possibilités sans localisation si le lot d’entraînement le permet. Exiger aussi l’unicité à période 2 est redondant sur le domaine testé. [Vérificateur Python](../../../research/trame_parallel/valid_periodic_repair_mode_counts.py). Sans données BTC, fit ni changement de compteur.
