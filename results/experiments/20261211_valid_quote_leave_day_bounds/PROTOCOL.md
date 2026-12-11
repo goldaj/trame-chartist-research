@@ -1,0 +1,3 @@
+# VALID · Le résultat vient-il d’une seule journée ?
+
+Utiliser seulement les agrégats H1-1336 : précision équilibrée et nombre de cas par date pour CUT et pour le bras principal, précision agrégée, six corrections et neuf dégradations au total. Énumérer les tableaux entiers de classes et de succès compatibles (tolérance 1e-12), appliquer la borne de chevauchement apparié par classe pour la somme de 15 changements, puis donner l’intervalle possible de delta quand chaque journée est retirée à son tour. Ne pas réentraîner, choisir une date, lire les cours ni traiter un intervalle logique comme un intervalle statistique.
