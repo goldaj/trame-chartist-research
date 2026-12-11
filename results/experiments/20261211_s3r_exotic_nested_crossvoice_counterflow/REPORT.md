@@ -1,0 +1,5 @@
+# H1-1242 — Contre-flux d’un fragment rapide pendant une clôture lente
+
+Le [contre-flux à une seule voix](../20261211_gram_nested_open_counterflow/REPORT.md) est impossible pour 3/5. Ici, les deux voies observent des quantités distinctes : mèches signées pour la rapide, log-rendement pour la lente. La rapide peut être encore ouverte et n’utilise pas sa durée finale. La [première fixture](FIXTURE_CORRECTION.md) n’avait que des pas forts et a bloqué tout entraînement ; sa version corrigée mélange les deux amplitudes sans toucher à la règle ni aux champs. Deux exécutions identiques.
+
+**169 fermetures sur 43 800 origines** (0,39 %), 167 en TRAIN long. **55,716 % contre 55,714 % CUT**, écart +0,001 point [−0,089 ; +0,096] avant arrondi indépendant. Les témoins histogramme et dernier pas font au moins aussi bien ; le routage uniquement sur fermeture atteint 55,719 %, inférieur à durée seule 55,725 %. Aucun gain établi, pas de promotion ni d’accès à la réserve.
