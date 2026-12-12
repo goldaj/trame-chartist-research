@@ -1,0 +1,8 @@
+# VALID · Échecs de règlement : l’asymétrie ne mesure pas tous les incidents
+
+Le [guide FR 2004 de la New York Fed](https://www.newyorkfed.org/markets/pridealers_failsprimer.html) indique que les agrégats hebdomadaires portent sur les seuls primary dealers et qu'un même défaut de livraison peut se propager à des transactions en chaîne. Deux conséquences pour [la piste liquidité J+1](../20261212_d1_nyfed_dealer_fails_clock/REPORT.md) :
+
+- Un seul maillon entre deux déclarants de l'échantillon ajoute le même nominal au total livré et au total reçu. Une chaîne interne de trois maillons de même nominal augmente les deux totaux de trois unités, mais conserve un écart nul. Trois incidents indépendants de même nominal sont indiscernables dans cet agrégat.
+- Si l’une des deux contreparties n’est pas déclarant, la différence de totaux peut bouger à nominal agrégé identique. Un écart livraisons–réceptions ne mesure donc pas directement l'ampleur totale du stress. Il faut garder un bloc volume brut et un bloc écart relatif, plutôt que substituer le second au premier.
+
+La [Fed sépare plusieurs millésimes par structure](https://www.newyorkfed.org/markets/counterparties/primary-dealers-statistics). L'[API](https://markets.newyorkfed.org/static/docs/markets-api.html) facilite l'extraction d'une famille de séries, mais le dernier fichier ne démontre ni l'absence de révisions ni le périmètre historique des déclarants. Contrôles à préenregistrer : même classe de titres, âge de publication et rupture de définition ; écart conditionnel au niveau du cumul et au calendrier ; témoin volume seul. Ne pas appeler `fails-to-deliver + fails-to-receive` « nombre d'incidents ». Pas de résultat BTC, pas de réserve lue, pas d’ordre.
