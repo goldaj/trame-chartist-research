@@ -1,0 +1,3 @@
+# J+1 — Sensibilité or/compensation au numéraire, même décodeur
+
+Transférer le [stress test H+1](../20261212_h1_gold_comp_quote_stress/PROTOCOL.md) aux 350 jours appariés du [même pilote à J+1](../20261212_d1_gold_inflation_compensation/REPORT.md). Figer décodeur, seuil, dates et entraînement ; modifier seulement le log-rendement PAXG et son produit. Garder ±2, ±5, ±10 points de base, ajouter ±50 comme scénario large prégelé pour l'horizon 24 h. Calculer nombre de décisions basculables et bornes optimiste/pessimiste, pouvant varier librement par ligne, non une correction mesurée ou une trajectoire de change. Aucune hypothèse de rentabilité, aucun cours ou accès à la réserve.
