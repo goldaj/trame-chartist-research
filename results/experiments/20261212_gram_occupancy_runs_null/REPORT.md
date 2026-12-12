@@ -1,0 +1,5 @@
+# GRAM · Le nombre de séries change le témoin d’ordre
+
+[Protocole](PROTOCOL.md) · [Code](check.js) · [Agrégats](METRICS.json). La dynamique donne les mêmes décomptes que les **6 561 mots fictifs** (486 classes). En sommant sur le nombre de séries, elle retrouve exactement l’ancien témoin : 42 504 fermetures sur 1 352 078 permutations à 12 hausses et 12 baisses, dernier signe baissier.
+
+À histogramme et dernier signe inchangés, deux séries donnent **100 %** (une seule permutation), six **50,58 %**, douze **2,90 %**, dix-huit ou vingt-quatre **0 %**. Le taux non conditionné de 3,14 % peut donc sous-estimer fortement la fréquence d’une première contradiction dans les journées où les signes se suivent longtemps. Avant de tester une rareté conditionnelle sur BTC, comparer séparément comptes seuls, nombre de séries seul, puis les deux plus la rareté. Garder aucun mouvement distinct d'un zéro ; n’utiliser que le jour clos. Ce témoin ne fixe pas chaque longueur de série et ne suggère aucun gain de prévision. Aucun prix, modèle ni accès à la réserve. Rejeu : `node check.js`.
