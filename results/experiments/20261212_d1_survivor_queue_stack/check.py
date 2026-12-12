@@ -1,0 +1,89 @@
+import json
+from hashlib import sha256
+from pathlib import Path
+from collections import deque
+import numpy as np
+from sklearn.preprocessing import StandardScaler
+from sklearn.linear_model import LogisticRegression
+from scipy.special import expit,logit
+from research.token_grammar.wickchoir import read
+from research.s3r_d1.compass_d1 import daily,cohort
+H=3600
+D=86400
+END=1640995200
+
+def memory(sign,mode):
+    q=deque()
+    for i,s in enumerate(sign):
+        if not s:continue
+        if q and q[0][1]!=s:
+            if mode=="pile":q.pop()
+            else:q.popleft()
+        else:q.append((i,s))
+    assert len(q)==abs(int(np.sum(sign)))
+    if not q:return np.array([-1.,-1.,-1.])
+    ages=[(23-i)/23 for i,s in q]
+    return np.array([min(ages),np.median(ages),max(ages)])
+
+def encode(r):
+    s=np.where(abs(r)>1,np.sign(r),0)
+    x=np.r_[(s==1).mean(),(s==-1).mean(),(s==0).mean(),r.sum()/100,np.mean(abs(r))/100,np.median(r)/100]
+    return [x,np.r_[x,memory(s,"pile")],np.r_[x,memory(s,"file")],np.r_[x,memory(np.roll(s,12),"pile")]]
+def features(t0,z,prices):
+    want=t0-H*np.arange(25,0,-1)
+    j=np.searchsorted(z,want)
+    if np.any(j>=len(z)) or not np.array_equal(z[j],want):return None
+    return encode(10000*np.diff(np.log(prices[j])))
+def score(t,y,pri,Q):
+    def score(p):
+        hit=(p>pri)==y
+        return float((hit[y].mean()+hit[~y].mean())/2),float(np.mean((p-y)**2))
+    names=["TWIN","bag","pile","file","rotate"]
+    res=dict(n=len(y),scores=dict(zip(names,[score(x) for x in Q])))
+    base=(Q[0]>pri)==y;hit=(Q[2]>pri)==y
+    res["changes"]=[int((hit&~base).sum()),int((base&~hit).sum())]
+    _,g=np.unique((t-D).astype("datetime64[s]").astype("datetime64[M]"),return_inverse=True)
+    den=np.stack([np.bincount(g,weights=~y),np.bincount(g,weights=y)],axis=1)
+    stat=[]
+    for h in Q:
+        z=(h>pri)==y
+        stat.append(np.stack([np.bincount(g,weights=z&~y),np.bincount(g,weights=z&y)],axis=1))
+    ix=np.random.default_rng(20261212).integers(len(den),size=(2000,len(den)))
+    count=den[ix].sum(1); ok=(count>0).all(1)
+    b=(np.asarray(stat)[:,ix[ok],:].sum(2)/count[ok][None,:,:]).mean(-1)
+    res["CI"]=[np.quantile(b[2]-b[k],[.025,.975]).tolist() for k in [0,1,3,4]]
+    return res
+def unpack(o,z,a):
+    ix=[];fs=[]
+    for i,o0 in enumerate(o):
+        f=features(o0,z,a)
+        if f is not None:ix.append(i);fs.append(f)
+    return np.asarray(ix),[np.array([f[k] for f in fs]) for k in range(4)]
+def main():
+    s=np.array([1,1,-1]+[0]*21)
+    assert memory(s,"pile")[0]==1 and memory(s,"file")[0]==22/23
+    assert memory(np.zeros(24),"pile")[0]==-1
+    z,a=read("H1",Path("input"),H);cut=np.searchsorted(z,END);z,a=z[:cut],a[:cut]
+    assert sha256(z.astype("<i8").tobytes()+a.astype("<f8").tobytes()).hexdigest()=="bb273834004f506bf31118474e2c64ed73900c22b7b6d1f8ac4737fecd27d1f3"
+    dt,px=daily(z-H,a[:,3]);ii=cohort(dt)
+    tt=dt[ii+1]; yy=px[ii+1,-1]>px[ii,-1]
+    p=Path("daily39/private_predictions.npz")
+    assert sha256(p.read_bytes()).hexdigest()=="2d4af7ac7a48a61535d20cfbdf9a91afc4b4d0ead9b939890443b84b005db383"
+    with np.load(p,allow_pickle=False) as r:t,y,pri,q=[r[k] for k in ("t","y","prior","additive")]
+    assert len(t)==1826 and list(np.bincount(y.astype(int)))==[843,983] and t.max()<END
+    m=np.searchsorted(tt,t)
+    assert np.array_equal(tt[m],t) and np.array_equal(yy[m],y) and np.array_equal(dt[ii[m]],t-D)
+    tr=(tt<t.min()-20*D)
+    o=t-D;p=a[:,3];o0=o[200]
+    A=features(o0,z,p);B=features(o0,z[z<o0],p[z<o0]);assert all(np.array_equal(a,b) for a,b in zip(A,B))
+    assert features(o0,z[z!=o0-H],p[z!=o0-H]) is None
+    j,X=unpack(dt[ii][tr],z,p);k,V=unpack(o,z,p)
+    Q=[q]
+    for x,v in zip(X,V):
+        sc=StandardScaler().fit(x)
+        lr=LogisticRegression(C=.1,max_iter=300,tol=1e-10).fit(sc.transform(x),yy[tr][j])
+        pp=q.copy()
+        pp[k]=expit(logit(q[k])+np.clip(lr.decision_function(sc.transform(v))-lr.intercept_[0],-1,1)*.25)
+        Q.append(pp)
+    print(json.dumps(dict(train=len(j),covered=len(k),overall=score(t,y,pri,Q),matched=score(t[k],y[k],pri[k],[p[k] for p in Q]))))
+if __name__=="__main__":main()
