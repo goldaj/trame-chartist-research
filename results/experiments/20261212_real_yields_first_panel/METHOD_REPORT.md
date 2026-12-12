@@ -1,0 +1,5 @@
+# Taux réel 10 ans : premier contrôle de la méthode du Trésor
+
+[Protocole](PROTOCOL.md) · [Code](method_check.py) · [Mesures](METHOD_METRICS.json). Le [fichier officiel publié pour le changement de méthode](https://home.treasury.gov/policy-issues/financing-the-government/yield-curve-methodology-change-information-sheet) compare les deux calculs sur 251 séances d'octobre 2020 à septembre 2021. Une lettre utilisant seulement positif/nul/négatif au taux 10 ans ou aux deux pentes 5–10 et 10–30 ne change sur **aucune des 251**. Le signe du mouvement 1 séance change sur **27/250 (10,8 %)**, celui du mouvement sur cinq séances sur **13/246 (5,3 %)**. Il s’agit chaque fois d’un désaccord avec l’état nul, jamais d'un passage direct de hausse à baisse. Ne pas traiter la série alternative, calculée comme comparaison, comme une série disponible historiquement. Ce contrôle ne teste pas la direction du BTC.
+
+Rejeu sur [le fichier comparatif officiel](https://home.treasury.gov/system/files/221/fy2021-mc-vs-hs-combined.csv) : `python method_check.py fy2021-mc-vs-hs-combined.csv`. Les valeurs sont comparées en points de base entiers, sans artefact de flottants.
