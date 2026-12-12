@@ -1,0 +1,7 @@
+# USDC et USDT : une cotation USD indépendante est disponible
+
+[Protocole](PROTOCOL.md) · [Code](check.py) · `python check.py <cache-privé>` avec l'[API officielle Bitstamp](https://www.bitstamp.net/api/). Fenêtre UTC [13 décembre, 16 décembre) 2021. L'API a répondu avec 73 bougies par paire et une ouverture à 23 h UTC la veille ; le premier passage strict a rejeté le lot, puis seule cette ligne a été explicitement sortie de la fenêtre. Aucune valeur future utilisée. Dans la fenêtre : 72 ouvertures alignées par paire, mais deux heures USDC sans volume positif, donc **70 heures communes** sans remplissage.
+
+La classification en bandes ±5 points de base contre USD est différente pour USDC et USDT sur **20/70 heures**. Le rapport synthétique USDC/USDT quitte sa bande centrale sur 16/70 et donne une classification différente de USDC/USD sur **12/70 heures**. Le dénominateur peut donc faire changer le symbole. La division de deux clôtures horaires ne prouve ni cotation synchronisée à la microseconde ni prix exécutable. Pour la suite, il faut joindre un marché réel USDC/USDT **sur ces mêmes heures**, puis vérifier la réplication en changeant de jour et de source. Cet essai ne valide ni le marché Binance de mars 2020 ni une direction BTC.
+
+SHA-256 USDC/USD : `cac97e06bb1115baa87ed76ac94b5cd5224b5bd594a24a94c941effb1858dbc3` ; USDT/USD : `6f79005b9ad6579f4f5aad9806047176f4331979e866449ab46bac88e206ba60`. Aucun prix brut, aucun fit, aucune lecture de réserve.
