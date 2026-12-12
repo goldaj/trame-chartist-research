@@ -1,0 +1,5 @@
+# H+1 — le contrôle des meilleurs prix normalisés n’a pas été exécuté
+
+Le [fichier de quotes documenté par le fournisseur](https://docs.tardis.dev/downloadable-csv-files/api) a renvoyé **HTTP 302** au seul GET borné sur Bitstamp BTC/USD le 1er juillet 2021. Le client a arrêté le transfert avant de suivre une destination inconnue, conformément au [protocole](PROTOCOL.md) `ac4d544`. Pas de corps de données utile, de rapprochement, de score ni de preuve d'indisponibilité finale du fichier. Le code de comparaison est prêt `168acc8` ; les définitions de réception, fraîcheur et BBO demeurent figées. Une nouvelle passe peut qualifier à part l'hôte de redirection et le type de transfert documentés, sans requête répétée à l’identique, achat, compte ni recours à un miroir non vérifié.
+
+Le [résultat sur carnet filtré](../20261212_valid_quote_snapshot_watermark/REPORT.md) prouve seulement sa cohérence interne sur cinq minutes. Tant qu’un autre flux n’est pas rapproché, ne pas qualifier le carnet ni entraîner un modèle sur sa profondeur. Réserve fermée.
