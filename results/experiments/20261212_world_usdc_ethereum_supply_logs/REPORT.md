@@ -1,0 +1,5 @@
+# USDC Ethereum : le point d'accès public refuse les deux tranches
+
+[Protocole](PROTOCOL.md) · [Code](check.py) · `python check.py`. Le contrat et l'utilisation de Transfer depuis/vers zéro sont décrits par [Circle](https://www.circle.com/multi-chain-usdc/ethereum) et son [code source](https://github.com/circlefin/stablecoin-evm/blob/master/contracts/v1/FiatTokenV1.sol). L'[API Ethereum](https://ethereum.org/developers/docs/apis/json-rpc/) documente le filtrage public de logs par adresse et topics. Les deux requêtes bornées à 256 blocs, envoyées au [point d'accès public LlamaNodes](https://llamarpc.com/eth), ont renvoyé **HTTP 403**. Aucun en-tête, log, timestamp ou volume récolté. Le refus n'implique pas que les émissions ont été nulles ni que leur archive n'existe pas.
+
+Pas de répétition, de compte ou de tentative de contournement. Chercher une autre archive publique qui autorise ces historiques, ou des preuves contemporaines qui bornent la disponibilité. Même avec des événements récupérés, horloge à partir de confirmations et unité des réseaux à vérifier séparément. Aucun score, aucune lecture de réserve.
