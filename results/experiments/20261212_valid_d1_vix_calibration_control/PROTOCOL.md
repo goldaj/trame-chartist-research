@@ -1,0 +1,3 @@
+# Audit VALID — contre le bon témoin
+
+Sur les 786 jours appariés du pilote J+1 VIX sans changer la représentation ni aucun réglage, comparer la pente simple au bras qui calibre seulement TWIN. Refaire score équilibré et Brier, corrections et dégradations relativement à la calibration, bootstrap sur exactement 2 000 tirages de mois du pilote. Contrôle du delta lors du retrait d'une année pour détecter un effet fragile, sans promouvoir de sous-groupe. Aucune réserve ni valeur par cas.
