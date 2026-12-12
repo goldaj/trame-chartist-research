@@ -1,0 +1,7 @@
+# J+1 — la tresse de désaccords perd face à TWIN les trois années
+
+Sur **1 030 jours** 2019–21 avec 72 rendements horaires communs, derniers cours arrêtés une heure avant minuit UTC. TWIN **55,459 %** ; histogramme **53,026 %** ; tresse chronologique **54,002 %** ; tresse permutée **54,448 %**. La tresse corrige 57 erreurs et crée 72 erreurs ; Brier 0,247531 contre 0,247401. Face à TWIN, delta **−1,457 pt** (IC95 mensuel [−3,095 ; +0,337] pt) ; face au témoin à blocs permutés **−0,446 pt** (IC [−2,012 ; +1,245] pt). Le gain apparent de **+0,976 pt** contre l'histogramme n'est pas établi (IC [−0,664 ; +2,651] pt). Avec repli TWIN, **53,698 % contre 54,521 %** sur 1 826 jours.
+
+Le contexte conserve une possible composante USDT/USD, et les jours exclus le sont pour données manquantes ou temps de démarrage, non à cause de leur direction. Le score reste exploratoire. Les deux horizons ont testé des grammaires distinctes sur des granularités différentes mais réutilisent des prix : ce n'est pas une réplication indépendante. Ni chronologie utile ni gain directionnel démontré ici.
+
+Précontrôle UTC, fixture d'ordre et mutation future passés, deux relectures CPU identiques. Protocole `d5cefc1`, programme `6e707a2`, [agrégats et SHA](metrics.json). Depuis la racine des caches `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=$PWD python /chemin/vers/check.py`. Aucun prix ou cas publié, réserve fermée.
