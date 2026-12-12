@@ -1,0 +1,7 @@
+# WORLD · Les positions sur l’or et le BTC divergent sur 12 transitions
+
+[Code](check.py) · [Contrôle d’origine](../20261212_world_gold_btc_position_witness/REPORT.md). Les API futures seuls de la [CFTC, or COMEX](https://publicreporting.cftc.gov/Commitments-of-Traders/Disaggregated-Futures-Only/72hh-3qpy) et [CFTC, BTC CME standard](https://publicreporting.cftc.gov/Commitments-of-Traders/TFF-Futures-Only/gpe5-46if) fournissent 35 paires de dates d'observation sans doublon. Les deux marchés concordent avec leurs deux points vérifiés en archive. Sur 33 transitions entre 34 dates candidates pré-2022, les variations de position nette normalisée sont **opposées 12 fois (36,36 %)** : or monte/BTC baisse 7, inverse 5. Les 21 autres transitions sont concordantes (11 hausses des deux, 10 baisses des deux).
+
+Cette diversité est descriptive. Le [calendrier CME](../20261212_h1_cftc_micro_2021_panel/publication_dates.json) ne suffit pas pour garantir la disponibilité de chaque édition COMEX. Les catégories or Managed Money et BTC Leveraged Funds sont distinctes et ne prouvent pas des déplacements entre marchés. Les archives de 2021 doivent encore qualifier les niveaux et leurs dates avant fit. Pas de score, réserve, ordres ou prix individuels.
+
+Empreintes des réponses API filtrées : or `43cd215cc9314bdfe052394ab33b9c992dbcf269d1ccd47c1910ae209222f58d`, BTC `12784dfcf8d810cb253dfa46818937a9dc3dfef188ab75f104b55c2199ccb773`. Rejeu `python check.py CHEMIN_DU_MANIFESTE_CME`. Aucun lien au produit natif du bot.
