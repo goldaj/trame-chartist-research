@@ -1,0 +1,5 @@
+# GRAM — La confiance peut évoluer sans changer un seul signe
+
+[Protocole](PROTOCOL.md) 10dbe89. `python check.py`, fractions exactes sans données. Si (0<α≤1), la différence (p'−τ=α(p−τ)) garde le signe et la valeur reste entre p et τ. Sur **363** tuples seuil/score/facteur, aucune bascule, égalités intactes. L'addition signée peut basculer le signe ; α=0 efface la marge, α>1 peut sortir des bornes, tous deux refusés. Une réception après l'origine ne modifie pas le mot déjà émis.
+
+Avec les mêmes probabilités initiales et la même atténuation, Brier **0,41→0,29** sur une vérité synthétique, mais **0,01→0,09** sur l'autre. Les mots directionnels sont identiques dans les deux bras d'atténuation, donc aucun changement de BA possible à cible fixe. Ce témoin sépare le canal « confiance » du canal « direction », sans prétendre qu'un facteur est calibré sur BTC. Pas de score de marché ; réserve fermée.
