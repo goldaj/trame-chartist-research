@@ -1,4 +1,4 @@
-# H+1 : attendre la vraie bougie suivante inverse 58 % des confirmations apparentes
+# H+1 : attendre la vraie bougie suivante change le signe dans 58 % des retournements
 
 [Protocole](PROTOCOL.md) · [Code](check.py). **148 retournements** du signe de momentum D1 sur 20 jours en 2017–21 ; 148 ont une H4 de corps non nul dans le délai. Comparée à la H4 qui termine le jour du retournement, la première H4 entièrement postérieure change le signe dans **86 cas (58,11 %)**. Elle confirme le nouveau sens dans **74 cas**, soit la moitié. Ces proportions ne mesurent pas la direction du BTC l’heure suivante.
 
