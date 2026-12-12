@@ -1,0 +1,5 @@
+# GRAM — Un décalage d'horloge commun se retranche, pas un retard individuel
+
+[Protocole](PROTOCOL.md) f8b946b. `python check.py`, Python standard. Sur 25 écarts affichés (-12..+12), le témoin indépendant garantit l'ordre dans **8** cas seulement ; le modèle à biais commun le garantit dans **20**. Les sommets de chaque domaine d'erreur confirment les bornes : ±8 unités indépendantes, ±2 si le biais est effectivement le même durant le segment. Si l'intervalle contient zéro, aucune priorité inventée. Échanger les événements ou déplacer le zéro de l'horloge garde les symétries attendues ; un événement reçu après l'origine reste absent, même si son temps rapporté est antérieur. Un identifiant de segment inconnu ne permet pas de soustraire l'erreur commune.
+
+Le modèle ne suppose pas qu'une même plateforme ait nécessairement le même biais sur toutes ses observations : la constante commune doit être documentée dans chaque segment. Dans le [cas Bitstamp](../20261212_valid_bitstamp_clock_seconds_scan/REPORT.md), la réception et l'heure rapportée ne sont pas interchangeables. Ce test n'apporte ni vraie précision d'horloge ni performance de direction. Réserve fermée.
