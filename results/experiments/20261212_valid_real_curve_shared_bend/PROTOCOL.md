@@ -1,0 +1,5 @@
+# VALID — Pivot commun : stabilité de la différence des courbures
+
+Test descriptif de sensibilité, distinct d'une prévision. Cohorte verrouillée : 251 éditions complètes antérieures à 2022 du tableau officiel Treasury 2021 HS/MC, même archive et empreinte que [le contrôle précédent](../20261212_valid_real_curve_curvature_method/PROTOCOL.md). Aucun prix, ajustement ou accès à la réserve.
+
+Pour (a,b,c,d,e) = (5,7,10,20,30 ans), D = (b−0,6a−0,4c)−(d−0,5c−0,5e) = b−0,6a+0,1c−d+0,5e. Calculer 10D en entiers de points de base. Si les cinq entrées ont chacune une incertitude d'arrondi indépendante bornée à ±0,5 pb, la borne déterministe est 1,6 pb ; 2 pb est le témoin conservateur issu de deux résidus traités séparément. État +1 si D dépasse strictement la borne, −1 sous la borne négative, sinon indéterminé. Vérifier la borne par les 32 sommets du cube. Comparer couverture à chaque méthode et nombre de dates supplémentaires accordées, contradictoires ou toujours indéterminées ; décrire le changement réel HS/MC de D, distinct de l'arrondi. Un gain de couverture n'est pas une preuve de stabilité méthodologique. Pas de modification des compteurs.
