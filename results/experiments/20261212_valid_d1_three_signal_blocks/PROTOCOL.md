@@ -1,0 +1,3 @@
+# Audit VALID — le consensus de trois règles dépend-il d’un mois ?
+
+Rejouer les décisions gelées du vote J+1 deux voix, et TWIN sur les 183 jours de suivi. Refaire l'intervalle de différence équilibrée en énumérant exhaustivement les 6^6 tirages avec remise de mois UTC ; aussi mesurer l'écart sans chacun des mois et le nombre de mois comptant au moins une correction et une dégradation. Ne pas modifier le vote, réentraîner ou extraire un sous-groupe performant. Aucun nouvel accès aux étiquettes réservées ; statistique agrégée.
