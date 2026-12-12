@@ -1,0 +1,3 @@
+# VALID — D'où vient le gain Brier apparent ?
+
+Reprendre les seules sorties gelées du [pilote J+1 or × compensation](../20261212_d1_gold_inflation_compensation/REPORT.md), sur les 350 jours appariés, sans modifier le modèle ni le seuil. Attribuer additivement l'écart de Brier, calculé sur toute la cohorte, à deux cellules : signe de décision inchangé / basculé. Ajouter le Brier équilibré par classe pour contrôler l'effet de pondération ; incertitude sur le Brier ordinaire par resampling mensuel 2 000, graine 20261212, en conservant toutes les origines de chaque bloc tiré. Comparaison à TWIN et séparation des réparations et dégradations de décisions. Ne pas traiter les cellules ex post comme un sélecteur. Aucun score confirmatoire, prix ou réserve.
