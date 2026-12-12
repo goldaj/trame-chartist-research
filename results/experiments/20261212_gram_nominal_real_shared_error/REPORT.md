@@ -1,0 +1,7 @@
+# GRAM · Le poids relatif du taux réel et de la compensation d’inflation
+
+[Protocole](PROTOCOL.md) · [Code](check.py) · [Mesures](METRICS.json). Dans la décomposition du changement nominal `n = r + (n−r)`, l’erreur de mesure de `r` intervient aussi dans le second terme. Le certificat conserve ce lien au lieu de supposer deux erreurs indépendantes. Sous l’hypothèse de ±1 bp par variation, le test par extrema et le test par signe des deux facteurs concordent sur **3 721** couples fictifs ; 230 cas sont déterminés par le certificat exact mais refusés par le calcul d’intervalles indépendants.
+
+Sur les **250 variations** de la méthode officielle d’époque dans le [fichier du Trésor](https://home.treasury.gov/system/files/221/fy2021-mc-vs-hs-combined.csv), le certificat classe **71 changements (28,4 %)**, contre **34 (13,6 %)** avec l'hypothèse d'indépendance. Il certifie 45 dominances réelles et 26 dominances de la compensation. La simple comparaison sur les chiffres imprimés classerait 198 cas, dont **127** sans garantie au stress d’arrondi. Conserver « indéterminé » pour ces cas plutôt que dire « stable » ou « pas de données ».
+
+Ce n’est ni une mesure de la cause économique, ni un taux d’inflation anticipée pur, ni une preuve de prévision. Il faudrait vérifier l’heure de disponibilité des deux séries et opposer cette lettre au témoin simple avant tout ajustement. Pas de nouveau score ni modification du compte canonique. Rejeu : `python check.py fy2021-mc-vs-hs-combined.csv`.
