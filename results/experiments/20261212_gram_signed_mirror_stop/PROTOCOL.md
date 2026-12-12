@@ -1,0 +1,5 @@
+# GRAM — Fermer au premier mot signé miroir
+
+Nouvelle famille : grammaticalité exacte dans un petit suffixe, pas d'horloge externe ni de seuil de variation cumulée. Alphabet −1,0,+1. À chaque symbole, si quatre positions ont été accumulées depuis la dernière fermeture, vérifier le suffixe [a,b,c,d]. Primaire : a≠0, d=−a, c=−b ; fermer alors le segment entier, sans rejeter le préfixe et sans rétroactivité. Témoin à mêmes positions : suffixe de somme nulle et a≠0, d≠0 (condition de retour, sans symétrie intérieure). Témoin fixe : fermer toutes les quatre positions. Conserver les segments ouverts, ne pas annoncer un gain BTC.
+
+Énumérer 3⁸ mots, mesurer distributions du nombre de tokens, accord des frontières, invariance de leur passé à la troncature du futur, symétrie par renversement du signe, et compter à histogramme identique les groupes où le parseur change de frontières. Comparer les contrôles à fenêtre identique, reconnaître que le rythme de sortie diffère. Exemple préfixé `+ − − +` vs `+ − + −` de même total et histogramme : le retour accepte les deux et le miroir seulement le second. Un fil CPU, 60s maximum, uniquement fixture.
