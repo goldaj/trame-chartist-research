@@ -1,0 +1,5 @@
+# WORLD — L’adresse calculée en extrapolant le pas de quinze ne marche pas
+
+Le [préfixe antérieur](../20261212_world_best_bids_str_layout/REPORT.md) contenait 1 090 chaînes alignées. Cette reprise a reçu **deux plages HTTP 206 exactes** (32 Kio au total) : milieu théorique et 16 pas avant la limite théorique. Le type CHARSXP attendu ne se décode à aucun des deux points extrapolés. La nouvelle requête en tête a expiré, donc aucune catégorie d’instrument nouvelle n’est attestée. Ces résultats invalident ce chemin d’accès en pas fixe, pas une cause unique du décalage : types intercalés, longueur non constante, ou autre structure restent à distinguer. N’interpréter aucun octet comme prix avant validation.
+
+Il faut maintenant passer à une lecture séquentielle des objets ou à une copie complète contrôlée avec lecture en flux. Ne plus répéter la même recherche d’offset. Le pilote reste en qualification (place, instruments, réception inconnus), sans score. Reproduction : `python check.py`, [lecteur borné précédent](../20261212_world_best_bids_str_layout/check.py) renommé `previous_input.py`. [Protocole](PROTOCOL.md).
