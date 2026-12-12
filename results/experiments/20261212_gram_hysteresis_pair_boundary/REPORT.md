@@ -1,0 +1,7 @@
+# Couper quand trois écarts significatifs mémorisés se contredisent
+
+[Protocole](PROTOCOL.md) · [Code](check.js) · `node check.js`. Les trois scores sont lus en même temps. Seuls les écarts qui dépassent le seuil changent la mémoire ; il n’y a plus de choix de paire dicté par l’heure UTC. Sur la fixture, AB, BC puis CA dépassent le seuil. À la dernière mesure le classement instantané reste transitif, mais les trois derniers signes marquants forment un cycle et ferment le token.
+
+**16 807 flux**, **2 484 fermetures**, **100 842 contrôles de préfixe**. Aucun cycle ni sans mémoire ni sans seuil. Tableau invalide et expiration annulent les mémoires concernées. L’invariance à un changement commun d’unité vérifie qu’un changement d’échelle correctement appliqué au seuil n’altère pas les frontières. Les nombres sont identiques à ceux de l’autre fixture parce que cet alphabet simplifié produit une seule arête active par tick ; ce n’est pas un échantillon de marché indépendant.
+
+Prochaine étape : dater la couverture sur un seuil déterminé en TRAIN, comparer à un témoin qui voit la même mémoire mais coupe à cadence fixe, et contrôler qu’une petite variation de seuil ne déplace pas la majorité des frontières. Aucun gain ni score de marché à ce stade.
