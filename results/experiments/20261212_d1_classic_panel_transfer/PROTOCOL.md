@@ -1,0 +1,5 @@
+# J+1 · Transférer les sept indicateurs du panel H+1 sans retouche
+
+Même représentation (H4 : momentum 180, SMA 200, RSI 2/14 ; D1 : EMA 50/200, momentum 20, stochastique 14), aucun nouveau seuil. Cible hausse de la clôture BTC/USD UTC suivante, TWIN d’origine sur 1 826 jours 2017–21 (cinq plis, embargo 20 jours). Pour le correcteur panel, ajustement unique avant 2017 moins 20 jours. Bougies H4/D1 terminées à l'origine et minutage contrôlé sur le vrai chemin. Le support doit être commun à tous les bras ; manque sur MONITOR → repli TWIN, déclaré.
+
+Comparer TWIN, H4 seul, D1 seul, H4+D1 et exactement le même panneau observé 24 h plus tôt. Ridge logistique C=.1, écart d'intercept puis quart de logit borné, seuil TWIN, aucun réglage après score. Précontrôle UTC sur marqueurs, puis alignement exact aux origines de référence ; comparer sortie sur préfixe et lot complet ; mesurer précision équilibrée, Brier, corrections/nouvelles erreurs et différences appariées par mois (2 000 tirages, graine 20261212). Nouvel horizon, pas une nouvelle grammaire canonique. Pas d'ordre, chiffres par date ou réserve. Une seule exécution simultanée, un fil CPU, 60s maximum.
