@@ -1,0 +1,5 @@
+# USDC Ethereum : l'archive Blockscout ne livre pas ces quatre extraits
+
+[Protocole](PROTOCOL.md) · [Code](check.py) · `python check.py`. Essai sur l'[API de logs Blockscout](https://docs.blockscout.com/devs/apis/rpc/logs), source distincte de l'[échec LlamaNodes](../20261212_world_usdc_ethereum_supply_logs/REPORT.md). Deux fenêtres fixes de 256 blocs, deux filtres par fenêtre. Trois requêtes répondent **HTTP 403**, la quatrième échoue au transport sans statut HTTP. Aucun succès et aucun résultat vide exploitable. Aucune identité ni donnée de transaction récoltée. Ne pas retenter ce chemin sans élément neuf sur l'accès ou imputer des mints/rachats nuls.
+
+La variante par événements est bloquée sur les deux points d'accès testés. Chercher des archives publiques par jour ou par bloc déjà distribuées, sans compte/clé/frais ; à défaut ne pas faire passer l'agrégat de stock rétrospectif pour un événement à date vérifiée et privilégier une autre source indépendante. Aucun score, aucune réserve.
