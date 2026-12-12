@@ -1,0 +1,5 @@
+# D1 : excursions aller-retour sur une carte de niveaux déjà close
+
+Les 24 h les plus anciennes d’une fenêtre de 48 h fixent à 1/3 et 2/3 les bords d'une bande à partir de leur étendue log-prix. Les 24 h suivantes produisent les lettres L/M/H (plat intégral de calibration → M partout). Retirer M, contracter les répétitions pour compter les allers-retours L→H→L et H→L→H, et noter l’exposition de fin (fraction de temps restante après dernière bascule L↔H, zéro sans bascule). Comparer TWIN, sac des lettres + première et dernière lettre, sac + excursions, et mêmes champs après rotation fixe de sept positions des 22 lettres intérieures seulement (marges et bornes inchangées). Pas de label auxiliaire, ni de retuning après score. Cas de collision à marges/bornes identiques mais trajets distincts et invariance unité.
+
+Mêmes fenêtres TRAIN avant premier MONITOR moins 20 jours, cible J+1 UTC et seuil TWIN, repli identique en cas de trou, normalisation TRAIN, logistique C=.1, résidu plafonné / quart-logit, BA/Brier et IC mensuels. Hypothèse réfutée localement si les excursions ne font pas mieux que les marges et que le placebo à frontières identiques. Réserve fermée.
