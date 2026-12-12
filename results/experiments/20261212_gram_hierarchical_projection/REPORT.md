@@ -1,0 +1,7 @@
+# Supertoken : borner chaque case séparément peut retourner le sens
+
+[Protocole](PROTOCOL.md) · [Code](check.js). **2 445 vecteurs** fictifs de quatre masses brutes totalisant 8 unités, dont 165 déjà admissibles. Comparer décision de signe à partir de la somme brute bornée et à partir de quatre cellules tronquées et renormalisées. On observe **56 divergences strictes sur 2 208** vecteurs sans égalité de part et d'autre (2,54 % dans la grille). Égalités : 169 pour la marge brute bornée, 109 pour la projection cellule par cellule, avec recouvrement. Ce n'est pas une fréquence de prévisions de marché.
+
+Exemple : hausse (−1,6), baisse (−4,7). Les sommes brutes valent **5 contre 3** ; après avoir tronqué chaque cellule, **6 contre 7**, ce qui inverse la décision. La projection hiérarchique garde d'abord ces 5 unités hausse et 3 baisse ; elle répartit ensuite chaque masse à l'intérieur du signe, ici (0,5) et (0,3). Le total est correct et le signe brut borné est reproduit sur **chaque** vecteur. Cela exige de choisir explicitement quelle marginale est l'invariant du modèle ; si la tête binaire est mauvaise, cette projection ne la rend pas bonne.
+
+Le dernier [rejeu J+1](../20261212_valid_d1_joint_token_decoder/REPORT.md) ne clippait aucune probabilité et ne contenait donc pas ce problème. Ce garde concerne une éventuelle extension avec prédictions en dehors du domaine, et ne doit pas servir à retoucher le résultat historique. Aucun prix, modèle, réserves, score BTC ou entrée de canon.
