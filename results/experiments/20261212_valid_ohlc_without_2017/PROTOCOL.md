@@ -1,0 +1,3 @@
+# VALID — Le régime minute 2017 fait-il perdre le mot de retour au bord ?
+
+Refaire exactement [le pilote horaire](../20261212_h1_ohlc_return_to_edge/REPORT.md), avec et sans novembre 2017 en TRAIN, MONITOR novembre 2019–2021 apparié. Même représentation, réglages, modèle et heure, seule durée d'apprentissage modifiée. À côté du mot, comparer le masque/corps, positions et retard pour les deux durées ; CUT reste identique. Noter que retirer 2017 retire à la fois un régime et des observations : on ne peut pas attribuer l'écart à l'un des deux sans témoin de volume. Intervalles hebdomadaires descriptifs appariés, aucune sélection, réserve fermée.
