@@ -1,0 +1,6 @@
+# Un trajet de transactions n'identifie pas le mouvement du milieu du carnet
+Tape exemple : transactions successives à 100 puis 102, volumes identiques. Dans un carnet constamment [100,102], deux exécutions bid puis ask donnent un milieu plat à 101. Avec des transactions toujours à l'ask de carnets [98,100] puis [100,102], même spread de 2 et mêmes transactions, mais milieu en hausse (99→101). Un troisième monde conserve même le côté bid/ask observé et obtient un milieu **en baisse** (102→100), avec [100,104] puis [98,102] : il faut une différence de spread non observée.
+
+Sur les 256 mots binaires artificiels à huit transactions, exactement 128 ont un déplacement net non nul. Pour chacun de ces 128, une trajectoire du milieu plate, une trajectoire dans le sens traité et une trajectoire opposée sont compatibles avec les mêmes seuls prix traités. Même OHLCV, pas la même interprétation. La preuve est constructive, ne simule ni carnet réel ni calibration de fréquence.
+
+Conséquence pour les [diagnostics H+1](../20261212_h1_anchor_path_sustained/REPORT.md) et [J+1](../20261212_d1_anchor_path_sustained/REPORT.md) : le retour au milieu ne se déduit pas de la médiane des clôtures. Il faut observer le bid/ask au moment utile, ou fournir une borne et renoncer au verdict de microstructure. Aucune donnée marché lue, `node check.mjs`.
