@@ -1,0 +1,7 @@
+# GRAM — Le masque d’édition fait partie du token, même à chiffre identique
+
+**2 916 chemins** et **11 664 préfixes** : une table par édition reconstruit exactement chaque token monde, y compris les horloges locales et le masque de nouveautés. L’encodage dense possède 23 328 champs temps×actif ; le journal des éditions porte 17 496 enregistrements (un quart d’enregistrements de moins, sans prétendre au même coût binaire). Il contient 5 832 éditions dont la valeur ne diffère pas de la précédente. Le témoin à valeur seule conserve sans faute tous les niveaux mais perd une partie des champs d’âge ou de provenance (7 344 emplacements sur 23 328, **31,48 %**). 2 660 chemins sont concernés.
+
+Exemple : l’actif B publie 0 à t=0 et republie 0 à t=3. La courbe de valeurs affichée ne bouge pas. Pourtant, à t=3, âge du dernier chiffre = 0 et nouvelle édition = vrai, pas âge 3 et silence. L’identité de l’édition vient de son index dans le journal causal, qui ne lit jamais la suite. Sous cette définition, une édition inchangée n’équivaut ni à une nouvelle valeur ni à une absence. Si on rescore chaque heure, conserver le nombre d’éditions distinctes dans l’inférence, notamment pour l’emploi ou les taux. Ce n’est pas un argument que la simple présence d’une édition prédit la direction ; au contraire, comparer disponibilité seule et surprise réelle sur mêmes horloges.
+
+Reproduire : `node check.js`, aucun prix ni score. [Protocole](PROTOCOL.md).
