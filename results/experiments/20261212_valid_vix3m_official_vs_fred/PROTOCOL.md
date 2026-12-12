@@ -1,0 +1,3 @@
+# Audit VALID — correspondance VIX3M Cboe vs VXVCLS FRED
+
+Réutiliser le lecteur daté de WORLD, sans valeur post-2021, requête FRED bornée, et tenter la série VIX3M directement auprès du CDN public Cboe, même forme que VIX9D. Limite 12 secondes par accès. Comparer à la précision publiée sur dates communes depuis 2013-10-02. Si l'accès primaire répond explicitement interdit, ne pas contourner ; si archive vide ou erreur, ne pas inférer identité. Un accord de valeurs n'établit pas l'heure historique de publication par FRED, et un fichier présent sans timestamp ne suffit pas pour l'intraday. Diffuser comptes et empreintes uniquement, aucun résultat de modèle ni valeur de marché.
