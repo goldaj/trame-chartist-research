@@ -1,0 +1,3 @@
+# Audit du petit gain J+1 : part propre du ratio d'adjudication
+
+Rejouer les deux modèles gelés du pilote D1, calendrier/réouverture et plus bid-to-cover, sans réajuster train, seuil, support ou sources. Sur les 730 jours MONITOR, garder TWIN hors fenêtres et mesurer deux deltas appariés : modèle avec ratio vs TWIN, et vs calendrier (seconde comparaison isole le contenu dans ce cadre). Bootstrap stratifié par année des blocs mensuels de dates d'origine, 6 000 tirages, seed 12120324. Recalculer les tailles classe à chaque tirage. Donner intervalle 95 % bilatéral, 5e centile unilatéral, et fourchette de retrait d'un mois. Audit post-hoc, non confirmatoire ; pas de réserve lue ni prédiction individuelle publiée.
