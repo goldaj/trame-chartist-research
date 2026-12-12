@@ -1,0 +1,16 @@
+# Pétrole : dater les coupures de production du golfe sans antidater la publication
+
+Qualification de source WORLD pour le volet énergie, en appui au Brent. Les rapports [BSEE](https://www.bsee.gov/resources-tools/planning-preparedness/hurricane/hurricane-history) donnent des estimations contemporaines sur la production régionale américaine. Ce ne sont ni un prix du Brent ni un proxy du contrat Hyperliquid. Le dénominateur est la production attendue ce jour-là ; ne pas assimiler le pourcentage à des barils réellement perdus et ne pas supposer le dénominateur identique d’une tempête à l’autre.
+
+| Rapport | Pétrole arrêté | Gaz arrêté |
+|---|---:|---:|
+| [Harvey, 25 août 2017](https://www.bsee.gov/newsroom/latest-news/statements-and-releases/press-releases/bsee-hurricane-harvey-activity) | 21,55 % | 23,24 % |
+| [Laura, 27 août 2020](https://www.bsee.gov/newsroom/latest-news/statements-and-releases/press-releases/bsee-monitors-gulf-of-mexico-oil-and-11) | 84,30 % | 60,10 % |
+| [Ida, 30 août 2021](https://www.bsee.gov/newsroom/latest-news/statements-and-releases/press-releases/bsee-monitors-gulf-of-mexico-oil-and-50) | 94,60 % | 93,57 % |
+| [Ida, 31 août 2021](https://www.bsee.gov/newsroom/latest-news/statements-and-releases/press-releases/bsee-monitors-gulf-of-mexico-oil-and-51) | 93,69 % | 94,47 % |
+
+- **Heure de mesure ≠ heure de publication.** Les quatre rapports fixent la remontée des données à 11 h 30 CDT (16 h 30 UTC) et annoncent une cadence de publication à 13 h CDT (18 h UTC). Ne pas activer à 16 h 30, ni traiter 18 h comme un horodatage effectivement constaté. Pour toute édition dont seule la date de publication est établie, retarder prudemment au lendemain 06 h UTC. Un pilotage intra-journalier exigerait un élément indépendant daté et horodaté.
+- **Ne pas fusionner pétrole et gaz.** Dans les deux éditions Ida, la part pétrole arrêtée recule de **0,91 point** quand celle du gaz augmente de **0,90 point**, ce que masquerait une moyenne (−0,005 point). Les [bulletins DOE du 31 août](https://www.energy.gov/documents/hurricane-ida-doe-situation-update-3#page=6) et de [l’édition suivante](https://www.energy.gov/documents/hurricane-ida-doe-situation-update-4#page=6) reprennent ces chiffres et attribuent 12 h 30 EDT, la même heure de mesure, pas de publication.
+- **Erreur d’unité à traiter.** Pour Harvey le texte donne **377 117** barils/j et le tableau **377 177**. Garder les deux valeurs avec leur provenance, exclure ce champ de niveau tant que le conflit reste non résolu. Le taux de 21,55 % est identique dans les deux sections.
+
+Suite autorisée : constituer des blocs par tempête avant 2022 et mesurer combien de jours distincts peuvent réellement être couverts avec une limite de fraîcheur. Lorsque deux tempêtes sont rapportées dans une seule édition, compter une publication, pas deux. Comparer à un simple calendrier saisonnier et à un témoin retardé sur mêmes origines. Une succession de 25 bulletins sur une tempête n’est pas 25 événements indépendants. Aucun score, aucune conclusion de prévision, aucune donnée privée ni réserve utilisée.
