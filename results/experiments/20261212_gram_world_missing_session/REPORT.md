@@ -1,0 +1,7 @@
+# GRAM — Le token monde distingue mouvement local, silence et reprise
+
+**2 916 chemins** et **11 664 préfixes** entièrement testés. Les deux actifs sont synchrones quand ils publient, mais ont leurs absences propres. Le codec donne une seule structure par instant, avec âge de chaque observation, indicateur de présence, symbole d’absence/reprise et signe éventuel. Modifier le futur ne change aucun préfixe, et l’observation d’un actif ne rajeunit jamais l’autre.
+
+Le prolongement mécanique de la dernière valeur signale **5 832** variations locales. Parmi elles, **1 296 (22,22 %)** sont des écarts de reprise, pas des variations mesurées entre deux instants consécutifs. Le codec explicite conserve ces écarts, mais les marque comme reprises ; sur **2 592 reprises**, la moitié n’a aucun changement de prix et restent tout de même identifiables. Au long d’une fermeture, on ne remplace ni un rendement indisponible par zéro, ni l’âge d’une observation par l’âge du token global.
+
+Exemple : actif A observé à 0, puis absent deux instants, puis à 1. Les chemins cachés [0,0,0,1] et [0,1,0,1] sont tous deux compatibles. Le token donne un écart positif à la reprise, pas une preuve de l’ordre des variations pendant le trou. B peut bouger à chaque instant indépendamment. Ces ratios mesurent une grille synthétique, pas les marchés. [Protocole](PROTOCOL.md). Rejouer : `node check.js`. Aucun prix ou score BTC.
