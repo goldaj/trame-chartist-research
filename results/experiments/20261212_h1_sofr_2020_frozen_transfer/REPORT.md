@@ -1,5 +1,5 @@
 # H+1 : l'IQR brut gagne un peu en 2020, la version filtrée ne se réplique pas
-8 760 heures 2020, 8 447 couvertes (243 éditions), 313 replis. Modèle SOFR entraîné sur le début de 2019, aucun ajustement sur 2020. Toutes les valeurs de BA sont appariées.
+8 760 heures de la cohorte CUT 2020, 8 447 couvertes (243 éditions), 313 replis. Modèle SOFR entraîné sur le début de 2019, aucun ajustement sur 2020. Toutes les valeurs de BA sont appariées.
 
 | Variante | BA 2020 | S1 | S2 | Corrections / dégradations |
 |---|---:|---:|---:|---:|
@@ -14,3 +14,6 @@
 Primaire : −0,007 point, IC mensuel descriptif 95 % [−0,065 ; +0,051]. **Secondaire IQR brut** : +0,171 point [ +0,031 ; +0,316 ], 14 corrections nettes ; les deux semestres sont légèrement meilleurs en point brut, mais Brier global un peu pire. Le témoin retardé est quasi neutre ; les bornes ne corrigent pas la multiplicité, 32 décisions du bras brut seulement. Garder comme piste à auditer sur répétitions d'édition et autres dates gelées, ne pas promouvoir. À l'opposé, la médiane dépasse trois unités de son échelle TRAIN sur au moins une dimension pour 8 447/8 447 heures ; aucune saturation 0/1 ici, mais échec directionnel net.
 
 Rejeu `OPENBLAS_NUM_THREADS=1 python /chemin/check.py SOFR_2019.json SOFR_2020.json` depuis le bac ; [calendriers](../20261212_d1_sofr_2020_frozen_transfer/REPORT.md) et [métriques](../20261212_d1_signed_order_inversion/order_helper.py) identiques. Aucun accès à la réserve 2022–26.
+
+
+Périmètre calendaire : la cohorte CUT 2020 [exclut 24 heures par sa garde](../20261212_valid_cut_utc_cohort_reconciliation/REPORT.md), sans incidence sur l'appariement ou les scores de ce rapport.
