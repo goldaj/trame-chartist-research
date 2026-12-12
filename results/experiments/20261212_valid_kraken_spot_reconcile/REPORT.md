@@ -1,0 +1,7 @@
+# Curseur d’archive : garder le vrai doublon sans supprimer les exécutions simultanées
+
+[Protocole](PROTOCOL.md) · [Code](check.js). Une fixture à deux pages reprend le doublon de frontière [observé chez Kraken](../20261212_h1_kraken_spot_cursor_guard/REPORT.md), en ajoutant deux exécutions distinctes au même instant. **4 lignes légitimes**, volume synthétique **15**. Concaténer donne 24, et dédupliquer par timestamp donne 6. Dédupliquer par identifiant de flux et vérifier l'identité du suffixe retrouve 15 ; rejouer les deux pages ne change plus rien.
+
+**10 pages incohérentes rejetées sans écrire dans l'état** : contenu changé à curseur déjà vu, prédécesseur erroné, curseur bloqué, aucun ID nouveau, collision à contenu différent, recouvrement non suffixe, temps régressif, ordre interne inverse, curseur ou heure hors borne. Les trous d'identifiant n'impliquent pas par eux-mêmes que le flux est incomplet. Le format entier de cette fixture suppose une conversion des champs décimaux canonique et un parseur par paire ; ne pas passer les vraies heures nanoseconde par un float pour reconstruire le curseur. Ne pas extrapoler une règle abstraite de monotonie à tout marché sans son contrat ou un test.
+
+Garde préalable pour le prochain lot public, **pas** preuve de complétude, ni réception historique garantie, ni collection ni score BTC. Rejeu local `node check.js`.
