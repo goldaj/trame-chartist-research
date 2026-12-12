@@ -1,0 +1,7 @@
+# Une hausse des totaux ne suffit pas pour découper le contexte macro
+
+[Protocole](PROTOCOL.md) · [Code](check.js) · `node check.js`. Deux suites ont les totaux **100 → 110 → 120** et exactement les mêmes dates d’arrivée de nouveaux membres. Pourtant, à périmètre commun, l’une baisse puis monte ; l’autre monte deux fois. La règle brute coupe dans les deux cas, la grammaire à périmètre constant seulement dans le second. Une valeur inconnue n'est pas assimilée à un membre absent ou à zéro.
+
+**15 625 flux synthétiques**, **62 500 contrôles de préfixe**, **12 800 comparaisons** satisfaisant l’identité additive. Le parseur comparable ferme dans 231 flux, le témoin brut dans 352 ; ils donnent une sortie différente dans 289 flux. Les fréquences dépendent de la fixture et ne décrivent pas le marché.
+
+Le cas réel [Baker Hughes/Ukraine](../20261212_world_baker_rig_scope_flip/REPORT.md) illustre la raison de garder les deux informations dans le token monde : variation de l’activité à composition constante et changement de périmètre. Ce test n’est pas un backtest de cette série. Règle à réserver aux quantités additionnables ou à un indice avec pondération définie, pas aux sommes de prix d’actifs. Aucun résultat de prédiction.
