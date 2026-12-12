@@ -1,0 +1,3 @@
+# GRAM — Composer des blocs de touches sans perdre les alternances de jonction
+
+Deux barrières fixes, mêmes unités et mêmes seuils dans tous les sous-blocs. Associer à chaque trajet admissible le triplet premier côté, dernier côté, parité du nombre de changements de côté ; conserver un ensemble de triplets en cas d'ambiguïté. Composer des blocs en XOR des deux parités et du changement dernier(A)→premier(B) ; aucun contact valide est neutre, donnée absente coupe la composition. Ne pas composer des blocs dont les seuils ont été refixés. Vérifier associativité, témoin « parité seule », contre-exemple et reflet/causalité. Pas de nombres de changements déduits d'un OHLC, pas de fit, pas de réserve.
