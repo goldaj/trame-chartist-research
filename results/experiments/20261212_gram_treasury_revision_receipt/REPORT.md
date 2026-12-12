@@ -1,0 +1,5 @@
+# GRAM — La révision change le mot courant, pas les mots déjà émis
+
+[Protocole](PROTOCOL.md) dc4eac7. `python check.py`, Python standard. Sur 13 lignes d'entrée (dont une répétée), trois émissions de fenêtre valide, une correction de contenu à fenêtre inchangée, un accusé de version à chiffre inchangé et un état indisponible. Une correction de l'édition sortie du triplet n'émet rien. La suite qui concatène toute publication ajouterait à tort de nouvelles observations pour les révisions (y compris les les deux copies d'une même ligne si elle ne dédoublonne pas). Une table finale réutilisée avant la révision change la signature du t=4 de (−1,+3) en (+1,+1). Le rejeu correct ne la modifie qu'à t=6 et distingue l'accusé sans changement à t=7.
+
+Les six permutations horodatées du paquet et les onze coupures de préfixe donnent les sorties attendues. La rupture de méthode et l'édition manquante empêchent de traverser le trou. C'est un contrat utilisable si des millésimes réels deviennent disponibles, pas un moyen de les reconstruire depuis un CSV final. Aucun prix, backtest ni nouveau décompte canonique.
