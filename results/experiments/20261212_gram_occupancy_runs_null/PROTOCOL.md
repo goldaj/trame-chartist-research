@@ -1,0 +1,5 @@
+# GRAM · Contradiction de durée à persistance constante
+
+Étendre le [témoin à histogramme et fin fixés](../20261212_gram_occupancy_conditional_null/REPORT.md), sans source marché. Ce témoin mélange les suites persistantes et les alternances ; fixer en plus le nombre de séries d’un même signe dans le jour clos (un zéro est un signe distinct). Calcul exact par préfixes : lettres restantes, dernier signe placé, nombre de séries restantes, présence/absence d’une contradiction. Le premier signe ajoute une série, puis une série n’est ajoutée que si la lettre diffère. Clôture finale fixée. Vérifier les classes complètes par énumération des 3^8 mots au seuil 2, en comptant les fermetures et toutes les permutations, à histogramme, fin et nombre de séries constants.
+
+Comparer à 24 heures et seuil 6 à comptes 12+/12− terminés en baisse, pour 2, 6, 12, 18 et 24 séries. Comparer à l’ancien témoin uniforme 3,14 %. Le contrôle ne fixe pas chaque longueur de série et ne garantit pas de stationnarité. Réservé à la clôture du jour et aux préfixes déjà complets ; aucun score ou réglage.
