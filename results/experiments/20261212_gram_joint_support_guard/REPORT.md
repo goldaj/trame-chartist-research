@@ -1,0 +1,6 @@
+# Un token composé peut être hors régime sans valeur extrême
+Fixture à deux champs unitaires de corrélation 0,9. Les paires (1,1) et (1,−1) paraissent également ordinaires si on regarde chaque champ séparément. Mais leurs distances quadratiques tenant compte de la corrélation sont respectivement **1,05** et **20,00**. Un décodeur ne devrait pas confondre « chaque composant est habituel » et « la combinaison est habituelle ».
+
+Sur 81 points de grille, aucune valeur marginale n'excède 2 dans la base originale ; 62 points dépassent la distance conjointe de 2. Après rotation, le test marginal signale 20 points, dont seulement 18 des 62 du test conjoint. Sous une rotation simultanée points/covariance, le résultat de distance conjointe est invariant. Ces taux de fixture ne sont pas des taux de couverture du marché et aucune ellipse n'est postulée vraie au-delà de cet exemple.
+
+Piste falsifiable : avant de décoder un token « monde » hétérogène, comparer un repli explicite lorsque la combinaison devient atypique (covariance sur TRAIN seulement, amplitudes appariées) à une barrière par champ et à une abstention de même densité. Le [transfert SOFR J+1](../20261212_d1_sofr_2020_frozen_transfer/REPORT.md) documente déjà une extrapolation marginale ; cette fixture ajoute le cas impossible à repérer par une colonne isolée. Aucun prix lu, `node check.mjs`.
