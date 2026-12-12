@@ -1,0 +1,3 @@
+# VALID · Qualification des heures ZEC mises en quarantaine
+
+À partir des douze archives ZEC/USDT 2021 et des [empreintes gelées](../20261212_h1_zec_btc_relative_disagreement/sources.json), séparer les anomalies d’ouverture, de fin d’intervalle et de mois. Pour les lignes admises, contrôler apparition unique par heure, OHLC positif, cohérence des bornes et volume non négatif ; mesurer le nombre, la longueur maximale et la distribution des trous dans la grille UTC. Ne pas réparer ni réintégrer rétroactivement les lignes ; qualifier seulement le périmètre et les pertes d’origines induites par la règle de trois clôtures consécutives du test horaire. N’utiliser aucun label, annoter la source spot vs native et ne publier que des diagnostics agrégés.
