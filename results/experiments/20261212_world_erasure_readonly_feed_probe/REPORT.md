@@ -1,0 +1,7 @@
+# Flux J+1 : ETH répliqué, BTC et PAXG pas encore vérifiés sur la sonde
+
+[Protocole](PROTOCOL.md) · [Code](check.py). Six bougies closes le 15 décembre 2021 dans la fenêtre 00 h–06 h UTC, pas de données de la réserve. Le [point d’accès public dédié Binance](https://developers.binance.com/en/docs/products/spot/rest-api) a donné pour ETH/USDT les **6/6 ouvertures, clôtures et volumes** identiques à l’archive, donc **5/5 vecteurs de signes identiques** entre heures consécutives. SHA‑256 de la réponse `f8c9a59f7f9390644c1fc619bb3e4c54772ec67d7a35e0da0eb013c7738267cc`.
+
+La requête [Bitstamp](https://www.bitstamp.net/api/) BTC/USD et la requête Binance PAXG/USDT ont échoué au transport dans cette sonde. Ce ne sont ni des clôtures nulles ni une preuve que les marchés sont inaccessibles. On n’a pas les trois sources au même instant, donc aucune preuve de rejeu en conditions prospectives. Une sonde historique réussie ne confirme de toute façon pas le délai de réception futur. Conserver un journal des réceptions et une politique de manques préspécifiée.
+
+Copier le [lecteur](../20261212_h1_source_erasure_asset_preflight/check.py) près de ce script sous `source_input.py`, lancer depuis les caches avec `PYTHONPATH=. OMP_NUM_THREADS=1 python chemin/check.py`. Aucun prix ou ordre publié, résultats de qualification uniquement.
