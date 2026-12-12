@@ -1,0 +1,7 @@
+# Horloges incertaines : un motif plausible n’est pas un motif certain
+
+[Protocole avant analyse](PROTOCOL.md) · [Code](check.js) (`node check.js`) · [Agrégats](metrics.json). Trois événements, six battements, chaque délai vaut 1 ou 2. Sur **9 261** triplets d’intervalles, l’oracle exhaustif et le calcul par intervalles donnent les mêmes classes : **5 817 impossibles, 3 417 possibles mais non certains, 27 certains**.
+
+Les horloges remplacées par leur milieu acceptent **343** cas, dont **316 ambigus** : les certifier masquerait l’incertitude. Elles en rejettent aussi **3 101** pourtant possibles. Dans **420** groupes sur 1 331, les mêmes milieux correspondent à plusieurs verdicts. Vérifier séparément les deux délais produit **849** faux possibles globalement. Exemple : A=[0,0], B=[0,1], C=[0,1] ; A→B exige B=1 et B→C exige B=0, donc pas de réalisation commune.
+
+**Transfert.** Le token doit différencier « motif impossible », « motif possible », « motif certain », avec compte de couvertures ; ne pas aplatir l’heure de publication d’une annonce ou l’heure d’exécution d’un trade en un milieu. Ces tests supposent des intervalles indépendants et une grille entière, pas des latences réelles qualifiées. En présence de dépendances d’horloge, l’indépendance peut accepter des combinaisons non physiques ; ne pas annoncer un motif avant réception de toutes les composantes. Un pilote peut comparer à durée et calendrier identiques le masque de qualité des sources au token ternaire puis au milieu. Aucun prix, aucun score BTC.
