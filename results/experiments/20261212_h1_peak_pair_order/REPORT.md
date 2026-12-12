@@ -1,0 +1,7 @@
+# H+1 : l’ordre des pics de mèche déplace les frontières, mais aussi leur cadence
+
+[Protocole](PROTOCOL.md) · [Code](check.py). Sur **43 824 heures Bitstamp** 2017–21, la règle ferme **5 858** fois (13,37 % des heures) : 2 847 côté supérieur, 3 011 inférieur. Le témoin à mêmes mèches permutées ferme **8 430** fois (19,24 %). En commun : 2 469 origines, Jaccard **20,89 %** ; parmi celles-ci, le côté est le même dans 2 341 cas (**94,82 %**).
+
+Le témoin renverse les positions 1 à 3 (indexation zéro) ; leurs voisinages internes sont préservés, pas leurs jonctions avec les points hors de ce bloc. Ce n’est donc pas une agitation uniforme de tout l’ordre. Le gouffre de cadence empêche aussi d’attribuer une future différence de score au seul contenu. Avant tout fit, construire un témoin TRAIN apparié sur le nombre de clôtures, leur espacement et le côté. Les mèches elles-mêmes sont identiques dans les deux lectures : sans ordre, les deux fenêtres de fixture sont indiscernables.
+
+Vérifications : empreinte du cache borné `bb273834004f506bf31118474e2c64ed73900c22b7b6d1f8ac4737fecd27d1f3`, égalité de préfixe et invariance de l’ordre sous une mise à l’échelle positive. Rejeu depuis la racine du cache : `flock -n exotic-cycle.lock timeout 60s env PYTHONPATH=. OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python chemin/check.py`. Aucun label chargé pour l’analyse, aucun score ou réglage déduit, aucune réserve ouverte.
