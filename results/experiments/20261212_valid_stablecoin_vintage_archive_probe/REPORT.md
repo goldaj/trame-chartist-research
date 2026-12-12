@@ -1,0 +1,5 @@
+# Les CSV Coin Metrics ne donnent pas de millésime d'époque dans ces deux fenêtres
+
+[Protocole](PROTOCOL.md) · [Code](check.py) · `python check.py`. Le [dépôt public Coin Metrics](https://github.com/coinmetrics/data) décrit des CSV actualisés chaque jour. L'API a répondu avec quatre tableaux vides sur les métadonnées de commits : deux fichiers (`csv/usdc.csv`, `csv/usdt.csv`) × deux fenêtres strictement bornées (9–18 mars 2020 et 13–21 décembre 2021). SHA-256 commun du corps vide JSON : `4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945`.
+
+Ce contrôle n'établit ni la date de démarrage d'un service public ni l'absence de vintages sous d'autres chemins. Il empêche seulement de convertir les points rétrospectifs à 00 h UTC de [la série WORLD](../20261212_world_stablecoin_supply_source/REPORT.md) en preuve de disponibilité. Ne pas entraîner sur un faux millésime. Une piste séparée est la reconstruction depuis les événements de la chaîne avec délai de confirmation explicite, périmètre du contrat et réseaux non confondus. Aucun fichier de cours ni série stablecoin lu via ce chemin, aucun fit.
