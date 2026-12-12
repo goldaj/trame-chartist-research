@@ -1,0 +1,7 @@
+# GRAM — Milieu et largeur ne retiennent pas le côté qui a bougé
+
+Sur **225 paires** d’intervalles : 9 symboles possibles pour les signes des deux côtés, 9 pour les signes milieu/largeur, **17** états conjoints réalisés. Pour 156 paires (69,33 %), le symbole donné par le milieu et la largeur ne suffit pas à retrouver les deux signes des côtés. Réciproquement, 130 (57,78 %) ne sont pas décodables de l’autre façon. Ces proportions ne sont pas des taux de marché.
+
+Exemple : [0,1] → [0,2] et [0,1] → [1,3]. Dans les deux cas, le milieu monte et la largeur augmente, mais un seul côté bouge dans le premier, les deux dans le second. On peut les concaténer chacun avec une citation stable et obtenir exactement la même suite de symboles milieu/largeur. Dans la grille, chaque symbole où milieu et largeur bougent tous deux correspond à trois suites possibles de signes des côtés. À l’inverse, conserver les deux amplitudes réelles est simplement un changement de base inversible : `db=dm−dw/2`, `da=dm+dw/2`. C’est la discrétisation qui change ce qui reste observable.
+
+Invariance d’échelle et de translation et antisymétrie temporelle passées pour toutes les paires. Candidat pour le futur test : représentation à deux côtés vs milieu/largeur avec mêmes observations, mêmes tokens et densité contrôlée, vs deltas réels. Ni taille ni ordre exécuté observé dans cette fixture. [Protocole](PROTOCOL.md). Rejouer : `node check.js`, aucun score BTC.
