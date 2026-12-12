@@ -1,0 +1,7 @@
+# Monde : quatre faux jours de diffusion repo sans calendrier SIFMA
+
+Les 62 dates effectives communes SOFR/BGCR/TGCR correspondent exactement aux jours de semaine ouverts du [calendrier SIFMA 2021 d'époque](https://www.sifma.org/wp-content/uploads/2020/12/SIFMA-2021-Outlook-FINAL.pdf#page=66). Les trois séances écourtées sont présentes ; les quatre fermetures entières correspondent aux quatre absences, pas à des trous à interpoler. Étude liée au [pilote de dispersion](../20261212_world_sofr_tail_clock/REPORT.md).
+
+Avec la garde au premier minuit UTC après la fenêtre de révision annoncée, 60 éditions sont admissibles avant 2022 et 2 exclues (30/31 décembre). La date effective avance la garde de 2 jours pour 45 éditions, 3 pour 2, 4 pour 11 et 5 pour 2. Le prochain simple jour de semaine ouvre quatre jointures trop tôt pour les observations du 8 octobre, du 10/24 novembre et du 23 décembre ; au passage Noël, 72 h avant le vrai jour de séance. L'heure de révision de référence [NY Fed](https://www.newyorkfed.org/markets/reference-rates/additional-information-about-reference-rates), 14 h 30 New York, devient 18 h 30 UTC dans 24 cas et 19 h 30 UTC dans 36. Notre garde applique cette règle actuelle prudemment ; ce n'est pas une archive des réponses originales aux heures d'annonce.
+
+Aucun modèle ni score. Rejeu `python check.py DOSSIER_JSON` avec [validateur source précédent](../20261212_world_sofr_tail_clock/check.py) renommé `sofr_input.py`.
