@@ -1,0 +1,3 @@
+# Chercher un millésime historique de l'offre USDC/USDT
+
+Le dépôt public Coin Metrics data annonce des CSV mis à jour quotidiennement. Interroger uniquement les métadonnées des commits de la branche par défaut, filtrées par chemin `csv/usdc.csv` ou `csv/usdt.csv`, et bornes de mars 2020 et décembre 2021 avant le 22, quatre requêtes au maximum, 100 kB chacune. Vérifier dates effectivement retournées avant lecture de fichier. Si aucun commit n'existe dans la fenêtre, pas de qualification as-of par ce moyen ; ne pas confondre absence de résultat via une branche et absence de l'archive à l'époque. Ne lire aucune donnée réservée ni entraîner un modèle.
