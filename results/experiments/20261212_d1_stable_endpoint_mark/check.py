@@ -1,0 +1,33 @@
+from pathlib import Path
+from hashlib import sha256
+import numpy as np
+from order_helper import ba,ci,END,H
+from twin_input import read,daily,cohort
+def run():
+    ht,h=read('H1',Path('input'),H);z=ht<END;ht,h=ht[z],h[z]
+    assert sha256(ht.astype('<i8').tobytes()+h.astype('<f8').tobytes()).hexdigest()=='bb273834004f506bf31118474e2c64ed73900c22b7b6d1f8ac4737fecd27d1f3'
+    t,p=daily(ht-H,h[:,3]);i=cohort(t);i=i[t[i+1]>=np.datetime64('2017','s').astype(int)]
+    d=t[i+1];o=t[i];y=p[i+1,-1]>p[i,-1]
+    path=Path('daily39/private_predictions.npz')
+    assert sha256(path.read_bytes()).hexdigest()=='2d4af7ac7a48a61535d20cfbdf9a91afc4b4d0ead9b939890443b84b005db383'
+    assert len(d)==1826 and (d<END).all()
+    with np.load(path) as a:
+        np.testing.assert_array_equal(a['t'],d);np.testing.assert_array_equal(a['y'],y)
+        full=a['additive']>a['prior'];short=a['hours3']>a['prior']
+    pos=i[:,None]+np.arange(-20,1)
+    assert (pos>=0).all() and (t[pos]<=o[:,None]).all()
+    np.testing.assert_array_equal(np.diff(t[pos]),np.full((len(i),20),86400))
+    past=1e4*np.diff(np.log(p[pos,-1]),axis=1)
+    later=1e4*(np.log(p[i+1,-1])-np.log(p[i,-1]))
+    amp=np.digitize(abs(later)/np.maximum(.25,np.median(abs(past),axis=1)),[.5,1.],right=True)
+    ref=np.median(p[i,-3:],axis=1)
+    stamp=p[i+1][:,[5,11,17,23]]
+    moves=np.sign(stamp-ref[:,None]);known=np.isfinite(moves).all(1)&(moves!=0).all(1)
+    flip=known&(moves[:,-1]!=(2*y.astype(int)-1));kind=np.where(known,flip.astype(int),2)
+    assert int(sum(flip))==96
+    target=np.median(p[i+1,-3:],axis=1)
+    for name,l in [('exact',y),('depart',p[i+1,-1]>ref),('arrivee',target>p[i,-1]),('both',target>ref)]:
+        delta=(full==l).astype(int)-(short==l)
+        for tag,k in [('all',np.ones(len(y),bool)),('large-stable',(amp==2)&(kind==0))]:
+            print(name,tag,'n',k.sum(),'label changes',sum(k&(l!=y)),'contribution',ba(y,delta*k),'IC',ci(y,delta*k,d))
+if __name__=='__main__':run()
