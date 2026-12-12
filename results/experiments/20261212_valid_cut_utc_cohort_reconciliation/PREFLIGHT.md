@@ -1,0 +1,2 @@
+# Attribution du trou de calendrier
+Après le diff timestamp, utiliser dans le seul voisinage du trou les champs date et indicateur volume positif du corpus horaire source. Reproduire les deux prédicats DR8, continuité et chauffe de 20 transitions positives, sans convertir aucun prix ou rendement ni lire un label. Publier compte des heures réellement absentes ou à volume nul séparé de la période de chauffe. Ne spéculer ni sur incident de plateforme ni sur une cotation future. Pas de modification des scores historiques.
