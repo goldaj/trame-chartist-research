@@ -1,0 +1,5 @@
+# Transfert d'horloge — prêt de titres NY Fed
+
+Le [pilote WORLD](../20261212_world_nyfed_auction_clock/REPORT.md) a qualifié huit dates d'été. Tester deux nouvelles semaines 2021 avant/après la fin de l'heure d'été américaine, du 1 au 5 et du 8 au 12 novembre. Deux requêtes bornées à la [Markets API officielle](https://markets.newyorkfed.org/static/docs/markets-api.html). Même filtre ordinaire 12 h / 12 h 15 ET et lastUpdated le jour même entre 12 h 15 et 14 h ET. Séparer dates absentes, horaires atypiques, et taux disponibles mais non éligibles. 
+
+Pour chaque date éligible, comparer grille d'origine UTC de huit heures issue de 14 h ET, grille à garde 15 h ET, et grille erronée 18 h UTC fixe. Compter origines activées trop tôt par la grille fixe et taux de recouvrement, sans cible BTC et sans modification rétroactive des protocoles. Une heure conventionnelle plus prudente n'est pas la preuve de première réception. Publier empreintes et agrégats, jamais les lignes individuelles par titre. Réserve fermée.
