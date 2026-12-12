@@ -1,0 +1,5 @@
+# D1 : transférer les comparateurs H4/D1 sans changer leur définition
+
+Les sept [comparateurs H+1](../20261212_h1_classic_indicator_panel/REPORT.md) sont repris à la vraie clôture UTC, sans adaptation de paramètres à J+1. Rejouer H4 seulement, D1 seulement, panneau ratio joint, signes seuls et panneau retardé d'un bloc de chaque échelle. EMA/SMA/RSI/Momentum/stochastique sont des comparateurs publics indépendants du bot. Pas d'ordres ni résultats de stratégie, pas de réutilisation d'entrées après l'origine.
+
+TRAIN : jours complets et cible strictement avant 2017 ; MONITOR **1 826** cibles TWIN Bitstamp jusqu’à fin 2021 avant réserve. Même filtre de disponibilité pour tous les bras ; absence de comparaison laisse TWIN inchangé. Standardisation TRAIN et modèle logistique C=.10, écart centré/tronqué ±1 puis poids .25, même seuil et gain apparié. Vérifier cibles et 24 bougies H1 strictes de chaque journée, causalité de tous les champs, précision équilibrée et Brier, corrections et dégradations, IC mensuel 95 % par 2 000 tirages et graine 20261212. Aucun changement du candidat multi-actifs gelé, ni ouverture de la réserve. CPU unique <60s.
