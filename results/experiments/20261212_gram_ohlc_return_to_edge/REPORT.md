@@ -1,0 +1,5 @@
+# GRAM — Un corps nul peut cacher deux mouvements opposés dans leur ordre
+
+[Protocole](PROTOCOL.md) bac084e. `python check.py`, **1 089 trajets synthétiques** sur trois niveaux, 20 configurations OHLC. Si la minute ouvre et ferme au bas, elle a nécessairement fait bas→haut→bas. Si elle ouvre et ferme au haut, haut→bas→haut. Dans les deux cas, corps nul, même amplitude et même masque premier/dernier connus. Le trajet complet et le nombre d'allers-retours restent inconnus. Le test vérifie l'invariance d'échelle et rejette un OHLC impossible.
+
+Le mot peut améliorer la lisibilité pour un décodeur, mais **n'ajoute pas d'information aux coordonnées O/C dans la fourchette**. C'est pour cela que le prochain pilote H1 doit battre les deux témoins : corps + masques (pour l'intérêt du motif), et positions des deux extrémités (pour l'intérêt de la représentation). Les cinq mois M1 sont déjà [vérifiés](../20261212_valid_ohlc_extreme_order_coverage/REPORT.md). Pas encore de score prédictif ; réserve fermée.
