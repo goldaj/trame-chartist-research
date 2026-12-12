@@ -1,0 +1,7 @@
+# VALID · Édition CFTC du 29 juin retrouvée et vérifiée
+
+Le [sommaire officiel du 29 juin 2021](https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalViewable/cot062921) renvoie au document TFF « futures seuls » et aux deux formats Legacy CME. En suivant les liens du sommaire officiel, les deux originaux jusque-là indisponibles ont été lus : [TFF](https://www.cftc.gov/files/dea/cotarchives/2021/futures/financial_lf062921.htm) et [Legacy court](https://www.cftc.gov/files/dea/cotarchives/2021/futures/deacmesf062921.htm). Les deux pieds de page portent le **2 juillet**. Avec garde après la seule date attestée, la règle de calcul peut simuler ce tick le **3 juillet à 00 UTC** ; ni le 29 juin d'observation ni une heure de réception exacte ne sont retenues.
+
+La lecture d'époque reproduit exactement **6 788 contrats standard et 15 481 microcontrats**, les deux niveaux rétrocalculés à partir du rapport suivant. Les valeurs étaient donc observables au plus tard à la date d'activation conservatrice, au lieu de devoir laisser le bloc inconnu jusque-là. Le [constat précédent](../20261212_d1_cftc_format_clock_mismatch/REPORT.md) sur l'inversion liée au mélange de formats reste valable, mais le bloc du 29 juin est désormais qualifié pour ces deux valeurs. Legacy et TFF restent distincts pour les catégories de traders.
+
+Vérification publique sans fit, sans réserve, sans données payantes, ni ordre. Le bon chemin de collecte est le sommaire historique officiel et les liens qu'il publie, avec contrôle du contenu et de la datation par édition.
