@@ -1,0 +1,5 @@
+# J+1 — essai du fragment ouvert mis en quarantaine : sortie non attribuable
+
+L’expérience préparée par le protocole `b5a4b5f` (témoin fixe précisé avant exécution à `b9616ae`, code `76c7728`) n’a **aucun score recevable**. Deux relectures ont renvoyé exactement les BA, Brier et les comptes de corrections de l’ancien essai de mémoire des impulsions [pile/file](../20261212_d1_survivor_queue_stack/REPORT.md), jusqu’aux valeurs flottantes des intervalles. La répétition du résultat ne prouve donc pas son attribution à ce code.
+
+Le contrôle indépendant des dimensions a ensuite **échoué** : 6/9/9/9 champs matérialisés alors que le code de ce protocole doit produire 10/12/12/12. On conserve ce diagnostic sans poster les scores douteux comme résultats. Cause de la divergence non établie ; aucun changement de protocole fondé sur la mesure. À reprendre sur un calcul neuf avec empreintes des lignes d’entrée dérivées des fixtures et assertion des dimensions avant fit. La garde de minuit UTC est passée ; cela ne valide pas le calcul du décodeur. Aucune réserve ni prédiction individuelle publiée.
