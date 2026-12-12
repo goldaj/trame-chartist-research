@@ -1,0 +1,3 @@
+# H+1 · Rareté de titres Treasury dans les enchères de prêt NY Fed
+
+Tester les résultats publics, par opération et par titre si disponibles, pour les 16 juillet 2020, 1er juin et 1er octobre 2021 avant réserve. Exclure les prolongations à taux administré lorsque le type est identifiable ; vérifier si montant alloué, montant soumis, taux moyen pondéré et heure d'opération sont exposés. Le taux de prêt d'un titre n'est ni SOFR ni un rendement de son obligation. La première réception historique n'est pas prouvée par la seule heure de clôture ; une activation à H+1 ne sera envisagée qu'avec un délai conservateur et une règle documentée. Ne pas redistribuer les résultats bruts. Aucun fit, prix BTC, achat ou ordre dans cette qualification.
