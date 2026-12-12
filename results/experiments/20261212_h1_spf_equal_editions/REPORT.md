@@ -1,0 +1,7 @@
+# H+1 — donner le même poids à chaque édition SPF n’améliore pas la direction
+
+Sur **43 177 heures** appariées, CUT **55,698 %**, SPF à poids horaire **55,612 %**, SPF à poids égal d’édition **55,542 %**. À poids égal d’édition, marché seul **55,651 %** et SPF de l’édition précédente **55,565 %**. Le candidat à poids égal perd **0,156 point** face à CUT (IC95 hebdomadaire apparié [−0,292 ; −0,016] pt), **0,070** face à son propre équivalent horaire (IC [−0,154 ; +0,016]) et **0,109** face au marché seul pondéré fourni comme témoin (IC [−0,199 ; −0,012]). Intervalles descriptifs non corrigés.
+
+Les **14 275 heures TRAIN** proviennent de sept éditions dont six entre 2 183 et 2 257 heures et une de 1 098 heures ; la pondération accroît surtout le poids de cette dernière. Elle n’augmente pas la diversité des observations macro. **416 erreurs corrigées et 474 ajoutées** face à CUT ; Brier légèrement pire. Avec repli CUT : **55,561 % contre 55,714 %** sur 43 800 heures. Aucun gain pour cette correction de pondération ; cela ne tranche pas pour une source d’enquête indépendante plus fréquente.
+
+Protocole avant score `5437bc9`, code `9bfd932`. Mutation du futur, même cible, vérification du poids total TRAIN par édition, double relecture exacte. [Agrégats](metrics.json) · [Programme](check.py). Réserve fermée.
