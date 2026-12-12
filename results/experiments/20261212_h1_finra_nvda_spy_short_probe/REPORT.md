@@ -1,0 +1,7 @@
+# Flux actions NVDA et SPY : horaire FINRA documenté, archives non récupérées
+
+[Protocole](PROTOCOL.md) · [Code](check.py). Le [catalogue FINRA](https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files) annonce les consolidés NMS à partir du 1er août 2018, publiés au plus tard à **18 h heure de New York** les jours concernés, avec corrections possibles identifiées séparément. Cela correspond à **22 h UTC l’été** et **23 h UTC l’hiver**, pas à la fermeture de 16 h. C’est une limite de publication, pas l’heure mesurée sur chaque fichier.
+
+Le [guide des champs](https://www.finra.org/sites/default/files/2020-12/short-sale-volume-user-guide.pdf#page=2) indique que `ShortVolume` comprend déjà `ShortExemptVolume`. Ajouter les deux gonflerait le ratio ; ces volumes rapportés ne mesurent ni les positions à découvert ni tout le marché. NVDA et SPY seraient des proxys pour deux blocs actions du projet, pas les contrats Hyperliquid natifs.
+
+Quatre fichiers antérieurs à 2022 sondés : **trois erreurs de transport et un HTTP 403 (16 décembre)**. Aucun fichier qualifié ni ratio mesuré. Les résultats d'absence ne sont pas des volumes nuls. Ne pas répéter l'accès refusé ni supposer que le nom de fichier prouve un millésime ; reprendre uniquement si un export officiel daté et accessible est disponible. Les contrôles de fuseau et de schéma ont passé la fixture. `OMP_NUM_THREADS=1 python check.py`. Aucun prix, ligne brute ou score publié, aucune réserve ouverte.
