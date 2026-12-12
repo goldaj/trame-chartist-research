@@ -1,0 +1,3 @@
+# VALID — Le meilleur Brier Arca vient-il de décisions différentes ?
+
+Rejouer les probabilités gelées du [pilote J+1 Arca](../20261212_d1_paxg_arca_duration_split/REPORT.md), sans modèle nouveau. Sur la cohorte appariée, décomposer le différentiel de Brier face à TWIN entre décisions stables et changées (seuil historique). Rapporter contribution par jour de cohorte et moyenne conditionnelle, et intervalle mensuel apparié descriptif pour le total face à TWIN et au retard. Même multiplicité et mêmes dates par contraste, pas de réapprentissage ni d'optimisation du seuil. Si le Brier n'est pas solidement meilleur ou si son amélioration vient d'origines sans nouvelle décision, ne pas promouvoir comme gain directionnel. Réserve fermée.
