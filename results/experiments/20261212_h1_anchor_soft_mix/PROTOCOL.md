@@ -1,0 +1,3 @@
+# H1 — Mélange continu des deux lectures de clôture
+
+Contrôle du sélecteur discret. Garder mêmes 43 800 origines, coupures, prévisions historiques et cible BTC/USD. Aucun entraînement : tester le mélange des marges centrées CUT et CENSOR à poids du censuré 1/4, 1/2 (primaire), 3/4. Positif strict => hausse. En comparaison, témoin mix 1/2 après remplacer chaque marge par son signe, égalités repli CUT : il doit rendre CUT partout si aucune marge n’est nulle. Ce choix distingue un mélange de confiance d’un vote simple ; les scores Ridge restent des marges, pas des probabilités validées ensemble. Mesurer BA, corrections/dégradations par classe, résultat par année, IC mensuel 2 000 graine 20261212, descriptive. Aucun choix de poids sur MONITOR, aucune consultation 2022–26.
