@@ -1,0 +1,3 @@
+# H+1 — Transfert du signe à deux transitions
+
+Rejouer les six bras [J+1](../20261212_d1_treasury_telescope_direction/PROTOCOL.md) à H+1 sans sélectionner le témoin au meilleur score J+1. Identiques : dates macro 2015–16/2017 et 2021, signal primaire ±2 pb, ordre/seuils témoins, délai supplémentaire 24 h, âge, disponibilité, repli et masque de rupture. Utiliser CUT, cible H+1, joindre uniquement à la vraie origine (cible moins une heure). Même règle de décision face au primaire et aux témoins. Rapporter en heures et en éditions distinctes, IC mensuel descriptif. H+1/J+1 ne forment pas deux validations indépendantes. Pas de réserve 2022–26.
