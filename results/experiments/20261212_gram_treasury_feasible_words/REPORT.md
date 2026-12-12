@@ -1,0 +1,7 @@
+# GRAM — Une contrainte de 13 mots suffit dans la fixture des taux
+
+[Protocole](PROTOCOL.md) b8a2015. `python check.py`, Python standard, sans marché. Les 81 cellules synthétiques totalisent 233 mots réalisables (somme des cardinalités, pas 233 mots distincts). Le rectangle est coupé par N=0, R=0 et N=R. Les frontières du rectangle ont des coordonnées entières en pb : dans chaque carré unité, la diagonale éventuelle sépare deux triangles et la grille au quart de pb contient un point témoin dans chaque face, arête et sommet. L'exécution au douzième donne les mêmes mots dans les 81 cellules.
+
+- Le produit des trois marges ajoute **94 mots impossibles**, dans **21/81** cellules. On peut produire, par exemple, nominal positif, réel négatif et compensation négative ; l'égalité nominal = réel + compensation l'interdit.
+- Après simple intersection avec les **13 mots de signes globalement compatibles** avec cette égalité, **aucun** mot fantôme ne reste sur la grille. Le masque factorisé suffit donc à ce témoin, sans un parseur géométrique supplémentaire pour la fixture.
+- La réception séparée ne produit pas de token prématuré, ne fusionne pas deux éditions différentes, et modifier le futur ne change pas le token déjà émis. Même durée, mêmes entrées. L'arrondi borné est une hypothèse ; l'erreur de méthode Treasury peut la dépasser. Aucun backtest, pas de décompte de nouvelle grammaire canonique, réserve fermée.
