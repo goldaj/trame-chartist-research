@@ -1,0 +1,7 @@
+# Kraken Spot : accès sélectif à la grosse archive non vérifié
+
+[Protocole](PROTOCOL.md) · [Code](check.py). Le [guide Kraken](https://support.kraken.com/articles/360047543791-downloadable-historical-market-data-time-and-sales-) décrit un CSV par paire avec côté, type et identifiant, mais l'archive complète s'étend jusqu'à septembre 2026 ; le [manifeste](https://assets.kraken.com/marketing/institutions/Trades_Full_PARTS_SHA256SUMS.txt) recense 14 parties. Lire le manifeste ne valide aucune somme du contenu.
+
+Une requête publique `Range: bytes=-98` sur la partie finale a reçu **HTTP 403 Forbidden** dans cet environnement. Arrêt sans autre requête vers l'archive, sans télécharger le ZIP, son dernier membre ou le corps de la réponse. Impossible de vérifier la fin ZIP64, la taille du membre BTC/USD ou la lecture d'un préfixe pré-2022. Ce refus ne prouve ni que le serveur ignore Range, ni que l'archive annoncée n'existe pas. Même une extraction réussie ne fournirait pas l'heure historique de réception, absente du schéma présenté.
+
+Ne pas demander une carte ni télécharger l'archive massive mélangeant la réserve. Conserver les fenêtres [REST bornées](../20261212_h1_kraken_spot_cursor_guard/REPORT.md) et les [captures déjà qualifiées](../20261212_h1_kraken_rest_ws_match/REPORT.md), chercher un export indépendant borné avant 2022 ou un plan de capture prospective en dehors de la réserve. Aucun score ni accès à la réserve.
