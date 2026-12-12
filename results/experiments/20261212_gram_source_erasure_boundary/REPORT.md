@@ -1,0 +1,7 @@
+# Couper seulement quand le motif survit au retrait d’une source
+
+[Protocole](PROTOCOL.md) · [Code](check.js) · `node check.js`. Deux fragments ont exactement les mêmes vecteurs, les mêmes nombres de lignes par source et le même rang total. Dans le premier, n’importe laquelle des trois sources peut disparaître et il reste deux directions indépendantes. Dans le second, supprimer S0 laisse deux copies de la même direction ; le fragment ne ferme pas. Une variation de quantité ou la duplication d’un flux ne suffit donc pas à valider le motif.
+
+Test exhaustif : **59 049** flux synthétiques de cinq observations, **354 294** contrôles de préfixe. **34 380** flux ferment au moins une fois avec la résistance à la perte d’une source, contre **58 320** pour le simple rang deux ; ce dernier peut fermer plusieurs fois dans un flux. Pour le parseur robuste, les fermetures demandent 3 ticks dans 2 916 cas, 4 dans 16 524 et 5 dans 14 940. Changement de base, expiration, réinitialisation et non-réutilisation validés.
+
+Intérêt pour le token monde : éviter qu’un seul fournisseur ou bloc animé en permanence décide que le contexte est assez diversifié pour couper. Le test ne prouve pas l’indépendance statistique des sources ; elles doivent être qualifiées avant d’être regroupées. Hypothèse à comparer à des témoins de contenu identique (simple rang, comptage des sources et durée appariée). Pas de résultat de marché ni de direction BTC.
