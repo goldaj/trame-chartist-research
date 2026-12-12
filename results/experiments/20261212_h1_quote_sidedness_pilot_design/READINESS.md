@@ -1,0 +1,5 @@
+# H1 — Précontrôles passés, données encore à qualifier
+
+Les deux chemins de la fixture donnent exactement les mêmes quatre champs du témoin milieu/largeur, mais distinguent un mouvement de la vente seule d’un mouvement des deux côtés. Le code rejette rupture de grille, fenêtre incomplète, prix croisé et cotation qui arrive exactement à la coupure stricte. Modifier les prix à la coupure ou après n’altère rien. Le lecteur de la future étude doit fournir `mark` (date couverte par la cotation) et `available` (origine de disponibilité découlant des métadonnées, pas une date inventée), dans le bon ordre et sur le même instrument. `node check.js` vérifie uniquement les contrats déterministes et le calcul des deux alphabets.
+
+**Aucun fit.** [Archive en cours de copie](../20261212_world_best_bids_cached_ranges/REPRISE_02.md), empreinte globale et horloge non qualifiées, donc le [protocole](PROTOCOL.md) n’est pas encore admissible. Maintenir le benchmark CUT et ne pas répéter les tests utilisant des bougies comme substitut de cotation.
