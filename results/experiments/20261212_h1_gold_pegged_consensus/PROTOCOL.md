@@ -1,0 +1,3 @@
+# H+1 — Un vote à deux voix sait-il sélectionner les corrections ?
+
+Rejouer les trois mêmes familles que [l'audit D1](../20261212_valid_d1_gold_pegged_union/REPORT.md), uniquement les pilotes H1 or/compensation, fixing stablecoin, PAXG cadencé. Vérifier dates, labels, seuils et sorties CUT identiques. Règle primaire sans fit : garder CUT sauf si au moins deux des trois bras principaux s'accordent pour l'inverser ; exiger support des trois, sinon repli. Témoins : même vote des trois branches retardées et même règle à unanimité, CUT. Calculer nombre de bascules et corrections/dégâts, score (hebdomadaire apparié descriptif), masse oracle seulement en contrôle de faisabilité. Aucun choix de règle après lecture, aucune réserve ni nouveau score confirmatoire.
