@@ -1,0 +1,3 @@
+# WORLD — FRED H.15 est-il un témoin indépendant du nominal Treasury ?
+
+Comparer uniquement sur 2017 nominal 10 ans Treasury déjà [empreinté](../20261212_world_treasury_ten_year_compensation/REPORT.md) et [DGS10 de la Fed](https://fred.stlouisfed.org/series/DGS10) (CSV restreint 2015–2021). Dates exactes ; distinguer éditions manquantes et valeurs différentes après conversion exacte en pb. Seuil d'alias sur 2017 : support et niveaux tous identiques. Une égalité autorise une colonne candidate de repli, pas une preuve d'égalité hors 2017 ou d'horloge de première diffusion. Pour 2015, 2016, 2021, compter couverture admissible face au TIPS XML, sans remplacer silencieusement le Treasury ni produire de signal. Aucune valeur ni analyse de la réserve 2022–26.
