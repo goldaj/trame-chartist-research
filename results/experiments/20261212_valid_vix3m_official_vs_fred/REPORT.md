@@ -1,0 +1,7 @@
+# Les 2 078 clôtures VIX3M de Cboe et de FRED sont identiques
+
+[Protocole](PROTOCOL.md) · [Code](check.py) · [Comparatif 9 jours / 3 mois](../20261212_world_vix_term_launch_gate/REPORT.md). La [série du producteur Cboe](https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv) et [FRED VXVCLS](https://fred.stlouisfed.org/series/VXVCLS) donnent les mêmes **2 078 dates et 2 078 valeurs** dans la fenêtre du 2 octobre 2013 au 31 décembre 2021. Écart maximal nul. Empreinte du préfixe Cboe `d82ebd46cfb6281f56824dc72cdf3ed252db4eaa520798f356c895c720c1c293` ; FRED `87bd9bcbf391c2b824a1d32e79e6f7112ed0ee291313a4e8f55078b11ce7d784`.
+
+Ces séries sont **une seule information**, pas deux confirmations indépendantes. Pour un pilote, prendre les deux horizons directement chez Cboe plutôt que présumer l'heure de propagation FRED ; garde conservatrice à minuit UTC avec autre bras une séance plus tard. Le fichier quotidien ne prouve ni l'heure exacte de disponibilité, ni l'absence de révisions avant sa version actuelle. La note de diffusion VIX standard ne prouve pas l'horloge exacte de VIX3M. Données du fournisseur non republiées ; aucune valeur post-2021 ni cible ouverte. 
+
+Rejeu : `python results/experiments/20261212_valid_vix3m_official_vs_fred/check.py`.
