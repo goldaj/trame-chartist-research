@@ -1,0 +1,5 @@
+# J+1 : récupérer les quatre derniers trous ne peut pas suffire
+
+[Protocole](PROTOCOL.md) · [Code](check.py) · [Agrégats](METRICS.json). Après le [rejeu ETH](../20261212_valid_erasure_eth_july_recovery/REPORT.md), le candidat gelé est à **57,039 %** sur 183 jours, dont quatre avec repli faute de bloc. Deux replis sont déjà corrects. En rendant les deux autres parfaits après coup (une hausse, une non-hausse), on arrive au maximum à **58,134 %**, encore **1,866 point** sous 60 %. Même la borne grossière qui suppose quatre corrections de la classe la plus rare plafonne à **59,312 %**.
+
+Ce n’est ni une prévision ni une limite sur un autre modèle : c’est la limite si **seules ces quatre directions peuvent changer**. Restaurer les trous reste utile à l’intégrité des sources, pas comme piste unique pour atteindre le seuil. Aucun réglage, prix, prévision par cas, poids, opération ni accès à la réserve. Rejeu avec le script ETH sous `july_input.py` et ses quatre mêmes arguments ; agrégats Binance Vision CC BY-NC-SA 4.0, [conditions](https://github.com/binance/binance-public-data/blob/master/TERMS_AND_CONDITIONS.md).
