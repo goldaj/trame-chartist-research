@@ -1,0 +1,7 @@
+# WORLD · Le bulletin DTS de mars 2020 confirme le décalage
+
+[Protocole](PROTOCOL.md) · [Code](check.py) · [Agrégats](METRICS.json). Le [PDF du 17 mars 2020](https://fiscaldata.treasury.gov/static-data/published-reports/dts/DailyTreasuryStatement_20200317.pdf) porte cette date, mais sa note fixe la disponibilité au jour ouvré suivant, au plus tard à 16 h sur l’horloge du producteur (20 h UTC le 18 mars si l’heure est l’heure de Washington ; la note ne précise pas le fuseau). La [fiche de la série](https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/operating-cash-balance/) nomme pourtant le champ « date de publication ». Sur neuf lignes et trois séances, le couple ouverture/clôture du compte principal identifie uniquement le 17 mars, **pas** le 18. Deux transitions clôture–ouverture sur deux concordent.
+
+Cela étend le contrôle de 2021 à un point de 2020, sans établir l’heure effective de première diffusion, ni qualifier toute l’API comme source de premières éditions. Deux PDF voisins n’ont pas répondu dans la fenêtre impartie. Aucun score, aucune ouverture de la réserve.
+
+Pour rejouer : lire Table I du PDF (l’édition imprime **clôture puis ouverture**), passer les montants entiers dans l’ordre inverse à `python check.py OUVERTURE CLÔTURE`. Un premier passage avec ces arguments inversés n’a trouvé aucune correspondance ; la correction du sens des colonnes restitue l’unique correspondance, avec réponse API identique selon son empreinte. SHA-256 du PDF : `a0215f88624df7feb29ccbfc25d100e750ecfc1a2fe69c87dddb0fb27fe594f1`.
