@@ -1,0 +1,7 @@
+# Registre SCE : deux maturités, deux horloges de niveau
+
+[Protocole](PROTOCOL.md) · [Registre CSV](register.csv) · [Code](build.js), `node build.js > register.csv`. **59 mois d’enquête consécutifs**, janvier 2017 à novembre 2021, de l’édition du 13 février 2017 à celle du 13 décembre 2021. Une URL publique d’origine par ligne. Le champ 1 an reprend à l'identique les niveaux du [pilote D1](../20261212_d1_sce_nominal_real_pair/REPORT.md). Les niveaux à 3 ans en 2020 ont été complétés à partir des mêmes communiqués (par exemple [juillet 2020](https://www.newyorkfed.org/newsevents/news/research/2020/20200810)). Aucun téléchargement de série moderne.
+
+Le 1 an forme **36 blocs** au niveau publié, le 3 ans **41** ; ne pas assimiler 59 éditions à 59 changements indépendants. Les trois dates disponibles par ligne sont la convention `available_utc` et les débuts de niveau à chacune des deux maturités, calculés uniquement sur le préfixe. L’heure de réception n’est pas observée : la convention est le lendemain minuit New York, soit 04:00 ou 05:00 UTC selon la saison. Fixtures pour les deux saisons ; ordre UTC strict et mois sans trous vérifiés.
+
+Appliquer une jointure à l’origine du pronostic, jamais au mois de l’enquête. Geler aussi séparément l’âge des rendements de marché, ne pas utiliser une fin future de plateau et ne pas prolonger cette table au-delà de son dernier communiqué qualifié. Les niveaux sont arrondis : les variations exactes parfois signalées restent dans les sources, pas déduites du registre. Pas de nouveau score BTC ni ouverture de réserve.
