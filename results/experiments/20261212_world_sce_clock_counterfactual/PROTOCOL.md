@@ -1,0 +1,3 @@
+# WORLD : danger des jointures naïves du SCE
+
+Sur le [registre gelé](../20261212_world_sce_release_registry/register.csv), comparer le dernier communiqué connu selon la garde retenue (lendemain minuit New York), le mois mesuré ramené au premier minuit UTC du mois suivant, et le minuit UTC du jour du communiqué. Même plage horaire, arrondie au premier minuit UTC après première disponibilité jusqu'au dernier communiqué qualifié exclu, examiner aussi les seuls minuits UTC. Compter proportion des identités d'édition différentes et des valeurs 1 an, 3 ans ou écart 1–3 ans différentes. Pas de prix ni de cibles. C’est une comparaison à la convention prudente, pas une mesure de la minute réelle ni de la performance.
