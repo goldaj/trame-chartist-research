@@ -1,0 +1,3 @@
+# Registre reproductible de la date utilisable et des deux âges SCE
+
+Verrouiller les 59 communiqués déjà qualifiés 2017–21. Reprendre par ligne mois enquêté, date du communiqué, URL et médianes à 1 an et 3 ans ; rattraper le champ à 3 ans du petit lot 2020 depuis ses mêmes originaux. Distinguer heure certifiée (non disponible) et convention : lendemain minuit à New York. Calculer séparément les débuts de blocs de niveau par horizon, sans écrire une borne de fin future dans le token. Tester continuité des mois et ordre strict des publications, changement d'heure, 59 niveaux annuels identiques à ceux du D1 publié. N'utiliser que la dernière ligne accessible à t ; ne pas extrapoler au-delà du dernier communiqué sans nouvel audit. Pas de score ni de réserve.
