@@ -1,0 +1,5 @@
+# WORLD : le contrat VX mars est retrouvé, la paire n’a pas pu être rejouée
+
+[Protocole](PROTOCOL.md) · [Code](check.py) · [Empreintes et états](METRICS.json). La relance bornée a obtenu le [fichier officiel VX mars](https://cdn.cboe.com/data/us/futures/market_statistics/historical_data/VX/VX_2021-03-17.csv) et validé son identité H (Mar 2021), avec trois règlements ordinaires dans la fenêtre. La relecture de février a renvoyé une erreur réseau ; le code a arrêté avant avril, conformément au protocole. Pris ensemble, les deux essais ont vérifié l’existence et l’identité des trois contrats, mais pas leurs règlements lors d’une même exécution.
+
+**Aucune comparaison n’a eu lieu** : les zéros de `METRICS.json` signifient absence d’observation comparée, pas absence de différence. Les CSV d’aujourd’hui n’attestent pas l’heure historique de réception. Ne pas relancer le même lot en boucle ni remplacer le contrat de février par son règlement d’expiration ; réutiliser seulement les trois fichiers d’empreintes connues s’ils deviennent disponibles dans un cache admissible. Aucun prix, prévision, accès à la réserve ni paiement.
