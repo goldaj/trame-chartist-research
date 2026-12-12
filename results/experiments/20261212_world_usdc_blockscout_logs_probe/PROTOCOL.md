@@ -1,0 +1,3 @@
+# Archive publique Blockscout pour les transferts USDC depuis/vers zéro
+
+Source distincte de LlamaNodes : API historique publique Blockscout, mêmes deux fenêtres de 256 blocs (10 000 000 et 13 000 000), deux filtres par fenêtre. Jusqu'à quatre requêtes GET bornées à 100 kB, une à la fois, sans clé, jeton, compte ni retenter un refus. Vérifier adresses du contrat, filtre topics, hauteur, date, identité de log et résultat vide explicite vs erreur. Publier couverture et nombre seulement, pas les transactions/adresses des porteurs. Aucun caractère de proximité de marché inféré et pas de fit. Insérer une garde de confirmation seulement si une source future permet de reconstruire les en-têtes, pas dans cet essai. Aucun BTC ni réserve.
