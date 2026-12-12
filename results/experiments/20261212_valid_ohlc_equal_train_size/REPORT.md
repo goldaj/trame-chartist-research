@@ -1,0 +1,7 @@
+# VALID — à taille de TRAIN égale, retirer 2017 n’aide pas clairement
+
+Sur les mêmes **2 146 heures**, CUT fait **55,769 %**. WORDS fait **54,730 %** avec le TRAIN complet, **55,355 %** sans 2017 et **55,461 %** sur un mélange de même taille qui conserve 356, 472 puis 533 heures de 2017 selon le pli. Les effectifs comparables sont 710, 1 422 et 2 138 origines.
+
+Le récent perd **0,106 point** face au mélange (IC95 hebdomadaire apparié **[−0,801 ; +0,580] pt**), et fait un Brier de 0,247500 contre 0,247154 pour le mélange et 0,247082 pour CUT. Le mélange fait 36 réparations et 43 nouvelles erreurs versus CUT, le récent 53/62 : davantage de bascules ne donne pas une meilleure direction. Les deux restent sous CUT. La baisse de fréquence des cas OHLC ambigus en 2017–21 est un fait séparé ; ce contrôle n'établit pas qu'exclure 2017 donne une règle prédictive. Il ne prouve pas davantage que réduire systématiquement TRAIN aide : un seul tirage haché préfixé, mêmes données exploratoires que précédemment.
+
+Garde UTC passée et deux relectures CPU identiques. Protocole `9ab8d1e`, code `4c8afba`, [agrégats](metrics.json), [comparaison initiale](../20261212_valid_ohlc_without_2017/REPORT.md). Rejouer depuis la racine des caches du test d’origine avec `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python /chemin/vers/check.py`. Réserve fermée.
