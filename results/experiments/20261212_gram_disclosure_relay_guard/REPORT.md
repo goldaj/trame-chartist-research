@@ -1,0 +1,7 @@
+# Rompre le relais lors du changement de panier USO ne change aucune émission de ce lot
+
+[Protocole](PROTOCOL.md) · [Code](check.py) · [Annonce USO et horloge](../20261212_world_ovx_uso_april_2020/REPORT.md). La garde fictive de dix séances commence avec la séance du 21 avril 2020, utilisable au plus tôt à **minuit UTC le 22**, et couvre jusqu'à la séance du 4 mai. On marque le bloc de trois volatilités interrompu, pas la volatilité d'OVX égale à zéro, et toute reprise repart d'un état vide.
+
+Sur ce lot, **0 frontière supprimée, 0 ajoutée et 0 token modifié au même instant**. Parmi **1 219** fenêtres placebos de dix séances en dehors de la période, 707 ne changent rien et 512 modifient au moins un token (**42,00 %**). La fixture générale et le contrôle de préfixe empêchent une rupture future de retoucher les mots déjà émis. Ce résultat n'établit ni que le mandat d'USO a changé pendant exactement dix séances ni que le changement ne touche pas d'autres grammaires ou l'état encore ouvert. Aucune cible, score ou modification d'ordres.
+
+Rejeu : `python results/experiments/20261212_gram_disclosure_relay_guard/check.py results/experiments/20261212_gram_three_market_risk_relay/check.py PRÉFIXE_CBOE`.
