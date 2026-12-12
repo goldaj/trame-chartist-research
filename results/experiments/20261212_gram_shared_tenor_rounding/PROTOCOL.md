@@ -1,0 +1,3 @@
+# GRAM — Pourquoi la même maturité ne compte pas deux fois dans la différence de courbures
+
+Fixture continue à coins testés : taux réels aux maturités 5/7/10/20/30, chacune perturbée par ±0,5 pb. Utiliser les écarts [y7−0,6 y5−0,4 y10] et [y20−0,5 y10−0,5 y30]. Comparer enveloppe exacte de leur différence (32 coins avec même y10 dans les deux) à l’enveloppe obtenue si on soustrait deux intervalles séparés. Vérifier invariance à une erreur de niveau commune, témoin à différence 1,8 pb dont le signe est déterminé par les contraintes partagées mais pas par l’approximation indépendante. Ce sont des bornes géométriques sous un scénario d’arrondi, pas une erreur garantie des taux cotés, un motif observé, ou une source de prévision. Aucun marché ou ajustement.
