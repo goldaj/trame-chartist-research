@@ -1,0 +1,3 @@
+# WORLD — Reprendre la même archive avec des sous-plages de 8 Mio
+
+À partir du début de la plage de 32 Mio qui a expiré (234 881 024), demander quatre sous-plages de 8 Mio au même serveur officiel. Validation stricte HTTP 206 de chaque plage ; ≤4 requêtes, ≤32 Mio nouveaux octets, délai global ≤50 s, arrêt au premier échec, conservation des sous-plages complètement vérifiées uniquement. Réunir la plage logique seulement si les quatre pièces existent, tailles/offsets et hashes validés selon la [fixture](../20261212_valid_quote_chunk_reassembly/REPORT.md). Ne pas répéter en boucle si le serveur est indisponible. Garder mêmes garanties : pas de prix relu et pas d’authenticité finale sans MD5 éditeur. Aucun score.
