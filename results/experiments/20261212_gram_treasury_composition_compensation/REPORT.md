@@ -1,0 +1,7 @@
+# Une composition stable peut masquer un échange de forces
+
+[Protocole](PROTOCOL.md) · [Code](check.js) · `node check.js`. L'identité exacte (odds acceptés = odds soumis × acceptation relative indirect/autre) est vérifiée sur **441 panels et 194 481 paires** d'entiers. Parmi les paires, 7 983 compensent dans chaque sens, 1 561 restent entièrement stables, et 176 954 changent de part acceptée. Proportions de fixture, pas des fréquences historiques.
+
+La fixture garde les totaux de 12 unités proposées, 6 servies, et 3 servies aux indirects. Seule la répartition des offres bouge : deux suites contenant les mêmes lettres et mêmes totaux produisent **+−** et **−+**, sans que les parts servies ni un sac de lettres les distinguent. L'identité algébrique rend l'un des trois ratios calculable à partir des deux autres ; le parseur n'ajoute pas magiquement un indicateur indépendant. Son hypothèse porte sur l'ordre des compensations et sa fréquence réelle.
+
+Sur les deux [communiqués originaux WORLD](../20261212_world_treasury_bidder_composition_probe/REPORT.md), la part soumise indirecte et son avantage relatif d'acceptation diminuent toutes deux. La hausse de son taux d'acceptation **absolu** ne suffit pas à parler de compensation : l'autre groupe s'améliore également, et sa progression est plus forte en termes relatifs. Ce cas donne X, aucun mot complet. Avant tout fit, contrôler le nombre de compensations exactes sur des durées et horloges constantes ; sans volume suffisant, archiver plutôt que régler une tolérance sur le lot. Pas de score ni réserve.
