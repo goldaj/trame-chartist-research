@@ -1,0 +1,3 @@
+# Transfert novembre de la correction H+1 par les primes stables
+
+Rejouer les coefficients et paramètres gelés du pilote H1 (TRAIN mars 2020) sur novembre 2021, mois précédent non utilisé par ce modèle. Réutiliser trois ZIP novembre épinglés par le volet D1, aucun nouveau téléchargement si cache disponible. Aucun paramètre ni seuil ajusté au nouveau mois. Références CUT, biais constant et mêmes ablations/rejeu d'une heure, données UTC valides et consécutives, même cohorte appariée. Quantifier changement de score et erreurs réparées/dégradées. Ce lot n'est pas une confirmation indépendante formelle. Aucun cours, signal individuel ni réserve lue ; recherche non commerciale.
