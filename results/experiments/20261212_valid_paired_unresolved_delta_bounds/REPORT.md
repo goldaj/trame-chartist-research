@@ -1,0 +1,7 @@
+# Les cibles manquantes peuvent retourner le gain même quand les modèles sont d’accord
+
+[Protocole](PROTOCOL.md) · [Code](check.mjs) · [Agrégats](METRICS.json). Pour minimiser le gain équilibré candidat−repère, une cible inconnue **en désaccord** se place du côté du repère : on retire +1 à un rappel différentiel et on ajoute −1 à l’autre, sans pouvoir augmenter leur moyenne. Pour une cible inconnue **en accord**, les deux numérateurs sont inchangés, mais la taille des classes peut changer. Le minimum exact s’obtient en énumérant combien de ces cas relèvent de chaque classe ; le maximum s’obtient en inversant les deux modèles.
+
+Sur **18 225 configurations** synthétiques, bornes exactes conformes à l’énumération complète. La règle « tout opposer au candidat », exacte pour son score absolu, n’est pas toujours conservatrice pour son **gain** : elle surestime la borne basse dans 11 452 cas. Exemple : sur deux cibles connues, le repère seul réussit la non-hausse et le candidat seul la hausse ; deux autres cibles manquent, tous deux y prédisant hausse. Les affecter non-hausse donne **+33,33 points**, mais les affecter hausse donne **−33,33 points**. Pas besoin d’un désaccord supplémentaire pour que la moyenne bascule.
+
+Ce contrôle prépare une évaluation indépendante honnête des deux objectifs, score absolu et comparaison au repère. Il ne remplace ni les vraies cibles ni l’incertitude par blocs. `node check.mjs`, aucune donnée historique, collecte, réserve ou action de marché.
