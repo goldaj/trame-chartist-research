@@ -1,0 +1,3 @@
+# Ancre USD indépendante pour deux stablecoins
+
+Tester décembre 2021 du 13 au 16 décembre UTC sur l'API OHLC officielle Bitstamp pour USDC/USD et USDT/USD, deux requêtes bornées à 100 kB et 73 bougies nominales au maximum. Vérifier dates, paire, timestamp d'ouverture, fermeture au début de la prochaine heure, volume positif, absence de trous et champs UTC. Compter la couverture et l'accord de bande autour de 1 USD à ±5 points de base, plus comparaison synthétique USDC/USDT = (USDC/USD)/(USDT/USD) à support commun sans la confondre avec une vraie paire sur une autre place. Ne pas supposer que les clôtures sont des transactions exactement simultanées. Ne pas publier de cours bruts ; aucun fit ni lecture réserve.
