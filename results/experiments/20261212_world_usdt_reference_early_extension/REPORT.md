@@ -1,0 +1,5 @@
+# WORLD — 36 mois de TRAIN indépendant du pilote 2021 disponibles pour USDt
+
+[Protocole](PROTOCOL.md) e9689ae. JSON Coin Metrics Community `PriceUSD`, SHA-256 `7d5692ab7f5c84479afc976357fa54496ad1d25c7b4f52ff5f2d3d5a7a80a7b3`, **1 369/1 369** dates d'étiquette positives et uniques : 365 chacun en 2017, 2018, 2019, 274 en 2020 jusqu'au 30 septembre. Se raccorde sans hiatus au [lot suivant](../20261212_world_usdtusd_community_reference/REPORT.md), d'où 1 825 jours d'étiquette distincts, fixation strictement avant 2022.
+
+Cela donne 36 mois possibles avant 2020 contre les 60–81 jours du premier pilote ; ce n'est pas une nouvelle validation puisque la fenêtre 2021 a déjà été observée et aucun modèle n'a été testé ici. La date de fixation est le lendemain 00 UTC ([fiche officielle](https://coverage.coinmetrics.io/asset-metrics/PriceUSD)), non une preuve d'heure de première publication ; retards conservateurs, disponibilité, révisions et constituants restent à distinguer. Ne pas traiter la série comme un carnet ni convertir PAXG heure par heure. Rejouer `python check.py` après téléchargement du lot suivant ; aucun prix ou réserve.
