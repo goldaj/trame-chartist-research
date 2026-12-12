@@ -1,0 +1,5 @@
+# GRAM · Le premier accord après la relève
+
+[Protocole](PROTOCOL.md) · [Code](check.mjs). Exhaustion des **78 125** mots synthétiques de sept symboles : 7 210 contiennent au moins une émission et 7 294 émissions au total. Tous les préfixes ont été rejoués sans réécriture. Dans chacune des quatre classes de durée et nombres A/B, les deux ordres sont possibles. Exemple `ABNC` et `BANC` clôturent au même instant avec le même inventaire ; le premier désaccord est différent. L'absence `X`, le premier accord prématuré, ou une fermeture au cinquième symbole ne sont pas confondus avec un motif valide.
+
+Le test porte seulement sur la structure. Pour un pilote marché à information égale, comparer au même instant l'ordre, les nombres A/B, la durée et le signe de l'accord terminal, avec un témoin qui supprime le premier ordre. On pourra utiliser le [panel ZEC–BTC](../20261212_h1_zec_btc_relative_disagreement/REPORT.md) et la même garde de disponibilité. Ne pas attribuer à cette règle les résultats du désaccord simple. Aucun prix lu, aucune réserve, aucun score de direction.
