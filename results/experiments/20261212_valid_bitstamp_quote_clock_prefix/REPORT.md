@@ -1,0 +1,7 @@
+# VALID — Horloge de cotation Bitstamp : minute entière, pas un horodatage de réception
+
+Les sept plages locales vérifiées (234 881 024 octets) contiennent les **938 483** horodatages numériques associés aux rangs de la place Bitstamp ; l’offset requis s’arrête à 227 640 647. Ils sont tous finis, distincts, ordonnés et **multiples exacts de 60**. Sous la convention secondes Unix UTC à confirmer via attributs, les jours extrêmes sont **01/01/2018–31/10/2019**, en accord avec le [dictionnaire](https://datadryad.org/dataset/doi:10.5061/dryad.q2bvq83rn). Il manque **24 877 minutes** dans la grille entre le premier et le dernier point (couverture 97,42 % dans cette plage). 934 214 transitions de 60 secondes et 4 268 espacements plus longs ; aucun recul ni doublon.
+
+Ces propriétés constituent une forte indication d’une **horloge minute normalisée**, pas une preuve du moment de capture ou de réception. Ne pas traiter les minutes manquantes comme cotations stables. La prochaine vérification doit lire les attributs numériques à la fin de la colonne, vérifier les unités et comparabilité, puis établir une convention d’utilisation justifiable d’après la source. À défaut, conserver une analyse descriptive ou des scénarios clairement qualifiés. Aucun prix lu, aucun score.
+
+Reproduire : `OPENBLAS_NUM_THREADS=1 python check.py`, [lecteur des plages](../20261212_world_best_bids_metadata_decoder/check.py) renommé `source_input.py`. [Protocole](PROTOCOL.md). Aucun détail par minute publié.
