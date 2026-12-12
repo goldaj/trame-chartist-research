@@ -1,0 +1,3 @@
+# Demande de bons du Trésor et composition des enchérisseurs
+
+Comparer les éditions originales des deux adjudications 182 jours des 13 et 20 décembre 2021. Recalculer le bid-to-cover avec le sous-total officiel et le témoin erroné incluant SOMA ; vérifier la somme des trois catégories compétitives. Comparer taux d'acceptation des soumissions indirectes et part des adjudications compétitives qu'elles reçoivent. Ce ne sont ni investisseurs étrangers ni transactions repo. En l'absence d'horodatage de publication exact, qualification à date seulement, aucun score ni lecture de BTC. Pas d'assimilation de l'heure de clôture à l'heure de publication.
