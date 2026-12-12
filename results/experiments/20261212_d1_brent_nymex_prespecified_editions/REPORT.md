@@ -1,0 +1,7 @@
+# J+1 : l’automatisation des archives web Brent CFTC n’est pas qualifiée
+
+[Protocole](PROTOCOL.md) · [Sonde](check.py) · [États d’accès](METRICS.json). Sur les **12 éditions historiques préspecifiées**, les requêtes à la collection HTML ont donné **6 HTTP 403 et 6 erreurs réseau**. Aucun fichier récupéré par la sonde, donc ni empreinte d’édition, ni comparaison de transitions. Les résultats d'indexation indépendants confirment l’existence de certaines pages, dont [5 mars 2019](https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2019/futures/petroleum_lf030519.htm) et [10 mars 2020](https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2020/futures/petroleum_lf031020.htm) ; cela n’établit pas l’accès automatisable. Ne pas répéter les refus, ni imputer des zéros.
+
+Piste raisonnable : la [CFTC propose séparément une API officielle](https://publicreporting.cftc.gov/Commitments-of-Traders/Disaggregated-Futures-Only/72hh-3qpy), jeu `72hh-3qpy`, filtrable par code **06765T** et date observée < 2022. Elle peut aider pour les valeurs ; elle ne fournit pas par elle-même la preuve historique que chaque valeur était diffusée à telle date, ni son millésime initial. Réconcilier la sortie d’un petit échantillon avec les [quatre éditions déjà qualifiées](../20261212_d1_brent_nymex_cot_identity/REPORT.md). Ne pas la présenter comme une réparation du calendrier historique.
+
+Aucun modèle ni score, aucune donnée du bot ou de la réserve lue.
