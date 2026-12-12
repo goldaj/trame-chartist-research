@@ -1,0 +1,3 @@
+# Audit VALID — comptage contre quantité
+
+Trois dates et signatures reçues à l'identique du protocole GRAM_OPTION_EXPIRY_DUET ; aucune nouvelle collecte. Rejouer l'automate gelé avec poids positif par exécution : 1, racine carrée d'amount, amount. Traiter ces derniers comme champ du fournisseur, pas notionnel ni exposition de couverture. Comparer les signes par échéance, les fermetures communes et les tokens identiques (instant, signe, durée). Contrôle que l'arm count retrouve les résultats déjà gelés et que la causalité est inchangée. Hypothèse réfutable : compter les trades donnerait essentiellement le même découpage que le flux mesuré en taille. Aucune cible, aucun ajustement, aucune décision de marché ; agrégats seulement.
