@@ -1,0 +1,7 @@
+# Trades horodatés à égalité : le premier paquet n’est pas le premier échange
+
+[Protocole avant analyse](PROTOCOL.md) · [Code](check.js) (`node check.js`) · [Agrégats](metrics.json). **10 368** scénarios de quatre transactions et toutes les permutations admissibles dans chaque paquet horaire. Les sommes des bornes par bande concordent toujours avec l’oracle, y compris pour la somme signée. Le volume de première rencontre est ambigu dans **2 478** cas (23,9 %), sa version signée dans **1 684** (16,2 %). Ces fréquences sont celles du banc, pas celles du marché.
+
+**Collision.** Pour quatre trades de même milliseconde et même bande, tailles 2,1,1,1 : première transaction entre 1 et 2, premier paquet = 5. Compter tout le paquet donne une statistique causale après arrivée du paquet, mais dépasse le volume maximal d’une première transaction dans **4 416** scénarios. Il est donc acceptable comme *nouveau* token si on le nomme et le contrôle séparément, pas comme valeur de substitution.
+
+Pour le pilote Binance, préserver la distinction entre horodatage d’exécution, ordre d’identifiant éventuellement qualifié et réception qu’on n’observe pas. Sans ordre qualifié, comparer profil de volume, intervalle de premier passage et premier paquet. Si un identifiant est confirmé pour départager les ex æquo, traiter cela comme un bras séparé ; aucune reconstruction à partir de la seule bougie. Pas de score ni réserve.
