@@ -1,0 +1,3 @@
+# Audit VALID — l’ordre change les probabilités, pas leur seuil
+
+Rejouer les deux pilotes sans réglage et comparer course M1 au bras dépassements sans ordre. Pour chaque horizon et même cohorte, vérifier l'identité des signes seuils et mesurer le nombre de probabilités différentes. Parmi celles-ci, quantifier la marge absolue du témoin au seuil, la perturbation absolue, la fraction où la variation dépasse la marge et la fraction où elle se dirige vers le seuil, sans modification d'une prédiction. Contrastes descriptifs seulement, pas de nouveau seuil, pas de sélection ni accès réserve. Publier agrégats.
