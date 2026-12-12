@@ -1,0 +1,7 @@
+# GRAM · Le sens du mot de Pareto ne mesure pas une interaction
+
+[Rejeu exhaustif](check.mjs) · [Test J+1 d’origine](../20261212_d1_pareto_word/REPORT.md). Pour une paire chronologique de blocs, soit a et b les signes des différences d'amplitude et de volume. Sans égalité, la contribution directionnelle à la dominance est exactement (a+b)/2 : +1 s'ils montent tous deux, −1 s'ils baissent, 0 sinon. Donc **le sens de ce mot est le signe de la somme des deux tendances de rang séparées**, et non un nouvel effet d’interaction. Avec égalité, le terme est nul dès que a ou b est nul ; ce masque de comparabilité reste nécessaire. L'énumération confirme l'identité pour chacune des **576** paires de permutations de quatre rangs.
+
+Il existe une statistique qui ne se réduit pas de cette façon : le nombre de chaînes strictes de trois blocs. Pour les deux mots où les rangs de prix sont (0,1,2,3) et ceux de volume (2,0,1,3) ou (1,0,3,2), les tendances simples et le nombre de paires comparables sont identiques, mais il existe une chaîne de trois dans le premier et aucune dans le second. Cela arrive dans **31 des 84** groupes synthétiques à marges et nombre d’arêtes identiques. Une comparaison future pourrait tester les chaînes en contrôlant explicitement ces trois statistiques, sans recycler le sens du mot comme nouvelle interaction.
+
+Pas de prix ou d’étiquettes lues, pas de nouveau score et pas de mise à jour du registre canonique. Rejeu : `node check.mjs`.
