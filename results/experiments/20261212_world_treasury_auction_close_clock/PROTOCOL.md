@@ -1,0 +1,3 @@
+# WORLD : durée d’adjudication et date de publication ne se substituent pas
+
+Pour les trois adjudications de même titre [déjà rapprochées](../20261212_world_treasury_auction_reopening/REPORT.md), retrouver la fermeture compétitive dans un document d’époque, la convertir de l’heure de New York vers UTC, et distinguer l’horaire de fermeture de la date des résultats. Comparer à un mauvais décalage d’hiver fixé toute l’année et à une ingestion à 00:00 UTC du jour même. Les rejoueurs ne pourront utiliser une heure exacte de publication sans preuve indépendante ; documenter ce qui est connu et la marge ou exclusion à préspécifier. Une heure attestée de fermeture ne vaut que borne inférieure d’utilisation du résultat définitif. Aucun modèle, prix, ordre ou réserve.
