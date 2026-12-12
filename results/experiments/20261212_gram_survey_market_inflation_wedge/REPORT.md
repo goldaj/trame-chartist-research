@@ -1,0 +1,5 @@
+# GRAM — Deux calculs du même écart ne sont pas deux confirmations
+
+[Protocole](PROTOCOL.md) d0805ae. `python check.py`, neuf contrôles réussis, valeurs fictives en points de base. Si N et R montent tous deux de 30, ni la compensation N−R ni l'écart à l'enquête ne change, alors que le taux réel d'enquête et le TIPS montent tous deux. Une nouvelle enquête à +10 sans changement de marché fait baisser l'écart de 10. Quand compensation et enquête montent chacune de 10, l'écart est inchangé mais il y a bien deux événements à conserver, non du calme.
+
+Conserver (N, R, E) comme valeurs de base, W comme relation dérivée et la dernière édition comme marqueur, jamais `(N−E)−R` et `(N−R)−E` comme deux votes. Un niveau d'enquête inchangé peut être republié ; un horizon roulé masque le signe de révision comparable sans faire disparaître le nouveau niveau. Les [seize éditions vérifiées](../20261212_world_spf_cpi_train_extension/REPORT.md) et les taux de marché restent à synchroniser. La construction n'isole pas une prime économique et n'a mesuré aucun gain BTC. Réserve fermée.
