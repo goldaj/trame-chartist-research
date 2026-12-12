@@ -1,0 +1,9 @@
+# WORLD — soustraire l’inflation SPF ne change aucun rang au sein d’une édition
+
+Sur les 750 séances Treasury 2018–20 et 13 éditions historiques du [pont déjà qualifié](../20261212_world_spf_tips_2018_20_bridge/REPORT.md), la compensation de marché et sa version nette du SPF ont **exactement les mêmes écarts en points de base sur les 22 920 comparaisons au sein d’une édition**. C’est une identité : soustraire la même constante aux deux séances la fait disparaître de la différence. Les 1 238 égalités y sont préservées. Le témoin à valeur SPF constante fait de même sur les 280 875 paires.
+
+Pour des séances prises dans deux éditions adjacentes, **4 405/42 475 paires (10,37 %) inversent strictement l’ordre** et 1 463 changent le statut d'égalité. En revanche, seules **2/749 transitions** consécutives à ≤4 jours changent de signe (0,27 %), dont les passages de/à zéro. Ces mesures décrivent des comparaisons qui se chevauchent, pas des observations indépendantes ou une performance BTC.
+
+**Conséquence de conception :** un token qui ne voit que des rangs internes au dernier millésime ne peut distinguer ces deux séries. Tester directement un écart de niveau sur des seuils figés ou des transitions entre éditions si l’on veut une information distincte. Ne pas compter les deux comme deux capteurs indépendants dans un token de rang intra-édition.
+
+Protocole avant score `33af8dc`, code `c4ff67b`. Deux lectures identiques avec fichiers Treasury et éditions épinglés ; `python /chemin/vers/check.py` depuis la racine des caches du pont. [Code](check.py) · [Agrégats](metrics.json). Aucun BTC, fit, nouveau réseau ni réserve.
