@@ -1,0 +1,5 @@
+# H+1 — le volume résiduel après l’amplitude ne bat pas le socle
+
+**43 800 origines** appariées, **43 809** TRAIN avant la campagne, données et matrices épinglées. CUT **55,714 %** ; socle de forme/prix-volume **55,543 %** ; rang de volume résiduel **55,431 %** ; volume tourné avant résidu **55,529 %** ; rang de volume seul **55,437 %**. Le candidat perd **0,283 pt** contre CUT (IC95 hebdomadaire [−0,522 ; −0,059] pt) et **0,112 pt** contre le socle (IC [−0,220 ; −0,004] pt). Il répare 1 300 erreurs et en crée 1 375. Brier 0,245827 vs 0,245642 CUT ; le contraste contre les autres transformations de volume est incertain. L'activité relative à l'amplitude est identifiable sans changer de volume brut, mais l'encodeur testé ne sélectionne pas mieux les erreurs à corriger.
+
+Protocole avant score `49424a2`, code `0bb7817`, trajets arrêtés au moins une heure avant la décision. Même cible Bitstamp, conservation des rangs en témoin, mutation future et unité vérifiées, largeurs 4/8/8/8 validées avant fit ; deux relectures CPU identiques. [Programme](check.py) · [Agrégats et SHA](metrics.json). Aucun cas publié, réserve fermée.
