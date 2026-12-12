@@ -1,0 +1,3 @@
+# Repli archive du producteur, en cas de timeout FRED
+
+La page [Archives Treasury](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rate-archives) appelle un manifeste officiel `/api/rates/manifest.json`. En plus du contrôle FRED (si téléchargement réussi), comparer les CSV Treasury 2010–2019 et 2021 aux XML déjà vérifiés, après contrôle SHA-256 et taille du manifeste. N'extraire que 2015, 2016, 2017, 2021 ; mêmes contrôles de calendrier et de support que le [protocole des taux appariés](../20261212_world_treasury_ten_year_compensation/PROTOCOL.md). Vérifier que le nominal CSV et XML sont identiques en 2017. Le manifeste récent décrit intégrité et publication de l'archive, pas un horodatage de 2017–21. Aucune valeur réservée.
