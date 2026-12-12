@@ -1,0 +1,3 @@
+# Le témoin horaire repo H+1 résiste-t-il à un regroupement par semaine ?
+
+Rejouer les prédictions du [pilote H1](../20261212_h1_repo_distribution_pilot/REPORT.md), sans changer modèle, seuil, dates ni entraînement. Tester seulement le témoin horloge vs CUT sur MONITOR 2020/21. Bootstrap par semaine de publication (lundi local), 5 000 réplications, seed 12120259 ; échantillonner à taille identique dans chaque année de publication puis réunir. Estimer intervalle percentiles bilatéral 95 % et borne inférieure unilatérale 95 % en points de précision équilibrée. Rapporter retrait de semaine et nombre de semaines où le témoin améliore la contribution au delta mesuré sur la cohorte pleine. Audit post-hoc, pas confirmation. Pas de valeur par origine publiée ou réserve lue.
