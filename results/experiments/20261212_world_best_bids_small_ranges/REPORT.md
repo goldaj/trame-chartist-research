@@ -1,0 +1,5 @@
+# WORLD — La reprise par 8 Mio n’a pas encore franchi l’offset
+
+Le premier sous-segment de **8 Mio**, à partir de l’octet **234 881 024**, a expiré pendant l’ouverture de la connexion. Aucun octet ni fichier de sous-plage validé ; le cache reste à **234 881 024 / 533 936 591 octets (43,99 %)**. Le code s’est arrêté exactement comme prévu. Aucun indice qu’il s’agisse d’une limite sur la taille de réponse, puisque l’ouverture échoue avant le corps.
+
+Ne pas relancer ce même accès une quatrième fois : prochain test borné sur une plage distincte (attributs temporels XDR calculables depuis l’en-tête du deuxième vecteur) ou sur le lien de téléchargement de l’API officielle du même fichier, vérifié par métadonnées. Tout morceau acquis ailleurs reste une preuve locale, pas le fichier complet. [Protocole](PROTOCOL.md). Rejouer : `timeout 50 python -u check.py`, [helper HTTP](../20261212_world_best_bids_str_layout/check.py) renommé `previous_input.py` et [assemblage](../20261212_valid_quote_chunk_reassembly/check.py) renommé `verify_input.py`.
