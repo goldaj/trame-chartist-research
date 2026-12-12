@@ -1,0 +1,5 @@
+# GRAM — Épisodes de décrochage à confirmation interplaces
+
+Découper le bloc devise en trois états : neutre, écart d'une seule place (ou signes opposés), épisode partagé. Deux observations ne peuvent former un épisode qu'à la même clôture ET après l'arrivée des deux. Seuil d'entrée 10 pb inclus, de sortie 5 pb inclus ; une fois entré, l'épisode finit à la première sortie de bande ou contradiction de signe. Donnée manquante ou clôtures sautées : censurer, pas retour artificiel à parité. Garder le début de l'épisode seulement au moment de confirmation (pas de rétrodiction). Les seuils de la fixture ne sont pas un hyperparamètre choisi sur le marché.
+
+Fixtures : mêmes extrêmes par place mais décalés d'une clôture ; alternance autour du seuil d'entrée ; une place tardive ; omission de clôture ; préfixe invariant sous changements futurs. Témoins : détecteur « au moins une place » et entrée/sortie sans hystérésis. Si test de marché ultérieur, comparer aux témoins à mêmes observations, mêmes disponibilités et même horizon, rapporter durée/recouvrement avant tout score BTC. Contrôle structurel sans prix réels ni réserve.
