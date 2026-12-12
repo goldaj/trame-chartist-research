@@ -1,0 +1,7 @@
+# Une bougie ne peut pas confirmer le retournement qu’elle vient de créer
+
+[Protocole](PROTOCOL.md) · [Code](check.js) · `node check.js`. Pour une alerte D1, la première H4 qui peut fermer le fragment doit commencer **au plus tôt à la clôture du jour** et finir plus tard. Ni la bougie H4 qui termine le jour, ni une bougie glissante qui chevauche le retournement, ne comptent. Dans la fixture, attendre la vraie première bougie admissible transforme une apparente confirmation en contradiction.
+
+**16 807 flux**, **100 842 comparaisons de préfixes**, **1 416 confirmations** et **944 contradictions**. Le décalage d’origine temporelle n’altère que les timestamps. Trou et expiration vérifiés par fixtures distinctes ; la limite de 12 h est inclusive pour une nouvelle bougie. L’émission « expiré » est datée au premier tick qui constate le dépassement, jamais antidatée. Il ne faut pas attribuer une indépendance statistique à des indicateurs dont les fenêtres plus longues se recouvrent.
+
+Prochain contrôle : couverture réelle sur les retournements du [panneau H4/D1](../20261212_h1_classic_indicator_panel/REPORT.md), avec mêmes valeurs, témoin à délai apparié, et détermination de ce que la clôture retardée ajoute au lieu d’enlever. Aucun prix ni score dans ce test synthétique.
