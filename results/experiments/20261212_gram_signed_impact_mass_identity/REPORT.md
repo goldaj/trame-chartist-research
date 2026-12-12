@@ -1,0 +1,6 @@
+# Le témoin volume décalé peut brouiller deux informations à la fois
+Identité : la somme des résidus positifs et négatifs vaut exactement la part du volume tombée sur des barres au rendement nul. Sans volume plat, les deux colonnes n'apportent qu'un contraste signé. Deux nombres ne sont donc pas deux informations directionnelles.
+
+Sur 45 864 fenêtres artificielles admissibles, la rotation globale (une case dans la fixture) change le token sur 33 672 et la masse des barres plates sur 23 648. Sur les 10 024 autres changements du token, la masse plate est préservée. La rotation seulement entre barres non plates garde toujours cette masse, tout en modifiant le couplage prix–volume sur 20 248 cas (44,15 % de toutes les fenêtres). Les comptes proviennent d'une énumération uniforme, pas de fréquences de marché.
+
+Pour distinguer l'impact relatif de la simple part de volume sans mouvement : comparer `(résidu_+ − résidu_−, volume_plat)`, un témoin `volume_plat` seul et permutation conditionnelle préservant la masse plate. Le [pilote H+1](../20261212_h1_signed_impact_residue/REPORT.md) ne montre déjà aucun gain sur CUT. Une ablation supplémentaire clarifie l'attribution, elle ne valide pas de signal. Aucun cours, rejouer `node check.mjs`.
