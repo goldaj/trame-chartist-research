@@ -1,0 +1,3 @@
+# Tickets typés : deux futurs compatibles avec le même préfixe
+
+Falsifier toute extension directe de la priorité par expiration au cas confirmations non échangeables. Deux tickets ouverts avant t=1 : flexible (rouge/bleu jusqu’à t=2 inclus) et rouge (rouge jusqu’à t=3 inclus). Confirmation rouge à t=1. Les deux futurs discriminants ajoutent soit bleu à t=2, soit rouge à t=3. Énumérer oracle hors-ligne, règles irréversibles à t=1 (consommer flexible, rouge ou rien), puis un encodeur conservant les deux hypothèses sans émettre d’identité à t=1. Ne jamais comptabiliser l’émission rétrospective comme fermeture disponible à t=1. Tester en plus les neuf suffixes possibles aux temps 2 et 3 (rien/rouge/bleu). Aucune donnée ni direction BTC.
