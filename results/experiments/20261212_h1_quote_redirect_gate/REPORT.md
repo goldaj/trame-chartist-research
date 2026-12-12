@@ -1,0 +1,5 @@
+# H+1 — la destination du 302 n’a pas pu être vérifiée par en-têtes seuls
+
+Les deux requêtes **HEAD** à l’[API officielle](https://docs.tardis.dev/downloadable-csv-files/api), pour Bitstamp BTC/USD les premiers juillet 2019 et 2021, ont expiré avant réponse exploitable. Le premier appel s'est arrêté sur `TimeoutError` non intercepté ; le code a ensuite enregistré cette exception et n'a interrogé que le deuxième jour. Aucun réessai du premier jour, aucune redirection suivie, aucune URL ni données brutes récupérées. Le statut 302 demeure celui du [GET précédent](../20261212_h1_quote_normalized_crosscheck/REPORT.md), pas de ces deux HEAD. On ne conclut ni à un paywall ni à une panne générale.
+
+Protocole `f31149b`, code de l’essai `50d5e8b` et correction de traitement du timeout `ecb909f`. La comparaison top-of-book reste non exécutée. Ne pas répéter à cadence fixe ces requêtes ; mieux vaut avancer sur un autre flux public vérifiable, ou revenir seulement si l’accès à cette route est attesté. Aucun score ni accès à la réserve.
