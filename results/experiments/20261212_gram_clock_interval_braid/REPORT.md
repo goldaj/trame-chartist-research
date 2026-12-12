@@ -1,0 +1,10 @@
+# Deux horloges : dire « ordre inconnu » plutôt que créer une alternance
+
+[Protocole avant analyse](PROTOCOL.md) · [Code](check.py). 10 000 paquets synthétiques à deux événements par source, six entrelacements candidats. Pour un ordre donné, retenir à chaque étape le plus petit temps non décroissant autorisé. Par induction son temps est inférieur ou égal à celui de toute solution au même rang ; dépasser une borne haute interdit donc l'ordre. Cette règle concorde avec l'énumération exhaustive des affectations sur les 10 000 paquets. Échanger A et B conserve la classe de token.
+
+- **4 624** paquets respectent au moins un ordre interne et temporel ; **5 376** contradictions synthétiques, distinctes de l'ambiguïté.
+- Parmi les paquets valides : **32 alternances certaines**, **1 568 absences certaines**, **3 024 indéterminées** (65,4 %). Même histogramme A=2, B=2 partout : un témoin sans ordre ne distingue jamais ces états.
+- Le tri naïf par milieu avec priorité A donne 1 108 alternances et 1 916 non-alternances non certifiées dans ces 3 024 cas. Il viole en outre l'ordre interne pour 1 599 paquets valides et contredit l'état certifié dans 14 cas. Sur cette fixture il n'est jamais infaisable si l'ordre interne est respecté : ses points médians réalisent alors le mot choisi, sans en prouver l'unicité.
+- Exemple : dates A=(0,2), B=(1,3) → alternance ABAB certaine. Quatre événements au temps 0 → plusieurs entrelacements possibles malgré l'ordre de chaque place, donc état indéterminé, pas quatre signaux.
+
+Rejouer avec `python check.py`. La fréquence de l'incertitude est propre à la grille, pas une estimation de la qualité d'un marché. Pour un éventuel futur token inter-places : distinguer retard, contradiction et indétermination, ne pas réécrire des tokens déjà émis, repli explicite aux dates sans certification ; exiger une borne de réception et un témoin de simple présence/âge. Pas de score, de données ni de changement du compteur canonique.
