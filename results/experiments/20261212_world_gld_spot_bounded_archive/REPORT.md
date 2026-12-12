@@ -1,0 +1,5 @@
+# WORLD — Pas de clôtures GLD récupérées dans la sonde bornée
+
+[Protocole](PROTOCOL.md) 1f6330c. La demande journalière Yahoo Finance limitée à octobre 2020–décembre 2021 a renvoyé **HTTP 429**, avant validation d'aucune donnée. Pas de nouvelle tentative sur cette route. La [page Nasdaq](https://www.nasdaq.com/market-activity/etf/gld/historical) ne présente pas le jeu date-à-date dans la vue consultée. Ni accès à un fichier GLD mixte ni frais. Les [audits précédents](../20261211_world_gold_nav_share_clock/REPORT.md) précisent déjà que la NAV par part implique aussi le dénominateur de clôture Arca ; il ne faut donc pas l'utiliser comme nouveau fixing indépendant.
+
+Pour une future archive admissible de clôtures de part, contrôler non seulement l'âge/cadence, mais aussi **la durée** : le témoin PAXG doit aller d'une clôture Arca à la suivante, y compris les intervalles longs hors séance, avant de comparer au seul rendu 24 h. Le [contrôle H+1](../20261212_h1_paxg_arca_clock_placebo/REPORT.md) échantillonne une heure crypto aux clôtures, il ne contrôle pas cette durée. Aucune clôture GLD, aucun ajustement ni réserve.
