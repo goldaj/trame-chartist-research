@@ -1,0 +1,5 @@
+# H1 : le centre temporel des pertes OHLC, à poids identiques
+
+Suite de l’audit d’alias : ne pas ajouter un cumul multi-échelles déjà identique. Sur les 12 bougies du pilote précédent, former six paires consécutives. Pour chaque paire calculer la perte de borne causée par sa fusion. Bras : CUT, socle 4 champs plus somme et concentration maximale des six pertes, même avec centre temporel pondéré (échelle −1 à +1, zéro si masse nulle), même après permutation avant le calcul du centre (indices 0-based [2,0,4,5,1,3], et non traversée miroir alias affine). Histogramme et durée strictement conservés, aucune permutation de colonnes après l’encodage. Vérifier la collision synthétique à mêmes marges, le repli zéro, préfixes, matrices et horloge.
+
+Identiques au H1 certificat : cohorte Bitstamp 43 800 origines, labels et seuil CUT, normalisation TRAIN, logistique C=.1, résidu quart-logit, BA/Brier et IC hebdomadaires. Exiger avantage réel face à la permutation et CUT pour retenir ; pas de mesures de rentabilité, pas d’ordre des trades inféré, pas de réserve.
