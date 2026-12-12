@@ -1,0 +1,7 @@
+# Horloges incertaines : compter les ordres ne calibre pas leur probabilité
+
+[Protocole avant analyse](PROTOCOL.md) · [Code](check.py). Rejeu entier de 10 000 paquets synthétiques dont 4 624 réalisables, exactement 1 600 certifiés et 3 024 ambigus comme la [fixture précédente](../20261212_gram_clock_interval_braid/REPORT.md). Les quatre lois à support positif préservent les 1 600 certificats à 0 ou 1.
+
+Parmi les ambiguïtés, **2 244/3 024** (74,2 %) obtiennent plusieurs valeurs de probabilité selon la convention. **622** changent d'étiquette au seuil ≥1/2 (20,6 % des ambiguïtés) ; **118** franchissent strictement 1/2 dans les deux sens, donc l'effet ne se limite pas à la règle des égalités. Écart maximal entre ces quatre conventions : **23/48 ≈ 47,9 points** de probabilité. Contre-exemple concret : A = [0,0],[2,3], B = [1,2],[3,4]. Poids uniformes sur les mots : **1/3** ; temps entiers uniformes : **3/4** ; favoris tôt ou tard : **13/16** dans ce cas. L'ordre des événements observables est resté le même ; seule l'hypothèse sur l'horloge change.
+
+Rejeu `python check.py`, fractions exactes. Pas de probabilité calibrée sur des horloges réelles, pas d'intervalle de confiance ni de score BTC. Sans horloges qualifiées, garder l'ambiguïté. La fraction d'ordres ou l'ensemble possible peuvent être testés comme *descripteurs* avec ablation de présence/âge, pas annoncés comme probabilités.
