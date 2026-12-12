@@ -1,0 +1,5 @@
+# J+1 — imposer un comportement miroir n’améliore pas la direction
+
+Sur **1 826 jours**, TWIN **54,521 %**, logistique sans contrainte **53,054 %**, entraînement avec miroirs **53,182 %**, résidu antisymétrique à poids fixes **53,156 %**, résidu pair **54,292 %**. L'augmentation répare 37 erreurs, en introduit 61 et perd **1,339 pt** face à TWIN (IC95 mensuel [−2,560 ; −0,111] pt), mais est à **+0,127 pt** de la logistique libre (IC [−0,665 ; +0,964] pt). Le résidu pair, seul à oublier le sens des impulsions sans retirer leur amplitude, reste sous TWIN mais surclasse descriptivement les corrections antisymétriques. Ce n'est pas une preuve d’une asymétrie des marchés au-delà de ces 12 champs.
+
+Le miroir est une contrainte d'apprentissage, pas une nouvelle date indépendante. Parmi **1 785 origines TRAIN**, 26 labels plats restent non-hausses et ne sont pas augmentés ; somme des poids inchangée. Aucun changement de cible ou de prior du repère. Protocole avant score `2444d90`, code `0faed37`, contrôle de minuit UTC, fixture d’involution, trous et futur ; deux relectures identiques. [Empreintes et résultats](metrics.json) · [Programme](check.py). Réserve fermée.
