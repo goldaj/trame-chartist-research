@@ -1,0 +1,9 @@
+# WORLD · Or et BTC : séparer les positions des variations de prix
+
+Première qualification d’une source indépendante des seules courbes. Rapports CFTC **futures seuls**, [or COMEX observation du 29 juin](https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2021/futures/other_sf062921.htm) et [du 6 juillet](https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2021/futures/other_sf070621.htm), et [BTC CME TFF du 6 juillet](https://www.cftc.gov/files/dea/cotarchives/2021/futures/financial_lf070621.htm). Transformer chaque marché en (long−court)/intérêt ouvert, sans mélanger onces, lots et BTC.
+
+- Or COMEX, catégorie **Managed Money** : de **+13,54 % à +16,74 %**, soit +3,20 points normalisés.
+- BTC CME standard, catégorie **Leveraged Funds** : de **−30,44 % à −31,80 %**, soit −1,37 point. Le premier niveau est reconstruit avec les changements archivés de la seconde édition ; ne pas l’activer rétroactivement à partir de cette seule preuve.
+- Les catégories ne sont pas équivalentes entre TFF et rapport désagrégé ; ce contraste ne prouve ni rotation de capitaux, ni positions des mêmes investisseurs, ni corrélation des cours. L’or COMEX n’est pas le produit natif du bot. Variations connues au plus tôt à la publication, pas le mardi observé ; le calendrier est distinct de la date des positions.
+
+Candidat à tester après qualification : conserver les nets normalisés dans deux blocs séparés, comparer au signal or seul, au BTC seul, puis un token de directions de variation opposées. Vérifier les valeurs d'époque et l'horloge du rapport COMEX avant tout rejeu. Les [données structurées CFTC](https://publicreporting.cftc.gov/Commitments-of-Traders/Disaggregated-Futures-Only/72hh-3qpy) peuvent aider à la récupération et ne suffisent pas à certifier les éditions. Aucun fit, aucune lecture de réserve, ni ordre ou coût.
