@@ -1,0 +1,5 @@
+# H+1 : le bloc XBTUSD de juillet passe les contrôles de taille et d’horloge
+
+[Protocole](PROTOCOL.md) · [Code](check.py) · [Agrégats](METRICS.json). Le [flux natif Tardis](https://docs.tardis.dev/api/http-api-reference) a fourni **13 810 cotations XBTUSD** plausibles pour le bloc de dix minutes du 1er juillet 2021 à 12 h UTC. Les dix minutes ont au moins une cote complète, ce qui ne prouve pas une couverture seconde par seconde. **100 % des tailles bid/ask observées sont des multiples de 100**, cohérents avec la [nouvelle unité de lot](https://testnet.bitmex.com/blog/the-technical-details-of-our-lot-size-change-on-xbtusd-swap-and-xbt-futures). Les deux horloges sont présentes sur toutes les observations ; aucun décalage de réception négatif ou supérieur à cinq secondes sur ce bloc. Ce n’est pas une garantie de délai hors échantillon.
+
+Aucune fenêtre avant changement n’a été lue cette fois. Pas d’estimation de l’impact de la transition, de couverture longue ou de direction BTC. La seule sortie est agrégée sur dix minutes, sans taille, prix ou prévision par cas. Aucun ajustement, compte, frais ou accès à la réserve. Rejeu borné : `python check.py`.
