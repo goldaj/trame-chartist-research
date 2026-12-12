@@ -1,0 +1,7 @@
+# WORLD — 203 séances de taux, seulement quatre éditions d'enquête
+
+[Protocole](PROTOCOL.md) 42f8e52. [Anticipations SPF](../20261212_world_spf_cpi_real_rate_vintages/REPORT.md), nominal Treasury 10 ans, TIPS 10 ans. Jusqu'à l'avant-rupture du 6 décembre 2021, **203 séances** communes : 64/63/63/13 portent respectivement les quatre éditions ; âge 0–93 jours depuis l'admission conservatrice (prochain minuit New York). Sur 160 séances recoupant le fichier fiscal parallèle, les deux taux concordent au point de base près **exactement** avec les colonnes historiques HS.
+
+Le contraste `nominal − TIPS − enquête CPI` varie de **−17 à +34 pb**, médiane +7 pb. Sur 202 transitions de séances, **199** répètent le même chiffre d'enquête : le changement de contraste est alors exactement celui de la compensation de marché. Sur les trois transitions d'édition, une seule inverse le signe du changement de compensation. C'est un contrôle de redondance, pas une mesure de prime ou un signal validé.
+
+Rejouer `python check.py` depuis racine des téléchargements épinglés par trois SHA. Les dates sont celles des séances clôturées, pas des observations intrajournalières ; la disponibilité exacte des prix à une prévision doit encore être définie pour un backtest. Quatre événements ne deviennent pas 203 surprises : une future campagne doit contrôler compensation seule, calendrier/âge et mouvements d'enquête, avec plus d'éditions vérifiées. Pas de BTC ni réserve.
