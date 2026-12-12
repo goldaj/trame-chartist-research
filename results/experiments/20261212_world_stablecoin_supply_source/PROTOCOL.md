@@ -1,0 +1,3 @@
+# Offre stablecoin à fréquence journalière : source indépendante du prix
+
+Deux petits blocs du 9 au 16 mars 2020 et du 13 au 20 décembre 2021 fixés à l'avance. Coin Metrics Community API, métrique SplyCur, USDC et USDT, fréquence 1d. Deux réponses maximum 100 kB, pas de compte, ni appel hors fenêtre. Vérifier dates, heure indexée, couverture par actif et changements relatifs nets. Ne pas traiter une différence de stock comme flux bruts ni une date indexée comme preuve d'heure de première publication. En cas d'absence, préserver le masque et pas de source de substitution ad hoc. Pas de BTC/fit, ni raw republié ; réserve fermée.
