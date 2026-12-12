@@ -1,0 +1,7 @@
+# Rotation du leader stablecoin : 12 tours à trois sur un mois
+
+[Protocole](PROTOCOL.md) · [Code](check.py). Trois fichiers de mars 2020 et empreintes de l'[audit WORLD](../20261212_world_stablecoin_basis_probe/REPORT.md), sur des cours contre le même USDT. Le mot fondé sur le rang est invariant si on divise ou multiplie les trois cours du même instant par un facteur commun positif (1 372 contrôles de fixture). Cette invariance ne vaut pas pour des prix asynchrones ou une autre place. La suite A→B→C→A se distingue de A→C→B→A alors que le sac des visites à durée fixe est le même.
+
+Sur 744 créneaux, 608 ont un leader unique, 134 une égalité en tête, et deux sont manquants ou raccourcis. Sans faire avancer ni prolonger un état lors d'une égalité ou d'un trou : **86** clôtures, dont **63** allers-retours entre deux leaders, **11** fermetures sur le leader intermédiaire et **12** tours complets (sept dans un sens, cinq dans l'autre). Un tour complet n'émet que sur **1,62 %** des heures valides (12/742), pas assez pour chercher un avantage directionnel sur ce seul mois. Étendre l'archive à dates fixes, puis comparer au nombre de changements, à taille de motif constante et à cadence fixe, avant tout test prédictif.
+
+`python check.py <cache de WORLD>`. Statistiques dérivées des archives historiques Binance Vision pour la recherche non commerciale, CC BY-NC-SA 4.0, [conditions](https://github.com/binance/binance-public-data/blob/master/TERMS_AND_CONDITIONS.md). Aucun cours brut, aucun score, aucune réserve.
