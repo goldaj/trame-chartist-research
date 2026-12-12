@@ -1,0 +1,7 @@
+# J+1 — un routeur parfait entre les parseurs n’atteindrait que 55,11 % au total
+
+Sur les 89 cas de novembre 2019–21, TWIN commet 40 erreurs. Les quatre parseurs en corrigent séparément 2, 5, 7 et 7 ; leur union ne rend accessibles que **10 erreurs (25 %)**. Deux sont accessibles à un seul bras. Cette diversité suffirait à atteindre **66,439 % localement** si le choix par jour connaissait toujours la réponse. Forcé de choisir un bras entier par année, même le sélecteur rétrospectif descend à **56,237 %** contre **55,076 %** pour TWIN.
+
+Sur les 1 826 jours de référence, avec TWIN où l’expérience ne s’applique pas : **55,114 %** au maximum pour un routeur connaissant la réponse sur ces 89 jours, contre 54,521 % pour TWIN. Même la prédiction parfaite, sans restriction aux quatre bras sur les 89 jours, plafonnerait à **56,716 %**. Le 66,439 % est donc un oracle local et non un cap franchi. Ce verdict ne s’étend pas à l’intégralité de la famille sur une autre couverture, mais évite de dépenser du temps sur un arbitre de ce seul catalogue.
+
+Protocole `f93df76`, code `6c02b6a`, [agrégats](metrics.json), [test de départ](../20261212_d1_barrier_resynchronization/REPORT.md). Précontrôle D1 minuit UTC passé ; doubles relectures CPU identiques. Depuis la racine des caches, `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python /chemin/vers/check.py`. Aucun détail par jour publié, réserve fermée.
