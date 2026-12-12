@@ -1,0 +1,3 @@
+# VALID : ordre égal à la milliseconde et premier passage
+
+Sur blocs synthétiques de quatre transactions, bandes −1/0/+1, taille 1/2, les trois séparations temporelles possibles sont conservées ou confondues. Énumérer tous les ordres dans les paquets d’heure identique. Pour chaque bande, le volume de première transaction est borné par min/max parmi ses transactions du premier paquet contenant la bande. Vérifier bornes de la somme des premières transactions et de la somme signée avec oracle, et la variante qui compte tout le premier paquet de chaque bande. Contrôler que cette variante n’est pas assimilée à la première transaction ; comparer aux marges de volume inchangées. Aucun trade réel, fit, score ni réserve.
