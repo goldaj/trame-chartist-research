@@ -1,0 +1,6 @@
+# Un signe révisé ne dit pas si le rapport a basculé
+Mot proposé à chaque nouvelle publication : **signe par rapport au premier tirage, signe par rapport au tirage révisé, accord/desaccord**. L'ordre des événements reste explicite : révision inconnue dans une prévision antérieure à la nouvelle édition.
+
+Sur les 625 couples fictifs, le rapport a un signe strict stable dans **390 cas**, dont 50 où le sens d'au moins un composant s'inverse. À l'inverse, 18 cas gardent les signes des deux composants (par exemple deux hausses) alors que le sens du rapport s'inverse. Si on mélange artificiellement le numérateur d'une édition avec le dénominateur de l'autre, on ne trouve plus que **332** signes stables : 58 certificats perdus à cause de couples impossibles. Exemple : ancien 10/10 révisé en 8/8, nouveau 8/9 en baisse dans les deux comparaisons ; fabriquer l'ancien 8/10 donne une hausse.
+
+Ce petit témoin donne une règle d'attribution au signal de millésime ; il ne valide ni une représentation JOLTS universelle ni une direction BTC. Les [trois publications BLS contrôlées](../20261212_world_jolts_hire_openings_vintage/REPORT.md) ont fourni un cas réel de rapport qui garde son sens. Énumération exacte par produits croisés `node check.mjs`, aucune donnée marché.
