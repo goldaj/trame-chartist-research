@@ -1,0 +1,3 @@
+# WORLD — Éprouver le bloc d'apprentissage SPF–TIPS 2015–2017
+
+Réutiliser exclusivement les archives nominales Treasury 2010–2019 et réelles 2015/16/17, et les 12 éditions SPF d'époque. Jointure nominal/TIPS 10 ans sur séance locale ; enquête admise au prochain minuit New York. Décompter les séances par année, âges, transitions où la compensation et l'écart à l'enquête diffèrent, et statut « hausse versus baisse » par horizon annuel, sans prétendre qu'un roulement est une surprise comparable. Vérifier dates distinctes, aucun prix BTC, aucun entraînement, réserve fermée. Comparatif au [lot 2021](../20261212_world_spf_tips_common_support/REPORT.md) descriptif, sans remplacer le TIPS.
