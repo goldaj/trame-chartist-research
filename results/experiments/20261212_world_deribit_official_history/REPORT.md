@@ -1,0 +1,7 @@
+# L’API directe de Deribit ne couvre pas les fenêtres pré-2022 sondées
+
+[Protocole avant requêtes](PROTOCOL.md) · [Code](check.py) · [Méthode publique](https://docs.deribit.com/api-reference/market-data/public-get_last_trades_by_currency_and_time.md). Les trois requêtes sont revenues sans erreur, mais sans lignes ni indication de page suivante. Pour la fenêtre du 1er août 2019, **la capture Tardis contient deux exécutions** avec une heure bourse dans le même intervalle UTC. Une réponse vide n'est donc pas une absence d'activité. Aucun résultat de marché injecté.
+
+La [note Deribit du 10 décembre 2026](https://support.deribit.com/hc/en-us/articles/41177084651677-10-December-2026) indique que les endpoints publics du nœud historique distinct restent limités aux deux dernières années. Cette route ne peut donc pas servir pour notre cohorte pré-2022 ; elle n'a pas été sollicitée. Ne pas traiter les vides comme des zéros ni étendre les sondes au corpus réservé. Les fichiers Tardis gratuits déjà épinglés restent reproductibles pour des contrôles limités, pas pour un historique continu en l'état.
+
+Rejeu : `python results/experiments/20261212_world_deribit_official_history/check.py`. Aucun prix, identifiant d'ordre ou détail privé publié.
