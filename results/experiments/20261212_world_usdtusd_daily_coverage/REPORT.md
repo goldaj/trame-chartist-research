@@ -1,0 +1,5 @@
+# WORLD — Bitstamp USD/USDT ne couvre pas l'entraînement or de 2020
+
+[Protocole](PROTOCOL.md) 8b1c279. Une requête [API Bitstamp officielle](https://www.bitstamp.net/api/) sur [1er oct. 2020, 1er janv. 2022), observations quotidiennes. SHA-256 `939e1a110c46cbf0544e28e6db392ab69eb1e2fe65fcc2a66abe37b631043425`. Réponse de 205 bougies toutes en 2021, 201 à volume strictement positif, premier jour positif le **10 juin 2021**. Le support positif représente 55,1 % de 2021 et 0/92 en 2020, dont 0/71 dans le précontrôle avant l'embargo de l'entraînement or. Aucune ligne frontière hors fenêtre.
+
+Le petit test apparié de décembre 2021 ne peut donc pas servir à étendre ce même marché au TRAIN 2020. Un nouveau venue doit être qualifié séparément ; ne pas rabattre l'absence sur USD = USDT. Sous-indexation de l'API ou absence de cotation plus ancienne restent distinctes : le test couvre cette requête uniquement. Rejouer avec `python check.py` ; aucun fit, aucun cours brut ni consultation de la réserve.
