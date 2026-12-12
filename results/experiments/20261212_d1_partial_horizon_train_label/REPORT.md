@@ -1,0 +1,7 @@
+# J+1 — ajouter la direction de la mi-journée ne stabilise pas la prévision du lendemain
+
+Sur **1 826 jours**, TWIN **54,521 %**, entraînement à 24 h **53,054 %**, mélange 75 % / 25 % avec étiquette des 12 premières heures **53,105 %**. Le témoin mélangeant le **second** demi-jour atteint **53,716 %** ; entraîner uniquement sur le premier donne **51,368 %**. Pour le candidat : **−1,415 pt** contre TWIN (IC95 mensuel [−2,682 ; −0,228]), **+0,051 pt** contre l’entraînement journalier (IC [−0,619 ; +0,715]) ; 48 réparations et 74 nouvelles erreurs, Brier 0,248071 contre 0,247736 TWIN. Il ne bat pas le second demi-jour et ne mérite pas de sélection.
+
+Les étiquettes auxiliaires ne servent qu’en TRAIN : **419/1 785 (23,47 %)** directions du premier demi-jour diffèrent de la direction à 24 h, contre **490 (27,45 %)** pour le second. Le second est moins souvent d’accord dans TRAIN mais fait mieux avec ce décodeur en score : ne pas confondre accord brut des cibles et utilité de l’auxiliaire. La cible J+1 n'a été ni raccourcie ni redéfinie. Le modèle a bien réutilisé les matrices du pilote : le bras 24 h reproduit exactement la logistique libre précédente.
+
+Protocole avant score `1f8ec3e`, code `b2551b1`. Toutes les étiquettes auxiliaires terminent avant MONITOR, horloge minuit UTC et SHA des entrées/labels vérifiés, deux relectures CPU identiques. [Agrégats](metrics.json) · [Programme](check.py). Réserve fermée.
