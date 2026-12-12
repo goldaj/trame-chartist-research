@@ -117,8 +117,8 @@ if __name__=="__main__":
         tt=np.array([i for i,s in learn]); va=np.array([i for i,s in data[yr]])
         assert max(t[tt])+H<min(t[va]-H)
         Q=[q[va]]
-        X=np.asarray([s[2] for i,s in learn])
-        Z=np.asarray([s[2] for i,s in data[yr]])
+        X=np.asarray([s[1] for i,s in learn])
+        Z=np.asarray([s[1] for i,s in data[yr]])
         R=np.asarray([s[4] for i,s in learn]).astype(bool)
         S=np.asarray([s[4] for i,s in data[yr]]).astype(bool)
         sc=StandardScaler().fit(X)
