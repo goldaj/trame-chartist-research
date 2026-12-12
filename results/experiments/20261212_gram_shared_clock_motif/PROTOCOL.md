@@ -1,0 +1,3 @@
+# Motif à trois événements : ne pas confondre décalage partagé et bruit par événement
+
+Proposer A,C d’une même horloge partageant le même décalage entier inconnu, B d’une seconde horloge. Comme au test précédent, exiger des délais 1–2. Vérifier calcul analytique par intersection des contraintes sur le décalage B−A contre oracle sur les deux décalages. Témoin : traiter les trois décalages comme indépendants avec mêmes marges. Énumérer nominal 0–5 par événement et rayons 0–2 par horloge, rapporter les deux sens de changement de verdict. Ne pas confondre erreur d’horloge et retard de réception, ni imposer exactitude d’un décalage commun sur des sources réelles. Aucun fit ni observation de marché.
