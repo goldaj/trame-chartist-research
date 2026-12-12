@@ -1,0 +1,3 @@
+# Audit VALID — influence des journées sur le témoin quantité
+
+Rejeu strict du pilote H+1 sans nouvel ajustement. Reconstituer uniquement les décisions quantité, vérifier l'identité avec ses agrégats publiés, puis recalculer la précision équilibrée du bras et de CUT en enlevant tour à tour chacune des huit journées, puis par journée seule. Publier minimum, maximum, nombre de retraits à gain positif et nombre de jours positifs. Contrôle complémentaire : retirer toutes les captures de 2021 ensemble (3 jours), proxy descriptif du changement de densité ; ne pas choisir une époque à promouvoir. Aucun accès à la réserve ni nouveau score revendiqué.
