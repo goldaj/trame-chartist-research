@@ -1,0 +1,3 @@
+# Comparer clôture et histoire intrajournalière à J+1
+
+Réutiliser les ZIP officiels mars 2020 de WORLD, SHA épinglés. N'utiliser que journées UTC complètes avec 24 clôtures et trois volumes positifs déjà validés ; dernière bougie 23 h → 00 h. Même bande ±5 points de base contre 1 USDT. Comparer discordance (au moins deux bandes) au dernier point, présence au cours du jour, et motif persistant sur au moins six heures cumulées. Décrire combien de journées de dispersion sont invisibles à la clôture, compter jours exclus sans imputations. Pas de BTC/fit, aucun cours brut ou donnée par jour republiée, recherche non commerciale et réserve intacte.
