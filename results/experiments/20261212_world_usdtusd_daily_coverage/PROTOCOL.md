@@ -1,0 +1,3 @@
+# WORLD — Existe-t-il un USD/USDT quotidien sur l'entraînement or ?
+
+Une requête OHLC [Bitstamp officielle](https://www.bitstamp.net/api/) USDT/USD, step 86 400 s, du 1er octobre 2020 au dernier jour de 2021 inclus (borne en secondes), en recherche non commerciale. Vérifier type de paire, limites (tolérer et exclure seulement un bord antérieur expliqué), unicité/clôture UTC, cohérence des plages et volumes strictement positifs. Couverture par année et dates utiles avant embargo TRAIN J+1 (12 décembre 2020 00 UTC) du [pilote or/taux](../20261212_d1_real_yield_gold_interaction/PROTOCOL.md). Aucun emploi de cet OHLC comme cotation synchrone, aucune substitution par parité sur les trous ni accès à la réserve. Publier empreinte et agrégats, pas les cours.
