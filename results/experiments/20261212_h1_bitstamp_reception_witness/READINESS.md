@@ -1,0 +1,5 @@
+# H1 — Témoin Bitstamp indépendant documenté, premier accès pas encore disponible
+
+Le [fournisseur](https://docs.tardis.dev/historical-data-details/bitstamp) publie bien un échantillon de cotations **BTCUSD spot** du 1er juillet 2019 sans clé d’accès. Le [schéma](https://docs.tardis.dev/downloadable-csv-files/data-types#quotes) sépare `timestamp` marché (ou repli documenté) de l’heure de réception locale `local_timestamp`, numérotées en microsecondes. Les sept premiers jours mensuels possibles au sens d’**un jour disponible par mois** d’avril à octobre 2019 sont des jours témoins, pas un remplacement de 2018.
+
+La connexion au CSV précis a expiré avant réponse sur ce cycle ; **aucun octet ni ligne de marché lu**. Le lecteur borné est écrit mais ses mesures n’ont pas tourné sur le fichier. Ne pas répéter en boucle. Priorité à qualifier l’archive principale; revenir à l’échantillon gratuit pour comparer les deux côtés de la même cote si la collecte indépendante devient accessible. [Protocole](PROTOCOL.md), `python check.py`, aucun compte, frais ou score.
