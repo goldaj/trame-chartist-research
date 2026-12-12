@@ -1,0 +1,9 @@
+# Forage Baker Hughes 2019 : deux versions du même mois
+
+[Manifeste des dates et sources officielles](MANIFEST.csv). **11 éditions d’époque sur les 12 mois 2019**, dont **9 hors vendredi**. L’édition d’origine pour novembre n’a pas été vérifiée. Le tableau rétrospectif et le bulletin de décembre attestent une valeur pour novembre, pas son heure ni sa date exacte de mise à disposition. Le manifeste ne remplit pas ce trou.
+
+- Le [premier communiqué de janvier](https://investors.bakerhughes.com/news/press-releases/news-details/2019/Baker-Hughes-a-GE-company-Announces-January-2019-Rig-Counts-02-07-2019/default.aspx) donne **1 023** pour l’international et **2 264** pour le monde. Le [communiqué de février](https://investors.bakerhughes.com/news/press-releases/news-details/2019/Baker-Hughes-a-GE-company-Announces-February-2019-Rig-Counts-03-07-2019/default.aspx) cite janvier à **1 024** et **2 265**. Comparer les deux premières annonces donne respectivement **+4** et **+42** ; comparer aux bases révisées dans l’annonce de février donne les **+3** et **+41** annoncés. Les deux variables ont un sens distinct, aucune ne doit réécrire janvier.
+- Le texte [d’octobre](https://investors.bakerhughes.com/news/press-releases/news-details/2019/Baker-Hughes-Announces-October-2019-Rig-Counts-11-07-2019/default.aspx) attribue deux fois au mois d’octobre les moyennes US 848 et 878. Le tableau du même communiqué identifie 878 comme septembre. Prendre le tableau mensuel, pas la simple analyse du texte.
+- [Mai](../20261212_world_baker_rig_scope_flip/REPORT.md) introduit un changement de périmètre, pas une simple révision. Garder les marqueurs distincts.
+
+L’heure de publication n’a pas été vérifiée. Le champ disponibilité du manifeste est un délai prudent (lendemain, 06 h UTC) et non une mesure réelle d’arrivée. Pas de score calculé ; élargir le lot à plusieurs années avant d’estimer une performance. Aucune réserve ni valeur par origine de marché.
