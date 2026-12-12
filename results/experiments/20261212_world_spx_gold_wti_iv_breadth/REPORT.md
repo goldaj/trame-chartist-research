@@ -1,0 +1,9 @@
+# Le stress implicite S&P 500, or et pétrole ne monte pas toujours ensemble
+
+[Protocole](PROTOCOL.md) · [Code](check.py) · [Archives Cboe](https://www.cboe.com/tradable_products/vix/vix_historical_data). Séances 2017–21. Une variation exige que les deux séances soient consécutives dans chacune des séries. On ne fabrique pas une réédition aux fermetures. Le VIX est la volatilité implicite du S&P 500 ; GVZ provient d'options sur l'ETF or GLD ; OVX provient d'options USO, lié aux contrats de brut américain et **pas un indice de volatilité Brent** ([Cboe 2008](https://cdn.cboe.com/resources/annual_reports/annualreport2008.pdf#page=13), [émetteur USO](https://www.uscfinvestments.com/uso)). Aucun de ces indices ne remplace un prix d'actif du bot.
+
+Sur **1 247 variations appariées**, 333 séances sans hausse, 372 avec une seule hausse, 313 avec deux et 229 avec trois. **106 séances** où l'or et le pétrole montent en volatilité sans hausse du VIX ; **122** où le VIX monte seul. Un témoin opérationnel doit mesurer cette largeur en plus du VIX isolé et à couverture égale. Total **228/1 247 (18,28 %)** de désaccords VIX contre majorité. Ce n'est pas de la direction de cours ni un signal BTC prouvé.
+
+SHA-256 du préfixe local borné de travail `4b589238fb020d30ea5cd80c706e9a9541b18518d0f7bb6524df7a92148ff22d`. Les trois archives restent en lecture seule et ne sont pas redistribuées. Diffusion point-in-time par séance non reconstruite ; première garde à minuit UTC et contrôle d'un jour en plus. Pas de valeur post-2021 dans le panel, ni cible, ni score.
+
+Rejeu : `python results/experiments/20261212_world_spx_gold_wti_iv_breadth/check.py`.
