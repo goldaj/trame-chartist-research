@@ -1,0 +1,3 @@
+# WORLD — Éprouver une seconde cotation directe USDt/USD
+
+Une requête publique Coinbase Exchange USDT-USD spot, granularité 86400, début 2021-04-28T00:00Z, fin 2021-12-30T00:00Z (borne des ouvertures exclusive dans le code), sans compte, sans autre repli en cas de refus. API horodate l'ouverture de la bougie, affecter une fermeture t+86400 et n'admettre que les barres OHLC valides, volume strictement positif, clôture avant 2022. Ne pas combler les trous. Vérifier nombre de dates distinctes et comparer les fermetures avec le fixing Coin Metrics en date réelle sur intersection, sans lire les cours BTC, ajuster ni publier les niveaux. Une place directe ne démontre ni l'absence de BTC dans l'agrégat ni l'autonomie économique de son marché.
