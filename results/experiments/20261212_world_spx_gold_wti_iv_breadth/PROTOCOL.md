@@ -1,0 +1,3 @@
+# WORLD — largeur de hausse de volatilité implicite
+
+Cboe natif uniquement : VIX, GVZ (options ETF or GLD), OVX (options USO, lié à WTI, pas Brent). Matching de séances UTC datées 2017–21 ; lire préfixes croissants, arrêter avant toute valeur en 2022. Pour une variation chaque paire de séances doit être consécutive dans chacune des trois séries source (pas de trou recréé), une publication gardée au minuit UTC suivant. Calculer nombre de marchés en hausse, exceptions deux en hausse sans VIX en hausse, et écart relatif du signe de ces trois variations sans direction BTC ni fit. Curseur HTTPS explicite, délais bornés, aucun niveau publié. Horloge précise non démontrée par les trois CSV. Cache local facultatif borné pour les pilotes ultérieurs.
