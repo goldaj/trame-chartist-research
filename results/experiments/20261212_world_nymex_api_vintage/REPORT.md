@@ -1,0 +1,5 @@
+# WORLD : l’API officielle CFTC ne répond pas à la sonde Brent
+
+[Protocole](PROTOCOL.md) · [Code](check.py). Une requête bornée à quatre dates de 2021 et au code NYMEX 06765T dans la [vue officielle 72hh-3qpy](https://publicreporting.cftc.gov/Commitments-of-Traders/Disaggregated-Futures-Only/72hh-3qpy) a renvoyé **HTTP 503**. Aucun triplet positions/intérêt ouvert reçu ou comparé. Ce statut ne prouve ni l’absence des données dans l’API ni une divergence d’édition.
+
+Les [quatre preuves historiques](../20261212_d1_brent_nymex_cot_identity/REPORT.md) et leurs dates restent utilisables uniquement dans ce périmètre. L’API aurait servi à étendre les valeurs ; même si elle revient, elle ne remplace pas l’horodatage de diffusion d’origine. Pour étendre la piste sans multiplier les sondes, privilégier la qualification des [fichiers annuels officiels](https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalCompressed/index.htm), puis chercher les preuves d’horloge séparément. N’utiliser que les éditions antérieures à la réserve. Aucun score, aucune donnée privée ou cas du bot.
