@@ -1,0 +1,7 @@
+# Bons 13/26 semaines : une journée, deux signaux
+
+[Protocole](PROTOCOL.md) · [Code](check.py). L'[ancienne API Fiscal Data](https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/treasury-securities-auctions-data) renvoie 52 adjudications à 13 semaines en 2021 avant le 30 décembre. Les **52** s'apparient aux **52** du lot [26 semaines](../20261212_d1_treasury_26week_archive/REPORT.md), par jour imprimé dans le nom des communiqués. Montants compétitifs réconciliés dans les deux séries. 104 résultats, mais **52 journées**, jamais 104 événements temporels distincts.
+
+Comparaison 26 moins 13 semaines : la demande/servi et la part servie aux indirects ont même sens 45 fois, des sens opposés **6 fois sur 52 (11,54 %)** et une égalité du ratio de couverture. Comparer à la place la part servie et le taux d'acceptation des indirects donne **36/52 écarts opposés (69,23 %)**. Les deux valeurs sont donc à conserver séparément comme candidats, sans conclure que l'écart de maturité rend BTC plus prévisible.
+
+46 journées ont une heure de clôture compétitive identique, 6 ne l'ont pas ; les PDF sont tous distincts. Un token construit avec les deux durées prend la disponibilité du **plus tardif** des deux résultats, pas l'heure de clôture du premier. Pas de preuve d'heure de publication ; garde au lendemain et vérification des communiqués pour un pilote. SHA-256 13 semaines : `ad20183f7a90fe77639a3d5a26bb0451f43e6e32ad550d4c661fb1cbd26fa525`. `python check.py <cache-13> <fichier-26-2021>`. Aucun score, aucune réserve.
