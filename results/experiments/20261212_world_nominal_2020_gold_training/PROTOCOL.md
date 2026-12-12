@@ -1,0 +1,3 @@
+# WORLD — Support nominal 2020 pour le témoin or/taux
+
+Ajouter seulement le CSV annuel Treasury de 2020 identifié dans le manifeste public et vérifier taille 17 912, SHA-256 edcf1c8be9622f3cd92eb7de1847aefc3977e2118e2ff9af67f46614a5c306a7, dates et unicité. Comparer les dates d'octobre à décembre aux taux réels de la méthode officielle HS extraits dans [le pilote or](../20261212_d1_real_yield_gold_interaction/REPORT.md), sur la période de chevauchement uniquement (ces réels ne couvrent pas toute 2020). Compter intersection et ruptures de continuité, pas de fit. Deux horloges au plus tard, provenance contemporaine non établie, aucun nouvel accès à 2022–26.
