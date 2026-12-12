@@ -1,0 +1,3 @@
+# H+1 — Transfert du pilote or × compensation
+
+Transposer les [bras J+1](../20261212_d1_gold_inflation_compensation/PROTOCOL.md) aux origines/cibles du [pilote H+1](../20261212_h1_real_yield_gold_interaction/PROTOCOL.md). Même nominal/réel apparié, mêmes origines et occultations que H+1, 2020 TRAIN / 2021 MONITOR et une heure d'écart pour les données PAXG, même marge de publication simulée. Contraste primaire ΔC×or avec les principaux effets additifs, taux réel×or comme réplique et témoin or retardé 24 h. Critères H+1 de direction contre CUT et contrôles, exposer séparément Brier sans promotion sur celui-ci. Taux identiques à J+1, pas deux validations indépendantes. Pas de nouveau prix BTC/or mixte, réserve 2022–26 fermée.
