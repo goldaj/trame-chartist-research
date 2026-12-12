@@ -1,0 +1,5 @@
+# Horloge du bloc monde : prêts de titres SOMA
+
+Avant toute jointure BTC, qualifier deux semaines ouvrées prédéfinies dans les mêmes mois que le pilote initial (1–4 juin et 4–8 octobre 2021). Un appel borné par semaine, archive officielle [Markets API](https://markets.newyorkfed.org/static/docs/markets-api.html). Un seul cycle, pas de fit, réserve intacte.
+
+Vérifier couverture des dates, type et unicité des enchères, release 12 h ET, close 12 h 15 ET, date/heure de lastUpdated telles que rapportées par l'API, maximum par jour, et empreinte des réponses. Rejeter date inhabituelle, mise à jour postérieure à 14 h ET et horaire non interprétable; le témoin alternatif à 15 h ET ne peut rendre disponible une édition rejetée. Le champ lastUpdated n'est pas une preuve indépendante de l'instant de première réception. [FAQ de la Fed de New York](https://www.newyorkfed.org/markets/sec_faq_07152020). Mesurer sur les seules éditions admissibles fréquence de rationnement et coïncidence du titre le plus cher avec les quantités non servies. Pas de données financières privées ni de série par titre publiée.
