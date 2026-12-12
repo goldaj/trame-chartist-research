@@ -1,0 +1,3 @@
+# J+1 — Un filtre limité aux annonces SPF peut-il atteindre 60 % ?
+
+Mesurer une borne oracle sur TWIN gelé et ses 1 826 cibles historiques avant 2022, puis le même calcul sur 2020–21 seulement. Utiliser les 16 dates de publication originales vérifiées, admettre à minuit New York le lendemain puis prendre la première origine UTC non antérieure ; aucune imputation prépublication. Deux portes prédéfinies : première origine admissible seule et trois origines UTC suivantes en comptant la première. Compter dates et erreurs par classe ; BA oracle corrige toutes les erreurs éligibles sans introduire d'erreurs. L'argument ne concerne ni un état lent, ni une source plus fréquente, ni une combinaison avec prix. Pas de modèle ni réserve.
