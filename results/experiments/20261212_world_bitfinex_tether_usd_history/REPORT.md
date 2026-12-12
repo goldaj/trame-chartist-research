@@ -1,0 +1,3 @@
+# WORLD — Bitfinex : API publique refusée pour la fenêtre USDt/USD
+
+[Protocole](PROTOCOL.md) 4042e4a. La requête publique conforme à la [documentation des bougies Bitfinex](https://docs.bitfinex.com/reference/rest-public-candles), journalière et limitée au 1er octobre 2020 – 31 décembre 2021, a reçu **HTTP 403**. On ne déduit ni absence de série ni erreur des valeurs : aucun corps de données vérifié. Arrêt sur cette route, sans contourner le refus. Le [trou Bitstamp 2020](../20261212_world_usdtusd_daily_coverage/REPORT.md) reste ouvert pour le ratio à monnaie commune. Les tests qui utilisent PAXG/USDT seul ne sont pas bloqués et ne prétendent pas convertir en USD. Code de la requête documenté, aucun cours ni fit, réserve fermée.
