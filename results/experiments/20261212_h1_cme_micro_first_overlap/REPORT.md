@@ -1,0 +1,9 @@
+# H+1 · Un premier conflit d’unités CME dès mai 2021
+
+Le [rapport CFTC TFF futures seuls au 4 mai](https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2021/futures/financial_lf050421.htm) contient déjà le micro (code 133742). Le [rapport CME au 11 mai](https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2021/futures/deacmesf051121.htm) confirme le niveau de la semaine précédente en soustrayant son changement publié : 5 203 − 2 238 = 2 965 lots micro, 8 259 − (−47) = 8 306 lots standard. Ces niveaux concordent sur deux lectures, mais les classifications de participants ne sont pas interchangeables entre formats.
+
+Sur cette transition, **+19,44 % en lots et −0,027 % en équivalent BTC** : la seconde valeur est quasi plate, pas un choc. Conversion : cinq BTC par standard, un dixième de BTC par micro, [fiche CME](https://www.cmegroup.com/education/courses/introduction-to-bitcoin/micro-bitcoin-futures-product-overview). Un décodeur ne devrait pas traiter une minuscule baisse d'exposition comme une baisse forte.
+
+Prudence d'horloge : le pied du TFF du 4 mai porte « Updated May 06 », alors que la [règle ordinaire](https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm) donne le vendredi, 7 mai dans cette semaine. Sans preuve d'une diffusion anticipée, retenir la plus tardive des deux dates, puis minuit UTC : **8 mai 00 UTC**. L'édition du 11 mai porte le 14 mai et peut être simulée à partir du **15 mai 00 UTC** sous la même garde. Ne pas attribuer aux deux semaines l'heure de clôture CME. Voir le [contrôle Juneteenth](../20261212_valid_cftc_juneteenth_release_clock/REPORT.md) pour le report documenté au lundi.
+
+Contrôle de provenance et d'horloge, sans score H+1 ni lecture de réserve. Le 4 mai est la première observation hebdomadaire après le [lancement du 3 mai](https://www.cmegroup.com/market-regulation/rule-filings/2021/4/21-155.pdf) ; aucun micro avant cela. Ni données payantes, ni données du bot, ni ordre.
