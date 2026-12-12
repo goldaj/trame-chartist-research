@@ -1,0 +1,3 @@
+# H1 : vérifier une reprise HTTP de l’archive de transactions
+
+Archive fixe [BTCUSDT 15 novembre 2021](../20261212_h1_executed_volume_source/REPORT.md), taille annoncée 19 484 535, préfixe 1 367 084 octets à ne pas lire comme observations. Essayer une requête avec plage [1367084, 2415659] et cap 1 MiB / 12 s. N'ajouter les octets au préfixe que si HTTP 206, Content-Range exact et au moins 1 048 576 octets (taille exacte), aucune réponse 200 ou redirection supposée. Aucune décompression avant taille complète et empreinte officielle vérifiée. Échec de plage → reprise stoppée, pas de cycle qui augmente ce budget. Pas de score ni de donnée réservée.
