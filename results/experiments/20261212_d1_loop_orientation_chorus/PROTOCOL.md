@@ -1,0 +1,5 @@
+# J+1 · Chœur des boucles causales
+
+Après le [test horaire](../20261212_h1_loop_erased_orientation/REPORT.md), transposer le parseur horaire figé, sans nouvelle quantification : ne garder par jour complet UTC que le vote des orientations (-/0/+), en comptant les fermetures dans les 24 observations au plus tard à l'origine. Zéro si égalité ou aucune fermeture non nulle ; comparaison d'opportunité à nombre d'événements non nuls >0, à orientation du jour précédent et à correction constante. La trajectoire reste continue d'une journée à l'autre mais n’utilise aucun point après la clôture ; une boucle est affectée uniquement au jour de fermeture.
+
+Cible direction BTC à la prochaine clôture UTC, référence TWIN et seuil inchangés. TRAIN 2017–18, avant le 25 décembre 2018 ; suivi 2019–21. Correction moyenne de résidu sur (direction TWIN, état), rétraction n+24, minimum 12 cas. Critères précision équilibrée, Brier, corrections et dégradations, bootstrap mensuel apparié. Même cohortes pour toutes les variantes. Contrôler que modifier les étiquettes du suivi ne change rien au modèle. Jamais de nouvelle lecture de réserve, ni de prix par cas, ni d'ordre.
