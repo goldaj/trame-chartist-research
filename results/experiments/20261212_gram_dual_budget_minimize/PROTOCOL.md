@@ -1,0 +1,3 @@
+# GRAM : minimiser la mémoire d’une découpe à deux budgets
+
+Alphabet {temps seul, X, Y}, cap de six pas, fermeture quand deux X et deux Y sont accumulés ou quand le cap est atteint ; consensus l’emporte si égalité. États accessibles par préfixe, compteurs saturés à deux, réinitialisation à la fermeture. Calculer les classes de bisimulation de l’automate de sortie pour trois contrats : date de fermeture seule ; date + raison ; date + raison + âge visible après chaque pas. Vérifier exhaustivement les mots de longueur 8 (et tous leurs préfixes), invariance déterministe de la table quotient, exemples d'états fusionnés et séparés selon la sortie. Aucun marché, score ou prétention à une nouvelle grammaire de marché complète.
