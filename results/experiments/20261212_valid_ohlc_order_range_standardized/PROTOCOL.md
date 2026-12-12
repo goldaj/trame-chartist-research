@@ -1,0 +1,3 @@
+# VALID — Le changement de couverture OHLC est-il seulement un changement d'amplitude ?
+
+Rejouer les cinq archives M1 [qualifiées](../20261212_valid_ohlc_extreme_order_coverage/REPORT.md). Barres non plates et à volume positif, mêmes SHA et contrôles. Écart relatif (10^4(H-L)/O) classé par seuils fixes 1, 3 et 10 pb inclusivement. Rapporter première extrémité garantie par classe, puis standardiser chaque année sur le mélange de classes du lot novembre 2021, sans imputer une éventuelle classe vide. Si l'écart de couverture persiste, il n'est pas expliqué par cette simple composition ; cause de microstructure ou précision de cotation non identifiée. Aucun label, modèle, stratification des scores ou réserve.
