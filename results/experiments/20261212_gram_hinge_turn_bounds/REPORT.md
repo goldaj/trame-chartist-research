@@ -1,0 +1,7 @@
+# GRAM — compter les changements de côté sans inventer les transits
+
+**512 triplets de clauses synthétiques** : les deux ordres de composition (gauche/droite) reproduisent exactement l’énumération des mots, bornes du nombre de bascules comprises, pour chaque couple premier/dernier côté. Après une clause vide le premier/dernier non vide reste inchangé. Le calcul n’a besoin que de comparer le dernier côté de la clause précédente au premier de la suivante.
+
+`LLHH` et `LHLH` ont autant de touches à chaque niveau, mêmes bords, mais **1 contre 3 bascules**. Inversement, connaître seulement les bornes 1 et 5 ne permet pas de dire que 3 est possible : l’ensemble `{LHHH,LHLHLH}` l’exclut. La parité n’apporte pas un champ distinct : elle est déterminée par les deux côtés extrêmes. Si l'on compte davantage que les extrémités, coder un intervalle conditionnel, pas un nombre ni une liste inventés.
+
+Pont nécessaire avant BTC : les mots admissibles doivent refléter précisément ce qui est connu/supposé du chemin intrabougie, et le maximum n’est pas borné par les seuls OHLC en temps continu. Cas synthétiques seulement ; aucun score. Protocole `501b348`, code `18d4880`, double rejeu `python check.py` identique. [Métriques](metrics.json).
