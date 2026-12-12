@@ -1,0 +1,5 @@
+# VALID — Même ordre de réception, mais pas les mêmes fenêtres
+
+[Protocole](PROTOCOL.md) 3110873. Rejouer depuis la racine des archives, `PYTHONPATH=. python check.py`, avec le [parseur Bitstamp](../../../research/s3r_exotic/bookstate_h1_286.py) qui vérifie l'empreinte du même extrait Tardis de juillet 2019. On ignore le snapshot et l'accusé de souscription, ne lit que les deux temps numériques des messages.
+
+Les **31 mises à jour** ont 30 relations adjacentes strictement croissantes sur **les deux** horloges. 31 groupes de réception, pas d'égalité, pas de recouvrement ni d'inversion dans cette minute. Pourtant [le contrôle précédent](../20261212_valid_bitstamp_clock_seconds_scan/REPORT.md) trouvait **6 coupures sur 11** où l'heure marché faisait entrer en avance des messages non encore reçus. Une grammaire qui encode seulement l'ordre de cette minute est donc moins fragile que celle qui fait fermer un token à une seconde UTC, sans que cela valide l'ordre sur une autre minute. Même extrait, pas une réplication externe ni une preuve de biais commun. Aucun cours, prédiction ou réserve.
