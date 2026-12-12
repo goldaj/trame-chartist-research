@@ -1,0 +1,3 @@
+# VALID · Stabilité des résultats ZEC à J+1
+
+Rejouer les décisions gelées du [désaccord ZEC à J+1](../20261212_d1_zec_guarded_disagreement/REPORT.md), sans nouveau fit, et comparer l’écart à TWIN après retrait d’un mois entier, puis après retrait de chacune des décisions qui change. Retirer exactement les mêmes origines chez le candidat, TWIN et le témoin volontairement retardé ; ne choisir aucune sous-période ni nouvelle variante. Mesurer aussi la précision équilibrée séparée entre les deux classes via le nombre de corrections et dégradations par classe. Diagnostics descriptifs sans nouvelle réserve ; publier seulement agrégats, aucun statut de compte, aucun ordre.
