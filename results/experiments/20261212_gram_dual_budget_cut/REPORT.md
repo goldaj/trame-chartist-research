@@ -1,0 +1,7 @@
+# GRAM — la cause d’une coupe n’est pas réductible à sa durée
+
+Sur **6 561 mots synthétiques**, conservation et causalité ont passé **59 049 vérifications de préfixes**. Sur 13 266 clôtures : 5 856 au seul budget de mouvement (44,14 %), 4 290 au seul budget de temps (32,34 %), et 3 120 aux deux (23,52 %). Le découpage est identique à la cadence fixe dans 2 079 mots (31,69 %) et au témoin à durée maximale dépendante du dernier contenu dans 2 001 (30,50 %). Ces fréquences sont celles d’un vocabulaire ternaire exhaustif, pas des fréquences de marché.
+
+Cas discriminant plus strict que le protocole : `[-1,-1,0,-1,-1,-1,0,0]` et `[-1,-1,0,0,-1,-1,-1,0]` ont exactement le même histogramme, le même déplacement total et les mêmes deux frontières en 4 et 6. Pourtant la première est étiquetée « deux budgets atteints » dans le premier mot et « temps seul » dans le second. On peut donc ablater **le type de frontière sans toucher aux dates ni à la durée** : le premier test de marché devrait faire cette ablation avant de comparer des découpages différents. Elle ne prouvera pas que changer les frontières aide ; pour cela il faut aussi comparer à des durées appariées.
+
+Protocole `0f653a8`, code `1b14379`, deux relectures `python check.py` identiques. [Résultats agrégés](metrics.json). Aucun fit/prix ni score BTC.
