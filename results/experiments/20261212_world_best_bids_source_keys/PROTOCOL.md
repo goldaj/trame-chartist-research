@@ -1,0 +1,3 @@
+# WORLD — Reconnaître la première colonne et réessayer la limite
+
+Compléter [probe précédent](../20261212_world_best_bids_str_layout/REPORT.md), sans téléchargement complet. Quatre requêtes maximum, 16 Kio chacune, mêmes vérifications HTTP, domaines identiques, au plus 10 secondes chacune. Dans la tête, dénombrer format des entrées textuelles (paires de devises, noms génériques de places, identifiants) et nombre de valeurs uniques, sans les imprimer sauf codes de catégories publics attestés. Tester les mêmes pas sur une plage centrale alignée sur 15 et aux 16 enregistrements avant l’offset candidat 210 123 645. En cas d’échec enregistrer le statut; réponse mal alignée ou code de retour invalide n’est pas preuve de longueur variable. Aucun prix ni score.
