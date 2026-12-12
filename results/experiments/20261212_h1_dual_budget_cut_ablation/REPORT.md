@@ -1,0 +1,7 @@
+# H+1 — la cause de coupe à deux budgets ne bat ni CUT ni la découpe seule
+
+Sur **2 855 heures** de novembre 2018–21, avec le même découpage dans les bras et un embargo à l'origine des données M1, CUT **55,866 %**, découpe sans cause **55,341 %**, cause de coupe **55,025 %**, détails d’activité et budgets bruts **55,341 %**. La cause perd **0,841 point** face à CUT (IC95 hebdomadaire apparié [−1,728 ; −0,018] pt) et **0,315 point** face au socle (IC [−1,078 ; +0,341] pt). Elle répare 77 erreurs et en ajoute 101. Brier 0,246374 contre 0,246254 pour CUT. Le lot perd une heure de plus que le parseur 5/20 min : ici, il faut 61 clôtures minute consécutives.
+
+**Le témoin tourné ne désynchronise pas réellement l’information.** Il modifie 1 857 vecteurs, mais applique la même permutation de colonnes à toutes les origines TRAIN et SCORE. Avec standardisation et ridge logistique, chaque coefficient tourne avec sa colonne : mêmes décisions et Brier à l’arrondi près. Le témoin est une vérification d’invariance du modèle, pas un témoin négatif. Si le test est repris, figer avant calcul des permutations différentes suivant l’origine, ou déplacer les causes entre tokens de durée comparable à partir d’origines strictement passées. Le résultat sous CUT et l’ablation sans cause demeurent informatifs ; pas de retravail post-score du lot.
+
+Protocole avant score `5b37f7f`, code `838364e`, deux relectures CPU identiques. Horloge UTC, fixture de coupe et mutation du futur passent. [Programme](check.py) · [Agrégats](metrics.json). Réserve fermée.
