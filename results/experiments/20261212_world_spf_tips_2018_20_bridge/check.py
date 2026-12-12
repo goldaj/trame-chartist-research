@@ -1,0 +1,68 @@
+import json,csv
+import xml.etree.ElementTree as ET
+from collections import Counter
+from datetime import datetime,date,timedelta
+from decimal import Decimal
+from hashlib import sha256
+from pathlib import Path
+from statistics import median
+
+def read(p,pin):
+    raw=Path(p).read_bytes()
+    assert sha256(raw).hexdigest()==pin
+    return raw
+
+def bp(x):
+    y=Decimal(x)*100
+    assert y==int(y)
+    return int(y)
+
+def s(x):return int(x>0)-int(x<0)
+
+if __name__=="__main__":
+    n={}
+    raw=read("tmp-world-nominal-alias/2010-2019.csv","a9278f347b48b819d68f91961e3e1a18431514ae3763ef888cc9f1bdb064b254")
+    for x in csv.DictReader(raw.decode("utf-8-sig").splitlines()):
+        d=datetime.strptime(x["Date"],"%m/%d/%y" if len(x["Date"].split("/")[-1])==2 else "%m/%d/%Y").date()
+        if 2015<=d.year<=2019 and x["10 Yr"] not in ("","N/A"):
+            assert d not in n
+            n[d]=bp(x["10 Yr"])
+    real={}
+    for year,pin in [(2015,"64cf48685d41c5ebc8292862cb6b291f9da19bbe497ff13f878c61e4823194e1"),
+                     (2016,"88dc26cb5fe76e60ff2c53ab2b0f06621e5c0f079f1e4b3bbe8f205c7ba56a29"),
+                     (2017,"a4379b97527ec15e8ca7fb62c8939b066ab7956cd9afa07a6458a2fa9c433e2d")]:
+        for node in ET.fromstring(read(f"rate-treasury-pre2022/{year}.xml",pin)).iter():
+            if node.tag.rsplit("}",1)[-1]!="properties": continue
+            z={ch.tag.rsplit("}",1)[-1]:ch.text for ch in node}
+            d=date.fromisoformat(z["NEW_DATE"][:10])
+            assert d.year==year and d not in real
+            if z.get("TC_10YEAR"):real[d]=bp(z["TC_10YEAR"])
+    def csv_rate(path,pin,column):
+        out={}
+        for x in csv.DictReader(read(path,pin).decode("utf-8-sig").splitlines()):
+            d=datetime.strptime(x["Date"],"%m/%d/%y" if len(x["Date"].split("/")[-1])==2 else "%m/%d/%Y").date()
+            assert d.year<=2020 and d not in out
+            if x[column] not in ("","N/A"):out[d]=bp(x[column])
+        return out
+    R=csv_rate("tmp-world-spf-tips-bridge/real.csv","9014b3a8fcdca314c9555d95a28d6056f67dfabad866f7d31f0650e8228d413c","10 YR")
+    assert all(R.get(d)==v for d,v in real.items())
+    n.update(csv_rate("tmp-world-nominal-alias/2020.csv","edcf1c8be9622f3cd92eb7de1847aefc3977e2118e2ff9af67f46614a5c306a7","10 Yr"))
+    e=[(date.fromisoformat(d)+timedelta(days=1),v) for d,v in [
+        ("2017-11-13",220),("2018-02-09",225),("2018-05-11",230),("2018-08-10",220),("2018-11-13",221),
+        ("2019-03-22",220),("2019-05-10",220),("2019-08-09",220),("2019-11-15",220),
+        ("2020-02-14",220),("2020-05-15",214),("2020-08-14",203),("2020-11-16",212)]]
+    all_=[]
+    for d in sorted(n.keys()&R.keys()):
+        if d.year<2018:continue
+        rel,E=max(x for x in e if x[0]<=d)
+        all_.append((d,rel,E,n[d]-R[d],n[d]-R[d]-E))
+    print(len(real), sorted(d.isoformat() for d in n.keys()^R.keys() if 2018<=d.year<=2020),{y:median(x[4] for x in all_ if x[0].year==y) for y in range(2018,2021)})
+    runs=[(a,b) for a,b in zip(all_,all_[1:]) if (b[0]-a[0]).days<=4]
+    diff=[(b[3]-a[3],b[4]-a[4]) for a,b in runs]
+    same=[b[2]-a[2] for a,b in runs if b[1]!=a[1] and b[1].year==a[1].year]
+    print(json.dumps(dict(sessions=Counter(x[0].year for x in all_),editions=len({x[1] for x in all_}),
+        ages=[min((x[0]-x[1]).days for x in all_),max((x[0]-x[1]).days for x in all_)],
+        W=[min(x[4] for x in all_),median(x[4] for x in all_),max(x[4] for x in all_)],
+        changes=sum(a!=b for a,b in diff),total_transitions=len(diff),
+        sign_diff=sum(s(a)!=s(b) for a,b in diff),opposed=sum(a*b<0 for a,b in diff),
+        same_horizon=[same.count(0),sum(x>0 for x in same),sum(x<0 for x in same)])))
