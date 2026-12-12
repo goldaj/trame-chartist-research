@@ -1,0 +1,3 @@
+# Audit VALID — sensibilité de la coupe au seul arrondi
+
+Rejouer les deux piles signées sur les mêmes bougies pour les cinq années de monitoring pré-2022, sans lire les cibles. Comparer quantification des corps 1 bp (référence), 0,1 bp et 5 bp, sans changer signe, règle ou seuil de retrait, sauf zéros effectivement créés par l'arrondi. Même réinitialisation aux trous. Statistiques : heures zéro, nombre de frontières, intersections signées et durée exacte parmi la référence. Vérifier la réexécution des comptes 1 bp sur deux janvier déjà publiés par le code de base, fixture d'un quasi-égal qui crée ou supprime une frontière, et invariance des sorties passées à un suffixe. Pas de score ni sélection de précision.
