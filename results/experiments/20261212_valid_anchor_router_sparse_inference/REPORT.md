@@ -1,0 +1,7 @@
+# VALID — Quatre corrections nettes, réparties mais rares
+
+Rejeu à l’identique sur 17 520 heures : **6 réparations et 2 dégradations**, huit semaines et **sept mois touchés** sur 24. Retirer un mois quelconque laisse un gain BA descriptif positif (+0,018 à +0,030 point) : aucune édition mensuelle unique ne porte le résultat. Sous la symétrie conjointe supposée par le test, le contraste de BA exact par échange de signes de mois est égal ou supérieur à l’observé pour 4/128 configurations (p unilatérale **0,03125**). Un binomial naïf (toutes bascules indépendantes et non pondérées) donne **0,14453**. Ces tests ne posent pas la même hypothèse : le premier conserve les poids de classe et lie les bascules du même mois. Le premier ne corrige pas la sélection parmi les nombreuses recherches et ne valide pas l’hypothèse de symétrie sur des mois de marché.
+
+Conclusion : ne pas confondre absence de concentration sur un mois avec robustesse de marché. Le signal est minuscule et le verdict varie avec le traitement d’une poignée de bascules. Garder la règle gelée, sans ajuster son seuil ni ouvrir la réserve. Préférer un nouveau observable indépendant ou un lot préspécifié nouveau.
+
+Rejouer depuis le bac, `PYTHONPATH=. OPENBLAS_NUM_THREADS=1 python /chemin/check.py`, [routeur gelé](../20261212_h1_anchor_disagreement_router/check.py) renommé `router_input.py`, mêmes quatre dépendances que lors du pilote. [Protocole](PROTOCOL.md). Aucun score sur 2022–26.
