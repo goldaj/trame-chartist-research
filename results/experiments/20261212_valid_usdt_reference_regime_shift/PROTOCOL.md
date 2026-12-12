@@ -1,0 +1,5 @@
+# VALID — Stabilité du proxy USDt entre générations d'entraînement
+
+Avant toute lecture des niveaux : tester si allonger TRAIN à 2017–2019 revient à ajouter la même distribution que 2020/2021. Rejouer les deux lots Coin Metrics PriceUSD pré-2022, vérifiés SHA-256 selon leurs rapports. Grouper par **année du fixing**, date étiquetée +1 jour UTC. Pour chaque année, rapporter effectif, médiane et 90e percentile du niveau en valeur absolue (log de l'écart à 1 en pb), fraction des écarts ≥10 et ≥50 pb, et mêmes fractions pour variation d'un jour consécutif. Ne pas franchir l'année pour les variations. Contrôle : niveau et variation ne sont pas interchangeables ; ne pas sélectionner un seuil sur les données. Effectifs, statistiques et limites publiés sans série brute.
+
+Ce n'est pas un backtest BTC. Les prix de référence sont recalculés aujourd'hui et l'heure de diffusion ni les vintages ni les constituants historiques ne sont établis. Résultat descriptif, sans optimisation ni ouverture de réserve.
