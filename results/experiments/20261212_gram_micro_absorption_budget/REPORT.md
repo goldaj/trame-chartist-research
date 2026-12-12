@@ -1,0 +1,7 @@
+# GRAM · Le marché micro absorbe-t-il un écart de composition ?
+
+[Contrôle synthétique](check.mjs) · [Données à qualifier](../20261212_d1_cftc_micro_api_reconciliation/REPORT.md). Les variations de standard et micro sont toutes deux exprimées en BTC. Quand leurs signes s'opposent, ouvrir un budget égal au plus petit des deux écarts absolus ; retenir le signe micro d'ouverture. Chaque **édition suivante** retire du budget la variation micro projetée sur ce signe. Émettre au premier retour de ce budget à zéro (ou en dessous) au plus tard à la quatrième observation, ouverture comprise. Une absence réinitialise ; aucune heure intercalaire ne compte comme nouvelle édition. Ce budget est un résumé du chemin, pas une position de marché.
+
+Exemple : avec variations (8,−2), (2,−1), (1,−1), le budget se ferme à la troisième édition. Avec (8,−5), (2,−1), (1,−1), les mêmes six signes ne suffisent pas à le fermer. Le témoin doit conserver les mêmes variations et le même ordre de calendrier, mais par exemple ouvrir sur un seuil de compte sans dette d'amplitude. Le périmètre synthétique de **279 936** entrées produit 157 640 émissions ; tous les préfixes sont stables et un changement d'unité commun aux deux voix ne change rien.
+
+Avant un score : confirmer les données d'époque, compter la couverture réelle, et abandonner le signal comme correcteur autonome si le nombre d'événements est insuffisant. Il n'y a pas de prix, de score BTC, de lecture de réserve, ni de nouvelle entrée au registre.
