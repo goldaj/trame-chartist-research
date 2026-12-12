@@ -1,0 +1,3 @@
+# VALID : les certificats OHLC multi-échelles sont-ils de nouveaux champs ?
+
+Contrôler la formule du [pilote H1](../20261212_h1_ohlc_travel_certificate/REPORT.md) par un oracle de trajets à deux ordres d’extrêmes. Sur toutes suites de trois bougies aux niveaux symboliques 0,1,2, vérifier non-négativité de la perte de borne par agrégation, concordance de la borne concaténée avec l’oracle et décomposition exacte des pertes par paires successives, avec sauts interbougies inclus. Compter aussi les collisions de l’OHLC agrégé avec plusieurs pertes possibles. Limite à documenter : pas de borne supérieure de la longueur réelle si nombre de retournements libre. Aucun fit, prix ou label.
