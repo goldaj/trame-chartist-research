@@ -1,0 +1,3 @@
+# WORLD — Combler 2018–2020 entre les lots d'enquête et de taux
+
+Une requête au CSV réel Treasury couvrant strictement 2011–2020, publiée par le Trésor. Comparer 2015–2017 point par point aux XML déjà vérifiés, puis apparier au nominal Treasury et aux éditions SPF 2018–2020 (premier minuit local suivant la date). Ne pas traiter des lignes dans le passé comme un journal de l'heure initiale. Vérifier dates, maturité 10 ans, absence de trous de jointure, transitions de niveau du contraste nominal−TIPS−SPF par année et nombre d'éditions ; aucune lecture BTC, régression ni réserve. Si la requête échoue, consigner sans élargir aux fichiers comprenant 2022–26.
