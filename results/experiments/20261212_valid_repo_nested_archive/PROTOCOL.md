@@ -1,0 +1,3 @@
+# Repères repo : audit d'archive élargie
+
+3 requêtes bornées à 800 kB pour TGCR/BGCR/SOFR, strictement du 2 avril 2018 au 30 décembre 2021 (publication attendue pré-2022, à qualifier séparément). Vérifier que l'API renvoie tout et non une page implicite : première et dernière séance, dates communes, lignes uniques et ordre des quantiles. Compter les révisions signalées, la redondance des médianes et événements « médianes égales/qu.99 différents », les violations de monotonicité des queues entre périmètres, et les symboles A/B selon la règle GRAM. Un écart long ou une absence n'est pas assimilé à une fermeture attestée. Données de transactions datées, aucune heure de publication par ligne ne sera supposée à ce stade. Pas de BTC/fit, réserve fermée.
