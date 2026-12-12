@@ -15,4 +15,5 @@ def check(d):
             v=urlsplit(urljoin(u,loc)) if loc else None
             return dict(code=r.code,host=v.hostname if v else None,https=(v.scheme=="https") if v else None,query=bool(v.query) if v else None, path_looks_right=all(x in unquote(v.path).lower() for x in ("bitstamp","quotes",d,"btcusd")) if v else None)
     except URLError as e:return {"error":type(e.reason).__name__}
+    except TimeoutError:return {"error":"TimeoutError"}
 if __name__=="__main__":print(json.dumps({d:check(d) for d in ("2019/07/01","2021/07/01")}))
