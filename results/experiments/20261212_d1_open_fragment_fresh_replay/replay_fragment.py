@@ -12,23 +12,34 @@ H=3600
 D=86400
 END=1640995200
 
-def memory(sign,mode):
-    q=deque()
-    for i,s in enumerate(sign):
-        if not s:continue
-        if q and q[0][1]!=s:
-            if mode=="pile":q.pop()
-            else:q.popleft()
-        else:q.append((i,s))
-    assert len(q)==abs(int(np.sum(sign)))
-    if not q:return np.array([-1.,-1.,-1.])
-    ages=[(23-i)/23 for i,s in q]
-    return np.array([min(ages),np.median(ages),max(ages)])
+ALPH=(-1,0,1)
+def parse(seq,mode):
+    j=0; buf=[]; num=0; abc=set(); out=[]; T,M=(4,3)
+    for i,x in enumerate(seq,1):
+        assert x in ALPH
+        buf.append(x)
+        if x:num+=1;abc.add(x)
+        hit_t=i-j>=T
+        hit_m=mode=="dual" and num>=M
+        if not (hit_t or hit_m):continue
+        reason="both" if hit_t and hit_m else "time" if hit_t else "motion"
+        out.append((j,i,tuple(buf),reason,T,M))
+        T,M=(6,2) if len(abc)==1 and mode!="fixed" else (4,3)
+        j=i;buf=[];num=0;abc=set()
+    return tuple(out),(j,tuple(buf),T-len(buf),M-num)
+
 
 def encode(r):
-    s=np.where(abs(r)>1,np.sign(r),0)
-    x=np.r_[(s==1).mean(),(s==-1).mean(),(s==0).mean(),r.sum()/100,np.mean(abs(r))/100,np.median(r)/100]
-    return [x,np.r_[x,memory(s,"pile")],np.r_[x,memory(s,"file")],np.r_[x,memory(np.roll(s,12),"pile")]]
+    s=tuple(int(x) for x in np.where(abs(r)>5,np.sign(r),0))
+    q,fr=parse(s,"dual")
+    z=q[-3:]; base=[0,0,0]*(3-len(z))
+    for a,b,*_ in z:base.extend([(b-a)/6,r[a:b].sum()/50,1])
+    i,n=fr[0],len(fr[1])
+    assert i==24-n
+    base.append(n/6)
+    def pair(z):return [z.sum()/50,np.abs(z).sum()/50]
+    x=np.array(base)
+    return [x,np.r_[x,pair(r[i:])],np.r_[x,pair(r[i-n:i])],np.r_[x,pair(r[-4:])]]
 def features(t0,z,prices):
     want=t0-H*np.arange(25,0,-1)
     j=np.searchsorted(z,want)
