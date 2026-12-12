@@ -1,0 +1,5 @@
+# Relais des queues à médianes identiques
+
+Événement : tous les taux médians publiés sont égaux, mais les écarts adjacents du 99e centile sont tous deux non négatifs et au moins un est strictement positif. Étiqueter A si l'écart TGCR→BGCR est supérieur à BGCR→SOFR, B pour l'inverse, = pour égalité. Un fragment commence au premier A/B et se ferme sur l'autre en au plus deux nouvelles éditions, avec ordre AB/BA ; date absente non résolue = rupture, expiration et absence de signal distinctes. Si la médiane se sépare ou une queue s'inverse, le fragment se ferme sans relais. Le symbole ouvert à l'instant de prévision ne reçoit pas de durée future. Un événement de clôture n'est pas réutilisé comme ouverture.
+
+Fixture : opposer deux flux à mêmes extrémités, mêmes médianes, mêmes totaux de bouts et même nombre d'A/B mais ordre inverse ; énumérer 5^6 suites (A,B,égalité,rupture,manquant), vérifier invariance de préfixe et ordre des sorties. Témoins : marque de tension terminale et sac d'A/B, puis cadence fixe. Appliquer à titre illustratif aux cinq dates du premier audit, sans accès BTC ni inférence de performance.
