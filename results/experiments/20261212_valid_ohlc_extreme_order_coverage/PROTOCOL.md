@@ -1,0 +1,3 @@
+# VALID — Quel ordre OHLC est réellement identifié sur des bougies M1 ?
+
+Contrôler la [fixture](../20261212_gram_ohlc_extreme_order_identifiability/REPORT.md) sur les cinq archives Binance spot BTC/USDT de novembre 2017–21 déjà épinglées. Ni labels ni modèle. Valider OHLC, clôtures M1 et timestamps, volume strictement positif ; exclure les barres plates du dénominateur de l'ordre et publier leur proportion. Avec décimales exactes, compter les quatre états `premier garanti` × `dernier garanti`, puis le nombre de signes de corps qui contredisent la règle naïve « hausse ⇒ bas d'abord », lorsqu'un premier extrême est réellement forcé. Rapporter les années séparément et jamais d'extrapolation à l'ordre exact des transactions non observées. Pas de prix brut, ni de réserve.
