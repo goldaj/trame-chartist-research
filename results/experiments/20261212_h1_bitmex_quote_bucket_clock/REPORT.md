@@ -1,0 +1,5 @@
+# H+1 : accès refusé à l’agrégat de carnet BitMEX
+
+[Protocole](PROTOCOL.md) · [Code](check.py) · [État de la sonde](METRICS.json). La requête publique bornée pour les clôtures minute XBTUSD du 4 janvier 2021 a renvoyé **HTTP 403**. Conformément au protocole, le lot horaire n’a pas été demandé. **Aucune observation, aucune comparaison de signes ni prévision.** Ce refus mesure l’accessibilité de cette route depuis l’environnement de recherche, pas l’existence de la donnée sur la plate-forme.
+
+La [documentation BitMEX](https://docs.bitmex.com/api-explorer/get-quote-bucketed) distingue fin d’agrégat et début de période, mais ne permet pas de substituer la taille à la meilleure limite horaire à une série de tailles minute ni de prouver l’heure de réception de 2021. Ne pas répéter cette requête ni remplacer la quantité en attente par le volume exécuté. Si la bibliothèque contient déjà une archive de cotations acquise avec les droits nécessaires, la qualifier par provenance, unité et horloge avant tout essai. Aucun prix, compte, ajustement ou accès à la réserve.
