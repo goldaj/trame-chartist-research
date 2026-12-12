@@ -1,6 +1,6 @@
 # H1 — La largeur on-chain varie autrement que le flux de transactions
 
-[Protocole avant analyse](PROTOCOL.md) · [Code](check.py). Requête communautaire [Coin Metrics](https://docs.coinmetrics.io/getting-started), `community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=AdrActCnt%2CTxCnt&frequency=1d&start_time=2021-01-01&end_time=2021-12-31&page_size=366`. Un seul export, **365 dates UTC consécutives**, livres positifs valides, pas de pagination ni donnée 2022+. Empreinte SHA‑256 : `29cdf1ab53b44df33a522080e4af06a0f616ca3690406a28cccf9f7b8f0ee378`. Ce sont des comptes d'adresses, pas de personnes. `AdrActCnt/TxCnt` est un ratio agrégé, pas une mesure de participants uniques par transaction.
+[Protocole avant analyse](PROTOCOL.md) · [Code](check.py). Requête communautaire [Coin Metrics](https://docs.coinmetrics.io/getting-started), `community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=AdrActCnt%2CTxCnt&frequency=1d&start_time=2021-01-01&end_time=2021-12-31&page_size=366`. Un seul export, **365 dates UTC consécutives**, deux comptes strictement positifs sur chaque date, pas de pagination ni donnée 2022+. Empreinte SHA‑256 : `29cdf1ab53b44df33a522080e4af06a0f616ca3690406a28cccf9f7b8f0ee378`. Ce sont des comptes d'adresses, pas de personnes. `AdrActCnt/TxCnt` est un ratio agrégé, pas une mesure de participants uniques par transaction.
 
 | Comparaison au changement du nombre de transactions | Toutes les 364 transitions | Vers jour de semaine (260) | Vers samedi/dimanche (104) |
 |---|---:|---:|---:|
