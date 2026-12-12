@@ -1,0 +1,15 @@
+# TRAME · Taux réels US : niveau, choc et pente
+
+Consigne de Jason du 12 décembre, 10 h 02–09 (Strasbourg). Travailler en plus du reste sur H+1 et J+1. Référence macro : taux réel 10 ans des [TIPS du Trésor américain](https://home.treasury.gov/treasury-daily-interest-rate-xml-feed), maturité constante. Origines Bitstamp pré-2022, CUT et TWIN d’origine, cohortes complètes. Fenêtre source 2012–21 uniquement. Conserver intégrité binaire des archives, compte par année, 5/10/30 ans et absence par champ. La date de cotation seule n’est pas une preuve de disponibilité. Garde primaire prudente et explicitement **hypothétique** de 06:00 UTC du lendemain calendaire ; attendre davantage pour le témoin. Expirer après 4 jours depuis la garde. Pas de jointure par jour de cible, de cours anticipé ou d’interpolation. Deux régimes de méthodologie [officiels](https://home.treasury.gov/policy-issues/financing-the-government/yield-curve-methodology-change-information-sheet) : conserver les rendements officiels, neutraliser la traversée de la date effective du 6 décembre 2021 dans les variations (repli repère commun), ne pas recoder la méthode rétrospectivement.
+
+## Premier essai à budget fixe
+
+Ajustement unique avant 2017 (D1 embargo vingt jours, H1 fin 2016). Mêmes origines et standardisation TRAIN, logistique C=.1, écart d’intercept, correction commune quart-logit bornée. Comparer repère ; niveau 10 ans ; variations 1 et 5 séances du 10 ans en points de base ; pentes 10−5 et 30−10 ; tout ensemble ; horloge seule (âge et jour de semaine de la dernière mesure valide) ; tout avec une séance supplémentaire de retard. Taux signés : jamais de % d'évolution divisé par un taux qui traverse zéro. Même support pour tous ; si fichier annuel manque ou ne peut être vérifié, pas de fit du panel complet. Brier, BA, différences vs repère et témoin retardé avec IC 95 % par mois, réparations et nouvelles erreurs, couverture et dates d'apprentissage disjointes. D1 précontrôle clôture UTC réel. Aucun test de rentabilité, aucun ordre, aucun accès 2022–26.
+
+## Suite
+
+1. Contrôle distinct : rendement nominal 10 ans et compensation d'inflation à maturité comparable. Ne pas traiter 10 ans nominal, TIPS 10 ans et leur différence comme trois sources indépendantes.
+2. Taux réel ex ante estimé séparément par la [Fed de Cleveland](https://www.clevelandfed.org/indicators-and-data/inflation-expectations), mensuel, seulement en millésimes disponibles d’époque ; comparer désaccord avec 10 ans TIPS et court terme réel par anticipations à horizon comparable. Ne pas confondre inflation attendue avec CPI connu pour les douze mois passés ; si on teste ce dernier, le nommer proxy ex post et employer première publication.
+3. Vérifier si pente/aplatissement ou chocs de taux réels apportent une information indépendante dans les comparaisons BTC/or et token monde. Faire des ablations, ne pas promouvoir sur un sous-échantillon choisi après résultat.
+
+Le fichier comparatif des deux méthodes, limité à l’exercice fiscal 2021, permet un contrôle indépendant de sensibilité des lettres près de zéro sans ajuster de modèle.
