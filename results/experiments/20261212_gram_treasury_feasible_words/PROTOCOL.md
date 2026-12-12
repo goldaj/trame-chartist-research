@@ -1,0 +1,5 @@
+# GRAM — Alphabet réalisable pour une décomposition de taux
+
+Fixture constructive, sans séries de marché ni BTC. Quand les deux taux 10 ans N et R sont arrondis au point de base par édition, leur variation latente est dans le rectangle [ΔN−1,ΔN+1] × [ΔR−1,ΔR+1], sous hypothèse d'arrondis indépendants et bornés. L'écart C=N−R n'a pas une erreur indépendante. Un token décrit **l'ensemble** des triplets de signes (N,R,C) admissibles, et le plus tardif des deux horodatages de disponibilité. Pas de nouveau token si une seule composante est présente ou une composante n'a pas l'identifiant de la même édition ; la durée et les éditions ne sont pas modifiées.
+
+Comparer au produit cartésien des trois ensembles marginaux et à un témoin plus fort qui intersecte ce produit avec les signes globalement possibles de N=R+C. Grille exhaustive des variations affichées −4..+4 pb ; vérifier que l'alphabet est invariant à la négation simultanée et que les frontières d'arrondi ne sont pas écrasées. Mesurer les mots fantômes, plus une fixture ordre de réception / modification de futur. Aucun ajustement et aucune conclusion directionnelle.
