@@ -1,0 +1,3 @@
+# WORLD — Étendre la référence USDt avant 2020 sans changer de source
+
+Une requête Coin Metrics Community PriceUSD du 1 janvier 2017 au 30 septembre 2020 étiquetés. Valider actif, unicité, dates à minuit UTC, valeur positive, et [date de fixation au lendemain](https://coverage.coinmetrics.io/asset-metrics/PriceUSD). Raccorder par dates d'étiquette au [lot suivant](../20261212_world_usdtusd_community_reference/REPORT.md), sans chevauchement ni interpolation. Quantifier couverture par année et si possible le nombre de mois disponibles TRAIN avant 2020, sans fabriquer de valeurs ou la vraie disponibilité temporelle. Aucun ajustement ou cours brut exporté, réserve fermée.
