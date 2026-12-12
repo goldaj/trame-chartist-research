@@ -1,0 +1,5 @@
+# J+1 — la lecture robuste à une heure de décalage n’améliore pas la direction
+
+**1 826 jours**, la fenêtre la plus récente arrêtée une heure avant la décision UTC. TWIN **54,521 %**, lecture centrale **53,648 %**, consensus des trois alignements **53,588 %**, fiabilité interne seule **52,394 %**, trois fenêtres brutes **52,614 %**. Le consensus répare 59 erreurs et en crée 75. Écart face à TWIN **−0,932 pt** (IC95 mensuel [−2,203 ; +0,419] pt), et face à la lecture centrale **−0,059 pt** (IC [−1,149 ; +1,002] pt). Le Brier est légèrement meilleur que TWIN (0,247646 vs 0,247736), mais sans progrès directionnel. La stabilité de signe face au décalage est bien distincte de la fiabilité interne en fixture ; il reste à établir que des décisions plus stables sont des décisions plus justes.
+
+Protocole avant score `f0ac3cd`, code `adcde0c`. Garde UTC passée, largeurs 4/12/12/12 vérifiées avant fit, source et huit matrices épinglés, deux exécutions identiques. [Programme](check.py) · [Agrégats](metrics.json). Réserve fermée.
