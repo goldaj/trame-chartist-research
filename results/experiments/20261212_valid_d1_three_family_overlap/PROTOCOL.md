@@ -1,0 +1,3 @@
+# VALID : les trois familles D1 du soir réparent-elles des erreurs différentes ?
+
+Rejouer les bras déclarés d'intérêt (pas les meilleurs après sélection) : grandes amplitudes TRAIN, verrou par époques, excursions réelles. Asserts identité des 1 826 origines et des labels, seuil et probabilités TWIN, scores précédents. Compter intersections et union des réparations et des nouvelles erreurs par classe ; traduire l'union des réparations en plafond oracle si on ne prenait que les bons changements. Comme tests descriptifs non entraînés, vote sur au moins deux des trois changements et n'importe quel changement ; rapporter sans ajuster. Une union ne signifie pas trois sources indépendantes : même marché et mêmes dates. Aucun accès à la réserve ni publication par origine.
