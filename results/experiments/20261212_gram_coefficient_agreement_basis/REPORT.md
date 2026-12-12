@@ -1,0 +1,5 @@
+# Le masque de signes n'est pas invariant au choix de coordonnées
+
+Deux facteurs isotropes, 625 paires de demi-modèles entiers. Réexprimer le même prédicteur complet par rotation orthogonale laisse exactement ses décisions intactes. Mais le filtre de stabilité des signes change les poids ramenés à la base d'origine dans **376/625** scénarios (60,16 %) et au moins une des quatre décisions de test dans **360/625** (57,60 %). Témoin : demi-poids (−2,−2) et (−2,0), filtre brut (−2,0), filtre dans l'autre base ramené à (−44/25,−33/25). Le degré d'accord n'est donc pas purement intrinsèque à l'information.
+
+Le comparateur à test scalaire invariant (conserver la moyenne si le produit scalaire des demi-poids est strictement positif) est invariant sur toutes les paires par égalité exacte : il est plus grossier, et rien ne dit qu'il aide sur BTC. Avant d'interpréter le signe des coefficients comme stabilité d'un facteur, distinguer la cible, la géométrie des colonnes et le modèle ; [le pilote J+1](../20261212_d1_temporal_coefficient_agreement/REPORT.md) ne retient pas le filtre testé. Aucune donnée marché lue. Rejeu `python check.py`.
