@@ -1,0 +1,3 @@
+# D1 : auditer la provenance des entrées du routeur historique
+
+Après [lecture historique du pool](../../../research/plateau_audit/reading/0017.md), comparer le contrat publié et les champs effectivement lus par GRAMMARROUT D1-335. Vérifier séparément alignement des décisions, horloge du contexte, dates d’apprentissage des candidats, date de sélection du pool et horizon de disponibilité des labels du routeur. Ne pas réinterpréter un manque de preuve comme une fuite démontrée. Quantifier couverture, routage effectif et bascules à partir des agrégats. Formaliser le prochain essai de routage chronologique sans accès individuel aux archives ni nouvel ajustement ici ; réserve fermée.
