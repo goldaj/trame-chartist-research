@@ -1,0 +1,3 @@
+# USD, USDC, USDT : confrontation à la paire négociée
+
+Épingler les deux SHA Bitstamp déjà qualifiés (13–16 décembre 2021) et le SHA USDCUSDT Binance décembre testé dans H1. Calculer `USDCUSD/USDTUSD` avec clôtures disponibles et comparer au prix directement négocié USDC/USDT et au témoin simple USDC/USD. Comparer les bandes ±5 points de base, erreur absolue médiane et 90e centile. Test de contrôle : retarder les deux jambes Bitstamp d'une heure ; garder les mêmes heures et volume positif dans toutes les jambes et la paire directe. Les clôtures horaire inter-places ne sont pas un arbitrage ni des exécutions synchronisées. Aucune cible BTC, aucun prix ou signal par cas republié ; réserve fermée, conditions non commerciales.
