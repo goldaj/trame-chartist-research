@@ -1,0 +1,9 @@
+# H+1 · Les 35 couples CME sont réconciliés avec les éditions historiques
+
+Suite au [contrôle de neuf points](../20261212_d1_cftc_micro_api_reconciliation/REPORT.md), lecture des **26 autres éditions** de 2021 dans les rapports CFTC futures seuls, depuis le [sommaire officiel](https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalViewable/index.htm). Utiliser TFF Financial, ou Legacy CME quand le premier affichage ne donne pas les deux marchés. Les codes 133741 et 133742 ainsi que le type futures seuls identifient la mesure ; aucune comparaison des catégories de traders entre formats.
+
+**Résultat : 35/35 couples de niveaux concordent désormais**, soit 70 valeurs, datées avec le [manifeste](../20261212_h1_cftc_micro_2021_panel/publication_dates.json). L’édition du 28 décembre reste exclue de la fenêtre d’observation en raison de sa parution début janvier. La règle conservatrice ne prétend pas connaître la minute de livraison originale.
+
+Réexécution de la seconde passe sans republier les valeurs : pour les dates ci-dessous, construire le JSON `{date:[OI_standard,OI_micro]}`, clés triées, sans espaces ; la même empreinte est obtenue côté archives et API : `f2cf509cc2889830c820ef7aae9df28aa80ed8e10f9f9c93226badd5ea214628`. Dates : 2021-06-15, 2021-06-22, 2021-07-13, 2021-07-20, 2021-07-27, 2021-08-03, 2021-08-10, 2021-08-17, 2021-08-24, 2021-09-07, 2021-09-14, 2021-09-21, 2021-09-28, 2021-10-05, 2021-10-12, 2021-10-19, 2021-10-26, 2021-11-02, 2021-11-09, 2021-11-16, 2021-11-23, 2021-11-30, 2021-12-07, 2021-12-14, 2021-12-21, 2021-12-28.
+
+Le panneau est désormais qualifié pour ces deux valeurs, **34 éditions disponibles avant 2022**, et sert à tester d'abord le standard seul et le poids du micro. Cette étape n'a consulté aucune direction BTC, aucun prix réservé, ni placé d’ordre.
