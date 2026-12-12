@@ -36,7 +36,7 @@ def main():
             assert f[1]==seq[(old[-1][1] if old else 0):k]
             count["prefixes"]+=1
         causes.update(t[3] for t in src)
-        key=tuple(sorted(seq))
+        key=(tuple(sorted(seq)),bounds)
         reasons=tuple(t[3] for t in src)
         if key in where and where[key][1]!=reasons and not diff:
             diff=(where[key][0],seq)
