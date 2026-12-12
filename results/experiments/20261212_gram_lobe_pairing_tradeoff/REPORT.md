@@ -1,0 +1,7 @@
+# Ponctuation par phase : fermer tôt maximise le nombre, pas le poids
+
+[Protocole](PROTOCOL.md) · [Code](check.py). Sur **6 561 chaînes synthétiques de 8 arêtes**, oracle dynamique contrôlé contre 55 masques non adjacents. La fermeture immédiate atteint toujours le maximum **en nombre**, et bat même la meilleure des deux parités fixes dans **1 140 cas (17,38 %)**. En **force totale**, elle perd dans **1 671 cas (25,47 %)**, jusqu'à quatre unités sur cette grille.
+
+Preuve du premier énoncé : la première arête admissible peut remplacer la première arête de toute solution optimale en nombre. Elle se termine au plus tôt et laisse tous les appariements suivants intacts. Appliquer le même échange au suffixe non consommé. Ce raisonnement ne vaut pas pour des poids inégaux.
+
+Même préfixe de poids 1 ; si la paire suivante est inéligible, refuser la première perd un point ; si elle vaut 2 et partage un lobe, la fermer immédiatement perd un point. Connaître les deux poids dès le premier choix serait une fuite. Une règle de patience doit attendre et émettre à l'horloge réelle, donc être comparée à une fermeture immédiate **avec la même date d'origine**, la même information et le même coût de délai ; pas de réétiquetage du passé. Les poids sont fictifs, la distribution de cette grille ne représente pas les marchés. Aucun prix, ajustement, score ni nouvelle entrée au registre.
