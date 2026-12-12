@@ -1,0 +1,7 @@
+# Deux plateformes : certifier la frontière sans remplacer les paquets absents
+
+[Protocole](PROTOCOL.md) · [Code](check.py). Sur **15 625** paires de préfixes synthétiques, le test par rangs donne exactement le même verdict que toutes les complétions possibles. Il certifie **3 600** frontières, dont **1 836** avec au moins une ligne manquante. Il laisse **6 400** cas indéterminés et en exclut **5 625**. Aucun des 249 cas où une plateforme est entièrement absente n’émet de token à deux plateformes.
+
+La règle qui mélange toutes les lignes certifierait à tort comme « multiplateforme » **9 966** cas que le test séparé ne sait pas certifier. Exemple : A ne fournit que des lignes horizontales, B uniquement des verticales ; ensemble le plan paraît couvert, mais aucun bloc ne suffit. Exemple tolérant une lacune : A possède déjà deux lignes indépendantes ainsi qu’une ligne inconnue, et B aussi ; ajouter n’importe quoi ne peut effacer ce qui a été observé. Inversement, avec B totalement absent, supposer que B a deux lignes indépendantes inventerait une information.
+
+La preuve dépend de l’accessibilité des lignes candidates et de la définition de l’unité `inconnue` : rang max par complétion possible, pas résultat observé. Une absence prolongée pourra porter un token **mono-plateforme d’un autre type**, mais ce n’est ni le modèle gelé ni une preuve de performance pendant une panne. Avant toute application, il faudra qualifier la complétude, limiter la mémoire et vérifier séparément formats, couverture et durée. Aucun score ni marché ni réserve lu.
