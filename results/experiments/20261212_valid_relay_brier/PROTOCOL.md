@@ -1,0 +1,3 @@
+# Audit VALID — calibration du relais ouvert J+1
+
+Sur le pilote J+1 gelé et les 748 dates MONITOR, comparer uniquement le Brier du relais strict au témoin calibration simple (et TWIN à titre secondaire). Même bootstraps de 2 000 mois appariés, graine du pilote, mesurer différences et intervalle, retrait de chacune des trois années. Calculer contribution au delta Brier de l'état ouvert vs non ouvert avec poids conservés de toute la cohorte, sans créer de sous-modèle. La précision équilibrée reste distincte. Aucune réserve ni prédiction par cas.
