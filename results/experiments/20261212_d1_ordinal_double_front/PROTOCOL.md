@@ -1,0 +1,7 @@
+# J+1 — précontrôle du double front ordinal au sein du jour
+
+Avant toute lecture de la cohorte, préenregistrer une nouvelle représentation du passé journalier, non une nouvelle cible. Jour UTC complet (00:00 exclu, minuit suivant inclus) de 24 clôtures Bitstamp H1. On examine la première apparition causale de deux triplets opposés à indices disjoints dans le préfixe 1–12, puis même règle dans les heures 13–24, sans croiser la frontière. Chaque moitié porte un âge de 6 à 12 ou un état « absent » distinct du dernier âge. On ne prédit rien avant l'origine de minuit ; pas de décodeur ni de labels pour ce cycle.
+
+Témoins : autoriser le partage de points (apparition âge 5–12) ; et appliquer la règle disjointe à une permutation intérieure fixe conservant première et dernière clôtures dans chaque demi-journée, zéro horaire ajouté. La permutation est un témoin à origine du jour terminé, pas une grammaire causale intrajournalière. Compter la couverture en deux moitiés, absences séparées et collisions exactes de signatures, par année 2017–21 ; retenir comme distinct seulement si au moins 10 % des jours ont une autre signature face à chacun des témoins. Aucun seuil adapté a posteriori.
+
+Fixtures : intégrité du minuit, trous, invariance d'échelle positive et préfixe de la règle en temps monotone. Cache Bitstamp pré-2022 épinglé, un thread CPU, verrou D1, budget 60 s. Aucune réserve ni publication de prix ou décisions individuelles. Ce précontrôle n'est pas un backtest ni une preuve de pouvoir de prévision.
