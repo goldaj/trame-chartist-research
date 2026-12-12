@@ -1,0 +1,7 @@
+# GRAM — un témoin correct retire l’ordre mais conserve les comptes
+
+Sur les **81 mots de quatre causes**, la rotation globale laisse les probabilités inchangées à **6 × 10⁻¹⁶** près. Pour prédire « la dernière cause est C », le vrai ordre et la rotation globale font **100 %** équilibré ; les deux témoins qui oublient l'ordre descendent à **72,22 %**. Ce taux n'est pas le hasard : avoir trois C dans un mot donne plus de chances que sa dernière cause soit C même si l’on ne connaît pas sa position. Pour la cible « au moins deux C », les quatre bras font 100 %. Dans chaque famille de mots ayant les mêmes comptes, la moyenne des features et celle des probabilités sont invariantes à 2 × 10⁻¹⁶ près.
+
+**Choix pratique :** comparer au résumé des comptes (c’est exactement la moyenne des features sur les 24 permutations), et ne garder le rejeu augmenté que si le décodeur est non linéaire et qu’il faut conserver ses interactions propres. Même C ne veut pas dire pénalité effective égale : la standardisation de colonnes dupliquées et leur moyenne changent la norme et le Brier. Aucune conclusion de calibration ni de signal de marché ici. Si la durée et les budgets révèlent déjà certaines causes, ce témoin n’isole que l'information ajoutée par l'étiquette au socle.
+
+Protocole avant fixtures `1c899c2`, code `1d8b908`, deux lectures CPU identiques. [Résultats](metrics.json) · [Programme](check.py). Aucun fit de marché, prix, score BTC ou réserve.
