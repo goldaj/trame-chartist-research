@@ -1,0 +1,7 @@
+# J+1 — les bandes de l’écart à SPF ne battent pas TWIN
+
+Sur les **1 801 jours** appariés, TWIN **54,509 %**, bandes autour d'une attente fixe de 2 % **53,538 %**, marché seul **52,267 %**, bandes fondées sur SPF actuel **52,004 %**, SPF de l'édition précédente **50,444 %**. La bande change sur 1 048 jours par rapport au point fixe et 291 par rapport à l’édition précédente. Les seuils de la grammaire sont symétriques (−50, −10, +10 et +50 points de base), mais les bandes n’ont pas la même largeur.
+
+SPF actuel bat l'édition précédente de **+1,560 pt** (bootstrap mensuel apparié IC95 **[+0,196 ; +2,974] pt**), mais reste **−2,505 pt** sous TWIN (**[−4,534 ; −0,381] pt**), ne bat ni le marché seul ni le point fixe. Il répare 180 erreurs et en ajoute 212 vs TWIN ; Brier 0,248616 contre 0,247628. Le contraste entre deux mauvais bras ne constitue pas un gain exploitable. Résultat exploratoire, quatre comparaisons non corrigées, et 574 jours TRAIN correspondent à **sept éditions**, pas 574 mesures indépendantes de l’anticipation. Avec repli TWIN : 52,065 % contre 54,521 % sur 1 826 jours.
+
+Protocole avant score `1653907`, code `99edfca`. Précontrôle D1 minuit UTC, suppression du futur, empreintes Treasury et deux relectures CPU identiques. [Programme](check.py) · [Agrégats](metrics.json) · [Identité des rangs intra-édition](../20261212_world_spf_wedge_episode_identity/REPORT.md). Réserve fermée.
