@@ -1,0 +1,3 @@
+# WORLD — Tester l'accès borné aux clôtures de part GLD
+
+Après les [distinctions de type](../20261212_world_gold_source_type_contract/REPORT.md), faire une seule demande publique de cours historiques **GLD** (Yahoo Finance) du 1 octobre 2020 inclus au 1 janvier 2022 exclus, journalier. Vérifier le symbole exact, devise USD et marché annoncé (Arca), décalage New York, dates uniques, OHLC/volumes disponibles et clôture de la part non ajustée. Un timestamp estampillé ouverture ne devient pas heure de diffusion ; si succès compter les sessions, tester heure contre calendrier et comparer sources en un passage séparé. Ni action sur des fonds, ni frais, ni compte ; arrêter si refus, aucune rediffusion des cours, réserve fermée.
