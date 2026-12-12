@@ -1,0 +1,6 @@
+# Monde : Zenodo accepte une sonde bornée de l'archive de cotations
+Une seule requête publique Range, réponse **206**, `Content-Range: bytes 0-131071/533936591`. Exactement 131 072 octets ont été lus, SHA-256 du **préfixe seulement** `ac3fdc5bdb2096f63845e7f61cd068e1389e09b48b5e985763d09bb4f4cab4e1`. Le début `58 0a 00 00` est compatible avec la sérialisation R XDR non compressée (et non gzip). Cela ne situe encore ni les colonnes, ni les échanges inclus, ni la provenance des horodatages. Le MD5 publié pour le fichier entier ne peut pas vérifier son préfixe isolément.
+
+Le cloud a assez de place brute pour le fichier (~3,5 Go disponibles lors de ce contrôle, objet annoncé à 534 Mo), mais pas de lecteur R/Rscript, rdata ou pyreadr détecté ni de consommation RAM qualifiée pour désérialisation complète. Plan : choisir d'abord un lecteur sélectif, confirmer en-tête et schéma par une sonde bornée, puis limiter stockage et calcul à prix/tailles des meilleures limites et heure effective pour une fenêtre témoin. Il ne faut pas traiter un fragment HTTP comme une sélection par marché/date.
+
+[Source CC0 et limites horaires](../20261212_world_best_bids_archive_route/REPORT.md). Aucun téléchargement entier, aucune ligne marché exploitée, pas de score. Rejeu `python check.py`, interrompt dès les headers si le serveur n'honore pas la plage.
