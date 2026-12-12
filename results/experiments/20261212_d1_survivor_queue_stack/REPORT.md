@@ -1,0 +1,7 @@
+# J+1 — l’âge des impulsions survivantes ne bat pas le résumé sans ordre
+
+La pile et la file conservent le même nombre et le même signe d’impulsions après annulation. La fixture montre qu’elles gardent néanmoins des âges différents. Sur **1 826 jours** 2017–21 (TRAIN 1 785 origines avant la campagne, embargo 20 jours), le modèle pile fait **53,062 %** contre **54,521 %** pour TWIN, **53,368 %** pour le résumé seul, **53,325 %** pour la file et **53,376 %** pour la pile tournante. Toutes les fenêtres étaient couvertes, sans repli. La fenêtre s’arrête une heure avant la décision.
+
+La pile perd **1,458 point** contre TWIN (IC95 mensuel [−2,464 ; −0,479] pt) et **0,305 point** contre le résumé (IC [−0,792 ; +0,221] pt). Les corrections ajoutent 59 erreurs et en réparent 30. Brier 0,247791 contre 0,247736. La distinction formelle des deux lectures est reproduite, mais ni la mémoire des âges ni l’ordre réel n’ont fourni de gain face à ces témoins. Aucune conclusion pour des volumes exécutés : ici, seuls des signes de rendements en unités sont annulés.
+
+Protocole avant score `efcd74f`, code `a585a41`. Précontrôle D1 minuit UTC, rejets de trou et du futur, empreintes et double lecture CPU identique. [Agrégats](metrics.json) · [Programme](check.py). Aucun cas publié, réserve fermée.
