@@ -1,0 +1,3 @@
+# Archive structurée des adjudications : qualification J+1
+
+Une requête de l'API Fiscal Data officielle sur les dates de clôture compétitive du 10 au 21 décembre 2021, maximum 100 lignes et 300 kB. Vérifier date, ouverture, identifiant et concordance des résultats 182 jours des 13 et 20 décembre avec les communiqués d'époque. Distinguer heure de clôture, date de l'enchère, date de publication du communiqué et record_date de l'archive. Vérifier présence et réconciliation des formats bidder totals / compétitif et leur disponibilité par jour. Pas de jointure BTC, aucune valeur d'enchère postérieure à 2021, aucun score.
