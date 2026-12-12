@@ -1,0 +1,3 @@
+# Bloc repo emboîté — qualification
+
+Tester l'endpoint de chaque indice TGCR, BGCR et SOFR sur les séances du 13–19 septembre 2019, vérification des dates, taux médians et quantiles publiés. Leurs périmètres sont emboîtés, les différences de médianes ne sont pas les taux des segments ajoutés. Vérifier si des dates ont médianes égales mais queues hautes distinctes ; vérifier l'horloge observation → prochain jour ouvré → 15 h ET après la fenêtre de correction, en s'appuyant sur la documentation contemporaine, sans join BTC. 3 requêtes publiques bornées à 100 kB, autorité Markets API. Aucun accès à la réserve ni fit.
