@@ -1,0 +1,7 @@
+# H+1 : le témoin USD/JPY exige EST fixe
+
+[Protocole](PROTOCOL.md) · [Code](check.mjs) · [Agrégats](METRICS.json). La bibliothèque atteste que USD/JPY bid est archivé et que la normalisation emploie la convention de son fournisseur. L’inventaire et les recherches textuelles n’ont pas identifié d’archive du carnet BitMEX ; ce n’est pas une preuve d’absence. USD/JPY constitue une piste de change séparée, pas un substitut au carnet.
+
+[HistData](https://www.histdata.com/f-a-q/data-files-detailed-specification/) indique EST fixe sans heure d’été. En 2021, l’offset New York à l’instant UTC nominal diffère sur **5 711 des 8 760 positions théoriques (65,19 %)**, du 14 mars 07:00 au 7 novembre 06:00 UTC exclu. C’est une mesure de calendrier 24/7, **pas** un chiffre de couverture ou d’erreur dans les observations archivées. Exemple hors bascule : une clôture marquée 06:00 vaut 11:00 UTC toute l’année selon HistData ; en été, l’interpréter comme heure de New York la ferait passer pour 10:00 UTC. Une marge d’une heure ne ferait alors qu’annuler l’erreur, sans laisser de temps de diffusion réel.
+
+Avant fit : contrôler quelques couples originaux/normalisés sur les années d’essai, séparer clôture et arrivée, décompter les lacunes sur les heures BTC appariées, ne pas recycler une cotation de vendredi en observation nouvelle le week-end. Aucun prix lu, aucun score ou accès à la réserve. Rejeu calendrier : `node check.mjs`, avec données IANA pour America/New_York.
