@@ -12,3 +12,5 @@
 La lettre fraîche perd **0,206 point** contre CUT (IC apparié par semaines **−0,367 à −0,056**) et **0,019 point** contre les mêmes frontières sans lettre (IC **−0,136 à +0,105**). L’écart contre la lettre retardée est aussi compatible avec zéro. La distinction formelle des mots n’a pas montré d’amélioration de direction ; pas de promotion ni de nouveau choix de tolérance sur cette cohorte.
 
 Rejeu : avec le fichier CUT et les données épinglés dans les agrégats, `PYTHONPATH=. OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python chemin/check.py` depuis le cache. Aucun prix, prévision par cas, poids, opération ni accès à la réserve.
+
+*Rattachement au registre : [contrôle SLOPEBAND](../20261212_gram_slopeband_family_audit/REPORT.md). Variante de la même famille, non comptée comme nouvelle grammaire canonique. Aucun résultat de ce backtest n’a été modifié.*
