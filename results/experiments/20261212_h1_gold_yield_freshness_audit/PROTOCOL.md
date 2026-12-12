@@ -1,0 +1,3 @@
+# H+1 — Le produit or/taux fait-il mieux juste après l'admission ?
+
+Rejouer les prévisions du [pilote H+1](../20261212_h1_real_yield_gold_interaction/REPORT.md) sans modifier sources, fit ni résultats, puis stratifier sur le temps écoulé **depuis l'admission simulée** du taux, non sa première diffusion : [0h,6h), [6h,24h), [24h,96h). Pour le produit frais et son témoin or retardé, compter corrections, dégradations et contribution à la BA avec poids de la cohorte commune. Même support pour les deux. Vérifier la réplique 98/98, indiquer exposition en heures et éditions distinctes, sans faire d'inférence indépendante ni construire un nouveau gate. Horloge simulée et archive actuellement publiées, réserve 2022–26 intacte.
