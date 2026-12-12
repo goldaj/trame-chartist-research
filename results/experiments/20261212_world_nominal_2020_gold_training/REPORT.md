@@ -1,0 +1,5 @@
+# WORLD — 62 éditions 2020 pour distinguer réel et compensation avec l'or
+
+[Protocole](PROTOCOL.md) 4b4a8ed. Le [CSV Treasury annuel 2020](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rate-archives/par-yield-curve-rates-2020.csv) correspond au manifeste officiel : 17 912 octets et empreinte attendue, 251 séances nominales distinctes. Sur octobre–décembre, les **62** nominales et les **62** réelles HS du tableau comparatif s'apparient exactement, sans fenêtre consécutive séparée de plus de quatre jours. Le taux réel n'est pas reconstitué avant octobre, donc pas de promesse de TRAIN plus long. L'heure de première publication n'a pas été vérifiée : [garde documentaire](../20261212_world_h15_release_clock_caveats/REPORT.md). Aucun modèle exécuté sur cette qualification de sources.
+
+Rejeu Python standard `python check.py`, chemins des deux téléchargements dans le code. Publication de l'agrégat seulement. L'exercice ne transforme pas PAXG en or physique ni compensation en pure anticipation d'inflation. Réserve fermée.
