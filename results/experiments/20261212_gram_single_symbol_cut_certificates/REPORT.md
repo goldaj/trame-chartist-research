@@ -1,0 +1,7 @@
+# GRAM — un seul symbole ambigu peut changer la cause sans déplacer la frontière
+
+Sur **6 561 mots synthétiques**, le découpage à deux budgets produit 13 266 frontières nominales. Sous l’hypothèse d’un seul symbole pouvant passer de neutre à signé ou inversement, **1 785 (13,46 %)** gardent leur position dans toutes les variantes. Parmi celles-ci, **729 (40,84 %)** gardent également leur cause. Les 1 056 autres restent de vraies frontières mais ont plusieurs causes possibles. Le témoin à durée maximale dépendante du dernier contenu garde **7 047/10 692** positions (65,91 %), avec une cause unique ; le découpage à cadence fixe conserve ses 13 122 positions. Ces proportions ne mesurent pas la robustesse réelle aux bruits de prix : elles couvrent un voisinage ternaire artificiel.
+
+Exemple : `[-1,0,0,-1,-1,-1,-1,-1]` garantit une coupure en position 4, mais cette coupure peut venir du temps seul ou des deux budgets. Le token devrait distinguer « frontière certaine, cause indéterminée » de « aucune frontière certaine ». Les **59 049 vérifications** des voisinages projetés sur les préfixes passent : cette étiquette peut être décidée au moment de la clôture sans lire le reste. Pour un pilote futur, calibrer le voisinage sur une vraie incertitude de source, comparer contrôle de cadence et masque seul avant tout modèle. Pas de score BTC.
+
+Protocole avant fixtures `70b8b12`, code `8377528`, deux lectures identiques. [Agrégats](metrics.json) · [Programme](check.py). Aucun fit, prix ni réserve.
