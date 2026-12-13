@@ -1,0 +1,3 @@
+# GRAM : bornes exactes de premier passage sans connaître les tailles individuelles
+
+Soient n tailles entières strictement positives, somme Q, seuil k inclusif et 1≤k≤Q. Hypothèse : premier rang compatible i dans [max(1,k−Q+n), min(n,k)], et pour chaque i<n excès compris entre 0 et Q−(n−i)−k ; pour i=n, excès Q−k fixe. Vérifier exhaustivement toutes les compositions de Q≤14 et leurs seuils, en comparant également toutes les paires rang/excès. Le résultat suppose une unité minimale positive uniforme et aucune borne supérieure individuelle ; sans cette unité, ne pas appliquer à des quantités arrondies. Produire un témoin où les deux bornes diffèrent malgré mêmes Q, n et timestamp. Aucun marché ou fit.
