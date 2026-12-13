@@ -1,0 +1,5 @@
+# H1 · Bougies seconde récupérées, admission suspendue
+
+[Protocole avant récupération](PROTOCOL.md) · [Outil de rapprochement](check.py). Le [ZIP officiel des bougies 1 s BTC/USDT spot du 1/11/2021](https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1s/BTCUSDT-1s-2021-11-01.zip) a été récupéré à la seconde tentative sous le plafond de 8 MiB. Le test ZIP réussit, taille **3 238 887 octets** contre **22 901 074** pour le ZIP brut du même jour (−85,86 %). L'empreinte locale `c649d2f29eaead4cfc54dc1097ba5ecd7ec9525dd6c55ad576aa705a2380dac3` ne remplace pas le fichier CHECKSUM officiel : celui-ci expire sur deux requêtes HTTP bornées et n’est pas accessible par l’autre voie testée.
+
+Ne pas comparer, étendre ni entraîner tant que le checksum n’est pas confirmé. Le contrôle final exige taille des volumes exacte, nombre d'exécutions, secondes absentes et vides séparées. Cette source serait un **témoin peu volumineux des volumes à la seconde**, pas un substitut à l’ordre des millisecondes. Aucun nouveau résultat, aucune étiquette/réserve, aucune intervention requise de Jason.
