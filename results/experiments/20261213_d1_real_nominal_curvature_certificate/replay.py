@@ -1,0 +1,56 @@
+from pathlib import Path
+import xml.etree.ElementTree as ET
+from datetime import datetime,timezone
+from decimal import Decimal
+import sys,hashlib,json
+import numpy as np
+B=lambda y,m=1:int(datetime(y,m,1,tzinfo=timezone.utc).timestamp())
+D=86400
+NS='http://schemas.microsoft.com/ado/2007/08/dataservices'
+def sha(p,x):assert hashlib.sha256(Path(p).read_bytes()).hexdigest()==x
+def data(path,prefix):
+    grid={}
+    for q in ET.parse(path).getroot().iter():
+        if not q.tag.endswith("}properties"):continue
+        txt=q.findtext("{"+NS+"}NEW_DATE");assert txt
+        day=int(datetime.fromisoformat(txt[:10]+'T00:00:00+00:00').timestamp())
+        assert B(2021)<=day<B(2022)
+        if day>=B(2021,12):continue
+        vals=[q.findtext("{"+NS+"}"+prefix+f"_{m}YEAR") for m in (5,10,30)]
+        if any(not x for x in vals):continue
+        z=[100*Decimal(x) for x in vals];assert all(x==int(x) for x in z)
+        assert day not in grid
+        grid[day]=np.array(z,dtype=int)
+    return grid
+def curve(z):return 5*z[1]-4*z[0]-z[2]
+assert curve([2+3*x for x in (5,10,30)])==0
+assert curve([1,0,1])==-5
+assert curve([-1,1,-1])==10
+assert not abs(curve([-1,1,-1]))>10
+def main(real,nom,ref):
+    sha(real,"ced2a83af9ec7767e341628f857c45d30797662460b9ff614afe911c35451004")
+    sha(nom,"879fb2f5bb2f0cee08971ba17fd2e98f304342c64622ce2ecad267a40ad430ef")
+    sha(ref,"2d4af7ac7a48a61535d20cfbdf9a91afc4b4d0ead9b939890443b84b005db383")
+    R,N=data(real,"TC"),data(nom,"BC");dates=sorted(R.keys()&N.keys())
+    ev={}
+    for a,b in zip(dates,dates[1:]):
+        if b-a>4*D:continue
+        r,n=R[b]-R[a],N[b]-N[a]
+        C,V=curve(r),curve(n);at=b+2*D
+        assert at-D//24*18==b+D+6*3600
+        assert at not in ev
+        naive=bool(C*V<0)
+        ev[at]=(bool(r[1]*n[1]<0),naive,bool(naive and min(abs(C),abs(V))>10))
+    with np.load(ref,allow_pickle=False) as g:
+        use=(g["t"]>=B(2021))&(g["t"]<B(2022));t,y,p,q=(g[k][use] for k in ("t","y","prior","additive"))
+    assert len(t)==365
+    y=y.astype(bool);pred=q>p;err=y!=pred;matrix=np.array([ev.get(int(o),(False,False,False)) for o in t-D])
+    base=float((pred[y].mean()+(~pred[~y]).mean())/2);den=[int(sum(y==c)) for c in (0,1)]
+    out=dict(n=len(y),source_days=[len(R),len(N)],common_days=len(dates),available_changes=len(ev),baseline=base,arms={})
+    for i,k in enumerate(("ten_year","curvature_naive","curvature_robust")):
+        m=matrix[:,i];bad=[int(sum((y==c)&m&err)) for c in (0,1)]
+        out["arms"][k]=dict(n=int(m.sum()),errors=bad,ceiling=base+sum(bad[c]/(2*den[c]) for c in (0,1)))
+    out["common_robust_and_ten"]=int(sum(matrix[:,0]&matrix[:,2]))
+    out["curvature_rounding_uncertain"]=int(sum(matrix[:,1]&~matrix[:,2]))
+    print(json.dumps(out,indent=2))
+if __name__=="__main__":main(*sys.argv[1:])
