@@ -1,0 +1,7 @@
+# J+1 · Transmettre l’état change 65 journées, sans mieux cibler les erreurs
+
+Sur **365 dates de 2021**, TWIN est à **55,698 %**. À mêmes impulsions M30, transmettre l'état à la mi-journée au lieu de l'annuler change au moins une émission de la seconde demi-journée dans **65 cas (17,81 %)** ; dans 49 cas, le nombre d'émissions change. Séparément, la première divergence est dans la première heure après coupure sur **49/65 cas (75,38 %)**. Le cycle se resynchronise dans tous les cas pour l'état au dernier événement.
+
+Il y a **26 erreurs de TWIN** parmi ces 65 cas (**40,0 %**, dix baisses et seize hausses). Corrigées parfaitement et sans aucun dommage, elles porteraient la précision équilibrée jusqu'à **62,785 %**. Sur ce lot, il faut au moins **16** réparations sans dégât pour passer 60 % dans le cas le plus favorable aux classes. À l'inverse, retourner systématiquement les 65 décisions ajouterait 39 erreurs tout en en réparant 26. La couverture rend possible un pilote, mais ne constitue pas un signal de correction observable.
+
+Les deux bras partagent le même flux, sans bougie future, et le rapprochement avec le calcul rationnel passe sur les 32 premières fenêtres. Trois fixtures UTC exécutées. Prochaine étape : contre l’indicateur de présence/ampleur de la première impulsion, vérifier sur du TRAIN strictement antérieur si le contraste aide à choisir une **direction** de correction ; sinon ne pas le promouvoir. Aucun fit ni réserve. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
