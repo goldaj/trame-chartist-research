@@ -1,0 +1,7 @@
+# VALID · Quel gain vient du contraste G.17 croisement contre additif ?
+
+[Protocole avant analyse](PROTOCOL.md). [Pilote D1-522](../20261208_s3r_d1_industryday/metrics.json) : sur 1 826 jours avec repli, croisement **54,775 %**, additif **54,665 %**, différence exacte **+0,110 point**. L'[audit D1-524](../20261208_s3r_d1_industrydayaudit/metrics.json) compte **trois réparations et une dégradation** sur quatre annonces face à l’additif. Ce contraste n’isole pas l'effet pur du coefficient.
+
+Avec les effectifs du repère quotidien de [D1-436](../20261208_s3r_d1_flipfirst/metrics.json), 983 hausses et 843 non-hausses, les huit allocations possibles de ces quatre décisions donnent **[+0,093 ; +0,127] point**, cohérent avec le delta direct. Un veto parfait qui ne conserverait que les trois réparations de ce contraste donne **[+0,153 ; +0,178] point** face à l'additif, soit au plus **3,25 %** des +5,479 points manquant entre TWIN et l'objectif. Il s’agit du veto sur quatre décisions observées, pas d’une borne de toute la famille G.17 ou d'un gain réellement accessible.
+
+Rejeu arithmétique : `w = (p,n) => 100*(p/(2*983)+n/(2*843))` ; pour `i=0..3, j=0..1` prendre les extrêmes de `w(i,3-i)-w(j,1-j)`, et de `w(i,3-i)` pour le veto. Avant de retoucher les fenêtres ou la tête, privilégier un contrôle où l'interaction elle-même offre davantage de corrections, sur des annonces indépendantes. Pas de nouvel ajustement, ni ouverture de réserve.
