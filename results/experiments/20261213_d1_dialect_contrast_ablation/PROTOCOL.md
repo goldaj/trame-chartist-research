@@ -1,0 +1,3 @@
+# D1 — le contraste orienté améliore-t-il un témoin à deux lectures ?
+
+Comparer différentes lectures sur les mêmes 299 jours TRAIN et 172 jours MONITOR du test DIALECT_COMMON_CLOSURES. Pour deux tokens A et B et un mode de veille r, construire M=(A+B)/2, D=(A−B)/2, et I=r×D. Tous les bras reçoivent r ; comparer les témoins à capacité égale [r,M,D] et [r,M,I]. Vérifier que [r,M+I] reproduit exactement le routeur dur et ajouter le témoin [r,M] pour tester le bénéfice incrémental. Même décodeur semi-amplitude et TWIN de repli, mêmes dates et origines. Montrer les agrégats appariés sans régler la pénalité ni sélectionner un bras a posteriori. Réserve fermée.
