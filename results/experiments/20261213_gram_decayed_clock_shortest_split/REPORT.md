@@ -1,0 +1,7 @@
+# GRAM · La mémoire lente peut retarder la première coupe, mais très rarement dans ce test
+
+Le contrôle précédent jusqu’à cinq impulsions ne séparait jamais les premières clôtures de la mémoire rapide et du certificat double. À **six impulsions et 131 072 combinaisons**, les premiers verdicts divergent **18 fois**, soit environ **0,014 %** : toutes sont des fermetures rapides qui n'ont pas encore de confirmation lente à la fin, pas des inversions de direction. Les 18 préfixes d’écart sont distincts et ne proviennent pas de suites après une même divergence. L’énumération s’arrête à cette première longueur, sans extrapolation de fréquence.
+
+Exemple à temps réguliers : `+2,+1,+1,−1,−2,−2` atteint au pas six **−3** avec la mémoire rapide mais **−2918/1024** avec la lente, encore au-dessus de −3. Exemple dépendant des intervalles : `+1,+2,+1,−1,−2,−2` et intervalles **1,2,1,1,1** atteignent respectivement −12480/4096 et −12239/4096 (seule la rapide ferme). Remettre tous les intervalles à 1 laisse les deux ouvertes. Le retard relatif n'est donc pas un alias exact, mais sa rareté fait de la mémoire rapide le premier témoin qui mérite un pilote si l’horloge de disponibilité des événements est documentée.
+
+Sans continuation observée, « pas encore confirmé » n’équivaut pas à « jamais confirmé ». Aucun marché, fit ni score. [Protocole](PROTOCOL.md) · [Code](fixture.cjs) · [Mesures](metrics.json).
