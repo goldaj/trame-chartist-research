@@ -1,0 +1,3 @@
+# GRAM · Alias du double cycle net à sept lettres
+
+Hypothèse : l’égalité du support H1-2021 avec le témoin « premier sens observé » est nécessaire sur toute fenêtre d’au plus sept lettres, non un hasard de cette année. Un certificat robuste exige au moins six arcs distincts : établir une preuve par le plus court cycle et vérifier tous les graphes orientés à cinq sommets de cinq arcs au plus. Puis vérifier tous les mots à cinq symboles jusqu’à longueur huit par premier instant de clôture (pas état terminal). Trouver le premier contre-exemple à longueur huit s’il existe. Démo synthétique, aucun marché, fit ni réserve. Ne pas rouvrir le candidat marché par simple changement de longueur.
