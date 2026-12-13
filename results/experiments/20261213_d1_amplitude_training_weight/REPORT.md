@@ -1,0 +1,5 @@
+# J+1 · Donner plus de poids aux grandes variations n'aide pas
+
+Les 363 cibles TRAIN reproduisent exactement les étiquettes TWIN à partir des prix M1 clos. En doublant le poids des 182 exemples au-dessus ou à la médiane d'amplitude pendant TRAIN seulement, le décodeur passe de **56,66 % à 55,07 %** de précision équilibrée sur les mêmes **365 jours 2021**. Le témoin à poids permutés par classe donne **56,36 %** ; TWIN **55,70 %**. À mêmes seuil et grammaire, ce changement répare 4 erreurs par rapport au témoin uniforme et en ajoute 10. Écart −1,59 point, IC95 % apparié mensuel [−3,07 ; −0,06] sur ce lot exploratoire. Écart contre la permutation −1,30 point [−3,12 ; +0,67].
+
+Ce test exclut ce doublement simple comme amélioration locale, pas toutes les pertes sensibles à l'amplitude. Aucun tri des jours MONITOR, aucune amplitude MONITOR utilisée, aucun nouveau seuil ou accès à la réserve. Précontrôle UTC et deux replays identiques. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Métriques](metrics.json).
