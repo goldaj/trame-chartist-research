@@ -1,0 +1,3 @@
+# WORLD · Port de Los Angeles : total et composition des conteneurs
+
+Fixer trois mois d’observation février–avril 2021 et lire les communiqués originaux datés et le tableau annuel rétrospectif du port. Extraire total TEU, import/export chargés et total vides, sans assimiler volume d'importation à congestion. Vérifier la réconciliation (tolérance d’arrondi des communiqués à l’unité) et calculer part des vides, évolutions mensuelles de total et des composantes, dates admissibles après jour civil entier de Californie faute d'heure de première publication. Signaler si un communiqué est seulement une preuve de disponibilité au plus tard, pas un premier reçu. Pas de nouvelle série BTC, de fit ni de réserve.
