@@ -1,0 +1,7 @@
+# WORLD · Extraction par millésime ADS : contrôle synthétique
+
+Protocole [gelé avant exécution](PROTOCOL.md). Exécuté avec `python check.py`, une exécution sans réseau. Les sept groupes de contrôles passent. SHA-256 du script exécuté : `dcbc19bd01b48be4fa4fec2cf9aa152f7287753373635829ce2ce9aabb2af424`.
+
+Deux éditions fictives : l'ancienne valeur est −1 ; sa révision dans la suivante est −2 ; la mesure plus récente dans cette même édition est −1,5. La révision (−1) et le mouvement à l'intérieur de la nouvelle édition (+0,5) ont donc des signes opposés. Prendre la version révisée efface cette distinction ; avancer d'un jour l'édition la fait apparaître à tort. Dans la fixture, des valeurs non numériques peuvent remplacer une colonne de publication future ou une ligne de référence future sans modifier les sorties. En revanche un doublon de cellule éligible ou NaN fait échouer le contrôle ; une cellule commune manquante n'est pas imputée.
+
+**Limites.** Ni classeur réel, ni date d'annonce réelle qualifiée, ni prix, ni ajustement, ni score. Le parseur lit une fixture XML, ne décode pas les chaînes partagées ni les dates Excel, et ne constitue pas un validateur général de classeur. Il est conçu pour recevoir la correspondance colonnes/lignes d'un registre déjà qualifié. Ne pas adopter la règle du lendemain sans valider le fuseau des dates. Prochain jalon distinct : chercher un exemple d'édition d'époque de taille plus petite et qualifier en-têtes et horloge avant tout rapprochement avec BTC.
