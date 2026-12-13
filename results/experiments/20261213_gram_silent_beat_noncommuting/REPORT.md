@@ -1,0 +1,7 @@
+# GRAM · Le silence déplace la frontière, mais le duel n’est pas symétrique
+
+Sur **6 561 mots**, le choix par le dernier token scellé ouvre **749 fermetures** pour chaque orientation. Les deux orientations ferment sur 200 mêmes mots, **jamais à la même étape**. Sans silence, zéro divergence sur 256 mots ; les tracés eux-mêmes diffèrent sur 3 368 mots. Les deux lectures en flux correspondent à la lecture directe et passent 104 976 comparaisons de préfixes.
+
+Différence à durée, bords, histogramme et nombre de changements du signe identiques : `+ − − 0 +` ne ferme pas ; `+ − 0 − +` ferme à la cinquième lettre pour une orientation positive. **157 groupes sur 1 227** distinguent des dates ou présences à témoin identique. Un silence entre deux signes non nuls égaux permet à R puis N de laisser une répétition que N puis R écrase ; c'est la condition exacte de non-commutation sur le texte. N puis R est la compression finale de R puis N. Si le suffixe de ce dernier est déjà alterné sur trois signes, il reste le même après compression. **Il n’existe donc aucune victoire R puis N** avec ce motif : toutes les divergences sont des alertes N puis R seules, pas un arbitrage entre deux experts.
+
+Conserver l'idée du dernier token qui fixe la phase, mais ne pas vendre ce mécanisme comme duel. Un témoin futur peut tester si la présence d’un silence dans la série répétée suffit à reproduire cette alerte. Aucun marché, fit ni score. [Protocole](PROTOCOL.md) · [Code](fixture.cjs) · [Agrégats](metrics.json).
