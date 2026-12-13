@@ -1,0 +1,7 @@
+# J+1 · Les cycles non triviaux sont trop rares pour suffire seuls
+
+Sur **731 jours 2020–21**, l'encodage des deux demi-heures par ampleur de mouvement donne **308 premiers retours**, dont **46 cycles non triviaux** et **262 permutations identité**. Parmi les 46 cycles, TWIN commet **22 erreurs** (12 baisses, 10 hausses). En les corrigeant toutes sans dégât, le maximum serait **59,375 %**, contre **56,317 %** pour TWIN. Les plafonds séparés sont **59,450 %** en 2020 et **59,001 %** en 2021. Une règle n'agissant que sur le cycle n'a donc pas assez de cas ici, même avant d'apprendre à les choisir.
+
+Le simple retour offre **146 erreurs accessibles**, plafond **76,228 %**, mais n'est pas une prédiction. Sur les **308** retours, **195** sont des fermetures à deux heures et toutes sont identité ; un comparatif brut cycle/identité est donc confondu avec la durée. À durée d'au moins quatre heures, il reste **67 identités et 46 cycles**, meilleur support pour un contrôle d'ordre comparable. Un seul repli pour égalité de mouvements ; 422 fenêtres sans retour. L'échange des deux demi-heures préserve exactement les 308 dates et la classe binaire, et inverse l'orientation lorsqu'elle existe. Le témoin qui concatène les axes n'a aucune couleur non triviale mais ne modifie pas les frontières.
+
+Aucun modèle n'a été ajusté et aucune réserve n'a été lue. Trois fixtures UTC et contrôle synthétique vérifiés. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
