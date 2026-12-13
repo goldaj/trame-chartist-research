@@ -1,0 +1,5 @@
+# H1 · Le désaccord à trois n’a pas assez de portée
+
+Sur **8 650** fenêtres admissibles en 2021 (110 hors support), on compare les mouvements déjà clos à 5, 15 et 60 minutes de la même place, normalisés par leur propre médiane passée. Premiers verdicts : **839** contradictions locales, **4 029** par paire, **517** collectives sans contradiction par paire, **3 265** encore ouvertes.
+
+Sur les 517 fractures triples, **364** sont visibles dès la première observation des trois horizons et **153** arrivent après une abstention explicite d’au moins une échelle. Aucune valeur manquante n’est assimilée à une abstention ; cette attente ne démontre pas de mémoire additionnelle du parcours. Les fractures triples ouvrent **235** erreurs de CUT : en les corrigeant toutes sans en créer, le score de l’année passerait de **53,807 %** à **56,489 %**, pas à 60 %. C’est une borne de capacité sur un même marché, pas un score ni une contribution de trois sources indépendantes. Ne pas élargir le masque sur cette même année pour forcer le résultat. Aucun ajustement, prix ou réserve. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Métriques](metrics.json).
