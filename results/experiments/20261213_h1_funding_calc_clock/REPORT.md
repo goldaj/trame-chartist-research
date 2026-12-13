@@ -1,0 +1,7 @@
+# H+1 · Funding Binance : arrondir les millisecondes peut avancer une bougie entière
+
+Dans les **2 193 calculs USD-M BTCUSDT** de 2020–21, **1 091** ont un horodatage de **1 à 47 ms après** le créneau de huit heures, et 1 102 sont exactement au créneau. Aucun n'est avant. Avec une garde d’une heure pleine et une décision aux bornes H1, l’arrondi au créneau avance le choix d'une heure pour **49,75 %** des événements.
+
+Sur 17 543 origines comparables, l’arrondi change le **dernier événement admissible 1 091 fois** (6,22 %), mais change sa **valeur 674 fois** (3,84 %). À titre d’exemple, un calcul à 00:00:00.012 UTC ne satisfait pas une garde d’une heure à 01 h UTC ; il entre à 02 h. Si l’on encode la nouveauté, l’âge ou la valeur, il faut préciser lequel change : ils ne sont pas interchangeables.
+
+Cette vérification compare les politiques, pas les prévisions. Elle n’établit ni l’heure du paiement, ni la réception historique, ni un bug dans un ancien backtest sans en rejouer précisément le code. Prochain pas : vérifier que les essais plus anciens conservent les millisecondes jusqu’à la comparaison à l'origine. Une heure de garde reste un choix de protocole, pas une preuve de fraîcheur. Deux replays identiques et 24 archives officielles vérifiées ; aucun fit, aucun prix, aucun label BTC, réserve fermée. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Agrégats](metrics.json). `OPENBLAS_NUM_THREADS=1 python <chemin-vers-replay.py>` depuis le checkout des entrées.
