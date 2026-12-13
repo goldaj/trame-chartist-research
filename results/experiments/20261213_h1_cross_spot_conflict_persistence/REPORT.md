@@ -1,0 +1,6 @@
+# Entre deux spots, l’opposition confirmée est presque absente
+Ajusté sur **2 146 heures** de novembre 2017–2019, le filtre ne se déclenche que dans **2 des 1 437 heures** communes de novembre 2020/2021, contre 42 pour l'opposition sans garde. Aucune direction ne change : **55,472 %** comme CUT et le témoin inversé ; sans garde **55,404 %**, une décision réparée pour deux dégradées.
+
+En novembre 2020, CUT et candidat **55,963 %** (718 h) ; en novembre 2021, **55,299 %** (719 h). Les deux activations du candidat sont en 2020, zéro en 2021. L'intervalle de gain contre CUT est [0 ; 0] dans les deux lots parce que les décisions sont identiques, non parce qu'on a démontré une précision extrême. Ce mécanisme passe de 42 à 2 occasions en passant au marché ; le motif de divergence synchronisée est trop rare pour orienter un modèle généraliste sur ce lot. Ce test n'établit rien pour les dérivés ni pour les autres mois ; USD et USDT distincts, latence réelle non attestée. Ne pas assouplir la règle sur ces mêmes dates pour chercher 60 %.
+
+[Protocole](PROTOCOL.md) · [Code](run.py) · [Empreintes](PINS.txt) · [Métriques](metrics.json). Deux exécutions identiques : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python run.py CUT.npz PINS.txt` depuis la racine des données gelées. Aucun accès aux années 2022–26.
