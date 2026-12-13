@@ -1,0 +1,7 @@
+# VALID · Le relais était effacé par la quantification, pas absent du marché
+
+Sur **37 953 heures** appariées, calculer le signe de la différence et celui de la somme **avant** de jeter les amplitudes fait apparaître **28 509 clôtures (75,12 %)**. La version quantifiée avant le calcul redonne **0** clôture à signe exact, et **1 321** avec la bande ±5 pb. Parmi les **174 868 paires de variations de même sens non nul** comptées dans les fenêtres chevauchantes, les deux amplitudes ne sont jamais égales dans la tolérance fixée. Les quantifier d’abord à ±1 transforme à tort ce leader d’amplitude en égalité dans la version sans bande.
+
+Le témoin qui retarde Binance d'une heure trouve encore plus de relais : **36 444 (96,02 %)**. La première frontière change entre les deux lectures dans **30 027** fenêtres. La version continue couvre de **72,69 % à 78,11 %** selon l'année, mais sa fréquence ne démontre ni coordination des bourses ni pouvoir prédictif ; le taux du témoin impose de mesurer ce qui distingue les dates choisies, à support et durée appariés.
+
+Fixture (2,1) puis (1,2), témoin de retournement, mêmes 53 archives Binance vérifiées, reprise de la cohorte exacte et deux relectures CPU identiques. Les 174 868 observations dans des fenêtres superposées ne sont pas indépendantes. Aucun label, score, fit, nouveau téléchargement ni réserve. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Métriques](metrics.json).
