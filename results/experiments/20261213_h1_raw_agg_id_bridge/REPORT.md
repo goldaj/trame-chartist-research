@@ -1,0 +1,7 @@
+# H1 : agrégés et bruts appariés par ID, à la milliseconde
+
+[Protocole](PROTOCOL.md) · [Code](check.py) · [Agrégats](metrics.json). Rejeu : `python check.py BTCUSDT-trades-2019-01-01.zip BTCUSDT-aggTrades-2019-01-01.zip`, avec CHECKSUM brut dans le même dossier que son ZIP. [Archive brute officielle](https://data.binance.vision/data/spot/daily/trades/BTCUSDT/BTCUSDT-trades-2019-01-01.zip), 2 818 003 octets, SHA-256 `70946d7a164d6dd7b1fef0d073e2254125ae53285db699ed57f5fdc6e58394b3`, deux requêtes archive + checksum.
+
+**154 227 exécutions** partitionnées exactement en **145 484 agrégats**, dont **6 016** avec plusieurs exécutions. Aucun écart prix, côté ou quantité. Tous les groupes ont un seul timestamp brut à la milliseconde, qui concorde avec le timestamp agrégé ; aucune minute ni heure traversée. Dans ce lot, l'on économise **5,67 % des lignes et 16,31 % des octets ZIP** avec l'archive officielle par rapport au brut. La fixture de deux exécutions séparées par une limite de minute vérifie qu'un groupe transfrontalier serait détecté.
+
+Ce résultat complète [PRINTMATCH](../20261207_s3r_exotic_printmatch/REPORT.md) : le même OHLC seul ne démontrait pas cette identité temporelle. Il ne valide pas les rangs ni les tailles *à l'intérieur* des 6 016 agrégats multiples, ni le temps de réception. Ne pas extrapoler à 2021 avant réplication sur une des dates brutes déjà gelées. Aucun score ni accès à la réserve.
