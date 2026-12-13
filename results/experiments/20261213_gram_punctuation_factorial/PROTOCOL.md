@@ -1,0 +1,5 @@
+# GRAM — Ablation de la double ponctuation
+
+Sur le même ensemble exhaustif de 924 mots sans dérive de longueur 12 du [pilote précédent](../20261213_gram_punctuation_collision/REPORT.md), figer le témoin statique : nombres de clôtures et résidus des deux parseurs. Croiser parseur ±2, parseur ±3 et leur union avec trois lectures : temps seuls, signes seuls dans l’ordre des clôtures, temps et signes appariés.
+
+Mesurer le nombre d’états distincts et le gain d’information conditionnelle (en bits, sous loi uniforme sur les mots) par rapport au témoin. Pour chaque ablation, mesurer aussi la fraction de mots que le second parseur scinde encore à témoin et premier parseur constants. Vérifier que fusion et ajout de champs ne peuvent pas réduire le nombre d’états. Aucun résultat de marché, caractère causal déjà contrôlé en amont. L’objectif est de refuser des dimensions redondantes avant d’envisager un décodeur directionnel.
