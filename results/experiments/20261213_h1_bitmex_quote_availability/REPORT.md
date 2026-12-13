@@ -1,0 +1,7 @@
+# H+1 — Le carnet BitMEX historique reste joignable par archive
+
+Les trois fichiers journaliers officiels de cotations sélectionnés (8 novembre 2016, 2019 et 2021) répondent **HTTP 200** aux requêtes d’en-tête. Les tailles annoncées, triées, sont **762 205**, **39 314 658** et **52 578 755** octets. Aucun corps téléchargé pour ces fichiers. La requête REST H1 bornée à quatre observations a **expiré après huit secondes, zéro octet utile**. Cela ne montre ni que le REST refuse l’accès partout, ni que les fichiers d’archive contiennent déjà des lignes XBTUSD vérifiées.
+
+Le [contrat des cotations agrégées](https://docs.bitmex.com/api-explorer/get-quote-bucketed.html) date le bucket en fin de fenêtre ; il ne valide pas l’horodatage des archives non agrégées. Un en-tête Last-Modified date l’objet sur le serveur et non l’arrivée d’une cotation à un observateur. [L’arrêt de l’exchange](https://www.bitmex.com/wind-down/) justifie d'isoler le test sur l’archive de celui sur les chemins historiques de l'API. Ni compte ni ordre requis.
+
+Prochaine étape : une lecture bornée d'un en-tête gzip et de quelques lignes en 2016, puis vérifier symbole, champs, monotonicité, type inverse et politique de réutilisation avant tout élargissement. Comparer à l'horloge de fermeture Bitstamp et au témoin simple de spread, sans prix ni cotations redistribués. Pas de BTC cible, pas de fit, aucune réserve. [Protocole](PROTOCOL.md).
