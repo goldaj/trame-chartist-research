@@ -1,0 +1,3 @@
+# WORLD — métadonnées SEC et éditions fédérales
+
+Extension ciblée de H1-709 : mêmes trois ordres pré-2022 (34-80206, 34-83723, 34-93559). Relever séparément les métadonnées visibles SEC de chaque page canonique ou variante, l'identité de son PDF et l'heure Filed déjà attestée côté Federal Register. Tester l'écart de la première heure strictement suivante après un garde de 1 h pour chaque canal lorsque l'heure est indiquée. Aucun champ « SEC Issue Date » actuel ne constitue en soi un horodatage archivé de première réception ou mise à disposition ; ne pas promouvoir comme une surprise de marché. Pas de prix ni de score.
