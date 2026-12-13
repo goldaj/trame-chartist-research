@@ -17,7 +17,7 @@
 - [0131](0131.md) SPARSECLAUSE : trois bonnes décisions nettes cachent +3,056 points de rappel hausse et −3,218 points sur l’autre classe. Les résultats récents de double ponctuation reproduisent ce risque sous une autre forme.
 - [0136](0136.md) un réseau plus large et plus longtemps entraîné peut comprimer la correction au point de ne changer **aucune** décision. Il faut vérifier l’amplitude effective de la correction et pas seulement les paramètres du réseau.
 
-**Prochain test discriminant :** à mêmes origines et modèle de base gelé, séparer société du score (intercept/niveau), forme (contraste centré appris en TRAIN) et nouvel état (correction nulle quand il n’émet pas). Comparer au témoin à cadence/masque/amplitude égaux et publier le rappel des deux classes. Pour un routeur, surveiller à la fois un classement d’erreurs dans chaque bloc et l’amélioration finale de la BA avec repli.
+**Prochain test discriminant :** à mêmes origines et modèle de base gelé, séparer le niveau de calibration du score (intercept/niveau), forme (contraste centré appris en TRAIN) et nouvel état (correction nulle quand il n’émet pas). Comparer au témoin à cadence/masque/amplitude égaux et publier le rappel des deux classes. Pour un routeur, surveiller à la fois un classement d’erreurs dans chaque bloc et l’amélioration finale de la BA avec repli.
 
 ## 3. Préserver la vraie nouveauté de source, de temps et de représentation
 
