@@ -1,0 +1,3 @@
+# VALID · Budget de correction identifiable pour le croisement G.17
+
+Sur les rapports déjà lus D1-522 et D1-524, borner la contribution de quatre bascules croisement contre additif en précision équilibrée sur la cohorte complète. Les trois corrections et la dégradation sont attribuées au contraste observé, pas à l'effet pur du coefficient. Reprendre le décompte de classes du repère quotidien épinglé par D1-436 (vérifier le même support), et énumérer toutes les allocations de classes compatibles avec le seul agrégat. Comparer à un veto parfait sur les trois corrections observées et au gap TWIN–60. Ne pas traiter le sous-lot conditionnel ni le regroupement par publication comme réplique. Aucun fit, aucune lecture de série privée/réserve.
