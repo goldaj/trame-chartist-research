@@ -1,0 +1,7 @@
+# GRAM · Deux échelles peuvent être cohérentes sans partager un seuil
+
+Chaque échelle borne les seuils compatibles avec ses rangs et signes déjà observés : un positif impose un maximum, un négatif impose un minimum. La frontière se déclenche quand les deux intervalles sont **non vides, mais sans intersection**. Une incohérence au sein d’une seule échelle n’est pas le même événement. La fixture déplace la coupure du pas 3 au pas 1 en changeant seulement l’ordre de la seconde échelle.
+
+Sur **262 144** paires de flux simulés, le calcul d’intervalles concorde avec le contrôle sur tous les seuils. **120 290** fractures inter-échelles, dont **81 920 (68,10 %)** au premier pas ; **124 290** contradictions internes placées avant toute fracture et **17 564** préfixes encore ouverts. Un flux comparé à lui-même ne produit aucune fracture inter-échelles. Renverser l’un des flux modifie le verdict ou la date dans 137 920 tests, dont 21 884 où les deux restent des fractures mais à des dates différentes. La première coupure ne change pas quand on allonge le flux observé.
+
+La proportion au premier pas est un avertissement : un futur test doit comparer aux mêmes dates et à un témoin ne regardant que le désaccord instantané. Le repère de rang doit être comparable entre les échelles et gelé sur TRAIN ; des rangs rétroactifs ou des signes cibles donneraient un résultat artificiel. Zéro marché, score ou fit. [Protocole](PROTOCOL.md) · [Code](fixture.cjs) · [Métriques](metrics.json).
