@@ -1,0 +1,7 @@
+# H+1 · À même durée, le relais synchrone ne bat pas CUT
+
+Sur **17 392 heures 2020–21** en dehors de l'entraînement, CUT donne **55,277 %**. Les trois corrections n'ont accès qu'aux **3 788** mêmes heures où les deux découpages ferment au même pas. La lecture synchrone obtient **55,120 %**, le témoin lecture retardée **55,161 %**, la durée seule **55,283 %**. Le candidat répare **109** erreurs CUT et en ajoute **136**. Il cède **0,163 point** à la durée seule (IC95 % mensuel **[−0,362 ; +0,046]**) et **0,041 point** au témoin retardé (**[−0,269 ; +0,188]**). Aucune supériorité établie sur l'un ou l'autre.
+
+Sur les seules heures éligibles, CUT donne **57,176 %** et le relais synchrone **56,460 %** : cette différence ne s'explique pas par une couverture ou durée différente du témoin. Aucun ordre de marché ne découle de cet écart. La représentation continue corrige bien l’alias de quantification du [diagnostic précédent](../20261213_valid_relay_quantization_alias/REPORT.md), mais ce correcteur ne sait pas en faire des décisions meilleures sur le lot.
+
+20 560 origines avant la coupure de TRAIN, dont 3 800 sur le masque. Décodeurs et moments TRAIN uniquement, prévisions CUT conservées hors masque, deux replays CPU identiques. Réserve 2022–26 fermée, pas de sortie par cas. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Métriques](metrics.json).
