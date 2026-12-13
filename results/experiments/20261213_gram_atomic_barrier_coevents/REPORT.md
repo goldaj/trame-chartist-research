@@ -1,0 +1,7 @@
+# GRAM — Un ordre de lignes peut inventer une clôture au sein d’un lot
+
+Sur 729 séquences artificielles de trois coévénements à deux sources, la lecture atomique atteint la barrière ±2 dans 442 cas. Les parcours à ordre intralot variable sont ambigus dans **112 cas** ; le simple passage de A→B à B→A suffit à montrer ces 112 ambiguïtés dans cette fixture. Le tri systématique A→B change le premier certificat de la lecture atomique dans **60 cas** : 48 clôtures sans clôture atomique, 12 plus tôt. En autorisant tout ordre intralot, ces chiffres passent à **88** clôtures non atomiques possibles et **24** anticipations possibles. Aucun premier sens opposé à une clôture atomique n'a été observé dans ce petit univers.
+
+Exemple : les lots `(+1,0),(+1,−1),(−1,−1)` ne franchissent rien à leurs bornes, mais lire A avant B ferme à +2 au deuxième lot. Si seule l'heure commune est attestée, cette émission n'est pas fondée. Utiliser l'agrégat atomique pour une cible définie sur les bornes, ou conserver un ensemble des ordres et un état « ambigu » si la cible porte sur l'intérieur. Deux sémantiques distinctes, pas une preuve de performance.
+
+[Protocole](PROTOCOL.md) · `python run.py` reproduit le test exhaustif ; aucun BTC.
