@@ -1,0 +1,7 @@
+# GRAM · Trois axes battent le compteur rythmique, pas les témoins géométriques complets
+
+Sur **23 790 premiers retours** synthétiques jusqu'à huit pas, la permutation à quatre places produit **9 678 identités**, **10 624 cycles de trois** et **3 488 doubles transpositions**. À durée, comptes signés et battement pair/impair des axes égaux, **12 des 106 groupes** contiennent plusieurs types de cycles. Un troisième axe permet donc de distinguer des chemins que ce seul battement confond.
+
+En revanche, en contrôlant aussi les trois aires orientées projetées, les axes de début/fin et le nombre de changements d'axe, **0 des 2 970 groupes** présente une collision de type. Il n'y a pas de preuve d'un descripteur indépendant de ces témoins dans la fenêtre testée. L'effet observé au premier niveau ne justifie pas un port BTC à lui seul. Les mots témoins numériques sont codés A+, A−, B+, B−, C+, C− par 0 à 5. Concaténer les axes après clôture ramène toujours la permutation à l'identité, sans modifier la vraie date de fermeture.
+
+Sur **164 286 rotations**, **72 690** ne gardent pas le même premier retour. Pour les rotations admissibles et le renversement du mot, le type de cycle ne change jamais. Cet invariant est plus prudent que la couleur orientée, mais ne rend pas le nouveau point de départ disponible en ligne. Aucun score, fit, nouveau canon compté ou accès à la réserve. [Protocole](PROTOCOL.md) · [Code](replay.mjs) · [Mesures](metrics.json).
