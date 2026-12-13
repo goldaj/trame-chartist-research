@@ -1,0 +1,7 @@
+# H1 · Dette de prévision à phase UTC constante (préenregistrement)
+
+Hypothèse : une erreur systématique de calibration à une même heure de la journée peut corriger CUT sans recoder les bougies. Variante exploratoire sans ajustement : décaler la probabilité CUT de la moitié de la moyenne des sept résidus (y-q) observés aux mêmes heures des sept jours précédents, puis borner à [0,1]. Le seuil CUT, strictement supérieur à son prior, est inchangé. Tous les résidus doivent correspondre à des clôtures antérieures d’au moins deux heures au t de la cible (une heure après la dernière clôture admise avant l’origine). Aucun remplissage.
+
+Témoins de sept termes : même mécanisme avec phase retardée de douze heures ; ou sept clôtures horaires consécutives précédant la cible de 2 à 8 h. Comparaison sur intersection stricte des trois supports ; hors intersection, rester sur CUT. Pas d’ajustement, seuil ni modèle choisi après résultat. La moyenne peut aider seulement via recalibration, non parce qu’un nouveau token aurait été appris. L’hypothèse n’est pas soutenue si le témoin d’autre phase égale/dépasse le bras, ou si le gain apparié vs CUT n’est pas positif au niveau descriptif.
+
+Source inchangée : CUT horaire 2017–21 (43 800 origines, archive privée SHA256 ef9cb0b126b7f84dd77efb9b2438103e83d34fdbb9a41a96514378b3c9d02546). Précision équilibrée, Brier, corrections et dommages, IC bootstrap mensuel apparié 95 % (2 000, graine 20261213), test d’invariance aux futures valeurs, aucun accès 2022–26. Un fil CPU, maximum 60 s. Aucun prix/données par cas publiés.
