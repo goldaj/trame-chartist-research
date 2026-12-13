@@ -1,0 +1,7 @@
+# H+1 · Les ancres courtes tolérantes à une erreur couvrent moins de 5 % des heures
+
+Même si leurs trois derniers signes étaient attestés par une deuxième source, les deux mots de onze signes n’apparaissent que dans **363/8 784 heures en 2020 (4,13 %)** et **420/8 760 en 2021 (4,79 %)**. En exigeant trois minutes adjacentes, la couverture tombe à **3,52 %** et **4,55 %**. Dans les deux années, seules **39 heures** de l'année auraient une opportunité dans les quinze premières minutes (35 en 2020 avec l'adjacence). Quand il apparaît, le premier mot robuste arrive à la **36ᵉ minute médiane**. Le témoin sans correction d'erreur reproduit les **80,12 % / 83,98 %** et les médianes de **22 / 21 minutes** du test d'origine.
+
+Les seuls mots de longueur minimale à trois signes attestés sont `+---+-----+` et `+---+++++--`. La comparaison ne fixe pas une couverture des mots plus longs ni une fréquence de véritables divergences entre archives. Elle montre qu'avec ces deux mots seulement, augmenter la robustesse limite beaucoup le nombre d'heures auxquelles la règle pourrait s'appliquer. Si on veut en faire un test de prévision, rapporter séparément les heures éligibles, les signes réellement attestés et les changements de décision.
+
+Deux replays CPU identiques, SHA des archives vérifiés, aucune cible ni réserve ouverte. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Métriques](metrics.json).
