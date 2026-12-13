@@ -1,0 +1,66 @@
+{
+  "counts": {
+    "words": 243,
+    "enumerated": 16807,
+    "naive_nonzero": 242,
+    "certified_actual": 64,
+    "certified_age_only": 154,
+    "naive_nonzero_uncertain": 178,
+    "age_only_misses_late_risk": 90,
+    "late_can_reverse_sign": 78
+  },
+  "ageExample": {
+    "w": [
+      1,
+      0,
+      -1,
+      0,
+      0
+    ],
+    "naive": -3,
+    "age": [
+      -15,
+      0
+    ],
+    "actual": [
+      -15,
+      0
+    ]
+  },
+  "lateExample": {
+    "w": [
+      1,
+      0,
+      -1,
+      -1,
+      -1
+    ],
+    "naive": -27,
+    "age": [
+      -47,
+      -24
+    ],
+    "actual": [
+      -47,
+      0
+    ]
+  },
+  "reverseExample": {
+    "w": [
+      -1,
+      1,
+      -1,
+      -1,
+      -1
+    ],
+    "naive": -27,
+    "age": [
+      -50,
+      -21
+    ],
+    "actual": [
+      -50,
+      3
+    ]
+  }
+}
