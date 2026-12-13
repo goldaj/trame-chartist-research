@@ -1,0 +1,3 @@
+# GRAM · Séparer amorçage et nouveauté d’un dictionnaire
+
+Fixture exhaustive : tous mots binaires de 16 lettres. Le parseur lit les deux dernières lettres du mot qui vient de se clore ; si cette paire est inédite il augmente la longueur du prochain mot de 2 à 4, sinon 2. Comparer un dictionnaire initial vide à un amorçage par la première paire, et à un témoin qui force la première transition mais interdit les nouvelles extensions ensuite. Conserver même entrée et même première longueur 2. Compter la contribution de la première transition, les signatures de durées closes et ouvertes, et les différences après exclusion de l'amorçage. Vérifier causalité sous mutation de suffixe. Fixture simplifiée inspirée de NOVELWORD, pas rejeu de résultats BTC ; aucune réserve.
