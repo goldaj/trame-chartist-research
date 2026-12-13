@@ -1,0 +1,7 @@
+# WORLD — Une première valeur WEI récupérée, trois révisions encore inconnues
+
+Une [capture de l'éditeur NY Fed annexée à un dossier public contemporain](https://edc.nyc/sites/default/files/2021-09/Official%20Statement%20-%20Hellenic%20Classical_0.pdf#page=264) affiche **−6,86 le mardi 21 juillet 2020**, première estimation pour la semaine terminée le 18. Elle annonce les révisions pour les **23, 28 et 30 juillet** (5, 10 et 12 jours après la date de référence, contre 3 jours pour la première valeur). Les trois cellules sont vides dans cette capture. Le [calendrier ALFRED](https://alfred.stlouisfed.org/releases/calendar?rid=465&y=2020) confirme que ces quatre dates sont des mises à jour régulières, pas le contenu des cellules manquantes.
+
+La légende de la capture dit 11 h 30 « EST ». L'[annonce primaire du calendrier](https://www.newyorkfed.org/newsevents/mediaadvisory/2020/0415-2020) et la convention de New York en juillet impliquent **15 h 30 UTC**, plutôt que 16 h 30 pour un EST pris à la lettre. Ni l'une ni l'autre n'est une réception mesurée. Les deux requêtes de CSV de vintages ALFRED n'ont pas livré les tableaux via la recherche web ; ne pas assimiler ce défaut d'accès à une absence d'archive ni compléter à partir d'une série révisée.
+
+La capture confirme un seul chiffre initial, pas le calcul du retournement comparé au stade équivalent. [Protocole](PROTOCOL.md) · contrôle manuel de la cellule et des dates. Aucun score, aucune réserve.
