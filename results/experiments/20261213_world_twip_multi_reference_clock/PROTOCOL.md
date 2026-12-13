@@ -1,0 +1,3 @@
+# WORLD · Dates internes distinctes dans un bulletin EIA
+
+Cas fixé : édition atypique du jeudi 3 août 2017 de This Week in Petroleum, issue de D1-796. Distinguer références du tableau stocks, futures et prix de détail, date de livraison du produit éditorial et date d'une éventuelle parution WPSR antérieure. Accepter le WPSR plus tôt uniquement via original officiel attesté, jamais via le jour nominal ou une copie non vérifiée. Convertir en UTC la fin du jour civil à New York et calculer la première grille D1 avec la convention originale. Contrôles : ne pas joindre par date de la mesure et ne pas compter plusieurs annonces du même tableau. Aucun cours BTC, fit, score ou réserve ouverte.
