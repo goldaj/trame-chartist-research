@@ -1,0 +1,6 @@
+# Les neuf écarts Kraken spot s’expliquent par la précision temporelle sur ce lot
+**20/20** paires uniques, sans ambiguïté, avec prix et quantité exacts et heure de marché **arrondie à la microseconde la plus proche**, contre 11/20 après troncature. Une tolérance absolue de 1 µs retrouve les mêmes 20. Sur les paires, l'écart de temps de marché va de **−388 à +495 ns**. Les **195/195** entrées du flux enregistré ont six décimales. Le contrôle prix/quantité sans heure retrouve aussi les 20 paires sur cette très petite tranche ; il ne valide pas par lui-même la convention. Aucune conclusion sur un autre jour.
+
+Délai de réception chez le collecteur : **125,64 à 133,66 ms**, médiane **126,54 ms**, aucune minute changée parmi les 20. L’arrondi réconcilie l’heure de marché, pas la réception. Le côté preneur n’est toujours pas vérifié contre PostTrade. Prochaine vérification : sur plusieurs jours gratuits fixés d’avance, comparer le premier passage selon heure de marché et réception, préserver les lots à même timestamp et dénombrer les décisions réellement observables avant la coupe.
+
+[Protocole](PROTOCOL.md) · [Code](run.py) · [Métriques](metrics.json) · [Contrôle initial](../20261213_world_kraken_spot_received_clock/REPORT.md). Deux relectures identiques de réponses épinglées, sans collecter à nouveau. Aucun score ni accès réserve.
