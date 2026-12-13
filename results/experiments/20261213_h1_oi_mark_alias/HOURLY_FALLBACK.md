@@ -1,0 +1,3 @@
+# Repli gelé avant calcul : archive H1 USD-M uniquement
+
+Les deux voies M1 publiques ont expiré sans fichier. Réutiliser uniquement l'archive officielle BTCUSDT mark H1 novembre 2021 épinglée et son checksum, ainsi que l'archive de métriques USD-M du 1er novembre. Ne compléter ni M1 ni COIN-M. Prendre V/Q aux heures exactes et le dernier mark réellement clos avant chacune (horodatage de fin strictement antérieur) ; garder les mêmes paires en décalant le mark d'une heure pour le témoin. Mesurer corrélation des log-variations, médiane absolue en pb et dénominateur, sans modèle. Aucun autre jour, aucune réserve.
