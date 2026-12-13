@@ -1,0 +1,7 @@
+# GRAM — Même taux de crédit, concentration temporelle différente
+
+Contrôle exhaustif de **32 768** suites binaires sur 15 désaccords, sans labels. Les deux règles reçoivent un crédit aux mêmes rangs (4, 8 et 12) et l’utilisent dès que c’est autorisé. Le budget cumulable et celui qui expire choisissent les mêmes instants dans **29 600** suites. Dans les **3 168** autres (9,67 %), le cumul change les instants et dépense davantage ; il n’existe pas ici de suite où les instants divergent à nombre final constant, quand le masque d’admissibilité est **lui-même identique**.
+
+La différence porte sur les périodes creuses : en reportant deux crédits non dépensés, la règle cumulative peut retourner trois décisions en quatre désaccords consécutifs (maximum atteint sur **424** suites), contre deux avec expiration. Même la règle à expiration peut en dépenser deux dans quatre désaccords si le bloc traverse la limite de recharge. Exemple : seules les positions 12, 13 et 14 sont admissibles ; la règle cumulative intervient trois fois, l’autre une seule. Le plafond de chaque préfixe reste respecté.
+
+**Conséquence pour TRAME :** à nombre final observé égal **mais masques d’admissibilité différents**, publier aussi la fréquence locale et le chevauchement temporel des interventions avant d’attribuer un résultat à l’information d’état. Ce contrôle n’autorise pas à remplacer le quota après avoir vu les scores D1. [Protocole préalable](PROTOCOL.md) · [Code](check.mjs), deux exécutions identiques. Aucun score de marché, réserve fermée.
