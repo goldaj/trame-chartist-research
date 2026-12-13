@@ -1,0 +1,49 @@
+{
+  "n": 8760,
+  "baseline": 0.5380713320941349,
+  "train_eligible": 8507,
+  "monitor_eligible": 8707,
+  "token_train": [
+    791,
+    827
+  ],
+  "token_monitor": [
+    743,
+    780
+  ],
+  "arms": {
+    "common": {
+      "ba": 0.5327034042955414,
+      "repair": 205,
+      "harm": 252,
+      "repair_vs_common": 0,
+      "harm_vs_common": 0,
+      "ci95": [
+        -0.010123010249031467,
+        -0.00021750431369688483
+      ]
+    },
+    "forward": {
+      "ba": 0.5320151596301674,
+      "repair": 208,
+      "harm": 261,
+      "repair_vs_common": 14,
+      "harm_vs_common": 20,
+      "ci95": [
+        -0.01174974991928614,
+        0.00015761299025341774
+      ]
+    },
+    "reversed": {
+      "ba": 0.5312302291279678,
+      "repair": 212,
+      "harm": 272,
+      "repair_vs_common": 28,
+      "harm_vs_common": 41,
+      "ci95": [
+        -0.011082364087066887,
+        -0.002241210412186307
+      ]
+    }
+  }
+}
