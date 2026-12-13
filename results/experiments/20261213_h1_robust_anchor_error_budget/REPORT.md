@@ -1,0 +1,7 @@
+# H+1 · Les ancres larges ne ciblent pas les mauvaises prévisions de CUT
+
+Sur **17 518 heures** appariées, CUT obtient **55,30 %**. Si les trois derniers signes étaient attestés, le détecteur large couvre **9 343 origines** avant la fin de l’heure de lecture. CUT se trompe dans **44,70 %** des heures couvertes comme de celles qui ne le sont pas (44,6966 % contre 44,6972 %). La présence d'une ancre seule ne sélectionne donc pas les erreurs, malgré sa bonne couverture. À 30 minutes, **45,97 %** dedans contre **44,40 %** dehors, léger écart descriptif sans test indépendant.
+
+Même en corrigeant parfaitement chaque erreur et sans jamais dégrader une bonne décision, le plafond n'est que **56,08 %** si la détection doit intervenir dans les quinze premières minutes, et **57,23 %** avec les deux seuls mots courts en fin d’heure. Le détecteur large dépasse *théoriquement* 60 % à 30 minutes : cela demanderait **au moins 807 corrections parfaites parmi 1 507 erreurs accessibles**, avant le moindre dommage. Ce minimum optimise la classe des corrections après coup ; il ne valide aucun modèle.
+
+Deux relectures appariées, signatures M1 et CUT vérifiées, heure calculée avant la cible et trou CUT non comblé. La présence d’un mot ne prouve toujours pas la réception attestée de ses trois derniers signes. Ni fit, ni réserve ni sorties par origine. [Protocole](PROTOCOL.md) · [Masques](masks.cjs) · [Code](metrics.py) · [Métriques](metrics.json).
