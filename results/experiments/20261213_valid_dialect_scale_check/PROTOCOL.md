@@ -1,0 +1,3 @@
+# VALID — vérifier la pénalité réellement appliquée aux deux contrastes
+
+Rejouer les matrices du test D1 DIALECT_CONTRAST_ABLATION sur les 299/172 dates appariées. Avant regarder les sorties, comparer min/max des facteurs normalisateurs de colonnes finaux du ridge (max(1, écart type)). Vérifier calcul en retirant de la fonction d'ajustement la division si tous facteurs valent 1 ; toute prédiction doit alors correspondre exactement. Relever en descriptif la norme RMS brute (avant centrage) de chaque bloc de contraste, qui doit être identique car le mode est ±1. Ne pas corriger les covariances/centres qui changent par construction avec l'interaction ; pas de nouveaux bras, pas de réservation de dates. Deux répliques.
