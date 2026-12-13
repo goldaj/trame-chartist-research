@@ -1,0 +1,5 @@
+# VALID — Le changement de seuil déplace les désaccords
+
+À probabilités inchangées sur 1 826 dates, remplacer le seuil mensuel par le seuil annuel fait changer **80** décisions de l'additif et **91** du mot de trois signes ; **16** passent ensemble de l'autre côté. Il reste 625 désaccords communs, sans inversion de sens. **80** autres sont propres au seuil mensuel et **59** au seuil annuel : la couverture brute se ressemble (705 contre 684) mais **139/764 = 18,19 %** des désaccords de l'union ne sont pas communs. Le quota seul ne rend donc pas les portes comparables.
+
+Cette vérification explique le [garde de transfert](../20261213_d1_router_frozen_transport/REPORT.md), sans scorer les résultats 2017–21 ni utiliser leurs étiquettes pour choisir un seuil. Elle ne modifie ni TWIN ni la règle de sélection. [Protocole](PROTOCOL.md) · garde UTC passé ; `PYTHONPATH=$PWD OPENBLAS_NUM_THREADS=1 python run.py` depuis la racine des données, entrées et empreintes dans le code. Aucune réserve ni sortie individuelle.
