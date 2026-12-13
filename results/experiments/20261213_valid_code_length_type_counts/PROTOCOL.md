@@ -1,0 +1,3 @@
+# VALID · À la même date, que sait déjà le témoin par comptes ?
+
+Sur les 4 096 mots et préfixes du protocole GRAM gelé, reconstruire le rapport des deux vraisemblances par formule factorielle du code de Laplace, avec effectifs des lettres après la première et des quatre transitions depuis la première. Vérifier par égalité rationnelle avec le calcul séquentiel sur chaque préfixe et reconstruire la première frontière si l’historique de comptes est disponible. Distinguer égalité du verdict courant et perte du premier franchissement avec les seuls comptes finaux. Rendre un exemple opposant dates ou présence à compte final fixe. Aucun marché, ajustement ou score. Procéder sans lire d'ordres ni réserve.
