@@ -1,0 +1,3 @@
+# WORLD — proposition, adoption, prise d'effet et transactions DTS
+
+Sur l'allocation FMI 2021 uniquement, séparer quatre états : proposition publique, adoption publiée, prise d'effet, transactions/usage effectivement publiés. Lire les communiqués contemporains, comparer date de route et date du texte, relever heures si attestées. Pour une date sans heure, appliquer à titre de règle conservatrice minuit local suivant (Washington) puis première heure entière avec une heure de garde ; ne pas présenter cette conversion comme réception attestée. Mesurer l'erreur si l'URL est utilisée et si les jours d'effet sont considérés comme surprises indépendantes. Aucun score de BTC, aucune réserve.
