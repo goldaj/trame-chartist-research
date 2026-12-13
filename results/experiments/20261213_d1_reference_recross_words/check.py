@@ -1,0 +1,73 @@
+from pathlib import Path
+from hashlib import sha256
+import json
+import numpy as np
+from research.s3r_d1.compass_d1 import daily,cohort,DAY,END
+from research.s3r_d1.twin import encode
+from research.s3r_exotic.orbit import ridge
+from research.token_grammar.wickchoir import read
+H=3600
+SEM="bb273834004f506bf31118474e2c64ed73900c22b7b6d1f8ac4737fecd27d1f3"
+REF="2d4af7ac7a48a61535d20cfbdf9a91afc4b4d0ead9b939890443b84b005db383"
+
+def word(path,anchors):
+    r=(path[:23,None]>anchors[None,:]).sum(1)
+    z=np.diff(r)
+    v=z[z!=0]
+    return v+3-(v>0)
+
+def vectors(v):
+    m=len(v);n=np.bincount(v,minlength=6).astype(float)
+    obs=np.bincount(v[:-1]*6+v[1:],minlength=36).astype(float)
+    expected=(np.outer(n,n)-np.diag(n))/m if m>=2 else np.zeros((6,6))
+    assert np.isclose(obs.sum(),expected.sum())
+    return n/22,obs/21,expected.flatten()/21
+
+def extract(p,g):
+    a=[];b=[];c=[];m=[]
+    for j in g:
+        w=word(p[j],p[j-1:j-4:-1,-1]);m.append(len(w))
+        f,h,e=vectors(w);a.append(f);b.append(h);c.append(e)
+    return np.array(a),np.array(b),np.array(c),np.array(m)
+
+def ba(y,hit,idx):
+    q=y[idx]; h=hit[idx]
+    return float((np.mean(h[q])+np.mean(h[~q]))/2)
+
+def main():
+    a,b,c=vectors(np.array([2,4,0]));j,k,l=vectors(np.array([0,4,2]))
+    np.testing.assert_array_equal(a,j);np.testing.assert_array_equal(c,l);assert not np.array_equal(b,k)
+    end,raw=read("H1",Path("input"),H);k=np.searchsorted(end,END)
+    end,raw=end[:k],raw[:k]
+    assert sha256(end.astype("<i8").tobytes()+raw.astype("<f8").tobytes()).hexdigest()==SEM
+    t,p=daily(end-H,raw[:,3]);q,v=daily(end-H,raw[:,4]);np.testing.assert_array_equal(t,q)
+    g=cohort(t);target=t[g+1];y=p[g+1,-1]>p[g,-1]
+    F=encode(t,p,g,v)["additive"];assert F.shape[1]==14
+    N,O,E,m=extract(p,g)
+    perturb=p.copy();perturb[g[0],-1]*=10
+    for A,B in zip(extract(p,g[:1]),extract(perturb,g[:1])):np.testing.assert_array_equal(A,B)
+    A=[F,np.c_[F,N],np.c_[F,N,O],np.c_[F,N,E]]
+    ref=Path("daily39/private_predictions.npz");assert sha256(ref.read_bytes()).hexdigest()==REF
+    C=np.load(ref);P=[];Y=[];T=[];R=[];M=[];fold={}
+    for yr in range(2017,2022):
+        s=int(np.datetime64(str(yr),"s").astype(int));e=int(np.datetime64(str(yr+1),"s").astype(int))
+        tr=target<s-20*DAY;te=(target>=s)&(target<e)
+        prior=y[tr].mean();q=np.array([ridge(v[tr],v[te],y[tr]) for v in A]).T
+        P.extend(q);Y.extend(y[te]);T.extend(target[te]);R.extend([prior]*int(te.sum()));M.extend(m[te])
+        h=(q>prior)==y[te,None];fold[yr]=[ba(y[te],i,np.arange(len(h))) for i in h.T]
+    P,Y,T,R,M=map(np.asarray,(P,Y,T,R,M))
+    for k,W in [("t",T),("y",Y),("prior",R)]:np.testing.assert_array_equal(C[k],W)
+    np.testing.assert_allclose(C["additive"],P[:,0],rtol=0,atol=1e-12)
+    hit=(P>R[:,None])==Y[:,None];idx=np.arange(len(Y))
+    mo=T.astype("datetime64[s]").astype("datetime64[M]");groups=[np.flatnonzero(mo==j) for j in np.unique(mo)]
+    rng=np.random.default_rng(20261213)
+    draws=[np.concatenate([groups[x] for x in rng.integers(len(groups),size=len(groups))]) for _ in range(1000)]
+    metrics=[]
+    for i,W in enumerate(hit.T):
+        ci=np.quantile([ba(Y,W,d)-ba(Y,hit[:,0],d) for d in draws],[.025,.975])
+        metrics.append(dict(ba=ba(Y,W,idx),brier=float(np.mean((P[:,i]-Y)**2)),
+                  ci=ci.tolist(),repairs=int((W&~hit[:,0]).sum()),harms=int((~W&hit[:,0]).sum())))
+    ci=np.quantile([ba(Y,hit[:,2],d)-ba(Y,hit[:,3],d) for d in draws],[.025,.975])
+    print(json.dumps(dict(n=len(Y),words_2=int((M>=2).sum()),metrics=metrics,folds=fold,
+            order_minus_permutation_ci=ci.tolist(),source_sha=SEM,twin_sha=REF)))
+if __name__=="__main__":main()
