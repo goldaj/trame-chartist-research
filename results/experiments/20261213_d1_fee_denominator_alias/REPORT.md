@@ -1,0 +1,7 @@
+# J+1 · Changer le dénominateur inverse parfois le signe des frais
+
+Sur **1 826 origines**, faire la moyenne des sept ratios journaliers plutôt que le ratio des sommes hebdomadaires inverse le sens de variation dans **13 cas par transaction (0,71 %)** et **20 par bloc (1,10 %)**. Les deux inversions coïncident une seule fois. La plupart sont près du seuil : **12/13** et **15/20** donnent un changement hebdomadaire inférieur à 1 % en valeur absolue avec le ratio des sommes. Il reste donc **1 et 5** inversions au-dessus ou à 1 % ; les méthodes ne sont pas strictement interchangeables.
+
+Le calcul vérifie la décomposition exacte : ratio des sommes moins moyenne simple = covariance journalière des ratios et des dénominateurs, divisée par le dénominateur moyen. Utiliser le ratio des sommes pour représenter l’exposition par transaction ou par bloc ; conserver la moyenne simple seulement si le jour doit peser le même poids quelle que soit sa charge. Ne pas traiter les deux comme deux observations indépendantes. Les fenêtres successives se chevauchent.
+
+Réemploi du snapshot [Coin Metrics épinglé par BLOCKPULSE](../20261207_s3r_d1_blockpulse/REPORT.md), deux relectures CPU identiques. La garde de trois jours ne prouve pas l'heure historique de distribution. Aucun label, score, données par transaction, réserve ni prévision. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Métriques](metrics.json).
