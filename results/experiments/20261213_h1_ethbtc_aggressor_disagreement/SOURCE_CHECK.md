@@ -1,0 +1,3 @@
+# Précontrôle source avant ajustement
+
+Le contrôle strict a arrêté le script avant fit. Sept lignes parmi les ZIP ont un champ fermeture qui ne correspond pas à ouverture+1 h−1 ms ; deux ont aussi un volume nul. Exclure les sept et toute fenêtre de six heures qui dépend d'au moins une de ces lignes. Ne pas reconstruire la fermeture ni imputer le volume. Rien d'autre ne change dans le protocole. Les anomalies se répartissent en février, mars et décembre 2020 et février, avril, août et décembre 2021. Aucun score n'a été calculé avant cette exclusion ; le journal des métriques conservera seulement les nombres agrégés.
