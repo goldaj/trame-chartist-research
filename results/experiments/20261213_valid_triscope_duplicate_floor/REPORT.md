@@ -1,0 +1,9 @@
+# TRISCOPE : pourquoi son témoin dupliqué est bien neutre
+
+Le [code TRISCOPE](../../../research/token_grammar/triscope.py) divise les colonnes dupliquées par √2 **avant** leur normalisation. Cela fonctionne ici : les quatre ratios par échelle sont dans [−1,1] ou [0,1] (y compris les cas nuls). Leur écart-type population TRAIN est donc ≤1, et le plancher du diviseur vaut 1 avant comme après la mise à l'échelle. Le [résultat archivé J+1](../20261207_s3r_d1_triscope/REPORT.md) a bien le même score et les mêmes décisions, sans contradiction avec [PRODUCTBANK](../20261213_d1_productbank_matched_penalty/REPORT.md), dont les copies n'étaient pas compensées.
+
+**Limite.** Pour un écart-type initial s, k copies et diviseur max(1,s), la compensation **avant** normalisation multiplie la pénalité effective par `(max(1,s/√k)/max(1,s))²`. On l'obtient en ramenant chaque copie à l'échelle de la colonne normalisée de référence, puis en minimisant la somme des carrés de leurs poids à projection fixée. Pour k>1, le facteur vaut 1 si s≤1, 1/s² si 1<s<√k, et 1/k si s≥√k. La compensation **après** normalisation donne le facteur 1 pour tout s ; elle préserve aussi la géométrie croisée au score si l'on réutilise la même transformation TRAIN.
+
+Quinze cas synthétiques avec le décodeur résiduel original : σ=0,5 ou 1, aucun changement ; σ=1,25, pénalité à 64 % ; σ=4 et neuf copies, pénalité à 11,11 % et jusqu'à **2,06 points de probabilité de différence** avant normalisation contre zéro après. Ce contrôle n'invalide pas TRISCOPE ; il fixe la condition à vérifier si les tokens reçoivent des ratios non bornés, des amplitudes ou d'autres échelles. Aucun score marché.
+
+[Protocole avant analyse](./PROTOCOL.md), [code](./check.py), [résultats synthétiques](./metrics.json). Rejeu depuis la racine avec `PYTHONPATH=$PWD OPENBLAS_NUM_THREADS=1 python results/experiments/20261213_valid_triscope_duplicate_floor/check.py`.
