@@ -1,0 +1,3 @@
+# Acquisition du 8 novembre : 28,54 % validés au transport
+
+Quatre réponses HTTP 206 de 1 Mio acceptées, de `5242880–6291455` jusqu’à `8388608–9437183`, total annoncé 33 065 575. Cumul transmis **9 437 184 / 33 065 575 octets (28,54 %)**. Reprendre à 9 437 184. Aucun changement de date, de source ou de métrique depuis le [protocole](./PROTOCOL.md). Aucun test sur cette date jusqu'à obtention de l'archive entière et vérification de son empreinte.
