@@ -2,9 +2,9 @@
 
 [Protocole](PROTOCOL.md) · [Inventaire reproductible](inventory.py) · [Instantané audité](https://github.com/goldaj/trame-chartist-research/tree/9a36794b858a3a8cb605e88c2f3aa98447f4b132).
 
-## Point de lecture du 13 décembre, 19 h 35 UTC
+## Point de lecture du 13 décembre, 20 h 05 UTC
 
-**3 270 rapports sur 4 163** du corpus gelé sont maintenant lus en entier et fichés, en complément de l'inventaire automatisé et de la synthèse initiale ci-dessous. Dernier lot : [3261–3270](reading/0284.md) ; dernière synthèse transversale : [3001–3150](reading/SYNTHESIS_3001_3150.md). Le prochain rapport non fiché est le rang 3271. Ce compteur n'est ni un nombre de grammaires ni un nombre d'ajustements.
+**3 300 rapports sur 4 163** du corpus gelé sont maintenant lus en entier et fichés, en complément de l'inventaire automatisé et de la synthèse initiale ci-dessous. Dernier lot : [3291–3300](reading/0287.md) ; dernière synthèse transversale : [3151–3300](reading/SYNTHESIS_3151_3300.md). Le prochain rapport non fiché est le rang 3301. Ce compteur n'est ni un nombre de grammaires ni un nombre d'ajustements.
 
 Ce qui distingue les deux problèmes actuels :
 
@@ -13,6 +13,8 @@ Ce qui distingue les deux problèmes actuels :
 - **Qualifier une source avant de généraliser.** [Livre beige](../../results/experiments/20261213_h1_beige_book_release_support/CLOCK_0040.md) : 40 couvertures lues, quatre mentions de fuseau conflictuelles. Les fenêtres [H+1](../../results/experiments/20261213_h1_beige_book_capacity/REPORT.md) et [J+1](../../results/experiments/20261213_d1_beige_book_capacity/REPORT.md) restent sous 60 % même avec toutes les erreurs corrigées. Le [petit corpus Forex](../../results/experiments/20261213_valid_fx_eurjpy_edition/REPORT.md) contrôle une grammaire sur un marché autonome et ne sert pas de prédiction BTC. [Bitfinex](../../results/experiments/20261213_world_bitfinex_signed_panel/RECOVERY.md) : la collecte a repris après perte du cache, séparer fenêtres historiquement validées et fichiers réellement disponibles.
 
 Les fiches [3241–3270](reading/0282.md) isolent trois causes d’échec : manque d’occurrences, champ qui ne change aucune décision, ou décisions qui changent sans cibler les erreurs. Dans [3265](reading/0284.md), rafraîchir l’entrée rapproche le score mais les agrégats du **même âge** font mieux que la forme. Le [vote DAILY/TWIN](../../results/experiments/20261213_valid_daily_head_context/REPORT.md) confirme le problème de sélection à J+1 : 17 réparations, 30 dommages hors entraînement. Le [test de conversion USDT/USD](../../results/experiments/20261213_d1_quote_direct_splice/REPORT.md) ne rapproche pas la direction des deux cotations sur le support commun.
+
+La [synthèse 3151–3300](reading/SYNTHESIS_3151_3300.md) distingue création de frontières, activation et changement de décision. Elle documente aussi la contamination d’une tâche auxiliaire avant même de lire la cible BTC. Le [contrôle de normalisation J+1](../../results/experiments/20261213_d1_fixed_grammar_long_training_factorial/REPORT.md) regagne 3,22 points à historique long constant, sans dépasser TWIN ; la différence pente/biais n’est [pas isolable par simple greffe](../../results/experiments/20261213_valid_d1_normalization_intercept/REPORT.md).
 
 Références historiques globales inchangées (CUT 55,714 % et TWIN 54,521 %), [trou natif CUT documenté, non comblé](../../results/experiments/20261213_valid_cut_hour_grid_gap/REPORT.md). Réserve 2022–26 intacte.
 
