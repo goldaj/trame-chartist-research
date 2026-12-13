@@ -1,0 +1,7 @@
+# H+1 · Variation des achats agresseurs sur PAXG
+
+Sur **8 708 heures appariées**, **53,727 % contre 53,750 % CUT**. Écart −0,023 point, intervalle apparié [−0,090 ; +0,045]. **3 réparations et 5 dommages**. Le flux récent seul obtient **53,692 %**, écart du candidat +0,036 point IC [−0,162 ; +0,250]. Flux ancien 53,500 %, rendement récent seul 53,670 %, signe du changement sans amplitude 53,142 %. La différence de flux pèse très peu sur les décisions et n'apporte pas de gain de Brier relatif au seuil. Le signe seul change bien plus de décisions et les dégrade. Aucun réglage après lecture.
+
+Volumes acheteurs véritables du marché **PAXG/USDT**, mais ce sont des échanges de jeton adossé à l'or et non les transactions du marché de l'or spot. Une heure de garde simulée, aucune observation des horaires de réception du flux. **9** lignes écartées par les tests de complétude, sans interpolation. **2 875** heures d’ajustement septembre–décembre 2020, et deux semestres distincts 2021 dans les mesures. Toutes les comparaisons portent sur les mêmes heures BTC et gardent les marchés dans leur unité native.
+
+Deux relectures identiques, SHA individuels contrôlés, réserve fermée. `OPENBLAS_NUM_THREADS=1 python run.py dossier_archives_PAXG archive_cut.npz` (NumPy). [Protocole](PROTOCOL.md) · [Code](run.py) · [Mesures](metrics.json).
