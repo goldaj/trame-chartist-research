@@ -1,0 +1,7 @@
+# GRAM · Un détecteur en flux couvre plus de cas que les deux mots courts
+
+Le détecteur en flux reproduit **exactement** la recherche exhaustive des sous-mots pour les 4 096 suites de 12 signes et pour les 512 suites synthétiques de 48 signes : même date, même longueur minimale et même état. À douze signes, **17 suites** trouvent une ancre au lieu de **8**. À 48 signes, **224/512** en trouvent une, contre **14/512** en ne regardant que les deux mots courts (210 suites supplémentaires et deux détections plus tôt quand les deux règles aboutissent).
+
+Au maximum **11 paires** d'états ont dû être maintenues simultanément dans ces suites, contre **268** paires possibles de l'automate. Fusionner les paires ne perd aucune possibilité pour le certificat : leurs transitions ultérieures sont identiques, et l'on garde le départ qui donne le plus court mot. Un mot n'est reconnu que quand son dernier signe est reçu. Les fréquences synthétiques ne sont pas celles d'une archive Bitstamp ; l'hypothèse des trois derniers signes attestés reste entière.
+
+Deux replays identiques et aucun ajustement sur un marché. À répliquer sur les archives M1 pour savoir si l'avantage de couverture subsiste à même tranche horaire, avant tout test prédictif. [Protocole](PROTOCOL.md) · [Code](replay.cjs) · [Métriques](metrics.json).
