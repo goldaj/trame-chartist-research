@@ -1,0 +1,5 @@
+# J+1 · Intervalles réels : allonger TRAIN sans déplacer MONITOR
+
+Suite de [l'essai à remises à zéro](../20261213_d1_event_decay_resets/PROTOCOL.md). Seule variation : ajustement sur cibles 2017–2020 au lieu de 2020 seul, source Bitstamp M1 épinglée. Les 365 cibles 2021, l'origine à t−24h, les événements M30 (10 et 30 pb), le seuil d'émission 3, les trois témoins, le repli TWIN, la normalisation TRAIN, L2=20 et le calcul des IC mensuels (1 000, graine 17) sont inchangés. Pour le TRAIN court, masquer toute fenêtre utilisant une clôture M30 antérieure ou égale à la borne 2020 (bien qu'elle soit disponible au bras long) ; reproduire les 364 fenêtres TRAIN et le score réel 55,309 % à l'arrondi publié. Vérifier les empreintes des cinq archives et de TWIN, trois fixtures UTC et les deux tests d'émission d'origine.
+
+Critère : comparer au bras court, à TWIN et au témoin à cadence constante sur le même MONITOR. Un gain contre le témoin seul ne suffit pas. Expérience exploratoire ; ni réserve 2022–26, ni réoptimisation sur 2021, ni prix ou prévision individuelle publiés. Un fil CPU, 60 s maximum.
