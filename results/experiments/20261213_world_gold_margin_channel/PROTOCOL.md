@@ -1,0 +1,3 @@
+# WORLD — profondeur et calendrier des marges COMEX
+
+Avant extraction : trois avis CME repérés, 21-047, 21-170 et 21-198. Lire le jour de l'avis et la prise d'effet, puis sélectionner uniquement le mois 1 des contrats d'or GC (COMEX 100) et GCT (TAS) en Outright, et la première ligne GC de spread consécutif s'il s'agit d'une édition distincte. Séparer initial/maintenance et HRP/non-HRP. Ne jamais combler l'absence de taux outright avec un spread. Calculer uniquement les rapports de niveaux pour des lignes homogènes et expliquer l'éligibilité H+1 sans inventer d'heure de première publication. En l'absence de série complète, aucun score BTC et aucune réserve.
