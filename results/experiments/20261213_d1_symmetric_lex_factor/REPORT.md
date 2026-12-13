@@ -1,0 +1,5 @@
+# J+1 · Le facteur lexical symétrique reste sous TWIN
+
+Sur les **365 cibles 2021**, TWIN donne **55,698 %**. Le modèle commun à comptes et bords fait **50,039 %**, le modèle avec horloge de certificat **49,772 %**, et avec premier facteur certifié **51,082 %**. Le facteur fait **40 réparations, 56 nouvelles erreurs** face à TWIN, IC mensuel de l’écart **[−10,527 ; +1,812] points**. Il répare 33 décisions du modèle commun et en dégrade 29 ; ne pas créditer ce petit avantage contre un témoin faible comme gain de prévision.
+
+La normalisation impose un premier symbole zéro quelle que soit la direction initiale. **173 journées** ferment (pas de facteur trivial « 1 »), **192 restent ouvertes** ; toutes sont prédites, chacune à la même échéance. TRAIN 2020 sur 363 origines admissibles. Trois tests d’horloge UTC et trois fixtures lexicales passés, entrées vérifiées, réserve 2022–26 fermée. Aucune promotion ou sélection sur MONITOR. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
