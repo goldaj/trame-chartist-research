@@ -1,0 +1,5 @@
+# VALID · Six dates perdent une signature quand le 10 ans est réellement commun
+
+Sur **228 variations par courbe** du Trésor en 2021 avant décembre, traiter séparément les deux contrastes admet **716 signatures** pour la courbe réelle et **796** pour la nominale. Imposer une correction commune au point à 10 ans, **à l'intérieur de chaque courbe**, en laisse respectivement **714** et **792**. Les exclusions touchent **six dates distinctes** (deux réelles, quatre nominales), toujours sur une opposition de courbure. L’incertitude reste importante après cette correction : seules **26** variations de la courbe réelle et **12** de la nominale ont une signature strictement unique dans le modèle.
+
+Pas de perte de dates en exigeant les maturités complémentaires à 7 et 20 ans, empreintes et exemple synthétique reproduits. Ce filtrage empêche de coder une signature incompatible, sans établir qu'un token plus précis améliore BTC. Les dates ne supposent ni une correction commune entre réel et nominal, ni l'heure de réception historique attestée. Aucun label, score, fit ou réserve. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
