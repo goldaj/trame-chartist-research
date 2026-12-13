@@ -1,0 +1,7 @@
+# GRAM · Pour comparer deux rendements, vérifier aussi les dates de départ
+
+Lorsqu’un mouvement de numéraire commun contribue à deux rendements, **la partie de fenêtre commune s’annule**. Chaque pas présent dans une seule fenêtre reste dans la différence avec son signe. Avec des variations locales indépendantes bornées à ±1, le pire écart vaut exactement **l’étendue de la différence symétrique**, car on peut orienter chaque pas restant dans le même sens. Pour deux fenêtres de même durée L décalées de d, la borne vaut **2×min(d,L)**, pas seulement la différence des dates de fin.
+
+Sur **441 paires de fenêtres**, le témoin « écart entre les fins » sous-estime ce risque dans **302** cas. Prendre les fenêtres totalement indépendantes le surestime dans **301**. Pour [0,1] et [1,2], le témoin regarde un seul pas d'écart mais la différence voit deux pas qui ne se recouvrent pas. Bloquer un incrément réduit exactement la borne lorsqu'il appartient à une seule fenêtre (**216** paires de la fixture). Une fermeture de marché ou une absence de cotation ne suffirait jamais à décréter un incrément nul.
+
+Vérifié sur **642 978** évaluations des fenêtres et trajectoires, avec et sans pas bloqué. Sur marché, le protocole devra obtenir des bornes d’incréments causales et conserver les quatre dates. Ce résultat explique la construction d'un token ordinal, pas la direction du BTC. Aucun fit ni réserve, aucun changement du pilote Bitfinex. [Protocole](PROTOCOL.md) · [Code](fixture.cjs) · [Mesures](metrics.json).
