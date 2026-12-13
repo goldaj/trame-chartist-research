@@ -1,0 +1,7 @@
+# WORLD — FR 2004 : dernière semaine de 2021, publication en 2022
+
+Le [bulletin original de la Fed de New York](https://www.newyorkfed.org/medialibrary/media/banking/reportingforms/primarystats/dealpdf.pdf#page=1) porte « January 06, 2022 » pour la semaine terminée le 29 décembre. L'heure indiquée et le [calendrier officiel](https://www.newyorkfed.org/markets/counterparties/primary-dealers-statistics) placent cette publication à **21 h 15 UTC** (16 h 15 à New York). C'est l'heure annoncée sur l'édition, pas l'arrivée mesurée. La [note officielle de 2004](https://www.newyorkfed.org/newsevents/news/markets/2004/an040115) confirme le principe de la publication décalée, à ne pas confondre avec une collecte quotidienne ou la date de clôture.
+
+Joindre le bulletin au 29 décembre à minuit UTC l'antidate de **213 h 15** ; le joindre au jeudi suivant l'observation à l'heure habituelle l'antidate encore de **168 h**. Les deux dates erronées feraient entrer cette édition dans la campagne pré-2022. **Exclure l'édition** ; la date d'observation seule ne suffit pas. Le PDF utilise un nom de fichier générique et ne qualifie pas, à lui seul, l'archive de toutes les premières publications. Il faut retrouver des éditions datées admissibles avant toute comparaison de position TIPS et position nominale. Aucun montant de l'édition 2022 utilisé, aucune cible ou réserve ouverte.
+
+[Protocole](PROTOCOL.md) · Rejeu du calcul : `python run.py` (zone `America/New_York`). Résultat contrôlé de manière indépendante avec les décalages ISO −05:00.
