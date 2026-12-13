@@ -1,0 +1,7 @@
+# GRAM · Les deux courbures ne peuvent pas arrondir le 10 ans différemment
+
+Sur **16 807 vecteurs synthétiques** à cinq maturités, les bornes traitées séparément déclarent **38 698 signatures de signe** possibles. Contraindre les deux calculs à utiliser la même correction du 10 ans en laisse **37 946**. Les **752** exclusions concernent uniquement des signes opposés (376 dans chaque sens), soit **1,94 %** des signatures que le témoin séparé croyait réalisables. Les tests rationnels aux ruptures et entre ruptures reproduisent exactement l'intervalle commun.
+
+**Exemple.** Pour les déplacements observés `[−2,−3,−2,−3,+3]` aux maturités 5/7/10/20/30, C₁ vaut −5 et C₂ vaut +13. Les arrondis aux maturités périphériques peuvent ajouter au plus +5 à C₁, et retirer au plus 13 à C₂. Donc C₁>0 impose une correction 10 ans **strictement positive**, tandis que C₂<0 impose une correction **strictement négative**. Chaque résultat est possible séparément, leur combinaison non. La borne stricte exclut aussi le point de contact à zéro.
+
+Ce test n'invalide pas des chiffres publiés ni des courbes entières et ne décrit pas l'erreur entre deux sources différentes. Il isole un risque de coder des **tokens impossibles** si l'on mélange plusieurs contrastes du même point coté comme s'ils étaient indépendants. Aucun score ni donnée BTC, aucun fit ou réserve. [Protocole](PROTOCOL.md) · [Code](replay.mjs) · [Mesures](metrics.json).
