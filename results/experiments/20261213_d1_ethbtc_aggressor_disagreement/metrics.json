@@ -1,0 +1,377 @@
+{
+  "excluded_source_rows": 7,
+  "training": 353,
+  "test": 358,
+  "arms": {
+    "absorption": {
+      "beta": 0.2408632078527044,
+      "active_train": 61,
+      "evaluation": {
+        "2021a": {
+          "active": 32,
+          "n": 177,
+          "cut": 57.08812260536398,
+          "arm": 57.08812260536398,
+          "delta": 0.0,
+          "CI95": [
+            0.0,
+            0.0
+          ],
+          "repair_harm_by_negative_positive_class": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "relative_brier_delta": 0.0001304854142165172
+        },
+        "2021b": {
+          "active": 35,
+          "n": 181,
+          "cut": 54.84225972120322,
+          "arm": 54.84225972120322,
+          "delta": 0.0,
+          "CI95": [
+            0.0,
+            0.0
+          ],
+          "repair_harm_by_negative_positive_class": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "relative_brier_delta": 1.983229011862159e-05
+        },
+        "pooled": {
+          "active": 67,
+          "n": 358,
+          "cut": 55.9407796101949,
+          "arm": 55.9407796101949,
+          "delta": 0.0,
+          "CI95": [
+            0.0,
+            0.0
+          ],
+          "repair_harm_by_negative_positive_class": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "relative_brier_delta": 7.454067828992752e-05
+        }
+      }
+    },
+    "mask_only": {
+      "beta": 0.33139903251005276,
+      "active_train": 61,
+      "evaluation": {
+        "2021a": {
+          "active": 32,
+          "n": 177,
+          "cut": 57.08812260536398,
+          "arm": 53.18007662835249,
+          "delta": -3.9080459770114944,
+          "CI95": [
+            -7.1542950746157095,
+            -0.5305867665418227
+          ],
+          "repair_harm_by_negative_positive_class": [
+            3,
+            4,
+            0,
+            6
+          ],
+          "relative_brier_delta": 0.0022915164410639527
+        },
+        "2021b": {
+          "active": 35,
+          "n": 181,
+          "cut": 54.84225972120322,
+          "arm": 55.33137686475911,
+          "delta": 0.4891171435558816,
+          "CI95": [
+            -3.3785434995112413,
+            4.9645823155837805
+          ],
+          "repair_harm_by_negative_positive_class": [
+            5,
+            6,
+            6,
+            4
+          ],
+          "relative_brier_delta": -0.00026295058592885374
+        },
+        "pooled": {
+          "active": 67,
+          "n": 358,
+          "cut": 55.9407796101949,
+          "arm": 54.279110444777615,
+          "delta": -1.6616691654172913,
+          "CI95": [
+            -4.262141955092748,
+            1.238221177250651
+          ],
+          "repair_harm_by_negative_positive_class": [
+            8,
+            10,
+            6,
+            10
+          ],
+          "relative_brier_delta": 0.0010000121620536236
+        }
+      }
+    },
+    "price": {
+      "beta": -0.11166190987613167,
+      "active_train": 353,
+      "evaluation": {
+        "2021a": {
+          "active": 177,
+          "n": 177,
+          "cut": 57.08812260536398,
+          "arm": 53.65900383141762,
+          "delta": -3.42911877394636,
+          "CI95": [
+            -5.370422744116124,
+            -2.197802197802198
+          ],
+          "repair_harm_by_negative_positive_class": [
+            9,
+            14,
+            12,
+            13
+          ],
+          "relative_brier_delta": -0.00403012146807485
+        },
+        "2021b": {
+          "active": 181,
+          "n": 181,
+          "cut": 54.84225972120322,
+          "arm": 53.52164343360235,
+          "delta": -1.3206162876008805,
+          "CI95": [
+            -6.221284838948097,
+            2.920736718478955
+          ],
+          "repair_harm_by_negative_positive_class": [
+            11,
+            17,
+            16,
+            12
+          ],
+          "relative_brier_delta": -0.0015482309437997793
+        },
+        "pooled": {
+          "active": 358,
+          "n": 358,
+          "cut": 55.9407796101949,
+          "arm": 53.59507746126937,
+          "delta": -2.3457021489255374,
+          "CI95": [
+            -4.990344707624063,
+            0.055166488130036086
+          ],
+          "repair_harm_by_negative_positive_class": [
+            20,
+            31,
+            28,
+            25
+          ],
+          "relative_brier_delta": -0.0027753108957458334
+        }
+      }
+    },
+    "all_flow": {
+      "beta": -0.0008582802703817946,
+      "active_train": 353,
+      "evaluation": {
+        "2021a": {
+          "active": 177,
+          "n": 177,
+          "cut": 57.08812260536398,
+          "arm": 57.08812260536398,
+          "delta": 0.0,
+          "CI95": [
+            0.0,
+            0.0
+          ],
+          "repair_harm_by_negative_positive_class": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "relative_brier_delta": -1.5260915246986476e-06
+        },
+        "2021b": {
+          "active": 181,
+          "n": 181,
+          "cut": 54.84225972120322,
+          "arm": 54.84225972120322,
+          "delta": 0.0,
+          "CI95": [
+            0.0,
+            0.0
+          ],
+          "repair_harm_by_negative_positive_class": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "relative_brier_delta": 2.906660325194342e-07
+        },
+        "pooled": {
+          "active": 358,
+          "n": 358,
+          "cut": 55.9407796101949,
+          "arm": 55.9407796101949,
+          "delta": 0.0,
+          "CI95": [
+            0.0,
+            0.0
+          ],
+          "repair_harm_by_negative_positive_class": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "relative_brier_delta": -6.075632625297292e-07
+        }
+      }
+    },
+    "lag_mask": {
+      "beta": 0.002703438038494821,
+      "active_train": 61,
+      "evaluation": {
+        "2021a": {
+          "active": 32,
+          "n": 177,
+          "cut": 57.08812260536398,
+          "arm": 57.08812260536398,
+          "delta": 0.0,
+          "CI95": [
+            0.0,
+            0.0
+          ],
+          "repair_harm_by_negative_positive_class": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "relative_brier_delta": -4.756684508691396e-07
+        },
+        "2021b": {
+          "active": 35,
+          "n": 181,
+          "cut": 54.84225972120322,
+          "arm": 54.84225972120322,
+          "delta": 0.0,
+          "CI95": [
+            0.0,
+            0.0
+          ],
+          "repair_harm_by_negative_positive_class": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "relative_brier_delta": 2.79914670834061e-07
+        },
+        "pooled": {
+          "active": 67,
+          "n": 358,
+          "cut": 55.9407796101949,
+          "arm": 55.9407796101949,
+          "delta": 0.0,
+          "CI95": [
+            0.0,
+            0.0
+          ],
+          "repair_harm_by_negative_positive_class": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "relative_brier_delta": -9.365575525942086e-08
+        }
+      }
+    }
+  },
+  "direct": {
+    "mask_only": {
+      "n": 358,
+      "cut": 54.279110444777615,
+      "arm": 55.9407796101949,
+      "delta": 1.6616691654172913,
+      "CI95": [
+        -1.2382211772506522,
+        4.262141955092747
+      ],
+      "repair_harm_by_negative_positive_class": [
+        10,
+        8,
+        10,
+        6
+      ],
+      "relative_brier_delta": -0.0009254714837636957
+    },
+    "price": {
+      "n": 358,
+      "cut": 53.59507746126937,
+      "arm": 55.9407796101949,
+      "delta": 2.3457021489255374,
+      "CI95": [
+        -0.055166488130038535,
+        4.990344707624059
+      ],
+      "repair_harm_by_negative_positive_class": [
+        31,
+        20,
+        25,
+        28
+      ],
+      "relative_brier_delta": 0.002849851574035761
+    },
+    "all_flow": {
+      "n": 358,
+      "cut": 55.9407796101949,
+      "arm": 55.9407796101949,
+      "delta": 0.0,
+      "CI95": [
+        0.0,
+        0.0
+      ],
+      "repair_harm_by_negative_positive_class": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "relative_brier_delta": 7.514824155245724e-05
+    },
+    "lag_mask": {
+      "n": 358,
+      "cut": 55.9407796101949,
+      "arm": 55.9407796101949,
+      "delta": 0.0,
+      "CI95": [
+        0.0,
+        0.0
+      ],
+      "repair_harm_by_negative_positive_class": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "relative_brier_delta": 7.463433404518694e-05
+    }
+  }
+}
