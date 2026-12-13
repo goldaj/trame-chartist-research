@@ -1,0 +1,7 @@
+# VALID · Une fracture triple tardive attend au moins une source neutre
+
+Avec trois états, une fracture strictement triple exige que chacun des trois masques à la coupure exclue un état distinct. Un rapport antérieur d’une source doit donc laisser les trois états possibles ou déjà exclure exactement celui qu’elle exclut à la fin. Si toutes les sources se prononcent dès la première observation avec deux états possibles, **soit la fracture existe tout de suite, soit cette famille n’en fournira jamais à ce départ**.
+
+Les **117 649** flux et **3 180** prolongements concordent avec le témoin qui ne garde que le premier masque à deux états de chaque source et disqualifie une restriction ultérieure incompatible. Sur **114** fractures tardives, **72** attendent au départ une source à masque universel, **36** en attendent deux et **6** en attendent trois. Sur **9 261** flux où les trois sources se prononcent toutes dès le départ, aucune fracture tardive.
+
+Le coût du dispositif porte donc surtout sur l’attente de spécification, pas sur une mémoire riche du chemin. Une abstention explicite conserve tout l’alphabet ; un message absent n’est **pas** assimilé à cette abstention si l’on ne sait pas ce qui aurait été reçu. Aucun test de marché, fit ni réserve. [Protocole](PROTOCOL.md) · [Code](fixture.cjs) · [Mesures](metrics.json).
