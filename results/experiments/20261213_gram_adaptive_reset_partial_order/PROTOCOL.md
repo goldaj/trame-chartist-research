@@ -1,0 +1,3 @@
+# GRAM · Remise à zéro adaptative
+
+Quatre paquets de trois signes chacun ; deux signes précédents, les comptes locaux sont seuls visibles. Initialement fermer toutes les deux bascules ; chaque fermeture remet le compteur à zéro et fixe le seuil suivant à deux si le signe fermant est positif, sinon trois. Le dernier signe n’est pas remis à zéro. Propager les états (signe, compteur ouvert, seuil, nombre de fermetures) à travers tous les ordres locaux, comparer à énumération complète et au tri plus d’abord à comptes et durées égaux. Compter strates avec nombre exact et seuil futur exact, et les erreurs permissibles du tri. Vérifier invariance de préfixe. Ne pas dater les fermetures internes ni prétendre au marché.
