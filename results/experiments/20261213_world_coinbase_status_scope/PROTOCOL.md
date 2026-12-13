@@ -1,0 +1,2 @@
+# WORLD — Une panne de l’application ne vaut pas suspension de la place
+Contraster les avis de retour d’incident Coinbase des 29 janvier et 19 mai 2021. Lire uniquement portée des services, début et fin rapportés, puis dates/horaires de diffusion publique s'ils sont réellement attestés. Convertir les horloges Pacifique avec le changement saisonnier. Séparer application/achat client, API Pro et arrêt effectif du marché. Un début reconstruit après coup ne doit pas servir de signal prospectif. Pas de compte, de connexion, de prix ou d’ajustement.
