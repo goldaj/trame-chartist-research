@@ -1,0 +1,3 @@
+# GRAM — la forme d’une boucle dépend-elle de la subdivision des bougies ?
+
+Avant calcul. Énumérer des pas parents (rendement entier −2 à +2, volume entier 0 à 4), en deux enfants à rendements entiers non opposés et volumes non négatifs. Pour chaque subdivision admissible, calculer la différence de double aire signée (déterminant des pas enfants). Vérifier que seules les subdivisions colinéaires ont exactement zéro effet, et qu'une subdivision proportionnelle d'un chemin complet préserve son aire en rationnels. Dénombrer, pour chaque parent, les cas où son aire intra-bougie peut recevoir l’un ou l’autre signe alors que les parents sont identiques. Ne pas supposer que la vraie instruction de prix suit une droite ; aucun prix BTC/ordre ou réserve.
