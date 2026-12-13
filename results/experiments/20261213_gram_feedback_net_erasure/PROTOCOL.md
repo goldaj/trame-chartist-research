@@ -1,0 +1,5 @@
+# GRAM · Double cycle dans le graphe orienté net
+
+Soit le graphe des transitions d’un préfixe : conserver u→v seulement si n(u→v)>n(v→u), jamais de boucle propre. Premier préfixe dont le graphe contient un cycle et reste cyclique après retrait complet de n’importe quel arc net. Une fois la frontière émise, elle ne bouge pas, même si les transitions futures annulent un arc. Il ne s’agit pas de retirer une observation brute ni de conserver tout arc déjà observé (à la différence de RETURNMESH).
+
+Vérifier (1) équivalence exacte avec l’intersection vide des ensembles d’arcs de tous ses cycles, à condition d’avoir au moins un cycle ; (2) impossibilité sur les 729 graphes orientés à 4 sommets et exemple constructif à 5 ; (3) tous les 5^7 mots de longueur 7, contrôle de frontière par premier cycle net, annulation et invariance des préfixes. Les mots sont équipondérés en fixture ; pas de marché, fit ou réserve. Arrêter avant marché si le support est trivial ou si aucun témoin n’isole l’annulation.
