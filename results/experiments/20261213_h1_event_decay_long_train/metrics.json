@@ -1,0 +1,100 @@
+{
+  "short": {
+    "n": 8760,
+    "baseline": 0.5380713320941349,
+    "train_eligible": 8757,
+    "monitor_eligible": 8757,
+    "token_train": [
+      7667,
+      8211
+    ],
+    "token_monitor": [
+      8058,
+      8331
+    ],
+    "arms": {
+      "common": {
+        "ba": 0.5340881832181228,
+        "repair": 378,
+        "harm": 409,
+        "repair_vs_common": 0,
+        "harm_vs_common": 0,
+        "ci95": [
+          -0.009146112022313026,
+          0.0016947217639473
+        ]
+      },
+      "real_age": {
+        "ba": 0.5355804400876528,
+        "repair": 390,
+        "harm": 408,
+        "repair_vs_common": 50,
+        "harm_vs_common": 37,
+        "ci95": [
+          -0.00719708531897608,
+          0.0026212918523135006
+        ]
+      },
+      "constant_age": {
+        "ba": 0.5361465566469258,
+        "repair": 389,
+        "harm": 402,
+        "repair_vs_common": 48,
+        "harm_vs_common": 30,
+        "ci95": [
+          -0.007413730356950527,
+          0.003898476030833818
+        ]
+      }
+    }
+  },
+  "long": {
+    "n": 8760,
+    "baseline": 0.5380713320941349,
+    "train_eligible": 35008,
+    "monitor_eligible": 8757,
+    "token_train": [
+      29011,
+      31893
+    ],
+    "token_monitor": [
+      8058,
+      8331
+    ],
+    "arms": {
+      "common": {
+        "ba": 0.5336727912499866,
+        "repair": 104,
+        "harm": 144,
+        "repair_vs_common": 0,
+        "harm_vs_common": 0,
+        "ci95": [
+          -0.008625594957543094,
+          -2.2333142257767833e-05
+        ]
+      },
+      "real_age": {
+        "ba": 0.5326118016989909,
+        "repair": 122,
+        "harm": 171,
+        "repair_vs_common": 71,
+        "harm_vs_common": 80,
+        "ci95": [
+          -0.009471526389611611,
+          -0.00015168339535008243
+        ]
+      },
+      "constant_age": {
+        "ba": 0.5326340636846068,
+        "repair": 108,
+        "harm": 157,
+        "repair_vs_common": 28,
+        "harm_vs_common": 37,
+        "ci95": [
+          -0.008871043907823168,
+          -0.0013791207586900062
+        ]
+      }
+    }
+  }
+}
