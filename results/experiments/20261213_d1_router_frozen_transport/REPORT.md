@@ -1,0 +1,7 @@
+# D1 — Transport suspendu : seuil annuel ≠ seuil mensuel
+
+Le garde UTC passe et le pilote 2015–16 est reproduit (46 interventions par bras, scores 49,511 % amplitude et 48,684 % confiance). Sur 2017–21, les **1 826 dates et cibles sont identiques** mais le seuil mensuel et le seuil annuel gelé de TWIN diffèrent sur **1 671 jours (91,51 %)**, de −0,843 à +1,249 point de probabilité (mensuel moins annuel). Les seuils de TWIN sont définis par années dans [le code de référence](../../../research/s3r_d1/twin.py), et non par mois avec embargo comme dans le pilote.
+
+Le garde du [protocole gelé](PROTOCOL.md) a stoppé le test avant toute mesure directionnelle 2017–21. Aucun gain ni échec prédictif déduit ; ne pas juxtaposer des scores de décisions prises à des seuils différents. Les deux questions valides à préspécifier séparément sont le transport **au sein de la famille mensuelle** et la portabilité à la référence **annuelle avec recalcul des désaccords**. Ce sont deux hypothèses distinctes, pas deux essais d'un concours après observation.
+
+Rejeu : avec le corpus et l'OOF du [pilote précédent](../20261213_d1_router_frozen_cells/REPORT.md), lancer d'abord le garde UTC puis `PYTHONPATH=$PWD OPENBLAS_NUM_THREADS=1 python reproduce_gate_failure.py` depuis la racine des données. Assertion finale attendue, avant calcul des scores. Aucun résultat individuel ni réserve ouverte.
