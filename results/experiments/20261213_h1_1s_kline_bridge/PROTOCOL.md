@@ -1,0 +1,3 @@
+# H1 · Bougies seconde Binance face aux exécutions déjà vérifiées
+
+01/11/2021 fixe, BTC/USDT spot. Télécharger la bougie 1s publique officielle et sa CHECKSUM sous budget 8 MiB pour le ZIP ; pas d'extension si indisponible. Reconstituer, par timestamp UTC de marché, nombre de trades et volumes total et acheteur à partir des décimales exactes des exécutions, vérifier chaque seconde non vide, distinguer vides et trous. Contrôler que le drapeau mixte se déduit exactement de 0<volume acheteur<total mais que les champs ne révèlent pas l'ordre des transactions. Pas de lecture d'étiquette, prix hors agrégat ni réserve. Ne pas imputer s'il manque des secondes.
