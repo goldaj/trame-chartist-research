@@ -1,0 +1,5 @@
+# J+1 — Le jour de semaine suffit-il à corriger TWIN ?
+
+Témoin calendrier pour une source hebdomadaire, sans contenu macro ni données nouvelles. Archive TWIN globale épinglée, 2017–21 ; MONITOR exploratoire 2019–21, amorçage 2017–18. Les prévisions disponibles de TWIN sont gelées, seuil égal au prior annuel de l’archive. Chaque origine n’utilise pour l’ajustement en ligne que les **364 dernières clôtures strictement antérieures** à l’origine, donc zéro label à égalité d’heure. Prendre la moyenne du résidu probabilité `y-q` pour le même jour UTC de l’origine. Retrancher la moyenne de tous les jours, puis ajouter ce résidu centré à la marge `q-prior`. Témoins : ajouter le résidu global seul ; utiliser le jour suivant dans le passé au lieu du jour exact (décalage de l’étiquette de classe, aucune donnée future). Aucun lissage ni choix de variante après résultat.
+
+Rapporter BA sur mêmes jours, corrections/torts, intervalle 95 % apparié par bootstrap de mois (2 000, graine 20261213), résultats annuels. Contrôler préfixe et seuil ; aucune donnée 2022–26. Ce modèle en ligne n’est pas une preuve indépendante ni un backtest COT, mais un témoin causal à battre.
