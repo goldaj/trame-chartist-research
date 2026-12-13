@@ -1,0 +1,3 @@
+# GRAM — le témoin concaténé sait-il reproduire un choix de dialecte ?
+
+Avant calcul, suite à D1 DIALECT_COMMON_CLOSURES. Énumérer les deux modes r∈{−1,+1} et deux blocs scalaires A,B à trois valeurs (−1,0,+1). Vérifier que la valeur d'un routeur dur se reconstruit comme somme du milieu (A+B)/2 et du contraste orienté r×(A−B)/2. Construire une cible synthétique d'interaction équilibrée, rejeter les égalités, calculer les meilleurs résultats du modèle affine ridge sur (r,A,B), du routeur et du témoin avec le contraste orienté. Conserver même échantillon et mêmes critères, deux replays et fixture symétrie. Démontrer l'invariance de paramètres pour des vecteurs par l'identité, pas une hausse de score marché.
