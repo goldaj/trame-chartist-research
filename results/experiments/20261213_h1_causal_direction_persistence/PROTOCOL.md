@@ -1,0 +1,5 @@
+# H+1 — Transfert du diagnostic de persistance du sens
+
+Rejouer les règles fixées à [J+1](../20261213_d1_causal_direction_persistence/PROTOCOL.md) à l’échelle horaire, sans nouvelle sélection ni fit : CUT, répéter le dernier signe, répéter après une erreur déjà constatée de CUT, ou répéter pour une marge CUT ≤1 point de probabilité. Témoins strictement retardés d’une heure de plus, signe et erreur ensemble. Origine = timbre de la cible moins une heure ; seuls contextes comprenant les deux clôtures précédentes réellement consécutives sont comparés. Retirer les mêmes origines à tous les bras, sans combler de trou ni croiser des marchés. Vérifier dates origine/cibles, empreinte CUT, 43 800 origines avant filtrage, jamais de réserve.
+
+Mêmes métriques direction et transition, corrections et dégradations par classe, limite oracle des désaccords, deux plages 2017–19 / 2020–21. Bootstrap par blocs de 672 heures observées, 999 tirages graine 9417 ; blocs hors grille signalés. Deux rejeux, agrégats seulement. Deux horizons sur les mêmes années ne font pas une validation indépendante.
