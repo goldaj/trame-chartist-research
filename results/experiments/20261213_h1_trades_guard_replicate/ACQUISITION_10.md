@@ -1,0 +1,3 @@
+# Acquisition du 8 novembre : 41,23 % validés au transport
+
+Quatre nouvelles réponses HTTP 206 de 1 Mio acceptées : zone contiguë `9437184–13631487`, total annoncé 33 065 575. Cumul transmis **13 631 488 / 33 065 575 octets**. Reprendre à 13 631 488 avec le [protocole](./PROTOCOL.md), même source et dates. Pas de score avant l'archive entière et le SHA-256 complet. Le 1er novembre reste [qualifié](./DAY_01.md).
