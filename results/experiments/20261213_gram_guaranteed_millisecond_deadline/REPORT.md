@@ -1,0 +1,7 @@
+# GRAM · Un seuil peut être franchi avec certitude sans qu’on connaisse le signe
+
+Même longueur, même volume acheté/vendu, même solde final : `(3,-3,0,0)` force un passage de ±3 quel que soit l'ordre ; `(1,2,-1,-2)` permet de rester dans la bande en compensant les incréments. Le certificat précédent masque les deux comme ambigus ; le nouveau token les distingue, sans inventer ni le signe ni la milliseconde exacte du premier passage réel.
+
+Pour chaque sous-ensemble de transactions, le solde ne dépend pas de leur ordre. Le calcul propage uniquement les sous-ensembles atteignables en restant à l'intérieur. Si l'ensemble complet n'est pas atteignable par un chemin intérieur, le franchissement est obligatoire au plus tard à la fin de ce groupe. Sinon tous les chemins survivants entrent au groupe suivant avec le même solde. Complexité maximale O(n·2ⁿ), pas de conclusion pour un groupe de plus de 12 transactions avec cette implémentation.
+
+**12 005** entrées/groupes comparés à l'oracle exhaustif, un groupe de résumés contradictoires sur 395. Parmi **15 625** séquences de deux groupes : 5 000 échéances au premier, 4 090 au deuxième et 6 535 sans franchissement obligatoire observé. Ajouter un groupe futur ne déplace aucune échéance déjà acquise. Cette frontière est celle du certificat, pas celle d’une exécution ; pas de données de marché, de fit ni de gain mesuré. [Protocole](PROTOCOL.md) · [Code](fixture.py) · [Métriques](metrics.json).
