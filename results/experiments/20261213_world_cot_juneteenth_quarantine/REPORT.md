@@ -6,7 +6,7 @@ L’[annonce CFTC](https://www.cftc.gov/MarketReports/CommitmentsofTraders/Histo
 
 ### Valeur et garde-fou
 
-Fonds à effet de levier : net −2 487 contrats standard et −3 706 micro. Avec tailles 5 et 0,1 BTC, le net total vaut **−32,44 % de l’exposition ouverte**. Le bulletin fournit de quoi reconstruire **−31,53 %** pour les positions du 8 juin : c’est un témoin de calcul sur le bulletin du 15, pas une édition originale du 8. La fixture confirme un décalage d’information, pas un effet directionnel. Avant fit, il faut épingler l’édition du 8 séparément et un calendrier de publications à couverture suffisante.
+Fonds à effet de levier : net −2 487 contrats standard et −3 706 micro. Avec tailles 5 et 0,1 BTC, le net total vaut **−32,45 % de l’exposition ouverte**. Le bulletin fournit de quoi reconstruire **−31,54 %** pour les positions du 8 juin : c’est un témoin de calcul sur le bulletin du 15, pas une édition originale du 8. La fixture confirme un décalage d’information, pas un effet directionnel. Avant fit, il faut épingler l’édition du 8 séparément et un calendrier de publications à couverture suffisante.
 
 ```python
 from datetime import datetime
