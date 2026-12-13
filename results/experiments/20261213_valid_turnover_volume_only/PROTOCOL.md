@@ -1,0 +1,3 @@
+# VALID — ne tourner que le volume face à l'ordre de rendement figé
+
+Avant calcul. Sur les mêmes 1 826 jours et les quatre blocs de 6h du test D1, décomposer l'aire réelle en (a) aire du rendement à volume uniforme, (b) résidu dû au volume centré. Utiliser le même socle TWIN + marges + aire uniforme pour les deux bras comparés ; calculer le résidu exact et le témoin par rotation de trois positions des seuls volumes centrés à l'intérieur du bloc. Aucun changement de rendement, capacité, plis, cibles ou seuils. Rapporter l'identité de reconstruction des aires, le score vs TWIN et le témoin, les décisions modifiées. L'aire totale du premier test est rejouée comme contrôle. Deux répliques ; aucune validation indépendante revendiquée, aucune réserve.
