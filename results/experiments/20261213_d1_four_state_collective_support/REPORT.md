@@ -1,0 +1,5 @@
+# J+1 · Les 60 % exigeraient de corriger les 16 erreurs, sans aucune casse
+
+Sur 365 jours 2021, **338** admissibles après contrôles de source et calendrier. Les deux photographies 1h/6h/24h donnent **33** fractures triples, **72** contradictions par paire et **233** fenêtres encore ouvertes. Aucune clôture sur la dernière photographie seule, ni après fusion des deux classes de forte amplitude. Ce sont des témoins de mécanisme, pas des comparatifs à fréquence égale.
+
+Il y a **16 erreurs TWIN parmi les 33 jours** (10 baisses et 6 hausses), sur un repère annuel **55,698 %**. Corriger exactement les seize, sans dégrader une seule décision, plafonne à **60,111 %**. En manquer **une seule**, même la moins pondérée, fait redescendre ce plafond sous 60 %. Le découpage indique des dates, pas le sens à prendre ; cette marge idéale de 0,111 point ne valide pas un modèle. Précontrôle UTC sur trois fixtures, aucune prédiction, aucun fit, aucune réserve. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Métriques](metrics.json).
