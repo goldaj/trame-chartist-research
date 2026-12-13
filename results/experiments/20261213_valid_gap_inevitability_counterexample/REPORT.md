@@ -1,0 +1,7 @@
+# VALID · Une opposition peut être inévitable sans heure ni sens communs
+
+Sur le corps **[+1, −2, +2, −1]** et les sauts **{−4, +1, +1, +1}**, les quatre placements ferment tous. Pourtant : −4 en première place donne une première fermeture **négative au pas 1** ; en deuxième, **négative au pas 3** ; en troisième ou quatrième, **positive au pas 2**. À chaque heure, au moins une permutation ne vérifie pas l'opposition à cet instant. Donc **fermeture inévitable**, mais **ni sens certain ni instant simultané**. L'histogramme total doit être connu au moment où l'on certifie l'inévitabilité, jamais à l'heure d'un passage reconstruit.
+
+Plus court dans l'énumération fixée : corps **[−1, +2, −4]**, sauts **{−4,+2,+2}**. Deux permutations ferment **positif au pas 1**, l'autre **négatif au pas 2**. Aucun contre-exemple à longueur 1 ou 2 sur les valeurs −4…+4. À longueur 3, **18 couples sur 120 285** sont inévitables sans opposition à heure commune ; sur les 495 histogrammes du corps fixé à longueur 4, il y en a **4**. Aucun de ces cas n'a de sens certain dans ce lot.
+
+L’équivalence observée aux amplitudes plus faibles n'était donc pas générale. Un décideur prudent peut encoder « une contradiction a forcément eu lieu au plus tard au pas k », mais ne doit donner ni son signe ni le timestamp de sa première occurrence sans certificat correspondant. Le résultat ne prédit rien pour BTC et n'utilise aucun marché ni réserve. [Protocole](PROTOCOL.md) · [Code](replay.mjs) · [Mesures](metrics.json).
