@@ -1,0 +1,7 @@
+# J+1 · Les têtes d’origine savent-elles corriger des erreurs différentes ?
+
+Avant de refaire un routeur, compter la complémentarité exacte des têtes historisées avec TWIN, sur les mêmes cibles de 2017–21. Univers fixé : `daily,compass,hours1,hours3,hours6,only_price,only_volume` à seuil strict `p > prior`. La tête constante est écartée : elle ne mesure aucun chemin de marché. Archive locale gelée TWIN `2d4af7ac7a48a61535d20cfbdf9a91afc4b4d0ead9b939890443b84b005db383`. Aucune probabilité ni date par cas publiée.
+
+Sur la cohorte complète et indépendamment par année, comparer la référence `additive`, chaque tête fixe, les trois familles (daily/compass, trois résolutions, prix/volume) et l'union. Pour tout ensemble de têtes, son plafond irréalisable par oracle est la précision équilibrée de TWIN plus la masse exacte de **l'union** des erreurs réparables sans dommage. Énumérer tous les 127 sous-ensembles, donner l'effectif minimal de têtes passant théoriquement 60 % sur tout le lot, et séparément le minimum d'un sous-ensemble passant chaque année. Identifier les têtes dont les réparations sont exclusives dans cet univers et combien de têtes sont nécessaires par année. Le classement en fonction des labels est un descriptif, ni proposition de portefeuille de têtes ni règle d'activation.
+
+Contrôle : calcul explicite par union booléenne et par histrogramme des masques de votes. Rapporter également masse des réparations et des dommages de chaque tête fixe. Aucun ajustement, 2022–26 non lus, deux replays CPU identiques.
