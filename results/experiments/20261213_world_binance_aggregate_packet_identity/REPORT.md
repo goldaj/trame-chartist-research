@@ -1,0 +1,6 @@
+# Brut ou agrégé : le test d’identité paquet par paquet
+Sur le **3 janvier 2019**, les **190 800** paquets agrégés partitionnent exactement les **199 812** exécutions natives : aucun trou d'identifiant, aucune exécution restante. Les **6 423** paquets à plusieurs exécutions (maximum 52) ont tous un prix, un côté preneur et une milliseconde uniques ; les quantités s'additionnent exactement.
+
+Cela explique le résultat de [GRAM](../20261213_gram_binance_intraminute_first_hit/REPORT.md) sans privilégier ±1 BTC : dans un paquet de même signe, le cumul est monotone. Si le premier passage d'une barrière de flux a lieu dans ce paquet, la somme finale du paquet le détecte du même signe et à la même milliseconde. Cela ne restitue pas l'identifiant exact à l'intérieur du paquet, le nombre de très petites exécutions si l'on ignore la plage d'identifiants, ni leur réception par un observateur. Un témoin synthétique conserve la quantité tout en changeant le côté ou la milliseconde : la seule égalité des soldes ne suffit pas.
+
+Deux exécutions identiques, `python run.py RAW.zip AGG.zip`. [Protocole](PROTOCOL.md) · [Code](run.py) · [Métriques](metrics.json). Une seule journée, aucune prédiction ; requalifier d'autres périodes avant de présumer l'équivalence. Le brut et l'agrégé ne constituent pas deux sources indépendantes sur ce lot.
