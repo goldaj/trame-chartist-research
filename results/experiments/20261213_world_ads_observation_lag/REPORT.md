@@ -1,0 +1,10 @@
+# WORLD · Le dernier jour observé par l’ADS n’est pas sa date d’annonce
+
+[Protocole](PROTOCOL.md) puis vérification dans les deux documents primaires. La [Fed de Philadelphie](https://www.philadelphiafed.org/-/media/frbp/assets/surveys-and-data/ads/ads-technical-documentation.pdf#page=15) calcule un état journalier à partir de séries hebdomadaires, mensuelles et trimestrielles. Le dernier jour observé est généralement le samedi de la semaine des dernières demandes initiales d’allocations chômage. Dans l’[annexe d’époque](https://arxiv.org/pdf/2006.15183v3#page=20), les **16 annonces** de demandes initiales relevées entre le 19 mars et le 2 juillet 2020 portent toutes sur des semaines terminées cinq jours auparavant (samedi → jeudi). Cela établit l'écart de la composante, pas la coordonnée exacte de la dernière cellule de chacune des 27 éditions du classeur (certaines combinent d'autres données).
+
+**Contrat d'extraction :**
+1. Exiger un identifiant d’édition, sa date de publication vérifiée et la date de chaque observation. Dans une colonne admissible, chercher la dernière observation non vide dans le périmètre, pas la cellule à même date que la colonne. Comparer les cinq valeurs repères à cette dernière observation sans inventer de coordonnées.
+2. À chaque origine, ne prendre que l’édition déjà disponible. Son niveau, son âge d’observation et son âge de publication sont des champs différents. Ne jamais coller le lissage actuel aux dates d'observation anciennes.
+3. Ne pas traiter une réestimation comme le même indicateur. La [note COVID](https://www.philadelphiafed.org/-/media/frbp/assets/surveys-and-data/ads/ads-technical-documentation.pdf#page=16) documente une rupture de traitement en septembre 2023 ; elle est utilisée ici comme information méthodologique, sans ouvrir de valeurs réservées.
+
+Rejouer les 16 écarts : `node check.js`. Aucun classeur réel interprété dans ce cycle, aucun prix, rapprochement BTC, ajustement ou score. L'extracteur synthétique a déjà une colonne de publication et une ligne de référence séparées ; le point à verrouiller lors de l’accès au fichier est le mapping authentique de ces deux champs.
