@@ -1,0 +1,5 @@
+# J+1 · Sept documents ne suffisent pas à transférer les erreurs horaires
+
+Autour des mêmes sept publications officielles en 2021, CUT se trompe **90 fois sur 168** dans les premières 24 origines horaires, TWIN **8 fois sur 21** dans les trois premières origines quotidiennes UTC. Ce ne sont ni les mêmes cibles, ni 189 confirmations indépendantes. Par document, corrélation des rangs **0,560** ; **1 152 permutations sur 5 040** sont au moins aussi fortes en valeur absolue. En retirant un document à la fois, le coefficient va de **0,440 à 0,876**.
+
+Le rapprochement n’appuie pas une règle de transfert des épisodes difficiles de H+1 vers J+1 : sept publications seulement, aucun rang produit à l’avance et aucune nouvelle prévision. Figer les dates avant tout contrôle ; conserver les deux horizons séparés. Précontrôle des clôtures UTC passé sur trois fixtures. Aucun fit ni réserve. [Protocole](PROTOCOL.md) · [Code](bridge.py) · [Agrégats](metrics.json) · [Registre](../20261213_d1_fomc_minutes_calendar_capacity/releases.json).
