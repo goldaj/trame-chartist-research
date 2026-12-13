@@ -1,0 +1,7 @@
+# VALID · La couleur orientée est une phase du point de départ
+
+Parmi **14 076 rotations** des 2 076 boucles courtes, **8 188** ouvrent un retour plus tôt depuis le nouveau départ ; elles ne permettent pas de comparer une couleur à fermeture constante. Sur les **5 888** rotations admissibles, l'identité ou la présence d'un cycle ne change jamais. En revanche, la couleur bascule dans **1 712** rotations ; **880** chemins admettent au moins une bascule sans changer leur aire ni leur durée.
+
+Le phénomène ne dépend pas de chemins qui se croisent. Sur **148 boucles simples**, toutes les **932** rotations ont le même premier retour ; **400** changent quand même le sens de la couleur. La règle exacte : en écrivant le mot comme préfixe P puis suffixe Q, la rotation QP conjugue la permutation PQ par P. Chaque pas est un échange. Un préfixe de longueur impaire inverse un cycle de trois, un préfixe pair le laisse inchangé ; l'identité reste l'identité. Le code confirme ces identités, ainsi que l'égalité d'aire et de compte des mots admissibles.
+
+Sur une boucle déjà fermée, le départ lexical canonique est reproductible mais arbitraire. Utiliser **identité/cycle** comme témoin invariant à la phase, et réserver la couleur signée à une hypothèse **ancrée dans un événement observé** ; ne pas lui attribuer une orientation intrinsèque ni déplacer rétroactivement la date d'émission. Aucune prévision, aucun prix, aucun fit. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
