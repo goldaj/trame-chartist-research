@@ -1,0 +1,3 @@
+# H1 — vérifier la densité réellement échangée du lot OOF ancien
+
+Protocole avant calcul. Sur les 25 391 origines OOF CUT pré-2017, compter les minutes à volume strictement positif dans la dernière heure déjà close ; ne jamais confondre présence d'une bougie et échange. Vérifier les cinq archives M1 des rapports OOF par empreinte, grille sans tirage futur, rassembler les classes et prédictions RANGS alignées avec seuils natifs. Strates fixées : 0–10, 11–30, 31–50, 51–60 minutes. Rapporter couverture, proportion des prix plats à la cible (si même état dans la source H1), profils année, BA/Brier et avantage CUT vs RANGS à support identique. Ce diagnostic ne prouve pas une cause ; aucune sélection, aucun fit, aucun accès 2017+ aux données de calcul. Deux replays exacts.
