@@ -1,0 +1,5 @@
+# VALID · Le miroir teste l’âge du motif, pas sa présence
+
+Les deux motifs se lisent de la même façon dans les deux sens. Retourner un symbole avant de lire en miroir équivaut à retourner le symbole à sa position miroir. Il y a donc une correspondance exacte entre les chemins perturbés avant et après inversion : la présence à la fin de la fenêtre est identique. Ce que le témoin modifie, c’est la première activation, qui revient à mesurer le plus court **suffixe** suffisant au lieu du plus court **préfixe**.
+
+Sur **83 712 mots ternaires** et **334 848** comparaisons, aucune exception. Pour le budget d’un retournement, 86 450 motifs présents, dont **70 624 (81,69 %)** déplacent leur première activation sous renversement. Pour le motif naïf : 127 604 sur 148 788. Contrôle du suffixe par retournements explicites. Les pilotes H1 et J+1 comparent donc principalement où le même motif se ferme, pas l’existence de la syntaxe ; pour détruire aussi la présence, il faut un témoin qui permute les signes à marges égales sans conserver le miroir. Ni BTC ni nouvel ajustement. [Protocole](PROTOCOL.md) · [Code](fixture.cjs) · [Métriques](metrics.json).
