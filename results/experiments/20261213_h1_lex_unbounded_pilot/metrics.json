@@ -1,0 +1,50 @@
+{
+  "n": 8760,
+  "baseline": 0.5380713320941349,
+  "train_eligible": 8566,
+  "monitor_eligible": 8724,
+  "token_train": 6173,
+  "token_monitor": 6272,
+  "monitor_first_letter_only": 4340,
+  "arms": {
+    "common": {
+      "ba": 0.5355848716304569,
+      "repair": 215,
+      "harm": 237,
+      "repair_vs_common": 0,
+      "harm_vs_common": 0,
+      "repair_vs_clock": 0,
+      "harm_vs_clock": 0,
+      "ci95": [
+        -0.005697708584295327,
+        0.0013660304813731363
+      ]
+    },
+    "clock": {
+      "ba": 0.5331079520177571,
+      "repair": 256,
+      "harm": 300,
+      "repair_vs_common": 149,
+      "harm_vs_common": 171,
+      "repair_vs_clock": 0,
+      "harm_vs_clock": 0,
+      "ci95": [
+        -0.01051200065120489,
+        0.0015916113271376268
+      ]
+    },
+    "factor": {
+      "ba": 0.5352235705524293,
+      "repair": 266,
+      "harm": 292,
+      "repair_vs_common": 182,
+      "harm_vs_common": 186,
+      "repair_vs_clock": 71,
+      "harm_vs_clock": 53,
+      "ci95": [
+        -0.009432887783654309,
+        0.0038665335970756213
+      ]
+    }
+  }
+}
