@@ -1,0 +1,7 @@
+# VALID · 53,31 % de lignes de moins sans changer le premier passage
+
+Sur le **même jour Kraken** déjà audité (1er juillet 2021 UTC), les **29 006** trades donnent **13 542** groupes par même instant de réception, sans groupe mixte. Les cumuls en fin de groupe coïncident à **13 542/13 542**. Sur les **1 440 minutes** (1 410 non vides), **aucune** différence de signe, de présence ou de temps du premier passage : **1 079** passages aux barrières ±0,1 BTC et **526** à ±1 BTC. Les deux relectures sont identiques.
+
+Pourquoi c'est exact : à partir d'un cumul strictement entre les deux barrières, un groupe de même signe est monotone. Le dernier cumul franchit la même barrière que le pas intermédiaire qui l'a franchie en premier, à la même heure de réception. Conserver intégralement les groupes mixtes : une somme nulle peut cacher un franchissement (fixture +2 puis −2, à ±1). On ne prétend préserver ni l'identifiant du trade, ni les horodatages de marché, ni les tests qui exigent un nombre minimal d’événements individuels. **53,31 % de lignes en moins** sur ce jour, pas un gain CPU mesuré ni un gain de prédiction. Le registre ne généralise pas ce taux à un autre jour.
+
+`python run.py archive_kraken_07.gz`. Aucun prix ni label publié ou lu par le calcul de passage. [Protocole](PROTOCOL.md) · [Code](run.py) · [Mesures](metrics.json).
