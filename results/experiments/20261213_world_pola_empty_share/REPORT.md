@@ -1,0 +1,7 @@
+# WORLD · Le trafic portuaire total peut masquer le repositionnement à vide
+
+Deux communiqués du port de Los Angeles : [19 octobre 2021 pour septembre](https://portoflosangeles.org/references/2021-news-releases/news_101921_septteus) et [18 novembre 2021 pour octobre](https://portoflosangeles.org/references/2021-news-releases/news_111821_octteu). Les trois sous-totaux imprimés (imports chargés, exports chargés, vides) reconstituent le total dans les deux cas, en équivalents vingt pieds. La part des vides vaut **39,84 %** puis **37,35 %**, soit **−2,49 points** au moment où le volume total ne baisse que de **0,14 %** d’un mois au suivant. Ces ratios du port ne sont ni l’équivalent de tonnes ni une statistique nationale.
+
+Le communiqué du 18 novembre décrit aussi une baisse du nombre de conteneurs d’importation *stationnés* depuis le 24 octobre. Il s’agit d’un stock de conteneurs à des dates distinctes, pas du nombre de conteneurs vides traités au cours du mois d’octobre. Il ne faut ni additionner ni antidater cet indicateur au mois couvert par le flux. La page historique est un témoin de catégories, pas l’horodatage de la première diffusion. Aucune heure de parution vérifiée ; porte prudente J+2 UTC (21 octobre et 20 novembre). La recherche STB du tableau hebdomadaire a encore expiré et ne donne aucun flux additionnel.
+
+Pour un test futur à support plus large : catégories chargées/vides et indice de saison/âge à côté du total, sans mélanger TEU, conteneurs et durée d’immobilisation. Deux publications, aucune jointure BTC, aucun fit ni réserve.
