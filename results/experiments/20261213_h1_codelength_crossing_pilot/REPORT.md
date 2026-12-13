@@ -1,0 +1,5 @@
+# H+1 · Conserver le premier avantage de compression n’améliore pas la décision
+
+Sur **8 760 heures cibles de 2021**, CUT donne **53,807 %**. Le modèle qui connaît les transitions et la compression à fin de fenêtre fait **53,270 %** ; lui ajouter le vainqueur et l’âge du premier franchissement fait **53,202 %**, contre **53,123 %** pour l’ordre inversé. Le premier franchissement chronologique répare **14** erreurs du témoin terminal, en ajoute **20**, et n’apporte donc pas de gain même si la lecture inversée fait moins bien. L’IC mensuel du candidat contre CUT est [−1,175 ; +0,016] point.
+
+Le premier franchissement apparaît **743** fois sur les 8 707 origines MONITOR admissibles, contre 780 pour la lecture inversée. Les 53 autres restent à CUT. Le modèle est réajusté conjointement sur TRAIN, donc ne pas assimiler chaque changement de vote à une nouvelle clôture. Deux calculs à sorties identiques, SHA des entrées contrôlés, TRAIN 2020. Aucune promotion, sélection ou lecture de réserve. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json). Commande CPU : `python replay.py <dossier M1 épinglé> <archive CUT>`.
