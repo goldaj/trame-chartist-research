@@ -1,0 +1,7 @@
+# J+1 · On ne peut pas attribuer le désaccord de prix à une seule extrémité
+
+**36 différences de signe sur 1 533 jours**, reproduites sans aucun ajustement. Dans les unités habituelles, le déplacement de l’écart Binance–Bitstamp suffit à inverser le signe dans **15 cas au départ seulement**, **20 à l’arrivée seulement**, et **1 avec les deux écarts ensemble**. Mais si l'on multiplie les deux prix Binance par le même facteur 1,01, le rendement Binance et les 36 différences restent strictement les mêmes, alors que l'attribution devient **17 au départ seulement**, **16 à l'arrivée seulement**, et **3 où l'un ou l'autre suffisent**. Sur les dix cas sous 0,05 % Bitstamp, l'attribution initiale 3 départ/7 arrivée devient 7/3.
+
+La seule quantité de cette décomposition qui ne change pas avec l'unité est **la variation nette de l'écart de cotation dans le temps**. Un effet « surtout à l'ouverture » ou « surtout à la clôture » ne serait donc pas identifiable avec ce calcul ; il faudrait une parité USDT/USD contemporaine et un protocole d'horloge indépendant. Ne pas traiter les prix d'extrémité mélangés comme des rendements observés ou des entrées prédictives, ni remplacer la cible officielle Bitstamp.
+
+53 archives mensuelles vérifiées, identité algébrique contrôlée, deux replays identiques et aucun accès à la réserve. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Métriques](metrics.json).
