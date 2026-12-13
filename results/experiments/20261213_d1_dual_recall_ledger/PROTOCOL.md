@@ -1,0 +1,7 @@
+# D1 — Grand livre des deux rappels
+
+Objectif exploratoire : plutôt que combiner encore des indicateurs, vérifier si TWIN fait des erreurs asymétriques **déjà observables** et s’il faut déplacer légèrement le seuil. Repère TWIN épinglé, cible Bitstamp quotidienne, 1 826 jours. Pas de réajustement ni de recherche de paramètres.
+
+À l’origine t−1 jour, prendre les **60 dernières cibles du repère closes strictement avant l’origine**, soit i−61…i−2 sur série complète. Si le support manque, ou une classe compte moins de dix jours, repli exact TWIN. Hausser le seuil de 0,025 × (taux de faux positifs − taux de faux négatifs), sinon le baisser. Bras témoins : (1) 0,025 × 2 × (FP−FN)/60 (poids symétriques quand les classes sont d’occurrence égale), (2) même règle par taux sur les 60 jours précédents non chevauchants, (3) TWIN inchangé. Forme équivalente : retrancher ce déplacement à la probabilité avant de comparer au seuil TWIN, borner la probabilité à [0,1] pour Brier. L’objectif directionnel reste J+1 et le seuil du repère ne change pas pour les témoins.
+
+Vérifier horloge/empreinte, présence de deux classes, perturbation des deux dernières cibles non disponibles pour la décision et annulation quand les deux taux sont égaux. Comparer BA, Brier, corrections et dégradations par classe, IC exploratoires mensuels appariés. Aucun accès à la réserve ni publication par cas. Pas de retouche des fenêtres après résultat.
