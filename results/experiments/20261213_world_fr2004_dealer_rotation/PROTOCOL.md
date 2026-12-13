@@ -1,0 +1,2 @@
+# WORLD — Rotation d'entité à effectif inchangé
+Compter les entrées/sorties nommées dans [l'avis contemporain du 13 décembre 2021](https://www.newyorkfed.org/newsevents/news/markets/2021/an211213p). Reconstituer la liste immédiatement précédente à partir du delta explicite de l'avis, calculer taille, intersection et taux de remplacement. Distinguer une entité de déclaration d'un groupe financier. Contrôler si l'index FR 2004 garantit ou non des valeurs non révisées. Aucune valeur réservée et aucun modèle.
