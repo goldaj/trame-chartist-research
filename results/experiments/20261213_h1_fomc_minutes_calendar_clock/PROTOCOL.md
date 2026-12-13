@@ -1,0 +1,5 @@
+# H1 · Contrôle de capacité des minutes, avant calcul
+
+Réutiliser le registre officiel 2021 (blob fe9a1e803213cf919e5248cfc8ea05e018b33a79) du pilote J+1. Réunion ≠ publication. Retenir sept documents avant la réserve, première origine horaire strictement postérieure à 14 h ET. Source immuable CUT, SHA256 ef9cb0b126b7f84dd77efb9b2438103e83d34fdbb9a41a96514378b3c9d02546, t=fin cible ; origine t−3600, p>prior. Cohorte par origine UTC en 2021 uniquement.
+
+Un seul diagnostic de capacité sur deux fenêtres fixées, premières 3 h et 24 h. Oracle = repère avec toutes les erreurs de chaque fenêtre réparées et aucune dégradation. Rapporter origines, documents, erreurs et plafond équilibré sur toute la cohorte, jamais un score réalisé. Témoin 999 tirages indépendants par date, même mois, même jour de semaine, même heure UTC et durée, excluant la vraie date et recouvrement entre fenêtres du tirage. Graine 13122026. Ne lire ni texte des minutes ni données de réserve, aucun fit, aucun prix ou résultat par heure publié. Ce test n'exclut ni effet du contenu, ni effet en dehors des fenêtres, ni valeur à une autre cible.
