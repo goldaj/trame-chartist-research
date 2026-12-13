@@ -1,0 +1,7 @@
+# GRAM · Le changement de numéraire efface les signes, pas toutes les relations
+
+Sur **1 000 configurations** de trois rendements et largeurs d'incertitude, **40 000** perturbations sont énumérées. Aucun signe absolu strict ne peut être garanti, résultat attendu : l'intervalle de déplacement commun couvre assez pour ramener chaque valeur à zéro. Malgré ce stress, **786** configurations gardent au moins une relation d'ordre stricte certaine ; **120** gardent le classement entier. Exemple : valeurs `(−1,−2,−2)` exactes. La première surclasse certainement chacune des deux autres, qui restent à égalité, alors que le signe absolu de chacune dépend du numéraire.
+
+Le déplacement commun s'annule dans toutes les différences. Pour deux valeurs, le rang est garanti si leur distance dépasse la somme de leurs incertitudes propres. Le certificat total équivaut exactement à un **écart ajusté positif pour chacun des deux voisins** dans l'ordre des valeurs centrales, dans les 1 000 cas. Ne pas attribuer à un gros parseur le même mécanisme qu'aux intervalles adjacents. La différence utile reste le rang partiel sur une heure où un classement complet ne serait pas qualifié.
+
+Un futur test token-monde doit conserver sources, ancienneté, manquants et cohorte commune, sans inventer des bornes d'horloge ni faire passer une normalisation par BTC pour de l’information indépendante de BTC. Cette fixture ne mesure pas un vrai mouvement de devises ni une prévision. [Protocole](PROTOCOL.md) · [Code](fixture.cjs) · [Mesures](metrics.json).
