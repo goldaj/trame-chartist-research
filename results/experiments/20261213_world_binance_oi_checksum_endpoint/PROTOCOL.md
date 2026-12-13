@@ -1,0 +1,3 @@
+# WORLD · Vérifier deux checksums via les objets S3 publics
+
+Repli du [contrôle d’intégrité](../20261213_world_binance_oi_zip_qualification/REPORT.md) : les mêmes deux noms d’empreintes, mais l’endpoint public d’objets S3 sous-jacent `s3-ap-northeast-1.amazonaws.com/data.binance.vision`, **pas** le catalogue et **pas** de nouvelles archives ZIP dans ce cycle. Requêtes GET bornées 7 secondes et 512 octets par objet, deux en parallèle, pas de suivi de redirection vers une route non prévue. Un checksum recevable doit être un SHA-256 de 64 hexadécimaux suivi du même nom d’objet. Différencier 404, échec réseau, format incorrect, réussite. Aucun compte, données de marché, fit ni réserve, ne pas supprimer la garde si cette route échoue.
