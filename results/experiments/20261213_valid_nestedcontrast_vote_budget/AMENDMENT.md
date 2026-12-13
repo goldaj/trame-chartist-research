@@ -1,0 +1,3 @@
+# Correction bloquante au précontrôle
+
+L’empreinte était correcte, mais la première assertion a échoué : `t` est la clé native du lot D1-39, sur la grille 2017-01-01–2021-12-31 sans lui retrancher un jour. L’assertion de réplication du score échoue aussi au seuil fixe 0,5 (51,524 %). La convention TWIN publiée compare `additive` à `prior` par pli, et rétablit 54,521 %. Le script doit donc vérifier la grille native et utiliser `additive >= prior`, sans changer les dates, les classes, les budgets ou la formule. Aucune borne n'a été calculée sur la version erronée ; cette correction reproduit le modèle gelé et n’optimise pas un seuil sur les données.
