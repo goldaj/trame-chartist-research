@@ -1,0 +1,3 @@
+# VALID · Stabilité calendaire du plafond H+1
+
+Rejouer les quinze votes Binance existants sans fit, avec les compteurs d'origine du replay gelé. Évaluation sur les mêmes 8 708 heures de 2021 uniquement. Étendre le replay pour les groupes préexistants de huit, treize et quinze bras : cumuler les réparations uniques par classe et bloc mensuel UTC. Calculer le plafond exact par trimestre, la plage leave-one-month-out et une borne basse descriptive unilatérale à 95 % par 9 999 tirages de 12 mois avec remise (graine 171). Le bootstrap conserve les compteurs appariés par classe. Aucun seuil appris, nouvelle décision, série réservée ni score par cas publié. Deux replays identiques. Une borne d'oracle n'est jamais un résultat de modèle ni une réplication indépendante.
