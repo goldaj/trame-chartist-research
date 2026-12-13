@@ -1,0 +1,5 @@
+# GRAM — Horloge de la double ponctuation validée sur fixture
+
+Trois minutes actives (+, +, +) et une minute intermédiaire explicitement sans échange : le seuil ±2 ferme au bout de 120 s et ±3 à 180 s. Lorsque cette minute intermédiaire est **absente** plutôt que confirmée sans échange, le parseur redémarre ; la clôture ±3 disparaît. Il n’efface pas les sorties déjà produites. Tous les préfixes, l’inversion des signes, le rejet des doublons et des instants hors grille passent.
+
+[Protocole avant test](PROTOCOL.md) · [Code et tests](stream.js), `node stream.js`. Cette version est un prototype pédagogique qui matérialise la trace cumulée pour chaque minute. Pour le backtest de vraies minutes, la taille et la remise à zéro de fenêtre doivent être fixées avant le fit afin d’éviter la croissance de l’historique ; ne pas assimiler une absence de données à un volume nul. Prochain comparatif : même fenêtre, référence au premier parseur ±2, ajouter **d’abord l’âge/position des coupures ±3** puis le signe, garder les comptes et les masques comme témoins. Aucun marché ni réserve lu, aucun score directionnel.
