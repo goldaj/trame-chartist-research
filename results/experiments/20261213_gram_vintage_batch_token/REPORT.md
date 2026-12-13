@@ -1,0 +1,7 @@
+# GRAM : une publication peut dire hausse et baisse sans se contredire
+
+[Protocole](PROTOCOL.md) · [Code](check.py), `python check.py`, assertions passées. Une nouvelle édition apporte le premier chiffre de la période 3 (115), et révise les périodes 1 (+100 → 98) et 2 (110 → 120). Pour la dernière période, la variation **première à première** est +5 ; la variation **au sein de l’édition** vaut −5. Le token garde les deux, l’instant où l’édition est utilisable et les révisions séparées.
+
+Le token est identique dans les six ordres possibles des trois lignes. Un parseur « dernière ligne = chiffre courant » fabrique **trois états différents** et se trompe de période dans quatre des six ordres. Plus tard, une révision de la période 1 ne remplace pas l’état de la période 3, et une révision de 3 ne réécrit pas son premier chiffre ni le token précédent. S'il manque le prédécesseur immédiat, la différence reste absente. Les doublons contradictoires et les éditions reçues dans le désordre sont rejetés dans ce parseur minimal ; en production, une correction retardée doit avoir sa propre disponibilité attestée.
+
+Ce test transpose une propriété nécessaire de [l'audit KCFSI](../20261213_world_kcfsi_first_vintage/REPORT.md) au token monde. Comparer les termes séparés à un témoin qui n’utilise que l’âge et la fréquence de publication. Sans heure attestée, utiliser une borne conservatrice commune au lot ; ne pas prétendre avoir séquencé les lignes. Aucun marché, modèle ni score.
