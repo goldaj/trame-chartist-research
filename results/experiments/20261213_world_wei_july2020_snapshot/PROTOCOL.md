@@ -1,0 +1,2 @@
+# WORLD — Vérifier une première estimation WEI dans un instantané d'époque
+Choisir la semaine terminant le 18/7/2020. Relever uniquement les cellules présentes dans la capture de l'éditeur illustrée dans un dossier public de 2020, et les dates prévues de révision. Recouper le calendrier ALFRED et l'annonce primaire NY Fed. Si les archives exactes après révision ne sont pas accessibles, ne pas utiliser l'export actuel ni imputer les cellules. Distinguer heure annoncée et chaîne de caractères de la capture. Aucun prix, aucun fit.
