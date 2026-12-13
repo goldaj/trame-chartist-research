@@ -1,0 +1,7 @@
+# J+1 · Quatre années de TRAIN dégradent le pilote de mémoire des intervalles
+
+Sur **les mêmes 365 jours de 2021**, passer de **364 à 1 459** fenêtres d'ajustement fait reculer la lecture à intervalles réels de **55,309 % à 51,071 %** de précision équilibrée (−4,237 points sur les valeurs non arrondies). TWIN est à **55,698 %**. Le modèle long répare **17** erreurs de TWIN et détériore **34** décisions correctes ; écart **−4,627 points**, IC descriptif mensuel à 95 % **[−8,774 ; −0,784]**. L'avantage des intervalles réels contre le modèle de comptes seul passe de +2,247 à +0,294 point. Le témoin à cadence fixe passe de 52,567 % à 50,790 %. Les deux entraînements produisent exactement les mêmes tokens de MONITOR (319 jours avec émission réelle, 333 avec cadence fixe) : le changement porte ici sur l'ajustement du décodeur.
+
+Ce résultat réfute l'amélioration attendue par ajout de ces années **pour ce pilote**, pas l'utilité générale d'un historique plus long. Taille et composition historique du TRAIN changent ensemble ; aucune preuve causale d'un changement de régime. Le bras 2020 reproduit les fenêtres et le score publiés. Empreintes contrôlées, deux tests d'émission et trois fixtures de clôture UTC passés. Pas d'accès à la réserve ni de sélection sur 2021.
+
+Depuis la racine de l'espace de calcul contenant `input/` et les prévisions TWIN gelées : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python replay.py input daily39/private_predictions.npz`. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
