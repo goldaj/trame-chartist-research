@@ -1,0 +1,3 @@
+# GRAM — Certifier les signes d’une révision malgré l’arrondi
+
+Sur les 125 triples de niveaux entiers de −2 à +2, chaque valeur publiée représente un intervalle ±0,5. Pour `A=y−x` et `B=z−y` ne jamais supposer que leurs incertitudes sont indépendantes : même y dans les deux. Comparer le signe de `A+B` obtenu par somme des intervalles indépendants et par différence exacte `z−x`. Signes certifiés seulement si tout l’intervalle est strictement d’un côté de zéro ; un intervalle contenant zéro ne certifie pas. Compter les cas où le résultat direct certifie un signe que la somme ne certifie pas. Vérifier exhaustivement les bornes par sommets, opposition des deux voix et invariance d’inversion. Ne pas injecter d’arrondi ou de score en marché.
