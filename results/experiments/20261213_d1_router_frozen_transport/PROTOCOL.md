@@ -1,0 +1,7 @@
+# D1 — Transport de l'arbitre figé
+
+Hypothèse : l'amplitude déjà close trie mieux les désaccords que la seule confiance, sans recalibrer l'arbitre hors de ses 651 jours anciens. La cohorte 2017–21 est le panel exploratoire déjà fréquenté : ce n'est pas une confirmation indépendante.
+
+Réimplémenter le pilote gelé : même additif Ridge TWIN, même dictionnaire des trois signes (lissage 32), deux lecteurs réestimés mensuellement sur les seuls jours antérieurs avec embargo de 20 jours et minimum 365. Aucun changement de taille de modèle. Geler les deux portes exactement sur les jours antérieurs au 1/1/2015 moins 20 jours ; reproduire les 46 interventions de chaque bras et leurs scores sur 2015–16 avant d'évaluer le transport. Mettre les compteurs d'intervention à zéro au 1/1/2017 ; un maximum cumulatif d'un quart des désaccords par sens, sans résultats cibles. Cible : hausse stricte à la prochaine clôture UTC. Entrées pré-2022 seulement, garde D1 UTC et identités de la cohorte/le seuil/les cibles face au panel gelé. Une assertion en échec ferme l'essai.
+
+Contraste principal amplitude−confiance, précision équilibrée ; IC apparié mensuel 2 500 réplications graine 1247 ; Brier, corrections et dégradations par classe, interventions par année, comparaison secondaire contre l'additif mensuel seul et TWIN gelé. Pas de nouveau seuil, de deuxième transfert choisi après lecture, ni optimisation. Aucun résultat par date publié.
