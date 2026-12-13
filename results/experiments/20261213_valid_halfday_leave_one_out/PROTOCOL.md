@@ -1,0 +1,3 @@
+# VALID — dépendance des demi-journées et résidus hors ligne de fit
+
+Avant calcul. Rejouer le test D1 JOINT_HALFDAY_RESIDUALS à l'identique, puis remplacer seulement les résidus TRAIN ajustés par les résidus leave-one-out analytiques e/(1−h) de deux ridges à dessin et normalisation TRAIN figés. La pénalité non normalisée (n×0,1) reste identique au retrait d'une ligne, ce qui donne l'identité exacte de Sherman-Morrison. Tester contre re-fit explicite hors une ligne sur fixture, vérifier que les scores originaux se reproduisent exactement et quantifier le maximum de levier, les changements de direction et le même effet incrémental fixé a priori (0,25). Ni interpolation, ni retune, ni réserve.
