@@ -1,0 +1,7 @@
+# VALID · Décorréler le zigzag sans déplacer sa frontière
+
+Sur les **mêmes 1 826 jours et les mêmes 315 fermetures**, remplacer le signe et la friction par ceux du dernier motif déjà clos change les champs aux 315 fermetures et produit **47 décisions différentes** face au contenu local. Contenu local **54,334 %**, contenu retardé **54,944 %**, durée seule **54,292 %** et TWIN **54,521 %**. Le vrai contenu ne bat pas le faux contenu : −0,610 point, IC mensuel **[−1,239 ; +0,033]**. Ce seul contraste ne démontre pas non plus que le contenu retardé bat TWIN. Il garde moins de Brier nominal que TWIN, mais pas autant que le vrai contenu.
+
+La référence de l’essai d’origine (54,275 %) a été retrouvée exactement avant le nouveau test, puis les trois têtes ont été ajustées sur les mêmes **216** fermetures TRAIN après retrait de la première, qui n'avait pas d’antécédent. Cela explique que le bras vrai soit légèrement différent du rapport initial. Cette ablation est plus propre que la rotation originelle pour les dates et durées, mais ne rend pas les champs de signe/friction échangeables par construction. Pas de nouveau réglage à partir de ces scores.
+
+Deux replays identiques et précontrôle UTC ; réserve fermée, aucun prix ou résultat par date publié. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Agrégats](metrics.json). Exécution depuis le checkout historique, avec `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=$PWD:$PWD/deps:$PWD/research/token_grammar python <chemin-vers-replay.py>`.
