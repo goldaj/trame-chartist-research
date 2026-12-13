@@ -1,0 +1,3 @@
+# GRAM · Les OHLCV enrichis déterminent-ils les changements de signe ?
+
+Construire des fenêtres de six exécutions, prix et quantités fixés par exécution, seul le signe initiateur change. Former des groupes à OHLC, volumes/contre-valeurs total et acheteur et nombre d'exécutions identiques. Tester existence de chemins à nombre de changements de signes différents, et seuil ≥2 avec signe précédent positif. Deux fixtures fixées : quantités toutes égales et quantités 1,2,4,8,16,32. Rapporter uniquement les collisions effectives et cas uniques, montrer un exemple sans inventer des exécutions historiques. Vérifier invariance à l'ajout d'une seconde future. Aucun marché, aucune réserve.
