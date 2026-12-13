@@ -1,0 +1,3 @@
+# WORLD · Call rate BoJ : provisoire et définitif
+
+Vérifier sur les documents officiels le calendrier historique applicable aux 16–18 février 2016, les trois valeurs de la série consultable aujourd’hui et leur nature. Chercher bulletin provisoire d’origine et preuve de parution avant de rendre un chiffre admissible. À défaut, calculer uniquement les horaires **indicatifs** par canal (heure japonaise vers UTC ; garde simulée d’une heure et première grille strictement ultérieure) et compter l’écart d’admissibilité J+1. Aucune hypothèse de contenu identique provisoire/définitif, aucun usage de série post-2021, de prix ou de cibles BTC, aucun fit.
