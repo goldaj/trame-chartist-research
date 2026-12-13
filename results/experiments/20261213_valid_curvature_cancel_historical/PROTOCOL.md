@@ -1,0 +1,5 @@
+# VALID · Le contraste des ailes résiste-t-il à l’arrondi dans les archives ?
+
+Reprendre les [panels Treasury 2016, 2017, 2021](../20261213_d1_real_nominal_curvature_older_panel/REPORT.md), mêmes archives, appariements, janvier–novembre séparé par année et variations ≤4 jours civils. Exiger les cinq maturités 5/7/10/20/30 sur le même enregistrement ; rapporter tout retrait sans interpolation. Contre-factuel de disponibilité identique j+1 06 UTC ; aucune première réception attestée. 
+
+Pour chaque variation en points de base, calculer K=C₁/5−C₂/13, où les deux expressions partagent le Δ10 de la même courbe. Vérifier annulation exacte via `65K=50Δ7+15Δ20−52Δ5−13Δ30`. Modèle d'arrondi inchangé : état strict si |K|>2 pb ; témoin naïf si |K|>4 pb ; et comparaison aux signes affichés |K|>0. Compter certificats et taux de récupération pour les courbes réelle/nominale séparément, et oppositions entre leurs deux signes sous chaque garde. Les taux réels et nominaux ne partagent pas artificiellement une erreur d'arrondi. Aucun label, score, fit ou réserve ; pas de données par cas redistribuées. Une passe CPU ≤60 s.
