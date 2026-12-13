@@ -1,0 +1,7 @@
+# GRAM · Confirmation du passage relatif
+
+Sur **1 345 minutes Kraken**, la confirmation donne **633** lettres, contre **670** pour le même délai minimal sans condition de survie. Elle retire 37 lettres du témoin (5,52 %) et inverse **7 sur 633** signes communs. Pour 12 lettres, elle ne valide que plus tard ; délai supplémentaire médian nul et maximum de 70 paquets, pas 70 secondes. **La plupart des différences avec la première traversée brute viennent donc du délai minimal ou de la fin de minute**, pas de la confirmation (la traversée brute émettait 742 lettres ; 72 disparaissent déjà avec le témoin retardé).
+
+La confirmation conserve 140 lettres que la clôture ne voit pas, mais en rate 75 que la clôture voit ; 12 signes opposés sur 493 lettres communes. La lecture inverse donne 619 lettres, proche du nombre réel, mais 93 signes opposés sur 537 lettres communes : la fréquence seule masque une sensibilité à l'ordre. Dans les trois petits fragments Bitfinex, 8 confirmations contre 9 lettres retardées sur 21 minutes, aucun signe contraire au témoin. Les horloges ne sont pas suffisamment comparables pour une conclusion entre places.
+
+Trois fixtures, empreintes vérifiées, deux relectures CPU identiques. Reproduction : `python run.py dossier_bitfinex fichier_kraken_07.gz`. Aucun prix individuel ni label dans les sorties. Ce constat est structurel : pour un essai H+1, comparer à délai minimum égal et publier séparément couverture, signe et corrections. [Protocole](PROTOCOL.md) · [Code](run.py) · [Mesures](metrics.json).
