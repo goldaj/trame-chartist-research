@@ -1,0 +1,5 @@
+# J+1 · Accord de familles de votes, sans apprendre de routeur
+
+Rejouer les quinze bras déjà gelés selon l'oracle J+1, 351 jours communs 2021 uniquement et mêmes compteurs sur populations d'origine. Le signal est observable sans cible : dans chacune des 3 familles de cinq variantes, la famille vote « inverser » si au moins trois de ses cinq bras s'opposent à TWIN. Règle principale : au moins deux familles sur trois votent inverser. Témoins prédéfinis : une famille suffit, unanimité, majorité des quinze bras non groupés. Les votes sont corrélés ; ne pas assimiler nombre de variantes à nombre de sources. Pas de nouvelle estimation, aucune sélection selon performance : les quatre règles seront toutes publiées.
+
+Mesurer les inversions et réparations/dommages par classe, précisions équilibrées et intervalle apparié par mois (graine 171, 9 999 tirages), séparément descriptive par semestre. Même vérification UTC que le rejeu de l’oracle ; deux exécutions identiques ; aucun score individuel ni ouverture de réserve.
