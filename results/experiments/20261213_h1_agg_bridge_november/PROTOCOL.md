@@ -1,0 +1,3 @@
+# H1 : réplication sur 1er novembre 2021
+
+Rejouer le [pont ID apparié](../20261213_h1_raw_agg_id_bridge/PROTOCOL.md) sur la première date du lot brut gelé, novembre 2021, fixée sans inspection de l'archive agrégée. Raw déjà épinglé SHA-256 `730fa05fe2abb736601bdd634c13752a63d4d7b3b6756d713ba37adf65a51145`. Récupérer seulement CHECKSUM officiel et ZIP aggTrades, au plus quatre requêtes par réveil, 48 Mio total, plages vérifiées et reprise avec taille et digest, ne pas choisir une autre journée si le résultat déçoit. Même comparateur par ID, aucun fit, aucun score, réserve inchangée. À la fin : écart de volume/prix/côté, groupes multiples, groupes couvrant plusieurs ms, frontières minute/heure, ratio de lignes et d'octets. Séparer temps de l'échange et temps de réception.
