@@ -1,0 +1,7 @@
+# VALID : calculer les bornes sans stocker tous les scénarios
+
+[Protocole](PROTOCOL.md) · [Code](check.py), `python check.py`, assertions passées. Le compteur de l'[automate GRAM](../20261213_gram_handshake_partial_clock/REPORT.md) évolue par ajout de 0 ou 1. Le nouvel état armé et cet ajout dépendent du symbole lu et de l'état armé, pas du compteur.
+
+Pour chaque couple de positions inter-sources et chaque état armé, min et max suffisent à propager les **bornes exactes** : ajouter le même incrément aux deux bornes dans chaque transition et prendre les extrêmes des chemins entrants. La propagation ne dépend pas du nombre de chemins. Vérifié sur **1 024 paires de tranches**, et à nouveau sur les 1 024 après restriction du déséquilibre de préfixe à un événement. Cette restriction réduit les premiers préfixes ambigus de **49/64 à 43/64** ; elle ne remplace pas une mesure d'horloge.
+
+Aucun ensemble par état n'a de trou dans la première tranche de cette fixture. Cela ne permet pas de substituer l'intervalle à la distribution exacte, ni d'appliquer la compression à des règles arbitraires. Contre-exemple : les ensembles `{0,2}` et `{0,1,2}` ont mêmes bornes, mais le prochain token « ancien compteur exactement 1 » atteint 1 seulement pour le second. Garder l'état non numérique et seulement compresser les compteurs additifs si on n'interroge que les bornes. Aucun marché, modèle ni score. 
