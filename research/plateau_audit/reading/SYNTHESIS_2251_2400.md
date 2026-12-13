@@ -1,0 +1,28 @@
+# Synthèse scientifique · lectures 2251–2400
+
+**2 400 rapports sur 4 163 lus intégralement (57,65 %).** Ce sont 150 rapports supplémentaires dans ce chapitre, pas 150 grammaires uniques. Les expériences postérieures citées comme contrôles complémentaires n’entrent pas dans le compteur du snapshot `9a36794b858a3a8cb605e88c2f3aa98447f4b132`.
+
+## Où se perd l’amélioration
+
+| Question | Ce que montre ce chapitre | Contrôle obligatoire |
+|---|---|---|
+| Le découpage réalise-t-il quelque chose de distinct ? | CHAÎNES binaire : alias exact ; ternaire : vrais désaccords, mais 108 corrections contre 120 dommages à H+1. Deux scores DUAL-PARITY exactement égaux cachent 44 directions quotidiennes différentes. | Correspondance des frontières et des champs par origine, puis des probabilités et décisions. Ne pas compter deux versions identiques, ni dédupliquer d’après une moyenne. |
+| Le modèle change-t-il d’avis **à cause** de ce motif ? | HARMONIC J+1 : aucune frontière ne diffère sur les 1 826 dates d’évaluation, mais 16 diffèrent en TRAIN. Le [croisement exécuté ensuite](../../../results/experiments/20261213_d1_harmonic_clock_factorial/REPORT.md) confirme : 17 décisions changent si on réentraîne, zéro si on change seulement la lecture. [Même diagnostic H+1](../../../results/experiments/20261213_h1_harmonic_clock_factorial/REPORT.md) : 35 changements à l’entraînement, aucun en lecture à tête fixe. | Factoriel horloge TRAIN × horloge d’inférence ; même source, dates, classes, seuil et tête par comparaison. |
+| La marge nominale survit-elle à un témoin réaliste ? | Le placebo du panel de quatre têtes égale/dépasse le +0,007 point 36/199 fois sans marge, 121/199 fois en conservant la marge CUT et le recouvrement des têtes. Idem pour une meilleure perte Brier : une partie peut venir des décisions inchangées. | Permutation appariée sur temps, marge, sens, état de disponibilité et chevauchement des têtes. Toujours décomposer Brier selon direction changée ou non. |
+| Les corrections proposées suffiraient-elles ? | FORMCUBE, BITGAIN et CHORDTRI plafonnent respectivement à 56,161 %, 59,870 % et 55,716 % en n’agissant qu’aux fermetures. SHEAR dépasse 66 % en oracle aux deux horizons mais dégrade les scores réels. | Tester un plafond par classe et des corrections nettes. À plafond insuffisant, élargir **l’information** ou une fenêtre causale préenregistrée, pas la tête à masque fixe. À plafond suffisant, tester un sélecteur causal avant tout élargissement de capacité. |
+
+## Expérience suivante à privilégier
+
+**Tester la capacité d’identifier une erreur, pas seulement la possibilité de la réparer.** Construire une table de prédictions hors pli sur TRAIN, fixe et horodatée. Définir sans relire le MONITOR trois bras de routage à même budget : témoin marge du repère, témoin marge + âge de la source, candidat ajoutant une variable externe dont la disponibilité à la date est qualifiée. Évaluer le contraste sur des dates en commun ; publier pour chaque classe corrections, dommages et couverture cumulée. Tout découpage d’une fenêtre ouverte doit être fonction du préfixe et ne jamais utiliser la durée future.
+
+On peut exprimer la marge de faisabilité indépendamment de l’architecture. Si (mathcal E_0,mathcal E_1) sont les erreurs accessibles dans chacune des classes et (N_0,N_1) leurs effectifs totaux, le gain idéal est (rac 12(mathcal E_0/N_0+mathcal E_1/N_1)). Il faut d’abord qu’il couvre la distance à 60 %, puis qu’une fraction crédible de ce gain soit exploitable après les dommages. Un plafond supérieur à 60 % ne constitue aucune preuve d’un gain exploitable.
+
+**Entrées macro :** le chapitre IPC montre que 23 éditions sur 25 chevauchent des mois UTC ; regrouper aussi les sorties par édition, faute de quoi des observations partageant la même information paraissent plus nombreuses. Parallèlement, l’[audit de dates CFNAI et GLI](../../../results/experiments/20261213_d1_cfnai_gli_budget/REPORT.md) trouve 44 erreurs J+1 supplémentaires accessibles à 30 jours avec cinq éditions CFNAI. C’est une piste de couverture, pas des erreurs distinguables avec les valeurs actuelles. Élargir à des éditions hors choc 2020 et vérifier leur horloge avant tout fit.
+
+**Données plus fines ou plus anciennes :** en 2012, presque toutes les fenêtres M1 nécessaires sont présentes, mais seulement six ont au moins deux impulsions de chaque signe du type requis dans l’expérience. Compter l’activité du motif et documenter les minutes réellement absentes ou à volume nul. Les [tests de redémarrage](0197.md) montrent également que la longueur maximale du fragment ne borne pas la mémoire d’une grammaire dynamique : conserver l’état inter-lots ou tester une reprise bornée séparément.
+
+## Verdict
+
+Plus de modèles ou de champs n’est pas le prochain levier prioritaire. Choisir d’abord **un signal qui touche des erreurs nouvelles** et **un témoin qui isole ce signal**, puis vérifier si les bonnes décisions survivent à la période suivante. Les repères du lot de référence restent CUT **55,714 % H+1** et TWIN **54,521 % J+1**. Le seuil 60 % exige confirmation indépendante, sans ouverture de la réserve dans ce chapitre. Une amélioration d’AUC, de Brier, de temps de calcul ou de fidélité des mots ne vaut pas hausse de précision équilibrée.
+
+Fiches : [2251–2260](0183.md) · [2261–2270](0184.md) · [2271–2280](0185.md) · [2281–2290](0186.md) · [2291–2300](0187.md) · [2301–2310](0188.md) · [2311–2320](0189.md) · [2321–2330](0190.md) · [2331–2340](0191.md) · [2341–2350](0192.md) · [2351–2360](0193.md) · [2361–2370](0194.md) · [2371–2380](0195.md) · [2381–2390](0196.md) · [2391–2400](0197.md).
