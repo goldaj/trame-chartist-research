@@ -1,0 +1,7 @@
+# J+1 · Les têtes gelées couvrent assez d’erreurs, mais les remplacent mal
+
+Sur **1 826 jours 2017–21**, TWIN donne **54,52 %**. Les sept têtes de son archive peuvent réparer **361 erreurs distinctes** (129 baisses, 232 hausses). En les corrigeant toutes *après avoir vu la réponse*, sans aucun dommage, on obtiendrait un plafond de **73,97 %**. Ce n'est pas le score d'un modèle : **aucune des sept têtes** utilisée systématiquement ne dépasse TWIN (meilleure : **53,52 %**, COMPASS). La tête DAILY à elle seule répare **250 erreurs**, mais prend **280 décisions qui détériorent TWIN**. Seulement DAILY, en sélection parfaite, dispose d'assez de réparations pour atteindre 60 % dans **chacune** des cinq années (plafond de l'ensemble le plus bas en 2018 : 65,30 %).
+
+Ne pas router selon ces plafonds : ils identifient un endroit où chercher, pas un critère d'activation. Comparer dorénavant un éventuel routeur congelé à la disponibilité et au désaccord sans prix futur ; exiger moins de dommages sur une période strictement ultérieure. Le rapport ne sélectionne aucun candidat ni ne fait de validation indépendante.
+
+127 sous-ensembles recensés par double calcul (union booléenne et histogramme des masques), deux replays identiques et archive unique vérifiée par empreinte. Aucun ajustement, aucune donnée au-delà de 2021. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Métriques](metrics.json).
