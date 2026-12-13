@@ -1,0 +1,7 @@
+# VALID : un témoin actif sur le dernier quart, pas sur la moitié
+
+[Protocole avant essai](PROTOCOL.md) · [Code](check.py) · [Agrégats](metrics.json). Rejeu avec les deux archives épinglées et `PYTHONPATH=$PWD OPENBLAS_NUM_THREADS=1 python check.py`.
+
+Sur 1 704 jours ajustables, réordonner les résidus par signe H1 déjà résolu et moitié de la fenêtre garde **exactement** la part des deux surprises dans la seconde moitié, leur valeur, et le Brier de fenêtre à l’erreur d’arrondi près. Le témoin serait donc inerte sur les deux descripteurs du [pilote précédent](../20261213_d1_hourly_surprise_placement/REPORT.md). Il change en revanche la masse dans le **dernier quart sur 1 055 jours (61,9 %)** : 503 à la hausse, 552 à la baisse. Aucun ex æquo à la frontière des deux plus grands résidus.
+
+On peut tester une hypothèse distincte à l’échelle du dernier quart avec ce témoin, à condition de la déclarer avant tout fit. Si l'on veut toujours tester la moitié, c'est l'occupation des cellules par signe seulement qu'il faut préserver, pas la moitié. Ces 1 055 jours quantifient une modification de descripteur, pas une modification de décision. Aucun label J+1 chargé ni nouveau score ; réserve fermée.
