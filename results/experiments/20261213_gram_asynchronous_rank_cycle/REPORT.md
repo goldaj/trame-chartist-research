@@ -1,0 +1,7 @@
+# GRAM · Trois classements cohérents peuvent fabriquer un cycle quand on les mélange dans le temps
+
+A>B, B>C et C>A peuvent tous être vrais quand ils ont été observés à **trois moments différents**, sans aucun classement contradictoire à un instant donné. La fixture fait tourner le premier rang entre trois actifs ; ne mettre à jour qu’une comparaison par pas suffit à créer un cycle. Le témoin synchrone ne ferme jamais.
+
+Sur **7 776** trajectoires de cinq pas, les deux calendriers cycliques ferment chacun **3 888** fois. Ils ne ferment tous les deux que sur **1 872** trajectoires et partagent seulement **360** dates de première activation. Quand un pas suivant est disponible, le cycle subsiste dans **1 458/2 916 (50 %)** des cas. Les classements constants ne ferment jamais, l’inversion de tous les rangs ne change pas la date et inverse bien le signe. Chaque déclenchement produit par cette cadence utilise une arête vieille de deux pas. Le taux de fermeture dépend de la fixture uniforme, pas d’une fréquence mesurée.
+
+L’âge doit être un champ explicite à côté des rangs. Le cycle n’établit ni arbitrage ni causalité entre marchés ; s’il survit après alignement de la source, il faut rechercher une autre information ou une anomalie d’assemblage avant de le prendre pour signal. Aucun marché, fit ou réserve. [Protocole](PROTOCOL.md) · [Code](fixture.cjs) · [Agrégats](metrics.json).
