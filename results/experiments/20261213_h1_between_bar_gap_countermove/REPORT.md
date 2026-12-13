@@ -1,0 +1,7 @@
+# H+1 · Les écarts d’ouverture changent beaucoup de tokens, pas mieux les horaires où CUT se trompe
+
+Sur **8 758 fenêtres complètes** des 8 760 heures de 2021, l'ordre réel des écarts produit **5 246** premières oppositions corps/total, contre **5 275** pour le même multiensemble d'écarts à positions tournées. Les deux ferment sur 4 585 heures ; parmi elles, **2 381** ferment au même instant et **4 084** avec la même orientation. La rotation change donc le token, malgré des cumuls finaux identiques dans tous les cas.
+
+L'ordre réel rend **290 erreurs CUT** accessibles hors du masque du témoin, celui-ci en rend **335** accessibles hors du masque de l'ordre réel. Les plafonds idéaux sur les 8 760 heures sont **80,877 %** et **81,392 %**, respectivement, pour CUT à **53,807 %**. Ces plafonds élevés n'établissent ni une prévision, ni un avantage du vrai ordre. Déplacer les écarts produit différentes dates et permet tout aussi bien d'englober des erreurs ; il faudrait une meilleure sélection **avant** de juger l'apport causal du découpage. Ce résultat rejoint le contrôle J+1.
+
+Deux fenêtres incomplètes restent au repère. Exactitude de la somme des corps et sauts vérifiée contre le déplacement clôture à clôture. Les M1 sont des archives historiques, pas une mesure de temps de réception ; aucune transaction privée, aucun fit et aucune réserve. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
