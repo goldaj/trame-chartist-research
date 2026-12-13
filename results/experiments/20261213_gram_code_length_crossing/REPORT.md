@@ -1,0 +1,7 @@
+# GRAM · Le premier avantage de compression n'est pas le verdict final
+
+Le seuil 4:1 ferme **368 des 4 096 mots binaires** de longueur douze, tous en faveur du code conditionné par la lettre précédente ; le code par histogramme n'atteint jamais le seuil inverse sur cette longueur. Cela ne prouve pas une impossibilité pour une longueur plus grande. **198 fermetures sur 368** perdent ensuite ce ratio : lire le mot entier pour étiqueter une clôture passée effacerait 53,8 % des tokens réellement émis. Aucune clôture passée déplacée dans 36 864 vérifications, probabilités de chaque code normalisées exactement.
+
+**162 groupes sur 582** séparent des sorties alors que longueur, histogramme, bords et nombre de changements finaux sont identiques. Exemple : `0101011` ferme à la sixième lettre, `0101101` ne ferme pas. Ce témoin sur contenu de fenêtre complète sert à démontrer une différence de représentation, pas d'entrée disponible avant sa clôture. Les deux conditions sont calculées en temps causal par produit de fréquences antérieures.
+
+Le mécanisme ouvre une famille de frontières par économie de description. **En l'état, ce n'est pas une course équilibrée** ; avant tout test marché, comparer la date du premier franchissement avec un témoin qui sait à chaque instant le nombre de transitions 00, 01, 10, 11 ainsi que les comptes et contrôler les fins censurées. Aucun score, aucune revendication de première mondiale. [Protocole](PROTOCOL.md) · [Code](fixture.cjs) · [Mesures](metrics.json).
