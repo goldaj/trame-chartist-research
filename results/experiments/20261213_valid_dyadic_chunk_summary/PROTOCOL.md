@@ -1,0 +1,5 @@
+# VALID · Découper le calcul n'autorise pas de remettre le parseur à zéro
+
+Sur l'[automate dyadique à sept états](../20261213_gram_dyadic_reset_quotient/REPORT.md), comparer (i) lecture séquentielle rationnelle, (ii) blocs à table par état d'entrée avec états finaux, nombre d'émissions, orientation et instant relatif de la dernière, (iii) contrôles indépendants remettant à zéro à la coupure, avec mêmes impulsions et durées. Mettre la durée réelle du bloc dans le résumé ; le premier écart de chaque bloc est mesuré depuis l'impulsion précédente, pas rebasculé sur une origine arbitraire. 
+
+Tester les 12^4 mots de quatre impulsions avec amplitudes ±1/±2 et écarts physiques 1/2/3, toutes les trois coupures internes, les sept états initiaux représentatifs, les regroupements à trois blocs (échantillon déterministe par pas de 13) et le bloc vide. Comparer les erreurs du contrôle depuis a=0, séparément nombre, orientation/instant, état final. Donner un contre-exemple et documenter que la table résume seulement les statistiques du pilote (ne reconstruit pas tout le flux). Aucun prix, fit ni réserve. Un fil CPU, limite 60s.
