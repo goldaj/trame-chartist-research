@@ -1,0 +1,7 @@
+# H1 : le pont brut/agrégé se réplique en novembre 2021
+
+[Protocole avant collecte](PROTOCOL.md) · [Code](check.py) · [Agrégats](metrics.json). Archive complète SHA-256 `7019d8ed5ed068b34b02045134d09377f99f8ec9a4b9200cdc264f7ab867b32a`, 18 587 748 octets, rapprochée du brut déjà vérifié, 22 901 074 octets. Quatre requêtes au dernier réveil, dont une expiration non comptée comme absence ; seule une plage validée a été ajoutée à chaque réception. Rejeu : `python check.py BTCUSDT-trades-2021-11-01.zip BTCUSDT-aggTrades-2021-11-01.zip`, avec CHECKSUM brut adjacent.
+
+**1 472 636 exécutions** partitionnées exactement en **1 245 946 agrégats**, dont **121 190** multiples. Prix, somme des quantités et côté identiques, et **aucun agrégat ne couvre plusieurs millisecondes** dans cette journée. Aucun intervalle d’identifiants interrompu et aucune frontière de minute ou heure traversée. Économie de 15,39 % de lignes et 18,83 % d'octets ZIP. En 2019, ces économies étaient respectivement de 5,67 % et 16,31 %, donc ne pas supposer un ratio constant.
+
+La même propriété temporelle tient sur les **deux dates** publiées, pas sur tout l’historique Binance. Les motifs qui exigent les tailles/rangs d'exécutions internes restent non reconstruits et le temps de réception n’est pas observé. Prochaine vérification : quantifier l’effet de lisser la multiplicité sur un capteur de rafales en novembre, puis borner le coût d’une fenêtre continue sans répéter la collecte 2019 close. Aucun score prédictif, réserve fermée.
