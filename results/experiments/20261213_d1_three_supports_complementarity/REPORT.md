@@ -1,0 +1,7 @@
+# J+1 · L'union des pistes élargit la couverture, pas la fiabilité
+
+Sur **365 jours 2021**, TWIN **55,698 %**. Le quintile de faible marge ajusté avant 2020 ne s'active que sur **47 jours**, pas un cinquième effectif : **17 erreurs**. Calendrier TIC et motif ETHBTC ajoutent **47 erreurs** hors faible marge. En tout : 166 jours, **64 erreurs et 102 décisions déjà correctes**. Le plafond de corrections parfaites monte à **73,215 %** ; minimum **24,56 %** de sa masse d'erreurs à réparer si l'on n'en crée aucune. Ce n'est pas une performance prédictive.
+
+Le placebo, mêmes règles mais TIC et ETHBTC décalés d'une semaine, couvre 77 erreurs sur 175 jours et monte à **76,745 %** d'enveloppe. Le chevauchement strict TIC+ETHBTC ne couvre que sept erreurs et plafonne à **57,610 %**. Le volume de corrections disponibles et la capacité effective à les choisir sont distincts. Aucune hypothèse de sélection sur des valeurs TIC réelles n'est testée ici : c'est un calendrier sans contenu.
+
+Cohorte et étiquette fixes même lorsque la source ETHBTC est absente, pas de réentraînement et pas de sélection d'une fenêtre favorable. Placebo descriptif et pas parfaitement apparié en nombre d'activations. Vérificateur de minuit passé, double rejeu, empreintes et réserve fermée. `OPENBLAS_NUM_THREADS=1 python run.py dossier_archives_ETHBTC archive_twin.npz index_tic.json` (NumPy). [Protocole](PROTOCOL.md) · [Code](run.py) · [Mesures](metrics.json).
