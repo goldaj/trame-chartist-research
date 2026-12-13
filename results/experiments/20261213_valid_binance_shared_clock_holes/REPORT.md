@@ -1,0 +1,7 @@
+# VALID · Deux marchés Binance, les mêmes trous horaires
+
+Sur la grille des clôtures 2021, les archives ETHBTC et PAXG/USDT ont **exactement les mêmes 17 heures non utilisables** : 13 absences de ligne et 4 clôtures non canoniques, dont une à volume nul, dans chaque source. Les trous communs forment sept grappes de 1 à 5 heures. Le fait qu'ils coïncident ne démontre ni une panne de la place ni un arrêt de cotation ; aucune notification d'époque n'est vérifiée ici.
+
+**H+1 : 8 708 origines de part et d'autre, toutes communes.** À J+1, 351 origines communes, **7** propres à ETHBTC et aucune propre à PAXG. Sur la partie postérieure commune, la fenêtre PAXG demande 48 heures antérieures au lieu de 36 : exiger ces 12 heures supplémentaires peut rendre une prévision inéligible, même à trous de marché identiques. Ce constat est celui de la couverture, pas d'égalité entre les flux ni de leurs performances futures.
+
+Un token monde doit matérialiser un masque commun de provenance Binance, puis des masques propres à la durée des fenêtres. Traiter ces deux instruments comme deux preuves temporellement indépendantes serait abusif ; tester un vrai transfert sur d'autres années ou une autre place avec horloge qualifiée et sans multiplier des heures identiques. Aucun prix ou label lu, deux exécutions identiques, SHA individuels vérifiés. `python run.py dossier_archives_ETHBTC dossier_archives_PAXG`. [Protocole](PROTOCOL.md) · [Code](run.py) · [Mesures](metrics.json).
