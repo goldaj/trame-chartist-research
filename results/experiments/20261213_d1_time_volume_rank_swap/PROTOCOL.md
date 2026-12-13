@@ -1,0 +1,5 @@
+# J+1 — Coupe volume et coupe temps à cardinalité identique
+
+Dans les 24 bougies H1 entièrement closes à l'origine J+1, comparer les 12 heures les plus négociées (rang de volume, départage UTC) aux 12 dernières heures. À chaque coupe : moyenne signée des log-rendements de corps, moyenne absolue, part du volume et différence de la moyenne signée entre les deux sous-blocs de six, classés en temps. Témoin à contenu constant : retirer le contraste temporel tout en conservant les trois agrégats. Comparaison à budget égal : quatre champs temps vs quatre champs volume. Cible et seuil de décision TWIN inchangés.
+
+Précontrôle UTC local. Support apparié, TRAIN 2017–18 sur sorties TWIN hors plis, MONITOR 2019–21. Ridge 0,1 sans intercept, échelle TRAIN, clip 6, 0,5 de correction. BA, Brier, désaccords et IC blocs 14 jours stratifiés par an, 1500 tirages, graine 20261213. Volume agrégé, pas une mesure signée de transactions individuelles. Aucun réajustement en évaluation et aucune utilisation de 2022–26.
