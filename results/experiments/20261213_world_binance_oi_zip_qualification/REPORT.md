@@ -1,0 +1,5 @@
+# WORLD · ZIP Binance téléchargés, intégrité non qualifiée
+
+Les GET bornés des deux ZIP **15 octobre et 15 décembre 2021** ont réussi, mais les demandes des deux fichiers **.CHECKSUM** ont échoué sans réponse HTTP (`URLError`). La garde arrête le traitement avant ouverture des ZIP : **zéro ligne de métrique inspectée**, ni grille, ni taux de champs valides, ni nouvelle journée qualifiée. Les archives étaient seulement en mémoire, pas d’export. Le lecteur a passé ses fixtures minimales de doublon et champ non numérique.
+
+Ce résultat isole le blocage **au contrôle d’intégrité**, pas à l’existence des deux ZIP. Ne pas assouplir la garde ni supposer `create_time` causal. À reprendre si un miroir officiel donne les empreintes des mêmes objets ou si une autre route vérifiée donne les checksums ; sinon poursuivre d’autres sources. [Préenregistrement](PROTOCOL.md) · [Code](check.py) · [Découverte des objets](../20261213_world_binance_oi_date_probes/REPORT.md). Aucun score ni accès à la réserve.
