@@ -1,0 +1,7 @@
+# GRAM · L'ancre n'est pas robuste si le dernier signe peut être faux
+
+L'ancre exacte `+---+` laisse **8 états** possibles avec au plus une inversion. Trois ancres à la suite en laissent **4** ; alterner 48 signes en laisse **5**. La recherche en largeur traite **268 paires de masques**, sans atteindre le plafond, et ne trouve aucun état final connu à préfixe vide pour les mots de longueur au plus 16. Vérification directe des témoins, deux replays identiques.
+
+**Pourquoi la borne vaut en fait pour toute longueur (argument après calcul).** Parmi les entrées compatibles figurent le mot exact et le même mot dont seul le dernier signe est inversé. Si la dernière transition ferme le préfixe dans chacun des deux cas, par définition le nouvel état garde comme règle ce dernier signe : les deux règles diffèrent. Si elle ne le ferme pas dans l'un des cas, le préfixe n'y est pas vide. Donc aucun mot non vide ne garantit à la fois un préfixe vide et la même règle si le dernier signe est incertain. Le mot vide ne synchronise pas les 18 états.
+
+La conclusion concerne la garantie à la détection et non la fréquence d'inversion dans une archive. Pour dépasser cet obstacle : source indépendante qui atteste le dernier signe, ou grammaire modifiée dont les deux fermetures ne mémorisent pas des règles opposées. Pas de score BTC, de rétrocorrection des tokens ni d'accès à la réserve. [Protocole](PROTOCOL.md) · [Code](replay.cjs) · [Métriques](metrics.json).
