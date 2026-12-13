@@ -1,0 +1,7 @@
+# GRAM · Couper seulement quand le signe survit au changement de panier
+
+Sur **625 combinaisons synthétiques**, le signe du mouvement est strictement commun à tous les paniers dans **452 cas (72,32 %)**. Il reste **173 cas non signés** : 5 entièrement nuls et 168 où il ne faut pas remplir arbitrairement un signe. L'ancien et le nouveau panier donnent strictement des signes opposés dans **64 cas**. Dans **4 autres**, les deux versions sont d'accord, mais le panier intermédiaire suffit à rendre le signe ambigu.
+
+Contre-exemple concret : composantes normalisées **(−2, +1, +2, 0)**. Le produit par les trois vecteurs de poids donne **(+25, −5, +10)** avant la division par 100. Vérifier seulement ancien et nouveau rate cette contradiction. Pour tout ensemble convexe de poids fixé à l’avance, le minimum et le maximum de la projection linéaire se trouvent à ses sommets ; les constater suffit à certifier le signe strict ou à refuser de fermer. Le mot ferme au premier vecteur déjà observé dont le signe est commun, sans utiliser le seuil ou le panier d’une édition future.
+
+Les poids sont inspirés de la [rupture méthodologique BDI](../20261213_world_bdi_method_seam/REPORT.md), pas de données de marché. Le panier intermédiaire élargit la question scientifique ; ce n’est pas une version historique appliquée. Cette ponctuation peut aider à distinguer « pas d’information » de « mouvement comparable malgré les poids ». Elle ne prouve aucune couverture réelle ni direction BTC. [Protocole](PROTOCOL.md) · [Code](replay.mjs) · [Agrégats](metrics.json).
