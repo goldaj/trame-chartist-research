@@ -1,0 +1,7 @@
+# VALID · Deux masques complémentaires, à une erreur près du plafond
+
+Sur **8 760 heures en 2021**, les règles à trois et à quatre états déclenchent sur 517 et 724 origines, mais seulement **47** en commun. Leurs 235 et 331 erreurs accessibles partagent **23** dates : union de **543 erreurs** sur **1 194 origines**, dont 278 de la classe baisse et 265 de la classe hausse. Les fenêtres ont été dédupliquées, pas comptées comme deux marchés.
+
+En corrigeant **les 543 erreurs sans aucune nouvelle erreur**, la référence annuelle **53,807 %** monterait au plafond théorique **60,009 %**. Manquer seulement une correction, même de la classe qui pèse le moins, enlève plus que cette marge. Sur les 543 heures, le décompte glouton à trois heures d’écart en conserve 465 ; ce n’est pas une preuve d’indépendance, notamment à cause de la fenêtre de normalisation. Aucun modèle n’a émis ces 543 bonnes décisions. L’expérience établit une complémentarité de dates, pas la fiabilité d’un arbitre ni un score de 60 %.
+
+Sources gelées : scripts trois états SHA-256 `c0372c9821d091df715a71731c16610e523dfd3690880968efbea2a08381f4a8`, quatre états `30f52928084295db474a9222ae4ae9fc7cdb54e9b6aa7beb93584636491ede74`. Exécution `union.py <script3> <sha3> <script4> <sha4> <archive M1> <CUT>`. [Protocole](PROTOCOL.md) · [Code](union.py) · [Métriques](metrics.json). Réserve fermée.
