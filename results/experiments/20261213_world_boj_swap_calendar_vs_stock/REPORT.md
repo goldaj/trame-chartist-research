@@ -1,0 +1,13 @@
+# WORLD · Échéances BOJ de juin 2020 et variation H.4.1
+
+Le [calendrier BOJ du 16 mars](https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2020/rel200316d.pdf#page=1) annonce trois échéances possibles à 84 jours entre le 10 et le 25 juin : 11 juin (règlement 19 mars), 18 juin (26 mars), 25 juin (2 avril). Ce sont des **dates de remboursement programmées si un tirage est alloué**, pas des montants. Le [calendrier publié le 27 avril](https://www.boj.or.jp/mopo/mpmdeci/mpr_2020/rel200427h.pdf#page=3) annonce aussi un nouvel appel le 9 juin JST, réglé le 11 juin heure de New York (84 j), et un autre le 16, réglé le 18 (85 j). Ainsi entre deux stocks du mercredi, le calendrier contient simultanément une échéance longue de mars et un règlement long possible de juin. À la semaine suivante, l’autre échéance ancienne et l’autre règlement possible se superposent aussi.
+
+| Observation Fed | Stock total Md USD | Résiduel ≤15 j | Résiduel 16–90 j |
+|---|---:|---:|---:|
+| [10 juin, publication 11 juin](https://www.federalreserve.gov/releases/h41/20200611/) | 444,520 | 295,261 | 149,260 |
+| [17 juin, publication 18 juin](https://www.federalreserve.gov/releases/h41/20200618/) | 352,470 | 242,962 | 109,508 |
+| Écart | −92,050 | −52,299 | −39,752 |
+
+Les sous-totaux affichés diffèrent de 1 million à cause de l’arrondi. Le stock global baisse de **20,71 %**. La classe résiduelle 16–90 jours n’est ni le montant des prêts originellement à 84 jours, ni les remboursements de la semaine (les opérations peuvent changer de classe sans flux). Le [rapport rétrospectif NY Fed](https://www.newyorkfed.org/medialibrary/media/markets/omo/omo2020-pdf.pdf#page=18) situe le reflux dans un contexte de maturité des tirages longs ; il ne remplace pas un rapprochement par transaction. Ne pas traiter les −92,050 Md$ comme une surprise macro connue le 11 juin ou comme un flux brut japonais.
+
+**Disponibilité :** le calendrier est contemporain, J+1 peut en tirer un indicateur de dates sans montants. Ne pas donner les montants à la date d'adjudication tant que le résultat publié et son horloge ne sont pas retrouvés. La [NY Fed](https://www.newyorkfed.org/markets/desk-operations/central-bank-liquidity-swap-operations) dit publier ses résultats à fréquence hebdomadaire ; la consultation directe de la documentation API depuis le cloud a expiré après 12 s, et les pages BOJ quotidiennes historiques testées n'ont pas été résolues par l'index. Rapprochement de flux et heure de mise à disposition non établis. Prochaine vérification : résultats NY Fed filtrés sur dates, distinguer annonce, adjudication, règlement et publication, puis calculer séparément les remboursements anticipables et les nouveaux tirages révélés. Aucun score BTC ni réserve consultée.
