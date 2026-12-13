@@ -1,0 +1,3 @@
+# H+1 — Comparateur prêt, rejeu des cotations en attente
+
+Le calcul est bloqué faute de fichier local sur cette reprise ; l'unique nouvelle récupération publique bornée a expiré sans contenu après 12 s. Aucun résultat de comparaison ni score établi. Ne pas substituer un autre jour : exécuter `python audit.py <fichier-20161108.gz>` sur le fichier officiel dont l’empreinte est épinglée dans le code. L’[audit précédent](../20261213_h1_bitmex_2016_full_quote/REPORT.md) a bien vérifié l’existence et le contenu du fichier, et n’est pas invalidé par ce délai réseau. Aucun prix, compte, ajustement ou réserve.
