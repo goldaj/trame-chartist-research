@@ -1,0 +1,7 @@
+# H+1 · Vraie mémoire persistante à M1 : pas de gain de direction
+
+Sur **8 758 h de 2021** appariées, la version persistante atteint **53,323 %**, la remise à zéro horaire **53,381 %**, la règle fixe persistante **53,563 %**, et CUT **53,797 %**. Écart au repère −0,474 point, IC95 % apparié mensuel [−0,764 ; −0,171] ; écart de la mémoire persistante à la remise à zéro −0,058 point [−0,170 ; +0,080] (16 réparations et 21 nouvelles erreurs). Contexte seul 53,597 %, longueur/âge seuls avec même contexte 53,529 %. Aucun candidat promu.
+
+Avant le fit, l'état final diffère entre persistance et reset sur **15 des 8 758 origines**. Une divergence peut durer indéfiniment sur une suite synthétique spéciale, mais les états terminaux sont quasiment identiques dans cette observation à une heure sur cette série. Les sorties des deux réajustements peuvent différer plus souvent (37) parce que l'entraînement diffère aussi. Ne pas traiter ce contraste comme 37 effets directs de la coupe. Le résultat ne généralise pas à tout lexique persistant : prochaine hypothèse distincte, combiner des états observés suffisamment différents et un témoin qui maintient les mêmes probabilités lorsque seuls les tokens de lecture changent.
+
+TRAIN 2020 (8 756 h) uniquement ; archives M1 contrôlées, embargo d’une heure avant origine, reset sur lacunes et deux rejouages identiques. Réserve fermée, aucun prix ou résultat par cas. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Métriques](metrics.json).
