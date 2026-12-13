@@ -1,0 +1,3 @@
+# GRAM · Protocole du pont d'état des signes
+
+Trois paquets de trois événements chacun, prédécesseur initial connu, histogramme local exact. Comparer les bornes du cumul de changements après chaque paquet avec état du dernier signe conservé ou supprimé (somme des bornes locales), et vérifier les extrêmes avec tous les mots possibles. Tester l'existence de seuils de ponctuation garantis ou impossibles, à longueur fixe et comptes identiques. Une fois le seuil atteint, ne pas antidater une frontière à l'intérieur d'un paquet. Vérifier causalité de chaque préfixe. Fixture seule, sans marché, labels ni réserve.
