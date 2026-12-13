@@ -1,0 +1,3 @@
+# GRAM — Transférabilité de l’échelle de confiance
+
+Test artificiel, aucun prix. Deux plis portant chacun quatre désaccords de même sens, distances 1, 2, 3, 4 unités au seuil. Classer au plus quatre des huit cas. Appliquer par pli chacun des cinq multiplicateurs positifs 1/4, 1/2, 1, 2, 4, sans changer l'ordre intra-pli. Compter les changements de sélection du tri global sur la distance brute et du classement intra-pli. Départage lexicographique stable. Les rangs calculés sur tout un pli sont un témoin algébrique, pas un routeur causal : en marché, seule une distribution d’étalonnage disponible avant prévision est admissible.
