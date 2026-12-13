@@ -1,0 +1,3 @@
+# WORLD — dissocier or en coffre, or dû et parts GLD
+
+Comparer la définition trade-date du sponsor à celle settlement-date de la liste de lingots, puis les règles originales des 10-K 2012 et 2021. Relever les jours de référence du rapport 2021 et sa date de dépôt EDGAR, les montants de parts des deux snapshots et l’unité d’un panier. Chercher systématiquement un horodatage historique de publication des fichiers quotidiens ; si seul le champ date est visible, ne pas qualifier l'entrée horaire. Aucun backtest BTC ou réserve.
