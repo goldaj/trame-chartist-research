@@ -1,0 +1,130 @@
+{
+  "expected": {
+    "2017": 719,
+    "2018": 719,
+    "2019": 719,
+    "2020": 719,
+    "2021": 719
+  },
+  "train": 2146,
+  "per_year": {
+    "2017": 719,
+    "2018": 712,
+    "2019": 715,
+    "2020": 718,
+    "2021": 719
+  },
+  "coeff": [
+    -0.2887583929966074,
+    -0.06524604806867929,
+    -0.06097892414240814
+  ],
+  "results": {
+    "2020": {
+      "n": 718,
+      "active": {
+        "persist": 2,
+        "no_guard": 30,
+        "reverse": 2
+      },
+      "ba": {
+        "cut": 55.96298031865042,
+        "persist": 55.96298031865042,
+        "no_guard": 55.83411433926898,
+        "reverse": 55.96298031865042
+      },
+      "repairs": {
+        "cut": 0,
+        "persist": 0,
+        "no_guard": 1,
+        "reverse": 0
+      },
+      "harms": {
+        "cut": 0,
+        "persist": 0,
+        "no_guard": 2,
+        "reverse": 0
+      },
+      "ci95_persist_minus_cut_guardless_reverse": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -0.06348400102886202,
+          0.4559618022092108
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "2021": {
+      "n": 719,
+      "active": {
+        "persist": 0,
+        "no_guard": 12,
+        "reverse": 0
+      },
+      "ba": {
+        "cut": 55.29878039331153,
+        "persist": 55.29878039331153,
+        "no_guard": 55.29878039331153,
+        "reverse": 55.29878039331153
+      },
+      "repairs": {
+        "cut": 0,
+        "persist": 0,
+        "no_guard": 0,
+        "reverse": 0
+      },
+      "harms": {
+        "cut": 0,
+        "persist": 0,
+        "no_guard": 0,
+        "reverse": 0
+      },
+      "ci95_persist_minus_cut_guardless_reverse": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "all": {
+      "n": 1437,
+      "active": {
+        "persist": 2,
+        "no_guard": 42,
+        "reverse": 2
+      },
+      "ba": {
+        "cut": 55.47207181367515,
+        "persist": 55.47207181367515,
+        "no_guard": 55.40395192266696,
+        "reverse": 55.47207181367515
+      },
+      "repairs": {
+        "cut": 0,
+        "persist": 0,
+        "no_guard": 1,
+        "reverse": 0
+      },
+      "harms": {
+        "cut": 0,
+        "persist": 0,
+        "no_guard": 2,
+        "reverse": 0
+      }
+    }
+  }
+}
