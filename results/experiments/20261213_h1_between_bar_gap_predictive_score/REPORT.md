@@ -1,0 +1,5 @@
+# H+1 · Le vrai ordre est meilleur que la rotation, mais ne bat pas CUT
+
+Sur les **8 760 heures de 2021**, CUT fait **53,807 %**. Le correcteur à écarts en vrai ordre obtient **53,761 %**, avec **12 réparations et 16 dégradations**. Écart −0,046 point, IC mensuel descriptif **[−0,150 ; +0,063]**. Le témoin à écarts tournés donne **53,437 %**, et celui sans écarts **53,624 %**. Le vrai ordre est devant la rotation de **0,324 point**, IC **[+0,102 ; +0,549]**, mais devant le témoin sans écarts de seulement **0,137 point**, intervalle incluant zéro. Les comparaisons sont exploratoires, non corrigées pour les essais précédents.
+
+Les trois têtes sont ajustées sur les mêmes **27 270 fenêtres** 2017–20, avec **5 936** activations potentielles en 2021 et repli CUT ailleurs. Le vrai ordre ne fait en pratique que **28** changements ; la couverture ne garantit ni la prise de décision ni son utilité. Les 5 246/5 275 fermetures et 4 585 communes sont reproduites sans bouger la cohorte. Aucun ajustement sur MONITOR ni accès à la réserve ; aucun candidat retenu. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
