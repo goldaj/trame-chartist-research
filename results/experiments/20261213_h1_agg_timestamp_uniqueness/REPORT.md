@@ -1,0 +1,7 @@
+# H1 : une ligne unique peut cacher plusieurs exécutions
+
+[Protocole avant essai](PROTOCOL.md) · [Code](check.py). Rejeu : `python check.py BTCUSDT-aggTrades-2019-01-01.zip`. Empreinte gelée, cohérence temps/ID prouvée pour cette date par le [pont brut/agrégé](../20261213_h1_raw_agg_id_bridge/REPORT.md). Les quantités par cas ne sont pas publiées.
+
+Sur 101 092 millisecondes qui semblent uniques vues par lignes agrégées, **3 667 (3,63 %)** contiennent plusieurs transactions source. Elles touchent 1 142 minutes et les 24 heures de la journée. Ignorer la multiplicité ferait participer **5,84 %** du volume au capteur, contre **5,33 %** après correction. Le flux net change dans les 24 heures et son signe dans **2/24**. Une fixture démontre que ce n'est pas seulement une petite variation numérique : une rafale peut passer d'un signe à zéro.
+
+Il s'agit du capteur décrit dans le protocole (quantité de la seconde impression), pas d’une reproduction de RUNPRINT ni d'une preuve prédictive. Pour le calcul causal de futures fenêtres, garder une marge de frontière et distinguer l’horodatage d'échange et la réception. Le fichier agrégé peut fournir le masque correct **sur cette date** grâce aux premier et dernier IDs. Rejouer sur novembre uniquement après le rapprochement complet. Réserve fermée.
