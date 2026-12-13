@@ -2,9 +2,9 @@
 
 [Protocole](PROTOCOL.md) · [Inventaire reproductible](inventory.py) · [Instantané audité](https://github.com/goldaj/trame-chartist-research/tree/9a36794b858a3a8cb605e88c2f3aa98447f4b132).
 
-## Point de lecture du 13 décembre, 20 h 35 UTC
+## Point de lecture du 13 décembre, 21 h 05 UTC
 
-**3 330 rapports sur 4 163** du corpus gelé sont maintenant lus en entier et fichés, en complément de l'inventaire automatisé et de la synthèse initiale ci-dessous. Dernier lot : [3321–3330](reading/0290.md) ; dernière synthèse transversale : [3151–3300](reading/SYNTHESIS_3151_3300.md). Le prochain rapport non fiché est le rang 3331. Ce compteur n'est ni un nombre de grammaires ni un nombre d'ajustements.
+**3 350 rapports sur 4 163** du corpus gelé sont maintenant lus en entier et fichés, en complément de l'inventaire automatisé et de la synthèse initiale ci-dessous. Dernier lot : [3341–3350](reading/0292.md) ; dernière synthèse transversale : [3151–3300](reading/SYNTHESIS_3151_3300.md). Le prochain rapport non fiché est le rang 3351. Ce compteur n'est ni un nombre de grammaires ni un nombre d'ajustements.
 
 Ce qui distingue les deux problèmes actuels :
 
