@@ -1,0 +1,3 @@
+# WORLD · Baltic Dry : séparer consultation et mise en œuvre du panier
+
+Lire les circulaires Baltic Exchange antérieures et celle de mise en œuvre du 1er mars 2018. Distinguer ancien panier, proposition 40/25/25/10 et formule finale avec multiplicateur. Mesurer l'écart de calendrier avec la date initialement visée et tester un exemple synthétique à niveaux initiaux tous identiques : composantes normalisées 80/110/110/140 en clôture, comparer sens relatif de chaque panier, multiplicateurs neutralisés séparément à la base. Ne lire aucune série réservée, ne présenter aucun niveau de marché comme reconstitué ni première diffusion intrajournalière attestée. Vérifier conditions d'accès avant tout futur lot de prix. Aucun score BTC ni fit.
