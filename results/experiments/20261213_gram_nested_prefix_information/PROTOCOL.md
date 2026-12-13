@@ -1,0 +1,5 @@
+# GRAM : la fermeture de l'enfant est-elle déjà certaine ?
+
+Sans données marché. Flux binaire, fragment de 6 lettres ; la sous-grammaire émet A si le nombre total de 1 est au moins 4, B sinon. Les deux témoins conservent le même alphabet, le même résultat à 6 et la même limite : horloge fixe à 6, et faux départ réétiquetant la troisième lettre par le verdict de la sixième. Candidat : à chaque préfixe, émettre seulement si les résultats sont identiques pour tous les suffixes compatibles (borne min/max analytique), conserver sinon le fragment ouvert et son âge observé.
+
+Vérifier exhaustivement les 64 mots, les 127 préfixes, tous leurs suffixes ; comparer exactitude terminale et distribution des instants d'émission. Une sortie avant 6 n'est admissible que si tous les suffixes ont le même verdict. Chercher des collisions de préfixes du faux départ. Aucun fit, aucune lecture de données, aucune performance BTC. En cas d'usage marché ultérieur, utiliser une horloge et une cible fixes, témoin de nombre d'émissions apparié via TRAIN seulement, contrôler la contribution indépendante de l'âge de fermeture.
