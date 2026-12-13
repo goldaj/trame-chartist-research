@@ -1,0 +1,7 @@
+# GRAM : deux rythmes au même spectre, séparés par un triplet
+
+[Protocole](PROTOCOL.md) · [Code](check.py), `python check.py`, assertions passées. Les six impacts `0,1,4,10,12,17` et `0,1,8,11,13,17` ont le même histogramme des distances entre tous les couples, mais ne sont pas reliés par réflexion ou translation. Le motif d’intervalles consécutifs (1,3) apparaît une fois dans le premier, jamais dans le second (même en identifiant (1,3) et (3,1)).
+
+Sur 1 820 motifs de six impacts en 18 positions avec extrémités fixes, on trouve **924 formes à miroir près** et **923 signatures de paires**. L’unique collision non triviale du lot est bien séparée par le seul triplet choisi a priori. Dans ce petit domaine, l'information d'ordre trois nécessaire pour lever une collision stricte est rare (2 formes sur 924), pas une raison de gonfler chaque token. Ce n'est pas une fréquence de marché, ni une borne pour les motifs plus longs, bruités, pondérés ou à distances approximatives.
+
+Le compteur de triplets ne s’incrémente qu’à l’arrivée de la troisième impulsion ; assertions de suffixe et comparaison du comptage en ligne au calcul complet passées. Prochaine question : sur des fenêtres causales réelles, les collisions exactes ou proches couvrent-elles assez de cas pour justifier une syntaxe d’ordre trois ? Comparer au témoin à histogramme de couples identique, pas à une permutation quelconque qui détruit aussi les paires. Aucun score ni entraînement.
