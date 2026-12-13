@@ -1,0 +1,7 @@
+# GRAM · La majorité survit souvent à la perte de la dernière minute
+
+**23 fenêtres** Bitfinex figées. Une majorité est émise dans **21** fenêtres, **18** sans la douzième minute : quatre lettres disparaissent, une apparaît, aucun signe commun ne s'inverse. Sur **22 fenêtres** où retirer la première minute admissible ou la dernière retire exactement une lettre connue, le retrait terminal change le mot dans **5** cas, contre **2** pour le retrait initial ; les deux retraits produisent des mots différents dans **7** cas. Prendre le dernier signe non nul plutôt que la majorité émet **22** lettres, avec quatre oppositions de signe à comparabilité. Une stabilité observée sur 23 fenêtres ne valide ni une règle de prédiction ni un classement définitif de ces témoins.
+
+**155 minutes admissibles**, toutes tranchées pour le signe/absence selon les bornes. Par rapport à l'étude précédente sur les bornes, le dénominateur peut inclure une dernière minute vide, dans la vraie fenêtre nominale même si elle dépasse la dernière transaction. Ne pas traiter une absence de transactions à l'horloge de marché comme un problème de réception ni comparer naïvement les dénominateurs. Fenêtres et seuil inchangés, pas de prix ou label analysés.
+
+Fixtures et empreintes validées, deux replays identiques. `python run.py dossier_cache ../20261213_gram_bitfinex_relative_tie_bounds/sources.json`. [Protocole](PROTOCOL.md) · [Code](run.py) · [Mesures](metrics.json).
