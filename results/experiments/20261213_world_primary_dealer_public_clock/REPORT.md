@@ -1,0 +1,15 @@
+# Enquête des primary dealers : la médiane cache une queue qui bouge, l’horloge bloque le test
+
+Audit de trois PDF 2021 de la Fed de New York. Comparer les probabilités moyennes publiées de **PCE totale 2022 (T4/T4) ≥2,51 %** (somme des trois tranches à partir de 2,51 %) et la médiane des estimations ponctuelles les plus probables. Ces deux résumés n'ont pas la même définition, et le nombre de répondants peut différer selon la question ; ils ne sont pas substituables. La queue mesure ici la moyenne de croyances annoncées par les répondants, pas une probabilité de marché ni le CPI.
+
+| Enquête | Dernière réception des réponses | Fin FOMC | Minutes publiées | Jour de résultat attendu selon la règle historique | Médiane ponctuelle | Queue moyenne PCE |
+|---|---|---|---|---|---:|---:|
+| [Juin 2021](https://resources.newyorkfed.org/medialibrary/media/markets/survey/2021/jun-2021-spd-results.pdf) | 7 juin | 16 juin | 7 juillet | 8 juillet (inféré) | 2,05 % | 20 % |
+| [Juillet 2021](https://www.newyorkfed.org/medialibrary/media/markets/survey/2021/jul-2021-spd-results.pdf) | 19 juillet | 28 juillet | 18 août | 19 août (inféré) | 2,05 % | 26 % |
+| [Sept. 2021](https://www.newyorkfed.org/medialibrary/media/markets/survey/2021/sep-2021-spd-results.pdf) | 13 sept. | 22 sept. | 13 oct. | 14 oct. (inféré) | 2,05 % | 19 % |
+
+La queue passe de 20 à 26 puis 19 % sans mouvement de la médiane. Les dix tranches arrondies totalisent 101, 99 puis 100 % ; les trois sommes sont les valeurs publiées arrondies et ne prétendent pas à une précision sub-point. La médiane 2,05 % est une médiane de points modaux possibles, pas la médiane calculée sur la distribution agrégée. Ne pas comparer cette PCE à horizon calendaire directement aux TIPS 10 ans ou la soustraire mécaniquement d’un taux nominal.
+
+**Garde temporelle.** Le [calendrier du FOMC](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) atteste les dates des minutes et la [description officielle de l'époque](https://libertystreeteconomics.newyorkfed.org/2017/10/just-released-new-york-fed-markets-data-dashboard/) place les résultats d'enquête le lendemain des minutes. Les dates attendues sont toutes 31 jours après la réception des réponses, mais **ce ne sont pas des journaux de première publication des PDF**. La [source officielle sur le format](https://tellerwindow.newyorkfed.org/2024/10/10/a-new-view-of-our-monetary-policy-expectations-surveys/) ne fournit pas les horaires 2021 : elle confirme l’écart typique et que les tableaux Excel ne commencent qu’en juillet 2023. Ne rien joindre au formulaire public, à sa clôture ou à la décision FOMC. Exiger une date de première diffusion attestée avant toute origine J+1 (midnight New York suivant en absence d’heure vérifiée) et un horodatage attesté ou garde explicite pour H+1. Sinon garder cette source en qualification, pas en modèle.
+
+Trois éditions ne sont pas un échantillon de prédiction. Piste à conserver : dispersion/queue en régime lent et témoin d’âge, séparés de la réaction spontanée au FOMC. Aucun prix, fit ni réserve 2022–26.
