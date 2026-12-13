@@ -1,0 +1,4 @@
+# Collecte du panneau Bitfinex : premier lot admissible
+Premières fenêtres du calendrier gelé : **3/3 réponses HTTP 200**, une en 2019, 2020 et 2021. Respectivement **98, 114, 2 512 transactions** et **12, 11, 12 minutes actives**, aucune fenêtre plafonnée. Une minute sans transaction dans la réponse 2020 ne prouve pas une panne et ne sera pas remplie. Ce lot confirme l'accès à trois fenêtres, pas la réception historique ni une capacité prédictive. Les 429/403 arrêtent la collecte ; aucune date de secours. Suite par lots de trois à budgets limités, seuil de couverture fixé avant toute lecture de labels.
+
+[Protocole](PROTOCOL.md) · [Collecteur](collect.py) · [Métadonnées du lot](lot_0001.json). **3/432** tentatives à la première publication. Prix et événements individuellement non publiés, réserve fermée.
