@@ -1,0 +1,7 @@
+# GRAM · Un relais peut fermer à un autre moment sans modifier la fréquence totale
+
+Sur **59 049 séquences** à deux voix synthétiques, le relais avec mouvement commun préservé ferme **13 432 fois**. Le contrôle qui demande au contraire le retournement du mouvement commun ferme autant de fois, mais la première frontière diffère dans **23 568** séquences. Permuter d'un pas la deuxième voix laisse aussi le nombre de clôtures identique sur cet ensemble exhaustif, mais change la première frontière de **20 816** séquences. Le premier échange de leader sans garde ferme **43 740** fois. La symétrie du corpus synthétique n'implique pas que les mêmes fréquences se retrouveront sur la durée ou sur le marché.
+
+Exemple : les incréments (1,0) puis (0,1) inversent le leader en gardant un mouvement commun positif ; seul le candidat de maintien (et le témoin sans garde) ferme. Dans la suite (1,0), (−1,0), (0,−1), le contrôle simple ferme au second pas et le candidat au troisième. Translater indépendamment les deux log-niveaux ne change aucun résultat : la règle n'utilise que leurs incréments. **354 294** vérifications de préfixe et deux replays identiques.
+
+Le témoin permuté préserve les marges mais n'est pas une prédiction utilisable en direct. Traiter séparément la fréquence des clôtures et l'identité des dates qu'elles sélectionnent. Aucun marché, score ou réserve. [Protocole](PROTOCOL.md) · [Code](replay.cjs) · [Métriques](metrics.json).
