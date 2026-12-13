@@ -1,0 +1,7 @@
+# GRAM · Le triangle doit attendre une contradiction certifiée
+
+Deux observations synthétiques ont le même résidu brut **+3**, mais des marges différentes selon la fraîcheur des trois relations. Avec une marge totale de 4, le résidu compatible est **[−1 ; +7]** et le fragment reste ouvert. Avec une marge totale de 2, l’intervalle devient **[+1 ; +5]** et il ferme à la première observation valide, sans réécriture plus tard. Sans preuve d’une borne, l’état reste **inconnu** ; garder ce cas distinct d’une vraie contradiction, d’un signe ambigu ou d’un résidu exactement nul.
+
+La formule est exacte sous l’hypothèse des trois intervalles indépendants : le minimum et le maximum se calculent aux coins, en ajoutant les marges absolues (fixture exhaustive de huit coins). Si le troisième taux est **construit** à partir des deux premiers, le résidu est zéro par identité et on ne peut pas attribuer à ce troisième taux un pouvoir de confirmation indépendant. Le contrôle synthétique laisse les deux jambes varier et montre toujours zéro dans ce cas. Cela complète le contrôle de provenance de QUOTEFLIP sans ajouter de nouveau marché.
+
+Une marge utilisée en réel doit être attestée avant la décision. L'ancienneté seule n'est pas une borne sur la variation du prix. Ce certificat ne démontre ni l'arbitrage réel, ni un gain de prévision, ni la qualité d’une source. Aucun prix ni score. [Protocole](PROTOCOL.md) · [Code](replay.mjs) · [Agrégats](metrics.json).
