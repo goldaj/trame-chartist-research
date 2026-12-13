@@ -1,0 +1,9 @@
+# WORLD — Un baril négatif inverse le signe du rendement usuel
+
+Contrôle sur six séances : 17 et 20–24 avril 2020, [WTI spot](https://www.eia.gov/dnav/pet/hist/rwtcd.htm), [WTI future de premier rang](https://www.eia.gov/dnav/pet/hist/rclc1d.htm) et [Brent spot](https://www.eia.gov/dnav/pet/hist/rbrteD.htm). Ces exports ne prouvent pas les premiers chiffres effectivement reçus.
+
+- Le **20 → 21 avril**, WTI spot passe de −36,98 à +8,91 USD/baril : hausse de 45,89 USD, mais variation relative conventionnelle **−124,09 %**. Le future de premier rang (+47,64 USD) donne aussi le signe relatif opposé. Sur les cinq transitions, le log de variation n'est pas défini pour deux passages de signe dans chaque série.
+- Le **20 avril**, le Brent est à +17,36 USD, donc Brent moins WTI vaut **54,34 USD** en spot ou **54,99 USD** avec le future. Le ratio signé `(b-w)/(|b|+|w|)` est exactement **1 dans les deux cas** : il conserve la polarité mais sature dès que les signes s'opposent.
+- Le **21 avril**, le différentiel est **+0,21 USD** avec WTI spot et **−0,89 USD** avec le future. Ce jour est le règlement final du contrat mai à 10,01 USD ([CME](https://www.cmegroup.com/education/articles-and-reports/why-cushing-matters-a-look-at-the-wti-benchmark.html)) ; le premier rang après expiration n'est plus cette échéance. Ce n'est pas un mouvement log comparable sur un contrat identique.
+
+Conséquence : séparer signe, taille mise à l'échelle par un dénominateur positif fixé en amont et échéance/roll. Éviter la substitution silencieuse spot→future ou absolu→prix. [Protocole](PROTOCOL.md) · Rejeu : appliquer les deux formules aux trois lignes EIA indiquées. Aucune conclusion BTC, ni réserve ouverte.
