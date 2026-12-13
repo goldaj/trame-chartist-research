@@ -1,0 +1,7 @@
+# WORLD — Même nombre de déclarants, composition différente
+
+L'[avis original de la Fed de New York du 13 décembre 2021](https://www.newyorkfed.org/newsevents/news/markets/2021/an211213p) énumère 24 entités après le retrait de BMO Capital Markets Corp. et l'ajout de Bank of Montreal, Chicago Branch. Le remplacement explicite reconstruit 24 entités avant, **23 communes** et **25 dans l'union**. Une unité sur 24 a changé (4,17 %) ; un témoin qui suit seulement l'effectif ne voit rien. La [liste officielle historique](https://www.newyorkfed.org/markets/primarydealers.html) classe l'événement en ajout/retrait, pas en simple changement de nom. On ne peut pas en déduire une rupture chiffrée des positions, ni une réduction de la diversité des groupes.
+
+Pour un token FR 2004, conserver le changement de composition séparément du changement de définition de la série et de la valeur. Le [tableau des statistiques](https://www.newyorkfed.org/markets/counterparties/primary-dealers-statistics?+target=) avertit que les valeurs peuvent intégrer des révisions : son export seul ne permet pas de reconstruire le premier chiffre effectivement visible. L'avis du 13 ne transcrit aucune heure de première mise à disposition ; l'indicateur d'événement reste au mieux admissible après la date locale documentée avec garde conservatrice, pas automatiquement à l'ouverture du 13 UTC.
+
+[Protocole](PROTOCOL.md) · contrôle manuel : 24 lignes après le paragraphe de modification, une sortie, une entrée, intersection 24−1, union 24+1. Aucun score, aucune valeur réservée.
