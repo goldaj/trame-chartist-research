@@ -1,0 +1,7 @@
+# J+1 · Kraken et le collecteur s’accordent sur neuf exécutions
+
+[Protocole avant appels](https://github.com/goldaj/trame-chartist-research/commit/822ec0ddda2cb7568a8bfb85775d47769201224f) · [Code](check.py). Minute 23:55 UTC du 1er juillet 2021, PI_XBTUSD, même dérivé dans l’[API publique native](https://docs.kraken.com/api-reference/market-history/get-public-execution-events) et le [flux archivé Tardis](https://docs.tardis.dev/historical-data-details/cryptofacilities). Deux HTTP 200.
+
+**9/9 concordent** par identifiant d’exécution et **9/9** par multiensemble exact (milliseconde de marché, sens taker, quantité, prix). Aucun événement propre à une source, aucun hors minute, aucune continuation Kraken. Pour Kraken, le timestamp du wrapper est identique à celui de l’exécution sur les neuf ; [le collecteur atteste](../20261213_h1_kraken_tardis_trade_minute/REPORT.md) une réception ultérieure pour chacun. Les réponses vides sur la première seconde et non vides sur la minute sont compatibles. Le contrôle ne suggère pas de relire des ordres en guise d’exécutions et ne fait pas de la réception d’un collecteur un instant universel de disponibilité.
+
+À tester ensuite : quelques minutes espacées et années de TRAIN/J+1 distinctes avec le même contrat, vérifier rupture de schéma/horloge, coût et volume avant de construire une fenêtre quotidienne. Une minute de concordance n’atteste ni couverture continue ni valeur prédictive. Aucun prix, identifiant ou événement individuel publié ; aucun fit, frais, ordre ni réserve.
