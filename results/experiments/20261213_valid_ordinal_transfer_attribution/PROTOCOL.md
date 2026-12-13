@@ -1,0 +1,5 @@
+# VALID · Attribuer le transfert négatif du partage ordinal
+
+Rejouer les trois résultats de [D1 ordinal](../20261213_d1_ordinal_shared_direction/REPORT.md), même source et plis. Comparer **deux nouveaux bras préfixés** : pente partagée entre (−1 %,0,+1 %) et entre (−3 %,0,+3 %), λ=0,1, mêmes poids égaux entre tâches, seuil central prévalence TRAIN. Sans promotion, comparer à la logistique centrale et au partage complet.
+
+Pour chaque pli, à la pente centrale optimale, réajuster seulement les quatre intercepts auxiliaires sur TRAIN (prévalence par seuil), puis comparer le gradient de chaque perte **non pénalisée** à celui de la perte centrale sur la même base. Relever cosinus moyen des cinq plis, signe des produits scalaires et vérifier que le gradient central plus la pénalité λβ est proche de zéro. Un cosinus négatif signale des directions locales opposées à ce point, pas une explication causale complète du score. Rapporter BA, Brier et bascules sur les mêmes jours ; aucun seuil, niveau ou dosage sélectionné après mesure. Réserve fermée, aucun cas publié ; un fil CPU/60s et verrou VALID.
