@@ -1,0 +1,7 @@
+# VALID · Le premier passage et le solde finissent parfois dans des sens opposés
+
+Sur les **37 fenêtres Bitfinex effectivement disponibles** du checkpoint à 105 tentatives, le seuil de ±1 BTC donne **18 premiers passages positifs, 18 négatifs et une absence**. Pas de fenêtre ambiguë dans cet échantillon, malgré **2 460 groupes** de même milliseconde et un groupe atteignant **372** exécutions. Par rapport au solde final au même seuil, on trouve **trois fenêtres qui passent d'abord en négatif mais finissent en positif**, et **une** d'abord positive dont le solde final revient sous le seuil. Deux tokenisations ne lisent donc pas exactement les mêmes événements.
+
+Les **26 232** montants sont entiers en satoshis. Sur les groupes rencontrés avant le verdict, **1 091** contrôles exhaustifs (au plus 12 exécutions) et **22** groupes plus gros vérifiés par les chemins extrêmes donnent le même verdict que le certificat compact. Deux relectures sont identiques. Il s’agit du temps de marché inscrit dans l’archive, pas d’une preuve d'ordre réel ou de réception.
+
+Les 37 fenêtres franchissent seulement la vérification d'intégrité et de méthode, pas le seuil annuel fixé par le [protocole de collecte](../20261213_world_bitfinex_signed_panel/PROTOCOL.md). Aucun calcul de prévision, label CUT, prix, fichier brut ou verdict par fenêtre publié. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Métriques](metrics.json).
