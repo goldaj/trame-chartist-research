@@ -1,0 +1,9 @@
+# WORLD — trois horloges distinctes derrière les quantités d'or GLD
+
+[Protocole préalable](PROTOCOL.md)
+
+1. **Transaction/commande.** Le [10-K GLD 2021](https://www.sec.gov/Archives/edgar/data/1222333/000119312521340496/d121499d10k.htm) sépare l'or dû à la suite d'une commande ferme de l'or déjà transféré. Il indique en général un transfert dans les **deux jours ouvrés** suivant la transaction ; le [10-K 2012](https://www.sec.gov/Archives/edgar/data/1222333/000119312512483778/d413553d10k.htm) décrit **trois jours**. Ni règle identique pour tout le corpus ni délai de publication.
+2. **Règlement.** Le [sponsor GLD](https://www.spdrgoldshares.com/usa/gld/) distingue sa quantité historique basée sur les transactions et la liste quotidienne des lingots basée sur le règlement. L'écart entre elles n'est donc pas automatiquement un flux indépendant ou une anomalie. La page actuelle annonce deux fenêtres de mise à jour des **parts en circulation** (10 h 30–10 h 45 et 16 h–16 h 45 New York) ; elle n'atteste pas l'heure historique des publications de l'archive, ni celle des lingots. Ne pas confondre avec l'actualisation du volume négocié, annoncée le soir.
+3. **Photographie du rapport.** Le même 10-K donne **340,3 M** parts au 30 septembre et **340,9 M** au 23 novembre (dates séparées de **54 jours**). L'écart net de **600 000 parts** est l'équivalent de six paniers, pas six ordres datables. Le rapport est signé le **24 novembre 2021** ; l'heure d'acceptation EDGAR n'a pas été vérifiée. Ces snapshots ne sont pas un historique point en temps.
+
+La création et le rachat primaires, la négociation des parts et le règlement en or doivent avoir des champs et horloges séparés. En H+1, on ne date pas la disponibilité au seul jour de transaction ni à un décalage T+2 appliqué mécaniquement ; en J+1, il faut d'abord une archive contemporaine ou un retard conservateur explicitement validé. Pas de score, ni d'accès à la réserve.
