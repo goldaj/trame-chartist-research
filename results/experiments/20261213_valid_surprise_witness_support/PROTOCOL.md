@@ -1,0 +1,3 @@
+# VALID : support exploitable du témoin apparié
+
+Sur la cohorte ajustable gelée du pilote placement des surprises horaires, conserver l'identité des deux plus grands résidus (ex æquo départagés à l'ordre initial). Retourner leur position avec une inversion de tous les rangs dans chacune des quatre cellules moitié de 12 h × signe H1 réellement résolu. Exiger égalité du Brier, histogrammes, amplitudes et signe global. Mesurer la masse de ces deux résidus à partir de la seconde moitié (doit être exactement invariante) et dans le dernier quart (peut varier). Décompter origines avec changement, strate annuelle et sens. Aucun nouveau fit, labels J+1 non chargés, fenêtre strictement passée. Réserve fermée.
