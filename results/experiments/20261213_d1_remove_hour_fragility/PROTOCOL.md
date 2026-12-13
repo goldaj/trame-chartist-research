@@ -1,0 +1,5 @@
+# J+1 · Une direction tient-elle à une heure ?
+
+Sur une fenêtre Bitstamp de 24 clôtures finissant à origine moins une heure, calculer les log-rendements ouverture→clôture. Token de fragilité : direction de la somme, multipliée par la proportion de retraits d'une heure qui inversent strictement le signe. Tolérance de zéro 1e-12. Contrôles de même dimension : direction de la somme simple et direction après suppression de la plus forte amplitude (en cas d'égalité : première occurrence). Causal, pas d'utilisation de l'amplitude future. Fixture : deux traces de même somme mais fragilité différente, invariance du token aux valeurs hors fenêtre. Même support pour tous ; repli TWIN pour trou. Archive TWIN et préfixe horaire pré-2022 épinglés, vérification UTC avant calcul.
+
+Ridge scalaire 0,10 sans intercept sur y−q, écart type TRAIN, demi-ajustement, seuil TWIN d'origine. TRAIN 2017–18 avec garde 3 j, MONITOR 2019–21. BA toutes origines et appariées, corrections, nouvelles erreurs, IC mensuel 95 % apparié 2 000, graine 20261213. 1 CPU ≤60 s, réserve fermée. Ne pas sélectionner le retrait/les seuils sur MONITOR.
