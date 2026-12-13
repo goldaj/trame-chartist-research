@@ -1,0 +1,3 @@
+# Acquisition en cours
+
+[Archive officielle](https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2021-11-01.zip) : **18 587 748 octets** d'après les trois réponses de plages, dont 3 145 728 octets sauvegardés et vérifiés au niveau du transport. Empreinte officielle `7019d8ed5ed068b34b02045134d09377f99f8ec9a4b9200cdc264f7ab867b32a`, pas encore vérifiée sur le contenu complet. Commande de reprise : `bash range.sh 4`, à partir du partiel et du CHECKSUM épinglé, après contrôle de la taille. Aucune lecture du ZIP partiel, encore moins de score.
