@@ -4,7 +4,7 @@
 
 ## Point de lecture du 13 décembre, 20 h 35 UTC
 
-**3 320 rapports sur 4 163** du corpus gelé sont maintenant lus en entier et fichés, en complément de l'inventaire automatisé et de la synthèse initiale ci-dessous. Dernier lot : [3311–3320](reading/0289.md) ; dernière synthèse transversale : [3151–3300](reading/SYNTHESIS_3151_3300.md). Le prochain rapport non fiché est le rang 3321. Ce compteur n'est ni un nombre de grammaires ni un nombre d'ajustements.
+**3 330 rapports sur 4 163** du corpus gelé sont maintenant lus en entier et fichés, en complément de l'inventaire automatisé et de la synthèse initiale ci-dessous. Dernier lot : [3321–3330](reading/0290.md) ; dernière synthèse transversale : [3151–3300](reading/SYNTHESIS_3151_3300.md). Le prochain rapport non fiché est le rang 3331. Ce compteur n'est ni un nombre de grammaires ni un nombre d'ajustements.
 
 Ce qui distingue les deux problèmes actuels :
 
