@@ -1,0 +1,5 @@
+# GRAM · La protection contre deux suppressions se réduit au seuil d’aire sur six pas
+
+Sur **4 096** mots de six pas cardinaux, 264 ferment avec un premier retour d’aire non nulle. Seulement **24** gardent leur signe après chaque suppression de deux sommets intérieurs consécutifs ; les 24 ferment **exactement aux mêmes dates** qu’avec `|double aire| > 2`. Aucun désaccord dans les 80 classes de retours appariées à durée, histogramme, aire et bords égaux. La différence locale de trois arêtes remplacées par une corde donne exactement la même aire que le calcul complet après retrait. 73 728 vérifications de préfixes reproductibles.
+
+L’ablation paraît plus sophistiquée, mais à ce budget elle ne crée pas de token distinct du seuil simple. Écarter cette famille courte pour le marché. Une extension (pas diagonaux, horizons plus longs ou observations incomplètes réellement horodatées) demanderait un nouveau contrôle de budget et de durée ; l’identité n’est pas revendiquée pour de tels supports. Aucun prix, fit ni score. [Protocole](PROTOCOL.md) · [Code](fixture.cjs) · [Agrégats](metrics.json).
