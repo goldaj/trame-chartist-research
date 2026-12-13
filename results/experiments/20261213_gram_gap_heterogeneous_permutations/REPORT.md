@@ -1,0 +1,5 @@
+# GRAM · Les amplitudes mêlées ne séparent toujours pas les deux certificats sur ce lot
+
+Sur **393 750 couples corps/multiensemble** de cinq pas, soit **9 765 625** couples entre corps et ordre distinct des sauts, l'énumération confirme les mêmes dates, signes et ouvertures que la programmation dynamique. **99 118** couples ferment quel que soit l'ordre des sauts et dans **tous** ces cas une date commune est certifiée par les extrema. Le mélange de valeurs −2, −1, 0, +1, +2 n'a donc pas suffi à séparer les deux critères à longueur cinq.
+
+Il s'agit d'une équivalence **observée**, pas d'une preuve pour tous les sauts. La priorité n'est pas d'ajuster un marché à deux méthodes identiques sur ce périmètre : soit trouver un mot à amplitudes déséquilibrées qui les sépare, soit garder le certificat simple lorsque son contrat suffit. Ne pas confondre date commune de confirmation et dates des premiers passages ; ne rien rétrodater. Aucun score BTC, fit ou réserve. [Protocole](PROTOCOL.md) · [Code](replay.mjs) · [Mesures](metrics.json).
