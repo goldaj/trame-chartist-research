@@ -1,0 +1,5 @@
+# VALID · Sous cadence complète, le cycle n’est que trois signes identiques
+
+Si les trois dernières comparaisons correspondent aux trois arêtes distinctes, le graphe cycle exactement quand ces trois signes concordent. Les deux cadences complètes utilisées en H+1 et J+1 vérifient cette équivalence sur **77 760** préfixes synthétiques : le token n'y ajoute aucun contenu à ce témoin très simple.
+
+En simulant des trous d'observation, on trouve **22 356** préfixes où « trois signes identiques » crée à tort un cycle et **972** où il manque un cycle réel du graphe des derniers états connus. Les **116 640** préfixes où les trois dernières réceptions ont de nouveau trois identités distinctes rétablissent l’équivalence sans exception. À horaires complets, utiliser le témoin trois signes ; avec trous, préserver identités et âges. Un cycle du graphe des derniers états connus n’est toujours pas une incohérence simultanée ni un signal de marché. Aucun fit, prix ou réserve. [Protocole](PROTOCOL.md) · [Code](fixture.cjs) · [Métriques](metrics.json).
