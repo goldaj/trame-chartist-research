@@ -1,0 +1,7 @@
+# GRAM · Ancre d'une grammaire persistante sous une erreur de signe
+
+**Question avant calcul.** L'ancre `+---+` synchronise les 18 états réduits quand le flux est exact. Peut-on définir une ancre qui laisse un préfixe vide et le même état même lorsqu'un seul signe, à position inconnue, a été inversé ? Conservation : mêmes états et mêmes transitions que [le test sans erreur](../20261213_gram_persistent_sync_word/REPORT.md). Pas d'insertion/suppression, données synthétiques uniquement, aucun fit ni score marché.
+
+Tenir deux masques, zéro et exactement une inversion. À chaque signe observé, faire avancer le premier normalement ; mettre dans le second son image normale et l'image du premier sous le signe opposé. Rechercher en largeur, ordre fixe `-`, puis `+`. Mettre en ordre les premiers témoins utiles, et fixer une borne de 150 000 états et 16 signes ; si atteinte avant solution, ne pas conclure impossibilité. Critère : union singleton et longueur de préfixe nulle. Témoins : ancien mot, mot répété trois fois, filtres constant et alternant sur 48 signes, zéro erreur. Pour toute solution, contrôle indépendant par énumération des 18 états initiaux et des mots à distance de Hamming au plus 1. Deux replays identiques et budget 60 s chacun sous verrou GRAM.
+
+Une solution garantirait le futur seulement après sa détection et à partir d'une source qui respecte le modèle d'erreur ; elle ne permet pas de régénérer les vieux tokens, et ne serait ni fréquence sur le marché ni preuve de prévision.
