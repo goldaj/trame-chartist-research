@@ -1,0 +1,7 @@
+# GRAM · Le quatrième état change ce que la grammaire peut fermer
+
+Avec trois états et aucune abstention initiale, [VALID](../20261213_valid_threeway_dropout_identity/REPORT.md) prouvait qu’une fracture triple tardive ne se produit pas. Avec **quatre états**, les trois sources répondent toutes dès le départ. Elles partagent C ; après une nouvelle contrainte de la première source, C sort de l’intersection globale alors que chaque paire partage toujours quelque chose. C’est une mise à jour de la structure, pas le rattrapage d’une source silencieuse.
+
+Sur **4 096** flux simulés : **552** fractures triples tardives et **1 008** contradictions par paire, toutes au deuxième pas, après un accord initial. Les **16 384** tests par préfixe et par alphabet concordent avec l’oracle. Le contrôle qui fusionne C et D avant d’accumuler les contraintes ne ferme **jamais** : une source n’exclut qu’un état par rapport, la catégorie fusionnée est donc toujours représentée. Ce regroupement supprime toute la mécanique, pas seulement la date d’émission.
+
+Diagnostic utile pour un test réel : exiger un quatrième état mesurable déjà à l’origine et comparer à un témoin qui sait à la fois suivre un quatrième état et ignorer la structure entre sources. Un témoin qui le fusionne fixe seulement ce qu’on pourrait perdre avec un alphabet plus court. Pas de BTC, de score ni de réserve. [Protocole](PROTOCOL.md) · [Code](fixture.cjs) · [Métriques](metrics.json).
