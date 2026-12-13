@@ -1,0 +1,7 @@
+# WORLD — Stock à Cushing : capacité vide ne veut pas dire capacité à louer
+
+La note [EIA du 16 avril 2020](https://www.eia.gov/todayinenergy/detail.php?id=43375) confirme la première publication hebdomadaire du ratio le **8 avril**, avec stocks observés le 3 avril. Pour la semaine finissant le 17 avril, le [récit EIA du 22 avril](https://www.eia.gov/todayinenergy/detail.php?id=43495) rapporte environ 60 millions de barils, dont 2 en transit, pour 76 millions de capacité de travail. Le ratio brut donne **78,95 %**, contre **76,32 %** hors transit, soit **2,63 points** de différence sur chiffres arrondis. Ce dernier ratio est cohérent avec les 76 % décrits par l'EIA.
+
+Le 17 est une date d'observation, pas de publication : ne pas réutiliser cette estimation comme information acquise avant le passage sous zéro du 20 avril. Cette source rattache le calcul au rapport de la semaine suivante ; l'heure de première réception du tableau spécifique n'est pas ici mesurée. La capacité de travail alors connue était celle de septembre 2019 ; la prochaine édition de capacité, portant sur mars 2020, est annoncée pour le 29 mai ([EIA, 30 avril](https://www.eia.gov/todayinenergy/detail.php?id=43555)). Ne pas rétro-injecter le nouveau dénominateur, ni qualifier la fraction restante de capacité contractuellement libre.
+
+Pour la grammaire macro : stock observé, capacité de référence, date de mise à jour et état du contrat sont quatre champs distincts. [Protocole](PROTOCOL.md) · Rejeu : `100*60/76` et `100*(60-2)/76`. Aucun score ni accès à la réserve.
