@@ -1,0 +1,7 @@
+# GRAM · Le couplage peut exiger un croisement pour être complet
+
+`(+,-)` face à `(-,+)` admet deux appariements libres à distance d'un instant, mais un seul sans revenir en arrière dans l'ordre. Face à `(+,-)` on obtient deux appariements dans les deux lectures : mêmes marges, frontière différente.
+
+Sur **16 384 couples** de mots synthétiques, première discordance synchrone dans 16 256, première nécessité de croiser dans **7 462**, avec un retard moyen de **2,20 instants** parmi ces derniers. Sur les **6 632** fenêtres dont au moins un instant reste observable après la coupure, l’écart disparaît dès l’instant suivant dans **1 658 (25,0 %)**, et au moins une fois dans 2 554. On garde le token émis, sans prétendre que l'écart persiste.
+
+Les **114 688** préfixes concordent avec l'oracle exhaustif pour les deux maxima ; la symétrie des signes et la stabilité de la date déjà émise sont vérifiées. C'est l’écart de deux appariements **sur les informations disponibles au préfixe**, pas la reconstruction du vrai délai entre marchés. À comparer à la discordance synchrone de même prévalence et sur origines appariées avant tout score. Aucun marché, modèle ni accès à la réserve. [Protocole](PROTOCOL.md) · [Code](fixture.cjs) · [Métriques](metrics.json).
