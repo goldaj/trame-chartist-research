@@ -1,0 +1,7 @@
+# GRAM · Les 42 minutes Bitfinex indécidées deviennent certifiables
+
+Sur les **mêmes 154 minutes admissibles**, les inégalités de volume et la monotonie du rapport signé résolvent **42/42** cas anciennement trop gros pour l'énumération : 20 passages et 22 absences. **79 passages uniques, 75 absences** au total. Les **112** réponses précédentes sont reproduites à l'identique. Cela certifie le signe et la milliseconde de marché pour cette *règle*, pas un ordre individuel ou une horloge de réception. Aucun gain de prédiction n'est mesuré.
+
+Dans un groupe homogène, le ratio signé est monotone. Si la zone opposée est déjà impossible au niveau exact du plancher, un passage ne peut apparaître que du côté du groupe, et sa présence dépend de la somme finale. Si le ratio final reste au-delà du seuil opposé, tous les préfixes admissibles y restent. Les cas que ces bornes ne couvrent pas reposent toujours sur la programmation par sous-ensembles limitée au même nombre de lignes. Aucun allègement du critère de certitude.
+
+**2 048** états synthétiques d'entrée sans passage antérieur ; raccourci admissible dans **508**, toutes ses réponses exactes face à l’énumération. Les 768 tests précédents passent également. Mêmes empreintes de données, pas de nouveau téléchargement, deux sorties identiques. `python run.py dossier_cache ../20261213_gram_bitfinex_relative_tie_bounds/sources.json`. [Protocole](PROTOCOL.md) · [Code](run.py) · [Mesures](metrics.json).
