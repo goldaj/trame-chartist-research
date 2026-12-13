@@ -1,0 +1,7 @@
+# VALID · Deux bits suffisent à reproduire le double parseur
+
+Pour une phase donnée, la lecture qui retire les silences puis compresse les répétitions donne une suite de groupes alternés. L'autre lecture conserve plusieurs représentants d'un groupe quand un silence en sépare deux occurrences. Si les trois derniers groupes ont la phase recherchée, le second texte conserve le suffixe alterné **si et seulement si les deux groupes les plus récents ont chacun un seul représentant** : une répétition dans l’un des deux casse le suffixe, dans le troisième seul elle n'intervient pas. Il suffit donc de deux indicateurs de répétition séparée par silence, en plus de la phase et de la longueur d'historique nécessaire. Un silence final ne déclenche pas l'indicateur tant que le même signe ne revient pas.
+
+Sur **104 976 couples préfixe/orientation**, les deux indicateurs reproduisent exactement les 2 286 déclenchements instantanés et toutes les premières clôtures. Chacun seul rate **1 128** déclenchements. Par exemple pour la phase positive, `+ − 0 − +` exige l'avant-dernier indicateur et `+ − + 0 +` le dernier. Ce sont des cas structurels, pas des observations de marché indépendantes.
+
+Cela remplace le double parseur par un témoin exact plus compact ; multiplier les implémentations ne produit pas de nouveaux experts. Le [pilote H+1](../20261213_h1_silent_beat_pilot/REPORT.md) déjà négatif n’est ni modifié ni relancé. [Protocole](PROTOCOL.md) · [Code](fixture.cjs) · [Agrégats](metrics.json).
