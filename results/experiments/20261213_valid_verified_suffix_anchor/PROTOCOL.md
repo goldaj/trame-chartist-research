@@ -1,0 +1,5 @@
+# VALID · Combien de signes à attester après une inversion possible ?
+
+Suite indépendante et structurelle du contre-exemple GRAM à l'ancre sous une inversion. Hypothèse : une courte fin dont les signes sont tous attestés par une source indépendante peut restaurer la synchronisation, même si les signes antérieurs dans le mot comportent au plus une inversion. Ce test ne dit pas qu'une telle attestation existe sur le marché.
+
+Même automate à 18 états. Pour chacune des longueurs de suffixe attesté k=1..5, énumérer les mots depuis longueur k+1 jusqu'à 12 (donc exiger un préfixe non attesté non vide). Pour chaque mot, calculer les états possibles pour tous les départs et toute inversion unique strictement avant le suffixe, ainsi que zéro inversion. Retenir la plus petite longueur totale où tous mènent au même état à préfixe vide. Publier le nombre de plus courts mots et un témoin exhaustif ; k=0 contrôle impossible (dernière transition), mot sans inversion contrôle positif. Rejouer deux fois, en JS monofil avec garde 60 s et verrou VALID. Aucune statistique marché, aucune imputation, aucune requalification du passé.
