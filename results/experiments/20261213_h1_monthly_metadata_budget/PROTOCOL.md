@@ -1,0 +1,3 @@
+# H1 · Coût de couverture des archives brutes et agrégées
+
+Tester janvier 2019 et novembre 2021, déjà rapprochés sur une date chacun. Relever les tailles HTTP des quatre archives publiques Binance (2 périodes × trades/aggTrades) par HEAD ou catalogue d’objets seulement, jamais téléchargement ZIP ni requête de trading. Comparer aux 192 MiB de l’ancien lot (repère historique, non autorisation de dépasser) et au nombre d’heures calendaires maximales. Distinguer taille, nombre de requêtes et qualification scientifique. Aucun prix, pas d’extension si réponse inconnue ; un seul contrôle ciblé en cas de HEAD sans taille.
