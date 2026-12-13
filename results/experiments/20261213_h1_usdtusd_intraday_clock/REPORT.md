@@ -1,0 +1,7 @@
+# H+1 · Parité directe disponible à l’heure, pas de rapprochement convaincant
+
+La [source Bitfinex](https://docs.bitfinex.com/reference/rest-public-candles) a rendu les **744 bougies USDT/USD** attendues en mars 2020. Pour les **31 jours**, la première ouverture, la dernière clôture et la somme des volumes correspondent à l'archive quotidienne. La parité varie d'au moins cinq points de base dans **107/743 transitions (14,40 %)**. La grille de clôture est vérifiée ; l'heure de réception historique ne l'est pas.
+
+Sur **739 transitions BTC appariées**, Binance brut diffère du signe Bitstamp sur **38 heures**. Conversion synchrone : **37** désaccords, cinq levés et quatre ajoutés. Parité d'une heure avant : **39**, cinq levés et six ajoutés. Les contrôles de couverture de Binance excluent une ligne horaire tronquée ; le calcul ne rebouche rien. Réduction brute d'une heure sur un mois, aucun rapprochement convaincant. L'effet négatif du [test quotidien](../20261213_d1_quote_direct_splice/REPORT.md) ne se reporte pas automatiquement à l'heure.
+
+Une requête publique bornée HTTP 200, deux analyses locales identiques (le premier appel local à l'empreinte a été corrigé sans refaire la requête). Aucun taux en temps réel utilisé, étiquette CUT non lue, pas de fit ni de réserve ni de prix par date dans les sorties. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Métriques](metrics.json).
