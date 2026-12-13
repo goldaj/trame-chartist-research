@@ -1,0 +1,6 @@
+# Bitfinex : deux passages certains, mais de signe impossible à déterminer
+Sur **36 minutes** de trois journées, à ±0,1 BTC le certificat donne **32 passages au signe certain, 2 absences certaines, 2 passages de signe ambigu** (un en 2017, un en 2019). Dans ces deux cas, un passage a lieu pour tout ordre admissible, mais achats d'abord et ventes d'abord peuvent conduire à des signes opposés. L'ordre des lignes de l'API en choisit un ; le solde de bloc en choisit un autre dans l'un des deux cas, mais l’accord dans l’autre cas ne vaut pas preuve. À ±1 BTC, **27 passages et 9 absences certains**, sans ambiguïté. Aucun budget de recherche par paquet n'a été saturé.
+
+Les **54 millisecondes mixtes** du [sondage](../20261213_world_bitfinex_signed_trade_rail/REPORT.md) ne génèrent donc que deux minutes ambiguës à la barrière fine, et aucune à la grosse dans ce lot. Ne pas traiter chaque égalité comme un token inutilisable, ni masquer l'ambiguïté là où elle change le premier signe. Pour un backtest, suivre la couverture et garder explicitement `-1|+1` comme état inconnu ; ni horaire de réception ni ordre interne au timestamp ne sont attestés. Pas de score.
+
+[Protocole](PROTOCOL.md) · [Code](run.py) · [Métriques](metrics.json). Deux exécutions identiques à partir des réponses figées ; aucune réserve.
