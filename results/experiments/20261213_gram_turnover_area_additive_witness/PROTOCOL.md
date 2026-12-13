@@ -1,0 +1,3 @@
+# GRAM — séparer l’aire de temps de l’aire de volume
+
+Avant calcul. Six incréments de rendement d'alphabet −1,0,+1 et une allocation synthétique de volume de somme six, également quantifiée. Vérifier exactement la forme bilinéaire de l’aire prix-volume et la décomposition entre aire à volume égal et reste porté par volume centré. Énumérer tous les mots de rendement et les 15 répartitions de volume obtenues avec deux zéros, deux unités, deux deux (toutes les permutations distinctes, leur nombre à contrôler). Mesurer des exemples ou l'aire change alors que le terme horaire ne peut pas bouger, y compris signe de l'aire inversé. Aucun BTC, aucun modèle ajusté ou donnée réservée.
