@@ -1,0 +1,5 @@
+# GRAM — Franchir une sortie de marché sans fabriquer un rendement
+
+Le [cas COT](../20261213_world_cot_btc_membership_clock/REPORT.md) sépare marché retiré et publication retardée. Étendre [COMPOSITION](../20261213_gram_composition_flip/REPORT.md) par un pont : entre deux éditions consécutives, comparer d'abord la moyenne des entités communes à poids fixes. Séparer le contraste entre ce mouvement et la variation des moyennes d'univers. Si l'intersection est vide, pas de pont ; sinon conserver une tranche de couverture. Une fermeture officiellement retirée construit la nouvelle composition ; une valeur momentanément absente sur un marché toujours attendu ne change pas l’univers et n’autorise pas un token complet. Aucune rétroprolongation.
+
+Énumérer 3 marchés, niveaux −1 / 0 / +1, tous les masques non vides et poids uniformes au sein de chaque univers. Vérifier la décomposition exacte et isoler faux signes produits par mise à zéro ou changement de composition quand le panel commun ne bouge pas. Modèle de marché ultérieur : définir horloges et poids avant la collecte. Pas de score BTC.
