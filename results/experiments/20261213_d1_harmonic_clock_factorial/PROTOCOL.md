@@ -1,0 +1,5 @@
+# J+1 · Facteur horloge à l’entraînement contre à la lecture
+
+Transférer le plan factoriel HARMONIC de [H+1](../20261213_h1_harmonic_clock_factorial/REPORT.md) aux deux horloges de D1-887, en reproduisant sans modification la recette quotidienne existante. Les deux diagonales doivent reproduire les sorties originales gelées à 1e−14. Cohorte de 1 826 clôtures UTC, TRAIN 2013–16 avec embargo 20 jours ; mêmes labels, priors et probabilité TWIN. À la lecture, seules des bougies horaires entièrement closes sont utilisées ; garder le décalage d’origine de D1-887 et le précontrôle UTC.
+
+P = physique (neutres comptés), A = active (neutres sautés). Comparer P→P, P→A, A→P, A→A. Figer centrage, normalisation et coefficients sur la seule horloge TRAIN. Séparer différences de champs MONITOR et différences de décision. En plus de la cohorte entière, rapporter les contrastes bootstrap par mois déjà prévus : 2 000, graine 20261213, différence équilibrée. Pas de sélection de fenêtre ni d’horloge, réserve fermée, sorties privées non publiées.
