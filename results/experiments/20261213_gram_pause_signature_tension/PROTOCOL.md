@@ -1,0 +1,5 @@
+# GRAM — À quel mouvement est attachée une pause ?
+
+Au lieu d’ajouter chaque zéro au token comme un signe, distinguer la somme des pauses après un mouvement + et après un mouvement −. Ignorer les pauses avant le premier mouvement ; ne certifier la durée d'une pause qu’au prochain mouvement déjà clos. La longueur d'une pause encore ouverte est un état distinct, jamais utilisée dans le contraste principal. Témoin : inverser uniquement l'ordre des pauses intérieures sur le préfixe clos, sans changer l'ordre des signes, le nombre de signes ni les durées des pauses. Ce témoin est recalculable à l’origine du pronostic, mais ne doit pas servir à redéfinir la fin du dernier token.
+
+Fixture exhaustive : signes de 6 mouvements équilibrés, 6 pauses de taille binaire assignées après eux, dernier groupe traité comme ouvert ; de 0 à 6 zéros au total. Comparer la signature par signe avec celle du témoin, vérifier l’absence de faux écart si toutes les pauses sont égales, et l’antimétrie sous inversion de signes. Aucun marché ni ajustement. Cette définition précède le comptage.
