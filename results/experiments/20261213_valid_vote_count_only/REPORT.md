@@ -1,0 +1,7 @@
+# VALID · Aucun seuil, même non monotone, ne sauve le décompte seul
+
+Sur les **8 760 mêmes heures cibles de 2021**, le delta de retournement du vote CUT vaut respectivement **−7,219 / −0,134 / −0,095 / −0,166 point** dans les strates zéro, un, deux et trois correcteurs opposés à CUT. Le poids de chaque observation est celui de la précision équilibrée sur la cohorte entière. Les deltas des strates disjointes s'additionnent, et les trois quorums comme l'inversion totale sont reproduits à la précision machine.
+
+Sur les 16 règles, la meilleure laisse CUT intact (**53,807 %**). La moins mauvaise qui intervient, « seulement deux votes », donne **53,712 %**. Ce classement n'est pas une règle sélectionnée à rejouer : c'est un test de capacité rétrospectif. Puisque chaque strate a un delta strictement négatif, tirer au hasard une décision à probabilité constante dans cette strate ne peut rien sauver en espérance sur ce lot. Choisir d'après l'identité des bras, leur marge ou une information indépendante reste une autre hypothèse ; l'[union de votes figée](../20261213_valid_multiscale_frozen_vote_union/REPORT.md) borne encore ce qu’une sélection entre ces seules sorties peut ajouter.
+
+Vérifié sans prix, cibles par cas ni ajustement. Entrée [agrégée et épinglée](https://github.com/goldaj/trame-chartist-research/blob/4418a17843af515a9c611b68251bff966538ddc4/results/experiments/20261213_h1_multiscale_vote_quorum/metrics.json). [Protocole](PROTOCOL.md) · [Code](enumerate.cjs) · [Résultats](metrics.json).
