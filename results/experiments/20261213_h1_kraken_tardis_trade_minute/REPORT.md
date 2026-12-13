@@ -1,0 +1,7 @@
+# H+1 · Neuf exécutions indépendamment horodatées sur le même dérivé
+
+[Protocole avant appel](https://github.com/goldaj/trame-chartist-research/commit/7b549affc238298b7f443a28b6008dd8cf45cac3) · [Code](check.py). La [route minute gratuite de Tardis](https://docs.tardis.dev/api/http-api-reference) renvoie HTTP 200 pour le canal trade du dérivé Kraken PI_XBTUSD, le 1er juillet 2021 à 23:55 UTC. Elle est distincte de la livraison CSV journalière qui n’avait pas abouti.
+
+**Résultat : neuf exécutions et neuf identifiants distincts** sur les messages reçus pendant la minute. Pour les neuf, la réception du collecteur diffère de l’horodatage du marché : **6,660 à 21,808 ms** de décalage. Aucun de ces neuf événements n’est horodaté dans la première seconde. C’est compatible avec les deux sondes d’exécution vides à la seconde, y compris [celle de 23:55](../20261213_h1_kraken_native_execution_cross/REPORT.md), sans garantir la complétude d’une archive ni prouver l’absence de transaction.
+
+**Ce qui devient possible :** interroger la route Kraken sur cette minute entière pour tenter un rapprochement des exécutions du **même dérivé**, puis vérifier si les deux sources partagent l’instant et le lot d’exécutions. Ne pas prendre la réception à Londres du collecteur pour l’instant où TRAME aurait pu utiliser la donnée : elle atteste seulement l’horloge de ce collecteur. Une minute ne qualifie ni un historique continu, ni des accès aux jours payants, ni un volume prédictif. Aucun prix, identifiant ou événement brut publié. Pas de compte, frais, fit ou réserve.
