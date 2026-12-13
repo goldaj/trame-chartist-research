@@ -1,0 +1,11 @@
+# WORLD — S&P 500 COT : une ligne consolidée n’est pas un actif supplémentaire
+
+Contrôle dans le [TFF CFTC futures seuls, positions du 15 juin 2021](https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2021/futures/financial_lf061521.htm), même édition que les blocs BTC et indice dollar. Le contrat standard 138741 vaut 250 USD par point d’indice, l’E-mini 13874A en vaut 50, le Micro E-mini 13874U en vaut 5. Le consolidé 13874+ est libellé en unités standard.
+
+- Open interest : `42 987 + 3 117 658/5 = 666 518,6`, arrondi **666 519**, exactement la ligne consolidée. Ajouter micro donnerait 671 058,48 sur cette date.
+- Net fonds à effet de levier : `(23 873−4 681) + (246 619−481 488)/5 = −27 781,8`, arrondi **−27 782**, exactement le net consolidé. Ajouter micro donnerait −27 972,8. Au total standard/E-mini/micro, le micro ne pèse que **0,677 %** du nombre d’unités standard équivalentes.
+- Le [22 juin](https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2021/futures/financial_lf062221.htm), écart de **7 063,2 unités standard** entre consolidé (519 840) et E-mini seul (2 563 884/5) ; ne pas supposer que la ligne standard est toujours repérable ni lui attribuer isolément ce résidu sans qualification.
+
+**Inférence bornée :** le 15 juin, deux agrégats indépendants en unités concordent avec standard + E-mini, sans micro. Ne pas généraliser cette composition à toutes les éditions sans la vérifier. Dans le token monde, utiliser de préférence soit le consolidé et un bloc micro distinct après preuve de non-recouvrement, soit les contrats disjoints pondérés ; jamais une somme de consolidé et E-mini. Le [COT Legacy or de la même date](https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2021/futures/deacmxsf061521.htm) a des catégories différentes du TFF ; ne pas appeler « fonds à levier » les « non-commerciaux ». Les blocs synchronisés ne font pas trois chocs macro indépendants ; voir [garde de publication](../20261213_world_cot_juneteenth_quarantine/REPORT.md).
+
+Aucun fit, prix d’indice, cible ou réserve lu. Diagnostic d’appariement vérifié par les opérations arithmétiques ci-dessus.
