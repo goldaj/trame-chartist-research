@@ -1,0 +1,5 @@
+# VALID · Pas de séparation à dix pas quand on contrôle la géométrie
+
+Les **23 790 retours courts** ont été reproduits. À dix pas exactement, **577 692 premiers retours** donnent **187 004 identités**, **287 712 cycles de trois** et **102 976 doubles transpositions**. À comptes signés et battement pair/impair identiques, **20 des 117 groupes** contiennent plusieurs types. Mais après contrôle des aires projetées, de l'axe aux bords et du nombre de changements d'axe, il reste **0 des 27 675 groupes** avec plusieurs types. Ajouter l'histogramme ordonné des transitions donne également zéro collision sur **40 332 groupes**.
+
+Le renversement du mot préserve le type sur tous les retours testés. Pour la collision au premier niveau, neuf rotations admissibles des deux exemples gardent leur type ; neuf autres ferment plus tôt et ne sont pas comparées. Le groupe de témoins complet ne contient aucune collision au lot testé, ce n'est pas une preuve d'identité sur des mots arbitrairement longs. Pas de port BTC basé sur une prétendue indépendance, pas de fit et pas de réserve lue. [Protocole](PROTOCOL.md) · [Code](replay.mjs) · [Mesures](metrics.json).
