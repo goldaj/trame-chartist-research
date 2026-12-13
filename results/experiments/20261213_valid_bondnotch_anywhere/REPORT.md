@@ -1,0 +1,7 @@
+# VALID — aucune alternance de taux n'est garantie, même en changeant d'emplacement
+
+[Protocole préalable](PROTOCOL.md) · [Code](run.py) · [Agrégats](metrics.json) · [BONDNOTCH](../20261209_s3r_d1_bondnotch/REPORT.md)
+
+Rejeu à empreintes égales : **1 481 changements**, **289 alternances nominales**, **0 robustes à emplacement fixé**. Nouveau test plus permissif : demander qu'il reste au moins une alternance quelque part, même si sa position change avec les erreurs d'arrondi. **0/289** satisfont ce critère : pour chacun, une perturbation admissible supprime toutes les alternances simultanément.
+
+Le diagnostic prend les deux erreurs d’ancrage communes, pas un ancrage différent pour chaque maturité. Pour des ancres fixées, les signes non forcés peuvent tous être neutralisés indépendamment dans la boîte d'erreurs. Chercher une configuration sans alternance parmi les signes forcés revient à explorer le découpage affine de la boîte d'ancrages. Vérification des perturbations candidates et des fixtures à deux tolérances, résultat identique. Ce calcul ne dit pas que les 289 alternances sont effectivement des artefacts ; il dit que les chiffres arrondis ne suffisent à en certifier aucune. Pas de backtest ni preuve de publication contemporaine. Deux replays exacts, réserve fermée.
