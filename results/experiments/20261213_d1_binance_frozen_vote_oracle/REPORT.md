@@ -1,0 +1,9 @@
+# J+1 · Trois votes primaires ne couvrent pas assez d’erreurs
+
+Sur **351 jours communs 2021**, TWIN atteint **56,477 %**. Les trois votes primaires (ETHBTC absorption, PAXG variation, divergence ETHBTC/PAXG) corrigent ensemble au plus **11 erreurs distinctes**, contre 15 en les additionnant, et peuvent défaire 13 décisions justes. Même l'oracle qui sait quand garder TWIN atteint seulement **59,605 %**. Avec le comptage naïf, on aurait cru possible **60,716 %**. Décision : pas de nouveau sélecteur entre ces seuls trois votes sur ce lot.
+
+Offrir les 10 bras solo (y compris les témoins prix) agrandit le réservoir à 82 réparations distinctes, mais expose 101 décisions justes ; plafond **79,825 %**. Les 15 votes offrent 90 réparations distinctes, et exposent 120 décisions justes ; plafond **82,061 %**. Ces plafonds utilisent la réponse future pour choisir et ne constituent pas une preuve de prévisibilité. Les sommes disjointes non bornées du JSON peuvent dépasser 100 : elles ne représentent aucune probabilité. La fenêtre et la plateforme communes ne sont pas une réplication temporelle indépendante.
+
+Précontrôle UTC sur trois dates ; deux replays de même empreinte `eab25ffa3c483d136b53003559c5012baaca1a102dde90b50dacbfd305317474` ; compteurs par classe exacts sur chacune des populations originales (ETHBTC 358, PAXG et fusion 351), avant intersection. Aucun ajustement, cible réservée, signal publié par cas ou nouvelle grammaire.
+
+[Protocole](PROTOCOL.md) · [Code](replay.py) · [Métriques](metrics.json) · Coefficients gelés : [ETHBTC](../20261213_d1_ethbtc_aggressor_disagreement/metrics.json), [PAXG](../20261213_d1_paxg_signed_flow_change/metrics.json), [fusion](../20261213_d1_eth_paxg_signed_divergence/metrics.json). Le lecteur du replay attend les deux répertoires d'archives originaux (24 ETHBTC et 16 PAXG), la référence TWIN, puis les trois JSON de coefficients dans cet ordre.
