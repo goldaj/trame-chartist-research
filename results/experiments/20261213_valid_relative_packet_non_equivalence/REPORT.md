@@ -1,0 +1,7 @@
+# VALID · Quatre premiers passages relatifs disparaissent après compression
+
+Sur le **même jour Kraken** (1er juillet 2021), **1 345 minutes admissibles**, **768** passages en lecture ligne par ligne et **764** après compression des paquets homogènes. Quatre passages uniquement en lecture individuelle (0,52 % de ses passages), aucun uniquement après compression. Sur les 764 communs, zéro changement de signe et zéro d'instant de réception. L'ordre des transactions de même timestamp reste celui du fichier, pas une horloge sous-jacente vérifiée.
+
+La raison est constructive : un petit achat peut suffire à déclencher **le plancher de volume brut** tout en laissant le flux cumulé assez négatif ; un deuxième achat au même instant peut effacer ce signal avant la fin du paquet. Ce cas synthétique passe, sans exiger deux événements. Les deux relectures sont identiques. La [preuve d'équivalence de la barrière absolue](../20261213_valid_kraken_packet_equivalence/REPORT.md) ne permet donc pas de remplacer aveuglément les paquets pour une barrière relative avec plancher. Conserver les lignes pour l'essai relatif, ou préenregistrer une version qui garde le premier préfixe du paquet où le plancher est atteint et son cumul final ; l'équivalence de cette variante n'a pas été testée ici.
+
+Aucun prix ni label employé dans le calcul et aucun test de direction. Cette règle isolée n'est pas la grammaire de confirmation à deux paquets. Reproduction : `python run.py archive_kraken_07.gz`. [Protocole](PROTOCOL.md) · [Code](run.py) · [Mesures](metrics.json).
