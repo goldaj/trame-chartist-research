@@ -1,0 +1,3 @@
+# GRAM — budget d'un choix conditionnel entre deux couplages opposés
+
+Avant calcul. Prolonger la fixture à mêmes moments dont P(hausse)=20 % ou 80 %. Deux régimes latents également fréquents. Dans une fraction c de journées, le lecteur dispose d'un indice de régime exact avec probabilité p, indépendamment de la classe une fois le régime connu ; ailleurs repli pile/face équitable. Le token donne le signe majoritaire du régime indiqué. Énumérer exactement les cas en nombres entiers pour c et p de 0 à 100 % par pas de 5, contrôler une formule fermée séparément par classe, déterminer le budget minimum de p pour atteindre 60 %. Contrôle du lecteur inversé et sensibilité diagnostique du cas où un indice n'est présent qu'en régime positif. Fixtures sans BTC ni réserve.
