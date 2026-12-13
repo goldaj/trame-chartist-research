@@ -1,0 +1,7 @@
+# H+1 · Quand les acheteurs ETHBTC et le prix se contredisent
+
+Sur **8 708 heures appariées**, **53,715 % contre 53,750 % CUT** : −0,035 point, IC par semaines [−0,115 ; +0,045]. Le motif apparaît à **1 286** origines, mais ne change que **13 décisions**, dont **5 réparations et 8 dommages**. Le témoin même masque et même signe, sans la valeur de volume, fait **53,716 %** ; différence du candidat −0,001 point [−0,115 ; +0,104]. Il s’agit du même signe par construction, donc le contraste teste l'information incrémentale de l'amplitude, pas un second signal indépendant.
+
+Flux retardé au même masque **53,739 %**, flux sans garde **53,649 %**, prix seul **53,301 %**. L'ordre des témoins ne valide pas une supériorité du flux. Candidat **52,603 %** au premier semestre puis **54,805 %** au second, sans gain agrégé établi. Pas de nouveau seuil ni de promotion.
+
+Les volumes sont les achats initiés par preneurs en **ETH**, et non un proxy de mèche de BTC. Les six clôtures sont jointes avec garde d'une heure simulée ; l'horloge de réception n’est pas observée. Le précontrôle a détecté **sept** lignes dont le champ fermeture est partiel, deux avec volume nul ; exclusion [documentée avant fit](SOURCE_CHECK.md), jamais réparées ni interpolées. TRAIN 8 692 heures 2020, MONITOR 8 708 heures 2021, empreintes et deux sorties identiques. Réserve fermée. `OPENBLAS_NUM_THREADS=1 python run.py dossier_archives_ETHBTC archive_cut.npz` (NumPy). [Protocole](PROTOCOL.md) · [Code](run.py) · [Mesures](metrics.json).
