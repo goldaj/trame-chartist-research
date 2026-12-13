@@ -1,0 +1,6 @@
+# Kraken spot : 69 changements de minute, un seul mot H+1 modifié sur 23
+Journée du **1er juillet 2021**, 29 006 exécutions. Entre horloge de marché et de réception chez le collecteur, **4/1 440 minutes** changent de token à ±0,1 BTC (deux inversions, deux passages supprimés) et **6/1 440** à ±1 BTC (deux inversions, deux suppressions, deux ajouts). Parmi les 23 fenêtres fixes de douze minutes, **0** change à ±0,1 BTC et **1** change à ±1 BTC. Les **13 542 blocs de réception** ne mélangent pas les côtés. Cela ne garantit pas la même propriété un autre jour.
+
+Aucune transaction incluse par l’horloge de marché dans ces fenêtres ne se révèle reçue après leur cutoff. Dans l’unique mot différent, le contraste provient donc du classement dans les minutes, pas d'une transaction après le cutoff. Ceci sépare un problème de représentation (à quelle minute écrire le token) et un problème de fuite (quand peut-on le lire). Résultat conditionnel à la garde testée, pas de score ni d'attestation de latence universelle.
+
+[Protocole](PROTOCOL.md) · [Code](run.py) · [Métriques](metrics.json) · [Archive qualifiée](../20261213_h1_kraken_firstday_archive_coverage/REPORT.md). Deux relectures identiques de la réponse complète, aucune nouvelle collecte ou ouverture de la réserve.
