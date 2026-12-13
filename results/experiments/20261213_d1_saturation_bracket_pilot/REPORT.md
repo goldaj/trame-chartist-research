@@ -1,0 +1,5 @@
+# J+1 · Seulement quatre jetons de parenthésage dans chaque période
+
+Sur **365 cibles 2021**, TWIN donne **55,698 %**. Le modèle à comptes, bords et excès signés terminaux donne **52,554 %** ; l’ajout de signe et âge du premier désaccord **52,273 %** ; lecture inversée **52,807 %**. Le candidat chronologique ne répare qu'un vote du témoin terminal, en ajoute deux et reste sous TWIN. IC mensuel de l’écart à TWIN **[−8,866 ; +2,485] points**.
+
+**Quatre** oppositions chronologiques en TRAIN parmi 364 origines admissibles, et quatre en MONITOR ; une et quatre pour la lecture inversée. Les coefficients spécifiques ont donc très peu de données, et les 86 votes différents de TWIN ne sont pas 86 déclenchements du jeton. L’échantillon ne permet ni conclusion générale sur le parenthésage ni recherche raisonnable de meilleurs seuils sur ce lot. Les trois fixtures UTC et les deux tests d'excès réussissent ; les seules sorties sont agrégées. Réserve fermée, aucun déploiement. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
