@@ -1,0 +1,7 @@
+# VALID · Le vote des têtes ne sait pas quand faire confiance à DAILY
+
+Le [plafond J+1](../20261213_d1_native_head_complementarity/REPORT.md) montrait beaucoup d'erreurs réparables après coup. Ici, sur **731 jours 2020–21**, la règle entraînée avant 2020 et fondée sur le désaccord et le nombre de voix obtient **54,39 %**, contre **56,32 %** pour TWIN, **55,82 %** pour le même contexte pris la veille et **51,14 %** pour DAILY seul. Elle répare **17 erreurs** et en ajoute **30**. L'écart de −1,93 point contre TWIN a un IC95 % mensuel de **[−4,12 ; +0,12]** ; pas de gain établi. Elle fait moins bien que TWIN les deux années (−0,58 et −3,32 points). Le filtre fondé sur la direction seule descend à **53,25 %**.
+
+La règle TRAIN retient les désaccords où exactement trois des six têtes soutiennent DAILY, dans les deux sens. Ces deux cellules ne contiennent que 19 et 24 exemples TRAIN. Gain apparent dans ces cellules avant 2020, sans transfert confirmé. Ne pas élargir le nombre de tranches sur ces mêmes dates pour tenter de rattraper le résultat.
+
+Deux replays identiques et empreinte d'entrée vérifiée. Par prudence, la dernière cible 2019 dont la clôture coïncide avec la première origine MONITOR n'est pas utilisée : **1 094 cibles TRAIN**, aucune action prix. Aucun accès à la réserve ni modèle promu. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Métriques](metrics.json).
