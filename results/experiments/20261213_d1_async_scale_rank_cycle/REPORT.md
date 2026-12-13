@@ -1,0 +1,5 @@
+# J+1 · Les cycles de rang coïncident à la date exacte sur 18 jours
+
+Sur **335 jours** appariés en 2021, les rangs des amplitudes relatives à 1h/6h/24h ne peuvent pas former de cycle lorsqu’ils sont observés ensemble. En simulant une publication décalée des trois comparaisons, on déclenche **168** et **153** cycles selon le calendrier. **74 jours** ferment dans les deux lectures, mais seulement **18** au même pas. Au premier jour suivant disponible, le cycle se maintient dans environ la moitié des cas (65/122 et 54/110).
+
+TWIN sur les **365 cibles** entières fait **55,698 %**. Si les deux calendriers doivent au moins s’accorder sur la présence, 28 erreurs accessibles conduisent au plafond idéal **63,319 %**. Mais si l’événement doit aussi tomber au même pas, les 7 erreurs restantes ne portent ce plafond qu’à **57,610 %**. Les fréquences dépendent du le calendrier artificiel, pas sur un ordre de réception attesté ; l’intersection des présences n’est pas un score ni une sélection de bonnes inversions. Précontrôle UTC sur trois fixtures. Aucun fit, prix exporté ou accès réserve. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Métriques](metrics.json).
