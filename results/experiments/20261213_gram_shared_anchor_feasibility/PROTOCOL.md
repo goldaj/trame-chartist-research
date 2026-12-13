@@ -1,0 +1,3 @@
+# GRAM — la faisabilité conjointe des signes à ancrages incertains
+
+Extension synthétique de BONDNOTCH. Aux trois maturités relatives 1/4, 1/2, 3/4, une déformation observée est corrigée par deux erreurs d'ancrage partagées et trois erreurs intérieures indépendantes dans [−1,+1]. Sur les 343 triplets de résidus −3/2 à +3/2 par pas de 1/2, comparer possibilité marginale des trois signes +−+ à faisabilité conjointe. Maximiser la marge minimale avec les erreurs intérieures les plus favorables puis utiliser des sommets exacts du polytope en coordonnées rationnelles ; marge strictement >0 exigée. Tester symétrie pour −+− et distinguer existence et robustesse au pire cas. Aucun cours, estimation ou réserve.
