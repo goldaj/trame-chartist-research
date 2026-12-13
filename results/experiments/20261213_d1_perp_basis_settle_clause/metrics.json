@@ -1,0 +1,106 @@
+{
+  "by_arm_train_eval_fit": {
+    "cross": [
+      35,
+      70,
+      true
+    ],
+    "delayed": [
+      34,
+      69,
+      true
+    ],
+    "duration": [
+      35,
+      70,
+      true
+    ],
+    "index_only": [
+      153,
+      172,
+      true
+    ]
+  },
+  "metrics": {
+    "n": 175,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.042553191489361764,
+          0.03459339029833206
+        ],
+        "delta": -0.004834073686961093,
+        "lower_corrected": -0.047648244676111604
+      },
+      "cross-delayed": {
+        "ci95": [
+          -0.06920000954927429,
+          0.08369648807997954
+        ],
+        "delta": 0.012411810817873015,
+        "lower_corrected": -0.08444416887125215
+      },
+      "cross-duration": {
+        "ci95": [
+          -0.04101449275362312,
+          0.03958709771664864
+        ],
+        "delta": 0.000979879801410899,
+        "lower_corrected": -0.049893817204301
+      },
+      "cross-index_only": {
+        "ci95": [
+          -0.0852772719345104,
+          0.07164063159181011
+        ],
+        "delta": -0.010648027175333197,
+        "lower_corrected": -0.09583940424154119
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5595766919257904,
+        "brier": 0.2515460192667712,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5547426182388293,
+        "brier": 0.25022013157546247,
+        "changed_vs_reference": 33
+      },
+      "delayed": {
+        "ba": 0.5423308074209563,
+        "brier": 0.2522138878897884,
+        "changed_vs_reference": 19
+      },
+      "duration": {
+        "ba": 0.5537627384374184,
+        "brier": 0.2516895074554543,
+        "changed_vs_reference": 3
+      },
+      "index_only": {
+        "ba": 0.5653906454141625,
+        "brier": 0.25063031491809906,
+        "changed_vs_reference": 33
+      }
+    }
+  },
+  "repairs_harms": {
+    "cross": [
+      16,
+      17
+    ],
+    "delayed": [
+      8,
+      11
+    ],
+    "duration": [
+      1,
+      2
+    ],
+    "index_only": [
+      17,
+      16
+    ]
+  }
+}
