@@ -1,0 +1,5 @@
+# GRAM · Comparer deux courbures sans compter deux fois le point 10 ans
+
+Suite du [certificat de point commun](../20261213_gram_curvature_shared_rounding/REPORT.md). Contrastes C₁=5Δ10−4Δ5−Δ30 et C₂=13Δ10−10Δ7−3Δ20. Comparer les résidus normalisés via C₁/5 − C₂/13, pas les contrastes non normalisés. Chaque variation a une erreur conditionnelle ±1 pb, avec le même Δ10 pour les deux expressions. Le témoin naïf additionne les rayons de deux intervalles séparés (±4 pb pour la différence). Le témoin analytique annule le point commun et utilise la somme exacte des coefficients restants. Vérifier par 32 sommets du cube des corrections (linéaire, donc les extrema y sont atteints). 
+
+Énumérer 7^5 observations entières de −3 à +3 pb. Comparer le nombre de signes strictement certifiés, notamment ceux perdus par le témoin naïf ; donner un exemple de séparation et préciser que le nouveau contraste n'encode plus le niveau ni la variation du 10 ans. Vérifier qu'un mouvement affine par maturité s'annule aussi. Pas d'horodatage de marché ou lecture de réserve, pas de fit, zéro score BTC ; 60s maximum.
