@@ -1,0 +1,99 @@
+{
+  "training": 1441,
+  "diff_train": 16,
+  "diff_MON": 0,
+  "scores": {
+    "TWIN": {
+      "ba": 54.52056249238236,
+      "brier": 0.247735827253692,
+      "n": 0,
+      "n_identical_fields": 0,
+      "repairs": 0,
+      "harms": 0
+    },
+    "PP": {
+      "ba": 53.32533255135645,
+      "brier": 0.24771555406500756,
+      "n": 141,
+      "n_identical_fields": 141,
+      "repairs": 59,
+      "harms": 82
+    },
+    "PA": {
+      "ba": 53.32533255135645,
+      "brier": 0.24771555406500756,
+      "n": 141,
+      "n_identical_fields": 141,
+      "repairs": 59,
+      "harms": 82
+    },
+    "AP": {
+      "ba": 53.299809694823864,
+      "brier": 0.24772311813829978,
+      "n": 130,
+      "n_identical_fields": 130,
+      "repairs": 53,
+      "harms": 77
+    },
+    "AA": {
+      "ba": 53.299809694823864,
+      "brier": 0.24772311813829978,
+      "n": 130,
+      "n_identical_fields": 130,
+      "repairs": 53,
+      "harms": 77
+    }
+  },
+  "contrasts": {
+    "PA-PP": {
+      "n": 0,
+      "n_identical_fields": 0,
+      "repairs": 0,
+      "harms": 0,
+      "ci_pp": [
+        0,
+        0
+      ]
+    },
+    "AA-AP": {
+      "n": 0,
+      "n_identical_fields": 0,
+      "repairs": 0,
+      "harms": 0,
+      "ci_pp": [
+        0,
+        0
+      ]
+    },
+    "AP-PP": {
+      "n": 17,
+      "n_identical_fields": 17,
+      "repairs": 8,
+      "harms": 9,
+      "ci_pp": [
+        -0.4205577648828981,
+        0.35496178556632835
+      ]
+    },
+    "AA-PA": {
+      "n": 17,
+      "n_identical_fields": 17,
+      "repairs": 8,
+      "harms": 9,
+      "ci_pp": [
+        -0.4205577648828981,
+        0.35496178556632835
+      ]
+    },
+    "AA-PP": {
+      "n": 17,
+      "n_identical_fields": 17,
+      "repairs": 8,
+      "harms": 9,
+      "ci_pp": [
+        -0.4205577648828981,
+        0.35496178556632835
+      ]
+    }
+  }
+}
