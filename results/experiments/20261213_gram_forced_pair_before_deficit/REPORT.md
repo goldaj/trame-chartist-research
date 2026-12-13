@@ -1,0 +1,7 @@
+# GRAM · Une paire peut être forcée sans voisin unique
+
+Sur **6 561 séquences synthétiques**, un certificat d'appariement force une paire dans **2 745** cas, exactement les mêmes séquences que le témoin « voisin unique ». Il change néanmoins **144 premières sorties** (moment ou contenu) ; **560** séquences livrent au moins une paire supplémentaire forcée sans voisin unique. Donc cette règle différencie le **contenu et la date**, pas le nombre de fenêtres actives dans ce lot. Le retrait d'arête et l'énumération de tous les appariements donnent les mêmes certificats sur **5 976 préfixes distincts visités**.
+
+**Fixture concrète.** A émet aux temps 1 et 2, B aux temps 0, 2 et 3 ; tous les délais valent 1. Au temps 3, B₀ expiré ne peut aller qu’avec A₁. B₂ expiré doit alors aller avec A₂, alors qu'il a deux voisins (A₁ et A₂) et que A₂ aussi (B₂ et B₃). La paire A₂–B₂ manque au témoin simple. Le futur ne peut pas ajouter de voisin à une extrémité expirée. Tant que le préfixe reste réalisable, tout appariement ultérieur se restreint à un appariement admissible pour les expirés antérieurs ; il ne peut pas révoquer une paire publiée. Une faute de couverture ferme le segment et n'autorise pas de déduire d'autres paires.
+
+Pas de performance BTC ni de canon ajouté au registre. Pour tester proprement le contenu, conserver les mêmes fenêtres actives et comparer seulement les paires et l'heure de publication ; un masque de faisabilité identique n'est pas la même sortie. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
