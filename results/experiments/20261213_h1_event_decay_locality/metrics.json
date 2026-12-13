@@ -1,0 +1,74 @@
+{
+  "n": 8760,
+  "baseline": 0.5380713320941349,
+  "train_eligible": 8757,
+  "monitor_eligible": 8757,
+  "token_train": [
+    7667,
+    8211
+  ],
+  "token_monitor": [
+    8058,
+    8331
+  ],
+  "arms": {
+    "common": {
+      "ba": 0.5340881832181228,
+      "repair": 378,
+      "harm": 409,
+      "repair_vs_common": 0,
+      "harm_vs_common": 0,
+      "ci95": [
+        -0.009146112022313026,
+        0.0016947217639473
+      ]
+    },
+    "real_age": {
+      "ba": 0.5355804400876528,
+      "repair": 390,
+      "harm": 408,
+      "repair_vs_common": 50,
+      "harm_vs_common": 37,
+      "ci95": [
+        -0.00719708531897608,
+        0.0026212918523135006
+      ]
+    },
+    "constant_age": {
+      "ba": 0.5361465566469258,
+      "repair": 389,
+      "harm": 402,
+      "repair_vs_common": 48,
+      "harm_vs_common": 30,
+      "ci95": [
+        -0.007413730356950527,
+        0.003898476030833818
+      ]
+    }
+  },
+  "sections": {
+    "presence": {
+      "n": 289,
+      "repairs": 1,
+      "harms": 3,
+      "delta_BA": -0.00022517451024544024
+    },
+    "bearing_age": {
+      "n": 1035,
+      "repairs": 5,
+      "harms": 4,
+      "delta_BA": 0.0001253083897603416
+    },
+    "same": {
+      "n": 7436,
+      "repairs": 11,
+      "harms": 15,
+      "delta_BA": -0.00046625043878790714
+    }
+  },
+  "change_only": {
+    "BA": 0.5360466905264407,
+    "repairs_vs_cut": 390,
+    "harm_vs_cut": 404
+  }
+}
