@@ -1,0 +1,5 @@
+# VALID · À un instant de marge, pas besoin de revoir tout l’historique
+
+Une paire (i,j) ne peut en croiser une autre (k,l), avec i<k et j>l, que si k=i+1, j=i+1 et l=i. En effet, j≤i+1, l≥k−1 et j≥l+1 imposent toutes ces égalités. Une fois les deux emplacements réservés, aucune paire n’entre dans le bloc ou n’en sort en le croisant. Dans la grille des préfixes, un tel échange devient un pas double, en plus des pas ordinaires d’appariement et de saut. Un préfixe plus long de deux positions ou plus n’a rien à apparier après le bord à +1, d’où les trois cases de bande par instant.
+
+**540 672** couples de tailles de préfixe testés : 16 384 couples binaires exhaustifs et 4 096 couples ternaires pseudo-aléatoires, zéro inappariable. Les scores libre et ordonné sont identiques aux solveurs de référence. Balayage linéaire et état de calcul constant ; le validateur garde le journal des résultats pour vérifier chaque préfixe. À rayon deux, `(+,-,-)` face à `(-,-,+)` admet trois appariements libres contre deux à rayon un : ne pas extrapoler cette récurrence. Ni données BTC, ni fit, ni score. [Protocole](PROTOCOL.md) · [Code](fixture.cjs) · [Métriques](metrics.json).
