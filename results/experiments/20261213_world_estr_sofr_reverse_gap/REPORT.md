@@ -1,0 +1,10 @@
+# WORLD : le retard entre €STR et SOFR change aussi de sens
+
+Le [cas de Pâques](../20261213_world_estr_sofr_easter_gap/REPORT.md) mettait SOFR en avance. Contre-épreuve documentaire : vendredi **8 octobre 2021**, activité observée dans les deux marchés. La [table SOFR de la Fed de Saint-Louis](https://fred.stlouisfed.org/data/SOFR) a une observation le 8, aucune le 11, et reprend le 12 ; le [manuel SOFR 2021](https://www.newyorkfed.org/medialibrary/microsites/arrc/files/2021/users-guide-to-sofr2021-update.pdf#page=5) précise que la date affichée est celle des transactions de la séance précédente. En zone euro, le [guide TARGET2 applicable](https://www.ecb.europa.eu/paym/target/target2/profuse/nov_2020/shared/pdf/Information_Guide_for_TARGET2_users_v14.0.pdf#page=27) ne ferme pas le 11 octobre ; la [règle €STR](https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_short-term_rate/html/eurostr_overview.en.html) rattache donc la publication du lundi 11 à la séance du vendredi 8. Dates de publication et heures sont inférées des calendriers et règles, pas certifiées par réception d’une édition.
+
+| Observation commune du 8 octobre | Publication nominale déduite |
+|---|---|
+| €STR | Lun. 11, 06 h UTC (08 h Francfort) |
+| SOFR | Mar. 12, 12 h UTC (08 h New York) |
+
+Écart **30 h**, inverse de Pâques (SOFR 18 h avant). À 06 h UTC mardi, l’€STR le plus récent représente déjà, selon le calendrier, le 11 octobre, tandis que le SOFR du 8 n’est pas encore paru. À midi le 12, « dernières données disponibles » ne veut donc pas dire « même date observée ». Tester séparément l’as-of-asynchrone (avec deux âges) et les éditions de jours communs (avec date commune et maximum des deux publications). Un retard fixe 5/6 h ne convient pas. Aucune valeur utilisée pour un ajustement, réserve fermée.
