@@ -1,0 +1,3 @@
+# GRAM : la fermeture survit-elle à la fusion d'exécutions ?
+
+Fixture exhaustive sans marché. Trois exécutions consécutives du même côté, prix et milliseconde, tailles positives entières de somme neuf. Le paquet fermé retient somme, multiplicité et timestamp. Seuils de flux cumulé 1 à 9, inclusifs. Comparer les signatures « minute et signe seuls », « milliseconde et signe », « ordinal réel du franchissement et excès au seuil ». Compter par seuil toutes les possibilités sur les compositions ; ajouter comme témoin enrichi les deux préfixes quantitatifs (rejeu exact), et exemple de sides opposés non fusionnable. Vérifier bornes élémentaires par capacité restante et ancrage : aucun paquet ne doit être observable avant qu'il soit clos. Aucun ordre, marché ou fit.
