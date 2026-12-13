@@ -1,0 +1,7 @@
+# VALID · Trois signes attestés sont nécessaires et suffisants pour cette ancre
+
+Un ou deux signes attestés à la fin ne suffisent **pour aucun mot**, pas seulement jusqu'à douze signes. Partant de tous les 18 états et zéro inversion, l'expansion des deux signes possibles atteint exactement **268 paires** d'ensembles d'états. Le contrôle direct confirme les **536 transitions** et qu'aucune ne sort de la fermeture. Chaque préfixe incertain, aussi long soit-il, appartient donc à l'une de ces paires.
+
+Aucune des **534** fins possibles à un signe ni des **1 068** fins à deux signes ne laisse un état unique ; au mieux il en reste deux. Trois suffisent pour un mot convenable : les **23** couples paire/suffixe acceptés incluent `+---+---` suivi des trois signes attestés `--+`. Vérification indépendante sur chacun des 18 états de départ, avec et sans inversion, deux replays identiques. Les 23 ne sont pas un nombre de mots (différents préfixes peuvent atteindre la même paire).
+
+Portée : un signe au plus peut être inversé avant la partie attestée, aucune insertion ni omission. Le résultat ne signifie pas que n'importe quelle fin de trois signes suffit, ni qu'une archive de marché fournit cette attestation en temps réel. Pas de score de prévision, pas de réserve. [Protocole](PROTOCOL.md) · [Code](replay.cjs) · [Métriques](metrics.json).
