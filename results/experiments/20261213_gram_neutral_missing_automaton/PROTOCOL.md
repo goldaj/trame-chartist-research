@@ -1,0 +1,3 @@
+# GRAM · Le neutre observé n’est pas une lettre manquante
+
+Univers complet de mots à cinq lettres dans {−,neutre,+,manquant}. Une clause ferme au premier signe non nul opposé au dernier signe non nul, puis repart à partir de ce signe ; le neutre légal ne change pas le signe en mémoire. Un manquant admet les trois valeurs et propage les ensembles d’états. Comparer à l’imputation neutre et à une énumération indépendante des lettres manquantes. Mesurer nombre de mots à fermeture certaine, nombre de faux verdicts certains de l’imputation neutre, état terminal et stabilité de préfixe. Témoin à même horizon en nombre de cases (pas d’horloge déplacée). Aucune donnée de marché ni réserve.
