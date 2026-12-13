@@ -1,0 +1,2 @@
+# WORLD — Deux gilts indexés proches de dix ans, deux mécanismes
+Prendre le snapshot contemporain DMO au 1/10/2021, gilts 2030/2031, vérifier les millésimes des bases RPI et retrouver les deux ratios à cinq décimales d’après RPI janvier/juillet 2021. Comparer les règles 8 et 3 mois et la signification du ratio. Distinguer une correspondance arithmétique dans cette photographie d'une reconstruction des coupons ou de la disponibilité de tous les prix. Pas de comparaison des rendements sans alignement et pas de fit.
