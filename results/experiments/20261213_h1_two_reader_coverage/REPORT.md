@@ -1,0 +1,7 @@
+# H1 — Deux lecteurs : aucune fenêtre où la règle de disponibilité change le token réel
+
+Lecture des **43 800 origines** de CUT sans ouvrir les étiquettes. Les **525 600** blocs de cinq minutes disposent tous des champs exigés par les deux lecteurs dans le corpus épinglé. La somme des corps minute et la variation entre clôtures de cinq minutes ont des signes strictement opposés dans **118 624 blocs (22,57 %)**. Elles décrivent deux quantités de la même source, pas deux validations indépendantes. Cette opposition ne dit rien de la direction à H+1. La complétude d’un fichier n’atteste pas une heure de réception du flux.
+
+La clôture conditionnelle n’ajoute donc **aucun bloc et aucune origine** dans ce lot réel. **Pas d’ajustement pour la disponibilité.** Dans le contrôle artificiel, enlever une minute intérieure dans 32 856 blocs (2 738 origines) bloque le lecteur de corps mais pas les clôtures : un vrai zéro reçu permet de garder **379 produits (1,15 %)** sur 258 origines, exactement égaux à la version complète, contre zéro produit avec attente des deux. Ce résultat porte uniquement sur la reconstruction dans une panne injectée ; les 32 477 autres produits restent indéterminés.
+
+[Protocole préalable](PROTOCOL.md) · [Code](check.py). Deux exécutions identiques, pin et horloge vérifiés. L’ablation de l’ordre des produits certifiés reste une autre question. Même seuil CUT, aucune prévision, réserve fermée.
