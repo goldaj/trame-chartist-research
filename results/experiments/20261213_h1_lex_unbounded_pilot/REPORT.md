@@ -1,0 +1,5 @@
+# H+1 · Le facteur lexical bat son horloge, pas le témoin sans certificat
+
+Sur les **8 760 heures cibles de 2021**, CUT donne **53,807 %**. Le modèle commun à comptes et bords donne **53,558 %**. L’ajout de l’horloge du certificat donne **53,311 %** ; l’ajout du premier facteur remonte à **53,522 %**. Le facteur répare 71 décisions du bras horloge et en dégrade 53, mais face au témoin simple en répare 182 et en abîme 186. Aucun avantage contre le meilleur témoin, ni contre CUT (IC descriptif du delta [−0,943 ; +0,387] point).
+
+Parmi **8 724 origines admissibles**, **6 272** certifient, dont **4 340** par la première lettre seule. Les 2 452 origines ouvertes ne sont pas déclarées closes à huit. Les 36 autres restent à CUT. Le correcteur conjoint peut modifier des décisions ailleurs que sur clôture, donc les bascules ne mesurent pas la couverture des certificats. Deux rejeux identiques, SHA d’entrées vérifiés, TRAIN 2020, réserve fermée. Ne pas promouvoir le candidat grâce à son seul avantage contre le bras horloge affaibli. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
