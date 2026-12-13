@@ -1,0 +1,7 @@
+# H+1 · Le relais n'existe presque que si l’on crée une bande neutre
+
+Sur **37 953 origines communes**, la règle du relais ne ferme **jamais** avec le signe exact. Avec trois symboles, si le leader et le sens commun sont tous deux non nuls, l'une des deux voix doit être neutre : la neutralité exacte se voit donc rarement. En définissant à l'avance une bande neutre de **±5 pb**, on observe **1 321 clôtures synchrones (3,48 %)**, mais **3 759 (9,90 %)** quand Binance est retardé d'une heure. Seulement **447 fenêtres** ferment dans les deux lectures. Le retournement commun donne **1 443** clôtures, dont **142** aussi synchrones. En 2021, le relais synchrone ne couvre que **86/8 700** origines.
+
+Le seuil crée un vocabulaire utilisable, pas une preuve de coordination entre places. Le retard produit davantage de frontières, sans montrer qu'elles sont plus utiles. Évaluer toute future prévision contre un témoin de même durée et de même couverture, sans régler la bande sur les résultats de ce lot. Différence de place et conversion des cotations USD/USDT restent confondues.
+
+Clôtures entières, cinq variations terminées au plus tard une heure avant l’origine ; ce tampon n'atteste pas l’heure de réception de chaque bougie. 53 archives Binance vérifiées, deux replays identiques et aucun comblement du registre CUT. Aucune étiquette lue, aucun fit et aucune réserve. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Métriques](metrics.json).
