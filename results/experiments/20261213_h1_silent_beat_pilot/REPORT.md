@@ -1,0 +1,5 @@
+# H+1 · Le parseur de pulsations silencieuses n’améliore pas CUT
+
+Sur les **8 760 heures cibles de 2021**, CUT donne **53,807 %**. Le modèle sans jeton, avec comptes et bords, atteint **53,390 %** ; ajout du jeton chronologique **53,206 %** ; témoin avec lecture inverse **53,250 %**. Avec le jeton chronologique le modèle corrige 290 erreurs du repère mais en introduit 341 ; delta contre CUT −0,601 point, IC mensuel descriptif [−1,257 ; −0,045] point.
+
+Le parseur ferme sur 397 des 8 758 origines admissibles en MONITOR, contre 403 en lecture inverse. Le correcteur conjoint peut aussi modifier des décisions sans token par réestimation des variables communes : **ne pas attribuer les 631 changements à la seule fermeture**. Les deux heures non admissibles restent au vote CUT, sans retrait du dénominateur. TRAIN 2020, 8 752 origines admissibles, deux replays CPU identiques, SHA des entrées contrôlés. Uniquement un pilote sur un lot exploratoire, réserve fermée ; pas de promotion ni ajout canonique. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json). Commande : `python replay.py <dossier M1 épinglé> <archive CUT>`.
