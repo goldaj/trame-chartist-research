@@ -1,0 +1,5 @@
+# H+1 · Le parenthésage saturé ne bat pas ses excès finaux
+
+Sur **8 760 cibles 2021**, CUT donne **53,807 %**. Le témoin à histogramme, bords et excès signés terminaux donne **53,422 %**. Le signe et l’âge du premier désaccord de parenthésage l’abaissent à **53,274 %**, comme la lecture inversée (**53,274 %** à l’arrondi, écart direct−inverse de −0,000318 point). Le candidat répare 53 décisions du témoin terminal, mais en dégrade 66. Face à CUT : 280 réparations et 324 dégâts, IC du delta [−0,940 ; −0,133] point.
+
+Le token apparaît 241 fois contre 221 en lecture inverse. Les changements associés au modèle conjoint (604 votes contre CUT) n’ont pas tous lieu aux frontières, puisque les coefficients communs sont réestimés en TRAIN. Ni l’orientation ni l’âge du premier désaccord ne justifient un nouveau cycle de réglages sur ce lot. Six bougies de dix minutes fermées, deux fixtures de l’excès passées, TRAIN 8 758 origines 2020, SHA contrôlés, réserve fermée. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
