@@ -1,0 +1,7 @@
+# J+1 · Les signes des deux facteurs ne disent pas toujours le signe des frais par bloc
+
+Les **frais par bloc** combinent exactement les **frais par transaction** et le **nombre de transactions par bloc**. Sur les **1 826 origines**, les deux facteurs évoluent dans le même sens **1 131 fois (61,94 %)** : le signe du produit est alors déterminé. Ils s’opposent **695 fois (38,06 %)**. En ne gardant que leurs signes, on perd le déplacement qui domine. Vérification sur le lot : la variation absolue la plus forte en log donne toujours le signe du produit dans les cas opposés.
+
+Copier le signe des frais par transaction produit **138 erreurs** de reconstruction, dont **113** hors de la bande neutre à 1 %. Copier le signe des transactions par bloc produit **557 erreurs**, dont **529** hors bande. L'ambiguïté ne se limite donc pas aux variations minuscules. Une grammaire qui conserve déjà les amplitudes des deux facteurs n'a pas besoin d'un troisième champ indépendant ; une grammaire qui ne conserve que leurs signes doit encoder lequel domine pour restituer le produit.
+
+Même agrégat pré-2022, mêmes fenêtres closes et convention de délai de trois jours que dans [le contrôle précédent](../20261213_d1_fee_denominator_alias/REPORT.md). L'heure historique de publication reste non établie. Deux relectures CPU identiques, aucun label BTC, marché en direct, score prédictif, ordre ou réserve. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Métriques](metrics.json).
