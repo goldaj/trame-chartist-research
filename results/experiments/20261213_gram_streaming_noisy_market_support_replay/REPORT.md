@@ -1,0 +1,7 @@
+# GRAM · Chercher tous les suffixes rend la règle applicable sur plus d’heures
+
+En supposant les trois derniers signes attestés, le détecteur trouve une **occasion de resynchroniser**, et non une prévision, dans **4 682/8 784 heures (53,30 %) en 2020** et **5 259/8 760 (60,03 %) en 2021**. Le témoin à deux mots courts couvre **4,13 % et 4,79 %** sur les mêmes archives. En exigeant trois minutes contiguës, la couverture large reste **48,60 % et 58,04 %**, contre **3,52 % et 4,55 %** pour les mots courts. Le détecteur garde au plus **11 paires** d'états à la fois.
+
+L'essentiel du gain est tardif. Seulement **144 et 191 heures** (moins de 3 % du lot de chaque année) ont une occasion dans les quinze premières minutes, et la première arrive à la **37ᵉ puis 36ᵉ minute médiane**. Sur les **783 heures** couvertes par les mots courts sur deux ans, le balayage complet trouve une ancre antérieure dans **269**.
+
+Il reste à attester les trois signes et l'heure de réception. Une bougie du même marché reconstruite par deux méthodes n'est pas forcément deux attestations indépendantes. Le « 60,03 % » est une **couverture horaire conditionnelle**, pas une précision sur la direction du BTC. Aucun label, nouveau fit, accès réserve ou export de signes minute. Deux replays identiques et reproduction des deux témoins historiques. [Protocole](PROTOCOL.md) · [Extraction](extract.py) · [Code](replay.cjs) · [Métriques](metrics.json).
