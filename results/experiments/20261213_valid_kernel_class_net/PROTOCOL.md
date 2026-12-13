@@ -1,0 +1,3 @@
+# VALID · Décomposer la perte des noyaux par classe
+
+Rejouer les agrégats publics D1-612, sans nouvel ajustement. Hypothèse : une baisse globale lorsque la taille augmente peut dissimuler un gain sur une classe. Pour chacune des tailles, retrouver le solde de décisions correctes par classe par énumération des entiers compatibles avec le total réparations moins dégradations et le delta de BA. Utiliser les dénominateurs du benchmark commun 843/983 ; si plusieurs solutions, publier l'ensemble. Contrôler que la somme et le score recomposé concordent et que les soldes sont compatibles avec les décomptes de bascules. Montrer les résultats de la permutation et des marges comme contrôle. Pas de prédictions individuelles, pas de fit, pas de réserve.
