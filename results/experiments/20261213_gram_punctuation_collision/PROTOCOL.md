@@ -1,0 +1,7 @@
+# GRAM — Collision de ponctuation, protocole gelé
+
+Objectif technique : une ponctuation par excursion peut-elle conserver une information de chemin quand tout le contenu statique et les nombres de segments sont identiques ? Énumérer les 924 mots de 12 signes à six + et six −. Grammaire A : sommer depuis la dernière coupure, couper immédiatement à ±2 puis remettre le cumul à zéro. Grammaire B : même règle à ±3. À chaque heure observer uniquement le préfixe. Ni seuil, ni mot sélectionné sur des résultats BTC. Aucun fit.
+
+Contrôle statique : même durée 12, mêmes comptes, même retour net nul. Contrôle fort : apparier les mots sur les deux nombres de coupures et les deux cumuls résiduels. Comparer les signatures (temps et signes des coupures de chaque parseur) dans chaque classe, et compter la fraction de mots qui partagent leur classe avec une autre signature. Rapport séparé des classes sans aucune coupure. Contrôle de non-anticipation : chaque trace de préfixe doit être exactement la restriction temporelle de la trace du mot complet. Contrôle de symétrie : inversion des signes préserve les frontières, inverse les causes et les résidus. Tester le changement de signe des sorties, pas seulement la présence de coupures.
+
+Un résultat positif établit une capacité de représentation, pas une prédiction ni un gain sur BTC. Avant tout fit : choisir une cible t+1 fixe, tester un témoin à durée et nombre de coupures identiques, garder hors sélection la réserve 2022–26.
