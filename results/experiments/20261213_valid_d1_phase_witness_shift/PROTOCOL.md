@@ -1,0 +1,3 @@
+# VALID : le premier échange laisse-t-il les distributions comparables ?
+
+Rejouer les *descripteurs* de PHASE_MATCHED_RUNS, sans réajuster, sans lire les labels pour ce diagnostic. Cohorte ajustable identique (t, bougies épinglées, embargo et repli). Les deux positions moyennes normalisées sont dans [0,1] ; quantifier le déplacement moyen et la distance de variation totale sur grilles de dix intervalles égaux, marges et distribution jointe. Stratifier selon le signe du fragment ouvert, facteur apparié. Vérifier la définition par cas et publier seulement les agrégats. Comparer à l’identité de distribution d'un vrai réarrangement des mêmes lignes ; aucune permutation de lignes incluant du futur proposée comme modèle. Réserve fermée.
