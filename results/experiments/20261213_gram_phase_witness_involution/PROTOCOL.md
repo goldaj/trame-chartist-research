@@ -1,0 +1,3 @@
+# GRAM : le premier échange admissible est-il une permutation du corpus ?
+
+Sur les 729 mots et les fibres appariées définis par PHASE_DURATION_FIBER, comparer (a) le premier échange de positions, même signe et même occupation initiale, (b) trier les mots dans chaque fibre puis associer les rangs par paires successives (dernier isolé inchangé si taille impaire). Vérifier que b inverse b, préserve les fréquences dans l'univers uniforme et tous les invariants de fibre. Comparer nombres d'images, de mots fixes et d’images avec plusieurs antécédents. Cette vérification ne prouve pas l’équilibre en marché où les mots n’ont pas des fréquences uniformes. Pas de données ou de fit.
