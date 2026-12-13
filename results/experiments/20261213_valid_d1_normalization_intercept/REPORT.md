@@ -1,0 +1,7 @@
+# VALID · La pente et l'origine du correcteur se compensent
+
+Les deux têtes long TRAIN testées sur **365 jours 2021** reproduisent **52,48 %** avec la normalisation 2017–20 et **55,70 %** avec celle de 2020 seul (TWIN **55,70 %**). La reconstruction en unités brutes reproduit toutes leurs décisions. L'offset implicite diffère de **+2,214 log-cotes** quand on passe aux moments de 2020.
+
+En gardant la pente de la première tête mais en remplaçant son offset seul, on prédit systématiquement la hausse : **50,00 %** de précision équilibrée. En gardant son offset mais en remplaçant la pente, on prédit systématiquement l'autre classe : **50,00 %** également. Ce sont deux saturations **opposées**. Dans cette expérience, la reprise des 3,22 points ne se laisse donc pas attribuer à un seul changement de biais ni à la pente seule. Greffer une partie du correcteur sur l'autre n'est pas conserver une règle d'origine.
+
+L'écart apparié mensuel du couple complet est descriptif sur le même lot déjà exploré ; ce contrôle n'est pas une nouvelle validation. Une comparaison future entre tailles d'historique devrait stabiliser explicitement ce que « zéro correction » signifie en unités d'entrée plutôt que traiter un intercept nul après recentrage comme la même contrainte. Précontrôle UTC, deux replays CPU identiques, aucune donnée réservée ni sortie par cas. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Métriques](metrics.json).
