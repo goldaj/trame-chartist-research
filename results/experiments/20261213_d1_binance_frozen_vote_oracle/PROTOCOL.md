@@ -1,0 +1,7 @@
+# J+1 · Oracle des votes ETHBTC/PAXG déjà gelés
+
+Question : après comparaison ETHBTC/PAXG, la redondance des corrections suffit-elle à exclure 60 %, même avec un oracle ? Aucun nouveau fit, réglage, découpage ou recrutement de votes.
+
+1. Rejouer les trois ensembles existants : ETHBTC (5 bras, garde 36 h), PAXG (5, garde 48 h), fusion (5, garde 48 h commune). Coefficients des métriques publiées ; pour la fusion, reconstruire l'écart-type des covariables TRAIN selon le script gelé sans réestimer les poids. Vérifier les quatre compteurs réparation/dégradation, par classe, de chaque bras sur sa population originale avant toute mesure commune.
+2. Précontrôle UTC, fermeture t−24 h pour l'origine, dernière bougie admissible close au moins une heure avant l’origine ; données entérinées par les empreintes des trois rapports. Cible/référence TWIN inchangées. Évaluer uniquement les 351 journées communes 2021 ; aucun accès 2022–26.
+3. En groupes imbriqués prédéfinis : trois bras primaires ; tous les bras solo (y compris les contrôles prix) ; quinze bras. Calculer union exacte des erreurs TWIN réparables par classe, plafond de précision équilibrée (TWIN toujours offert), borne additive naïve et écarts. Donner aussi le nombre de journées déjà justes pour lesquelles un vote peut dégrader. Le plafond n’est pas un score prédictif, les témoins ne deviennent pas des candidats, et aucune nouvelle sélection n’est autorisée. Deux replays identiques et sortie exclusivement agrégée.
