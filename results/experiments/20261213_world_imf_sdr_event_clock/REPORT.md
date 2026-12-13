@@ -1,0 +1,12 @@
+# WORLD — les DTS du FMI ne sont ni un second choc ni de la M2
+
+[Protocole préalable](PROTOCOL.md)
+
+| État | Date publiée dans la source | Ce qu’on peut coder sans anticipation |
+|---|---|---|
+| Proposition | [12 juillet 2021](https://www.imf.org/en/Publications/Policy-Papers/Issues/2021/07/12/Proposal-For-a-General-Allocation-of-Special-Drawing-Rights-461907) | Projet d'environ 650 Md USD ; la soumission interne est datée du 9 juillet, mais le vote est encore attendu. |
+| Adoption | [2 août](https://www.imf.org/en/news/articles/2021/07/30/pr21235-imf-governors-approve-a-historic-us-650-billion-sdr-allocation-of-special-drawing-rights) | Le passage est annoncé avec une entrée en vigueur au **23 août**. La route contient `07/30`, soit **trois jours trop tôt** si elle sert à dater le texte. |
+| Prise d'effet | [23 août](https://www.imf.org/en/news/articles/2021/08/23/pr21248-imf-managing-director-announces-the-us-650-billion-sdr-allocation-comes-into-effect) | Crédit des actifs de réserve, prévu **21 jours** d'avance. Ne pas répéter le montant comme surprise indépendante à cette nouvelle date. |
+| Opérations | [Rapport publié le 28 octobre](https://www.imf.org/en/publications/policy-papers/issues/2021/10/26/annual-update-on-sdr-trading-operations-498096) | Le [PDF](https://www.imf.org/-/media/files/publications/pp/2021/english/ppea2021068.pdf#page=2) est daté du 4 octobre (24 jours avant la publication affichée) et l'URL de la fiche du 26. Les échanges de DTS contre des devises sont des opérations distinctes, pas les allocations initiales. |
+
+Aucun communiqué ci-dessus n'établit une heure de réception. Convention prudente seulement : à Washington ces quatre dates sont en UTC−4 ; minuit local le lendemain correspond à 04 h UTC, plus une heure de garde à 05 h UTC et première heure strictement suivante à 06 h UTC. Un test intrajournalier d'annonce ne peut pas se satisfaire de cette convention. Pour une grammaire macro, représenter le passage attendu au crédit de réserve comme calendrier et l'usage des DTS comme flux séparé, uniquement avec éditions originales. Le montant en dollars est une conversion et **n’est pas une injection directe dans M2**. Une seule allocation générale dans cette étude : aucun échantillon de prévision, aucun score, réserve fermée.
