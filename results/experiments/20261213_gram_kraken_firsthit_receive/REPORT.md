@@ -1,0 +1,6 @@
+# Kraken spot : passage inchangé, observable environ 127 ms plus tard
+Sur **195 exécutions** dans **103 messages** (maximum 12 exécutions à un instant de réception), aucune inversion de l’ordre de marché ni changement de minute. Sur dix minutes, les trois bras recoupent les mêmes **6 premiers passages à ±0,1 BTC** et **3 à ±1 BTC**, de même signe. Aux deux seuils, le solde de paquet seul donne les mêmes minutes et signes sur cette tranche. Le flux pourrait différer dans d'autres périodes ; la fixture montre comment un solde nul peut masquer un passage à l'intérieur d'un paquet.
+
+Le passage à ±0,1 BTC devient observable pour le collecteur **125,75 à 194,25 ms** plus tard (médiane **126,88 ms**), et à ±1 BTC **126,39 à 139,08 ms** plus tard. Ce n'est pas une latence de stratégie. Côtés transmis par le flux non rapprochés nativement ; aucun backtest. Tenir compte de la réception pour les coupes, ne pas qualifier d’avance la rentabilité d’une prévision plus rapide : le même événement peut être daté et reçu à deux instants distincts.
+
+[Protocole](PROTOCOL.md) · [Code](run.py) · [Métriques](metrics.json) · [Contrôle d’arrondi des 20 paires](../20261213_valid_kraken_spot_rounding/REPORT.md). Deux relectures identiques de la réponse épinglée, aucune réserve.
