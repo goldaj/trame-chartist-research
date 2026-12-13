@@ -1,0 +1,7 @@
+# GRAM · Le rythme compte, la seconde mémoire ne confirme rien à la première coupe
+
+Sur **16 384** mots et horloges synthétiques, le candidat ferme **2 516** fois contre **4 960** avec intervalles fixes et **12 064** sans décroissance. Renverser l’ordre des intervalles conserve étonnamment le nombre total de fermetures, mais modifie existence, direction ou rang d’événement dans **2 380** cas ; **24** fermetures communes changent de direction. Avec les impulsions et le temps total identiques, **858 classes sur 5 120** distinguent deux verdicts. Le rythme n’est donc pas assimilable à la durée totale dans cette fixture.
+
+En revanche la **mémoire rapide seule** donne précisément tous les premiers tokens du candidat : **zéro différence sur les 16 384 mots**. Deux franchissements rapides sans accord de la lente existent à des instants internes, mais seulement après une première fermeture déjà scellée. La seconde mémoire ne fournit donc pas une confirmation distincte à l’émission sur ce lot. Ce n'est pas une identité annoncée pour toute longueur ou toute barrière. 81 920 contrôles de préfixes ne déplacent pas de token.
+
+La prochaine vérification utile serait de tester une horloge d’événements dont on a vérifié la disponibilité par rapport à l’horodatage de réception et de garder une seule mémoire comme témoin prioritaire (pas de durée reconstituée sans preuve). Aucun marché, fit ni score. [Protocole](PROTOCOL.md) · [Code](fixture.cjs) · [Mesures](metrics.json).
