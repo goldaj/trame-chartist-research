@@ -1,0 +1,3 @@
+# H1 : réplication des fausses unicités en novembre 2021
+
+Rejouer exactement [le comparateur de janvier](../20261213_h1_agg_timestamp_uniqueness/PROTOCOL.md) sur la seule date du [pont brut/agrégé de novembre](../20261213_h1_agg_bridge_november/REPORT.md), sans téléchargement et avec le digest agrégé officiel déjà vérifié. Rangs internes non reconstruits : masquer les millisecondes non uniques par compte de lignes ou par multiplicité source ; seuil 0<Δ<20 ms, côté identique, quantité de la deuxième impression, garde 1 s. Rapporter différences et masses agrégées, comparer aux ratios de janvier sans traiter les jours comme échantillons indépendants du marché. Aucune nouvelle cible ni score, réserve fermée.
