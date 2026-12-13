@@ -1,0 +1,3 @@
+# Acquisition du 8 novembre : 15,86 % validés au transport
+
+Quatre réponses HTTP 206 de 1 Mio acceptées après le premier morceau : zones contiguës `1048576–2097151`, `2097152–3145727`, `3145728–4194303` et `4194304–5242879`, total annoncé 33 065 575. Cumul transmis **5 242 880 / 33 065 575 octets**. Reprendre à 5 242 880 avec le même script strict `batch.sh` (maximum quatre segments). La qualification scientifique et le SHA-256 complet attendent l'archive entière. Aucun changement de date, de source ou de métrique depuis le [protocole](./PROTOCOL.md).
