@@ -1,0 +1,107 @@
+{
+  "closure_counts_train_eval_fit": {
+    "cross": [
+      217,
+      315,
+      true
+    ],
+    "duration": [
+      217,
+      315,
+      true
+    ],
+    "rotation": [
+      219,
+      296,
+      true
+    ],
+    "short": [
+      106,
+      315,
+      true
+    ]
+  },
+  "metrics": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.008843717207419152,
+          0.004032768735496831
+        ],
+        "delta": -0.0024569520520255628,
+        "lower_corrected": -0.009946028818140891
+      },
+      "cross-duration": {
+        "ci95": [
+          -0.0063288084541311546,
+          0.006074851595526088
+        ],
+        "delta": -0.00016894562243785494,
+        "lower_corrected": -0.007217628208283101
+      },
+      "cross-rotation": {
+        "ci95": [
+          -0.013565237911589137,
+          0.005588524968460275
+        ],
+        "delta": -0.004153648803080556,
+        "lower_corrected": -0.014600116756159392
+      },
+      "cross-short": {
+        "ci95": [
+          -0.004193133979397021,
+          0.007954486903893492
+        ],
+        "delta": 0.001608603676498177,
+        "lower_corrected": -0.00510982626996936
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5427486728717981,
+        "brier": 0.24748435694886214,
+        "changed_vs_reference": 44
+      },
+      "duration": {
+        "ba": 0.5429176184942359,
+        "brier": 0.24772671769074303,
+        "changed_vs_reference": 8
+      },
+      "rotation": {
+        "ba": 0.5469023216748786,
+        "brier": 0.24760582249836818,
+        "changed_vs_reference": 38
+      },
+      "short": {
+        "ba": 0.5411400691952999,
+        "brier": 0.24744175262893747,
+        "changed_vs_reference": 72
+      }
+    }
+  },
+  "repairs_harms": {
+    "cross": [
+      20,
+      24
+    ],
+    "duration": [
+      2,
+      6
+    ],
+    "rotation": [
+      21,
+      17
+    ],
+    "short": [
+      33,
+      39
+    ]
+  },
+  "source_sha256": "9aea4b2e9717020142424f99cedca5fdda284c00a9ea2f44b1455338d53cf5f8"
+}
