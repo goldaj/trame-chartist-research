@@ -1,0 +1,57 @@
+{
+  "changed_content_at_close": 315,
+  "decisions_true_vs_delayed": 47,
+  "metrics": {
+    "n": 1826,
+    "paired_month": {
+      "cross-base": {
+        "ci95": [
+          -0.008235023717543371,
+          0.004560689706145578
+        ],
+        "delta": -0.0018638322418239595,
+        "lower_corrected": -0.008641062479842103
+      },
+      "cross-delay": {
+        "ci95": [
+          -0.012387851284142016,
+          0.00033125669280140125
+        ],
+        "delta": -0.006101953856123554,
+        "lower_corrected": -0.013021669903147565
+      },
+      "cross-duration": {
+        "ci95": [
+          -0.005613925004294695,
+          0.006451021888750373
+        ],
+        "delta": 0.0004241741877637484,
+        "lower_corrected": -0.006171507919446497
+      }
+    },
+    "scores": {
+      "base": {
+        "ba": 0.5452056249238236,
+        "brier": 0.247735827253692,
+        "changed_vs_reference": 0
+      },
+      "cross": {
+        "ba": 0.5433417926819997,
+        "brier": 0.24749330713102924,
+        "changed_vs_reference": 41
+      },
+      "delay": {
+        "ba": 0.5494437465381232,
+        "brier": 0.24763696849426756,
+        "changed_vs_reference": 26
+      },
+      "duration": {
+        "ba": 0.5429176184942359,
+        "brier": 0.2477242328310781,
+        "changed_vs_reference": 8
+      }
+    }
+  },
+  "n_eval": 315,
+  "n_train": 216
+}
