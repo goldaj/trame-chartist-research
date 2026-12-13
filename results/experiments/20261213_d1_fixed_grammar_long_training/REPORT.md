@@ -1,0 +1,7 @@
+# J+1 · Plus d’historique n’aide pas cette grammaire fixe
+
+Sur les **mêmes 365 jours 2021**, le témoin TWIN obtient **55,70 %**. La tête sur la grammaire M1 reproduit **56,66 %** si elle est ajustée sur **363 jours de 2020**, passe à **55,76 %** en passant à **731 jours 2019–20**, puis **52,48 %** sur **1 461 jours 2017–20**. Face au témoin court, l'écart de la version la plus longue est **−4,18 points**, IC95 % mensuel **[−9,95 ; +0,98]**. Elle n'a fait que 19 réparations face à TWIN (toutes du même côté) en contrepartie de 32 erreurs nouvelles (de l'autre). Aucun gain établi.
+
+Cette comparaison n'isole pas le régime de marché de la pénalisation effective : le ridge reste fixé à 20, donc son poids par exemple décroît quand l'échantillon grandit. Elle ne réfute pas d'autres stratégies d'allongement, mais n'encourage pas à ajouter simplement d'anciennes bougies à cette tête. Rien n'est sélectionné sur le score 2021.
+
+Six archives M1 (2016 pour le contexte initial) attestées par Git SHA-1 du manifeste et SHA-256, précontrôle UTC et deux relectures identiques. Le premier contrôle a repéré les trois dates de début 2020 rendues calculables par les archives 2019, hors du support du témoin historique ; elles ont été retirées **du témoin court** pour le reproduire exactement. Pas d’accès à la réserve ni de sorties par cas. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Métriques](metrics.json).
