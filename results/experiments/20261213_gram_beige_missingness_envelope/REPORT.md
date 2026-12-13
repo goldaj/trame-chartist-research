@@ -1,0 +1,7 @@
+# GRAM · La majorité peut rester inconnue
+
+Sur les **455 histogrammes synthétiques** à 12 districts, 56 donnent une majorité positive certaine, 252 une absence certaine de majorité positive et **147 (32,3 %) sont indéterminés**. Imputer les valeurs inconnues à « stable » convertit abusivement les 147 en absences certaines. Ce ratio est celui d'un inventaire de configurations, pas d'un échantillon de communications réelles. Enrichir un token ne suffit pas : il faut préserver ce qu'un champ ne dit pas.
+
+La part positive exacte reste un intervalle [p/12, (p+u)/12], où p compte les hausses attestées et u les districts inconnus. Pour le [résumé de juillet 2018, p. 5](https://www.federalreserve.gov/monetarypolicy/files/BeigeBook_20180718.pdf#page=5), les prix en hausse dans les douze districts donnent [12/12,12/12] ; la hausse de l'emploi dans « la plupart » donne une majorité déclarée sans décompte observé. Si la convention stricte correspond à 7 ou plus, encoder cette contrainte comme [7/12,12/12] et marquer sa provenance (résumé national, pas douze observations individuelles). Un token régional ne doit jamais être complété à 12 depuis cette seule phrase.
+
+Complétions explicites pour six districts, programmation dynamique de l'ensemble des poids atteignables pour douze, deux évaluations identiques. [Protocole](PROTOCOL.md) · [Code](replay.cjs) · [Métriques](metrics.json). Aucun fit, score ou accès à la réserve.
