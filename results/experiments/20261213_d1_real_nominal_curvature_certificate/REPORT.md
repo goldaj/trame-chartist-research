@@ -1,0 +1,7 @@
+# J+1 · L’arrondi fragilise l’opposition de courbure réelle/nominale
+
+Sur **228 variations comparables** 2021 avant décembre, les courbes des taux réels et nominaux donnent **54 oppositions naïves** de courbure autour du 10 ans, mais seulement **2** dont le signe résiste au modèle conservateur d’arrondi. Sur ces deux dates, TWIN ne fait aucune erreur ; sur les 54 dates naïves il en fait 22. Le plafond de correction passe de **61,675 %** avant garde à **55,698 %** après garde, le niveau de TWIN sur les **365** dates 2021. L’opposition de signe du seul Δ10 ans apparaît **31** fois et touche **11** erreurs, plafond **58,679 %**.
+
+La courbure est la différence du Δ10 ans à la corde 5–30 ans, multipliée par cinq : `5Δ10 − 4Δ5 − Δ30`. Un mouvement affine s'annule. Avec chaque taux imprimé à ±0,5 pb de sa valeur avant arrondi, chaque variation peut être décalée de ±1 pb et la combinaison entière de ±10. Ce modèle est une **garde conditionnelle**, pas une preuve que les valeurs économiques non arrondies évoluent librement ni que les 52 oppositions incertaines sont fausses. La première origine autorisée est calculée après une disponibilité simulée à j+1 06 UTC ; pas d'attestation de réception, de version de publication ou de révision.
+
+Les deux sources et TWIN sont épinglés, décembre exclu, trois fixtures UTC vérifiées. Aucun ajustement ni accès à la réserve. Cette courbure ne fournit pas un nouveau mécanisme de correction robuste sur ce lot. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
