@@ -1,0 +1,3 @@
+# VALID · Où le test des triplets H1 modifie-t-il J+1 ?
+
+Rejouer les prévisions D1 de `20261213_d1_h1_error_run` sans changement de champs, seuils, données ni paramètres. Comparer triplets réels contre marges seules, compter bascules, réparations et dégradations séparément sur les jours avec triplet, les jours ajustés sans triplet et les jours de repli. Audit de support uniquement ; le partage de coefficients peut changer les décisions sans triplet. Comparer ensuite au témoin à correction locale qui prend les mêmes probabilités réelles uniquement avec triplet et marges ailleurs, sans ajustement additionnel. Bornes mensuelles appariées, même support et validation UTC. Aucun score de réserve.
