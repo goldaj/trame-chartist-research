@@ -1,0 +1,5 @@
+# VALID — Refit ou ordre des règlements ?
+
+Rejouer les deux pilotes à empreintes et cohortes identiques : [H+1](../20261213_h1_funding_spread_clock/REPORT.md), [J+1](../20261213_d1_funding_spread_clock/REPORT.md). Reproduire BA et Brier des bras profil/ordre/permutation. Sur la tête entraînée avec le vrai ordre, à TRAIN gelé et toutes les autres variables identiques, fixer le contraste standardisé à zéro. Décomposer (a) profil seul → tête avec contraste neutralisé, (b) tête neutralisée → vrai contraste. Comme second contrefactuel d'attribution, remplacer la valeur brute du contraste par celle de la permutation déjà préspécifiée, en gardant normalisation et coefficients du vrai contraste (tête fixe). Ce diagnostic ne crée aucun candidat à sélectionner, et permutation ne doit pas être interprétée comme source indépendante.
+
+Mesurer BA, Brier, corrections et dégradations par classe, changements réels et éventuellement doubles bascules. Additivité de BA/Brier pour la décomposition, conserver repli et horloge exacts, pas de nouveau fit hors reproduction des têtes originales, pas de nouveaux seuils. Deux relectures CPU, agrégats seulement, réserve fermée.
