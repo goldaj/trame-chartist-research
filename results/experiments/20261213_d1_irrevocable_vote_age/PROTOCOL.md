@@ -1,0 +1,5 @@
+# D1 : âge du verdict irréversible
+
+Hypothèse issue de GRAM : le moment où le verdict directionnel d'un bloc de six votes devient irréversible apporte plus que son issue. Six blocs successifs de quatre heures closes finissant une heure avant l’origine J+1, votes de signe strict du rendement du bloc. Le verdict 1 exige quatre votes positifs ; la fermeture est le premier préfixe garantissant au moins quatre oui ou au moins trois non. Même verdict terminal et origine pour tous les bras, pas d’usage de l’âge futur avant le certificat. Accès au passé seulement, historique pré-2022.
+
+Sur les 1 826 origines TWIN et ses mêmes t/y/prior : TWIN, ajout verdict, ajout verdict et âge conditionné à l’issue (âge et interaction), témoin avec âge des 7 jours précédents et même verdict actuel. Ajustement chronologique mensuel, embargo 20 jours, minimum 90 TRAIN, cohortes appariées, retomber sur TWIN si lacune. Bal. accuracy, Brier, corrections et dégradations, IC mensuel 2 000 tirages seed 20261207. Fixture exhaustive 64 mots, contrôle d’horloge et mutation des labels TEST. Aucun seuil choisi sur MONITOR, réserve fermée.
