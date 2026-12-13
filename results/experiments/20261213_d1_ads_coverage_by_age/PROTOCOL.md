@@ -1,0 +1,5 @@
+# J+1 · Combien d’erreurs TWIN peut toucher l’annexe ADS ?
+
+Contrôle de capacité, pas un prédicteur. Associer les 27 dates de mise à jour confirmées dans [l’annexe vérifiée](../20261213_world_ads_annex_reference/REPORT.md) au premier minuit suivant comme date UTC conservatrice sur cette fenêtre américaine (transcription de mars–juillet 2020). Quatre fenêtres fixées : admissibilité pendant 1, 3, 7 ou 14 origines quotidiennes, à partir de ce premier minuit inclus. Dédupliquer jours qui se recouvrent, n'utiliser aucun niveau, et conserver les jours sans code chiffré : c'est une borne favorable sur le calendrier seul.
+
+Sur les 1 826 clôtures TWIN pré-2022 (origine=clôture−1j), conserver toutes décisions hors support et à l’intérieur supposer que toutes erreurs sont reconnaissables et réparables sans en introduire. Publier couverture, compte d’erreurs par classe, BA de référence et plafond algébrique, pas de fit, pas de sélection d'âge ; ce plafond concerne ces seules dates et cette seule cohorte. Contrôle : la borne ne diminue pas avec l'âge, jamais d'origine antérieure à la première date admissible. CPU 1, 60 s au plus, réserve fermée.
