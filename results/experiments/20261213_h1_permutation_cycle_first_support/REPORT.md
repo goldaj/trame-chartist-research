@@ -1,0 +1,7 @@
+# H+1 · La classe rythmique ne couvre pas assez d’erreurs
+
+Sur les **8 760 heures de 2021**, le découpage en demi-bougies de trois minutes donne **3 659** premiers retours et **579** cycles non triviaux, répartis sur **300 dates civiles**. CUT commet **263 erreurs** dans ces 579 fenêtres (131 baisses, 132 hausses). Même corrigées sans aucune dégradation, le score ne passerait que de **53,807 % à 56,810 %**. Le retour simple couvre 1 694 erreurs et donnerait un plafond de 73,155 %, mais ne les trie pas. Ni score de correcteur, ni projection au-delà du lot.
+
+Les **2 293** retours de longueur deux sont tous identité. À longueur comparable, on observe cycles/identités **265/435** à quatre pas, **202/232** à six, **112/120** à huit : distinguer la densité de fermeture et le contenu du token. L'échange des demi-bougies préserve chaque retour et sa classe binaire ; le compteur rythmique pair/impair reproduit **exactement les 3 659 couleurs**, avec le même repère. Ne pas traiter les 579 fenêtres ni leurs dates comme des observations indépendantes. Les deux fenêtres incomplètes et sept égalités se replient sur CUT.
+
+Contrôler la durée exacte et le battement pair/impair suffit avant d'envisager une autre tête ; ajouter cette couleur à un décodeur ne crée pas une source indépendante. Aucun ajustement, prix publié ou accès à la réserve. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
