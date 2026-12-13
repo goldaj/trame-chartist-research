@@ -1,0 +1,7 @@
+# J+1 · Les minutes sans échange ne suffisent pas à expliquer le plafond
+
+Sur **729 origines** appariées, **10** dernières minutes (1,37 %) n'ont aucun volume. Toutes affichent une bougie plate au dernier prix effectivement échangé dans la journée ; **7 autres** minutes laissent le prix inchangé bien qu'il y ait eu des échanges. Le statut de la bougie ne peut donc pas être déduit du seul rendement nul.
+
+Une correction parfaite sur les **5 erreurs TWIN parmi ces 10 jours**, sans aucun dommage, porterait la précision équilibrée de **56,47 % à 57,10 %** sur ce lot, pas à 60 %. Les 5 réparations concernent une seule classe. Les témoins à 15 et 30 minutes avant la clôture donnent respectivement 13 et 6 jours sans échanges, avec plafonds 56,98 % et 56,88 %. Les faibles effectifs ne démontrent ni différence propre à minuit ni capacité de sélectionner ces erreurs.
+
+Précontrôle UTC (trois fixtures) et deux replays identiques. Les origines sont à J−1 du timestamp de cible, avec une journée de bougies entièrement finies jusqu'à l'origine. Pas de preuve de délai de réception live, pas de fit, pas de modification de la cible ni de la référence générale, réserve fermée. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Métriques](metrics.json).
