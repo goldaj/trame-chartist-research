@@ -1,0 +1,7 @@
+# H+1 · Les fenêtres du Livre beige ne suffisent pas à 60 %
+
+Sur **43 800 origines** et les **36 éditions** aux horaires cohérents, 24 heures après le délai de disponibilité donnent 864 origines et 384 erreurs CUT accessibles ; 72 heures donnent 2 592 origines et 1 128 erreurs. Même en corrigeant parfaitement toutes ces erreurs, sans en créer aucune, le plafond est **56,589 %** et **58,287 %** respectivement, contre **55,714 % CUT**. Parmi les 999 calendriers alternatifs appariés par mois, jour, heure et nombre d'origines, **395** font au moins aussi bien en capacité à 24 h et **861** à 72 h. Aucune concentration favorable d'erreurs démontrée ; le texte n'a pas été testé.
+
+Décision : ne pas financer un modèle H+1 autonome qui ne corrigerait que dans ces 72 h. Le document qualitatif peut encore être étudié comme contexte de régime plus long ou avec des signaux différents, dans un nouveau protocole. Les quatre couvertures conflictuelles ne sont pas imputées. Les témoins sont descriptifs, ne garantissent pas des coannonces identiques et ne fondent pas de causalité.
+
+Empreinte CUT reproduite ; premier garde d'exécution corrigé avant le calcul des scores parce que la grille officielle pré-2022 a un intervalle de 25 h (aucun remplissage, fenêtre comptée seulement sur les origines présentes). Deux vérifications identiques, aucun ajustement de modèle, prévision par cas ou accès à la réserve. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Métriques](metrics.json) · [Entrée horodatée](../20261213_h1_beige_book_release_support/cover_receipts_0040.json).
