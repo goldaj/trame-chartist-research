@@ -1,0 +1,5 @@
+# VALID · Deux bornes rapides pour les groupes trop grands
+
+Un saut entier plus grand que le diamètre des valeurs intérieures (2(B−1)) ne peut rester dans la bande, et une fin hors bande impose elle aussi un passage. À l’inverse, si chaque saut est plus petit que B et que la fin est intérieure, un chemin intérieur existe : tant que les deux signes restent disponibles, un pas du signe opposé au solde ne peut atteindre un bord. À zéro, n’importe lequel de ces pas reste dedans ; lorsque ne restent que des pas de même signe, le trajet monotone se termine à l’intérieur.
+
+**98 415** cas exhaustifs ; **76 287** verdicts résolus sans erreur, **22 128** indéterminés. Deux fixtures de 372 éléments résolues sans énumération d’ordres. Cette couverture synthétique ne prédit pas la couverture Bitfinex. Les cas indéterminés ne sont pas des absences de franchissement ; si un grand groupe indéterminé survient, ne pas annoncer l’échéance exacte. Le passage garanti ne donne ni signe ni ordre réalisé. Coût linéaire et zéro marché/fit/réserve. [Protocole](PROTOCOL.md) · [Code](fixture.cjs) (`node fixture.cjs`) · [Métriques](metrics.json).
