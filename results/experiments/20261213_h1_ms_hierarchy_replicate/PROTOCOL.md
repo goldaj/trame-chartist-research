@@ -1,0 +1,3 @@
+# H1 · Réplication de l’ordre partiel : 8 et 22 novembre 2021
+
+Rejouer le test gelé H1 du 1/11 sans change de seuil ou regroupement sur 08/11 et 22/11, deux journées déjà prescrites dans le contrôle de reconstruction. Uniquement rendre paramétrable la date UTC et conserver SHA-256 officiel, IDs contigus, regroupement milliseconde avec précédent exact, garde de la seconde et contrôle exhaustif synthétique. Présenter les deux dates séparées et l'agrégat réellement observé, sans inférence d'indépendance. Comparer les indécidables seconde/milliseconde et les erreurs avec vérité de l'ordre des IDs. Si une journée échoue aux contrôles de source, indiquer l'échec, ne pas la remplacer. Aucun label, score, marché ou réserve.
