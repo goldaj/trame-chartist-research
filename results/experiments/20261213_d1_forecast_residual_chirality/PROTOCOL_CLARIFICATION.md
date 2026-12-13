@@ -1,0 +1,1 @@
+Précision avant exécution : l’aire absolue est **sans orientation**, pas insensible à toute permutation ; son calcul utilise l’ordre réel. Le bras témoin permuté conserve ces trois colonnes communes (deux moyennes et aire absolue réelle) et remplace seulement la colonne signée par celle du chemin permuté. Aucun autre changement.
