@@ -1,0 +1,3 @@
+# WORLD · WTI négatif et changement d’échéance
+
+Épisode public fixé avant calcul : 17, 20 et 21 avril 2020, deux premières échéances EIA. Vérifier la dernière séance du contrat mai auprès de CME et la convention de classement, distinguer règlement quotidien de prix instantané spot et préciser que l'heure de réception historique n'est pas attestée. Comparer sens du règlement par contrat; contrôle du passage par zéro (log indéfini), variation divisée par dernière valeur et variation signée à échelle positive fixée le 17 avril sans traiter celle-ci comme rendement. Séparer pente inter-échéances et déplacement temporel, pas de raccord après l’expiration, aucun prix BTC/ordre/modèle/score. Code et agrégats, réserve fermée.
