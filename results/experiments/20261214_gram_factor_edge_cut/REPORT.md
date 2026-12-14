@@ -1,0 +1,7 @@
+# GRAM — Deux chemins ne sont pas forcément deux preuves
+
+Supposons le graphe observé cohérent et fixons un système de signes compatible. Toute autre affectation s’obtient en retournant les signes d’un ensemble de sommets. Les observations qu’elle contredit sont exactement les arêtes coupées par cet ensemble. Pour renverser la réponse sur un mot inédit, il faut et il suffit de séparer ses deux constituants. Le minimum de contradictions nécessaires est donc la **petite coupure qui sépare la paire**. Le signe est déterminé sous un budget k si cette coupure est de taille strictement supérieure à k.
+
+Dans les **512 sous-graphes** et **2304 paires inédites** examinées, l’énumération des affectations et les coupures coïncident partout. Nombre de signes certifiables pour k=0,1,2 : **891 / 63 / 0**. Compter les chemins simples sans tenir compte de leurs arêtes communes certifie à tort **0 / 288 / 81** paires. Exemple : deux chaînes de preuves différentes qui passent par le même pont n’écartent pas une seule erreur sur ce pont.
+
+Utile pour qualifier une règle compositionnelle avant un fit : distinguer chemins multiples et preuves qui ne dépendent pas du même lien. La coupure n’est exacte qu’ici sur un graphe signé cohérent, avec erreur comptée par arête et des facteurs déterministes ; elle ne traite ni les contradictions observées, ni la corrélation des erreurs, ni une probabilité de direction BTC. Aucun test de marché. Gel `57457cf5cd9ad2657f72f1caddf0d37f83bd4184`, rejeu `python run.py`.
