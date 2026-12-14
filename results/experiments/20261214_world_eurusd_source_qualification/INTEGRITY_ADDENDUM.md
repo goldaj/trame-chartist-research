@@ -1,0 +1,3 @@
+# Contrôle d’intégrité avant calcul de couverture
+
+Le tri strict a rejeté le fichier d’origine. Un décompte séparé sans labels sur la même empreinte constate une rupture de monotonie et 60 lignes répétées exactement (même horodatage et mêmes champs) parmi 372 335. Aucune collision conflictuelle ni minute sous-granulaire. Pour le diagnostic de couverture uniquement, ignorer une occurrence supplémentaire uniquement si la ligne entière est identique ; sinon arrêter. Toute rupture associée à un nouvel horodatage est également rejetée. Aucun ajout de ligne, aucune interpolation, aucun fit.
