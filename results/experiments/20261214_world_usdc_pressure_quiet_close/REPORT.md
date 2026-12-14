@@ -1,0 +1,5 @@
+# WORLD · Une clôture stable peut cacher un flux USDC/USDT marqué
+
+**8 744 heures** nominales à volume positif en 2021. À ±1 bp de la parité, **486 clôtures sur 2 229 (21,80 %)** ont un déséquilibre d’au moins 70/30 côté transactions agressives (seuil `|2×part−1|≥.4`). Même parmi les 807 bougies **restées entièrement** dans cette bande, **240 (29,74 %)** ont ce déséquilibre. À ±5 bp, **1 224/5 816** clôtures, dont **1 057/4 601** bougies restées dans la bande. Seulement une inversion de dominance selon le calcul en unités USDC ou USDT.
+
+À ±5 bp, **127/143** jours ayant toutes leurs clôtures horaires dans la bande comportent au moins une heure de fort flux ; 73 en ont six ou plus. On compte **97 fenêtres contiguës terminales de trois heures** dans le même sens à proximité de la parité (24 pour ±1 bp), pas autant d’événements indépendants. La parité du ratio ne garantit ni la parité USD de chaque stablecoin ni un changement imminent. Pour la suite : comparer le flux près de la parité à un témoin même durée de déséquilibre, en différenciant faible volatilité générale et flux propre. Aucune conclusion BTC, pas de réserve. `python run.py ARCHIVES_USDCUSDT`.
