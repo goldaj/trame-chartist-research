@@ -1,0 +1,5 @@
+# VALID : le coût idéal de 60 % dans le petit menu
+
+Même quatre experts, même support. En donnant à l'arbitre les vraies réponses et les meilleures corrections par classe, atteindre 60 % exige au minimum **1 037 changements corrects sur 26 279 heures (3,95 %)**, et **51 sur 1 095 jours (4,66 %)**. Budget 1 % : plafonds **56,984 % H / 56,044 % J**. Budget 5 % : **61,075 % H / 60,366 % J**, mais au plus **141 échecs sur 1 313 bascules horaires** et **1 sur 54 quotidiennes**, même en choisissant les échecs de classe la moins coûteuse et les réparations de classe la plus utile. À 10 % : plafonds **66,189 % H / 65,769 % J**, maxima idéaux 812/2 627 et 31/109 nouvelles erreurs.
+
+Ces nombres ne fixent pas la fréquence de changement : aucune durée minimale entre bascules, chaque origine reste libre. Ce sont des bornes idéales de budget sur MONITOR, pas des taux de précision atteints ; elles excluent d'espérer 60 % par corrections trop rares et moyennement fiables. Aucune réserve ni optimisation du routeur.
