@@ -1,0 +1,5 @@
+# J+1 : le code Markov ne gagne qu’une décision nette en 2021
+
+Sur 364 jours 2021, TRAIN 2017–19, **56,119 % Markov** contre **55,838 % TWIN**, grâce à **une seule** réparation sans dégradation (Q05 = 0 point). Répétition 54,506 %, histogramme 55,790 %, émission seule 53,359 %. Sur 361 fenêtres complètes, **205** fronts, **13** désaccords stricts Markov/répétition et **108** ensembles Markov ambigus. Les deux codes conduisent à 22 décisions différentes.
+
+Avec TRAIN 2020 seul, Markov fait 56,095 %, 14 réparations/13 dégâts et Q05 −1,401 point. En 2020, Markov 56,460 % contre 56,696 % TWIN. L’ampleur et la stabilité ne justifient pas de promotion ; Brier Markov long 2021 légèrement pire (0,250048 contre 0,249992). Aucun résultat de prédiction du prochain symbole revendiqué. Rejeu `python check.py <Kraken_H1_pre_2022> <TWIN_pre_2022>`, empreintes fixées, réserve fermée.
