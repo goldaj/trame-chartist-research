@@ -1,0 +1,3 @@
+# WORLD · Les oppositions certifiées se concentrent-elles dans un épisode ?
+
+Contrôle sans labels des 1 231 transitions d’avant la modification du calcul Treasury. Comptes mensuels de divergences courbure réelle/Δ10 ans brutes et robustes à l’arrondi 0,5 bp, et des changements de signe de série entre mois. Comparer proportion du maximum mensuel, nombre de mois actifs, nombre effectif `1/Σ(part_mois²)` et équivalent témoin pour les changements du 10 ans seul dont signe certifié (>1 bp). Retirer le mois ayant le plus d’oppositions (analyse explicitement descriptive, pas un test hors période), comparer la fréquence de l’opposition avec celle d’origines admissibles. Aucun score BTC ni horodatage de réception revendiqué ; aucune réserve.
