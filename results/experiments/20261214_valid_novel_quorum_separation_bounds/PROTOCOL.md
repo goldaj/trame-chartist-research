@@ -1,0 +1,3 @@
+# VALID : séparer le plafond du déclencheur et le coût de ses choix
+
+Rejeu exhaustif à partir d’agrégats : pour chacun des quatre quorums H+1/J+1 (sans nouvelle règle), calculer l'intervalle de plafond si toutes ses bascules réparatrices sont conservées et les mauvaises supprimées. À nombre de réparations donné sans détail par classe, donner bornes en affectant les réparations d'après poids extrêmes. Pour l’unanimité H+1 utiliser les comptes exacts par classe du diagnostic mensuel. Comparer à 60 % avant de financer un nouveau routeur limité au même masque ; une borne qui le dépasse n'implique pas que ce routeur existe. Ne jamais restreindre le droit de changer sur les autres heures. Distinguer univers 2021 de la cible globale ; pas de mesures nouvelles, pas de réserve.
