@@ -1,0 +1,5 @@
+# H+1 · Aire ordonnée rendement-volume à front identique
+
+Transposer [la qualification quotidienne](../20261214_d1_return_volume_area_front/PROTOCOL.md) aux huit blocs horaires exacts [O−9 h,O−1 h) ; pas de future M1. Même log-volume centré par préfixe, même aire antisymétrique normalisée, premier front |aire| ≥0,35 entre 3 et 8 blocs. Une fois la lettre émise, figer signe et frontière. À ce même front, trois témoins : covariance instantanée, volume tourné d’un bloc dans la fenêtre déjà fermée, signe net du prix. Zéro de volume rend le préfixe inéligible, repli CUT si pas d’émission. Ne pas traiter une durée plus courte comme du gain sans témoin.
+
+Coefficient scalaire régularisé à 0,03 avec standardisation TRAIN et repli CUT, sans intercept, même seuil natif ; TRAIN 2017–2019 puis suivi séparé 2020/2021, TRAIN 2020 puis 2021. BA, Brier, corrections et dégradations, quantile 5 % par mois, écart structurel de polarité. Vérifier garde horaire, BA CUT sur chacune des cohortes, symétrie sur fixture et stabilité de préfixe. Cette transposition n’est pas un lot indépendant de confirmation. Aucune réserve 2022–26, aucun ordre, cours ou prévision unitaire publiée.
