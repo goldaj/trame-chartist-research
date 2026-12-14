@@ -1,0 +1,7 @@
+# Collecte Bitfinex clôturée : 432 tentatives, 329 fenêtres vérifiées
+
+Le plan de collecte est terminé, aucune tentative relancée. **405** fenêtres étaient historiquement qualifiées dans le registre ; **329** bruts sont présents et vérifiés (109 en 2019, 104 en 2020, 116 en 2021). Les 76 qualifiées sans brut ne sont pas utilisables pour le pilote ; 27 tentatives sont invalides. La couverture réelle représente **31 dates et 11 mois dans chacune des trois années**, au moins 23 observations de chaque heure par année. Les minima avaient été fixés avant lecture des étiquettes : 100 fenêtres, 24 dates, 8 mois et 15 par heure chacune.
+
+Le point final est donc **admis pour le pilote de mécanisme** [gelé avant connaissance des cibles](../20261214_h1_bitfinex_first_passage_pilot/PROTOCOL.md). Ce n’est ni une validation de modèle ni une garantie de présence au moment de la décision. Les heures d’exécution ne donnent pas l’heure historique de réception ; la marge de cinq minutes reste une hypothèse. Les douze minutes discontinues ne représentent pas une journée entière. Les dates 2022–2026 restent fermées.
+
+[Registre public des métadonnées](checkpoint_0432.json) · [Critères vérifiés par année](admission_0432.json). Aucun brut, prix ni cible publié ici.
