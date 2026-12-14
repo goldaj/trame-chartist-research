@@ -1,0 +1,5 @@
+# VALID : le relais 24 h ajoute neuf corrections, pas plus que le haut de la plage témoin
+
+Sur 359 jours communs en 2021, l’union parité Bitstamp + triangle synthétique répare 39 erreurs TWIN. Le relais émet 30 fois, change 19 directions (11 réparées, 8 détériorées), dont **9 réparations nouvelles**. Le plafond rétrospectif passe de **66,920 % à 69,415 %** si le sélecteur connaît déjà les réponses.
+
+À seules dates d’émission et même fréquence par mois/classe TWIN, le placebo donne **6 / 8 / 9** aux percentiles 5 / 50 / 95 ; seulement **8 des 19** changements sont dans des strates permettant de modifier le nombre de succès. Le témoin moins contraint par seule classe TWIN donne **5 / 7 / 10**, et laisse les 19 changements redistribuables. Le nombre de corrections nouvelles est intéressant, mais ne dépasse pas le haut de la plage témoin ; aucun motif de le promouvoir comme routeur. Le script prend les mêmes arguments que `20261214_valid_parity_synthetic_unique`, puis le script `20261214_d1_ordinal_handoff/replay.py` en argument supplémentaire. Aucun score confirmé ni ouverture de réserve.
