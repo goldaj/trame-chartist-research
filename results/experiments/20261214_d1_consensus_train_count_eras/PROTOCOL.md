@@ -1,0 +1,3 @@
+# D1 · Séparer nombre d'exemples et période couverte dans le consensus
+
+Le transfert 2019→2020 avait 87 jours TRAIN contre 355 en 2020→2021. Garder MONITOR 2021 identique (364 jours, censure réserve), puis reconstituer quatre bras TRAIN 2020 préfixés sans labels : 355 jours complets, 87 premières dates complètes, 87 dernières, 87 dates à rangs uniformément espacés entre la première et la dernière date complète. Même fit de briques IID (lissage +1), âge, somme, accord strict et replis TWIN/BTC. Contraste primaire : hétérogénéité des scores des trois bras 87 et écart à TWIN avec blocs mensuels et différences d'accord; aucune sélection pour exploitation. Ne pas traiter ceux-ci comme quatre évaluations indépendantes. Historique exploratoire, réserve fermée.
