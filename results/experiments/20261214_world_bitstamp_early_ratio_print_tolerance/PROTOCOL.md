@@ -1,0 +1,3 @@
+# WORLD : contrôle exact de tolérance d’affichage, ETH/BTC Bitstamp
+
+Sur les mêmes jours 2018–19 que le pont Bitstamp, élargir chaque prix d’ouverture/clôture d’une demi-unité de la dernière décimale affichée. Cela n’est pas le tick homologué ni une preuve de l’erreur réelle. Calculer avec des fractions positives la bande native et la bande du ratio croisé ETH/USD ÷ BTC/USD, puis les rendements extrêmes. Compter les oppositions nominales qui restent certaines après ce scénario et les intervalles non chevauchants à l’ouverture/clôture. Ne pas assumer simultanéité réelle ni arbitrage. Aucun score prédictif, aucun prix redistribué, réserve fermée.
