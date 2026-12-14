@@ -1,0 +1,5 @@
+# GRAM · Synchroniser un état inconnu à l'aide des mouvements et des silences
+
+Cinq niveaux initiaux tous possibles {0,1,2,3,4}. Le symbole + ou − décale d'un niveau, saturant aux bords ; un silence 0 décroît la distance à 2 d'un niveau. À chaque pas garder l'image de toutes les conditions initiales. Le token ferme au premier singleton : le niveau résultant est alors déterminé malgré l'état de départ inconnu. Ne jamais repasser sur une frontière émise. Témoins : (a) mêmes déplacements mais silence identitaire, (b) mêmes silences mais déplacements ignorés, (c) union des dates possibles des deux témoins. Comparer à durée et inventaire de symboles appariés.
+
+Énumérer 59 049 mots ternaires de 10 pas, mesurer premières fermetures, avance, écart d'existence contre l'union et collisions à histogramme, extrémités, nombre de transitions et même historique de fermetures des deux témoins. Vérifier si propager seulement min et max reproduit la frontière sur chaque préfixe et expliquer pourquoi. Séparer perte d'information sur l'ancre de gain prédictif ; aucune lecture marché, labels, score ou réserve. Un cycle un fil ≤60 s, verrou GRAM.
