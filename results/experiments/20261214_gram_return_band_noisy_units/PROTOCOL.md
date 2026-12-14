@@ -1,0 +1,3 @@
+# GRAM · Séparer changement d’unité et bruit de lecture
+
+Marche continue à douze pas uniformes dans [−3,+3), événement sortie de ±4 puis retour dans ±1. Refaire TRAIN / TEST indépendants 20 000 + 20 000 et exactement trois lectures (3/7/12) ternaire chacune. Comparer signe, bande centrale, alternance. Chaque trajectoire TEST rejouée dans trois conditions : unité native ; unité ×2 avec seuil du label ET frontières convertis (contrôle d’invariance), puis la même unité ×2 avec bruit de mesure indépendant d’amplitude une unité native (sans changement de label). Même modèle appris sur TRAIN propre, aucune sélection sur TEST ; restituer rappel, précision, balanced accuracy et proportion de triplets modifiés par bruit. Aucun score prédictif marché.
