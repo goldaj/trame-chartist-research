@@ -1,0 +1,3 @@
+# Frontière du code ternaire : sensibilité au pseudo-compte
+
+Même seuil de vraisemblance 2 et mêmes 3⁸ mots que le [code ternaire](../20261214_gram_ternary_code_choice/PROTOCOL.md). Comparer trois pseudo-comptes symétriques (1/2, 1, 2) pour l’histogramme et pour chaque ligne Markov. Distinguer une lettre qui change uniquement parce que la date d’émission change et une lettre qui change à front imposé ; démontrer l’invariance du rang à front fixe si elle tient. Aucun ajustement ni marché.
