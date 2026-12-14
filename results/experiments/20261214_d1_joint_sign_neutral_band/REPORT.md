@@ -1,0 +1,5 @@
+# J+1 · Neutraliser les très petits mouvements détériore l’histogramme joint
+
+**334 jours** de janvier à novembre 2021, 328 couverts, TRAIN 355 jours en 2020. TWIN **55,502 %** ; histogramme sans zone neutre **56,047 %** (borne inférieure −2,175 points) ; zone de 5 bp **55,193 %** et zone de 20 bp **52,616 %**. Ces deux zones recodent respectivement **898** et **3 611** signes actifs et changent **55** ou **81** directions par rapport à l’histogramme sans zone. Le Brier monte de 0,245262 à 0,251663 ou 0,256995 (TWIN 0,249643).
+
+La neutralisation globale retire ou transforme donc des distinctions utiles à ce modèle sur ce lot, sans établir qu’un tout petit signal donné est fiable. À distinguer d’un masque conditionnel à deux routes véritablement discordantes du **même actif** ; BTC/USD et ETH/USDT ici ne sont pas deux routes du même actif. Le seuil 5/20 est en points de base du log-rendement, non ajusté sur MONITOR. Aucune promotion ni réserve ouverte. `python run.py RACINE_ARTEFACTS ZIP_ETH_JUILLET_2021`.
