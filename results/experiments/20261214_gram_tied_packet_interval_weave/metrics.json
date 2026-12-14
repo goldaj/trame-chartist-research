@@ -1,0 +1,144 @@
+{
+  "2": {
+    "concrete": 48,
+    "groups": 26,
+    "cert": [
+      8,
+      4,
+      2
+    ],
+    "ambig": 12,
+    "uniform_agree": 16,
+    "wrong_cert": 2,
+    "example": {
+      "packets": [
+        [
+          2,
+          2
+        ]
+      ],
+      "tieAB": "AABB",
+      "tieBA": "BBAA",
+      "classes": [
+        "BBAA",
+        "BAAB",
+        "BABA"
+      ]
+    },
+    "small_ties": {
+      "packets": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "tieAB": "ABAB",
+      "tieBA": "BABA",
+      "classes": [
+        null,
+        "BAAB",
+        "BABA"
+      ]
+    }
+  },
+  "3": {
+    "concrete": 640,
+    "groups": 252,
+    "cert": [
+      32,
+      56,
+      54
+    ],
+    "ambig": 110,
+    "uniform_agree": 154,
+    "wrong_cert": 12,
+    "example": {
+      "packets": [
+        [
+          3,
+          3
+        ]
+      ],
+      "tieAB": "AAABBB",
+      "tieBA": "BBBAAA",
+      "classes": [
+        "BBBAAA",
+        "BBAAAB",
+        "BBABAA"
+      ]
+    },
+    "small_ties": {
+      "packets": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "tieAB": "AABABB",
+      "tieBA": "BAABBA",
+      "classes": [
+        null,
+        "BAABAB",
+        "BAABBA"
+      ]
+    }
+  },
+  "4": {
+    "concrete": 8960,
+    "groups": 2568,
+    "cert": [
+      128,
+      656,
+      782
+    ],
+    "ambig": 1002,
+    "uniform_agree": 1670,
+    "wrong_cert": 104,
+    "example": {
+      "packets": [
+        [
+          4,
+          4
+        ]
+      ],
+      "tieAB": "AAAABBBB",
+      "tieBA": "BBBBAAAA",
+      "classes": [
+        "BBBBAAAA",
+        "BBBAAAAB",
+        "BBBABAAA"
+      ]
+    },
+    "small_ties": {
+      "packets": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "tieAB": "AABABABB",
+      "tieBA": "BAABABBA",
+      "classes": [
+        null,
+        "BAABABAB",
+        "BAABABBA"
+      ]
+    }
+  }
+}
