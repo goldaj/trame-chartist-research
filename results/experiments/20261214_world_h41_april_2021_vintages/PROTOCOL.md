@@ -1,0 +1,3 @@
+# WORLD : millésimes H.4.1 du 1 au 29 avril 2021
+
+Conserver la table 1 de cinq éditions originales successives, avec empreintes des pages, dates et heure Fed prévue 16:30 New York. Comparer les signes moyenne hebdomadaire / mercredi-à-mercredi des quatre champs déjà épinglés pour mars ; validation des variations moyennes directement contre l'édition précédente. Refuser toute recomposition d'un saut de semaine ou replacement d'un manque par une série moderne. Comparer aussi la décomposition du total reverse repo (comptes officiels étrangers/autres) à chacune des cinq dates, dans les deux colonnes de niveau ; écart d'arrondi reporté. Pas de BTC ni d'entraînement.
