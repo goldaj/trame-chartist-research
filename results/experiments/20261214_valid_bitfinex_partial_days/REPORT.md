@@ -1,0 +1,7 @@
+# Bitfinex J+1 : accepter trois fenêtres n’augmente guère la couverture
+
+L’archive finale comprend 64 jours aux quatre fenêtres et **19 jours à trois fenêtres** (6/12/1 en 2019/2020/2021). Sur les 19, **trois** jours seulement ont trois premiers passages de même signe, contre **quatre** pour le solde. Les deux règles certifient deux jours en commun, dont une opposition, en 2019.
+
+En 2020–21 seulement : deux jours ajoutables selon chaque règle, un en commun sans opposition, donc trois dates supplémentaires dans l’union. À l’inverse, la simple majorité parmi les trois visibles donnerait à tort un statut certain à **13** jours pour le premier passage et **12** pour le solde sur l’ensemble. Les absences se répartissent aussi inégalement selon l’heure : 6 à 01 h UTC, 5 à 07 h, 4 à 13 h et 4 à 19 h.
+
+Ces certificats concernent le quorum, pas la direction du BTC. Ils ne modifient pas le [pilote complet](../20261214_d1_bitfinex_four_window_pilot/REPORT.md). La couverture reste trop petite et la voie utile est des jours observés davantage, pas le relâchement du quorum. Aucune étiquette. Rejeu avec le [code H+1](../20261214_h1_bitfinex_first_passage_pilot/h1_bitfinex_first_passage_pilot.py) et la [primitive](../20261214_valid_bitfinex_tied_first_passage/valid_bitfinex_tied_first_passage.py) à côté du [script](valid_bitfinex_partial_days.py). [Protocole](PROTOCOL.md) · [Mesures](metrics.json).
