@@ -1,0 +1,5 @@
+# WORLD · Le taux réel à 10 ans et la courbure ne racontent pas la même chose
+
+Sur **1 231 transitions** du Trésor 2017→avant le changement de méthode du 6 décembre 2021, la courbure réelle autour de 10 ans bouge strictement en sens contraire au niveau 10 ans **415 fois (33,71 %)**, et en sens contraire à la pente 30−5 ans **229 fois (18,60 %)**. Parmi les 415 cas, 201 sont en dessous de 1 bp de courbure ; 214 persistent à 1 bp ou davantage. Côté nominal : **300** oppositions au 10 ans et **309** à la pente. La décomposition nominal = réel + écart s’applique exactement aux changements de courbure car l’opérateur est linéaire en taux, pas en prix d’obligation.
+
+La référence 10 ans doit rester séparée de la forme de la courbe. L’écart nominal−réel peut mêler anticipations, primes et liquidité ; il n’est pas assimilé à une anticipation observée. Le fichier du Trésor garantit les dates de marché, pas l’heure historique de réception : pour croiser les deux séries, attendre les deux publications sous une convention temporelle prudente. Pas de score BTC ni réserve. `python run.py DOSSIER_XML_REELS DOSSIER_XML_NOMINAUX`.
