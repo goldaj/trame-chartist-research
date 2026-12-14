@@ -1,0 +1,3 @@
+# H+1 : isoler l’amplitude des liens au même front
+
+Doubler le pas des bougies Kraken en valeur absolue au-dessus de la médiane des log-retours absolus non nuls des bougies TRAIN. Préfixe de douze heures closes. Premier front de trois liens obliques sur pas quantifiés ±1/±2. Au même instant comparer degré horizontal réel à celui obtenu en réduisant les pas à leurs signes ; témoin émission seule. Aucun ajustement d’amplitude sur test. Coefficient univarié à trois bras, mêmes origines et seuil CUT ; TRAIN 2017–19 / 2020 et tests 2020/21. Mesurer changement de lettre, changements de décisions, BA/Brier et Q05 mensuel. Contrôle de grille fermé, réserve fermée.
