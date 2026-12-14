@@ -1,0 +1,3 @@
+# H+1 · Déséquilibre ETH différent selon l’unité de volume
+
+2020 WARM, 2021 MONITOR, archives ETHUSDT Binance 1h épinglées ; seules bougies nominales closes au moins une heure avant la prévision H+1. Bec de comparaison : signe/magnitude des rendements ETH, volumes acheteurs base (ETH) ou quote (USDT) transformés en centre `2*part−1`. Tester ensuite le résidu quote moins base avec le terme base et le prix ; témoin résidu d’exactement 24 h plus tôt. Même masque d’heures et résidu logit CUT, ridge .01, standardisation WARM seulement. Quantifier recodages de signe, corrections, nuisances, BA/Brier et borne inférieure par mois. Résidu dépend mécaniquement des prix moyens par côté : ne pas traiter comme autre marché ou autre signal indépendant. Aucune réserve ni ordre.
