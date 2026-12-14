@@ -1,0 +1,7 @@
+# M2 n’ouvre aucune nouvelle erreur réparable dans le menu J+1
+
+Sur les **354 mêmes jours UTC 2021**, le plafond rétrospectif des huit experts ne bouge pas : **97,462 %** avant et après l’ajout de l’accélération de M2 ; **9 erreurs communes** restent. Le bras passe le contrôle de non-constance et n’est ni un doublon ni l’opposé exact d’un autre bras ou de TWIN. En isolation, **54,751 %** contre **56,255 % TWIN**, 23 réparations pour 28 dégradations.
+
+Lorsque les huit experts ne divergent pas de TWIN, M2 change **une seule** décision : aucune réparation, une dégradation. Ce repli causal tombe à **55,967 %**. Le gain de plafond est nul et les trois quantiles 5/50/95 % du placebo apparié le sont aussi ; les 4 096 permutations égalent ou dépassent le résultat. Cette comparaison ne discrimine pas sur un support aussi rare, et ne justifie pas d’ajouter M2 au menu.
+
+[Protocole avant rejeu](PROTOCOL.md) · [Code](check.py). Reprendre les arguments du [rejeu à huit experts](../20261214_valid_d1_oracle_ads_increment/REPORT.md), suivis du [script M2](../20261214_d1_m2_growth_slow/check.py) et du classeur Philly Fed épinglé par ce script. Les assertions d’intégrité ont arrêté deux tentatives d’assemblage incorrect des fichiers ETH horaires (décembre répété, puis juillet manquant) ; le rejeu final a utilisé les 24 archives mensuelles distinctes, sans modifier données, fenêtre ou hypothèse. Calcul final vérifié, aucune réserve ouverte, aucun gain validé.
