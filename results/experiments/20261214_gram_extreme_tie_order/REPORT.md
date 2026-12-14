@@ -1,0 +1,5 @@
+# GRAM : premier et dernier extrêmes peuvent donner le même ordre, sans le prouver
+
+Sur **729 chemins**, 278 ont un ordre haut/bas certifié, 448 le laissent ambigu et 3 sont plats. Les règles « premiers extrêmes » et « derniers extrêmes » se contredisent dans 304 chemins. Dans les **144 autres chemins ambigus**, elles sont d'accord, mais des occurrences intermédiaires autorisent aussi l'ordre contraire. Les 726 chemins non plats respectent le changement de signe lorsqu’on inverse le temps ou le niveau des prix.
+
+Exemple : `[-1,-1,-1,-1,0,0]` et `[-1,-1,-1,0,-1,0]` ont mêmes extrémités, histogramme et ordre de première occurrence. Le premier assure que le bas précède le haut ; le second alterne et ne le garantit pas. Ce diagnostic concerne l’ordre des **ensembles d’occurrences** : si l’on veut seulement connaître le premier contact, celui-ci reste bien défini. Dans une fenêtre OHLC, on peut certifier l’ordre des bougies qui ont porté les extrêmes, pas l’ordre de deux transactions intra-bougie. Token final seulement à la clôture des six points. Aucun marché, fit ni réserve. Rejouer `python check.py`.
