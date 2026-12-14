@@ -1,0 +1,3 @@
+# GRAM — une frontière par déterminants de tables décalées apporte-t-elle plus qu'une aire ?
+
+Deux suites binaires causales A et B. Pour chaque préfixe de 5 à 8 observations, former les tables (Aᵢ,Bᵢ₊₁) et (Aᵢ₊₁,Bᵢ), m paires. Candidat : premier |déterminant direct − inverse| ≥ m, signe à la coupure. Témoin : premier |Σ(AᵢBᵢ₊₁−Aᵢ₊₁Bᵢ)| ≥1. Énumérer toutes les suites de paires de longueur 8 (4^8), vérification de l'éventuel terme de bord induit par les marginales. Si la différence disparaît lorsque les bornes des deux séries sont égales, préciser que le changement résiduel est un effet d'extrémité et non un deuxième axe d'information. Vérifier inversion de signe à l'échange A/B et contre-exemples de frontières. Sans prix, réserve, fit ni score.
