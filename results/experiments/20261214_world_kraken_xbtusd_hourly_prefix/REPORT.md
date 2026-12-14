@@ -1,0 +1,5 @@
+# WORLD : le couple BTC/USD et ETH/USD Kraken pré-2022 est disponible
+
+Range limité avec HTTP 206 vérifié sur l’[archive officielle Kraken](https://support.kraken.com/articles/360047124832-downloadable-historical-ohlcvt-open-high-low-close-volume-trades-data?mode=consumerapp). Sur le membre public XBTUSD_60, **61 341 bougies retenues** entre 2013-10-06T21:00:00.000Z et 2021-12-31T23:00:00.000Z. Frontière 1ᵉʳ janvier 2022 atteinte, aucune cotation postérieure conservée. En 2019, **8757 heures** en commun avec ETHUSD Kraken, dont 8733 origines en 2019 ont 25 bougies complètes avec une heure de garde (comptage UTC, pas une cible). 8782 heures communes en 2020 et 8754 en 2021.
+
+Le hash porte sur les lignes pré-2022, pas sur le CRC du membre entier. Les trous ne sont pas remplis, UTC est le temps de bougie, pas une preuve d'heure de réception. Autre venue que Bitstamp ou Binance, ne pas fusionner silencieusement. Aucun score dans ce diagnostic. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Métriques et empreinte](metrics.json). Réserve fermée.
