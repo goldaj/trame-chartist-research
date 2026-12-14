@@ -1,0 +1,5 @@
+# VALID · Le VVIX ne couvre aucune erreur commune H+1 de plus
+
+Protocole préalable c06582ba160372ac30dabc7dd701af6354085fe5. Rejeu du registre natif (235 experts distincts H+1, empreintes dans le code ; liste gelée sur 2017–18) et des bras de 8ab1ac97d7af8488b7193132379be138b87c51cd. 26 279 origines 2019–21 ; 5 804 où aucun expert ne contredit CUT, dont 2 359 erreurs communes. Aucun accès à la réserve.
+
+Dans ce sous-ensemble, le bras recalibré seul, VIX et VIX+VVIX font chacun 5 substitutions, 4 réparations et 1 nouvelle erreur ; âge seul 4 substitutions (3/1). Ajouter VVIX ne fournit **aucune** substitution de plus que VIX. Le gain théorique total du bras VVIX sur erreurs communes est +0,0149 point, mais c'est également le percentile 95 du témoin aléatoire à budget fixé par mois et sens CUT ; le témoin l’égale ou le dépasse dans 14,1 % des tirages. En appliquant causalement ces cinq substitutions sans distinguer bonnes et mauvaises à l’avance, 55,975 % au lieu de 55,964 % : écart non confirmé. La marge de choix rétrospectif n’est pas une performance, et ce facteur ne mérite pas ici une nouvelle branche du menu.
