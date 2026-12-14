@@ -1,0 +1,7 @@
+# M2 d’époque : 20 instantanés trimestriels, pas 60 annonces mensuelles
+
+Le [classeur officiel de Philadelphie](https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/m2) contient des observations mensuelles mais des millésimes **trimestriels**, arrêtés le 15 février/mai/août/novembre selon sa [fiche méthodologique](https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/real-time-data/data-files/M2/specific_documentation_M2.pdf?hash=C3CC348828FF1D27BE9300CF5F48B81C&sc_lang=en). La source haute fréquence est H.6 : ceci n’est pas une source indépendante de H.6, mais un instantané de ses données connues.
+
+2017–21 : **20** millésimes, dont **11** avec dernière observation du mois précédent et **9** de deux mois avant. Pour celle-ci, 9/19 rapprochements adjacents changent le niveau de plus de 0,1 %, maximum 0,904 %. Aucun des 19 signes de variation mensuelle ne change dans ce contrôle ; l’amplitude révisée reste différente. Ne pas traiter les mois intermédiaires comme publiés à leurs dates d’observation ni prolonger un vieux niveau sans indiquer l’âge. Une entrée au minuit local suivant la date d’arrêt est une garde d’information, pas une heure mesurée de diffusion H.6.
+
+Rejeu `python check.py <m2QvMd.xlsx>` (SHA contrôlé). Aucun niveau publié, aucune donnée BTC, aucun millésime de réserve utilisé.
