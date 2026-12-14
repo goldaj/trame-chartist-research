@@ -1,0 +1,3 @@
+# VALID — fusion M1 observée par blocs sans fausse précision
+
+À partir des pas M1 déjà qualifiés UTC (Bitstamp 2021, empreinte du lecteur), former des cartes K4 sur blocs disjoints de 5 et 15 min à partir du début de chaque heure. Les composer sur état initial inconnu. Contrôle : dans toutes les heures complètes, retrouver exactement les états aux limites de bloc et encadrer la minute M1 de première fusion dans un intervalle (début exclusif, fin incluse). Publier distribution du retard si l'on n'observe le bloc qu'à sa fin, proportion des minutes retrouvées exactement par coïncidence, et différence avec la version naïve signe du rendement de bloc réinjecté dans l'automate. Aucun label, score ou observation de réserve. Hors fusion, rien n'est émis.
