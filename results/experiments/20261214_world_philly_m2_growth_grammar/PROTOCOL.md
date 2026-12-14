@@ -1,0 +1,3 @@
+# M2 d’époque : distinguer variation, accélération et surprise de révision
+
+Sur les vingt mêmes instantanés 2017–21, calculer sur la dernière observation connue les taux annualisés M1 et M3, le taux sur 12 mois, l’accélération 3 mois contre les 3 précédents, et la révision du niveau précédent pour les 19 recouvrements. Seulement ratios intra-colonne de millésime et révisions explicitement inter-colonnes. Mesurer désaccords de signe et écart relatif d’amplitude selon formules ; ni données après 2021, ni ajustement BTC, ni attribution à une décision monétaire. Les vingt dates sont des gardes d’instantané, pas d’annonces H.6 vérifiées à la minute.
