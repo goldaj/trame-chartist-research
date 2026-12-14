@@ -1,0 +1,5 @@
+# GRAM : attendre l’effacement d’une excursion change le découpage
+
+Sur 2 187 chemins ternaires, une clôture apparaît dans **298** mots si l’on exige le retour à zéro après une excursion de deux unités, contre **386** si on ne regarde que la distance au record, et **772** si l’on ferme dès le retour à une unité. Dix histogrammes identiques donnent plusieurs nombres de clôtures selon l’ordre. Les **17 496 préfixes** n’ont jamais été réécrits.
+
+Ici la condition de recul de deux unités est implicite dès qu’un trajet parti de ±2 revient à zéro : ce n’est donc pas un deuxième signal indépendant. Le mécanisme retient le **solde non effacé** plutôt que la seule correction depuis l’extrême. Les fréquences d’émission diffèrent : avant de lui attribuer une valeur, il faudra un contrôle à cadence et durée égales. Fixture seulement, aucun marché ni ajustement. Rejouer `python check.py`.
