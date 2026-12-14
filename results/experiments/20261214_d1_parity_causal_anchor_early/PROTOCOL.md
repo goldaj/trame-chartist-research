@@ -1,0 +1,3 @@
+# J+1 · Parité : trois fenêtres strictement antérieures, mêmes dates et cible
+
+Tester la sensibilité de la parité BTC/ETH en décalant la fenêtre intrajournalière de 0, 1 et 2 h vers le passé seulement ; la cible J+1 UTC et l’origine ne changent jamais. Comparer à l’iid sur chacun des mêmes décalages et au natif TWIN ; un même masque d’intersection sur TRAIN et MONITOR avant tout ajustement. TRAIN 2019 élargi de l’expérience précédente (mêmes archives et masque d’incident), MONITOR toute année 2020, TWIN maintenu hors intersection. Pas de sélection de l’heure par les scores. Aucune réserve 2022–26. Compter couverture, réparations, nuisances, précision équilibrée totale et conditionnelle. Si un décalage paraît positif, ne pas le promouvoir sur ce seul lot.
