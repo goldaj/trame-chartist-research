@@ -1,0 +1,3 @@
+# D1 · Horloges d’erreur causales
+
+Transposer les trois bras H1 sans sélectionner d’après H1 : âge relatif de la dernière erreur de chaque signe, comptes d’erreurs, horloge inversée. Pour chaque cible t à minuit UTC, origine t−1j, fenêtre de 48 labels clôturés au plus tard t−2j ; fenêtre incomplète ou signe d’erreur manquant = TWIN inchangé. Vérifier la causalité en modifiant les labels non encore disponibles. Précontrôle UTC local. Correction additive sans intercept, même grille −0,02/−0,01/0/0,01/0,02, sélection 2017–20, départage plus petit absolu puis valeur croissante par précision équilibrée. MONITOR 2021 tous les 365 jours, bootstrap apparié circulaire 7 j à 1 000 réplications, graine 911. Pas de date réservée, pas de réentraînement si zéro est sélectionné.
