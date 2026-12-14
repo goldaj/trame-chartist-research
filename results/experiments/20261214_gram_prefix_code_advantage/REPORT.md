@@ -1,0 +1,5 @@
+# Le code conditionnel change le moment, pas la lettre au front
+
+Sur 2 048 chemins binaires de 11 pas, **660** frontières déclenchées par le rapport Markov/histogramme et **966** par le code de répétition simple. Seulement **76** déclenchements au même instant quand chaque règle choisit son front. En lisant les deux au **front Markov**, il n’y a **aucune différence de lettre sur 660** : le signe d’association Markov rejoint le vote répétition/alternance. Aucune collision dans les 26 classes à même front, histogramme et nombre de transitions. 1 320 extensions et l’inversion des signes conservent la sortie de référence.
+
+Ne pas tester le nouveau code comme une lettre plus riche sur cet alphabet : seule la cadence change ici. Une suite utile devrait comparer les deux frontières avec témoin de longueur appariée, ou chercher un alphabet où les lettres se séparent au même front. Aucune extrapolation à des chemins plus longs ni à BTC. Rejeu `python check.py`, fractions exactes.
