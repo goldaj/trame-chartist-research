@@ -1,0 +1,3 @@
+# GRAM : intervalles et premier retour après deux barrières
+
+Considérer des observations indépendantes bornées dans l’alphabet entier −2…2. Rejouer l’automate des deux barrières avec retour au centre inclusif. Étudier l’ensemble exact des signatures (minute, côté), état non émis compris, en propageant les états et en validant par toutes les réalisations pour des mots de longueur cinq. Comparer à l’évaluation naïve de toutes les combinaisons des seules extrémités. Rapport d’écart, faux consensus, exemples ; ne pas assimiler un intervalle d’observation artificiel à une bougie ni les taux synthétiques à un taux de marché. Sans entraînement.
