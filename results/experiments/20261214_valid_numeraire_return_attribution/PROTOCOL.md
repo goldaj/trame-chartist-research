@@ -1,0 +1,5 @@
+# VALID · Quel seuil fait changer le retour à bande ?
+
+Rejouer les fenêtres causales du pilote H1 numéraire (2021, mêmes archives, horloge, 5 clôtures). Pour chaque fenêtre, croiser l'origine du seuil d'excursion 15 pb (USDT ou USDC) et le seuil de retour à 5 pb (USDT ou USDC). La première excursion de son bras fixe le signe ; le premier retour ultérieur de l'autre bras fixe la frontière. Les hybrides sont des témoins d'attribution, pas des candidats pour un score. Vérifier que les deux bras diagonaux reproduisent exactement le parseur original et que l'activité se décide à t sans lecture ultérieure.
+
+Sur chaque changement BTC/USDC vs BTC/USDT de token final (0,+,−), classer : reproduit par excursion seule, par retour seul, par les deux séparément, ou uniquement ensemble. Compter aussi les hybrides qui changent une décision restée stable dans le bras complet. Aucun label, aucun fit, aucun score, aucune réserve. Figer les preuves, extraire uniquement agrégats, rejouer sous verrou VALID ≤60 s.
