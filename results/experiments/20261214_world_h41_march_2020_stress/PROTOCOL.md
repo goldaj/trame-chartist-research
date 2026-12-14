@@ -1,0 +1,1 @@
+Comparer quatre éditions H.4.1 de mars 2020 sur les quatre mêmes agrégats que 2021 ; pivots du mercredi vs moyenne, heures prévues autour du DST, annexe de provenance. Du 5 au 26 mars, aucune reconstruction à partir de séries révisées ; tester rapprochement par édition successive et distinguer les fenêtres de stress sans attribution de causalité. Aucun fit ni réserve.
