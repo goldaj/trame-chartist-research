@@ -1,0 +1,7 @@
+# WEI : deux instantanés pré-2022, pas un historique des premières estimations
+
+Le [classeur officiel Dallas](https://www.dallasfed.org/research/-/media/documents/research/wei/weekly-economic-index.xlsx) répond depuis le cloud. Inspection des en-têtes seulement : la feuille « 2008-current » comporte deux colonnes datées **28 juillet 2020 et 29 juillet 2021** avant 2022, plus une colonne courante et des instantanés plus récents écartés. Ces deux colonnes ne permettent pas de reconstituer les estimations mardi/jeudi de chaque semaine.
+
+[Documentation Dallas](https://www.dallasfed.org/research/wei/about) : le WEI débute en mars 2020 ; avant février 2022, une première estimation le mardi pour la semaine précédente est suivie de révisions le jeudi et la semaine suivante. Cadence hebdomadaire jeudi 11 h 30 ET **seulement à partir de février 2022** ; repondération dès le 20 janvier 2022. La poussée d’avril 2021 est en partie un effet de base annuel, pas preuve d’une accélération hebdomadaire. Ne pas injecter la série révisée dans une date 2008–21 ni prolonger le WEI avant lancement comme donnée disponible. Prochaine voie : ALFRED ou archives datées avec début et révisions attestés ; rien d’admis au backtest pour ce classeur.
+
+Rejeu `python check.py <weekly-economic-index.xlsx>`, SHA fixé. Seuls en-têtes lus, aucune observation du classeur, aucune donnée réservée ni score.
