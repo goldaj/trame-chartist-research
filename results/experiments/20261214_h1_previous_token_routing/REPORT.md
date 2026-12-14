@@ -1,0 +1,5 @@
+# H+1 : la règle guidée par le token précédent change les segments, pas le score
+
+En 2021, TRAIN 2017–19, **53,811 %** contre **53,813 % CUT** sur 8 759 origines ; 50 réparations/50 dégâts, Q05 −0,136 point. Alternance 53,755 %, inversion 53,742 %, horloge 53,813 %. Sur 8 720 fenêtres complètes, le contexte produit 18 845 segments dont 4 025 expirations contre 18 891 et 4 195 pour l’alternance ; 51 décisions différentes. Les frontières et expirations ne sont pas appariées.
+
+En 2020, le contexte ne change pas le score (56,815 % contre 56,819 % CUT). L’horloge seule gagne quatre décisions et n’en dégrade aucune, sans transfert en 2021. Avec TRAIN limité à 2020, le contexte 2021 tombe à 53,562 % (30 réparations/52 dégâts). Les différences de découpes ne donnent pas ici un meilleur choix de prochaine direction. Aucun candidat retenu. Rejeu `python check.py <Kraken_H1_pre_2022> <CUT_pre_2022>`, SHA dans le code ; réserve fermée.
