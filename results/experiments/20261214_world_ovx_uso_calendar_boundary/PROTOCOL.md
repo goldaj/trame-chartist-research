@@ -1,0 +1,3 @@
+# WORLD · Qualifier OVX comme risque d'options USO, séparé du prix du pétrole
+
+Reconstruire les jours de semaine 2017–21 de la table FRED OVXCLS sans utiliser les dates 2022–26. Apparier VIX, GVZ et VXTLT, distinguer valeurs manquantes, jours fériés numériques au même niveau et ex æquo de vraies séances. Examiner la bande d’avril 2020 comme contrôle de changement de proxy : relever couverture autour du prix négatif WTI sans considérer OVX comme prix, Brent ou preuve d’une réaction négociable. Documenter en sources originales si USO a élargi ses maturités et la date d’annonce, sans dater automatiquement la disponibilité des chiffres GVZ/OVX. Publier empreintes et agrégats, pas les séries brutes. Ni fit ni réserve.
