@@ -1,0 +1,3 @@
+# H+1 : transférer le motif ABA du précédent token
+
+Douze heures closes Kraken et repère CUT. Appliquer exactement [le branchement syntaxique J+1](../20261214_d1_previous_order_route/PROTOCOL.md) : première lecture sur trois pas ; ensuite déplacement ou oscillation selon un motif ABA dans le segment précédent. Témoin qui permute ses deux premiers pas et témoin histogramme deux signes. Même cible, information et mesure finale, événements clos uniquement, expirations suivies, delta logit TRAIN 2017–19 / 2020, seuil CUT gelé, tests annuels, BA/Brier et Q05 mois. Ne pas supposer que les fronts des bras sont synchrones. Aucun seuil choisi sur test, réserve fermée.
