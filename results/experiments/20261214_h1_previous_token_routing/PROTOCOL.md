@@ -1,0 +1,3 @@
+# H+1 : transférer le découpage guidé par le token précédent
+
+Garder règles, amorce, expirations et témoins exacts du [pilote J+1](../20261214_d1_previous_token_routing/PROTOCOL.md) ; fenêtre de 12 H1 Kraken closes, delta logit univarié à seuil CUT gelé, TRAIN 2017–19 / 2020, observations de test 2020/21. Publier nombres de segments, expirations et divergences de décisions séparément ; BA, Brier et Q05 mois. Fréquences de terminaison non forcées égales, donc attribution de la lettre seule non permise. Pas de réserve, pas de signal par cas publié.
