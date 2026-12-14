@@ -1,0 +1,5 @@
+# Le classement en ligne ne récupère pas l’oracle J+1
+
+Même menu gelé, 354 jours de 2021. TWIN seul : **56,255 %**. Le classement changeable chaque jour fait **54,013 %**, 118 bascules (55 réparations, 63 dégradations) ; la borne inférieure exploratoire de l'écart vaut −6,299 points. La variante aux scores vieux de 30 jours tombe à **51,178 %** (39/57 sur 96 bascules, borne −9,098 points). Le témoin temporel change aussi le taux d’activation et ne permet pas d’isoler une causalité de l’ancienneté.
+
+Les six bras sont tous choisis au moins 15 fois par le routeur frais (16, 15, 22, 15, 22, 28). Cela réfute ce classement simple de performance passée, pas l’existence d’un routeur utile. L’oracle à 96,897 % connaît les réponses ; ici chaque décision utilise exclusivement les labels dont la clôture précède strictement l’origine. Aucune réserve ni confirmation. Rejouer avec les [mêmes arguments que le menu à six experts](../20261214_valid_d1_oracle_dislocation_increment/REPORT.md).
