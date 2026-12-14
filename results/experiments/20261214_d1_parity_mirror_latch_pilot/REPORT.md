@@ -4,4 +4,4 @@ Sur **356 origines** Binance 2021, TWIN **55,959 %**. La clôture emboîtée ém
 
 Plafond du masque sur la référence globale 1 826 jours, si toutes les erreurs activées sont réparées et TWIN est conservé ailleurs : 57,572 % emboîté / 57,851 % opposé (bornes distinctes, pas l'oracle de l'union). L'horloge UTC avec marge 1 h et 23 clôtures consécutives, les empreintes, et les fixtures miroir, append et collision de bigrammes ont passé. Pas d'entraînement, d'accès à la réserve ni de sorties unitaires publiées.
 
-Reproduction avec NumPy : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 timeout 60 python d1_parity_mirror_latch_pilot.py TWIN.npz DOSSIER_ARCHIVES_BINANCE [ARCHIVES_COMPLÉMENTAIRES]`. La dépendance incluse correspond au [test de structure GRAM](../../20261214_gram_parity_mirror_latch/REPORT.md), sans résultat marché préalable.
+Reproduction avec NumPy : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 timeout 60 python d1_parity_mirror_latch_pilot.py TWIN.npz DOSSIER_ARCHIVES_BINANCE [ARCHIVES_COMPLÉMENTAIRES]`. La dépendance incluse correspond au [test de structure GRAM](../20261214_gram_parity_mirror_latch/REPORT.md), sans résultat marché préalable.
