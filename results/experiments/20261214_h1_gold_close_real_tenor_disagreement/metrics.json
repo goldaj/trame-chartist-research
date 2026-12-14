@@ -1,0 +1,57 @@
+{
+  "n": 4416,
+  "train_n": 4344,
+  "events": 34,
+  "eligible_train": 401,
+  "eligible_monitor": 415,
+  "cert_train": 17,
+  "cert_monitor": 18,
+  "baseline": 0.5494957721168956,
+  "noncanonical": 4,
+  "arms": {
+    "paxg": {
+      "coeff": -0.02,
+      "accuracy": 0.5476930240954463,
+      "signal_nonzero": 408,
+      "repairs": 12,
+      "new_errors": 20,
+      "interval": [
+        -0.0040812478875155295,
+        0.0004531541359435106
+      ]
+    },
+    "paxg_delayed": {
+      "coeff": -0.02,
+      "accuracy": 0.5490518546477995,
+      "signal_nonzero": 409,
+      "repairs": 15,
+      "new_errors": 17,
+      "interval": [
+        -0.002481701104338278,
+        0.001599977744770787
+      ]
+    },
+    "ten_only": {
+      "coeff": 0.02,
+      "accuracy": 0.5503790940309101,
+      "signal_nonzero": 415,
+      "repairs": 21,
+      "new_errors": 17,
+      "interval": [
+        -0.0011226523506806516,
+        0.0030373887783856873
+      ]
+    },
+    "outer_only": {
+      "coeff": -0.02,
+      "accuracy": 0.5503790940309101,
+      "signal_nonzero": 415,
+      "repairs": 21,
+      "new_errors": 17,
+      "interval": [
+        -0.0011226523506806516,
+        0.0030373887783856873
+      ]
+    }
+  }
+}
