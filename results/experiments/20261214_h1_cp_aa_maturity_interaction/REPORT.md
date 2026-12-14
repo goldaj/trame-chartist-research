@@ -1,0 +1,5 @@
+# H+1 : le différentiel de pente AA ne se sépare pas du témoin d’âge
+
+Sur 26 279 heures MONITOR 2019–21, les quatre taux sont admissibles simultanément sur **5 880 heures** (245 dates de référence distinctes). CUT vaut **55,964 %** sur tout le lot (55,698 % sur le masque). Le différentiel entre pentes AA financier et non financier donne **55,994 %** sur tout le lot, contre **55,986 %** pour l'âge seul. Le différentiel répare 98 erreurs et en introduit 92 ; intervalle 5–95 % en blocs mensuels **[−0,035 ; +0,107] point** face à CUT. La fusion perd au total (204 réparations contre 217 dégradations). Aucune supériorité robuste et aucune sélection de modèle.
+
+Jointure conservatrice, aucune valeur imputée, date nominale de publication distincte de première réception. Le support couvre environ 22,4 % de MONITOR, sans transformer les heures répétées en publications distinctes. L'intervalle en blocs évalue l'écart sur MONITOR, pas une confirmation. Réserve fermée. Empreintes et chemins d’entrée en arguments dans le code. `OPENBLAS_NUM_THREADS=1 python run.py CUT.npz CP90.csv CP30.csv`.
