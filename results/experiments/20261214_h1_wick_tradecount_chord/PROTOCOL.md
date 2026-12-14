@@ -1,0 +1,3 @@
+# H+1 : accord entre asymétrie des mèches et rang d'activité
+
+Sur chacune des douze dernières heures Kraken closes, mesurer en log la mèche basse moins la mèche haute, divisée par l'étendue (zéro si plate). Token = contraste (produit moyen) entre l'asymétrie et le rang centré du nombre d'exécutions à l'intérieur de la fenêtre. Témoins unidimensionnels : rang par volume en BTC, rotation circulaire fixe de six heures des rangs d'activité, mèche moyenne seule. Sortie CUT ajustée par un seul coefficient ridge 0,03 sans intercept. TRAIN 2017–19 puis 2020, labels strictement clos ; comparaison appariée 2020/2021, chiffres et bornes mensuelles, aucune réserve. Origines à trous laissées à CUT, mêmes origines chez les variantes.
