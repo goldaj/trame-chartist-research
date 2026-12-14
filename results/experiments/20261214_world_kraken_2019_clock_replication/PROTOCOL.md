@@ -1,0 +1,3 @@
+# WORLD — réplication Kraken avec seuil gelé
+
+Même méthode que 2016, une autre date : 17 janvier 2019, 12h00–13h00 UTC, BTC/USD spot. Deux GET bornés, aucun nouvel essai après échec HTTP. Seuil 0,5 µs fixé avant calcul. Décompter les couples (prix, quantité) uniques sur chaque côté sans tenir compte des heures ; seuil appliqué ensuite, pas d'appariement corrigé par offset appris. Vérifier si la page de 500 Trades atteint ou dépasse la fin de fenêtre ; si non, contrôle de complétude non passé, ne pas qualifier une réplication complète. Comparer les horloges exactes de publication et de marché, sans inférer de délai de réception. Aucun modèle, aucun score ou ouverture de la réserve.
