@@ -1,0 +1,3 @@
+# VALID · Résolution du témoin de permutation sur quatre quarts
+
+Pour chaque condition donnée par les 24 ordres d’amplitude stricts et les 16 signes binaires, énumérer les 24 ordres de volume. Mesurer la centricité exacte et la granularité du test bilatéral du produit de rangs pondéré (défini dans le dossier GRAM). Vérifier que renverser les **rangs** de volume, pas les temps, inverse chaque produit. La queue bilatérale inclusive compte chaque permutation avec |I|≥|I_obs|. Compter la fraction de cellules ayant au moins un niveau ≤5 %, et la distribution du plus petit niveau atteignable par cellule. Ce témoin concerne une fenêtre et un modèle d’alignement échangeable, pas l’existence d’une preuve agrégée sur plusieurs fenêtres. Aucun prix, aucun label.
