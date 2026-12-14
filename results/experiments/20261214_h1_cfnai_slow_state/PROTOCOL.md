@@ -1,0 +1,3 @@
+# H+1 : transférer le régime lent CFNAI
+
+Transférer le [pilote quotidien continu](../20261214_d1_cfnai_slow_state/PROTOCOL.md) à CUT sur la grille horaire, avec garde premier minuit New York après la date certaine, convertie en UTC. Niveau, révision, âge, niveau retardé d’une édition, 45 jours au plus, un coefficient par bras, poids total égal par édition et L2 .03, aucun apprentissage sur test. Scores annuels 2020/2021, Brier et bascules ; blocs de publication plutôt que rééchantillonnage des heures. Cohorte de référence pleine, repli CUT si manque. Aucun seuil choisi sur test, aucun score de rentabilité, réserve fermée.
