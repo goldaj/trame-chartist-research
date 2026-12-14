@@ -1,0 +1,3 @@
+# Protocole avant rejeu
+
+Même menu 8 et mêmes 354 origines 2021 du [placebo conjoint](../20261214_valid_d1_joint_oracle_placebo/REPORT.md), sans nouveau fit. Au lieu de mélanger chaque strate, effectuer une rotation uniforme parmi tous les décalages circulaires du vecteur conjoint d’activation dans l’ordre chronologique de chaque mois × signe de TWIN. B=4 096, graine 17. Tester l’égalité exacte des comptages de vecteurs, de leurs transitions cycliques et des statistiques observées avant rotation. Les espacements de calendrier ne sont pas positivement préservés (filtre par verdict). Comparer quantiles du plafond, fraction supérieure/égale, et pire concentration par semestre×label. Aucun score temps réel, aucune réserve ouverte, un CPU sous 60 s.
