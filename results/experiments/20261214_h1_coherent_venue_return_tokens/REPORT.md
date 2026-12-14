@@ -1,0 +1,7 @@
+# H+1 · Deux places cohérentes ne regagnent aucune activation au dernier pas
+
+Sur **8 709 origines 2021** appariées, Bitstamp BTC/USD et Binance BTC/USDT donnent un token différent dans **630** fenêtres. Permettre de mélanger leurs observations pas par pas ajoute des résultats réalisables dans **75** fenêtres : dont **20** avec absence nouvelle, **21** avec un signe de retour au pas final jusque-là absent (dont **12** où un autre signe au même pas existait déjà). Ces catégories se recouvrent.
+
+**172** origines ont une activation certaine au dernier pas avec les deux trajectoires de place, et **les mêmes 172** si on permet le mélange. Le remplacement de l'enveloppe par les traces cohérentes ne regagne donc **aucune erreur CUT** sur le critère annoncé. Le plafond de ce delta reste celui du repère sur les 8 760 heures : **53,807 %**. Ce n'est pas le score d'un modèle.
+
+L'égalité ne vaut pas en général : les suites de symboles (−2,1,−2,0) et (1,0,−2,0) ferment toutes deux au pas 4, signe négatif ; un mélange des deux premières lettres (−2,0) ferme déjà au pas 2. Le terme 1 désigne ici une observation intermédiaire sans excursion ni retour. Sur le réel, chaque place a sa propre ancre et ses unités, et un mélange n'est pas une trajectoire attestée. 4 closes Binance non canoniques exclues ; pas d'horloge de réception, de fit ni d'accès à la réserve. Précontrôle : une coquille d'échelle dans la fixture a été corrigée avant lecture des données et les trois assertions ont passé. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
