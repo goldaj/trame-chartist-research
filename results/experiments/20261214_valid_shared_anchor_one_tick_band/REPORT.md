@@ -1,0 +1,7 @@
+# VALID · Une bande d'un tick certifie des retours, sans avantage de l'ancre partagée sur trois pas
+
+Sur **2 744** fenêtres synthétiques de trois pas, l'énumération indépendante retrouve les **160 absences certaines gagnées** sous retour exact dans [GRAM](../20261214_gram_shared_anchor_return_certificates/REPORT.md). Avec la bande de retour **±1**, fixée avant test, **44 fenêtres** ont un retour certain (contre zéro en exact). Mais ces **44** sont certaines aussi lorsque l'ancre varie librement à chaque pas. Partager l'ancre certifie encore **68 absences** qui ne l'étaient pas, et réduit l'ensemble des résultats possibles sur **928** fenêtres.
+
+La bande change l'ensemble réalisable dans **1 494 cas**. En exact, 720 absences certaines et 2 024 ambiguïtés ; avec la bande, 160 absences certaines, 44 fermetures et 2 540 ambiguïtés. Dans les 44 cas de retour certain à k, l'observation à k est nécessairement 0 sans rayon : c'est l'unique point à un tick ou moins de toutes les ancres −1, 0, 1. Exemple : observations (−3,−3,0) ; tout trajet a une excursion négative puis un premier retour au pas 3. La condition terminale seule ne garantit ni excursion ni premier retour.
+
+Ne pas généraliser l'égalité des deux témoins pour les fermetures au-delà de trois pas ; une collision de quatre pas peut être vérifiée séparément avant toute étude marché. Aucun prix, modèle, label, score ou accès à la réserve. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
