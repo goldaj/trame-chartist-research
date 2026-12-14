@@ -1,0 +1,5 @@
+# VALID · La largeur suffit-elle à prévoir la prochaine synchronisation ?
+
+Reprendre l'automate GRAM de cinq niveaux saturants avec silence rapprochant de 2. État ouvert = intervalle d'images extrêmes, état fermé absorbant (le premier temps seul est l'objet). À partir de [0,4], énumérer les états accessibles puis minimiser l'automate par raffinement de partitions : deux états sont équivalents si tous les suffixes communs donnent le même instant de première fermeture ou restent ouverts. Vérifier indépendamment chaque paire par recherche en largeur du plus court suffixe qui donne une fermeture dans un seul des deux bras ; conserver aussi un exemple à largeur identique. Pour deux états ouverts, le niveau de première fermeture est déjà une fonction de la dernière lettre.
+
+Rapporter nombre d'états, classes, jusqu'à quelle profondeur une coupe naïve par largeur paraît valide et pourquoi l'égalité des extrêmes ne saurait être remplacée par un compteur de longueur. Ne pas parler de prédiction du prix ; c'est une borne symbolique. Aucune donnée, score, modèle ou réserve. Verrou VALID, un seul fil CPU, ≤60 s.
