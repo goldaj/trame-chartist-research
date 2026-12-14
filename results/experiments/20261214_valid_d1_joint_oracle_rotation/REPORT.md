@@ -1,0 +1,7 @@
+# L’ordre local des votes ne change pas le verdict du placebo J+1
+
+Le plafond réel est **97,462 %** sur les mêmes 354 origines 2021. Une rotation conjointe par mois et verdict de TWIN, qui conserve l’ordre et les transitions cycliques des vecteurs dans chaque strate, atteint **97,749 % en médiane** (5–95 % : 96,887–98,860 %). **70,97 %** des rotations égalent ou dépassent le réel, contre **70,95 %** pour les permutations sans conservation de l’ordre. Le pire nombre d’erreurs communes dans une cellule semestre×label vaut 5, quantiles 5–95 % du témoin 2–5.
+
+Cela ne veut pas dire que l’ordre n’a aucun pouvoir prédictif : les vrais écarts entre jours sont rompus par le regroupement des verdicts, et la rotation est un diagnostic rétroactif. Cela écarte la nécessité de raffiner encore ce placebo pour interpréter ce plafond sur ce lot. Priorité : nouvelles caractéristiques véritablement observables au moment de convertir un désaccord en choix. Aucun nouveau fit, score causal ni accès à la réserve.
+
+[Protocole](PROTOCOL.md) · [Code](check.py) · [Agrégats](metrics.json). Même appel que [le placebo conjoint](../20261214_valid_d1_joint_oracle_placebo/REPORT.md), graine 17 ; vérification de conservation des transitions dans chacun des 4 096 tirages.
