@@ -1,0 +1,7 @@
+# GRAM · Le créneau le plus ambigu n’est pas toujours celui qui tranche le signe
+
+Raffiner un créneau en deux sous-créneaux consécutifs rend fixes les contributions entre eux. La demi-largeur baisse exactement de **B₁S₂+B₂S₁**, et les bornes se resserrent sans dépasser l’intervalle initial. Révéler complètement l’ordre d’un seul créneau enlève **B×S** à la demi-largeur. À coût égal, maximiser ce produit minimise donc la largeur restante ; cela ne maximise pas forcément la certitude du signe obtenue.
+
+Sur **4 096** mots synthétiques, les 12 288 vérifications de raffinement confirment l’inclusion. Parmi 1 488 intervalles initialement ambigus, 720 peuvent être tranchés en détaillant un créneau. Dans **44** mots, détailler l’un des créneaux les plus larges ne tranche pas, mais détailler un autre oui : exemple [0,12] → [0,4] en levant la plus grande incertitude, contre [4,12] en levant une plus petite. Le second ordre observé pousse le centre du bon côté ; il est impossible à connaître avant collecte.
+
+Préférer B×S à un choix uniforme pour un objectif de **réduction d’incertitude** n’autorise pas à changer rétrospectivement les dates d’une collecte ni à promettre plus de prédictions correctes. Aucun fit ni score. `node run.js` · [Protocole](PROTOCOL.md) · [Métriques et exemple](metrics.json).
