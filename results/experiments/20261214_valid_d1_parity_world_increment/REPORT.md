@@ -1,0 +1,7 @@
+# VALID : un token monde ajoute 32 réparations possibles, sans mieux les cibler
+
+Sur **354 jours communs de 2021**, la parité seule donne un plafond de **79,962 %** (84 erreurs réparables). En ajoutant le token conjoint BTC/ETH/PAXG, le plafond passe à **88,966 %** : 32 nouvelles réparations possibles. TWIN seul : 56,255 % sur ce même lot. Les deux familles ne sont donc pas redondantes, mais le bras monde change la décision 166 fois et en dégrade 95. L'oracle connaît déjà chaque réponse.
+
+Au même nombre d'activations par mois et direction TWIN, le placebo ajoute **+9,550 points en médiane** (P5–95 +8,123 à +11,221), contre **+9,004 points** pour le token. Le gain de couverture ne démontre ni meilleur ciblage ni routeur causal utile. Une réparation « nouvelle » est une erreur où l'ancien menu entier échoue et le nouveau bras a raison, pas une correction que le système saurait sélectionner. Aucun seuil validé, aucun nouveau modèle, aucune réserve ouverte.
+
+Rejouer `python check.py <check.py du menu parité> world_replay.py <sorties gelées TWIN> <ETHUSD Kraken pré-2022> <dossier Bitstamp 2017–21> <XBTUSD Kraken pré-2022> <archives BTCUSDT> <1er dossier ETHUSDT> <2e dossier ETHUSDT> <archives PAXGUSDT> <archive ETHUSDT juillet 2021>`. Utiliser le [menu parité](../20261214_valid_d1_parity_four_expert_union/check.py) tel quel. Les scripts contrôlent leurs entrées et les checksums Binance ; prix et prédictions par cas non publiés.
