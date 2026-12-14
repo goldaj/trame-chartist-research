@@ -1,0 +1,7 @@
+# GRAM · Soustraire deux rangs n’est pas encore une interaction
+
+Le signal testé à [H+1](../20261214_h1_paired_flow_hysteresis/REPORT.md) et [J+1](../20261214_d1_paired_flow_hysteresis/REPORT.md) vaut exactement (V−P)/12. V et P sont des sommes séparées de rangs de volume et d’amplitude, chacune pondérée par le signe tardif. Il compare deux caractéristiques, mais ne retient pas quelles paires sont conjointement concordantes.
+
+Le produit des deux signes de comparaison, pondéré de la même façon, ne se décompose pas ainsi : la différence mixte sur un rectangle de quatre cas vaut 4 (non normalisé), alors qu’elle vaudrait zéro pour toute somme de fonctions séparées. Sur **9 216** séquences de quatre rangs, **636 des 784** groupes à signes, V et P fixés ont plusieurs valeurs de produit. Exemple à signes tous négatifs : P = V = −4 dans les deux cas, mais produit total −6 ou −2. Les données de la fixture et les rangs sont dans [metrics.json](metrics.json).
+
+Changer l’échelle de chaque série sans changer son ordre conserve le produit. Ce n’est ni une qualification de marché ni une réparation du décodeur ; un essai à même support devrait comparer le produit aux composants seuls et au produit sur volume réaligné. `node run.js` · [Protocole](PROTOCOL.md).
