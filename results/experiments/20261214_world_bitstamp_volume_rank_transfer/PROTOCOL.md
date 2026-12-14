@@ -1,0 +1,3 @@
+# WORLD : d’où vient le déséquilibre de rangs de volume ?
+
+Bitstamp ETH/USD et ETH/BTC 2018–21. Appliquer le CDF empirique 2018–19 de chaque paire à son propre volume quotidien, puis mesurer indépendamment le déplacement de ses rangs en 2020/21. Contrôle : rang local par rapport aux 28 jours strictement précédents de la même série. Rapporter par année, weekend et jours ouvrés : médianes de rang, fréquence ETH/BTC > ETH/USD, part des volumes au-delà du maximum WARM. Comparer les classements sans affirmer une unité commune pour l'archive ni utiliser les prix, réponses ou potentiel d'ordre. Exactitude de calendrier avant calcul. Réserve fermée.
