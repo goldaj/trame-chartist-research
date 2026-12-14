@@ -1,0 +1,5 @@
+# Verrou de parités : l'ordre reste identifiable
+
+Énumération de 29 523 mots ternaires de longueur 1 à 9. À longueur 6, 10 des 276 classes de préfixes à risque (même durée, histogramme, extrémités, bigrammes linéaires) mélangent passage et non passage. Exemple : `000202` ne ferme pas le verrou emboîté, `002002` le ferme au dernier événement. À longueur 9, 228/1 856 classes sont mixtes. Les états du témoin n'utilisent ni le futur ni un mot déjà terminé : les préfixes qui avaient émis plus tôt et ceux finissant par une pause sont exclus du test d'émission instantanée.
+
+Sur les 19 683 mots de longueur 9, 4 264 (21,66 %) ont émis un premier token avant ou à la fin de la fenêtre. La condition de fermeture opposée a le même nombre agrégé mais pas les mêmes émissions (exemple minimal `0220` vs `0202`). Invariances d'append, de miroir et de pause initiale exécutées pour chaque mot émetteur ; les pauses ne changent pas le rang de l'événement. Ne pas confondre corpus ternaire exhaustif et fréquence sur marché. Aucun score BTC. Reproduction : `python gram_parity_mirror_latch.py`.
