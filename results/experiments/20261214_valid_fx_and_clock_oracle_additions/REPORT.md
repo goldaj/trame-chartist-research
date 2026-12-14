@@ -1,0 +1,7 @@
+# VALID · Ni retard d’horloge ni yen/franc n’enrichissent le menu sur erreurs communes
+Protocole préalable 1432fe8a9144bba17f0ef165ef929311d19990e8. Rejeu exact des deux expériences, 235 candidats H+1 et 209 J+1 du registre natif. Aucun modèle refait hors spécification ni sélection de retard.
+
+- **H+1**, 8 759 origines en 2021 : 2 083 désaccords potentiels non exploités, c’est-à-dire origines d’unanimité native sur le support apparié, dont 889 erreurs. L’horloge originale produit 4 réparations/3 dégradations ; les deux horloges artificielles font chacune 4/2. Trois des quatre réparations du bras natif se retrouvent aussi dans au moins un contrôle retardé. Après le témoin sans ordre, une correction unique seulement pour deux dommages. Le témoin stratifié de budget égale ou dépasse ce gain oracle additionnel dans 78,0 % des tirages. Les horloges retardées sont des témoins, pas des candidats ajoutés.
+- **J+1**, 730 jours 2020–21 : sur 36 jours appariés et unanimes dont 15 erreurs, le croisement seul change deux décisions, une bonne et une mauvaise. Le gain théorique d’une correction (0,126 pp) est la médiane du témoin de même budget ; la règle réelle fait 56,378 % vs TWIN 56,403 %. Les deux champs FX ensemble ne changent aucune décision dans cette zone.
+
+On ne promeut aucune branche : les corrections réellement distinctes ne dépassent pas les témoins, et un supplément de plafond ne vaut pas une amélioration directionnelle. Aucune valeur unitaire ni réserve.
