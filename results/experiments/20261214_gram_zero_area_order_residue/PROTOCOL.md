@@ -1,0 +1,3 @@
+# GRAM · Résidu d’ordre quand l’aire s’annule
+
+Synthétique uniquement : chemins sur la grille à pas R,L,U,D ; à la première fermeture de position (0,0), annuler uniquement les pas inverses contigus par pile. Le résidu non vide avec aire signée nulle définit un token, pas une direction de prix. Énumérer tous les premiers retours de longueur paire 2 à 10. Chercher des collisions avec les témoins longueur, aire nulle, histogramme, premier et dernier pas, puis bigrammes linéaires. Comparer à témoin « au moins un virage », et contrôle append + symétrie du quadrillage. Compter bornes, témoins qui séparent ou non, et preuve de l'exemple minimal dans le périmètre. Rien sur les observations futures au moment de la clôture ; aucun prix, aucun fit, aucun score BTC.
