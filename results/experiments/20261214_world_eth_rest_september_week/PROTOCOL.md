@@ -1,0 +1,3 @@
+# WORLD · Qualifier septembre ETH par réponses courtes
+
+L’archive mensuelle REST en septembre 2019 a été interrompue (HTTP 200 partiel). Essayer deux fenêtres disjointes du 24–27 et du 28–30 septembre 2019, maximum 8 s par requête avec kline horaire USDT ETH, sans authentification ni retry. Si JSON complet, vérifier longueur attendue, pas UTC strict, durée 3600 s−1 ms, prix OHLC positifs et invariants, calculer empreintes et vérifier les jointures si les deux réussissent et en direction d’octobre 1h si directement adjacente. Une page courte réussie ne valide pas le mois entier ni les volumes ; pas de fit, pas de réserve.
