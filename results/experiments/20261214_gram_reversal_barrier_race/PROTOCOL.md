@@ -1,0 +1,3 @@
+# Course entre oscillation et déplacement
+
+Sur des pas ternaires, mémoriser deux dates d’événement : deuxième changement de signe entre pas non nuls, et premier cumul signé égal à ±2. Le franchissement de l’un ne remet pas l’autre à zéro. Fermer au premier instant où les deux dates sont connues et dire lequel est arrivé d’abord, ou égalité. Tester exhaustivement 3⁸ mots, à durée et histogramme du préfixe constants ; témoin permutation des deux premiers pas non nuls du préfixe, sans bouger les zéros ni lire après la frontière de référence. Distinguer une opposition de lettres au même front d’un déplacement ou d’une absence de front. Vérifier l’invariance à tous les suffixes d’un pas et la symétrie par renversement du signe. Aucun marché, aucune précision de prévision.
