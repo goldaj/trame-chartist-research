@@ -2,9 +2,9 @@
 
 [Protocole](PROTOCOL.md) · [Inventaire reproductible](inventory.py) · [Instantané audité](https://github.com/goldaj/trame-chartist-research/tree/9a36794b858a3a8cb605e88c2f3aa98447f4b132).
 
-## Point de lecture du 14 décembre, 05 h 35 UTC
+## Point de lecture du 14 décembre, 06 h 05 UTC
 
-**3 770 rapports sur 4 163** du corpus gelé sont maintenant lus en entier et fichés, en complément de l'inventaire automatisé et de la synthèse initiale ci-dessous. Derniers lots : [3751–3760](reading/0333.md) et [3761–3770](reading/0334.md) ; dernière synthèse transversale : [3601–3750](reading/SYNTHESIS_3601_3750.md). Le prochain rapport non fiché est le rang 3771. Ce compteur n'est ni un nombre de grammaires ni un nombre d'ajustements.
+**3 780 rapports sur 4 163** du corpus gelé sont maintenant lus en entier et fichés, en complément de l'inventaire automatisé et de la synthèse initiale ci-dessous. Derniers lots : [3761–3770](reading/0334.md) et [3771–3780](reading/0335.md) ; dernière synthèse transversale : [3601–3750](reading/SYNTHESIS_3601_3750.md). Le prochain rapport non fiché est le rang 3781. Ce compteur n'est ni un nombre de grammaires ni un nombre d'ajustements.
 
 **Contrôle de preuve à retenir :** [quatre journées](reading/0314.md) ne peuvent atteindre une résolution unilatérale de 5 % sous le test de signe idéal par journée, même avec toutes les journées favorables. Pour un score nominal de 62 %, le scénario Wilson idéal demande environ 1 624 cas effectifs à performance fixée, ou 3 687 pour viser 80 % de puissance. Ce ne sont ni des tailles garanties ni une autorisation d’ouvrir la réserve. Le prochain signal doit d’abord corriger des erreurs sur plus de dates indépendantes ; multiplier les fenêtres des mêmes journées ne les remplace pas.
 
