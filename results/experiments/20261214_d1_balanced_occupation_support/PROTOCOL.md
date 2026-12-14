@@ -1,0 +1,3 @@
+# Protocole avant prévol
+
+Transposer le [filtre horaire](../20261214_h1_balanced_occupation_support/REPORT.md) J+1 : sept blocs contigus de 3 h depuis minuit du jour précédent jusqu’à 21:00 UTC, garde de trois heures, Kraken BTC spot. Alphabet signe et amplitude au-dessus de la médiane des corps non nuls de blocs 2017–19, aucune valeur d’évaluation pour déterminer cet alphabet. Comptes de fronts simples, bicanaux de niveau et équilibrés, et du résidu du signe de l’aire vs extrêmes à même front. Même fenêtre et même calendrier des origines 2020/21, aucun remplissage. Si le résidu n’a pas ≥30 origines sur ≥8 semaines par année, pas d’ajustement spécifique. Lire uniquement l’horloge de TWIN, pas de labels ni scores ni réserve. Un CPU ≤60 s.
