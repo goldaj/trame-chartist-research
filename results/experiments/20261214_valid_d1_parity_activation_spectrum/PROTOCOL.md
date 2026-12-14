@@ -1,0 +1,3 @@
+# VALID : où se cachent les corrections de l'oracle des quatre experts ?
+
+Rejouer les quatre sorties gelées et le lot apparié de 361 journées 2021 du rapport `20261214_valid_d1_parity_four_expert_union`. Partitionner a priori par nombre d’experts (0, 1, 2, 3, 4) qui renversent TWIN. Publier effectifs, erreurs TWIN parmi ces dates et résultats de règles de quorum 1, 2, 3, 4, toutes rapportées (aucun choix post hoc). Mesurer le caractère strictement redondant ou non de l'expert Kraken entraîné sur 2020 en séparant ses renversements exclusifs bons et mauvais. Lactest par trimestre : signe du gain d’un quorum de deux préspécifié, aucun ordre, aucun nouvel entraînement, aucune réserve.
