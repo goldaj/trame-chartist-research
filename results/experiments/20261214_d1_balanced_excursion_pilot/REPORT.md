@@ -1,0 +1,5 @@
+# J+1 · Deux excursions opposées : couverture trop faible
+
+361 origines Binance 2021 appariées à TWIN (55,997 %). Excursions fermées aux deux tiers ou plus : 3 activations (0,83 %), 2 réparations et 1 dégât ; 56,263 %, IC95 % du gain [−0,055 ; +0,802] points. Le vote inverse et la dernière tranche sont égaux à TWIN sur cette activation. Sans le filtre de fermeture, 63 activations, 17 réparations/15 dégâts et 56,559 %, IC95 % [−1,961 ; +3,365] points. Plafond sur les 1 826 jours avec repli TWIN : 54,622 % strict et 56,512 % sans filtre. Le passage à deux boucles fermées n'apporte donc pas de gain fiable et couvre trop peu d'erreurs. Pas de promotion ni réajustement sur ce lot.
+
+Précontrôle UTC (trois fixtures), tests du miroir, du seuil et d'invariance du préfixe et vérifications des empreintes acceptés. Pas d'entraînement ni accès aux observations réservées, pas de séries par cas publiées. Reproduction : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 timeout 60 python d1_balanced_excursion_pilot.py TWIN.npz DOSSIER_ARCHIVES_BINANCE [ARCHIVES_COMPLÉMENTAIRES]`.
