@@ -1,0 +1,1 @@
+Qualifier les positions FR2004 par titre Treasury autour du passage au nouveau benchmark. Comparer position dans une émission nommée, position benchmark variable et somme ancien+nouveau, séparer annonce/règlement/semaine observée/publication. Un exemple synthétique à exposition totale fixe et les constats d’époque de la Fed. Pas de série prête à l'emploi ni BTC.
