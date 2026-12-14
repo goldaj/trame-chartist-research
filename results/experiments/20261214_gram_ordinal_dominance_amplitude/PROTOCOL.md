@@ -1,0 +1,3 @@
+# Dominance ordinale : l’amplitude lève-t-elle l’équivalence avec la moyenne ?
+
+Rejouer les [deux triplets disjoints](../20261214_gram_ordinal_block_dominance/PROTOCOL.md) sur 5⁶ chemins d’amplitude −2, −1, 0, 1, 2. Garder la frontière réelle |rang|≥3. À cette même date, comparer au signe de la moyenne et au rang de la version qui conserve seulement les signes de pas. En second contrôle, grossir un seul pas d’amplitude maximale de deux unités, règle premier index en cas d’égalité décidée sur le préfixe arrêté : même durée et même signe des pas ; ne pas recalcule­rer le premier front. Compter inversions de lettres et neutralisations. Aucune valeur BTC, aucun fit.
