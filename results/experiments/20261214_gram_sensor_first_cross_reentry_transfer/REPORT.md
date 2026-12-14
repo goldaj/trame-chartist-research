@@ -1,0 +1,5 @@
+# GRAM : les vraies réintégrations ne survivent pas au même encodage
+
+Sans refaire l'optimisation, deux lectures exactes et 117 649 chemins synthétiques. Le premier franchissement ±4 est déterminé sur **10 290** chemins avec le fixe, **12 348** avec l'alternance. Quand on exige en plus le rang du premier retour dans [−1,+1], ou son absence, ces chiffres tombent à **4 404** et **6 855** chemins qui ont franchi. **Aucun des 3 998 retours réels** n'est entièrement reconnaissable dans l'une ou l'autre version. Les cas certifiés parmi les franchissements sont donc uniquement ceux sans retour.
+
+Ce verdict ne donne pas une borne pour toutes les politiques ciblant le retour : les deux politiques testées ont été optimisées pour le franchissement seul. La prochaine expérience doit mettre le retour dans l'objectif dès le départ, puis demander s'il faut une troisième lecture ou un symbole différent. L'augmentation apparente du nombre de structures du token n'ajoute pas nécessairement d'information sur le phénomène recherché. Aucun score directionnel, pas de BTC utilisé ; `node run.js`.
