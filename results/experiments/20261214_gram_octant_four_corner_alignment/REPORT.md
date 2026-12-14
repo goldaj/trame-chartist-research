@@ -1,0 +1,7 @@
+# GRAM · Les quatre coins sont une table de signes coïncidents
+
+Sans lettres d’axe, entourer strictement l’origine demande les quatre diagonales. Sur **524 288 préfixes** (65 536 mots), le calcul géométrique est identique à vérifier les quatre cases non vides de la table des signes. La grammaire n’a pas besoin d’une mesure d’angle : son information propre est l’alignement entre les signes, et le découpage ajoute l’heure du premier préfixe complet.
+
+Pour une longueur n et des marges p, q de signes positifs, poser d = nombre de paires ++. Les quatre effectifs sont d, p−d, q−d et n−p−q+d. Sans appariement, d varie de max(0,p+q−n) à min(p,q). À la borne basse, au moins une des cases ++ ou −− est vide, donc aucune marge ne garantit la fermeture. Sur 255 cas (n=4…8), 55 la permettent, zéro ne la garantit. Exemple : 4 « ++ » puis 4 « −− » ne ferment pas ; 3 « ++ », 3 « −− », 1 « +− », 1 « −+ » ferment, avec exactement les mêmes marges.
+
+Pour un prochain témoin, conserver heure de décision, longueur, et table conjointe en détruisant seulement l’ordre de la table dans la fenêtre. Un contrôle qui détruit les coïncidences n’isole pas le découpage. Ceci explique la représentation, pas le score BTC ; les zéros et directions d’axe relèvent du parseur général. `node run.js` · [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
