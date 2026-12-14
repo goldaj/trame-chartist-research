@@ -1,0 +1,3 @@
+# GRAM : premier seuil et groupe au même horodatage
+
+Pour un solde initial strictement intérieur à ±2, traiter 1 à 5 incréments signés dans un paquet à ordre inconnu. Relever les premiers côtés possibles ou l’absence de franchissement, par propagation exacte sur le multiensemble, et vérifier contre énumération des permutations pour les incréments −3,−2,−1,+1,+2,+3. Comparer à l’abstraction atomique (seul le solde post-paquet est observable), et à deux ordres extrêmes (tous négatifs avant les positifs ou inverse). Chercher exemples de faux premier côté et franchissements invisibles par le solde, en séparant sémantique transactionnelle incertaine et paquet atomique certifié. Aucun marché, aucune cible.
