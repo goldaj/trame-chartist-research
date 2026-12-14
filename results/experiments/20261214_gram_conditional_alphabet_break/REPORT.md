@@ -1,0 +1,7 @@
+# Un alphabet conditionné à la lettre précédente découpe autrement sans retourner le signe brut
+
+Sur **19 683 mots ternaires**, le dictionnaire figé sur les cinq premiers caractères provoque **12 876** fermetures à la première transition inconnue dont la lettre est déjà connue globalement. Apprendre les transitions à l’envers change 8 562 fronts ou expirations (43,50 %) ; guetter une lettre inconnue globalement en change 17 280 (87,79 %). À histogramme des cinq lettres, dernière lettre TRAIN et suite lue identiques, modifier l’ordre du préfixe change le front dans **2 409 classes sur 3 645**.
+
+Au même front, l’« innovation » est nulle ou change la neutralité du signe brut dans 3 542 cas, mais **ne produit aucune inversion stricte**. Ce dernier point découle de l’alphabet borné : le signe d’un `±1` ne peut s’inverser en retranchant une moyenne de valeurs entre −1 et +1. En revanche, le témoin centré sur l’alphabet marginal s’inverse strictement 434 fois par rapport à l’innovation conditionnelle. Modification du suffixe et miroir préservent les fronts. La fenêtre contient du contenu d’ordre pour décider **où couper** ; il reste à établir que la lettre obtenue aide à prévoir le marché.
+
+[Protocole](PROTOCOL.md) · [Code](check.py) · [Comptes](metrics.json). `python check.py`, <1 s. Synthétique uniquement, aucune donnée BTC ni réserve.
