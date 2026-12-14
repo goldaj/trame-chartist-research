@@ -1,0 +1,3 @@
+# WORLD : qualification croisée sur les 120 heures ETH de septembre 2019
+
+Utiliser uniquement les deux pages REST Binance ETHUSDT déjà acquises (26–27 puis 28–30 septembre) et la bougie minute BTCUSD Bitstamp 2019 déjà gelée. Reconstruire BTC H1 par 60 minutes distinctes et consécutives, sans remplissage. Comparer les signes par heure UTC au même index d'ouverture, et la sensibilité à un seul décalage d'une heure de l'une des deux sources. Compter les fenêtres de 24 h à garde d'une heure réellement disponibles après la frontière, sans utiliser octobre non restauré. Aucune évaluation future, l’actif, la venue et le numéraire diffèrent ; plutôt vérifier la faisabilité d'un afflux WARM que déduire une relation de prix. Ne rien ouvrir de 2022–26.
