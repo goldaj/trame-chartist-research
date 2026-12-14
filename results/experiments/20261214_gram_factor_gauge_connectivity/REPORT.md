@@ -1,0 +1,7 @@
+# GRAM — Deux constituants vus ne garantissent pas la recombinaison
+
+Pour un produit de deux signes latents et aucun bruit, une paire inédite est identifiable **si et seulement si** ses deux constituants sont dans la même composante. Le produit des signes le long du chemin donne la valeur. Si les constituants sont séparés, retourner tous les signes dans une seule composante conserve toutes les observations mais inverse la réponse. Une boucle dont le produit des arêtes vaut −1 est incohérente. Ajouter des arêtes cohérentes peut certifier de nouvelles paires sans remettre en cause les certificats antérieurs.
+
+Le contrôle exhaustif compare les 729 graphes possibles aux 32 assignements latents chacun : 561 états cohérents, 168 incohérents rejetés, 576 paires inédites certifiées sur 1314 cas compatibles et 192 faux certificats pour le témoin « les deux constituants ont déjà été vus ». La fixture d'arrivée du pont passe avant/après et rejette la boucle de signe contraire. Rejeu `python run.py` ; gel `e1aebed8f0306f6ea140c01297e785a3989ac343`.
+
+Application prudente : tester une grammaire compositionnelle par retrait de ponts entre familles, pas seulement retrait de paires ; publier séparément couverture structurelle et prédiction. En présence de signes bruités, ce résultat ne garantit ni fiabilité ni score de marché ; le refus de tout cycle incohérent peut être trop strict. Pas de BTC utilisé.
