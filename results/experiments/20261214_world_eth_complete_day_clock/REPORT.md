@@ -1,0 +1,5 @@
+# WORLD · Même couverture à l’unité près ne signifie pas mêmes dates
+
+Sur les fenêtres ETHUSDT de 24 heures avec une heure de marge, **354 à 356 dates** sont utilisables selon l’origine, en 2020 comme en 2021. À minuit UTC : **356/364** et **356/363**. Mais seulement **348** et **349** sont utilisables à **tous** les ancrages, soit 8 et 7 dates de moins qu’à minuit. Il suffit de déplacer la fenêtre pour changer la composition de la cohorte sans grand changement de taille. Pour comparer des découpages décalés, joindre leurs dates exactes plutôt que comparer les totaux ou présumer une couverture identique.
+
+20 et 17 heures absentes ou non nominales sur l’année civile respective, dont 3 et 4 bougies observées mais de longueur non nominale. Toutes les mesures sont conditionnelles aux dates intérieures (deux premiers jours écartés pour chaque année, convention prudente explicite) et à ETH seul ; vérifier ensuite le support BTC. Aucun score prédictif ni lecture de labels. Rejouer `python run.py ZIP_2020 ZIP_2021 ZIP_JUIL2021` avec les 24 archives épinglées.
