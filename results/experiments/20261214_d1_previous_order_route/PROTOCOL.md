@@ -1,0 +1,3 @@
+# J+1 : le motif ABA du précédent token apporte-t-il quelque chose ?
+
+Dans le [découpage dynamique existant](../20261214_d1_previous_token_routing/PROTOCOL.md), ajouter seul le bras syntaxique : règle déplacement quand le précédent segment clos contient au moins deux changements entre signes actifs (ABA quelconque), règle oscillation autrement. Témoin qui permute seulement les deux premiers pas du précédent segment avant de choisir la prochaine règle ; mêmes observations, amorce et expiration. Comparer à règle histogramme (deux signes), sans retoucher la représentation finale ni le TWIN. Même dates/coef par bras, Brier, BA, Q05 mois et décisions ; expliquer si la cadence bouge. Pas de réserve, pas de signal par cas.
