@@ -1,0 +1,5 @@
+# VALID : les 21 erreurs communes de l’oracle J+1
+
+Sur 354 jours, le meilleur choix après coup manque encore **9 baisses et 12 hausses**. Par trimestre : 3, 4, 9 et 5 erreurs communes. Les cinq bras ne sont ni constants ni exactement opposés par paire. La contribution exclusive vaut **9 / 1 / 3** pour les trois bras parité (Bitstamp long, Kraken long, Bitstamp court), **18** pour le token monde et **18** pour le canal autonome. Un seul bras ne dépasse pas 76,18 % même avec le droit de rester à TWIN. La meilleure coalition descriptive de trois (Bitstamp long, monde et canal) atteint 92,95 % ; ce choix est fait après lecture et n'est pas à promouvoir sans gel et transfert.
+
+La difficulté restante a deux dimensions : obtenir des options sur les erreurs communes, puis reconnaître les corrections sans voir l'issue. Élargir le menu seul ne règle pas la seconde. Les chiffres sont des plafonds, pas des prévisions. Rejouer avec les mêmes arguments et empreintes que [l'ajout du canal](../20261214_valid_d1_channel_world_parity_union/REPORT.md). Réserve fermée.
