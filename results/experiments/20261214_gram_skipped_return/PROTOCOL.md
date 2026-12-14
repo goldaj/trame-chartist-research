@@ -1,0 +1,3 @@
+# GRAM · Retour après saut du niveau
+
+Sur huit pas ±1/±2, partir du niveau zéro. Entre deux visites consécutives du même niveau (y compris t=0), détecter un retour encadré par au moins un niveau strictement au-dessus et un strictement au-dessous. Émettre au premier retour de ce type, sans redécouper ; témoins retour quelconque, extrême encadrant sans retour, et amplitude limitée à ±1, où le mécanisme doit être impossible. Contenu : signe de l’aire de l’excursion entre les deux visites contre signe du pas de clôture au même front ; mesurer inversions et prédiction triviale du signe via premier saut interne. Vérifier préfixes immuables et sens miroir. Simulation seule, pas de BTC ni réserve.
