@@ -1,0 +1,3 @@
+# J+1 : taille moyenne des transactions sur un jour de 24 heures
+
+Répliquer le contraste horaire volume/nombre sur les 24 bougies Kraken closes à chaque minuit, corps signé, rang intra-fenêtre centré, taux de couverture et repli TWIN. Comparer à nombre, volume et rotation de 12 h des rangs de taille moyenne. Ridge scalaire 0,03 sans intercept, même seuil natif ; TRAIN 2017–19 / 2020 avec labels strictement clos, MONITOR 2020/21 sur tous les jours admissibles. Précision équilibrée, Brier, corrections et dégâts, borne basse appariée mensuelle. Aucun marché supplémentaire ni réserve.
