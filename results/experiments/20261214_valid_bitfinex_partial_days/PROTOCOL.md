@@ -1,0 +1,3 @@
+# VALID Bitfinex : taille du support en autorisant uniquement les certificats robustes
+
+Archive 432 admise. Identifier les journées contenant exactement trois fenêtres brutes ; ne considérer une extension de couverture que si les trois signes sont non nuls et identiques, ce qui garantirait quorum trois sur quatre quelles que soient les données manquantes. Calculer séparément premier passage et solde terminal ±1 BTC avec la primitive gelée ; compter dates supplémentaires, celles communes et les oppositions, et les absences par heure UTC. Aucun score, aucune cible et aucune réécriture du pilote initial à quatre plages. Préciser qu’un certificat robuste à la quatrième observation n’implique aucune certitude directionnelle sur BTC.
