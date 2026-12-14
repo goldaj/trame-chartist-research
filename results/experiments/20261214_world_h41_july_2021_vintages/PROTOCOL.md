@@ -1,0 +1,3 @@
+# WORLD : millésimes Fed H.4.1 de juillet
+
+Relever les cinq publications du 1 au 29 juillet 2021 dans la table 1 des éditions originales, avec les mêmes quatre champs et la composition des reverse repos. Comparer moyennes et niveaux du mercredi de deux communiqués consécutifs (départ 24 juin), vérifier rapprochements, et isoler le passage de fin de trimestre sans en faire une causalité. Distinguer dates de référence et disponibilité prévue ; vérifier toute annonce annotant une composante comptable. Pas de BTC, fit ni réserve, CSV transcrit avec empreinte si les HTML ne sont pas obtenus.
