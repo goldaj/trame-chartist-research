@@ -1,0 +1,7 @@
+# VALID : l’ordre des désaccords d’un petit portefeuille aide-t-il à choisir ?
+
+Restreindre le menu aux 10 premiers experts ordonnés **sans labels** par union des masques de désaccord TRAIN, [empreinte et IDs figés](../20261214_valid_frozen_oracle_coverage_curve/metrics.json). Réutiliser leurs seuils natifs, repère CUT/TWIN et mêmes origines avec six contextes contigus. La porte peut choisir à chaque origine, jamais par bloc ; sans vote opposé, repli.
+
+Entrées communes : côté et marge de CUT/TWIN, nombre de votes opposés à l'origine. Sur les six **origines précédentes** calculer la distance de Hamming normalisée entre le motif de dissidence actuel et chaque ancien motif ; n'attribuer aucun poids à un label futur. Témoins : sans histoire, moyenne/écart type des six distances (ordre ignoré), puis mêmes résumés + moyenne des trois distances récentes moins moyenne des trois anciennes. Dernier témoin : même statistique signée sur un ordre fixé `[0,5,1,4,2,3]` (indices du plus ancien au plus récent) avec mêmes valeurs. Écart « récent moins ancien » est un seul champ, pas six signaux ni un changement d'horloge.
+
+Logistique L2 C=.1 de l'erreur CUT/TWIN sur TRAIN éligible 2017–18, normalisation et pondération de classe TRAIN uniquement, seuil strict .5. MONITOR 2019–21 apparié, BA directionnelle, Brier d’erreur sur désaccords, réparations, dommages et IC apparié mensuel. Contrôler que la permutation conserve la moyenne et l'écart-type et que les séquences sont closes à t. Aucun paramètre retouché sur MONITOR, réserve 2022–26 fermée.
