@@ -1,0 +1,3 @@
+# H+1 : l’ancrage UTC ne rétablit pas le gain des heures alternées
+
+Sur 8 759 origines horaires appariées en 2021, **53,813 % CUT**, **53,681 % parité relative**, **53,751 % parité UTC absolue**, **53,556 % demi-journées UTC**, **53,562 % horloge seule**. La parité absolue corrige 76 erreurs, en introduit 81, et ne bat pas le repère (différence par blocs [−0,446 ; +0,311] point). Avec exactement les mêmes rendements et même volume de symboles, le choix du début fixe ou relatif n'établit pas ici d'avantage sur CUT. Témoin horloge sinus/cosinus distinct. Les signes de rendements en fenêtre à clôture vérifiée ne sont pas un test BTC/ETH quotidien ; pas d'analogie forcée. Réserve fermée, score exploratoire.
