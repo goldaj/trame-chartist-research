@@ -1,0 +1,5 @@
+# VALID · La tresse de retournements se réduit-elle à la taille des blocs ?
+
+Contrôle structurel indépendant de GRAM disjoint_reversal_braid. Ignorer les silences pour construire les blocs de signes identiques, garder leur horloge pour émettre le premier temps de fermeture. Hypothèse exacte sur chaque préfixe : ≤3 blocs ouvert ; à 4 blocs, fermer si les deux blocs intérieurs comptent chacun au moins deux lettres ; à 5 blocs, fermer si au moins un des blocs 2 ou 4 en compte deux ; à ≥6 blocs fermer toujours. C'est symétrique en signe. N'utiliser que la transition courante, le nombre de blocs (six au plus) et la longueur saturée à deux.
+
+Rejouer les 59049 mots ternaires de 10 pas et confronter la première fermeture au DP de motifs disjoints. Publier les contre-exemples éventuels et sinon justifier nécessité et suffisance par cas, ainsi que la portée de l'équivalence. Le vocabulaire est alors distinct du simple nombre de transitions, mais pas de ce témoin de longueur de blocs. Rien sur la prédiction ou le marché. Verrou VALID, un fil, ≤60 s, aucune réserve.
