@@ -1,0 +1,5 @@
+# GRAM · Le gain de la bande ne se transporte pas au changement de pas
+
+Sur la marche de base, la bande centrale fait **76,58 % vs 68,76 %** au signe. À 2×, cette avance tombe à **70,78 % vs 70,69 %**. Si on divise les niveaux par 2 avant de coder mais qu’on garde le retour en unités brutes, la bande tombe à **69,55 %**. Les mêmes chiffres à 3× ne sont pas une deuxième validation : avec ce treillis entier, la bande de retour ne contient que zéro et la barrière brute devient deux pas unitaires dans les deux cas. La prévalence passe de **40,69 % à 46,82 %**. Le capteur de signe est invariant au redimensionnement, pas sa note quand on change les réponses.
+
+La bande n’est donc pas générique : elle marche quand ses frontières correspondent à la définition de l’événement. Prochain témoin utile : arbre différenciant un changement d’unité (échelle aussi appliquée au label) d’un changement réel de régime, avec bruits continus non alignés. Ni prédiction BTC ni seuil directionnel validé. Rejouer `node run.js`.
