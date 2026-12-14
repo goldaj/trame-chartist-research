@@ -1,0 +1,5 @@
+# M2 d’époque : les trois signes de croissance sont constants sur ce lot
+
+Sur **20 instantanés**, les croissances à 1, 3 et 12 mois sont **20/20 positives**. Une grammaire qui n’en code que le signe est donc dégénérée sur cette cohorte, bien que l’écart d’amplitude entre les taux logarithmiques annualisés à 1 et 3 mois atteigne **34,17 points**. L’accélération 3 mois contre les 3 précédents n’est positive que **10/20** fois (2017–21 : 1, 2, 3, 1, 3 sur 4 par an). **9/19** révisions appariées dépassent 0,1 %.
+
+Ne pas tester trois variantes identiques de signe comme trois signaux indépendants. Si un pilote est utile : comparer amplitude, accélération et témoin d’âge ; le nombre d’éditions, pas les centaines de répétitions, fait foi pour l’inférence. Ces valeurs d’époque restent tributaires de la définition et fréquence de la source H.6 ; ni surprise d’annonce ni signal BTC ne sont démontrés. Rejeu `python check.py <m2QvMd.xlsx>` (SHA contrôlé). Aucune valeur brute ou réserve utilisée pour un test de marché.
