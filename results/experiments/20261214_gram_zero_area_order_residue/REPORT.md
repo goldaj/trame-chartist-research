@@ -1,0 +1,5 @@
+# Aire nulle : résidu d’ordre réel, bigrammes non réfutés
+
+Énumération exhaustive à grille carrée, pas unitaires et premier retour. Les longueurs 2, 4 et 6 n'offrent aucun résidu non vide à aire nulle. À 8 pas, **40/572 (6,99 %)** des premiers retours d'aire nulle portent un résidu (exemple `RRULDDLU`). À 10 pas, **960/5 336 (17,99 %)**. Le témoin « au moins un virage » active 5 280 cas de 10 pas : ce n'est pas le même mécanisme.
+
+À longueur 10, quatre cellules mêlent les deux verdicts après appariement de l'histogramme et des pas initial/final (et de l'aire et de l'horizon). Exemple sans/avec résidu : `RRRLDDUULL` / `RRRULDDLUL`. **Zéro cellule mixte avec les bigrammes ajoutés**, dans la limite de 10 pas. Ne pas revendiquer une information distincte de ce témoin plus fort. L'algorithme de pile donne une décision au premier retour ; les validations append après clôture et échange des deux axes sont passées sur tous les retours testés d'aire nulle. Sorties synthétiques uniquement, aucune preuve de signal sur prix. Reproduire : `node zero_area_order_residue.js`.
