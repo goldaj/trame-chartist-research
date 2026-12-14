@@ -1,0 +1,7 @@
+# GRAM · Le signe du rythme croisé dépend de la phase de l’horloge
+
+À quatre pas, déplacer ensemble les deux voix de deux positions laisse l’alternance +−+− inchangée et inverse −−++. Les normes L1 ne changent pas. Les quatre sorties suivent donc exactement **(x, y, −x, −y)**. Si l’origine du bloc est inconnue entre ces phases, aucun signe strict ne peut être garanti. Une énergie ou amplitude de phase peut être invariante, mais ne porte plus de signe absolu.
+
+Vérifié sur **390 625** paires synthétiques. Dans **32 400** cas le signal nominal est nul alors qu’une rotation ne l’est pas ; dans 66 625 toutes les phases valent zéro. Exemple : [0, −2, 0, +2] avant normalisation. La boucle est au contraire invariante sous rotation commune. Il ne faut donc pas comparer ces deux formes en supposant qu’elles réagissent de la même façon au déplacement d’une horloge.
+
+Le bloc UTC du pilote a une origine connue : sensibilité à sa phase ne veut pas dire fuite. Cette preuve interdit seulement de moyenner les quatre phases en espérant garder une direction, ou d’en retenir la meilleure après avoir vu MONITOR. Aucun backtest supplémentaire. `node run.js` · [Protocole](PROTOCOL.md) · [Métriques et exemple](metrics.json).
