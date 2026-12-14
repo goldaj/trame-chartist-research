@@ -1,0 +1,7 @@
+# GRAM · Le signe du résidu ne doit pas être ajouté comme un troisième canal indépendant
+
+Sur **1 156** couples d'intervalles synthétiques, le test conjoint écarte **1 122 signatures** qui paraissent possibles si l'on croise naïvement les signes marginaux. **227** couples perdent au moins une combinaison. Exemple : réel dans [−11,−5], nominal dans [−6,0]. « Réel négatif, nominal nul, résidu négatif ou nul » est impossible : si le nominal vaut zéro, le résidu nominal moins réel est strictement positif. Chaque signe isolé est pourtant compatible avec son intervalle.
+
+On retrouve les **563** signatures certaines déjà certifiées individuellement. C'est nécessaire : lorsqu'un ensemble de triplets est réduit à un élément, chacun de ses champs est déjà certain. Le gain de cohérence porte sur **les états ambigus**, pas sur de nouveaux signaux certains. Pour calculer exactement, découper l'axe en intervalles à partir des quatre bornes et de zéro. Dans chaque composante ouverte, deux points suffisent : les deux variables peuvent être égales ou occuper l'un des deux ordres, sans autre comparaison. Le contrôle par tiers d'unité donne les mêmes signatures sur toutes les boîtes de la fixture.
+
+Le champ résiduel concentre l'information liée aux deux proxys, mais ne doit pas être compté comme une source différente ni signaler à lui seul l'inflation. Aucun prix, modèle, label, score ou réserve. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
