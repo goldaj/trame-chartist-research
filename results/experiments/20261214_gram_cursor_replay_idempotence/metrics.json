@@ -1,0 +1,93 @@
+{
+  "counts": {
+    "cases": 6400,
+    "different_clock": 892,
+    "lost_cut": 68,
+    "false_cut": 908,
+    "different_sign": 20
+  },
+  "fixtures": {
+    "different_clock": {
+      "word": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "cut": 1,
+      "overlap": 1,
+      "correct": [
+        3,
+        -1
+      ],
+      "naive": [
+        2,
+        -1
+      ]
+    },
+    "lost_cut": {
+      "word": [
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "cut": 3,
+      "overlap": 1,
+      "correct": [
+        5,
+        -1
+      ],
+      "naive": null
+    },
+    "false_cut": {
+      "word": [
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "cut": 1,
+      "overlap": 1,
+      "correct": null,
+      "naive": [
+        2,
+        -1
+      ]
+    },
+    "different_sign": {
+      "word": [
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "cut": 1,
+      "overlap": 1,
+      "correct": [
+        7,
+        1
+      ],
+      "naive": [
+        2,
+        -1
+      ]
+    }
+  }
+}
