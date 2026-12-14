@@ -1,0 +1,5 @@
+# GRAM : une frontière précoce est possible si le reste ne peut plus retourner le signe
+
+Sur 46 656 suites de six pas, le certificat émet **3 456 fois au 4e pas et 10 980 au 5e**, soit **30,94 %** des trajectoires avant la fin ; il émet **16 520** fois au 6e, et s’abstient **15 700** fois. Tous les 30 956 certificats concordent avec le signe final. Se contenter du signe du préfixe autoriserait à fermer dès le premier pas dans 100 % des suites, au prix de **14 488 inversions** et de **3 450** totaux finaux nuls.
+
+La garantie repose sur une borne de variation des observations **futures** connue d’avance. Une amplitude maximale estimée sur TRAIN n’est pas une vraie borne en marché ; on ne peut pas appeler « certifié » un retour futur sous cette convention. Transposition sûre : borner les symboles discrets par construction (et ne garantir alors que leur somme), distinguer derniers symboles non reçus et prix inconnu. Cette mesure de frontière n’établit aucune capacité à prédire la prochaine bougie. Aucun accès réserve.
