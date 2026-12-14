@@ -1,0 +1,3 @@
+# WORLD · La clôture USDC/USDT peut masquer une pression de transactions
+
+Sur toutes les bougies horaires USDCUSDT 2021 épinglées, exclure durée atypique, zéro volume total, et jours non complets pour le comptage agrégé. Une clôture « proche de 1 » est à ≤1 bp observé ; le témoin plus large utilise ≤5 bp. Comparer proportion de déséquilibres acheteurs/vendeurs `|2*part−1|≥.4` avec prix final dans la bande, distinguer bougie dont low/high est sortie de la bande et bougie restée dedans, et comparer à la bande de prix seule à horizon 1 h et à la durée sur un jour de 24 h. Sens du flux quote vs base et séries de 3 heures successives même signe, sans combler. Ce ratio stablecoins n’identifie aucun des deux en USD réel ; aucune cible BTC, aucun prix par cas, pas de réserve.
