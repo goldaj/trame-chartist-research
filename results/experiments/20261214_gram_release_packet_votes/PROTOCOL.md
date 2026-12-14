@@ -1,0 +1,2 @@
+# GRAM : quorum par édition et pas par champ comptable
+Énumérer trois paquets indépendamment étiquetés, chacun portant deux mots de signes −1,0,+1. Définir règle naïve de vote par champ, règle hiérarchique « un vote par paquet » (signe du total, égalité neutre), et quorum hiérarchique strict à deux paquets concordants. Comparer couverture, cas d’inversion et robustesse à la duplication intégrale d’un paquet, sans altérer sa provenance. La duplication simule deux chemins d’accès au même document, pas deux nouvelles éditions. Aucun fit, marché, label ou accès réserve.
