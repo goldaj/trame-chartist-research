@@ -1,0 +1,3 @@
+# NFCI : qualifier la date avant d’utiliser les valeurs
+
+Mesurer le calendrier des dates de révision/publication du paquet ALFRED 221 en 2020 (pas les séries révisées aujourd’hui). Comparer au mercredi nominal 8 h 30 New York et distinguer décalages de jour, changement d’heure et réception non attestée. Associer uniquement à titre d’hypothèse le vendredi précédent selon la convention de diffusion. Mesurer l’anticipation si l’on joint au vendredi et l’horaire J+1 conservateur si seule la date est connue. Pas de score, réserve inaccessible.
