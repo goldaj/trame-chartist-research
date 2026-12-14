@@ -1,0 +1,5 @@
+# VALID · Le consensus à trois états se réduit-il exactement à deux ?
+
+Tester l'hypothèse analytique suivante pour les coûts intégraux du pilote GRAM. Écrire un état −1/0/+1 comme deux bits emboîtés 00/10/11 ; les coûts d'émission des observations ±1 (ou neutres sans coût) et les transitions se décomposent en deux coûts binaires identiques. Comparer à l'automate binaire seul, avec coûts de transition 2 et pénalité d'émission 1 pour un bit opposé. Sur chaque préfixe des 6561 mots ternaires, comparer ensemble des états initiaux possibles en réunissant toutes les fins à coûts optimaux conditionnels ; chercher l'équivalence de la **première unanimité et du signe émis**, pas une identité naïve de tout l'ensemble intermédiaire. Vérifier également les valeurs minimales aux trois états finaux par reconstruction des coûts binaires.
+
+Rapporter dates, discordances, et preuve ou contre-exemple. Conditionner la preuve aux émissions ±1 et à la neutralité sans coût ; ne pas étendre à une vraie émission observée à 0 ni à un autre coût. Aucun modèle ajusté, label, score, marché ou réserve. Verrou VALID, un seul fil CPU ≤60 s.
