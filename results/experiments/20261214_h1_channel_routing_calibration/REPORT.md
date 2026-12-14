@@ -1,0 +1,5 @@
+# H+1 : le routeur de marge n'apprend aucune bascule fiable en 2020
+
+L’arbre a été entraîné sur 2017–19, le filtre sur les désaccords de 2020, et les décisions évaluées en 2021. **Aucune des dix cellules** (5 marges × 2 signes CUT) ne satisfait la règle gelée : au moins 80 cas et borne basse de Wilson au-dessus de 50 % de corrections. Le routeur garde donc CUT à **53,813 % sur 8 759 heures**, contre **52,358 %** pour l’arbre sur toutes les heures couvertes. Le témoin sans classe de marge n’active rien non plus. Le résultat ne mesure pas un gain, mais la capacité à refuser des bascules risquées.
+
+Biais de classe : en 2021, l'arbre diverge de CUT sur 3 212 heures ; **seules 161** correspondent à un CUT négatif. Le nombre brut de réparations masque donc une direction privilégiée, et la règle interne Wilson ne remplace ni une calibration par classe ni un intervalle tenant compte du temps. Le routeur a le droit de changer à chaque heure ; son inaction vient des données TRAIN, pas d’un verrou de fréquence. Rejouer `python check.py <script de l’arbre du canal> <Kraken XBT/USD H1 pré-2022> <sorties gelées CUT>`. Réserve fermée.
