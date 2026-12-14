@@ -1,0 +1,3 @@
+# VALID : propager au marché les horloges partielles A–B–A
+
+Sur les mêmes rendements et seuils 2021 BTC/PAXG que le premier contrôle, propager les états émis et encore ouverts sous tous ordres internes aux heures avec deux signaux. Réinitialiser aux trous. Certifier séparément émission certaine, minute/sens certains, et trois observations à des heures distinctes dans tous les mondes compatibles. Comparer au masque strict précédent et au faux accord des deux ordres uniformes. Les observations sont horaires ; aucune hypothèse de réception, de vrais timestamps plus fins, de prix futur ou de fit. Ne pas traiter les multiples branches comme échantillons indépendants.
