@@ -1,0 +1,3 @@
+# ADS Philadelphie : qualifier le calendrier des millésimes avant l’index
+
+Archive officielle des millésimes. Inspecter uniquement le conteneur, les noms de feuilles et les en-têtes de dates ; borner la taille extraite et n’exécuter aucune macro, formule ni lien du tableur. Identifier publication/vintage versus date d’observation quotidienne et compter les colonnes d’éditions par année 2017–21 si l’identification est non ambiguë. Ne pas lire ni publier les valeurs d’éditions après 2021 ; ni entraînement, ni test BTC. Le plus récent état révisé ne doit pas servir de valeur d’époque.
