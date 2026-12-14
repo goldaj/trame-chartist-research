@@ -1,0 +1,3 @@
+# H+1 : routeur évalué à chaque heure, sans calendrier fixe
+
+Experts gelés native, synthétique et retardé du replay horaire précédent, TRAIN 2017–19, mêmes origines et CUT. Réinitialiser le routeur au début de chacun des moniteurs 2020/2021. Autoriser à chaque origine la meilleure amélioration unique de Brier face à CUT sur 168 h ou 672 h, au moins 72 labels résolus strictement avant l’origine ; sinon CUT. Pour ne pas attribuer une avance aux trous, ne router que sur support commun des trois experts. Aucun recalibrage des experts. Comparer BA, Brier, corrections et borne basse appariée mensuelle contre CUT aux trois experts fixes. Pas de réserve.
