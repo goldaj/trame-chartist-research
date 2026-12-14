@@ -1,0 +1,3 @@
+# Protocole GRAM : réentrée après traversée
+
+Sur les 3^9 chemins à pas −1, 0 ou +1, barrières fixes −2/+2. Mémoriser le premier côté atteint, attendre la barrière opposée puis le premier retour au centre, émettre (temps, signe du dernier côté). Ne retenir aucun événement encore ouvert. Tester la stabilité sur tous les préfixes par deux implémentations indépendantes. Chercher des collisions avec les témoins OHLC, histogramme des pas, premier signe des extrêmes et histogramme de transitions des niveaux. Existence ou rareté synthétiques seulement ; aucun score marché.
