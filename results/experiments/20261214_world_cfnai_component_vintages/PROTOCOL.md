@@ -1,0 +1,3 @@
+# CFNAI : vérifier les contributions sans créer de variables redondantes
+
+Même classeur officiel et même jointure de 35 éditions que la qualification. Épingler quatre contributions production/revenu, emploi/heures, consommation/logement, ventes/stocks. Vérifier la somme des quatre contre CFNAI dans la première lecture et le mois précédent révisé. Quantifier dominance, divergences de signe emploi/indice et annulation de révisions de sens opposé. Évaluer la diffusion comme série distincte, jamais comme une cinquième contribution ni comme une lecture du lendemain. Publier uniquement agrégats, aucune édition 2022–26 ni donnée BTC.
