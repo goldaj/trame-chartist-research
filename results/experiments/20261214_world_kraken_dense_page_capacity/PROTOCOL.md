@@ -1,0 +1,3 @@
+# WORLD — taille de page et exactitude du recouvrement
+
+Même ancre stress du 19 mai 2021 12:00 UTC, BTC/USD Kraken. Tester le plafond de 1 000 lignes par page contre le pilote 500, deux seules requêtes, `last` exact, espacement ≥1,05 s entre démarrages, timeout 7 s, ≤1 Mo, aucun retry. Vérifier que les dates seules appartiennent à 2021 avant tout autre traitement, puis identité des éventuels doublons et absence d'écarts de temps/ID dans le flux dédupliqué. Exclure les répétitions identiques du débit utile, arrêter sur conflit ou anomalie de curseur. Publier effectifs et secondes de portée, latence locale et ratio par rapport au petit pilote à ancre égale, sans extrapolation de délai d'archive ni de réception. Aucun examen de compte, prix, cible ou réserve, ni fit.
