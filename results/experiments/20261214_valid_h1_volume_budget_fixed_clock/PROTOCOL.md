@@ -1,0 +1,5 @@
+# VALID · La masse de volume change-t-elle le signe à la même horloge ?
+
+Rejouer les fenêtres H1 de la course, mêmes trois fichiers authentifiés, UTC et origines. Prendre comme horloge commune la première fois où un signe réunit 15 minutes de la demi-heure finale ; si jamais, les trois témoins restent ouverts. À ce même pas, lire le signe du quota, le signe du cumul haussier moins baissier pondéré des volumes, et le même signe sur la rotation qui conserve **uniquement les volumes du préfixe jusqu'à cette horloge** (rotation circulaire +11 modulo longueur, aucune lettre ultérieure). Une égalité du volume est un signe neutre, compté explicitement. Les trois bras ont la même fenêtre et le même temps d'émission.
+
+Mesurer oppositions, neutralisations, recouvrement et erreurs CUT accessibles lorsque seulement le signe volume diffère du quota, sur cohorte 2021 complète. Examiner correspondance avec les signes de course originale versus quota, sans prétendre au côté agressif. Aucun modèle, nouveau fit, réglage, réserve, prix ou résultat par date publié. Un seul fil CPU, ≤60 s, verrou VALID.
