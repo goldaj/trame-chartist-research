@@ -1,0 +1,3 @@
+# H1 · Une variation de volatilité garde-t-elle le même sens toute sa séance ?
+
+Sur 1 250 transitions VXTLT/VIX conformes au calendrier commun, même première disponibilité prudente que D1, minuit New York le lendemain. Age de 0 à 24 heures après cet instant ; pas d'usage des bougies ouvertes. Comparer correction additive à ancre CUT sans intercept, deux effets premiers/derniers 12 h (degré de liberté double, même forte pénalité L2), et témoin d'horloge seul + témoin où les deux demi-journées utilisent une frontière cyclique avancée de 6 h. Fit avec poids total égal par publication (dans chaque découpe), TRAIN 2017–18, MONITOR 2019–21. Quantiles appariés par mois et réparations/nouvelles erreurs selon âge. Pas de preuve de réception effective, pas de réserve.
