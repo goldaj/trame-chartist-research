@@ -1,0 +1,7 @@
+# GRAM · Il faut huit pas avant qu’une série de trois contredise le net
+
+La première série contiguë de longueur **3** ne peut s’opposer au signe du mouvement net du même jeton qu’à partir de **8** lettres. À **7** lettres, elle peut déjà avoir un signe non nul et un net nul, mais pas un net opposé. Le plafond de **6** dans les pilotes [H+1](../20261214_h1_causal_handoff_bitcoin_market/REPORT.md) et [J+1](../20261214_d1_causal_handoff_bitcoin_market/REPORT.md) explique pourquoi le témoin même horloge retrouve exactement leur signe.
+
+En général, avant une série finale de k signes « − », le préfixe doit accumuler au moins k « + » pour annuler et k+1 pour inverser, sans jamais émettre un k-uplet positif auparavant. Séparer ces signes demande au moins un pas, constructible par un zéro pour k≥3. D’où 2k+1 et 2k+2. Pour k=2, inverser exige trois « + » isolés et deux séparateurs, donc 7 lettres. Exemples pour k=3 : « ++0+--- » annule ; « ++0++--- » inverse. Le changement de signe des lettres donne l’autre polarité.
+
+Vérifié exhaustivement sur les étendues fixées pour k=2, 3 et 4. Ceci établit quand un contenu distinct est *possible*, pas sa fréquence de marché. Allonger le timeout pour ce seul motif ne serait pas une preuve d’utilité. `node run.js` · [Protocole](PROTOCOL.md) · [Métriques et fixtures](metrics.json).
