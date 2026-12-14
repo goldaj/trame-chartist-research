@@ -1,0 +1,7 @@
+# OeNB · La présentation au comité est du 23 juin, pas du 22
+
+Le [nom du PDF](https://www.oenb.at/dam/jcr%3Abe9a4093-cee1-42de-ad26-b19f06e80b8d/20200622_Finanzausschuss_Praesentation.pdf#page=1) commence par 20200622. **La couverture dit 23 juin 2020**, date corroborée par le [compte rendu n° 670 du Parlement autrichien](https://www.parlament.gv.at/aktuelles/pk/jahr_2020/pk0670). Cela corrige la date avancée comme piste dans la [note sur le communiqué de mai](../20261214_world_oenb_may_press_receipt/REPORT.md). Ne jamais prendre le nom de fichier pour une date de disponibilité.
+
+Le [graphique de la page 9](https://www.oenb.at/dam/jcr%3Abe9a4093-cee1-42de-ad26-b19f06e80b8d/20200622_Finanzausschuss_Praesentation.pdf#page=9) couvre KW10–24, comme [le classeur du 19 juin](../20261214_world_oenb_gdp_release/REPORT.md). Le compte rendu confirme le même ordre de grandeur pour la deuxième semaine de juin, mais ni graphique ni compte rendu n’attestent une table décimale distincte ou une première diffusion des octets du PDF. On ne compte donc **aucune édition numérique supplémentaire** ; pas de numérisation qui inventerait une précision et pas de nouveau backtest.
+
+Ce cas fournit une seconde vérification documentaire de l’horloge, non une nouvelle donnée de marché. Réserve fermée.
