@@ -1,0 +1,3 @@
+# J+1 : circulation native/synthétique sur les 24 heures closes
+
+Répliquer le principe H+1 avec exactement les 24 heures du jour UTC précédent l'origine. Une aire orientée normalisée par énergie mesure la trajectoire dans le plan ETH/XBT natif et synthétique. Témoin à contenu constant : inversion de l’ordre des 22 incréments centraux (extrémités, somme et énergie conservées) ; ablation aire absolue. Un seul coefficient Ridge 0,03 sans intercept sur les logits TWIN. Fit en 2017–19 puis en 2020, labels strictement clos avant l'origine de MONITOR ; comparer les 3 variantes à TWIN sur support complet commun, 2020 et 2021 quand disponibles. Indiquer réparations, dégâts, précision équilibrée, Brier et borne appariée mensuelle. Pas de réserve ni variantes post hoc.
