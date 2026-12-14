@@ -1,0 +1,3 @@
+# VALID · Diversité des coupes min1, min5, min15
+
+Même expérience historique H1-115 et CUT 54, cohortes, seuils et empreintes exactes. Comparer les trois têtes natales sans fit, mesurer par année et globalement les désaccords, Jaccard, réparations exclusives et plafond oracle avec réponses pour chaque coupe et l’union des trois. Décomposer l’apport hors min5 et contrôler l’oracle par rotations communes 4 096 fois à dates/volume/chevauchement appariés mois × signe CUT. Comparer deux règles causales préfixées, majorité de trois et min5 seul d’après ses prévisions natales, et l’ensemble des mêmes origines avec repli CUT. Les trois coupes sont une famille, pas trois preuves. Pas d’accès réserve ni données individuelles publiées.
