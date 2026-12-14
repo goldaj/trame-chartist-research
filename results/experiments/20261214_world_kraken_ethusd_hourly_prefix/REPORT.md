@@ -1,0 +1,5 @@
+# WORLD : bougies Kraken ETH/USD pré-2022 réellement extraites
+
+Lecture bornée d’un seul membre de l’[archive officielle Kraken](https://support.kraken.com/articles/360047124832-downloadable-historical-ohlcvt-open-high-low-close-volume-trades-data?mode=consumerapp), HTTP 206 vérifié et méthode ZIP DEFLATE. Préfixe propre de **52 650 bougies horaires** entre 2015-08-07T14:00:00.000Z et 2021-12-31T23:00:00.000Z. Frontière 1ᵉʳ janvier 2022 atteinte, aucune cotation suivante conservée. À 2019, 8757 bougies ; 2020 8782, 2021 8754. Trous non remplis ; le fichier compressé de travail a été supprimé.
+
+L’empreinte porte sur les lignes pré-2022 extraites, **pas** le CRC complet de l’archive. Il reste à qualifier le pendant XBT/USD et éventuellement ETH/XBT et à mesurer une réplication sur cette venue, sans la coudre avec Binance. Le test garantit la cohérence des dates et des prix OHLC, pas l’heure historique de réception. Aucun score ni accès aux données de réserve. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Empreinte et couverture](metrics.json).
