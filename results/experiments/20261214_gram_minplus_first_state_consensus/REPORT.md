@@ -1,0 +1,7 @@
+# GRAM · Les meilleures histoires peuvent s'accorder sans fixer leur état final
+
+Le parseur qui exige un même état initial dans **tous** les chemins minimaux, pour **chaque** fin possible, ferme **2 316 sur 6 561 mots** à huit observations. Le témoin qui ne regarde que la fin de coût minimal ferme 6 560 fois : c'est exactement le premier signe non neutre, puisque le chemin constant sur cet état a alors un coût nul. Après sa première décision, ce témoin perd son unanimité ou change d'état initial dans **4 118** mots. Exemple : `-+` suffit à rendre ambigu le « − » du premier pas. Sur **252** fermetures fortes, le signe certifié diffère du premier signe non neutre.
+
+À mêmes inventaire, premier et dernier signes et décision de départ du témoin global, **216 groupes** contiennent au moins deux sorties du certificat. Par exemple `----0++-` ferme au pas 4, tandis que `--0+-+--` (soit −,−,0,+,−,+,−,−) reste ouvert. 363 préfixes comparés à l'énumération indépendante des chemins, sans divergence.
+
+Le certificat fort est irréversible pour ce modèle : tout chemin optimal prolongé doit avoir un préfixe optimal **pour son propre état terminal au point de coupe** ; sinon remplacer ce préfixe réduirait son coût à la fin. Si tous les préfixes optimaux partagent déjà l'état initial, aucun suffixe ne peut en recréer un autre. Cela justifie l'émission causale du token, pas une qualité de prévision. Aucun prix, modèle ajusté, label ou réserve. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
