@@ -1,0 +1,3 @@
+# J+1 : franchissements appariés
+
+Reprendre Bitstamp M1 2017–21, agrégation sans trou par heures, fenêtre de 24 h et échelle L2 de la fenêtre précédente, marge de 1 h à minuit. TRAIN jusqu'à 2019, MONITOR 2020–21. Cible J+1 de TWIN inchangée. Masque commun = les trois chemins (ordre réel, inversé, décalé circulairement de 12 h) franchissent le seuil 1. Comparer net, extrêmes, rang+signe réel, inversé et décalé, même régularisation qu'au pilote. Hors masque garder TWIN. Comptage séparé des signes réels/inversés concordants et opposés ; score global et intervalles par mois. Vérification minuit au préalable. Pas de sélection de masque, seuil ou horizon d'après MONITOR, réserve intacte.
