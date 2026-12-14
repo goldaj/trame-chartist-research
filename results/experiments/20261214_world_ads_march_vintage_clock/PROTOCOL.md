@@ -1,0 +1,3 @@
+# ADS : sonder quinze jours ouvrés de millésimes autour de mars 2020
+
+Sur l’archive officielle épinglée, n’extraire que les cellules aux colonnes de millésime datées du 1er mars au 15 avril 2020 et lignes quotidiennes du 20 février au 18 avril. Vérifier la date de chaque ligne dans la cellule Date et pour chaque millésime la dernière observation non vide dans ce bloc, l’existence d’une date ultérieure au millésime, la différence de signaux entre valeur précédente et révision au même jour, et la magnitude maximale. Stop à la dernière ligne requise, mode flux et pas de tables remplies après 2021. Aucun BTC, aucun ajustement, aucune hypothèse de réception intrajournalière.
