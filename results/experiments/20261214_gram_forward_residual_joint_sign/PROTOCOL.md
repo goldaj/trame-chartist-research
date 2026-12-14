@@ -1,0 +1,5 @@
+# GRAM · Les trois signes réel, nominal et résiduel ne sont pas indépendants
+
+Pour des proxies réels r et nominaux n mesurés dans des intervalles, le troisième champ vaut n−r. Mécanisme de certification d'une signature ternaire (signes de r,n,n−r) : distinguer compatibilité conjointe et produit des intervalles marginaux. Hypothèse structurelle : les comparaisons possibles s'obtiennent en coupant l'axe à toutes les bornes et à zéro, et en insérant deux points intérieurs par composante ouverte (assez pour deux valeurs ordonnées ou une égalité). Comparer à l'énumération indépendante sur maillage au tiers d'unité dans les intervalles synthétiques entiers, centres −8 à +8, rayons 0 ou 3 indépendants. Inclure les signes zéro (égalité). Ne pas appeler le résidu une mesure indépendante d'inflation.
+
+Mesurer nombre de combinaisons excédentaires, cas qui deviennent uniques ou restent pluriels et exemple de signature impossible mais chaque signe isolé possible. Le certificat ne valide ni réception historique ni signal de marché. Pas de prix, observables marché, ajustement, label ou réserve. Verrou GRAM un fil CPU ≤60 s.
