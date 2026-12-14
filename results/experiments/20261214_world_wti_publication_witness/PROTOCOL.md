@@ -1,0 +1,3 @@
+# WORLD · Témoin de diffusion d’époque du WTI spot
+
+Après [qualification de la courbe WTI](../20261214_world_wti_signed_source/REPORT.md), chercher les documents EIA contemporains des 22 et 29 avril 2020 et attester seulement les dates/valeurs de spot qui figurent réellement dans les documents. Ne pas convertir la date de semaine de référence ni l’heure standard d’une annonce de stocks en reçu assurant la disponibilité d’un prix journalier. Vérifier si les articles de l’EIA associés distinguent prix du future et cotation spot. S’il manque l’annexe numérique ou un reçu, ne pas qualifier d’heure ni ajuster de modèle. Aucune réserve ni score.
