@@ -1,0 +1,5 @@
+# GRAM : dette de raccord, contrôle d’ordre
+
+92/256 fixtures émettent (35,94 %) ; 164 restent incomplètes. Le premier raccord seul reconstruit 74/92 signes émis (80,43 %). Sur **50 cellules de durée et de marges séparées identiques, une seule** produit les deux signes. Il existe donc une distinction d’ordre, mais presque tout est aussi expliqué par le témoin rétrospectif des marges (celui-ci voit les quatre pas, pas le token). Les 668 substitutions de suffixes après émission ne changent aucune frontière ni aucun signe.
+
+Exemple : deux pas avec raccord +1/corps −1 suivis par deux pas inverses, puis inversion des deux blocs : même durée et mêmes marges globales, signes opposés. Les marges complètes ne sont pas un prédicteur disponible à la frontière anticipée. Un témoin causal ne doit voir que les pas effectivement consommés ; à la frontière, la différence de ses deux sommes restitue exactement le signe. Ne pas promouvoir ce token comme information indépendante au-delà d’un seuil appliqué à un différentiel cumulé. Aucun marché, score ou fit.
