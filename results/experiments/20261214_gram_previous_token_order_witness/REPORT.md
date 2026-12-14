@@ -1,0 +1,5 @@
+# L’ordre du token précédent peut déplacer le prochain front à histogramme égal
+
+Sur 19 683 mots, permuter seulement les deux premiers pas du token initial change le choix de règle **2 916 fois** et le front suivant **1 872 fois (9,51 %)**, à fragment futur identique. Le statut expiration change 1 896 fois ; à front inchangé la direction n’est jamais différente. Exemple : `−,+,−` sélectionne le déplacement et ferme à deux pas dans un fragment tout négatif ; `+,−,−` (mêmes comptes) sélectionne les retournements et expire à cinq pas.
+
+Par contraste, le contrôle « contient deux signes » se reconstruit exactement à partir de **nombre de pas actifs > valeur absolue de la somme**. Le nouveau sélecteur n’est donc pas un autre nom de ce contrôle. Il change 4 680 fronts face à ce témoin. Pour une évaluation, contrôler d’abord durée et fréquence d’expiration : aucune valeur prédictive ni donnée BTC ici. Rejeu `python check.py`.
