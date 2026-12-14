@@ -1,0 +1,117 @@
+{
+  "2020": {
+    "n": 8760,
+    "ready": 3349,
+    "common_hours": 8760,
+    "base": 56.83036918060322,
+    "oracle": 74.03746778654427,
+    "arms": {
+      "context": {
+        "BA": 56.83036918060322,
+        "auc": 0.5154573039390136,
+        "Brier_repair": 0.24766054839657375,
+        "changed_vs_context": 0,
+        "repair": 0,
+        "harm": 0,
+        "q05_pp": 0,
+        "null_ge": 1
+      },
+      "local": {
+        "BA": 56.83036918060322,
+        "auc": 0.5130432370828333,
+        "Brier_repair": 0.2477147986881914,
+        "changed_vs_context": 0,
+        "repair": 0,
+        "harm": 0,
+        "q05_pp": 0,
+        "null_ge": 1
+      },
+      "fixed_utc": {
+        "BA": 56.83036918060322,
+        "auc": 0.5155523969933306,
+        "Brier_repair": 0.2476618463137273,
+        "changed_vs_context": 0,
+        "repair": 0,
+        "harm": 0,
+        "q05_pp": 0,
+        "null_ge": 1
+      },
+      "local_midday": {
+        "BA": 56.88288953132604,
+        "auc": 0.5158668524343102,
+        "Brier_repair": 0.24764653457568986,
+        "changed_vs_context": 13,
+        "repair": 9,
+        "harm": 4,
+        "q05_pp": -0.004709680742392004,
+        "null_ge": 0.078125
+      }
+    }
+  },
+  "2021": {
+    "n": 8760,
+    "ready": 3063,
+    "common_hours": 8760,
+    "base": 53.8071332094135,
+    "oracle": 70.6551368697636,
+    "arms": {
+      "context": {
+        "BA": 53.8071332094135,
+        "auc": 0.5090761217606626,
+        "Brier_repair": 0.24983237627396387,
+        "changed_vs_context": 0,
+        "repair": 0,
+        "harm": 0,
+        "q05_pp": 0,
+        "null_ge": 1
+      },
+      "local": {
+        "BA": 53.8071332094135,
+        "auc": 0.5111232549203774,
+        "Brier_repair": 0.24978654250195045,
+        "changed_vs_context": 0,
+        "repair": 0,
+        "harm": 0,
+        "q05_pp": 0,
+        "null_ge": 1
+      },
+      "fixed_utc": {
+        "BA": 53.8071332094135,
+        "auc": 0.5090902104768817,
+        "Brier_repair": 0.24983198129565465,
+        "changed_vs_context": 0,
+        "repair": 0,
+        "harm": 0,
+        "q05_pp": 0,
+        "null_ge": 1
+      },
+      "local_midday": {
+        "BA": 53.74734126982679,
+        "auc": 0.5098061734192887,
+        "Brier_repair": 0.24981997979527842,
+        "changed_vs_context": 17,
+        "repair": 6,
+        "harm": 11,
+        "q05_pp": -0.12699754476530647,
+        "null_ge": 0.8974609375
+      }
+    }
+  },
+  "train": 10430,
+  "clock": {
+    "2020": {
+      "active_NY": 524,
+      "active_UTC": 524,
+      "diff": 340,
+      "disagreement_diff": 150,
+      "fake_ny_midday": 524
+    },
+    "2021": {
+      "active_NY": 522,
+      "active_UTC": 522,
+      "diff": 340,
+      "disagreement_diff": 109,
+      "fake_ny_midday": 522
+    }
+  }
+}
