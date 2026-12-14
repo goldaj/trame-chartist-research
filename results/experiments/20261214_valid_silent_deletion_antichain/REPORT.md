@@ -1,0 +1,7 @@
+# VALID · Trois intervalles suffisent dans la fixture, une seule enveloppe ne suffit pas
+
+Sur les **59 049** mots ternaires et chaque préfixe, supprimer les intervalles contenus dans d'autres reproduit exactement les certificats faibles et forts (42 781 et 33 945 mots qui ferment). On observe **61 états réduits** distincts (état nominal et collection maximale), et au plus **trois intervalles de suppression** retenus à tout instant dans cette fixture. Le pire nombre de scénarios à conserver baisse par rapport au témoin non réduit dans **40 462** mots.
+
+Une enveloppe unique perd encore de l'information pour le certificat faible, même à durée et état nominal identiques : **54 classes** de préfixes présentent des verdicts faibles différents. Exemple, après `000+` ou `-00+`, le nominal vaut [3,3] et l'enveloppe des suppressions vaut [2,3]. Dans le premier cas, les scénarios sont {2} et {3}, chacun synchronisé. Dans l'autre, il existe un scénario [2,3] encore ouvert. L'enveloppe seule reste suffisante pour le certificat **fort**, qui exige la même valeur dans tous les cas.
+
+La réduction est exacte car chaque transition croissante préserve l'inclusion ; la borne observée de trois n'est pas affirmée pour d'autres longueurs ou d'autres règles. Cette économie de mémoire est indépendante de la valeur prédictive. Aucun marché, label, score ou réserve. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
