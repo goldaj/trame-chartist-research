@@ -1,0 +1,5 @@
+# Le pseudo-compte règle surtout la cadence de cette grammaire
+
+Sur 6 561 mots ternaires, **4 464** fronts avec pseudo-compte ½, **3 108** avec 1, **1 344** avec 2. Avec ½, les 3 108 mots émis sous Laplace émettent aussi : 1 704 à la même date, 1 404 à une autre date. Avec 2, 1 764 fronts Laplace disparaissent et 1 188 bougent (156 restent à la même date). Les ensembles de lettres peuvent devenir disjoints lorsque la date change (24 et 144 cas, respectivement), mais jamais quand le front est identique.
+
+Au même préfixe, la distribution conditionnelle de chaque lettre est son compte plus un pseudo-compte **commun**, divisé par un dénominateur commun : l’ordre des lettres ne dépend pas de ce paramètre. Le seuil 2 ne représente donc pas une cadence stable si on change arbitrairement l’a priori. Pour tester la qualité du contenu, garder les fronts communs ; pour tester la cadence, apparier le taux d’émission et l’âge. Code exact : `python check.py`. Aucun marché ni score.
