@@ -1,0 +1,3 @@
+# J+1 : décomposer CFNAI sans dupliquer sa somme
+
+Depuis les seules éditions 2017–21 dont [les contributions s’additionnent](../20261214_world_cfnai_component_long_panel/REPORT.md), comparer cinq corrections univariées : niveau agrégé, âge, contribution emploi, part du cumul signé dans l’amplitude agrégée des contributions, et compensation de révision (1 moins ratio absolu de la révision agrégée à la somme des révisions absolues). Aucune pondération par volatilité à posteriori. Mêmes origines et règles que [le pilote CFNAI lent](../20261214_d1_cfnai_slow_state/PROTOCOL.md), mais exclure du TRAIN l’état reporté antérieur à 2017. TWIN seuil gelé ; poids d’édition égal, blocs de publication, et résultats 2020/21 distincts. Aucune réserve ni valeur par date publiée.
