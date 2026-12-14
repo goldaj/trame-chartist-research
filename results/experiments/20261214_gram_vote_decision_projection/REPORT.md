@@ -1,0 +1,5 @@
+# GRAM · Le signe fixe le côté, la marge fixe les corrections
+
+Sur **243 cas synthétiques**, le vote passe le filtre de signe dans **72** cas et change la direction dans **40**. Masquer tous les votes qui ne changent pas la décision préserve exactement les 243 décisions, mais modifie le logit dans **104** cas par rapport au vote complet. Il faut donc distinguer un test de précision équilibrée d’un test de calibration. Huit changements partent d’une marge nulle, et huit autres arrivent exactement à zéro, qui appartient à la classe basse. Pour un vote a·s positif il faut m≤0 et m>−a·s ; pour un vote négatif il faut m>0 et m≤−a·s. Une même correction −2 retourne une marge +1 mais pas +4.
+
+Le filtre de signe ne crée pas une grammaire directionnelle différente lorsqu’il masque seulement les votes sans effet sur la classe, à coefficient fixé. En revanche, entraîner séparément avec ce filtre peut changer le coefficient si l’objectif voit les probabilités. Ces égalités sont arithmétiques, pas un score BTC ni une preuve de généralisation. `python run.py` · [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
