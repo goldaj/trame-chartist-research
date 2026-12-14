@@ -1,0 +1,3 @@
+# H+1 : calibration horaire que l'activité BTC peut ou non suivre
+
+Hypothèse : une partie de l'erreur CUT se structure par heure UTC et jour ouvré/week-end. Dépendance apprise exclusivement sur 2017–19 puis 2020, labels strictement clos avant frontière. À la probabilité CUT appliquer une table de corrections de log-odds 24×2, ridge 0,03, sans retoucher le seuil ; comparer à une correction constante, à la table 24×2 appliquée six heures en retard avec même coefficients, et à CUT. Figer fenêtres et toutes origines 2020/21, score équilibré et Brier, différences appariées mensuelles à seed 42. Aucune réserve ni nouvelle famille de prix. Ce test n’établit pas l’origine économique d’une phase.
