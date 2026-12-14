@@ -1,0 +1,3 @@
+# D1 : séparer effet de la représentation et de la capacité
+
+Réutiliser le code et les origines VWAP précédents. BTC et côté terminal (3 champs) contre ces mêmes champs augmentés du temps et du volume d’occupation (5 champs). Même tête logistique équilibrée C=1 ou gradient boosting peu profond fixé (60 arbres, profondeur 2, feuilles ≥20, taux 0,05, poids équilibrés). Facteur TRAIN 2016 seul vs 2013–2016, sans couture de fins d’années ni donnée 2022–26 ; évaluation sur la même intersection UTC 2021 que TWIN. Aucun ajustement d’hyperparamètre après examen, mêmes intervalles hebdomadaires et comparaisons appariées. Calculer delta 5−3 pour chaque tête et durée, pas de sélection du meilleur bras en réserve. Signes, BA et Brier séparés.
