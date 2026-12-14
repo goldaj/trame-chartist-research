@@ -1,0 +1,7 @@
+# VALID : le menu parité à quatre experts plafonne à 79,52 % avec la réponse
+
+Sur les **361 jours communs de 2021**, TWIN obtient 56,00 % de précision équilibrée. L'oracle par décision couvre 85 erreurs et monte à **79,52 %**. Le quatrième expert (Kraken, TRAIN 2020) n'ajoute aucune erreur réparable au trio ; Kraken TRAIN 2017–19 en ajoute 6 (+1,64 point) par rapport au menu Bitstamp. Cette coupe de menu ne qualifie pas un routeur.
+
+Le placebo qui conserve exactement les chevauchements mais déplace les activations entre dates du même mois et de même décision TWIN donne **77,31 / 79,55 / 81,78 %** (P5/médiane/P95 ; 512 permutations). L'union réelle ne cible donc pas mieux les erreurs que ce témoin. Une grande amplitude d'oracle est possible ici parce que le menu change de décision souvent, non parce qu'on sait reconnaître les bonnes corrections à l'avance. Labels uniquement pour l'évaluation ; ni prévision causale améliorée, ni preuve indépendante, ni ouverture de la réserve.
+
+Rejouer `python check.py <Kraken ETH/USD 60 min pré-2022> <répertoire Bitstamp 1 min annuel 2017–21> <sorties gelées TWIN> <Kraken XBT/USD 60 min pré-2022>`. Empreintes contrôlées dans le script ; métriques agrégées seules publiées.
