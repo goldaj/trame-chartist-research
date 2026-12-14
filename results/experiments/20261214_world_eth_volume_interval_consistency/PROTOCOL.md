@@ -1,0 +1,3 @@
+# WORLD · Le détail de volume ETH est-il compatible avec les prix observés ?
+
+Contrôle de données, sans labels : dans les ZIP Binance ETHUSDT 2020/21 et le mois octobre 2019 commun REST/ZIP, calculer en décimal quote/base pour tout le volume, pour le volume acheteur signalé par Binance, puis pour le résidu (vendeur). Tester appartenance à [low,high] via comparaison multiplicative, signe des volumes et volume nul compatible avec quote nulle. Tolérance de comptabilité 2e−8 USDT (fixée avant calcul), publier violations strictes et au-delà, sans prix par cas. Mois d’octobre : recenser si l’écart d’archive change la dominance du volume acheteur et les invariants. Pas de preuve de réception ni d’indépendance ; aucune lecture 2022–26.
