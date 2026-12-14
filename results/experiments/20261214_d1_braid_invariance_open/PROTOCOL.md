@@ -1,0 +1,5 @@
+# J+1 · Préserver exactement TWIN quand la tresse est ouverte
+
+Répliquer le pilote tresse 3 h, mêmes closes UTC, repère TWIN gelé et deux jeux 2020/2021 authentifiés, sans changer l'activation du parseur. À la suite du contrôleur de signe terminal, distinguer correction liée à la fermeture et changement implicite de probabilité aux dates ouvertes dû au centrage TRAIN. Reproduire 57,475 % et 34/27 avant interprétation. Deux bras additionnels : signe pondéré par le pas et signe sans poids, tous deux strictement restreints aux segments fermés. Diviser par RMS TRAIN sans soustraire la moyenne, même pente ridge λ=0,1 ajustée exclusivement sur le même TRAIN. Clip et même seuil strict du prior ; TWIN inchangé exactement hors fermeture, y compris fenêtre manquante.
+
+Équilibrée/Brier, incidents probabilité vs décision, réparations et dégradations dedans/dehors, intervalle exploratoire de 2000 mois de 2021 bootstrap apparié, graine 20261214. Précontrôle UTC local. Pas de validation confirmatoire, sélection, réserve, ordres, compte ou frais. Un seul cycle, un fil ≤60 s, verrou D1. Ne publier que code, protocole, agrégats, jamais prix ni prédictions par date.
