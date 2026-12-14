@@ -1,0 +1,5 @@
+# H+1 · Le cube BTC/ETH/PAXG fait mieux que les facteurs, pas mieux que CUT
+
+WARM **2 827 heures** fin 2020, **8 581** fenêtres complètes / **8 759** MONITOR 2021. CUT **53,813 %**, facteurs **52,915 %**, couple + PAXG séparé **52,816 %**, cube des 24 dernières heures **53,265 %**, repli 50/50 **53,165 %**, or permuté **53,177 %**, cube sur dernière heure seule **53,054 %**. Le cube complet change **458** directions vs facteurs, mais corrige 476 erreurs et en crée 520 face à CUT ; borne inférieure −1,171 point. Les probabilités se dégradent aussi (Brier 0,249273 vs CUT 0,248218).
+
+L’élargissement du vocabulaire et la synchronie changent ce que lit le modèle, mais pas dans la bonne direction sur ce lot. Les fenêtres horaires de 24 h se recouvrent, les métriques par mois évitent de supposer chaque fenêtre répétée indépendante, et les données de fin 2020 ne couvrent pas toute l’histoire. Aucun modèle promu. Rejeu `python run.py CUT_NPZ ZIP_BTC ZIP_ETH_2020 ZIP_ETH_2021 ZIP_PAXG ZIP_ETH_JUIL2021`. Aucun prix individuel ni réserve.
