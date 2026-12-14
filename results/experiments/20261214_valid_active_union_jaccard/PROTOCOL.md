@@ -1,0 +1,3 @@
+# VALID · Écarter les co-abstentions avant de regrouper les votes
+
+Rejouer les menus exacts et la logistique à 12 blocs d’Hamming du test précédent. Changer uniquement la distance par paire en Jaccard sur les votes opposés au repère en TRAIN : désaccords / union des activations ; ne pas compter les co-abstentions. Comparer poids égal des groupes et fractions apprises, mêmes règles de seuil 55 %, placebos de taille identique avec graine 42, poids classes réelles, références et origines. Mesurer taille du bloc maximal, nombre effectif de groupes par indice 1/somme(parts²), et performance par horizons avec intervalle et réparation/détérioration. Le sélecteur peut agir à chaque origine, sans période imposée. Réserve fermée.
