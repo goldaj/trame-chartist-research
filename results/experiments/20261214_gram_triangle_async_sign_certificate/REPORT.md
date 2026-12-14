@@ -1,0 +1,7 @@
+# GRAM — Une opposition du triangle peut n’être qu’une affaire d’horloge
+
+Dans **65536** fixtures, l’identité de prix est exacte à chaque micro-instant synchrone. Rien qu’en changeant lesquels des micro-instants déjà disponibles fournissent les deux côtés du ratio, **14592** oppositions nominales apparaissent. Avec les enveloppes sur les deux fenêtres, **9960** cas ont deux signes certifiés et aucun ne s’oppose. Au moins une lecture reste ambiguë dans **55576** cas. Zéro désaccord avec l’appariement synchrone, zéro écart entre les extrema analytiques et l’énumération.
+
+Témoin constructif : `{"A":[3,1,1,1],"B":[2,1,1,1],"a":1,"b":-1,"native_bounds":[-1,0],"synthetic_bounds":[-1,1]}`. La paire native synchrone appartient au support des ratios synthétiques désynchronisés possibles ; si les deux signes sont certains, ils doivent coïncider sous cette hypothèse. Si une opposition certifiée apparaît dans des données réelles, l’hypothèse commune de valeurs simultanément réalisables ou l’enveloppe doit être examinée ; on n’en déduit ni une erreur de marché, ni un arbitrage, ni un gain de prévision.
+
+Ces comptes ne mesurent pas la couverture de marché : une enveloppe trop large rejette presque tout. Pour l’appliquer, fixer les instants admissibles avant le score, conserver un token « ambigu », et comparer à retrait de même couverture. Rejeu `node fixture.js`. Aucun prix réel ni ouverture de réserve.
