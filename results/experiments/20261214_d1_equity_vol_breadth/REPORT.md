@@ -1,6 +1,6 @@
 # D1 · Le différentiel Nasdaq / Russell ne bat pas TWIN
 
-Protocole préalable 7cdb6522020443ef87c06242774b58f9b82ec4d2. 1 071 jours TRAIN 2017–19, 725 MONITOR 2020–21 appariés et 5 replis sur 730. Contrôle UTC minuit passé. Les transitions couvrant plus d'une séance de VIX sont exclues ; deux horloges conservatrices distinctes. Les coefficients des résidus VXN et RVX sont gelés sur TRAIN. Aucune réserve ni valeur par date ouverte ou publiée.
+Protocole préalable 7cdb6522020443ef87c06242774b58f9b82ec4d2. 1 071 jours TRAIN 2017–19, 725 MONITOR 2020–21 appariés et 5 replis sur 730. Contrôle UTC minuit passé. Les transitions couvrant plus d'une séance de VIX sont exclues ; deux horloges conservatrices distinctes. Les coefficients des résidus VXN et RVX sont gelés sur TRAIN. Réserve intacte ; aucun prix ni aucune prédiction par date publiée.
 
 | Précision équilibrée, repli inclus | Horloge 1 | Horloge +1 séance |
 |---|---:|---:|
