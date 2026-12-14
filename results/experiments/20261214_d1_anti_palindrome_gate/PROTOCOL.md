@@ -1,0 +1,3 @@
+# Gel D1 · Fermeture par mot miroir de signes opposés
+
+Sur les huit blocs complets de deux heures, identiques au [gel d’aire](../20261214_d1_return_volume_area_front/PROTOCOL.md), relire à 4/6/8 blocs. Première moitié de signes non nuls exactement opposée à la seconde lue à rebours. Émettre au premier succès sans récupérer le futur ; conserver sinon TWIN. Comparer bilan signé des paires d’amplitude, amplitude nette sans signes, signe net, signe du dernier mouvement et durée sur les mêmes émissions. Même tête, budget, cohortes UTC et métriques que l’aire, TRAIN long 2017–19, variante proche 2020, MONITOR 2020 et 2021 respectivement à dates inchangées. Graine 42, contrôle fixture et préfixe, aucune réserve.
