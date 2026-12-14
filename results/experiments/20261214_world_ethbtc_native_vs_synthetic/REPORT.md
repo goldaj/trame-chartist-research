@@ -1,0 +1,5 @@
+# WORLD · Le signe ETH/BTC dépend parfois de la route de prix
+
+Sur **743 heures** jointes (décembre 2021), ETHBTC direct vs rapport ETHUSDT/BTCUSDT : **12 signes strictement opposés**, tous parmi les 113 mouvements directs non nuls de moins de 5 bp, plus 4 zéros directs non reproduits. Pour le retour de clôture à clôture, **15 signes opposés sur 741** paires horaires contiguës, également tous sous 5 bp. Aucun contraste à partir de 5 bp dans cet échantillon, sans faire de ce résultat une règle universelle. Écart absolu à la clôture : médiane **0,688 bp**, 95e percentile **2,480 bp**.
+
+Un vote directionnel sans zone neutre peut donc traiter comme deux signaux une divergence de mesure proche de zéro. Ne pas traiter les routes comme observations indépendantes ni identifier un arbitrage : les heures sont les mêmes mais les dernières transactions ne sont pas forcément simultanées. Rejouer `python run.py ZIP_ETHBTC ZIP_ETHUSDT ZIP_BTCUSDT`. Pas de prix individuels, labels, ordre ou réserve ouverte.
