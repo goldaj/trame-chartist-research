@@ -1,0 +1,7 @@
+# GRAM · L’aire n’est pas une moyenne d’horloge, mais s’écrit en rangs
+
+Deux flux de sept créneaux, avec mêmes volumes totaux par côté et mêmes moments physiques, peuvent avoir une aire **+1** ou **−1**. Le banc trouve **614** groupes ainsi ambigus sur 13 667 signatures volume/moments. Sur 73 752 mots à deux côtés, les signes aire et différence des moyennes physiques s’opposent dans **950** cas et dans 702 autres la moyenne physique est exactement nulle alors que l’aire ne l’est pas.
+
+**Forme équivalente frugale.** Remplacer la date physique de chaque exécution par son rang au milieu de l’intervalle de volume cumulé. En notant R_b et R_s les sommes pondérées des *rangs doubles*, et B et S les volumes, on a `B×R_s − S×R_b = (B+S)×A`. L’écart de rangs est l’aire, pas une deuxième caractéristique indépendante. L’identité s’obtient en comptant les paires de volumes dans le même ordre et les contributions propres à chaque côté. Vérifiée sur tout le banc. Étirer l’horloge sans modifier l’ordre ne change pas l’aire.
+
+Pour un test empirique, comparer au déséquilibre de volume **et** aux barycentres physiques ; ne pas compter la forme en rangs comme confirmation indépendante. Pas de score ni de règle sur l’ordre réel des timestamps à égalité. `node run.js` · [Protocole](PROTOCOL.md) · [Métriques et fixture](metrics.json).
