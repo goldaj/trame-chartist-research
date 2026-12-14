@@ -1,0 +1,5 @@
+# J+1 · Encoder ensemble BTC, ETH et PAXG ne suffit pas à prévoir le jour suivant
+
+TRAIN **116 jours** fin 2020, **357 jours complets sur 364** en 2021. TWIN **55,838 %**. À support, garde UTC et mêmes maximums de vocabulaire par sous-token : facteurs séparés **50,148 %**, BTC/ETH joint + PAXG séparé **49,770 %**, cube des trois **49,405 %**, retrait du cube vers les marges **52,462 %**, position du seul PAXG permutée **53,670 %**. Le cube change **106** directions par rapport aux facteurs et répare 73 erreurs pour 95 nouvelles. Brier du cube **0,291993** vs TWIN **0,249992**.
+
+La relation simultanée entre les signes des trois actifs n’est pas transportable sous ce modèle et ce WARM court. Le témoin permuté préserve chaque histogramme de PAXG mais ne bat pas TWIN ; ce n’est ni une promotion du hasard ni une conclusion contre toutes les grammaires multi-actifs. La pénalité et le pseudocompte ont été fixés avant MONITOR. PAXG est un proxy, aucune réserve. `python run.py TWIN_NPZ ZIP_BTC ZIP_ETH_2020 ZIP_ETH_2021 ZIP_PAXG ZIP_ETH_JUIL2021`.
