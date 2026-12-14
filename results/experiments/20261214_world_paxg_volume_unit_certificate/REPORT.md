@@ -1,0 +1,5 @@
+# WORLD · PAXG : l’unité de volume inverse rarement le vote, mais certains côtés sont vides
+
+**16 mois épinglés** (septembre 2020 à décembre 2021), 11 670 bougies dont **11 665 de durée nominale**. Cinq dominances acheteur/vendeur différentes (0,043 %) entre volume en PAXG et en USDT, réparties sur janvier, avril, mai et juin 2021. Aucun prix implicite hors [bas, haut] ni quantité négative, même sans tolérance, sur ces bougies nominales. À ne pas confondre avec l’absence de volume : 4 bougies ont zéro total et 136 non nulles n’ont pas de transactions rapportées d’un côté. Une lecture « ratio acheteurs/vendeurs » doit donc distinguer un côté nul, un volume total nul et une bougie absente.
+
+La fréquence de divergence ETHUSDT (0,131 %) porte sur une autre cohorte et ne permet pas une inférence d’écart entre les actifs. PAXG/USDT reste une paire de jetons, pas XAU/USD ni un historique antérieur à sa cotation. `python run.py ARCHIVES_PAXG_H1`. Aucun prix par observation, score BTC ou réserve lue.
