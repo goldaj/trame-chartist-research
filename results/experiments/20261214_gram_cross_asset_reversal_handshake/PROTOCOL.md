@@ -1,0 +1,3 @@
+# GRAM : retournement et confirmation réciproque A–B–A
+
+Sur sept pas synthétiques, alphabet A±, B± ou sans nouvelle observation. Une inversion sur A ouvre une attente de quatre pas. B doit publier ensuite le nouveau signe de A ; A doit republier ce signe avant échéance, avec dernière publication B de même signe. Une inversion supplémentaire de A ferme l’ancien candidat et en démarre un nouveau. Ne pas traiter une absence comme neutralité. Tester causalité sur tous préfixes, oracle direct par positions, témoin marges signées, signes finaux, premier et dernier horaires par canal. Certificat à la republication A, pas à l’inversion ou à la confirmation B. Aucun portefeuille, aucun score marché.
