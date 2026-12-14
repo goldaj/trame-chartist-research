@@ -1,0 +1,3 @@
+# Placebo apparié du classement causal à J+1
+
+Rejouer les décisions du classement déjà gelé sur 354 jours, sans nouvel ajustement. Permuter ses bascules dans les origines au même mois, même sens TWIN et même nombre de familles en désaccord. Préserver exactement le volume dans chaque strate (fréquence et calendrier sans qualité de ciblage). 4096 tirages, graine 17 ; afficher la taille des strates présentant une vraie permutation, le score, P5/médiane/P95 et la fraction égale ou supérieure au routeur. Comparer à TWIN. Ce placebo conditionné a posteriori n'est pas une stratégie déployable, réserve fermée.
