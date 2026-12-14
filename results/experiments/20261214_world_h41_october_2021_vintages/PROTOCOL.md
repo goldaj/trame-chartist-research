@@ -1,0 +1,3 @@
+# WORLD : millésimes Fed H.4.1 d'octobre
+
+Quatre éditions consécutives du 7 au 28 octobre, quatre champs et décomposition du total reverse repo, cumul à partir du 30 septembre. Dates de référence et publication distinctes ; vérifier la première transition de trimestre, les écarts d'arrondi et les éventuelles notices. Vérifier rapprochement de la variation moyenne avec le millésime précédent, compter divergences de signe. CSV transcrit depuis les rendus Fed si HTML non récupérables. Aucun marché, fit ni réserve.
