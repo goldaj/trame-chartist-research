@@ -1,0 +1,7 @@
+# VALID · L’ordre horaire des octants ne fait presque pas avancer la fermeture
+
+Sur les 8 676 fenêtres H+1 complètes de 2021, retirer les directions axiales ne perd que **5 des 1 886** fermetures. À J+1, 0 fermeture perdue sur 95 et aucune direction axiale sur 355 fenêtres complètes. En pratique sur ce lot, presque toute cette géométrie se réduit aux quatre coïncidences de signe.
+
+À contenu et longueur identiques, sur les **1 881** fenêtres H+1 à quatre diagonales, la première fermeture arrive en moyenne au **6,173ᵉ pas**, contre **6,180** sous permutation uniforme exacte. À J+1 : **5,916 contre 6,146** sur **95** fenêtres. Les fenêtres se chevauchent ; il n’y a ni test de significativité ni affirmation de causalité. Les futures lettres à l’intérieur de la fenêtre servent au témoin rétrospectif, pas à une prévision au premier passage.
+
+L’inclusion-exclusion a été vérifiée sur les 40 320 permutations d’une fixture de huit lettres. Fichiers et contrôles d’horloge sont les mêmes que dans le [pilote H1](../20261214_h1_octant_btc_eth_pilot/REPORT.md), sans jamais lire les labels. Rejouer avec `OPENBLAS_NUM_THREADS=1 python run.py DOSSIER_DES_24_ZIP`. [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
