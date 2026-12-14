@@ -1,0 +1,7 @@
+# GRAM · Effacer les boucles change la frontière, rarement le signe de l’aire
+
+[Protocole](PROTOCOL.md) · [Code](check.js) · [Métriques](metrics.json)
+
+Sur **65 536** chemins de huit pas, le parseur à boucles effacées ferme **33 876** fois, contre 48 818 pour le retour brut avec au moins deux niveaux intérieurs distincts et 63 758 pour le retour quelconque. Sur 4 012 fermetures de pile la frontière n’est pas celle du retour brut. À même front, l’aire de pile et l’aire brute diffèrent **1 692 fois** (5,0 % des fermetures), dont 264 véritables oppositions. L’aire de pile est opposée au dernier pas sur 23 790 fermetures : le dernier mouvement est un témoin nécessaire, mais très différent.
+
+Contre-exemple à sac égal : `+2,+1,−1,−2` et `+1,+2,−1,−2` reviennent au même niveau ; seul le second a encore deux niveaux distincts dans la pile à supprimer. Avec des unités ±1, la pile est un chemin monotone connexe et un retour ne peut supprimer qu’un seul niveau distinct ; on ne peut donc pas fermer selon la règle stricte, même si le retour brut le peut. **524 288 préfixes** et contrôle miroir passés. Pour le transfert, garder le retour brut à même durée et l’aire brute au même front comme témoins séparés. Choisir les amplitudes sur TRAIN ; aucune propriété structurelle n’est un résultat BTC. Rejeu `node check.js`.
