@@ -1,0 +1,5 @@
+# H+1 · Effacer les signes isolés dégrade le découpage en événements sur BTC
+
+Sur **8 759 heures 2021**, CUT **53,813 %**, événement brut **53,825 %**, événement lissé **53,535 %**, neuf lectures fixes **53,593 %** brutes ou **53,687 %** lissées. Le filtre touche **24,92 %** des signes minute de la fenêtre, loin d’une correction rare. Ses événements modifient **205** verdicts par rapport au parseur brut et font 46 réparations / 70 nuisances face à CUT (borne inférieure −0,531 point). La variante brute ne donne qu’un +0,012 point, borne −0,161 point. Rien n’est retenu.
+
+Vocabulaire adapté aux trains à plafond égal de 512 états, mais occupation/inconnus différents : couverture lexicale événements bruts **98,36 %**, lissés **94,31 %**. Or la simulation avantageait le filtre seulement quand le rythme restait stable. Appliquer le lissage à toutes les heures BTC n’est donc pas une transposition valide de cette hypothèse. `python run.py CUT_NPZ DOSSIER_BITSTAMP`, marge une heure et réserve fermée.
