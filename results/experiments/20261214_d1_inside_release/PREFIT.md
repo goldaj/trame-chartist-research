@@ -1,0 +1,3 @@
+# Précision avant calcul
+
+Le swap par paires conserve exactement la somme quotidienne (hors singleton zéro), et le signe d’un mouvement entre une clôture intérieure et la clôture de sortie est identique à la direction de sortie. Garder ces bras comme témoins algébriques, sans les présenter comme des placebos indépendants. Ajouter le véritable comparatif de contenu à bornes identiques : somme des signes des corps horaires entre l’ouverture et la sortie incluses, normalisée par le nombre d’heures de tous ces intervalles dans la journée, zéro si aucun intervalle. Ajouter le témoin de calendrier : nombre de sorties / 24, sans signe. Aucun calcul effectué au moment de ce complément.
