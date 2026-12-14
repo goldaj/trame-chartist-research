@@ -1,0 +1,3 @@
+# GRAM · Le moment est-il un alias hors fenêtre courte ?
+
+Pour chaque durée entière de 4 à 32 pas, caractériser le moment maximal d’une excursion qui part de zéro, reste d’abord strictement positive, saute une seule fois du côté négatif, puis revient à zéro sans visite intermédiaire. Pas ±1/±2. Maximiser par programmation dynamique sur (instant, niveau, côté), addition des contributions temporelles à coefficients fixés par la durée ; vérifier chaque optimum par rejeu et contraster avec le résultat exhaustif précédent dans la limite de huit pas. Le saut négatif est fixe : moment strictement positif = opposition, zéro = perte de signe. Donner premier cas de chaque type et distinguer borne exacte de famille et fréquence des marchés. Pas de BTC/fit/réserve.
