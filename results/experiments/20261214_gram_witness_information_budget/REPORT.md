@@ -1,0 +1,5 @@
+# GRAM : mesurer l’ordre à frontière et alphabet identiques
+
+Sur 729 chemins synthétiques, le découpage attend trois symboles non nuls. Il émet 720 tokens au total. Changer seulement l'ordre des deux derniers signes modifie **360 lettres** sur ces mêmes frontières. Huit groupes conservent le même histogramme et la même heure de fermeture malgré plusieurs lettres possibles. Les 5 103 préfixes ne changent pas après lecture de la suite.
+
+Exemple : les trois signes `++−` et `+−+` ferment ensemble si les heures actives sont les mêmes, mais comptent un et deux changements. Ce contrôle isole l'information d'ordre sans donner plus de vocabulaire, de temps, ni d'observations au candidat. Il ne montre ni que le mot revient assez souvent au marché, ni qu'il prédit la direction. Rejouer `python check.py`. Aucun prix, fit ni réserve.
