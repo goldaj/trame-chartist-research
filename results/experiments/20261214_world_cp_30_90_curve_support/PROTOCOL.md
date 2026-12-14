@@ -1,0 +1,3 @@
+# WORLD · Le long terme du papier court disparaît-il avant le 30 jours ?
+
+Lire rétrospectivement les trois maturités 30 jours FRED, dates 2017–21 seulement, jointes aux trois taux 90 jours retenus à la date d'observation commune. Calculer le nombre de pentes 90j−30j identifiables et la part strictement inversée par type, les six taux simultanés, et compter la dissymétrie de disponibilité 30 seul / 90 seul. Comparer à l'épisode mars–avril 2020 sans sélectionner sur le BTC. Montrer pourquoi une valeur manquante n’est pas nulle et pourquoi la pente dans chaque famille ne mesure pas un écart de qualité de crédit entre familles. Horloge Fed et première diffusion non requalifiées ; aucune prévision, aucune valeur brute publique, réserve fermée.
