@@ -1,0 +1,5 @@
+# Les centres croisés ne transmettent pas de signal horaire mesurable
+
+**50,715 %** contre **50,755 %** pour les descriptions simples, **50,891 %** avec la même grammaire sur pas mélangés, et **53,813 % CUT** sur **8 759 heures** de 2021. Avec les centres ordonnés, 1 814 corrections et 2 049 nouvelles erreurs, Brier .24988 (témoin frugal .24965). La règle fonctionne structurellement : au moins un token fermé sur **4 518** heures, versus **4 472** sur le témoin mélangé. La couverture ne prouve pas l'orientation future.
+
+Apprentissage sur 8 757 heures de 2020, dernière heure de cible purgée avant l'origine de 2021. Douze bougies de cinq minutes de la même heure achevée, chacune formée à partir de cinq minutes complètes, et dernière clôture au moins une heure avant la décision. Pas de future longueur du fragment, seul l'âge courant est utilisé. Le témoin préserve le multiensemble des pas, pas leur ordre ; les descripteurs de base ne changent pas. [Fixture structurelle GRAM](../20261214_gram_causal_centered_rotation/REPORT.md) · [Agrégats](metrics.json). Rejeu `OPENBLAS_NUM_THREADS=1 python replay.py RACINE_REFERENCE`. Réserve fermée ; aucun résultat par cas.
