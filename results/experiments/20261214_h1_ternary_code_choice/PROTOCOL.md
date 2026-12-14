@@ -1,0 +1,3 @@
+# H+1 : transférer le code ternaire sans départage arbitraire
+
+Sur 12 bougies Kraken H1 closes, alphabet −1/0/+1 ; amplitude faible = ≤25e percentile absolu sur TRAIN uniquement, sinon signe. Déclencher au front [Markov / histogramme ≥2](../20261214_gram_ternary_code_choice/PROTOCOL.md). Au même front coder chacun des trois résultats par la moyenne des signes des membres de son ensemble de maxima ; zéro reste neutre sans départage. Comparer Markov, témoin répétition, histogramme et émission seule, chacun dans un delta logit univarié à seuil CUT gelé, TRAIN long / 2020 et tests 2020/21. Mesurer aussi désaccord strict des ensembles, couverture et changements par classe, résultat BTC séparé de toute prédiction du prochain symbole. Réserve fermée.
