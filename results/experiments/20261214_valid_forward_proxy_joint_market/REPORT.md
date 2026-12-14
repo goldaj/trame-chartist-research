@@ -1,0 +1,7 @@
+# VALID · Signes conjoints des proxys à terme, Treasury 2021
+
+**Moins de combinaisons possibles, pas plus de dates certifiées.** Sur 228 variations communes (janvier–novembre), le calcul conjoint retire 1 107 triplets impossibles sur 130 dates, avec perturbations simulées ±3 pb sur chaque proxy. Seules 4 dates ont un triplet unique. Les oppositions certaines réel/nominal (1) et réel/résidu (11) sont identiques au témoin marginal.
+
+Pourquoi : si deux signes sont strictement opposés en tout point du rectangle, aucun ne peut contenir zéro. Chaque quantité varie continûment sur le rectangle, donc chaque signe est fixe et les deux sont opposés. La dépendance sert à exclure des scénarios, pas à reconnaître plus tôt une opposition certaine. Pour le triplet exact, on coupe aux bornes et à zéro ; deux témoins intérieurs par intervalle suffisent pour comparer les coordonnées qui occupent la même cellule. Le code confirme indépendamment par la grille au tiers de pb pour les 228 dates.
+
+Reproduction : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python run.py REAL_2021.xml NOMINAL_2021.xml`. [Protocole](PROTOCOL.md) · [Métriques](metrics.json) · [Sources Treasury](https://home.treasury.gov/resource-center/data-chart-center/interest-rates). Les proxys 2Δ10−Δ5 utilisent des taux au pair. Pas de preuve d'heure de première réception, de qualité du millésime ni de score BTC ; aucun accès aux labels ni à la réserve.
