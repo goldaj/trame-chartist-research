@@ -1,0 +1,5 @@
+# J+1 · Exprimer BTC et ETH en PAXG change les votes, sans gain robuste
+
+TRAIN **112 jours** fin 2020, MONITOR **350 jours appariés sur 364** en 2021. La référence TWIN reste une cible BTC/USD. **55,838 % TWIN**, **53,238 %** pour les parités en USDT, **56,083 %** pour les parités en PAXG, **54,972 %** pour l’or retardé. Le rapport synchrone change **26** directions par rapport à USDT mais ne modifie que **cinq** verdicts face à TWIN (3 bons, 2 mauvais). La borne basse est **−0,737 point**. Exiger l’accord des deux numéraires ne change **aucune** direction.
+
+Ce résultat n’est pas à comparer au 59,907 % du vote de parité précédent comme si une seule chose avait changé : il impose un historique d’or plus court et l’intersection Binance, donc le bon contrôle est celui du même tableau. Le proxy PAXG n’est pas un cours d’or physique, et les deux ratios partagent le même dénominateur, donc leurs votes ne sont pas indépendants. Aucun modèle promu. Rejeu `python run.py TWIN_NPZ ZIP_BTC ZIP_ETH_2020 ZIP_ETH_2021 ZIP_PAXG ZIP_ETH_JUIL2021`. Réserve intacte.
