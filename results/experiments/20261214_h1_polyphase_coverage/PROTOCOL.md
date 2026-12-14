@@ -1,3 +1,5 @@
 # H+1 : où existe réellement un rythme 3:2 confirmé ?
 
 Cotation Binance BTC/ETH H1 2020/21. Pulse positif = signe horaire strictement positif juste après un signe négatif ou neutre ; pulse négatif inversé et bras séparé. Pour chaque horizon et bras, estimer les deux périodes uniquement après trois pulses consécutifs sur une même grille sans trou. Tester rapport strict 3:2, phases congruentes, puis rencontre observée via les deux pulses simultanés. Calculer nombre de cas et erreurs CUT couvertes à une heure de garde sans ajuster un modèle ; une bougie est connue seulement à sa clôture. Témoin : ratio sans phase, puis simple coïncidence de deux pulses sans ratio, mêmes origines et périodes. Calculer plafond si correction parfaite seulement sur ces masques pour 2020, 2021 séparés. Pas de score prospectif ni d’accès à la réserve.
+
+Avant mesure : ne pas considérer la période encore valide si son dernier pulse a plus d'une période d'âge. Un silence au-delà de cette limite impose de ré-observer le rythme ; les trous remettent à zéro les deux états. Le témoin de coïncidence simple reste défini si la période n'est pas encore connaissable.
