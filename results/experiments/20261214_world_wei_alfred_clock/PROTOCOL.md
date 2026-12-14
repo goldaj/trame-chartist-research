@@ -1,0 +1,2 @@
+# Protocole — horloge d’archives du WEI avant 2022
+Comparer les calendriers officiels ALFRED (dates de publication du communiqué et dates de millésimes par série, distinctes) au contrat contemporain Dallas/NY Fed de versions mardi et jeudi, à 11 h 30 selon le document de 2021. Lire uniquement les champs de métadonnées et dates. Compter dates pré-2022, écarts de cadence et jours inattendus lorsqu’extractibles ; ne pas assimiler heure annoncée et heure de réception. Un seul cycle, pas de valeur de macro ni de BTC ; pas d’ouverture de la réserve.
