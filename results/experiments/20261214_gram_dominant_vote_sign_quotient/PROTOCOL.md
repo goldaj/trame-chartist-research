@@ -1,0 +1,3 @@
+# GRAM · La priorité dépend-elle vraiment de l’amplitude ?
+
+Hypothèse : pour chaque paire de signes opposés d’amplitudes strictement différentes, le vote « dominant tardif si positif, dominant précoce si négatif » est exactement le signe du second mouvement. Les amplitudes n’affectent que les égalités ; dans le témoin trié elles affectent aussi l’ordre. Tester tous les mots de longueur 6 sur −2, −1, 0, 1, 2 ; métriques égalité exacte, désaccord avec signe seul quand les égalités ne sont pas filtrées, fixture qui isole cette exception. Ajouter le calcul par compteurs préfixes, qui doit rendre le même numérateur et dénominateur sans stocker les paires. Aucun cours ni label.
