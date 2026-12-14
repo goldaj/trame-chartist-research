@@ -1,0 +1,5 @@
+# Le choix par le token précédent change les frontières, pas seulement la règle
+
+Sur 19 683 chemins ternaires, après la première coupe obligatoire, le parseur contextuel produit **20 859 tokens**, dont **10 809 expirations**, contre **20 763** tokens et 8 019 expirations en alternant les règles sans contexte. Malgré un volume quasi égal, **7 116 chemins (36,15 %)** ont des frontières différentes ; 3 915 supplémentaires gardent les mêmes frontières avec des règles différentes. Le branchement inversé change les frontières sur 12 636 chemins, l’horloge fixe sur 17 649.
+
+On observe **1 080 changements de règle entre deux segments successivement fermés** dans le bras contextuel, ce qui ne veut pas dire autant de différences de prévision. **236 196 contrôles de suffixe** conservent les tokens déjà clos. Le nombre d’expirations diffère fortement même à nombre total de tokens voisin : un test marché devra apparier également taux d’expiration/durée, ou isoler les lettres aux mêmes dates de fermeture. Pas de BTC ou de score prévisionnel. Rejeu `python check.py`.
