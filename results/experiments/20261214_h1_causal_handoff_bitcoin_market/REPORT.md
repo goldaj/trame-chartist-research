@@ -1,0 +1,7 @@
+# H1 · Le découpage dynamique change l’horloge, pas le signe à horloge identique
+
+Sur **4 416 heures** au second semestre 2021, le bras dynamique obtient **54,629 %** contre **54,950 %** pour CUT (43 réparations, 57 nouvelles erreurs). Le net fixe atteint **54,650 %** et l’alternance mécanique sélectionne zéro. Le témoin à même horloge produit exactement les mêmes signes, mêmes coefficients et mêmes décisions que le candidat. Delta apparié du candidat −0,321 point, quantiles 5 % et 95 % par blocs [−0,661 ; +0,039] point.
+
+Ce dernier résultat a une raison structurelle. En mode net, la clôture a le signe du mouvement net par définition. En mode série, les trois derniers signes identiques apportent ±3. Avec un timeout à six, les trois lettres précédentes ne peuvent l’annuler que si elles ont toutes le signe opposé ; or dans ce cas le jeton en mode série aurait fermé trois lettres plus tôt. Le témoin maintient les timeouts neutres. La sensibilité économique potentielle, si elle existe, vient donc uniquement du choix des frontières dans cette règle de sortie.
+
+4 333 fenêtres admissibles sur MONITOR, les autres gardent CUT. Marge d’une heure avant l’origine, remise à zéro sur trous, pas de réserve lue. `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python run.py DOSSIER_DES_12_ZIP_BTC CUT.npz` · [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
