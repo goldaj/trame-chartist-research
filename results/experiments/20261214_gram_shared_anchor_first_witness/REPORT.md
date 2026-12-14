@@ -1,0 +1,7 @@
+# GRAM · Il faut quatre pas pour que l'ancre fixe certifie une date de retour supplémentaire
+
+Avec une bande ±1, le premier gain de fermeture certaine apparaît à **quatre pas** dans la grille exhaustive de centres −3 à +3 et rayons 0 ou 1. **16 fenêtres sur 38 416** (0,042 %) ont une date et un signe certains avec l'ancre fixe, mais plusieurs dates possibles avec le témoin mobile. À trois pas, 44 fermetures étaient certaines, aucune nouvelle contre le témoin. Les 16 cas gagnés écartent tous un **retour trop tôt**, aucun n'écarte une absence ni une inversion du signe. L'automate et l'énumération indépendante coïncident dans tous ces cas.
+
+Exemple : observations (−2,−2,−3,0). Une ancre fixe 0 ou +1 déclenche au premier pas et ne peut pas fermer au second. L'ancre fixe −1 n'a pas encore déclenché au second. Toutes finissent par fermer négativement au pas 4. Le mélange d'ancres (0,−1,…) permet artificiellement une fermeture au pas 2. C'est l'**identité temporelle du token** que ce témoin abîme, pas sa présence finale.
+
+Le minimum de quatre porte sur la grille et les seuils annoncés, pas sur tout marché ou toute méthode. Pas d'ajustement, de label, de score ni de réserve. Le prochain essai de marché devrait d'abord démontrer que l'ancre partagée correspond à une vraie incertitude sur une donnée et que le gain ne repose pas sur une simple tolérance élargie. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
