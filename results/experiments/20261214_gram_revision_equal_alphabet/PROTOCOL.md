@@ -1,0 +1,3 @@
+# GRAM : arbitrer entre somme exacte et révision au même budget
+
+Sur les 27 cas (ancien, révisé, nouveau) de la fixture précédente, le token initial est disponible à tous les décodeurs. Le token 2 a au maximum neuf symboles. Encodage R = les deux signes des deltas ; contrôle N = la somme exacte des deux deltas (cinq symboles au maximum). Mesurer séparément la capacité à retrouver le signe du mouvement net, l'inversion des deux deltas, le delta net exact et le delta de croissance exact. Mesurer le meilleur décodeur descriptif par classe au branchage (majorité par ancien et symbole, pondération uniforme des triplets), et le nombre de cas certifiés indépendamment du choix de décodeur. Aucune série ni prévision BTC.
