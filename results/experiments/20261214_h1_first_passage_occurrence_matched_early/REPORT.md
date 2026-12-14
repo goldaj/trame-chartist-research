@@ -1,0 +1,5 @@
+# H+1 : le gain du rang réel en 2021 ne se réplique pas en 2019
+
+Règle inchangée, nouveau couple TRAIN 2018/MONITOR 2019, 2 386 exemples TRAIN et 2 172/8 760 heures admissibles en 2019. Sur 2019, **57,056 % contre 57,282 % CUT** et 56,821 % pour le rang inversé. Le témoin heure UTC seule donne 57,353 %. Le réel corrige 117 erreurs mais en ajoute 138, intervalle 5–95 % en blocs **[−0,460 ; −0,011] point** face à CUT ; l'avantage réel moins inversé demeure [+0,061 ; +0,411] point. En 2021 le candidat donnait 54,069 % vs 53,813 % CUT. Conclusion : avantage structurel relatif à l'inversion reproduit, amélioration sur le vrai repère non transférée. Le Brier réel se dégrade également en 2019.
+
+Les 1 597 heures de signes concordants amènent 97 réparations / 114 nouvelles erreurs, contrairement à 2021 (98/74). Ne pas choisir ce masque comme routeur général sur la base de l'amélioration de 2021. Aucun ajustement d'après le score, aucun accès à la réserve. Exécuter comme l'essai 2021 avec les fichiers Bitstamp 2018/2019.
