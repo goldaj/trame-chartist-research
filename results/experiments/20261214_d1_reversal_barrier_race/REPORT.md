@@ -1,0 +1,5 @@
+# J+1 : la course oscillation/déplacement ne bat pas TWIN
+
+En 2021, TRAIN 2017–19, **53,371 %** contre **55,838 % TWIN** sur 364 jours (16 réparations, 25 dégradations ; Q05 −4,355 points). Le témoin signe net à la même frontière tombe à 52,296 %, et **l’émission seule est strictement constante sur TRAIN** : coefficient nul, TWIN inchangé. Tous les préfixes complets ferment (365 en 2020, 361 en 2021) ; 238 des 361 lettres 2021 signalent que le déplacement arrive le premier. Le signe net n’est non nul que sur 339 de ces mêmes fronts.
+
+2020 : 54,068 % contre 56,696 % TWIN ; TRAIN 2020 seul → 2021, 55,545 % contre 55,838 % (20 réparations, 21 dégradations ; Q05 −2,749). Brier 2021 train long 0,250006 contre 0,249992 TWIN. La différence d’ordre est observable, pas prédictive dans cet essai. Aucun candidat retenu. Rejeu `python check.py <Kraken_H1_pre_2022> <TWIN_pre_2022>`, empreintes fixées, réserve fermée.
