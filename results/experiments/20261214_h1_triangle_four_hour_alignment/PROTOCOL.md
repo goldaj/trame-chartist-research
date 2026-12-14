@@ -1,0 +1,3 @@
+# H+1 : 4 h ou 1 h à frontière commune
+
+Même cible et offset CUT que `20261214_h1_kraken_native_triangle_heads`, mêmes empreintes des trois paires. Restreindre aux décisions à heure UTC multiple de quatre et demander les quatre bougies horaires contiguës sur les trois séries immédiatement avant cette décision (dont la clôture de la dernière est à t). Vecteurs appariés (natif, synthétique, écart), chacun à 1 h open-close, 4 h open-close ou 4 h somme des corps. Pénalité .03 fixée, entraînement 2017–19 / 2020 puis moniteurs exploratoires familiers 2020/21 ; aucun score hors des heures couvertes, pas de réserve. Mesurer BA, corrections/erreurs et borne appariée mensuelle contre CUT.
