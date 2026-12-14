@@ -1,0 +1,5 @@
+# WORLD : la convention de rendement peut créer une pente sans inversion franche
+
+La [FAQ technique de la Fed](https://www.federalreserve.gov/releases/cp/cp_technical_qa.htm) précise que les taux CP sont des décotes annualisées sur base 360. Pour d en décimal et maturité n jours, le prix relatif vaut 1 − dn/360 ; on compare le rendement simple annualisé sur prix d/(1 − dn/360) et l'effectif annuel 365, (1 − dn/360)^(-365/n) − 1.
+
+Sur des paires non imputées 2017–21, **zéro opposition stricte** en 748 séances AA financier, 971 non financier et 1 233 adossé à des actifs. Chaque conversion modifie néanmoins respectivement 18, 55 et 17 états nuls. En effectif 365, la variation médiane absolue de la pente est de 0,31 à 0,46 point de base par classe et le maximum 3,52 points de base. Conclusion bornée : une règle utilisant un seuil de quelques points de base ou l'égalité exacte ne doit pas assimiler les conventions. Cela n'explique pas l'absence de taux ni ne tranche la comparaison avec un bon du Trésor dont la propre convention et l'horloge doivent être qualifiées. Aucune valeur brute, cible BTC ou réserve.
