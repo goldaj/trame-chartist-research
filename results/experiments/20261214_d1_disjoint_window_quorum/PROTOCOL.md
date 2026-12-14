@@ -1,0 +1,2 @@
+# J+1 : quorum de fenêtres et mouvement net à durée commune
+Transférer le quorum H+1 au J+1 : sur 24 bougies 1 h clôturées, trois voix disjointes 8/8/8, puis deux bras avec même union des 16 dernières heures, chevauchant 8/8/8 et disjoint 4/4/8. Seuil 1 bp sur chaque cumul, majorité à deux. Comparer à l’union nette des seize heures seule avec même offset TWIN et pénalité .03. Épingler TRAIN 2017–19, MONITOR 2020/21, mêmes origines toutes variantes. Rapporter proportion et erreurs si le vote contredit l’union, précision équilibrée et Brier, aucune réserve.
