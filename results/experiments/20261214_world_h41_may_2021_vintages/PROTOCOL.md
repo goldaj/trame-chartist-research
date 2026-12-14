@@ -1,0 +1,3 @@
+# WORLD : millésimes des quatre éditions Fed de mai 2021
+
+Étendre strictement le relevé avril sur quatre jeudis consécutifs de mai, même table 1 et même vérification entre éditions des moyennes, divergences de signes et décomposition du total reverse repo. Utiliser uniquement le rendu des archives officielles si les pages ne sont pas téléchargeables. Ne pas traiter les ratios de composantes comme flux ou publication à l'instant de référence. Heure Fed 16:30 EDT prévue ; relever explicitement si connue. Empreinte du CSV transcrit, pas celle des pages brutes si non récupérées. Aucun marché, fit ni réserve.
