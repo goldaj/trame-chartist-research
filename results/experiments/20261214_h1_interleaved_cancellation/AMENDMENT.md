@@ -1,0 +1,3 @@
+# Amendement avant lecture de résultat
+
+Le nouveau montage cloud ne contient ni le CSV Kraken épinglé ni le script parent (la première commande a échoué avant lecture/fit). Ne pas réouvrir la réserve ni télécharger de nouveau gros corpus. Utiliser Bitstamp BTC/USD M1 2017–21 déjà gelé, SHA-256 dans le code, n’agréger que les heures ayant exactement 60 minutes UTC distinctes de minute 0 à 59. Ouverture = première minute, clôture = dernière ; pas d’imputation nouvelle. Même garde d’une heure et même plan de mesure. Le résultat portera sur Bitstamp, pas sur Kraken ni un transfert inter-place. La variante rotation est seulement un témoin calculé au terme de toute la fenêtre, pas un candidat émis en ligne.
