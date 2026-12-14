@@ -1,0 +1,5 @@
+# Le rayon de stabilité structurel ne se transfère pas à J+1
+
+Sur **1 779 jours appariés**, le modèle avec rayon fait **49,602 %** contre **49,953 %** pour le même histogramme et premier franchissement sans rayon, **49,585 %** pour le rayon moyen appris par triplet, et **54,214 % TWIN**. Il répare 400 erreurs et en ajoute 462 face au repère. Sur le panel global, rétablir TWIN aux 47 jours sans fenêtre admissible donne **49,998 %**, loin des **54,521 %** de TWIN seul.
+
+La différence structurelle est bien présente : **1 454 sur 5 337** blocs testés (27,24 %) appartiennent à des groupes où TRAIN avait plusieurs rayons possibles. Les 33 triplets observés en TRAIN couvrent le lot de test ; aucun repli global pour le témoin. 863 origines d'apprentissage et 1 826 labels reconstruits à l'identique, trois fixtures UTC passées, aucune période réservée. Cette mesure de fragilité du token n’établit pas une prédiction de direction. Rejeu `OPENBLAS_NUM_THREADS=1 python replay.py CORPUS_M1 EXPORT_TWIN`, empreintes dans [metrics.json](metrics.json).
