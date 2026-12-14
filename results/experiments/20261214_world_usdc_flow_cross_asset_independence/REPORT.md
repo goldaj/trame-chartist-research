@@ -1,0 +1,5 @@
+# WORLD · Le volume USDC ressemble aux autres marchés, son sens beaucoup moins
+
+**8 743** heures communes en 2021 ; **807** heures sur **127 dates** où toute la bougie USDCUSDT reste dans ±1 bp. Après rangs par mois puis retrait du profil moyen horaire, dans ces périodes calmes, les corrélations des **volumes** USDC avec BTC, ETH et PAXG valent **+0,485 / +0,433 / +0,306**. Les corrélations du **sens/force acheteur-vendeur** valent **−0,021 / −0,072 / −0,028**. Les sens décalés de 24 h sont également faiblement corrélés (entre −0,033 et +0,009 dans ce sous-ensemble).
+
+Un contrôle raisonnable associe donc au flux soit les volumes contemporains communs, soit un autre témoin d’intensité, plutôt que de présumer que le flux résident est un simple volume de marché. Mais le résidu descriptif est calculé avec toutes les dates 2021 : ce calcul n’est pas à réutiliser tel quel pour prévoir. Une corrélation faible ne démontre ni causalité, ni indépendance, ni avantage BTC ; le [premier essai horaire](../20261214_h1_quiet_usdc_flow/REPORT.md) ne dépasse pas CUT. `python run.py ZIP_USDC ZIP_BTC ZIP_ETH ZIP_PAXG ZIP_ETH_JUIL2021`. Aucune réserve.
