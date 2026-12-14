@@ -2,11 +2,13 @@
 
 [Protocole](PROTOCOL.md) · [Inventaire reproductible](inventory.py) · [Instantané audité](https://github.com/goldaj/trame-chartist-research/tree/9a36794b858a3a8cb605e88c2f3aa98447f4b132).
 
-## Point de lecture du 13 décembre, 21 h 05 UTC
+## Point de lecture du 14 décembre, 01 h 35 UTC
 
-**3 560 rapports sur 4 163** du corpus gelé sont maintenant lus en entier et fichés, en complément de l'inventaire automatisé et de la synthèse initiale ci-dessous. Dernier lot : [3551–3560](reading/0313.md) ; dernière synthèse transversale : [3301–3450](reading/SYNTHESIS_3301_3450.md). Le prochain rapport non fiché est le rang 3561. Ce compteur n'est ni un nombre de grammaires ni un nombre d'ajustements.
+**3 590 rapports sur 4 163** du corpus gelé sont maintenant lus en entier et fichés, en complément de l'inventaire automatisé et de la synthèse initiale ci-dessous. Dernier lot : [3561–3570](reading/0314.md), [3571–3580](reading/0315.md), puis [3581–3590](reading/0316.md) ; dernière synthèse transversale : [3301–3450](reading/SYNTHESIS_3301_3450.md). Le prochain rapport non fiché est le rang 3591. Ce compteur n'est ni un nombre de grammaires ni un nombre d'ajustements.
 
-Ce qui distingue les deux problèmes actuels :
+**Contrôle de preuve à retenir :** [quatre journées](reading/0314.md) ne peuvent atteindre une résolution unilatérale de 5 % sous le test de signe idéal par journée, même avec toutes les journées favorables. Pour un score nominal de 62 %, le scénario Wilson idéal demande environ 1 624 cas effectifs à performance fixée, ou 3 687 pour viser 80 % de puissance. Ce ne sont ni des tailles garanties ni une autorisation d’ouvrir la réserve. Le prochain signal doit d’abord corriger des erreurs sur plus de dates indépendantes ; multiplier les fenêtres des mêmes journées ne les remplace pas.
+
+Ce qui distingue les problèmes actuels :
 
 - **Ajouter des erreurs réellement réparables.** Les [trois voix primaires ETHBTC/PAXG à J+1](../../results/experiments/20261213_d1_binance_frozen_vote_oracle/REPORT.md) ne couvrent que onze bonnes corrections distinctes sur 351 jours, même avec un oracle. Les [treize voix à H+1](../../results/experiments/20261213_valid_oracle_harm_budget/REPORT.md) exigeraient de récupérer 93,3 % de leurs réparations disponibles sans aucun dommage ; leur borne descriptive se situe sous 60 % dans le [contrôle temporel](../../results/experiments/20261213_valid_h1_binance_oracle_calendar/REPORT.md). Deux sous-ensembles différents, aucune comparaison directe de niveaux entre eux et aucune preuve de pouvoir de choix.
 - **Rendre la représentation utile au décodeur.** Les modèles plus larges ou plus longs sur mêmes tokens (fiches [3221–3230](reading/0280.md)) ne donnent pas de gain confirmé. La vraie mémoire persistante M1 change rarement l'état terminal [à H+1](../../results/experiments/20261213_h1_persistent_grammar_m1/REPORT.md) ; l'inventaire quotidien différencie 309 jours [à J+1](../../results/experiments/20261213_d1_persistent_grammar_m1/REPORT.md), sans battre TWIN. La [preuve d'ancre de reprise](../../results/experiments/20261213_gram_persistent_sync_word/REPORT.md) sert à ne pas confondre l'effet d'un reset avec du signal de marché.
