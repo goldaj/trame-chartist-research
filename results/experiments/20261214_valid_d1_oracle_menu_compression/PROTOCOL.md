@@ -1,0 +1,3 @@
+# Compression du menu rétrospectif J+1
+
+Rejouer les sept experts figés sur 354 dates, TWIN maintenu dans chaque menu. Énumérer tous les 127 sous-ensembles non vides. Par taille : meilleur et médiane des plafonds utilisant les réponses, nombre de menus au-delà de 95 % et nombre d’erreurs exclusivement couvertes par chaque expert dans le menu complet. Juger aussi le transfert d’une compression choisie sur le premier semestre de 2021 uniquement puis évaluée sur le second (et inversement comme diagnostic, pas preuve causale). Comparateur tous sous-ensembles de même taille ; aucune utilisation des réponses comme routeur disponible, aucun refit, réserve fermée.
