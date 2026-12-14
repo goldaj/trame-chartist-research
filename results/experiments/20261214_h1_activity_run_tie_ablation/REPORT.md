@@ -1,0 +1,5 @@
+# H+1 : corriger les rangs égaux ne sauve pas le mot des heures actives
+
+L'ordre des ex æquo rend la valeur du mot ambiguë dans **41/8 748 fenêtres** couvertes en 2020 et **10/8 720** en 2021. Les directions obtenues avec départage par premiers et derniers rangs diffèrent une fois en 2020 et jamais en 2021.
+
+Avec un mot mis à zéro quand il est ambigu, TRAIN 2017–19, le score passe à **56,885 % contre 56,819 % CUT** en 2020 (28 réparations, 22 dégâts et borne basse appariée de +0,005 pt), mais tombe à **53,458 % contre 53,813 %** en 2021 (21 réparations, 52 dégâts). Le même traitement avec TRAIN 2020 ne bat pas CUT en 2021. La première année ne valide donc pas un gain, et le départage n'explique pas l'échec du transfert. Le témoin premier/dernier garde exactement les données d'entrée et ne rend pas les ex æquo plus informatifs. Rejouer `python check.py <archive Kraken XBT/USD H1 pré-2022> <sorties gelées CUT>`. Réserve fermée.
