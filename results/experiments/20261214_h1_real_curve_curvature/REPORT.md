@@ -1,0 +1,7 @@
+# H1 · La courbure réelle ne bat pas le repère
+
+Sur **4 416 heures** au second semestre 2021, CUT reste à **54,950 %**. Interpolation 5–10–30 ans : **54,610 %** (106 erreurs réparées, 121 ajoutées). Variation du 10 ans seule **54,472 %** ; pente seule conserve exactement CUT. L’avantage descriptif de la courbure sur le 10 ans n’est pas un avantage sur la référence.
+
+Avec le filtre d’incertitude simulée (32 dates TRAIN, 30 MONITOR), la courbure atteint **54,722 %**, contre **54,858 %** au témoin 10 ans sur la même porte. Le delta de la courbure filtrée par rapport à CUT garde zéro dans l’intervalle par blocs. Les dates admissibles peuvent porter un signe nul dans l’un des bras : mêmes dates d’entrée ne veut pas dire même nombre de décisions modifiées.
+
+[Courbes réelles au pair du Treasury](https://home.treasury.gov/resource-center/data-chart-center/interest-rates) 2021 empreintées ; décembre écarté pour garder le protocole de méthode. La construction n’est pas un taux à terme. L’admissibilité le lendemain à 06 h UTC et les perturbations sont simulées, ni heure de première réception ni millésime d’époque attestés. Aucune réserve ni comparaison de rentabilité. `OPENBLAS_NUM_THREADS=1 python run.py REAL_2021.xml CUT.npz` · [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
