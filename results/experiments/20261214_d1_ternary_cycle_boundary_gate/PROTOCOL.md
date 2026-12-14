@@ -1,0 +1,5 @@
+# Protocole J1 · Cycle ternaire sur huit pas de 3 heures
+
+Même grammaire qu'à H1 et mêmes témoins sur masque fixe (dernier symbole observé et majorité directionnelle de l'histogramme). Les huit log-rendements de 3 h prennent les trois états par seuil fixe ±13 pb (transposition arrondie de 1 pb × racine de 180, sans calibration de volatilité). Fenêtre de 24 h entièrement close à l'origine UTC TWIN ; neuf clôtures Bitstamp BTC/USD exactes, minutes datées d'ouverture +60 s. Une absence conserve TWIN. Aucun ajustement du seuil de symbolisation sur cette expérience. Le signe du premier tour est celui du dernier retour par construction, et ses signatures ne sont disponibles qu'une fois le retour observé.
+
+TRAIN 2017–20, MONITOR 2021, tous les jours admissibles du repère, là aussi coefficient [0, ±.01, ±.02] et ancrage symétrique inchangés. Sources SHA identiques au dernier pilote J1 des pas 3h dans le script. Précontrôle UTC local avant ajustement (3 fixtures), trois préfixes recalculés sans le futur ; blocs circulaires 7 j à 5/95%, 1000 tirages, graine 911. Résultats agrégés, sans data de réserve ni hypothèse de rentabilité.
