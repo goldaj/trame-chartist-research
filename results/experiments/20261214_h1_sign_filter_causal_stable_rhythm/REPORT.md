@@ -1,0 +1,5 @@
+# H+1 · Déclencher le lissage sur le rythme précédent ne corrige pas CUT
+
+Sur **8 759 heures 2021**, le régime causal figure sur **1 555 heures réparties sur 360 jours**. Le lissage conditionnel modifie seulement **4,39 %** des signes (vs **24,92 %** si systématique). Score : CUT **53,813 %**, événements bruts **53,849 %**, lissage systématique **53,523 %**, conditionnel **53,621 %**, placebo régime veille **53,823 %**, régime seul **53,739 %**. Le signal frais du déclencheur ne dépasse ni le contrôle retardé ni les événements bruts : **72 réparations / 89 nuisances** contre CUT, borne −0,437 point.
+
+Le vocabulaire des événements conditionnels couvre **97,08 %** des heures avec un code connu, contre 98,36 % sans lissage et 94,23 % avec lissage systématique. Le faible gain des événements bruts est aussi compatible avec zéro (borne −0,148 point). L’étape de reconnaissance du rythme n’identifie donc pas un contexte où le filtre donne un bénéfice testable sur ce lot. `python run.py CUT_NPZ DOSSIER_BITSTAMP`, aucune réserve ni promotion.
