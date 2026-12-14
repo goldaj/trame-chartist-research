@@ -1,0 +1,3 @@
+# H+1 : premier signe fin contre compression H2, même masque
+
+Reprendre cohorte BTC/ETH/PAXG 2021 et aire fixe ±400 pb², six rendements tous clos au plus tard une heure avant la décision. Même horizon Bitstamp H+1 et CUT gelé, aucun apprentissage. Comparer les signes lorsque le vrai premier passage H1 et l’approximation H2 issue des seuls rendements H2 s’opposent ; même masque pour le témoin ratio terminal BTC/ETH. Examiner séparément le sous-masque où le signe fin coïncide avec celui de l’aire exacte aux frontières H2 afin de discriminer l’ordre temporel et l’aire perdue. Repli hors masque, IC par blocs de semaines. Seuil repris sans adaptation, pas de test indépendant ni réserve.
