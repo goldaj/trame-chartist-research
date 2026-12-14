@@ -1,0 +1,3 @@
+# Deux triplets de niveaux : rang dominant contre moyenne
+
+Après au moins six niveaux du chemin cumulé, prendre les deux triplets consécutifs disjoints se terminant à l’origine courante. Sur les neuf comparaisons entre ancien et récent, signe + quand le récent gagne, − quand il perd, zéro en cas d’égalité. Fermer au premier |solde| ≥3 et émettre le signe de ce solde. Témoin à la même frontière : signe de la différence des sommes de niveaux ; compter oppositions strictes et égalités séparément. Énumérer 3⁹ pas ; vérifier invariance affine croissante et de suffixe, et chercher une opposition à marges de pas et front fixés. Pas de BTC ni d’ajustement.
