@@ -1,0 +1,7 @@
+# GRAM · La boucle à quatre pas est un contraste de phase à deux axes
+
+Pour quatre pas vectoriels centrés `z₀…z₃`, `Σ zᵢ = 0`. La somme des six déterminants vaut exactement `det(z₀+z₁, z₁+z₂)` : la contribution de `z₃` est `det(−z₃,z₃)=0`, et les trois autres se factorisent. Les deux sommes sont deux contrastes de phase sur le même cycle de quatre. Ajouter le rythme alterné **+ − + −** à l’un des flux ne change aucun de ces deux contrastes, donc pas l’aire brute ni son signe.
+
+Sur **390 625** paires de mots synthétiques, zéro divergence de la formule, de la rotation commune ou de l’inversion de signe sous réversion commune. Une rotation du *seul* volume, comme dans le témoin de marché, n’est pas cette symétrie. Parmi les 327 280 aires non nulles, **246 928** changent de valeur normalisée quand l’alternance modifie le dénominateur L1, malgré un numérateur identique. Ce que voit le signe et ce que voit le décodeur continu ne sont pas la même chose.
+
+La boucle et le déterminant simplifié ne sont pas deux grammaires. Les tests [H+1](../20261214_h1_price_volume_closed_loop/REPORT.md) et [J+1](../20261214_d1_price_volume_closed_loop/REPORT.md) restent inchangés. Aucun score issu de cette preuve. `node run.js` · [Protocole](PROTOCOL.md) · [Métriques et exemple](metrics.json).
