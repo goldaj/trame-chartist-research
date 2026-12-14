@@ -1,0 +1,3 @@
+# Frontière par avantage de code causale
+
+Deux codes prédictifs de symboles binaires du même préfixe : histogramme avec pseudo-comptes de Laplace +1, et code conditionné au signe précédent avec les mêmes pseudo-comptes (premier symbole commun à 1/2). Déclencher à la première cote rationnelle Markov/histogramme ≥2, émettre le signe de l’association des deux lignes du code (répétition ou alternance). Témoin simple : code conditionné seulement à identité/répétition (deux compteurs, même prior), testé à la même frontière et à son déclenchement natif par ≥2. Énumérer 2¹¹ chemins, comparer même histogramme et même nombre de transitions, vérifier invariance de la première émission à l’ajout de suffixes. Aucun seuil ajusté, aucun marché ni décodeur de direction.
