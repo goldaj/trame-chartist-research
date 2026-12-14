@@ -1,0 +1,3 @@
+# J+1 : transférer le code ternaire à 24 heures
+
+Utiliser le [code ternaire H+1](../20261214_h1_ternary_code_choice/PROTOCOL.md) avec 24 bougies Kraken H1 closes. Fixer le quartile de faible amplitude uniquement sur les bougies du TRAIN, prolonger le code jusqu’au front causal Markov/histogramme ≥2, conserver les ensembles préférés plutôt que départager les égalités, comparer les trois codes et l’émission seule à TWIN. Même fenêtre de TRAIN, mêmes seuils, métriques annuelles et 4 096 mois rééchantillonnés. Informations de la bougie à t disponibles uniquement une fois close, aucune lecture de réserve, aucun réglage après test.
