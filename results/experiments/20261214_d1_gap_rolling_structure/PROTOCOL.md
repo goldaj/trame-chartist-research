@@ -1,0 +1,3 @@
+# D1 · Stabiliser la fréquence par rangs des blocs
+
+Transférer [le contrôle H1](../20261214_h1_gap_rolling_structure/PROTOCOL.md) aux [six blocs J+1](../20261214_d1_gap_completion/PROTOCOL.md) de 3 h, t−24h à t−6h. Quantifier les lettres avec tertiles TRAIN fixes ou tertiles des 8/56 blocs précédents strictement (24h/168h), au moins des amplitudes non nulles ; même support complet pour tous. Stratification de choc par ratio médian des 4 derniers blocs vs 56 avant première lettre, mêmes seuils que H1. Comparer les taux 2020/21 et le Jaccard de fronts au repère fixe, symbole au front si égal. Lire seulement horodatages du benchmark TWIN et sources Bitstamp bornées avant 2022, aucun label ni fit ni prédiction. Pas de règle de décision ni réglage après lecture.
