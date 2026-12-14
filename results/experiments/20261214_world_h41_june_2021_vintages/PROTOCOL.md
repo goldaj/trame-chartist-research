@@ -1,0 +1,3 @@
+# WORLD : millésimes H.4.1 de juin et horloge de l'annonce de taux
+
+Relever quatre éditions Fed consécutives du 3 au 24 juin, table 1 et mêmes quatre séries puis composition des reverse repos. Comparer les chiffres de clôture avec le communiqué monétaire du 16 juin uniquement pour identifier deux horloges. Conserver séparément : date de référence, date de publication du bilan, heure d'annonce de la décision, date d'entrée en vigueur. Ne pas attribuer une variation d'encours au seul taux ; pas de données de marché, fit ni réserve. CSV transcrit depuis l'original publié, vérification des identités numériques et de la continuité avec mai.
