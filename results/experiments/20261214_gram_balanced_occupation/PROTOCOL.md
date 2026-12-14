@@ -1,0 +1,3 @@
+# Protocole avant énumération
+
+Exhaustif sur 5^7 chemins (pas −2, −1, 0, 1, 2). Clore au premier retour au niveau zéro après autant de temps strictement au-dessus que strictement au-dessous de zéro, avec au moins une observation de chaque côté (ignorer les instants exactement à zéro). Comparateurs de frontière : premier retour après visite des deux côtés sans équilibrer le temps, et premier retour après simple sortie. Contenu à même frontière stricte : signe de l’aire signée du chemin, contrôle par différence des maxima absolus de chaque côté et signe du dernier mouvement. Mesurer changements, silences, inversions et collisions par durée + histogramme des pas + signe terminal. Préfixes robustes au futur et symétrie par miroir à tester. Pas de BTC, CPU unique ≤60 s.
