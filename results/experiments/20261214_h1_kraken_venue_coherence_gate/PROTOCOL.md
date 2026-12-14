@@ -1,0 +1,3 @@
+# Protocole gelé — garde de cohérence entre places H+1
+
+Deux règles sans ajuster le candidat : le correcteur synchronisme KRA trainé en 2019 conserve son avis seulement si les signes BTC Kraken et Bitstamp concordent sur la dernière heure connue, puis sur cette même dernière heure et au moins 22 des 24 dernières. Sinon conserver CUT. Le cutoff est celui du pilote de provenance, une heure de garde, mêmes origines 2020/21. Quantifier couverture, corrections, dégâts, précision équilibrée et borne appariée mensuelle. Témoin à nombre identique de changements conservés par mois et direction CUT, sans utiliser les labels pour choisir les dates, 512 permutations. Pas de nouveau fit ni lecture 2022–26.
