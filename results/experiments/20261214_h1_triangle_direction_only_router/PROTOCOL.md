@@ -1,0 +1,3 @@
+# H+1 : ne juger les experts que lorsqu’ils proposent de changer CUT
+
+Rejouer les trois experts du routeur Brier (TRAIN 2017–19, mêmes origines 2020/21, aucun ajustement sur celles-ci). Pour chaque expert calculer la fréquence de succès parmi ses seuls désaccords avec CUT sur les 336 h / 672 h passées et résolues strictement avant l’origine. À chaque heure, ne considérer que les experts qui proposent effectivement un changement et ont au moins huit désaccords résolus en fenêtre. Choisir celui à taux de correction maximal, au-dessus de 50 % ; égalité donner CUT. Mesurer BA, Brier, corrections et dommages, changements de règle. Comparer à CUT et aux experts gelés. Pas d’ouverture de la réserve.
