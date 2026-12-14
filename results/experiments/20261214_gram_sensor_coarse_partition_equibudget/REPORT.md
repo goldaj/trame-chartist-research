@@ -1,0 +1,5 @@
+# GRAM : le découpage du symbole pèse plus que l'heure de lecture
+
+À budget strictement identique, la partition graduée reconnaît exactement **21,64 %** des 47 546 traversées synthétiques. Réunir les extrêmes dans le même symbole ou grouper par provenance tombe à **10,10 %** dans les deux cas, malgré le même nombre de catégories, les mêmes tailles 2/3/2 et la même distribution des pas. À l'intérieur de chaque partition, l'optimum adaptatif ne dépasse pas le fixe 1–2 sur les traversées ; il baisse l'entropie globale, sans certifier de non-traversée dans les deux nouvelles partitions. Le gain préexistant dépend de ce que le symbole conserve du signe, non d’une fréquence de mesure ou d’un changement de classe.
+
+Cela permet un choix pour la prochaine fixture : garder une variante statique avec information directionnelle comme témoin, puis chercher une partition à information égale mais dépendante du contexte causal. Pas de généralisation BTC ni d'objectif 60 % progressé par cette simulation. Reproduction `node run.js`.
