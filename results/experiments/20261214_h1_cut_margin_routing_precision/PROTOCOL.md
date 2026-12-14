@@ -1,0 +1,3 @@
+# H+1 : petite marge, erreurs accessibles et précision exigée
+
+CUT figé 43 800 origines historiques, pas de fit. Marges ≤1, ≤2, ≤5 points de probabilité absolue au seuil. Mesurer poids d’erreurs capté et comparateur 100 masques de mêmes tailles par mois UTC, heure de la journée et signe prédit. Pour un routeur qui inverse 5 %, 10 % ou 20 % du poids total du benchmark, établir la précision minimale de correction pour un gain de 60 % moins CUT. Vérifier si le budget de bascules satisfait les contraintes de chacune des bandes, sans faire d’allégations de prévision. Quantiles empiriques conditionnels, non test confirmatoire. Aucune réserve ni réglage.
