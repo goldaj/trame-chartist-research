@@ -1,0 +1,7 @@
+# Réentrée sur intervalles : émission certaine ne veut pas dire token certain
+
+La propagation d’états retrouve toutes les sorties de l’énumération exhaustive sur 16 807 mots de cinq observations du protocole. Une émission reste possible dans 12 623 cas, certaine dans 1 830, mais **son heure et son signe sont tous deux certains dans seulement 1 080**. Donc, même en excluant l’absence d’émission, 750 cas ne déterminent pas un token unique.
+
+Toutes les combinaisons d’extrémités retrouvent les mêmes sorties, sans contre-exemple sur ce lot. Contrôle secondaire de 50 625 mots de longueur quatre avec tous les intervalles intégraux possibles : même concordance, 612 émissions certaines dont 492 signatures uniques. Cela ne démontre ni l’équivalence pour des chemins plus longs ni qu’il suffit de comparer les seuls chemins « toujours min » et « toujours max ». La propagation garde toutes les branches compatibles sans que le nombre de combinaisons brutes se multiplie à chaque minute. Elle suppose une incertitude indépendante par observation, pas une reconstruction du chemin à partir d’OHLC. Résultat synthétique uniquement.
+
+[Protocole](PROTOCOL.md) · [Code](gram_interval_reentry_states.py) · [Mesures](metrics.json).
