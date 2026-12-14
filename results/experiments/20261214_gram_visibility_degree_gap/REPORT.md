@@ -1,0 +1,7 @@
+# Le témoin horizontal à trois liens est impossible sur pas unitaires
+
+Sur **2 187** chemins ternaires, la frontière oblique ferme **1 650** fois ; à cet instant, 819 sommets ont un lien horizontal et 831 en ont deux. Aucun n’en a trois. **46 des 145 classes** à instant, histogramme et degré oblique identiques ont les deux lettres horizontales. 4 950 extensions conservent le front et la lettre ; la transformation affine positive ne change aucun résultat.
+
+**Pourquoi le témoin natif ne ferme jamais.** Pour qu’un lien horizontal strict non adjacent existe, le point précédant le sommet courant doit être sous les deux extrémités. Avec des pas dans {−1,0,+1}, le dernier pas doit donc valoir +1, et tout prédécesseur non adjacent visible doit atteindre au moins la hauteur du sommet courant. Le plus récent de ces prédécesseurs éclipse tous les plus anciens. Il reste au plus ce lien et le lien adjacent. La preuve vaut pour l’alphabet du test, pas pour des prix continus à amplitudes variables.
+
+Ne pas comparer les deux fronts au seuil 3 comme si leurs budgets d’émission étaient équivalents. Le prochain essai doit préserver le front oblique et tester uniquement la lettre, ou introduire des pas d’amplitudes variables et geler une nouvelle comparaison. Rejeu `python check.py`. Aucun marché ni score.
