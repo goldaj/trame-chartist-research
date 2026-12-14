@@ -1,0 +1,3 @@
+# WORLD · Compléter les quatre jours contigus aux signes ETH déjà qualifiés
+
+Page 24–27 septembre 2019 manquante, attendue adjacente aux 72 heures du 28–30 déjà qualifiées. Au plus deux requêtes REST de 48 heures (24–25 et 26–27), 8 s chacune sans retry, paramètres UTC et ETHUSDT 1h. Lire seulement JSON complet, vérifier empreinte, nombre, continuité et prix OHLC ; si une seule page réussit, distinguer réelle jonction à une date existante ou mini-segment séparé. Aucun comblement et aucune assimilation à l’archive complète de septembre ; aucune réserve ou score. Les fichiers de prix par heure restent dans le cache local, seules empreintes et agrégats publiés.
