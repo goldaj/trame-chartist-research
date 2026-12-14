@@ -1,0 +1,3 @@
+# VALID : plafond du menu H+1 selon la marge CUT
+
+Rejouer les trois variantes horaires gelées, à dates et décisions inchangées. Couper la distance absolue entre probabilité CUT et seuil natif en cinq classes définies sur 2017–19, sans réestimation sur 2020/21. Pour chaque classe, compter heures activées, erreurs, réparations accessibles. Appariement témoin plus strict : mois × sens CUT × disponibilité Kraken × classe de marge ; 4096 permutations conjointes seed 16. Mesurer aussi la position du plafond pour chaque classe et préciser qu'un seuil de confiance n'est pas une politique de routage. Pas de nouveau fit ni réserve.
