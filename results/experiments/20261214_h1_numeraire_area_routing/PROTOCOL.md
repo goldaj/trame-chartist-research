@@ -1,0 +1,3 @@
+# H+1 : différence de numéraire, même couverture et heure de décision
+
+Reprendre les 6 rendements des trois actifs de VALID, tous clos au moins 1 h avant l’origine ; seuils 400 et 1600 pb² inchangés. Restreindre l’expérience aux signes opposés USDT/PAXG, puis comparer trois décisions appliquées sur ce même masque (hors masque CUT) : sens USDT, sens PAXG, sens du dernier rendement BTC−ETH binaire avec repli CUT si nul. Autre témoin : masquer si le signe en PAXG n’est pas stable à un retard PAXG d’une heure supplémentaire, puis même appariement. Cible CUT historique, aucun fit et aucune sélection d’un seuil. BA et delta apparié par semaines, poids des réparations, dates d’origine exactes et repli inclus au dénominateur. Pas de preuve de latence effective, réserve fermée.
