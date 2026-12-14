@@ -1,0 +1,3 @@
+# Le routeur journalier ne surpasse pas les bascules appariées
+
+Les 118 bascules du classement causal déjà publié donnent **54,013 %**, contre 56,255 % TWIN (354 jours). En conservant leur nombre par mois, par sens TWIN et par nombre de familles en désaccord, les placebos font **51,188 / 54,579 / 57,404 %** (P5/médiane/P95). **63,1 %** atteignent ou dépassent le routeur. 40 des 53 strates actives et 94 des 118 bascules admettent un échange. Le contrôle n'est donc pas dégénéré mais sa puissance reste limitée. À ce budget de bascule, ni le ciblage ni le gain vs TWIN ne sont établis ; le plafond 96,897 % reste rétrospectif. Rejouer avec [les mêmes arguments que le routeur](../20261214_valid_d1_oracle_online_rank/REPORT.md), graine 17 ; réserve fermée.
