@@ -1,0 +1,7 @@
+# Détecter les erreurs que les experts partagent : peu de gain de classement
+
+**H+1 :** sur 5 802 origines unanimes avec historique horaire complet, **40,64 %** sont des erreurs. Le petit modèle avec seul signe de CUT, marge et compte des experts activés ajoute une concentration modeste : **44,05 %** d’erreurs dans les 1 680 cas au-dessus du seuil appris, AUC **0,535**. Ajouter le chemin des hausses et les erreurs déjà connues ramène à **42,49 %**, AUC **0,526** et Brier un peu plus mauvais. Les seuils sont déterminés par le quart supérieur TRAIN ; les effectifs test ne coïncident pas, donc l’AUC sur les mêmes origines est la comparaison de classement principale. Les deux dates unanimes sans historique ne sont pas imputées.
+
+**J+1 :** les 65 origines unanimes contiennent 25 erreurs, mais le TRAIN n'a que 44 cas. Le seuil du témoin n'ouvre aucun cas, et celui des deux modèles enrichis n'en ouvre qu'un chacun. Aucune conclusion au-delà de cette rareté. Aucune inversion de repère décidée ni nouveau score directionnel : ce test cherchait une façon d'identifier les cas où un signal réellement nouveau serait le plus utile.
+
+Menu entier reconstruit comme dans [le contrôle précédent](../20261214_valid_full_peg_overlap/REPORT.md), erreurs communes 2 359/25 reproduites. Les dernières 24 cibles horaires sont closes au moins une heure avant la décision. Trois fixtures UTC passées, apprentissage 2017–18 purgé, monitor 2019–21 exploratoire. Rejeu `python replay.py RACINE REGISTRE.json CARTE_NATIFS.json`. Les deux références et la réserve restent intactes.
