@@ -9,4 +9,6 @@
 | dynamic | 53.428 % | 160 / 195 | 0.24844 | -0.78 | 8/10 |
 | fixed24 | 53.402 % | 103 / 138 | 0.24826 | -0.74 | 10/10 |
 
+**Aucune coupe dynamique ne tombe sur une origine admissible.** Les 53,428 % décrivent uniquement l'état du fragment ouvert, pas la qualité de coupes réalisées. La dérive cumulative peut rendre cette grammaire inopérante, même si sa fixture coupe souvent. Pour la suite, tester un témoin recentré sur TRAIN avant tout nouveau score.
+
 La neutralité ajoutait un coût nul, pas une certitude de prix stable ; les archives ont été vérifiées et aucune valeur n’est interpolée. Les champs constants du TRAIN ont été retirés avant toute division par leur écart-type ; aucun filtrage par résultat MONITOR. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Métriques et empreintes](metrics.json). Réserve fermée.
