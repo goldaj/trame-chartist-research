@@ -1,0 +1,9 @@
+# NFCI 2020 : l’horloge du vendredi anticipe de 5 à 6 dates civiles
+
+**52 dates archivées, dont 6 jeudis** : 23 janvier, 20 février, 28 mai, 10 septembre, 15 octobre, 12 novembre. Aucune entrée dans la semaine nominale du 1er janvier ; ne pas créer un millésime synthétique. Source : [liste ALFRED du paquet NFCI](https://alfred.stlouisfed.org/release/downloaddates?ff=txt&rid=221), lignes 482 à 533 du document consulté. Cette liste recense les changements du paquet, pas nécessairement ceux de chaque série ni à l’heure exacte.
+
+Le [guide de la Fed de Chicago](https://www.chicagofed.org/-/media/publications/nfci/nfci-faqs-pdf.pdf#page=3) indique 8 h 30 New York et vendredi précédent. Dans ce modèle de calendrier, 34 éditions tombent à 12 h 30 UTC, 18 à 13 h 30 ; pour 46 dates, le vendredi théorique est cinq jours civils avant la mise à jour et pour six, six jours avant. Ces heures ne sont **pas des réceptions mesurées** ; le vendredi théorique n’est pas encore vérifié contre des valeurs de vintage. Sans preuve d’heure : rendre éligible au premier minuit UTC après la fin de la date civile à New York (typiquement le surlendemain 00 h UTC pour une grille J+1).
+
+La [note Fed publiée en 2020](https://www.chicagofed.org/publications/blogs/chicago-fed-insights/2020/nfci-revisions) confirme que les révisions ont été atypiques pendant l’épisode étudié et que VIX est un des composants : ne pas traiter le signal NFCI comme indépendant d'un bloc VIX ni joindre une série révisée au vendredi. Prochain pas : vérifier les deux dernières observations dans des vintages adjacents, distinguer dernière première lecture, révision de la précédente et changement de méthode. Export graphique du vintage d’essai expiré sur le cloud, appel API sans clé HTTP 400. **Aucune valeur NFCI prévisionnelle admise, aucun backtest.**
+
+Rejeu : `python calendar.py dates.csv`. SHA-256 du CSV de dates transcrites : `5eb75acebb21dc0aaccd97cad4da3096f1e90100d43e75d34c6fcc2f6536d2ad`.
