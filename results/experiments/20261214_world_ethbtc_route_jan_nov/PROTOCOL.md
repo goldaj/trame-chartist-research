@@ -1,0 +1,3 @@
+# WORLD · Répliquer la divergence ETHBTC hors décembre
+
+Rejouer les trois archives Binance ETHBTC/ETHUSDT/BTCUSDT sur janvier à novembre 2021 uniquement, avec juillet ETHUSDT récupéré et vérifié. Réutiliser exactement les bandes fixées en décembre (0–5, 5–20, 20+ bp, zéros séparés) et l’intersection nominale des heures. Vérifier la stabilité mensuelle, les signes strictement opposés d’ouverture à clôture et de clôture à clôture, et le rapprochement de la différence ouverte vs fermée. Rapporter combien d’heures au-dessus de 5 bp restent opposées, sans modifier ce seuil après observation. Pas de labels, réserves, prix individuels, opportunité d’arbitrage ni assimilation à un carnet d’ordres.
