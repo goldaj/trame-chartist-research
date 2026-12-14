@@ -1,0 +1,5 @@
+# J+1 : le découpage guidé par le mot précédent ne relève pas TWIN
+
+En 2021, TRAIN 2017–19, **55,265 %** contre **55,838 % TWIN** sur 364 jours (4 réparations, 6 dégradations ; Q05 −2,181 points). Alternance fixe 54,996 %, branchement inverse 53,896 %, horloge 53,628 %. Le contexte et l’alternance ne divergent que sur **9 décisions**, malgré 2 003 contre 1 924 segments clos sur les 361 fenêtres complètes ; 528 contre 513 expirations. Le Brier du bras contextuel baisse légèrement (0,249788 contre 0,249992), et l’horloge baisse davantage sans gain directionnel.
+
+En 2020, contexte et alternance à 56,429 %, sous 56,696 % TWIN ; l’inversion seule atteint 57,167 % (Q05 −0,230), sans transfert. TRAIN court 2020 → 2021, contexte 50,806 %. Les calendriers de fermeture et d’expiration diffèrent, donc ce pilote ne sépare pas durée et lettre ; aucun candidat retenu. Rejeu `python check.py <Kraken_H1_pre_2022> <TWIN_pre_2022>`, SHA dans le code, réserve fermée.
