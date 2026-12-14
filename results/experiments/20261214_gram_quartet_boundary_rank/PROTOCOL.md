@@ -1,0 +1,3 @@
+# GRAM — dimension des six contrastes d'ordre quatre
+
+Suite du contrôle d'irréversibilité binaire, sans relancer les scores. Sur les 4 096 mots et leurs préfixes de longueur 4..12, vérifier si les six différences c(w)−c(reverse(w)) des quadruples non palindromiques sont entièrement déterminées par le premier et dernier triplet et une seule différence interne c0010−c0100. Déduire l'identité par conservation des entrées/sorties des triplets ; publier contre-exemples si elle échoue. Vérifier 1) qu'il existe une variation interne à mêmes bornes, 2) pour des bornes égales entre début et fin, que les six champs forment au plus un axe. Aucune hypothèse de prédiction, aucun marché ni ajustement. Ne pas compter six grammaires si ce sont six écritures du même état.
