@@ -1,0 +1,5 @@
+# GRAM : séparer la révision de la nouvelle observation
+
+**27 triplets sur 27 sont restituables** avec deux composantes contre 9 états distincts au total avec le témoin net. Dans 6 triplets, un mouvement net nul masque deux variations opposées. Le remplacement de la première édition changerait le passé dans 18 cas ; la nouvelle grammaire n'en change aucun. Les deux composantes gardent le même identifiant : elles ne valent pas deux votes. Le montage est pertinent pour le cas M2 déjà documenté, sans faire d'hypothèse sur l'heure réelle de réception ni sur le BTC.
+
+Rejouer : `python fixture.py` (bibliothèque standard, triplets exhaustifs, aucune graine). Sortie : `27 27 9 18 6`. Le token à l'instant 1 reste strictement le même une fois l'édition 2 disponible. Le témoin à somme nette a un alphabet plus petit : ce résultat vérifie une perte d'information et non un gain à budget de bits égal. Avant marché, prévoir un témoin à budget égal et un contrôle à dates d'activation identiques. Aucune prévision, aucun score, aucun entraînement ni réserve.
