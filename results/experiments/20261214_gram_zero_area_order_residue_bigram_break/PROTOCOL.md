@@ -1,0 +1,3 @@
+# GRAM · Les bigrammes suffisent-ils au résidu d’ordre ?
+
+Le banc d'essai précédent ne trouve aucune collision avec les bigrammes linéaires jusqu'à 10 pas. Conserver exactement les premiers retours d'aire nulle et la même décision de pile. Énumérer intégralement les longueurs 12 et 14, sans lire de marché ; limite de 60 s. Chercher première collision appariée sur histogramme, extrémités, bigrammes, puis ajouter les trigrammes linéaires. Rapporter le nombre de cellules ambiguës et une paire témoin par niveau ; valider avec un second comptage d'aire (somme verticale x dy ×2) et relecture explicite du résidu pour la paire témoin. Aucune conclusion au-delà de l'horizon énuméré.
