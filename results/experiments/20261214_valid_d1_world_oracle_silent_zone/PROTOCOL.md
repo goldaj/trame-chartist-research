@@ -1,0 +1,3 @@
+# VALID : comparer l’oracle marginal à activation égale hors du menu ancien
+
+Rejouer les deux scripts épinglés du diagnostic de parité + monde, cohorte commune J+1 2021 inchangée, pas de nouveau modèle. Colonnes d'appariement pour permuter l'activation du bras monde : mois × direction TWIN, puis ajout du statut d'accord du menu parité à l'origine. Mesurer nombre d'activations du token monde dans la zone sans aucune inversion parité, couverture des erreurs à l’intérieur de cette zone, rang exact simulé du delta pondéré et p05/médiane/p95 (4096 permutations seed 16). Répliquer le témoin précédemment publié avec 512 permutations en plus ; labels uniquement pour compter les erreurs accessibles. Aucune réserve ni optimisation du routeur.
