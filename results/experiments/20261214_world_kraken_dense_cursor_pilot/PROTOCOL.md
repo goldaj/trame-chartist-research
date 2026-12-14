@@ -1,0 +1,3 @@
+# WORLD — pilote borné de continuité historique Kraken
+
+BTC/USD spot, premier curseur juste avant 19 mai 2021 12:00 UTC, deux pages au plus de 500 Trades, seconde avec `last` retourné textuellement, une seconde minimum entre démarrages, timeout 7 s, plafond 1 Mo, aucun retry 403/429 ni autre échec. Contrôler que les horloges/identifiants avancent, interdire les données hors 2021, signaler si aucun identifiant natif ou continuité impossible. Publier effectifs côté agressif, portée depuis l'ancre, collisions et délai d'acquisition agrégé. Une seule fenêtre volontairement chargée pour stresser, pas un débit représentatif ni une preuve de complétude d'archive. Aucun fit, prix individuel, réservation/ordre ou donnée 2022–26.
