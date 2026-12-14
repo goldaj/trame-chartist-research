@@ -1,0 +1,5 @@
+# VALID · Isoler l'effet du veto sans changer la pente
+
+Rejouer les prévisions H1 min-plus sur les mêmes 8760 dates, trois fichiers authentifiés, UTC et contrôle TRAIN 2020. L'inclusion du consensus dans le cumul avec une minute d'attente et le nombre de différences (103) doivent être reproduits. Contraste primaire : conserver le coefficient ajusté du **cumul seul**, garder ses probabilités exactement là où les deux tokens coïncident et remettre CUT sur ses 103 seules dates rejetées par le consensus. Ne recalculer ni seuil ni normalisation hors du rejeu initial. Comparer à l'ajustement dédié du consensus (secondaire) pour distinguer l'effet du masque et celui du réajustement.
+
+Mesurer changements de décision, réparations, dégâts, Brier et équilibrée des contrefactuels appariés. Calculer contribution du veto puis du réajustement sur le même lot, sans chercher de gain confirmatoire sur 2021 déjà exploratoire. Les prix et probabilités par date ne sont pas publiés. Aucun accès à la réserve ni interaction marché. Verrou VALID un fil ≤60 s.
