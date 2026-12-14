@@ -1,0 +1,9 @@
+# WTI au comptant · Une cible qui exige des transformations compatibles avec zéro
+
+[Protocole](PROTOCOL.md) · [Source de remplacement](SOURCE_ADDENDUM.md) · [Code](check.py) · [Agrégats et empreinte](metrics.json)
+
+Le [tableau quotidien EIA](https://www.eia.gov/dnav/pet/hist/RWTCD.htm) donne **8 329 observations** entre le 2 janvier 1986 et le 31 décembre 2021, sur 9 377 cellules datées (1 048 vides, non extrapolées). Le programme a arrêté l’analyse avant les cellules 2022 et retenu une empreinte unique de l’extrait borné. Ni le futur WTI ni Brent/Hyperliquid ne sont collés à cette source.
+
+Sur 8 328 paires consécutives **observées**, 6 139 sont séparées d’un jour et 1 434 de trois jours ; les autres écarts ne sont pas assimilés à du lendemain. Le niveau spot est négatif sur une date, le 20 avril 2020, et jamais exactement nul. Deux transitions et douze fenêtres de douze valeurs sont incompatibles avec une variation log. Le pourcentage ordinaire inverse le signe d’une transition lorsque le dénominateur est négatif. En gardant la variation brute comme vérité directionnelle, **asinh** à échelle antérieure et le ratio symétrique sans dénominateur signé préservent toutes les directions dans ce lot ; ce n’est pas une preuve qu’ils prédisent mieux.
+
+Le rapport [EIA sur l’épisode](https://www.eia.gov/todayinenergy/detail.php?id=43495) porte sur les futures et ne sert pas à reconstruire le prix spot. La chronologie du tableau ne démontre ni les vintages ni l’heure disponible au moment d’une décision. Avant un backtest prospectif, obtenir un calendrier de publication exploitable ou tester un repère de disponibilité conservateur distinct ; ne pas appeler arbitrairement « prochaine séance » le prochain nombre du tableau lorsqu’une cellule manque. Observations et prix ne sont pas publiés. Aucun score ni ordre.
