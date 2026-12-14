@@ -1,0 +1,1 @@
+Le bilan signé de l’arm miroir est la moyenne des déséquilibres signés **normalisés par paire**, `mean(s_i * (z_i-x_i)/(z_i+x_i))`. Le dénominateur commun réduirait algébriquement le numérateur à l’opposé de la somme des rendements ; cette version dégénérée n’est pas évaluée. La fixture conserve le gain net et change le rapport par paire.
