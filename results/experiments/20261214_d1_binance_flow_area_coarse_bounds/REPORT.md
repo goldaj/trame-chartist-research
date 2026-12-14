@@ -1,0 +1,5 @@
+# D1 · Vingt-quatre bougies ne certifient l’ordre que sur 14 jours sur 181
+
+Avec 24 bougies Binance par cible, l’aire conserve un signe strict malgré toutes les permutations intrabougie dans **12 des 174** jours complets de TRAIN (6,9 %) et **14 des 181** jours complets de MONITOR (7,7 %). Ce support ne franchit pas la garde fixée de 100 jours avant tout fit. Aucun des six bras n’a été ajusté. **54,477 %** est TWIN sur les 184 mêmes jours, pas le score du candidat.
+
+Chaque heure a ses volumes acheteur/vendeur, mais pas leur succession interne. La borne cumulée sur les 24 heures laisse la plupart des jours ambigus. À l’inverse du test très clair à l’heure basé sur des transactions, agréger les volumes par bougie change donc substantiellement l’information accessible. Les trois fixtures UTC sont passées, tous les jours restent à l’évaluation de la référence et aucune interpolation ne comble les trous. Ne pas abaisser le seuil après observation. [Source Binance](https://github.com/binance/binance-public-data#klines) · [Protocole](PROTOCOL.md) · [Métriques](metrics.json). `OPENBLAS_NUM_THREADS=1 python run.py DOSSIER_DES_12_ZIP_BTC TWIN.npz`.
