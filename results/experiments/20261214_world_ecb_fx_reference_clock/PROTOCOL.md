@@ -1,0 +1,3 @@
+# WORLD · Taux de référence BCE : mesure contre première diffusion
+
+Contrôle de provenance, sans modèle. Comparer les éditions officielles datées immédiatement de part et d’autre du 1er juillet 2016, l’avis de changement du 7 décembre 2015 et la précision CET/CEST du groupe FXCG du 18 février 2016. Documenter séparément l’instant de marché représenté, l’horaire approximatif de publication et le reçu non observé. Sur chaque journée attestée, comparer une jointure à l’instant mesuré à une grille de diffusion, avec et sans marge analytique d’une heure autour de l’horaire publié. Comparer aussi l’ancien horaire à l’horaire effectif. Utiliser Europe/Berlin, non UTC+1 fixe. Aucun cours, aucune étiquette ni donnée de réserve.
