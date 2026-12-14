@@ -1,0 +1,5 @@
+# Six règlements du Trésor ne couvrent pas assez d’erreurs de TWIN
+
+**54,580 %** au mieux si on corrige parfaitement le seul jour de règlement en erreur (1 sur 6), contre **54,521 % TWIN** sur 1 826 jours. Sur veille/jour/lendemain, 8 erreurs sur 18 origines donnent un plafond de **54,970 %**. Le témoin une semaine plus tôt, mêmes jours de semaine et même nombre d'origines, donne **exactement le même plafond** (5 baisses et 3 hausses réparables). En ne gardant que les deux plus gros règlements nets (≥50 Md$), le plafond sur trois jours est **54,698 %**. Ce sont des bornes d'action avec les réponses, pas des scores de prévision.
+
+[Panel WORLD de six règlements](../20261214_world_treasury_coupon_2019_panel/panel.json) figé avant test, annonces connues au moins un jour UTC avant les origines même pour le témoin. Trois fixtures UTC vérifiées, référence TWIN et panel épinglés dans le code. L'échantillon ne teste pas l'effet d'un signal continu de trésorerie ni de l'interaction avec liquidité repo ; il chiffre pourquoi ces quelques dates seules ne peuvent pas résoudre J+1. Aucun résultat individuel ni réserve.
