@@ -1,0 +1,67 @@
+{
+  "n": 4416,
+  "train_n": 4344,
+  "events": 228,
+  "eligible_train": 2945,
+  "eligible_monitor": 2527,
+  "cert_train": 32,
+  "cert_monitor": 30,
+  "baseline": 0.5494957721168956,
+  "arms": {
+    "curvature": {
+      "coeff": 0.02,
+      "accuracy": 0.5461009522481015,
+      "signal_nonzero": 2383,
+      "repairs": 106,
+      "new_errors": 121,
+      "interval": [
+        -0.009081403800416762,
+        0.0022341201483415205
+      ]
+    },
+    "delta_ten": {
+      "coeff": 0.02,
+      "accuracy": 0.5447240695990383,
+      "signal_nonzero": 2311,
+      "repairs": 102,
+      "new_errors": 123,
+      "interval": [
+        -0.010194939037865692,
+        0.0005401930652863045
+      ]
+    },
+    "slope_30_5": {
+      "coeff": 0,
+      "accuracy": 0.5494957721168956,
+      "signal_nonzero": 2215,
+      "repairs": 0,
+      "new_errors": 0,
+      "interval": [
+        0,
+        0
+      ]
+    },
+    "guarded_curv": {
+      "coeff": 0.02,
+      "accuracy": 0.5472220284812853,
+      "signal_nonzero": 703,
+      "repairs": 32,
+      "new_errors": 42,
+      "interval": [
+        -0.005525629603801588,
+        0.0010120062119523838
+      ]
+    },
+    "same_guard_ten": {
+      "coeff": 0.02,
+      "accuracy": 0.5485763460094609,
+      "signal_nonzero": 679,
+      "repairs": 30,
+      "new_errors": 34,
+      "interval": [
+        -0.0038796834124148723,
+        0.001847463111402384
+      ]
+    }
+  }
+}
