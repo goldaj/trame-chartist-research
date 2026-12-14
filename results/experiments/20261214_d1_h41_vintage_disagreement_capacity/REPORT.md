@@ -1,0 +1,5 @@
+# J+1 : le désaccord H.4.1 conserve quelques jours, sans piste prédictive établie
+
+[12 éditions originales janvier–mars](../20261214_world_h41_march_2021_vintages/REPORT.md), soit 11 deltas comparables après première édition. À la première origine UTC après l’heure programmée, les **trois erreurs TWIN parmi 11 jours** figurent toutes dans les **8 activations du désaccord de reverse repos**. Adapter le nombre de jours ne crée pas de nouvelles corrections : à trois jours, le calendrier couvre 14 erreurs/33 jours (plafond **55,275 %** sur 1 826), le désaccord reverse repos 11/24 (**55,114 %**) et une opposition dans n’importe quel champ 12/27 (**55,165 %**). TWIN global **54,521 %**.
+
+L’échantillon d’éditions consécutives est trop court et la séparation des statistiques comptables décrit la construction, non le sens de BTC. Aucun changement de décision testé et aucun objectif à 60 % atteint. Le signe est celui de la variation du niveau du mercredi versus delta de moyenne hebdomadaire, tous deux accessibles après édition. La montre exacte de réception n’est pas observée. Arguments : NPZ TWIN épinglé, puis trois CSV mensuels d’originaux. Aucune réserve.
