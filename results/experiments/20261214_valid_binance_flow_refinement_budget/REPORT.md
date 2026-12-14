@@ -1,0 +1,8 @@
+# VALID · Six heures récentes ne valent pas six heures informatives
+
+Sans inventer l’ordre intrabougie, on peut chiffrer le **nombre minimal** de créneaux à détailler pour que le signe puisse devenir certain dans le scénario le plus favorable. La limite est atteinte en théorie si les ordres détaillés se placent tous du bon côté ; ce n’est ni la couverture réelle ni une garantie de certification.
+
+- **H+1, 8 716 fenêtres de quatre heures :** en choisissant les plus grands produits achat × vente, une heure de détail pourrait suffire dans 4 088 cas et deux dans 4 628. L’ordre du volume total n’est moins efficace que dans **un seul** cas. Prendre seulement les heures les plus récentes demande trois ou quatre heures dans 3 513 cas, et plus d’heures que le choix mixte dans 4 630.
+- **J+1, 355 fenêtres de 24 heures :** 26 sont déjà certifiées. Les autres demandent de 1 à 8 heures optimistes au choix mixte ; médiane **2 heures** (identique par volume total). Par ordre de récence, médiane **8 heures** ; plus d’heures dans 319 cas.
+
+Le nombre dépend du centre de l’intervalle et de ses volumes mixtes. Les chiffres suggèrent où une collecte future pourrait être efficace, pas des fenêtres à sélectionner après coup dans le panneau Bitfinex. Aucun téléchargement, label ni ajustement ; les timestamps et sources sont repris des pilotes d’aire par bougies. `OPENBLAS_NUM_THREADS=1 python run.py DOSSIER_DES_12_ZIP_BTC` · [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
