@@ -1,0 +1,3 @@
+# D1 : M2, distinguer dernière semaine, premier bulletin mensuel et révision
+
+Original Fed 11 février, 23 février, 23 mars 2021. Extraire M2 désaisonnalisé Déc/Jan des deux bulletins mensuels et nouvelle observation Février du second. Comparer les taux mensuels dans un même millésime et les taux reliés naïvement entre éditions ; mesurer l’effet sur le sens de l’accélération de croissance. Dater l’édition, puis première origine UTC entière et quotidienne selon horaire annoncé vs un jour plus tard. Ni interpolation du signal hebdomadaire ni série rétro-étiquetée. Résultat de provenance, aucun score ni lecture de labels.
