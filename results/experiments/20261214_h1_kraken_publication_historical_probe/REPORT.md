@@ -1,0 +1,7 @@
+# Kraken PostTrade : deux horloges accessibles en 2021, accès 2016 non établi
+
+Le [schéma officiel PostTrade](https://docs.kraken.com/api/docs/rest-api/get-post-trade) distingue exécution et publication à la source. Une minute UTC en novembre 2021 renvoie 33 opérations uniques, toutes dans la fenêtre et toutes avec les deux champs. La médiane calculée publication−exécution vaut **0 seconde** à la résolution de l’analyse. Cela ne démontre ni des délais exactement nuls, ni l’heure de réception de chaque abonné, ni la provenance contemporaine du champ pour toute l’archive. Vérifier la distribution complète et comparer à une autre copie du flux avant emploi.
+
+La fenêtre du 1er décembre 2016 renvoie HTTP 200 avec zéro ligne. Elle ne démontre pas qu’il n’y a eu aucune transaction : comparer au marché et à Trades sur la même minute, pas au carnet actuel. Le schéma PostTrade ne documente pas de côté agresseur ; une jointure bordée avec Trades est nécessaire pour un flux signé, sans doubles comptes. L’[archive intégrale officielle](https://support.kraken.com/articles/360047543791-downloadable-historical-market-data-time-and-sales-) n’a pas été téléchargée, car elle couvre aussi la période réservée et est volumineuse.
+
+Pas de score et aucune donnée de marché brute publiée. [Protocole](PROTOCOL.md) · [Code](h1_kraken_publication_historical_probe.py) · [Mesures](metrics.json).
