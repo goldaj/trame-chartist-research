@@ -1,0 +1,1 @@
+Comparer les définitions/horloges contemporaines ISO-NE de la prévision veille, du résultat des offres, des offres historiques et du backcast météo. Ne pas joindre si l'heure de diffusion ou le type est inconnu. Pas de valeur de marché révisée, pas de test BTC.
