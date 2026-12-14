@@ -1,0 +1,7 @@
+# Les erreurs communes J+1 se concentrent en fin d’année, mais le placebo relativise le plafond
+
+Sur les 354 jours UTC 2021, l’oracle à huit branches atteint **97,462 %** avec les réponses. Semestre 1 : 1 erreur inaccessible sur 76 erreurs TWIN. Semestre 2 : 8 sur 79, dont 5 hausses manquées. Cette cellule de 5 reste dans la plage 5–95 % du placebo (2–6).
+
+Le témoin permute séparément chaque branche à budget identique dans chaque mois et verdict de TWIN. Il atteint **98,017 % en médiane** et égale ou dépasse le résultat réel **75,0 %** du temps. Cela montre qu’un plafond très haut peut résulter de la simple diversification de passages au verdict opposé. Ce témoin détruit la dépendance entre experts : il n’est pas un concurrent causal et ne démontre ni l’inutilité des experts ni la significativité d’une tendance semestrielle. [Les mesures](metrics.json) détaillent la couverture brute et exclusive pour chaque branche.
+
+[Protocole](PROTOCOL.md) · [Code](check.py). Rejeu : passer le [script du menu publié](../20261214_valid_d1_oracle_m2_increment/check.py) et les mêmes arguments, sans utiliser M2 dans le calcul (arrêt du rejeu avant lecture de ce candidat). Aucun routeur ajusté, aucune réserve ouverte.
