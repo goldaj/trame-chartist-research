@@ -1,0 +1,1 @@
+Contrôle de la mi-octobre 2019 avec mêmes maturités et même procédure que le 16 septembre. Reconstituer les prêts de coupon prévus à l'annonce, éliminer échéances répétées et faux rapprochements TIPS, puis vérifier si le cadre repo déjà annoncé diffère. Pas de valeur de marché révisée, pas de régression ni de BTC sur ces deux cas.
