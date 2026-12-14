@@ -1,0 +1,7 @@
+# WORLD : 47 semaines Fed, mais deux vendredis de publication en novembre
+
+Les [4](https://www.federalreserve.gov/releases/h41/20211104/), [12](https://www.federalreserve.gov/releases/h41/20211112/), [18](https://www.federalreserve.gov/releases/h41/20211118/) et [26 novembre](https://www.federalreserve.gov/releases/h41/20211126/) portent le corpus à 47 éditions consécutives. **16/16** changements hebdomadaires se recoupent, **4/16** signes diffèrent du mercredi-à-mercredi dont trois reverse repos (cumul **51/184**). Décomposition du total à 1 M$ près.
+
+Les observations des 10 et 24 novembre sont publiées le vendredi 12 et 26, pas le jeudi. Le 4 novembre annonce 16:30 heure de New York (**20:30 UTC**), le 26 annonce la même heure locale devenue **21:30 UTC**. L'heure du 18 est la cadence habituelle, pas un horodatage de réception. **Le 12, la date seule est établie dans l'édition consultée** ; le CSV ne donne aucune heure. Un test intrajournalier doit l'exclure ou employer une borne attestée, pas le jeudi par défaut. Le retour partiel de capitaux Main Street/MLF/TALF a eu lieu le 19 novembre d'après l’édition du 26 ; il n'est pas assimilé à une nouvelle observation BTC le 19 à partir de ce bulletin.
+
+CSV transcrit des éditions officielles, SHA-256 `87ea4a94a510453256347d71b5aee896fd246c271393e6fcd9b73252d0a72009`. Rejouer `python check.py ../20261214_world_h41_october_2021_vintages/october.csv november.csv`. Pas d’empreintes des HTML, fit ni réserve.
