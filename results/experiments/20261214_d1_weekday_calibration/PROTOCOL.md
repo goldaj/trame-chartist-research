@@ -1,0 +1,3 @@
+# J+1 : calibration TWIN par jour de semaine
+
+Contrôle de saisonnalité sur le même support complet que TWIN en 2020 et 2021. Table de sept corrections de log-odds suivant le jour UTC de l’origine, ridge 0,03, même seuil natif ; comparaison à correction constante, même table décalée de deux jours, et TWIN. Deux apprentissages figés (2017–19 puis 2020) avec labels strictement clos avant la première origine MONITOR. Rapporter précision équilibrée, Brier et borne inférieure appariée mensuelle seed=42. Aucune réserve ni ajout de variable économique.
