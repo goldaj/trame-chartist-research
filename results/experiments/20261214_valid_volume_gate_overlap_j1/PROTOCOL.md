@@ -1,0 +1,3 @@
+# VALID : le sélecteur volume sait-il choisir les rares désaccords ?
+
+Rejouer les deux experts Bitstamp natives/croisés et le seuil 2018–19 exactement. À masque commun 2020/21, partir de la décision croisée et compter cas où choisir le natif changerait une erreur ou une bonne décision, par année et classe. Comparer décision du sélecteur volume, placebo à nombre exact de choix natif mois × sens de décision croisée et plafond si sélectionner après réponse pour corriger toutes les opportunités, avec et sans repli TWIN en troisième candidat. Benchmarks 730 jours équilibrés. Documenter quantité de changements et Brier déjà publié, sans nouvel expert, nouvel ajustement ou ouverture de la réserve. Confondre choix du natif et bascule effective serait une erreur.
