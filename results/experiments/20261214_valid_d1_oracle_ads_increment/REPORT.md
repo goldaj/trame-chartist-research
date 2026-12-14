@@ -1,0 +1,5 @@
+# ADS apporte un seul cas au plafond J+1, sans gain de sélection
+
+Même lot de 354 jours. Le niveau ADS ouvre **une des dix erreurs communes** : plafond avec réponses **97,184 → 97,462 %**. Le nouveau bras n’est ni constant ni copie ou opposé exact d’un autre. Quand les sept bras se taisent, le niveau ADS change deux décisions, une réparation et une dégradation : **56,245 %** contre **56,255 % TWIN**. Pris seul sur ce lot, il fait 51,034 % (11 réparations, 29 dégradations).
+
+Le placebo apparié donne un gain de plafond de 0,556 point en médiane contre 0,278 réel ; **93,2 %** l’égalent ou le dépassent. Aucun ciblage démontré. Ce gain de couverture ne valide pas le signal. Rejouer [le menu à sept](../20261214_valid_d1_oracle_fifo_increment/REPORT.md), arguments complétés par [le script ADS](../20261214_d1_ads_slow_state/check.py) et son CSV local épinglé, graine 16. Aucun fichier de valeurs publié, aucune réserve utilisée.
