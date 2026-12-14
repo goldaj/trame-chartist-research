@@ -1,0 +1,5 @@
+# J+1 : répliquer les deux parités sans retoucher le seuil
+
+Répliquer exactement le principe du vote à 59,907 % exploratoire : signes heure par heure, parité normale (pairs et impairs appariés) et croisée (pairs/impairs permutés), vraisemblances par classe Laplace +1, votes de deux actifs avec repli à TWIN quand les deux actifs ne s’accordent pas. « Croisée » désigne les groupes d’heures, pas le ratio du prix ETH/BTC. Règle de changement : les deux voix doivent contredire TWIN dans le même sens à chaque nouvelle origine, pas de fenêtre mensuelle.
+
+ETH/USD Kraken en lieu d’ETH/USDT Binance, BTC soit Bitstamp soit XBT/USD Kraken, **même masque** d’éligibilité pour les deux panels et même cible UTC. Fenêtre de 24 h avec une heure de garde. Essai A : TRAIN 2017–19, MONITOR 2020 et 2021 séparés. Essai B : TRAIN 2020 seulement, MONITOR 2021, pour distinguer effet de durée de celui du dernier régime d’entraînement. Références TWIN inchangées sur mêmes dates y compris les replis. Mesurer réparations/dommages, désaccords, score équilibré et borne absolue mensuelle. Ne pas régler poids/seuil après MONITOR, aucune réserve 2022–26. Aucun ETHXBT nécessaire ni volume.
