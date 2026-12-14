@@ -1,0 +1,7 @@
+# GRAM · Le vote du « mouvement dominant » est un vote d’ordre
+
+Dans une paire admissible, le choix du mouvement d’amplitude supérieure **ne change pas le vote**. S’il arrive en second, le vote est son signe. S’il arrive en premier, le vote est l’opposé de son signe, qui est le signe du second. Seul le filtre d’égalité se sert encore des amplitudes. L’autre usage des amplitudes est le tri qui fabrique le témoin, pas la règle de vote.
+
+Le calcul exact s’obtient en comptant, pour chaque nouveau mouvement, les précédents de signe opposé hors égalité d’amplitude. Le nombre de tels précédents s’ajoute au dénominateur, le même nombre multiplié par le signe courant s’ajoute au numérateur. Vérifié exactement sur 15 625 mots, avec réversion et changement d’échelle. Retirer le filtre d’égalité change le signe de 4 064 mots synthétiques ; ne pas généraliser cette fréquence aux données de marché.
+
+Conséquence : les résultats [H+1](../20261214_h1_dominant_move_priority/REPORT.md) et [J+1](../20261214_d1_dominant_move_priority/REPORT.md) mesurent un ordre des signes, pas un effet du mouvement dominant. Aucun nouveau backtest, pas de réentraînement. `python run.py` reproduit le test. [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
