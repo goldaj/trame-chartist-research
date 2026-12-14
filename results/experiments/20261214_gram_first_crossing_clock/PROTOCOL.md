@@ -1,0 +1,3 @@
+# Premier franchissement d'un compte d'alternances
+
+Test synthétique, pas de marché. Deux flux ordonnés A/B, horloges entières dans des intervalles fermés, ordre temporel strict, seuil fixé k=1 à 3. À chaque seuil, calculer non seulement si k est atteignable, mais le premier temps de crossing possible et le dernier, en tenant compte de la possibilité de finir tout l'ordre. Comparer à l'énumération exhaustive des ordres et de leurs temps sur 256 configurations reproductibles et trois témoins construits. Vérifier la distinction entre franchissement impossible, possible seulement, et garanti avant la borne chronologique. Les données artificielles sont supposées complètes ; un marché exigerait un watermark de réception indépendant. Aucun prix ni période réservée.
