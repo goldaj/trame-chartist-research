@@ -1,0 +1,3 @@
+# GRAM : signe d'un panier top-k quand le dernier rang est ex aequo
+
+Six événements dont scores d'activité dans {0,1,2} et corps dans {−1,+1}. Panier top 3 : scores strictement supérieurs au troisième toujours pris, scores inférieurs jamais ; compléter parmi les ex æquo de rang frontière. Calculer les sommes minimale et maximale en prenant les signes les plus faibles et forts du groupe ex æquo, et comparer à toutes les sélections admissibles. Rapporter combien de mots signés sont au même signe certain (y compris nul si possible) et combien voient résultat changer avec les départages premier/dernier. Un token certifié ne remplace ni la mesure des tailles ni l'interprétation de bougies. Fixture uniquement, pas de fit ni réserve.
