@@ -1,0 +1,3 @@
+# H1 · Répliquer sur 2019 le contrôle du véritable ordre minute
+
+Même algorithme, seuil prédéterminé sur l’heure précédente, caractéristiques et pénalité que le pilote horaire 2020→21. Refaire fit 2017–18, MONITOR 2019 seulement sur Bitstamp BTC/USD M1, avec CUT gelé, deux fenêtres complètes closes avant O−1 h. Comparer ordre réel, inversion et bilan/extrema inchangés, mêmes origines et repli CUT. Décision prioritaire : signe du delta réel moins inversé et intervalle mensuel sans retouche du témoin ni du seuil. Montrer aussi delta contre CUT, Brier, corrections et dégradations. Aucune réserve ni qualification comme confirmation indépendante de TRAME (la période a été utilisée pour d’autres recherches, pas ce fit).
