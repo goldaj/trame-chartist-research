@@ -1,0 +1,5 @@
+# J+1 : le gain de l'alternance n'est visible qu'avec le TRAIN entier dans ce test
+
+Même MONITOR 2021 (364 jours, 357 appariés), **TWIN 55,838 %**. Grammaire et règle de retour identiques aux tests d'alternance. La version d'heures alternées obtient **59,357 %** avec les 355 jours admissibles de 2020, contre **55,240 %** avec les 87 premiers, **51,676 %** avec les 87 derniers et **55,156 %** avec 87 espacés sur l'ensemble de 2020. Les 87 espacés déclenchent plus souvent l'accord (257 contre 250 avec tout TRAIN), mais réparent 56 erreurs et en introduisent 58 au lieu de 55/42. Augmenter la fréquence n'explique donc pas le gain.
+
+Cela rend crédible une dépendance au volume ou à la composition du TRAIN, mais ne dissocie pas complètement les deux : les proportions de hausses vont de 52,87 % à 65,52 % selon les sous-lots de 87. À budget égal, aucun sous-lot ne retrouve le gain, comme lors du MONITOR 2020. On ne doit pas interpréter le 59,36 % complet comme validé. La suite utile est d'obtenir une fenêtre plus longue avant 2020 et reproduire sans changer les règles ; ne pas choisir la composition qui maximise 2021. Contrôle du minuit passé, réserve fermée.
