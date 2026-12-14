@@ -1,0 +1,7 @@
+# GRAM · Annuler le paquet juste en dessous du sommet change la frontière
+
+Sur **65 536 mots** à quatre symboles, la pile stricte ferme **21 148** fenêtres. Autoriser **un seul** dépassement du sommet en ferme **25 268**, dont **4 120** qui ne fermaient pas et **8** fermées plus tôt. Le témoin sans ordre ferme **26 196** fenêtres ; il reste **928** cas où la règle à un dépassement ferme plus tard ou pas du tout. Réduction à l'inventaire rejetée sur cette grille : **160 groupes** à histogramme, extrémités et première heure d'équilibre appariés contiennent à la fois un mot fermé et un ouvert.
+
+Exemple : (+1,+2,−1,−2) ferme au pas 4 avec un seul dépassement : le −1 annule le +1 derrière le +2, puis le −2 annule le sommet. À l'inverse, (+2,+2,+1,−2,−2,−1) exige deux dépassements si les deux −2 doivent franchir le +1 ; équilibrer les inventaires ne suffit pas. Le vérificateur par couplages complets reproduit les premières fermetures de la récurrence de pile sur les 65 536 mots.
+
+Aucun modèle ni score. Avant une transposition, définir une mesure d'amplitude habituelle observable avant le paquet et une catégorie d'incertitude aux frontières ; ne pas choisir des types qui favorisent rétroactivement les fermetures. Comparer à l'inventaire et à la pile stricte à même durée, et distinguer un dépassement symbolique d'un changement d'ordre réel du flux. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
