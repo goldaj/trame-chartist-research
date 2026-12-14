@@ -1,0 +1,2 @@
+const {readFileSync}=require('node:fs');const input=readFileSync(process.argv[2],'utf8');
+const q=JSON.parse(input);const ans={};for(const [split,ceiling] of [['s1',q.out[3].s1_ceiling],['s2',q.out[3].s2_transfer]]){const b=q[split].base,g=60-b,a=ceiling-b;ans[split]={n:q[split].n,baseline:b,required_delta:g,repairable_mass:a,budget:[2,5,10,15,20,30].map(c=>{const repairs=(c+g)/2;return {c,feasible_bound:c>=g&&repairs<=a&&c-repairs<=b,min_correct_share_pct:100*repairs/c,min_repair_capture_pct:100*repairs/a}})}}console.log(JSON.stringify(ans));
