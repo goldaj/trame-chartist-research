@@ -1,0 +1,3 @@
+# Protocole avant récupération
+
+Quatre paires d’éditions ALFRED WEI gelées : 21/23 avril 2020, 27/29 juillet 2021, 23/24 novembre 2021 et 9/12 novembre 2021. Derniers samedis observés, délais en jours, changement de valeur uniquement à référence constante et absence de données futures. Vérifier en-tête millésime exact, plage d'observation strictement pré-2022 et date autorisée dans les 175 éditions confirmées. Disponibilité utilisable : lendemain à minuit New York + cas où archive jointe au jour seulement ; la réception authentique n’est pas observée. Ne publier ni valeurs brutes ni fichier téléchargé. Validation de source seulement, aucun BTC / reserve. Un CPU, maximum 60 secondes.
