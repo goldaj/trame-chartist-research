@@ -1,0 +1,7 @@
+# CFNAI : les composantes s’additionnent, mais les révisions se compensent
+
+Les quatre contributions de la [source officielle](https://www.chicagofed.org/research/data/cfnai/cfnai-historical-data-preview) reconstituent CFNAI sur **69/69 cellules** du panel aligné (35 premières lectures et 34 précédentes révisées ; résidu max 3,56×10⁻¹⁵). Une représentation intégrant à la fois les quatre composantes et leur somme ne contient pas une cinquième information indépendante.
+
+Sur 35 premières lectures, la plus grande contribution en valeur absolue est production/revenu **24 fois**, emploi/heures **9 fois**, consommation/logement **2 fois**, ventes/stocks zéro. Emploi et total sont en sens opposé dans **6** éditions ; diffusion et niveau total dans **8**. Sur les 34 révisions comparables, les composantes révisent dans des sens opposés **27** fois ; dans **15** cas l’amplitude agrégée est inférieure à la moitié du total des amplitudes. L'emploi et le total révisent en sens opposé **13** fois. Ce n’est ni une mesure de surprise macro (pas d’attentes de marché) ni une prévision de BTC.
+
+Piste à budget égal : remplacer le niveau total par une variable de compensation entre composantes, en comparant bloc brut, bloc somme et témoin d’âge. Ne pas traiter la diffusion comme une composante additive. Ici aucune donnée de marché, réserve fermée ; fichier d’époque jamais redistribué. Rejeu `python check.py <classeur_CfNAI_officiel>` (SHA contrôlé).
