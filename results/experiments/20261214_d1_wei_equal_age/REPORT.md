@@ -1,0 +1,7 @@
+# WEI J+1 : corriger l’âge des estimations ne donne pas un meilleur signal directionnel
+
+Les **364 mêmes origines 2021** sont évaluées (TRAIN 2020). L’horloge ne devance jamais le garde UTC du panneau. Sur les **88 mêmes jours d’activation** (45 éditions actives, dont une par passage d’année), les comparaisons à âge égal font **54,069 %** et les maturités mélangées **54,289 %**, contre **55,838 % TWIN** sur l’ensemble des origines. Le témoin âge d’édition fait 51,429 %. Le bras à âge égal répare 21 décisions mais en dégrade 27 ; borne basse à 95 % du delta **−4,653 points**. Les trois changent les décisions, aucun n’est promu.
+
+Les révisions du même samedi (244 origines, 48 éditions de test) font **53,579 %**, et leur témoin d’âge **53,615 %**. La correction de construction du token évite de confondre deux objets macro, sans améliorer ici la prévision. Le TRAIN ne compte que 35 éditions de pente et 36 de révision ; les bougies ne multiplient pas les publications indépendantes.
+
+[Protocole](PROTOCOL.md) · [Code](check.py) · [Agrégats](metrics.json). `OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 timeout 60s python check.py WEI_EDITION_CSV TWIN_NPZ`. Inputs vérifiés et repli attesté hors activation. Aucune réserve ni valeur source publiée.
