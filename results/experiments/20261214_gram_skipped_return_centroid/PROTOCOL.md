@@ -1,0 +1,3 @@
+# GRAM · Moment temporel d’un retour par saut
+
+Sur les mêmes fixtures et fronts que [le premier retour par saut](../20261214_gram_skipped_return/REPORT.md), comparer signe de l’aire, signe du dernier pas, signe du premier saut et signe du moment temporel `Σ(2j−n+1)u_j` autour du milieu de l’intervalle intérieur (j=0…n−1). L'ordre renversé conserve aire et niveaux visités mais doit inverser le moment ; sur un autre chemin, ne pas supposer que le premier front subsiste. Mesurer explicitement si le moment n’est qu’un alias de premier saut sur les trajectoires à un seul changement de côté, puis trouver si des chemins à même durée, même aire et mêmes variations d'extrémité imposent deux signes de moment opposés. Pas de BTC/fit/réserve.
