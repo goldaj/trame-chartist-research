@@ -1,0 +1,3 @@
+# GRAM : tokens à budget d'activité conservé
+
+Comparer quatre événements signés à masses entières 1/2/3, découpés à chaque trois unités de masse, entre (a) attribution du résidu à la frontière suivante en partageant linéairement un événement et (b) fermeture uniquement au terme d’un événement indivisible. Mesurer la conservation du volume et de sa composante signée, l’intervalle entre émissions et le changement de catégories des tokens. Tenir visible le timestamp de disponibilité : tous les fragments d’un événement se terminent au plus tôt lorsque celui-ci est connu. Les deux versions gardent leurs restes incomplets. Exhaustif et synthétique, sans prévision.
