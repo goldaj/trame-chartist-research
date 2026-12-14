@@ -1,0 +1,3 @@
+# J+1 : désalignement nombre/volume sur 24 heures
+
+Répliquer la grammaire H+1 avec deux ensembles des six heures les plus actives par nombre / volume parmi 24 bougies Kraken closes. Token de trois déséquilibres signés : nombre uniquement, volume uniquement, intersection. Garder mêmes informations dans les témoins dimension 3, rotation volume de douze heures et ensembles non disjoints. Arbre autonome profondeur 2, min 16, poids de classes TRAIN équilibrés, seuil 0,5 ; repli TWIN pour trou. Couverture et bascules au-dessus du quintile bas de marge TWIN gelé en 2017–19, TRAIN 2017–19 / 2020, mêmes lot 2020/21, score équilibré et borne mensuelle seed 42. Aucune réserve ni arbitrage de variantes post hoc.
