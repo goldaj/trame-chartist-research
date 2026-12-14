@@ -1,0 +1,7 @@
+# CFNAI : 119 éditions contiguës, dont 36 pour TRAIN 2017–2019
+
+Les deux [classeurs officiels](https://www.chicagofed.org/research/data/cfnai/cfnai-historical-data-preview) se raccordent sans trou, de l’observation janvier 2012 à novembre 2021 (dates d’édition février 2012 à décembre 2021). 84 premières lectures de l’ancien fichier et 35 du nouveau. La publication du 28 janvier 2019 apparaît dans les deux calendriers avec les mêmes dates d’observation et de calcul ; **la colonne de première lecture de décembre 2018 n’existe que dans l’ancien fichier**. La révision de ce mois dans le fichier suivant change de 0,221 point, sans changer de signe. Raccorder par mois observé *et* date de publication, pas par indice de colonne.
+
+Les 118 éditions adjacentes comprennent **54 révisions de plus de 0,10 point** et **10 changements de signe** du niveau précédent. Calcul et publication peuvent être séparés par jusqu’à 7 jours civils dans ce corpus. La série fournit maintenant **36 éditions d’entraînement 2017–19**, et 12 par an en 2020/2021 ; répéter les chiffres sur des jours ou heures ne multiplie pas le nombre de publications indépendantes. Ne pas traiter la date de calcul comme disponibilité. Pas de BTC ni d’ajustement ici ; prochain essai utile : état lent séparé de l’effet d’annonce et de son âge.
+
+Rejeu `python check.py <CFNAI_2012_2018.xlsx> <CFNAI_2019_plus.xlsx>`, empreintes fixées, aucune édition 2022–26 lue. Aucun classeur redistribué.
