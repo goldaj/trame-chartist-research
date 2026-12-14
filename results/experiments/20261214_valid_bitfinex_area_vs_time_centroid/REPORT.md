@@ -1,0 +1,7 @@
+# VALID · La moyenne des heures explique l’essentiel du signe hors volume net
+
+Sur **211 fenêtres** déjà vérifiées, l’aire d’ordre et la différence des temps moyens des deux côtés ne s’opposent que sur **21/211**. Parmi les **96** fenêtres où l’aire s’oppose au volume net, le témoin temporel s’y oppose **lui aussi dans 90** ; il reste **6** cas où seul le signe de l’aire diverge du net, deux par année. Ne pas prendre 96 désaccords contre le net pour 96 faits nouveaux face à une mesure temporelle simple.
+
+Sous **1 s simulée**, l’aire est certaine sur 208 fenêtres, le temps moyen sur 210, les deux sur 207. Elles ont 18 signes opposés sur ce support commun ; elles s’opposent ensemble au net sur 89 fenêtres, et dans 6 autres seule l’aire s’y oppose. L’identité de l’aire centrée et des rangs de volume a de plus été vérifiée sur les 211 fenêtres en regroupant les timestamps égaux. Le centrage est la moyenne des deux extrêmes d’ordre, non l’ordre du fichier.
+
+Les secondes sont une enveloppe hypothétique, pas une latence attestée. Un futur comparatif de prévision devra garder le témoin temps moyen à la même horloge et au même support. Aucun label, score ou fit ; les minima de collecte restent inchangés. `OPENBLAS_NUM_THREADS=1 python run.py DOSSIER_PANNEAU` · [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
