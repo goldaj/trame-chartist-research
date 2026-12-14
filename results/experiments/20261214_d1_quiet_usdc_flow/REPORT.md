@@ -1,0 +1,5 @@
+# J+1 · Le flux USDC/USDT au prix calme n’aide pas à prévoir le BTC
+
+Sur MONITOR 2021 **352 jours appariés sur 364**, TRAIN 346 jours en 2020. Les heures de fort flux entièrement dans ±1 bp existent sur **73** jours ; **7** jours contiennent au moins trois de ces heures contiguës du même côté. Les verdicts sur 364 jours avec repli : **55,838 % TWIN**, **56,379 %** prix stablecoin seul, **55,135 %** prix + flux sans filtre, **54,313 %** prix + flux contenu, **57,122 %** prix + flux sur le même nombre d’heures tirées, **55,180 %** contenu retardé. Le placebo est un seul tirage fixé, pas une distribution nulle ni un modèle retenu.
+
+Le vrai flux contenu fait 28 réparations et 33 nuisances, borne inférieure −4,504 points, Brier **0,278405** contre **0,249992** TWIN. La pression existe dans les trades ; son rôle directionnel est réfuté pour cette construction, pas pour tout signal de liquidité. USDC/USDT n’est pas un cours USD absolu. Réserve fermée. `python run.py ARCHIVES_USDCUSDT TWIN_NPZ`.
