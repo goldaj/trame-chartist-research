@@ -1,0 +1,5 @@
+# FIFO versus LIFO : ici le témoin supprime, mais n’inverse pas
+
+59 049 couples synthétiques de 5 pas. **295 245 préfixes** ont exactement le même nombre de paires par signe malgré l'ordre de consommation différent. FIFO clôt 17 176 couples, LIFO 12 356 ; 5 544 fronts natifs diffèrent. Si on lit LIFO uniquement au front FIFO, 11 640 accords, **5 536 absences et zéro inversion**. Tous les accords à ce front sont des clôtures communes au même pas. 29 532 ajouts d’une paire nulle confirment l’invariance des émissions enregistrées. Les résultats sont exhaustifs à longueur 5 seulement, pas une preuve d’absence d’inversion pour toute longueur.
+
+**Conséquence :** ne pas interpréter LIFO comme une comparaison des seules lettres. À durée et budget de paires égaux, ce témoin compare principalement filtrage présent/absent. Une ablation qui veut isoler la lettre doit conserver les émissions, par exemple comparer le leadership signé à un témoin conditionnel qui permute les lettres entre origines de durée et marges égales. Pas de BTC ni d’ajustement. Rejeu `python check.py`.
