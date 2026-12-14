@@ -1,0 +1,3 @@
+# GRAM : courbure de millésime et révisions du niveau
+
+Sur trois log-niveaux par période, deux éditions chevauchantes, première édition (x0,x1), seconde (x0+r0,x1+r1,x2). Vérifier que l’accélération de croissance calculée en raccordant naïvement x2 au premier x1 diffère de la courbure de la dernière édition par 2r1−r0. Énumérer des accélérations et révisions entières faibles, chercher des inversions même si les niveaux montent dans chaque édition, et une collision au même raccord. Construire token (signe courbure interne, signe de révision qui contamine le raccord), émis seulement si le nouveau bulletin contient les valeurs nécessaires. Synthétique, pas de labels ni de signal prédictif.
