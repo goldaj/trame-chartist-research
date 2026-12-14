@@ -1,0 +1,3 @@
+# H+1 : budget d’erreurs de la confirmation BTC–PAXG
+
+Avant tout entraînement, figer les masques UTC strict, A–B arbitraire et B–A arbitraire déjà caractérisés. Aligner clôture issue du masque à l’origine du repère CUT et étiquette à t+1, 2021 seulement. Calculer plafond de corrections parfaites sur cohorte commune et plafond global de simple couverture, sans sélectionner la représentation sur le résultat. Témoin principal : 100 tirages à nombre de créneaux identique par mois et signe contemporain BTC, parmi origines où BTC dépasse ±10 pb, avec graine fixe. Aucun ajustement, signal, recommandation de trading ou lecture de réserve. Les bras arbitraires servent exclusivement à illustrer l’impact d’une horloge fictive.
