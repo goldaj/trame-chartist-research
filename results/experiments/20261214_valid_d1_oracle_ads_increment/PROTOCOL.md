@@ -1,0 +1,3 @@
+# Oracle J+1 : l’ADS ouvre-t-il une erreur inaccessible aux experts de marché ?
+
+Ajouter **seulement** le bras niveau du [pilote ADS d’époque](../20261214_d1_ads_slow_state/REPORT.md), sans le choisir sur la performance 2021. Rejouer les sept experts gelés sur 354 dates ; même cible, seuil TWIN, pas de réajustement ni d’accès aux réserves. Vérifier l’alignement et refuser tout doublon, miroir exact ou constante. Compter l’apport parmi les erreurs communes et le score quand on ne prend le nouveau bras que si le reste ne diverge pas. Témoin apparié mois × sens TWIN × statut ancien menu, 4 096 permutations. Ni 60 % ni prévision déployable ne se déduisent de l’oracle.
