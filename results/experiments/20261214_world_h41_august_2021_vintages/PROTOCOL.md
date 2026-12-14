@@ -1,0 +1,3 @@
+# WORLD : millésimes Fed H.4.1 d’août
+
+Quatre éditions consécutives du 5 au 26 août, même table et colonnes que juillet ; reprendre le 29 juillet comme comparateur. Vérifier rapprochement de la variation moyenne et décomposition du total reverse repo, compter les signes contradictoires. Si présentes, relever les annotations de fermeture ou de changement de périmètre et distinguer l'horloge de leur prise d'effet. Pas de BTC, fit ou réserve. CSV transcrit des rendus officiels, date prévue distincte de l'heure réelle de réception.
