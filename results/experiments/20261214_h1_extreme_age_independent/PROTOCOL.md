@@ -1,0 +1,3 @@
+# H+1 : un expert indépendant fondé sur l'âge des extrêmes
+
+Décrire les 12 bougies Kraken H1 consécutives closes par le rang temporel du premier plus haut, du premier plus bas, et la position de la clôture dans le canal. Baselines : mêmes deux âges renversés dans le temps (position finale inchangée), arbre sur position seule. Expert arbre profondeur 2, au moins 128 exemples par feuille, poids de classes équilibrés TRAIN, prédiction indépendante à 0,5 (pas de décalage sur CUT, dont seuil inchangé). Repli CUT si trou, et comparaison totale plus comptage des bascules au-dessus de la marge de 0,019784912464475137 déjà gelée par VALID. TRAIN 2017–19 / 2020, mesures appariées 2020/21, Brier descriptif et borne mensuelle seed 42. Aucune réserve ni retouche des labels.
