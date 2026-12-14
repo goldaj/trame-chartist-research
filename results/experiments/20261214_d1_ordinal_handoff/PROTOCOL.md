@@ -1,0 +1,3 @@
+# J+1 : passage de relais ordinal à échelles 24/48 h
+
+Transposer le test horaire, mais avec 24 et 48 bougies avant le point de prédiction quotidien. ETH/USD et BTC/USD Kraken seuls, signe du corps au seuil fixe 1 bp, second changement de leader cumulatif comme frontière. Trois caractéristiques spécifiques (signe, fraîcheur, égalités) vs trois résumés à durée fixe (cumul final, signal moyen, compte des changements plafonné), offset TWIN, pénalité logistique .03. Figer support commun des deux horizons de grammaire, et un second bras qui ne peut agir hors émission (caractéristiques centrées seulement sur TRAIN émis). TRAIN 2017–19, moniteurs 2020/21. Aucune ouverture de réserve.
