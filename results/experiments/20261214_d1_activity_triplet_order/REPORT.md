@@ -1,0 +1,3 @@
+# J+1 : des triplets mieux ordonnés ne suffisent pas à battre TWIN
+
+Les changements de signe dans quatre triplets actifs donnent **57,020 % contre 56,696 %** TWIN en 2020, mais la borne basse vaut −2,39 points. En 2021 le même TRAIN donne **55,570 % contre 55,838 %** (12 réparations, 13 dégâts) ; les témoins permutation et déséquilibre donnent 55,020 % et 54,470 %. Réentraîner en 2020 mène à 53,335 % en 2021, là encore sous TWIN. En 2021 les triplets réels et permutés changent 26 décisions avec TRAIN long ; leur différence d'ordre est réelle, pas le gain directionnel. Les scores incluent le repli sur 1/366 et 3/364 jours incomplets. Rejouer `python check.py <archive Kraken XBT/USD H1 pré-2022> <sorties gelées TWIN>`. Réserve fermée.
