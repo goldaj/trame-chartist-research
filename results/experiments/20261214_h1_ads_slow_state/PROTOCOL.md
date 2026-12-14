@@ -1,0 +1,3 @@
+# H+1 : premiers états ADS avec horloge conservatrice
+
+Transférer le [pilote ADS J+1](../20261214_d1_ads_slow_state/PROTOCOL.md) aux origines horaires CUT. Dernier état admis au minuit local New York suivant le vintage et 10 jours d’exposition maximum. Niveau, pente, révision, niveau précédent, âge d’édition et âge d’observation depuis minuit local. Six corrections univariées TRAIN 2017–19, poids égal par édition, L2 .03, seuil CUT fixe, test annuel 2020/2021, Brier et Q05 par mois. Aucun réglage après lecture, aucune réserve.
