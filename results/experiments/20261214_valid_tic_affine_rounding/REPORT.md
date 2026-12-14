@@ -1,0 +1,7 @@
+# VALID — les révisions TIC ne se réduisent pas à un recalage affine
+
+Les bulletins Treasury [15 avril](https://home.treasury.gov/news/press-releases/sm980), [15 mai](https://home.treasury.gov/news/press-releases/sm1009) et [15 juin 2020](https://home.treasury.gov/news/press-releases/sm1031) révisent des mois communs. Dans chaque paire, les trois chiffres longs (ligne 21) et les trois totaux (ligne 30) sont des tests distincts. **0/4** passent le critère affine croissant exact, et **0/4** deviennent compatibles en laissant chaque chiffre varier de ±0,05 Md autour de l'arrondi imprimé.
+
+Par exemple, entre mai et juin la ligne longue de janvier et de février est révisée d'environ +1 Md dans les deux cas, mais mars est révisé de −5,5 Md : un déplacement ou une variation d'échelle communs ne conviennent pas aux trois ancres. Formellement, pour une pente positive donnée on intersecte les trois intervalles d'interception β et on impose toutes les inégalités entre borne basse et borne haute. Les bornes de pente sont évaluées en rationnels. Trois fixtures vérifient un cas compatible, un cas incompatible et un cas plat non informatif.
+
+Ne pas rebaser d'anciens mois ni imputer un nombre avant sa diffusion. Conserver innovation et révision comme deux champs. Échantillon d'un seul épisode, pas une généralité sur TIC, un effet mécaniste ou un score. Horloges conservatrices du [registre WORLD](../20261214_world_tic_cross_currency_clock/REPORT.md) inchangées. Reproduction : `python valid_tic_affine_rounding.py`.
