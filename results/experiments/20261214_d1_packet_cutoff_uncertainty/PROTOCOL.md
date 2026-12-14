@@ -1,0 +1,5 @@
+# J+1 · Stabilité des paquets au changement d'échelle du seuil
+
+Rejouer les huit segments de trois heures du pilote J+1 des paquets, mêmes trois fichiers authentifiés, UTC et médiane TRAIN 2020 non modifiée. Perturbation multiplicative gelée [0,90m ; 1,10m] autour de la médiane des amplitudes. Il s'agit d'une bande de sensibilité, ni d'une valeur estimée du risque ni d'une marge de confiance de cours. Relative plutôt qu'un point de base pour garder une variation proportionnelle au seuil de trois heures.
+
+Dans chaque fenêtre 2021, énumérer toutes les catégories induites par un seuil commun dans cette bande, conformément à « égalité = type bas », puis comparer au garde qui ne vérifie que les extrémités. Compter fermetures/préfixes invariants, ouvertures certaines et ambiguïtés pour trois bras ; calculer le plafond des seules erreurs TWIN accessibles lorsque strict et dépassement sont tous deux invariants mais diffèrent. Comparer à l'écart nominal, ni fit ni sélection de seuil. Précontrôle UTC local, même cohorte appariée, aucun calcul de prix futurs, aucune valeur ou sortie par jour publiée. Réserve 2022–26 intacte, un fil CPU ≤60 s, verrou D1.
