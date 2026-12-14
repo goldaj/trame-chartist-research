@@ -1,0 +1,3 @@
+# H+1 : le signe neutre de USDC/USDT explique-t-il le joint ?
+
+Geler train 2020, monitor 2021 avant lecture des résultats ; cible BTC H+1, 24 bougies antérieures par canal avec une heure de garde, repli CUT si donnée manquante. Reprendre le protocole trois actifs H+1 mais remplacer PAXG par USDC/USDT sans le qualifier de numéraire or. Même lissage, métriques et pénalisation que le test trois actifs. Nouveau témoin : fréquence du signe zéro d'USDC/USDT seule sur 24 heures, centrée et normalisée en TRAIN, injectée par un seul coefficient. Autres contrôles : signe d'USDC/USDT permuté dans la fenêtre, facteur séparé et joint régularisé, dernier symbole seulement. Pas de sélection sur MONITOR, réserve 2022–2026 fermée.
