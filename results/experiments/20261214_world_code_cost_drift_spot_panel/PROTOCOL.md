@@ -1,0 +1,3 @@
+# WORLD : contribution des états de paire à la dérive du coût de code
+
+Audit sans réponses : BTC/ETH, BTC/USDC, ETH/USDC (Binance Spot H1), 2020 et 2021. Rejouer le même alphabet A/B/C/D selon l’ordre des marchés fixé et couts −2, −1, +2, +1 ; neutres à zéro. Affecter par mois UTC. Calculer contribution exacte de chaque lettre à la moyenne, variance et pente par semestre, couverture concordance/désaccord. Vérifier si une asymétrie moyenne annuelle est déjà prévue quand le coût par lettre et le nombre de signes concordants varient. Ne pas changer le code H+1 ni ajuster de modèle. Ce diagnostic ne fixe pas de correction ; si l'on recentre ultérieurement, seule la pente TRAIN peut être utilisée.
