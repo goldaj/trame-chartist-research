@@ -1,0 +1,5 @@
+# Protocole J1 · Mi-activité et mi-temps sur des pas de deux heures
+
+Transposer les six mouvements et le filtre des deux moitiés actives de H1, sans en retoucher la règle. Les 12 pas de 2 h précèdent le minuit UTC d'origine de TWIN, clôtures aux timestamps exacts via Bitstamp M1 daté ouverture +60 s. Code par seuil fixe ±11 pb (1 pb de H1 × racine de 120, arrondie), puis à la clôture du sixième mouvement non nul : contraste des trois premiers contre trois derniers, et témoin à mi-temps (coupure entière inférieure). Comparer au signe du solde sous la même activation. Exclure des activations une demi-fenêtre sans activité ; ne pas exclure la date de prévision, où TWIN est conservé quand contexte incomplet. Compter inversions strictes et verdicts non nuls.
+
+TRAIN 2017–20, MONITOR 2021, sources SHA Bitstamp et TWIN; coefficients [0, ±.01, ±.02] et ancrage symétrique inchangés. UTC trois fixtures, trois troncatures du futur, contrôle de la masse signée entre coutures. Blocs circulaires 7 j à 5/95%, graine 911, 1000 tirages. Pas de données ni d'ajustement en réserve, aucun signal de réception ni rentabilité.
