@@ -1,0 +1,5 @@
+# Les triplets gardent le même signe, mais réagissent autrement à un choc
+
+Sur **15 625** chemins d’amplitude variable, **14 816** fronts de rang ; à ces dates, rang et signe de la moyenne concordent toujours dans cet univers. Quand le pas de plus forte amplitude augmente de deux unités, à date fixe : le rang change **882** fois (682 inversions strictes, 200 neutralisations), la moyenne **1 190** fois (546 inversions strictes, 644 neutralisations). Le rang change moins souvent, mais **inverse plus souvent** : annoncer une meilleure robustesse sans préciser la métrique serait erroné.
+
+En ne gardant que les signes des pas à la même date, le solde de rang tomberait sous le seuil initial dans 1 800 cas ; 256 rangs deviennent franchement opposés, 610 neutres. La normalisation et la résistance aux chocs sont donc des hypothèses distinctes de la valeur prédictive. Ne pas promouvoir le rang comme nouvelle lettre courante sur ce stress : la différence vient de la réaction au contre-factuel, pas des premières lettres des vrais chemins. Rejeu `python check.py`, aucun marché ni ajustement.
