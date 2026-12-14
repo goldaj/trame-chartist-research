@@ -1,0 +1,7 @@
+# WORLD · Le risque des options USO reste distinct du prix WTI ou Brent
+
+Protocole préalable e84505cafe0d1852286d185885701f78a7a80122. [Table FRED OVXCLS](https://fred.stlouisfed.org/data/OVXCLS) : 1 305 dates de semaine 2017–21, 1 261 numériques, avec empreintes dans result.json. Comme GVZ, OVX répète le niveau précédent les 2 avril et 24 décembre 2021, jours absents du VIX ; on ne les traite pas comme deux nouveaux événements. L’intersection avec VIX, GVZ, VXTLT conserve **1 255 séances, 1 250 transitions conformes**.
+
+[Cboe](https://www.cboe.com/us/indices/dashboard/ovx/) mesure une volatilité implicite à 30 jours à partir des options sur USO. Le jour où le WTI à l’échéance la plus proche passe sous zéro ([EIA, 20 avril 2020](https://www.eia.gov/todayinenergy/detail.php?id=43495)), le niveau OVX est multiplié par 2,36 par rapport à la séance précédente ; le lendemain, encore par 1,44. Ce ne sont ni des rendements WTI, ni des rendements Brent. En outre, le [formulaire USO d’avril](https://www.sec.gov/Archives/edgar/data/1327068/000117120020000302/i20277_uso-8k.htm) rappelle les annonces du 16, 21, 22 et 24 avril et fixe une nouvelle répartition de maturités à mettre en œuvre les 27–29 avril. Une variation d'OVX pendant cette période se rapporte donc à un ETF dont l’exposition évoluait ; ne pas assimiler l’épisode à une mesure constante du contrat de mai.
+
+Qualification de valeurs et du calendrier, pas de certification de l'heure de réception historique. Les valeurs brutes ne sont pas publiées, aucune prévision ni ouverture de réserve.
