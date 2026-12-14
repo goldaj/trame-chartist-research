@@ -1,0 +1,3 @@
+# J+1 : réplication du token d'activité des mèches sur un jour UTC entier
+
+Sur les 24 bougies Kraken closes à chaque minuit, comparer mèche asymétrique × rang du nombre d’exécutions, mèche × rang du volume, rotation de 12 h des rangs d'activité et mèche moyenne seule. Rang centré normalisé par demi-longueur, OHLC en log, zéro si étendue nulle. Repli TWIN pour fenêtre lacunaire ; évaluer sur toutes origines communes 2020/2021, TRAIN 2017–19 puis 2020, un coefficient ridge 0,03 sans intercept. Mesures : direction équilibrée, Brier, corrections/dégâts et borne appariée mensuelle. Ne pas utiliser un jour qui se termine après la date de fit ni réserver un sous-groupe après lecture des labels. Pas de réserve ni nouveau marché.
