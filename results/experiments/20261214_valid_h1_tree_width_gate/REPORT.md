@@ -1,0 +1,5 @@
+# L’amplitude ne sélectionne aucun régime de correction H+1
+
+**0 cellule sur 6** admise par le filtre gelé. Les trois cellules CUT haussier ont 1 517, 1 178 et 569 désaccords en 2020, mais leurs bornes Wilson (39,20 %, 40,43 %, 36,23 %) sont toutes sous 50 %. Les cellules CUT baissier ont seulement 33, 29 et 24 désaccords, trop peu pour être admises. Prendre une cellule après observation de 2021 aurait changé la règle : dans le tertile central CUT baissier, l’arbre aurait réparé 38 erreurs sur 60, mais c’est rétrospectif et non reproductible comme choix à date avec ce filtre.
+
+En 2021 (8 759 origines), **53,813 % CUT et routeur**, **52,358 %** pour l’arbre non filtré. Aucune bascule en réel, placebo dégénéré par construction. L’amplitude seule et la taille de l’échantillon ne résolvent pas le ciblage. Pas de nouveau seuil ni de promotion. Rejouer avec les arguments du [diagnostic arbre](../20261214_valid_h1_tree_menu_increment/REPORT.md), réserve fermée.
