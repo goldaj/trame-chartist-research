@@ -1,0 +1,5 @@
+# WORLD · WTI spot : une cible qui peut traverser zéro
+
+Qualifier la série [EIA Cushing WTI spot FOB](https://www.eia.gov/dnav/pet/hist/RWTCD.htm) via l’export public FRED DCOILWTICO borné au 31 décembre 2021, sans confondre spot EIA, futur NYMEX et dérivés Hyperliquid. Compter les dates observées, les jours sans valeur sur le calendrier de l’export, les niveaux non positifs, et les transitions qui rendent le retour log non défini ou changent le signe du rendement en pourcentage rapporté à une base négative. Même série, comparer différence brute directionnelle, transformation monotone asinh à échelle égale à la médiane des niveaux positifs d’avant 2019, ratio symétrique sans signe de dénominateur. Examiner aussi combien de fenêtres de douze observations sont incompatibles avec un retour log.
+
+Aucun modèle : une date observée par l’EIA ne prouve ni une publication instantanée, ni les vintages ni une fenêtre exécutable. Les différences de calendrier restent explicites, notamment +1 ou fin de semaine. Publier empreinte et agrégats, pas de cours individuels ni lecture de 2022–26, aucun ordre.
