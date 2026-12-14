@@ -1,0 +1,3 @@
+# VALID : numéraire PAXG et aire croisée BTC–ETH
+
+Binance 2021 BTCUSDT, ETHUSDT, PAXGUSDT, archives mensuelles vérifiées par empreintes. Trois séries sur la même grille H1, sans trous et sans lire de clôture 2022. Sur les six derniers rendements log en pb, comparer token du premier passage de l’aire signée à ±400 et ±1 600 pb² entre cotation USDT et cotation synthétique en PAXG. Tester le témoin ratio BTC/ETH inchangé et la décomposition exacte des aires croisées, puis changer seulement de numéraire PAXG en le retardant d’une heure (même masque). Compter changements d’existence, de sens et de temps. La disponibilité réelle au moment de la clôture reste à documenter, PAXG n’est pas spot or ; aucun label ni ajustement.
