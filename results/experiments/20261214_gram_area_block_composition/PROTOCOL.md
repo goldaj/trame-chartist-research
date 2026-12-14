@@ -1,0 +1,3 @@
+# GRAM : composition exacte de l’aire, perte du premier passage
+
+Trois blocs contigus de deux pas bidimensionnels sur la grille (0,0),(±1,0),(0,±1). Résumé par bloc : sommes des deux axes et aire interne. Vérifier l’associativité du résumé (aire croisée entre sommes) contre toutes séquences fines. Comparer premier franchissement ±2 à temps fin avec frontière de blocs seule en utilisant l’aire cumulée exacte à chaque frontière. Compter omissions et changements de date/signe, chercher deux chemins aux mêmes trois résumés mais aux premiers passages différents. Pas de prix ni de cibles.
