@@ -1,0 +1,5 @@
+# J+1 : l’amplitude change les lettres, mais détériore le transfert
+
+En 2021, TRAIN 2017–19, degré réel **53,628 %**, degré unitaire au même front **56,095 %**, TWIN **55,838 %** sur 364 jours. 361 fenêtres complètes ferment pour chaque bras ; 75 degrés et 19 décisions divergent entre réel et unitaire. Le degré réel apporte 4 réparations et 12 dégâts (Q05 −3,465 points), l’unitaire 3/2 (Q05 −0,516). Émission seule est constante sur TRAIN et reproduit TWIN. Brier réel 0,249624, plus bas que TWIN 0,249992 malgré le sens moins précis.
+
+En 2020, degré réel 57,581 % contre 56,696 % TWIN (8 réparations/5 dégâts, Q05 −0,665). Cette amélioration apparente disparaît en 2021 ; TRAIN limité à 2020 : réel 52,480 %, unitaire 54,506 %, tous deux sous TWIN. Même cadence ne veut pas dire même nombre de bascules. Aucun bras retenu, aucune réserve. Rejeu `python check.py <Kraken_H1_pre_2022> <TWIN_pre_2022>`, empreintes fixées.
