@@ -1,0 +1,3 @@
+# Gel GRAM · Les pas nuls sont-ils transparents pour un rythme ?
+
+Énumérer les 3^8 mots à gestes -1/0/+1. Le parseur lit la liste des impulsions non nulles ; fermeture au premier triplet d’impulsions en alternance stricte, à condition que l’écart entre première et dernière soit ≤3 unités. Comparer horloge physique et horloge en nombre d’impulsions, en rapportant chaque fermeture sur l’instant physique où sa dernière impulsion arrive. Témoin : aucune limite d’âge, sur même texte. Compter intersections, avance et retraits, donner un contre-exemple et contrôler que le dernier geste lu suffit. Différencier un zéro observé d’une minute manquante (non admise dans cette expérience). Aucun marché ou ajustement.
