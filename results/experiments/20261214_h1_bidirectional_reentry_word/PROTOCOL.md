@@ -1,0 +1,5 @@
+# H+1 — Le mot exige deux retours de côtés opposés
+
+Même plage de l'heure précédente et mêmes 12 fermetures 5 min que le [test du premier retour](../20261214_h1_range_reentry_first_side/PROTOCOL.md). Un retour est le passage d'une lettre extérieure à une lettre 0. Le premier retour arme le parseur, puis un retour de l'autre côté ferme le mot ; token = signe du premier côté si le mot se ferme, zéro sinon. Témoins : premier retour quel qu'il soit, deux retours sans exiger des côtés opposés (même signe du premier), et occupation extérieure simple. Collision constructive à même nombre de lettres mais fermeture opposée ou absente (agencer 2+, deux −, deux 0). Décompter retour brut, fermeture stricte et témoin au même horizon. 
+
+Refaire exactement la tête autonome à un champ, C=1, équilibrée, fit TRAIN M1 2016 uniquement, test 2021 strict apparié CUT, fenêtre et cibles complètes, ignorer la minute qui ferme l'année suivante. Même graine 20261214, 2048 tirages par semaines UTC pour l'IC directionnel descriptif. Brier et réparations/dommages, aucune promotion. Ni accès réserve ni prix/prévisions par origine publiés. Empreintes du précédent protocole inchangées.
