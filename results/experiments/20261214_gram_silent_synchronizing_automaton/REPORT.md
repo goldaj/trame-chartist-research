@@ -1,0 +1,7 @@
+# GRAM · Les silences et les mouvements effacent ensemble l'état de départ
+
+Sur **59 049 mots ternaires**, l'automate à cinq niveaux ferme **55 081** fois. Dans **1 130** cas, ni la version mouvements seuls ni la version silences seuls ne ferme ; dans **2 488** cas, c'est l'inverse. Sur le support commun, l'automate ferme plus tôt que le premier témoin **9 292** fois et plus tard **12 066** fois. L'ajout d'un canal ne fait donc pas qu'avancer la clôture.
+
+À histogramme, extrémités, transitions et sorties des deux témoins identiques, **982 groupes** contiennent à la fois des mots fermés et ouverts. Exemple : `---0--+-++` ferme au pas 6 alors que `---0-++--+` reste ouvert ; le témoin sans silence ferme au pas 5 et le témoin silence seul reste ouvert dans les deux cas. C'est l'ordre d'interaction qui change la frontière.
+
+Le calcul complet et l'intervalle de ses deux extrêmes coïncident à chaque pas : toute lettre agit par une application croissante, donc le nouveau minimum et le nouveau maximum sont les images des anciens. Les extrêmes suffisent pour certifier un singleton sans tenir cinq états concurrents. Autre simplification : le niveau de première fermeture est **déjà donné par le dernier symbole** (−→0, silence→2, +→4), car une seule transition ne peut fusionner deux états distincts qu'à ces points. Ce champ ne doit pas compter comme information indépendante. Aucune valeur prédictive ni donnée de marché testée. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
