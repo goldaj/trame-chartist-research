@@ -1,0 +1,3 @@
+# GRAM · Front de contradiction entre trois voix ordinales
+
+Une lettre est l’un des six ordres stricts possibles de trois voix A, B, C ; cinq lettres. À chaque lettre, cumuler marges A>B, B>C et C>A par vote ±1. Émettre au premier cycle de majorité strict (trois marges de même signe), orienter le token par le signe du cycle. Témoins : premier consensus strict sans exiger cycle, première égalité Borda des trois voix après trois lettres, règle fréquence seule ignorant l’ordre des lettres (diagnostic en fin de fenêtre, non causal avant). Rechercher collisions cycle/aucun cycle à même sac de lettres et durée, contrôler sens sous échange de deux voix et préfixe immuable, comparer signe de cycle au vote A>B de la dernière lettre. Pas de BTC/fit/réserve.
