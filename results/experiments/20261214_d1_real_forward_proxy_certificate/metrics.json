@@ -1,0 +1,145 @@
+{
+  "n": 365,
+  "source_days": [
+    229,
+    229
+  ],
+  "common_days": 229,
+  "events": 228,
+  "baseline": 0.5569759057862165,
+  "arms": {
+    "ten_naive": {
+      "overlap": 1,
+      "normal": {
+        "n": 13,
+        "errors": [
+          2,
+          2
+        ],
+        "ceiling": 0.5679414768971941
+      },
+      "extra_day": {
+        "n": 13,
+        "errors": [
+          1,
+          3
+        ],
+        "ceiling": 0.567806284924593
+      }
+    },
+    "nominal_naive": {
+      "overlap": 2,
+      "normal": {
+        "n": 31,
+        "errors": [
+          6,
+          6
+        ],
+        "ceiling": 0.5898726191191492
+      },
+      "extra_day": {
+        "n": 31,
+        "errors": [
+          6,
+          7
+        ],
+        "ceiling": 0.5925464159105931
+      }
+    },
+    "residual_naive": {
+      "overlap": 35,
+      "normal": {
+        "n": 104,
+        "errors": [
+          16,
+          25
+        ],
+        "ceiling": 0.6687646457970319
+      },
+      "extra_day": {
+        "n": 104,
+        "errors": [
+          20,
+          25
+        ],
+        "ceiling": 0.6800006008532116
+      }
+    },
+    "ten_robust": {
+      "overlap": 0,
+      "normal": {
+        "n": 0,
+        "errors": [
+          0,
+          0
+        ],
+        "ceiling": 0.5569759057862165
+      },
+      "extra_day": {
+        "n": 0,
+        "errors": [
+          0,
+          0
+        ],
+        "ceiling": 0.5569759057862165
+      }
+    },
+    "nominal_robust": {
+      "overlap": 0,
+      "normal": {
+        "n": 1,
+        "errors": [
+          0,
+          0
+        ],
+        "ceiling": 0.5569759057862165
+      },
+      "extra_day": {
+        "n": 1,
+        "errors": [
+          0,
+          0
+        ],
+        "ceiling": 0.5569759057862165
+      }
+    },
+    "residual_robust": {
+      "overlap": 1,
+      "normal": {
+        "n": 11,
+        "errors": [
+          3,
+          2
+        ],
+        "ceiling": 0.570750465661239
+      },
+      "extra_day": {
+        "n": 11,
+        "errors": [
+          4,
+          2
+        ],
+        "ceiling": 0.573559454425284
+      }
+    },
+    "any_robust": {
+      "overlap": 1,
+      "normal": {
+        "n": 11,
+        "errors": [
+          3,
+          2
+        ],
+        "ceiling": 0.570750465661239
+      },
+      "extra_day": {
+        "n": 11,
+        "errors": [
+          4,
+          2
+        ],
+        "ceiling": 0.573559454425284
+      }
+    }
+  }
+}
