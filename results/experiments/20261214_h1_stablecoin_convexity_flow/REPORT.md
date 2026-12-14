@@ -1,0 +1,5 @@
+# Le flux USDC/USDT vers le pair ne prédit pas mieux BTC
+
+Sur **8 759 heures**, **8 734** ont deux bougies adjacentes admissibles ; **3 640** présentent un flux acheteur orienté vers le pair du stablecoin relatif (41,68 % du support). Le bras principal fait **52,683 %** contre **53,813 % CUT** : **823 corrections, 907 dégradations**. Sur le même masque, le flux retardé fait **53,318 %**, le rendement de bougie fait **52,909 %** (seulement 2 449 votes non nuls), et le signe inverse fait **52,210 %**. Le plafond avec seulement les corrections du bras principal atteint **57,562 %** sur le benchmark global, encore sous 60 %. Aucun fit ni promotion.
+
+[Archives officielles Binance](https://data.binance.vision/?prefix=data/spot/monthly/klines/USDCUSDT/1h/), douze empreintes dans [metrics.json](metrics.json), trois lignes rejetées, clôtures retardées d'au moins une heure. Le ratio taker-buy quote/volume quote mesure la pression d’une paire, pas des entrées nettes de dollars. Rejeu `OPENBLAS_NUM_THREADS=1 python replay.py RACINE_REFERENCE`. Réserve fermée ; aucun résultat par cas.
