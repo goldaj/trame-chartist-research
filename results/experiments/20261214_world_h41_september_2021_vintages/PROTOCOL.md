@@ -1,0 +1,3 @@
+# WORLD : millésimes Fed H.4.1 de septembre
+
+Cinq éditions consécutives du 2 au 30 septembre, même table et colonnes qu’en août ; reprendre le 26 août comme comparateur, ne pas interpoler. Vérifier rapprochement de la variation moyenne et décomposition du total reverse repo, compter les signes contradictoires. Signaler les annotations éditoriales et la différence publication/fin du trimestre, indépendamment de toute analyse de prix. CSV et validation de transcriptions des rendus officiels, heure prévue distincte de l'heure réelle de réception. Aucun marché, fit ni réserve.
