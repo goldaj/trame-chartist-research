@@ -1,0 +1,1 @@
+Reprendre le mot top 12 / 24 bougies Kraken closes à UTC. Remplacer le départage dernier par premier ou par valeur invariante sous tous les choix possibles, zéro si ambigu (compteur distinct). Même score TWIN, ridge scalaire sans intercept, TRAIN 2017–19 / 2020, mêmes origines 2020/21 et bootstrap mensuel. Aucune réserve ni changement de seuil.
