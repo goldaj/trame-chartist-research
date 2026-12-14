@@ -1,0 +1,5 @@
+# VALID : six experts couvrent 96,90 % en oracle, pas en prévision
+
+Sur les **354 mêmes jours**, l’arbre de désalignement ouvre **10 des 21 erreurs** auparavant inaccessibles. Le plafond rétrospectif passe de **94,08 % à 96,90 %**, laissant onze erreurs communes. Dans les 48 jours où le menu antérieur ne diverge pas de TWIN, le nouveau bras fait 25 bascules : 10 réparations, **15 dégâts**.
+
+Le témoin à même fréquence par mois, sens TWIN et statut du menu donne **+3,094 points** en médiane (P5–95 +2,529 à +3,659), contre **+2,816** réels. Suivre le bras seulement dans cette zone donne **54,808 %**, contre **56,255 %** pour TWIN. Aucun ciblage démontré et aucune raison de promouvoir l’arbre. L'oracle connaît déjà chaque réponse ; un routeur réel ne la connaît pas. Rejouer les arguments du [diagnostic précédent](../20261214_valid_d1_channel_world_parity_union/REPORT.md), suivis du [script de désalignement D1](../20261214_d1_activity_dislocation_tree/check.py). Seed 16, 4 096 permutations. Réserve fermée.
