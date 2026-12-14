@@ -1,0 +1,7 @@
+# H+1 · Retour à bande du BTC après conversion de numéraire
+
+Pilote de couverture, pas d'ajustement. Transposition de GRAM quote_neutral_path : à une origine CUT historique 2021, inspecter les cinq clôtures horaires consécutives du BINANCE BTCUSDT et USDCUSDT déjà parues, à partir de t−4 h jusqu'à t. Excursion d'au moins 15 pb puis retour à ±5 pb (ratios exacts en Decimal). Ne retenir une activation que si le premier retour de l'ancre est exactement à t : une fermeture antérieure ne doit pas être comptée deux fois. Pas de données 2022–26.
+
+Trois bras appariés par même support : prix BTCUSDT seul, BTCUSDC synthétique (division par USDCUSDT), conversion avec série du numéraire retardée d'une heure pour distinguer l'alignement d'une perturbation ordinaire. Compter fermetures, dates nouvelles, dates retirées, désaccord de signes d'excursion aux fermetures communes. Un seul calcul des erreurs CUT accessibles sur changement de fermeture OU de signe, puis plafond oracle sur toutes les 8760 cibles. Ne pas traiter les seuils exploratoires comme nouveaux paramètres à rechercher sur le même lot.
+
+ZIP 2021 SHA officiels déjà gelés dans 20261214_h1_usdc_quote_decomposition, mêmes masques de closes Binance, aucun bar manquant imputé. Ajout d'une heure de contexte pour le témoin dès le départ. Ce sont closes de place, non horloge de réception. Même référence et hash, seuil strict. Test synthétique d'une fermeture et d'une fermeture précoce ; un CPU sous verrou, ≤60 s, aucune opération financière.
