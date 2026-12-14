@@ -1,0 +1,3 @@
+# VALID · Seuil d’identifiabilité sans lettre neutre
+
+Contrôler la preuve GRAM de longueur minimale en ôtant les zéros, parce que les signes de rendement strictement non nuls ne permettent pas les mêmes séparateurs. Pour la première série de k=2,3,4, chercher les plus petits préfixes donnant net zéro ou opposé, énumération binaire jusqu’à longueur 14. Comparer les résultats à la borne analytique : si le suffixe final est −, sur le préfixe il faut au moins k−1 au plus par bloc de + avant la fermeture ; m séparateurs négatifs offrent m+1 blocs de +. Tester explicitement l’impossibilité pour k=2 selon cette borne, et symétrie des signes. Ne pas appliquer l’hypothèse binaire à un flux non qualifié ni recommander d’allonger le timeout au marché. Aucun fit, prix ni label.
