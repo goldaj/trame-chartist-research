@@ -1,0 +1,3 @@
+# H+1 : taille moyenne des transactions, distincte du nombre
+
+Sur 12 bougies Kraken H1 consécutives closes, token = produit moyen du signe ouverture–clôture par rang centré de (volume BTC / nombre d'exécutions). Ce ratio encode une taille moyenne, pas les gros ordres individuels ni des flux d'acheteurs. Témoins unidimensionnels : ranger le nombre, le volume, et même taille moyenne avec rangs décalés circulairement de 6 h. Repli CUT commun en cas de trou, aucun traitement futur, logit scalaire ridge 0,03 sans intercept et seuil CUT. TRAIN 2017–19 / 2020, mesures sur cohorte complète 2020/21, Brier et bornes mensuelles seed 42. Aucune réserve ni ordre.
