@@ -1,0 +1,3 @@
+# GRAM : première ponctuation d’aire et changement de numéraire
+
+Simuler trois trajectoires de log-rendements entiers A,B,C sur trois pas. Aire discrète signée calculée en ligne par produit croisé de l’état antérieur et du nouveau pas, token premier passage à ±2. Comparer A,B en devise commune et A−C,B−C en numéraire C ; le log-ratio A−B est invariant. Vérifier la décomposition bilinéaire à tous préfixes ; compter les ponctuations transformées, les inversions et les dates modifiées avec témoin ratio identique. Ce test ne juge aucune devise comme numéraire meilleur et n’utilise aucun prix/label marché.
