@@ -1,0 +1,7 @@
+# H+1 : le registre BTC/ETH gagne en 2020 et échoue au transfert
+
+Sur 8 760 heures 2020, FIFO : **57,000 % contre 56,819 % CUT** (48 réparations, 32 dégradations ; Q05 de l’écart +0,054 point). Première occurrence sur la même frontière : 56,853 % ; deux pas ETH permutés : 56,944 %. Ce succès local ne transfère **pas** : 2021, 8 759 heures, FIFO 53,654 % contre 53,813 % CUT (34/48 ; Q05 −0,330) ; premier + 53,768 %, permutation 53,609 %. TRAIN limité à 2020 : FIFO 53,553 % en 2021, toujours sous CUT et sous premier +.
+
+En 2021 : 8 720 fenêtres appariées, 6 805 clôtures FIFO. Le témoin premier + ne donne une lettre directionnelle que sur 2 239 de ces frontières (autres cas simultanés), et le témoin permuté change l’heure ou l’existence du front 3 868 fois. Les contrôles ne permettent donc pas d’attribuer le léger avantage 2020 à la syntaxe seule. 88 décisions FIFO/“premier +” distinctes avec TRAIN long. Brier FIFO 0,248226 contre CUT 0,248218 en 2021. Aucun candidat retenu. L’ordre intervient sur des bougies déjà closes ; il ne représente pas une mesure de la priorité de réception des transactions. Réserve fermée.
+
+Rejouer `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python check.py <Kraken_BTC_H1_pre_2022> <Kraken_ETH_H1_pre_2022> <CUT_pre_2022>`. Empreintes dans le script.
