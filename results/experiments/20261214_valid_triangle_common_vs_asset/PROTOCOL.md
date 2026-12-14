@@ -1,0 +1,3 @@
+# VALID : distinguer devise commune et substitution d’actif
+
+Archives Binance 2021 BTCUSDT, ETHUSDT, PAXGUSDT et USDCUSDT, empreintes et 6 rendements H1 consécutifs sur l’intersection. Token triangulaire à aire ±400/1600 pb². Comparer (BTC−PAXG,ETH−PAXG) avec le même triangle après soustraction du rendement USDC aux trois séries, et avec remplacement de PAXG par USDC seul. Mesurer exactitude des égalités, masque, sens, temps. Cotation USDC synthétique, pas nouveau flux indépendant ; absence de réception attestée, aucune cible ou modélisation.
