@@ -1,0 +1,3 @@
+# GRAM : séparer horloge commune et retard propre avant de certifier un ordre
+
+Chronos synthétiques entiers : deux instants nominaux de 0 à 4, une erreur commune de −2 à +2, et deux délais propres indépendants de 0 à W. Comparer les ordres certifiables en tenant compte du décalage commun et en prenant les intervalles marginaux indépendamment, pour W=0,1,2. Énumérer tous les décalages et délais ; certifier l'ordre par signe unique ; prouver que le décalage commun s'annule dans la différence mais pas dans la clôture associée à une horloge UTC externe. Compter le nombre de faux verdicts si l'indépendance des délais est supprimée par erreur (règle naïve : ordre nominal). Fixture uniquement. Aucun marché, fit ni réserve.
