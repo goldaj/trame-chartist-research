@@ -1,0 +1,11 @@
+# TRAME · Prédire d’autres courbes, sans retirer le Bitcoin
+
+## Hypothèse à falsifier
+
+Si les mêmes règles améliorent des références simples sur un autre marché mais pas sur le BTC, le plafond est possiblement propre au corpus BTC ou à son horloge. Si elles échouent aux deux, la cause n’est pas identifiée mais on a un test plus sévère de la méthode. Il ne faut comparer ni les scores bruts sur des décennies différentes ni les fréquences artificiellement alignées.
+
+1. **Or en USD** : GLD, clôture de la part négociée NYSE/Arca, [source sponsor avec historique](https://www.spdrgoldshares.com/usa/gld/), distincte de la VL, du fixing et de PAXG. Priorité à un historique long et clos pré-2022. Cible : mouvement jusqu’à la prochaine séance, sans inventer d’observation les fins de semaine. Transfert PAXG = contrôle 24/7 séparé, jamais prolongement de GLD ni substitution à l’or physique. Si disponible, XAU/USD ou futur avec règles de roulement et horloges distinctes.
+2. **Autres actifs** : commencer par ce qui est déjà documenté et vérifiable dans l’inventaire et les gels, sans présumer des années : S&P 500 ou proxy négocié, pétrole avec distinction Brent/WTI, ZEC/ETH pré-2022 en contrôle 24/7. H+1 n’est admissible que sur des heures effectivement négociées et sourcées à cette fréquence. Les actifs uniquement couverts en réserve restent hors score.
+3. **Comparaisons** : (a) persistance/retournement, majorité équilibrée, modèle frugal sur les rendements ; (b) mêmes dates et même budget avec grammaire ; (c) pour GLD, fit long vs fit récent sur le même monitor, puis test BTC sur les mêmes dates séparément ; (d) témoins à ordre cassé ou à front identique selon la règle. Vérifier score équilibré et Brier, corrections/dégradations, blocs et changements de régime. Ne pas traiter un score indépendant de l’or comme confirmation BTC.
+
+Volet WORLD en rotation, sans changement de cadence ni suspension du BTC. Pas d’exposition des archives de données, pas d’ordres, pas de GPU ni d’ouverture 2022–26.
