@@ -1,0 +1,5 @@
+# GRAM · Modifier plus de mauvais signes que de bons n’est pas le bon objectif
+
+Le filtre local A–B–A à 5 % de bruit **répare 22 097 inversions mais modifie à tort 24 896 signes** sur les 35 000 trajectoires TEST au rythme stable. Il détériore donc l’exactitude des signes observés. Malgré cela, la prédiction du signe suivant par le parseur d’événements à 512 états passe de **96,02 % à 97,95 %**, probablement parce que de fausses frontières isolées coûtent plus au parseur que certaines erreurs restantes. À 10 % de bruit sans réajustement : **89,78 % → 92,81 %**. Le témoin à neuf signes espacés recule (95,91 % → 95,80 % à 5 %).
+
+Lorsque le tempo est redessiné à chaque changement, le parseur recule **84,97 % → 84,65 %** à 5 % et **81,28 % → 80,51 %** à 10 %. Donc le filtre ne définit pas un « meilleur signal » universel ; il change la compatibilité avec une grammaire dans un régime précis. On ne connaît les corrections exactes que grâce à la simulation ; rien n’établit ici leur transférabilité au BTC. `node run.js`.
