@@ -1,0 +1,5 @@
+# VALID : les sept décodeurs récents réduisent fortement le potentiel du menu natif
+
+Avec les réponses connues et droit de choisir indépendamment à chaque origine, CUT + sept décodeurs corrigeraient **3 387 des 9 212** erreurs accessibles au menu natif (36,8 %) sur 26 279 heures. TWIN + sept décodeurs : **193 des 469** (41,2 %) sur 1 095 jours. Plafonds rétrospectifs : **68,784 % H+1 et 72,562 % J+1**, contre 90,872 % et 97,686 % pour le menu natif testé ici. Ce sont des bornes sans erreurs introduites, pas des prévisions. Aucun décodeur ne bat réellement la référence.
+
+Toutes les réparations uniques à un seul décodeur proviennent des leaders et non des votes. Sur l’heure, le leader à 10 % apporte seul 1 404 réparations parmi les sept, mais dégrade le résultat causal complet. Réduire la sélection à ces sorties agrégées écarte 63,2 % des erreurs réparables du menu horaire et 58,8 % du quotidien, même sans limite de fréquence. La suite doit préserver des spécialistes diversifiés sans utiliser ces étiquettes MONITOR comme règle de choix. Les coïncidences de réparation sont explicitées par classe dans le JSON. Réserve fermée.
