@@ -1,0 +1,3 @@
+# GRAM · Les frontières restent-elles utiles si la marche change d’amplitude ?
+
+Rejouer les trois quantifications avec même TRAIN et réutiliser les poids. Contrôles TEST : fixture de base (1×), incréments multipliés par 2 et par 3, et recalibrage déterministe des seules frontières divisant l’état observé par la volatilité d’échelle connue (2 ou 3, pas estimée). Définition du retour fixée en unités brutes, donc label recalculé dans chaque variante. Même graine TEST pour isoler l’effet d’amplitude ; donner prévalence, précision équilibrée et rappel. Aucun score de marché ; pas de sélection ni fit TEST. L’échelle connue ne devient pas un estimateur utilisable sans étude séparée.
