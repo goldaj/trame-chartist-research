@@ -1,0 +1,3 @@
+# J+1 : arbre indépendant sur le canal des 24 dernières heures
+
+Prendre l’âge du premier plus haut, l’âge du premier plus bas, la position du dernier prix dans le canal, uniquement sur 24 bougies Kraken closes à minuit. Arbre profondeur deux, min 16 observations par feuille, poids de classes équilibrés TRAIN. Bras indépendants à seuil 0,5 : position et deux âges, position seule, et position avec les âges calculés après entrelacement fixe pairs/impairs (prix final inchangé, mêmes données). Repli TWIN en cas de trou, pas de réutilisation de son logit. TRAIN 2017–19 / 2020, support complet 2020/21, score équilibré, Brier descriptif et corrections/dégâts au-dessus d'un quintile bas de marge TWIN gelé au TRAIN 2017–19. Borne appariée mensuelle seed=42 ; pas de réserve.
