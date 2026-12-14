@@ -1,0 +1,3 @@
+# J+1 : le rang du routeur compressé serait-il suffisant avec un seuil idéal ?
+
+Rejouer les menus de quatre et sept experts du [test chronologique](../20261214_valid_d1_compressed_online_rank/REPORT.md). Les quatre sont choisis uniquement sur les labels déjà clos avant juillet 2021. Garder les scores causaux du meilleur expert actif à chaque date plutôt que la seule bascule. Sur S2, balayer a posteriori les seuils réalisables qui incluent toutes les égalités ; comparer aux corrections parfaites au même nombre de bascules. Donner les budgets 5/10/20/50/100 % des jours éligibles de chacun, leur taille et le meilleur seuil a posteriori. Cela ne sélectionne aucun seuil de production ni ne crée une confirmation ; réserve fermée.
