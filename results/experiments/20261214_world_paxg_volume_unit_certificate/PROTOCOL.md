@@ -1,0 +1,3 @@
+# WORLD · Le volume PAXG mesuré en jetons ou en USDT conserve-t-il le sens ?
+
+Appliquer le contrôle de comptabilité des volumes Binance, déjà réalisé pour ETHUSDT, à toutes archives horaires PAXGUSDT consignées en 2020/21 disponibles hors réserve. Prix implicite de tout volume, acheteur et vendeur dans l’intervalle [bas, haut] avec tolérance 2e−8 USDT, valeurs négatives/volumes nuls à part. Comparer dominance comme base/quote, fréquence et concentration des signes inversés. Titres, SHA, durées et dates UTC vérifiées ; décrire couverture par mois, sans présumer traitement historique du PAXG comme or physique. Aucun score ni données individuelles.
