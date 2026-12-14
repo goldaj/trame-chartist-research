@@ -1,0 +1,56 @@
+{
+  "counts": {
+    "examples": 625,
+    "rising_both_editions": 525,
+    "sign_change": 334,
+    "strict_reversal_rising": 139
+  },
+  "examples": {
+    "reverse_while_rising": {
+      "old": [
+        0,
+        1
+      ],
+      "new": [
+        -2,
+        2,
+        3
+      ],
+      "actual": -3,
+      "naive": 1,
+      "contamination": 4
+    },
+    "raccord_collision": {
+      "same_old": [
+        0,
+        1
+      ],
+      "same_fresh": 1,
+      "first": [
+        [
+          0,
+          1
+        ],
+        [
+          -2,
+          0,
+          1
+        ],
+        -1
+      ],
+      "other": [
+        [
+          0,
+          1
+        ],
+        [
+          -2,
+          -1,
+          1
+        ],
+        1
+      ],
+      "naive": -1
+    }
+  }
+}
