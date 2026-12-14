@@ -1,0 +1,3 @@
+# J+1 : niveau CFNAI et révisions comme états mensuels
+
+Sur les 119 éditions réconciliées, pour chaque origine UTC porter la dernière édition au plus 45 jours depuis la garde date+2. Comparer à TWIN quatre deltas logit univariés redressés sur TRAIN 2017–19, un poids total identique par édition : niveau de première lecture, révision du mois précédent disponible dans le nouveau fichier, âge depuis la garde, niveau retardé d’une édition sur les mêmes origines. L2 0,03, seuil TWIN gelé et repli pour manque. Test annuel 2020/21, score équilibré sur toutes origines, Brier, corrections et dégradations ; Q05 bootstrap par épisodes de millésime de chaque test, pas par jour. Ni seuil choisi sur test, ni calcul avant la garde, ni réserve.
