@@ -1,0 +1,3 @@
+# VALID : ajout d'un canal autonome à l'oracle parité et monde
+
+Reprendre sur 354 journées communes les trois bras parité et la variante BTC/ETH/PAXG conjointe. Ajouter uniquement l'arbre de position dans le canal Kraken, sans les âges, TRAIN 2017–19, script épinglé SHA-256 84505e552843af5fb0db2d110ae73c2aa65ad7d7138a223ce39996be415765bf. Vérifier dates, base commune et étiquettes. Chiffrer le plafond exact, les réparations nouvellement accessibles et le coût si on suit ce seul bras quand l'ancien menu ne renverse rien. Témoin du gain marginal à fréquence identique : permutation du bras ajouté parmi jours de même mois, sens TWIN et statut d'activation de l'ancien menu, 4096 tirages seed 16. Sans routage entraîné, ni retouche d'un expert, ni réserve.
