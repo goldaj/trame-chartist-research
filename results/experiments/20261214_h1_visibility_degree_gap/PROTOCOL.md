@@ -1,0 +1,3 @@
+# H+1 : la visibilité horizontale apporte-t-elle du contenu au même front ?
+
+Appliquer [la grammaire de visibilité](../20261214_gram_visibility_degree_gap/REPORT.md) aux 12 signes de bougies Kraken H1 closes. Fermer au troisième lien oblique. Coder horizontal 1/2 en −1/+1 ; témoin causal binaire de signe net au même front, et témoin d’émission seule. Un coefficient delta-logit CUT par bras, TRAIN 2017–19 / 2020, tests 2020/2021, seuil gelé et repli CUT pour données manquantes. Coder un bras sans variance sur TRAIN à zéro plutôt que l’ajuster. Rapporter séparation émissions/décisions, Brier et Q05 par blocs mensuels. Réserve fermée, aucune transaction ni donnée par date publiée.
