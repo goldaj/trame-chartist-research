@@ -1,0 +1,3 @@
+# H+1 : capacité maximale du calendrier ADS, sans valeur d’indice
+
+Sur le [calendrier ADS qualifié](../20261214_world_ads_vintage_archive/REPORT.md), supposer pour chaque date l’éligibilité au premier minuit New York suivant ; pas d’horaire de diffusion connu. Masques 12, 24 et 48 h sur CUT canonique 43 800 origines, contributions à l’union sans double compte (blocs terminaux incomplets exclus). Estimer réparations parfaites et placebo 512 échanges sans remise par mois et jour de semaine local, même nombre d’éditions, fenêtres complètes. Décompter la variation de la durée couverte due au chevauchement. Analyse uniquement théorique, sans valeur d’indice et sans modèle ; réserve fermée.
