@@ -1,0 +1,5 @@
+# GRAM · Certificat de premier retour avec ancre incertaine partagée
+
+Hypothèse : dissocier l'incertitude d'une ancre initiale (unique) de la variation des observations suivantes évite d'effacer une fermeture certaine. Fixture entière synthétique : l'ancre A appartient à {−1,0,1} pour toute la fenêtre ; les trois observations successives ont des centres dans {−3,…,3} et chacune un rayon 0 ou 1. Excursion si O−A ≥2 ou ≤−2 ; retour sur O−A = 0 strictement après la première excursion. Un résultat est (premier instant, signe de l'excursion) ou absence. Aucun redécoupage d'un préfixe.
+
+Comparer l'ensemble des résultats réalisables à un témoin qui laisse l'ancre varier indépendamment à chaque pas, mêmes marges observées. Vérifier exhaustivement inclusion, exactitude du calcul récursif contre énumération, certificat unique gagné et exemple de collision. Si l'ensemble est plus étroit mais encore pluriel, ne pas annoncer un token certain. Les intervalles synthétiques ne prétendent pas encadrer le marché ni une réception réelle. Aucun label, score, données, frais, ordre ni réserve. Un fil CPU, ≤60 s, verrou GRAM.
