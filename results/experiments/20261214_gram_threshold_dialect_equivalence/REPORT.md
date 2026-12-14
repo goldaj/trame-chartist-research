@@ -1,0 +1,7 @@
+# GRAM — Une transformation peut changer la grammaire sans ajouter de décision accessible
+
+Pour une tête à un seul champ, autoriser tous les seuils et les deux sens de pente. Les masques de décision sont alors les préfixes et suffixes du champ ordonné, sans couper les ex æquo. Si tous les masques de Y sont accessibles avec X, Y ne peut séparer aucun ex æquo de X. De plus, les ensembles de niveau supérieur de Y sont emboîtés ; deux ensembles stricts non vides qui s'emboîtent ne peuvent pas être l'un un préfixe et l'autre un suffixe de X. Ils s'ordonnent donc tous dans le même sens. Réciproquement une fonction monotone de X ne crée jamais de nouvelle coupure. Tester les deux inclusions distingue alias complet et simplification stricte.
+
+En vérification exhaustive : **59 049** paires, **849** familles identiques, **2 520** inclusions strictes dans le sens testé ; ordre et masques concordent partout. Sur **2 148** paires, les familles ne deviennent identiques que sous le sous-masque. Dans la fixture (0,1,2,3,4) et (0,3,2,1,4), retenir les indices 0,2,4 rend les familles identiques bien que le mot complet les distingue.
+
+Application : avant un nouveau fit, comparer sur le support causal commun les ordres et les ex æquo du nouveau champ et de son témoin. Une équivalence ne garantit pas les mêmes seuils ajustés, probabilités ou scores de Brier, et ne vaut pas pour des interactions ou une tête non monotone. Aucun prix ni score. Gel `3645342f286f952392c4e774eb80125e963b68b5`. Rejeu `python run.py`.
