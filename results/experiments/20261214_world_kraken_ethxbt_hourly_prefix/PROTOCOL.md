@@ -1,0 +1,3 @@
+# WORLD : extraire la paire native ETH/XBT H1 Kraken avant 2022
+
+Offset global ZIP64 2 744 943 260, partie 01 après 2 097 152 000 octets, en-tête local à 647 791 260. Copier le protocole de téléchargement XBTUSD pour le membre ETHXBT_60.csv avec cap 1 650 000 octets, HTTP 206 et borne pré-2022 stricte. Puis dénombrer les triplets synchrones (ETH/USD, XBT/USD et ETH/XBT) sur les trois préfixes vérifiés, et à titre de contrôle de source les oppositions du natif par rapport au ratio synthétique, avec tolérance de 0 ou 1 pb, sur années séparées. Pas d'imputation des trous, de redistribution, de lecture de prix post-2021 ni de CRC complet annoncé. Aucun apprentissage ni score directionnel, marché spot Kraken seulement.
