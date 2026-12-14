@@ -1,0 +1,5 @@
+# GRAM : des voix disjointes peuvent contredire le mouvement net
+
+Sur **46 656 suites de six blocs**, trois voix disjointes et de même durée émettent une majorité 35 100 fois. Elle contredit le mouvement net dans **2 298 émissions (6,55 %)** et l’union est exactement neutre dans 1 686. Exemple : (+3,−2), (+3,−2), (−3,−3) font deux voix positives et un mouvement global négatif.
+
+Le certificat conservatif à amplitudes bornées n’émet que 10 206 fois (21,88 %). En donnant le simple indicateur causal « amplitude = 1 » ou « amplitude élevée dans [2,3] » aux six blocs, il émet **30 956 fois (66,35 %)**, sans opposition à la somme et sans invalider les certificats grossiers. C’est une propriété arithmétique de ces intervalles, pas un pouvoir de prévision. Il faudrait sur marché des bornes mesurées à la clôture (ou une abstention quand elles ne sont pas attestées) et un témoin qui voit la même somme nette. Vérifier le nombre de jours où cette information change réellement une décision. Aucun accès aux années réservées.
