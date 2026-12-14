@@ -1,0 +1,3 @@
+# VALID : est-ce la date du changement ou l’occupation des experts ?
+
+Rejouer les sélections strictement causales 28/56 jours de `20261214_d1_parity_triangle_online_score` sans ajustement, mêmes 361 jours. Témoin : permuter 4 096 fois l’identité sélectionnée au sein de chaque mois, classe TWIN et disponibilité des experts; conserver le volume des décisions confiées à chacun par strate, y compris le repli. Utiliser uniquement pour juger rétrospectivement la date des changements, pas comme système en ligne. À côté du gain apparié, donner BA du routeur, quantiles et rang dans le placebo, plus la BA de l’expert fixe. Réserve fermée.
