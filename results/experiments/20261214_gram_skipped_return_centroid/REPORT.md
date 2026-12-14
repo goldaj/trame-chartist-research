@@ -1,0 +1,7 @@
+# GRAM · Le moment temporel se réduit souvent au signe du premier saut
+
+[Protocole](PROTOCOL.md) · [Code](check.js) · [Métriques](metrics.json)
+
+Aux mêmes 25 224 fronts de retour par saut (65 536 chemins), l’orientation du moment coïncide avec le premier saut sur **19 840/19 840 excursions à un seul changement de côté** dans cette grille. Pour les 5 384 excursions à changements multiples, elle concorde 1 752 fois, s’oppose 990 fois et s’annule 2 642 fois. L’information distincte s’observe donc sur une fraction étroite du support ; le moment ne mérite pas encore de remplacer le saut sur toutes les origines. Les 25 224 inversions d’ordre de l’intérieur changent exactement le signe du moment en conservant l’aire ; cela ne préserve pas nécessairement le front si on reparse.
+
+Collision effective : `+1,−2,+2,+2,−2,−1` et `+1,+2,−2,−2,+2,−1` ferment tous deux au pas 6 avec même aire, mêmes extrémités, mêmes niveaux intérieurs à permutation près et premier saut négatif ; leurs moments ont des signes opposés. Pour un transfert : si les retours multi-côtés sont assez nombreux, comparer moment et premier saut aux mêmes fronts, avec permutation de l’ordre intérieur comme contrôle et sans régler sur la validation. Le résultat d’alias à un seul changement est borné à ces fixtures, pas un théorème général. Aucun BTC ni fit ni réserve. Rejeu : `node check.js`.
