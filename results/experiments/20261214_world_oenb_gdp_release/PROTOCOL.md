@@ -1,0 +1,3 @@
+# Protocole avant récupération
+
+Vérifier deux éditions autrichiennes de juin et août 2020 qui lient séparément semaines de référence et date de publication. Récupérer uniquement l’artefact contemporain explicitement lié à la semaine 24, attester format, feuilles, bornes dates, empreinte. Ne lire aucune donnée de marché et ne pas combler les autres semaines par valeurs modernes. Isoler la rupture YoY/2019 en mars 2021 documentée par source ; pas de déduction sur l’heure de toutes les sorties. Un CPU ≤60 s, valeurs source non publiées.
