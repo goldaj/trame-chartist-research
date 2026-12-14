@@ -1,0 +1,3 @@
+# GRAM : ne pas inventer l'ordre du plus haut et du plus bas lorsqu'ils reviennent
+
+Sur les 3^6 chemins de six observations ordinales (−1,0,+1), garder tous les indices du maximum et minimum, et certifier l'ordre uniquement si la dernière occurrence d'un extrême précède la première de l'autre. Les mots plats sont une classe distincte. Comparer aux règles premier haut/premier bas et dernier haut/dernier bas à histogramme identique. Pour chaque chemin, quantifier les désaccords, vérifier inversion sous renversement du temps et sous inversion des prix, et donner un contre-exemple à mêmes extrémités, histogramme et premier ordre. Chaque token ne devient final qu'à la clôture de la fenêtre. Aucune hypothèse de microstructure ou score.
