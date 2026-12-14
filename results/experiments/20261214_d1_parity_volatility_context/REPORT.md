@@ -1,0 +1,5 @@
+# J+1 : le contexte de volatilité change d’expert, pas de décision
+
+Sur 364 origines 2020, les deux découpages (somme des carrés ou somme des amplitudes horaires du BTC Kraken) choisissent TWIN en volatilité basse et l’expert triangle synthétique en volatilité haute. L'expert choisi sans état est lui aussi le triangle synthétique. Tous les experts ont été entraînés avant 2020.
+
+Sur 361 jours communs en 2021, la moitié basse ne représente plus que **47** ou **44** jours. Les deux routeurs changent 66 ou 58 fois de règle. Pourtant les deux reproduisent exactement le score de l’expert fixe : **57,090 % contre 55,997 % pour TWIN**, 17 réparations, 13 dommages et borne basse de gain **−0,565 point**. Les replis sur TWIN n’ont modifié aucune décision directionnelle par rapport à l’expert sélectionné sans état, au vu du replay ci-joint. Ce mécanisme de volatilité absolue ne justifie pas la bascule. On peut comparer ensuite à un rang relatif de volatilité locale, sans choisir le seuil sur 2021. Aucun score confirmé à 60 %, aucun accès à la réserve. Réutilise les artefacts et les mêmes arguments que `20261214_valid_parity_synthetic_unique`.
