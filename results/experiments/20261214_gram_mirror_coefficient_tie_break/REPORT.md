@@ -1,0 +1,7 @@
+# GRAM · Deux signaux miroirs peuvent diverger à cause du départage seulement
+
+Avec une grille symétrique, les modèles engendrés par +x et −x sont exactement les mêmes. Mais le départage « plus petit |a|, puis plus petit a » peut sélectionner −a dans les deux codages, ce qui applique deux corrections opposées. Dans **2 680 des 91 854 cas** à deux classes du banc, ce simple choix change le vecteur des décisions TRAIN à score TRAIN identique. Exemple : deux cibles positives aux extrémités, marge initiale négative partout ; l’un des codages corrige la première, l’autre la dernière.
+
+Un choix à orientation canonique élimine cette différence : prendre le signe du premier signal TRAIN non nul et comparer les coefficients dans cette orientation après la priorité au plus petit module. Le signe repère s’inverse exactement sous x→−x, donc le coefficient choisi s’inverse aussi et le modèle reste identique. Si aucun signal n’est présent sur TRAIN, la priorité à zéro s’applique. Vérifié exhaustivement sur le banc.
+
+Cette précaution vaut pour de prochains essais préenregistrés. Elle n’autorise pas à remplacer l’ancien départage après avoir vu les scores, ni ne prouve que les bras miroirs du test PAXG ont divergé : ils ont ici sélectionné les coefficients opposés. Aucun flux marché testé dans cette fixture. `node run.js` · [Protocole](PROTOCOL.md) · [Métriques et exemple](metrics.json).
