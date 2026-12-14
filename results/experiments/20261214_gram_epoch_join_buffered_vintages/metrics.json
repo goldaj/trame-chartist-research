@@ -1,0 +1,113 @@
+{
+  "metrics": {
+    "orders": 720,
+    "carry_contaminated": 560,
+    "carry_wrong_final": 600,
+    "drop_no_token": 336,
+    "drop_older_final": 144,
+    "drop_later": 192
+  },
+  "example": {
+    "messages": [
+      [
+        "x",
+        "B",
+        1
+      ],
+      [
+        "x",
+        "B",
+        2
+      ],
+      [
+        "open",
+        "B",
+        0
+      ],
+      [
+        "y",
+        "B",
+        1
+      ],
+      [
+        "y",
+        "B",
+        2
+      ],
+      [
+        "y",
+        "A",
+        2
+      ]
+    ],
+    "correct": [
+      null,
+      null,
+      null,
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "carry": [
+      null,
+      null,
+      [
+        [
+          "B",
+          2
+        ],
+        [
+          "A",
+          1
+        ]
+      ],
+      [
+        [
+          "B",
+          2
+        ],
+        [
+          "B",
+          1
+        ]
+      ],
+      [
+        [
+          "B",
+          2
+        ],
+        [
+          "B",
+          2
+        ]
+      ],
+      [
+        [
+          "B",
+          2
+        ],
+        [
+          "A",
+          2
+        ]
+      ]
+    ],
+    "discard": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+}
