@@ -1,0 +1,5 @@
+# WORLD : DGS3MO et DTB3 divergent davantage sous le stress de mars 2020
+
+Sur 22 dates de mars 2020, **10** écarts non nuls, tous avec DGS3MO au-dessus de DTB3, de 1 à 5 points de base. En décembre 2021, les trois écarts mesurés allaient dans l'autre sens (−1 pb). L'écart reste supérieur à 1 pb en valeur absolue trois fois après la conversion indicative du DTB3 en rendement simple 365 sur prix d'un titre à 90 jours (résidu médian −0,028 pb, plus grand +5,069 pb). Ce calcul n'identifie pas l'origine du résidu ; l'objet de mesure et les opérations peuvent différer.
+
+Aucun écart CP 90j ne bascule de signe ni d'état neutre entre les deux références dans ce mois (17 paires AA financier, 21 AA non financier, 20 AA adossé). Cela n'est pas un argument pour joindre les deux séries en continu ni utiliser leur date comme horloge. [DTB3 (base décote)](https://fred.stlouisfed.org/series/DTB3) ; [DGS3MO (échéance constante)](https://fred.stlouisfed.org/series/DGS3MO). Le code reproduit le croisement avec les textes FRED et le CSV CP, sans redistribuer les taux. Pas de BTC ni accès à la réserve.
