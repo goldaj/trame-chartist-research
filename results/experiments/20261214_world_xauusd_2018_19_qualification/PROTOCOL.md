@@ -1,0 +1,3 @@
+# Gel WORLD · Ancienneté du bid XAU/USD
+
+Qualifier les deux millésimes déjà téléchargés, 2018 et 2019, avant de les inclure dans un TRAIN long. Même contrat que [2020–21](../20261214_world_xauusd_source_qualification/PROTOCOL.md) : format M1 bid EST fixe, inspection du ZIP et empreinte, minute monotone après retrait des seules répétitions exactes, 60 minutes par H1, grille 16 h NY, témoin 21 h UTC. Compter aussi fenêtres quotidiennes de 12 ancres ouvrières strictes, sans sauter une clôture absente. Aucun entraînement, aucune métrique prédictive. Les pages du fournisseur n’établissent pas une disponibilité historique en temps réel.
