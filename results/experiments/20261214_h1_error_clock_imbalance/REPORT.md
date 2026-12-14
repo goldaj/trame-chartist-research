@@ -1,0 +1,7 @@
+# H1 · L’âge de la dernière erreur ne corrige pas CUT
+
+Sur les **8 760 heures** de 2021, l’horloge par direction laisse **CUT à 53,807 %** : TRAIN 2017–20 retient zéro, bien que chaque heure MONITOR ait deux erreurs passées datables. Le témoin en comptant les erreurs arrive à **53,684 %** (42 réparées, 53 ajoutées), et le témoin qui inverse la chronologie de la même fenêtre à **53,625 %** (54, 70). Les intervalles appariés recouvrent zéro pour ces deux écarts. Pas de correction retenue.
+
+Sur TRAIN, 34 927 des 35 040 origines ont une fenêtre admissible. Les autres conservent la décision CUT sans changement. La fenêtre se termine une heure avant l’origine ; cinq fixtures de modification des résultats encore inconnus laissent exactement les signaux passés intacts. Le contrôle inversé utilise seulement des événements déjà connus à la date de prévision, pas une fuite transposée dans les anciens tokens.
+
+Conclusion limitée : la récence d’une erreur de chaque signe n’apporte pas de correction dans ce décodeur. Elle ne réfute pas tout signal de régime ou de calibration. Ce score porte sur 2021, aucune période réservée n’est lue. `OPENBLAS_NUM_THREADS=1 python run.py CUT.npz` · [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
