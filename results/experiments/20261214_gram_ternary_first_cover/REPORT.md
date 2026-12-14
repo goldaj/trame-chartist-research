@@ -1,0 +1,7 @@
+# GRAM — Toucher les extrêmes ne prouve pas qu’on a observé le milieu
+
+Un mot se ferme lorsqu’on a **observé** les trois bandes de son alphabet. Si l’on ignore certaines observations, la clôture est possible dès que le nombre de bandes distinctes vues plus le nombre de lettres manquantes atteint trois ; elle est certaine seulement lorsque les trois bandes sont vues. Pour le premier cas chaque manque peut couvrir une bande inédite ; pour le second, on peut toujours éviter une bande jamais observée. Le contrôle exhaustif par complétions confirme les deux frontières sur **16384** mots. 12076 ont une frontière possible différente de leur frontière certaine.
+
+Traiter la bande du milieu comme traversée dès qu’on voit les extrêmes clôt **5334** mots avant leur frontière certaine. Imputer les manquants au milieu en ferme **3906** trop tôt. Sur les **2187** mots sans trou, une duplication de chaque observation conserve l’ordre et le nombre de transitions jusqu’à clôture, mais pas la durée civile. Tous les préfixes sont vérifiés sans retoucher le passé.
+
+Ce mot n’ajoute pas de mesure de prix : c’est un filtrage différent de l’ordre des visites. Pour le tester, il faudra un témoin qui garde la portée, l’histogramme et la durée, et distinguer un saut coté d’une trajectoire échantillonnée. Aucun marché, aucun score. Protocole `cbdd1a6c394953d0e276d25cf4f15f96ca700a1d`, rejeu `python run.py`.
