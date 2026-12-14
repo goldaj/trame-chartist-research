@@ -1,0 +1,3 @@
+# WORLD : audit daté des horloges de publication du fret de Shanghai
+
+Transcrire seulement les calendriers officiels contemporains 2021 de SCFI et SCFIS, et la règle horaire officielle ; laisser séparées cotations spot et taux réglés. Contrôle : calendrier naïf chaque vendredi ou lundi. Comparer les jours réels au sens de calendrier annoncé, écarts absolus UTC et minutes H+1 où la dernière édition théorique diffère. Pour J+1, comparer à minuit UTC avec les mêmes heures annoncées. Ne pas établir de réception effective, de valeur ou de couverture commerciale. Aucun prix BTC ni fit. Une édition de bord annoncée pour le 31/12/2020 est admissible uniquement dans la comparaison de la semaine nominale du 01/01/2021.
