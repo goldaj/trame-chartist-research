@@ -1,0 +1,7 @@
+# GRAM · Il faut un repère de la phase, pas seulement une autre prédiction de direction
+
+Dans la fixture, les 24 observations voient le produit de la phase et de l’état. Retourner les deux laisse toutes les observations inchangées mais inverse la cible. Plus précisément, si la phase reste indépendante et uniforme, ce produit reste uniforme **même conditionné à un indice sur l’état**. L’ajouter à cet indice ne donne aucune information supplémentaire sur la cible. En revanche, un indice indépendant portant sur **la phase** rend possible la combinaison des deux.
+
+Sur 25 000 trajectoires contre-appariées, code de parité seul **50,00 %**, repère de phase seul **50,00 %**, repère de phase d’une fiabilité de 80 % combiné à la parité **61,94 %**. Un indice d’état à 80 % vaut **63,62 %** seul ; il vaut exactement autant dans le décodeur optimal avec la parité, puisqu’il doit l’ignorer. Forcer ce dernier indice comme orientation d’un code pourtant aligné sur la phase retombe à **50,41 %**. Le calcul optimal n’est pas une estimation entraînée sur les réponses de test : il applique la loi connue de la fixture.
+
+Conséquence pour TRAME : pour choisir un autre découpage, vérifier que l’information du repère explique **quelle règle convient** et non qu’elle donne seulement une deuxième prévision de direction. Pour le BTC, la symétrie n’est ni supposée ni démontrée ; c’est une contre-épreuve à reproduire avec un proxy causal. `node run.js`.
