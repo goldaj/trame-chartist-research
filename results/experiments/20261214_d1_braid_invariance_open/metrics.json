@@ -1,0 +1,87 @@
+{
+  "closures": [
+    211,
+    298,
+    276
+  ],
+  "changed_vs_quota": 127,
+  "reachable_errors": [
+    26,
+    24
+  ],
+  "train": 363,
+  "eligible": 365,
+  "test": 365,
+  "baseline": [
+    0.5569759057862165,
+    0.2499109546486081
+  ],
+  "baseline_eligible": [
+    0.5569759057862165,
+    0.2499109546486081
+  ],
+  "arms": {
+    "centered_pilot": {
+      "full": [
+        0.5747461395181157,
+        0.24635321185820075
+      ],
+      "eligible": [
+        0.5747461395181157,
+        0.24635321185820075
+      ],
+      "repair": 34,
+      "damage": 27,
+      "open_probability_changes": 154,
+      "open_decision_changes": 3,
+      "open_repairs": 0,
+      "open_damage": 3,
+      "diff_ci": [
+        -0.02491263440860215,
+        0.06117163885420698
+      ]
+    },
+    "duration_zero_anchored": {
+      "full": [
+        0.5859820945742955,
+        0.24626818683380344
+      ],
+      "eligible": [
+        0.5859820945742955,
+        0.24626818683380344
+      ],
+      "repair": 34,
+      "damage": 23,
+      "open_probability_changes": 0,
+      "open_decision_changes": 0,
+      "open_repairs": 0,
+      "open_damage": 0,
+      "diff_ci": [
+        -0.014908290494227993,
+        0.07320068390365116
+      ]
+    },
+    "closed_sign_zero_anchored": {
+      "full": [
+        0.5831731058102505,
+        0.24352565346763094
+      ],
+      "eligible": [
+        0.5831731058102505,
+        0.24352565346763094
+      ],
+      "repair": 34,
+      "damage": 24,
+      "open_probability_changes": 0,
+      "open_decision_changes": 0,
+      "open_repairs": 0,
+      "open_damage": 0,
+      "diff_ci": [
+        -0.016655557469986038,
+        0.07045914749036887
+      ]
+    }
+  },
+  "oracle": 0.6941807366460374,
+  "open_count": 154
+}
