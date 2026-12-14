@@ -1,0 +1,3 @@
+# WORLD · Rechercher les deux mois séparant les fenêtres d’apprentissage ETH
+
+Juin/juillet et octobre–décembre 2019 sont connus. Chercher août et septembre 2019 via API spot publique klines ETHUSDT 1h, une requête ISO bornée UTC par mois, maximum 8 s, sans clés/retry. Si payload reçu, vérifier nombre de créneaux, dates et longueurs nominales, prix positifs et continuité des dates aux jointures existantes ; aucune conversion en donnée vérifiée si erreur réseau. Ajouter des mois au corpus de signes seulement après qualification, ne pas interpoler les volumes ou en déduire une réception historique. Aucun score, aucune réserve.
