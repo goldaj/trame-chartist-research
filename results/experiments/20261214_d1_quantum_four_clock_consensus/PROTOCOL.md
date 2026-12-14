@@ -1,0 +1,3 @@
+# Protocole J+1 : quatre fenêtres de retournement
+
+Point figé 405 du panel Bitfinex ; uniquement les jours ayant les quatre créneaux UTC convenus (01, 07, 13, 19). Pour chaque fenêtre isolée, inversions à 0,1 et 1 BTC (20 rangs maximum) et aux nombres de transactions ; signe du premier retournement et dernier signe. Ne pas recoller les fenêtres. Compter la couverture à ≥1 et ≥2 émissions, l’accord des signes, les conflits et le cas où le signe est également opposé au volume net cumulé à l’émission. Une absence n’est pas un vote. Ventiler par année. Sans prix cible, scores ou ajustement. Sensibilité aux doublons de timestamp par groupement. Aucune affirmation concernant les heures non observées.
