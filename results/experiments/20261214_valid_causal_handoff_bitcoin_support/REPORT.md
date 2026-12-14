@@ -1,0 +1,7 @@
+# VALID · Le passage causal change bien les jetons sur un historique continu
+
+Sur BTCUSDT 2021, l’historique continu donne un support plus large que les mots de longueur 10. À H+1, 797 fins véritables (dont 432 sous règle « série ») et 880 timeouts ; à J+1, 110 fins (dont 55 sous « série ») et 135 timeouts. L’âge du dernier jeton change sur 3 396 des 8 541 origines H+1 et 117 des 317 origines UTC J+1.
+
+Le signe du dernier jeton diffère du net fixe sur **1 822 / 8 541** H+1 et **55 / 317** J+1. Mais à **même début et même fin**, les signes divergent dans seulement **35 / 916** H+1 et **5 / 141** J+1. Le découpage déplace donc beaucoup d’origines et crée des neutres ; un prochain essai devra séparer information à frontière fixe et changement d’horloge. L’alternance mécanique donne un troisième comparateur, pas une prévision. 
+
+Quatre clôtures non canoniques rejetées ; pas d’interpolation, remise à zéro lors des ruptures, 24 lettres de chauffe ensuite, marge d’un pas avant l’origine. Ces règles qualifient le support de la représentation et ne prouvent ni un avantage directionnel ni l’invariance à toutes les initialisations. Aucun label, aucun fit. `OPENBLAS_NUM_THREADS=1 python run.py DOSSIER_DES_12_ZIP_BTC` · [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
