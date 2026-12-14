@@ -1,0 +1,5 @@
+# ADS printemps 2020 : le dernier jour estimé précède l’édition de 3 à 11 jours
+
+Dans [l’archive officielle](https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/ads), contrôle de **11 éditions** du 1er mars au 15 avril (les dates civiles prises comme bornes ne sont pas toutes des jours d’édition), et 309 cellules numériques dans la fenêtre février–avril. Aucune valeur postérieure à la date nominale de son vintage dans le bloc. Six éditions s’arrêtent cinq jours avant leur date, deux six jours avant, trois à trois/dix/onze jours. Les dates ont été vérifiées dans la colonne du classeur, pas déduites seulement du numéro de ligne.
+
+À la date de dernière observation du vintage précédent, les **10** révisions adjacentes dépassent 0,01 point ; **2** changent le signe et la plus large atteint 16,292 points d’indice. Épisode de stress, pas une fréquence générale ou un effet sur BTC. Les observations et le millésime ne sont pas interchangeables, et l’heure de réception reste inconnue. Sortie agrégée, lecture bornée aux colonnes/lignes préspécifiées, aucune valeur d’édition réservée utilisée. Rejeu `python check.py <archive_ADS.zip>` ; SHA contrôlé.
