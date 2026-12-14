@@ -1,0 +1,3 @@
+# D1 : coupe plus conservatrice du flux Bitfinex, sans ajustement
+
+Les 43 dates 2020–21 à quatre fenêtres du pilote restent identiques. Garder quorum de trois et seuil ±1 BTC, premier passage et solde, sens direct. Comparer les coupures à −5 min (12 min observées par bloc) et −10 min (7 min observées), reprenant les deux échéances déjà fixées indépendamment dans le pilote H+1. Aucune nouvelle fenêtre, ni optimisation. Rapporter comparaison sur les mêmes jours complets et le sous-masque où les deux échéances émettent, repli TWIN ailleurs. Comparer le changement de scores à la perturbation d’horloge, sans le présenter comme mesure de réception. Aucun accès réserve, aucun nouvel ajustement.
