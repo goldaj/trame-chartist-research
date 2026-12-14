@@ -1,0 +1,7 @@
+# WORLD : 43 éditions Fed consécutives, et un retournement du compte du Trésor
+
+Les [7](https://www.federalreserve.gov/releases/h41/20211007/), [14](https://www.federalreserve.gov/releases/h41/20211014/), [21](https://www.federalreserve.gov/releases/h41/20211021/) et [28 octobre](https://www.federalreserve.gov/releases/h41/20211028/) ajoutent quatre semaines. On retrouve **16/16** variations de moyenne depuis les éditions adjacentes et **3/16** signes opposés au mercredi-à-mercredi (cumul **47/168**). Les réconciliations du total reverse repo diffèrent de 0 à 1 M$.
+
+À la première publication d’octobre, après le passage de trimestre, les reverse repos montent de **6,60 %** entre moyennes mais de **2,08 %** entre mercredis ; publication suivante, ils reculent selon les deux conventions. Pour le compte du Trésor, la moyenne publiée tombe de 197 744 M$ le 30 septembre à 77 858 M$ le 14 octobre, puis remonte à **213 291 M$** le 28 octobre. Les unités sont des niveaux, et ces écarts ne datent pas un flux ponctuel ou une surprise. Horloge Fed habituelle 20:30 UTC, réception effective non mesurée.
+
+Nombres transcrits des éditions Fed ; SHA-256 du CSV `cad57e6133ed639bd0ca377756e8390ad66bca91df964fe89b867ab69ad59ecf`, pas d'empreinte HTML. Rejouer `python check.py ../20261214_world_h41_september_2021_vintages/september.csv october.csv`. Pas de marché, fit ni réserve.
