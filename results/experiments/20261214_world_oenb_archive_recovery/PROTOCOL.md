@@ -1,0 +1,3 @@
+# Protocole avant récupération
+
+Suivre les deux anciens liens cités dans le fichier KW24 (portail corona et communiqué de lancement du 14 mai), et la route actuelle d’archive du communiqué. Tester HTTP actuel, puis éventuelles captures Internet Archive datées au plus tard 2021-12-31. Ne pas traiter une copie du communiqué comme un classeur ni un échec réseau comme une absence d'archive. Vérifier si l’horodatage de la diffusion du communiqué est attesté et garder distinct le jour de disponibilité du fichier. Aucun accès à BTC, coûts ou contact externe. Un CPU ≤60 s.
