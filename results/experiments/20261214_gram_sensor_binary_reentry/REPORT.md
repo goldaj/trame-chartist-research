@@ -1,0 +1,5 @@
+# GRAM : oublier le rang rend quelques retours reconnaissables, pas tous
+
+Sur **3 998 retours effectifs** parmi 117 649 chemins synthétiques, reconnaître simplement l'existence du retour (sans heure ni signe) donne avec la partition graduée optimale **112** cas certains à deux lectures et **620** à trois. Avec la partition alternée optimale : **318 (7,95 %)** puis **1 020 (25,51 %)**. Le témoin des premières lectures fixes alternées donne 318 et 977. Pour mémoire, exiger le tuple signé complet donnait **0** et **294** dans la version optimisée alternée.
+
+Un score « cas certains » global élevé peut être trompeur : deux lectures adaptatives alternées certifient 103 657/117 649 cas au total (88,1 %), presque tous des **non-retours**. L'avantage de savoir que le retour arrive avant de savoir quand et dans quel sens est quantifié, mais il n'autorise aucun changement de la cible BTC. Prochaine question : une mesure grossière spécifiquement liée au couloir peut-elle améliorer la reconnaissance au même nombre de symboles ? Aucun marché ni réserve. Rejeu `node run.js`.
