@@ -1,0 +1,3 @@
+# GRAM : dette de raccord
+
+Sur fixtures exhaustives quatre pas, corps et raccord ±1. Fixer la première frontière où |somme(raccord−corps)| ≥ 4, sinon état incomplet au pas 4. Token : signe de la dette à cette première frontière (ou 0). Comparer au témoin à durée et marges fixes (heure du déclenchement/incomplet, histogrammes séparés et somme totale corps+raccord) : peut-il reconstruire le signe ? Mesurer aussi le témoin du signe du premier raccord, sur les mêmes frontières. Vérifier la stabilité à la substitution de tout suffixe après émission. Cette construction n'utilise ni marché ni label et ne peut pas démontrer de gain de prévision.
