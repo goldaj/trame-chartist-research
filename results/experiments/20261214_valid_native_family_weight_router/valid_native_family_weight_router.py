@@ -80,12 +80,15 @@ def run(root,h,data,admitted,manual,static):
              oracle=float(w@(truth|eligible[keep])),ref=float(w@truth),majority_members=assess(MS>.5),majority_families=assess(FS>.5),
              majority_difference=int(((FS[keep]>.5)!=(MS[keep]>.5)).sum()),fit={})
     X=np.column_stack([b,np.abs(B-p)])
+    computed={}
     for name,F in [('baseline_margin',X),('member_fraction',np.column_stack([X,MS])),('family_fraction',np.column_stack([X,FS]))]:
         mod=make_pipeline(StandardScaler(),LogisticRegression(C=1.,max_iter=1000))
         mod.fit(F[fit],(~(b==y))[fit],logisticregression__sample_weight=wt)
         flip=np.zeros(len(y),dtype=bool)
         flip[ix]=mod.predict_proba(F[ix])[:,1]>.5
         out['fit'][name]=assess(flip)
+        computed[name]=flip
+    out["fit_family_member_difference"]=int(np.sum((computed["family_fraction"]!=computed["member_fraction"]) & keep))
     return out
 
 if __name__=='__main__':
