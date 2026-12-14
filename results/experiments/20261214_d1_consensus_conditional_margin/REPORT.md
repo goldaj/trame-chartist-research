@@ -1,0 +1,5 @@
+# J+1 : exiger un accord plus fort diminue la portée du candidat
+
+Sur les 349 dates permettant aussi le témoin de la veille, repli TWIN ailleurs sur les 364 jours. Sans exigence supplémentaire : **59,076 %** et 247 accords actifs. En imposant successivement les quartiles de force observés pendant TRAIN, on passe à **58,795 %** (172), **57,744 %** (115), **57,696 %** (64), contre **55,838 % TWIN**. Au seuil supérieur, 14 erreurs sont corrigées et sept introduites ; cette amélioration relative par changement ne compense pas la perte de portée. Les mêmes seuils appliqués à la force de la veille donnent 57,500 %, 58,025 % et 56,633 %. Aucun classement stable entre frais et veille aux seuils intermédiaires.
+
+La force est une marge de log-vraisemblances relative, non une probabilité validée. Les seuils ont été déterminés en TRAIN et ne sont pas sélectionnés en 2021 ; le meilleur reste le contrôle sans seuil sur ce masque, pas une confirmation. UTC vérifié, aucune réserve. Réplique temporelle avec données ETH plus anciennes toujours prioritaire.
