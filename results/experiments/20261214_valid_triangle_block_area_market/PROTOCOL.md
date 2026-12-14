@@ -1,0 +1,3 @@
+# VALID : blocs H2 dans le triangle BTC–ETH–PAXG
+
+Même cohorte H1 Binance 2021 à six rendements, même triangle et seuils 400 et 1600 pb². Comparer trois vues à origine identique : trace au pas fin, aire exacte aux trois frontières de deux heures (conservation de l’aire interne par bloc), aire recomposée à partir des seuls rendements H2. Contrôler identité de la composition exacte sur chaque frontière et compter pertes, inversions et nouvelles activations sur l’approximation H2. Comparaison structurelle sans cible ; ne pas assimiler approximation à un nouveau numéraire ou à latence réelle. Réserve fermée.
