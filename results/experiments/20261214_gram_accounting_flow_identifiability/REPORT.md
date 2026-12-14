@@ -1,0 +1,5 @@
+# GRAM : une variation observée ne certifie pas le sens du flux
+
+Sur 25 scénarios synthétiques, le signe du flux est certain dans **6 cas** à la lecture de la variation nette, puis **11** quand une annonce dit si une réévaluation a eu lieu. Si l'amplitude de cette réévaluation est inconnue et non bornée, les certifications chutent à **0 puis 5**. Les cinq viennent uniquement d’une absence de réévaluation explicitement attestée ; pas d’un silence du communiqué.
+
+Forcer « signe du net = flux » donne 10 erreurs sur 25. Forcer « pas de flux dès qu’une réévaluation est annoncée » en donne 16. Le token expose plutôt l’ensemble des signes compatibles et reste horodaté : la nouvelle annonce n'amende pas le token antérieur. Ces chiffres viennent de l'énumération, pas d'une fréquence observée. Le rapprochement [Main Street](../20261214_world_h41_main_street_allowance/REPORT.md) ne fournit pas de borne sur la provision ni l'identité flux + réévaluation sans résidu ; le code n'a donc pas été appliqué à cette publication comme estimateur de flux. Pas de BTC, fit ni réserve. Rejouer `python check.py`.
