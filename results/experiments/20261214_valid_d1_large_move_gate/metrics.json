@@ -1,0 +1,83 @@
+{
+  "2020": {
+    "n": 366,
+    "large_rate": 0.6612021857923497,
+    "brier": 0.2200140549121725,
+    "constant_brier": 0.2244477358286443,
+    "eligible": 57,
+    "eligible_correctable": 28,
+    "arms": {
+      "std7": {
+        "selected": 40,
+        "real_large_fraction": 0.775,
+        "auc": 0.5833111170354572,
+        "disputes": 1,
+        "candidate_repairs": 0,
+        "candidate_harms": 1,
+        "repair_capture": 0,
+        "dispute_coverage": 0.017543859649122806
+      },
+      "ridge": {
+        "selected": 31,
+        "real_large_fraction": 0.8064516129032258,
+        "auc": 0.5945081311650227,
+        "disputes": 2,
+        "candidate_repairs": 1,
+        "candidate_harms": 1,
+        "repair_capture": 0.03571428571428571,
+        "dispute_coverage": 0.03508771929824561
+      },
+      "actual_oracle": {
+        "selected": 242,
+        "real_large_fraction": 1,
+        "auc": null,
+        "disputes": 35,
+        "candidate_repairs": 17,
+        "candidate_harms": 18,
+        "repair_capture": 0.6071428571428571,
+        "dispute_coverage": 0.6140350877192983
+      }
+    }
+  },
+  "2021": {
+    "n": 365,
+    "large_rate": 0.7506849315068493,
+    "brier": 0.19026393513629142,
+    "constant_brier": 0.19187029218658277,
+    "eligible": 35,
+    "eligible_correctable": 12,
+    "arms": {
+      "std7": {
+        "selected": 88,
+        "real_large_fraction": 0.7840909090909091,
+        "auc": 0.5618432662228283,
+        "disputes": 11,
+        "candidate_repairs": 5,
+        "candidate_harms": 6,
+        "repair_capture": 0.4166666666666667,
+        "dispute_coverage": 0.3142857142857143
+      },
+      "ridge": {
+        "selected": 74,
+        "real_large_fraction": 0.7567567567567568,
+        "auc": 0.5551856902221866,
+        "disputes": 7,
+        "candidate_repairs": 3,
+        "candidate_harms": 4,
+        "repair_capture": 0.25,
+        "dispute_coverage": 0.2
+      },
+      "actual_oracle": {
+        "selected": 274,
+        "real_large_fraction": 1,
+        "auc": null,
+        "disputes": 21,
+        "candidate_repairs": 7,
+        "candidate_harms": 14,
+        "repair_capture": 0.5833333333333334,
+        "dispute_coverage": 0.6
+      }
+    }
+  },
+  "train": 1063
+}
