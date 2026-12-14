@@ -78,7 +78,7 @@ def evaluate(cohort,p):
             for name,m0 in (('native',np.ones(len(y),bool)),('shared',shared),('opposed',opp)):
                 a=np.where(m0&(A!=0),A>0,b);c=np.where(m0&(B!=0),B>0,b)
                 M0[name]=dict(first=score(a,b),terminal=score(c,b),first_vs_terminal=score(a,c))
-            H[str(yy)]=dict(n=len(y),days=K,CUT=score(b,b)['BA'],first_count=int(np.count_nonzero(A)),terminal_count=int(np.count_nonzero(B)),shared=int(shared.sum()),opposed=int(opp.sum()),modes=M0)
+            H[str(yy)]=dict(n=len(y),days=int(K),CUT=score(b,b)['BA'],first_count=int(np.count_nonzero(A)),terminal_count=int(np.count_nonzero(B)),shared=int(shared.sum()),opposed=int(opp.sum()),modes=M0)
         for k in (0,1):
             q=ref.copy();z=(s[:,k]!=0)&(year>=2020);q[I[z]]=s[z,k]>0
             all_bools.append(float((q[y0].mean()+(~q[~y0]).mean())/2))
