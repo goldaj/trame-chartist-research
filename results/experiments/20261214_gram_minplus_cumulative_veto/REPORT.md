@@ -1,0 +1,7 @@
+# GRAM · Le consensus est exactement un cumul avec veto de contresens
+
+Sur **59 049 mots** ternaires de 10 pas, la règle cumulative reproduit tous les tokens du parseur binaire : **27 018** fermetures contre **27 402** pour le simple cumul, soit **384** vetos. Pour fermer, attendre que le cumul touche ±3. Si le cumul a déjà touché le seuil 2 du **sens opposé**, ce mot ne fermera jamais ; sinon le parseur émet le signe au **pas suivant**, s'il existe. Le plus court veto observable est au pas 8 : `--+++++-`, qui atteint +3 au pas 7 après avoir atteint −2.
+
+La preuve tient à la différence de coûts binaires d(t), qui évolue par `d(t)=clip(d(t−1),−2,2)−s(t)`. Avant le premier seuil ±3, elle vaut l'opposé du cumul. Les deux états finaux conservent leurs prédécesseurs propres ; toucher le seuil opposé ±2 crée une égalité de coûts et ajoute l'autre état initial à l'histoire du futur gagnant. Au pas après ±3, les deux fins choisissent le même prédécesseur : elles se mettent d'accord si le veto n'a pas été rencontré ; sinon elles portent toutes deux les deux départs possibles, ambiguïté qui ne peut plus être supprimée par un suffixe.
+
+Cela explique les fermetures retirées au témoin simple en H+1 et J+1 sans compter le veto et le parseur comme deux grammaires distinctes. Aucun gain du pilotage précédent n'est requalifié ; le résultat est une identité de représentation. Aucun fit, prix, marché ou réserve. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
