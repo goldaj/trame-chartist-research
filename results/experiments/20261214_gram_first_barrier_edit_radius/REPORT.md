@@ -1,0 +1,5 @@
+# Un premier franchissement peut être plus ou moins fragile
+
+Énumération indépendante et DP d'accord sur **336 mots**. Sur **61 groupes** de même longueur, même histogramme, même signe et même instant de premier franchissement, **4 groupes** contiennent plusieurs rayons de stabilité. Ainsi `++++----` et `+++-+---` sortent tous deux vers le haut au deuxième pas, mais il faut respectivement **deux échanges** et **un échange** de signes opposés pour changer l'orientation ou rendre le mot ouvert. 42 mots n'ont aucune alternative admissible à histogramme fixe ; leur rayon est infini, pas une forte probabilité de prévision.
+
+La DP conserve le nombre de signes positifs, le premier état de sortie et le coût de Hamming minimal. À histogramme égal, deux positions changées par échange, donc coût/2. Le test porte sur un préfixe déjà reçu et figé. Ce champ apporte une distinction de structure, **pas** un avantage directionnel. Prochain témoin de marché : à même marge, instant de sortie et durée, vérifier si le rayon conserve assez de cas et si le signal diffère d'une permutation appariée. Rejeu `node fixture.cjs`.
