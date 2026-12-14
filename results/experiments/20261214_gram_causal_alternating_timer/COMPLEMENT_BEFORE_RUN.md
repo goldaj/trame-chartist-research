@@ -1,0 +1,1 @@
+Avant génération : ajouter un témoin d’événements à capacité nominale plafonnée à 32 états (signe, âge ≤1 /2 /3 / ≥4, segment antérieur ≤3 ou >3, flips ≤1 ou >1). Il partage la capacité de la lecture des cinq signes binaires. Le token complet demeure un bras de budget distinct.
