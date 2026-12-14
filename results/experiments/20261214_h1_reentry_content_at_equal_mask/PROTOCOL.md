@@ -1,0 +1,3 @@
+# H+1 : contenu de la réentrée à masque constant
+
+Bitstamp M1, barrières fixes 10 pb, TRAIN 2016, MONITOR 2021, mêmes heures UTC, direction de clôture à clôture. Cible et repère CUT vérifiés à t+1. Sur seules émissions, trois têtes logit équilibrées C=1, mêmes cas et poids : (1) rendement, signe terminal et amplitude du jour horaire, (2) mêmes variables plus polarité et temps effectif de réentrée, (3) mêmes variables plus côté de l'extrême visité en dernier et temps de ce dernier extrême (mêmes dimensions). Même seuil strict 0,5 ajusté nulle part ; CUT inchangé hors émission. Comparaison principale contenu vs extrêmes, puis CUT ; journaliser changements, réparations, dégradations et IC apparié par semaines. Pas de modification sur MONITOR ni consultation de la réserve.
