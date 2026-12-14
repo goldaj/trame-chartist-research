@@ -1,0 +1,3 @@
+# H+1 : transférer la borne CFNAI du calendrier quotidien à l’horloge horaire
+
+Sur 35 parutions appariées avant 2022, mêmes 43 800 origines canoniques CUT, comparer deux gardes : H1 premier minuit New York après la date confirmée (conversion UTC), et horaire nominal officiel 8 h 30 ET arrondi à l’heure suivante (sensibilité, pas de réception mesurée). Fenêtres 24 h et 72 h ; décompter origines et erreurs accessibles et calculer la borne si toutes ces erreurs sont corrigées, repli CUT ailleurs. Pour la garde conservatrice, 1 024 permutations de jours de publication au même jour de semaine dans le même mois et mêmes règles de fenêtres complètes. Ne pas utiliser les valeurs de CFNAI, pas de fit, pas de réserve.
