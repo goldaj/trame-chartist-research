@@ -1,0 +1,5 @@
+# VALID · Bande de retour au demi-diamètre de l'ancre
+
+Réplication indépendante de la fixture GRAM shared_anchor_return_certificates : 2744 fenêtres, mêmes ancres et observations entières, même seuil initial ±2. Comparer retour exact (contrôle, doit rendre les mêmes ensembles et compteurs) et une bande ±1 après excursion. Un tick, figé ici, est la demi-largeur de l'ancre ; le changement se justifie par la condition nécessaire que la bande contienne chaque ancre pour chaque réalisation du point terminal. Tester cette condition plus forte sur tous les retours certifiés : au pas k, tout point de l'intervalle de l'observation à k est à au plus 1 de toute ancre. Ce n'est pas une condition suffisante d'excursion antérieure ni d'absence de retour antérieur.
+
+Énumérer indépendamment chaque trajet d'observation et d'ancre. Mesurer fermetures certaines, éventuelles fermetures gagnées face aux ancres mobiles, absences certaines, et changements d'identité du token depuis le retour exact. Exposer un témoin synthétique par type si présent. Aucun score, modèle, label, donnée de marché ni réserve. Un cycle VALID, un fil et 60 s au plus.
