@@ -1,0 +1,5 @@
+# GRAM · Repartir après refus ou diluer le coût ?
+
+Continuer la [grammaire d’appariement](../20261214_gram_impulse_alignment/REPORT.md) sans modifier le premier lot. Sur huit pas signés d’amplitude 1–3, viser le sous-cas où le premier bloc de quatre comporte exactement deux signes de chaque côté, mais la somme des deux écarts d’amplitude appariés chronologiquement dépasse 1. Marquer le refus à la clôture du bloc, sans le réécrire. Tester à la clôture des quatre prochains pas, si deux signes de chaque côté s’y présentent également : (R) remise à zéro, coût du second bloc ≤1 ; (M) mémoire du premier, coût moyen ≤0,5 sur les quatre paires ; (I) tri local du second bloc sans ordre, coût ≤1. Même front et mêmes supports. Le modèle ne connaît pas les pas suivant le bloc au moment de matérialiser le refus ou le redémarrage.
+
+Énumérer 6^8 chemins par produit de tous les blocs de quatre, conserver les multiplicités. Rapporter inclusions, exclusivités et fixtures élémentaires, notamment une reprise après remise à zéro impossible par dilution. Aucune hypothèse prédictive et aucune valeur de marché.
