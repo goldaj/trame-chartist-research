@@ -1,0 +1,5 @@
+# Un reçu tardif peut réécrire un certificat rétrospectif
+
+Sur **2 212** combinaisons faisables de deux éléments connus, un troisième découvert plus tard et une borne, le calcul avec la série complète transforme **184** « possible » en « certain », et **54** en « impossible ». Ce sont des combinaisons synthétiques, pas des taux de marché. Exemple : A1 et B1 ont chacun une horloge dans [1,3]. Au seuil de temps 2, l'alternance est possible, non garantie. Un A2 reçu plus tard, daté de 2, force A1=1, A2=2, B1=3 et fait disparaître cette possibilité. Si A2 est daté de 4, aucun verdict ne change dans ce témoin.
+
+En production d'un token, il faut conserver **le préfixe reçu** et vérifier que le repère de réception garantit qu'aucun événement manquant ne peut encore entrer avant la borne. Dans le contre-exemple, un repère prétendant être complet à 2 serait faux. Ne pas utiliser l'ordre réalisé complet pour certifier un préfixe, ni prendre l'heure événement pour preuve de réception. Rejeu `node fixture.cjs`. Aucun prix ou score BTC.
