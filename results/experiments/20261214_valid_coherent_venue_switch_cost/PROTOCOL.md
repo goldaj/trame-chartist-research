@@ -1,0 +1,5 @@
+# VALID · Combien de changements de place faut-il pour créer un faux token ?
+
+Audit sans cibles de la cohorte appariée BTC/USD Bitstamp et BTC/USDT Binance 2021 du pilote H1 coherent_venue_return_tokens. Même 8 760 origines horaires UTC, mêmes hashes, ancres locales, seuils et cinq clôtures. Aucun modèle et aucune prévision privée requise. Construire via programmation dynamique le coût minimal en changements de place de chacun des tokens (ou absence), priorité assignée avant le premier pas, puis comparer à l'énumération des seize trajectoires possibles. Les changements après fermeture sont sans effet. Ne pas traiter une telle trajectoire comme un flux observé.
+
+Pour les résultats absents des deux chemins réels, rapporter le coût minimal par token, nombre de fenêtres, et vérifier que tout résultat inédit suppose au moins deux pas de symboles discordants. Un seul pas discordant ne fait que choisir entre deux chemins déjà présents. Rapporter séparément les nouveaux résultats sans fermeture, ceux au dernier pas, et les cas où un coût supérieur à un est nécessaire. Aucun label, score, réserve ni usage prospectif. Verrou VALID, un fil, ≤60 s.
