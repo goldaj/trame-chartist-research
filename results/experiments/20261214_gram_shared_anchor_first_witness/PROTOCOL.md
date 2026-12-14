@@ -1,0 +1,5 @@
+# GRAM · Plus courte fermeture certaine gagnée par cohérence d'ancre
+
+Suite structurelle séparée du validateur à trois pas. Bande de retour ±1, excursion ±2, ancre initiale entière dans {−1,0,1}. Rechercher une fermeture indexée et signée certaine pour tous les choix d'une ancre fixe et d'observations individuelles admissibles, mais pas pour les choix d'une ancre mobile dans les mêmes marges. Énumérer tous les mots d'intervalles entiers, centres −3 à +3, rayon 0 ou 1, jusqu'à quatre pas, inclure les préfixes de longueur 1 à 3 pour établir le minimum sur cette grille. Ne pas traiter absence certaine comme fermeture.
+
+Comparer un automate d'ensembles d'états à l'énumération indépendante sur chaque cas témoin. Hypothèse à vérifier : (−2,−2,−3,0) ferme au pas 4 négatif avec ancre fixe, mais le second pas peut fermer avec ancre mobile (première ancre 0 puis −1). Rapporter fréquence par longueur, nature du premier désaccord de témoin et un exemple exact ; distinguer portée exhaustive sur la grille et suffisance d'une construction hors grille. Aucun label, score, marché ni réserve. Un seul fil, 60 s au plus et verrou GRAM.
