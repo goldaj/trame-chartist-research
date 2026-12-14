@@ -1,0 +1,1 @@
+Comparer les documents primaires Cboe : date de diffusion initiale, éventuelle republication de valeur, fréquence actuelle et preuve historique. Ne pas simuler une horloge d'époque exacte si seule la méthodologie récente est disponible. Distinguer VXTLT, VIXTLT et VIX. Pas de scores ni de réserve.
