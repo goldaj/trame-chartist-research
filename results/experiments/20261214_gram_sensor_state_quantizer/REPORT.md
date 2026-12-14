@@ -1,0 +1,5 @@
+# GRAM : alterner le découpage dans le temps révèle plus de ruptures
+
+Sur les mêmes 117 649 chemins synthétiques et deux lectures exactes, **alterner les bornes** globalement certifie **12 348/47 546 traversées (25,97 %)**, contre **10 290/47 546 (21,64 %)** pour les bornes statiques. Choisir ces bornes à partir de la moyenne des positions compatibles précédentes ne fait pas mieux que les bornes fixes pour les vraies traversées (21,64 %), mais reconnaît mieux les non-traversées (42,71 % contre 20,12 %). L'alternance reconnaît 42,33 % des non-traversées et a le plus faible résidu d'entropie : 0,593 bit, contre 0,633 pour l'état et 0,751 pour le fixe.
+
+Le gain de **+4,33 points** sur la reconnaissance des ruptures vient ici de la répartition des mêmes symboles selon le temps, pas de l'ajout d'une mesure ou d'un regard sur l'avenir. Les tailles des trois classes grossières ont le même multiensemble, et on refait la programmation dynamique pour chaque variant. L'alternance doit donc servir de témoin sérieux aux grammaires dépendant du chemin. Pas un résultat marché ; relecture exhaustive `node run.js`.
