@@ -1,0 +1,3 @@
+# J+1 : réplication du mot de persistance sur un jour de 24 heures
+
+Utiliser la règle H+1 avec 12 heures les plus abondantes en exécutions parmi les 24 clôturées, égalités résolues par ordre chronologique stable, les dernières passent. Zéros aux heures écartées ou corps nul ; différence des plus longues suites positives et négatives, normalisée par 24. Même mot entrelacé pairs/impairs et somme des signes comme témoins. Comparer à TWIN avec même seuil, ridge scalaire sans intercept, évaluation toutes origines 2020/21 et repli pour une fenêtre trouée, TRAIN strict 2017–19 / 2020. Borne appariée mensuelle seed=42, score équilibré et Brier, corrections et dégâts en toutes variantes. Pas de réserve.
