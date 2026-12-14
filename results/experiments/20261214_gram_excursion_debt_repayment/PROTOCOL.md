@@ -1,0 +1,5 @@
+# Protocole GRAM · Excursion avec remboursement en deux temps
+
+Sur tous les mots de longueur 8 sur {−1,0,+1}, partir du niveau 0. Une baisse cumulée d'au moins deux crans depuis un maximum observé arme le guetteur haussier. Il émet au premier rebond d'au moins deux crans depuis le creux observé depuis l'armement. En miroir une hausse arme le guetteur baissier. Prendre le premier des deux événements, et un symbole distinct si simultanés. Pas de fermeture sur simple armement. La frontière est en nombre d'observations valides, non en temps civil.
+
+Témoin causable : geler le creux/pic à la minute d'armement (pas de réévaluation). Témoin de contenu à durée constante : regrouper par nombre de −1, 0, +1 et niveaux min/max/terminal sur le mot entier (descriptif exclusivement, pas prédicteur). Compter accords, changements de frontières et classes du témoin de contenu qui permettent plusieurs sorties. Contrôles : réflexion change le signe et pas la date ; aucune mutation après échéance ne peut changer ce qui a déjà été émis ; chemin monotone ne ferme aucun des guetteurs. Calcul monofil <60 s, fixture exhaustive, aucun prix, aucun fit, aucun score BTC.
