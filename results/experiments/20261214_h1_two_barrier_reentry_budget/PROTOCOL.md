@@ -1,0 +1,3 @@
+# H+1 : réentrée, budget d’erreurs et témoins à masques égaux
+
+Sur les origines communes 2021 BTC/USD M1 déjà qualifiées, événements de réentrée VAL à 10 et 25 pb, M1 et M5 fixés. Aligner clôture de la dernière bougie à t, y à t+1, comparer à CUT gelé, ne modifier aucune probabilité. Donner les erreurs disponibles par classe et plafond oracle local dans chaque masque, les erreurs uniques M1 hors M5, et un placebo des fins d’heures ayant visité les deux barrières en M1 : 50 masques sous-échantillonnés de même taille par mois, phase M1, graine fixée. Aucun fit ; score oracle explicitement non prévisionnel, sans sélection de seuil. Réserve fermée.
