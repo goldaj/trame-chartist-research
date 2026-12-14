@@ -1,0 +1,3 @@
+# Protocole avant récupération
+
+Comparer l’index allemand hebdo WAI au WEI US comme source indépendante candidate, sans test de prix. Vérifier méthode du WAI et clé officielle puis interroger uniquement semaines 2020-W21 à 2021-W51 ; test courant et test borné par startVintage/endVintage. Lire seulement en-têtes, dates, structure et empreintes ; une série contemporaine ou une seule valeur révisée par semaine ne vaut pas archive point-in-time. Pas de BTC / réserve, budget 60 s.
