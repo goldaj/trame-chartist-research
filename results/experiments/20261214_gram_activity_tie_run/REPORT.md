@@ -1,0 +1,5 @@
+# GRAM : le mot de persistance est plus sensible aux rangs égaux que la somme
+
+Sur 46 656 mots synthétiques, **18 196** ont un signe de plus-longue-suite ambigu, contre **11 190** en sommant les signes. Dans **10 092** cas, la somme est pourtant certaine ; dans **3 086**, c'est l'inverse. Comparer les départages premier/dernier ne suffit pas : **5 126** mots restent ambigus malgré leur accord.
+
+L'automate suit les heures ex æquo prises, les deux longueurs courantes et leurs records ; il reproduit l'énumération exhaustive des choix. Une heure exclue casse une suite. Cette règle évite d'attribuer une direction au courant de l'activité quand celle-ci dépend d'un départage, ou permet de conserver explicitement la convention lorsque c'est précisément l'hypothèse. Les fréquences sont celles d'une grille, **pas** des heures Kraken. Un contrôle sur données réelles doit distinguer cette grammaire des signes nets. Rejouer `python check.py`; aucun score, fit ni réserve.
