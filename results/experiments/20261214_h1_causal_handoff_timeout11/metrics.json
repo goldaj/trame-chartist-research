@@ -1,0 +1,56 @@
+{
+  "n": 4416,
+  "train_n": 4344,
+  "eligible_train": 4207,
+  "eligible_monitor": 4333,
+  "baseline": 0.5494957721168956,
+  "arms": {
+    "dynamic": {
+      "coeff": 0.02,
+      "accuracy": 0.5419703043009121,
+      "signal_nonzero": 3296,
+      "repairs": 137,
+      "new_errors": 170,
+      "interval": [
+        -0.0138294119129349,
+        -0.0017822478320552307
+      ]
+    },
+    "net": {
+      "coeff": 0.02,
+      "accuracy": 0.5433381609016201,
+      "signal_nonzero": 3132,
+      "repairs": 128,
+      "new_errors": 155,
+      "interval": [
+        -0.012428288445687889,
+        -0.00019268422431279492
+      ]
+    },
+    "alternate": {
+      "coeff": 0.02,
+      "accuracy": 0.5458767370014647,
+      "signal_nonzero": 3246,
+      "repairs": 138,
+      "new_errors": 154,
+      "interval": [
+        -0.00928580038345088,
+        0.002453192209181666
+      ]
+    },
+    "same_clock_net": {
+      "coeff": 0.02,
+      "accuracy": 0.5421990325717263,
+      "signal_nonzero": 3246,
+      "repairs": 137,
+      "new_errors": 169,
+      "interval": [
+        -0.013543125170348376,
+        -0.0013287213125284122
+      ]
+    }
+  },
+  "noncanonical": 4,
+  "sign_at_fixed_times": 50,
+  "decisions_dynamic_vs_fixed": 1
+}
