@@ -1,0 +1,3 @@
+# J+1 : état de volatilité relative, frontière quotidienne adaptative
+
+Rejouer les experts du test de volatilité absolue : TRAIN 2017–19, choix de l’expert par état sur 2020, monitor 2021. Remplacer la médiane 2020 fixe par la médiane des 28 derniers jours de volatilité réalisée, fenêtre courante exclue, au moins 20 jours valides. État au-dessus/au-dessous, séparément pour somme des carrés et des amplitudes. L’état utilise seulement les 24 mouvements déjà clôturés et le passé ; score conjoint des quatre candidats (TWIN compris) par état évalué sur les labels 2020 résolus avant 2021. Comparer à l’expert fixe choisi en 2020 et au filtre absolu sur les mêmes dates d’évaluation. Aucun accès aux années réservées.
