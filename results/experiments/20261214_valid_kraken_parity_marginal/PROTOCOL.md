@@ -1,0 +1,3 @@
+# Préenregistrement prospectif du diagnostic
+
+Rejouer les paramètres figés du pilote parité J+1 Kraken de 16h32. Sur le même calendrier 2021, apparier le consensus appris en 2017–19 et celui appris en 2020, pour chacun des deux panneaux BTC. Comptabiliser l’intersection des corrections du TWIN, les réparations uniques de chaque bras et les dégâts, la borne d’oracle de l’union. Témoin : permuter les changements du bras long parmi les origines communes par mois et direction TWIN, en conservant exactement leur nombre, sans choisir le moindre seuil. Les labels sont utilisés seulement après gel des prédictions pour mesurer l’oracle. Aucun accès à la réserve ni export par origine.
