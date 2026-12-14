@@ -1,0 +1,7 @@
+# Le panneau d’événements WEI sépare l’âge du signal et celui de l’édition
+
+175 éditions vérifiées, 89 nouveaux samedis après la première ligne et **85 révisions sans changement de référence**. Le rythme à âge égal produit 36 événements utilisables sur 75 éditions en 2020 et 44 sur 100 en 2021. À certaines éditions de 2021, le dernier signal à âge égal disponible remonte à **384 h (16 jours)** : traiter toutes les éditions comme une nouvelle pente risque de compter la même information plusieurs fois.
+
+Conversion du garde : 121 éditions à 04:00 UTC, 54 à 05:00 UTC (lendemain civil à minuit New York). **175/175** ne sont donc pas encore utilisables à minuit UTC ce jour-là ; pour J+1 à minuit UTC, première origine autorisée le jour UTC suivant. Ce garde modélise une disponibilité prudente, et ne mesure pas une réception historique. Les 174 tests de coupure et mutation de suffixe ne changent aucune ligne déjà formée.
+
+[Protocole](PROTOCOL.md) · [Code](check.py). Rejeu : `python check.py DOSSIER_DES_CINQ_ZIP CALENDRIER_TXT PANNEAU_LOCAL.csv` à partir de la [collecte publiée](../20261214_world_wei_equal_vintage/REPORT.md). Empreinte du panneau local `2c9875c2c9b830dcef173bf3e16b966159b4f4c2c606e922df5bd01da9e4c090`. Les valeurs ne sont pas publiées. Pour le prochain pilote : comparer, sur les mêmes origines et à horloge constante, première pente à âge égal, pente naïve mixte, révisions et horloge seule. Aucun BTC ni réserve utilisés.
