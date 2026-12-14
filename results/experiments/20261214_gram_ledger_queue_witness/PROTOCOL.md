@@ -1,0 +1,3 @@
+# Grand livre : témoin pile à budget identique
+
+Sur 3¹⁰ couples ternaires de cinq pas, remplacer la file FIFO par une pile LIFO ; seule la consommation de l’occurrence non rapprochée change. Comparer les temps d’émission natifs. Sur les seules clôtures FIFO, lire le témoin LIFO au même instant (non pas plus loin), en distinguant accord, opposition, absent. Vérifier que les deux règles consomment autant de paires par signe à tout préfixe et qu’une lettre émise reste stable à la réexécution après ajout de suffixe. Pas de BTC ni d’ajustement.
