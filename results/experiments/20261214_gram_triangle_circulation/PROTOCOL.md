@@ -1,0 +1,3 @@
+# GRAM : triangle de rapports, ponctuation invariante à la devise
+
+Pour A,B,C, représenter le chemin par deux logarithmes de rapports (A−C,B−C). Calculer l’aire signée et premier passage ±2. Tester les trois permutations cycliques où l’on change le sommet de référence dans le même triangle, les permutations impaires (inversion attendue du signe seul), et plusieurs trajectoires exogènes de numéraire soustraites à tous les actifs. Cas 3 pas ternaires sur les trois actifs. Vérifier dates, émissions et signes pour chaque préfixe. Prouver par bilinéarité et déterminant. Ne pas confondre changement de coordonnées et remplacement d’un actif de référence par un quatrième. Expérience synthétique uniquement.
