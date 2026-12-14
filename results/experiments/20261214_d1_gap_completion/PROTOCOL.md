@@ -1,0 +1,3 @@
+# D1 · Remplissage des niveaux sautés, 6×3 heures
+
+Transposer [H+1](../20261214_h1_gap_completion/PROTOCOL.md) à six blocs de trois heures complets (180 minutes Bitstamp chacun), de t−24h à t−6h, puis garde jusqu’à minuit UTC. Tertiles TRAIN des amplitudes non nulles des log-rendements blocs, signes inchangés. Geler le premier saut de record, pas de réarmement après sortie ; remplissage, contenu même front par signe du saut initial, premier contact et ancien bord comme témoins. Fit L2 d’un coefficient, offset/seuil TWIN, même cohorte et repli fenêtre absente ; fit 2017–19 / test 2020 et 2021, 2020 / 2021. Dates cible TRAIN strictement avant coupure. Mesures par mois appariés comme H+1. Réserve fermée.
