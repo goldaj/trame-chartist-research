@@ -1,0 +1,7 @@
+# Le vote de même signe entre les deux phases est impossible pour cette grammaire binaire
+
+Ce n’est pas limité aux mots de longueur 12. Le produit fini atteint **156 états et 312 transitions** en partant du premier signe positif ou négatif. Aucune transition ne clôt une paire de segments appariés portant le même signe non nul. L'état conserve les deux sommes et longueurs résiduelles, la parité, le dernier symbole et la clôture inutilisée du pas précédent. Chaque signe suivant est testé ; cette fermeture du graphe donne l'invariant pour toute longueur, sous le contrat ±1 et la tolérance d'une observation, pas pour des prix continus ou une autre règle.
+
+La machine reproduit les sorties exactes du rejeu sur **8 190** mots de longueurs 1 à 12. Pour les 4 096 mots de longueur 12 : 4 800 paires appariées, zéro de même signe, mais **2 674 (55,71 %) de signes opposés non nuls**. Une inversion conventionnelle du signe de la seconde phase fait de ces oppositions un accord dans un repère commun. Le premier exemple est `-+-+-` : fermetures à 4 et 5, publication au pas 5, pas au pas 4.
+
+Reproduction : `node reachability.cjs`. Un modèle ne doit pas interpréter la correction de repère comme un gain de prévision. Il faudrait vérifier séparément les zéros autorisés dans des bougies réelles (hors alphabet de cette preuve), la couverture des frontières et une ablation à dates égales. Aucun score H+1/J+1.
