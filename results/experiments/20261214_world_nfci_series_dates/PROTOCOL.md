@@ -1,0 +1,3 @@
+# NFCI : dates du paquet versus millésimes par série
+
+Comparer les options de dates du formulaire ALFRED propre à NFCI, ANFCI, risque, crédit et levier en 2020 au calendrier de paquet 221 déjà transcrit. Rapporter trous, dates supplémentaires, cohorte commune et délai de publication mesuré : ici aucun si les valeurs/horaires ne sont pas obtenus. Une option valide ne prouve pas qu’une nouvelle observation soit présente. Analyse des dates uniquement, pas de rapprochement à BTC ni de valeur de réserve.
