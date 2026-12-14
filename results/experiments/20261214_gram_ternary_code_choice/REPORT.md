@@ -1,0 +1,5 @@
+# Trois lettres : le code distingue parfois la destination au même front
+
+Sur 6 561 mots, **3 108** atteignent un rapport Markov/histogramme de 2. À frontière identique, l’ensemble des sorties préférées diffère du témoin répétition dans 2 556 cas, mais n’est **disjoint que dans 174 (5,60 % des fronts)**. Contre l’histogramme sans ordre, 576 désaccords stricts (18,53 %). Le Markov laisse à égalité plusieurs sorties dans 1 944 cas, le témoin répétition dans 2 472 ; annoncer seulement « différent » aurait largement surestimé le contenu nouveau.
+
+À durée, histogramme, nombre de répétitions et dernière lettre identiques, 45 des 198 classes présentent plusieurs ensembles de sorties, dont 42 au moins deux ensembles disjoints. Les 9 324 suffixes testés et le renommage cyclique des lettres conservent les invariants. Pour un transfert, garder les ambiguïtés et un témoin aux mêmes fronts ; ne pas convertir un ensemble en direction par départage arbitraire. Aucune valeur de marché ou prévision. Rejeu `python check.py`.
