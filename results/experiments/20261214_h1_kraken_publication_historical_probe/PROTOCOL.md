@@ -1,0 +1,3 @@
+# Kraken H+1 : publication historique distincte de l’exécution ?
+
+[PostTrade officiel](https://docs.kraken.com/api/docs/rest-api/get-post-trade) annonce temps d’exécution et temps de publication. Deux requêtes BTC/USD, exactement une minute chacune, 2016-12-01 et 2021-11-01 à 12 h UTC, 1 000 transactions au plus, délai 8 s, pas de réessai ni de téléchargement volumineux. Vérifier si une réponse exploitable contient les deux temps et des prix de l’intervalle demandé uniquement; compter volumes, doublons et délais en agrégat. Ne pas traiter une réponse vide comme absence de marché et ne pas charger les archives complètes comprenant 2022–26. Aucun score ni ordre.
