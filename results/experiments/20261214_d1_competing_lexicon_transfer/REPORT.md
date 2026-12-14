@@ -1,0 +1,7 @@
+# Les lexiques libres battent leur témoin fixe, mais pas TWIN
+
+Sur **1 779 jours**, le classifieur utilisant la grammaire dynamique donne **53,210 %** contre **51,204 %** avec la grammaire à blocs fixes et **50,926 %** avec les seuls descripteurs de base. Il reste sous **54,214 % TWIN** sur les mêmes dates, et sa perte Brier est plus haute (.25007 vs .24971 pour la coupe fixe). Les corrections et nouvelles erreurs brutes sont proches (445 et 444), sans gain équilibré : elles ne concernent pas les classes dans les mêmes proportions.
+
+La prédiction du **symbole horaire à l'intérieur des fenêtres** va dans l'autre sens : à barème synthétique constant, 82 749 unités dynamiques contre 82 471 fixes sur **40 917 transitions**, soit **0,34 % de coût en plus** ; 548 fenêtres aident et 613 desservent ce critère. Il y a 9 425 frontières dynamiques contre 8 895 fixes. Le changement de cadence et la qualité d'un token local ne suffisent donc pas à expliquer le score J+1. Ne pas transformer le +2,01 points face à un témoin faible en amélioration de référence.
+
+863 jours d’apprentissage, 1 826 labels reconstruits à l’identique et trois fixtures UTC passées, 47 fenêtres exclues (repli TWIN dans les agrégats globaux). Choix autorisé après toute transition observable, seulement pour la prochaine prédiction. [Fixture GRAM](../20261214_gram_competing_lexicon_surprise/REPORT.md) · [Métriques](metrics.json). Réserve fermée ; aucun résultat individuel publié.
