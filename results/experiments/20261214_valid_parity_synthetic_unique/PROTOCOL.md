@@ -1,0 +1,3 @@
+# VALID : recouvrement parité et corps synthétique
+
+Monitor J+1 2021 uniquement, sans réserve. Rejouer sans ajustement le consensus BIT et KRA entraîné 2020 et le bras synthétique intrabougie entraîné 2017–19 du triangle natif. Restreindre aux décisions avec entrées valides pour les deux. Face à TWIN, compter corrections communes et propres, effets négatifs, oracle rétrospectif et comparer ajouts du synthétique à 1 024 permutations de ses activations à fréquence fixe par mois et classe TWIN. Aucun fit supplémentaire ; ne pas prendre l'oracle pour une prévision. Les labels sont utilisés seulement après calcul des décisions pour mesurer les corrections.
