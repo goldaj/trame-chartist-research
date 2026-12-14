@@ -1,0 +1,10 @@
+# EUR/USD : premier historique exploitable, à condition de séparer deux horloges
+
+[Protocole](PROTOCOL.md) · [Contrôle d’intégrité](INTEGRITY_ADDENDUM.md) · [Code](check.py) · [Agrégats](metrics.json)
+
+Archive M1 2020 obtenue par le [formulaire officiel HistData](https://www.histdata.com/download-free-forex-historical-data/?/ascii/1-minute-bar-quotes/eurusd/2020). La variante bid ne mesure pas un ordre exécutable. Le premier tri strict a échoué à cause d’une heure répétée à l’identique ; les 60 doublons exacts sont retirés, sans résoudre arbitrairement de conflit. Après contrôle : 372 275 minutes distinctes. Les chiffres ci-dessous décrivent la source et ses horaires, pas un score.
+
+- **H+1 :** 6 230 heures ont au moins une minute, mais 5 859 ont les 60 minutes. Il reste 3 207 fenêtres consécutives de douze heures strictes, contre 6 229 paires d’heures observées voisines dont 54 ne sont pas séparées d’une heure.
+- **J+1 :** 258 ancres valides à 16 h New York sur 262 jours ouvrés de la grille, 254 paires vers le jour ouvré suivant sur 261, dont 204 à +24 h et 50 à +72 h pour vendredi–lundi. Les 16 h New York diffèrent du repère fixe 21 h UTC **170 fois**, sans aucune différence dans le masque de disponibilité : contrôler la couverture seule ne détecterait pas l’erreur d’heure. Le choix de 16 h est une convention d’étude, pas un fixing officiel ; les données brutes se convertissent avec [EST fixe sans changement saisonnier](https://www.histdata.com/f-a-q/).
+
+Le dépôt d’historiques déjà inventorié n’a pas été modifié. Ce fichier officiel est épinglé par SHA-256 dans les agrégats et le code, **sans prétendre qu’il est identique à la release canonique existante**. Réexécuter `python check.py EURUSD-M1-2020.zip` après téléchargement officiel, sans diffuser les données. Prochaine étape : geler l’entraînement et les témoins sur une deuxième année pré-2022, avec le prochain jour ouvré prédéfini plutôt qu’un saut après une donnée manquante. Aucun label, aucun fit, aucun ordre.
