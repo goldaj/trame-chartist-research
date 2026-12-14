@@ -1,0 +1,3 @@
+# Protocole avant récupération
+
+Deux captures indexées [du portail OeNB historique](../20261214_world_oenb_archive_recovery/REPORT.md), du 26/06/2020 et du 28/01/2021, sélection gelée. Rejeu public Wayback standard (pas la variante précédente id_), attendre au plus 22 s par capture ; vérifier l’horodatage effectivement servi avant de lire les liens. Si accessibles, dénombrer liens de téléchargements GDP/Wochen-BIP et distinguer date de capture et publication source. Ne pas traiter HTTP 200 d’une page d’erreur comme un artefact, aucune recherche de valeurs 2022–26, pas de BTC ni de contact. Un CPU, maximum 60 s.
