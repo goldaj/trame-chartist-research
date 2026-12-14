@@ -1,0 +1,3 @@
+# J+1 : transfert du veto à durée fixe
+
+Transférer le mécanisme de [H+1](../20261214_h1_deletion_veto/PROTOCOL.md) sans modifier le seuil ±3, avec les 24 bougies Kraken H1 closes à l’origine du jour UTC et TWIN comme repli et terme de logit. Même coef entre brut et filtré, même cible BTC Bitstamp et cohortes 2020/2021, TRAIN 2017–19 / 2020. Placebo annulations appariées par mois/partition TWIN, Q05 par blocs, décomptes distincts de front, veto, et changement de décision. Aucun accès à la réserve.
