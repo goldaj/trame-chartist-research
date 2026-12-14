@@ -1,0 +1,3 @@
+# WORLD : millésimes Fed H.4.1 de novembre et exceptions d'horloge
+
+Quatre éditions de novembre 2021 dans l'ordre des dates effectivement imprimées ; 28 octobre comme état antérieur. Même table/champs, rapprocher les niveaux publiés, variations et composantes. Vérifier la référence du mercredi, le basculement heure d'hiver de New York et les jours fériés (Veterans Day, Thanksgiving) contre les dates de publication, ne pas déduire une heure supposée dans une édition décalée sans preuve. Signaler toute annotation comptable. CSV transcrit depuis rendus Fed, pas de BTC ni fit ni réserve.
