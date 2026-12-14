@@ -1,0 +1,3 @@
+# Gel GRAM · Retour miroir ou retour en file
+
+Énumérer tous les mots de huit gestes d’alphabet {-2,-1,+1,+2}. Lire à 4/6/8 et émettre à la première annulation exacte des amplitudes signées de la moitié précédente, soit par pile (miroir), soit par file (même ordre). Comparer couverture, chevauchement sur le même front et premier front différent lorsque les deux émettent ; témoin contenu seul, qui exige seulement le même multiensemble des opposés. Exhaustif et synthétique : aucun cours, ajustement, signal ou cible. Vérifier préfixes et conservation des multiensembles ; publier un contre-exemple de pile seule et de file seule. Mécanisme exact, distinct du D1 à signes seuls et sans test de direction.
