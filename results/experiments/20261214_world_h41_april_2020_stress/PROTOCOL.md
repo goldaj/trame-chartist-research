@@ -1,0 +1,1 @@
+Relever cinq éditions H.4.1 du 2 au 30 avril 2020, quatre mêmes champs avec relais du 26 mars. Vérifier rapprochement de moyennes, divergences mercredi et dates de disponibilité habituelles en EDT. Conserver les annotations de changement de périmètre si elles existent. Aucun fit ni réserve et pas de conclusion de marché.
