@@ -1,0 +1,3 @@
+# CFNAI : transférer l’audit des contributions au millésime long
+
+Étendre au [raccord de 119 éditions](../20261214_world_cfnai_workbook_seam/REPORT.md) le calcul des quatre contributions, sans réinterpréter la diffusion. Contrôler identité de la somme des composantes et révision du mois précédent à l’intérieur de chaque édition. Comparer les périodes de parution 2012–2016, 2017–2019, 2020, 2021 séparément. Compensation = amplitude de la révision totale inférieure à la moitié de la somme des révisions absolues des composantes. Voir si emploi et niveau dominant s’inversent selon période ; aucun score BTC, aucun ajuste­ment, aucune réserve.
