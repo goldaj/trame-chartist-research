@@ -1,0 +1,9 @@
+# La double parité initiale est un alias ; la version stricte distingue l’ordre
+
+**Ablation décisive :** « même parité » revient à « somme paire ». La frontière de la grammaire précédente est donc celle du seuil de variation 4, bloquée jusqu’à un nombre pair de mouvements non nuls. On retrouve exactement les mêmes 15 625 verdicts de coupe ou d’expiration. Le seuil de variation utilise encore l’amplitude ; la *condition de parité* initiale n’en distingue pas les classes.
+
+Exiger les **deux compteurs pairs** change 5 280 frontières ou expirations (33,79 %) par rapport à la règle précédente ; 9 948 chemins émettent et 52 inversions strictes de signe de l’aire sont observées. Le témoin sans amplitude à quatre mouvements change 3 900 fronts et donne 514 inversions, mais sans durée égale ; ces chiffres ne classent pas la qualité prédictive. Invariance causale testée après clôture et par symétrie des signes.
+
+À même succession de signes, variation totale de la fenêtre et frontière précédente, 832 groupes sur 5 117 contiennent au moins deux fronts stricts distincts. Exemple : `[2,1,2,1,1,2]` et `[2,1,1,1,2,2]` ont aussi le même histogramme d’amplitudes et ferment tous deux au pas 4 avec les anciennes règles. La règle stricte ferme le premier au pas 4 et pas le second dans les six pas. Le nouveau découpage encode bien un ordre que la vieille parité n’encodait pas, mais n’a pas montré d’effet sur le BTC.
+
+[Protocole](PROTOCOL.md) · [Code](check.py) · [Guide de grammaire](../../../research/token_grammar/GUIDE_BONNE_GRAMMAIRE_20261207.md). `python check.py`, moins d’une seconde sur un CPU, aucune donnée ou réserve ouverte.
