@@ -1,0 +1,3 @@
+# J+1 : réplication descriptive de la divergence H.4.1 en avril
+
+Appliquer sans retouche le masque « au moins un changement de signe moyenne / mercredi » sur les quatre mêmes champs publics. Premier minuit UTC après publication comme origine, plus deux origines quotidiennes (trois jours). Comparer Q1 et avril séparément sur les jours activés, puis indiquer ce que réparer parfaitement ces jours ajouterait à TWIN sur le support complet de 1 826 jours. Témoin : toutes les éditions de la même période, repondérées par permutation exacte de même nombre d'éditions ; rien ne sélectionne une direction. Heures Fed prévues, pas réception observée ; avril transcrit, pas preuve confirmatoire. Pas de nouveau fit ni réserve.
