@@ -1,0 +1,7 @@
+# M2 : le raccord de février et mars 2021 inverse l’accélération
+
+Le [dernier H.6 hebdomadaire](https://www.federalreserve.gov/releases/h6/20210211/) est annoncé à 21 h 30 UTC le 11 février ; le [premier mensuel](https://www.federalreserve.gov/releases/h6/20210223/) à 18 h UTC le 23 février ; le [suivant](https://www.federalreserve.gov/releases/h6/20210323/) à 17 h UTC le 23 mars après le changement d’heure. Pour J+1, les premières origines UTC suivant ces horaires sont les minuits du 12 et du 24 février puis du 24 mars ; l’heure annoncée ne certifie pas la réception historique. Ne pas recréer une publication hebdomadaire entre ces dates à partir de valeurs accessibles dans une base ultérieure.
+
+M2 désaisonnalisé, croissances mensuelles non annualisées : en février, l’édition mesure janvier à **+1.602 %**. En mars, elle révise janvier à **+1.328 %** et donne février à **+1.390 %**. Comparer les deux mois dans le bulletin de mars donne une **accélération de +0.062 point**. Relier naïvement le nouveau février à l’ancien janvier et comparer aux anciennes croissances donne au contraire **-0.183 point**.
+
+Deux champs autonomes : croissance à l’intérieur du même bulletin, nouvelle révision du mois précédent. Garder la rupture hebdomadaire/mensuelle et les régimes M1 séparés. Pas d’étiquette, aucun score BTC ni interpolation. [Protocole](PROTOCOL.md) · [Calcul](check.py) · [Mesures](metrics.json).
