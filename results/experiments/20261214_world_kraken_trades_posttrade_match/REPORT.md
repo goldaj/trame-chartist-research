@@ -1,0 +1,7 @@
+# Kraken : deux champs d’horloge, mais aucune latence mesurée
+
+La [route PostTrade](https://docs.kraken.com/api/docs/rest-api/get-post-trade) reproduit les 33 transactions de la minute 2021 dans la fenêtre. Pour **33/33**, publication et exécution sont égales à la résolution de la comparaison (microseconde). Cela n’établit pas si la publication a réellement été instantanée ou si le champ historique a été reconstruit. Ne pas traiter ce zéro comme mesure de réception.
+
+[Trades](https://support.kraken.com/articles/360029077772-python-code-to-retrieve-historical-time-and-sales-trading-history-) n’a livré aucune ligne à l’intérieur de la minute testée en 2016 (HTTP 200, page contenant au moins un temps au-delà de la minute). Cela rend compatible l’absence de transactions dans cette minute avec le retour vide PostTrade, sans prouver une couverture historique de ce dernier. Trades 2021 a expiré, donc **aucune jointure validée**, ni côté attribué aux 33 opérations. Prochain test distinct : choisir une fenêtre 2016 avec activité attestée et comparer les routes, plutôt que réutiliser la minute vide.
+
+Trois requêtes bornées, aucun prix ou identifiant publié, aucun score. [Protocole](PROTOCOL.md) · [Code](world_kraken_trades_posttrade_match.py) · [Mesures](metrics.json).
