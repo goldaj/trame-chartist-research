@@ -1,0 +1,5 @@
+# VALID : la confiance du routeur change de sens d'une année à l'autre
+
+Quartiles définis sur TRAIN 2017–18 uniquement, sur origines où une bascule serait possible. Avec les retours récents, le quartile le plus confiant réparerait **49,2 %, 45,5 %, 48,8 %** des bascules horaires en 2019/2020/2021 (toujours moins de la moitié). À J+1, **50,6 %, 41,0 %, 37,9 %** : le quartile le plus confiant devance le plus bas en 2019 seulement, puis l'ordre s'inverse (56,7 % et 52,2 % dans le quartile le moins confiant). Passer toutes les bascules du quartile haut en 2021 ferait **−6,89 points équilibrés** à J+1.
+
+Le repère naïf qui privilégie la faible marge TWIN donne **47,4 %, 50,9 %, 36,0 %** dans son quartile supérieur, pas de signal stable. Ce diagnostic ne recommande pas d'inverser le score lorsque l'année ressemble à 2021 : ce serait utiliser les réponses pour reconstruire une règle. Distinguer classement fiable et nombre d'actions possibles ; les dénominateurs et l'effet équilibré de chaque quartile figurent dans le JSON. Aucun nouvel ajustement en évaluation et aucune réserve.
