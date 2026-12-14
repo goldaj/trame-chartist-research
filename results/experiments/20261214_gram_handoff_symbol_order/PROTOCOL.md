@@ -1,0 +1,3 @@
+# GRAM : part de l’ordre des symboles dans les relais
+
+Énumérer les suites de six différences ordinales dans {-2,-1,0,1,2}. Pour chaque histogramme de différences et signe du cumul final constants, mesurer les fréquences distinctes d’émission du deuxième passage de relais (égalité ignorée). Séparer cas impossible, ambigu ou inévitable selon les permutations. Témoin par nombre d’heures non neutres et signes terminaux. Comparer à l’échange de leader instantané (pas du cumul) pour isoler l’effet de la mémoire. Aucun modèle directionnel ou prix ; la fréquence uniforme des symboles est un choix de fixture.
