@@ -1,0 +1,3 @@
+# WORLD : qu’est-ce qu’une heure de stablecoin « neutre » ?
+
+Contrôle de données, pas de labels BTC. Sur les ZIP Binance Spot USDCUSDT horaires 2020/21 déjà gelés, compte par semestre des clôtures égales à l’ouverture, plage haute-basse nulle ou non, et nombre de transactions en quartiles. Decimal exact ; convertir l'amplitude en bps avec le prix d'ouverture. Comparer les deux années sans interpolation et supprimer les bougies aux dates hors fenêtre ou à durée nominale incorrecte. Les incréments affichés ne prouvent pas le tick réglementaire ni la profondeur. Déterminer si la hausse de signes neutres peut être assimilée à absence de mouvement. Rien n'est pris à partir de la réserve.
