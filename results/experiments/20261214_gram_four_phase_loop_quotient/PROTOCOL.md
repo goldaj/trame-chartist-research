@@ -1,0 +1,3 @@
+# GRAM · La boucle à quatre pas contient-elle deux rythmes ?
+
+Sur les quatre pas centrés de la boucle prix-volume, vérifier la formule d’aire exacte comme déterminant de deux sommes de pas adjacents. Sur toutes les paires de mots à quatre entiers −2…2, comparer au calcul complet des six paires après centrage exact, et tester les rotations communes et la réversion. Ajouter séparément une composante d’alternance +−+− de taille fixe : mesurer invariance du signe et du numérateur, et distinguer un changement du dénominateur L1. Trouver un cas où la normalisation change le score continu sans modifier l’aire brute. Aucun backtest, résultat des pilotes H1/J1 inchangé.
