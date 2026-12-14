@@ -1,0 +1,3 @@
+# VALID : accord de familles parité et monde
+
+Sur les 354 jours communs du diagnostic précédent, conserver exactement les trois bras non redondants de parité et le token conjoint BTC/ETH/PAXG sans retouche. Règle par jour : inverser TWIN seulement si au moins un bras parité ET le token monde proposent l'autre direction. Témoins : inversion sur monde seul, union des bras parité, inversion sur au moins deux des trois bras parité, et TWIN. Montrer réparations/dégâts, précision équilibrée et borne appariée mensuelle basse (4096, seed 42). Viser à éprouver l'accord de familles, non optimiser un quorum. Aucun nouveau fit, réexécution des sorties gelées, aucune réserve.
