@@ -1,0 +1,7 @@
+# H1 · PAXG ne départage pas utilement les deux lectures de taux réels
+
+Sur **4 416 heures** au second semestre 2021, **CUT 54,950 %**, PAXG courant **54,769 %** (12 erreurs réparées, 20 ajoutées) et PAXG retardé **54,905 %** (15/17). Le signe simple du 10 ans sur la même porte fait **55,038 %** (21/17), un écart de +0,088 point contre CUT avec intervalle par blocs incluant zéro. Le signe des extrémités est exactement son opposé lorsque la porte est ouverte : la grille symétrique sélectionne le coefficient opposé et donne ici le même résultat. Pas deux confirmations.
+
+34 éditions Treasury ouvrent la porte sous l’horloge simulée ; 17 présentes sur TRAIN et 18 sur MONITOR, dont une à cheval sur le 1er juillet. Les cibles sont séparées chronologiquement, mais cette édition partagée et le faible nombre de dates distinctes renforcent le statut exploratoire. Les 415 heures MONITOR admissibles ne sont pas 415 publications. Aucun gain PAXG.
+
+PAXGUSDT est un proxy, pas un prix historique de l’or imputé avant l’existence du jeton. L’heure de réception de la courbe au pair n’est pas attestée et le fichier publié aujourd’hui n’est pas un millésime d’époque. Aucun accès à la réserve. `OPENBLAS_NUM_THREADS=1 python run.py REAL_2021.xml DOSSIER_PAXG CUT.npz` · [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
