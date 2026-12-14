@@ -1,0 +1,3 @@
+# GRAM : le total arrondi peut lever une ambiguïté des composantes
+
+Fixture exhaustive de deux composantes non négatives par édition, exprimées en tiers d'unité, valeurs exactes de 1 à 9 tiers et arrondi au plus proche. Deux éditions, mêmes bornes, total exact = somme des composantes. Construire l'ensemble des variations possibles du premier terme à partir de ses nombres publiés, puis en ajoutant le deuxième et les totaux arrondis. Certifier signe ou égalité seulement si tous les états compatibles coïncident ; comparer au témoin soustraction des chiffres ronds. Distinguer écarts d'arrondi de rupture d'identité ; utiliser une grille sans point milieu, ne pas annoncer un résultat universel en cas d'autres conventions. Aucune mesure de marché.
