@@ -1,0 +1,3 @@
+# Routeur H+1 : plafond des seuils possibles à rang figé
+
+Rejouer les probabilités gelées du [routeur de contexte](../20261214_valid_h1_joint_context_router/REPORT.md), sans nouvel ajustement. Sur les désaccords éligibles de 2021, trier par risque d'erreur, considérer les seuils réalisables qui incluent tout un groupe d'égalités. Donner le meilleur score obtenu a posteriori et son nombre de bascules, la précision aux fractions 1, 2, 5, 10, 20, 50 et 100 % du nombre de désaccords (préfixe fini sans briser les égalités, inférieur ou égal au budget), et le contraste avec classification parfaite et même nombre maximal de bascules. Repérer si le goulet est le seuil ou l’ordre des erreurs. Aucun seuil ainsi trouvé ne sera utilisé à t ; diagnostic seulement, réserve fermée.
