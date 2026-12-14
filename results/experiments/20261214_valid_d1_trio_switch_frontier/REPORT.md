@@ -1,0 +1,7 @@
+# VALID · À J+1, 10 % de changements exigent au moins 71,31 % de corrections
+
+[Protocole](PROTOCOL.md) · [Calcul](check.js) · [Métriques](metrics.json) · [Agrégats d’entrée](../20261214_valid_d1_oracle_coalition_transfer/metrics.json)
+
+Sur 178 jours S2 2021, TWIN est à 55,738 %, et les erreurs accessibles au trio pèsent 36,464 points de précision équilibrée. Changer les décisions sur un poids équilibré de 2 % ne peut donc pas atteindre les 60 %, même sans créer d’erreur. Un budget de **5 % exige 92,62 % de corrections** parmi les changements ; 10 % exige 71,31 % ; 15 % exige 64,21 %. À 10 %, il faut récupérer 19,56 % du poids total des erreurs accessibles au trio tout en limitant les dégradations à 2,87 points. Sur 176 jours au S1, les exigences aux mêmes budgets sont 81,82 %, 65,91 % et 60,61 %.
+
+Formule : si `c=corrections+dégradations` et `g=60−TWIN`, alors il faut corriger au minimum `(c+g)/2`. Ce sont des poids équilibrés, non des proportions de jours. Ce calcul ne suppose aucun moment de changement imposé et n’entraîne aucun routeur ; il ne valide pas 60 %. À préspécifier pour le futur avant labels : présenter la courbe gain vs poids de changements avec une comparaison appariée, pas seulement la précision du meilleur seuil. Rejouer : `node check.js ../20261214_valid_d1_oracle_coalition_transfer/metrics.json`.
