@@ -1,0 +1,9 @@
+# OeNB · Premier communiqué horodaté, trois semaines renseignées en prose
+
+Le [communiqué d’origine de l’OeNB distribué par APA-OTS](https://www.ots.at/presseaussendung/OTS_20200514_OTS0069/schrittweise-erholung-der-oesterreichischen-wirtschaft-nach-tiefpunkt-ende-maerz) affiche **14 mai 2020, 10:02:42**, identifiant OTS0069. Le [catalogue de la banque centrale](https://www.oenb.at/Presse/Pressearchiv.html?category=&currentPage=33&dateFrom=&dateTo=27.01.2024&topic=) confirme date et titre ; sa page détaillée n’a pas été accessible par la recherche. Ne pas déduire une heure UTC de la seule chaîne affichée sans convention vérifiée. Le 14 mai est attesté pour ce texte, pas pour l’ensemble de la table.
+
+- **KW17–19** : le texte fournit trois ordres de grandeur par semaine explicitement nommée. La source ne donne pas de décimales. Le niveau de la dernière semaine est présenté aussi dans un scénario hypothétique sans tout le rebond de consommation ; ne pas en faire une seconde observation.
+- **KW12–16** : appréciation groupée et point bas décrit en prose, pas cinq valeurs hebdomadaires distinctes. Le cumul de pertes en euros n’est pas le taux hebdomadaire annuel.
+- **Pas de fusion** : garder séparés ces points textuels arrondis, l’édition [PDF du 5 juin et XLSX du 19 juin](../20261214_world_oenb_pdf_vintage/REPORT.md), et tout classeur éventuellement retrouvé. Si la publication n’a qu’une date prouvée, prendre le minuit viennois du lendemain comme garde, et ne pas traiter le rang de semaine comme date de disponibilité.
+
+Aucun modèle ni score. Prochaine piste : vérifier si le [support au comité des finances daté du 22 juin](https://www.oenb.at/dam/jcr%3Abe9a4093-cee1-42de-ad26-b19f06e80b8d/20200622_Finanzausschuss_Praesentation.pdf#page=9) possède des cellules chiffrées et une preuve de mise à disposition, ou répète simplement le classeur du 19.
