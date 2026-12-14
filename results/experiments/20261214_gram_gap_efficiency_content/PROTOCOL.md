@@ -1,0 +1,3 @@
+# GRAM · Trajet redondant sans changer le front
+
+Aux mêmes fermetures de [la grammaire des niveaux sautés](../20261214_gram_gap_completion/REPORT.md), du dernier niveau de la lettre de saut à la clôture du token, comparer l’efficacité non signée (distance nette / somme des amplitudes) et le nombre de demi-tours. Rechercher deux fermetures ayant même temps de saut, même front, même sens initial et final, même largeur et même déplacement net, mais efficacité distincte. Comparer efficacité à nombre de pas et nombre de demi-tours sur 6^6 fixtures ; pas de score marché. Vérifier miroir invariant et bornes exactes de l’efficacité. Zéro distance brute est exclu au front puisque la fin est intérieure.
