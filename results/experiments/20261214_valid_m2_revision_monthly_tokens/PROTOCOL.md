@@ -1,0 +1,3 @@
+# VALID : tokens mensuels M2 et révisions à date d’édition
+
+Transcrire les 24 lignes 2019–2020 « Revised / Old » de l’annexe 4 du [H.6 du 23 mars 2021](https://www.federalreserve.gov/releases/h6/20210323/). Comparer signe de croissance et signe d’accélération d’un mois au suivant, d’abord au seuil zéro, puis avec bande neutre à ±1 point de taux annualisé. Comparer chronologie des émissions 2019–2020 et borne minimale d’accès de ces révisions en mars 2021. Ne pas traiter la colonne Old comme une série de premières éditions et ne pas lire de prix ni de cibles. Publier copie numérique vérifiée, script, compte et exceptions.
