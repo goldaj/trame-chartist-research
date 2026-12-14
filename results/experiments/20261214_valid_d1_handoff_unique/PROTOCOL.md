@@ -1,0 +1,3 @@
+# VALID : réparations marginales du relais quotidien
+
+Union des réparations 2021 de la parité Bitstamp entraînée en 2020 et du triangle synthétique entraîné en 2017–19, puis ajout du relais 24 h strictement limité à ses émissions. Calcul sur l'intersection des trois supports. Comparer les nouvelles réparations à 2 048 redistributions de changements de décisions au sein des seuls jours où le relais émet, par mois et classe TWIN. Déclarer explicitement si les strates sont trop petites ou figées ; témoin secondaire de fréquence par classe TWIN seule à dates d’émission. Oracle comme capacité idéale, pas score prévisionnel. Aucune réserve.
