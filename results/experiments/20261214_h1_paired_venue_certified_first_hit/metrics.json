@@ -1,0 +1,56 @@
+{
+  "n": 720,
+  "train_n": 2880,
+  "eligible_train": 2864,
+  "eligible_monitor": 719,
+  "both": 546,
+  "both_disagree": 79,
+  "lead_vs_lag_distinct": 26,
+  "baseline": 0.5535999876382011,
+  "arms": {
+    "certified_lead": {
+      "coeff": -0.02,
+      "accuracy": 0.550919022490748,
+      "signal_nonzero": 57,
+      "repairs": 1,
+      "new_errors": 3,
+      "interval": [
+        -0.007539591898888381,
+        0.001366120218579235
+      ]
+    },
+    "same_dates_laggard": {
+      "coeff": 0.02,
+      "accuracy": 0.5521590654479993,
+      "signal_nonzero": 57,
+      "repairs": 0,
+      "new_errors": 1,
+      "interval": [
+        -0.004322766570605188,
+        0.0
+      ]
+    },
+    "nominal_lead": {
+      "coeff": 0.02,
+      "accuracy": 0.5535999876382011,
+      "signal_nonzero": 180,
+      "repairs": 6,
+      "new_errors": 6,
+      "interval": [
+        -0.008180845647557104,
+        0.007895660103242557
+      ]
+    },
+    "paired_sign_agreement": {
+      "coeff": 0,
+      "accuracy": 0.5535999876382011,
+      "signal_nonzero": 467,
+      "repairs": 0,
+      "new_errors": 0,
+      "interval": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}
