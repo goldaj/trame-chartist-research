@@ -1,0 +1,5 @@
+# GRAM : quorum en fenêtres distinctes, sans preuve d’indépendance
+
+Sur 16 000 scénarios, le signe de la somme des trois votes de fenêtre contredit le signe net des sous-blocs uniques **228 fois**. Exiger une vraie majorité de deux voix réduit les contradictions à **180**, sans les supprimer. Exiger deux voix gagnantes **disjointes** donne 3 924 émissions, zéro opposition dans ces fixtures mais 180 cas où l’union est neutre ; ce n’est donc pas un certificat d’accord strict. Avec fenêtres toutes différentes, la somme simple contredit encore le net unique 48 fois.
+
+Contre-exemple à deux votes comptés deux fois : incréments (+1,−1,−1,−1), les deux premières voix lisent chacune le premier bloc (+) et la troisième les trois premiers (−) ; la majorité retient + alors que l’union vaut −1. Avec fenêtres différentes, deux voix neutres ayant chacune vu l’unique hausse peuvent aussi laisser + alors que le bilan unique est négatif. Le résultat ne généralise pas l’absence d’opposition à d’autres longueurs ou amplitudes, et des fenêtres disjointes peuvent être très corrélées. Aucun score prédictif.
