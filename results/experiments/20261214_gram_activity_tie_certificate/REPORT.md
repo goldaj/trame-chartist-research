@@ -1,0 +1,5 @@
+# GRAM : le départage chronologique peut inventer le sens d’un panier d’activité
+
+Sur **46 656 mots synthétiques**, 27 456 ont des ex æquo qui chevauchent la coupe top 3. Dans **11 190** cas la direction n’est pas identifiée par les rangs disponibles. Choisir les premiers ou les derniers ex æquo donne des signes différents dans 7 440 cas. Même lorsqu’ils donnent le même signe, il reste **3 750** cas ambigus (un autre choix admissible conduit à l'autre signe).
+
+La somme minimale/maximale dans le groupe à la frontière donne exactement les extrêmes obtenus par énumération. On peut donc garder un signe certifié sans choisir une heure arbitraire, ou rendre la convention chronologique explicite si c'est précisément l'hypothèse étudiée. La fixture compte uniformément tous les mots, pas la fréquence des égalités dans Kraken. Le token ne suppose pas de pouvoir déduire le signe d’une exécution d’une bougie. Aucun score, fit ni réserve. Rejouer `python check.py`.
