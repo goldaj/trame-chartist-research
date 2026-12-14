@@ -1,0 +1,3 @@
+# J+1 : quorum fixe des trois familles sans connaissance de la réponse
+
+Rejouer les trois mêmes familles que VALID : joint stablecoin, excursions ouvertes jointes, dictionnaire dynamique centré. Aucun nouvel ajustement et support identique aux oracles J+1, 2021 uniquement inspecté. Quatre quorums fixés avant calcul : au moins un, exactement un, au moins deux, unanimité. Chaque nouvelle origine peut changer ou non la décision TWIN, pas de règle mensuelle. Placer les mêmes bascules dans un témoin 256 fois, conservant mois × direction TWIN × jour UTC de semaine, et calculer réparations/dommages, précision équilibrée et borne mensuelle. Le signe futur ne sert qu’à noter. Aucune promotion ni réserve 2022–26 ouverte.
