@@ -1,0 +1,5 @@
+# GRAM — Recombiner avec un budget d'erreurs
+
+Suite du [certificat sans bruit](../20261214_gram_factor_gauge_connectivity/REPORT.md). Champ binaire latent par sommet et observation égale au produit des deux signes. Ici, les observations stockées forment un graphe signé cohérent mais l'affectation vraie peut contredire jusqu'à k arêtes (k=0,1,2). Pour une paire inédite, comparer la marge exacte obtenue par énumération des signes latents et la taille de la coupure minimale séparant ses extrémités. Hypothèse : si la marge est supérieure à k, le signe est déterminé. La forme fermée ne s'applique pas si la signature stockée est incohérente. 
+
+Énumérer les 512 sous-graphes de K(3,3) avec affectation déterministe alternée ; les autres affectations cohérentes sont des changements de signe aux sommets. Témoin : compter les chemins simples avec la parité observée, sans considérer les arêtes partagées. Fixture de deux chemins avec même arête-pont. Compter certificats exacts et faux raccourcis par k. Diagnostic structurel, pas de test marché ni de règle adoptée. Traitement mono-fil ≤60 s.
