@@ -1,0 +1,3 @@
+# GRAM : passage de relais entre deux courbes
+
+Deux séries synthétiques signées sur quatre pas. À chaque pas, la série dont le cumul excède l’autre est en tête ; les égalités ne changent pas le leader mémorisé. Émettre dès le deuxième échange de leader, mémoriser le leader final et le nombre d’égalités entre échanges. Témoin à durée et valeurs terminales appariées, puis ajouter les histogrammes séparés et la suite des signes de l’écart (ablation du contenu du token). Énumérer tous les cas de pas ±1, vérifier le suffixe, puis tester si une allocation de pas entiers étendue {−1,0,1} différencie une analogie avec positions identiques. Aucun fit ni prédiction.
