@@ -1,0 +1,7 @@
+# WORLD : catalogue H.4.1 complet pour 2017–21, pas encore horloge certifiée
+
+La [page des éditions du Board](https://www.federalreserve.gov/releases/h41/default.htm) remplit sa liste à partir de [son index JSON de répertoires](https://www.federalreserve.gov/releases/h41/releaseDates.json). Le script extrait **261 archives distinctes** sur 2017–21 (52, 52, 52, 53 et 52), sans récupérer les bilans hors de cette période. Il s’agit d’un catalogue de pointeurs, pas de 261 fichiers comptables vérifiés ou d’horodatages de réception.
+
+**Le format de l’index ne suffit pas** : le 28 novembre 2019 y est rangé un jeudi, mais [le document dans ce répertoire](https://www.federalreserve.gov/releases/h41/20191128/) est daté du vendredi 29. Parmi les sept entrées dont la **clé** n’est pas un jeudi, celles du 12 novembre 2021 [coïncident avec le report Veterans Day](https://www.federalreserve.gov/newsevents/2021-november.htm) ; le lundi 28 décembre 2020 est [confirmé par le calendrier et l’édition](https://www.federalreserve.gov/newsevents/2020-december.htm). Ne pas traiter les 254 clés du jeudi comme validées par défaut.
+
+Le CSV contient l’identifiant brut et son jour nominal, gardés à part. Prochaine étape : rapprocher chaque titre/édition originale de son calendrier mensuel, maintenir une colonne de preuve séparée, signaler alias et ambiguïtés et seulement ensuite collecter les chiffres. Ce passage documente la provenance et ne change aucun résultat H+1/J+1.
