@@ -1,0 +1,3 @@
+# GRAM : quorum journalier avec observations manquantes
+
+Quatre fenêtres nommées, quorum trois votes ±1 identiques. Une absence de données peut se compléter par −1, 0 (vraie abstention) ou +1. Calculer tous les votes finaux possibles, signe certain conditionnel à émission et émission garantie. Vérifier qu’un signe ne peut être garanti sur toutes complétions qu’une fois 3 votes observés identiques, et compter la divergence quand on confond absence et abstention ou qu’on renormalise sur majorité observée. Énumérer tous les cas de quatre fenêtres. Aucun seuil modifié dans le pilote Bitfinex, aucun label ni interprétation de fréquence synthétique.
