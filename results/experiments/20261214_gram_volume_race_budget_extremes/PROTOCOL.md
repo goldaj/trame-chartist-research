@@ -1,0 +1,5 @@
+# GRAM · Les extrémités d'une bande de budget suffisent-elles à certifier le gagnant ?
+
+Reprendre la course entre deux compteurs non décroissants, sans paquets de signe inconnu cette fois. Chaque mot contient huit paquets ±1 ou ±2, signe = compteur et valeur absolue = masse. Une seule barrière commune b, identique pour les deux, dans [2,6]. Le token (premier pas, signe) ou absence est déterminé sur chaque préfixe. Comme les cumuls sont entiers, les budgets 2,3,4,5,6 couvrent aussi toutes les cellules entre entiers avec la règle « atteint ou dépasse ». Comparer tous les seuils au simple témoin qui ne regarde que 2 et 6.
+
+Énumérer 65536 mots, vérifier pour chaque préfixe si l'égalité du token aux deux extrémités suffit à certifier l'instant ET le signe. Tester séparément l'égalité du signe seul quand les temps diffèrent, rechercher une inversion et l'expliquer. Compter aussi les absences à un budget et pas à un autre, sans imputation. La bande est synthétique, pas une incertitude attestée d'une place de marché. Aucun prix, modèle, label, score ou réserve. Verrou GRAM, un fil CPU ≤60 s.
