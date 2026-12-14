@@ -1,0 +1,3 @@
+# Protocole H+1 : capacité maximale des archives aggTrades déjà acquises
+
+Inventorier les ZIP et reçus officiels enregistrés, vérifier les digests, compter jours et grappes temporelles. Chiffrer avant lecture des étiquettes la borne la plus favorable de couverture si chacune des 24 origines d’un jour était admissible, en prenant les effectifs agrégés du benchmark fixe. Ne pas traiter la taille de l’archive comme une preuve de complétude, ne pas relancer l’acquisition, ne pas classifier les y, pas d’apprentissage. Indiquer l’écart entre horloge d’exécution, agrégation et réception.
