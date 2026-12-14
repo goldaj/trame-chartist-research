@@ -1,0 +1,3 @@
+# VALID : ajout du canal Kraken indépendant au menu à faible marge
+
+Sur les mêmes cohortes H+1 2020/21, comparer le menu de trois correcteurs gelés à l'ajout du seul arbre indépendant sur le canal (variante position seule, directions identiques à la version à âges déjà publiée). Calibrages TRAIN long inchangés. Mesurer réparations exclusives, plafond sans fuite, et témoin par permutation uniquement du bras ajouté : mois × sens CUT × couverture Kraken × quintile de marge gelé sur 2017–19 × statut d'activation ancien menu. Mesurer aussi la précision équilibrée si l'on suit toutes les bascules du nouveau bras hors de la marge basse sans oracle. 4096 permutations seed 16. Aucun nouvel ajustement, ni changement du lot, ni réserve.
