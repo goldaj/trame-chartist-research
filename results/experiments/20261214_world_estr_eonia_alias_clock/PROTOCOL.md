@@ -1,0 +1,3 @@
+# WORLD · Taux euro overnight, alias et horloges
+
+Vérifier sur les annonces et comptes rendus BCE d’époque les observations des 30 septembre et 1er octobre 2019, le premier €STR et EONIA recalibré, la règle de republication et la dépendance de niveau. Construire la grille nominale en heure de publication locale, sans assimiler l’étiquette T, une valeur indicative pré-€STR ou le dernier millésime à une première diffusion. Pour comparer à une prévision H+1, regarder la première heure locale entière admissible dans la simulation ; mentionner séparément les risques d’heure d’été et de délai de réception. Montrer si eonia recalibré constitue un signal indépendant après connaissance de l’€STR. Aucun prix, retour de BTC, fit ou réserve.
