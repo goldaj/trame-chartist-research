@@ -1,0 +1,2 @@
+# WORLD · Le levier en actions est-il publiable sans fuite mensuelle ?
+Qualifier le bloc FINRA 4521(d) comme indicateur US de levier actions et cash libre, pas comme encours crypto. Distinguer trois dates (date de mesure, date maximale de dépôt, publication au public) et chercher attestations contemporaines. Consigner définitions, possible rupture de méthode et version disponible ; en l’absence de première édition horodatée, ne pas lancer de modèle et inscrire les comparaisons prudentes à faire. Réserve fermée.
