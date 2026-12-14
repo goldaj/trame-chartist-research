@@ -1,0 +1,7 @@
+# J+1 · Les trajectoires cohérentes et mélangées ont le même support
+
+Sur **724 jours** appariés en 2020–21, les deux places donnent des tokens différents dans **32 cas (4,42 %)**, mais les recombiner sur la grille de six heures n'ajoute **aucun** résultat au jeu des deux observations de place. **Six** jours ferment de manière certaine exactement à minuit, dans les deux bras. À la différence du [lot horaire](../20261214_h1_coherent_venue_return_tokens/REPORT.md), aucune des fenêtres de ce lot ne présente même de fermeture supplémentaire après mélange. Les seuils ont été transposés sans les régler en fonction du résultat : cette conclusion ne vaut pas pour toute grille ni toute amplitude.
+
+Sur les 731 dates de référence locale, le budget de correction de TWIN via les seules activations gagnées est nul. Plafond **56,317 %**, identique au TWIN local ; ce n'est pas le score d'un modèle. TWIN global inchangé. Pas de nouveau fit ni de test de rentabilité.
+
+Trois fixtures UTC et trois vérifications du parseur ont passé. 24 ZIP BTC vérifiés par leurs sommes officielles déjà gelées ; 7 horaires Binance non canoniques exclus avant jointure. Aucun remplissage ni assimilation USD/USDT au niveau du prix. L'horloge de première réception n'est pas attestée. Données et prédictions individuelles non publiées, réserve intacte. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
