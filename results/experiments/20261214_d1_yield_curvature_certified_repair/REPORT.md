@@ -1,0 +1,5 @@
+# J+1 · Les signes de courbe certifiés couvrent trop peu d’erreurs
+
+Sur 1 095 jours, référence TWIN **55,062 %**. Opposition brute : 255 jours, **101 erreurs** potentiellement réparables, oracle **64,131 %** ; la polarité apprise donne **53,035 %** (50 réparations, 73 nuisances). Opposition certifiée : **25 jours, 11 erreurs** potentielles, oracle **56,039 %** ; modèle **54,976 %** (5 réparations, 6 nuisances). Les 11 erreurs ne couvrent que 10 mois. Même en les réparant toutes, on reste loin de 60 %.
+
+Le témoin magnitude garde les ex æquo à la frontière de 2,4 bp. La couverture WARM visée à 32 jours devient alors 38, puis **29** journées MONITOR (contre 25 certifiées) : c’est un témoin de volume voisin, **pas** d’égalité exacte. Il plafonne à **56,137 %**, et la règle directionnelle à **54,806 %**. Aucun modèle promu. Réception Trésor prudente simulée ; certification portant uniquement sur l’arrondi, pas sur le sens économique. Rejouer `python run.py XML_REELS XML_NOMINAUX TWIN_NPZ`. Réserve intacte.
