@@ -1,0 +1,5 @@
+# H+1 : trois champs ciblés couvrent davantage, mais n’améliorent pas la direction de façon établie
+
+À budget égal de trois quartiles d’amplitude, lecture des blocs minoritaires en priorité : **686 / 843 signes certifiés** en 2020/21. Trois premiers blocs : 350 / 438 ; trois derniers : 388 / 466. Six lectures : 3 006 / 2 933. Le gain de couverture sur données réelles est donc reproduit **pour le signe du passé** par rapport aux ordres fixes (et on n’a pas attribué de borne de prix estimée aux blocs non lus).
+
+En 2021 le bras ciblé donne **53,879 % contre CUT 53,859 %**, 35 réparations / 33 dommages, borne basse de gain **−0,129 point**. En 2020 56,939 % contre CUT 56,822 %, et trois premiers blocs font 56,983 %. Lire les six champs garantit le signe d’entrée plus souvent mais détériore plus souvent la direction future en 2021. Aucun gain confirmé ; aucun sujet de disponibilité anticipée ou d’économie d’appels API. Même panel épinglé que `20261214_h1_interval_quantized_quorum`, réserve fermée.
