@@ -1,0 +1,7 @@
+# Les annulations entrelacées isolent l’ordre, même à somme nulle
+
+[Protocole](PROTOCOL.md) · [Code](check.js) · [Métriques](metrics.json)
+
+Sur 65 536 chemins synthétiques de huit lettres, la fermeture stricte par croisement de deux paires de classes distinctes se produit 19 864 fois (30,31 %), l’emboîtement 19 568 fois (29,86 %), et le témoin sans condition d’ordre 40 824 fois (62,29 %). Dans 4 528 fermetures strictes, le témoin s’était déjà fermé avant. Une rotation des seules classes modifie le front (ou l’existence d’une fermeture) sur 23 480 chemins, sans modifier la suite de signes ni l’histogramme de classes. Aucun échec sur 524 288 vérifications de préfixe.
+
+Collision à somme et histogramme identiques : `+2,+1,-1,-2` est emboîté ; `+1,+2,-1,-2` est croisé. Les deux témoins ferment à la quatrième lettre. Le premier signe ouvert et le contraste orienté par classe diffèrent sur 14 898 des 19 864 fronts stricts ; une part de cette différence est un zéro du contraste, pas une inversion. Ces lettres fictives n’établissent ni une fréquence de marché ni un gain de prévision. Pour un transfert, fixer les classes en TRAIN, croiser découpage et contenu, contrôler la rotation des classes à décision commune, puis tester le signe brut de première ouverture et le contraste au même front. Aucune valeur BTC ni réserve ouverte. Rejouer : `node check.js`.
