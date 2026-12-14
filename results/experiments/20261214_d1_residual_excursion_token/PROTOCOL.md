@@ -1,0 +1,5 @@
+# Excursion entièrement effacée, J+1
+
+Transfert du test H+1 sans régler le seuil sur J+1. À chaque clôture quotidienne UTC, lire les 24 bougies Kraken H1 closes. Une somme ordinale signée (clôture contre ouverture) qui touche +2 ou −2 ouvre une excursion ; le token représente le sens de la dernière excursion non effacée. Comparer à une fermeture au retrait de 2 depuis le pic et à un retour au dernier pas. Ajouter un témoin permutation (échanger les deux heures de chacune des 12 paires, sans modifier la durée, la couverture ou l'histogramme). Ce témoin peut changer le nombre d'états ouverts : le rapport le mesure et n'attribue pas un écart de score à l'ordre seul si les activations diffèrent.
+
+Même cible Bitstamp quotidienne, mêmes origines et seuil TWIN, delta en logit ajusté sur TRAIN uniquement avec L2 0,03. Données manquantes : conserver TWIN. Comparer TRAIN 2017–19 vers 2020/2021 et TRAIN 2020 vers 2021, avec séparation stricte des dates cibles. Rapporter précision équilibrée, Brier, différences de décisions, réparations, dégradations et quantile inférieur bootstrap mensuel apparié. Réserve 2022–2026 fermée. Aucun prix ni prévision par date publié.
