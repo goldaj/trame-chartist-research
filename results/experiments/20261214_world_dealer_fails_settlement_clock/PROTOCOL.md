@@ -1,0 +1,1 @@
+Qualifier la source primaire FR2004 de défauts de livraison de titres, sa publication, son unité et son recouvrement avec DTCC. Comparer les preuves datées pré-2022 et la fiche méthodologique ; aucun fichier mêlant les données réservées ni test BTC. Deux fixtures comptables : durée de l’échec et intermédiaires, calculer ce qui est identifiable sans valeurs individuelles.
