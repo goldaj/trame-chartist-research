@@ -1,0 +1,3 @@
+# GRAM · Aire du flux ou simple moyenne d’horloge ?
+
+Sur sept créneaux, volumes signés −2/−1/0/+1/+2 (zéro = absence), comparer aire exacte et deux résumés : différence des moyennes des timestamps physiques, et écart entre les moyennes des rangs cumulés **pondérés par volume** dans le flux commun. Énumérer tous les mots, compiler les témoins à mêmes volumes par signe et mêmes premiers moments physiques, chercher deux aires opposées. Vérifier la formule identifiant le rang cumulé à l’aire, et l’invariance d’ordre à l’étirement monotone de l’horloge. Les deux côtés doivent être présents. La qualification de l’aire sous timestamps égaux reste celle du protocole GRAM/VALID précédent ; ici les créneaux sont ordonnés et strictement distincts. Pas d’évaluation de marché.
