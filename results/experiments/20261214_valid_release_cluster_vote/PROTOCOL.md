@@ -1,0 +1,3 @@
+# Protocole · release_cluster_vote
+
+Contrôler le bras H1 vote quotidien déjà publié, coefficient +0,01 figé, sans ajustement. Mêmes 8 760 cibles 2021, mêmes heures, bornes et SHA H1. Groupes de 24 h par origine de disponibilité de l’édition (TWIN t−24h+1h) ; garder les groupes partiels des bords et les heures inactives. Comparer un bootstrap i.i.d. horaire et un bootstrap de 2 000 tirages de groupes d’édition, mêmes années, graine 510. Variation de précision équilibrée et stabilité au retrait d’une édition, expliciter que ces groupes ne garantissent pas l'indépendance entre jours. Ne refaire ni fit ni sélection. `OPENBLAS_NUM_THREADS=1 python run.py CUT.npz TWIN.npz`.
