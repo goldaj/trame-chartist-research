@@ -1,0 +1,5 @@
+# H+1 : la lettre de visibilité ne fait pas mieux que CUT
+
+En 2021, TRAIN 2017–19, **53,709 %** contre **53,813 % CUT** sur 8 759 origines (14 réparations/23 dégradations, Q05 −0,194 point). L’émission seule fait 53,700 % ; signe net au même front 53,675 %. Sur 8 720 fenêtres complètes, 8 264 fronts émis avec 7 322 lettres « deux liens horizontaux » (88,60 %), 942 « un lien ». Le signe net reste nul sur 1 498 fronts. Le degré horizontal et le signe net donnent 97 décisions différentes, sans gain robuste pour l’un ni l’autre.
+
+En 2020, le degré fait 56,720 % contre 56,819 % CUT ; **l’émission seule** fait 56,958 % (+0,139 point, Q05 +0,042) mais perd en 2021. Avec TRAIN limité à 2020, le degré fait 53,713 % en 2021 malgré un Brier plus bas (0,248140 contre 0,248218). La lettre dépasse l’histogramme sur les fixtures mais ne transfère aucun gain directionnel mesurable. Aucun candidat retenu. Rejeu `python check.py <Kraken_H1_pre_2022> <CUT_pre_2022>`, empreintes fixées, réserve fermée.
