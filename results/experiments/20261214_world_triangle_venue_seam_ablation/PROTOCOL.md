@@ -1,0 +1,3 @@
+# WORLD : localisation des écarts de raccord du triangle Kraken
+
+Préfixes épinglés ETH/USD, BTC/USD et ETH/XBT de WORLD (mêmes fenêtres de 4 h et mêmes règles que `20261214_world_kraken_triangle_horizon_clock`). Seuil 1 bp fixé. Isoler l’effet des raccords en retirant seulement ceux de la paire native puis seulement ceux des deux jambes USD. Publier la table factorielle 2×2 des oppositions, leur fréquence annuelle et les bascules appariées. Composantes strictement arithmétiques, sans extrapolation de cause, ni cible, ni accès réserve. Contrôler que les quatre bras ont exactement les mêmes dates clôturées.
