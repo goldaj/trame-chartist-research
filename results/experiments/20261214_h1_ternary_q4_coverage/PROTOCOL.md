@@ -1,0 +1,3 @@
+# Gel H1 · Portée structurelle de quatre rangs de phase
+
+Test sans labels sur la [frontière de phases](../20261214_h1_ternary_phase_moments/REPORT.md), motivé par l’[énumération](../20261214_gram_ternary_alphabet_tradeoff/REPORT.md) et non un réajustement prédictif. Comparer alphabets à deux et quatre amplitudes quantiles calibrées avant 2020 sur retours H1 complets Bitstamp ; même grille UTC, mêmes neuf heures strictement antérieures, mêmes fronts 6/9. Compter fermetures, orientations non nulles et précoces sur 2020/21, dénominateur explicite, fixture de préfixe. Ne pas lire les cibles ni le fichier de prédictions, n'entraîner aucun modèle. Aucun autre alphabet sélectionné sur marché.
