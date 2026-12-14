@@ -1,0 +1,3 @@
+# VALID : les 44 cas de 2019 sont-ils répartis dans le temps ?
+
+Rejouer les deux experts entraînés seulement en 2018, sans changer les poids ni le seuil. Sur 44 désaccords connus en 2019, compter grappes lorsque deux origines sont séparées d’au plus trois jours calendaires ; traiter séparément mois actifs et désaccord mondial hors trous. Ventiler lequel gagne par grappe, comparer l’intervalle naïf binomial de la proportion de victoires du croisé à un regroupement bootstrap par mois et au retrait d’un mois entier (pas de test d’indépendance). À ce stade seul un arbitre très simple envisagé, aucun nouveau modèle ajusté, pas de 2020/21 noté ni d’ouverture de la réserve.
