@@ -1,0 +1,7 @@
+# WORLD : le recul des participations nettes de Main Street ne prouve pas une vente
+
+Du [29 avril](https://www.federalreserve.gov/releases/h41/20210429/) au [6 mai 2021](https://www.federalreserve.gov/releases/h41/20210506/), les participations nettes baissent de **249 M$ (−1,78 %)** mais le principal dû par la LLC à la Fed reste à **16 404 M$**. Le poste Trésor et autres actifs monte de 13 M$ ; le total recule de 236 M$ (−0,76 %). Les deux sommes se rapprochent exactement à la précision publiée ; le principal n'est pas une composante du total d'actifs.
+
+L'avertissement de l'édition du 6 mai donne une mise à jour de la provision et précise que c'est une estimation, pas des pertes réalisées. Le portefeuille utilisé dans cette estimation date du **31 mars**, 36 jours avant la publication du **6 mai à 20:30 UTC** explicitement annoncée ; la photographie du bilan est datée du 5 mai. Le tableau ne sépare pas la contribution exacte de la mise à jour de provision des autres variations de la ligne. Le futur token doit marquer « changement comptable explicitement annoncé », jamais « capitaux vendus/retirés » ni « aucune perte réelle n'existe ».
+
+Données publiques numériques transcrites du rendu officiel, pas d’empreinte HTML : connexions directes expirées au contrôle d’avril. Empreinte SHA-256 du CSV : `c6b070b53c1df35b716922583bc3948b894756b559bb6bb36e198e4d87a88c5d`. Rejouer `python check.py table4.csv`. Pas de marché, fit ni réserve.
