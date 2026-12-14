@@ -1,0 +1,3 @@
+# M2 : distinguer instantané trimestriel et observations mensuelles
+
+Inspecter les 20 colonnes de vintages 2017–21 du classeur officiel Fed de Philadelphie. Suivre la convention du 15 du mois médian et traiter la fin de ce jour New York comme garde, sans l’assimiler à une heure de première publication H.6. Dans chaque colonne, vérifier le mois de dernière observation non vide et l’âge, comparer les révisions d’un même mois entre deux instantanés et les signes de variation mensuelle révisés. Ne lire aucune colonne/observation post-2021, ne publier aucun niveau ou série brute, ni cible BTC.
