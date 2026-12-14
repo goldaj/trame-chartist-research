@@ -1,0 +1,5 @@
+# Dominance ordinale : aucune lettre nouvelle face à la moyenne au même front
+
+Sur 19 683 chemins ternaires, **19 668** émettent (99,92 %). Dans chacun, le signe du rang majoritaire entre les deux blocs est identique au signe de la différence de moyennes à la même date. **Zéro opposition stricte, zéro moyenne nulle, zéro classe ambiguë** parmi 108 classes à durée, marges et signe moyen fixés. 59 004 prolongements conservent le front et la lettre. Les transformations affines croissantes conservent les deux variantes.
+
+Sur cet alphabet borné et ces triplets, ne pas promouvoir le rang comme nouvelle information. Avec de vraies amplitudes et des queues atypiques, les deux témoins pourraient se séparer ; ce serait un nouveau test, pas une généralisation tirée de cette fixture. Rejeu `python check.py`, aucun marché ni ajustement.
