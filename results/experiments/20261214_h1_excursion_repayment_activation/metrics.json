@@ -1,0 +1,44 @@
+{
+  "n": 8760,
+  "train_n": 8760,
+  "eligible_train": 8758,
+  "eligible_monitor": 8760,
+  "dynamic_only": 1300,
+  "shift": 907,
+  "baseline": 0.5380713320941349,
+  "arms": {
+    "dynamic": {
+      "coeff": 0,
+      "accuracy": 0.5380713320941349,
+      "signal_nonzero": 4939,
+      "repairs": 0,
+      "new_errors": 0,
+      "interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "frozen": {
+      "coeff": -0.01,
+      "accuracy": 0.537276860740957,
+      "signal_nonzero": 3639,
+      "repairs": 89,
+      "new_errors": 96,
+      "interval": [
+        -0.0031731151706003084,
+        0.0017088746941740143
+      ]
+    },
+    "last_at_same_activation": {
+      "coeff": -0.02,
+      "accuracy": 0.533572299499929,
+      "signal_nonzero": 4888,
+      "repairs": 217,
+      "new_errors": 256,
+      "interval": [
+        -0.0084382765673161,
+        -0.0006206323864973231
+      ]
+    }
+  }
+}
