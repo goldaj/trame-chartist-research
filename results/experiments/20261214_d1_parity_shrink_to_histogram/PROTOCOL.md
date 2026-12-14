@@ -1,0 +1,3 @@
+# J+1 · Rétrécir le score de parité vers le témoin histogramme
+
+L’extension du TRAIN 2019 a fait diverger la parité et l’iid sur 2020. Test de falsification : à données, votes, cohortes et temporalité inchangés, combiner les log-rapports par actif `(1−λ)*iid+λ*parité`, λ dans {0,.25,.5,.75,1}, sans régler λ sur MONITOR ni promouvoir un meilleur résultat exploratoire. Les deux fenêtres TRAIN (87/146 jours) et mêmes 365 jours 2020, approche sign-only et exclusions du protocole précédent. Les bras .25/.5/.75 sont nouveaux ; les extrêmes doivent reproduire exactement les résultats publiés. Afficher décisions changées, réparations, nuisances, précision équilibrée totale et conditionnelle, borne bootstrap mensuelle face à TWIN. Aucun accès réserve.
