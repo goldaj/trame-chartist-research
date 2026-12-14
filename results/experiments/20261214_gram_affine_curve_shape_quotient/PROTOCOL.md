@@ -1,0 +1,3 @@
+# GRAM · Compter la forme sans compter deux fois niveau et pente
+
+Maturités 5/7/10/20/30. Tester trois résidus entiers à l’interpolation entre extrémités, et trois écarts de pentes adjacents (produits croisés), pour conserver exactement la même information modulo niveau + pente. Vérifier la réciproque : mêmes trois résidus implique que deux courbes ne diffèrent que d’un terme affine en maturité. Sur les 5⁵ courbes entières de −2 à +2, tester collisions des deux codages, invariance après ajout de niveau/pente, et comparer au témoin avec le seul résidu 10 ans. Donner une fixture à 10 ans égal mais avec forme distincte, et noter qu’un nombre plus grand de formes descriptives ne valide pas leur prévision BTC. Pas de prix ni de données de marché.
