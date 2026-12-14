@@ -1,0 +1,5 @@
+# GRAM : certifier l’ordre des événements quand leur horloge hésite
+
+Sur **225 couples d’intervalles synthétiques**, l’ordre ou l’égalité est certifiable dans **75** cas (70 ordres et 5 égalités), et indéterminé dans 150. Le tri par milieu ou par début donne toujours un ordre ou une égalité, mais 150 de ces verdicts ne sont pas garantis par les données ; ce nombre ne mesure pas un taux d’erreur réel. Aucun ordre erroné parmi les certificats testés, et **4 900 élargissements** n’ont jamais créé de nouveau certificat à information plus faible.
+
+Le token n’apparaît qu’une fois les deux réceptions garanties. Il peut distinguer « indisponible » et « disponible mais ordre ambigu ». Ne pas construire un intervalle étroit à partir de la seule heure prévue ou incomplètement archivée. La fixture suppose que toutes les combinaisons de temps dans les intervalles sont possibles ; une contrainte explicitement vérifiable (horloge commune ou numéro de séquence) pourrait réduire l’ambiguïté. Ce n’est ni un contrôle d’une archive réelle, ni un gain de prévision. Rejouer `python check.py`.
