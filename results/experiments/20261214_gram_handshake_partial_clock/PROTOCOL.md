@@ -1,0 +1,3 @@
+# GRAM : ordre partiel et faux consensus dans la confirmation A–B–A
+
+Sur cinq instants, A et B peuvent émettre −1, 0 (absent) ou +1. Propager chaque état de l’automate de retournement, accusé B et confirmation A en autorisant les deux ordres internes aux instants liés, délai ≤4 instants. Comparer l’ensemble des premiers certificats aux deux conventions uniformes A avant B partout et B avant A partout. Séparer premier événement nécessaire, date+signe certains et trois étapes strictement séparées. Vérifier la propagation par énumération exhaustive courte ; témoins d’accord des conventions uniformes malgré un scénario mixte contradictoire. Synthétique uniquement.
