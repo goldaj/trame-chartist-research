@@ -1,0 +1,3 @@
+# GRAM — conserver l'effet M1 dans un token de bloc M5
+
+Pour marche écrêtée 0…4 et alphabet −1,0,+1, proposer le résumé (somme des pas, image de 0, image de 4). Vérifier que la fonction du bloc est un simple écrêtement de x+S entre ces images. Énumérer tous les mots de longueur 8 (3^8), tous les états initiaux, tous les points de coupe incluant préfixe et suffixe vides ; vérifier la composition exacte contre le flux intégral. Comptabiliser l'ambiguïté de l'instant du premier reset (K4) entre mots de même longueur, même histogramme et même résumé final. Ne pas traiter une preuve de compacité ni un même état reconstitué comme une meilleure grammaire prédictive ou un gain de score. Aucune donnée ni réserve.
