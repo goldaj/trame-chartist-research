@@ -1,0 +1,5 @@
+# VALID : où restent les erreurs que le menu ne peut jamais corriger ?
+
+Utiliser exactement le menu natif vérifié, dédupliqué sur TRAIN 2017–18, puis figé pour MONITOR 2019–21. Une erreur commune = CUT/TWIN faux et aucun expert admissible n’émet l’autre direction. Mesurer sa fréquence, masse en précision équilibrée et plafond théorique si une nouvelle famille indépendante ne corrigeait que ces erreurs sans dommage. Comparer à l'enveloppe des erreurs déjà corrigeables, pas à une prévision.
+
+Découper selon deux informations visibles à l'origine : marge absolue de CUT/TWIN (dessous/dessus de sa médiane TRAIN) et activation native (si zéro expert actif, si experts actifs tous d'accord, ou si au moins un dissident). Compter erreurs et bonnes décisions du repère par classe vraie, blocs fixes et années ; jamais sélectionner par classe future. Témoin : calendrier seul de présence du désaccord, avec le même dénominateur, sans modèle. Aucun fit sur MONITOR ni données de réserve, pas de renforcement d’une opposition construite artificiellement au repère. Ce cycle ne limite pas la commutation ni la durée de maintien.
