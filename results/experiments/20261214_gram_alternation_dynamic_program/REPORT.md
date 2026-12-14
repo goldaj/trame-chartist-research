@@ -1,0 +1,7 @@
+# Alternance inter-flux : garder le premier temps réalisable suffit
+
+La programmation dynamique retrouve **exactement** l'ensemble de comptes de l'énumération sur 3 136 configurations de trois événements par flux et **384** configurations à fenêtres hétérogènes (jusqu'à six par flux). Ces dernières incluent 304 cas dont aucun ordre n'est faisable, et trois ensembles avec trous. Les fixtures ciblées reproduisent le cas {1,3}, le cas d'ordre interne impossible et le compte unique.
+
+**Pourquoi on peut éliminer les autres temps.** À état égal (mêmes événements déjà lus, même dernier flux, même nombre d'alternances), toutes les extensions sont identiques sauf leur dépendance monotone au dernier temps. Une extension réalisable depuis un temps tardif est réalisable depuis un temps antérieur. Garder le plus petit temps ne perd donc ni chemin futur ni compte ; garder un seul nombre d'alternances perdrait les alternatives. Les transitions avancent toujours d’un événement, dans un graphe sans cycle.
+
+Épreuve 64 + 64 événements : **168 301 états réellement visités**, maximum 212 dans une cellule, comptes 22 à 127 tous faisables pour cette fixture, en environ 0,24 s sur cette exécution. Le nombre théorique d’intercalages augmente beaucoup plus vite ; ce résultat n’est pas une garantie de temps de calcul sur un carnet long. Rejeu `node fixture.cjs`. Aucun prix, horaire de réception attesté ou score prédictif ; avant réemploi, vérifier les intervalles réels et limiter la taille de fenêtre.
