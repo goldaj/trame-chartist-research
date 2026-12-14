@@ -1,0 +1,3 @@
+# VALID : perturbation des clôtures des réentrées
+
+Bitstamp 2021 avant réserve, mêmes clôtures M1, ancre fixe et barrières 10/25 pb du premier test. Boule de perturbation indépendante ±1 et ±2 pb sur chaque clôture log ; ce sont des scénarios adversariaux, pas un modèle mesuré d’erreur. Propager les états des cinq classes de signe, comparer aux nombres exacts à tolérance 0, lire émission possible/certaine puis heure/signe certains. Ne pas traiter les chemins possibles comme des observations. Sans étiquettes ni fit. Rapporter l’activation nominale moins les certitudes ; ne pas retenir de nouveaux seuils.
