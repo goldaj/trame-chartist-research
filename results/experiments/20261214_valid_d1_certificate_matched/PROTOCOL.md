@@ -1,0 +1,2 @@
+# VALID : ablation stricte du certificat quotidien
+Rejouer les caractéristiques du certificat J+1. Aucun bras ne change TWIN en l’absence de certificat. Sur TRAIN émis 2017–19, entraîner le signe certifié seul et avec accord, le signe net exact et avec accord, le net réel continu et avec accord, et l’accord seul ; chaque comparaison utilise le même masque et la même pénalité. Vérifier l’identité attendue entre signe certifié et signe net sur les émissions, mesurer le gain du masque à contenu égal (pas d’activation rétrospective). Moniteurs 2020/21, aucun accès réserve.
