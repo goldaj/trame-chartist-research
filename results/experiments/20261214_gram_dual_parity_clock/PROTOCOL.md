@@ -1,0 +1,3 @@
+# Protocole gelé
+
+Énumérer 5^6 chemins de six pas dans {−2,−1,0,1,2}. Frontière au premier préfixe de longueur ≥2 où variation absolue cumulée atteint 4 et où les compteurs d’impulsions (abs(pas)=2) et d’unités (abs(pas)=1) ont même parité. Comparaison contrôle sans parité et contrôle à même instant avec le signe du dernier pas, ainsi que signe net. Compter les changements de frontière, expirations et contradictions strictes, tester invariance au miroir et à toute extension après clôture. C’est une grammaire synthétique sans BTC, pas une mesure de prédiction.
