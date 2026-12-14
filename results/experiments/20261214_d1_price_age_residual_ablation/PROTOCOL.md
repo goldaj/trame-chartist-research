@@ -1,0 +1,5 @@
+# Protocole J+1 · Âge résiduel du vote de prix sur 24 heures
+
+Transposer à la journée la porte FIFO/LIFO H+1 sans retoucher ses règles : neuf clôtures Bitstamp espacées de trois heures, dont la dernière correspond au minuit UTC d'origine de TWIN, forment huit signes. Annuler les pas opposés ; prendre le signe du solde si et seulement si l’âge FIFO et LIFO diffère. Témoins : tous les soldes non nuls, et un tirage à fréquences gelées en TRAIN par |solde| (graine 143). Même règle de 0 en cas de trou, pas de censure des origines ni prétention d'utiliser des ordres en carnet. Prix minute daté par ouverture +60 s ; disponibilité de toutes les clôtures exactes requise.
+
+TRAIN 2017–20, MONITOR 2021, 5 SHA Bitstamp déjà épinglés, TWIN SHA du pilote d'excursion J1, coefficients [0, ±.01, ±.02] et ancre symétrique inchangés. Blocs circulaires de 7 journées, 1000 tirages à 5/95%, graine 911. Précontrôle UTC (3 fixtures), 3 préfixes recalculés sans lignes futures, contrôle du solde invariant. Monofil, sans réserve ni nouveau réglage.
