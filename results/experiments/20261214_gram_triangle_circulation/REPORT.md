@@ -1,0 +1,7 @@
+# Triangle d’aires : un token invariant sans choisir une devise privilégiée
+
+Poser x=A−C et y=B−C en rendements logarithmiques. Avec un autre sommet du **même** triangle, les deux axes deviennent par exemple (y−x,−x) : le déterminant vaut +1. Le produit croisé des incréments cumulatifs ne change donc pas, pas plus que sa première traversée de seuil. Une permutation impaire a déterminant −1 : seule l’orientation du signe est inversée. En outre, soustraire la même trajectoire de change aux trois actifs s’annule avant tout calcul. Le token peut contenir un sens orienté, mais il faut fixer l’ordre des actifs.
+
+**Vérifié** : aucune divergence parmi 472 392 préfixes permutés et 236 196 préfixes avec devise exogène soustraite, sur 19 683 triples. En revanche remplacer C par un quatrième actif fixé change le token dans 11 662 cas ; ce n’est plus un changement de coordonnées. Contrairement à la seule aire à deux actifs cotés dans une devise, cette écriture distingue exactement rotation de devise commune (annulée) et composition du triangle (information à tester).
+
+Ce n’est ni une mesure d’arbitrage ni un résultat de prévision. Sur marché, les trois rapports exigent la même heure et l’absence de données imputées. [Protocole](PROTOCOL.md) · [Code](gram_triangle_circulation.py) · [Mesures](metrics.json) · [Primitive d’aire](../20261214_gram_numeraire_signed_area/gram_numeraire_signed_area.py).
