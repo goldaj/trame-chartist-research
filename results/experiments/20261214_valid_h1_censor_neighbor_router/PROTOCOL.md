@@ -1,0 +1,5 @@
+# Gel VALID · Analogues de désaccords CENSOR
+
+Tester si un voisinage non linéaire appris sur les désaccords 2017–19 repère mieux les erreurs de CUT que des seuils de confiance. Univers figé du [pool CENSOR trois coupes](../20261214_valid_h1_censor_cuts_union/REPORT.md), deux NPZ épinglés avec égalité des origines, cibles et CUT. MONITOR 2020 et 2021 séparément, aucune année réservée. H+1 fixe, repli CUT sur tout le dénominateur, aucun délai entre deux commutations.
+
+Distances euclidiennes après normalisation TRAIN, recherches à l'intérieur du signe CUT. Comparer (1) marge CUT seule k64, (2) quatre marges k64, (3) quatre marges et nombre exact de voix opposées comme strate k64, (4) même strate k256. Repli sous k exemples. Seuil fixe de bascule 0,5 sur la proportion locale d'erreurs CUT, pondérée par fréquence de la classe dans le TRAIN. Placebo tiré dans chaque mois × signe CUT × nombre de voix avec exactement autant de bascules (2 048 tirages, graine 17), borne basse exploratoire à 95 % par mois (2 048, graine 42). BA, AUROC, réparations, dommages, plafond oracle. Un seul thread CPU, 60 s. Pas de nouveau seuil sélectionné ni score par cas publié.
