@@ -1,0 +1,7 @@
+# H1 · L’ordre du flux Bitfinex distingue volume net et priorité temporelle
+
+Sur les **211** fenêtres conservées au point de 309 tentatives (70/66/75 par année), **152 535 transactions** ont été vérifiées par empreinte. Les deux côtés du flux sont présents et des timestamps coïncident dans toutes les fenêtres. L’aire donne un signe strict sur **211/211** si l’on ne laisse varier que l’ordre des égalités, encore **211/211** sous le retard indépendant simulé de 100 ms, et **208/211** sous 1 000 ms. Les trois fenêtres indécises à 1 000 ms, une par année, admettent chacune les deux signes stricts.
+
+Le signe de l’aire s’oppose au signe du volume net dans **96/211 fenêtres** sans retard, et **95/208** parmi les signes encore certains à 1 000 ms. L’ordre ne se résume donc pas au total sur cet échantillon. Ce constat est descriptif : il ne dit pas si ces différences ciblent des erreurs de CUT, ni si l’heure de réception véritable implique le même ordre. 
+
+Les fenêtres se terminent cinq minutes avant l’origine et aucun retard hypothétique ne dépasse cette marge. Pas de nouveau téléchargement pour cette qualification ; données brutes, prix et labels non publiés. Le minimum de couverture du panneau n’est pas encore atteint : **aucun backtest ni ajustement**. `OPENBLAS_NUM_THREADS=1 python run.py DOSSIER_PANNEAU` · [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
