@@ -1,0 +1,5 @@
+# GRAM — écho ordinal avec frontière à la deuxième empreinte
+
+Sur des amplitudes signées déjà discrétisées, observer à chaque clôture le motif de rang strict des trois dernières amplitudes absolues. Émettre dès la première répétition d’un motif déjà achevé dans un triplet disjoint ; garder séparément signe de l’écho (différence des déplacements signés entre les deux triplets) et signe du dernier triplet. Les égalités n’émettent pas ; pas d’extension du passé. Témoin à frontière identique : même paire, mais seulement signe du déplacement total des deux triplets. Témoin de découpage : première paire disjointe à rangs stricts sans exigence d’écho, signes identiques.
+
+Énumérer les 6^7 chemins à sept pas dans {−3,−2,−1,+1,+2,+3}. Compter couverture, écarts de frontières, polarités opposées et collisions exactes entre témoins ; vérifier que prolonger une émission garde le même token et qu’inverser tous les signes conserve le front et inverse les polarités. Aucun ajustement ni donnée de marché ; pas de conclusion directionnelle BTC.
