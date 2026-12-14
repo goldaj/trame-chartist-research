@@ -1,0 +1,5 @@
+# Course oscillation/déplacement : la lettre contient de l’ordre, pas de direction
+
+Sur 6 561 mots, **3 304** ferment : le déplacement arrive premier 2 156 fois, l’alternance 1 148 fois. Pas d’égalité. Un nouveau premier passage de ±2 ne peut pas coïncider avec un changement de signe : le pas actif précédent, opposé à celui qui atteint ±2, aurait alors quitté ce même cumul déjà atteint. La lettre est inchangée par inversion de tous les signes ; ce n’est pas une direction haussière/baissière.
+
+**18 classes sur 60** ont les deux lettres à durée de front et histogramme identiques. Néanmoins permuter les deux premiers pas actifs laisse 2 134 fronts inchangés sans modifier leur lettre, en fait disparaître 748 et avance les 422 autres. Ce témoin mesure donc surtout la cadence. Les 9 912 ajouts d’un pas conservent la sortie de référence. Si transféré, comparer au même masque de front avec une lettre témoin qui conserve marges et nombre d’émissions. Si les deux événements ne sont pas arrivés, le préfixe reste ouvert. Rejeu `python check.py` ; générateur synthétique seulement.
