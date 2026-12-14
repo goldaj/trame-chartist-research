@@ -1,0 +1,5 @@
+# WORLD : le raccord REST–ZIP est exact pour les signes d'octobre, pas les volumes
+
+Octobre 2019 Binance spot ETH/USDT : **744/744 horaires communs, complets et alignés**. Sur les onze champs, 743 lignes concordent intégralement. Le 1er octobre à 06 h UTC, les volumes, le nombre de transactions et les montants acheteurs agressifs diffèrent, mais **les heures et tous les prix OHLC concordent**, donc **744/744 signes des rendements** aussi. L'écart invalide le raccord pour grammaires de volume ou de flux, sans exclure l'usage des signes dans un essai à périmètre explicitement limité.
+
+Août n'a pas répondu. Ne pas lui imputer de données ni assimiler la preuve d'octobre aux mois de juin et juillet dans tous leurs détails. Pour le prochain test de parité J+1, on peut comparer un TRAIN élargi de signes seulement, avec dates et routes versionnées, conserver les trous entre mois, et exclure les heures de suspension de juin. Les ZIP et réponses REST sont des archives actuelles, pas des journaux de première réception. Aucune valeur d'actif brute, cible ou score publié, réserve fermée.
