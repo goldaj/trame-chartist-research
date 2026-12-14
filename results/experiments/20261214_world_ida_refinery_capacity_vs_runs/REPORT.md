@@ -1,5 +1,7 @@
 # WORLD : Ida a touché l’offre de pétrole et la demande de brut des raffineries
 
+> Complément de qualification : [une édition EIA du 9 septembre](../20261214_world_ida_weekly_forecast_clock/REPORT.md) rend déjà publics les mêmes chiffres hebdomadaires. L’heure de première mise à disposition reste à vérifier.
+
 Les sources opérationnelles contemporaines documentent des installations fermées et en redémarrage. Elles ne mesurent pas la quantité déjà raffinée. Ces trois rapports DOE indiquent une heure de rapport à **10:00 EDT = 14:00 UTC**, et non une réception indépendante vérifiée.
 
 | Rapport | Raffineries de Louisiane complètement à l’arrêt | Capacité concernée | Part estimée de la capacité américaine |
