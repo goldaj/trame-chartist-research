@@ -1,0 +1,7 @@
+# GRAM · La meilleure règle protège le premier pas et adapte la seconde mesure
+
+Protocole préalable 4ca39544370fa869626dd3d2e66247c6a3d1ba45. Jeu synthétique 117 649 histoires, six observations, deux mesures précises. Optimisation exhaustive (1 695 états mémorisés), puis relecture séparée des messages observés : **24 794** rangs+signes certifiés, soit **21,07 %**, et 0,751 bit résiduel. Les deux premières mesures fixes faisaient 16,56 % et 0,795 bit ; le déclencheur près du seuil 6,71 % et 0,948 bit sur le même jeu.
+
+La politique choisit toujours le premier pas, puis achète sa deuxième mesure au rang 2 dans 60 025 histoires (51,02 %), au rang 3 dans 32 928 (27,99 %), et plus tard sinon. Le calcul choisit après lecture du symbole grossier mais avant la valeur exacte ; pour chaque ensemble compatible il examine les vraies possibilités, pas la réalisation cachée. Chaque parcours consomme exactement deux mesures et l’optimum par calcul et les totaux du rejeu concordent.
+
+Cette expérience montre quand un découpage adaptatif peut réellement mieux garder une information de chemin : fixer d'abord ce qui conditionne tous les passages futurs, puis adapter la seconde allocation à l'incertitude. Elle maximise la certification du premier passage de ce jeu, pas la prévision de BTC. Tester sur des données de marché exigerait un objectif distinct, une loi calibrée en TRAIN et un contrôle à budget perceptuel égal. Réserve fermée.
