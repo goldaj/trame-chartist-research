@@ -1,0 +1,7 @@
+# GRAM — Saturation de l'oracle lexical
+
+**Question.** Un vocabulaire plus fin donne-t-il un meilleur plafond parce qu'il apporte du signal, ou parce qu'une table rétrospective peut mémoriser les classes ? Ce test synthétique est un contrôle pour les grammaires à vocabulaire extensible, pas un backtest.
+
+**Gel.** Générateur PCG64, graines 0 à 31 ; 4 096 origines TRAIN et 4 096 MONITOR disjointes par répétition. Identifiants uniformes sur 4 096 feuilles ; quatre grammaires imbriquées utilisent les restes modulo 4, 64, 1 024, 4 096. Deux jeux : étiquettes IID à probabilité 1/2 ; témoin positif avec probabilité 0,7 si la feuille est impaire, 0,3 sinon, identifiable dans les quatre grammaires. Aucune source marché. 
+   
+**Lecture.** Par grammaire, mesurer sur le même MONITOR : couverture des mots vus sur TRAIN, meilleur score rétrospectif d'une table pondérée par classe dans MONITOR (oracle, jamais une prévision), et score causal d'une table estimée par fréquence conditionnelle TRAIN pondérée par classe. Table causale brute ou repli déterministe au vocabulaire 4 sous huit observations TRAIN par mot. En égalité, prédire la classe 0. Agréger par moyenne des 32 répétitions ; pas de sélection ni seuil postérieur. Contrôles : monotonicité de l’oracle pour les partitions imbriquées, même lot pour chaque variante, vérifier que MONITOR ne modifie pas les décisions de la table TRAIN. Une hausse de plafond sous IID ne justifie pas une nouvelle grammaire sans contrôle de support. Le plan ne mesure ni H+1 ni J+1.
