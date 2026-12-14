@@ -1,0 +1,7 @@
+# GRAM — L'ordre complet peut être impossible même si chaque comparaison est possible
+
+Sur des champs quantifiés, exiger un ordre strict revient à placer chaque valeur au moins un cran au-dessus de la précédente. Pour une permutation imposée, partir du minimum du premier champ et prendre, à chaque étape, le minimum admissible qui conserve l'ordre suffit : tout autre placement est au moins aussi haut et ne sauve pas un dépassement du maximum. Si l’on demande seulement un gagnant unique, son maximum doit être strictement au-dessus du plus grand des minima concurrents ; les autres peuvent être ex æquo.
+
+Sur **50 625 panneaux** de quatre intervalles, l'énumération confirme les deux règles. Le témoin par inégalités séparées admet **130 944 permutations impossibles**, en plus de 136 320 valides ; il ajoute au moins une permutation impossible dans 29 413 panneaux. Dans **8 065 cas**, un gagnant unique est possible sans qu'aucun ordre strict complet ne le soit. Fixture de quatre champs chacun dans [0,1] : tous les ordres par paire sont possibles, impossible de donner quatre rangs stricts.
+
+Un token monde sur grille grossière devrait conserver les ex æquo ou ne demander que le rang effectivement nécessaire. Ce résultat suppose des intervalles indépendants et une grille commune ; il ne valide pas les bornes en marché ni une prévision. Gel `75845a0d6d6a86fbc7b89b517ef3e2885f4200fc`, rejeu `python run.py`.
