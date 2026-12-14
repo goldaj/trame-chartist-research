@@ -1,0 +1,3 @@
+# J+1 : transfert du registre FIFO BTC/ETH
+
+Appliquer exactement le [contraste H+1](../20261214_h1_dual_channel_lead_ledger/PROTOCOL.md) à 24 heures Kraken closes à l'origine quotidienne. TWIN et même cible Bitstamp quotidienne, TRAIN avant l'année test (2017–19 / 2020). FIFO, premier + à frontière égale (0 si simultané), permutation initiale du canal ETH, un coefficient par bras, logit L2 0,03 et seuil TWIN gelé. Décompter séparément couverture, fronts, lettres et décisions ; Brier et Q05 mensuel contre TWIN. Aucun prix ni prévision par date, aucune réserve.
