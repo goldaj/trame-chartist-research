@@ -1,0 +1,7 @@
+# Les dernières erreurs de CUT ne disent pas quand changer d’expert H+1
+
+Même **3 456 désaccords TRAIN 2020 et 3 382 MONITOR 2021** à fenêtres de 48 heures complètes, cibles déjà terminées depuis au moins une heure. Le routeur joint fait **53,518 %** (17 réparations / 43 dégradations) sur toutes les heures 2021, contre **53,813 % CUT** et un placebo médian à **53,815 %**. Ajouter la fréquence d’erreur générale donne exactement le même verdict agrégé. Conditionner cette mémoire au signe de CUT courant (en plus de la fréquence générale) ajoute une dégradation : **53,507 %**, 17/44. Le témoin à sept jours de décalage donne le même résultat agrégé que le contexte joint.
+
+L’AUROC du classement des désaccords reste de 0,507 à 0,509 pour les quatre bras. Cette mémoire ne sépare donc pas les erreurs au-delà du bruit de ce lot. Conclusion limitée à cette fenêtre, ce vocabulaire et les verdicts de ces experts. Pas de nouveau seuil ajusté, pas de performance confirmée.
+
+[Protocole](PROTOCOL.md) · [Code](check.py) · [Agrégats](metrics.json). Rejeu : mêmes arguments que [la référence ADS](../20261214_valid_h1_router_ads_context/REPORT.md), sans son CSV final. Empreintes des quatre experts contrôlées ; réserve fermée.
