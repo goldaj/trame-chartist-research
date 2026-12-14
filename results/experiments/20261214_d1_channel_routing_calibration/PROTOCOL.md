@@ -1,0 +1,1 @@
+Comparer TWIN au routeur horaire transposé à J+1 : arbre de position entraîné 2017–19, filtre appris exclusivement en 2020 sur désaccords, tertiles de marge × sens TWIN, minimum 16 jours et Wilson bas >50 %. Témoin agrégé par sens et expert seul. Réglages figés, 2021 avant réserve, score équilibré et borne bootstrap mensuelle.
