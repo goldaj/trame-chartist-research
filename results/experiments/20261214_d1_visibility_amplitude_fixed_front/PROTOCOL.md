@@ -1,0 +1,3 @@
+# J+1 : transférer l’amplitude de visibilité à front fixe
+
+Reproduire [le contraste horaire](../20261214_h1_visibility_amplitude_fixed_front/PROTOCOL.md) sur 24 bougies Kraken H1 closes. Seuil d’amplitude appris en TRAIN uniquement ; les trois bras partagent le même front oblique, témoin unitaire et émission seule, même modèle univarié, mêmes origines quotidiennes et seuil TWIN gelé. Retirer un bras sans variance sur TRAIN à effet zéro. TRAIN 2017–19 / 2020, tests annuels, compter degrés différents, bascules, BA/Brier et Q05 mensuel. Aucun nouveau choix après lecture, aucune réserve.
