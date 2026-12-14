@@ -1,0 +1,3 @@
+# Source de remplacement pour la même série
+
+L’export borné FRED n’a pas répondu sur deux requêtes de 15 et 12 secondes. Le tableau quotidien original EIA est accessible. Lire son corps en flux, arrêter l’analyse à la première ligne datée hors de 2021 dans l’ordre croissant et ignorer au sein de chaque ligne toute cellule hors bornes. Ne conserver ni fichier HTML intégral ni observations postérieures. L’empreinte porte sur les lignes dates/valeurs canoniques **bornées**, y compris les blancs du tableau, plutôt que sur l’export FRED indisponible. Le protocole de transformation et les dates admissibles ne changent pas.
