@@ -1,0 +1,5 @@
+# GRAM · La normalisation aide quand une tendance existe vraiment dans la simulation
+
+Cible future distincte (les quatre pas suivants), 25 000 trajectoires TEST indépendantes. Avec une direction latente persistante : **63,04 %** de précision équilibrée pour les tertiles fixes, **64,74 %** avec estimation à huit incréments, **64,68 %** avec estimation à partir des seules trois lectures, **62,48 %** quand l’échelle est prise d’une autre trajectoire. Les trois lectures occupent 19 chaînes, contre 27 pour les autres ; ce bras n’a pas accès aux huit incréments. L’amélioration se concentre dans le régime calme (71,87 % → 75,39 % pour le budget strict), pas dans le régime bruyant (54,16 % → 53,98 %).
+
+Lorsque la direction future est redessinée indépendamment, toutes les variantes sont proches de **50 %** (49,52–50,07 %), sans changement du bruit partagé entre les deux cibles. C’est une validation des contrôles sur un mécanisme construit, **pas** une preuve de prévisibilité du BTC. Une suite utile est d’enlever la dérive au moyen de trajectoires retournées et de vérifier au marché que la normalisation apporte plus qu’un simple témoin d’amplitude. `node run.js`.
