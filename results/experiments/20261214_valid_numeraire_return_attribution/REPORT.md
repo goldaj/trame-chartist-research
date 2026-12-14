@@ -1,0 +1,5 @@
+# VALID · Le change agit uniquement sur la condition de retour
+
+Sur les **8 702** fenêtres du [pilote H+1](../20261214_h1_numeraire_return_band/REPORT.md), les **77** différences entre le token BTC/USDC et BTC/USDT sont toutes reproduites en appliquant la conversion **seulement à la condition de retour ±5 pb**. Appliquer le change seulement au seuil d'excursion 15 pb ne reproduit aucun des 77 écarts. Réaction complète : 35 fermetures ajoutées, 42 retirées. Sur les fenêtres stables, aucun hybride ne crée un changement final compensé par l'autre condition.
+
+Les deux bras non hybrides reproduisent le parseur original fenêtre par fenêtre. Cela attribue les différences **du token final de ce lot**, pas toutes les trajectoires internes, et ne prouve pas qu'un seuil étroit soit optimal. Personne n'a cherché le bon seuil sur les données. Pas de labels, pas de fit, pas de réserve : c'est un diagnostic d'horloge de fermeture, non une amélioration de prévision. Filets à comparer avant toute généralisation : autres places, stabilité des closes et prix effectivement disponibles. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
