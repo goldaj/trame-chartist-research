@@ -1,0 +1,7 @@
+# Le plafond J+1 ne dépasse pas un placebo qui conserve l’accord entre experts
+
+Sur les **354 mêmes origines 2021**, le plafond rétrospectif des huit experts est **97,462 %**. Permuter leur vecteur de votes ensemble par mois et verdict de TWIN rend **97,749 %** en médiane (quantiles 5–95 % : 96,887–98,860 %), et égale/dépasse le résultat réel dans **70,95 %** des 4 096 tirages. Le [placebo indépendant](../20261214_valid_d1_oracle_half_class/REPORT.md), qui détruit les cooccurrences, donnait 98,017 % et 75 %. La concentration maximale réelle est de cinq erreurs dans une cellule semestre×label (placebo conjoint : quantiles 2–5, médiane 3).
+
+Le résultat n’a donc rien d’exceptionnel même en gardant la forme de chaque désaccord. L’oracle tire son intérêt de la marge de manœuvre maximale, pas d’une capacité vérifiée à détecter à l’avance quand corriger TWIN. Ce placebo ne conserve pas l’autocorrélation intra-mensuelle et ne donne ni p-value pour un modèle causal ni confirmation. Prochain comparatif utile : un sélecteur causal, puis le même protocole avec témoins préservant aussi les séquences locales.
+
+[Protocole](PROTOCOL.md) · [Code](check.py). Rejeu : mêmes arguments que [la ventilation par semestre](../20261214_valid_d1_oracle_half_class/REPORT.md), y compris le script source du menu. Aucune réserve ni prévision par cas.
