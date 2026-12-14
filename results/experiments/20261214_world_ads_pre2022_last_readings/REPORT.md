@@ -1,0 +1,7 @@
+# ADS : 439 lectures d’époque et 438 révisions appariées avant 2022
+
+17 683 cellules numériques inspectées dans les fenêtres prévues, **439/439** dernières observations et variations à sept jours, **438/438** rapprochements adjacents (première édition sans précédente). Aucun millésime ne contient de valeur datée après lui dans le tampon inspecté. L’âge à sa date nominale va de **1 à 11 jours**, 352/439 entre cinq et six jours. La révision change le signe de la même observation dans **56/438 cas (12,79 %)** ; amplitude absolue maximale 35,544 points d’indice. Un export révisé ne saurait remplacer ces éditions.
+
+La disponibilité pour les prochains tests reste conservatrice : minuit New York après la date nominale, pas d’heure de réception mesurée. Garder séparément niveau, pente sept jours, révision, âge depuis l’observation et âge depuis la publication. Nous avons maintenant les valeurs nécessaires à un essai à budget d’édition égal, mais **aucun score directionnel** dans ce rapport. Source : [archive officielle ADS](https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/ads).
+
+Rejeu `python check.py <archive_ADS.zip> <sortie_locale.csv>`. Empreinte du CSV local pour le backtest : `6c5d3bdb0559be440f484e2650227e067df1e7ba1d25baf245ba30048744c808`. Le CSV n’est pas publié (valeurs brutes), seul le code et les agrégats le sont. Aucune réserve ni données BTC lues.
