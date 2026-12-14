@@ -1,0 +1,3 @@
+# GRAM : appariement de deux excursions équilibrées
+
+Fixtures exhaustives de douze pas ±1. Découper causalement à chaque retour du cumul à zéro (excursion élémentaire). Émettre à la première paire adjacente de même durée et chiralité opposée, chacune d'au moins quatre pas. Chiralité = signe du premier pas de l’excursion. Deux témoins à durée observée exacte : compte de pas positifs et compte de changements de signe ; puis ajouter l’histogramme ordonné par durée des excursions et le compte positif. Évaluer si le signe émis est reconstruit, donner le nombre de cellules ambiguës, vérifier stabilité aux suffixes et symétrie par négation. Aucune donnée marché ou cible.
