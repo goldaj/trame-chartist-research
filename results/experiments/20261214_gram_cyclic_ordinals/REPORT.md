@@ -1,0 +1,7 @@
+# GRAM · Un cycle de majorité retient l’ordre des votes
+
+[Protocole](PROTOCOL.md) · [Code](check.js) · [Métriques](metrics.json)
+
+Sur **7 776** suites de cinq lettres, le cycle se ferme **828 fois**, 432 au rang 3 et 396 au rang 5. Au rang 4, chaque paire devrait avoir au moins trois votes conformes, soit neuf votes en tout ; quatre classements transitifs n’en fournissent que huit au maximum. Le premier classement de majorité où chaque paire est décidée est trivial (rang 1 partout). L’égalité Borda en partant du rang 3 ferme 1 260 fois, mais peut n’être que trois marges nulles à rang pair : ne pas confondre égalité et contradiction stricte. Quand on remplace le préfixe par le sac final, 540 cycles demeurent et l’on perd **288 cycles réels** qui avaient fermé puis disparu. Le sens A>B de la dernière lettre contredit 288 orientations de cycle. Les 38 880 tests de préfixe et tous les échanges A↔B passent.
+
+Témoin concret, les lettres désignent des ordres par rang de A,B,C : `[5,2,1,0,0]` ferme à trois, `[5,2,0,1,0]` jamais, même multiset. La numérotation est définie dans le code. Pour un transfert : trois voix fixées à l’avance et réellement disponibles à la même horloge, un modèle contrôle à votes simples et mêmes fenêtres, un témoin qui réordonne les votes sans changer leur sac. Le signe du cycle dépend de la convention d’étiquetage des voix ; il ne signifie pas mécaniquement que BTC monte. Aucun BTC ni fit ni réserve. Rejeu `node check.js`.
