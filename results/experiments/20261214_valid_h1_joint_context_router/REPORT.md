@@ -1,0 +1,5 @@
+# H+1 : le contexte conjoint dégrade le choix des corrections
+
+Les quatre experts restent gelés. 3 510 désaccords éligibles pour ajuster le routeur en 2020, 3 382 pour le tester en 2021. Sur les **8 759 origines** 2021 : **53,813 % CUT**, **53,484 %** après routage conjoint (17 réparations / 46 dégradations). Le témoin « sens CUT seul » ne bascule jamais. AUC des erreurs, parmi les désaccords : 0,505 sens seul, 0,507 contexte conjoint. L’activation au hasard avec même nombre d’heures par mois et direction CUT donne P5/médiane/P95 **53,643 / 53,803 / 53,917 %** : le routeur est même sous P5.
+
+Combiner marge, amplitude, position, experts et interaction n’a pas rendu les corrections reconnaissables en 2021. Pas de retouche du seuil après évaluation. L’arbitrage à chaque heure reste autorisé ; le goulet est la séparation des bonnes et mauvaises corrections, pas la cadence. Rejouer avec les [mêmes entrées épinglées que le menu H+1](../20261214_valid_h1_tree_menu_increment/REPORT.md), aucune réserve.
