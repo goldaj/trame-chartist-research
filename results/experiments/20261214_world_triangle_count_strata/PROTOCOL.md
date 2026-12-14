@@ -1,0 +1,3 @@
+# WORLD : activité et désaccord du triangle
+
+Mêmes fenêtres UTC 4 h et mêmes préfixes que le contrôle des raccords. Fixer la médiane 2019 du nombre d’exécutions ETH/XBT par fenêtre comme seuil bas/haut, sans réestimation 2020/21. Témoin : même découpage par total d’exécutions ETH/USD, propre à cette jambe. Compter l’opposition >1 bp d’un mouvement natif et synthétique, avec raccords puis sans raccords, par année et strate. Quantifier changement de couverture : une classe devenue rare ne valide pas à elle seule une règle de liquidité. Aucune inférence sur le spread, les horloges par transaction, la prévision BTC ou la réserve.
