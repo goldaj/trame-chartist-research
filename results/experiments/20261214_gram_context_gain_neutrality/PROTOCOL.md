@@ -1,0 +1,5 @@
+# GRAM : mesurer seulement le gain de contexte déjà appris
+
+Reprendre tous les mots binaires de longueur 12 et le cap 8 de la [fixture précédente](../20261214_gram_predictive_code_length_boundary/REPORT.md). Quatre bras : ordre deux avec gain brut, témoin 1/2 permanent contre les mêmes probabilités sans contexte ; crédit ordre deux seulement sur les signes où le contexte a déjà été observé au moins une fois ; même condition pour ordre un. Pour le crédit conditionnel, un contexte nouveau multiplie le rapport par 1, pas 1/2/p0. Tous les compteurs évoluent et sont purgés au token suivant, même si on ne crédite pas de gain. Seuil exact rapport 2, aucune consultation de l'avenir.
+
+Mesurer divergences de frontières vis-à-vis du témoin uniforme et de la coupe fixe. Distinguer clôtures déclenchées **avant** le cap des clôtures rencontrant à la fois le cap et le seuil. Contrôle : inversion globale et exactitude sur tous les préfixes. Toute baisse de production due au cap n'est pas preuve d'absence de structure hors de ce réglage ; ne pas raccourcir la séquence de marché pour chercher un chiffre. Aucun prix ni score.
