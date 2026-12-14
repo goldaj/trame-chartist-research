@@ -1,0 +1,3 @@
+# GRAM : témoin signé du mécanisme, pas seulement du signe
+
+Rejouer les 4 096 fixtures du parseur d’appariement d’excursions. À chaque t de 8 à 12, distinguer nouvelle fermeture valide et absence (ne pas confondre « a déjà émis » et « émet maintenant »). Sur les seuls préfixes distincts, comparer la date de première émission à trois témoins emboîtés : durée + cumul final + changements de signe + signes d’extrémités ; ajouter les nombres d’excursions achevées positives/négatives par longueur; enfin ajouter les deux dernières excursions ordonnées et l’indicateur de fermeture au dernier pas. Identifier à quel niveau la règle devient reconstructible, avec et sans mémoire « a déjà émis ». Ne pas évaluer une direction BTC ni utiliser la réserve.
