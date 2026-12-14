@@ -1,0 +1,7 @@
+# H1 · Quatre bougies ne certifient jamais l’ordre intrafenêtre
+
+Sur BTCUSDT spot 2021, l’intervalle exact de l’aire recouvre zéro dans les **4 317 fenêtres complètes d’entraînement** et les **4 399 du second semestre**. Aucun signe strict certifié. La garde de 100 occurrences TRAIN a donc bloqué **tout ajustement**, y compris les témoins prévus. **54,950 %** est le score du CUT archivé sur les 4 416 heures du test, pas un score des bougies ni une preuve que leur volume signé est inutile.
+
+Chaque bougie indique le volume d’achats à l’agression et le volume de base total ([schéma officiel des archives Binance](https://github.com/binance/binance-public-data#klines)). Cela permet une aire exacte entre heures, mais pas de voir l’ordre des transactions *dans* une heure. La borne inclut toutes leurs permutations possibles, sans fabriquer une trajectoire intrabougie. Quatre closes non canoniques écartées et une heure de marge avant l’origine ; aucune date réservée.
+
+Conclusion : conserver la vraie chronologie des transactions pour ce candidat, ou tester un autre objet qui vise le flux interheures seulement et l’annonce comme tel. `OPENBLAS_NUM_THREADS=1 python run.py DOSSIER_DES_12_ZIP_BTC CUT.npz` · [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
