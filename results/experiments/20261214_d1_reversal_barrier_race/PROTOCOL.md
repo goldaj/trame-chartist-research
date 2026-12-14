@@ -1,0 +1,3 @@
+# J+1 : la course oscillation/déplacement classe-t-elle le jour suivant ?
+
+Appliquer la [grammaire gelée](../20261214_gram_reversal_barrier_race/PROTOCOL.md) aux 24 bougies Kraken H1 closes. Trois bras : ordre des deux événements (±1), émission seule (0/1) et signe net arrêté exactement au même front (0 si somme nulle). Les zéros sans front ne sont pas remplacés par des données futures. Un coefficient delta-logit TWIN par bras, L2 .03, seuil et cohortes inchangés, TRAIN 2017–19 / 2020 et comparaison 2020/2021. Publier couverture, état neutre vs absence, décisions et Brier, Q05 par mois. Le token est invariant au signe global, pas une direction implicite. Réserve fermée.
