@@ -1,0 +1,5 @@
+# D1 · Le filtre de courbure réelle ajoute trois erreurs
+
+Sur **184 jours** au second semestre 2021, les trois bras non filtrés choisissent un coefficient nul sur TRAIN et gardent **TWIN à 54,477 %**. Sur les **30 dates** MONITOR protégées selon la perturbation simulée, la courbure filtrée recule à **52,791 %** sur la cohorte entière : 3 erreurs ajoutées, aucune réparée. Le 10 ans sur la même porte produit le même score et les mêmes totaux de corrections, sans que cela prouve l’identité des décisions par jour.
+
+107 jours éligibles à une édition sous l’horloge simulée du lendemain. Précontrôle UTC sur trois cas. Les taux réels au pair sont une source différente des cours BTC, mais l’archivage actuel n’atteste ni disponibilité au moment précis du marché ni millésime d’origine. La robustesse mathématique du signe filtré à ±1 pb ne garantit pas sa valeur de prévision. Rien de la période réservée n’a été ouvert. [Protocole](PROTOCOL.md) · [Métriques](metrics.json) · [Source Treasury](https://home.treasury.gov/resource-center/data-chart-center/interest-rates). `OPENBLAS_NUM_THREADS=1 python run.py REAL_2021.xml TWIN.npz`.
