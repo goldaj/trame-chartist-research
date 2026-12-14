@@ -1,0 +1,3 @@
+# H+1 : information ADS dans le classement des corrections, pas dans leur direction
+
+Ajouter au [routeur de contexte](../20261214_valid_h1_joint_context_router/PROTOCOL.md) niveau, pente sept jours et révision ADS observables après la garde minuit local, avec témoin d’âge de l’édition et de l’observation. Même désaccords éligibles, douze heures closes, exposition maximum dix jours ; trois comparaisons contexte seul / contexte + âges / contexte + âges et trois valeurs, plus sens CUT témoin. Entraîner sur 2020 seulement et BA/AUC/corrections en 2021, seuil pondéré >.5 fixé, modèle L2 .05. Vérifier tout timestamp ADS pré-2022 et ne tirer aucun verdict confirmatoire du même historique. Placebos à mois et sens CUT appariés, 2048 tirages.
