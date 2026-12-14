@@ -1,0 +1,3 @@
+# D1 : répartition des erreurs selon la marge prévisionnelle TWIN
+
+Référence TWIN figée, 2017–2021 seulement, marge absolue entre probabilité et seuil antérieur de la prévision. Trois bandes fixes ≤1, ≤2, ≤5 points de probabilité ; cohorte complète, pas de réajustement et pas de sélection d'une bande à partir du résultat. Poser deux questions : les décisions proches du seuil contiennent-elles plus d’erreurs pondérées que des masques mêmes mois et signes prédits (100 témoins par bande), et combien d’erreurs pondérées resterait-il à corriger pour une cible 60 % ? Ventiler par année et classe, mesurer le plafond parfait ; aucun score de nouveau modèle ni réserve. Le seuil du repère étant antérieur, sa marge n’est pas assimilable à une probabilité d’erreur.
