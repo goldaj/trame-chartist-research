@@ -1,0 +1,53 @@
+{
+  "monitor_n": 8760,
+  "train_n": 8760,
+  "complete_monitor": 8760,
+  "complete_train": 8756,
+  "baseline": 0.5380713320941349,
+  "arms": {
+    "actual": {
+      "coeff": -0.02,
+      "accuracy": 0.5372673198899789,
+      "signal_nonzero": 8760,
+      "repairs": 160,
+      "new_errors": 167,
+      "interval": [
+        -0.004198952953402825,
+        0.0023867629474918794
+      ]
+    },
+    "price_only": {
+      "coeff": 0.01,
+      "accuracy": 0.5346682721711781,
+      "signal_nonzero": 8760,
+      "repairs": 102,
+      "new_errors": 132,
+      "interval": [
+        -0.006039824460463092,
+        -0.0004049190275259894
+      ]
+    },
+    "rotated_volume": {
+      "coeff": 0,
+      "accuracy": 0.5380713320941349,
+      "signal_nonzero": 8760,
+      "repairs": 0,
+      "new_errors": 0,
+      "interval": [
+        0,
+        0
+      ]
+    },
+    "amplitude_only": {
+      "coeff": 0.01,
+      "accuracy": 0.535578511063138,
+      "signal_nonzero": 8760,
+      "repairs": 63,
+      "new_errors": 85,
+      "interval": [
+        -0.0046800418788276775,
+        -0.00009475726153469993
+      ]
+    }
+  }
+}
