@@ -1,0 +1,3 @@
+# J+1 : horloge dérivée de l’activité sur fenêtre de 24 h
+
+Transposer le découpage par quantité de transactions BTC Kraken de H+1. Fenêtre de 24 bougies 1 h clôturées, en gardant comme pour le triangle un délai d’une heure avant l’origine. Budget = 4× médiane du nombre de transactions sur les 168 heures qui précèdent cette fenêtre, support passé 144/168 min. Trois bras : masse fractionnée, bougies indivisibles, deux blocs fixes 4 h plus débit terminal relatif. Même traitement incomplet, mêmes trois caractéristiques, offset TWIN et pénalité .03. TRAIN 2017–19, monitor 2020/21, jamais la réserve. Le signe du corps n’est pas celui des exécutions individuelles.
