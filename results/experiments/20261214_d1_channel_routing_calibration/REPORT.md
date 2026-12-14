@@ -1,0 +1,3 @@
+# J+1 : le routeur de canal n’autorise aucune bascule
+
+En 2020, aucune des six cellules préspécifiées (trois marges × deux directions) ne passe le filtre. La meilleure borne basse individuelle de Wilson vaut 39,4 %, contre 50 % requis. Le témoin sans tertiles n’active rien non plus. Sur 364 jours en 2021 le routeur peut changer chaque jour mais revient donc à **55,838 % TWIN**, contre **52,072 %** pour l’arbre seul (70 réparations et 85 nouvelles erreurs). Ce retour à TWIN n’est pas un gain et ne borne pas les autres routeurs. La règle Wilson est un filtre de sélection descriptif, non une preuve sous dépendance temporelle. Rejouer `python check.py <script de l’arbre du canal D1> <Kraken XBT/USD H1 pré-2022> <sorties gelées TWIN>`. Réserve fermée.
