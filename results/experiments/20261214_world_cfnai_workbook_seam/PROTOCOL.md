@@ -1,0 +1,3 @@
+# CFNAI : raccorder les classeurs sans joindre sur une colonne future
+
+Comparer le classeur historique officiel 2012–2018 au classeur 2019+ déjà qualifié. N'admettre que les 84 premières lectures de mois 2012–2018, et les 35 observations récentes admissibles dont la publication est antérieure à 2022. Contrôler que les dates observation/calcul/parution de l’édition de janvier 2019 concordent entre calendriers ; la valeur du mois décembre 2018 doit provenir exclusivement du premier fichier. Vérifier lacunes, dates de calcul/publication, nombre d'éditions exploitables pour un entraînement 2017–19, et quantifier les révisions contiguës sur le raccord chronologique. Les nombres de colonne ne sont pas un identifiant. Aucun BTC, aucun ajustement.
