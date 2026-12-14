@@ -1,0 +1,3 @@
+# WORLD · Même semaine, deux pièces OeNB
+
+Comparer le graphique 3 du [PDF attaché au communiqué du 5 juin 2020](https://www.oenb.at/news-und-events/presse/presseaussendungen/2020/20200605.html) au [classeur du 19 juin](../20261214_world_oenb_gdp_release/REPORT.md). Alignement uniquement sur semaines calendaires KW12–21 et agrégat réel en glissement annuel. Mettre les deux valeurs à une décimale, vérifier libellé et unités, compter différences, signes et inversions de la variation semaine à semaine, erreurs d'arrondi distinguées de révisions. Comparer les dates de publication, ne pas utiliser la date de clôture éditoriale. Pas de BTC, réimpression de série ni d'hypothèse sur l'heure initiale. Télécharger les deux sources uniquement, vérifier empreintes et formats.
