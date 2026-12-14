@@ -1,0 +1,5 @@
+# Protocole J1 · Écho entre maturités réelles, sur l’heure de diffusion
+
+Appliquer la [même grammaire H1](../20261214_h1_real_curve_echo_by_edition/REPORT.md) sans modifier le seuil (2 pb), le délai maximum (deux éditions), le reset après émission/lacune ou l’exclusion du changement de méthode du 6 décembre 2021. Champs TIPS 5/10 ans sur la même observation. Date conventionnelle d’admission : lendemain 06 UTC ; conserver au plus 24 h à l’origine du jour UTC et jamais à la date d’observation nue. Trois témoins : variation 10 ans sur les mêmes admissions, variation 10 ans sur toutes les dates fraîches et accord simultané. H1 et J1 jugent des horizons différents, pas une réplication indépendante.
+
+TRAIN 2020, MONITOR 2021, 365 cibles, horloge contrôlée par trois fixtures UTC et trois troncatures futures. Sources SHA dans le code, coefficient parmi [0, ±.01, ±.02] et ancrage standard. Blocs circulaires 7 j à 5/95%, 1000 tirages, graine 911. Archive rétrospective, l'heure de la disponibilité historique réelle n'est pas attestée ; pas de réserve ni promotion. Les origines non actives conservent TWIN.
