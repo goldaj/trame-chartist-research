@@ -1,0 +1,3 @@
+# Weekly Economic Index : qualifier le régime de publication et le classeur de vintages
+
+Vérifier sur les sources primaires la cadence antérieure à 2022, la date de démarrage réel, la repondération et le risque des effets de base. Tenter le classeur officiel Dallas, lire uniquement noms d’onglets et en-têtes, ne pas traiter la série actuelle comme première parution. Si aucun millésime pré-2022 utilisable n’est attesté, ne rendre aucune série disponible pour le backtest. Aucun score ni valeur du marché, aucune réserve.
