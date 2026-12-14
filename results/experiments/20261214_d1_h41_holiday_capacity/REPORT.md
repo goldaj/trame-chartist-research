@@ -1,0 +1,5 @@
+# J+1 : le calendrier H.4.1 autour des congés n’offre pas assez de corrections
+
+Sept éditions avec heure programmée, appliquées aux **1 826 origines** de TWIN (54,521 %). Sur le premier jour UTC admissible, **1 erreur couvre 7 activations**, plafond idéal **54,571 %**. Sur trois jours : **10 erreurs sur 21 activations**, plafond **55,038 %**. L’ajout de l’édition de juillet 2019 sans heure confirmée, intégrée avec convention journalière prudente, porte le plafond 3 j à **55,089 %**. Les huit dates sont qualifiées dans le [registre WORLD](../20261214_world_h41_holiday_register_extension/REPORT.md) et ses sources précédentes.
+
+Un faux calendrier du jeudi déplace six des sept premiers jours, et donne superficiellement quatre corrections au lieu d’une. À trois jours, huit origines changent ; certaines sont trop tôt et d’autres appartiennent aux effets de bords des fenêtres. Attendre un jour de plus n’est pas une stratégie prouvée : la sensibilité mesure le plafond, pas l’effet causal de publication. Cela n’évalue ni les chiffres du bilan ni toutes les éditions régulières. Aucun fit, prix individuel ou accès réserve.
