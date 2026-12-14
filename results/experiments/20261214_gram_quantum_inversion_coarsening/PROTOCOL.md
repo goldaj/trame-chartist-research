@@ -1,0 +1,3 @@
+# Protocole : inversion sous rapprochement des horloges
+
+Énumérer toutes les suites de trois franchissements distincts par côté dans huit unités. Conserver l'appariement par rang, mais grouper les temps dans des bacs de deux unités, aux deux phases possibles. Un signe nul est abstention. Vérifier si une inversion lisible après coarsening prouve une inversion fine au plus tard dans le bac de certification, et si le sens et l'heure de la toute première inversion sont conservés. Comparer les phases et publier un contre-exemple si l'identité échoue. Synthétique uniquement, sans données marché.
