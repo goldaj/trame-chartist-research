@@ -1,0 +1,5 @@
+# Le trou de juillet ETH/USDT provenait du lot local
+
+L'[archive officielle Binance](https://data.binance.vision/?prefix=data/spot/monthly/klines/ETHUSDT/1h/) retrouvée dans le cache contient **744 / 744 heures** de juillet 2021, empreinte SHA-256 `7048eb9eec2a091a3550f16870b93165eb21885ba6e217dac28682aebf248241`, zéro doublon, écart de formulaire ou ligne rejetée détectés. Les frontières juin→juillet et juillet→août sont continues. Août reste à **739 / 744 heures** après contrôle, dont une ligne rejetée et quatre absentes : la nouvelle archive ne répare pas août.
+
+Sur l’horloge ETH seule, les **31 origines J+1 de juillet** sont admissibles au regard de la garde de 1 h et 24 heures adjacentes, et le fichier ajoute **32 fenêtres** sur juillet et la frontière début août. Le nombre effectivement apparié à BTC doit être mesuré dans le rejeu, pas présumé. L'empreinte et la structure d'archive n'attestent pas l'heure historique de réception. Aucun recalcul du candidat gelé, aucun score et aucun usage de la réserve. Rejeu `python probe.py DOSSIER_JUIN_AOUT ZIP_JUILLET`, côte à côte avec les sidecars d'origine. [Agrégats](metrics.json).
