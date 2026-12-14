@@ -1,0 +1,3 @@
+# J+1 : premier essai ADS avec valeurs d’époque
+
+Utiliser la [série ADS vérifiée](../20261214_world_ads_pre2022_last_readings/REPORT.md), dernière lecture portée au plus 10 jours depuis la garde J+2 minuit UTC, tout cas incomplet commun aux bras laissé à TWIN. Comparer états univariés niveau, variation sept jours, révision du dernier jour précédent, âge d’édition, âge de l’observation et niveau retardé d’un millésime. Train 2017–19, poids égal par édition, standardisation TRAIN, un coefficient delta logit L2 0,03, même seuil TWIN, test chronologique annuel 2020/21. Rééchantillonner des blocs calendaires mensuels, donner nombre d’éditions, précision équilibrée et Brier, corrections et dégradations. Pas de valeur par date publiée, aucune réserve.
