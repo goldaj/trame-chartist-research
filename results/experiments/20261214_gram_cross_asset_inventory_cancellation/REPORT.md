@@ -1,0 +1,5 @@
+# Un token monde peut sembler équilibré alors que ses actifs ne le sont pas
+
+Sur **4 096** mots de six événements, la somme commune ferme au moins un token dans **2 296** (56,05 %). Exiger le retour de **chaque** actif à zéro en ferme dans **648** (15,82 %). **28 672** contrôles de préfixe et toutes les symétries d'inversion des signes et d'échange d'actifs passent. Sur 220 groupes où histogramme et toutes les dates de fermeture scalaire coïncident, **10** contiennent une segmentation vectorielle différente.
+
+Exemple : `B− B+ A− A+ A+ A+` et `B− A− A+ A+ B+ A+` ont mêmes effectifs et fermeture scalaire au pas 4. Le premier est réellement à zéro dans les deux inventaires ; le deuxième y oppose A+ et B− et ne ferme aucun token vectoriel. Un mot scalaire confond neutralisation et désaccord. Le mot vectoriel est plus exigeant, donc un candidat marché doit mesurer couverture et distinguer un véritable zéro d'un flux absent ; ne jamais imputer un actif fermé ou non reçu. Rejeu `node fixture.cjs`. Aucun prix ou score.
