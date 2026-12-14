@@ -1,0 +1,3 @@
+# VALID : réentrée aux barrières fixes, M1 contre M5
+
+Bitstamp BTC/USD M1, années 2016 et 2021, 60 minutes présentes et heure fermée. Ancrage au premier open. Deux barrières log ±10 et ±25 points de base, seuils structurels figés. À l’aide uniquement des clôtures, mémoriser premier seuil atteint, seuil opposé, puis premier retour d’au moins zéro vers l’ancre. En M5, mêmes origines et clôtures chaque cinquième minute. Compter états suiveurs, émissions, changement de signe et délai parmi le support partagé. Comparer les deux masques, sans baisse artificielle des seuils ni permutation après examen. Même observation à chaque pas, pas d’inférence OHLC, aucune cible ni ajustement ; réserve fermée.
