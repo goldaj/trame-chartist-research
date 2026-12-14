@@ -1,0 +1,5 @@
+# Deux parités modifient la coupe, rarement le signe de l’aire
+
+Sur **15 625 chemins synthétiques** de six pas, la condition de double parité change **9 600 frontières ou expirations (61,44 %)** par rapport à la coupe sur variation cumulée seule. Cela comprend 800 expirations supplémentaires ; 14 460 chemins émettent. Parmi les 8 800 émissions retardées, le signe de l’aire du préfixe s’inverse strictement par rapport à l’ancien front **128 fois (1,45 %)**.
+
+À la nouvelle frontière, l’aire contredit strictement le signe du déplacement net 966 fois et le signe du dernier pas 6 528 fois. Ce sont des contrôles de contenu à durée égale, pas des prédictions. Les vérifications de symétrie par miroir et de conservation du premier front après prolongement ont réussi pour toutes les émissions. Tester le report de cette grammaire sur un marché demanderait de fixer avant calcul la quantification causale des pas à cinq symboles et de comparer à la fois délai et contenu. Aucun BTC ni réserve. [Protocole](PROTOCOL.md) · [Code](check.py) · [Comptes](metrics.json).
