@@ -1,0 +1,7 @@
+# GRAM — la frontière de coalescence est une simple étendue
+
+Sur 147 456 préfixes vérifiés (49 152 par capacité), aucune dissociation entre la frontière de fusion des états et le premier instant où l'étendue de la somme des signes atteint K. 4 094, 3 068 et 1 070 mots sur 4 096 ferment pour K=2,4,6.
+
+**Pourquoi.** Avant et jusqu'au premier passage, soient S la somme courante, m son minimum et M son maximum, préfixe vide inclus. Les marches issues de 0 et K valent S−m et K+S−M : tant que M−m≤K, la première ne peut pas excéder K et la deuxième ne peut pas passer sous 0, donc seule leur barrière propre intervient. Les transitions écrêtées sont monotones ; tous les autres états se trouvent entre ces deux marches. Elles se rejoignent exactement lorsque M−m=K, sur K si le nouveau record est haut et sur 0 s'il est bas. Après la fusion, elles ne peuvent plus diverger. La frontière et son signe ne forment donc pas une grammaire autonome.
+
+Le champ **après** la frontière contient encore de l'ordre. Pour K=4, les deux mots de la fixture ferment au pas 4 sur 0 avec même histogramme, même étendue finale 5 et même dernier signe, mais leurs états finaux valent 3 et 2. Tester ce contenu sur masque et durée constants reste possible ; le témoin doit déjà inclure l'étendue, l'état à la frontière et l'histogramme du suffixe. Pas de score ni de donnée historique. Reproduction : `python gram_saturated_walk_sync.py`.
