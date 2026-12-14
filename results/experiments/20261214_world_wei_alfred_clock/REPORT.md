@@ -1,0 +1,7 @@
+# WEI : 175 dates ALFRED avant 2022, trois hors cadence
+
+Le [calendrier du communiqué](https://alfred.stlouisfed.org/release/downloaddates?ff=txt&rid=465) et la [liste des millésimes de la série](https://alfred.stlouisfed.org/series/downloaddata?seid=WEI) concordent exactement : **75 dates 2020 et 100 dates 2021**, 85 mardis, 87 jeudis, deux mercredis et un vendredi. Entre première et dernière date, sept dates théoriques mardi/jeudi ne figurent pas dans le calendrier ; trois jours hors cadence y figurent (25/11/2020, 12/11 et 24/11/2021). Un calendrier générique aurait donc activé au moins sept fois une date non attestée et manqué trois éditions.
+
+Le [papier Dallas Fed de 2021](https://www.dallasfed.org/-/media/documents/research/papers/2020/wp2011r1.pdf#page=15) décrit une heure programmée pour la cadence classique, pas l'arrivée réelle du fichier. ALFRED indique aussi que la date peut provenir de FRED en dernier recours. Prochaine vérification : échantillon de millésimes exacts et référence du dernier samedi de chaque édition, avec une garde conservatrice avant tout test. Aucune valeur utilisée, aucune réserve ouverte.
+
+[Protocole](PROTOCOL.md) · [Code](check.py). Rejeu : télécharger les deux pages exactes citées, puis `python check.py CALENDRIER_TXT FORMULAIRE_HTML`.
