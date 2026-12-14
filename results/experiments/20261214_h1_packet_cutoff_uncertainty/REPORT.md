@@ -1,0 +1,7 @@
+# H+1 · Deux tiers des nouvelles fermetures ne survivent pas à ±1 pb
+
+Sur les **8 760 heures de 2021**, la [règle à un dépassement](../20261214_h1_one_pass_packet_market/REPORT.md) ajoute **457** fermetures au seuil nominal. En exigeant que chacun des deux bras — pile stricte et dépassement — émette le même premier token sur toute la bande de **±1 point de base autour de la médiane TRAIN**, seuls **161** écarts restent certains (**35,23 %**). Ils touchent **82 erreurs CUT** ; même leur correction parfaite ne porterait le score qu'à **54,742 %**, contre **53,807 %** pour CUT sur ce lot. Ce plafond n'est pas une prévision.
+
+Sur l'ensemble des fenêtres du dépassement, 2 570 ferment avec un pas certain, 3 840 restent ouvertes pour tout seuil, et 2 350 changent de premier token. Comparer les seuls bouts de bande manque **343** de ces ambiguïtés : un changement intérieur peut disparaître avant la seconde extrémité. L'inventaire simple a lui aussi 2 419 fenêtres ambiguës, dont 362 non détectées par les extrémités.
+
+Ce test mesure la sensibilité à **une seule frontière de classement commune** à l'heure, pas une erreur attestée du fournisseur, ni un intervalle probabiliste. Avec « égalité = type bas », il suffit d'examiner le seuil inférieur et chaque amplitude observée dans la bande, sans quadrillage approximatif. Pas de nouveau fit ni choix de seuil sur 2021 ; le repère, les empreintes des données et la réserve sont inchangés. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
