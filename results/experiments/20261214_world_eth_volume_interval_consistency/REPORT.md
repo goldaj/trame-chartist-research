@@ -1,0 +1,5 @@
+# WORLD · Volume acheté : l’unité change parfois le signe
+
+Sur **17 507** bougies ETHUSDT de durée nominale (2020/21), aucune incohérence comptable : le prix moyen implicite total, acheteur et vendeur est toujours dans [bas, haut], même sans tolérance. Pourtant, sur **23/17 507 (0,131 %)**, la dominance acheteur/vendeur en quantité d’ETH et celle en montant USDT ne donnent pas le même verdict (11 en 2020, 12 en 2021). Les deux codages ne sont pas strictement interchangeables ; ne pas corriger l’un à partir de l’autre. C’est attendu si les sous-groupes achètent/vendent à des prix moyens différents à l’intérieur de la bougie, sans impliquer faux volume ou anomalie de marché.
+
+En octobre 2019, les deux routes présentent 744/744 invariants valides et **aucune inversion de dominance** entre ZIP et REST, y compris pour la bougie aux volumes divergents. Ça ne qualifie ni les volumes bruts des autres mois ni l’heure de réception historique. Sept lignes de durée atypique sont exclues de 2020–21 ; aucune prévision ni donnée de réserve. Rejouer `python run.py ZIP2020 ZIP2021 ZIP_JUIL2021 ZIP_OCT2019 REST_OCT2019`.
