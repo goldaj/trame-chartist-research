@@ -1,0 +1,7 @@
+# WEI donne un neuvième bras distinct, pas un meilleur routeur J+1
+
+Sur les **354 mêmes origines 2021**, le plafond avec les réponses passe de **97,462 % à 97,739 %**. La pente WEI à âge égal est disponible sur 85 jours ; le bras retourne 45 prédictions, dont 19 réparations et 26 dégradations (54,195 % seul). Les tests excluent une branche constante, une copie ou un opposé exact d’un expert existant.
+
+Quand les huit experts restent d’accord avec TWIN, le bras change deux prédictions : **1 réparation, 1 dégradation**, et huit erreurs communes restent même pour l’oracle. Le repli utilisable avant réponse fait **56,245 %** contre **56,255 % TWIN**. Les 4 096 témoins appariés par mois, verdict et silence reproduisent à l’identique le gain de couverture de +0,278 point : leur comparaison est dégénérée sur ce support, pas une preuve d’effet. Aucun progrès directionnel confirmé.
+
+[Protocole](PROTOCOL.md) · [Code](check.py) · [Agrégats](metrics.json). Rejeu : passer le CSV WEI local, le [script J+1](../20261214_d1_wei_equal_age/check.py), le [script du menu servant de base](../20261214_valid_d1_oracle_m2_increment/check.py) puis les arguments de ce dernier. Les deux erreurs initiales d’ordre d’arguments ont été arrêtées avant fit ; la version documentée rejoue sans changement de données, fenêtre ou hypothèse. Réserve fermée.
