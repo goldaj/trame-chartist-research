@@ -1,0 +1,5 @@
+# Protocole GRAM · Le sens ne dit pas quel flux reste
+
+Sur 3^8 mots signés, comparer deux règles causales d’annulation d’une unité par arrivée contraire : retirer d’abord le plus ancien élément restant (FIFO) ou le plus récent (LIFO). Dans les deux cas, l’inventaire contient au plus un signe à chaque instant. Vérifier masse et signe égaux au cumul sur chaque préfixe, et invariance des émissions en coupant le futur. Hypothèse structurelle : au dernier instant après un passage par zéro, FIFO conserve exactement les |solde| derniers éléments du signe résiduel. Son rang de survivants est donc élément par élément au moins aussi récent que LIFO. Vérifier aux rangs plutôt que seulement à la moyenne et tester le miroir.
+
+Comparer au témoin des mêmes durée, histogramme, solde, dernière date de solde nul, et même signe et âge du dernier élément du signe compté. Mesurer part de mots avec différence d’âge FIFO/LIFO, écart d’âge moyen et collisions du témoin suggérant une information d’ordre encore distincte. Aucune hypothèse de données, rendement, marché ou valeur directionnelle, monofil <60 s. Code et cas reproductibles publiés.
