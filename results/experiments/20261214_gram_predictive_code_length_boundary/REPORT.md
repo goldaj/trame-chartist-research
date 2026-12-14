@@ -1,0 +1,7 @@
+# Couper selon la compression donne une nouvelle frontière, surtout pour une mauvaise raison
+
+Les **4 096** mots de 12 signes passent l’inversion globale et **53 248** contrôles de préfixe. L’ordre deux diffère de la coupe fixe sur 3 856 mots et de l’ordre un sur 2 544. À nombre de signes, bigrammes et frontières d’ordre un identiques, **462 sur 634** classes de plusieurs mots gardent des frontières différentes. Exemple : `001000000000` ferme aux positions 3 et 11, `000100000000` à 8 uniquement.
+
+Mais le diagnostic additionnel de démarrage montre que **10 544 des 10 880 clôtures par seuil** d’ordre deux (96,91 %) se font sans que le modèle ait utilisé une seule fois un contexte déjà observé dans le segment. Il a essentiellement gagné parce que sa probabilité de secours 1/2 est moins confiante que celle du modèle sans contexte au moment d’une rupture. Par exemple, sur `001`, le modèle sans contexte donne au troisième signe une probabilité 1/6 et celui à deux signes non encore appris 1/2 ; le rapport cumulé atteint exactement 2 après trois signes. C’est une frontière causale neuve, **pas** la preuve que l'ordre deux a appris une structure.
+
+Suite utile : comparer à un témoin 1/2 permanent, et, dans un autre protocole, ne créditer le gain de structure que si un contexte déjà vu est effectivement utilisé. Ne pas lancer un fit marché sur cette version en la présentant comme une meilleure grammaire apprise. Rejeu `node fixture.cjs`. Aucun prix ni score.
