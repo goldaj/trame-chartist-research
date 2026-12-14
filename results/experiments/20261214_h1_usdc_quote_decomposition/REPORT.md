@@ -1,0 +1,7 @@
+# H+1 · Changer le numéraire USDT→USDC change rarement le signe de BTC
+
+Sur **8 726 heures communes de 2021**, convertir BTC/USDT au moyen du marché USDC/USDT change le signe de la dernière variation sur **54 heures (0,62 %)**. Le témoin utilisant la variation de la paire stable **retardée d'une heure** change **53** signes, dont **13** communs au calcul simultané. Le proxy rapproche 23 signes du BTC/USD Bitstamp, mais crée **31** nouveaux désaccords ; le témoin rapproche 17 et en ajoute 36. La correction de numéraire n'explique donc pas une amélioration nette d'accord dans ce lot.
+
+Parmi les 54 heures changées, CUT commet **26 erreurs** sur la cible H+1. Même en les corrigeant parfaitement et en gardant CUT le reste des **8 760 heures**, le plafond n'est que **54,105 %** (CUT **53,807 %**). La conversion change bien l'information mais pas à un niveau de couverture utile pour un correcteur limité à ces désaccords. **USDC n'est pas USD**, et le contraste ne permet ni d’isoler causalement la place ni de mesurer une parité officielle.
+
+Les sept clôtures Binance non conformes (quatre BTC/USDT, trois USDC/USDT) sont rejetées avec les fenêtres qui les utilisent, sans recherche ni imputation de cours. Les calculs de signe utilisent les prix décimaux sans approximation de logarithme ni changement de seuil. Aucun modèle, prédiction individuelle ni accès à la réserve. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
