@@ -4,7 +4,7 @@
 
 ## Point de lecture du 14 décembre, 08 h 05 UTC
 
-**3 860 rapports sur 4 163** du corpus gelé sont maintenant lus en entier et fichés, en complément de l'inventaire automatisé et de la synthèse initiale ci-dessous. Derniers lots : [3841–3850](reading/0342.md) et [3851–3860](reading/0343.md) ; dernière synthèse transversale : [3601–3750](reading/SYNTHESIS_3601_3750.md). Le prochain rapport non fiché est le rang 3861. Ce compteur n'est ni un nombre de grammaires ni un nombre d'ajustements.
+**3 870 rapports sur 4 163** du corpus gelé sont maintenant lus en entier et fichés, en complément de l'inventaire automatisé et de la synthèse initiale ci-dessous. Derniers lots : [3851–3860](reading/0343.md) et [3861–3870](reading/0344.md) ; dernière synthèse transversale : [3601–3750](reading/SYNTHESIS_3601_3750.md). Le prochain rapport non fiché est le rang 3871. Ce compteur n'est ni un nombre de grammaires ni un nombre d'ajustements.
 
 **Contrôle de preuve à retenir :** [quatre journées](reading/0314.md) ne peuvent atteindre une résolution unilatérale de 5 % sous le test de signe idéal par journée, même avec toutes les journées favorables. Pour un score nominal de 62 %, le scénario Wilson idéal demande environ 1 624 cas effectifs à performance fixée, ou 3 687 pour viser 80 % de puissance. Ce ne sont ni des tailles garanties ni une autorisation d’ouvrir la réserve. Le prochain signal doit d’abord corriger des erreurs sur plus de dates indépendantes ; multiplier les fenêtres des mêmes journées ne les remplace pas.
 
