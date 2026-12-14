@@ -1,0 +1,7 @@
+# Horloge partielle : même l’accord de deux ordres globaux peut être trompeur
+
+59 049 mots de cinq instants, propagation et énumération exacte concordantes. Avec tous les ordres locaux permis, un événement est certain dans 1 944 cas, son signe et sa date dans 948, et les trois étapes sont séparées dans tous les cas possibles pour 474 mots. Les deux conventions globales omettent une possibilité dans **3 084 mots**. Elles concluent toutes deux qu’un événement existe alors qu’il peut ne pas exister dans **2 358 cas** ; **1 938** fois elles s’accordent même sur le signe et la date alors que le jeu complet contredit cet accord.
+
+Exemple : les deux flux font −,−,−,+,+. A d’abord dans les deux derniers instants donne confirmation B au pas 4 puis A au pas 5 ; B d’abord dans les deux donne l’accusé B au pas 5 juste avant A. Mais B avant A au pas 4 puis A avant B au pas 5 ne confirme jamais A. La permutation varie d’un instant à l’autre ; la mission n’est pas résolue par deux tris extrêmes. Ce résultat synthétique justifie un contrôle de possible/certain pour les données horodatées, pas un score prédictif.
+
+[Protocole](PROTOCOL.md) · [Code](gram_handshake_partial_clock.py) · [Mesures](metrics.json).
