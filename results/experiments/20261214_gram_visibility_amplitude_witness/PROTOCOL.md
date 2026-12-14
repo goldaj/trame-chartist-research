@@ -1,0 +1,3 @@
+# Visibilité : lever la contrainte d’amplitude, sans changer l’horloge du témoin
+
+Étendre [le test unitaire](../20261214_gram_visibility_degree_gap/REPORT.md) à 5⁶ pas dans {−2,−1,0,1,2}. Fermer sur la première occurrence de trois liens obliques. Appariement témoin : sur le même front, même séquence de signes avec amplitudes réduites à l’unité ; comparer le degré horizontal exact et le degré oblique. Décompter la frontière horizontale native et vérifier qu’une lettre différente ne vient pas d’un changement de durée. Comparer les possibilités à histogramme intégral des pas et temps d’émission identiques. Suffixe +2/−2/0, aucun marché.
