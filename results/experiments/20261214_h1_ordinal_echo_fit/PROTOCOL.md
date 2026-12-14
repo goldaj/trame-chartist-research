@@ -1,0 +1,5 @@
+# H+1 · Décodeur à front d’écho identique
+
+Utiliser la [qualification sans labels](../20261214_h1_ordinal_echo_support/REPORT.md), la même origine CUT et sept blocs horaires complets de [t−8 h, t−1 h). Le premier écho à triplets disjoints donne une frontière. Sur cette même paire pour tous les bras, comparer le signe de la différence des déplacements, le signe de leur somme et le signe du second triplet. Contrôle causale de transformation : signe de la différence après carré signé des sept rendements, ce qui garde les rangs et le front. Chaque bras ajuste sur les mêmes émissions un coefficient logistique sans intercept régularisé à 0,03, ajouté à la probabilité CUT en logit, avec standardisation TRAIN et repli CUT ailleurs. Même seuil natif. Aucun choix selon les scores.
+
+2017–2019 TRAIN et 2020/2021 suivis séparés, puis 2020 TRAIN et 2021 suivi. Même bloc de garde, dates et efficience, métriques BA, Brier, corrections/dégradations, quantile 5 % du delta apparié par mois (4 096 tirages). Suivre les signes opposés par transformation et les deux distances d’écho sans sous-sélection. Pas de prix ni de prévisions par cas, pas de réserve 2022–26 ni d’ordre.
