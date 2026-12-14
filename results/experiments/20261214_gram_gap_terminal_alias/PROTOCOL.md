@@ -1,0 +1,3 @@
+# GRAM · Même frontière de remplissage, nouveau contenu ou non ?
+
+Reprendre les 46 656 suites de six pas du [parseur](../20261214_gram_gap_completion/REPORT.md). Le contenu signé de base est le signe du pas de clôture ; lorsque deux quantifications ne modifient pas les signes ni les fronts, c’est un alias par définition. Tester un contenu alternatif explicitement fixé : le signe du pas de clôture multiplié par le signe de (amplitude de ce pas moins largeur de l’intervalle gelé), et contrôler les éventuelles valeurs nulles et oppositions. Distinguer largeur initiale de 2/3 et amplitude du pas terminal ; montrer un contre-exemple à l’équivalence signe/largeur ou constater qu’il n’existe pas. Jamais de fit, marché, ni réserve.
