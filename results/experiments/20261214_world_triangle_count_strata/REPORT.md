@@ -1,0 +1,5 @@
+# WORLD : le seuil de nombre de trades se démode
+
+Sur les mêmes 6 567 fenêtres 4 h, le seuil médian 2019 vaut 299,5 exécutions ETH/XBT (native) et 1 089,5 ETH/USD. Sans raccords, les oppositions sont plus fréquentes dans la strate native basse : 16,47 % contre 8,51 % en 2019, 10,71 % contre 5,89 % en 2020, et 12,00 % contre 4,07 % en 2021. Mais en 2021, cette strate ne représente plus que **75/2 186 fenêtres (3,43 %)**, contre 50 % par construction en 2019. Le témoin ETH/USD est encore plus déséquilibré : **2/2 186 (0,09 %)**. En 2020, pour le prix de bout en bout, le contraste ETH/USD est même inversé (3,44 % bas, 3,66 % haut).
+
+Le comptage décrit un écart de construction, pas un spread ou un décalage d’horloge mesuré. Un seuil absolu hérité de 2019 ne convient pas comme filtre stable multi-régimes. Le prochain témoin pertinent est un rang relatif calculé sur une fenêtre **déjà clôturée**, sans changer le seuil de signe. Données et exécution : mêmes trois préfixes que le contrôle WORLD des raccords. Aucune prévision, aucun fit et aucune réserve.
