@@ -1,0 +1,7 @@
+# GRAM · Ancre partagée : on certifie des absences, pas des retours exacts
+
+Sur **2 744 fenêtres entières synthétiques**, conserver la même ancre réduit strictement l'ensemble des frontières possibles dans **756 cas (27,55 %)**. Le modèle d'ancre libre produit des retours fictifs : **160 fenêtres** deviennent des absences certaines quand on respecte l'ancre partagée. **Aucune** fermeture certaine gagnée ; **2 024** fenêtres restent ambiguës malgré le meilleur témoin. La récurrence et l'énumération indépendante donnent exactement les mêmes ensembles.
+
+Exemple : observations −2, −2, puis dans [−3,−1] et ancre dans [−1,1] entière. Pour rendre l'excursion négative, il faut une ancre au moins nulle, impossible à retrouver ici. Le témoin libre permet de commencer à 0, puis de prendre −1 au dernier pas pour inventer une fermeture.
+
+L'absence de fermeture certaine est structurelle ici : pour certifier un seul instant de retour exact k, chaque valeur admissible de l'observation à k devrait égaler **chaque** ancre admissible, puisque les observations ne contraignent pas le choix d'ancre. Avec deux ancres distinctes, c'est impossible. Il faudrait une bande de retour explicite ou une information liant réellement les observations à l'ancre ; aucune des deux n'est validée ici. Pas de score marché, pas de labels ni de réserve. [Protocole](PROTOCOL.md) · [Code](replay.py) · [Mesures](metrics.json).
