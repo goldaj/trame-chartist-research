@@ -1,0 +1,7 @@
+# GRAM · Le jeton précédent peut changer la coupe, mais il le fait rarement
+
+Le passage dynamique « mouvement net ↔ série contiguë » est causal : tous les préfixes des **59 049** mots ternaires ont été rejoués sans changement des jetons déjà émis. Même inventaire de signes et mêmes frontières des deux témoins statiques ne fixent pas la sortie dynamique : une fixture ferme aux pas 3/6 ou 3/6/10, selon le changement de signe lors du deuxième jeton.
+
+Le support est faible : seules **44** séquences de longueur 10 émettent sous les deux règles. Les frontières divergent du net seul sur **12** mots, de l’alternance mécanique sur **2 256**. Le timeout ferme 48 081 segments neutres, et les vraies fins en ferment 27 584. Le témoin à horloge identique masque explicitement le nom de règle sans changer une date : utile si le nouveau champ est testé un jour, mais non indépendant du parseur.
+
+Cette préparation ne suffit pas pour ajuster un modèle BTC. Avant un éventuel port, mesurer sans labels l’effet sur le support d’une histoire persistante plus longue, séparant fins véritables et expirations ; n’ajuster que si le mécanisme affecte assez d’origines et pas seulement leur opacité. `node run.js` · [Protocole](PROTOCOL.md) · [Métriques et fixture](metrics.json).
