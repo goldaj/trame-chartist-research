@@ -1,0 +1,5 @@
+# VALID · L’édition commune ne change aucune direction
+
+Le [test H1 PAXG/taux réels](../20261214_h1_gold_close_real_tenor_disagreement/REPORT.md) partage **une édition** à la coupure de semestre, **17 heures TRAIN** et **7 heures MONITOR**. Revenir exactement à CUT sur ces sept heures, sans en retirer une seule du dénominateur, ne change **aucune décision** dans les quatre bras. Les écarts historiques restent les mêmes ; ceci ne transforme pas les 34 épisodes en validation indépendante.
+
+Vérification également exacte : les deux témoins de taux sur la porte ont des signaux opposés et leurs coefficients gelés opposés rendent leurs probabilités identiques sur toutes les origines. Pour la suite, purger les éditions (et autres sources partagées) avant de mesurer une performance hors période, garder les fenêtres et la disponibilité séparées. La purge présente ne retouche aucun modèle et ne prouve pas l'heure de réception. `OPENBLAS_NUM_THREADS=1 python run.py REAL_2021.xml DOSSIER_PAXG CUT.npz` · [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
