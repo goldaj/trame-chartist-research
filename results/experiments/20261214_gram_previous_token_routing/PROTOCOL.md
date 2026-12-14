@@ -1,0 +1,3 @@
+# Le mot précédent fixe la prochaine frontière
+
+Sur un chemin ternaire, le premier token ferme après trois pas. Après chaque token fermé, si sa catégorie est à la fois positive et négative, le token suivant se termine au premier déplacement cumulé ±2 ; sinon il se termine au deuxième changement de signe non nul. Expiration commune après cinq pas, distincte d’une fermeture normale. Témoins : inversion du branchement, alternance fixe des deux règles, et blocs de durée fixe 4. Sur 3⁹ mots, comparer frontières, nombre de tokens, expirations et différencier une décision de branchement d’un terme effectivement clos différemment. Tester chaque extension d’un pas et vérifier qu’aucun token déjà fermé n’est modifié. Pas de BTC ou de score prévisionnel.
