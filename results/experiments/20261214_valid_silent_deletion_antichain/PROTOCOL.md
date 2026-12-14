@@ -1,0 +1,5 @@
+# VALID · État suffisant pour la synchronisation avec suppression
+
+Pour le certificat faible (chaque trajectoire avec une suppression au plus atteint un singleton), ne conserver des intervalles de scénarios que les maximaux pour l'inclusion. Une application croissante préserve l'inclusion des images, toute trajectoire dominée peut donc être oubliée définitivement ; ajouter chaque pas le nouvel intervalle de suppression provenant du nominal précédent. Garder la trajectoire nominale à part. Le certificat faible est largeur maximale nulle ; le certificat fort est enveloppe commune réduite à un point.
+
+Vérifier sur les 59049 mots ternaires de 10 pas, à chaque préfixe, que l'antichaîne reproduit les deux certificats et le premier instant du témoin gardant tous les scénarios. Mesurer nombre maximal de scénarios retenus, cas où les deux extrêmes d'ensemble ne suffisent pas pour le certificat faible à état nominal identique, et donner deux préfixes à même longueur et enveloppe dont le verdict diffère s'ils existent. Ne pas généraliser à des transitions non croissantes. Aucun marché, label, prix, score ni réserve. Un cycle un fil ≤60 s, verrou VALID.
