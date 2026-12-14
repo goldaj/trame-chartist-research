@@ -11,4 +11,4 @@ Sur **8 757 heures** appariées en 2021, la clause de surprise ferme **277 mots 
 
 La couverture des seuls tokens directionnels est de **124 erreurs CUT**, avec plafond global rétrospectif **55,998 %**. En supposant aussi toute fermeture neutre exploitable, plafond **56,037 %** (141 erreurs). Les intervalles par jours incluent zéro pour les trois bras : par exemple clause **[−0,261 ; +0,250] point** face à CUT. Le témoin simple fait aussi bien à cette couverture, et aucune variante ne passe.
 
-Coupure contrôlée une heure avant la prévision, dernier fichier minute de l’année exclu à la limite du corpus, aucune réserve. Fixtures de réétiquetage et de fermeture préservée par le suffixe valides. Rejeu : `python contextual_surprise_pilot.py input/BTCUSD_bitstamp_1min_2021.csv.gz exotic54/private_predictions.npz`.
+Coupure contrôlée une heure avant la prévision, dernière minute de l’année exclue à la limite du corpus, aucune réserve. Fixtures de réétiquetage et de fermeture préservée par le suffixe valides. Rejeu : `python contextual_surprise_pilot.py input/BTCUSD_bitstamp_1min_2021.csv.gz exotic54/private_predictions.npz`.
