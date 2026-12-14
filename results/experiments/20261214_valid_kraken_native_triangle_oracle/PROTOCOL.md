@@ -1,0 +1,3 @@
+# Protocole gelé — oracle marginal du triangle natif J+1
+
+Réutiliser les têtes natives, synthétiques et natives retardées figées du pilote J+1 (train 2017–19 puis mesure distincte 2020/21). À origines identiques et repli TWIN, compter les réparations uniques ajoutées par la paire native puis par le retard, à partir de la voix synthétique. Comparer à 512 témoins permutant les bascules à fréquence constante dans le mois et la direction TWIN, parmi origines couvertes uniquement. L’oracle connaît les labels après prédiction et mesure un plafond, pas une tête prospectivement utilisable ; ne pas sélectionner, ni lire la réserve. Publier exclusivement les agrégats.
