@@ -1,0 +1,5 @@
+# J+1 : le motif ABA du mot précédent ne se transfère pas
+
+En 2021 (364 jours, TRAIN long), **52,528 %** avec la règle syntaxique, **54,996 %** lorsque les deux premiers pas du mot précédent sont permutés, **55,265 %** pour les deux signes sans ordre et **55,838 % TWIN**. 13 réparations/25 dégâts pour ABA ; borne Q05 −5,767 points malgré un Brier plus bas. Sur 361 fenêtres complètes : 1 895 segments dont 503 expirations contre 1 841/492 dans le témoin ; 49 décisions divergent. La permutation ne conserve pas la cadence du parseur : on ne peut pas attribuer l’écart à la lettre seule.
+
+En 2020, ABA 54,922 % sous les deux témoins et TWIN 56,696 %. TRAIN 2020 seul → 2021 : 52,809 %, toujours sous TWIN. La distinction structurelle prouvée sur fixtures n’a pas donné de gain de direction ici. Aucun candidat retenu. Rejeu `python check.py <Kraken_H1_pre_2022> <TWIN_pre_2022>`, empreintes fixées, réserve fermée.
