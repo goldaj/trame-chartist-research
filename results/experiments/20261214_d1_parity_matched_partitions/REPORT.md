@@ -1,0 +1,5 @@
+# J+1 : trois découpages témoins font au moins aussi bien que la parité en 2021
+
+Même fenêtre UTC, même disponibilité des deux actifs, 355 jours TRAIN, 357/364 jours MONITOR appariés. Parmi 128 partitions fixes tirées à l’avance (deux groupes de 12 positions), la médiane de précision équilibrée est **56,75 %**, et le quantile 95 % **58,57 %**, contre **59,36 %** pour les heures alternées et **55,84 %** TWIN. **3/128** témoins égalent ou dépassent les heures alternées. Vingt-neuf atteignent autant de journées d'accord que les 250 du candidat, et douze autant de réparations. Échanger les deux groupes de parité confirme l'invariance exacte du code. Ces fréquences sont un témoin descriptif, **pas** une valeur p de découverte : le candidat a été mis en avant après observation de 2021, les partitions se recouvrent, et le gain n'a pas tenu en 2020.
+
+Ces témoins rendent l'heuristique intéressante mais ne changent pas la décision : pas de promotion et aucune période réservée ouverte. Le prochain gain de preuve doit venir d'une réplication temporelle plus convaincante, pas de retenir la partition aléatoire la mieux classée.
