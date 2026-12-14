@@ -1,0 +1,3 @@
+# GRAM · Allocation des symboles autour de la bande de retour
+
+Fixture synthétique, sans prix ni prédiction BTC. Marche entière de 12 pas, départ 0, incréments uniformes −3…+3 ; sortie à |x|≥4 puis retour à |x|≤1, événement à retrouver. Capteurs égaux : même état absolu passé, exactement trois lectures (3, 7, 12), trois symboles chacune, chaînes comparées seulement sur les limites des cellules. Comparer triplets signe, bande centrale, puis alternance préfixée extérieur/retour. Bayes sur chaînes, prior équilibré (taux d’événement conditionnel > taux de TRAIN) ; jamais de futur ni choix sur TEST. 20 000 TRAIN et 20 000 TEST indépendants. Inclure contrôle majorité, précision, rappel, balanced accuracy et chaînes occupées. Ni marché ni seuil TRAME.
