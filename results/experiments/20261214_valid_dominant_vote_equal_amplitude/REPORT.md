@@ -1,0 +1,5 @@
+# VALID · Le filtre d’égalité ne change qu’un signe horaire
+
+Sur 8 760 fenêtres H+1 de 2021, 3 des 27 404 paires opposées ont exactement la même amplitude. La version flottante retrouve les trois. Ignorer volontairement ces égalités change le signe d’une seule fenêtre (passage par zéro). Sur les 365 fenêtres J+1, 1 142 paires opposées et zéro égalité. Ceci ne mesure pas un gain de prévision, ni même l’effet des égalités sur toute la valeur du vote : il s’agit seulement de son signe avant le décodeur.
+
+Contrôle exact : `max(a,b)/min(a,b)` comparé par produits croisés en centimes, ce qui équivaut exactement à comparer les amplitudes log. Le maintien de l’ordre est presque toute la structure du signe en pratique sur ce lot, comme l’explique [la réduction algébrique](../20261214_gram_dominant_vote_sign_quotient/REPORT.md). Rejouer avec `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python run.py TRAME_DATA` et les deux M1 Bitstamp empreintées. Aucun label, aucun fit, aucun score. [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
