@@ -1,0 +1,7 @@
+# GRAM · La différence des horloges ne vieillit pas
+
+L’écart signé testé à [H+1](../20261214_h1_error_clock_imbalance/REPORT.md) et [J+1](../20261214_d1_error_clock_imbalance/REPORT.md) est la différence des **dates des deux dernières erreurs opposées**. Les deux âges augmentent ensemble pendant une heure ou un jour silencieux, donc leur différence ne change pas. Son signe révèle la dernière catégorie d’erreur ; son amplitude indique de combien elle a suivi l’autre, et non depuis combien de temps.
+
+Sur 6 561 mots synthétiques, 6 050 ont les deux signes. Il n’y a que **14** états d’écart, contre **56** couples écart/fraîcheur. Douze écarts peuvent associer plusieurs âges. Les deux mots « +−······ » et « ······+− » donnent le même écart −1, mais 6 pas de fraîcheur pour le premier et 0 pour le second. Le décalage d’un silence est vérifié sur 5 796 cas sans expiration ; 254 deviennent inéligibles quand un signe expire.
+
+Le couple (écart signé, âge du plus récent) reconstruit exactement les deux âges : l’autre âge est le plus récent + valeur absolue de l’écart, et le signe dit lequel est lequel. Il n’est donc pas nécessaire de conserver trois champs. À tester séparément si l’on veut réellement mesurer l’absence récente d’erreurs, pas simplement répéter les bras déjà négatifs. Aucun cours ni score. `node run.js` · [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
