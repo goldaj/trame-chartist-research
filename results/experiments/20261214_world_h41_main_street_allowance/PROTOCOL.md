@@ -1,0 +1,3 @@
+# WORLD : qualification de l'événement Main Street publié le 6 mai 2021
+
+Comparer les colonnes de la table 4 des éditions Fed des 29 avril et 6 mai 2021 sur la seule ligne MS Facilities LLC : contribution du Trésor, participations nettes, autres actifs, total. Vérifier rapprochement de somme avec tolérance de 1 million USD pour arrondi. Distinguer annonce de provision et variation observée, sans faire d'inférence de flux de marché ni attribuer l'intégralité de la variation à la provision. Séparer date du portefeuille utilisé pour l'estimation, date de référence de la publication, et disponibilité prévue. Si les octets ne sont pas obtenus, documenter transcription officielle et empreinte CSV uniquement. Aucun prix, fit ou réserve.
