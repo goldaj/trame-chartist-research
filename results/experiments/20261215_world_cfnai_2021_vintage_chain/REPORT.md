@@ -1,0 +1,9 @@
+# WORLD · CFNAI 2021 : deux changements de signe en révision, sans inversion de tendance mensuelle
+
+[Collecte](pull.py) · [Code](check.py) · [Agrégats et SHA-256](metrics.json). Douze PDF originaux de la Fed de Chicago, publications de janvier à décembre 2021, rapprochés dans l’ordre logique des éditions. Les 11 valeurs « previous » du dernier mois disponible recollent exactement au niveau initial publié par le bulletin précédent : les colonnes ne sont pas interverties. Ce lot n’inclut pas le mois de décembre 2021 observé, publié après la coupure.
+
+- **11/12** modifications du dernier niveau. Deux révisions font traverser zéro : **+0,24 → −0,09** à la [publication du 21 juin](https://www.chicagofed.org/-/media/publications/cfnai/2021/cfnai-june2021-pdf.pdf#page=2), et **+0,09 → −0,01** [le 23 août](https://www.chicagofed.org/-/media/publications/cfnai/2021/cfnai-august2021-pdf.pdf#page=2). Un régime calculé a posteriori avec les valeurs révisées aurait donc été différent.
+- Zéro inversion stricte du **signe de la variation mensuelle** entre « premières éditions successives » et « différence des deux mois dans le dernier bulletin ». Ce contrôle n’exclut pas un effet sur les seuils d’amplitude. Il faut distinguer le signe du **niveau** révisé du signe de la **variation**.
+- Douze couvertures affichent 8 h 30 ET : **4 à 13 h 30 UTC, 8 à 12 h 30 UTC**. L’embargo prouve l’heure prévue, pas l’heure exacte où un flux l’a reçue. Le [calendrier du producteur](https://www.chicagofed.org/publications/cfnai/release-dates) et l’[audit ponctuel 2020](../20261215_world_cfnai_contemporaneous_revision/REPORT.md) sont indépendants du calcul directionnel BTC. Le CFNAI mensuel demeure distinct de la série NFCI hebdomadaire.
+
+Rejeu `python pull.py DOSSIER puis python check.py DOSSIER` ; le premier script extrait le texte des PDF avec `pdftotext -layout`. Aucun prix, modèle, résultat de marché ni accès réservé.
