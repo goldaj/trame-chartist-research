@@ -8,3 +8,5 @@ Campagne complémentaire H+1 et J+1. Construire deux panneaux distincts : prévi
 - Respecter les fenêtres TRAME : aucun entraînement, sélection ni ouverture de la réserve 2022–2026. Si un instrument n’a pas de séries admissibles avant 2022, l’inventorier et remettre sa comparaison à une campagne indépendante autorisée, sans le faire entrer rétroactivement. Les archives privées et les données sous licence restent privées ; ne publier que méthodes réimplémentées et agrégats autorisés.
 
 Premier lot : audit de couverture, contrôle d'identité/d'horloge, puis comparatif apparié. Ce document est un protocole, pas un résultat.
+
+[Couverture pré-2022 et statuts, 15 décembre](WORLD_COUVERTURE_HUIT_ACTIFS_20261215.md).
