@@ -1,0 +1,3 @@
+# WORLD — Disponibilité et définition des volumes OTC LBMA
+
+Vérifier sur les publications LBMA les dates des deux gammes hebdomadaire/quotidienne et le calcul du premier notionnel or. Sans prix ni entraînement, calculer pour cette première édition un décompte théorique de raccord naïf dès le premier minuit UTC après le vendredi d’observation contre (1) début de la date documentaire du mardi, (2) garde au minuit UTC suivant. Les comptes sont des origines, pas des observations distinctes à entraîner. Évaluer les ambiguïtés de couverture et les droits de la série historique complète avant de prétendre qu’elle est disponible. Ne pas traiter la documentation actuelle T+1 comme preuve d’une heure particulière en 2019.
