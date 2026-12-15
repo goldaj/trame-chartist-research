@@ -1,0 +1,7 @@
+# WORLD : la seconde revue BCE ne livre pas le même CISS
+
+La [revue du 25 novembre 2020](https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202011~b7be9ae1f1.en.html) renvoie un [classeur statistique groupé](https://www.ecb.europa.eu/pub/pdf/annex/Statistical_data.zip) distinct de celui de mai. Vérification des chaînes partagées ainsi que des cellules de texte (partagées, incorporées ou issues de formules) dans 8 classeurs et 125 onglets. Aucune cellule étiquetée CISS, Composite Indicator of Systemic Stress ou Systemic Stress ; aucune correspondance textuelle sous ces libellés dans la page HTML épinglée. Cela n'exclut ni une série non étiquetée, ni des images, ni un fichier extérieur à ce ZIP.
+
+Point de causalité indépendant du résultat : article du 25 novembre ; métadonnées des fichiers internes du 29–30 novembre ; en-tête Last-Modified du ZIP servi : 1er décembre 2020 à 16:23:13 GMT. Aucune preuve que les **octets vérifiés** étaient publics à l'heure de la revue. Ce ZIP ne certifie pas un deuxième millésime CISS, ni la première publication quotidienne. Le classeur de mai reste un instantané de valeurs hebdomadaires lissées, pas un flux exploitable avant chaque date d'origine. Ne pas lancer un backtest sur l'absence de preuve.
+
+Rejeu : `python check.py <archive.zip> <page.html>`, dépendance lxml, empreintes et compteurs dans [metrics.json](metrics.json).
