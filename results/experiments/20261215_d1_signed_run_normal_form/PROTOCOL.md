@@ -1,0 +1,3 @@
+# Protocole J+1
+
+Répliquer H+1 avec TWIN et la dernière journée BTC close : 24 rendements H1 open–close sans gaps. Quatre champs de forme normale : signe final, premier franchissement ±quart de l’activité, retour continu à zéro, et part de l’activité du dernier run. Ratio seul complété par des zéros ; même mot après rotation de six heures ; OHLC commun. Conserver même fit, dates, validation minuit et bootstrap mensuel du banc quotidien précédent. Vérifier la préservation des masses et le franchissement sans observation du niveau. Réserve fermée.
