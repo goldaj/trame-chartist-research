@@ -1,0 +1,7 @@
+# GRAM · Le milieu de la zone commune suffit à relire le côté d’une rupture
+
+Sur **279 936** trajectoires synthétiques, le milieu exact (représenté par la somme entière des deux bornes) de chaque zone commune permet de lire le côté de la première rupture dans **100 % des cas**, tout comme les deux bornes. La durée seule le permet pour **8 364** trajectoires ; le milieu de l’enveloppe pour **231 430**, et le milieu commun arrondi par classes de deux unités pour **233 317**. Même découpage et mêmes durées dans chaque bras. Le milieu exact donne 16 585 jetons distincts, contre 27 477 pour le milieu de l’enveloppe et 16 586 pour les bornes exactes.
+
+Pourquoi : la bougie qui débute le fragment suivant est entièrement au-dessus ou en dessous de l’ancienne intersection. L’intersection finale de ce nouveau fragment est un sous-ensemble de cette première bougie. Le milieu préserve donc le côté ; l’enveloppe ou un arrondi trop grossier peuvent le confondre. Cette propriété ne suppose aucun ordre à l’intérieur d’une bougie. Des exemples de collision de signe opposé sont inclus pour les contrôles.
+
+Ce test montre ce que **le jeton conserve**, pas ce que le marché fera ensuite. Aucune performance de prévision, aucune donnée d’actif ni réserve. Rejouer `python check.py`.
