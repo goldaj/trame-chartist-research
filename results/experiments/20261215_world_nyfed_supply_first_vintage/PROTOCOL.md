@@ -1,0 +1,3 @@
+# WORLD : séparer le premier questionnaire public et l’indice rétrospectif
+
+Vérifier en parallèle la méthode SAI annoncée en 2024, le tableau contemporain d’octobre 2021 et sa date au calendrier officiel. Calculer le proxy contemporain amélioration moins détérioration dans les deux secteurs et pour les deux horizons de la même question, sans assimiler le proxy à l’indice révisé mensuel. Contrôler que la difficulté en niveau ne remplace pas un changement d’offre. Temps de disponibilité : date publique attestée, convention prudente le lendemain à minuit New York en l’absence d’heure. Ne pas utiliser les valeurs de marché ni les valeurs macro 2022–26 ; les seules sources postérieures sont les textes de méthode. Pas de prédicteur, pas de score marché.
