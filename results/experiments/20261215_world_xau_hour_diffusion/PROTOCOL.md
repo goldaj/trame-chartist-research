@@ -1,0 +1,3 @@
+# Audit XAU : avantage diffus ou concentré dans la session ?
+
+Rejouer les quatre bras à fits identiques mai/juin 2019, mêmes 198 heures en 2020/21. Pour les dates exactes moins les rendements, calculer BA et réparations/dégâts par créneau d'origine UTC de 09 à 17 ; répéter la différence en omettant un créneau à la fois sur les mêmes supports. Aucune modification du fit, aucun choix de créneau exploitable, aucune réserve. Rapporter l'intervalle de sensibilité, le nombre de signes concordants et la contribution du créneau isolé le plus fort. Les sous-groupes descriptifs n'impliquent pas un gain futur.
