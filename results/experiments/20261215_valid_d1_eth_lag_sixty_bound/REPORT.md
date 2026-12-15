@@ -1,0 +1,7 @@
+# VALID · Le 60,549 % de 2020 a une borne basse de 57,804 %
+
+L’[ablation ETH/USD](../20261215_d1_ethusd_summary_ablation/REPORT.md) est reproduite sans rien modifier. Le témoin à ETH retardé et corrélation a **60,549 % de précision équilibrée** (60,929 % ordinaire) durant les 366 jours de 2020, mais la **borne historique unilatérale à 95 % est 57,804 %**, sur 3 200 tirages par blocs mensuels. Ses taux par classe sont 63,03 % pour les hausses et 58,06 % pour les non-hausses. En 2019 et 2021, les scores équilibrés de la même règle sont **50,720 % et 55,109 %**.
+
+Sur les **1 096 jours**, le témoin retardé est à **55,797 %**, borne basse **53,769 %**. Le résumé conjoint marginal est à **56,387 %**, borne basse **54,852 %** ; TWIN **55,103 %**, borne basse **53,089 %**. Précisions ordinaires groupées : 55,383 %, 55,566 %, 54,927 % dans le même ordre. Le témoin ne franchit pas le critère de 60 % même si on ignore le manque d’indépendance du lot annuel. Ce contrôle ne donne aucune autorisation d’ouvrir la période réservée.
+
+Rejouer au checkout avec `PYTHONPATH=. python check.py <ablation D1 épinglée> <pilote aire D1> <squelette D1> <pilote aire H1> <dossier ETH/USD Bitstamp>`. Sorties agrégées seules.
