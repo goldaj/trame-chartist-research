@@ -1,0 +1,3 @@
+# BTC J+1 — Un flux inhabituel au même créneau ne bat pas TWIN
+
+**54,00 % / 53,12 %** en 2020/21 pour la surprise hebdomadaire, sous **56,70 % / 55,84 % TWIN** et sous le flux brut **55,34 % / 54,81 %**. Le contrôle trois journées récentes rejoint TWIN en 2021, sans gain. 303/292 origines qualifiées sur 366/364, replis identiques, 283 cas TRAIN. Fixture UTC et futur corrigée puis vérifiée avant le fit concluant. IC mensuels larges et aucun avantage. Rejeu `python check.py CHECK_H1_SEASONAL CHECK_H1_FLOW CHECK_TRADE_SIZE BTC_ZIPS TWIN_NPZ` à un fil. Pas de réserve.
