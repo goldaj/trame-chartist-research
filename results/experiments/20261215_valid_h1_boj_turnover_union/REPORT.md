@@ -1,0 +1,5 @@
+# VALID · Le spot Tokyo ne découvre que trois corrections inédites
+
+8 759 heures 2021, même CUT et même sélection rétrospective heure par heure que [l’audit précédent](../20261215_valid_h1_tokyo_incremental_coverage/REPORT.md). Les volumes spot ajoutent **3** corrections inédites à l’union des quatre familles et de la phase Tokyo (8 déjà couvertes, 12 votes erronés sur des cas où CUT avait raison). Plafond de cette union **56,347 % → 56,381 %**, il reste au moins **313** corrections parfaites pour 60 %. Volume complet : **1** inédite ; retard : **0** ; âge : **1**. Le témoin exact à nombre de bascules conservé atteint au moins l’apport spot avec probabilité **0,99969** ; aucune preuve d'un ciblage meilleur. Ces plafonds sont locaux à ce menu, pas des scores de prévision ni ceux de l'atlas complet.
+
+Rejouer depuis le checkout TRAME avec PYTHONPATH=. : `python check.py <four-families.py> <tokyo-phase.py> <FXERD01-04.csv> <boj-turnover-H1.py> <boj-volumes.csv> <debt.py> <stack.py> <minute.py> <equities.py> <COMP.xlsx> <SP500.csv>`. Versions épinglées ; prévisions par cas non publiées, aucune réserve.
