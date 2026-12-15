@@ -1,0 +1,5 @@
+# H1 · Mettre les variables GLD à la même échelle ne révèle pas de gain
+
+Sur **43 800 origines** : CUT **55,714 %**, prime historique et rang seul **55,706 %**, niveau/variation à échelle harmonisée **55,682 %**, bloc complet à échelle harmonisée **55,668 %**. Le rang seul donne **exactement les mêmes décisions** que l’ancien bloc complet sur toutes les dates. À échelle harmonisée le complet effectue 189 corrections et ajoute 209 erreurs contre CUT ; effet contre CUT **−0,046 point** (IC95 mois [−0,134 ; +0,039]). Le Brier ne s’améliore pas. Ce résultat exclut une explication simple « tout venait seulement des unités » pour ce pilote, pas chaque usage possible de la prime.
+
+Écarts types calculés sur l’apprentissage seul, plancher conservé pour âge/rendement, penalty et seuil inchangés. [Pilote H+1](../20261215_h1_gld_premium/REPORT.md), [attribution J+1](../20261215_valid_d1_gld_premium_attribution/REPORT.md). Rejouer depuis le checkout TRAME avec PYTHONPATH=. : `python check.py <pilote H1 prime.py> <qualificateur GLD.py> <archive sponsor> <panel clôture privé>`. Aucune réserve ni données individuelles.
