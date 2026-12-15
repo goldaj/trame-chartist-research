@@ -1,0 +1,5 @@
+# VALID · Les heures plates n’expliquent pas les rares corrections du signal relatif
+
+H1 BTC/USD, mêmes lots 2021 et source native ETH/BTC. L’identité algébrique du mot d’opposition est vérifiée sur les fenêtres réelles. Le terme lié au placement des heures plates est non nul dans 84/4 287 et 84/4 371 fenêtres admissibles ; seul, il ne change aucune direction CUT. Dans les coordonnées testées, l’ajouter au total des oppositions ne change aucune décision du bras somme (3 réparations/8 dégâts, puis 2/5 ; aucune réparation sur ces fenêtres). Même en connaissant les réponses, plafonds **52,712 % et 55,007 %** contre CUT local **52,643 % et 54,962 %**. Le second degré de liberté de la simulation existe mais n’aide pas dans ces deux lots.
+
+Rejouer au sein du corpus avec `OPENBLAS_NUM_THREADS=1 PYTHONPATH=. python check.py chemin/h1_ethbtc_relative_sequence/check.py répertoire_BTCUSDT répertoire_ETHBTC`. Les coefficients de la nouvelle base sont appris uniquement dans le TRAIN 2020, sans comparaison de stabilité sur 2022–26. Agrégats uniquement.
