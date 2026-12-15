@@ -1,0 +1,3 @@
+# GLD quotidien : pool d’époques disjointes
+
+Rejouer les deux experts gelés de 1005 séances 2005–08 et 2010–13 avec leurs trois bras (rendements, grammaire stricte, retour générique). Ajouter un fit qui réunit exactement leurs 2010 origines et un témoin qui moyenne leurs probabilités (poids fixes égaux). Tester sur 2014–18 puis 2019–21, support identique au test de transfert, seuil 0,5, BA et Brier, corrections et dégâts face à la moyenne, IC apparié mensuel. Aucun choix de période après résultat, aucune réservation 2022–26 ni diffusion de l’archive sponsor. Le pool change ensemble taille et diversité du fit, pas une identification causale d’un effet de taille.
