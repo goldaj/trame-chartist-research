@@ -1,0 +1,3 @@
+# Protocole
+
+Rejouer les décisions du sélecteur de marges signé XAU de juin et juillet 2021, sans refit. Dans les désaccords, 256 témoins font tourner le masque des 12 changements dans les cellules mois × signe des rendements ; seconde famille mois × signe × marge de rendements bas/haut selon médiane des désaccords TRAIN juin 2020. Effectifs égaux exactement. Rapporter BA sur l'union chronologique des 395 heures, rang et intervalle empirique des témoins, nombre de cellules avec placement alternatif. Test rétrospectif, pas un p-value de découverte et pas de prévision opérationnelle. Réserve fermée.
