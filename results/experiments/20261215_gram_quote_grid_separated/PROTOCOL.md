@@ -1,0 +1,3 @@
+# Signe précoce lorsque les intervalles sont disjoints
+
+Rejouer les deux automates déjà gelés sur 729 mots, avec centres −3,0,3 au lieu de −1,0,1. Largeur ±1 inchangée, troisième point remplacé ou non par −4..4 ; vitesses 1,2,3, seuils 2,3. L'identité des deux automates sous projection et l'irrévocabilité conditionnelle sont vérifiées pour chaque préfixe. Distinguer signaux vraiment précoces parmi les prolongements finaux viables et certificats suivis d'un conflit. Témoin qui oublie les chemins ouverts. Fixture [0], [1,2], [2,3] : au troisième point, sens + certifié, date de première traversée inconnue entre les points 2 et 3 (seuil 2, vitesse 2). Aucun ajustement, ni données BTC, ni revendication de signal.
