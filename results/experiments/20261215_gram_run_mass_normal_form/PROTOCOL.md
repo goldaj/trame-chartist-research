@@ -1,0 +1,3 @@
+# Protocole synthétique
+
+Sur six pas de −2 à +2, réduire une séquence à la suite alternante des masses de runs de même signe après suppression des pas nuls. Vérifier invariance à subdivision monotone, insertion de zéros et fusion de pas de même signe. Comparer à l’âge inclusif du dernier run seul pour reconstruire : signe final, premier franchissement ±2 (direction uniquement), et existence d’un retour à zéro après avoir quitté zéro. Définir « retour » sur la courbe continue linéaire par morceaux ; les instants physiques ne sont pas reconstruits. Distinguer égalité du niveau lors d’une traversée sans point observé. Aucune valeur prédictive revendiquée.
