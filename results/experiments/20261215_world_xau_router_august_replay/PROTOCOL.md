@@ -1,0 +1,3 @@
+# XAU H+1 : réplication sur août 2021
+
+Experts et sélecteurs entièrement gelés avant août : experts pool de 360 h en 2019, choix entraîné en juin 2020, replay juin et juillet 2021 à reproduire exactement. Rejouer sur août 2021 le comparatif OHLC terminé comme dans la version de juillet, avec bid pour les entrées, cible milieu, même horloge 09–17 UTC et mêmes conditions. BA sur mois complet, réparations/dégâts et IC bootstrap par jour, oracle des deux bras séparé. Aucun fit sur 2021 ni accès à la réserve.
