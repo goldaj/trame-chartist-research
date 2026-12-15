@@ -1,0 +1,7 @@
+# VALID · La coupe au seuil de volume ajoute une correction, puis aucune
+
+En **2020**, la coupe au seuil de volume normalisée avait atteint **59,924 %** sur 366 jours. Sur les **15 erreurs TWIN qu’elle corrige**, **14 étaient déjà corrigées** par au moins un membre du menu gelé (prime indicative GLD, résumé commun, coupe à midi, volume déphasé). Une correction nouvelle, de classe baisse. L’arbitre connaissant la réponse passe de **65,433 % à 65,756 %** (+0,323 point), en pouvant choisir indépendamment à chaque origine. Trois erreurs sont ajoutées si on suit systématiquement le candidat.
+
+En **2021**, 365 jours, **aucune des 13 corrections** n’échappe au menu, 24 erreurs supplémentaires si on suit le candidat, plafond inchangé **65,272 %**. Le témoin, à mêmes nombres de bascules par mois et signe TWIN, donne un apport moyen attendu de **1,512 point** en 2020 et **3,218 points** en 2021 ; la probabilité d’atteindre ou dépasser aussi peu de nouvelles corrections est **0,994 / 1,000**. Ces probabilités unilatérales ne prouvent pas une sous-performance ; elles ne soutiennent pas une diversité directionnelle supérieure.
+
+La valeur d’un nouveau découpage se juge aussi sur les erreurs que les autres modèles ne savent pas réparer. Résultat valable pour **ce menu** seulement ; l’arbitre n’est pas un prévisionniste. Aucune réserve, aucun fichier par cas. Rejouer depuis le checkout TRAME avec `PYTHONPATH=. python check.py <pilote GLD> <lecteur archive GLD> <archive sponsor épinglée> <calendrier épinglé> <test normalisé> <test brut>`.
