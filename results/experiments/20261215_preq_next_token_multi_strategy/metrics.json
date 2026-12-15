@@ -1,0 +1,1223 @@
+{
+  "H1_data_pin": "bb273834004f506bf31118474e2c64ed73900c22b7b6d1f8ac4737fecd27d1f3",
+  "baseline_pin": {
+    "H1": "ef9cb0b126b7f84dd77efb9b2438103e83d34fdbb9a41a96514378b3c9d02546",
+    "D1": "2d4af7ac7a48a61535d20cfbdf9a91afc4b4d0ead9b939890443b84b005db383"
+  },
+  "results": {
+    "H1": {
+      "test": {
+        "2020": {
+          "n": 8760,
+          "n_token": 8760,
+          "baseline": 0.5683036918060322,
+          "strategies": {
+            "recurrence": {
+              "frozen": {
+                "ba": 0.5677572004952127,
+                "brier": 0.24425995791898603,
+                "repairs": 0,
+                "harms": 0,
+                "delta_ci_points": [
+                  0,
+                  0
+                ],
+                "delta_lower_points": 0,
+                "abs_lower": 0.5587223520774609
+              },
+              "expand": {
+                "ba": 0.5680893528424227,
+                "brier": 0.2442634247316693,
+                "repairs": 14,
+                "harms": 11,
+                "delta_ci_points": [
+                  -0.06839803206919302,
+                  0.14921366251816287
+                ],
+                "delta_lower_points": -0.04763712288189272,
+                "abs_lower": 0.5589873533706806
+              },
+              "roll": {
+                "ba": 0.5675783412042552,
+                "brier": 0.24427813296709766,
+                "repairs": 34,
+                "harms": 36,
+                "delta_ci_points": [
+                  -0.14555810131063568,
+                  0.10589554602724803
+                ],
+                "delta_lower_points": -0.1228975106448575,
+                "abs_lower": 0.5582806915418395
+              },
+              "expand_guard": {
+                "ba": 0.5680893528424227,
+                "brier": 0.2442629630401857,
+                "repairs": 14,
+                "harms": 11,
+                "delta_ci_points": [
+                  -0.06839803206919302,
+                  0.14921366251816287
+                ],
+                "delta_lower_points": -0.04763712288189272,
+                "abs_lower": 0.5589873533706806
+              }
+            },
+            "chord": {
+              "frozen": {
+                "ba": 0.5692461988748352,
+                "brier": 0.2442625568128053,
+                "repairs": 0,
+                "harms": 0,
+                "delta_ci_points": [
+                  0,
+                  0
+                ],
+                "delta_lower_points": 0,
+                "abs_lower": 0.5594427097675737
+              },
+              "expand": {
+                "ba": 0.5683462674132147,
+                "brier": 0.24426475281228804,
+                "repairs": 12,
+                "harms": 20,
+                "delta_ci_points": [
+                  -0.2374745943604847,
+                  0.03380632211033426
+                ],
+                "delta_lower_points": -0.21474778797019464,
+                "abs_lower": 0.5589120033316156
+              },
+              "roll": {
+                "ba": 0.5705066664217873,
+                "brier": 0.24428056266460238,
+                "repairs": 41,
+                "harms": 30,
+                "delta_ci_points": [
+                  -0.019915950437155685,
+                  0.2735747264809725
+                ],
+                "delta_lower_points": 0.0014409825870668894,
+                "abs_lower": 0.5609882158601683
+              },
+              "expand_guard": {
+                "ba": 0.5683462674132147,
+                "brier": 0.24426427205437282,
+                "repairs": 12,
+                "harms": 20,
+                "delta_ci_points": [
+                  -0.2374745943604847,
+                  0.03380632211033426
+                ],
+                "delta_lower_points": -0.21474778797019464,
+                "abs_lower": 0.5589120033316156
+              }
+            },
+            "motion": {
+              "frozen": {
+                "ba": 0.5675002859244207,
+                "brier": 0.2442735913390152,
+                "repairs": 0,
+                "harms": 0,
+                "delta_ci_points": [
+                  0,
+                  0
+                ],
+                "delta_lower_points": 0,
+                "abs_lower": 0.5581509874935253
+              },
+              "expand": {
+                "ba": 0.5679644435242919,
+                "brier": 0.2442748878117634,
+                "repairs": 10,
+                "harms": 6,
+                "delta_ci_points": [
+                  -0.04725173437500263,
+                  0.13750493263669222
+                ],
+                "delta_lower_points": -0.03428955490635015,
+                "abs_lower": 0.5585558189908562
+              },
+              "roll": {
+                "ba": 0.5682639337022664,
+                "brier": 0.24428014331719444,
+                "repairs": 32,
+                "harms": 26,
+                "delta_ci_points": [
+                  -0.06051657024101534,
+                  0.21280425707380393
+                ],
+                "delta_lower_points": -0.041623675720888334,
+                "abs_lower": 0.5585854618091525
+              },
+              "expand_guard": {
+                "ba": 0.5678537260752219,
+                "brier": 0.24427506272943258,
+                "repairs": 10,
+                "harms": 7,
+                "delta_ci_points": [
+                  -0.05625052825321702,
+                  0.1165989948605245
+                ],
+                "delta_lower_points": -0.04205103044044626,
+                "abs_lower": 0.5584890055372791
+              }
+            }
+          },
+          "tokens": {
+            "frozen": {
+              "top1": 0.3211187214611872,
+              "logloss": 1.366480736364135,
+              "delta_ci_points": [
+                0,
+                0
+              ]
+            },
+            "expand": {
+              "top1": 0.3211187214611872,
+              "logloss": 1.3647838259750857,
+              "delta_ci_points": [
+                0,
+                0
+              ]
+            },
+            "roll": {
+              "top1": 0.32123287671232875,
+              "logloss": 1.3639987361403718,
+              "delta_ci_points": [
+                0,
+                0.034722222222222224
+              ]
+            },
+            "expand_guard": {
+              "top1": 0.3211187214611872,
+              "logloss": 1.3647835768947654,
+              "delta_ci_points": [
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "2021": {
+          "n": 8760,
+          "n_token": 8760,
+          "baseline": 0.5380713320941349,
+          "strategies": {
+            "recurrence": {
+              "frozen": {
+                "ba": 0.5356497546306885,
+                "brier": 0.24838581848738894,
+                "repairs": 0,
+                "harms": 0,
+                "delta_ci_points": [
+                  0,
+                  0
+                ],
+                "delta_lower_points": 0,
+                "abs_lower": 0.5271394606385932
+              },
+              "expand": {
+                "ba": 0.5361160050694764,
+                "brier": 0.24827035212366866,
+                "repairs": 50,
+                "harms": 46,
+                "delta_ci_points": [
+                  -0.06642991002122964,
+                  0.14911533880752523
+                ],
+                "delta_lower_points": -0.046359662033142277,
+                "abs_lower": 0.5276626527633104
+              },
+              "roll": {
+                "ba": 0.5368818538697195,
+                "brier": 0.24814992825889803,
+                "repairs": 134,
+                "harms": 123,
+                "delta_ci_points": [
+                  -0.14529539846990175,
+                  0.39632974612219274
+                ],
+                "delta_lower_points": -0.10448028710432095,
+                "abs_lower": 0.5283687654047878
+              },
+              "expand_guard": {
+                "ba": 0.5362285923245991,
+                "brier": 0.2482719989039645,
+                "repairs": 51,
+                "harms": 46,
+                "delta_ci_points": [
+                  -0.059672952153979754,
+                  0.16991553825858527
+                ],
+                "delta_lower_points": -0.03683882610690188,
+                "abs_lower": 0.5278108298325891
+              }
+            },
+            "chord": {
+              "frozen": {
+                "ba": 0.5341670386121367,
+                "brier": 0.24838074642613583,
+                "repairs": 0,
+                "harms": 0,
+                "delta_ci_points": [
+                  0,
+                  0
+                ],
+                "delta_lower_points": 0,
+                "abs_lower": 0.5258047827967536
+              },
+              "expand": {
+                "ba": 0.5354118589858055,
+                "brier": 0.24827432640139369,
+                "repairs": 46,
+                "harms": 35,
+                "delta_ci_points": [
+                  -0.05127638787780697,
+                  0.31802142845377185
+                ],
+                "delta_lower_points": -0.02365308417826191,
+                "abs_lower": 0.5272696835502203
+              },
+              "roll": {
+                "ba": 0.5349424282633581,
+                "brier": 0.2481512868160061,
+                "repairs": 140,
+                "harms": 133,
+                "delta_ci_points": [
+                  -0.28209860686201876,
+                  0.4760619077310279
+                ],
+                "delta_lower_points": -0.2270530783370459,
+                "abs_lower": 0.5265035404772598
+              },
+              "expand_guard": {
+                "ba": 0.5356402137797103,
+                "brier": 0.2482753594125477,
+                "repairs": 48,
+                "harms": 35,
+                "delta_ci_points": [
+                  -0.03606447690582497,
+                  0.34179608121456956
+                ],
+                "delta_lower_points": -0.010309136183256223,
+                "abs_lower": 0.5274393286003746
+              }
+            },
+            "motion": {
+              "frozen": {
+                "ba": 0.5333725672589589,
+                "brier": 0.24838433390344214,
+                "repairs": 0,
+                "harms": 0,
+                "delta_ci_points": [
+                  0,
+                  0
+                ],
+                "delta_lower_points": 0,
+                "abs_lower": 0.524735386561961
+              },
+              "expand": {
+                "ba": 0.5354213998367837,
+                "brier": 0.2482692881610077,
+                "repairs": 59,
+                "harms": 41,
+                "delta_ci_points": [
+                  0.0771730358469933,
+                  0.35340481532613555
+                ],
+                "delta_lower_points": 0.09119049097662196,
+                "abs_lower": 0.5266212368709192
+              },
+              "roll": {
+                "ba": 0.5369912608411829,
+                "brier": 0.24814043988692042,
+                "repairs": 145,
+                "harms": 113,
+                "delta_ci_points": [
+                  0.10926749352640261,
+                  0.6602988094714504
+                ],
+                "delta_lower_points": 0.1461203408972146,
+                "abs_lower": 0.5281086998031331
+              },
+              "expand_guard": {
+                "ba": 0.5354213998367837,
+                "brier": 0.24827046776613615,
+                "repairs": 59,
+                "harms": 41,
+                "delta_ci_points": [
+                  0.0771730358469933,
+                  0.35340481532613555
+                ],
+                "delta_lower_points": 0.09119049097662196,
+                "abs_lower": 0.5266212368709192
+              }
+            }
+          },
+          "tokens": {
+            "frozen": {
+              "top1": 0.28127853881278536,
+              "logloss": 1.392084735445509,
+              "delta_ci_points": [
+                0,
+                0
+              ]
+            },
+            "expand": {
+              "top1": 0.28127853881278536,
+              "logloss": 1.389290726636998,
+              "delta_ci_points": [
+                0,
+                0
+              ]
+            },
+            "roll": {
+              "top1": 0.28127853881278536,
+              "logloss": 1.4071980182842156,
+              "delta_ci_points": [
+                0,
+                0
+              ]
+            },
+            "expand_guard": {
+              "top1": 0.28127853881278536,
+              "logloss": 1.389291706300552,
+              "delta_ci_points": [
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "union": {
+          "n": 17520,
+          "n_token": 17520,
+          "baseline": 0.5530795133393953,
+          "strategies": {
+            "recurrence": {
+              "frozen": {
+                "ba": 0.551584470216747,
+                "brier": 0.2463228882031875,
+                "repairs": 0,
+                "harms": 0,
+                "delta_ci_points": [
+                  0,
+                  0
+                ],
+                "delta_lower_points": 0,
+                "abs_lower": 0.5436136163160691
+              },
+              "expand": {
+                "ba": 0.5519880684951084,
+                "brier": 0.24626688842766895,
+                "repairs": 64,
+                "harms": 57,
+                "delta_ci_points": [
+                  -0.033516370321018,
+                  0.11685457177519579
+                ],
+                "delta_lower_points": -0.02356869135780092,
+                "abs_lower": 0.5440707805648286
+              },
+              "roll": {
+                "ba": 0.5520971445299574,
+                "brier": 0.24621403061299785,
+                "repairs": 168,
+                "harms": 159,
+                "delta_ci_points": [
+                  -0.10214055965465924,
+                  0.20419502215161905
+                ],
+                "delta_lower_points": -0.07920682440898283,
+                "abs_lower": 0.5441221635869287
+              },
+              "expand_guard": {
+                "ba": 0.5520438907570264,
+                "brier": 0.24626748097207507,
+                "repairs": 65,
+                "harms": 57,
+                "delta_ci_points": [
+                  -0.030238792022038725,
+                  0.12434441490951546
+                ],
+                "delta_lower_points": -0.01953229798511926,
+                "abs_lower": 0.5441029704556363
+              }
+            },
+            "chord": {
+              "frozen": {
+                "ba": 0.551587038705734,
+                "brier": 0.24632165161947056,
+                "repairs": 0,
+                "harms": 0,
+                "delta_ci_points": [
+                  0,
+                  0
+                ],
+                "delta_lower_points": 0,
+                "abs_lower": 0.5431226538339372
+              },
+              "expand": {
+                "ba": 0.5517545054914881,
+                "brier": 0.24626953960684086,
+                "repairs": 58,
+                "harms": 55,
+                "delta_ci_points": [
+                  -0.10865517369153582,
+                  0.14621324239182465
+                ],
+                "delta_lower_points": -0.08952639785805493,
+                "abs_lower": 0.543785373673756
+              },
+              "roll": {
+                "ba": 0.5525969763982329,
+                "brier": 0.24621592474030427,
+                "repairs": 181,
+                "harms": 163,
+                "delta_ci_points": [
+                  -0.09648481039010107,
+                  0.31161942436149265
+                ],
+                "delta_lower_points": -0.063169028612265,
+                "abs_lower": 0.5440515183415022
+              },
+              "expand_guard": {
+                "ba": 0.5518687185043112,
+                "brier": 0.24626981573346027,
+                "repairs": 60,
+                "harms": 55,
+                "delta_ci_points": [
+                  -0.0986112576524737,
+                  0.15409372649308345
+                ],
+                "delta_lower_points": -0.07884926587475989,
+                "abs_lower": 0.543936120217216
+              }
+            },
+            "motion": {
+              "frozen": {
+                "ba": 0.5503229900977188,
+                "brier": 0.24632896262122866,
+                "repairs": 0,
+                "harms": 0,
+                "delta_ci_points": [
+                  0,
+                  0
+                ],
+                "delta_lower_points": 0,
+                "abs_lower": 0.541954406631568
+              },
+              "expand": {
+                "ba": 0.551576764749786,
+                "brier": 0.24627208798638556,
+                "repairs": 69,
+                "harms": 47,
+                "delta_ci_points": [
+                  0.039425964107506276,
+                  0.21732239657657054
+                ],
+                "delta_lower_points": 0.052227517353771895,
+                "abs_lower": 0.5432313571231377
+              },
+              "roll": {
+                "ba": 0.5524930373413579,
+                "brier": 0.24621029160205743,
+                "repairs": 177,
+                "harms": 139,
+                "delta_ci_points": [
+                  0.06448819938714762,
+                  0.3979596897024368
+                ],
+                "delta_lower_points": 0.08468358440221088,
+                "abs_lower": 0.5443719794324215
+              },
+              "expand_guard": {
+                "ba": 0.551520942487868,
+                "brier": 0.24627276524778438,
+                "repairs": 69,
+                "harms": 48,
+                "delta_ci_points": [
+                  0.03457035326870303,
+                  0.2128502297521813
+                ],
+                "delta_lower_points": 0.05035443767311256,
+                "abs_lower": 0.5431926432534581
+              }
+            }
+          },
+          "tokens": {
+            "frozen": {
+              "top1": 0.3011986301369863,
+              "logloss": 1.379282735904822,
+              "delta_ci_points": [
+                0,
+                0
+              ]
+            },
+            "expand": {
+              "top1": 0.3011986301369863,
+              "logloss": 1.377037276306042,
+              "delta_ci_points": [
+                0,
+                0
+              ]
+            },
+            "roll": {
+              "top1": 0.30125570776255706,
+              "logloss": 1.3855983772122937,
+              "delta_ci_points": [
+                0,
+                0.017289073305670817
+              ]
+            },
+            "expand_guard": {
+              "top1": 0.3011986301369863,
+              "logloss": 1.3770376415976586,
+              "delta_ci_points": [
+                0,
+                0
+              ]
+            }
+          }
+        }
+      },
+      "train": 26279,
+      "valid_strategy": 17520,
+      "valid_token": 17520,
+      "amplitude_median_train": 0.0030896342481572248,
+      "direction_updates": {
+        "recurrence": {
+          "frozen": 0,
+          "expand": 17519,
+          "roll": 17519,
+          "expand_guard": 17518
+        },
+        "chord": {
+          "frozen": 0,
+          "expand": 17519,
+          "roll": 17519,
+          "expand_guard": 17518
+        },
+        "motion": {
+          "frozen": 0,
+          "expand": 17519,
+          "roll": 17519,
+          "expand_guard": 17518
+        }
+      },
+      "token_updates": {
+        "frozen": 0,
+        "expand": 17519,
+        "roll": 17519,
+        "expand_guard": 17518
+      }
+    },
+    "D1": {
+      "test": {
+        "2020": {
+          "n": 366,
+          "n_token": 366,
+          "baseline": 0.5665188809050603,
+          "strategies": {
+            "trunk": {
+              "frozen": {
+                "ba": 0.6009478672985782,
+                "brier": 0.2420565188265131,
+                "repairs": 0,
+                "harms": 0,
+                "delta_ci_points": [
+                  0,
+                  0
+                ],
+                "delta_lower_points": 0,
+                "abs_lower": 0.5746079986607195
+              },
+              "expand": {
+                "ba": 0.5835040513682923,
+                "brier": 0.24159017363103139,
+                "repairs": 5,
+                "harms": 12,
+                "delta_ci_points": [
+                  -3.5332421027583676,
+                  0.19802887418629758
+                ],
+                "delta_lower_points": -3.2195385924149806,
+                "abs_lower": 0.555792904756569
+              },
+              "roll": {
+                "ba": 0.5869286041889619,
+                "brier": 0.24163484916668268,
+                "repairs": 8,
+                "harms": 15,
+                "delta_ci_points": [
+                  -4.111321644042233,
+                  1.2348565314268976
+                ],
+                "delta_lower_points": -3.7068864001624666,
+                "abs_lower": 0.5574902128060051
+              },
+              "expand_guard": {
+                "ba": 0.5835040513682923,
+                "brier": 0.24155592999306694,
+                "repairs": 5,
+                "harms": 12,
+                "delta_ci_points": [
+                  -3.5332421027583676,
+                  0.19802887418629758
+                ],
+                "delta_lower_points": -3.2195385924149806,
+                "abs_lower": 0.555792904756569
+              }
+            },
+            "intervals": {
+              "frozen": {
+                "ba": 0.6009478672985782,
+                "brier": 0.24110124040017736,
+                "repairs": 0,
+                "harms": 0,
+                "delta_ci_points": [
+                  0,
+                  0
+                ],
+                "delta_lower_points": 0,
+                "abs_lower": 0.5678072247177157
+              },
+              "expand": {
+                "ba": 0.5890995260663507,
+                "brier": 0.24035395372359314,
+                "repairs": 10,
+                "harms": 15,
+                "delta_ci_points": [
+                  -3.0964708287054172,
+                  0.4392033630082494
+                ],
+                "delta_lower_points": -2.790773180308064,
+                "abs_lower": 0.5623129173274876
+              },
+              "roll": {
+                "ba": 0.5798195994496255,
+                "brier": 0.24012014602170756,
+                "repairs": 12,
+                "harms": 22,
+                "delta_ci_points": [
+                  -5.260847349302799,
+                  0.5132978194120098
+                ],
+                "delta_lower_points": -4.660028806962704,
+                "abs_lower": 0.5425997108875927
+              },
+              "expand_guard": {
+                "ba": 0.5923253325179636,
+                "brier": 0.24033846038274467,
+                "repairs": 11,
+                "harms": 15,
+                "delta_ci_points": [
+                  -2.8190691852196275,
+                  0.7114168469288151
+                ],
+                "delta_lower_points": -2.4783553414387574,
+                "abs_lower": 0.564885508100809
+              }
+            },
+            "signed_volume": {
+              "frozen": {
+                "ba": 0.6005503745604648,
+                "brier": 0.24227519487656918,
+                "repairs": 0,
+                "harms": 0,
+                "delta_ci_points": [
+                  0,
+                  0
+                ],
+                "delta_lower_points": 0,
+                "abs_lower": 0.5713876087078028
+              },
+              "expand": {
+                "ba": 0.5873872496560159,
+                "brier": 0.2419458691840451,
+                "repairs": 7,
+                "harms": 14,
+                "delta_ci_points": [
+                  -3.503810004248089,
+                  0.7537406658687026
+                ],
+                "delta_lower_points": -3.1860579115367074,
+                "abs_lower": 0.5472490362893206
+              },
+              "roll": {
+                "ba": 0.5781073230392906,
+                "brier": 0.24167979919431296,
+                "repairs": 11,
+                "harms": 23,
+                "delta_ci_points": [
+                  -5.137105834745266,
+                  0.10579187717491591
+                ],
+                "delta_lower_points": -4.661915016165089,
+                "abs_lower": 0.5471260338769388
+              },
+              "expand_guard": {
+                "ba": 0.5897569179024613,
+                "brier": 0.24190944082587348,
+                "repairs": 7,
+                "harms": 13,
+                "delta_ci_points": [
+                  -3.37176240038155,
+                  1.1262832686491049
+                ],
+                "delta_lower_points": -3.0370370370370368,
+                "abs_lower": 0.5493366638966416
+              }
+            }
+          },
+          "tokens": {
+            "frozen": {
+              "top1": 0.33060109289617484,
+              "logloss": 1.3674929401842761,
+              "delta_ci_points": [
+                0,
+                0
+              ]
+            },
+            "expand": {
+              "top1": 0.33060109289617484,
+              "logloss": 1.3619672540549648,
+              "delta_ci_points": [
+                0,
+                0
+              ]
+            },
+            "roll": {
+              "top1": 0.33060109289617484,
+              "logloss": 1.3632563540026688,
+              "delta_ci_points": [
+                -2.4390243902439024,
+                2.459016393442623
+              ]
+            },
+            "expand_guard": {
+              "top1": 0.33060109289617484,
+              "logloss": 1.3618812155588595,
+              "delta_ci_points": [
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "2021": {
+          "n": 365,
+          "n_token": 365,
+          "baseline": 0.5569759057862165,
+          "strategies": {
+            "trunk": {
+              "frozen": {
+                "ba": 0.5544373009673738,
+                "brier": 0.24961047268437037,
+                "repairs": 0,
+                "harms": 0,
+                "delta_ci_points": [
+                  0,
+                  0
+                ],
+                "delta_lower_points": 0,
+                "abs_lower": 0.5260674412985589
+              },
+              "expand": {
+                "ba": 0.5214053956618399,
+                "brier": 0.2496590563887028,
+                "repairs": 1,
+                "harms": 13,
+                "delta_ci_points": [
+                  -4.903766418590897,
+                  -1.9279860847099726
+                ],
+                "delta_lower_points": -4.603273232437696,
+                "abs_lower": 0.49735009521923723
+              },
+              "roll": {
+                "ba": 0.5349095715916602,
+                "brier": 0.24944451551555916,
+                "repairs": 11,
+                "harms": 18,
+                "delta_ci_points": [
+                  -4.710671671331479,
+                  0.6549837033485466
+                ],
+                "delta_lower_points": -4.250579918748203,
+                "abs_lower": 0.5100922725050632
+              },
+              "expand_guard": {
+                "ba": 0.5214053956618399,
+                "brier": 0.24963689052459134,
+                "repairs": 1,
+                "harms": 13,
+                "delta_ci_points": [
+                  -4.903766418590897,
+                  -1.9279860847099726
+                ],
+                "delta_lower_points": -4.603273232437696,
+                "abs_lower": 0.49735009521923723
+              }
+            },
+            "intervals": {
+              "frozen": {
+                "ba": 0.5354503394820646,
+                "brier": 0.24984278628558626,
+                "repairs": 0,
+                "harms": 0,
+                "delta_ci_points": [
+                  0,
+                  0
+                ],
+                "delta_lower_points": 0,
+                "abs_lower": 0.5078856918902886
+              },
+              "expand": {
+                "ba": 0.5488193234392837,
+                "brier": 0.25022682164520704,
+                "repairs": 15,
+                "harms": 10,
+                "delta_ci_points": [
+                  -0.8468959264947319,
+                  3.6009396280368886
+                ],
+                "delta_lower_points": -0.5331880793837316,
+                "abs_lower": 0.5160436408224155
+              },
+              "roll": {
+                "ba": 0.5208646277714355,
+                "brier": 0.2506334305935673,
+                "repairs": 26,
+                "harms": 31,
+                "delta_ci_points": [
+                  -6.3187400708786505,
+                  2.6279631198336566
+                ],
+                "delta_lower_points": -5.599257316239055,
+                "abs_lower": 0.48661611734455357
+              },
+              "expand_guard": {
+                "ba": 0.5488193234392837,
+                "brier": 0.2502072823848832,
+                "repairs": 15,
+                "harms": 10,
+                "delta_ci_points": [
+                  -0.8468959264947319,
+                  3.6009396280368886
+                ],
+                "delta_lower_points": -0.5331880793837316,
+                "abs_lower": 0.5160436408224155
+              }
+            },
+            "signed_volume": {
+              "frozen": {
+                "ba": 0.5485489394940816,
+                "brier": 0.24993889347677598,
+                "repairs": 0,
+                "harms": 0,
+                "delta_ci_points": [
+                  0,
+                  0
+                ],
+                "delta_lower_points": 0,
+                "abs_lower": 0.5127060940052608
+              },
+              "expand": {
+                "ba": 0.5540317250495703,
+                "brier": 0.24983877102560775,
+                "repairs": 15,
+                "harms": 13,
+                "delta_ci_points": [
+                  -3.2973745584639076,
+                  4.375309110692175
+                ],
+                "delta_lower_points": -2.7459455174392597,
+                "abs_lower": 0.523960905634831
+              },
+              "roll": {
+                "ba": 0.5533557651865649,
+                "brier": 0.25006816934433956,
+                "repairs": 26,
+                "harms": 24,
+                "delta_ci_points": [
+                  -2.4393616826389906,
+                  3.581540837835
+                ],
+                "delta_lower_points": -1.9795915057657154,
+                "abs_lower": 0.5230210092286351
+              },
+              "expand_guard": {
+                "ba": 0.5568407138136153,
+                "brier": 0.2498312147572474,
+                "repairs": 15,
+                "harms": 12,
+                "delta_ci_points": [
+                  -2.725851990012986,
+                  4.4227140662570115
+                ],
+                "delta_lower_points": -2.204393685470004,
+                "abs_lower": 0.525895530663373
+              }
+            }
+          },
+          "tokens": {
+            "frozen": {
+              "top1": 0.273972602739726,
+              "logloss": 1.4055930169767423,
+              "delta_ci_points": [
+                0,
+                0
+              ]
+            },
+            "expand": {
+              "top1": 0.273972602739726,
+              "logloss": 1.402743680467755,
+              "delta_ci_points": [
+                0,
+                0
+              ]
+            },
+            "roll": {
+              "top1": 0.2602739726027397,
+              "logloss": 1.4237716010145605,
+              "delta_ci_points": [
+                -6.146606634642895,
+                2.7706634271653816
+              ]
+            },
+            "expand_guard": {
+              "top1": 0.273972602739726,
+              "logloss": 1.4025840295265097,
+              "delta_ci_points": [
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "union": {
+          "n": 731,
+          "n_token": 731,
+          "baseline": 0.5631686963345255,
+          "strategies": {
+            "trunk": {
+              "frozen": {
+                "ba": 0.578949552567643,
+                "brier": 0.24582832889233786,
+                "repairs": 0,
+                "harms": 0,
+                "delta_ci_points": [
+                  0,
+                  0
+                ],
+                "delta_lower_points": 0,
+                "abs_lower": 0.5578850670641446
+              },
+              "expand": {
+                "ba": 0.553118445078244,
+                "brier": 0.24561909593821346,
+                "repairs": 6,
+                "harms": 25,
+                "delta_ci_points": [
+                  -3.8492702322065835,
+                  -1.314436670603333
+                ],
+                "delta_lower_points": -3.657234731167658,
+                "abs_lower": 0.5330883365045088
+              },
+              "roll": {
+                "ba": 0.5606259525857515,
+                "brier": 0.24553434057207243,
+                "repairs": 19,
+                "harms": 33,
+                "delta_ci_points": [
+                  -3.881913188843843,
+                  0.11523669215552516
+                ],
+                "delta_lower_points": -3.4897930820661203,
+                "abs_lower": 0.540104061809757
+              },
+              "expand_guard": {
+                "ba": 0.553118445078244,
+                "brier": 0.24559088292604422,
+                "repairs": 6,
+                "harms": 25,
+                "delta_ci_points": [
+                  -3.8492702322065835,
+                  -1.314436670603333
+                ],
+                "delta_lower_points": -3.657234731167658,
+                "abs_lower": 0.5330883365045088
+              }
+            },
+            "intervals": {
+              "frozen": {
+                "ba": 0.5696651425294641,
+                "brier": 0.24546603417332957,
+                "repairs": 0,
+                "harms": 0,
+                "delta_ci_points": [
+                  0,
+                  0
+                ],
+                "delta_lower_points": 0,
+                "abs_lower": 0.545033711290896
+              },
+              "expand": {
+                "ba": 0.5696651425294641,
+                "brier": 0.24528363469676562,
+                "repairs": 25,
+                "harms": 25,
+                "delta_ci_points": [
+                  -1.5459091609557636,
+                  1.4737957807446722
+                ],
+                "delta_lower_points": -1.3241521918309125,
+                "abs_lower": 0.5477982147057296
+              },
+              "roll": {
+                "ba": 0.5493496008571386,
+                "brier": 0.2453695972785185,
+                "repairs": 38,
+                "harms": 53,
+                "delta_ci_points": [
+                  -4.824292988168243,
+                  0.5079446912013518
+                ],
+                "delta_lower_points": -4.295924912688313,
+                "abs_lower": 0.5235610348573883
+              },
+              "expand_guard": {
+                "ba": 0.5711666440309657,
+                "brier": 0.24526612116356622,
+                "repairs": 26,
+                "harms": 25,
+                "delta_ci_points": [
+                  -1.3967970074083875,
+                  1.6282271794851533
+                ],
+                "delta_lower_points": -1.15688510248781,
+                "abs_lower": 0.5489331026683588
+              }
+            },
+            "signed_volume": {
+              "frozen": {
+                "ba": 0.5764973516229798,
+                "brier": 0.2461018022487655,
+                "repairs": 0,
+                "harms": 0,
+                "delta_ci_points": [
+                  0,
+                  0
+                ],
+                "delta_lower_points": 0,
+                "abs_lower": 0.5515887116097005
+              },
+              "expand": {
+                "ba": 0.5714420450601355,
+                "brier": 0.2458869214031564,
+                "repairs": 22,
+                "harms": 27,
+                "delta_ci_points": [
+                  -2.786056055126682,
+                  1.9200042556412062
+                ],
+                "delta_lower_points": -2.4192133430639178,
+                "abs_lower": 0.5473306337886693
+              },
+              "roll": {
+                "ba": 0.5646701978360269,
+                "brier": 0.24586824667004445,
+                "repairs": 37,
+                "harms": 47,
+                "delta_ci_points": [
+                  -3.391324031894526,
+                  1.0504705272866735
+                ],
+                "delta_lower_points": -2.9943006545197184,
+                "abs_lower": 0.5441922188704034
+              },
+              "expand_guard": {
+                "ba": 0.5741998279686722,
+                "brier": 0.24586490934153898,
+                "repairs": 22,
+                "harms": 25,
+                "delta_ci_points": [
+                  -2.383134650335577,
+                  2.1346101341323376
+                ],
+                "delta_lower_points": -2.034777249154607,
+                "abs_lower": 0.5490888697976327
+              }
+            }
+          },
+          "tokens": {
+            "frozen": {
+              "top1": 0.3023255813953488,
+              "logloss": 1.386516918336465,
+              "delta_ci_points": [
+                0,
+                0
+              ]
+            },
+            "expand": {
+              "top1": 0.3023255813953488,
+              "logloss": 1.3823275764088205,
+              "delta_ci_points": [
+                0,
+                0
+              ]
+            },
+            "roll": {
+              "top1": 0.2954856361149111,
+              "logloss": 1.3934725854107954,
+              "delta_ci_points": [
+                -3.438907961697758,
+                1.7857142857142858
+              ]
+            },
+            "expand_guard": {
+              "top1": 0.3023255813953488,
+              "logloss": 1.3822047820406547,
+              "delta_ci_points": [
+                0,
+                0
+              ]
+            }
+          }
+        }
+      },
+      "train": 1075,
+      "valid_strategy": 731,
+      "valid_token": 731,
+      "amplitude_median_train": 0.019719517421236787,
+      "direction_updates": {
+        "trunk": {
+          "frozen": 0,
+          "expand": 730,
+          "roll": 730,
+          "expand_guard": 729
+        },
+        "intervals": {
+          "frozen": 0,
+          "expand": 730,
+          "roll": 730,
+          "expand_guard": 729
+        },
+        "signed_volume": {
+          "frozen": 0,
+          "expand": 730,
+          "roll": 730,
+          "expand_guard": 729
+        }
+      },
+      "token_updates": {
+        "frozen": 0,
+        "expand": 730,
+        "roll": 730,
+        "expand_guard": 729
+      }
+    }
+  }
+}
