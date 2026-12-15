@@ -1,0 +1,7 @@
+# État intermédiaire : deux branches rejouées sur les trois prévues
+
+Le [protocole](PROTOCOL.md) à trois familles reste gelé, mais **le test principal n'a pas été exécuté**. Le cache du classeur Nasdaq de référence n'est plus présent dans l'environnement attaché. Les codes déjà publiés des trois branches et du socle ont été restaurés, et le fichier précis requis reste identifié par SHA-256 dans `check.py`. Ne pas substituer une nouvelle archive sans contrôle de provenance. Aucun score n'est imputé à Nasdaq.
+
+En attendant, le précontrôle [à deux voix seulement](preflight_two.py) vérifie que les branches poids d'amplitude et surprise de volume ont exactement les mêmes dates, étiquettes, seuils et TWIN. En remplaçant TWIN uniquement quand **ces deux voix** lui sont opposées, 2020 atteint 60,009 % (12 réparations, aucune dégradation ; TWIN 56,652 %) mais 2021 fait 54,334 % (8 réparations, 13 dégradations ; TWIN 55,698 %). Deux variantes sur mêmes plis déjà explorés, pas de test indépendant ni prétention de battre le seuil. Le point 2020 ne se reproduit pas. La moyenne à deux voix atteint 60,029/52,367 %. [Métriques partielles](partial.json).
+
+Étape suivante : restaurer le classeur de référence exact, puis exécuter `check.py` sans modifier le protocole. Prérequis : les trois scripts publics, [le socle phase-volume](../20261215_d1_volume_price_phase_cut/check.py) et l'archive Nasdaq certifiée ; arguments dans cet ordre. Aucun besoin d'intervention de l'utilisateur identifié et aucune réserve ouverte.
