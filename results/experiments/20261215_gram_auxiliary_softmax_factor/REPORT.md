@@ -1,0 +1,7 @@
+# GRAM · Apprendre le chemin peut laisser le score de direction exactement identique
+
+Si les quatre logits prennent la forme **g(direction) + h(trajet)**, le terme commun associé au trajet s’annule en additionnant les probabilités des deux trajets conduisant à la hausse. Équation : les cotes marginales sont `exp(g_hausse−g_nonhausse) × somme(exp(h))/somme(exp(h))`. La somme de quatre classes se replie alors exactement sur une logistique binaire, même si le chemin est bien distingué.
+
+Sur 25 points synthétiques, une variation de **0,872** en probabilité conditionnelle du trajet ne change la probabilité finale que de **2,2 × 10⁻¹⁶** au maximum (arrondi numérique), avec zéro inversion. Ajouter une interaction direction×trajet au seul logit hausse/trajet 1 peut courber les log-cotes sans inverser le classement (+1,2 × x), ou renverser **269 des 300 ordres de paires** dans le contre-exemple opposé (−1,2 × x). Les paramètres sont synthétiques, pas une explication automatique des poids appris sur BTC.
+
+Cela distingue deux questions : « le copilote apprend-il le trajet ? » et « ce trajet change-t-il utilement le sens final ? ». Le [test BTC](../20261215_d1_path_auxiliary_labels/REPORT.md) ne montre pas de gain reproduit ; vérifier ensuite combien de la tête multinomiale subsiste au-delà d’une projection affine sur TRAIN. Rejouer `python check.py`, aucune donnée de marché ni réserve.
