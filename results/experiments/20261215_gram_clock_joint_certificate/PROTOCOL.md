@@ -1,0 +1,3 @@
+# Protocole synthétique : simplifier le calcul joint haut/bas
+
+Même ensemble de 3 125 chemins et 243 perturbations du test précédent. Construire une règle par paires de positions sans énumérer les perturbations : monter le haut candidat à sa borne supérieure, baisser le bas candidat à sa borne inférieure, vérifier qu'un niveau admissible demeure pour chaque autre position avec les règles de premier indice. Cas spécial même indice : tous les niveaux égaux et indice zéro. Comparer les ensembles de paires exactes et l'ordre à l'énumération de référence. Ajouter deux témoins non aléatoires de tolérance nulle et trois, et publier le nombre d'opérations en règle générale, pas de performance de marché.
