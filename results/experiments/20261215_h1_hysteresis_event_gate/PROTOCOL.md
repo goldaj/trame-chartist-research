@@ -1,0 +1,3 @@
+# Protocole H+1
+
+Sans nouveau fit, rejouer les scores CUT et double seuil 5/1 pb déjà publiés. Essayer garde-fous causalement disponibles : événement dans la dernière heure close, ou événement dans au moins deux des trois heures closes, ou dernier événement à faible marge CUT (médiane sur TRAIN 2019). Rotations par mois du masque en témoin d’effectifs égaux, non exploitable. Mesurer activité, bascules, BA/Brier et IC mensuels avec les mêmes dates, mêmes cibles et même seuil. Reproduire les scores du correcteur avant toute comparaison. Réserve fermée.
