@@ -1,0 +1,3 @@
+# BTC J+1 — Le mot d’activité ne gagne pas avec plus de capacité
+
+En 2020/21, le mot d’activité passe de **57,46 / 51,66 %** en linéaire à **57,38 / 52,20 %** avec 128 cosinus. Toujours sous l’horloge linéaire en 2020 (58,08 %) et nettement sous **TWIN (55,84 %) en 2021**. Le modèle régulier à 128 fonctions donne **57,91 / 54,34 %**, sans gain stable. L’ajout de capacité n’inverse donc pas le défaut du token et n’établit aucun effet exploitable. Les intervalles mensuels et différences par bras sont dans le JSON ; 343 origines TRAIN et contrôle de minuit passé. Rejouer `python check.py CHECK_H1_ACTIVITY CHECK_H1_RFF CHECK_TRADE_SIZE BTC_ZIPS TWIN_NPZ` à un fil. Pas de réserve.
