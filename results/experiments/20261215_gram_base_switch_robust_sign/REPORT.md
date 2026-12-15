@@ -1,0 +1,9 @@
+# GRAM : parfois aucun signe n’est commun aux deux références
+
+Sur 125 cas rationnels synthétiques, un token à quatre codes indique le signe commun aux deux références s’il est certain : **65 cas** (30 positifs, 30 négatifs, cinq nuls). Il signale les autres comme non certifiés ; parmi eux, **20 vrais signes opposés**, 40 cas où une seule référence donne l’égalité. Un signe pris sur A, ou un signe forcé calculé sur la moyenne des deux bases, ne peut représenter les deux réponses à la fois sur ces 60 cas. Une moyenne ne résout pas la différence de définition.
+
+Le signe commun ne garantit pas non plus un signe brut. Dans **14 des 65** cas où les deux bases s’accordent, le signe brut diffère ; exemple : la cible et les deux bases chutent toutes de moitié, la croissance relative est nulle alors que la croissance brute est négative. En incluant explicitement une troisième base de rapport 1 (niveau brut), **51 cas** gardent un signe commun, 74 restent non certifiés. La quatrième valeur est donc une donnée utile : elle évite de fabriquer un signal consensuel.
+
+Critère exact : pour des niveaux positifs, comparer le ratio cible au minimum et au maximum des ratios de référence. Strictement au-dessus ou en dessous assure le signe ; égalité à toutes les bases assure zéro seulement ; sinon il manque un signe unique. Calcul par produits croisés. Référence à garder dans le token pour les cas où les bases répondent à des questions différentes, comme dans [l’audit IATA](../20261215_world_iata_cargo_base_alias/REPORT.md). Ce n’est ni une présomption que les bases réelles sont bornées par cet alphabet, ni une amélioration de prévision.
+
+[Protocole](PROTOCOL.md), [fixtures et code](check.js) (`node check.js`), [métriques](metrics.json). Réflexions rationnelles vérifiées, aucune donnée de marché ni réserve ouverte.
