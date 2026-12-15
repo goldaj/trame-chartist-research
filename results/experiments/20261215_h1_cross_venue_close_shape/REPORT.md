@@ -1,0 +1,7 @@
+# H1 — la position opposée des clôtures ne corrige pas CUT
+
+Deux bougies historiques horaires de même sens peuvent fermer de côtés opposés de leur propre milieu haut-bas : **532 fois en 2020, 281 en 2021**. Suivre Binance sur ces divergences donne **56,20 % contre 56,82 %** pour CUT (8 760 origines) puis **53,76 % contre 53,81 %** (8 759 origines). Corrections/préjudices : 100/153 et 69/74 ; gains et IC95 % par semaine : −0,62 [−0,99 ; −0,25] et −0,06 [−0,37 ; +0,25] point. Le Brier monte dans les deux années. Suivre Bitstamp à la place fait 56,23 % et 53,68 %, sans battre CUT.
+
+Sur support identique au témoin décalé, il est devant le candidat 2020 (56,47 contre 56,18 %), derrière en 2021 (53,57 contre 53,73 %) et les deux restent derrière CUT (56,80 % / 53,78 %). Pas d’argument pour poursuivre une interprétation de « leadership » sur cette simple divergence intra-bougie.
+
+Origine BTC/USD Bitstamp, archives Binance BTC/USDT spot distinctes, embargo d’une heure hypothétique et garde UTC passée (deux cas). La vérification stricte a rejeté **3 lignes Binance 2020 et 4 en 2021** dont la durée inscrite n’est pas 3 599 999 ms. L’inspection a même relevé une fin inférieure au début ; les lignes ne sont ni corrigées ni réintroduites. Empreintes sources et contrôles dans le code et [metrics.json](metrics.json), [protocole](PROTOCOL.md). Rejouer `python check.py <racine cache historique> <prévisions CUT gelées>`. Pas de fit ou de réserve.
