@@ -1,0 +1,7 @@
+# WORLD · Brent : six millésimes d’avril 2020 non récupérés
+
+Les six demandes ALFRED bornées aux observations du 1er au 27 avril 2020 ont expiré depuis le cloud. **Aucun fichier n’a été reçu**, donc aucune estimation d’âge, de modification ou de retard n’a été faite sur ce lot. Ce n'est pas une preuve d’absence de publication à ces dates ni un résultat de marché. Le contrôle distinct [de juillet 2021](../20261215_world_brent_vintage_delay/REPORT.md) a bien récupéré deux coupes; il reste le seul constat de disponibilité vérifié entre ces deux fenêtres.
+
+La [documentation ALFRED](https://alfred.stlouisfed.org/help/downloaddata) permet en principe de vérifier des valeurs anciennes telles que conservées par FRED, pas l’heure effective de réception. L’[essai de direction Brent](../20261215_world_brent_native_delay/REPORT.md) reste une sensibilité à un retard hypothétique et ne reçoit aucune confirmation supplémentaire. Reprendre ce petit lot si les fichiers deviennent accessibles ou sont déjà disponibles dans une archive authentifiée; ne pas relancer à l’identique à chaque cycle. Les autres axes continuent.
+
+[Protocole](PROTOCOL.md) fixé au commit `b9eb3a270de7a25ade648ace061e59282d80701a`. `python check.py <dossier-de-millésimes-en-cache> <archive-FRED-épinglée>`, [statuts des six tentatives](metrics.json), [code](check.py). Aucun backtest, réserve fermée.
