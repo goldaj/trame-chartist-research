@@ -1,0 +1,3 @@
+# D1 · Premiers passages et excursions quotidiennes
+
+Même cible TWIN; 24 H1 Binance t−1h, chutes/rebonds depuis extrema antérieurs. Dates de premier passage aux seuils fixes 25 et 75 pb, ou 25 si jamais atteint dans les 24 pas. Comparer dates à présence sans date et témoin dates recalculées sur l'inversion intérieure de chaque bloc de six. Amplitudes origines identiques pour les trois bras; mêmes 8 retours/amplitudes H6 et même fit C=.1 facteur .25 au seuil TWIN, TRAIN 2019 sans cible débordant, MONITOR 2020/21. BA/Brier et IC blocs mois 2 000, graine 20261215. Contrôle UTC, mutation tardive, trou, collision mêmes amplitudes mais dates différentes. Réserve fermée, score sur toutes les dates avec repli à TWIN, aucune sélection sur score.
