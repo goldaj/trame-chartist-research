@@ -1,0 +1,5 @@
+# H+1 — Choisir un expert à chaque origine d'après ses résultats passés
+
+Sur 8 015 heures de février à décembre 2021, menu à 17 signatures après dédoublonnage sur janvier : **53,71 %** pour une fenêtre roulante de 7 jours, **53,86 %** à 30 jours et **53,87 %** avec la même fenêtre retardée d'une semaine, contre **53,95 % CUT**. Le routeur 30 jours change d'expert 162 fois (sans fréquence imposée), mais les changements de prévision produisent 114 réparations et 121 dommages. La majorité **54,11 %** fait mieux sur ce seul lot, mais son écart à CUT a un IC95 mensuel [−0,06 ; +0,43] point. Ni seuil ni gain indépendant confirmé.
+
+La variante testée utilise seulement les cibles closes à chaque origine ; basculer toutes les étiquettes postérieures à un point ne change pas les sélections antérieures. Le retard égale presque le score actuel, donc pas de gain attribuable à la fraîcheur de l'historique de scores. Égalité avec CUT ou historique incomplet : repli CUT. Rejouer `python check.py CHECK_ORACLE [ses autres arguments inchangés]` à un fil.
