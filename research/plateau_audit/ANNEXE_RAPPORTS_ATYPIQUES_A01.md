@@ -1,0 +1,11 @@
+# Complément A01 · Trois rapports hors du classement 4 163
+
+Lecture intégrale sur le même gel `9a36794b858a3a8cb605e88c2f3aa98447f4b132`. Deux fichiers sont imbriqués sous une deuxième arborescence results, un troisième précise la méthode sans porter le nom REPORT.md. Aucun des trois n’est incorporé au dénominateur ni traité comme une grammaire unique.
+
+| Document | Mesure et témoin | Verdict |
+|---|---|---|
+| [D1-983 : frontière à écart strict](../../results/experiments/results/experiments/20261210_s3r_d1_rotation_positive_gap/REPORT.md) | 41 conflits de cadence mais seulement 4 avec écart strict ; rotation 1. Partitions historiques, garde des minuits et 20 jours d’embargo. 53,851 % vs TWIN 54,521 %, intervalle mensuel du gain [−1,544 ; +0,154] point. Plusieurs témoins donnent le même BA ; 1 441 lignes TRAIN ne sont pas 1 441 activations. | Glissière plus stricte structurellement rare, ni gain de direction ni ajout utile établi, replays octet-identiques. Ne pas prendre le nombre de fenêtres pour le nombre d'événements. |
+| [D1-984 : rétroactions cachées](../../results/experiments/results/experiments/20261210_s3r_d1_hidden_feedback/REPORT.md) | 16 384 fixtures identiques au contrôle syntaxique, 1 190 clôtures sur 1 826 jours ; 53,173 % vs TWIN 54,521 %, durée seule 53,444 %, histogrammes 53,622 %. Même grammaire que H1-1084, pas famille nouvelle. | Résultat et replays reproductibles, pouvoir directionnel non établi ; TRAIN plus long n’atteint pas TWIN. Ne pas promouvoir. |
+| [MÉTHODE : taux réel 10 ans](../../results/experiments/20261212_real_yields_first_panel/METHOD_REPORT.md) | Deux calculs officiels comparés sur 251 séances 2020–21 et quantifiés en pb entiers. Signe du niveau 10 ans et pentes 5–10/10–30 identiques ; signe du mouvement change 27/250 en 1 jour et 13/246 en 5 jours. | Les 40 désaccords sont contre la catégorie nulle, aucun inverse strict. Une stabilité des niveaux ne préserve pas le token directionnel. La série comparative n’est pas une source disponible à l’époque ; **aucun score BTC**. |
+
+Suite : les carnets mensuels de qualification hors 4 163 et les rapports structurants sous research sont triés séparément. Les pièces mélangeant des valeurs ou labels réservés sont signalées sans être exploitées.
