@@ -1,0 +1,165 @@
+{
+  "sources": {
+    "BTCUSDT-1h-2020-01.zip": "4ef7fa698b6821493f4c8317bc616d48bcdf5951d32fe6e40aaa7608886e51ca",
+    "BTCUSDT-1h-2020-02.zip": "0189065a1b789825448530cb3fdddcefa45ca13b0a6bca181f358c72d3a6d5e6",
+    "BTCUSDT-1h-2020-03.zip": "cc36c481c31ef93115d96b5a7045ec2ef737e5339546d6688cb1f677526c6787",
+    "BTCUSDT-1h-2020-04.zip": "4f08d13c81cadf8d5fc7afcd0924d084d2f81c7d004323812e7508ad135f89e7",
+    "BTCUSDT-1h-2020-05.zip": "1559b30329851938a54e6782cd28dcbf34ec27a6cc82132250db9a357f4eaf5a",
+    "BTCUSDT-1h-2020-06.zip": "2ccf45a7307e09dec1fd3622d54057e7e44371bf70a8be1030687f654341799e",
+    "BTCUSDT-1h-2020-07.zip": "378b83c163c8d315075189b039b027d705c3ae225461f04c1226569a4edfcb99",
+    "BTCUSDT-1h-2020-08.zip": "3b4fbdfe798389a1317e333772f176bce711856d87e68c1b77f09631b0cf4b84",
+    "BTCUSDT-1h-2020-09.zip": "46f236c7cd38d72d4a37e80a45e357e7bec48bc89cc6a36c0c17ceb92ce8d101",
+    "BTCUSDT-1h-2020-10.zip": "72fe011922ace0851a44ffa51327d75545212a7e8179867d514a5934ce93a6e0",
+    "BTCUSDT-1h-2020-11.zip": "c3f3548fd082f0fa63d2138a5aca3b572729f6351de8a20c895a80acd3ae395b",
+    "BTCUSDT-1h-2020-12.zip": "c880c8e76e2dbcbed04bc1ddd549949a94a4314520dc1f1becbd881453aa5ede",
+    "BTCUSDT-1h-2021-01.zip": "a2fa12bec12d942e58dbc7fb223973bd2173dfccf8e09edc501bda40b3c3638e",
+    "BTCUSDT-1h-2021-02.zip": "8cd20f5058dc7585cfa874a3ab0e5fd0096f369c182d8fda80dc16495050e018",
+    "BTCUSDT-1h-2021-03.zip": "748783e9715835dd334fbc0cbbff0518962ebbcbe0430acb65f2f506193bad2d",
+    "BTCUSDT-1h-2021-04.zip": "e5a33803814e6771c4c85e8f2e28e90e46d40f14ca3180a8c10c305cf07fab74",
+    "BTCUSDT-1h-2021-05.zip": "728503d417904afff17b403e66f74c18ed0067d3f8e4215130c8a97180c9fccc",
+    "BTCUSDT-1h-2021-06.zip": "9ea9585cf2c938044d2d1b613f451ff9482bd7d2a38da2c9d22cf0c9f00f65ac",
+    "BTCUSDT-1h-2021-07.zip": "993a88728e31b4c4e6f3b28442ab251de5ee434fe06865e1b57063a4f91fc8d9",
+    "BTCUSDT-1h-2021-08.zip": "5cadb462255761842326a2c4b5fe2a91c8a2135c3ba6dd5f0969877f0722f4be",
+    "BTCUSDT-1h-2021-09.zip": "0d344f8ab39d910c148b89fada91256afcb3e8b20eb812ebc158ac8ac527ea07",
+    "BTCUSDT-1h-2021-10.zip": "8065fe2ddd9992398b49fb76e83a60e51392e1ecd4b46c438c075d3e5f6e2291",
+    "BTCUSDT-1h-2021-11.zip": "64d376e949c3518c3b526cac41322114a2e7287395e9089f0da34e25079c2940",
+    "BTCUSDT-1h-2021-12.zip": "b01133a69b22aa7904742a06a892ff3811152377f61e23977051a937afe2fbaa"
+  },
+  "rejected_nonstandard_close": {
+    "BTCUSDT-1h-2020-02.zip": 1,
+    "BTCUSDT-1h-2020-03.zip": 1,
+    "BTCUSDT-1h-2020-12.zip": 1,
+    "BTCUSDT-1h-2021-02.zip": 1,
+    "BTCUSDT-1h-2021-04.zip": 1,
+    "BTCUSDT-1h-2021-08.zip": 1,
+    "BTCUSDT-1h-2021-12.zip": 1
+  },
+  "2021-01-01": {
+    "n": 4344,
+    "covered": 4298,
+    "state_equal": 3756,
+    "stats": {
+      "freq": {
+        "RPS": 0.18638791489066178,
+        "logloss": 1.4543745584927326
+      },
+      "BITSTAMP": {
+        "RPS": 0.18286504710947168,
+        "logloss": 1.4388521056006294
+      },
+      "BINANCE": {
+        "RPS": 0.18276784040322097,
+        "logloss": 1.4388552556067136
+      },
+      "BINANCE_LAG24": {
+        "RPS": 0.18309688647309533,
+        "logloss": 1.4406828536021363
+      },
+      "fusion": {
+        "RPS": 0.18270161073666744,
+        "logloss": 1.438065325310145
+      }
+    },
+    "contrasts": {
+      "freq>BINANCE": {
+        "gain": 0.0036200744874407866,
+        "CI": [
+          0.0005428179490775583,
+          0.00822993013869969
+        ]
+      },
+      "freq>BITSTAMP": {
+        "gain": 0.0035228677811900565,
+        "CI": [
+          0.00031748268688500645,
+          0.008200508498738022
+        ]
+      },
+      "BITSTAMP>fusion": {
+        "gain": 0.00016343637280427797,
+        "CI": [
+          3.478756845775599e-05,
+          0.0003209306911654338
+        ]
+      },
+      "BINANCE_LAG24>BINANCE": {
+        "gain": 0.00032904606987432,
+        "CI": [
+          -0.00015887221649642913,
+          0.000784059573828492
+        ]
+      },
+      "BITSTAMP>BINANCE": {
+        "gain": 9.72067062507293e-05,
+        "CI": [
+          -0.00015433400926588683,
+          0.00040283534358233954
+        ]
+      }
+    }
+  },
+  "2021-07-01": {
+    "n": 4416,
+    "covered": 4380,
+    "state_equal": 3837,
+    "stats": {
+      "freq": {
+        "RPS": 0.19693474984282386,
+        "logloss": 1.6009287836392896
+      },
+      "BITSTAMP": {
+        "RPS": 0.19681949629642556,
+        "logloss": 1.6009220628157796
+      },
+      "BINANCE": {
+        "RPS": 0.19659641015526566,
+        "logloss": 1.5995736894090558
+      },
+      "BINANCE_LAG24": {
+        "RPS": 0.19660823056658536,
+        "logloss": 1.6013349121098917
+      },
+      "fusion": {
+        "RPS": 0.1966340236068083,
+        "logloss": 1.5996828580805231
+      }
+    },
+    "contrasts": {
+      "freq>BINANCE": {
+        "gain": 0.0003383396875581802,
+        "CI": [
+          -0.0003023649014124314,
+          0.0012138574631174932
+        ]
+      },
+      "freq>BITSTAMP": {
+        "gain": 0.00011525354639828327,
+        "CI": [
+          -0.0005797322863942989,
+          0.0009604954759903416
+        ]
+      },
+      "BITSTAMP>fusion": {
+        "gain": 0.00018547268961728158,
+        "CI": [
+          7.987529311942056e-05,
+          0.0002805587320043641
+        ]
+      },
+      "BINANCE_LAG24>BINANCE": {
+        "gain": 1.1820411319716533e-05,
+        "CI": [
+          -0.0006987092786455615,
+          0.0007187584679600855
+        ]
+      },
+      "BITSTAMP>BINANCE": {
+        "gain": 0.00022308614115989687,
+        "CI": [
+          4.3980508460501095e-05,
+          0.00038220306629265725
+        ]
+      }
+    }
+  }
+}
