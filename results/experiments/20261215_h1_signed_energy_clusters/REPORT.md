@@ -1,0 +1,3 @@
+# BTC H+1 — Le regroupement des chocs par signe n'améliore pas la prévision
+
+Sur 8 760 puis 8 759 origines en 2020/21, le mot signé fait **56,82 % / 53,66 %** contre **56,82 % / 53,81 % CUT** et un témoin permutation de signes à **56,73 % / 53,70 %**. À 2020 l'écart non arrondi à CUT n'est que **+0,002 point**, et les IC mensuels incluent zéro dans les deux années. Les rendements seuls font 54,00 % en 2021, mieux que le regroupement. La signature sépare poids des chocs et alignement directionnel sur M5, mais aucune implication sur le prochain signe n'est établie. 8 755 heures TRAIN, fermeture et point futur testés. Rejeu `python check.py CHECK_CANCEL M1_INPUT CUT_NPZ CHECK_TRADE_SIZE` à un fil. Réserve fermée.
