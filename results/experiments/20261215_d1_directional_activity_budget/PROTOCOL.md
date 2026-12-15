@@ -1,0 +1,3 @@
+# Protocole J+1
+
+Sur le banc BTC quotidien gelé, découper les 24 rendements H1 open–close d'une journée close en quatre groupes de six heures. Décrire chacun par le ratio cumul hausse / activité absolue (0,5 si inactif), en complément d'un mot OHLC commun. Témoins à quatre champs : log-rendement cumulé dans chaque bloc, ratios après rotation circulaire de trois heures, et OHLC seul. Comparer à TWIN avec exactement les mêmes dates, estimateur, seuil, validation minuit et bootstrap mensuel que le pilote des extrêmes. Le budget n'est ni supposé connu à l'avance ni mélangé aux jours futurs ; aucun accès 2022–2026.
