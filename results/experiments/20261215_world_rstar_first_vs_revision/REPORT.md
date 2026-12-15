@@ -1,0 +1,7 @@
+# WORLD · Le taux naturel peut changer de direction à édition suivante
+
+Sur 16 paires admissibles, aucun niveau US r* ne change de signe, mais **une variation trimestrielle sur 16** change de signe quand on la relit à l'édition suivante. Révision absolue médiane du niveau : **1,25 pb**, maximum **17,58 pb**. En relisant naïvement dans la dernière édition admissible, la médiane passe à **7,18 pb**, maximum **18,05 pb**, avec aussi une inversion de direction (on ne présume pas que ce soit la même). La relation interne r*=g+z tient à moins de 10⁻⁸ sur 193 cellules vérifiées.
+
+Le contrôle bloque la feuille **2019Q2**, dont l'en-tête déclare 2019Q1, confirmant une anomalie documentaire déjà vue. On écarte les deux transitions qui la touchent, sans la renommer ni relier les deux trimestres adjacents à travers le trou. L’étiquette du trimestre ne donne pas une heure ou date de première diffusion. Une estimation historique à filtre unilatéral n'est pas forcément le fichier qu'on aurait pu ouvrir ce jour-là. Le [dossier officiel de la Fed de New York](https://www.newyorkfed.org/research/policy/rstar) présente cette estimation du taux naturel, à distinguer du taux réel TIPS dix ans.
+
+[Protocole](PROTOCOL.md) fixé à `f0abe6b08137049abfd83e167aad8666ab2e1bfd`, [mesures](metrics.json), [code et empreinte](check.py). Rejeu : `python check.py Holston_Laubach_Williams_real_time_estimates.xlsx`. Audit de source, aucun fit, aucun score BTC, aucune réserve ouverte.
