@@ -1,0 +1,5 @@
+# VALID — le plafond du menu USD/JPY ne bat pas le hasard apparié
+
+Connaître les réponses donnerait **65,69 % en 2020 et 65,14 % en 2021** à J+1 (34 erreurs TWIN accessibles chaque année). Le menu propose mécaniquement les deux signes lorsqu’elles s’opposent. Mais répartir le même désaccord parmi des dates comparables donne des plafonds médians de **66,02 % et 65,93 %**. Le témoin atteint ou dépasse le plafond réel dans respectivement 64,20 % et 78,55 % des tirages. Le désaccord ne localise donc pas mieux les erreurs que ce témoin. Il faudrait choisir le bon signe sur au moins 36,73 % puis 44,76 % de la masse d’erreurs accessible sans jamais dégrader une bonne décision ; le test causal D1 ne le fait pas.
+
+Pas de validateur 60 %, aucun fit ni accès à la réserve. Préserver les paires et non permuter les signes séparément est nécessaire. [Protocole](PROTOCOL.md), [chiffres](metrics.json), [lecteur réutilisé](../20261215_d1_jpy_session_disagreement/check.py). Rejeu : `python check.py <archives HistData> <sorties TWIN épinglées> <check.py D1 indiqué>`.
