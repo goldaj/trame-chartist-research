@@ -1,0 +1,3 @@
+# H+1 : choisir quand écouter l’ordre précoce
+
+Sans nouveau fit, rejouer les bras CUT et ordre filtré p95 du pilote préfixe. Basculer uniquement si le dernier slot est certifié, ou si au moins deux des trois le sont ; troisième bras dernier slot certifié et marge CUT au-dessous de sa médiane TRAIN 2019. Rotation rétrospective du masque dans chaque mois en témoin apparié en effectif, pas un modèle. Compter effectif couvert et décisions effectivement changées, BA / Brier, corrections et dégâts, IC des écarts aux mêmes seuils CUT. Sur 2020/21 uniquement, réserve fermée. Ne pas confondre certificat sous hypothèse et garantie de direction.
