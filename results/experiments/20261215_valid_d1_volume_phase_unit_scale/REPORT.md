@@ -1,0 +1,7 @@
+# VALID · Les unités débloquent des décisions, pas un gain reproduit
+
+Avec la mise à l’échelle apprise seulement sur TRAIN, la coupe au seuil du volume atteint **59,924 %** en 2020 (366 jours) contre **56,652 %** TWIN, **59,278 %** à midi et **59,364 %** avec le volume déphasé de 12 h. La hausse face à TWIN est de +3,272 points (IC95 apparié par mois [+1,174 ; +5,461]) ; l’écart face au déphasage (+0,560 point, IC95 [−0,796 ; +1,757]) ne distingue pas la véritable horloge. Le candidat répare 15 décisions et en dégrade 3 par rapport à TWIN.
+
+En 2021, **52,648 %** (365 jours) contre **55,698 %** TWIN, **52,970 %** à midi et **52,943 %** déphasé. L’écart à TWIN devient négatif (IC95 [−5,559 ; −0,300]). Le candidat change 15 puis 25 décisions vis-à-vis de son pendant non normalisé et 9 puis 3 face au résumé commun normalisé. L’identité de décision initiale ne tenait donc pas à des frontières équivalentes ; rendre les petites variables comparables crée des écarts mais ne suffit pas à établir un avantage. **59,924 % n’est pas 60 %**, concerne une année exploratoire, et ne distingue pas la coupe du témoin.
+
+Rejouer depuis le checkout TRAME avec `PYTHONPATH=. python check.py <check.py du test D1 épinglé>`. Précontrôle UTC passé. Aucune réserve ni données individuelles.
