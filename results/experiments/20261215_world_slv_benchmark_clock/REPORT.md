@@ -1,0 +1,9 @@
+# WORLD · Le NAV de l’argent a deux horloges et une rupture de méthode
+
+**Événement daté : 15 août 2014.** Le [prospectus du fonds déposé en septembre 2014](https://www.sec.gov/Archives/edgar/data/1330568/000143774914017224/slv20140915_s3asr.htm) confirme le remplacement du London Fix par le nouveau LBMA Silver Price à cette date, utilisé par le trust pour la valorisation. Les [comptes 2014](https://www.sec.gov/Archives/edgar/data/1330568/000143774915003655/slv20141231_10k.htm) corroborent le changement. Dans l’archive sponsor retenue, **2 095 dates précèdent la rupture et 1 859 la suivent ou lui sont égales**. Ce seuil est une étiquette à garder dans les tests historiques longs ; il ne prouve pas à lui seul un changement de pouvoir prédictif.
+
+Le [10-K 2021](https://www.sec.gov/Archives/edgar/data/1330568/000143774922004900/slv20211231_10k.htm) distingue l’enchère de l’argent qui démarre à **midi à Londres**, la valorisation du NAV effectuée **après 16 h à New York** les jours d’ouverture NYSE Arca, et la négociation des parts. Le premier repère concerne l’argent sous-jacent, le second le calcul du NAV, aucun des deux n’est un reçu de première publication. L’horaire réellement observé de publication ne figure pas dans le classeur.
+
+En dates d’archive, l’écart théorique entre **les horaires de référence** (midi Londres, 16 h New York) est de 9 h pour 233 séances en 2020 et 237 en 2021 ; 8 h pour 20 et 15 séances pendant les décalages d’heure d’été. Il ne faut donc ni utiliser le NAV du jour à midi, ni assimiler sa date à une clôture échangée. Les tests précédents ([NAV seul](../20261215_world_slv_nav_native_target/REPORT.md), [ratio argent/or BTC H1](../20261215_h1_silver_gold_dated_ratio/REPORT.md)) restent bien distincts ; ce contrôle n’autorise pas à raccourcir leur délai.
+
+Rejouer les comptages agrégés avec `python check.py <lecteur SLV NAV épinglé> <archive sponsor épinglée>`. Aucun niveau, aucune réserve ni score de prévision.
