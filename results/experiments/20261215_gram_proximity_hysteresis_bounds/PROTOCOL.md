@@ -1,0 +1,3 @@
+# Protocole synthétique
+
+Répliquer le banc des 3 125 chemins et 243 perturbations indépendantes de niveau. Garder la bande de retour ±1 et augmenter la bande de sortie à ±2 puis ±3. L’automate observe trois catégories (dedans, intermédiaire, dehors) ; comparer certitude, possibilité et dates admissibles à l’énumération. Vérifier la décroissance de chaque type de couverture et le raccourci 'sortie certaine puis retour certain'. Cas de restauration trop petite pour être comptée, aucune prévision.
