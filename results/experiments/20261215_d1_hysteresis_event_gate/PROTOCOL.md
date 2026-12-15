@@ -1,0 +1,3 @@
+# Protocole J+1
+
+Sans ajuster un modèle supplémentaire, rejouer les scores seuil double et TWIN sur le support complet publié. Le correcteur peut modifier TWIN uniquement le jour où la grammaire a émis le retour (sortie >5 pb, retour ±1 pb) ; comparer à un témoin de même nombre de jours décalé dans chaque mois. Autre bras : signal émis et faible marge de TWIN (moitié basse fixée sur 2017–18). BA, Brier, corrections et dégâts, activité vs bascules, IC apparié mensuel. Rejeu du score double seuil avant comparaison, validation minuit. Réserve fermée.
