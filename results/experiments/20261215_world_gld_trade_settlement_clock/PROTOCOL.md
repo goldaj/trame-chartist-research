@@ -1,0 +1,3 @@
+# WORLD : ordre, transfert physique et publication GLD
+
+Vérifier dans les documents officiels GLD la convention de stock du site et de la liste de barres, la date du changement T+3→T+2 et la limite T+1 déclarée ultérieurement, sans utiliser de valeur de marché postérieure à 2021. Contrôler dans le 10-K 2021 le calendrier Londres pour un ordre de création et la différence entre ordre reçu et or transféré. Produire un seul témoin de date, sur un vendredi précédent le jour férié londonien du 30 août 2021 : T+2 jours calendaires, deux jours ouvrés en ignorant les jours fériés, et deux bons jours d’ouverture londoniens. Ne pas traiter la date théorique calculée comme reçu réel. Pas de score de marché ; réserve fermée.
