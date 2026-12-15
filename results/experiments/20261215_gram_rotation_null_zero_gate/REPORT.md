@@ -1,0 +1,5 @@
+# GRAM · Les heures plates font apparaître un second degré de liberté
+
+Sur **59 049** couples de suites de cinq signes (−1, 0, +1), le nuage des compteurs d’opposition sous rotation a rang 0 dans 3 249 cas, rang 1 dans 25 750, rang 2 dans **30 050 (50,89 %)**. En binaire strict (1 024 couples) le rang ne dépasse jamais 1 : la différence des deux compteurs est fixée par les marges. Autoriser les zéros peut faire varier cette différence dans 53 550 cas, via `#(A+,B0)−#(A0,B+)`. Si l’on conditionne à cette quantité en plus des marges, le rang retombe à un au maximum ; 27 450 couples ont encore au moins deux valeurs distinctes dans une même strate.
+
+L’espérance des oppositions sous tous les décalages reste le produit des fréquences marginales ; les 485 cas avec un flux entièrement plat sont bien sans variation de compteurs. Pour un témoin multi-actifs, ne pas imputer les heures plates à zéro de flux absent : le second degré de liberté peut parfois ne coder que leur position et non une relation directionnelle nouvelle. Rejouer `python check.py`, simulation sans données de marché, sans résultat de prévision.
