@@ -1,0 +1,3 @@
+# WORLD : identifier les sauts de base dans l’enquête emploi des ménages
+
+Transcrire le tableau C des éditions de janvier 2020 et janvier 2021 du BLS : variation publiée, effet de population et variation à base comparable. Tester que la soustraction reproduit les chiffres de la source, et compter les signes qui changent par catégorie. Séparer ratios, nombres de personnes et emplois par établissement, ainsi que seuil de diffusion et heure reçue. Les taux interpolés ou les éditions révisées ne remplacent pas le tableau d’époque. Aucun test BTC ou accès à 2022–26.
