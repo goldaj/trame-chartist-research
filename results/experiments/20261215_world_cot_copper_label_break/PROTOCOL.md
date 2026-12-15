@@ -1,0 +1,3 @@
+# WORLD : reclassification du cuivre dans le COT de 2009
+
+Protocole avant calcul. Chercher dans l’annonce CFTC du 13 novembre 2009 la portée du changement de catégories, puis confronter les deux blocs futures seuls du cuivre COMEX 085692 (observations des 9 et 17 novembre) aux variations imprimées. Comparer les variations des deux catégories sélectionnées et la somme de leurs nets comme contrôle de transfert mécanique. Ne pas estimer le nombre de contrats reclassés à partir d'une simple variation ; ne pas supposer que la reclassification suffit à l'expliquer. Séparer dates d'observation, annonce de la méthode et disponibilité de chaque édition. Aucune modélisation, aucune réserve.
