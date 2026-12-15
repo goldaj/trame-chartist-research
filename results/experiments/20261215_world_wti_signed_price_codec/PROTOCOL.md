@@ -1,0 +1,3 @@
+# WORLD — Prix signé WTI : qualifier avant d’utiliser ratios ou logarithmes
+
+Audit du 20 avril 2020 à partir des sources contemporaines EIA. Distinguer contrat WTI rapproché de mai, Brent et autres échéances ; ne pas recoller les marchés. Fixture indépendante des prix de marché : six couples incluent traversée de zéro, deux valeurs négatives et prix initial nul. Comparer signe du changement réel, rendement relatif ordinaire, log du rapport quand les deux niveaux sont strictement positifs, et différence d’asinh à échelle positive commune (10 unités synthétiques) sur les deux extrémités. Contrôle : prix inchangé et échelle changée aux deux extrémités de façon incohérente. Aucune valeur synthétique n’est un prix de marché ; pas de réserve, score BTC ou achat.
