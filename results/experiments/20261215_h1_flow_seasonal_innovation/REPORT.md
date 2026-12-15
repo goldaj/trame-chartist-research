@@ -1,0 +1,3 @@
+# BTC H+1 — Le flux hebdomadaire est presque à égalité avec CUT
+
+Sur 8 760 puis 8 759 origines en 2020/21, l'écart de flux au même créneau UTC donne **56,84 % / 53,84 %**, contre **56,82 % / 53,81 % CUT**, et **56,79 % / 53,82 %** pour les flux bruts. Les IC mensuels vs CUT couvrent zéro ; les écarts sont trop faibles pour attribuer un gain au calendrier. Le témoin à trois jours récents fait également 56,84 % en 2020. Fenêtres qualifiées 8 259/8 207, repli identique pour les archives incomplètes ; 7 648 cas TRAIN. Donnée : volume acheteur agressif en devise de cotation dans les bougies Binance, pas le nombre de personnes. Rejeu `python check.py CHECK_H1_FLOW CHECK_TRADE_SIZE BTC_ZIPS CUT_NPZ`. Réserve fermée.
