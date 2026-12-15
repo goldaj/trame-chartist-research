@@ -1,0 +1,7 @@
+# GRAM · Reporter l’excédent conserve le volume, pas le découpage temporel
+
+Sur 65 536 mots synthétiques, jeter l’excédent perd des unités dans 63 244 cas (96,50 %). Le report exact change les dates dans 43 601 cas (66,53 %) et peut produire plusieurs budgets à la même date (50 253 cas) : les représenter par une multiplicité d'une **seule** émission, pas par des bougies fictives. Chaque unité est soit consommée par un budget, soit encore en mémoire.
+
+Les **1 048 576** fragmentations à date égale donnent les mêmes tokens après regroupement par date, dans les deux bras. Sur deux dates, le cumul conserve la masse mais pas la date; pour le bras remise à zéro, la scission médiane du premier lot n'a changé aucune masse dans les 32 768 cas vérifiés, mais la fixture interne [3,7,2] → [3,3,4,2] change une émission en deux. À nombre de dates identique, la permutation circulaire déplace des frontières sur 33 024/33 802 scénarios (97,70 %). Un futur témoin de contenu devra donc déplacer la lecture **après** découpe pour apparier les dates, et non permuter le volume qui définit les frontières.
+
+[Protocole](PROTOCOL.md) fixé à `76ea3c9dad5d2ba7ed901312e360ecd304cf5b4d`, [mesures](metrics.json), [code](check.py), rejeu `python check.py`. Pas d'évaluation de marché ni de réserve ouverte.
