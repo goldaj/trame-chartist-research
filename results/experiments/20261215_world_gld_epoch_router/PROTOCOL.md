@@ -1,0 +1,3 @@
+# GLD quotidien : choisir entre deux époques d’entraînement
+
+Former deux experts rendement à durée égale (2005–08 et 2010–13, 1 005 séances), fichiers et moteur officiels du pilote. Pendant leurs désaccords 2014–18 seulement, calibrer un sélecteur de marge et signe, avec et sans la volatilité glissante (observée avant la décision). Logistique à normalisation TRAIN, C=0,1. Appliquer sans réajuster sur les 756 séances 2019–21. Témoins toujours l’expert ancien, toujours l’expert récent, marge plus forte, oracle à réponses connues séparé. Quantifier couverture des désaccords, BA, repairs/harms, Brier et IC mensuels. Validation du mécanisme sur le même lot historique d’étude, pas un test de réserve ni une promotion.
