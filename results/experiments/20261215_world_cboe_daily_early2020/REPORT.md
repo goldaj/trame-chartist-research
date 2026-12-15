@@ -1,0 +1,5 @@
+# WORLD · Février 2020 complet sur le calendrier candidat ; janvier a quatre trous
+
+**36 fichiers distincts sur 40 dates candidates** : **17/21** en janvier, **19/19** en février 2020. Les quatre échecs de connexion de janvier restent manquants et n’établissent pas que le marché était fermé. Sur tous les jours récupérés, volume et intérêt ouvert recomposent leurs totaux pour les quatre catégories ; ratios affichés cohérents après arrondi, aucune première heure de publication dans les fichiers. En ajoutant [mars 2020](../20261215_world_cboe_daily_two_months/REPORT.md), la couverture de ce trimestre est **57/62** dates candidates, sans imputation.
+
+[Statistiques quotidiennes Cboe](https://www.cboe.com/markets/us/options/market-statistics/daily). Le volume concerne le jour rapporté ; l’OI désigne la clôture du précédent jour de cotation dans cette archive. Ne pas recoller une série à travers une lacune ni présumer la couverture de l’ensemble des échanges. `python fetch.py <sortie> <panel GLD privé> <cache>` puis `python check.py <sortie>`. Manifestes locaux et séries brutes non republiés ; aucune réserve ni score.
