@@ -1,0 +1,7 @@
+# VALID · Le prix du Brent n’ajoute aucune réparation que son horloge n’apportait déjà
+
+Sur 1 826 jours BTC J+1, TWIN **54,521 %**. L’oracle rétrospectif du menu à six experts atteint **61,648 %**. Ajouter l’expert âge du Brent ou âge + variation donne le **même plafond 62,123 %**, neuf corrections supplémentaires dans les deux cas (dont deux en 2019, sept en 2020 et aucune en 2021). Les deux bras ne divergent que sur deux décisions, toutes déjà couvertes par le menu ou sans correction à apporter. **Aucune correction additionnelle du prix par rapport à l’âge** à ce budget et avec ce modèle.
+
+L’apport commun de +0,475 point est inférieur ou égal aux **512 témoins sur 512** qui déplacent conjointement les deux drapeaux dans les mêmes strates mois × côté TWIN ; médiane de l’apport aléatoire **+1,297 point**, intervalle descriptif central [ +0,932 ; +1,687 ]. Au niveau du menu, la seule information d’âge n’est donc pas particulièrement bien placée non plus. Les oracles voient toutes les réponses ; on ne les confond pas avec le routeur causal, et ces nombres ne confirment pas 60 % en prévision.
+
+Rejouer depuis le corpus : `PYTHONPATH=. python check.py chemin/d1_brent_initial_clock_replay/check.py chemin/d1_budget_diversity/check.py DCOILBRENTEU_4.zip chemin/menu_familles/check.py chemin/d1_rearmed_return_counts/check.py chemin/d1_signed_run_normal_form/check.py chemin/d1_extrema_timestamps/check.py` en environnement CPU mono-thread. Pas de nouveau fit hors reproduction, aucun prix ou résultat individuel diffusé, réserve fermée.
