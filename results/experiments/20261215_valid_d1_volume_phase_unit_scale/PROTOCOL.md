@@ -1,0 +1,5 @@
+# VALID · Échelle des quatre valeurs de la coupe au seuil de volume
+
+Le [test J+1](../20261215_d1_volume_price_phase_cut/REPORT.md) a produit des frontières distinctes mais des décisions binaires identiques pour quatre variantes. Question : l’identité provient-elle principalement d’une pénalisation des petites variations numériques ? Reprendre exactement les cohortes/cache, origines, variables et protocole, sans agrandir le modèle ni changer le seuil de décision. Code parent gelé lu et empreinte publiée dans le vérificateur.
+
+Pour chaque année, estimer moyenne/écart-type sur TRAIN uniquement et standardiser avant le FIT (plancher d'écart-type 10⁻⁹ ; constantes à zéro). Comparer sur les mêmes jours à TWIN, aux quatre variantes originales et aux témoins midi/décalage standardisés à l’identique. Mesurer précision équilibrée, Brier, corrections et dégradations, décisions qui diffèrent de la variante originale et du résumé commun, IC95 apparié par mois ; ne rien réoptimiser si un essai se dégrade. TEST ne fournit aucun paramètre aux transformations. Ne jamais confondre une décision qui change avec une correction utile. Aucune réserve ni fichier individuel publié.
