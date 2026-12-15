@@ -1,0 +1,3 @@
+# D1 — Décliner l'horloge de volume sur la journée BTC
+
+Même quatre découpages que H1 (horloge UTC, nombre de transactions, notionnel USDT, notionnel tourné), sur les 24 bougies Binance spot s'arrêtant à l'origine quotidienne UTC. Refaire le contrôle minuit et préserver le total signé et absolu des rendements ; fraction proportionnelle dans l'heure en cas de frontière, aucune minute reconstruite. Ne pas modifier le seuil TWIN, cible journalière Bitstamp, support commun et repli pour donnée manquante. TRAIN 2019 avec t cible avant 2020, monitor 2020/21, logistique C=.1, mélange logit x.25, fixture poids modifié à prix identique et perturbation future, BA/Brier et IC mensuel 2000 graine 20261215. Aucune réserve ni recherche de quartile après score.
