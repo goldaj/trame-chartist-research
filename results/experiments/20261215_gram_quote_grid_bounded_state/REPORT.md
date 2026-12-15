@@ -1,0 +1,7 @@
+# GRAM · Trois états d’origine suffisent, à condition de suivre leur survie
+
+Pour chaque valeur possible du **premier** niveau, l'état garde seulement si un chemin n'a pas encore franchi. Ensuite il émet les premières excursions possibles et ne poursuit que les chemins encore ouverts. Garder les valeurs d'origine séparées évite de réutiliser artificiellement une origine dont tous les chemins ont déjà franchi. Cette fusion naïve crée des dates impossibles dans 348 des 729 mots au seuil 2/3 (324 si un pas est manquant et borné).
+
+Les ensembles de dates et côtés sont exacts sur **17 496 préfixes interrogés** (4 374 pour chacun des deux seuils et des deux traitements, avec et sans trou), y compris le cas où aucun franchissement n'est encore forcé. Seuil 2/3 sans trou : 53 163 transitions courtes au lieu de 796 068 chemins énumérés. Ces nombres ne sont pas un benchmark CPU : une transition vérifie un niveau, un chemin peut contenir plusieurs pas. Le mécanisme ne reconstruit pas un niveau latent et ne donne aucun score de prévision.
+
+[Protocole](PROTOCOL.md) fixé à `5c4be137284a5567352fcaf2b3f1e2dc554ac7bd`, [mesures](metrics.json), [code et exemples](check.py), rejeu `python check.py`. Aucun prix, fit ni réserve ouverte.
