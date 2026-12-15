@@ -1,0 +1,3 @@
+# S&P 500 — Prédire la prochaine séance avec le Brent
+
+Le mot d'accord Brent/actions donne **49,42 % / 46,25 %** sur **253/251** séances en 2020/21, contre **52,26 % / 47,37 %** pour les seules valeurs S&P avec même retard. Le S&P seul plus récent donne 48,17 % puis 52,35 % ; le meilleur bras varie avec l'année. Tous les écarts du mot par rapport au témoin à horloge appariée ont des IC95 mensuels qui comprennent zéro. Le Brent ne valide donc pas un gain exploitable pour le S&P, ni pour le BTC par extension. 740 séances TRAIN. La cible est la prochaine observation du S&P, pas le prochain jour UTC ; garde sept jours pour le mot, sans imputation. Rejeu `python check.py CHECK_H1_BRENT SP500_CSV BRENT_CSV` à un fil. Réserve fermée.
