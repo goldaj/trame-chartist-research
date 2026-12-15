@@ -1,0 +1,3 @@
+# Protocole
+
+Sur les mêmes quatre mois GLD/XAU synchronisés, garder les triples de séances consécutives du même mois, ancres actives, et prendre comme cible la direction GLD de la deuxième à la troisième séance. Comparer un prédicteur XAU observable (signe du mouvement entre les deux premières séances, aux ancres 19/20/21 UTC ; signal 21 UTC non disponible à 20, classé retardé), et persistance GLD. Deux témoins explicitement rétrospectifs : XAU de la deuxième à la troisième séance à 20 UTC, et retour XAU origine 20 UTC → troisième séance 19 UTC. Ceux-ci recouvrent la cible après l'origine et ne sont jamais présentés comme une prévision. Cohorte identique, taux de concordance & BA, pas de fit et pas de réserve.
