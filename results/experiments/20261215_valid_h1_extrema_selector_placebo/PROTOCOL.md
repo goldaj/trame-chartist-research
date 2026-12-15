@@ -1,0 +1,3 @@
+# Protocole
+
+Rejouer les décisions 2021 du sélecteur H+1 dates d'extrême à deux horloges, gelé après fit 2020. Construire 128 rotations indépendantes de son masque de bascule dans les cellules mois de prévision × signe de la décision retardée × tiers de la marge absolue retardée. Les tiers sont ajustés sur les désaccords 2020 ; toutes les rotations restent dans les désaccords 2021. Comparer BA, réparations, dégâts et rang du vrai placement face aux rotations en conservant exactement le nombre de bascules par strate. Le témoin est rétrospectif, pas un routeur. Aucune réserve ni réentraînement.
