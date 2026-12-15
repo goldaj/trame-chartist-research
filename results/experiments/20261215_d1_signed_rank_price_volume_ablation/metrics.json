@@ -1,0 +1,885 @@
+{
+  "source_pin": "bb273834004f506bf31118474e2c64ed73900c22b7b6d1f8ac4737fecd27d1f3",
+  "baseline_pin": "2d4af7ac7a48a61535d20cfbdf9a91afc4b4d0ead9b939890443b84b005db383",
+  "results": {
+    "2019": {
+      "n": 365,
+      "train": 710,
+      "active": 365,
+      "both_segmented": 249,
+      "different_clock": 197,
+      "freeze": {
+        "coefficients_sha256": "2f89b3ce9d9873188987ba9df6f8dd35e88e4626bcbecb5da44196f8418f9b9d",
+        "cohort_sha256": "67bfe00334604bba5a209d3e20b6d9b18128fa74cb0b38676ccc1635b7555ec1",
+        "encoding_sha256": "84d3b22bc7ac3ec6e12c48be82c15fe82e1f1b5560d8b368335e768f8c81e8a6"
+      },
+      "interactions": {
+        "five": 0.5649717514124297,
+        "nine": -0.26595744680851796
+      },
+      "scales": {
+        "normalized": {
+          "fields": 5,
+          "active": 5
+        },
+        "five": {
+          "fields": 5,
+          "active": 5
+        },
+        "five_signed": {
+          "fields": 5,
+          "active": 5
+        },
+        "five_px": {
+          "fields": 5,
+          "active": 5
+        },
+        "five_vol": {
+          "fields": 5,
+          "active": 5
+        },
+        "nine": {
+          "fields": 5,
+          "active": 5
+        },
+        "nine_signed": {
+          "fields": 5,
+          "active": 5
+        },
+        "nine_px": {
+          "fields": 5,
+          "active": 5
+        },
+        "nine_vol": {
+          "fields": 5,
+          "active": 5
+        }
+      },
+      "merged_sign_origins_by_column": {
+        "five": [
+          99,
+          77
+        ],
+        "nine": [
+          51,
+          43
+        ]
+      },
+      "scores": {
+        "TWIN": {
+          "ba": 0.5250030051688905,
+          "brier": 0.24931668919350014,
+          "repaired": 0,
+          "harmed": 0,
+          "lower_onesided_95": 0.4878479461140596,
+          "oracle_two": 0.5250030051688905,
+          "different_direction_vs_normalized": 34,
+          "ci_twin": [
+            0.0,
+            0.0
+          ],
+          "ci_normalized": [
+            -1.796338588403745,
+            3.9258092204429262
+          ],
+          "vs_global_flips": null,
+          "ci_global": null
+        },
+        "common": {
+          "ba": 0.5166937131866811,
+          "brier": 0.24945120172082372,
+          "repaired": 5,
+          "harmed": 8,
+          "lower_onesided_95": 0.4784141282027877,
+          "oracle_two": 0.5386314460872701,
+          "different_direction_vs_normalized": 25,
+          "ci_twin": [
+            -2.4692336833885875,
+            0.7853403141361256
+          ],
+          "ci_normalized": [
+            -2.0951412618014165,
+            3.0310760667903485
+          ],
+          "vs_global_flips": null,
+          "ci_global": null
+        },
+        "normalized": {
+          "ba": 0.5128771486957567,
+          "brier": 0.24938758384772047,
+          "repaired": 15,
+          "harmed": 19,
+          "lower_onesided_95": 0.4669397256394341,
+          "oracle_two": 0.5657230436350523,
+          "different_direction_vs_normalized": 0,
+          "ci_twin": [
+            -3.9258092204429365,
+            1.7963385884037442
+          ],
+          "ci_normalized": [
+            0.0,
+            0.0
+          ],
+          "vs_global_flips": null,
+          "ci_global": null
+        },
+        "five": {
+          "ba": 0.503245582401731,
+          "brier": 0.25022318554087347,
+          "repaired": 26,
+          "harmed": 33,
+          "lower_onesided_95": 0.4661781756588243,
+          "oracle_two": 0.5946477942060344,
+          "different_direction_vs_normalized": 39,
+          "ci_twin": [
+            -5.9010918644947905,
+            1.7121338524286174
+          ],
+          "ci_normalized": [
+            -4.237363821867186,
+            2.3286386569405395
+          ],
+          "vs_global_flips": null,
+          "ci_global": null
+        },
+        "five_signed": {
+          "ba": 0.5193683134992186,
+          "brier": 0.25038309232130074,
+          "repaired": 32,
+          "harmed": 33,
+          "lower_onesided_95": 0.4839308201122562,
+          "oracle_two": 0.610770525303522,
+          "different_direction_vs_normalized": 43,
+          "ci_twin": [
+            -3.732364046017787,
+            2.771898746980816
+          ],
+          "ci_normalized": [
+            -2.3735850314300126,
+            3.7266380158630406
+          ],
+          "vs_global_flips": 18,
+          "ci_global": [
+            -0.6383543685262536,
+            3.8288558434000293
+          ]
+        },
+        "five_px": {
+          "ba": 0.4977611491765837,
+          "brier": 0.2501971174583436,
+          "repaired": 25,
+          "harmed": 34,
+          "lower_onesided_95": 0.46255130888808527,
+          "oracle_two": 0.5919882197379494,
+          "different_direction_vs_normalized": 37,
+          "ci_twin": [
+            -6.146774389431703,
+            1.159082111081686
+          ],
+          "ci_normalized": [
+            -4.339884028506923,
+            1.4647803699474358
+          ],
+          "vs_global_flips": 8,
+          "ci_global": [
+            -1.7182313311519808,
+            0.814824879227053
+          ]
+        },
+        "five_vol": {
+          "ba": 0.5192030292102416,
+          "brier": 0.25040524987340435,
+          "repaired": 30,
+          "harmed": 31,
+          "lower_onesided_95": 0.4820369716114763,
+          "oracle_two": 0.6052860920783748,
+          "different_direction_vs_normalized": 41,
+          "ci_twin": [
+            -4.032046374016939,
+            2.9056825601501224
+          ],
+          "ci_normalized": [
+            -2.330432496133585,
+            3.5182038393151362
+          ],
+          "vs_global_flips": 16,
+          "ci_global": [
+            -0.737885089282505,
+            3.567065338840622
+          ]
+        },
+        "nine": {
+          "ba": 0.5228543094121889,
+          "brier": 0.24991716321682694,
+          "repaired": 24,
+          "harmed": 24,
+          "lower_onesided_95": 0.48833941960817767,
+          "oracle_two": 0.5894939295588413,
+          "different_direction_vs_normalized": 30,
+          "ci_twin": [
+            -3.203048743570866,
+            2.9068509193563123
+          ],
+          "ci_normalized": [
+            -2.4808145717899746,
+            4.720028605451374
+          ],
+          "vs_global_flips": null,
+          "ci_global": null
+        },
+        "nine_signed": {
+          "ba": 0.5172045918980647,
+          "brier": 0.24988036745113648,
+          "repaired": 27,
+          "harmed": 29,
+          "lower_onesided_95": 0.4852605852646765,
+          "oracle_two": 0.5976379372520736,
+          "different_direction_vs_normalized": 36,
+          "ci_twin": [
+            -4.050074889722825,
+            2.042370208321715
+          ],
+          "ci_normalized": [
+            -3.348409930703709,
+            4.081637140194344
+          ],
+          "vs_global_flips": 8,
+          "ci_global": [
+            -1.8740757956191552,
+            0.7058504875406196
+          ]
+        },
+        "nine_px": {
+          "ba": 0.5256791681692512,
+          "brier": 0.24991239803171622,
+          "repaired": 24,
+          "harmed": 23,
+          "lower_onesided_95": 0.490449463822851,
+          "oracle_two": 0.5894939295588413,
+          "different_direction_vs_normalized": 29,
+          "ci_twin": [
+            -2.7273344268825293,
+            2.9634901470903428
+          ],
+          "ci_normalized": [
+            -1.8518559773460859,
+            4.813406739678303
+          ],
+          "vs_global_flips": 1,
+          "ci_global": [
+            0.0,
+            0.949367088607595
+          ]
+        },
+        "nine_vol": {
+          "ba": 0.5170393076090876,
+          "brier": 0.24988507825072567,
+          "repaired": 27,
+          "harmed": 29,
+          "lower_onesided_95": 0.4881029464790712,
+          "oracle_two": 0.5976379372520736,
+          "different_direction_vs_normalized": 36,
+          "ci_twin": [
+            -4.008096962494029,
+            2.0176616549252535
+          ],
+          "ci_normalized": [
+            -3.181035163837943,
+            4.145365825617615
+          ],
+          "vs_global_flips": 8,
+          "ci_global": [
+            -1.7776922013684806,
+            0.721240942028985
+          ]
+        }
+      }
+    },
+    "2020": {
+      "n": 366,
+      "train": 1075,
+      "active": 366,
+      "both_segmented": 237,
+      "different_clock": 182,
+      "freeze": {
+        "coefficients_sha256": "56eb2603351d399813fbe7ccae3855f84e14740aac8a3261fd50c158042781f4",
+        "cohort_sha256": "3384043ef5222a7d2d878a0f749c44c1f81ed0cfd0868d09ebc005ed541086cc",
+        "encoding_sha256": "9eac7e9fa57cee239997012aab528c5ac4e1a9533c042f084f7b23aef5badf8a"
+      },
+      "interactions": {
+        "five": 0.23696682464455776,
+        "nine": -0.5595474698058323
+      },
+      "scales": {
+        "normalized": {
+          "fields": 5,
+          "active": 5
+        },
+        "five": {
+          "fields": 5,
+          "active": 5
+        },
+        "five_signed": {
+          "fields": 5,
+          "active": 5
+        },
+        "five_px": {
+          "fields": 5,
+          "active": 5
+        },
+        "five_vol": {
+          "fields": 5,
+          "active": 5
+        },
+        "nine": {
+          "fields": 5,
+          "active": 5
+        },
+        "nine_signed": {
+          "fields": 5,
+          "active": 5
+        },
+        "nine_px": {
+          "fields": 5,
+          "active": 5
+        },
+        "nine_vol": {
+          "fields": 5,
+          "active": 5
+        }
+      },
+      "merged_sign_origins_by_column": {
+        "five": [
+          72,
+          56
+        ],
+        "nine": [
+          49,
+          33
+        ]
+      },
+      "scores": {
+        "TWIN": {
+          "ba": 0.5665188809050603,
+          "brier": 0.24325712780322326,
+          "repaired": 0,
+          "harmed": 0,
+          "lower_onesided_95": 0.5344527456956158,
+          "oracle_two": 0.5665188809050603,
+          "different_direction_vs_normalized": 36,
+          "ci_twin": [
+            0.0,
+            0.0
+          ],
+          "ci_normalized": [
+            -6.685715350566392,
+            0.4344940974158726
+          ],
+          "vs_global_flips": null,
+          "ci_global": null
+        },
+        "common": {
+          "ba": 0.5678336645772818,
+          "brier": 0.2429939441767678,
+          "repaired": 11,
+          "harmed": 9,
+          "lower_onesided_95": 0.5404289342732739,
+          "oracle_two": 0.5934413698211283,
+          "different_direction_vs_normalized": 22,
+          "ci_twin": [
+            -2.8865533415443854,
+            3.4893992655597716
+          ],
+          "ci_normalized": [
+            -5.1012192708930195,
+            -0.8774820722217886
+          ],
+          "vs_global_flips": null,
+          "ci_global": null
+        },
+        "normalized": {
+          "ba": 0.5975233144779086,
+          "brier": 0.24173824586122222,
+          "repaired": 24,
+          "harmed": 12,
+          "lower_onesided_95": 0.5678547618733664,
+          "oracle_two": 0.6319523008714264,
+          "different_direction_vs_normalized": 0,
+          "ci_twin": [
+            -0.4344940974158764,
+            6.685715350566389
+          ],
+          "ci_normalized": [
+            0.0,
+            0.0
+          ],
+          "vs_global_flips": null,
+          "ci_global": null
+        },
+        "five": {
+          "ba": 0.5734291392753401,
+          "brier": 0.24257339386685886,
+          "repaired": 15,
+          "harmed": 11,
+          "lower_onesided_95": 0.5448956261976342,
+          "oracle_two": 0.6063445956275799,
+          "different_direction_vs_normalized": 14,
+          "ci_twin": [
+            -2.7306315913076205,
+            4.509833890570625
+          ],
+          "ci_normalized": [
+            -3.485690163622527,
+            -1.3294809652690929
+          ],
+          "vs_global_flips": null,
+          "ci_global": null
+        },
+        "five_signed": {
+          "ba": 0.5998929827243541,
+          "brier": 0.24219224078852364,
+          "repaired": 26,
+          "harmed": 13,
+          "lower_onesided_95": 0.5703251990716401,
+          "oracle_two": 0.6366916373643174,
+          "different_direction_vs_normalized": 15,
+          "ci_twin": [
+            0.3538407864196571,
+            6.534778979366478
+          ],
+          "ci_normalized": [
+            -1.9204254926670998,
+            3.3007320932104185
+          ],
+          "vs_global_flips": 23,
+          "ci_global": [
+            0.6169259566111265,
+            5.2735937281120915
+          ]
+        },
+        "five_px": {
+          "ba": 0.5910717015746827,
+          "brier": 0.24225887637629662,
+          "repaired": 23,
+          "harmed": 13,
+          "lower_onesided_95": 0.5648988468977434,
+          "oracle_two": 0.6287264944198134,
+          "different_direction_vs_normalized": 18,
+          "ci_twin": [
+            -1.03575036952495,
+            6.326376984290539
+          ],
+          "ci_normalized": [
+            -3.480640527845675,
+            2.228065516492987
+          ],
+          "vs_global_flips": 18,
+          "ci_global": [
+            -0.604427119452874,
+            4.280367054824709
+          ]
+        },
+        "five_vol": {
+          "ba": 0.5798807521785659,
+          "brier": 0.24250827900286664,
+          "repaired": 19,
+          "harmed": 13,
+          "lower_onesided_95": 0.5528164666708387,
+          "oracle_two": 0.6183916832288641,
+          "different_direction_vs_normalized": 14,
+          "ci_twin": [
+            -1.9318276720701748,
+            4.886372095118818
+          ],
+          "ci_normalized": [
+            -2.780122135021817,
+            -0.803157999519148
+          ],
+          "vs_global_flips": 6,
+          "ci_global": [
+            -0.39445727920012114,
+            1.7967575445726611
+          ]
+        },
+        "nine": {
+          "ba": 0.5902155633695154,
+          "brier": 0.24231320504406975,
+          "repaired": 20,
+          "harmed": 10,
+          "lower_onesided_95": 0.560241085696211,
+          "oracle_two": 0.6199052132701421,
+          "different_direction_vs_normalized": 14,
+          "ci_twin": [
+            -0.5878420302689693,
+            5.914367252253543
+          ],
+          "ci_normalized": [
+            -2.9333261081318303,
+            0.994678989411139
+          ],
+          "vs_global_flips": null,
+          "ci_global": null
+        },
+        "nine_signed": {
+          "ba": 0.5973245681088518,
+          "brier": 0.24219148975443355,
+          "repaired": 24,
+          "harmed": 11,
+          "lower_onesided_95": 0.56774149187496,
+          "oracle_two": 0.6302400244610915,
+          "different_direction_vs_normalized": 19,
+          "ci_twin": [
+            0.442487804586906,
+            6.303194446742075
+          ],
+          "ci_normalized": [
+            -1.9580851721072887,
+            1.8838382127044337
+          ],
+          "vs_global_flips": 7,
+          "ci_global": [
+            0.0,
+            1.5994685485912334
+          ]
+        },
+        "nine_px": {
+          "ba": 0.5925852316159608,
+          "brier": 0.24223038503489597,
+          "repaired": 21,
+          "harmed": 10,
+          "lower_onesided_95": 0.562178343495642,
+          "oracle_two": 0.623131019721755,
+          "different_direction_vs_normalized": 17,
+          "ci_twin": [
+            -0.13075641238338154,
+            6.0035350391589795
+          ],
+          "ci_normalized": [
+            -2.8539639301827164,
+            1.6388744712907979
+          ],
+          "vs_global_flips": 3,
+          "ci_global": [
+            -0.7260015927468758,
+            1.2198666049591087
+          ]
+        },
+        "nine_vol": {
+          "ba": 0.6005503745604648,
+          "brier": 0.24227519487656918,
+          "repaired": 24,
+          "harmed": 10,
+          "lower_onesided_95": 0.5708884456234202,
+          "oracle_two": 0.6302400244610915,
+          "different_direction_vs_normalized": 20,
+          "ci_twin": [
+            0.8037236002471806,
+            6.552375849205125
+          ],
+          "ci_normalized": [
+            -1.9356127559287082,
+            2.807815952085059
+          ],
+          "vs_global_flips": 8,
+          "ci_global": [
+            0.0014856916466034838,
+            2.599197938718063
+          ]
+        }
+      }
+    },
+    "2021": {
+      "n": 365,
+      "train": 1441,
+      "active": 365,
+      "both_segmented": 251,
+      "different_clock": 208,
+      "freeze": {
+        "coefficients_sha256": "3eb7fceab0f868f47d02634d459f90956c85b08676408ccd8b239ba89147e694",
+        "cohort_sha256": "485b02b6f21042e2b7ea3b6b3fae78041c093a55ddb69b78c4a99a9b66e47652",
+        "encoding_sha256": "0fce0bea69a6836a6a12129f5bdc0c18c81dbceba3e1bc3f3d14483d503292b1"
+      },
+      "interactions": {
+        "five": -0.2808988764044895,
+        "nine": 0.013519197260103422
+      },
+      "scales": {
+        "normalized": {
+          "fields": 5,
+          "active": 5
+        },
+        "five": {
+          "fields": 5,
+          "active": 5
+        },
+        "five_signed": {
+          "fields": 5,
+          "active": 5
+        },
+        "five_px": {
+          "fields": 5,
+          "active": 5
+        },
+        "five_vol": {
+          "fields": 5,
+          "active": 5
+        },
+        "nine": {
+          "fields": 5,
+          "active": 5
+        },
+        "nine_signed": {
+          "fields": 5,
+          "active": 5
+        },
+        "nine_px": {
+          "fields": 5,
+          "active": 5
+        },
+        "nine_vol": {
+          "fields": 5,
+          "active": 5
+        }
+      },
+      "merged_sign_origins_by_column": {
+        "five": [
+          53,
+          81
+        ],
+        "nine": [
+          32,
+          51
+        ]
+      },
+      "scores": {
+        "TWIN": {
+          "ba": 0.5569759057862165,
+          "brier": 0.2499109546486081,
+          "repaired": 0,
+          "harmed": 0,
+          "lower_onesided_95": 0.5263378879821083,
+          "oracle_two": 0.5569759057862165,
+          "different_direction_vs_normalized": 37,
+          "ci_twin": [
+            0.0,
+            0.0
+          ],
+          "ci_normalized": [
+            -1.308593546518025,
+            4.11214226881853
+          ],
+          "vs_global_flips": null,
+          "ci_global": null
+        },
+        "common": {
+          "ba": 0.5379889443009073,
+          "brier": 0.24988894938420592,
+          "repaired": 8,
+          "harmed": 15,
+          "lower_onesided_95": 0.49954230630019175,
+          "oracle_two": 0.5791774319533738,
+          "different_direction_vs_normalized": 32,
+          "ci_twin": [
+            -4.170736326073149,
+            0.29894568690791307
+          ],
+          "ci_normalized": [
+            -3.3508491065019457,
+            2.1695764851502544
+          ],
+          "vs_global_flips": null,
+          "ci_global": null
+        },
+        "normalized": {
+          "ba": 0.543201345911194,
+          "brier": 0.24952094494224084,
+          "repaired": 16,
+          "harmed": 21,
+          "lower_onesided_95": 0.5171191010301247,
+          "oracle_two": 0.6007029982575256,
+          "different_direction_vs_normalized": 0,
+          "ci_twin": [
+            -4.11214226881853,
+            1.3085935465180216
+          ],
+          "ci_normalized": [
+            0.0,
+            0.0
+          ],
+          "vs_global_flips": null,
+          "ci_global": null
+        },
+        "five": {
+          "ba": 0.5568407138136153,
+          "brier": 0.24957663454280798,
+          "repaired": 19,
+          "harmed": 19,
+          "lower_onesided_95": 0.5334516107963014,
+          "oracle_two": 0.6088595806044583,
+          "different_direction_vs_normalized": 19,
+          "ci_twin": [
+            -2.5783316241161547,
+            2.2229514016679732
+          ],
+          "ci_normalized": [
+            0.2501565574207231,
+            2.4452738602735753
+          ],
+          "vs_global_flips": null,
+          "ci_global": null
+        },
+        "five_signed": {
+          "ba": 0.5649972961605481,
+          "brier": 0.24919812214175235,
+          "repaired": 25,
+          "harmed": 22,
+          "lower_onesided_95": 0.5354487538753488,
+          "oracle_two": 0.6253079372709247,
+          "different_direction_vs_normalized": 30,
+          "ci_twin": [
+            -1.3568211348970511,
+            2.84385028369056
+          ],
+          "ci_normalized": [
+            0.28405078325629174,
+            4.171652656142539
+          ],
+          "vs_global_flips": 19,
+          "ci_global": [
+            -1.017345820686338,
+            2.772158222723953
+          ]
+        },
+        "five_px": {
+          "ba": 0.5571110977588175,
+          "brier": 0.2493418309573715,
+          "repaired": 22,
+          "harmed": 22,
+          "lower_onesided_95": 0.5303256782728765,
+          "oracle_two": 0.6172865468965931,
+          "different_direction_vs_normalized": 23,
+          "ci_twin": [
+            -2.5124838891538794,
+            2.180127434225794
+          ],
+          "ci_normalized": [
+            -0.7050541945265553,
+            3.3035986876278693
+          ],
+          "vs_global_flips": 10,
+          "ci_global": [
+            -1.3677548698125475,
+            1.5067108628217434
+          ]
+        },
+        "five_vol": {
+          "ba": 0.5675359009793908,
+          "brier": 0.24943821556796908,
+          "repaired": 22,
+          "harmed": 18,
+          "lower_onesided_95": 0.5365155921380574,
+          "oracle_two": 0.6170161629513911,
+          "different_direction_vs_normalized": 23,
+          "ci_twin": [
+            -2.16014715232294,
+            3.965498339354187
+          ],
+          "ci_normalized": [
+            0.5206570357833655,
+            4.323169912918537
+          ],
+          "vs_global_flips": 12,
+          "ci_global": [
+            -0.5494505494505495,
+            2.7787832603035443
+          ]
+        },
+        "nine": {
+          "ba": 0.5568407138136153,
+          "brier": 0.24940955951115548,
+          "repaired": 20,
+          "harmed": 20,
+          "lower_onesided_95": 0.5278682261406155,
+          "oracle_two": 0.6116685693685033,
+          "different_direction_vs_normalized": 21,
+          "ci_twin": [
+            -3.3006590937112086,
+            2.9948790264628307
+          ],
+          "ci_normalized": [
+            -1.130266343825666,
+            3.634546511862961
+          ],
+          "vs_global_flips": null,
+          "ci_global": null
+        },
+        "nine_signed": {
+          "ba": 0.5651324881331491,
+          "brier": 0.24927687902436843,
+          "repaired": 23,
+          "harmed": 20,
+          "lower_onesided_95": 0.5421933164156495,
+          "oracle_two": 0.619825151715436,
+          "different_direction_vs_normalized": 22,
+          "ci_twin": [
+            -2.4330895246539876,
+            4.051174017219678
+          ],
+          "ci_normalized": [
+            0.5256751751261017,
+            3.929651411066952
+          ],
+          "vs_global_flips": 7,
+          "ci_global": [
+            -0.7287956774162072,
+            2.442410466810729
+          ]
+        },
+        "nine_px": {
+          "ba": 0.5649972961605481,
+          "brier": 0.24935008584632332,
+          "repaired": 23,
+          "harmed": 20,
+          "lower_onesided_95": 0.5415626538089718,
+          "oracle_two": 0.619825151715436,
+          "different_direction_vs_normalized": 22,
+          "ci_twin": [
+            -1.649220743852501,
+            3.2528927068723688
+          ],
+          "ci_normalized": [
+            0.31217137238462145,
+            4.078373577312457
+          ],
+          "vs_global_flips": 7,
+          "ci_global": [
+            -0.7959373782472986,
+            2.4576322421342023
+          ]
+        },
+        "nine_vol": {
+          "ba": 0.5568407138136153,
+          "brier": 0.24933829209013214,
+          "repaired": 21,
+          "harmed": 21,
+          "lower_onesided_95": 0.5315432668185532,
+          "oracle_two": 0.6143423661599472,
+          "different_direction_vs_normalized": 21,
+          "ci_twin": [
+            -3.5343632005838272,
+            3.493923044905065
+          ],
+          "ci_normalized": [
+            -1.0154273716821887,
+            3.6371872220260517
+          ],
+          "vs_global_flips": 4,
+          "ci_global": [
+            -1.084966119401902,
+            1.0929803095834278
+          ]
+        }
+      }
+    }
+  }
+}
