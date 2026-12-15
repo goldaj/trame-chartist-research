@@ -1,0 +1,61 @@
+{
+  "pin": "bd167f3e20d90152fa711956f2999de1a26e5a5026d981968959cbe64145bee9",
+  "test": 365,
+  "threshold": {
+    "short": 0.024897551621726688,
+    "long": 0.027961878790650374
+  },
+  "letter_change": 95,
+  "token_change": 16,
+  "short_nonzero": 47,
+  "long_nonzero": 53,
+  "flip_sign": 0,
+  "cells": {
+    "short": {
+      "base": 0.5060590414869708,
+      "cells": {
+        "short": {
+          "ba": 0.5202119905242057,
+          "brier": 0.25684696696353115,
+          "repair": 5,
+          "harm": 0,
+          "on_token_change": 1
+        },
+        "long": {
+          "ba": 0.49804106177488916,
+          "brier": 0.25827628056222596,
+          "repair": 1,
+          "harm": 4,
+          "on_token_change": 1
+        }
+      },
+      "ci_long_minus_short_token_pp": [
+        -3.6478341394623652,
+        -0.8590856240268366
+      ]
+    },
+    "long": {
+      "base": 0.49766142258397617,
+      "cells": {
+        "short": {
+          "ba": 0.48845896859624616,
+          "brier": 0.2541527432755436,
+          "repair": 4,
+          "harm": 7,
+          "on_token_change": 0
+        },
+        "long": {
+          "ba": 0.4835084735467412,
+          "brier": 0.2542707872916293,
+          "repair": 3,
+          "harm": 8,
+          "on_token_change": 1
+        }
+      },
+      "ci_long_minus_short_token_pp": [
+        -1.208024036762112,
+        0.0
+      ]
+    }
+  }
+}
