@@ -1,0 +1,7 @@
+# GRAM · La direction peut être certaine alors que la date ne l’est pas
+
+On observe six niveaux entiers q ; le chemin fin peut prendre 3q−1, 3q ou 3q+1, soit ±1/3 d'une unité publique. Dans **486 des 729** chemins observés, le signe entre les extrémités est certain. Pourtant pour un rebond de seuil 2/3 d’unité, **390 de ces 486** chemins n’ont pas de première date unique (80,25 %). Sur tous les chemins, seuls 144 certifient la date ou l'absence; dans 256 cas, la présence même du rebond est indéterminée. En augmentant le seuil à 4/3, ces valeurs deviennent 289 et 228; un seuil plus large réduit certaines ambiguïtés sans les supprimer.
+
+Exemple : [0,0,0,0,0,1] garantit un signe terminal positif, mais au seuil 2/3 le premier rebond peut se produire à n'importe quelle date entre les pas 2 à 6, ou ne pas se produire du tout. Lire 3q seul donne une des issues possibles, pas une date garantie. Les bornes des extrémités donnent le signe exact; elles ne certifient pas le chemin. Les niveaux latents ne sont pas un modèle de Binance et leur énumération ne reconstruit pas une cotation à granularité plus fine.
+
+[Protocole](PROTOCOL.md) fixé à `4239b75b7e0d3ea1a441710e644dbfbd921a6ed5`, [mesures](metrics.json), [code](check.py), rejeu `python check.py`. Précision de notation : un tiers d’unité publique plutôt qu'un demi-degré comme formulé au protocole. Aucun prix, fit ni réserve.
