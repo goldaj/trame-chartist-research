@@ -1,0 +1,3 @@
+# BTC H+1 — Le résidu prix/flux n’améliore pas la prédiction
+
+Le bras de réponse régularisée **56,71 % / 53,50 %** reste sous **56,82 % / 53,81 % CUT** et sous les sommes simples **56,90 % / 53,60 %** en 2020/21. Le témoin flux tourné est légèrement devant en 2021 (53,55 %). L'écart réel−CUT est [−0,52 ; −0,11] point à 95 % par mois en 2021 (exploratoire, avant correction de multiplicité). Ratio borné même quand le flux est nul. Le mot exprime des unités normalisées et ne mesure pas un impact causal. 8 399 heures TRAIN, mêmes seuils et dénominateurs. Rejeu `python check.py CHECK_H1_FLOW CHECK_TRADE_SIZE BTC_ZIPS CUT_NPZ` à un fil. Pas de réserve.
