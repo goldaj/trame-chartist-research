@@ -1,0 +1,5 @@
+# WORLD — argent XAG/USD : source proposée, archives pas encore récupérées
+
+[HistData](https://www.histdata.com/) liste XAG/USD dans son catalogue et documente les [bougies bid Generic ASCII en EST fixe](https://www.histdata.com/f-a-q/data-files-detailed-specification/). Les accès publics aux formulaires annuels 2020/21 ont expiré dans le cloud (12 s puis 8 s) ; le miroir 2021 a renvoyé 503, et le miroir 2020 a expiré. Aucun ZIP ni empreinte de série : **couverture non mesurée, aucun test de cible**. Ne pas interpréter le timeout comme absence d’historique.
+
+Code de collecte `python pull.py <dossier>`, qualification `python check.py <dossier>`, prête mais non exécutée sur les valeurs. [Protocole](PROTOCOL.md). Pour une reprise indépendante, [Dukascopy décrit son XAG/USD](https://www.dukascopy.com/swiss/deutsch/cfd/range-of-markets/silver/) comme un CFD de type rolling spot basé sur le spot interbancaire : série distincte à qualifier sur ses propres horodatages et horaires, pas un remplacement silencieux. Aucun achat ni nouvelle exigence pour Jason.
