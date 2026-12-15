@@ -1,0 +1,3 @@
+# Protocole J+1 : ordre sans datation exacte
+
+Répliquer le principe H+1 avec TWIN et le test des dates J+1 gelé : même 1 826 origines, même validation minuit, fit, seuil et bootstrap mensuel. Les 24 bougies H1 closes forment un mot OHLC accompagné de l'ordre haut/bas certifié et de la largeur des deux intervalles de dates possibles sous une perturbation hypothétique et indépendante de ±1 pb de l'ouverture du bloc ; rotation circulaire de huit pas à même arité. Garder mêmes bras OHLC et dates exactes. Publier couverture, BA, Brier et réparations/dégâts, sans lire 2022–2026 ni promouvoir.
