@@ -1,0 +1,3 @@
+# BTC H+1 — Une avance du flux ne sait pas quand choisir le mot
+
+Le contexte « le flux précède le prix dans le même sens » active **20/239** désaccords en 2020 (10 réparations, 10 dommages) et **21/236** en 2021 (10 réparations, 11 dommages). Face aux cumuls, variation BA d'environ zéro, intervalles mensuels couvrant zéro. Le contrôle « prix avant flux » change peu ; l'accord des signes sans ordre modifie davantage de positions, sans mieux prédire. Même un oracle choisissant a posteriori entre cumuls et mot joint est à **58,13 % / 54,87 %**, loin d’un modèle 60 %. CUT 56,82 / 53,81. Aucun impact causal affirmé ni reconfiguration des seuils. Rejeu `python check.py CHECK_H1_FLOW [ses arguments inchangés]` à un fil. Réserve fermée.
