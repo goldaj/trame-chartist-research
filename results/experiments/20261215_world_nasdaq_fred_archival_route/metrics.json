@@ -1,0 +1,26 @@
+{
+  "period": [
+    "2004-01-01",
+    "2021-12-31"
+  ],
+  "requested_vintage": "2021-12-31",
+  "attempts": [
+    {
+      "host": "fred.stlouisfed.org",
+      "route": "graph/fredgraph.csv",
+      "http_application_response": false,
+      "code": "curl 28",
+      "bytes": 0
+    },
+    {
+      "host": "alfred.stlouisfed.org",
+      "route": "graph/alfredgraph.csv",
+      "http_application_response": false,
+      "proxy_tunnel_status": 200,
+      "code": "curl 28",
+      "bytes": 0
+    }
+  ],
+  "nasdaq_export_recovered": false,
+  "backtest_run": false
+}
