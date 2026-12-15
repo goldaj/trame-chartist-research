@@ -1,0 +1,5 @@
+# Correctif : les intervalles sont désormais calculés par mois UTC
+
+Les rapports d'origine désignaient les intervalles comme mensuels, mais les scripts utilisaient des blocs de sept jours hérités du lecteur. **Les prévisions, décisions, scores, Brier, corrections et dénominateurs sont exactement identiques avant/après.** Seul le rééchantillonnage change, et c'est maintenant bien le calendrier mensuel UTC annoncé.
+
+Confirmation, IC95 de l'écart vs CUT : **[−0,329 ; +0,169]** en 2020 et **[−0,538 ; +0,091]** en 2021, points. Projection signe seul : **[−0,297 ; −0,001]** en 2020 et **[−0,300 ; +0,331]** en 2021 ; le premier n'inclut plus zéro avant correction de multiplicité. Projection date+signe : **[−0,466 ; −0,079]** et **[−0,465 ; +0,263]**. La conclusion ne change pas : aucun gain prédictif confirmé par la confirmation ni par les certificats. Les anciens fichiers restent les traces du calcul hebdomadaire ; utiliser les deux JSON mensuels de ce dossier pour le protocole annoncé. Rejouer `python check.py CHECK_ACCEPT_OU_BOUND CHECK_CANCEL M1_INPUT CUT_NPZ CHECK_TRADE_SIZE`.
