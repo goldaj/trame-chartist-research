@@ -1,0 +1,5 @@
+# D1 · Le rythme minute ancré ne se transfère pas à la prévision du lendemain
+
+**2020** (366 jours) : TWIN **56,652 %**, cycle sans phase **55,059 %**, cycle ancré **55,276 %**, ordre réel **52,393 %**, histogramme avec extrémités **56,092 %**. L’ancrage améliore Brier face à TWIN (0,242482 contre 0,243257) mais dégrade la précision équilibrée. **2021** (365 jours) : TWIN **55,698 %**, cycle sans phase **53,210 %**, cycle ancré **53,464 %**, ordre réel **53,772 %**, histogramme avec extrémités **54,026 %** ; Brier de l’ancrage est moins bon. Le cycle ancré bat le cycle seul aux deux périodes, mais jamais le témoin histogramme ou TWIN. Plusieurs façons de conserver la forme ne suffisent donc pas à mieux décider au seuil retenu.
+
+30 mutations du préfixe et retrait de dernière heure rejoués, plus le test du marqueur minuit UTC sur trois dates. [Rythme H+1](../20261215_h1_m1_rhythm_anchors/REPORT.md). Rejouer depuis le checkout TRAME avec PYTHONPATH=. : `python check.py <pilote-H1/check.py>`. Libellé `swapped` dans la sortie : témoin histogramme et extrémités. Ni réserve ni données individuelles.
