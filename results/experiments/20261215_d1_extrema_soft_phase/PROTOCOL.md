@@ -1,0 +1,3 @@
+# Protocole J+1 : phase douce des extrêmes
+
+Répliquer le principe du test H+1 avec TWIN, basé sur les mêmes 24 heures BTC closes et 1 826 origines que d1_extrema_timestamps. Même fit chronologique, même seuil natif et même bootstrap mensuel. Garder OHLC, dates exactes et ajouter deux bras de taille identique : dates moyennes des quasi-extrêmes à 5 points de base du maximum/minimum ; rotation circulaire de huit pas avant résumé. Vérifier la robustesse du mot sur une quasi-égalité artificielle et le marqueur minuit. Résultats contre TWIN, réparations/dégâts et Brier, aucun accès à la réserve ni promotion.
