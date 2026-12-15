@@ -1,0 +1,5 @@
+# VALID · Le petit gain Brier survient là où CUT ne change pas d’avis
+
+Sur 43 800 origines, l’ordre réel dégrade la précision équilibrée mais améliore légèrement le score de Brier (plus bas = meilleur). Différence exacte ordre moins CUT : **−27,16 millionièmes** de Brier, dont **−28,46** aux origines de direction inchangée et **+1,31** aux 589 changements de direction (284 réparations, 305 dégradations). Contributions rapportées au même total. L’IC95 apparié du delta global va de **−58,19 à +3,89 millionièmes** et le signe se renverse en 2021 (+44,39). Pas de gain robuste de calibration.
+
+Garder la probabilité CUT seulement aux dates traversant le seuil ne change aucune direction ; ce diagnostic reconstitue exactement le gain de −28,46 millionièmes, sans nouveau fit ni règle validée. Le tri canonique fait +5,43 millionièmes. Un arbitre informé ayant le droit de choisir indépendamment entre CUT et l’ordre réel plafonne à **56,363 %**, contre 55,714 % CUT. L’intérêt éventuel ici est une variation de confiance sans changement d’avis, pas un moyen démontré de choisir les corrections. Aucune sortie individuelle publiée, réserve fermée.
