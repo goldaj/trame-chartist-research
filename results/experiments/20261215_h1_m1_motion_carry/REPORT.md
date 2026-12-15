@@ -1,0 +1,7 @@
+# H1 · Reporter le dépassement ne bat pas le témoin régulier
+
+Deux lots de **8 759 heures**, même cible et même CUT. Sur **2020** : **56,852 %** avec report, **56,686 %** sans report, **56,825 %** CUT, **56,918 %** grille appariée du report. Sur **2021** : **53,686 %**, **53,628 %**, **53,813 %**, **53,674 %** respectivement. Report moins grille : **−0,066 point** en 2020 (IC95 [−0,245 ; +0,119]) et **+0,012** en 2021 [−0,130 ; +0,149]. Report moins CUT : IC95 [−0,155 ; +0,212] en 2020, [−0,336 ; +0,109] en 2021. Pas d’avantage robuste sur la grille ou CUT.
+
+Le report modifie les positions des coupes dans **8 716/8 756** heures admissibles en 2020 et **8 719/8 755** en 2021, mais change seulement **118** et **67** décisions face à la version sans report. On observe respectivement **251** et **222** heures avec un saut qui franchit plusieurs seuils pendant les huit premières lectures possibles ; aucune minute supplémentaire n’est inventée. Le seuil dépend de l’heure précédente. À la fin de l’heure les grilles ont le même nombre de lectures et la même dernière minute que leur variante.
+
+Rejouer au checkout TRAME avec `PYTHONPATH=. python check.py <check.py du pilote RESET épinglé>`. Les écarts ne sont pas un score global ni une preuve indépendante. Pas d’accès à la réserve ni de sorties par cas.
