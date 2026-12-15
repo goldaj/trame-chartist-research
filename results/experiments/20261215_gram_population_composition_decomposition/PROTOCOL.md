@@ -1,0 +1,3 @@
+# GRAM : séparer évolution interne et changement de composition
+
+Exhaustion de deux sous-groupes par période : taux dans {1/5,2/5,3/5,4/5}, poids du premier dans le même ensemble, complément au second. Deux périodes de 64 états, 4 096 couples. Comparer variation brute, variation des taux à poids antérieurs fixes, et contribution du changement de poids évaluée aux taux nouveaux ; tester identité exacte en numérateurs sur 25. Compter inversions de signe et cas où les deux taux montent malgré baisse de l’agrégat. Les poids anciens sont un témoin historique et non une prédiction des poids récents. Le signal n’est admissible qu’après publication des deux taux et poids nécessaires. Application méthodologique, pas un score de marché ; réserve fermée.
