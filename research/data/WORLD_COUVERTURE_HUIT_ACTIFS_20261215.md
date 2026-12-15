@@ -1,0 +1,18 @@
+# TRAME · Couverture des huit sous-jacents demandés
+
+Point de couverture au 15 décembre 2026. **Six sur huit** possèdent une référence d’avant 2022 déjà utilisée ou qualifiée pour TRAME. Ce nombre ne dit pas que les six marchés natifs d’exécution sont disponibles avant 2022, ni que six stratégies ont réussi. L’éligibilité se vérifie **par série, horizon, clôture et date** ; un protocole, un reçu et un résultat ne sont pas interchangeables.
+
+| Sous-jacent | Référence distincte à qualifier ou déjà utilisée | État vérifié |
+|---|---|---|
+| BTC | Spot BTC/USD Bitstamp, H+1 et J+1 | Testé ; [références CUT/TWIN et garde-fous](../../docs/STATUS.md). L’historique spot n’est pas celui d’un perpétuel. |
+| NVIDIA | Action NVDA/USD, séances natives | [1 259 séances avant 2022 qualifiées](../../results/experiments/20261211_world_nvda_stock_d1_2017_2021/REPORT.md), [protocole de transfert D1 gelé](https://github.com/goldaj/trame-chartist-research/commit/faf50ba2349e4313fa44d502d499937bd162fc69), pas de score confirmé pour ce protocole. [Ratio avec SPY non admis](https://github.com/goldaj/trame-chartist-research/commit/bc591f4f7098b9b183f1fd6c2f3ec35de16832ae). Les heures d’annonce, de séance et du CFD sont distinctes. |
+| Or | XAU/USD spot et GLD à séparer ; PAXG éventuel proxy distinct | [GLD testé comme cible](../../results/experiments/20261214_world_gld_target_first/REPORT.md), pas de gain robuste. Respect des séances, distinctions bid/ask et clôtures plates. |
+| SpaceX | Action annoncée en cotation en 2026 ; historique de marché natif avant 2022 non établi | **Inventorié, non éligible.** [Document déposé auprès de la SEC](https://www.sec.gov/Archives/edgar/data/1181412/000162828026042466/spaceexplorationtechnologi.htm). Ne pas transformer une valorisation pré-IPO ni un proxy en historique action. |
+| Anthropic | Action commencée en 2026 ; historique de marché natif avant 2022 non établi | **Inventorié, non éligible.** [Déclaration d’un investisseur déposée auprès de la SEC](https://www.sec.gov/Archives/edgar/data/1847806/000149315226053384/ex99-1.htm). Pas de rétroprojection de cotation. |
+| ZEC | ZEC/USDT au comptant, pas ZEC/BTC raccordé en continuité | [Test comme contexte de BTC H+1](https://github.com/goldaj/trame-chartist-research/commit/a65e5b5d146e016ee6fb2c26928a1c7e5c062dde), pas de gain robuste ; lacunes propagées à la jointure. |
+| Brent | Prix de référence physique avec dates de première disponibilité (ALFRED) | [Pilote J+1 avec dates corrigées](../../results/experiments/20261215_d1_brent_initial_clock_replay/REPORT.md), pas de gain validé. CFD, prix physique et perpétuel restent trois sources différentes. |
+| S&P 500 | Indice au comptant (indice prix, pas Nasdaq-100, ETF ni CFD) | [Gel vérifié et déjà utilisé](https://github.com/goldaj/trame-chartist-research/commit/672b37f6ec3fda52fca4d64ac0aafd7f511ff29d), récupération indépendante non démontrée pour ce gel ; aucune substitution à l’historique d’exécution. |
+
+ETH et PAXG restent des extensions utiles de la recherche, pas des remplaçants dans le dénominateur des huit. Un indicateur d’amorçage utilisant une autre référence pour un système distinct n’autorise pas à raccorder des actifs ici. Spécifier le type exact, la devise et la disponibilité ; ne pas recopier une série révisée, transposer une séance, ou fabriquer les données manquantes avant cotation. Deux cases « non éligible » ne sont pas deux cycles abandonnés : elles marquent les limites d’une campagne exploratoire dont la réserve 2022–26 est fermée.
+
+Ce point est une réconciliation d’inventaire et de statuts ; aucun nouveau backtest, rendement, examen de compte ou changement d’exécution. Voir le [protocole de transfert](MULTI_ASSET_TRANSFER_20261211.md).
