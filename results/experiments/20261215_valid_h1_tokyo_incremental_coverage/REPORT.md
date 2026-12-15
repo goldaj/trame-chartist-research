@@ -1,0 +1,5 @@
+# VALID · Tokyo ajoute 51 corrections possibles, mais sans avantage de placement
+
+Sur les mêmes **8 759 heures 2021**, le menu initial plafonnait à **55,763 %** avec un oracle qui connaît les réponses. La phase USD/JPY Tokyo apporte **51** erreurs CUT corrigeables que les quatre experts n’avaient pas et **58** qu’ils couvraient déjà. L'oracle passe à **56,347 %** (+0,584 point) ; il faudrait encore **au moins 316** corrections nouvelles sans aucun dégât pour atteindre 60 %. L'âge seul ajoute 10 occasions inédites (plafond 55,876 %) ; la phase décalée en ajoute 25 (56,048 %). Ces contrôles ne sont pas un menu choisi après coup.
+
+Avec le **même budget de changements par semaine et sens CUT**, le témoin exact qui replace la nouvelle famille couvre au moins autant de cas avec une probabilité numériquement proche de **100 %** (0,999999999998). Cette probabilité conditionnelle ne prouve pas l'échangeabilité et n'est pas un taux de prévision. Elle confirme que, dans ce menu et ce contrôle, le chevauchement avec les erreurs déjà accessibles est trop élevé. Pas de nouveau routeur ni de signal causal validé, pas de réserve ni de masques individuels publiés.
