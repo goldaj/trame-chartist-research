@@ -1,0 +1,3 @@
+# Protocole
+
+Sur tous les chemins de six pas dans {−2,−1,0,1,2}, regrouper les finaux par préfixe. Tester à quel premier pas le préfixe impose l’ordre des premiers extrêmes pour toutes ses complétions. Comparer à l’exigence plus stricte d’imposer également leurs deux dates. Compter couverture avant la clôture par délai minimal, contradictions d’un préfixe certifié au chemin réalisé, et échecs du raccourci « l’ordre provisoire ne change jamais ». Hypothèse de pas bornés, aucun bruit ajouté, structure synthétique uniquement.
