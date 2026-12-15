@@ -1,0 +1,7 @@
+# WORLD — la série sponsor ne garantit pas une clôture homogène de SLV
+
+Le titre iShares Silver Trust est coté sur NYSE Arca depuis 2006 selon sa [fiche émetteur](https://www.blackrock.com/us/financial-professionals/literature/fact-sheet/slv-ishares-silver-trust-fund-fact-sheet-en-us.pdf). Deux ruptures **distinctes** :
+- Jusqu’au **7 août 2020** (dernière séance avant la date de changement), le rendement « market price » émetteur utilise le milieu du bid/ask à 16 h New York. À compter du **10 août 2020**, il utilise la clôture du titre. Ce n’est pas une rupture démontrée du cours négocié brut ; c’est une rupture de la **méthode sponsor**, suffisante pour ne pas assembler sa série de rendement comme si elle décrivait des clôtures homogènes.
+- Depuis le **15 août 2014**, son benchmark est le LBMA Silver Price, auparavant le London Silver Fix. Ce changement ne date pas la rupture de la série « market price » et ne transforme pas le benchmark ou la VL en clôture négociée.
+
+Une sonde OHLCV du 27 juillet au 21 août 2020 a renvoyé **HTTP 429**, sans série exploitable. Aucun deuxième appel, aucune assertion sur les données du fournisseur. [Protocole](PROTOCOL.md), [statut](metrics.json), `python check.py <archive locale ou cible de la sonde>`. Le test de direction de SLV reste à faire sur un historique de **clôtures négociées attestées**, pas un assemblage de VL, midpoint, fixing ou CFD. À défaut, faire tourner WORLD sur un autre univers déjà autorisé et exploitable. Ni cours ni résultat de backtest.
