@@ -1,0 +1,7 @@
+# GRAM — la clôture du seau suffit pour ce motif
+
+6 561 chemins synthétiques à deux flux. Deux ordres arbitraires changent le verdict/instant sur **696 chemins (10,61 %)**. Le parseur résistant à l’ordre et le témoin fin de seau donnent **exactement le même résultat et la même date** sur les 6 561 chemins : 2 016 émissions (30,73 %). Invariance à l’échange des flux, au signe opposé et aux suffixes testée. Quarante-cinq couples de cumuls finaux admettent plusieurs dates ou signes d’émission.
+
+Exemple : `(-1,-1),(-1,+1),(-1,0),(-1,0)` déclenche à 2 si A précède B, jamais si B précède A, jamais avec la règle sûre. Deux suites `(-1,-1),(-1,0),(-1,0),(-1,-1)` et `(-1,-1),(-1,+1),(-1,-1),(-1,-1)` terminent toutes deux à `(-4,-2)`, mais ferment à 2 et 3.
+
+Explication pour deux mises à jour séparées : si la fin valide le motif alors qu’il n’était pas validé au début, une validation transitoire de signe opposé dans un ordre est impossible, car une seule des coordonnées varierait entre les deux états. Si la fin ne valide pas, les deux états intermédiaires ne peuvent pas tous deux valider le même signe sans que le début ou la fin le valide : après changement de signe global si nécessaire, la zone `A≥1, B≥1, A+B≥3` est monotone, et les ordres mixtes incluent un premier pas défavorable. **Ne pas transférer cette variante au marché : elle ajoute du calcul sans enrichir le découpage.** Le résultat ne généralise pas aux motifs non monotones tels que sorties suivies de réentrées. [Protocole](PROTOCOL.md), `python check.py`, [comptes](metrics.json).
