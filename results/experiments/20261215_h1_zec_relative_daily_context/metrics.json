@@ -1,0 +1,153 @@
+{
+  "source_pins": {
+    "zec": {
+      "2019": "bf88ff70be8fc2d2d2fb1d92939ce77271dbafb7fee2dd2d7125cbb718b854a2",
+      "2020": "605423f3afbec14122784b671749be5421f4d8ab347dfe6269f696a94dbbae5b",
+      "2021": "e3853c5101db943656d249fa4f81cc17476300be750e9f257b773b48224fd28c"
+    },
+    "btc": {
+      "BTCUSDT-1h-2020-01.zip": "4ef7fa698b6821493f4c8317bc616d48bcdf5951d32fe6e40aaa7608886e51ca",
+      "BTCUSDT-1h-2020-02.zip": "0189065a1b789825448530cb3fdddcefa45ca13b0a6bca181f358c72d3a6d5e6",
+      "BTCUSDT-1h-2020-03.zip": "cc36c481c31ef93115d96b5a7045ec2ef737e5339546d6688cb1f677526c6787",
+      "BTCUSDT-1h-2020-04.zip": "4f08d13c81cadf8d5fc7afcd0924d084d2f81c7d004323812e7508ad135f89e7",
+      "BTCUSDT-1h-2020-05.zip": "1559b30329851938a54e6782cd28dcbf34ec27a6cc82132250db9a357f4eaf5a",
+      "BTCUSDT-1h-2020-06.zip": "2ccf45a7307e09dec1fd3622d54057e7e44371bf70a8be1030687f654341799e",
+      "BTCUSDT-1h-2020-07.zip": "378b83c163c8d315075189b039b027d705c3ae225461f04c1226569a4edfcb99",
+      "BTCUSDT-1h-2020-08.zip": "3b4fbdfe798389a1317e333772f176bce711856d87e68c1b77f09631b0cf4b84",
+      "BTCUSDT-1h-2020-09.zip": "46f236c7cd38d72d4a37e80a45e357e7bec48bc89cc6a36c0c17ceb92ce8d101",
+      "BTCUSDT-1h-2020-10.zip": "72fe011922ace0851a44ffa51327d75545212a7e8179867d514a5934ce93a6e0",
+      "BTCUSDT-1h-2020-11.zip": "c3f3548fd082f0fa63d2138a5aca3b572729f6351de8a20c895a80acd3ae395b",
+      "BTCUSDT-1h-2020-12.zip": "c880c8e76e2dbcbed04bc1ddd549949a94a4314520dc1f1becbd881453aa5ede",
+      "BTCUSDT-1h-2021-01.zip": "a2fa12bec12d942e58dbc7fb223973bd2173dfccf8e09edc501bda40b3c3638e",
+      "BTCUSDT-1h-2021-02.zip": "8cd20f5058dc7585cfa874a3ab0e5fd0096f369c182d8fda80dc16495050e018",
+      "BTCUSDT-1h-2021-03.zip": "748783e9715835dd334fbc0cbbff0518962ebbcbe0430acb65f2f506193bad2d",
+      "BTCUSDT-1h-2021-04.zip": "e5a33803814e6771c4c85e8f2e28e90e46d40f14ca3180a8c10c305cf07fab74",
+      "BTCUSDT-1h-2021-05.zip": "728503d417904afff17b403e66f74c18ed0067d3f8e4215130c8a97180c9fccc",
+      "BTCUSDT-1h-2021-06.zip": "9ea9585cf2c938044d2d1b613f451ff9482bd7d2a38da2c9d22cf0c9f00f65ac",
+      "BTCUSDT-1h-2021-07.zip": "993a88728e31b4c4e6f3b28442ab251de5ee434fe06865e1b57063a4f91fc8d9",
+      "BTCUSDT-1h-2021-08.zip": "5cadb462255761842326a2c4b5fe2a91c8a2135c3ba6dd5f0969877f0722f4be",
+      "BTCUSDT-1h-2021-09.zip": "0d344f8ab39d910c148b89fada91256afcb3e8b20eb812ebc158ac8ac527ea07",
+      "BTCUSDT-1h-2021-10.zip": "8065fe2ddd9992398b49fb76e83a60e51392e1ecd4b46c438c075d3e5f6e2291",
+      "BTCUSDT-1h-2021-11.zip": "64d376e949c3518c3b526cac41322114a2e7287395e9089f0da34e25079c2940",
+      "BTCUSDT-1h-2021-12.zip": "b01133a69b22aa7904742a06a892ff3811152377f61e23977051a937afe2fbaa"
+    },
+    "loader_zec": "bd167f3e20d90152fa711956f2999de1a26e5a5026d981968959cbe64145bee9",
+    "loader_btc": "202f2110fddebb8715eccba3d9f5a7acdb54822f4f32814c7e0b8c106e0c969d",
+    "cut": "ef9cb0b126b7f84dd77efb9b2438103e83d34fdbb9a41a96514378b3c9d02546"
+  },
+  "train": 5328,
+  "results": {
+    "S1": {
+      "n": 4344,
+      "eligible": 2232,
+      "scores": {
+        "CUT": {
+          "ba": 0.5264326596527893,
+          "brier": 0.24865040120809406,
+          "repairs": 0,
+          "harms": 0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "btc": {
+          "ba": 0.526039952637668,
+          "brier": 0.2486239769926856,
+          "repairs": 8,
+          "harms": 10,
+          "ci_pp": [
+            -0.20541982422931038,
+            0.12148967916601677
+          ]
+        },
+        "both": {
+          "ba": 0.5267265537796566,
+          "brier": 0.2486255825006269,
+          "repairs": 9,
+          "harms": 8,
+          "ci_pp": [
+            -0.11537059650995277,
+            0.1728159369546473
+          ]
+        },
+        "relative": {
+          "ba": 0.523737145842734,
+          "brier": 0.24867852915393335,
+          "repairs": 25,
+          "harms": 37,
+          "ci_pp": [
+            -0.6204045915117311,
+            0.04840526564091009
+          ]
+        },
+        "lag_relative": {
+          "ba": 0.5246328231817581,
+          "brier": 0.24852686220032194,
+          "repairs": 26,
+          "harms": 34,
+          "ci_pp": [
+            -0.3630822277700506,
+            -0.012597977172345532
+          ]
+        }
+      }
+    },
+    "S2": {
+      "n": 4415,
+      "eligible": 3216,
+      "scores": {
+        "CUT": {
+          "ba": 0.5496212079233361,
+          "brier": 0.24779328125134975,
+          "repairs": 0,
+          "harms": 0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "btc": {
+          "ba": 0.5482709004690315,
+          "brier": 0.2477740417810649,
+          "repairs": 2,
+          "harms": 8,
+          "ci_pp": [
+            -0.2710326621689917,
+            -0.0005928548909684008
+          ]
+        },
+        "both": {
+          "ba": 0.5475935405248211,
+          "brier": 0.24777753604854227,
+          "repairs": 2,
+          "harms": 11,
+          "ci_pp": [
+            -0.36087332565376273,
+            -0.06221119091986946
+          ]
+        },
+        "relative": {
+          "ba": 0.5461858714270058,
+          "brier": 0.24782088126295945,
+          "repairs": 28,
+          "harms": 43,
+          "ci_pp": [
+            -0.7271051548825062,
+            -0.0018160305220989335
+          ]
+        },
+        "lag_relative": {
+          "ba": 0.5482400134302181,
+          "brier": 0.24771228957913524,
+          "repairs": 32,
+          "harms": 38,
+          "ci_pp": [
+            -0.502774256074422,
+            0.20482162187651265
+          ]
+        }
+      }
+    }
+  }
+}
