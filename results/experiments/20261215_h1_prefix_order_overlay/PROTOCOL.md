@@ -1,0 +1,3 @@
+# Protocole H+1
+
+Sur les origines exactes du pilote frais (fit 2019, monitor 2020/21), coder l’ordre des premiers extrêmes du chemin des rendements open–close M5 sans gaps, pour chacune des trois heures observées. Trois bras d’arité égale et même OHLC commun : premier ordre aux pas 10/12 sans filtre ; même ordre avec filtre p95 de déplacement restant (0 si indéterminé) ; ordre final 12/12. p95 reprend la valeur 2019 déjà gelée par l’audit. Aucun seuil réglé sur le résultat ; tous les bras utilisent des informations closes à l’origine et aucun test d’exécution anticipée n’est revendiqué. Comparer à CUT natif avec le bootstrap mensuel, compter couverture et erreurs de description séparément du score H+1. Réserve fermée.
