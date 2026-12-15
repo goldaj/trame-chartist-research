@@ -1,0 +1,3 @@
+# VALID · Diversité des réparations J+1 par côté de TWIN
+
+Diagnostic d'oracle rétrospectif, utilisant les prévisions gelées du rapport REARMED_RETURN_COUNTS : trois variantes (présence, nombre des retours, durée d’occupation), plus TWIN en recours. Pas de nouvel ajustement : rejouer à paramètres gelés. Inventorier réparations communes, exclusives, côtés de TWIN, années et retrait d’un expert. Témoin : permutations circulaires appariées des trois drapeaux de désaccord, conjointement à l’intérieur de chaque mois et direction TWIN; préserve les fréquences et recouvrements de désaccord. 512 réplications, graine 20261215. Comparer l’oracle réel à ce témoin, jamais interpréter le plafond comme prévision. TWIN global, 1 826 jours ; réserve fermée.
