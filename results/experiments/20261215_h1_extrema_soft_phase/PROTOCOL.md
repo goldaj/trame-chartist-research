@@ -1,0 +1,3 @@
+# BTC H+1 : phase moyenne des quasi-extrêmes
+
+Réutiliser le pilote frais H+1 (bougies M5 issues des données minute Bitstamp, dernière clôture à l'origine). Pour chacune des trois heures observées, comparer la date dure du haut/bas à la moyenne des dates de toutes les bougies dont le haut ou bas est à moins de 5 points de base du maximum/minimum horaire correspondant. Même nombre de champs, OHLC présent pour tous les bras, témoin phase moyenne après rotation de quatre positions. Pas du seuil en fonction du résultat ; fit 2019, suivi 2020/21, seuil CUT natif, bootstrap apparié mensuel original, aucun accès 2022–2026. Vérifier une fixture où la date dure bascule sous une petite perturbation et la phase moyenne reste fixe.
