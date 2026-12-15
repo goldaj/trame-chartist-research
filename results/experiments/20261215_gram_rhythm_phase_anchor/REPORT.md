@@ -1,0 +1,5 @@
+# GRAM · Le rythme garde sa forme quand on tourne, pas le premier seuil touché
+
+Sur **6 561 mots synthétiques**, le motif cyclique sans origine certifie le premier seuil touché dans **3 149** cas (48,0 %). Conserver le signe d’ouverture monte à **4 129**, celui de fermeture à **4 595**, les deux à **5 851 (89,2 %)**, mais seuls 3 051 mots sont reconstruits entièrement avec les deux signes. L’histogramme et ces mêmes extrémités ne certifient que 3 555 cibles. Indiquer l’indice complet d’origine retrouve tout (au plus trois bits de position, en plus du motif, sans codage optimisé). Les signes d’extrémités sont des incréments du fragment analysé, pas des informations de la période suivante.
+
+Collision : le motif circulaire formé par `+ + − − 0 0 0 0` touche en premier +2 si l’on démarre au premier `+`, mais −2 si l’on démarre au premier `−`. L’encodage invariant au décalage n’est adapté qu’à une cible qui tolère ces ambiguïtés ou à un token complété par une phase attestée. Rejeu `python check.py`. Aucun signal prédictif et aucune réserve.
