@@ -1,0 +1,7 @@
+# GRAM · Le silence fait vieillir les signes selon l’horloge choisie
+
+Sur 1 792 mots composés de six impulsions et deux zéros, mesurer l'âge en nombre d'impulsions laisse toutes les positions événementielles invariantes après insertion. Mesurer l'âge en pas calendaires change les annulations pour 170 mots (9,49 %), dont 150 changent le nombre et 20 changent l'association des dates à compte égal. Sur 3 696 annulations de l'horloge active, **696 (18,83 %)** ont un âge réel supérieur à trois pas. Ne pas confondre invariance aux zéros et fraîcheur.
+
+Le témoin hybride ajoute une limite de cinq pas calendrier. Elle est inactive sur ces mots à deux zéros (trois impulsions et deux silences ne peuvent pas excéder cinq pas), mais la fixture supplémentaire [1,0,0,0,0,0,−1] produit une annulation avec l'horloge active et aucune avec l'hybride. Sans expiration, 150 annulations dépassent cinq pas sur le lot; le nombre total d'annulations est le même qu’avec l’horloge active, ce qui ne prouve pas que toutes les dates ou appariements soient identiques.
+
+[Protocole](PROTOCOL.md) fixé à `7cdd1f82641d97f4e5ffd8f6d56f33e4124ce977`, [mesures](metrics.json), [code](check.py), rejeu `python check.py`. Préfixes et conservation vérifiés; aucun prix, aucun score, aucun trou comblé par zéro. Réserve fermée.
