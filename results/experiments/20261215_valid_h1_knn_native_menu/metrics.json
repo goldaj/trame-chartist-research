@@ -1,0 +1,208 @@
+{
+  "semantic_sha256": "bb273834004f506bf31118474e2c64ed73900c22b7b6d1f8ac4737fecd27d1f3",
+  "cut_sha256": "ef9cb0b126b7f84dd77efb9b2438103e83d34fdbb9a41a96514378b3c9d02546",
+  "train": 26279,
+  "monitor": 17520,
+  "monitor_complete": 17520,
+  "global_cut": 55.71427244616225,
+  "scores": {
+    "CUT": {
+      "ba": 55.30795133393953,
+      "by": {
+        "2020": 56.83036918060323,
+        "2021": 53.80713320941349
+      },
+      "brier": 0.24623227129517997,
+      "repaired": 0,
+      "harmed": 0,
+      "ci": [
+        0,
+        0
+      ],
+      "against_returns": null,
+      "ci_same_budget": null
+    },
+    "ridge_aligned": {
+      "ba": 55.1584470216747,
+      "by": {
+        "2020": 56.77572004952127,
+        "2021": 53.564975463068855
+      },
+      "brier": 0.2463228882031875,
+      "repaired": 138,
+      "harmed": 164,
+      "ci": [
+        -0.36919482825190314,
+        0.07380110730301262
+      ],
+      "against_returns": null,
+      "ci_same_budget": null
+    },
+    "aligned": {
+      "ba": 54.2346573624609,
+      "by": {
+        "2020": 55.49396469897794,
+        "2021": 52.99707846630456
+      },
+      "brier": 0.24827696623018644,
+      "repaired": 1521,
+      "harmed": 1706,
+      "ci": [
+        -1.60639715305582,
+        -0.5181087064467943
+      ],
+      "against_returns": 4260,
+      "ci_same_budget": [
+        -0.8790608057549401,
+        0.44666686004582035
+      ]
+    },
+    "shift12": {
+      "ba": 54.239280642637496,
+      "by": {
+        "2020": 55.34336392376795,
+        "2021": 53.145858392187264
+      },
+      "brier": 0.2485445994456984,
+      "repaired": 1534,
+      "harmed": 1719,
+      "ci": [
+        -1.7630582596458566,
+        -0.39933055138713075
+      ],
+      "against_returns": 4318,
+      "ci_same_budget": [
+        -0.8710110280279393,
+        0.5099344880086242
+      ]
+    },
+    "prior_returns": {
+      "ba": 54.40662747865217,
+      "by": {
+        "2020": 55.16606991248625,
+        "2021": 53.66757610614306
+      },
+      "brier": 0.24803553942256293,
+      "repaired": 1533,
+      "harmed": 1690,
+      "ci": [
+        -1.618866519583325,
+        -0.11350199454659801
+      ],
+      "against_returns": null,
+      "ci_same_budget": null
+    }
+  },
+  "alignment_changes": 17520,
+  "aligned_vs_ridge_aligned": {
+    "changed": 3197,
+    "ci": [
+      -1.4802387718578218,
+      -0.3863006633278355
+    ]
+  },
+  "aligned_vs_shift12": {
+    "changed": 4242,
+    "ci": [
+      -0.5770257606177798,
+      0.593786942861192
+    ]
+  },
+  "aligned_vs_prior_returns": {
+    "changed": 4260,
+    "ci": [
+      -0.8790608057549401,
+      0.44666686004582035
+    ]
+  },
+  "paired_alignment_shift": {
+    "changed": 4242,
+    "ci": [
+      -0.5770257606177798,
+      0.593786942861192
+    ]
+  },
+  "menu": {
+    "cut": 55.30795133393953,
+    "baseline": 56.095250575722886,
+    "all": 73.7328734425553,
+    "class_support": [
+      8957,
+      8563
+    ],
+    "candidates": {
+      "aligned": {
+        "solo": 54.2346573624609,
+        "changes": 3227,
+        "consensus_flips": 3061,
+        "repair_count": 1447,
+        "added_points": 8.250597457266306,
+        "oracle_augmented": 64.3458480329892,
+        "unique_after_all": 673,
+        "unique_points": 3.83954357246648,
+        "oracle_by_year": {
+          "2020": 65.84854019930393,
+          "2021": 62.86518584665328
+        },
+        "witness_quantiles": [
+          7.494464026166984,
+          7.779824065284156,
+          8.038137279764943
+        ],
+        "witness_at_least": 1,
+        "group_unique_minmax": [
+          254,
+          294
+        ]
+      },
+      "shift12": {
+        "solo": 54.239280642637496,
+        "changes": 3253,
+        "consensus_flips": 3091,
+        "repair_count": 1458,
+        "added_points": 8.31534098105927,
+        "oracle_augmented": 64.41059155678217,
+        "unique_after_all": 674,
+        "unique_points": 3.847180589847888,
+        "oracle_by_year": {
+          "2020": 65.83250130022566,
+          "2021": 63.00665112011936
+        },
+        "witness_quantiles": [
+          7.592837512914643,
+          7.865004351893893,
+          8.1304571508826
+        ],
+        "witness_at_least": 0,
+        "group_unique_minmax": [
+          254,
+          294
+        ]
+      },
+      "prior_returns": {
+        "solo": 54.40662747865217,
+        "changes": 3223,
+        "consensus_flips": 3065,
+        "repair_count": 1457,
+        "added_points": 8.315152581740172,
+        "oracle_augmented": 64.41040315746307,
+        "unique_after_all": 683,
+        "unique_points": 3.9025576035481433,
+        "oracle_by_year": {
+          "2020": 65.70347007894853,
+          "2021": 63.14175582626663
+        },
+        "witness_quantiles": [
+          7.540111584027447,
+          7.7945844022495745,
+          8.07189814439187
+        ],
+        "witness_at_least": 0,
+        "group_unique_minmax": [
+          254,
+          294
+        ]
+      }
+    }
+  }
+}
