@@ -1,0 +1,5 @@
+# VALID · Le délai alterné désigne-t-il la source de l’effet ?
+
+Complément au [comparatif natif ETH/BTC](../20261215_d1_eth_summary_cross_venue_native/REPORT.md). Les deux flux retardés ensemble se dégradent, mais cela ne permet pas de dire si l’information ETH ou BTC a perdu son rôle. Sur les mêmes 184 jours de 2020 S2 et 365 jours de 2021, TRAIN 135/319 avec 20 jours d’embargo, même masque de 26 clôtures et mêmes modèle/scaler/seuils : répéter pour chaque place (1) deux flux à la clôture nominale, (2) ETH retardé seul, (3) BTC retardé seul, (4) les deux retardés d’un jour. Pas de nouveau choix de paramètres, aucun changement de l’horodatage de la cible ni comparaison hors dates communes.
+
+Différences appariées vs TWIN et vs les bras (1) et (4), précision équilibrée, Brier et corrections/dégradations, IC95 mensuel, vérifier reproduction des bras d’origine. La comparaison reste un diagnostic de fraîcheur historique ; on ne déduit pas le vrai temps de réception des clôtures ni un délai d'exécution. Ne pas traiter la meilleure cellule isolée comme progrès confirmé. Aucun accès à la réserve ni export individuel.
