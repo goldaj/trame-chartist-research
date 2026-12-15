@@ -1,0 +1,3 @@
+# BTC J+1 — Le résidu prix/flux n'améliore pas le lendemain
+
+La réponse régularisée donne **55,55 % / 51,24 %** en 2020/21, sous **56,70 % / 55,84 % TWIN** et sous le témoin flux tourné (**56,97 % / 53,96 %**). En 2021 l'écart vs TWIN est négatif sur l'IC95 mensuel exploratoire [−8,82 ; −0,60] points. L'ajout change effectivement certaines décisions, mais pas dans la bonne direction en moyenne. Pas de preuve d'impact du volume sur le prix ; la grandeur est un rapport mathématique entre unités normalisées. 350 cas TRAIN, contrôle UTC minuit et invariance au futur vérifiés. Rejeu `python check.py CHECK_H1_IMPACT CHECK_H1_FLOW CHECK_TRADE_SIZE BTC_ZIPS TWIN_NPZ` à un fil. Pas de réserve.
