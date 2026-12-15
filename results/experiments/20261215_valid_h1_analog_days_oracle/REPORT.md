@@ -1,0 +1,7 @@
+# VALID · Diversifier les jours des analogues élargit peu les corrections
+
+Le menu CUT + les trois têtes **64 heures voisines** plafonne à **68,761 % en 2020 et 65,591 % en 2021** avec les réponses. Ajouter le mot ordonné à **64 jours distincts** amène **69,639 % et 66,449 %**, soit **77 et 75** corrections inédites. Les plafonds ne sont pas un score prédictif : suivi directement, le candidat fait **55,699 % et 53,558 %**, sous CUT 56,825 % et 53,813 %.
+
+À exactement mêmes nombres de bascules par semaine, côté et tranche de marge CUT, le témoin attend **205,87 et 205,43** nouveautés (+2,346 et +2,345 points), contre +0,877 et +0,858 point pour le candidat. Le témoin sans classe de marge attend davantage (324,32/336,53). Le mot trié et le résumé seul ajoutent plus de corrections (133/104 et 172/158), mais restent déjà sous leurs propres témoins affinés (197,81/198,21 et 226,65/226,28). Aucun motif de brancher un sélecteur causal sur la diversification des jours seule. En 2020/2021, 8/3 des cellules de permutation du candidat principal ont une issue forcée.
+
+Rejouer au checkout avec `PYTHONPATH=. python check.py <audit voisins distincts épinglé> <pilote des analogues> <squelette graphe H1>`. Aucun réglage d’après les scores, aucune réserve ni sortie par cas.
