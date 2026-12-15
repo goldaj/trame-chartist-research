@@ -1,0 +1,3 @@
+# Protocole H+1
+
+Répliquer le mot d’activité directionnelle J+1 à l’heure. Trois heures closes, chacune découpée en deux moitiés de six bougies M5. Construire six ratios somme positive / activité absolue calculés sur les rendements open–close sans gaps (0,5 si activité nulle) et l’OHLC commun. Témoins à même arité : sommes des rendements sans division et ratios après rotation circulaire de trois bougies dans chaque heure. Même benchmark CUT, fit 2019, monitor 2020/21, limites d’horloge et bootstrap mensuel du pilote frais. Aucun budget futur supposé, aucune réserve ni promotion.
