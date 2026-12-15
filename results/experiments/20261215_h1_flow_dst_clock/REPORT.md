@@ -1,0 +1,3 @@
+# BTC H+1 — New York change l’entrée, rarement la décision
+
+Avec **les mêmes poids entraînés en UTC**, recaler le même créneau à New York change les entrées sur **971/981** heures en 2020/21 et le signe prévu sur **9/5**. Les scores UTC sont **56,74 / 53,84 %**, NY **56,72 / 53,83 %**, Paris **56,68 / 53,87 %**, CUT **56,82 / 53,81 %**. Tous les IC mensuels vs CUT recouvrent zéro, pas de signal d'une meilleure horloge. En dehors des origines dont la jointure diffère, les probabilités sont identiques (assertion), pas juste les décisions. Heures inexistantes et trous : repli commun. 7 975 cas TRAIN, fixtures DST printemps/automne passées, pas de cause de marché attribuée. Rejeu `python check.py CHECK_TRADE_SIZE BTC_ZIPS CUT_NPZ`. Aucune réserve.
