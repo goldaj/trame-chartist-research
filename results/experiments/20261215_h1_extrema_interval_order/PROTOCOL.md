@@ -1,0 +1,3 @@
+# BTC H+1 : ordre des extrêmes sans heure exacte
+
+Sur le pilote H+1 frais, pour chacune des trois heures closes, remplacer les dates par trois champs : ordre fiable (haut avant bas, bas avant haut, ou indécidable), largeur de la plage de positions possibles du haut et du bas. Bornes indépendantes ±1 point de base du premier cours ouvert, appliquées aux extrêmes H/L M5 ; c'est un stress hypothétique, pas une estimation de bruit. Une séparation des enveloppes suffit à certifier l'ordre. Comparaison OHLC + dates, OHLC seul, et témoin d'arité identique après rotation de quatre pas. Fit, cible, support, seuil CUT et bootstrap mensuel du pilote frais inchangés. Tester une égalité et une séparation forte. Aucune réserve ni promotion.
