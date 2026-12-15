@@ -1,0 +1,3 @@
+# Protocole synthétique
+
+Énumérer 6 pas bornés de −2 à +2. Comparer les ordres certifiés avant clôture sous trois contrats connus au début : seulement la borne par pas, une borne totale d’activité absolue de 6 unités, ou deux bornes directionnelles de 3 unités chacune. Comparer les trois certificats sur le même support de chemins satisfaisant les deux budgets directionnels. Vérifier le test local inclusif contre énumération des complétions admissibles à chaque préfixe, compter l’ordre strict et non la simple égalité. Ne pas traiter les budgets comme une donnée disponible du marché.
