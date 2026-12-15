@@ -1,0 +1,7 @@
+# GRAM · Le décalage d’un demi-cycle est un témoin souvent inerte
+
+Sur **4 096 couples de séquences binaires** de six pas, la rotation de trois pas préserve le mot « hausse A / baisse B, ou l’inverse » dans **2 016 cas (49,22 %)**. Parmi eux, **1 620** changent pourtant sous une autre phase. Dans 144 cas, aucune rotation ne le modifie mais une permutation non circulaire y parvient.
+
+Soit A avec j hausses et B avec n hausses parmi six pas. Le premier compteur a pour espérance exacte `(6−j)×n/6` sous rotation uniforme et sous permutation uniforme ; le deuxième a pour espérance `j×(6−n)/6`, et leur différence vaut toujours `n−j`. Ce modèle binaire n’a donc qu’un degré de liberté d’alignement au-delà des marges. La variance des deux témoins diffère dans **2 500 cas** : la rotation préserve l’ordre cyclique et la permutation non. Le contraste entre phase réelle et décalage trois pas indique le signe opposé au contraste avec la moyenne des phases dans 24 cas et une seule des deux méthodes donne zéro dans 1 428 cas.
+
+Pour le prochain test en marché, publier la distribution de toutes les phases, en gardant les témoins d’ordre et d’histogramme distincts ; un seul offset n’est pas une preuve d’effet. Si une valeur nulle est admise par l’alphabet réel (une heure plate), refaire le comptage : l’identité de différence dépend ici du modèle strictement binaire. Simulation seule, `python check.py`, aucun cours ni résultat prédictif.
