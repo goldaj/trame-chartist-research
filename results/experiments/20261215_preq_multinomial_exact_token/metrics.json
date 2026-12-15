@@ -1,0 +1,890 @@
+{
+  "H1": {
+    "recurrence": {
+      "initial_train": 26278,
+      "updated": {
+        "frozen": 0,
+        "constant": 17518,
+        "decaying": 17518,
+        "prior_counts": 0
+      },
+      "eval": {
+        "2020": {
+          "n": 8760,
+          "valid": 8759,
+          "scores": {
+            "frozen": {
+              "top1": 0.35136986301369866,
+              "logloss": 1.3229556206583541,
+              "argmax_changes": 0,
+              "repair": 0,
+              "harm": 0,
+              "logloss_gain_ci": [
+                0,
+                0
+              ],
+              "top1_diff_points_ci": [
+                0,
+                0
+              ],
+              "grouped_direction_ba": 0.5492930570872108
+            },
+            "constant": {
+              "top1": 0.3415525114155251,
+              "logloss": 1.324282461254632,
+              "argmax_changes": 2824,
+              "repair": 817,
+              "harm": 903,
+              "logloss_gain_ci": [
+                -0.006002031328612273,
+                0.004540494386087818
+              ],
+              "top1_diff_points_ci": [
+                -2.106238523109275,
+                0.3091086227308601
+              ],
+              "grouped_direction_ba": 0.533593093234736
+            },
+            "decaying": {
+              "top1": 0.3445205479452055,
+              "logloss": 1.3234177768082866,
+              "argmax_changes": 1402,
+              "repair": 382,
+              "harm": 442,
+              "logloss_gain_ci": [
+                -0.004100621213993533,
+                0.003141509362429221
+              ],
+              "top1_diff_points_ci": [
+                -1.052992241001752,
+                -0.24909420289855072
+              ],
+              "grouped_direction_ba": 0.5412606679027506
+            },
+            "prior_counts": {
+              "top1": 0.23047945205479453,
+              "logloss": 1.3855820534217187,
+              "argmax_changes": 7475,
+              "repair": 1529,
+              "harm": 2588,
+              "logloss_gain_ci": [
+                -0.09427573170304498,
+                -0.034197815073421026
+              ],
+              "top1_diff_points_ci": [
+                -17.95110195401101,
+                -6.352572426131126
+              ],
+              "grouped_direction_ba": 0.5
+            }
+          }
+        },
+        "2021": {
+          "n": 8760,
+          "valid": 8760,
+          "scores": {
+            "frozen": {
+              "top1": 0.3050228310502283,
+              "logloss": 1.352818192807133,
+              "argmax_changes": 0,
+              "repair": 0,
+              "harm": 0,
+              "logloss_gain_ci": [
+                0,
+                0
+              ],
+              "top1_diff_points_ci": [
+                0,
+                0
+              ],
+              "grouped_direction_ba": 0.5162637620910084
+            },
+            "constant": {
+              "top1": 0.3107305936073059,
+              "logloss": 1.3446004448215232,
+              "argmax_changes": 5077,
+              "repair": 1480,
+              "harm": 1430,
+              "logloss_gain_ci": [
+                0.0030011879491673894,
+                0.013659274697015316
+              ],
+              "top1_diff_points_ci": [
+                -0.6244323342415985,
+                1.8586239586251236
+              ],
+              "grouped_direction_ba": 0.5106357027298147
+            },
+            "decaying": {
+              "top1": 0.3194063926940639,
+              "logloss": 1.3403208625402536,
+              "argmax_changes": 3796,
+              "repair": 1150,
+              "harm": 1024,
+              "logloss_gain_ci": [
+                0.008482153387609775,
+                0.01629599950462804
+              ],
+              "top1_diff_points_ci": [
+                0.373615989896312,
+                2.500057392102846
+              ],
+              "grouped_direction_ba": 0.520081614420428
+            },
+            "prior_counts": {
+              "top1": 0.3115296803652968,
+              "logloss": 1.3863253956097281,
+              "argmax_changes": 6008,
+              "repair": 1700,
+              "harm": 1643,
+              "logloss_gain_ci": [
+                -0.06187327736343471,
+                -0.009151694209564444
+              ],
+              "top1_diff_points_ci": [
+                -0.8909193552411607,
+                2.314976013618074
+              ],
+              "grouped_direction_ba": 0.5
+            }
+          }
+        },
+        "union": {
+          "n": 17520,
+          "valid": 17519,
+          "scores": {
+            "frozen": {
+              "top1": 0.3281963470319635,
+              "logloss": 1.3378869067327437,
+              "argmax_changes": 0,
+              "repair": 0,
+              "harm": 0,
+              "logloss_gain_ci": [
+                0,
+                0
+              ],
+              "top1_diff_points_ci": [
+                0,
+                0
+              ],
+              "grouped_direction_ba": 0.5327124387136689
+            },
+            "constant": {
+              "top1": 0.3261415525114155,
+              "logloss": 1.3344414530380775,
+              "argmax_changes": 7901,
+              "repair": 2297,
+              "harm": 2333,
+              "logloss_gain_ci": [
+                -0.0007652811514693574,
+                0.007945443081740222
+              ],
+              "top1_diff_points_ci": [
+                -1.1043182761095287,
+                0.7011424772799346
+              ],
+              "grouped_direction_ba": 0.5222652988102512
+            },
+            "decaying": {
+              "top1": 0.3319634703196347,
+              "logloss": 1.33186931967427,
+              "argmax_changes": 5198,
+              "repair": 1532,
+              "harm": 1466,
+              "logloss_gain_ci": [
+                0.0021003414624660476,
+                0.009834636746311898
+              ],
+              "top1_diff_points_ci": [
+                -0.32578875171467764,
+                1.1270727666576095
+              ],
+              "grouped_direction_ba": 0.5303602112841648
+            },
+            "prior_counts": {
+              "top1": 0.27100456621004565,
+              "logloss": 1.3859537245157234,
+              "argmax_changes": 13483,
+              "repair": 3229,
+              "harm": 4231,
+              "logloss_gain_ci": [
+                -0.06980739364201258,
+                -0.02720758193534312
+              ],
+              "top1_diff_points_ci": [
+                -9.980778264144275,
+                -2.003132997139848
+              ],
+              "grouped_direction_ba": 0.5
+            }
+          }
+        }
+      }
+    },
+    "motion": {
+      "initial_train": 26278,
+      "updated": {
+        "frozen": 0,
+        "constant": 17518,
+        "decaying": 17518,
+        "prior_counts": 0
+      },
+      "eval": {
+        "2020": {
+          "n": 8760,
+          "valid": 8759,
+          "scores": {
+            "frozen": {
+              "top1": 0.35182648401826483,
+              "logloss": 1.3224360594931492,
+              "argmax_changes": 0,
+              "repair": 0,
+              "harm": 0,
+              "logloss_gain_ci": [
+                0,
+                0
+              ],
+              "top1_diff_points_ci": [
+                0,
+                0
+              ],
+              "grouped_direction_ba": 0.5485834636341703
+            },
+            "constant": {
+              "top1": 0.34634703196347033,
+              "logloss": 1.321563761509816,
+              "argmax_changes": 2519,
+              "repair": 741,
+              "harm": 789,
+              "logloss_gain_ci": [
+                -0.004354307997432874,
+                0.007300453959601795
+              ],
+              "top1_diff_points_ci": [
+                -1.4303845797852646,
+                0.3579897608115448
+              ],
+              "grouped_direction_ba": 0.5342900600983914
+            },
+            "decaying": {
+              "top1": 0.35091324200913243,
+              "logloss": 1.3222347047452188,
+              "argmax_changes": 1286,
+              "repair": 380,
+              "harm": 388,
+              "logloss_gain_ci": [
+                -0.00394549799214905,
+                0.004345728010343046
+              ],
+              "top1_diff_points_ci": [
+                -0.535063752276867,
+                0.41895969696520935
+              ],
+              "grouped_direction_ba": 0.5482698859391135
+            },
+            "prior_counts": {
+              "top1": 0.23047945205479453,
+              "logloss": 1.3855820534217187,
+              "argmax_changes": 7373,
+              "repair": 1498,
+              "harm": 2561,
+              "logloss_gain_ci": [
+                -0.0946690173093423,
+                -0.034848738461519195
+              ],
+              "top1_diff_points_ci": [
+                -17.873808357091946,
+                -6.476038951743476
+              ],
+              "grouped_direction_ba": 0.5
+            }
+          }
+        },
+        "2021": {
+          "n": 8760,
+          "valid": 8760,
+          "scores": {
+            "frozen": {
+              "top1": 0.30684931506849317,
+              "logloss": 1.3516346372708536,
+              "argmax_changes": 0,
+              "repair": 0,
+              "harm": 0,
+              "logloss_gain_ci": [
+                0,
+                0
+              ],
+              "top1_diff_points_ci": [
+                0,
+                0
+              ],
+              "grouped_direction_ba": 0.5172344524403959
+            },
+            "constant": {
+              "top1": 0.3184931506849315,
+              "logloss": 1.342436768479243,
+              "argmax_changes": 5015,
+              "repair": 1515,
+              "harm": 1413,
+              "logloss_gain_ci": [
+                0.004370822262963022,
+                0.014119504522426338
+              ],
+              "top1_diff_points_ci": [
+                0.07877404593718071,
+                2.2507158298546543
+              ],
+              "grouped_direction_ba": 0.513095443597174
+            },
+            "decaying": {
+              "top1": 0.32031963470319635,
+              "logloss": 1.3384942399000055,
+              "argmax_changes": 3706,
+              "repair": 1114,
+              "harm": 996,
+              "logloss_gain_ci": [
+                0.008868784248942715,
+                0.01676248806734267
+              ],
+              "top1_diff_points_ci": [
+                0.4921824037834312,
+                2.18266369047619
+              ],
+              "grouped_direction_ba": 0.5216546557084867
+            },
+            "prior_counts": {
+              "top1": 0.3115296803652968,
+              "logloss": 1.3863253956097281,
+              "argmax_changes": 5832,
+              "repair": 1626,
+              "harm": 1585,
+              "logloss_gain_ci": [
+                -0.06312853565395024,
+                -0.010390968305735472
+              ],
+              "top1_diff_points_ci": [
+                -1.1270491803278688,
+                2.037930064429691
+              ],
+              "grouped_direction_ba": 0.5
+            }
+          }
+        },
+        "union": {
+          "n": 17520,
+          "valid": 17519,
+          "scores": {
+            "frozen": {
+              "top1": 0.329337899543379,
+              "logloss": 1.3370353483820014,
+              "argmax_changes": 0,
+              "repair": 0,
+              "harm": 0,
+              "logloss_gain_ci": [
+                0,
+                0
+              ],
+              "top1_diff_points_ci": [
+                0,
+                0
+              ],
+              "grouped_direction_ba": 0.5327831634269177
+            },
+            "constant": {
+              "top1": 0.3324200913242009,
+              "logloss": 1.3320002649945295,
+              "argmax_changes": 7534,
+              "repair": 2256,
+              "harm": 2202,
+              "logloss_gain_ci": [
+                0.0008892345289648496,
+                0.00930114320301523
+              ],
+              "top1_diff_points_ci": [
+                -0.46456904104300306,
+                1.069146140065436
+              ],
+              "grouped_direction_ba": 0.5238771234347097
+            },
+            "decaying": {
+              "top1": 0.3356164383561644,
+              "logloss": 1.330364472322612,
+              "argmax_changes": 4992,
+              "repair": 1494,
+              "harm": 1384,
+              "logloss_gain_ci": [
+                0.002599835698920599,
+                0.010571252001927956
+              ],
+              "top1_diff_points_ci": [
+                0.07439712803726142,
+                1.2181412865692725
+              ],
+              "grouped_direction_ba": 0.5346367780425639
+            },
+            "prior_counts": {
+              "top1": 0.27100456621004565,
+              "logloss": 1.3859537245157234,
+              "argmax_changes": 13205,
+              "repair": 3124,
+              "harm": 4146,
+              "logloss_gain_ci": [
+                -0.070359929691853,
+                -0.028297525794058916
+              ],
+              "top1_diff_points_ci": [
+                -9.985826196311958,
+                -2.213553606285048
+              ],
+              "grouped_direction_ba": 0.5
+            }
+          }
+        }
+      }
+    }
+  },
+  "D1": {
+    "intervals": {
+      "initial_train": 1074,
+      "updated": {
+        "frozen": 0,
+        "constant": 730,
+        "decaying": 730,
+        "prior_counts": 0
+      },
+      "eval": {
+        "2020": {
+          "n": 366,
+          "valid": 366,
+          "scores": {
+            "frozen": {
+              "top1": 0.3333333333333333,
+              "logloss": 1.3605637249334732,
+              "argmax_changes": 0,
+              "repair": 0,
+              "harm": 0,
+              "logloss_gain_ci": [
+                0,
+                0
+              ],
+              "top1_diff_points_ci": [
+                0,
+                0
+              ],
+              "grouped_direction_ba": 0.5289711053355757
+            },
+            "constant": {
+              "top1": 0.37158469945355194,
+              "logloss": 1.3438849970522218,
+              "argmax_changes": 138,
+              "repair": 47,
+              "harm": 33,
+              "logloss_gain_ci": [
+                -0.008647518938143748,
+                0.038811382821586436
+              ],
+              "top1_diff_points_ci": [
+                -0.8197282730743319,
+                8.94308943089431
+              ],
+              "grouped_direction_ba": 0.5561687815318759
+            },
+            "decaying": {
+              "top1": 0.3743169398907104,
+              "logloss": 1.3461873876337813,
+              "argmax_changes": 129,
+              "repair": 45,
+              "harm": 30,
+              "logloss_gain_ci": [
+                -0.006436921242107564,
+                0.032696464183131886
+              ],
+              "top1_diff_points_ci": [
+                -0.27548209366391185,
+                9.214092140921409
+              ],
+              "grouped_direction_ba": 0.5615655098608776
+            },
+            "prior_counts": {
+              "top1": 0.24863387978142076,
+              "logloss": 1.3767420924134486,
+              "argmax_changes": 266,
+              "repair": 64,
+              "harm": 95,
+              "logloss_gain_ci": [
+                -0.04440804110938516,
+                0.012558647766337664
+              ],
+              "top1_diff_points_ci": [
+                -18.703018792483007,
+                1.6304347826086956
+              ],
+              "grouped_direction_ba": 0.5
+            }
+          }
+        },
+        "2021": {
+          "n": 365,
+          "valid": 365,
+          "scores": {
+            "frozen": {
+              "top1": 0.26301369863013696,
+              "logloss": 1.41713094290812,
+              "argmax_changes": 0,
+              "repair": 0,
+              "harm": 0,
+              "logloss_gain_ci": [
+                0,
+                0
+              ],
+              "top1_diff_points_ci": [
+                0,
+                0
+              ],
+              "grouped_direction_ba": 0.5163432073544433
+            },
+            "constant": {
+              "top1": 0.29041095890410956,
+              "logloss": 1.4217562102757655,
+              "argmax_changes": 190,
+              "repair": 55,
+              "harm": 45,
+              "logloss_gain_ci": [
+                -0.02663980113760639,
+                0.018927533695803887
+              ],
+              "top1_diff_points_ci": [
+                -3.278688524590164,
+                9.318040837425675
+              ],
+              "grouped_direction_ba": 0.49752148050231326
+            },
+            "decaying": {
+              "top1": 0.27671232876712326,
+              "logloss": 1.4168696026433023,
+              "argmax_changes": 180,
+              "repair": 51,
+              "harm": 46,
+              "logloss_gain_ci": [
+                -0.01817021992724918,
+                0.02022566480021335
+              ],
+              "top1_diff_points_ci": [
+                -4.143646408839779,
+                7.901907356948229
+              ],
+              "grouped_direction_ba": 0.5034098419756053
+            },
+            "prior_counts": {
+              "top1": 0.3041095890410959,
+              "logloss": 1.3862540477488838,
+              "argmax_changes": 172,
+              "repair": 53,
+              "harm": 38,
+              "logloss_gain_ci": [
+                0.008273555348993168,
+                0.04944388922981849
+              ],
+              "top1_diff_points_ci": [
+                -2.783061594202898,
+                10.354930688941494
+              ],
+              "grouped_direction_ba": 0.5
+            }
+          }
+        },
+        "union": {
+          "n": 731,
+          "valid": 731,
+          "scores": {
+            "frozen": {
+              "top1": 0.2982216142270862,
+              "logloss": 1.3888086422532353,
+              "argmax_changes": 0,
+              "repair": 0,
+              "harm": 0,
+              "logloss_gain_ci": [
+                0,
+                0
+              ],
+              "top1_diff_points_ci": [
+                0,
+                0
+              ],
+              "grouped_direction_ba": 0.5228620580379374
+            },
+            "constant": {
+              "top1": 0.33105335157318744,
+              "logloss": 1.3827673401802567,
+              "argmax_changes": 328,
+              "repair": 102,
+              "harm": 78,
+              "logloss_gain_ci": [
+                -0.010609435412605058,
+                0.02256427522463424
+              ],
+              "top1_diff_points_ci": [
+                -0.5472331529989736,
+                7.3669849931787175
+              ],
+              "grouped_direction_ba": 0.5258386527230748
+            },
+            "decaying": {
+              "top1": 0.32558139534883723,
+              "logloss": 1.381480148890245,
+              "argmax_changes": 309,
+              "repair": 96,
+              "harm": 76,
+              "logloss_gain_ci": [
+                -0.006222273897817089,
+                0.020961465507426107
+              ],
+              "top1_diff_points_ci": [
+                -0.9803493325652084,
+                6.8212824010914055
+              ],
+              "grouped_direction_ba": 0.5326104999471833
+            },
+            "prior_counts": {
+              "top1": 0.2763337893296854,
+              "logloss": 1.3814915639557657,
+              "argmax_changes": 438,
+              "repair": 117,
+              "harm": 133,
+              "logloss_gain_ci": [
+                -0.012734511674046748,
+                0.027790983137528796
+              ],
+              "top1_diff_points_ci": [
+                -8.80360438194626,
+                4.808189655172411
+              ],
+              "grouped_direction_ba": 0.5
+            }
+          }
+        }
+      }
+    },
+    "signed_volume": {
+      "initial_train": 1074,
+      "updated": {
+        "frozen": 0,
+        "constant": 730,
+        "decaying": 730,
+        "prior_counts": 0
+      },
+      "eval": {
+        "2020": {
+          "n": 366,
+          "valid": 366,
+          "scores": {
+            "frozen": {
+              "top1": 0.319672131147541,
+              "logloss": 1.364937890794742,
+              "argmax_changes": 0,
+              "repair": 0,
+              "harm": 0,
+              "logloss_gain_ci": [
+                0,
+                0
+              ],
+              "top1_diff_points_ci": [
+                0,
+                0
+              ],
+              "grouped_direction_ba": 0.5005962391071701
+            },
+            "constant": {
+              "top1": 0.30327868852459017,
+              "logloss": 1.3610310794565235,
+              "argmax_changes": 136,
+              "repair": 36,
+              "harm": 42,
+              "logloss_gain_ci": [
+                -0.015135305228732434,
+                0.019584119600177655
+              ],
+              "top1_diff_points_ci": [
+                -7.923497267759563,
+                4.359673024523161
+              ],
+              "grouped_direction_ba": 0.5183152423176884
+            },
+            "decaying": {
+              "top1": 0.31693989071038253,
+              "logloss": 1.36082022877186,
+              "argmax_changes": 122,
+              "repair": 34,
+              "harm": 35,
+              "logloss_gain_ci": [
+                -0.010693667132946472,
+                0.016396962244395897
+              ],
+              "top1_diff_points_ci": [
+                -6.284153005464481,
+                5.738097911520321
+              ],
+              "grouped_direction_ba": 0.5157468277021862
+            },
+            "prior_counts": {
+              "top1": 0.24863387978142076,
+              "logloss": 1.3767420924134486,
+              "argmax_changes": 238,
+              "repair": 58,
+              "harm": 84,
+              "logloss_gain_ci": [
+                -0.05160816796817105,
+                0.026254051193176982
+              ],
+              "top1_diff_points_ci": [
+                -16.75933991482772,
+                2.717576412747304
+              ],
+              "grouped_direction_ba": 0.5
+            }
+          }
+        },
+        "2021": {
+          "n": 365,
+          "valid": 365,
+          "scores": {
+            "frozen": {
+              "top1": 0.27123287671232876,
+              "logloss": 1.402955315779432,
+              "argmax_changes": 0,
+              "repair": 0,
+              "harm": 0,
+              "logloss_gain_ci": [
+                0,
+                0
+              ],
+              "top1_diff_points_ci": [
+                0,
+                0
+              ],
+              "grouped_direction_ba": 0.5080514330349095
+            },
+            "constant": {
+              "top1": 0.28493150684931506,
+              "logloss": 1.4046400470902565,
+              "argmax_changes": 157,
+              "repair": 48,
+              "harm": 43,
+              "logloss_gain_ci": [
+                -0.018107287588034635,
+                0.014313357922455154
+              ],
+              "top1_diff_points_ci": [
+                -4.986844034290388,
+                7.377554457668984
+              ],
+              "grouped_direction_ba": 0.5245298323619539
+            },
+            "decaying": {
+              "top1": 0.27945205479452057,
+              "logloss": 1.4011709966606671,
+              "argmax_changes": 150,
+              "repair": 45,
+              "harm": 42,
+              "logloss_gain_ci": [
+                -0.011630512218013212,
+                0.014798118058578226
+              ],
+              "top1_diff_points_ci": [
+                -6.011340669211767,
+                7.104311699977541
+              ],
+              "grouped_direction_ba": 0.5162380580424202
+            },
+            "prior_counts": {
+              "top1": 0.3041095890410959,
+              "logloss": 1.3862540477488838,
+              "argmax_changes": 147,
+              "repair": 45,
+              "harm": 33,
+              "logloss_gain_ci": [
+                -0.0031963665732024095,
+                0.03502716259926759
+              ],
+              "top1_diff_points_ci": [
+                -1.9126993038401077,
+                8.64864864864865
+              ],
+              "grouped_direction_ba": 0.5
+            }
+          }
+        },
+        "union": {
+          "n": 731,
+          "valid": 731,
+          "scores": {
+            "frozen": {
+              "top1": 0.2954856361149111,
+              "logloss": 1.3839205995764274,
+              "argmax_changes": 0,
+              "repair": 0,
+              "harm": 0,
+              "logloss_gain_ci": [
+                0,
+                0
+              ],
+              "top1_diff_points_ci": [
+                0,
+                0
+              ],
+              "grouped_direction_ba": 0.5058551013324882
+            },
+            "constant": {
+              "top1": 0.29411764705882354,
+              "logloss": 1.3828057349781548,
+              "argmax_changes": 293,
+              "repair": 84,
+              "harm": 85,
+              "logloss_gain_ci": [
+                -0.011038099421512505,
+                0.012211925557132994
+              ],
+              "top1_diff_points_ci": [
+                -4.53312291216349,
+                4.1039671682626535
+              ],
+              "grouped_direction_ba": 0.5211191090588075
+            },
+            "decaying": {
+              "top1": 0.2982216142270862,
+              "logloss": 1.3809680130118251,
+              "argmax_changes": 272,
+              "repair": 79,
+              "harm": 77,
+              "logloss_gain_ci": [
+                -0.007151589245784951,
+                0.011900683832457864
+              ],
+              "top1_diff_points_ci": [
+                -4.132373895696779,
+                4.683357081789683
+              ],
+              "grouped_direction_ba": 0.5161241643653705
+            },
+            "prior_counts": {
+              "top1": 0.2763337893296854,
+              "logloss": 1.3814915639557657,
+              "argmax_changes": 385,
+              "repair": 103,
+              "harm": 117,
+              "logloss_gain_ci": [
+                -0.021678212421552684,
+                0.026045406908873674
+              ],
+              "top1_diff_points_ci": [
+                -8.276166604197902,
+                4.342074213910682
+              ],
+              "grouped_direction_ba": 0.5
+            }
+          }
+        }
+      }
+    }
+  }
+}
