@@ -1,0 +1,3 @@
+# Protocole H+1
+
+Rejouer le masque gelé « au moins deux émissions sur trois » du double seuil BTC. Sur 2020/21, randomiser avec 256 rotations dans des cellules mois × signe CUT × trois tranches de marge absolue CUT, seuils fixés sur TRAIN 2019. Même effectif d'activation par cellule, rapporter deux variantes : rotation des activations (nombre de décisions peut varier) et rotation des bascules (nombre exact de décisions modifiées, limité aux désaccords du correcteur). Évaluer BA et rang empirique face au vrai masque, compter la variété de placements. Aucun fit de sélecteur ni réserve, ne pas qualifier le ratio de p-value.
