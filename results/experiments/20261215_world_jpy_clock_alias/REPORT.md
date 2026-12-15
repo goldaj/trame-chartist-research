@@ -1,0 +1,7 @@
+# WORLD — un support identique peut masquer une heure d’avance
+
+La [spécification source HistData](https://www.histdata.com/f-a-q/data-files-detailed-specification/) impose EST fixe. Lui appliquer par erreur l’heure de New York donne **exactement autant de tokens par année** (5 118 en 2020, 4 349 en 2021), mais pas aux mêmes dates ni avec la même information. Sur les 8 951 origines en commun, 5 641 (63,02 %) utilisent une clôture future avec le fuseau erroné. C’est 100 % des origines conjointes à l’heure d’été et 0 % à l’heure d’hiver. Avec l’embargo d’une minute la dernière clôture réelle est alors à t+59 min. Le mot change dans 4 354/5 641 cas (77,18 %) en été et dans aucun des 3 310 cas conjoints en hiver. Un témoin réellement retardé d’une heure change aussi les mots en été (3 975/5 164, 76,98 % sur support triple), mais ne dépasse jamais t.
+
+Ce test n’invalide pas les précédents essais WORLD qui convertissaient déjà correctement les horodatages. Il montre qu’un audit du nombre de lignes seul ne certifie pas la causalité. Le futur essai BTC/USD–USD/JPY doit garder EST fixe, une fraîcheur explicite, un témoin retardé et un support commun. L’heure de réception historique n’est pas observée : l’embargo de 60 s est une hypothèse opérationnelle, pas une mesure de latence. Bid fournisseur, pas cours centralisé. Pas de score ni d’ajustement BTC. Aucun accès à la réserve.
+
+Rejeu : `python check.py <dossier contenant USDJPY-M1-{2020,2021}.zip>`. Empreintes dans le code, chiffres agrégés dans [metrics.json](metrics.json), [protocole gelé](PROTOCOL.md).
