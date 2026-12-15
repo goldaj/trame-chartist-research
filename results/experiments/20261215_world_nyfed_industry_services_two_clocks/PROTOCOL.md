@@ -1,0 +1,3 @@
+# WORLD : mesurer le décalage entre les deux enquêtes régionales NY Fed
+
+Audit de calendrier pré-2022, pas de fit. Transcrire les 12 paires 2021 dans le calendrier officiel. Comparer jointure à l’arrivée du premier rapport (témoin invalide) et jointure sur deux dates par source, en prenant minuit New York le lendemain de chaque date lorsqu’aucune preuve horaire publique n’est établie. Compter les dates et origines horaires à différence de colonnes observables. Vérifier les chiffres de tête de novembre et décembre dans les PDF liés et, si disponibles, distinguer changement de l’indice et climat/attentes. Ne pas retenir comme publication les horodatages internes PDF. Conserver secteur et zone distincts ; aucune conclusion de prédiction BTC ni accès à la réserve.
