@@ -1,0 +1,5 @@
+# GRAM — un token peut séparer annonce et révision
+
+Inspiré des révisions de métaux, sans utiliser de donnée réelle. Énumérer tous les historiques `a,b,c,a',b'` dans {−1,0,+1} : t1 annonce a ; t2 annonce b et révise a à a' ; t3 annonce c et révise b à b'. Le token est écrit au moment de la publication, sans modification du passé. Comparer (i) seul niveau de la dernière annonce, (ii) un entier égal à annonce + amplitude signée de la révision, (iii) token factorisé des deux champs. Quantifier l'alias des historiques, la taille et la longueur des alphabets pour ne pas confondre capacité et compression. La dernière observation c n’est jamais révisée dans cette simulation.
+
+Contrôle séparé : comparer le signe de variation de deux premières impressions consécutives à celui calculé depuis la série terminale ; compter divergence y compris apparition d’un zéro et opposition stricte. Ces scores sont des erreurs de reconstruction temporelle sous une grille uniforme, **pas** des probabilités de révisions ou une mesure prédictive de marché. Tester invariance des tokens déjà publiés lorsque des entrées futures sont modifiées. Aucune réserve ni acquisition marché.
