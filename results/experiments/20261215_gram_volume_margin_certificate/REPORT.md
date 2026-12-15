@@ -1,0 +1,7 @@
+# GRAM · Certifier le volume final ne certifie pas les frontières
+
+Sur 4 096 mots synthétiques, le nombre total de budgets franchis est robuste dans 2 053 cas, mais la **suite des dates** ne l'est que dans 120. Parmi les mots dont le total est robuste, **94,15 %** ont au moins une date de découpe qui peut changer (1 933/2 053). Le certificat par préfixe est exact sous une seule perturbation ±1 compatible avec des volumes positifs ou nuls : aux deux extrêmes, le compteur entier divise le cumul perturbé par le budget. Les deux bornes coïncident si et seulement si ce compteur est invariant à cette date. Chaque borne a été comparée à l’énumération.
+
+Une redistribution à total constant, elle, déplace les frontières dans 42 376 des 92 160 transferts d'une unité. Exemple : [3,1] → [4,0] conserve un seul budget de 4, mais le fait arriver une date plus tôt. Une heure close en retard pourrait donc rendre fragiles les dates même si les totaux de la journée concordent; c’est une implication méthodologique, pas un taux de révision de marché. Pas de score BTC.
+
+[Protocole](PROTOCOL.md) fixé à `9a842aa47c8a946e80114d17f62c24538f92bfce`, [mesures](metrics.json), [code](check.py), rejeu `python check.py`. Aucune réserve ouverte.
