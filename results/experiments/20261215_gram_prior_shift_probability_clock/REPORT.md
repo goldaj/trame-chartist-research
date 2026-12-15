@@ -1,0 +1,7 @@
+# GRAM : un score équilibré de direction n’est pas une probabilité
+
+Soit π la fréquence positive dans la loi avec laquelle on entraîne, et η la probabilité conditionnelle positive. Avec poids inverses de classe, l'optimum logistique est **h = η(1−π) / [η(1−π)+(1−η)π]**, soit `logit(h)=logit(η)−logit(π)`. Donc h>0,5 revient à η>π, pas à η>0,5. Réinsérer le prior π récupère η dans ce modèle idéal. Ce n'est pas une calibration automatique en régime différent ni une raison de remplacer un seuil opérationnel par π.
+
+Sur 361 couples (π,η), 72 ont des décisions strictement opposées entre le seuil équilibré et le seuil 0,5 de η. Exemple π=5 %, η=10 % : le score équilibré est 67,86 % ; le lire comme une probabilité brute ferait passer le Brier attendu de 0,09 à 0,424745. Pour tout score q, Brier attendu = η(1−η)+(q−η)² ; les 6 498 réinsertions d'un prior fictif incorrect donnent une pénalité positive sur la grille. Cela montre pourquoi une transformation utile pour classer peut être mauvaise pour la probabilité, même sans aucune erreur de code.
+
+Cette identité est populationnelle pour un modèle bien spécifié et un prior connu ; les seuils natifs TWIN peuvent varier par origine. Le [pilote logistique J+1](../20261215_d1_offset_balanced_loss/REPORT.md) ne prétend pas appliquer exactement cette correction ni prouver un gain de direction. [Protocole](PROTOCOL.md), [compteurs](metrics.json), rejeu `node check.js`.
