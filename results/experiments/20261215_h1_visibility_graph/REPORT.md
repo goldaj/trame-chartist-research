@@ -1,0 +1,7 @@
+# H1 · Le graphe reconstitue un ordre, sans gain directionnel
+
+Le graphe relie les clôtures qui se « voient » au-dessus des clôtures intercalées, et le contraire pour les creux. Retourner les seize clôtures du centre sans déplacer les quatre premières ni les quatre dernières change le graphe dans **8 758/8 759** fenêtres en 2020 et **8 755/8 759** en 2021. Le témoin préserve l’histogramme de prix et les extrémités ; les informations de base, dont le mouvement total réel, sont identiques entre bras.
+
+Le candidat fait **56,360 % contre 56,825 % CUT** en 2020 (180 corrections, 221 erreurs en plus) et **53,364 % contre 53,813 % CUT** en 2021 (167 corrections, 206 erreurs en plus). Les IC exploratoires appariés vs CUT sont [−0,898 ; −0,057] et [−0,811 ; −0,069] point. Face au témoin à centre retourné, **56,523 %** puis **53,161 %**, les IC traversent zéro ([−0,555 ; +0,220] et [−0,119 ; +0,504]). Le résumé commun sans graphe fait **56,761 %** et **53,512 %**.
+
+Le graphe code un ordre différent, mais son apport n’est pas utile ici. Pas de sélection sur le test, pas de réserve ni données individuelles. Rejouer depuis le checkout TRAME avec `PYTHONPATH=. python check.py`, un fil CPU. Les résultats par année ne remplacent pas le score global.
