@@ -1,0 +1,7 @@
+# GRAM — Une prime peut franchir un seuil sans que l’heure du franchissement soit connue
+
+Dans cette fixture, le prix local est connu et le change peut bouger de −1, 0 ou +1 à chaque pas. Sur **625 chemins du prix local × 81 chemins de change compatibles**, conserver le dernier taux comme s’il n’avait pas bougé émet **330 premiers passages**, tous **possibles mais non certifiés**. Le calcul exact n’en certifie aucun à l’instant et au signe près avec ces bornes. Il certifie le **signe seul** dans 16 chemins, sans certifier quand le niveau a été traversé.
+
+Exemple : quatre baisses locales de deux unités garantissent le passage baissier du niveau −3, mais au premier, deuxième ou troisième pas selon le change ; annoncer précisément le deuxième pas est arbitraire. Dans le contrôle positif avec un change effectivement connu sur les deux premières observations, la frontière à −3 est certifiée au deuxième pas, et les inconnues qui suivent ne la déplacent pas. Les **3 125 comparaisons** de préfixes à l’énumération indépendante passent.
+
+Retenir trois états possibles : **moment et signe connus**, **signe seul connu**, **encore ambigu**. C’est une règle de représentation, pas une mesure du marché ni un intervalle de change réel. Avant tout test de prime entre prix Shanghai et prix en USD, il faut une observation de change disponible à l’origine ou une incertitude documentée ; sans les deux, garder le champ manquant. Aucun score ni accès à la réserve. Rejeu `node check.js`. [Protocole](PROTOCOL.md) · [Code](check.js) · [Agrégats](metrics.json).
