@@ -1,0 +1,444 @@
+{
+  "source_pin": "bb273834004f506bf31118474e2c64ed73900c22b7b6d1f8ac4737fecd27d1f3",
+  "baseline_pin": "2d4af7ac7a48a61535d20cfbdf9a91afc4b4d0ead9b939890443b84b005db383",
+  "results": {
+    "2019": {
+      "n": 365,
+      "train": 710,
+      "active": 365,
+      "scores": {
+        "TWIN": {
+          "lower": 0.4878479461140596,
+          "ba": 0.5250030051688905,
+          "diff_trunk": 26,
+          "brier": 0.24931668919350014,
+          "repaired": 0,
+          "harmed": 0,
+          "ci_twin": [
+            0.0,
+            0.0
+          ],
+          "ci_continuous": [
+            -0.7042241387350083,
+            5.249153100933821
+          ],
+          "diff_continuous": 42
+        },
+        "trunk": {
+          "lower": 0.4917374675931829,
+          "ba": 0.5246724365909364,
+          "diff_trunk": 0,
+          "brier": 0.2491881194851917,
+          "repaired": 13,
+          "harmed": 13,
+          "ci_twin": [
+            -1.630464903555139,
+            1.7942097514236064
+          ],
+          "ci_continuous": [
+            -0.7500673617619494,
+            5.360146546477247
+          ],
+          "diff_continuous": 34
+        },
+        "grammar": {
+          "lower": 0.4945651846347202,
+          "ba": 0.5301568698160837,
+          "diff_trunk": 64,
+          "brier": 0.25167687958896795,
+          "repaired": 33,
+          "harmed": 31,
+          "ci_twin": [
+            -2.5007001405027722,
+            3.316722260036072
+          ],
+          "ci_continuous": [
+            -0.9446704396393488,
+            6.531021924464545
+          ],
+          "diff_continuous": 56
+        },
+        "continuous": {
+          "lower": 0.4630338148982358,
+          "ba": 0.5019082822454621,
+          "diff_trunk": 34,
+          "brier": 0.25048453903390505,
+          "repaired": 17,
+          "harmed": 25,
+          "ci_twin": [
+            -5.249153100933826,
+            0.704224138735004
+          ],
+          "ci_continuous": [
+            0.0,
+            0.0
+          ],
+          "diff_continuous": 0
+        },
+        "reverse": {
+          "lower": 0.4945651846347202,
+          "ba": 0.5301568698160837,
+          "diff_trunk": 64,
+          "brier": 0.25167687958896795,
+          "repaired": 33,
+          "harmed": 31,
+          "ci_twin": [
+            -2.5007001405027722,
+            3.316722260036072
+          ],
+          "ci_continuous": [
+            -0.9446704396393488,
+            6.531021924464545
+          ],
+          "diff_continuous": 56
+        }
+      },
+      "attribution": {
+        "n_switch": 64,
+        "repaired": 33,
+        "harmed": 31,
+        "brier_gain": -0.002488760103776254,
+        "brier_q": [
+          -0.003971472423446554,
+          -0.0012483402576570974
+        ],
+        "contribution_same": -0.002400283516602996,
+        "contribution_switch": -8.847658717325831e-05,
+        "brier_gain_switch_median": -0.0003588479430817557,
+        "brier_gain_switch_equal_or_better": 92,
+        "ba_switch_witness_median": 0.002659574468085107,
+        "ba_switch_equal_or_better": 202,
+        "oracle_two": 0.6150829426613775,
+        "oracle_three": 0.6288766678687342,
+        "oracle_grammar_vs_twin": 0.6152482269503545,
+        "oracle_trunk_vs_twin": 0.5607344632768362,
+        "repairs_grammar_unique": 25,
+        "repairs_trunk_unique": 5,
+        "same_only": {
+          "ba": 0.5246724365909364,
+          "brier": 0.2515884030017947
+        },
+        "switch_only": {
+          "ba": 0.5301568698160837,
+          "brier": 0.249276596072365
+        }
+      },
+      "freeze": {
+        "trunk": {
+          "coeff": "3ce04ac1618a7cabca682cffda53b2c27f823af2e4e84c71434e7893c3978189",
+          "feature_train": "731cb4faa530a2516143af4991a7ff3ed604f4de735cd6d834cd718dae27fdbd",
+          "cohort": "67bfe00334604bba5a209d3e20b6d9b18128fa74cb0b38676ccc1635b7555ec1"
+        },
+        "grammar": {
+          "coeff": "bb89793587567c24ee795b84c4a16a2f908d288eaabb113f80f65bd9b254461e",
+          "feature_train": "ba11920b76285731fe9def6a4781782a465bd955c7cd4a38fbf3fe9d73191781",
+          "cohort": "67bfe00334604bba5a209d3e20b6d9b18128fa74cb0b38676ccc1635b7555ec1"
+        },
+        "continuous": {
+          "coeff": "1262ddfd479a469ed6fe3ec70f7c64737eb02a08f33e872c9296b1420d74d2d8",
+          "feature_train": "b53d16938d910d9021e3d3a6ffef125e4415d7fc422be7222e9391c242a1de2a",
+          "cohort": "67bfe00334604bba5a209d3e20b6d9b18128fa74cb0b38676ccc1635b7555ec1"
+        },
+        "reverse": {
+          "coeff": "f30856321fe427b958ddb2d729c10a0e3ff5b961d60c3bbd346e0f7ee76f7500",
+          "feature_train": "7e51b133a5b29871eaf1fb5c004f7615a05911359d31fb77f177c4e0eee2d40a",
+          "cohort": "67bfe00334604bba5a209d3e20b6d9b18128fa74cb0b38676ccc1635b7555ec1"
+        }
+      },
+      "token_count": 17,
+      "zero_margin_pairs": 365
+    },
+    "2020": {
+      "n": 366,
+      "train": 1075,
+      "active": 366,
+      "scores": {
+        "TWIN": {
+          "lower": 0.5344527456956158,
+          "ba": 0.5665188809050603,
+          "diff_trunk": 14,
+          "brier": 0.24325712780322326,
+          "repaired": 0,
+          "harmed": 0,
+          "ci_twin": [
+            0.0,
+            0.0
+          ],
+          "ci_continuous": [
+            -5.892988371346933,
+            -0.675457978303508
+          ],
+          "diff_continuous": 17
+        },
+        "trunk": {
+          "lower": 0.5737179487179487,
+          "ba": 0.6009478672985782,
+          "diff_trunk": 0,
+          "brier": 0.24205651882651308,
+          "repaired": 13,
+          "harmed": 1,
+          "ci_twin": [
+            1.1641872255292671,
+            5.834516877594108
+          ],
+          "ci_continuous": [
+            -1.1571077498182822,
+            1.6882736556065512
+          ],
+          "diff_continuous": 7
+        },
+        "grammar": {
+          "lower": 0.5679440631739482,
+          "ba": 0.6009478672985782,
+          "diff_trunk": 20,
+          "brier": 0.24110124040017736,
+          "repaired": 19,
+          "harmed": 7,
+          "ci_twin": [
+            0.4736243633208424,
+            7.0376703146394926
+          ],
+          "ci_continuous": [
+            -2.2160048842781026,
+            2.960722282890527
+          ],
+          "diff_continuous": 21
+        },
+        "continuous": {
+          "lower": 0.5749695426714981,
+          "ba": 0.5985781990521326,
+          "diff_trunk": 7,
+          "brier": 0.2417313279006661,
+          "repaired": 14,
+          "harmed": 3,
+          "ci_twin": [
+            0.6754579783035067,
+            5.892988371346932
+          ],
+          "ci_continuous": [
+            0.0,
+            0.0
+          ],
+          "diff_continuous": 0
+        },
+        "reverse": {
+          "lower": 0.5679440631739482,
+          "ba": 0.6009478672985782,
+          "diff_trunk": 20,
+          "brier": 0.24110124040017736,
+          "repaired": 19,
+          "harmed": 7,
+          "ci_twin": [
+            0.4736243633208424,
+            7.0376703146394926
+          ],
+          "ci_continuous": [
+            -2.2160048842781026,
+            2.960722282890527
+          ],
+          "diff_continuous": 21
+        }
+      },
+      "attribution": {
+        "n_switch": 20,
+        "repaired": 10,
+        "harmed": 10,
+        "brier_gain": 0.000955278426335725,
+        "brier_q": [
+          -3.2822410108458954e-06,
+          0.0017359395139981298
+        ],
+        "contribution_same": 0.0008948474587293931,
+        "contribution_switch": 6.0430967606332016e-05,
+        "brier_gain_switch_median": 2.8027680811172135e-06,
+        "brier_gain_switch_equal_or_better": 139,
+        "ba_switch_witness_median": -0.002369668246445498,
+        "ba_switch_equal_or_better": 228,
+        "oracle_two": 0.6280691025837029,
+        "oracle_three": 0.6280691025837029,
+        "oracle_grammar_vs_twin": 0.6201039596391988,
+        "oracle_trunk_vs_twin": 0.604173673750191,
+        "repairs_grammar_unique": 9,
+        "repairs_trunk_unique": 3,
+        "same_only": {
+          "ba": 0.6009478672985782,
+          "brier": 0.2411616713677837
+        },
+        "switch_only": {
+          "ba": 0.6009478672985782,
+          "brier": 0.24199608785890678
+        }
+      },
+      "freeze": {
+        "trunk": {
+          "coeff": "5306cb13e2fdfe1fdb054c47c88a03bac591c0d5a715787482396cc1f1373cba",
+          "feature_train": "23e8a589ca34f58ed526fc9a26d7e3b1cb04c1a38e5ec01bf14fd08d6c3b65cf",
+          "cohort": "3384043ef5222a7d2d878a0f749c44c1f81ed0cfd0868d09ebc005ed541086cc"
+        },
+        "grammar": {
+          "coeff": "d850d46acd9d7610ec170e14ba32745d7cba3887084e08ef68ff73c28a3c940b",
+          "feature_train": "758564c0aea24c7b5e1526f5cee1e6680a9159ea8ad5b6e2e8b01c0bb7a9b595",
+          "cohort": "3384043ef5222a7d2d878a0f749c44c1f81ed0cfd0868d09ebc005ed541086cc"
+        },
+        "continuous": {
+          "coeff": "bef0cc5c3a8eae3879b4f424b41baee79a971ba57a267895a92d00bd20bfb3b4",
+          "feature_train": "789d3b4105032be40be898aefada2a585077b9029d4209e3fc0e924066b7d2bc",
+          "cohort": "3384043ef5222a7d2d878a0f749c44c1f81ed0cfd0868d09ebc005ed541086cc"
+        },
+        "reverse": {
+          "coeff": "d07007c84180668b1cfd73bcad9a91c5a0c7cf249792eb7d75b2c184fac356e0",
+          "feature_train": "73fb294793087f595e068486acd9761f3a3bb554a9bde89ca98985467e0e3f00",
+          "cohort": "3384043ef5222a7d2d878a0f749c44c1f81ed0cfd0868d09ebc005ed541086cc"
+        }
+      },
+      "token_count": 19,
+      "zero_margin_pairs": 366
+    },
+    "2021": {
+      "n": 365,
+      "train": 1441,
+      "active": 365,
+      "scores": {
+        "TWIN": {
+          "lower": 0.5263378879821083,
+          "ba": 0.5569759057862165,
+          "diff_trunk": 35,
+          "brier": 0.2499109546486081,
+          "repaired": 0,
+          "harmed": 0,
+          "ci_twin": [
+            0.0,
+            0.0
+          ],
+          "ci_continuous": [
+            0.2886600393825827,
+            5.797521621962095
+          ],
+          "diff_continuous": 37
+        },
+        "trunk": {
+          "lower": 0.5052046353019216,
+          "ba": 0.5267529892447276,
+          "diff_trunk": 0,
+          "brier": 0.24943286117541483,
+          "repaired": 12,
+          "harmed": 23,
+          "ci_twin": [
+            -5.613239558691795,
+            -0.2685705892227641
+          ],
+          "ci_continuous": [
+            -1.906617961457376,
+            1.6860615027802979
+          ],
+          "diff_continuous": 16
+        },
+        "grammar": {
+          "lower": 0.5067062754269592,
+          "ba": 0.5407979330649522,
+          "diff_trunk": 35,
+          "brier": 0.2498114315576286,
+          "repaired": 21,
+          "harmed": 27,
+          "ci_twin": [
+            -4.8856895687871935,
+            1.6395399786482479
+          ],
+          "ci_continuous": [
+            -1.34653767909859,
+            4.440267335004155
+          ],
+          "diff_continuous": 31
+        },
+        "continuous": {
+          "lower": 0.4960281643169187,
+          "ba": 0.5267529892447276,
+          "diff_trunk": 16,
+          "brier": 0.24996436942328978,
+          "repaired": 13,
+          "harmed": 24,
+          "ci_twin": [
+            -5.797521621962099,
+            -0.28866003938258467
+          ],
+          "ci_continuous": [
+            0.0,
+            0.0
+          ],
+          "diff_continuous": 0
+        },
+        "reverse": {
+          "lower": 0.5067062754269592,
+          "ba": 0.5407979330649522,
+          "diff_trunk": 35,
+          "brier": 0.2498114315576286,
+          "repaired": 21,
+          "harmed": 27,
+          "ci_twin": [
+            -4.8856895687871935,
+            1.6395399786482479
+          ],
+          "ci_continuous": [
+            -1.34653767909859,
+            4.440267335004155
+          ],
+          "diff_continuous": 31
+        }
+      },
+      "attribution": {
+        "n_switch": 35,
+        "repaired": 20,
+        "harmed": 15,
+        "brier_gain": -0.00037857038221374216,
+        "brier_q": [
+          -0.001601471457419655,
+          0.0011176094040338017
+        ],
+        "contribution_same": -0.0006163136361193831,
+        "contribution_switch": 0.00023774325390564096,
+        "brier_gain_switch_median": 2.2611044004280862e-05,
+        "brier_gain_switch_equal_or_better": 61,
+        "ba_switch_witness_median": 0.00267379679144385,
+        "ba_switch_equal_or_better": 7,
+        "oracle_two": 0.5818512287448177,
+        "oracle_three": 0.622769332452082,
+        "oracle_grammar_vs_twin": 0.6146127501051493,
+        "oracle_trunk_vs_twin": 0.5897374271465481,
+        "repairs_grammar_unique": 12,
+        "repairs_trunk_unique": 3,
+        "same_only": {
+          "ba": 0.5267529892447276,
+          "brier": 0.25004917481153427
+        },
+        "switch_only": {
+          "ba": 0.5407979330649522,
+          "brier": 0.24919511792150922
+        }
+      },
+      "freeze": {
+        "trunk": {
+          "coeff": "e2e7433e067f6300b05052c658bb41810b66922ec442184e2b68fced635d5b0b",
+          "feature_train": "1d61078f80868b3fa37042ae48c9f6def9f9349e26914263f1307464507334fc",
+          "cohort": "485b02b6f21042e2b7ea3b6b3fae78041c093a55ddb69b78c4a99a9b66e47652"
+        },
+        "grammar": {
+          "coeff": "754bb80ba95485476ccbb445bd191e985aa44f5ff49c9bd208f430957de81741",
+          "feature_train": "347b8bdc66d1303849ede68907c5c93cc73ccba0222c36d561488c382b65f713",
+          "cohort": "485b02b6f21042e2b7ea3b6b3fae78041c093a55ddb69b78c4a99a9b66e47652"
+        },
+        "continuous": {
+          "coeff": "d0d33a35cd52522e75116897e267cd07149b25cd386449ab217d3076ba3138fa",
+          "feature_train": "65a47d72c87f9eadc0bf749372d53f7ede73de07ab24c6fd84324dcc5c6ad5ac",
+          "cohort": "485b02b6f21042e2b7ea3b6b3fae78041c093a55ddb69b78c4a99a9b66e47652"
+        },
+        "reverse": {
+          "coeff": "2def1e0fe1ca379e9fc3c489a315a5d2227c58be128e66882636ca6317b25a1f",
+          "feature_train": "6fd570b1cf8559d5480fce2b511576520fd2711404e7d24c1ca91ad6efca3bbd",
+          "cohort": "485b02b6f21042e2b7ea3b6b3fae78041c093a55ddb69b78c4a99a9b66e47652"
+        }
+      },
+      "token_count": 18,
+      "zero_margin_pairs": 365
+    }
+  }
+}
