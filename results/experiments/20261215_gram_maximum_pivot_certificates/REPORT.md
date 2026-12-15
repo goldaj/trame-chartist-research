@@ -1,0 +1,5 @@
+# GRAM · Un maximum provisoire n’est pas une frontière
+
+Exhaustif sur **117 649** phrases de six mouvements bornés. Le chemin tout nul n'émet rien. Déclencher au premier mouvement d'amplitude 2 émet tôt dans 115 948 cas, mais **43 564** de ces annonces ne désignent pas le pivot final (37,57 %). Attendre le premier symbole d'amplitude 3 certifie la présence du premier maximum final pour **95 774** phrases avant leur fin, sans erreur sur cet alphabet. Le témoin à même nombre d'émissions par profondeur, choisissant le meilleur mouvement déjà vu sans exiger la borne, ne tombe juste qu'à **61,92 %** des annonces. Attendre la clôture émet toujours le pivot final, sans avance.
+
+La garantie est triviale une fois une borne connue : personne ne peut ultérieurement la dépasser et la règle garde le premier maximum. C'est pour cela qu'il faut encoder séparément *pivot provisoire*, *premier symbole saturant* et *pivot maximal du prix à la clôture*. Le symbole saturant n'atteste pas que le prix réel ne bougera pas plus loin; ne pas généraliser à une bougie de marché ouverte. Aucun estimateur BTC n'a été testé.
