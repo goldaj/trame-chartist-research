@@ -1,0 +1,3 @@
+# Automate causal, événements absorbés mais trajectoires encore vivantes
+
+Rejouer les 729 mots du test précédent, avec/sans trou et bornes de vitesse 0,1,2 / seuils 2,3. Avant de voir le point suivant, conserver par dernière valeur atteignable soit l'origine active, soit le masque des premiers événements déjà survenus. Comparer à l'algorithme de filtrage arrière et mesurer le nombre de mots dont on peut figer en temps réel la valeur (une seule première traversée possible et absence d'état ouvert). Contrôle : prolongements incompatibles doivent signaler un conflit de modèle, pas réécrire un token. Mesurer bits et insertions sans conclure sur temps CPU ni BTC.
