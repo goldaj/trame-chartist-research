@@ -1,0 +1,5 @@
+# WORLD · Pourquoi les étiquettes USD/JPY divergent entre horloges
+
+Rejouer les paires 2021 du [contrôle Tokyo/New York](../20261215_world_usdjpy_two_close_clocks/REPORT.md), archives et présence d’ancre identiques, sans aucun fit ni changement de cible. Appliquer le [contrôle GRAM cœur/bords](../20261215_gram_clock_overlap_label/REPORT.md). Isoler dates appariées dont les deux fenêtres ont chacune exactement 24 heures et un vrai recouvrement. Contrôle secondaire strict : toutes les minutes dans l’union des fenêtres présentes ; ne pas lisser ou remplir les trous. Conserver aussi effectif et désaccord des paires non égalisées (p. ex. week-end), sans mélanger groupes.
+ 
+Calculer L, C, R sur log-bid aux quatre extrémités, vérifier identité additive, compter désaccord, désaccord hors zéros, présence de deux bords opposés et règle de dominance par |C|. Ventiler |C| en cas dominant/non-dominant sans transformer les extrémités futures en signal ni sélectionner les exemples pour entraîner un modèle. Aucun prix/cas, réserve ou score BTC.
