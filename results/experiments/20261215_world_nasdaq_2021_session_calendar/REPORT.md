@@ -1,0 +1,7 @@
+# WORLD : le vrai calendrier Nasdaq 2021 change l’âge sur 15 jours BTC
+
+Le [calendrier Nasdaq 2021, p. 1](https://www.nasdaqtrader.com/content/technicalsupport/2021tradingcalendar.pdf) donne 9 fermetures complètes et le 26 novembre comme séance écourtée. Cela fait 252 séances ouvertes sur 261 jours de semaine. Les [avis de Noël](https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2020-85) et [Juneteenth](https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2021-45) fixent deux pièges : le 1er janvier 2021 est fermé ; les 18 et 21 juin sont restés ouverts malgré le nouveau jour férié fédéral. La séance du vendredi 26 novembre, à clôture écourtée, reste bien une séance.
+
+Pour 365 origines BTC à minuit UTC avec date de séance strictement antérieure, remplacer le simple lundi–vendredi par ce calendrier change l'âge de la dernière clôture prévue dans **15 cas (4,11 %)**. Le maximum passe de trois à quatre jours, avec huit origines à quatre jours. Exemple : lundi 5 avril, âge nominal 3, âge du calendrier 4, car le vendredi 2 avril est fermé. La liste agrégée par âge et les dates calculées sont dans [metrics.json](metrics.json).
+
+Ce contrôle ne restaure aucune série de cours et n'atteste aucune heure réelle de réception. Il documente où une différence d'âge a un sens, distinct d’un biais de calendrier nominal. Pour tester une variable millésimée, il faudrait épingler aussi les confirmations de séance historiques hors de 2021. Pas de score. [Protocole](PROTOCOL.md), rejeu `node check.js`.
