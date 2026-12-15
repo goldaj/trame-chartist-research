@@ -1,0 +1,3 @@
+# BTC J+1 — Normalisation du change par temps écoulé
+
+La normalisation par racine carrée de jours fait **50,31 % / 54,93 % / 56,14 %** en 2019/20/21, contre **48,96 % / 54,10 % / 56,16 %** pour les mêmes rendements bruts et **52,22 % / 56,70 % / 55,84 % TWIN**. Le témoin à espacements permutés dépasse la racine en 2020. En 2021 le brut et la racine dépassent localement TWIN d'environ 0,3 point, avec des IC95 contenant largement zéro. Pas de gain répliqué et aucun avantage attribuable à la normalisation. Le contrôle UTC a passé. Rejeu `python check.py CHECK_GAP CHECK_TIPS EUR_CSV TWIN_NPZ` à un fil ; 729 cas TRAIN, réserve intacte.
