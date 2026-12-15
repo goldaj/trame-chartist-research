@@ -1,0 +1,5 @@
+# VALID — vérifier en 2019 l'alphabet signé à J+1
+
+Conserver exactement le [candidat publié](../20261215_d1_signed_rank_price_summary/REPORT.md), sans le réentraîner sur un futur de 2019. Fenêtre MONITOR ajoutée déclarée : année civile 2019 (365 origines BTC/USD), TRAIN prédictif 2017–18 avec les mêmes 20 jours d’embargo et seuil natif TWIN. Les années 2020/21 ne servent qu'à vérifier la reproduction des métriques précédentes. Comparer les mêmes bras 5/9 globaux et signés et le résumé normalisé ; aucun choix du bras a posteriori, pas de test sur 2022–26.
+
+Mesures : BA, Brier, corrections et dégradations, IC mensuel de gain apparié, borne basse unilatérale exploratoire 95 % de BA (1 200 tirages mensuels, graine du pilote), et plafond exact TWIN + candidat signé à deux choix avec connaissance des réponses par pli. Il ne valide pas un routeur. Comparer 2019 même cohorte et vérifier chiffres 2020/21 ; aucune publication de sorties unitaires. Les résultats constituent une réplication historique exploratoire, pas une réserve confirmatoire. UTC, empreintes et un fil CPU sous verrou VALID (60 s).
