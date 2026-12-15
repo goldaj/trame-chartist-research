@@ -1,0 +1,3 @@
+# D1 — Diversité incrémentale après contrôle des rendements
+
+Rejouer les neuf experts volume/capacité et trois bras d’excursions de la dernière étude D1 sur les mêmes origines/étiquettes et seuils 2020/21. TWIN inclus, dédupliquer décisions identiques. Mesurer oracle exact par origine (avec réponse) du menu de référence, puis corrections uniques de chaque bras et de leur union, d'abord en ajout au menu et ensuite au-delà du bras rendements sans grammaire. Comparer à l'ajout du seul témoin permuté et distinguer le nombre d'erreurs théoriquement accessibles du score causal. Préciser combien de cas additionnels subsistent par année et classe. Aucun nouveau fit hors relecture gelée, sélection ni ouverture de réserve.
