@@ -1,0 +1,3 @@
+# Protocole J+1
+
+Même jeu fixe BTC pré-2022 et mêmes paramètres que l’ordre par intervalles. OHLC seul, ordre non certifié codé par signe seul, signe d’ordre certifié seul et rotation certifiée de huit pas, un champ en plus d’OHLC pour chaque bras. Les cas indéterminés sont encodés par zéro, pas de fit ou de repli différent. Comparer à TWIN ainsi qu’au mot signe+largeurs déjà publié. Vérifier minuit, que les ordres certifiés ne contredisent jamais la date exacte, et bootstrap mensuel apparié. Réserve fermée.
