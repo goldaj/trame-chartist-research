@@ -1,0 +1,7 @@
+# J+1 — Un taux d’amplitude récent suffit-il ?
+
+Le [test factorisé](../20261215_d1_preq_twin_factorization/REPORT.md) a montré un gain de token exact sur Intervalles au seuil médian ancien. Avant d’attribuer ce gain à la grammaire, comparer un simple compteur des amplitudes fortes et faibles séparé par sens. Même cible à quatre classes, même seuil médian figé sur TRAIN, mêmes scores TWIN pour le sens, mêmes 730 et 731 périodes UTC évaluées en 2018–19 et 2020–21, Intervalles et Volume signé.
+
+Références : taux conditionnels TRAIN seuls ; grammaire gelée et en ligne du pilote parent ; nouveau témoin taux conditionnels sur les 90 derniers jours calendaires dont la cible est arrivée (lissage +1 par classe). Même univers d’étiquettes admissibles à l’apprentissage, aucune cible future ni imputation. Ordre : prévoir, noter puis apprendre à disponibilité. Une seule fenêtre de 90 jours, préfixée avant les résultats. La fenêtre compte des jours physiques et non un nombre optimisé de retours.
+
+Test principal : grammaire en ligne contre ce témoin, log-loss conditionnelle puis top-1 exact, deltas appariés par blocs mensuels et 2 000 rééchantillonnages déjà documentés. Publier couverture et vérifier que les décisions TWIN du signe ne changent jamais. Aucun choix de fenêtre, seuil, période ou grammaire après mesure, aucune réserve (2022–26), prix, ordre ou conséquence financière. Un CPU, verrou D1, limite 60 s.
