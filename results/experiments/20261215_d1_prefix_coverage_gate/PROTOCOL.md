@@ -1,0 +1,3 @@
+# Protocole J+1
+
+Rejouer les prédictions TWIN et ordre filtré p95 du pilote préfixe J+1 sans nouveau fit, avec validation minuit. Activer le correcteur uniquement quand le filtre s’exprime ; ajouter un bras limité à une marge TWIN absolue en logit inférieure à la médiane des deux premières années 2017–2018 (pas d’estimation sur 2019–2021). Rotations rétrospectives de sept dates dans chaque mois en témoins d’effectifs égaux, ne pas les présenter comme des prédictions. BA, Brier, corrections et dégâts, IC des écarts. Réserve fermée.
