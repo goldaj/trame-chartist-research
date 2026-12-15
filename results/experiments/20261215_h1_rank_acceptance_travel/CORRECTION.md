@@ -1,0 +1,1 @@
+Le rééchantillonnage du rapport d'origine était **hebdomadaire** et non mensuel. Les estimations ponctuelles et les comptes sont inchangés. Voir [le rejeu mensuel et les intervalles corrigés](../20261215_h1_excursion_monthly_replay/REPORT.md).
