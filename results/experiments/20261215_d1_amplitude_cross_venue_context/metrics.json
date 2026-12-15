@@ -1,0 +1,185 @@
+{
+  "UTC_fixture": {
+    "2019-01-02": {
+      "correct": 7,
+      "missing_rejected": true,
+      "uses_future": false,
+      "wrong_clock": 100
+    },
+    "2020-03-08": {
+      "correct": 7,
+      "missing_rejected": true,
+      "uses_future": false,
+      "wrong_clock": 100
+    },
+    "2021-11-07": {
+      "correct": 7,
+      "missing_rejected": true,
+      "uses_future": false,
+      "wrong_clock": 100
+    }
+  },
+  "sources": {
+    "BTCUSDT-1h-2020-01.zip": "4ef7fa698b6821493f4c8317bc616d48bcdf5951d32fe6e40aaa7608886e51ca",
+    "BTCUSDT-1h-2020-02.zip": "0189065a1b789825448530cb3fdddcefa45ca13b0a6bca181f358c72d3a6d5e6",
+    "BTCUSDT-1h-2020-03.zip": "cc36c481c31ef93115d96b5a7045ec2ef737e5339546d6688cb1f677526c6787",
+    "BTCUSDT-1h-2020-04.zip": "4f08d13c81cadf8d5fc7afcd0924d084d2f81c7d004323812e7508ad135f89e7",
+    "BTCUSDT-1h-2020-05.zip": "1559b30329851938a54e6782cd28dcbf34ec27a6cc82132250db9a357f4eaf5a",
+    "BTCUSDT-1h-2020-06.zip": "2ccf45a7307e09dec1fd3622d54057e7e44371bf70a8be1030687f654341799e",
+    "BTCUSDT-1h-2020-07.zip": "378b83c163c8d315075189b039b027d705c3ae225461f04c1226569a4edfcb99",
+    "BTCUSDT-1h-2020-08.zip": "3b4fbdfe798389a1317e333772f176bce711856d87e68c1b77f09631b0cf4b84",
+    "BTCUSDT-1h-2020-09.zip": "46f236c7cd38d72d4a37e80a45e357e7bec48bc89cc6a36c0c17ceb92ce8d101",
+    "BTCUSDT-1h-2020-10.zip": "72fe011922ace0851a44ffa51327d75545212a7e8179867d514a5934ce93a6e0",
+    "BTCUSDT-1h-2020-11.zip": "c3f3548fd082f0fa63d2138a5aca3b572729f6351de8a20c895a80acd3ae395b",
+    "BTCUSDT-1h-2020-12.zip": "c880c8e76e2dbcbed04bc1ddd549949a94a4314520dc1f1becbd881453aa5ede",
+    "BTCUSDT-1h-2021-01.zip": "a2fa12bec12d942e58dbc7fb223973bd2173dfccf8e09edc501bda40b3c3638e",
+    "BTCUSDT-1h-2021-02.zip": "8cd20f5058dc7585cfa874a3ab0e5fd0096f369c182d8fda80dc16495050e018",
+    "BTCUSDT-1h-2021-03.zip": "748783e9715835dd334fbc0cbbff0518962ebbcbe0430acb65f2f506193bad2d",
+    "BTCUSDT-1h-2021-04.zip": "e5a33803814e6771c4c85e8f2e28e90e46d40f14ca3180a8c10c305cf07fab74",
+    "BTCUSDT-1h-2021-05.zip": "728503d417904afff17b403e66f74c18ed0067d3f8e4215130c8a97180c9fccc",
+    "BTCUSDT-1h-2021-06.zip": "9ea9585cf2c938044d2d1b613f451ff9482bd7d2a38da2c9d22cf0c9f00f65ac",
+    "BTCUSDT-1h-2021-07.zip": "993a88728e31b4c4e6f3b28442ab251de5ee434fe06865e1b57063a4f91fc8d9",
+    "BTCUSDT-1h-2021-08.zip": "5cadb462255761842326a2c4b5fe2a91c8a2135c3ba6dd5f0969877f0722f4be",
+    "BTCUSDT-1h-2021-09.zip": "0d344f8ab39d910c148b89fada91256afcb3e8b20eb812ebc158ac8ac527ea07",
+    "BTCUSDT-1h-2021-10.zip": "8065fe2ddd9992398b49fb76e83a60e51392e1ecd4b46c438c075d3e5f6e2291",
+    "BTCUSDT-1h-2021-11.zip": "64d376e949c3518c3b526cac41322114a2e7287395e9089f0da34e25079c2940",
+    "BTCUSDT-1h-2021-12.zip": "b01133a69b22aa7904742a06a892ff3811152377f61e23977051a937afe2fbaa"
+  },
+  "rejected_nonstandard_close": {
+    "BTCUSDT-1h-2020-02.zip": 1,
+    "BTCUSDT-1h-2020-03.zip": 1,
+    "BTCUSDT-1h-2020-12.zip": 1,
+    "BTCUSDT-1h-2021-02.zip": 1,
+    "BTCUSDT-1h-2021-04.zip": 1,
+    "BTCUSDT-1h-2021-08.zip": 1,
+    "BTCUSDT-1h-2021-12.zip": 1
+  },
+  "2021-01-01": {
+    "n": 181,
+    "covered": 181,
+    "state_equal": 178,
+    "stats": {
+      "freq": {
+        "RPS": 0.2008639502762431,
+        "logloss": 1.5674954130325214
+      },
+      "BITSTAMP": {
+        "RPS": 0.20467808830518844,
+        "logloss": 1.6098958826330834
+      },
+      "BINANCE": {
+        "RPS": 0.20473052101583422,
+        "logloss": 1.6094797221594765
+      },
+      "BINANCE_LAG7": {
+        "RPS": 0.20360992427234453,
+        "logloss": 1.6132382855433016
+      },
+      "fusion": {
+        "RPS": 0.2046600545606172,
+        "logloss": 1.608966487084057
+      }
+    },
+    "contrasts": {
+      "freq>BINANCE": {
+        "gain": -0.0038665707395911498,
+        "CI": [
+          -0.007226786640455402,
+          -0.0009568182234554077
+        ]
+      },
+      "freq>BITSTAMP": {
+        "gain": -0.0038141380289453616,
+        "CI": [
+          -0.007184823922464208,
+          -0.0011043448878433467
+        ]
+      },
+      "BITSTAMP>fusion": {
+        "gain": 0.000018033744571250207,
+        "CI": [
+          -0.00030622088895088215,
+          0.0002707009072770061
+        ]
+      },
+      "BINANCE_LAG7>BINANCE": {
+        "gain": -0.0011205967434897506,
+        "CI": [
+          -0.0034721854690745887,
+          0.001027976892773353
+        ]
+      },
+      "BITSTAMP>BINANCE": {
+        "gain": -0.00005243271064578919,
+        "CI": [
+          -0.0007157274744977078,
+          0.0004910070407884087
+        ]
+      }
+    }
+  },
+  "2021-07-01": {
+    "n": 184,
+    "covered": 184,
+    "state_equal": 172,
+    "stats": {
+      "freq": {
+        "RPS": 0.19708070652173912,
+        "logloss": 1.6003632244365245
+      },
+      "BITSTAMP": {
+        "RPS": 0.2018554575740023,
+        "logloss": 1.6425565698536357
+      },
+      "BINANCE": {
+        "RPS": 0.20210904106192154,
+        "logloss": 1.6451769354466366
+      },
+      "BINANCE_LAG7": {
+        "RPS": 0.1980375431786839,
+        "logloss": 1.6406265758643166
+      },
+      "fusion": {
+        "RPS": 0.2017977867834522,
+        "logloss": 1.6417296514314315
+      }
+    },
+    "contrasts": {
+      "freq>BINANCE": {
+        "gain": -0.0050283345401823856,
+        "CI": [
+          -0.008619523273459245,
+          -0.00034559162970532127
+        ]
+      },
+      "freq>BITSTAMP": {
+        "gain": -0.004774751052263151,
+        "CI": [
+          -0.008295792584807869,
+          -0.0009945455068369928
+        ]
+      },
+      "BITSTAMP>fusion": {
+        "gain": 0.00005767079055007438,
+        "CI": [
+          -0.0004704698162395779,
+          0.0006127150158337679
+        ]
+      },
+      "BINANCE_LAG7>BINANCE": {
+        "gain": -0.004071497883237624,
+        "CI": [
+          -0.009586882428972668,
+          0.00282071738896635
+        ]
+      },
+      "BITSTAMP>BINANCE": {
+        "gain": -0.0002535834879192346,
+        "CI": [
+          -0.0017377169292143823,
+          0.0011007052413089127
+        ]
+      }
+    }
+  }
+}
