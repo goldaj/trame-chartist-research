@@ -1,0 +1,474 @@
+{
+  "2018": {
+    "coverage": {
+      "total": 17520,
+      "scored": 17520
+    },
+    "result": {
+      "recurrence": {
+        "amplitude_train": {
+          "top1": 0.27351598173515984,
+          "logloss": 1.373112551860356,
+          "sign_logloss": 0.6801796834748577,
+          "conditional_logloss": 0.6929328683854984,
+          "top1_delta_ci": [
+            -18.727430555555554,
+            -12.900530007904248
+          ],
+          "logloss_gain_ci": [
+            -0.16134158705474302,
+            -0.0952642405123464
+          ],
+          "direction_ba": 57.26824636794602,
+          "mode_changes_vs_native_dir": 1151
+        },
+        "CUT_frozen": {
+          "top1": 0.43167808219178083,
+          "logloss": 1.246302606778182,
+          "sign_logloss": 0.6801796834748577,
+          "conditional_logloss": 0.5661229233033243,
+          "top1_delta_ci": [
+            0,
+            0
+          ],
+          "logloss_gain_ci": [
+            0,
+            0
+          ],
+          "direction_ba": 57.26824636794602,
+          "mode_changes_vs_native_dir": 1158
+        },
+        "CUT_online": {
+          "top1": 0.43190639269406395,
+          "logloss": 1.2165731076546884,
+          "sign_logloss": 0.6801796834748577,
+          "conditional_logloss": 0.5363934241798306,
+          "top1_delta_ci": [
+            -0.4212637361607712,
+            0.49701853061986545
+          ],
+          "logloss_gain_ci": [
+            0.012465866790734753,
+            0.048290971251491045
+          ],
+          "direction_ba": 57.26824636794602,
+          "mode_changes_vs_native_dir": 1303
+        },
+        "recentred_frozen": {
+          "top1": 0.4343036529680365,
+          "logloss": 1.2459289694610567,
+          "sign_logloss": 0.6798060461577324,
+          "conditional_logloss": 0.5661229233033243,
+          "top1_delta_ci": [
+            -0.0510951600398096,
+            0.6033697632058288
+          ],
+          "logloss_gain_ci": [
+            -0.00009830797379349679,
+            0.0008395286980355267
+          ],
+          "direction_ba": 57.26824636794602,
+          "mode_changes_vs_native_dir": 748
+        },
+        "recentred_online": {
+          "top1": 0.43253424657534245,
+          "logloss": 1.2161994703375631,
+          "sign_logloss": 0.6798060461577324,
+          "conditional_logloss": 0.5363934241798306,
+          "top1_delta_ci": [
+            -0.3819736154067289,
+            0.5871136329664548
+          ],
+          "logloss_gain_ci": [
+            0.012892587757271494,
+            0.04859649818935881
+          ],
+          "direction_ba": 57.26824636794602,
+          "mode_changes_vs_native_dir": 871
+        },
+        "frozen": {
+          "top1": 0.38567351598173516,
+          "logloss": 1.2579641703668485,
+          "sign_logloss": 0.6918412470635243,
+          "conditional_logloss": 0.5661229233033243,
+          "top1_delta_ci": [
+            -5.458116475401246,
+            -3.7505557455540357
+          ],
+          "logloss_gain_ci": [
+            -0.014162037769301233,
+            -0.009161563257430026
+          ],
+          "direction_ba": 51.472562306933426,
+          "mode_changes_vs_native_dir": 1283
+        },
+        "decaying": {
+          "top1": 0.4156392694063927,
+          "logloss": 1.2239313917742578,
+          "sign_logloss": 0.6875379675944273,
+          "conditional_logloss": 0.5363934241798307,
+          "top1_delta_ci": [
+            -2.2581439047998915,
+            -0.9156078296703304
+          ],
+          "logloss_gain_ci": [
+            0.00514369613205638,
+            0.04089101257328568
+          ],
+          "direction_ba": 55.208504776302014,
+          "mode_changes_vs_native_dir": 479
+        }
+      },
+      "motion": {
+        "amplitude_train": {
+          "top1": 0.27351598173515984,
+          "logloss": 1.373112551860356,
+          "sign_logloss": 0.6801796834748577,
+          "conditional_logloss": 0.6929328683854984,
+          "top1_delta_ci": [
+            -18.63329343365253,
+            -12.774349525128613
+          ],
+          "logloss_gain_ci": [
+            -0.16115895496110758,
+            -0.09518921622306924
+          ],
+          "direction_ba": 57.26824636794602,
+          "mode_changes_vs_native_dir": 1151
+        },
+        "CUT_frozen": {
+          "top1": 0.4309360730593607,
+          "logloss": 1.2462736944058663,
+          "sign_logloss": 0.6801796834748577,
+          "conditional_logloss": 0.5660940109310085,
+          "top1_delta_ci": [
+            0,
+            0
+          ],
+          "logloss_gain_ci": [
+            0,
+            0
+          ],
+          "direction_ba": 57.26824636794602,
+          "mode_changes_vs_native_dir": 1171
+        },
+        "CUT_online": {
+          "top1": 0.432648401826484,
+          "logloss": 1.2162387369722378,
+          "sign_logloss": 0.6801796834748577,
+          "conditional_logloss": 0.53605905349738,
+          "top1_delta_ci": [
+            -0.25122325793200867,
+            0.6190248067163114
+          ],
+          "logloss_gain_ci": [
+            0.012799078509705785,
+            0.04852580952957561
+          ],
+          "direction_ba": 57.26824636794602,
+          "mode_changes_vs_native_dir": 1300
+        },
+        "recentred_frozen": {
+          "top1": 0.4346461187214612,
+          "logloss": 1.245900057088741,
+          "sign_logloss": 0.6798060461577324,
+          "conditional_logloss": 0.5660940109310085,
+          "top1_delta_ci": [
+            0.10799995941925547,
+            0.6484244007901325
+          ],
+          "logloss_gain_ci": [
+            -0.00009830797379349669,
+            0.0008395286980355261
+          ],
+          "direction_ba": 57.26824636794602,
+          "mode_changes_vs_native_dir": 754
+        },
+        "recentred_online": {
+          "top1": 0.4319634703196347,
+          "logloss": 1.2158650996551128,
+          "sign_logloss": 0.6798060461577324,
+          "conditional_logloss": 0.53605905349738,
+          "top1_delta_ci": [
+            -0.32494209097221305,
+            0.5798863825308819
+          ],
+          "logloss_gain_ci": [
+            0.013282078253167637,
+            0.048676881823122554
+          ],
+          "direction_ba": 57.26824636794602,
+          "mode_changes_vs_native_dir": 847
+        },
+        "frozen": {
+          "top1": 0.38624429223744294,
+          "logloss": 1.257840772004504,
+          "sign_logloss": 0.6917467610734955,
+          "conditional_logloss": 0.5660940109310085,
+          "top1_delta_ci": [
+            -5.221194150214434,
+            -3.756908826308337
+          ],
+          "logloss_gain_ci": [
+            -0.01409625549583479,
+            -0.009104697698110712
+          ],
+          "direction_ba": 51.6802917249771,
+          "mode_changes_vs_native_dir": 777
+        },
+        "decaying": {
+          "top1": 0.4170662100456621,
+          "logloss": 1.223298098202672,
+          "sign_logloss": 0.6872390447052918,
+          "conditional_logloss": 0.53605905349738,
+          "top1_delta_ci": [
+            -2.0691232950660936,
+            -0.7156048014773777
+          ],
+          "logloss_gain_ci": [
+            0.005850724239859629,
+            0.04141240542213782
+          ],
+          "direction_ba": 55.37218623439413,
+          "mode_changes_vs_native_dir": 442
+        }
+      }
+    }
+  },
+  "2020": {
+    "coverage": {
+      "total": 17520,
+      "scored": 17520
+    },
+    "result": {
+      "recurrence": {
+        "amplitude_train": {
+          "top1": 0.254337899543379,
+          "logloss": 1.3787642505187758,
+          "sign_logloss": 0.6855678225905829,
+          "conditional_logloss": 0.693196427928193,
+          "top1_delta_ci": [
+            -12.03430536607549,
+            -8.38977187760013
+          ],
+          "logloss_gain_ci": [
+            -0.086521729185453,
+            -0.04103292966234247
+          ],
+          "direction_ba": 55.30795133393953,
+          "mode_changes_vs_native_dir": 979
+        },
+        "CUT_frozen": {
+          "top1": 0.3564497716894977,
+          "logloss": 1.3158592454379543,
+          "sign_logloss": 0.6855678225905829,
+          "conditional_logloss": 0.6302914228473714,
+          "top1_delta_ci": [
+            0,
+            0
+          ],
+          "logloss_gain_ci": [
+            0,
+            0
+          ],
+          "direction_ba": 55.30795133393953,
+          "mode_changes_vs_native_dir": 1245
+        },
+        "CUT_online": {
+          "top1": 0.36335616438356166,
+          "logloss": 1.308795756896495,
+          "sign_logloss": 0.6855678225905829,
+          "conditional_logloss": 0.623227934305912,
+          "top1_delta_ci": [
+            0.22219301584430298,
+            1.1890270758905006
+          ],
+          "logloss_gain_ci": [
+            0.003911662506939681,
+            0.010167151872423813
+          ],
+          "direction_ba": 55.30795133393953,
+          "mode_changes_vs_native_dir": 1366
+        },
+        "recentred_frozen": {
+          "top1": 0.35371004566210046,
+          "logloss": 1.3160307342413478,
+          "sign_logloss": 0.6857393113939761,
+          "conditional_logloss": 0.6302914228473714,
+          "top1_delta_ci": [
+            -0.4966094479150986,
+            -0.06252629229535844
+          ],
+          "logloss_gain_ci": [
+            -0.000570733063086517,
+            0.0002190381329281937
+          ],
+          "direction_ba": 55.30795133393953,
+          "mode_changes_vs_native_dir": 609
+        },
+        "recentred_online": {
+          "top1": 0.36118721461187214,
+          "logloss": 1.3089672456998882,
+          "sign_logloss": 0.6857393113939763,
+          "conditional_logloss": 0.623227934305912,
+          "top1_delta_ci": [
+            -0.0793704930812707,
+            1.084543113880779
+          ],
+          "logloss_gain_ci": [
+            0.003698003944567663,
+            0.010235507806119985
+          ],
+          "direction_ba": 55.30795133393953,
+          "mode_changes_vs_native_dir": 951
+        },
+        "frozen": {
+          "top1": 0.3404680365296804,
+          "logloss": 1.3210178755051312,
+          "sign_logloss": 0.6907264526577599,
+          "conditional_logloss": 0.6302914228473714,
+          "top1_delta_ci": [
+            -2.083404582763338,
+            -1.1332745553485117
+          ],
+          "logloss_gain_ci": [
+            -0.006654488612618038,
+            -0.0037408571644346037
+          ],
+          "direction_ba": 52.981601756929905,
+          "mode_changes_vs_native_dir": 450
+        },
+        "decaying": {
+          "top1": 0.3485730593607306,
+          "logloss": 1.3143205991236735,
+          "sign_logloss": 0.6910926648177613,
+          "conditional_logloss": 0.623227934305912,
+          "top1_delta_ci": [
+            -1.5073510949542586,
+            0.028712696442415916
+          ],
+          "logloss_gain_ci": [
+            -0.0026761053786237008,
+            0.00572471203130332
+          ],
+          "direction_ba": 52.84726978290961,
+          "mode_changes_vs_native_dir": 1492
+        }
+      },
+      "motion": {
+        "amplitude_train": {
+          "top1": 0.254337899543379,
+          "logloss": 1.3787642505187758,
+          "sign_logloss": 0.6855678225905829,
+          "conditional_logloss": 0.693196427928193,
+          "top1_delta_ci": [
+            -11.990972000213128,
+            -8.395799188489576
+          ],
+          "logloss_gain_ci": [
+            -0.0869792214728326,
+            -0.041742677888011004
+          ],
+          "direction_ba": 55.30795133393953,
+          "mode_changes_vs_native_dir": 979
+        },
+        "CUT_frozen": {
+          "top1": 0.3562785388127854,
+          "logloss": 1.315344016958518,
+          "sign_logloss": 0.6855678225905829,
+          "conditional_logloss": 0.629776194367935,
+          "top1_delta_ci": [
+            0,
+            0
+          ],
+          "logloss_gain_ci": [
+            0,
+            0
+          ],
+          "direction_ba": 55.30795133393953,
+          "mode_changes_vs_native_dir": 1204
+        },
+        "CUT_online": {
+          "top1": 0.3613584474885845,
+          "logloss": 1.3077679395580586,
+          "sign_logloss": 0.6855678225905829,
+          "conditional_logloss": 0.6222001169674756,
+          "top1_delta_ci": [
+            0.023013968138956818,
+            0.9888242805932593
+          ],
+          "logloss_gain_ci": [
+            0.0044426540469634755,
+            0.01063211776196857
+          ],
+          "direction_ba": 55.30795133393953,
+          "mode_changes_vs_native_dir": 1308
+        },
+        "recentred_frozen": {
+          "top1": 0.3541666666666667,
+          "logloss": 1.3155155057619112,
+          "sign_logloss": 0.6857393113939761,
+          "conditional_logloss": 0.6297761943679351,
+          "top1_delta_ci": [
+            -0.4989344575039318,
+            0.06322495781195273
+          ],
+          "logloss_gain_ci": [
+            -0.0005707330630865157,
+            0.0002190381329281942
+          ],
+          "direction_ba": 55.30795133393953,
+          "mode_changes_vs_native_dir": 480
+        },
+        "recentred_online": {
+          "top1": 0.36284246575342466,
+          "logloss": 1.3079394283614518,
+          "sign_logloss": 0.6857393113939763,
+          "conditional_logloss": 0.6222001169674756,
+          "top1_delta_ci": [
+            0.09689591540644725,
+            1.2070167762483635
+          ],
+          "logloss_gain_ci": [
+            0.004206870200177799,
+            0.010661323392133593
+          ],
+          "direction_ba": 55.30795133393953,
+          "mode_changes_vs_native_dir": 906
+        },
+        "frozen": {
+          "top1": 0.3422374429223744,
+          "logloss": 1.320192629675134,
+          "sign_logloss": 0.6904164353071991,
+          "conditional_logloss": 0.6297761943679351,
+          "top1_delta_ci": [
+            -1.8086455893832942,
+            -0.9990800061551858
+          ],
+          "logloss_gain_ci": [
+            -0.006283162296000562,
+            -0.0034881019556972943
+          ],
+          "direction_ba": 53.07920499033681,
+          "mode_changes_vs_native_dir": 494
+        },
+        "decaying": {
+          "top1": 0.350513698630137,
+          "logloss": 1.3130325153132176,
+          "sign_logloss": 0.6908323983457423,
+          "conditional_logloss": 0.6222001169674756,
+          "top1_delta_ci": [
+            -1.3794740615629628,
+            0.2521952916251639
+          ],
+          "logloss_gain_ci": [
+            -0.0020052849205896804,
+            0.0066135494269781835
+          ],
+          "direction_ba": 53.1525627307476,
+          "mode_changes_vs_native_dir": 1252
+        }
+      }
+    }
+  }
+}
