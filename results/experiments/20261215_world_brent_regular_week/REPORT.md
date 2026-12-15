@@ -1,0 +1,7 @@
+# WORLD — Brent : quatre jours calendaires de retard dans une coupe de semaine ordinaire
+
+Le millésime ALFRED du **vendredi 11 juin 2021** n’inclut pas d’observation après le **lundi 7 juin**. L’archive rétrospective FRED contient pourtant des observations les **8, 9 et 10 juin**. Une jointure à délai fixe d’un jour aurait autorisé ces trois lignes prématurément par rapport à cette coupe, même sans la semaine fériée de juillet. Les dix valeurs présentes correspondent toutes à l’archive arrêtée à 2021. Aucun prix reproduit ici.
+
+Les quatre coupes du 7 au 10 ont expiré dans le cloud. On ne peut pas estimer une cadence moyenne, désigner un premier jour de publication ni extrapoler la disponibilité à une heure précise. Avec [les deux coupes de juillet](../20261215_world_brent_vintage_delay/REPORT.md), trois millésimes réussis donnent un avertissement sérieux pour les jointures sur calendrier, pas une série assez riche pour entraîner du Brent natif. Privilégier les millésimes exacts lors d’un prochain vrai essai, sans remplacer la donnée par des prix futurs ni passer automatiquement à « toujours quatre jours ».
+
+[ALFRED Brent](https://alfred.stlouisfed.org/series/downloaddata?seid=DCOILBRENTEU) · [Source EIA](https://www.eia.gov/dnav/pet/hist/rbrted.htm) · [protocole](PROTOCOL.md) · [statut et empreintes](metrics.json). Rejeu : `python check.py <cache de coupes> <archive FRED arrêtée à 2021>`. Aucun fit ni réserve.
