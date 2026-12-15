@@ -1,0 +1,3 @@
+# Protocole synthétique
+
+Les chemins ont cinq ou six pas selon que le signe des deux premiers pas non nuls concorde ou non, mais ce deuxième signe peut ne pas être observable à un préfixe donné. Sur les incréments bornés −2 à +2, tester si le certificat local d'ordre utilisant le nombre maximal de pas encore possible est valide, comparer à l'hypothèse naïve « le segment se termine après cinq pas » et à la vraie longueur connue rétrospectivement. Dédupliquer les chemins tronqués, comparer les couvertures avant le vrai horizon et les faux certificats. Aucun modèle de marché.
