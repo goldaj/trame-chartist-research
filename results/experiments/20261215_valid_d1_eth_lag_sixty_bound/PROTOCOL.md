@@ -1,0 +1,5 @@
+# VALID · Vérifier en quoi le témoin ETH retardé à 60,549 % n’atteint pas le seuil TRAME
+
+Rejeu exact des probabilités et décisions de [l’ablation ETH/USD](../20261215_d1_ethusd_summary_ablation/REPORT.md), sans retoucher modèle, seuil, informations connues à l’origine ou masque. Candidat principal : résumé avec ETH retardé et corrélation, parce qu’il a 60,549 % en 2020. Contrôles : TWIN et résumé marginal sans corrélation. TEST historique complet 2019, 2020, 2021 séparé et groupé (pas de lot indépendant, aucune réserve).
+
+Mesurer précision équilibrée et ordinaire, taux de bonnes décisions par classe et borne unilatérale à 95 % par bootstrap de mois appariés (3 200 tirages, graine 20261215), stratifié par année dans l’agrégat. Les seuils de décision restent ceux de TWIN. La borne porte sur le score absolu du candidat, pas seulement sur l’écart de score avec TWIN. Aucun retrait de classe ni sous-groupe supplémentaire, aucune réoptimisation. Ce contrôle ne peut pas rendre indépendante une année déjà observée ; il indique seulement si même la borne historique serait suffisante. Sorties agrégées seules.
