@@ -1,0 +1,97 @@
+{
+  "train_editions": 10,
+  "test_editions": 12,
+  "train_n": 120,
+  "test_n": 144,
+  "all_test_n": 8759,
+  "skipped_windows": 0,
+  "unavailable_files": [],
+  "scores": {
+    "cut": {
+      "brier_window": 0.23496793622508808,
+      "brier_all": 0.2482183673447505,
+      "ba_all_pct": 53.81322186343327,
+      "changed": 0,
+      "repairs": 0,
+      "harms": 0,
+      "coefficients": [
+        0.0
+      ]
+    },
+    "calendar": {
+      "brier_window": 0.2357708870111209,
+      "brier_all": 0.24823156804268282,
+      "ba_all_pct": 53.826404845413364,
+      "changed": 11,
+      "repairs": 6,
+      "harms": 5,
+      "coefficients": [
+        -0.03293392103268028
+      ]
+    },
+    "ratio": {
+      "brier_window": 0.2353708771763322,
+      "brier_all": 0.24822499178783525,
+      "ba_all_pct": 53.86050173136149,
+      "changed": 10,
+      "repairs": 7,
+      "harms": 3,
+      "coefficients": [
+        -0.03293392103268028,
+        -0.013436910405199468
+      ]
+    },
+    "indirect": {
+      "brier_window": 0.2357798755545362,
+      "brier_all": 0.24823171581643,
+      "ba_all_pct": 53.826404845413364,
+      "changed": 11,
+      "repairs": 6,
+      "harms": 5,
+      "coefficients": [
+        -0.03293392103268028,
+        -0.003474427861770545
+      ]
+    },
+    "fusion": {
+      "brier_window": 0.2352314394126354,
+      "brier_all": 0.2482226993985246,
+      "ba_all_pct": 53.86050173136149,
+      "changed": 10,
+      "repairs": 7,
+      "harms": 3,
+      "coefficients": [
+        -0.03293392103268028,
+        -0.017564642368683638,
+        0.0069530132223050035
+      ]
+    },
+    "lagged": {
+      "brier_window": 0.23456454966247695,
+      "brier_all": 0.24821173557571116,
+      "ba_all_pct": 53.872401875696376,
+      "changed": 13,
+      "repairs": 9,
+      "harms": 4,
+      "coefficients": [
+        -0.03293392103268028,
+        0.014077330696927154,
+        0.0001478676738883783
+      ]
+    }
+  },
+  "brier_fusion_gain_ci": {
+    "calendar": [
+      -0.0004915824342637744,
+      0.0017878407447897075
+    ],
+    "lagged": [
+      -0.0018490857030396832,
+      0.00033510156505773376
+    ],
+    "cut": [
+      -0.005168463170417587,
+      0.005577283928850736
+    ]
+  }
+}
