@@ -1,0 +1,410 @@
+{
+  "source_pin": "bb273834004f506bf31118474e2c64ed73900c22b7b6d1f8ac4737fecd27d1f3",
+  "baseline_pin": "2d4af7ac7a48a61535d20cfbdf9a91afc4b4d0ead9b939890443b84b005db383",
+  "results": {
+    "2020": {
+      "n": 366,
+      "train": 1075,
+      "active": 366,
+      "both_segmented": 237,
+      "different_clock": 182,
+      "scales": {
+        "common": {
+          "fields": 5,
+          "floor": 5,
+          "active_scaled": 5
+        },
+        "crossing": {
+          "fields": 9,
+          "floor": 9,
+          "active_scaled": 9
+        },
+        "fixed": {
+          "fields": 9,
+          "floor": 9,
+          "active_scaled": 9
+        },
+        "inverse": {
+          "fields": 9,
+          "floor": 9,
+          "active_scaled": 9
+        }
+      },
+      "scores": {
+        "TWIN": {
+          "ba": 0.5665188809050603,
+          "brier": 0.24325712780322326,
+          "repaired": 0,
+          "harmed": 0,
+          "different_direction_vs_common": 20,
+          "ci_twin": [
+            0.0,
+            0.0
+          ],
+          "ci_inverse": [
+            -3.489399265559775,
+            2.886553341544383
+          ],
+          "ci_reference_shape": [
+            -3.489399265559775,
+            2.886553341544383
+          ]
+        },
+        "common": {
+          "ba": 0.5678336645772818,
+          "brier": 0.2429939441767678,
+          "repaired": 11,
+          "harmed": 9,
+          "different_direction_vs_common": 0,
+          "ci_twin": [
+            -2.8865533415443854,
+            3.4893992655597716
+          ],
+          "ci_inverse": [
+            0.0,
+            0.0
+          ],
+          "ci_reference_shape": [
+            0.0,
+            0.0
+          ]
+        },
+        "crossing": {
+          "ba": 0.5678336645772818,
+          "brier": 0.24298922088763858,
+          "repaired": 11,
+          "harmed": 9,
+          "different_direction_vs_common": 0,
+          "ci_twin": [
+            -2.8865533415443854,
+            3.4893992655597716
+          ],
+          "ci_inverse": [
+            0.0,
+            0.0
+          ],
+          "ci_reference_shape": [
+            0.0,
+            0.0
+          ]
+        },
+        "fixed": {
+          "ba": 0.5678336645772818,
+          "brier": 0.24299125238500263,
+          "repaired": 11,
+          "harmed": 9,
+          "different_direction_vs_common": 0,
+          "ci_twin": [
+            -2.8865533415443854,
+            3.4893992655597716
+          ],
+          "ci_inverse": [
+            0.0,
+            0.0
+          ],
+          "ci_reference_shape": [
+            0.0,
+            0.0
+          ]
+        },
+        "inverse": {
+          "ba": 0.5678336645772818,
+          "brier": 0.24298841668863286,
+          "repaired": 11,
+          "harmed": 9,
+          "different_direction_vs_common": 0,
+          "ci_twin": [
+            -2.8865533415443854,
+            3.4893992655597716
+          ],
+          "ci_inverse": [
+            0.0,
+            0.0
+          ],
+          "ci_reference_shape": [
+            0.0,
+            0.0
+          ]
+        },
+        "common_scaled": {
+          "ba": 0.5975233144779086,
+          "brier": 0.24173824586122222,
+          "repaired": 24,
+          "harmed": 12,
+          "different_direction_vs_common": 0,
+          "ci_twin": [
+            -0.4344940974158764,
+            6.685715350566389
+          ],
+          "ci_inverse": [
+            -0.21637899428836052,
+            2.382479218937943
+          ],
+          "ci_reference_shape": [
+            0.0,
+            0.0
+          ]
+        },
+        "crossing_scaled": {
+          "ba": 0.5848188350405137,
+          "brier": 0.2421828041160439,
+          "repaired": 24,
+          "harmed": 17,
+          "different_direction_vs_common": 17,
+          "ci_twin": [
+            -2.4792918624782456,
+            6.320021894185624
+          ],
+          "ci_inverse": [
+            -1.698242878879809,
+            0.8892762895455472
+          ],
+          "ci_reference_shape": [
+            -3.171204095625965,
+            0.8035936709629973
+          ]
+        },
+        "fixed_scaled": {
+          "ba": 0.5975233144779086,
+          "brier": 0.24186576674309607,
+          "repaired": 23,
+          "harmed": 11,
+          "different_direction_vs_common": 6,
+          "ci_twin": [
+            -0.7956355703112639,
+            7.320121203656444
+          ],
+          "ci_inverse": [
+            -0.7057985337170375,
+            2.8677908234483267
+          ],
+          "ci_reference_shape": [
+            -1.0461647128447,
+            1.0473508590811875
+          ]
+        },
+        "inverse_scaled": {
+          "ba": 0.5871885032869593,
+          "brier": 0.24203103740075996,
+          "repaired": 23,
+          "harmed": 15,
+          "different_direction_vs_common": 12,
+          "ci_twin": [
+            -2.0306329505168765,
+            6.3631792904382
+          ],
+          "ci_inverse": [
+            0.0,
+            0.0
+          ],
+          "ci_reference_shape": [
+            -2.3824792189379442,
+            0.21637899428836035
+          ]
+        }
+      }
+    },
+    "2021": {
+      "n": 365,
+      "train": 1441,
+      "active": 365,
+      "both_segmented": 251,
+      "different_clock": 208,
+      "scales": {
+        "common": {
+          "fields": 5,
+          "floor": 5,
+          "active_scaled": 5
+        },
+        "crossing": {
+          "fields": 9,
+          "floor": 9,
+          "active_scaled": 9
+        },
+        "fixed": {
+          "fields": 9,
+          "floor": 9,
+          "active_scaled": 9
+        },
+        "inverse": {
+          "fields": 9,
+          "floor": 9,
+          "active_scaled": 9
+        }
+      },
+      "scores": {
+        "TWIN": {
+          "ba": 0.5569759057862165,
+          "brier": 0.2499109546486081,
+          "repaired": 0,
+          "harmed": 0,
+          "different_direction_vs_common": 23,
+          "ci_twin": [
+            0.0,
+            0.0
+          ],
+          "ci_inverse": [
+            -0.29894568690791407,
+            4.170736326073149
+          ],
+          "ci_reference_shape": [
+            -0.29894568690791407,
+            4.170736326073149
+          ]
+        },
+        "common": {
+          "ba": 0.5379889443009073,
+          "brier": 0.24988894938420592,
+          "repaired": 8,
+          "harmed": 15,
+          "different_direction_vs_common": 0,
+          "ci_twin": [
+            -4.170736326073149,
+            0.29894568690791307
+          ],
+          "ci_inverse": [
+            0.0,
+            0.0
+          ],
+          "ci_reference_shape": [
+            0.0,
+            0.0
+          ]
+        },
+        "crossing": {
+          "ba": 0.5379889443009073,
+          "brier": 0.2498922568269859,
+          "repaired": 8,
+          "harmed": 15,
+          "different_direction_vs_common": 0,
+          "ci_twin": [
+            -4.170736326073149,
+            0.29894568690791307
+          ],
+          "ci_inverse": [
+            0.0,
+            0.0
+          ],
+          "ci_reference_shape": [
+            0.0,
+            0.0
+          ]
+        },
+        "fixed": {
+          "ba": 0.5379889443009073,
+          "brier": 0.24988986450136713,
+          "repaired": 8,
+          "harmed": 15,
+          "different_direction_vs_common": 0,
+          "ci_twin": [
+            -4.170736326073149,
+            0.29894568690791307
+          ],
+          "ci_inverse": [
+            0.0,
+            0.0
+          ],
+          "ci_reference_shape": [
+            0.0,
+            0.0
+          ]
+        },
+        "inverse": {
+          "ba": 0.5379889443009073,
+          "brier": 0.24989592170897607,
+          "repaired": 8,
+          "harmed": 15,
+          "different_direction_vs_common": 0,
+          "ci_twin": [
+            -4.170736326073149,
+            0.29894568690791307
+          ],
+          "ci_inverse": [
+            0.0,
+            0.0
+          ],
+          "ci_reference_shape": [
+            0.0,
+            0.0
+          ]
+        },
+        "common_scaled": {
+          "ba": 0.543201345911194,
+          "brier": 0.24952094494224084,
+          "repaired": 16,
+          "harmed": 21,
+          "different_direction_vs_common": 0,
+          "ci_twin": [
+            -4.11214226881853,
+            1.3085935465180216
+          ],
+          "ci_inverse": [
+            -0.5618736151864863,
+            1.1269423769774805
+          ],
+          "ci_reference_shape": [
+            0.0,
+            0.0
+          ]
+        },
+        "crossing_scaled": {
+          "ba": 0.5321005828276153,
+          "brier": 0.24946516291672927,
+          "repaired": 11,
+          "harmed": 20,
+          "different_direction_vs_common": 10,
+          "ci_twin": [
+            -5.456369850119397,
+            0.28260763685953566
+          ],
+          "ci_inverse": [
+            -2.7012490889236624,
+            0.8574014297698423
+          ],
+          "ci_reference_shape": [
+            -2.50443218608693,
+            0.3958473437195022
+          ]
+        },
+        "fixed_scaled": {
+          "ba": 0.5377185603557051,
+          "brier": 0.2493066465898556,
+          "repaired": 14,
+          "harmed": 21,
+          "different_direction_vs_common": 4,
+          "ci_twin": [
+            -4.444472869203788,
+            0.5183392418871001
+          ],
+          "ci_inverse": [
+            -1.6593468468468466,
+            1.0464970911158928
+          ],
+          "ci_reference_shape": [
+            -1.6216797468114184,
+            0.5235602094240838
+          ]
+        },
+        "inverse_scaled": {
+          "ba": 0.5407979330649522,
+          "brier": 0.24977671450782274,
+          "repaired": 16,
+          "harmed": 22,
+          "different_direction_vs_common": 9,
+          "ci_twin": [
+            -3.9747374748964384,
+            0.5769741013859134
+          ],
+          "ci_inverse": [
+            0.0,
+            0.0
+          ],
+          "ci_reference_shape": [
+            -1.1269423769774816,
+            0.5618736151864858
+          ]
+        }
+      }
+    }
+  }
+}
