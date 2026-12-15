@@ -1,0 +1,7 @@
+# WORLD · Cboe : à quelle date l’archive quotidienne prend-elle le relais ?
+
+Gel avant collecte : question limitée à la jonction d’octobre 2019. L’ancien CSV TOTAL épinglé (SHA-256 `0c49f75637aa83152d28129edb1fb3593d314e0ea7dff1396a39f1a6f2c56030`) s’arrête le 4 octobre ; une réponse existe le 7 octobre. Chercher des trous, pas présumer continuité.
+
+Calendrier de référence : séances du proxy GLD (archive de séances épinglée, SHA-256 `54664782832f03ee3e2160f43a8b715742c8da73a7caed407bd4b9c714461d32`). Panel : 1–31 octobre 2019, hors 3 et 4 déjà sondés (403 historique non réessayé, distingué), et cache du 7. Endpoint officiel [Cboe daily reports](https://www.cboe.com/us/options/market_statistics/daily/), `https://cdn.cboe.com/data/us/options/market_statistics/daily/YYYY-MM-DD_daily_options`. Un essai par date, deux workers maximum, 450 ms entre débuts, arrêt sur limitation ; aucune relance automatique.
+
+Sur les réponses valides, tester taux de couverture des séances après la coupure, plus longue interruption, décomposition calls/puts et présence d’heure/date de publication. Comparer les jours communs s’il y en a, sinon distinguer date sans trou et équivalence de définition non établie. Les cours GLD servent seulement à fournir le calendrier ; les données et le manifeste détaillé demeurent au cache, sorties agrégées seules. Aucun score, aucune interpolation, aucune réserve.
