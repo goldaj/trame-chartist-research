@@ -1,0 +1,3 @@
+# Protocole
+
+Vérifier le XLSX téléchargé depuis la rubrique Historical Archive de la page officielle GLD après expiration du téléchargement HTTP direct. Épingler taille et SHA, vérifier le schéma et extraire uniquement date et champ Closing Price de l'onglet américain jusqu'au 31 décembre 2021 ; préserver les lignes fériées comme marqueurs, ne pas imputer. Chercher le jeu du premier pilote GLD et comparer dates et clôtures communes s’il est disponible, à différence d'arrondi documentée. Ne compter ni NAV, ni midpoint pour clôture d’échange. Ne pas publier de prix bruts ou lire le jeu réservé, aucun nouveau modèle.
