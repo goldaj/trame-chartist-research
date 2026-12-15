@@ -1,0 +1,3 @@
+# Protocole H+1
+
+Sur le banc forme normale BTC et les trois heures closes, remplacer l'indicateur de retour par une sortie à plus de 5 pb suivie d'une clôture M5 à ±1 pb du niveau initial. Ce double seuil est fixé avant calcul. Témoins : ancien seuil de ±1 pb à la sortie et au retour, et hystérésis après rotation de trois pas. Mêmes autres champs du mot, OHLC, fit 2019, monitor 2020/21, seuil CUT, bootstrap mensuel apparié. Compter la couverture et vérifier que toute occurrence à deux seuils existe sous le seuil initial ; séparer description et prévision. Réserve fermée.
