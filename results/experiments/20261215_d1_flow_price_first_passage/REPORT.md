@@ -1,0 +1,3 @@
+# BTC J+1 — L'ordre flux/prix ne surclasse pas TWIN
+
+La course jointe prix/flux fait **53,31 % / 52,65 %** en 2020/21, sous **56,70 % / 55,84 % TWIN**, et sous les sommes simples du prix/flux (**53,93 % / 53,44 %**). Les délais tournés font 53,28 % / 51,75 % ; les vrais délais ne créent pas un gain exploitable. Les IC mensuels vs TWIN incluent zéro pour le bras joint ; le niveau des deux lots et le test H1 ne justifient pas de le promouvoir. 350 cas TRAIN, contrôle UTC passé, horloge d'entrée à origine et fixture sur le dernier point. Rejeu `python check.py CHECK_H1_FLOW CHECK_TRADE_SIZE BTC_ZIPS TWIN_NPZ` à un fil. Pas de réserve.
