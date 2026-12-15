@@ -1,0 +1,3 @@
+# BTC H+1 — Le petit écart du flux hebdomadaire n’est pas reproductible
+
+Contre le flux brut, la surprise hebdomadaire fait **+0,050 / +0,026 point** en 2020/21, IC95 appariés par semaine UTC **[−0,217 ; +0,321] / [−0,185 ; +0,252]**. Mieux sur sept mois en 2020 puis cinq mois en 2021. Une partie de l’écart 2020 vient du second semestre le week-end, mais les témoins halage récent et jour décalé y font au moins aussi bien que la vraie normalisation hebdomadaire. En 2021 le second semestre en semaine est négatif. Contributions calculées aux poids fixes de l'année entière ; sous-cohortes descriptives, aucun filtre choisi après observation. Rejeu `python check.py CHECK_SEASONAL CHECK_H1_FLOW CHECK_TRADE_SIZE BTC_ZIPS CUT_NPZ` à un fil. Réserve fermée.
