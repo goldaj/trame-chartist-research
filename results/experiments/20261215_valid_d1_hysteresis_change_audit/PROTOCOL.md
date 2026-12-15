@@ -1,0 +1,3 @@
+# Protocole J+1
+
+Rejouer les bras à un et deux seuils publiés, sans aucun fit supplémentaire autre que le rejeu strict des estimations originales. Compter changements de prédiction dans les trois cas dont le mot diffère et hors de ceux-ci, et réparations/dégâts par année. En contre-épreuve rétrospective, faire tourner 128 fois le masque de changement du double seuil dans cellules trimestre × signe du seuil simple × côté de la marge du seuil simple par rapport à la médiane 2017–18. Repli sinon vers seuil simple. Comparer BA sur le même support TWIN, et rapporter indépendamment 2020/21. Ne jamais présenter le placebo comme prévision ; aucun accès à la réserve.
