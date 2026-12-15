@@ -1,0 +1,7 @@
+# D1 · Premier transfert de la frontière certifiée par distance d’édition
+
+Reprendre les deux motifs fixes de [GRAM](../20261215_gram_edit_distance_causal_seal/REPORT.md), sans sélectionner des motifs sur les résultats. À une origine minuit UTC, neuf bougies H2 contiguës, closes à +2 h depuis leurs débuts compris entre origine−26 h et origine−10 h. Huit log-rendements de clôture et F si la valeur absolue est au plus le percentile 20 des valeurs absolues TRAIN ; U/D sinon. Entrée commune à tous les bras, calcul avant origine, aucune interpolation de bougie. L'étiquette +1/−1/0 du motif désigne A/B/égalité et n’est pas à elle seule une direction.
+
+- TRAIN cibles 2017–19 closes avant 2020, observations MONITOR par origine 2020/2021. TWIN commun en repli si fenêtre absente ; tous les bras de score ont le même masque des fenêtres valides. Résidu logistique univarié sur logit TWIN, normalisé TRAIN, pénalité 0,03 fixée, seuil TWIN d’origine.
+- Bras : motif terminal (A vs B, égalité neutre) ; même motif si **déjà certifié au pas 7** (zéro sinon) ; âge certifié (1–8) ; somme signée U/D ignorant l’ordre. Le verdict exact du préfixe utilise l’ensemble de suffixes possibles du trie, pas la réalisation future. L’exact précoce doit être identique au résultat terminal. Les scores comparés ici utilisent TWIN à la même origine, ce n’est pas une prévision avancée dans le temps.
+- Rapporter fréquences, certificats précoces, BA, Brier, corrections/dommmages, q05 par mois. Garde UTC avant fit, sources Bitstamp et TWIN épinglées, aucun prix, résultat par cas ni réserve.
