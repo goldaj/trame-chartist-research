@@ -1,0 +1,8 @@
+# GRAM · Sensibilité de l’antiparallèle aux mèches, à corps inchangés
+
+Hypothèse : une émission antiparallèle (deux hausses de clôture et deux baisses du milieu de la bougie) peut être fragile à une très petite perturbation d’une mèche, sans changement de corps ni d’horizon. L’objet testé est la règle de découpe, non sa valeur prédictive. Ce test n’est ni une reconstruction intrabougie, ni un ajustement sur marché.
+
+- Trois bougies valides, ouverture de chaque bougie après la première égale à la clôture précédente. Premier corps 0→1 ; les deux hausses suivantes valent 1, 2 ou 3. Mèches haute et basse indépendantes de longueur entière 0 à 4 à chaque bougie. Exhaustivité sur 3²×5⁶ triplets. Le milieu est comparé via `high+low`, avec égalité exclue.
+- Sur chaque émission, ajouter **une unité à exactement une mèche**, en conservant toutes les autres et en restant dans le domaine. Compter frontières perdues parmi les voisins valides, par site et côté, et émissions ayant au moins un voisin qui annule la frontière. Compter également les créations depuis les non-émissions afin de vérifier la symétrie par retrait.
+- Témoin à contenu constant : les deux signes des clôtures et tous les corps restent inchangés, donc son état ne peut pas basculer. Contrôle de réflexion verticale : une tendance baissière et deux milieux ascendants doivent reproduire exactement la classification originale après inversion des signes. Contrôle de translation.
+- Ce taux uniforme d’une grille finie n’est pas un taux de fragilité de marché. Avant un éventuel essai observé, fixer une perturbation à une unité de cotation et compter l’écart exact au seuil avec un témoin de fréquence appariée, sans ajustement en réponse aux résultats.
