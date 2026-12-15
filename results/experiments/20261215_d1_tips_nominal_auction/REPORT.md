@@ -1,0 +1,5 @@
+# D1 · Le rendement des enchères TIPS n’aide pas à choisir la direction BTC
+
+Sur **1 826 jours**, dont 1 504 avec les deux sources disponibles : TWIN **54,521 %**, calendrier **53,766 %**, bloc nominal **53,444 %**, ajout TIPS **53,410 %**, TIPS retardé **52,953 %**. Effet de l’ajout TIPS vs nominal **−0,034 point**, IC95 mois [−0,383 ; +0,333]. Le bloc complet fait **39 corrections et 59 dégradations** par rapport à TWIN. Brier baisse très légèrement (0,247721 vs 0,247736), mais aucune amélioration directionnelle.
+
+La couverture repose sur **51** résultats nominaux et **25** résultats TIPS distincts, pas 1 504 publications indépendantes. Les deux états ont leurs âges séparés et la garde de deux jours protège 168 tests de mutation future, sans preuve de réception. Il s’agit du rendement obtenu **à l’adjudication**, pas d’une courbe secondaire ou d’un taux réel quotidien. [Qualification](../20261215_world_treasury_tips_auction_clock/REPORT.md). Rejouer depuis le checkout TRAME avec PYTHONPATH=. : `python check.py <archive 10-Year épinglée>`. Aucune réserve ni données individuelles.
