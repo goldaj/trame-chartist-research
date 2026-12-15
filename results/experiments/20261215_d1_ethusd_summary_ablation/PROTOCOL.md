@@ -1,0 +1,7 @@
+# D1 · Qu’est-ce qui aide dans le résumé conjoint ETH/USD et BTC/USD ?
+
+Suite au [résumé simple](../20261215_valid_d1_ethusd_summary_2019/REPORT.md), figer le modèle, les données Bitstamp, l'origine UTC, TWIN et le même TEST chronologique 2019, 2020, 2021. Aucun ajustement d’après les scores. Accroître d’une seule clôture l’historique commun requis, pour que le témoin retardé reçoive le même traitement sur les mêmes jours ; TWIN conservé là où une clôture manque. Prouver la réconciliation avec fenêtres d'origine ou compter les écarts de support et ne pas les cacher.
+
+Ablations : statistiques BTC seulement (rendement 1/24 j et variation absolue agrégée), ETH seulement avec les mêmes trois champs, concaténation simple des deux, ajout de la corrélation (résumé évalué), et les deux bras ETH décalé d'une journée, sans et avec corrélation sur les deux fenêtres. On ne décale ni BTC ni sa cible. Scaler TRAIN et embargo vingt jours, modèle ridge toujours identique. Pour chaque lot, j+1 causal à l'origine, 25 jours passés pour le rapport initial et 26 clôtures pour exiger le témoin. Aucune réserve ni données individuelles.
+
+Rapporter précision équilibrée, Brier, corrections et dégradations de chaque bras et IC95 mensuels appariés par année et pool 2019–2021 stratifié par année. Distinguer une source ETH utile de deux sources récapitulant le mouvement BTC, et de la valeur possible d'un décalage. Le lot total reste exploratoire, aucun dépassement confirmé déduit d'un seul modèle gagnant parmi les bras.
