@@ -1,0 +1,3 @@
+# Protocole synthétique
+
+Énumérer 3 125 chemins de cinq incréments dans {−2,−1,0,1,2}, centre initial fixe et 243 perturbations indépendantes {−1,0,+1} des cinq niveaux. Calculer par bornes l'ensemble des indices possibles de chaque premier extrême et vérifier contre énumération. Comparer couverture pour un ordre strict certifié : (1) séparation des intervalles des deux ensembles ; (2) ordre exact conservé pour tout joint observé. Compter faux certificats, différence de couverture, largeur médiane pour les deux extrêmes. Une égalité d'indices est un troisième état. Aucune donnée ni conclusion de marché.
