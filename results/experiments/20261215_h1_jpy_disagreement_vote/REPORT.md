@@ -1,0 +1,7 @@
+# H+1 · USD/JPY ne départage pas CUT et min5 sur ce test
+
+Sur **8 759 heures en 2021**, 3 890 ont les deux mots USD/JPY (direct et retardé) disponibles et 787 ont en plus un désaccord CUT/min5. Sur 1 105 désaccords qualifiés en TRAIN 2020, **aucune cellule du mot direct ne satisfait les critères pour commander la bascule**. Sa précision équilibrée reste exactement CUT : **53,81 %**. La table sans mot ne change rien non plus. Le témoin retardé bascule 106 fois : 49 corrections, 57 nouvelles erreurs, **53,70 %**, soit −0,108 point (IC95 % par semaines −0,290/+0,071 point).
+
+Même en connaissant les réponses des 787 cas, ce menu avec cette disponibilité monte seulement à **58,08 %** sur ce lot. Ce n'est pas le grand oracle multi-experts ni une prévision. Aucun des bras utilisant ce mot ne peut atteindre 60 % dans le test tel qu'il a été défini, et aucun réglage supplémentaire sur 2021 ne se justifie. Piste suivante : tester une observation externe différente ou comparer les erreurs sur plusieurs sources réellement nouvelles.
+
+Contrôles : fichiers épinglés, strict UTC−5 à l'import et données clôturées avant origine ; fixture du mot et mutation des bougies trop récentes ; changer les réponses 2021 ne change aucune bascule. Cohorte commune avec repli CUT ailleurs, pas de réserve 2022–26. Rejeu `python check.py <archive USDJPY> <CUT.npz> <min5.npz>`. [Protocole](PROTOCOL.md) · [Métriques](metrics.json).
