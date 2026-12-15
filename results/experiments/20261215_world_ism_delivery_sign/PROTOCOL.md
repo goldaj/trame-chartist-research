@@ -1,0 +1,3 @@
+# WORLD : le retard de livraison peut faire monter le PMI
+
+Lire les quatre communiqués d’origine publiés par ISM en novembre/décembre 2021 pour les mois d’octobre/novembre, industrie et services. Transcrire le sous-indice fournisseurs, vérifier son signe et son poids (1/5 industrie, 1/4 services). Décomposer localement l’écart à PMI à composante livraison neutre à 50, autres composantes inchangées ; ne pas présenter ce calcul approximatif à partir des chiffres arrondis comme un indice officiel ou un effet causal. Vérifier les dates et heures publiques du canal de diffusion, compter l’écart de jointure entre secteurs, garder le reçu réel inconnu. Ne pas confondre ISM national, SAI régional et GSCPI rétropolé. Aucun score de marché ; réserve 2022–26 fermée.
