@@ -1,0 +1,3 @@
+# BTC J+1 — Les quarts de volume ne se transfèrent pas
+
+Sur 366 puis 364 jours en 2020/21, découpage par notionnel : **56,11 % / 52,85 %**. Découpage d'horloge : **58,17 % / 53,86 %** ; **TWIN : 56,70 % / 55,84 %**. Tourner les poids de notionnel produit 55,43 % / 56,32 % et dépasse le découpage réel en 2021. Aucun gain stable, cohérent avec le transfert H1 négatif. L'intervalle mensuel 2021 notionnel−TWIN est [−6,43 ; −0,26] points (exploratoire). Timestamps et fermeture UTC vérifiés ; conservation des rendements avec fraction uniforme interne, sans prétendre reconstruire les minutes. 357 origines TRAIN. Rejeu `python check.py CHECK_H1_TURNOVER CHECK_TRADE_SIZE BTC_ZIPS TWIN_NPZ` à un fil. Pas de réserve.
