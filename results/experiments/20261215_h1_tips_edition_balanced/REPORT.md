@@ -1,0 +1,3 @@
+# BTC H+1 — Pondérer par édition de taux ne débloque pas le mot
+
+Les 17 519 heures TRAIN contiennent 500 éditions, d'un poids brut de 23 à 96 heures (médiane 24). Rééquilibrer à poids égal modifie le score du mot de **56,87 à 56,96 % en 2019**, mais de **56,45 à 56,33 % en 2020**, sous CUT dans les deux cas (**57,28 / 56,82 %**) et sous le témoin permuté à poids d'édition égal (**57,07 / 56,47 %**). Histoires de week-end ou répétitions ne suffisent donc pas à expliquer le défaut du token. IC et ablations dans le JSON. Aucun nouvel ajustement de seuil ; TIPS datés avec garde de sept jours, pas de réception mesurée. Rejouer `python check.py CHECK_D1 TREASURY_REAL_CURVE_CSV CUT_NPZ` à un fil.
