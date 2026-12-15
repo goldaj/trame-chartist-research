@@ -1,0 +1,3 @@
+# Protocole synthétique
+
+Sur six pas signés bornés de −2 à +2, tester l'invariance de plusieurs descripteurs du dernier renversement sous subdivision des ±2 en deux ±1 de même signe. Comparer proportion de transitions par nombre de pas, temps relatif depuis le pivot, masse absolue du run courant incluant son premier pas, et ratio de masse du run après son premier pas. Vérifier invariance aussi sous insertion d'un zéro après chaque pas et échec attendu sous insertion d'une excursion de signe opposé. Détailler convention en absence de renversement et aucune conclusion de prévision.
