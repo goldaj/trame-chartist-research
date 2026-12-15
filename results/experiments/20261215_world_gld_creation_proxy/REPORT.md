@@ -1,0 +1,7 @@
+# WORLD · Estimer les parts GLD : l’actif net réconcilie les comptes, pas les onces
+
+Deux estimations tirées de l’[archive historique du sponsor](https://www.spdrgoldshares.com/usa/gld/) ont été rapprochées du [10-K GLD 2021](https://www.sec.gov/Archives/edgar/data/1222333/000119312521340496/d121499d10k.htm). **Actif net total / NAV par part** recolle aux deux dates auditées après arrondi au panier de 100 000 ; avant arrondi, l’écart est inférieur à 1,13 part. **Onces totales / onces par part** manque les deux rapprochements, d’environ 144 000 et 115 000 parts avant arrondi. Ce dernier rapport n’est pas une bonne reconstruction journalière des parts.
+
+Sur 4 309 séances renseignées, l’estimation par actif net se situe à **5 000 parts ou moins** d’un panier entier **4 303 fois**, contre **367** par les onces. Les variations arrondies concordent sur les **191 couples** où les deux proxys sont proches du panier ; cette couverture faible n’authentifie pas les autres couples. Seuls deux points sont comparés aux comptes audités. Ce proxy net est une piste pour distinguer l’émission effective d’un mouvement de prix, pas une preuve de l’heure de création, de règlement ou de publication. Les valeurs nettes et par part peuvent incorporer des conventions différentes des quantités d’or.
+
+Rejeu : `python check.py <archive historique sponsor épinglée>`. Métriques agrégées seules, aucun score prédictif et réserve fermée.
