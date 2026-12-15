@@ -1,0 +1,3 @@
+# Prévol EUR/USD minute et horloge comparée XAU
+
+Chercher la même source publique et épingle pour EUR/USD bid de juin 2020. Vérifier 43 200 lignes contiguës, OHLC valide, nombre d'heures actives, ventilées jours ouvrés 06–18 UTC et week-end. Comparer les désaccords d'activité H1 avec XAU/USD sur la même grille, sans prendre les heures à plat pour des défauts de publication. Référence XAU déjà épinglée, aucun modèle ni prévision, pas de réserve.
