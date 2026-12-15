@@ -1,0 +1,3 @@
+# Protocole synthétique
+
+Sur [−2..2]^5 chemins de niveaux cumulés, perturber indépendamment les cinq niveaux de ±1 unité, origine fixe. Événement : une observation dehors suivie d’une observation dans la bande ±1. Propager les états 'pas sorti', 'sorti', 'retour' à partir des états possibles par niveau ; comparer possibilité, certitude et date possible la plus tôt/la plus tard à l’énumération de 243 perturbations. Tester en plus le raccourci à deux seuils (dehors certain puis dedans certain), et montrer en quoi une proximité n’est ni un franchissement interpolé, ni un instant assuré. Pas de score de marché.
