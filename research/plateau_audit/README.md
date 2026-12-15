@@ -2,11 +2,11 @@
 
 [Protocole](PROTOCOL.md) · [Inventaire reproductible](inventory.py) · [Instantané audité](https://github.com/goldaj/trame-chartist-research/tree/9a36794b858a3a8cb605e88c2f3aa98447f4b132).
 
-[Progrès vérifiés et décisions du 14 décembre](PROGRESS_20261214.md)
+[Synthèse décisionnelle des 4 163 rapports](SYNTHESE_CORPUS_4163.md) · [Progrès vérifiés du 14 décembre](PROGRESS_20261214.md)
 
 ## Point de lecture du 15 décembre, fin du corpus gelé à 01 h 35 UTC
 
-**4 163 rapports sur 4 163** du corpus gelé sont maintenant lus en entier et fichés, en complément de l'inventaire automatisé et de la synthèse initiale ci-dessous. Derniers lots : [4141–4150](reading/0372.md) et [4151–4163](reading/0373.md) ; dernière synthèse transversale : [3751–3900](reading/SYNTHESIS_3751_3900.md). Tous les REPORT.md du gel sont fichés. La synthèse de clôture et les rapports atypiques hors dénominateur restent distincts. Ce compteur n'est ni un nombre de grammaires ni un nombre d'ajustements.
+**4 163 rapports sur 4 163** du corpus gelé sont maintenant lus en entier et fichés, en complément de l'inventaire automatisé et de la synthèse initiale ci-dessous. Derniers lots : [4141–4150](reading/0372.md) et [4151–4163](reading/0373.md) ; dernière synthèse transversale : [3751–3900](reading/SYNTHESIS_3751_3900.md). Tous les REPORT.md du gel sont fichés. La [synthèse du corpus](SYNTHESE_CORPUS_4163.md) est publiée ; les rapports atypiques hors dénominateur restent traités séparément. Ce compteur n'est ni un nombre de grammaires ni un nombre d'ajustements.
 
 **Contrôle de preuve à retenir :** [quatre journées](reading/0314.md) ne peuvent atteindre une résolution unilatérale de 5 % sous le test de signe idéal par journée, même avec toutes les journées favorables. Pour un score nominal de 62 %, le scénario Wilson idéal demande environ 1 624 cas effectifs à performance fixée, ou 3 687 pour viser 80 % de puissance. Ce ne sont ni des tailles garanties ni une autorisation d’ouvrir la réserve. Le prochain signal doit d’abord corriger des erreurs sur plus de dates indépendantes ; multiplier les fenêtres des mêmes journées ne les remplace pas.
 
@@ -24,7 +24,7 @@ Références historiques globales inchangées (CUT 55,714 % et TWIN 54,521 %), [
 
 ## Ce que couvre cette passe
 
-L'inventaire automatisé a balayé l'intégralité des dossiers d'expériences versionnés : **4 177 dossiers, 4 163 REPORT.md, 3 129 PROTOCOL.md, 3 603 dossiers avec un fichier metrics.json/METRICS.json, 2 795 réunissant les trois**. Il a aussi repéré **927 Markdown hors de ces dossiers**, dont 824 sous research et 68 sous docs. Le chiffre de **574 grammaires distinctes** et les **2 579 cycles numérotés et audits** de l'[état officiel](../../docs/STATUS.md) comptent autre chose. Le balayage est exhaustif au sens du dépôt à ce commit ; l'adjudication scientifique manuelle est faite par familles et preuves pivots, pas par lecture indépendante de 4 163 rapports. Les chiffres ci-dessous citent les études, ils ne sont pas un nouveau backtest.
+L'inventaire automatisé a balayé l'intégralité des dossiers d'expériences versionnés : **4 177 dossiers, 4 163 REPORT.md, 3 129 PROTOCOL.md, 3 603 dossiers avec un fichier metrics.json/METRICS.json, 2 795 réunissant les trois**. Il a aussi repéré **927 Markdown hors de ces dossiers**, dont 824 sous research et 68 sous docs. Le chiffre de **574 grammaires distinctes** et les **2 579 cycles numérotés et audits** de l'[état officiel](../../docs/STATUS.md) comptent autre chose. Le balayage initial est exhaustif au sens du dépôt à ce commit. Il a précédé la lecture fiche par fiche aujourd’hui achevée pour les 4 163 rapports du corpus ; ce qui suit est la synthèse initiale, distincte du dossier de fiches. Les chiffres ci-dessous citent les études, ils ne sont pas un nouveau backtest.
 
 **Limite documentaire concrète :** 1 047 rapports n'ont pas de PROTOCOL.md dans leur dossier, ce qui ne veut pas dire sans protocole (un gel peut être partagé ou référencé autrement) ; 2 fichiers de métriques contiennent littéralement `undefined` (deferred_lexicon_availability et async_world_refresh_barrier du 11 déc.) ; 1 964 ensembles de clés JSON de premier niveau sont recensés. Ce dernier chiffre mesure l'hétérogénéité, pas le nombre de nouveaux schémas scientifiques. Aucune moyenne globale entre tous les scores n'est défendable. Ne pas traiter les 2 fichiers mal formés comme résultats négatifs.
 
