@@ -1,0 +1,5 @@
+# GRAM : la perte mesurée est une compensation de signes
+
+Pour un bloc, noter P la somme des rendements positifs et N l'amplitude des négatifs. Sa variation fine vaut P+N ; après fusion, elle vaut |P−N|. La différence vaut **exactement 2×min(P,N)**. Une permutation interne ne change ni P ni N, donc elle ne change pas la perte. Et toute fusion de blocs supprime autant ou plus de variation que les sous-blocs (inégalité triangulaire).
+
+En énumérant 729 mots et 26 244 permutations internes, net, variation et pertes 3/6 donnent 42 clés. Dans 19 clés (492 mots), le nombre de changements de signe n'est pas identifiable. Exemple `++---+` et `+-+-+-` : même net 0, même variation 6, pertes 4 et 6, mais 2 contre 5 alternances. Le témoin adapté à une future grammaire sur l'ordre interne doit garder la masse positive et négative de chaque bloc au lieu de changer les masses en guidant les coupures. Aucun résultat de marché ; [test J+1 distinct et négatif](../20261215_d1_variation_resolution_loss/REPORT.md). Rejeu `python check.py`, [protocole](PROTOCOL.md), [métriques](metrics.json).
