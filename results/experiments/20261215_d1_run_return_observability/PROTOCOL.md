@@ -1,0 +1,3 @@
+# Protocole J+1
+
+Répliquer H+1 avec TWIN et la forme normale de la dernière journée BTC close. Garder les trois champs distincts du retour. Remplacer retour continu à zéro par retour d’une clôture H1 du chemin cumulé dans ±1 pb après une sortie de bande ; ne pas assimiler à un retour exact à zéro. Comparer à l'ancien bras continu, OHLC, même bande après rotation de six heures. Validation minuit, fit, seuil TWIN, même support et bootstrap mensuel. Couverture descriptive, réparations, dégâts et BA. Réserve fermée.
