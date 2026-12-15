@@ -1,0 +1,7 @@
+# WORLD · Le GVZ classe un peu mieux les amplitudes de GLD, sans gain établi
+
+On teste ici la **taille moyenne** des mouvements absolus de GLD sur cinq séances, pas leur direction. Les fenêtres cibles ne se recouvrent pas. En 2020, erreur absolue moyenne **0,309 point** avec le ratio GVZ / volatilité réalisée, contre **0,312** prix seul et **0,315** avec VIX substitué. En 2021, **0,188** contre **0,201** et **0,197**. La corrélation de rang monte de **0,394 à 0,483**, puis de **0,117 à 0,164**.
+
+Sur **50 puis 49 fenêtres**, les deux écarts d’erreur par rapport au prix seul restent compatibles avec zéro : IC95 mensuels appariés [−0,027 ; +0,019] et [−0,039 ; +0,011] point. Face au témoin VIX : [−0,029 ; +0,013] et [−0,025 ; +0,007]. La moyenne TRAIN constante fait 0,377 puis 0,200. Une séance de retard additionnelle réduit les gains ponctuels. À conserver comme hypothèse d'amplitude à répliquer, pas comme progrès sur le signe ni sur BTC.
+
+[Séries Cboe GVZ et sources épinglées](../20261215_world_gld_implied_realized/PROTOCOL.md). Les deux séances de délai sont une règle prudente, pas un horodatage historique. Rejouer `python check.py <pilote GLD directionnel épinglé> <cache GVZ> <cache VIX> <cache GLD>` sur un fil CPU. Pas de données individuelles ni de réserve.
