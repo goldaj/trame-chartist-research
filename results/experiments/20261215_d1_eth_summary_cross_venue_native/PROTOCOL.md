@@ -1,0 +1,7 @@
+# D1 · Rejouer le résumé ETH/BTC entre places sans les trous H1
+
+Reprendre exactement le [premier essai entre places](../20261215_d1_eth_summary_cross_venue/REPORT.md), SHA-256 du code `060bc0935cb509f5f6ebc9e653583db5fa920c958eb4419fc10347209a6fe2a0`, mêmes modèles, scalers TRAIN, dates UTC, embargo, seuil et cible BTC/USD TWIN. Remplacer les closes 1D agrégées chez Binance par les [clôtures Binance D1 natives validées](../20261215_world_binance_native_daily_match/REPORT.md). Les quinze journées précédemment lacunaires sont admissibles au token de clôtures uniquement, pas aux descripteurs intrajournaliers.
+
+Deux règles d'horloge fixées : reprise nominale à la clôture (même règle que le pilote, seulement indicative, pas reçu de publication) et contrôle principal qui retarde tous les descripteurs des deux places d’une journée complète. Exiger 26 clôtures exactes sur les quatre séries pour les deux règles, afin de comparer sur dates identiques, garder repli TWIN autrement. Aucune clôture égale ou postérieure à la réserve n'est utilisée. TRAIN et TEST 2020 S2 / 2021 appariés par place, mêmes durées. Comparer BTC seul et BTC+ETH dans chaque USD et USDT, ainsi que l'ETH synthétique du premier essai en témoin déclaré non indépendant.
+
+Rapporter BA, Brier, corrections et dégradations, IC95 appariés vs TWIN et vs BTC seul, et distinguer l’influence de la couverture de celle du décalage. Un effet entre places n’est pas une validation chronologique indépendante ; aucune donnée individuelle, réserve 2022–26 fermée.
