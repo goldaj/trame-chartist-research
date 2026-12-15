@@ -1,0 +1,5 @@
+# GRAM : une partie des transitions entre plages est redondante
+
+Pour i<j<k, si Hᵢ<Lⱼ et Hⱼ<Lₖ, alors Hᵢ<Lₖ puisque Lⱼ≤Hⱼ. La preuve se reflète pour les baisses, mais pas pour les signes mélangés : [0,1] → [3,4] → [0,1] monte puis descend sans séparer la première et la dernière plage.
+
+Sur **32 768** suites de cinq intervalles, l'énumération vérifie la clôture transitive à partir des seules arêtes de couverture sur **655 360** contrôles de paires signées. Dans chaque sens, le graphe compte 92 160 arêtes dont seules 85 380 sont nécessaires à sa reconstruction ; 7,36 % suivent déjà d'autres arêtes du même sens. Au moins une redondance apparaît dans 9 276 suites. La densité brute peut donc compter plusieurs fois une même chaîne. Cela motive une ablation couverture vs densité, sans promettre qu'elle soit utile sur des bougies réelles ni affirmer un chemin intrabougie. [Pilote H+1 sans gain](../20261215_h1_disjoint_range_order/REPORT.md), [compteurs](metrics.json), rejeu `node check.js`.
