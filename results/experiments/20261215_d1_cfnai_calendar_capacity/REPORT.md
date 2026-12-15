@@ -8,6 +8,6 @@
 | 3 jours | 108 / 46 | 57,105 % | 57,343 % |
 | 7 jours | 252 / 118 | 60,928 % | 60,886 % |
 
-À 1 ou 3 jours, corriger toutes les erreurs éligibles ne suffirait pas pour 60 %. À 7 jours, il faudrait récupérer **85,51 % du poids réparable sans nouvelle erreur**. La moitié ne donnerait que **57,724 %** ; le placebo de même jour de semaine est quasiment au même plafond. Les 252 jours forment **36 blocs** au maximum, pas 252 publications indépendantes. Cette expérience ne juge pas les valeurs ni les révisions CFNAI persistantes au-delà du créneau.
+À 1 ou 3 jours, corriger toutes les erreurs éligibles ne suffirait pas pour 60 %. À 7 jours, il faudrait récupérer **85,52 % du poids réparable sans nouvelle erreur**. La moitié ne donnerait que **57,724 %** ; le placebo de même jour de semaine est quasiment au même plafond. Les 252 jours forment **36 blocs** au maximum, pas 252 publications indépendantes. Cette expérience ne juge pas les valeurs ni les révisions CFNAI persistantes au-delà du créneau.
 
 Garde UTC exécuté, empreintes des trois agrégats d’origine et de TWIN vérifiées. `python check.py TWIN_NPZ METRICS_2019 METRICS_2020 METRICS_2021`. Aucun prix, cas publié ni accès à la réserve.
