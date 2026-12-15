@@ -1,0 +1,3 @@
+# Protocole J+1
+
+À même cohortes et prédictions déjà gelées, calculer trois plafonds après TWIN : choisir parmi les corrections accessibles au bras double seuil sur toutes les dates, parmi celles sur lesquelles le mot retour est émis, et parmi ces dernières sous le nombre de bascules effectivement faites. Examiner 1 826 jours puis 2020 et 2021 séparément. Compter aussi le plafond plus généreux qui corrigerait toutes les erreurs TWIN sur les dates d’émission indépendamment du bras double seuil. Seuil 60 % pour J+1 et BA, pondération exacte par classe, ne pas qualifier d'exploitable. Aucun choix avec la réserve ou nouveau fit.
