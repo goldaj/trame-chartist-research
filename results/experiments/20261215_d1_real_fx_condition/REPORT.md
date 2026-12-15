@@ -1,0 +1,3 @@
+# BTC J+1 — Le mot du taux réel et de l'EUR/USD ne se transfère pas
+
+Sur 365 et 366 origines, **50,43 % / 51,24 %** pour le mot, contre **52,22 % / 56,70 % TWIN** en 2019/20. Le change retardé fait mieux les deux années (**52,98 % / 51,89 %**). En 2020, l'écart mot−TWIN a un IC95 apparié mensuel de **[−9,65 ; −1,61]** points avant correction de multiplicité. Aucun argument pour inverser le mot a posteriori. 729 journées TRAIN, contrôle UTC minuit réussi et garde de sept jours : les dates ne sont pas assimilées à des heures de réception historiquement vérifiées. Rejouer `python check.py CHECK_H1_FX CHECK_H1_BRENT TREASURY_REAL_CURVE_CSV EUR_CSV TWIN_NPZ` à un fil. Pas de réserve.
