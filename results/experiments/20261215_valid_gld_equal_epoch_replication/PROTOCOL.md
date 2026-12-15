@@ -1,0 +1,3 @@
+# GLD quotidien : séparer la quantité de cotations de leur époque
+
+Avec l’archive sponsor redonnée et le moteur du pilote original, comparer trois fits chronologiques sur 2005–2008, 2010–2013 et 2015–2018 (bornes portant sur origine et label), ramenés avant fit au plus petit nombre commun d’origines en retenant les dernières de chaque intervalle. Contraste figé : même test 2019–2021 (756 séances), rendement de référence, grammaire stricte et témoin générique. Brier et BA, différences à rendement et entre époques du même bras. Bootstrap apparié par mois 4 096, graine 42, aucun choix de fenêtres après résultat. L’union plus longue du pilote reste un repère distinct, pas une quatrième fenêtre à taille égale. Fichier sponsor local, aucun prix redistribué, réserve fermée.
