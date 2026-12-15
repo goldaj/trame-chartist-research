@@ -1,0 +1,58 @@
+{
+  "paths": 90,
+  "first_close": {
+    "4:expiry": 18,
+    "4:both": 36,
+    "3:breadth": 36
+  },
+  "early_vs_fixed": 36,
+  "prefix_checks": 630,
+  "fixed_scalar_alias_classes": {
+    "4": [
+      "3:breadth",
+      "4:both",
+      "4:expiry"
+    ]
+  },
+  "fixed_bitset_alias_classes": {
+    "3": [
+      "4:expiry"
+    ],
+    "5": [
+      "4:expiry"
+    ],
+    "6": [
+      "4:expiry"
+    ],
+    "7": [
+      "3:breadth",
+      "4:both"
+    ]
+  },
+  "fixture": [
+    {
+      "dynamic": {
+        "n": 4,
+        "seen": 7,
+        "kind": "both"
+      },
+      "fixed": {
+        "n": 4,
+        "seen": 7,
+        "kind": "both"
+      }
+    },
+    {
+      "dynamic": {
+        "n": 4,
+        "seen": 3,
+        "kind": "expiry"
+      },
+      "fixed": {
+        "n": 4,
+        "seen": 3,
+        "kind": "expiry"
+      }
+    }
+  ]
+}
