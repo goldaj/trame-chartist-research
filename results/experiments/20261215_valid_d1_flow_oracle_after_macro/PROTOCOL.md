@@ -1,0 +1,3 @@
+# D1 — Comparer la diversité du résidu flux/prix aux autres sources
+
+Menu TWIN + volume/capacité + rendements + excursions, augmenté déjà des bras Brent/S&P gelés, mêmes origines et seuils 2020/21. Ajouter les candidats du résidu flux/prix : baseline cumuls, flux décalé, flux tourné et réponse réelle. Vérifier les plafonds connus du menu étendu (84,96 / 79,16 %). Mesurer nouveaux points de correction après les trois témoins, puis recouvrement par classe et poids équilibré. Garder les scores causalement évalués des bras séparés des corrections accessibles si les réponses déterminent le choix. Aucun retrain hors reproduction du code, aucun routeur, ni sélection après résultats ni réserve.
