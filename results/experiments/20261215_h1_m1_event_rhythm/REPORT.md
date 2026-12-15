@@ -1,0 +1,5 @@
+# H1 · Découper par mouvement ne bat pas le même préfixe découpé par le temps
+
+**2020** (8 759 origines) : CUT **56,825 %**, frontières au budget de mouvement **56,652 %**, témoin de même nombre de coupes espacées régulièrement **56,725 %**. **2021** (8 759 origines) : CUT **53,813 %**, mouvement **53,640 %**, témoin temporel **53,731 %**. Effet mouvement moins témoin **−0,074** puis **−0,091 point**, IC95 hebdomadaires [−0,312 ; +0,202] puis [−0,262 ; +0,092]. L'ajout d’un rythme de mouvement ne bat pas non plus le tronc commun aux deux lots. En 2020 son Brier est légèrement meilleur que CUT, mais pas la précision directionnelle ; en 2021 les deux se détériorent.
+
+Les coupes soldent un budget fixé d'après l’heure précédente. Le témoin reçoit le même nombre de coupes, le même préfixe achevé et le même ancrage ; l’écart porte sur leur placement. Le fragment final ne devient pas un zéro. Rejeu depuis le checkout TRAME avec PYTHONPATH=. : `python check.py` avec archives Bitstamp épinglées. `swapped` désigne l'espacement régulier, pas une permutation. Aucune réserve ni données individuelles.
