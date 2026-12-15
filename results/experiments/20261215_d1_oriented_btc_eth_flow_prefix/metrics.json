@@ -1,0 +1,145 @@
+{
+  "train_n": 328,
+  "threshold_double_area": 44.0,
+  "sources": {
+    "ETHBTC-1h-2020-01.zip": "fddbc9222544b523d5970f05019a7267d1deab35f7b0ec3f9224c84a599a4f79",
+    "ETHBTC-1h-2020-02.zip": "77470756401d58aafabd2778d0e5957c29bdb5e7f7d008911827ec142d5b829c",
+    "ETHBTC-1h-2020-03.zip": "218a8d0e26027fd2c8026627b1db2373d27c15c2190c29c0ac4012ebd20b9f93",
+    "ETHBTC-1h-2020-04.zip": "9c225d5d0b3e612a32ffae43dcaa6ba0b076d3f1b0f4b9765be03d23d464fc46",
+    "ETHBTC-1h-2020-05.zip": "cba6f9c6cd0747301f8be056d6daf7452a07a1b8dfafbdfb435c21f2b4a57ac0",
+    "ETHBTC-1h-2020-06.zip": "efa06b46b75322b870a612e35db95941c69a523aff419ce302d118b7b861da29",
+    "ETHBTC-1h-2020-07.zip": "01a2becf3ff338424fb0ad2d67612b607e2d1268b8e239564f3dde1bcca42651",
+    "ETHBTC-1h-2020-08.zip": "b6762e8694a53a5f9f7db3e38eb46fe830aca8b2088c0fe78ff1a379f11e1878",
+    "ETHBTC-1h-2020-09.zip": "805069b6edc8b9bba8ccd7e0f827668bb7d14c0dc9b9ff8e53fa6e6d2da320db",
+    "ETHBTC-1h-2020-10.zip": "cee6b7785ff1ee7f7b8527b0bb5c0842c79d255ec61cc2fd5deb16496d2200c9",
+    "ETHBTC-1h-2020-11.zip": "a866d51b1393e4828ecf2a80e7d264545fe813215411973854f806a86910668b",
+    "ETHBTC-1h-2020-12.zip": "bd208d392758c2bfee339c308aab053ff8ecbdd196767c312ae6d65de68b9705",
+    "ETHBTC-1h-2021-01.zip": "07afa7317bf71a9c38911385eb8dcf4fedcfcb27cd2c3b661393a31aacd1ac8c",
+    "ETHBTC-1h-2021-02.zip": "a36e2c8c4620ebdb5effac8ff30480667222a15cb1b97a7581a3a4a7994df709",
+    "ETHBTC-1h-2021-03.zip": "a4255dc404a0f288631a4d65805adabc8364e65efe67f1dc4f4295fa1da37321",
+    "ETHBTC-1h-2021-04.zip": "0fe2a06a6838ae872b8660978752e5c7a286411370eb997d3bd3b5a06ed89294",
+    "ETHBTC-1h-2021-05.zip": "6bb379b0c0ba47fb394cce5c6e8ebe3af912989be66b091148874f1889baf0ba",
+    "ETHBTC-1h-2021-06.zip": "e665b0b3c66e1afc44cda05c91c9b7ee5a9e0f4810a5f3fb4b0e76aea0dc9026",
+    "ETHBTC-1h-2021-07.zip": "42f01d2781d6d30e64e4b0b36920702bee51ea9807fdb904a70caa02f6244b95",
+    "ETHBTC-1h-2021-08.zip": "2527d67b75b1b4af7ab7389ee328fb99fa431f503164d1178583be94c39cfa8f",
+    "ETHBTC-1h-2021-09.zip": "bd734cd8ec87090cce6f58f72f3568f239292feab11422232e6186911d9df478",
+    "ETHBTC-1h-2021-10.zip": "880918594c67380dff8db43b091d1d912ef7f06efe950186fc91e133b68e62a8",
+    "ETHBTC-1h-2021-11.zip": "3eeb4629a2ee94f6b202abb329e27dca8e5ea88bcf22205f4eb70518995b3caa",
+    "ETHBTC-1h-2021-12.zip": "3f64ffab7785ae726c0a1fab68a0382519fa8d163e6c6b0c534b4e7205426e3f"
+  },
+  "irregular": {
+    "ETHBTC-1h-2020-02.zip": 1,
+    "ETHBTC-1h-2020-03.zip": 1,
+    "ETHBTC-1h-2020-12.zip": 1,
+    "ETHBTC-1h-2021-02.zip": 1,
+    "ETHBTC-1h-2021-04.zip": 1,
+    "ETHBTC-1h-2021-08.zip": 1,
+    "ETHBTC-1h-2021-12.zip": 1
+  },
+  "years": {
+    "2021-01-01": {
+      "n": 181,
+      "support": 165,
+      "first_passes": 95,
+      "terminal_zero_and_early_hit": 1,
+      "scores": {
+        "twin": {
+          "ba_pct": 56.94919394235467,
+          "brier": 0.24949488380971369,
+          "repairs": 0,
+          "harms": 0
+        },
+        "sum": {
+          "ba_pct": 48.79091353199805,
+          "brier": 0.25193512420969394,
+          "repairs": 19,
+          "harms": 33
+        },
+        "terminal": {
+          "ba_pct": 50.96482657547631,
+          "brier": 0.25129128438960274,
+          "repairs": 20,
+          "harms": 30
+        },
+        "first": {
+          "ba_pct": 49.93282852955545,
+          "brier": 0.2523813247316309,
+          "repairs": 19,
+          "harms": 31
+        },
+        "lagged": {
+          "ba_pct": 49.02906692721055,
+          "brier": 0.25377773372316176,
+          "repairs": 23,
+          "harms": 37
+        }
+      },
+      "delta_ba_ci": {
+        "twin": [
+          -11.622971285892634,
+          -3.538077324261406
+        ],
+        "terminal": [
+          -8.663487405233553,
+          5.35541586073501
+        ],
+        "lagged": [
+          -7.184769038701623,
+          7.658179012345679
+        ]
+      }
+    },
+    "2021-07-01": {
+      "n": 184,
+      "support": 172,
+      "first_passes": 99,
+      "terminal_zero_and_early_hit": 1,
+      "scores": {
+        "twin": {
+          "ba_pct": 54.47664104080425,
+          "brier": 0.2503202417238249,
+          "repairs": 0,
+          "harms": 0
+        },
+        "sum": {
+          "ba_pct": 49.27261975162626,
+          "brier": 0.2513459282096651,
+          "repairs": 21,
+          "harms": 29
+        },
+        "terminal": {
+          "ba_pct": 50.1833234772324,
+          "brier": 0.2516027316037702,
+          "repairs": 26,
+          "harms": 32
+        },
+        "first": {
+          "ba_pct": 48.255470136014196,
+          "brier": 0.25195134583777956,
+          "repairs": 27,
+          "harms": 37
+        },
+        "lagged": {
+          "ba_pct": 52.67888823181549,
+          "brier": 0.2528182732636848,
+          "repairs": 30,
+          "harms": 32
+        }
+      },
+      "delta_ba_ci": {
+        "twin": [
+          -13.004537855266301,
+          0.945501526896876
+        ],
+        "terminal": [
+          -5.993507052565779,
+          1.8970503181029503
+        ],
+        "lagged": [
+          -11.291556818480805,
+          5.090175605125771
+        ]
+      }
+    }
+  }
+}
