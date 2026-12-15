@@ -1,0 +1,5 @@
+# GRAM · Garder une somme jointe aide seulement quand le token relit les deux éléments
+
+**98 415** couples mot–masque synthétiques, deux paires disjointes dont seule la somme est connue. Cible alternante, qui ne lit qu’un élément dans chaque paire : **29 160** signes certifiés, avec ou sans contrainte jointe. Cible mixte, qui lit les deux incréments d’une paire et un de l’autre : garder les relations certifie **64 710** signes contre **33 540** avec des enveloppes marginales, soit **31 170** certificats de plus. Pour la somme globale, la relation exacte certifie **98 415** signes contre **29 400** avec des bornes indépendantes. Remplir par zéro donne un signe effectivement erroné dans **38 880** cas sur la cible alternante, en plus de ceux où il a raison par hasard sans preuve.
+
+La différence est structurelle : les deux incréments ne sont pas indépendants lorsqu’une observation fixe leur somme. La règle ne restitue pas l’ordre interne et ne crée aucune observation ; si la somme n’est pas connue, l’avantage ne s’applique pas. `python check.py`. Aucun signal prédictif, aucune réserve.
