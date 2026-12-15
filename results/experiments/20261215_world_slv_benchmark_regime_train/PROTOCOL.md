@@ -1,0 +1,7 @@
+# WORLD · Le régime du benchmark argent change-t-il l’intérêt des historiques longs ?
+
+Réutiliser sans paramètre nouveau le [comparatif SLV et GLD à dates égales](../20261215_world_slv_nav_native_target/REPORT.md), archives et décodeurs épinglés. L'argent est le NAV iShares, l'or la clôture échangée GLD. Tester la prochaine séance de chacun, non BTC. [Changement documenté du benchmark SLV](../20261215_world_slv_benchmark_clock/REPORT.md) le **15 août 2014**, du London Fix au LBMA Silver Price. Toutes les fenêtres dont les 31 anciennes observations et la séance cible traversent la coupure sont retirées pour les deux actifs. GLD sert seulement de comparaison de dates, pas de contrôle parfait pour prouver un effet causal de la réforme de l’argent.
+
+Comparer trois ajustements : TRAIN après la réforme seul, TRAIN avant à effectif identique (dernières dates admissibles de ce régime), TRAIN mélangé. Garder la référence récente depuis 2015. TEST 2020/21 disjoints, mêmes dates de test et embargo de 20 séances. Utiliser exactement régression logistique, résumé prix, découpage adaptatif et grille du pilote source. Aux deux horizons de train identiques par construction, la période et le type de benchmark restent corrélés : ne pas attribuer automatiquement un écart à la réforme.
+
+Publication : BA, Brier, corrections et dégradations, IC95 mensuels appariés vs base et train après réforme. Aucune réserve ni export de séries, aucun verdict BTC.
