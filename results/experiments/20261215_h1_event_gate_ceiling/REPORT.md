@@ -1,0 +1,5 @@
+# H+1 : l’événement couvre assez d’erreurs, mais ce bras ne sait pas les corriger
+
+Sur les mêmes 8 760 puis 8 759 origines, TWIN n’intervient pas : référence horaire CUT locale **56,819 % / 53,813 %**. Le correcteur double seuil pourrait choisir parfaitement entre CUT et lui sur toutes les dates et n’atteindrait que **58,825 % / 55,525 %**. Avec le dernier slot émis, plafond accessible au bras **57,217 % / 54,097 %** ; exiger deux retours l’abaisse à **57,024 % / 53,984 %**. Le budget réel de changements ne réduit pas ces plafonds, car il dépasse le nombre de corrections accessibles.
+
+Un oracle irréaliste corrigeant **toutes** les erreurs CUT sur le masque dernière heure atteint en revanche **65,210 % / 60,864 %** ; ce masque couvre donc assez d’erreurs en théorie, mais le bras actuel n’en corrige que 35 sur 736 puis 25 sur 617. Pour deux heures sur trois, ce plafond généreux n’atteint plus 60 % en 2021 (57,038 %). Un masque prometteur et une prédiction prometteuse sont deux choses distinctes. Aucun nouveau fit, réserve fermée.
