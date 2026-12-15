@@ -1,0 +1,5 @@
+# H1 · Les écarts de puts/calls ne se transfèrent pas à la prévision horaire
+
+**43 800 origines** : CUT **55,714 %**, âge seul **55,701 %**, surprise du ratio total **55,680 %**, dispersion par groupe **55,678 %**, dispersion retardée **55,656 %**. Effet de la dispersion vs total **−0,002 point**, IC95 mois [−0,028 ; +0,024]. Elle corrige 133 heures et dégrade 148 décisions de CUT, avec un Brier plus élevé. Sous-ensemble actif seul (**24 217 heures**, répétitions des mêmes dates), CUT **55,783 %**, dispersion **55,717 %**. Ce bilan n’évalue ni options hors Cboe ni une donnée disponible après 2019.
+
+La garde deux dates UTC, sans preuve de réception, et **18 mutations futures** maintiennent la même sélection. [Qualification Cboe](../20261215_world_cboe_put_call_break/REPORT.md), [J+1](../20261215_d1_cboe_putcall_rotation/REPORT.md). Rejouer depuis le checkout TRAME avec PYTHONPATH=. : `python check.py <qualificateur Cboe.py> <dossier des quatre CSV>`. Aucun détail par date, pas de réserve.
