@@ -1,0 +1,5 @@
+# D1 · Scinder la journée autour de l'impulsion maximale ne change aucune direction
+
+Sur 1 826 dates (1 706 ajustements), les trois variantes **agrégats + choc**, **avant/après réel** et **avant/après échangé un jour sur deux** donnent exactement les mêmes directions. Toutes sont à **54,165 % face à 54,521 % pour TWIN** (IC95 mensuel de la différence [−1,693 ; +0,887] point, 53 réparations / 60 dégradations). Le vrai avant/après change bien les probabilités, mais au maximum de **0,0404 point** face aux seuls agrégats + choc et sans effet au seuil TWIN. Brier respectif 0,247868, 0,247868 et 0,247867, tous légèrement au-dessus de TWIN (0,247736).
+
+La fixture distingue deux trajectoires de même choc et mêmes agrégats. Avec ce décodeur gelé, le contexte du choc n'ajoute pas une règle de décision ; cela ne réfute pas tout découpage par événements. Le prochain essai ne doit pas amplifier après coup ce seul lot. Contrôle UTC et mutation future passés, aucun accès à la réserve ni publication par date.
