@@ -1,0 +1,3 @@
+# XAU H+1 : doubler la longueur du fit avec deux années antérieures
+
+Comparer le pool des seules séances complètes mai et juin 2019 avec le même pool plus juin 2017 et juin 2018, sans changer l’horloge, l’éligibilité 09–17 UTC ou l’arité des bras. Travail à partir des CSV bid épinglés ; labels bid au fit et milieu de cotation ask/bid sur les mêmes 198 origines de juin 2020 et de juin 2021. Mêmes hyperparamètres fixes du pilote, mêmes quatre bras, pas de réajustement en monitoring. Mesurer BA, Brier et IC apparié par jour du gain dates moins rendements pour le fit long, et de son écart face au fit court. Réserve fermée, aucun signal promu.
