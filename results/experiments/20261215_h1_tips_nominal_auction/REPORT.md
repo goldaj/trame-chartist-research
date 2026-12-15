@@ -1,0 +1,5 @@
+# H1 · Les adjudications TIPS reviennent au niveau de CUT, sans le dépasser
+
+**43 800 origines** : CUT **55,714 %**, âge/calendrier **55,730 %**, surprise nominale **55,680 %**, ajout TIPS **55,710 %**, TIPS retardé **55,631 %**. Effet de l’ajout au nominal **+0,030 point** (IC95 mois [−0,033 ; +0,100]); ce regagne partiellement un écart introduit par le nominal, pas un gain net. Contre CUT, 252 réparations et 247 dégradations ; la précision équilibrée baisse très légèrement parce que les classes n’ont pas le même poids. Brier se dégrade. Les **36 095 heures** de disponibilité ne représentent que **51** éditions nominales et **25** TIPS distinctes.
+
+La garde de deux jours, les âges séparés et les 168 mutations futures ne prouvent pas la première réception. [Qualification](../20261215_world_treasury_tips_auction_clock/REPORT.md), [J+1](../20261215_d1_tips_nominal_auction/REPORT.md). Rejouer depuis le checkout TRAME avec PYTHONPATH=. : `python check.py <archive 10-Year épinglée>`. Aucune réserve ni données individuelles.
