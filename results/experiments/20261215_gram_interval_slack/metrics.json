@@ -1,0 +1,61 @@
+{
+  "metrics": {
+    "uniform": {
+      "final_sign_cert": 82608,
+      "final_persistence_1": 30772,
+      "emit_sign_cert": 107386,
+      "emit_persistence_1": 43414,
+      "final_sign_unset_after_early": 24778
+    },
+    "high_tail": {
+      "final_sign_cert": 81858,
+      "final_persistence_1": 27622,
+      "emit_sign_cert": 106194,
+      "emit_persistence_1": 38178,
+      "final_sign_unset_after_early": 24336
+    },
+    "low_tail": {
+      "final_sign_cert": 79344,
+      "final_persistence_1": 33472,
+      "emit_sign_cert": 103552,
+      "emit_persistence_1": 46726,
+      "final_sign_unset_after_early": 24208
+    }
+  },
+  "compare": {
+    "qualified": 109188,
+    "any_final_cert_diff": 12894,
+    "any_final_horizon_diff": 9030,
+    "any_prefix_time_or_sign_diff": 24814,
+    "same_consumed_budget": 6300
+  },
+  "examples": {
+    "budget_shift": [
+      [
+        -3,
+        -3,
+        -3,
+        0,
+        3,
+        3
+      ],
+      {
+        "uniform": [
+          -1,
+          0,
+          15
+        ],
+        "high_tail": [
+          0,
+          0,
+          30
+        ],
+        "low_tail": [
+          -1,
+          0,
+          5
+        ]
+      }
+    ]
+  }
+}
