@@ -1,0 +1,5 @@
+# J+1 : le filtre d’émission manque de corrections pour atteindre 60 %
+
+Sur 1 826 jours, TWIN fait 54,521 %. L’oracle qui choisit après coup le double seuil sur n’importe quelle date peut corriger 80 jours et plafonne à **58,877 %**. Si le mot doit être effectivement émis, il n’accède qu’à 14 corrections et plafonne à **55,342 %**, identique sous le budget réel de 25 bascules. Même en corrigeant **toutes les 99 erreurs TWIN parmi les 207 jours d’émission**, sans exiger que le double seuil fournisse la correction, le plafond sur le support global est **59,835 %**, inférieur à 60 %.
+
+Sur les sous-lots, la borne généreuse par erreur TWIN atteint 63,508 % en 2020 et 60,750 % en 2021, mais les corrections réellement accessibles au double seuil sur les jours d’émission sont zéro et une. Il faut donc distinguer un masque qui contient assez d’erreurs dans un petit sous-lot d’un bras qui sait les corriger ; aucun résultat n’est une prédiction ni une couverture universelle d’autres grammaires. Réserve fermée et validation minuit réussie.
