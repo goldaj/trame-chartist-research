@@ -1,0 +1,7 @@
+# USD/JPY — Précontrôle des sources, pas de backtest
+
+Deux cibles distinctes : DEXJPUS (référence américaine directe) et JPY/USD construit en divisant JPY par EUR par USD par EUR **de la même édition BCE**. La seconde est un taux de référence dérivé, pas un prix traité USD/JPY et encore moins une clôture de marché. Ne pas recoller les sources.
+
+La BCE a historiquement déplacé la publication de ~14 h 30 CET à ~16 h CET le 1er juillet 2016 ([communiqué d'époque](https://www.ecb.europa.eu/press/pr/date/2015/html/pr151207.en.html)). La date de fixing ne donne ni l'heure effective de réception ni l'heure de clôture d'un marché. Pour un premier comparatif quotidien, joindre uniquement éditions appariées, retarder d'une édition les variables d'entrée en sensibilité, utiliser la prochaine édition (ni samedi/dimanche reconstruits, ni interpolation), séparer les deux périodes et ne pas traiter le changement d'horloge comme un régime de marché.
+
+Les deux requêtes CSV strictement antérieures à 2022 ont expiré dans le cloud (FRED 12 s sans octet ; ECB 4 s à la connexion, JPY côté BCE testé avant USD). La recherche ciblée de `USDJPY` dans le catalogue indexé n'a pas retourné de résultat ; cela n'établit pas que le dépôt n'a aucun fichier utile. Aucun CSV reçu/épinglé, aucun modèle ajusté. Essayer à une prochaine rotation un export borné différent et contrôler devise de cotation et calendrier avant préenregistrement.
