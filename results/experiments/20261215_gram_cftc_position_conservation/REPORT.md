@@ -1,0 +1,5 @@
+# GRAM · Les cinq positions nettes ne sont pas cinq signaux indépendants
+
+Dans les **261 éditions**, les deux côtés de l’intérêt ouvert se recomposent au contrat près. Les spreads figurent des deux côtés et disparaissent du solde directionnel. La somme des cinq catégories nettes (quatre reportables + non-reportables) est exactement **zéro dans 261/261 cas** : quatre quantités suffisent à reconstruire la cinquième. En retirant deux catégories, seule leur somme est imposée par cette identité, pas leur répartition. L’arrondi peut masquer ce lien : en arrondissant chaque part d’intérêt ouvert en points de pourcentage entiers, la reconstruction de la dernière est fausse dans **99/261** rapports, d’au plus **1 point**.
+
+Conséquence pour un token : vérifier la contrainte avant quantification, éviter une composante redondante, et ne pas traiter le résidu d’arrondi comme un flux. Ce contrôle est sur l'[export officiel CFTC vérifié](../20261215_world_cftc_gold_position_clock/REPORT.md). Rejeu `python check.py <export CFTC borné>`. Aucun gain de prévision prétendu, aucune réserve.
