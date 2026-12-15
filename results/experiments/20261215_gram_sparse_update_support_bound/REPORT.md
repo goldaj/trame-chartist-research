@@ -1,0 +1,7 @@
+# GRAM : dix corrections n’ont pas toujours le même poids
+
+Si les entrées et les décisions sont identiques hors d'un ensemble A, le gain de précision équilibrée dû à leur mise à jour est borné par la somme des poids des erreurs de la référence dans A. Changer à tort une bonne décision a, symétriquement, le coût de son poids de classe. Ces deux extrema sont exacts pour un sélecteur fictif libre de fixer chaque décision de A et connaissant les réponses. Ils ne sont pas un score causal.
+
+Sans regarder les erreurs, si l'on connaît seulement k=|A| et les effectifs p,n, la borne aveugle attribue les k décisions aux classes les plus coûteuses d'abord, dans la limite de leurs effectifs : d'abord min(k,min(p,n)) au poids 1/(2·min(p,n)), puis les autres au poids 1/(2·max(p,n)). Le ratio k/(p+n) est une borne d'exactitude ordinaire, pas de BA ; en cas de fort déséquilibre, il peut sous-estimer l'effet possible.
+
+Vérification exhaustive : 253 952 combinaisons cibles/baseline/masque de six origines, **2 892 672** remplacements. 41 230 masques non vides n'avaient pourtant aucune erreur à corriger. Cet audit de support peut arrêter une piste avant entraînement si sa fenêtre d'action est trop petite pour l'objectif. Le [calendrier Nasdaq 2021](../20261215_world_nasdaq_2021_session_calendar/REPORT.md) fournit une application séparée, avec quinze dates modifiées ; ici il n'y a pas de prix de marché. [Protocole](PROTOCOL.md), [compteurs](metrics.json), rejeu `node check.js`.
