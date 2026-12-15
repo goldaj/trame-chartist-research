@@ -1,0 +1,7 @@
+# D1 · ETH/BTC Binance : tester une heure de marge, pas une journée entière
+
+Le [rejeu inter-places](../20261215_d1_eth_summary_cross_venue_native/REPORT.md) a testé la clôture nominale puis un décalage d’un jour, sans établir le véritable instant de réception. Fixer **une unique marge de 1 heure** : prendre chaque jour à **23 h UTC** à partir de la **bougie H1 Binance exacte clôturée à cet instant**, et construire le même résumé de 24 variations quotidiennes avec 25 clôtures alignées sur cette heure. La cible reste BTC/USD Bitstamp de minuit à minuit, ni déplacée ni raccourcie. La marge n'est pas une preuve de premier reçu, mais le timestamp nominal est strictement antérieur à l'origine.
+
+Contrôles préspécifiés : même résumé à 00 h UTC via Binance D1 natif et même résumé avec 24 h de délai. Pour chaque règle : BTC seul puis marginal BTC+ETH, sans aire. Les six bras partagent l'intersection des dates admissibles, pas d'interpolation, mêmes TRAIN et TEST 2020 S2 / 2021, modèle/scaler résiduel, seuil TWIN, embargo vingt jours. Sources Binance deux paires, manifeste H1 2020–21 et D1 natif épinglés par le pilote. Vérifier 23 h sur chaque ligne et une heure d'écart à l'origine ; distinguer la couverture des trois options.
+
+Mesurer BA, Brier, corrections et dégradations, IC95 mensuels appariés vs TWIN et vs variante nominale, même masque de repli TWIN. Aucun tuning de l’heure et aucune conclusion sur une disponibilité effective Binance. Aucun mouvement de la cible ni accès à la réserve ; résultats agrégés seuls.
