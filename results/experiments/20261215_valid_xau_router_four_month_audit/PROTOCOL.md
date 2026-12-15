@@ -1,0 +1,3 @@
+# Protocole
+
+Rejouer les quatre lots distincts juin à septembre 2021 dans l’ordre sans réestimation. Rapporter BA et Brier des deux experts ; BA des routeurs de marge et enrichi. Calculer IC95 du gain de BA contre rendements par rééchantillonnage des jours stratifiés par mois (2 000, graine fixe) et sensibilité au retrait d’un mois entier. Contraste principal sélecteur de marges signé contre rendements, neuf décisions ou plus ne constituent pas une preuve sans intervalle ni stabilité. Aucune réserve ni argument de déploiement. Estimation exploratoire d’agrégation, pas une validation indépendante supplémentaire.
