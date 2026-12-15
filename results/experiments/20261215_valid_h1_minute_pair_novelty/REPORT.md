@@ -1,0 +1,5 @@
+# VALID · Les paires minute réparent un seul cas inédit
+
+Même menu local à six sur 8 759 heures 2021. Sur les **13 corrections** du candidat ordre réel, **12 existaient déjà** ici et **une** est nouvelle. Il dégrade 16 décisions correctes. L'augmentation du plafond irréalisable sans les réponses est **+0,011 point**, de **56,381 % à 56,392 %** ; minimum **312** nouvelles réparations parfaites pour atteindre 60 %. Le tronc sans ordre apporte aussi une réparation inédite ; le témoin permuté en trouve deux, mais ajoute 42 erreurs. Le test exact au même nombre de bascules chaque semaine et chaque direction CUT ne révèle aucun enrichissement (p ≥ 0,9996 dans les trois bras).
+
+[Rejeu de l’union](../20261215_valid_h1_boj_turnover_union/REPORT.md) : même commande en passant le [script H1 paires minute](../20261215_h1_m1_pair_order/check.py) juste après le fichier BoJ volumes, avant les quatre scripts de familles. Scores du rejeu 2021 contrôlés contre le pilote. Pas de sélection sur ce lot, ni réserve ni résultats par date.
