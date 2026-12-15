@@ -1,0 +1,3 @@
+# Réparations rétrospectives exclusives des dates d'extrêmes H+1
+
+Sur 8 760 / 8 759 origines 2020/2021, même rejeu que le pilote horaire. Après CUT+OHLC, les dates réparent rétrospectivement 68/32 heures (+0,775/+0,364 point). Les moitiés en réparent 24/41, le contrôle tourné 33/29. Après les deux contrôles, il ne reste que 45/20 heures exclusives, soit +0,514/+0,227 point de capacité. L'union entière culmine à 58,609 % puis 55,947 % ; le choix connaît les réponses et n'est pas utilisable en prévision. Le test direct des dates ne se transfère pas. Les fenêtres sont identiques au même essai, sans réajustement ni réserve.
