@@ -1,0 +1,63 @@
+{
+  "words": 6561,
+  "counts": {
+    "fifo_events": 10938,
+    "fifo_expirations": 5052,
+    "fifo_max_pending": 4,
+    "fifo_max_age": 3,
+    "lifo_events": 10474,
+    "lifo_expirations": 6240,
+    "lifo_max_pending": 4,
+    "lifo_max_age": 3,
+    "fixed_events": 11496,
+    "fixed_expirations": 0,
+    "fixed_max_pending": 8,
+    "fixed_max_age": 7,
+    "fifo_lifo_number_same": 6097,
+    "fifo_unbounded_number_same": 6027,
+    "fifo_lifo_number_diff": 464,
+    "fifo_unbounded_number_diff": 534,
+    "fifo_lifo_same_number_date_diff": 166,
+    "fifo_unbounded_same_number_date_diff": 140
+  },
+  "examples": {
+    "fifo_lifo": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        0,
+        1,
+        1,
+        -1
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ]
+    ],
+    "fifo_unbounded": [
+      [
+        -1,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        -1
+      ],
+      [
+        8
+      ],
+      [
+        7
+      ]
+    ]
+  }
+}
