@@ -1,0 +1,3 @@
+# XAU juin 2020 : contrôler le côté de cotation
+
+Même miroir et révision, juin 2020 complet bid et ask. Vérifier 43 200 minutes, écart ask–bid des clôtures, comptes d'écarts négatifs et nuls, désaccords de signe des rendements H+1 close-to-close sur instants de clôture et uniquement pour deux heures consécutives actives, compter aussi heures asymétriquement plates. Séparer 06–18 UTC jours ouvrés de toutes sessions. Source cotée, pas de labels BTC, aucune prévision, pas de coût implicite ni de simulation d'exécution ou change aux extrêmes.
