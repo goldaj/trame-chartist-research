@@ -1,0 +1,7 @@
+# VALID · Volume Cboe et variation d’intérêt ouvert ne sont pas un bilan de flux
+
+**39 séances** de contrôle, avec fichier précédent et suivant. La notice reporte l’intérêt ouvert à la clôture précédente : pour le volume du jour D, il faut relire les stocks dans les fichiers de D et D+1. Utiliser par erreur les fichiers D−1 et D **inverse le signe** de la variation des calls agrégés dans **16/39** séances et des puts dans **18/39**. Cette correction d’horloge est un diagnostic rétrospectif ; **le rapport D+1 n’est pas disponible pour une décision à D**.
+
+Surtout, même à l’horloge corrigée, **39/39** journées ont au moins un produit/côté avec |variation d’OI| > volume rapporté. Sur les calls agrégés, on en trouve **32/39** et sur les puts **26/39**. La [borne comptable du modèle simplifié](../20261215_gram_volume_open_interest_bounds/REPORT.md) ne s’applique donc pas à ce couple de champs. Ces chiffres ne permettent pas d’isoler une cause : périmètres différents, expirations, exercices, ou autres ajustements sont à examiner séparément. Ne pas traiter la différence comme des créations ou fermetures agressives.
+
+[Couverture et horloges](../20261215_world_cboe_daily_two_months/REPORT.md). Rejouer `python check.py <dossier local avec le manifeste et les réponses épinglés>`. Aucun résultat de prévision, pas de rapprochement à travers les trous, données stock/volume non republiées ni réserve ouverte.
