@@ -1,0 +1,7 @@
+# GRAM : la médiane locale rééquilibre un seuil mais peut dégrader l’ordre
+
+[Protocole](PROTOCOL.md) · [rejeu](check.js) (`node check.js`) · [comptes](metrics.json). 135 états factoriels, probabilités actuelles indépendantes du contexte passé dans la fixture. La vraie distribution synthétique est définie par la probabilité brute, pas la marge recentrée.
+
+Les deux règles prédisent la hausse dans **54 cas sur 135**. Pourtant, la médiane passée bascule **28 décisions**, inverse **1 169 des 7 290 paires** de scores bruts distincts (16,04 %) et en rend **595** ex æquo. L’AUC pondérée par la vérité synthétique passe de **0,667 à 0,617**, et la précision équilibrée attendue de **62,50 % à 58,18 %**. La rotation appariée des médianes reproduit exactement le résultat, parce que la fixture rend volontairement passé et futur indépendants.
+
+Pour TRAME : garder à la fois le score brut, la médiane disponible et la marge recentrée. Évaluer les paires renversées, l’AUC sur les scores bruts et sur les marges, le nombre de bascules et leur neutralisation par un témoin au même budget. Un seuil constant ne reclasserait pas les scores ; une transformation qui dépend du contexte peut le faire sans qu’une fréquence de vote moyenne ne le révèle. Ce test n’établit pas que le phénomène explique quantitativement la perte observée dans le [rejeu J+1](../20261215_d1_preq_causal_direction_calibration/REPORT.md). Aucun score BTC, réserve fermée.
