@@ -1,0 +1,3 @@
+# Protocole
+
+Comparer GLD Closing Price du sponsor et XAU/USD milieu bid/ask minute à 16 h New York (20 h UTC sur juin–septembre 2021). Uniquement séances GLD consécutives dans un même mois avec des deux côtés une minute XAU qualifiée ; ne pas combler week-ends ou jours fériés, la cible porte sur la prochaine séance GLD. Témoins XAU à 19 et 21 UTC sur les mêmes séances et sans changement d’horloge observée. Compter signes concordants, proches de zéro, et données XAU à plat dans l'heure précédant l'ancrage (pause de marché). Rapport avec et sans clôture anticipée des séances GLD identifiée par calendrier officiel si une date concernée existe. Aucun entraînement, aucune redistribution du sponsor, réserve fermée.
