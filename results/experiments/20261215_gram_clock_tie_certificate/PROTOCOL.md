@@ -1,0 +1,3 @@
+# Protocole synthétique
+
+Tous les chemins de cinq incréments dans {−2,−1,0,1,2}, origine fixe à zéro. Extrêmes horodatés au premier indice réalisant la valeur. Vérifier la robustesse de chaque indice et de la paire lorsque chacun des cinq niveaux varie indépendamment de −1, 0 ou +1. Comparer un certificat exact par bornes et un certificat plus conservateur qui exige une séparation stricte de tous les niveaux. Compter robustes exacts et certifiés, faux positifs, pertes de couverture du témoin strict. Aucun modèle de marché ni prévision.
