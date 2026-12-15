@@ -1,0 +1,9 @@
+# GRAM : ranger deux relations dans un symbole ne doit pas les transformer en rang
+
+Cinq états par relation et deux relations ordonnées : 25 mots. Un identifiant `5 × code₁ + code₂` conserve les 25 à **cinq bits de stockage fixe**. Deux symboles conservés séparément à trois bits chacun demandent six bits ; quatre coordonnées ternaires stockées indépendamment demandent huit bits. Ces tailles sont des formats explicites, **pas** des coûts de modèle ni une limite pour toute compression. Relire le quotient et le reste reconstitue exactement les deux largeurs et le produit croisé. Le remplacement de la seconde largeur par ce produit, à l’inverse, laisse seulement 19 codes et 16 mots sans ambiguïté.
+
+Exemple : (monte, s’élargit) et (s’élargit, monte) ont la même somme de codes, 4, mais des orientations opposées. Le symbole conjoint les distingue (8 et 16). Les codes d’orientation positive [8, 14, 17, 21] et négative [9, 13, 16, 22] s’entrelacent : un seul seuil sur cet identifiant ne sépare pas les directions. Le problème est alors **le décodeur**, pas une perte lors de la tokenisation. On peut utiliser le symbole comme une catégorie et récupérer les interactions au besoin ; un décodeur qui fait simplement `poids × identifiant` introduit un ordre arbitraire.
+
+Ce résultat répond à une limite du [test D1 de remplacement signé](../20261215_d1_interval_signed_interaction/REPORT.md) : garder largeur et orientation est possible sans augmenter le nombre de symboles, mais il faudra comparer **à budget effectif de modèle égal** un vrai décodeur catégoriel et les coordonnées originales. Une table de 25 valeurs pourrait surapprendre des séquences rares. Aucun gain de marché ici.
+
+[Protocole](PROTOCOL.md), [fixtures et code](check.js) (`node check.js`), [catalogue exact des mots](metrics.json). Aucune réserve ni données individuelles.
