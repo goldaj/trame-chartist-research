@@ -1,0 +1,7 @@
+# WORLD — Un prix négatif peut retourner le signe d’un rendement en pourcentage
+
+Le 20 avril 2020, le WTI rapproché de mai est passé sous zéro. [L’EIA documente le règlement négatif](https://www.eia.gov/Todayinenergy/detail.php?id=43875) et [distingue cet épisode des échéances plus lointaines et du Brent](https://www.eia.gov/todayinenergy/detail.php?id=43495). Ne pas traiter une échéance positive ou le Brent comme un substitut à la valeur qui a franchi zéro.
+
+Dans six couples **simulés**, le pourcentage usuel est défini dans cinq cas mais ne conserve le sens du changement que dans deux. De −20 à −10, le niveau remonte : le ratio annonce pourtant −50 %. Le log-rendement standard exige deux niveaux positifs (un seul couple ici). Une valeur signée telle que la différence d’asinh, avec **la même échelle positive passée aux deux extrémités**, conserve le sens dans les six couples. En revanche, changer l’échelle de 10 à 20 entre deux prix simulés inchangés à 15 crée une baisse artificielle (−0,50162 environ). Aucun de ces nombres n’est un prix de marché.
+
+Pour le token monde : tester masque de domaine, différence native et transformation monotone à échelle fixée sur TRAIN ou à une échelle passée commune ; conserver contrat et unité. Cette transformation est un encodage, pas un rendement en capital. La règle n’affecte pas les séries dont les niveaux positifs et l’identité sont certifiés, et ne justifie pas un changement au bot. [Protocole avant mesure](PROTOCOL.md) · [Code](check.js) · [Fixture](metrics.json). Aucun backtest BTC ni réserve.
