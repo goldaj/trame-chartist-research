@@ -1,0 +1,7 @@
+# VALID · La tête auxiliaire apprend-elle une non-linéarité utile ?
+
+Rejouer les têtes du [pilote BTC de trajet](../20261215_d1_path_auxiliary_labels/REPORT.md), sans changer la cible, les données, le seuil, les masques ou le modèle. Suite à [l’identité de repli aux deux classes](../20261215_gram_auxiliary_softmax_factor/REPORT.md), étudier les log-cotes marginales des têtes multinomiales (premier demi-jour, second demi-jour, permutation TRAIN).
+
+Pour chacune, approximer **les log-cotes prévues par la tête sur TRAIN**, jamais les labels, par moindres carrés avec une constante et les mêmes covariables déjà normalisées sur TRAIN. Reporter cette projection affine en TEST, conserver la mise à jour 0,25 du logit TWIN et le même recentrage par la fréquence de hausse TRAIN. La tête binaire est un contrôle qui doit être reproduit numériquement par cette projection, car elle est affine par construction. Comparer score de la tête exacte vs projection, effet sur décisions, distribution des écarts de log-cotes (RMS et max), BA, Brier, corrections et dégradations, IC95 mensuel vs tête exacte et TWIN. Même 366/365 jours chronologiques 2020/21, aucun nouveau réglage.
+
+Pas de projection apprise sur TEST, pas de réentraînement de la cible ni hypothèse sur une relation causale. Si l’incertitude domine, la conclusion est « part non linéaire non démontrée ». Réserve fermée et sorties agrégées seules.
