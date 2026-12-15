@@ -1,0 +1,3 @@
+# XAU H+1 : capacité oracle des deux fenêtres de fit
+
+Rejouer les quatre bras XAU juin 2020/21 ajustés sur les mêmes 180 heures de mai ou juin 2019. Même support et mêmes paramètres. Comparer oracle rendements seul (deux fenêtres), puis + OHLC, puis + dates moyennes au sens du pilote (dates exactes du haut et du bas pour chaque fenêtre), puis + rotations. Pour les dates seuls, chiffrer les apports exclusifs par mois de fit après rendements, OHLC et rotations. BA avec poids égaux par classe, montrer aussi BA du vote à majorité stricte avec repli rendements juin en cas d'égalité. Oracle utilisant les réponses, aucune sélection, aucune réserve.
