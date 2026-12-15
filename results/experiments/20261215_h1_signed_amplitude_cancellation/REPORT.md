@@ -1,0 +1,5 @@
+# H+1 — Le rythme signé ne qualifie aucune correction de CUT
+
+Sur les deux lots de **17 520 heures**, l'accord ou l'annulation des retours de forte amplitude, orientés par CUT, n'a qualifié **aucune cellule TRAIN** avec les garde-fous prévus. Même résultat pour les témoins. Le modèle repli CUT conserve **57,27 % (2018–19)** et **55,31 % (2020–21)**, sans réparer ni dégrader une heure. L’intervalle de différence [0 ; 0] décrit des décisions identiques et ne démontre ni l'absence de signal ni un effet permis sous d'autres règles. Quatre contextes incomplets sont comptés en repli dans le lot récent.
+
+Orienter le code par CUT est un simple renommage de cellules si on conditionne déjà sur le sens de CUT : l'égalité des deux sorties a été vérifiée. Le témoin sans amplitude permet un vrai changement de contenu. Ce test indique qu'une amplitude utile pour produire le prochain token ne suffit pas à corriger le **sens** avec ce sélecteur. Aucun réglage après MONITOR. [Protocole](PROTOCOL.md) · [Code](check.py) · [Agrégats](metrics.json).
