@@ -1,0 +1,3 @@
+# Protocole J+1
+
+Répliquer le diagnostic de fermeture anticipée sur des heures BTC déjà épinglées. Jour UTC complet (24 bougies H1 closes) et chemin de rendements open–close cumulés, sans gaps. Bornes absolues p95/p99/p99,9/max du TRAIN 2017–2019 exclusivement ; monitoring 2020/21. Aux pas 12, 18 et 22, compter certificats haut, bas et paire, erreurs, transgressions du suffixe et témoin naïf. Vérifier la convention minuit. Il s’agit d’un diagnostic structurel sur jours observés, pas de performance de prévision, aucune réserve ni promotion.
