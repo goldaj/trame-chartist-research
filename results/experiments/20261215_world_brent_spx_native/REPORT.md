@@ -1,0 +1,3 @@
+# Brent spot — Le mot du S&P 500 ne bat pas le témoin
+
+Sur 255/249 observations de test en 2020/21, le mot Brent/actions fait **47,27 % / 52,24 %**, contre **49,68 % / 49,72 %** pour Brent seul au même retard. L'écart n'est pas stable et ses IC mensuels incluent zéro. Le S&P permuté reste devant les deux années (**51,16 % / 53,18 %**). Brent seul récent est à **52,92 % / 50,84 %** ; l'association simple des deux rendements sans grammaire fait 52,45 % / 52,97 %. 750 cas TRAIN. Pas d'horloge de réception attestée, garde de sept jours pour le mot et pas d’imputation. Ce sont des observations Brent spot, pas un futur ni le BTC. Rejouer `python check.py CHECK_WORLD_SPX CHECK_H1_BRENT SP500_CSV BRENT_CSV`. Réserve fermée.
