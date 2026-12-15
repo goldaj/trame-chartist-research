@@ -1,0 +1,5 @@
+# D1 · La prime indicative GLD n’améliore pas la direction BTC
+
+Sur **1 826 jours**, TWIN **54,521 %**, ajout de l’âge et du rendement GLD **53,732 %**, puis prime indicative **52,852 %** (116 corrections, 143 erreurs ajoutées vs TWIN). Prime contre âge/rendement : **−0,881 point**, IC95 mois [−2,203 ; +0,492] ; version à une séance de retard **53,377 %**. La prime améliore marginalement le Brier du bras GLD (0,247866 vs 0,247928) mais ne bat pas TWIN (0,247736). Le masque de source couvre tout le lot, mais en 2017 la réserve d’apprentissage du panneau d’évaluation est insuffisante et tous conservent TWIN.
+
+[Test de la source](../20261215_world_gld_premium_clock/REPORT.md), deux minuits de garde et 33 mutations futures réussies, sans établir la réception historique. Le NAV et le fixing ne sont pas utilisés. Rejeu depuis le checkout TRAME avec PYTHONPATH=. : `python check.py <qualificateur/check.py> <archive sponsor> <panel clôture privé>`. Aucune réserve, données du sponsor non redistribuées.
