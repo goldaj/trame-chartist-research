@@ -1,0 +1,7 @@
+# GRAM : un token adaptatif doit emporter la version de son alphabet
+
+[Protocole](PROTOCOL.md) · [rejeu](check.js) (`node check.js`) · [comptes](metrics.json).
+
+Sur **279 936 trajectoires** et **1 119 744 cibles synthétiques**, le seuil fixé avant la cible et le seuil recalculé après celle-ci donnent un token différent dans **14,81 %** des cas. Recalculer l’ancien token avec le nouvel alphabet renomme **14,81 %** des tokens précédents et change le verdict « même token ou transition » dans **7,41 %** des comparaisons. Même lorsque deux mouvements consécutifs sont strictement identiques, **20 736 sur 139 968** changent de token scellé uniquement parce que le seuil a changé. Exemple : dans `[+1,+1,+2,+2,+2]`, les deux derniers +2 sont au-dessus de 1 puis au plus égaux à 2, selon la médiane des trois magnitudes qui les précèdent.
+
+Pour TRAME : garder `token, forecast_id, codebook_version, seuil_connu_à_l_origine`. Noter chaque prévision puis apprendre sur le token **défini quand la prévision a été produite**. Un recodage causal du passé peut servir d’entrée à la prochaine prévision, mais doit rester séparé de l’historique scellé, comme un nouveau champ `transition_à_alphabet_commun`. Comptabiliser l’avantage éventuel séparément pour le signe, l’amplitude et le joint. Aucun score de marché ; le test BTC déjà publié utilisait un seuil TRAIN fixe, il n’est pas invalidé par cette simulation. Réserve 2022–2026 fermée.
