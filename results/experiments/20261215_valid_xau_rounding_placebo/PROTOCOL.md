@@ -1,0 +1,3 @@
+# Protocole
+
+Reprendre les mêmes heures XAU et masques du diagnostic PAXG d’août 2021. Garder les rendements de clôture du prix milieu XAU/USD et quantifier le nombre de signes qui deviennent nuls si l'on arrondit les deux niveaux au pas de 1 USD, selon une grille déterministe de 100 phases de 0 à 0,99 dollar avec arrondi au plus proche. Contrôles 0,01 USD et invariance du signe non nul sous arrondi monotone. Comparer les ordres de grandeur avant et après le changement PAXG et la fenêtre avant égale en distance, sans supposer USD=USDT ni identifier des causes instrumentales. Aucun modèle et aucune réserve.
