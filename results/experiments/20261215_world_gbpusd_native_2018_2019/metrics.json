@@ -1,0 +1,84 @@
+{
+  "results": {
+    "H1": {
+      "train": 2622,
+      "test": 4324,
+      "strict_n": 1358,
+      "first_n": 4256,
+      "arms": {
+        "return": {
+          "n": 4324,
+          "ba": 0.4996033208930714,
+          "brier": 0.25008704691310224,
+          "repairs": 0,
+          "harms": 0,
+          "q05": 0
+        },
+        "strict": {
+          "n": 4324,
+          "ba": 0.5046780961884786,
+          "brier": 0.2500421135754111,
+          "repairs": 128,
+          "harms": 105,
+          "q05": 0.02734414033094953
+        },
+        "first": {
+          "n": 4324,
+          "ba": 0.5086612550849918,
+          "brier": 0.2502721857833149,
+          "repairs": 710,
+          "harms": 666,
+          "q05": -0.01119839685703207
+        }
+      }
+    },
+    "D1": {
+      "train": 243,
+      "test": 244,
+      "strict_n": 81,
+      "first_n": 243,
+      "arms": {
+        "return": {
+          "n": 244,
+          "ba": 0.5131392285347565,
+          "brier": 0.24990386379174123,
+          "repairs": 0,
+          "harms": 0,
+          "q05": 0
+        },
+        "strict": {
+          "n": 244,
+          "ba": 0.501080861987435,
+          "brier": 0.24946991272114902,
+          "repairs": 3,
+          "harms": 6,
+          "q05": -3.586302413222484
+        },
+        "first": {
+          "n": 244,
+          "ba": 0.49986489225157066,
+          "brier": 0.24902121600751162,
+          "repairs": 29,
+          "harms": 32,
+          "q05": -6.301356952742365
+        }
+      }
+    }
+  },
+  "quality": {
+    "2018": {
+      "sha256": "38063d33cdb22634cf4ed6d67f8c6d20345c5d904be9dcd33ca928ec4153481f",
+      "unique_minutes": 372261,
+      "exact_duplicates": 0,
+      "reversals": 0,
+      "excluded_outside_utc_year": 0
+    },
+    "2019": {
+      "sha256": "bc6d390e539d267fcd7856851db463fc098de5d7f7d732ddca75604f4a259bf2",
+      "unique_minutes": 372336,
+      "exact_duplicates": 60,
+      "reversals": 1,
+      "excluded_outside_utc_year": 0
+    }
+  }
+}
