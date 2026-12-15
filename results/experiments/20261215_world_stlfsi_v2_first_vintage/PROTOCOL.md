@@ -1,0 +1,3 @@
+# WORLD — Début du millésime STLFSI 2.0
+
+Audit documentaire, sans entraînement. Établir la dernière publication de STLFSI 1.0, la première date de STLFSI 2.0 et le changement de calcul d’après la Fed de Saint-Louis et ALFRED. Mesurer le nombre d’origines H+1/J+1 qu’un raccord sur la clôture UTC de la semaine du 20 mars 2020 placerait avant le début UTC de la date de première édition, puis avant une garde de lendemain UTC. Ce décompte est un exemple de jointure, pas un nombre de fuites observées. Pas de séries de réserve, pas de prix, pas de score marché. Ne pas traiter les derniers niveaux cités dans les deux versions comme une révision du même vendredi sans observation appariée et millésimée.
