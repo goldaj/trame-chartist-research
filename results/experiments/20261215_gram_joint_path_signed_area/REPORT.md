@@ -1,0 +1,7 @@
+# GRAM · L’aire orientée retient une partie de l’ordre inter-actifs
+
+Univers exhaustif de **65 536** chemins de deux actifs, un axe change par observation. Le token marginal donne les trajectoires des deux actifs séparément, sans leurs pauses. Il suffit pour savoir quel axe touche +2 en premier (ou qu’aucun ne le fait) dans **58 704** cas. Ajouter une aire totale orientée porte la couverture à **61 688**, contre **59 752** avec l’aire absolue. Deux aires par moitié donnent **62 902** ; l’aire totale et les deux moitiés donnent **64 220**, avec **1 316** cas ambigus (contre 6 832 pour les marges seules). Le vocabulaire passe de 2 304 à 32 096 jetons pour cette dernière option : pas de compression gratuite.
+
+Deux chemins conservés dans les métriques ont exactement les mêmes déplacements marginaux, mais des aires **+8 et −8**, et des axes de premier franchissement opposés. Les 65 536 chemins ont également été vérifiés sous permutation des axes : aire antisymétrique, côté inversé, et aucune convention de temps inventée.
+
+La désambiguïsation est structurelle (relecture d’un ordre passé, avec un temps global déjà connu) ; ni test de prévision, ni prétention d’ordonner des messages réels simultanés. Rejouer `python check.py`. Aucune donnée privée ou marchande.
