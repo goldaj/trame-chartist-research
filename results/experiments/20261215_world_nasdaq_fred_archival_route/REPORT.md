@@ -1,0 +1,7 @@
+# WORLD : source Nasdaq de repli identifiée, fichier non reçu
+
+[FRED NASDAQCOM](https://fred.stlouisfed.org/series/NASDAQCOM) décrit correctement la clôture quotidienne du Nasdaq Composite et attribue la série à Nasdaq, Inc. [ALFRED](https://alfred.stlouisfed.org/series/downloaddata?seid=NASDAQCOM) offre un catalogue de millésimes et une [édition datée du 31 décembre 2021](https://alfred.stlouisfed.org/release?ob=pv&od=desc&rd=2021-12-31&rid=328&rt=equipment&t=equipment). Cela ne remplace ni le contenu téléchargé ni un horodatage d'arrivée des valeurs.
+
+Les deux téléchargements bornés à 2004–2021 ont expiré après dix secondes sans octets CSV. Le 200 observé sur le chemin ALFRED était l'ouverture du tunnel, pas une réponse du fournisseur. Le rendu web ne donnait pas non plus accès aux URL CSV bornées. Il n'y a pas de refus d'accès ou d'indisponibilité universelle établi : juste deux non-réceptions depuis ce run. Voir les [preuves de tentative](metrics.json) et le [protocole](PROTOCOL.md).
+
+Ne pas assimiler cette source au classeur Nasdaq originel : aucune valeur, empreinte ou concordance observée. La branche de quorum avec deux voix déjà fixées a été [écartée indépendamment](../20261215_valid_d1_partial_quorum_bound/REPORT.md), sans besoin de reconstruire cette archive pour elle. Aucun backtest, aucune réserve et aucune intervention demandée. Utiliser une nouvelle source seulement dans un protocole séparé lorsque les octets et le calendrier seront vérifiés.
