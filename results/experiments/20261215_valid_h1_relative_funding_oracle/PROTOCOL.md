@@ -1,0 +1,3 @@
+# VALID — Diversité incrémentale du funding croisé à H+1
+
+Rejouer les quatre bras existants funding synchronisé par létablissement des deux taux (âge, BTC, BTC+ETH avec spread courant, spread retardé), avec seuils CUT natifs. Sur les blocs 2021 préexistants, mesurer en ajout au menu H+1 volume et annulations l’incrément oracle réparables au-delà du bras âge et du bras BTC seul, même cohorte et classes, puis les dommages directs. Si menu exact non disponible, ne pas reconstruire un score de recouvrement par agrégats : rapporter la comparaison restreinte au menu âge+BTC+retard, l’étiqueter explicitement et conserver CUT comme repli. Aucun choix avec étiquettes ni accès à la réserve.
