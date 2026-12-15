@@ -1,0 +1,3 @@
+# WORLD : identifier les deux régimes du fixing de l’or
+
+Vérifier dans les sources primaires la dernière date de l’ancien London Gold Fix, l’ouverture du benchmark LBMA/IBA et l’heure d’effet annoncée par le sponsor GLD. Séparer début d’enchère, effet contractuel, cutoff de midi New York et heure publique d’un prix effectivement reçu. Calculer le décalage sur la date historique via fuseaux IANA. Vérifier la nature exacte des séries concernées : prix de valorisation du métal et NAV, pas cotation d’origine de l’ETF. Aucun téléchargement de prix licenciés, ni données 2022–26, ni score.
