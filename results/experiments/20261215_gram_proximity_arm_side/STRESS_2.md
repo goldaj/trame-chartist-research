@@ -1,0 +1,3 @@
+# Second témoin, ajouté après le premier stress et avant son propre calcul
+
+Le premier masque (1, 3, 5, 6) n’a produit aucun changement de polarité. Tester une suppression contiguë plus sévère : ne conserver que les instants 2, 5 et 6. Même automate et mêmes chemins, sans interpolation. Rapporter l’écart à l’observation complète. Ce diagnostic ne valide pas une fréquence réelle des données manquantes.
