@@ -1,0 +1,3 @@
+# WORLD — Déterminer ce que désigne une clôture VIX dans un token monde
+
+Audit sans prix ni fit. Confronter les annonces CFE d’octobre 2020 et janvier 2021 aux certifications 20-028 et 21-001. Convertir en UTC des exemples fixes (23 et 26 octobre 2020, 2 novembre 2020, 25 janvier 2021 et exemple de séance anticipée du 27 novembre 2020 sous règle annoncée). Distinguer heure de référence, confirmation et réception ; différencier le spot VIX, les options SPX/VIX indicatives et le règlement quotidien VX/VXM. Les dates exemples de régime ne prouvent pas la réception. Ne pas traiter des contrats équivalents à échéance identique comme sources indépendantes. Pas de prix ni de score.
