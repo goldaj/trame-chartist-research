@@ -1,0 +1,7 @@
+# H1 · Reconnaître des analogues au lieu de pondérer chaque attribut
+
+Tester un décodeur à **64 voisins** des cas TRAIN, pas un modèle à états ni bayésien. Mots : six sommes de signes des retours open→close des bougies H1, groupées quatre par quatre sur les 24 dernières bougies entièrement clôturées. Résumé commun : rendement close/open sur la journée, amplitude, dispersion des retours et somme des signes. Témoin histogramme : même six nombres triés plutôt qu'ordonnés ; témoin supplémentaire sans mot. Les transformations ne changent pas les dates ni le contenu disponible.
+
+Croiser les trois représentations avec ridge résiduel existant et recherche exacte des 64 voisins euclidiens (KDTree), standardisation TRAIN uniquement avec minimum 10⁻⁹. Pour les voisins, ajouter 0,5 fois la moyenne de `y−CUT` chez les voisins au CUT de l’origine et borner à [0,1]. Même défaut CUT lorsque 24 clôtures manquent ; seuil CUT inchangé. Pas de choix de K après score, pas de réentraînement pendant TEST, un fil CPU, borne de 60 s.
+
+Source BTC/USD H1 connue, SHA pré-2022 `bb273834004f506bf31118474e2c64ed73900c22b7b6d1f8ac4737fecd27d1f3`. CUT `ef9cb0b126b7f84dd77efb9b2438103e83d34fdbb9a41a96514378b3c9d02546`. Cohortes 2020/2021 disjointes, entraînement antérieur et embargo 24 h. Mutation de la bougie après l’origine et contrôle qui change l’ordre sans changer les blocs. Mesurer précision équilibrée, Brier, corrections et dégradations, IC95 hebdomadaire apparié. Ni réserve, ni résultats sur données individuelles.
