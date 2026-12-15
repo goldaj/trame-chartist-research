@@ -1,0 +1,2 @@
+const run=()=>{const v=Date.parse('2023-06-30');const origins=['2015-01-01','2018-01-01','2021-12-31','2023-06-29'].map(d=>({d,date_only_includes:Date.parse('1990-01-31')<=Date.parse(d),edition_gate_includes:v<=Date.parse(d)}));let n=0;for(let y=1990;y<2022;y++)for(let m=0;m<12;m++){const t=Date.UTC(y,m+1,0);if(t<v)n++;}if(n!==384||origins.some(x=>x.edition_gate_includes))throw Error('gate');return {release_date:'2023-06-30',months_pre_2022_nominal:n,eligible_pre_2022:0,origins};};
+console.log(JSON.stringify(run(),null,2));
