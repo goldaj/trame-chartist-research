@@ -1,0 +1,5 @@
+# Première traversée avec vitesse bornée
+
+Les 52 488 comparaisons de préfixes concordent exactement avec l'énumération. L'automate conserve (cours initial, dernier cours) et élimine les états sans prolongement jusque t par un filtre en arrière **sur le seul préfixe déjà observé**. Avec vitesse 1 et seuil 2, ignorer la vitesse invente des issues dans 729/729 mots complets ; même en respectant la vitesse, traiter les émissions anciennes comme irrévocables invente encore des issues dans 108/729 mots sans trou et 198/729 avec un trou. Une possibilité conditionnelle n'est donc pas un token définitivement acquis. Pour émettre en continu, garder des états absorbés vivants par dernière valeur, ou attendre un certificat irrévocable ; ne pas réécrire les tokens passés.
+
+1 691 144 vérifications d'arêtes actives contre 12 702 096 chemins candidats comptés. Le premier chiffre exclut le filtrage arrière et n'est pas un benchmark de temps. La vitesse est une contrainte synthétique, pas une hypothèse garantie sur marché. Aucun score BTC. Rejeu : `python check.py`.
