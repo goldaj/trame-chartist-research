@@ -1,0 +1,3 @@
+# WORLD : un modèle quotidien n’est pas une source quotidienne datée
+
+Vérifier la méthode et la première annonce publique retrouvée du modèle de prime de terme ACM : étude, données sous-jacentes, fréquence annoncée, ancien millésime décrit, et différence entre date d’observation et date de dépôt. Tester uniquement la route publique indiquée par les sources ; pas de contact au nom du propriétaire. Ne pas importer le fichier actuel couvrant la réserve. Qualifier l’usage causal pré-2022 et distinguer prime nominale estimée, taux réel TIPS et taux sans prime. Pas de score de marché.
