@@ -1,0 +1,7 @@
+# D1 · Le volume change la frontière, pas les prévisions
+
+Le token coupe la journée au premier franchissement de la moitié du volume de la veille. Les descripteurs du découpage réel diffèrent des descripteurs du faux découpage (volume déplacé de 12 h, prix inchangés) dans **290/366 jours en 2020** et **287/365 en 2021**. Dimensions communes conservées ; les quatre champs des morceaux sont neutres dans tous les bras quand l'une des deux coupes ne laisse pas deux segments dans la journée. Pour la journée d’origine et la veille, fenêtre H1 clôturée jusqu’à minuit inclus, sans bougie vide ; précontrôle UTC et test de troncature passés.
+
+Pourtant, **les quatre variantes (commun, seuil, midi, volume déphasé) ont exactement les mêmes décisions entre elles** : **56,718 % vs 56,652 % TWIN** en 2020 (3 corrections, 2 dégradations ; IC95 [−0,841 ; +0,913] point), puis **52,970 % vs 55,698 % TWIN** en 2021 (7 corrections, 17 dégradations ; IC95 [−5,250 ; −0,727]). Brier 2020 candidat 0,242916 contre 0,242917 déphasé et 0,243257 TWIN ; 2021 candidat 0,250155 contre 0,250158 déphasé et 0,249911 TWIN. Aucun gain de segmentation démontré avec ce décodeur ni de validation indépendante.
+
+Rejouer depuis le checkout TRAME : `PYTHONPATH=. python research/trame_parallel/valid_midnight_marker.py` puis `PYTHONPATH=. python check.py`, un fil CPU. Pas de données ou de prévisions par cas, ni réserve.
