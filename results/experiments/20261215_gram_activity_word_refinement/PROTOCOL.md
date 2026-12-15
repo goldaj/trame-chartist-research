@@ -1,0 +1,3 @@
+# Protocole synthétique
+
+Sur six pas pris dans {−2,−1,0,1,2}, comparer un mot de quatre signes/ratios de masse positive découpé en quartiles d'activité absolue à quatre groupes de temps égaux. Diviser chaque pas ±2 contigu en deux pas ±1 de même signe, sans changer l'ordre. Les frontières d'activité sont fractionnables ; mesurer invariance et nombre de mots. Contre-épreuve : un pas net inchangé mais décomposé en excursion de signe opposé, donc activité brute changeante. Aucune prévision, uniquement une propriété du codage après observation du bloc.
