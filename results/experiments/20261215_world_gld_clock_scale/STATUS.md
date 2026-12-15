@@ -1,0 +1,3 @@
+# GLD · Test prêt, en attente de l’archive
+
+La fixture distingue les jours réellement écoulés d'un témoin retardé et vérifie qu'un mouvement après l'origine ne modifie pas le token. Le [script](check.py) est prêt à rejouer la référence avant toute mesure. Aucune BA ou perte nouvelle n’a été calculée : [l'archive du sponsor](https://www.spdrgoldshares.com/usa/gld/) n'était pas en cache de travail et les deux tentatives cloud ont expiré. Aucun actif, fixing ou NAV ne remplace la clôture GLD. Reprendre ce dossier si la copie épinglée (ou une copie réconciliée en vérifiant d'abord le bras publié et en éditant explicitement le hash) revient; ne pas relancer à chaque cycle. Les autres axes continuent. Réserve fermée.
