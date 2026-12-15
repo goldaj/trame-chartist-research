@@ -1,0 +1,3 @@
+# WORLD · Vérifier la récupération pré-2022 du S&P 500 épinglé
+
+La série FRED SP500 a une fenêtre de diffusion roulante. Récupérer une fois l’export officiel sur 03/01/2017–31/12/2021, comparer aux octets du CSV gelé, puis, s’il diffère, vérifier canonicalisation de la ligne d’en-tête et des absences, dates uniques, clôtures non vides et égalité exacte des valeurs décimales au support identique. Aucune valeur brute redistribuée (données d’indice réservées), aucune nouvelle période BTC, pas de fit. Rapporter l’empreinte publique et le résultat de comparaison, pas le fichier. Si l’export a déjà perdu les premières dates, ne pas fabriquer de continuité et préciser la dépendance au gel conservé hors dépôt public.
