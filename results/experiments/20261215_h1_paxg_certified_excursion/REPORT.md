@@ -1,0 +1,5 @@
+# H+1 — Excursion PAXG certifiée
+
+**53,539 %** pour le certificat sur 8 759 origines en 2021, contre **53,813 % CUT**, 53,600 % rendements BTC, 53,517 % chemin central et 53,308 % certificat retardé. Le certificat change au moins un bloc sur 6 196 fenêtres, sans dépasser même le témoin rendements. Avant/après la rupture du tick : 52,612/55,357 % contre 52,763/55,783 % CUT ; les fenêtres traversant la coupure ne sont dans aucune des deux strates. TRAIN : 2 727 origines qualifiées ; MONITOR : 8 406 qualifiées, sinon repli CUT. IC et corrections/dommages par bras dans metrics.json.
+
+Même cible BTC ; le prix PAXG est discrétisé artificiellement pour éprouver la tokenisation, non pour reconstituer des cours invisibles. Aucun gain confirmé. Rejouer `python check.py BTC_ZIPS CUT_NPZ LECTEUR_TRADE_SIZE PAXG_ZIPS` avec un seul fil CPU. Les lecteurs/entrées sont épinglés dans le programme, aucune sortie par cas.
