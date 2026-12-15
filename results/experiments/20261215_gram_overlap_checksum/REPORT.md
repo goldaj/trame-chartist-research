@@ -1,0 +1,5 @@
+# GRAM · Un résidu adapté au masque distingue tous les chemins synthétiques
+
+Sur **137 781** couples mot–masque à deux sommes manquantes : extrémités seules **46 242** (33,6 %), + somme modulo 3 **103 590**, + somme alternée seule **122 058**, + les deux résidus fixes **136 638**, + un seul résidu adapté **137 781**. Les deux résidus fixes ne séparent pas 1 143 mots lorsque le fragment central a six positions : la somme annule l’alternance sur longueur paire et la somme alternée donne un facteur six, nul modulo trois. La variante adaptée supprime un coefficient dans ce cas, laissant un facteur cinq inversible modulo trois. Le dernier résidu représente trois valeurs, sans prétendre à un gain de bits face à une ancre ternaire de même coût.
+
+Point de vigilance : le choix du résidu suppose que le producteur connaît le masque et **dispose de tous les symboles**. Si les symboles eux-mêmes manquent ou si des sommes disparaissent après l’encodage, cette garantie ne s'applique pas. [Pilote des ancres](../20261215_gram_overlap_anchor/REPORT.md), données exclusivement synthétiques, aucune conclusion de prévision. Rejeu `python check.py`.
