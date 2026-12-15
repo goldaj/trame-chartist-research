@@ -1,0 +1,9 @@
+# GRAM : certifier une frontière sans rejouer toute la fenêtre
+
+Sur 6 560 mots synthétiques non nuls, la coupe au premier quart de masse depuis la fin est stable à **toute** modification permise d’un seul pas, d’une unité, pour **1 300 mots (19,82 %)**. Le témoin à marge uniforme ±3 en retrouve 1 025 (15,63 %) : **275 certificats supplémentaires**, pas d’erreur dans les 69 976 perturbations contrôlées. 19 536 perturbations changent effectivement la frontière (27,92 % sur les perturbations de la grille, pas une fréquence observée). Le mot nul est traité à part : aucun découpage, et chacune de ses huit augmentations crée une frontière.
+
+Le test joint vérifie que le suffixe de longueur k atteint le quart, et que celui de longueur k−1 ne l’atteint pas. Grâce aux masses positives ou nulles, les suffixes plus courts ne peuvent pas dépasser le cumul de k−1. En cas de correction locale, le score entier `4 × cumul − total` change de trois fois la correction si la case est incluse, et de l’opposé sinon. Trois zones suffisent : hors suffixe k, sa première case, et dans le suffixe k−1. On vérifie aussi que la masse totale ne devient pas nulle. Cela explique pourquoi le témoin uniforme est prudent mais parfois inutilement strict ; le [contre-exemple](metrics.json) est le mot dont seule la dernière case vaut deux, et dont la frontière reste à un.
+
+Ce test mesure la résistance d’un **découpage** à une correction bornée et unitaire, pas la résistance de sa prévision ni des changements simultanés. Il ne valide pas l’hypothèse qu’une vraie donnée aurait de telles erreurs. Le [pilote H1 par seuil de mouvement](../20261215_h1_motion_clock_split/REPORT.md) reste sous CUT ; ce certificat est un contrôle pour un éventuel futur token, pas un moyen de promouvoir le pilote.
+
+[Protocole](PROTOCOL.md), [fixtures et code](check.js) (`node check.js`), [métriques](metrics.json). Pas de données de marché ni de réserve.
