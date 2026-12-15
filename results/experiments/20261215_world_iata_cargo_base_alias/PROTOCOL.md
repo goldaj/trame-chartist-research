@@ -1,0 +1,3 @@
+# WORLD : audit des dénominateurs du fret aérien IATA
+
+Protocole avant arithmétique. Deux analyses IATA datées, septembre et octobre 2021 parues avant 2022. Comparer tonne-km transportées (CTK), disponibles (ACTK), taux de charge (CLF) et écarts par rapport aux mêmes mois de 2019 et 2020, sans assimiler un taux non désaisonnalisé à une variation mensuelle corrigée. Reconstruire le taux de charge des années de référence avec les taux de croissance CTK/ACTK et avec les écarts CLF en points ; relever résidus d’arrondi et différences de signes septembre→octobre selon le dénominateur. Garder date documentée, pas de prétention à l’heure de réception, ni extrapolation de ratios à d'autres actifs. Aucun score de marché, réserve fermée.
