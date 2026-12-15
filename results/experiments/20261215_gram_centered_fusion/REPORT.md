@@ -1,0 +1,7 @@
+# GRAM : ne pas fusionner des covariances centrées seules
+
+Deux blocs de trois paires, constants séparément, peuvent donner exactement la même information faible : longueurs (3,3), sommes globales (0,0), covariances locales (0,0). Pourtant les blocs (-1,+1) puis (+1,-1) donnent une covariance globale −1, alors que (-1,-1) puis (+1,+1) donnent +1. Le signe se trouve dans le **déplacement conjoint des moyennes entre blocs**, pas dans les covariances locales.
+
+Énumération exacte de 4 096 chemins à six paires et de leurs cinq coupures : **97 clés ambiguës sur 1 093**, représentant **2 500 sur 20 480** couples chemin/coupure. Le token `(n,Σx,Σy,Σxy)` se fusionne par addition et restitue la covariance de population `Σxy/n−(Σx)(Σy)/n²`. Aucune erreur de fusion sur les 20 480 couples ; vérification d'associativité sur 40 960 triplets chemin/coupures. La formule prouve le résultat au-delà des fixtures pour tout bloc non vide. Si le signal normalise en outre le corps par sa moyenne absolue globale, conserver aussi `Σ|x|` (sauf cas d'amplitude constante) pour reproduire exactement cette normalisation. La représentation ne résout pas la réception asynchrone ou le chevauchement de blocs ; ne fusionner par addition que des blocs disjoints et intégralement clos.
+
+Rejeu `python check.py`, fractions exactes sans dépendance. [Protocole](PROTOCOL.md), [métriques](metrics.json), [test marché distinct et négatif](../20261215_d1_wick_body_coupling/REPORT.md).
