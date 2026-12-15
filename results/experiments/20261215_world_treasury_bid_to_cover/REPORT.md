@@ -1,0 +1,7 @@
+# WORLD · Demande de bons du Trésor : le ratio exclut les prises SOMA
+
+**261 adjudications** de bons US à 13 semaines, 2017–21, [API Fiscal Data officielle](https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/auctions). Le ratio publié offres/accepté recolle dans **261/261** cas si l’on retire SOMA du numérateur et du dénominateur, contre **154/261** avec les totaux et **0/261** en ne gardant que les enchères compétitives (tolérance demi-centième). Les trois catégories reconstituent à l’identique les montants compétitifs offerts et acceptés ; la part des soumissionnaires indirects parmi les offres et parmi les adjudications bouge en sens opposé sur **35/260** intervalles. Ne pas traiter les acceptations comme des flux de marché signés.
+
+L’heure de fermeture des enchères compétitives est 11 h 30 sur 236 lignes, 13 h sur 20 et 10 h sur 5. C’est la clôture de la collecte, **pas** l’heure de publication des résultats ; les champs pointent vers des fichiers PDF/XML sans reçu historique. Le règlement intervient deux à quatre dates calendaires plus tard, distinct de la date des résultats. Éviter la jointure minute au seul horaire d’enchère.
+
+Rejouer `python check.py <archive JSON épinglée>` ; endpoint `/v1/accounting/od/auctions_query`, filtre `auction_date:gte:2017-01-01,auction_date:lte:2021-12-31,security_term:eq:13-Week`, tri `auction_date`, 400 par page. Pas de résultats par date republiés, aucun score ou réserve.
