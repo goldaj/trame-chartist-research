@@ -1,0 +1,3 @@
+# Protocole J+1
+
+À l’origine après 24 bougies H1 closes, ignorer rendements nuls et relever les pivots de signe open–close. Sur le même mot OHLC, former quatre champs : proportion de transitions, âge horaire depuis le dernier pivot, âge en activité absolue depuis ce pivot rapporté à l'activité totale, et signe du dernier mouvement. Témoin à même arité : conserver proportion et signe, renverser l'ordre des 24 rendements pour recalculer deux âges, en conservant la séance OHLC et son dernier signe réel. Comparer à OHLC seul, au témoin avec âge horaire mais pas âge par activité et à TWIN. Mêmes origines et fit gelé du pilote des extrêmes, même bootstrap mensuel et validation minuit. Pas d’accès à la réserve.
