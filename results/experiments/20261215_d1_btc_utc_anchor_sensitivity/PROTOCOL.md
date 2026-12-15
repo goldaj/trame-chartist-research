@@ -1,0 +1,5 @@
+# D1 · Audit sans fit : changer l’ancre change la cible BTC
+
+Conserver la cible TWIN minuit UTC. Un témoin **distinct**, décalé à +8 h UTC avec durée toujours 24 h, permet de mesurer à quel point cette cible dépend de sa définition. Choix de 8 h fijo avant résultats ; ni recommandation de déplacer TWIN, ni sélection d’une horloge au score. Bitstamp BTC/USD M1 gelé 2017–21 ; bornes à partir du même TWIN, conserver uniquement les quatre M1 de clôture juste avant T, T+8h, T+24h, T+32h disponibles, toutes dates avant 2022. Aucune interpolation. Contrôle secondaire conditionnel : toute minute entre la première et la dernière clôture présente.
+
+Comparer l’étiquette TWIN archivée à la reconstruction de minuit avec ce canal (signaler sans corriger si divergence), puis décomposer L/C/R comme dans le [contrôle des horloges USD/JPY](../20261215_world_usdjpy_clock_edge_decomposition/REPORT.md). Compter parts de désaccord et effectifs à durée égale, histogrammes années et sous-ensemble de minutes complètes. Aucun décodeur ajusté, aucun tri post-hoc du train, aucun usage des composantes futures dans une prévision, aucun prix ou cas publié ni réserve.
