@@ -1,0 +1,3 @@
+# Protocole J+1
+
+Sur les mêmes 24 heures BTC closes et les mêmes jours que le pilote ratio, couper les mouvements open–close sans gaps en quatre parts d'activité absolue égales, en partageant exactement un mouvement qui traverse une frontière. Retourner pour chaque part la proportion haussière, 0,5 si journée inactive. Comparer aux quatre ratios par tranches fixes de six heures, à la rotation de trois heures avant découpe et à OHLC seul, mêmes champs, même fit/chronologie et seuil TWIN, validation minuit et bootstrap mensuel. Le découpage est observé entièrement à l'origine après que la journée a fermé, pas à l'intérieur d'une journée en cours. Tester conservation activité et masse signée. Réserve fermée.
