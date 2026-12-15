@@ -1,0 +1,9 @@
+# GRAM — un cumul peut garder son signe dans les deux futurs possibles
+
+Sur **109 188 mots mixtes admissibles**, les contrats de largeur uniforme, concentrée sur les grands mouvements, ou sur les petits, certifient en fin de fenêtre respectivement **82 608**, **81 858** et **79 344** déplacements. La propriété plus forte « le cumul garderait son signe après un pas quelconque admissible » tombe à **30 772**, **27 622** et **33 472**. Elle ne prédit pas le signe de ce pas : on a précisément testé les deux sens, y compris le pas maximal opposé.
+
+À largeur théorique totale égale, le budget d’incertitude **consommé par un mot** dépend du nombre d’occurrences de chaque rang. Au même budget consommé, les trois variantes donnent le même signe courant (vérifié sur 6 300 mots). Dans le reste du lot, 12 894 mots changent de certification finale selon le contrat, et 24 814 changent de date, de signe à l’émission ou n’émettent plus. Exemple : `−3,−3,−3,0,+3,+3` reste négatif dans deux contrats, mais atteint exactement zéro à l’extrémité défavorable du contrat avec queue haute élargie.
+
+La somme des centres signés vaut C, celle des demi-largeurs individuelles B, les bornes exactes sont C−B et C+B (intervalles indépendants). Le signe observé est déterminé si ces deux bornes sont strictement du même signe ; la persistance du cumul à un pas demande en plus une distance minimale au zéro strictement supérieure à l’amplitude maximale autorisée. Cette distinction empêche de confondre inertie du cumul et prédiction du prochain pas. Les contrats sont synthétiques : en marché, il serait indispensable d’apprendre et geler les intervalles en TRAIN et de traiter les débordements explicitement.
+
+[Protocole](PROTOCOL.md), [comptes](metrics.json), `python check.py`. Inversion et invariance au suffixe après émission vérifiées. Aucun score prédictif.
