@@ -1,0 +1,3 @@
+# Protocole J+1
+
+Répliquer H+1 avec TWIN et le banc BTC de dernière journée close. Même forme normale avec retour de clôture dans ±1 pb, mais seulement après sortie de ±5 pb ; témoin départ à ±1 pb comme le pilote antérieur, et double seuil après rotation de six positions. Toutes les valeurs viennent du jour clos avant origine ; même estimateur, seuil TWIN, cohortes et bootstrap mensuel. Contrôler que les retours du filtre strict sont un sous-ensemble des retours du filtre simple. Valider minuit, séparer couverture et prévision et garder la réserve fermée.
