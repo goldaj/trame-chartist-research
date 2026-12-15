@@ -1,0 +1,3 @@
+# Protocole synthétique
+
+Sur six pas −2 à +2, zone intérieure ±1, sortie >2, comparer la polarité du premier armement à celle de la dernière sortie avant chaque retour. En cas de passage entre les deux zones extérieures sans observation dans la bande, distinguer une excursion à un seul signe et une excursion passée des deux côtés. Quantifier sur le banc exact quelle part des événements change de polarité sous ces deux conventions, sans traiter la traversée implicite comme une observation. Décrire le rôle des cas où les deux côtés ont été vus. Pas de score de marché.
