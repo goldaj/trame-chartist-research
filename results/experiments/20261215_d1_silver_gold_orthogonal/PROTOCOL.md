@@ -1,0 +1,7 @@
+# D1 · Le mouvement propre de l’argent, au-delà de l’or
+
+Deux séries épinglées du [contrôle SLV](../20261215_world_slv_nav_qualification/REPORT.md), NAV SLV et clôture GLD, différentes par leur horloge. Date t d’origine BTC : dernière séance commune au plus tard t−2 jours UTC, fraîcheur sept jours pour cette séance et le contrôle reculé d’une séance. Campagne pré-2022, closes H1 qualifiées agrégées quotidiennement à l’origine et BTC/USD Bitstamp TWIN gelé. Valider minuit UTC et manipuler la dernière clôture post-origine sans changer les traits.
+
+Comparer TWIN, résumé commun âge + rendement BTC précédent jour, variations GLD 1/5/20 séances, couple GLD+SLV, rapport log SLV−GLD et même rapport reculé d’une séance. **Nouveau bras** : enlever, à chaque horizon de variation, la part SLV corrélée à GLD par une régression linéaire ajustée uniquement sur TRAIN, avec centre et pente TRAIN ; en parallèle version GLD+résidu. Comparer à l’or seul et au rapport coefficient fixe 1. Contrôler que les résidus sont orthogonaux sur TRAIN, jamais ajuster la pente en TEST, conserver le même masque des sept variantes. Aucun modèle additionnel optimisé.
+
+TEST 2020 et 2021 séparés, même cadence, modèle ridge résiduel, scaler TRAIN et seuil TWIN, embargo 20 jours. Mesurer précision équilibrée, Brier, corrections et dégradations, IC95 mensuel apparié vs TWIN et GLD. Source indicative NAV avec délai prudent, pas d’horloge de première diffusion attestée. Ni signal de trading, ni réserve ni cours ou prédictions au cas par cas.
