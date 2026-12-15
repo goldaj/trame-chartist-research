@@ -1,0 +1,5 @@
+# VALID · Le résultat de la coupe au volume existe-t-il avant 2020 ?
+
+Rejouer les quatre variantes standardisées de [l’essai volume](../20261215_valid_d1_volume_phase_unit_scale/REPORT.md), sans modifier le budget, l’échelle, les horaires, le seuil, les labels, la préparation des colonnes ni le modèle. Gel des années supplémentaires **2018 et 2019** et maintien de l’embargo vingt jours, TRAIN strictement avant l’année évaluée et à partir de la première date du cache de référence. L’année 2020 du 59,924 % et la baisse 2021 restent résultats archivés, non réestimés pour cette décision.
+
+Comparer aux références TWIN et volume déphasé, en plus de la coupe quotidienne à midi et du résumé commun. Rapporter précision équilibrée, Brier, corrections et dégradations, IC95 mensuels appariés, et nombre de décisions par rapport au témoin. Rejeter les conclusions positives si l’écart change de signe ou si le témoin est indiscernable ; les nouveaux lots sont historiques et déjà exploités par d’autres recherches, **pas une validation indépendante**. Aucune réserve 2022–26, aucun export de données individuelles, pas d’alerte sur un sous-ensemble choisi rétrospectivement.
