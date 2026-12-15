@@ -1,0 +1,5 @@
+# D1 · Les paires minute ne transfèrent pas leur ordre à J+1
+
+**2020** (366 jours) : ordre réel **55,105 %**, TWIN **56,652 %**, témoin aux paires permutées **55,381 %**. 11 corrections et 15 dégâts vs TWIN ; Brier baisse de 0,243257 à 0,243124, mais le gain de probabilités ne se traduit pas en gain directionnel. **2021** (365 jours) : ordre réel **53,785 %**, TWIN **55,698 %**, permutation **56,205 %**. 4 corrections et 11 dégâts, Brier dégradé. L’écart ordre − permutation en 2021 est −2,420 points (IC95 mensuel [−4,355 ; −0,571]) ; cela défavorise l’ordre réel sur ce lot, sans établir de gain de la permutation sur TWIN. Les descripteurs sans ordre ne changent aucune décision aux deux dates.
+
+30 mutations de troncature de préfixe et retrait de dernière heure vérifiées, marqueur UTC de `research/trame_parallel/valid_midnight_marker.py` passé sur trois dates. Variantes testées sans partager prix ni prévisions par cas, sans réserve. Rejouer depuis le checkout TRAME avec `PYTHONPATH=. python check.py <pilote-H1/check.py>`. Source minute et décodeur dans [H1](../20261215_h1_m1_pair_order/REPORT.md).
