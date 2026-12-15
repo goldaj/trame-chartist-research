@@ -1,0 +1,3 @@
+# BTC J+1 — La divergence Brent/S&P 500 ne transfère pas
+
+Sur 365/366/364 jours en 2019/20/21, le mot de divergence fait **52,50 % / 55,14 % / 53,70 %**, contre **52,22 % / 56,70 % / 55,84 % TWIN**. Les trois IC95 appariés par mois incluent zéro. Le témoin à mouvement pétrolier permuté dépasse le véritable mot deux années sur trois. Les rendements seuls dépassent localement TWIN en 2019 (52,83 %) mais perdent 3,02 points en 2021. Aucun gain stable, cohérent avec le transfert H1. 710 origines TRAIN ; contrôle UTC passé. Archives datées, garde de sept jours, sans preuve de réception effective ; pas d'heures de marché reconstruites. Rejeu `python check.py CHECK_H1 SP500_CSV BRENT_CSV TWIN_NPZ` à un fil. Réserve fermée.
