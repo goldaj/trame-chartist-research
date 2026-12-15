@@ -1,0 +1,3 @@
+# WORLD — Test de clôture D1 UTC lors du passage à l’heure d’été américaine
+
+Date annoncée avant appels : le 14 mars 2021, où le jour civil de New York dure 23 heures. Deux requêtes publiques BTC/USD à la borne 2021-03-14 23:59:59 UTC (1 D1 et 24 H1, mêmes garde et support). Vérifier que la barre quotidienne est horodatée à 00:00 UTC, repose sur 24 heures exactes (pas 23) et que l’agrégation décimale OHLCV est identique. Convertir les deux minuits de New York pour isoler l’écart d’horloge. Refuser toute réponse hors date, aucun prix ou volume publié. Audit ponctuel de l’API présente sur archives historiques, pas de mesure de latence, pas de modèle, réserve ou ordres.
