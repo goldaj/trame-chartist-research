@@ -1,0 +1,5 @@
+# H1 · Ancrer le rythme minute ne bat pas CUT durablement
+
+Deux lots de **8 759 heures**. En **2020** : CUT **56,825 %**, cycle sans phase **56,560 %**, cycle ancré **56,951 %**, ordre réel exact **56,930 %**, témoin histogramme et extrémités **56,893 %**. Cycle ancré − CUT **+0,125 point**, IC95 [−0,092 ; +0,352]. En **2021** : CUT **53,813 %**, cycle sans phase **53,642 %**, cycle ancré **53,755 %**, ordre réel **53,733 %**, témoin **53,790 %**. Le léger avantage de phase sur le témoin en 2020 ne se répète pas, et le Brier du bras ancré est légèrement pire que CUT dans les deux lots.
+
+L’indicateur synthétique dit ce qu’on peut reconstruire **dans** l’heure close ; il ne rend pas la **prochaine** heure prévisible. Huit blocs de 7 minutes, les quatre dernières minutes ne touchent que les variables communes. Le témoin `swapped` dans la sortie désigne l’histogramme avec extrémités, pas une permutation aléatoire. [Pilote de rythme synthétique](../20261215_gram_rhythm_phase_anchor/REPORT.md). Rejouer depuis le checkout TRAME avec PYTHONPATH=. : `python check.py`, archives Bitstamp minute et référence CUT épinglées. Aucune réserve ni données individuelles.
