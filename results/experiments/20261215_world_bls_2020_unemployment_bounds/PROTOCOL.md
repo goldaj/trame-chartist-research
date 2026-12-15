@@ -1,0 +1,3 @@
+# WORLD : séparer le chiffre américain publié de son scénario d’erreur de classement
+
+Comparer mai et juin 2020 au millésime BLS des communiqués d’origine et FAQ associées. Transcrire l’U-3 corrigé des variations saisonnières, l’U-3 brut, et le contrefactuel brut maximal du BLS séparément. Tester si le signe mensuel est invariant lorsque les deux estimations brutes varient dans les intervalles définis par les chiffres officiels et le scénario supérieur de classement. Ce n’est ni un intervalle de confiance ni un taux corrigé ; n’attribuer aucune valeur aux autres mois. Fixer la disponibilité à la date et heure annoncées par BLS, pas au mois de référence, et ne pas supposer l’heure réelle de réception. Aucun score BTC ni réserve ouverte.
