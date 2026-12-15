@@ -1,0 +1,3 @@
+# GLD quotidien avec taux réels du Trésor américain
+
+Source : archive pré-2022 des taux réels 5–30 ans déjà récupérée ; prendre une observation dont la date précède strictement l’origine GLD, sans prétendre mesurer la réception qui n’est pas horodatée. Comparer à rendements GLD seuls : niveau du 10 ans, niveau + variations de 1 et 5 parutions, pente 30–5 ans + variations sur la courbe, témoin avec retard d'une observation de plus. Même logistique que le banc GLD, échelles et paramètres ajustés sur 2012–15 uniquement, évaluations 2016–18 et 2019–20. Support identique, n'imputer ni jour manquant ni taux, préciser IC mensuels, Brier et réparations. Aucun prix sponsor redistribué et aucune réserve ouverte.
