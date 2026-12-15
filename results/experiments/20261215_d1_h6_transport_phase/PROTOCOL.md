@@ -1,0 +1,7 @@
+# D1 · Appareiller quatre phases de six heures entre deux journées BTC
+
+Transposer à J+1 la question du [transport M1 entre deux heures](../20261215_h1_m1_transport_phase/REPORT.md), sur données H1 et quarts de six heures, pas les résultats de H+1. Deux jours contigus clôturés, ticket H1 fait du rendement log open/close par bougie. Distance de Wasserstein empirique d'ordre 1 = moyenne des différences absolues après tri. Résumé commun : retour, amplitude, dispersion, ratio de volume, différence de rendement agrégé sur deux jours, distance globale sans ordre. Variante : quatre distances alignées par phase de six heures UTC. Témoin : rotation de douze heures des phases du jour précédent seulement ; le volume, la distribution totale et les quatre paquets du jour précédent sont inchangés.
+
+BTC/USD H1 clôturé (SHA sémantique pré-2022 `bb273834004f506bf31118474e2c64ed73900c22b7b6d1f8ac4737fecd27d1f3`), J+1 BTC/TWIN gelé `2d4af7ac7a48a61535d20cfbdf9a91afc4b4d0ead9b939890443b84b005db383`. Vérifier minuit UTC, rejeter si une clôture manque, garder probabilité TWIN dans ce cas. Prévoir une collision synthétique à mêmes distributions, mais phases opposées. Aucun rendement du jour à prédire utilisé.
+
+TEST 2020/2021 disjoints, TRAIN antérieur (embargo 20 jours), même modèle ridge normalisé TRAIN seul. Précision équilibrée, Brier, corrections et dégradations, IC95 mensuel vs TWIN et vs phase tournée. Pas de sélection sur la réserve 2022–26, aucune diffusion de cours et aucune sortie par cas.
