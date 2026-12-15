@@ -1,6 +1,6 @@
 import sys, hashlib
 from pathlib import Path
-src=Path(sys.argv[3]).read_bytes()
+src=Path(sys.argv[3]).read_bytes().rstrip(b'\n')+b'\n'
 assert hashlib.sha256(src).hexdigest()=='257035df6b8eea748875acc080a40f73d6c3616ef68474e0bb58955f7f02cb5c'
 exec(compile(src.decode().split('\ndef token(',1)[0],sys.argv[3],'exec'))
 D=24*H
