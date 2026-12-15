@@ -1,0 +1,5 @@
+# GRAM — Deux horloges changent le symbole même à durée égale
+
+Sur **65 536** chemins de huit pas, la frontière vient du déplacement dans 18 688 cas, de l’activité dans 40 560, et des deux ensemble dans 6 288. Inverser les activités conserve leurs valeurs et le chemin directionnel ; cela déplace la frontière dans **27 744 cas (42,33 %)**. Parmi les **37 792** cas où la durée reste la même, **2 016 (5,33 %)** basculent entre « déplacement » et « simultané », en gardant aussi le signe. Ce contraste n’est donc pas entièrement réductible à la longueur du segment.
+
+Exemple : la première frontière apparaît au cinquième pas dans les deux orientations ; les totaux et la composition des quatre premiers pas sont identiques, mais une seule orientation atteint les deux seuils au cinquième pas. À la frontière le résultat est « simultané », sans inventer lequel est arrivé d’abord. Rejeu de 589 824 préfixes sans anticipation détectée. C’est une séparation structurelle, pas une preuve de prévision, ni un taux de simultanéité de marché. Rejeu : `node check.js`. [Protocole](PROTOCOL.md) · [Code](check.js) · [Agrégats](metrics.json).
