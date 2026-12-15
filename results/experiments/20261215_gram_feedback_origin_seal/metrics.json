@@ -1,0 +1,98 @@
+{
+  "paths": 20736,
+  "predictions": 82944,
+  "wrong_bucket_admissions": 20736,
+  "early_admissions": 41472,
+  "paths_wrong": 14976,
+  "paths_early": 19968,
+  "prediction_probability_diff_current": 25104,
+  "prediction_probability_diff_fast": 24480,
+  "causalChecks": 82944,
+  "duplicateBatchChecks": 20736,
+  "example": {
+    "c": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "y": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "d": [
+      2,
+      2,
+      1,
+      1
+    ],
+    "correct": {
+      "hist": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "wrong": 0,
+      "early": 0
+    },
+    "current": {
+      "hist": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "wrong": 3,
+      "early": 0
+    },
+    "fast": {
+      "hist": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "wrong": 0,
+      "early": 2
+    }
+  }
+}
