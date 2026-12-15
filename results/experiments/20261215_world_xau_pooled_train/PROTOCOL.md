@@ -1,0 +1,3 @@
+# XAU H+1 : mettre ensemble mai et juin avant le test
+
+Rejouer les quatre bras XAU sur le même support que le contrôle d'apprentissage bid/ask. Comparer les fits courts appariés (180 origines mai ou juin 2019) à leur union de 360 origines. Utiliser uniquement le côté bid pour les entrées, et tester les étiquettes bid, ask et milieu de cotation au fit en séparant les trois variantes. Sur juin 2020/21, la même cible milieu est comparée sur 198 origines par année. Ne pas choisir le mois ou la convention selon les résultats. Mêmes hyperparamètres fixes, mêmes témoins, BA et bootstrap 2 000 jours appariés pour la différence entre le gain dates contre rendement du pool et la moyenne des deux gains courts. Pas de réserve ni promotion.
