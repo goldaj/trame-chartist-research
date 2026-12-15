@@ -1,0 +1,3 @@
+# Protocole synthétique
+
+Utiliser le tokenizer cinq/six pas du précédent banc et un contrat de 3 unités par direction connu au départ, sur les mêmes séquences qui satisfont le contrat. Comparer un certificat utilisant à la fois le budget restant et la durée maximale causale, au naïf qui fixe cinq pas, au témoin avec seule borne causale de durée et au test obtenu en énumérant les suites compatibles avec le préfixe et le vrai mécanisme d’arrêt. Compter couverture, contradictions, et écart à l’oracle d’information structurelle exact, pas d’anticipation de marché.
