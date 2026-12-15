@@ -1,0 +1,9 @@
+# WORLD : le stock physique GLD n’est pas horodaté comme l’ordre
+
+[Protocole](PROTOCOL.md) · [rejeu](check.js) · [comptes](metrics.json).
+
+Le [sponsor GLD](https://www.spdrgoldshares.com/usa/gld/) distingue les onces du site (date de transaction) de celles de la liste de barres (date de règlement). Le [10-K 2021 de GLD](https://www.sec.gov/Archives/edgar/data/1222333/000119312521340496/d121499d10k.htm) sépare l’enregistrement d’une création à réception de l’ordre, la créance d’or avant son transfert, et la remise des parts après réception de l’or. Les créations impliquent un dépôt au plus tard au deuxième jour ouvré londonien, sous les conditions du document. Le 10-K indique zéro créance d’or aux clôtures annuelles 2020 et 2021 ; ces deux instantanés ne prouvent pas que tous les autres jours sont synchrones.
+
+La [transition T+3 → T+2 de GLD](https://www.sec.gov/Archives/edgar/data/1222333/000119312517354077/d458473d10k.htm) s’applique à partir du **5 septembre 2017**, la [transition T+2 → T+1](https://www.sec.gov/Archives/edgar/data/1222333/000143774924018579/gld20240417_8k.htm) du **28 mai 2024** (documentation de méthode uniquement). Pour une création **hypothétique** le vendredi 27 août 2021, T+2 calendaire donne dimanche 29, T+2 avec week-end seulement donne mardi 31, et T+2 avec le [jour férié londonien du lundi 30 août](https://www.ice.com/publicdocs/IST_2021_Trading_Schedule.pdf#page=2) donne mercredi 1er septembre, soit **5 jours calendaires** après l’ordre. Le calcul concerne la convention de dépôt londonienne, pas une livraison constatée ni son heure de diffusion.
+
+Pour WORLD : ne pas soustraire la liste de barres du stock du site comme si l’écart était un flux instantané ; traiter date d’ordre, date de règlement et réception publique comme trois champs. Réutiliser les prix GLD seulement dans les expériences qui en connaissent l’horodatage propre. Aucun prix ni score BTC/GLD ajouté ; réserve 2022–2026 fermée.
