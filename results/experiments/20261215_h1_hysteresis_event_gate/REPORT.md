@@ -1,0 +1,3 @@
+# BTC H+1 : faire parler l’hystérésis seulement quand son mot est émis
+
+Les scores sans garde-fou sont reproduits. Exiger un retour dans au moins deux des trois heures laisse 956 puis 627 origines admissibles et change 39 puis 29 décisions : 18/21 puis 15/14 réparations/dégâts. BA **56,786 % et 53,824 %** contre CUT **56,819 % et 53,813 %**, IC [−0,190 ; +0,125] puis [−0,080 ; +0,090] point. Exiger simplement l’émission dans le dernier slot ne dépasse pas CUT (35/35 puis 25/36), même avec petite marge CUT. Parmi les gardes et leurs rotations, aucun avantage répliqué. Modèles gelés, réserve fermée.
