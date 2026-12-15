@@ -1,0 +1,7 @@
+# GRAM : pourquoi changer l’heure de clôture peut changer le signe
+
+Noter A₀,A₁ les deux marques horaires de la première horloge, et B₀,B₁ les marques de la seconde, dans la même unité (par exemple des log-prix sur une courbe). Avec dᵢ=Bᵢ−Aᵢ et r=A₁−A₀, la seconde horloge donne **r+d₁−d₀**. Si |r|>|d₀|+|d₁|, le signe ne change pas. Le certificat moins conservateur est |r|>|d₁−d₀|. La différence des deux ajustements mesure la dérive de l'écart, pas le niveau de l’écart. Une égalité ne permet pas une certification stricte.
+
+Sur **125** triplets entiers, 73 signes sont compatibles, 18 strictement opposés et 34 diffèrent par un zéro. Le premier certificat suffit dans 12 cas, le plus serré dans 36 cas, soit 24 garanties supplémentaires sur ce jeu fini. Exemple : r=−2 et d₀=d₁=−2, le signe est identique malgré un écart de niveau marqué ; r=−2, d₀=−2, d₁=+1 donne au contraire +1 sur l'autre horloge. Les bornes suffisantes ne sont pas nécessaires : le changement peut renforcer le signe initial.
+
+C'est une **explication rétrospective**, pas un signal. d₁ n’est pas disponible à l’origine et le changement d'horloge ne justifie jamais d'en anticiper la valeur. Le [pilote NAV/GLD](../20261215_world_gld_nav_label_transfer/REPORT.md) comporte en plus deux méthodes de marquage : la formule décrit un écart, elle ne permet pas de l'attribuer entièrement à l'heure. Aucun prix ni score. [Protocole](PROTOCOL.md), [compteurs](metrics.json), rejeu `node check.js`.
