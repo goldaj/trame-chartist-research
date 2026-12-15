@@ -1,0 +1,3 @@
+# Protocole
+
+Rejouer les deux horloges BTC H+1 des dates d'extrêmes sur le support identique 2020/21, aucun ajustement additionnel. Contrôler que cibles, origines, seuils et prédictions CUT concordent. Après union oracle de CUT et des six témoins OHLC/halves/rotated des deux horloges, compter les réparations exclusives dues aux dates fraîches et retardées, puis leur intersection et l'union. Rapporter également toutes les bascules du seul bras dates de fraîche vs retardée et leur gain direct. Poids équilibrés par classe et année. Oracle rétrospectif non exploitable. Réserve fermée.
