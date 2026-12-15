@@ -1,0 +1,5 @@
+# Un critère local exact pour fermer tôt un ordre haut/bas
+
+Si le haut arrive avant le bas, un suffixe qui ne peut jamais dépasser le haut actuel garantit que le haut restera premier, même si le bas bouge. Le seuil inclusif est (x+rM\leq H) : niveau (x), nombre (r) de pas restants, plus grand incrément permis (M), haut déjà observé (H). L’égalité ne déplace pas la première date. Si le test échoue, un suffixe composé du seul incrément maximal crée un nouveau haut après le bas. Symétrique quand le bas arrive avant le haut, avec l’incrément minimal. Un préfixe plat non terminé ne donne pas de certificat strict.
+
+Vérifié contre toutes les suites du banc : zéro divergence sur 19 531 préfixes symétriques et 5 461 asymétriques, avec 1 344 et 276 témoins monotones d’échec. La couverture avant clôture est 75,90 % et 87,21 % respectivement, sous les bornes imposées par construction. Ce n'est pas une garantie sur un marché ni un gain de prévision. Le critère ne requiert qu’une mise à jour des extrêmes observés, sans énumérer les suites.
