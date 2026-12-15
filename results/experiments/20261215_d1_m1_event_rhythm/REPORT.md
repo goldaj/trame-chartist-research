@@ -1,0 +1,5 @@
+# D1 · Le rythme par mouvement ne bat pas TWIN
+
+**2020** (366 jours) : TWIN **56,652 %**, tronc commun **56,652 %**, coupes au budget de mouvement **55,381 %**, témoin de même nombre de coupes espacées régulièrement **56,395 %**. Effet mouvement vs temps **−1,014 point** (IC95 mensuel [−2,738 ; +0,852]). **2021** (365 jours) : mouvement **55,698 %**, exactement les mêmes décisions que TWIN, témoin **55,417 %** ; +0,281 point vs témoin, IC95 [−1,305 ; +1,961]. Brier du mouvement se dégrade contre TWIN les deux années. Mieux que le témoin en 2021 ne signifie pas mieux que la référence.
+
+[H1](../20261215_h1_m1_event_rhythm/REPORT.md) : même mécanisme dans chaque heure close, agrégé ensuite dans le jour UTC. 30 contrôles de troncature et de lacune vérifiés, plus précontrôle minuit UTC. `swapped` dans la sortie désigne des coupes régulières, pas un mélange aléatoire. Rejouer depuis le checkout TRAME avec PYTHONPATH=. : `python check.py <pilote-H1/check.py>`. Ni données individuelles ni réserve.
