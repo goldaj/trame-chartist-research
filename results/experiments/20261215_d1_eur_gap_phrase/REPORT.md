@@ -1,0 +1,3 @@
+# BTC J+1 — L'espacement EUR/USD ne suffit pas
+
+La liaison des intervalles réels à chaque lettre rendement EUR/USD est à **51,35 % / 55,81 % / 54,60 %** en 2019/20/21, sous **52,22 % / 56,70 % / 55,84 % TWIN**. Elle dépasse le témoin permuté en 2019, fait égalité en 2020, et passe dessous en 2021. Elle change la représentation sur 235/365, 235/366 et 232/364 origines ; aucun gain en prévision dans aucune année. IC95 mensuels vs TWIN et corrections dans le JSON. 729 cas TRAIN. Contrôle UTC passé, retard conservateur sept jours, date d'observation seule. Rejouer `python check.py CHECK_TIPS_D1 EUR_CSV TWIN_NPZ` à un fil.
