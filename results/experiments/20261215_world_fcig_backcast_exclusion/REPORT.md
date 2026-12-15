@@ -1,0 +1,7 @@
+# WORLD — FCI-G exclu des signaux disponibles avant 2022
+
+La [note initiale de la Réserve fédérale](https://www.federalreserve.gov/econres/notes/feds-notes/a-new-index-to-measure-us-financial-conditions-20230630.html) du **30 juin 2023** présente le FCI-G et des courbes reconstruites qui commencent en janvier 1990. Dans le [commentaire comparatif de la Chicago Fed](https://www.chicagofed.org/publications/chicago-fed-insights/2024/nfci-future-economic-growth), l’indice est décrit comme lancé en 2023. La date de la mesure de certaines entrées n'est donc pas celle où la série publique était disponible.
+
+Une simple jointure par mois autoriserait **384 mois nominaux** avant 2022. À la date publique attestée, **aucun n'était disponible sous cette forme** dans la campagne TRAME pré-2022. Le test de calendrier n’a chargé aucun CSV de valeurs. Le FCI-G compose sept intrants et vise une impulsion estimée sur la croissance, non la tension relative du NFCI ; ne pas substituer l’un à l’autre ni inverser les signes pour les faire coïncider.
+
+Pour une expérience pré-2022, travailler sur des éditions vérifiées du NFCI ou proposer un autre indicateur figé avec intrants disponibles à l'époque. Une réimplémentation du FCI-G avec les poids publiés plus tard resterait une expérience moderne contrôlée et distincte de l’indice disponible en temps réel. Aucun signal ou score BTC. `node check.js`. [Protocole](PROTOCOL.md) · [Code](check.js) · [Agrégats](metrics.json).
