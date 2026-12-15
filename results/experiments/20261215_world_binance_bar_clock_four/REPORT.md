@@ -1,0 +1,7 @@
+# WORLD · Quatre paires Binance ont les mêmes lacunes horaires en 2021
+
+Les zips BTC/USDT, ETH/USDT, ETH/BTC et PAXG/USDT Binance spot (48 archives vérifiées) ont chacun **8 747 des 8 760 lignes attendues** : les mêmes **13 heures sont absentes** sur les quatre. Quatre autres heures ont une ligne sur toutes les paires mais un temps de clôture non nominal : les **quatre mêmes heures** également. Deux de ces clôtures s’écartent d’au moins une minute de la fin attendue sur chaque paire. Les champs Close Time des quatre paires peuvent s’écarter les uns des autres jusqu’à **4,739 s** dans ces cas. Aucun n’est antérieur au début dans ce lot 2021.
+
+Sur les 8 736 fenêtres calendaires de **25 clôtures consécutives**, on en compte **8 579** si l’on ne regarde que la grille d’ouverture et **8 551** si chaque champ de clôture doit également respecter l’heure entière. Il reste dans les historiques un défaut de couverture partagé par les quatre séries, pas quatre preuves indépendantes. Cette coïncidence ne démontre ni une panne de la Bourse, ni l’arrivée tardive d’un ordre particulier, ni le premier instant auquel une bougie est devenue visible.
+
+[Schéma Binance](https://github.com/binance/binance-public-data#klines) et [pilote H1](../20261215_h1_binance_joint_signed_area/REPORT.md). Rejouer depuis le checkout avec `python check.py pins.txt <dossiers des zips et .CHECKSUM>`. Pas de prix ni de score publié, aucune réserve.
