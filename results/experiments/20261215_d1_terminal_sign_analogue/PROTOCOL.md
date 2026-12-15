@@ -1,0 +1,5 @@
+# D1 · Restaurer le signe terminal dans le voisinage
+
+Le test de collisions miroir suggère qu'une forme proche peut avoir une fin opposée. Comparer le précédent analogue direct au même voisinage avec pénalité fixe 1 si le signe du dernier rendement est différent. Témoin de contenu et coût identiques avec l'avant-dernier signe, choisi avant lecture des scores. Aucun miroir ni changement de seuil. Sans 24 voisins disjoints de 12 jours, garder TWIN, comme dans le pilote parent ; embargo 20 jours, douze rendements clos et résidus connus avant le 1er janvier du pli. Mélange constant 0,25.
+
+BTC/USD Bitstamp, même fenêtre et labels épinglés que [le pilote](../20261215_d1_mirror_analogue_residual/PROTOCOL.md), 1 826 clôtures cibles 2017–21. Rejouer le pilote direct, vérifier invariance de niveau et mutation des prix strictement futurs, mesurer Brier, BA, changements appariés par rapport à TWIN et différence vs direct avec bootstrap mensuel 1 000 tirages, mêmes indices, graine 20261215. Ventilation annuelle pour réplication, aucun choix après score. Lot déjà consulté, exploratoire uniquement, réserve fermée. Pas de prix ni sorties individuelles publiés.
