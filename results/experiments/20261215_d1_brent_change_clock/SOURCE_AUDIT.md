@@ -1,0 +1,3 @@
+# Suivi du test à retards fixes : première diffusion non garantie
+
+L’[audit de première diffusion ALFRED](../20261215_world_brent_initial_vintage_clock/REPORT.md) montre que la disponibilité a été supposée trop tôt avec J−3 : au moins un prix de la paire n’était archivé qu’après l’origine de prévision dans 1 299 cas sur 1 819 comparables (et 11 sur 1 812 à J−10). Ces bras ne sont pas des backtests en disponibilité attestée. Les rapports et scores figés restent inchangés. Pour la suite, utiliser les premières diffusions, avec la convention horaire conservatrice, et re-tester sur une nouvelle spécification.
