@@ -1,0 +1,3 @@
+# GLD quotidien : les époques d’entraînement se départagent-elles sur un autre lot ?
+
+Rejouer les experts rendement, grammaire stricte et témoin générique déjà figés des deux fenêtres de 1 005 séances 2005–08 et 2010–13. Observer un lot strictement distinct de 2019–21 : séances 2014–2018, sans changer l’estimateur ni le seuil. Contraster chaque grammaire à son propre repère, et mêmes bras entre périodes à taille identique. IC mensuels appariés, corrections/dégâts et Brier, vérifier séparément que la reproduction de 2019–21 est à l’identique. Ce test n’est pas indépendant des études antérieures mobilisant 2015–18, mais il n’est pas utilisé pour choisir ces deux experts. Réserve fermée.
