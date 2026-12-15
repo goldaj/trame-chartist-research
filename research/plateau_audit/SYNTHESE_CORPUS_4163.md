@@ -1,6 +1,6 @@
-# TRAME · Synthèse de la lecture intégrale du corpus gelé
+# TRAME · Synthèse décisionnelle du corpus gelé
 
-**Verdict : pas de 60 % confirmé à H+1 ni J+1.** Les [4 163 REPORT.md](README.md) du snapshot `9a36794b858a3a8cb605e88c2f3aa98447f4b132` ont été lus et fichés des [premiers](reading/0001.md) aux [derniers](reading/0373.md). Ce sont des documents, pas 4 163 grammaires, ni 4 163 tests indépendants. Dossiers sans `REPORT.md`, rapports imbriqués, rapports de méthode et pièces hors de ce périmètre font l’objet d’un complément séparé. Les études postérieures au gel sont identifiées comme telles ci-dessous. Aucune valeur de la réserve 2022–26 n’a été ouverte pour cet audit.
+**Verdict : pas de 60 % confirmé à H+1 ni J+1.** Le snapshot `9a36794b858a3a8cb605e88c2f3aa98447f4b132` contient [4 163 REPORT.md](README.md). Le dernier rang a été atteint, mais un contrôle indépendant des chemins a vérifié **4 063 fiches**, et **100 restent à reprendre**. Voir le [compteur réconcilié](README.md). Ce sont des documents, pas 4 163 grammaires, ni 4 163 tests indépendants. Dossiers sans `REPORT.md`, rapports imbriqués, rapports de méthode et pièces hors de ce périmètre font l’objet d’un complément séparé. Les études postérieures au gel sont identifiées comme telles ci-dessous. Aucune valeur de la réserve 2022–26 n’a été ouverte pour cet audit.
 
 ## Ce qui explique le plateau
 
