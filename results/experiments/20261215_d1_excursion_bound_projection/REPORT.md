@@ -1,0 +1,3 @@
+# BTC J+1 — Le signe certifié ajoute de la couverture, pas de signal
+
+Au moins un signe est certifié sur **336/366 et 356/364 jours** en 2020/21, contre **295/366 et 349/364** pour signe et date. Mais le signe seul (**55,08 % / 53,32 %**) reste sous le chemin central (**55,72 % / 54,41 %**) et sous **TWIN (56,70 % / 55,84 %)**. La direction et la date réunies font encore moins bien (54,43 % / 51,63 %). L'écart signe−TWIN a un IC95 mensuel contenant zéro sur les deux lots. Augmenter le nombre de signes certains sur un modèle de bande, sans information nouvelle, n'améliore pas la prédiction du prochain jour. Contrôle UTC et invariance au futur passés. Rejeu `python check.py CHECK_CONFIRMATION CHECK_GOLDSENSE BTC_ZIPS TWIN_NPZ CHECK_TRADE_SIZE` à un fil. Réserve fermée.
