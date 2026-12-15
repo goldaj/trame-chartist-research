@@ -1,0 +1,3 @@
+# H+1 : retarder explicitement ou utiliser la dernière heure close
+
+Rejeu du test des dates d'extrêmes par trois heures reconstruites ; seul le dernier timestamp autorisé passe de o−1 h à o, où o=t−1 h est l'origine de prévision, t la fin de l'heure cible. Exactement la même définition de cible, les mêmes données gelées, le même fit 2019, les mêmes seuils CUT, les mêmes fenêtres 2020/21 et le bootstrap mensuel apparié. Vérifier par fixture que la barre clôturant à o est disponible dans ce scénario de calcul, que la barre à o+5 min ne change jamais le mot, que l'omission de la barre à o invalide la fenêtre. Aucune hypothèse de réception simultanée, aucune promotion, réserve intacte.
