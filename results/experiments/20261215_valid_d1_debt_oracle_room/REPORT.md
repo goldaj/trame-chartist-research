@@ -1,0 +1,5 @@
+# VALID · Dette J+1 : 18 réparations nouvelles, plafond inférieur à 60 %
+
+Sur 1 826 dates, un arbitre qui connaît les résultats monte de **58,224 à 59,207 %** en ajoutant la dette ordonnée (avec et sans durée) au menu TWIN, continu, dette inversée. Il gagne 18 réparations nouvelles, en partage 37 avec le menu témoin et n'a rien à faire sur les dates où aucun expert ne peut réparer. Avec seulement 18 commutations parfaites, les deux menus plafonnent à **55,588 %** ; avec 36, **56,647 contre 56,656 %**. Ce sont des bornes rétrospectives, pas un routeur.
+
+Les 512 redistributions de renversements, appariées par mois et direction de TWIN, atteignent ou dépassent toutes le gain marginal observé de **0,983 point** (médiane **2,915 points**). Ce témoin mesure la diversité des corrections si le budget de désaccords était réparti autrement ; ni témoin ni arbitre n'est une prévision causale. Rien ici ne justifie d'élargir ce menu par variantes proches. Script et agrégats publiés, réserve fermée, aucune décision individuelle exportée.
