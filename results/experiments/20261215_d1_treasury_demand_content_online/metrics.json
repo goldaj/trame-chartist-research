@@ -1,0 +1,83 @@
+{
+  "train_editions": 10,
+  "test_editions": 12,
+  "train_origins": 30,
+  "test_origins": 36,
+  "all_targets": 365,
+  "scores": {
+    "twin": {
+      "brier_window": 0.24850658467475148,
+      "ba_all_pct": 55.69759057862165,
+      "changed": 0,
+      "repairs": 0,
+      "harms": 0,
+      "new_labels_used": 0
+    },
+    "calendar_frozen": {
+      "brier_window": 0.2740442057948833,
+      "ba_all_pct": 53.931082136634025,
+      "changed": 18,
+      "repairs": 6,
+      "harms": 12,
+      "new_labels_used": 0
+    },
+    "calendar_online": {
+      "brier_window": 0.2625377781148159,
+      "ba_all_pct": 54.21198101303851,
+      "changed": 17,
+      "repairs": 6,
+      "harms": 11,
+      "new_labels_used": 35
+    },
+    "fusion_frozen": {
+      "brier_window": 0.2698369340537099,
+      "ba_all_pct": 54.22550021029862,
+      "changed": 19,
+      "repairs": 7,
+      "harms": 12,
+      "new_labels_used": 0
+    },
+    "fusion_online": {
+      "brier_window": 0.26258951604853115,
+      "ba_all_pct": 54.22550021029862,
+      "changed": 19,
+      "repairs": 7,
+      "harms": 12,
+      "new_labels_used": 35
+    },
+    "lagged_frozen": {
+      "brier_window": 0.27558206569988913,
+      "ba_all_pct": 53.931082136634025,
+      "changed": 18,
+      "repairs": 6,
+      "harms": 12,
+      "new_labels_used": 0
+    },
+    "lagged_online": {
+      "brier_window": 0.26733986563329876,
+      "ba_all_pct": 54.22550021029862,
+      "changed": 19,
+      "repairs": 7,
+      "harms": 12,
+      "new_labels_used": 35
+    }
+  },
+  "brier_fusion_online_gain_ci": {
+    "fusion_frozen": [
+      -0.006540739631941636,
+      0.025828446587695418
+    ],
+    "calendar_online": [
+      -0.010774079024979925,
+      0.01085367890490378
+    ],
+    "lagged_online": [
+      -0.006789102848579916,
+      0.014617639684403352
+    ],
+    "twin": [
+      -0.029373864207885535,
+      -0.0007142368433138751
+    ]
+  }
+}
