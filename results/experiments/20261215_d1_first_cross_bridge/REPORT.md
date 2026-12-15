@@ -1,6 +1,6 @@
 # D1 — le premier franchissement renseigne sur la trajectoire, mais ne relève pas TWIN
 
-Pour ce test, le modèle apprend **quelle clôture horaire franchit d’abord +100 ou −100 pb**, ou si aucune ne le fait. Il prédit cette classe à partir de la seule fenêtre passée, puis traduit la probabilité en signe du prochain minuit. Les probabilités de hausse du prochain minuit estimées en TRAIN par classe du premier seuil sont **28,4 % / 55,0 % / 77,6 %** (seuil inférieur / aucun / supérieur). Ce renseignement est fort **si on connaît déjà** la classe future ; il ne valide pas la possibilité de la prévoir.
+Pour ce test, le modèle apprend **quel seuil (+100 ou −100 pb) est franchi en premier sur les clôtures horaires**, ou si aucun ne l’est. Il prédit cette classe à partir de la seule fenêtre passée, puis traduit la probabilité en signe du prochain minuit. Les probabilités de hausse du prochain minuit estimées en TRAIN par classe du premier seuil sont **28,4 % / 55,0 % / 77,6 %** (seuil inférieur / aucun / supérieur). Ce renseignement est fort **si on connaît déjà** la classe future ; il ne valide pas la possibilité de la prévoir.
 
 | Cohorte | TWIN | Ajustement binaire | Ajustement par franchissement | Franchissements permutés |
 |---|---:|---:|---:|---:|
