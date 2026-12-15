@@ -1,0 +1,5 @@
+# Certifier l’ordre joint des extrêmes sans explorer toutes les perturbations
+
+Pour chaque paire candidate, fixer le haut proposé à sa borne supérieure et le bas à sa borne inférieure. Cela élargit toutes les contraintes ; la paire n’est possible que si chaque autre indice garde au moins un niveau entier admissible. L’égalité entre les indices ne survient que quand tous les niveaux peuvent coïncider et que l’indice est zéro. Pour n positions, tester n² paires avec jusqu’à n vérifications chacune, au lieu de parcourir un nombre exponentiel de scénarios.
+
+À tolérance ±1, les 21 483 paires admissibles (agrégées sur 3 125 chemins) coïncident exactement avec l’énumération des 759 375 perturbations. 1 916 ordres stricts sont certifiés, contre 1 864 par simple séparation des intervalles. Tolérance 0 : 3 124 ordres ; tolérance ±3 : 368. Le calcul certifie une propriété du codage sous une hypothèse de bruit, pas un score de prévision. Pour un domaine réel continu, traiter strictement les bornes ouvertes plutôt qu'appliquer les décalages entiers de ce script.
