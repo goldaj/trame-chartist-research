@@ -1,0 +1,5 @@
+# H+1 — Le gain d’amplitude est aussi présent sur les heures de 2015–16
+
+Une calibration sur 2014 (8 759 clôtures) fixe les niveaux et la médiane avant le lot 2015–16 de **17 544 heures**, toutes avec contexte complet. En ajoutant le nombre des trois grandes amplitudes précédentes, puis en intégrant les réponses au fil de l’eau, le Brier moyen à quatre seuils passe de **0,17429 à 0,16491**, soit **5,38 % de perte en moins**. Gain absolu 0,00938, IC mensuel apparié [+0,00643 ; +0,01280]. La perte logarithmique passe de 1,48869 à 1,44460. Aucun sens ou CUT utilisé.
+
+Cela soutient un transfert historique sur différentes périodes Bitstamp, avec recalibration des seuils antérieure à chacune. Ce n'est pas une confirmation indépendante : d'autres travaux ont pu explorer cette période, l'historique reste la même place et un régime ancien ne garantit pas les conditions récentes. Le [contrôle 2021](../20261215_valid_h1_amplitude_block_sensitivity/REPORT.md) montre au contraire un effet presque nul en fin de fenêtre. Aucun accès à la réserve ni objectif de sens atteint. [Protocole](PROTOCOL.md) · [Code](check.py) · [Agrégats](metrics.json).
