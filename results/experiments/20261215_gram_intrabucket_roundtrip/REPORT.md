@@ -1,0 +1,7 @@
+# GRAM — un retour invisible ne révèle pas le marché qui a mené
+
+Sur **59 049 chemins synthétiques**, deux allers-retours certifiés consécutifs ferment un mot dans **9 608 cas (16,27 %)**, contre 18 232 (30,88 %) sans condition de consécution. Sur les seules bornes de l’écart, aucun aller-retour intra-seau n’est visible : **421 des 3 125 trajectoires d’écart** admettent plusieurs dates d’émission ou une non-émission. Même écart constamment nul, exemples à 2, 3, 4, 5 ou jamais dans [metrics.json](metrics.json).
+
+Mais avec le contenu des deux flux, la règle équivaut exactement à deux co-mouvements non nuls successifs. Preuve : l’écart revient si et seulement si A et B ont le même incrément ; si cet incrément est non nul, les deux ordres intermédiaires sont +a et −a. Aucun des 9 608 mots ne certifie **quel flux** est parti en premier. Imposer une préséance donne des signes systématiquement opposés sur chaque cas, même si les deux distributions agrégées donnent 50 % de signes positifs. Les invariances par échange, changement des signes et suffixe sont testées.
+
+Conclusion : ne pas transférer cette règle comme « lead–lag ». Elle peut coder la synchronie sans signe, mais le témoin agrégé le fait à coût moindre. Pour la suite, qualifier les horodatages trait par trait avant de tester une avance directionnelle. Ni marché ni score prédictif ici. [Protocole](PROTOCOL.md), `python check.py`.
