@@ -1,0 +1,3 @@
+# BTC J+1 — Changer de fuseau pour les antécédents ne suffit pas
+
+Sur les mêmes 366/364 jours, changer la jointure du même créneau vers New York affecte les variables sur **38 jours par année** mais ne change que **3/2** décisions. L'horloge UTC avec la même tête fait **52,85 % / 53,23 %**, New York **52,70 % / 53,77 %**, Paris **53,26 % / 53,23 %**, sous **56,70 % / 55,84 % TWIN**. Même date de clôture UTC, seuls les antécédents changent. La garde et les trous donnent 336/328 jours qualifiés, mêmes replis. 312 cas TRAIN, contrôle minuit et fixtures DST OK. Rejeu `python check.py CHECK_H1_DST CHECK_TRADE_SIZE BTC_ZIPS TWIN_NPZ`. Pas de réserve.
