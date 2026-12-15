@@ -1,0 +1,7 @@
+# VALID · Un meilleur Brier peut masquer un routage plus mauvais
+
+En 2021 le candidat ordinal améliore légèrement le Brier total (−0,000343), **uniquement grâce aux jours où il ne change pas la décision**. Les décisions identiques contribuent −0,001605 ; les 50 bascules dégradent le Brier de +0,001262 (15 corrections, 35 dégradations). AUC 53,24 % contre 53,34 % pour TWIN, marge native ou score brut : pas de signe d'un meilleur classement en 2021. Pas de seuil réoptimisé. En 2020, les bascules améliorent effectivement le Brier de −0,000748, mais ce mécanisme ne transfère pas.
+
+L'oracle qui dispose des réponses et peut choisir à chaque date atteint **63,422 % en 2020 mais 59,931 % en 2021** sur le menu à deux branches. Si aucune bascule dommageable n'est faite, il faut capter 49,13 % de la masse de corrections en 2020 pour atteindre 60 %, et 101,68 % en 2021 : impossible sur ce menu, même avec les réponses. Ce plafond local ne contredit pas les oracles à beaucoup d'experts et n'est pas un score de prévision.
+
+[Protocole](PROTOCOL.md) fixé au commit `c157f83fa080c4ab9b2d5c21f5703c7f84c12ac8`, [mesures](metrics.json), [code](check.py). Rejeu : `OPENBLAS_NUM_THREADS=1 python check.py DOSSIER_BINANCE_1H TWIN_NPZ ../20261215_h1_trade_size_regime/check.py ../20261215_d1_ordinal_repair_cost/check.py`. Fixture avec quatre catégories, additivité et plafond exact vérifiés; aucun nouveau fit propre ni réserve ouverte.
