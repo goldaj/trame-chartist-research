@@ -1,0 +1,3 @@
+# Protocole synthétique
+
+Sur six pas de −2 à +2 et perturbations indépendantes de niveau ±1, compter les retours répétés d’une bande intérieure ±1 après une sortie >1 ou >2. Après un retour, réarmer seulement sur une nouvelle sortie ; un séjour dans la bande ne compte qu’une fois. Propager les comptes (avec un bit de réarmement) et vérifier contre énumération des perturbations. Rapporter combien de comptes sont certains, combien peuvent dépasser un événement et quand compter chaque bougie intérieure surestime les retours. Aucun résultat de marché.
