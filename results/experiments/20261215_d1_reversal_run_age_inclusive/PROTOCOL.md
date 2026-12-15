@@ -1,0 +1,3 @@
+# Protocole J+1
+
+Rejouer les quatre champs du dernier renversement du banc quotidien, en remplaçant seulement l’âge de masse exclusif après pivot par la masse inclusive du run. Garder la densité de transitions, le temps relatif, le signe et OHLC. Comparer les deux définitions et le témoin temporel inversé à même arité ; contrôle OHLC/TWIN et mêmes origines 2017–21, fit et bootstrap. Vérifier la masse inclusive sous subdivision monotone sans prétendre rendre invariant tout le mot (le temps et la densité restent sensibles). Validation minuit, réserve fermée.
