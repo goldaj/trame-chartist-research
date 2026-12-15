@@ -1,0 +1,5 @@
+# GRAM · Retirer le favoritisme d’un motif par symétrie du corpus
+
+Le [premier GRAM](../20261215_gram_edit_distance_causal_seal/REPORT.md) et le [premier D1](../20261215_d1_edit_distance_early_motif/REPORT.md) montrent un motif B plus fréquent malgré le même histogramme des deux motifs. Poser J = inversion de l’ordre puis échange U↔D (F fixe). Fixer le couple A UUDDDUUD et B=J(A), distinct, mêmes comptes, mêmes premier et dernier symboles. Distance d’édition unitaire et horizon huit comme avant, sur tous les 3⁸ mots. Comparer à l’ancien couple A/B sans le recalibrer.
+
+Tester que J involue, change le signe de la différence de distances du couple symétrisé, que tout mot fixe donne égalité et que les comptes finaux A/B s’égalisent sur la grille. Pour les deux couples, mesurer certificats stricts avant le dernier pas, ventilés A/B/neutre, et écarts de premier préfixe exact au sein d’une paire w/J(w), qui ne sont pas forcés à s’égaler par symétrie terminale. Le témoin à deux préfixes ne sert pas au choix. Pas de score marché ; équilibrer une grille synthétique n’impose aucune distribution au marché, ni temps d’émission égal.
