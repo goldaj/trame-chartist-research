@@ -1,0 +1,3 @@
+# WORLD : distinguer attente, offre reçue et salaire de réserve
+
+Audit de source d’un seul communiqué d’époque, juillet 2021 dans l’archive de la Fed de New York. Comparer les signes par définition, le mois de collecte et la date publique attestée. Si seule la date locale est attestée, convention prudente : autoriser le token au plus tôt à minuit New York le lendemain, puis à la première origine admissible. Chiffrer le décalage sur une grille théorique H1/D1 UTC par rapport à un naïf premier jour du mois suivant. Ne pas traiter une citation rétrospective, une date de réunion ou l’export interactif courant comme première publication. Pas de modèle ni de score BTC, réserve fermée.
