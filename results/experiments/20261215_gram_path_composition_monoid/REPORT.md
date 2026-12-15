@@ -1,0 +1,7 @@
+# GRAM · Cinq nombres préservent les chutes et rebonds quand on fusionne des blocs
+
+Total, minimum et maximum cumulés, plus grande chute et plus grand rebond ordonnés suffisent à combiner exactement ces mêmes cinq champs de deux blocs contigus. La chute traversant la frontière se calcule entre le maximum du premier bloc et le minimum translaté du second; le rebond suit le raisonnement inverse. On récupère le résultat du chemin brut sous **45 927 découpes à deux et 137 781 à trois**. L'ordre des blocs reste significatif.
+
+Ne conserver que total/minimum/maximum donne 95 classes, dont 46 ambiguës (5 736 des 6 561 mots). Les cinq champs donnent 156 classes. Sur 192 mots, échanger les moitiés ne change aucun des trois champs simples mais change la chute ou le rebond. Exemple dans les mesures : chute 2/rebond 3 devient chute 3/rebond 2, malgré même total et mêmes extrema. On ne peut pas retrouver les dates ou le contenu exact à partir de ces cinq nombres. Ce format est utile pour agréger les échelles, pas un signal directionnel démontré.
+
+[Protocole](PROTOCOL.md) fixé à `ae59c6bf605453e8882d2483d1de666dcedb9b85`, [mesures](metrics.json), [code](check.py), rejeu `python check.py`. Aucun prix, fit ni réserve.
