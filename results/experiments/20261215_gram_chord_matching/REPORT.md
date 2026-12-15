@@ -1,0 +1,7 @@
+# GRAM — la règle de compensation change quand le mot se ferme
+
+Sur **6 561 chemins synthétiques** à huit pas, fermer les mouvements les plus anciens émet dans **310 cas (4,72 %)** ; fermer les plus récents émet dans **1 504 cas (22,92 %)** avec le même seuil de ratio des durées. L’absence d’émission ou sa date diffère sur 1 560 chemins (23,78 %). Quand les deux émettent (150 chemins), la date diffère 46 fois, et dans les 104 autres cas les durées diffèrent à date strictement égale. Sans seuil de durée, 612 verdicts ou dates diffèrent ; le ratio n’est donc pas l’unique effet.
+
+Exemple : `−−−++−++` clôt au pas 8 avec durées (2,4) si l’on solde l’ancien d’abord, et au pas 5 avec (1,3) si l’on solde le récent. En regroupant par histogramme, déséquilibre terminal et amplitude du déséquilibre, 27 clés sur 91 laissent plusieurs dates possibles, y compris absence de fermeture. La trajectoire complète du déséquilibre, elle, suffit à reproduire ces appariements : ce n’est pas une source indépendante. Invariance au suffixe, à l’inversion et à dilation uniforme vérifiée.
+
+Pour un éventuel essai de marché, comparer d’abord des origines éligibles communes, avec même budget et témoins amplitude, durée et ancienneté, car l’activation varie fortement et le sous-panel commun est petit. La polarité est celle de l’excursion passée, pas celle du prochain mouvement. Aucun score BTC. [Protocole](PROTOCOL.md), [comptes](metrics.json), `python check.py`.
