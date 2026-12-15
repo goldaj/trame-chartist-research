@@ -1,0 +1,5 @@
+# GRAM — Un motif rythmique peut survivre au tempo sans survivre à la perte d’ancre
+
+Le mot conserve l’ordre court→long ou long→court dans chacune de quatre paires. Même en accélérant ou ralentissant les paires séparément, ce mot restitue les quatre symboles sur **1 296/1 296** chemins de la fixture. Une coupure absolue entre intervalles courts et longs ne restitue le mot que dans **16/1 296** cas. L’histogramme et la durée totale ne départagent rien ici : chacun des **15 histogrammes** correspond aux 16 mots possibles.
+
+Décaler l’ancre d’un intervalle fait tomber l’accord sur les trois premières paires à **48/1 296** (3,70 %). Ce sont des paires différentes, donc c’est un diagnostic de phase, pas une baisse de précision entre deux modèles à cible identique. Pour un pilote marché, choisir une ancre justifiée, fixée avant le motif, et la comparer à un témoin désynchronisé tout en conservant la cible. Une paire ouverte n’émet aucun signe : 11 664 préfixes vérifiés. La fixture démontre une invariance d’encodage, ni périodicité ni score de marché. Rejeu : `node check.js`. [Protocole](PROTOCOL.md) · [Code](check.js) · [Agrégats](metrics.json).
