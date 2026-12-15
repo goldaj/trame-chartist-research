@@ -1,0 +1,3 @@
+# Protocole
+
+Répliquer en juin 2021 le test de sensibilité de cible XAU de juin 2020. Prédictions gelées et entraînées sur le bid de mai/juin 2019, mêmes 198 origines initiales et mêmes trois cibles bid/ask/mid, exclure en commun un label nul. Le miroir déjà épinglé fournit les deux côtés. Vérifier également l'intégrité de la grille, l'ordre ask≥bid, et le nombre de signes modifiés. BA et bootstrap jour, gain dates contre rendements, une année indépendante du premier diagnostic. Aucun entraînement sur ask, aucune réserve ni promotion.
