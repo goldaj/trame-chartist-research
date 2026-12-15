@@ -1,0 +1,5 @@
+# GRAM · Le vote des groupes reconstruit parfois le mauvais signe agrégé
+
+Sur **1 842 séances Cboe** où les groupes actions/indices/ETP se réconcilient exactement : le signe du déséquilibre total est inversé **591 fois** par un vote des trois signes (32,1 %), et **269 fois** par une moyenne non pondérée de leurs déséquilibres symétriques (14,6 %). Pondérer par le volume propre reconstruit **1 842/1 842** signes ; permuter les poids donne 561 inversions. Enlever le groupe au plus fort volume change le signe dans **708** séances, dont **198/694** sur 2017–19. Aucun cas d’égalité pour ces quatre constructions sur ce lot.
+
+Ce n’est pas une preuve de prévision, c’est un contrôle d’encodage : un vote égal répond à « combien de groupes sont du même côté ? », pas à « de quel côté penche le total des contrats ? ». Conserver les deux informations si elles répondent à des questions distinctes. [Qualification Cboe](../20261215_world_cboe_put_call_break/REPORT.md). Rejouer `python check.py <qualificateur Cboe.py> <dossier des quatre CSV>`, aucun volume par date ni accès à la réserve.
