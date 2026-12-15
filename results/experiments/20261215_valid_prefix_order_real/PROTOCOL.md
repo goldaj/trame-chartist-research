@@ -1,0 +1,3 @@
+# Protocole
+
+Rejouer les deux bancs BTC de chemins open–close sans gaps et bornes TRAIN fixes. Au pas 10/12 H+1 et 22/24 J+1, appliquer le certificat local d’ordre : protéger l’extrême arrivé en premier avec une borne inclusive du mouvement restant, ne rien émettre sur un préfixe plat. Pour chacun des quatre seuils gelés et chaque année 2020/21, compter couverture, erreurs, franchissements de la borne dans le suffixe et faux certificats sans franchissement. Rapporter en parallèle la couverture des deux dates certifiées et l’ordre provisoire naïf. Aucun ajustement, aucun score de prévision, réserve fermée.
