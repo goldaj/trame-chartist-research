@@ -1,0 +1,7 @@
+# WORLD · Dans les options Cboe, actions et indices n’envoient pas le même signal
+
+Les [quatre CSV officiels](https://www.cboe.com/us/options/market_statistics/historical_data/) contiennent **3 253 dates communes**, du 01/11/2006 au **04/10/2019** ; ne pas inventer de continuité après. Chaque total de fichier et chaque ratio imprimé se réconcilient avec calls et puts (arrondi au centième). Le total Cboe est exactement actions + indices + ETP pour **1 842/1 842** séances à partir du 11/06/2012. Avant le 01/06/2012, il ne colle que **872/1 405** fois ; écarts allant jusqu’à 3 000 calls ou 400 puts. Les en-têtes signalent un passage du volume compensé au volume préliminaire début juin, et précisent le périmètre des ETP. Ce changement ne suffit pas à attribuer tous les écarts anciens.
+
+Sur le chevauchement TRAME à partir de 2017, **470/694** dates ont des côtés opposés dans actions et indices (plus de puts que de calls d’un côté, moins de l’autre) et **580/694** pour actions vs ETP. Un ratio total peut donc masquer l’hétérogénéité. Il s’agit d’un volume par type, pas d’une position nette acheteuse/vendeuse. Archive Cboe, pas marché des options américain exhaustif ; aucune heure de première réception d’époque n'est établie.
+
+Rejouer `python check.py <dossier des quatre CSV>` avec noms et empreintes épinglés. Termes du sponsor respectés : code et agrégats seulement, pas de séries republiées ni de réserve. Aucun score prédictif.
