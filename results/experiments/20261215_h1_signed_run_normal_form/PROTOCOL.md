@@ -1,0 +1,3 @@
+# Protocole H+1
+
+Sur chacune des trois heures closes (12 M5 open–close sans gaps), réduire en runs monotones de même signe. En plus de OHLC commun, conserver quatre champs par heure : signe final, signe du premier franchissement d'un quart de la somme des amplitudes de l'heure entière, présence d'un retour continu au niveau zéro après un départ, part de l'activité du dernier run. Toutes les valeurs viennent de l'heure déjà close. Témoins : ratio plus trois champs nuls (pas de dynamique ordonnée), et même mot en permutant les pas de façon circulaire de trois positions. Conserver même modèle, fit 2019, monitor 2020/21, seuil CUT et bootstrap mensuel. Vérifier la décomposition exacte des masses et le cas d'une traversée sans point observé. Réserve fermée.
