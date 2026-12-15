@@ -1,0 +1,5 @@
+# Prévoir le sens propre du taux réel américain
+
+**47,36 %** avec la grammaire des pentes 5–10 et 10–30 ans, contre **48,34 %** pour le 10 ans seul sur les mêmes 749 observations 2018–2020. Courbe sans grammaire 47,58 %, témoin retardé 46,64 %. Écart grammaire vs 10 ans −0,98 point (IC95 mensuel [−4,28 ; +2,03]). Le bras simple à 56,00 % en 2019 retombe à 49,42 % en 2020. 1 736 cas TRAIN ; 88 baisses nulles dans le lot (classées « pas de hausse » par construction). La direction vise la prochaine observation du Trésor, pas un actif négociable ni le BTC.
+
+L'archive fournit les dates d'observation, pas les horodatages de réception historiquement vérifiés. On applique une garde constante de trois jours calendaires et ne remplit rien. Pas de test causal complet ni de gain confirmé. Rejouer `python check.py TREASURY_REAL_CURVE_CSV`. Données : [taux réels officiels du Trésor](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve).
