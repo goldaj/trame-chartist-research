@@ -1,0 +1,9 @@
+# WORLD : le fret aérien de l’automne 2021 change de signe selon la comparaison
+
+Entre les rapports IATA de [septembre](https://www.iata.org/en/iata-repository/publications/economic-reports/air-freight-monthly-analysis---september-2021/) et [octobre 2021](https://www.iata.org/en/iata-repository/publications/economic-reports/air-freight-monthly-analysis---october-2021/), le taux de charge brut monte de **55,3 % à 56,1 %** (+0,8 point). IATA signale pourtant que le taux corrigé des variations saisonnières **diminue de 0,7 point** sur le mois. L’écart à 2019 baisse aussi (de +9,1 à +8,5 points), tandis que l’écart à 2020 remonte (de −1,5 à −1,0 point). Aucun de ces quatre chiffres ne mesure le même objet.
+
+Le volume transporté donne un deuxième exemple : son avance par rapport à 2019 s’élargit de +9,1 % à +9,4 %, mais par rapport à 2020 elle **se réduit** de +15,1 % à +13,5 %. Le mot « accélération » n’est utilisable qu’avec l’année de base attachée. Dans les deux éditions, on peut reconstruire le taux de charge des années de référence depuis les ratios volume/capacité ou depuis l’écart publié en points. L’écart entre méthodes ne dépasse pas 0,059 point sur les quatre reconstructions, compatible avec les valeurs imprimées à un chiffre décimal.
+
+Le rapport de septembre est daté du **2 novembre** (+33 jours après fin de mois), celui d’octobre du **1er décembre** (+31 jours). Ce sont des dates de document à vérifier si la première disponibilité est requise, pas des heures de réception. Ne joignez ni la période de référence au signal ni des comparaisons 2019 et 2020 dans le même canal. Candidat pour un token de tension d’offre/logistique, pas une preuve d’effet sur le BTC ni sur un actif du bot.
+
+[Protocole](PROTOCOL.md), [arithmétique reproductible](check.js) (`node check.js`), [métriques](metrics.json). Deux éditions pré-2022, aucun backtest ni réserve ouverte.
