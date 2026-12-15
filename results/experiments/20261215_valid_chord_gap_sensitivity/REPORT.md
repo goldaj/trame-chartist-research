@@ -1,0 +1,7 @@
+# VALID — les cordes résistent mal à un seul changement de cadence
+
+Un intervalle doublé, sans changer l’ordre ni les valeurs des 8 événements, suffit parfois à avancer, retarder ou supprimer une frontière. Sur 6 561 mots synthétiques, FIFO conserve son émission au même événement et avec le même signe sur **34/310 cas (10,97 %)** pour les 7 positions possibles du silence ; LIFO sur **1 324/1 504 (88,03 %)**. Le silence peut aussi créer une émission, sur 430 et 46 mots auparavant muets. Il ne change jamais le signe quand une émission subsiste dans cette épreuve.
+
+Sur les **150 mots où les deux méthodes émettaient**, 46 avaient des dates différentes. Après exigence de robustesse pour les deux méthodes, il reste **4 mots et aucune différence de date**. Sans seuil de durée, aucun changement de date n’est induit par la cadence ; la dilatation uniforme ne change pas non plus le verdict. Pour les émissions normales, le certificat calculé sur le préfixe a exactement le même verdict que le contrôle avec le mot entier. Pas besoin d’attendre les pas futurs pour rejeter les cas fragiles.
+
+Conclusion : ne pas tester FIFO/LIFO comme un correcteur de dates universel ; c’est surtout une interaction avec le temps écoulé et l’ordre de compensation. Si le temps écoulé est hypothétisé informatif, il doit être mesuré et comparé à un témoin qui sait seulement où sont les silences ; une série rééchantillonnée n’est pas un substitut à l’horloge observée. Le test ne mesure ni bruit réel ni précision BTC. [Protocole](PROTOCOL.md), [chiffres](metrics.json), `python check.py`.
