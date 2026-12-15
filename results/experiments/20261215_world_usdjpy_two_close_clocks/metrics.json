@@ -1,0 +1,117 @@
+{
+  "results": {
+    "H1": {
+      "train": 2519,
+      "test": 1384,
+      "strict_n": 539,
+      "test_up": 683,
+      "arms": {
+        "return": {
+          "n": 1384,
+          "ba": 0.5173147333969669,
+          "brier": 0.24934524874579525,
+          "repairs": 0,
+          "harms": 0,
+          "q05": 0
+        },
+        "strict": {
+          "n": 1384,
+          "ba": 0.5180280001587358,
+          "brier": 0.2494094651687192,
+          "repairs": 34,
+          "harms": 33,
+          "q05": -0.7939540088154766
+        },
+        "first": {
+          "n": 1384,
+          "ba": 0.5271135357771684,
+          "brier": 0.24939926350900013,
+          "repairs": 132,
+          "harms": 119,
+          "q05": -0.5417836135216995
+        }
+      }
+    },
+    "NY": {
+      "train": 209,
+      "test": 206,
+      "strict_n": 64,
+      "test_up": 108,
+      "arms": {
+        "return": {
+          "n": 206,
+          "ba": 0.5085978835978836,
+          "brier": 0.2519126123861129,
+          "repairs": 0,
+          "harms": 0,
+          "q05": 0
+        },
+        "strict": {
+          "n": 206,
+          "ba": 0.5183295540438397,
+          "brier": 0.25443500378424355,
+          "repairs": 14,
+          "harms": 12,
+          "q05": -3.722273876126812
+        },
+        "first": {
+          "n": 206,
+          "ba": 0.5196523053665911,
+          "brier": 0.25126156500849833,
+          "repairs": 22,
+          "harms": 19,
+          "q05": -3.4071899390824294
+        }
+      }
+    },
+    "TK": {
+      "train": 209,
+      "test": 206,
+      "strict_n": 76,
+      "test_up": 108,
+      "arms": {
+        "return": {
+          "n": 206,
+          "ba": 0.5050075585789872,
+          "brier": 0.2511538813663542,
+          "repairs": 0,
+          "harms": 0,
+          "q05": 0
+        },
+        "strict": {
+          "n": 206,
+          "ba": 0.4948034769463341,
+          "brier": 0.2510541843918222,
+          "repairs": 0,
+          "harms": 2,
+          "q05": -2
+        },
+        "first": {
+          "n": 206,
+          "ba": 0.4863000755857899,
+          "brier": 0.2579076854792521,
+          "repairs": 29,
+          "harms": 31,
+          "q05": -7.751963267845467
+        }
+      }
+    },
+    "daily_target_disagreement": 88
+  },
+  "quality": {
+    "2020": {
+      "sha256": "2ce7a9dc44ae0abb24d2142546e237fc34686d9f40b941ea9516a6217d9e8bee",
+      "unique_minutes": 372140,
+      "exact_duplicates": 60,
+      "reversals": 1,
+      "excluded_outside_utc_year": 0
+    },
+    "2021": {
+      "sha256": "604d3eab8975be93004cdb7161aaafb24dab320136b61c7f686ab9b059babc81",
+      "unique_minutes": 369333,
+      "exact_duplicates": 60,
+      "reversals": 1,
+      "excluded_outside_utc_year": 0
+    }
+  }
+}
