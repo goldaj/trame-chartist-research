@@ -1,0 +1,133 @@
+{
+  "semantic_sha256": "bb273834004f506bf31118474e2c64ed73900c22b7b6d1f8ac4737fecd27d1f3",
+  "cut_sha256": "ef9cb0b126b7f84dd77efb9b2438103e83d34fdbb9a41a96514378b3c9d02546",
+  "archive_rejected_close": 7,
+  "results": {
+    "2020H2": {
+      "train": 4161,
+      "monitor": 4416,
+      "monitor_active": 4318,
+      "median_run": 1.0,
+      "scores": {
+        "CUT": {
+          "ba": 57.460414830213004,
+          "brier": 0.24378423960327192,
+          "repairs": 0,
+          "harms": 0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "primary_disagreements": null
+        },
+        "ETH_court": {
+          "ba": 56.71229294670228,
+          "brier": 0.24376542770554277,
+          "repairs": 67,
+          "harms": 101,
+          "ci": [
+            -1.0578117534639273,
+            -0.36896214052904613
+          ],
+          "primary_disagreements": 0
+        },
+        "ETH_fixe": {
+          "ba": 56.785723683344955,
+          "brier": 0.2438106502361276,
+          "repairs": 65,
+          "harms": 96,
+          "ci": [
+            -1.0759146883670534,
+            -0.21802860014094871
+          ],
+          "primary_disagreements": 83
+        },
+        "ETH_retarde": {
+          "ba": 56.68425276619258,
+          "brier": 0.24372631027277944,
+          "repairs": 72,
+          "harms": 107,
+          "ci": [
+            -1.3280417919279477,
+            -0.2098490928467115
+          ],
+          "primary_disagreements": 133
+        },
+        "BTC_local": {
+          "ba": 56.91120554685752,
+          "brier": 0.24373387898192886,
+          "repairs": 65,
+          "harms": 90,
+          "ci": [
+            -0.9944624009177585,
+            -0.0215493155159394
+          ],
+          "primary_disagreements": 75
+        }
+      }
+    },
+    "2021": {
+      "train": 8479,
+      "monitor": 8760,
+      "monitor_active": 8533,
+      "median_run": 1.0,
+      "scores": {
+        "CUT": {
+          "ba": 53.80713320941349,
+          "brier": 0.2482204666589961,
+          "repairs": 0,
+          "harms": 0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "primary_disagreements": null
+        },
+        "ETH_court": {
+          "ba": 53.59620741267814,
+          "brier": 0.24818855332523151,
+          "repairs": 103,
+          "harms": 121,
+          "ci": [
+            -0.586588047726058,
+            0.19726841078618246
+          ],
+          "primary_disagreements": 0
+        },
+        "ETH_fixe": {
+          "ba": 53.65758949409456,
+          "brier": 0.24808824122274506,
+          "repairs": 94,
+          "harms": 107,
+          "ci": [
+            -0.47665773190256455,
+            0.21652722896676865
+          ],
+          "primary_disagreements": 159
+        },
+        "ETH_retarde": {
+          "ba": 53.65313709697139,
+          "brier": 0.24804082187410242,
+          "repairs": 125,
+          "harms": 138,
+          "ci": [
+            -0.5988112790806616,
+            0.28635494225873875
+          ],
+          "primary_disagreements": 173
+        },
+        "BTC_local": {
+          "ba": 53.493924797969875,
+          "brier": 0.24811512764440563,
+          "repairs": 85,
+          "harms": 112,
+          "ci": [
+            -0.6298980300451903,
+            0.001580226079492406
+          ],
+          "primary_disagreements": 105
+        }
+      }
+    }
+  }
+}
