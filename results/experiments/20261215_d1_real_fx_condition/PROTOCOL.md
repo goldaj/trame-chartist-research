@@ -1,0 +1,3 @@
+# D1 — Transfert du mot taux réel/change à la clôture UTC
+
+Même entrée TIPS 10 ans Trésor et EUR/USD FRED, dates effectives communes, garde sept jours UTC et fraîcheur quatre jours après coupure comme le H1. Comparer rendements/niveaux seuls, mot des quatre accords de signe, témoin tourné et témoin retardé, sans nouvelle sélection ni réinversion du H1 négatif. TWIN et seuil natif ; ajustement 2017–18 avec cibles closes avant 2019 ; monitor 2019/20, repli TWIN pour date manquante, UTC minuit vérifié. Standardisation TRAIN, C=.1, mélange logit x.25, BA/Brier et IC mensuel 2000 graine 20261215, réparations/dommages, nombre d'éditions effectives. La source n'a pas d'horodatages d'époque exhaustifs ; pas de donnée postérieure à 2020 et réserve fermée.
