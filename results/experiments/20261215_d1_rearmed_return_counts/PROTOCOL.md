@@ -1,0 +1,3 @@
+# Protocole J+1
+
+Sur le banc du mot de runs BTC et les mêmes jours 2017–21, comparer trois versions du troisième champ : présence d’un retour à ±1 pb après sortie >5 pb (replay du témoin), nombre de tels retours distincts en exigeant une nouvelle sortie après chaque retour (rapporté à 12), nombre de clôtures dans la bande après la première sortie (rapporté à 24). Les autres trois champs et OHLC sont identiques. Même fit, seuil TWIN, bootstrap mensuel, validation minuit. Comptes diagnostiques d’événement et de séjour ; aucune réserve ni promotion.
