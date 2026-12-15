@@ -1,0 +1,5 @@
+# H1 · Doubler l’historique ne sauve pas le rythme ancré
+
+Sur les mêmes **8 759 heures de 2021**, CUT **53,813 %**. Le rythme ancré fait **53,618 %** avec la fenêtre ancienne 2017–18, **53,755 %** avec la récente 2019–20 à taille égale (**17 452 heures TRAIN chacune**), et **53,595 %** sur **34 937 heures** en prenant 2017–20. Le passage récent → long enlève **0,160 point** (IC95 semaines [−0,303 ; −0,011]), augmente le Brier et ajoute 55 mauvaises décisions pour 36 réparations. Aucun bras ancré ne montre de gain face à son témoin histogramme/extrémités ; dans la longue fenêtre ils sont séparés de seulement +0,034 point (IC95 [−0,080 ; +0,157]).
+
+Ce résultat n’établit pas qu’un historique long est inutile en général : la durée et les années ajoutées changent ensemble, tandis que le contrôle à taille égale isole un écart de période sans valider l’ancrage. [Pilote H+1](../20261215_h1_m1_rhythm_anchors/REPORT.md). Rejouer depuis le checkout TRAME avec PYTHONPATH=. : `python check.py <pilote-H1/check.py>`. Données individuelles non republiées et réserve fermée.
