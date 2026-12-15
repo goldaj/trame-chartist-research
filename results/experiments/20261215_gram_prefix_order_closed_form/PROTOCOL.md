@@ -1,0 +1,3 @@
+# Protocole synthétique
+
+Sur le banc six pas {−2,−1,0,1,2}, vérifier sans chercher la suite le critère suivant : pour garantir l’ordre déjà vu, seule la date de l’extrême qui est arrivé en premier doit être protégée contre la pente maximale restante. Le premier indice conserve la priorité en cas d’égalité, donc comparaison inclusive. Si l’ordre n’est pas protégé, une complétion monotone atteignant le niveau opposé constitue un témoin. Vérifier exhaustivement avec pas symétriques et asymétriques {−1,0,+1,+2}, compter les divergences et les certificats détectés avant la clôture. Test structurel uniquement, bornes du marché non démontrées.
