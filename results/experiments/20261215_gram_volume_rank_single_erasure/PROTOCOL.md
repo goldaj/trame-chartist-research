@@ -1,0 +1,5 @@
+# GRAM · Le signe du contraste de volumes résiste-t-il à une observation effacée ?
+
+Suite aux [rangs H+1](../20261215_h1_volume_rank_displacement/REPORT.md) et [J+1](../20261215_d1_volume_rank_displacement/REPORT.md). Fixture « ordre de volume strict » : six corps dont on ne garde que le rang de volume 0 à 5. Chaque corps vaut −1, 0 ou +1. Les 3⁶ configurations ont même poids. Signe du contraste somme des deux plus gros moins somme des deux plus petits. Énumérer tous effacements unitaires, recalculer le classement et compter si le signe strict reste identique, devient nul, ou prend le signe opposé. Cas de départ nul traités indépendamment. 
+ 
+Valider une forme fermée utilisant au maximum les quatre remplacements utiles (effacer corps au milieu ne change pas les rangs groupés). Comparer au témoin à contenus identiques, signe de somme des six corps à l’aveugle du volume et soumis aux mêmes effacements. Examiner le certificat de stabilité hors données manquantes : une stabilité locale ne valide ni imputation ni relaxation du garde de cotation. Appliquer préfixe de rang uniquement à fenêtre fermée. Pas de score futur, prix ou fit.
