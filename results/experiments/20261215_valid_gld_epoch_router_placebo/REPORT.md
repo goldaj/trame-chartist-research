@@ -1,0 +1,5 @@
+# GLD quotidien : il y a assez de bascules, mais elles ne sont pas bien placées
+
+Le sélecteur enrichi modifie 187 décisions (90 corrections / 97 dégâts) parmi les 756 séances du lot 2019–2021. BA 52,182 %, contre 51,670 % pour l’expert ancien. Les rotations conservent les volumes de bascule dans les 30 cellules trimestre × signe × volatilité, dont 23 permettent réellement un autre placement. Médiane 51,648 %, intervalle empirique central 90 % [49,780 ; 53,249]. **91 rotations sur 256** égalent ou dépassent le modèle.
+
+Avec 187 choix, l’oracle peut déjà utiliser les 164 corrections accessibles et atteindre le même 75,107 % que sans budget. Ici la limite n’est donc pas le nombre de bascules, mais leur placement ; c’est l’inverse du problème de capacité observé dans le petit sélecteur XAU horaire. Il s’agit d’un diagnostic sur cette cohorte et ces deux experts, pas d’une preuve d’un plafond universel ni d’une prévision à 75 %. Pas de réserve ni de promotion. Fournir scripts de routeur et de rejeu GLD, puis XLSX officiel.
