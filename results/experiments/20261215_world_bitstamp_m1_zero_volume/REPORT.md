@@ -1,0 +1,7 @@
+# WORLD — Une archive M1 complète ne décrit pas exactement l'état reçu à chaque minute
+
+Sur **4 140 minutes** de trois jours Bitstamp, aucune ligne ne manque à l’archive. Les **6 minutes à volume nul** ont toutes quatre prix identiques à la clôture précédente et aucun échange reçu dans le délai. Les **4 134 minutes à volume positif** ont au moins un échange dans la fenêtre. Ce petit échantillon ne certifie pas la sémantique du zéro pour l’archive entière.
+
+**80 transactions** enregistrées dans la bonne minute de marché arrivent après la fin de cette minute sur l’horloge du collecteur (30/29/21). Avec coupure à cette fin de minute, **4 082/4 134** bougies actives concordent exactement en OHLC et **4 062/4 134** en volume, sans gain à la tolérance 1e-8 BTC. Le rapport horaire [avait trouvé des clôtures concordantes](../20261215_world_bitstamp_receipt_skew_audit/REPORT.md) sur les mêmes jours ; cette concordance ne s’étend pas à la granularité minute. L’audit ne permet pas d’attribuer tous les écarts aux retards : il manque un contrôle apparié avec tous les reçus de la minute après la borne. Ces comparaisons utilisent l'horloge du collecteur, pas celle de TRAME. Les pilotes munis d’une heure de garde n’emploient pas la dernière minute à sa frontière.
+
+[Protocole](PROTOCOL.md) · [Code](check.py) · [Agrégats](metrics.json). Aucun prix, volume individuel, score ou mise à jour en production.
