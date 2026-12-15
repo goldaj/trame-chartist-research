@@ -1,0 +1,5 @@
+# BTC M5 : une borne historique n’est pas une garantie de clôture précoce
+
+Sur 8 760 heures de 2019, fixer la distribution de tailles de 12 rendements open–close M5 par heure. Chemin reconstruit par somme (sans gaps interbougies), pas d’issue H+1 ni de modèle. Contrôle 8 784 heures de 2020 et 8 760 de 2021 avant réserve.
+
+Après 10 pas sur 12, la borne du 95e percentile certifie les deux dates sur 86 puis 157 heures, mais se trompe dans 8 puis 15 d’entre elles. Au 99e percentile : 13 puis 22 certificats, zéro puis une erreur ; le suffixe dépasse la borne sur 148 puis 248 heures à ce même pas. Au 99,9e : un certificat par an. Avec le maximum historique, aucune paire n'est certifiée à ce pas. Le code confirme qu'aucune erreur de certificat n'est constatée quand la borne est effectivement respectée dans le suffixe. Il faut donc distinguer hypothèse de borne et garantie de marché : une couverture élevée en simulation ne justifie pas un raccourci temps réel. Pas de score prédictif, réserve fermée.
