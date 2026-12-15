@@ -1,0 +1,5 @@
+# D1 · Le désaccord des ratios puts/calls ne fait pas mieux que TWIN
+
+**1 826 jours**, dont 1 010 origines couvertes par l’archive : TWIN **54,521 %**, âge seul **53,910 %**, ratio total **53,843 %**, divergences actions/indices/ETP **53,851 %**, témoin de divergence retardée **54,326 %**. Effet de la divergence face au total **+0,008 point**, IC95 mois [−0,262 ; +0,290]. Le modèle relatif réalise **27 corrections et 39 dégradations** par rapport à TWIN, et augmente le Brier. Sur le sous-ensemble couvert seul, **52,165 %** contre **53,380 %** pour TWIN.
+
+Aucune propagation après l’archive 2019, aucun calendrier de première réception reconstitué ; le modèle garde TWIN en 2017 faute de TRAIN et après épuisement de la source. 18 mutations futures vérifiées. [Qualification Cboe](../20261215_world_cboe_put_call_break/REPORT.md). Rejouer depuis le checkout TRAME avec PYTHONPATH=. : `python check.py <qualificateur Cboe.py> <dossier des quatre CSV>`. Pas de prix/volumes par date, ni d’ordre ou accès à la réserve.
