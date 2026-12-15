@@ -1,0 +1,3 @@
+# Protocole H+1
+
+Même jeu et mot en forme signée que le pilote précédent. Les trois slots gardent signe final, premier franchissement et masse du run final. Comparer le troisième champ retour continu à zéro au retour quasi observé : clôture de pas M5 du chemin cumulé dans une bande ±1 point de base autour de zéro après un état hors bande, sans supposer d’observation à l’intérieur du pas. Témoin : retour quasi observé après rotation de trois pas. N'ajuster ni la bande ni les autres paramètres. Même horizon, choix de l’horloge, fit 2019, monitor 2020/21, seuil CUT et bootstrap mensuel. Quantifier couverture et différences, sans qualifier la bande comme retour exactement à zéro. Réserve fermée.
