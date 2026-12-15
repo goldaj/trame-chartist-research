@@ -1,0 +1,5 @@
+# WORLD — XAG/USD : les deux accès gratuits testés n’ont livré aucun fichier
+
+Sur les 5 dates préspécifiées de 2021, les **10 appels BID/ASK** au flux HTTPS ont expiré (curl 28, aucune réponse HTTP, aucun octet). Ce n’est ni un refus ni une preuve que les archives n’existent pas. Côté navigateur, la page d’export redirigeait vers l’accueil ; le [widget officiel](https://www.dukascopy.com/api/data/get/historical-data-export) s’est chargé mais a indiqué « Widget is temporary unavailable ». Aucun compte, captcha ni paiement engagé. Le chemin AWS documenté requiert Requester Pays et reste exclu.
+
+Aucun échantillon de bougies n’a donc été décodé ou validé. La structure proposée dans [check.py](check.py) demeure une hypothèse. [Protocole](PROTOCOL.md), [trace agrégée des tentatives](metrics.json), commande `python check.py <dossier local>`. Pour continuer sans répéter la même impasse : qualifier un ETF argent de type SLV **en tant que cible distincte** si sa clôture négociée pré-2022 est déjà licitement disponible ; sinon passer à un autre actif. Ne pas recoller ETF et CFD, ni utiliser PAXG, qui est lié à l’or.
