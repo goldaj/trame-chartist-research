@@ -1,0 +1,3 @@
+# Protocole synthétique
+
+Sur six pas de −2 à +2, tester si le couple (masse signée, nombre de pas non nuls) pour chaque run suffit à décrire quand un retour discret au zéro est certain, possible ou impossible. Regrouper les trajectoires d'après leur forme normale avec comptes de pas. Pour chaque traversée interne, rechercher les partitions en pas de taille 1 ou 2 compatibles avec la masse et le compteur, puis les réduire à un certificat local. Comparer à la forme normale sans comptes et au retour continu. Vérifier exhaustivement ; ne pas prétendre restaurer des timestamps ni une prévision.
