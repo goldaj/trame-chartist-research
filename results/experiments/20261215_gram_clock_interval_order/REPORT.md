@@ -1,0 +1,5 @@
+# Encoder l’ordre des extrêmes même quand leurs dates sont ambiguës
+
+3 125 chemins et 243 perturbations par chemin. L’ensemble calculé des positions possibles de chaque premier extrême est identique à l’énumération dans les 6 250 cas. L’intervalle entre les dates extrêmes possibles a une largeur médiane de deux pas, et 1 988 ensembles ont un trou : un intervalle ne représente pas exactement l’ensemble.
+
+La séparation des deux intervalles certifie l’ordre de 1 864 chemins (59,65 %), sans faux positif. Le calcul joint, qui tient compte des mêmes perturbations pour le haut et le bas, en certifie 1 916 (61,31 %), soit 52 de plus. Aucun chemin n’impose un même indice aux deux extrêmes sous toutes les perturbations. Le précédent test ne pouvait garantir deux dates exactes simultanées ; préserver l’ordre sans les dates est beaucoup moins exigeant. C’est structurel et synthétique, pas une prévision.
