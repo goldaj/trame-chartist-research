@@ -1,0 +1,7 @@
+# VALID · EUR/USD et Brent : corrections différentes, mais mal placées
+
+Même support global de **1 826 jours J+1**. Le menu à six experts valait **61,648 %** avec un oracle connaissant chaque réponse. Ajouter trois branches de première diffusion (Brent prix, FX variation, FX rang) relève ce plafond à **63,242 %**, soit **30 nouvelles erreurs réparables**, et le chiffre est identique si on exige le signal disponible pour chaque branche. Contributions isolées : **9** corrections Brent, **14** FX variation, **17** FX rang. Une seule réparation inédite est commune au Brent et à l’un des deux bras FX. Ce n’est pas une preuve d’indépendance, le prix du FX seul ne changeait déjà aucune décision contre son témoin âge.
+
+L’apport rétrospectif de **+1,594 point** est égalé ou dépassé par **512/512** permutations qui conservent densité et chevauchement des changements dans chaque mois/côté TWIN/disponibilité. Gain médian du témoin **+3,568 points**, intervalle descriptif central [+2,939 ; +4,204]. Les horloges distinctes donnent une banque plus large, pas un moyen de sélectionner la bonne branche. Aucun résultat de prévision confirmé, aucun usage de la réserve.
+
+Rejouer au sein du corpus avec `PYTHONPATH=. python check.py chemin/rejeu_brent/check.py chemin/rejeu_fx/check.py chemin/menu_diversite/check.py DCOILBRENTEU_4.zip DEXUSEU_4.zip chemin/menu_familles/check.py chemin/d1_rearmed_return_counts/check.py chemin/d1_signed_run_normal_form/check.py chemin/d1_extrema_timestamps/check.py` en environnement CPU mono-thread. Empreintes et agrégats seuls sont publiés.
