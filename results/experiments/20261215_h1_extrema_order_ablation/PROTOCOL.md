@@ -1,0 +1,3 @@
+# Protocole H+1 : ordre sans largeur, avec ou sans certificat
+
+Sur exactement les mêmes origines et hyperparamètres du test intervalle H+1 : OHLC seul, OHLC + trois signes d’ordre certifié, OHLC + trois ordres exacts non certifiés, et contrôle OHLC + trois ordres certifiés après la rotation circulaire de quatre pas. Comparer les résultats à CUT et au mot « certificat + largeurs » du test précédent. Fit 2019, monitor 2020/21, bootstrap mensuel, vérifier nombres d’accords des signes et décision de repli quand le certificat est indéterminé. Aucun seuil ajusté, réserve fermée.
