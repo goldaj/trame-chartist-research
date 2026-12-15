@@ -1,0 +1,3 @@
+# WORLD · Combler deux mois avant mars 2020 dans le CDN officiel Cboe
+
+Reprendre exactement le protocole 20261215_world_cboe_daily_two_months pour janvier–février 2020, deux mois choisis pour prolongeabilité contiguë avant mars 2020. Calendrier GLD sponsor uniquement comme dates candidates. Une tentative de fichier par date hors cache, concurrence ≤2 et 0,45 seconde entre lancements, arrêt en cas de rate limit, aucun contournement de refus. Valider ratio arrondi, décomposition, équipes de volume et intérêt ouvert et empreintes. Rapprocher couverture contiguë avec mars, gaps explicites, sans imputation, première réception inconnue. Réserve fermée ; pas de données ou de résumé prédictif à ce stade.
