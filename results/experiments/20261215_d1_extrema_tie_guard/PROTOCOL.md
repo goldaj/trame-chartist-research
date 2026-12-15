@@ -1,0 +1,3 @@
+# Protocole J+1 : garde-fou de quasi-égalité des extrêmes
+
+Même fit et même jeu J+1 que `d1_extrema_timestamps`. Comparer corrections gelées dates et OHLC. Mettre les dates en repli vers le mot OHLC lorsque le différentiel relatif entre les deux plus hauts H1 OU les deux plus bas des 24 dernières heures closes est inférieur à 1 ou 5 points de base, seuils fixés séparément. Témoin choisir le même nombre de repli dans chaque mois par rotation coprime de 7 dates (source toujours même mois, témoin rétrospectif seulement). Cohorte fixe et aucun nouveau fit par garde-fou ; BA et IC appariés par mois vs TWIN, vrai et contrôle. Vérifier minuit et absence de donnée postérieure à l'origine. Réserve fermée.
