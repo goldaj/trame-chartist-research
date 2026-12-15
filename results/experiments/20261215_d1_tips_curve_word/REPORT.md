@@ -1,0 +1,3 @@
+# BTC J+1 — Ordre des mouvements de la courbe réelle
+
+Le mot d'ordre des pentes fait **51,77 % en 2019 et 57,28 % en 2020**, contre **52,22 % / 56,70 % TWIN**. Mais l'histogramme sans ordre fait 52,65 % / 57,73 % : le mot reste derrière sur les deux années. Le témoin à deux lettres permutées bascule de 54,77 % à 56,31 %, et l'ordre réel n'explique pas un avantage stable. Le découpage différencie les mots sur 277/365 puis 229/366 origines. IC95 mensuel du mot vs TWIN : [−3,96 ; +2,61] et [−3,69 ; +4,82] points ; aucun gain retenu. 729 cas TRAIN. Donnée à horloge nominale, retard conservateur sept jours. Le contrôle UTC jour férié/DST est passé. Rejeu `python check.py TREASURY_REAL_CURVE_CSV TWIN_NPZ` à un fil. Pas de prix ni de décisions au cas par cas.
