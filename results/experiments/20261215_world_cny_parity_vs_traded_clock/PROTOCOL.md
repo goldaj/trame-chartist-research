@@ -1,0 +1,2 @@
+# WORLD — Décomposer les horloges USD/CNY pour l’or Shanghai
+Audit d’identité avant tout ajustement : comparer parité centrale annoncée et références intrajournalières interbancaires CFETS, puis les rapprocher des enchères nominales SHAU pré-2022. Horaires de 2024/25 non projetés en 2021 : les calculer seulement comme pistes explicitement étiquetées. Tester les conversions Shanghai/UTC et refus des événements simultanés non ordonnés. Vérifier si une notice d’époque et si une réception des observations existent. Pas de prix exportés, d’accès à la réserve ni de score.
