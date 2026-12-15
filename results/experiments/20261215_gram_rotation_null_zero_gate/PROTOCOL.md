@@ -1,0 +1,3 @@
+# GRAM · Les heures plates font-elles d'une opposition un vrai couple de champs ?
+
+Retester le mot d’opposition inter-flux sur des suites de cinq signes (−1, 0, +1), exhaustives, et cinq phases circulaires. Vérifier l’identité exacte qui relie la différence des deux oppositions aux marges positives et au différentiel des zéros associés : `#(A−,B+)−#(A+,B−)=#B+−#A+−#(A0,B+)+#(A+,B0)`. Vérifier l’espérance sous toutes phases (produit des marges), compter cas où la différence du couple change malgré marges identiques, compter rang exact du nuage des cinq couples, puis calibration de ce dernier quand on conditionne en plus au différentiel des zéros, avec témoin binaire et témoins plats. Aucun flux réel, pas d’exclusion d’un zéro et aucun ajustement.
