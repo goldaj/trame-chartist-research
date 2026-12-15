@@ -1,0 +1,1 @@
+Le rééchantillonnage du rapport d'origine était **hebdomadaire** et non mensuel. Les estimations ponctuelles et les comptes sont inchangés. Le nouvel IC mensuel de la projection signe seul en 2020 est [−0,297 ; −0,001] point, et n'inclut plus zéro avant correction de multiplicité. Voir [le rejeu mensuel](../20261215_h1_excursion_monthly_replay/REPORT.md).
