@@ -1,0 +1,3 @@
+# Protocole H+1
+
+Répliquer le principe J+1 dans les trois heures BTC closes du pilote frais. Chaque heure de 12 M5 devient deux parts d'activité absolue égales, en partageant le mouvement à la frontière. Mot : deux proportions de mouvement positif par heure et le même OHLC. Témoins : deux fenêtres fixes avec ratios, même coupe à égale activité après rotation de trois M5 et OHLC seul. Préserver masse totale et masse signée. Support, modèle, seuil CUT et fit/monitor 2019/2020–21 inchangés, bootstrap mensuel. Aucun budget avant clôture et aucune réserve.
