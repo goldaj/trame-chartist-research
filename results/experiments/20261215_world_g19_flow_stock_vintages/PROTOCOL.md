@@ -1,0 +1,3 @@
+# WORLD : empiler les millésimes G.19 sans confondre flux et stock
+
+Protocole avant arithmétique. Deux éditions originales Fed G.19, 5 novembre et 7 décembre 2021. Comparer les lignes de septembre 2021 imprimées dans les deux rapports pour crédit total, renouvelable et non renouvelable. Séparer stock, flux en rythme annualisé, et taux annuel simple, convertir le flux mensuel via division par 12, comparer avec les différences des stocks sur les mêmes éditions et la lecture mélangeant deux millésimes. Donner les résidus d'arrondi ; les notes Fed autorisent des ruptures de niveau, donc ne pas inférer une identité générale. Dater l'arrivée uniquement au jour du communiqué, ne pas inventer l'heure de réception. Aucun cours, backtest ni réserve.
