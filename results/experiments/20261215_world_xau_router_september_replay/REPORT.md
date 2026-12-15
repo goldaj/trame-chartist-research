@@ -1,0 +1,3 @@
+# Or H+1 : en septembre, le sélecteur est à égalité pratique avec le modèle simple
+
+Résultats de juin–août 2021 reproduits à l’identique. Septembre : 197 heures, 41 désaccords, cible milieu, aucune estimation nouvelle. Rendements 47,77 %, dates 49,48 %, marge maximale 48,80 %, et sélecteur léger 47,84 %. Deux corrections et deux dégâts expliquent un écart équilibré de seulement +0,067 point (IC95 [−1,531 ; +1,642]). Le sélecteur enrichi fait 49,41 % et l’oracle des deux experts 59,00 %. Aucun bras prédictif ne dépasse 50 % sur ce mois. La petite hausse du sélecteur face au rendement sur plusieurs lots demeure trop faible et trop peu couverte pour conclure. Même ordre de fichiers que le rejeu d’août, suivi des deux CSV bid/ask de septembre. Réserve fermée.
