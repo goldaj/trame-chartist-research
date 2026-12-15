@@ -1,0 +1,5 @@
+# GRAM · Un seul nombre d’aire conjointe conserve-t-il le premier actif qui franchit un niveau ?
+
+Univers exhaustif de huit observations successives à une seule coordonnée active : alphabet X+, X−, Y+, Y−, déplacements ±1. Tâche structurelle : lequel des deux cumuls atteint +2 en premier, ou aucun. Deux opposés de temps aux mêmes trajectoires marginales illustreront ce qu’un encodage en deux sacs ne peut conserver. La chronologie de l’univers est donnée ; on ne déduit aucun ordre lorsque deux marchés réels sont asynchrones.
+
+Résumé commun : les deux trajectoires marginales ordonnées après retrait de leurs pauses intercalées (pas de temps absolu), puis comparer l'ajout d'une aire orientée totale A=Σ(X avant pas × dy − Y avant pas × dx), de deux aires par moitié à origine locale zéro, ou des deux aires et de l’aire totale. Témoin : valeur absolue de A. La troisième coordonnée de token n’est pas le côté franchi. Compter vocabulaire, cibles certifiées, paires de collisions de cibles distinctes ; vérifier signe de l’aire sous permutation des axes et stabilité en représentation de flux. Pas de prix ni de score prévisionnel, aucune réserve.
