@@ -1,0 +1,5 @@
+# WORLD — Les trois éditions NFCI ne sont pas récupérées par l’export graphique
+
+L’[export ALFRED demandé](https://alfred.stlouisfed.org/series/downloaddata?seid=NFCI) a rendu zéro octet avant le délai de huit secondes pour chacune des trois dates préenregistrées (1er avril, 1er juillet et 8 juillet 2020). **0 millésime vérifié, aucune comparaison de valeurs ou de signes.** Ce n’est pas une preuve d’absence des millésimes chez ALFRED, que la [Chicago Fed décrit comme disponibles dans son étude](https://www.chicagofed.org/publications/chicago-fed-insights/2024/nfci-future-economic-growth).
+
+Le parseur refuse tout fichier dépourvu de la colonne d’époque exacte ; le chemin suivant est de récupérer l’export « téléchargement des éditions » du catalogue ou les fichiers supplémentaires de l'étude, sans relancer en boucle le graphique ni utiliser la série actuelle. Le [constat documenté sur la révision](../20261215_world_nfci_realtime_threshold/REPORT.md) reste valable. Aucun accès à la réserve ni score BTC. [Protocole](PROTOCOL.md) · [Code](check.py) · [Résultats](metrics.json).
