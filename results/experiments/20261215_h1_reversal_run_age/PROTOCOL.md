@@ -1,0 +1,3 @@
+# Protocole H+1
+
+Sur les trois heures closes et l'OHLC du pilote frais, détecter le dernier renversement de signe des 12 pas M5 open–close non nuls de chaque heure. Décrire âge horaire relatif et part d'activité absolue du run courant, avec ou sans inclure le premier mouvement du run. Si aucun changement de signe, les deux âges valent 1. Témoin à arité identique : même paire d'âges inclusifs après inversion de l'ordre M5 de chaque heure, OHLC inchangé. Tester une subdivision monotone synthétique : l'âge en masse inclusif ne change pas. Même modèle, CUT, seuil et cohortes, bootstrap mensuel ; aucun changement d’horizon prédit ni réserve.
