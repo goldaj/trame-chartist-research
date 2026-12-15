@@ -1,0 +1,5 @@
+# GRAM — Une copie de source ne doit pas compter comme un nouveau signal
+
+Sur **4 374** ajouts de copies, le vote plat change le token **600 fois (13,72 %)** ; équilibrer le poids des familles réduit ce chiffre à **284 (6,49 %)** sans résoudre le problème. Dédupliquer par identifiant de l’observation et famille supprime ces changements (**0/4 374**) et garde les valeurs identiques qui viennent de capteurs différents : un nouveau capteur portant le même signe change bien 284 symboles. Dédupliquer seulement les valeurs supprime aussi l’effet de la copie, mais distord déjà **60/729** tokens originaux (8,23 %), en fusionnant des lectures distinctes qui se trouvent d’accord.
+
+Le parseur signale toutes les valeurs incompatibles qui revendiquent la même identité, dans les deux ordres, sans choisir la dernière par accident. Dans TRAME, l’identité et les révisions doivent être établies par provenance ; deux sources distinctes ne sont pas forcément indépendantes. Cette fixture vérifie le contrat d’assemblage, pas le score BTC. Rejeu : `node check.js`. [Protocole](PROTOCOL.md) · [Code](check.js) · [Agrégats](metrics.json).
