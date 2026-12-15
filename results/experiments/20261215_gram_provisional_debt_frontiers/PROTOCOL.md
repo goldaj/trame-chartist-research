@@ -1,0 +1,5 @@
+# GRAM · Frontières rétractables ou irrévocables
+
+Comparer trois formes structurant les mouvements synthétiques : (1) recalculer la fraction de variation absolue sur tout préfixe à chaque ajout, (2) seuil 2 épinglé à l'origine de la phrase, (3) seuil choisi et gelé à l'ouverture de chaque fragment à partir des 3 mouvements déjà lus, seuil = max(1, plafond((1+variation sur ces 3 mouvements)/3)). Pour (1) seuil = max(1, plafond(variation observée/5)). Les frontières sont des paires (rang, sens émis), le reste est ouvert. Aucun recentrage au passage de 0.
+
+Exhaustif sur {-2,-1,0,1,2}^6, préfixes à partir de longueur 2. Compter une frontière rétractée si son couple change ou disparaît au préfixe suivant, mesurer l'activité, et compter la divergence quand (1) attend légitimement la clôture du bloc complet vs (3) valide au flux. Fixture divergente, témoin de segmentation fixe par paire (durée et nombre de tokens observés, mais pas de gain de marché attendu). Aucune donnée ni prédiction BTC. Pas d'ajustement à la lecture des résultats ; tester extension sur 6 étapes avec CPU unique.
