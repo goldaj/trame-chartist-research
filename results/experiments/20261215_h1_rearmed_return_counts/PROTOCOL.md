@@ -1,0 +1,3 @@
+# Protocole H+1
+
+Répliquer J+1 sur les trois heures closes BTC du filet de forme normale. Pour chaque fenêtre M5, ne changer que le champ de retour double seuil (sortie >5 pb et retour ±1 pb) : binaire, nombre d’événements réarmés divisé par 6, ou occupation après première sortie divisée par 12. Vérifier la distinction entre réarmement et séjour avec un exemple déterministe. Même fit 2019, monitor 2020/21, seuil CUT et bootstrap mensuel. Reproduction exacte du bras binaire au préalable ; compter couverture et multiplicité séparément du score. Pas de réserve ni promotion.
