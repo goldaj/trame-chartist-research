@@ -1,0 +1,7 @@
+# VALID : à quoi reconnaît-on les bonnes bascules de volume ?
+
+Protocole avant calcul, 15 décembre 2026. Rejouer sans changement la recette `nine_vol` du [D1 signé](../20261215_d1_signed_rank_price_volume_ablation/REPORT.md), avec mêmes empreintes, entraînements, seuil natif et cohortes annuelles 2019–2021. Comparer à TWIN. Il s’agit d’un diagnostic exploratoire décidé après la lecture de ces années ; aucun résultat ne pourra confirmer 60 %.
+
+Aux seules origines où nine_vol et TWIN divergent, tester les deux règles fixes complémentaires : retenir nine_vol si la variation de volume est positive ou nulle (comparaison des deux journées closes), ou si elle est négative. Ne choisir aucune des deux après lecture. Report de TWIN ailleurs. Même origine et même prévision cible UTC, données closes au plus tard à l’origine, réserve 2022–26 fermée.
+
+Pour chaque année et règle : précision équilibrée, Brier, corrections et dégradations, borne inférieure à 95 % par blocs mois. Comparer aussi à 512 tirages uniformes de même budget de bascules dans les désaccords, stratifiés par trimestre et par classe prédite par TWIN (pas par classe réelle) ; performance observée, médiane et fraction des témoins au moins aussi bons. Le plafond rétrospectif des deux choix est un descriptif non déployable. Une interprétation positive nécessite le même signe de l’effet sur les trois années, meilleur que 95 % des témoins dans chacune ; sinon aucune promotion. Aucun réglage supplémentaire, ni agrégation trompeuse de la réserve, ni sortie par origine.
