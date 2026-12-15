@@ -1,0 +1,3 @@
+# Protocole
+
+Comparer clôtures horaires de PAXG/USDT au milieu bid/ask XAU/USD sur août 2021 avant/après le changement public de pas PAXG du 26 à 06 UTC. Utiliser uniquement des paires consécutives d'heures actives XAU du lundi au vendredi 06–18 UTC, mêmes heures pour les deux sources, vérifier la grille PAXG et les empreintes des trois sources. Compter signes opposés, PAXG plat alors que l'or bouge, et mouvements XAU plus petits que 1 dollar. Séparer différences de période et effet mécanique possible ; ce n'est pas une attribution causale. Pas de nouveau modèle ni réserve.
