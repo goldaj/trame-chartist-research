@@ -1,0 +1,6 @@
+# J+1 — Deux excursions closes : le rythme n’ajoute aucune bonne direction
+La grammaire compare deux retours complets vers l’ouverture après excursion. Le témoin inverse l’ordre des incréments entre les mêmes extrémités, sans toucher à la largeur de veille. Les deux parcours ont deux excursions closes ensemble seulement **31 fois sur TRAIN, 5 fois en 2020 et 15 en 2021**. Le correcteur se replie sur TWIN si sa mémoire a moins de cinq observations du support.
+
+**Aucune direction ne change**, pour aucun bras. Les 366/365 cibles restent à **56,652 % / 55,698 %**, les scores TWIN locaux. Le Brier 2021 passe de 0,24991 à 0,24873, mais le bras sans durée fait aussi bien (0,24872) ; aucune attribution du gain à la durée des excursions. En 2020, Brier inchangé. Le support apparié est trop maigre pour conclure sur d’autres régimes. L’inversion préserve la clôture mais pas les extrêmes, ce qui empêche de la traiter comme un témoin causal parfaitement apparié en forme.
+
+UTC, empreinte et mutation future vérifiées ; le test structurel refuse une excursion jamais refermée. Rejeu un fil sous verrou D1 : `PYTHONPATH=. python check.py base.py`. [Protocole](PROTOCOL.md) · [Code](check.py) · [Agrégats](metrics.json). Réserve fermée.
