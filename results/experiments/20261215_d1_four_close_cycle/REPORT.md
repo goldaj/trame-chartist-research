@@ -1,0 +1,5 @@
+# D1 · Connaître l’actif dominant ne suffit pas à prévoir le BTC
+
+Sur **1 826 jours**, dont 1 820 sous la garde d’âge, la chaîne certifie le leadership contemporain sur **993** origines, le cycle **1 526** et les paires complètes **1 820**. Direction BTC J+1 : TWIN **54,521 %**, signes + âge **52,911 %**, chaîne **52,690 %**, cycle **52,741 %**, toutes paires **52,648 %**. Effet cycle − chaîne **+0,051 point**, IC95 mois [−1,153 ; +1,346], avec **119 réparations et 149 erreurs ajoutées** face à TWIN. En 2019, le cycle fait 54,279 % contre TWIN 52,500 %, puis 51,592 % contre 55,698 % en 2021. Une meilleure reconstruction ne s’est pas traduite en meilleure prévision.
+
+[Panel source et certification](../20261215_world_four_close_rank/REPORT.md). Deux dates UTC de garde, **31** mutations futures sans changement de token, aucun horodatage de réception certifié. Rejeu depuis le checkout TRAME avec PYTHONPATH=. : `python check.py <qualificateur graphe.py> <S&P500.csv> <COMP.xlsx> <NDX.xlsx> <GLD clôtures privées>`. Aucune réserve ni données individuelles.
