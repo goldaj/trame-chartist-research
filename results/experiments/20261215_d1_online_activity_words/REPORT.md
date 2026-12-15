@@ -1,0 +1,3 @@
+# BTC J+1 — Le mot notionnel progressif recule en 2021
+
+Cibles 2020/21 : **57,38 % / 51,92 %** pour les mots au seuil notionnel connu avant le bloc, contre **58,47 % / 54,36 %** pour l'horloge et **56,70 % / 55,84 % TWIN**. Le léger avantage notionnel 2020 ne se répète pas (IC95 mensuel [−1,83 ; +3,44] point en 2020, [−6,54 ; −1,42] en 2021). Les segments clos ne sont pas redécoupés et le segment ouvert n'utilise que sa durée observée. 343 cas TRAIN, contrôle UTC passé, résumé de la même fenêtre. À ne pas retenir faute de stabilité. Rejouer `python check.py CHECK_H1_ACTIVITY CHECK_TRADE_SIZE BTC_ZIPS TWIN_NPZ` à un fil. Pas de réserve.
