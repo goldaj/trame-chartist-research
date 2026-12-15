@@ -1,0 +1,5 @@
+# GRAM · Le ratio d’adjudication et les offres peuvent bouger en sens opposé
+
+Sur **260** variations de bons US à 13 semaines, hors SOMA, le ratio offres/accepté évolue en sens opposé aux offres **12 fois** : **4** hausses du ratio alors que les offres baissent et **8** baisses quand les offres progressent. Dans **137** variations, l’effet des offres et celui du dénominateur se contrarient. La composante « montant accepté » est d’amplitude supérieure **20** fois. En incluant SOMA, le signe diffère **trois** fois ; à l’arrondi du ratio publié, quatre variations exactes deviennent nulles.
+
+La décomposition exacte est Δ log ratio = Δ log offres − Δ log accepté. Pour un token, ne pas appeler « demande en hausse » un ratio qui progresse sans vérifier le numérateur. Les montants acceptés ne sont pas l’offre annoncée et les deux composantes ne constituent pas une explication causale de la politique du Trésor. [Qualification](../20261215_world_treasury_bid_to_cover/REPORT.md), reproduction `python check.py <archive Fiscal Data épinglée>`. Aucun score de marché, ni données par date ni réserve.
