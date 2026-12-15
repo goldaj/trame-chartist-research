@@ -1,0 +1,5 @@
+# D1 · Les volumes FX de Tokyo ne battent pas TWIN
+
+**1 826 jours**, dont 1 506 respectent le support de la source. TWIN **54,521 %**, âge seul **53,911 %**, deux surprises spot **53,639 %**, en ajoutant swap/spot **53,563 %** (66 corrections, 82 erreurs ajoutées vs TWIN ; différence vs âge **−0,347 point**, IC95 mois [−1,517 ; +0,774]). Brier 0,248245 vs 0,247736 TWIN, donc dégradation aussi des probabilités. Volumes décalés d’un imprimé **54,665 %**, non concluant (écart vs âge IC95 [−0,723 ; +2,078]) et **53,785 %** en 2021 contre **55,698 %** TWIN. En 2017, aucun bras n’a assez de TRAIN et tous conservent TWIN.
+
+[Qualification et horloge WORLD](../20261215_world_boj_fx_turnover_qualification/REPORT.md). Les volumes de courtiers ne sont pas des flux directionnels. Les 302 mutations après date admissible laissent les tokens inchangés ; cela ne prouve pas l'horodatage de réception. Rejouer depuis le checkout TRAME avec PYTHONPATH=. et les deux CSV BoJ épinglés dans le protocole : `python check.py <points-Tokyo.csv> <volumes-Tokyo.csv>`. Les références individuelles restent privées. Aucun signal validé ni réserve consultée.
