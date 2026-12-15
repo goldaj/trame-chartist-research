@@ -1,0 +1,3 @@
+# BTC J+1 — Le regroupement des chocs par signe ne transfère pas
+
+Sur 366/364 jours en 2020/21, la concentration directionnelle fait **55,37 % / 54,69 %**, contre **56,70 % / 55,84 % TWIN** et **57,55 % / 54,65 %** pour les énergies sans signe. Le témoin à signes tournés fait **56,40 % / 54,40 %**. Le petit avantage relatif au témoin en 2021 ne se répète pas et les deux IC mensuels par rapport à TWIN contiennent zéro. Le gain du modèle de rendements seul en 2020 ne tient pas en 2021. Pas d'avantage établi pour cette grammaire des signes, comme sur H1. 357 origines TRAIN, contrôle UTC et test perturbant le futur vérifiés. Rejeu `python check.py CHECK_CONFIRMATION CHECK_GOLDSENSE BTC_ZIPS TWIN_NPZ CHECK_TRADE_SIZE` à un fil. Pas de réserve.
