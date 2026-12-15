@@ -1,0 +1,3 @@
+# GRAM · La boucle existe-t-elle aux clôtures ou seulement après interpolation ?
+
+Sur 15 625 suites de six pas dans {−2,−1,0,1,2}, calculer exactement le premier signe d’aire de boucle libre puis stricte aux pas observés. Témoin : scinder chaque ±2 en deux ±1 monotones ; insérer au plus un point entre deux observations et publier le mot seulement au bord de la bougie d’origine. Ce raffinement est une convention synthétique, pas une preuve de transactions intermédiaires. Comparer occurrence, signe, perte/création et délai de clôture à même sommet final et même total absolu ; séparer absence de boucle et aire nulle, et vérifier l’invariance du préfixe et par réflexion de prix. Aucun résultat de marché, pas d’ajustement.
