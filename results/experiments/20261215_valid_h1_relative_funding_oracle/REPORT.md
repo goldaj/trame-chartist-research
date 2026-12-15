@@ -1,0 +1,5 @@
+# Funding croisé : corrections vraiment nouvelles
+
+Sur 8 759 heures 2021, CUT **53,813 %**, funding croisé **53,540 %** : 210 réparations et 235 dommages. Le menu volume et quatre grammaires d'annulation/activité (14 sorties distinctes dont CUT) couvre rétrospectivement **56,669 %**. Les trois contrôles de funding (âge seul, BTC seul et spread retardé) le portent à **58,236 %**. Le spread BTC−ETH contemporain seul trouve 106 corrections en dehors de l'ancien menu, mais seulement **8** au-delà des contrôles, **4 par semestre** et **+0,092 point oracle**. Menu élargi : **58,328 %**, pas un pouvoir de prévision. Il serait erroné d'attribuer toutes les 106 corrections à la relation contemporaine. Pas de nouveau routeur ni de validation indépendante. Algorithmes épinglés, seuil natif, pas de sortie par cas.
+
+Rejeu : `python check.py LECTEUR_ZIPS RUN_FUNDING REPERTOIRE_DONNEES CHECK_VOLUME CHECK_CARRY CHECK_CANCEL CHECK_ACTIVITY` (un fil CPU).
