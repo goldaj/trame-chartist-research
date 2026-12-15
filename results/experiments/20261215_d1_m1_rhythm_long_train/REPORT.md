@@ -1,0 +1,5 @@
+# D1 · Quatre ans améliorent le rythme ancré, mais pas au-delà de TWIN
+
+**365 jours de 2021**, 360 sous masque : TWIN **55,698 %**. À nombre égal de jours TRAIN (688), le rythme ancré monte de **53,450 %** avec la période récente 2019–20 à **54,601 %** avec l’ancienne 2017–18. Le cumul de **1 389 jours** 2017–20 fait **54,868 %**, soit **+1,418 point** vs TRAIN récent (IC95 mensuel [ +0,022 ; +3,025 ]), mais **−0,829 point** vs TWIN, cinq réparations et huit erreurs ajoutées. Face à l’histogramme de même fenêtre, écart +0,535 point (IC95 [−1,026 ; +2,020]), Brier moins bon. L’amélioration par rapport à la fenêtre récente n’est donc pas un gain net ; c’est aussi l’ajout d’un régime différent et pas uniquement plus de données.
+
+[H1](../20261215_h1_m1_rhythm_long_train/REPORT.md) : l’allongement y a l’effet inverse sur 2021. Contrôle minuit UTC passé et troncature des heures futures vérifiée. Rejouer depuis le checkout TRAME avec PYTHONPATH=. : `python check.py <pilote-H1/check.py>`. Ne prétend pas à une réplication indépendante ; aucune réserve ni données individuelles.
