@@ -1,0 +1,7 @@
+# Le ridge à plancher 1 n’est pas invariant aux unités du token
+
+Une colonne synthétique encode exactement la même information sous forme ±1 ou ±0,01. Le même décodeur centré, régularisé et à demi-correction transforme un score 0,49 en **0,60364** avec ±1 et en **0,49012** avec ±0,01. À seuil 0,50 identique, la direction s'inverse sans changement du contenu du token. L'écart type TRAIN sans plancher à 1 donne 0,60364 dans les six unités testées de la fixture.
+
+Pour cette fixture, avec unité positive c et a = min(1,c), la correction du ridge testé vaut **0,125 × a²/(a² + 0,1)**. Sous le plancher, la pénalité efface quadratiquement des colonnes petites à la fois sur le fit et à l’application. Cela fournit **une explication à tester**, pas une preuve de cause, pour le [gabarit J+1](../20261215_d1_path_template_break/REPORT.md) : un découpage modifié 390 fois mais n'ajoutant aucune décision dans la configuration publiée. Le plancher a aussi un rôle légitime : ne pas amplifier les colonnes quasi constantes. Une variante future doit préspécifier un seuil de dispersion TRAIN, des témoins d’échelle et une pénalité ; ne pas retoucher les résultats historiques ni choisir l'échelle sur MONITOR.
+
+Fixture analytique sans marché ni réserve. Décodeur examiné : [TRISCOPE](../../../research/token_grammar/triscope.py), blob `3e5e2b2f7b861027b337860a4fc449e8bb2ddda0`. [Protocole](PROTOCOL.md) · [compteurs](metrics.json) · `node check.mjs`.
