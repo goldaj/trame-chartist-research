@@ -1,0 +1,2 @@
+# WORLD — Qualification du spread or Shanghai–Londres
+Période 2020–21 seulement. Audit documentaire des deux fixings, du change et de leurs heures nominales de mise à disposition. Rejouer seulement deux régimes DST et un cas de conversion synthétique (400 CNY/g, 7 CNY/USD, Londres 1750 USD/oz). Contrôles : change inverse, conversion masse, calendrier non commun et date d'observation distincte de celle de publication. Aucun prix source archivé, fit, score, accès à la réserve ou licence achetée.
