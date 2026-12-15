@@ -1,0 +1,7 @@
+# H1 · L’écart de volatilité de l’or n’améliore pas la direction du BTC
+
+Sur les mêmes **8 759 heures par année**, l’écart entre l’implicite GVZ et le réalisé GLD atteint **56,669 % contre 56,825 % CUT** en 2020 et **53,401 % contre 53,813 % CUT** en 2021. Avec le signe du rendement BTC 24 h en interaction, **56,801 %** puis **53,367 %**. Le niveau et sa variation seuls font **56,758 %** puis **53,535 %**. Aucun bras GVZ ne dépasse CUT sur ces deux lots. L’écart de prévision de l’interaction par rapport à CUT a pour IC95 [−0,349 ; +0,256] et [−0,825 ; −0,077] points.
+
+Le VIX substitué à GVZ dans la même interaction atteint **56,537 %** puis **53,425 %** : l’avantage relatif de l’or en 2020 ne se reproduit pas en 2021. Sans interaction, le témoin VIX est à **56,445 %** puis **53,413 %** ; l’écart GLD retardé est à **56,754 %** puis **53,378 %**. Les heures de chaque année héritent de **252 dates source distinctes**, non 8 759 annonces indépendantes.
+
+La jointure impose deux jours calendaires écoulés depuis la séance et le test de troncature passe. Il ne prouve pas l’horodatage de publication d’origine. Sources et aperçus du [pilote natif GLD](../20261215_world_gld_implied_realized/REPORT.md). Rejouer au checkout TRAME : `PYTHONPATH=. python check.py <squelette graphe H1 épinglé> <cache GVZ> <cache VIX> <cache GLD>`. Pas de réserve, pas de sortie par cas.
