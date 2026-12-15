@@ -1,0 +1,7 @@
+# WORLD · 3 954 valeurs liquidatives de l’argent retrouvées
+
+L’ancien historique intrajournalier XAG n’est pas débloqué par ce résultat. Une autre voie fonctionne : l’[archive officielle iShares Silver Trust](https://www.ishares.com/us/products/239855/SLV) contient **3 954 valeurs liquidatives SLV** et le nombre de parts, du 21 avril 2006 au 31 décembre 2021 dans la portion retenue. L'onglet « Historical » est lu strictement seul ; les valeurs datées 2022 ou après sont ignorées avant lecture des cellules numériques. Aucune valeur n’est reproduite dans ce rapport ni dans les métriques.
+
+**3 951 dates** coïncident avec le calendrier de la part GLD épinglé, dont **253/253 en 2020 et 252/252 en 2021**. Le NAV est exactement à l’identique de la veille sur trois séances en 2020 et aucune en 2021 (variation à l’intérieur de l’année). Ces dates communes ne certifient pas un même horaire d'évaluation. Le NAV est une valeur liquidative, **pas la clôture échangée de SLV, pas le cours spot de l’argent** ni un premier horodatage de publication. Les futurs comparatifs doivent conserver cette distinction, ne pas interpoler les différences de calendrier, et employer un délai prudent si le NAV sert d’entrée à l’heure de clôture d’un autre actif.
+
+Empreinte sémantique du cache pré-2022 : `bc55772bb16d6c3c9cd17110cee34a004b721beccb3cd8d57119f81e6719f77e`. Rejouer `python check.py <archive iShares épinglée, bouton Data Download> <calendrier GLD épinglé>`. Aucune série ni archive redistribuée, aucun score directionnel, aucune réserve utilisée.
