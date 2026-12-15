@@ -1,0 +1,7 @@
+# GRAM · Deux frontières imbriquées peuvent avoir le même vote forcé
+
+Sur 19 683 mots, les registres indépendants à seuil ±2 et ±3 produisent 27 064 et 10 206 émissions. Quand le lent réinitialise en plus le rapide, les dates rapides changent dans 5 784 scénarios (29,39 %). La réinitialisation des deux registres à chaque événement est dégénérée : zéro émission lente, car le rapide intercepte toute marche unitaire avant le seuil lent.
+
+Le contraste directionnel rapproché ne survit pas : **zéro opposition sur 6 452 paires** dans lesquelles le rapide clôt au même pas que le lent, ou exactement un pas avant. Si les deux closent ensemble, le dernier mouvement est le même. Si le rapide clôt un pas avant avec un pas +1 et le lent clôt ensuite vers −3, le lent aurait nécessairement été à −3 juste avant le pas +1, ce qui contredit l'absence de réinitialisation. Symétrique dans l'autre sens. L'association des signes à ces dates n'ajoute donc pas de variable directionnelle : le témoin par dates et histogrammes ne présente aucune ambiguïté pour ce diagnostic. Cela ne démontre ni redondance complète des deux registres ni prédictibilité BTC.
+
+[Protocole](PROTOCOL.md) fixé à `4caad1ff1744bdd80e7dc06559fb007c58212104`, [mesures](metrics.json), [code](check.py). Rejeu `python check.py`, invariance de tous les préfixes vérifiée, aucune réserve ouverte.
