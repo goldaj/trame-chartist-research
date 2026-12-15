@@ -1,0 +1,3 @@
+# Protocole H+1
+
+Rejouer les scores CUT et double seuil 5/1 pb gelés. Plafond de l’oracle après CUT sur toutes les dates, puis seulement si le dernier slot ou au moins deux slots ont émis, puis sous le nombre de bascules effectivement faites par chaque filtre. Contrôle supérieur corrigeant toutes les erreurs CUT sur ces mêmes dates (même si le modèle double seuil ne le saurait pas). Poids équilibrés par classe et année 2020/21, aucun ajustement sur l’évaluation. Tester si l’objectif de 60 % est seulement accessible à l’oracle. Réserve fermée.
