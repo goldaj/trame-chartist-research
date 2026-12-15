@@ -1,0 +1,7 @@
+# WORLD — le premier gain ETH/USDT ne se retrouve pas en 2021
+
+Les mêmes modèles, ajustés sur les **174 mêmes dates du premier semestre 2020**, reproduisent exactement les trois scores de référence du deuxième semestre (180 dates). En 2021, sans rien réajuster, les duels font **52,96 % contre 52,70 %** pour le modèle simple, sur **357 jours** communs. Écart +0,25 point, 25 réparations et 24 dégradations, intervalle hebdomadaire **[−4,05 ; +4,28]** points. Le témoin à paires tournées fait **54,95 %**, au-dessus du candidat. Le candidat a un Brier un peu meilleur que le modèle simple (0,25496 contre 0,25592), mais les deux restent derrière la constante TRAIN (0,24851).
+
+Le +3,70 points apparent au second semestre 2020 ne se reproduit pas en amplitude, et l’ordre réel des paires est moins performant que le témoin en 2021. Ne pas promouvoir la variante duels sur ETH, ne pas adapter le seuil à ce résultat. Cible **ETH/USDT spot Binance**, distincte de BTC ou d’ETH/USD. L’étude concerne la cible propre de la paire, pas l’ajout d’ETH comme indicateur de BTC.
+
+24 archives contrôlées par SHA, quatre lignes 2021 hors fenêtre H1 prescrite écartées sans remplissage (et trois en 2020), clôture des features à o−1h et garde UTC vérifiée. Aucune clôture de cible en 2022–26. [Protocole](PROTOCOL.md), [chiffres et empreintes](metrics.json), [lecteur du pilote](../20261215_world_ethusdt_native_day/check.py). Rejeu : `python check.py <archives 2020> <archives 2021 hors juillet> <archive juillet 2021> <check.py du pilote>`.
