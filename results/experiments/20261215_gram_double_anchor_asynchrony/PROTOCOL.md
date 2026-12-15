@@ -1,0 +1,3 @@
+# GRAM · Retour après excursion avec ancre révisable en temps réel
+
+Fixture exhaustive synthétique. Deux ancres R=0 et R=1 ; au plus une arrivée de message faisant passer de R=0 à R=1. Comparer un mot dont l’ancre est gelée à l’armement à un mot qui utilise l’ancre disponible à chaque lecture ; ne jamais retoucher les émissions passées. Excursion à distance >=2 ; retour à distance <=0 ; ordre strict entre sortie et retour. Exhaustivité : 5^5 chemins de positions -2..2, mise à jour avant une des cinq observations ou jamais. Témoin d'ancre inchangée, collision, invariance du préfixe, et contrôle distinguant un changement réel de prix d'un retour uniquement dû au mouvement de l'ancre. Aucun modèle, prix ni score de marché ; fournir fixtures et agrégats.
