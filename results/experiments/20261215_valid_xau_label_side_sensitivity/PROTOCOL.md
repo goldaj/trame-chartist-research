@@ -1,0 +1,3 @@
+# Protocole
+
+Rejouer les modèles XAU H+1 (180 heures TRAIN mai ou juin 2019 en bid) sur les 198 origines juin 2020. Geler les entrées, scores et décisions en bid ; changer seulement la cible close-to-close selon bid, ask ou milieu des cotations, en gardant exactement les mêmes heures non nulles dans les trois conventions. Rapporter BA et écart dates vs rendements, labels modifiés, et décomposer leur poids ; bootstrap apparié par jour du gain ask moins gain bid. Aucun fit sur ask, aucune simulation d’exécution, aucune réserve. Une divergence indique dépendance de la mesure et pas quelle cible est « vraie ».
