@@ -1,0 +1,3 @@
+# WORLD : qualifier l’horloge du fixing utilisé par GLD
+
+Audit de documents primaires, pas de test marché. Distinguer heure de début d’enchère à Londres, cutoff de la valorisation à New York et cours de l’ETF. Vérifier les exemples de repli AM cités pour 2019, 2020, 2021 dans le 10-Q du fonds. Calculer le décalage d’heure nominale pour 2021 avec deux fuseaux distincts ; compter uniquement les jours de semaine de la grille, sans les qualifier de reçus d’un prix. Ne pas importer ni republier les valeurs LBMA sous licence. Ne pas ouvrir la réserve 2022–26 ni produire un score.
