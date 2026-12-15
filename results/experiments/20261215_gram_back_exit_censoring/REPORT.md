@@ -1,0 +1,7 @@
+# GRAM : censure de franchissement = localisation, pas trajectoire
+
+Soit (m) le minimum, (M) le maximum, (c) le dernier niveau, (R=M-m). Il existe un franchissement supérieur détectable si (4(M-c)>R), inférieur si (4(c-m)>R). En effet, si un prix franchit un seuil le prix extrême correspondant le franchit aussi ; inversement l’extrême fournit un témoin. Une égalité ne franchit pas la frontière stricte. Puisque ((M-c)+(c-m)=R), au moins un côté est touché si (R>0). Les deux côtés sont touchés exactement si ((c-m)/R) est strictement entre 1/4 et 3/4. Les deux indicatrices, donc aussi leur compte, n'ajoutent aucune information d'ordre au triplet ((m,M,c)). Les **âges** en revanche dépendent encore de l'ordre.
+
+L'énumération entière donne **15 625** chemins, 35 clés `(m,M,c)`, dont 30 incluent des âges différents (15 620 chemins). Cinq chemins plats n'ont aucun franchissement, 11 480 un seul et 4 140 deux ; 2 640 atteignent exactement un seuil de censure non plat. À extrema et dernier point fixes, les chemins `[4,4,4,0,4,2]` et `[4,0,3,3,3,2]` ont des âges (1,2) et (5,4), mais deux mêmes côtés touchés. Pour isoler le bénéfice éventuel des âges, conditionner le contrôle sur la localisation du dernier point dans la plage plutôt que seulement sa variation nette. [Pilote H+1 distinct](../20261215_h1_backward_first_exit/REPORT.md) sans amélioration ; aucune conclusion de prévision issue de l'énumération.
+
+Rejeu `python check.py`, [protocole](PROTOCOL.md), [métriques](metrics.json).
