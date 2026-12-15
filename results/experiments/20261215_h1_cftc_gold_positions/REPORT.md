@@ -1,0 +1,5 @@
+# H1 · Les positions CFTC or ne distinguent pas les bonnes heures
+
+Sur **43 800 origines** : CUT **55,714 %**, calendrier **55,718 %**, Managed Money ou ajout des autres groupes **55,705 %**, témoin de retard **55,711 %**. Effet des positions vs calendrier **−0,014 point**, IC95 mois [−0,035 ; +0,004]. Contre CUT, 46 corrections et 50 dégradations ; Brier légèrement dégradé. Les **5 879 heures éligibles correspondent à 245 éditions** et le signe prédit à H+1 n’est pas assimilable à celui de la clôture du lendemain ; parmi les heures éligibles, CUT **54,770 %**, positions **54,699 %**.
+
+28 contrôles de mutation future, retrait du rattrapage et garde dix dates UTC, sans prouver la réception originale. [Qualification](../20261215_world_cftc_gold_position_clock/REPORT.md), [J+1](../20261215_d1_cftc_gold_positions/REPORT.md). Rejouer depuis le checkout TRAME avec PYTHONPATH=. : `python check.py <qualificateur CFTC.py> <export CFTC borné>`. Aucun ordre, prix ou détail par cas, réserve fermée.
