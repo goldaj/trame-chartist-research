@@ -1,0 +1,3 @@
+# XAU H+1 : réplication sur juillet 2021
+
+Figer les experts du pool 2019, sélecteurs entraînés sur les 33 désaccords de juin 2020 et toutes leurs règles. Rejouer sans ajustement sur un nouveau mois, juillet 2021, bid comme entrées, cible milieu sur origines 09–17 UTC admissibles. Tester prix, dates, plus forte marge, sélecteur de marges, puis ajout spread/amplitudes ; témoins déjà fixés, oracle séparé. Comme précontrôle, reproduire exactement juin 2021. BA, corrections/dégâts, IC95 appariés par jour. Ni 2022–2026 ni promotion.
