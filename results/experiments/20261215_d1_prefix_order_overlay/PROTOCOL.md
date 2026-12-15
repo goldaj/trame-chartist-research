@@ -1,0 +1,3 @@
+# Protocole J+1
+
+Répliquer H+1 avec TWIN et les mêmes jours 2017–2021 que le pilote des dates. Entrées OHLC de la dernière journée close, et selon bras ordre du chemin cumulé open–close sans gaps au pas 22/24, ordre filtré à ce pas par la borne p95 2017–19 de l'audit J+1 déjà gelée, ou ordre complet 24/24. Un champ supplémentaire par bras, 0 si le certificat est indéterminé. Même fit, seuil TWIN, contraintes de chronologie, validation minuit et bootstrap mensuel. Couverture et erreurs descriptives distinctes du score sur la direction du jour suivant. Aucune réserve ni promotion.
