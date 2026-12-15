@@ -1,0 +1,3 @@
+# XAU H+1 : réplication de septembre 2021
+
+Tester sans réajustement le petit sélecteur XAU sur septembre, après reproduction exacte de juin, juillet et août. Même experts ajustés sur 2019, mêmes 33 désaccords de juin 2020 pour le sélecteur, aucun changement de budget ni de marge. Même contrôle sur les cotations bid et ask à la minute, même cible milieu et session. Rapporter BA, erreurs / corrections, IC par jour et oracle séparé. Ce lot est distinct des mois déjà observés, mais reste exploratoire avant la réserve. Aucune promotion.
