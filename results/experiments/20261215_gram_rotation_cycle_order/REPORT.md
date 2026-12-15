@@ -1,0 +1,5 @@
+# GRAM · Fermer une chaîne de signes aide à retrouver les actifs dominants
+
+Sur **625 états synthétiques à quatre actifs**, trois signes adjacents certifient l’ensemble des maxima (ex æquo compris) dans **295 états (47,2 %)**, trois signes en étoile dans **375 (60 %)**. En ajoutant le signe qui ferme la chaîne, **485 (77,6 %)** ; répéter un signe existant ne change aucun résultat. Les six paires certifient l'ensemble des maxima dans **625/625**. Le cycle à écarts tronqués à deux crans certifie **573/625** mais utilise 213 mots distincts, contre 51 pour le cycle de signes et 75 pour les six signes.
+
+La quatrième différence exacte est déductible des trois premières : le bénéfice vient de la quantification qui a supprimé les amplitudes, pas d’une observation indépendante. Les différences exactes restituent le vecteur relatif (625 états, 369 mots), sans retrouver la translation absolue des actifs. Cet essai ne mesure ni direction future, ni corrélation de marché. Rejeu `python check.py`, aucun accès à la réserve.
