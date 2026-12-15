@@ -1,0 +1,3 @@
+# Protocole GLD J+1
+
+Rejouer les experts rendement 2005–08 et 2010–13, routeur marge enrichi en volatilité entraîné sur le lot 2014–18. Sur leurs désaccords 2019–21, comparer le placement de ses bascules à 256 rotations qui conservent le nombre exact par trimestre de prévision, signe de l’expert ancien et moitié de la volatilité glissante (seuil médian sur les seuls désaccords de TRAIN). Rapport de BA, rang empirique et corrections/dégâts. Oracle séparé avec budget égal au nombre réel de changements et oracle libre, aucun réajustement ni interprétation de p-value. Réserve fermée.
