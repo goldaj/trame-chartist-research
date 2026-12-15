@@ -1,0 +1,3 @@
+# WORLD — Calendriers 2021 : fixer des masques distincts pour GLD, LBMA AM et PM
+
+Avant calcul : croiser le calendrier officiel 2021 NYSE Arca Equities et ICE LBMA Gold Price. Énumérer tous les jours ouvrables UTC et comparer disponibilité théorique GLD, enchères AM/PM et séance écourtée, plus les combinaisons manquantes. Contrôler que les intersections et les marges concordent. Les calendriers prévoient une séance mais ne prouvent ni prix observé ni réception ; aucune donnée au-delà de 2021, aucun backtest.
