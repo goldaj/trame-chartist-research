@@ -1,0 +1,3 @@
+# GRAM — Les champs OHLC suffisent-ils à retrouver une coupe de recul–restitution ?
+
+Aucune donnée marché. Énumérer tous les chemins de huit pas dans {-1,0,+1}, ouverts à zéro. Définir recul de deux unités puis restitution de deux depuis le plus bas, fermeture à la première clôture observée qui satisfait la restitution. Comparer les signatures OHLC simples, OHLC + ordre des premières atteintes des deux extrêmes, et deux blocs OHLC de quatre pas emboîtés. Pour chaque famille vérifier l'invariance de préfixe et indiquer les classes qui donnent une fermeture certaine, aucune fermeture possible ou plusieurs instants possibles. Ne pas choisir d'ordre par défaut en cas d’ambiguïté. Ce sont des garanties sur données synthétiques, pas un score directionnel.
