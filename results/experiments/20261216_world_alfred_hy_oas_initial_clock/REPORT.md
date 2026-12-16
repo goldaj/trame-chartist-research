@@ -1,0 +1,5 @@
+# WORLD — Spread ICE haut rendement : disponibilité initiale non vérifiée
+
+[ALFRED présente une option de téléchargement par millésime](https://alfred.stlouisfed.org/series/downloaddata?seid=BAMLH0A0HYM2). Mais les douze requêtes CSV bornées aux observations du **27/11/2019, 16/03/2020 et 02/07/2021** n’ont pas retourné de réponse dans le délai. La relance ponctuelle de l’édition du 23/03/2020 a aussi expiré sans recevoir d’octet. **Temps écoulé n’est pas donnée absente** : aucune de ces dates n’est validée ni invalidée.
+
+[FRED avertit que la série courante ne conserve que trois ans d’observations à partir d’avril 2026](https://fred.stlouisfed.org/graph/?id=BAMLH0A0HYM2%2CBAMLH0A1HYBB%2CBAMLH0A3HYC). Sa page actuelle n'est donc pas le bon substitut pour dater une série historique pré-2022. La prochaine voie utile est un export ALFRED « Initial Release Only », si accessible, avec comparaison ponctuelle d'anciennes éditions ; l'horloge intrajournalière restera à vérifier. Aucun niveau consulté ou publié, aucun fit et aucun score. [Protocole](PROTOCOL.md) · [Code](check.py) · [Journal](results.json).
