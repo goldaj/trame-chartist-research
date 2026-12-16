@@ -1,0 +1,3 @@
+# J+1 — Rejouer sans retouche après récupération du mois ETH/USDT manquant
+
+Avant calcul : rejouer le pilote à deux numéraires avec et sans l’unique archive nouvellement qualifiée ETH/USDT juillet 2021. Garder mêmes règles de direction, mêmes fenêtres de 24 h, même TWIN, même pression figée et même cohorte 2021 complète. Isoler les origines nouvellement admissibles et dénombrer celles effectivement changées ; vérifier bit à bit l’égalité des sorties sur l’ancien support, et rapporter scores/Brier sur ensemble et sur les dates récupérées. Aucun nouvel ajustement, pas de substitution entre paires, pas de mutation du cache initial, aucune réserve.
