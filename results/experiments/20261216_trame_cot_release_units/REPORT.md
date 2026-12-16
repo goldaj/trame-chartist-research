@@ -1,0 +1,13 @@
+# COT Bitcoin : vérifier le calendrier et les unités avant le backtest
+
+Audit de provenance seulement. Les trois pages du format TFF « futures only » sont des archives officielles de la CFTC étiquetées par **date des positions** ; elles ne sont pas des reçus horodatés de la première diffusion. Une jointure sur cette date anticiperait la publication.
+
+| Date des positions | Événement de diffusion documenté | Contrats BTC à distinguer |
+|---|---|---|
+| 24 déc. 2018 | [Calendrier de rattrapage](https://www.cftc.gov/PressRoom/PressReleases/7864-19) : publication prévue le 1er fév. 2019 après la suspension. Date prévue, pas constat de réception. | [TFF](https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2018/futures/financial_lf122418.htm) : CME 133741 (5 BTC), CBOE 1330E1 (1 BTC). |
+| 21 déc. 2020 | [Annonce officielle](https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm) : la CFTC dit avoir publié le 28 déc. 2020. Pas d’heure de réception dans cette annonce. | [TFF](https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2020/futures/financial_lf122120.htm) : CME 133741, 12 603 contrats d’intérêt ouvert. |
+| 15 juin 2021 | [Annonce officielle](https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm) : date décalée du 18 au 21 juin. | [TFF](https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2021/futures/financial_lf061521.htm) : CME standard 133741 et micro 133742. |
+
+Le [contrat micro introduit en mai 2021](https://www.cmegroup.com/notices/ser/2021/03/SER-8746.pdf) représente **0,10 BTC**, contre **5 BTC** pour le standard. Au 15 juin, les deux lignes représentent 7 528 et 18 230 contrats, soit respectivement 37 640 et 1 823 BTC équivalents. Le micro représente **70,77 % des contrats**, mais seulement **4,62 % de l’intérêt ouvert exprimé en BTC** parmi ces deux lignes. Il faut donc convertir avant d’agréger. Ne pas traiter une part en nombre de contrats comme une part d’exposition. L’équivalent BTC d’une position à terme n’est pas un flux BTC sur la chaîne.
+
+Pour un futur backtest : distinguer horaire typique ([vendredi 15 h 30 ET](https://www.cftc.gov/MarketReports/CommitmentsofTraders/AbouttheCOTReports/index.htm)) et publication déplacée. Pour une date de diffusion attestée sans heure, appliquer une marge conservatrice, n’autoriser qu’une prévision postérieure, et rejeter les semaines dont la date de diffusion reste incertaine. Ne pas déclarer les archives comme des versions initiales sans comparaison à une copie contemporaine. Ces trois cas ne qualifient pas un panel complet. Aucun score, aucune réserve 2022–2026.
