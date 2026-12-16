@@ -1,0 +1,5 @@
+# GRAM — Fermer lorsque les trois familles ont été vues
+
+Comparer un parseur causal qui clôt au premier préfixe du fragment contenant A, B et C et repart au pas suivant, au découpage fixe en trois puis quatre et au maximum rétrospectif du nombre de blocs complets contigus non chevauchants (suffixe ouvert permis, pas de réutilisation d’événement). Hypothèse structurelle : le parseur causal maximise le nombre de blocs complets parce qu’il laisse toujours le plus long suffixe ; ce résultat n’est pas un gain prédictif.
+
+Exhaustion de tous les mots à trois A, trois B, trois C puis quatre de chacun. Rapporter nombre de blocs complets, distribution de durées, suffixes endogènes et vérification exacte du journal de préfixe. Par construction, le témoin fixe peut émettre des blocs incomplets, les compter séparément des blocs complets ; le nombre d’événements est identique. Pour prouver que ce n'est pas qu'un histogramme, chercher deux mots égaux aux bords et par comptes donnant des frontières différentes. Pas de modèle ni marché.
