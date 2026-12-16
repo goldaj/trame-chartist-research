@@ -1,0 +1,3 @@
+# WORLD — Protocole : éviter de compter deux fois le même afflux d’argent
+
+Comparer les dates et périmètres du classeur SLV déjà qualifié et de l'étude d'avril 2021 de LBMA sur les ETP argent. Vérifier si le pic trimestriel du nombre de parts et le pic du stock de métal des ETP coïncident (sans assimiler nombre de parts et onces). Calculer la part du fonds iShares dans le gain agrégé de trois jours avec les mêmes unités dans le rapport LBMA. Séparer du volume de transaction du sous-jacent et de l’inventaire physique londonien. Statistique descriptive, publication d'époque non intrajournalière, ni backtest ni réserve ouverte.
