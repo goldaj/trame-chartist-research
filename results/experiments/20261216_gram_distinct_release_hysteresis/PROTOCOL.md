@@ -1,0 +1,3 @@
+# GRAM — Hystérésis au nombre de publications et non au nombre d’origines
+
+Un état change lors de la deuxième publication consécutive du même nouveau signe. Témoin naïf recompte le dernier signe à chaque origine, malgré la fermeture du marché. Test exhaustif de trois signes publiés (binaire ±1) et durées de répétition 1…4, plus histoires à quatre publications. Le code correct doit émettre les mêmes passages d’état aux publications quelle que soit la dilatation des durées et produire le même préfixe lorsque le futur change. Compter bascules précoces, changements qui disparaissent en alignant les horloges, et état final. Simulation uniquement. Pas de prix ni de score.
