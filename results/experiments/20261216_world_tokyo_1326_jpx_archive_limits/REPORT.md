@@ -1,0 +1,14 @@
+# WORLD — Tokyo 1326 : le bulletin public et l’API gratuite ne couvrent pas le même besoin
+
+Après le [lien Tokyo qui renvoie à NYSE](../20261216_world_gld_tokyo_download_alias/REPORT.md), qualification des routes JPX pour la part 1326.
+
+| Source officielle | Fréquence et limite | Usage TRAME |
+|---|---|---|
+| [Daily Report, guide TSE](https://www.jpx.co.jp/english/markets/statistics-equities/daily/01.html) | Publication le premier jour ouvré suivant, archives publiques 12 mois ; les prix individuels sont dans « Stocks ». | Pas d’historique pré-2022 via l’index public courant. Pas de jointure sur la clôture du jour sans autre flux. |
+| [Monthly Quotations 2020](https://www.jpx.co.jp/english/markets/statistics-equities/price/00-archives-06.html) | Publication au 7e jour ouvré du mois suivant. | Validation d’identité et rapprochement de points mensuels ; pas des clôtures quotidiennes. |
+| [J-Quants, durées par plan](https://jpx-jquants.com/en/spec/data-spec) | Gratuit : deux ans glissants et dernier trimestre de données non disponible (retard 12 semaines). | La fenêtre gratuite ne recoupe pas la période pré-2022 aujourd’hui ; ne pas créer un compte pour ce test. |
+| [FLEX Historical (JPX)](https://www.jpx.co.jp/english/markets/paid-info-equities/historical/01.html) | Archives tick payantes ; PCAP avec timestamps de réception annoncé à partir du 24 mai 2021. | Piste théorique pour reçu historique, pas un média accessible dans le périmètre gratuit. |
+
+**Deux pièges.** Le guide Daily Report distingue « Estimated », qui traite de la date de négociation du rapport, et « Settled », relatif à quatre jours ouvrés auparavant ; ni l’un ni l’autre n’est un prix de clôture individuel. Le [guide mensuel actuel](https://www.jpx.co.jp/english/markets/statistics-equities/price/index.html) avertit aussi que les corrections tardives peuvent expliquer des différences entre volumes mensuels et volumes temps réel. Enfin, la date « prochain jour ouvré » du rapport quotidien est en calendrier japonais ; son minuit peut être à 15 h UTC la veille. Ce n’est ni une publication à 15 h UTC garantie ni automatiquement le prochain jour UTC. En l’absence d’heure ou d’un reçu fiable, ne pas utiliser ce bulletin pour une décision à H+1 ; à J+1 exiger une borne conservatrice indépendante ou un reçu.
+
+La [table investissement d’octobre 2019](https://www.jpx.co.jp/english/markets/statistics-equities/price/b5b4pj00000358mf-att/ivt_201910.pdf#page=2) atteste que 1326 est effectivement répertorié dans le document local. Une date entre parenthèses accompagnant une valeur mensuelle indique le jour de cette extrême/clôture, pas un deuxième enregistrement quotidien. Aucun flux quotidien natif autorisé et exploitable n’a été obtenu sur cette passe ; aucun compte, achat ou accès aux périodes réservées, pas de backtest.
