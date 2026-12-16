@@ -1,0 +1,6 @@
+# GRAM — Comparer des valeurs normalisées à des dates différentes crée de fausses frontières
+Une fonction croissante conserve le rang si l’on applique **la même** règle à tous les points comparés. Ici l’échelle de asinh est fixée causalement par le signe précédent. Quand on conserve les niveaux sous leurs anciennes échelles puis qu’on les compare entre eux, **4 800 sur 15 625 suites (30,72 %)** changent au moins un token de sortie. Au moins une frontière est ajoutée dans **2 370** suites, et ratée dans **844**. Même sans niveau zéro ni traversée de zéro, 8/128 suites divergent : dans cet ensemble homogène, c’est un effet du premier point normalisé avec l'échelle d’initialisation.
+
+En recalculant la seule fenêtre courante dans une échelle commune (sur les mesures brutes déjà reçues), toutes les frontières et leurs classifications redeviennent identiques au rang brut, **sans réémettre les tokens passés**. Les 140 625 essais de suffixe passent. Exemple synthétique : l’entrée `[-3,-1,-1,-3,-3,-3]` ne casse jamais son canal de rang mais produit une fausse sortie sur un mélange d’échelles. Le test signale un piège de représentation ; aucune donnée de marché ni précision BTC.
+
+[Protocole](PROTOCOL.md) · [Code](check.js) (`node check.js`) · [Résultats](results.json).
