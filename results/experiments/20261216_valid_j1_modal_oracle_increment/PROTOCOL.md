@@ -1,0 +1,3 @@
+# VALID — Le token modal ajoute-t-il une vraie diversité à l’oracle J+1 ?
+
+À cohorte et seuil TWIN identiques, ajouter le sens du token joint modal dont l'amplitude est estimée sous condition du dernier token. Comparer les compteurs figés et mis à jour à l'oracle des trois experts gelés, puis quantifier quelle fraction des nouvelles corrections est commune avec le pont de volume déjà évalué. Reprendre exactement les prédictions des deux expériences parentes et vérifier leurs scores et leurs masques. Pas de sélection de régime ou de poids. Les réponses exactes ne servent à cette attribution qu’après émission. Même dénominateur, classes équilibrées, contrôle UTC, réserve fermée, une CPU 60s.
