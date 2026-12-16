@@ -1,0 +1,3 @@
+# WORLD — Vérifier les zéros de démarrage du crédit CFE
+
+Comparer les dates officielles de cotation IBHY (10/09/2018), IBIG (08/10/2018) au seul extrait CFE 2017–21 épinglé. Pour chaque famille, compter avant la cotation puis de la cotation jusqu’au premier jour avec activités strictement positives : champs vides, zéros documentés, valeurs présentes. Sur les deux années 2020/21, compter séparément lignes positives, volume nul avec intérêt ouvert positif, et ruptures de support commun dès que trois éditions successives sont nécessaires. Donner les décomptes par produits et préciser les limites historiques de publication et éventuels effets de roulement et TAS. Aucun modèle, aucune nouvelle hypothèse sur le rendement, ni prix ou réserve publique.
