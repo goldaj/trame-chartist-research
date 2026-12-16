@@ -1,0 +1,3 @@
+# H+1 — Le niveau de la volatilité américaine peut-il dire quand écouter trois grammaires ?
+
+Avant calcul : rejouer le menu réel figé de trois grammaires (corps entrelacés, chiralité, phase prix-volume) et CUT. Sur toutes les heures des 2020/21 exploratoires, la direction majoritaire des trois grammaires est adoptée seulement si VIX30 >24, seuil déjà spécifié dans WORLD. Dernière observation au plus avant-veille UTC à l’origine et âgée de ≤5 jours, néant sinon. Comparaison au même vote non filtré, CUT, et le même filtrage mais sur la valeur VIX30 cinq séances auparavant. Prévoir probabilité moyenne des trois experts lorsque la règle est autorisée, comparer BA, Brier et bascules récoltées sans refaire de fit ni regarder la réserve.
