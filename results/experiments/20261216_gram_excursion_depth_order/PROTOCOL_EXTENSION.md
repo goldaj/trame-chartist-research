@@ -1,0 +1,3 @@
+# Extension avant nouvelle exécution
+
+Le contrôle 8 pas donne seulement deux ambiguïtés à profondeur 2 et aucune à profondeur 3 : toucher les deux barrières ±3 nécessite au moins neuf pas unitaires. Répéter à **10 pas** (59 049 chemins), sans changer l'alphabet, les signatures, les cibles ou métriques. Tester la mutation de suffixe après cinq pas. Conserver intégralement le contrôle 8 pas et qualifier l’extension d’exploratoire.
