@@ -1,0 +1,6 @@
+# VALID — La concentration sépare mieux les amplitudes, sans améliorer la calibration
+Analyse des trois probabilités cumulées du token, sur les mêmes deux lots Bitstamp de 17 519 heures. Pour le modèle en ligne, l'ajout de concentration baisse le Brier brut de **0,000836 et 0,000963**. Sur le maillage de largeur 0,025, la résolution augmente de **0,001090 et 0,001050** : les groupes de probabilités correspondent à des fréquences d'amplitude plus distinctes. La pénalité de calibration augmente légèrement (**0,000202 et 0,000030**), et le résidu de regroupement compte pour **+0,000052 et +0,000056**. L'incertitude est inchangée à cibles identiques.
+
+Le maillage deux fois plus large donne le même diagnostic pour la version en ligne. En mode figé le gain brut est moindre, et le découpage en bandes est moins stable sur le premier lot. Les fréquences de test servent à expliquer le score, pas à réajuster des prévisions. Le terme résiduel empêche d'attribuer artificiellement tout le Brier à la seule calibration. Ce résultat n'est pas une nouvelle validation hors marché et ne concerne pas la direction ; réserve fermée.
+
+[Protocole avant calcul](PROTOCOL.md) · [Code](check.py) · [Décomposition et résidus](results.json).
