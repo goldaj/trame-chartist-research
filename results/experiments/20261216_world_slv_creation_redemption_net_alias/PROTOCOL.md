@@ -1,0 +1,3 @@
+# WORLD — Protocole : comptabiliser créations et rachats SLV séparément
+
+Après le [contrôle EDGAR](../20261216_world_slv_share_issuance_edgar_gate/REPORT.md), vérifier le tableau de rapprochement public 10-Q du T1 2021 et 10-K 2020, sans remonter leurs informations aux dates comptables. Calculer stock initial + créations − rachats, volume brut, part du brut annulée par le net, variation de stock janvier puis mars. Comparer les périodes à titre descriptif seulement ; un total trimestriel n'est pas une série quotidienne. Pointer le téléchargement officiel s’il existe, distinguer lien, fichier inspecté et réception historique. Aucun fit ni réserve.
