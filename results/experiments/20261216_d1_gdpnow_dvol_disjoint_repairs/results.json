@@ -1,0 +1,106 @@
+{
+  "utc_precheck": {
+    "2019-01-02": {
+      "correct": 7,
+      "missing_rejected": true,
+      "uses_future": false,
+      "wrong_clock": 100
+    },
+    "2020-03-08": {
+      "correct": 7,
+      "missing_rejected": true,
+      "uses_future": false,
+      "wrong_clock": 100
+    },
+    "2021-11-07": {
+      "correct": 7,
+      "missing_rejected": true,
+      "uses_future": false,
+      "wrong_clock": 100
+    }
+  },
+  "n": 91,
+  "fit": 85,
+  "dvol_supported": 72,
+  "macro_supported": 7,
+  "co_support": 5,
+  "strategies": {
+    "TWIN": {
+      "ba": 58.21256038647345,
+      "changed": 0,
+      "repair": 0,
+      "harm": 0
+    },
+    "DVOL": {
+      "ba": 59.27536231884059,
+      "changed": 13,
+      "repair": 7,
+      "harm": 6
+    },
+    "GDPNow": {
+      "ba": 57.125603864734316,
+      "changed": 3,
+      "repair": 1,
+      "harm": 2
+    },
+    "calendar": {
+      "ba": 57.17391304347828,
+      "changed": 5,
+      "repair": 2,
+      "harm": 3
+    },
+    "priority": {
+      "ba": 59.27536231884059,
+      "changed": 13,
+      "repair": 7,
+      "harm": 6
+    },
+    "priority_calendar": {
+      "ba": 60.38647342995171,
+      "changed": 14,
+      "repair": 8,
+      "harm": 6
+    }
+  },
+  "oracle": {
+    "macro": {
+      "dvol": 65.89371980676329,
+      "alone": 59.323671497584556,
+      "union": 65.89371980676329,
+      "shared": 1,
+      "unique_macro": 0,
+      "unique_dvol": 6
+    },
+    "calendar": {
+      "dvol": 65.89371980676329,
+      "alone": 60.43478260869567,
+      "union": 67.0048309178744,
+      "shared": 1,
+      "unique_macro": 1,
+      "unique_dvol": 6
+    }
+  },
+  "descriptive_block_bootstrap": {
+    "DVOL_vs_TWIN": {
+      "delta_two_sided_95": [
+        -3.5614120038259203,
+        5.609284332688588
+      ],
+      "lower_one_sided_95_absolute": 52.77777777777778
+    },
+    "priority_calendar_vs_DVOL": {
+      "delta_two_sided_95": [
+        0,
+        3.260869565217391
+      ],
+      "lower_one_sided_95_absolute": 54.06976744186047
+    },
+    "priority_calendar_vs_TWIN": {
+      "delta_two_sided_95": [
+        -3.205128205128205,
+        7.14477351916377
+      ],
+      "lower_one_sided_95_absolute": 54.06976744186047
+    }
+  }
+}
