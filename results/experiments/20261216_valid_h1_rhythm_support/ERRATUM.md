@@ -1,0 +1,2 @@
+# Dénominateur avant calcul
+Les 43 800 scores historiques impliqueraient de charger et appliquer un masque de prévisions, contraire au caractère sans labels de cet audit. Le dénominateur est donc **la grille des 43 824 heures UTC de 2017 à 2021**, dont l'année bissextile 2020, et les couvrements sont descriptifs. 2017 est strictement une année de référence d'alphabet, les autres des années de contrôle de couverture. Cette clarification ne change aucune des neuf combinaisons prévues.
