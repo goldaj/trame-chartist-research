@@ -1,0 +1,3 @@
+# VALID — Les frontières pilotées par CUT apportent-elles une diversité distincte ?
+
+Rejouer les quatre découpages gelés du pilote H1 (expert, prix réalisé, fixe, et rotation) sans retoucher seuil, cohortes ou correcteur. Sur 2020/21, partir de CUT et comparer le plafond oracle de chaque bras isolé, puis du groupe prix+fixe, puis ajout isolé de l'expert ou de la rotation, enfin groupe complet. Rapporter le nombre d'erreurs réellement réparables du repère, et leur recouvrement par classe. Vérifier les scores des bras parents. Ce n'est pas un sélecteur causal et aucun score oracle ou simple effet de groupe n'est un seuil confirmé. Réserve fermée, une CPU, 60s.
