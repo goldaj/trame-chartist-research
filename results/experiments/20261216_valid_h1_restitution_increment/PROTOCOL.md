@@ -1,0 +1,3 @@
+# VALID · Corrections propres à la coupure de restitution H+1
+
+Rejouer les deux grammaires H+1 récentes à seuils exactement gelés (aeb9f995b10b0f056d4df8932670e5c433503bf5, eb6733787e8164808bbdfa8a0364ad5d81c9d146). Parmi les erreurs CUT sur heures communes, mesurer ce que la restitution, son miroir, sa grille et sa rotation peuvent chacun corriger **en plus** des grammaires prix, coupe fixe et coupe pilotée par le modèle existantes. Comparatif pairé par mois et classe vraie, aucun sélecteur appris, aucun score opérationnel ni nouvelle source. Vérifier les scores publiés sur cohortes originales puis calculer séparément les résultats sur support partagé ; oracle après révélation de la direction, réserve fermée.
