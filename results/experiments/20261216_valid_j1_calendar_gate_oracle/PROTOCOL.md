@@ -1,0 +1,3 @@
+# VALID — Valeur d’un sélecteur mensuel même avec les réponses
+
+Sur les probabilités gelées TWIN/pression/volume de l’audit de routage, calculer sur toutes les dates 2020–21 un oracle choisissant une seule règle par mois et un second capable de changer chaque jour. Objectif exact = corrections moins dégâts pondérés par classe, division par nombre de jours positifs/négatifs sur l’année. Comparer à l’oracle d’un choix par trimestre ou année, et au témoin avec experts perturbés. Aucune sélection de modèle déployable, aucune réserve. Une fois par mois est un témoin restrictif, pas une contrainte à imposer à la recherche.
