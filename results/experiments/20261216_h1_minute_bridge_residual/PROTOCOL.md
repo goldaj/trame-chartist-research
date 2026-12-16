@@ -1,0 +1,5 @@
+# H+1 — Le parcours minute révèle-t-il où la courbe s’écarte de sa corde ?
+
+Comparer le chemin de 61 points (ouverture et 60 clôtures minute d'une heure intégralement disponible à t−2h) à la droite entre ses extrémités, en log-prix. Token : signe du déplacement, signe de l'aire résiduelle totale, puis signe de la différence aire de seconde moitié moins première moitié. Unité inchangée par conversion d'échelle ; l'aire n'est pas une variation brute du prix. Témoin : même déplacement et même aire totale native mais calcul de l'écart de demi-heures sur le chemin reconstruit après rotation de 20 incréments. Ce témoin conserve extrémités et histogramme des incréments, ne prétend pas conserver l'aire totale du chemin tourné. Contrôle : mêmes extrémités et aire, ordre de demi-heures inversé. Préserver les horloges, trous et empreintes M1 du parent, aucune bougie réservée.
+
+Même CUT, correcteur après révélation, 30 jours, parent e7f10f315261c42d0c0324501eac38d6bacb5002, loader 10c6180e85ec6d893f128f902da9568d4825835b. 2020/21 entiers, mêmes origines et métrique directionnelle, Brier et IC mensuels. Ni sélection ni modification de seuil après résultat.
