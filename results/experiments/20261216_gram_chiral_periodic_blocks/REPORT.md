@@ -1,0 +1,9 @@
+# GRAM — Distinguer le sens d’un motif en effaçant seulement son point de départ
+
+Pour six événements à trois symboles, le simple histogramme distingue **28 classes**, l'ordre modulo rotation **130** et l'ordre modulo rotation et miroir **92**. **450/729** mots appartiennent aux **38 paires** de motifs chiraux : une version inversée n'est pas une simple rotation. Le code orienté ajoute une distinction uniquement dans ce cas. L'effet se retrouve pour les longueurs 4–8, sans présumer la fréquence de ces cas dans une série de marché.
+
+Exemple : `011202` et son inverse `202110` ont les mêmes fréquences et la même classe non orientée, mais pas la même classe de rotation. Le signe est une convention de comparaison lexicographique ; il ne signifie pas hausse ou baisse. **73 710** vérifications de rotation et **83 511** de préfixe réussies. Les six événements sont nécessaires avant émission ; aucun fragment ouvert n'est complété artificiellement. Deux blocs à histogramme identique ne sont pas déclarés équivalents si leurs cycles diffèrent.
+
+Pilote distinct à H+1 : sur des blocs fermés à l'origine, comparer rotation sans orientation, rotation orientée et un miroir **local indépendant** établi à l'avance par bloc. Un miroir global ne ferait que renommer les classes, et une rotation ne changerait rien. Comparer à vocabulaire contrôlé (mêmes paramètres du décodeur et repli pour classes rares), conserver la clôture du bloc et ne pas permuter les dates. Le choix du point de départ peut contenir un signal : isoler cette ablation plutôt que l'effacer silencieusement. Aucune prévision de marché testée ici.
+
+Rejouer : `node check.mjs`, sans dépendance.
