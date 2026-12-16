@@ -1,0 +1,3 @@
+# GRAM — Certifier la force du témoin circulaire avant transfert
+
+Pour une excursion démarrant à une distance entière positive de l’ancrage, calculer pour chaque rotation d’une suite d’incréments le minimum de ses sommes partielles. Comparer brute force à des minima glissants sur la double suite : O(n) minima pour toutes les rotations. Contrôle : si le déplacement final touche l’ancrage, toutes les rotations donnent retour ; s’il ne le touche pas, dénombrer zéro/partie/toutes, pour alphabets ±1 et ternaires sous longueur 8. Montrer quand une rotation donnée ne peut être un témoin de séparation. Pas de score de marché.
