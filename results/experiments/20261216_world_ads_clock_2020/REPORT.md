@@ -1,0 +1,8 @@
+# WORLD — ADS : 34 lignes macro, mais 26 créneaux de diffusion en 2020
+L’[annexe A de l’étude contemporaine de juillet 2020](https://www.nber.org/system/files/working_papers/w27482/w27482.pdf#page=19) distingue heure des données d’entrée et heure de mise à jour ADS entre le 17 mars et le 26 juin. **34 lignes, 26 dates/horaires distincts**, dont sept dates avec plusieurs composantes ; 22 créneaux à 10 h 00 et quatre à 10 h 45 tels qu'indiqués. Chaque ligne affiche **90 minutes** de décalage. Ne pas traiter les composantes sorties ensemble comme des confirmations indépendantes. La source donne une chronologie documentée, pas un journal réseau ni une heure de réception mesurée.
+
+L’[ADS de la Fed de Philadelphie](https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/ads) combine emploi, production, revenus, ventes et PIB. Un point ancien de la dernière courbe n’est pas sa première valeur d’époque ; la [documentation](https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/ads/ads-technical-documentation.pdf#page=16) atteste en plus un changement de traitement des valeurs extrêmes en 2023. Ne pas prendre la série moderne pour un état connu en 2020.
+
+Suite : comparer le collectif de composantes, l'heure de la donnée brute et le créneau de l'ADS, puis récupérer un instantané **daté**, borné avant la réserve, et faire un témoin calendrier/âge. Le classeur actuel couvre aussi des vintages réservés et n’a pas été téléchargé. Pas de valeur appariée ni de score BTC.
+
+[Comptage reproductible](check.js) (texte de l’annexe A en stdin) · [Agrégats](results.json).
