@@ -1,0 +1,3 @@
+# GRAM — Comptage de décote et persistance réellement continue
+
+Avant calcul : sur des mots binaires de 12 positions avec 9 signes « décote » (même proportion que 18/24), comparer token de compte, longueur maximale consécutive, et plus longue pause entre deux décotes. Contrôle : inversion temporelle, et échange de deux positions de signe opposé conservant décompte mais changeant éventuellement le token. Vérifier programmation dynamique du maximum par contrôle exhaustif sur toutes positions comme début/fin et invariance de préfixe lorsque la fin d’une suite reste ouverte. Montrer quand l’ordre apporte une information réelle distincte du compte sans prétendre qu’il améliore la prévision. Aucun accès au marché.
