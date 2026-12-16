@@ -1,0 +1,3 @@
+# GRAM — Un quorum est-il prouvable quand une source a deux avis dans le même paquet ?
+
+Paquet synthétique avec trois sources, A publie deux messages d'ordre inconnu au même instant et B/C un avis chacun. Alphabet {-1,0,+1}, 81 paquets. Comparer première/dernière ligne de A imposée, doublon ignoré comme silence, et ensemble de quorums possibles parmi les deux ordres (au moins deux identités distinctes pour le même sens). Certifier un sens seulement s'il est le même dans tous les mondes, signaler si l'avis d'A reste inconnu; tester invariance à l’ordre de lecture, doublon identique et cohérence de l’abstention face aux complétions. Pas de donnée marché ni signal BTC.
