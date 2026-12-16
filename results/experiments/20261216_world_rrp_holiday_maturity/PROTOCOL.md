@@ -1,0 +1,3 @@
+# WORLD · Maturité et versions tardives des ON RRP
+
+Sur les 751 résultats réguliers 2019–2021 déjà gelés, comparer terme déclaré et différence entre date de règlement et d’échéance. Isoler les quatre lignes dont lastUpdated est le 27 septembre 2023 ; relier à leurs avis d’origine, comparer aux autres écarts de durée et vérifier si les dates de l’API concordent avec les quatre avis. Constater des associations seulement : ne pas attribuer une cause à la réécriture sans historique des versions. Si disponible, vérifier la série ALFRED vintage du 12 avril 2021 avant de conclure sur les montants. Pas de backtest, pas de réserve.
