@@ -1,0 +1,5 @@
+# J+1 — Compression de la fourchette face à la même heure de la veille
+
+Deux jours terminés et ancrés à minuit UTC. À chaque heure du dernier jour, comparer log(High/Low) avec la même heure du jour précédent. Compter les 24 contractions strictes, par classes 0–5, 6–11, 12–17, 18–24, l'ajouter au signe du dernier jour et à TWIN. Hypothèse : une concentration des contractions en fin de séance se distingue d'un tassement en première moitié. Encoder le signe de la différence de compte 2e moitié − 1re moitié, tout le reste identique. Témoin : rotation de huit positions du masque de contraction (même nombre), et témoin sans signe temporel. Un cas synthétique doit conserver le nombre mais inverser le signe de la concentration.
+
+Même fenêtre 180 jours, mise à jour après révélation, repli et seuil TWIN, parent df9c2a3a0cd61f89b92cf905e40bbf066bf4a72b, loader 10c6180e85ec6d893f128f902da9568d4825835b. Audit UTC avant run, même support 2020/21, réserve fermée, précision équilibrée, Brier, corrections et dégradations, IC mensuel de gain sur le compteur. Pas de réglage ex post.
