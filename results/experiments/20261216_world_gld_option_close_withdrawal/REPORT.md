@@ -1,0 +1,13 @@
+# WORLD — GLD : la clôture des options a bougé en février, pas en novembre
+
+Audit de la provenance pour un futur token or. Ce n’est ni un audit de rendement GLD ni un nouveau backtest.
+
+| Avis original Cboe | Ce que la règle implique pour une séance ordinaire |
+|---|---|
+| [C2020111702](https://cdn.cboe.com/resources/product_update/2020/Change-to-Daily-Closing-Time-for-Options-on-Certain-Exchange-Traded-Products-II.pdf#page=1) | Projet de prolonger les options GLD et TLT de 16 h à 16 h 15 ET le 23 novembre 2020. |
+| [C2020112000](https://cdn.cboe.com/resources/product_update/2020/Update-Change-to-Daily-Closing-Time-for-Options-on-Certain-Exchange-Traded-Products.pdf#page=1) | Retrait du projet avant mise en vigueur ; les horaires de GLD et TLT restent chacun à 16 h. |
+| [C2021011402](https://cdn.cboe.com/resources/product_update/2021/Change-to-Daily-Closing-Time-for-Options-on-Certain-Exchange-Traded-Products.pdf#page=1) et [rappel du 29 janvier](https://cdn.cboe.com/resources/trader_news/2021/Trader-E-News-1-29-21.pdf#page=1) | Nouveau passage à 16 h 15 pour **GLD seulement** le 1er février 2021 dans BZX Options, Cboe Options, C2 et EDGX, y compris FLEX concernées. N’infère rien pour les autres bourses ni pour TLT à cette date. |
+
+Le premier avis isolé déplacerait la rupture de régime de **70 jours civils**. En hiver, 16 h et 16 h 15 à New York donnent 21 h et 21 h 15 UTC ; donc un récapitulatif d’options encore ouvertes ne peut pas produire un agrégat complet à 21 h après le changement sur une séance normale. Même à partir de 21 h 15, utiliser l’heure réelle de réception ou une borne justifiée, non l’heure théorique de clôture. Les fins anticipées ont un calendrier distinct.
+
+**Séparer quatre objets.** (1) L’option GLD Cboe et (2) le titre GLD de NYSE Arca n’ont pas la même session : le [10-K 2021 du sponsor](https://www.sec.gov/Archives/edgar/data/1222333/000119312521340496/d121499d10k.htm) précise que les parts peuvent s’échanger jusqu’à 20 h ET. Cela ne transforme pas le champ `Closing Price` utilisé [dans TRAME](../20261214_world_gld_target_first/REPORT.md) en un cours de 20 h. (3) La valeur liquidative se calcule sur une autre horloge, liée au fixing et au plafond de midi ET. (4) Le même sponsor utilise, dans sa [fiche fin 2021](https://www.spdrgoldshares.com/media/GLD/file/ETF-GLD_20211231_CR.pdf#page=1), un midpoint à l’heure de la valeur liquidative pour le rendement présenté comme `Market Value`, pas le cours de clôture du fichier de recherche. Ne pas recoller ces champs ni étendre l’avis d’options à la cotation du titre. Aucun historique minute ni reçu d’option disponible vérifié ici, aucune donnée réservée ouverte.
