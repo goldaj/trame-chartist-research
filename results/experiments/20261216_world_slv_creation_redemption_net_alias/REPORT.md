@@ -1,0 +1,7 @@
+# WORLD — SLV : le flux net masque 94,52 % de l’activité brute au T1 2021
+
+Le [10-Q T1 2021](https://www.sec.gov/Archives/edgar/data/1330568/000143774921010721/slv20210331_10q.htm) réconcilie 600,95 M de parts initiales, 176,70 M de créations et 158,35 M de rachats, soit 619,30 M fin mars. Le solde de **+18,35 M** ne représente que **5.48 %** des 335,05 M de parts créées ou rachetées sur le trimestre. Le [10-K 2020](https://www.sec.gov/Archives/edgar/data/1330568/000143774921004600/slv20201231_10k.htm) livre aussi le stock fin janvier : **+7,78 %** depuis décembre, puis **-4.38 %** entre fin janvier et mars. Le net positif du trimestre cache un retournement de stock ; le brut n’est toutefois pas le volume négocié sur NYSE Arca.
+
+Côté horloge, le [10-Q est accepté le 4 mai à 12:10:42 New York](https://www.sec.gov/Archives/edgar/data/1330568/000143774921010721/0001437749-21-010721-index.htm), pas au 31 mars ; l’heure exacte de réception n’est pas constatée. La [fiche officielle iShares](https://www.ishares.com/us/products/239855/ishares-silver-trust-slv) propose un classeur dont le lien a été atteint, mais le fichier n’a pas pu être inspecté par la recherche web. La fiche distingue par ailleurs les quantités en métal basées sur la date de négociation et l’inventaire comptable du dépositaire. Ne pas traiter des bilans trimestriels comme des créations ou rachats quotidiens ; aucune donnée de la réserve n'a été exploitée.
+
+[Protocole](PROTOCOL.md) · [Calcul](check.mjs) · [Agrégats](metrics.json). Audit de définition et de disponibilité, pas un backtest.
