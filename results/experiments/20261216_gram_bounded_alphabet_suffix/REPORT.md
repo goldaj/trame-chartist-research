@@ -1,0 +1,9 @@
+# GRAM — Une limite de durée n’oblige pas à couper à l’horloge
+
+Sur **39 364 couples chemin/limite**, fermeture causale = optimum hors ligne pour le **nombre de jetons complets non chevauchants**. **334 612 vérifications de préfixe** confirment qu'aucun jeton déjà fermé n'est réécrit. À limite de quatre événements, **9 984** jetons complets contre **7 272** avec coupes fixes de 4 (+37,29 % sur cette énumération artificielle) ; amélioration sur 2 712 des 9 841 chaînes. 32 130 positions certifiées par le parseur, mais il **n'optimise pas la couverture** ni le coût de description. Avec L=2 aucun jeton ne peut contenir ABC.
+
+Un segment admissible finissant à i existe exactement si les dernières occurrences des trois symboles depuis la dernière fermeture se trouvent dans la fenêtre de longueur L. Leur minimum est le début du plus court suffixe qui certifie la complétude. Prendre le premier segment finissable ne prive pas le reste d'une solution : il termine au plus tôt à la fin du premier segment d'un optimum quelconque, et on peut le substituer sans toucher aux segments qui suivent. Réitérer après la fermeture prouve l'optimalité pour **ce seul objectif**. Aucun besoin de connaître la durée du fragment encore ouvert.
+
+Collision à marges identiques : `000122` et `002201` (0×3, 1×1, 2×2) certifient aux positions 4 et 5 respectivement (index zéro). L'épreuve marché devra comparer à une horloge fixe et à une variante adaptative sans contenu, à mêmes origines et à budget de vocabulaire comparable. Aucun score de direction ici ; le résultat ajoute une borne de fraîcheur par rapport à la version à durée non bornée.
+
+Rejouer : `node check.mjs`, sans dépendance. Détail et protocole adjacents.
