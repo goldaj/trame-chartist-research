@@ -1,0 +1,7 @@
+# GRAM — À clôture inchangée, élargir le jeton couvre plus sans perdre de jetons
+
+Sur 9 841 chaînes ternaires, limite 4 et clôtures identiques, le plus court suffixe couvre 32 130 positions, le plus long suffixe admissible **36 636** (+14,02 %). Le nombre de jetons ne change dans aucun cas. Le hors ligne, privilégiant d'abord le nombre puis la couverture, en couvre 39 102 ; il conserve une avance sur 2 286 chaînes. 83 653 rejeux de préfixe n'ont trouvé aucune réécriture de la variante large.
+
+Au premier instant certifié, étendre en arrière jusqu'au début du fragment ou la limite L ne retire aucun symbole, ne change pas la date de clôture et ne chevauche pas un autre jeton. Donc maximise l'étendue pour les terminaisons émises. Mais ne maximise pas l'étendue si l'on peut **attendre** avant de terminer : sur 0120, un jeton causal ferme après le troisième symbole, tandis que hors ligne peut attendre d'en couvrir quatre, toujours avec un seul jeton. Il s'agit du coût de cette politique d'émission au plus tôt, pas d'une impossibilité universelle de meilleure couverture en ligne. Ne jamais antidater l'émission d'un jeton large, même si sa première observation est antérieure.
+
+Appliquer à un test prédictif seulement comme information supplémentaire à horaire inchangé, avec témoin longueur égale. L'expérience [marché J+1](../20261216_d1_bounded_complete_transfer/REPORT.md) ne teste pas cette extension ; elle ne valide déjà pas la fermeture adaptative seule. Aucune prévision de marché dans cet essai. Rejouer : `node check.mjs`.
