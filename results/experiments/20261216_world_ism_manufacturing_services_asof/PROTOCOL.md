@@ -1,0 +1,3 @@
+# WORLD — ISM industrie et services : date commune ne signifie pas disponibilité commune
+
+Relever les éditions originales de juillet à novembre 2021 des délais fournisseurs ISM industrie et services, avec horodatage de diffusion public et variation publiée. Estimer combien d'origines horaires recevraient à tort le secteur services si le couple était joint à la première des deux sorties ; compter désaccords de signe en gardant neutre distinct. Pas de maintien artificiel du secteur absent : pour un token conjoint, garder deux dates de diffusion, deux âges, deux périodes et masque. Les cinq mois ne suffisent pas à un signal et aucun backtest ne doit être lancé ici.
