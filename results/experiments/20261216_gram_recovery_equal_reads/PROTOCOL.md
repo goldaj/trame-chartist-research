@@ -1,0 +1,3 @@
+# GRAM · Deux lectures exactement sur chaque chemin
+
+Reprendre les 6 561 trajectoires et le même événement de restitution que l’[audit précédent](../20261216_gram_adaptive_recovery_queries/REPORT.md). Effectuer exactement deux lectures à des pas distincts sur chaque trajectoire, même quand la première suffit. Comparer les 21 paires fixes, le minimax précédent, et un arbre adaptatif optimal sur ce catalogue synthétique qui maximise le nombre de trajectoires dont l’issue est unique (au choix du deuxième pas, après lecture du premier). Séparer détermination d’une vraie coupure et détermination de son absence. Pas de BTC, de score marché, ni de réutilisation de partitions.
