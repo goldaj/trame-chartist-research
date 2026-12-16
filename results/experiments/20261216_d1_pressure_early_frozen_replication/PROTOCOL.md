@@ -1,0 +1,3 @@
+# J+1 — Protocole : répliquer le pilote gelé de pression sur 2018/19
+
+Appliquer le [code gelé du pilote à 60,26 % local](../20261216_d1_intraday_recovery_pressure/check.py) (blob 06b2f03655e1294c359f96c3c0720851aa746cfa), sans retoucher la représentation ou le décodeur. Rejouer séparément 2018 et 2019 avec TRAIN antérieur à chaque année, garde de vingt jours, même mémoire de 180 jours, mêmes trois témoins et même TWIN. Comparer BA, Brier, différences appariées par mois contre TWIN et le témoin tourné, et borne absolue unilatérale exploratoire 95 %. Évaluer la répétition de l’effet, pas une confirmation du seuil : ces périodes sont des archives exploratoires déjà connues du programme. Fenêtres UTC closes et mutation future. Aucune réserve ni retouche après observation.
