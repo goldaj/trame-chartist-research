@@ -1,0 +1,3 @@
+# VALID — Plafond de sélection en probabilités du menu H+1
+
+Avant calcul : rejouer le menu figé corps entrelacés/chiralité/phase prix-volume et son menu apparié de témoins. Comparer à CUT sur mêmes 8 760 origines par année, 2020/2021. Une prévision probabiliste peut améliorer le Brier même si son signe ne bouge pas. Mesurer Brier CUT, moyenne équipondérée des quatre probabilités et plafond avec la réponse (erreur Brier minimale des quatre), décomposer le gain du plafond en heures où le menu est unanime sur la décision ou en désaccord. Contraste avec témoins de même cardinalité et intervalle mensuel apparié, aucun ajuste­ment ni réserve. Le plafond sert au diagnostic, n’est pas un score prédictif.
