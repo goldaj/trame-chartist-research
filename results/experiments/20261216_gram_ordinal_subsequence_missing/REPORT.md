@@ -1,0 +1,7 @@
+# GRAM — Deux trous : une majorité d’orientations restent indécidables
+
+Sur **3 840** mots partiels (six positions, quatre niveaux, deux positions manquantes), seules **144 orientations, soit 3,75 %**, sont certaines pour toutes les complétions. 1 750 permettent deux signes, 1 946 permettent les trois. Supprimer simplement les lacunes donne un signe **toujours réalisable** dans cet univers fini (0 signe impossible), mais **non garanti dans 3 696 cas**, soit 96,25 % : une complétion possible n'est pas une prédiction ni une preuve de forme.
+
+Des bornes indépendantes pour les longueurs croissante et décroissante ajoutent au moins un signe impossible dans **410/3 840 cas (10,68 %)**. Exemple : `?, ?, 0, 0, 0, 0` n'admet que − ou neutre ; les bornes prises séparément font aussi apparaître +, en combinant des longueurs qui ne peuvent pas appartenir à la même complétion. Le codage sûr doit retenir l'ensemble des orientations admissibles, et le nombre/type de trous. Une classe singleton indique seulement que le signe ne dépend pas de cette famille de complétions. En cas de cotation irrégulière, l'alphabet plausible et la raison du trou doivent être vérifiés ; les chiffres sur cet alphabet artificiel ne s'appliquent pas directement aux marchés.
+
+Témoin aval possible : masque d'absence et durée seuls, puis ajout de l'ensemble joint sur mêmes origines et même repli. Pas de direction marché testée ici. Rejouer : `node check.mjs`, sans dépendance.
