@@ -1,0 +1,497 @@
+{
+  "train": 452,
+  "common_days": 1259,
+  "common_date_sha": "da5dea7d461e92a6cb5b58a98a63df04e070495ba6c6473a69a0009a2c4bb754",
+  "results": {
+    "2019": {
+      "n": 251,
+      "results": {
+        "sp500": {
+          "native_frozen": {
+            "brier": 0.20417785311767966,
+            "exact": 0.29880478087649404,
+            "metrics": null
+          },
+          "partner_frozen": {
+            "brier": 0.2142070752307571,
+            "exact": 0.26294820717131473,
+            "metrics": {
+              "train_min": 3,
+              "train_sparse_less24": 22,
+              "weight": 0.36642624359027576
+            }
+          },
+          "partner_gentle_frozen": {
+            "brier": 0.20516575203654808,
+            "exact": 0.2948207171314741,
+            "metrics": {
+              "train_min": 3,
+              "train_sparse_less24": 22,
+              "weight": 0.36642624359027576
+            }
+          },
+          "lag_frozen": {
+            "brier": 0.20835039202834915,
+            "exact": 0.28286852589641437,
+            "metrics": {
+              "train_min": 5,
+              "train_sparse_less24": 20,
+              "weight": 0.3656027299040032
+            }
+          },
+          "lag_gentle_frozen": {
+            "brier": 0.20481198643547865,
+            "exact": 0.2948207171314741,
+            "metrics": {
+              "train_min": 5,
+              "train_sparse_less24": 20,
+              "weight": 0.3656027299040032
+            }
+          },
+          "rotate_frozen": {
+            "brier": 0.20871319692804174,
+            "exact": 0.27091633466135456,
+            "metrics": {
+              "train_min": 5,
+              "train_sparse_less24": 23,
+              "weight": 0.38095090325739284
+            }
+          },
+          "rotate_gentle_frozen": {
+            "brier": 0.2044275298205204,
+            "exact": 0.2948207171314741,
+            "metrics": {
+              "train_min": 5,
+              "train_sparse_less24": 23,
+              "weight": 0.38095090325739284
+            }
+          },
+          "native_online": {
+            "brier": 0.20331305682842016,
+            "exact": 0.28286852589641437,
+            "metrics": null
+          },
+          "partner_online": {
+            "brier": 0.21020076102736798,
+            "exact": 0.28286852589641437,
+            "metrics": {
+              "train_min": 3,
+              "train_sparse_less24": 22,
+              "weight": 0.462234428236794
+            }
+          },
+          "partner_gentle_online": {
+            "brier": 0.20532820502000643,
+            "exact": 0.2868525896414343,
+            "metrics": {
+              "train_min": 3,
+              "train_sparse_less24": 22,
+              "weight": 0.462234428236794
+            }
+          },
+          "lag_online": {
+            "brier": 0.20880656116875013,
+            "exact": 0.26294820717131473,
+            "metrics": {
+              "train_min": 5,
+              "train_sparse_less24": 20,
+              "weight": 0.45882463608298896
+            }
+          },
+          "lag_gentle_online": {
+            "brier": 0.2049356157934236,
+            "exact": 0.27091633466135456,
+            "metrics": {
+              "train_min": 5,
+              "train_sparse_less24": 20,
+              "weight": 0.45882463608298896
+            }
+          },
+          "rotate_online": {
+            "brier": 0.20675843277159026,
+            "exact": 0.24701195219123506,
+            "metrics": {
+              "train_min": 5,
+              "train_sparse_less24": 23,
+              "weight": 0.4593605457793411
+            }
+          },
+          "rotate_gentle_online": {
+            "brier": 0.20389640898259778,
+            "exact": 0.26294820717131473,
+            "metrics": {
+              "train_min": 5,
+              "train_sparse_less24": 23,
+              "weight": 0.4593605457793411
+            }
+          }
+        },
+        "gld": {
+          "native_frozen": {
+            "brier": 0.21037163937631634,
+            "exact": 0.2589641434262948,
+            "metrics": null
+          },
+          "partner_frozen": {
+            "brier": 0.212295835730718,
+            "exact": 0.250996015936255,
+            "metrics": {
+              "train_min": 0,
+              "train_sparse_less24": 19,
+              "weight": 0.4030943291926326
+            }
+          },
+          "partner_gentle_frozen": {
+            "brier": 0.21118025084996322,
+            "exact": 0.23904382470119523,
+            "metrics": {
+              "train_min": 0,
+              "train_sparse_less24": 19,
+              "weight": 0.4030943291926326
+            }
+          },
+          "lag_frozen": {
+            "brier": 0.2115780482341359,
+            "exact": 0.2589641434262948,
+            "metrics": {
+              "train_min": 1,
+              "train_sparse_less24": 18,
+              "weight": 0.4011811314214126
+            }
+          },
+          "lag_gentle_frozen": {
+            "brier": 0.21099047223087383,
+            "exact": 0.23904382470119523,
+            "metrics": {
+              "train_min": 1,
+              "train_sparse_less24": 18,
+              "weight": 0.4011811314214126
+            }
+          },
+          "rotate_frozen": {
+            "brier": 0.2158418232933921,
+            "exact": 0.2749003984063745,
+            "metrics": {
+              "train_min": 2,
+              "train_sparse_less24": 16,
+              "weight": 0.4086282903253227
+            }
+          },
+          "rotate_gentle_frozen": {
+            "brier": 0.2121523152598125,
+            "exact": 0.26294820717131473,
+            "metrics": {
+              "train_min": 2,
+              "train_sparse_less24": 16,
+              "weight": 0.4086282903253227
+            }
+          },
+          "native_online": {
+            "brier": 0.2055380560405044,
+            "exact": 0.24302788844621515,
+            "metrics": null
+          },
+          "partner_online": {
+            "brier": 0.21101871540332204,
+            "exact": 0.20318725099601595,
+            "metrics": {
+              "train_min": 0,
+              "train_sparse_less24": 19,
+              "weight": 0.47589696976378826
+            }
+          },
+          "partner_gentle_online": {
+            "brier": 0.2073925914174724,
+            "exact": 0.21912350597609562,
+            "metrics": {
+              "train_min": 0,
+              "train_sparse_less24": 19,
+              "weight": 0.47589696976378826
+            }
+          },
+          "lag_online": {
+            "brier": 0.210991253885076,
+            "exact": 0.26294820717131473,
+            "metrics": {
+              "train_min": 1,
+              "train_sparse_less24": 18,
+              "weight": 0.47463455020531264
+            }
+          },
+          "lag_gentle_online": {
+            "brier": 0.20710078698951417,
+            "exact": 0.2749003984063745,
+            "metrics": {
+              "train_min": 1,
+              "train_sparse_less24": 18,
+              "weight": 0.47463455020531264
+            }
+          },
+          "rotate_online": {
+            "brier": 0.21163577049704335,
+            "exact": 0.2749003984063745,
+            "metrics": {
+              "train_min": 2,
+              "train_sparse_less24": 16,
+              "weight": 0.47089816723423455
+            }
+          },
+          "rotate_gentle_online": {
+            "brier": 0.20752360077546264,
+            "exact": 0.24701195219123506,
+            "metrics": {
+              "train_min": 2,
+              "train_sparse_less24": 16,
+              "weight": 0.47089816723423455
+            }
+          }
+        }
+      }
+    },
+    "2020": {
+      "n": 504,
+      "results": {
+        "sp500": {
+          "native_frozen": {
+            "brier": 0.1964040101207444,
+            "exact": 0.2976190476190476,
+            "metrics": null
+          },
+          "partner_frozen": {
+            "brier": 0.1988743736186442,
+            "exact": 0.30158730158730157,
+            "metrics": {
+              "train_min": 3,
+              "train_sparse_less24": 22,
+              "weight": 0.38303549198832704
+            }
+          },
+          "partner_gentle_frozen": {
+            "brier": 0.19682939779294759,
+            "exact": 0.30952380952380953,
+            "metrics": {
+              "train_min": 3,
+              "train_sparse_less24": 22,
+              "weight": 0.38303549198832704
+            }
+          },
+          "lag_frozen": {
+            "brier": 0.19667152826623646,
+            "exact": 0.2876984126984127,
+            "metrics": {
+              "train_min": 5,
+              "train_sparse_less24": 20,
+              "weight": 0.3826771972263275
+            }
+          },
+          "lag_gentle_frozen": {
+            "brier": 0.1957059922000588,
+            "exact": 0.30357142857142855,
+            "metrics": {
+              "train_min": 5,
+              "train_sparse_less24": 20,
+              "weight": 0.3826771972263275
+            }
+          },
+          "rotate_frozen": {
+            "brier": 0.19705893617826445,
+            "exact": 0.3134920634920635,
+            "metrics": {
+              "train_min": 5,
+              "train_sparse_less24": 23,
+              "weight": 0.3975070275406997
+            }
+          },
+          "rotate_gentle_frozen": {
+            "brier": 0.19591724352479722,
+            "exact": 0.3055555555555556,
+            "metrics": {
+              "train_min": 5,
+              "train_sparse_less24": 23,
+              "weight": 0.3975070275406997
+            }
+          },
+          "native_online": {
+            "brier": 0.19327930510915708,
+            "exact": 0.30158730158730157,
+            "metrics": null
+          },
+          "partner_online": {
+            "brier": 0.19583856548110684,
+            "exact": 0.2996031746031746,
+            "metrics": {
+              "train_min": 3,
+              "train_sparse_less24": 22,
+              "weight": 0.524148601584548
+            }
+          },
+          "partner_gentle_online": {
+            "brier": 0.19431948904879934,
+            "exact": 0.31746031746031744,
+            "metrics": {
+              "train_min": 3,
+              "train_sparse_less24": 22,
+              "weight": 0.524148601584548
+            }
+          },
+          "lag_online": {
+            "brier": 0.19415399914451711,
+            "exact": 0.2916666666666667,
+            "metrics": {
+              "train_min": 5,
+              "train_sparse_less24": 20,
+              "weight": 0.5232511711049745
+            }
+          },
+          "lag_gentle_online": {
+            "brier": 0.19315310883778125,
+            "exact": 0.30952380952380953,
+            "metrics": {
+              "train_min": 5,
+              "train_sparse_less24": 20,
+              "weight": 0.5232511711049745
+            }
+          },
+          "rotate_online": {
+            "brier": 0.19301227021500522,
+            "exact": 0.3373015873015873,
+            "metrics": {
+              "train_min": 5,
+              "train_sparse_less24": 23,
+              "weight": 0.5218445653664844
+            }
+          },
+          "rotate_gentle_online": {
+            "brier": 0.1922608612075711,
+            "exact": 0.32142857142857145,
+            "metrics": {
+              "train_min": 5,
+              "train_sparse_less24": 23,
+              "weight": 0.5218445653664844
+            }
+          }
+        },
+        "gld": {
+          "native_frozen": {
+            "brier": 0.21299643128901954,
+            "exact": 0.2976190476190476,
+            "metrics": null
+          },
+          "partner_frozen": {
+            "brier": 0.21577897518517916,
+            "exact": 0.25,
+            "metrics": {
+              "train_min": 0,
+              "train_sparse_less24": 19,
+              "weight": 0.37614117518667417
+            }
+          },
+          "partner_gentle_frozen": {
+            "brier": 0.21416783278639778,
+            "exact": 0.2876984126984127,
+            "metrics": {
+              "train_min": 0,
+              "train_sparse_less24": 19,
+              "weight": 0.37614117518667417
+            }
+          },
+          "lag_frozen": {
+            "brier": 0.2129016433913606,
+            "exact": 0.2976190476190476,
+            "metrics": {
+              "train_min": 1,
+              "train_sparse_less24": 18,
+              "weight": 0.3745884881662997
+            }
+          },
+          "lag_gentle_frozen": {
+            "brier": 0.21305739022120995,
+            "exact": 0.2857142857142857,
+            "metrics": {
+              "train_min": 1,
+              "train_sparse_less24": 18,
+              "weight": 0.3745884881662997
+            }
+          },
+          "rotate_frozen": {
+            "brier": 0.21511661828703943,
+            "exact": 0.27976190476190477,
+            "metrics": {
+              "train_min": 2,
+              "train_sparse_less24": 16,
+              "weight": 0.3873257601876828
+            }
+          },
+          "rotate_gentle_frozen": {
+            "brier": 0.21254972920717852,
+            "exact": 0.2777777777777778,
+            "metrics": {
+              "train_min": 2,
+              "train_sparse_less24": 16,
+              "weight": 0.3873257601876828
+            }
+          },
+          "native_online": {
+            "brier": 0.21179952713514663,
+            "exact": 0.30753968253968256,
+            "metrics": null
+          },
+          "partner_online": {
+            "brier": 0.21412878204210944,
+            "exact": 0.28174603174603174,
+            "metrics": {
+              "train_min": 0,
+              "train_sparse_less24": 19,
+              "weight": 0.5152124457806025
+            }
+          },
+          "partner_gentle_online": {
+            "brier": 0.21195895472253098,
+            "exact": 0.2976190476190476,
+            "metrics": {
+              "train_min": 0,
+              "train_sparse_less24": 19,
+              "weight": 0.5152124457806025
+            }
+          },
+          "lag_online": {
+            "brier": 0.2135360715513385,
+            "exact": 0.2896825396825397,
+            "metrics": {
+              "train_min": 1,
+              "train_sparse_less24": 18,
+              "weight": 0.5157851256277791
+            }
+          },
+          "lag_gentle_online": {
+            "brier": 0.2118386153052163,
+            "exact": 0.29563492063492064,
+            "metrics": {
+              "train_min": 1,
+              "train_sparse_less24": 18,
+              "weight": 0.5157851256277791
+            }
+          },
+          "rotate_online": {
+            "brier": 0.2156203233776236,
+            "exact": 0.2638888888888889,
+            "metrics": {
+              "train_min": 2,
+              "train_sparse_less24": 16,
+              "weight": 0.4989803884229624
+            }
+          },
+          "rotate_gentle_online": {
+            "brier": 0.21221081301540154,
+            "exact": 0.2837301587301587,
+            "metrics": {
+              "train_min": 2,
+              "train_sparse_less24": 16,
+              "weight": 0.4989803884229624
+            }
+          }
+        }
+      }
+    }
+  }
+}
