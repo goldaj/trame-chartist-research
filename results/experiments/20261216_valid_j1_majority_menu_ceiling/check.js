@@ -1,0 +1,5 @@
+// node check.js majority-results.json twin-results.json
+const fs=require('node:fs');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+const run=(A,B)=>Object.fromEntries(["2020","2021"].map((yr,i)=>{const a=A.counts[i], q=B.years[yr];if(a.reduce((s,x)=>s+x[0],0)!==q.n||a.some(([n,d,r,h])=>r+h!==d)) throw Error("cohort or counts");const ba=q.scores.twin.ba,u=a.map(x=>50/x[0]), weights=a.flatMap((x,k)=>Array(x[2]).fill(u[k])).sort((x,y)=>y-x);const cap=weights.reduce((s,x)=>s+x,ba), majority=ba+a.reduce((s,x,k)=>s+(x[2]-x[3])*u[k],0);const first=weights.findIndex((_,j)=>weights.slice(0,j+1).reduce((s,x)=>s+x,ba)>=60);const gap=Math.max(0,60-cap);return [yr,{twin:ba,majority,oracle:cap,corrections:weights.length,needed_to_cross_60_with_menu:first<0?null:first+1,missing_points:gap,all_new_corrections_best_weight:Math.ceil(gap/Math.max(...u)),all_new_corrections_lowest_weight:Math.ceil(gap/Math.min(...u))}]}));
+console.log(JSON.stringify(run(read(process.argv[2]),read(process.argv[3])),null,2));
