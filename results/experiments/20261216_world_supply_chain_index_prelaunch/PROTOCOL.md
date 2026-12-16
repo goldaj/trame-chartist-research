@@ -1,0 +1,3 @@
+# WORLD — Chaînes d’approvisionnement : date observable plutôt que date reconstruite
+
+Qualifier première présentation publique et premier calendrier régulier du GSCPI, puis comparer à des publications historiques réellement accessibles de l'ISM, sans recoller les deux concepts. Vérifier dates de référence et dates de diffusion des publications originales de novembre et décembre 2021, signe du niveau relatif à 50 et signe de la variation. Compter les dates mensuelles théoriques 1997–2021 que ne peut pas qualifier la série rétrospective, sans télécharger ni ouvrir de données marché réservées. Retour explicite si une alternative datée existe seulement en partie.
