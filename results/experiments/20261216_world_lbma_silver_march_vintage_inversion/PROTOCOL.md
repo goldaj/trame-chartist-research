@@ -1,0 +1,3 @@
+# WORLD — Protocole : la correction LBMA change-t-elle le token mensuel ?
+
+Comparer les communiqués LBMA du 5 mars, 9 avril, 13 avril (citation de la valeur initiale) et 10 mai 2021 pour les stocks d'argent londoniens. Distinguer dates de référence, première publication et correction, pas de reconstruction d’heure. Utiliser les milliers d’onces troy lorsqu’ils sont publiés ; pour mars initial la version arrondie en millions d’onces du communiqué séparé suffit pour calculer des ordres de grandeur, et garder les tonnes comme confirmation. Vérifier la direction février→mars et mars→avril si on mélange des millésimes incompatibles. N'utiliser aucun prix, labels ou réserve, ne pas entraîner sur un cas isolé.
