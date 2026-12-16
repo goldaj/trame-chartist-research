@@ -1,0 +1,3 @@
+# VALID — Le modal ne corrige-t-il que les jours où TWIN hésite ?
+
+Prendre le mode joint J+1 conditionné au dernier token et mis à jour en ligne, déjà gelé. Définir quatre bandes de confiance de TWIN avec les quartiles calculés uniquement sur TRAIN de la marge absolue `abs(p−seuil)`. Mesurer en 2020/21, par bande et sur le même dénominateur, le nombre de diagnostics modal≠TWIN, corrections, nouvelles erreurs et le plafond si l'arbitre connaît déjà les réponses mais ne peut intervenir que dans cette bande. Montrer aussi le témoin qui suit systématiquement le modal dans les bandes basses (premier quartile puis première moitié). Rien à sélectionner sur MONITOR; aucune réserve. Précontrôle UTC, une CPU, 60s, cohorte et scores parents reproduits.
