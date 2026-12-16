@@ -1,0 +1,3 @@
+# GRAM · Chercher les premières coupures possibles sans énumérer les chemins
+
+Écrire un automate d’atteignabilité discret qui vérifie OHLC et lectures aux pas indiqués ; l’état contient dernier niveau, extrêmes effectivement atteints, état du repli/rebond et date de première coupure si acquise. Comparer les ensembles de dates et absence aux 15 625 chemins ±2 de six pas, pour les 10 paires d’observations fixes. Ensuite démontrer le calcul sur un cas de 60 pas ±2, niveaux bornés entre −6 et +6, départ et fin zéro, exactement les mêmes extrêmes ; lire zéro aux pas 20 et 40 pour le témoin. Rapporter états examinés, ensembles d’issues et durée locale indicative si mesurée. Ne pas traiter les pas bornés comme un fait de marché ; aucune prédiction, aucune réserve.
