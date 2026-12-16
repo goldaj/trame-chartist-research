@@ -1,0 +1,5 @@
+# Protocole WORLD · GDPNow et publication BEA exceptionnelle
+
+Audit d’horloge, sans estimation ni score. Cas fixé : première publication du PIB américain du T4 2018, pendant l’interruption fédérale de 2018–2019. Références : [avis BEA du 6 février](https://www.bea.gov/news/blog/2019-02-06/new-dates-set-gdp-personal-income-and-international-trade), [communiqué initial BEA](https://www.bea.gov/news/2019/initial-gross-domestic-product-4th-quarter-and-annual-2018), [note méthodologique BEA](https://www.bea.gov/news/blog/2019-03-22/gdp-back-schedule-third-estimate), [FAQ GDPNow](https://www.atlantafed.org/research-and-data/data/gdpnow).
+
+Comparer l’horloge du calendrier initial (30 janvier, 08:30 à New York comme hypothèse témoin) à l’embargo réel (28 février, 08:30 à New York). Mesurer les origines H+1 aux heures UTC pleines et J+1 aux minuits UTC où le calendrier initial aurait déjà admis le chiffre effectif. Compter des origines potentiellement contaminées, jamais des erreurs de direction. Distinguer estimation Atlanta, première observation BEA hybride et révision. Aucun prix, aucune réserve.
