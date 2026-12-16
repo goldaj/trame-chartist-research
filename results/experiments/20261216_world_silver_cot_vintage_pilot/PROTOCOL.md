@@ -1,0 +1,2 @@
+# WORLD — Qualifier les positions sur l’argent, sans substitut au spot
+Éditions d'observation 26 janvier / 2 février 2021, rapports CFTC désagrégés futures seuls COMEX silver 084691. Recalculer variation de l'intérêt ouvert, exposition nette des gestionnaires et non-déclarants en pourcentage de l'intérêt ouvert, et réconciliation du tableau de différences. Vérifier calendrier normal/exception, identité des champs, corrections documentées, et distinguer date des positions, mise en ligne nominale et réception. Aucun ajustement, pas de test sur la réserve.
