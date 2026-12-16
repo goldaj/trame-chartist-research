@@ -1,0 +1,3 @@
+# VALID — Protocole : qualifier la fragilité du franchissement local
+
+Rejouer les sorties gelées du [pilote des excursions](../20261216_d1_intraday_recovery_pressure/REPORT.md), sans changer un seul seuil. Décrire le niveau absolu de précision équilibrée et la borne exploratoire inférieure unilatérale à 95 % par bootstrap de douze mois UTC (8 192 tirages par année). Calculer la plage du score si l'on retire chaque mois à tour de rôle, les deux semestres et le nombre de mois omis laissant un score ≥60 %. En agrégats, résoudre la plus petite perte de corrections qui pourrait faire repasser sous 60 %, sur les effectifs réels des deux classes. Aucun fit supplémentaire ; pas de confusion entre borne sur lots déjà vus et confirmation indépendante ni accès à la réserve.
