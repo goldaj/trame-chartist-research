@@ -1,0 +1,2 @@
+# WORLD — Réconcilier signes COT et disponibilité autour de Juneteenth 2021
+Deux observations CFTC de juin pour argent et or COMEX, futures seuls, mêmes champs des gestionnaires. Vérifier volumes de positions, net, ratio à l'encours, affichage de la différence et preuve officielle de déplacement de publication. Comparer retard du vendredi au lundi sur heures calendrier UTC pour le créneau nominal et sur origines journalières UTC ; n'utiliser la sortie qu'après clôture admissible, distinguer publication nominale et réception. Aucun fit ni réserve.
