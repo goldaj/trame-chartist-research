@@ -1,0 +1,7 @@
+# WORLD — Coinbase couvre les quatre trous observés sur Binance
+
+Les 13 et 25 novembre 2019, Coinbase Exchange fournit **24/24 heures pour chacun** des trois couples ETH-BTC, ETH-USD et BTC-USD, dont les **4/4 heures** qui manquent dans les deux archives Binance ETHBTC et ETHUSDT (ouvertures UTC à 02 h et 03 h chaque date). Les six réponses ont chacune renvoyé une ligne hors fenêtre ; elle est exclue. Cela falsifie l’idée d’une lacune commune à ces deux sources, mais ne permet pas de trancher entre absence de transactions et problème de collecte chez Binance.
+
+Sur les 48 heures appariées, médiane absolue du résidu de triangle (écart log ETH/USD − ETH/BTC − BTC/USD) par date : 5,73 et 5,67 points de base ; maxima 10,47 et 19,84. Les derniers trades derrière ces clôtures peuvent être décalés : ni identité exacte, ni indication d’un arbitrage exécutable. Ne pas recoller une bougie Coinbase dans une série Binance. Le test utile suivant est une comparaison chronologique à couverture commune, avec masquage de ces quatre heures séparé d’un changement de lieu. Aucun test de prévision, aucune preuve d’heure de réception historique, aucune réserve lue.
+
+[Documentation Coinbase Exchange](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-candles) · [Inventaire Binance](../20261216_world_eth_cover_july_and_autumn/REPORT.md) · [Empreintes et comptes](results.json) · [Protocole](PROTOCOL.md).
