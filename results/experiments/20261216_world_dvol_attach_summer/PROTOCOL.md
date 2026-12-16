@@ -1,0 +1,5 @@
+# WORLD · Préenregistrement : attacher l’été et réparer octobre
+
+Poursuivre le [gel partiel d’archive](../20261216_world_dvol_archive_reassembly/REPORT.md). Priorité à une série précoce pour apprentissage et validation chronologiques : juillet et août en deux demi-mois avec chevauchement d’une heure ; tenter les 167 heures encore inédites d’octobre en deux tranches courtes, gardant 00:00 le 16 et 00:00 le 23 comme recoupements aux paquets existants. Septembre et décembre ne sont pas repris dans ce lot. Entrée canonique épinglée, 3 481 lignes.
+
+Pour chaque export : date de début UTC, aucune origine à partir de la réserve, champs OHLC valides, liste d’heures manquantes agrégée par mois, chevauchements exacts, corps HTTP et panel canonique épinglés. En cas de conflit, retirer la ligne en attendant qualification ; aucune interpolation. Les anciennes empreintes mensuelles ne sont pas comparables à de nouvelles tranches plus courtes. L’échantillon ne prouve toujours pas la réception d’époque. Sorties publiques limitées aux diagnostics et empreintes. Délai borné, appels en série. Pas de score.
