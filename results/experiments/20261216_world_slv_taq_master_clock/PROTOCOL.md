@@ -1,0 +1,3 @@
+# WORLD — Protocole : l'archive TAQ peut-elle horodater le stock de parts ?
+
+Lire la spécification NYSE applicable publiée en 2020, qualifier le fichier Master et le champ du nombre de parts, distinguer disponibilité typique, limite contractuelle et reçu exact. Convertir en UTC pour jours d’EST et d’EDT sans confondre avec l’heure de cotation ou le fil CTA lui-même. Vérifier l'existence de la route officielle et sous quelles conditions l'historique est disponible. Ne contacter aucun vendeur et ne souscrire à rien ; ne pas assimiler un échantillon à une publication historique effectivement capturée. Aucun fit ni réserve.
