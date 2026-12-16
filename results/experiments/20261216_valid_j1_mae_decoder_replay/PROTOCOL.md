@@ -1,0 +1,3 @@
+# VALID — Rejouer l’amplitude quotidienne avec le décodeur ajusté à l'erreur
+
+Reprendre à l’octet près le test J+1 d’amplitude absolue et relative, deux états (figé et après retour), ses frontières de classe, représentants et compteurs. Sans changer les probabilités, sortir la moyenne pondérée et le médian pondéré. Comparer sur la même amplitude réalisée, MAE et RMSE, aux mêmes médianes de référence, en reproduisant le tableau du bras moyenne. Ajouter le quantile bootstrap mensuel apparié du gain contre la médiane TRAIN, 4 000 blocs graine 20261216. Ne retenir aucune variante après lecture, aucune réserve ni direction, contrôle UTC, une CPU 60s.
