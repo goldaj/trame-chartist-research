@@ -1,0 +1,3 @@
+# WORLD — Pour GLD, dissocier flux de parts et mouvements de métal
+
+À la source SEC 2021 et page officielle sponsor, vérifier dates trade/settlement et comptabilisation avant livraison, puis décomposer la variation des onces sur l'exercice clos en septembre 2021 en créations, rachats et ventes pour frais. Ne pas traiter les onces quotidiennes du site comme barres reçues ni comme résultat instantané. Vérifier la rupture T+1 après la période de recherche, sans rétro-propager. Pas de publication de données journalières privées, pas de fit, aucun score ou réserve ouverte.
