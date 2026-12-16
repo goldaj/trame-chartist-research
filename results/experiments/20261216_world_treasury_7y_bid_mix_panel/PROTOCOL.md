@@ -1,0 +1,3 @@
+# WORLD · Qualifier l’allocation compétitive aux dealers sur deux ans
+
+Utiliser l’API officielle Fiscal Data, adjudications 2020–2021, 7-Year note nominale et non rouverte. Contrôler une date par mois et aucun duplicata de CUSIP/date. Compter les champs compétitifs présents, et la concordance des trois catégories dans exactement les trois PDF d’origine déjà vérifiés. Comparer les variations successives de la part de dealers dans les offres compétitives acceptées et du ratio offres/montants acceptés, scores de signe et cas contradictoires. Si les champs ne sont pas transmis, documenter la lacune au lieu d’imputer. Pas de test BTC, pas de possibilité de déduire une heure de réception du fichier. Réserve fermée.
