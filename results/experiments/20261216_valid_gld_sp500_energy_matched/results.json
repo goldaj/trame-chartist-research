@@ -1,0 +1,143 @@
+{
+  "train": 452,
+  "common_days": 1259,
+  "common_date_sha": "da5dea7d461e92a6cb5b58a98a63df04e070495ba6c6473a69a0009a2c4bb754",
+  "results": {
+    "2019": {
+      "n": 251,
+      "blocks": 12,
+      "results": {
+        "sp500_from_sp500_frozen": {
+          "ratio_brier": 0.2032356476962198,
+          "conc_brier": 0.2041778531176797,
+          "ratio_exact": 0.2908366533864542,
+          "conc_exact": 0.29880478087649404
+        },
+        "sp500_from_sp500_online": {
+          "ratio_brier": 0.20280740367460173,
+          "conc_brier": 0.20331305682842019,
+          "ratio_exact": 0.27091633466135456,
+          "conc_exact": 0.28286852589641437
+        },
+        "sp500_from_gld_frozen": {
+          "ratio_brier": 0.20591385707021437,
+          "conc_brier": 0.21110435334377273,
+          "ratio_exact": 0.2749003984063745,
+          "conc_exact": 0.199203187250996
+        },
+        "sp500_from_gld_online": {
+          "ratio_brier": 0.20591348031061668,
+          "conc_brier": 0.20874244071627227,
+          "ratio_exact": 0.2948207171314741,
+          "conc_exact": 0.2589641434262948
+        },
+        "gld_from_sp500_frozen": {
+          "ratio_brier": 0.20592979190319735,
+          "conc_brier": 0.2092230605441622,
+          "ratio_exact": 0.2908366533864542,
+          "conc_exact": 0.2948207171314741
+        },
+        "gld_from_sp500_online": {
+          "ratio_brier": 0.20576737841402995,
+          "conc_brier": 0.2075457513386783,
+          "ratio_exact": 0.28286852589641437,
+          "conc_exact": 0.30677290836653387
+        },
+        "gld_from_gld_frozen": {
+          "ratio_brier": 0.20871788640559324,
+          "conc_brier": 0.2103716393763163,
+          "ratio_exact": 0.24701195219123506,
+          "conc_exact": 0.2589641434262948
+        },
+        "gld_from_gld_online": {
+          "ratio_brier": 0.20821165555731683,
+          "conc_brier": 0.20553805604050443,
+          "ratio_exact": 0.22310756972111553,
+          "conc_exact": 0.24302788844621515
+        }
+      },
+      "difference_online": {
+        "delta": 0.003179252670630826,
+        "ci": [
+          -0.003493571117489949,
+          0.010220252508655353
+        ]
+      },
+      "difference_frozen": {
+        "delta": -0.0007115475492632038,
+        "ci": [
+          -0.013628240203437812,
+          0.011395020283630758
+        ]
+      }
+    },
+    "2020": {
+      "n": 504,
+      "blocks": 24,
+      "results": {
+        "sp500_from_sp500_frozen": {
+          "ratio_brier": 0.20259732413007475,
+          "conc_brier": 0.19640401012074438,
+          "ratio_exact": 0.26785714285714285,
+          "conc_exact": 0.2976190476190476
+        },
+        "sp500_from_sp500_online": {
+          "ratio_brier": 0.20305123432037658,
+          "conc_brier": 0.1932793051091571,
+          "ratio_exact": 0.2777777777777778,
+          "conc_exact": 0.30158730158730157
+        },
+        "sp500_from_gld_frozen": {
+          "ratio_brier": 0.20905668925061974,
+          "conc_brier": 0.21038047184855924,
+          "ratio_exact": 0.19642857142857142,
+          "conc_exact": 0.2400793650793651
+        },
+        "sp500_from_gld_online": {
+          "ratio_brier": 0.20405915503850588,
+          "conc_brier": 0.20553760256227885,
+          "ratio_exact": 0.23214285714285715,
+          "conc_exact": 0.20634920634920634
+        },
+        "gld_from_sp500_frozen": {
+          "ratio_brier": 0.2145119331506681,
+          "conc_brier": 0.21961167649257815,
+          "ratio_exact": 0.21428571428571427,
+          "conc_exact": 0.21031746031746032
+        },
+        "gld_from_sp500_online": {
+          "ratio_brier": 0.21419585207445363,
+          "conc_brier": 0.21695189920035277,
+          "ratio_exact": 0.24404761904761904,
+          "conc_exact": 0.23214285714285715
+        },
+        "gld_from_gld_frozen": {
+          "ratio_brier": 0.21080200290827217,
+          "conc_brier": 0.21299643128901954,
+          "ratio_exact": 0.2876984126984127,
+          "conc_exact": 0.2976190476190476
+        },
+        "gld_from_gld_online": {
+          "ratio_brier": 0.21134349070398772,
+          "conc_brier": 0.2117995271351467,
+          "ratio_exact": 0.3055555555555556,
+          "conc_exact": 0.30753968253968256
+        }
+      },
+      "difference_online": {
+        "delta": -0.010227965642378415,
+        "ci": [
+          -0.017444125481029825,
+          -0.002955006550852776
+        ]
+      },
+      "difference_frozen": {
+        "delta": -0.008387742390077777,
+        "ci": [
+          -0.016694619800478434,
+          -0.0006979834995822602
+        ]
+      }
+    }
+  }
+}
