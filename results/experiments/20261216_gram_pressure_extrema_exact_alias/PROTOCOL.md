@@ -1,0 +1,3 @@
+# GRAM — Protocole : la pression rebond/chute est-elle vraiment un nouveau token ?
+
+Le [pilote J+1 gelé](../20261216_d1_intraday_recovery_pressure/REPORT.md) encode le signe du plus grand rebond depuis un creux passé moins le plus grand drawdown depuis un sommet passé. Sur les 3⁸ chemins ternaires et, par raisonnement exact, sur tout chemin fini, comparer deux encodages d’ordre minimum/maximum : premier minimum vs premier maximum, et ordre possible entre tous les minima/maxima (égalité lorsque les deux sens sont possibles). Compter accords, cas de plateaux, différence avec le signe du rendement terminal. Montrer quand le score doit être dédupliqué au registre scientifique et distinguer l'égalité exacte du seuil numérique 1e-12 du pilote. Pas de nouveau fit ni score.
