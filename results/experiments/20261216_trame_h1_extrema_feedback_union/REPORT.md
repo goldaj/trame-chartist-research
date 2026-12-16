@@ -1,0 +1,12 @@
+# Two BTC H+1 candidates cross 60% only with hindsight, not beyond matched random flips
+
+On the frozen 17,520-hour BTC 2020–21 panel, CUT scores **55.308%**. The ordered-extrema specialist repairs 171 mistakes and its exact two-way hindsight ceiling is **56.291%**. Adding the already frozen cross-asset ETH/BTC feedback stream lifts the three-way hindsight ceiling to **62.503%**. That is not evidence that the extra information is helpful: its unconstrained decisions score **54.552%**, and the number and timing of allowed flips alone replicate the apparent repair coverage.
+
+| Extra expert added to CUT + ordered extrema | Flips from CUT | Real score, expert alone | Additional distinct repairs | Hindsight ceiling | Matched draws as good or better |
+|---|---:|---:|---:|---:|---:|
+| ETH/BTC conditioned online | 2,457 | 54.552% | 1,089 | 62.503% | 531/2,048 |
+| BTC-only online sibling | 1,240 | 54.952% | 526 | 59.293% | 1,563/2,048 |
+
+The primary ETH/BTC rule repairs 1,162 and spoils 1,295 decisions in isolation, with 1,089 repairs not already offered by ordered extrema (546 in 2020, 543 in 2021). The matched ETH schedule produces a median 1,072 distinct repairs; its 95th-percentile incremental balanced-accuracy ceiling **+6.340 points** exceeds the actual **+6.212 points**. The BTC sibling has different exposure, so its lower raw ceiling does not isolate a marginal ETH effect. In a binary target, giving a hindsight selector two opposite options at a timestamp automatically lets it be correct there; mere disagreement capacity can manufacture a high ceiling. No promotion and no optimization of a causal selector from this result.
+
+[Protocol](PROTOCOL.md) 5d1eb6e33f6284113bc6a22678338f80bc61a7bb. [Ordered extrema source](../20261216_trame_h1_persistent_extrema/run.py) and [ETH feedback source](../20261216_trame_h1_ethbtc_day_feedback/run.py) pinned by Git blob and all three prediction hashes verified against their published metrics. The emulator reruns only frozen original parameters with exact same CUT scores, thresholds and label clock; no new model fitting/selection. It counts only aggregate matches. Circular controls matched by original UTC month, CUT prediction side and source eligibility. Aggregate [results](metrics.json) reproduce byte-for-byte, [code](run.py) takes the two source scripts followed by the authorized previously used data root. No private inputs, case forecasts or 2022–26 reserve were read outside the two frozen historical experiments.
