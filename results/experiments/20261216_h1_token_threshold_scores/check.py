@@ -1,0 +1,73 @@
+import json,sys
+from hashlib import sha1,sha256
+from pathlib import Path
+import numpy as np
+b=Path(sys.argv[1]).read_bytes()
+assert sha1(f"blob {len(b)}\0".encode()+b).hexdigest()=="10c6180e85ec6d893f128f902da9568d4825835b"
+B={"__name__":"__frozen__"};exec(b,B)
+c,a=B["read"]("H1",Path("input"),3600);keep=c<int(np.datetime64("2022-01-01","s").astype("int64"));c=c[keep];a=a[keep]
+assert sha256(c.astype("<i8").tobytes()+a.astype("<f8").tobytes()).hexdigest()==B["PIN"]
+t,h,y,p,thr,test,ok,tr,F,amp,valid=B["load_all"]("H1",c,a)
+assert h==3600
+j,v=B["exact"](t,t[:,None]-np.arange(24,0,-1)*h)
+k,w=B["exact"](t,t[:,None]-(168+np.arange(24,0,-1))*h)
+ready=(v&valid[j]).all(1)&(w&valid[k]).all(1)&valid
+fit=tr&ready
+assert (t[j[ready]]<=t[ready,None]-h).all()
+assert (t[k[ready]]<=t[ready,None]-169*h).all()
+cuts=np.quantile(amp[fit],[.25,.5,.75])
+clim=np.quantile(np.median(amp[j[fit]],axis=1),[1/3,2/3])
+edges=np.arange(-12,12.001,.125)
+mid=np.exp2((edges[:-1]+edges[1:])/2)
+ii=np.flatnonzero(test&ready)
+assert np.all(t[ii[:-1]]<=t[ii[1:]]-h)
+def replay(A,kind):
+ scale=np.median(A[k if kind=="lag_online" else j],axis=1)
+ assert np.all(scale[ready]>0)
+ scale=np.where(scale>0,scale,1.)
+ x=np.digitize(A,cuts)
+ C=np.full((3,4),.5)
+ ctx=np.digitize(scale,clim)
+ np.add.at(C,(ctx[fit],x[fit]),1)
+ ratio=np.maximum(A/scale,2.**-12)
+ hb=np.clip(np.searchsorted(edges,np.log2(ratio),side="right")-1,0,len(mid)-1)
+ hist=np.bincount(hb[fit],minlength=len(mid))
+ splits=np.searchsorted(mid,cuts[None,:]/scale[:,None],side="left")
+ P=np.empty((len(ii),4))
+ for z,i in enumerate(ii):
+  if kind=="direct":
+   v=C[ctx[i]]
+   P[z]=v/v.sum()
+   C[ctx[i],x[i]]+=1
+  else:
+   cs=np.r_[0,np.cumsum(hist)]
+   v=np.diff(np.r_[0,cs[splits[i]],cs[-1]])+.5
+   P[z]=v/v.sum()
+   if kind!="frozen":hist[hb[i]]+=1
+ return P
+arms={}
+e0=int(np.datetime64("2021-01-01","s").astype("int64"))
+mut=amp.copy()
+mut[t>=e0]*=3
+for key in ("direct","ratio_online","lag_online","frozen"):
+ arms[key]=replay(amp,key)
+ np.testing.assert_equal(arms[key][t[ii]<=e0],replay(mut,key)[t[ii]<=e0])
+out={}
+for yr,expected in [(2020,8689),(2021,8760)]:
+ sel=t[ii].astype("datetime64[s]").astype("datetime64[Y]")==np.datetime64(str(yr),"Y")
+ i=ii[sel];yy=np.digitize(amp[i],cuts);assert len(i)==expected
+ event=yy[:,None]<=np.arange(3)
+ T=t[i].astype("datetime64[s]").astype("datetime64[M]")
+ M=np.array([T==k for k in np.unique(T)],int)
+ I=np.random.default_rng(20261216).integers(len(M),size=(4000,len(M)))
+ den=M.sum(1)[I].sum(1)
+ losses={}
+ gg={}
+ base=(arms["direct"][sel].cumsum(1)[:,:3]-event)**2
+ for k,u in arms.items():
+  A=u[sel];guess=A.argmax(1);Q=A.cumsum(1)[:,:3];loss=(Q-event)**2
+  delta=loss-base
+  rep=(M@delta)[I].sum(1)/den[:,None]
+  gg[k]=dict(brier=loss.mean(0).tolist(),ranked_brier=float(loss.mean()),bias=(Q-event).mean(0).tolist(),mean_mode_distance=float(abs(guess-yy).mean()),tail_miss=int((abs(guess-yy)>=2).sum()),brier_delta_ci=np.quantile(rep,[.025,.975],axis=0).T.tolist())
+ out[yr]=dict(n=len(i),arms=gg)
+print(json.dumps(out,indent=2))
