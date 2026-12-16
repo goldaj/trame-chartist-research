@@ -1,0 +1,7 @@
+# GRAM — Pour une pression ordinale exacte, quatre suppressions suffisent
+
+Le signe de pression exact vaut + si le plus grand rebond dépasse la plus grande chute, − dans l'autre cas, et 0 à égalité. Comme [il ne dépend que de l’ordre possible des deux extrêmes globaux](../20261216_gram_pressure_extrema_exact_alias/REPORT.md), la suppression d'une position qui n'est **ni la première ni la dernière occurrence d'un extrême global** ne peut ni changer leurs valeurs ni changer l'existence des ordres min→max et max→min. On n'a donc besoin de tester que ces quatre positions candidates au plus, en excluant les deux bornes protégées. Si l'extrême était unique et supprimé, recalculer la pression sur le reste ; pas besoin de deviner le nouvel extrême.
+
+**87 360 chemins** quaternaires de longueur 3–8 : **495 168** suppressions exhaustives face à **195 108** nécessaires au plus, soit 300 060 sauts de calcul (**60,60 %**), aucun verdict de fragilité différent. 39 982 chemins fragiles sur cet univers artificiel, sans interprétation en marché.
+
+**La tolérance flottante casse la preuve hors grille.** Dans `[0, 1, 1e-13, 0.5]`, à tolérance 1e-12, la chute et le rebond sont assimilés à une égalité. Retirer le quasi-minimum intérieur `1e-13`, qui n'est pas le minimum global, change l'orientation. Garder donc la méthode coût complet du [pilote J+1](../20261216_d1_extrema_leave_hour_stability/REPORT.md) si le code assimile des mouvements proches, sinon la validité ne s'étend qu'à un alphabet exact. Pas de nouveau score. Rejouer : `node check.mjs`.
