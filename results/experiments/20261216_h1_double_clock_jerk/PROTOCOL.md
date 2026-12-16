@@ -1,0 +1,5 @@
+# H+1 — Le désaccord des accélérations aux deux horloges change-t-il la direction ?
+
+Sur 12 clôtures horaire confirmées t−13 à t−2 inclus, coder la courbure signée `z[t]−2z[t−d]+z[t−2d]` de log-clôture pour d=1 et d=3, sur les six dernières positions. Token : signe du déplacement sur le bloc, signes des majorités de courbure par horloge, puis signe du décompte d'accord moins désaccord entre positions homologues (neutres exclus). Témoin : décaler circulairement la seconde horloge de deux positions, ce qui conserve précisément ses marges et celles de la première. Vérifier deux segments artificiels à mêmes majorités de courbure mais code relationnel différent et invariance d'unité. Même seuil CUT, fenêtre, correcteur causal de résidus, mise à jour après révélation. Pas de nouveau seuil de courbure prévu après lecture.
+
+Parent e7f10f315261c42d0c0324501eac38d6bacb5002, loader 10c6180e85ec6d893f128f902da9568d4825835b. TRAIN puis 2020/21 entiers, réserve 2022–26 fermée. BA, Brier, corrections et dégradations, mêmes origines et IC mensuels. Direction BTC, pas une reconstruction du token ni conseil de marché.
