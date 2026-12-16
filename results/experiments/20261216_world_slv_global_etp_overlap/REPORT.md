@@ -1,0 +1,7 @@
+# WORLD — Début février 2021, l’afflux mondial d’argent coté recouvre largement SLV
+
+Le [rapport LBMA sur les ETP argent](https://www.lbma.org.uk/publications/spotlight-on-silver-investment-2021/chapter-2) estime que le stock mondial de ces produits a augmenté de **119 millions d’onces en trois jours**, dont **110 millions chez iShares**, environ **92,4 %**. Le maximum mondial du stock métallique est daté du 2 février 2021. Le [classeur du sponsor SLV](../20261216_world_slv_official_workbook_route/REPORT.md) donne la même date pour son maximum trimestriel du **nombre de parts** ; cohérence temporelle, pas identité des unités ni preuve de disponibilité le jour même.
+
+En mélangeant les deux sources dans un token monde sur cette fenêtre, le résidu mondial hors SLV serait d’environ 9 millions d’onces, et non un deuxième choc indépendant de 119 millions. Le [volume négocié rapporté par LBMA](https://www.lbma.org.uk/articles/silver-trading-volume-exceeds-1-billion-oz-on-1-february) se rapporte aux transactions du sous-jacent et non aux créations de parts ou aux changements d’inventaire. Retenir périmètre et unités avant de former un résidu, et ne pas imputer ce ratio de recouvrement à d’autres périodes. Le [rapport a été annoncé en avril](https://www.lbma.org.uk/articles/spotlight-on-silver-investment-lbma-report) : il ne qualifie pas l'heure historique de réception de ces séries de février. Aucun backtest ni réserve.
+
+[Protocole](PROTOCOL.md) · [Calcul](check.mjs) · [Agrégats](metrics.json).
