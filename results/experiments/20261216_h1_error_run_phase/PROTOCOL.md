@@ -1,0 +1,5 @@
+# H1 — La phase d’une suite d’erreurs aide-t-elle à corriger CUT ?
+
+BTC horaire, mêmes origines 2020/2021, TRAIN historique autorisé et réservoir causal des réponses de 30 jours. CUT et son seuil gelés (loader et parent épinglés par le code). Aucun accès à 2022–26.
+
+Après la clôture observable, coder pour CUT le signe de sa dernière réussite/erreur et l’ancienneté du début de cette suite (1, 2–3, ≥4). À l’origine suivante, agréger les erreurs passées de prévision, à seuil gelé, par signe CUT courant et fréquence des erreurs sur les six dernières réponses. Comparer ordre du run, cette même représentation sans phase de run et une rotation préspécifiée des six réponses. Les quatre bras obtiennent le même contexte de base, aucun accès au token cible. En cas de trou, conserver CUT; aucun retrait du dénominateur. Précision directionnelle équilibrée, Brier, corrections/dégradations, quantiles par mois (4 000 rééchantillons, graine 20261216), lots présentés séparément. Fixture : deux séquences avec même dernier signe et même histogramme, durées différentes. Budget : une CPU, 60 s. Hypothèse réfutée en pratique sans gain sur CUT et sur les témoins dans les deux lots.
