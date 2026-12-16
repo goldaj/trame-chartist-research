@@ -1,0 +1,3 @@
+# WORLD — Or Shanghai : séparation du fixing PM et de la conversion de règlement SGU
+
+Qualifier les horloges SHAU AM/PM, le benchmark EBS CNH 15:00 Beijing au lancement CME 2019, le règlement final SGU/SGC et le prix négocié des contrats. Fixture sans cours réels : vérifier qu'un changement du taux USD/CNH peut faire bouger le règlement final SGU seul à PM constant, et que la reconstruction par le même fixing et la même conversion n'apporte pas de nouvelle observation autonome. Vérifier en minutes UTC la date commune et le minimum d'attente nominal entre ouverture d'enchère PM et taux de conversion. Ne pas déclarer de latence de publication observée. Pas de score ni réserve.
