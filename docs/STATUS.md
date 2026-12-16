@@ -1,5 +1,11 @@
 # État scientifique — 29/11/2026
 
+## 16 décembre : reprise dans un seul volet
+
+La recherche TRAME est réactivée dans un seul volet Dot, qui alterne BTC H+1/J+1, nouveaux langages chartistes, données qualifiées et sélection causale. Les anciennes tâches parallèles restent en pause. L'objectif de 60 % à chaque horizon et la réserve fermée 2022–2026 ne changent pas. Le rapport consolidé est quotidien à 8 h (Europe/Paris).
+
+- [GEN-ROUTER-0](../results/experiments/20261216_trame_genetic_router_pilot/REPORT.md) : **pilote synthétique uniquement**. À 96 évaluations uniques pour chaque méthode, le génétique retrouve la règle injectée sur 9/16 graines contre 4/16 pour le hasard ; contrôle 72,57 % contre 71,18 %. En l'absence de signal différentiel, le gain de développement n'est pas conservé sur le contrôle. Pas de nouveau score BTC. Prochaine étape : routeur causal comparé au hasard et à une règle simple sur experts BTC déjà qualifiés et mêmes origines.
+
 ## 10 décembre : reprise H+1 et J+1
 
 - **Priorité du 11 décembre :** [diagnostic du plateau et prochaine stratégie](../research/token_grammar/PRIORITE_SORTIE_PLATEAU_20261211.md). H+1 : tester l’apport de données réellement distinctes ; J+1 : corriger sélectivement les erreurs du repère, sur validation chronologique stricte.
