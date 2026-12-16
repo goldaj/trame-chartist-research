@@ -1,0 +1,3 @@
+# Rectification du périmètre avant calcul des métriques
+
+Le contrôle de taille s'est arrêté avant toute production de prévisions ou de scores : 122 origines en décembre, dont 25 au début permises par l'historique de **novembre** déjà assemblé. Le plafond de 97 concerne exclusivement ce qu'ajoute le nouveau fragment DVOL de décembre. Pour correspondre à la cohorte visée au protocole, le test principal garde uniquement les origines dont **toutes les ouvertures de DVOL** (de −97 h à −25 h) tombent dans le fragment 15–22 décembre inclus. Aucune sélection de cas par les réponses, aucune autre modification. Ce n'est pas le total du support exploratoire décembre.
