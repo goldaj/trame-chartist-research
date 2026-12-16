@@ -1,0 +1,5 @@
+# GRAM · Protocole : quel côté a atteint une profondeur donnée en premier ?
+
+Segmentation causale entre retours à l’ancre zéro. Token fermé : signe, durée et profondeur maximale de l’excursion. Fragment ouvert : même résumé à date, marqué ouvert ; il n'est pas injecté parmi les blocs terminés. Les niveaux zéro immobiles ne créent pas un nouveau bloc.
+
+Fixture exhaustive : huit pas de −1, 0 ou +1 partant de zéro (6 561 trajectoires, déterministe). Cibles séparées : côté du premier passage à profondeur 2 ou 3 à la coupure de huit pas, ou 0 si aucun. Ce sont des cibles de restitution du passé, pas de prévision. Comparer OHLC plus histogramme des pas ; inventaire non ordonné de fragments avec signe/profondeur/durée et état ; ordre avec signe/durée seulement ; ordre complet mais fragment ouvert réduit au dernier point ; grammaire complète. Rapporter séparément tous cas, cas effectivement touchés et collisions +/−. Vérifier la vérité direct pas à pas et les fragments clos immuables sous changement de suffixe. Pas de donnée réelle ni de réserve.
