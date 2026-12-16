@@ -1,0 +1,7 @@
+# WORLD — Pour les parts SLV, la piste TAQ Master arrive après minuit UTC
+
+La [spécification NYSE de 2020, p. 10–11](https://www.nyse.com/publicdocs/nyse/data/Daily_TAQ_Client_Spec_v3.3a.pdf#page=10) contient dans le Master le champ 13 **Shares Outstanding**, exprimé en millions de parts, et des identifiants de titre, de bourse et de tape. Ce champ documenté est une piste de rapprochement avec le [classeur iShares](../20261216_world_slv_official_workbook_route/REPORT.md), distincte d’une archive de trades ou de la valeur indicative.
+
+La [même spécification, p. 4–5](https://www.nyse.com/publicdocs/nyse/data/Daily_TAQ_Client_Spec_v3.3a.pdf#page=5) indique livraison typique à **20 h 30 New York**, échéance **21 h**, et prévoit des retards signalés aux clients. Converti, cela donne **01 h 30 / 02 h UTC le lendemain en hiver**, et **00 h 30 / 01 h UTC en été**. Pour une prévision BTC au premier minuit UTC après la séance, **le fichier Master de cette séance n’est normalement pas encore disponible**. Dans un futur test, utiliser le reçu réel lorsqu’il existe ; ne pas assimiler cette disponibilité d’archive au premier signal du fil CTA/CQ.
+
+La [route NYSE Daily TAQ](https://www.nyse.com/market-data/historical/daily-taq) propose un historique sous licence. Aucun jour de Master utilisable ni reçu SLV n’a été obtenu pendant cet audit. Aucun abonnement ni demande d’accès lancé. Les heures de sortie du produit n’autorisent pas à antidater les valeurs du classeur sponsor ; pas de backtest. [Protocole](PROTOCOL.md) · [Calcul](check.mjs) · [Agrégats](metrics.json).
