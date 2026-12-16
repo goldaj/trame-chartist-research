@@ -1,0 +1,5 @@
+# J+1 — Quelle pente ordinale garde le plus de points sans exiger leur contiguïté ?
+
+Dans le dernier jour révolu, comparer la longueur de la plus longue sous-séquence de clôtures strictement croissantes à celle de la plus longue strictement décroissante (points espacés permis, égalités non allongées). Ajouter le signe de cette différence au signe monétaire du jour et au bilan des pas unitaires signés. Témoin : rotation de huit positions des seules clôtures utilisées pour la sous-séquence, gardant mêmes marges et vrai bilan monétaire/ordinal. C'est un témoin de phase, pas un modèle de marché continu. Fixture à mêmes extrémités, mêmes clôtures triées, et sens de sous-séquence opposé. Ne pas essayer d'autres durées ou retards après score.
+
+Fenêtres UTC contrôlées avant calcul ; même TWIN, seuil et réapprentissage après clôture, 180 jours, parent df9c2a3a0cd61f89b92cf905e40bbf066bf4a72b, loader 10c6180e85ec6d893f128f902da9568d4825835b. 2020/21 entiers, réserve 2022–26 fermée, BA, Brier, corrections et dégradations, IC mensuel de gain sur le bilan ordinal sans sous-séquence.
