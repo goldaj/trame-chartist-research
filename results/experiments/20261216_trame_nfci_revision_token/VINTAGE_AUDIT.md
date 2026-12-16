@@ -23,3 +23,9 @@ Reproduction : `https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=NFCI&vint
 | 2021-09-15 | `d69e40e264b7a16a6951db2135d4b6523f0db9076616537115857330fcf23b40` |
 
 Les six téléchargements ont abouti au nouvel essai. Aucun prix BTC, aucun backtest, aucune réserve ouverte. Avant test : relever le calendrier ALFRED, qualifier l'origine UTC conservatrice, puis constituer les cohortes indépendamment des scores. Ne pas généraliser à partir de ces quatre calculs.
+
+## Confirmation des jours dans le calendrier ALFRED
+
+La [liste officielle des dates du communiqué 221](https://alfred.stlouisfed.org/release/downloaddates?ff=txt&rid=221) contient les six dates : 11, 18 et 25 mars 2020, puis 1, 9 et 15 septembre 2021. Elle ne contient pas le mercredi 8 septembre entre ces éditions. La note d'ALFRED précise que la date peut provenir de la source, du fournisseur ou du premier jour observé par FRED, et que la liste couvre tout le communiqué, pas forcément chaque série. La comparaison des CSV NFCI confirme une nouvelle semaine de référence pour chaque paire ici. La date d'archive est attestée ; l'heure de réception ne l'est pas.
+
+En appliquant strictement le filtre déjà fixé (premier minuit UTC après la fin du jour de publication à New York), les quatre origines théoriques sont 20 et 27 mars 2020, 11 et 17 septembre 2021 à 00:00 UTC. Ce ne sont pas des origines encore jointes aux données BTC, ni un arbitrage sur la disponibilité à H+1. Aucun score.
