@@ -1,0 +1,7 @@
+# WORLD · ON RRP : la dernière mise à jour n’est pas la première publication
+
+Sur 751 opérations Overnight régulières, aucun champ `lastUpdated` n’est absent. En interprétant les champs locaux avec le fuseau de New York, 674 (89,75 %) sont à deux minutes ou moins de la clôture, 739 (98,40 %) à quinze minutes ou moins. Sept dépassent 14 h, dont six changent de date : quatre opérations de 2019–2021 pointent toutes vers le 27 septembre 2023 ; deux de septembre 2021 pointent vers le 16 septembre 2021. Le champ n’indique pas quand le montant a été publié pour la première fois ni si le montant a changé.
+
+**Conséquence :** l’API rétrospective donne une excellente piste de vérification, pas un horodatage de réception. Ne pas avancer la jointure vers l’heure suivante. Pour une analyse conservatrice du montant archivé, les six versions postérieures au prochain minuit doivent être marquées non attestées jusqu’à récupération d’un document d’époque. Ne pas confondre ce masque rétrospectif avec un signal disponible en temps réel. Aucun score n’a été calculé. La réserve reste fermée et l’existence d’un retard effectif à la publication n’est pas démontrée.
+
+[Protocole](PROTOCOL.md) · [Code](check.py) · [Résultats agrégés](results.json). Réexécution : `python check.py nyfed_2019_2021.json`. [Schéma officiel](https://markets.newyorkfed.org/static/docs/markets-api.yml) · [FAQ de 2021](https://www.newyorkfed.org/markets/rrp_faq/rrp-faq-archive/rrp-faq-210317).
