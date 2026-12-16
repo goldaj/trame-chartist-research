@@ -1,0 +1,173 @@
+{
+  "train": 8760,
+  "quartiles": [
+    0.4446092328300454,
+    0.9840109579036515,
+    1.851594537347925
+  ],
+  "parameters": {
+    "ratio_linear": 6,
+    "shape_linear": 9,
+    "shape_quadratic": 18
+  },
+  "test": {
+    "1": {
+      "test": 17519,
+      "blocks": 105,
+      "cut_ba": 57.27144031267212,
+      "report": {
+        "concentration_frozen": {
+          "exact": 0.27741309435470063,
+          "ordinal_brier": 0.2063814237491531,
+          "delta_ci": [
+            0.0,
+            0.0
+          ],
+          "changed_vs_concentration": 0
+        },
+        "ratio_linear_frozen": {
+          "exact": 0.2703350647868029,
+          "ordinal_brier": 0.20643991212952365,
+          "delta_ci": [
+            -0.0006668927015697453,
+            0.0008096148662821289
+          ],
+          "changed_vs_concentration": 10441
+        },
+        "shape_linear_frozen": {
+          "exact": 0.28123751355670984,
+          "ordinal_brier": 0.20901253054195332,
+          "delta_ci": [
+            0.0015845925617664852,
+            0.00375963773644409
+          ],
+          "changed_vs_concentration": 4724
+        },
+        "shape_quadratic_frozen": {
+          "exact": 0.2782693076088818,
+          "ordinal_brier": 0.20755552007820555,
+          "delta_ci": [
+            0.0005168689100783796,
+            0.0018783586895799447
+          ],
+          "changed_vs_concentration": 4053
+        },
+        "concentration_online": {
+          "exact": 0.27969632969918373,
+          "ordinal_brier": 0.20572863625598758,
+          "delta_ci": [
+            0.0,
+            0.0
+          ],
+          "changed_vs_concentration": 0
+        },
+        "ratio_linear_online": {
+          "exact": 0.276214395798847,
+          "ordinal_brier": 0.20648286140769814,
+          "delta_ci": [
+            9.221382175910169e-05,
+            0.0014481233220031513
+          ],
+          "changed_vs_concentration": 10695
+        },
+        "shape_linear_online": {
+          "exact": 0.28449112392259834,
+          "ordinal_brier": 0.20569042440238963,
+          "delta_ci": [
+            -0.00047003840539468043,
+            0.00037770896363065957
+          ],
+          "changed_vs_concentration": 8494
+        },
+        "shape_quadratic_online": {
+          "exact": 0.27804098407443345,
+          "ordinal_brier": 0.20823729861058102,
+          "delta_ci": [
+            0.0016417806886156782,
+            0.0034719078012037936
+          ],
+          "changed_vs_concentration": 9323
+        }
+      }
+    },
+    "2": {
+      "test": 17519,
+      "blocks": 105,
+      "cut_ba": 55.30534073134126,
+      "report": {
+        "concentration_frozen": {
+          "exact": 0.28226496946172724,
+          "ordinal_brier": 0.20466414938461364,
+          "delta_ci": [
+            0.0,
+            0.0
+          ],
+          "changed_vs_concentration": 0
+        },
+        "ratio_linear_frozen": {
+          "exact": 0.2763285575660711,
+          "ordinal_brier": 0.20498764965156582,
+          "delta_ci": [
+            -0.00029418040730754116,
+            0.0009343464255484452
+          ],
+          "changed_vs_concentration": 11058
+        },
+        "shape_linear_frozen": {
+          "exact": 0.2847765283406587,
+          "ordinal_brier": 0.20437511702725258,
+          "delta_ci": [
+            -0.0009505132868728979,
+            0.0003708977578223415
+          ],
+          "changed_vs_concentration": 5468
+        },
+        "shape_quadratic_frozen": {
+          "exact": 0.2798104914664079,
+          "ordinal_brier": 0.2042028776834899,
+          "delta_ci": [
+            -0.0009074224270608664,
+            -2.1942972837507296e-05
+          ],
+          "changed_vs_concentration": 4789
+        },
+        "concentration_online": {
+          "exact": 0.28597522689651234,
+          "ordinal_brier": 0.2040993328841471,
+          "delta_ci": [
+            0.0,
+            0.0
+          ],
+          "changed_vs_concentration": 0
+        },
+        "ratio_linear_online": {
+          "exact": 0.2724470574804498,
+          "ordinal_brier": 0.20487738377592796,
+          "delta_ci": [
+            0.00018261197720996795,
+            0.0013679790823166052
+          ],
+          "changed_vs_concentration": 10455
+        },
+        "shape_linear_online": {
+          "exact": 0.28648895484902104,
+          "ordinal_brier": 0.20361501529577564,
+          "delta_ci": [
+            -0.0010165262656374444,
+            2.6444830132117804e-05
+          ],
+          "changed_vs_concentration": 8254
+        },
+        "shape_quadratic_online": {
+          "exact": 0.28728808721959015,
+          "ordinal_brier": 0.20480938951011504,
+          "delta_ci": [
+            5.627495714934641e-06,
+            0.0014378590966864738
+          ],
+          "changed_vs_concentration": 9033
+        }
+      }
+    }
+  }
+}
