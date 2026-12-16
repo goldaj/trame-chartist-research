@@ -1,0 +1,205 @@
+{
+  "train_n": 1075,
+  "years": {
+    "2020": {
+      "n": 366,
+      "active": 366,
+      "cut_differs_from_noon": 321,
+      "rotation_changes": 114,
+      "noon_changes": 93,
+      "zero_volume": 0,
+      "cut_quartiles": [
+        12,
+        14,
+        15
+      ],
+      "scores": {
+        "twin": {
+          "ba": 56.651888090506034,
+          "brier": 0.24325712780322326,
+          "repair": 0,
+          "harm": 0,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            0,
+            0
+          ],
+          "gain_brier_ci": [
+            0,
+            0
+          ]
+        },
+        "displacement": {
+          "ba": 57.76486775722367,
+          "brier": 0.24035128673884174,
+          "repair": 38,
+          "harm": 38,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -3.9708897798717326,
+            6.943005514444102
+          ],
+          "gain_brier_ci": [
+            -0.0025037570667831017,
+            0.008482400118705288
+          ]
+        },
+        "midday": {
+          "ba": 58.42990368445192,
+          "brier": 0.24127595009013028,
+          "repair": 44,
+          "harm": 43,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -2.417350862905316,
+            6.099144191302684
+          ],
+          "gain_brier_ci": [
+            -0.0029541099055777234,
+            0.007122994552343628
+          ]
+        },
+        "median_volume": {
+          "ba": 59.93731845283597,
+          "brier": 0.23894691842120358,
+          "repair": 46,
+          "harm": 39,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -1.7263319820482967,
+            8.125047550213026
+          ],
+          "gain_brier_ci": [
+            -0.0013729092332047366,
+            0.00994607255603279
+          ]
+        },
+        "rotated_volume": {
+          "ba": 56.77725118483412,
+          "brier": 0.24121198255574897,
+          "repair": 40,
+          "harm": 42,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -5.784266789850759,
+            6.306242331675747
+          ],
+          "gain_brier_ci": [
+            -0.0045592626581175185,
+            0.009238961764852862
+          ]
+        }
+      }
+    },
+    "2021": {
+      "n": 365,
+      "active": 365,
+      "cut_differs_from_noon": 321,
+      "rotation_changes": 100,
+      "noon_changes": 93,
+      "zero_volume": 0,
+      "cut_quartiles": [
+        12,
+        13,
+        15
+      ],
+      "scores": {
+        "twin": {
+          "ba": 55.69759057862165,
+          "brier": 0.2499109546486081,
+          "repair": 0,
+          "harm": 0,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            0,
+            0
+          ],
+          "gain_brier_ci": [
+            0,
+            0
+          ]
+        },
+        "displacement": {
+          "ba": 51.751487111698616,
+          "brier": 0.2519427494750715,
+          "repair": 9,
+          "harm": 23,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -8.485310452456813,
+            -0.30708967090079725
+          ],
+          "gain_brier_ci": [
+            -0.004417651904424399,
+            -0.000021857312491503073
+          ]
+        },
+        "midday": {
+          "ba": 53.849966953073356,
+          "brier": 0.25260453470683747,
+          "repair": 30,
+          "harm": 36,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -5.879631178855511,
+            0.9515528240646494
+          ],
+          "gain_brier_ci": [
+            -0.005593547014894407,
+            0.0003227988102787693
+          ]
+        },
+        "median_volume": {
+          "ba": 53.87700534759359,
+          "brier": 0.2515379462236342,
+          "repair": 26,
+          "harm": 32,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -4.166854354354355,
+            0.8064859008119377
+          ],
+          "gain_brier_ci": [
+            -0.004797160797769344,
+            0.001248823232874388
+          ]
+        },
+        "rotated_volume": {
+          "ba": 54.17142342125818,
+          "brier": 0.2504668219653111,
+          "repair": 27,
+          "harm": 32,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -6.0637033338305,
+            2.4122822254634007
+          ],
+          "gain_brier_ci": [
+            -0.00427906390314262,
+            0.002824225456126744
+          ]
+        }
+      }
+    }
+  },
+  "utc_precheck": {
+    "2019-01-02": {
+      "correct": 7,
+      "missing_rejected": true,
+      "uses_future": false,
+      "wrong_clock": 100
+    },
+    "2020-03-08": {
+      "correct": 7,
+      "missing_rejected": true,
+      "uses_future": false,
+      "wrong_clock": 100
+    },
+    "2021-11-07": {
+      "correct": 7,
+      "missing_rejected": true,
+      "uses_future": false,
+      "wrong_clock": 100
+    }
+  }
+}
