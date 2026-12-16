@@ -1,0 +1,7 @@
+# GRAM — Imbriquer deux tokens en conservant l’identité des barres
+
+**Les sous-blocs peuvent avoir le bon solde tout en perdant l’identité du mouvement final.** Fusionner simplement leurs listes de signes survivants conserve le solde de tous les cas testés, mais donne une mauvaise identité de barre pour **5 856 / 45 927 coupures (12,75 %)**.
+
+Une représentation suffisante conserve le **dernier franchissement orienté de chaque niveau entier**, la longueur et le solde du bloc. Quand on raccorde B à A, on ajoute le solde de A aux niveaux de B et sa longueur aux indices de B. À niveau et direction identiques, le certificat de B écrase celui d’A, car il est plus tardif. Les derniers franchissements du côté du solde sont exactement les survivants LIFO. Ce procédé se compose de manière associative : **7 290 tests** à deux coupures, tous exacts ; aucune erreur de reconstruction sur les 45 927 coupures à deux blocs. La table contient ici **4 entrées médianes** sur 8 barres (maximum 8) : c'est une compression possible, pas une réduction garantie.
+
+Exemple : `- | --0+++-`. La fusion naïve garde le premier « − ». L’empilement sur toute la trajectoire garde le dernier, alors que le solde reste −1. Ce détail change l’âge du token parent. La construction est causale quand les sous-blocs sont déjà clos ; elle n’emploie pas une clôture future. Ce résultat porte uniquement sur la représentation et ne prédit rien. [Protocole](PROTOCOL.md) · [Code](check.py) · [Résultats](results.json).
