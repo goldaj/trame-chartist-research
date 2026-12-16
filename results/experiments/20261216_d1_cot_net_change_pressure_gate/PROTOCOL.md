@@ -1,0 +1,3 @@
+# J+1 — Une variation de positions CFTC pour choisir la grammaire
+
+Avant calcul : conserver les prévisions TWIN et pression de rebond gelées. Autoriser la pression seulement si le net des gestionnaires à levier CME (long moins short, rapporté à l’intérêt ouvert) augmente d’une édition à la suivante. Reprendre exactement le filtre d’admissibilité et les marges après la date de parution vérifiée de COTMARGIN, pas une jointure à la date des positions. Témoin : signe du changement de l’édition précédente sur les mêmes origines admissibles, et pression autorisée à toutes les origines admissibles. Comparer à TWIN sur toutes les dates, 2020/21 séparés, indices de classe et Brier, corrections et dégradations, bootstrap mensuel. Aucun ajustement ni réserve.
