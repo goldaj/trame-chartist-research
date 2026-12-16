@@ -1,0 +1,6 @@
+# WORLD — Six éditions GDPNow de décembre 2021 sont bien indexées
+Le [sélecteur d’éditions ALFRED GDPNow](https://alfred.stlouisfed.org/release?rid=386&soid=91&ob=rd&od=asc) contient six dates de décembre 2021 : **1, 7, 9, 15, 16 et 23**. Les quatre dates des exports non répondus étaient donc bien présentes dans l'index. Le 15 et le 16 constituent une paire d'éditions voisines que le premier échantillon ne couvrait pas.
+
+La page de calendrier FRED filtrée a répondu HTTP 200, mais a remplacé sa borne de départ par **2025-01-01** dans l'URL canonique malgré la fin demandée en 2021. Elle n'est pas retenue comme preuve pour décembre 2021. L'index ALFRED, lui, atteste l'existence des dates, **pas** leur heure de diffusion ou de première réception. Le [calendrier FRED](https://fred.stlouisfed.org/releases/calendar) distingue les dates source de disponibilité sur son site. Prochaine vérification : pages des deux éditions successives du 15 et du 16, avec année et trimestre explicitement contrôlés, plutôt que réutiliser les exports CSV non répondus. Aucun chiffre GDPNow, jointure ou score n'a été lu pour ce contrôle.
+
+[Protocole avant récupération](PROTOCOL.md) · [Code](check.py) · [Dates et empreintes](results.json).
