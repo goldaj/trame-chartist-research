@@ -1,0 +1,11 @@
+# WORLD — SLV : émission, stock et heure de diffusion
+
+Le [10-K d’iShares Silver Trust](https://www.sec.gov/Archives/edgar/data/1330568/000143774921004600/slv20201231_10k.htm) fournit deux stocks : **600,95 M** de parts au 31 décembre 2020, **647,70 M** au 29 janvier 2021, soit **+7.78 %**, l’équivalent net de 935 paniers de 50 000 parts, sans détail quotidien. La [fiche EDGAR du 10-K](https://www.sec.gov/Archives/edgar/data/1330568/000143774921004600/0001437749-21-004600-index.htm) donne le 1er mars 2021, accepté à 17:05:58 New York, pas le 29 janvier. Cette pièce seule ne prouve aucune disponibilité du chiffre fin janvier, et une archive quotidienne indépendante pourrait encore la prouver.
+
+Le [prospectus du 8 février](https://www.sec.gov/Archives/edgar/data/1330568/000143774921002132/slv20210203_s3asr.htm), lui, enregistre **746,85 M** de titres, dont 391,85 M précédemment enregistrés mais invendus et 355 M nouvellement enregistrés. Ce total n’est pas un stock ni un flux réalisé. Le rapporter au stock de décembre donnerait à tort **+24.28 %**. Les deux valeurs portent sur des dates et des objets distincts ; ce n’est pas une estimation d’écart entre flux réels de janvier et de février.
+
+La [fiche EDGAR du prospectus](https://www.sec.gov/Archives/edgar/data/1330568/000143774921002132/0001437749-21-002132-index.htm) affiche accepté vendredi 5 à 17:51:29 New York, officiellement déposé et effectif le lundi 8. La [SEC distingue acceptation et diffusion effective](https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data). Si on prend lundi 06:00 New York comme témoin d'ouverture, substituer l'acceptation du vendredi rendrait le document artificiellement disponible sur **60 origines H+1 et 3 origines J+1 UTC**. Ce sont des comptes de sensibilité, le reçu réel à 06:00 n'est pas attesté.
+
+**Décision :** ne pas fabriquer un flux quotidien SLV à partir des dépôts. Retenir la distinction stock/émission potentielle et vérifier séparément les premières publications de parts en circulation ou de créations/rachats du sponsor, avant toute comparaison au COT et aux marges. Aucun backtest, BTC ou réserve ouverts.
+
+[Protocole](PROTOCOL.md) · [Calcul](check.mjs) · [Agrégats](metrics.json).
