@@ -1,0 +1,3 @@
+# D1 — Séparer la précédence intrajournalière de la première et de la dernière heure
+
+Appliquer au [test de précédence volume/amplitude](../20261216_d1_volume_range_precedence/PROTOCOL.md) le centrage démontré par GRAM : 24×compte brut − nombre de volumes forts × (dernier marqueur d’amplitude − premier). Même OHLC, même support complet, aucune adjacence circulaire au calcul, même repère, score avant apprentissage. Comparer à TWIN, au token brut, au seul contraste des bords et à la phase 8 h du token centré. Vérifier somme nulle des 24 phases centrées et reproduire sans changement le brut. Contrôle UTC, bootstrap par mois pré-existant, 2020/21 exploratoires, réserve fermée. Ne pas joindre sources CFE ici : leur disponibilité historique n’est pas encore attestée.
