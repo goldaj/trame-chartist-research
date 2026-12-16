@@ -1,0 +1,3 @@
+# GRAM — Deux numéraires ETH ne donnent pas deux votes indépendants
+
+Avant calcul : en log de rendements simultanés, poser e=ETH/USDT, b=BTC/USDT et r=ETH/BTC=e−b en absence d'écart de triangle. Énumérer tous les couples e,b entiers indépendants dans [-10,10], puis interaction sous un résidu de triangle borné ±1 et ±2 ticks. Pour le filtre « e<0 et r<0 », contrôler l'équivalence à e<min(0,b), compter les cas par signe BTC, et déterminer un certificat d’interprétation du filtre lorsque r n'est connu qu'avec un intervalle. Contrôle : mêmes histogrammes, sous-jeu e,b de signes opposés. Les proportions synthétiques ne sont pas des fréquences de marché ni une mesure de gain, aucune réserve.
