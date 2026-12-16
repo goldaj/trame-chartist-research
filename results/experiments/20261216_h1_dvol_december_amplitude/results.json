@@ -1,0 +1,91 @@
+{
+  "train": 2086,
+  "test": 97,
+  "complete_december_origins": 122,
+  "blocks": 2,
+  "cut_ba": 60.756802721088434,
+  "amplitude_edges": [
+    0.4897851836120065,
+    0.9947957757930352,
+    1.8075342791954618
+  ],
+  "brier_note": "descriptive; only two calendar blocks",
+  "states": [
+    27,
+    17,
+    26,
+    27
+  ],
+  "scores": {
+    "global_frozen": {
+      "exact": 0.27835051546391754,
+      "ordinal_brier": 0.21777450008343052,
+      "logloss": 1.3861863002324721,
+      "brier_delta_vs_spot": 0.007022319366973805,
+      "changed_vs_spot": 74
+    },
+    "global_online": {
+      "exact": 0.2268041237113402,
+      "ordinal_brier": 0.21782119202365505,
+      "logloss": 1.3862228990010572,
+      "brier_delta_vs_spot": 0.006889137851394517,
+      "changed_vs_spot": 82
+    },
+    "spot_frozen": {
+      "exact": 0.30927835051546393,
+      "ordinal_brier": 0.2107521807164567,
+      "logloss": 1.3638900302215997,
+      "brier_delta_vs_spot": 0,
+      "changed_vs_spot": 0
+    },
+    "spot_online": {
+      "exact": 0.29896907216494845,
+      "ordinal_brier": 0.21093205417226057,
+      "logloss": 1.3647825107094576,
+      "brier_delta_vs_spot": 0,
+      "changed_vs_spot": 0
+    },
+    "dvol_frozen": {
+      "exact": 0.14432989690721648,
+      "ordinal_brier": 0.21966984271307102,
+      "logloss": 1.4031274908397242,
+      "brier_delta_vs_spot": 0.008917661996614323,
+      "changed_vs_spot": 72
+    },
+    "dvol_online": {
+      "exact": 0.10309278350515463,
+      "ordinal_brier": 0.2195833619121647,
+      "logloss": 1.401691352034839,
+      "brier_delta_vs_spot": 0.008651307739904156,
+      "changed_vs_spot": 74
+    },
+    "fusion_frozen": {
+      "exact": 0.31958762886597936,
+      "ordinal_brier": 0.21254827251921343,
+      "logloss": 1.3906494787793628,
+      "brier_delta_vs_spot": 0.0017960918027567045,
+      "changed_vs_spot": 23
+    },
+    "fusion_online": {
+      "exact": 0.31958762886597936,
+      "ordinal_brier": 0.2126733032692333,
+      "logloss": 1.388339433685674,
+      "brier_delta_vs_spot": 0.0017412490969727498,
+      "changed_vs_spot": 32
+    },
+    "delayed_frozen": {
+      "exact": 0.32989690721649484,
+      "ordinal_brier": 0.21185078169283236,
+      "logloss": 1.3750351651126886,
+      "brier_delta_vs_spot": 0.001098600976375617,
+      "changed_vs_spot": 11
+    },
+    "delayed_online": {
+      "exact": 0.3402061855670103,
+      "ordinal_brier": 0.2121617074196298,
+      "logloss": 1.3757680026902595,
+      "brier_delta_vs_spot": 0.0012296532473692588,
+      "changed_vs_spot": 28
+    }
+  }
+}
