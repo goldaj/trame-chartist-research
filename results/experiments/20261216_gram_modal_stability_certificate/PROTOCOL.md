@@ -1,0 +1,3 @@
+# GRAM — Certifier la stabilité du sens du token joint
+
+Pour K amplitudes, dériver le seuil exact de la marginale de hausse qui sépare le sens du mode du token, vérifier le seuil pire cas K/(K+1) et son symétrique, pas de revendication sur le marché. Si la distribution d'amplitude conditionnelle estimée peut bouger d’au plus epsilon (erreur maximum par composante), donner un intervalle suffisant du seuil. Vérifier exhaustivement sur la grille au dixième pour K=2 et K=3 : toutes les lois de référence, toutes les lois à distance au plus 0,1, quelques marginales prédéfinies. Compter certificats et taux de sur-abstention structurelle; indiquer que l'incertitude d'échantillonnage et l'écart de calibration ne sont pas inclus. Aucun score de marché.
