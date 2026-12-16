@@ -1,0 +1,6 @@
+# WORLD — Archive sponsor GLD récupérée, clôtures pré-2022 gelées
+Le [lien Historical Archive de la page sponsor américaine](https://www.spdrgoldshares.com/usa/gld/) a renvoyé un classeur XLSX valide (HTTP 200). Dans l'onglet américain, **4 309 cours de clôture** du 18 novembre 2004 au 31 décembre 2021, **154 lignes de jours fériés** explicitement marquées et exclues. Même couverture et mêmes deux colonnes qu'au premier pilote ; le prix de clôture du titre GLD est distinct du fixing de l'or, du spot et de la valeur liquidative.
+
+L'empreinte du classeur entier diffère du pilote (`98a6ad…` contre `6a36fe…`). Sans l'ancien fichier intégral, on ne peut pas attribuer la différence à des révisions historiques, à des dates ajoutées ou à la structure du classeur. Une empreinte distincte a été fixée pour les seules dates et clôtures retenues avant 2022 (`5698867f…`), sans traiter les niveaux postérieurs à 2021. Ne pas redistribuer l'archive ni le CSV. Le prochain essai pourra évaluer l'amplitude à la prochaine séance, sous calendrier natif, sans remplacer le contrôle BTC. Aucun backtest ni score dans ce cycle.
+
+[Protocole avant récupération](PROTOCOL.md) · [Code de contrôle](check.py) · [Empreintes et comptes](results.json).
