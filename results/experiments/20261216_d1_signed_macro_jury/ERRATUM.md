@@ -1,0 +1,3 @@
+# Rectification du codage des taux réels
+
+Le [protocole original](PROTOCOL.md) annonce un repli conjoint du taux réel et de sa pente comme vote haussier. Or, dans le [code exécuté](check.py), les indices de publication sont du plus récent au plus ancien et le signe moins devant la différence transforme les deux variations en **récent moins précédent**. Le filtre booléen `rank` utilisé dans le jury renvoie donc **une hausse simultanée**. Les [chiffres d’origine](REPORT.md) sont ceux du code, pas de la direction annoncée pour ce facteur. Ils sont laissés en place, et ne valident pas la convention mise par écrit. Voir [le rejeu corrigé](../20261216_d1_signed_macro_jury_ternary/PROTOCOL.md).
