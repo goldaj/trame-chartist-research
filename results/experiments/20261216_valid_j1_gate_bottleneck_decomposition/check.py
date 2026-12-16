@@ -1,0 +1,68 @@
+from pathlib import Path
+from hashlib import sha1
+import json,sys,numpy as np
+x,v,p,b=sys.argv[1:]
+def run(file,sha):
+ frozen=Path(file).read_bytes()
+ assert sha1(f"blob {len(frozen)}\0".encode()+frozen).hexdigest()==sha
+ s=frozen.decode().replace(' out={}',' capture(t,y,thr,test,avail,pred)\n  return\n out={}',1)
+ # Put only the capture/return inside the parent main(), suppress its summary.
+ s=s.replace('  return\n out={}',' return\n out={}',1)
+ s=s.replace('"hour_features":hour_features}', '"hour_features":hour_features,"capture":capture}')
+ got=[]
+ def capture(t,y,th,test,av,pred):
+  got.append((t,y,th,test,av,pred))
+ sys.argv=[file,p,b]
+ exec(compile(s,file,"exec"),{"__name__":"__main__","capture":capture})
+ assert len(got)==1
+ return got[0]
+xx=run(x,"06b2f03655e1294c359f96c3c0720851aa746cfa"); vv=run(v,"9fcfcd0815d4cd41f0c1122c5b7587e988722e39")
+for u,w in zip(xx[:5],vv[:5]):np.testing.assert_array_equal(u,w)
+np.testing.assert_array_equal(xx[-1]["twin"],vv[-1]["twin"])
+t,y,th,test,av,P=xx
+V=vv[-1]
+def route(t,y,thr,P,extra):
+ h=86400
+ assert np.all(t[1:]>t[:-1])
+ ds=P>thr
+ dis=np.any(ds[1:]!=ds[:1],axis=0)
+ correct=ds==y
+ val=(correct[1:].astype(int)-correct[:1].astype(int))
+ index=np.zeros(len(t),int); valid=np.zeros(len(t),bool)
+ for i in np.flatnonzero(dis):
+  known=t[i]-h-extra*h
+  obs=(t>known-90*h)&(t<=known)&dis&(ds[0]==ds[0,i])
+  idx=np.flatnonzero(obs)
+  if len(idx)<12:continue
+  assert idx[-1]<i
+  valid[i]=True
+  s=val[:,idx].sum(1)
+  best=int(np.argmax(s))
+  if s[best]>=2:index[i]=best+1
+ return P[index,np.arange(len(t))],index,valid,dis
+inds=np.flatnonzero(test&av); t=t[inds]; y=y[inds]; th=th[inds]
+ps=np.stack([q[inds] for q in (P["twin"],P["pressure"],V["median_volume"])])
+rot=np.stack([q[inds] for q in (P["twin"],P["rotated"],V["rotated_volume"])])
+routes={"twin":(ps[0],np.zeros(len(t)),np.zeros(len(t),bool),np.zeros(len(t),bool)),
+ "online":route(t,y,th,ps,0),"delayed":route(t,y,th,ps,7),"rotation":route(t,y,th,rot,0)}
+future=y.copy();mid=len(t)//2;future[mid:]=~future[mid:]
+for k,v,l in (("online",ps,0),("delayed",ps,7),("rotation",rot,0)):
+ altered=route(t,future,th,v,l)
+ np.testing.assert_array_equal(routes[k][1][:mid+1+l],altered[1][:mid+1+l])
+out={}
+def ep(s):return int(np.datetime64(s,"s").astype("int64"))
+for year in (2020,2021):
+ sel=(t>=ep(f"{year}-01-01"))&(t<ep(f"{year+1}-01-01"))
+ yy=y[sel];h=th[sel];base=ps[0,sel]>h;g0=base==yy
+ choices=ps[:,sel]>h; fix=(choices==yy).any(0)&~g0
+ ba=lambda x:float(50*(x[yy].mean()+x[~yy].mean()))
+ d={}
+ for k in ("online","delayed"):
+  q,ix,valid,dis=routes[k];act=ix[sel]!=0;changed=(q[sel]>h)!=base
+  masks=[dis[sel],valid[sel],act,changed];names=("any","enough_history","expert_chosen","direction_changed")
+  assert all(np.all(~b|a) for a,b in zip(masks,masks[1:]))
+  d[k]={"causal":ba((q[sel]>h)==yy),"gates":{
+    n:dict(origins=int(m.sum()),repairs=[int((m&fix&yy).sum()),int((m&fix&~yy).sum())],oracle=ba(g0|(m&fix)))
+    for n,m in zip(names,masks)}}
+ out[year]=dict(n=len(yy),twin=ba(g0),values=d)
+print(json.dumps(out,indent=2))
