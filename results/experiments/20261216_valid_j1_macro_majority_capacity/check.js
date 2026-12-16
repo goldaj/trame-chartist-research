@@ -1,0 +1,3 @@
+const assert=require("node:assert/strict");
+function metric(A,B){return Object.fromEntries(["2020","2021"].map((y,i)=>{const a=A.results[y],b=B[y],c=a.rows.either;assert.equal(a.n,366-i);assert.ok(Math.abs(a.base-b.twin)<1e-8);const gain=c.oracle-a.base;assert.ok(gain>=-1e-8);return [y,{base:b.twin,macro_repairs:c.repair,majority_repairs:b.corrections,lower:Math.max(c.oracle,b.oracle),upper:Math.min(100,b.oracle+gain),extra_repairs_bound:[0,c.repair]}]}));}
+const fs=require("node:fs");console.log(JSON.stringify(metric(...process.argv.slice(2).map(p=>JSON.parse(fs.readFileSync(p,"utf8")))),null,2));
