@@ -1,5 +1,7 @@
 # Coinbase–Bitstamp : le gain initial disparaît sur les nouvelles heures
 
+> **Follow-up audit (16 December):** 61.721% is the ceiling from arbitrarily reversing all CUT errors on covered hours. The [exact oracle over the actual frozen candidate votes](../20261216_trame_h1_basis_menu_union/REPORT.md) is only **55.364%**, from 10 distinct repairs (CUT: 55.308%). These answer different questions; neither is an attainable out-of-sample score.
+
 Les **1 304 nouvelles heures** ont toutes passé l'appariement exact, 652 en 2020 et 652 en 2021. Aucun réglage : les empreintes des modèles sont identiques et toutes les prévisions des 1 272 anciennes heures restent identiques.
 
 | Nouvelles heures seulement | Précision équilibrée | Corrections / erreurs ajoutées |
