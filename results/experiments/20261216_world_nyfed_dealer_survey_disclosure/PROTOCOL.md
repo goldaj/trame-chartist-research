@@ -1,0 +1,3 @@
+# WORLD — Enquêtes NY Fed : exprimer le désaccord sans l'antidater
+
+Qualifier un exemple septembre 2021 dans les PDFs des dealers et des participants, distinguer calendrier FOMC, enquête privée, extrait publié dans les minutes et table intégrale. Vérifier le franchissement de fin 2021 sur le cycle décembre. Calculer seulement l'écart de médianes de réponses modales CPI cinq ans et sa IQR par enquête (pas de médiane de distribution combinée), vérifier les heures UTC des minutes et qualifier la date de rapport complet par règle ou preuve directe. Pour les rapports pas horodatés, garder le champ manquant ; pas de mise en marché du signal. Aucun entraînement ni labels réservés.
