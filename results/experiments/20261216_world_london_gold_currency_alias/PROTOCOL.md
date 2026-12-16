@@ -1,0 +1,3 @@
+# WORLD — Or iShares à Londres : une émission, plusieurs guichets
+
+Qualifier identité et dates des guichets SGLN/IGLN/EGLN (iShares, LSE), séparer heure d'enchère, prix négociés et NAV. Calculer à titre de fixture les écarts entre les repères programmés 16:35 Londres et 16:00 New York en 2020–21, jours de semaine uniquement, sans déclarer ces jours comme séances appariées ni reconstruire de prix. Pour un futur pilote : tester sur lots pré-2022 le résidu après conversion par change au même instant, vérifier fraîcheur et volume d'enchère, comparer deux guichets natifs à un unique prix converti et au témoin simple. Publier métadonnées et code date uniquement. Aucun fit ni réserve.
