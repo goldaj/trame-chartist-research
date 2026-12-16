@@ -1,0 +1,203 @@
+{
+  "train_n": 1075,
+  "years": {
+    "2020": {
+      "n": 366,
+      "active": 366,
+      "nonzero": 363,
+      "rotation_changes": 169,
+      "vocabulary": {
+        "displacement": 4,
+        "marginales": 20,
+        "couplage": 38,
+        "rotation": 37
+      },
+      "scores": {
+        "twin": {
+          "ba": 56.651888090506034,
+          "brier": 0.24325712780322326,
+          "repair": 0,
+          "harm": 0,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            0,
+            0
+          ],
+          "gain_brier_ci": [
+            0,
+            0
+          ]
+        },
+        "displacement": {
+          "ba": 57.76486775722367,
+          "brier": 0.24035128673884174,
+          "repair": 38,
+          "harm": 38,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -3.9708897798717326,
+            6.943005514444102
+          ],
+          "gain_brier_ci": [
+            -0.0025037570667831017,
+            0.008482400118705288
+          ]
+        },
+        "marginales": {
+          "ba": 55.07873413851093,
+          "brier": 0.24209563799371364,
+          "repair": 35,
+          "harm": 42,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -6.650274551452976,
+            3.719137393806421
+          ],
+          "gain_brier_ci": [
+            -0.004703770547699337,
+            0.006715322790146909
+          ]
+        },
+        "couplage": {
+          "ba": 57.48815165876777,
+          "brier": 0.24060893273405334,
+          "repair": 44,
+          "harm": 43,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -3.8922593934563836,
+            5.50470629594836
+          ],
+          "gain_brier_ci": [
+            -0.0010692301711768342,
+            0.006166029067033676
+          ]
+        },
+        "rotation": {
+          "ba": 54.21648066044947,
+          "brier": 0.2430294094024639,
+          "repair": 31,
+          "harm": 42,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -6.575671786269612,
+            1.7695430238027519
+          ],
+          "gain_brier_ci": [
+            -0.003191677882955887,
+            0.0038600475519438146
+          ]
+        }
+      }
+    },
+    "2021": {
+      "n": 365,
+      "active": 365,
+      "nonzero": 363,
+      "rotation_changes": 175,
+      "vocabulary": {
+        "displacement": 4,
+        "marginales": 19,
+        "couplage": 37,
+        "rotation": 37
+      },
+      "scores": {
+        "twin": {
+          "ba": 55.69759057862165,
+          "brier": 0.2499109546486081,
+          "repair": 0,
+          "harm": 0,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            0,
+            0
+          ],
+          "gain_brier_ci": [
+            0,
+            0
+          ]
+        },
+        "displacement": {
+          "ba": 51.751487111698616,
+          "brier": 0.2519427494750715,
+          "repair": 9,
+          "harm": 23,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -8.485310452456813,
+            -0.30708967090079725
+          ],
+          "gain_brier_ci": [
+            -0.004417651904424399,
+            -0.000021857312491503073
+          ]
+        },
+        "marginales": {
+          "ba": 53.3287267920447,
+          "brier": 0.2483982977085142,
+          "repair": 34,
+          "harm": 42,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -5.96390658954957,
+            2.002210447425354
+          ],
+          "gain_brier_ci": [
+            -0.00297022822687341,
+            0.0056802256172665995
+          ]
+        },
+        "couplage": {
+          "ba": 53.59610647118909,
+          "brier": 0.24697302587792738,
+          "repair": 44,
+          "harm": 51,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -6.369731338481338,
+            2.018938829701777
+          ],
+          "gain_brier_ci": [
+            -0.0027291179891010746,
+            0.008184090307428137
+          ]
+        },
+        "rotation": {
+          "ba": 52.19161208916662,
+          "brier": 0.2489237252877326,
+          "repair": 32,
+          "harm": 44,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -7.758670616429235,
+            0.9561229374415411
+          ],
+          "gain_brier_ci": [
+            -0.0029346646457477097,
+            0.004350380881302673
+          ]
+        }
+      }
+    }
+  },
+  "utc_precheck": {
+    "2019-01-02": {
+      "correct": 7,
+      "missing_rejected": true,
+      "uses_future": false,
+      "wrong_clock": 100
+    },
+    "2020-03-08": {
+      "correct": 7,
+      "missing_rejected": true,
+      "uses_future": false,
+      "wrong_clock": 100
+    },
+    "2021-11-07": {
+      "correct": 7,
+      "missing_rejected": true,
+      "uses_future": false,
+      "wrong_clock": 100
+    }
+  }
+}
