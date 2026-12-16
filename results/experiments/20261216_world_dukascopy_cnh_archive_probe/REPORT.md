@@ -1,0 +1,6 @@
+# WORLD — USD/CNH : historique plausible, mais la sonde publique ne confirme pas encore l’accès
+Dukascopy distingue officiellement la [démo du 25 juin 2014](https://www.dukascopy.com/europe/english/about/ournews/usd-cnh-trading-launched-on-demo) et le [lancement LIVE du 14 juillet 2014](https://www.dukascopy.com/swiss/english/about/ournews/usd-cnh-trading-launched-on-live). Une série antérieure à cette seconde date ne devra pas être décrite comme flux LIVE du fournisseur sans autre preuve.
+
+Le canal HTTP horaire a expiré **8 fois sur 8** : jours de semaine de 2014 et 2021 comme le samedi témoin. Aucun statut HTTP ni octet n’a été reçu : impossible d’en déduire qu’une archive était vide ou que l’instrument était fermé. Le [catalogue public HistData](https://www.histdata.com/f-a-q/) ne recense pas cette paire parmi les paires listées. Le [guide Dukascopy](https://wiki.dukascopy.com/en/development/data-export) décrit par ailleurs un canal S3 payant à la requête ; il n’a pas été utilisé.
+
+Conclusion : garder cette piste hors entraînement, jusqu’à obtenir un échantillon de cotations datées côté bid et ask, les droits et une hypothèse de réception explicite. Ni conversion d’or ni modèle n’ont été exécutés. [Protocole](PROTOCOL.md) · [Sonde](check.py) · [Résultats de transfert](metrics.json). Réserve fermée.
