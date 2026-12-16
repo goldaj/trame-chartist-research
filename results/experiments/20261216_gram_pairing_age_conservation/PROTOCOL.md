@@ -1,0 +1,5 @@
+# GRAM — Appariements FIFO et LIFO : âge conservé, ordre récupérable ?
+
+Fixture uniquement, sans données marché. Sur tous les mots de longueur 12 formés de six ouvertures et de six fermetures non négatives par préfixe, associer chaque fermeture à une ouverture encore active. Comparer FIFO (la plus ancienne), LIFO (la plus récente). À chaque fermeture, l'âge est le nombre de pas séparant l'ouverture de la fermeture. Pas de modification des associations déjà émises.
+
+Hypothèses préenregistrées : le nombre et la somme des âges sont identiques sur chaque mot complet ; la dispersion ou la séquence peuvent différer. Compter les collisions de descripteurs (somme, histogramme des durées, liste des durées en ordre de fermeture), en gardant exactement les mêmes 12 pas, six événements de chaque type et la même définition des durées. Témoin « sans frontières » : le seul nombre d'événements. Témoin donnant l'ordre brut : le mot lui-même. Mesurer aussi l'invariance de préfixe par groupement exhaustif des prolongements. Aucun ajustement, métrique de marché, ni sélection sur la réserve.
