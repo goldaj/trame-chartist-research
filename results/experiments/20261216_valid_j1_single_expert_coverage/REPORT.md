@@ -1,0 +1,7 @@
+# VALID — À J+1, réserver une seule place au meilleur complément ne suffit pas
+
+365 jours de 2021. Avec **l'étiquette connue pour la décision finale seulement**, TWIN + l'expert retenu sur les réparations passées plafonne à **62,463 %**, contre **61,942 %** si on choisit l'expert au meilleur score passé (écart +0,521 pt, IC mensuel [−1,668 ; +2,332]). Choix différent 149 jours. La référence à budget égal « toujours médiane-volume » atteint 62,744 % avec réponses, pression seule en complément 60,297 %, menu complet 65,712 %. Le critère de complémentarité n'apporte donc rien de vérifié à deux experts inchangés. Quand on utilise seulement l'expert choisi **sans consulter la réponse**, c'est **52,219 %** (complémentarité) ou **53,061 %** (qualité autonome) contre TWIN **55,698 %**. Aucun 60 % prédit.
+
+Le bras complémentarité donne accès à 19 réparations de hausses et 6 de non-hausses, contre 16 et 7 pour le témoin. Il nomme pression 71 jours contre 108 pour le témoin ; pas de limite à la fréquence de changement. Une mutation de toutes les réponses à partir de mi-2021 ne change aucune admission jusqu'à l'origine correspondante incluse. L'admission et le choix final sont deux problèmes ; ce test valide seulement un diagnostic de budget. Aucun nouveau modèle apprenant ni réserve ouverte.
+
+Rejouer `python check.py pression.py volume.py parent.py loader.py` depuis la racine des données gelées avec PYTHONPATH=. ; hashes des wrappers dans check.py, parent et loader épinglés par ces wrappers. Le contrôle UTC local a réussi.
