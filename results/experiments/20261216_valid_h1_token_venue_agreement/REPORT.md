@@ -1,0 +1,7 @@
+# VALID · Combiner deux places rend les probabilités moins mauvaises, pas le token plus juste
+
+Les deux places proposent le même quartile dans environ **89 % des heures** sur ces deux lots de novembre. La moyenne des probabilités ne change aucun mode là où les deux places sont déjà d’accord. Sur toutes les heures, la moyenne réduit la log-perte face aux deux composants sur les quatre comparaisons cible × année, mais fait moins de tokens exacts que la seule place cible : **228 vs 231** et **209 vs 213** pour Bitstamp, **228 vs 243** et **221 vs 225** pour Binance.
+
+Dans les **70 et 74 désaccords** avec témoin retardé disponible, la moyenne utilisant les deux flux actuels a une meilleure log-perte que celle qui utilise le flux externe de la veille en 2021 sur les deux cibles, mais fait moins bien en 2020. L’oracle qui connaît la classe et choisit le bon composant peut encore récupérer de 12 à 23 cases par rapport au meilleur composant sur ces mêmes heures communes, sans preuve qu’une règle pourrait les reconnaître.
+
+Le résultat indique qu’affiner la probabilité ne garantit pas de choisir le bon token. Ce n’est ni un test de direction ni une période indépendante : BTC/USD et BTC/USDT subissent les mêmes chocs de marché. [Protocole](PROTOCOL.md) · [Code](check.py) · [Comptes](results.json), commande et entrées identiques au [pilote inter-places](../20261216_valid_h1_token_scale_cross_venue/REPORT.md). Réserve fermée.
