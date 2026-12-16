@@ -1,0 +1,3 @@
+# VALID — Placebo temporel du témoin d’étendue USDC/USDT
+
+Avant calcul : rejouer le témoin d’étendue ≥10 pb du pilote de parité. Dans chaque mois, faire tourner circulairement son drapeau d’admission parmi les seules dates au support complet. Garder ainsi le nombre de jours actifs par mois et le repli sur dates non admissibles. 4 000 tirages de rotations mensuelles, graine fixée 20261216, toutes origines 2020/21 au dénominateur, scores rétrospectifs. Rapporter position du 61,787 % face aux placebos, borne basse absolue mensuelle avec 4 000 tirages de blocs séparés, et stabilité au retrait d’un mois entier. Ne pas traiter les rotations comme un test d’échangeabilité ou un score causal. Ni entraînement, ni sélection d’une autre règle, ni réserve.
