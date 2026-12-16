@@ -1,0 +1,3 @@
+# Contrôle de l’intensité du retour au prior
+
+Le filtre parent à deux états retourne au prior uniforme d’un huitième, ce qui équivaut à une bascule d’un seizième entre ses deux états. Le nouveau filtre à trois états retourne au prior d’un seizième. Ajouter comme analyse de sensibilité, après avoir identifié la différence de paramétrage, un témoin à deux états avec **retour au prior d’un seizième**. Les deux comparateurs sont conservés sans choix selon leurs scores ; même grille de générateurs et mêmes graines. Ce contrôle retire une différence de fréquence du retour au prior, mais ne rend pas les deux menus équivalents ni ne valide le régime latent.
