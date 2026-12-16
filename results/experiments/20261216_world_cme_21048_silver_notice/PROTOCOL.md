@@ -1,0 +1,2 @@
+# WORLD — Vérifier l’avis 21-048 et ses valeurs SI, sans extrapoler l’heure
+Suivre le lien au tableur XLSX indiqué sur l’avis 21-048 et vérifier si les lignes SI frontales contiennent 14 000 et 16 500, quelles colonnes/profils, et le rapprochement avec la grille historique. Rejouer lecture reproductible des cellules pertinentes, horodatage documentaire (date d’avis versus entrée en vigueur et première diffusion), restituer l’état vérifié ou l’échec explicite, sans données réservées ni backtest.
