@@ -11,10 +11,11 @@ const sign=x=>Math.sign(x);
 function parse(text,d){
   const [header,...lines]=text.trim().split(/\r?\n/);
   if(header!=="observation_date,NFCI_"+d.replaceAll("-",""))throw Error("wrong_vintage_header");
-  const values=new Map();
+  const values=new Map(),seen=new Set();
   for(let line of lines){
     const [day,x,...rest]=line.trim().split(",");
-    if(rest.length||!iso(day)||day>d||day>=STOP||values.has(day))throw Error("invalid_observation_row");
+    if(rest.length||!iso(day)||day>d||day>=STOP||seen.has(day))throw Error("invalid_observation_row");
+    seen.add(day);
     if(x==="."||x==="")continue;
     if(!/^-?\d+(?:\.\d{1,5})?$/.test(x))throw Error("unexpected_precision_or_value");
     values.set(day,Math.round(Number(x)*1e5));
