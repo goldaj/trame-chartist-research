@@ -1,0 +1,207 @@
+{
+  "train_n": 1075,
+  "years": {
+    "2020": {
+      "n": 366,
+      "active": 366,
+      "returned": 263,
+      "two_returns": 157,
+      "sequence_vs_bag": 58,
+      "open_fragment": 348,
+      "vocabulary": {
+        "displacement": 4,
+        "count": 12,
+        "sequence": 74,
+        "unordered": 55
+      },
+      "scores": {
+        "twin": {
+          "ba": 56.651888090506034,
+          "brier": 0.24325712780322326,
+          "repair": 0,
+          "harm": 0,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            0,
+            0
+          ],
+          "gain_brier_ci": [
+            0,
+            0
+          ]
+        },
+        "displacement": {
+          "ba": 57.76486775722367,
+          "brier": 0.24035128673884174,
+          "repair": 38,
+          "harm": 38,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -3.9708897798717326,
+            6.943005514444102
+          ],
+          "gain_brier_ci": [
+            -0.0025037570667831017,
+            0.008482400118705288
+          ]
+        },
+        "count": {
+          "ba": 55.01299495489987,
+          "brier": 0.24189885227513216,
+          "repair": 31,
+          "harm": 39,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -6.678577892489422,
+            3.001136151056917
+          ],
+          "gain_brier_ci": [
+            -0.0030578106589288284,
+            0.005597666458997894
+          ]
+        },
+        "sequence": {
+          "ba": 53.68292310044336,
+          "brier": 0.24270392744102004,
+          "repair": 25,
+          "harm": 35,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -7.5830428077983,
+            1.4949307044124376
+          ],
+          "gain_brier_ci": [
+            -0.0034546479688631533,
+            0.00417670829362011
+          ]
+        },
+        "unordered": {
+          "ba": 53.05763644702645,
+          "brier": 0.24191985190414006,
+          "repair": 26,
+          "harm": 39,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -8.532763903018232,
+            1.314790818215478
+          ],
+          "gain_brier_ci": [
+            -0.0029211017404866713,
+            0.005412900858361997
+          ]
+        }
+      }
+    },
+    "2021": {
+      "n": 365,
+      "active": 365,
+      "returned": 271,
+      "two_returns": 183,
+      "sequence_vs_bag": 65,
+      "open_fragment": 344,
+      "vocabulary": {
+        "displacement": 4,
+        "count": 12,
+        "sequence": 75,
+        "unordered": 54
+      },
+      "scores": {
+        "twin": {
+          "ba": 55.69759057862165,
+          "brier": 0.2499109546486081,
+          "repair": 0,
+          "harm": 0,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            0,
+            0
+          ],
+          "gain_brier_ci": [
+            0,
+            0
+          ]
+        },
+        "displacement": {
+          "ba": 51.751487111698616,
+          "brier": 0.2519427494750715,
+          "repair": 9,
+          "harm": 23,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -8.485310452456813,
+            -0.30708967090079725
+          ],
+          "gain_brier_ci": [
+            -0.004417651904424399,
+            -0.000021857312491503073
+          ]
+        },
+        "count": {
+          "ba": 51.24376614793007,
+          "brier": 0.25227460778587435,
+          "repair": 28,
+          "harm": 44,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -7.85170436853429,
+            -1.3462924908279765
+          ],
+          "gain_brier_ci": [
+            -0.006907209749673776,
+            0.0019290927657452093
+          ]
+        },
+        "sequence": {
+          "ba": 51.51114582707446,
+          "brier": 0.25153827289281183,
+          "repair": 28,
+          "harm": 43,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -6.675748820228859,
+            -1.522679404760645
+          ],
+          "gain_brier_ci": [
+            -0.004844766775776846,
+            0.001542322587973828
+          ]
+        },
+        "unordered": {
+          "ba": 53.39632277834525,
+          "brier": 0.2520137276211501,
+          "repair": 34,
+          "harm": 42,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -5.1710947168831085,
+            0.6548541353837659
+          ],
+          "gain_brier_ci": [
+            -0.005138622945815767,
+            0.0008919411092340437
+          ]
+        }
+      }
+    }
+  },
+  "utc_precheck": {
+    "2019-01-02": {
+      "correct": 7,
+      "missing_rejected": true,
+      "uses_future": false,
+      "wrong_clock": 100
+    },
+    "2020-03-08": {
+      "correct": 7,
+      "missing_rejected": true,
+      "uses_future": false,
+      "wrong_clock": 100
+    },
+    "2021-11-07": {
+      "correct": 7,
+      "missing_rejected": true,
+      "uses_future": false,
+      "wrong_clock": 100
+    }
+  }
+}
