@@ -1,0 +1,3 @@
+# WORLD — Offre nominale à dix ans : neutraliser les réouvertures avant le signe
+
+Relever depuis le rapport original du 3 novembre 2021 le nominal neuf et les réouvertures, séparer comparaison mois à mois de comparaison même type/même ordre de cycle. Vérifier la réouverture TIPS 10 ans distincte et ses trois horloges (plan, annonce instrument, adjudication). Quantifier l'écart de temps indicatif entre financement et communiqué FOMC le même jour. Les horaires programmés ne certifient pas la réception. Aucun emploi de résultats 2022, prix ni score.
