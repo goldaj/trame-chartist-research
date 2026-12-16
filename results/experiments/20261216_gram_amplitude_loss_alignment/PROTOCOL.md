@@ -1,0 +1,3 @@
+# GRAM — Une même distribution de tokens exige-t-elle deux décodages ?
+
+Fixture discrète avec amplitudes 1/4/12 et toutes les distributions rationnelles de dix observations. Vérifier exhaustivement que le médian pondéré minimise l’erreur absolue espérée et que la moyenne pondérée minimise l’erreur quadratique espérée. Comparer les deux dans chaque distribution, en gardant les données et le modèle probabiliste fixes. Puis démontrer un exemple de deux distributions sous-jacentes ayant le même histogramme des classes mais des médianes différentes (quantification). Ce test ne doit pas faire passer une optimisation du décodeur pour une nouvelle prévision de BTC.
