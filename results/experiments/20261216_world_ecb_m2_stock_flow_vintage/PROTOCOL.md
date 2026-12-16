@@ -1,0 +1,3 @@
+# WORLD — M2 BCE : stock, flux et millésime ne sont pas interchangeables
+
+Comparer aux annexes originales octobre/novembre 2021 le flux ajusté, les variations apparentes de stocks et la croissance annuelle M2. Documenter les corrections d’une édition à la suivante ; édition décembre 2021 comme preuve de révision qui n’était pas disponible en 2021, sans l'injecter au corpus. Séparer dates de référence et de diffusion ; ne pas supposer que le guide d'heure actuel atteste l'heure observée en 2021. Estimer uniquement arithmétique agrégée, aucun score ou réserve ouverte.
