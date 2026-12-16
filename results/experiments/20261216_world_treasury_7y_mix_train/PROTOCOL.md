@@ -1,0 +1,3 @@
+# WORLD · Référence d’entraînement pour le token d’allocation à sept ans
+
+Étendre uniquement les émissions nominales non rouvertes à 7 ans sur 2015–2019, mêmes champs Fiscal Data que le [panel 2020–2021](../20261216_world_treasury_7y_bid_mix_panel/REPORT.md). Vérifier unicité par mois, dénominateur compétitif, présence et égalité exacte des parts. Geler sur 2015–2019 le 75e percentile de part dealers et le 25e de bid-to-cover (quantiles linéaires). Sur 2020 et 2021, compter dépassements, intersections, changements de signe et nombre d’événements indépendants ; seuils non optimisés sur BTC. Les données rétrospectives ne font pas une preuve d’horloge de première réception. Aucun score de marché ; pas de réserve.
