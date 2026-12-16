@@ -1,0 +1,3 @@
+# WORLD — « London Spot Gold Futures » : tester l'indépendance du règlement CME
+
+Lire sources officielles 2016, changement GC effectif octobre 2017, bulletin d'alias février 2018, catalogue 2020. Distinguer transactions GSP, règlement GSP, spread GC:GSP, LBMA et horloges. Vérifier par exemples en cents qu'un panier GC + règlement GSP contient mécaniquement la même jambe GC, et qu'un différentiel correctement formé récupère le spread, à règlements de même date et sans exception. Tester aussi le cas où le spread est figé alors que GC bouge, et un exemple où la jambe change de contrat. Ne pas traiter des fixtures comme historique. Aucun prix collecté, aucune direction ni réserve.
