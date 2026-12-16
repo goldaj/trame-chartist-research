@@ -1,0 +1,2 @@
+# WORLD — Qualifier séparément argent coté, fixing et SLV
+Périmètre pré-2022, contrôler les conventions d'origine de l'argent USD minute (HistData) face à la séance NYSE Arca du trust et au fixing Londres. Sonde du fichier 2021 et contrôle dates sous deux changements d'heure, sans interpolation, ni prix ou données individuelles publiés. Séparer chaque cible, aucune modélisation sans archive vérifiée.
