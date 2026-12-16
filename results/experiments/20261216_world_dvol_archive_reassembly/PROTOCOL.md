@@ -1,0 +1,5 @@
+# WORLD · Préenregistrement : reconstituer le panel DVOL pré-2022
+
+Seuls les bruts horaires des [deux lots antérieurs](../20261216_world_dvol_gap_halves/REPORT.md) et le reste d’octobre 2021 sont concernés. Recharger localement les cinq paquets d’avril, juin et octobre initial et vérifier leurs empreintes déjà publiées. Pour le reste d’octobre : fenêtres 16–23, 23–31 avec chevauchement inclus le 23 à 00:00 UTC ; vérifier aussi le 16 à 00:00 face au paquet antérieur. Remettre en cache les six mois initiaux s’ils manquent, en conservant séparément les corps dont l’empreinte change. Leur agrégation n’est validée que si tout chevauchement est identique et que les heures, champs et bornes sont corrects ; si un paquet ne répond pas, indiquer l’écart sans interpoler. Aucune valeur horaire close à partir du 1er janvier 2022 n’entre.
+
+Publier les nombres, conflits et empreintes des fichiers, pas les cotations. Une grille complète ne certifie pas la diffusion en temps réel ou l’absence de révision en 2021. Aucun ajustement ou score. Requêtes en série avec temps par paquet borné ; conserver en cache non public.
