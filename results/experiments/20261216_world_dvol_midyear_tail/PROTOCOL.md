@@ -1,0 +1,3 @@
+# WORLD · Préenregistrement : joindre les fins de tronçons DVOL de mi-année
+
+Entrée épinglée : 4 587 heures, SHA-256 bc4c398bba05a5345b1ea446292c50d0a72adc01fed95bee1049f48ec2de9723. Six tranches distinctes des demandes antérieures : juillet 8–12 et 12–16 ; août 16–24 et 24–1er septembre ; septembre 16–23 et 23–1er octobre. Bornes UTC inclusives pour les recoupements ; les heures déjà présentes ne comptent jamais deux fois. Pas de tentative sur décembre dans ce lot. Rapporter lignes nouvelles, erreurs de requête, chevauchements exacts et l’état canonique. Si deux valeurs d’une heure diffèrent, écarter et documenter. Aucun prix brut publié, aucune interpolation, aucun score ou accès à 2022–26. Appels séquentiels, temps borné.
