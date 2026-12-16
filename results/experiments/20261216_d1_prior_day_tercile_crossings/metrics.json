@@ -1,0 +1,203 @@
+{
+  "train_n": 1075,
+  "years": {
+    "2020": {
+      "n": 366,
+      "active": 366,
+      "crossings": 167,
+      "perm_changes": 89,
+      "vocabulary": {
+        "displacement": 4,
+        "occupation": 11,
+        "traverse": 27,
+        "permute": 24
+      },
+      "scores": {
+        "twin": {
+          "ba": 56.651888090506034,
+          "brier": 0.24325712780322326,
+          "repair": 0,
+          "harm": 0,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            0,
+            0
+          ],
+          "gain_brier_ci": [
+            0,
+            0
+          ]
+        },
+        "displacement": {
+          "ba": 57.76486775722367,
+          "brier": 0.24035128673884174,
+          "repair": 38,
+          "harm": 38,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -3.9708897798717326,
+            6.943005514444102
+          ],
+          "gain_brier_ci": [
+            -0.0025037570667831017,
+            0.008482400118705288
+          ]
+        },
+        "occupation": {
+          "ba": 55.032869591805536,
+          "brier": 0.2405973499105967,
+          "repair": 25,
+          "harm": 34,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -6.92721942419976,
+            3.797698486808586
+          ],
+          "gain_brier_ci": [
+            -0.002042024972780496,
+            0.008006311950085904
+          ]
+        },
+        "traverse": {
+          "ba": 55.07873413851093,
+          "brier": 0.2391146955736484,
+          "repair": 32,
+          "harm": 39,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -7.239538972014346,
+            4.108090933075248
+          ],
+          "gain_brier_ci": [
+            0.0010385585974820523,
+            0.0074752800762361744
+          ]
+        },
+        "permute": {
+          "ba": 54.841767313866384,
+          "brier": 0.24152198422663393,
+          "repair": 26,
+          "harm": 34,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -7.532562104394824,
+            3.2804042136900766
+          ],
+          "gain_brier_ci": [
+            -0.0012208209608220847,
+            0.004952788979804146
+          ]
+        }
+      }
+    },
+    "2021": {
+      "n": 365,
+      "active": 365,
+      "crossings": 156,
+      "perm_changes": 79,
+      "vocabulary": {
+        "displacement": 4,
+        "occupation": 11,
+        "traverse": 29,
+        "permute": 26
+      },
+      "scores": {
+        "twin": {
+          "ba": 55.69759057862165,
+          "brier": 0.2499109546486081,
+          "repair": 0,
+          "harm": 0,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            0,
+            0
+          ],
+          "gain_brier_ci": [
+            0,
+            0
+          ]
+        },
+        "displacement": {
+          "ba": 51.751487111698616,
+          "brier": 0.2519427494750715,
+          "repair": 9,
+          "harm": 23,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -8.485310452456813,
+            -0.30708967090079725
+          ],
+          "gain_brier_ci": [
+            -0.004417651904424399,
+            -0.000021857312491503073
+          ]
+        },
+        "occupation": {
+          "ba": 51.71092951991828,
+          "brier": 0.2506259413540848,
+          "repair": 21,
+          "harm": 35,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -8.81317918254805,
+            0.07415302234579361
+          ],
+          "gain_brier_ci": [
+            -0.0038446980633031554,
+            0.0027278012539546322
+          ]
+        },
+        "traverse": {
+          "ba": 53.95812053115423,
+          "brier": 0.2515039282542367,
+          "repair": 34,
+          "harm": 40,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -6.37676078284717,
+            2.732570950114579
+          ],
+          "gain_brier_ci": [
+            -0.005979361984157695,
+            0.002407531453824283
+          ]
+        },
+        "permute": {
+          "ba": 53.71777924653007,
+          "brier": 0.2520519915912993,
+          "repair": 33,
+          "harm": 40,
+          "cmp": "twin",
+          "delta_ba_ci": [
+            -4.93465699145032,
+            1.240755622659166
+          ],
+          "gain_brier_ci": [
+            -0.004685748024123984,
+            0.00019756356977347858
+          ]
+        }
+      }
+    }
+  },
+  "utc_precheck": {
+    "2019-01-02": {
+      "correct": 7,
+      "missing_rejected": true,
+      "uses_future": false,
+      "wrong_clock": 100
+    },
+    "2020-03-08": {
+      "correct": 7,
+      "missing_rejected": true,
+      "uses_future": false,
+      "wrong_clock": 100
+    },
+    "2021-11-07": {
+      "correct": 7,
+      "missing_rejected": true,
+      "uses_future": false,
+      "wrong_clock": 100
+    }
+  }
+}
