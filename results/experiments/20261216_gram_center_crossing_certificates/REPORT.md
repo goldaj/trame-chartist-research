@@ -1,0 +1,7 @@
+# GRAM — Les passages autour d’un centre ne s’additionnent pas avec un seul compte par sous-token
+
+Sur **46 656 trajectoires et jeux de poids** (arithmétique exacte), compter les intervalles ouverts entre deux observations consécutives retrouve le nombre de traversées du centre dans la plupart des cas. Il manque cependant **2 944 cas** où une trajectoire passe d’un côté à l’autre par un plateau exactement égal au centre. Un certificat par plateau intérieur, seulement si les voisins non égaux sont opposés, rétablit tous les comptes.
+
+Additionner les comptes des deux sous-blocs à leurs **centres respectifs** échoue pour **124 952 / 233 280 coupures** (53,6 %). Ajouter le lien entre les dernières/premières barres, calculé au centre global mais sans recalculer les comptes locaux, échoue encore **46 744 fois** (20,0 %).
+
+Exemple : niveaux `0,0,1 | 1,1,2` et poids `1,1,1 | 1,1,2`. Le centre global vaut 1. Le vrai trajet traverse une fois malgré le plateau, le simple compteur d'intervalles en voit zéro, et la somme des deux comptes à centres locaux en voit deux. Pour imbriquer : conserver les moments nécessaires au centre global et une représentation qui permet d'interroger les traversées à ce niveau ; gérer explicitement les plateaux aux raccords. Ce n'est pas une preuve de performance prédictive. [Protocole](PROTOCOL.md) · [Code](check.py) · [Résultats](results.json) · [Test D1](../20261216_d1_weighted_center_excursions/REPORT.md).
