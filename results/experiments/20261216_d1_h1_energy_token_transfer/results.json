@@ -1,0 +1,200 @@
+{
+  "utc_precheck": {
+    "2019-01-02": {
+      "correct": 7,
+      "missing_rejected": true,
+      "uses_future": false,
+      "wrong_clock": 100
+    },
+    "2020-03-08": {
+      "correct": 7,
+      "missing_rejected": true,
+      "uses_future": false,
+      "wrong_clock": 100
+    },
+    "2021-11-07": {
+      "correct": 7,
+      "missing_rejected": true,
+      "uses_future": false,
+      "wrong_clock": 100
+    }
+  },
+  "train": 365,
+  "quartiles": [
+    2.1166085920721467,
+    5.424110917233401,
+    10.801254752741432
+  ],
+  "test": {
+    "1": {
+      "test": 729,
+      "blocks": 53,
+      "twin_ba": 51.377075586734314,
+      "report": {
+        "ratio_frozen": {
+          "exact": 0.299039780521262,
+          "ordinal_brier": 0.20208247153759928,
+          "delta_ci": [
+            0,
+            0
+          ],
+          "delta_vs_lag_ci": [
+            -0.0033705569580890497,
+            0.0019565334532452103
+          ],
+          "changed_vs_ratio": 0
+        },
+        "concentration_frozen": {
+          "exact": 0.27023319615912206,
+          "ordinal_brier": 0.2060160971054574,
+          "delta_ci": [
+            0.00015915643530695615,
+            0.007766111697759224
+          ],
+          "delta_vs_lag_ci": [
+            -0.0016100749902193958,
+            0.008167936815031552
+          ],
+          "changed_vs_ratio": 501
+        },
+        "lag24_frozen": {
+          "exact": 0.32098765432098764,
+          "ordinal_brier": 0.20274910586031347,
+          "delta_ci": [
+            -0.00195653345324521,
+            0.00337055695808905
+          ],
+          "delta_vs_lag_ci": [
+            0,
+            0
+          ],
+          "changed_vs_ratio": 434
+        },
+        "ratio_online": {
+          "exact": 0.32510288065843623,
+          "ordinal_brier": 0.2004488267458291,
+          "delta_ci": [
+            0,
+            0
+          ],
+          "delta_vs_lag_ci": [
+            -0.0034679621823086285,
+            0.0012259600128732358
+          ],
+          "changed_vs_ratio": 0
+        },
+        "concentration_online": {
+          "exact": 0.2908093278463649,
+          "ordinal_brier": 0.2021292732289394,
+          "delta_ci": [
+            -0.0005344915792158009,
+            0.0037606899663846123
+          ],
+          "delta_vs_lag_ci": [
+            -0.002883736470198869,
+            0.003804927176375245
+          ],
+          "changed_vs_ratio": 238
+        },
+        "lag24_online": {
+          "exact": 0.3388203017832647,
+          "ordinal_brier": 0.2015603751647652,
+          "delta_ci": [
+            -0.0012259600128732356,
+            0.0034679621823086298
+          ],
+          "delta_vs_lag_ci": [
+            0,
+            0
+          ],
+          "changed_vs_ratio": 276
+        }
+      }
+    },
+    "2": {
+      "test": 730,
+      "blocks": 53,
+      "twin_ba": 56.403251195737724,
+      "report": {
+        "ratio_frozen": {
+          "exact": 0.30684931506849317,
+          "ordinal_brier": 0.20097059791639751,
+          "delta_ci": [
+            0,
+            0
+          ],
+          "delta_vs_lag_ci": [
+            -0.007052015465738403,
+            -0.001544516234267148
+          ],
+          "changed_vs_ratio": 0
+        },
+        "concentration_frozen": {
+          "exact": 0.23013698630136986,
+          "ordinal_brier": 0.2076148235523593,
+          "delta_ci": [
+            0.0029525144426315723,
+            0.01040379784465494
+          ],
+          "delta_vs_lag_ci": [
+            -0.001837776241003351,
+            0.006539876328886564
+          ],
+          "changed_vs_ratio": 449
+        },
+        "lag24_frozen": {
+          "exact": 0.27808219178082194,
+          "ordinal_brier": 0.2052583535305568,
+          "delta_ci": [
+            0.001544516234267148,
+            0.007052015465738403
+          ],
+          "delta_vs_lag_ci": [
+            0,
+            0
+          ],
+          "changed_vs_ratio": 398
+        },
+        "ratio_online": {
+          "exact": 0.32054794520547947,
+          "ordinal_brier": 0.19909765333160812,
+          "delta_ci": [
+            0,
+            0
+          ],
+          "delta_vs_lag_ci": [
+            -0.004506266633844657,
+            0.0002677210293867549
+          ],
+          "changed_vs_ratio": 0
+        },
+        "concentration_online": {
+          "exact": 0.2808219178082192,
+          "ordinal_brier": 0.20183692698973146,
+          "delta_ci": [
+            -0.000035524254732666907,
+            0.005684170210508833
+          ],
+          "delta_vs_lag_ci": [
+            -0.0028928386007861188,
+            0.004106708389009485
+          ],
+          "changed_vs_ratio": 240
+        },
+        "lag24_online": {
+          "exact": 0.29315068493150687,
+          "ordinal_brier": 0.20129830776227925,
+          "delta_ci": [
+            -0.00026772102938675486,
+            0.004506266633844658
+          ],
+          "delta_vs_lag_ci": [
+            0,
+            0
+          ],
+          "changed_vs_ratio": 309
+        }
+      }
+    }
+  }
+}
