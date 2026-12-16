@@ -1,0 +1,3 @@
+# WORLD — Décembre DVOL, tranches hebdomadaires
+
+Avant requête : repartir du gel 4 971 h (SHA256 `1ca9f55c60f3459d18c5885a466c579420f0d3d4a747fa2602d72f465fa6e049`). Tester cinq intervalles UTC préfixés, 1–8, 8–15, 15–22, 22–29 et 29–31 décembre 2021, fin ultime 31 à 22 h UTC. Résolution 3600, source [Deribit](https://docs.deribit.com/api-reference/market-data/public-get_volatility_index_data). Comparer exact aux bornes contiguës et au gel sur tout chevauchement, exclure les conflits, vérifier ordre horaire et forme OHLC. Aucun score, aucune interpolation, aucune donnée au-delà des bougies clôturées strictement avant 2022. La présence dans un export actuel ne vaut pas preuve de réception en 2021. Ne publier que code, couverture et empreintes.
