@@ -1,0 +1,6 @@
+# VALID · Préenregistrement : l’ordre des barrières est-il noyé par la marge ?
+
+Audit ciblé du [parent H+1](../20261216_h1_excursion_barrier_order/REPORT.md), sans ajuster de modèle. Il n'avait trouvé aucune différence de décision entre ordre, désordre et témoin inverse. Établir si le supplément de probabilité de l’ordre est trop petit pour atteindre la marge du bras sans ordre, et si ce supplément améliore la Brier sur le seul support où les deux barrières sont touchées. La cible, le seuil historique, les cohortes 2020/21 et le chargeur ne changent pas.
+
+- Dans les cas doublement touchés, mesurer la médiane de la marge absolue au seuil et du changement de probabilité, rapport de ces quantités par cas (médiane et p95), effet du changement vers/loin du seuil, nombre d'égalités. Si appliquer le supplément au seuil ne change aucune direction, aucun score converti n’est revendiqué. A titre diagnostique uniquement, rapporter si un seuil à ±0,005 ou ±0,01 du seuil natif séparerait les deux sorties **sans choisir de seuil sur les labels** ; ne pas évaluer ces seuils en précision.
+- Comparer sur les mêmes cas Brier de CUT, sans ordre, ordre réel et inversé, et delta apparié par bootstrap mensuel (4 000 blocs, graine 20261216). Rapporter support et les deux années, pas de réentraînement, pas de réserve. Un CPU, plafond 60 secondes.
