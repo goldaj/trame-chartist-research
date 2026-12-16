@@ -1,0 +1,2 @@
+# WORLD — Équivalents futures et options sur argent
+Contrôle documentaire : COMEX 084691, observations 26 janvier et 2 février 2021 dans les éditions CFTC déjà qualifiées en futures seuls. Recalculer les variations des positions normalisées et de l'intérêt ouvert avec la version désagrégée futures+options, contrôler les valeurs de janvier reconstruisibles par la colonne de différences avec la version legacy lorsque les définitions coïncident (pas de réconciliation pour les gestionnaires). Aucun fit ni données réservées.
