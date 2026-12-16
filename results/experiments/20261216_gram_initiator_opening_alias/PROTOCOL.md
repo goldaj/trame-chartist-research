@@ -1,0 +1,8 @@
+# GRAM · Protocole avant énumération : initiateur et ouverture de position
+
+Question : pour un contrat optionnel unique, peut-on certifier le signe du flux **d’ouvertures initiées** si on connaît le côté initiateur et le changement d’intérêt ouvert ? Ce n’est ni le delta net du marché ni une prévision. Il s’agit d’un test de représentation, complémentaire au split call/put.
+
+- Fixture exhaustive : suites de quatre échanges unitaires, huit états locaux (initiative acheteur/vendeur, acheteur ouvre/ferme, vendeur ouvre/ferme), stock initial supposé assez grand pour que chaque suite soit réalisable avec contreparties distinctes. Pas de prix ni de données réelles.
+- Cible : somme des +1 pour initiateur acheteur qui ouvre, −1 pour initiateur vendeur qui ouvre et 0 sinon ; évaluer le signe (neutre compris) seulement s’il est constant dans la classe de signature.
+- Comparer : côtés initiateurs seuls ; côtés + OI net ; côtés + variation OI à chaque opération ; témoin avec même inventaire des variations individuelles mais ordre non conservé ; contrôle positif où le statut d’ouverture est donné. Dénominateur commun 4096 ; rapporter classes et cas certifiés, cas compatibles avec des signes opposés, vérifier que les certificats grossiers impliquent les fins et que le positif est complet. Exemple test : initiateur acheteur et OI inchangé peut ouvrir si le vendeur ferme, ou fermer si le vendeur ouvre.
+- Test de causalité : les préfixes ne doivent pas changer avec le suffixe ; les signatures d’OI net concernent uniquement un bloc déjà terminé. Aucun horizon de marché, aucun fit, aucune réserve.
