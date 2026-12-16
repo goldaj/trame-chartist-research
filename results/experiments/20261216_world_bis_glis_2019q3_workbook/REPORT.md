@@ -1,0 +1,9 @@
+# WORLD · Retrouvé un millésime GLI dollar pour septembre 2019
+
+Le [classeur d’annexe de la Revue trimestrielle BRI du 1er mars 2020](https://www.bis.org/publications/qr-202003) est accessible dans la [copie ZIP de l’éditeur](https://www.bis.org/publications/qr/r-qt2003-stats.zip). Dans `bis_statistics_charts/QR_StatAnnexE_GLI.xlsx`, la ligne 86 du graphique E.1 donne **+5,690 % sur un an** pour le crédit en dollars aux non-banques hors États-Unis, avec **+6,000 %** sur les prêts et **+5,402 %** sur les titres. Le graphique E.4, ligne 86, décompose l’encours en 5,838645 et 6,236547 milliers de milliards USD, soit un total calculé de **12,075192**.
+
+Ce classeur réévalue également juin 2019 : **+4,222 %** annuel et environ **11 908,83 Md USD**, contre **+3,9 %** et **11 929 Md USD** dans le [bulletin paru en décembre](../20261216_world_bis_glis_2019_bulletin/REPORT.md). C’est une différence de millésime, pas un nouveau flux annoncé en juin. Ne pas remplacer rétroactivement l’ancien chiffre. E.3 donne un autre périmètre, en particulier les titres des emprunteurs non financiers : ne pas sommer ses lignes EUR/JPY pour fabriquer le pendant du total USD E.4.
+
+Ce millésime peut être intégré **au plus tôt le 2 mars 2020 UTC** sous la convention de lendemain, pas le 22 janvier, date du [communiqué bancaire IBS](https://www.bis.org/publications/202001-commentary-ibs-gli), ni le 21 février marqué dans l’archive ZIP. Il ne prouve pas l’absence d’un millésime GLI plus ancien. Les trois devises sur un périmètre identique ne sont pas encore disponibles pour ce trimestre. Aucun backtest, réserve fermée.
+
+Reproductibilité : SHA-256 ZIP `c07fddbf4fdf164000e069dca614756140b0b80a19e7ce1771a43600f759b747`. Lire les cellules B86–D86 de E.1 et C86–D86 de E.4, avec `openpyxl` en mode lecture seule et `data_only=True`, et vérifier A86 = 2019-09-30 sur les deux feuilles. Les lignes 84 et 85 sont les trimestres précédents.
