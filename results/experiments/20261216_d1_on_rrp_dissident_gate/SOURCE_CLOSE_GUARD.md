@@ -1,0 +1,3 @@
+# Précision de filtrage avant calcul
+
+L'archive officielle ne renseigne pas `releaseTime` pour 680 des résultats Overnight Reverse Repo; demander 12:45 sélectionnerait seulement un sous-ensemble récent. Garder la clôture opérationnelle 13:15 ET avec Treasury / Overnight / Reverse Repo / Results, preuve de distinction des tests de 10:00 : ce filtre donne 751 dates distinctes avec 751 opérations, et les 4/4 montants repères concordent avec FRED. L'ouverture ne devient pas un critère d'admission. La borne au lendemain UTC reste inchangée. Aucun score n'a été calculé.
