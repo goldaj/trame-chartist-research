@@ -1,0 +1,5 @@
+# H+1 — Corps de bougies entrelacés : la direction du dernier croisement aide-t-elle ?
+
+Sur 12 heures terminées à t−2h au plus tard, tester les paires de corps séparées de deux heures. Un croisement exige l'alternance stricte des quatre extrémités (pas de contact et pas de corps emboîtés). Même bilan directionnel et même nombre de croisements plafonné à trois ; ajouter le signe du dernier corps qui traverse, en réservant le neutre à l'absence. Témoin : rotation causale de quatre positions de la séquence des croisements signés (mêmes nombres exacts d'occurrences et de signes, temps de clôture du bloc inchangé). Fixture avec deux croisements de signes opposés. Ne régler ni le pas ni les bornes sur le test. Comparer à CUT identique et au compteur sans ordre, même cohorte.
+
+Parent e7f10f315261c42d0c0324501eac38d6bacb5002, chargeur 10c6180e85ec6d893f128f902da9568d4825835b. Ajustement des résidus après clôture, mémoire 30 jours et repli d'origine. TRAIN puis 2020/21 entiers, réserve 2022–26 fermée. Précision directionnelle équilibrée, Brier, corrections et dégradations, IC mensuels. Test exploratoire, aucun ordre, aucun prix publié.
