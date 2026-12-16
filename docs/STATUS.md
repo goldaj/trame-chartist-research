@@ -8,6 +8,10 @@ La recherche TRAME est réactivée dans un seul volet Dot, qui alterne BTC H+1/J
 
 - [GEN-ROUTER-1](../results/experiments/20261216_trame_genetic_router_btc_j1/REPORT.md) : **BTC J+1 exploratoire**, génétique et hasard 55,437 % contre TWIN 56,317 % sur les mêmes 731 jours (0 correction, 7 nouvelles erreurs). Même l'oracle du menu est sous 60 % (58,275 %), donc pas de gain à augmenter le seul budget de recherche sur ces experts.
 
+- [GEN-SEG-0](../results/experiments/20261216_trame_genetic_segmentation_pilot/REPORT.md) : recherche génétique sur les frontières du token, **simulation uniquement**. +0,72 et +1,56 point face au hasard ; le seuil de +1 point sur les deux lots n’est pas franchi.
+
+- [ETHDAY-FEEDBACK-H1](../results/experiments/20261216_trame_h1_ethbtc_day_feedback/REPORT.md) : token ETH/BTC quotidien et apprentissage après clôture, **54,55 % contre 55,31 % pour CUT** sur 17 520 heures. Pas de nouveau signal retenu.
+
 ## 10 décembre : reprise H+1 et J+1
 
 - **Priorité du 11 décembre :** [diagnostic du plateau et prochaine stratégie](../research/token_grammar/PRIORITE_SORTIE_PLATEAU_20261211.md). H+1 : tester l’apport de données réellement distinctes ; J+1 : corriger sélectivement les erreurs du repère, sur validation chronologique stricte.
