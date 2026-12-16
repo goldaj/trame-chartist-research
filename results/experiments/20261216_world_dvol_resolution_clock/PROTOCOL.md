@@ -1,0 +1,5 @@
+# WORLD · Protocole avant réagrégation de DVOL
+
+Comparer les bougies horaires officielles de [l’export déjà vérifié](../20261216_world_dvol_api_grid/REPORT.md) pour le 1er avril 00:00 UTC au 3 avril 00:00 UTC incluse, avec les bougies Deribit 12 h (43200) et journalières (1D) demandées sur les mêmes bornes. Cache horaire SHA-256 113b990720b00841a2d0a7a4efc85bd85495167197e66439cfe9c231a8ef2dba. Si cache indisponible, refaire uniquement l’export étroit, relever l’empreinte et différencier le nouveau paquet du premier. Pas de connexion ni accès hors période.
+
+Candidats d’alignement : même étiquette pour la première heure du bloc, ou étiquette sur dernière heure du bloc, ou étiquette à la coupure suivante. Sur blocs complets uniquement, comparer les quatre composantes reconstituées et les seules clôtures, tolérance absolue 1e-8. Relever bornes, trous, continuation, duplications et empreinte. Une égalité entre exports établit seulement une convention relative, pas l’heure de publication en 2021 ni la version effectivement reçue. Aucun score ni redistribution brute. Un CPU, un processus borné.
