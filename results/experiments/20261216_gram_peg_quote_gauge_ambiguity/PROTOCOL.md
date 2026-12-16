@@ -1,0 +1,3 @@
+# GRAM — Ambiguïté de la jambe stablecoin sans cotation USD
+
+Avant calcul : logs synthétiques entiers des deux émissions stablecoin A/B et de BTC en USD. Les tokens A/B, BTC/A et BTC/B sont uniquement des différences. Énumérer tous les triplets dans [-4,4] et regrouper selon : (i) seul A/B ; (ii) triangle entier sans USD ; (iii) triangle et une jambe USD. Compter les classes où le signe absolu de A et/ou de B reste ambigu ; prouver que le triangle ne fixe pas le décalage commun et qu’une jambe USD suffit si horaire apparié. Tester séparément l’invariance sous translation des logs. Aucun ajustement ou exposition au marché. Le support borné synthétique peut forcer artificiellement des signes aux bords ; l’indiquer.
