@@ -1,0 +1,2 @@
+# WORLD — Les marges CME comme couche séparée des positions et du prix
+Audit pré-2022 sur le changement de marge argent COMEX SI aux dates 29 janvier, 1 et 2 février 2021. Lire l'historique CME par date et rang de contrat, vérifier variation en ratio, comparer au jour de la communication CFTC et au jour de référence des positions. Ne pas traiter la date métier de la grille CME comme première réception ni tirer une conclusion causale. Exclure dérivés à autres tailles, pas de nouveau backtest ni réserve.
