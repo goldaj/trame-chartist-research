@@ -1,0 +1,467 @@
+{
+  "days": {
+    "2020-10-08": {
+      "origins": 20,
+      "exact_duplicate_metrics": 288
+    },
+    "2020-10-15": {
+      "origins": 20,
+      "exact_duplicate_metrics": 288
+    },
+    "2020-10-22": {
+      "origins": 17,
+      "exact_duplicate_metrics": 278
+    },
+    "2020-11-08": {
+      "origins": 20,
+      "exact_duplicate_metrics": 288
+    },
+    "2020-11-15": {
+      "origins": 18,
+      "exact_duplicate_metrics": 277
+    },
+    "2020-11-22": {
+      "origins": 20,
+      "exact_duplicate_metrics": 288
+    },
+    "2020-12-05": {
+      "origins": 20,
+      "exact_duplicate_metrics": 288
+    },
+    "2020-12-08": {
+      "origins": 20,
+      "exact_duplicate_metrics": 288
+    },
+    "2020-12-11": {
+      "origins": 20,
+      "exact_duplicate_metrics": 288
+    },
+    "2020-12-15": {
+      "origins": 20,
+      "exact_duplicate_metrics": 288
+    },
+    "2020-12-19": {
+      "origins": 20,
+      "exact_duplicate_metrics": 288
+    },
+    "2020-12-22": {
+      "origins": 20,
+      "exact_duplicate_metrics": 288
+    },
+    "2021-05-05": {
+      "origins": 20,
+      "exact_duplicate_metrics": 288
+    },
+    "2021-05-08": {
+      "origins": 20,
+      "exact_duplicate_metrics": 288
+    },
+    "2021-05-11": {
+      "origins": 20,
+      "exact_duplicate_metrics": 288
+    },
+    "2021-05-15": {
+      "origins": 20,
+      "exact_duplicate_metrics": 288
+    },
+    "2021-05-19": {
+      "origins": 18,
+      "exact_duplicate_metrics": 285
+    },
+    "2021-05-22": {
+      "excluded": "metric date, cadence or quantity"
+    }
+  },
+  "matched_train_n": 113,
+  "groups": {
+    "2020": {
+      "cut": {
+        "n": 120,
+        "ba": 0.5914905450500556,
+        "brier": 0.24389335165643858,
+        "repairs": 0,
+        "harms": 0,
+        "delta_cut_ci95": [
+          0,
+          0
+        ]
+      },
+      "price_volume": {
+        "n": 120,
+        "ba": 0.5450500556173526,
+        "brier": 0.2412889438197121,
+        "repairs": 10,
+        "harms": 15,
+        "delta_cut_ci95": [
+          -0.07602339181286544,
+          -0.013213981244671769
+        ]
+      },
+      "oi60": {
+        "n": 120,
+        "ba": 0.5622914349276975,
+        "brier": 0.23753922957236898,
+        "repairs": 10,
+        "harms": 13,
+        "delta_cut_ci95": [
+          -0.09433962264150941,
+          0.03795876475942387
+        ]
+      },
+      "oi90": {
+        "n": 120,
+        "ba": 0.5461624026696329,
+        "brier": 0.240316445883682,
+        "repairs": 8,
+        "harms": 13,
+        "delta_cut_ci95": [
+          -0.08333333333333326,
+          -0.005656108597285048
+        ]
+      },
+      "perm": {
+        "n": 120,
+        "ba": 0.5622914349276975,
+        "brier": 0.24152557608489117,
+        "repairs": 10,
+        "harms": 13,
+        "delta_cut_ci95": [
+          -0.057644110275689275,
+          -0.0008417508417508657
+        ]
+      }
+    },
+    "2021": {
+      "cut": {
+        "n": 96,
+        "ba": 0.5375874125874126,
+        "brier": 0.2401170384909634,
+        "repairs": 0,
+        "harms": 0,
+        "delta_cut_ci95": [
+          0,
+          0
+        ]
+      },
+      "price_volume": {
+        "n": 96,
+        "ba": 0.5603146853146853,
+        "brier": 0.24402945364252826,
+        "repairs": 9,
+        "harms": 7,
+        "delta_cut_ci95": [
+          -0.04464285714285715,
+          0.088095238095238
+        ]
+      },
+      "oi60": {
+        "n": 96,
+        "ba": 0.6118881118881119,
+        "brier": 0.23912559027494254,
+        "repairs": 14,
+        "harms": 7,
+        "delta_cut_ci95": [
+          0.02579281183932336,
+          0.12672045562411005
+        ]
+      },
+      "oi90": {
+        "n": 96,
+        "ba": 0.5716783216783217,
+        "brier": 0.24339554535547556,
+        "repairs": 11,
+        "harms": 8,
+        "delta_cut_ci95": [
+          -0.04419191919191917,
+          0.11956521739130432
+        ]
+      },
+      "perm": {
+        "n": 96,
+        "ba": 0.5620629370629371,
+        "brier": 0.24438450764268885,
+        "repairs": 10,
+        "harms": 8,
+        "delta_cut_ci95": [
+          -0.04419191919191917,
+          0.0968181818181818
+        ]
+      }
+    },
+    "pooled": {
+      "cut": {
+        "n": 216,
+        "ba": 0.5655231560891938,
+        "brier": 0.2422149902495607,
+        "repairs": 0,
+        "harms": 0,
+        "delta_cut_ci95": [
+          0,
+          0
+        ]
+      },
+      "price_volume": {
+        "n": 216,
+        "ba": 0.5532590051457975,
+        "brier": 0.2425069481854082,
+        "repairs": 19,
+        "harms": 22,
+        "delta_cut_ci95": [
+          -0.051936697600743625,
+          0.028855755894590752
+        ]
+      },
+      "oi60": {
+        "n": 216,
+        "ba": 0.5854202401372213,
+        "brier": 0.23824427877351279,
+        "repairs": 24,
+        "harms": 20,
+        "delta_cut_ci95": [
+          -0.036849192834440894,
+          0.07259194007365245
+        ]
+      },
+      "oi90": {
+        "n": 216,
+        "ba": 0.5576329331046312,
+        "brier": 0.24168493453781248,
+        "repairs": 19,
+        "harms": 21,
+        "delta_cut_ci95": [
+          -0.05353975525161971,
+          0.03960519541975209
+        ]
+      },
+      "perm": {
+        "n": 216,
+        "ba": 0.5625214408233276,
+        "brier": 0.24279621233280124,
+        "repairs": 20,
+        "harms": 21,
+        "delta_cut_ci95": [
+          -0.040625572449166536,
+          0.036814608154563826
+        ]
+      }
+    }
+  },
+  "archive_checksums": [
+    [
+      "2020-10-08",
+      "metrics",
+      "ok",
+      "57ac3d0dfe5a04694fa0eb4e40a6ca734748f63afb10ec61ad49d0adf2418437"
+    ],
+    [
+      "2020-10-08",
+      "klines",
+      "ok",
+      "aa0c1462742ba8622c7ae9604f0fd97e4d4d7b771bee501c8411d64ed558dccb"
+    ],
+    [
+      "2020-10-15",
+      "metrics",
+      "ok",
+      "97f559f60ee7845ccd0a2fc95ab5a49851d587cefb04f31c9f7264ba266371fa"
+    ],
+    [
+      "2020-10-15",
+      "klines",
+      "ok",
+      "95a9c936c60410ef1c5bfe1be359935d019e51bd9cc364ea750be2b30a1abb29"
+    ],
+    [
+      "2020-10-22",
+      "metrics",
+      "ok",
+      "0ccb8a519ca0a7f99f6fa686f4db032b0ddb63e992edbead36905c56fd2781f3"
+    ],
+    [
+      "2020-10-22",
+      "klines",
+      "ok",
+      "cc7ecfba80decc3e80853c5a4be1c7e44780d28232983cb1acb201a08d8e8c77"
+    ],
+    [
+      "2020-11-08",
+      "metrics",
+      "ok",
+      "bed59fdfdbdc694889cdc60de1d18e8d7fd7625c5282784ad92fcd3e32275a10"
+    ],
+    [
+      "2020-11-08",
+      "klines",
+      "ok",
+      "fcde654ab52033433dc81543deb7a6297df01c0c0e66fb081e85754159d86d99"
+    ],
+    [
+      "2020-11-15",
+      "metrics",
+      "ok",
+      "0f76d61b2073722765f880735767b766f3d9a2769ce1a7dd7b7156dc78519ba7"
+    ],
+    [
+      "2020-11-15",
+      "klines",
+      "ok",
+      "17e55af2133cadd241bc449d9aa315c79b02790ffcc909998854a1036051bb12"
+    ],
+    [
+      "2020-11-22",
+      "metrics",
+      "ok",
+      "d4938c72b771021f61a52e3eeb228422a6c337b528891cfd6ea88f97796cb3bc"
+    ],
+    [
+      "2020-11-22",
+      "klines",
+      "ok",
+      "f30d005c15fb65dbef44f83fa2c0d2babf1aa4bf747d79435b74e0bf06d9b45b"
+    ],
+    [
+      "2020-12-05",
+      "metrics",
+      "ok",
+      "12c78c1a7804a7a4527c7cd64ae5ae1be5fde6e15971600d81ac96cc8b4622c5"
+    ],
+    [
+      "2020-12-05",
+      "klines",
+      "ok",
+      "c8dcf6ecf820b2caeac669c86c5534cb10861c3c8b38d761d35cc8bbe6310641"
+    ],
+    [
+      "2020-12-08",
+      "metrics",
+      "ok",
+      "ce264a0b92568d9329bd34d08749e896e7bcf044a7ea401ff1e82c3e70097047"
+    ],
+    [
+      "2020-12-08",
+      "klines",
+      "ok",
+      "34bd82f3bfe3337e18fc87eeb48c615c0378ac7bf8c23ca7f154de0b7a47d5de"
+    ],
+    [
+      "2020-12-11",
+      "metrics",
+      "ok",
+      "130c32433ba36cccef996e35c2019bac64782b146f9afd219af1715fbb4554fd"
+    ],
+    [
+      "2020-12-11",
+      "klines",
+      "ok",
+      "d9ac78aa9f8e64c5ffb0f13dc50c40b50e0dced41644b6fc57c051cbc8ce2911"
+    ],
+    [
+      "2020-12-15",
+      "metrics",
+      "ok",
+      "3ce8b719b89b69065c71ffed15d76d34ed5c6d8c2b0af4fa5735d58ebd7ecc7f"
+    ],
+    [
+      "2020-12-15",
+      "klines",
+      "ok",
+      "5fd6bb1a7ce7567898f4dcd25b9284ba88600e24ab70a43d03308f527d268562"
+    ],
+    [
+      "2020-12-19",
+      "metrics",
+      "ok",
+      "6d6a984f291c1bbed1aaa6baa3f2b97af7be1b1fd7d38d07fb225b8a1e53f733"
+    ],
+    [
+      "2020-12-19",
+      "klines",
+      "ok",
+      "43f3896ece8c104b55311dc21386831e1f9688fe63a5ee619ae3a5c214f51619"
+    ],
+    [
+      "2020-12-22",
+      "metrics",
+      "ok",
+      "c9b53dae23535cedf1ec48128ecbbe5f4e944972b32d5673870ddba4a5792815"
+    ],
+    [
+      "2020-12-22",
+      "klines",
+      "ok",
+      "46193ef81255af6083de5ee4a73daa153bdaf2158ca6766ae4e9f18c203b2131"
+    ],
+    [
+      "2021-05-05",
+      "metrics",
+      "ok",
+      "fc2d7ec3bdb78dfb60fb950d187fc5baeb6e3bb51b3eb693d5dde0cc2378fd1d"
+    ],
+    [
+      "2021-05-05",
+      "klines",
+      "ok",
+      "b457776db548dc0cfc4e4b24f74e5f6a3856ea36c54cdca723fcab041615b2fc"
+    ],
+    [
+      "2021-05-08",
+      "metrics",
+      "ok",
+      "cac509bdb0f1103ddf5735039f4fd222ba806f3f614fda165c8cb42cb3e71d4e"
+    ],
+    [
+      "2021-05-08",
+      "klines",
+      "ok",
+      "d2b824138e72c1859d8445e5c0bccf2c244f24c52deb5af8bf10c7f1766c79d3"
+    ],
+    [
+      "2021-05-11",
+      "metrics",
+      "ok",
+      "67c80e04214ed941996a06befd5a084216c6e0126f50ec8cfd00b1bf10f25f85"
+    ],
+    [
+      "2021-05-11",
+      "klines",
+      "ok",
+      "6166961a81963c331ec611a633119dab13cbe1c6b0d7650bc2de405da6bbd904"
+    ],
+    [
+      "2021-05-15",
+      "metrics",
+      "ok",
+      "d67b81a956e4ee3945bad904f1875505a9569061ca661f38347435e9b4513d62"
+    ],
+    [
+      "2021-05-15",
+      "klines",
+      "ok",
+      "c2da7ddb5f48e1ab2231d4061e6b86bb572d40856171b8d95cc134f6190862dc"
+    ],
+    [
+      "2021-05-19",
+      "metrics",
+      "ok",
+      "a52248674b4789b3cfb94a1138d48dbaf8b6ad27259c42db5c6a2d0de5f86b58"
+    ],
+    [
+      "2021-05-19",
+      "klines",
+      "ok",
+      "734db43a7d1a14c84ee332336f73e51528c42151bb65db8a46e61f709599f876"
+    ],
+    [
+      "2021-05-22",
+      "metrics",
+      "ok",
+      "216ff98397fff78b41cf92cbeb0fa597f345bb2a71d8c5a2c96a9a385e09c7e8"
+    ],
+    [
+      "2021-05-22",
+      "klines",
+      "ok",
+      "e6e3935340f7c91927672f7c62eb680d3954205d09502d33604db7f7349e674e"
+    ]
+  ]
+}
