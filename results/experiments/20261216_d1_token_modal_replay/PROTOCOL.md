@@ -1,0 +1,3 @@
+# D1 — Rejouer le test de l’apprentissage d’amplitude au pas journalier
+
+Reprendre exactement le test H1 du décodage marginal ou modal du token à trois amplitudes mais sur J+1 et TWIN. Figer les terciles d'amplitude à partir des données TRAIN du repère quotidien. Pour les deux familles (compteur global par direction, contexte du dernier token), distinguer figé vs mettre à jour seulement après la clôture, et garder la marginale directionnelle identique à TWIN. Tester précision du token exact, sens modal, réparations/dégradations, et plafond oracle sur les mêmes jours 2020/21. Contrôle du futur, marqueur UTC et aucune réserve, une CPU 60s. Aucun choix selon les résultats H1.
