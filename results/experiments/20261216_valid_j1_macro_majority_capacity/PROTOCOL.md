@@ -1,0 +1,3 @@
+# Protocole VALID · Les fenêtres macro agrandissent-elles le petit menu J+1 ?
+
+Joindre les seuls [agrégats de la majorité](../20261216_valid_j1_majority_menu_ceiling/results.json) et [agrégats GLI ou adjudication](../20261216_valid_j1_macro_calendar_overlap/results.json) par année à mêmes origines et TWIN. Chaque oracle ne prend que les corrections de TWIN. Donner l’enveloppe inférieure et supérieure de l’union du poids des corrections, sans supposer de recouvrement, en additionnant les gains seulement comme borne haute. Si la macro n’ajoute aucune correction, l’union est connue exactement. Pas de nouveau fit ni score prospectif. Réserve fermée.
