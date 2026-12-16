@@ -6,6 +6,8 @@ La recherche TRAME est réactivée dans un seul volet Dot, qui alterne BTC H+1/J
 
 - [GEN-ROUTER-0](../results/experiments/20261216_trame_genetic_router_pilot/REPORT.md) : **pilote synthétique uniquement**. À 96 évaluations uniques pour chaque méthode, le génétique retrouve la règle injectée sur 9/16 graines contre 4/16 pour le hasard ; contrôle 72,57 % contre 71,18 %. En l'absence de signal différentiel, le gain de développement n'est pas conservé sur le contrôle. Pas de nouveau score BTC. Prochaine étape : routeur causal comparé au hasard et à une règle simple sur experts BTC déjà qualifiés et mêmes origines.
 
+- [GEN-ROUTER-1](../results/experiments/20261216_trame_genetic_router_btc_j1/REPORT.md) : **BTC J+1 exploratoire**, génétique et hasard 55,437 % contre TWIN 56,317 % sur les mêmes 731 jours (0 correction, 7 nouvelles erreurs). Même l'oracle du menu est sous 60 % (58,275 %), donc pas de gain à augmenter le seul budget de recherche sur ces experts.
+
 ## 10 décembre : reprise H+1 et J+1
 
 - **Priorité du 11 décembre :** [diagnostic du plateau et prochaine stratégie](../research/token_grammar/PRIORITE_SORTIE_PLATEAU_20261211.md). H+1 : tester l’apport de données réellement distinctes ; J+1 : corriger sélectivement les erreurs du repère, sur validation chronologique stricte.
