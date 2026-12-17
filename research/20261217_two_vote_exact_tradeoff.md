@@ -29,3 +29,20 @@ for repairs in (16,20,25,30,35):
             5*(185*(105+rd-hd)+178*(97+ru-hu)) >= 6*178*185]
     print(repairs,max(wins)[0])
 ```
+
+## Exact uniform-subset control
+
+A deliberately information-free selector uniformly chooses exactly k of the 69 eligible flips. For each of the four-cell count combinations in the replay above, the number of such subsets is the product of the four binomial coefficients (23 choose repairs_down, 12 choose repairs_up, 12 choose harms_down, 22 choose harms_up). Sum over the count combinations that reach 60%, then divide by (69 choose k). This is an exact static benchmark on the existing mask, not a significance test, a causal score, or an invitation to select k using 2021.
+
+| Activated flips | Subsets reaching 60% | All subsets | Fraction |
+|---:|---:|---:|---:|
+| 16 | 4059928950 | 1913212193400684 | 0.0002122% |
+| 24 | 165366263130660 | 2305629203680278840 | 0.007172% |
+| 32 | 8664656202223593 | 47249626017378270486 | 0.01834% |
+| 36 | 10624383429813517 | 52976853413424121454 | 0.02005% |
+| 40 | 4197236967867636 | 23720460024918645912 | 0.01769% |
+| 48 | 15578875364910 | 269807672771096460 | 0.005774% |
+| 55 | 231 | 154603005527328 | 1.494e-10% |
+| 56 | 0 | 38650751381832 | 0.000% |
+
+Over all 70 activation budgets the maximum is **0.02005% at k=36**. This control treats every candidate date as equally likely to be selected and preserves the exact four outcome classes, but does not model serial dependence. Use a prespecified calendar-block control for comparison with a particular causal route; do not compare this hindsight census with an out-of-sample confidence interval.
