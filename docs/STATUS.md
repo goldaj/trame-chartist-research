@@ -8,6 +8,15 @@ Les **60 % ne sont confirmés ni à H+1 ni à J+1**. La réserve 2022–2026 res
 - **H+1 :** le [découpage en paquets de minutes](../results/experiments/20261217_trame_h1_packet_burst_leave_one/REPORT.md) donne 53,36 % contre 53,81 % pour CUT sur les mêmes origines ; l’[entrelacement](../results/experiments/20261217_trame_h1_interleaved_minute_streams/REPORT.md) laisse CUT inchangé. Priorité : chercher des corrections que les experts actuels ne proposent pas, plutôt que réoptimiser leur sélection.
 - **Données :** l’[audit NY Fed du crédit des ménages](../research/macro/20261217_sce_credit_access_vintage_2017_2019.md) retrouve des dates de publication mais exclut les chiffres 2017 révisés d’une jointure historique. Aucun score n’est attribué à cette qualification.
 
+## Vérifications complémentaires du 17 décembre
+
+- **Historique BTC plus long, H+1.** Sur 17 540 heures communes, le modèle logistique fixé passe de 53,93 % avec 2017–2019 à 53,74 % avec 2012–2019. À nombre de lignes égal, son score est de 53,92 %. [Rapport](../results/experiments/20261217_trame_btc_training_window_h1/REPORT.md). Sur les 17 520 origines de CUT, la demi-vie de six mois fait 54,21 % contre 55,31 % pour CUT. L’écart de +0,29 point sur le seul logistique récent est incertain. [Pondération](../results/experiments/20261217_trame_btc_training_recency_h1/REPORT.md).
+- **Formes intrabougie.** À H+1, les contrastes de 4, 12 et 20 minutes font 55,30 % contre 55,31 % pour CUT, avec 75 corrections et 77 erreurs introduites. [Rapport](../results/experiments/20261217_trame_h1_haar_shape/REPORT.md). À J+1, les segments de durée variable et la concentration tardive des ruptures font 54,41 % contre 56,32 % pour TWIN, sur les mêmes 731 jours. [Rapport](../results/experiments/20261217_trame_d1_exit_rhythm/REPORT.md).
+- **Recherche génétique.** Les candidats des six graines ne font aucune bascule de CUT ; la recherche aléatoire à budget égal n’en produit pas non plus. Le résultat ne généralise pas aux autres espaces de grammaires. [Rapport](../results/experiments/20261217_trame_genetic_grammar_h1/REPORT.md).
+- **Qualité des données.** Une archive FINRA consolidée n’assure pas le même périmètre pour tous les ETF. Faute de versions et d’horodatages historiques vérifiables, aucun score n’est attribué à cette source. [Audit](../research/macro/20261217_finra_etf_facility_scope.md).
+
+Les résultats restent exploratoires et ne changent pas les seuils de confirmation. Ne pas optimiser à nouveau les mêmes demi-vies ni les mêmes échelles sur le lot 2020–2021. Priorité : une source ou une représentation nouvelle démontrant des corrections additionnelles face à un témoin causal, sur des dates appariées.
+
 ## 16 décembre : reprise dans un seul volet
 
 La recherche TRAME est réactivée dans un seul volet Dot, qui alterne BTC H+1/J+1, nouveaux langages chartistes, données qualifiées et sélection causale. Les anciennes tâches parallèles restent en pause. L'objectif de 60 % à chaque horizon et la réserve fermée 2022–2026 ne changent pas. Le rapport consolidé est quotidien à 8 h (Europe/Paris).
