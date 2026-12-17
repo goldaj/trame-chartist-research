@@ -21,3 +21,11 @@ a52248674b4789b3cfb94a1138d48dbaf8b6ad27259c42db5c6a2d0de5f86b58  2021-05-19
 ```
 
 A future retrospective pilot must deduplicate identical observations and quarantine conflicting timestamps, preserve missingness, and separate changes in native quantity from notional value (which can import price into the candidate signal). Do not use archive rows as proof of availability at create_time. Require an effective-dated clock/source document or separate the results as retrospective timing sensitivities, with an explicit conservative delay. No reserve data were opened.
+
+## Dated provider evidence
+
+- The [Binance derivatives changelog](https://developers.binance.com/en/docs/products/derivatives-trading-options/change-log) dates the launch of the USD-M *current* open-interest snapshot endpoint to 2019-12-19, and the addition of a timestamp field to that endpoint to 2020-05-14. Its 2020-07-22 notice for historical open interest is under **COIN-M**, not evidence for the USD-M metrics ZIP series.
+- Binance's [2020-06-01 historical-data announcement](https://www.binance.com/en/support/announcement/detail/360044357931) describes historical trades, not open-interest snapshots or these daily metrics files.
+- Binance's [2021-12-08 USD-M connector documentation revision](https://github.com/binance/binance-futures-connector-python/wiki/USDT-M-Futures/c2d8b5dae6d815c44c6cad46400a74b981480d38) explicitly attests the historical open-interest endpoint and listed a five-minute period plus a rolling 30-day window. That establishes documentation by this date; it neither proves the launch date nor equates historical API observations with the re-issued archive data. The distinction between observation timestamp and public reception remains unresolved for the early ZIPs.
+
+A future availability-qualified test could use a genuinely contemporaneous capture of the USD-M historical/statistics API and check exact field-level agreement with the archived dates, before deciding whether to reuse the archive. A new approved data source or a separately labelled retrospective test is preferable to silently assuming instantaneous availability.
