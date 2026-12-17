@@ -6,14 +6,23 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.preprocessing import StandardScaler
 
 root=Path(sys.argv[1])
-def load(folder,sha):
+def load(folder,sha,content_sha=None):
  f=root/folder/'private_predictions.npz'
- assert hashlib.sha256(f.read_bytes()).hexdigest()==sha
+ actual=hashlib.sha256(f.read_bytes()).hexdigest()
  z=np.load(f)
+ if actual!=sha:
+  # The public D1 TWIN metrics pin the logical array fingerprint.
+  # Verify keys, order and all array bytes rather than the NPZ container.
+  assert content_sha is not None
+  fp=hashlib.sha256()
+  for k in z.files:
+   fp.update(k.encode());fp.update(z[k].tobytes())
+  assert fp.hexdigest()==content_sha
+ print(f'{folder}: container_sha256={actual}',file=sys.stderr)
  assert (np.diff(z['t'])>0).all() and z['t'].max()<int(np.datetime64('2022-01-01','s').astype(int))
  return z
 h=load('exotic115','a23dff167ae199fe2df35e3f299819528f3eeed1ac97d9f0abc71e3b6bd81d01')
-d=load('daily39','2d4af7ac7a48a61535d20cfbdf9a91afc4b4d0ead9b939890443b84b005db383')
+d=load('daily39','2d4af7ac7a48a61535d20cfbdf9a91afc4b4d0ead9b939890443b84b005db383','9b43ac67c01ec84a4d53fdd4f680b07df83ead3fe0014b1d3eb5f09295ceb7a0')
 H=3600;DAY=24*H
 hs=h['cut']-h['prior'];he=h['min15']-h['prior']
 F=np.c_[hs,he,np.abs(hs),np.abs(he),(hs>0)!=(he>0)]
