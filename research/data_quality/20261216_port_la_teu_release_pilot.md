@@ -4,7 +4,13 @@ Follow-up to the [supply-chain availability audit](20261216_us_supply_chain_publ
 
 | Observation month | Dated port release | Total TEUs as published (rounded) | Time after month-end, calendar days |
 |---|---|---:|---:|
+| 2021-01 | [2021-02-17](https://portoflosangeles.org/references/2021-news-releases/news_021721_jan_teus) | 835,516 | 17 |
+| 2021-02 | [2021-03-16](https://portoflosangeles.org/references/2021-News-Releases/news_031621_Feb_TEUs) | 799,315 | 16 |
+| 2021-03 | [2021-04-14](https://portoflosangeles.org/references/2021-News-Releases/news_041421_MarchTEUs) | 957,599 | 14 |
+| 2021-04 | [2021-05-13](https://portoflosangeles.org/references/2021-News-Releases/news_051321_AprilVolume) | 946,966 | 13 |
+| 2021-05 | [2021-06-15](https://portoflosangeles.org/references/2021-news-releases/news_061521_onemillionteu) | 1,012,048 | 15 |
 | 2021-06 | [2021-07-14](https://portoflosangeles.org/references/2021-News-Releases/news_071421_JuneVolume) | 876,430 | 14 |
+| 2021-07 | [2021-08-17](https://portoflosangeles.org/references/2021-News-Releases/news_081721_JulyTEUs) | 890,800 | 17 |
 | 2021-08 | [2021-09-15](https://portoflosangeles.org/references/2021-News-Releases/news_091521_AugustTEUs) | 954,377 | 15 |
 | 2021-09 | [2021-10-19](https://portoflosangeles.org/references/2021-news-releases/news_101921_septteus) | 903,865 | 19 |
 | 2021-10 | [2021-11-18](https://portoflosangeles.org/references/2021-news-releases/news_111821_octteu) | 902,644 | 18 |
@@ -12,6 +18,6 @@ Follow-up to the [supply-chain availability audit](20261216_us_supply_chain_publ
 
 For the last three entries, the [retrospective port table](https://portoflosangeles.org/business/statistics/container-statistics/historical-teu-statistics-2021) has 903,864.60, 902,643.90 and 811,459.90, respectively, consistent with those published integers. That check does not justify substituting retrospective decimals for original release figures. The primary evidence establishes a dated public port release, not its intraday timestamp or that no earlier preview existed.
 
-A 14-day fixed lag would join four of five releases too early by 1, 5, 4 and 6 calendar days relative to these dates; the June observation matches the date but not a proven intraday timestamp. July's realized value is in the retrospective table, but its original public release date was not established in this pass. With only date evidence, the next midnight in America/Los_Angeles is a conservative availability rule (07:00 UTC for the Oct release and 08:00 UTC for the Nov and Dec releases). A BTC UTC-day origin should use the first eligible daily timestamp after that boundary. These historical totals are realized throughput, not the daily three-week forecasts published by The Signal.
+A 14-day fixed lag would join eight of eleven releases too early relative to the dated bulletins, by up to six days. The median dated lag was 16 calendar days (range 13–20). Where only publication date is established, use next midnight in America/Los_Angeles as the conservative time; a UTC-day BTC origin must be on or after that boundary. The release-year panel is not a forecast of the daily three-week estimates published by The Signal. December 2021's observation is not used as a pre-2022 publication.
 
-Next step: collect a longer run of dated releases and qualify revisions; keep two features separate (change in throughput and release-day event). Five releases do not support return scoring or threshold selection.
+Next step: collect a longer run of dated releases and qualify revisions; keep two features separate (change in throughput and release-day event). Eleven releases do not support return scoring or threshold selection.
