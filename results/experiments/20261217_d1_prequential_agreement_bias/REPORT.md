@@ -1,0 +1,7 @@
+# BTC J+1 — online residual correction after each new label
+
+Matched 731 monitor dates: TWIN **56.317%**, global online **50.111%**, four-state immediate **51.601%**, same state delayed one additional day **52.756%**. The intended update repairs 50 and harms 77 among 127 changed calls. Balanced-accuracy change −4.716 pp with paired week interval [−7.385,−2.251]; both calendar years down. Real-time labels hurt this particular residual adjustment; that does not rule out feedback learning generally.
+
+Use frozen TWIN score relative to its prior. Four states correspond to TWIN and archived price expert decision signs. A state increment is latest known label minus adjusted sigmoid score, accumulated alongside observation mass, with fixed decay 2^(−1/28) per eligible label. Add four times the state residual divided by observation mass plus eight to the forecast logit. Compare one state globally and the identical four-state update using labels delayed one extra day. For target close t, label time must be at most t−1d (t−2d for the delay witness). 365 calendar days in 2019 initialize the state, then update as labels close during 2020–21 without revising any past predictions. No hyperparameter search. Paired week bootstrap 1,000 draws, seed 172050.
+
+Run `python run.py INPUT_ROOT FROZEN_DAILY39_BANK.npz`; the logical bank hash and UTC origins are checked. No reserve data used. Do not retain.
