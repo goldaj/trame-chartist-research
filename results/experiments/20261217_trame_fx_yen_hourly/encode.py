@@ -1,6 +1,5 @@
 """Reproduce the exact pre-2022 FX input from the normalized H1 gzip member."""
-import csv,datetime as dt,gzip,hashlib,sys
-from decimal import Decimal, ROUND_HALF_UP
+import csv,datetime as dt,gzip,hashlib,sys,math
 from pathlib import Path
 src,dst=map(Path,sys.argv[1:3])
 start=dt.datetime(2017,1,1,tzinfo=dt.timezone.utc)
@@ -17,7 +16,9 @@ with gzip.open(src,'rt',encoding='utf-8-sig',newline='') as f:
   assert offset%3600==0 and (close-op).total_seconds()==3600
   i=offset//3600
   assert row['instrument_id']=='HISTDATA_USDJPY_BID_QUOTE' and v[i]==255
-  qty=(10000*(Decimal(row['close'])/Decimal(row['open'])-1)).to_integral_value(rounding=ROUND_HALF_UP)
+  x=10000*(float(row['close'])/float(row['open'])-1)
+  a=abs(x); lo=math.floor(a)
+  qty=int(math.copysign(lo+int(a-lo>=.5),x))
   v[i]=127+min(127,max(-127,int(qty)))
 h=hashlib.sha256(v).hexdigest()
 assert h=='d1a384fb0c65c0e67a11a36398f8a2910db4b50d39c35af7e6cf2ca9f19fa6e6',h
