@@ -1,5 +1,13 @@
 # État scientifique — 29/11/2026
 
+## 17 décembre : diagnostic du plafond sur des dates appariées
+
+Les **60 % ne sont confirmés ni à H+1 ni à J+1**. La réserve 2022–2026 reste fermée et les scores ci-dessous sont exploratoires.
+
+- **J+1 :** la [règle à deux votes](../results/experiments/20261217_trame_j1_shape_selector/REPORT.md) a franchi 60 % sur le lot déjà exploré de 2020, mais son [rejeu sans modification en 2021](../results/experiments/20261217_trame_j1_two_vote_replication/REPORT.md) donne 56,10 % contre 55,71 % pour TWIN, sur 363 jours. Le [rejeu avec mise à jour après révélation](../results/experiments/20261217_trame_j1_two_vote_online_feedback/REPORT.md) fait 55,41 %. Le [diagnostic des bascules](../results/experiments/20261217_trame_j1_two_vote_repair_capacity/REPORT.md) trouve 35 corrections disponibles et 34 erreurs introduites si l’on applique toutes les bascules ; 65,42 % représente un plafond avec les réponses, pas une prévision. Priorité : trouver un critère causal qui garde les bonnes bascules.
+- **H+1 :** le [découpage en paquets de minutes](../results/experiments/20261217_trame_h1_packet_burst_leave_one/REPORT.md) donne 53,36 % contre 53,81 % pour CUT sur les mêmes origines ; l’[entrelacement](../results/experiments/20261217_trame_h1_interleaved_minute_streams/REPORT.md) laisse CUT inchangé. Priorité : chercher des corrections que les experts actuels ne proposent pas, plutôt que réoptimiser leur sélection.
+- **Données :** l’[audit NY Fed du crédit des ménages](../research/macro/20261217_sce_credit_access_vintage_2017_2019.md) retrouve des dates de publication mais exclut les chiffres 2017 révisés d’une jointure historique. Aucun score n’est attribué à cette qualification.
+
 ## 16 décembre : reprise dans un seul volet
 
 La recherche TRAME est réactivée dans un seul volet Dot, qui alterne BTC H+1/J+1, nouveaux langages chartistes, données qualifiées et sélection causale. Les anciennes tâches parallèles restent en pause. L'objectif de 60 % à chaque horizon et la réserve fermée 2022–2026 ne changent pas. Le rapport consolidé est quotidien à 8 h (Europe/Paris).
