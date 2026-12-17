@@ -29,3 +29,10 @@ A future retrospective pilot must deduplicate identical observations and quarant
 - Binance's [2021-12-08 USD-M connector documentation revision](https://github.com/binance/binance-futures-connector-python/wiki/USDT-M-Futures/c2d8b5dae6d815c44c6cad46400a74b981480d38) explicitly attests the historical open-interest endpoint and listed a five-minute period plus a rolling 30-day window. That establishes documentation by this date; it neither proves the launch date nor equates historical API observations with the re-issued archive data. The distinction between observation timestamp and public reception remains unresolved for the early ZIPs.
 
 A future availability-qualified test could use a genuinely contemporaneous capture of the USD-M historical/statistics API and check exact field-level agreement with the archived dates, before deciding whether to reuse the archive. A new approved data source or a separately labelled retrospective test is preferable to silently assuming instantaneous availability.
+
+## Native quantity versus notional: a fixed monthly-start sample
+
+Used only the first UTC day of each month from September 2020 through December 2021, all 16 current ZIPs checksum-matched. Deduplicated raw identical lines. For consecutive rows exactly five minutes apart within a day, compared the sign of the decimal difference in the two published fields `sum_open_interest` and `sum_open_interest_value`, counting zero as its own sign. **1,075 / 4,590 (23.42%)** disagree. This compares two representations of positioning, not forecasts or market returns.
+
+In chronological order, the disagreement counts are
+`56,37,70,79,57,62,72,66,59,73,79,61,75,66,81,82`. Every day has 287 exact adjacent pairs except 2021-10-01, which has 285 (one non-five-minute transition discarded after deduplication). This result does not identify the price used in notional conversion or establish publication timing. It shows why the two fields must be tested separately, with quantity as the primary non-price feature and notional as a comparator, never silently substituted.
