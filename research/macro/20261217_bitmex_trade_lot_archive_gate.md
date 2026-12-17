@@ -1,0 +1,19 @@
+# BitMEX XBTUSD: lot-size discontinuity and historical archive gate
+
+**Source qualification only, 17 December 2026.** No market rows from the requested dates were acquired, no predictive score was computed, and no part of the 2022–2026 reserve was read. The only post-2021 material used is documentation about the archive service, not market observations.
+
+## Contract rule and consequences
+
+The [historical BitMEX technical announcement](https://testnet.bitmex.com/blog/the-technical-details-of-our-lot-size-change-on-xbtusd-swap-and-xbt-futures) specifies a minimum trading unit change from 1 to 100 contracts on XBTUSD and two dated XBT futures, scheduled for 8 June 2021 at 04:30 UTC. The [completion notice](https://www.bitmex.com/blog/site-announcement/lot-size-update-complete-xbtusd-swap-and-xbt-futures) confirms the 1-to-100 change; the displayed post date is not a measured transition timestamp in the feed. Keep the UTC threshold as a documented rule and qualify its observed application separately. Exclude the transition day in the first before/after comparison. The [XBTUSD contract details](https://www.bitmex.com/) show a contract value of one USD; the change is not a 100-fold unit conversion for recorded contract quantities.
+
+Counting buy and sell records does not preserve the sign of execution imbalance under fragmentation. Exact synthetic example with the same prices and quantity on each side: one buy record of 200 contracts and one hundred sell records of one contract give a record-count imbalance of −99, while two buy records of 100 and one sell record of 100 give +1. Both imply +100 net contracts and the same signed fraction +1/3. The second representation obeys the documented 100-contract grid; this is a sensitivity witness, not evidence that BitMEX actually split or combined a particular trade. Quantity weighting removes this example's dependence on row splitting, not behavioral changes caused by the new minimum lot size.
+
+## Retrieval and fail-closed check
+
+An equal-weekday probe was fixed to 1 and 15 June (Tuesday), 7 and 14 June (Monday), taking bytes 0–524287 from each official daily execution archive. The branded archive redirected on all four dates to the closure home page. Following the redirects returned HTTP 206 with `Content-Type: text/html` and range `0-118345/118346`, not execution archives. The legacy published S3 endpoint returned HTTP 403 (XML) on all four dates. BitMEX [confirmed exchange operations ended](https://www.bitmex.com/wind-down/), but these observations do not establish that every historical mirror or cached object has disappeared. An earlier TRAME probe recovered quote prefixes for other dates, not the execution rows needed here.
+
+Reproduction: for each day, use `curl --max-time 25 -sSL -r 0-524287 -D headers -o payload https://public.bitmex.com/data/trade/YYYYMMDD.csv.gz`; inspect effective endpoint, content type, gzip magic, decompression and required execution schema before counting any rows. Use the same probe at `https://s3-eu-west-1.amazonaws.com/public.bitmex.com/data/trade/YYYYMMDD.csv.gz` for the legacy endpoint. Do not equate HTTP 206 with a valid archive, or zero recovered rows with zero market activity. No raw payload is redistributed.
+
+## Next admissible test
+
+A source supplies research features only after verifying instrument, UTC event timestamp, quantity unit and side semantics, stable trade IDs, complete hour membership, and what was observable by the origin. Do not split windows by number of records across the lot transition. On a qualified historical venue with a live-use path, compare signed quantity vs signed count vs price-only on the same UTC origins, separately by lot regime and with causal normalization. If using BitMEX historical material from a permitted mirror, label it a source-only replication, not a feature available for present-day deployment.
