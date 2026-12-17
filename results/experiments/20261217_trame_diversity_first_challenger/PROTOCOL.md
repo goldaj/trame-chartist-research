@@ -1,0 +1,7 @@
+# Choose a challenger for disagreement before looking at outcomes
+
+TRAME's majority alternative has little activation at J+1. Use a single challenger, chosen **without labels** by the highest time-aligned disagreement frequency with CUT/TWIN on 2017–2019. Keep the candidate roster the available seven nonconstant peer forecasts from the frozen exotic115 and daily39 banks; ties are broken alphabetically by bank key. The vote cut stays the per-row prior. Fix the chosen expert before scoring either 2020 or 2021.
+
+On the test panel, override the reference only when this challenger disagrees and its absolute margin relative to the prior is at or above the two-thirds quantile of its own margins on fitting-period disagreement rows. Compare the reference, unrestricted use of the same challenger's disagreements, and an action-matched null. The null randomly relocates flips to actual challenger-disagreement rows within the same year, month and benchmark direction, preserving the number of flips in each such group; 2,000 draws, fixed seed. Report years, pooled paired seven-day block interval, triggers, harms, repairs and the matched-null percentile. Headline metric is full-coverage balanced accuracy. A primary lift must be positive in both years with positive pooled one-sided lower bound before further replication.
+
+No new data, no future-dependent selection, 2022–2026 reserve unopened. This is diagnostic on already used research years rather than final validation.
