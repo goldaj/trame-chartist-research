@@ -7,7 +7,7 @@
 | Unordered hourly forecast summary | 52.68% | 65 / 82 |
 | Ordered hourly trajectory | 52.50% | 64 / 83 |
 
-The order feature loses 0.18 points to its unordered control (paired interval −1.23 to +0.95 points) and 3.83 points to unchanged TWIN (−6.91 to −0.80). It loses to TWIN in both years. There were 1,093 train and 729 monitor days (293 and 235 switchable disagreements). Within each example the 24 hourly forecasts were already issued at the daily origin and no realized hourly labels were features. The two early historical origins without a complete hourly forecast grid are excluded by construction. The combined gate is not retained and there is no evidence for the 60% goal.
+The order feature loses 0.18 points to its unordered control (paired interval −1.23 to +0.95 points) and 3.83 points to unchanged TWIN (−6.91 to −0.80). It loses to TWIN in both years. There were 1,093 train and 729 monitor days (293 and 235 switchable disagreements). Within each example the 24 hourly forecasts were already issued at the daily origin and no realized hourly labels were features. The full hourly forecast grid is unavailable for four daily targets (UTC close 2017-01-01, 2017-01-02, 2020-04-27 and 2020-04-28). The same four are excluded for every arm. The combined gate is not retained and there is no evidence for the 60% goal.
 
 ## Reproduction and integrity
 
