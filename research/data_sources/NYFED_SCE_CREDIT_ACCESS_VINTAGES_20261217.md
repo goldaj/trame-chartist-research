@@ -1,0 +1,11 @@
+# NY Fed SCE Credit Access: household rejection vintages are not monthly SCE
+
+This audit stages a separate dated macro source, without fitting TRAME or reading market labels. The household-credit module is collected in February, June and October, and the annual press release summarizes past waves. Wave date, press release date, and availability of each quoted figure must not be conflated. The [survey FAQ](https://www.newyorkfed.org/microeconomics/sce/sce-faq) documents the fielding cadence and weighted measures.
+
+| Verified source publication, NY date | Selected figures visible by this date | Restriction |
+|---|---|---|
+| [2020-12-21 annual release](https://www.newyorkfed.org/newsevents/news/research/2020/20201221) | Oct 2020 credit-card applications 15.7%; credit-card application rejections 21.3%; refinancing rejections 5.8%; discouraged share 7.2%. | Do not insert the December document at the October wave date. |
+| [2021-05-20 NY Fed author analysis](https://libertystreeteconomics.newyorkfed.org/2021/05/consumer-credit-demand-supply-and-unmet-need-during-the-pandemic/) | Feb 2021 credit-card rejections 26.3%, credit-limit rejections 40.3%, refinance rejections 12.2%, discouraged share 6.1%. | Confirms selected February fields by May; does not establish their first-publication time or all survey columns. |
+| [2021-11-22 annual release](https://www.newyorkfed.org/newsevents/news/research/2021/20211122) | Oct credit-card applications 26.5%; refinance applications Feb/Jun/Oct 24.6/27.1/21.4%; annual card rejections 20.9%. | The 20.9% is an annual average, not the October rate. The November appearance of the June 27.1% does not prove availability in June. |
+
+Separate measured rejection conditional on applying, perceived future rejection, and share discouraged from applying. A candidate derived from fielding-date backfills or the current interactive panel without verified original dates is not admitted. When the source confirms only a date, an exploratory R&D panel uses next New York midnight before aligning to forecast origins; no intraday time is inferred. The May and November 2021 documents alone have too few new releases for a standalone directional pilot; consider this a slow state input or retrieve further archived dated releases and test against an age-matched witness. No scores, no 2022–2026 reserve, no transactions.
