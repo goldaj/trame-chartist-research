@@ -1,0 +1,5 @@
+# Bounded CME BTC archive pilot: stopped on 403
+
+One independent [December 14, 2021 official HTML fixture](https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2021/futures/deacmesf121421.htm) parsed: exact CME 133741; December 17 archive footer; open interest 13,518, noncommercial 9,795 long and 10,567 short, with both long and short accounting identities satisfied. Raw SHA-256 `115d77a5df9b1a19d237379ee19648ca3472781409f6a43d9fe15f0843459361`. Its publication date remains historically qualified, not cryptographically attested.
+
+The pre-registered panel began on observation date 2021-01-05. The official raw URL returned HTTP 403, so the fetcher stopped as specified. **Zero Q1 rows acquired; no market labels, predictions, or backtest score.** Existing bounded archive evidence stays qualified as in the [shutdown replay](../20261217_cftc_btc_shutdown_asof_replay.md). Do not fill the missing panel from undated or unverified snapshots. Keep the missing source explicit and continue on independent candidate data.
