@@ -1,0 +1,6 @@
+# BTC H+1 equal-volume segmentation
+
+Hypothesis: split a 24h completed-price window into four bins of equal traded volume rather than four equal-duration bins. Causally interpolate the cumulative log return within each hour, assuming its volume and return accrue uniformly in that hour. This is a fixed approximation from completed hourly bars, not measured execution sequences. The four bin returns are converted to shares of the sum of absolute bin returns (zero aggregate replaced by zero vector).
+
+- Use pinned historical H1 labels and the corresponding public Bitstamp OHLCV strictly before 2022. Require 24 consecutive available completed hours with positive volume and a nonflat matched target. On the same origins compare unchanged CUT, a logistic margin-only disagreement gate against min15, the same gate with four equal-time bins, and with four equal-volume bins. No abstention; switching only when the two frozen experts disagree.
+- Fit on the 2017–2019 cases only. Standardization TRAIN-only, logistic C=1, fixed 0.5 gate decision. Monitor 2020–21 remains exploratory and unchanged. Report balanced accuracy against CUT and the time witness, yearly differences, repairs/harms, and a paired whole-week bootstrap stratified by calendar year (1000 draws, seed 20261217). Do not use reserve data, attach trading, or tune bins after inspecting the monitor.
