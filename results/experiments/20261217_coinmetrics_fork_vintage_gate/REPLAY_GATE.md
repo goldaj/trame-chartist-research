@@ -1,0 +1,5 @@
+# Midnight availability replay on the preserved June–July slice
+
+Using only the saved commit manifest, we replay 42 UTC midnights from June 2 through July 13, 2021. An eligible vintage must carry a commit date strictly before the prediction date (the observed commits are in the early afternoon UTC). The newest eligible commit has calendar age one day at 41 midnights, and two days at one (June 30, after the missing June 29 commit). These are ages of source commits, not ages of the actual last observations in their files.
+
+A follow-up late-fork discovery timed out on a repeat over one minute later. A bounded request to sample five files also timed out in this pass; this is not evidence that the files do not exist. The earlier vintage audit already successfully read the July 12 snapshot and four earlier ones; we did not substitute guessed dates for the unavailable additional raw data. Do not extrapolate 41/42 coverage to all historical monitoring dates. A timestamped collector, independent verification of longer fork history, or another authenticated source is still needed for a reliable score. No labels or reserve accessed.
