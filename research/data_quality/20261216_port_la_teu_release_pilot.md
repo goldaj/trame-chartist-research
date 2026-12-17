@@ -21,3 +21,14 @@ For the last three entries, the [retrospective port table](https://portoflosange
 A 14-day fixed lag would join eight of eleven releases too early relative to the dated bulletins, by up to six days. The median dated lag was 16 calendar days (range 13–20). Where only publication date is established, use next midnight in America/Los_Angeles as the conservative time; a UTC-day BTC origin must be on or after that boundary. The release-year panel is not a forecast of the daily three-week estimates published by The Signal. December 2021's observation is not used as a pre-2022 publication.
 
 Next step: collect a longer run of dated releases and qualify revisions; keep two features separate (change in throughput and release-day event). Eleven releases do not support return scoring or threshold selection.
+
+## Four adjacent 2020 releases
+
+| Observation month | Dated port release | Total TEUs | Days after month-end |
+|---|---|---:|---:|
+| 2020-08 | [2020-09-15](https://portoflosangeles.org/references/news_091520_august_teus) | 961,833 | 15 |
+| 2020-09 | [2020-10-14](https://portoflosangeles.org/references/news_101420_september_teus) | 883,625 | 14 |
+| 2020-10 | [2020-11-18](https://portoflosangeles.org/references/news_111820_October_TEUs) | 980,729 | 18 |
+| 2020-11 | [2020-12-15](https://portoflosangeles.org/references/news_121520_November_TEUs) | 889,746 | 15 |
+
+Across the 15 qualified dates, a 14-day join is at least one full day early for 11, same-date for three (not adequate for intraday timing), and late for one. The January 14 2021 [State of the Port release](https://portoflosangeles.org/references/2021-News-Releases/news_011421_sotp2021) is dated evidence for the 2020 annual result, not yet validated as an original monthly December observation. Do not silently fill that gap from the retrospective table.
