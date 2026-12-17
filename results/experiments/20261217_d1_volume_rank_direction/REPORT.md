@@ -1,0 +1,7 @@
+# BTC J+1 — directional daily price weighted by each hour's volume rank
+
+On the exact same 731 monitored BTC dates: TWIN **56.317%**, price only **56.219%**, actual volume ranks **54.386%**, rotated volume ranks **57.126%**, price-magnitude rank control **55.490%**. The intended aligned variant repaired 47 errors and introduced 61, balanced-accuracy change −1.930 pp [−4.520,+0.760], with both calendar years down. The rotated variant is a placebo, not a feature to promote from this monitor; its +0.809 pp interval crosses zero [−1.350,+3.186]. This does not support aligned volume as used here.
+
+Fixed setup: for each fully closed UTC day, compute hourly log-returns and hourly totals of minute volume. Use their centered within-day volume rank (stable time-order tie breaking) to weight the signed hourly returns, divided by total absolute hourly return. Keep signed daily normalized return and interactions with the frozen TWIN score. Controls: gross price only, seven-hour in-day cyclic rotation of ranks, ranks of absolute hourly returns instead of volumes. Fit residual logistic ridge 0.05 and normalization only on 365 TRAIN days in 2019; test 2020–21 with paired whole-week bootstrap (1,000 draws, seed 172039).
+
+Run `python run.py INPUT_ROOT FROZEN_DAILY39_BANK.npz`; the logical bank hash and UTC origins are checked. Inputs use Bitstamp yearly minute datasets ending in 2021. No reserve use; only aggregate results and code.
