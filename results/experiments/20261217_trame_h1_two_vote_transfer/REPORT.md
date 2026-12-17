@@ -1,0 +1,7 @@
+# H+1: frozen two-vote transfer
+
+The hourly rule reached **53.833%** balanced accuracy against CUT **53.799%** on 8,752 matched 2021 hours (+0.034 percentage point). It changed only **three** calls, all repairs, with no harms. The paired UTC-week interval is [0.000,+0.079] points; an interval touching zero with three changes is not evidence of a practically useful gain. The two halves gained +0.045 and +0.023 points. Matched blind flips averaged 53.799%; 13.0% finished at least as high as the fixed rule.
+
+At least one expert disagreed on 732 origins. There were 352 distinct repair opportunities and 380 harmful alternatives. Using the answers to accept all repairs and reject all harms would give **57.812%** against the same CUT reference, still below 60%; it is not a forecast score. The four original per-arm primary scores were reproduced before the joint exact-origin comparison. No promotion, threshold tuning, trading, raw per-case publication, or access to the 2022–2026 reserve.
+
+Reproduce with `python replay.py <pinned-script-directory> <local-bitstamp-and-cut-corpus>`. The quarter-order arm is the file named run.py in the cyclic quarters experiment, staged as quarter_order.py. The replay verifies the four source hashes and emits only aggregates.
