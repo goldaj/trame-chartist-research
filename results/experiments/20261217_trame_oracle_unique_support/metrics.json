@@ -1,0 +1,482 @@
+{
+  "H1": {
+    "train_clones": {},
+    "full": [
+      {
+        "n": 17520,
+        "baseline": 55.30795133393953,
+        "cap": 87.61862230657584,
+        "lift": 32.31067097263632,
+        "repairs": 5612,
+        "unrepaired": 2218,
+        "errors": 7830
+      },
+      {
+        "n": 8760,
+        "baseline": 56.83036918060323,
+        "cap": 88.12001771479186,
+        "lift": 31.28964853418863,
+        "repairs": 2712,
+        "unrepaired": 1073,
+        "errors": 3785
+      },
+      {
+        "n": 8760,
+        "baseline": 53.80713320941349,
+        "cap": 87.10875928844854,
+        "lift": 33.30162607903505,
+        "repairs": 2900,
+        "unrepaired": 1145,
+        "errors": 4045
+      }
+    ],
+    "without_prior_tie_control": [
+      {
+        "n": 17520,
+        "baseline": 55.30795133393953,
+        "cap": 75.21058773925131,
+        "lift": 19.902636405311785,
+        "repairs": 3487,
+        "unrepaired": 4343,
+        "errors": 7830
+      },
+      {
+        "n": 8760,
+        "baseline": 56.83036918060323,
+        "cap": 77.1044663481566,
+        "lift": 20.27409716755338,
+        "repairs": 1777,
+        "unrepaired": 2008,
+        "errors": 3785
+      },
+      {
+        "n": 8760,
+        "baseline": 53.80713320941349,
+        "cap": 73.33242217337562,
+        "lift": 19.52528896396212,
+        "repairs": 1710,
+        "unrepaired": 2335,
+        "errors": 4045
+      }
+    ],
+    "selected": [
+      {
+        "budget": 1,
+        "names": [
+          "constant"
+        ],
+        "train": {
+          "n": 26280,
+          "baseline": 55.98473620839602,
+          "cap": 78.0655157149181,
+          "lift": 22.08077950652208,
+          "repairs": 5620,
+          "unrepaired": 5946,
+          "errors": 11566
+        },
+        "monitor": [
+          {
+            "n": 17520,
+            "baseline": 55.30795133393953,
+            "cap": 77.6599307803952,
+            "lift": 22.35197944645568,
+            "repairs": 3828,
+            "unrepaired": 4002,
+            "errors": 7830
+          },
+          {
+            "n": 8760,
+            "baseline": 56.83036918060323,
+            "cap": 77.80115146147034,
+            "lift": 20.970782280867105,
+            "repairs": 1780,
+            "unrepaired": 2005,
+            "errors": 3785
+          },
+          {
+            "n": 8760,
+            "baseline": 53.80713320941349,
+            "cap": 77.51632515199279,
+            "lift": 23.7091919425793,
+            "repairs": 2048,
+            "unrepaired": 1997,
+            "errors": 4045
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "names": [
+          "constant",
+          "min15"
+        ],
+        "train": {
+          "n": 26280,
+          "baseline": 55.98473620839602,
+          "cap": 85.35118784122768,
+          "lift": 29.36645163283166,
+          "repairs": 7595,
+          "unrepaired": 3971,
+          "errors": 11566
+        },
+        "monitor": [
+          {
+            "n": 17520,
+            "baseline": 55.30795133393953,
+            "cap": 84.54839790108294,
+            "lift": 29.240446567143408,
+            "repairs": 5062,
+            "unrepaired": 2768,
+            "errors": 7830
+          },
+          {
+            "n": 8760,
+            "baseline": 56.83036918060323,
+            "cap": 84.93135518157662,
+            "lift": 28.100986000973393,
+            "repairs": 2424,
+            "unrepaired": 1361,
+            "errors": 3785
+          },
+          {
+            "n": 8760,
+            "baseline": 53.80713320941349,
+            "cap": 84.15897320423328,
+            "lift": 30.351839994819784,
+            "repairs": 2638,
+            "unrepaired": 1407,
+            "errors": 4045
+          }
+        ]
+      },
+      {
+        "budget": 3,
+        "names": [
+          "constant",
+          "min15",
+          "only_h1"
+        ],
+        "train": {
+          "n": 26280,
+          "baseline": 55.98473620839602,
+          "cap": 87.2473070680242,
+          "lift": 31.262570859628173,
+          "repairs": 8109,
+          "unrepaired": 3457,
+          "errors": 11566
+        },
+        "monitor": [
+          {
+            "n": 17520,
+            "baseline": 55.30795133393953,
+            "cap": 86.30679915150161,
+            "lift": 30.99884781756208,
+            "repairs": 5377,
+            "unrepaired": 2453,
+            "errors": 7830
+          },
+          {
+            "n": 8760,
+            "baseline": 56.83036918060323,
+            "cap": 86.6917626217892,
+            "lift": 29.861393441185974,
+            "repairs": 2583,
+            "unrepaired": 1202,
+            "errors": 3785
+          },
+          {
+            "n": 8760,
+            "baseline": 53.80713320941349,
+            "cap": 85.91533438414771,
+            "lift": 32.10820117473422,
+            "repairs": 2794,
+            "unrepaired": 1251,
+            "errors": 4045
+          }
+        ]
+      }
+    ],
+    "coverage": {
+      "constant": {
+        "shapley_pp": 15.772683416470642,
+        "exclusive": 2125,
+        "coverage": 3828
+      },
+      "hour": {
+        "shapley_pp": 2.0036919432450158,
+        "exclusive": 18,
+        "coverage": 1472
+      },
+      "min1": {
+        "shapley_pp": 1.6920063339534444,
+        "exclusive": 54,
+        "coverage": 1063
+      },
+      "min15": {
+        "shapley_pp": 5.56758421285502,
+        "exclusive": 358,
+        "coverage": 2441
+      },
+      "min5": {
+        "shapley_pp": 3.048302958101324,
+        "exclusive": 86,
+        "coverage": 1793
+      },
+      "only_h1": {
+        "shapley_pp": 2.3340784526403633,
+        "exclusive": 247,
+        "coverage": 655
+      },
+      "only_shape": {
+        "shapley_pp": 1.7103079976157889,
+        "exclusive": 1,
+        "coverage": 1381
+      },
+      "whole": {
+        "shapley_pp": 0.18201565775472447,
+        "exclusive": 0,
+        "coverage": 139
+      }
+    }
+  },
+  "J1": {
+    "train_clones": {},
+    "full": [
+      {
+        "n": 731,
+        "baseline": 56.31686963345255,
+        "cap": 88.81909547738692,
+        "lift": 32.50222584393438,
+        "repairs": 231,
+        "unrepaired": 89,
+        "errors": 320
+      },
+      {
+        "n": 366,
+        "baseline": 56.651888090506034,
+        "cap": 90.75829383886256,
+        "lift": 34.10640574835652,
+        "repairs": 119,
+        "unrepaired": 39,
+        "errors": 158
+      },
+      {
+        "n": 365,
+        "baseline": 55.69759057862165,
+        "cap": 86.63101604278076,
+        "lift": 30.933425464159104,
+        "repairs": 112,
+        "unrepaired": 50,
+        "errors": 162
+      }
+    ],
+    "without_prior_tie_control": [
+      {
+        "n": 731,
+        "baseline": 56.31686963345255,
+        "cap": 75.00528166357311,
+        "lift": 18.68841203012057,
+        "repairs": 139,
+        "unrepaired": 181,
+        "errors": 320
+      },
+      {
+        "n": 366,
+        "baseline": 56.651888090506034,
+        "cap": 74.95184222595933,
+        "lift": 18.299954135453294,
+        "repairs": 70,
+        "unrepaired": 88,
+        "errors": 158
+      },
+      {
+        "n": 365,
+        "baseline": 55.69759057862165,
+        "cap": 74.5523643573875,
+        "lift": 18.85477377876585,
+        "repairs": 69,
+        "unrepaired": 93,
+        "errors": 162
+      }
+    ],
+    "selected": [
+      {
+        "budget": 1,
+        "names": [
+          "constant"
+        ],
+        "train": {
+          "n": 1095,
+          "baseline": 53.28305681246858,
+          "cap": 73.67521367521368,
+          "lift": 20.392156862745097,
+          "repairs": 208,
+          "unrepaired": 308,
+          "errors": 516
+        },
+        "monitor": [
+          {
+            "n": 731,
+            "baseline": 56.31686963345255,
+            "cap": 77.63819095477388,
+            "lift": 21.32132132132132,
+            "repairs": 142,
+            "unrepaired": 178,
+            "errors": 320
+          },
+          {
+            "n": 366,
+            "baseline": 56.651888090506034,
+            "cap": 78.90995260663507,
+            "lift": 22.258064516129032,
+            "repairs": 69,
+            "unrepaired": 89,
+            "errors": 158
+          },
+          {
+            "n": 365,
+            "baseline": 55.69759057862165,
+            "cap": 76.20320855614975,
+            "lift": 20.50561797752809,
+            "repairs": 73,
+            "unrepaired": 89,
+            "errors": 162
+          }
+        ]
+      },
+      {
+        "budget": 2,
+        "names": [
+          "constant",
+          "daily"
+        ],
+        "train": {
+          "n": 1095,
+          "baseline": 53.28305681246858,
+          "cap": 82.39316239316238,
+          "lift": 29.110105580693812,
+          "repairs": 310,
+          "unrepaired": 206,
+          "errors": 516
+        },
+        "monitor": [
+          {
+            "n": 731,
+            "baseline": 56.31686963345255,
+            "cap": 86.4321608040201,
+            "lift": 30.115291170567556,
+            "repairs": 212,
+            "unrepaired": 108,
+            "errors": 320
+          },
+          {
+            "n": 366,
+            "baseline": 56.651888090506034,
+            "cap": 88.38862559241706,
+            "lift": 31.736737501911023,
+            "repairs": 109,
+            "unrepaired": 49,
+            "errors": 158
+          },
+          {
+            "n": 365,
+            "baseline": 55.69759057862165,
+            "cap": 84.22459893048129,
+            "lift": 28.52700835185964,
+            "repairs": 103,
+            "unrepaired": 59,
+            "errors": 162
+          }
+        ]
+      },
+      {
+        "budget": 3,
+        "names": [
+          "constant",
+          "daily",
+          "delayed"
+        ],
+        "train": {
+          "n": 1095,
+          "baseline": 53.28305681246858,
+          "cap": 83.93162393162393,
+          "lift": 30.648567119155356,
+          "repairs": 328,
+          "unrepaired": 188,
+          "errors": 516
+        },
+        "monitor": [
+          {
+            "n": 731,
+            "baseline": 56.31686963345255,
+            "cap": 87.56281407035175,
+            "lift": 31.245944436899208,
+            "repairs": 221,
+            "unrepaired": 99,
+            "errors": 320
+          },
+          {
+            "n": 366,
+            "baseline": 56.651888090506034,
+            "cap": 89.33649289099526,
+            "lift": 32.684604800489225,
+            "repairs": 113,
+            "unrepaired": 45,
+            "errors": 158
+          },
+          {
+            "n": 365,
+            "baseline": 55.69759057862165,
+            "cap": 85.56149732620321,
+            "lift": 29.863906747581563,
+            "repairs": 108,
+            "unrepaired": 54,
+            "errors": 162
+          }
+        ]
+      }
+    ],
+    "coverage": {
+      "compass": {
+        "shapley_pp": 2.1134100719527855,
+        "exclusive": 4,
+        "coverage": 41
+      },
+      "constant": {
+        "shapley_pp": 16.908336908336906,
+        "exclusive": 92,
+        "coverage": 142
+      },
+      "daily": {
+        "shapley_pp": 8.673525463726467,
+        "exclusive": 43,
+        "coverage": 102
+      },
+      "delayed": {
+        "shapley_pp": 1.9600909236587625,
+        "exclusive": 7,
+        "coverage": 31
+      },
+      "lean": {
+        "shapley_pp": 0.8853918527285362,
+        "exclusive": 1,
+        "coverage": 22
+      },
+      "price": {
+        "shapley_pp": 0.3134101438121538,
+        "exclusive": 0,
+        "coverage": 10
+      },
+      "twin": {
+        "shapley_pp": 1.1204636079007937,
+        "exclusive": 2,
+        "coverage": 26
+      },
+      "volume": {
+        "shapley_pp": 0.5275968718179773,
+        "exclusive": 0,
+        "coverage": 15
+      }
+    }
+  }
+}
