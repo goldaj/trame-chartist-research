@@ -1,0 +1,5 @@
+# BTC J+1: ordered intraday trigrams do not improve TWIN
+
+On the exact same 731 monitor days in 2020–21, balanced accuracy is 56.317% for TWIN, 52.541% for the matched recalibration-only logit, 51.965% for ordered trigram entropy, and 53.019% for the fixed permuted-hour witness. The ordered token leads to 77 repairs and 97 harms, or −4.352 percentage points relative to TWIN (paired weekly block interval: −7.504 to −1.079 points). The ordered variant loses in both calendar years. Not retained. This particular entropy statistic also discards which motif is frequent; it does not rule out motif-specific sequence models.
+
+The fixed 2019 TRAIN has 365 days. The last minute used ends at the beginning of the forecast target day; the reserve 2022–26 was never read. Zero moves are encoded with the non-up bit, identically in both arms. Parameters, lock digest, scripts and aggregate output are included. Run `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python run.py INPUT_ROOT DAILY_BANK.npz` with the locked Bitstamp minute files and existing daily bank. No raw prices or per-origin predictions are distributed.
