@@ -1,0 +1,7 @@
+# BTC J+1 — eight tokens of equal intraday price variation
+
+On 731 identical monitoring dates, frozen TWIN scores **56.317%**, event time **53.449%**, wall time **54.163%**, permuted event time **52.336%**, and event vote alone **54.913%**. The proposed grammar repairs 106 errors and introduces 122 among 228 flips. Difference from TWIN −2.868 pp, paired weekly interval [−6.850,+0.928], with both years negative. The order witness scores lower but the simpler vote and fixed clock do better; do not retain.
+
+Fixed recipe: take 288 five-minute log returns in the fully closed previous UTC day. Divide the cumulative absolute variation into eight equal intervals via in-window linear interpolation. The sequence of signs of net movements is the word; decode by the mean sign, mean adjacent sign product and last sign, with the first two also interacting with the frozen TWIN margin. Compare with equal clock segments, one common shuffled token order (seed 172243), and the mean sign without ordering. This is a closed-day causal representation, not an online claim about knowing the final daily variation before the day closes.
+
+Same fitted residual logistic ridge 0.05 and TRAIN-only normalization (365 dates in 2019). Monitoring uses 2020–21 with paired 1,000-draw whole-week bootstrap (seed 172039). Reproduce with `python run.py INPUT_ROOT FROZEN_DAILY39_BANK.npz` (NumPy, pandas, SciPy, scikit-learn). Bank logical hash and timestamps are checked. Only pre-2022 yearly inputs and aggregate outputs, no reserve.
