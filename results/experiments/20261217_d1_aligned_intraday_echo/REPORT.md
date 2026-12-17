@@ -1,0 +1,7 @@
+# BTC J+1 — recurrence at matching intraday clocks across two closed days
+
+On 731 identical monitoring dates, TWIN **56.317%**, daily totals only **54.570%**, same-clock echo **56.194%**, older-day rotated control **56.418%**. The intended alignment changes 148 decisions: 74 repairs and 74 harms. Paired difference −0.123 pp [−3.673,+3.237]. The 2020 score is 60.417%, but 2021 falls to 52.046%, versus TWIN 56.652% and 55.698% respectively. The 60% monitoring slice is neither stable across years nor independent confirmation. The time-rotated control scores better over both years pooled; do not retain.
+
+Fixed recipe: for each of the two fully completed UTC days, form six four-hour returns from frozen half-hour snapshots. Normalize each vector by its absolute sum. Include the two normalized daily net totals; compare their product, the dot product of the aligned intraday blocks, or the dot product after shifting the earlier day by two blocks. Interact each candidate with the frozen TWIN log-odds margin, holding the base margin fixed. Standardization and logistic ridge 0.05 on 365 TRAIN days in 2019 only; evaluate 2020–21 with paired weekly bootstrap, 1,000 draws and seed 172039.
+
+Reproduce with `python run.py INPUT_ROOT FROZEN_DAILY39_BANK.npz` (NumPy, pandas, SciPy and scikit-learn); the exact logical bank hash and time grid are checked. Only pre-2022 yearly inputs and aggregate outputs. Reserve 2022–26 not used.
