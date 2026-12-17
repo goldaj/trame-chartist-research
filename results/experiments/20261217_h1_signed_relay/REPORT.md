@@ -1,0 +1,7 @@
+# BTC H+1 — which side of a sign change carries more volume?
+
+On the same 17,520 monitored 2020–21 hours: CUT **55.308%**, price-only turn count **55.208%**, aligned volume relay **55.133%**, rotated volume relay **55.133%**, continuation-volume control **55.179%**. The intended relay changed 445 decisions, repairing 205 and harming 240. Difference from CUT −0.175 pp, paired daily block interval [−0.419,+0.051] pp; both years down. Rotating volume changes the decisions but attains the exact same score, and the simpler turn-count adjustment performs better. Do not retain.
+
+Fixed recipe: within the last fully closed hour, restrict to adjacent minute pairs with two nonzero price changes. Flag the transitions where direction flips. Let the volume relay be the average receiving sign multiplied by the sign of receiving-minus-sending volume, conditional on a flip. Always include mean receiving sign on flips and unconditional flip density. Controls use only price terms, apply an in-hour volume rotation of 17 places, or compute the term on same-sign continuations. Compare models on exactly the same origins with frozen CUT margin as offset and standardized logistic ridge 0.05 fit to 8,760 hours in 2019 only; daily paired bootstrap, 1,000 draws, seed 172050. This is OHLCV aggregation, not aggressor flow or causation.
+
+`python run.py INPUT_ROOT FROZEN_H1_BANK.npz` uses NumPy, pandas, SciPy and scikit-learn and checks the exact bank hash. The audited yearly Bitstamp files stop in 2021; the 2022–26 reserve was not read.
