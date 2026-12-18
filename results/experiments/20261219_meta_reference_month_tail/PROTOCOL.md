@@ -1,0 +1,5 @@
+# How often does a short month make an unchanged reference look like 60%?
+
+Descriptive baseline audit only; no model training, no decisions changed. Freeze every calendar month January 2017 through December 2021, using the exact validated pre-2022 H+1 CUT and J+1 TWIN prediction/label banks. Assign by UTC target closure date, not the decision's calendar date. Use all already-frozen eligible origins in every month; report dropped origins relative to the UTC grid, never fill outages.
+
+Compute each month's confusion and balanced accuracy from both target classes. Publish per-year summary of median, min/max, number of months ≥60%, and the counts of successive month pairs where earlier or later is ≥60%, and both. Also show pooled score before 2020 and on 2020/21 historical MONITOR. A high month is an observed tail, not validation; month pairs are dependent and this is not a calibrated significance or a rule that permits live abstention. Do not select or refit based on monthly results. Never access or read 2022–26 reserve data. Report two matching outputs and source/trace digests.
