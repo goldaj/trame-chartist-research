@@ -1,5 +1,15 @@
 # État scientifique — 29/11/2026
 
+## 18 décembre : tests témoins et critères de poursuite
+
+Les références gelées restent **55,31 % à H+1** (CUT, 17 520 h) et **56,32 % à J+1** (TWIN, 731 j) sur BTC 2020/21. Aucune confirmation du seuil de 60 % ; la réserve 2022–2026 demeure fermée.
+
+- **H+1 :** [l'ordre prix-volume](../results/experiments/20261218_h1_price_volume_area/REPORT.md) ne fait pas mieux que les mêmes mesures sans cet ordre (54,83 % contre 54,85 %), et fait moins bien que CUT. La [marge relative des experts](../results/experiments/20261218_h1_relative_expert_margin/REPORT.md) ne retient aucun seuil sur TRAIN ; le résultat identique à CUT vient du repli sans bascule, pas d'un gain.
+- **J+1 :** [le graphe de visibilité](../results/experiments/20261218_d1_visibility_grammar/REPORT.md) bat son témoin permuté sur le score agrégé, mais reste derrière le statique et TWIN. Ne pas traiter la supériorité au témoin permuté comme une réplication.
+- **Sélection :** dans le [témoin des règles gelées](../results/experiments/20261218_frozen_multiple_grammar_placebo/REPORT.md), la sélection a posteriori donne jusqu'à plusieurs points apparents après rotation des étiquettes (95e centile : +3,65 points à J+1). Les rotations sont descriptives et dépendantes, pas une calibration de p-valeur. Comparer un candidat primaire gelé sur de nouvelles dates avant toute confirmation.
+
+Prochaine priorité : une source ou une représentation capable de corriger les erreurs communes des experts. Préspécifier la disponibilité effective des données, la couverture, les dates appariées, les témoins et le critère de transport avant de relancer. Ne pas retoucher les seuils de ces essais négatifs pour chercher un meilleur résultat sur 2020/21.
+
 ## 17 décembre : diagnostic du plafond sur des dates appariées
 
 Les **60 % ne sont confirmés ni à H+1 ni à J+1**. La réserve 2022–2026 reste fermée et les scores ci-dessous sont exploratoires.
