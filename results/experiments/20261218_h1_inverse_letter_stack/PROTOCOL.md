@@ -1,0 +1,9 @@
+# BTC H+1 — grammaire à annulation des lettres inverses
+
+Dans l’heure close, former les 30 variations logarithmiques de deux minutes. Ranger leurs amplitudes par rang moyen (ex æquo au même rang), regrouper en trois bandes fixes 1–10, 11–20, 21–30, et signer par la direction. Les zéros n’émettent aucune lettre. Une lettre (+k) placée immédiatement après son inverse (-k) annule les deux : algorithme de pile, sans réordonner les lettres restantes. Si la forme résiduelle importe plus que la suite brute, elle peut corriger TWIN/CUT sans ajouter d'information future. Ici seul CUT à H+1 est évalué.
+
+- Même BTC Bitstamp que l’essai H+1 de rang complet : ajustement 2017–18, score de développement 2019 uniquement ; 17 517/8 760 et cibles contrôlées directement. Pas de score sur 2020–21 dans cette expérience ni d’accès 2022–26.
+- Statique : nombre de chaque lettre avec signe, variation nette, variation absolue. Pile : ajouter les annulations par bande, longueur restante, dernière lettre (0 si pile vide), et nombre de changements de bande sur la pile restante.
+- Contrôles : mêmes lettres permutées séparément par origine (graine 28751), et version n’autorisant que les annulations entre paires brutes disjointes aux positions (0,1),(2,3)… après suppression des zéros ; elle ne permet aucune annulation en cascade. Statique, paramètres, longueur de fenêtre et OHLC identiques.
+- Test de fixture : `[+1,+2,-2,-1]` doit disparaître avec la pile mais laisser un résidu avec la règle des paires brutes ; inversion des signes préserve longueurs et annulations.
+- Correction logistique offset CUT, normalisation ajustement seulement, ridge 0,003, intercept non pénalisé. Balanced accuracy et changements bons/mauvais ; borne unilatérale bootstrap 95 % par blocs de sept jours, 2 000 tirages, graine 28752. Examiner uniquement un gain contre CUT et chaque témoin ; aucun résultat de développement ne confirme l’objectif.
