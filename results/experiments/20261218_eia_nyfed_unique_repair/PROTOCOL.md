@@ -1,0 +1,5 @@
+# Does the NY Fed calendar cover misses that the EIA mask did not?
+
+Frozen before opening the paired outcomes. Use the already fixed EIA footprint (6 hours from 06:00 UTC next day at H+1, 24-hour interval at J+1) and the existing NY Fed windows (six hours from first grid point strictly after nominal close at H+1; first daily point strictly after close at J+1). Only previously fixed fixtures. Preserve full frozen CUT/TWIN reference cohorts and known hourly mask. Keep 2022–26 reserve closed. No fit or publication clock assumption.
+
+For each horizon, report footprint size, class-weighted repair oracle for EIA, NY Fed, union and marginal additions outside EIA. Compare to moving only the NY Fed origins earlier by exactly 7 and 14 days while holding EIA fixed. Report overlap and misses separately; no p-values. The outcome is descriptive potential coverage, not predictive performance. If the union cannot hit 60 in perfect hindsight, stop this combined fixed-window candidate. A number above 60 still isn't evidence if placebo reaches it similarly. Verify exact inputs via pinned prior scripts, reproduce twice, and publish code and aggregate output only.
