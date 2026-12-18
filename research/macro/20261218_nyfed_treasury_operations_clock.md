@@ -46,3 +46,27 @@ print(len(rows), min(delay), statistics.median(delay), max(delay), sorted(set(re
 ```
 
 This qualifies an archive payload, **not** a historical intraday receipt. No TRAME score, training, or use of the 2022–2026 reserve.
+
+## Cross-regime falsification: not one clock
+
+The archive supplies three specified comparisons to the late-2021 fixture. All archive records have status `Results`, distinct operation IDs within each window, and reconcile total accepted par to the detail sum.
+
+| Archive window | Operations / dates | `lastUpdated` minus close (min / median / max, seconds) | `America/New_York` offsets, operations |
+|---|---:|---:|---|
+| [23 Mar–17 Apr 2020][crisis] | 111 / 19 | 95,964 / 1,306,416 / 2,604,664 | 111 at UTC−4 |
+| [15 Oct–13 Nov 2020][autumn] | 18 / 18 | 61 / 80 / 169 | 11 at UTC−4; 7 at UTC−5 |
+| [12 Mar–13 Apr 2021][spring] | 18 / 18 | 56 / 69.5 / 95 | 17 at UTC−4; 1 at UTC−5 |
+
+In the crisis panel, **49** records share update date April 1 and **62** share May 1. Each of the 111 records carries nested average accepted prices. The grouped dates are consistent with later price enrichment or another bulk archive update, but do not establish which process set the field. The [contemporaneous April 2020 FAQ](https://www.newyorkfed.org/markets/treasury-reinvestments-purchases-faq-200417) separated post-operation public totals from later price publication. Across all **167** records, including the original late-2021 fixture, `releaseTime` precedes close by 20 or 21 minutes, so it remains inadmissible for public result arrival. Treating every local record as EST would shift **139/167** operation closes one hour late under New York timezone conversion.
+
+**Decision:** reject `lastUpdated` as a portable first-publication proxy, even if a one-minute lag looks convincing in a single panel. No intraday auction-result feature or date-safe aggregate is admitted until historical first availability or a defensible dated archival bound is established for each field. No BTC labels, forecasts or reserve were used.
+
+Raw downloaded SHA-256 by linked window:
+
+- Crisis: `6729110898772475cc01321b8e095f7b5da25f77a26574222ee69c4886d130ef`
+- Autumn: `11695b2e025135fc7080c2b3250af911ea79d037c5741d7b8d3283bad2c92c29`
+- Spring 2021: `96950ef8d21dd1e3fa27b7e5143cc7079edb867a0810071071d63cff1d74c18b`
+
+[crisis]: https://markets.newyorkfed.org/api/tsy/all/results/details/search.json?startDate=03%2F23%2F2020&endDate=04%2F17%2F2020&securityType=treasury
+[autumn]: https://markets.newyorkfed.org/api/tsy/all/results/details/search.json?startDate=10%2F15%2F2020&endDate=11%2F13%2F2020&securityType=treasury
+[spring]: https://markets.newyorkfed.org/api/tsy/all/results/details/search.json?startDate=03%2F12%2F2021&endDate=04%2F13%2F2021&securityType=treasury
