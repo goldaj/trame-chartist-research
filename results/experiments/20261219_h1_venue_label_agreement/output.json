@@ -1,0 +1,67 @@
+{
+  "count": 1454,
+  "ties": 0,
+  "bank_sha256": "a23dff167ae199fe2df35e3f299819528f3eeed1ac97d9f0abc71e3b6bd81d01",
+  "archive_sha256": {
+    "2019-11": "6a896c7a603a2c8deb12233e53c3f8fbc2676b8c0b7b85fcf53a3b57fad021d7",
+    "2019-12": "bb30eef0f17336dccac395b3ff60df077160548485a3230c6fe62387f48fc79a"
+  },
+  "agreement": {
+    "accuracy": 0.9050894085281981,
+    "balanced": 0.9051283555316721,
+    "confusion_true_down_up_pred_down_up": [
+      [
+        660,
+        73
+      ],
+      [
+        65,
+        656
+      ]
+    ]
+  },
+  "paired_CUT": {
+    "accuracy": 0.5873452544704264,
+    "balanced": 0.5875782649912109,
+    "confusion_true_down_up_pred_down_up": [
+      [
+        410,
+        323
+      ],
+      [
+        277,
+        444
+      ]
+    ]
+  },
+  "strata": [
+    {
+      "lower_bps": 0,
+      "upper_bps": 5,
+      "count": 192,
+      "disagreements": 85,
+      "fraction": 0.4427083333333333
+    },
+    {
+      "lower_bps": 5,
+      "upper_bps": 10,
+      "count": 195,
+      "disagreements": 32,
+      "fraction": 0.1641025641025641
+    },
+    {
+      "lower_bps": 10,
+      "upper_bps": 25,
+      "count": 461,
+      "disagreements": 21,
+      "fraction": 0.0455531453362256
+    },
+    {
+      "lower_bps": 25,
+      "upper_bps": null,
+      "count": 606,
+      "disagreements": 0,
+      "fraction": 0.0
+    }
+  ]
+}
