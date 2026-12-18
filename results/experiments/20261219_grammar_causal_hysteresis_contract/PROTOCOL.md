@@ -1,0 +1,5 @@
+# Causal grammar fixture: delayed reversal threshold with a hard duration cap
+
+Design a streaming tokenizing grammar for signed unit increments. At token start the previous completed token's net sign chooses the next rule: stop on displacement of three units when continuing that sign, two units when reversing it, or exactly five increments when neither barrier is hit. A neutral previous sign uses a symmetric two-unit barrier. Event ties take barrier precedence. An incomplete final token is not emitted. Compare with a fixed-width five-step baseline on the same sequences (not a directional test).
+
+Before market use, enumerate all 3^8 sign words over {-1,0,+1}. Test every prefix: emitted token boundaries and token metadata must equal the corresponding closed-token prefix from full replay; independently check the net sums, cause, no segmentation gap or overlap, and duration cap. Include one explicit example where previous-token sign changes the next boundary for an identical suffix. Reject any failed invariant. No market history, training, or BTC score.
