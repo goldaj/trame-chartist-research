@@ -1,0 +1,5 @@
+# ASYNC: fail-closed delivery fixture
+
+Two synthetic streams have the same prices and quote times. Only one delivered the new quote before the prediction cutoff. A close-time-only scan sees the same price in both; the causal grammar sees a timely return in one and a stale observation in the other. The fixture also distinguishes a known closure from unknown coverage and rejects impossible or missing delivery timestamps. It does not infer a delivery timestamp from the nominal close.
+
+Run `python fixture.py` (standard library only). Eight synthetic timing/coverage assertions passed on the Dot cloud. No real data were read or scored. The gold, SPXUSD, and Brent broker quote archives used in exploratory transfer tests lack validated delivery timestamps and are **not qualified** for this availability feature. Next evidence needed: independently recorded receipt timestamps and coverage metadata for a pre-2022 source; then compare against availability-flags-only, an equal-coverage delayed mask, and frozen CUT/TWIN on matched origins. Keep 2022–26 closed.
