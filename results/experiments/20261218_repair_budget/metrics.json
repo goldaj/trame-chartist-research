@@ -1,0 +1,340 @@
+{
+  "H1": {
+    "names": [
+      "hour",
+      "whole",
+      "min1",
+      "min5",
+      "only_shape",
+      "only_h1",
+      "min15"
+    ],
+    "monitor": {
+      "n": 17520,
+      "baseline": 0.5530795133393973,
+      "oracle_minimum_perfect_edits": 804,
+      "shared_errors": 4343,
+      "best_case_precision_budgets": {
+        "0.1": [
+          1752,
+          1268
+        ],
+        "0.05": [
+          876,
+          839
+        ],
+        "0.02": [
+          350,
+          null
+        ]
+      },
+      "models": {
+        "spread": {
+          "ba": 0.5531301986233415,
+          "delta_ci": [
+            -0.00018899872255112297,
+            0.0002797677634973426
+          ],
+          "repairs": 3,
+          "harms": 2,
+          "shared_error_repairs": 0
+        },
+        "spread_and_vote": {
+          "ba": 0.5510236791085813,
+          "delta_ci": [
+            -0.0041135451964106505,
+            1.9067011410556533e-05
+          ],
+          "repairs": 164,
+          "harms": 200,
+          "shared_error_repairs": 0
+        },
+        "vote_only": {
+          "ba": 0.551671114346511,
+          "delta_ci": [
+            -0.0031204208191355216,
+            0.0004670564705579536
+          ],
+          "repairs": 117,
+          "harms": 142,
+          "shared_error_repairs": 0
+        }
+      }
+    },
+    "years": [
+      {
+        "n": 8760,
+        "baseline": 0.5683036918060312,
+        "oracle_minimum_perfect_edits": 270,
+        "shared_errors": 2008,
+        "best_case_precision_budgets": {
+          "0.1": [
+            876,
+            564
+          ],
+          "0.05": [
+            438,
+            351
+          ],
+          "0.02": [
+            175,
+            null
+          ]
+        },
+        "models": {
+          "spread": {
+            "ba": 0.5684073133205708,
+            "delta_ci": [
+              -0.0002467893476950927,
+              0.0005502704802354159
+            ],
+            "repairs": 2,
+            "harms": 1,
+            "shared_error_repairs": 0
+          },
+          "spread_and_vote": {
+            "ba": 0.5668217893609393,
+            "delta_ci": [
+              -0.0044809640093835,
+              0.0015186403440709962
+            ],
+            "repairs": 81,
+            "harms": 94,
+            "shared_error_repairs": 0
+          },
+          "vote_only": {
+            "ba": 0.5678821098133426,
+            "delta_ci": [
+              -0.002818751415196548,
+              0.002004329039994917
+            ],
+            "repairs": 62,
+            "harms": 66,
+            "shared_error_repairs": 0
+          }
+        }
+      },
+      {
+        "n": 8760,
+        "baseline": 0.5380713320941343,
+        "oracle_minimum_perfect_edits": 535,
+        "shared_errors": 2335,
+        "best_case_precision_budgets": {
+          "0.1": [
+            876,
+            704
+          ],
+          "0.05": [
+            438,
+            null
+          ],
+          "0.02": [
+            175,
+            null
+          ]
+        },
+        "models": {
+          "spread": {
+            "ba": 0.538068151810475,
+            "delta_ci": [
+              -0.00034561351393966067,
+              0.00033490114247007515
+            ],
+            "repairs": 1,
+            "harms": 1,
+            "shared_error_repairs": 0
+          },
+          "spread_and_vote": {
+            "ba": 0.5354436618223989,
+            "delta_ci": [
+              -0.005817226922006376,
+              0.0006787965728068352
+            ],
+            "repairs": 83,
+            "harms": 106,
+            "shared_error_repairs": 0
+          },
+          "vote_only": {
+            "ba": 0.535681557467282,
+            "delta_ci": [
+              -0.004895331557424387,
+              0.0003420911625223962
+            ],
+            "repairs": 55,
+            "harms": 76,
+            "shared_error_repairs": 0
+          }
+        }
+      }
+    ]
+  },
+  "J1": {
+    "names": [
+      "daily",
+      "compass",
+      "price",
+      "volume",
+      "twin",
+      "delayed",
+      "lean"
+    ],
+    "monitor": {
+      "n": 731,
+      "baseline": 0.5631686963345255,
+      "oracle_minimum_perfect_edits": 25,
+      "shared_errors": 181,
+      "best_case_precision_budgets": {
+        "0.1": [
+          73,
+          47
+        ],
+        "0.05": [
+          36,
+          30
+        ],
+        "0.02": [
+          14,
+          null
+        ]
+      },
+      "models": {
+        "spread": {
+          "ba": 0.5631686963345255,
+          "delta_ci": [
+            0.0,
+            0.0
+          ],
+          "repairs": 0,
+          "harms": 0,
+          "shared_error_repairs": 0
+        },
+        "spread_and_vote": {
+          "ba": 0.5594300330481234,
+          "delta_ci": [
+            -0.014741348985853737,
+            0.006793410176267007
+          ],
+          "repairs": 7,
+          "harms": 9,
+          "shared_error_repairs": 0
+        },
+        "vote_only": {
+          "ba": 0.56218781595666,
+          "delta_ci": [
+            -0.009975924047787545,
+            0.0075673458693867445
+          ],
+          "repairs": 5,
+          "harms": 5,
+          "shared_error_repairs": 0
+        }
+      }
+    },
+    "years": [
+      {
+        "n": 366,
+        "baseline": 0.5665188809050602,
+        "oracle_minimum_perfect_edits": 11,
+        "shared_errors": 88,
+        "best_case_precision_budgets": {
+          "0.1": [
+            36,
+            22
+          ],
+          "0.05": [
+            18,
+            14
+          ],
+          "0.02": [
+            7,
+            null
+          ]
+        },
+        "models": {
+          "spread": {
+            "ba": 0.5665188809050602,
+            "delta_ci": [
+              0.0,
+              0.0
+            ],
+            "repairs": 0,
+            "harms": 0,
+            "shared_error_repairs": 0
+          },
+          "spread_and_vote": {
+            "ba": 0.5671762727411709,
+            "delta_ci": [
+              -0.01578825222705964,
+              0.01603226193221892
+            ],
+            "repairs": 6,
+            "harms": 5,
+            "shared_error_repairs": 0
+          },
+          "vote_only": {
+            "ba": 0.5704020791927839,
+            "delta_ci": [
+              -0.008572624078225115,
+              0.015492227679191926
+            ],
+            "repairs": 4,
+            "harms": 2,
+            "shared_error_repairs": 0
+          }
+        }
+      },
+      {
+        "n": 365,
+        "baseline": 0.5569759057862164,
+        "oracle_minimum_perfect_edits": 16,
+        "shared_errors": 93,
+        "best_case_precision_budgets": {
+          "0.1": [
+            36,
+            26
+          ],
+          "0.05": [
+            18,
+            17
+          ],
+          "0.02": [
+            7,
+            null
+          ]
+        },
+        "models": {
+          "spread": {
+            "ba": 0.5569759057862164,
+            "delta_ci": [
+              0.0,
+              0.0
+            ],
+            "repairs": 0,
+            "harms": 0,
+            "shared_error_repairs": 0
+          },
+          "spread_and_vote": {
+            "ba": 0.5485489394940816,
+            "delta_ci": [
+              -0.021345563068118058,
+              0.0027936754735228436
+            ],
+            "repairs": 1,
+            "harms": 4,
+            "shared_error_repairs": 0
+          },
+          "vote_only": {
+            "ba": 0.5512227362855254,
+            "delta_ci": [
+              -0.01807497372324856,
+              0.005144362930675773
+            ],
+            "repairs": 1,
+            "harms": 3,
+            "shared_error_repairs": 0
+          }
+        }
+      }
+    ]
+  }
+}
