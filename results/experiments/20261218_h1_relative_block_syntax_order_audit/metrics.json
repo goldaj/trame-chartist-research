@@ -1,0 +1,102 @@
+{
+  "train": 26277,
+  "monitor": 17520,
+  "monitor_labels_match": true,
+  "bank_sha256": "a23dff167ae199fe2df35e3f299819528f3eeed1ac97d9f0abc71e3b6bd81d01",
+  "input_sha256": {
+    "BTCUSD_bitstamp_1min_2017.csv.gz": "4c215e549bc5898ef52f299332baf65753384ffa19bd0163ec3b8a3eb3927c5e",
+    "BTCUSD_bitstamp_1min_2018.csv.gz": "5d545a64fe6358f7fad25c60086f91753318c8cff5c213f6dee929efc8eec822",
+    "BTCUSD_bitstamp_1min_2019.csv.gz": "0398e6c1e3989710b5354a32f1da76c6db47cc965e6c0d34a40578f799665e8c",
+    "BTCUSD_bitstamp_1min_2020.csv.gz": "cf00dea50649de3d314e5884b86a36a9744ad8272f0825db0aa7f13389b5c532",
+    "BTCUSD_bitstamp_1min_2021.csv.gz": "3e0a3d9f13ac913e0de20cc0d67e2104c434bb202e045a2638a59395928a2e70"
+  },
+  "tie_audit": {
+    "TRAIN": {
+      "n": 26277,
+      "susceptible": 62,
+      "changed": 32
+    },
+    "2020": {
+      "n": 8760,
+      "susceptible": 0,
+      "changed": 0
+    },
+    "2021": {
+      "n": 8760,
+      "susceptible": 0,
+      "changed": 0
+    }
+  },
+  "synthetic": {
+    "permutations": 120,
+    "sign_patterns": 16,
+    "largest_pattern": 16
+  },
+  "results": {
+    "CUT": {
+      "ba": 55.30795133393953,
+      "by_year": {
+        "2020": 56.83036918060323,
+        "2021": 53.80713320941349
+      },
+      "flips": 0,
+      "repairs": 0,
+      "harms": 0,
+      "paired_lower95_pp": 0.0,
+      "old_ba": 55.30795133393953,
+      "changed_decisions": 0
+    },
+    "static": {
+      "ba": 54.992539582533965,
+      "by_year": {
+        "2020": 56.43636741580256,
+        "2021": 53.56981366509497
+      },
+      "flips": 1230,
+      "repairs": 600,
+      "harms": 630,
+      "paired_lower95_pp": -0.6210314844457577,
+      "old_ba": 54.96969697996934,
+      "changed_decisions": 16
+    },
+    "ordered": {
+      "ba": 54.74447309084702,
+      "by_year": {
+        "2020": 56.223593731868846,
+        "2021": 53.28879128835846
+      },
+      "flips": 1476,
+      "repairs": 702,
+      "harms": 774,
+      "paired_lower95_pp": -0.922758163433801,
+      "old_ba": 54.73305178956471,
+      "changed_decisions": 12
+    },
+    "reversed": {
+      "ba": 54.74447309084702,
+      "by_year": {
+        "2020": 56.223593731868846,
+        "2021": 53.28879128835846
+      },
+      "flips": 1476,
+      "repairs": 702,
+      "harms": 774,
+      "paired_lower95_pp": -0.922758163433801,
+      "old_ba": 54.73305178956471,
+      "changed_decisions": 12
+    },
+    "permuted": {
+      "ba": 55.04098167596931,
+      "by_year": {
+        "2020": 56.46603468325835,
+        "2021": 53.636729961436714
+      },
+      "flips": 1341,
+      "repairs": 660,
+      "harms": 681,
+      "paired_lower95_pp": -0.6119899113200615,
+      "old_ba": 55.092505956189065,
+      "changed_decisions": 29
+    }
+  }
+}
