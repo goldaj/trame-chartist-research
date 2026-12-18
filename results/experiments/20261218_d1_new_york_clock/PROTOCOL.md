@@ -1,0 +1,10 @@
+# BTC J+1 — horloge new-yorkaise ou découpages UTC ?
+
+Le motif candidat est la réaction de BTC au découpage d’une journée selon une fenêtre new-yorkaise nominale **09:30–16:00 heure locale**, pas le carnet actions ni la preuve d’une séance ouverte. Inclure les mêmes jours UTC, week-ends et jours fériés compris ; ils conservent la même fenêtre descriptive. Ne pas importer de calendrier après coup.
+
+- Pour chaque origine UTC à minuit, extraire les 1 440 variations logarithmiques de clôture à la minute de la dernière journée close, avec ancre de clôture juste avant la journée. Fin de la fenêtre minute alignée sur sa clôture ; aucune bougie ouverte. La date New York assignée est celle du milieu de la fenêtre UTC close.
+- Socle : rendement du jour, variation absolue cumulée du jour, plus paire sinus/cosinus de l’indice du jour de semaine UTC. Corriger l’offset TWIN par logistique, normalisation TRAIN, ridge 0,003, intercept non pénalisé.
+- Chaque challenger ajoute exactement trois champs : somme signée, somme absolue et contraste de demi-fenêtres des 390 minutes retenues, normalisés par la variation absolue quotidienne (minimum 1e-12).
+- Fenêtres gelées : 09:30–16:00 NY avec DST réelle ; 14:00–20:30 UTC fixe ; 06:30–13:00 NY (phase décalée, conserve le DST). Alignement et données identiques. Contrôles de mars et novembre pour l’horodatage et TZ.
+- TRAIN 2017–19, MONITOR BTC 2020/21 connu, 1 092 / 731 et labels revérifiés sur les clôtures indépendantes. Précontrôle du marqueur minuit avant entraînement ; si une journée incomplète change la cohorte, ne pas annoncer un résultat de comparaison au panel complet. Réserve 2022–26 fermée.
+- Balanced accuracy annuelle/totale, réparations/dégradations, borne bootstrap unilatérale 95 % par blocs disjoints de 14 jours, 2 000 tirages, graine 28741. Critère : battre TWIN, socle et les deux fenêtres témoins les deux années, et obtenir une borne positive contre TWIN. Aucun ajustement d’horloge après observation ni conclusion financière.
