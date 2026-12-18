@@ -1,0 +1,2 @@
+# Prespecified BTC H+1 price-range reentry
+At the final-hour opening, choose a fixed half-hour range from 6 h earlier. Keep only the first entry into that historical range during the completed observation hour. Measure side, first entry timing, and signed departure. Compare a 12 h earlier range and a price-reflected contemporaneous old range (same width). Fixed ridge .05 over CUT; TRAIN 2019, monitor 2020/21 only at 17,520 exact origins. No reopt or reserve access.
