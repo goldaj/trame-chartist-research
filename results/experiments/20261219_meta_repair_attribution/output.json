@@ -1,0 +1,138 @@
+{
+  "H+1": {
+    "train": 17520,
+    "dev": 8760,
+    "bank_sha256": "a23dff167ae199fe2df35e3f299819528f3eeed1ac97d9f0abc71e3b6bd81d01",
+    "dev_reference_ba": 57.28191215317911,
+    "dev_oracle_full": 77.8480339312806,
+    "dev_reference_errors": 3741,
+    "dev_uncovered_errors": 1941,
+    "train_select_pair": [
+      "only_h1",
+      "min15"
+    ],
+    "its_dev_pair_oracle": 74.57855651666277,
+    "dev_best_pair": [
+      "only_h1",
+      "min15"
+    ],
+    "dev_best_pair_oracle": 74.57855651666277,
+    "dev_experts": {
+      "hour": {
+        "covered": 702,
+        "only": 6,
+        "shapley_gain_pp": 2.067413921254687
+      },
+      "min1": {
+        "covered": 611,
+        "only": 71,
+        "shapley_gain_pp": 2.4552412653892075
+      },
+      "min5": {
+        "covered": 987,
+        "only": 102,
+        "shapley_gain_pp": 4.205141999805893
+      },
+      "only_shape": {
+        "covered": 689,
+        "only": 1,
+        "shapley_gain_pp": 1.9325259831065023
+      },
+      "only_h1": {
+        "covered": 383,
+        "only": 256,
+        "shapley_gain_pp": 3.467291284082828
+      },
+      "min15": {
+        "covered": 1180,
+        "only": 301,
+        "shapley_gain_pp": 6.4385073244623685
+      }
+    },
+    "dev_jaccard": {
+      "hour\u00d7min1": 0.4118279569892473,
+      "hour\u00d7min5": 0.5175202156334232,
+      "hour\u00d7only_shape": 0.8621151271753681,
+      "hour\u00d7only_h1": 0.026490066225165563,
+      "hour\u00d7min15": 0.5165189363416599,
+      "min1\u00d7min5": 0.40669014084507044,
+      "min1\u00d7only_shape": 0.42857142857142855,
+      "min1\u00d7only_h1": 0.07692307692307693,
+      "min1\u00d7min15": 0.31788079470198677,
+      "min5\u00d7only_shape": 0.5692883895131086,
+      "min5\u00d7only_h1": 0.07366771159874608,
+      "min5\u00d7min15": 0.5228390723822909,
+      "only_shape\u00d7only_h1": 0.033751205400192864,
+      "only_shape\u00d7min15": 0.4809825673534073,
+      "only_h1\u00d7min15": 0.03236459709379128
+    }
+  },
+  "J+1": {
+    "train": 730,
+    "dev": 365,
+    "bank_sha256": "9b43ac67c01ec84a4d53fdd4f680b07df83ead3fe0014b1d3eb5f09295ceb7a0",
+    "dev_reference_ba": 52.50030051688905,
+    "dev_oracle_full": 70.78224546219498,
+    "dev_reference_errors": 174,
+    "dev_uncovered_errors": 107,
+    "train_select_pair": [
+      "daily",
+      "compass"
+    ],
+    "its_dev_pair_oracle": 67.72448611611972,
+    "dev_best_pair": [
+      "daily",
+      "twin"
+    ],
+    "dev_best_pair_oracle": 68.8709580478423,
+    "dev_experts": {
+      "daily": {
+        "covered": 48,
+        "only": 26,
+        "shapley_gain_pp": 9.360099370917979
+      },
+      "compass": {
+        "covered": 24,
+        "only": 3,
+        "shapley_gain_pp": 3.1688253796530033
+      },
+      "price": {
+        "covered": 7,
+        "only": 0,
+        "shapley_gain_pp": 0.6094232079176183
+      },
+      "volume": {
+        "covered": 11,
+        "only": 0,
+        "shapley_gain_pp": 1.0276425451777056
+      },
+      "twin": {
+        "covered": 20,
+        "only": 5,
+        "shapley_gain_pp": 3.0273320110590216
+      },
+      "lean": {
+        "covered": 10,
+        "only": 1,
+        "shapley_gain_pp": 1.0886224305805987
+      }
+    },
+    "dev_jaccard": {
+      "daily\u00d7compass": 0.2857142857142857,
+      "daily\u00d7price": 0.1,
+      "daily\u00d7volume": 0.1346153846153846,
+      "daily\u00d7twin": 0.13333333333333333,
+      "daily\u00d7lean": 0.09433962264150944,
+      "compass\u00d7price": 0.24,
+      "compass\u00d7volume": 0.25,
+      "compass\u00d7twin": 0.1,
+      "compass\u00d7lean": 0.0967741935483871,
+      "price\u00d7volume": 0.125,
+      "price\u00d7twin": 0.08,
+      "price\u00d7lean": 0.21428571428571427,
+      "volume\u00d7twin": 0.24,
+      "volume\u00d7lean": 0.16666666666666666,
+      "twin\u00d7lean": 0.36363636363636365
+    }
+  }
+}
