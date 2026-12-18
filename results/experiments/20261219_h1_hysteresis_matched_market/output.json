@@ -1,0 +1,51 @@
+{
+  "train": 539,
+  "test": 741,
+  "excluded_boundary": 1,
+  "results": {
+    "CUT": {
+      "ba": 60.860712464486056,
+      "repairs": 0,
+      "harms": 0,
+      "overrides": 0,
+      "lower95_vs_CUT_pp": 0.0
+    },
+    "base": {
+      "ba": 59.2609455817003,
+      "repairs": 72,
+      "harms": 84,
+      "overrides": 156,
+      "lower95_vs_CUT_pp": -4.641709923308406
+    },
+    "adaptive": {
+      "ba": 55.481168500036425,
+      "repairs": 69,
+      "harms": 109,
+      "overrides": 178,
+      "lower95_vs_CUT_pp": -8.050427639873236
+    },
+    "fixed": {
+      "ba": 58.046550593720404,
+      "repairs": 72,
+      "harms": 93,
+      "overrides": 165,
+      "lower95_vs_CUT_pp": -5.771594529461533
+    },
+    "stale_week": {
+      "ba": 56.29380053908355,
+      "repairs": 85,
+      "harms": 119,
+      "overrides": 204,
+      "lower95_vs_CUT_pp": -8.246866029577415
+    }
+  },
+  "pair_lower_adaptive_vs_stale_pp": -4.471544715447155,
+  "pair_lower_adaptive_vs_fixed_pp": -5.101284718618887,
+  "dev_mean_adaptive_tokens": 14.141700404858303,
+  "dev_mean_fixed_tokens": 11.999999999999998,
+  "hashes": {
+    "2019-11": "6a896c7a603a2c8deb12233e53c3f8fbc2676b8c0b7b85fcf53a3b57fad021d7",
+    "2019-12": "bb30eef0f17336dccac395b3ff60df077160548485a3230c6fe62387f48fc79a",
+    "bank": "a23dff167ae199fe2df35e3f299819528f3eeed1ac97d9f0abc71e3b6bd81d01"
+  }
+}
