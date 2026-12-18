@@ -65,3 +65,4 @@ for tag,h,n,field,p in zip(("H+1","J+1"),(3600,86400),(17520,731),("cut","additi
     "oracle_full":float(cap)}
  out[tag]={"N":n,"up":int(y.sum()),"down":int((~y).sum()),"baseline_full":float(base),"windows":rows}
 print(json.dumps(out,indent=2,sort_keys=True))
+
