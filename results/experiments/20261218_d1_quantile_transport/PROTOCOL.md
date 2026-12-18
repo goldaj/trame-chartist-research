@@ -1,0 +1,8 @@
+# BTC J+1 — transport des quantiles entre jours
+
+Hypothèse : une translation ou une déformation de la distribution des rendements horaires entre deux jours clos aide TWIN, même en ignorant l'ordre des heures à l'intérieur de chaque jour. À l'origine UTC, comparer le dernier jour entièrement connu avec son prédécesseur immédiat. Pour chaque jour, diviser ses 24 rendements horaires logarithmiques par leur moyenne absolue (plancher 1e-12), puis calculer les quantiles Q10/Q25/Q50/Q75/Q90 (interpolation linéaire).
+
+- Socle : rendement net et variation cumulée du dernier jour, ses cinq quantiles.
+- Cinq différences de quantiles dernier jour moins jour précédent, plus moyenne de leurs valeurs absolues (distance discrète), et différence entre étirements des queues supérieure/inférieure : ΔQ90 + ΔQ10 − 2ΔQ50. Évaluer les trois bras : socle, socle+transport, socle+même transport avec le jour de référence reculé de sept jours supplémentaires (même jour de semaine que le vrai prédécesseur). Mesures qualitatives, pas une distance de Wasserstein exacte.
+- Test : deux vecteurs de quantiles identiques → zéros ; translation uniforme → distance égale au module et asymétrie nulle. Aucune bougie pas encore close ; vérifier ancrages et cibles de MONITOR indépendamment. Origines communes, TRAIN 2017–19, MONITOR 2020/21. Ne pas utiliser 2022–26.
+- Offset TWIN, standardisation TRAIN, logistique ridge 0,003, intercept libre. Balanced accuracy globale et par année, corrections/erreurs, borne basse bootstrap appariée (blocs 14 jours, 2 000, graine 34231). Aucun gain si pas supérieur à TWIN avec borne positive et supérieur aux deux témoins. Aucun réglage après lecture.
