@@ -1,0 +1,5 @@
+# J+1 : concentration des poids ou sélection des dates d'entraînement ?
+
+Diagnostic du test LOSS-MARGIN déjà publié (mêmes limites, mêmes fenêtres, mêmes modèles). Les deux schémas pondérés restent inchangés. Pour chacun, 32 témoins réassignent les poids sur TRAIN à l'intérieur de chaque bloc (année UTC, vraie direction binaire) par rotation non nulle tirée avec le générateur PCG64 de graine 183990. Chaque rotation conserve la liste des poids, leur effectif de Kish et leur masse par année/direction. Les poids sont ordonnés par date dans chaque groupe pour garder leur séquence cyclique, sans utiliser de cible de MONITOR durant l'ajustement. Les groupes et graines sont identiques pour les deux schémas.
+
+Comparer le score réel et la médiane, l'étendue et le nombre de témoins plus hauts ou égaux, sur les mêmes 731 jours BTC 2020/21. Ne sélectionner aucun témoin comme modèle et ne pas traiter ces rotations dépendantes comme des p-valeurs ou un résultat confirmatoire. Il s'agit de départager concentration seule et affectation aux dates, sans savoir si un troisième mécanisme explique l'écart. Le protocole original ne change pas et la réserve 2022–26 est fermée.
