@@ -20,3 +20,29 @@ For a **schedule-only footprint**, assigning six consecutive hourly origins from
 ## Next gate
 
 Before training, obtain and match fixed historical export rows by operation/date and instrument family; check whether any field really represents a first public timestamp against a contemporaneous public artifact. Start with `amount accepted / amount offered` to distinguish take-up from auction size; track TIPS separately and do not call the ratio a surprise without a pre-operation expectation. If only a dated public snapshot is available, retain the date-only path and reject intraday use. Compare against same weekday/time non-event footprints and report unique eligible origins, paired reference errors and a perfect-edit upper bound before a fit. The above fixture was audited without opening the 2022–2026 reserve or market outcomes. No BTC score was generated.
+
+## Archive payload follow-up
+
+A direct cloud download of the [official fixed-date JSON](https://markets.newyorkfed.org/api/tsy/all/results/details/search.json?startDate=11%2F15%2F2021&endDate=12%2F13%2F2021&securityType=treasury) succeeded after the browser-only lookup. Raw SHA-256: `bf1b12e2f5fb5a9a018df06dffdf99d78b92047662641a89b2faedbd1ffc69f7`.
+
+- All **20** records have status `Results` and match the PDF as a multiset by operation date, scheduled close and coupon/TIPS family. The detail-row accepted-amount sum matches the official header in **20/20**.
+- `lastUpdated` is 46–135 seconds after close (median **80 s**, same local clock assumed within each record). `releaseTime` is 20 or 21 minutes **before** close in every record, so it is incompatible with the documented public *result* clock. Neither API field is verified as first public receipt.
+- `lastUpdated` appears at auction-close cadence even though **20/20** records already carry retrospectively populated price statistics. Do not copy the header time to nested prices. The accepted/offered ratio is **27.62–64.32%**, median **37.29%**; it remains a descriptive, not fitted input.
+
+Reproduce the two candidate-clock comparisons with Python 3 and the downloaded JSON:
+
+```python
+import json, statistics, sys
+from datetime import datetime
+rows = json.load(open(sys.argv[1]))["treasury"]["auctions"]
+delay, release = [], []
+for row in rows:
+    def parse(time):
+        return datetime.fromisoformat(row["operationDate"] + " " + time)
+    close = parse(row["closeTime"])
+    delay.append((datetime.fromisoformat(row["lastUpdated"]) - close).total_seconds())
+    release.append((parse(row["releaseTime"]) - close).total_seconds())
+print(len(rows), min(delay), statistics.median(delay), max(delay), sorted(set(release)))
+```
+
+This qualifies an archive payload, **not** a historical intraday receipt. No TRAME score, training, or use of the 2022–2026 reserve.
