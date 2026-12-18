@@ -1,0 +1,9 @@
+# Kraken : ne pas confondre exécution, publication et intervalle vide
+
+**Piste non admise au backtest primaire.** La [documentation PostTrade de Kraken](https://docs.kraken.com/api/docs/rest-api/get-post-trade) distingue un horodatage de publication de l'exécution et permet de borner l'appel par paire et par dates. Deux requêtes publiques BTC/USD limitées à la première minute UTC du 1er juin 2021 ont expiré ; aucune ligne n'a été lue. Le schéma actuel ne suffit donc pas à établir que l'horodatage de publication est disponible sur tout 2017–2021.
+
+- Les [archives Time & Sales](https://support.kraken.com/articles/360047543791-downloadable-historical-market-data-time-and-sales-) et [archives OHLCVT](https://support.kraken.com/articles/360047124832-downloadable-historical-ohlcvt-open-high-low-close-volume-trades-data) complètes disponibles au moment de ce contrôle couvrent aussi des dates après 2021. Aucun paquet complet n'a été téléchargé. N'accepter que des fragments bornés, préparés sans ouverture de la réserve.
+- Kraken indique que des intervalles sans échange sont omis du fichier OHLCVT. Conserver un masque d'absence. Ne considérer l'intervalle comme véritablement vide que si les bornes, la couverture et la continuité d'un fragment sont vérifiées ; une absence dans un téléchargement partiel n'est pas une bougie de volume zéro.
+- Si des fragments sont disponibles, comparer d'abord la réconciliation (identifiants, volumes, bornes, retards d'exécution-publication) à un petit échantillon avant même un test BTC. Faire ensuite un contrôle horloge d'exécution contre horloge de publication, avec même masque et mêmes origines. Si la publication n'est pas prouvée, qualifier le jeu de rétrospectif ; ne pas assimiler l'heure d'exécution à un reçu de flux.
+
+Audit de disponibilité uniquement. Aucun prix lu, aucun score, réserve intacte.
