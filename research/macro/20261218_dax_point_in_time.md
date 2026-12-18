@@ -1,0 +1,15 @@
+# Token-monde : le DAX historique n'est pas un panier fixe
+
+**Source admissible à instruire, aucun score BTC.** Utiliser le DAX prix (DAXK) si l'on compare les variations de prix à d'autres indices prix. Conserver la variante performance, qui réinvestit les dividendes, comme champ séparé si elle est effectivement disponible. Un ETF, son actif net, un CFD et un future Eurex ne sont pas des remplacements silencieux. Le [glossaire Bundesbank](https://www.bundesbank.de/dynamic/action/en/homepage/glossary/729724/glossary?contentId=653730&firstLetter=D) et la [publication Bundesbank du 8 juillet 2021](https://www.bundesbank.de/resource/blob/869328/295312694bae5b279482dc5c220a49ea/472B63F073F071307366337C94F8C870/2021-07-12-11-56-00-kapitalmarktkennzahlen-data.pdf) distinguent les deux séries.
+
+## Trois jalons à conserver
+
+| Date connue | Effet observé | Conséquence pour une jointure |
+|---|---|---|
+| 3 septembre 2021 | [Annonce officielle de l'élargissement](https://stoxx.com/dax-welcomes-ten-new-members/) | L'annonce est une variable distincte. La date seule ne suffit pas pour l'aligner à H+1. |
+| 16 septembre 2021 | [Ajout Vitesco pendant une séance, puis retrait à la clôture Xetra](https://stoxx.com/unscheduled-adjustment-in-dax-2/) | 31 titres pendant cette séance. Une règle binaire 30 puis 40 ne reconstruit pas les constituants exacts. Cela ne remet pas en cause un indice agrégé officiel déjà calculé. |
+| Clôture du 17 septembre → 20 septembre 2021 | [Raccordement sur les clôtures du vendredi et effet le lundi](https://live.deutsche-boerse.com/news/dax-wird-von-30-auf-40-werte-erweitert) | N'utiliser ni les 40 noms ni leurs poids avant leur date d'application ; le raccordement n'est pas un rendement. |
+
+Le [guide STOXX de juin 2021](https://www.stoxx.com/documents/dax-indices/Documents/News/2021/June/Guide%20to%20the%20DAX%20Equity%20Indices_V11.1.7_ENG.pdf), §6.3.4–6.3.6 et §7.1.1, distingue le calcul au fil des séances, le niveau de règlement issu de l'enchère de milieu de journée, les niveaux indicatifs/corrigés et la clôture. L'[enchère de clôture Xetra](https://www.deutsche-boerse.com/dbg-en/about-us/contact/glossary/glossary-article/Closing-Price-245572) **commence** à 17 h 30 locale : ce n'est pas un reçu d'un niveau définitif à 17 h 30. L'heure civile doit être convertie via Europe/Berlin, pas un UTC+1 fixe. Pour H+1, 17 h 30 locale correspond nominalement à 15 h 30 UTC l'été et 16 h 30 UTC l'hiver, avant l'issue de l'enchère. Ne pas injecter la clôture au début de la séance ni faire passer un marché fermé pour un rendement nul.
+
+**Prochain test admissible :** une source d'écart Europe/États-Unis fondée sur le dernier tick officiel disponible, avec minute de première réception, code de variante et code de qualité. Vérifier séparément la séance exceptionnelle et la semaine du raccordement, comparer un bras DAXK à la référence inchangée et au DAXK retardé d'une séance, aux mêmes dates. La couverture d'archive et l'heure de réception historique ne sont pas établies par ces documents ; pas de fusion, de score ni d'ouverture de la réserve 2022–26.
