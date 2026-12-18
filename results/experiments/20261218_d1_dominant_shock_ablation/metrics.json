@@ -1,0 +1,70 @@
+{
+  "train": 1092,
+  "monitor": 731,
+  "monitor_labels_match": true,
+  "bank_logical_sha256": "9b43ac67c01ec84a4d53fdd4f680b07df83ead3fe0014b1d3eb5f09295ceb7a0",
+  "input_sha256": {
+    "BTCUSD_bitstamp_1min_2017.csv.gz": "4c215e549bc5898ef52f299332baf65753384ffa19bd0163ec3b8a3eb3927c5e",
+    "BTCUSD_bitstamp_1min_2018.csv.gz": "5d545a64fe6358f7fad25c60086f91753318c8cff5c213f6dee929efc8eec822",
+    "BTCUSD_bitstamp_1min_2019.csv.gz": "0398e6c1e3989710b5354a32f1da76c6db47cc965e6c0d34a40578f799665e8c",
+    "BTCUSD_bitstamp_1min_2020.csv.gz": "cf00dea50649de3d314e5884b86a36a9744ad8272f0825db0aa7f13389b5c532",
+    "BTCUSD_bitstamp_1min_2021.csv.gz": "3e0a3d9f13ac913e0de20cc0d67e2104c434bb202e045a2638a59395928a2e70"
+  },
+  "results": {
+    "TWIN": {
+      "ba": 56.31686963345255,
+      "by_year": {
+        "2020": 56.651888090506034,
+        "2021": 55.69759057862165
+      },
+      "flips": 0,
+      "repairs": 0,
+      "harms": 0,
+      "paired_lower95_pp": 0.0
+    },
+    "static": {
+      "ba": 52.65441320717702,
+      "by_year": {
+        "2020": 53.444427457575294,
+        "2021": 51.54569488673917
+      },
+      "flips": 185,
+      "repairs": 87,
+      "harms": 98,
+      "paired_lower95_pp": -6.073549492787241
+    },
+    "dominant_compressed": {
+      "ba": 51.00276155552537,
+      "by_year": {
+        "2020": 50.40972328390154,
+        "2021": 51.464579703178515
+      },
+      "flips": 210,
+      "repairs": 94,
+      "harms": 116,
+      "paired_lower95_pp": -8.093748349796027
+    },
+    "dominant_masked": {
+      "ba": 51.90366245642627,
+      "by_year": {
+        "2020": 52.58217397951383,
+        "2021": 51.19720002403413
+      },
+      "flips": 208,
+      "repairs": 96,
+      "harms": 112,
+      "paired_lower95_pp": -7.2653872331632785
+    },
+    "random_removed": {
+      "ba": 51.018229284560945,
+      "by_year": {
+        "2020": 50.38373337410182,
+        "2021": 51.57273328125939
+      },
+      "flips": 203,
+      "repairs": 89,
+      "harms": 114,
+      "paired_lower95_pp": -8.704089377295603
+    }
+  }
+}
