@@ -1,0 +1,11 @@
+# TGA au jour le jour : disponibilité du Daily Treasury Statement
+
+Source de liquidité publique à distinguer du H.4.1 de la Fed. La page du [Trésor américain](https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/cash-and-debt-forecasting) indique une mise à disposition du DTS au plus tard à 16 h le jour ouvré suivant. Le [document budgétaire FY 2018](https://home.treasury.gov/system/files/266/FY-2018-Treasury-CJ-FINAL.pdf#page=243) précise l'heure de l'Est en décrivant la cible de diffusion. Il s'agit d'une heure cible, pas d'un reçu de publication pour chaque ligne. [Dictionnaire de l'API](https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/operating-cash-balance) : solde d'ouverture, dépôts/retraits, solde de fin de journée sont des concepts distincts, exprimés en millions de dollars. Ne pas prendre la description générique de record_date pour un horodatage réel de mise en ligne.
+
+## Deux frontières illustratives
+
+Si le calendrier du service suit les jours fériés fédéraux de l'[OPM](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/), jeudi 23 décembre 2021 a pour échéance nominale lundi 27 décembre 21 h UTC ; jeudi 30 décembre a pour échéance lundi 3 janvier 2022 21 h UTC, les vendredis 24 et 31 étant observés. Dans les deux exemples, substituer minuit UTC en fin de date d'observation rendrait les lignes admissibles 93 heures avant cette échéance. Ce n'est pas une mesure du retard réel : il faut une preuve d'archive horodatée. L'exemple du 30 décembre illustre qu'une date d'observation avant 2022 ne suffit pas pour autoriser l'enregistrement dans le corpus visible de recherche avant la coupure.
+
+## Préspécification
+
+Si un échantillon de premières éditions et d'horodatages est vérifié, tester d'abord le changement du solde publié et, séparément, dépôts moins retraits, en distinguant normalisation sur TRAIN, fusion comptable éventuelle et heure de réception. À J+1 seul l'élément à disposition avant chaque origine est porté en avant ; contrôler l'âge, les jours fériés et les mises à jour rares contre le témoin. Une baisse du TGA ne décrit pas à elle seule une injection nette de liquidité ni une direction du BTC. Aucun fichier de soldes, chemin de réserve ou prix n'a été lu pour cette qualification ; aucun score.
