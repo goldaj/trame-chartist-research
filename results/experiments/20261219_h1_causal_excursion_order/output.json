@@ -1,0 +1,43 @@
+{
+  "train": 17517,
+  "dev_2019": 8760,
+  "dev_labels_match": true,
+  "bank_sha256": "a23dff167ae199fe2df35e3f299819528f3eeed1ac97d9f0abc71e3b6bd81d01",
+  "input_sha256": {
+    "BTCUSD_bitstamp_1min_2017.csv.gz": "4c215e549bc5898ef52f299332baf65753384ffa19bd0163ec3b8a3eb3927c5e",
+    "BTCUSD_bitstamp_1min_2018.csv.gz": "5d545a64fe6358f7fad25c60086f91753318c8cff5c213f6dee929efc8eec822",
+    "BTCUSD_bitstamp_1min_2019.csv.gz": "0398e6c1e3989710b5354a32f1da76c6db47cc965e6c0d34a40578f799665e8c"
+  },
+  "results": {
+    "CUT": {
+      "ba": 57.28191215317911,
+      "flips": 0,
+      "repairs": 0,
+      "harms": 0,
+      "paired_lower95_pp": 0.0
+    },
+    "static": {
+      "ba": 56.97842830799764,
+      "flips": 658,
+      "repairs": 323,
+      "harms": 335,
+      "paired_lower95_pp": -0.714680276202705
+    },
+    "excursion": {
+      "ba": 57.597659367871415,
+      "flips": 737,
+      "repairs": 389,
+      "harms": 348,
+      "paired_lower95_pp": -0.20341343096776393
+    },
+    "reverse": {
+      "ba": 57.572793645639784,
+      "flips": 701,
+      "repairs": 370,
+      "harms": 331,
+      "paired_lower95_pp": -0.1730164272320496
+    }
+  },
+  "lower_excursion_vs_static": 0.10338598746246076,
+  "lower_excursion_vs_reverse": -0.16844911568511237
+}
