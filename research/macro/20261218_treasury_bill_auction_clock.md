@@ -1,0 +1,14 @@
+# Bons du Trésor US à 4 semaines : horloge des résultats d’enchère
+
+Contrôle de disponibilité, pas un backtest. Hypothèse à qualifier : demande à court terme mesurée par taux de couverture (montants soumis/acceptés selon la définition du communiqué) et part indirecte des montants compétitifs acceptés. Ces variables ne sont pas un taux réel et ne représentent pas une surprise de taux par rapport au marché secondaire.
+
+| Enchère | Clôture compétitive documentée | Premier créneau H1 UTC strictement après la clôture | Premier créneau J1 UTC après la clôture |
+|---|---|---|---|
+| 2 juillet 2018, 28 jours | 13 h ET = 17 h UTC | 2 juillet 18 h UTC | 3 juillet 00 h UTC |
+| 11 juillet 2019, 28 jours | 11 h 30 ET = 15 h 30 UTC | 11 juillet 16 h UTC | 12 juillet 00 h UTC |
+
+Les heures viennent de la [modification spéciale de calendrier de 2018](https://www.treasurydirect.gov/instit/annceresult/press/preanre/2018/BPD_SPL_20180628_1.pdf) et de [l’annonce d’émission de juillet 2019](https://www.treasurydirect.gov/instit/annceresult/press/preanre/2019/A_20190709_1.pdf). Le [résultat du 2 juillet 2018](https://www.treasurydirect.gov/instit/annceresult/press/preanre/2018/R_20180702_3.pdf) est daté et donne les champs attendus, mais ne porte pas l’heure effective de réception. Un horaire fixe à 11 h 30 ET aurait possiblement activé ce résultat dès 16 h UTC, **deux origines horaires trop tôt**, avant même la clôture réelle. Une jointure à minuit le jour de l’enchère est nécessairement anticipative dans les deux cas. À l’inverse, dater les résultats du jour d’émission mélange l’information et le règlement : l’émission associée au 2 juillet date du 5 juillet.
+
+TreasuryDirect indique que [la page des résultats](https://www.treasurydirect.gov/auctions/announcements-data-results/announcement-results-press-releases/auction-results/) est actualisée dès leur disponibilité et retrace [un objectif de diffusion rapide et des notifications aux participants](https://www.treasurydirect.gov/research-center/timeline/auctions/) : ni l’un ni l’autre ne fournit le reçu public daté à la minute pour chaque enchère historique. Les créneaux calculés sont des **bornes nécessaires**, pas des horaires qualifiés. Pour reproduire, parser les deux horodatages `2018-07-02T13:00:00-04:00` et `2019-07-11T11:30:00-04:00`, puis prendre le prochain multiple strict de 3600 ou 86400 secondes Unix. Ne pas traiter les horaires de clôture comme les instants de publication.
+
+Suite uniquement si historique qualifié : conserver CUSIP, maturité, nouvelle émission/réouverture, offre initiale, clôture compétitive et première publication archivée ; comparer sur des côtes d’information identiques. Les 8 semaines débutent en 2018 (voir la chronologie), donc pas de prolongement fictif à 2017 pour un écart 4/8 semaines. Aucun prix, modèle ni réserve 2022–26 utilisés ici.
