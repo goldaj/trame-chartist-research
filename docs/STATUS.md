@@ -1,5 +1,20 @@
 # État scientifique — 29/11/2026
 
+## Point de reprise du 19 décembre, cinq volets
+
+La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
+
+### Résultats à retenir
+
+- **Prévoir le token ne suffit pas à prévoir le sens.** Sur 1 459 heures 2019, le [modèle ordinal de tokens](../results/experiments/20261219_h1_token_vs_direction_objective/REPORT.md) améliore la reconnaissance du symbole (24,13 → 28,38 %) mais n'atteint que 50,21 % de direction, contre 58,70 % pour CUT sur **ce même lot**. La [décomposition de perte](../results/experiments/20261219_meta_direction_shape_loss_split/REPORT.md) isole la part utile : la forme s'améliore, la direction se dégrade. Avec [une sortie de forme séparée et une direction verrouillée](../results/experiments/20261219_h1_direction_locked_shape_head/REPORT.md), la reconnaissance atteint 29,20 % sans changer **aucune** décision CUT. C'est utile pour représenter la forme, pas pour déclarer un gain de prévision directionnelle.
+- **Un mois au-dessus de 60 % ne suffit pas.** Les [60 mois des références gelées](../results/experiments/20261219_meta_reference_month_tail/REPORT.md) montrent qu'au moins 60 % arrivent déjà 3 fois sur 60 à H+1 et 16 fois sur 60 à J+1, sans changer de modèle. TWIN dépasse 60 % sur sept mois du monitoring mais ne fait que 56,32 % sur les deux ans. Comparer les mêmes dates, vérifier la persistance, ne pas annoncer un objectif atteint sur un sous-lot.
+- **Transport J+1 non répliqué.** Le [transfert BTC→ETH de 2019](../results/experiments/20261219_d1_btc_eth_transfer/REPORT.md) fait 59,65 % contre 53,49 % natif ETH ; une fois verrouillé, il fait [53,56 % contre 54,31 % en 2020–21](../results/experiments/20261219_d1_btc_eth_static_transport/REPORT.md), défavorable les deux ans. Le [rejeu natif BTC](../results/experiments/20261219_d1_btc_native_static_transport/REPORT.md) fait 54,91 % contre 56,32 % pour TWIN. Aucun ne remplace la référence.
+- **Données horaires : venue et champ exacts.** Le [contrôle natif Bitstamp](../results/experiments/20261219_h1_bitstamp_native_static/REPORT.md) confirme 2 586/2 586 étiquettes sur quatre mois exploratoires. Les [étiquettes des autres venues](../results/experiments/20261219_h1_three_venue_clock_audit/REPORT.md) s'en écartent même dans la même devise. Sur quatre jours 2019, le [volume acheteur preneur Binance](../research/market_data/20261219_binance_taker_flow_redundancy.md) est exactement reconstructible à partir du champ officiel des bougies minute : pas besoin d'agréger à nouveau les échanges pour ce signal. C'est une validation de source, pas de performance.
+- **Macro : contrôler les dates de disponibilité.** Les [versions du NFCI](../research/macro/20261219_nfci_vintage_clock_fixture.md) et [ses semaines fériées](../research/macro/20261219_nfci_holiday_vintage_pairs.md), ainsi que le [SOFR](../research/macro/20261219_sofr_observation_publication_fixture.md), documentent les biais d'un rattachement naïf à la date d'observation. Aucun nouveau score de prévision macro.
+
+**Priorité pratique :** tester l'information disponible et non déjà reflétée dans les champs OHLC simples (par exemple le volume signé), comparer aux mêmes dates à témoins causaux, et dissocier les sorties de forme de la direction de déploiement. Préserver la réserve et le score original en cas d'échec.
+
+
 ## 18 décembre : tests témoins et critères de poursuite
 
 Les références gelées restent **55,31 % à H+1** (CUT, 17 520 h) et **56,32 % à J+1** (TWIN, 731 j) sur BTC 2020/21. Aucune confirmation du seuil de 60 % ; la réserve 2022–2026 demeure fermée.
