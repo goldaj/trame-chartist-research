@@ -1,0 +1,3 @@
+# BTC H+1: remove the largest closed one-minute move
+
+Using the same 17,520 forecast dates as CUT, removing the largest observed minute and adding its sign-stability features achieved 55.102%, versus CUT 55.308% (−0.206 pp; paired UTC-day bootstrap 95% interval −0.434 to +0.007 pp). It repaired 168 decisions and damaged 203, with a negative difference in both calendar years. Same-size controls removing a minute 19 positions later in the closed window or the fixed 50th minute did worse (54.694% and 54.666%), but that does not make the correction useful against CUT. Fit and scaling only on 2019; test 2020–21. Nothing from 2022–26 was read. `python run.py PATH_TO_TRAME_RECOVERY PATH_TO_FROZEN_H1_NPZ`. No prices published.
