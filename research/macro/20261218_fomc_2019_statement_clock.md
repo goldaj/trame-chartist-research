@@ -1,0 +1,5 @@
+# 2019 development calendar: eight scheduled FOMC statements
+
+From the [Fed historical year index](https://www.federalreserve.gov/monetarypolicy/fomchistorical2019.htm), select the eight normal meeting statements (not later minutes, separate implementation releases or unscheduled secondary statements), then verify the release clock on each linked statement. The [CSV](20261218_fomc_2019_statement_clock.csv) lists two EST at 19:00Z and six EDT at 18:00Z; all eight release at 14:00 New York. Keep 2019 as a separate development clock, not a held-out replication if any 2019 model training used it.
+
+A memo on source design: the Fed [historical archive guidance](https://www.federalreserve.gov/monetarypolicy/fomc_historical.htm) distinguishes the historical projections exhibits/meeting release material from versions formerly included in the minutes. Do not assign statement times to all tables or textual detail. Also do not convert the confirmed event time into a calibrated numerical surprise without a separate pre-release expectations source. No forecasts, market prices, or 2022–26 reserve accessed in this step.
