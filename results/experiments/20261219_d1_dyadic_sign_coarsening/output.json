@@ -1,0 +1,43 @@
+{
+  "train": 727,
+  "dev_2019": 365,
+  "dev_labels_match": true,
+  "bank_sha256": "9b43ac67c01ec84a4d53fdd4f680b07df83ead3fe0014b1d3eb5f09295ceb7a0",
+  "input_sha256": {
+    "BTCUSD_bitstamp_1min_2017.csv.gz": "4c215e549bc5898ef52f299332baf65753384ffa19bd0163ec3b8a3eb3927c5e",
+    "BTCUSD_bitstamp_1min_2018.csv.gz": "5d545a64fe6358f7fad25c60086f91753318c8cff5c213f6dee929efc8eec822",
+    "BTCUSD_bitstamp_1min_2019.csv.gz": "0398e6c1e3989710b5354a32f1da76c6db47cc965e6c0d34a40578f799665e8c"
+  },
+  "results": {
+    "TWIN": {
+      "ba": 52.500300516889055,
+      "flips": 0,
+      "repairs": 0,
+      "harms": 0,
+      "paired_lower95_pp": 0.0
+    },
+    "static": {
+      "ba": 52.72418559923068,
+      "flips": 172,
+      "repairs": 89,
+      "harms": 83,
+      "paired_lower95_pp": -3.950390285692873
+    },
+    "coarsened": {
+      "ba": 51.425952638538284,
+      "flips": 162,
+      "repairs": 81,
+      "harms": 81,
+      "paired_lower95_pp": -6.504210181475933
+    },
+    "permutation": {
+      "ba": 51.06082461834356,
+      "flips": 149,
+      "repairs": 74,
+      "harms": 75,
+      "paired_lower95_pp": -5.608579400139501
+    }
+  },
+  "lower_coarsened_vs_static": -5.541207653170952,
+  "lower_coarsened_vs_permutation": -4.434437728142245
+}
