@@ -1,0 +1,9 @@
+# GLD : demande d'or via créations de parts plutôt que prix de l'or
+
+Qualification de source uniquement. La page du [sponsor SPDR Gold Shares](https://www.spdrgoldshares.com/usa/gld/) distingue les onces du site, qui suivent la **date de transaction**, de la liste des lingots, qui suit la **date de règlement**. Le cours de l'or indiqué à 16 h 30 New York et le fixing LBMA PM ne sont pas l'heure de publication de l'encours ou du nombre de parts. Ne pas aligner ces sources sur une même date UTC par défaut.
+
+Le [10-K 2021 du Trust](https://www.sec.gov/Archives/edgar/data/1222333/000119312521340496/d121499d10k.htm) documente la création et le rachat par paniers de 100 000 parts, lesquels impliquent des dépôts ou distributions d'or par des participants autorisés. Il distingue l'or à recevoir et l'or détenu ; le trust peut aussi vendre de l'or pour ses frais. Le mouvement des onces ne mesure donc ni exactement le flux de créations/rachats, ni le volume de transactions sur l'ETF, ni l'ensemble de la demande d'or. Pour un signal, privilégier la variation du nombre de parts sur date de transaction (avec contrôle des modifications administratives) et utiliser les onces comme vérification distincte.
+
+## Prochain verrou
+
+L'archive quotidienne téléchargeable du sponsor décrit les observations, pas leur première réception. Le rapport annuel confirme la définition et ne prouve pas l'heure de livraison des lignes quotidiennes. Obtenir d'abord des captures contemporaines, versionnées, prouvant la disponibilité d'un échantillon avant cible. En cas de disponibilité établie, tester en priorité à J+1 la direction et la taille des créations nettes mesurées en paniers, séparées du rendement GLD et du ratio BTC/or, avec témoin de même calendrier et mêmes origines. Ne pas traiter les jours où l'ETF est fermé comme des observations de flux non nul, ni publier de fichier sous droits inconnus. Aucun historique de parts, prix ou réserve exploité ; aucun score.
