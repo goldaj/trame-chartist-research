@@ -1,0 +1,9 @@
+# BTC J+1 — ordre relatif des mèches hautes et basses
+
+Hypothèse : une excitation des mèches hautes puis basses, ou l'ordre inverse, contient une information non présente dans leurs marges ni dans leur association au même instant. Dans la dernière journée UTC entièrement close, prendre 24 OHLC horaires et calculer U=log(haut/clôture) et L=log(clôture/bas), sans utiliser la journée cible. Centrer chaque canal dans la journée, puis diviser par sa norme euclidienne (plancher 1e-12).
+
+- Pour chacun des retards 1, 3 et 6 heures, un champ signé : somme des produits U à l'instant i avec L à i+retard, moins somme des produits dans l'ordre inverse. Pas de raccord de fin de journée.
+- Socle : rendement net, variation, occupation positive et amplitude moyenne du niveau comme dans l'essai des mèches ancrées ; ajouter les moyennes des deux mèches, leurs normes centrées et leur produit contemporain normalisé. 
+- Contrôle : permuter ensemble les paires de mèches de chaque journée, avec graine 34131 ; utiliser le socle original inchangé. Cela conserve les distributions et l'association contemporaine tout en supprimant l'ordre. Ne pas utiliser l'inversion temporelle comme contrôle principal car elle se contente de changer le signe du champ.
+- Fixture : une impulsion haute suivie d'une basse de deux pas donne score +1 pour un retard de deux ; ordre inversé −1. Une paire de canaux identiques donne la valeur nulle.
+- Correction logistique offset TWIN, standardisation 2017–19, ridge 0,003, intercept libre. MONITOR exploratoire 2020/21, mêmes 731 cibles aux clôtures, scores par année. Témoin non permuté et permutation, corrections/erreurs et borne appariée 95 % par blocs disjoints de 14 jours, 2 000 tirages, graine 34132. La réserve 2022–26 reste fermée. Une borne supérieure à zéro contre TWIN et un meilleur score que chacun des deux témoins sont nécessaires pour examiner une confirmation indépendante, sans promotion sur ce lot.
