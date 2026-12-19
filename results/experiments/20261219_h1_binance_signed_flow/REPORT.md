@@ -1,0 +1,7 @@
+# BTC H+1 : le flux acheteur agressif n'améliore pas la direction
+
+Sur **1 282 heures DEV** appariées novembre–décembre 2019, le flux Binance BTCUSDT donne **56,905 %** de balanced accuracy, contre **58,539 %** pour CUT (−1,634 pt ; borne unilatérale à 95 % −3,243 pts), **57,377 %** pour les seules variables prix/volume et **57,916 %** lorsque les deux variables de flux sont décalées de sept jours, sans modifier le prix/volume courant. Le flux a corrigé 111 erreurs de CUT mais en a créé 129 sur 240 décisions changées. Aucune promotion.
+
+[Protocole avant calcul](PROTOCOL.md) · [Code](run.py) · [Chiffres et empreintes d'entrée](metrics.json) · [Équivalence exacte archive agrégée / minute](../../../research/market_data/20261219_binance_taker_flow_redundancy.md).
+
+1 280 heures TRAIN (août–septembre 2019). Témoins sur exactement les mêmes dates, même label Bitstamp. Champs taker-buy en BTC et volume total du fournisseur, pas une approximation par couleur de bougie. L'embargo d'une heure n'établit pas à lui seul la réception en temps réel ; l'étude ne couvre ni d'autres carnets ni des régimes récents. Réserve 2022–2026 intacte. Premier lancement stoppé au contrôle de structure (total d'heures codé en dur incorrect), avant chargement des labels ; remplacé par le contrôle mensuel et l'exigence de 60 minutes strictement contiguës, sans modifier le protocole. Deux exécutions CPU monothread donnent des agrégats identiques : SHA-256 `c34e745d103b9fe7ee98eb53d2990e24180f8b7137fca1994ce7b31039e6be41`.
