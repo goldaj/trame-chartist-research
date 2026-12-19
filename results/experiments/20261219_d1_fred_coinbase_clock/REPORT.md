@@ -1,0 +1,6 @@
+# Coinbase via FRED : une date quotidienne ne définit pas la même cible
+[Protocole](PROTOCOL.md) · [Calcul d'horloge](clock.js). La [fiche FRED](https://fred.stlouisfed.org/series/CBBTCUSD) indique un point quotidien à 17 h PST. Même sans trancher si le fournisseur entend littéralement UTC−8 ou « heure Pacific » :
+- 15 janvier 2021 : 16 janvier 01 h UTC dans les deux interprétations ;
+- 15 juillet 2021 : 16 juillet 01 h UTC à offset fixe ou 16 juillet 00 h UTC en heure locale d'été.
+
+Aucune hypothèse ne permet le rattachement au minuit UTC du **15**. Même le premier minuit suivant le **16** n'est pas un point de disponibilité démontré : dans un cas il précède l'observation, dans l'autre il coïncide au mieux avec elle. Le délai de diffusion historique reste inconnu. Le décalage d'horloge s'ajoute à la différence de venue et de définition de la clôture. FRED signale des restrictions sur la reproduction des données Coinbase ; aucune observation n'est récupérée ou reproduite par ce test. À garder comme comparateur documentaire, pas comme label J+1 ou substitut au lot Coinbase natif. Aucun score de marché ; pas d’accès à la réserve.
