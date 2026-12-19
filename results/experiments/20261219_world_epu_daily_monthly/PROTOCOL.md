@@ -1,0 +1,3 @@
+# Incertitude de politique économique : quotidien et mensuel
+
+Audit des définitions d'origine de l'EPU américain (Baker, Bloom et Davis) et de la datation des versions. Comparer source des journaux, normalisation et couches non narratives, ainsi que l'information requise pour rendre une valeur quotidienne disponible avant l'origine BTC H+1/J+1. Vérifier si regrouper les dates quotidiennes permet de reproduire l'indice mensuel. Aucune valeur 2022–26, aucun téléchargement du fichier de série mixte ni de contenu de presse : documentation seulement. Ne pas traiter une date d'article, de période d'observation ou de mise à jour générale comme une heure de réception. Aucun score.
