@@ -1,0 +1,3 @@
+# Chercher une minute historique native en dehors des requêtes fragmentées
+
+Audit de documentation uniquement, postérieur au délai du lot 6–7 octobre. Chercher des archives explicitement Bitstamp BTC/USD, minute ou transactions permettant reconstruction. Évaluer source originelle, période 2018, bornage de téléchargement à la période pré-2022, gratuité sans compte, UTC/absence de bougie et licence. Aucun téléchargement massif ou contournement de limitation/accès ; ni d'usage des prix postérieurs à 2021. Toute source future doit reproduire HLCV et les étiquettes sur lot M1/H1 Bitstamp déjà qualifié avant admission. Préférer une source primaire et noter explicitement les incertitudes de licence et de réception. Pas de score.
