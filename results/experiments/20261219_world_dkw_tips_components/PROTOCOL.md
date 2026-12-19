@@ -1,0 +1,2 @@
+# DKW : séparer attentes d'inflation et primes
+Lire le produit officiel de staff Fed : vérifier l'identité signée de la compensation TIPS, la définition du taux réel modèle, et fréquence de livraison vs observations. Illustration purement calendaire sur décembre 2021 (pas de valeurs de marché) : dernier jour ouvré de novembre, quatrième jour ouvré de décembre ; ne pas assimiler l'objectif de publication à une heure reçue. Le CSV actuel couvre la réserve, ne pas le récupérer. Aucun score ou inversion des résultats, aucun changement de modèle.
