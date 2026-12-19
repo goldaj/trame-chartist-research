@@ -76,6 +76,14 @@ Références gelées **55,31 % H+1** et **56,32 % J+1**. Pas de confirmation à 
 
 Aucune confirmation des **60 %**, références **55,31 % H+1 et 56,32 % J+1**, réserve 2022–26 intacte.
 
+### Suivi du 19 décembre, 03 h 54 Strasbourg
+
+- **J+1 :** [PAXG en variable seule](../results/experiments/20261219_d1_paxg_ratio_covariate/REPORT.md), sans changer la cible BTC/USD, ne bat ni le témoin natif (**50,88 %**) ni TWIN (**55,84 % sur les mêmes 364 jours**). Prix uniquement, retard minimal de 24 h, 81 dates d'ajustement. Ni le ratio synthétique (50,34 %) ni la paire directe (50,61 %) ne répare de décision du modèle natif. Aucun routage sur ce signal.
+- **Grammaire minute :** sur le même lot natif, [choisir l'ouverture ou la clôture précédente](../results/experiments/20261219_h1_minute_anchor_sensitivity/REPORT.md) modifie 14 des 119 symboles comparables, dont six inversions. [Deux clôtures de confirmation](../results/experiments/20261219_grammar_native_barrier_confirmation/REPORT.md) filtrent 20 des 90 premières touches et en retournent six. Une [fixture d'arrivées désordonnées](../results/experiments/20261219_grammar_minute_arrival_watermark/REPORT.md) montre pourquoi un token définitif doit attendre les données antérieures nécessaires. Ces trois contrôles ne sont pas des gains de direction. L'[extension du week-end](../results/experiments/20261219_h1_bitstamp_m1_first_weekend/REPORT.md) et [l'année 2012](../results/experiments/20261219_d1_bitstamp_2012_gate/REPORT.md) n'ont pas répondu ; ne pas relancer en boucle.
+- **Macro :** [crédit BCE](../results/experiments/20261219_world_ecb_bank_lending_clock/REPORT.md), 19–26 jours de retard par rapport à la fin du trimestre dans les quatre communiqués 2021 ; jour public seulement. [Census, demandes EIN](../results/experiments/20261219_world_bfs_weekly_monthly/REPORT.md), la publication hebdomadaire débute en avril 2020 même si l'historique fourni remonte à 2006. Pas de nouvelle série à heure attestée.
+
+Pas de candidat promu, **55,31 % H+1 et 56,32 % J+1** sur les cohortes historiques de référence, réserve fermée. Priorité à une série effectivement datée et à de nouvelles dates pour départager les variantes de grammaire sans optimiser sur les 120 heures.
+
 ## 18 décembre : tests témoins et critères de poursuite
 
 Les références gelées restent **55,31 % à H+1** (CUT, 17 520 h) et **56,32 % à J+1** (TWIN, 731 j) sur BTC 2020/21. Aucune confirmation du seuil de 60 % ; la réserve 2022–2026 demeure fermée.
