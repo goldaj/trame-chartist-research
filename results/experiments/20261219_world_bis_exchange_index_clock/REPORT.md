@@ -1,0 +1,7 @@
+# Change effectif BRI : observation quotidienne, publication groupée
+
+La [BRI](https://data.bis.org/topics/EER) définit le nominal comme une moyenne géométrique de changes bilatéraux pondérés par les échanges. Le réel corrige le nominal des prix à la consommation relatifs. Ce ne sont ni le DXY ni un cours EUR/USD ; pour chacune des séries, l'indice peut être comparé à ses propres niveaux et à ses propres variations. Les poids commerciaux sont recalculés par sous-périodes de trois ans : la composition du panier fait partie de la définition et son millésime compte.
+
+La [FAQ BRI](https://data.bis.org/faq?stats-faqs=2) précise que les indices **quotidiens sont nominaux uniquement** et actualisés généralement en milieu de semaine ; les indices mensuels sont généralement publiés vers le milieu du mois. La fréquence des observations ne prouve donc pas une réception quotidienne. Une valeur réelle mensuelle n'est pas une valeur journalière corrigée en temps réel, même si on peut reporter sa dernière valeur connue en conservant son âge.
+
+**Décision :** garder nominal quotidien et réel mensuel comme deux familles, ne pas interpoler de réel quotidien pour faire un test causal. Sans consolidation des dates de publication et poids tels que connus en 2020/21, aucun signal n'est admis. Audit documentaire des définitions, pas d'heures certifiées, de valeurs récentes ou de score. [Protocole](PROTOCOL.md).
