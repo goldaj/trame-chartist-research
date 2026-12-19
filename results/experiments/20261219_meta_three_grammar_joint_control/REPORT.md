@@ -1,0 +1,5 @@
+# Trois grammaires J+1 : aucun gain contre le contenu après incertitude conjointe
+
+Sur les 731 mêmes jours, les écarts appariés face au contenu sont **−0,607 pt** extrêmes, **+1,523** polarité récente et **+1,107** premiers retours. En rééchantillonnant les mêmes 105 blocs pour les trois, la marge conjointe descriptive du maximum à 95 % est de **3,105 pts** : bornes −3,711, −1,582 et −1,998 pts. Les bornes individuelles sont déjà négatives (−2,479, −0,207 et −1,911). Les corrélations entre écarts rééchantillonnés sont entre −0,099 et +0,090 ; cela ne démontre pas des expériences indépendantes ni une correction de toutes les recherches effectuées. Aucun gain retenu, aucune nouvelle réestimation.
+
+Parents immuables identiques à [l'audit des corrections](../20261219_meta_three_recent_d1_grammars/REPORT.md). Deux exécutions CPU monothread à l'identique, agrégat SHA-256 `21638d767adb8e524394be004720da9ebc2a49074e2a688efb2cc7d34bad3101`. Réserve intacte. [Protocole](PROTOCOL.md) · [Code](run.py) · [Chiffres](metrics.json)
