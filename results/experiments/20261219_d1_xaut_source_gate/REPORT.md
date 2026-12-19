@@ -1,0 +1,3 @@
+# XAUt/USD : archive non reçue, test de cible non lancé
+
+L'[API publique Bitfinex](https://docs.bitfinex.com/reference/rest-public-candles) n'a pas répondu dans la fenêtre de huit secondes sur deux requêtes identiques espacées de plus d'une minute. Aucune bougie ni observation n'a été récupérée. Ce n'est pas la preuve que l'historique manque, ni un verdict sur la qualité de XAUt comme cible. En l'état, ne substituer ni GLD, ni PAXG, ni un fixing à la série prévue. Le code de contrôle des jours, de la continuité et du volume du week-end est prêt. Aucun accès réserve et rien à faire pour Jason. [Protocole](PROTOCOL.md) · [Code](run.py)
