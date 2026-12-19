@@ -1,0 +1,6 @@
+# BTC/USD natif : historique quotidien étendu à 2013
+[Protocole](PROTOCOL.md) · [Code](gate.py) · [Agrégats et empreintes](aggregate.json). Trois réponses HTTP 200 de [Bitstamp](https://www.bitstamp.net/api/). **730 jours 2013–14** : 365/365 par année, marché et ordre UTC exacts, pas de trou ni champ OHLCV incohérent. Sur la requête distincte autour du 31 décembre 2014 et du 1er janvier 2015, les **10 champs OHLCV** correspondent numériquement aux archives annuelles, et le sens interclôture du passage concorde. Le label cible de ce passage se ferme à 00 h UTC le 2 janvier 2015. On ne confond pas l'ouverture d'une bougie et sa date de clôture.
+
+Avec [2015–16](../20261219_d1_bitstamp_2015_2016_bridge/REPORT.md), la source couvre 1 461 barres quotidiennes de 2013 à 2016, sans trous. La cohérence de deux requêtes au même éditeur n'est pas une validation externe ni une preuve de fraîcheur historique. Aucun label gelé indépendant revendiqué sur ces anciennes années ; utiles pour des fenêtres de TRAIN ou une comparaison historique figée à l'avance, pas pour déclarer une réserve intacte.
+
+Reproduction : `python gate.py CHEMIN_2015.json` depuis le répertoire des trois archives ; le fichier 2015 est contrôlé par son empreinte connue. Deux sorties identiques. Aucun fit, score ni lecture de 2022–26.
