@@ -1,0 +1,3 @@
+# Qualification de l'indicateur avancé composite OCDE (CLI)
+
+Hypothèse documentaire : les communiqués d'époque permettent de distinguer date d'observation et date de publication du CLI agrégé. Vérifier deux communiqués mensuels préspécifiés (avril et mai 2020, en mois de publication, non d'observation), uniquement par archives OCDE officielles. Noter le mois des observations, la date et l'heure si fournies, et les limites de révision. Témoin : rattachement au premier jour du mois observé. Plafond de quatre ouvertures officielles ; aucun substitut moderne, aucune valeur utilisée, aucun calcul de marché. Si l'heure ou la première version n'est pas prouvée, pas de signal H+1 ; ne pas admettre non plus J+1 sans origine de disponibilité documentée. Réserve 2022–26 intacte.
