@@ -1,0 +1,5 @@
+# Gemini BTC/USD : format et horloge documentés, dates non confirmées
+
+[Protocole](PROTOCOL.md). La [documentation Gemini du collecteur](https://docs.tardis.dev/historical-data-details/gemini) annonce une collecte depuis août 2019 et montre des exemples BTCUSD pour les cotations et le carnet au 1er janvier 2020. Elle décrit le canal Gemini WebSocket V2 enregistré avec un horodatage local. La [référence CSV du collecteur](https://docs.tardis.dev/downloadable-csv-files/api) explique que ses fichiers journaliers sont classés par réception chez lui, et non par seule horloge de place. Ce n'est pas une mesure de la latence disponible sur la machine de décision.
+
+L’[endpoint de couverture Gemini](https://api.tardis.dev/v1/exchanges/gemini) a été reconnu comme JSON, mais son contenu n’a pas été rendu dans le contrôle documentaire. Je n’ai pas vérifié les deux dates préfixées du 1er juillet et du 1er octobre 2021 pour les cotations BTCUSD, ni confirmé séparément l’horloge de la place dans les archives. L’exemple de 2020 n’est pas un remplacement. Pas de téléchargement de cotations, pas de test de direction, pas d’accès à la réserve.
