@@ -1,0 +1,5 @@
+# Un token de rythme change-t-il artificiellement à la frontière ?
+
+Contrôle synthétique. Tous les chemins de 8 pas dans {-1,0,+1}, toutes les partitions en deux segments contigus non vides (sept coupures). Un zéro coupe une répétition directionnelle. Référence : longueur maximale d’une suite de signes égaux non nuls sur la trajectoire entière. Témoin : maximum des longueurs déjà calculées dans les deux morceaux, ignorant la frontière. Candidat : ajouter la somme du suffixe gauche et du préfixe droit en longueur seulement si leurs signes non nuls coïncident, puis prendre le maximum. Aucune valeur future : les deux segments doivent être fermés.
+
+Mesures : nombre de cas, sous-estimations du témoin et désaccords du candidat, écart maximal et ventilation par position. Aucun tirage, deux rejeux identiques, ≤60 s sur un CPU, zéro hausse/trade ou prévision. Condition technique : zéro désaccord du candidat. Pour la suite retenir la même suite de signes brute comme comparaison si des données de marché sont qualifiées. Ce contrôle ne teste ni compression réelle ni avantage directionnel ; pas d’accès à la réserve.
