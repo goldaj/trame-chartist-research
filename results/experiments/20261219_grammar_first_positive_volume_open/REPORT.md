@@ -1,0 +1,6 @@
+# Open sans transaction : la distinction compte en théorie, pas sur ces 72 tokens
+[Protocole](PROTOCOL.md) · [Code](gate.py) · [Agrégats](aggregate.json). Sur 4 320 minutes Bitstamp BTC/USD du 1 au 3 octobre 2018, **325 minutes (7,52 %) sans volume**, toutes à prix plat ; trois commencent une heure. Deux opens de première cellule diffèrent des opens H1 natifs, comme au [contrôle de source](../20261219_h1_bitstamp_m1_october_extension/REPORT.md).
+
+Avec seuil arithmétique fixe ±20 points de base, **aucun des 72 tokens ne change** entre les quatre bras : 20 hausses d'abord, 40 baisses d'abord et 12 sans franchissement. Aucun cas ambigu à la résolution minute dans ce lot. Les fixtures démontrent que l'ancre et le masquage peuvent modifier le token dans un cas valide avec une cotation héritée ; les données réelles de trois jours ne le reproduisent pas. Ne pas supprimer les minutes à zéro de la grille ni réétiqueter la cible. Une grammaire qui exige le premier échange peut le spécifier explicitement, sans présenter cette convention comme une amélioration mesurée.
+
+Rejouer `python gate.py DOSSIER_MINUTE_1 DOSSIER_MINUTE_2_3 DOSSIER_H1/2018-10.json`. Empreintes contrôlées, deux exécutions identiques. Aucun modèle, score, ou lecture de réserve.
