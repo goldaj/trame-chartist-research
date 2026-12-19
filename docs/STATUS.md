@@ -117,6 +117,12 @@ Références gelées **55,31 % H+1 ; 56,32 % J+1**. Pas de confirmation à 60 %,
 
 Corpus H+1 natif minute intact (120 heures). Aucun nouveau candidat promu, **55,31 % H+1 ; 56,32 % J+1** sur les cohortes historiques de référence. Objectif 60 % non confirmé, réserve fermée.
 
+### Suivi du 19 décembre, 05 h 09 Strasbourg
+
+Sur les 120 heures minute natives déjà qualifiées, le [test d'effacement d'une minute](../results/experiments/20261219_grammar_native_parent_mask/REPORT.md) ramène les premiers passages ambigus de **3 727 à 189 sur 7 200 masquages** quand l'enveloppe horaire, calculée avec la même ancre, est disponible après clôture. Aucun vrai signe n'a été écarté dans ce lot. Les masquages partagent leurs 120 heures : ne pas traiter le nombre 7 200 comme taille d'une cohorte de prévision, ni supposer que la vraie minute d'un contact a été révélée.
+
+Le [registre ALFRED GDPNow](../results/experiments/20261219_world_gdpnow_alfred_vintage_dates/REPORT.md) ne certifie pas la série effectivement révisée ni le reçu horaire. Deux fiches ciblées non recoupées ; le signal n'entre pas dans un modèle. Pas de nouveau score de prévision. TWIN et CUT inchangés, réserve fermée.
+
 ## 18 décembre : tests témoins et critères de poursuite
 
 Les références gelées restent **55,31 % à H+1** (CUT, 17 520 h) et **56,32 % à J+1** (TWIN, 731 j) sur BTC 2020/21. Aucune confirmation du seuil de 60 % ; la réserve 2022–2026 demeure fermée.
