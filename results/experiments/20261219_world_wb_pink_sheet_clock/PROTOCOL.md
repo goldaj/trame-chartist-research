@@ -1,0 +1,3 @@
+# Banque mondiale : différencier le mois du prix et le mois de parution
+
+Vérifier sur les documents contemporains officiels de la Pink Sheet les éditions de février et août 2021. Lire leur date éditoriale et confirmer le plus récent mois mensuel explicitement couvert, sans relever les prix. Témoin : rendre la moyenne mensuelle disponible le dernier jour du mois observé. Si la date officielle est établie, calculer le délai en jours civils et distinguer date inscrite, heure et reçu réel. Ne pas substituer la série XLS moderne ni un autre mois. Quatre ouvertures officielles au plus, aucun calcul financier, aucun backtest ni accès à la réserve 2022–2026.
