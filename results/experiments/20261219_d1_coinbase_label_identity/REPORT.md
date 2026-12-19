@@ -1,0 +1,3 @@
+# BTC J+1 : contrôle de labels Coinbase–Bitstamp en attente de source
+
+Deux appels à l'[endpoint officiel](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-candles), espacés d'au moins une minute, n'ont pas répondu avant délai. Aucune bougie ni aucun label Coinbase n'a pu être contrôlé sur les dates de ce protocole. Ne pas en déduire une absence d'archive ni une concordance avec Bitstamp. Le code est prêt pour reprendre le même protocole dès qu'une acquisition fiable est disponible ; ne pas substituer d'autres dates après coup. Pas d'intervention requise de Jason. [Protocole](PROTOCOL.md) · [Code](run.py)
