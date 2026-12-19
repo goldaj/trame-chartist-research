@@ -1,0 +1,5 @@
+# BTC J+1 : l’accord ETH/XRP n’améliore pas la décision
+
+Sur 731 clôtures BTC appariées, **56,026 %** de balanced accuracy pour l'accord ETH/XRP et le signe de leur force relative, contre **56,317 %** TWIN, **56,801 %** BTC seul, **56,176 %** amplitude sans orientation et **55,394 %** signal vieux d'une semaine. Bien que 68 erreurs soient corrigées pour 67 introduites, la métrique équilibrée diminue : les classes n'ont pas la même fréquence et les corrections ne se répartissent pas pareil. Les bornes unilatérales sont négatives face aux quatre témoins. Aucun transport. Deux actifs ne représentent pas toute la largeur du marché.
+
+720 jours TRAIN 2018–19, 731 en DEV 2020/21. ETH et XRP : 365/365/366/365 observations annuelles [Bitstamp](https://www.bitstamp.net/api/), marchés et cibles exacts, pas de réserve. Deux runs CPU monothread à l'identique, agrégat SHA-256 `04e76b91421ff3259421d42b60a3562eacb39bc1cfa66ffb3506769e3c520aaa`. [Protocole](PROTOCOL.md) · [Code](run.py) · [Chiffres](metrics.json)
