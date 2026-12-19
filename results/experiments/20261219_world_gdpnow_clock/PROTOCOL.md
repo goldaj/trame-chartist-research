@@ -1,0 +1,3 @@
+# GDPNow : estimer le PIB du trimestre ne donne pas une horloge minute
+
+Audit de documentation de la Fed d'Atlanta. Examiner 2020 T2 et 2021 T4 comme lots fixés, distinguer mise à jour intermédiaire, dernière estimation avant la publication BEA et valeurs historiques reconstruites avant lancement public. Vérifier nature de l'archive, présence d'une date ou heure observable, calendrier variable suivant publications. Aucune valeur de la réserve 2022–26, aucun téléchargement du fichier courant massif, pas de test de direction. Faute de version reçue à l'heure, exclure toute identification automatique à l'heure de publication d'une des composantes. Un pilote D1 demanderait une extraction bornée et un registre daté séparé.
