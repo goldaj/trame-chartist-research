@@ -1,0 +1,3 @@
+# OFR repo : même observation, dates différentes selon segment et version
+
+Audit de documentation officielle OFR du Short-term Funding Monitor, période de création 2020/21. Vérifier séparation préliminaire et finale, délai centralement compensé/tri-partite, heure et jours de diffusion si documentés, financement repo vs SOFR. Témoin mécanique sur une observation un vendredi non férié, exclure tout jour férié adjacent du calcul illustratif ; écart entre les deux délais et entre jour d'observation et date nominale de diffusion. Aucun jeu de prix ni lecture de fichiers récents, pas de modèle. Ne pas traiter calendrier nominal comme reçu attesté, ne pas employer série finale rétroactivement.
