@@ -1,0 +1,7 @@
+# Coinbase : le bilan de mai affiche une date antérieure à l’incident
+
+[Protocole](PROTOCOL.md). Pour le 12 mars 2020, aucune archive officielle d’un premier avis de l’événement testé n’a été identifiée dans la recherche bornée. Cela ne montre pas que l’incident ou un avis n’a jamais existé. Les autres dates rencontrées n’ont pas été substituées.
+
+Pour le 19 mai 2021, [l’article de Coinbase](https://www.coinbase.com/blog/incident-post-mortem-may-19-2021) se présente comme un bilan rétrospectif mais affiche le **27 mars 2021**. La [variante canadienne](https://www.coinbase.com/en-ca/blog/incident-post-mortem-may-19-2021) et [l’index du même éditeur](https://www.coinbase.com/blog/search?term=post+mortem) répètent cette date. Du 27 mars au 19 mai, il y a 53 jours calendaires (4 jours restants en mars, 30 en avril et 19 en mai). La répétition du libellé ne valide donc ni sa signification ni la date réelle de première publication. La [documentation publique de la page d’état](https://status.coinbase.com/api) distingue la création, l’affichage et la modification des mises à jour dans ses exemples ; elle ne fournit pas, à elle seule, la première version pour les deux dates fixées.
+
+Source non qualifiée. Le résultat porte uniquement sur les métadonnées éditoriales et ne dit rien sur la disponibilité des marchés de Bitstamp. Aucune cotation, aucun accès de compte, aucun score ou accès à la réserve.
