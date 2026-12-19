@@ -1,0 +1,10 @@
+# GLD : départager longueur et période d’apprentissage, à données égales
+
+**Préenregistrement uniquement.** Le [premier essai GLD](../20261214_world_gld_target_first/REPORT.md) trouvait 51,47 % pour 2 515 séances anciennes et 47,13 % pour 1 005 séances récentes, sur les mêmes 756 séances 2019–2021. Dates d'apprentissage et quantité changeaient ensemble.
+
+- Condition préalable : retrouver une extraction du fonds GLD natif pré-2022 (prix de clôture de la part et non NAV), avec preuve de filiation de l'archive du sponsor, mêmes 4 309 séances valides, mêmes garde-fous de calendrier et mêmes 756 dates d'évaluation. Aucun téléchargement volumineux qui expose la réserve ; aucun réemploi d'un calendrier GLD comme cible BTC.
+- Répliquer le modèle natif de rendements et la grammaire stricte de l'essai initial (code, perte, régularisation, limite d'influence de chaque colonne, même médiane d'apprentissage propre à chaque lot, seuil 0,5). Comparer les 1 005 dernières origines admissibles de la période 2005–14 aux 1 005 de 2015–18, le modèle ancien complet et l'union des deux petits lots. Aucun résultat utilisé pour choisir une sous-période.
+- Évaluations 2019–21 identiques : exactitude équilibrée, Brier, corrections et dégradations appariées, borne basse bootstrap par mois identique à l'essai initial. Lecture : ancien court vs récent court isole l'effet associé à la période à nombre égal, pas un effet causal du régime ; ancien complet vs ancien court compare quantité et extension vers des dates plus anciennes au sein de la même période. Le bras contenant les deux époques distingue une aide éventuelle du mélange. Tester les deux modèles mais référence native primaire.
+- Ne pas promouvoir sans résultat contre témoins et validation indépendante. Un CPU, deux sorties identiques en ≤60 s, pas de redistribution des prix, pas d'accès à la réserve 2022–26.
+
+**État :** l'extraction historique requise n'a pas été retrouvée dans l'espace de travail du cycle. Aucun test ni score ajouté, ne pas traiter le protocole comme une réplication.
