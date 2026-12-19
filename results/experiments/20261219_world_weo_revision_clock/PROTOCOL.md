@@ -1,0 +1,3 @@
+# FMI WEO : prévision publiée vs PIB réalisé
+
+Lire les quatre éditions d'origine octobre 2019, janvier 2020, avril 2020, juin 2020. Tracer uniquement le chiffre de croissance mondiale pour l'année civile 2020 tel qu'annoncé, dates de chaque publication et éventuelle heure attestée. Témoin : traiter à tort le dernier chiffre comme disponible depuis janvier ou confondre horizon de prévision et date de publication. Comparer les variations des prévisions, sans qualifier une variation de surprise de marché faute de consensus préalable. Pas de chiffres de marché, pas de réserve ni entraînement. Pas de signal H+1 sans heure d'origine vérifiée ; pas de score sur quatre dates.
