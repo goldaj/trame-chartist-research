@@ -129,6 +129,14 @@ L'[audit EPU](../results/experiments/20261219_world_epu_daily_monthly/REPORT.md)
 
 Test GLD à durée égale en attente de l'extrait vérifié ; corpus minute à 120 heures inchangé, pas de réajustement sur ces dates. Les contrôles documentaires et de reconstruction ne changent ni CUT (**55,31 %**), ni TWIN (**56,32 %**), ni l'objectif non confirmé. Réserve fermée.
 
+### Suivi du 19 décembre, 05 h 54 Strasbourg
+
+L'[audit des segments repo OFR](../results/experiments/20261219_world_ofr_repo_preliminary_clock/REPORT.md) distingue un retard nominal d'un jour ouvré pour le compensé et de deux pour le tripartite, et les versions préliminaires des finales. L'[indice de stress OFR](../results/experiments/20261219_world_ofr_stress_delay/REPORT.md) documente aussi deux jours ouvrés de délai, distinct de 24 h. Ces calendriers ne sont pas des reçus historiques.
+
+Une [fixture de token à deux flux asynchrones](../results/experiments/20261219_grammar_asynchronous_pair_token/REPORT.md) montre la conséquence d'une jointure incorrecte : **12 signes inversés et 48 contrastes nuls sur 648** malgré des contrastes tous positifs lorsqu'ils sont appariés par date d'observation. La dernière date commune effectivement reçue évite toutes ces inversions dans la fixture. Pour TRAME, garder l'âge et la date d'observation de chacun des champs ; l'asynchronisme déclaré est un autre token, pas la même mesure.
+
+Aucun nouvel expert ou score de marché ; CUT **55,31 %** et TWIN **56,32 %** sur leurs cohortes historiques. Réserve fermée.
+
 ## 18 décembre : tests témoins et critères de poursuite
 
 Les références gelées restent **55,31 % à H+1** (CUT, 17 520 h) et **56,32 % à J+1** (TWIN, 731 j) sur BTC 2020/21. Aucune confirmation du seuil de 60 % ; la réserve 2022–2026 demeure fermée.
