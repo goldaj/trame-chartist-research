@@ -1,0 +1,3 @@
+# Le témoin minute n’a pas été exécuté : deuxième acquisition inaccessible
+
+[Protocole](PROTOCOL.md) · [Code prêt](check.py). L'unique requête Bitstamp sur le 10 mai 2017, 00:00–08:00 UTC, a expiré après 12 s (curl 28/HTTP 000 local, pas de réponse HTTP). Le premier contrôle H+1 avait validé 480 bougies sur cette fenêtre, mais ne publiait pas le corps brut. Sans récupération vérifiée à l'empreinte fixée, le programme s'est arrêté avant de lire des prix ou d'exécuter le témoin. Il n'y a donc ni nombre de permutations admissibles sur marché ni résultat de rythme. Aucun lot de substitution, second appel, score directionnel, ni accès à la réserve.
