@@ -1,0 +1,5 @@
+# Reprise ZECUSDT : cible récupérée, deux archives BTC d’entraînement absentes
+
+[Protocole de reprise](TRANSPORT_RETRY.md). Les six ZIP ZECUSDT et leurs CHECKSUM sont revenus HTTP 200. Pour BTCUSDT, décembre 2019 et janvier–mars 2020 sont revenus HTTP 200 avec leurs CHECKSUM. Les deux ZIP BTCUSDT d’octobre et novembre 2019 ont expiré après 20 s sans en-tête ou corps ; ils avaient répondu 200 au [premier passage](REPORT.md) mais n’étaient pas présents dans le nouvel environnement cloud. Les codes 200 indiquent un transport, pas que le lot complet a été vérifié ou utilisé.
+
+**Décision :** arrêter après la reprise unique. Ne pas raccourcir l’entraînement, omettre le témoin BTC ou mélanger des résultats de fenêtres différentes. Il manque 2/12 ZIP au même endroit et le calcul des prévisions n’a pas été exécuté. Si des copies exactes des deux archives deviennent disponibles sans nouvelle collecte, vérifier toutes les empreintes officielles avant de reprendre le protocole scientifique inchangé. Aucun score, aucun accès à la réserve.
