@@ -1,0 +1,6 @@
+# Analogues locaux J+1
+Hypothèse : des journées d'aspect similaire donnent un signal local que la logistique globale lisse. Ce test n'est ni un sélecteur d'experts ni une nouvelle segmentation.
+- Origine : minuit UTC; direction de la prochaine clôture Bitstamp BTC/USD, exactement les libellés natifs appariés au référentiel; 720 TRAIN 2018–19, 731 exploratoires 2020–21. Aucune réserve 2022–26.
+- Trois entrées de marché : rendement logarithmique 1j, 3j et log haut/bas, uniquement bougies fermées. Quatrième entrée : marge TWIN historique inchangée. Aucun modèle adapté sur le lot évalué.
+- Standardisation TRAIN ; kNN euclidien uniforme k=41, probabilité de hausse comparée à la fréquence de hausse TRAIN. Comparer à TWIN, logistique de mêmes entrées à poids de classes équilibrés, et kNN où seuls les trois champs marché sont vieux de sept jours, marge TWIN inchangée. Pas de recherche de k, seuil ou attributs.
+- Accuracy équilibrée sur toutes les dates, réparations et dégradations ; borne appariée unilatérale 95 % par semaines, 2 000 tirages, graine 20219. Un seul CPU, 60s, double rejeu, pas de promotion sur ce lot réutilisé.
