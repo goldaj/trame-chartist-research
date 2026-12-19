@@ -1,0 +1,7 @@
+# Repo OFR : les deux jambes d'un contraste n'arrivent pas ensemble
+
+La [documentation OFR](https://www.financialresearch.gov/short-term-funding-monitor/documentation/) date le lancement des séries quotidiennes préliminaires du **9 septembre 2020**, et les premières séries finales du **30 juin 2021**. Le préliminaire est généralement mis à jour vers 15 h les jours ouvrés de diffusion (heure annoncée, pas un reçu vérifié). Les opérations compensées centralement ont en général un jour ouvré de retard, le tripartite deux. Les valeurs finales sont publiées par trimestre, après validation : ne pas les réinjecter à la date d'observation.
+
+**Témoin :** pour un vendredi négocié et des lundi/mardi non fériés, le préliminaire du segment compensé est attendu lundi et celui du tripartite mardi. Un contraste fondé sur les deux observations du même vendredi n'est donc pas disponible le lundi selon le calendrier nominal. La source prévoit des ajournements les jours fériés et peut ne pas publier certaines cellules selon ses règles de confidentialité ; ne pas combler ces cellules à zéro. SOFR, mesure de référence publiée par la Fed de New York, reste distinct de l'ensemble détaillé de segments repo OFR.
+
+**Décision :** conserver jours, segments, version et horloge séparés. Pas d'admission sans fichiers préliminaires d'époque appariés et reçus attestés. [Protocole](PROTOCOL.md). Aucun niveau de prix ni score, réserve fermée.
