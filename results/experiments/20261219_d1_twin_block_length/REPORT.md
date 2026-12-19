@@ -1,0 +1,4 @@
+# TWIN J+1 : la taille des blocs ne change pas la décision
+[Protocole](PROTOCOL.md) · [Code](run.py) · [Agrégats](metrics.json).
+Score gelé **56,32 %** sur les 731 dates de monitoring 2020/21. Bornes descriptives 95 % à 1, 7 et 28 jours : **53,23 %, 53,61 %, 53,89 %**. La plus basse se situe à 3,09 points du score historique. L'ordre est opposé au [test de CUT à grain comparable](../20261219_h1_cut_block_length/REPORT.md), ce qui n'autorise aucune généralisation à de nouvelles dates. Les blocs longs ne sont pas mécaniquement conservateurs. Conserver un choix préspécifié et une sensibilité aux blocs ; aucune des trois bornes ne s'approche de 60 % ici.
+Double rejeu identique : `7663ce50685fd077c504a48d6a5c928b11be54c6304209c5132388818b9e4345`. Commande `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 timeout 60s python run.py TWIN.npz` sur la banque gelée privée. Aucun accès à la réserve.
