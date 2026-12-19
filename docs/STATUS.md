@@ -48,6 +48,16 @@ La [poursuite sur nouvelles mesures, hypothèses discriminantes ou cohortes dist
 
 **Priorité :** apporter une mesure indépendante ou une nouvelle cohorte qualifiée et tester qu'elle permet d'identifier les erreurs en amont. Aucune confirmation des 60 % ; réserve fermée.
 
+### Suivi du 19 décembre, 02 h 47 Strasbourg
+
+Les deux seuils de référence sont déjà proches de leur meilleur réglage **à classement inchangé** : [CUT](../results/experiments/20261219_h1_cut_ranking_ceiling/REPORT.md) et [TWIN](../results/experiments/20261219_d1_twin_ranking_ceiling/REPORT.md) ne gagnent chacun que **0,05 point** sur 2020/21 en choisissant la coupure globale avec les réponses. Deux coupures [semaine/week-end](../results/experiments/20261219_d1_weekend_rank_ceiling/REPORT.md) portent le plafond J+1 à 57,10 %, sans transport de la règle 2020 en 2021.
+
+- **H+1 :** [91 % du recul observé de CUT entre 2020 et 2021](../results/experiments/20261219_h1_cut_year_confusion/REPORT.md) provient des fausses hausses (contribution −2,74 points sur −3,02). Le [filtre fondé sur la direction du jour et TWIN](../results/experiments/20261219_h1_false_up_cross_horizon/REPORT.md) corrige 2 048 erreurs mais en ajoute 2 417. Ce signal n'est pas le bon tri.
+- **J+1 :** [profil inverse](../results/experiments/20261219_d1_twin_year_confusion/REPORT.md), rappel des hausses en baisse mais non-hausses en hausse ; pas de dérive globale établie sur ces deux ans. Les [erreurs horaires connues](../results/experiments/20261219_meta_cross_horizon_errors/REPORT.md) n'améliorent pas non plus le lendemain (51,04 % contre 56,35 % sur les mêmes 727 jours). Ne pas appliquer un correctif symétrique aux deux horizons.
+- **Sources :** la [fin de diffusion du VIX](../results/experiments/20261219_world_vix_2021_clock_break/REPORT.md) a changé en 2021 ; la [décomposition DKW des TIPS](../results/experiments/20261219_world_dkw_tips_components/REPORT.md) est une estimation mensuellement livrée ; les [révisions des emplois US](../results/experiments/20261219_world_payroll_revision_sign/REPORT.md) changent l'ampleur du signal. Aucun reçu historique intrajournalier démontré par ces notices. Comparer les sources à masque et calendrier identiques ([banc d'essai](../results/experiments/20261219_grammar_calendar_missingness_control/REPORT.md)).
+
+La prochaine amélioration doit apporter un signal qui change les bons classements **avant** le résultat, sur une cohorte distincte. Références historiques **55,31 % H+1 et 56,32 % J+1** ; aucun objectif confirmé, réserve 2022–26 fermée.
+
 ## 18 décembre : tests témoins et critères de poursuite
 
 Les références gelées restent **55,31 % à H+1** (CUT, 17 520 h) et **56,32 % à J+1** (TWIN, 731 j) sur BTC 2020/21. Aucune confirmation du seuil de 60 % ; la réserve 2022–2026 demeure fermée.
