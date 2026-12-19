@@ -1,0 +1,9 @@
+# Salaires réels BLS et inflation : deux publications, une horloge nominale
+[Protocole](PROTOCOL.md). Les documents [CPI octobre](https://www.bls.gov/news.release/archives/cpi_11102021.htm) et [salaires octobre](https://www.bls.gov/news.release/archives/realer_11102021.pdf), puis [CPI novembre](https://www.bls.gov/news.release/archives/cpi_12102021.htm) et [salaires novembre](https://www.bls.gov/news.release/archives/realer_12102021.htm), annoncent le même embargo, **13 h 30 UTC**, les 10 novembre et 10 décembre 2021 (08 h 30 EST). Conversion vérifiable par `Date.parse("2021-11-10T08:30:00-05:00")===Date.parse("2021-11-10T13:30:00Z")` et même substitution au 10 décembre.
+
+| Première publication du mois | Tous : horaire / semaine (CPI-U) | Production et non-encadrement : horaire / semaine (CPI-W) |
+|---|---:|---:|
+| Octobre | −0,5 % / −0,9 % | −0,7 % / −1,0 % |
+| Novembre | −0,4 % / −0,2 % | −0,4 % / −0,4 % |
+
+Variations mensuelles désaisonnalisées. Le communiqué de décembre revoit le salaire réel horaire d'octobre tous salariés à −0,6 % ; garder −0,5 % pour les origines antérieures à la révision. Ne pas recomposer les salaires réels en soustrayant les taux affichés arrondis. Horaires de travail et populations expliquent pourquoi la moyenne hebdomadaire n'est pas le même signal que l'horaire. Le salaire réel est déjà déflaté : ne pas traiter CPI et salaire réel comme deux événements indépendants. Distinguer déflateurs et calculer la vraie disponibilité du token joint comme le maximum des deux réceptions, si elles sont attestées. Ici seules les heures d'embargo sont confirmées. Pas de score, ni d'accès à la réserve.
