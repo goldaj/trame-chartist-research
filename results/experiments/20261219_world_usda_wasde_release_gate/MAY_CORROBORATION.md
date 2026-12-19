@@ -1,0 +1,5 @@
+# Mai 2020 WASDE : corroboration rétrospective distincte
+
+Le [rapport USDA ERS de méthodologie, TB-1778](https://ers.usda.gov/media/30441/tb-1778.pdf?v=64142#page=20), indique explicitement une première projection WASDE publiée le **12 mai 2020** pour la campagne 2020/21. Cela concorde avec le calendrier et la date du [rapport intégral WASDE 600](https://esmis.nal.usda.gov/sites/default/release-files/3t945q76s/w6634p60m/2v23wd923/latest.pdf#page=40). La mention du 10 mai dans le résumé ERS reste enregistrée dans le [contrôle de dates](DATE_CHECK.md), mais les deux PDF qui portent sur la publication et le calendrier concordent sur le 12. Il s’agit d’une corroboration d’horloge, non d’une entrée créée avec un document de 2026.
+
+Règle conservatrice d’audit J+1 : 13 mai à 00:00 UTC pour mai et 12 juin à 00:00 UTC pour la révision +5,97 Mt. Rien n’atteste l’heure intrajournalière ni la réception dans une infrastructure historique ; ne pas activer H+1. Une seule révision mensuelle consécutive reste insuffisante pour évaluer la prédiction de direction. Aucun prix, backtest, score ou accès à la réserve.
