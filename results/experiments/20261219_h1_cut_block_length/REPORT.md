@@ -1,0 +1,5 @@
+# CUT H+1 : l'incertitude est un peu plus large avec les blocs longs
+[Protocole](PROTOCOL.md) · [Code](run.py) · [Agrégats](metrics.json).
+Score inchangé **55,31 %** sur 17 520 heures 2020/21. Bornes descriptives 95 % : 54,70 % en i.i.d. horaire, 54,72 % en blocs d'un jour, 54,70 % en blocs d'une semaine et 54,54 % en blocs de 28 jours (27 blocs). Soit 0,77 point sous le point pour le grain le plus prudent. L'écart entre les petites unités n'est pas monotone et ne les valide pas. Avec 27 blocs, cette dernière borne reste sensible au choix de la grille; ne pas calibrer sur ce seul historique ni choisir le grain après résultat.
+
+Aucun modèle ni score prospectif nouveau et aucune réserve ouverte. `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 timeout 60s python run.py CUT.npz` sur la banque privée gelée. Deux sorties identiques (SHA-256 `f08a0c47b86ef1badd0f6b45bc110cf25894f61b8fdc14db0c69744629c481bf`).
