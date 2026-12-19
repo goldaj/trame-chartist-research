@@ -1,0 +1,6 @@
+# BTC/USD Bitstamp horaire : le T4 complète 2018
+[Protocole](PROTOCOL.md) · [Code](gate.py) · [Agrégats et empreintes](aggregate.json). Trois réponses HTTP 200 de [l’API Bitstamp](https://www.bitstamp.net/api/), sans trou : octobre 744 h, novembre 720 h, décembre 744 h.
+
+**2 208 labels sur 2 208 comparables**, aucun écart à la cible gelée. Le premier utilise la clôture du 1er octobre à 00 h issue de la dernière bougie T3 vérifiée ; sa cible clôture à 01 h. Le dernier clôture le 1er janvier 2019 à 00 h. Avec [janvier–juin](../20261219_h1_bitstamp_2018_source_gate/REPORT.md) et [juillet–septembre](../20261219_h1_bitstamp_2018_q3_gate/REPORT.md), la couverture des bougies atteint **8 760 / 8 760 heures d’ouverture 2018**. Chaque comparatif de labels reste celui de son lot et ne comble pas implicitement les frontières omises dans les rapports antérieurs.
+
+Reproduction : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python gate.py DOSSIER_T4 BANQUE_H1_GELÉE.npz DOSSIER_T3`. Deux sorties identiques. Prochain usage admissible : réexaminer un protocole frugal sur des trimestres appariés ou étendre TRAIN à dates DEV inchangées. Aucun score, aucune preuve d'indépendance ou de réception historique, aucune lecture de la réserve.
