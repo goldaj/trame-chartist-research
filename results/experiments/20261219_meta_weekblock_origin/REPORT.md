@@ -1,0 +1,5 @@
+# L’ordre des extrêmes ne dépend pas du choix d’un début de semaine
+
+Le [test parent](../20261219_grammar_daily_extrema_order/REPORT.md) est reproduit, puis l'inférence rejouée aux sept alignements possibles des blocs de sept jours, sans modifier une seule prévision. Sur 731 jours BTC 2020/21, la borne unilatérale à 95 % de l'ordre naturel reste positive face à la permutation (+0,156 à +0,411 pt), négative face au contenu seul (−2,765 à −2,236 pts) et négative face à TWIN (−6,773 à −6,381 pts). Cela écarte ici l'explication « un seul début de semaine favorable » pour le contraste faible. Cela ne valide ni une prévision supérieure, ni un transfert temporel, ni sept réplications indépendantes. Les blocs de bord sont conservés, parfois plus courts.
+
+[Protocole](PROTOCOL.md) · [Code](run.py) · [Agrégats](metrics.json). Deux exécutions CPU monothread à l'identique, agrégat SHA-256 `b3354b98a8b63585d4e4cad2e997db1b530d8ca6359bea0dd45c8fbdf34321ed`. Premier appel non exécuté (erreur de syntaxe), corrigé sans lire d'étiquettes ni changer le protocole.
