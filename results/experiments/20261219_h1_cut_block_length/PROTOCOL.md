@@ -1,0 +1,5 @@
+# Sensibilité de l'incertitude de CUT à la longueur des blocs
+Hypothèse : une incertitude trop optimiste peut venir d'un découpage trop court même sans changer de modèle. Diagnostic seul, aucun recalibrage.
+- CUT gelé, décisions score > prior, 17 520 labels Bitstamp H+1 de 2020/21, aucun accès 2022–26; hash banque vérifié. L'horloge de clôture UTC fixe les blocs, pas l'index des lignes. Pas de remplissage du trou connu.
+- Témoin i.i.d. horaire, puis blocs de 24 h, 7 j et 28 j, ancrés au 1er janvier 2020 UTC. Tirage avec remise de blocs du même grain, par tailles d'échantillon; le bord incomplet est gardé. Bootstrap percentile unilatéral 5 %, 4 000 tirages, graine 20261219 + nombre d'heures par bloc. Regrouper les quatre comptes de confusion, ne pas moyenner la BA par bloc.
+- Montrer le point inchangé, la borne de chaque grain et l'écart de la borne la plus basse au point ; sans choisir a posteriori le grain le plus favorable. Ce ne sont pas des intervalles confirmatoires. 1 CPU, 60s, double rejeu, aucun candidat promu.
