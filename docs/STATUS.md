@@ -84,6 +84,14 @@ Aucune confirmation des **60 %**, références **55,31 % H+1 et 56,32 % J+1**, r
 
 Pas de candidat promu, **55,31 % H+1 et 56,32 % J+1** sur les cohortes historiques de référence, réserve fermée. Priorité à une série effectivement datée et à de nouvelles dates pour départager les variantes de grammaire sans optimiser sur les 120 heures.
 
+### Suivi du 19 décembre, 04 h 09 Strasbourg
+
+Le [maintien hors de l'enveloppe H1](../results/experiments/20261219_h1_failed_excursion_transport/REPORT.md), ajusté en 2018 puis rejoué sur 2 873 heures de 2019, fait **50,73 %** contre **51,32 %** pour les contacts seuls et **57,22 %** CUT sur les mêmes dates. Il ne valide ni ne réfute le filtre M1 à deux clôtures contiguës.
+
+À J+1, le [contrôle 2013–2021](../results/experiments/20261219_d1_native_exact_ties/REPORT.md) trouve neuf égalités exactes dans les 1 460 variations anciennes et zéro dans les 1 826 récentes ; conserver le signe strict sur toutes les dates. Le [NBER](../results/experiments/20261219_world_nber_recession_clock/REPORT.md) confirme des retards de 100 à 447 jours entre mois daté et communiqué, et [COFER](../results/experiments/20261219_world_imf_cofer_clock/REPORT.md) n'isole ni des flux ni l'or. Ne pas injecter ces régimes finaux ou séries révisées dans un modèle historique.
+
+Références gelées inchangées ; aucune confirmation à 60 %, réserve fermée. Aucun nouveau candidat pour le routeur.
+
 ## 18 décembre : tests témoins et critères de poursuite
 
 Les références gelées restent **55,31 % à H+1** (CUT, 17 520 h) et **56,32 % à J+1** (TWIN, 731 j) sur BTC 2020/21. Aucune confirmation du seuil de 60 % ; la réserve 2022–2026 demeure fermée.
