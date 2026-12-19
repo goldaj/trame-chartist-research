@@ -32,6 +32,14 @@ La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,3
 
 Les références 2020/21 à 55,31 % H+1 et 56,32 % J+1 restent inchangées. Aucun 60 % confirmé, réserve toujours fermée.
 
+### Suivi du 19 décembre, 02 h 09 Strasbourg
+
+- **Prévision : aucun nouveau gain.** À H+1, [les échos à six heures](../results/experiments/20261219_grammar_h1_echo_lag/REPORT.md) font 54,60 % contre 55,55 % pour les quantiles et 54,70 % pour le témoin permuté sur 2 184 heures historiques. À J+1, [les analogues locaux](../results/experiments/20261219_d1_local_analogs/REPORT.md) font 47,47 %, contre 56,32 % TWIN et 53,59 % avec une partie de l'information retardée.
+- **Validation : ne pas confondre 60 % mesuré et 60 % établi.** Sur 2020/21, la borne inférieure descriptive de [CUT](../results/experiments/20261219_h1_cut_block_length/REPORT.md) est entre 54,54 % et 54,72 % selon la durée des blocs, celle de [TWIN](../results/experiments/20261219_d1_twin_block_length/REPORT.md) entre 53,23 % et 53,89 %. [Dimensionnement](../results/experiments/20261219_meta_minimum_confirmation_size/REPORT.md) : pour un vrai 62 %, classes équilibrées et observations indépendantes, environ 3 642 origines pour avoir 80 % de chances que la borne normale unilatérale dépasse 60 %. Ni hypothèse d'indépendance ni effet du régime validés, et le critère officiel reste le contrôle par blocs sur une cohorte intacte.
+- **Nouveaux contrôles, pas nouveaux scores.** [Grammaire conditionnelle à alphabet égal](../results/experiments/20261219_grammar_one_bit_dynamic_clock/REPORT.md) : avantage exact sur un exemple construit, à distinguer d'un signal BTC. [Archives Census](../results/experiments/20261219_world_retail_vintage/REPORT.md) et [salaires réels BLS](../results/experiments/20261219_world_bls_real_wages_join/REPORT.md) : heures nominales et révisions identifiées, reçus non démontrés. [Coinbase FRED](../results/experiments/20261219_d1_fred_coinbase_clock/REPORT.md) n'est pas la cible Bitstamp UTC.
+
+La [poursuite sur nouvelles mesures, hypothèses discriminantes ou cohortes distinctes](../research/20261219_stop_rule_existing_catalog.md) remplace le recyclage de ces variantes. Références historiques inchangées : **55,31 % H+1, 56,32 % J+1**. Réserve fermée.
+
 ## 18 décembre : tests témoins et critères de poursuite
 
 Les références gelées restent **55,31 % à H+1** (CUT, 17 520 h) et **56,32 % à J+1** (TWIN, 731 j) sur BTC 2020/21. Aucune confirmation du seuil de 60 % ; la réserve 2022–2026 demeure fermée.
