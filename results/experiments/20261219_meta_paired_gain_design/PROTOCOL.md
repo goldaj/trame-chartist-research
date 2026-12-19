@@ -1,0 +1,5 @@
+# Protocole gelé — puissance d'un gain apparié
+Distinguer preuve de progrès vs témoin de franchissement absolu de 60 %. À gain réel hypothétique égal, est-il plus facile de déceler une correction concentrée que de nombreuses corrections et dégradations qui s'annulent ?
+- Modèle conceptuel, pas BTC : N=730 ou 17 520 origines à classes exactement équilibrées. Nombre K=arrondi(N×couverture), couvertures 2, 5, 10 et 20 %. Parmi les K décisions différentes, corrections indépendantes, identiquement distribuées entre classes ; aucune autre différence. Les gains attendus sont 1 et 2 points de BA ; p=(1+gain×N/K)/2 (si p>1, scénario impossible).
+- Seuil critique : plus petit nombre entier de corrections c tel que P[Bin(K,0,5)≥c]≤0,05, test unilatéral conditionnel. Puissance P[Bin(K,p)≥c]. Témoin p=0,5 et vérification des petits cas exacts ; aucune graine, aucun prix, une CPU, sous 60 s. Code et tableau complets.
+- Pas de décision de promotion ; l'indépendance n'est pas présumée sur les observations réelles. Comparer les horizons seulement à titre de dimensionnement, ne pas recycler des dates DEV pour confirmer un effet.
