@@ -123,6 +123,12 @@ Sur les 120 heures minute natives déjà qualifiées, le [test d'effacement d'un
 
 Le [registre ALFRED GDPNow](../results/experiments/20261219_world_gdpnow_alfred_vintage_dates/REPORT.md) ne certifie pas la série effectivement révisée ni le reçu horaire. Deux fiches ciblées non recoupées ; le signal n'entre pas dans un modèle. Pas de nouveau score de prévision. TWIN et CUT inchangés, réserve fermée.
 
+### Suivi du 19 décembre, 05 h 29 Strasbourg
+
+L'[audit EPU](../results/experiments/20261219_world_epu_daily_monthly/REPORT.md) distingue les corpus quotidien, mensuel de presse et mensuel composite. Le quotidien agrégé n'est pas le mensuel : corrélation 0,85 rapportée par les auteurs entre deux méthodes, pas un score TRAME. La [première requête ALFRED bornée](../results/experiments/20261219_world_epu_alfred_vintages/REPORT.md) a échoué avant la récupération d'un seul fichier. Aucun retard historique n'est donc estimé et la variable n'est pas admise en prévision.
+
+Test GLD à durée égale en attente de l'extrait vérifié ; corpus minute à 120 heures inchangé, pas de réajustement sur ces dates. Les contrôles documentaires et de reconstruction ne changent ni CUT (**55,31 %**), ni TWIN (**56,32 %**), ni l'objectif non confirmé. Réserve fermée.
+
 ## 18 décembre : tests témoins et critères de poursuite
 
 Les références gelées restent **55,31 % à H+1** (CUT, 17 520 h) et **56,32 % à J+1** (TWIN, 731 j) sur BTC 2020/21. Aucune confirmation du seuil de 60 % ; la réserve 2022–2026 demeure fermée.
