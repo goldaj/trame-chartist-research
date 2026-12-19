@@ -14,6 +14,15 @@ La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,3
 
 **Priorité pratique :** tester l'information disponible et non déjà reflétée dans les champs OHLC simples (par exemple le volume signé), comparer aux mêmes dates à témoins causaux, et dissocier les sorties de forme de la direction de déploiement. Préserver la réserve et le score original en cas d'échec.
 
+### Suivi du 19 décembre, 01 h 19 Strasbourg
+
+- **H+1 :** le [flux acheteur Binance](../results/experiments/20261219_h1_binance_signed_flow/REPORT.md) (56,90 % contre 58,54 % CUT), son [accord avec le prix](../results/experiments/20261219_h1_flow_price_agreement/REPORT.md), le [résidu entre places](../results/experiments/20261219_h1_venue_residual/REPORT.md) et le [signal LTC horaire](../results/experiments/20261219_h1_ltc_leadlag/REPORT.md) ne surpassent pas leurs témoins. Ne pas continuer à recoder ces variables sur la même petite fenêtre 2019.
+- **J+1 :** la [force relative LTC](../results/experiments/20261219_d1_ltc_relative_strength/REPORT.md) remonte à 57,15 % sur 731 jours contre 56,32 % TWIN (+0,83 pt), mais avec borne inférieure −1,73 pt. [ETH/XRP ensemble](../results/experiments/20261219_d1_eth_xrp_breadth/REPORT.md) fait 56,03 %. Ne confirmer ni transporter ces candidats selon les règles gelées.
+- **Grammaires et routeur :** trois nouveaux découpages rendent 180 erreurs TWIN sur 320 [réparables après coup](../results/experiments/20261219_meta_three_recent_d1_grammars/REPORT.md) (oracle 79,59 %), mais faire un choix causal reste le goulot. Le [vote filtré à partir d'issues déjà closes](../results/experiments/20261219_meta_guarded_j1_vote/REPORT.md) limite les inversions et remonte de 51,84 % à 55,75 %, encore sous TWIN 56,32 %. Ce n'est pas un gain exploitable. [La circulation ternaire](../results/experiments/20261219_grammar_daily_ternary_circulation/REPORT.md) non plus.
+- **Sources :** la publication conjointe [SOFR/EFFR](../research/macro/20261219_sofr_effr_joint_clock.md), les reports [CFTC TFF](../research/macro/20261219_cftc_tff_shutdown_clock.md) et le minuit londonien de [l’or LBMA](../research/macro/20261219_lbma_gold_available_clock.md) sont trois horloges distinctes ; elles ne donnent pas de nouveaux scores.
+
+**Étape utile :** chercher des entrées réellement distinctes ou des dates historiques appariées moins réutilisées, au lieu de choisir parmi les mêmes variantes sur le lot DEV. Conserver les références et le seuil confirmatoire de 60 % aux deux horizons.
+
 
 ## 18 décembre : tests témoins et critères de poursuite
 
