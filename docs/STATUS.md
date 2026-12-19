@@ -92,6 +92,14 @@ Le [maintien hors de l'enveloppe H1](../results/experiments/20261219_h1_failed_e
 
 Références gelées inchangées ; aucune confirmation à 60 %, réserve fermée. Aucun nouveau candidat pour le routeur.
 
+### Suivi du 19 décembre, 04 h 19 Strasbourg
+
+- **J+1 :** [l'horloge lunaire approximative](../results/experiments/20261219_d1_lunar_calendar_placebo/REPORT.md) ne dépasse ni le modèle natif (**49,35 %**) ni ses deux témoins effectifs (phase tournée **49,02 %**, rythme civil **49,00 %**). Candidat **48,54 %**, TWIN **56,32 %** sur les mêmes 731 jours, trois décisions réparées et neuf dégradées face au natif. Une rotation de 180° ne donne pas une preuve indépendante : elle inverse seulement le signe de la colonne.
+- **H+1 :** [deux archives minute alternatives](../results/experiments/20261219_h1_minute_source_alternatives/REPORT.md), aucune admise : demande d'un compte dans l'une ; mélange de périodes et minutes imputées dans l'autre. Le lot minute vérifié reste 120 heures, sans nouveau test de direction.
+- **Macro :** [quatre versions WEO](../results/experiments/20261219_world_weo_revision_clock/REPORT.md) pour la croissance mondiale 2020, de +3,3 % en janvier à −4,9 % en juin. Antidater la prévision de juin en janvier inverse le signe ; l'année de prévision ne date pas la disponibilité. Pas de score macro.
+
+Aucun nouvel expert ni réglage de phase promu. Références historiques **55,31 % H+1 ; 56,32 % J+1**, réserve fermée.
+
 ## 18 décembre : tests témoins et critères de poursuite
 
 Les références gelées restent **55,31 % à H+1** (CUT, 17 520 h) et **56,32 % à J+1** (TWIN, 731 j) sur BTC 2020/21. Aucune confirmation du seuil de 60 % ; la réserve 2022–2026 demeure fermée.
