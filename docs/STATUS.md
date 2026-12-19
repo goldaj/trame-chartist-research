@@ -100,6 +100,15 @@ Références gelées inchangées ; aucune confirmation à 60 %, réserve fermée
 
 Aucun nouvel expert ni réglage de phase promu. Références historiques **55,31 % H+1 ; 56,32 % J+1**, réserve fermée.
 
+### Suivi du 19 décembre, 04 h 39 Strasbourg
+
+- **Prévision : aucun nouveau candidat.** Les tests de calendrier restent négatifs sur 2020/21. Ne pas relancer l'optimisation de phase ou augmenter le budget du routeur sans nouvel expert qui corrige de vraies erreurs sur un autre lot.
+- **Grammaire : distinguer double touche et données manquantes.** Le [parseur ensembliste](../results/experiments/20261219_grammar_interval_unknown_touch/REPORT.md) retrouve exactement les possibilités de l'énumération sur 7 776 cas synthétiques. Une lacune tardive n'affecte pas une première touche déjà certaine (13 632 vérifications). Ces nombres ne mesurent pas la fréquence de l'ambiguïté sur BTC.
+- **Source minute :** [Kraken](../results/experiments/20261219_h1_kraken_archive_clock/REPORT.md) omet volontairement les minutes sans échange dans l'archive, et sa dernière bougie API est encore ouverte. Pas de lot ancien borné admis. [Bitfinex](../results/experiments/20261219_h1_bitfinex_october_pair_gate/REPORT.md) n'a pas répondu au pilote d'octobre 2018. Les 120 heures Bitstamp vérifiées restent le lot disponible.
+- **Macro :** [GSCPI](../results/experiments/20261219_world_gscpi_first_availability/REPORT.md) publié pour la première fois en 2022 malgré son historique depuis 1997 : pas d'entrée 2020/21. [Crédit des ménages Fed NY](../results/experiments/20261219_world_nyfed_household_credit/REPORT.md) : jours de publication documentés, retards déclarés affectés par les reports de paiement, pas un score.
+
+Références gelées **55,31 % H+1 ; 56,32 % J+1**. Pas de confirmation à 60 %, réserve fermée.
+
 ## 18 décembre : tests témoins et critères de poursuite
 
 Les références gelées restent **55,31 % à H+1** (CUT, 17 520 h) et **56,32 % à J+1** (TWIN, 731 j) sur BTC 2020/21. Aucune confirmation du seuil de 60 % ; la réserve 2022–2026 demeure fermée.
