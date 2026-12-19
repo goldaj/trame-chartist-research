@@ -109,6 +109,14 @@ Aucun nouvel expert ni réglage de phase promu. Références historiques **55,31
 
 Références gelées **55,31 % H+1 ; 56,32 % J+1**. Pas de confirmation à 60 %, réserve fermée.
 
+### Suivi du 19 décembre, 04 h 59 Strasbourg
+
+- **Mesure J+1 :** [test GLD à durée d'ajustement égale](../results/experiments/20261219_d1_gld_training_matched/PROTOCOL.md) préenregistré. Le premier résultat opposait des périodes et des tailles différentes. La nouvelle comparaison est en attente d'un extrait sponsor vérifié strictement antérieur à 2022 ; elle n'a pas été calculée et ne change pas la cible BTC.
+- **Grammaire :** une [enveloppe parente reçue à temps](../results/experiments/20261219_grammar_certified_parent_gap/REPORT.md) lève 33 ambiguïtés de premier passage sur 170 configurations compatibles ; 62 restent ambiguës. Essai exhaustif synthétique, pas de test prédictif. Une bougie parente reçue trop tard ne peut pas préciser rétroactivement une prévision déjà émise.
+- **Macro :** [GDPNow](../results/experiments/20261219_world_gdpnow_clock/REPORT.md) sépare estimations reconstruites avant 2014, versions de suivi et première estimation officielle du PIB. Pas d'heure historique attestée pour les deux trimestres contrôlés, ni d'entrée calculée avec le fichier couvrant la réserve.
+
+Corpus H+1 natif minute intact (120 heures). Aucun nouveau candidat promu, **55,31 % H+1 ; 56,32 % J+1** sur les cohortes historiques de référence. Objectif 60 % non confirmé, réserve fermée.
+
 ## 18 décembre : tests témoins et critères de poursuite
 
 Les références gelées restent **55,31 % à H+1** (CUT, 17 520 h) et **56,32 % à J+1** (TWIN, 731 j) sur BTC 2020/21. Aucune confirmation du seuil de 60 % ; la réserve 2022–2026 demeure fermée.
