@@ -1,0 +1,9 @@
+# Stress financier OFR : la date quotidienne n'est pas la date de connaissance
+
+Le [Financial Stress Index de l'OFR](https://www.financialresearch.gov/financial-stress-index/) combine 33 variables portant sur crédit, valorisation des actions, financement, actifs refuges et volatilité, avec trois regroupements géographiques. C'est un agrégat de marchés, pas une mesure indépendante de chacune de ses composantes. Il est calculé après les séances américaines et le fournisseur documente un décalage de **deux jours ouvrés** dans la publication actuelle.
+
+**Témoin d'horloge :** avec ce délai et aucun jour férié, une observation du vendredi correspond au mardi, pas au samedi obtenu par un retard de 24 h. Le samedi serait donc **trois dates civiles trop tôt**. Ce calcul ne certifie pas l'heure, ni que la même règle a été appliquée sans exception en 2020/21.
+
+Le [rapport annuel OFR 2022](https://www.financialresearch.gov/annual-reports/files/OFR-Annual-Report-2022.pdf#page=119) décrit déjà la décomposition de l'indice ; le [papier sur la transition des taux de référence](https://www.financialresearch.gov/working-papers/2023/06/27/transition-alternative-reference-rates-in-ofr-financial-stress-index/) décrit le remplacement de sept variables devenues obsolètes et une procédure préservant l'historique de l'indice lors de ce remplacement. Cela n'atteste pas l'absence de révisions de données indépendantes de cette transition, ni les reçus de diffusion des valeurs d'époque.
+
+**Décision :** garder comme candidat de régime différé, pas signal H+1 ni J+1 avant versions et horloges vérifiées. Tester contre les seuls taux et la seule volatilité effectivement disponibles, pas contre une référence qui les ignore. [Protocole](PROTOCOL.md). Aucun niveau récent exploité, aucun score ni donnée de marché de la réserve.
