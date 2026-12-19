@@ -1,0 +1,7 @@
+# Inflation zone euro : faire la différence entre flash et série révisée
+
+Préenregistrement d’audit, sans modèle. [Eurostat](https://ec.europa.eu/eurostat/web/hicp/information-data) décrit une estimation flash avant la diffusion complète et des corrections possibles. Vérifier une entrée macro selon ce qui était public à l’époque, pas selon les valeurs historiques actuellement affichées.
+
+- Cohorte fixe : septembre, octobre, novembre 2021. Lire jusqu’à six publications officielles Eurostat contemporaines : flash et diffusion complète pour chaque mois. Une page de calendrier sert au contrôle des dates nominales, pas à l’imputation d’une heure effective. Aucun contenu statistique de 2022–26.
+- Extraire uniquement l’inflation zone euro annuelle globale et, si présente sous une définition identique dans les deux textes, l’inflation annuelle hors énergie, alimentation, alcool et tabac. Garder la date de publication indissociable de chaque nombre. Ne pas traiter la date du mois de référence comme celle de réception et ne pas compléter un champ manquant avec la série actuelle.
+- Relever par édition le jour civil et l’heure de diffusion effective seulement si attestée. J+1 : premier jour UTC complet après la date vérifiée ; H+1 : aucun signal si l’heure manque. Comparer valeurs et décalage entre flash et définitif, même zone et même série. Maximum six publications ; aucun cours, calcul prédictif, graine ou choix d’actif post-hoc.
