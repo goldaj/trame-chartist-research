@@ -1,0 +1,3 @@
+# BTC H+1 2020 : qualification différée, endpoint sans réponse
+
+L'API officielle Bitstamp n'a pas répondu à la première requête bornée d'avril 2020 avant la limite de huit secondes. Même résultat lors d'une seconde tentative après au moins une minute. Aucun des six fichiers n'a été matérialisé, aucun label comparé, aucun score. Ce n'est pas la preuve que les données 2020 sont absentes ; c'est un échec d'acquisition sur ce run. Garder la campagne incomplète à reprendre par un cycle ultérieur autorisé, sans remplacer la source ni combler les labels du registre. Pas d'intervention nécessaire de Jason. [Protocole](PROTOCOL.md) · [Code de contrôle prêt](run.py)
