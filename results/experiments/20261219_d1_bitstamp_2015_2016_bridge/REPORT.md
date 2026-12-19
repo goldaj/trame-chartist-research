@@ -1,0 +1,6 @@
+# BTC/USD quotidien : deux années d'entraînement natif ajoutées
+[Protocole](PROTOCOL.md) · [Code](gate.py) · [Empreintes et comptes](aggregate.json). Deux réponses HTTP 200 de [Bitstamp](https://www.bitstamp.net/api/) : **365 jours 2015 et 366 en 2016**, tous présents sur la grille quotidienne UTC. Aucun doublon, champ OHLCV invalide ou timestamp hors tranche. Ces 731 barres donnent 730 labels natifs avec précédent disponible dans le lot ; les valeurs ne sont pas publiées.
+
+En raccordant aux bougies 2017 déjà présentes, **365/365 labels 2017 concordent** avec la cible gelée, y compris le signe de la clôture du premier jour UTC de janvier par rapport à celle du 31 décembre 2016. La date d'origine de la bougie est USD UTC ; son heure de clôture est l'ouverture UTC +24 h. Il n'y a pas de label ancien indépendant à comparer sur 2015–16. Deux sorties identiques : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python gate.py DOSSIER_2015_16 DOSSIER_2017 BANQUE_J1_GELÉE.npz`.
+
+L’usage suivant est de verrouiller un test de durée TRAIN à dates DEV identiques, en distinguant ajout d'historique et changement de régime. Source vérifiée ne signifie pas réception historique à minuit ni période vierge de toute exploration. Aucun modèle, score ou accès à la réserve 2022–26.
