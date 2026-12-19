@@ -1,0 +1,6 @@
+# Protocole gelé — ordre des ruptures et observabilité d'une bougie
+Question : une grammaire qui encode la première excursion au-delà de ±2 unités depuis l'ouverture est-elle reconstructible à partir d'une bougie OHLC et de son volume ? Une borne grossière pourrait licitement retenir un token indéterminé au lieu d'imputer l'ordre.
+- Fixture : 6 transitions de pas −1, 0, +1, ouverture 0, volume unitaire par transition ; énumération exhaustive des 729 trajectoires, aucune graine ni donnée de marché.
+- Vérité : premier passage à +2 ou −2, ou N si aucun passage. Groupes (O,H,L,C,V) ; témoin avec observation du préfixe de trois transitions ajouté au groupe. Vérifier inversion des signes et que le suffixe ne change pas un passage déjà observé.
+- Mesures : nombre de groupes avec plusieurs vérités possibles, couvertures identifiables pondérées par chemin et meilleur décodage au majoritaire sur l'univers uniforme (oracle de la fixture, sans valeur de prévision). Le témoin doit conserver ou augmenter la couverture. Échec si un token déclaré certain est contredit par un chemin compatible.
+- Budget : un fil, <60 s. Une collision suffit à rejeter la reconstruction universelle. Aucune promotion ni score de marché ; ne pas confondre identification d'un événement dans la bougie close et prédiction de la bougie suivante.
