@@ -1,0 +1,3 @@
+# Adjudication d'obligations japonaises à 10 ans : date et heure
+
+Vérifier sur les documents du Ministère japonais des finances les premières adjudications de JGB 10 ans d’octobre 2021 et de décembre 2021 : date d’annonce/enchère, heure officielle des résultats si indiquée, et date de règlement. Distinguer heure annoncée et reçu historique ; ne retenir ni rendement ni taille d’émission. Témoin : calendrier daté seul rattaché à 00:00 UTC du jour d’adjudication. Vérifier si ce rattachement aurait devancé l'heure officielle d’au moins une origine entière après minuit, et si un document de résultats prouve effectivement l’heure plutôt que la seule date. Quatre ouvertures officielles ciblées maximum, pas de remplacement des mois, aucun backtest ou accès à la réserve.
