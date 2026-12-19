@@ -1,0 +1,4 @@
+# Un token de marché asynchrone a besoin de trois états
+[Protocole](PROTOCOL.md) · [Fixture autonome](fixture.js) (`node fixture.js`).
+27 cas, 87 assertions, double exécution identique. Un zéro observé, une absence certifiée et une valeur inconnue donnent **trois états**. Le remplissage par zéro les confond ; un masque binaire en garde deux. La révision de la valeur est utilisable seulement à l'origine qui en a effectivement reçu la trace ; une valeur future ne passe pas, même avec réception incohérente. Un cache de prévisions de tokens ne doit pas être réécrit à la réception tardive.
+Le certificat d'absence est une donnée positive de la source, pas un délai arbitraire. Dans cette fixture chaque reçu d'un créneau a une horloge unique ; en production, une séquence de révision fiable est nécessaire pour les égalités d'heure. Sans marqueur natif, laisser « inconnu ». Aucun marché, score ou preuve d'amélioration.
