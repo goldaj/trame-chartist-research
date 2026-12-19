@@ -1,0 +1,3 @@
+# Clarification d'horloge avant exécution
+
+La date de l'origine est minuit UTC en fin de la bougie veille ; la date de la banque TWIN identifie la bougie cible par son ouverture (égale à cette origine). Mapper la clôture Binance à la milliseconde de fin +1 ms. Les retours retardés à t−8 j utilisent leur dénominateur à t−9 j. La première clôture du fichier de date 1er octobre apparaît le 2 octobre à 00:00 UTC ; FIT commun du **11 octobre** au 30 décembre 2020, et non du 10. Prévu 81 origines FIT et 364 EVAL ; échec si un jour manque ou label non apparié. Aucun score n'a été calculé. Aucune autre modification au protocole.
