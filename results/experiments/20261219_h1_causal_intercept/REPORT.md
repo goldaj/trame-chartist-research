@@ -1,0 +1,5 @@
+# BTC H+1 : la mise à jour du seuil après clôture ne bat pas CUT
+
+Sur 17 520 heures appariées, **55,185 %** de balanced accuracy pour le biais appris après clôture, contre **55,308 %** CUT et **55,148 %** pour la variante retardée de vingt-quatre heures. 573 réparations, 581 dommages, borne à 95 % −0,443 pt face à CUT et −0,129 face au retard. L'erreur quadratique sur marges centrées est un peu plus faible dans les deux mises à jour (0,24624 / 0,24614 contre 0,24632), sans gain de direction ni conclusion de calibration absolue. Aucun transport. Le trou des 24 heures est préservé ; la décroissance est appliquée par étiquette reçue, pas par heure civile manquante.
+
+L’inversion des labels du suffixe laisse les **8 762** premières décisions intactes tant qu'elles sont causalement hors d'atteinte du suffixe. Deux exécutions CPU monothread à l'identique, agrégat SHA-256 `23d347742b0cc7d0f6e7d9c0454d1a54024a9602156b8557d72a118fb6fd57fe`. Aucun prix de réserve. [Protocole](PROTOCOL.md) · [Code](run.py) · [Chiffres](metrics.json)
