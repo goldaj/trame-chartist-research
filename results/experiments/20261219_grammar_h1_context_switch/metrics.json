@@ -1,0 +1,53 @@
+{
+  "train": 2134,
+  "dev": 2184,
+  "synthetic_words": 729,
+  "dev_fine": 1066,
+  "hashes": {
+    "2018-01": "007da2f49530adc43801bb53ea8965a80b2ec1e8cd6bd140a719bc86e8233d31",
+    "2018-02": "ebbca787208c4243d878d4e07c41ac4556ea3e5f58fa42bfc12672482a2e27be",
+    "2018-03": "74b794d2f2221925d3f62094b67de75989acd02a9094a027d7e69e253e35de0d",
+    "2018-04": "4922175b5b1702a71f4a15753ffe638d163f737c5878f7a9d2fe8923112d28d4",
+    "2018-05": "f8cd754629a336a713d871d752b9cd574d7871d8991c61d2ae4d73a7c205b5b9",
+    "2018-06": "cbbfcf080e1476ee9d88694774363b3b4ef428dec42e31102ca64ea3c5b4c31a"
+  },
+  "bank_sha256": "a23dff167ae199fe2df35e3f299819528f3eeed1ac97d9f0abc71e3b6bd81d01",
+  "rows": {
+    "native": {
+      "ba": 55.55275005599349,
+      "repairs": 0,
+      "harms": 0,
+      "lower95_vs_native_pp": 0.0
+    },
+    "switch": {
+      "ba": 54.93703144778597,
+      "repairs": 49,
+      "harms": 63,
+      "lower95_vs_native_pp": -1.1612129070812405
+    },
+    "fine": {
+      "ba": 55.662639889338415,
+      "repairs": 85,
+      "harms": 81,
+      "lower95_vs_native_pp": -0.8213673696929145
+    },
+    "coarse": {
+      "ba": 54.64909491881155,
+      "repairs": 59,
+      "harms": 80,
+      "lower95_vs_native_pp": -1.7805256098226319
+    },
+    "inverted": {
+      "ba": 55.56784942240729,
+      "repairs": 125,
+      "harms": 123,
+      "lower95_vs_native_pp": -1.289218956163494
+    }
+  },
+  "pair_switch_lower_pp": {
+    "native": -1.1612129070812405,
+    "fine": -1.4536684529336117,
+    "coarse": -0.47359234470250533,
+    "inverted": -1.7544546908767378
+  }
+}
