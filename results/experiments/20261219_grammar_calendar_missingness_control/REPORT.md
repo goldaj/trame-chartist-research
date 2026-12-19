@@ -1,0 +1,4 @@
+# Un champ externe peut améliorer un score uniquement en révélant l’horaire
+[Protocole](PROTOCOL.md) · [Code](fixture.js). 256 cas synthétiques équilibrés, 128 valeurs présentes. Un champ externe qui ne contient aucun signal de prix apparaît à **192/256 (75 %)** contre 128/256 (50 %) pour la constante, parce que les absences marquent le calendrier. Le masque seul, le calendrier seul et calendrier + valeur plafonnent **tous à 192/256** ; inverser les valeurs présentes ne change rien.
+
+Pour un token mondial, ajouter aux deux modèles le même calendrier, les mêmes états de réception et l'âge de l'information, puis ne donner qu'à l'un la valeur réelle. Permuter les valeurs sans changer le masque. Sans ce témoin, un gain bien causal risque d'être attribué au mauvais mécanisme. Ce n'est pas une fuite par données futures et aucun effet horaire n'a été démontré sur BTC. Double rejeu identique, aucune réserve ni score de marché.
