@@ -1,0 +1,6 @@
+# Bitstamp minute : le premier échange explique l’écart d’open sur le nouveau lot
+[Protocole](PROTOCOL.md) · [Code](gate.py) · [Agrégats](aggregate.json). Les quatre [requêtes publiques](https://www.bitstamp.net/api/) des **4 et 5 octobre 2018** donnent 2 880 minutes et 48 heures complètes. Haut, bas, close, volume et signes interclôture coïncident à **48/48**, dont deux passages à minuit. Open de la première cellule : **47/48** ; open de la première minute à volume positif : **48/48**. Un seul nouveau cas testait réellement la règle : la première minute n'avait pas de volume et le premier open à volume positif correspond à l'H1.
+
+C'est une première réplication sur deux dates distinctes de la [découverte des deux cas du 2–3 octobre](../20261219_h1_bitstamp_m1_october_extension/REPORT.md), pas une preuve universelle. Cumul du 1 au 5 octobre : **7 200 minutes / 120 heures sans trous**, trois différences d'open, aucune divergence de clôture. L'emploi d'un open de premier échange doit rester une convention explicite : conserver la grille complète et ne pas changer la cible.
+
+Deux calculs identiques : `python gate.py ARCHIVE_H1_OCTOBRE DOSSIER_MINUTE_2_3` depuis le nouveau dossier. Aucun score, aucune preuve de diffusion historique ni lecture réserve.
