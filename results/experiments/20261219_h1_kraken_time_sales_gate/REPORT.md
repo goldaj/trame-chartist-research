@@ -1,0 +1,8 @@
+# Kraken peut documenter une autre venue, pas remplacer la cible
+[Protocole](PROTOCOL.md) · [Fixture](fixture.js) : six contrôles synthétiques passés deux fois. Une minute non renseignée n'est pas remplie et les échanges simultanés restent séparés. Ordre, bornes et progression du curseur vérifiés. Les timestamps de fixture sont des secondes simples ; un vrai client doit aussi préserver la précision native et traiter les doublons potentiels entre pages, non testés ici.
+
+- [OHLC Spot](https://docs.kraken.com/api-reference/market-data/get-ohlc-data) : historique récent plafonné et dernière bougie non clôturée. Ce n'est pas une manière d'obtenir un lot ancien.
+- [Archives de bougies Kraken](https://support.kraken.com/articles/360047124832-downloadable-historical-ohlcvt-open-high-low-close-volume-trades-data) : le paquet complet référencé traverse la période réservée ; il n'a pas été téléchargé. Les intervalles sans échange n'ont pas de ligne dans l'archive.
+- [Exemple Kraken Trades historique](https://support.kraken.com/articles/360029077772-python-code-to-retrieve-historical-time-and-sales-trading-history-) : le curseur démarre à une date ancienne, mais la fin fournie à l'exemple est appliquée côté client, pas dans la requête documentée. Ne pas traiter cela comme un filtre serveur garantissant un fichier ancien borné.
+
+Piste conditionnelle : trouver un fragment horodaté borné avant 2022 et vérifiable. Aucun prix lu, aucune donnée nouvellement acquise, aucun score. Toute future comparaison garde Bitstamp BTC/USD comme cible ; les horodatages des trades ne prouvent pas à eux seuls leur réception point-in-time.
