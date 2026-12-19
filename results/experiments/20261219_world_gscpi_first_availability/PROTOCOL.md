@@ -1,0 +1,3 @@
+# GSCPI : horloge de création de l'indice, pas sa profondeur d'archive
+
+Sources officielles Fed de New York : déterminer première annonce documentée et premier calendrier régulier de diffusion. Comparer à profondeur d'archive pré-2022 sans lire de série/de valeurs 2022–26. Question : l'indice exact a-t-il pu être une variable disponible historiquement pour BTC 2020/21 ? Un historique rétrospectif ou des composantes plus anciennes ne prouve pas disponibilité de l'indice. Si première disponibilité documentée postérieure à la fenêtre et aucune construction causale gelée indépendante, retirer cette source exacte du catalogue de candidats pré-2022. Ne pas dériver de recette de remplacement, pas de test de direction.
