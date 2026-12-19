@@ -1,0 +1,3 @@
+# OFR Financial Stress Index : date quotidienne et retard de mise à jour
+
+Audit de documentation officielle OFR, pas de série chiffrée. Déterminer fréquence, délai déclaré, horloge éventuelle, composition (credit/equity/funding/safe assets et volatilité ou autres catégories selon le fournisseur), méthode de révision et preuve de disponibilité 2020/21. Témoin mécanique : pour une observation un vendredi non férié, comparer D+1 calendaire avec un délai exprimé en jours ouvrés documenté ; vérifier s'il s'agit d'une hypothèse ou d'un reçu. Aucun prix/donnée de réserve, pas de score. Admission future seulement avec versions d'origine bornées et non redondance vérifiée contre variables déjà disponibles.
