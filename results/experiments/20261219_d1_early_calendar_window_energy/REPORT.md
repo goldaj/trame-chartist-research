@@ -1,0 +1,5 @@
+# BTC J+1 2018 : l’écart d’horloge New York/UTC n’aide pas le petit lot
+
+Sur 91 cibles d'avril–juin 2018, **43,956 %** de balanced accuracy pour le contraste entre la fenêtre New York et UTC, contre **47,292 %** pour les seules entrées natives, **46,639 %** pour la fenêtre UTC seule et **47,292 %** pour la fenêtre New York seule. Celle-ci change zéro décision contre le témoin natif. Bornes unilatérales du contraste : −9,184 pts face au natif et New York seul, −11,583 face à UTC seul. Taille faible, aucun transport. L'activité dans la tranche 10–16 h New York n'est pas assimilée à la séance boursière : aucun jour férié n'est reclassé. Le lot DEV est après le passage à l'heure d'été ; il ne valide pas un effet comparatif de changement d'heure.
+
+88 jours TRAIN. Les deux sources natives (bitstamp journalier et horaire) et la banque J+1 donnent les mêmes directions des 179 cibles. Deux runs CPU monothread à l'identique, agrégat SHA-256 `c12595dea7bc6636141f6b3f74a96199be862615e6a90b2e688d8fb016d8a7aa`. Pas de réserve ni de score TWIN présenté comme prospectif pour 2018. [Protocole](PROTOCOL.md) · [Code](run.py) · [Chiffres](metrics.json)
