@@ -1,0 +1,4 @@
+const rows=[["02-04","02-05"],["03-03","03-04"],["03-19","03-20"],["04-07","04-08"],["05-05","05-06"],["06-02","06-03"],["07-07","07-08"],["08-04","08-05"],["09-01","09-02"],["10-06","10-07"],["11-03","11-04"],["12-01","12-02"]];
+const fmt=new Intl.DateTimeFormat("en-GB",{timeZone:"Australia/Sydney",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
+const hours=rows.map(([d,e])=>{if(Date.parse("2020-"+e)-Date.parse("2020-"+d)!==864e5) throw Error(d);const h=[3,4].filter(i=>fmt.format(new Date("2020-"+d+"T0"+i+":30:00Z"))==="14:30");if(h.length!==1)throw Error(d);return h[0];});
+console.log({counts:[3,4].map(h=>hours.filter(x=>x===h).length),earlyMidnight:hours.reduce((n,h)=>n+h+1,0),earlyCutDays:[1,2,10].reduce((n,i)=>n+hours[i]+1,0),lateFixed:hours.filter(h=>h===3).length});
