@@ -1,0 +1,2 @@
+# VIX spot : vérifier la fin observable d’une séance avant jointure
+Contrôle documentaire : annonce officielle Cboe de septembre 2021, date effective et ancien/nouvel horaire. Distinguer heure de clôture de l’indice, ultime diffusion spot, livraison d’un fichier quotidien, règlement quotidien des futures et règlement final par SOQ. Convertir EDT/EST sur deux dates régulières 2021 sans préjuger des demi-séances. Aucun VIX ni prix de marché téléchargé, aucune réserve ou score. Si un horaire historique ou un marqueur de réception manque, le noter sans substitution.
