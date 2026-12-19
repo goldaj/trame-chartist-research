@@ -1,0 +1,5 @@
+# BTC H+1 ancien : traverser la corde ne bat pas les contrôles d’ordre
+
+Sur 2 184 heures appariées avril–juin 2018, **52,625 %** de balanced accuracy pour la forme centrée par sa propre corde, contre **51,610 %** natif, **52,389 %** blocs de trois et **52,220 %** après permutation. L’ordre réel bat le témoin natif seul (+1,014 pt, borne +0,135) mais pas de manière convaincante ni le découpage fixe (borne −1,538 pt) ni le placebo permuté (−0,461 pt). Ce dernier bat déjà légèrement le témoin natif selon sa propre borne (+0,014 pt). Pas de revendication d'un apport robuste de l'ordre ou d'un transport. Les 2 187 fixtures ternaires vérifient miroir, pente ajoutée et renversement du temps.
+
+2 134 heures TRAIN, mêmes cibles appariées que le [test du rythme](../20261219_grammar_h1_early_event_meter/REPORT.md), deux runs à l'identique, agrégat SHA-256 `379bd127a50a5d55a6a4eac659ba12a07dba60f611b95ce5b7f4c07c9749c239`. Réserve fermée. [Protocole](PROTOCOL.md) · [Code](run.py) · [Chiffres](metrics.json)
