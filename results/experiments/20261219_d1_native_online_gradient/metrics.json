@@ -1,0 +1,146 @@
+{
+  "train": 718,
+  "causal_prefix_verified": 372,
+  "btc_hashes": {
+    "2017": "55ecc028f0eec911d82d16065f277ad1b2dc8b1a7737e4e3df08531943e642fe",
+    "2018": "bbbdafc4ed9c907508658897f0a8952d5a0ded98b2d6b5acd8b79ba49db981fe",
+    "2019": "ab042e9d8c852655ec208635db78b672100a3f78df446b8f7de083bac519d9ef",
+    "2020": "edaff15361d551c68b0d8b2cea1c60aff6605579378dab01f6456ded3a3c1cee",
+    "2021": "ff873b907b8c4d0866bbef1d04482c42eb9f1b55ee03a40b7bb642bca59bbafd"
+  },
+  "calendar_fixture_ltc_hashes": {
+    "2018": "e303e15323f565abdec36a3fed076f48fdb878e30498360d81b31a06f5d3f011",
+    "2019": "00f6e86a6daec6e3677dc9d2a682f9dbbf644615b71e16551bf431c4d6510c38",
+    "2020": "ce5bcd7e1f80b2dbc7567999f099527734331ea5995601e66899a89e43f28166",
+    "2021": "92c38c83d7b7cab7a5ef95d1efaa606298165d5192efdfc642e52782b570a951"
+  },
+  "bank_sha256": "9b43ac67c01ec84a4d53fdd4f680b07df83ead3fe0014b1d3eb5f09295ceb7a0",
+  "rows": {
+    "all": {
+      "n": 731,
+      "results": {
+        "TWIN": {
+          "ba": 56.31686963345255,
+          "repairs": 0,
+          "harms": 0,
+          "brier_shifted": 0.24836374556100205,
+          "logloss_shifted": 0.6898734407982294,
+          "lower95_vs_TWIN_pp": 0.0
+        },
+        "frozen": {
+          "ba": 56.27386180149999,
+          "repairs": 57,
+          "harms": 55,
+          "brier_shifted": 0.24617927588678293,
+          "logloss_shifted": 0.6852926104872147,
+          "lower95_vs_TWIN_pp": -2.4101979263269584
+        },
+        "online": {
+          "ba": 54.998717310275104,
+          "repairs": 102,
+          "harms": 100,
+          "brier_shifted": 0.24607181636267644,
+          "logloss_shifted": 0.6851608528785509,
+          "lower95_vs_TWIN_pp": -4.417454320964009
+        },
+        "delay7": {
+          "ba": 54.244948466054,
+          "repairs": 99,
+          "harms": 103,
+          "brier_shifted": 0.24616366876168327,
+          "logloss_shifted": 0.6852937461578604,
+          "lower95_vs_TWIN_pp": -5.295304183590613
+        }
+      },
+      "online_lower_vs_controls_pp": {
+        "TWIN": -4.417454320964009,
+        "frozen": -3.65973335805984,
+        "delay7": -0.42425252442873057
+      }
+    },
+    "2020": {
+      "n": 366,
+      "results": {
+        "TWIN": {
+          "ba": 56.651888090506034,
+          "repairs": 0,
+          "harms": 0,
+          "brier_shifted": 0.24740198062394902,
+          "logloss_shifted": 0.6879430442363028,
+          "lower95_vs_TWIN_pp": 0.0
+        },
+        "frozen": {
+          "ba": 58.093563675279,
+          "repairs": 32,
+          "harms": 27,
+          "brier_shifted": 0.24323233175867232,
+          "logloss_shifted": 0.679197501415207,
+          "lower95_vs_TWIN_pp": -2.6034494790632943
+        },
+        "online": {
+          "ba": 58.53386332365081,
+          "repairs": 57,
+          "harms": 44,
+          "brier_shifted": 0.24039007559897768,
+          "logloss_shifted": 0.6734284032657133,
+          "lower95_vs_TWIN_pp": -3.0924911048373
+        },
+        "delay7": {
+          "ba": 57.60587066197829,
+          "repairs": 52,
+          "harms": 44,
+          "brier_shifted": 0.240193332032715,
+          "logloss_shifted": 0.672941735153357,
+          "lower95_vs_TWIN_pp": -4.141465895161931
+        }
+      },
+      "online_lower_vs_controls_pp": {
+        "TWIN": -3.0924911048373,
+        "frozen": -2.9672302178116494,
+        "delay7": -0.7731418952325444
+      }
+    },
+    "2021": {
+      "n": 365,
+      "results": {
+        "TWIN": {
+          "ba": 55.69759057862165,
+          "repairs": 0,
+          "harms": 0,
+          "brier_shifted": 0.24932814547048535,
+          "logloss_shifted": 0.69180912611786,
+          "lower95_vs_TWIN_pp": 0.0
+        },
+        "frozen": {
+          "ba": 54.69266358228685,
+          "repairs": 25,
+          "harms": 28,
+          "brier_shifted": 0.2491342938344226,
+          "logloss_shifted": 0.6914044184881867,
+          "lower95_vs_TWIN_pp": -3.66817754745023
+        },
+        "online": {
+          "ba": 52.08045424502794,
+          "repairs": 45,
+          "harms": 56,
+          "brier_shifted": 0.2517691235394264,
+          "logloss_shifted": 0.696925446188958,
+          "lower95_vs_TWIN_pp": -7.428339570227642
+        },
+        "delay7": {
+          "ba": 51.77251697410322,
+          "repairs": 47,
+          "harms": 59,
+          "brier_shifted": 0.2521503625775802,
+          "logloss_shifted": 0.6976795982884035,
+          "lower95_vs_TWIN_pp": -7.897365537843388
+        }
+      },
+      "online_lower_vs_controls_pp": {
+        "TWIN": -7.428339570227642,
+        "frozen": -5.817024293994327,
+        "delay7": -1.0956727020346888
+      }
+    }
+  }
+}
