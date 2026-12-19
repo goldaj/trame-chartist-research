@@ -1,0 +1,4 @@
+# BTC/PAXG : clôtures disponibles, interchangeabilité OHLCV non qualifiée
+[Protocole](PROTOCOL.md) · [Code](gate.py) · [Agrégats](aggregate.json) · [API Binance publique](https://developers.binance.com/en/docs/products/spot/rest-api). Les trois requêtes bornées ont répondu HTTP 200 : 457 journées complètes par marché d’octobre 2020 à décembre 2021, sans volume quotidien nul. Le contrôle strict a échoué sur **un volume BTCUSDT d’octobre 2020**. Les 372 champs de prix comparés (3 × 31 × 4) concordent, ainsi que les 92 autres volumes. Deux reprises du diagnostic ont donné les mêmes comptes.
+
+On n’assimile pas la réponse API à l'archive à checksum ni à ce qui avait été effectivement diffusé en 2020. Aucune hypothèse de correction/revision précise ni champ remplacé. L'analyse des signes sur la fenêtre longue prévue sous condition est **non exécutée**. Un protocole distinct peut qualifier uniquement les clôtures avec témoins datés et sans volume. Aucune réserve ni score.
