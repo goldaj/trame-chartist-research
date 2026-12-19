@@ -1,0 +1,5 @@
+# H+1 BTC : les quantiles profitent du lot long, sans dépasser CUT
+
+Sur exactement 1 438 heures novembre–décembre 2019, **54,228 %** pour les quantiles entraînés sur janvier–mars 2018 (2 134 heures). En se limitant à 1 438 heures, **51,094 %** sur la fin du TRAIN ancien et **51,786 %** sur août–septembre 2019. Le lot complet dépasse les deux lots courts (bornes appariées +1,334 et +0,219 pt), mais à taille égale l'ancien ne domine pas le récent. Cela ne sépare pas parfaitement taille et diversité des régimes : ajouter les premières heures de 2018 ajoute un autre épisode. **CUT fait 58,455 % sur le même lot** ; le modèle à quantiles long reste −4,227 pts derrière, avec borne −6,664 pts. Aucun transport validé, pas de révision de référence.
+
+Scores parents 2018 reproduits et labels Bitstamp exacts en 2019. Les valeurs sont des tests historiques, pas une preuve d'indépendance du benchmark ou de performance future. Deux runs CPU monothread à l'identique, agrégat SHA-256 `85f991dc7c4efa7142fb7d23fa1c55625b027751fe323d9d88bcdbc7abdd1991`. Réserve intacte. [Protocole](PROTOCOL.md) · [Code](run.py) · [Chiffres](metrics.json)
