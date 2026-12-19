@@ -1,0 +1,5 @@
+# Reprise unique de transport après délais ZECUSDT
+
+[Premier passage](REPORT.md) : les six archives ZECUSDT n’ont renvoyé aucun statut HTTP avant le délai ; les six archives BTCUSDT et leurs CHECKSUM ont répondu 200. Aucune observation n’a été lue lors du pilote et aucun score n’est connu.
+
+Avant le second passage : mêmes URL officielles, symboles, dates, contrôles et seuils du [protocole](PROTOCOL.md). Reprendre les archives et empreintes exactes lorsqu’elles sont présentes ; une seule nouvelle requête par objet absent, HTTPS, durée maximale 20 s, 3 Mio par ZIP, concurrence réseau ≤2. Priorité au train ZECUSDT, puis au test ZECUSDT, puis aux éléments BTCUSDT absents ; conserver les archives vérifiées entre cycles lorsque l’environnement le permet. Ne pas traiter une réponse 403 comme un délai ; arrêter pour accès refusé ou toujours incomplet. Pas de source de remplacement, aucun changement des dates, classes, variantes, budget d’apprentissage ou règle de décision. Aucun accès à la réserve ni résultat prédictif à ce stade.
