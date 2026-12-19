@@ -1,0 +1,3 @@
+# ALFRED GDPNow : registre de révision, pas reçu à la minute
+
+Suite de l'audit GDPNow, uniquement métadonnées. Comptage et vérification de l'existence de la fiche du 29 juillet 2020 (T2 2020) et du 23 décembre 2021 (T4 2021) via `rid=386` et dates fixes, sans lecture des valeurs ni téléchargement d'archive complète. Distinguer une fiche valide avec révisions, la présence de la série agrégée GDPNOW dans son contenu et la certitude d'une nouvelle valeur par rapport à la précédente. Relever les limites de l'origine de la date, sans déduire une heure ni une preuve de réception. Aucun prix ou donnée de la réserve utilisés, pas de test quantitatif.
