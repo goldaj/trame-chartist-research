@@ -1,0 +1,3 @@
+# Audit du petit écart J+1 LTC sur chacune des deux années
+
+Rejouer les quatre prédictions gelées de [l'expérience LTC](../20261219_d1_ltc_relative_strength/REPORT.md) sur les mêmes 731 jours. Aucune réestimation de paramètres, aucune sélection. Comparer résidu actuel à TWIN, BTC seul et résidu décalé par année et deux classes, avec les réparations/dommages et leur poids dans la balanced accuracy groupée. Compter aussi la proportion des changements de décision déjà produits par BTC seul, pour distinguer baisse des erreurs et effet propre au signal LTC. La ventilation est descriptive ; elle n'autorise ni transport, ni promotion, ni ouverture de réserve. Un CPU, 60s maximum.
