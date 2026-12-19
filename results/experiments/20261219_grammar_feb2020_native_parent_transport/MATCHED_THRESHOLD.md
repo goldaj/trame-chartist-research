@@ -1,0 +1,5 @@
+# Correction : les deux premiers taux ne sont pas directement comparables
+
+Le [lot d’octobre 2018](../20261219_grammar_native_parent_mask/REPORT.md) utilise **±20 points de base** ; le [lot de février 2020](REPORT.md) utilise **±10 points de base**. Le contraste 95 % / 19 % mélange le changement de lot et celui du seuil. Il ne démontre pas à lui seul un échec de transport. Les deux comptes demeurent valides pour leur propre protocole.
+
+**Rejeu fixé avant résultat.** Sur les trois mêmes fichiers du 3 février, ne changer que les multiplicateurs de contact à 1,002 et 0,998, pour les parents et les minutes ; garder tous les traitements, contrôles et exclusions identiques. Aucun retéléchargement si les réponses de même empreinte sont disponibles. Comparer les taux `(ambigu sans parent − ambigu avec vrai parent) / ambigu sans parent` sous le même seuil ±20 pb avec octobre, sans fusionner les cohortes. Les masques partagent les mêmes heures : constat descriptif seulement, aucun score de prévision, aucune sélection entre seuils, aucune réserve.
