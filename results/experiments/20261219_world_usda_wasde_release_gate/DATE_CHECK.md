@@ -1,0 +1,7 @@
+# Corroboration des dates WASDE 2020
+
+Complément au [contrôle](REPORT.md). Les résumés USDA ERS du [15 juin](https://ers.usda.gov/publications/98619) et du [13 novembre](https://www.ers.usda.gov/publications/99840) confirment explicitement que les éditions ont été publiées les **11 juin** et **10 novembre**. Selon la règle du [protocole](PROTOCOL.md), leur première origine J+1 admissible sur la seule preuve civile est respectivement le **12 juin 00:00 UTC** et le **11 novembre 00:00 UTC**. L’encodage doit toujours distinguer date vérifiée et horaire non vérifié.
+
+Pour mai, le [rapport original daté du 12 mai](https://esmis.nal.usda.gov/sites/default/release-files/3t945q76s/w6634p60m/2v23wd923/latest.pdf#page=40) et le calendrier concordent ; le [résumé ERS](https://www.ers.usda.gov/publications/98438) mentionne toutefois le 10 mai. Cette différence est compatible avec une coquille mais ne pas la réparer silencieusement. Sous le protocole actuel, mai reste exclu jusqu’à corroboration non contradictoire de la diffusion. Donc pas de token de révision mai→juin calculé aux fins de prévision, bien que l’écart entre les valeurs imprimées soit connu.
+
+Aucun reçu précis nouvellement établi ; pas de H+1. Deux dates civiles non consécutives ne suffisent pas à un backtest J+1. Aucun score ni accès à la réserve.
