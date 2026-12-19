@@ -11,3 +11,7 @@ Mis à jour le 10 décembre 2026. Lire [état](docs/STATUS.md), [backlog](docs/B
 - Après changement : tests appropriés, résultats réellement observés, journal et backlog à jour. Signaler les tâches non exécutées et les blocages. Ne pas redémarrer les recherches de sa propre initiative.
 
 Anciennes consignes : [archive d'octobre](docs/archive/2026-10/AGENTS-original.md).
+
+## Socle commun des agents — pilote
+
+Si disponible via un accès autorisé, utiliser les skills communs research-protocol, scientific-validation et agent-handoff. Les consignes TRAME, protocoles gelés et restrictions de campagne priment. Aucun accès à la réserve ni nouvelle expérience n'est autorisé par cette intégration. Ne pas publier le contenu du référentiel privé ; signaler son indisponibilité.
