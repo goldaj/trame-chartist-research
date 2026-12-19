@@ -1,0 +1,3 @@
+# Reprise de transport, avant exécution
+
+Le [premier essai](REPORT.md) a produit deux redirections et un délai, avant tout accès aux données. Une seule reprise, sur les mêmes trois URL et dans le même ordre, sans compte, cookie ni clé : autoriser au plus trois redirections HTTPS par URL, 15 s par téléchargement et 12 Mio maximum, noter code final et octets. Ne pas suivre de redirection qui impose un compte ou un paiement. Un fichier n’est admis qu’avec réponse finale 200, taille non nulle et gzip complet. Les critères de données et de score du [protocole](PROTOCOL.md) sont inchangés. Aucun accès à la réserve.
