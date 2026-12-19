@@ -67,6 +67,15 @@ La prochaine amélioration doit apporter un signal qui change les bons classemen
 
 Références gelées **55,31 % H+1** et **56,32 % J+1**. Pas de confirmation à 60 %, réserve 2022–26 fermée. Priorité : nouvelles mesures causalement datées, comparaisons de transport hors des périodes surexplorées et témoins capables de dissocier ordre, contenu, calendrier et masque.
 
+### Suivi du 19 décembre, 03 h 44 Strasbourg
+
+- **Minute native : voie publique bornée ouverte.** [Bitstamp BTC/USD](../results/experiments/20261219_h1_bitstamp_m1_first_trade_replication/REPORT.md), du 1 au 5 octobre 2018 : 7 200 minutes et 120 heures sans trou, clôtures H1 concordantes. Trois opens de cellule diffèrent ; le premier échange explique les écarts dans ces journées. [Ancre du token](../results/experiments/20261219_grammar_first_positive_volume_open/REPORT.md) : distinction réelle mais aucun des 72 premiers tokens ne change sur le lot testé. Ce n'est pas une année de minutes complète.
+- **Récence et régime, pas simplement quantité.** Au [T4 H1](../results/experiments/20261219_h1_q4_recency_control/REPORT.md), à 4 200 heures de TRAIN, T1+T2 donne 54,13 % et T2+T3 54,83 % sur 2 194 heures communes ; l'ajout du T1 à T2+T3 redescend à 54,13 %. Pour J+1, [choisir l'époque d'entraînement selon la volatilité](../results/experiments/20261219_d1_volatility_era_router/REPORT.md) perd face à la moyenne et à TWIN. Du côté rétrospectif, la [complémentarité de trois experts](../results/experiments/20261219_meta_aggregate_oracle_bounds/REPORT.md) borne un oracle entre 72,08 et 82,02 % sur 731 jours, sans méthode validée pour le choix causal.
+- **Or tokenisé : pas d'étiquette de remplacement.** [Prix seuls sur 457 clôtures](../results/experiments/20261219_d1_paxg_ratio_price_only/REPORT.md), sans employer le volume divergent : entre ratio et cote directe, 16/456 signes différents (3,51 %), dont 12/36 sous ou à 25 pb. Les deux marchés doivent rester identifiés ; ne pas déplacer la définition de la cible ni prolonger PAXG avant émission. Ce test n'est pas une comparaison avec l'or au comptant.
+- **Un gain d'implémentation, pas un score.** La [lecture à résolution adaptative](../results/experiments/20261219_grammar_progressive_resolution/REPORT.md) récupère les mêmes premiers passages que les minutes, avec 91 % de consultations logiques en moins si la hiérarchie est préagrégée ; aucun débit ou appel réseau économisé n'a été testé. La [date de certitude du contenu](../results/experiments/20261219_grammar_firstpass_information_age/REPORT.md) ne garantit pas sa réception. Garde-fous macro : [WTI négatif](../results/experiments/20261219_world_wti_signed_price_gate/REPORT.md), [heures et plafond ON RRP](../results/experiments/20261219_world_onrrp_operation_timing/REPORT.md).
+
+Aucune confirmation des **60 %**, références **55,31 % H+1 et 56,32 % J+1**, réserve 2022–26 intacte.
+
 ## 18 décembre : tests témoins et critères de poursuite
 
 Les références gelées restent **55,31 % à H+1** (CUT, 17 520 h) et **56,32 % à J+1** (TWIN, 731 j) sur BTC 2020/21. Aucune confirmation du seuil de 60 % ; la réserve 2022–2026 demeure fermée.
