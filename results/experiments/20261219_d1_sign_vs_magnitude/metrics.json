@@ -1,0 +1,58 @@
+{
+  "train": 720,
+  "dev": 731,
+  "rows": {
+    "TWIN": {
+      "ba": 56.31686963345255,
+      "auc": 0.5498211779618816,
+      "repairs": 0,
+      "harms": 0,
+      "lower95_vs_TWIN_pp": 0.0
+    },
+    "logistic": {
+      "ba": 54.65012751444912,
+      "auc": 0.5655152640077263,
+      "repairs": 91,
+      "harms": 107,
+      "lower95_vs_TWIN_pp": -4.98162681345358
+    },
+    "ridge": {
+      "ba": 54.87082559946881,
+      "auc": 0.5483649478624353,
+      "repairs": 104,
+      "harms": 120,
+      "lower95_vs_TWIN_pp": -5.009607872691774,
+      "mae_logreturn": 0.028019284923873754,
+      "lower95_vs_logistic_pp": -1.9666035522240772
+    },
+    "huber": {
+      "ba": 54.43848370984049,
+      "auc": 0.5525978239546079,
+      "repairs": 104,
+      "harms": 117,
+      "lower95_vs_TWIN_pp": -5.632943572347945,
+      "mae_logreturn": 0.027893119526688347,
+      "lower95_vs_logistic_pp": -2.4647922238241806
+    }
+  },
+  "btc_hashes": {
+    "2017": "55ecc028f0eec911d82d16065f277ad1b2dc8b1a7737e4e3df08531943e642fe",
+    "2018": "bbbdafc4ed9c907508658897f0a8952d5a0ded98b2d6b5acd8b79ba49db981fe",
+    "2019": "ab042e9d8c852655ec208635db78b672100a3f78df446b8f7de083bac519d9ef",
+    "2020": "edaff15361d551c68b0d8b2cea1c60aff6605579378dab01f6456ded3a3c1cee",
+    "2021": "ff873b907b8c4d0866bbef1d04482c42eb9f1b55ee03a40b7bb642bca59bbafd"
+  },
+  "calendar_eth_hashes": {
+    "2018": "2aa1f38e2566710a5e97f59df331fd7b1f00d55f59c422cc933b274abe3261e4",
+    "2019": "f4ada6dd9ca7b847d8b04ce91bb732572aef10b8bd14974fd3264ca7622488f2",
+    "2020": "08e90be96bc438f634979f93f6276078189d080108ab60b11a75519d65cb7014",
+    "2021": "7fd57a7236dda65f3d269c718cccd1158f97e48cf2b05efa5468e3c4aa77460c"
+  },
+  "calendar_xrp_hashes": {
+    "2018": "949b87768ec6823974f9eb16620488af3ecf25da7cf162ddf44db45ce0acb8b8",
+    "2019": "2dfe2c5fe5d91fce673348b5aba060e7c98749866103ab199003ca9c969cc6a2",
+    "2020": "a755baeda64476820f8197e69e46f7990bdda4008a48adbc825ac448305dbe56",
+    "2021": "ddb9fbfea386da265e129537ff7a6f9449321ac9e0a30dae44d2bde49569ffab"
+  },
+  "bank_sha256": "9b43ac67c01ec84a4d53fdd4f680b07df83ead3fe0014b1d3eb5f09295ceb7a0"
+}
