@@ -1,0 +1,5 @@
+# BTC J+1 : apprendre l’amplitude ne donne pas une meilleure direction
+
+Sur 731 dates identiques, **54,871 %** de balanced accuracy pour le signe du rendement appris par Ridge, **54,438 %** pour Huber, **54,650 %** logistique et **56,317 %** TWIN. Bornes unilatérales 95 % face à TWIN −5,010 et −5,633 pts pour les deux régressions ; face à la logistique −1,967 et −2,465 pts. L'erreur absolue moyenne du rendement log baisse légèrement avec Huber (0,02789 contre 0,02802), alors que son sens est moins bien prédit. Même observation que pour la forme de token : améliorer la sortie auxiliaire n'implique pas que la prochaine direction s'améliore. Les pertes, et la pondération de classe de la logistique, restent celles prévues par le protocole ; on ne sépare pas leur effet individuel ici.
+
+720 jours TRAIN, 731 en DEV 2020/21, labels natifs exacts et mêmes informations. Deux runs CPU monothread à l'identique, agrégat SHA-256 `c367a7469eacc02da358ab1b577ae695731e02fb30c2051964a43c800d872e7f`. Pas de transport ni accès réserve. [Protocole](PROTOCOL.md) · [Code](run.py) · [Chiffres](metrics.json)
