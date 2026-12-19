@@ -1,0 +1,7 @@
+# Banque du Japon : communiqué, conférence et compte rendu
+
+Précontrôle avant examen des éditions. Un événement de politique monétaire peut modifier le contexte du yen ; ne pas assimiler réunion, publication du texte, conférence et publication des minutes.
+
+- Lot fixé : réunions Banque du Japon des 20–21 janvier, 18–19 mars et 16–17 décembre 2021. Lire l’[index officiel des publications 2021](https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2021/index.htm), le [calendrier annuel connu à l’époque](https://www.boj.or.jp/en/mopo/mpmsche_minu/m_ref/rel200715a.pdf) et au plus un texte officiel par type et par réunion. Aucun lot 2022–26.
+- Relever séparément date de publication du communiqué, première heure effective si explicitement sourcée, heure seulement nominale, heure de conférence si elle est indiquée, date effective de publication du compte rendu ; Tokyo est UTC+9 sur ce lot. Un calendrier ne prouve pas l’heure effective, les heures présumées des autres publications ne sont jamais imputées au communiqué. Une date de réunion ne vaut pas une date de publication des minutes.
+- Critère d’accès : H+1 réservé aux communiqués avec heure effective attestée ; pas de rattrapage par une dépêche non horodatée ou les métadonnées actuelles du PDF. J+1 uniquement à partir du premier jour UTC complet après une date publique confirmée ; à défaut exclure. Les trois réunions forment un contrôle d’horloge, pas une cohorte de prévision. Aucun prix, modèle, seuil, graine ou score.
