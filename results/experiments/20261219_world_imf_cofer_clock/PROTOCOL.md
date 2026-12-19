@@ -1,0 +1,3 @@
+# COFER : composition des réserves de change, audit de source
+
+Cohorte documentaire : T4 2020 et T1 2021, publications historiques uniquement, et description rétrospective des changements de méthodologie sans lecture de niveaux après 2021. Comparer fin de période et dates effectivement documentées. Tester si une variation de part USD représente un flux ou si le change/valorisation peut l'expliquer. Vérifier si l'or est dans le dénominateur, distinguer pays individuels et agrégat. Si heure ou version contemporaine manquante, ne pas admettre d'entrée horaire. Une recherche groupée et une vérification des sources officielles, pas de séries de marché de la réserve, pas de backtest.
