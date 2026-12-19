@@ -1,0 +1,3 @@
+# New York Fed : dette des ménages et retards de paiement
+
+Audit des quatre communiqués trimestriels publiés en 2021 (observations T4 2020 à T3 2021) sur le rapport Household Debt and Credit. Noter dates civiles, éventuelle preuve d'heure de première publication et lag par rapport à la fin de trimestre. Vérifier si variation de l'encours, stock en retard et transition en retard sont interchangeables, et si les allègements de 2020/21 affectent le traitement des retards signalés. Aucun niveau récent ou prix de réserve, pas de test de direction. Sans horloge attestée, ne jamais rattacher le signal à la date d'observation ou à une heure supposée. Utiliser uniquement primaire et cohortes préfixées.
