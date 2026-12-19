@@ -1,0 +1,7 @@
+# GDPNow : conserver la version du trimestre connue à la date du signal
+
+La [documentation officielle de la Fed d'Atlanta](https://www.atlantafed.org/research-and-data/data/gdpnow) distingue l'historique reconstruit avant mise en production (`TrackingDeepArchives`, T3 2011–T1 2014), les prévisions archivées depuis le T2 2014 (`TrackingArchives`) et la comparaison avec la première estimation officielle du BEA (`TrackRecord`). Une estimation de modèle n'est ni le chiffre BEA réalisé, ni une surprise par rapport à un consensus.
+
+La fréquence de mise à jour dépend des publications entrantes et le modèle peut changer entre trimestres. La date de publication d'une statistique d'entrée ne prouve donc pas l'heure de disponibilité de la révision du GDPNow. Pour le T2 2020 et le T4 2021, l'audit n'a pas qualifié une trace d'origine heure par heure. Dans un historique qui s'arrête fin 2021, seules des éditions du T4 effectivement diffusées avant cette borne pourraient entrer : ni un chiffre publié ensuite, ni sa dernière estimation rétrospective répétée en décembre.
+
+**Décision :** garder le classeur documenté comme candidat d'archive, sans l'ouvrir dans son extension actuelle couvrant la réserve. Pour un futur essai quotidien, demander une extraction bornée, l'identifiant de chaque date de prévision, distinguer l'âge du signal et contrôler la nouveauté face à ses statistiques d'entrée. Ne pas admettre de score horaire sur le calendrier seul. [Protocole](PROTOCOL.md). Aucun cours de marché, aucun ajustement.
