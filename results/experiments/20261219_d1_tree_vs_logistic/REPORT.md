@@ -1,0 +1,5 @@
+# BTC J+1 : un petit arbre bat sa version retardée, pas TWIN
+
+**55,646 %** de balanced accuracy pour l'arbre de profondeur 3, contre **56,317 %** TWIN, **54,650 %** logistique à information identique et **49,763 %** arbre avec le contexte prix déplacé de sept jours, sur 731 jours BTC. Bornes unilatérales 95 % −3,823 pts vs TWIN, −1,560 vs logistique, +1,834 vs arbre retardé. 129 réparations et 148 dommages par rapport à TWIN. La logistique classe mieux les probabilités selon l'AUC (0,566 contre 0,559 pour arbre et 0,550 pour la marge TWIN) mais sa direction au seuil commun est plus faible. Ne pas optimiser ce seuil sur ces dates passées. Aucun transport.
+
+720 jours TRAIN et labels BTC strictement vérifiés. ETH et XRP ne sont pas donnés aux modèles ; ils servent à reproduire le calendrier du témoin parent. Deux exécutions CPU monothread à l'identique, agrégat SHA-256 `9df5d0fd5ddb8cadcae49ec48f3aaee210fa0bdb03336be73f10a58012ec2058`. Réserve intacte. [Protocole](PROTOCOL.md) · [Code](run.py) · [Chiffres](metrics.json)
