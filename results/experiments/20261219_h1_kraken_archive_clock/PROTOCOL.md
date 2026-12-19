@@ -1,0 +1,3 @@
+# Kraken BTC/USD : archive minute comme covariable distincte
+
+Vérifier la documentation de l'archive officielle Kraken OHLCVT et de l'endpoint de bougies. Conditions pour un test futur : alternative historique bornée sur 2018/19, archives aux dates antérieures à la réserve sans télécharger le paquet courant, signification des minutes absentes, meilleure preuve disponible d'horloge de fermeture, conditions de réutilisation. Distinguer une liste de bougies complète de minute en minute d'une liste de fenêtres où il existe des échanges. Ne jamais remplacer la cible Bitstamp. Ne pas répéter les trois fenêtres anciennes testées dans KRAKENEARLY. Audit documentaire seul, pas de téléchargement de prix ni de score.
