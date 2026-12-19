@@ -1,0 +1,5 @@
+# Mélanger localement des pas inégaux sans modifier la bougie
+
+[Protocole](PROTOCOL.md) · [Code](replay.js). Deux sorties identiques de `node replay.js` sur 78 125 couples chemin/position : 15 625 échanges de pas égaux restent immobiles ; 18 320 sont rejetés car la bougie changerait ; **44 180** sont non triviaux et admissibles. Parmi ces derniers, **12 180** modifient la plus longue suite de signes. Aucun écart sur le retour inverse ni sur les amplitudes conservées.
+
+L’intérêt est de tester l’ordre sans quantifier arbitrairement toutes les amplitudes à ±1. Pour le tester sur marché, partir de prix déjà observés et clôturés, conserver le même nombre de décisions et mesurer les cas où le témoin change le rythme. Cet échange n’est pas un tirage uniforme sur tous les chemins compatibles. Il préserve uniquement l’OHLC calculé à la granularité des points du chemin ; il ne valide pas les extrêmes intrapas ou les cotations manquantes. Aucun score de prévision, aucune donnée de marché ou accès à la réserve.
