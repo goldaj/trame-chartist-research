@@ -1,0 +1,3 @@
+# Créations d'entreprises américaines : hebdomadaire et mensuel
+
+Audit de source : documentation et archives officielles Census sur Business Formation Statistics. Tester l'hypothèse qu'un niveau hebdomadaire peut être traité comme découpage à cadence fine du niveau mensuel 2020/21. Vérifier traitement saisonnier, couverture, date de mise en circulation et disponibilité des versions d'origine. Si les définitions ou la datation ne se superposent pas, interdire cette substitution ; ne pas backtester, ne pas consulter la réserve de marché, ne pas télécharger de série brute complète. Un lot de recherche documentaire et une vérification des sections officielles.
