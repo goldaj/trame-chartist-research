@@ -137,6 +137,12 @@ Une [fixture de token à deux flux asynchrones](../results/experiments/20261219_
 
 Aucun nouvel expert ou score de marché ; CUT **55,31 %** et TWIN **56,32 %** sur leurs cohortes historiques. Réserve fermée.
 
+### Suivi du 19 décembre, 07 h 09 Strasbourg
+
+- **H+1 :** les [retours BTC/USD exactement nuls](../results/experiments/20261219_h1_exact_close_ties/REPORT.md) ne représentent que 2 des 694 fausses hausses CUT observées sur quatre mois de 2019. Même en corrigeant les deux après connaissance de la réponse, le gain plafonne à +0,067 point sur ce lot. Ce n'est pas un nouveau prédicteur.
+- **Éditions macro :** deux [rapports originaux Dallas Fed](../results/experiments/20261219_world_dallas_tmos_archive/ADDENDUM.md) ont été retrouvés et trois dates corroborées ; aucune heure réelle de réception attestée. Les variations d'octobre des deux indices contrôlés sont de sens opposé. Le [contrôle de millésimes OCDE](../results/experiments/20261219_world_oecd_cli_vintages/REPORT.md) n'a pas qualifié d'édition historique. Ni l'un ni l'autre n'entre dans un backtest.
+- **Suite :** garder le [test GLD à durée égale](../results/experiments/20261219_d1_gld_training_matched/PROTOCOL.md) en attente d'un fichier borné ; ne pas réutiliser les 120 heures natives comme test neuf. Les références restent **55,31 % H+1 et 56,32 % J+1**. Aucun 60 % confirmé et réserve 2022–2026 fermée.
+
 ## 18 décembre : tests témoins et critères de poursuite
 
 Les références gelées restent **55,31 % à H+1** (CUT, 17 520 h) et **56,32 % à J+1** (TWIN, 731 j) sur BTC 2020/21. Aucune confirmation du seuil de 60 % ; la réserve 2022–2026 demeure fermée.
