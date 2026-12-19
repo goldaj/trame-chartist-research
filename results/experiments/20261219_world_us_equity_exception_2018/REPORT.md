@@ -1,0 +1,7 @@
+# Mercredi 5 décembre 2018 : pas un simple jour de semaine pour les marchés US
+[Protocole](PROTOCOL.md). La [NYSE/ICE](https://ir.theice.com/press/news-details/2018/New-York-Stock-Exchange-to-Honor-President-George-H-W-Bush/default.aspx) annonce une fermeture des marchés actions cash de son groupe. Les [avis du CME](https://www.cmegroup.com/notices/clearing/2018/12/Chadv18-474.pdf) prévoient des états différents :
+- **Futures et options actions américaines CME :** séance abrégée, fin après les échanges de nuit à 08 h 30 Chicago (CST), soit **14 h 30 UTC**, puis reprise à la date de négociation suivante.
+- **Produits de taux CME :** pas de séance pour la date de négociation du 5 décembre ; reprise pour le 6.
+- **Autres marchés CME mentionnés :** horaires réguliers pour cette date. Ne pas étendre cette règle à tous les produits ou à toutes les places.
+
+L'avis décrit aussi des règlements d'options reposant sur les valeurs du mardi et des traitements mercredi. Une date de règlement n'est pas une nouvelle transaction ni une clôture cash. Le token mondial doit distinguer état par produit et âge du dernier cours reçu, pas recopier une valeur et compter cela comme mouvement nul. Conversion exacte `new Date("2018-12-05T08:30:00-06:00").toISOString() == "2018-12-05T14:30:00.000Z"`. Aucun prix, aucun état de réception réel et aucun score ; réserve fermée.
