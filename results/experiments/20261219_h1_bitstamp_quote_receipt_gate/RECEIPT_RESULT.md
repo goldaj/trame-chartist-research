@@ -1,0 +1,9 @@
+# Cotations Bitstamp reçues : douze sélections anticipées sur une journée
+
+[Protocole](PROTOCOL.md) et [reprise bornée](TRANSPORT_RETRY.md). Tardis, Bitstamp spot, BTCUSD, type quotes. Avril et mai : délai après redirection, zéro octet. Juin : HTTP 200 après une redirection, 528 444 octets, gzip intact, SHA-256 `051ec802fdb55806e8ed24bf53309b98fa1a026fcca7450075026d370a7d56f2`. Origines qualifiées sur le lot prévu : **24/72** (seulement le 1er juin 2019). Le lot de trois jours ne passe donc pas la qualification.
+
+Sur ce seul fichier : 26 691 lignes, zéro prix invalide/croisé, quantité négative, délai négatif ou doublon des six champs mesurés. Une ligne a été reçue le 1er juin avec horodatage de la place hors de la journée UTC ; elle a été exclue des deux sélections et reste au dénominateur de l’audit. Délai collecteur entre 0,874 et 2,693 s, médiane 1,349 s et p95 1,554 s sur toutes les lignes.
+
+**Au même seuil de 60 s et sur les mêmes 24 clôtures horaires**, la dernière cotation de la place et la dernière cotation effectivement reçue diffèrent dans 12 cas. Dans ces 12 cas, la sélection par horloge de place a choisi une cotation que le collecteur n’avait pas encore reçue à la décision. C’est une mesure de contamination temporelle sur un jour, pas un taux généralisable. L’heure de réception de Tardis n’atteste pas celle de TRAME.
+
+Reproduction : lire `exchange,symbol,timestamp,local_timestamp,bid_price,ask_price,bid_amount,ask_amount`. Vérifier l’identité des lignes, contrôler `0 < bid_price <= ask_price`, montants ≥0 et `local_timestamp >= timestamp`. Garder les lignes avec deux horloges dans le jour 2019-06-01 UTC. Pour chacune des 24 fins d’heure, filtrer séparément `t−60e6 <= horloge < t` et retenir le maximum par (horloge, rang CSV). Comparer les rangs réels et compter les sélections par horloge de la place dont `local_timestamp >= t`. Aucun prix individuel publié. Aucun backtest, pas d’accès à la réserve ni promotion.
