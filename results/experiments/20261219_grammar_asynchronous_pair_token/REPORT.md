@@ -1,0 +1,7 @@
+# Deux dernières valeurs reçues peuvent former un faux contraste
+
+La fixture énumère 216 trajectoires de trois dates où **A est toujours supérieur à B sur la même date**. Le flux A arrive après un pas et le flux B après deux. Chaque comparaison suit les réceptions aux trois pas où une paire existe. Dans **432 des 648 comparaisons**, prendre simplement la dernière valeur de chaque flux mélange deux dates. Cette règle produit **48 signes nuls et 12 négatifs** alors que tous les contrastes réels appariés sont positifs.
+
+La jointure de la dernière date commune effectivement reçue produit **0 signe non positif sur 648**. Avant qu'une vraie paire existe, elle produit « manquant », pas un contraste. Dans cette fixture, l'âge de la paire jointe est de deux pas, le même que l'âge de la plus ancienne jambe du contraste naïf. Elle n'ajoute donc pas de délai au goulot déjà existant, mais cette propriété de délai ne vaut pas pour des arrivées irrégulières.
+
+**Décision :** conserver dans un token composite à la fois la date observée, la version, le reçu et l'âge des champs. Si un contraste a été défini à date égale, ne pas joindre par seules dates de réception. Un jeton de mesures volontairement asynchrones est une autre définition et doit le déclarer. [Protocole](PROTOCOL.md) · [Code V8](check.js) · [Agrégats](aggregate.json). Deux exécutions identiques, aucun niveau réel ni score de prévision. Les proportions de la fixture ne mesurent pas les décalages du marché.
