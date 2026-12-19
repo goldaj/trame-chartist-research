@@ -40,6 +40,14 @@ Les références 2020/21 à 55,31 % H+1 et 56,32 % J+1 restent inchangées. Aucu
 
 La [poursuite sur nouvelles mesures, hypothèses discriminantes ou cohortes distinctes](../research/20261219_stop_rule_existing_catalog.md) remplace le recyclage de ces variantes. Références historiques inchangées : **55,31 % H+1, 56,32 % J+1**. Réserve fermée.
 
+### Suivi du 19 décembre, 02 h 34 Strasbourg
+
+- **J+1 : la coupure globale n'est pas le problème principal.** En choisissant le meilleur des seuils possibles après avoir vu les réponses, [TWIN plafonne à 56,37 % contre 56,32 %](../results/experiments/20261219_d1_twin_ranking_ceiling/REPORT.md) sur 731 jours. Le seuil 2020 reporté en 2021 fait 54,24 % contre 55,70 % pour TWIN sur cette année. Il faut changer le classement des cas, pas seulement recalibrer le seuil. [Zone des volumes extrêmes](../results/experiments/20261219_d1_volume_shock_capacity/REPORT.md) : même une correction parfaite des 16 erreurs couvertes plafonnerait à 58,45 %, donc la zone seule ne suffit pas.
+- **Routage adaptatif : bon banc d’essai, pas de transport.** L'oubli fixe retrouve une partie du signal quand le [régime simulé est stable assez longtemps](../results/experiments/20261219_meta_fixed_share_latency_fixture/REPORT.md). Sur BTC il fait [54,55 % H+1 contre 55,31 % CUT](../results/experiments/20261219_h1_fixed_share_transfer/REPORT.md) et [54,27 % J+1 contre 56,32 % TWIN](../results/experiments/20261219_meta_fixed_share_d1_pair/REPORT.md). Le nombre de changements d'expert n'est pas une mesure de gain. [Phase calendaire](../results/experiments/20261219_meta_fixed_share_phase_control/REPORT.md) : publier les phases, ne pas sélectionner après coup.
+- **Données et témoins :** [Bitstamp minute annuel](../results/experiments/20261219_h1_annual_mirror_source_gate/REPORT.md) : fichiers 2017/18 isolables, aucune archive obtenue via les voies testées. [Taux réels](../results/experiments/20261219_world_rcmt_method_break/REPORT.md) : changement de méthode au 6 décembre 2021, effet spécifique 10 ans pas mesuré. [L'ordre des extrema LTC](../results/experiments/20261219_grammar_ltc_h1_extrema_timing/REPORT.md) perd face au placebo, et [les répétitions ETH](../results/experiments/20261219_grammar_eth_daily_recurrence/REPORT.md) ne battent pas leur témoin de contenu. Ce ne sont pas des scores BTC.
+
+**Priorité :** apporter une mesure indépendante ou une nouvelle cohorte qualifiée et tester qu'elle permet d'identifier les erreurs en amont. Aucune confirmation des 60 % ; réserve fermée.
+
 ## 18 décembre : tests témoins et critères de poursuite
 
 Les références gelées restent **55,31 % à H+1** (CUT, 17 520 h) et **56,32 % à J+1** (TWIN, 731 j) sur BTC 2020/21. Aucune confirmation du seuil de 60 % ; la réserve 2022–2026 demeure fermée.
