@@ -1,0 +1,7 @@
+# Périmètre du témoin Bitstamp 2017
+
+Précision après relecture du [code d’origine](check.py), sans modifier le [protocole gelé](PROTOCOL.md) ni relancer l’acquisition. Le quadruplet nommé `ohlc` dans le programme est le premier, maximum, minimum et dernier point de la suite des **clôtures minute**. Il ne contient ni la première ouverture native ni les mèches minute. Le filtre ne peut donc pas démontrer que l’OHLC horaire natif est conservé.
+
+Exemple construit : (100, 100, 101, 102) et (100, 101, 101, 102) ont la même enveloppe de clôtures, mais le mouvement peut être décalé dans une période marquée sans volume. Des mèches peuvent aussi donner un maximum horaire de 110 plutôt que 102 pour les mêmes clôtures. Le programme répertorie les transpositions touchant des lignes sans volume et ne les exclut pas automatiquement. Il ne préserve pas le lien entre prix et volume ; ne pas assimiler zéro de prix, zéro de volume et absence de ligne.
+
+Pour tout contrôle ultérieur, annoncer distinctement le témoin des clôtures, celui de l’OHLC natif s’il est défini, et le témoin qui maintient les pas touchant les périodes sans volume. Si l’ordre actif est étudié, le distinguer de l’ordre des pas incluant pauses. Une condition ajoutée requiert un protocole distinct avant examen des résultats. L’[exécution d’origine](REPORT.md) a échoué avant lecture : aucun agrégat de marché, score ou accès à la réserve.
