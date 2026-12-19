@@ -1,0 +1,3 @@
+# Fixture : trésorerie du Trésor américain autour du changement de nom
+
+Interroger [Fiscal Data / tableau I](https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/operating-cash-balance), uniquement dates de relevé 2021-09-29 à 2021-10-04. Précontrôle : bornes, libellé de compte avant/après, existence des champs opening/closing, différence entre clôture de la veille ouvrée et ouverture du relevé suivant (dans le champ exact de la même famille). Aucun prix, aucun fit, aucun score. Ne pas traiter la date textuelle de l'API comme preuve de la minute de première disponibilité de ces champs ; ce test valide le raccord de nomenclature, pas une horloge point-in-time. Empreinte de réponse et tableaux d'effectifs seulement. Aucune valeur hors pré-2022, CPU unique.
