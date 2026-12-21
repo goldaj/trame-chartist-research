@@ -1,0 +1,7 @@
+# Bitstamp minute : contrôle de source hors lot des 1–5 octobre
+ 
+Cohorte fixe **BTC/USD Bitstamp, du 15 octobre 2018 00:00 inclus à 08:00 UTC exclu**, premier lundi après le 14 octobre choisi sans lecture d’OHLCV et distinct du lot 1–5 et de son extension week-end. Objectif : qualifier une fenêtre indépendante pour préparer un futur test d’ordre ou de pauses, **pas** estimer une exactitude directionnelle sur huit heures.
+ 
+- Deux requêtes publiques Bitstamp maximum au même endpoint OHLC BTC/USD, pas 60 s puis 3600 s. Paramètres exacts : start 1539561600 ; end 1539590399 ; limites 480 et 8. Timeout ≤12 s et taille individuelle plafonnée à 512 Kio. Arrêt à la première erreur ; aucune autre source si refus.
+- Exiger exactement 480 minutes et 8 heures, grille UTC ordonnée et unique, vérification Decimal du haut, bas, clôture, volume et **des sept signes de clôture adjacents internes**. Ouverture : comparer première cellule et première cellule à volume strictement positif séparément ; aucune suppression. Témoins : substituer le dernier close au premier open, et retirer une minute pour vérifier que la grille est rejetée. Pas de seed. Deux relectures du même cache, un CPU, ≤60 s.
+- Même au PASS, vérifier plus tard l’identité des labels de la banque gelée, le nombre de cas et la provenance temporelle avant un test directionnel séparé. Ne rien inférer sur la diffusion d’époque. Publier code, compteurs, hashes et erreurs, aucun prix brut, aucun accès 2022–2026.
