@@ -1,0 +1,7 @@
+# AEMO : peut-on dater une information de dispatch publique ?
+ 
+**Qualification de source uniquement, pas de test directionnel.** On explore les prix électriques régionaux australiens comme source distincte de l’audit ERCOT. Hypothèse : un fichier historique natif peut distinguer la période de marché, l’écriture interne et une borne supérieure attestée de première disponibilité publique. Le point à vérifier n’est pas si le prix explique le BTC.
+ 
+- Périmètre fixé : NSW1, 1 juillet 2021 et 4 octobre 2021, jours de semaine de part et d’autre du passage à cinq minutes. Au plus deux exemples officiels d’époque et quatre pages documentaires officielles AEMO/AEMC ; aucune archive annuelle, aucun compte, aucun prix BTC. Budget 60 s de calcul CPU maximum ; pas d’aléa ni graine.
+- Pour chaque exemple, relever sans redistribution des prix : nature de la série (dispatch, prix de règlement ou révision), intervalle, fuseau de stockage, horodatage interne et preuve de diffusion indépendante. La date de génération ou l’heure du serveur n’est qu’un témoin, pas une preuve du premier accès public. Vérifier ce que signifie le passage à cinq minutes avant de fusionner les régimes.
+- Contrôles négatifs : jointure sur le seul libellé de l’intervalle et jointure sur le seul champ LASTCHANGED. Si aucun artefact ne démontre la disponibilité historique bornée ou si le régime est ambigu, garder hors modèle. Pas de témoin CUT/TWIN ni promotion, aucun score ou accès à 2022–2026. Un éventuel backtest nécessitera un protocole séparé.
