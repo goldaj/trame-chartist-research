@@ -1,0 +1,5 @@
+# Raccord à la banque de labels sans la rouvrir
+ 
+Sur les huit heures fixes du [contrôle minute](../20261221_h1_bitstamp_m1_20181015_gate/REPORT.md), vérifier les octets des deux réponses et de l’archive H1 complète d’octobre du [contrôle de labels T4](../20261219_h1_bitstamp_2018_q4_gate/REPORT.md) par leurs empreintes déjà publiées. Cache local uniquement. Aucune autre source, aucune lecture de la banque ni de 2022–2026.
+ 
+Faire une jointure exacte par timestamp UTC d’ouverture, vérifier 8/8 OHLCV entre les deux fichiers horaires et 8/8 clôtures entre minute et archive. Avec une clôture droite et gauche comprises dans le lot minute, comparer les sept signes, origines à 01 h–07 h UTC. Un signe absent ou différent disqualifie le raccord. Témoin : décaler d’une heure l’index d’origine à l’intérieur du lot et compter l’accord avec la table des signes ; un accord complet ne sera pas une preuve indépendante. Deux lectures du même cache, un CPU, ≤60 s, pas de seed. Aucune preuve de réception ni performance. Les agrégats seuls sont publiés.
