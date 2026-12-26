@@ -34,3 +34,11 @@ Pour toute fenêtre d’information proche de l’heure de prévision, lancer `O
 ## Garde commune de l’origine pour les sources externes
 
 Lancer `node research/trame_parallel/valid_common_origin_h1_d1_guard.mjs` pour les cas limites. Ne joindre ni un vintage ni une cote sur la clôture cible : calculer d’abord origine = clôture cible moins horizon. [Résultats et limites](../results/experiments/20261211_valid_common_origin_h1_d1_guard/REPORT.md).
+
+## 26 décembre 2026 — sources gelées
+
+[Échec avant correction](https://github.com/goldaj/trame-chartist-research/actions/runs/51561224895). H1-1072 et D1-1086 ont des premières transcriptions invalides, remplacées avant usage par [db6ae92af](https://github.com/goldaj/trame-chartist-research/commit/db6ae92af) et [c94617f55](https://github.com/goldaj/trame-chartist-research/commit/c94617f55). Une trace de gel cite toujours le premier fichier H1. Garder les originaux aux mêmes chemins.
+
+Exécuter `python -B tools/check_source_syntax.py` puis la CI native. Le contrôle vérifie les deux empreintes Git en calculant le SHA-256 du contenu LF, exige les erreurs de syntaxe aux lignes 87 et 1 respectivement, vérifie la présence des v2 et compile les autres fichiers Python de research et tools, sans les importer. 3 371 sources compilées et deux témoins vérifiés lors de cette passe. Sur copies temporaires, archive altérée, v2 absente, v2 syntaxiquement invalide et faute supplémentaire ont bien échoué. Les anciennes commandes compileall brutes restent rouges sur les deux archives par construction. Aucun changement des tests de réserve.
+
+Les [comparaisons statistiques facultatives](../PROJECT_TOOLKIT.md) s’exécutent à part. Ne pas traiter ces résultats comme preuve empirique ou signal de marché.

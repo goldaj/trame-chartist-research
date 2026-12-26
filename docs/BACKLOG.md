@@ -253,3 +253,7 @@ Au 29/11/2026. P1 = important pour fiabilité, P2 = utile avant prochaine campag
 | SCI-06 P3 | Bloqué scientifiquement | Predictive v1 P1–P4 : uniquement après critères scientifiques satisfaits ; aucun trading réel. |
 
 Ordre de reprise : SCI-00 (incluant SCI-01/02/03) avant SCI-04 ; SCI-05 selon le protocole et la disponibilité des corpus ; SCI-06 reste bloqué. Les tâches techniques ne valent pas autorisation de reprendre les campagnes. Mettre à jour cette table avec preuve, SHA, résultat, limites et décision à chaque reprise.
+
+## 26 décembre 2026 — maintenance technique
+
+- [x] Vérifier les scores et intervalles sur fixtures, conserver les transcriptions historiques et leurs corrections. Aucun changement de priorité scientifique. Voir [les commandes](../PROJECT_TOOLKIT.md).

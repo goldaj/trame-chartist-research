@@ -22,3 +22,13 @@ Validation finale du code : [run 46293363647](https://github.com/goldaj/trame-ch
 Utilisateur (résumé, non verbatim) : la prochaine étape est de recommencer l'ensemble du processus de recherche avec davantage de rigueur, en explorant d'autres façons de découper les courbes et de les traduire en éléments de langage. Capitaliser sur le protocole comparatif existant, comparer et documenter toutes les tentatives pour identifier d'éventuels candidats supérieurs.
 
 Décision : SCI-00 / S3-R devient le premier chantier à la reprise. Le [plan](../research/token_grammar/NEXT_RESEARCH_CYCLE.md) intègre les audits de calibration et de sampling, le préenregistrement, la comparaison des représentations et la sélection avant scaling. Aucun résultat anticipé, aucun entraînement lancé, pause et holdout 2026 inchangés.
+
+## 2026-12-26 — Vérifier la parité des scores et préserver deux transcriptions gelées
+
+Date de séance, heures individuelles non disponibles. Résumés limités à ce dépôt, hors échanges privés, identifiants et sorties brutes.
+
+- **Utilisateur** (résumé) — Vérifier l’existant, avancer dépôt par dépôt, tester la parité et documenter la reprise. Étendre ensuite la passe et fusionner les intégrations contrôlées.
+- **Assistant** (résumé) — Dix tests historiques, trois intervalles, trois cas CRPS et ensemble, un cas Monte-Carlo et un rejet non fini. La CI historique échouait sur deux transcriptions invalides déjà remplacées par leurs v2. Les originaux conservent leurs chemins et leurs empreintes. Vérification stricte des deux échecs connus, compilation de tous les autres modules. [Protocole, limites et retour arrière](../PROJECT_TOOLKIT.md).
+
+- **Assistant** (résumé) — Le contrôle local de l’arbre a bloqué quatre fichiers historiques inchangés. Les huit fichiers de maintenance ont été vérifiés séparément avec ce même contrôle.
+- **Utilisateur** (verbatim) — « Oui, publier uniquement les fichiers vérifiés via GitHub »
