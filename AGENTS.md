@@ -20,3 +20,7 @@ Si disponible via un accès autorisé, utiliser les skills communs research-prot
 ## GOLD-R&D — cadre scientifique commun
 
 Appliquer GOLD-R&D en complément des protocoles TRAME, sans changer les partitions, références, réserves, restrictions de campagne ni critères gelés. Priorité aux skills research-protocol, statistical-analysis, scientific-validation, data-provenance-audit et independent-replication. Les règles scientifiques locales priment ; signaler tout accès indisponible au référentiel privé. Cette intégration documentaire n'autorise aucune nouvelle expérience.
+
+## Contrôle facultatif · Vérifier la parité des scores et préserver deux transcriptions gelées
+
+Lire [le journal](docs/CHATGPT_PROJECT_HISTORY.md) et [le guide de reproduction](PROJECT_TOOLKIT.md). Conserver le témoin local autonome et vérifier la parité avant de modifier la révision du toolkit.
