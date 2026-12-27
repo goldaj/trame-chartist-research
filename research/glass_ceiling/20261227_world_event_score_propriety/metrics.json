@@ -1,0 +1,230 @@
+{
+  "fixtures": {
+    "chain_rule": 130321,
+    "max_error": 1.7763568394002505e-15,
+    "weighted_grid_comparisons": 7623,
+    "strict_truth_distortion": 594
+  },
+  "cases": [
+    {
+      "eventTruth": 0.001,
+      "contentTruth": 0.7,
+      "irreducible_entropy": 0.01228904863669183,
+      "weight": 1000,
+      "weighted_optimum": 0.5002501250625312,
+      "models": [
+        {
+          "name": "flat_content",
+          "content_cross_entropy": 1,
+          "state_cross_entropy": 0.011407757737461138,
+          "joint_cross_entropy": 0.012407757737461137,
+          "top1": 0.999
+        },
+        {
+          "name": "understate",
+          "content_cross_entropy": 0.8812908992306927,
+          "state_cross_entropy": 0.011686590674203984,
+          "joint_cross_entropy": 0.012567881573434678,
+          "top1": 0.999
+        },
+        {
+          "name": "overstate",
+          "content_cross_entropy": 0.8812908992306927,
+          "state_cross_entropy": 0.011851175330163772,
+          "joint_cross_entropy": 0.012732466229394465,
+          "top1": 0.999
+        },
+        {
+          "name": "truth",
+          "content_cross_entropy": 0.8812908992306927,
+          "state_cross_entropy": 0.011407757737461138,
+          "joint_cross_entropy": 0.01228904863669183,
+          "top1": 0.999
+        },
+        {
+          "name": "weighted_truth",
+          "content_cross_entropy": 0.8812908992306927,
+          "state_cross_entropy": 1.0007204455353396,
+          "joint_cross_entropy": 1.0016017364345702,
+          "top1": 0.999
+        }
+      ]
+    },
+    {
+      "eventTruth": 0.01,
+      "contentTruth": 0.7,
+      "irreducible_entropy": 0.0896060448882181,
+      "weight": 100,
+      "weighted_optimum": 0.5025125628140703,
+      "models": [
+        {
+          "name": "flat_content",
+          "content_cross_entropy": 1,
+          "state_cross_entropy": 0.08079313589591118,
+          "joint_cross_entropy": 0.09079313589591118,
+          "top1": 0.99
+        },
+        {
+          "name": "understate",
+          "content_cross_entropy": 0.8812908992306927,
+          "state_cross_entropy": 0.08359781543651235,
+          "joint_cross_entropy": 0.09241072442881927,
+          "top1": 0.99
+        },
+        {
+          "name": "overstate",
+          "content_cross_entropy": 0.8812908992306927,
+          "state_cross_entropy": 0.08529344410066858,
+          "joint_cross_entropy": 0.0941063530929755,
+          "top1": 0.99
+        },
+        {
+          "name": "truth",
+          "content_cross_entropy": 0.8812908992306927,
+          "state_cross_entropy": 0.08079313589591118,
+          "joint_cross_entropy": 0.0896060448882181,
+          "top1": 0.99
+        },
+        {
+          "name": "weighted_truth",
+          "content_cross_entropy": 0.8812908992306927,
+          "state_cross_entropy": 1.0071230047670878,
+          "joint_cross_entropy": 1.0159359137593948,
+          "top1": 0.99
+        }
+      ]
+    },
+    {
+      "eventTruth": 0.03,
+      "contentTruth": 0.7,
+      "irreducible_entropy": 0.22083058480849696,
+      "weight": 33.333333333333336,
+      "weighted_optimum": 0.5076142131979695,
+      "models": [
+        {
+          "name": "flat_content",
+          "content_cross_entropy": 1,
+          "state_cross_entropy": 0.1943918578315762,
+          "joint_cross_entropy": 0.22439185783157617,
+          "top1": 0.97
+        },
+        {
+          "name": "understate",
+          "content_cross_entropy": 0.8812908992306927,
+          "state_cross_entropy": 0.20291704988040504,
+          "joint_cross_entropy": 0.22935577685732583,
+          "top1": 0.97
+        },
+        {
+          "name": "overstate",
+          "content_cross_entropy": 0.8812908992306927,
+          "state_cross_entropy": 0.20835612862578184,
+          "joint_cross_entropy": 0.23479485560270263,
+          "top1": 0.97
+        },
+        {
+          "name": "truth",
+          "content_cross_entropy": 0.8812908992306927,
+          "state_cross_entropy": 0.1943918578315762,
+          "joint_cross_entropy": 0.22083058480849696,
+          "top1": 0.97
+        },
+        {
+          "name": "weighted_truth",
+          "content_cross_entropy": 0.8812908992306927,
+          "state_cross_entropy": 1.0208206768416206,
+          "joint_cross_entropy": 1.0472594038185412,
+          "top1": 0.97
+        }
+      ]
+    },
+    {
+      "eventTruth": 0.1,
+      "contentTruth": 0.7,
+      "irreducible_entropy": 0.5571246835123504,
+      "weight": 10,
+      "weighted_optimum": 0.5263157894736842,
+      "models": [
+        {
+          "name": "flat_content",
+          "content_cross_entropy": 1,
+          "state_cross_entropy": 0.4689955935892812,
+          "joint_cross_entropy": 0.5689955935892812,
+          "top1": 0.9
+        },
+        {
+          "name": "understate",
+          "content_cross_entropy": 0.8812908992306928,
+          "state_cross_entropy": 0.49879333278813553,
+          "joint_cross_entropy": 0.5869224227112048,
+          "top1": 0.9
+        },
+        {
+          "name": "overstate",
+          "content_cross_entropy": 0.8812908992306928,
+          "state_cross_entropy": 0.5219280948873624,
+          "joint_cross_entropy": 0.6100571848104316,
+          "top1": 0.9
+        },
+        {
+          "name": "truth",
+          "content_cross_entropy": 0.8812908992306928,
+          "state_cross_entropy": 0.4689955935892812,
+          "joint_cross_entropy": 0.5571246835123504,
+          "top1": 0.9
+        },
+        {
+          "name": "weighted_truth",
+          "content_cross_entropy": 0.8812908992306927,
+          "state_cross_entropy": 1.062802202656768,
+          "joint_cross_entropy": 1.1509312925798374,
+          "top1": 0.9
+        }
+      ]
+    },
+    {
+      "eventTruth": 0.2,
+      "contentTruth": 0.7,
+      "irreducible_entropy": 0.8981862747335008,
+      "weight": 5,
+      "weighted_optimum": 0.5555555555555556,
+      "models": [
+        {
+          "name": "flat_content",
+          "content_cross_entropy": 1,
+          "state_cross_entropy": 0.7219280948873623,
+          "joint_cross_entropy": 0.9219280948873622,
+          "top1": 0.8
+        },
+        {
+          "name": "understate",
+          "content_cross_entropy": 0.8812908992306928,
+          "state_cross_entropy": 0.7859880937335124,
+          "joint_cross_entropy": 0.962246273579651,
+          "top1": 0.8
+        },
+        {
+          "name": "overstate",
+          "content_cross_entropy": 0.8812908992306928,
+          "state_cross_entropy": 0.8539580943104375,
+          "joint_cross_entropy": 1.030216274156576,
+          "top1": 0.8
+        },
+        {
+          "name": "truth",
+          "content_cross_entropy": 0.8812908992306928,
+          "state_cross_entropy": 0.7219280948873623,
+          "joint_cross_entropy": 0.8981862747335008,
+          "top1": 0.8
+        },
+        {
+          "name": "weighted_truth",
+          "content_cross_entropy": 0.8812908992306927,
+          "state_cross_entropy": 1.1055393824648398,
+          "joint_cross_entropy": 1.2817975623109783,
+          "top1": 0.8
+        }
+      ]
+    }
+  ]
+}
