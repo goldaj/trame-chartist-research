@@ -1,0 +1,1 @@
+Premier lancement arrêté avant séparation TRAIN/TEST et avant ajustement : `UnboundLocalError` dû à un nom local `dt` masquant le module datetime. Renommage en `dtest`, aucune modification des données, règles, seuils, métriques ni budget. Correction pré-résultats, puis nouveau lancement.

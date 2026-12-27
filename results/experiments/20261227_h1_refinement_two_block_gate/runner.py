@@ -71,10 +71,10 @@ def run(roots):
     result=[]
     for j,(n,size) in enumerate(zip(NAMES,SIZES),1):
         coarse=np.arange(size)//(size//2);assert np.array_equal(coarse[xt[:,j]],xt[:,0]) and np.array_equal(coarse[xe[:,j]],xe[:,0])
-        ca,da=evidence(xt[a,j],yt[a],size);cb,db=evidence(xt[b,j],yt[b],size);cf,df=evidence(xt[:,j],yt,size);ct,dt=evidence(xe[:,j],y,size)
+        ca,da=evidence(xt[a,j],yt[a],size);cb,db=evidence(xt[b,j],yt[b],size);cf,df=evidence(xt[:,j],yt,size);ct,dtest=evidence(xe[:,j],y,size)
         sa=da.reshape(2,-1).sum(axis=1);sb=db.reshape(2,-1).sum(axis=1);fine=decision(xt[:,j],yt,size)
         support=(ca.sum(axis=0)>=20)&(cb.sum(axis=0)>=20)
         stable=(sa[coarse]*da<0)&(sb[coarse]*db<0)&(np.sign(da)==np.sign(db))&(np.sign(sa[coarse])==np.sign(sb[coarse]))&((sa[coarse]>0)==base[coarse])&((sb[coarse]>0)==base[coarse])&((da>0)==fine)&(fine!=base[coarse])
-        gate=stable&support;gd=np.where(gate,fine,base[coarse]);result.append(dict(name=n,trainA=potential(da,size),trainB=potential(db,size),trainAll=potential(df,size),testOracle=potential(dt,size),support_cells=int(support.sum()),gate_cells=int(gate.sum()),gate_test_origins=int(gate[xe[:,j]].sum()),FREE=cmp(fine[xe[:,j]],base_e),GATE=cmp(gd[xe[:,j]],base_e)))
+        gate=stable&support;gd=np.where(gate,fine,base[coarse]);result.append(dict(name=n,trainA=potential(da,size),trainB=potential(db,size),trainAll=potential(df,size),testOracle=potential(dtest,size),support_cells=int(support.sum()),gate_cells=int(gate.sum()),gate_test_origins=int(gate[xe[:,j]].sum()),FREE=cmp(fine[xe[:,j]],base_e),GATE=cmp(gd[xe[:,j]],base_e)))
     return dict(fixtures="PASS",hashes=HASHES,train=len(tr),trainA=int(a.sum()),trainB=int(b.sum()),test=len(te),groups=list(map(len,groups)),base=ba(base_e==y),results=result)
 if __name__=="__main__":print(json.dumps(run(sys.argv[1:]),sort_keys=True,indent=2))
