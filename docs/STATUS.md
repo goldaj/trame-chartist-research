@@ -606,6 +606,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [12 demandes,10 complètes](../research/macro/20261227_treasury_auction_demand_gate/batch_005.md),70/70 valeurs concordantes, deux transferts incomplets isolés à reprendre. Total66/182 et462 valeurs. **116 lots,2567 ajustements,968 synthétiques,470 rapports inchangés**. Pas de fit avant qualification temporelle, réserve fermée.
 
+### 27 décembre 2026 · Transport J+1 de la surprise de dépendance
+
+- [56 ajustements](../results/experiments/20261227_d1_dependency_surprisal_transport/REPORT.md),261/365 et626/731. BTC récent DEP/MARG discordent431/731 ; DEP,JOINT,MARG exact LAST57,362, BOTH56,516 borne−2,480. LTC2019 gain brut non transporté, aucune borne positive vs LAST sur8 couples. **117 lots,2623 ajustements/rejeux (41 H+1, 76 J+1/alternatives)**,968 synthétiques,470 rapports lus. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
