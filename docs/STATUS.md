@@ -134,6 +134,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Six bras tokeniseur](../results/experiments/20261227_d1_prefix_tree_tokenizer/REPORT.md), 731 jours : FREQ8/REVERSE8 sont exactement FIX3, 52,119 %, LAST 57,362 %, random 48,325 %, online 50,112 %. L'induction de frontières ne crée pas de nouveaux tokens distincts ici. Total 37 lots, 362 bras/ajustements/replays (15 H+1, 22 J+1). Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Représentation continue vs symbolique H+1
+
+- [Six bras comptes/logistique](../results/experiments/20261227_h1_continuous_vs_symbolic_dialect/REPORT.md), 2864 heures DEV : LAST 55,975 %, REALSIGN 56,081 % (+0,106 pp, borne +0,034 mais trois changements seulement), QUAD 56,228 % (borne négative). Discrétisation seule n'explique pas plafond ; aucune promotion. Total 38 lots, 368 bras/ajustements/replays (16 H+1, 22 J+1). Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
