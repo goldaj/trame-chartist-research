@@ -1,0 +1,582 @@
+{
+  "fixtures": "PASS",
+  "pair_replication": true,
+  "windows": [
+    {
+      "start": 2015,
+      "end": 2016,
+      "train": 1091,
+      "test": 731,
+      "arms": [
+        {
+          "name": "ONE",
+          "metric": {
+            "n": 731,
+            "labels": [
+              333,
+              398
+            ],
+            "correct": [
+              136,
+              201
+            ],
+            "ba": 0.45671676701827457,
+            "acc": 0.46101231190150477,
+            "logloss": 0.6920634335641607
+          },
+          "reverts": 0,
+          "contrasts": [
+            {
+              "versus": "ONE",
+              "repairs": 0,
+              "harms": 0,
+              "delta": 0,
+              "lower": 0
+            },
+            {
+              "versus": "BAG",
+              "repairs": 106,
+              "harms": 91,
+              "delta": -0.0034708074909079456,
+              "lower": -0.030901400014973435
+            }
+          ]
+        },
+        {
+          "name": "PAIR",
+          "metric": {
+            "n": 731,
+            "labels": [
+              333,
+              398
+            ],
+            "correct": [
+              227,
+              95
+            ],
+            "ba": 0.4601875745091825,
+            "acc": 0.44049247606019154,
+            "logloss": 0.6943588759927771
+          },
+          "reverts": 0,
+          "contrasts": [
+            {
+              "versus": "ONE",
+              "repairs": 91,
+              "harms": 106,
+              "delta": 0.0034708074909079456,
+              "lower": -0.02468134679519393
+            },
+            {
+              "versus": "BAG",
+              "repairs": 0,
+              "harms": 0,
+              "delta": 0,
+              "lower": 0
+            }
+          ]
+        },
+        {
+          "name": "BAG",
+          "metric": {
+            "n": 731,
+            "labels": [
+              333,
+              398
+            ],
+            "correct": [
+              227,
+              95
+            ],
+            "ba": 0.4601875745091825,
+            "acc": 0.44049247606019154,
+            "logloss": 0.6945576425510916
+          },
+          "reverts": 0,
+          "contrasts": [
+            {
+              "versus": "ONE",
+              "repairs": 91,
+              "harms": 106,
+              "delta": 0.0034708074909079456,
+              "lower": -0.02468134679519393
+            },
+            {
+              "versus": "BAG",
+              "repairs": 0,
+              "harms": 0,
+              "delta": 0,
+              "lower": 0
+            }
+          ]
+        },
+        {
+          "name": "LAG",
+          "metric": {
+            "n": 731,
+            "labels": [
+              333,
+              398
+            ],
+            "correct": [
+              145,
+              210
+            ],
+            "ba": 0.48153681319510466,
+            "acc": 0.4856361149110807,
+            "logloss": 0.6909923218351636
+          },
+          "reverts": 0,
+          "contrasts": [
+            {
+              "versus": "ONE",
+              "repairs": 206,
+              "harms": 188,
+              "delta": 0.02482004617683009,
+              "lower": -0.016438294555049172
+            },
+            {
+              "versus": "BAG",
+              "repairs": 115,
+              "harms": 82,
+              "delta": 0.021349238685922145,
+              "lower": -0.004194060303785968
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 2017,
+      "end": 2018,
+      "train": 1822,
+      "test": 730,
+      "arms": [
+        {
+          "name": "ONE",
+          "metric": {
+            "n": 730,
+            "labels": [
+              334,
+              396
+            ],
+            "correct": [
+              184,
+              183
+            ],
+            "ba": 0.5065097078570132,
+            "acc": 0.5027397260273972,
+            "logloss": 0.6894918174224336
+          },
+          "reverts": 0,
+          "contrasts": [
+            {
+              "versus": "ONE",
+              "repairs": 0,
+              "harms": 0,
+              "delta": 0,
+              "lower": 0
+            },
+            {
+              "versus": "BAG",
+              "repairs": 79,
+              "harms": 105,
+              "delta": -0.014312284521865393,
+              "lower": -0.04102488930984974
+            }
+          ]
+        },
+        {
+          "name": "PAIR",
+          "metric": {
+            "n": 730,
+            "labels": [
+              334,
+              396
+            ],
+            "correct": [
+              184,
+              183
+            ],
+            "ba": 0.5065097078570132,
+            "acc": 0.5027397260273972,
+            "logloss": 0.6898036833741479
+          },
+          "reverts": 0,
+          "contrasts": [
+            {
+              "versus": "ONE",
+              "repairs": 0,
+              "harms": 0,
+              "delta": 0,
+              "lower": 0
+            },
+            {
+              "versus": "BAG",
+              "repairs": 79,
+              "harms": 105,
+              "delta": -0.014312284521865393,
+              "lower": -0.04102488930984974
+            }
+          ]
+        },
+        {
+          "name": "BAG",
+          "metric": {
+            "n": 730,
+            "labels": [
+              334,
+              396
+            ],
+            "correct": [
+              105,
+              288
+            ],
+            "ba": 0.5208219923788786,
+            "acc": 0.5383561643835616,
+            "logloss": 0.6892048816108667
+          },
+          "reverts": 0,
+          "contrasts": [
+            {
+              "versus": "ONE",
+              "repairs": 105,
+              "harms": 79,
+              "delta": 0.014312284521865393,
+              "lower": -0.011696676473465228
+            },
+            {
+              "versus": "BAG",
+              "repairs": 0,
+              "harms": 0,
+              "delta": 0,
+              "lower": 0
+            }
+          ]
+        },
+        {
+          "name": "LAG",
+          "metric": {
+            "n": 730,
+            "labels": [
+              334,
+              396
+            ],
+            "correct": [
+              163,
+              193
+            ],
+            "ba": 0.4876988447347729,
+            "acc": 0.4876712328767123,
+            "logloss": 0.6904708129688927
+          },
+          "reverts": 0,
+          "contrasts": [
+            {
+              "versus": "ONE",
+              "repairs": 173,
+              "harms": 184,
+              "delta": -0.01881086312224034,
+              "lower": -0.06035472564660382
+            },
+            {
+              "versus": "BAG",
+              "repairs": 166,
+              "harms": 203,
+              "delta": -0.03312314764410573,
+              "lower": -0.0715771387230964
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 2019,
+      "end": 2019,
+      "train": 2552,
+      "test": 365,
+      "arms": [
+        {
+          "name": "ONE",
+          "metric": {
+            "n": 365,
+            "labels": [
+              177,
+              188
+            ],
+            "correct": [
+              93,
+              93
+            ],
+            "ba": 0.5100522899386946,
+            "acc": 0.5095890410958904,
+            "logloss": 0.6937781371408559
+          },
+          "reverts": 0,
+          "contrasts": [
+            {
+              "versus": "ONE",
+              "repairs": 0,
+              "harms": 0,
+              "delta": 0,
+              "lower": 0
+            },
+            {
+              "versus": "BAG",
+              "repairs": 50,
+              "harms": 43,
+              "delta": 0.02688123572544776,
+              "lower": -0.007064364207221341
+            }
+          ]
+        },
+        {
+          "name": "PAIR",
+          "metric": {
+            "n": 365,
+            "labels": [
+              177,
+              188
+            ],
+            "correct": [
+              43,
+              136
+            ],
+            "ba": 0.4831710542132468,
+            "acc": 0.4904109589041096,
+            "logloss": 0.6944725630233801
+          },
+          "reverts": 0,
+          "contrasts": [
+            {
+              "versus": "ONE",
+              "repairs": 43,
+              "harms": 50,
+              "delta": -0.02688123572544776,
+              "lower": -0.06052631578947368
+            },
+            {
+              "versus": "BAG",
+              "repairs": 0,
+              "harms": 0,
+              "delta": 0,
+              "lower": 0
+            }
+          ]
+        },
+        {
+          "name": "BAG",
+          "metric": {
+            "n": 365,
+            "labels": [
+              177,
+              188
+            ],
+            "correct": [
+              43,
+              136
+            ],
+            "ba": 0.4831710542132468,
+            "acc": 0.4904109589041096,
+            "logloss": 0.6946133512656214
+          },
+          "reverts": 0,
+          "contrasts": [
+            {
+              "versus": "ONE",
+              "repairs": 43,
+              "harms": 50,
+              "delta": -0.02688123572544776,
+              "lower": -0.06052631578947368
+            },
+            {
+              "versus": "BAG",
+              "repairs": 0,
+              "harms": 0,
+              "delta": 0,
+              "lower": 0
+            }
+          ]
+        },
+        {
+          "name": "LAG",
+          "metric": {
+            "n": 365,
+            "labels": [
+              177,
+              188
+            ],
+            "correct": [
+              48,
+              142
+            ],
+            "ba": 0.5132527948070682,
+            "acc": 0.5205479452054794,
+            "logloss": 0.6934686945237157
+          },
+          "reverts": 0,
+          "contrasts": [
+            {
+              "versus": "ONE",
+              "repairs": 100,
+              "harms": 96,
+              "delta": 0.0032005048683736437,
+              "lower": -0.061764705882352944
+            },
+            {
+              "versus": "BAG",
+              "repairs": 57,
+              "harms": 46,
+              "delta": 0.030081740593821404,
+              "lower": -0.016071647650595017
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 2020,
+      "end": 2021,
+      "train": 2917,
+      "test": 731,
+      "arms": [
+        {
+          "name": "ONE",
+          "metric": {
+            "n": 731,
+            "labels": [
+              333,
+              398
+            ],
+            "correct": [
+              208,
+              208
+            ],
+            "ba": 0.573618844975629,
+            "acc": 0.5690834473324213,
+            "logloss": 0.6869752213321225
+          },
+          "reverts": 0,
+          "contrasts": [
+            {
+              "versus": "ONE",
+              "repairs": 0,
+              "harms": 0,
+              "delta": 0,
+              "lower": 0
+            },
+            {
+              "versus": "BAG",
+              "repairs": 128,
+              "harms": 79,
+              "delta": 0.04218540148188399,
+              "lower": 0.006938297904259011
+            }
+          ]
+        },
+        {
+          "name": "PAIR",
+          "metric": {
+            "n": 731,
+            "labels": [
+              333,
+              398
+            ],
+            "correct": [
+              208,
+              208
+            ],
+            "ba": 0.573618844975629,
+            "acc": 0.5690834473324213,
+            "logloss": 0.6870827241611638
+          },
+          "reverts": 0,
+          "contrasts": [
+            {
+              "versus": "ONE",
+              "repairs": 0,
+              "harms": 0,
+              "delta": 0,
+              "lower": 0
+            },
+            {
+              "versus": "BAG",
+              "repairs": 128,
+              "harms": 79,
+              "delta": 0.04218540148188399,
+              "lower": 0.006938297904259011
+            }
+          ]
+        },
+        {
+          "name": "BAG",
+          "metric": {
+            "n": 731,
+            "labels": [
+              333,
+              398
+            ],
+            "correct": [
+              287,
+              80
+            ],
+            "ba": 0.531433443493745,
+            "acc": 0.5020519835841313,
+            "logloss": 0.6880374559453988
+          },
+          "reverts": 0,
+          "contrasts": [
+            {
+              "versus": "ONE",
+              "repairs": 79,
+              "harms": 128,
+              "delta": -0.04218540148188399,
+              "lower": -0.0737763082404807
+            },
+            {
+              "versus": "BAG",
+              "repairs": 0,
+              "harms": 0,
+              "delta": 0,
+              "lower": 0
+            }
+          ]
+        },
+        {
+          "name": "LAG",
+          "metric": {
+            "n": 731,
+            "labels": [
+              333,
+              398
+            ],
+            "correct": [
+              93,
+              284
+            ],
+            "ba": 0.4964235592376296,
+            "acc": 0.5157318741450069,
+            "logloss": 0.6895877578347575
+          },
+          "reverts": 0,
+          "contrasts": [
+            {
+              "versus": "ONE",
+              "repairs": 186,
+              "harms": 225,
+              "delta": -0.07719528573799939,
+              "lower": -0.12683826302055837
+            },
+            {
+              "versus": "BAG",
+              "repairs": 204,
+              "harms": 194,
+              "delta": -0.0350098842561154,
+              "lower": -0.0650839793281654
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
