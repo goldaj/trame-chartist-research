@@ -1,0 +1,620 @@
+{
+  "fixtures": "PASS",
+  "pretrain": 1087,
+  "train": 731,
+  "windows": [
+    {
+      "lo": 2017,
+      "hi": 2018,
+      "n": 365,
+      "discordSurpriseErr": 13,
+      "discordSurpriseLag": 163,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.46596711919292566,
+          "vsLast": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsWord": {
+            "delta": -0.04209739693610662,
+            "lower": -0.08714285714285715,
+            "flips": 210,
+            "repairs": 94,
+            "harms": 116
+          }
+        },
+        {
+          "name": "WORD-FROZEN",
+          "ba": 0.5080645161290323,
+          "vsLast": {
+            "delta": 0.04209739693610662,
+            "lower": -0.009844961240310084,
+            "flips": 210,
+            "repairs": 116,
+            "harms": 94
+          },
+          "vsWord": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          }
+        },
+        {
+          "name": "ERR",
+          "ba": 0.46596711919292566,
+          "vsLast": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsWord": {
+            "delta": -0.04209739693610662,
+            "lower": -0.08714285714285715,
+            "flips": 210,
+            "repairs": 94,
+            "harms": 116
+          }
+        },
+        {
+          "name": "SURPRISE",
+          "ba": 0.46596711919292566,
+          "vsLast": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsWord": {
+            "delta": -0.04209739693610662,
+            "lower": -0.08714285714285715,
+            "flips": 210,
+            "repairs": 94,
+            "harms": 116
+          }
+        },
+        {
+          "name": "SURPRISE-LAG",
+          "ba": 0.46596711919292566,
+          "vsLast": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsWord": {
+            "delta": -0.04209739693610662,
+            "lower": -0.08714285714285715,
+            "flips": 210,
+            "repairs": 94,
+            "harms": 116
+          }
+        },
+        {
+          "name": "LAST-SURPRISE",
+          "ba": 0.46596711919292566,
+          "vsLast": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsWord": {
+            "delta": -0.04209739693610662,
+            "lower": -0.08714285714285715,
+            "flips": 210,
+            "repairs": 94,
+            "harms": 116
+          }
+        },
+        {
+          "name": "JOINT",
+          "ba": 0.4924025407896375,
+          "vsLast": {
+            "delta": 0.026435421596711917,
+            "lower": 0.008612619359670476,
+            "flips": 46,
+            "repairs": 32,
+            "harms": 14
+          },
+          "vsWord": {
+            "delta": -0.015661975339394694,
+            "lower": -0.06436866814924636,
+            "flips": 202,
+            "repairs": 99,
+            "harms": 103
+          }
+        },
+        {
+          "name": "CONF",
+          "ba": 0.4687694607049445,
+          "vsLast": {
+            "delta": 0.002802341512018927,
+            "lower": -0.03943517249968863,
+            "flips": 90,
+            "repairs": 54,
+            "harms": 36
+          },
+          "vsWord": {
+            "delta": -0.039295055424087684,
+            "lower": -0.10370744647255732,
+            "flips": 242,
+            "repairs": 119,
+            "harms": 123
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2018,
+      "hi": 2019,
+      "n": 365,
+      "discordSurpriseErr": 9,
+      "discordSurpriseLag": 196,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5563164534150298,
+          "vsLast": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsWord": {
+            "delta": 0.0981858593139905,
+            "lower": 0.05891950688905003,
+            "flips": 177,
+            "repairs": 106,
+            "harms": 71
+          }
+        },
+        {
+          "name": "WORD-FROZEN",
+          "ba": 0.4581305941010393,
+          "vsLast": {
+            "delta": -0.0981858593139905,
+            "lower": -0.13714285714285715,
+            "flips": 177,
+            "repairs": 71,
+            "harms": 106
+          },
+          "vsWord": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          }
+        },
+        {
+          "name": "ERR",
+          "ba": 0.5563164534150298,
+          "vsLast": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsWord": {
+            "delta": 0.0981858593139905,
+            "lower": 0.05891950688905003,
+            "flips": 177,
+            "repairs": 106,
+            "harms": 71
+          }
+        },
+        {
+          "name": "SURPRISE",
+          "ba": 0.5563164534150298,
+          "vsLast": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsWord": {
+            "delta": 0.0981858593139905,
+            "lower": 0.05891950688905003,
+            "flips": 177,
+            "repairs": 106,
+            "harms": 71
+          }
+        },
+        {
+          "name": "SURPRISE-LAG",
+          "ba": 0.5563164534150298,
+          "vsLast": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsWord": {
+            "delta": 0.0981858593139905,
+            "lower": 0.05891950688905003,
+            "flips": 177,
+            "repairs": 106,
+            "harms": 71
+          }
+        },
+        {
+          "name": "LAST-SURPRISE",
+          "ba": 0.5563164534150298,
+          "vsLast": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsWord": {
+            "delta": 0.0981858593139905,
+            "lower": 0.05891950688905003,
+            "flips": 177,
+            "repairs": 106,
+            "harms": 71
+          }
+        },
+        {
+          "name": "JOINT",
+          "ba": 0.5292695380549048,
+          "vsLast": {
+            "delta": -0.02704691536012495,
+            "lower": -0.06168928657218352,
+            "flips": 59,
+            "repairs": 24,
+            "harms": 35
+          },
+          "vsWord": {
+            "delta": 0.07113894395386557,
+            "lower": 0.026750210868779378,
+            "flips": 184,
+            "repairs": 104,
+            "harms": 80
+          }
+        },
+        {
+          "name": "CONF",
+          "ba": 0.5683756833063014,
+          "vsLast": {
+            "delta": 0.0120592298912717,
+            "lower": -0.02454954954954955,
+            "flips": 73,
+            "repairs": 38,
+            "harms": 35
+          },
+          "vsWord": {
+            "delta": 0.1102450892052622,
+            "lower": 0.06859536392024981,
+            "flips": 214,
+            "repairs": 126,
+            "harms": 88
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2019,
+      "hi": 2020,
+      "n": 365,
+      "discordSurpriseErr": 15,
+      "discordSurpriseLag": 164,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5100522899386946,
+          "vsLast": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsWord": {
+            "delta": -0.046189445846856594,
+            "lower": -0.10895416357795898,
+            "flips": 172,
+            "repairs": 78,
+            "harms": 94
+          }
+        },
+        {
+          "name": "WORD-FROZEN",
+          "ba": 0.5562417357855511,
+          "vsLast": {
+            "delta": 0.046189445846856594,
+            "lower": -0.018072289156626505,
+            "flips": 172,
+            "repairs": 94,
+            "harms": 78
+          },
+          "vsWord": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          }
+        },
+        {
+          "name": "ERR",
+          "ba": 0.5100522899386946,
+          "vsLast": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsWord": {
+            "delta": -0.046189445846856594,
+            "lower": -0.10895416357795898,
+            "flips": 172,
+            "repairs": 78,
+            "harms": 94
+          }
+        },
+        {
+          "name": "SURPRISE",
+          "ba": 0.5100522899386946,
+          "vsLast": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsWord": {
+            "delta": -0.046189445846856594,
+            "lower": -0.10895416357795898,
+            "flips": 172,
+            "repairs": 78,
+            "harms": 94
+          }
+        },
+        {
+          "name": "SURPRISE-LAG",
+          "ba": 0.5100522899386946,
+          "vsLast": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsWord": {
+            "delta": -0.046189445846856594,
+            "lower": -0.10895416357795898,
+            "flips": 172,
+            "repairs": 78,
+            "harms": 94
+          }
+        },
+        {
+          "name": "LAST-SURPRISE",
+          "ba": 0.5100522899386946,
+          "vsLast": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsWord": {
+            "delta": -0.046189445846856594,
+            "lower": -0.10895416357795898,
+            "flips": 172,
+            "repairs": 78,
+            "harms": 94
+          }
+        },
+        {
+          "name": "JOINT",
+          "ba": 0.4956124534198822,
+          "vsLast": {
+            "delta": -0.014439836518812359,
+            "lower": -0.03443962139024537,
+            "flips": 42,
+            "repairs": 19,
+            "harms": 23
+          },
+          "vsWord": {
+            "delta": -0.060629282365668946,
+            "lower": -0.12433050490461577,
+            "flips": 188,
+            "repairs": 84,
+            "harms": 104
+          }
+        },
+        {
+          "name": "CONF",
+          "ba": 0.5029450655126818,
+          "vsLast": {
+            "delta": -0.007107224426012748,
+            "lower": -0.04435726310726312,
+            "flips": 86,
+            "repairs": 43,
+            "harms": 43
+          },
+          "vsWord": {
+            "delta": -0.05329667027286933,
+            "lower": -0.11524470899470898,
+            "flips": 204,
+            "repairs": 94,
+            "harms": 110
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2020,
+      "hi": 2022,
+      "n": 731,
+      "discordSurpriseErr": 27,
+      "discordSurpriseLag": 345,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.573618844975629,
+          "vsLast": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsWord": {
+            "delta": 0.05647230144717582,
+            "lower": 0.0241129093533926,
+            "flips": 317,
+            "repairs": 180,
+            "harms": 137
+          }
+        },
+        {
+          "name": "WORD-FROZEN",
+          "ba": 0.5171465435284531,
+          "vsLast": {
+            "delta": -0.05647230144717582,
+            "lower": -0.08849181265426524,
+            "flips": 317,
+            "repairs": 137,
+            "harms": 180
+          },
+          "vsWord": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          }
+        },
+        {
+          "name": "ERR",
+          "ba": 0.573618844975629,
+          "vsLast": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsWord": {
+            "delta": 0.05647230144717582,
+            "lower": 0.0241129093533926,
+            "flips": 317,
+            "repairs": 180,
+            "harms": 137
+          }
+        },
+        {
+          "name": "SURPRISE",
+          "ba": 0.573618844975629,
+          "vsLast": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsWord": {
+            "delta": 0.05647230144717582,
+            "lower": 0.0241129093533926,
+            "flips": 317,
+            "repairs": 180,
+            "harms": 137
+          }
+        },
+        {
+          "name": "SURPRISE-LAG",
+          "ba": 0.573618844975629,
+          "vsLast": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsWord": {
+            "delta": 0.05647230144717582,
+            "lower": 0.0241129093533926,
+            "flips": 317,
+            "repairs": 180,
+            "harms": 137
+          }
+        },
+        {
+          "name": "LAST-SURPRISE",
+          "ba": 0.573618844975629,
+          "vsLast": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsWord": {
+            "delta": 0.05647230144717582,
+            "lower": 0.0241129093533926,
+            "flips": 317,
+            "repairs": 180,
+            "harms": 137
+          }
+        },
+        {
+          "name": "JOINT",
+          "ba": 0.5603165980050402,
+          "vsLast": {
+            "delta": -0.013302246970588676,
+            "lower": -0.035771535580524344,
+            "flips": 86,
+            "repairs": 42,
+            "harms": 44
+          },
+          "vsWord": {
+            "delta": 0.043170054476587144,
+            "lower": 0.007633905592394102,
+            "flips": 343,
+            "repairs": 192,
+            "harms": 151
+          }
+        },
+        {
+          "name": "CONF",
+          "ba": 0.5696274163610847,
+          "vsLast": {
+            "delta": -0.003991428614544185,
+            "lower": -0.02810006976673643,
+            "flips": 190,
+            "repairs": 102,
+            "harms": 88
+          },
+          "vsWord": {
+            "delta": 0.05248087283263164,
+            "lower": 0.015351273933363468,
+            "flips": 425,
+            "repairs": 241,
+            "harms": 184
+          }
+        }
+      ]
+    }
+  ],
+  "runtime_ms": 2990
+}

@@ -810,6 +810,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [36 ajustements](../results/experiments/20261227_h1_class_conditional_rank_calibration/REPORT.md),4335 TRAIN/2208 CAL/5118 TEST. LAST tous exacts, WORD-FIX exact RAW ; BAG-FIX exact PERM, ONLINE change444 Q4 puis exact RAW 2910 origines2019 ; WORD ONLINE65 Q4 puis exact RAW. Aucun gain robuste vs RAW ou LAST. Total **136 lots,3449 ajustements marché (48 H+1, 88 J+1/autres)**, aucun 60% confirmé.
 
+### 27 décembre · Surprise de la prévision précédente J+1
+
+[32 ajustements/rejeux](../results/experiments/20261227_d1_forecast_surprise_feedback_token/REPORT.md) : PRETRAIN2012–14, TRAIN correction2015–16. ERR/SURPRISE/LAG/LAST-SURPRISE exact LAST sur1826 jours malgré discordance token27/731 vs erreur et345/731 vs retard. JOINT2017 +2,643pp borne+.861 vs LAST faible, non transport ; 2020/21 56,032 vs57,362. Total **137 lots,3481 ajustements marché (48 H+1, 89 J+1/autres)**, aucun 60% confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
