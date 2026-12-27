@@ -690,6 +690,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [Audit détaillé](../research/glass_ceiling/historical_report_review_20261227/batch_028.md) : 560 historiques + 50 reprise = 610 lus. Suppression survivante augmente les clôtures mais réduit les fenêtres disjointes sur les deux horizons. H1-1135 prédicat réfuté avant marché par fixture et argument structurel, aucun fit. Total 124 lots et 2887 ajustements marché inchangés. Prochain 561–580.
 
+### 27 décembre · Test causal des paires et du compte mondial
+
+[64 ajustements/rejeux](../results/experiments/20261227_world_d1_peer_sign_pair_transport/REPORT.md) : **BTC 2020/21 COUNT 59,011 % vs LAST/MAJ 57,362 %, +1,649 pp, borne +0,725, 16 repairs/6 harms sur22** ; 2019 51,968 vs51,005 borne−0,940, transfert non confirmé. Pair XRP/LTC oracle60,270 devient causal57,736 (37/35, borne−1,390), aucun pair confirmé. Dates déjà explorées, aucune promotion. Total 125 lots et 2951 ajustements/rejeux (44 H+1, 81 J+1/autres), aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
