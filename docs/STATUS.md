@@ -1112,6 +1112,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 28 décembre 2026 · Paire d'excursions extrêmes J+1
 - [48 ajustements](../results/experiments/20261228_d1_excursion_pair_grammar/REPORT.md),256 fixtures. JOINT56,042 vs LAST44,059 en2015, borne vs LAG négative ; récent52,441 vs57,362, borne−8,866pp. ORDER54,841 en2019 puis55,346 récent. **REL nécessairement constant par maximalité et tie-break lexicographique**, exactement LAST six fenêtres ; preuve dans rapport. **186 lots,5748 ajustements (62 H+1,124 autres),968 synthétiques précédents,1130 rapports lus**, aucune promotion.
 
+### 28 décembre 2026 · Transport H+1 de la paire d'excursions
+- [8 fits,16 évaluations](../results/experiments/20261228_h1_excursion_pair_transport/REPORT.md),8750/2908,REL=1 sur11658 mots ; JOINT54,892 vs LAST54,871 puis56,441 vs57,089,136/163 changements et bornes négatives. Quatre témoins exact LAST. **187 lots,5764 ajustements/rejeux (63 H+1,124 autres),968 synthétiques précédents,1130 rapports**, réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.

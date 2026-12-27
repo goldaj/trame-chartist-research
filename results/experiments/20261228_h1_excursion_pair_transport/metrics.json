@@ -1,0 +1,773 @@
+{
+  "fixtures": 256,
+  "hashes": {
+    "2018-01": "007da2f49530adc43801bb53ea8965a80b2ec1e8cd6bd140a719bc86e8233d31",
+    "2018-02": "ebbca787208c4243d878d4e07c41ac4556ea3e5f58fa42bfc12672482a2e27be",
+    "2018-03": "74b794d2f2221925d3f62094b67de75989acd02a9094a027d7e69e253e35de0d",
+    "2018-04": "4922175b5b1702a71f4a15753ffe638d163f737c5878f7a9d2fe8923112d28d4",
+    "2018-05": "f8cd754629a336a713d871d752b9cd574d7871d8991c61d2ae4d73a7c205b5b9",
+    "2018-06": "cbbfcf080e1476ee9d88694774363b3b4ef428dec42e31102ca64ea3c5b4c31a",
+    "2018-07": "04a693658b7e06e172afebf06f31444c853688a0dd93193a05913c52f40d50fe",
+    "2018-08": "44512d29913715dbe653215516c27f162e7417f81450d0a96f3a47eeb6ff091b",
+    "2018-09": "262158769c85b18d66631cd40c3226fcedb4cdf5e1033b967f79f3d542d4da77",
+    "2018-10": "afe267689c5e5fe8dc683054a181439ffa6fb6730b26336bd9a3d48b5ed8d025",
+    "2018-11": "26956a649a77f091cf508f07c6c2640f3c640b78bf9730ae4aabef67a2d941da",
+    "2018-12": "a0cf4660c1a27fb54e7418bc72b32dcf226f91fee1b20d4af1e128a01bddfc15",
+    "2019-08": "221616f07d96e6a377e2e45422ede816bef930b075652a043e9f7523b99fb121",
+    "2019-09": "5d8dd5bac7ca82534f7de3f4303922843397bb3f8db2d7882eaed4d381f6cd2d",
+    "2019-11": "5fe3f9dbb257dd5e33e3a9a0f1f8c162dea3fd08bb4dad882d5bfb78e53997fd",
+    "2019-12": "ff3a4e886c00c7b72d98a1ff74a7656996a416a27ceb50e6e33fc882a3e84d79"
+  },
+  "rel_constant": 11658,
+  "train": 8750,
+  "windows": [
+    {
+      "classes": [
+        750,
+        704
+      ],
+      "discordance": [
+        612,
+        444
+      ],
+      "n": 1454,
+      "name": "2019AugSep",
+      "results": [
+        {
+          "ba": 0.5487140151515151,
+          "balanced_nll": 0.6887492492091007,
+          "name": "LAST",
+          "support": 2,
+          "vsLAG": {
+            "delta": -0.0007102272727272727,
+            "flips": 1,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": -0.002130681818181818,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsREV": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5487140151515151,
+          "balanced_nll": 0.6893765192707144,
+          "name": "RANGE",
+          "support": 6,
+          "vsLAG": {
+            "delta": -0.0007102272727272727,
+            "flips": 1,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": -0.002130681818181818,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsREV": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5494242424242424,
+          "balanced_nll": 0.6886779335484869,
+          "name": "DOM",
+          "support": 5,
+          "vsLAG": {
+            "delta": 0.0,
+            "flips": 2,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0007102272727272727,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              1
+            ]
+          },
+          "vsREV": {
+            "delta": 0.0007102272727272727,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "ba": 0.5487140151515151,
+          "balanced_nll": 0.688474761532529,
+          "name": "ORDER",
+          "support": 4,
+          "vsLAG": {
+            "delta": -0.0007102272727272727,
+            "flips": 1,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": -0.002130681818181818,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsREV": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5487140151515151,
+          "balanced_nll": 0.6887512776813843,
+          "name": "REL",
+          "support": 2,
+          "vsLAG": {
+            "delta": -0.0007102272727272727,
+            "flips": 1,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": -0.002130681818181818,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsREV": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5489223484848484,
+          "balanced_nll": 0.688405073093776,
+          "name": "JOINT",
+          "support": 9,
+          "vsLAG": {
+            "delta": -0.0005018939393939409,
+            "flips": 137,
+            "harms": [
+              70,
+              1
+            ],
+            "lower": -0.013766694933220268,
+            "repairs": [
+              0,
+              66
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0002083333333333312,
+            "flips": 136,
+            "harms": [
+              70,
+              0
+            ],
+            "lower": -0.012812693554161071,
+            "repairs": [
+              0,
+              66
+            ]
+          },
+          "vsREV": {
+            "delta": 0.0002083333333333312,
+            "flips": 136,
+            "harms": [
+              70,
+              0
+            ],
+            "lower": -0.012812693554161071,
+            "repairs": [
+              0,
+              66
+            ]
+          }
+        },
+        {
+          "ba": 0.5487140151515151,
+          "balanced_nll": 0.688839143375468,
+          "name": "REV",
+          "support": 11,
+          "vsLAG": {
+            "delta": -0.0007102272727272727,
+            "flips": 1,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": -0.002130681818181818,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsREV": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5494242424242424,
+          "balanced_nll": 0.6881045354134471,
+          "name": "LAG",
+          "support": 9,
+          "vsLAG": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0007102272727272727,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              1
+            ]
+          },
+          "vsREV": {
+            "delta": 0.0007102272727272727,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              1
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "classes": [
+        734,
+        720
+      ],
+      "discordance": [
+        642,
+        454
+      ],
+      "n": 1454,
+      "name": "2019NovDec",
+      "results": [
+        {
+          "ba": 0.5708919921283682,
+          "balanced_nll": 0.6832213375943517,
+          "name": "LAST",
+          "support": 2,
+          "vsLAG": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsREV": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5708919921283682,
+          "balanced_nll": 0.6802958653212272,
+          "name": "RANGE",
+          "support": 6,
+          "vsLAG": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsREV": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5708919921283682,
+          "balanced_nll": 0.681525092187413,
+          "name": "DOM",
+          "support": 5,
+          "vsLAG": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsREV": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5708919921283682,
+          "balanced_nll": 0.6845162184291854,
+          "name": "ORDER",
+          "support": 4,
+          "vsLAG": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsREV": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5708919921283682,
+          "balanced_nll": 0.6832199744156995,
+          "name": "REL",
+          "support": 2,
+          "vsLAG": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsREV": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5644054647290342,
+          "balanced_nll": 0.6826411668742036,
+          "name": "JOINT",
+          "support": 9,
+          "vsLAG": {
+            "delta": -0.00648652739933394,
+            "flips": 163,
+            "harms": [
+              87,
+              0
+            ],
+            "lower": -0.01745061681677136,
+            "repairs": [
+              0,
+              76
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.00648652739933394,
+            "flips": 163,
+            "harms": [
+              87,
+              0
+            ],
+            "lower": -0.01745061681677136,
+            "repairs": [
+              0,
+              76
+            ]
+          },
+          "vsREV": {
+            "delta": -0.00648652739933394,
+            "flips": 163,
+            "harms": [
+              87,
+              0
+            ],
+            "lower": -0.01745061681677136,
+            "repairs": [
+              0,
+              76
+            ]
+          }
+        },
+        {
+          "ba": 0.5708919921283682,
+          "balanced_nll": 0.6814808556569407,
+          "name": "REV",
+          "support": 11,
+          "vsLAG": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsREV": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5708919921283682,
+          "balanced_nll": 0.6826710271129028,
+          "name": "LAG",
+          "support": 9,
+          "vsLAG": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsREV": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
