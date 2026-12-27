@@ -1129,6 +1129,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 28 décembre 2026 · Transport inter-actifs du routeur COUNTSTATE
 - [48 replays causaux](../results/experiments/20261228_world_peer_excursion_router_transfer/REPORT.md),16 fits experts répétés,8 routeurs CAL. BTC LOCAL REFIT59,893 exact ; LOO58,144 vs COUNT59,011, borne−3,191. BTC-BORROW REFIT ETH54,290/XRP57,448/LTC52,217, aucune borne positive. **190 lots,5924 ajustements/rejeux (63 H+1,127 autres),968 synthétiques précédents,1150 rapports**, réserve fermée.
 
+### 28 décembre 2026 · Quotient exact de dominance des excursions
+- [26 244 suites synthétiques](../research/glass_ceiling/20261228_excursion_dominance_quotient/REPORT.md). DOM = indicatrice min avant max − max avant min (hors constante), donc simple ordre des extrêmes avec ties ; ordre des premières occurrences échoue lorsque les deux sens couvrent toute la portée. ORDER=0 iff constante,7/9 états légaux,2/9 prior nominal impossible. Aucun marché/fit. **190 lots/5924 ajustements,968 synthétiques précédents,1150 rapports** inchangés ; nouveau diagnostic synthétique séparé. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.

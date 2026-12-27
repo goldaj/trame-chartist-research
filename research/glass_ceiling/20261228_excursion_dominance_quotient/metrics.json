@@ -1,0 +1,103 @@
+{
+  "all": {
+    "TERNARY": {
+      "count": 19683,
+      "states": {
+        "0,0": 3,
+        "-1,-1": 1343,
+        "0,-1": 8031,
+        "0,1": 8031,
+        "-1,1": 466,
+        "1,1": 1343,
+        "1,-1": 466
+      },
+      "first_disagreement": 16062,
+      "both_full_range": 16062,
+      "constant": 3
+    },
+    "WALK": {
+      "count": 6561,
+      "states": {
+        "-1,-1": 1814,
+        "0,-1": 701,
+        "1,-1": 765,
+        "0,1": 701,
+        "-1,1": 765,
+        "1,1": 1814,
+        "0,0": 1
+      },
+      "first_disagreement": 1402,
+      "both_full_range": 1402,
+      "constant": 1
+    }
+  },
+  "minimal_witnesses": [
+    {
+      "w": [
+        -1,
+        0,
+        -1
+      ],
+      "dom": 0,
+      "first": 1,
+      "up": true,
+      "down": true
+    },
+    {
+      "w": [
+        -1,
+        1,
+        -1
+      ],
+      "dom": 0,
+      "first": 1,
+      "up": true,
+      "down": true
+    },
+    {
+      "w": [
+        0,
+        -1,
+        0
+      ],
+      "dom": 0,
+      "first": -1,
+      "up": true,
+      "down": true
+    },
+    {
+      "w": [
+        0,
+        1,
+        0
+      ],
+      "dom": 0,
+      "first": 1,
+      "up": true,
+      "down": true
+    },
+    {
+      "w": [
+        1,
+        -1,
+        1
+      ],
+      "dom": 0,
+      "first": -1,
+      "up": true,
+      "down": true
+    },
+    {
+      "w": [
+        1,
+        0,
+        1
+      ],
+      "dom": 0,
+      "first": -1,
+      "up": true,
+      "down": true
+    }
+  ],
+  "assertions": "range equivalence, quotient, overlap, reflection, scale passed"
+}
