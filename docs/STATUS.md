@@ -190,6 +190,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Analyse du plafond](../research/glass_ceiling/20261227_reprise_50_reports/REPORT.md) et [registre exhaustif des 50 rapports du snapshot](../research/glass_ceiling/20261227_reprise_50_reports/LEDGER.md) : au moins 17 rapports rapportent une identité de décisions/orientation pour un bras différent ; gains contre témoins faibles, transport négatif, cibles auxiliaires trompeuses. Le contrôle synthétique à rappel conditionnel récupère une syntaxe injectée 6/6 sans gain BTC. Prochaines priorités : déduplication et plafond de réparation, banc injecté/nul, information orthogonale, stabilité de correction. 50 lots inchangés ; audit documentaire et scientifique, pas un 51e backtest. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Banc de détection des corrections (synthétique seulement)
+
+- [Simulation de sensibilité](../results/experiments/20261227_grammar_synthetic_correction_sensitivity/REPORT.md) : 192 scénarios/graines/tailles, 768 bras synthétiques, signal +5 pp retrouvé 16/16 aux deux tailles, borne delta positive 16/16 mais borne BA≥60% 2/16 et 0/16. +7 pp : 8/16 et 13/16 valident le seuil ; drift : indicateur retrouvé TRAIN mais aucun gain TEST. Aucun score marché ajouté. Total 50 lots de marché/associés, 563 bras marché/associés, 840 bras synthétiques documentés séparément dans deux lots, plus un audit global et cette qualification ; aucun 60% confirmé en réel.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
