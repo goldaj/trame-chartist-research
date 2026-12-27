@@ -438,6 +438,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 181–200)](../research/glass_ceiling/historical_report_review_20261227/batch_010.md) : lexiques adaptatifs, phase, pivot, simultanéité, files d'expiration et boosting. Couverture et support ne prouvent pas la direction; séparer réinitialisation et simultanéité, complexité et transport. Lecture qualitative uniquement pour les sources non qualifiées. **250 rapports lus (50+200), 1771 chemins restent ; 96 lots,1844 ajustements et840 synthétiques inchangés**. Réserve fermée.
 
+### 27 décembre 2026 · Transport J+1 corps/ouverture
+
+- [42 ajustements](../results/experiments/20261227_d1_open_body_gap_transport/REPORT.md). 730/731 signes corps et clôture concordent en 2020/21 ; BODY57,488 % vs LAST57,362 (1 réparation, borne0), JOINT53,220 % (62/102) ; DOM et LAST-BODY exact LAST. En 2018, même signe TEST mais différence d'apprentissage/alphabet. Gains du raccord contre référence faible non transportés. **97 lots,1886 ajustements/rejeux (32 H+1, 65 J+1/alternatives)**, 840 synthétiques et250 rapports lus. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
