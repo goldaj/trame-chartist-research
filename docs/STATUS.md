@@ -90,6 +90,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [4 règles ×5 fenêtres 2018–19](../results/experiments/20261227_h1_three_grammars_historical_transport/REPORT.md) : LAST 54,90–57,20 %, RANK/HIER perdent 5/5, DOM +0,38 pp sur Q2 2018, borne négative et 0 changement sur les deux fenêtres 2019. Aucune borne positive ; poursuivre information nouvelle plutôt que complexification du signe seul. Total 26 lots, 256 bras/ajustements (11 H+1, 15 J+1). Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Factorisation du prochain token J+1
+
+- [Six bras factorisés](../results/experiments/20261227_d1_factorized_close_anchor/REPORT.md), 731 jours : ancre auxiliaire apprise 65,782 %, désaccord 58,061 %, mais clôture FACTOR 42,638 %, SPLIT 45,712 %, DIRECT/JOINT 47,645 % (identité exacte) contre LAST 57,362 %. L'hypothèse indépendance ne recompose pas utilement la cible ; score auxiliaire **pas** objectif atteint. Total 27 lots, 262 bras/ajustements (11 H+1, 16 J+1). Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
