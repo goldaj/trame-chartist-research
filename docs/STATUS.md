@@ -1,5 +1,14 @@
 # État scientifique — 29/11/2026
 
+## 27 décembre 2026 · Reprise sur données accessibles
+
+La référence demeure CUT 55,308 % H+1 et TWIN 56,317 % J+1 ; aucun 60 % confirmé. La réserve 2022–2026 reste fermée. Les banques exactes indisponibles ne bloquent plus les nouveaux pilotes avec témoins locaux. Ne pas prétendre avoir apparié CUT/TWIN sans leurs vecteurs.
+
+- [Alphabet conditionnel](../results/experiments/20261227_d1_context_alphabet/REPORT.md) : 16 bras sur 731 jours BTC 2020/21. Meilleur 52,38 %. Durée dynamique CONTEXT 50,41 % contre FIXE 47,53 % (+2,88 points, borne descriptive +0,35) ; pas de gain absolu contre TWIN. Ne pas ajuster de nouveaux seuils sur ce lot.
+- [Compensation après impulsion](../results/experiments/20261227_d1_impulse_reversal_replication/REPORT.md) : réplication exploratoire (résultat déjà connu), 50,78 % contre 51,03 % comptes seuls et 51,11 % témoin avant. Quatre bras, 731 mêmes jours, 16 réparations et 18 dégradations contre comptes seuls. Aucun gain.
+
+Les deux pilotes utilisent uniquement lignes 1–3654 du CSV D1 Bitstamp épinglé (2012–2021). Aucune nouvelle expérience H+1 dans ce lot ; continuer les autres familles et la qualification de données disponibles. Les commits de licence MIT des contributions originales ne modifient pas les conditions des données tierces.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
