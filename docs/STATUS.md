@@ -382,6 +382,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 141–160)](../research/glass_ceiling/historical_report_review_20261227/batch_008.md) : recouvrement deux places90 % des réparations Bitfinex, oracle59,769 %, deux années positives de calibration échouent 2017–21, fuite d'horloge minute corrigée et résultat négatif. 210 rapports lus (50+160), 1811 chemins restent. **85 lots, 1547 ajustements et840 synthétiques inchangés**. Sources non qualifiées/restreintes lues qualitativement. Réserve fermée.
 
+### 27 décembre 2026 · Induction MDL de grammaire J+1
+
+- [36 ajustements](../results/experiments/20261227_d1_mdl_grammar_induction/REPORT.md). MDL-12 renonce à scinder dans 5/6 fenêtres, sans coût additionnel KT 2–3 feuilles seulement. 2020/21 MDL-12 51,037 %, LAST-FORCED53,059 %, LAST57,362 %. Aucun gain directionnel de la structure apprise. **86 lots, 1583 ajustements/rejeux (30 H+1, 56 J+1/alternatives)**, 840 synthétiques et210 rapports lus séparés. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
