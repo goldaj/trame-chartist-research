@@ -486,6 +486,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 261–280)](../research/glass_ceiling/historical_report_review_20261227/batch_014.md) : succès d'une lettre déjà observée ≠ prévision BTC, âge/durée/routage aux mêmes masques, trois candidats principaux J+1 sans fit. Confirme le diagnostic de NLL direction/forme comme principe méthodologique. **330 rapports lus (50+280), 1691 chemins restent ; 102 lots,2075 ajustements et840 synthétiques inchangés**. Réserve fermée.
 
+### 27 décembre 2026 · Falsification synthétique de la courbure
+
+- [128 ajustements synthétiques, 16 graines](../research/macro/20261227_treasury_curvature_rounding_synthetic/REPORT.md). Courbe affine latente K≡0, arrondie : **65,597 %** moyenne,16/16 graines ≥60 %, 10 ans51,173 %. Petite courbure indépendante brute49,991 %, arrondie65,536 % (16/16), accord sens latent53,002 %. Contre-exemple à une lecture économique automatique, pas preuve de cause Treasury réelle. **102 lots,2075 ajustements marché/associés inchangés ; 968 synthétiques**,330 rapports lus,49 replays diagnostiques séparés. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
