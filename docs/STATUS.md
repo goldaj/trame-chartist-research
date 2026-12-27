@@ -54,6 +54,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Six bras d'induction de grammaire](../results/experiments/20261227_d1_alphabet_agglomerative_induction/REPORT.md), 731 jours : FULL 54,702 %, fusion supervisée 51,652 %, non supervisée 54,451 %, aléatoire 48,729 %, LAST 57,362 %. L'induction par fusion adjacente n'améliore pas le témoin. 17 lots, 144 bras/ajustements (6 H+1, 11 J+1). Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Décomposition clôture/ancre H+1
+
+- [Six bras et diagnostic de cible](../results/experiments/20261227_h1_close_anchor_decomposition/REPORT.md), 2922 heures DEV : LAST 56,048 %, CROSS/DOM identiques, LAG 56,546 % (borne négative). Les mêmes décisions LAST ne font que 32,384 % sur la cible alternative déplacement d'ancre ; 67,248 % d'accord entre cibles. Ne pas confondre signal de clôture et déplacement du centre, aucun mécanisme causal démontré. Total 18 lots, 150 bras/ajustements (7 H+1, 11 J+1). Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
