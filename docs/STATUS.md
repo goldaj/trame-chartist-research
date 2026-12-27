@@ -870,6 +870,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [56 ajustements](../results/experiments/20261227_world_d1_peer_walsh_rhythm/REPORT.md) : BTC 2019 PEER-ALT 56,424 % vs LAST 51,005/COUNT51,968 %, bornes descriptives positives, mais 2020/21 51,972 % vs COUNT59,011 %. ETH JOINT 59,518 % 2019, borne vs LAST négative, puis 51,293 %. Pas de transport. **145 lots, 3793 ajustements (51 H+1, 94 autres), 968 synthétiques précédents, 790 rapports**, aucune promotion.
 
+### 27 décembre 2026 · COUNT, composition du TRAIN à effectif égal
+
+- [7 ajustements, 21 rejeux](../results/experiments/20261227_d1_peer_count_matched_training_era/REPORT.md) : **354 jours 2018 reproduisent exactement COUNT-FULL 719 jours (59,011 % sur 731 jours), 354 jours 2019 font 51,341 %**. Mélanges disjoints 177+177 : 57,610/59,495 %, borne vs FULL négative. MIX-ODD 60,151 % nominal sur 2020 historique, 58,973 % 2021, non confirmé. Taille seule insuffisante ; composition et sélection de TRAIN à étudier, pas de retune. **146 lots, 3814 ajustements/rejeux (51 H+1, 95 autres), 968 synthétiques précédents, 790 rapports**, aucune promotion.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
