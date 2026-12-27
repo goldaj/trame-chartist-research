@@ -1,6 +1,6 @@
 # H+1 · Phase d'agression minute : résultats exploratoires
 
-[Protocole avant ajustement](PROTOCOL.md), source gate corrigé avant fit après détection de lacunes. 1453 TRAIN août/septembre 2019, 1454 DEV novembre/décembre 2019 ; 175 937 bougies minute présentes (44 160 + 43 200 + 42 937 + 44 640), dont minute 59 de chaque heure jamais utilisée. 17 heures admissibles sur la grille native ont été exclues pour lacunes ou volume ; blocs DEV contigus de 289, 283, 882 origines. Prix et cible BTC/USD Bitstamp, information supplémentaire Binance BTCUSDT. Empreintes contrôlées ; fixtures PASS, deux exécutions identiques. Aucun accès à la réserve 2022–26.
+[Protocole avant ajustement](PROTOCOL.md), source gate corrigé avant fit après détection de lacunes. 1453 TRAIN août/septembre 2019, 1454 DEV novembre/décembre 2019 ; 174 937 bougies minute présentes (44 160 + 43 200 + 42 937 + 44 640), dont minute 59 de chaque heure jamais utilisée. 17 heures admissibles sur la grille native ont été exclues pour lacunes ou volume ; blocs DEV contigus de 289, 283, 882 origines. Prix et cible BTC/USD Bitstamp, information supplémentaire Binance BTCUSDT. Empreintes contrôlées ; fixtures PASS, deux exécutions identiques. Aucun accès à la réserve 2022–26.
 
 | Bras | BA | Accuracy | Cellules ≥20 | Replis | Δ PRICE (pp) | Borne 5% (pp) | Réparations / dégradations |
 |---|---:|---:|---:|---:|---:|---:|---:|
