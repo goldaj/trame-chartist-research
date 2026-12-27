@@ -1,0 +1,12 @@
+# Protocole — stabilité de l'orientation d'un symbole avant de lui attribuer une règle
+
+Motivation : le diagnostic de la [pile J+1](../20261227_d1_nested_range_stack/REPORT.md) a montré que sept observations TRAIN de différence peuvent renverser intégralement le témoin LAST 2018. Hypothèse : une règle qui distingue relation de signe statistiquement stable et orientation incertaine peut réduire cette fragilité. C'est un test de qualification, pas la recherche d'une coupure qui maximise le DEV.
+
+BTC/USD Bitstamp, CSV lignes 1–3654 (2012–21, blob a8f2da91cb00fce75117ba5bf000384f240abd56, commit 17f987a290a2470940c07cc83e5f6fa05072f56a, FNV 8bc16902c74ab2e0), signe close-to-close, cible close t+1. Six fenêtres annuelles 2015–19 et 2020/21 fixes, TRAIN strictement antérieur. Toutes origines à partir de t=15, mêmes cibles en TEST. Aucun signe réel futur à l'origine. 
+Sept bras :
+- LAST, KT par signe avec prévalence TRAIN ;
+- PERSIST (toujours signe courant), REVERSE (inverse, pas d'apprentissage), CONSTANT (classe majoritaire TRAIN, aucune abstention), témoins structurels.
+- PREFIX : 7 amorces de TRAIN retirant 0,7,14,30,90,180,365 premières observations. Prendre direction de LAST seulement si les sept tables décident pareil pour les deux signes ; sinon prédire CONSTANT. On n'optimise pas l'amorce.
+- ERA: entraînements séparés sur années UTC antérieures, majorité de la décision par signe ; égalité -> CONSTANT. Aucune pondération par score TEST.
+- BLOCK-GATE : différence empirique P(y=1|s=1)−P(y=1|s=0), bootstrap circulaire TRAIN 30 jours, 1000 tirages à graine fixée pour chaque fenêtre, bornes 2,5/97,5 %. Si les deux bornes sont positives, PERSIST ; si négatives, REVERSE ; sinon CONSTANT. Aucun rejet de date ni sélection de sous-cohorte.
+Rapporter orientations des règles (pas de poids ni prédictions par date), nombre d'amorces en accord, BA, corrections et dégradations, borne bootstrap appariée TEST 30j, 1000 tirages, ainsi que l'orientation des années. Fixture cas sans relation et cas déterministe ; contrôles d'invariance du préfixe et calcul des deux classes. Deux replays identiques, 42 bras/replays de décision (inclut témoins et sous-fits comme qualifiés, pas 42 grammaires uniques). Réussite exploratoire : règle de stabilité au-dessus de LAST sans choisir parmi six fenêtres après coup, maintien sur plusieurs périodes et borne positive ; toute baisse de variation due à retour CONSTANT n'est pas amélioration prédictive en soi. Réserve 2022–26 fermée, TWIN historique non apparié. Aucun modèle promu ni score confirmé à 60 %.
