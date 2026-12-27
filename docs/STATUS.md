@@ -598,6 +598,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [12 autres PDF contrôlés](../research/macro/20261227_treasury_auction_demand_gate/batch_004.md),84/84 valeurs concordantes, total56/182 et392 valeurs. **115 lots,2546 ajustements,968 synthétiques,470 rapports inchangés**. Pas de fit avant qualification temporelle, réserve fermée.
 
+### 27 décembre 2026 · Surprise de dépendance monde H+1
+
+- [21 ajustements](../results/experiments/20261227_h1_dependency_surprisal_grammar/REPORT.md),1348/1443. DEP/MARG discordent915/1443 heures, DEP/LAG798,725 DEP hautes. **20/21 bras exact LAST**, BTC57,250 %, ETH55,174 %, seul LTC BOTH53,487 vs53,583 (129/133, borne−1,618). Dépendance observée distincte sans valeur direction. **116 lots,2567 ajustements/rejeux (41 H+1, 75 J+1/alternatives)**,968 synthétiques,470 rapports lus. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
