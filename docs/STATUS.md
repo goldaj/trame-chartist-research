@@ -818,6 +818,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [64 ajustements](../results/experiments/20261227_world_d1_peer_forecast_surprise/REPORT.md), deux relectures concordantes. BTC2020/21 FULL-COUNT59,011 (719 TRAIN) vs COUNT court51,341 (365 TRAIN) ; PEER-SURP51,338, JOINT47,551. Contraste fenêtre, pas preuve quantité seule. Tokens surprise≠erreur129/731,≠retard515/731. XRP2019 erreur59,186 borne négative et non transport. Total **138 lots,3545 ajustements marché (48 H+1, 90 J+1/autres)**, aucun 60% confirmé.
 
+### 27 décembre · Lecture historique 034
+
+[20 rapports lus intégralement](../research/glass_ceiling/historical_report_review_20261227/batch_034.md), 680 historiques +50 reprise, 1291 restants. H1-1075 quatrième champ linéairement dépendant ; choix arbitraire optima égalitaires crée conflits artificiels ; voisinage ternaire quasi absent. Déphasage causal ne garantit pas histogramme conservé. Pas de nouveau fit ; 138 lots et3545 ajustements marché inchangés.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
