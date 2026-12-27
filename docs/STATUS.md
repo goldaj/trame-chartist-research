@@ -798,6 +798,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [20 rapports lus intégralement](../research/glass_ceiling/historical_report_review_20261227/batch_033.md), 660 historiques +50 reprise, 1311 chemins restants. H1-1078/D1-978 alias exact largeur≥3 binaire ; contrats deux voies croisement forcé à faible durée ; types topo coexistent et compte événement non additif. Tolérance accroît couverture sans gain robuste. Pas de nouveau fit ; 133 lots et3338 ajustements marché inchangés.
 
+### 27 décembre · Transport H+1 quorum inter-actifs
+
+[27 ajustements](../results/experiments/20261227_h1_world_interleaved_closure_quorum/REPORT.md), trois cibles, 1428/1418. BTC CLOSE/LAG/FIX2 exact LAST56,846, JOINT56,447 (borne−1,643) ; 20/20 cellules légales partout. JOINT projeté/plat mêmes décisions3/3. Aucun gain transporté du calendrier de fermetures. Total **134 lots,3365 ajustements marché (47 H+1, 87 J+1/autres)**, aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
