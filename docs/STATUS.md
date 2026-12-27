@@ -210,6 +210,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [10 ajustements](../results/experiments/20261227_d1_conditional_skip_zecbtc_transfer/REPORT.md), TRAIN712/MONITOR731 : BTC ADAPT/FIXED/SWAP reproduisent LAST 57,362 % (zéro changement), ZEC/BTC ADAPT 46,522 % vs LAST 52,700 %, SWAP 51,875 %. La syntaxe injectée 6/6 ne se transporte pas aux deux cibles réelles. Total 54 lots marché/associés, 604 bras marché/associés, 840 synthétiques séparés, 22 H+1/32 J+1. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Moyenne des experts selon évidence J+1
+
+- [10 bras frugaux](../results/experiments/20261227_meta_d1_predictive_evidence_average/REPORT.md), OOF1826, MONITOR731 : BMA-FULL 52,612 %, TEMP 51,135 %, ONLINE-FULL 52,486 %, LAST 57,362 %. Certaines moyennes diminuent Brier descriptif sans améliorer la direction. Experts reproduits, aucune efficacité de sélection établie. Total 55 lots marché/associés, 614 bras marché/associés, 840 synthétiques séparés, 22 H+1/33 J+1. Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
