@@ -878,6 +878,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [21 fits, 42 rejeux](../results/experiments/20261227_h1_matched_training_quarters/REPORT.md), FULL8751 vs 6 menus de2148 : LAST exact sur les 2910 heures pour tous ; WORD FULL54,117/53,724 %, Q1 54,037 puis49,555 ; aucune borne positive vs FULL. Robustesse du signe simple, richesse plus dépendante de TRAIN. **147 lots, 3856 ajustements/rejeux (52 H+1, 95 autres), 968 synthétiques précédents, 790 rapports**, aucune promotion.
 
+### 27 décembre 2026 · Transport composition COUNT autres cibles
+
+- [21 fits, 63 rejeux](../results/experiments/20261227_world_d1_matched_training_era_alt_targets/REPORT.md), ETH/XRP/LTC : OLD354 > NEW354 descriptivement sur les trois cibles 2020/21, comme BTC. ETH MIX-ODD57,828 vs FULL55,506 borne +1,155 pp mais MIX-EVEN53,226 ; LTC OLD54,710 vs FULL51,533 borne +1,246 pp (années séparées vs LAST négatives). XRP 60+ en 2020 non transporté. **148 lots, 3919 ajustements/rejeux (52 H+1, 96 autres), 968 synthétiques précédents, 790 rapports**, aucune promotion.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
