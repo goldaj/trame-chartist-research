@@ -30,6 +30,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Transfert de grammaire hors actif](../results/experiments/20261227_d1_shared_dialect_transport/REPORT.md), 20 ajustements BTC/ETH/XRP/LTC, 731 dates MONITOR par actif. BTC EX 56,915 % contre 51,561 % NATIVE (+5,354 pp, borne descriptive +2,794) ; MATCH à effectif égal 51,902 %, LTC défavorable. Résultat exploratoire intéressant, pas une promotion ni une comparaison appariée à TWIN. 11 lots, 108 bras/ajustements depuis la reprise ; 3 H+1 et 8 J+1. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Ordre des magnitudes H+1
+
+- [Six bras rang/signe](../results/experiments/20261227_h1_magnitude_order_grammar/REPORT.md), 2918 heures DEV : LAST et PEAK 56,021 %, RANK 56,008 %, JOIN 55,224 %, témoin désaligné 53,750 %. Aucune valeur supplémentaire contre le dernier signe ; rareté des cellules JOIN (30,57 % de replis). 12 lots, 114 bras/ajustements depuis reprise, 4 H+1 et 8 J+1. Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
