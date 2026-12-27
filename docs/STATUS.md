@@ -206,6 +206,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [7 bras dont oracle](../results/experiments/20261227_meta_h1_zecbtc_repair_gate/REPORT.md), 654 TRAIN août, 720 OOF septembre et 1337 DEV : OOF DETAIL 52,024 % vs LAST 55,057 %, 183 désaccords, aucun état autorisé. DEV CONF/GLOBAL/LOCAL/PLACEBO = LAST 56,480 % exactement ; DETAIL 57,069 %, oracle 63,071 % non causal. Pas de détection utile. Total 53 lots marché/associés, 594 bras marché/associés, 840 synthétiques séparés, 22 H+1/31 J+1. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Rappel conditionnel transporté vers ZEC/BTC J+1
+
+- [10 ajustements](../results/experiments/20261227_d1_conditional_skip_zecbtc_transfer/REPORT.md), TRAIN712/MONITOR731 : BTC ADAPT/FIXED/SWAP reproduisent LAST 57,362 % (zéro changement), ZEC/BTC ADAPT 46,522 % vs LAST 52,700 %, SWAP 51,875 %. La syntaxe injectée 6/6 ne se transporte pas aux deux cibles réelles. Total 54 lots marché/associés, 604 bras marché/associés, 840 synthétiques séparés, 22 H+1/32 J+1. Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
