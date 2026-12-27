@@ -962,6 +962,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Positions 821–840](../research/glass_ceiling/historical_report_review_20261227/batch_042.md) : syndrome-fixed, tête commune isole frontière et mêmes sorties hors activation ; score global rare peut refléter contexte, unicité/multiplicité non additives, Brier distinct BA. **890 rapports (50+840), 1131 restants.** 155 lots et 4151 ajustements inchangés.
 
+### 27 décembre 2026 · Transport H+1 recomposition du token monde
+
+- [24 rejeux](../results/experiments/20261227_h1_breadth_attribution_direction/REPORT.md), BTC cinq vecteurs exact COUNT55,594 % vs LAST56,846 ; LTC54,055 vs53,737 borne négative, ETH sous LAST. NLL légère baisse BTC vs COUNT, pas LAST. **156 lots, 4175 ajustements (54 H+1, 102 autres), 968 synthétiques précédents, 890 rapports**, aucune promotion.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
