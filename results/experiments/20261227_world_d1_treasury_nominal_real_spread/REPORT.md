@@ -1,0 +1,12 @@
+# Taux nominaux et réels : l'écart de compensation reste difficile à anticiper
+
+Nouvelle source primaire : [Treasury XML](https://home.treasury.gov/treasury-daily-interest-rate-xml-feed), 19 XML nominaux 2003–21 récupérés en un passage, 19 XML réels existants vérifiés. [Gate](SOURCE_GATE.json), [protocole](PROTOCOL.md), [code](runner.py), [agrégats](metrics.json). Une ligne nominale 11 octobre 2010 sans taux 5/10 ans et absente du calendrier réel a fait échouer le premier contrôle de champs ; exclue comme marqueur non cotée avant tout fit. Les 4755 autres dates cotées des deux sources correspondent exactement. 38 SHA épinglés avant fit. Trois origines traversant la rupture de méthode du 6 décembre 2021 exclues sur tous les bras. Pas d'imputation. Deux replays identiques, SHA256 `af18f7668022b312528a6a9e9799a9dd98bb7369b2bfad2d0ea2df4a6f33317a`. Fixtures et hashes passés.
+
+| Fenêtre | TRAIN | Test | Égalités | LAST | COMPONENTS | SLOPE | JOINT | LAG | LAG-LAST |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2015–2018 | 3000 | 1000 | 200 | 51,375 | 51,375 | 51,708 | 52,333 | 51,250 | 50,958 |
+| 2019–2021 | 4000 | 749 | 105 | 48,671 | 48,671 | 49,057 | 49,110 | 49,221 | 50,137 |
+
+BA en %. Cible : signe du changement de l'écart de rendement par 10 ans, **nominal moins réel**. Ce n'est pas une anticipation d'inflation pure, voir [décomposition Fed DKW](../20261219_world_dkw_tips_components/REPORT.md), ni un prix négociable. Le plus grand score 2015–18 est JOINT 52,333 % contre LAST 51,375 %, +0,958 pp mais borne −1,274 pp ; malgré 89 réparations contre121 dommages (pondération équilibrée des classes). En 2019–21 JOINT 49,110 %, LAG-LAST 50,137 % vs LAST 48,671 %, borne −2,670 pp. COMPONENTS reproduit exactement LAST dans les deux fenêtres (zéro changement). Les 200 et105 égalités sont classées non-hausse, même cible pour les six bras. Aucune supériorité au témoin avec borne positive, aucune amélioration de BTC.
+
+**Limite importante** : ce sont des valeurs rétrospectives, pas un corpus certifié disponible à l'origine. Le [contrôle de millésimes](../../../research/macro/20261227_treasury_real_yield_vintage_gate/REPORT.md) a mis en évidence une révision historique ; ni la date d'observation ni le retard de séance ne prouvent le reçu réel. Les données supplémentaires seront utiles à une recherche indépendante sur le comportement des taux, mais aucun raccord à BTC avant qualification point-in-time. Pas de nouveau seuil, pas de réutilisation Binance, pas de données brutes publiées. Aucune réserve ni 60% confirmé.

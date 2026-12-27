@@ -286,6 +286,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Sept bras × six fenêtres](../results/experiments/20261227_grammar_d1_orientation_stability_gate/REPORT.md), 42 replays : intervalle TRAIN 95% traverse zéro sur 6/6 même accord sept amorces sur trois périodes. BLOCK-GATE=constante50%. ERA=REVERSE fixe sur 6/6 ; deux gains contre LAST fragile en 2015/18 sont expliqués par ce témoin. 2020/21 LAST/REVERSE/PREFIX/ERA57,362 exactement. Total 68 lots, 980 bras marché/associés (24 H+1, 44 J+1/alternatives), 840 synthétiques et 110 rapports lus. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Écart taux nominal–réel, nouvelle cible auxiliaire
+
+- [12 bras](../results/experiments/20261227_world_d1_treasury_nominal_real_spread/REPORT.md) : 19 nouveaux XML nominaux 2003–21, 4755 séances communes ; marqueur 2010-10-11 sans taux exclu avant fit, trois origines traversant rupture 6 déc.2021 exclues. 2015–18 JOINT52,333 vs LAST51,375, borne−1,274 ; 2019–21 LAG-LAST50,137 vs LAST48,671 borne−2,670. COMPONENTS identique à LAST sur les deux fenêtres. Source Treasury rétrospective, pas de jointure BTC ni preuve point-in-time. Total 69 lots marché/associés, 992 bras (24 H+1, 45 J+1/alternatives), 840 synthétiques et 110 rapports lus. Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
