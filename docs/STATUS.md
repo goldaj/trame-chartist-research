@@ -1123,6 +1123,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 28 décembre 2026 · Vote des excursions des pairs J+1
 - [64 ajustements](../results/experiments/20261228_world_d1_peer_excursion_order/REPORT.md),256 fixtures,5812 mots REL constants. BTC PEER-ORDER59,026 vs COUNT59,011 %,135 flips (R62/H73; pondération par classe), borne−2,645pp, NLL0,676642 vs0,689043. 2019 52,965 vs51,968 borne négative ; COUNT-ORDER récent57,543. XRP60,256 2019 non transporté, LTC57,027 2019 non transporté. À diagnostiquer complémentarité appariée, pas de sélection. **189 lots,5876 ajustements (63 H+1,126 autres),968 synthétiques précédents,1150 rapports**, réserve fermée.
 
+### 28 décembre 2026 · Complémentarité COUNT / PEER-ORDER
+- [4 fits experts,4 routeurs CAL,24 replays diagnostiques](../research/glass_ceiling/20261228_peer_excursion_complementarity/REPORT.md),365 CAL/731 TEST. **COUNTSTATE REFIT59,893 vs COUNT59,011 %,36 R/36 H par classes opposées, borne−0,765pp** ; FIXED58,824. Oracle REFIT origine68,295 %, état JOINT60,374 rétrospectif, FIXED59,305 ; routeur JOINT58,824. Goulot sélection causale, pas promotion. Total marché **189 lots,5876 ajustements** inchangé, diagnostic 4 fits/24 replays séparés,1150 rapports,968 synthétiques précédents. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
