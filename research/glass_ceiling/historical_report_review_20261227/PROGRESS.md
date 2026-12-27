@@ -22,4 +22,5 @@ Snapshot `2e8db81b333f3fc7afa33aa2eb24cf7d0d4778a4`. 1971 liens REPORT.md explic
 - 27 décembre 18 h 45 : lot [019](batch_019.md), 20 lus, 0 indisponible/exclu. 1591 chemins restent à contrôler. Prochain : positions 381–400 dans [queue.json](queue.json).
 - 27 décembre 18 h 50 : lot [020](batch_020.md), 20 lus, 0 indisponible/exclu. 1571 chemins restent à contrôler. Prochain : positions 401–420 dans [queue.json](queue.json).
 - 27 décembre 19 h 00 : lot [021](batch_021.md), 20 lus, 0 indisponible/exclu. 1551 chemins restent à contrôler. Prochain : positions 421–440 dans [queue.json](queue.json).
-- Audit de reprise distinct [50 rapports](../20261227_reprise_50_reports/REPORT.md), sans chevauchement avec file historique. Cumul lecture documentée 470 rapports, pas de nouveau backtest.
+- 27 décembre 19 h 27 : lot [022](batch_022.md), 20 lus, 0 indisponible/exclu. 1531 chemins restent à contrôler. Prochain : positions 441–460 dans [queue.json](queue.json).
+- Audit de reprise distinct [50 rapports](../20261227_reprise_50_reports/REPORT.md), sans chevauchement avec file historique. Cumul lecture documentée 490 rapports, pas de nouveau backtest.
