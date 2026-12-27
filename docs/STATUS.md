@@ -434,6 +434,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [48 ajustements](../results/experiments/20261227_d1_signed_mass_cancellation/REPORT.md), 15 625 fixtures. 2020/21 LIFO52,026 %, FIFO50,097 %, inverse49,440 %, LAST57,362 %. LIFO2017 gagne contre LAST faible, pas contre FIFO avec borne positive. Âges LIFO/FIFO différents126/731 ; ordre inverse396/731. **96 lots,1844 ajustements/rejeux (32 H+1, 64 J+1/alternatives)**, 840 synthétiques et230 rapports lus. Réserve fermée.
 
+### 27 décembre 2026 · Relecture historique 010
+
+- [20 autres rapports (positions 181–200)](../research/glass_ceiling/historical_report_review_20261227/batch_010.md) : lexiques adaptatifs, phase, pivot, simultanéité, files d'expiration et boosting. Couverture et support ne prouvent pas la direction; séparer réinitialisation et simultanéité, complexité et transport. Lecture qualitative uniquement pour les sources non qualifiées. **250 rapports lus (50+200), 1771 chemins restent ; 96 lots,1844 ajustements et840 synthétiques inchangés**. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.

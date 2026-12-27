@@ -1,0 +1,145 @@
+{
+  "snapshot": "2e8db81b333f3fc7afa33aa2eb24cf7d0d4778a4",
+  "entries": [
+    {
+      "position": 181,
+      "path": "results/experiments/20261211_s3r_exotic_m1_adaptive_prefix_lexicon/REPORT.md",
+      "blob": "6907300bbfe6227e1c898346f70d56fbd3e7b0b2",
+      "read": "documentaire uniquement",
+      "conclusion": "Le lexique adaptatif choisit la prochaine coupure après le mot précédent, mais ne dépasse pas CUT ; état persistant dans la fenêtre seulement."
+    },
+    {
+      "position": 182,
+      "path": "results/experiments/20261211_s3r_d1_h1_sixhour_erasure_confirmation/REPORT.md",
+      "blob": "cdc1db98890bf3d2f34095aebe86d8fa32583870",
+      "read": "documentaire uniquement",
+      "conclusion": "Les masques artificiels confirment parfois le sens, sans gain face à TWIN ; ce test n'établit pas l'effet de données réellement manquantes."
+    },
+    {
+      "position": 183,
+      "path": "results/experiments/20261211_s3r_exotic_m1_erasure_confirmation/REPORT.md",
+      "blob": "f5c70bcc7dd8354ee5137e7ec5226a49e7c66d8b",
+      "read": "documentaire uniquement",
+      "conclusion": "Le certificat de signe bat certains témoins faibles, mais pas CUT ; la lecture complète ne constitue pas un plafond garanti."
+    },
+    {
+      "position": 184,
+      "path": "results/experiments/20261211_s3r_d1_h1_fourhour_phase_tour/REPORT.md",
+      "blob": "39baccd822f2c5faa00bddb537d0429a206fb591",
+      "read": "documentaire uniquement",
+      "conclusion": "Le tour de phases ne transporte pas le résultat de l'heure vers la journée ; ajout de troisième phase insuffisant."
+    },
+    {
+      "position": 185,
+      "path": "results/experiments/20261211_s3r_exotic_m1_phase_dominance_tour/REPORT.md",
+      "blob": "ad5e5e587c17005fc23f7cf5508aa340b7d33fa0",
+      "read": "documentaire uniquement",
+      "conclusion": "Une troisième phase et un tour achevé peuvent produire une frontière causale sans bénéfice directionnel face aux histogrammes ou amplitudes."
+    },
+    {
+      "position": 186,
+      "path": "results/experiments/20261211_s3r_d1_h1_sixhour_phase_envelope/REPORT.md",
+      "blob": "f162b33832951681c2f38b30c8dc422d705c25c8",
+      "read": "documentaire uniquement",
+      "conclusion": "Le changement de phase perd aussi à J+1 ; conserver la normalisation sur le préfixe et les contrôles d'ordre."
+    },
+    {
+      "position": 187,
+      "path": "results/experiments/20261211_s3r_exotic_m1_phase_envelope_reversal/REPORT.md",
+      "blob": "d8e0cd9ca325926aaeb6978cad374c51da6c7d8c",
+      "read": "documentaire uniquement",
+      "conclusion": "Le renversement de phase émis causalement reste sous CUT et sous plusieurs ablations ; invariant de frontière utile seulement."
+    },
+    {
+      "position": 188,
+      "path": "results/experiments/20261211_s3r_d1_h1_sixhour_boost32_earlier/REPORT.md",
+      "blob": "4773002935dccded012a5b6c98a090607565ebc1",
+      "read": "documentaire uniquement",
+      "conclusion": "Reproduire le petit boosting sur des tranches anciennes : allonger l'historique n'améliore pas systématiquement, effet concentré dans une période."
+    },
+    {
+      "position": 189,
+      "path": "results/experiments/20261211_s3r_exotic_m1_unique_ordinal_pivot/REPORT.md",
+      "blob": "5a853493bcaa644152bf8da63a3e0a08b15e4c8f",
+      "read": "documentaire uniquement",
+      "conclusion": "Pivot possible commun à plusieurs rangs : couverture suffisante pour ajuster, gain non établi contre CUT et contrôle sans position."
+    },
+    {
+      "position": 190,
+      "path": "results/experiments/20261211_s3r_d1_h1_sixhour_unique_ordinal_pivot/REPORT.md",
+      "blob": "cce282f385a42289ecaccdb657e4172ada8d53cf",
+      "read": "documentaire uniquement",
+      "conclusion": "Le pivot ordinal J+1 atteint le seuil de support préfixé mais perdre face à TWIN et histogramme montre que support n'est pas pertinence."
+    },
+    {
+      "position": 191,
+      "path": "results/experiments/20261211_s3r_exotic_m1_disjoint_ordinal_support/REPORT.md",
+      "blob": "992d4ac3a371967a9f611787b662cd70fab2b2d7",
+      "read": "documentaire uniquement",
+      "conclusion": "Le seuil de dates distinctes de fermeture TRAIN élimine ce décodeur avant ajustement ; couverture historique n'est pas une simulation directionnelle."
+    },
+    {
+      "position": 192,
+      "path": "results/experiments/20261211_s3r_d1_h1_sixhour_nested_all_orders/REPORT.md",
+      "blob": "1ff7ac50040f53b600380985092c44a6428deb04",
+      "read": "documentaire uniquement",
+      "conclusion": "Parseur tenant compte de tous les ordres simultanés : hausse de couverture, mais sous TWIN et témoin sans simultanéités."
+    },
+    {
+      "position": 193,
+      "path": "results/experiments/20261211_s3r_exotic_m1_nested_all_orders/REPORT.md",
+      "blob": "a7f3ad9b67ceef135dd027d696915404347325ca",
+      "read": "documentaire uniquement",
+      "conclusion": "Même résultat H+1 ; comparer des parseurs qui ne diffèrent que par la simultanéité, et non des réinitialisations distinctes."
+    },
+    {
+      "position": 194,
+      "path": "results/experiments/20261211_s3r_d1_h1_sixhour_typed_expiry_boost/REPORT.md",
+      "blob": "e047da7237e59dae180486ff461980455d32a022",
+      "read": "documentaire uniquement",
+      "conclusion": "Augmenter les stades du même boosting dégrade ; effet secondaire plus simple à auditer et non à promouvoir."
+    },
+    {
+      "position": 195,
+      "path": "results/experiments/20261211_s3r_exotic_m1_typed_expiry_boost/REPORT.md",
+      "blob": "df5a9bf07eeabbe4a0d83e73efe69cef8f0e5f56",
+      "read": "documentaire uniquement",
+      "conclusion": "Plus d'étapes et entraînement plus long ne suffisent pas à dépasser CUT ; changement de modèle, pas nouvelle grammaire."
+    },
+    {
+      "position": 196,
+      "path": "results/experiments/20261211_s3r_d1_h1_sixhour_nested_transitions/REPORT.md",
+      "blob": "9e3d8d7735130291bff61f6747e7377285743f93",
+      "read": "documentaire uniquement",
+      "conclusion": "Parenthèses typées imbriquées : rareté des fermetures et prédictions modifiées par histogrammes communs rendent l'attribution ambiguë."
+    },
+    {
+      "position": 197,
+      "path": "results/experiments/20261211_s3r_exotic_m1_nested_typed_transitions/REPORT.md",
+      "blob": "0d42432eaca0276fe963cb6133e5753a399c8062",
+      "read": "documentaire uniquement",
+      "conclusion": "Les deux ablations d'identité rendent peu convaincante la valeur de typage ; distinguer simultanéité sans événement et données manquantes."
+    },
+    {
+      "position": 198,
+      "path": "results/experiments/20261211_s3r_d1_h1_sixhour_typed_expiry/REPORT.md",
+      "blob": "d7bbe9b6f5cf6a97070d29fd025dedb32fa52e20",
+      "read": "documentaire uniquement",
+      "conclusion": "Expiration typée J+1 sous TWIN et contrôles malgré présence fréquente de frontières ; pas un échec de couverture."
+    },
+    {
+      "position": 199,
+      "path": "results/experiments/20261211_s3r_exotic_m1_typed_expiry/REPORT.md",
+      "blob": "69f53fb64dc62d9c1dface9c8920cf135401f023",
+      "read": "documentaire uniquement",
+      "conclusion": "Identité de canal prix/volume de la même place ; le simple retard de volume rivalise avec le parseur, proxy volume signé approximatif."
+    },
+    {
+      "position": 200,
+      "path": "results/experiments/20261211_s3r_d1_h1_sixhour_inventory/REPORT.md",
+      "blob": "b6594ab87b74c4c1483f65483eda27ebbc9108db",
+      "read": "documentaire uniquement",
+      "conclusion": "Deux files à expiration opposée J+1 : fermeture fréquente, avantage directionnel non établi, durée seule meilleure. Famille voisine du nouveau test d'annulation FIFO/LIFO ; ne pas compter automatiquement celui-ci comme nouvelle famille."
+    }
+  ]
+}
