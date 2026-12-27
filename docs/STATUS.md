@@ -418,6 +418,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [42 ajustements](../results/experiments/20261227_d1_preq_surprisal_grammar/REPORT.md). Q0/Q1 toujours bin central,0 bascule sur6 fenêtres. 2020/21 Q4 56,688 %, Q8 55,765 %, DIFF53,406, LAST57,362. Première couche mise à jour après réponse, deuxième gelée ; diversité long mot sans signal. **93 lots,1781 ajustements/rejeux (31 H+1, 62 J+1/alternatives)**, 840 synthétiques et230 rapports lus. Réserve fermée.
 
+### 27 décembre 2026 · Qualification FX BCE
+
+- [Export borné de référence USD/EUR 2012–21](../research/data/20261227_ecb_fx_reference_gate/REPORT.md) : curl28/HTTP000, zéro octet ; trois autres séries non lancées. Horloge de publication change en juillet2016, aucun reçu historique. Aucun fit ; **93 lots,1781 ajustements et840 synthétiques,230 rapports inchangés**. Passer aux autres données disponibles.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.

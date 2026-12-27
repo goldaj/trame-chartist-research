@@ -1,0 +1,7 @@
+# ECB références de change : premier export borné sans réponse
+
+Protocole préalable [66dd89a](https://github.com/goldaj/trame-chartist-research/commit/66dd89a2482f7416eaf66361de9db54228dac95b). Le premier appel USD aux statistiques BCE officielles (2012-01-01–2021-12-31) s'est arrêté à 12 s, curl28 HTTP000, zéro octet. GBP/CHF/JPY non lancés selon protocole. Aucun fichier ni valeur qualifiés ; aucun accès réserve. L'échec ne signifie pas que les données n'existent pas. Ne pas répéter en boucle cette route. 
+
+Pour une éventuelle autre source : [conditions BCE](https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html) et [politique de réutilisation](https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html) distinguent statistiques publiques et données de tiers. Le [communiqué du 7 décembre 2015](https://www.ecb.europa.eu/press/pr/date/2015/html/pr151207.en.html) établit un changement d'heure de publication à compter du 1 juillet 2016, mais pas les temps de réception historiques individuels. Pas de valeur de transaction ni d'utilisation comme observation causale BTC. La cible alternative devra être qualifiée via un autre export borné, sans élargir le lot.
+
+Commande exacte : `curl -sS --fail --proto '=https' --max-time 12 --max-filesize 2097152 'https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2012-01-01&endPeriod=2021-12-31&format=csvdata' -o USD.csv`. Aucun fit ni gain.
