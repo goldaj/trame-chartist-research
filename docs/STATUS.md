@@ -1106,6 +1106,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 1061–1080)](../research/glass_ceiling/historical_report_review_20261227/batch_054.md) : TRAINSEASONS budgets égaux, SEAMPHASE corrélation des phases, XAUSEPARATE gain or non transporté, LINECERT contenu masqué à frontières identiques, DOUBLEMANDATE certificat interne non direction. **1130 rapports lus (50 reprise +1080 historiques),891 chemins restent ; 184 lots/5684 ajustements,968 synthétiques précédents inchangés.** Réserve fermée.
 
+### 28 décembre 2026 · Alignement du mot H+1 avec la veille
+- [8 fits,16 évaluations](../results/experiments/20261228_h1_diurnal_word_alignment/REPORT.md),8726 TRAIN/2860 TEST,65536 couples synthétiques. H24 54,988 vs LAST55,122 puis57,003 vs56,861,2 dégradations puis2 réparations, bornes−0,336 et0. REV exact LAST malgré nombreuses discordances d'alphabet. Pas de transport. **185 lots,5700 ajustements/rejeux (62 H+1,123 autres),968 synthétiques précédents,1130 rapports**, réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
