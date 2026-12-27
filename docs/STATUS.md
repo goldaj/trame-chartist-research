@@ -262,6 +262,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Contrôle Binance Vision version 1.1](../research/data/20261227_binance_vision_terms_gate/REPORT.md) : distinction recherche non commerciale, traitement par prestataire et redistribution des dérivés CC BY-NC-SA. SOL/USDT non acquis ; Coin Metrics CC BY-NC, non acquis. Réutilisation des lots Binance mise en attente de qualification des droits et de la rétention ; poursuivre les autres sources. 63 lots, 844 bras marché/associés + 840 synthétiques et 90 rapports lus inchangés. Aucun accès réserve.
 
+### 27 décembre 2026 · Audit historique, troisième lot
+
+- [Rapports 41–60](../research/glass_ceiling/historical_report_review_20261227/batch_003.md) : 20 lus, 0 exclu. Seuil global oracle plafonne aussi CUT à 55,36 % (55,31 % de base), deux seuils calendrier TWIN57,10 %. 91 % de recul CUT 2021 vient du rappel non-hausses, J+1 diffère ; masque de présence synthétique suffit à un faux gain attribué au contenu. 110 rapports lus (50 récents + 60 historiques), 1911 chemins restants. 63 lots, 844 bras marché/associés + 840 synthétiques inchangés. Aucun accès réserve.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.

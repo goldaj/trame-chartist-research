@@ -1,0 +1,182 @@
+[
+  {
+    "n": 41,
+    "path": "results/experiments/20261219_d1_volume_shock_capacity/REPORT.md",
+    "sha": "41943ac4ecaa0979c6b3a8243014c0def2246f04",
+    "status": "read",
+    "family": "M",
+    "comparison": "33/731 jours très gros volume ; oracle 58,45 % vs TWIN56,32",
+    "finding": "Zone seule trop rare pour 60 %, même avec toutes les réponses."
+  },
+  {
+    "n": 42,
+    "path": "results/experiments/20261219_meta_fixed_share_latency_fixture/REPORT.md",
+    "sha": "2b11419773fb81fc7a810543380efd89a5150b7b",
+    "status": "read",
+    "family": "M",
+    "comparison": "Synthétique régime16 : partage54,99→41,94 % avec latence1→16",
+    "finding": "La vitesse de retour par rapport au régime gouverne l'apprentissage."
+  },
+  {
+    "n": 43,
+    "path": "results/experiments/20261219_h1_fixed_share_transfer/REPORT.md",
+    "sha": "80b9d5fa9b735cb4f995bc6cff2c7c2003ec9fd2",
+    "status": "read",
+    "family": "M",
+    "comparison": "H1 partage54,55 vs CUT55,31 ; 1335 bascules,3026 décisions distinctes",
+    "finding": "1447 corrections/1579 dommages ; fréquence d'expert ≠ fréquence de décision."
+  },
+  {
+    "n": 44,
+    "path": "results/experiments/20261219_meta_fixed_share_d1_pair/REPORT.md",
+    "sha": "8147b1646560757a03dc03da4658cfea6c7567a4",
+    "status": "read",
+    "family": "M",
+    "comparison": "J1 partage54,27 vs fixe51,14, sans partage54,56, TWIN56,32",
+    "finding": "La meilleure réactivité ne crée pas de signal exploitable."
+  },
+  {
+    "n": 45,
+    "path": "results/experiments/20261219_meta_fixed_share_phase_control/REPORT.md",
+    "sha": "dd7757f69598fb770871ef80f8daa834f24ac0e2",
+    "status": "read",
+    "family": "M",
+    "comparison": "Calendrier64, phase0 25,67% vs phase16 61,48% (retard1)",
+    "finding": "Le choix de phase seul crée de faux gagnants ; moyenne 45,81."
+  },
+  {
+    "n": 46,
+    "path": "results/experiments/20261219_h1_annual_mirror_source_gate/REPORT.md",
+    "sha": "60396c764fa93bf5744162db5a8d02158022ae6c",
+    "status": "read",
+    "family": "D",
+    "comparison": "Trois acquisitions annuelles 2017 expirées",
+    "finding": "Pas de fichier ni score ; ne pas répéter."
+  },
+  {
+    "n": 47,
+    "path": "results/experiments/20261219_world_rcmt_method_break/REPORT.md",
+    "sha": "44685196ae53fdcdffe40690be8b024832c1ff4a",
+    "status": "read",
+    "family": "D",
+    "comparison": "Trésor, changement méthode 6 déc. 2021 ; écarts réels moyens−2,7 à−0,6 pb",
+    "finding": "Ne pas corriger le 10 ans à partir de moyenne transversale ; source comparative absente."
+  },
+  {
+    "n": 48,
+    "path": "results/experiments/20261219_grammar_ltc_h1_extrema_timing/REPORT.md",
+    "sha": "03bbf265d2a4fe9de66c346e06713b6c7b7e5456",
+    "status": "read",
+    "family": "S",
+    "comparison": "LTC extrema51,57 vs placebo51,95, quantiles51,52",
+    "finding": "Forme temporelle plus fine sans gain."
+  },
+  {
+    "n": 49,
+    "path": "results/experiments/20261219_grammar_eth_daily_recurrence/REPORT.md",
+    "sha": "8bd3602de17e8a29bc0d1f2bb3db698e2a98bc79",
+    "status": "read",
+    "family": "S",
+    "comparison": "ETH motif49,19 vs contenu52,47 ; placebo47,46",
+    "finding": "Battre le placebo ne suffit pas."
+  },
+  {
+    "n": 50,
+    "path": "results/experiments/20261219_h1_cut_ranking_ceiling/REPORT.md",
+    "sha": "2f027524a4232370a4df443a3101533f88959d6a",
+    "status": "read",
+    "family": "M",
+    "comparison": "CUT55,31 ; seuil oracle55,36 ; transfert seuil2020→21 53,69",
+    "finding": "Même oracle seuil unique ne suffit ni H1 ni J1."
+  },
+  {
+    "n": 51,
+    "path": "results/experiments/20261219_d1_weekend_rank_ceiling/REPORT.md",
+    "sha": "b76062bed93153feab910b944196615e8b026680",
+    "status": "read",
+    "family": "M",
+    "comparison": "TWIN56,32 ; deux seuils oracle semaine/weekend57,10 ; transfert54,84",
+    "finding": "Partition du calendrier ne fournit pas de correction stable."
+  },
+  {
+    "n": 52,
+    "path": "results/experiments/20261219_h1_cut_year_confusion/REPORT.md",
+    "sha": "f53389c1ba3ef65c9726ee64d2975502c4e65708",
+    "status": "read",
+    "family": "M",
+    "comparison": "CUT2020 56,83→2021 53,81 ; 91% recul par rappel non-hausses",
+    "finding": "Décomposition par erreurs, pas cause. Sens différent de J1."
+  },
+  {
+    "n": 53,
+    "path": "results/experiments/20261219_h1_false_up_cross_horizon/REPORT.md",
+    "sha": "d18d871b6eca7d2d7181bddefb7ec6acfd295bc4",
+    "status": "read",
+    "family": "M",
+    "comparison": "Filtre anti-fausses hausses53,79 vs55,31 ; marge TWIN53,77",
+    "finding": "2048 corrections/2417 dommages ; faux positifs retirés avec vrais positifs."
+  },
+  {
+    "n": 54,
+    "path": "results/experiments/20261219_d1_twin_year_confusion/REPORT.md",
+    "sha": "abaa32f55454893c0ba46b4c95c5faa7c4c90abe",
+    "status": "read",
+    "family": "M",
+    "comparison": "TWIN baisse0,95 pp ; rappel hausse−5,41 pp, non-hausse+3,51",
+    "finding": "J1 symétrie différente, intervalle différence−6,71 à+4,88."
+  },
+  {
+    "n": 55,
+    "path": "results/experiments/20261219_meta_cross_horizon_errors/REPORT.md",
+    "sha": "186a7cfb39db27729d00a86d97568c3d417d02f0",
+    "status": "read",
+    "family": "M",
+    "comparison": "TWIN apparié56,35 vs proportions52,30 puis erreur51,04",
+    "finding": "Les erreurs passées de l'autre horizon ne suffisent pas."
+  },
+  {
+    "n": 56,
+    "path": "results/experiments/20261219_world_vix_2021_clock_break/REPORT.md",
+    "sha": "f6d0bcfbcadc741ec90e4e27b55b46582f68a39a",
+    "status": "read",
+    "family": "D",
+    "comparison": "VIX canal spot 16h15:00→16h15:15 ET",
+    "finding": "Produit, date, horloge de diffusion et réception distincts."
+  },
+  {
+    "n": 57,
+    "path": "results/experiments/20261219_world_dkw_tips_components/REPORT.md",
+    "sha": "dfb53e4fa5c48ad751659cf973414ccae4b9ac20",
+    "status": "read",
+    "family": "D",
+    "comparison": "Inflation implicite = anticipation+prime risque−prime liquidité TIPS (modèle)",
+    "finding": "DKW mensuel et non disponible au jour daté ; distinction macro."
+  },
+  {
+    "n": 58,
+    "path": "results/experiments/20261219_world_payroll_revision_sign/REPORT.md",
+    "sha": "b5f8092081e176f02db8cf8074f4918f78ba9225",
+    "status": "read",
+    "family": "D",
+    "comparison": "Emploi : trois premières lectures/révisions, différence amplitude max131000",
+    "finding": "Pas de changement de signe dans ce témoin, pas horodatage réel."
+  },
+  {
+    "n": 59,
+    "path": "results/experiments/20261219_grammar_calendar_missingness_control/REPORT.md",
+    "sha": "d97b9f7673a8323e9bf59a91c0dfdf233136f2e9",
+    "status": "read",
+    "family": "S",
+    "comparison": "Synthétique masque seul75%=calendrier+valeur75%, constante50%",
+    "finding": "Contrôler le masque amont avant d'attribuer le gain à la valeur."
+  },
+  {
+    "n": 60,
+    "path": "results/experiments/20261219_h1_bitstamp_2018_q4_gate/REPORT.md",
+    "sha": "4ae1e2a3feb9bb8f4cb6e4ab361c78a251458cf8",
+    "status": "read",
+    "family": "D",
+    "comparison": "T4 2208/2208 labels, total 8760/8760 heures 2018",
+    "finding": "Qualification source, pas de signal ni garantie indépendant."
+  }
+]
