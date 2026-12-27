@@ -322,6 +322,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 81–100)](../research/glass_ceiling/historical_report_review_20261227/batch_005.md) : distinction réunion/annonce/révision macro, ordre des réceptions, ancre et confirmation, absence et double touche. Le maintien d'excursion échoue contre CUT, calendrier lunaire contre témoin. 150 rapports lus au total (50 reprise +100 historiques) ; 1871 chemins de la file historique restent. **73 lots de marché/associés, 1091 ajustements et 840 synthétiques inchangés**. Aucun accès réserve.
 
+### 27 décembre 2026 · Bibliothèque complémentaire choisie sur OOF
+
+- [18 experts, 13 signatures distinctes OOF](../results/experiments/20261227_meta_d1_oof_expert_coverage/REPORT.md), 108 ajustements/rejeux et 56 diagnostics de bibliothèques. Parmi les 3 experts sélectionnés uniquement sur OOF, couverture oracle 92,900 % (2020 93,393 ; 2021 92,368) contre sélection par BA 80,037 % et hasard moyen 83,920 %. Bibliothèque complète 95,281 % oracle, vote 52,193 % ; vote COVER3 50,850 % contre LAST 57,362 %. Complémentarité transférable dans ce diagnostic, pas de choix causal. **74 lots marché/associés, 1199 ajustements/rejeux** (27 H+1, 47 J+1/alternatives), 840 synthétiques et 150 rapports lus à part. Aucun 60 % confirmé, réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
