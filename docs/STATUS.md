@@ -442,6 +442,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [42 ajustements](../results/experiments/20261227_d1_open_body_gap_transport/REPORT.md). 730/731 signes corps et clôture concordent en 2020/21 ; BODY57,488 % vs LAST57,362 (1 réparation, borne0), JOINT53,220 % (62/102) ; DOM et LAST-BODY exact LAST. En 2018, même signe TEST mais différence d'apprentissage/alphabet. Gains du raccord contre référence faible non transportés. **97 lots,1886 ajustements/rejeux (32 H+1, 65 J+1/alternatives)**, 840 synthétiques et250 rapports lus. Réserve fermée.
 
+### 27 décembre 2026 · Consensus multi-actifs de clôture dans la fourchette
+
+- [56 ajustements, quatre actifs](../results/experiments/20261227_world_d1_close_location_consensus/REPORT.md). BTC2019 OWN-PEER-LOC55,642 % vs LAST51,005 (borne+2,007), récent57,463 (borne−1,510) ; PEER-LOC récent58,434 % vs57,362 (borne−0,477), 144/731 consensus distincts du signe. ETH récent gain vs LAST mais pas vs signe des pairs ; LTC2019 gain, récent non ; XRP2019 60,158 % brut non confirmé. **98 lots,1942 ajustements/rejeux (32 H+1, 66 J+1/alternatives)**, 840 synthétiques et250 rapports lus. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
