@@ -94,6 +94,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Six bras factorisés](../results/experiments/20261227_d1_factorized_close_anchor/REPORT.md), 731 jours : ancre auxiliaire apprise 65,782 %, désaccord 58,061 %, mais clôture FACTOR 42,638 %, SPLIT 45,712 %, DIRECT/JOINT 47,645 % (identité exacte) contre LAST 57,362 %. L'hypothèse indépendance ne recompose pas utilement la cible ; score auxiliaire **pas** objectif atteint. Total 27 lots, 262 bras/ajustements (11 H+1, 16 J+1). Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Ancre VWAP minute H+1
+
+- [Six bras VWAP inter-venue](../results/experiments/20261227_h1_minute_vwap_anchor/REPORT.md), 1451 heures DEV : VWAP 57,422 % vs LAST/PRICE 57,205 % (+0,217 pp, borne −1,486), aucun gain établi. Volume négocié distinct du milieu OHLC ; données Binance et cible Bitstamp, embargo dernière minute. Total 28 lots, 268 bras/ajustements (12 H+1, 16 J+1). Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
