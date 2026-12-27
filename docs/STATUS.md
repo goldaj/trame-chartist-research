@@ -1024,6 +1024,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 27 décembre 2026 · Pondération par amplitude du label TRAIN
 - [90 ajustements](../results/experiments/20261227_d1_label_amplitude_weighted_grammar/REPORT.md), masse par classe conservée : LARGE-LAST inverse intégralement l'orientation dans5/6 fenêtres, 2020–21 42,638 vs57,362 %, borne −21,012 pp. SMALL/LAG/ROTATE exact LAST récent. Pas d'avantage transporté, aucune pondération future en test. **166 lots,4716 ajustements (57 H+1,109 autres),968 synthétiques précédents,970 rapports**, réserve fermée.
 
+### 27 décembre 2026 · Stress de fraîcheur des pairs
+- [48 fits,80 évaluations](../results/experiments/20261227_world_d1_peer_freshness_stress/REPORT.md), BTC FRESH59,011 %. Retarder un pair seul FIXED57,656–58,009, tous53,257 et MATCH54,690 ; aucune borne positive vs LAST pour retardés. Diagnostic de disponibilité simulée, aucune latence réelle mesurée ni sélection de retard. **167 lots,4796 ajustements (57 H+1,110 autres),968 synthétiques précédents,970 rapports**, réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.

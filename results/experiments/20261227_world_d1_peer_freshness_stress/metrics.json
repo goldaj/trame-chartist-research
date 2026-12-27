@@ -1,0 +1,2657 @@
+{
+  "fixtures": "PASS",
+  "hashes": [
+    [
+      "bbbdafc4ed9c907508658897f0a8952d5a0ded98b2d6b5acd8b79ba49db981fe",
+      "ab042e9d8c852655ec208635db78b672100a3f78df446b8f7de083bac519d9ef",
+      "edaff15361d551c68b0d8b2cea1c60aff6605579378dab01f6456ded3a3c1cee",
+      "ff873b907b8c4d0866bbef1d04482c42eb9f1b55ee03a40b7bb642bca59bbafd"
+    ],
+    [
+      "2aa1f38e2566710a5e97f59df331fd7b1f00d55f59c422cc933b274abe3261e4",
+      "f4ada6dd9ca7b847d8b04ce91bb732572aef10b8bd14974fd3264ca7622488f2",
+      "08e90be96bc438f634979f93f6276078189d080108ab60b11a75519d65cb7014",
+      "7fd57a7236dda65f3d269c718cccd1158f97e48cf2b05efa5468e3c4aa77460c"
+    ],
+    [
+      "949b87768ec6823974f9eb16620488af3ecf25da7cf162ddf44db45ce0acb8b8",
+      "2dfe2c5fe5d91fce673348b5aba060e7c98749866103ab199003ca9c969cc6a2",
+      "a755baeda64476820f8197e69e46f7990bdda4008a48adbc825ac448305dbe56",
+      "ddb9fbfea386da265e129537ff7a6f9449321ac9e0a30dae44d2bde49569ffab"
+    ],
+    [
+      "e303e15323f565abdec36a3fed076f48fdb878e30498360d81b31a06f5d3f011",
+      "00f6e86a6daec6e3677dc9d2a682f9dbbf644615b71e16551bf431c4d6510c38",
+      "ce5bcd7e1f80b2dbc7567999f099527734331ea5995601e66899a89e43f28166",
+      "92c38c83d7b7cab7a5ef95d1efaa606298165d5192efdfc642e52782b570a951"
+    ]
+  ],
+  "trim": [
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2018
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2019
+    },
+    {
+      "asset": "LTC",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2021
+    }
+  ],
+  "windows": [
+    {
+      "asset": "BTC",
+      "classes": [
+        177,
+        188
+      ],
+      "hi": 2020,
+      "lo": 2019,
+      "peers": [
+        "ETH",
+        "XRP",
+        "LTC"
+      ],
+      "results": [
+        {
+          "ba": 0.5100522899386946,
+          "balanced_nll": 0.6968913491170007,
+          "name": "LAST",
+          "token_discordance": 0,
+          "vsFRESH": {
+            "delta": -0.009631566294025725,
+            "harms": [
+              10,
+              0
+            ],
+            "lower": -0.028733031674208147,
+            "repairs": [
+              0,
+              7
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5196838562327203,
+          "balanced_nll": 0.696059665120526,
+          "name": "FRESH",
+          "token_discordance": 0,
+          "vsFRESH": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.009631566294025725,
+            "harms": [
+              0,
+              7
+            ],
+            "lower": -0.009398496240601505,
+            "repairs": [
+              10,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5245071523019593,
+          "balanced_nll": 0.7023012731034259,
+          "name": "PEER0-FIXED",
+          "token_discordance": 207,
+          "vsFRESH": {
+            "delta": 0.004823296069239091,
+            "harms": [
+              3,
+              0
+            ],
+            "lower": -0.005419443944034107,
+            "repairs": [
+              0,
+              5
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.014454862363264816,
+            "harms": [
+              0,
+              2
+            ],
+            "lower": 0.00039081289081289126,
+            "repairs": [
+              7,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.4728182473855031,
+          "balanced_nll": 0.7095898639730678,
+          "name": "PEER0-MATCH",
+          "token_discordance": 207,
+          "vsFRESH": {
+            "delta": -0.046865608847217216,
+            "harms": [
+              12,
+              15
+            ],
+            "lower": -0.07082353650449147,
+            "repairs": [
+              2,
+              8
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.03723404255319149,
+            "harms": [
+              5,
+              20
+            ],
+            "lower": -0.05898876404494382,
+            "repairs": [
+              5,
+              6
+            ]
+          }
+        },
+        {
+          "ba": 0.5135382858516648,
+          "balanced_nll": 0.7130266861126552,
+          "name": "PEER1-FIXED",
+          "token_discordance": 211,
+          "vsFRESH": {
+            "delta": -0.006145570381055416,
+            "harms": [
+              5,
+              1
+            ],
+            "lower": -0.019230769230769232,
+            "repairs": [
+              0,
+              4
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.003485995912970309,
+            "harms": [
+              0,
+              4
+            ],
+            "lower": -0.009502262443438915,
+            "repairs": [
+              5,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.4874684457266498,
+          "balanced_nll": 0.727022944281015,
+          "name": "PEER1-MATCH",
+          "token_discordance": 211,
+          "vsFRESH": {
+            "delta": -0.03221541050607045,
+            "harms": [
+              41,
+              7
+            ],
+            "lower": -0.06872109088724694,
+            "repairs": [
+              7,
+              31
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.022583844212044714,
+            "harms": [
+              36,
+              11
+            ],
+            "lower": -0.06412142685563296,
+            "repairs": [
+              12,
+              28
+            ]
+          }
+        },
+        {
+          "ba": 0.5080538526265176,
+          "balanced_nll": 0.7141745666255118,
+          "name": "PEER2-FIXED",
+          "token_discordance": 197,
+          "vsFRESH": {
+            "delta": -0.011630003606202668,
+            "harms": [
+              6,
+              1
+            ],
+            "lower": -0.030303030303030304,
+            "repairs": [
+              0,
+              3
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0019984373121769445,
+            "harms": [
+              0,
+              5
+            ],
+            "lower": -0.013766288356452293,
+            "repairs": [
+              4,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.525348599591297,
+          "balanced_nll": 0.6990152374651135,
+          "name": "PEER2-MATCH",
+          "token_discordance": 197,
+          "vsFRESH": {
+            "delta": 0.0056647433585767515,
+            "harms": [
+              19,
+              7
+            ],
+            "lower": -0.021099744245524292,
+            "repairs": [
+              5,
+              24
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.015296309652602477,
+            "harms": [
+              15,
+              10
+            ],
+            "lower": -0.021505376344086023,
+            "repairs": [
+              11,
+              20
+            ]
+          }
+        },
+        {
+          "ba": 0.5239812477461233,
+          "balanced_nll": 0.7081391204587236,
+          "name": "ALL-FIXED",
+          "token_discordance": 275,
+          "vsFRESH": {
+            "delta": 0.004297391513403054,
+            "harms": [
+              6,
+              31
+            ],
+            "lower": -0.029696676151843557,
+            "repairs": [
+              32,
+              5
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.013928957807428782,
+            "harms": [
+              0,
+              33
+            ],
+            "lower": -0.01779263005780346,
+            "repairs": [
+              36,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5128921745402092,
+          "balanced_nll": 0.7085134854235113,
+          "name": "ALL-MATCH",
+          "token_discordance": 275,
+          "vsFRESH": {
+            "delta": -0.006791681692511126,
+            "harms": [
+              25,
+              0
+            ],
+            "lower": -0.03355855855855856,
+            "repairs": [
+              0,
+              24
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.00283988460151461,
+            "harms": [
+              15,
+              0
+            ],
+            "lower": -0.024884792626728117,
+            "repairs": [
+              0,
+              17
+            ]
+          }
+        }
+      ],
+      "test": 365,
+      "train": 362
+    },
+    {
+      "asset": "ETH",
+      "classes": [
+        189,
+        176
+      ],
+      "hi": 2020,
+      "lo": 2019,
+      "peers": [
+        "BTC",
+        "XRP",
+        "LTC"
+      ],
+      "results": [
+        {
+          "ba": 0.5651004088504088,
+          "balanced_nll": 0.6850436860608085,
+          "name": "LAST",
+          "token_discordance": 0,
+          "vsFRESH": {
+            "delta": 0.031144781144781142,
+            "harms": [
+              28,
+              12
+            ],
+            "lower": -0.005301843595613927,
+            "repairs": [
+              14,
+              36
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5339556277056277,
+          "balanced_nll": 0.7032829106649225,
+          "name": "FRESH",
+          "token_discordance": 0,
+          "vsFRESH": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.031144781144781142,
+            "harms": [
+              14,
+              36
+            ],
+            "lower": -0.0710116146115424,
+            "repairs": [
+              28,
+              12
+            ]
+          }
+        },
+        {
+          "ba": 0.5224116161616161,
+          "balanced_nll": 0.7066189797670701,
+          "name": "PEER0-FIXED",
+          "token_discordance": 187,
+          "vsFRESH": {
+            "delta": -0.011544011544011551,
+            "harms": [
+              8,
+              39
+            ],
+            "lower": -0.04099837808614165,
+            "repairs": [
+              38,
+              7
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.04268879268879269,
+            "harms": [
+              20,
+              67
+            ],
+            "lower": -0.08632758517094274,
+            "repairs": [
+              64,
+              11
+            ]
+          }
+        },
+        {
+          "ba": 0.533459595959596,
+          "balanced_nll": 0.6894703021445765,
+          "name": "PEER0-MATCH",
+          "token_discordance": 187,
+          "vsFRESH": {
+            "delta": -0.0004960317460317443,
+            "harms": [
+              21,
+              10
+            ],
+            "lower": -0.03140960163432074,
+            "repairs": [
+              9,
+              21
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.03164081289081289,
+            "harms": [
+              14,
+              21
+            ],
+            "lower": -0.05499009187533777,
+            "repairs": [
+              16,
+              8
+            ]
+          }
+        },
+        {
+          "ba": 0.5300474987974988,
+          "balanced_nll": 0.710248596759113,
+          "name": "PEER1-FIXED",
+          "token_discordance": 211,
+          "vsFRESH": {
+            "delta": -0.003908128908128909,
+            "harms": [
+              16,
+              34
+            ],
+            "lower": -0.04409090909090908,
+            "repairs": [
+              36,
+              14
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.03505291005291006,
+            "harms": [
+              16,
+              61
+            ],
+            "lower": -0.08557016753738064,
+            "repairs": [
+              50,
+              17
+            ]
+          }
+        },
+        {
+          "ba": 0.5525643338143338,
+          "balanced_nll": 0.7142318884295799,
+          "name": "PEER1-MATCH",
+          "token_discordance": 211,
+          "vsFRESH": {
+            "delta": 0.01860870610870611,
+            "harms": [
+              20,
+              9
+            ],
+            "lower": -0.004130865829477859,
+            "repairs": [
+              12,
+              23
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.012536075036075036,
+            "harms": [
+              11,
+              24
+            ],
+            "lower": -0.049924924924924924,
+            "repairs": [
+              17,
+              14
+            ]
+          }
+        },
+        {
+          "ba": 0.5424933862433863,
+          "balanced_nll": 0.6953990883269989,
+          "name": "PEER2-FIXED",
+          "token_discordance": 197,
+          "vsFRESH": {
+            "delta": 0.008537758537758539,
+            "harms": [
+              10,
+              38
+            ],
+            "lower": -0.03306854426190046,
+            "repairs": [
+              39,
+              14
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.022607022607022603,
+            "harms": [
+              14,
+              66
+            ],
+            "lower": -0.06475667189952905,
+            "repairs": [
+              57,
+              18
+            ]
+          }
+        },
+        {
+          "ba": 0.5539321789321789,
+          "balanced_nll": 0.6914952150496114,
+          "name": "PEER2-MATCH",
+          "token_discordance": 197,
+          "vsFRESH": {
+            "delta": 0.01997655122655123,
+            "harms": [
+              27,
+              13
+            ],
+            "lower": -0.01794294294294295,
+            "repairs": [
+              12,
+              34
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.011168229918229917,
+            "harms": [
+              4,
+              4
+            ],
+            "lower": -0.02253186628186628,
+            "repairs": [
+              3,
+              1
+            ]
+          }
+        },
+        {
+          "ba": 0.530799062049062,
+          "balanced_nll": 0.7204734717804573,
+          "name": "ALL-FIXED",
+          "token_discordance": 276,
+          "vsFRESH": {
+            "delta": -0.003156565656565649,
+            "harms": [
+              64,
+              25
+            ],
+            "lower": -0.050980392156862744,
+            "repairs": [
+              22,
+              63
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0343013468013468,
+            "harms": [
+              52,
+              31
+            ],
+            "lower": -0.07669172932330827,
+            "repairs": [
+              24,
+              45
+            ]
+          }
+        },
+        {
+          "ba": 0.552293771043771,
+          "balanced_nll": 0.6863587200515222,
+          "name": "ALL-MATCH",
+          "token_discordance": 276,
+          "vsFRESH": {
+            "delta": 0.018338143338143334,
+            "harms": [
+              14,
+              46
+            ],
+            "lower": -0.03187526287328006,
+            "repairs": [
+              51,
+              18
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.012806637806637822,
+            "harms": [
+              0,
+              52
+            ],
+            "lower": -0.042600492699633494,
+            "repairs": [
+              51,
+              0
+            ]
+          }
+        }
+      ],
+      "test": 365,
+      "train": 362
+    },
+    {
+      "asset": "XRP",
+      "classes": [
+        195,
+        170
+      ],
+      "hi": 2020,
+      "lo": 2019,
+      "peers": [
+        "BTC",
+        "ETH",
+        "LTC"
+      ],
+      "results": [
+        {
+          "ba": 0.5809954751131221,
+          "balanced_nll": 0.6805396886025867,
+          "name": "LAST",
+          "token_discordance": 0,
+          "vsFRESH": {
+            "delta": 0.01832579185520361,
+            "harms": [
+              39,
+              3
+            ],
+            "lower": -0.012539137764932567,
+            "repairs": [
+              6,
+              38
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5626696832579186,
+          "balanced_nll": 0.689489573935379,
+          "name": "FRESH",
+          "token_discordance": 0,
+          "vsFRESH": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.01832579185520361,
+            "harms": [
+              6,
+              38
+            ],
+            "lower": -0.04806474950262253,
+            "repairs": [
+              39,
+              3
+            ]
+          }
+        },
+        {
+          "ba": 0.5616138763197587,
+          "balanced_nll": 0.6792473711310452,
+          "name": "PEER0-FIXED",
+          "token_discordance": 187,
+          "vsFRESH": {
+            "delta": -0.0010558069381598895,
+            "harms": [
+              3,
+              36
+            ],
+            "lower": -0.05742424242424242,
+            "repairs": [
+              37,
+              6
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.019381598793363486,
+            "harms": [
+              5,
+              68
+            ],
+            "lower": -0.06712921247071543,
+            "repairs": [
+              72,
+              3
+            ]
+          }
+        },
+        {
+          "ba": 0.5809954751131221,
+          "balanced_nll": 0.676819976801775,
+          "name": "PEER0-MATCH",
+          "token_discordance": 187,
+          "vsFRESH": {
+            "delta": 0.01832579185520361,
+            "harms": [
+              35,
+              2
+            ],
+            "lower": -0.020906133269068566,
+            "repairs": [
+              2,
+              37
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": [
+              5,
+              3
+            ],
+            "lower": -0.01973484157392203,
+            "repairs": [
+              5,
+              3
+            ]
+          }
+        },
+        {
+          "ba": 0.5667420814479638,
+          "balanced_nll": 0.6864640874043906,
+          "name": "PEER1-FIXED",
+          "token_discordance": 207,
+          "vsFRESH": {
+            "delta": 0.004072398190045248,
+            "harms": [
+              2,
+              34
+            ],
+            "lower": -0.03962121212121213,
+            "repairs": [
+              38,
+              4
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.014253393665158348,
+            "harms": [
+              5,
+              68
+            ],
+            "lower": -0.050538838772174105,
+            "repairs": [
+              74,
+              3
+            ]
+          }
+        },
+        {
+          "ba": 0.5565610859728507,
+          "balanced_nll": 0.687854839958331,
+          "name": "PEER1-MATCH",
+          "token_discordance": 207,
+          "vsFRESH": {
+            "delta": -0.006108597285067872,
+            "harms": [
+              17,
+              2
+            ],
+            "lower": -0.029279279279279282,
+            "repairs": [
+              2,
+              13
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.02443438914027149,
+            "harms": [
+              5,
+              27
+            ],
+            "lower": -0.052897939510784434,
+            "repairs": [
+              23,
+              3
+            ]
+          }
+        },
+        {
+          "ba": 0.5487933634992458,
+          "balanced_nll": 0.6868155565020544,
+          "name": "PEER2-FIXED",
+          "token_discordance": 197,
+          "vsFRESH": {
+            "delta": -0.013876319758672706,
+            "harms": [
+              6,
+              36
+            ],
+            "lower": -0.06411667583929555,
+            "repairs": [
+              35,
+              6
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.032202111613876316,
+            "harms": [
+              5,
+              70
+            ],
+            "lower": -0.07811834823329075,
+            "repairs": [
+              67,
+              5
+            ]
+          }
+        },
+        {
+          "ba": 0.5829562594268476,
+          "balanced_nll": 0.677151454812035,
+          "name": "PEER2-MATCH",
+          "token_discordance": 197,
+          "vsFRESH": {
+            "delta": 0.020286576168929114,
+            "harms": [
+              13,
+              3
+            ],
+            "lower": -0.00006024822267743091,
+            "repairs": [
+              6,
+              16
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0019607843137254832,
+            "harms": [
+              0,
+              22
+            ],
+            "lower": -0.018112674362674372,
+            "repairs": [
+              26,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5101809954751131,
+          "balanced_nll": 0.6972391381295016,
+          "name": "ALL-FIXED",
+          "token_discordance": 271,
+          "vsFRESH": {
+            "delta": -0.05248868778280543,
+            "harms": [
+              51,
+              45
+            ],
+            "lower": -0.12655714027802853,
+            "repairs": [
+              42,
+              35
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.07081447963800905,
+            "harms": [
+              47,
+              68
+            ],
+            "lower": -0.1295995670995671,
+            "repairs": [
+              71,
+              23
+            ]
+          }
+        },
+        {
+          "ba": 0.5871794871794872,
+          "balanced_nll": 0.6778364352126514,
+          "name": "ALL-MATCH",
+          "token_discordance": 271,
+          "vsFRESH": {
+            "delta": 0.024509803921568627,
+            "harms": [
+              22,
+              27
+            ],
+            "lower": -0.03482347270755513,
+            "repairs": [
+              35,
+              24
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0061840120663649994,
+            "harms": [
+              0,
+              38
+            ],
+            "lower": -0.036532994616826964,
+            "repairs": [
+              46,
+              0
+            ]
+          }
+        }
+      ],
+      "test": 365,
+      "train": 362
+    },
+    {
+      "asset": "LTC",
+      "classes": [
+        185,
+        180
+      ],
+      "hi": 2020,
+      "lo": 2019,
+      "peers": [
+        "BTC",
+        "ETH",
+        "XRP"
+      ],
+      "results": [
+        {
+          "ba": 0.5370870870870871,
+          "balanced_nll": 0.6914492559877502,
+          "name": "LAST",
+          "token_discordance": 0,
+          "vsFRESH": {
+            "delta": 0.006231231231231229,
+            "harms": [
+              16,
+              6
+            ],
+            "lower": -0.01468375759764097,
+            "repairs": [
+              7,
+              17
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5308558558558558,
+          "balanced_nll": 0.708254790048791,
+          "name": "FRESH",
+          "token_discordance": 0,
+          "vsFRESH": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.006231231231231229,
+            "harms": [
+              7,
+              17
+            ],
+            "lower": -0.026876876876876878,
+            "repairs": [
+              16,
+              6
+            ]
+          }
+        },
+        {
+          "ba": 0.5252252252252252,
+          "balanced_nll": 0.7205598010008651,
+          "name": "PEER0-FIXED",
+          "token_discordance": 187,
+          "vsFRESH": {
+            "delta": -0.00563063063063063,
+            "harms": [
+              4,
+              10
+            ],
+            "lower": -0.02359690016346794,
+            "repairs": [
+              5,
+              7
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.011861861861861861,
+            "harms": [
+              4,
+              17
+            ],
+            "lower": -0.028871628131021194,
+            "repairs": [
+              14,
+              3
+            ]
+          }
+        },
+        {
+          "ba": 0.5252252252252252,
+          "balanced_nll": 0.7005069660642553,
+          "name": "PEER0-MATCH",
+          "token_discordance": 187,
+          "vsFRESH": {
+            "delta": -0.00563063063063063,
+            "harms": [
+              4,
+              10
+            ],
+            "lower": -0.02359690016346794,
+            "repairs": [
+              5,
+              7
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.011861861861861861,
+            "harms": [
+              4,
+              17
+            ],
+            "lower": -0.028871628131021194,
+            "repairs": [
+              14,
+              3
+            ]
+          }
+        },
+        {
+          "ba": 0.5112612612612613,
+          "balanced_nll": 0.7283772548532192,
+          "name": "PEER1-FIXED",
+          "token_discordance": 207,
+          "vsFRESH": {
+            "delta": -0.019594594594594596,
+            "harms": [
+              6,
+              13
+            ],
+            "lower": -0.040145539044823576,
+            "repairs": [
+              8,
+              4
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.02582582582582582,
+            "harms": [
+              7,
+              23
+            ],
+            "lower": -0.055488721804511275,
+            "repairs": [
+              18,
+              3
+            ]
+          }
+        },
+        {
+          "ba": 0.5112612612612613,
+          "balanced_nll": 0.7203156852088224,
+          "name": "PEER1-MATCH",
+          "token_discordance": 207,
+          "vsFRESH": {
+            "delta": -0.019594594594594596,
+            "harms": [
+              6,
+              13
+            ],
+            "lower": -0.040145539044823576,
+            "repairs": [
+              8,
+              4
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.02582582582582582,
+            "harms": [
+              7,
+              23
+            ],
+            "lower": -0.055488721804511275,
+            "repairs": [
+              18,
+              3
+            ]
+          }
+        },
+        {
+          "ba": 0.5551801801801802,
+          "balanced_nll": 0.7103402118326745,
+          "name": "PEER2-FIXED",
+          "token_discordance": 211,
+          "vsFRESH": {
+            "delta": 0.024324324324324326,
+            "harms": [
+              2,
+              11
+            ],
+            "lower": 0.00962406015037594,
+            "repairs": [
+              11,
+              11
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.018093093093093097,
+            "harms": [
+              4,
+              16
+            ],
+            "lower": -0.004223227752639516,
+            "repairs": [
+              22,
+              5
+            ]
+          }
+        },
+        {
+          "ba": 0.5215465465465465,
+          "balanced_nll": 0.7056437117521484,
+          "name": "PEER2-MATCH",
+          "token_discordance": 211,
+          "vsFRESH": {
+            "delta": -0.009309309309309316,
+            "harms": [
+              35,
+              11
+            ],
+            "lower": -0.040936992236865866,
+            "repairs": [
+              11,
+              31
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.015540540540540541,
+            "harms": [
+              37,
+              16
+            ],
+            "lower": -0.05412371134020619,
+            "repairs": [
+              22,
+              25
+            ]
+          }
+        },
+        {
+          "ba": 0.48948948948948945,
+          "balanced_nll": 0.7967338363382215,
+          "name": "ALL-FIXED",
+          "token_discordance": 281,
+          "vsFRESH": {
+            "delta": -0.04136636636636637,
+            "harms": [
+              46,
+              52
+            ],
+            "lower": -0.09038911907764366,
+            "repairs": [
+              42,
+              41
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.047597597597597595,
+            "harms": [
+              39,
+              56
+            ],
+            "lower": -0.09568846454092356,
+            "repairs": [
+              44,
+              34
+            ]
+          }
+        },
+        {
+          "ba": 0.5113363363363364,
+          "balanced_nll": 0.7095244213752712,
+          "name": "ALL-MATCH",
+          "token_discordance": 281,
+          "vsFRESH": {
+            "delta": -0.01951951951951952,
+            "harms": [
+              14,
+              21
+            ],
+            "lower": -0.04436936936936937,
+            "repairs": [
+              15,
+              13
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.02575075075075075,
+            "harms": [
+              0,
+              19
+            ],
+            "lower": -0.04734643586969587,
+            "repairs": [
+              10,
+              0
+            ]
+          }
+        }
+      ],
+      "test": 365,
+      "train": 362
+    },
+    {
+      "asset": "BTC",
+      "classes": [
+        333,
+        398
+      ],
+      "hi": 2022,
+      "lo": 2020,
+      "peers": [
+        "ETH",
+        "XRP",
+        "LTC"
+      ],
+      "results": [
+        {
+          "ba": 0.573618844975629,
+          "balanced_nll": 0.6857622887182633,
+          "name": "LAST",
+          "token_discordance": 0,
+          "vsFRESH": {
+            "delta": -0.01648633558181297,
+            "harms": [
+              16,
+              0
+            ],
+            "lower": -0.02717869384536051,
+            "repairs": [
+              0,
+              6
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5901051805574419,
+          "balanced_nll": 0.6869776312776633,
+          "name": "FRESH",
+          "token_discordance": 0,
+          "vsFRESH": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.01648633558181297,
+            "harms": [
+              0,
+              6
+            ],
+            "lower": 0.007248694169065132,
+            "repairs": [
+              16,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5765614861092248,
+          "balanced_nll": 0.6998424899011222,
+          "name": "PEER0-FIXED",
+          "token_discordance": 399,
+          "vsFRESH": {
+            "delta": -0.013543694448217061,
+            "harms": [
+              8,
+              6
+            ],
+            "lower": -0.024239693624690244,
+            "repairs": [
+              4,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.002942641133595908,
+            "harms": [
+              0,
+              12
+            ],
+            "lower": -0.006860307414104884,
+            "repairs": [
+              12,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5200325954094798,
+          "balanced_nll": 0.6942437786052832,
+          "name": "PEER0-MATCH",
+          "token_discordance": 399,
+          "vsFRESH": {
+            "delta": -0.07007258514796202,
+            "harms": [
+              18,
+              116
+            ],
+            "lower": -0.10303617571059433,
+            "repairs": [
+              55,
+              16
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.05358624956614906,
+            "harms": [
+              10,
+              122
+            ],
+            "lower": -0.08530589123867069,
+            "repairs": [
+              63,
+              16
+            ]
+          }
+        },
+        {
+          "ba": 0.580085110235864,
+          "balanced_nll": 0.6945137350806744,
+          "name": "PEER1-FIXED",
+          "token_discordance": 413,
+          "vsFRESH": {
+            "delta": -0.010020070321577859,
+            "harms": [
+              6,
+              3
+            ],
+            "lower": -0.018253349135150542,
+            "repairs": [
+              1,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.006466265260235108,
+            "harms": [
+              0,
+              8
+            ],
+            "lower": -0.0016654078549848943,
+            "repairs": [
+              11,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5835181915583926,
+          "balanced_nll": 0.6826510735029747,
+          "name": "PEER1-MATCH",
+          "token_discordance": 413,
+          "vsFRESH": {
+            "delta": -0.0065869889990493,
+            "harms": [
+              8,
+              29
+            ],
+            "lower": -0.024535679374389052,
+            "repairs": [
+              17,
+              13
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.009899346582763667,
+            "harms": [
+              8,
+              35
+            ],
+            "lower": -0.010771489993036003,
+            "repairs": [
+              33,
+              13
+            ]
+          }
+        },
+        {
+          "ba": 0.5788288288288288,
+          "balanced_nll": 0.6972724556723379,
+          "name": "PEER2-FIXED",
+          "token_discordance": 387,
+          "vsFRESH": {
+            "delta": -0.011276351728613035,
+            "harms": [
+              8,
+              4
+            ],
+            "lower": -0.021296422050190895,
+            "repairs": [
+              3,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.005209983853199932,
+            "harms": [
+              0,
+              9
+            ],
+            "lower": -0.003921627777191211,
+            "repairs": [
+              11,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5833936952027404,
+          "balanced_nll": 0.6858401280650576,
+          "name": "PEER2-MATCH",
+          "token_discordance": 387,
+          "vsFRESH": {
+            "delta": -0.0067114853547014346,
+            "harms": [
+              30,
+              28
+            ],
+            "lower": -0.029361808134794817,
+            "repairs": [
+              18,
+              37
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.009774850227111533,
+            "harms": [
+              22,
+              29
+            ],
+            "lower": -0.013597385464140082,
+            "repairs": [
+              26,
+              32
+            ]
+          }
+        },
+        {
+          "ba": 0.532565228545128,
+          "balanced_nll": 0.7120829493826919,
+          "name": "ALL-FIXED",
+          "token_discordance": 545,
+          "vsFRESH": {
+            "delta": -0.05753995201231382,
+            "harms": [
+              10,
+              97
+            ],
+            "lower": -0.08352562181600239,
+            "repairs": [
+              52,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.04105361643050086,
+            "harms": [
+              0,
+              102
+            ],
+            "lower": -0.06747252747252747,
+            "repairs": [
+              58,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5469049451461512,
+          "balanced_nll": 0.6858249017010258,
+          "name": "ALL-MATCH",
+          "token_discordance": 545,
+          "vsFRESH": {
+            "delta": -0.043200235411290686,
+            "harms": [
+              30,
+              110
+            ],
+            "lower": -0.08312695124879922,
+            "repairs": [
+              69,
+              29
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.026713899829477722,
+            "harms": [
+              26,
+              116
+            ],
+            "lower": -0.0661764705882353,
+            "repairs": [
+              81,
+              29
+            ]
+          }
+        }
+      ],
+      "test": 731,
+      "train": 727
+    },
+    {
+      "asset": "ETH",
+      "classes": [
+        329,
+        402
+      ],
+      "hi": 2022,
+      "lo": 2020,
+      "peers": [
+        "BTC",
+        "XRP",
+        "LTC"
+      ],
+      "results": [
+        {
+          "ba": 0.5527075866866277,
+          "balanced_nll": 0.6877367242012791,
+          "name": "LAST",
+          "token_discordance": 0,
+          "vsFRESH": {
+            "delta": -0.00235524505133905,
+            "harms": [
+              0,
+              19
+            ],
+            "lower": -0.013356812845565402,
+            "repairs": [
+              14,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5550628317379667,
+          "balanced_nll": 0.6884365528270897,
+          "name": "FRESH",
+          "token_discordance": 0,
+          "vsFRESH": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.00235524505133905,
+            "harms": [
+              14,
+              0
+            ],
+            "lower": -0.007977516189553955,
+            "repairs": [
+              0,
+              19
+            ]
+          }
+        },
+        {
+          "ba": 0.5625292987947799,
+          "balanced_nll": 0.6877687264574148,
+          "name": "PEER0-FIXED",
+          "token_discordance": 415,
+          "vsFRESH": {
+            "delta": 0.007466467056813199,
+            "harms": [
+              16,
+              10
+            ],
+            "lower": -0.007454007982953693,
+            "repairs": [
+              7,
+              27
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.009821712108152247,
+            "harms": [
+              23,
+              0
+            ],
+            "lower": -0.005981650275845525,
+            "repairs": [
+              0,
+              36
+            ]
+          }
+        },
+        {
+          "ba": 0.5527038061969787,
+          "balanced_nll": 0.6905796501611843,
+          "name": "PEER0-MATCH",
+          "token_discordance": 415,
+          "vsFRESH": {
+            "delta": -0.0023590255409880675,
+            "harms": [
+              0,
+              30
+            ],
+            "lower": -0.016200863440127247,
+            "repairs": [
+              23,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.00000378048964901935,
+            "harms": [
+              0,
+              11
+            ],
+            "lower": -0.009350939270148368,
+            "repairs": [
+              9,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5495395363607494,
+          "balanced_nll": 0.6901299614531071,
+          "name": "PEER1-FIXED",
+          "token_discordance": 413,
+          "vsFRESH": {
+            "delta": -0.005523295377217257,
+            "harms": [
+              16,
+              8
+            ],
+            "lower": -0.01961696078876136,
+            "repairs": [
+              5,
+              17
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.003168050325878205,
+            "harms": [
+              25,
+              0
+            ],
+            "lower": -0.018894464720194647,
+            "repairs": [
+              0,
+              28
+            ]
+          }
+        },
+        {
+          "ba": 0.5535355139197629,
+          "balanced_nll": 0.6887228741634751,
+          "name": "PEER1-MATCH",
+          "token_discordance": 413,
+          "vsFRESH": {
+            "delta": -0.001527317818203814,
+            "harms": [
+              16,
+              39
+            ],
+            "lower": -0.021839888702384732,
+            "repairs": [
+              33,
+              17
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0008279272331352355,
+            "harms": [
+              25,
+              31
+            ],
+            "lower": -0.0201566301703163,
+            "repairs": [
+              28,
+              28
+            ]
+          }
+        },
+        {
+          "ba": 0.5487116091276142,
+          "balanced_nll": 0.6903231261915015,
+          "name": "PEER2-FIXED",
+          "token_discordance": 387,
+          "vsFRESH": {
+            "delta": -0.006351222610352493,
+            "harms": [
+              19,
+              7
+            ],
+            "lower": -0.02244582043343653,
+            "repairs": [
+              5,
+              19
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.003995977559013444,
+            "harms": [
+              28,
+              0
+            ],
+            "lower": -0.02052810386143719,
+            "repairs": [
+              0,
+              31
+            ]
+          }
+        },
+        {
+          "ba": 0.5614216153276173,
+          "balanced_nll": 0.6853048041262682,
+          "name": "PEER2-MATCH",
+          "token_discordance": 387,
+          "vsFRESH": {
+            "delta": 0.006358783589650532,
+            "harms": [
+              19,
+              9
+            ],
+            "lower": -0.01354731766124171,
+            "repairs": [
+              15,
+              19
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.008714028640989583,
+            "harms": [
+              28,
+              2
+            ],
+            "lower": -0.011086173914353278,
+            "repairs": [
+              10,
+              31
+            ]
+          }
+        },
+        {
+          "ba": 0.5477438037774653,
+          "balanced_nll": 0.6922732082323775,
+          "name": "ALL-FIXED",
+          "token_discordance": 558,
+          "vsFRESH": {
+            "delta": -0.007319027960501443,
+            "harms": [
+              26,
+              19
+            ],
+            "lower": -0.02454780361757106,
+            "repairs": [
+              13,
+              29
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.004963782909162391,
+            "harms": [
+              27,
+              0
+            ],
+            "lower": -0.020432281138236662,
+            "repairs": [
+              0,
+              29
+            ]
+          }
+        },
+        {
+          "ba": 0.5372151401049464,
+          "balanced_nll": 0.6907201060082879,
+          "name": "ALL-MATCH",
+          "token_discordance": 558,
+          "vsFRESH": {
+            "delta": -0.017847691633020316,
+            "harms": [
+              26,
+              102
+            ],
+            "lower": -0.049917081260364836,
+            "repairs": [
+              74,
+              29
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.015492446581681259,
+            "harms": [
+              27,
+              83
+            ],
+            "lower": -0.04896021699819169,
+            "repairs": [
+              61,
+              29
+            ]
+          }
+        }
+      ],
+      "test": 731,
+      "train": 727
+    },
+    {
+      "asset": "XRP",
+      "classes": [
+        345,
+        386
+      ],
+      "hi": 2022,
+      "lo": 2020,
+      "peers": [
+        "BTC",
+        "ETH",
+        "LTC"
+      ],
+      "results": [
+        {
+          "ba": 0.566839378238342,
+          "balanced_nll": 0.6844499281318479,
+          "name": "LAST",
+          "token_discordance": 0,
+          "vsFRESH": {
+            "delta": -0.003450476834121797,
+            "harms": [
+              34,
+              21
+            ],
+            "lower": -0.026278772378516627,
+            "repairs": [
+              20,
+              34
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5702898550724638,
+          "balanced_nll": 0.6845181074442126,
+          "name": "FRESH",
+          "token_discordance": 0,
+          "vsFRESH": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.003450476834121797,
+            "harms": [
+              20,
+              34
+            ],
+            "lower": -0.0189278951639566,
+            "repairs": [
+              34,
+              21
+            ]
+          }
+        },
+        {
+          "ba": 0.5487947735976572,
+          "balanced_nll": 0.6926414346597528,
+          "name": "PEER0-FIXED",
+          "token_discordance": 415,
+          "vsFRESH": {
+            "delta": -0.021495081474806638,
+            "harms": [
+              23,
+              29
+            ],
+            "lower": -0.04269008488351093,
+            "repairs": [
+              18,
+              18
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.018044604640684837,
+            "harms": [
+              29,
+              46
+            ],
+            "lower": -0.04385663443767279,
+            "repairs": [
+              38,
+              22
+            ]
+          }
+        },
+        {
+          "ba": 0.5816400090110385,
+          "balanced_nll": 0.6861278246089743,
+          "name": "PEER0-MATCH",
+          "token_discordance": 415,
+          "vsFRESH": {
+            "delta": 0.011350153938574754,
+            "harms": [
+              21,
+              20
+            ],
+            "lower": -0.00985142118863049,
+            "repairs": [
+              19,
+              31
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.014800630772696553,
+            "harms": [
+              4,
+              10
+            ],
+            "lower": 0.0024720065017157303,
+            "repairs": [
+              16,
+              8
+            ]
+          }
+        },
+        {
+          "ba": 0.5423819178493655,
+          "balanced_nll": 0.6938360173312212,
+          "name": "PEER1-FIXED",
+          "token_discordance": 399,
+          "vsFRESH": {
+            "delta": -0.027907937223098297,
+            "harms": [
+              28,
+              28
+            ],
+            "lower": -0.04798478859743682,
+            "repairs": [
+              15,
+              21
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.024457460388976494,
+            "harms": [
+              35,
+              42
+            ],
+            "lower": -0.04821348314606741,
+            "repairs": [
+              36,
+              22
+            ]
+          }
+        },
+        {
+          "ba": 0.5850003754599384,
+          "balanced_nll": 0.6859148863363924,
+          "name": "PEER1-MATCH",
+          "token_discordance": 399,
+          "vsFRESH": {
+            "delta": 0.014710520387474658,
+            "harms": [
+              16,
+              17
+            ],
+            "lower": -0.0058309037900874635,
+            "repairs": [
+              19,
+              25
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.018160997221596458,
+            "harms": [
+              3,
+              15
+            ],
+            "lower": 0.004262594027809437,
+            "repairs": [
+              20,
+              10
+            ]
+          }
+        },
+        {
+          "ba": 0.5618382518585268,
+          "balanced_nll": 0.6866707349582972,
+          "name": "PEER2-FIXED",
+          "token_discordance": 387,
+          "vsFRESH": {
+            "delta": -0.008451603213937073,
+            "harms": [
+              17,
+              24
+            ],
+            "lower": -0.0234375,
+            "repairs": [
+              21,
+              13
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0050011263798152746,
+            "harms": [
+              23,
+              45
+            ],
+            "lower": -0.026166870387975917,
+            "repairs": [
+              41,
+              21
+            ]
+          }
+        },
+        {
+          "ba": 0.5750732146879929,
+          "balanced_nll": 0.6809434111354091,
+          "name": "PEER2-MATCH",
+          "token_discordance": 387,
+          "vsFRESH": {
+            "delta": 0.0047833596155290245,
+            "harms": [
+              25,
+              18
+            ],
+            "lower": -0.015688054126224517,
+            "repairs": [
+              14,
+              34
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.008233836449650821,
+            "harms": [
+              10,
+              8
+            ],
+            "lower": -0.005760785911539681,
+            "repairs": [
+              13,
+              11
+            ]
+          }
+        },
+        {
+          "ba": 0.5139633551100098,
+          "balanced_nll": 0.6995282840930619,
+          "name": "ALL-FIXED",
+          "token_discordance": 539,
+          "vsFRESH": {
+            "delta": -0.056326499962454,
+            "harms": [
+              45,
+              121
+            ],
+            "lower": -0.09223180422611522,
+            "repairs": [
+              83,
+              35
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.052876023128332214,
+            "harms": [
+              36,
+              123
+            ],
+            "lower": -0.09073216915632232,
+            "repairs": [
+              88,
+              24
+            ]
+          }
+        },
+        {
+          "ba": 0.5420252309078621,
+          "balanced_nll": 0.6941458436885636,
+          "name": "ALL-MATCH",
+          "token_discordance": 539,
+          "vsFRESH": {
+            "delta": -0.028264624164601626,
+            "harms": [
+              15,
+              101
+            ],
+            "lower": -0.05678635090399796,
+            "repairs": [
+              67,
+              21
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.024814147330479833,
+            "harms": [
+              0,
+              93
+            ],
+            "lower": -0.05095907928388747,
+            "repairs": [
+              66,
+              0
+            ]
+          }
+        }
+      ],
+      "test": 731,
+      "train": 727
+    },
+    {
+      "asset": "LTC",
+      "classes": [
+        345,
+        386
+      ],
+      "hi": 2022,
+      "lo": 2020,
+      "peers": [
+        "BTC",
+        "ETH",
+        "XRP"
+      ],
+      "results": [
+        {
+          "ba": 0.5324547570774198,
+          "balanced_nll": 0.6914315863214263,
+          "name": "LAST",
+          "token_discordance": 0,
+          "vsFRESH": {
+            "delta": 0.017120973192160396,
+            "harms": [
+              39,
+              28
+            ],
+            "lower": -0.002546473134708429,
+            "repairs": [
+              24,
+              58
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5153337838852594,
+          "balanced_nll": 0.6943648960544471,
+          "name": "FRESH",
+          "token_discordance": 0,
+          "vsFRESH": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.017120973192160396,
+            "harms": [
+              24,
+              58
+            ],
+            "lower": -0.036625383719699374,
+            "repairs": [
+              39,
+              28
+            ]
+          }
+        },
+        {
+          "ba": 0.5177592550874821,
+          "balanced_nll": 0.6957817186675441,
+          "name": "PEER0-FIXED",
+          "token_discordance": 415,
+          "vsFRESH": {
+            "delta": 0.002425471202222723,
+            "harms": [
+              35,
+              86
+            ],
+            "lower": -0.02340153452685422,
+            "repairs": [
+              76,
+              42
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.014695501989937673,
+            "harms": [
+              21,
+              104
+            ],
+            "lower": -0.04234132368460727,
+            "repairs": [
+              77,
+              30
+            ]
+          }
+        },
+        {
+          "ba": 0.5388676128257115,
+          "balanced_nll": 0.6940455657343514,
+          "name": "PEER0-MATCH",
+          "token_discordance": 415,
+          "vsFRESH": {
+            "delta": 0.023533828940452056,
+            "harms": [
+              29,
+              16
+            ],
+            "lower": 0.003551851017496433,
+            "repairs": [
+              22,
+              42
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.006412855748291657,
+            "harms": [
+              21,
+              34
+            ],
+            "lower": -0.012880500301386377,
+            "repairs": [
+              29,
+              30
+            ]
+          }
+        },
+        {
+          "ba": 0.5083201922354885,
+          "balanced_nll": 0.6924784073086043,
+          "name": "PEER1-FIXED",
+          "token_discordance": 399,
+          "vsFRESH": {
+            "delta": -0.007013591649770973,
+            "harms": [
+              31,
+              92
+            ],
+            "lower": -0.03815552891818998,
+            "repairs": [
+              78,
+              34
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.02413456484193137,
+            "harms": [
+              24,
+              113
+            ],
+            "lower": -0.057615794610014245,
+            "repairs": [
+              86,
+              25
+            ]
+          }
+        },
+        {
+          "ba": 0.5301081324622663,
+          "balanced_nll": 0.6961237531315502,
+          "name": "PEER1-MATCH",
+          "token_discordance": 399,
+          "vsFRESH": {
+            "delta": 0.01477434857700683,
+            "harms": [
+              30,
+              22
+            ],
+            "lower": -0.0071520773294908736,
+            "repairs": [
+              25,
+              39
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.002346624615153564,
+            "harms": [
+              24,
+              35
+            ],
+            "lower": -0.025184895088041694,
+            "repairs": [
+              34,
+              22
+            ]
+          }
+        },
+        {
+          "ba": 0.5113726815348802,
+          "balanced_nll": 0.6941341032030913,
+          "name": "PEER2-FIXED",
+          "token_discordance": 413,
+          "vsFRESH": {
+            "delta": -0.003961102350379206,
+            "harms": [
+              26,
+              89
+            ],
+            "lower": -0.03905014384913164,
+            "repairs": [
+              76,
+              30
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.021082075542539602,
+            "harms": [
+              24,
+              111
+            ],
+            "lower": -0.056149732620320844,
+            "repairs": [
+              89,
+              22
+            ]
+          }
+        },
+        {
+          "ba": 0.530134414657956,
+          "balanced_nll": 0.6949441148842375,
+          "name": "PEER2-MATCH",
+          "token_discordance": 413,
+          "vsFRESH": {
+            "delta": 0.014800630772696553,
+            "harms": [
+              15,
+              36
+            ],
+            "lower": -0.006744617780040122,
+            "repairs": [
+              27,
+              34
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0023203424194638417,
+            "harms": [
+              8,
+              36
+            ],
+            "lower": -0.021390374331550804,
+            "repairs": [
+              35,
+              4
+            ]
+          }
+        },
+        {
+          "ba": 0.47626717729218293,
+          "balanced_nll": 0.7302320694161968,
+          "name": "ALL-FIXED",
+          "token_discordance": 550,
+          "vsFRESH": {
+            "delta": -0.03906660659307652,
+            "harms": [
+              114,
+              98
+            ],
+            "lower": -0.08228900255754475,
+            "repairs": [
+              79,
+              107
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.05618757978523692,
+            "harms": [
+              104,
+              112
+            ],
+            "lower": -0.10002697963037907,
+            "repairs": [
+              84,
+              91
+            ]
+          }
+        },
+        {
+          "ba": 0.5366861905834648,
+          "balanced_nll": 0.6939661927102427,
+          "name": "ALL-MATCH",
+          "token_discordance": 550,
+          "vsFRESH": {
+            "delta": 0.021352406698205297,
+            "harms": [
+              55,
+              21
+            ],
+            "lower": -0.004565901934322991,
+            "repairs": [
+              17,
+              80
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.004231433506044907,
+            "harms": [
+              23,
+              0
+            ],
+            "lower": -0.01009113119594706,
+            "repairs": [
+              0,
+              29
+            ]
+          }
+        }
+      ],
+      "test": 731,
+      "train": 727
+    }
+  ]
+}
