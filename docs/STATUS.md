@@ -1043,6 +1043,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 27 décembre 2026 · Transport H+1 de pondération par amplitude
 - [45 fits,90 évaluations](../results/experiments/20261227_h1_label_amplitude_transport/REPORT.md), trois TRAIN 8751/4335/4335, quinze LAST exactement mêmes directions (54,903/57,119 %). Contrastes tous fortement négatifs, max−11,759 pp ; aucun BAG/WORD avec bornes positives simultanées vs uniforme et rotation. **170 lots,5030 ajustements (58 H+1,112 autres),968 synthétiques précédents,1010 rapports**, réserve fermée.
 
+### 27 décembre 2026 · Mélange causal par amplitude future prédite
+- [12 fits,42 évaluations causales +6 diagnostics oracle](../results/experiments/20261227_d1_causal_amplitude_mixture/REPORT.md), G BA56,674 % récent ; MIX/HARD53,598 vs LAST57,362 %,262 changements, borne−6,769pp, même ORACLE-G non causal54,637. En2018 G67,019 % mais MIX51,614 vs LAST55,632. Relation conditionnelle non transportée, pas seulement détecteur. **171 lots,5078 ajustements/rejeux (58 H+1,113 autres),968 synthétiques précédents,1010 rapports**. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
