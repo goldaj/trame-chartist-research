@@ -1,0 +1,9 @@
+# Préenregistrement : où se trouve le gain de perte du token bougie ?
+
+Analyse d'attribution du lot `20261227_grammar_d1_ordered_candle_token` : mêmes données, six fenêtres, codes et ajustements, pas de nouveau choix de grammaire après résultat. La réduction de NLL du token complet pourrait porter principalement sur la description des extrêmes conditionnellement au sens, plutôt que sur le sens.
+
+- Source identique, CSV Bitstamp D1 épinglé `17f987a290a2470940c07cc83e5f6fa05072f56a`, blob `a8f2da91cb00fce75117ba5bf000384f240abd56`, seules lignes 1–3654 2012–21, FNV64 `8bc16902c74ab2e0`. Aucun prix individuel publié. Réserve fermée.
+- Rejouer sans changement six estimateurs de distribution jointe produit/masque/joint, statique ou conditionnel. Six fenêtres fixes 2015–19 et 2020/21. Exactitude des métrriques antérieures à la précision flottante (<1e-12).
+- Décomposer pour chaque origine `−log p(token) = −log p(direction) −log p(token | direction)`, où direction = signe close strictement positif. Dans les bras non masqués, les états impossibles font partie de la distribution avant conditionnement; ils sont exclus uniquement pour les bras masqués. Valider identité et normalisation, pas de changement de cible.
+- Comparaison a priori : MASK-CURRENT et JOINT-CURRENT contre PRODUCT-CURRENT ; statiques contre PRODUCT-ROOT. 36 replays de modèles + 6 replays LAST pour métriques existantes, 24 comparaisons d'attribution. Pour chaque composante, gain moyen et borne descriptive 5% bootstrap blocs 30 jours, mêmes 1000 tirages/graine 20261227+année TEST. Dispersion des gains signée, fraction du gain complet si positif (peut dépasser 100% ou être négative). Deux exécutions identiques, budget monothread 60 s.
+- Résultat informatif si réduction jointe essentiellement conditionnelle malgré gain direction non confirmé. Aucune promotion ni nouveau backtest indépendant. TWIN descriptif uniquement.
