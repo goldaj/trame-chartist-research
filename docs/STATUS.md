@@ -1002,6 +1002,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [72 ajustements](../results/experiments/20261227_d1_disjoint_training_stride/REPORT.md), stride9, N283/323 : **4/9 phases 2019 et3/9 2020/21 inversent LAST** ; récent57,362→42,638 sur mêmes731 dates, CONTIG/RANDOM aussi. WORD phase47,624–51,519 % ; aucune borne positive vs LAST-FULL. Non-chevauchement des rendements ≠ indépendance. **162 lots, 4454 ajustements (56 H+1, 106 autres), 968 synthétiques précédents, 930 rapports**, aucune promotion.
 
+### 27 décembre 2026 · Borne de faisabilité pour activation rare
+
+- [115600 masques, 2414916 actions exactes](../research/glass_ceiling/20261227_activation_support_upper_bound/REPORT.md) : ΔBA≤½Σ min(a_k,e_k)/n_k si aucune modification hors masque. Minimum de réparations parfaites pour60 : COUNT J1 7, H1 72/42. Filtre de faisabilité TRAIN, pas de signal prouvé. Total marché **162 lots, 4454 ajustements**, 968 synthétiques précédents, 930 rapports.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
