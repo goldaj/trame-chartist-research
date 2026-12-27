@@ -994,6 +994,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [15 fits/rejeux](../results/experiments/20261227_h1_adjacent_era_word_transport/REPORT.md), 1454 TRAIN ancien/proche, WORD51,121/50,308 %, FULL18 53,724, FULLPLUS53,695 vs LAST57,119 exactement tous menus. Proximité et ajout TRAIN n'améliorent pas direction. **160 lots, 4318 ajustements (56 H+1, 104 autres), 968 synthétiques précédents, 930 rapports**, aucune promotion.
 
+### 27 décembre 2026 · Rotations des rangs transversaux
+
+- [64 ajustements](../results/experiments/20261227_world_d1_cross_section_rank_rotation/REPORT.md), BTC 543/731 changements de rang mais MOVE52,862/COUNT-MOVE54,859 vs COUNT59,011 ; trois autres cibles MOVE exact LAST. Aucun gain transporté. **161 lots, 4382 ajustements (56 H+1, 105 autres), 968 synthétiques précédents, 930 rapports**, aucune promotion.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
