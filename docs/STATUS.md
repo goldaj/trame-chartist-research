@@ -946,6 +946,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Positions 801–820](../research/glass_ceiling/historical_report_review_20261227/batch_041.md) : permutations compatibles ≠ probabilité du parcours intrabougie, inter-places et unité de compte confondues, ablation uniquement des coupes supplémentaires, jointure temporelle stricte. **870 rapports (50+820), 1151 restants.** 153 lots et 4121 ajustements inchangés.
 
+### 27 décembre 2026 · Prochain token de largeur du monde
+
+- [14 ajustements auxiliaires](../results/experiments/20261227_world_d1_breadth_next_token/REPORT.md) : compte des quatre actifs en hausse, CURRENT-K exact36,936 vs marginal29,412 % (borne +5,335 pp) ; groupe52,394 vs40,903, BA38,858 %, NLL K moins bonne. INDEP exact10,260 %. 2019 borne négative. Autre cible, pas BTC. **154 lots, 4135 ajustements (53 H+1, 101 autres), 968 synthétiques précédents, 870 rapports**, aucune promotion.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
