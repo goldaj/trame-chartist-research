@@ -1,0 +1,8 @@
+# Préenregistrement : transport H+1 de la grille marginalisée
+
+Famille J+1 `20261227_d1_phase_marginalized_grid_grammar`, mêmes règles, pas de variation de seuil après résultat. Tester si l'amélioration fragile de quatre corrections récentes se transporte à une autre fréquence et si la phase arbitraire change l'orientation horaire.
+
+- Seize archives Bitstamp natives H1 2018 TRAIN, août/septembre/novembre/décembre 2019 DEV, empreintes SHA-256 du lot bougie ordonnée H+1. Trois bougies t−1,t,t+1 contiguës, origine après clôture t ; aucun rendement à travers octobre absent. Cible strictement positive close(t+1)/close(t), égalité non-up. Support exact commun.
+- 14 bras LAST, EXACT-TERNARY, pour g=1/10/100 bp log : phase fixe 0 et0,5, HARD (|r|<g donne zéro), MIX (poids du signe min(1,|r|/g), reste zéro), KT +0,5 fractionnel par classe/alphabet fixe. Règle de décision comme J+1 ; égalité non-up. La cible future ne change jamais; une comparaison de label arrondi est seulement un diagnostic.
+- Fixture de franchissement exact sur 1000 phases uniformes, changements futurs et translation unité ; 14 ajustements, deux rejeux exacts, bootstrap 1000 blocs 24h séparément sur les deux segments DEV, graine20261227. BA et vs LAST/HARD/phases, bascules réparations dommages, masse zéro et tokens mixtes, divergence des vrais signes actuels et labels arrondis. Aucun prix brut publié.
+- Promotion seulement si gain vs LAST et HARD phase-indépendant, transporté, puis 60% borne ≥60% sur lot indépendant intact indisponible. CUT descriptif. Réserve fermée, attribution Bitstamp, budget monothread <60s.
