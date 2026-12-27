@@ -1,0 +1,145 @@
+{
+  "snapshot": "2e8db81b333f3fc7afa33aa2eb24cf7d0d4778a4",
+  "entries": [
+    {
+      "position": 201,
+      "path": "results/experiments/20261211_s3r_exotic_m1_inventory_matching/REPORT.md",
+      "blob": "33d1f4d70d6894e54048b70b91629c9e3f7eedf9",
+      "read": "documentaire uniquement",
+      "conclusion": "Divergence des files à expiration, même contexte et frontières nombreuses : le témoin histogramme sans frontière fait légèrement mieux ; famille voisine de l'annulation ordonnée."
+    },
+    {
+      "position": 202,
+      "path": "results/experiments/20261211_s3r_d1_h1_sixhour_coarsening/REPORT.md",
+      "blob": "f5e3400a0b09022da5c5cb6d782effd74f81df0d",
+      "read": "documentaire uniquement",
+      "conclusion": "Déphasage de regroupements porté à J+1 : sous histogramme et repère malgré support suffisant."
+    },
+    {
+      "position": 203,
+      "path": "results/experiments/20261211_s3r_exotic_m1_coarsening_frustration/REPORT.md",
+      "blob": "673a666f6cbd4ff91d83531c356d2c4ef5863b68",
+      "read": "documentaire uniquement",
+      "conclusion": "Coupe multi-échelle causalement stable et support fréquent, mais inférieure à la coupe fixe et au repère. Ce test n'exclut pas toute multi-échelle."
+    },
+    {
+      "position": 204,
+      "path": "results/experiments/20261211_s3r_d1_h1_sixhour_handover/REPORT.md",
+      "blob": "0ba74e152cd646fd2e4dd3bd3c4b4047bc645838",
+      "read": "documentaire uniquement",
+      "conclusion": "Relais prix-volume J+1 : Brier meilleur mais sens sous référence; volume signé de substitution."
+    },
+    {
+      "position": 205,
+      "path": "results/experiments/20261211_s3r_exotic_m1_quarter_handover/REPORT.md",
+      "blob": "e8ed516ad2e87c2e2810784d607201e7f02064ba",
+      "read": "documentaire uniquement",
+      "conclusion": "Relais H+1 : témoin volume retardé meilleur en brut; aucune preuve que le bon alignement soit utile."
+    },
+    {
+      "position": 206,
+      "path": "results/experiments/20261211_s3r_exotic_m1_two_quarter_opposition/REPORT.md",
+      "blob": "76bc8ba8133e0520b8a80cf6614faeb947a641e8",
+      "read": "documentaire uniquement",
+      "conclusion": "Opposition deux quarts : score presque identique malgré nombreuses décisions différentes, Brier légèrement meilleur; volume signé n'est pas flux agressif observé."
+    },
+    {
+      "position": 207,
+      "path": "results/experiments/20261211_s3r_d1_h1_conditional_density/REPORT.md",
+      "blob": "c61e9cb80b6816b3340e92036c9180fce6dec636",
+      "read": "documentaire uniquement",
+      "conclusion": "Densité générative quatre composantes J+1 converge mais perd face à une composante, Ridge et TWIN; capacité supplémentaire n'aide pas."
+    },
+    {
+      "position": 208,
+      "path": "results/experiments/20261211_s3r_d1_h1_extra_trees_capacity/REPORT.md",
+      "blob": "cb87798fd3807301c9df74e29c1550c51ba35e81",
+      "read": "documentaire uniquement",
+      "conclusion": "Forêt sur même représentation, profondeur/feuilles contrôlées : effet du nombre d'arbres et de la longueur d'historique non monotone. Pas de nouvelle règle de coupure."
+    },
+    {
+      "position": 209,
+      "path": "results/experiments/20261211_s3r_exotic_m1_conditional_density/REPORT.md",
+      "blob": "f7dc727e9d3a3de985c686f97f5032baddcd8687",
+      "read": "documentaire uniquement",
+      "conclusion": "Densités minute à taille contrôlée : quatre composantes et TRAIN long ne donnent pas de gain, une composante fait mieux; nombre de changements non synonyme de qualité."
+    },
+    {
+      "position": 210,
+      "path": "results/experiments/20261211_s3r_d1_marginal_alternation_joint_stall/REPORT.md",
+      "blob": "70747214a0954442a281028b4fa3dd5b26284ecf",
+      "read": "documentaire uniquement",
+      "conclusion": "Alternance conjointe portée à J+1 : les dernières lettres seules et la durée routée rivalisent ou font mieux, pas de signal établi."
+    },
+    {
+      "position": 211,
+      "path": "results/experiments/20261211_s3r_exotic_m1_extra_trees_capacity/REPORT.md",
+      "blob": "ea20c75286cc2208db2e6398a86e9a5307993025",
+      "read": "documentaire uniquement",
+      "conclusion": "Les arbres plus nombreux ou TRAIN plus long améliorent localement le score brut, pas la référence. Décodeur distinct d'une grammaire."
+    },
+    {
+      "position": 212,
+      "path": "results/experiments/20261211_s3r_exotic_marginal_alternation_joint_stall/REPORT.md",
+      "blob": "efffed3954f5f4b467d90fe0e9d0c4f15657e192",
+      "read": "documentaire uniquement",
+      "conclusion": "Alternance H+1 : couverture suffisante mais histogramme routé au même masque supérieur. La polarité ne justifie pas le traitement supplémentaire."
+    },
+    {
+      "position": 213,
+      "path": "results/experiments/20261211_s3r_d1_async_world_refresh_barrier/REPORT.md",
+      "blob": "e278bb7d410073fcd32f402d25c3a5e7ad87d162",
+      "read": "documentaire uniquement",
+      "conclusion": "Ancien score explicitement invalidé par horloge UTC et remplacé par le rejeu D1-1200. Deux échelles d'un marché ne constituent pas deux sources indépendantes."
+    },
+    {
+      "position": 214,
+      "path": "results/experiments/20261211_s3r_exotic_async_world_refresh_barrier/REPORT.md",
+      "blob": "738b06a5d6d29c9077f3a92f7e54e3310d554c06",
+      "read": "documentaire uniquement",
+      "conclusion": "Barrière de fraîcheur sur deux échelles du même BTC/USD Bitstamp : l'horloge seule rivalise voire fait mieux que les valeurs. Ni macro ni multi-actifs."
+    },
+    {
+      "position": 215,
+      "path": "results/experiments/20261211_s3r_d1_learned_causal_cut_policy/REPORT.md",
+      "blob": "0feff6d793c2ae74cb4b7a7fb130498cc086c5e3",
+      "read": "documentaire uniquement",
+      "conclusion": "Ancien score explicitement invalidé par horloge UTC et remplacé par D1-1200. Ne pas réutiliser le classement numérique antérieur."
+    },
+    {
+      "position": 216,
+      "path": "results/experiments/20261211_s3r_exotic_learned_causal_cut_policy/REPORT.md",
+      "blob": "5f34532f8e61bde0ae49fa1750d4228a758befd9",
+      "read": "documentaire uniquement",
+      "conclusion": "Politique de coupe suivante choisie avant lecture, validation par blocs et placebo à labels décalés. Elle bat quelques témoins faibles mais pas durée seule sur ses propres coupes, ni CUT."
+    },
+    {
+      "position": 217,
+      "path": "results/experiments/20261211_s3r_d1_cross_lag_joint_reconstruction/REPORT.md",
+      "blob": "9698e729d19e284ff408e1eb218f98cad34bb21b",
+      "read": "documentaire uniquement",
+      "conclusion": "Relations croisées J+1 : ambiguïté seule et durée peuvent rivaliser, égalité d'agrégat ne signifie pas mêmes décisions; routage exploratoire non promu."
+    },
+    {
+      "position": 218,
+      "path": "results/experiments/20261211_s3r_exotic_cross_lag_joint_reconstruction/REPORT.md",
+      "blob": "291f87a1fa49143b2abde9615d4f7ab43d58caa8",
+      "read": "documentaire uniquement",
+      "conclusion": "H1 relations croisées : ablations identiques en score arrondi et durée mieux; ne pas confondre reconstruction et information incrémentale."
+    },
+    {
+      "position": 219,
+      "path": "results/experiments/20261211_s3r_d1_paired_block_vote_phase/REPORT.md",
+      "blob": "4402a2cc6c1b2116a71b681962ed825205f43347",
+      "read": "documentaire uniquement",
+      "conclusion": "Vote de blocs J+1 : support TRAIN insuffisant, repère inchangé n'est pas un score candidat. Ne pas relâcher le seuil après observation."
+    },
+    {
+      "position": 220,
+      "path": "results/experiments/20261211_s3r_exotic_paired_block_vote_phase/REPORT.md",
+      "blob": "ab3d27018047dd68b58f903a3eedb8e1f7a8d497",
+      "read": "documentaire uniquement",
+      "conclusion": "Vote H+1 : mêmes décisions que durée seule ; deux colonnes de magnitudes exactement redondantes au premier signe opposé. Filtre robuste identique au témoin histogramme."
+    }
+  ]
+}
