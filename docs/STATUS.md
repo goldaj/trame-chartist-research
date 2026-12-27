@@ -1152,6 +1152,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 1101–1120)](../research/glass_ceiling/historical_report_review_20261227/batch_056.md) : ANTIPHON/OPENSEMANTICS décodeur nul modifie choix sans émission, BALLOTNEXT accuracy classe majoritaire, AGEMATCH choix des dates, SIMPSONCUT témoin arbitraire, XAUBROKERCLOCK grille/fraîcheur/droits. **1170 rapports lus (50 reprise +1120 historiques),851 chemins restent ;195 lots/6192 ajustements,968 synthétiques précédents inchangés.** Réserve fermée.
 
+### 28 décembre 2026 · Transport H+1 des excursions des pairs
+- [24 ajustements](../results/experiments/20261228_h1_peer_excursion_order_transport/REPORT.md),1424/1413 BTC/LTC/ETH. BTC PEER-ORDER55,286 vs COUNT55,723, borne−2,038, raw−0,354. PEER-DOM56,904 vs COUNT55,723, borne+.255 mais LAST56,977 supérieur. Aucun gain vs meilleur témoin. **196 lots,6216 ajustements (67 H+1,129 autres),968 synthétiques précédents,1170 rapports**, réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
