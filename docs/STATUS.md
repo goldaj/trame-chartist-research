@@ -46,6 +46,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Six bras aire/corde](../results/experiments/20261227_d1_chord_area_grammar/REPORT.md), 731 jours : AREA 52,391 %, END 53,200 %, LAST 57,362 %, témoin désaligné 46,646 %. Pas de gain contre le témoin simple. Total 15 lots, 132 bras/ajustements (5 H+1, 10 J+1). Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Suffixes hiérarchiques H+1
+
+- [Six bras figés/préquentiels](../results/experiments/20261227_h1_hierarchical_suffix_shrinkage/REPORT.md), 2910 heures DEV : LAST 56,004 %, MIX 55,460 %, HIER 53,619 %, ONLINE-HIER 54,382 % (+0,762 pp vs HIER, borne −0,108). ONLINE-LAST aucune décision modifiée. Aucune promotion. Total 16 lots, 138 bras/ajustements (6 H+1, 10 J+1). Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
