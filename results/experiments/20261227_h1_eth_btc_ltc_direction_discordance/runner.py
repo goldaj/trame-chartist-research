@@ -6,6 +6,7 @@ os.environ["MKL_NUM_THREADS"]="1"
 import numpy as np
 import datetime as dt, calendar, hashlib, json, math, sys
 from pathlib import Path
+from fractions import Fraction
 HASHES={
 "2018-01":"007da2f49530adc43801bb53ea8965a80b2ec1e8cd6bd140a719bc86e8233d31",
 "2018-02":"ebbca787208c4243d878d4e07c41ac4556ea3e5f58fa42bfc12672482a2e27be",

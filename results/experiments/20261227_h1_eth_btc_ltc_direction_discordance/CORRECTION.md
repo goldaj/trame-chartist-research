@@ -1,0 +1,1 @@
+Premier lancement arrêté pendant lecture des premières bougies, avant toute séparation ou fit (`NameError: Fraction`). Import standard explicite ajouté, aucune modification du calcul, des seuils, du support ou du protocole. Relance après correction pré-résultats.
