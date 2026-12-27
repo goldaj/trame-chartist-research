@@ -850,6 +850,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [56 ajustements](../results/experiments/20261227_world_d1_peer_factor_graph/REPORT.md) : COUNT BTC 59,011 % 2020/21, mêmes décisions prior projeté/plat ; 51,968 % 2019. STAR 57,325 %, FULL 57,193 %, PATH 56,032 % récemment. Aucun arbre ne dépasse LAST avec borne positive sur les huit couples, aucun transport robuste. **142 lots, 3673 ajustements (50 H+1, 92 J+1/alternatifs), 968 synthétiques, 770 rapports**, aucune promotion.
 
+### 27 décembre 2026 · Cohérence des marges de facteurs
+
+- [1600 scénarios synthétiques, 64 000 comparaisons](../research/glass_ceiling/20261227_factor_marginal_coherence/REPORT.md) : lissage demi-compte séparé des marges donne masse jusqu'à 1,20202, 2857 discordances avec marges projetées ; 3484 après renormalisation. Effet de masse de prior également, pas effet causal isolé. Le prochain modèle probabiliste doit construire des marges cohérentes. Total marché **142 lots, 3673 ajustements**, 968 synthétiques précédents inchangés (ce diagnostic séparé), 770 rapports lus. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
