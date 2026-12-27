@@ -78,6 +78,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [24 ajustements sur 4 cibles](../results/experiments/20261227_d1_anchor_multitarget_transport/REPORT.md), 731 jours chacune : décision LAST 31,50–35,07 % sur autre cible d'ancre pour les quatre actifs. Ancien diagnostic BTC RESID 65,42 % sur autre cible retombe à 34,58 % avec TRAIN 2018–19 ; instable. LTC LAG 55,68 % vs LAST 53,25 % (+2,43 pp, borne descriptive +0,24), pas de promotion. Total 23 lots, 208 bras/ajustements (9 H+1, 14 J+1). Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Routeur de profondeur de mémoire H+1
+
+- [Huit bras préquentiels](../results/experiments/20261227_h1_memory_horizon_router/REPORT.md), 2920 heures DEV : FULL/FIT 56,018 %, W1440 55,628 %, ROUTER 54,665 %, LAG 54,873 %. La mémoire complète domine le routeur 2024/2920 origines ; adaptation ne produit pas de gain. Total 24 lots, 216 bras/ajustements (10 H+1, 14 J+1). Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
