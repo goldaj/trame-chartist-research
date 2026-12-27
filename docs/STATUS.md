@@ -970,6 +970,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [48 ajustements](../results/experiments/20261227_d1_signed_price_volume_path_area/REPORT.md), 256 fixtures exactes : AREA54,046 vs LAST57,362 et PERM55,416 sur731 ; 435 symboles distincts, pas gain d'ordre ni transport. **157 lots, 4223 ajustements (54 H+1, 103 autres), 968 synthétiques précédents, 890 rapports**, aucune promotion.
 
+### 27 décembre 2026 · Quotient de signature prix-volume
+
+- [87 380 extensions et145 636 insertions](../research/glass_ceiling/20261227_price_volume_signature_quotient/REPORT.md) : à longueur8, 65536 mots→1113 signatures exactes,195 signe+sommes,1720 avec dernier u. Paire x,−x annule signature mais pas durée/dernier signe ; état de mise à jour distinct de token émis. Total marché **157 lots, 4223 ajustements**, 968 synthétiques précédents, 890 rapports.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
