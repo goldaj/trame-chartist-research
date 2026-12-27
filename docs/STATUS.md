@@ -910,6 +910,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [42/42 rejeux de diagnostic identiques](../research/glass_ceiling/20261227_h1_training_menu_repair_ceiling/REPORT.md) : 21 experts, 11/10 signatures distinctes, **oracle 99,032/98,895 %** sur deux fenêtres de1455 (non causal), 643/608 erreurs réparables et14/16 non couvertes ; FULL3 78,095/79,751 %, ALL-LAST aucune marge. Minimum72/42 réparations parfaites pour60. Complémentarité, pas détectabilité démontrée. Total marché **150 lots, 3973 ajustements**, 968 synthétiques précédents, 830 rapports.
 
+### 27 décembre 2026 · Plafond statique des huit états COUNT
+
+- [84 rejeux diagnostiques](../research/glass_ceiling/20261227_world_d1_training_menu_state_ceiling/REPORT.md), 28 scores conjoints exacts. **BTC oracle origine79,268 %, état libre 59,495 %, état+mois64,106 %**. Aucun classificateur statique de ces huit états ne peut atteindre60 sur ces731 jours ; ETH58,684, XRP58,278, LTC54,710. Plafond empirique, pas futur, nécessité d'information/temps détectable. Total marché **150 lots, 3973 ajustements**, 968 synthétiques précédents, 830 rapports.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
