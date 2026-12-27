@@ -242,6 +242,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [19 années Treasury 2003–21](../results/experiments/20261227_d1_treasury_real_yield_target/REPORT.md), 4755 séances, 19 XML SHA vérifiés, 5/7/10 ans. 12 bras cible alternative (2 fenêtres), meilleur 2015–18 LEVEL50,674 % ; 2019–21 LAG52,871 % vs LAST49,580 %, borne −0,475 pp. Aucune disponibilité point-in-time certifiée, pas de gain robuste, ne pas assimiler à prévision BTC. Total 61 lots marché/associés (inclut cibles alternatives), 772 bras marché/associés, 840 synthétiques séparés, 22 H+1/39 J+1 et cibles journalières alternatives. Aucun 60 % confirmé en BTC.
 
+### 27 décembre 2026 · Millésime taux réel Treasury — obstacle concret
+
+- [Contrôle Treasury/H.15](../research/macro/20261227_treasury_real_yield_vintage_gate/REPORT.md) : le 7 ans du 22/01/2013 dans l'XML actuel égale la valeur corrigée annoncée 13/11/2017, pas l'originale. Aucune inversion de signes testés sur ce cas ; omission H.15 datée 17/09/2018 dans publication 18/09, corr. annoncée 19/09. Le délai et le millésime restent non qualifiés pour entrée BTC réelle ; aucune nouvelle prédiction. 61 lots marché/associés / 772 bras / 840 synthétiques inchangés.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
