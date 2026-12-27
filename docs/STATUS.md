@@ -674,6 +674,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [8 ajustements](../results/experiments/20261227_h1_volume_centroid_order_transport/REPORT.md), 8738 TRAIN/2884 TEST : cinq raffinements exact LAST 56,033 %. W-CROSS 56,102 %, 2 réparations, borne 0 ; E-CROSS 55,965 %, 2 dégradations. W/E discordent sur 144/2884, pas de gain confirmé vs LAST. Total 124 lots et 2887 ajustements/rejeux (44 H+1, 80 J+1/autres), aucun 60 % confirmé.
 
+### 27 décembre · Dépendance temporelle et faux franchissement
+
+[22 scénarios synthétiques exacts](../research/glass_ceiling/20261227_block_dependence_false_promotion/REPORT.md), sans fit. Vraie BA55 %, 720 jours indépendants : P(score≥60)=0,380 % ; 24 blocs extrêmes de 30 jours : 29,913 %, borne naïve 17,300 % vs test exact 1,272 %. H+1 17 520 heures en 730 blocs24 : p=60 %, faux rejet naïf 36,779 % vs exact 4,409 %. Scénario extrême, pas calibration TRAME. Conserver support effectif et sensibilité longueur de blocs. Total marché 124 lots et 2887 ajustements inchangés.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
