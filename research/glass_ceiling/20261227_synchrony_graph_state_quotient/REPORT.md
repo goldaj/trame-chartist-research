@@ -1,0 +1,9 @@
+# Quotient combinatoire du graphe de synchronie
+
+Protocole avant calcul b590ff76201a2635c70f81cd5f2196bcf5ea4a33. Deux replays exacts. Aucune donnée de marché et aucun fit.
+
+Un graphe construit à partir des distances de Hamming sur huit dates ne retient pas l'ordre des dates : une permutation commune et une réflexion simultanée des quatre signes, choisie séparément à chaque date, laissent toutes distances invariantes. En fixant le signe premier actif à 0, chaque date est décrite par 3 bits relatifs. Les 16^8 = 4 294 967 296 historiques bruts deviennent 8^8 = 16 777 216 historiques relatifs ordonnés ; leur multiensemble se décrit par C(15,7)=6435 histogrammes. L'énumération des 6435 histogrammes reconstitue exactement 8^8 historiques par multinomiales.
+
+**Les 64 graphes simples sur quatre sommets sont réalisables** avec seuil Hamming≤2. Les couples degré, composante moins un réalisables sont uniquement (0,0), (1,1),(1,2),(1,3),(2,2),(2,3),(3,3). Le signe propre de la dernière date est libre par réflexion, donc **14 états JOINT possibles contre 32 nominaux** ; 18 impossibles, soit 56,25 % de la masse d'un prior nominal uniforme. Le bras nominal du pilote, masse4, réserve donc 2,25 aux cellules impossibles et 1,75 aux cellules réalisables. Changer de support en gardant masse totale fixe change la force du prior, donc doit être testé avec témoins appariés, pas confondu avec une amélioration intrinsèque.
+
+192 vérifications d'ordre et 16 384 réflexions locales sur un témoin pour chacun des 64 graphes. L'architecture est relationnelle mais pas syntaxique au sens de l'ordre des lettres : une extension qui exploite l'ordre doit changer le graphe (p.ex. transition de graphes plutôt qu'un graphe par fenêtre). Ce résultat n'autorise aucun gain de direction ni sélection d'une règle après coup, ni réserve. [Protocole](PROTOCOL.md), [code](run.js), [agrégats](metrics.json).
