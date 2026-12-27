@@ -1,0 +1,16 @@
+function run(raw){
+const A=(x,m)=>{if(!x)throw Error(m)};
+let h=0xcbf29ce484222325n;for(let i=0;i<raw.length;i++)h=((h^BigInt(raw.charCodeAt(i)))*0x100000001b3n)&0xffffffffffffffffn;A(h.toString(16)==="8bc16902c74ab2e0","hash");
+const rows=raw.trimEnd().split("\n").slice(1).map(l=>{let a=l.split(",");return {d:Date.parse(a[0].replace(" ","T")),c:+a[4]}});A(rows.length===3653&&rows[0].d===Date.UTC(2012,0,1)&&rows.at(-1).d===Date.UTC(2021,11,31),"dates");A(rows.every((r,i)=>r.c>0&&(!i||r.d-rows[i-1].d===86400000)),"grid");
+
+const N=[0,1,4,8],sum=a=>a.reduce((s,v)=>s+v,0),bin=q=>q<.4?0:q<.6?1:2,diff=q=>q<-.05?0:q<.05?1:2;
+function stream(s){let c=N.map(n=>Array.from({length:2**n},()=>[0,0])),out=[];for(let t=8;t<s.length;t++){let keys=N.map(n=>s.slice(t-n,t).reduce((a,v)=>2*a+v,0)),q=keys.map((k,j)=>(c[j][k][s[t]]+.5)/(sum(c[j][k])+1)),n=sum(c[3][keys[3]]),support=n<=10?0:n<50?1:2;out.push({t,q,n,keys:[s[t],...q.map(v=>s[t]*3+bin(v)),3*s[t]+diff(q[3]-q[1]),3*s[t]+support]});keys.forEach((k,j)=>c[j][k][s[t]]++)}return out}
+let test=Array.from({length:30},(_,i)=>+(i%3===0)),a=stream(test),b=stream(test.slice(0,20).concat(test.slice(20).map(v=>1-v)));A(JSON.stringify(a.slice(0,12))===JSON.stringify(b.slice(0,12)),"prefix");A(a[0].q.every(v=>v===.5),"first");A(Math.abs(a[1].q[0]-(test[8]===test[9]?.75:.25))<1e-12,"KT fixture");
+let s=rows.slice(1).map((r,i)=>+(r.c>rows[i].c)),cases=stream(s).filter(x=>x.t>=8+365&&x.t<s.length-1).map(x=>({...x,d:rows[x.t+2].d,y:s[x.t+1]}));
+const names=["LAST","Q0","Q1","Q4","Q8","DIFF","SUPPORT"],size=[2,6,6,6,6,6,6],windows=[];
+for(const [lo,hi] of [[2015,2016],[2016,2017],[2017,2018],[2018,2019],[2019,2020],[2020,2022]]){let tr=cases.filter(x=>x.d<Date.UTC(lo,0,1)),te=cases.filter(x=>x.d>=Date.UTC(lo,0,1)&&x.d<Date.UTC(hi,0,1)),y=te.map(x=>x.y),counts=size.map(n=>[0,1].map(()=>Array(n).fill(.5)));for(let x of tr)x.keys.forEach((k,j)=>counts[j][x.y][k]++);let f=counts.map(a=>a.map(v=>v.map(x=>x/sum(v))));A(tr.at(-1).d<te[0].d,"split");let dec=names.map((_,j)=>te.map(x=>+(f[j][1][x.keys[j]]>f[j][0][x.keys[j]]))),ix=te.map((_,i)=>i),ba=(d,ix)=>{let n=[0,0],k=[0,0];for(let i of ix){n[y[i]]++;k[y[i]]+=d[i]}return(k[0]/n[0]+k[1]/n[1])/2};let seed=20261227+lo;function rng(){seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return(seed>>>0)/4294967296}let boots=Array.from({length:1000},()=>{let ix=[];while(ix.length<te.length){let j=Math.floor(rng()*te.length);for(let z=0;z<30&&ix.length<te.length;z++)ix.push((j+z)%te.length)}return ix});
+function cmp(d,b){let delta=d.map((v,i)=>+(v===y[i])-+(b[i]===y[i])),bt=boots.map(ii=>ba(delta,ii)).filter(Number.isFinite).sort((a,b)=>a-b);return{delta:ba(delta,ix),lower:bt[Math.floor(bt.length*.05)],flips:d.filter((v,i)=>v!==b[i]).length,repairs:delta.filter(v=>v===1).length,harms:delta.filter(v=>v===-1).length}}
+let results=dec.map((d,j)=>({name:names[j],ba:ba(d.map((v,i)=>+(v===y[i])),ix),vsLAST:cmp(d,dec[0]),bins:j?Array.from({length:3},(_,k)=>te.filter(x=>x.keys[j]%3===k).length):null}));windows.push({lo,hi,train:tr.length,test:te.length,results});}
+return {fixtures:"PASS",data_fnv1a64:h.toString(16),windows}
+}
+if(typeof require!=="undefined"&&require.main===module)console.log(JSON.stringify(run(require("fs").readFileSync(process.argv[2],"utf8")),null,2));
