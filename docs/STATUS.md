@@ -9,6 +9,14 @@ La référence demeure CUT 55,308 % H+1 et TWIN 56,317 % J+1 ; aucun 60 % confir
 
 Les deux pilotes utilisent uniquement lignes 1–3654 du CSV D1 Bitstamp épinglé (2012–2021). Aucune nouvelle expérience H+1 dans ce lot ; continuer les autres familles et la qualification de données disponibles. Les commits de licence MIT des contributions originales ne modifient pas les conditions des données tierces.
 
+### 27 décembre 2026 · Suite de la reprise
+
+- [Horloges civiles NY/Londres](../results/experiments/20261227_world_dst_discord_d1/REPORT.md), 4 bras J+1, 731 jours : 50,90 % contre 52,24 % base ; 49 jours discordants. Pas d'effet confirmé.
+- [Fusion préquentielle de quatre experts](../results/experiments/20261227_meta_d1_crossfit_stack/REPORT.md), 8 bras J+1, 731 jours : oracle 92,94 % non causal, meilleur expert 53,03 %, stack 47,53 %, online 49,52 %. Complémentarité sans détectabilité établie.
+- [Transfert H+1 de l'alphabet conditionnel](../results/experiments/20261227_h1_context_alphabet_transport/REPORT.md), 16 bras, 8751 TRAIN 2018 et 2910 DEV 2019 : meilleur FIXE 56,09 % (dates distinctes de CUT), contexte dynamique 53,70 % contre 54,55 % fixe dynamique ; transfert relatif négatif. Sources horaires historiques déjà présentes, SHA-256 vérifiés.
+
+Au total ce matin : 5 lots, 48 bras (pas 48 grammaires indépendantes), tous exploratoires ; 1 lot H+1 et 4 J+1, pas de performance confirmée à 60 %. Ne pas retuner les familles sur ces dates. Bilan unique 8 h Strasbourg à la demande du propriétaire.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
