@@ -1,0 +1,4455 @@
+{
+  "fixtures": "PASS",
+  "hashes": {
+    "2018-01": "007da2f49530adc43801bb53ea8965a80b2ec1e8cd6bd140a719bc86e8233d31",
+    "2018-02": "ebbca787208c4243d878d4e07c41ac4556ea3e5f58fa42bfc12672482a2e27be",
+    "2018-03": "74b794d2f2221925d3f62094b67de75989acd02a9094a027d7e69e253e35de0d",
+    "2018-04": "4922175b5b1702a71f4a15753ffe638d163f737c5878f7a9d2fe8923112d28d4",
+    "2018-05": "f8cd754629a336a713d871d752b9cd574d7871d8991c61d2ae4d73a7c205b5b9",
+    "2018-06": "cbbfcf080e1476ee9d88694774363b3b4ef428dec42e31102ca64ea3c5b4c31a",
+    "2018-07": "04a693658b7e06e172afebf06f31444c853688a0dd93193a05913c52f40d50fe",
+    "2018-08": "44512d29913715dbe653215516c27f162e7417f81450d0a96f3a47eeb6ff091b",
+    "2018-09": "262158769c85b18d66631cd40c3226fcedb4cdf5e1033b967f79f3d542d4da77",
+    "2018-10": "afe267689c5e5fe8dc683054a181439ffa6fb6730b26336bd9a3d48b5ed8d025",
+    "2018-11": "26956a649a77f091cf508f07c6c2640f3c640b78bf9730ae4aabef67a2d941da",
+    "2018-12": "a0cf4660c1a27fb54e7418bc72b32dcf226f91fee1b20d4af1e128a01bddfc15",
+    "2019-08": "221616f07d96e6a377e2e45422ede816bef930b075652a043e9f7523b99fb121",
+    "2019-09": "5d8dd5bac7ca82534f7de3f4303922843397bb3f8db2d7882eaed4d381f6cd2d",
+    "2019-11": "5fe3f9dbb257dd5e33e3a9a0f1f8c162dea3fd08bb4dad882d5bfb78e53997fd",
+    "2019-12": "ff3a4e886c00c7b72d98a1ff74a7656996a416a27ceb50e6e33fc882a3e84d79"
+  },
+  "matchedN": 4335,
+  "train": 8751,
+  "windows": [
+    {
+      "classes": [
+        751,
+        704
+      ],
+      "n": 1455,
+      "name": "2019AugSep",
+      "results": [
+        {
+          "arm": "LAST",
+          "ba": 0.5490264874107251,
+          "balanced_nll": 0.6886739828213706,
+          "last_orientation": -0.12413176892803435,
+          "menu": "FULL",
+          "support": 2,
+          "train": 8751,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "UNIFORM"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.513155754448614,
+          "balanced_nll": 0.6940061692129955,
+          "last_orientation": null,
+          "menu": "FULL",
+          "support": 9,
+          "train": 8751,
+          "vsLAST": {
+            "delta": -0.03587073296211112,
+            "flips": 538,
+            "harms": [
+              98,
+              194
+            ],
+            "lower": -0.06089324330455034,
+            "repairs": [
+              170,
+              76
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "UNIFORM"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5411714305168865,
+          "balanced_nll": 0.7001793108249375,
+          "last_orientation": null,
+          "menu": "FULL",
+          "support": 256,
+          "train": 8751,
+          "vsLAST": {
+            "delta": -0.007855056893838518,
+            "flips": 367,
+            "harms": [
+              111,
+              79
+            ],
+            "lower": -0.027680348848232058,
+            "repairs": [
+              80,
+              97
+            ]
+          },
+          "vsRotate": {
+            "delta": 0.017046400254206513,
+            "flips": 249,
+            "harms": [
+              76,
+              37
+            ],
+            "lower": 0.0019279719512702471,
+            "repairs": [
+              60,
+              76
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "UNIFORM"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.5490264874107251,
+          "balanced_nll": 0.6886114953292917,
+          "last_orientation": -0.12181332854906868,
+          "menu": "FULL",
+          "support": 2,
+          "train": 8751,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "LARGE"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.513155754448614,
+          "balanced_nll": 0.6939646286862333,
+          "last_orientation": null,
+          "menu": "FULL",
+          "support": 9,
+          "train": 8751,
+          "vsLAST": {
+            "delta": -0.03587073296211112,
+            "flips": 538,
+            "harms": [
+              98,
+              194
+            ],
+            "lower": -0.06089324330455034,
+            "repairs": [
+              170,
+              76
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "LARGE"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5385962655852803,
+          "balanced_nll": 0.7032356405918192,
+          "last_orientation": null,
+          "menu": "FULL",
+          "support": 256,
+          "train": 8751,
+          "vsLAST": {
+            "delta": -0.010430221825444862,
+            "flips": 376,
+            "harms": [
+              107,
+              89
+            ],
+            "lower": -0.03189881510850156,
+            "repairs": [
+              86,
+              94
+            ]
+          },
+          "vsRotate": {
+            "delta": 0.014471235322600171,
+            "flips": 286,
+            "harms": [
+              76,
+              57
+            ],
+            "lower": -0.002436697289638466,
+            "repairs": [
+              70,
+              83
+            ]
+          },
+          "vsUniform": {
+            "delta": -0.0025751649316063437,
+            "flips": 217,
+            "harms": [
+              55,
+              55
+            ],
+            "lower": -0.017617021276595743,
+            "repairs": [
+              65,
+              42
+            ]
+          },
+          "weight": "LARGE"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.5490264874107251,
+          "balanced_nll": 0.688754389238007,
+          "last_orientation": -0.12662524806110714,
+          "menu": "FULL",
+          "support": 2,
+          "train": 8751,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "SMALL"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.513155754448614,
+          "balanced_nll": 0.6940095385523444,
+          "last_orientation": null,
+          "menu": "FULL",
+          "support": 9,
+          "train": 8751,
+          "vsLAST": {
+            "delta": -0.03587073296211112,
+            "flips": 538,
+            "harms": [
+              98,
+              194
+            ],
+            "lower": -0.06089324330455034,
+            "repairs": [
+              170,
+              76
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "SMALL"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5259464653189686,
+          "balanced_nll": 0.7080560720844068,
+          "last_orientation": null,
+          "menu": "FULL",
+          "support": 256,
+          "train": 8751,
+          "vsLAST": {
+            "delta": -0.023080022091756445,
+            "flips": 419,
+            "harms": [
+              134,
+              93
+            ],
+            "lower": -0.04743916649011834,
+            "repairs": [
+              94,
+              98
+            ]
+          },
+          "vsRotate": {
+            "delta": 0.0018214350562885846,
+            "flips": 287,
+            "harms": [
+              88,
+              55
+            ],
+            "lower": -0.016292066438913785,
+            "repairs": [
+              63,
+              81
+            ]
+          },
+          "vsUniform": {
+            "delta": -0.015224965197917929,
+            "flips": 164,
+            "harms": [
+              46,
+              47
+            ],
+            "lower": -0.03172407402504567,
+            "repairs": [
+              37,
+              34
+            ]
+          },
+          "weight": "SMALL"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.5490264874107251,
+          "balanced_nll": 0.6897380961307437,
+          "last_orientation": -0.1507321304033637,
+          "menu": "FULL",
+          "support": 2,
+          "train": 8751,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "LAG"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.513155754448614,
+          "balanced_nll": 0.6940826871973005,
+          "last_orientation": null,
+          "menu": "FULL",
+          "support": 9,
+          "train": 8751,
+          "vsLAST": {
+            "delta": -0.03587073296211112,
+            "flips": 538,
+            "harms": [
+              98,
+              194
+            ],
+            "lower": -0.06089324330455034,
+            "repairs": [
+              170,
+              76
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "LAG"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5434770684541823,
+          "balanced_nll": 0.7062211320348173,
+          "last_orientation": null,
+          "menu": "FULL",
+          "support": 256,
+          "train": 8751,
+          "vsLAST": {
+            "delta": -0.0055494189565427916,
+            "flips": 391,
+            "harms": [
+              94,
+              105
+            ],
+            "lower": -0.027049254971598997,
+            "repairs": [
+              107,
+              85
+            ]
+          },
+          "vsRotate": {
+            "delta": 0.01935203819150224,
+            "flips": 293,
+            "harms": [
+              65,
+              67
+            ],
+            "lower": 0.0028030019612511198,
+            "repairs": [
+              93,
+              68
+            ]
+          },
+          "vsUniform": {
+            "delta": 0.0023056379372957264,
+            "flips": 188,
+            "harms": [
+              30,
+              61
+            ],
+            "lower": -0.012713835633535932,
+            "repairs": [
+              74,
+              23
+            ]
+          },
+          "weight": "LAG"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.5490264874107251,
+          "balanced_nll": 0.6885869375940392,
+          "last_orientation": -0.12072006129489943,
+          "menu": "FULL",
+          "support": 2,
+          "train": 8751,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "ROTATE31"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.513155754448614,
+          "balanced_nll": 0.6934043650837662,
+          "last_orientation": null,
+          "menu": "FULL",
+          "support": 9,
+          "train": 8751,
+          "vsLAST": {
+            "delta": -0.03587073296211112,
+            "flips": 538,
+            "harms": [
+              98,
+              194
+            ],
+            "lower": -0.06089324330455034,
+            "repairs": [
+              170,
+              76
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "ROTATE31"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5241250302626801,
+          "balanced_nll": 0.7084533757181337,
+          "last_orientation": null,
+          "menu": "FULL",
+          "support": 256,
+          "train": 8751,
+          "vsLAST": {
+            "delta": -0.02490145714804503,
+            "flips": 464,
+            "harms": [
+              128,
+              122
+            ],
+            "lower": -0.048488998516994036,
+            "repairs": [
+              113,
+              101
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": -0.017046400254206513,
+            "flips": 249,
+            "harms": [
+              60,
+              76
+            ],
+            "lower": -0.03174303259329239,
+            "repairs": [
+              76,
+              37
+            ]
+          },
+          "weight": "ROTATE31"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.5490264874107251,
+          "balanced_nll": 0.6886501313668887,
+          "last_orientation": -0.12327218896007902,
+          "menu": "OLD",
+          "support": 2,
+          "train": 4335,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "UNIFORM"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.513155754448614,
+          "balanced_nll": 0.6934226644950243,
+          "last_orientation": null,
+          "menu": "OLD",
+          "support": 9,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.03587073296211112,
+            "flips": 538,
+            "harms": [
+              98,
+              194
+            ],
+            "lower": -0.06089324330455034,
+            "repairs": [
+              170,
+              76
+            ]
+          },
+          "vsRotate": {
+            "delta": -0.006848822781745534,
+            "flips": 432,
+            "harms": [
+              0,
+              214
+            ],
+            "lower": -0.028687842377652012,
+            "repairs": [
+              218,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "UNIFORM"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5405056515555018,
+          "balanced_nll": 0.7216251046021755,
+          "last_orientation": null,
+          "menu": "OLD",
+          "support": 256,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.00852083585522334,
+            "flips": 402,
+            "harms": [
+              121,
+              87
+            ],
+            "lower": -0.02843320046290343,
+            "repairs": [
+              89,
+              105
+            ]
+          },
+          "vsRotate": {
+            "delta": 0.01278598232659484,
+            "flips": 158,
+            "harms": [
+              60,
+              11
+            ],
+            "lower": 0.00082197371951611,
+            "repairs": [
+              28,
+              59
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "UNIFORM"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.5490264874107251,
+          "balanced_nll": 0.6885514940288946,
+          "last_orientation": -0.11910487346327076,
+          "menu": "OLD",
+          "support": 2,
+          "train": 4335,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "LARGE"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.5200045772303595,
+          "balanced_nll": 0.693287677179653,
+          "last_orientation": null,
+          "menu": "OLD",
+          "support": 9,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.02902191018036558,
+            "flips": 520,
+            "harms": [
+              210,
+              75
+            ],
+            "lower": -0.05365059926749895,
+            "repairs": [
+              64,
+              171
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0.006848822781745534,
+            "flips": 432,
+            "harms": [
+              218,
+              0
+            ],
+            "lower": -0.017263427109974416,
+            "repairs": [
+              0,
+              214
+            ]
+          },
+          "weight": "LARGE"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.527542821692289,
+          "balanced_nll": 0.7363291076859881,
+          "last_orientation": null,
+          "menu": "OLD",
+          "support": 256,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.021483665718436025,
+            "flips": 485,
+            "harms": [
+              131,
+              127
+            ],
+            "lower": -0.04258635740117221,
+            "repairs": [
+              119,
+              108
+            ]
+          },
+          "vsRotate": {
+            "delta": -0.00017684753661784298,
+            "flips": 267,
+            "harms": [
+              77,
+              57
+            ],
+            "lower": -0.01703567012342682,
+            "repairs": [
+              65,
+              68
+            ]
+          },
+          "vsUniform": {
+            "delta": -0.012962829863212687,
+            "flips": 187,
+            "harms": [
+              37,
+              65
+            ],
+            "lower": -0.027388103852367625,
+            "repairs": [
+              57,
+              28
+            ]
+          },
+          "weight": "LARGE"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.5490264874107251,
+          "balanced_nll": 0.6887909398068653,
+          "last_orientation": -0.12763494964146976,
+          "menu": "OLD",
+          "support": 2,
+          "train": 4335,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "SMALL"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.513155754448614,
+          "balanced_nll": 0.6941491669966522,
+          "last_orientation": null,
+          "menu": "OLD",
+          "support": 9,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.03587073296211112,
+            "flips": 538,
+            "harms": [
+              98,
+              194
+            ],
+            "lower": -0.06089324330455034,
+            "repairs": [
+              170,
+              76
+            ]
+          },
+          "vsRotate": {
+            "delta": -0.006848822781745534,
+            "flips": 432,
+            "harms": [
+              0,
+              214
+            ],
+            "lower": -0.028687842377652012,
+            "repairs": [
+              218,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "SMALL"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5393046014405036,
+          "balanced_nll": 0.7383211075391366,
+          "last_orientation": null,
+          "menu": "OLD",
+          "support": 256,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.00972188597022152,
+            "flips": 475,
+            "harms": [
+              112,
+              132
+            ],
+            "lower": -0.033760037789324515,
+            "repairs": [
+              123,
+              108
+            ]
+          },
+          "vsRotate": {
+            "delta": 0.01158493221159666,
+            "flips": 351,
+            "harms": [
+              84,
+              83
+            ],
+            "lower": -0.008205224134412624,
+            "repairs": [
+              95,
+              89
+            ]
+          },
+          "vsUniform": {
+            "delta": -0.0012010501149981867,
+            "flips": 255,
+            "harms": [
+              42,
+              85
+            ],
+            "lower": -0.01637573159112563,
+            "repairs": [
+              85,
+              43
+            ]
+          },
+          "weight": "SMALL"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.5490264874107251,
+          "balanced_nll": 0.6889906653365552,
+          "last_orientation": -0.13423955358053768,
+          "menu": "OLD",
+          "support": 2,
+          "train": 4335,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "LAG"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.5200045772303595,
+          "balanced_nll": 0.6928576082226512,
+          "last_orientation": null,
+          "menu": "OLD",
+          "support": 9,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.02902191018036558,
+            "flips": 520,
+            "harms": [
+              210,
+              75
+            ],
+            "lower": -0.05365059926749895,
+            "repairs": [
+              64,
+              171
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0.006848822781745534,
+            "flips": 432,
+            "harms": [
+              218,
+              0
+            ],
+            "lower": -0.017263427109974416,
+            "repairs": [
+              0,
+              214
+            ]
+          },
+          "weight": "LAG"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5245685676673526,
+          "balanced_nll": 0.7443052748286481,
+          "last_orientation": null,
+          "menu": "OLD",
+          "support": 256,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.024457919743372473,
+            "flips": 457,
+            "harms": [
+              123,
+              123
+            ],
+            "lower": -0.04797197194170648,
+            "repairs": [
+              114,
+              97
+            ]
+          },
+          "vsRotate": {
+            "delta": -0.003151101561554291,
+            "flips": 299,
+            "harms": [
+              85,
+              67
+            ],
+            "lower": -0.02371031746031746,
+            "repairs": [
+              76,
+              71
+            ]
+          },
+          "vsUniform": {
+            "delta": -0.015937083888149135,
+            "flips": 193,
+            "harms": [
+              35,
+              72
+            ],
+            "lower": -0.031527983428448085,
+            "repairs": [
+              58,
+              28
+            ]
+          },
+          "weight": "LAG"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.5490264874107251,
+          "balanced_nll": 0.6887249688142003,
+          "last_orientation": -0.12610015828329268,
+          "menu": "OLD",
+          "support": 2,
+          "train": 4335,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "ROTATE31"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.5200045772303595,
+          "balanced_nll": 0.6930644833536965,
+          "last_orientation": null,
+          "menu": "OLD",
+          "support": 9,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.02902191018036558,
+            "flips": 520,
+            "harms": [
+              210,
+              75
+            ],
+            "lower": -0.05365059926749895,
+            "repairs": [
+              64,
+              171
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0.006848822781745534,
+            "flips": 432,
+            "harms": [
+              218,
+              0
+            ],
+            "lower": -0.017263427109974416,
+            "repairs": [
+              0,
+              214
+            ]
+          },
+          "weight": "ROTATE31"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5277196692289069,
+          "balanced_nll": 0.7355488010132168,
+          "last_orientation": null,
+          "menu": "OLD",
+          "support": 256,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.02130681818181818,
+            "flips": 452,
+            "harms": [
+              115,
+              126
+            ],
+            "lower": -0.043701237493517266,
+            "repairs": [
+              115,
+              96
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": -0.01278598232659484,
+            "flips": 158,
+            "harms": [
+              28,
+              59
+            ],
+            "lower": -0.024971649971649974,
+            "repairs": [
+              60,
+              11
+            ]
+          },
+          "weight": "ROTATE31"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.5490264874107251,
+          "balanced_nll": 0.6887124893489935,
+          "last_orientation": -0.12549651332596173,
+          "menu": "NEW",
+          "support": 2,
+          "train": 4335,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "UNIFORM"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.513155754448614,
+          "balanced_nll": 0.6943128720286562,
+          "last_orientation": null,
+          "menu": "NEW",
+          "support": 9,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.03587073296211112,
+            "flips": 538,
+            "harms": [
+              98,
+              194
+            ],
+            "lower": -0.06089324330455034,
+            "repairs": [
+              170,
+              76
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "UNIFORM"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5191553307710931,
+          "balanced_nll": 0.7431902100415079,
+          "last_orientation": null,
+          "menu": "NEW",
+          "support": 256,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.02987115663963201,
+            "flips": 465,
+            "harms": [
+              154,
+              101
+            ],
+            "lower": -0.05871355547141234,
+            "repairs": [
+              107,
+              103
+            ]
+          },
+          "vsRotate": {
+            "delta": 0.0023992631037404663,
+            "flips": 179,
+            "harms": [
+              68,
+              21
+            ],
+            "lower": -0.014632690003892477,
+            "repairs": [
+              30,
+              60
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "UNIFORM"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.5490264874107251,
+          "balanced_nll": 0.6885789628635007,
+          "last_orientation": -0.12011124616176683,
+          "menu": "NEW",
+          "support": 2,
+          "train": 4335,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "LARGE"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.513155754448614,
+          "balanced_nll": 0.6950060792658673,
+          "last_orientation": null,
+          "menu": "NEW",
+          "support": 9,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.03587073296211112,
+            "flips": 538,
+            "harms": [
+              98,
+              194
+            ],
+            "lower": -0.06089324330455034,
+            "repairs": [
+              170,
+              76
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "LARGE"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5144929866238954,
+          "balanced_nll": 0.7588030137117936,
+          "last_orientation": null,
+          "menu": "NEW",
+          "support": 256,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.03453350078682968,
+            "flips": 538,
+            "harms": [
+              152,
+              142
+            ],
+            "lower": -0.06323617828229164,
+            "repairs": [
+              130,
+              114
+            ]
+          },
+          "vsRotate": {
+            "delta": -0.0022630810434572076,
+            "flips": 318,
+            "harms": [
+              90,
+              71
+            ],
+            "lower": -0.026826406366913816,
+            "repairs": [
+              77,
+              80
+            ]
+          },
+          "vsUniform": {
+            "delta": -0.004662344147197673,
+            "flips": 253,
+            "harms": [
+              52,
+              77
+            ],
+            "lower": -0.023476617855455833,
+            "repairs": [
+              77,
+              47
+            ]
+          },
+          "weight": "LARGE"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.5490264874107251,
+          "balanced_nll": 0.6888734766639799,
+          "last_orientation": -0.13081439876628387,
+          "menu": "NEW",
+          "support": 2,
+          "train": 4335,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "SMALL"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.513155754448614,
+          "balanced_nll": 0.6934768894334469,
+          "last_orientation": null,
+          "menu": "NEW",
+          "support": 9,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.03587073296211112,
+            "flips": 538,
+            "harms": [
+              98,
+              194
+            ],
+            "lower": -0.06089324330455034,
+            "repairs": [
+              170,
+              76
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "SMALL"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5276752209175645,
+          "balanced_nll": 0.7551982393653527,
+          "last_orientation": null,
+          "menu": "NEW",
+          "support": 256,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.021351266493160635,
+            "flips": 462,
+            "harms": [
+              124,
+              122
+            ],
+            "lower": -0.049071018746701195,
+            "repairs": [
+              125,
+              91
+            ]
+          },
+          "vsRotate": {
+            "delta": 0.010919153250211838,
+            "flips": 270,
+            "harms": [
+              66,
+              61
+            ],
+            "lower": -0.010346241492292518,
+            "repairs": [
+              76,
+              67
+            ]
+          },
+          "vsUniform": {
+            "delta": 0.008519890146471372,
+            "flips": 141,
+            "harms": [
+              13,
+              50
+            ],
+            "lower": -0.006689342403628118,
+            "repairs": [
+              61,
+              17
+            ]
+          },
+          "weight": "SMALL"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.5490264874107251,
+          "balanced_nll": 0.6902122177639123,
+          "last_orientation": -0.15890187769397174,
+          "menu": "NEW",
+          "support": 2,
+          "train": 4335,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "LAG"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.513155754448614,
+          "balanced_nll": 0.6951034247894814,
+          "last_orientation": null,
+          "menu": "NEW",
+          "support": 9,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.03587073296211112,
+            "flips": 538,
+            "harms": [
+              98,
+              194
+            ],
+            "lower": -0.06089324330455034,
+            "repairs": [
+              170,
+              76
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "LAG"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5215943136424162,
+          "balanced_nll": 0.7478515992065631,
+          "last_orientation": null,
+          "menu": "NEW",
+          "support": 256,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.02743217376830892,
+            "flips": 443,
+            "harms": [
+              123,
+              118
+            ],
+            "lower": -0.05360991990561115,
+            "repairs": [
+              117,
+              85
+            ]
+          },
+          "vsRotate": {
+            "delta": 0.004838245975063552,
+            "flips": 331,
+            "harms": [
+              89,
+              73
+            ],
+            "lower": -0.015589155370177268,
+            "repairs": [
+              92,
+              77
+            ]
+          },
+          "vsUniform": {
+            "delta": 0.002438982871323086,
+            "flips": 252,
+            "harms": [
+              50,
+              73
+            ],
+            "lower": -0.013463436399868411,
+            "repairs": [
+              91,
+              38
+            ]
+          },
+          "weight": "LAG"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.5490264874107251,
+          "balanced_nll": 0.6885193859089275,
+          "last_orientation": -0.11758653368670186,
+          "menu": "NEW",
+          "support": 2,
+          "train": 4335,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "ROTATE31"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.513155754448614,
+          "balanced_nll": 0.6938189478328947,
+          "last_orientation": null,
+          "menu": "NEW",
+          "support": 9,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.03587073296211112,
+            "flips": 538,
+            "harms": [
+              98,
+              194
+            ],
+            "lower": -0.06089324330455034,
+            "repairs": [
+              170,
+              76
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "ROTATE31"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5167560676673526,
+          "balanced_nll": 0.7645459373617215,
+          "last_orientation": null,
+          "menu": "NEW",
+          "support": 256,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.032270419743372476,
+            "flips": 542,
+            "harms": [
+              150,
+              144
+            ],
+            "lower": -0.0644816317885604,
+            "repairs": [
+              141,
+              107
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": -0.0023992631037404663,
+            "flips": 179,
+            "harms": [
+              30,
+              60
+            ],
+            "lower": -0.01915235564036164,
+            "repairs": [
+              68,
+              21
+            ]
+          },
+          "weight": "ROTATE31"
+        }
+      ]
+    },
+    {
+      "classes": [
+        735,
+        720
+      ],
+      "n": 1455,
+      "name": "2019NovDec",
+      "results": [
+        {
+          "arm": "LAST",
+          "ba": 0.571187641723356,
+          "balanced_nll": 0.6831458043531383,
+          "last_orientation": -0.12413176892803435,
+          "menu": "FULL",
+          "support": 2,
+          "train": 8751,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "UNIFORM"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.5441468253968254,
+          "balanced_nll": 0.6894519883780197,
+          "last_orientation": null,
+          "menu": "FULL",
+          "support": 9,
+          "train": 8751,
+          "vsLAST": {
+            "delta": -0.027040816326530603,
+            "flips": 531,
+            "harms": [
+              92,
+              192
+            ],
+            "lower": -0.04963144963144962,
+            "repairs": [
+              187,
+              60
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "UNIFORM"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5372448979591837,
+          "balanced_nll": 0.6993560645217058,
+          "last_orientation": null,
+          "menu": "FULL",
+          "support": 256,
+          "train": 8751,
+          "vsLAST": {
+            "delta": -0.033942743764172334,
+            "flips": 346,
+            "harms": [
+              111,
+              87
+            ],
+            "lower": -0.05229908512736796,
+            "repairs": [
+              56,
+              92
+            ]
+          },
+          "vsRotate": {
+            "delta": 0.003571428571428571,
+            "flips": 261,
+            "harms": [
+              68,
+              60
+            ],
+            "lower": -0.013192612137203167,
+            "repairs": [
+              61,
+              72
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "UNIFORM"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.571187641723356,
+          "balanced_nll": 0.6831913140402852,
+          "last_orientation": -0.12181332854906868,
+          "menu": "FULL",
+          "support": 2,
+          "train": 8751,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "LARGE"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.5441468253968254,
+          "balanced_nll": 0.6889024261016898,
+          "last_orientation": null,
+          "menu": "FULL",
+          "support": 9,
+          "train": 8751,
+          "vsLAST": {
+            "delta": -0.027040816326530603,
+            "flips": 531,
+            "harms": [
+              92,
+              192
+            ],
+            "lower": -0.04963144963144962,
+            "repairs": [
+              187,
+              60
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "LARGE"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5164824263038549,
+          "balanced_nll": 0.7057667940245753,
+          "last_orientation": null,
+          "menu": "FULL",
+          "support": 256,
+          "train": 8751,
+          "vsLAST": {
+            "delta": -0.05470521541950113,
+            "flips": 370,
+            "harms": [
+              124,
+              101
+            ],
+            "lower": -0.07840340103920643,
+            "repairs": [
+              64,
+              81
+            ]
+          },
+          "vsRotate": {
+            "delta": -0.017191043083900227,
+            "flips": 279,
+            "harms": [
+              75,
+              77
+            ],
+            "lower": -0.035850800780363866,
+            "repairs": [
+              63,
+              64
+            ]
+          },
+          "vsUniform": {
+            "delta": -0.0207624716553288,
+            "flips": 218,
+            "harms": [
+              53,
+              71
+            ],
+            "lower": -0.036938850321034875,
+            "repairs": [
+              48,
+              46
+            ]
+          },
+          "weight": "LARGE"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.571187641723356,
+          "balanced_nll": 0.6831062929337934,
+          "last_orientation": -0.12662524806110714,
+          "menu": "FULL",
+          "support": 2,
+          "train": 8751,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "SMALL"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.5441468253968254,
+          "balanced_nll": 0.6907642427053086,
+          "last_orientation": null,
+          "menu": "FULL",
+          "support": 9,
+          "train": 8751,
+          "vsLAST": {
+            "delta": -0.027040816326530603,
+            "flips": 531,
+            "harms": [
+              92,
+              192
+            ],
+            "lower": -0.04963144963144962,
+            "repairs": [
+              187,
+              60
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "SMALL"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5364512471655329,
+          "balanced_nll": 0.7059331461930576,
+          "last_orientation": null,
+          "menu": "FULL",
+          "support": 256,
+          "train": 8751,
+          "vsLAST": {
+            "delta": -0.03473639455782313,
+            "flips": 393,
+            "harms": [
+              123,
+              99
+            ],
+            "lower": -0.05500289086147672,
+            "repairs": [
+              75,
+              96
+            ]
+          },
+          "vsRotate": {
+            "delta": 0.002777777777777778,
+            "flips": 296,
+            "harms": [
+              74,
+              72
+            ],
+            "lower": -0.01549228036823988,
+            "repairs": [
+              74,
+              76
+            ]
+          },
+          "vsUniform": {
+            "delta": -0.0007936507936507934,
+            "flips": 149,
+            "harms": [
+              39,
+              36
+            ],
+            "lower": -0.013758937073930194,
+            "repairs": [
+              46,
+              28
+            ]
+          },
+          "weight": "SMALL"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.571187641723356,
+          "balanced_nll": 0.6830119528282161,
+          "last_orientation": -0.1507321304033637,
+          "menu": "FULL",
+          "support": 2,
+          "train": 8751,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "LAG"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.5441468253968254,
+          "balanced_nll": 0.6888616301092441,
+          "last_orientation": null,
+          "menu": "FULL",
+          "support": 9,
+          "train": 8751,
+          "vsLAST": {
+            "delta": -0.027040816326530603,
+            "flips": 531,
+            "harms": [
+              92,
+              192
+            ],
+            "lower": -0.04963144963144962,
+            "repairs": [
+              187,
+              60
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "LAG"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5278061224489796,
+          "balanced_nll": 0.7051251751955521,
+          "last_orientation": null,
+          "menu": "FULL",
+          "support": 256,
+          "train": 8751,
+          "vsLAST": {
+            "delta": -0.04338151927437642,
+            "flips": 375,
+            "harms": [
+              104,
+              115
+            ],
+            "lower": -0.06672340425531915,
+            "repairs": [
+              78,
+              78
+            ]
+          },
+          "vsRotate": {
+            "delta": -0.005867346938775509,
+            "flips": 320,
+            "harms": [
+              66,
+              98
+            ],
+            "lower": -0.024564655465614583,
+            "repairs": [
+              88,
+              68
+            ]
+          },
+          "vsUniform": {
+            "delta": -0.009438775510204084,
+            "flips": 179,
+            "harms": [
+              29,
+              67
+            ],
+            "lower": -0.024377593360995847,
+            "repairs": [
+              58,
+              25
+            ]
+          },
+          "weight": "LAG"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.571187641723356,
+          "balanced_nll": 0.6832144315702051,
+          "last_orientation": -0.12072006129489943,
+          "menu": "FULL",
+          "support": 2,
+          "train": 8751,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "ROTATE31"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.5441468253968254,
+          "balanced_nll": 0.6905523823227193,
+          "last_orientation": null,
+          "menu": "FULL",
+          "support": 9,
+          "train": 8751,
+          "vsLAST": {
+            "delta": -0.027040816326530603,
+            "flips": 531,
+            "harms": [
+              92,
+              192
+            ],
+            "lower": -0.04963144963144962,
+            "repairs": [
+              187,
+              60
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "ROTATE31"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5336734693877552,
+          "balanced_nll": 0.7068797581875825,
+          "last_orientation": null,
+          "menu": "FULL",
+          "support": 256,
+          "train": 8751,
+          "vsLAST": {
+            "delta": -0.03751417233560091,
+            "flips": 435,
+            "harms": [
+              131,
+              114
+            ],
+            "lower": -0.05996440003476855,
+            "repairs": [
+              83,
+              107
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": -0.003571428571428571,
+            "flips": 261,
+            "harms": [
+              61,
+              72
+            ],
+            "lower": -0.02051983584131327,
+            "repairs": [
+              68,
+              60
+            ]
+          },
+          "weight": "ROTATE31"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.571187641723356,
+          "balanced_nll": 0.6831618063462219,
+          "last_orientation": -0.12327218896007902,
+          "menu": "OLD",
+          "support": 2,
+          "train": 4335,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "UNIFORM"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.5441468253968254,
+          "balanced_nll": 0.689247057558656,
+          "last_orientation": null,
+          "menu": "OLD",
+          "support": 9,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.027040816326530603,
+            "flips": 531,
+            "harms": [
+              92,
+              192
+            ],
+            "lower": -0.04963144963144962,
+            "repairs": [
+              187,
+              60
+            ]
+          },
+          "vsRotate": {
+            "delta": -0.009722222222222243,
+            "flips": 499,
+            "harms": [
+              0,
+              254
+            ],
+            "lower": -0.030181961128204343,
+            "repairs": [
+              245,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "UNIFORM"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5169784580498866,
+          "balanced_nll": 0.72040166577208,
+          "last_orientation": null,
+          "menu": "OLD",
+          "support": 256,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.054209183673469385,
+            "flips": 409,
+            "harms": [
+              128,
+              116
+            ],
+            "lower": -0.07764761454888994,
+            "repairs": [
+              82,
+              83
+            ]
+          },
+          "vsRotate": {
+            "delta": 0.0031320861678004533,
+            "flips": 164,
+            "harms": [
+              53,
+              27
+            ],
+            "lower": -0.013324087983441616,
+            "repairs": [
+              28,
+              56
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "UNIFORM"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.571187641723356,
+          "balanced_nll": 0.6832531819974155,
+          "last_orientation": -0.11910487346327076,
+          "menu": "OLD",
+          "support": 2,
+          "train": 4335,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "LARGE"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.5538690476190476,
+          "balanced_nll": 0.6898620939923007,
+          "last_orientation": null,
+          "menu": "OLD",
+          "support": 9,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.017318594104308388,
+            "flips": 552,
+            "harms": [
+              225,
+              65
+            ],
+            "lower": -0.04045136522647767,
+            "repairs": [
+              75,
+              187
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0.009722222222222243,
+            "flips": 499,
+            "harms": [
+              245,
+              0
+            ],
+            "lower": -0.012757309731570271,
+            "repairs": [
+              0,
+              254
+            ]
+          },
+          "weight": "LARGE"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5036281179138322,
+          "balanced_nll": 0.7484928594831455,
+          "last_orientation": null,
+          "menu": "OLD",
+          "support": 256,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.0675595238095238,
+            "flips": 480,
+            "harms": [
+              131,
+              158
+            ],
+            "lower": -0.09365745450969565,
+            "repairs": [
+              96,
+              95
+            ]
+          },
+          "vsRotate": {
+            "delta": -0.010218253968253968,
+            "flips": 255,
+            "harms": [
+              68,
+              67
+            ],
+            "lower": -0.02956792176186949,
+            "repairs": [
+              54,
+              66
+            ]
+          },
+          "vsUniform": {
+            "delta": -0.01335034013605442,
+            "flips": 161,
+            "harms": [
+              31,
+              59
+            ],
+            "lower": -0.02809339257018622,
+            "repairs": [
+              42,
+              29
+            ]
+          },
+          "weight": "LARGE"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.571187641723356,
+          "balanced_nll": 0.6830932069832591,
+          "last_orientation": -0.12763494964146976,
+          "menu": "OLD",
+          "support": 2,
+          "train": 4335,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "SMALL"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.5441468253968254,
+          "balanced_nll": 0.6891345627259873,
+          "last_orientation": null,
+          "menu": "OLD",
+          "support": 9,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.027040816326530603,
+            "flips": 531,
+            "harms": [
+              92,
+              192
+            ],
+            "lower": -0.04963144963144962,
+            "repairs": [
+              187,
+              60
+            ]
+          },
+          "vsRotate": {
+            "delta": -0.009722222222222243,
+            "flips": 499,
+            "harms": [
+              0,
+              254
+            ],
+            "lower": -0.030181961128204343,
+            "repairs": [
+              245,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "SMALL"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5351332199546486,
+          "balanced_nll": 0.7207169779518484,
+          "last_orientation": null,
+          "menu": "OLD",
+          "support": 256,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.03605442176870748,
+            "flips": 468,
+            "harms": [
+              121,
+              139
+            ],
+            "lower": -0.05966934341048653,
+            "repairs": [
+              117,
+              91
+            ]
+          },
+          "vsRotate": {
+            "delta": 0.021286848072562356,
+            "flips": 359,
+            "harms": [
+              76,
+              88
+            ],
+            "lower": 0.0008365630021741188,
+            "repairs": [
+              93,
+              102
+            ]
+          },
+          "vsUniform": {
+            "delta": 0.018154761904761903,
+            "flips": 261,
+            "harms": [
+              46,
+              71
+            ],
+            "lower": -0.0002883070233481444,
+            "repairs": [
+              88,
+              56
+            ]
+          },
+          "weight": "SMALL"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.571187641723356,
+          "balanced_nll": 0.6830099247583886,
+          "last_orientation": -0.13423955358053768,
+          "menu": "OLD",
+          "support": 2,
+          "train": 4335,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "LAG"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.5538690476190476,
+          "balanced_nll": 0.689635600649034,
+          "last_orientation": null,
+          "menu": "OLD",
+          "support": 9,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.017318594104308388,
+            "flips": 552,
+            "harms": [
+              225,
+              65
+            ],
+            "lower": -0.04045136522647767,
+            "repairs": [
+              75,
+              187
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0.009722222222222243,
+            "flips": 499,
+            "harms": [
+              245,
+              0
+            ],
+            "lower": -0.012757309731570271,
+            "repairs": [
+              0,
+              254
+            ]
+          },
+          "weight": "LAG"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.515249433106576,
+          "balanced_nll": 0.7416431742637926,
+          "last_orientation": null,
+          "menu": "OLD",
+          "support": 256,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.05593820861678005,
+            "flips": 447,
+            "harms": [
+              125,
+              139
+            ],
+            "lower": -0.08004388037024299,
+            "repairs": [
+              103,
+              80
+            ]
+          },
+          "vsRotate": {
+            "delta": 0.0014030612244897958,
+            "flips": 260,
+            "harms": [
+              66,
+              63
+            ],
+            "lower": -0.018495556152017027,
+            "repairs": [
+              65,
+              66
+            ]
+          },
+          "vsUniform": {
+            "delta": -0.0017290249433106544,
+            "flips": 180,
+            "harms": [
+              37,
+              54
+            ],
+            "lower": -0.018281069315012582,
+            "repairs": [
+              61,
+              28
+            ]
+          },
+          "weight": "LAG"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.571187641723356,
+          "balanced_nll": 0.6831108968893616,
+          "last_orientation": -0.12610015828329268,
+          "menu": "OLD",
+          "support": 2,
+          "train": 4335,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "ROTATE31"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.5538690476190476,
+          "balanced_nll": 0.6905433125719291,
+          "last_orientation": null,
+          "menu": "OLD",
+          "support": 9,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.017318594104308388,
+            "flips": 552,
+            "harms": [
+              225,
+              65
+            ],
+            "lower": -0.04045136522647767,
+            "repairs": [
+              75,
+              187
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0.009722222222222243,
+            "flips": 499,
+            "harms": [
+              245,
+              0
+            ],
+            "lower": -0.012757309731570271,
+            "repairs": [
+              0,
+              254
+            ]
+          },
+          "weight": "ROTATE31"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5138463718820862,
+          "balanced_nll": 0.73456039922296,
+          "last_orientation": null,
+          "menu": "OLD",
+          "support": 256,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.05734126984126984,
+            "flips": 445,
+            "harms": [
+              117,
+              147
+            ],
+            "lower": -0.08190485907988118,
+            "repairs": [
+              96,
+              85
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": -0.0031320861678004533,
+            "flips": 164,
+            "harms": [
+              28,
+              56
+            ],
+            "lower": -0.018184703988390814,
+            "repairs": [
+              53,
+              27
+            ]
+          },
+          "weight": "ROTATE31"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.571187641723356,
+          "balanced_nll": 0.6831218109775659,
+          "last_orientation": -0.12549651332596173,
+          "menu": "NEW",
+          "support": 2,
+          "train": 4335,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "UNIFORM"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.5441468253968254,
+          "balanced_nll": 0.6903490509368022,
+          "last_orientation": null,
+          "menu": "NEW",
+          "support": 9,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.027040816326530603,
+            "flips": 531,
+            "harms": [
+              92,
+              192
+            ],
+            "lower": -0.04963144963144962,
+            "repairs": [
+              187,
+              60
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "UNIFORM"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5269132653061224,
+          "balanced_nll": 0.7247078317904786,
+          "last_orientation": null,
+          "menu": "NEW",
+          "support": 256,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.04427437641723356,
+            "flips": 451,
+            "harms": [
+              147,
+              111
+            ],
+            "lower": -0.06747802249740051,
+            "repairs": [
+              86,
+              107
+            ]
+          },
+          "vsRotate": {
+            "delta": 0.0057823129251700685,
+            "flips": 192,
+            "harms": [
+              55,
+              37
+            ],
+            "lower": -0.012293268066819997,
+            "repairs": [
+              39,
+              61
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "UNIFORM"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.571187641723356,
+          "balanced_nll": 0.6832293301118253,
+          "last_orientation": -0.12011124616176683,
+          "menu": "NEW",
+          "support": 2,
+          "train": 4335,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "LARGE"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.5441468253968254,
+          "balanced_nll": 0.6896865605235287,
+          "last_orientation": null,
+          "menu": "NEW",
+          "support": 9,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.027040816326530603,
+            "flips": 531,
+            "harms": [
+              92,
+              192
+            ],
+            "lower": -0.04963144963144962,
+            "repairs": [
+              187,
+              60
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "LARGE"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5110544217687075,
+          "balanced_nll": 0.7329397047203736,
+          "last_orientation": null,
+          "menu": "NEW",
+          "support": 256,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.06013321995464853,
+            "flips": 516,
+            "harms": [
+              165,
+              137
+            ],
+            "lower": -0.0851063829787234,
+            "repairs": [
+              96,
+              118
+            ]
+          },
+          "vsRotate": {
+            "delta": -0.010076530612244899,
+            "flips": 307,
+            "harms": [
+              93,
+              68
+            ],
+            "lower": -0.027284803501041167,
+            "repairs": [
+              69,
+              77
+            ]
+          },
+          "vsUniform": {
+            "delta": -0.015858843537414964,
+            "flips": 249,
+            "harms": [
+              63,
+              73
+            ],
+            "lower": -0.031600340296814446,
+            "repairs": [
+              55,
+              58
+            ]
+          },
+          "weight": "LARGE"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.571187641723356,
+          "balanced_nll": 0.6830445166442036,
+          "last_orientation": -0.13081439876628387,
+          "menu": "NEW",
+          "support": 2,
+          "train": 4335,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "SMALL"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.5441468253968254,
+          "balanced_nll": 0.6921431317450246,
+          "last_orientation": null,
+          "menu": "NEW",
+          "support": 9,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.027040816326530603,
+            "flips": 531,
+            "harms": [
+              92,
+              192
+            ],
+            "lower": -0.04963144963144962,
+            "repairs": [
+              187,
+              60
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "SMALL"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5326388888888889,
+          "balanced_nll": 0.7437893734479082,
+          "last_orientation": null,
+          "menu": "NEW",
+          "support": 256,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.038548752834467126,
+            "flips": 442,
+            "harms": [
+              123,
+              126
+            ],
+            "lower": -0.06319014579507062,
+            "repairs": [
+              99,
+              94
+            ]
+          },
+          "vsRotate": {
+            "delta": 0.011507936507936507,
+            "flips": 273,
+            "harms": [
+              58,
+              70
+            ],
+            "lower": -0.008585373780738984,
+            "repairs": [
+              79,
+              66
+            ]
+          },
+          "vsUniform": {
+            "delta": 0.005725623582766438,
+            "flips": 119,
+            "harms": [
+              11,
+              44
+            ],
+            "lower": -0.006267538518557738,
+            "repairs": [
+              48,
+              16
+            ]
+          },
+          "weight": "SMALL"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.571187641723356,
+          "balanced_nll": 0.6831163024216105,
+          "last_orientation": -0.15890187769397174,
+          "menu": "NEW",
+          "support": 2,
+          "train": 4335,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "LAG"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.5441468253968254,
+          "balanced_nll": 0.6898971181476938,
+          "last_orientation": null,
+          "menu": "NEW",
+          "support": 9,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.027040816326530603,
+            "flips": 531,
+            "harms": [
+              92,
+              192
+            ],
+            "lower": -0.04963144963144962,
+            "repairs": [
+              187,
+              60
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "LAG"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.541780045351474,
+          "balanced_nll": 0.7289578748375345,
+          "last_orientation": null,
+          "menu": "NEW",
+          "support": 256,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.029407596371882085,
+            "flips": 423,
+            "harms": [
+              129,
+              104
+            ],
+            "lower": -0.05532913938330788,
+            "repairs": [
+              97,
+              93
+            ]
+          },
+          "vsRotate": {
+            "delta": 0.020649092970521542,
+            "flips": 346,
+            "harms": [
+              85,
+              73
+            ],
+            "lower": 0.0005999055266887113,
+            "repairs": [
+              98,
+              90
+            ]
+          },
+          "vsUniform": {
+            "delta": 0.014866780045351472,
+            "flips": 270,
+            "harms": [
+              54,
+              70
+            ],
+            "lower": -0.0036080993753141374,
+            "repairs": [
+              83,
+              63
+            ]
+          },
+          "weight": "LAG"
+        },
+        {
+          "arm": "LAST",
+          "ba": 0.571187641723356,
+          "balanced_nll": 0.6832881709920495,
+          "last_orientation": -0.11758653368670186,
+          "menu": "NEW",
+          "support": 2,
+          "train": 4335,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "ROTATE31"
+        },
+        {
+          "arm": "BAG",
+          "ba": 0.5441468253968254,
+          "balanced_nll": 0.6914475062773618,
+          "last_orientation": null,
+          "menu": "NEW",
+          "support": 9,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.027040816326530603,
+            "flips": 531,
+            "harms": [
+              92,
+              192
+            ],
+            "lower": -0.04963144963144962,
+            "repairs": [
+              187,
+              60
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "weight": "ROTATE31"
+        },
+        {
+          "arm": "WORD",
+          "ba": 0.5211309523809524,
+          "balanced_nll": 0.7423637385278749,
+          "last_orientation": null,
+          "menu": "NEW",
+          "support": 256,
+          "train": 4335,
+          "vsLAST": {
+            "delta": -0.05005668934240363,
+            "flips": 513,
+            "harms": [
+              154,
+              139
+            ],
+            "lower": -0.07913552161195969,
+            "repairs": [
+              109,
+              111
+            ]
+          },
+          "vsRotate": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsUniform": {
+            "delta": -0.0057823129251700685,
+            "flips": 192,
+            "harms": [
+              39,
+              61
+            ],
+            "lower": -0.023124173124173125,
+            "repairs": [
+              55,
+              37
+            ]
+          },
+          "weight": "ROTATE31"
+        }
+      ]
+    }
+  ]
+}
