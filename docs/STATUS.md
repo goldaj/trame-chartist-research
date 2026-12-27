@@ -586,6 +586,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 401–420)](../research/glass_ceiling/historical_report_review_20261227/batch_021.md) : produits/parités et inversion/réparation alias explicites ; gardes inactives sur fixtures, couverture faible ou élevée sans gain, coût complexe sous même masque. **470 rapports lus (50+420), 1551 chemins restent ; 114 lots,2539 ajustements et968 synthétiques inchangés**. Réserve fermée.
 
+### 27 décembre 2026 · Adjudications : validation des parts d'acceptation
+
+- [12 nouveaux PDF + relecture des32 précédents](../research/macro/20261227_treasury_auction_demand_gate/batch_003.md). Total44/182, **308/308 valeurs** (rendements, couverture, 4 montants d'acceptation), dates conformes. 138 documents restent ; première réception non confirmée. **114 lots,2539 ajustements,968 synthétiques,470 rapports inchangés**. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
