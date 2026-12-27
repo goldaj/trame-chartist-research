@@ -1015,6 +1015,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 27 décembre 2026 · Visibilité sur chemin de clôtures
 - [36 ajustements J+1](../results/experiments/20261227_d1_visibility_graph/REPORT.md), 256 fixtures, 603/731 lettres discordantes de l'ordre inversé ; LAST-VIS55,569 vs LAST57,362 %, borne −4,401 pp. Rang simple57,937 en2019,54,126 en2020–21 ; aucun transport. **163 lots,4490 ajustements (56 H+1,107 autres),968 synthétiques précédents,970 rapports**, réserve fermée.
 
+### 27 décembre 2026 · TRAIN non chevauchant H+1
+- [36 fits,72 évaluations](../results/experiments/20261227_h1_disjoint_training_stride/REPORT.md), N972 sur neuf phases stride9 ; LAST exactement identique pour tous12 menus sur2910 heures (54,903/57,119 %), à la différence de J+1. WORD plus sensible, aucune phase avec borne positive vs LAST. **164 lots,4562 ajustements (57 H+1,107 autres),968 synthétiques précédents,970 rapports**, réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
