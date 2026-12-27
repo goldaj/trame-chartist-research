@@ -658,6 +658,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [48 ajustements](../results/experiments/20261227_d1_volume_centroid_order/REPORT.md) : 2020/21 W 52,127 %, E 52,574 %, W-CROSS 54,294 % contre LAST 57,362 %, borne −6,118 pp. W/E diffèrent sur 25/731 ; inversion/rotation des mêmes volumes dépassent W en 2017, pas de valeur spécifique transportée. Total 122 lots et 2815 ajustements/rejeux (43 H+1, 79 J+1/autres), aucun 60 % confirmé.
 
+### 27 décembre · Lecture historique 481–500 (lot 025)
+
+[Audit détaillé](../research/glass_ceiling/historical_report_review_20261227/batch_025.md) : 500 historiques + 50 reprise = 550 lus. Deux candidats J+1 sans fit ; route rafales locale brute à auditer si données disponibles, pas de validation ni transfert. Les ablations de multiplicité/poids/rythme rivalisent. Total 122 lots et 2815 ajustements inchangés. Prochain 501–520.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
