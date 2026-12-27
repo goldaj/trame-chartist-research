@@ -17,6 +17,15 @@ Les deux pilotes utilisent uniquement lignes 1–3654 du CSV D1 Bitstamp épingl
 
 Au total ce matin : 5 lots, 48 bras (pas 48 grammaires indépendantes), tous exploratoires ; 1 lot H+1 et 4 J+1, pas de performance confirmée à 60 %. Ne pas retuner les familles sur ces dates. Bilan unique 8 h Strasbourg à la demande du propriétaire.
 
+### 27 décembre 2026 · Deuxième lot multi-volets (11 h 18–27)
+
+- [Intervalles J+1](../results/experiments/20261227_d1_interval_relation_grammar/REPORT.md), six bras : triangle 47,52 %, témoin deux signes 57,36 % sur 731 jours. [Diagnostic chronologique](../results/experiments/20261227_meta_d1_two_sign_transport/REPORT.md), 4 règles × 4 fenêtres : le score de 57,36 % est strictement identique au témoin à un signe, et ne se transporte pas aux autres périodes. Référence TWIN inchangée.
+- [Leadership de volume multi-actifs](../results/experiments/20261227_world_d1_liquidity_leadership/REPORT.md), six bras BTC/ETH/XRP/LTC, 731 jours : leader 52,70 %, BTC seul 55,68 %. Aucun gain. Archives natives locales vérifiées, sans banque gelée.
+- [Suffixe de couverture H+1](../results/experiments/20261227_h1_range_cover_suffix/REPORT.md), six bras, 2862 heures DEV : union redondante avec enveloppe, 0 frontière différente ; 54,45 % contre 54,32 % base. Aucun gain établi.
+- [Activité relative USD/EUR H+1](../results/experiments/20261227_h1_cross_quote_volume_leadership/REPORT.md), six bras, 2151 heures DEV : SIGN 54,64 % contre EUR 54,57 %, gain non établi ; moyenne EUR améliore le témoin USD sur ce lot exploratoire, pas CUT apparié.
+
+Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 grammaires uniques), dont 3 lots H+1 et 7 J+1 ; aucune promotion ou réserve utilisée. Continuer avec des familles distinctes sans re-tuner ces lots. Bilan unique à 8 h.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
