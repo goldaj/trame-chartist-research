@@ -1,0 +1,1021 @@
+{
+  "fixtures": "PASS",
+  "data_fnv1a64": "8bc16902c74ab2e0",
+  "legal": 10,
+  "windows": [
+    {
+      "lo": 2015,
+      "hi": 2016,
+      "train": 1094,
+      "test": 365,
+      "LAST": 0.4405878110349801,
+      "results": [
+        {
+          "name": "PRODUCT-ROOT",
+          "top": 0.5041095890410959,
+          "nll": 0.9859781463581122,
+          "illegalMass": 0.057515124512989894,
+          "illegalTop": 0,
+          "ba": 0.5,
+          "vsLAST": {
+            "delta": 0.059412188965019846,
+            "lower": 0.017804599771812896,
+            "flips": 188,
+            "repairs": 102,
+            "harms": 86
+          }
+        },
+        {
+          "name": "MASK-ROOT",
+          "top": 0.5041095890410959,
+          "nll": 0.9267427393407438,
+          "illegalMass": 0,
+          "illegalTop": 0,
+          "ba": 0.5,
+          "vsLAST": {
+            "delta": 0.059412188965019846,
+            "lower": 0.017804599771812896,
+            "flips": 188,
+            "repairs": 102,
+            "harms": 86
+          }
+        },
+        {
+          "name": "JOINT-ROOT",
+          "top": 0.5041095890410959,
+          "nll": 0.9539200897251229,
+          "illegalMass": 0,
+          "illegalTop": 0,
+          "ba": 0.5,
+          "vsLAST": {
+            "delta": 0.059412188965019846,
+            "lower": 0.017804599771812896,
+            "flips": 188,
+            "repairs": 102,
+            "harms": 86
+          }
+        },
+        {
+          "name": "PRODUCT-CURRENT",
+          "top": 0.5013698630136987,
+          "nll": 0.9448302784720396,
+          "illegalMass": 0.05347618213170925,
+          "illegalTop": 0,
+          "ba": 0.44042252674600313,
+          "vsLAST": {
+            "delta": -0.00016528428897704056,
+            "lower": -0.002627627627627628,
+            "flips": 4,
+            "repairs": 2,
+            "harms": 2
+          }
+        },
+        {
+          "name": "MASK-CURRENT",
+          "top": 0.5013698630136987,
+          "nll": 0.8884805110448452,
+          "illegalMass": 0,
+          "illegalTop": 0,
+          "ba": 0.44042252674600313,
+          "vsLAST": {
+            "delta": -0.00016528428897704056,
+            "lower": -0.002627627627627628,
+            "flips": 4,
+            "repairs": 2,
+            "harms": 2
+          }
+        },
+        {
+          "name": "JOINT-CURRENT",
+          "top": 0.5013698630136987,
+          "nll": 0.9185523037779718,
+          "illegalMass": 0,
+          "illegalTop": 0,
+          "ba": 0.4434126697920423,
+          "vsLAST": {
+            "delta": 0.002824858757062147,
+            "lower": 0,
+            "flips": 1,
+            "repairs": 1,
+            "harms": 0
+          }
+        }
+      ],
+      "attribution": [
+        {
+          "arm": "MASK-ROOT",
+          "control": "PRODUCT-ROOT",
+          "joint": {
+            "mean": 0.059235407017366085,
+            "lower": 0.059235407017366085
+          },
+          "direction": {
+            "mean": 0.00012770808644573586,
+            "lower": -0.00012906595056755152
+          },
+          "shape": {
+            "mean": 0.0591076989309202,
+            "lower": 0.05886804316304119
+          },
+          "shape_fraction": 0.9978440582604853
+        },
+        {
+          "arm": "JOINT-ROOT",
+          "control": "PRODUCT-ROOT",
+          "joint": {
+            "mean": 0.03205805663299294,
+            "lower": 0.007007074663263585
+          },
+          "direction": {
+            "mean": 0.00006679258495033353,
+            "lower": -0.00006506396344230621
+          },
+          "shape": {
+            "mean": 0.03199126404804288,
+            "lower": 0.006986970867918112
+          },
+          "shape_fraction": 0.9979165117301179
+        },
+        {
+          "arm": "MASK-CURRENT",
+          "control": "PRODUCT-CURRENT",
+          "joint": {
+            "mean": 0.05634976742720273,
+            "lower": 0.04981735587340552
+          },
+          "direction": {
+            "mean": 0.0014857032292745738,
+            "lower": -0.00021308169496664532
+          },
+          "shape": {
+            "mean": 0.054864064197928275,
+            "lower": 0.047372464042125875
+          },
+          "shape_fraction": 0.9736342615576221
+        },
+        {
+          "arm": "JOINT-CURRENT",
+          "control": "PRODUCT-CURRENT",
+          "joint": {
+            "mean": 0.02627797469407375,
+            "lower": -0.001307181162404188
+          },
+          "direction": {
+            "mean": 0.0015190025922274428,
+            "lower": -0.0001338365483580679
+          },
+          "shape": {
+            "mean": 0.024758972101846292,
+            "lower": -0.0016139528510907587
+          },
+          "shape_fraction": 0.9421948376953866
+        }
+      ]
+    },
+    {
+      "lo": 2016,
+      "hi": 2017,
+      "train": 1459,
+      "test": 366,
+      "LAST": 0.5306776556776557,
+      "results": [
+        {
+          "name": "PRODUCT-ROOT",
+          "top": 0.5655737704918032,
+          "nll": 0.9483052556136053,
+          "illegalMass": 0.04832871032327417,
+          "illegalTop": 0,
+          "ba": 0.5,
+          "vsLAST": {
+            "delta": -0.03067765567765568,
+            "lower": -0.0702409638554217,
+            "flips": 156,
+            "repairs": 61,
+            "harms": 95
+          }
+        },
+        {
+          "name": "MASK-ROOT",
+          "top": 0.5655737704918032,
+          "nll": 0.8987696678455878,
+          "illegalMass": 0,
+          "illegalTop": 0,
+          "ba": 0.5,
+          "vsLAST": {
+            "delta": -0.03067765567765568,
+            "lower": -0.0702409638554217,
+            "flips": 156,
+            "repairs": 61,
+            "harms": 95
+          }
+        },
+        {
+          "name": "JOINT-ROOT",
+          "top": 0.5655737704918032,
+          "nll": 0.9153138903975547,
+          "illegalMass": 0,
+          "illegalTop": 0,
+          "ba": 0.5,
+          "vsLAST": {
+            "delta": -0.03067765567765568,
+            "lower": -0.0702409638554217,
+            "flips": 156,
+            "repairs": 61,
+            "harms": 95
+          }
+        },
+        {
+          "name": "PRODUCT-CURRENT",
+          "top": 0.5601092896174863,
+          "nll": 0.9450187504558083,
+          "illegalMass": 0.04221549343522981,
+          "illegalTop": 0,
+          "ba": 0.5282967032967033,
+          "vsLAST": {
+            "delta": -0.002380952380952381,
+            "lower": -0.013525780682643427,
+            "flips": 7,
+            "repairs": 3,
+            "harms": 4
+          }
+        },
+        {
+          "name": "MASK-CURRENT",
+          "top": 0.5601092896174863,
+          "nll": 0.9016147234611769,
+          "illegalMass": 0,
+          "illegalTop": 0,
+          "ba": 0.5282967032967033,
+          "vsLAST": {
+            "delta": -0.002380952380952381,
+            "lower": -0.013525780682643427,
+            "flips": 7,
+            "repairs": 3,
+            "harms": 4
+          }
+        },
+        {
+          "name": "JOINT-CURRENT",
+          "top": 0.5601092896174863,
+          "nll": 0.9202682437692613,
+          "illegalMass": 0,
+          "illegalTop": 0,
+          "ba": 0.5015567765567766,
+          "vsLAST": {
+            "delta": -0.0291208791208791,
+            "lower": -0.07055459911460896,
+            "flips": 159,
+            "repairs": 63,
+            "harms": 96
+          }
+        }
+      ],
+      "attribution": [
+        {
+          "arm": "MASK-ROOT",
+          "control": "PRODUCT-ROOT",
+          "joint": {
+            "mean": 0.04953558776802006,
+            "lower": 0.04953558776802006
+          },
+          "direction": {
+            "mean": -0.00022759057809421067,
+            "lower": -0.000485253473384396
+          },
+          "shape": {
+            "mean": 0.04976317834611457,
+            "lower": 0.04950551545082436
+          },
+          "shape_fraction": 1.0045944862744
+        },
+        {
+          "arm": "JOINT-ROOT",
+          "control": "PRODUCT-ROOT",
+          "joint": {
+            "mean": 0.032991365216053475,
+            "lower": 0.02290112227392342
+          },
+          "direction": {
+            "mean": -0.00010142724647411526,
+            "lower": -0.00021721403203243153
+          },
+          "shape": {
+            "mean": 0.03309279246252749,
+            "lower": 0.022965077030403867
+          },
+          "shape_fraction": 1.0030743573601695
+        },
+        {
+          "arm": "MASK-CURRENT",
+          "control": "PRODUCT-CURRENT",
+          "joint": {
+            "mean": 0.043404026994632285,
+            "lower": 0.041588674253126484
+          },
+          "direction": {
+            "mean": 0.00022347151700719326,
+            "lower": -0.0008385527827248631
+          },
+          "shape": {
+            "mean": 0.04318055547762543,
+            "lower": 0.04075805152779065
+          },
+          "shape_fraction": 0.994851364435966
+        },
+        {
+          "arm": "JOINT-CURRENT",
+          "control": "PRODUCT-CURRENT",
+          "joint": {
+            "mean": 0.02475050668654579,
+            "lower": 0.013943983319944684
+          },
+          "direction": {
+            "mean": -0.001174641151959048,
+            "lower": -0.00225416597268495
+          },
+          "shape": {
+            "mean": 0.025925147838504862,
+            "lower": 0.014662740597353893
+          },
+          "shape_fraction": 1.047459276968968
+        }
+      ]
+    },
+    {
+      "lo": 2017,
+      "hi": 2018,
+      "train": 1825,
+      "test": 365,
+      "LAST": 0.46596711919292566,
+      "results": [
+        {
+          "name": "PRODUCT-ROOT",
+          "top": 0.5808219178082191,
+          "nll": 0.8937606690349853,
+          "illegalMass": 0.042798994461836874,
+          "illegalTop": 0,
+          "ba": 0.5,
+          "vsLAST": {
+            "delta": 0.03403288080707437,
+            "lower": 0.0009594388936677023,
+            "flips": 148,
+            "repairs": 66,
+            "harms": 82
+          }
+        },
+        {
+          "name": "MASK-ROOT",
+          "top": 0.5808219178082191,
+          "nll": 0.8500187965860667,
+          "illegalMass": 0,
+          "illegalTop": 0,
+          "ba": 0.5,
+          "vsLAST": {
+            "delta": 0.03403288080707437,
+            "lower": 0.0009594388936677023,
+            "flips": 148,
+            "repairs": 66,
+            "harms": 82
+          }
+        },
+        {
+          "name": "JOINT-ROOT",
+          "top": 0.5808219178082191,
+          "nll": 0.8718843338735228,
+          "illegalMass": 0,
+          "illegalTop": 0,
+          "ba": 0.5,
+          "vsLAST": {
+            "delta": 0.03403288080707437,
+            "lower": 0.0009594388936677023,
+            "flips": 148,
+            "repairs": 66,
+            "harms": 82
+          }
+        },
+        {
+          "name": "PRODUCT-CURRENT",
+          "top": 0.5835616438356165,
+          "nll": 0.8879231098854857,
+          "illegalMass": 0.03849890617337921,
+          "illegalTop": 0,
+          "ba": 0.47733217088055796,
+          "vsLAST": {
+            "delta": 0.011365051687632334,
+            "lower": 0.0023923444976076554,
+            "flips": 4,
+            "repairs": 4,
+            "harms": 0
+          }
+        },
+        {
+          "name": "MASK-CURRENT",
+          "top": 0.5835616438356165,
+          "nll": 0.847977625259517,
+          "illegalMass": 0,
+          "illegalTop": 0,
+          "ba": 0.47733217088055796,
+          "vsLAST": {
+            "delta": 0.011365051687632334,
+            "lower": 0.0023923444976076554,
+            "flips": 4,
+            "repairs": 4,
+            "harms": 0
+          }
+        },
+        {
+          "name": "JOINT-CURRENT",
+          "top": 0.5808219178082191,
+          "nll": 0.8680808066359303,
+          "illegalMass": 0,
+          "illegalTop": 0,
+          "ba": 0.47272387594968235,
+          "vsLAST": {
+            "delta": 0.006756756756756757,
+            "lower": -0.0045662100456621,
+            "flips": 6,
+            "repairs": 4,
+            "harms": 2
+          }
+        }
+      ],
+      "attribution": [
+        {
+          "arm": "MASK-ROOT",
+          "control": "PRODUCT-ROOT",
+          "joint": {
+            "mean": 0.043741872448926696,
+            "lower": 0.043741872448926696
+          },
+          "direction": {
+            "mean": -0.0004749539851313283,
+            "lower": -0.0009163098628964364
+          },
+          "shape": {
+            "mean": 0.04421682643405852,
+            "lower": 0.04372901204284444
+          },
+          "shape_fraction": 1.0108581082276802
+        },
+        {
+          "arm": "JOINT-ROOT",
+          "control": "PRODUCT-ROOT",
+          "joint": {
+            "mean": 0.02187633516146535,
+            "lower": 0.012260339915212203
+          },
+          "direction": {
+            "mean": -0.00010787638724637824,
+            "lower": -0.00020959370154887197
+          },
+          "shape": {
+            "mean": 0.021984211548711666,
+            "lower": 0.012345694848729112
+          },
+          "shape_fraction": 1.0049311910084617
+        },
+        {
+          "arm": "MASK-CURRENT",
+          "control": "PRODUCT-CURRENT",
+          "joint": {
+            "mean": 0.03994548462596951,
+            "lower": 0.03679509497899943
+          },
+          "direction": {
+            "mean": -0.001226215185248913,
+            "lower": -0.002324165422860019
+          },
+          "shape": {
+            "mean": 0.04117169981121849,
+            "lower": 0.03759915694423022
+          },
+          "shape_fraction": 1.0306972163870503
+        },
+        {
+          "arm": "JOINT-CURRENT",
+          "control": "PRODUCT-CURRENT",
+          "joint": {
+            "mean": 0.019842303249553248,
+            "lower": 0.009210429841278865
+          },
+          "direction": {
+            "mean": -0.0010039553360385541,
+            "lower": -0.0021924206878206074
+          },
+          "shape": {
+            "mean": 0.020846258585591994,
+            "lower": 0.009609813386787158
+          },
+          "shape_fraction": 1.0505967136683767
+        }
+      ]
+    },
+    {
+      "lo": 2018,
+      "hi": 2019,
+      "train": 2190,
+      "test": 365,
+      "LAST": 0.5563164534150298,
+      "results": [
+        {
+          "name": "PRODUCT-ROOT",
+          "top": 0.4767123287671233,
+          "nll": 0.9402967510828885,
+          "illegalMass": 0.03782007418337624,
+          "illegalTop": 0,
+          "ba": 0.5,
+          "vsLAST": {
+            "delta": -0.05631645341502975,
+            "lower": -0.086503786512802,
+            "flips": 185,
+            "repairs": 84,
+            "harms": 101
+          }
+        },
+        {
+          "name": "MASK-ROOT",
+          "top": 0.4767123287671233,
+          "nll": 0.9017429383513671,
+          "illegalMass": 0,
+          "illegalTop": 0,
+          "ba": 0.5,
+          "vsLAST": {
+            "delta": -0.05631645341502975,
+            "lower": -0.086503786512802,
+            "flips": 185,
+            "repairs": 84,
+            "harms": 101
+          }
+        },
+        {
+          "name": "JOINT-ROOT",
+          "top": 0.4767123287671233,
+          "nll": 0.9153307021931011,
+          "illegalMass": 0,
+          "illegalTop": 0,
+          "ba": 0.5,
+          "vsLAST": {
+            "delta": -0.05631645341502975,
+            "lower": -0.086503786512802,
+            "flips": 185,
+            "repairs": 84,
+            "harms": 101
+          }
+        },
+        {
+          "name": "PRODUCT-CURRENT",
+          "top": 0.4876712328767123,
+          "nll": 0.9273764529089463,
+          "illegalMass": 0.03438100219824992,
+          "illegalTop": 0,
+          "ba": 0.5534180332792695,
+          "vsLAST": {
+            "delta": -0.002898420135760197,
+            "lower": -0.013966480446927373,
+            "flips": 5,
+            "repairs": 2,
+            "harms": 3
+          }
+        },
+        {
+          "name": "MASK-CURRENT",
+          "top": 0.4876712328767123,
+          "nll": 0.8919995493256321,
+          "illegalMass": 0,
+          "illegalTop": 0,
+          "ba": 0.5534180332792695,
+          "vsLAST": {
+            "delta": -0.002898420135760197,
+            "lower": -0.013966480446927373,
+            "flips": 5,
+            "repairs": 2,
+            "harms": 3
+          }
+        },
+        {
+          "name": "JOINT-CURRENT",
+          "top": 0.4876712328767123,
+          "nll": 0.9075010144740091,
+          "illegalMass": 0,
+          "illegalTop": 0,
+          "ba": 0.5056917162251456,
+          "vsLAST": {
+            "delta": -0.050624737189884056,
+            "lower": -0.0846706334896021,
+            "flips": 183,
+            "repairs": 84,
+            "harms": 99
+          }
+        }
+      ],
+      "attribution": [
+        {
+          "arm": "MASK-ROOT",
+          "control": "PRODUCT-ROOT",
+          "joint": {
+            "mean": 0.0385538127315216,
+            "lower": 0.0385538127315216
+          },
+          "direction": {
+            "mean": 0.0003695491434310093,
+            "lower": 0.00019348116366382442
+          },
+          "shape": {
+            "mean": 0.038184263588090926,
+            "lower": 0.03800819560832371
+          },
+          "shape_fraction": 0.9904147186167004
+        },
+        {
+          "arm": "JOINT-ROOT",
+          "control": "PRODUCT-ROOT",
+          "joint": {
+            "mean": 0.02496604888978735,
+            "lower": 0.014896022955084133
+          },
+          "direction": {
+            "mean": 0.00009836784888662732,
+            "lower": 0.00005197439425845585
+          },
+          "shape": {
+            "mean": 0.024867681040900695,
+            "lower": 0.014761701407557884
+          },
+          "shape_fraction": 0.9960599352616468
+        },
+        {
+          "arm": "MASK-CURRENT",
+          "control": "PRODUCT-CURRENT",
+          "joint": {
+            "mean": 0.03537690358331484,
+            "lower": 0.033174138031179586
+          },
+          "direction": {
+            "mean": 0.001413953382227095,
+            "lower": 0.000869133728347033
+          },
+          "shape": {
+            "mean": 0.033962950201087784,
+            "lower": 0.032082710167083285
+          },
+          "shape_fraction": 0.960031737122015
+        },
+        {
+          "arm": "JOINT-CURRENT",
+          "control": "PRODUCT-CURRENT",
+          "joint": {
+            "mean": 0.019875438434932145,
+            "lower": 0.009716591004765423
+          },
+          "direction": {
+            "mean": -0.000493268343771109,
+            "lower": -0.0017529343083570847
+          },
+          "shape": {
+            "mean": 0.020368706778703255,
+            "lower": 0.009995626411009206
+          },
+          "shape_fraction": 1.024817985544619
+        }
+      ]
+    },
+    {
+      "lo": 2019,
+      "hi": 2020,
+      "train": 2555,
+      "test": 365,
+      "LAST": 0.5100522899386946,
+      "results": [
+        {
+          "name": "PRODUCT-ROOT",
+          "top": 0.5041095890410959,
+          "nll": 0.9240399116320962,
+          "illegalMass": 0.034807062829850605,
+          "illegalTop": 0,
+          "ba": 0.5,
+          "vsLAST": {
+            "delta": -0.010052289938694559,
+            "lower": -0.061538461538461514,
+            "flips": 177,
+            "repairs": 84,
+            "harms": 93
+          }
+        },
+        {
+          "name": "MASK-ROOT",
+          "top": 0.5041095890410959,
+          "nll": 0.8886126488959689,
+          "illegalMass": 0,
+          "illegalTop": 0,
+          "ba": 0.5,
+          "vsLAST": {
+            "delta": -0.010052289938694559,
+            "lower": -0.061538461538461514,
+            "flips": 177,
+            "repairs": 84,
+            "harms": 93
+          }
+        },
+        {
+          "name": "JOINT-ROOT",
+          "top": 0.5041095890410959,
+          "nll": 0.8996933250475635,
+          "illegalMass": 0,
+          "illegalTop": 0,
+          "ba": 0.5,
+          "vsLAST": {
+            "delta": -0.010052289938694559,
+            "lower": -0.061538461538461514,
+            "flips": 177,
+            "repairs": 84,
+            "harms": 93
+          }
+        },
+        {
+          "name": "PRODUCT-CURRENT",
+          "top": 0.5068493150684932,
+          "nll": 0.9200001364456294,
+          "illegalMass": 0.03062010649102101,
+          "illegalTop": 0,
+          "ba": 0.5100522899386946,
+          "vsLAST": {
+            "delta": 0,
+            "lower": -0.005714285714285714,
+            "flips": 2,
+            "repairs": 1,
+            "harms": 1
+          }
+        },
+        {
+          "name": "MASK-CURRENT",
+          "top": 0.5068493150684932,
+          "nll": 0.8887680675064281,
+          "illegalMass": 0,
+          "illegalTop": 0,
+          "ba": 0.5100522899386946,
+          "vsLAST": {
+            "delta": 0,
+            "lower": -0.005714285714285714,
+            "flips": 2,
+            "repairs": 1,
+            "harms": 1
+          }
+        },
+        {
+          "name": "JOINT-CURRENT",
+          "top": 0.5068493150684932,
+          "nll": 0.9001385703097784,
+          "illegalMass": 0,
+          "illegalTop": 0,
+          "ba": 0.5100522899386946,
+          "vsLAST": {
+            "delta": 0,
+            "lower": -0.005714285714285714,
+            "flips": 2,
+            "repairs": 1,
+            "harms": 1
+          }
+        }
+      ],
+      "attribution": [
+        {
+          "arm": "MASK-ROOT",
+          "control": "PRODUCT-ROOT",
+          "joint": {
+            "mean": 0.03542726273612133,
+            "lower": 0.035427262736121325
+          },
+          "direction": {
+            "mean": 0.00015183664021358581,
+            "lower": -0.0001701036662505456
+          },
+          "shape": {
+            "mean": 0.03527542609590817,
+            "lower": 0.03495348578944404
+          },
+          "shape_fraction": 0.99571413006576
+        },
+        {
+          "arm": "JOINT-ROOT",
+          "control": "PRODUCT-ROOT",
+          "joint": {
+            "mean": 0.024346586584525355,
+            "lower": 0.014049762421394175
+          },
+          "direction": {
+            "mean": 0.000035248050519669325,
+            "lower": -0.00003772289552581698
+          },
+          "shape": {
+            "mean": 0.024311338534005494,
+            "lower": 0.013927688512627375
+          },
+          "shape_fraction": 0.9985522385079532
+        },
+        {
+          "arm": "MASK-CURRENT",
+          "control": "PRODUCT-CURRENT",
+          "joint": {
+            "mean": 0.031232068939197107,
+            "lower": 0.03001614552583556
+          },
+          "direction": {
+            "mean": 0.00016955677784139913,
+            "lower": -0.0005182292014816863
+          },
+          "shape": {
+            "mean": 0.031062512161355565,
+            "lower": 0.02942428200760123
+          },
+          "shape_fraction": 0.9945710680207693
+        },
+        {
+          "arm": "JOINT-CURRENT",
+          "control": "PRODUCT-CURRENT",
+          "joint": {
+            "mean": 0.019861566135850252,
+            "lower": 0.00965348093413395
+          },
+          "direction": {
+            "mean": 0.002481123173404319,
+            "lower": 0.000529915918031225
+          },
+          "shape": {
+            "mean": 0.017380442962445817,
+            "lower": 0.00784070779910531
+          },
+          "shape_fraction": 0.875079177722748
+        }
+      ]
+    },
+    {
+      "lo": 2020,
+      "hi": 2022,
+      "train": 2920,
+      "test": 731,
+      "LAST": 0.573618844975629,
+      "results": [
+        {
+          "name": "PRODUCT-ROOT",
+          "top": 0.5362517099863201,
+          "nll": 0.8143124875863936,
+          "illegalMass": 0.03240433518250924,
+          "illegalTop": 0,
+          "ba": 0.5,
+          "vsLAST": {
+            "delta": -0.07361884497562893,
+            "lower": -0.10505932139348595,
+            "flips": 333,
+            "repairs": 125,
+            "harms": 208
+          }
+        },
+        {
+          "name": "MASK-ROOT",
+          "top": 0.5362517099863201,
+          "nll": 0.7813715069843847,
+          "illegalMass": 0,
+          "illegalTop": 0,
+          "ba": 0.5,
+          "vsLAST": {
+            "delta": -0.07361884497562893,
+            "lower": -0.10505932139348595,
+            "flips": 333,
+            "repairs": 125,
+            "harms": 208
+          }
+        },
+        {
+          "name": "JOINT-ROOT",
+          "top": 0.5362517099863201,
+          "nll": 0.804902946949463,
+          "illegalMass": 0,
+          "illegalTop": 0,
+          "ba": 0.5,
+          "vsLAST": {
+            "delta": -0.07361884497562893,
+            "lower": -0.10505932139348595,
+            "flips": 333,
+            "repairs": 125,
+            "harms": 208
+          }
+        },
+        {
+          "name": "PRODUCT-CURRENT",
+          "top": 0.533515731874145,
+          "nll": 0.8052094497115758,
+          "illegalMass": 0.02775239299701574,
+          "illegalTop": 0,
+          "ba": 0.5721173434741273,
+          "vsLAST": {
+            "delta": -0.0015015015015015015,
+            "lower": -0.005847953216374269,
+            "flips": 3,
+            "repairs": 1,
+            "harms": 2
+          }
+        },
+        {
+          "name": "MASK-CURRENT",
+          "top": 0.533515731874145,
+          "nll": 0.7770033781144114,
+          "illegalMass": 0,
+          "illegalTop": 0,
+          "ba": 0.5721173434741273,
+          "vsLAST": {
+            "delta": -0.0015015015015015015,
+            "lower": -0.005847953216374269,
+            "flips": 3,
+            "repairs": 1,
+            "harms": 2
+          }
+        },
+        {
+          "name": "JOINT-CURRENT",
+          "top": 0.533515731874145,
+          "nll": 0.7996800643485462,
+          "illegalMass": 0,
+          "illegalTop": 0,
+          "ba": 0.5721173434741273,
+          "vsLAST": {
+            "delta": -0.0015015015015015015,
+            "lower": -0.005847953216374269,
+            "flips": 3,
+            "repairs": 1,
+            "harms": 2
+          }
+        }
+      ],
+      "attribution": [
+        {
+          "arm": "MASK-ROOT",
+          "control": "PRODUCT-ROOT",
+          "joint": {
+            "mean": 0.03294098060201267,
+            "lower": 0.03294098060201267
+          },
+          "direction": {
+            "mean": -0.00005110614915068196,
+            "lower": -0.0002165868900283945
+          },
+          "shape": {
+            "mean": 0.03299208675116314,
+            "lower": 0.032835315522963225
+          },
+          "shape_fraction": 1.0015514458955526
+        },
+        {
+          "arm": "JOINT-ROOT",
+          "control": "PRODUCT-ROOT",
+          "joint": {
+            "mean": 0.00940954063693249,
+            "lower": 0.00609155868976806
+          },
+          "direction": {
+            "mean": -0.000008940582012487445,
+            "lower": -0.000040402664482250904
+          },
+          "shape": {
+            "mean": 0.00941848121894516,
+            "lower": 0.00608397550719986
+          },
+          "shape_fraction": 1.0009501613689384
+        },
+        {
+          "arm": "MASK-CURRENT",
+          "control": "PRODUCT-CURRENT",
+          "joint": {
+            "mean": 0.02820607159716164,
+            "lower": 0.027682891857825586
+          },
+          "direction": {
+            "mean": 0.00037128015914974946,
+            "lower": -0.00005565291129962412
+          },
+          "shape": {
+            "mean": 0.027834791438012225,
+            "lower": 0.027122986397345276
+          },
+          "shape_fraction": 0.9868368709952939
+        },
+        {
+          "arm": "JOINT-CURRENT",
+          "control": "PRODUCT-CURRENT",
+          "joint": {
+            "mean": 0.005529385363023557,
+            "lower": 0.0018616599652078304
+          },
+          "direction": {
+            "mean": -0.000006315512642128485,
+            "lower": -0.0002433592262021084
+          },
+          "shape": {
+            "mean": 0.00553570087566568,
+            "lower": 0.0019173015009944097
+          },
+          "shape_fraction": 1.0011421726335727
+        }
+      ]
+    }
+  ]
+}

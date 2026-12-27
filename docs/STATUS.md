@@ -454,6 +454,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 201–220)](../research/glass_ceiling/historical_report_review_20261227/batch_011.md) : deux scores UTC explicitement invalidés, durée sur la même coupure et redondance algébrique des magnitudes, proxy volume non indépendant, complexité de décodeur sans gain. **270 rapports lus (50+220), 1751 chemins restent ; 99 lots,1949 ajustements et840 synthétiques inchangés**. Réserve fermée.
 
+### 27 décembre 2026 · Attribution direction / forme du token bougie
+
+- [42 replays diagnostiques des modèles existants, 24 comparaisons](../results/experiments/20261227_d1_ordered_candle_nll_decomposition/REPORT.md). Identité des métrriques antérieures et chaîne NLL exactes. 2020/21 masque conditionnel : gain joint0,028206 nats, dont **98,68 %** forme conditionnellement au sens ; direction0,000371, borne−0,000056. Joint conditionnel forme >100% du gain, direction légèrement dégradée. Ne pas confondre token et objectif de direction. **99 lots,1949 ajustements et840 synthétiques inchangés** (42 replays diagnostiques supplémentaires hors décompte),270 rapports lus. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
