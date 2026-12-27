@@ -310,6 +310,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [7/8 éditions historiques](../research/macro/20261227_h15_archived_weekly_join_gate/REPORT.md), 32 dates conjointes, 64/64 rendements 10 ans nominal/réel et 32/32 écarts identiques XML Treasury actuel. 3 dates fériées sans valeur, 1 HTTP404 ; édition datée 3–8 jours après observation, pas de première réception prouvée. Contrôle documentaire sans fit, 72 lots, 1019 bras marché/associés +840 synthétiques et 130 rapports lus inchangés. Aucun accès réserve.
 
+### 27 décembre 2026 · Frontière oracle des changements d'expert J+1
+
+- [Six frontières exactes](../results/experiments/20261227_meta_d1_oracle_switch_complexity/REPORT.md), six experts reproduits : sur 731 jours, 2 changements oracle donnent 60,104%, 25 à70%, 72 à80%, 159 à90%, plafond94,904% avec 233 changements min. LAST+inverse couvre100% trivialement, nécessite 352 changements min. Diagnostic non causal, aucune chaîne publiée, aucun gain réel. 72 lots, 1019 bras marché/associés +840 synthétiques et130 rapports lus inchangés. Aucun accès réserve.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
