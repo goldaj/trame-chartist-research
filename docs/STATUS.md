@@ -642,6 +642,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [Audit détaillé](../research/glass_ceiling/historical_report_review_20261227/batch_024.md) : 480 historiques + 50 reprise = 530 rapports lus. Trois ports J+1 sans fit ; distinguer origines de clôture et événements disjoints, vérifier les alias entre champs avant de les compter. Aucun ajustement nouveau : 120 lots et 2759 ajustements inchangés. Prochain 481–500.
 
+### 27 décembre · Surprise effort/résultat H+1
+
+[8 ajustements](../results/experiments/20261227_h1_effort_result_surprise_transport/REPORT.md), 8696 TRAIN / 2800 TEST : tous vecteurs exactement LAST 55,905 %, zéro changement de décision. S/A 360/2800 discordants, S/R 572, S/retard 1370 ; richesse du token sans gain de direction. Total 121 lots et 2767 ajustements/rejeux (43 H+1, 78 J+1/autres), aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
