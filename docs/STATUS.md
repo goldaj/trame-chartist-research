@@ -1099,6 +1099,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 27 décembre 2026 · Objectif rendement continu versus direction
 - [90 ajustements](../results/experiments/20261227_d1_continuous_target_objective/REPORT.md), BAL-MEDIAN18/18 exact CLASS. LAST BAL-MEAN inverse5/6 fenêtres, récent42,638 vs57,362 %, borne−21,012pp. BAL-CLIP/RAW-MEAN LAST50% toutes fenêtres. Espérance amplitude ≠ objectif direction, pas de transport. **183 lots,5620 ajustements (61 H+1,122 autres),968 synthétiques précédents,1090 rapports**, réserve fermée.
 
+- [20 autres rapports (positions 1041–1060)](../research/glass_ceiling/historical_report_review_20261227/batch_053.md) : MARGINLANG confirme distinction amplitude/direction, QUARTERCLOCK dissocie émission/observation/agrégation, GRAMMARCOACH sépare choix de dialecte et émission, AGEHOUR disponibilité historique et activité. **1110 rapports lus (50 reprise +1060 historiques),911 chemins restent ; 183 lots/5620 ajustements,968 synthétiques précédents inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
