@@ -1,0 +1,103 @@
+{
+  "fixtures": "PASS",
+  "monitor": 2896,
+  "oof": 6600,
+  "ranking_diagnostics": [
+    {
+      "conditional_auc": [
+        0.5196040809549287,
+        0.5423036887645566
+      ],
+      "conditional_oracle": 0.5613097598321932,
+      "global_auc": 0.5732086424719062,
+      "global_oracle": 0.5613097598321932,
+      "name": "NESTED"
+    },
+    {
+      "conditional_auc": [
+        0.5278038115971441,
+        0.5241505920239412
+      ],
+      "conditional_oracle": 0.5595452304982051,
+      "global_auc": 0.5702113761086164,
+      "global_oracle": 0.5551990391951684,
+      "name": "ROLL"
+    },
+    {
+      "conditional_auc": [
+        0.5100271202700958,
+        0.49490721163229456
+      ],
+      "conditional_oracle": 0.5589578493164477,
+      "global_auc": 0.558303188892913,
+      "global_oracle": 0.5572062032415235,
+      "name": "LAG"
+    }
+  ],
+  "results": [
+    {
+      "ba": 0.5589578493164477,
+      "delta": 0.0,
+      "flips": 0,
+      "harms": 0,
+      "lower": 0.0,
+      "name": "LAST",
+      "repairs": 0
+    },
+    {
+      "ba": 0.5560526743975764,
+      "delta": -0.0029051749188712117,
+      "flips": 221,
+      "harms": 116,
+      "lower": -0.011189516465999999,
+      "name": "NESTED",
+      "repairs": 105
+    },
+    {
+      "ba": 0.5534621850102803,
+      "delta": -0.005495664306167325,
+      "flips": 175,
+      "harms": 96,
+      "lower": -0.01311005480542543,
+      "name": "ROLL",
+      "repairs": 79
+    },
+    {
+      "ba": 0.5570604315510059,
+      "delta": -0.0018974177654417224,
+      "flips": 23,
+      "harms": 14,
+      "lower": -0.004594320607773683,
+      "name": "LAG",
+      "repairs": 9
+    },
+    {
+      "ba": 0.5600925304295422,
+      "delta": 0.00113468111309456,
+      "flips": 60,
+      "harms": 29,
+      "lower": -0.003053551662277186,
+      "name": "NESTED-RANK",
+      "repairs": 31
+    },
+    {
+      "ba": 0.5595452304982051,
+      "delta": 0.0005873811817574959,
+      "flips": 14,
+      "harms": 6,
+      "lower": -0.001369308320443902,
+      "name": "ROLL-RANK",
+      "repairs": 8
+    },
+    {
+      "ba": 0.5589578493164477,
+      "delta": 0.0,
+      "flips": 0,
+      "harms": 0,
+      "lower": 0.0,
+      "name": "LAG-RANK",
+      "repairs": 0
+    }
+  ],
+  "train": 8744
+}
