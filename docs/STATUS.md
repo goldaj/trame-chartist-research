@@ -1115,6 +1115,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 28 décembre 2026 · Transport H+1 de la paire d'excursions
 - [8 fits,16 évaluations](../results/experiments/20261228_h1_excursion_pair_transport/REPORT.md),8750/2908,REL=1 sur11658 mots ; JOINT54,892 vs LAST54,871 puis56,441 vs57,089,136/163 changements et bornes négatives. Quatre témoins exact LAST. **187 lots,5764 ajustements/rejeux (63 H+1,124 autres),968 synthétiques précédents,1130 rapports**, réserve fermée.
 
+### 28 décembre 2026 · Diffusion des mots sur hypercube J+1
+- [48 ajustements](../results/experiments/20261228_d1_hypercube_word_smoothing/REPORT.md),327680 tests de noyaux. DIFFUSE NLL améliore WORD 6/6 mais aucune borne directionnelle positive vs WORD ; récent0,698489 vs0,771591 et BA50,930 vs LAST57,362. HALF-LAST exactement LAST, HALF-ALL50 % six fenêtres. **188 lots,5812 ajustements (63 H+1,125 autres),968 synthétiques précédents,1130 rapports lus**, réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
