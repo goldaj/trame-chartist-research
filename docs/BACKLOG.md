@@ -1,5 +1,13 @@
 # Backlog TRAME — maintenance et reprise scientifique
 
+## 27 décembre 2026 · Reprise expérimentale sans archives manquantes
+
+Jason demande de poursuivre avec les données disponibles plutôt que d'attendre les banques CUT/LTC/GLD. La référence et les réserves restent inchangées. Prioriser un test préenregistré à chaque cycle utile ; autrement changer de famille ou faire un contrôle synthétique explicitement identifié. Les témoins locaux doivent être appariés ; ne pas attribuer une comparaison agrégée à CUT/TWIN sans vecteurs exacts.
+
+- [Alphabet conditionnel et durée dynamique](../results/experiments/20261227_d1_context_alphabet/REPORT.md) : 16 bras, 731 jours BTC, meilleur 52,38 %. Le gain relatif (+2,88 points face au témoin à durée dynamique) ne dépasse pas la référence. Ne pas retuner.
+- [Compensation après impulsion](../results/experiments/20261227_d1_impulse_reversal_replication/REPORT.md) : quatre bras, 731 jours, 50,78 % contre 51,03 % comptes seuls. Réplication exploratoire après résultat connu, filtre causal. Ne pas retuner.
+- Pour H+1, utiliser des lots historiques effectivement accessibles avant 2022 avec témoins locaux sur support commun ; sinon travailler sur un autre aspect de la représentation et ne pas annoncer un nouveau score horaire.
+
 ## Priorité du 11 décembre : tester ce qui peut faire sortir du plateau
 
 Lire le [plan par horizon](../research/token_grammar/PRIORITE_SORTIE_PLATEAU_20261211.md). Priorité aux tests de fraîcheur et de source orthogonale à H+1, au modèle résiduel à J+1, et à la qualification des contrôles. Continuer les volets existants, pas de nouveau décompte de variantes.
