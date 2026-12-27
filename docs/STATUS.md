@@ -246,6 +246,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Contrôle Treasury/H.15](../research/macro/20261227_treasury_real_yield_vintage_gate/REPORT.md) : le 7 ans du 22/01/2013 dans l'XML actuel égale la valeur corrigée annoncée 13/11/2017, pas l'originale. Aucune inversion de signes testés sur ce cas ; omission H.15 datée 17/09/2018 dans publication 18/09, corr. annoncée 19/09. Le délai et le millésime restent non qualifiés pour entrée BTC réelle ; aucune nouvelle prédiction. 61 lots marché/associés / 772 bras / 840 synthétiques inchangés.
 
+### 27 décembre 2026 · ZEC/BTC H1 : entraînement long et taille égale
+
+- [Gate 2018](../results/experiments/20261227_h1_zecbtc_longer_training/SOURCE_GATE.md) : 43 hors grille et 3 partielles, arrêté avant fit ; [nouveau protocole 36 ajustements](../results/experiments/20261227_h1_zecbtc_longer_training_grid_filtered/REPORT.md), 8653 heures valides 2018, SHORT1374/LONG9715/MATCH1374, DEV1337. BTC DETAIL SHORT57,069 %, LONG56,480 % identique LAST, MATCH51,839 %. LAG LONG revient à LAST ; ZEC/BTC OTHER LONG/MATCH revient à LAST53,487 %. Aucun gain face aux témoins forts. Total 62 lots marché/associés, 808 bras marché/associés, 840 synthétiques séparés, 23 H+1/39 J+1 et alternatives. Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
