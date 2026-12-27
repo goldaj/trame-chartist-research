@@ -522,6 +522,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 321–340)](../research/glass_ceiling/historical_report_review_20261227/batch_017.md) : facteurs disjoints, cases libres, bornes masquées, suffixes sans chevauchement, jeux abstraits et réparation ordinale. Deux principaux J+1 sans fit ; invariant combinatoire ou Brier ≠ direction, transfert de chevauchement non confirmé. **390 rapports lus (50+340), 1631 chemins restent ; 106 lots,2285 ajustements et968 synthétiques inchangés**. Réserve fermée.
 
+### 27 décembre 2026 · Transport H+1 du quotient par symétrie
+
+- [9 ajustements](../results/experiments/20261227_h1_symmetry_quotient_transport/REPORT.md), 8725/2858. SIGN-BOTH54,778 % vs FREE53,644 (gain descriptif, borne−0,708), LAST55,987 %, MAG-FLIP54,297 %, MAG-BOTH51,569 %. Invariants exacts, deux sorties identiques ; régularisation sans apport confirmé à la direction. **107 lots,2294 ajustements/rejeux (36 H+1, 71 J+1/alternatives)**,968 synthétiques,390 rapports lus. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
