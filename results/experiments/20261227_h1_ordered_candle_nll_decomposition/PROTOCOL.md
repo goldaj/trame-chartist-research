@@ -1,0 +1,7 @@
+# Préenregistrement : attribution de NLL de la bougie H+1
+
+Rejouer intégralement le lot `20261227_h1_ordered_candle_token_transport` (37d9c879d8e86c78eac20d7c78a7f25a0f303156), aucune variation de fit, dates, source ou choix de seuil. 16 archives Bitstamp natives 2018 TRAIN, août/septembre/novembre/décembre 2019 DEV, empreintes et segments inchangés, réserve fermée.
+
+Décomposer à chaque origine la NLL jointe en NLL direction (close t+1 > close t) et NLL de la forme conditionnelle à la direction. Mesurer les quatre comparaisons MASK/JOINT vs PRODUCT, conditionnement identique, moyens et bornes 5% sur les mêmes 1000 tirages par blocs 24 h dans les deux segments DEV. Vérifier l'identité numérique à 1e-12 pour chaque cas, et que les métrriques existantes correspondent exactement au JSON original. Fraction de forme du gain joint seulement si gain total positif; supérieure à 100% signifie compensation d'un effet direction négatif.
+
+Sept replays des modèles existants (hors décompte des lots et fit nouveaux), quatre comparaisons d'attribution ; deux exécutions identiques, budget monothread 60s. Aucun prix ou résultat individuel publié. Si le résultat reproduit l'attribution J+1, on consolide la recommandation de séparer représentation et direction. Pas de promotion ni déclaration d'impossibilité générale.
