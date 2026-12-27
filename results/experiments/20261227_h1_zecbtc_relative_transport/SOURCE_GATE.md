@@ -1,0 +1,3 @@
+# Source gate — transfert H1 ZEC/BTC initial
+
+Quatre ZIP et CHECKSUM publics vérifiés, mais couverture stricte échoue : 2916/2928 heures, 12 manquantes (8 août, 4 novembre). Septembre et décembre complets, 0 doublon/extra. Le runner s'est arrêté sur l'assertion de cardinalité **avant tout ajustement**. Aucun score de marché calculé dans ce protocole. Voir [agrégats](source_gate.json) et [protocole gelé](PROTOCOL.md). Ne pas réessayer les mêmes archives : un nouveau protocole explicitement gap-aware pourra exploiter les séquences contiguës, avec mêmes origines toutes cibles et aucune imputation, sans modifier ce gate historique. Pas d'accès réserve.
