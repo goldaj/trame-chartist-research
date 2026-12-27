@@ -298,6 +298,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [7 bras](../results/experiments/20261227_h1_conditional_rank_correction/REPORT.md), 6600 OOF /2896 TEST. NESTED-RANK 56,009 vs LAST55,896 (+0,113 pp, 31/29 réparations/dommages, borne−0,305) ; ROLL-RANK55,955 borne−0,137. **Même le plafond oracle à deux seuils intra-signe est 56,131 %**, insuffisant. AUROC intra-signe NESTED51,960/54,230. Aucun gain transporté ou confirmé ; chercher information qui change réellement le classement intra-signe. Total 71 lots, 1007 bras marché/associés (26 H+1, 45 J+1/alternatives), 840 synthétiques et 110 rapports lus. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Couplage d'orientation USD/EUR H+1
+
+- [12 bras](../results/experiments/20261227_world_h1_quote_orientation_coupling/REPORT.md), 2157 TRAIN/2181 TEST Q2 : association propre négative dans les deux devises TRAIN/TEST, croisée contemporaine aussi mais moins forte TEST (USD −14,386 pp propre /−9,087 croisée, EUR−10,022/−7,980). LAST USD57,193 et EUR55,011 ; JOINT-LAG exactement les deux. Aucun gain, 329/2181 cibles discordantes. Même place, pas preuve de cause. Total 72 lots, 1019 bras marché/associés (27 H+1, 45 J+1/alternatives), 840 synthétiques et 110 rapports lus. Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
