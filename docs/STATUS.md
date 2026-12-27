@@ -238,6 +238,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Lot historique 001](../research/glass_ceiling/historical_report_review_20261227/batch_001.md) : 20 rapports pré-2022 lus intégralement parmi 1971 chemins uniques indexés ; aucun exclu dans ce lot. Prochain 21–40. Confirme les mécanismes forme≠direction, transfert BTC→ETH non reproduit, sources exactes sans gain, vote/oracle non exploitable, gain rythme disparaissant face aux quantiles. Avec l'audit de reprise de 50 rapports : 70 rapports lus, pas de nouvelle expérience ni accès réserve. Total de 60 lots marché/associés inchangé.
 
+### 27 décembre 2026 · Taux réel 10 ans comme cible alternative
+
+- [19 années Treasury 2003–21](../results/experiments/20261227_d1_treasury_real_yield_target/REPORT.md), 4755 séances, 19 XML SHA vérifiés, 5/7/10 ans. 12 bras cible alternative (2 fenêtres), meilleur 2015–18 LEVEL50,674 % ; 2019–21 LAG52,871 % vs LAST49,580 %, borne −0,475 pp. Aucune disponibilité point-in-time certifiée, pas de gain robuste, ne pas assimiler à prévision BTC. Total 61 lots marché/associés (inclut cibles alternatives), 772 bras marché/associés, 840 synthétiques séparés, 22 H+1/39 J+1 et cibles journalières alternatives. Aucun 60 % confirmé en BTC.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
