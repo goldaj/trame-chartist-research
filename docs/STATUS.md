@@ -766,6 +766,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [20 rapports lus intégralement](../research/glass_ceiling/historical_report_review_20261227/batch_031.md), 620 historiques +50 reprise, 1351 chemins restants. Identité pivot H1 : petit apport contre ablation dédiée sans gain robuste global. Recoloration variable à coût fixe zéro décision différente, V1 retrouvailles échouée avant fit puis V2 stable par suffixe. Transport opposé même agrégat, pas preuve de vecteurs identiques. Aucun fit ; 132 lots et3266 ajustements marché inchangés.
 
+### 27 décembre · Décomposition de dérive fixe J+1
+
+[3 fits/12 rejeux diagnostiques](../research/glass_ceiling/20261227_d1_fixed_grammar_drift_decomposition/REPORT.md) séparés : TRAIN2012–14 fixe. BAG 2015→2020/21 variation du gain vs LAST−4,168 pp = association−3,189 + composition−0,979. 2017→2019 variation+10,915 dominée association+11,567. WORD masse hors support élevée (2019 35,350 %), contribution distincte. Identité descriptive, pas causalité ni promotion. 132 lots et3266 ajustements marché inchangés.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
