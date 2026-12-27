@@ -234,6 +234,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [36 bras/replays](../results/experiments/20261227_d1_token_balanced_training/REPORT.md), six fenêtres : RUN-W/SIGN-W = LAST exactement en 2016–2020/21 ; 2015 SIGN-W 55,941 % vs LAST44,059 %, 365/365 décisions inversées. 2020/21 RUN-W57,362 vs HAZARD56,001, aucun gain sur LAST, Kish 2111 vs 2915. Aucun transport du gain d'orientation. Total 60 lots marché/associés, 760 bras marché/associés, 840 synthétiques séparés, 22 H+1/38 J+1. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Audit historique systématique amorcé
+
+- [Lot historique 001](../research/glass_ceiling/historical_report_review_20261227/batch_001.md) : 20 rapports pré-2022 lus intégralement parmi 1971 chemins uniques indexés ; aucun exclu dans ce lot. Prochain 21–40. Confirme les mécanismes forme≠direction, transfert BTC→ETH non reproduit, sources exactes sans gain, vote/oracle non exploitable, gain rythme disparaissant face aux quantiles. Avec l'audit de reprise de 50 rapports : 70 rapports lus, pas de nouvelle expérience ni accès réserve. Total de 60 lots marché/associés inchangé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.

@@ -1,0 +1,182 @@
+[
+  {
+    "n": 1,
+    "path": "results/experiments/20261219_h1_token_vs_direction_objective/REPORT.md",
+    "sha": "ef99b5ebb56ae6029d4fb763f777fe1efb8df949",
+    "status": "read",
+    "family": "R",
+    "comparison": "Exact token 28,376 vs 24,126 ; direction 50,213 vs CUT 58,697",
+    "finding": "Séparer structure du token et direction."
+  },
+  {
+    "n": 2,
+    "path": "results/experiments/20261219_meta_direction_shape_loss_split/REPORT.md",
+    "sha": "8f4087154ac4916010a8eb555131506a5be6a275",
+    "status": "read",
+    "family": "R",
+    "comparison": "Joint−0,033435 nats ; forme−0,035403, direction+0,001968",
+    "finding": "Perte jointe ne mesure pas information sur direction."
+  },
+  {
+    "n": 3,
+    "path": "results/experiments/20261219_h1_direction_locked_shape_head/REPORT.md",
+    "sha": "757f404fc2e16b817c620742a22537835e6f5e40",
+    "status": "read",
+    "family": "R",
+    "comparison": "Forme conditionnée CUT : top1 23,509→29,198, direction fixe58,697",
+    "finding": "Préserver composante forme sans présenter comme gain direction."
+  },
+  {
+    "n": 4,
+    "path": "results/experiments/20261219_meta_reference_month_tail/REPORT.md",
+    "sha": "c24d8000bf68e91a0b3fb633b2ff56e6db5795f9",
+    "status": "read",
+    "family": "M",
+    "comparison": "CUT mois≥60 3/60, TWIN16/60 ; MONITOR TWIN7/24",
+    "finding": "Un mois fort n'établit pas transport ; référence appariée."
+  },
+  {
+    "n": 5,
+    "path": "results/experiments/20261219_d1_btc_eth_transfer/REPORT.md",
+    "sha": "d36ed17106eb790a50da17f441cbd58cea9526d4",
+    "status": "read",
+    "family": "X",
+    "comparison": "BTC→ETH 59,647 vs ETH53,488 ; borne+2,047",
+    "finding": "Asymétrie ; riche perd, test transport nécessaire."
+  },
+  {
+    "n": 6,
+    "path": "results/experiments/20261219_d1_btc_eth_static_transport/REPORT.md",
+    "sha": "3958d4fd7fb9f632cc0c6c9b4ceb06fe7fbc6d60",
+    "status": "read",
+    "family": "X",
+    "comparison": "Transport ETH 2020/21 53,556 vs54,314 ; borne−3,232",
+    "finding": "Gain 2019 non reproduit ; 73/66 réparations contre BA négative."
+  },
+  {
+    "n": 7,
+    "path": "results/experiments/20261219_d1_btc_native_static_transport/REPORT.md",
+    "sha": "62133cd8e83cfedd664dce1de899faa9383c4cda",
+    "status": "read",
+    "family": "X",
+    "comparison": "BTC statique57,870 en2019→54,911 en2020/21 vs TWIN56,317",
+    "finding": "Échec de transport, 105/124."
+  },
+  {
+    "n": 8,
+    "path": "results/experiments/20261219_h1_bitstamp_native_static/REPORT.md",
+    "sha": "346aace10a76a8cd2df60ae97cfd44b830f3b81e",
+    "status": "read",
+    "family": "F",
+    "comparison": "2586/2586 labels identiques ; offset56,040 vs CUT58,660",
+    "finding": "Qualification source n'implique pas gain ; stale56,192."
+  },
+  {
+    "n": 9,
+    "path": "results/experiments/20261219_h1_three_venue_clock_audit/REPORT.md",
+    "sha": "6be8310ac875ec0812b03bf143c7ff4f63d7d620",
+    "status": "read",
+    "family": "F",
+    "comparison": "Coinbase/USD 32/329 désaccords, Binance/USDT33/329",
+    "finding": "Même devise ne résout pas identité de cible."
+  },
+  {
+    "n": 10,
+    "path": "results/experiments/20261219_h1_binance_signed_flow/REPORT.md",
+    "sha": "856808bd71637bd79ac2a399e86eca7e3ef1d789",
+    "status": "read",
+    "family": "F",
+    "comparison": "Flux56,905 vs CUT58,539, prix/vol57,377, stale57,916",
+    "finding": "Flux réel taker-buy ne bat pas témoins."
+  },
+  {
+    "n": 11,
+    "path": "results/experiments/20261219_h1_flow_price_agreement/REPORT.md",
+    "sha": "71674b99af2992f1b4a771871aaede92a6ec2a66",
+    "status": "read",
+    "family": "F",
+    "comparison": "Interaction prix/flux57,001 vs CUT58,539, contenu57,377",
+    "finding": "Recodage ne gagne rien, données mêmes."
+  },
+  {
+    "n": 12,
+    "path": "results/experiments/20261219_h1_venue_residual/REPORT.md",
+    "sha": "477c36748053cab46418483ae25582361f22698a",
+    "status": "read",
+    "family": "F",
+    "comparison": "Résidu Binance/Bitstamp56,889 vs CUT58,539, stale57,407",
+    "finding": "Écart venue/numéraire confondu ; pas de gain."
+  },
+  {
+    "n": 13,
+    "path": "results/experiments/20261219_h1_ltc_leadlag/REPORT.md",
+    "sha": "6b2d3ca9061b9b2776e123e7fd8044014e4cdc8e",
+    "status": "read",
+    "family": "X",
+    "comparison": "LTC H1 57,138 vs CUT58,742, BTC57,913",
+    "finding": "Gain J1 ne se transporte pas."
+  },
+  {
+    "n": 14,
+    "path": "results/experiments/20261219_d1_ltc_relative_strength/REPORT.md",
+    "sha": "103f4705473a1885e15307cf24149a48fbf9edef",
+    "status": "read",
+    "family": "X",
+    "comparison": "LTC J1 57,150 vs TWIN56,317, borne−1,733",
+    "finding": "Point positif non établi."
+  },
+  {
+    "n": 15,
+    "path": "results/experiments/20261219_d1_eth_xrp_breadth/REPORT.md",
+    "sha": "e18e064674e50ce2afcffcd9d5ce839c2d343ec0",
+    "status": "read",
+    "family": "X",
+    "comparison": "ETH/XRP56,026 vs TWIN56,317, BTC56,801",
+    "finding": "68/67 réparations/dommages ne garantissent pas BA positive."
+  },
+  {
+    "n": 16,
+    "path": "results/experiments/20261219_meta_three_recent_d1_grammars/REPORT.md",
+    "sha": "ad6594b1a5cbc9eed6c1018920a9fad8f85ddc2d",
+    "status": "read",
+    "family": "M",
+    "comparison": "Oracle 79,592%, vote51,839 vs TWIN56,317",
+    "finding": "180/320 erreurs couvertes, détectabilité absente."
+  },
+  {
+    "n": 17,
+    "path": "results/experiments/20261219_meta_guarded_j1_vote/REPORT.md",
+    "sha": "8bd61d227e609561a7b6e69da37042382db9a050",
+    "status": "read",
+    "family": "M",
+    "comparison": "Vote filtré55,747 vs TWIN56,317, vote51,839",
+    "finding": "24 flips, 11/13 ; éviter dommages ≠ choisir corrections."
+  },
+  {
+    "n": 18,
+    "path": "results/experiments/20261219_grammar_daily_ternary_circulation/REPORT.md",
+    "sha": "d4e3c202f5fc20b303bca3076c6c913f6982df70",
+    "status": "read",
+    "family": "S",
+    "comparison": "Circulation50,537 vs TWIN56,317, non nulle407/731",
+    "finding": "Distincte structure sans gain."
+  },
+  {
+    "n": 19,
+    "path": "results/experiments/20261219_grammar_h1_early_event_meter/REPORT.md",
+    "sha": "a9236e3e95c7d99dac93ac25c8a7c37b451edeb5",
+    "status": "read",
+    "family": "S",
+    "comparison": "Événement55,036 vs entrées51,610, fixe53,917",
+    "finding": "Borne positive face témoin faible seulement."
+  },
+  {
+    "n": 20,
+    "path": "results/experiments/20261219_meta_early_meter_strong_content/REPORT.md",
+    "sha": "647fbd38aef0f5ddd7a766b8bfc2569400776b65",
+    "status": "read",
+    "family": "M",
+    "comparison": "Quantiles55,553, actif54,717, fixe55,205",
+    "finding": "Contrôle fort explique l'ancien gain événementiel."
+  }
+]
