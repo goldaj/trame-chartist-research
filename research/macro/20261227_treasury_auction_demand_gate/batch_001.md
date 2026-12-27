@@ -1,0 +1,7 @@
+# Extension de qualification des communiqués — lot 001
+
+Même [source et limite temporelle](REPORT.md), archive API épinglée antérieure à 2022. Sélection : huit premiers PDF chronologiques non téléchargés de chaque catégorie (nominal/TIPS), après les six témoins initiaux. Deux requêtes concurrentes maximum, durée plafond8s chacune, total60s. Aucun choix selon prix ni rendement, aucun fit.
+
+16 demandes, **14 téléchargements complets et 42/42 valeurs exactes** (taux marginal/médian et ratio de couverture), 14/14 dates imprimées conformes. Deux réponses HTTP200 interrompues par curl28 (16006 octets partiels chacune) : fichiers incomplets isolés, aucune valeur utilisée, aucune validation. Au total **20/182 communiqués qualifiés, 60 valeurs concordantes**, pas encore une couverture complète ni preuve de première réception. Liste des 20 SHA-256 et résultats individuels de qualification (sans taux ni prix) dans [ledger.json](ledger.json). Les 16 tentatives dans [batch_001.json](batch_001.json), [script](batch_001.py).
+
+Prochain passage : reprendre en priorité les deux transferts incomplets après au moins une minute, à faible cadence ; si persistent, les laisser non qualifiés et avancer les autres dates. Ne jamais traiter la présence d'un fichier partiel comme une vérification réussie. Ne pas utiliser les dates postérieures à 2021, ni conclure à l'absence de révisions. Aucune intervention utilisateur requise. Aucun ajustement de marché ni changement des références.
