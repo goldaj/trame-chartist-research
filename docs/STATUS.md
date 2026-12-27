@@ -578,6 +578,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [66 bras (36 fits,30 GATE)](../results/experiments/20261227_d1_refinement_two_block_gate/REPORT.md). 29/30 GATE zéro activation ; JOINT2015 deux cellules,34 bascules,45,162 vs LAST43,242 borne−0,653. 2020/21 JOINT FREE52,606, GATE exact LAST57,362, oracle59,632. Oracle2016 60,604 mais causal47,628/46,932. Potentiel TRAIN ne garantit pas signe durable. **113 lots,2518 ajustements/rejeux (38 H+1, 75 J+1/alternatives)**,968 synthétiques,450 rapports lus. Réserve fermée.
 
+### 27 décembre 2026 · Nouvelle source ETH native horaire (trois actifs)
+
+- [4 archives ETH / 2928 bougies et21 ajustements](../results/experiments/20261227_h1_eth_btc_ltc_direction_discordance/REPORT.md),1452/1448 sur 3 actifs. BTC363/1448 désaccord LTC/ETH mais4 bras exact LAST57,261 %, BOTH54,196, COUNT55,883. ETH LAST55,261, BOTH54,779, LTC aucun gain. Source indépendante nouvellement acquise, pas de gain direction. **114 lots,2539 ajustements/rejeux (39 H+1, 75 J+1/alternatives)**,968 synthétiques,450 rapports lus. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
