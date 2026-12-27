@@ -1,0 +1,15 @@
+function run(raw){
+let assert=(x,m)=>{if(!x)throw Error(m)};
+let h=0xcbf29ce484222325n;for(let i=0;i<raw.length;i++)h=((h^BigInt(raw.charCodeAt(i)))*0x100000001b3n)&0xffffffffffffffffn;assert(h.toString(16)==="8bc16902c74ab2e0","hash");
+let rows=raw.trimEnd().split("\n").slice(1).map(l=>{let a=l.split(",");return {d:Date.parse(a[0].replace(" ","T")),c:+a[4]}});assert(rows.length===3653&&rows[0].d===Date.UTC(2012,0,1)&&rows.at(-1).d===Date.UTC(2021,11,31),"dates");assert(rows.every((r,i)=>r.c>0&&(!i||r.d-rows[i-1].d===86400000)),"grid");let day=86400000,E=[Date.UTC(2016,6,9),Date.UTC(2020,4,11)];
+function phase(t,delay){let e=E.filter(v=>v+(7+delay)*day<=t).at(-1);if(e===undefined)return 2;let age=(t-e)/day-7-delay;return age<=180?0:age<=540?1:2}
+assert(phase(E[1]+6*day,0)===2&&phase(E[1]+7*day,0)===0&&phase(E[1]+187*day,180)===0&&phase(E[1]+186*day,180)===2,"event gate");
+let a=[];for(let t=1;t<rows.length-1;t++){let d=rows[t+1].d;if(d<Date.UTC(2017,0,12))continue;let last=+(rows[t].c>rows[t-1].c),y=+(rows[t+1].c>rows[t].c),ph=phase(d,0),lag=phase(d-30*day,0),pl=phase(d,180),cal=Math.min(2,(new Date(d).getUTCFullYear()-2016)%4);a.push({d,y,f:[last,3*last+ph,ph,3*last+lag,3*last+pl,3*last+cal]})}
+let tr=a.filter(r=>r.d<Date.UTC(2020,0,1)),te=a.filter(r=>r.d>=Date.UTC(2020,0,1));assert(tr.at(-1).d<te[0].d&&te.length===731,"split");
+let prior=tr.reduce((s,r)=>s+r.y,0)/tr.length,maps=Array.from({length:6},(_,j)=>{let cells=Array.from({length:6},()=>[0,0]);for(let r of tr){let v=cells[r.f[j]];v[0]++;v[1]+=r.y}return cells});
+let pred=[],fallback=[];for(let j=0;j<6;j++){let f=0;pred.push(te.map(r=>{let v=maps[j][r.f[j]];if(v[0]<20){f++;v=maps[0][r.f[0]]}return +((v[0]>=20?(v[1]+1)/(v[0]+2):prior)>prior)}));fallback.push(f)}
+function ba(p,ix){let n=[0,0],c=[0,0];for(let i of ix){let y=te[i].y;n[y]++;c[y]+=+(p[i]===y)}return (c[0]/n[0]+c[1]/n[1])/2}let idx=te.map((_,i)=>i),base=ba(pred[0],idx);
+let seed=20261227;function rng(){seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return(seed>>>0)/4294967296}let boot=Array.from({length:1000},()=>{let ix=[];while(ix.length<te.length){let s=Math.floor(rng()*te.length);for(let z=0;z<30&&ix.length<te.length;z++)ix.push((s+z)%te.length)}return ix});
+let names=["LAST","PHASE","AGE","LAG30","PLACEBO","CAL"];let results=names.map((name,j)=>{let p=pred[j],d=p.map((v,i)=>+(v===te[i].y)-+(pred[0][i]===te[i].y));let b=boot.map(ix=>{let n=[0,0],c=[0,0];for(let i of ix){n[te[i].y]++;c[te[i].y]+=d[i]}return(c[0]/n[0]+c[1]/n[1])/2}).sort((a,b)=>a-b);return{name,ba:ba(p,idx),delta:ba(p,idx)-base,lower:b[49],repairs:d.filter(v=>v===1).length,harms:d.filter(v=>v===-1).length,flips:p.filter((v,i)=>v!==pred[0][i]).length,fallback:fallback[j],train_cells:maps[j].map(v=>v[0]),test_cells:Array.from({length:6},(_,k)=>te.filter(r=>r.f[j]===k).length)}});return{fixtures:"PASS",data_fnv1a64:h.toString(16),train:tr.length,monitor:te.length,results}
+}
+if(typeof require!=="undefined"&&require.main===module)console.log(JSON.stringify(run(require("fs").readFileSync(process.argv[2],"utf8")),null,2));

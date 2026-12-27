@@ -182,6 +182,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Qualification synthétique + 5 bras marché](../results/experiments/20261227_d1_conditional_skip_token_grammar/REPORT.md) : ADAPT retrouve le couple injecté sur 6/6 graines, 63,747 % synthétique vs FIXED 57,461 %, nul 50,024 %. Sur BTC, ADAPT/FIXED 53,512 %, LAST 57,362 %, borne −7,065 pp. La règle sait apprendre le signal injecté mais aucun gain marché. Total 49 lots, 557 bras/ajustements/replays de marché ou associés, plus 72 bras de qualification synthétique dans ce lot séparé (pas 629 grammaires uniques), 20 H+1 et 29 J+1. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Âge depuis halving J+1
+
+- [6 bras phase/calendrier](../results/experiments/20261227_world_d1_halving_age_phase/REPORT.md), TRAIN 1084, MONITOR 731 : PHASE 55,133 % vs LAST 57,362 % (borne −5,338 pp), AGE 53,353 %, PLACEBO 50,783 %. Phase précoce : une seule observation TRAIN, 181 MONITOR avec repli LAST. Deux événements documentés, embargo hypothétique 7 jours, pas de réception point-in-time prouvée. Aucun gain ni validation de phase. Total 50 lots, 563 bras marché/associés et 72 synthétiques séparés, 20 H+1 et 30 J+1. Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
