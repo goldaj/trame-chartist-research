@@ -150,6 +150,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [24 ajustements sur 4 cibles](../results/experiments/20261227_d1_crossasset_continuous_context/REPORT.md), 731 jours chacune : BTC DETAIL 56,636 % vs LOCAL 53,596 % (+3,040 pp, borne descriptive +1,063), retards 24h/8j ; LAST 57,362 % reste meilleur. Autres cibles aucun gain établi vs LOCAL. DFII10 cible indisponible après tentative bornée, pivot sans attente. Total 41 lots, 428 bras/ajustements/replays (17 H+1, 24 J+1). Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Écart inter-venue continu H+1
+
+- [Six bras basis BTC/USD vs BTCUSDT](../results/experiments/20261227_h1_crossvenue_basis_continuous/REPORT.md), 1361 heures DEV : BASIS-RANK 56,727 % contre LAST 56,360 % (+0,367 pp, borne négative), LOCAL 56,215 %, retard inférieur. Aucun gain confirmé. Total 42 lots, 434 bras/ajustements/replays (18 H+1, 24 J+1). Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
