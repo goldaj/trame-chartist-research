@@ -758,6 +758,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [7 ajustements](../results/experiments/20261227_h1_prefix_stable_adaptive_rule/REPORT.md), 8751 TRAIN/2910 DEV, 16388 fixtures répliquées. DYN/SWAP frontières différentes1455/2910 ; FIX2/FIX4/AGE exact LAST56,004, DYN-STATE54,783 (122/158, borne−2,305), longueur55,463. Pas de transport directionnel. Total **132 lots, 3266 ajustements marché (46 H+1, 86 J+1/autres)**, aucun 60 % confirmé.
 
+### 27 décembre · Machine minimale du découpage adaptatif
+
+[Diagnostic exact](../research/glass_ceiling/20261227_adaptive_parser_state_minimization/REPORT.md) : DYN et SWAP 49 états accessibles dont 42 stables,6 L=0 + initial ; 42/80 TRAIN n'est **pas** manque de support alphabet stable. Oublier L conserve sorties,15 états projetés puis12 minimaux Mealy par mode ; 8191 mots/mode,66 paires/mode distinguées, longueur max2. Équivalence de frontières futures ≠ information prédictive. 132 lots et3266 ajustements marché inchangés.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
