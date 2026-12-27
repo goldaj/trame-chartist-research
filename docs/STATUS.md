@@ -802,6 +802,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [27 ajustements](../results/experiments/20261227_h1_world_interleaved_closure_quorum/REPORT.md), trois cibles, 1428/1418. BTC CLOSE/LAG/FIX2 exact LAST56,846, JOINT56,447 (borne−1,643) ; 20/20 cellules légales partout. JOINT projeté/plat mêmes décisions3/3. Aucun gain transporté du calendrier de fermetures. Total **134 lots,3365 ajustements marché (47 H+1, 87 J+1/autres)**, aucun 60 % confirmé.
 
+### 27 décembre · Calibration de rang conditionnelle à la classe J+1
+
+[48 ajustements/rejeux](../results/experiments/20261227_d1_class_conditional_rank_calibration/REPORT.md), deux relectures concordantes, 3 fits 2012–14 CAL2015–16. RANK-FIX/ONLINE/PERM décisions exactes entre elles sur 1826 jours par grammaire ; LAST/WORD exact RAW, BAG récent49,983 vs50,398 (72/63, borne−2,656). Rang = seuil monotone de mixture équilibrée; ne résout pas orientation. Total **135 lots,3413 ajustements marché (47 H+1, 88 J+1/autres)**, aucun 60% confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
