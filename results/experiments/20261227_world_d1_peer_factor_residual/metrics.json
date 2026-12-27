@@ -1,0 +1,3065 @@
+{
+  "fixtures": "PASS",
+  "hashes": [
+    [
+      "bbbdafc4ed9c907508658897f0a8952d5a0ded98b2d6b5acd8b79ba49db981fe",
+      "ab042e9d8c852655ec208635db78b672100a3f78df446b8f7de083bac519d9ef",
+      "edaff15361d551c68b0d8b2cea1c60aff6605579378dab01f6456ded3a3c1cee",
+      "ff873b907b8c4d0866bbef1d04482c42eb9f1b55ee03a40b7bb642bca59bbafd"
+    ],
+    [
+      "2aa1f38e2566710a5e97f59df331fd7b1f00d55f59c422cc933b274abe3261e4",
+      "f4ada6dd9ca7b847d8b04ce91bb732572aef10b8bd14974fd3264ca7622488f2",
+      "08e90be96bc438f634979f93f6276078189d080108ab60b11a75519d65cb7014",
+      "7fd57a7236dda65f3d269c718cccd1158f97e48cf2b05efa5468e3c4aa77460c"
+    ],
+    [
+      "949b87768ec6823974f9eb16620488af3ecf25da7cf162ddf44db45ce0acb8b8",
+      "2dfe2c5fe5d91fce673348b5aba060e7c98749866103ab199003ca9c969cc6a2",
+      "a755baeda64476820f8197e69e46f7990bdda4008a48adbc825ac448305dbe56",
+      "ddb9fbfea386da265e129537ff7a6f9449321ac9e0a30dae44d2bde49569ffab"
+    ],
+    [
+      "e303e15323f565abdec36a3fed076f48fdb878e30498360d81b31a06f5d3f011",
+      "00f6e86a6daec6e3677dc9d2a682f9dbbf644615b71e16551bf431c4d6510c38",
+      "ce5bcd7e1f80b2dbc7567999f099527734331ea5995601e66899a89e43f28166",
+      "92c38c83d7b7cab7a5ef95d1efaa606298165d5192efdfc642e52782b570a951"
+    ]
+  ],
+  "trim": [
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2018
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2019
+    },
+    {
+      "asset": "LTC",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2021
+    }
+  ],
+  "windows": [
+    {
+      "asset": "BTC",
+      "classes": [
+        177,
+        188
+      ],
+      "explained_peer_variance": 0.8601455159259753,
+      "factor_sign_discordance": 0,
+      "hi": 2020,
+      "lo": 2019,
+      "relative_eigen_gap": 0.8963456768003244,
+      "residual_sign_discordance": 3,
+      "results": [
+        {
+          "ba": 0.5100522899386946,
+          "balanced_nll": 0.6968913491170007,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": -0.009631566294025725,
+            "flips": 17,
+            "harms": [
+              10,
+              0
+            ],
+            "lower": -0.028733031674208147,
+            "repairs": [
+              0,
+              7
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5196838562327203,
+          "balanced_nll": 0.696059665120526,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.009631566294025725,
+            "flips": 17,
+            "harms": [
+              0,
+              7
+            ],
+            "lower": -0.009398496240601505,
+            "repairs": [
+              10,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0.009631566294025725,
+            "flips": 17,
+            "harms": [
+              0,
+              7
+            ],
+            "lower": -0.009398496240601505,
+            "repairs": [
+              10,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5100522899386946,
+          "balanced_nll": 0.6988770577510368,
+          "name": "FACTOR",
+          "vsCOUNT": {
+            "delta": -0.009631566294025725,
+            "flips": 17,
+            "harms": [
+              10,
+              0
+            ],
+            "lower": -0.028733031674208147,
+            "repairs": [
+              0,
+              7
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5100522899386946,
+          "balanced_nll": 0.6975794769410799,
+          "name": "RESID",
+          "vsCOUNT": {
+            "delta": -0.009631566294025725,
+            "flips": 17,
+            "harms": [
+              10,
+              0
+            ],
+            "lower": -0.028733031674208147,
+            "repairs": [
+              0,
+              7
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5100522899386946,
+          "balanced_nll": 0.6986841421348853,
+          "name": "PCA-JOINT",
+          "vsCOUNT": {
+            "delta": -0.009631566294025725,
+            "flips": 17,
+            "harms": [
+              10,
+              0
+            ],
+            "lower": -0.028733031674208147,
+            "repairs": [
+              0,
+              7
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5100522899386946,
+          "balanced_nll": 0.6983955548969242,
+          "name": "MEAN-JOINT",
+          "vsCOUNT": {
+            "delta": -0.009631566294025725,
+            "flips": 17,
+            "harms": [
+              10,
+              0
+            ],
+            "lower": -0.028733031674208147,
+            "repairs": [
+              0,
+              7
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5100522899386946,
+          "balanced_nll": 0.6905682106931691,
+          "name": "LAG-FACTOR",
+          "vsCOUNT": {
+            "delta": -0.009631566294025725,
+            "flips": 17,
+            "harms": [
+              10,
+              0
+            ],
+            "lower": -0.028733031674208147,
+            "repairs": [
+              0,
+              7
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5100522899386946,
+          "balanced_nll": 0.6972590962470713,
+          "name": "MEAN-RESID",
+          "vsCOUNT": {
+            "delta": -0.009631566294025725,
+            "flips": 17,
+            "harms": [
+              10,
+              0
+            ],
+            "lower": -0.028733031674208147,
+            "repairs": [
+              0,
+              7
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "test": 365,
+      "train": 362
+    },
+    {
+      "asset": "ETH",
+      "classes": [
+        189,
+        176
+      ],
+      "explained_peer_variance": 0.8493498862614993,
+      "factor_sign_discordance": 1,
+      "hi": 2020,
+      "lo": 2019,
+      "relative_eigen_gap": 0.8783096886077196,
+      "residual_sign_discordance": 1,
+      "results": [
+        {
+          "ba": 0.5651004088504088,
+          "balanced_nll": 0.6850436860608085,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": 0.031144781144781142,
+            "flips": 90,
+            "harms": [
+              28,
+              12
+            ],
+            "lower": -0.005301843595613927,
+            "repairs": [
+              14,
+              36
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0.01752645502645503,
+            "flips": 53,
+            "harms": [
+              22,
+              2
+            ],
+            "lower": -0.010583678616465503,
+            "repairs": [
+              5,
+              24
+            ]
+          }
+        },
+        {
+          "ba": 0.5339556277056277,
+          "balanced_nll": 0.7032829106649225,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.031144781144781142,
+            "flips": 90,
+            "harms": [
+              14,
+              36
+            ],
+            "lower": -0.0710116146115424,
+            "repairs": [
+              28,
+              12
+            ]
+          },
+          "vsMEAN": {
+            "delta": -0.013618326118326118,
+            "flips": 51,
+            "harms": [
+              13,
+              15
+            ],
+            "lower": -0.042556390977443605,
+            "repairs": [
+              10,
+              13
+            ]
+          }
+        },
+        {
+          "ba": 0.5447330447330447,
+          "balanced_nll": 0.6926587545324802,
+          "name": "FACTOR",
+          "vsCOUNT": {
+            "delta": 0.010777417027417028,
+            "flips": 50,
+            "harms": [
+              10,
+              13
+            ],
+            "lower": -0.021311870742147465,
+            "repairs": [
+              13,
+              14
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.020367364117364117,
+            "flips": 54,
+            "harms": [
+              5,
+              25
+            ],
+            "lower": -0.04804804804804805,
+            "repairs": [
+              22,
+              2
+            ]
+          },
+          "vsMEAN": {
+            "delta": -0.002840909090909091,
+            "flips": 1,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": -0.008241758241758242,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5651004088504088,
+          "balanced_nll": 0.687011644848986,
+          "name": "RESID",
+          "vsCOUNT": {
+            "delta": 0.031144781144781142,
+            "flips": 90,
+            "harms": [
+              28,
+              12
+            ],
+            "lower": -0.005301843595613927,
+            "repairs": [
+              14,
+              36
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0.01752645502645503,
+            "flips": 53,
+            "harms": [
+              22,
+              2
+            ],
+            "lower": -0.010583678616465503,
+            "repairs": [
+              5,
+              24
+            ]
+          }
+        },
+        {
+          "ba": 0.5447330447330447,
+          "balanced_nll": 0.6938342461395999,
+          "name": "PCA-JOINT",
+          "vsCOUNT": {
+            "delta": 0.010777417027417028,
+            "flips": 50,
+            "harms": [
+              10,
+              13
+            ],
+            "lower": -0.021311870742147465,
+            "repairs": [
+              13,
+              14
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.020367364117364117,
+            "flips": 54,
+            "harms": [
+              5,
+              25
+            ],
+            "lower": -0.04804804804804805,
+            "repairs": [
+              22,
+              2
+            ]
+          },
+          "vsMEAN": {
+            "delta": -0.002840909090909091,
+            "flips": 1,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": -0.008241758241758242,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5475739538239538,
+          "balanced_nll": 0.692009365114894,
+          "name": "MEAN-JOINT",
+          "vsCOUNT": {
+            "delta": 0.013618326118326118,
+            "flips": 51,
+            "harms": [
+              10,
+              13
+            ],
+            "lower": -0.019096590219633537,
+            "repairs": [
+              13,
+              15
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.01752645502645503,
+            "flips": 53,
+            "harms": [
+              5,
+              24
+            ],
+            "lower": -0.04682239057239057,
+            "repairs": [
+              22,
+              2
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5570436507936508,
+          "balanced_nll": 0.6886103311055405,
+          "name": "LAG-FACTOR",
+          "vsCOUNT": {
+            "delta": 0.023088023088023102,
+            "flips": 156,
+            "harms": [
+              70,
+              6
+            ],
+            "lower": -0.010416666666666657,
+            "repairs": [
+              10,
+              70
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.008056758056758054,
+            "flips": 86,
+            "harms": [
+              46,
+              0
+            ],
+            "lower": -0.043318318318318325,
+            "repairs": [
+              0,
+              40
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0.009469696969696989,
+            "flips": 135,
+            "harms": [
+              67,
+              1
+            ],
+            "lower": -0.029183930823275084,
+            "repairs": [
+              4,
+              63
+            ]
+          }
+        },
+        {
+          "ba": 0.5651004088504088,
+          "balanced_nll": 0.6871910551083632,
+          "name": "MEAN-RESID",
+          "vsCOUNT": {
+            "delta": 0.031144781144781142,
+            "flips": 90,
+            "harms": [
+              28,
+              12
+            ],
+            "lower": -0.005301843595613927,
+            "repairs": [
+              14,
+              36
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0.01752645502645503,
+            "flips": 53,
+            "harms": [
+              22,
+              2
+            ],
+            "lower": -0.010583678616465503,
+            "repairs": [
+              5,
+              24
+            ]
+          }
+        }
+      ],
+      "test": 365,
+      "train": 362
+    },
+    {
+      "asset": "XRP",
+      "classes": [
+        195,
+        170
+      ],
+      "explained_peer_variance": 0.8940794402723695,
+      "factor_sign_discordance": 1,
+      "hi": 2020,
+      "lo": 2019,
+      "relative_eigen_gap": 0.933257313030783,
+      "residual_sign_discordance": 1,
+      "results": [
+        {
+          "ba": 0.5809954751131221,
+          "balanced_nll": 0.6805396886025867,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": 0.01832579185520361,
+            "flips": 86,
+            "harms": [
+              39,
+              3
+            ],
+            "lower": -0.012539137764932567,
+            "repairs": [
+              6,
+              38
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": -0.002337858220211153,
+            "flips": 74,
+            "harms": [
+              33,
+              6
+            ],
+            "lower": -0.03536953242835595,
+            "repairs": [
+              8,
+              27
+            ]
+          }
+        },
+        {
+          "ba": 0.5626696832579186,
+          "balanced_nll": 0.689489573935379,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.01832579185520361,
+            "flips": 86,
+            "harms": [
+              6,
+              38
+            ],
+            "lower": -0.04806474950262253,
+            "repairs": [
+              39,
+              3
+            ]
+          },
+          "vsMEAN": {
+            "delta": -0.02066365007541478,
+            "flips": 24,
+            "harms": [
+              1,
+              14
+            ],
+            "lower": -0.041370187921912056,
+            "repairs": [
+              9,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5807692307692307,
+          "balanced_nll": 0.677522449477965,
+          "name": "FACTOR",
+          "vsCOUNT": {
+            "delta": 0.018099547511312215,
+            "flips": 25,
+            "harms": [
+              10,
+              0
+            ],
+            "lower": -0.003618561089825459,
+            "repairs": [
+              1,
+              14
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0002262443438914019,
+            "flips": 73,
+            "harms": [
+              8,
+              27
+            ],
+            "lower": -0.033795624848924344,
+            "repairs": [
+              32,
+              6
+            ]
+          },
+          "vsMEAN": {
+            "delta": -0.002564102564102564,
+            "flips": 1,
+            "harms": [
+              1,
+              0
+            ],
+            "lower": -0.007462686567164179,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5809954751131221,
+          "balanced_nll": 0.682372833864691,
+          "name": "RESID",
+          "vsCOUNT": {
+            "delta": 0.01832579185520361,
+            "flips": 86,
+            "harms": [
+              39,
+              3
+            ],
+            "lower": -0.012539137764932567,
+            "repairs": [
+              6,
+              38
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": -0.002337858220211153,
+            "flips": 74,
+            "harms": [
+              33,
+              6
+            ],
+            "lower": -0.03536953242835595,
+            "repairs": [
+              8,
+              27
+            ]
+          }
+        },
+        {
+          "ba": 0.5807692307692307,
+          "balanced_nll": 0.6811815007080925,
+          "name": "PCA-JOINT",
+          "vsCOUNT": {
+            "delta": 0.018099547511312215,
+            "flips": 25,
+            "harms": [
+              10,
+              0
+            ],
+            "lower": -0.003618561089825459,
+            "repairs": [
+              1,
+              14
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0002262443438914019,
+            "flips": 73,
+            "harms": [
+              8,
+              27
+            ],
+            "lower": -0.033795624848924344,
+            "repairs": [
+              32,
+              6
+            ]
+          },
+          "vsMEAN": {
+            "delta": -0.002564102564102564,
+            "flips": 1,
+            "harms": [
+              1,
+              0
+            ],
+            "lower": -0.007462686567164179,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5833333333333333,
+          "balanced_nll": 0.6803634848694277,
+          "name": "MEAN-JOINT",
+          "vsCOUNT": {
+            "delta": 0.02066365007541478,
+            "flips": 24,
+            "harms": [
+              9,
+              0
+            ],
+            "lower": 0.0005723581154355936,
+            "repairs": [
+              1,
+              14
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.002337858220211153,
+            "flips": 74,
+            "harms": [
+              8,
+              27
+            ],
+            "lower": -0.029720069682225028,
+            "repairs": [
+              33,
+              6
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5448717948717949,
+          "balanced_nll": 0.686206052707265,
+          "name": "LAG-FACTOR",
+          "vsCOUNT": {
+            "delta": -0.01779788838612368,
+            "flips": 113,
+            "harms": [
+              45,
+              16
+            ],
+            "lower": -0.056045909145680195,
+            "repairs": [
+              22,
+              30
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.036123680241327304,
+            "flips": 129,
+            "harms": [
+              34,
+              36
+            ],
+            "lower": -0.0727527581841201,
+            "repairs": [
+              44,
+              15
+            ]
+          },
+          "vsMEAN": {
+            "delta": -0.038461538461538464,
+            "flips": 125,
+            "harms": [
+              42,
+              28
+            ],
+            "lower": -0.0770739064856712,
+            "repairs": [
+              27,
+              28
+            ]
+          }
+        },
+        {
+          "ba": 0.5809954751131221,
+          "balanced_nll": 0.6817808633504532,
+          "name": "MEAN-RESID",
+          "vsCOUNT": {
+            "delta": 0.01832579185520361,
+            "flips": 86,
+            "harms": [
+              39,
+              3
+            ],
+            "lower": -0.012539137764932567,
+            "repairs": [
+              6,
+              38
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": -0.002337858220211153,
+            "flips": 74,
+            "harms": [
+              33,
+              6
+            ],
+            "lower": -0.03536953242835595,
+            "repairs": [
+              8,
+              27
+            ]
+          }
+        }
+      ],
+      "test": 365,
+      "train": 362
+    },
+    {
+      "asset": "LTC",
+      "classes": [
+        185,
+        180
+      ],
+      "explained_peer_variance": 0.8462302613115341,
+      "factor_sign_discordance": 0,
+      "hi": 2020,
+      "lo": 2019,
+      "relative_eigen_gap": 0.8845113074831865,
+      "residual_sign_discordance": 2,
+      "results": [
+        {
+          "ba": 0.5370870870870871,
+          "balanced_nll": 0.6914492559877502,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": 0.006231231231231229,
+            "flips": 46,
+            "harms": [
+              16,
+              6
+            ],
+            "lower": -0.01468375759764097,
+            "repairs": [
+              7,
+              17
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": -0.011561561561561573,
+            "flips": 57,
+            "harms": [
+              31,
+              0
+            ],
+            "lower": -0.03363363363363364,
+            "repairs": [
+              0,
+              26
+            ]
+          }
+        },
+        {
+          "ba": 0.5308558558558558,
+          "balanced_nll": 0.708254790048791,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.006231231231231229,
+            "flips": 46,
+            "harms": [
+              7,
+              17
+            ],
+            "lower": -0.026876876876876878,
+            "repairs": [
+              16,
+              6
+            ]
+          },
+          "vsMEAN": {
+            "delta": -0.0177927927927928,
+            "flips": 37,
+            "harms": [
+              22,
+              0
+            ],
+            "lower": -0.038240774131506186,
+            "repairs": [
+              0,
+              15
+            ]
+          }
+        },
+        {
+          "ba": 0.5486486486486486,
+          "balanced_nll": 0.6906877241876714,
+          "name": "FACTOR",
+          "vsCOUNT": {
+            "delta": 0.0177927927927928,
+            "flips": 37,
+            "harms": [
+              0,
+              15
+            ],
+            "lower": -0.0006305548883017015,
+            "repairs": [
+              22,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.011561561561561573,
+            "flips": 57,
+            "harms": [
+              0,
+              26
+            ],
+            "lower": -0.013455833383786406,
+            "repairs": [
+              31,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5370870870870871,
+          "balanced_nll": 0.6929113791800008,
+          "name": "RESID",
+          "vsCOUNT": {
+            "delta": 0.006231231231231229,
+            "flips": 46,
+            "harms": [
+              16,
+              6
+            ],
+            "lower": -0.01468375759764097,
+            "repairs": [
+              7,
+              17
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": -0.011561561561561573,
+            "flips": 57,
+            "harms": [
+              31,
+              0
+            ],
+            "lower": -0.03363363363363364,
+            "repairs": [
+              0,
+              26
+            ]
+          }
+        },
+        {
+          "ba": 0.5486486486486486,
+          "balanced_nll": 0.6942137722893934,
+          "name": "PCA-JOINT",
+          "vsCOUNT": {
+            "delta": 0.0177927927927928,
+            "flips": 37,
+            "harms": [
+              0,
+              15
+            ],
+            "lower": -0.0006305548883017015,
+            "repairs": [
+              22,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.011561561561561573,
+            "flips": 57,
+            "harms": [
+              0,
+              26
+            ],
+            "lower": -0.013455833383786406,
+            "repairs": [
+              31,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5486486486486486,
+          "balanced_nll": 0.6941272316998738,
+          "name": "MEAN-JOINT",
+          "vsCOUNT": {
+            "delta": 0.0177927927927928,
+            "flips": 37,
+            "harms": [
+              0,
+              15
+            ],
+            "lower": -0.0006305548883017015,
+            "repairs": [
+              22,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.011561561561561573,
+            "flips": 57,
+            "harms": [
+              0,
+              26
+            ],
+            "lower": -0.013455833383786406,
+            "repairs": [
+              31,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5188438438438439,
+          "balanced_nll": 0.6943400583711239,
+          "name": "LAG-FACTOR",
+          "vsCOUNT": {
+            "delta": -0.012012012012012019,
+            "flips": 71,
+            "harms": [
+              32,
+              6
+            ],
+            "lower": -0.04143389199255121,
+            "repairs": [
+              7,
+              26
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.018243243243243244,
+            "flips": 25,
+            "harms": [
+              16,
+              0
+            ],
+            "lower": -0.03870550745550745,
+            "repairs": [
+              0,
+              9
+            ]
+          },
+          "vsMEAN": {
+            "delta": -0.02980480480480481,
+            "flips": 82,
+            "harms": [
+              47,
+              0
+            ],
+            "lower": -0.05654171922868986,
+            "repairs": [
+              0,
+              35
+            ]
+          }
+        },
+        {
+          "ba": 0.5370870870870871,
+          "balanced_nll": 0.692832019891146,
+          "name": "MEAN-RESID",
+          "vsCOUNT": {
+            "delta": 0.006231231231231229,
+            "flips": 46,
+            "harms": [
+              16,
+              6
+            ],
+            "lower": -0.01468375759764097,
+            "repairs": [
+              7,
+              17
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": -0.011561561561561573,
+            "flips": 57,
+            "harms": [
+              31,
+              0
+            ],
+            "lower": -0.03363363363363364,
+            "repairs": [
+              0,
+              26
+            ]
+          }
+        }
+      ],
+      "test": 365,
+      "train": 362
+    },
+    {
+      "asset": "BTC",
+      "classes": [
+        333,
+        398
+      ],
+      "explained_peer_variance": 0.8554092799557216,
+      "factor_sign_discordance": 1,
+      "hi": 2022,
+      "lo": 2020,
+      "relative_eigen_gap": 0.8919782124237046,
+      "residual_sign_discordance": 2,
+      "results": [
+        {
+          "ba": 0.573618844975629,
+          "balanced_nll": 0.6857622887182633,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": -0.01648633558181297,
+            "flips": 22,
+            "harms": [
+              16,
+              0
+            ],
+            "lower": -0.02717869384536051,
+            "repairs": [
+              0,
+              6
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0.04920624141729669,
+            "flips": 116,
+            "harms": [
+              35,
+              0
+            ],
+            "lower": 0.029671286828751038,
+            "repairs": [
+              0,
+              81
+            ]
+          }
+        },
+        {
+          "ba": 0.5901051805574419,
+          "balanced_nll": 0.6869776312776633,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.01648633558181297,
+            "flips": 22,
+            "harms": [
+              0,
+              6
+            ],
+            "lower": 0.007248694169065132,
+            "repairs": [
+              16,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0.06569257699910967,
+            "flips": 138,
+            "harms": [
+              35,
+              6
+            ],
+            "lower": 0.042017502899576745,
+            "repairs": [
+              16,
+              81
+            ]
+          }
+        },
+        {
+          "ba": 0.573618844975629,
+          "balanced_nll": 0.688797669362238,
+          "name": "FACTOR",
+          "vsCOUNT": {
+            "delta": -0.01648633558181297,
+            "flips": 22,
+            "harms": [
+              16,
+              0
+            ],
+            "lower": -0.02717869384536051,
+            "repairs": [
+              0,
+              6
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0.04920624141729669,
+            "flips": 116,
+            "harms": [
+              35,
+              0
+            ],
+            "lower": 0.029671286828751038,
+            "repairs": [
+              0,
+              81
+            ]
+          }
+        },
+        {
+          "ba": 0.5259141050598337,
+          "balanced_nll": 0.6887634202665907,
+          "name": "RESID",
+          "vsCOUNT": {
+            "delta": -0.06419107549760816,
+            "flips": 139,
+            "harms": [
+              16,
+              81
+            ],
+            "lower": -0.09026996625421822,
+            "repairs": [
+              36,
+              6
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.047704739915795186,
+            "flips": 117,
+            "harms": [
+              0,
+              81
+            ],
+            "lower": -0.06935163445909337,
+            "repairs": [
+              36,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0.0015015015015015015,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5259141050598337,
+          "balanced_nll": 0.6900375282126702,
+          "name": "PCA-JOINT",
+          "vsCOUNT": {
+            "delta": -0.06419107549760816,
+            "flips": 139,
+            "harms": [
+              16,
+              81
+            ],
+            "lower": -0.09026996625421822,
+            "repairs": [
+              36,
+              6
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.047704739915795186,
+            "flips": 117,
+            "harms": [
+              0,
+              81
+            ],
+            "lower": -0.06935163445909337,
+            "repairs": [
+              36,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0.0015015015015015015,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5244126035583322,
+          "balanced_nll": 0.6900948731400306,
+          "name": "MEAN-JOINT",
+          "vsCOUNT": {
+            "delta": -0.06569257699910967,
+            "flips": 138,
+            "harms": [
+              16,
+              81
+            ],
+            "lower": -0.09120097708642419,
+            "repairs": [
+              35,
+              6
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.04920624141729669,
+            "flips": 116,
+            "harms": [
+              0,
+              81
+            ],
+            "lower": -0.07077630727072888,
+            "repairs": [
+              35,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5376544886595138,
+          "balanced_nll": 0.690086151675734,
+          "name": "LAG-FACTOR",
+          "vsCOUNT": {
+            "delta": -0.05245069189792809,
+            "flips": 216,
+            "harms": [
+              6,
+              130
+            ],
+            "lower": -0.0830527497194164,
+            "repairs": [
+              79,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.03596435631611511,
+            "flips": 224,
+            "harms": [
+              0,
+              135
+            ],
+            "lower": -0.06764457894816087,
+            "repairs": [
+              89,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0.013241885101181586,
+            "flips": 196,
+            "harms": [
+              12,
+              86
+            ],
+            "lower": -0.014210725075528702,
+            "repairs": [
+              66,
+              32
+            ]
+          }
+        },
+        {
+          "ba": 0.5244126035583322,
+          "balanced_nll": 0.6895655762219857,
+          "name": "MEAN-RESID",
+          "vsCOUNT": {
+            "delta": -0.06569257699910967,
+            "flips": 138,
+            "harms": [
+              16,
+              81
+            ],
+            "lower": -0.09120097708642419,
+            "repairs": [
+              35,
+              6
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.04920624141729669,
+            "flips": 116,
+            "harms": [
+              0,
+              81
+            ],
+            "lower": -0.07077630727072888,
+            "repairs": [
+              35,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "test": 731,
+      "train": 727
+    },
+    {
+      "asset": "ETH",
+      "classes": [
+        329,
+        402
+      ],
+      "explained_peer_variance": 0.8319510436124823,
+      "factor_sign_discordance": 3,
+      "hi": 2022,
+      "lo": 2020,
+      "relative_eigen_gap": 0.8736501949176435,
+      "residual_sign_discordance": 4,
+      "results": [
+        {
+          "ba": 0.5527075866866277,
+          "balanced_nll": 0.6877367242012791,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": -0.00235524505133905,
+            "flips": 33,
+            "harms": [
+              0,
+              19
+            ],
+            "lower": -0.013356812845565402,
+            "repairs": [
+              14,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0.02655415929471186,
+            "flips": 128,
+            "harms": [
+              48,
+              0
+            ],
+            "lower": 0.004679003021148029,
+            "repairs": [
+              0,
+              80
+            ]
+          }
+        },
+        {
+          "ba": 0.5550628317379667,
+          "balanced_nll": 0.6884365528270897,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.00235524505133905,
+            "flips": 33,
+            "harms": [
+              14,
+              0
+            ],
+            "lower": -0.007977516189553955,
+            "repairs": [
+              0,
+              19
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0.028909404346050896,
+            "flips": 161,
+            "harms": [
+              62,
+              0
+            ],
+            "lower": 0.005881551457898079,
+            "repairs": [
+              0,
+              99
+            ]
+          }
+        },
+        {
+          "ba": 0.5527075866866277,
+          "balanced_nll": 0.6878380497977239,
+          "name": "FACTOR",
+          "vsCOUNT": {
+            "delta": -0.00235524505133905,
+            "flips": 33,
+            "harms": [
+              0,
+              19
+            ],
+            "lower": -0.013356812845565402,
+            "repairs": [
+              14,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0.02655415929471186,
+            "flips": 128,
+            "harms": [
+              48,
+              0
+            ],
+            "lower": 0.004679003021148029,
+            "repairs": [
+              0,
+              80
+            ]
+          }
+        },
+        {
+          "ba": 0.5249096462973885,
+          "balanced_nll": 0.6912576305511522,
+          "name": "RESID",
+          "vsCOUNT": {
+            "delta": -0.030153185440578267,
+            "flips": 162,
+            "harms": [
+              0,
+              100
+            ],
+            "lower": -0.052486104625766306,
+            "repairs": [
+              62,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.027797940389239217,
+            "flips": 129,
+            "harms": [
+              0,
+              81
+            ],
+            "lower": -0.0493542923679475,
+            "repairs": [
+              48,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": -0.0012437810945273632,
+            "flips": 1,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": -0.003694581280788177,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5249096462973885,
+          "balanced_nll": 0.6921824070764517,
+          "name": "PCA-JOINT",
+          "vsCOUNT": {
+            "delta": -0.030153185440578267,
+            "flips": 162,
+            "harms": [
+              0,
+              100
+            ],
+            "lower": -0.052486104625766306,
+            "repairs": [
+              62,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.027797940389239217,
+            "flips": 129,
+            "harms": [
+              0,
+              81
+            ],
+            "lower": -0.0493542923679475,
+            "repairs": [
+              48,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": -0.0012437810945273632,
+            "flips": 1,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": -0.003694581280788177,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5261534273919157,
+          "balanced_nll": 0.6926090259049944,
+          "name": "MEAN-JOINT",
+          "vsCOUNT": {
+            "delta": -0.028909404346050896,
+            "flips": 161,
+            "harms": [
+              0,
+              99
+            ],
+            "lower": -0.051288355625491736,
+            "repairs": [
+              62,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.02655415929471186,
+            "flips": 128,
+            "harms": [
+              0,
+              80
+            ],
+            "lower": -0.0482055316831084,
+            "repairs": [
+              48,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.4846020656595442,
+          "balanced_nll": 0.709837897484384,
+          "name": "LAG-FACTOR",
+          "vsCOUNT": {
+            "delta": -0.07046076607842247,
+            "flips": 180,
+            "harms": [
+              66,
+              47
+            ],
+            "lower": -0.10176991150442478,
+            "repairs": [
+              18,
+              49
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.06810552102708342,
+            "flips": 179,
+            "harms": [
+              72,
+              38
+            ],
+            "lower": -0.0969928758905137,
+            "repairs": [
+              10,
+              59
+            ]
+          },
+          "vsMEAN": {
+            "delta": -0.04155136173237156,
+            "flips": 213,
+            "harms": [
+              110,
+              1
+            ],
+            "lower": -0.06830705993947332,
+            "repairs": [
+              0,
+              102
+            ]
+          }
+        },
+        {
+          "ba": 0.5261534273919157,
+          "balanced_nll": 0.6919203137231151,
+          "name": "MEAN-RESID",
+          "vsCOUNT": {
+            "delta": -0.028909404346050896,
+            "flips": 161,
+            "harms": [
+              0,
+              99
+            ],
+            "lower": -0.051288355625491736,
+            "repairs": [
+              62,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.02655415929471186,
+            "flips": 128,
+            "harms": [
+              0,
+              80
+            ],
+            "lower": -0.0482055316831084,
+            "repairs": [
+              48,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "test": 731,
+      "train": 727
+    },
+    {
+      "asset": "XRP",
+      "classes": [
+        345,
+        386
+      ],
+      "explained_peer_variance": 0.8819949854525904,
+      "factor_sign_discordance": 0,
+      "hi": 2022,
+      "lo": 2020,
+      "relative_eigen_gap": 0.9268489826351777,
+      "residual_sign_discordance": 2,
+      "results": [
+        {
+          "ba": 0.566839378238342,
+          "balanced_nll": 0.6844499281318479,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": -0.003450476834121797,
+            "flips": 109,
+            "harms": [
+              34,
+              21
+            ],
+            "lower": -0.026278772378516627,
+            "repairs": [
+              20,
+              34
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0.0007959750694600878,
+            "flips": 46,
+            "harms": [
+              0,
+              24
+            ],
+            "lower": -0.01387468030690537,
+            "repairs": [
+              22,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5702898550724638,
+          "balanced_nll": 0.6845181074442126,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.003450476834121797,
+            "flips": 109,
+            "harms": [
+              20,
+              34
+            ],
+            "lower": -0.0189278951639566,
+            "repairs": [
+              34,
+              21
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0.004246451903581888,
+            "flips": 113,
+            "harms": [
+              8,
+              49
+            ],
+            "lower": -0.020077642092567467,
+            "repairs": [
+              44,
+              12
+            ]
+          }
+        },
+        {
+          "ba": 0.5660434031688819,
+          "balanced_nll": 0.6815873641807082,
+          "name": "FACTOR",
+          "vsCOUNT": {
+            "delta": -0.004246451903581888,
+            "flips": 113,
+            "harms": [
+              44,
+              12
+            ],
+            "lower": -0.028268378763985885,
+            "repairs": [
+              8,
+              49
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0007959750694600878,
+            "flips": 46,
+            "harms": [
+              22,
+              0
+            ],
+            "lower": -0.014093969864420089,
+            "repairs": [
+              0,
+              24
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.566839378238342,
+          "balanced_nll": 0.6832018989640944,
+          "name": "RESID",
+          "vsCOUNT": {
+            "delta": -0.003450476834121797,
+            "flips": 109,
+            "harms": [
+              34,
+              21
+            ],
+            "lower": -0.026278772378516627,
+            "repairs": [
+              20,
+              34
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0.0007959750694600878,
+            "flips": 46,
+            "harms": [
+              0,
+              24
+            ],
+            "lower": -0.01387468030690537,
+            "repairs": [
+              22,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5660434031688819,
+          "balanced_nll": 0.681141478564115,
+          "name": "PCA-JOINT",
+          "vsCOUNT": {
+            "delta": -0.004246451903581888,
+            "flips": 113,
+            "harms": [
+              44,
+              12
+            ],
+            "lower": -0.028268378763985885,
+            "repairs": [
+              8,
+              49
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0007959750694600878,
+            "flips": 46,
+            "harms": [
+              22,
+              0
+            ],
+            "lower": -0.014093969864420089,
+            "repairs": [
+              0,
+              24
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5660434031688819,
+          "balanced_nll": 0.681233927429469,
+          "name": "MEAN-JOINT",
+          "vsCOUNT": {
+            "delta": -0.004246451903581888,
+            "flips": 113,
+            "harms": [
+              44,
+              12
+            ],
+            "lower": -0.028268378763985885,
+            "repairs": [
+              8,
+              49
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0007959750694600878,
+            "flips": 46,
+            "harms": [
+              22,
+              0
+            ],
+            "lower": -0.014093969864420089,
+            "repairs": [
+              0,
+              24
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.548501914845686,
+          "balanced_nll": 0.6857883100708377,
+          "name": "LAG-FACTOR",
+          "vsCOUNT": {
+            "delta": -0.021787940226777797,
+            "flips": 175,
+            "harms": [
+              11,
+              88
+            ],
+            "lower": -0.048529411764705876,
+            "repairs": [
+              63,
+              13
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.018337463392656003,
+            "flips": 154,
+            "harms": [
+              0,
+              88
+            ],
+            "lower": -0.03781934922516089,
+            "repairs": [
+              66,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": -0.01754148832319591,
+            "flips": 200,
+            "harms": [
+              0,
+              112
+            ],
+            "lower": -0.0419320354728458,
+            "repairs": [
+              88,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.566839378238342,
+          "balanced_nll": 0.6834103735103368,
+          "name": "MEAN-RESID",
+          "vsCOUNT": {
+            "delta": -0.003450476834121797,
+            "flips": 109,
+            "harms": [
+              34,
+              21
+            ],
+            "lower": -0.026278772378516627,
+            "repairs": [
+              20,
+              34
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0.0007959750694600878,
+            "flips": 46,
+            "harms": [
+              0,
+              24
+            ],
+            "lower": -0.01387468030690537,
+            "repairs": [
+              22,
+              0
+            ]
+          }
+        }
+      ],
+      "test": 731,
+      "train": 727
+    },
+    {
+      "asset": "LTC",
+      "classes": [
+        345,
+        386
+      ],
+      "explained_peer_variance": 0.845507026474084,
+      "factor_sign_discordance": 1,
+      "hi": 2022,
+      "lo": 2020,
+      "relative_eigen_gap": 0.8804352905230715,
+      "residual_sign_discordance": 2,
+      "results": [
+        {
+          "ba": 0.5324547570774198,
+          "balanced_nll": 0.6914315863214263,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": 0.017120973192160396,
+            "flips": 149,
+            "harms": [
+              39,
+              28
+            ],
+            "lower": -0.002546473134708429,
+            "repairs": [
+              24,
+              58
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": -0.004400390478335958,
+            "flips": 75,
+            "harms": [
+              37,
+              0
+            ],
+            "lower": -0.0220688980230965,
+            "repairs": [
+              0,
+              38
+            ]
+          }
+        },
+        {
+          "ba": 0.5153337838852594,
+          "balanced_nll": 0.6943648960544471,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.017120973192160396,
+            "flips": 149,
+            "harms": [
+              24,
+              58
+            ],
+            "lower": -0.036625383719699374,
+            "repairs": [
+              39,
+              28
+            ]
+          },
+          "vsMEAN": {
+            "delta": -0.021521363670496355,
+            "flips": 134,
+            "harms": [
+              40,
+              34
+            ],
+            "lower": -0.042134831460674156,
+            "repairs": [
+              18,
+              42
+            ]
+          }
+        },
+        {
+          "ba": 0.5381504843433206,
+          "balanced_nll": 0.6905678779361146,
+          "name": "FACTOR",
+          "vsCOUNT": {
+            "delta": 0.022816700458061126,
+            "flips": 135,
+            "harms": [
+              18,
+              42
+            ],
+            "lower": 0.0022391301091856768,
+            "repairs": [
+              40,
+              35
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.00569572726590073,
+            "flips": 74,
+            "harms": [
+              0,
+              37
+            ],
+            "lower": -0.01122157804148926,
+            "repairs": [
+              37,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0.0012953367875647669,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "ba": 0.5324547570774198,
+          "balanced_nll": 0.6912622376125228,
+          "name": "RESID",
+          "vsCOUNT": {
+            "delta": 0.017120973192160396,
+            "flips": 149,
+            "harms": [
+              39,
+              28
+            ],
+            "lower": -0.002546473134708429,
+            "repairs": [
+              24,
+              58
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": -0.004400390478335958,
+            "flips": 75,
+            "harms": [
+              37,
+              0
+            ],
+            "lower": -0.0220688980230965,
+            "repairs": [
+              0,
+              38
+            ]
+          }
+        },
+        {
+          "ba": 0.5381504843433206,
+          "balanced_nll": 0.6908568441076923,
+          "name": "PCA-JOINT",
+          "vsCOUNT": {
+            "delta": 0.022816700458061126,
+            "flips": 135,
+            "harms": [
+              18,
+              42
+            ],
+            "lower": 0.0022391301091856768,
+            "repairs": [
+              40,
+              35
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.00569572726590073,
+            "flips": 74,
+            "harms": [
+              0,
+              37
+            ],
+            "lower": -0.01122157804148926,
+            "repairs": [
+              37,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0.0012953367875647669,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "ba": 0.5368551475557558,
+          "balanced_nll": 0.6915715752567222,
+          "name": "MEAN-JOINT",
+          "vsCOUNT": {
+            "delta": 0.021521363670496355,
+            "flips": 134,
+            "harms": [
+              18,
+              42
+            ],
+            "lower": 0.0007722297195981408,
+            "repairs": [
+              40,
+              34
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.004400390478335958,
+            "flips": 75,
+            "harms": [
+              0,
+              38
+            ],
+            "lower": -0.012623078770413063,
+            "repairs": [
+              37,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5324547570774198,
+          "balanced_nll": 0.6923617497341421,
+          "name": "LAG-FACTOR",
+          "vsCOUNT": {
+            "delta": 0.017120973192160396,
+            "flips": 149,
+            "harms": [
+              39,
+              28
+            ],
+            "lower": -0.002546473134708429,
+            "repairs": [
+              24,
+              58
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": -0.004400390478335958,
+            "flips": 75,
+            "harms": [
+              37,
+              0
+            ],
+            "lower": -0.0220688980230965,
+            "repairs": [
+              0,
+              38
+            ]
+          }
+        },
+        {
+          "ba": 0.5324547570774198,
+          "balanced_nll": 0.6917057870021743,
+          "name": "MEAN-RESID",
+          "vsCOUNT": {
+            "delta": 0.017120973192160396,
+            "flips": 149,
+            "harms": [
+              39,
+              28
+            ],
+            "lower": -0.002546473134708429,
+            "repairs": [
+              24,
+              58
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMEAN": {
+            "delta": -0.004400390478335958,
+            "flips": 75,
+            "harms": [
+              37,
+              0
+            ],
+            "lower": -0.0220688980230965,
+            "repairs": [
+              0,
+              38
+            ]
+          }
+        }
+      ],
+      "test": 731,
+      "train": 727
+    }
+  ]
+}
