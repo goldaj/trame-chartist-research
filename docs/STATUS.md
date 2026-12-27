@@ -614,6 +614,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [12 autres PDF contrôlés](../research/macro/20261227_treasury_auction_demand_gate/batch_006.md),84/84 valeurs concordantes, deux transferts précédents réussis. Total78/182 et546 valeurs. **117 lots,2623 ajustements,968 synthétiques,470 rapports inchangés**. Pas de fit avant qualification temporelle, réserve fermée.
 
+### 27 décembre 2026 · Transport H+1 du numéraire géométrique
+
+- [24 ajustements (21 USD+3 cibles relatives)](../results/experiments/20261227_h1_geometric_numeraire_three_assets/REPORT.md),1452/1448. BTC684/1448 signe relatif différent USD ;5 raffinements exact LAST57,261, REL-ONLY51,993. ETH5 exact LAST55,261, cible relative58,982 mais532 labels différents. LTC rang54,707 borne−0,481. Aucun 60 % confirmé. **118 lots,2647 ajustements/rejeux (42 H+1, 76 J+1/alternatives)**,968 synthétiques,470 rapports lus. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
