@@ -1012,6 +1012,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 901–920)](../research/glass_ceiling/historical_report_review_20261227/batch_046.md) : errata UTC à support figé, couverture de lettres/états ouverts et PAXG borné, M1 enrichit le contexte sans multiplier les labels, frontières théoriquement différentes mais identiques sur corpus. 970 rapports lus (50 reprise +920 historiques), 1051 chemins restent. **162 lots / 4454 ajustements et 968 synthétiques inchangés.** Réserve fermée.
 
+### 27 décembre 2026 · Visibilité sur chemin de clôtures
+- [36 ajustements J+1](../results/experiments/20261227_d1_visibility_graph/REPORT.md), 256 fixtures, 603/731 lettres discordantes de l'ordre inversé ; LAST-VIS55,569 vs LAST57,362 %, borne −4,401 pp. Rang simple57,937 en2019,54,126 en2020–21 ; aucun transport. **163 lots,4490 ajustements (56 H+1,107 autres),968 synthétiques précédents,970 rapports**, réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
