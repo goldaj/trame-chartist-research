@@ -270,6 +270,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [28 ajustements sur 4 cibles](../results/experiments/20261227_world_d1_directed_coupling_memory/REPORT.md), 691 TRAIN/731 MONITOR : 26/28 bras dont LAST exactement identiques à LAST ; tous ROLL reproduisent le témoin. BTC UNWEIGHTED55,762 vs57,362 (102 réparations/96 dommages mais borne−4,211 pp), permutation55,238. Aucun apport de la mémoire locale de couplage ni de la permutation. Total 64 lots, 872 bras marché/associés (23 H+1, 41 J+1/alternatives), 840 synthétiques et 110 rapports lus séparés. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Fusion OOF par rangs et plafonds de classement
+
+- [12 bras de décision](../results/experiments/20261227_meta_d1_rank_fusion_oof/REPORT.md), 1826 OOF/731 MONITOR : LAST57,362, HARD54,420, RAW-OOF47,720, RANK-OOF49,537. Rang AUROC51,883 vs RAW49,993 mais seuil oracle RANK53,598%, RAW53,757%, médiane52,940%. Même connaissance des réponses pour un seul seuil ne suffit pas. Total 65 lots, 884 bras marché/associés (23 H+1, 42 J+1/alternatives), 840 synthétiques et 110 rapports lus séparés. Rien promu.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
