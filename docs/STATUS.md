@@ -178,6 +178,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [6 bras corps/gap](../results/experiments/20261227_h1_open_body_gap_decomposition/REPORT.md), 2876 heures DEV : LAST 55,946 %, BODY 55,526 %, GAP 50,162 %, JOINT 55,994 % (+0,048 pp, borne −0,416). Signe du corps et close-to-close concordent 94,193 % ; 77 réparations contre 90 dégradations pour BODY. Pas de gain établi ni de mécanisme microstructurel prouvé. Total 48 lots, 552 bras/ajustements/replays (20 H+1, 28 J+1). Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Rappel conditionnel non contigu J+1
+
+- [Qualification synthétique + 5 bras marché](../results/experiments/20261227_d1_conditional_skip_token_grammar/REPORT.md) : ADAPT retrouve le couple injecté sur 6/6 graines, 63,747 % synthétique vs FIXED 57,461 %, nul 50,024 %. Sur BTC, ADAPT/FIXED 53,512 %, LAST 57,362 %, borne −7,065 pp. La règle sait apprendre le signal injecté mais aucun gain marché. Total 49 lots, 557 bras/ajustements/replays de marché ou associés, plus 72 bras de qualification synthétique dans ce lot séparé (pas 629 grammaires uniques), 20 H+1 et 29 J+1. Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
