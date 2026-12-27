@@ -1,0 +1,145 @@
+{
+  "snapshot": "2e8db81b333f3fc7afa33aa2eb24cf7d0d4778a4",
+  "entries": [
+    {
+      "position": 221,
+      "path": "results/experiments/20261211_s3r_d1_switch_revisit_escape/REPORT.md",
+      "blob": "7f5f52aacecc4ae7328312e868603a4eee5b3269",
+      "read": "documentaire uniquement",
+      "conclusion": "Ancien score explicitement invalidé par agrégation UTC ; prendre le rejeu D1-1200, ne pas recycler l'ancien comparatif."
+    },
+    {
+      "position": 222,
+      "path": "results/experiments/20261211_s3r_exotic_switch_revisit_escape/REPORT.md",
+      "blob": "185d6dce964bbb9171f6e3181579d680fc2be8cd",
+      "read": "documentaire uniquement",
+      "conclusion": "Deux derniers tokens choisissent revisite/échappée sans fuite ; mêmes rythmes de fermeture mais segmentation différente et pas de gain, durée/âge ou fixe meilleurs."
+    },
+    {
+      "position": 223,
+      "path": "results/experiments/20261211_s3r_d1_deferred_lexicon_availability/REPORT.md",
+      "blob": "9b4ba0821b73a0a4aebeb034499d5b2a4f1cbdaa",
+      "read": "documentaire uniquement",
+      "conclusion": "Ancien score invalidé par horloge UTC ; le délai de disponibilité du mot est explicitement distingué de la date d'observation."
+    },
+    {
+      "position": 224,
+      "path": "results/experiments/20261211_s3r_exotic_deferred_lexicon_availability/REPORT.md",
+      "blob": "cd500a1f2b58a48262b42f532894ee2bfefc330e",
+      "read": "documentaire uniquement",
+      "conclusion": "Le lexique à émission différée change les frontières ; paires fixes à délai apparié et dernière lettre gardent de meilleurs résultats, délai de deux heures seulement synthétique."
+    },
+    {
+      "position": 225,
+      "path": "results/experiments/20261211_s3r_d1_linear_approximation_disjoint/REPORT.md",
+      "blob": "e2613024252a580c4386a58e50a8326361fc121e",
+      "read": "documentaire uniquement",
+      "conclusion": "Motif fin d'approximations disjointes absent : pas d'ajustement, repère inchangé n'est pas score. Deux témoins donnent probabilités identiques."
+    },
+    {
+      "position": 226,
+      "path": "results/experiments/20261211_s3r_exotic_linear_approximation_disjoint/REPORT.md",
+      "blob": "d0cbfc736a66bb2f4a67a0c63307b544527e9f0a",
+      "read": "documentaire uniquement",
+      "conclusion": "Zéro fermeture de motif fin sur TRAIN et MONITOR ; témoins d'écart total et compte exactement alias, un seul signal distinct."
+    },
+    {
+      "position": 227,
+      "path": "results/experiments/20261211_s3r_d1_diameter_norm_witness_break/REPORT.md",
+      "blob": "f5dd41eec6199e801e4d01e16cc13b729235f4d5",
+      "read": "documentaire uniquement",
+      "conclusion": "Diamètre commun trop rare pour candidat ou norme max, pas d'ajustement ; ne pas promouvoir témoin après observation."
+    },
+    {
+      "position": 228,
+      "path": "results/experiments/20261211_s3r_exotic_diameter_norm_witness_break/REPORT.md",
+      "blob": "760737da1a20ff0ba8b4b2425ab40ea2bd9823fe",
+      "read": "documentaire uniquement",
+      "conclusion": "Diamètre à support suffisant seulement sur TRAIN long : décisions exactement identiques à histogramme, durée et retrait de l'orientation malgré probabilités distinctes."
+    },
+    {
+      "position": 229,
+      "path": "results/experiments/20261211_s3r_d1_two_token_scheduled_bands/REPORT.md",
+      "blob": "2e9ce6b4235656755934cca00397d715edc3b4ca",
+      "read": "documentaire uniquement",
+      "conclusion": "Score initial invalidé par UTC, utiliser D1-1200. Paire précédente choisit la future coupure, mais aucune preuve de gain."
+    },
+    {
+      "position": 230,
+      "path": "results/experiments/20261211_s3r_exotic_two_token_scheduled_bands/REPORT.md",
+      "blob": "06c7575181f4292e996733666a5d53201ff62316",
+      "read": "documentaire uniquement",
+      "conclusion": "Seuil choisi avant ouverture du token, différence importante des frontières vs tirage sans mémoire au même rythme ; durée et fixe meilleurs, historique plus long insuffisant."
+    },
+    {
+      "position": 231,
+      "path": "results/experiments/20261211_s3r_d1_laminar_pairing_gap/REPORT.md",
+      "blob": "565819efc21ee3ee52b2dc7c97d92a63f8665f02",
+      "read": "documentaire uniquement",
+      "conclusion": "Croisements multiples trop rares pour ajuster, sortie de secours est TWIN ; version simplifiée et durée routée rivalisent."
+    },
+    {
+      "position": 232,
+      "path": "results/experiments/20261211_s3r_exotic_laminar_pairing_gap/REPORT.md",
+      "blob": "e98a48db5dac7acdda582c8930e0ed346b2786a8",
+      "read": "documentaire uniquement",
+      "conclusion": "Croisement minimal forcé, ablation de ce champ garde même score arrondi; ne pas affirmer mêmes probabilités."
+    },
+    {
+      "position": 233,
+      "path": "results/experiments/20261211_s3r_d1_lyndon_clock_desync/REPORT.md",
+      "blob": "56631d991ccf1b1bd8f4cbc785ab10aba617d59e",
+      "read": "documentaire uniquement",
+      "conclusion": "Perte d'horloge lexicographique : identité retirée même BA; petit gain routé de témoin n'est pas comparaison principale, Brier dégradé."
+    },
+    {
+      "position": 234,
+      "path": "results/experiments/20261211_s3r_exotic_lyndon_clock_desync/REPORT.md",
+      "blob": "35a0c7c4ec5ee44729d7b9cf64e83a6fc50a14b6",
+      "read": "documentaire uniquement",
+      "conclusion": "Horloge lexicographique perdue : dernière lettre rivalise, durée routée meilleure, contrôle ordre inverse non sélectionné après coup."
+    },
+    {
+      "position": 235,
+      "path": "results/experiments/20261211_s3r_d1_ternary_median_consensus/REPORT.md",
+      "blob": "85fc21018d676055093e7464ed6f2947e6eb040d",
+      "read": "documentaire uniquement",
+      "conclusion": "Consensus ternaire : TRAIN court sous seuil, racine/arbre fixe rivalisent, routage histogramme/durée meilleur."
+    },
+    {
+      "position": 236,
+      "path": "results/experiments/20261211_s3r_exotic_ternary_median_consensus/REPORT.md",
+      "blob": "35c0b49110cbf8f37a0a578f1932d906500d7c65",
+      "read": "documentaire uniquement",
+      "conclusion": "Consensus ternaire H1 : score égaux sans identité probabiliste démontrée ; histogramme/durée restent témoins."
+    },
+    {
+      "position": 237,
+      "path": "results/experiments/20261211_s3r_d1_sort_phase_flip/REPORT.md",
+      "blob": "3ee453af779380bfa63e283b20d974576d2caefa",
+      "read": "documentaire uniquement",
+      "conclusion": "Inversion de phase de tri : parité et nombre d'échanges seuls rivalisent, gain brut de témoin routé non retenu."
+    },
+    {
+      "position": 238,
+      "path": "results/experiments/20261211_s3r_exotic_sort_phase_flip/REPORT.md",
+      "blob": "bf085c46acf46995006888f4c2d45e5b50a2b509",
+      "read": "documentaire uniquement",
+      "conclusion": "Tri pair/impair : remplacer orientation par parité ou durée seule reproduit score ; ordre/phase combinatoires ne prouvent pas signal additionnel."
+    },
+    {
+      "position": 239,
+      "path": "results/experiments/20261211_s3r_d1_h1_nystrom_landmarks/REPORT.md",
+      "blob": "84f617c299168ad1978c961c33e46f4d9a44ff48",
+      "read": "documentaire uniquement",
+      "conclusion": "Nyström J1 : historique long améliore parfois, plus de repères ne fait pas mieux; décodeur, pas nouvelle grammaire."
+    },
+    {
+      "position": 240,
+      "path": "results/experiments/20261211_s3r_exotic_m1_nystrom_landmarks/REPORT.md",
+      "blob": "627c6df99f3da300aacad2bd37a4c1100c45156c",
+      "read": "documentaire uniquement",
+      "conclusion": "Nyström H1 : même non-monotonie, linéaire et agrégat plus grossier meilleurs, ne pas généraliser à tous noyaux."
+    }
+  ]
+}

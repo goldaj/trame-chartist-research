@@ -462,6 +462,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [14 ajustements BTC/LTC](../results/experiments/20261227_h1_peer_close_location_transport/REPORT.md),1452/1448. BTC cinq bras exactement LAST57,261 % malgré333 discordances du pair. LTC OWN-LOC55,719 % vs53,545 (borne+0,846,177 bascules) mais PEER-LOC51,637 % ; gain local LTC, pas transfert BTC. **100 lots,1963 ajustements/rejeux (34 H+1, 66 J+1/alternatives)**, 840 synthétiques et270 rapports lus ; diagnostic NLL 42 replays à part. Réserve fermée.
 
+### 27 décembre 2026 · Relecture historique 012
+
+- [20 autres rapports (positions 221–240)](../research/glass_ceiling/historical_report_review_20261227/batch_012.md) : trois anciennes corrections UTC, lexiques à réception différée, motifs sans support, alias exacts, durée/âge sur mêmes coupes et Nyström non monotone. **290 rapports lus (50+240), 1731 chemins restent ; 100 lots,1963 ajustements et840 synthétiques inchangés**. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
