@@ -32,3 +32,12 @@ Date de séance, heures individuelles non disponibles. Résumés limités à ce 
 
 - **Assistant** (résumé) — Le contrôle local de l’arbre a bloqué quatre fichiers historiques inchangés. Les huit fichiers de maintenance ont été vérifiés séparément avec ce même contrôle.
 - **Utilisateur** (verbatim) — « Oui, publier uniquement les fichiers vérifiés via GitHub »
+
+## 27 décembre 2026 · Licence du projet
+
+Résumé des échanges disponibles sur la licence de ce dépôt. Heures individuelles indisponibles. Les informations privées et les échanges hors sujet sont exclus.
+
+- **Utilisateur** — Demande une licence très permissive pour partager ses créations et évoque MIT.
+- **Assistant** — Compare MIT et 0BSD et précise la différence sur la conservation des mentions.
+- **Utilisateur** — Retient MIT avec conservation du copyright et de la licence.
+- **Assistant** — Ajoute la licence et précise dans le README la portée de l’autorisation et les droits des tiers.

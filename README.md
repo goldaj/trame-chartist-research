@@ -21,3 +21,7 @@ TRAME étudie si une représentation causale des courbes de marché (rendements,
 Deux voies distinctes : [release privée BTC historique](research/btc_h1_m1/README.md) et [import public Bitstamp épinglé](research/data/PUBLIC_DATA_README_20261026.md). Le CSV D1 2012–2026H1 public est déjà versionné ; H1/M1 sont en cache local. Ne pas publier de données privées ou de secrets. L'accès aux données n'autorise ni leur redistribution ni l'utilisation des partitions réservées.
 
 Les études récentes S3.1C–G utilisent TRAIN avant 2020 et MONITOR 2020–2021. L'ancien DEV 2022–2025 a été surexploré ; le holdout 2026 reste gelé. Aucun résultat de performance ne doit être extrapolé au trading réel.
+
+## Licence
+
+La [licence MIT](LICENSE) couvre le code, les analyses et la documentation créés par goldaj. Les données de marché conservent leurs conditions d’origine. La [notice des données Bitstamp](research/data/PUBLIC_DATA_README_20261026.md) précise les segments concernés par CC BY-SA 4.0 et CC BY 4.0 et les attributions à conserver.
