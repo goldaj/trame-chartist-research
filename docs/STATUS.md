@@ -786,6 +786,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [8 contrastes/8000 permutations](../research/glass_ceiling/20261227_h1_drift_block_exchange/REPORT.md), diagnostics séparés : 0/8 association au-dessus p95 blocs24/168, WORD Q4→nov/déc2019 p=.092/.057. Aucun contraste composition/total au-dessus p95. L'association dominante algébriquement ne prouve pas une dérive détectable ; nulle échangeabilité non garantie. 132 lots et3266 ajustements marché inchangés.
 
+### 27 décembre · Produit des grammaires enchevêtrées
+
+[Diagnostic exact](../research/glass_ceiling/20261227_interleaved_parser_product/REPORT.md) : DYN+DYN même flux42/1764 états stables et12 minimaux ; DYN+SWAP324/1764 (18,37 %) et54 minimaux vs144 entrées indépendantes. DYN+FIX2 90/252 ; DYN+FIX4 216/588. Produit de tokens sur même courbe très contraint, compter alphabet légal et contrôler dépendance ; pas de prédictivité induite. 132 lots et3266 ajustements marché inchangés.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.

@@ -1,0 +1,165 @@
+{
+  "fixtures": "PASS",
+  "singles": {
+    "DYN": {
+      "n": 49,
+      "stable": 42,
+      "classes": 12,
+      "rounds": 3
+    },
+    "SWAP": {
+      "n": 49,
+      "stable": 42,
+      "classes": 12,
+      "rounds": 3
+    },
+    "FIX2": {
+      "n": 9,
+      "stable": 6,
+      "classes": 4,
+      "rounds": 3
+    },
+    "FIX4": {
+      "n": 21,
+      "stable": 14,
+      "classes": 8,
+      "rounds": 5
+    }
+  },
+  "results": [
+    {
+      "pair": "DYN+DYN",
+      "mode": "common",
+      "states": 49,
+      "stable": 42,
+      "nominal_product": 2401,
+      "stable_product": 1764,
+      "transitions": 98,
+      "closurePairs": [
+        "0,0",
+        "1,1"
+      ],
+      "classes": 12,
+      "rounds": 3
+    },
+    {
+      "pair": "DYN+DYN",
+      "mode": "independent",
+      "states": 1809,
+      "stable": 1764,
+      "nominal_product": 2401,
+      "stable_product": 1764,
+      "transitions": 7236,
+      "closurePairs": [
+        "0,0",
+        "0,1",
+        "1,0",
+        "1,1"
+      ],
+      "classes": 144,
+      "rounds": 3
+    },
+    {
+      "pair": "DYN+SWAP",
+      "mode": "common",
+      "states": 331,
+      "stable": 324,
+      "nominal_product": 2401,
+      "stable_product": 1764,
+      "transitions": 662,
+      "closurePairs": [
+        "0,0",
+        "0,1",
+        "1,0",
+        "1,1"
+      ],
+      "classes": 54,
+      "rounds": 3
+    },
+    {
+      "pair": "DYN+SWAP",
+      "mode": "independent",
+      "states": 1809,
+      "stable": 1764,
+      "nominal_product": 2401,
+      "stable_product": 1764,
+      "transitions": 7236,
+      "closurePairs": [
+        "0,0",
+        "0,1",
+        "1,0",
+        "1,1"
+      ],
+      "classes": 144,
+      "rounds": 3
+    },
+    {
+      "pair": "DYN+FIX2",
+      "mode": "common",
+      "states": 97,
+      "stable": 90,
+      "nominal_product": 441,
+      "stable_product": 252,
+      "transitions": 194,
+      "closurePairs": [
+        "0,0",
+        "0,1",
+        "1,0",
+        "1,1"
+      ],
+      "classes": 30,
+      "rounds": 3
+    },
+    {
+      "pair": "DYN+FIX2",
+      "mode": "independent",
+      "states": 269,
+      "stable": 252,
+      "nominal_product": 441,
+      "stable_product": 252,
+      "transitions": 1076,
+      "closurePairs": [
+        "0,0",
+        "0,1",
+        "1,0",
+        "1,1"
+      ],
+      "classes": 48,
+      "rounds": 3
+    },
+    {
+      "pair": "DYN+FIX4",
+      "mode": "common",
+      "states": 231,
+      "stable": 216,
+      "nominal_product": 1029,
+      "stable_product": 588,
+      "transitions": 462,
+      "closurePairs": [
+        "0,0",
+        "0,1",
+        "1,0",
+        "1,1"
+      ],
+      "classes": 72,
+      "rounds": 5
+    },
+    {
+      "pair": "DYN+FIX4",
+      "mode": "independent",
+      "states": 617,
+      "stable": 588,
+      "nominal_product": 1029,
+      "stable_product": 588,
+      "transitions": 2468,
+      "closurePairs": [
+        "0,0",
+        "0,1",
+        "1,0",
+        "1,1"
+      ],
+      "classes": 96,
+      "rounds": 5
+    }
+  ]
+}
