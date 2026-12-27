@@ -474,6 +474,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [7 replays diagnostiques, 4 comparaisons](../results/experiments/20261227_h1_ordered_candle_nll_decomposition/REPORT.md). Identité métriques antérieures, bootstrap 24h segmenté. Masque conditionnel gain joint0,037000, dont **99,893 %** forme ; direction0,0000397 borne−0,0002160. J+1 98,68 % forme, transport du mécanisme, pas de signal directionnel. **101 lots,2019 ajustements et840 synthétiques inchangés** ; 49 replays diagnostiques direction/forme à part,290 rapports lus. Réserve fermée.
 
+### 27 décembre 2026 · Relecture historique 013
+
+- [20 autres rapports (positions 241–260)](../research/glass_ceiling/historical_report_review_20261227/batch_013.md) : cinq candidats principaux J+1 sans fit par support, extension de mots sans signal, réparation et alignement structurels, MLP non monotone. Distinguer signe littéral et direction marché. **310 rapports lus (50+260), 1711 chemins restent ; 101 lots,2019 ajustements et840 synthétiques inchangés**. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
