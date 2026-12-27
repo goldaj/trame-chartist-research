@@ -774,6 +774,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [3 fits/12 rejeux diagnostiques](../research/glass_ceiling/20261227_h1_fixed_grammar_drift_decomposition/REPORT.md) séparés : TRAIN S1 2018 fixe, LAST54,903–57,119, BAG/WORD tous inférieurs. WORD support 252–255/256 commun, masse hors support≤0,221 % ; Q4→nov/déc2019 variation gain−3,179 pp = association−3,270 + composition+.090 + hors0. Le support quasi complet ne suffit pas, association empirique varie ; aucune causalité. 132 lots et3266 ajustements marché inchangés.
 
+### 27 décembre · Témoin par échange de blocs de dérive J+1
+
+[4 contrastes/4000 permutations](../research/glass_ceiling/20261227_d1_drift_block_exchange/REPORT.md), diagnostics séparés : BAG2017→2019 association+10,789pp seule dépasse p95 9,440 (p=.024), non robuste même correction 4 contrastes p≤.0125 ; les 3 autres en deçà. L'importance algébrique de l'association ne démontre pas une vraie dérive. Nulle échangeabilité non garantie ; aucun gain, 132 lots et3266 ajustements marché inchangés.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
