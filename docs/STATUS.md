@@ -230,6 +230,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [32 bras/replays](../results/experiments/20261227_meta_d1_separable_router_genetic/REPORT.md), deux fenêtres : solution exacte additive vérifiée exhaustivement 4096/65536 routes. GA 96 évaluations/graine : fitness TRAIN supérieure au hasard, optimum retrouvé 2/6 et 1/6 vs 0/6, mais 2020/21 EXACT53,295 %, GA53,096 %, RANDOM52,295 %, LAST57,362 %. En 2018/19 hasard supérieur GA en test. Plus d'optimisation ne règle pas la détectabilité. Total 59 lots marché/associés, 724 bras marché/associés, 840 synthétiques séparés, 22 H+1/37 J+1. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Poids égaux des mots J+1
+
+- [36 bras/replays](../results/experiments/20261227_d1_token_balanced_training/REPORT.md), six fenêtres : RUN-W/SIGN-W = LAST exactement en 2016–2020/21 ; 2015 SIGN-W 55,941 % vs LAST44,059 %, 365/365 décisions inversées. 2020/21 RUN-W57,362 vs HAZARD56,001, aucun gain sur LAST, Kish 2111 vs 2915. Aucun transport du gain d'orientation. Total 60 lots marché/associés, 760 bras marché/associés, 840 synthétiques séparés, 22 H+1/38 J+1. Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
