@@ -290,6 +290,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [12 bras](../results/experiments/20261227_world_d1_treasury_nominal_real_spread/REPORT.md) : 19 nouveaux XML nominaux 2003–21, 4755 séances communes ; marqueur 2010-10-11 sans taux exclu avant fit, trois origines traversant rupture 6 déc.2021 exclues. 2015–18 JOINT52,333 vs LAST51,375, borne−1,274 ; 2019–21 LAG-LAST50,137 vs LAST48,671 borne−2,670. COMPONENTS identique à LAST sur les deux fenêtres. Source Treasury rétrospective, pas de jointure BTC ni preuve point-in-time. Total 69 lots marché/associés, 992 bras (24 H+1, 45 J+1/alternatives), 840 synthétiques et 110 rapports lus. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Transport horaire du contrôle de stabilité
+
+- [8 bras/replays](../results/experiments/20261227_h1_orientation_stability_transport/REPORT.md), 8744 TRAIN/2896 TEST. Effet signe TRAIN −12,446 pp, intervalles 24h et168h entièrement négatifs, 7/7 amorces et4/4 trimestres même orientation. LAST/REVERSE/PREFIX/ERA/deux gates=55,896% exactement (54,895 août–sept,56,911 nov–déc), contraire du J+1 où intervalles 6/6 traversent zéro. Aucun gain incrémental. Total 70 lots, 1000 bras marché/associés (25 H+1, 45 J+1/alternatives), 840 synthétiques et 110 rapports lus séparés. Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
