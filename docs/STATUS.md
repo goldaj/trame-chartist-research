@@ -226,6 +226,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [36 bras/replays](../results/experiments/20261227_d1_run_survival_hazard/REPORT.md), six fenêtres : 2020/21 INC = LAST 57,362 % (0 changement), HAZARD 56,001 %, DEC 56,635 %, PREV 48,086 %, PLACEBO 53,645 %. Seule borne positive 2015 sur INC contre LAST faible, cinq changements. Aucune robustesse transportée. Total 58 lots marché/associés, 692 bras marché/associés, 840 synthétiques séparés, 22 H+1/36 J+1. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Routeur génétique face à optimisation exacte
+
+- [32 bras/replays](../results/experiments/20261227_meta_d1_separable_router_genetic/REPORT.md), deux fenêtres : solution exacte additive vérifiée exhaustivement 4096/65536 routes. GA 96 évaluations/graine : fitness TRAIN supérieure au hasard, optimum retrouvé 2/6 et 1/6 vs 0/6, mais 2020/21 EXACT53,295 %, GA53,096 %, RANDOM52,295 %, LAST57,362 %. En 2018/19 hasard supérieur GA en test. Plus d'optimisation ne règle pas la détectabilité. Total 59 lots marché/associés, 724 bras marché/associés, 840 synthétiques séparés, 22 H+1/37 J+1. Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
