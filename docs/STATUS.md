@@ -726,6 +726,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [Diagnostic mathématique](../research/glass_ceiling/20261227_world_breadth_transition_quotient/REPORT.md) : 6887 vérifications, bijection (compte courant, flux net, churn) ↔ matrice anonyme 00/01/10/11, C(n+3,3) états vs4^n. À 16 pairs 4,295 milliards ordonnés→969 classes si interchangeables ; flux seul153. À3 pairs triplet20/112 légal, flux10/28. Réduction structurelle, pas preuve de direction ; identité perdue si actifs non interchangeables. 128 lots et 3127 ajustements marché inchangés.
 
+### 27 décembre · Lecture historique 029
+
+[20 rapports lus intégralement](../research/glass_ceiling/historical_report_review_20261227/batch_029.md), total 580 historiques +50 reprise. 1391 restants dans la file. Double appariement, homométrie, Kendall et concentration : relâchement augmente couverture et rend parfois le fit possible, mais témoins durée/contexte/retard rivalisent. Deux motifs J+1 jamais ajustés ; distinguer fit partagé et effet sur déclenchement. Aucun nouveau backtest ; 128 lots et 3127 ajustements marché inchangés.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
