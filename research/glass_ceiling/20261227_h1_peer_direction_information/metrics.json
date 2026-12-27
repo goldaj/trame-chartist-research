@@ -1,0 +1,638 @@
+{
+  "parity": true,
+  "fixtures": "PASS",
+  "groups": [
+    717,
+    731
+  ],
+  "hashes": {
+    "BTC": {
+      "2019-08": "221616f07d96e6a377e2e45422ede816bef930b075652a043e9f7523b99fb121",
+      "2019-09": "5d8dd5bac7ca82534f7de3f4303922843397bb3f8db2d7882eaed4d381f6cd2d",
+      "2019-11": "5fe3f9dbb257dd5e33e3a9a0f1f8c162dea3fd08bb4dad882d5bfb78e53997fd",
+      "2019-12": "ff3a4e886c00c7b72d98a1ff74a7656996a416a27ceb50e6e33fc882a3e84d79"
+    },
+    "ETH": {
+      "2019-08": "abea507410fc259e2fbfdf2c792da56a288ecfbb27abd430458f37af6b98442d",
+      "2019-09": "f7fc2ce03792f4d4a1f565013f07eb3af05bbfabec669ebeeee9b119fe616d14",
+      "2019-11": "e69d3ed044f8995de15c22f639368c02715673b4d164487f0e21dce5a45d12a1",
+      "2019-12": "1556ea3774b4cf9c27a9e165e88af632a7888b9de514fcb0a591ded94cf89ccd"
+    },
+    "LTC": {
+      "2019-08": "baa0f06a3a36976f0e9a54809f30460cffdabb6df4974d21bedb522cdaf9023b",
+      "2019-09": "36dd5d174dc1b58ecfbb657b2d7e559b5498fa2da63a094b5447e8d4e6306dac",
+      "2019-11": "0059645573760d4b0abf8f996dadfa2e7d61cc87d1a81cef239e3a6161a7dbd9",
+      "2019-12": "a50272c8e98d905d327b9ab5c9f705beb78b64285c8d2841f90f1192a8a49497"
+    }
+  },
+  "results": [
+    {
+      "asset": "BTC",
+      "diagnostics": [
+        {
+          "name": "P1",
+          "observed": {
+            "I": 0.0008274455641815621,
+            "coarseBA": 0.5726135140704782,
+            "fineBA": 0.5726135140704783,
+            "gain": 1.1102230246251565e-16
+          },
+          "perm95": 0.0024825794181070025,
+          "rotation95": 0.0021908678734852837
+        },
+        {
+          "name": "P2",
+          "observed": {
+            "I": 0.002211701324257722,
+            "coarseBA": 0.5726135140704784,
+            "fineBA": 0.5726135140704783,
+            "gain": -1.1102230246251565e-16
+          },
+          "perm95": 0.0018431087858061454,
+          "rotation95": 0.001748543470069945
+        },
+        {
+          "name": "BOTH",
+          "observed": {
+            "I": 0.002903060926775792,
+            "coarseBA": 0.5726135140704783,
+            "fineBA": 0.5726135140704782,
+            "gain": -1.1102230246251565e-16
+          },
+          "perm95": 0.004126371898722812,
+          "rotation95": 0.004016487063039517
+        },
+        {
+          "name": "COUNT",
+          "observed": {
+            "I": 0.0024135949113209855,
+            "coarseBA": 0.5726135140704783,
+            "fineBA": 0.5726135140704783,
+            "gain": 0
+          },
+          "perm95": 0.0034447273838025833,
+          "rotation95": 0.0031847403056006317
+        },
+        {
+          "name": "LAG",
+          "observed": {
+            "I": 0.0006638807012136821,
+            "coarseBA": 0.5726135140704782,
+            "fineBA": 0.5726135140704783,
+            "gain": 1.1102230246251565e-16
+          },
+          "perm95": 0.0036984685330013123,
+          "rotation95": 0.0034830662934520846
+        },
+        {
+          "name": "DISCORD",
+          "observed": {
+            "I": 0.0012440704999562146,
+            "coarseBA": 0.5726135140704783,
+            "fineBA": 0.5726135140704783,
+            "gain": 0
+          },
+          "perm95": 0.0021165586869235278,
+          "rotation95": 0.001983992362853024
+        }
+      ],
+      "discord": 363,
+      "lag_diff": 990,
+      "peers": "LTC/ETH",
+      "results": [
+        {
+          "ba": 0.5726135140704783,
+          "name": "LAST",
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5726135140704783,
+          "name": "P1",
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5726135140704783,
+          "name": "P2",
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5419595631167999,
+          "name": "BOTH",
+          "vsLAG": {
+            "delta": -0.030653950953678476,
+            "flips": 183,
+            "harms": 114,
+            "lower": -0.04553625096602456,
+            "repairs": 69
+          },
+          "vsLAST": {
+            "delta": -0.030653950953678476,
+            "flips": 183,
+            "harms": 114,
+            "lower": -0.04553625096602456,
+            "repairs": 69
+          }
+        },
+        {
+          "ba": 0.5588311618925499,
+          "name": "COUNT",
+          "vsLAG": {
+            "delta": -0.013782352177928392,
+            "flips": 69,
+            "harms": 44,
+            "lower": -0.022408225388477355,
+            "repairs": 25
+          },
+          "vsLAST": {
+            "delta": -0.013782352177928392,
+            "flips": 69,
+            "harms": 44,
+            "lower": -0.022408225388477355,
+            "repairs": 25
+          }
+        },
+        {
+          "ba": 0.5726135140704783,
+          "name": "LAG",
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5726135140704783,
+          "name": "DISCORD",
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        }
+      ]
+    },
+    {
+      "asset": "LTC",
+      "diagnostics": [
+        {
+          "name": "P1",
+          "observed": {
+            "I": 0.0009404249370671778,
+            "coarseBA": 0.5354529208833845,
+            "fineBA": 0.5397083416950967,
+            "gain": 0.004255420811712263
+          },
+          "perm95": 0.0020093033263302237,
+          "rotation95": 0.0021318773421621544
+        },
+        {
+          "name": "P2",
+          "observed": {
+            "I": 0.00034456735243669056,
+            "coarseBA": 0.5354529208833845,
+            "fineBA": 0.5354529208833845,
+            "gain": 0
+          },
+          "perm95": 0.0019309639339494568,
+          "rotation95": 0.0021908036812644874
+        },
+        {
+          "name": "BOTH",
+          "observed": {
+            "I": 0.0028867467228792685,
+            "coarseBA": 0.5354529208833845,
+            "fineBA": 0.5425073822424815,
+            "gain": 0.007054461359097042
+          },
+          "perm95": 0.004454326599411213,
+          "rotation95": 0.00471036115275794
+        },
+        {
+          "name": "COUNT",
+          "observed": {
+            "I": 0.002416425326899392,
+            "coarseBA": 0.5354529208833845,
+            "fineBA": 0.5425073822424815,
+            "gain": 0.007054461359097042
+          },
+          "perm95": 0.0030920829860928336,
+          "rotation95": 0.0038974175521174857
+        },
+        {
+          "name": "LAG",
+          "observed": {
+            "I": 0.002444410594823621,
+            "coarseBA": 0.5354529208833845,
+            "fineBA": 0.5390116873560582,
+            "gain": 0.0035587664726737245
+          },
+          "perm95": 0.0035505821976851357,
+          "rotation95": 0.003986544105818071
+        },
+        {
+          "name": "DISCORD",
+          "observed": {
+            "I": 0.0013349179778681694,
+            "coarseBA": 0.5354529208833845,
+            "fineBA": 0.5354529208833844,
+            "gain": -1.1102230246251565e-16
+          },
+          "perm95": 0.001890439564269064,
+          "rotation95": 0.0021002040522679444
+        }
+      ],
+      "discord": 293,
+      "lag_diff": 980,
+      "peers": "BTC/ETH",
+      "results": [
+        {
+          "ba": 0.5354529208833845,
+          "name": "LAST",
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5264537522815669,
+          "name": "P1",
+          "vsLAG": {
+            "delta": -0.008999168601817611,
+            "flips": 187,
+            "harms": 96,
+            "lower": -0.022704569373375276,
+            "repairs": 91
+          },
+          "vsLAST": {
+            "delta": -0.008999168601817611,
+            "flips": 187,
+            "harms": 96,
+            "lower": -0.022704569373375276,
+            "repairs": 91
+          }
+        },
+        {
+          "ba": 0.5354529208833845,
+          "name": "P2",
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5284471966591172,
+          "name": "BOTH",
+          "vsLAG": {
+            "delta": -0.007005724224267269,
+            "flips": 73,
+            "harms": 40,
+            "lower": -0.017060728250244378,
+            "repairs": 33
+          },
+          "vsLAST": {
+            "delta": -0.007005724224267269,
+            "flips": 73,
+            "harms": 40,
+            "lower": -0.017060728250244378,
+            "repairs": 33
+          }
+        },
+        {
+          "ba": 0.5354529208833845,
+          "name": "COUNT",
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5354529208833845,
+          "name": "LAG",
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5354529208833845,
+          "name": "DISCORD",
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        }
+      ]
+    },
+    {
+      "asset": "ETH",
+      "diagnostics": [
+        {
+          "name": "P1",
+          "observed": {
+            "I": 0.00036616495866776235,
+            "coarseBA": 0.5526106900525878,
+            "fineBA": 0.5526106900525878,
+            "gain": 0
+          },
+          "perm95": 0.002161399236350581,
+          "rotation95": 0.001955028532034788
+        },
+        {
+          "name": "P2",
+          "observed": {
+            "I": 0.000002963713849318502,
+            "coarseBA": 0.5526106900525878,
+            "fineBA": 0.5526106900525878,
+            "gain": 0
+          },
+          "perm95": 0.0020036414732625234,
+          "rotation95": 0.0019424569420470866
+        },
+        {
+          "name": "BOTH",
+          "observed": {
+            "I": 0.0004549900726316513,
+            "coarseBA": 0.5526106900525878,
+            "fineBA": 0.5526106900525878,
+            "gain": 0
+          },
+          "perm95": 0.004090215325664108,
+          "rotation95": 0.004604276689355823
+        },
+        {
+          "name": "COUNT",
+          "observed": {
+            "I": 0.00024780325538046634,
+            "coarseBA": 0.5526106900525878,
+            "fineBA": 0.5526106900525878,
+            "gain": 0
+          },
+          "perm95": 0.0029481969646585077,
+          "rotation95": 0.00380848632459836
+        },
+        {
+          "name": "LAG",
+          "observed": {
+            "I": 0.0006999735739562861,
+            "coarseBA": 0.5526106900525878,
+            "fineBA": 0.5526106900525878,
+            "gain": 0
+          },
+          "perm95": 0.00295305131197276,
+          "rotation95": 0.003259731632003336
+        },
+        {
+          "name": "DISCORD",
+          "observed": {
+            "I": 0.00003876718646047444,
+            "coarseBA": 0.5526106900525878,
+            "fineBA": 0.5526106900525878,
+            "gain": 0
+          },
+          "perm95": 0.002049532603411555,
+          "rotation95": 0.0021132837366718976
+        }
+      ],
+      "discord": 354,
+      "lag_diff": 990,
+      "peers": "BTC/LTC",
+      "results": [
+        {
+          "ba": 0.5526106900525878,
+          "name": "LAST",
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5526106900525878,
+          "name": "P1",
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5526106900525878,
+          "name": "P2",
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5477850540761264,
+          "name": "BOTH",
+          "vsLAG": {
+            "delta": -0.004825635976461429,
+            "flips": 151,
+            "harms": 79,
+            "lower": -0.017970920408221715,
+            "repairs": 72
+          },
+          "vsLAST": {
+            "delta": -0.004825635976461429,
+            "flips": 151,
+            "harms": 79,
+            "lower": -0.017970920408221715,
+            "repairs": 72
+          }
+        },
+        {
+          "ba": 0.5477850540761264,
+          "name": "COUNT",
+          "vsLAG": {
+            "delta": -0.004825635976461429,
+            "flips": 151,
+            "harms": 79,
+            "lower": -0.017970920408221715,
+            "repairs": 72
+          },
+          "vsLAST": {
+            "delta": -0.004825635976461429,
+            "flips": 151,
+            "harms": 79,
+            "lower": -0.017970920408221715,
+            "repairs": 72
+          }
+        },
+        {
+          "ba": 0.5526106900525878,
+          "name": "LAG",
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5526106900525878,
+          "name": "DISCORD",
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        }
+      ]
+    }
+  ],
+  "test": 1448,
+  "train": 1452
+}
