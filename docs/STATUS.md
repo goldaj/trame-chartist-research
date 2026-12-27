@@ -846,6 +846,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [14 rejeux](../results/experiments/20261227_h1_factor_graph_sign_grammar/REPORT.md), deux fenêtres de 1455 heures, 8751 TRAIN, 40/40 états : STAR 55,568 % vs LAST 54,903 % en août-septembre, borne −0,239 pp ; retombe sous LAST en novembre-décembre. CHAIN +1 bonne réponse brute mais BA −0,045 pp : classes déséquilibrées. **141 lots, 3617 ajustements/rejeux (50 H+1, 91 autres), 968 synthétiques, 770 rapports**, aucune promotion.
 
+### 27 décembre 2026 · Graphe des facteurs du token monde
+
+- [56 ajustements](../results/experiments/20261227_world_d1_peer_factor_graph/REPORT.md) : COUNT BTC 59,011 % 2020/21, mêmes décisions prior projeté/plat ; 51,968 % 2019. STAR 57,325 %, FULL 57,193 %, PATH 56,032 % récemment. Aucun arbre ne dépasse LAST avec borne positive sur les huit couples, aucun transport robuste. **142 lots, 3673 ajustements (50 H+1, 92 J+1/alternatifs), 968 synthétiques, 770 rapports**, aucune promotion.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
