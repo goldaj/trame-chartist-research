@@ -198,6 +198,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [12 ajustements BTC/USD et ZEC/BTC](../results/experiments/20261227_world_d1_zecbtc_relative/REPORT.md) : 48 nouveaux ZIP et CHECKSUM Binance 2018–21 vérifiés, 1461 jours complets. BTC LAST/OWN/OTHER 57,362 % (zéro changement), DETAIL 50,875 %. ZEC/BTC LAST 52,700 %, aucun bras meilleur. Source nouvelle qualifiée ; pas de gain établi. Total 51 lots marché/associés, 575 bras marché/associés, 840 synthétiques séparés, 20 H+1 et 31 J+1 ; audit global distinct. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · ZEC/BTC H+1 à grille lacunaire
+
+- [Source gate initial](../results/experiments/20261227_h1_zecbtc_relative_transport/SOURCE_GATE.md) : 12 heures manquantes sur 2928, arrêté avant fit ; [nouveau protocole et 12 ajustements à support contigu](../results/experiments/20261227_h1_zecbtc_gap_aware/REPORT.md), 1337 DEV. BTC DETAIL 57,069 % vs LAST 56,480 % (+0,589 pp, borne −0,973), 88 réparations/80 dégradations. Masse de changements 12,592%, oracle de réparation rétrospectif 63,071% non causal ; ZEC/BTC LAST 53,487%, aucun gain. Total 52 lots marché/associés, 587 bras marché/associés, 840 synthétiques séparés, 21 H+1 et 31 J+1, 1 source gate sans ajustement distinct. Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
