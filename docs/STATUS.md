@@ -534,6 +534,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 341–360)](../research/glass_ceiling/historical_report_review_20261227/batch_018.md) : dictionnaire, géométrie, masses, moments cubiques sans support, metronome, chaînes et proxies prix. Champ constant sous masque non discriminant ; forte couverture également insuffisante ; proxy prix ≠ mempool. **410 rapports lus (50+360), 1611 chemins restent ; 108 lots,2342 ajustements et968 synthétiques inchangés**. Réserve fermée.
 
+### 27 décembre 2026 · Synchronie de transitions multi-actifs
+
+- [64 ajustements](../results/experiments/20261227_world_d1_transition_synchrony/REPORT.md). BTC récent 389/731 majorités signe/transition discordantes, trois bras plus PEER-SIGN exact LAST57,362 %, JOINT54,213 (56/92, borne−6,186). XRP JOINT59,459 vs LAST56,684 (borne+0,880), bat retard mais pas vote signe ; 2019 borne négative. ETH PEER-SIGN57,538 vs55,271 (borne+0,893). Aucun transport BTC. **109 lots,2406 ajustements/rejeux (36 H+1, 73 J+1/alternatives)**,968 synthétiques,410 rapports lus. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
