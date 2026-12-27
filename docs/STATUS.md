@@ -778,6 +778,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [4 contrastes/4000 permutations](../research/glass_ceiling/20261227_d1_drift_block_exchange/REPORT.md), diagnostics séparés : BAG2017→2019 association+10,789pp seule dépasse p95 9,440 (p=.024), non robuste même correction 4 contrastes p≤.0125 ; les 3 autres en deçà. L'importance algébrique de l'association ne démontre pas une vraie dérive. Nulle échangeabilité non garantie ; aucun gain, 132 lots et3266 ajustements marché inchangés.
 
+### 27 décembre · Lecture historique 032
+
+[20 rapports lus intégralement](../research/glass_ceiling/historical_report_review_20261227/batch_032.md), 640 historiques +50 reprise, 1331 chemins restants. Conductance stricte réalisable synthétiquement mais aucun support spécifique marché ; jeu double parité absent sur domaine vérifié. Quatre rapports sans fit. H1-1092 correction masque avant fit, H1-1091 borne brute positive corrigée négative. Aucun nouveau fit ; 132 lots et3266 ajustements marché inchangés.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
