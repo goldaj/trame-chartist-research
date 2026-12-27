@@ -41,3 +41,7 @@ Résumé des échanges disponibles sur la licence de ce dépôt. Heures individu
 - **Assistant** — Compare MIT et 0BSD et précise la différence sur la conservation des mentions.
 - **Utilisateur** — Retient MIT avec conservation du copyright et de la licence.
 - **Assistant** — Ajoute la licence et précise dans le README la portée de l’autorisation et les droits des tiers.
+
+## 27 décembre 2026 · Reprise avec les données disponibles
+
+Jason demande de reprendre les tests innovants et de ne pas attendre les archives manquantes ni solliciter son intervention. Deux lots effectivement calculés, tous deux négatifs par rapport à la référence historique : [alphabet conditionnel, seize bras](../results/experiments/20261227_d1_context_alphabet/REPORT.md), [compensation après impulsion, quatre bras répliqués](../results/experiments/20261227_d1_impulse_reversal_replication/REPORT.md). Protocole, code et résultats agrégés archivés ; des témoins locaux appariés permettent d'avancer sans la banque gelée. Réserve 2022–2026 fermée, aucun 60 % confirmé.
