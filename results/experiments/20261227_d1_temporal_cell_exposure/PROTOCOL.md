@@ -1,0 +1,11 @@
+# Préenregistrement : exposition temporelle d'une cellule J+1
+
+Hypothèse issue de l'audit : une cellule grammaticale très répétée dans un bloc calendaire peut gonfler son effectif apparent. Donner à chaque cellule active et classe future une masse identique par bloc TRAIN réduit l'exposition redondante, mais peut aussi effacer un vrai régime. Tester l'effet sans modifier les frontières ni la cible.
+
+Source unique : CSV Bitstamp D1 déjà épinglé, commit 17f987a290a2470940c07cc83e5f6fa05072f56a, fichier research/data/reference/btcusd-bitstamp-d1-2012-2026H1.csv, **lignes 1–3654 exclusivement**, FNV1a64 8bc16902c74ab2e0. Recherche historique personnelle ; pas de redistribution prix, cas, poids. Fermeture 2022–26. UTC. Signe binaire strict hausse close-to-close, égalité non hausse. Origines communes, huit signes disponibles, cible suivante. TRAIN label strict avant fenêtre, TEST label durant 2015, 2016, 2017, 2018, 2019, 2020–21. Toutes exploratoires réutilisées.
+
+Grammaires LAST dernier signe, BAG nombre de hausses parmi huit, WORD mot binaire huit. Trois traitements par grammaire :
+- UNIFORM : compte par classe et cellule, lissage Jeffreys 0,5 par état nominal.
+- EXPOSURE : par (classe, cellule, bloc calendaire de 30 jours UTC depuis 1970), poids inverse du nombre de lignes ; renormaliser au nombre TRAIN de chaque classe avant lissage. Ne jamais calculer sur TEST ou utiliser le prochain signe dans la clé à prédire.
+- PERM : même ensemble de poids dans chaque classe, permutation Fisher–Yates déterministe seed 20261227 + année + 17*index grammaire + classe. Cette ablation contrôle distribution de poids et quantité totale, pas autocorrélation.
+9 bras × 6 fenêtres = 54 ajustements, aucune sélection sur TEST. Égalité de vraisemblance -> non hausse. Balanced accuracy, variation vs LAST-UNIFORM et base propre, nombres de décisions modifiées, réparations, dommages. Borne unilatérale descriptive 5e centile de 1000 bootstrap circulaires blocs30, seed 20261227+année, indices communs. Vérifier masse par classe, poids positifs, égalité EXPOSURE/UNIFORM lorsque toutes cellules-blocs singletons. Budget 60s mono CPU. Strictement aucun gain promu : cible 60 % à borne unilatérale 95 % sur indépendant intact, pas disponible ici. CUT/TWIN non appariés. Aucun tuning ultérieur sur ce lot, transfert H1 séparé si justifié.
