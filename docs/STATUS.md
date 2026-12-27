@@ -902,6 +902,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [2032 fixtures, 16 rejeux diagnostiques](../research/glass_ceiling/20261227_overlap_token_metric_identity/REPORT.md) : copie L−1 lettres connues, BA lettres=1−(1−BA nouvelle lettre)/L ; constant L16 96,875 % lettres mais BA nouvelle 50 %. LAST L16 97,335 % lettres mais BA57,362 %, mot exact brut56,908 %. Pas nouveau marché, importance de la cible inconnue. Total marché **150 lots, 3973 ajustements**, 968 synthétiques précédents, 810 rapports.
 
+### 27 décembre 2026 · Relecture historique 039
+
+- [Positions 761–780](../research/glass_ceiling/historical_report_review_20261227/batch_039.md) : lettre récupérable déjà observable, symbole forcé théorique ≠ prochaine direction, robustesse géométrique non directionnelle, gain contre ablation ≠ gain référence. **830 rapports (50+780), 1191 restants.** 150 lots et 3973 ajustements inchangés.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
