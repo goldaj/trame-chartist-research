@@ -718,6 +718,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [64 ajustements/rejeux](../results/experiments/20261227_world_d1_breadth_flow_grammar/REPORT.md) : BTC récent compte inchangé avec rotation 14/731, BOTH53,130 %, COUNT-DELTA52,539 %, LAST57,362 %, COUNT59,011 %. Dix états flux légaux/occupés, alphabet nominal28 préspécifié. ETH COUNT-DELTA57,468 mais pas borne positive vs COUNT ni transport. Total 128 lots et 3127 ajustements/rejeux (44 H+1, 84 J+1/autres), aucun 60 % confirmé.
 
+### 27 décembre · Plafond de réparations du menu mondial
+
+[64 rejeux à parité](../research/glass_ceiling/20261227_world_d1_peer_repair_ceiling/REPORT.md) : **BTC 2020/21 COUNT+LAST oracle max59,764 %, impossible 60 même avec choix parfait des 16 repairs. Menu complet oracle69,269 %, 86 erreurs réparables/229 non couvertes ; 18 repairs parfaites nécessaires.** 2019 menu max64,550 %, COUNT53,830 %. Diagnostic oracle-first, aucune causalité. 128 lots et 3127 ajustements marché inchangés.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
