@@ -26,6 +26,10 @@ Au total ce matin : 5 lots, 48 bras (pas 48 grammaires indépendantes), tous exp
 
 Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 grammaires uniques), dont 3 lots H+1 et 7 J+1 ; aucune promotion ou réserve utilisée. Continuer avec des familles distinctes sans re-tuner ces lots. Bilan unique à 8 h.
 
+### 27 décembre 2026 · Dialecte partagé multi-actifs
+
+- [Transfert de grammaire hors actif](../results/experiments/20261227_d1_shared_dialect_transport/REPORT.md), 20 ajustements BTC/ETH/XRP/LTC, 731 dates MONITOR par actif. BTC EX 56,915 % contre 51,561 % NATIVE (+5,354 pp, borne descriptive +2,794) ; MATCH à effectif égal 51,902 %, LTC défavorable. Résultat exploratoire intéressant, pas une promotion ni une comparaison appariée à TWIN. 11 lots, 108 bras/ajustements depuis la reprise ; 3 H+1 et 8 J+1. Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
