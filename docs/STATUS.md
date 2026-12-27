@@ -754,6 +754,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [20 rapports lus intégralement](../research/glass_ceiling/historical_report_review_20261227/batch_030.md), 600 historiques +50 reprise, 1371 chemins restants. Certificats triples, placements et périodes : nouveau champ variable ou constant ne change parfois aucune décision. Réalisabilité synthétique ≠ signal directionnel. Les ablations reproduisent souvent canon préexistant, distinguer variante et nouvelle grammaire. Aucun fit ; 131 lots et3259 ajustements marché inchangés.
 
+### 27 décembre · Transport H+1 du découpage à préfixe stable
+
+[7 ajustements](../results/experiments/20261227_h1_prefix_stable_adaptive_rule/REPORT.md), 8751 TRAIN/2910 DEV, 16388 fixtures répliquées. DYN/SWAP frontières différentes1455/2910 ; FIX2/FIX4/AGE exact LAST56,004, DYN-STATE54,783 (122/158, borne−2,305), longueur55,463. Pas de transport directionnel. Total **132 lots, 3266 ajustements marché (46 H+1, 86 J+1/autres)**, aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
