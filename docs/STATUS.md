@@ -630,6 +630,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [48 ajustements](../results/experiments/20261227_d1_effort_result_surprise/REPORT.md), six fenêtres : 2020/21 S 55,008 % contre LAST 57,362 %, borne −4,910 pp ; AV 48,911 %, S-V 51,325 %. 132/731 symboles S/A discordants, donc non redondants, mais pas de transport. 2018 S-V bat LAST faible mais pas AV ; aucune promotion. Total 119 lots et 2695 ajustements/rejeux (42 H+1, 77 J+1/autres), aucun 60 % confirmé.
 
+### 27 décembre · Lecture historique 441–460 (lot 023)
+
+[Audit détaillé](../research/glass_ceiling/historical_report_review_20261227/batch_023.md) : 460 rapports historiques + 50 de reprise = 510 lus. Au moins trois mécanismes sans fit ; les témoins locaux volume et mèche sont fragiles selon la fenêtre TRAIN. Les scores identiques à l'arrondi ne prouvent pas des vecteurs identiques. Prochain 461–480. Pas de nouvelle simulation ; total 119 lots et 2695 ajustements inchangés.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
