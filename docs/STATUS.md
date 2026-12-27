@@ -554,6 +554,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Démonstration et 102400 fixtures entières](../research/glass_ceiling/20261227_refinement_direction_identity/REPORT.md). BA* fine−grossière = 1/2∑ min(masse positive,masse négative) par cellule grossière, sur support identique. Gain nul si pas de signes contradictoires dans les cellules ; probabilités plus précises n'impliquent pas gain de direction. Préfiltre TRAIN/support/transport, pas preuve de plafond réel. **111 lots,2441 ajustements,968 synthétiques,410 rapports inchangés** ; fixtures méthodologiques non comptées comme fits. Réserve fermée.
 
+### 27 décembre 2026 · Préfiltre directionnel de raffinement H+1
+
+- [11 bras (6 fits,5 GATE déterministes)](../results/experiments/20261227_h1_refinement_two_block_gate/REPORT.md). MAG/VOL potentiel empirique nul TRAIN/TEST, LOC non stable ; JOINT 2 cellules stables/17 support, 128 bascules (69/59),56,456 % contre LAST55,987 borne−0,167, FREE56,444 et315 bascules borne−0,558. Oracle du menu57,607 %. Filtre réduit59,4 % changements sans gain robuste, ne pas retuner. **112 lots,2452 ajustements/rejeux (38 H+1, 74 J+1/alternatives)**,968 synthétiques,410 rapports lus. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
