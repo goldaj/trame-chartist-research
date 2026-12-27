@@ -670,6 +670,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [Audit détaillé](../research/glass_ceiling/historical_report_review_20261227/batch_026.md) : 520 historiques + 50 reprise = 570 lus. Trois J+1 sans fit ; la fréquence uniforme synthétique ne garantit pas la couverture réelle. XOR route locale brute à auditer sans retune, H+1 non probant. Total 123 lots et 2879 ajustements marché inchangés. Prochain 521–540.
 
+### 27 décembre · Centroïde prix-volume H+1
+
+[8 ajustements](../results/experiments/20261227_h1_volume_centroid_order_transport/REPORT.md), 8738 TRAIN/2884 TEST : cinq raffinements exact LAST 56,033 %. W-CROSS 56,102 %, 2 réparations, borne 0 ; E-CROSS 55,965 %, 2 dégradations. W/E discordent sur 144/2884, pas de gain confirmé vs LAST. Total 124 lots et 2887 ajustements/rejeux (44 H+1, 80 J+1/autres), aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
