@@ -678,6 +678,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [22 scénarios synthétiques exacts](../research/glass_ceiling/20261227_block_dependence_false_promotion/REPORT.md), sans fit. Vraie BA55 %, 720 jours indépendants : P(score≥60)=0,380 % ; 24 blocs extrêmes de 30 jours : 29,913 %, borne naïve 17,300 % vs test exact 1,272 %. H+1 17 520 heures en 730 blocs24 : p=60 %, faux rejet naïf 36,779 % vs exact 4,409 %. Scénario extrême, pas calibration TRAME. Conserver support effectif et sensibilité longueur de blocs. Total marché 124 lots et 2887 ajustements inchangés.
 
+### 27 décembre · Lecture historique 521–540 (lot 027)
+
+[Audit détaillé](../research/glass_ceiling/historical_report_review_20261227/batch_027.md) : 540 historiques + 50 reprise = 590 lus. Lobes partiels H+1 passent seuil nominal mais fenêtres disjointes sous seuil ; trois ports sans fit. Anomalie documentaire D1-1037 : phrase de dépassement contradictoire avec classement affiché, à auditer sans retenir le gain. Total 124 lots et 2887 ajustements marché inchangés. Prochain 541–560.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
