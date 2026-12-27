@@ -914,6 +914,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [84 rejeux diagnostiques](../research/glass_ceiling/20261227_world_d1_training_menu_state_ceiling/REPORT.md), 28 scores conjoints exacts. **BTC oracle origine79,268 %, état libre 59,495 %, état+mois64,106 %**. Aucun classificateur statique de ces huit états ne peut atteindre60 sur ces731 jours ; ETH58,684, XRP58,278, LTC54,710. Plafond empirique, pas futur, nécessité d'information/temps détectable. Total marché **150 lots, 3973 ajustements**, 968 synthétiques précédents, 830 rapports.
 
+### 27 décembre 2026 · Placebo conditionnel du plafond mensuel COUNT
+
+- [2000 permutations/rotations](../research/glass_ceiling/20261227_d1_count_state_month_oracle_placebo/REPORT.md) : +4,612 pp d'oracle réel inférieur aux médianes placebo +5,289/+5,059, p=.849/.822, 95e +6,466/+5,865. P(X,Y) global et occupation conservés. Le plafond mensuel64,106 % n'est pas un gain détectable ; pas preuve de stationnarité. Total marché **150 lots, 3973 ajustements**, 968 synthétiques précédents, 830 rapports.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
