@@ -934,6 +934,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Positions 781–800](../research/glass_ceiling/historical_report_review_20261227/batch_040.md) : facteur horloge×forme, décision selon prior véritable plutôt que seuil nominal, tolérance/robustesse sans gain, PAXG proxy et retard témoin. **850 rapports (50+800), 1171 restants.** 151 lots et 4006 ajustements inchangés.
 
+### 27 décembre 2026 · Partage latent préquentiel des experts H+1
+
+- [16 rejeux de routeurs](../results/experiments/20261227_h1_training_menu_latent_share/REPORT.md), 42/42 scores base reproduits. SHARE0 54,765/56,844 vs LAST54,903/57,119 ; SHARE168 54,037/56,156, HARD168 52,838/54,009. Aucun gain BA ou NLL équilibrée ; oracle proche99 % non causal. **152 lots, 4022 ajustements (53 H+1, 99 autres), 968 synthétiques précédents, 850 rapports**, aucune promotion.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
