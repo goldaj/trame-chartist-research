@@ -966,6 +966,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [24 rejeux](../results/experiments/20261227_h1_breadth_attribution_direction/REPORT.md), BTC cinq vecteurs exact COUNT55,594 % vs LAST56,846 ; LTC54,055 vs53,737 borne négative, ETH sous LAST. NLL légère baisse BTC vs COUNT, pas LAST. **156 lots, 4175 ajustements (54 H+1, 102 autres), 968 synthétiques précédents, 890 rapports**, aucune promotion.
 
+### 27 décembre 2026 · Aire antisymétrique prix-volume J+1
+
+- [48 ajustements](../results/experiments/20261227_d1_signed_price_volume_path_area/REPORT.md), 256 fixtures exactes : AREA54,046 vs LAST57,362 et PERM55,416 sur731 ; 435 symboles distincts, pas gain d'ordre ni transport. **157 lots, 4223 ajustements (54 H+1, 103 autres), 968 synthétiques précédents, 890 rapports**, aucune promotion.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
