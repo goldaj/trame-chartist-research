@@ -378,6 +378,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [7 ajustements 8751/2910](../results/experiments/20261227_h1_loop_erased_flow_transport/REPORT.md). 2857/2910 heures ont des cycles non triviaux,1412 scores de cycle non nuls, mais tous les sept bras exactement LAST56,004 %, 0 bascule. **85 lots, 1547 ajustements/rejeux (30 H+1, 55 J+1/alternatives)**, 840 synthétiques et190 rapports lus. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Relecture historique 008
+
+- [20 autres rapports (positions 141–160)](../research/glass_ceiling/historical_report_review_20261227/batch_008.md) : recouvrement deux places90 % des réparations Bitfinex, oracle59,769 %, deux années positives de calibration échouent 2017–21, fuite d'horloge minute corrigée et résultat négatif. 210 rapports lus (50+160), 1811 chemins restent. **85 lots, 1547 ajustements et840 synthétiques inchangés**. Sources non qualifiées/restreintes lues qualitativement. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
