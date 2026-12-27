@@ -514,6 +514,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 301–320)](../research/glass_ceiling/historical_report_review_20261227/batch_016.md) : fraîcheur sur support commun, agrégats de même âge, complexité M1 sans bascules, clause interne vue ≠ validation indépendante même sans label, masques simulés ≠ marchés. **370 rapports lus (50+320), 1651 chemins restent ; 105 lots,2271 ajustements et968 synthétiques inchangés**. Réserve fermée.
 
+### 27 décembre 2026 · Transport H+1 de la grille marginalisée
+
+- [14 ajustements](../results/experiments/20261227_h1_phase_marginalized_grid_transport/REPORT.md),8758/2924. MIX10056,308 % vs phases52,409/51,691 et HARD49,896, bornes+2,518/+3,250/+5,071 ; vs LAST56,078 borne−0,303 (45/40). 2727 tokens mixtes,85 bascules. Supprime une dégradation de grille, pas gain robuste vs témoin sans grille. **106 lots,2285 ajustements/rejeux (35 H+1, 71 J+1/alternatives)**,968 synthétiques,370 rapports lus. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
