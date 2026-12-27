@@ -886,6 +886,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [4 experts +4 routeurs, 24 rejeux](../results/experiments/20261227_d1_peer_count_covariate_router/REPORT.md) : oracle OLD/NEW78,514 % (345 discordances), JS57,675 vs OLD59,011. **JS61,511 % historique 2020 mais 53,681 % en 2021**, choix OLD302/366→88/365 ; ressemble davantage à 2019 quand OLD prédit mieux. P(X) ≠ P(Y|X), seuil 60 non confirmé ; ne pas retuner. **149 lots, 3943 ajustements/rejeux (52 H+1, 97 autres), 968 synthétiques précédents, 790 rapports**.
 
+### 27 décembre 2026 · Limite routeur sans étiquettes
+
+- [4 mondes, 32 sélecteurs et 10 mélanges exacts](../research/glass_ceiling/20261227_covariate_router_identifiability/REPORT.md) : même marginale X, conditionnelles Y inversées, BA des deux mondes somme1 ; pire cas≤50 % pour tout routeur X seul, oracle régime80 % dans ce scénario. Pas une borne de BTC. Total marché **149 lots, 3943 ajustements**, 968 synthétiques précédents, 790 rapports.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
