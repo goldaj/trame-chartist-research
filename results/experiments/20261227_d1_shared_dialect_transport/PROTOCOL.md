@@ -1,0 +1,12 @@
+# J+1 · Dialectes partagés et transfert hors actif
+Préenregistrement exploratoire du 27 décembre 2026 avant calcul. Tester si une grammaire commune normalisée par l'histoire propre de chaque actif apprend mieux avec d'autres courbes. BTC→ETH statique antérieur non transporté ; ici on tient un actif entièrement hors entraînement et on compare BTC, ETH, XRP, LTC comme cibles à part entière. Données natives Bitstamp 2018–21 déjà qualifiées [pilote du jour](../20261227_world_d1_liquidity_leadership/REPORT.md), seize fichiers SHA256 vérifiés, lignes LTC hors année retirées. Aucune réserve 2022–26.
+
+Pour chaque actif à clôture t, t>=31, cible close[t+1]>close[t], égalité classe non-haut. L'état grammatical est 4 bits : signe r_t>0, signe log(C[t]/C[t-3])>0, |r_t|>=médiane 30 |r| précédents, V[t]>=médiane 30 V précédents. Écarter en commun, sur tous les actifs, si volume nul ou non fini dans [t-31,t]. TRAIN date cible 2018–19, MONITOR déjà exploré 2020–21. Toutes cibles avec même dates, aucune abstention parmi admissibles. Coïncidence de dates et corrélation possible : les échantillons des actifs ne sont pas indépendants.
+
+Pour chaque actif g (4 cibles, 5 modèles = 20 ajustements):
+- NATIVE : fréquence Laplace TRAIN sur g seul.
+- POOL : fréquence Laplace sur les quatre actifs empilés, seuil prior pool.
+- EX : trois autres actifs empilés sans g, prior ex.
+- MATCH : exclure g, choisir un seul autre actif par date (ordre circulaire sur dates TRAIN, parmi les trois autres dans l'ordre BTC/ETH/XRP/LTC), même nombre d'exemples que NATIVE.
+- MIX : moyenne non pondérée des deux probabilités recentrées (p_native−prior_native et p_ex−prior_ex) ; classe 1 si moyenne >0. Aucun choix selon MONITOR. Tous autres modèles classe 1 si p>prior de leur TRAIN. Si cellule <20, repli prior. Mesurer BA, accuracy, par année, changements/réparations/dégradations face à NATIVE et bootstrap apparié 1000 blocs 30 jours circulaires, xorshift32 graine 20261227, mêmes tirages pour chaque contraste, borne 5%. Pas de calibration probabiliste inter-actifs revendiquée. 
+Fixture : échelle prix/volume multipliée par facteur indépendant préserve l'état (hors égalités flottantes ; comparer via fixture entière), modifier futur ne change pas état. Deux sorties identiques. Export agrégats et SHA-256 seulement, pas de paramètres/poids/prédictions par cas. TWIN 56,317% repère BTC historique descriptif, pas de comparaison appariée ni promotion ; pas de données après 2021, ni ordre.
