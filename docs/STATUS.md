@@ -926,6 +926,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [4 experts +7 filtres, 33 rejeux](../results/experiments/20261227_d1_count_latent_regime_filter/REPORT.md) : SOFT30 59,492 % vs OLD59,011, borne−0,156 pp ; 2021 59,532 borne négative, NLL équilibrée moins bonne que OLD. HARD30 57,981, SOFT0/SOFT2/LAG30 vecteurs identiques OLD. Aucune promotion. **151 lots, 4006 ajustements/rejeux (52 H+1, 99 autres), 968 synthétiques précédents, 830 rapports**.
 
+### 27 décembre 2026 · Seuil directionnel du mélange
+
+- [891 fixtures +12 replays diagnostiques](../research/glass_ceiling/20261227_d1_hard_soft_gate_identity/REPORT.md) : 80 divergences synthétiques, seuil exact w(b−a)>.5−a ; sur731 jours, 208 poids NEW majoritaires,60 bascules mais seulement17 décisions SOFT différentes OLD, HARD92. 75 désaccords HARD/SOFT,44/31 réparations/harm. Pas gain confirmé vs OLD. Total marché **151 lots, 4006 ajustements**, 968 synthétiques précédents, 830 rapports.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
