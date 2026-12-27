@@ -358,6 +358,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [108 ajustements/rejeux](../results/experiments/20261227_d1_conditional_order_support/REPORT.md), parité 36 NOMINAL. Seulement BAGTURN2019 (21 bascules, +0,448pp borne−0,807) et JOINTLAST2020/21 (3 bascules, −0,377pp) changent. Max écart score8,842pp sans bascule en2016. Pas d'explication du plafond par support illégal. **81 lots, 1432 ajustements/rejeux (29 H+1, 52 J+1/alternatives)**, 840 synthétiques et 170 rapports lus. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Routeur par états, plafond et fragmentation
+
+- [18 rejeux, 6 routeurs, 12 oracles](../results/experiments/20261227_meta_d1_disagreement_state_ceiling/REPORT.md). Couverture libre des trois experts92,900 %, oracle limité aux votes57,432 %, +amplitude59,145 %. WEEK oracle61,888 %, pseudo-calendrier61,094 % ; min20 cas TEST plafonds58,447/58,113. Causal meilleur51,684 % vs LAST57,362. Ajouter états rares fabrique un plafond rétrospectif, pas un signal. **82 lots, 1450 ajustements/rejeux (29 H+1, 53 J+1/alternatives)**, 840 synthétiques et 170 rapports lus. Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
