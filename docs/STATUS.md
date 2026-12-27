@@ -1054,6 +1054,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 27 décembre 2026 · Persistance ordinale 0D J+1
 - [36 ajustements](../results/experiments/20261227_d1_ordinal_persistence_grammar/REPORT.md), 256 fixtures et 128 discordances intérieure. JOINT2015 56,955 (borne positive vs LAST et REVERSE mais pas RANK), 2020/21 52,254 vs LAST57,362, borne−8,527pp, 449/731 tokens discordants. Aucun transport. **172 lots,5114 ajustements (58 H+1,114 autres),968 synthétiques précédents,1030 rapports**, réserve fermée.
 
+### 27 décembre 2026 · Graphe de synchronie des quatre actifs
+- [64 ajustements](../results/experiments/20261227_world_d1_synchrony_graph/REPORT.md), BTC705/731 tokens discordants contre rotation et263 connexions indirectes ; GRAPH-JOINT55,033 vs COUNT59,011 %, borne−7,197 pp. ETH AGREEMENT56,846 sans borne positive vs COUNT ni transport. **173 lots,5178 ajustements (58 H+1,115 autres),968 synthétiques précédents,1030 rapports**, réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
