@@ -154,6 +154,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Six bras basis BTC/USD vs BTCUSDT](../results/experiments/20261227_h1_crossvenue_basis_continuous/REPORT.md), 1361 heures DEV : BASIS-RANK 56,727 % contre LAST 56,360 % (+0,367 pp, borne négative), LOCAL 56,215 %, retard inférieur. Aucun gain confirmé. Total 42 lots, 434 bras/ajustements/replays (18 H+1, 24 J+1). Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Frontières CUSUM normalisées J+1
+
+- [Six bras renouvellement](../results/experiments/20261227_d1_cusum_renewal_grammar/REPORT.md), 731 jours : CUSUM 54,632 %, online 55,293 %, FIX4 50,884 %, ABS 49,958 %, LAST 57,362 %. 651 tokens signés vs 905 fixes ; écarts descriptifs non confirmés. Total 43 lots, 440 bras/ajustements/replays (18 H+1, 25 J+1). Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
