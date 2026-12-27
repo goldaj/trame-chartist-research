@@ -1065,6 +1065,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 27 décembre 2026 · Mémoire de récurrence des mots
 - [42 ajustements](../results/experiments/20261227_d1_word_recurrence_memory/REPORT.md),7168 fixtures préfixe ; 99/731 âges disjoints discordants,329 vs retard. AGE50,547 vs LAST57,362 %, borne−10,678pp, pas de transport. Amorçage commun t68 inverse LAST2016/18 vs anciens t7/8 ; fragilité TRAIN, pas gain. **174 lots,5220 ajustements (58 H+1,116 autres),968 synthétiques précédents,1050 rapports**, réserve fermée.
 
+### 27 décembre 2026 · Transport H+1 de récurrence des mots
+- [7 fits,14 évaluations](../results/experiments/20261227_h1_word_recurrence_memory/REPORT.md),8690 TRAIN/2788 TEST,7168 fixtures ; quatre variantes âge/fréquence exact LAST54,846/56,827 % malgré discordance tokens. WORD-AGE55,466 puis55,269, bornes négatives. **175 lots,5234 ajustements (59 H+1,116 autres),968 synthétiques précédents,1050 rapports**, réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
