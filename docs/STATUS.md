@@ -314,6 +314,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Six frontières exactes](../results/experiments/20261227_meta_d1_oracle_switch_complexity/REPORT.md), six experts reproduits : sur 731 jours, 2 changements oracle donnent 60,104%, 25 à70%, 72 à80%, 159 à90%, plafond94,904% avec 233 changements min. LAST+inverse couvre100% trivialement, nécessite 352 changements min. Diagnostic non causal, aucune chaîne publiée, aucun gain réel. 72 lots, 1019 bras marché/associés +840 synthétiques et130 rapports lus inchangés. Aucun accès réserve.
 
+### 27 décembre 2026 · Récence par classe J+1
+
+- [Deux alphabets, six pondérations, six fenêtres](../results/experiments/20261227_d1_class_specific_recency/REPORT.md), 72 ajustements. 2020/21 LAST 57,362 %, BAGLAST-RECENT1 54,179 % contre BAGLAST-NONE 53,069 %. 2015 meilleur BAGLAST-SYM365 59,098 % face à LAST 44,059 %, sans transport ; en 2018 plusieurs oublis inversent les 365 décisions de LAST. Pas de nouvelle information établie, aucune promotion. **73 lots, 1 091 bras/ajustements marché/associés (27 H+1, 46 J+1/alternatives)**, 840 synthétiques et 130 rapports lus séparément. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
