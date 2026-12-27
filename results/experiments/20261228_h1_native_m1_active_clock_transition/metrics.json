@@ -1,0 +1,626 @@
+{
+  "excluded_boundary": 1,
+  "first_open_mismatch": 7,
+  "h1_hash": "afe267689c5e5fe8dc683054a181439ffa6fb6730b26336bd9a3d48b5ed8d025",
+  "low_mismatch": 1,
+  "qualified_hours": 176,
+  "source_hashes": [
+    "c8d63988727e186e3ecc417fc9fc773e4a6c25bdb1f0ed6f7cfdd2030d565c62",
+    "851b9ca5224e61fd932d3e86fe5fa5158397eba818b3a6f91a555f052b15949c",
+    "d2923b2ec3f59c98c1e9e44fd22d83bf4eaa7cdfe73e8ec0b26035fb3c2146cf",
+    "f28b78139e4644db4e3bc0a28568756e3511b102fec8cb73fd666f26958ee158",
+    "facae6772f00367c3abafeb726446a0ecb5c2b22f073a4d121ec7f1d0e54e90c",
+    "087a59ac3754d07641381ca0b379dce5c4f193b9159973727e42b3048dcbd31a",
+    "dea1961e87ca2f4c4fd6598468e9091556877bcd2cb73b5a7f4ad9ce28e539c0",
+    "eed70559527f4dc939c2266c1a0b1a6c33e16dabe913ce35f72bd5645045e311",
+    "691e2855da85e79e523e7300fe72d7e3ca6520c80edfe1425a3475bf3a6a405c",
+    "df769367281b46122ae26b21c65959fdc7b28ece1c10ef853f0ebe2f9afd3d4d",
+    "0bfaff9dfe1c561163d1402f625c0785acb26c47f4f88814bda6fca0d93504dc",
+    "d72069bc238d8983b47c4bc216203375b82bab52e66c6633fb75c66607aa6b9e",
+    "1fc46c5c5c85ce318c521f180d1fcd52c2ae2aa081167e5fa95914f30172a93b",
+    "d3f5b11415b0ef5463788da1f960daaf156143377c56bd161226319b803fd8c7"
+  ],
+  "train": 70,
+  "windows": [
+    {
+      "active_vs_clock": 7,
+      "active_vs_eo": 29,
+      "classes": [
+        21,
+        27
+      ],
+      "n": 48,
+      "name": "04-05Oct",
+      "results": [
+        {
+          "accuracy": 0.6041666666666666,
+          "ba": 0.6164021164021164,
+          "balanced_nll": 0.6740602207225952,
+          "name": "LAST",
+          "vsCLOCK": {
+            "delta": 0.10052910052910052,
+            "flips": 22,
+            "harms": [
+              0,
+              10
+            ],
+            "lower": 0.00453720508166966,
+            "raw_delta": 0.041666666666666664,
+            "repairs": [
+              12,
+              0
+            ]
+          },
+          "vsEO": {
+            "delta": 0.06084656084656084,
+            "flips": 19,
+            "harms": [
+              4,
+              4
+            ],
+            "lower": -0.05714285714285714,
+            "raw_delta": 0.0625,
+            "repairs": [
+              5,
+              6
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "raw_delta": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "accuracy": 0.5625,
+          "ba": 0.5158730158730158,
+          "balanced_nll": 0.7163491826655146,
+          "name": "CLOCK",
+          "vsCLOCK": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "raw_delta": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsEO": {
+            "delta": -0.03968253968253971,
+            "flips": 25,
+            "harms": [
+              12,
+              0
+            ],
+            "lower": -0.19600725952813064,
+            "raw_delta": 0.020833333333333332,
+            "repairs": [
+              1,
+              12
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.10052910052910052,
+            "flips": 22,
+            "harms": [
+              12,
+              0
+            ],
+            "lower": -0.19600725952813064,
+            "raw_delta": -0.041666666666666664,
+            "repairs": [
+              0,
+              10
+            ]
+          }
+        },
+        {
+          "accuracy": 0.5833333333333334,
+          "ba": 0.5343915343915344,
+          "balanced_nll": 0.7154433596382237,
+          "name": "ACTIVE",
+          "vsCLOCK": {
+            "delta": 0.018518518518518517,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "raw_delta": 0.020833333333333332,
+            "repairs": [
+              0,
+              1
+            ]
+          },
+          "vsEO": {
+            "delta": -0.02116402116402119,
+            "flips": 26,
+            "harms": [
+              12,
+              0
+            ],
+            "lower": -0.17695099818511795,
+            "raw_delta": 0.041666666666666664,
+            "repairs": [
+              1,
+              13
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.082010582010582,
+            "flips": 23,
+            "harms": [
+              12,
+              0
+            ],
+            "lower": -0.1783216783216783,
+            "raw_delta": -0.020833333333333332,
+            "repairs": [
+              0,
+              11
+            ]
+          }
+        },
+        {
+          "accuracy": 0.5416666666666666,
+          "ba": 0.5555555555555556,
+          "balanced_nll": 0.7612106044494467,
+          "name": "ACTIVE-EO",
+          "vsCLOCK": {
+            "delta": 0.03968253968253971,
+            "flips": 25,
+            "harms": [
+              1,
+              12
+            ],
+            "lower": -0.10980036297640655,
+            "raw_delta": -0.020833333333333332,
+            "repairs": [
+              12,
+              0
+            ]
+          },
+          "vsEO": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "raw_delta": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.06084656084656084,
+            "flips": 19,
+            "harms": [
+              5,
+              6
+            ],
+            "lower": -0.18783068783068782,
+            "raw_delta": -0.0625,
+            "repairs": [
+              4,
+              4
+            ]
+          }
+        },
+        {
+          "accuracy": 0.6041666666666666,
+          "ba": 0.6164021164021164,
+          "balanced_nll": 0.6732260283182349,
+          "name": "ACTIVITY",
+          "vsCLOCK": {
+            "delta": 0.10052910052910052,
+            "flips": 22,
+            "harms": [
+              0,
+              10
+            ],
+            "lower": 0.00453720508166966,
+            "raw_delta": 0.041666666666666664,
+            "repairs": [
+              12,
+              0
+            ]
+          },
+          "vsEO": {
+            "delta": 0.06084656084656084,
+            "flips": 19,
+            "harms": [
+              4,
+              4
+            ],
+            "lower": -0.05714285714285714,
+            "raw_delta": 0.0625,
+            "repairs": [
+              5,
+              6
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "raw_delta": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "accuracy": 0.5416666666666666,
+          "ba": 0.5026455026455026,
+          "balanced_nll": 0.8281228794750746,
+          "name": "JOINT",
+          "vsCLOCK": {
+            "delta": -0.013227513227513227,
+            "flips": 5,
+            "harms": [
+              0,
+              3
+            ],
+            "lower": -0.08,
+            "raw_delta": -0.020833333333333332,
+            "repairs": [
+              1,
+              1
+            ]
+          },
+          "vsEO": {
+            "delta": -0.05291005291005291,
+            "flips": 26,
+            "harms": [
+              12,
+              1
+            ],
+            "lower": -0.22499999999999998,
+            "raw_delta": 0.0,
+            "repairs": [
+              2,
+              11
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.11375661375661378,
+            "flips": 27,
+            "harms": [
+              12,
+              3
+            ],
+            "lower": -0.2464285714285714,
+            "raw_delta": -0.0625,
+            "repairs": [
+              1,
+              11
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "active_vs_clock": 7,
+      "active_vs_eo": 23,
+      "classes": [
+        31,
+        25
+      ],
+      "n": 56,
+      "name": "Mondays08-29Oct",
+      "results": [
+        {
+          "accuracy": 0.5357142857142857,
+          "ba": 0.5419354838709678,
+          "balanced_nll": 0.689836307198096,
+          "name": "LAST",
+          "vsCLOCK": {
+            "delta": 0.06580645161290322,
+            "flips": 24,
+            "harms": [
+              0,
+              9
+            ],
+            "lower": -0.03076923076923077,
+            "raw_delta": 0.10714285714285714,
+            "repairs": [
+              14,
+              1
+            ]
+          },
+          "vsEO": {
+            "delta": 0.2,
+            "flips": 34,
+            "harms": [
+              9,
+              3
+            ],
+            "lower": 0.07142857142857144,
+            "raw_delta": 0.17857142857142858,
+            "repairs": [
+              9,
+              13
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "raw_delta": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "accuracy": 0.42857142857142855,
+          "ba": 0.4761290322580645,
+          "balanced_nll": 0.7501587687985464,
+          "name": "CLOCK",
+          "vsCLOCK": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "raw_delta": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsEO": {
+            "delta": 0.13419354838709677,
+            "flips": 34,
+            "harms": [
+              15,
+              0
+            ],
+            "lower": 0.053475935828877,
+            "raw_delta": 0.07142857142857142,
+            "repairs": [
+              1,
+              18
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.06580645161290322,
+            "flips": 24,
+            "harms": [
+              14,
+              1
+            ],
+            "lower": -0.17051282051282052,
+            "raw_delta": -0.10714285714285714,
+            "repairs": [
+              0,
+              9
+            ]
+          }
+        },
+        {
+          "accuracy": 0.4642857142857143,
+          "ba": 0.512258064516129,
+          "balanced_nll": 0.7337889527001611,
+          "name": "ACTIVE",
+          "vsCLOCK": {
+            "delta": 0.03612903225806452,
+            "flips": 2,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "raw_delta": 0.03571428571428571,
+            "repairs": [
+              1,
+              1
+            ]
+          },
+          "vsEO": {
+            "delta": 0.1703225806451613,
+            "flips": 36,
+            "harms": [
+              15,
+              0
+            ],
+            "lower": 0.09743589743589742,
+            "raw_delta": 0.10714285714285714,
+            "repairs": [
+              2,
+              19
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.029677419354838724,
+            "flips": 22,
+            "harms": [
+              13,
+              0
+            ],
+            "lower": -0.13870967741935483,
+            "raw_delta": -0.07142857142857142,
+            "repairs": [
+              0,
+              9
+            ]
+          }
+        },
+        {
+          "accuracy": 0.35714285714285715,
+          "ba": 0.3419354838709677,
+          "balanced_nll": 0.866588551814844,
+          "name": "ACTIVE-EO",
+          "vsCLOCK": {
+            "delta": -0.13419354838709677,
+            "flips": 34,
+            "harms": [
+              1,
+              18
+            ],
+            "lower": -0.21428571428571427,
+            "raw_delta": -0.07142857142857142,
+            "repairs": [
+              15,
+              0
+            ]
+          },
+          "vsEO": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "raw_delta": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.2,
+            "flips": 34,
+            "harms": [
+              9,
+              13
+            ],
+            "lower": -0.32564102564102565,
+            "raw_delta": -0.17857142857142858,
+            "repairs": [
+              9,
+              3
+            ]
+          }
+        },
+        {
+          "accuracy": 0.5357142857142857,
+          "ba": 0.5419354838709678,
+          "balanced_nll": 0.6900533624704707,
+          "name": "ACTIVITY",
+          "vsCLOCK": {
+            "delta": 0.06580645161290322,
+            "flips": 24,
+            "harms": [
+              0,
+              9
+            ],
+            "lower": -0.03076923076923077,
+            "raw_delta": 0.10714285714285714,
+            "repairs": [
+              14,
+              1
+            ]
+          },
+          "vsEO": {
+            "delta": 0.2,
+            "flips": 34,
+            "harms": [
+              9,
+              3
+            ],
+            "lower": 0.07142857142857144,
+            "raw_delta": 0.17857142857142858,
+            "repairs": [
+              9,
+              13
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0,
+            "raw_delta": 0.0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "accuracy": 0.48214285714285715,
+          "ba": 0.5283870967741935,
+          "balanced_nll": 0.7426713025069452,
+          "name": "JOINT",
+          "vsCLOCK": {
+            "delta": 0.052258064516129035,
+            "flips": 3,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.016129032258064516,
+            "raw_delta": 0.05357142857142857,
+            "repairs": [
+              2,
+              1
+            ]
+          },
+          "vsEO": {
+            "delta": 0.18645161290322582,
+            "flips": 35,
+            "harms": [
+              14,
+              0
+            ],
+            "lower": 0.11396574440052701,
+            "raw_delta": 0.125,
+            "repairs": [
+              2,
+              19
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.013548387096774195,
+            "flips": 23,
+            "harms": [
+              13,
+              0
+            ],
+            "lower": -0.13205128205128205,
+            "raw_delta": -0.05357142857142857,
+            "repairs": [
+              1,
+              9
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
