@@ -1073,6 +1073,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 1001–1020)](../research/glass_ceiling/historical_report_review_20261227/batch_051.md) : DIAMONDSEAL garantie classe fenêtre non future, NEXTHEAD auxiliaire lettre, FROZENROUTER replis, ERAQUOTA tailles égales, horloges/éditions gaz, CROSSANCHOR BA et pondération. **1070 rapports lus (50 reprise +1020 historiques),951 chemins restent ; 176 lots/5282 ajustements,968 synthétiques précédents inchangés.** Réserve fermée.
 
+### 27 décembre 2026 · Syntaxe des transitions de graphe monde
+- [64 ajustements](../results/experiments/20261227_world_d1_synchrony_graph_transition/REPORT.md),16384 fixtures ; BTC148/731 changements d'arêtes, seulement4 à degré constant,261 transitions discordantes du retard ; EDGE57,150 vs COUNT59,011, borne−3,874pp. Pas de gain transporté. **177 lots,5346 ajustements (59 H+1,118 autres),968 synthétiques précédents,1070 rapports**, réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.

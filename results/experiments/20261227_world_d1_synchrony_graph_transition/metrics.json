@@ -1,0 +1,3953 @@
+{
+  "fixtures": 16384,
+  "hashes": [
+    [
+      "bbbdafc4ed9c907508658897f0a8952d5a0ded98b2d6b5acd8b79ba49db981fe",
+      "ab042e9d8c852655ec208635db78b672100a3f78df446b8f7de083bac519d9ef",
+      "edaff15361d551c68b0d8b2cea1c60aff6605579378dab01f6456ded3a3c1cee",
+      "ff873b907b8c4d0866bbef1d04482c42eb9f1b55ee03a40b7bb642bca59bbafd"
+    ],
+    [
+      "2aa1f38e2566710a5e97f59df331fd7b1f00d55f59c422cc933b274abe3261e4",
+      "f4ada6dd9ca7b847d8b04ce91bb732572aef10b8bd14974fd3264ca7622488f2",
+      "08e90be96bc438f634979f93f6276078189d080108ab60b11a75519d65cb7014",
+      "7fd57a7236dda65f3d269c718cccd1158f97e48cf2b05efa5468e3c4aa77460c"
+    ],
+    [
+      "949b87768ec6823974f9eb16620488af3ecf25da7cf162ddf44db45ce0acb8b8",
+      "2dfe2c5fe5d91fce673348b5aba060e7c98749866103ab199003ca9c969cc6a2",
+      "a755baeda64476820f8197e69e46f7990bdda4008a48adbc825ac448305dbe56",
+      "ddb9fbfea386da265e129537ff7a6f9449321ac9e0a30dae44d2bde49569ffab"
+    ],
+    [
+      "e303e15323f565abdec36a3fed076f48fdb878e30498360d81b31a06f5d3f011",
+      "00f6e86a6daec6e3677dc9d2a682f9dbbf644615b71e16551bf431c4d6510c38",
+      "ce5bcd7e1f80b2dbc7567999f099527734331ea5995601e66899a89e43f28166",
+      "92c38c83d7b7cab7a5ef95d1efaa606298165d5192efdfc642e52782b570a951"
+    ]
+  ],
+  "trim": [
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2018
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2019
+    },
+    {
+      "asset": "LTC",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2021
+    }
+  ],
+  "windows": [
+    {
+      "asset": "BTC",
+      "classes": [
+        177,
+        188
+      ],
+      "edge_change": 77,
+      "hi": 2020,
+      "lo": 2019,
+      "net_zero_change": 2,
+      "results": [
+        {
+          "ba": 0.5100522899386946,
+          "balanced_nll": 0.6966065124711212,
+          "name": "LAST",
+          "support": 2,
+          "vsCOUNT": {
+            "delta": -0.009631566294025725,
+            "flips": 17,
+            "harms": [
+              10,
+              0
+            ],
+            "lower": -0.028733031674208147,
+            "repairs": [
+              0,
+              7
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.005995311936530835,
+            "flips": 27,
+            "harms": [
+              12,
+              0
+            ],
+            "lower": -0.010150375939849625,
+            "repairs": [
+              0,
+              15
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.0046580117802620495,
+            "flips": 26,
+            "harms": [
+              5,
+              9
+            ],
+            "lower": -0.02048932438153995,
+            "repairs": [
+              9,
+              3
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5196838562327203,
+          "balanced_nll": 0.6936625954561719,
+          "name": "COUNT",
+          "support": 8,
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.015626878230556557,
+            "flips": 30,
+            "harms": [
+              8,
+              4
+            ],
+            "lower": -0.010060975609756098,
+            "repairs": [
+              6,
+              12
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0049735545137636755,
+            "flips": 39,
+            "harms": [
+              3,
+              16
+            ],
+            "lower": -0.01849624060150376,
+            "repairs": [
+              17,
+              3
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.009631566294025725,
+            "flips": 17,
+            "harms": [
+              0,
+              7
+            ],
+            "lower": -0.009398496240601505,
+            "repairs": [
+              10,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5040569780021638,
+          "balanced_nll": 0.6974985523920647,
+          "name": "DEGREE",
+          "support": 8,
+          "vsCOUNT": {
+            "delta": -0.015626878230556557,
+            "flips": 30,
+            "harms": [
+              6,
+              12
+            ],
+            "lower": -0.04370083468444125,
+            "repairs": [
+              8,
+              4
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.010653323716792881,
+            "flips": 43,
+            "harms": [
+              3,
+              21
+            ],
+            "lower": -0.03192032686414709,
+            "repairs": [
+              19,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.005995311936530835,
+            "flips": 27,
+            "harms": [
+              0,
+              15
+            ],
+            "lower": -0.021703743895822025,
+            "repairs": [
+              12,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5073927154706095,
+          "balanced_nll": 0.7026438772670829,
+          "name": "NET",
+          "support": 6,
+          "vsCOUNT": {
+            "delta": -0.012291140762110832,
+            "flips": 56,
+            "harms": [
+              17,
+              13
+            ],
+            "lower": -0.04882296420850348,
+            "repairs": [
+              7,
+              19
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.003335737468445725,
+            "flips": 62,
+            "harms": [
+              18,
+              12
+            ],
+            "lower": -0.03134639811286518,
+            "repairs": [
+              6,
+              26
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.007317586248347156,
+            "flips": 59,
+            "harms": [
+              10,
+              21
+            ],
+            "lower": -0.04367432666172473,
+            "repairs": [
+              14,
+              14
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0026595744680851063,
+            "flips": 39,
+            "harms": [
+              7,
+              13
+            ],
+            "lower": -0.035608622147083685,
+            "repairs": [
+              7,
+              12
+            ]
+          }
+        },
+        {
+          "ba": 0.518692150498858,
+          "balanced_nll": 0.6978496704380095,
+          "name": "CHURN",
+          "support": 7,
+          "vsCOUNT": {
+            "delta": -0.0009917057338622443,
+            "flips": 18,
+            "harms": [
+              8,
+              1
+            ],
+            "lower": -0.018022486772486773,
+            "repairs": [
+              2,
+              7
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.014635172496694313,
+            "flips": 28,
+            "harms": [
+              10,
+              1
+            ],
+            "lower": -0.006742424242424241,
+            "repairs": [
+              2,
+              15
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.003981848779901431,
+            "flips": 29,
+            "harms": [
+              4,
+              10
+            ],
+            "lower": -0.016709704539995193,
+            "repairs": [
+              12,
+              3
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.00863986056016348,
+            "flips": 5,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": -0.0017530487804878047,
+            "repairs": [
+              4,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5130424329847337,
+          "balanced_nll": 0.7122203521511425,
+          "name": "EDGE-TRANSITION",
+          "support": 12,
+          "vsCOUNT": {
+            "delta": -0.006641423247986538,
+            "flips": 54,
+            "harms": [
+              15,
+              13
+            ],
+            "lower": -0.043740573152337855,
+            "repairs": [
+              7,
+              19
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.008985454982570019,
+            "flips": 60,
+            "harms": [
+              16,
+              12
+            ],
+            "lower": -0.027684311722646158,
+            "repairs": [
+              6,
+              26
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.0016678687342228625,
+            "flips": 59,
+            "harms": [
+              9,
+              21
+            ],
+            "lower": -0.039382738309893014,
+            "repairs": [
+              15,
+              14
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0029901430460391874,
+            "flips": 41,
+            "harms": [
+              7,
+              13
+            ],
+            "lower": -0.030405405405405407,
+            "repairs": [
+              9,
+              12
+            ]
+          }
+        },
+        {
+          "ba": 0.5045678567135473,
+          "balanced_nll": 0.6991861977863898,
+          "name": "COMPONENT-CHANGE",
+          "support": 6,
+          "vsCOUNT": {
+            "delta": -0.01511599951917298,
+            "flips": 37,
+            "harms": [
+              14,
+              7
+            ],
+            "lower": -0.036274509803921565,
+            "repairs": [
+              3,
+              13
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.0005108787113835764,
+            "flips": 43,
+            "harms": [
+              16,
+              5
+            ],
+            "lower": -0.026165069029963222,
+            "repairs": [
+              3,
+              19
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.010142445005409303,
+            "flips": 38,
+            "harms": [
+              7,
+              14
+            ],
+            "lower": -0.028813712495481383,
+            "repairs": [
+              10,
+              7
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.005484433225147254,
+            "flips": 22,
+            "harms": [
+              5,
+              7
+            ],
+            "lower": -0.021990601277262323,
+            "repairs": [
+              4,
+              6
+            ]
+          }
+        },
+        {
+          "ba": 0.5147103017189566,
+          "balanced_nll": 0.7022566128637507,
+          "name": "LAG-TRANSITION",
+          "support": 13,
+          "vsCOUNT": {
+            "delta": -0.0049735545137636755,
+            "flips": 39,
+            "harms": [
+              17,
+              3
+            ],
+            "lower": -0.030227423939998794,
+            "repairs": [
+              3,
+              16
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.010653323716792881,
+            "flips": 43,
+            "harms": [
+              19,
+              0
+            ],
+            "lower": -0.01193693693693694,
+            "repairs": [
+              3,
+              21
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0046580117802620495,
+            "flips": 26,
+            "harms": [
+              9,
+              3
+            ],
+            "lower": -0.012871646120377084,
+            "repairs": [
+              5,
+              9
+            ]
+          }
+        }
+      ],
+      "test": 365,
+      "train": 354,
+      "transition_vs_lag": 128
+    },
+    {
+      "asset": "ETH",
+      "classes": [
+        189,
+        176
+      ],
+      "edge_change": 61,
+      "hi": 2020,
+      "lo": 2019,
+      "net_zero_change": 2,
+      "results": [
+        {
+          "ba": 0.5651004088504088,
+          "balanced_nll": 0.6848254139080009,
+          "name": "LAST",
+          "support": 2,
+          "vsCOUNT": {
+            "delta": 0.031144781144781142,
+            "flips": 90,
+            "harms": [
+              28,
+              12
+            ],
+            "lower": -0.005301843595613927,
+            "repairs": [
+              14,
+              36
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.009003727753727757,
+            "flips": 68,
+            "harms": [
+              24,
+              9
+            ],
+            "lower": -0.039473684210526314,
+            "repairs": [
+              7,
+              28
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0024500962000961997,
+            "flips": 3,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": -0.005569901513331732,
+            "repairs": [
+              2,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5339556277056277,
+          "balanced_nll": 0.7024973622959636,
+          "name": "COUNT",
+          "support": 8,
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsDEGREE": {
+            "delta": -0.022141053391053392,
+            "flips": 94,
+            "harms": [
+              24,
+              27
+            ],
+            "lower": -0.06577761758875472,
+            "repairs": [
+              21,
+              22
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.028694684944684953,
+            "flips": 93,
+            "harms": [
+              14,
+              37
+            ],
+            "lower": -0.0681380513931516,
+            "repairs": [
+              30,
+              12
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.031144781144781142,
+            "flips": 90,
+            "harms": [
+              14,
+              36
+            ],
+            "lower": -0.0710116146115424,
+            "repairs": [
+              28,
+              12
+            ]
+          }
+        },
+        {
+          "ba": 0.5560966810966811,
+          "balanced_nll": 0.6937089584055758,
+          "name": "DEGREE",
+          "support": 8,
+          "vsCOUNT": {
+            "delta": 0.022141053391053392,
+            "flips": 94,
+            "harms": [
+              21,
+              22
+            ],
+            "lower": -0.016448356666466383,
+            "repairs": [
+              24,
+              27
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.0065536315536315545,
+            "flips": 67,
+            "harms": [
+              6,
+              28
+            ],
+            "lower": -0.04735669556840077,
+            "repairs": [
+              25,
+              8
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.009003727753727757,
+            "flips": 68,
+            "harms": [
+              7,
+              28
+            ],
+            "lower": -0.05452878951797091,
+            "repairs": [
+              24,
+              9
+            ]
+          }
+        },
+        {
+          "ba": 0.5469727032227032,
+          "balanced_nll": 0.6947277565293988,
+          "name": "NET",
+          "support": 6,
+          "vsCOUNT": {
+            "delta": 0.013017075517075524,
+            "flips": 97,
+            "harms": [
+              35,
+              12
+            ],
+            "lower": -0.022096530920060337,
+            "repairs": [
+              12,
+              38
+            ]
+          },
+          "vsDEGREE": {
+            "delta": -0.009123977873977868,
+            "flips": 79,
+            "harms": [
+              33,
+              9
+            ],
+            "lower": -0.05964748979101609,
+            "repairs": [
+              7,
+              30
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.015677609427609426,
+            "flips": 14,
+            "harms": [
+              9,
+              1
+            ],
+            "lower": -0.03127449207210466,
+            "repairs": [
+              2,
+              2
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.018127705627705624,
+            "flips": 11,
+            "harms": [
+              9,
+              0
+            ],
+            "lower": -0.031127819548872178,
+            "repairs": [
+              0,
+              2
+            ]
+          }
+        },
+        {
+          "ba": 0.570782227032227,
+          "balanced_nll": 0.6862176884914182,
+          "name": "CHURN",
+          "support": 7,
+          "vsCOUNT": {
+            "delta": 0.03682659932659933,
+            "flips": 90,
+            "harms": [
+              28,
+              11
+            ],
+            "lower": -0.0001203586688331218,
+            "repairs": [
+              14,
+              37
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.01468554593554594,
+            "flips": 68,
+            "harms": [
+              24,
+              8
+            ],
+            "lower": -0.0337593984962406,
+            "repairs": [
+              7,
+              29
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.008131914381914383,
+            "flips": 5,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": 0,
+            "repairs": [
+              2,
+              2
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.005681818181818182,
+            "flips": 2,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              2
+            ]
+          }
+        },
+        {
+          "ba": 0.5498136123136124,
+          "balanced_nll": 0.6823382137736574,
+          "name": "EDGE-TRANSITION",
+          "support": 12,
+          "vsCOUNT": {
+            "delta": 0.015857984607984613,
+            "flips": 96,
+            "harms": [
+              35,
+              11
+            ],
+            "lower": -0.01806516199490353,
+            "repairs": [
+              12,
+              38
+            ]
+          },
+          "vsDEGREE": {
+            "delta": -0.006283068783068779,
+            "flips": 78,
+            "harms": [
+              33,
+              8
+            ],
+            "lower": -0.0526395173453997,
+            "repairs": [
+              7,
+              30
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.012836700336700336,
+            "flips": 15,
+            "harms": [
+              9,
+              1
+            ],
+            "lower": -0.027828054298642536,
+            "repairs": [
+              2,
+              3
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.015286796536796536,
+            "flips": 12,
+            "harms": [
+              9,
+              0
+            ],
+            "lower": -0.030015082956259424,
+            "repairs": [
+              0,
+              3
+            ]
+          }
+        },
+        {
+          "ba": 0.5423731361231361,
+          "balanced_nll": 0.6924767614293348,
+          "name": "COMPONENT-CHANGE",
+          "support": 6,
+          "vsCOUNT": {
+            "delta": 0.00841750841750842,
+            "flips": 90,
+            "harms": [
+              27,
+              17
+            ],
+            "lower": -0.030225563909774437,
+            "repairs": [
+              13,
+              33
+            ]
+          },
+          "vsDEGREE": {
+            "delta": -0.013723544973544971,
+            "flips": 76,
+            "harms": [
+              27,
+              14
+            ],
+            "lower": -0.05871928876073766,
+            "repairs": [
+              10,
+              25
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.02027717652717653,
+            "flips": 29,
+            "harms": [
+              7,
+              11
+            ],
+            "lower": -0.04667327208310815,
+            "repairs": [
+              9,
+              2
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.022727272727272728,
+            "flips": 26,
+            "harms": [
+              7,
+              10
+            ],
+            "lower": -0.049408479461926495,
+            "repairs": [
+              7,
+              2
+            ]
+          }
+        },
+        {
+          "ba": 0.5626503126503126,
+          "balanced_nll": 0.6964975912415916,
+          "name": "LAG-TRANSITION",
+          "support": 10,
+          "vsCOUNT": {
+            "delta": 0.028694684944684953,
+            "flips": 93,
+            "harms": [
+              30,
+              12
+            ],
+            "lower": -0.006069504147242236,
+            "repairs": [
+              14,
+              37
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.0065536315536315545,
+            "flips": 67,
+            "harms": [
+              25,
+              8
+            ],
+            "lower": -0.03710878837027693,
+            "repairs": [
+              6,
+              28
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0024500962000961997,
+            "flips": 3,
+            "harms": [
+              2,
+              0
+            ],
+            "lower": -0.010362694300518135,
+            "repairs": [
+              0,
+              1
+            ]
+          }
+        }
+      ],
+      "test": 365,
+      "train": 354,
+      "transition_vs_lag": 102
+    },
+    {
+      "asset": "XRP",
+      "classes": [
+        195,
+        170
+      ],
+      "edge_change": 81,
+      "hi": 2020,
+      "lo": 2019,
+      "net_zero_change": 3,
+      "results": [
+        {
+          "ba": 0.5809954751131221,
+          "balanced_nll": 0.6802760483085881,
+          "name": "LAST",
+          "support": 2,
+          "vsCOUNT": {
+            "delta": 0.014102564102564108,
+            "flips": 49,
+            "harms": [
+              20,
+              3
+            ],
+            "lower": -0.012224046706805332,
+            "repairs": [
+              6,
+              20
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.006259426847662142,
+            "flips": 4,
+            "harms": [
+              1,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              3
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.00037707390648567115,
+            "flips": 2,
+            "harms": [
+              1,
+              0
+            ],
+            "lower": -0.005405405405405406,
+            "repairs": [
+              0,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.566892911010558,
+          "balanced_nll": 0.689730744315282,
+          "name": "COUNT",
+          "support": 8,
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsDEGREE": {
+            "delta": -0.00784313725490196,
+            "flips": 51,
+            "harms": [
+              7,
+              19
+            ],
+            "lower": -0.03648648648648649,
+            "repairs": [
+              20,
+              5
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.013725490196078431,
+            "flips": 51,
+            "harms": [
+              7,
+              20
+            ],
+            "lower": -0.04524627720504009,
+            "repairs": [
+              20,
+              4
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.014102564102564108,
+            "flips": 49,
+            "harms": [
+              6,
+              20
+            ],
+            "lower": -0.04259549343294373,
+            "repairs": [
+              20,
+              3
+            ]
+          }
+        },
+        {
+          "ba": 0.57473604826546,
+          "balanced_nll": 0.6818590390966905,
+          "name": "DEGREE",
+          "support": 8,
+          "vsCOUNT": {
+            "delta": 0.00784313725490196,
+            "flips": 51,
+            "harms": [
+              20,
+              5
+            ],
+            "lower": -0.01806846999154691,
+            "repairs": [
+              7,
+              19
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.0058823529411764705,
+            "flips": 6,
+            "harms": [
+              1,
+              3
+            ],
+            "lower": -0.015559726342556153,
+            "repairs": [
+              1,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.006259426847662142,
+            "flips": 4,
+            "harms": [
+              0,
+              3
+            ],
+            "lower": -0.0130471635284858,
+            "repairs": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5627450980392157,
+          "balanced_nll": 0.6852926581372734,
+          "name": "NET",
+          "support": 6,
+          "vsCOUNT": {
+            "delta": -0.004147812971342382,
+            "flips": 69,
+            "harms": [
+              34,
+              3
+            ],
+            "lower": -0.04157651159995191,
+            "repairs": [
+              6,
+              26
+            ]
+          },
+          "vsDEGREE": {
+            "delta": -0.011990950226244346,
+            "flips": 24,
+            "harms": [
+              15,
+              0
+            ],
+            "lower": -0.033205619412515965,
+            "repairs": [
+              0,
+              9
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.017873303167420817,
+            "flips": 22,
+            "harms": [
+              15,
+              0
+            ],
+            "lower": -0.040604902317679895,
+            "repairs": [
+              0,
+              7
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.018250377073906483,
+            "flips": 20,
+            "harms": [
+              14,
+              0
+            ],
+            "lower": -0.039397764154345476,
+            "repairs": [
+              0,
+              6
+            ]
+          }
+        },
+        {
+          "ba": 0.5773001508295625,
+          "balanced_nll": 0.6862050090142751,
+          "name": "CHURN",
+          "support": 8,
+          "vsCOUNT": {
+            "delta": 0.010407239819004523,
+            "flips": 50,
+            "harms": [
+              19,
+              5
+            ],
+            "lower": -0.013607192589453289,
+            "repairs": [
+              7,
+              19
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.002564102564102564,
+            "flips": 19,
+            "harms": [
+              5,
+              4
+            ],
+            "lower": -0.013618326118326118,
+            "repairs": [
+              6,
+              4
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.0033182503770739064,
+            "flips": 17,
+            "harms": [
+              5,
+              4
+            ],
+            "lower": -0.022222222222222223,
+            "repairs": [
+              6,
+              2
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0036953242835595776,
+            "flips": 15,
+            "harms": [
+              4,
+              4
+            ],
+            "lower": -0.0217502405002405,
+            "repairs": [
+              6,
+              1
+            ]
+          }
+        },
+        {
+          "ba": 0.5656862745098039,
+          "balanced_nll": 0.6876190893983747,
+          "name": "EDGE-TRANSITION",
+          "support": 13,
+          "vsCOUNT": {
+            "delta": -0.0012066365007541435,
+            "flips": 70,
+            "harms": [
+              34,
+              3
+            ],
+            "lower": -0.03935715146403182,
+            "repairs": [
+              6,
+              27
+            ]
+          },
+          "vsDEGREE": {
+            "delta": -0.009049773755656111,
+            "flips": 29,
+            "harms": [
+              17,
+              0
+            ],
+            "lower": -0.03250377073906485,
+            "repairs": [
+              2,
+              10
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.014932126696832582,
+            "flips": 27,
+            "harms": [
+              17,
+              0
+            ],
+            "lower": -0.04142857142857143,
+            "repairs": [
+              2,
+              8
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.015309200603318248,
+            "flips": 25,
+            "harms": [
+              16,
+              0
+            ],
+            "lower": -0.040818170863959516,
+            "repairs": [
+              2,
+              7
+            ]
+          }
+        },
+        {
+          "ba": 0.5809954751131221,
+          "balanced_nll": 0.6819249443975279,
+          "name": "COMPONENT-CHANGE",
+          "support": 6,
+          "vsCOUNT": {
+            "delta": 0.014102564102564108,
+            "flips": 49,
+            "harms": [
+              20,
+              3
+            ],
+            "lower": -0.012224046706805332,
+            "repairs": [
+              6,
+              20
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.006259426847662142,
+            "flips": 4,
+            "harms": [
+              1,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              3
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.00037707390648567115,
+            "flips": 2,
+            "harms": [
+              1,
+              0
+            ],
+            "lower": -0.005405405405405406,
+            "repairs": [
+              0,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5806184012066364,
+          "balanced_nll": 0.7153985056808829,
+          "name": "LAG-TRANSITION",
+          "support": 14,
+          "vsCOUNT": {
+            "delta": 0.013725490196078431,
+            "flips": 51,
+            "harms": [
+              20,
+              4
+            ],
+            "lower": -0.016289592760181,
+            "repairs": [
+              7,
+              20
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.0058823529411764705,
+            "flips": 6,
+            "harms": [
+              1,
+              1
+            ],
+            "lower": -0.0029901430460391874,
+            "repairs": [
+              1,
+              3
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.00037707390648567115,
+            "flips": 2,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": -0.006828619772782209,
+            "repairs": [
+              1,
+              0
+            ]
+          }
+        }
+      ],
+      "test": 365,
+      "train": 354,
+      "transition_vs_lag": 130
+    },
+    {
+      "asset": "LTC",
+      "classes": [
+        185,
+        180
+      ],
+      "edge_change": 68,
+      "hi": 2020,
+      "lo": 2019,
+      "net_zero_change": 0,
+      "results": [
+        {
+          "ba": 0.5370870870870871,
+          "balanced_nll": 0.6915017552246789,
+          "name": "LAST",
+          "support": 2,
+          "vsCOUNT": {
+            "delta": -0.00015015015015015006,
+            "flips": 22,
+            "harms": [
+              5,
+              6
+            ],
+            "lower": -0.01915685803507086,
+            "repairs": [
+              7,
+              4
+            ]
+          },
+          "vsDEGREE": {
+            "delta": -0.009534534534534532,
+            "flips": 79,
+            "harms": [
+              12,
+              29
+            ],
+            "lower": -0.047525722684958346,
+            "repairs": [
+              28,
+              10
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.01066066066066066,
+            "flips": 34,
+            "harms": [
+              5,
+              10
+            ],
+            "lower": -0.012518853695324284,
+            "repairs": [
+              11,
+              8
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5372372372372373,
+          "balanced_nll": 0.708154069305473,
+          "name": "COUNT",
+          "support": 8,
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsDEGREE": {
+            "delta": -0.009384384384384381,
+            "flips": 79,
+            "harms": [
+              14,
+              27
+            ],
+            "lower": -0.041916167664670656,
+            "repairs": [
+              28,
+              10
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.010810810810810811,
+            "flips": 44,
+            "harms": [
+              10,
+              10
+            ],
+            "lower": -0.024816838818159978,
+            "repairs": [
+              14,
+              10
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.00015015015015015006,
+            "flips": 22,
+            "harms": [
+              7,
+              4
+            ],
+            "lower": -0.01838789413396033,
+            "repairs": [
+              5,
+              6
+            ]
+          }
+        },
+        {
+          "ba": 0.5466216216216216,
+          "balanced_nll": 0.6947202934596135,
+          "name": "DEGREE",
+          "support": 8,
+          "vsCOUNT": {
+            "delta": 0.009384384384384381,
+            "flips": 79,
+            "harms": [
+              28,
+              10
+            ],
+            "lower": -0.023257575757575758,
+            "repairs": [
+              14,
+              27
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.020195195195195192,
+            "flips": 79,
+            "harms": [
+              25,
+              11
+            ],
+            "lower": -0.028045112781954887,
+            "repairs": [
+              15,
+              28
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.009534534534534532,
+            "flips": 79,
+            "harms": [
+              28,
+              10
+            ],
+            "lower": -0.03016588968941091,
+            "repairs": [
+              12,
+              29
+            ]
+          }
+        },
+        {
+          "ba": 0.5158408408408408,
+          "balanced_nll": 0.727964014904647,
+          "name": "NET",
+          "support": 6,
+          "vsCOUNT": {
+            "delta": -0.0213963963963964,
+            "flips": 52,
+            "harms": [
+              18,
+              12
+            ],
+            "lower": -0.05224919779620997,
+            "repairs": [
+              7,
+              15
+            ]
+          },
+          "vsDEGREE": {
+            "delta": -0.03078078078078078,
+            "flips": 79,
+            "harms": [
+              20,
+              25
+            ],
+            "lower": -0.07274292965917332,
+            "repairs": [
+              23,
+              11
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.010585585585585587,
+            "flips": 64,
+            "harms": [
+              19,
+              15
+            ],
+            "lower": -0.04590917282393224,
+            "repairs": [
+              12,
+              18
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.02124624624624625,
+            "flips": 52,
+            "harms": [
+              20,
+              10
+            ],
+            "lower": -0.04770705613655487,
+            "repairs": [
+              7,
+              15
+            ]
+          }
+        },
+        {
+          "ba": 0.5208708708708709,
+          "balanced_nll": 0.7124172992497377,
+          "name": "CHURN",
+          "support": 7,
+          "vsCOUNT": {
+            "delta": -0.016366366366366368,
+            "flips": 66,
+            "harms": [
+              19,
+              17
+            ],
+            "lower": -0.04730018956766342,
+            "repairs": [
+              15,
+              15
+            ]
+          },
+          "vsDEGREE": {
+            "delta": -0.02575075075075075,
+            "flips": 95,
+            "harms": [
+              21,
+              31
+            ],
+            "lower": -0.06857237276933245,
+            "repairs": [
+              31,
+              12
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.005555555555555556,
+            "flips": 76,
+            "harms": [
+              20,
+              19
+            ],
+            "lower": -0.03835645229087852,
+            "repairs": [
+              20,
+              17
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.016216216216216217,
+            "flips": 64,
+            "harms": [
+              20,
+              15
+            ],
+            "lower": -0.04265619291194739,
+            "repairs": [
+              14,
+              15
+            ]
+          }
+        },
+        {
+          "ba": 0.513063063063063,
+          "balanced_nll": 0.7321336200671127,
+          "name": "EDGE-TRANSITION",
+          "support": 13,
+          "vsCOUNT": {
+            "delta": -0.024174174174174175,
+            "flips": 53,
+            "harms": [
+              18,
+              13
+            ],
+            "lower": -0.05593133718133718,
+            "repairs": [
+              7,
+              15
+            ]
+          },
+          "vsDEGREE": {
+            "delta": -0.033558558558558556,
+            "flips": 80,
+            "harms": [
+              20,
+              26
+            ],
+            "lower": -0.07478658352000969,
+            "repairs": [
+              23,
+              11
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.013363363363363363,
+            "flips": 65,
+            "harms": [
+              19,
+              16
+            ],
+            "lower": -0.04670032455824018,
+            "repairs": [
+              12,
+              18
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.024024024024024024,
+            "flips": 53,
+            "harms": [
+              20,
+              11
+            ],
+            "lower": -0.04967871727119865,
+            "repairs": [
+              7,
+              15
+            ]
+          }
+        },
+        {
+          "ba": 0.5338588588588589,
+          "balanced_nll": 0.6975495255600888,
+          "name": "COMPONENT-CHANGE",
+          "support": 6,
+          "vsCOUNT": {
+            "delta": -0.0033783783783783786,
+            "flips": 41,
+            "harms": [
+              5,
+              16
+            ],
+            "lower": -0.03626943005181347,
+            "repairs": [
+              13,
+              7
+            ]
+          },
+          "vsDEGREE": {
+            "delta": -0.012762762762762753,
+            "flips": 86,
+            "harms": [
+              11,
+              34
+            ],
+            "lower": -0.058971895267835694,
+            "repairs": [
+              33,
+              8
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.007432432432432433,
+            "flips": 55,
+            "harms": [
+              6,
+              20
+            ],
+            "lower": -0.02202305890830481,
+            "repairs": [
+              18,
+              11
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0032282282282282276,
+            "flips": 27,
+            "harms": [
+              3,
+              11
+            ],
+            "lower": -0.026583574181117533,
+            "repairs": [
+              9,
+              4
+            ]
+          }
+        },
+        {
+          "ba": 0.5264264264264265,
+          "balanced_nll": 0.7090281702754798,
+          "name": "LAG-TRANSITION",
+          "support": 13,
+          "vsCOUNT": {
+            "delta": -0.010810810810810811,
+            "flips": 44,
+            "harms": [
+              14,
+              10
+            ],
+            "lower": -0.046583198222542484,
+            "repairs": [
+              10,
+              10
+            ]
+          },
+          "vsDEGREE": {
+            "delta": -0.020195195195195192,
+            "flips": 79,
+            "harms": [
+              15,
+              28
+            ],
+            "lower": -0.06135338345864661,
+            "repairs": [
+              25,
+              11
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.01066066066066066,
+            "flips": 34,
+            "harms": [
+              11,
+              8
+            ],
+            "lower": -0.0354718567910134,
+            "repairs": [
+              5,
+              10
+            ]
+          }
+        }
+      ],
+      "test": 365,
+      "train": 354,
+      "transition_vs_lag": 110
+    },
+    {
+      "asset": "BTC",
+      "classes": [
+        333,
+        398
+      ],
+      "edge_change": 148,
+      "hi": 2022,
+      "lo": 2020,
+      "net_zero_change": 4,
+      "results": [
+        {
+          "ba": 0.573618844975629,
+          "balanced_nll": 0.685933784399809,
+          "name": "LAST",
+          "support": 2,
+          "vsCOUNT": {
+            "delta": -0.01648633558181297,
+            "flips": 22,
+            "harms": [
+              16,
+              0
+            ],
+            "lower": -0.02717869384536051,
+            "repairs": [
+              0,
+              6
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.02228107504489414,
+            "flips": 191,
+            "harms": [
+              23,
+              69
+            ],
+            "lower": -0.004898263925549415,
+            "repairs": [
+              78,
+              21
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.008643065175728493,
+            "flips": 112,
+            "harms": [
+              15,
+              40
+            ],
+            "lower": -0.013694092923386175,
+            "repairs": [
+              40,
+              17
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5901051805574419,
+          "balanced_nll": 0.6890224537429723,
+          "name": "COUNT",
+          "support": 8,
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.038767410626707105,
+            "flips": 197,
+            "harms": [
+              17,
+              73
+            ],
+            "lower": 0.013160077829228192,
+            "repairs": [
+              88,
+              19
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.025129400757541463,
+            "flips": 126,
+            "harms": [
+              12,
+              45
+            ],
+            "lower": 0.0026123183474723657,
+            "repairs": [
+              53,
+              16
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.01648633558181297,
+            "flips": 22,
+            "harms": [
+              0,
+              6
+            ],
+            "lower": 0.007248694169065132,
+            "repairs": [
+              16,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5513377699307348,
+          "balanced_nll": 0.6890903928471808,
+          "name": "DEGREE",
+          "support": 8,
+          "vsCOUNT": {
+            "delta": -0.038767410626707105,
+            "flips": 197,
+            "harms": [
+              88,
+              19
+            ],
+            "lower": -0.0646603188997204,
+            "repairs": [
+              17,
+              73
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.013638009869165649,
+            "flips": 189,
+            "harms": [
+              65,
+              32
+            ],
+            "lower": -0.039219136033540464,
+            "repairs": [
+              35,
+              57
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.02228107504489414,
+            "flips": 191,
+            "harms": [
+              78,
+              21
+            ],
+            "lower": -0.04777152027129318,
+            "repairs": [
+              23,
+              69
+            ]
+          }
+        },
+        {
+          "ba": 0.5601656933315224,
+          "balanced_nll": 0.6877210174611278,
+          "name": "NET",
+          "support": 6,
+          "vsCOUNT": {
+            "delta": -0.029939487225919388,
+            "flips": 53,
+            "harms": [
+              35,
+              0
+            ],
+            "lower": -0.047173414820473644,
+            "repairs": [
+              0,
+              18
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.008827923400787724,
+            "flips": 202,
+            "harms": [
+              33,
+              68
+            ],
+            "lower": -0.019339941428249602,
+            "repairs": [
+              69,
+              32
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.004810086468377927,
+            "flips": 135,
+            "harms": [
+              32,
+              38
+            ],
+            "lower": -0.029646024361232814,
+            "repairs": [
+              38,
+              27
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.013453151644106418,
+            "flips": 31,
+            "harms": [
+              19,
+              0
+            ],
+            "lower": -0.02599098481733595,
+            "repairs": [
+              0,
+              12
+            ]
+          }
+        },
+        {
+          "ba": 0.5682541838320733,
+          "balanced_nll": 0.6845966147137782,
+          "name": "CHURN",
+          "support": 7,
+          "vsCOUNT": {
+            "delta": -0.02185099672536859,
+            "flips": 97,
+            "harms": [
+              47,
+              6
+            ],
+            "lower": -0.04155037363824615,
+            "repairs": [
+              4,
+              40
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.016916413901338526,
+            "flips": 188,
+            "harms": [
+              33,
+              57
+            ],
+            "lower": -0.007330369429448504,
+            "repairs": [
+              61,
+              37
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0032784040321728767,
+            "flips": 167,
+            "harms": [
+              43,
+              39
+            ],
+            "lower": -0.02334830407234345,
+            "repairs": [
+              41,
+              44
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0053646611435556185,
+            "flips": 81,
+            "harms": [
+              33,
+              7
+            ],
+            "lower": -0.022533171229586934,
+            "repairs": [
+              6,
+              35
+            ]
+          }
+        },
+        {
+          "ba": 0.5715024069295426,
+          "balanced_nll": 0.6936217461423657,
+          "name": "EDGE-TRANSITION",
+          "support": 13,
+          "vsCOUNT": {
+            "delta": -0.018602773627899256,
+            "flips": 93,
+            "harms": [
+              44,
+              6
+            ],
+            "lower": -0.038741030066309384,
+            "repairs": [
+              4,
+              39
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.020164636998807852,
+            "flips": 190,
+            "harms": [
+              32,
+              58
+            ],
+            "lower": -0.004150561524180543,
+            "repairs": [
+              63,
+              37
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.006526627129642205,
+            "flips": 167,
+            "harms": [
+              41,
+              40
+            ],
+            "lower": -0.019478844169246647,
+            "repairs": [
+              42,
+              44
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.002116438046086286,
+            "flips": 77,
+            "harms": [
+              30,
+              7
+            ],
+            "lower": -0.01829139273029547,
+            "repairs": [
+              6,
+              34
+            ]
+          }
+        },
+        {
+          "ba": 0.5733736248811625,
+          "balanced_nll": 0.6853809913964035,
+          "name": "COMPONENT-CHANGE",
+          "support": 6,
+          "vsCOUNT": {
+            "delta": -0.016731555676279295,
+            "flips": 48,
+            "harms": [
+              22,
+              7
+            ],
+            "lower": -0.029617547806524182,
+            "repairs": [
+              5,
+              14
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.02203585495042782,
+            "flips": 185,
+            "harms": [
+              22,
+              67
+            ],
+            "lower": -0.0033343918704350634,
+            "repairs": [
+              76,
+              20
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.008397845081262165,
+            "flips": 130,
+            "harms": [
+              18,
+              46
+            ],
+            "lower": -0.01369196869538789,
+            "repairs": [
+              42,
+              24
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0002452200944663256,
+            "flips": 28,
+            "harms": [
+              6,
+              8
+            ],
+            "lower": -0.008905852417302799,
+            "repairs": [
+              5,
+              9
+            ]
+          }
+        },
+        {
+          "ba": 0.5649757797999004,
+          "balanced_nll": 0.6907068072478919,
+          "name": "LAG-TRANSITION",
+          "support": 13,
+          "vsCOUNT": {
+            "delta": -0.025129400757541463,
+            "flips": 126,
+            "harms": [
+              53,
+              16
+            ],
+            "lower": -0.047093467607786724,
+            "repairs": [
+              12,
+              45
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.013638009869165649,
+            "flips": 189,
+            "harms": [
+              35,
+              57
+            ],
+            "lower": -0.010299879445449064,
+            "repairs": [
+              65,
+              32
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.008643065175728493,
+            "flips": 112,
+            "harms": [
+              40,
+              17
+            ],
+            "lower": -0.030355179321875616,
+            "repairs": [
+              15,
+              40
+            ]
+          }
+        }
+      ],
+      "test": 731,
+      "train": 719,
+      "transition_vs_lag": 261
+    },
+    {
+      "asset": "ETH",
+      "classes": [
+        329,
+        402
+      ],
+      "edge_change": 118,
+      "hi": 2022,
+      "lo": 2020,
+      "net_zero_change": 2,
+      "results": [
+        {
+          "ba": 0.5527075866866277,
+          "balanced_nll": 0.6878217800136395,
+          "name": "LAST",
+          "support": 2,
+          "vsCOUNT": {
+            "delta": -0.00235524505133905,
+            "flips": 33,
+            "harms": [
+              0,
+              19
+            ],
+            "lower": -0.013356812845565402,
+            "repairs": [
+              14,
+              0
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.006627198354730905,
+            "flips": 28,
+            "harms": [
+              0,
+              13
+            ],
+            "lower": -0.0051206857658470575,
+            "repairs": [
+              15,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.00013987811701371596,
+            "flips": 9,
+            "harms": [
+              0,
+              5
+            ],
+            "lower": -0.005025125628140704,
+            "repairs": [
+              4,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5550628317379667,
+          "balanced_nll": 0.6893371726157886,
+          "name": "COUNT",
+          "support": 8,
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.008982443406069953,
+            "flips": 53,
+            "harms": [
+              12,
+              11
+            ],
+            "lower": -0.00503345498783455,
+            "repairs": [
+              13,
+              17
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.002215366934325334,
+            "flips": 40,
+            "harms": [
+              13,
+              5
+            ],
+            "lower": -0.008083429159353629,
+            "repairs": [
+              3,
+              19
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.00235524505133905,
+            "flips": 33,
+            "harms": [
+              14,
+              0
+            ],
+            "lower": -0.007977516189553955,
+            "repairs": [
+              0,
+              19
+            ]
+          }
+        },
+        {
+          "ba": 0.5460803883318968,
+          "balanced_nll": 0.696790222324108,
+          "name": "DEGREE",
+          "support": 8,
+          "vsCOUNT": {
+            "delta": -0.008982443406069953,
+            "flips": 53,
+            "harms": [
+              13,
+              17
+            ],
+            "lower": -0.023183592567935604,
+            "repairs": [
+              12,
+              11
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.006767076471744619,
+            "flips": 31,
+            "harms": [
+              12,
+              5
+            ],
+            "lower": -0.017902813299232736,
+            "repairs": [
+              1,
+              13
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.006627198354730905,
+            "flips": 28,
+            "harms": [
+              15,
+              0
+            ],
+            "lower": -0.01832518042093185,
+            "repairs": [
+              0,
+              13
+            ]
+          }
+        },
+        {
+          "ba": 0.5527075866866277,
+          "balanced_nll": 0.691259022871767,
+          "name": "NET",
+          "support": 6,
+          "vsCOUNT": {
+            "delta": -0.00235524505133905,
+            "flips": 33,
+            "harms": [
+              0,
+              19
+            ],
+            "lower": -0.013356812845565402,
+            "repairs": [
+              14,
+              0
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.006627198354730905,
+            "flips": 28,
+            "harms": [
+              0,
+              13
+            ],
+            "lower": -0.0051206857658470575,
+            "repairs": [
+              15,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.00013987811701371596,
+            "flips": 9,
+            "harms": [
+              0,
+              5
+            ],
+            "lower": -0.005025125628140704,
+            "repairs": [
+              4,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5516036837091141,
+          "balanced_nll": 0.7069667312294972,
+          "name": "CHURN",
+          "support": 7,
+          "vsCOUNT": {
+            "delta": -0.003459148028852695,
+            "flips": 37,
+            "harms": [
+              2,
+              19
+            ],
+            "lower": -0.015860160887828018,
+            "repairs": [
+              12,
+              4
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.005523295377217257,
+            "flips": 32,
+            "harms": [
+              2,
+              13
+            ],
+            "lower": -0.00562311178247734,
+            "repairs": [
+              13,
+              4
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.0012437810945273632,
+            "flips": 15,
+            "harms": [
+              3,
+              5
+            ],
+            "lower": -0.008903279557676285,
+            "repairs": [
+              3,
+              4
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0011039029775136476,
+            "flips": 8,
+            "harms": [
+              4,
+              0
+            ],
+            "lower": -0.007133680949142296,
+            "repairs": [
+              0,
+              4
+            ]
+          }
+        },
+        {
+          "ba": 0.5482844137972751,
+          "balanced_nll": 0.7232361745973268,
+          "name": "EDGE-TRANSITION",
+          "support": 13,
+          "vsCOUNT": {
+            "delta": -0.006778417940691679,
+            "flips": 53,
+            "harms": [
+              2,
+              29
+            ],
+            "lower": -0.01999468125522377,
+            "repairs": [
+              18,
+              4
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.002204025465378276,
+            "flips": 48,
+            "harms": [
+              2,
+              23
+            ],
+            "lower": -0.012008766512524662,
+            "repairs": [
+              19,
+              4
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.004563051006366345,
+            "flips": 31,
+            "harms": [
+              3,
+              15
+            ],
+            "lower": -0.016355601451806406,
+            "repairs": [
+              9,
+              4
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.004423172889352629,
+            "flips": 24,
+            "harms": [
+              4,
+              10
+            ],
+            "lower": -0.014885507637825996,
+            "repairs": [
+              6,
+              4
+            ]
+          }
+        },
+        {
+          "ba": 0.5475925841915045,
+          "balanced_nll": 0.689077594607125,
+          "name": "COMPONENT-CHANGE",
+          "support": 6,
+          "vsCOUNT": {
+            "delta": -0.0074702475464622185,
+            "flips": 46,
+            "harms": [
+              0,
+              28
+            ],
+            "lower": -0.021564986737400534,
+            "repairs": [
+              18,
+              0
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.0015121958596077366,
+            "flips": 41,
+            "harms": [
+              0,
+              22
+            ],
+            "lower": -0.011591435451463981,
+            "repairs": [
+              19,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.0052548806121368846,
+            "flips": 22,
+            "harms": [
+              0,
+              14
+            ],
+            "lower": -0.01594333936106088,
+            "repairs": [
+              8,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.005115002495123168,
+            "flips": 13,
+            "harms": [
+              0,
+              9
+            ],
+            "lower": -0.014252585158150853,
+            "repairs": [
+              4,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5528474648036413,
+          "balanced_nll": 0.6934112691944796,
+          "name": "LAG-TRANSITION",
+          "support": 11,
+          "vsCOUNT": {
+            "delta": -0.002215366934325334,
+            "flips": 40,
+            "harms": [
+              3,
+              19
+            ],
+            "lower": -0.013363499477598182,
+            "repairs": [
+              13,
+              5
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.006767076471744619,
+            "flips": 31,
+            "harms": [
+              1,
+              13
+            ],
+            "lower": -0.002881920775581307,
+            "repairs": [
+              12,
+              5
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.00013987811701371596,
+            "flips": 9,
+            "harms": [
+              4,
+              0
+            ],
+            "lower": -0.005309614544578168,
+            "repairs": [
+              0,
+              5
+            ]
+          }
+        }
+      ],
+      "test": 731,
+      "train": 719,
+      "transition_vs_lag": 199
+    },
+    {
+      "asset": "XRP",
+      "classes": [
+        345,
+        386
+      ],
+      "edge_change": 145,
+      "hi": 2022,
+      "lo": 2020,
+      "net_zero_change": 3,
+      "results": [
+        {
+          "ba": 0.566839378238342,
+          "balanced_nll": 0.6845224035373683,
+          "name": "LAST",
+          "support": 2,
+          "vsCOUNT": {
+            "delta": -0.00854171359915897,
+            "flips": 132,
+            "harms": [
+              34,
+              35
+            ],
+            "lower": -0.033960929504545184,
+            "repairs": [
+              29,
+              34
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.011477810317639111,
+            "flips": 47,
+            "harms": [
+              18,
+              0
+            ],
+            "lower": -0.002981720107881329,
+            "repairs": [
+              0,
+              29
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0012953367875647669,
+            "flips": 3,
+            "harms": [
+              1,
+              0
+            ],
+            "lower": -0.0028735632183908046,
+            "repairs": [
+              1,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.575381091837501,
+          "balanced_nll": 0.6838827726143799,
+          "name": "COUNT",
+          "support": 8,
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.020019523916798076,
+            "flips": 139,
+            "harms": [
+              38,
+              23
+            ],
+            "lower": -0.006414123893271388,
+            "repairs": [
+              25,
+              53
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.009837050386723736,
+            "flips": 131,
+            "harms": [
+              28,
+              34
+            ],
+            "lower": -0.013102772754671489,
+            "repairs": [
+              33,
+              36
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.00854171359915897,
+            "flips": 132,
+            "harms": [
+              29,
+              34
+            ],
+            "lower": -0.014131544188280498,
+            "repairs": [
+              34,
+              35
+            ]
+          }
+        },
+        {
+          "ba": 0.5553615679207029,
+          "balanced_nll": 0.6897515416450221,
+          "name": "DEGREE",
+          "support": 8,
+          "vsCOUNT": {
+            "delta": -0.020019523916798076,
+            "flips": 139,
+            "harms": [
+              25,
+              53
+            ],
+            "lower": -0.04742547425474255,
+            "repairs": [
+              38,
+              23
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.01018247353007434,
+            "flips": 48,
+            "harms": [
+              0,
+              29
+            ],
+            "lower": -0.02772641151951497,
+            "repairs": [
+              18,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.011477810317639111,
+            "flips": 47,
+            "harms": [
+              0,
+              29
+            ],
+            "lower": -0.027428971498260988,
+            "repairs": [
+              18,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.566839378238342,
+          "balanced_nll": 0.6841499696772596,
+          "name": "NET",
+          "support": 6,
+          "vsCOUNT": {
+            "delta": -0.00854171359915897,
+            "flips": 132,
+            "harms": [
+              34,
+              35
+            ],
+            "lower": -0.033960929504545184,
+            "repairs": [
+              29,
+              34
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.011477810317639111,
+            "flips": 47,
+            "harms": [
+              18,
+              0
+            ],
+            "lower": -0.002981720107881329,
+            "repairs": [
+              0,
+              29
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0012953367875647669,
+            "flips": 3,
+            "harms": [
+              1,
+              0
+            ],
+            "lower": -0.0028735632183908046,
+            "repairs": [
+              1,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5693662236239394,
+          "balanced_nll": 0.6847340924550048,
+          "name": "CHURN",
+          "support": 8,
+          "vsCOUNT": {
+            "delta": -0.006014868213561613,
+            "flips": 133,
+            "harms": [
+              31,
+              38
+            ],
+            "lower": -0.02934726522187822,
+            "repairs": [
+              34,
+              30
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.014004655703236465,
+            "flips": 52,
+            "harms": [
+              16,
+              4
+            ],
+            "lower": -0.002342166504016214,
+            "repairs": [
+              6,
+              26
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.003822182173162124,
+            "flips": 18,
+            "harms": [
+              1,
+              7
+            ],
+            "lower": -0.006145360253008977,
+            "repairs": [
+              9,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0025268453855973576,
+            "flips": 15,
+            "harms": [
+              0,
+              7
+            ],
+            "lower": -0.006955410181216632,
+            "repairs": [
+              8,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5689044078996771,
+          "balanced_nll": 0.6931174552948594,
+          "name": "EDGE-TRANSITION",
+          "support": 14,
+          "vsCOUNT": {
+            "delta": -0.006476683937823834,
+            "flips": 127,
+            "harms": [
+              31,
+              35
+            ],
+            "lower": -0.029667519181585677,
+            "repairs": [
+              31,
+              30
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.01354283997897424,
+            "flips": 46,
+            "harms": [
+              16,
+              1
+            ],
+            "lower": -0.0017928858290304078,
+            "repairs": [
+              3,
+              26
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0033603664488999025,
+            "flips": 12,
+            "harms": [
+              1,
+              4
+            ],
+            "lower": -0.0036619294683810813,
+            "repairs": [
+              6,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0020650296613351354,
+            "flips": 9,
+            "harms": [
+              0,
+              4
+            ],
+            "lower": -0.0047881056540236624,
+            "repairs": [
+              5,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.566839378238342,
+          "balanced_nll": 0.6837249768110898,
+          "name": "COMPONENT-CHANGE",
+          "support": 6,
+          "vsCOUNT": {
+            "delta": -0.00854171359915897,
+            "flips": 132,
+            "harms": [
+              34,
+              35
+            ],
+            "lower": -0.033960929504545184,
+            "repairs": [
+              29,
+              34
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.011477810317639111,
+            "flips": 47,
+            "harms": [
+              18,
+              0
+            ],
+            "lower": -0.002981720107881329,
+            "repairs": [
+              0,
+              29
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0012953367875647669,
+            "flips": 3,
+            "harms": [
+              1,
+              0
+            ],
+            "lower": -0.0028735632183908046,
+            "repairs": [
+              1,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5655440414507772,
+          "balanced_nll": 0.7021251923777514,
+          "name": "LAG-TRANSITION",
+          "support": 14,
+          "vsCOUNT": {
+            "delta": -0.009837050386723736,
+            "flips": 131,
+            "harms": [
+              33,
+              36
+            ],
+            "lower": -0.03447824003354599,
+            "repairs": [
+              28,
+              34
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.01018247353007434,
+            "flips": 48,
+            "harms": [
+              18,
+              1
+            ],
+            "lower": -0.006487616934516674,
+            "repairs": [
+              0,
+              29
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0012953367875647669,
+            "flips": 3,
+            "harms": [
+              1,
+              1
+            ],
+            "lower": -0.005522359002006769,
+            "repairs": [
+              1,
+              0
+            ]
+          }
+        }
+      ],
+      "test": 731,
+      "train": 719,
+      "transition_vs_lag": 233
+    },
+    {
+      "asset": "LTC",
+      "classes": [
+        345,
+        386
+      ],
+      "edge_change": 146,
+      "hi": 2022,
+      "lo": 2020,
+      "net_zero_change": 1,
+      "results": [
+        {
+          "ba": 0.5324547570774198,
+          "balanced_nll": 0.691444869311532,
+          "name": "LAST",
+          "support": 2,
+          "vsCOUNT": {
+            "delta": 0.017120973192160396,
+            "flips": 149,
+            "harms": [
+              39,
+              28
+            ],
+            "lower": -0.002546473134708429,
+            "repairs": [
+              24,
+              58
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.014672974393632198,
+            "flips": 260,
+            "harms": [
+              44,
+              82
+            ],
+            "lower": -0.014330637915543575,
+            "repairs": [
+              72,
+              62
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.002309078621311106,
+            "flips": 40,
+            "harms": [
+              19,
+              1
+            ],
+            "lower": -0.014699231117141564,
+            "repairs": [
+              4,
+              16
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5153337838852594,
+          "balanced_nll": 0.6951243992777554,
+          "name": "COUNT",
+          "support": 8,
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsDEGREE": {
+            "delta": -0.002447998798528188,
+            "flips": 265,
+            "harms": [
+              41,
+              95
+            ],
+            "lower": -0.03276550378805063,
+            "repairs": [
+              84,
+              45
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.019430051813471502,
+            "flips": 167,
+            "harms": [
+              39,
+              52
+            ],
+            "lower": -0.04213110303322826,
+            "repairs": [
+              39,
+              37
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.017120973192160396,
+            "flips": 149,
+            "harms": [
+              24,
+              58
+            ],
+            "lower": -0.036625383719699374,
+            "repairs": [
+              39,
+              28
+            ]
+          }
+        },
+        {
+          "ba": 0.5177817826837876,
+          "balanced_nll": 0.6925440491542556,
+          "name": "DEGREE",
+          "support": 8,
+          "vsCOUNT": {
+            "delta": 0.002447998798528188,
+            "flips": 265,
+            "harms": [
+              84,
+              45
+            ],
+            "lower": -0.02917136626814046,
+            "repairs": [
+              41,
+              95
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.016982053014943307,
+            "flips": 250,
+            "harms": [
+              79,
+              50
+            ],
+            "lower": -0.04526355996944233,
+            "repairs": [
+              36,
+              85
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.014672974393632198,
+            "flips": 260,
+            "harms": [
+              72,
+              62
+            ],
+            "lower": -0.044291769106623025,
+            "repairs": [
+              44,
+              82
+            ]
+          }
+        },
+        {
+          "ba": 0.5458699406773297,
+          "balanced_nll": 0.6898987220088906,
+          "name": "NET",
+          "support": 6,
+          "vsCOUNT": {
+            "delta": 0.030536156792070283,
+            "flips": 125,
+            "harms": [
+              33,
+              17
+            ],
+            "lower": 0.006052414207404072,
+            "repairs": [
+              21,
+              54
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.028088157993542088,
+            "flips": 198,
+            "harms": [
+              29,
+              61
+            ],
+            "lower": 0.00579036411546293,
+            "repairs": [
+              60,
+              48
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.011106104978598784,
+            "flips": 106,
+            "harms": [
+              32,
+              16
+            ],
+            "lower": -0.008996917061433192,
+            "repairs": [
+              20,
+              38
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.01341518359990989,
+            "flips": 74,
+            "harms": [
+              16,
+              16
+            ],
+            "lower": -0.004754304725082049,
+            "repairs": [
+              19,
+              23
+            ]
+          }
+        },
+        {
+          "ba": 0.5452917323721559,
+          "balanced_nll": 0.6855926412233004,
+          "name": "CHURN",
+          "support": 7,
+          "vsCOUNT": {
+            "delta": 0.029957948486896445,
+            "flips": 172,
+            "harms": [
+              57,
+              15
+            ],
+            "lower": 0.006397837350754665,
+            "repairs": [
+              16,
+              84
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.02750994968836825,
+            "flips": 243,
+            "harms": [
+              53,
+              58
+            ],
+            "lower": 0.0011722846441947557,
+            "repairs": [
+              55,
+              77
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.010527896673424943,
+            "flips": 103,
+            "harms": [
+              45,
+              0
+            ],
+            "lower": -0.007476516311035082,
+            "repairs": [
+              4,
+              54
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.012836975294736049,
+            "flips": 67,
+            "harms": [
+              27,
+              0
+            ],
+            "lower": -0.000995490128056234,
+            "repairs": [
+              1,
+              39
+            ]
+          }
+        },
+        {
+          "ba": 0.5374821656529248,
+          "balanced_nll": 0.6902964689280278,
+          "name": "EDGE-TRANSITION",
+          "support": 13,
+          "vsCOUNT": {
+            "delta": 0.02214838176766539,
+            "flips": 169,
+            "harms": [
+              47,
+              28
+            ],
+            "lower": -0.006495791775241861,
+            "repairs": [
+              31,
+              63
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.019700382969137196,
+            "flips": 248,
+            "harms": [
+              46,
+              72
+            ],
+            "lower": -0.007497941154450849,
+            "repairs": [
+              73,
+              57
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0027183299541938856,
+            "flips": 98,
+            "harms": [
+              31,
+              16
+            ],
+            "lower": -0.02253125701879164,
+            "repairs": [
+              15,
+              36
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.005027408575504993,
+            "flips": 74,
+            "harms": [
+              18,
+              17
+            ],
+            "lower": -0.01701383127950648,
+            "repairs": [
+              17,
+              22
+            ]
+          }
+        },
+        {
+          "ba": 0.5223999399264099,
+          "balanced_nll": 0.6948974840498205,
+          "name": "COMPONENT-CHANGE",
+          "support": 6,
+          "vsCOUNT": {
+            "delta": 0.0070661560411504065,
+            "flips": 163,
+            "harms": [
+              43,
+              35
+            ],
+            "lower": -0.014013335331135749,
+            "repairs": [
+              30,
+              55
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.004618157242622212,
+            "flips": 244,
+            "harms": [
+              42,
+              80
+            ],
+            "lower": -0.020566191078201193,
+            "repairs": [
+              72,
+              50
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.012363895772321096,
+            "flips": 64,
+            "harms": [
+              21,
+              15
+            ],
+            "lower": -0.02648578811369509,
+            "repairs": [
+              8,
+              20
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.010054817151009986,
+            "flips": 38,
+            "harms": [
+              6,
+              17
+            ],
+            "lower": -0.021628498727735368,
+            "repairs": [
+              8,
+              7
+            ]
+          }
+        },
+        {
+          "ba": 0.534763835698731,
+          "balanced_nll": 0.701915927642452,
+          "name": "LAG-TRANSITION",
+          "support": 14,
+          "vsCOUNT": {
+            "delta": 0.019430051813471502,
+            "flips": 167,
+            "harms": [
+              39,
+              37
+            ],
+            "lower": -0.004959019475148508,
+            "repairs": [
+              39,
+              52
+            ]
+          },
+          "vsDEGREE": {
+            "delta": 0.016982053014943307,
+            "flips": 250,
+            "harms": [
+              36,
+              85
+            ],
+            "lower": -0.008706915972065785,
+            "repairs": [
+              79,
+              50
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.002309078621311106,
+            "flips": 40,
+            "harms": [
+              4,
+              16
+            ],
+            "lower": -0.010239700374531837,
+            "repairs": [
+              19,
+              1
+            ]
+          }
+        }
+      ],
+      "test": 731,
+      "train": 719,
+      "transition_vs_lag": 244
+    }
+  ]
+}
