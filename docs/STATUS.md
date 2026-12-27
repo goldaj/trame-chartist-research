@@ -162,6 +162,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Six bras voisins analogues](../results/experiments/20261227_h1_nearest_shape_grammar/REPORT.md), 2910 heures DEV : SHAPE 54,860 %, MAG 49,707 %, BAG 51,400 %, REVERSE 51,633 %, LAST 56,004 %. Ordre utile contre témoins dégradés, sans gain principal. Total 44 lots, 446 bras/ajustements/replays (19 H+1, 25 J+1). Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Voisins analogues transportés J+1
+
+- [Six règles × six fenêtres (36 ajustements/replays)](../results/experiments/20261227_d1_nearest_shape_transport/REPORT.md) : SHAPE gagne descriptivement 3/6 fenêtres, aucune borne positive ; parfois témoins BAG/REVERSE supérieurs. 2020/21 SHAPE 52,854 % contre LAST 57,362 %. Aucune robustesse transportée. Total 45 lots, 482 bras/ajustements/replays (19 H+1, 26 J+1). Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
