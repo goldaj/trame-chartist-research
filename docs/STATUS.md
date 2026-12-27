@@ -346,6 +346,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 101–120)](../research/glass_ceiling/historical_report_review_20261227/batch_006.md) : deux votes opposés J+1 60,667 % en 2020 exploratoire, mais 56,098 % sur 2021 et feedback online quatre cellules 55,408 %. Rotation placebo J+1 avance 95e centile +3,65 pp, rareté des annonces macro limite oracle H+1 à57,85 %. Parent clôturée/jointure asynchrone corrigent décodage, pas prévision. 170 rapports lus (50+120), 1851 chemins de la file historique restent. **78 lots, 1299 ajustements et840 synthétiques inchangés**. Réserve fermée.
 
+### 27 décembre 2026 · Projection jointe et feedback après clôture
+
+- [7 bras, 731 jours](../results/experiments/20261227_world_d1_dependency_projection/REPORT.md). IPF-OWN top1 token entier **38,851 % vs26,813 %** (+12,038), 0/2924 directions modifiées ; BTC57,362 %. NLL2,015 vs OWN2,777, ROOT statique meilleur1,995. Online root après réponse NLL1,98605 vs1,99482 (gain +0,00876, borne+0,00214), mais direction BTC49,749 %. Apprentissage joint utile, pas gain directionnel. **79 lots, 1306 ajustements/rejeux (28 H+1, 51 J+1/alternatives)**, 840 synthétiques et 170 rapports lus séparés. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
