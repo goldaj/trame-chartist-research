@@ -202,6 +202,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Source gate initial](../results/experiments/20261227_h1_zecbtc_relative_transport/SOURCE_GATE.md) : 12 heures manquantes sur 2928, arrêté avant fit ; [nouveau protocole et 12 ajustements à support contigu](../results/experiments/20261227_h1_zecbtc_gap_aware/REPORT.md), 1337 DEV. BTC DETAIL 57,069 % vs LAST 56,480 % (+0,589 pp, borne −0,973), 88 réparations/80 dégradations. Masse de changements 12,592%, oracle de réparation rétrospectif 63,071% non causal ; ZEC/BTC LAST 53,487%, aucun gain. Total 52 lots marché/associés, 587 bras marché/associés, 840 synthétiques séparés, 21 H+1 et 31 J+1, 1 source gate sans ajustement distinct. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Détectabilité des réparations ZEC/BTC H+1
+
+- [7 bras dont oracle](../results/experiments/20261227_meta_h1_zecbtc_repair_gate/REPORT.md), 654 TRAIN août, 720 OOF septembre et 1337 DEV : OOF DETAIL 52,024 % vs LAST 55,057 %, 183 désaccords, aucun état autorisé. DEV CONF/GLOBAL/LOCAL/PLACEBO = LAST 56,480 % exactement ; DETAIL 57,069 %, oracle 63,071 % non causal. Pas de détection utile. Total 53 lots marché/associés, 594 bras marché/associés, 840 synthétiques séparés, 22 H+1/31 J+1. Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
