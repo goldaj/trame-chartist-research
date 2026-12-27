@@ -1,0 +1,768 @@
+{
+  "fixtures": "PASS",
+  "data_fnv1a64": "8bc16902c74ab2e0",
+  "results": [
+    {
+      "period": "2015",
+      "train": 1087,
+      "test": 365,
+      "scores": [
+        {
+          "name": "LAST-FIX",
+          "ba": 0.4405878110349801,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0,
+              "flips": 0
+            },
+            "CTW-FIX": {
+              "delta": -0.05376247145089558,
+              "lower": -0.09713423831070891,
+              "repairs": 86,
+              "harms": 100,
+              "flips": 186
+            }
+          }
+        },
+        {
+          "name": "CTW-FIX",
+          "ba": 0.4943502824858757,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0.05376247145089558,
+              "lower": 0.013014656692817594,
+              "repairs": 100,
+              "harms": 86,
+              "flips": 186
+            },
+            "CTW-FIX": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0,
+              "flips": 0
+            }
+          }
+        },
+        {
+          "name": "CTW-ROOT",
+          "ba": 0.4640131025363625,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0.023425291501382395,
+              "lower": -0.031231131505856782,
+              "repairs": 74,
+              "harms": 66,
+              "flips": 140
+            },
+            "CTW-FIX": {
+              "delta": -0.030337179949513182,
+              "lower": -0.06722562808029811,
+              "repairs": 81,
+              "harms": 87,
+              "flips": 168
+            }
+          }
+        },
+        {
+          "name": "CTW-EWMA",
+          "ba": 0.48384721721360735,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0.043259406178627224,
+              "lower": -0.009545454545454551,
+              "repairs": 104,
+              "harms": 85,
+              "flips": 189
+            },
+            "CTW-FIX": {
+              "delta": -0.010503065272268353,
+              "lower": -0.03545830043127013,
+              "repairs": 149,
+              "harms": 144,
+              "flips": 293
+            }
+          }
+        },
+        {
+          "name": "CTW-LAG",
+          "ba": 0.49890311335497056,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0.058315302319990436,
+              "lower": -0.009728506787330317,
+              "repairs": 83,
+              "harms": 63,
+              "flips": 146
+            },
+            "CTW-FIX": {
+              "delta": 0.004552830869094859,
+              "lower": -0.0496905605960464,
+              "repairs": 77,
+              "harms": 71,
+              "flips": 148
+            }
+          }
+        },
+        {
+          "name": "KT1-ROOT",
+          "ba": 0.4640131025363625,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0.023425291501382395,
+              "lower": -0.03169461766664649,
+              "repairs": 74,
+              "harms": 66,
+              "flips": 140
+            },
+            "CTW-FIX": {
+              "delta": -0.030337179949513182,
+              "lower": -0.0695945945945946,
+              "repairs": 81,
+              "harms": 87,
+              "flips": 168
+            }
+          }
+        }
+      ]
+    },
+    {
+      "period": "2016",
+      "train": 1452,
+      "test": 366,
+      "scores": [
+        {
+          "name": "LAST-FIX",
+          "ba": 0.5306776556776557,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0,
+              "flips": 0
+            },
+            "CTW-FIX": {
+              "delta": 0.011721611721611791,
+              "lower": -0.056684981684981685,
+              "repairs": 97,
+              "harms": 108,
+              "flips": 205
+            }
+          }
+        },
+        {
+          "name": "CTW-FIX",
+          "ba": 0.5189560439560439,
+          "vs": {
+            "LAST-FIX": {
+              "delta": -0.011721611721611791,
+              "lower": -0.08085504758932752,
+              "repairs": 108,
+              "harms": 97,
+              "flips": 205
+            },
+            "CTW-FIX": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0,
+              "flips": 0
+            }
+          }
+        },
+        {
+          "name": "CTW-ROOT",
+          "ba": 0.5306776556776557,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0,
+              "flips": 0
+            },
+            "CTW-FIX": {
+              "delta": 0.011721611721611791,
+              "lower": -0.056684981684981685,
+              "repairs": 97,
+              "harms": 108,
+              "flips": 205
+            }
+          }
+        },
+        {
+          "name": "CTW-EWMA",
+          "ba": 0.47893772893772896,
+          "vs": {
+            "LAST-FIX": {
+              "delta": -0.05173992673992672,
+              "lower": -0.10995024875621891,
+              "repairs": 60,
+              "harms": 89,
+              "flips": 149
+            },
+            "CTW-FIX": {
+              "delta": -0.04001831501831493,
+              "lower": -0.1468646371702566,
+              "repairs": 150,
+              "harms": 190,
+              "flips": 340
+            }
+          }
+        },
+        {
+          "name": "CTW-LAG",
+          "ba": 0.5433150183150183,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0.012637362637362592,
+              "lower": -0.05937784188905265,
+              "repairs": 117,
+              "harms": 102,
+              "flips": 219
+            },
+            "CTW-FIX": {
+              "delta": 0.024358974358974383,
+              "lower": -0.02664229201630304,
+              "repairs": 72,
+              "harms": 68,
+              "flips": 140
+            }
+          }
+        },
+        {
+          "name": "KT1-ROOT",
+          "ba": 0.5306776556776557,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0,
+              "flips": 0
+            },
+            "CTW-FIX": {
+              "delta": 0.011721611721611791,
+              "lower": -0.056684981684981685,
+              "repairs": 97,
+              "harms": 108,
+              "flips": 205
+            }
+          }
+        }
+      ]
+    },
+    {
+      "period": "2017",
+      "train": 1818,
+      "test": 365,
+      "scores": [
+        {
+          "name": "LAST-FIX",
+          "ba": 0.46596711919292566,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0,
+              "flips": 0
+            },
+            "CTW-FIX": {
+              "delta": -0.03172873334163656,
+              "lower": -0.0592846643802058,
+              "repairs": 82,
+              "harms": 134,
+              "flips": 216
+            }
+          }
+        },
+        {
+          "name": "CTW-FIX",
+          "ba": 0.4976958525345622,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0.03172873334163656,
+              "lower": -0.00009786651008020231,
+              "repairs": 134,
+              "harms": 82,
+              "flips": 216
+            },
+            "CTW-FIX": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0,
+              "flips": 0
+            }
+          }
+        },
+        {
+          "name": "CTW-ROOT",
+          "ba": 0.46596711919292566,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0,
+              "flips": 0
+            },
+            "CTW-FIX": {
+              "delta": -0.03172873334163656,
+              "lower": -0.0592846643802058,
+              "repairs": 82,
+              "harms": 134,
+              "flips": 216
+            }
+          }
+        },
+        {
+          "name": "CTW-EWMA",
+          "ba": 0.5116764229667455,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0.045709303773819876,
+              "lower": 0.009976747109100043,
+              "repairs": 67,
+              "harms": 77,
+              "flips": 144
+            },
+            "CTW-FIX": {
+              "delta": 0.013980570432183315,
+              "lower": 0,
+              "repairs": 146,
+              "harms": 208,
+              "flips": 354
+            }
+          }
+        },
+        {
+          "name": "CTW-LAG",
+          "ba": 0.5128596338273758,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0.0468925146344501,
+              "lower": -0.012210405094160687,
+              "repairs": 131,
+              "harms": 92,
+              "flips": 223
+            },
+            "CTW-FIX": {
+              "delta": 0.015163781292813538,
+              "lower": -0.03531046068359501,
+              "repairs": 43,
+              "harms": 56,
+              "flips": 99
+            }
+          }
+        },
+        {
+          "name": "KT1-ROOT",
+          "ba": 0.46596711919292566,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0,
+              "flips": 0
+            },
+            "CTW-FIX": {
+              "delta": -0.03172873334163656,
+              "lower": -0.0592846643802058,
+              "repairs": 82,
+              "harms": 134,
+              "flips": 216
+            }
+          }
+        }
+      ]
+    },
+    {
+      "period": "2018",
+      "train": 2183,
+      "test": 365,
+      "scores": [
+        {
+          "name": "LAST-FIX",
+          "ba": 0.5563164534150298,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0,
+              "flips": 0
+            },
+            "CTW-FIX": {
+              "delta": 0.06158767345467653,
+              "lower": 0.02742673166034787,
+              "repairs": 103,
+              "harms": 84,
+              "flips": 187
+            }
+          }
+        },
+        {
+          "name": "CTW-FIX",
+          "ba": 0.49472877996035325,
+          "vs": {
+            "LAST-FIX": {
+              "delta": -0.06158767345467653,
+              "lower": -0.09829958541128403,
+              "repairs": 84,
+              "harms": 103,
+              "flips": 187
+            },
+            "CTW-FIX": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0,
+              "flips": 0
+            }
+          }
+        },
+        {
+          "name": "CTW-ROOT",
+          "ba": 0.5563164534150298,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0,
+              "flips": 0
+            },
+            "CTW-FIX": {
+              "delta": 0.06158767345467653,
+              "lower": 0.02742673166034787,
+              "repairs": 103,
+              "harms": 84,
+              "flips": 187
+            }
+          }
+        },
+        {
+          "name": "CTW-EWMA",
+          "ba": 0.5079593920826575,
+          "vs": {
+            "LAST-FIX": {
+              "delta": -0.048357061332372275,
+              "lower": -0.08055555555555555,
+              "repairs": 78,
+              "harms": 99,
+              "flips": 177
+            },
+            "CTW-FIX": {
+              "delta": 0.013230612122304253,
+              "lower": 0,
+              "repairs": 181,
+              "harms": 183,
+              "flips": 364
+            }
+          }
+        },
+        {
+          "name": "CTW-LAG",
+          "ba": 0.4646783204180933,
+          "vs": {
+            "LAST-FIX": {
+              "delta": -0.09163813299693646,
+              "lower": -0.13190690690690687,
+              "repairs": 84,
+              "harms": 115,
+              "flips": 199
+            },
+            "CTW-FIX": {
+              "delta": -0.030050459542259933,
+              "lower": -0.05432883479937342,
+              "repairs": 25,
+              "harms": 37,
+              "flips": 62
+            }
+          }
+        },
+        {
+          "name": "KT1-ROOT",
+          "ba": 0.5563164534150298,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0,
+              "flips": 0
+            },
+            "CTW-FIX": {
+              "delta": 0.06158767345467653,
+              "lower": 0.02742673166034787,
+              "repairs": 103,
+              "harms": 84,
+              "flips": 187
+            }
+          }
+        }
+      ]
+    },
+    {
+      "period": "2019",
+      "train": 2548,
+      "test": 365,
+      "scores": [
+        {
+          "name": "LAST-FIX",
+          "ba": 0.5100522899386946,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0,
+              "flips": 0
+            },
+            "CTW-FIX": {
+              "delta": -0.010983892294746944,
+              "lower": -0.0732317146644174,
+              "repairs": 94,
+              "harms": 99,
+              "flips": 193
+            }
+          }
+        },
+        {
+          "name": "CTW-FIX",
+          "ba": 0.5210361822334415,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0.010983892294746944,
+              "lower": -0.05755428781744572,
+              "repairs": 99,
+              "harms": 94,
+              "flips": 193
+            },
+            "CTW-FIX": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0,
+              "flips": 0
+            }
+          }
+        },
+        {
+          "name": "CTW-ROOT",
+          "ba": 0.5100522899386946,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0,
+              "flips": 0
+            },
+            "CTW-FIX": {
+              "delta": -0.010983892294746944,
+              "lower": -0.0732317146644174,
+              "repairs": 94,
+              "harms": 99,
+              "flips": 193
+            }
+          }
+        },
+        {
+          "name": "CTW-EWMA",
+          "ba": 0.45454682053131384,
+          "vs": {
+            "LAST-FIX": {
+              "delta": -0.055505469407380714,
+              "lower": -0.10585260115606937,
+              "repairs": 68,
+              "harms": 88,
+              "flips": 156
+            },
+            "CTW-FIX": {
+              "delta": -0.06648936170212766,
+              "lower": -0.14335653660621603,
+              "repairs": 148,
+              "harms": 173,
+              "flips": 321
+            }
+          }
+        },
+        {
+          "name": "CTW-LAG",
+          "ba": 0.5527557398725809,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0.042703449933886306,
+              "lower": -0.03896396396396397,
+              "repairs": 108,
+              "harms": 93,
+              "flips": 201
+            },
+            "CTW-FIX": {
+              "delta": 0.03171955763913936,
+              "lower": -0.03383458646616541,
+              "repairs": 67,
+              "harms": 57,
+              "flips": 124
+            }
+          }
+        },
+        {
+          "name": "KT1-ROOT",
+          "ba": 0.5100522899386946,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0,
+              "flips": 0
+            },
+            "CTW-FIX": {
+              "delta": -0.010983892294746944,
+              "lower": -0.0732317146644174,
+              "repairs": 94,
+              "harms": 99,
+              "flips": 193
+            }
+          }
+        }
+      ]
+    },
+    {
+      "period": "2020–21",
+      "train": 2913,
+      "test": 731,
+      "scores": [
+        {
+          "name": "LAST-FIX",
+          "ba": 0.573618844975629,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0,
+              "flips": 0
+            },
+            "CTW-FIX": {
+              "delta": 0.07762913667436294,
+              "lower": 0.04295204295204294,
+              "repairs": 191,
+              "harms": 162,
+              "flips": 353
+            }
+          }
+        },
+        {
+          "name": "CTW-FIX",
+          "ba": 0.49598970830126604,
+          "vs": {
+            "LAST-FIX": {
+              "delta": -0.07762913667436294,
+              "lower": -0.11147356580427445,
+              "repairs": 162,
+              "harms": 191,
+              "flips": 353
+            },
+            "CTW-FIX": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0,
+              "flips": 0
+            }
+          }
+        },
+        {
+          "name": "CTW-ROOT",
+          "ba": 0.573618844975629,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0,
+              "flips": 0
+            },
+            "CTW-FIX": {
+              "delta": 0.07762913667436294,
+              "lower": 0.04295204295204294,
+              "repairs": 191,
+              "harms": 162,
+              "flips": 353
+            }
+          }
+        },
+        {
+          "name": "CTW-EWMA",
+          "ba": 0.5043083284289315,
+          "vs": {
+            "LAST-FIX": {
+              "delta": -0.06931051654669751,
+              "lower": -0.10855890634935053,
+              "repairs": 129,
+              "harms": 183,
+              "flips": 312
+            },
+            "CTW-FIX": {
+              "delta": 0.008318620127665433,
+              "lower": -0.025055543719755297,
+              "repairs": 246,
+              "harms": 271,
+              "flips": 517
+            }
+          }
+        },
+        {
+          "name": "CTW-LAG",
+          "ba": 0.5364170703366683,
+          "vs": {
+            "LAST-FIX": {
+              "delta": -0.03720177463896068,
+              "lower": -0.06814345991561181,
+              "repairs": 60,
+              "harms": 82,
+              "flips": 142
+            },
+            "CTW-FIX": {
+              "delta": 0.04042736203540226,
+              "lower": 0.009787074798759704,
+              "repairs": 144,
+              "harms": 137,
+              "flips": 281
+            }
+          }
+        },
+        {
+          "name": "KT1-ROOT",
+          "ba": 0.573618844975629,
+          "vs": {
+            "LAST-FIX": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0,
+              "flips": 0
+            },
+            "CTW-FIX": {
+              "delta": 0.07762913667436294,
+              "lower": 0.04295204295204294,
+              "repairs": 191,
+              "harms": 162,
+              "flips": 353
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

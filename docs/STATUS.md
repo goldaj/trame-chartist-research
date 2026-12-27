@@ -218,6 +218,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [6 bras CTW/KT](../results/experiments/20261227_d1_context_tree_weighting/REPORT.md), monitor731 : LAST/CTW-FROZEN 57,362 % (zéro changement), CTW-ONLINE 49,599 %, REVERSE48,279 %, KT8 49,419 %. Vraisemblance marginale et BA à seuil fixe ne coïncident pas ; aucune amélioration. Total 56 lots marché/associés, 620 bras marché/associés, 840 synthétiques séparés, 22 H+1/34 J+1. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Prior de classe préquentiel J+1
+
+- [6 fenêtres ×6 bras](../results/experiments/20261227_meta_d1_preq_prior_transport/REPORT.md) : CTW-ROOT actualise le seuil de classe avec le modèle ; 2020/21 CTW-FIX 49,599 % → CTW-ROOT 57,362 % (+7,763 pp, borne +4,295), mais exactement LAST-FIX (0 changements) sur 5/6 fenêtres. KT1-ROOT idem sur ces fenêtres. Le diagnostic isole l'effet du seuil figé sans nouvelle information. Total 57 lots marché/associés, 656 bras marché/associés, 840 synthétiques séparés, 22 H+1/35 J+1. Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
