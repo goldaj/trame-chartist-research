@@ -1,6 +1,6 @@
 # Contre-exemple synthétique : courbure et arrondi
 
-Préenregistrement [`97388198b70b09edee9cd5bd12ffc39f8768e790`](https://github.com/goldaj/trame-chartist-research/commit/97388198b70b09edee9cd5bd12ffc39f8768e790). 16 graines fixées, 4755 séances synthétiques par graine/scénario, 128 ajustements LAST (4 scénarios×2 cibles×16), 256 témoins fixes, deux rejeux exacts. Aucun marché, aucun prix réel et aucune réserve. Fixtures entières : courbe affine et translation, borne de résidu d'arrondi |K|≤5 bp×5 selon définition de K.
+Préenregistrement [`97388198b70b09edee9cd5bd12ffc39f8768e790`](https://github.com/goldaj/trame-chartist-research/commit/97388198b70b09edee9cd5bd12ffc39f8768e790). 16 graines fixées, 4755 séances synthétiques par graine/scénario, 128 ajustements LAST (4 scénarios×2 cibles×16), 256 témoins fixes, deux rejeux exacts. Aucun marché, aucun prix réel et aucune réserve. Fixtures entières : courbe affine et translation, borne de résidu d'arrondi |K|≤5 dans les unités pondérées de K, donc |K/5|≤1 bp pour l'écart de courbure.
 
 | Scénario | Cible | BA LAST moyenne | Min–max | Graines ≥60 % | REVERSE moyenne | Égalités | Accord avec vrai sens latent |
 |---|---|---:|---|---:|---:|---:|---:|
