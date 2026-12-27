@@ -1,0 +1,10 @@
+function run(raw){
+const A=(x,m)=>{if(!x)throw Error(m)};let h=0xcbf29ce484222325n;for(let i=0;i<raw.length;i++)h=((h^BigInt(raw.charCodeAt(i)))*0x100000001b3n)&0xffffffffffffffffn;A(h.toString(16)==="8bc16902c74ab2e0","hash");
+const rows=raw.trimEnd().split("\n").slice(1).map(l=>{let a=l.split(",");return {d:Date.parse(a[0].replace(" ","T")),c:+a[4]}});A(rows.length===3653&&rows[0].d===Date.UTC(2012,0,1)&&rows.at(-1).d===Date.UTC(2021,11,31),"dates");A(rows.every((r,i)=>r.c>0&&(!i||r.d-rows[i-1].d===86400000)),"grid");
+
+function classify(w){let p=0,n=0,z=0,sl=[];for(let i=0;i<10;i++)for(let j=i+1;j<10;j++){let v=Math.sign(w[j]-w[i]);p+=+(v>0);n+=+(v<0);z+=+(v===0);sl.push((w[j]-w[i])/(j-i))}let sen=Math.sign(sl.sort((a,b)=>a-b)[22]),kend=Math.sign(p-n);A(p+n+z===45,"counts");A(sen===(p>=23?1:n>=23?-1:0),"median count");A(sen===0||sen===kend,"never opposite");A((sen!==kend)===(kend!==0&&Math.max(p,n)<=22),"criterion");return {sen,kend,z}}
+let compositions=0,discord=0;for(let p=0;p<=45;p++)for(let n=0;n<=45-p;n++){let z=45-p-n,med=p>=23?1:n>=23?-1:0,k=Math.sign(p-n);A(med===0||med===k,"sign");A((med!==k)===(k!==0&&Math.max(p,n)<=22),"criterion");compositions++;discord+=+(med!==k)}
+let words=0,wordDis=0;for(let i=0;i<19683;i++){let w=[0],k=i;for(let j=0;j<9;j++){w.push(w.at(-1)+(k%3)-1);k=Math.floor(k/3)}let f=classify(w);wordDis+=+(f.sen!==f.kend);words++}
+let by={};for(let t=9;t<rows.length-1;t++){let w=rows.slice(t-9,t+1).map(z=>Math.log(z.c)),f=classify(w),year=new Date(rows[t+1].d).getUTCFullYear(),q=by[year]||(by[year]={n:0,has_tie:0,discord:0,sen_neutral:0,kend_neutral:0,by_next_class:[0,0]});q.n++;q.has_tie+=+(f.z>0);q.discord+=+(f.sen!==f.kend);q.sen_neutral+=+(f.sen===0);q.kend_neutral+=+(f.kend===0);if(f.sen!==f.kend)q.by_next_class[+(rows[t+1].c>rows[t].c)]++}
+return {compositions,discord,words,wordDis,by_label_year:by}}
+if(typeof require!=="undefined"&&require.main===module)console.log(JSON.stringify(run(require("fs").readFileSync(process.argv[2],"utf8")),null,2));
