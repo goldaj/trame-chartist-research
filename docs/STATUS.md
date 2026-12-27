@@ -854,6 +854,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [1600 scénarios synthétiques, 64 000 comparaisons](../research/glass_ceiling/20261227_factor_marginal_coherence/REPORT.md) : lissage demi-compte séparé des marges donne masse jusqu'à 1,20202, 2857 discordances avec marges projetées ; 3484 après renormalisation. Effet de masse de prior également, pas effet causal isolé. Le prochain modèle probabiliste doit construire des marges cohérentes. Total marché **142 lots, 3673 ajustements**, 968 synthétiques précédents inchangés (ce diagnostic séparé), 770 rapports lus. Réserve fermée.
 
+### 27 décembre 2026 · Alphabet Walsh de signes J+1
+
+- [48 ajustements](../results/experiments/20261227_d1_walsh_sign_alphabet/REPORT.md), inversion exacte 256 mots, 48/54 symboles légaux. HALF 54,232 % en 2017 vs LAST 46,597 % mais aucun transport ; 2020/21 WALSH3 51,328 %, PERM3 51,482 %, CROSS 53,666 % vs LAST57,362 %. 526/731 tokens discordants sans avantage. **143 lots, 3721 ajustements (50 H+1, 93 autres), 968 synthétiques précédents, 770 rapports**, aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
