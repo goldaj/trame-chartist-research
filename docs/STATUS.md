@@ -366,6 +366,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [42 ajustements](../results/experiments/20261227_d1_loop_erased_flow_grammar/REPORT.md), fixture65536 chemins. 2020/21 727/731 ont au moins un cycle non trivial,359 scores de cycle non nuls. TOTAL56,164 %, CYCLE50,899 et permutation51,978, LAST57,362. Fréquence élevée ne suffit pas à la prédiction. **83 lots, 1492 ajustements/rejeux (29 H+1, 54 J+1/alternatives)**, 840 synthétiques et 170 rapports lus. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Relecture historique 007
+
+- [20 autres rapports (positions 121–140)](../research/glass_ceiling/historical_report_review_20261227/batch_007.md) : H+1 ×2,51 TRAIN ancien sans gain, GA/hasard 12 gagnants = CUT, GA J+1 menu oracle58,275 %. Deux votes oracle65,415 % en 2021 mais 35 réparations/34 dommages. Cinq anciens ports D1 corrigés pour horloge, leurs scores initiaux invalides. 190 rapports lus (50+140), 1831 chemins restent. **83 lots, 1492 ajustements et840 synthétiques inchangés**. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
