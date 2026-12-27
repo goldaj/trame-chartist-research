@@ -1,0 +1,1585 @@
+{
+  "fixtures": "PASS",
+  "fixture_binary": 8,
+  "trimmed": [
+    {
+      "asset": "BTC",
+      "year": 2018,
+      "outside": 0
+    },
+    {
+      "asset": "BTC",
+      "year": 2019,
+      "outside": 0
+    },
+    {
+      "asset": "BTC",
+      "year": 2020,
+      "outside": 0
+    },
+    {
+      "asset": "BTC",
+      "year": 2021,
+      "outside": 0
+    },
+    {
+      "asset": "ETH",
+      "year": 2018,
+      "outside": 0
+    },
+    {
+      "asset": "ETH",
+      "year": 2019,
+      "outside": 0
+    },
+    {
+      "asset": "ETH",
+      "year": 2020,
+      "outside": 0
+    },
+    {
+      "asset": "ETH",
+      "year": 2021,
+      "outside": 0
+    },
+    {
+      "asset": "XRP",
+      "year": 2018,
+      "outside": 0
+    },
+    {
+      "asset": "XRP",
+      "year": 2019,
+      "outside": 0
+    },
+    {
+      "asset": "XRP",
+      "year": 2020,
+      "outside": 0
+    },
+    {
+      "asset": "XRP",
+      "year": 2021,
+      "outside": 0
+    },
+    {
+      "asset": "LTC",
+      "year": 2018,
+      "outside": 1
+    },
+    {
+      "asset": "LTC",
+      "year": 2019,
+      "outside": 1
+    },
+    {
+      "asset": "LTC",
+      "year": 2020,
+      "outside": 0
+    },
+    {
+      "asset": "LTC",
+      "year": 2021,
+      "outside": 1
+    }
+  ],
+  "excluded": 0,
+  "windows": [
+    {
+      "asset": "BTC",
+      "lo": 2019,
+      "hi": 2020,
+      "train": 342,
+      "test": 365,
+      "peer_disagreement": 179,
+      "local_disagreement": 176,
+      "own_peer_range_disagreement": 74,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5100522899386946,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsPEERSIGN": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          }
+        },
+        {
+          "name": "OWN-RANGE",
+          "ba": 0.5375946628200505,
+          "vsLAST": {
+            "delta": 0.027542372881355942,
+            "lower": -0.014932126696832582,
+            "flips": 101,
+            "repairs": 54,
+            "harms": 47
+          },
+          "vsPEERSIGN": {
+            "delta": 0.027542372881355942,
+            "lower": -0.014932126696832582,
+            "flips": 101,
+            "repairs": 54,
+            "harms": 47
+          },
+          "vsLAG": {
+            "delta": 0.027542372881355942,
+            "lower": -0.014932126696832582,
+            "flips": 101,
+            "repairs": 54,
+            "harms": 47
+          }
+        },
+        {
+          "name": "PEER-SIGN",
+          "ba": 0.5100522899386946,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsPEERSIGN": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          }
+        },
+        {
+          "name": "PEER-RANGE",
+          "ba": 0.5153263613415073,
+          "vsLAST": {
+            "delta": 0.00527407140281283,
+            "lower": -0.04138883882981918,
+            "flips": 97,
+            "repairs": 48,
+            "harms": 49
+          },
+          "vsPEERSIGN": {
+            "delta": 0.00527407140281283,
+            "lower": -0.04138883882981918,
+            "flips": 97,
+            "repairs": 48,
+            "harms": 49
+          },
+          "vsLAG": {
+            "delta": 0.00527407140281283,
+            "lower": -0.04138883882981918,
+            "flips": 97,
+            "repairs": 48,
+            "harms": 49
+          }
+        },
+        {
+          "name": "PEER-RANGE-LAG",
+          "ba": 0.5100522899386946,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsPEERSIGN": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          }
+        },
+        {
+          "name": "PEER-BOTH",
+          "ba": 0.5221480947229235,
+          "vsLAST": {
+            "delta": 0.012095804784228878,
+            "lower": -0.02454485369224299,
+            "flips": 80,
+            "repairs": 41,
+            "harms": 39
+          },
+          "vsPEERSIGN": {
+            "delta": 0.012095804784228878,
+            "lower": -0.02454485369224299,
+            "flips": 80,
+            "repairs": 41,
+            "harms": 39
+          },
+          "vsLAG": {
+            "delta": 0.012095804784228878,
+            "lower": -0.02454485369224299,
+            "flips": 80,
+            "repairs": 41,
+            "harms": 39
+          }
+        },
+        {
+          "name": "OWN-PEER-RANGE",
+          "ba": 0.53777497295348,
+          "vsLAST": {
+            "delta": 0.027722683014785435,
+            "lower": -0.03269623752854911,
+            "flips": 124,
+            "repairs": 66,
+            "harms": 58
+          },
+          "vsPEERSIGN": {
+            "delta": 0.027722683014785435,
+            "lower": -0.03269623752854911,
+            "flips": 124,
+            "repairs": 66,
+            "harms": 58
+          },
+          "vsLAG": {
+            "delta": 0.027722683014785435,
+            "lower": -0.03269623752854911,
+            "flips": 124,
+            "repairs": 66,
+            "harms": 58
+          }
+        }
+      ]
+    },
+    {
+      "asset": "ETH",
+      "lo": 2019,
+      "hi": 2020,
+      "train": 342,
+      "test": 365,
+      "peer_disagreement": 185,
+      "local_disagreement": 174,
+      "own_peer_range_disagreement": 65,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5651004088504088,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsPEERSIGN": {
+            "delta": 0.022336459836459835,
+            "lower": -0.000045036930282831705,
+            "flips": 56,
+            "repairs": 32,
+            "harms": 24
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          }
+        },
+        {
+          "name": "OWN-RANGE",
+          "ba": 0.5628757816257817,
+          "vsLAST": {
+            "delta": -0.0022246272246272403,
+            "lower": -0.036486486486486475,
+            "flips": 107,
+            "repairs": 55,
+            "harms": 52
+          },
+          "vsPEERSIGN": {
+            "delta": 0.02011183261183261,
+            "lower": -0.01677882593282462,
+            "flips": 119,
+            "repairs": 65,
+            "harms": 54
+          },
+          "vsLAG": {
+            "delta": -0.0022246272246272403,
+            "lower": -0.036486486486486475,
+            "flips": 107,
+            "repairs": 55,
+            "harms": 52
+          }
+        },
+        {
+          "name": "PEER-SIGN",
+          "ba": 0.5427639490139491,
+          "vsLAST": {
+            "delta": -0.022336459836459835,
+            "lower": -0.047060239513750976,
+            "flips": 56,
+            "repairs": 24,
+            "harms": 32
+          },
+          "vsPEERSIGN": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsLAG": {
+            "delta": -0.022336459836459835,
+            "lower": -0.047060239513750976,
+            "flips": 56,
+            "repairs": 24,
+            "harms": 32
+          }
+        },
+        {
+          "name": "PEER-RANGE",
+          "ba": 0.5657166907166907,
+          "vsLAST": {
+            "delta": 0.0006162818662818481,
+            "lower": -0.034969287842851055,
+            "flips": 106,
+            "repairs": 55,
+            "harms": 51
+          },
+          "vsPEERSIGN": {
+            "delta": 0.022952741702741697,
+            "lower": -0.016134880348078334,
+            "flips": 118,
+            "repairs": 65,
+            "harms": 53
+          },
+          "vsLAG": {
+            "delta": 0.0006162818662818481,
+            "lower": -0.034969287842851055,
+            "flips": 106,
+            "repairs": 55,
+            "harms": 51
+          }
+        },
+        {
+          "name": "PEER-RANGE-LAG",
+          "ba": 0.5651004088504088,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsPEERSIGN": {
+            "delta": 0.022336459836459835,
+            "lower": -0.000045036930282831705,
+            "flips": 56,
+            "repairs": 32,
+            "harms": 24
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          }
+        },
+        {
+          "name": "PEER-BOTH",
+          "ba": 0.5758026695526696,
+          "vsLAST": {
+            "delta": 0.0107022607022607,
+            "lower": -0.028345864661654147,
+            "flips": 125,
+            "repairs": 66,
+            "harms": 59
+          },
+          "vsPEERSIGN": {
+            "delta": 0.033038720538720534,
+            "lower": -0.007272727272727264,
+            "flips": 99,
+            "repairs": 57,
+            "harms": 42
+          },
+          "vsLAG": {
+            "delta": 0.0107022607022607,
+            "lower": -0.028345864661654147,
+            "flips": 125,
+            "repairs": 66,
+            "harms": 59
+          }
+        },
+        {
+          "name": "OWN-PEER-RANGE",
+          "ba": 0.5788389850889851,
+          "vsLAST": {
+            "delta": 0.01373857623857623,
+            "lower": -0.03363275851709427,
+            "flips": 130,
+            "repairs": 69,
+            "harms": 61
+          },
+          "vsPEERSIGN": {
+            "delta": 0.036075036075036065,
+            "lower": -0.014416636219705264,
+            "flips": 140,
+            "repairs": 78,
+            "harms": 62
+          },
+          "vsLAG": {
+            "delta": 0.01373857623857623,
+            "lower": -0.03363275851709427,
+            "flips": 130,
+            "repairs": 69,
+            "harms": 61
+          }
+        }
+      ]
+    },
+    {
+      "asset": "XRP",
+      "lo": 2019,
+      "hi": 2020,
+      "train": 342,
+      "test": 365,
+      "peer_disagreement": 184,
+      "local_disagreement": 180,
+      "own_peer_range_disagreement": 96,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5809954751131221,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsPEERSIGN": {
+            "delta": -0.008371040723981902,
+            "lower": -0.04080590920009609,
+            "flips": 66,
+            "repairs": 31,
+            "harms": 35
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          }
+        },
+        {
+          "name": "OWN-RANGE",
+          "ba": 0.5809954751131221,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsPEERSIGN": {
+            "delta": -0.008371040723981902,
+            "lower": -0.04080590920009609,
+            "flips": 66,
+            "repairs": 31,
+            "harms": 35
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          }
+        },
+        {
+          "name": "PEER-SIGN",
+          "ba": 0.5893665158371041,
+          "vsLAST": {
+            "delta": 0.008371040723981902,
+            "lower": -0.02457515162433195,
+            "flips": 66,
+            "repairs": 35,
+            "harms": 31
+          },
+          "vsPEERSIGN": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsLAG": {
+            "delta": 0.008371040723981902,
+            "lower": -0.02457515162433195,
+            "flips": 66,
+            "repairs": 35,
+            "harms": 31
+          }
+        },
+        {
+          "name": "PEER-RANGE",
+          "ba": 0.5830316742081448,
+          "vsLAST": {
+            "delta": 0.002036199095022645,
+            "lower": -0.0372890582471421,
+            "flips": 106,
+            "repairs": 57,
+            "harms": 49
+          },
+          "vsPEERSIGN": {
+            "delta": -0.006334841628959281,
+            "lower": -0.05315789473684211,
+            "flips": 124,
+            "repairs": 64,
+            "harms": 60
+          },
+          "vsLAG": {
+            "delta": 0.002036199095022645,
+            "lower": -0.0372890582471421,
+            "flips": 106,
+            "repairs": 57,
+            "harms": 49
+          }
+        },
+        {
+          "name": "PEER-RANGE-LAG",
+          "ba": 0.5809954751131221,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsPEERSIGN": {
+            "delta": -0.008371040723981902,
+            "lower": -0.04080590920009609,
+            "flips": 66,
+            "repairs": 31,
+            "harms": 35
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          }
+        },
+        {
+          "name": "PEER-BOTH",
+          "ba": 0.5980392156862745,
+          "vsLAST": {
+            "delta": 0.017043740573152333,
+            "lower": -0.023216566320014592,
+            "flips": 130,
+            "repairs": 72,
+            "harms": 58
+          },
+          "vsPEERSIGN": {
+            "delta": 0.008672699849170434,
+            "lower": -0.027291064547206173,
+            "flips": 100,
+            "repairs": 55,
+            "harms": 45
+          },
+          "vsLAG": {
+            "delta": 0.017043740573152333,
+            "lower": -0.023216566320014592,
+            "flips": 130,
+            "repairs": 72,
+            "harms": 58
+          }
+        },
+        {
+          "name": "OWN-PEER-RANGE",
+          "ba": 0.5830316742081448,
+          "vsLAST": {
+            "delta": 0.002036199095022645,
+            "lower": -0.0372890582471421,
+            "flips": 106,
+            "repairs": 57,
+            "harms": 49
+          },
+          "vsPEERSIGN": {
+            "delta": -0.006334841628959281,
+            "lower": -0.05315789473684211,
+            "flips": 124,
+            "repairs": 64,
+            "harms": 60
+          },
+          "vsLAG": {
+            "delta": 0.002036199095022645,
+            "lower": -0.0372890582471421,
+            "flips": 106,
+            "repairs": 57,
+            "harms": 49
+          }
+        }
+      ]
+    },
+    {
+      "asset": "LTC",
+      "lo": 2019,
+      "hi": 2020,
+      "train": 342,
+      "test": 365,
+      "peer_disagreement": 178,
+      "local_disagreement": 178,
+      "own_peer_range_disagreement": 90,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5370870870870871,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsPEERSIGN": {
+            "delta": 0.003978978978978975,
+            "lower": -0.011649230399230402,
+            "flips": 33,
+            "repairs": 17,
+            "harms": 16
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          }
+        },
+        {
+          "name": "OWN-RANGE",
+          "ba": 0.536036036036036,
+          "vsLAST": {
+            "delta": -0.0010510510510510496,
+            "lower": -0.03814501111311347,
+            "flips": 101,
+            "repairs": 51,
+            "harms": 50
+          },
+          "vsPEERSIGN": {
+            "delta": 0.0029279279279279397,
+            "lower": -0.03265460030165912,
+            "flips": 84,
+            "repairs": 43,
+            "harms": 41
+          },
+          "vsLAG": {
+            "delta": -0.0010510510510510496,
+            "lower": -0.03814501111311347,
+            "flips": 101,
+            "repairs": 51,
+            "harms": 50
+          }
+        },
+        {
+          "name": "PEER-SIGN",
+          "ba": 0.5331081081081082,
+          "vsLAST": {
+            "delta": -0.003978978978978975,
+            "lower": -0.01962406015037594,
+            "flips": 33,
+            "repairs": 16,
+            "harms": 17
+          },
+          "vsPEERSIGN": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsLAG": {
+            "delta": -0.003978978978978975,
+            "lower": -0.01962406015037594,
+            "flips": 33,
+            "repairs": 16,
+            "harms": 17
+          }
+        },
+        {
+          "name": "PEER-RANGE",
+          "ba": 0.5607357357357358,
+          "vsLAST": {
+            "delta": 0.023648648648648657,
+            "lower": -0.01750662331406551,
+            "flips": 100,
+            "repairs": 55,
+            "harms": 45
+          },
+          "vsPEERSIGN": {
+            "delta": 0.027627627627627632,
+            "lower": -0.012837837837837832,
+            "flips": 91,
+            "repairs": 51,
+            "harms": 40
+          },
+          "vsLAG": {
+            "delta": 0.023648648648648657,
+            "lower": -0.01750662331406551,
+            "flips": 100,
+            "repairs": 55,
+            "harms": 45
+          }
+        },
+        {
+          "name": "PEER-RANGE-LAG",
+          "ba": 0.5370870870870871,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsPEERSIGN": {
+            "delta": 0.003978978978978975,
+            "lower": -0.011649230399230402,
+            "flips": 33,
+            "repairs": 17,
+            "harms": 16
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          }
+        },
+        {
+          "name": "PEER-BOTH",
+          "ba": 0.528078078078078,
+          "vsLAST": {
+            "delta": -0.009009009009009007,
+            "lower": -0.023397609178831023,
+            "flips": 21,
+            "repairs": 9,
+            "harms": 12
+          },
+          "vsPEERSIGN": {
+            "delta": -0.005030030030030032,
+            "lower": -0.016142258397618903,
+            "flips": 12,
+            "repairs": 5,
+            "harms": 7
+          },
+          "vsLAG": {
+            "delta": -0.009009009009009007,
+            "lower": -0.023397609178831023,
+            "flips": 21,
+            "repairs": 9,
+            "harms": 12
+          }
+        },
+        {
+          "name": "OWN-PEER-RANGE",
+          "ba": 0.538888888888889,
+          "vsLAST": {
+            "delta": 0.0018018018018018112,
+            "lower": -0.05306362212314736,
+            "flips": 140,
+            "repairs": 71,
+            "harms": 69
+          },
+          "vsPEERSIGN": {
+            "delta": 0.0057807807807807865,
+            "lower": -0.04982538535645471,
+            "flips": 121,
+            "repairs": 62,
+            "harms": 59
+          },
+          "vsLAG": {
+            "delta": 0.0018018018018018112,
+            "lower": -0.05306362212314736,
+            "flips": 140,
+            "repairs": 71,
+            "harms": 69
+          }
+        }
+      ]
+    },
+    {
+      "asset": "BTC",
+      "lo": 2020,
+      "hi": 2022,
+      "train": 707,
+      "test": 731,
+      "peer_disagreement": 395,
+      "local_disagreement": 363,
+      "own_peer_range_disagreement": 175,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.573618844975629,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsPEERSIGN": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsLAG": {
+            "delta": 0.021809497940151204,
+            "lower": -0.001313611444365148,
+            "flips": 182,
+            "repairs": 107,
+            "harms": 75
+          }
+        },
+        {
+          "name": "OWN-RANGE",
+          "ba": 0.5290114234837853,
+          "vsLAST": {
+            "delta": -0.0446074214918436,
+            "lower": -0.0732342623123598,
+            "flips": 176,
+            "repairs": 64,
+            "harms": 112
+          },
+          "vsPEERSIGN": {
+            "delta": -0.0446074214918436,
+            "lower": -0.0732342623123598,
+            "flips": 176,
+            "repairs": 64,
+            "harms": 112
+          },
+          "vsLAG": {
+            "delta": -0.022797923551692394,
+            "lower": -0.04558796828663075,
+            "flips": 144,
+            "repairs": 64,
+            "harms": 80
+          }
+        },
+        {
+          "name": "PEER-SIGN",
+          "ba": 0.573618844975629,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsPEERSIGN": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsLAG": {
+            "delta": 0.021809497940151204,
+            "lower": -0.001313611444365148,
+            "flips": 182,
+            "repairs": 107,
+            "harms": 75
+          }
+        },
+        {
+          "name": "PEER-RANGE",
+          "ba": 0.5513792687159521,
+          "vsLAST": {
+            "delta": -0.022239576259676763,
+            "lower": -0.043811399339037535,
+            "flips": 156,
+            "repairs": 63,
+            "harms": 93
+          },
+          "vsPEERSIGN": {
+            "delta": -0.022239576259676763,
+            "lower": -0.043811399339037535,
+            "flips": 156,
+            "repairs": 63,
+            "harms": 93
+          },
+          "vsLAG": {
+            "delta": -0.0004300783195255557,
+            "lower": -0.022685393258426965,
+            "flips": 132,
+            "repairs": 67,
+            "harms": 65
+          }
+        },
+        {
+          "name": "PEER-RANGE-LAG",
+          "ba": 0.5518093470354777,
+          "vsLAST": {
+            "delta": -0.021809497940151204,
+            "lower": -0.04740712074303405,
+            "flips": 182,
+            "repairs": 75,
+            "harms": 107
+          },
+          "vsPEERSIGN": {
+            "delta": -0.021809497940151204,
+            "lower": -0.04740712074303405,
+            "flips": 182,
+            "repairs": 75,
+            "harms": 107
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          }
+        },
+        {
+          "name": "PEER-BOTH",
+          "ba": 0.5005960734603951,
+          "vsLAST": {
+            "delta": -0.07302277151523383,
+            "lower": -0.10772091482602346,
+            "flips": 307,
+            "repairs": 130,
+            "harms": 177
+          },
+          "vsPEERSIGN": {
+            "delta": -0.07302277151523383,
+            "lower": -0.10772091482602346,
+            "flips": 307,
+            "repairs": 130,
+            "harms": 177
+          },
+          "vsLAG": {
+            "delta": -0.051213273575082624,
+            "lower": -0.07896419437340152,
+            "flips": 327,
+            "repairs": 156,
+            "harms": 171
+          }
+        },
+        {
+          "name": "OWN-PEER-RANGE",
+          "ba": 0.5266799462779362,
+          "vsLAST": {
+            "delta": -0.04693889869769266,
+            "lower": -0.08374034444411049,
+            "flips": 240,
+            "repairs": 98,
+            "harms": 142
+          },
+          "vsPEERSIGN": {
+            "delta": -0.04693889869769266,
+            "lower": -0.08374034444411049,
+            "flips": 240,
+            "repairs": 98,
+            "harms": 142
+          },
+          "vsLAG": {
+            "delta": -0.025129400757541463,
+            "lower": -0.05396879240162822,
+            "flips": 208,
+            "repairs": 98,
+            "harms": 110
+          }
+        }
+      ]
+    },
+    {
+      "asset": "ETH",
+      "lo": 2020,
+      "hi": 2022,
+      "train": 707,
+      "test": 731,
+      "peer_disagreement": 404,
+      "local_disagreement": 366,
+      "own_peer_range_disagreement": 163,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5527075866866277,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsPEERSIGN": {
+            "delta": -0.02267159642516899,
+            "lower": -0.039413127295447964,
+            "flips": 56,
+            "repairs": 17,
+            "harms": 39
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          }
+        },
+        {
+          "name": "OWN-RANGE",
+          "ba": 0.5553010025858549,
+          "vsLAST": {
+            "delta": 0.002593415899227264,
+            "lower": -0.02502881669548336,
+            "flips": 169,
+            "repairs": 77,
+            "harms": 92
+          },
+          "vsPEERSIGN": {
+            "delta": -0.020078180525941736,
+            "lower": -0.04793953355315658,
+            "flips": 225,
+            "repairs": 94,
+            "harms": 131
+          },
+          "vsLAG": {
+            "delta": 0.002593415899227264,
+            "lower": -0.02502881669548336,
+            "flips": 169,
+            "repairs": 77,
+            "harms": 92
+          }
+        },
+        {
+          "name": "PEER-SIGN",
+          "ba": 0.5753791831117967,
+          "vsLAST": {
+            "delta": 0.02267159642516899,
+            "lower": 0.00893075699161618,
+            "flips": 56,
+            "repairs": 39,
+            "harms": 17
+          },
+          "vsPEERSIGN": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsLAG": {
+            "delta": 0.02267159642516899,
+            "lower": 0.00893075699161618,
+            "flips": 56,
+            "repairs": 39,
+            "harms": 17
+          }
+        },
+        {
+          "name": "PEER-RANGE",
+          "ba": 0.526977574135402,
+          "vsLAST": {
+            "delta": -0.02573001255122563,
+            "lower": -0.050655439166817154,
+            "flips": 154,
+            "repairs": 60,
+            "harms": 94
+          },
+          "vsPEERSIGN": {
+            "delta": -0.04840160897639462,
+            "lower": -0.07548503682196919,
+            "flips": 210,
+            "repairs": 77,
+            "harms": 133
+          },
+          "vsLAG": {
+            "delta": -0.02573001255122563,
+            "lower": -0.050655439166817154,
+            "flips": 154,
+            "repairs": 60,
+            "harms": 94
+          }
+        },
+        {
+          "name": "PEER-RANGE-LAG",
+          "ba": 0.5527075866866277,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsPEERSIGN": {
+            "delta": -0.02267159642516899,
+            "lower": -0.039413127295447964,
+            "flips": 56,
+            "repairs": 17,
+            "harms": 39
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          }
+        },
+        {
+          "name": "PEER-BOTH",
+          "ba": 0.5438423384596773,
+          "vsLAST": {
+            "delta": -0.008865248226950354,
+            "lower": -0.04018218623481781,
+            "flips": 192,
+            "repairs": 87,
+            "harms": 105
+          },
+          "vsPEERSIGN": {
+            "delta": -0.03153684465211935,
+            "lower": -0.057581699346405224,
+            "flips": 172,
+            "repairs": 66,
+            "harms": 106
+          },
+          "vsLAG": {
+            "delta": -0.008865248226950354,
+            "lower": -0.04018218623481781,
+            "flips": 192,
+            "repairs": 87,
+            "harms": 105
+          }
+        },
+        {
+          "name": "OWN-PEER-RANGE",
+          "ba": 0.5276845256997686,
+          "vsLAST": {
+            "delta": -0.025023060986859018,
+            "lower": -0.0517631103074141,
+            "flips": 195,
+            "repairs": 85,
+            "harms": 110
+          },
+          "vsPEERSIGN": {
+            "delta": -0.047694657412028,
+            "lower": -0.07666584001115984,
+            "flips": 233,
+            "repairs": 93,
+            "harms": 140
+          },
+          "vsLAG": {
+            "delta": -0.025023060986859018,
+            "lower": -0.0517631103074141,
+            "flips": 195,
+            "repairs": 85,
+            "harms": 110
+          }
+        }
+      ]
+    },
+    {
+      "asset": "XRP",
+      "lo": 2020,
+      "hi": 2022,
+      "train": 707,
+      "test": 731,
+      "peer_disagreement": 393,
+      "local_disagreement": 368,
+      "own_peer_range_disagreement": 173,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.566839378238342,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsPEERSIGN": {
+            "delta": -0.00854171359915897,
+            "lower": -0.033960929504545184,
+            "flips": 132,
+            "repairs": 63,
+            "harms": 69
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          }
+        },
+        {
+          "name": "OWN-RANGE",
+          "ba": 0.566839378238342,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsPEERSIGN": {
+            "delta": -0.00854171359915897,
+            "lower": -0.033960929504545184,
+            "flips": 132,
+            "repairs": 63,
+            "harms": 69
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          }
+        },
+        {
+          "name": "PEER-SIGN",
+          "ba": 0.575381091837501,
+          "vsLAST": {
+            "delta": 0.00854171359915897,
+            "lower": -0.014131544188280498,
+            "flips": 132,
+            "repairs": 69,
+            "harms": 63
+          },
+          "vsPEERSIGN": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsLAG": {
+            "delta": 0.00854171359915897,
+            "lower": -0.014131544188280498,
+            "flips": 132,
+            "repairs": 69,
+            "harms": 63
+          }
+        },
+        {
+          "name": "PEER-RANGE",
+          "ba": 0.545539535931516,
+          "vsLAST": {
+            "delta": -0.02129984230682587,
+            "lower": -0.050270870742916265,
+            "flips": 169,
+            "repairs": 72,
+            "harms": 97
+          },
+          "vsPEERSIGN": {
+            "delta": -0.029841555905984835,
+            "lower": -0.06103827606992164,
+            "flips": 203,
+            "repairs": 86,
+            "harms": 117
+          },
+          "vsLAG": {
+            "delta": -0.02129984230682587,
+            "lower": -0.050270870742916265,
+            "flips": 169,
+            "repairs": 72,
+            "harms": 97
+          }
+        },
+        {
+          "name": "PEER-RANGE-LAG",
+          "ba": 0.566839378238342,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsPEERSIGN": {
+            "delta": -0.00854171359915897,
+            "lower": -0.033960929504545184,
+            "flips": 132,
+            "repairs": 63,
+            "harms": 69
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          }
+        },
+        {
+          "name": "PEER-BOTH",
+          "ba": 0.5602613201171435,
+          "vsLAST": {
+            "delta": -0.006578058121198466,
+            "lower": -0.03941198501872659,
+            "flips": 203,
+            "repairs": 97,
+            "harms": 106
+          },
+          "vsPEERSIGN": {
+            "delta": -0.015119771720357437,
+            "lower": -0.04222385464140082,
+            "flips": 169,
+            "repairs": 77,
+            "harms": 92
+          },
+          "vsLAG": {
+            "delta": -0.006578058121198466,
+            "lower": -0.03941198501872659,
+            "flips": 203,
+            "repairs": 97,
+            "harms": 106
+          }
+        },
+        {
+          "name": "OWN-PEER-RANGE",
+          "ba": 0.5528347225351055,
+          "vsLAST": {
+            "delta": -0.014004655703236465,
+            "lower": -0.026870595291647918,
+            "flips": 32,
+            "repairs": 10,
+            "harms": 22
+          },
+          "vsPEERSIGN": {
+            "delta": -0.022546369302395432,
+            "lower": -0.050187265917602995,
+            "flips": 140,
+            "repairs": 61,
+            "harms": 79
+          },
+          "vsLAG": {
+            "delta": -0.014004655703236465,
+            "lower": -0.026870595291647918,
+            "flips": 32,
+            "repairs": 10,
+            "harms": 22
+          }
+        }
+      ]
+    },
+    {
+      "asset": "LTC",
+      "lo": 2020,
+      "hi": 2022,
+      "train": 707,
+      "test": 731,
+      "peer_disagreement": 388,
+      "local_disagreement": 388,
+      "own_peer_range_disagreement": 163,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5324547570774198,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsPEERSIGN": {
+            "delta": -0.00999098896147781,
+            "lower": -0.029370729573598396,
+            "flips": 109,
+            "repairs": 51,
+            "harms": 58
+          },
+          "vsLAG": {
+            "delta": 0.026237140497108943,
+            "lower": -0.00025575447570333476,
+            "flips": 194,
+            "repairs": 112,
+            "harms": 82
+          }
+        },
+        {
+          "name": "OWN-RANGE",
+          "ba": 0.4948374258466621,
+          "vsLAST": {
+            "delta": -0.03761733123075768,
+            "lower": -0.07141192741923359,
+            "flips": 379,
+            "repairs": 177,
+            "harms": 202
+          },
+          "vsPEERSIGN": {
+            "delta": -0.04760832019223549,
+            "lower": -0.07848837209302326,
+            "flips": 352,
+            "repairs": 160,
+            "harms": 192
+          },
+          "vsLAG": {
+            "delta": -0.01138019073364871,
+            "lower": -0.04360421594754019,
+            "flips": 363,
+            "repairs": 184,
+            "harms": 179
+          }
+        },
+        {
+          "name": "PEER-SIGN",
+          "ba": 0.5424457460388976,
+          "vsLAST": {
+            "delta": 0.00999098896147781,
+            "lower": -0.010256410256410256,
+            "flips": 109,
+            "repairs": 58,
+            "harms": 51
+          },
+          "vsPEERSIGN": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          },
+          "vsLAG": {
+            "delta": 0.036228129458586764,
+            "lower": 0.006320287899235277,
+            "flips": 241,
+            "repairs": 139,
+            "harms": 102
+          }
+        },
+        {
+          "name": "PEER-RANGE",
+          "ba": 0.538447097694676,
+          "vsLAST": {
+            "delta": 0.005992340617256148,
+            "lower": -0.018249492443040832,
+            "flips": 167,
+            "repairs": 81,
+            "harms": 86
+          },
+          "vsPEERSIGN": {
+            "delta": -0.0039986483442216725,
+            "lower": -0.03372319688109163,
+            "flips": 196,
+            "repairs": 92,
+            "harms": 104
+          },
+          "vsLAG": {
+            "delta": 0.0322294811143651,
+            "lower": 0.004375187293976627,
+            "flips": 139,
+            "repairs": 82,
+            "harms": 57
+          }
+        },
+        {
+          "name": "PEER-RANGE-LAG",
+          "ba": 0.506217616580311,
+          "vsLAST": {
+            "delta": -0.026237140497108943,
+            "lower": -0.05157530641401609,
+            "flips": 194,
+            "repairs": 82,
+            "harms": 112
+          },
+          "vsPEERSIGN": {
+            "delta": -0.036228129458586764,
+            "lower": -0.06486492564164069,
+            "flips": 241,
+            "repairs": 102,
+            "harms": 139
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "flips": 0,
+            "repairs": 0,
+            "harms": 0
+          }
+        },
+        {
+          "name": "PEER-BOTH",
+          "ba": 0.5433843958849591,
+          "vsLAST": {
+            "delta": 0.010929638807539235,
+            "lower": -0.017195727508663494,
+            "flips": 226,
+            "repairs": 113,
+            "harms": 113
+          },
+          "vsPEERSIGN": {
+            "delta": 0.000938649846061429,
+            "lower": -0.02332237928033372,
+            "flips": 137,
+            "repairs": 65,
+            "harms": 72
+          },
+          "vsLAG": {
+            "delta": 0.03716677930464819,
+            "lower": 0.008004814242892178,
+            "flips": 186,
+            "repairs": 108,
+            "harms": 78
+          }
+        },
+        {
+          "name": "OWN-PEER-RANGE",
+          "ba": 0.5071112112337613,
+          "vsLAST": {
+            "delta": -0.025343545843658482,
+            "lower": -0.0619520264681555,
+            "flips": 378,
+            "repairs": 181,
+            "harms": 197
+          },
+          "vsPEERSIGN": {
+            "delta": -0.03533453480513629,
+            "lower": -0.06979775280898876,
+            "flips": 351,
+            "repairs": 164,
+            "harms": 187
+          },
+          "vsLAG": {
+            "delta": 0.0008935946534504857,
+            "lower": -0.034849915329167244,
+            "flips": 350,
+            "repairs": 182,
+            "harms": 168
+          }
+        }
+      ]
+    }
+  ]
+}
