@@ -142,6 +142,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [24 ajustements BTC/ETH/XRP/LTC](../results/experiments/20261227_d1_continuous_symbolic_multitarget/REPORT.md), 731 jours chacune : BTC REALSIGN 54,604 % contre LAST 57,362 %. LTC REALSIGN 55,246 % vs LAST 53,245 % (+2,001 pp, borne descriptive +0,174), ETH 56,722 % borne négative. Effet spécifique et exploratoire, aucun transfert BTC ni promotion. Total 39 lots, 392 bras/ajustements/replays (16 H+1, 23 J+1). Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Transport continu/symbolique BTC/LTC H+1
+
+- [12 ajustements](../results/experiments/20261227_h1_continuous_symbolic_btc_ltc/REPORT.md), 1312 heures DEV : LTC REAL 54,388 % vs LAST 53,611 %, borne négative ; BTC REALSIGN 56,960 % vs LAST 56,882 %, borne nulle. Gain quotidien LTC non généralisé. Total 40 lots, 404 bras/ajustements/replays (17 H+1, 23 J+1). Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
