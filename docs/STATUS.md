@@ -1138,6 +1138,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 28 décembre 2026 · Consensus de dictionnaires annuels J+1
 - [108 ajustements/rejeux](../results/experiments/20261228_d1_yearwise_dictionary_robustness/REPORT.md),9 fixtures. LAST consensus zéro activation toutes fenêtres ; WORD3 en2018 et3 récent. BAG consensus32/731 activations,27 flips, BA56,617 vs LAST57,362 borne−1,996. WORD-MEDIAN53,125 en2017 mais48,813 récent. Pas de transport. **192 lots,6048 ajustements (64 H+1,128 autres),968 synthétiques précédents,1150 rapports lus**, réserve fermée.
 
+### 28 décembre 2026 · Consensus de dictionnaires mensuels H+1
+- [18 fits composites,36 évaluations](../results/experiments/20261228_h1_monthwise_dictionary_robustness/REPORT.md),8751/2910. LAST consensus actif sur2910 (J+1 zéro) mais exact LAST ; BAG zéro ; WORD128/166 activations,24/29 flips,55,076 vs54,903 puis56,644 vs57,119 bornes−0,320/−1,031. Plus de support sans transport. **193 lots,6084 ajustements/rejeux (65 H+1,128 autres),968 synthétiques précédents,1150 rapports**, réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
