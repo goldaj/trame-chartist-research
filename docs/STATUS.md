@@ -626,6 +626,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [Diagnostic synthétique](../research/glass_ceiling/20261227_multiplicity_correlated_menu/REPORT.md) : à 732 cas, 1024 candidats de vraie BA 55 %, 24/24 maxima TRAIN ≥60 % (moyenne 61,066 %) et 0/24 TEST (54,907 %) si indépendants. Corrélation 0,5625 : 4/24 ; 0,9025 : 0/24. À 17 520 cas, aucun franchissement dans les scénarios, optimisme résiduel. 432 diagnostics de sélection, distincts des ajustements marché et synthétiques ; 118 lots et 2647 ajustements marché inchangés. Pas de nouvelle archive, ni de retuning ni de réserve.
 
+### 27 décembre · Surprise effort/résultat J+1
+
+[48 ajustements](../results/experiments/20261227_d1_effort_result_surprise/REPORT.md), six fenêtres : 2020/21 S 55,008 % contre LAST 57,362 %, borne −4,910 pp ; AV 48,911 %, S-V 51,325 %. 132/731 symboles S/A discordants, donc non redondants, mais pas de transport. 2018 S-V bat LAST faible mais pas AV ; aucune promotion. Total 119 lots et 2695 ajustements/rejeux (42 H+1, 77 J+1/autres), aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
