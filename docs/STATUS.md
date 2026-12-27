@@ -342,6 +342,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [4 actifs, 16 états, 8 modèles](../results/experiments/20261227_world_d1_joint_token_prediction/REPORT.md), 728 TRAIN/731 TEST : chaîne paire top1 **36,799 % contre26,813 %** pour produit marginal OWN. Table JOINT-WORLD NLL2,071 vs2,777 (borne gain +0,626), mais JOINT-ROOT statique 1,995. Apprendre corrélation des actifs n'est pas anticiper leur évolution. BTC57,515 % vs57,362 %, borne−1,432 ; aucun gain directionnel confirmé. **78 lots, 1299 ajustements/rejeux (28 H+1, 50 J+1/alternatives)**, 840 synthétiques et 150 rapports lus. Réserve fermée.
 
+### 27 décembre 2026 · Relecture historique 006
+
+- [20 autres rapports (positions 101–120)](../research/glass_ceiling/historical_report_review_20261227/batch_006.md) : deux votes opposés J+1 60,667 % en 2020 exploratoire, mais 56,098 % sur 2021 et feedback online quatre cellules 55,408 %. Rotation placebo J+1 avance 95e centile +3,65 pp, rareté des annonces macro limite oracle H+1 à57,85 %. Parent clôturée/jointure asynchrone corrigent décodage, pas prévision. 170 rapports lus (50+120), 1851 chemins de la file historique restent. **78 lots, 1299 ajustements et840 synthétiques inchangés**. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.

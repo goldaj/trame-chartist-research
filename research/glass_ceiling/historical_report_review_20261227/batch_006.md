@@ -1,0 +1,35 @@
+# Audit historique 006 — 20 rapports lus (positions 101–120)
+
+Source figée `2e8db81b333f3fc7afa33aa2eb24cf7d0d4778a4`. Lecture complète vérifiée, aucun prix ou résultat de la réserve ; les citations postérieures des méthodes de diffusion ne sont pas des données de marché. Les backtests historiques consultés sont fondés sur des archives Bitstamp ou agrégats de référence, pas de nova republication de données sources. 
+
+| # | Rapport | Type | Enseignement |
+|---:|---|---|---|
+| 101 | [20261219_world_nyfed_household_credit](../../../results/experiments/20261219_world_nyfed_household_credit/REPORT.md) | macro | Dette et retard déclaré diffèrent du stress ; protection des reports masque certains retards, publication 34–48 jours après trimestre. |
+| 102 | [20261219_grammar_certified_parent_gap](../../../results/experiments/20261219_grammar_certified_parent_gap/REPORT.md) | fixture | 500 paires, 33 ambiguïtés résolues par parent certifiée, 62 restantes ; 330 incompatibles signalées, ne jamais réécrire token passé. |
+| 103 | [20261219_world_gdpnow_clock](../../../results/experiments/20261219_world_gdpnow_clock/REPORT.md) | macro | GDPNow reconstruction pré-2014 distincte de vrais millésimes. Rythme dépend des entrées, pas de reçu horaire attesté. |
+| 104 | [20261219_grammar_native_parent_mask](../../../results/experiments/20261219_grammar_native_parent_mask/REPORT.md) | ingenierie | 7200 masques sur 120 heures ne sont pas indépendants. Parent réduit ambiguïtés 3727→189 sans supprimer vrai signe, seulement après reçu. |
+| 105 | [20261219_world_gdpnow_alfred_vintage_dates](../../../results/experiments/20261219_world_gdpnow_alfred_vintage_dates/REPORT.md) | macro | ALFRED registre date de révision d'une publication, non date précise de série ni reçu ; deux dates non recoupées. |
+| 106 | [20261219_world_epu_daily_monthly](../../../results/experiments/20261219_world_epu_daily_monthly/REPORT.md) | macro | EPU journalier et mensuel corpus différents, corrélation 0,85 non identité ; ne pas imputer l'un par l'autre. |
+| 107 | [20261219_world_epu_alfred_vintages](../../../results/experiments/20261219_world_epu_alfred_vintages/REPORT.md) | source | EPU export millésimé timeout sans fichier ; deux appels non lancés, aucune absence prouvée. |
+| 108 | [20261219_world_ofr_repo_preliminary_clock](../../../results/experiments/20261219_world_ofr_repo_preliminary_clock/REPORT.md) | macro | Repo OFR segments décalés de 1 et 2 jours ouvrés, contraste même date indisponible jusqu'à jambe la plus lente. |
+| 109 | [20261219_world_ofr_stress_delay](../../../results/experiments/20261219_world_ofr_stress_delay/REPORT.md) | macro | Stress OFR agrège 33 composantes ; délai 2 jours ouvrés actuel, non preuve historique. Tester face aux composantes déjà connues. |
+| 110 | [20261219_grammar_asynchronous_pair_token](../../../results/experiments/20261219_grammar_asynchronous_pair_token/REPORT.md) | fixture | 432/648 comparaisons naïves mélangent dates, 60 faux signes non positifs ; dernière date commune zéro erreur, pas d'imputation. |
+| 111 | [20261219_h1_exact_close_ties](../../../results/experiments/20261219_h1_exact_close_ties/REPORT.md) | diagnostic | Égalités exactes H1 : seulement 2 fausses hausses CUT 2019, oracle +0,067 pp maximum. Ne pas confondre quasi-zéro. |
+| 112 | [20261219_world_oecd_cli_vintages](../../../results/experiments/20261219_world_oecd_cli_vintages/REPORT.md) | source | OCDE CLI millésime non qualifié, 0/3 observations ; timeout structure, pas preuve absence. |
+| 113 | [20261218_h1_price_volume_area](../../../results/experiments/20261218_h1_price_volume_area/REPORT.md) | marché | Aire réelle prix-volume 54,83 % contre statique54,85 et CUT55,31 ; placebo décalé54,85. Ordre réel non utile ici. |
+| 114 | [20261218_h1_relative_expert_margin](../../../results/experiments/20261218_h1_relative_expert_margin/REPORT.md) | marché | Trois sélecteurs de marge n'ont jamais basculé ; score 55,31 % est exactement CUT, pas trois nouveaux gains. |
+| 115 | [20261218_d1_visibility_grammar](../../../results/experiments/20261218_d1_visibility_grammar/REPORT.md) | marché | Visibilité J1 54,03 % vs statique55,91 et TWIN56,32 ; meilleur que permutation53,11 insuffisant. |
+| 116 | [20261218_frozen_multiple_grammar_placebo](../../../results/experiments/20261218_frozen_multiple_grammar_placebo/REPORT.md) | diagnostic | Rotations des labels préservent accord des modèles ; 95e centile avance placebo +0,77 pp H1 et +3,65 pp J1. Non p-valeur universelle. |
+| 117 | [20261218_macro_union_edit_capacity](../../../results/experiments/20261218_macro_union_edit_capacity/REPORT.md) | diagnostic | Union CPI emploi FOMC : oracle H1 24h plafonne57,85 %, J1 60,24 nécessite 16/16 réparations et zéro dommage. Pas de valeur macro ni horloge qualifiée. |
+| 118 | [20261217_trame_j1_shape_selector](../../../results/experiments/20261217_trame_j1_shape_selector/REPORT.md) | marché | Deux votes opposés J1 60,667 % sur 365 jours 2020 vs TWIN56,832, 50 réparations/39 dommages, intervalle Δ inclut 0. Exploratoire. |
+| 119 | [20261217_trame_j1_two_vote_replication](../../../results/experiments/20261217_trame_j1_two_vote_replication/REPORT.md) | marché | Même règle 2021 56,098 vs55,711, 35/34, intervalle Δ−3,460/+4,096 ; pas de réplication du 60 %. |
+| 120 | [20261217_trame_j1_two_vote_online_feedback](../../../results/experiments/20261217_trame_j1_two_vote_online_feedback/REPORT.md) | marché | Feedback online quatre cellules 55,408 vs TWIN55,711, frozen56,251 ; version partagée identique deux votes56,098. Feedback causal ne suffit pas. |
+
+## Patterns transversaux
+- Le score **60,667 % à J+1** du 17 décembre était bien observé en 2020 sur un lot exploratoire réutilisé. Il n'avait pas de borne d'amélioration positive et la règle inchangée n'a donné que **56,098 %** en 2021. Une mise à jour après révélation de la vraie réponse a également échoué pour ce gate. C'est l'exemple le plus clair de l'écart entre franchissement ponctuel et validation robuste. Ne pas retuner les deux votes sur ces dates.
+- Les rotations à règles gelées révèlent des avances placebo de plusieurs points surtout J+1 ; ne pas interpréter le maximum d'un grand catalogue comme une preuve. Les compteurs de bras ne valent pas nombre d'essais indépendants. Une stratégie prometteuse doit être figée et comparée sur d'autres périodes intactes.
+- L'enveloppe parente aide à décoder une mesure déjà reçue, mais pas à remonter dans le temps. De même, la jointure de date commune élimine de faux contrastes ; distinguer explicitement structure, délai réel et pouvoir prédictif.
+- Les annonces macro rares ne couvrent pas suffisamment d'erreurs : même un oracle parfait sur CPI/emploi/FOMC ne atteint pas 60 % H+1. Élargir la couverture des erreurs à des signaux du reste du marché, puis mesurer leurs erreurs communes.
+- La grammaire de visibilité et l'aire prix-volume dépassent parfois un témoin faible ou permuté mais pas la référence gelée. Le sélecteur de marge ne donne pas une amélioration lorsqu'il ne s'active jamais.
+
+Aucune promotion ni nouveau backtest. Prochain lot 121–140. Empreintes individuelles dans batch_006.json.
