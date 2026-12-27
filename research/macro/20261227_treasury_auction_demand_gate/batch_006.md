@@ -1,0 +1,3 @@
+# Extension de qualification des communiqués — lot 006
+
+Deux PDF incomplets du [lot précédent](batch_005.md) repris séquentiellement après plus de quatre minutes (12s max), puis cinq nouveaux PDF chronologiques par catégorie (8s, deux concurrentes maximum). **12/12 PDF complets, 12/12 dates imprimées conformes, 84/84 valeurs exactement concordantes** (3 taux/couverture +4 montants d'acceptation). Les deux transferts partiels ont réussi. Cumul **78/182 communiqués et546/546 valeurs**, 104 restent. [Résultats](batch_006.json), [registre](ledger.json), [script](batch_006.py). Aucune preuve de première réception ou absence de révision sur l'ensemble ; aucun ajustement, pas de réserve ni de valeurs brutes publiées.
