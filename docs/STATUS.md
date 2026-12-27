@@ -254,6 +254,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Rapports 21–40](../research/glass_ceiling/historical_report_review_20261227/batch_002.md), 20 lus, 0 exclu : coupe dynamique et échos perdent contre quantiles ; LTC proche de 60 % en 2020 ne transporte pas, seulement 20 décisions distinctes du BTC seul ; meilleur seuil rétrospectif TWIN 56,37 % vs 56,32 %, changement de classement nécessaire. 90 rapports lus au cumul (50 récents + 40 historiques), 1931 chemins historiques restants. 62 lots marché/associés, 808 bras marché/associés + 840 synthétiques séparés inchangés. Aucun accès réserve ni gain confirmé.
 
+### 27 décembre 2026 · Grammaires génératives conditionnelles à la classe
+
+- [Six règles × six fenêtres](../results/experiments/20261227_d1_class_conditional_markov_grammar/REPORT.md), 36 bras : BAG 55,986 % vs LAST44,059 en 2015 (borne +7,380 pp) ; MARKOV 55,063 vs46,597 en 2017 (borne +1,780). 2018 tous perdent, 2020/21 LAST57,362 vs MARKOV48,286, inverse53,400 ; 213 décisions différentes entre deux versions Markov. Gain non transporté, classement instable. Total 63 lots marché/associés, 844 bras (23 H+1, 40 J+1/alternatives), 840 synthétiques distincts et 90 rapports lus. Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
