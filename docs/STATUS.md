@@ -650,6 +650,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [Diagnostic](../research/glass_ceiling/20261227_d1_conditional_information_effort/REPORT.md) : 48 rejeux exacts lot effort/résultat, 42 diagnostics/8400 permutations. BA optimale Δ ≤ √(I/2) sous prior équilibré ; 3/42 I empiriques dépassent placebo, aucune en 2020/21. Oracle AV max 58,168 %, S gain oracle nul, I 0,000518 nat vs placebo p95 0,004342. Information positive ne suffit pas à changer une décision. Aucun nouveau fit compté, 121 lots et 2767 ajustements marché inchangés.
 
+### 27 décembre · Information conditionnelle H+1
+
+[Diagnostic](../research/glass_ceiling/20261227_h1_conditional_information_effort/REPORT.md) : 8 rejeux, 7 diagnostics/2800 placebos conditionnels. 5/7 I dépassent deux p95, R améliore NLL équilibrée de 0,002162 nat (borne +0,000872) mais gain oracle BA exactement nul. Meilleur oracle S-V 56,585 %, LAST 55,905 %, tous huit vecteurs réels identiques. Information sur intensité de l'association, pas changement directionnel. Pas de nouveau fit ; 121 lots et 2767 ajustements marché inchangés.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
