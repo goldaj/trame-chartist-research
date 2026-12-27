@@ -1,0 +1,772 @@
+{
+  "fixtures": "PASS",
+  "data_fnv1a64": "8bc16902c74ab2e0",
+  "windows": [
+    {
+      "lo": 2015,
+      "hi": 2016,
+      "train": 1080,
+      "test": 365,
+      "depths": [
+        218,
+        105,
+        42
+      ],
+      "age": [
+        218,
+        105,
+        42
+      ],
+      "location_different": 112,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.4405878110349801,
+          "fallback": 0,
+          "delta": 0,
+          "lower": 0,
+          "repairs": 0,
+          "harms": 0,
+          "flips": 0,
+          "nested_vs": {
+            "delta": 0.011479745161678084,
+            "lower": -0.018887817809374617,
+            "repairs": 34,
+            "harms": 29,
+            "flips": 63
+          }
+        },
+        {
+          "name": "ADJACENT",
+          "ba": 0.4405878110349801,
+          "fallback": 0,
+          "delta": 0,
+          "lower": 0,
+          "repairs": 0,
+          "harms": 0,
+          "flips": 0,
+          "nested_vs": {
+            "delta": 0.011479745161678084,
+            "lower": -0.018887817809374617,
+            "repairs": 34,
+            "harms": 29,
+            "flips": 63
+          }
+        },
+        {
+          "name": "DEPTH",
+          "ba": 0.44207536963577354,
+          "fallback": 0,
+          "delta": 0.0014875586007933664,
+          "lower": -0.01631578947368421,
+          "repairs": 9,
+          "harms": 9,
+          "flips": 18,
+          "nested_vs": {
+            "delta": 0.00999218656088472,
+            "lower": -0.018956490341216832,
+            "repairs": 36,
+            "harms": 31,
+            "flips": 67
+          }
+        },
+        {
+          "name": "NESTED",
+          "ba": 0.4520675561966582,
+          "fallback": 42,
+          "delta": 0.011479745161678084,
+          "lower": -0.018887817809374617,
+          "repairs": 34,
+          "harms": 29,
+          "flips": 63,
+          "nested_vs": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "ROLL",
+          "ba": 0.47930941218896506,
+          "fallback": 38,
+          "delta": 0.038721601153984854,
+          "lower": 0.00481203007518797,
+          "repairs": 33,
+          "harms": 19,
+          "flips": 52,
+          "nested_vs": {
+            "delta": -0.027241855992306767,
+            "lower": -0.053303303303303295,
+            "repairs": 24,
+            "harms": 33,
+            "flips": 57
+          }
+        },
+        {
+          "name": "LAG",
+          "ba": 0.5175051087871139,
+          "fallback": 33,
+          "delta": 0.07691729775213367,
+          "lower": 0.044447458853318855,
+          "repairs": 52,
+          "harms": 26,
+          "flips": 78,
+          "nested_vs": {
+            "delta": -0.06543755259045557,
+            "lower": -0.1043509658783174,
+            "repairs": 52,
+            "harms": 73,
+            "flips": 125
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2016,
+      "hi": 2017,
+      "train": 1445,
+      "test": 366,
+      "depths": [
+        151,
+        140,
+        75
+      ],
+      "age": [
+        151,
+        101,
+        114
+      ],
+      "location_different": 80,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5306776556776557,
+          "fallback": 0,
+          "delta": 0,
+          "lower": 0,
+          "repairs": 0,
+          "harms": 0,
+          "flips": 0,
+          "nested_vs": {
+            "delta": -0.06968864468864468,
+            "lower": -0.13883314864176824,
+            "repairs": 113,
+            "harms": 126,
+            "flips": 239
+          }
+        },
+        {
+          "name": "ADJACENT",
+          "ba": 0.4885531135531136,
+          "fallback": 0,
+          "delta": -0.042124542124542114,
+          "lower": -0.09888888888888889,
+          "repairs": 105,
+          "harms": 104,
+          "flips": 209,
+          "nested_vs": {
+            "delta": -0.027564102564102567,
+            "lower": -0.07272447250885569,
+            "repairs": 56,
+            "harms": 70,
+            "flips": 126
+          }
+        },
+        {
+          "name": "DEPTH",
+          "ba": 0.5076923076923077,
+          "fallback": 0,
+          "delta": -0.022985347985347994,
+          "lower": -0.06644301556238935,
+          "repairs": 62,
+          "harms": 63,
+          "flips": 125,
+          "nested_vs": {
+            "delta": -0.046703296703296704,
+            "lower": -0.1006664989939638,
+            "repairs": 70,
+            "harms": 82,
+            "flips": 152
+          }
+        },
+        {
+          "name": "NESTED",
+          "ba": 0.460989010989011,
+          "fallback": 41,
+          "delta": -0.06968864468864468,
+          "lower": -0.13883314864176824,
+          "repairs": 113,
+          "harms": 126,
+          "flips": 239,
+          "nested_vs": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "ROLL",
+          "ba": 0.45521978021978027,
+          "fallback": 28,
+          "delta": -0.07545787545787545,
+          "lower": -0.14405181086519114,
+          "repairs": 100,
+          "harms": 113,
+          "flips": 213,
+          "nested_vs": {
+            "delta": 0.0057692307692307696,
+            "lower": -0.05808080808080808,
+            "repairs": 48,
+            "harms": 48,
+            "flips": 96
+          }
+        },
+        {
+          "name": "LAG",
+          "ba": 0.4966117216117216,
+          "fallback": 56,
+          "delta": -0.03406593406593407,
+          "lower": -0.08361106864393825,
+          "repairs": 79,
+          "harms": 85,
+          "flips": 164,
+          "nested_vs": {
+            "delta": -0.03562271062271062,
+            "lower": -0.08503003234252271,
+            "repairs": 85,
+            "harms": 92,
+            "flips": 177
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2017,
+      "hi": 2018,
+      "train": 1811,
+      "test": 365,
+      "depths": [
+        263,
+        81,
+        21
+      ],
+      "age": [
+        263,
+        74,
+        28
+      ],
+      "location_different": 78,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.46596711919292566,
+          "fallback": 0,
+          "delta": 0,
+          "lower": 0,
+          "repairs": 0,
+          "harms": 0,
+          "flips": 0,
+          "nested_vs": {
+            "delta": -0.01212791132145971,
+            "lower": -0.04152802244405298,
+            "repairs": 23,
+            "harms": 25,
+            "flips": 48
+          }
+        },
+        {
+          "name": "ADJACENT",
+          "ba": 0.45044526092913184,
+          "fallback": 0,
+          "delta": -0.015521858263793743,
+          "lower": -0.032927145449831476,
+          "repairs": 7,
+          "harms": 17,
+          "flips": 24,
+          "nested_vs": {
+            "delta": 0.003393946942334039,
+            "lower": -0.02600170502983802,
+            "repairs": 28,
+            "harms": 20,
+            "flips": 48
+          }
+        },
+        {
+          "name": "DEPTH",
+          "ba": 0.4555206127786773,
+          "fallback": 0,
+          "delta": -0.01044650641424835,
+          "lower": -0.020873015873015873,
+          "repairs": 1,
+          "harms": 6,
+          "flips": 7,
+          "nested_vs": {
+            "delta": -0.001681404907211359,
+            "lower": -0.030870060790273556,
+            "repairs": 23,
+            "harms": 20,
+            "flips": 43
+          }
+        },
+        {
+          "name": "NESTED",
+          "ba": 0.4538392078714659,
+          "fallback": 2,
+          "delta": -0.01212791132145971,
+          "lower": -0.04152802244405298,
+          "repairs": 23,
+          "harms": 25,
+          "flips": 48,
+          "nested_vs": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "ROLL",
+          "ba": 0.46618507908830487,
+          "fallback": 2,
+          "delta": 0.00021795989537926053,
+          "lower": -0.04562553088217447,
+          "repairs": 116,
+          "harms": 87,
+          "flips": 203,
+          "nested_vs": {
+            "delta": -0.012345871216838972,
+            "lower": -0.05706605222734254,
+            "repairs": 79,
+            "harms": 110,
+            "flips": 189
+          }
+        },
+        {
+          "name": "LAG",
+          "ba": 0.4927139120687508,
+          "fallback": 1,
+          "delta": 0.026746792875825126,
+          "lower": -0.02785829307568438,
+          "repairs": 124,
+          "harms": 104,
+          "flips": 228,
+          "nested_vs": {
+            "delta": -0.038874704197284844,
+            "lower": -0.08738057324840764,
+            "repairs": 97,
+            "harms": 119,
+            "flips": 216
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2018,
+      "hi": 2019,
+      "train": 2176,
+      "test": 365,
+      "depths": [
+        246,
+        91,
+        28
+      ],
+      "age": [
+        246,
+        85,
+        34
+      ],
+      "location_different": 129,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.4436835465849702,
+          "fallback": 0,
+          "delta": 0,
+          "lower": 0,
+          "repairs": 0,
+          "harms": 0,
+          "flips": 0,
+          "nested_vs": {
+            "delta": 0.014176728539676818,
+            "lower": -0.019144144144144143,
+            "repairs": 24,
+            "harms": 19,
+            "flips": 43
+          }
+        },
+        {
+          "name": "ADJACENT",
+          "ba": 0.49073406619811377,
+          "fallback": 0,
+          "delta": 0.04705051961314352,
+          "lower": 0.003853564547206173,
+          "repairs": 106,
+          "harms": 91,
+          "flips": 197,
+          "nested_vs": {
+            "delta": -0.03287379107346669,
+            "lower": -0.08221832051825392,
+            "repairs": 88,
+            "harms": 98,
+            "flips": 186
+          }
+        },
+        {
+          "name": "DEPTH",
+          "ba": 0.45659878656815045,
+          "fallback": 0,
+          "delta": 0.012915239983180154,
+          "lower": -0.027984626471294738,
+          "repairs": 57,
+          "harms": 52,
+          "flips": 109,
+          "nested_vs": {
+            "delta": 0.0012614885564966663,
+            "lower": -0.030972255584914725,
+            "repairs": 33,
+            "harms": 33,
+            "flips": 66
+          }
+        },
+        {
+          "name": "NESTED",
+          "ba": 0.4578602751246471,
+          "fallback": 15,
+          "delta": 0.014176728539676818,
+          "lower": -0.019144144144144143,
+          "repairs": 24,
+          "harms": 19,
+          "flips": 43,
+          "nested_vs": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "ROLL",
+          "ba": 0.5378596744158106,
+          "fallback": 7,
+          "delta": 0.0941761278308404,
+          "lower": 0.027452217814641175,
+          "repairs": 117,
+          "harms": 84,
+          "flips": 201,
+          "nested_vs": {
+            "delta": -0.07999939929116358,
+            "lower": -0.1290434102934103,
+            "repairs": 69,
+            "harms": 97,
+            "flips": 166
+          }
+        },
+        {
+          "name": "LAG",
+          "ba": 0.49028353457079354,
+          "fallback": 3,
+          "delta": 0.04659998798582327,
+          "lower": 0.010935528450399572,
+          "repairs": 67,
+          "harms": 49,
+          "flips": 116,
+          "nested_vs": {
+            "delta": -0.03242325944614645,
+            "lower": -0.08007272508714991,
+            "repairs": 63,
+            "harms": 76,
+            "flips": 139
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2019,
+      "hi": 2020,
+      "train": 2541,
+      "test": 365,
+      "depths": [
+        211,
+        123,
+        31
+      ],
+      "age": [
+        211,
+        113,
+        41
+      ],
+      "location_different": 115,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5100522899386946,
+          "fallback": 0,
+          "delta": 0,
+          "lower": 0,
+          "repairs": 0,
+          "harms": 0,
+          "flips": 0,
+          "nested_vs": {
+            "delta": 0.008654886404615938,
+            "lower": -0.03435378237096677,
+            "repairs": 57,
+            "harms": 53,
+            "flips": 110
+          }
+        },
+        {
+          "name": "ADJACENT",
+          "ba": 0.5165134030532516,
+          "fallback": 0,
+          "delta": 0.006461113114557035,
+          "lower": -0.031062334854672108,
+          "repairs": 23,
+          "harms": 22,
+          "flips": 45,
+          "nested_vs": {
+            "delta": 0.0021937732900588897,
+            "lower": -0.02829022728642913,
+            "repairs": 55,
+            "harms": 52,
+            "flips": 107
+          }
+        },
+        {
+          "name": "DEPTH",
+          "ba": 0.5140341387185959,
+          "fallback": 0,
+          "delta": 0.003981848779901431,
+          "lower": -0.0138263375968294,
+          "repairs": 8,
+          "harms": 7,
+          "flips": 15,
+          "nested_vs": {
+            "delta": 0.004673037624714507,
+            "lower": -0.027913059163059167,
+            "repairs": 57,
+            "harms": 54,
+            "flips": 111
+          }
+        },
+        {
+          "name": "NESTED",
+          "ba": 0.5187071763433104,
+          "fallback": 3,
+          "delta": 0.008654886404615938,
+          "lower": -0.03435378237096677,
+          "repairs": 57,
+          "harms": 53,
+          "flips": 110,
+          "nested_vs": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "ROLL",
+          "ba": 0.507933645870898,
+          "fallback": 1,
+          "delta": -0.0021186440677966045,
+          "lower": -0.06310854670032455,
+          "repairs": 86,
+          "harms": 84,
+          "flips": 170,
+          "nested_vs": {
+            "delta": 0.010773530472412557,
+            "lower": -0.03826360719258946,
+            "repairs": 84,
+            "harms": 82,
+            "flips": 166
+          }
+        },
+        {
+          "name": "LAG",
+          "ba": 0.4957627118644068,
+          "fallback": 0,
+          "delta": -0.014289578074287775,
+          "lower": -0.07393562721431574,
+          "repairs": 105,
+          "harms": 110,
+          "flips": 215,
+          "nested_vs": {
+            "delta": 0.022944464478903717,
+            "lower": -0.030757903594181988,
+            "repairs": 103,
+            "harms": 94,
+            "flips": 197
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2020,
+      "hi": 2022,
+      "train": 2906,
+      "test": 731,
+      "depths": [
+        438,
+        249,
+        44
+      ],
+      "age": [
+        438,
+        184,
+        109
+      ],
+      "location_different": 219,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.573618844975629,
+          "fallback": 0,
+          "delta": 0,
+          "lower": 0,
+          "repairs": 0,
+          "harms": 0,
+          "flips": 0,
+          "nested_vs": {
+            "delta": -0.03257277377880393,
+            "lower": -0.071820618803726,
+            "repairs": 115,
+            "harms": 138,
+            "flips": 253
+          }
+        },
+        {
+          "name": "ADJACENT",
+          "ba": 0.5483083586098662,
+          "fallback": 0,
+          "delta": -0.025310486365762747,
+          "lower": -0.052102169981916815,
+          "repairs": 65,
+          "harms": 83,
+          "flips": 148,
+          "nested_vs": {
+            "delta": -0.007262287413041182,
+            "lower": -0.045294701091040245,
+            "repairs": 111,
+            "harms": 116,
+            "flips": 227
+          }
+        },
+        {
+          "name": "DEPTH",
+          "ba": 0.5556008269576109,
+          "fallback": 0,
+          "delta": -0.018018018018018018,
+          "lower": -0.032685499001392,
+          "repairs": 16,
+          "harms": 28,
+          "flips": 44,
+          "nested_vs": {
+            "delta": -0.014554755760785913,
+            "lower": -0.05015514618385576,
+            "repairs": 123,
+            "harms": 134,
+            "flips": 257
+          }
+        },
+        {
+          "name": "NESTED",
+          "ba": 0.541046071196825,
+          "fallback": 0,
+          "delta": -0.03257277377880393,
+          "lower": -0.071820618803726,
+          "repairs": 115,
+          "harms": 138,
+          "flips": 253,
+          "nested_vs": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "ROLL",
+          "ba": 0.5045761842244254,
+          "fallback": 7,
+          "delta": -0.06904266075120347,
+          "lower": -0.11898104301026774,
+          "repairs": 215,
+          "harms": 252,
+          "flips": 467,
+          "nested_vs": {
+            "delta": 0.03646988697239954,
+            "lower": -0.006757579910761868,
+            "repairs": 196,
+            "harms": 182,
+            "flips": 378
+          }
+        },
+        {
+          "name": "LAG",
+          "ba": 0.506205954698417,
+          "fallback": 0,
+          "delta": -0.06741289027721188,
+          "lower": -0.11514857881136951,
+          "repairs": 188,
+          "harms": 236,
+          "flips": 424,
+          "nested_vs": {
+            "delta": 0.03484011649840796,
+            "lower": -0.013195322376738306,
+            "repairs": 210,
+            "harms": 185,
+            "flips": 395
+          }
+        }
+      ]
+    }
+  ],
+  "posthoc_initial_support_diagnostic": [
+    {
+      "start": 8,
+      "n": [
+        987,
+        1196
+      ],
+      "k": [
+        542,
+        655
+      ],
+      "delta": [
+        0.0007610798199557678,
+        -0.000708941386907469
+      ],
+      "orientation": [
+        1,
+        0
+      ]
+    },
+    {
+      "start": 15,
+      "n": [
+        983,
+        1193
+      ],
+      "k": [
+        539,
+        655
+      ],
+      "delta": [
+        -0.0004408775705404544,
+        0.0002817395802542366
+      ],
+      "orientation": [
+        0,
+        1
+      ]
+    }
+  ]
+}

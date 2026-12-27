@@ -1,0 +1,22 @@
+function run(raw){
+let A=(x,m)=>{if(!x)throw Error(m)};let h=0xcbf29ce484222325n;for(let i=0;i<raw.length;i++)h=((h^BigInt(raw.charCodeAt(i)))*0x100000001b3n)&0xffffffffffffffffn;A(h.toString(16)==="8bc16902c74ab2e0","hash");
+let rows=raw.trimEnd().split("\n").slice(1).map(l=>{let a=l.split(",");return {d:Date.parse(a[0].replace(" ","T")),o:+a[1],h:+a[2],l:+a[3],c:+a[4]}});A(rows.length===3653&&rows[0].d===Date.UTC(2012,0,1)&&rows.at(-1).d===Date.UTC(2021,11,31),"dates");A(rows.every((r,i)=>r.l>0&&r.l<=Math.min(r.o,r.c)&&Math.max(r.o,r.c)<=r.h&&(!i||r.d-rows[i-1].d===86400000)),"grid");
+const contains=(a,b)=>a.l<=b.l&&a.h>=b.h;
+function parse(r){let stack=[];return r.map((v,t)=>{while(stack.length&&!contains(r[stack.at(-1)],v))stack.pop();stack.push(t);let m=stack[0],root=r[m],age=t-m;A(stack.every((k,j)=>!j||contains(r[stack[j-1]],r[k])),"nested");return {depth:stack.length,age,adj:+(t>0&&contains(r[t-1],v)),pos:+(2*Math.log(v.c)>Math.log(root.l)+Math.log(root.h)),mother:m}})}
+let fx=[{l:1,h:10,c:5},{l:2,h:8,c:5},{l:3,h:7,c:5},{l:1,h:9,c:7},{l:11,h:12,c:11},{l:11,h:12,c:12}],p=parse(fx);
+A(p.map(v=>v.depth).join()==="1,2,3,2,1,2"&&p.map(v=>v.mother).join()==="0,0,0,0,4,4","fixture");
+A(JSON.stringify(parse(fx.slice(0,4)))===JSON.stringify(parse(fx.slice(0,4).concat({l:20,h:30,c:25})).slice(0,4)),"prefix");
+let st=parse(rows),depth=x=>Math.min(x.depth,3)-1,age=x=>x.age===0?0:x.age<=3?1:2,cat=(x,pos)=>depth(x)*6+age(x)*2+pos;
+let data=[];for(let t=15;t<rows.length-1;t++){let x=st[t],last=+(rows[t].c>rows[t-1].c),a=rows.slice(t-7,t+1),roll=+(2*Math.log(rows[t].c)>Math.log(Math.min(...a.map(v=>v.l)))+Math.log(Math.max(...a.map(v=>v.h)))),lag=st[t-7];data.push({d:rows[t+1].d,y:+(rows[t+1].c>rows[t].c),f:[last,last*2+x.adj,last*3+depth(x),last*18+cat(x,x.pos),last*18+cat(x,roll),last*18+cat(lag,lag.pos)],depth:x.depth,age:x.age,diff:x.pos!==roll})}
+const names=["LAST","ADJACENT","DEPTH","NESTED","ROLL","LAG"],windows=[];
+for(let [lo,hi] of [[2015,2016],[2016,2017],[2017,2018],[2018,2019],[2019,2020],[2020,2022]]){let tr=data.filter(v=>v.d<Date.UTC(lo,0,1)),te=data.filter(v=>v.d>=Date.UTC(lo,0,1)&&v.d<Date.UTC(hi,0,1));A(tr.at(-1).d<te[0].d,"split");let maps=names.map(()=>new Map()),prior=tr.reduce((s,v)=>s+v.y,0)/tr.length;
+for(let v of tr)for(let j=0;j<names.length;j++){let k=v.f[j],a=maps[j].get(k)||[0,0];a[0]++;a[1]+=v.y;maps[j].set(k,a)}
+let fb=names.map(()=>0),pred=names.map((_,j)=>te.map(v=>{let a=maps[j].get(v.f[j]);if(!a||a[0]<20){fb[j]++;a=maps[0].get(v.f[0])}return +((a[1]+.5)/(a[0]+1)>prior)})),y=te.map(v=>v.y),b=pred[0],ix=te.map((_,i)=>i);
+function ba(d,ix){let n=[0,0],k=[0,0];for(let i of ix){n[y[i]]++;k[y[i]]+=d[i]}return(k[0]/n[0]+k[1]/n[1])/2}
+let seed=20261227+lo;function rng(){seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return(seed>>>0)/4294967296}let bts=Array.from({length:1000},()=>{let ix=[];while(ix.length<te.length){let s=Math.floor(rng()*te.length);for(let z=0;z<30&&ix.length<te.length;z++)ix.push((s+z)%te.length)}return ix});
+function compare(p,b){let d=p.map((v,i)=>+(v===y[i])-+(b[i]===y[i])),bt=bts.map(ii=>ba(d,ii)).filter(Number.isFinite).sort((a,b)=>a-b);return {delta:ba(d,ix),lower:bt[49],repairs:d.filter(v=>v===1).length,harms:d.filter(v=>v===-1).length,flips:p.filter((v,i)=>v!==b[i]).length}}
+let results=names.map((name,j)=>({name,ba:ba(pred[j].map((v,i)=>+(v===y[i])),ix),fallback:fb[j],...compare(pred[j],b),nested_vs:compare(pred[3],pred[j])}));
+windows.push({lo,hi,train:tr.length,test:te.length,depths:[te.filter(v=>v.depth===1).length,te.filter(v=>v.depth===2).length,te.filter(v=>v.depth>=3).length],age:[te.filter(v=>v.age===0).length,te.filter(v=>v.age>=1&&v.age<=3).length,te.filter(v=>v.age>=4).length],location_different:te.filter(v=>v.diff).length,results})}
+let diagnostic=[8,15].map(start=>{let n=[0,0],k=[0,0];for(let t=start;t<rows.length-1&&rows[t+1].d<Date.UTC(2018,0,1);t++){let s=+(rows[t].c>rows[t-1].c),y=+(rows[t+1].c>rows[t].c);n[s]++;k[s]+=y;}let p=(k[0]+k[1])/(n[0]+n[1]),delta=n.map((x,i)=>(k[i]+.5)/(x+1)-p);return {start,n,k,delta,orientation:delta.map(v=>+(v>0))}});return {fixtures:"PASS",data_fnv1a64:h.toString(16),windows,posthoc_initial_support_diagnostic:diagnostic}
+}
+if(typeof require!=="undefined"&&require.main===module)console.log(JSON.stringify(run(require("fs").readFileSync(process.argv[2],"utf8")),null,2));
