@@ -1076,6 +1076,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 27 décembre 2026 · Syntaxe des transitions de graphe monde
 - [64 ajustements](../results/experiments/20261227_world_d1_synchrony_graph_transition/REPORT.md),16384 fixtures ; BTC148/731 changements d'arêtes, seulement4 à degré constant,261 transitions discordantes du retard ; EDGE57,150 vs COUNT59,011, borne−3,874pp. Pas de gain transporté. **177 lots,5346 ajustements (59 H+1,118 autres),968 synthétiques précédents,1070 rapports**, réserve fermée.
 
+### 27 décembre 2026 · Alias du signe de pente médiane et Kendall
+- [1081 compositions,19683 chemins exacts](../research/glass_ceiling/20261227_median_pair_sign_alias/REPORT.md). Discordance iff p≠n et max(p,n)≤22 sur45 pentes ; jamais opposés, alias sans égalité. 9 origines historiques discordantes, toutes2012–13 (7+2), aucune depuis2014. Les modèles peuvent diverger en2017 malgré tokens TEST mêmes à cause de ces9 TRAIN. **177 lots/5346 ajustements,968 synthétiques précédents,1070 rapports inchangés**. Aucun nouveau fit.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
