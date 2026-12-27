@@ -50,6 +50,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Six bras figés/préquentiels](../results/experiments/20261227_h1_hierarchical_suffix_shrinkage/REPORT.md), 2910 heures DEV : LAST 56,004 %, MIX 55,460 %, HIER 53,619 %, ONLINE-HIER 54,382 % (+0,762 pp vs HIER, borne −0,108). ONLINE-LAST aucune décision modifiée. Aucune promotion. Total 16 lots, 138 bras/ajustements (6 H+1, 10 J+1). Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Alphabet induit J+1
+
+- [Six bras d'induction de grammaire](../results/experiments/20261227_d1_alphabet_agglomerative_induction/REPORT.md), 731 jours : FULL 54,702 %, fusion supervisée 51,652 %, non supervisée 54,451 %, aléatoire 48,729 %, LAST 57,362 %. L'induction par fusion adjacente n'améliore pas le témoin. 17 lots, 144 bras/ajustements (6 H+1, 11 J+1). Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
