@@ -662,6 +662,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [Audit détaillé](../research/glass_ceiling/historical_report_review_20261227/batch_025.md) : 500 historiques + 50 reprise = 550 lus. Deux candidats J+1 sans fit ; route rafales locale brute à auditer si données disponibles, pas de validation ni transfert. Les ablations de multiplicité/poids/rythme rivalisent. Total 122 lots et 2815 ajustements inchangés. Prochain 501–520.
 
+### 27 décembre · Centroïde prix-volume multi-actifs
+
+[64 ajustements](../results/experiments/20261227_world_d1_centroid_alignment/REPORT.md) : BTC récent PEER-W 52,872 % vs LAST 57,362 %, borne −7,111 pp ; PEER-E et retard exact LAST, 20/731 discordances de symboles mais 265 changements liés aussi à l'ajustement TRAIN. Aucun bras positif par borne contre LAST sur huit couples. Total 123 lots et 2879 ajustements/rejeux (43 H+1, 80 J+1/autres), aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
