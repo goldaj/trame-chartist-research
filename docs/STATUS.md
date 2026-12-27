@@ -1161,6 +1161,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 28 décembre 2026 · Horloge active minute native H+1
 - [6 fits,12 évaluations](../results/experiments/20261228_h1_native_m1_active_clock_transition/REPORT.md),176 heures M1/H1 clôture et volume exacts,7 écarts open/1 low inutilisés ;70 TRAIN,48+56 TEST. ACTIVE53,439 vs LAST61,640 (petit sous-lot) puis51,226 vs54,194 ; bornes−17,832/−13,871. 7/7 divergences de symboles CLOCK, aucune promotion. **197 lots,6228 ajustements (68 H+1,129 autres),968 synthétiques précédents,1170 rapports**, réserve fermée.
 
+- [20 autres rapports (positions 1121–1140)](../research/glass_ceiling/historical_report_review_20261227/batch_057.md) : MINUTELENGTH H1/J1 sépare résolution et TRAIN, CODEBREAK/PHASERESET compression ≠ direction, JOINTLOOP orientation mécanique, GOLDMONTHAUDIT sensibilité ≠ réplication, IODACLOCK silence ≠ zéro observé. **1190 rapports lus (50 reprise +1140 historiques),831 chemins restent ;197 lots/6228 ajustements,968 synthétiques précédents inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
