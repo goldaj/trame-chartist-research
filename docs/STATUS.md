@@ -42,6 +42,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Six bras minute, Binance vers Bitstamp](../results/experiments/20261227_h1_minute_aggressor_phase/REPORT.md), 1454 heures DEV : LAST/PRICE 57,293 %, CHANGE 56,439 %, PHASE 56,282 %, TOTAL 56,033 %, LAG 53,318 %. Source gate lacunes, exclusion commune sans imputation, dernière minute écartée. Aucun apport établi. Total 14 lots, 126 bras/ajustements (5 H+1, 9 J+1). Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Aire orientée J+1
+
+- [Six bras aire/corde](../results/experiments/20261227_d1_chord_area_grammar/REPORT.md), 731 jours : AREA 52,391 %, END 53,200 %, LAST 57,362 %, témoin désaligné 46,646 %. Pas de gain contre le témoin simple. Total 15 lots, 132 bras/ajustements (5 H+1, 10 J+1). Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
