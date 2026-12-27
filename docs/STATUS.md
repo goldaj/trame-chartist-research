@@ -734,6 +734,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [54 ajustements](../results/experiments/20261227_d1_temporal_cell_exposure/REPORT.md) : poids inverse répétition cellule-classe-bloc TRAIN30 jours, somme classe conservée, placebo permutation. 2020/21 LAST57,362 exact inchangé, BAG-EXPOSURE52,572 vs50,398 sans borne positive, WORD49,079. 2015 LAST inverse 365 décisions et gagne contre témoin faible, pas transport ; 2018 BAG améliore propre base mais sous LAST. Effectif de Kish ≠ indépendance. Total **129 lots, 3181 ajustements/rejeux marché (44 H+1, 85 J+1/autres)**, aucun 60 % confirmé.
 
+### 27 décembre · Stabilité des frontières dynamiques
+
+[20 485 comparaisons synthétiques](../research/glass_ceiling/20261227_prefix_stability_gate/REPORT.md) : FIX2, DYN, RUN-CAUSAL 0 échec ; DYN-FLUSH 2100 et RUN-RETRO 1538. Reconstruction et fin≤émission passent partout : elles ne détectent pas l'antidatage. Critère exact de stabilité des événements selon préfixe et émission ; distinguer fin du token / disponibilité. Pas de score marché, total 129 lots et 3181 ajustements inchangés.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.

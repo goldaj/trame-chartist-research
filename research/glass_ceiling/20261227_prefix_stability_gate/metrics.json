@@ -1,0 +1,76 @@
+{
+  "metrics": [
+    {
+      "mode": "FIX2",
+      "words": 511,
+      "pairs": 4097,
+      "fail": 0,
+      "first": null,
+      "events": 1708,
+      "basicChecks": "PASS"
+    },
+    {
+      "mode": "DYN",
+      "words": 511,
+      "pairs": 4097,
+      "fail": 0,
+      "first": null,
+      "events": 1168,
+      "basicChecks": "PASS"
+    },
+    {
+      "mode": "DYN-FLUSH",
+      "words": 511,
+      "pairs": 4097,
+      "fail": 2100,
+      "first": {
+        "word": "00",
+        "prefix": "0",
+        "prefixEvents": [
+          {
+            "start": 1,
+            "end": 1,
+            "time": 1,
+            "rule": "EQ",
+            "word": "0"
+          }
+        ],
+        "fullEventsAnnounced": []
+      },
+      "events": 1486,
+      "basicChecks": "PASS"
+    },
+    {
+      "mode": "RUN-RETRO",
+      "words": 511,
+      "pairs": 4097,
+      "fail": 1538,
+      "first": {
+        "word": "01",
+        "prefix": "0",
+        "prefixEvents": [],
+        "fullEventsAnnounced": [
+          {
+            "start": 1,
+            "end": 1,
+            "time": 1,
+            "rule": "RUN",
+            "word": "0"
+          }
+        ]
+      },
+      "events": 1538,
+      "basicChecks": "PASS"
+    },
+    {
+      "mode": "RUN-CAUSAL",
+      "words": 511,
+      "pairs": 4097,
+      "fail": 0,
+      "first": null,
+      "events": 1538,
+      "basicChecks": "PASS"
+    }
+  ],
+  "fixture": "PASS"
+}
