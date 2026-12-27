@@ -334,6 +334,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [14 ajustements sur 1247 TRAIN/1173 TEST communs](../results/experiments/20261227_h1_crossed_level_btc_ltc/REPORT.md). BTC LAST56,730 %, DENSITY56,869 % (+0,139, borne−0,333), AGE53,617 %. CROSS/MAG/LAG identiques LAST. LTC les cinq bras de niveaux/densité exactement LAST53,674 %, MAG53,769 % sans gain établi. **76 lots, 1255 ajustements/rejeux (28 H+1, 48 J+1/alternatives)**, 840 synthétiques et 150 rapports lus. Aucun 60 % confirmé, réserve fermée.
 
+### 27 décembre 2026 · Ordre conditionnel à la composition
+
+- [36 ajustements](../results/experiments/20261227_grammar_d1_conditional_inversions/REPORT.md). Inversions = moment temporel à composition fixée (fixture 256/256) ; 80 cellules JOINTLAST réalisables sur 162 nominales. 2020/21 BAG50,398 %, BAGINV50,698 %, JOINTLAST51,280 % vs LAST57,362 %. Aucun ordre ne bat BAG avec borne positive sur les six fenêtres. À tester séparément : lissage sur support réalisable avec masse totale égale. **77 lots, 1291 ajustements/rejeux (28 H+1, 49 J+1/alternatives)**, 840 synthétiques et 150 rapports lus. Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
