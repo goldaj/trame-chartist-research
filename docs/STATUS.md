@@ -458,6 +458,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [42 replays diagnostiques des modèles existants, 24 comparaisons](../results/experiments/20261227_d1_ordered_candle_nll_decomposition/REPORT.md). Identité des métrriques antérieures et chaîne NLL exactes. 2020/21 masque conditionnel : gain joint0,028206 nats, dont **98,68 %** forme conditionnellement au sens ; direction0,000371, borne−0,000056. Joint conditionnel forme >100% du gain, direction légèrement dégradée. Ne pas confondre token et objectif de direction. **99 lots,1949 ajustements et840 synthétiques inchangés** (42 replays diagnostiques supplémentaires hors décompte),270 rapports lus. Réserve fermée.
 
+### 27 décembre 2026 · Transport H+1 position de clôture d'un pair
+
+- [14 ajustements BTC/LTC](../results/experiments/20261227_h1_peer_close_location_transport/REPORT.md),1452/1448. BTC cinq bras exactement LAST57,261 % malgré333 discordances du pair. LTC OWN-LOC55,719 % vs53,545 (borne+0,846,177 bascules) mais PEER-LOC51,637 % ; gain local LTC, pas transfert BTC. **100 lots,1963 ajustements/rejeux (34 H+1, 66 J+1/alternatives)**, 840 synthétiques et270 rapports lus ; diagnostic NLL 42 replays à part. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
