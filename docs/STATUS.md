@@ -654,6 +654,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [Diagnostic](../research/glass_ceiling/20261227_h1_conditional_information_effort/REPORT.md) : 8 rejeux, 7 diagnostics/2800 placebos conditionnels. 5/7 I dépassent deux p95, R améliore NLL équilibrée de 0,002162 nat (borne +0,000872) mais gain oracle BA exactement nul. Meilleur oracle S-V 56,585 %, LAST 55,905 %, tous huit vecteurs réels identiques. Information sur intensité de l'association, pas changement directionnel. Pas de nouveau fit ; 121 lots et 2767 ajustements marché inchangés.
 
+### 27 décembre · Centroïde prix-volume J+1
+
+[48 ajustements](../results/experiments/20261227_d1_volume_centroid_order/REPORT.md) : 2020/21 W 52,127 %, E 52,574 %, W-CROSS 54,294 % contre LAST 57,362 %, borne −6,118 pp. W/E diffèrent sur 25/731 ; inversion/rotation des mêmes volumes dépassent W en 2017, pas de valeur spécifique transportée. Total 122 lots et 2815 ajustements/rejeux (43 H+1, 79 J+1/autres), aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
