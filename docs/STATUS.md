@@ -282,6 +282,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [18 bras/replays](../results/experiments/20261227_h1_nested_stack_support_transport/REPORT.md), 2896 TEST, TRAIN 8744/8737/8720 : aucune décision ne change pour les 6 règles entre les 3 supports (contraste avec J+1 2018). LAST/ADJACENT/DEPTH55,896, NESTED55,605 (105 réparations/116 dommages, borne−1,090), ROLL55,346, LAG55,706. 1017/2896 positions mère/rolling discordantes. Total 67 lots, 938 bras marché/associés (24 H+1, 43 J+1/alternatives), 840 synthétiques et 110 rapports lus. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Qualification de l'orientation du symbole J+1
+
+- [Sept bras × six fenêtres](../results/experiments/20261227_grammar_d1_orientation_stability_gate/REPORT.md), 42 replays : intervalle TRAIN 95% traverse zéro sur 6/6 même accord sept amorces sur trois périodes. BLOCK-GATE=constante50%. ERA=REVERSE fixe sur 6/6 ; deux gains contre LAST fragile en 2015/18 sont expliqués par ce témoin. 2020/21 LAST/REVERSE/PREFIX/ERA57,362 exactement. Total 68 lots, 980 bras marché/associés (24 H+1, 44 J+1/alternatives), 840 synthétiques et 110 rapports lus. Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
