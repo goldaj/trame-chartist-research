@@ -374,6 +374,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [48 ajustements](../results/experiments/20261227_d1_unlabeled_density_adaptation/REPORT.md). 90 contextes récents, ratio signe/amplitude/volume ; 2020/21 tous LAST pondérés exactement57,362 %, taille effective2436→2232, FULL55,665 %. FULL-RATIO8=FULL par annulation algébrique. Seul témoin lag365 change quelques décisions anciennes sans gain. **84 lots, 1540 ajustements/rejeux (29 H+1, 55 J+1/alternatives)**, 840 synthétiques et190 rapports lus. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Transfert H+1 des cycles
+
+- [7 ajustements 8751/2910](../results/experiments/20261227_h1_loop_erased_flow_transport/REPORT.md). 2857/2910 heures ont des cycles non triviaux,1412 scores de cycle non nuls, mais tous les sept bras exactement LAST56,004 %, 0 bascule. **85 lots, 1547 ajustements/rejeux (30 H+1, 55 J+1/alternatives)**, 840 synthétiques et190 rapports lus. Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
