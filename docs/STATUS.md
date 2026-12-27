@@ -1018,6 +1018,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 27 décembre 2026 · TRAIN non chevauchant H+1
 - [36 fits,72 évaluations](../results/experiments/20261227_h1_disjoint_training_stride/REPORT.md), N972 sur neuf phases stride9 ; LAST exactement identique pour tous12 menus sur2910 heures (54,903/57,119 %), à la différence de J+1. WORD plus sensible, aucune phase avec borne positive vs LAST. **164 lots,4562 ajustements (57 H+1,107 autres),968 synthétiques précédents,970 rapports**, réserve fermée.
 
+### 27 décembre 2026 · Pression des mèches entre actifs
+- [64 ajustements](../results/experiments/20261227_world_d1_peer_wick_pressure/REPORT.md), BTC PEER-WICK54,957/COUNT-WICK57,319 vs COUNT59,011 %, 521/731 pressions discordantes du retard ; LAG-WICK56,473 en2019 puis51,595 en2020–21, sans transport. **165 lots,4626 ajustements (57 H+1,108 autres),968 synthétiques précédents,970 rapports**, réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
