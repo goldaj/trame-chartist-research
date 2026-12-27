@@ -1,0 +1,7 @@
+# Préenregistrement : transfert H+1 de la décomposition de dérive fixe
+
+Extension sans retune de l'identité J+1 (522081c4ae35dc6a234d3bd586807c28eda5f895). Les associations H+1 sont historiquement plus stables : tester si cela vaut aussi pour les contrastes BAG/WORD vs LAST sur des décodeurs fixés à une première période. Diagnostic rétrospectif, pas de nouveau choix de règle.
+
+Bitstamp BTC/USD H1 natif 16 SHA déjà qualifiés, janvier–juin 2018 TRAIN, juillet–septembre 2018, octobre–décembre 2018, août–septembre 2019, novembre–décembre 2019 DEV. Toutes fenêtres exploratoires réutilisées. Même support : 8 signes disponibles, continuité de 9 heures entre t−8 et t+1 ; égalité non hausse. Pas de pont autour des trous. 3 fits LAST, BAG, WORD, mêmes alphabets et Jeffreys .5 nominaux, égalité non hausse. 12 replays diagnostiques. Réserve fermée, aucun prix ou décision individuelle publié, recherche personnelle historique.
+
+Identité J1 identique : état joint dernier/BAG (18 nominaux) ou WORD (256), u=(p(z|0)+p(z|1))/2, r=(p(z|1)−p(z|0))/(p(z|0)+p(z|1)) si u>0 ; gain BA ½Σu*r*(d_f−d_last), décisions ±1. Décomposer différence de gain entre Q3 2018 et août–sept 2019 ; Q4 2018 et nov–déc 2019, composition symétrique, association symétrique, support non commun direct. Afficher mêmes champs que J+1, 4 fixtures synthétiques (pure composition, pure association, disjoint, identité), vérifications 1e-12. Contraste descriptif non causal et aucune signification statistique induite. Budget60s mono CPU. Aucun score indépendant, aucune promotion, CUT non apparié.
