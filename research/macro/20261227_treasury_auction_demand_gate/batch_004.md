@@ -1,0 +1,3 @@
+# Extension de qualification des communiqués — lot 004
+
+Sélection des six premiers PDF chronologiques non qualifiés par catégorie, même [script](batch_003.py) et même API 2012–21 épinglée. Douze requêtes, 2 concurrentes max,8s chacune, pas de retry. **12/12 PDF complets, 12/12 dates imprimées conformes, 84/84 valeurs exactement concordantes** (3 taux/couverture +4 montants d'acceptation). Cumul **56/182 communiqués et392/392 valeurs**. 126 restent. [Résultats](batch_004.json), [registre](ledger.json). Les attestations de date du communiqué n'établissent pas l'heure de première réception ou l'absence de révisions. Aucun ajustement, pas de données de réserve ni de valeurs brutes publiées.
