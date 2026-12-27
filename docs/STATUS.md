@@ -942,6 +942,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [99 rejeux](../results/experiments/20261227_world_d1_count_latent_regime_transport/REPORT.md), ETH SOFT0 57,730 vs LAST55,271 borne+.129 pp mais OLD57,591, NLL meilleure OLD ; XRP SOFT0 58,096 borne négative ; LTC filtres sous OLD54,710. SOFT30 BTC proche60 non transporté. **153 lots, 4121 ajustements/rejeux (53 H+1, 100 autres), 968 synthétiques précédents, 850 rapports**, aucune promotion.
 
+### 27 décembre 2026 · Relecture historique 041
+
+- [Positions 801–820](../research/glass_ceiling/historical_report_review_20261227/batch_041.md) : permutations compatibles ≠ probabilité du parcours intrabougie, inter-places et unité de compte confondues, ablation uniquement des coupes supplémentaires, jointure temporelle stricte. **870 rapports (50+820), 1151 restants.** 153 lots et 4121 ajustements inchangés.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
