@@ -834,6 +834,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [20 rapports lus intégralement](../research/glass_ceiling/historical_report_review_20261227/batch_035.md), 700 historiques +50 reprise, 1271 restants. D1-963/H1-1061 histogramme commun même si motif rare ou zéro activation : score global ne mesure pas efficacité du motif. H1-1065 rotation non ajustée ; compression et élargissement de couverture sans gain robuste. Pas de nouveau fit ; 139 lots et3561 ajustements marché inchangés.
 
+### 27 décembre 2026 · Facteurs de signes disjoints J+1
+
+- [42 ajustements](../results/experiments/20261227_d1_factor_graph_sign_grammar/REPORT.md) : CHAIN 53,433 % en 2017 vs LAST 46,597 %, mais REVERSE 54,155 % ; 2020/21 INDEP 53,553 %, CHAIN 52,836 %, JOINT 53,094 % vs LAST 57,362 %. Les 40 cellules légales sont présentes dès 2016 ; aucun transport. **140 lots, 3603 ajustements (49 H+1, 91 J+1/alternatifs), 968 synthétiques, 750 rapports lus**, aucune promotion.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
