@@ -502,6 +502,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Sept chemins d'archives, six lisibles](../research/macro/20261227_h10_dollar_index_vintage_gate/REPORT.md). Les chemins 20200106 et20200113 contiennent l'édition corrigée datée30/01/2020, soit antidatation de24 et17 jours si on se fie au chemin. Corrections Broad/EME 12 dates, versions initiales non retrouvées. Réforme composition février2019, base juin2019, publication groupée semaine précédente. Pas de jointure BTC ni fit. **103 lots,2123 ajustements,968 synthétiques et350 rapports inchangés**. Réserve fermée.
 
+### 27 décembre 2026 · Grille J+1 marginalisée par phase
+
+- [84 ajustements/rejeux dont48 parité et36 nouveaux](../results/experiments/20261227_d1_phase_marginalized_grid_grammar/REPORT.md). Loi de franchissement exact, tokens fractionnels. MIX100 récent57,864 % vs LAST57,362 (4 réparations/0, borne+0,133),215 mixtes, mais2016 45,421 % vs53,068,2018 inversion365 cas,2019 exact LAST. Invariance utile, pas gain transporté. **104 lots,2207 ajustements/rejeux (34 H+1, 70 J+1/alternatives)**,968 synthétiques,350 rapports lus,49 replays diagnostiques séparés. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
