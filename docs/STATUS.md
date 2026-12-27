@@ -490,6 +490,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [128 ajustements synthétiques, 16 graines](../research/macro/20261227_treasury_curvature_rounding_synthetic/REPORT.md). Courbe affine latente K≡0, arrondie : **65,597 %** moyenne,16/16 graines ≥60 %, 10 ans51,173 %. Petite courbure indépendante brute49,991 %, arrondie65,536 % (16/16), accord sens latent53,002 %. Contre-exemple à une lecture économique automatique, pas preuve de cause Treasury réelle. **102 lots,2075 ajustements marché/associés inchangés ; 968 synthétiques**,330 rapports lus,49 replays diagnostiques séparés. Réserve fermée.
 
+### 27 décembre 2026 · Sensibilité à la phase d'arrondi logarithmique J+1
+
+- [48 ajustements](../results/experiments/20261227_d1_log_grid_phase_sensitivity/REPORT.md). 2018 grille10bp phase0 55,094 % vs LAST44,368,363 bascules pour2 signes courants discordants ; phase0,5 49,473. Fragilité de TRAIN, pas gain d'information. 2020/21 10bpP05 58,116 % (6 réparations/0, borne+0,369) mais P0 57,285 % (2/3) et phase1bp non transportée. Cible exacte inchangée, pas de promotion. **103 lots,2123 ajustements/rejeux (34 H+1, 69 J+1/alternatives)**,968 synthétiques,330 rapports lus,49 replays diagnostiques séparés. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
