@@ -330,6 +330,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [42 ajustements](../results/experiments/20261227_d1_crossed_level_memory/REPORT.md) : 731 jours 2020/21, aucun niveau traversé 240, 1–3 niveaux 305, ≥4 niveaux 186. AGE50,918 %, CROSS50,191 %, MAG49,027 % contre LAST57,362 %. DENSITY 57,373 % en 2019 (borne−0,121) puis47,795 %. Le support commun à 65 jours inverse intégralement LAST 2016 et 2018 vs lot récence, autre témoin d'instabilité du fit. **75 lots, 1241 ajustements/rejeux (27 H+1, 48 J+1/alternatives)**, 840 synthétiques et 150 rapports lus. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Niveaux traversés H+1 BTC/LTC
+
+- [14 ajustements sur 1247 TRAIN/1173 TEST communs](../results/experiments/20261227_h1_crossed_level_btc_ltc/REPORT.md). BTC LAST56,730 %, DENSITY56,869 % (+0,139, borne−0,333), AGE53,617 %. CROSS/MAG/LAG identiques LAST. LTC les cinq bras de niveaux/densité exactement LAST53,674 %, MAG53,769 % sans gain établi. **76 lots, 1255 ajustements/rejeux (28 H+1, 48 J+1/alternatives)**, 840 synthétiques et 150 rapports lus. Aucun 60 % confirmé, réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
