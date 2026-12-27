@@ -62,6 +62,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Six bras verrouillés H1→J1](../results/experiments/20261227_d1_close_anchor_transport/REPORT.md), 731 jours : LAST clôture 57,362 %, ancre 35,067 %. RESID 45,712 % clôture et 65,420 % **sur autre cible d'ancre uniquement** ; pas de score confirmé à 60 % sur la clôture, ni transport du résultat RESID H1. 19 lots, 156 bras/ajustements (7 H+1, 12 J+1). Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Dialecte partagé horaire BTC/LTC
+
+- [16 ajustements inter-actifs H+1](../results/experiments/20261227_h1_shared_dialect_btc_ltc/REPORT.md), 1309 heures DEV : BTC LAST 56,862 %, dialecte EX 54,216 %, POOL 53,798 % ; LTC LAST 53,505 %, dialectes ≤53,392 %. Transfert J1 non généralisé, effectif égal EX ; 206 origines exclues en commun pour volume. Total 20 lots, 172 bras/ajustements (8 H+1, 12 J+1). Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
