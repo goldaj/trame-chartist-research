@@ -1,0 +1,20 @@
+function run(raw){
+const A=(x,m)=>{if(!x)throw Error(m)};
+let h=0xcbf29ce484222325n;for(let i=0;i<raw.length;i++)h=((h^BigInt(raw.charCodeAt(i)))*0x100000001b3n)&0xffffffffffffffffn;A(h.toString(16)==="8bc16902c74ab2e0","hash");
+const rows=raw.trimEnd().split("\n").slice(1).map(l=>{let a=l.split(",");return {d:Date.parse(a[0].replace(" ","T")),c:+a[4]}});A(rows.length===3653&&rows[0].d===Date.UTC(2012,0,1)&&rows.at(-1).d===Date.UTC(2021,11,31),"dates");A(rows.every((r,i)=>r.c>0&&(!i||r.d-rows[i-1].d===86400000)),"grid");
+
+const bin=n=>n===0?0:n<4?1:2;
+function feature(r,t){let a=r[t-1].c,b=r[t].c,lo=Math.min(a,b),hi=Math.max(a,b),hit=[],lag=0,dens=0;for(let i=2;i<=33;i++){let x=r[t-i].c;if(lo<x&&x<hi)hit.push(i);if(Math.abs(x/a-1)<.01)dens++;}for(let i=34;i<=65;i++){let x=r[t-i].c;if(lo<x&&x<hi)lag++;}return {s:+(b>a),c:bin(hit.length),a:hit.length===0?0:hit[0]<=8?1:2,m:Math.abs(Math.log(b/a)),lag:bin(lag),dens:bin(dens)}}
+let fixture=Array.from({length:67},()=>({c:9}));fixture[64].c=10;fixture[65].c=15;fixture[63].c=12;fixture[55].c=13;fixture[53].c=15;let fx=feature(fixture,65);A(fx.c===1&&fx.a===1&&fx.lag===0,"fixture crossing");let scaled=fixture.map(x=>({c:x.c*3}));A(JSON.stringify([fx.s,fx.c,fx.a,fx.lag,fx.dens])===JSON.stringify((()=>{let x=feature(scaled,65);return[x.s,x.c,x.a,x.lag,x.dens]})()),"scale");
+let rev=fixture.map(x=>({...x}));[rev[64],rev[65]]=[rev[65],rev[64]];let fr=feature(rev,65);A(fr.c===fx.c&&fr.a===fx.a&&fr.lag===fx.lag&&fr.s!==fx.s,"reverse");fixture[66].c=1e9;A(JSON.stringify(fx)===JSON.stringify(feature(fixture,65)),"future");
+let cases=[];for(let t=65;t<rows.length-1;t++)cases.push({...feature(rows,t),y:+(rows[t+1].c>rows[t].c),d:rows[t+1].d});
+const names=["LAST","MAG","CROSS","AGE","CROSS-AGE","LAG","DENSITY"],sizes=[2,6,6,6,18,6,6];
+function keys(x,q){let mag=+(x.m>=q[0])+(x.m>=q[1]);return [x.s,x.s*3+mag,x.s*3+x.c,x.s*3+x.a,x.s*9+x.c*3+x.a,x.s*3+x.lag,x.s*3+x.dens]}
+function fit(tr,q){let f=names.map((_,j)=>[0,1].map(()=>Array(sizes[j]).fill(.5)));for(let x of tr)keys(x,q).forEach((k,j)=>f[j][x.y][k]++);return f.map(pair=>pair.map(a=>{let s=a.reduce((a,b)=>a+b,0);return a.map(v=>v/s)}))}
+let windows=[];
+for(const [lo,hi] of [[2015,2016],[2016,2017],[2017,2018],[2018,2019],[2019,2020],[2020,2022]]){let tr=cases.filter(x=>x.d<Date.UTC(lo,0,1)),te=cases.filter(x=>x.d>=Date.UTC(lo,0,1)&&x.d<Date.UTC(hi,0,1)),y=te.map(x=>x.y),mag=tr.map(x=>x.m).sort((a,b)=>a-b),q=[mag[Math.floor(mag.length/3)],mag[Math.floor(2*mag.length/3)]],f=fit(tr,q);A(tr.at(-1).d<te[0].d,"split");let pp=te.map(x=>keys(x,q).map((k,j)=>+(f[j][1][k]>f[j][0][k]))),dec=names.map((_,j)=>pp.map(x=>x[j]));let ix=te.map((_,i)=>i),ba=(d,ix)=>{let n=[0,0],k=[0,0];for(let i of ix){n[y[i]]++;k[y[i]]+=d[i]}return(k[0]/n[0]+k[1]/n[1])/2};let seed=20261227+lo;function rng(){seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return(seed>>>0)/4294967296}let boots=Array.from({length:1000},()=>{let ix=[];while(ix.length<te.length){let j=Math.floor(rng()*te.length);for(let z=0;z<30&&ix.length<te.length;z++)ix.push((j+z)%te.length)}return ix});
+function cmp(d,b){let delta=d.map((v,i)=>+(v===y[i])-+(b[i]===y[i])),bt=boots.map(ii=>ba(delta,ii)).filter(Number.isFinite).sort((a,b)=>a-b);return{delta:ba(delta,ix),lower:bt[Math.floor(bt.length*.05)],flips:d.filter((v,i)=>v!==b[i]).length,repairs:delta.filter(v=>v===1).length,harms:delta.filter(v=>v===-1).length}}
+let results=dec.map((d,j)=>({name:names[j],ba:ba(d.map((v,i)=>+(v===y[i])),ix),vsLAST:cmp(d,dec[0]),vsMAG:cmp(d,dec[1])}));windows.push({lo,hi,train:tr.length,test:te.length,crossBins:[0,1,2].map(c=>te.filter(x=>x.c===c).length),ageBins:[0,1,2].map(a=>te.filter(x=>x.a===a).length),results});}
+return {fixtures:"PASS",data_fnv1a64:h.toString(16),windows}
+}
+if(typeof require!=="undefined"&&require.main===module)console.log(JSON.stringify(run(require("fs").readFileSync(process.argv[2],"utf8")),null,2));

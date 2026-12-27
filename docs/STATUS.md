@@ -326,6 +326,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [18 experts, 13 signatures distinctes OOF](../results/experiments/20261227_meta_d1_oof_expert_coverage/REPORT.md), 108 ajustements/rejeux et 56 diagnostics de bibliothèques. Parmi les 3 experts sélectionnés uniquement sur OOF, couverture oracle 92,900 % (2020 93,393 ; 2021 92,368) contre sélection par BA 80,037 % et hasard moyen 83,920 %. Bibliothèque complète 95,281 % oracle, vote 52,193 % ; vote COVER3 50,850 % contre LAST 57,362 %. Complémentarité transférable dans ce diagnostic, pas de choix causal. **74 lots marché/associés, 1199 ajustements/rejeux** (27 H+1, 47 J+1/alternatives), 840 synthétiques et 150 rapports lus à part. Aucun 60 % confirmé, réserve fermée.
 
+### 27 décembre 2026 · Niveaux traversés J+1
+
+- [42 ajustements](../results/experiments/20261227_d1_crossed_level_memory/REPORT.md) : 731 jours 2020/21, aucun niveau traversé 240, 1–3 niveaux 305, ≥4 niveaux 186. AGE50,918 %, CROSS50,191 %, MAG49,027 % contre LAST57,362 %. DENSITY 57,373 % en 2019 (borne−0,121) puis47,795 %. Le support commun à 65 jours inverse intégralement LAST 2016 et 2018 vs lot récence, autre témoin d'instabilité du fit. **75 lots, 1241 ajustements/rejeux (27 H+1, 48 J+1/alternatives)**, 840 synthétiques et 150 rapports lus. Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
