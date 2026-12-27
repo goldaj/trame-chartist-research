@@ -710,6 +710,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [48 ajustements/rejeux](../results/experiments/20261227_d1_peer_count_ordinal_pooling/REPORT.md) : BTC récent MONO-TRAIN, MONO-DOWN et PERM-TRAIN exactement COUNT59,011 %. NLL gain ordre réel .007362 borne+.000546 et permuté .007272 borne+.000236, aucun changement de direction. ETH récent gain vs COUNT mais non transporté. Total 127 lots et 3063 ajustements/rejeux (44 H+1, 83 J+1/autres), aucun 60 % confirmé.
 
+### 27 décembre · Dépendance observée H+1
+
+[8 rejeux à parité](../research/glass_ceiling/20261227_h1_centroid_dependence_diagnostic/REPORT.md) : LAST SE iid 0,924 pp vs HAC24 0,900/HAC168 0,885, aucune inflation observée sur ce lot ; n_eff estimé ne mesure pas indépendance réelle. W-CROSS deux repairs, bornes gain 0 aux blocs1/24/168, absolues54,529–54,797 %. Sparse delta et score absolu diffèrent. 127 lots et 3063 ajustements marché inchangés.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.

@@ -1,0 +1,430 @@
+{
+  "parity": true,
+  "diagnostics": [
+    {
+      "name": "LAST",
+      "absolute_hac": [
+        {
+          "lag": 24,
+          "iid_se": 0.009241088130746415,
+          "hac_se": 0.008997700369585065,
+          "variance_ratio": 0.9480185369409023,
+          "effective_n": 3042.134607732658
+        },
+        {
+          "lag": 168,
+          "iid_se": 0.009241088130746415,
+          "hac_se": 0.008846715075794525,
+          "variance_ratio": 0.9164691626827168,
+          "effective_n": 3146.8598371142857
+        }
+      ],
+      "delta_hac": [
+        {
+          "lag": 24,
+          "iid_se": 0,
+          "hac_se": 0,
+          "variance_ratio": null,
+          "effective_n": null
+        },
+        {
+          "lag": 168,
+          "iid_se": 0,
+          "hac_se": 0,
+          "variance_ratio": null,
+          "effective_n": null
+        }
+      ],
+      "sensitivity": [
+        {
+          "block": 1,
+          "absolute_lower": 0.5446541425818883,
+          "delta_lower": 0
+        },
+        {
+          "block": 24,
+          "absolute_lower": 0.5451355201355201,
+          "delta_lower": 0
+        },
+        {
+          "block": 168,
+          "absolute_lower": 0.5470670219603255,
+          "delta_lower": 0
+        }
+      ]
+    },
+    {
+      "name": "W-CROSS",
+      "absolute_hac": [
+        {
+          "lag": 24,
+          "iid_se": 0.009239488518136503,
+          "hac_se": 0.008967359250738062,
+          "variance_ratio": 0.9419617707939169,
+          "effective_n": 3061.695378114197
+        },
+        {
+          "lag": 168,
+          "iid_se": 0.009239488518136503,
+          "hac_se": 0.008722179052581986,
+          "variance_ratio": 0.891156820654939,
+          "effective_n": 3236.2429744749734
+        }
+      ],
+      "delta_hac": [
+        {
+          "lag": 24,
+          "iid_se": 0.0004906534815801865,
+          "hac_se": 0.00048657345475816555,
+          "variance_ratio": 0.98343815644972,
+          "effective_n": 2932.568744751007
+        },
+        {
+          "lag": 168,
+          "iid_se": 0.0004906534815801865,
+          "hac_se": 0.00046306715146944143,
+          "variance_ratio": 0.8907137969300549,
+          "effective_n": 3237.8526188098017
+        }
+      ],
+      "sensitivity": [
+        {
+          "block": 1,
+          "absolute_lower": 0.5452930407603188,
+          "delta_lower": 0
+        },
+        {
+          "block": 24,
+          "absolute_lower": 0.5456855869602563,
+          "delta_lower": 0
+        },
+        {
+          "block": 168,
+          "absolute_lower": 0.5479732058116321,
+          "delta_lower": 0
+        }
+      ]
+    },
+    {
+      "name": "E-CROSS",
+      "absolute_hac": [
+        {
+          "lag": 24,
+          "iid_se": 0.009242227608178466,
+          "hac_se": 0.00899883046434033,
+          "variance_ratio": 0.9480228833186,
+          "effective_n": 3042.120660531335
+        },
+        {
+          "lag": 168,
+          "iid_se": 0.009242227608178466,
+          "hac_se": 0.008941097949387798,
+          "variance_ratio": 0.9358977125708706,
+          "effective_n": 3081.533335601149
+        }
+      ],
+      "delta_hac": [
+        {
+          "lag": 24,
+          "iid_se": 0.0004780975628294196,
+          "hac_se": 0.00047377746150729276,
+          "variance_ratio": 0.9820096006102146,
+          "effective_n": 2936.8348315616267
+        },
+        {
+          "lag": 168,
+          "iid_se": 0.0004780975628294196,
+          "hac_se": 0.0005210470742899137,
+          "variance_ratio": 1.1877385806710714,
+          "effective_n": 2428.143740494261
+        }
+      ],
+      "sensitivity": [
+        {
+          "block": 1,
+          "absolute_lower": 0.5437658812658812,
+          "delta_lower": -0.001384083044982699
+        },
+        {
+          "block": 24,
+          "absolute_lower": 0.544360827375978,
+          "delta_lower": -0.0013774104683195593
+        },
+        {
+          "block": 168,
+          "absolute_lower": 0.5462770462770463,
+          "delta_lower": -0.0016812373907195697
+        }
+      ]
+    }
+  ],
+  "fixtures": "PASS",
+  "train": 8738,
+  "test": 2884,
+  "blocks": [
+    1442,
+    1442
+  ],
+  "w_count": 1337,
+  "discordE": 144,
+  "discordREV": 206,
+  "discordROT": 152,
+  "results": [
+    {
+      "name": "LAST",
+      "ba": 0.5603267073069793,
+      "vsLAST": {
+        "delta": 0,
+        "lower": 0,
+        "flips": 0,
+        "repairs": 0,
+        "harms": 0
+      },
+      "vsE": {
+        "delta": 0,
+        "lower": 0,
+        "flips": 0,
+        "repairs": 0,
+        "harms": 0
+      },
+      "vsREV": {
+        "delta": 0,
+        "lower": 0,
+        "flips": 0,
+        "repairs": 0,
+        "harms": 0
+      },
+      "vsECROSS": {
+        "delta": 0.0006765899864682003,
+        "lower": 0,
+        "flips": 2,
+        "repairs": 2,
+        "harms": 0
+      }
+    },
+    {
+      "name": "E",
+      "ba": 0.5603267073069793,
+      "vsLAST": {
+        "delta": 0,
+        "lower": 0,
+        "flips": 0,
+        "repairs": 0,
+        "harms": 0
+      },
+      "vsE": {
+        "delta": 0,
+        "lower": 0,
+        "flips": 0,
+        "repairs": 0,
+        "harms": 0
+      },
+      "vsREV": {
+        "delta": 0,
+        "lower": 0,
+        "flips": 0,
+        "repairs": 0,
+        "harms": 0
+      },
+      "vsECROSS": {
+        "delta": 0.0006765899864682003,
+        "lower": 0,
+        "flips": 2,
+        "repairs": 2,
+        "harms": 0
+      }
+    },
+    {
+      "name": "W",
+      "ba": 0.5603267073069793,
+      "vsLAST": {
+        "delta": 0,
+        "lower": 0,
+        "flips": 0,
+        "repairs": 0,
+        "harms": 0
+      },
+      "vsE": {
+        "delta": 0,
+        "lower": 0,
+        "flips": 0,
+        "repairs": 0,
+        "harms": 0
+      },
+      "vsREV": {
+        "delta": 0,
+        "lower": 0,
+        "flips": 0,
+        "repairs": 0,
+        "harms": 0
+      },
+      "vsECROSS": {
+        "delta": 0.0006765899864682003,
+        "lower": 0,
+        "flips": 2,
+        "repairs": 2,
+        "harms": 0
+      }
+    },
+    {
+      "name": "REV",
+      "ba": 0.5603267073069793,
+      "vsLAST": {
+        "delta": 0,
+        "lower": 0,
+        "flips": 0,
+        "repairs": 0,
+        "harms": 0
+      },
+      "vsE": {
+        "delta": 0,
+        "lower": 0,
+        "flips": 0,
+        "repairs": 0,
+        "harms": 0
+      },
+      "vsREV": {
+        "delta": 0,
+        "lower": 0,
+        "flips": 0,
+        "repairs": 0,
+        "harms": 0
+      },
+      "vsECROSS": {
+        "delta": 0.0006765899864682003,
+        "lower": 0,
+        "flips": 2,
+        "repairs": 2,
+        "harms": 0
+      }
+    },
+    {
+      "name": "ROT",
+      "ba": 0.5603267073069793,
+      "vsLAST": {
+        "delta": 0,
+        "lower": 0,
+        "flips": 0,
+        "repairs": 0,
+        "harms": 0
+      },
+      "vsE": {
+        "delta": 0,
+        "lower": 0,
+        "flips": 0,
+        "repairs": 0,
+        "harms": 0
+      },
+      "vsREV": {
+        "delta": 0,
+        "lower": 0,
+        "flips": 0,
+        "repairs": 0,
+        "harms": 0
+      },
+      "vsECROSS": {
+        "delta": 0.0006765899864682003,
+        "lower": 0,
+        "flips": 2,
+        "repairs": 2,
+        "harms": 0
+      }
+    },
+    {
+      "name": "BOTH",
+      "ba": 0.5603267073069793,
+      "vsLAST": {
+        "delta": 0,
+        "lower": 0,
+        "flips": 0,
+        "repairs": 0,
+        "harms": 0
+      },
+      "vsE": {
+        "delta": 0,
+        "lower": 0,
+        "flips": 0,
+        "repairs": 0,
+        "harms": 0
+      },
+      "vsREV": {
+        "delta": 0,
+        "lower": 0,
+        "flips": 0,
+        "repairs": 0,
+        "harms": 0
+      },
+      "vsECROSS": {
+        "delta": 0.0006765899864682003,
+        "lower": 0,
+        "flips": 2,
+        "repairs": 2,
+        "harms": 0
+      }
+    },
+    {
+      "name": "W-CROSS",
+      "ba": 0.5610206210768849,
+      "vsLAST": {
+        "delta": 0.0006939137699055085,
+        "lower": 0,
+        "flips": 2,
+        "repairs": 2,
+        "harms": 0
+      },
+      "vsE": {
+        "delta": 0.0006939137699055085,
+        "lower": 0,
+        "flips": 2,
+        "repairs": 2,
+        "harms": 0
+      },
+      "vsREV": {
+        "delta": 0.0006939137699055085,
+        "lower": 0,
+        "flips": 2,
+        "repairs": 2,
+        "harms": 0
+      },
+      "vsECROSS": {
+        "delta": 0.0013705037563737086,
+        "lower": 0.00034129692832764505,
+        "flips": 4,
+        "repairs": 4,
+        "harms": 0
+      }
+    },
+    {
+      "name": "E-CROSS",
+      "ba": 0.5596501173205112,
+      "vsLAST": {
+        "delta": -0.0006765899864682003,
+        "lower": -0.001402524544179523,
+        "flips": 2,
+        "repairs": 0,
+        "harms": 2
+      },
+      "vsE": {
+        "delta": -0.0006765899864682003,
+        "lower": -0.001402524544179523,
+        "flips": 2,
+        "repairs": 0,
+        "harms": 2
+      },
+      "vsREV": {
+        "delta": -0.0006765899864682003,
+        "lower": -0.001402524544179523,
+        "flips": 2,
+        "repairs": 0,
+        "harms": 2
+      },
+      "vsECROSS": {
+        "delta": 0,
+        "lower": 0,
+        "flips": 0,
+        "repairs": 0,
+        "harms": 0
+      }
+    }
+  ]
+}
