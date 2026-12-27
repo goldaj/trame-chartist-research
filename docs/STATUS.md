@@ -1006,6 +1006,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [115600 masques, 2414916 actions exactes](../research/glass_ceiling/20261227_activation_support_upper_bound/REPORT.md) : ΔBA≤½Σ min(a_k,e_k)/n_k si aucune modification hors masque. Minimum de réparations parfaites pour60 : COUNT J1 7, H1 72/42. Filtre de faisabilité TRAIN, pas de signal prouvé. Total marché **162 lots, 4454 ajustements**, 968 synthétiques précédents, 930 rapports.
 
+### 27 décembre 2026 · Relecture historique 045
+
+- [Positions 881–900](../research/glass_ceiling/historical_report_review_20261227/batch_045.md) : PAUSE préfit PHASECONSENSUS, champs redondants par fermeture SOLOQUANT/CRITICALPAIR, JOINCERT rare dynamique, Helly alias exact code plus simple, ROUTESHAPE choix non appris. **950 rapports (50+900), 1071 restants.** 162 lots et 4454 ajustements inchangés.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
