@@ -938,6 +938,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [16 rejeux de routeurs](../results/experiments/20261227_h1_training_menu_latent_share/REPORT.md), 42/42 scores base reproduits. SHARE0 54,765/56,844 vs LAST54,903/57,119 ; SHARE168 54,037/56,156, HARD168 52,838/54,009. Aucun gain BA ou NLL équilibrée ; oracle proche99 % non causal. **152 lots, 4022 ajustements (53 H+1, 99 autres), 968 synthétiques précédents, 850 rapports**, aucune promotion.
 
+### 27 décembre 2026 · Transport du filtre latent COUNT autres cibles
+
+- [99 rejeux](../results/experiments/20261227_world_d1_count_latent_regime_transport/REPORT.md), ETH SOFT0 57,730 vs LAST55,271 borne+.129 pp mais OLD57,591, NLL meilleure OLD ; XRP SOFT0 58,096 borne négative ; LTC filtres sous OLD54,710. SOFT30 BTC proche60 non transporté. **153 lots, 4121 ajustements/rejeux (53 H+1, 100 autres), 968 synthétiques précédents, 850 rapports**, aucune promotion.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
