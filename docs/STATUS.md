@@ -426,6 +426,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [8 ajustements, 308 états légaux sur1200](../results/experiments/20261227_world_d1_rank_sign_coherence/REPORT.md). Produit conditionnel 32,439 % masse impossible ; SIGNLOCK zéro, NLL5,620→5,065 (borne gain+.506) et BTC exactement57,515 %, 0 bascule. Masque sans verrou +0,012pp borne−2,026. Token complet top1 très faible et NLL statique meilleure. **94 lots,1789 ajustements/rejeux (31 H+1, 63 J+1/alternatives)**, 840 synthétiques et230 rapports lus. Réserve fermée.
 
+### 27 décembre 2026 · Transport H+1 de la surprise
+
+- [7 ajustements 8385/2908](../results/experiments/20261227_h1_preq_surprisal_transport/REPORT.md). Six bras LAST/Q0/Q1/Q4/Q8/DIFF exact LAST55,974 % (0 bascule). SUPPORT possède 1083 origines ≥50 occurrences et change567 décisions, 54,161 % (263/304, borne−3,020). Feedback ne donne pas gain. **95 lots,1796 ajustements/rejeux (32 H+1, 63 J+1/alternatives)**, 840 synthétiques et230 rapports lus. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
