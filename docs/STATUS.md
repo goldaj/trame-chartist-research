@@ -390,6 +390,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [12 ajustements, 2 fenêtres, cible macro alternative](../results/experiments/20261227_world_treasury_ternary_consistency/REPORT.md). 13 états réalisables sur27, produit indépendant WORLD alloue33,321/33,995 % aux états impossibles. Masque légal gagne0,405/0,416 nats avec bornes positives, mais signe écart récent48,451 % vs47,840 % (borne−2,200), NLL joint statique meilleure que conditionnelle. **87 lots, 1595 ajustements/rejeux (30 H+1, 57 J+1/alternatives)**, 840 synthétiques et210 rapports lus. Pas de jointure BTC, réserve fermée.
 
+### 27 décembre 2026 · Quotient symbolique par symétrie
+
+- [54 ajustements](../results/experiments/20261227_grammar_d1_symmetry_quotient/REPORT.md). 256 mots×2 alphabets, normalisation et involutions exactes. 2020/21 SIGN-FLIP50,532 %, MAG-REVERSE53,489 %, LAST57,362 %. MAG-FLIP 2019 bat son FREE faible (borne+0,241) mais non LAST et pas de transfert. **88 lots,1649 ajustements/rejeux (30 H+1, 58 J+1/alternatives)**, 840 synthétiques et210 rapports lus. Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
