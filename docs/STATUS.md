@@ -394,6 +394,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [54 ajustements](../results/experiments/20261227_grammar_d1_symmetry_quotient/REPORT.md). 256 mots×2 alphabets, normalisation et involutions exactes. 2020/21 SIGN-FLIP50,532 %, MAG-REVERSE53,489 %, LAST57,362 %. MAG-FLIP 2019 bat son FREE faible (borne+0,241) mais non LAST et pas de transfert. **88 lots,1649 ajustements/rejeux (30 H+1, 58 J+1/alternatives)**, 840 synthétiques et210 rapports lus. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Token des ordres relatifs multi-actifs
+
+- [10 ajustements](../results/experiments/20261227_world_d1_crossasset_rank_token/REPORT.md), 727/731 jours. 75 ordres faibles possibles sur729, 24 stricts observés. Produit conditionnel 182/731 top1 incohérents (62,008 % masse), masque0, gain NLL0,968. Meilleur NLL masque statique3,171. BTC LAST-RANK57,950 % vs57,362 (90/82, borne−2,882) : aucun gain établi. **89 lots,1659 ajustements/rejeux (30 H+1, 59 J+1/alternatives)**, 840 synthétiques et210 rapports lus. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
