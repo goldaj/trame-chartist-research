@@ -1085,6 +1085,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 27 décembre 2026 · Semaine achevée et préfixe J+1
 - [48 ajustements](../results/experiments/20261227_d1_completed_week_clock/REPORT.md),76 fixtures,104 clôtures semaine nouvelles sur731,242 tokens discordants vs ROLL7. WEEK53,243 vs LAST57,362 %, borne−6,664 pp ; préfixe44,995 %. Pas de transport. **179 lots,5410 ajustements (60 H+1,119 autres),968 synthétiques précédents,1070 rapports**, réserve fermée.
 
+- [20 autres rapports (positions 1021–1040)](../research/glass_ceiling/historical_report_review_20261227/batch_052.md) : horloges vérification/antécédents/agrégation, bascules de règles sans gain, unanimité rare même paquets mélangés, origine/cible inter-place, H15 décalage fixe non vintage. **1090 rapports lus (50 reprise +1040 historiques),931 chemins restent ; 179 lots/5410 ajustements,968 synthétiques précédents inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
