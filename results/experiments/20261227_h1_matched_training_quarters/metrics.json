@@ -1,0 +1,1396 @@
+{
+  "fixtures": "PASS",
+  "hashes": {
+    "2018-01": "007da2f49530adc43801bb53ea8965a80b2ec1e8cd6bd140a719bc86e8233d31",
+    "2018-02": "ebbca787208c4243d878d4e07c41ac4556ea3e5f58fa42bfc12672482a2e27be",
+    "2018-03": "74b794d2f2221925d3f62094b67de75989acd02a9094a027d7e69e253e35de0d",
+    "2018-04": "4922175b5b1702a71f4a15753ffe638d163f737c5878f7a9d2fe8923112d28d4",
+    "2018-05": "f8cd754629a336a713d871d752b9cd574d7871d8991c61d2ae4d73a7c205b5b9",
+    "2018-06": "cbbfcf080e1476ee9d88694774363b3b4ef428dec42e31102ca64ea3c5b4c31a",
+    "2018-07": "04a693658b7e06e172afebf06f31444c853688a0dd93193a05913c52f40d50fe",
+    "2018-08": "44512d29913715dbe653215516c27f162e7417f81450d0a96f3a47eeb6ff091b",
+    "2018-09": "262158769c85b18d66631cd40c3226fcedb4cdf5e1033b967f79f3d542d4da77",
+    "2018-10": "afe267689c5e5fe8dc683054a181439ffa6fb6730b26336bd9a3d48b5ed8d025",
+    "2018-11": "26956a649a77f091cf508f07c6c2640f3c640b78bf9730ae4aabef67a2d941da",
+    "2018-12": "a0cf4660c1a27fb54e7418bc72b32dcf226f91fee1b20d4af1e128a01bddfc15",
+    "2019-08": "221616f07d96e6a377e2e45422ede816bef930b075652a043e9f7523b99fb121",
+    "2019-09": "5d8dd5bac7ca82534f7de3f4303922843397bb3f8db2d7882eaed4d381f6cd2d",
+    "2019-11": "5fe3f9dbb257dd5e33e3a9a0f1f8c162dea3fd08bb4dad882d5bfb78e53997fd",
+    "2019-12": "ff3a4e886c00c7b72d98a1ff74a7656996a416a27ceb50e6e33fc882a3e84d79"
+  },
+  "n": 2148,
+  "quarter_counts": [
+    2151,
+    2184,
+    2208,
+    2208
+  ],
+  "train": [
+    {
+      "menu": "FULL",
+      "model": "LAST",
+      "n": 8751,
+      "support": 2
+    },
+    {
+      "menu": "FULL",
+      "model": "BAG",
+      "n": 8751,
+      "support": 9
+    },
+    {
+      "menu": "FULL",
+      "model": "WORD",
+      "n": 8751,
+      "support": 256
+    },
+    {
+      "menu": "Q1",
+      "model": "LAST",
+      "n": 2148,
+      "support": 2
+    },
+    {
+      "menu": "Q1",
+      "model": "BAG",
+      "n": 2148,
+      "support": 8
+    },
+    {
+      "menu": "Q1",
+      "model": "WORD",
+      "n": 2148,
+      "support": 255
+    },
+    {
+      "menu": "Q2",
+      "model": "LAST",
+      "n": 2148,
+      "support": 2
+    },
+    {
+      "menu": "Q2",
+      "model": "BAG",
+      "n": 2148,
+      "support": 8
+    },
+    {
+      "menu": "Q2",
+      "model": "WORD",
+      "n": 2148,
+      "support": 254
+    },
+    {
+      "menu": "Q3",
+      "model": "LAST",
+      "n": 2148,
+      "support": 2
+    },
+    {
+      "menu": "Q3",
+      "model": "BAG",
+      "n": 2148,
+      "support": 9
+    },
+    {
+      "menu": "Q3",
+      "model": "WORD",
+      "n": 2148,
+      "support": 256
+    },
+    {
+      "menu": "Q4",
+      "model": "LAST",
+      "n": 2148,
+      "support": 2
+    },
+    {
+      "menu": "Q4",
+      "model": "BAG",
+      "n": 2148,
+      "support": 7
+    },
+    {
+      "menu": "Q4",
+      "model": "WORD",
+      "n": 2148,
+      "support": 253
+    },
+    {
+      "menu": "MIX",
+      "model": "LAST",
+      "n": 2148,
+      "support": 2
+    },
+    {
+      "menu": "MIX",
+      "model": "BAG",
+      "n": 2148,
+      "support": 8
+    },
+    {
+      "menu": "MIX",
+      "model": "WORD",
+      "n": 2148,
+      "support": 253
+    },
+    {
+      "menu": "RANDOM",
+      "model": "LAST",
+      "n": 2148,
+      "support": 2
+    },
+    {
+      "menu": "RANDOM",
+      "model": "BAG",
+      "n": 2148,
+      "support": 7
+    },
+    {
+      "menu": "RANDOM",
+      "model": "WORD",
+      "n": 2148,
+      "support": 253
+    }
+  ],
+  "windows": [
+    {
+      "classes": [
+        751,
+        704
+      ],
+      "n": 1455,
+      "name": "2019AugSep",
+      "results": [
+        {
+          "ba": 0.5490264874107251,
+          "menu": "FULL",
+          "model": "LAST",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.513155754448614,
+          "menu": "FULL",
+          "model": "BAG",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.03587073296211112,
+            "harms": [
+              98,
+              194
+            ],
+            "lower": -0.06089324330455034,
+            "repairs": [
+              170,
+              76
+            ]
+          }
+        },
+        {
+          "ba": 0.5411714305168865,
+          "menu": "FULL",
+          "model": "WORD",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.007855056893838518,
+            "harms": [
+              111,
+              79
+            ],
+            "lower": -0.027680348848232058,
+            "repairs": [
+              80,
+              97
+            ]
+          }
+        },
+        {
+          "ba": 0.5490264874107251,
+          "menu": "Q1",
+          "model": "LAST",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5231897243069846,
+          "menu": "Q1",
+          "model": "BAG",
+          "vsFULL": {
+            "delta": 0.010033969858370656,
+            "harms": [
+              218,
+              168
+            ],
+            "lower": -0.028203553203553205,
+            "repairs": [
+              184,
+              214
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.02583676310374047,
+            "harms": [
+              133,
+              191
+            ],
+            "lower": -0.05697372725958503,
+            "repairs": [
+              171,
+              119
+            ]
+          }
+        },
+        {
+          "ba": 0.5403675780777145,
+          "menu": "Q1",
+          "model": "WORD",
+          "vsFULL": {
+            "delta": -0.000803852439172012,
+            "harms": [
+              77,
+              150
+            ],
+            "lower": -0.024133216337553,
+            "repairs": [
+              159,
+              72
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.008658909333010528,
+            "harms": [
+              115,
+              170
+            ],
+            "lower": -0.035922306228890644,
+            "repairs": [
+              166,
+              110
+            ]
+          }
+        },
+        {
+          "ba": 0.5490264874107251,
+          "menu": "Q2",
+          "model": "LAST",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.513155754448614,
+          "menu": "Q2",
+          "model": "BAG",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.03587073296211112,
+            "harms": [
+              98,
+              194
+            ],
+            "lower": -0.06089324330455034,
+            "repairs": [
+              170,
+              76
+            ]
+          }
+        },
+        {
+          "ba": 0.5170255946616633,
+          "menu": "Q2",
+          "model": "WORD",
+          "vsFULL": {
+            "delta": -0.02414583585522334,
+            "harms": [
+              124,
+              102
+            ],
+            "lower": -0.049733201356179035,
+            "repairs": [
+              92,
+              98
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.03200089274906186,
+            "harms": [
+              152,
+              108
+            ],
+            "lower": -0.05645390070921986,
+            "repairs": [
+              89,
+              122
+            ]
+          }
+        },
+        {
+          "ba": 0.5490264874107251,
+          "menu": "Q3",
+          "model": "LAST",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.513155754448614,
+          "menu": "Q3",
+          "model": "BAG",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.03587073296211112,
+            "harms": [
+              98,
+              194
+            ],
+            "lower": -0.06089324330455034,
+            "repairs": [
+              170,
+              76
+            ]
+          }
+        },
+        {
+          "ba": 0.5100963866360005,
+          "menu": "Q3",
+          "model": "WORD",
+          "vsFULL": {
+            "delta": -0.031075043880886093,
+            "harms": [
+              88,
+              153
+            ],
+            "lower": -0.05641909272485171,
+            "repairs": [
+              132,
+              68
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.03893010077472461,
+            "harms": [
+              147,
+              184
+            ],
+            "lower": -0.07042926840329085,
+            "repairs": [
+              160,
+              117
+            ]
+          }
+        },
+        {
+          "ba": 0.5490264874107251,
+          "menu": "Q4",
+          "model": "LAST",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.513155754448614,
+          "menu": "Q4",
+          "model": "BAG",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.03587073296211112,
+            "harms": [
+              98,
+              194
+            ],
+            "lower": -0.06089324330455034,
+            "repairs": [
+              170,
+              76
+            ]
+          }
+        },
+        {
+          "ba": 0.5083250741435662,
+          "menu": "Q4",
+          "model": "WORD",
+          "vsFULL": {
+            "delta": -0.03284635637332042,
+            "harms": [
+              127,
+              113
+            ],
+            "lower": -0.054952558941920644,
+            "repairs": [
+              99,
+              93
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.04070141326715894,
+            "harms": [
+              173,
+              122
+            ],
+            "lower": -0.06898507327253754,
+            "repairs": [
+              114,
+              120
+            ]
+          }
+        },
+        {
+          "ba": 0.5490264874107251,
+          "menu": "MIX",
+          "model": "LAST",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5131113061372715,
+          "menu": "MIX",
+          "model": "BAG",
+          "vsFULL": {
+            "delta": -0.00004444831134245246,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": -0.0002461188943581978,
+            "repairs": [
+              1,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.03591518127345358,
+            "harms": [
+              98,
+              195
+            ],
+            "lower": -0.06090168861066694,
+            "repairs": [
+              171,
+              76
+            ]
+          }
+        },
+        {
+          "ba": 0.516398589759109,
+          "menu": "MIX",
+          "model": "WORD",
+          "vsFULL": {
+            "delta": -0.02477284075777751,
+            "harms": [
+              95,
+              163
+            ],
+            "lower": -0.04851691151736884,
+            "repairs": [
+              157,
+              70
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.03262789765161603,
+            "harms": [
+              124,
+              167
+            ],
+            "lower": -0.05804032163554776,
+            "repairs": [
+              155,
+              92
+            ]
+          }
+        },
+        {
+          "ba": 0.5490264874107251,
+          "menu": "RANDOM",
+          "model": "LAST",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.513155754448614,
+          "menu": "RANDOM",
+          "model": "BAG",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.03587073296211112,
+            "harms": [
+              98,
+              194
+            ],
+            "lower": -0.06089324330455034,
+            "repairs": [
+              170,
+              76
+            ]
+          }
+        },
+        {
+          "ba": 0.5102770170076262,
+          "menu": "RANDOM",
+          "model": "WORD",
+          "vsFULL": {
+            "delta": -0.030894413509260383,
+            "harms": [
+              113,
+              131
+            ],
+            "lower": -0.05227643538269932,
+            "repairs": [
+              105,
+              95
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0387494704030989,
+            "harms": [
+              145,
+              137
+            ],
+            "lower": -0.06184881317244429,
+            "repairs": [
+              106,
+              119
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "classes": [
+        735,
+        720
+      ],
+      "n": 1455,
+      "name": "2019NovDec",
+      "results": [
+        {
+          "ba": 0.571187641723356,
+          "menu": "FULL",
+          "model": "LAST",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5441468253968254,
+          "menu": "FULL",
+          "model": "BAG",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.027040816326530603,
+            "harms": [
+              92,
+              192
+            ],
+            "lower": -0.04963144963144962,
+            "repairs": [
+              187,
+              60
+            ]
+          }
+        },
+        {
+          "ba": 0.5372448979591837,
+          "menu": "FULL",
+          "model": "WORD",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.033942743764172334,
+            "harms": [
+              111,
+              87
+            ],
+            "lower": -0.05229908512736796,
+            "repairs": [
+              56,
+              92
+            ]
+          }
+        },
+        {
+          "ba": 0.571187641723356,
+          "menu": "Q1",
+          "model": "LAST",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5271825396825397,
+          "menu": "Q1",
+          "model": "BAG",
+          "vsFULL": {
+            "delta": -0.016964285714285716,
+            "harms": [
+              245,
+              203
+            ],
+            "lower": -0.05425824175824176,
+            "repairs": [
+              168,
+              254
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.04400510204081633,
+            "harms": [
+              143,
+              219
+            ],
+            "lower": -0.0712015629841812,
+            "repairs": [
+              161,
+              138
+            ]
+          }
+        },
+        {
+          "ba": 0.4955498866213152,
+          "menu": "Q1",
+          "model": "WORD",
+          "vsFULL": {
+            "delta": -0.04169501133786849,
+            "harms": [
+              86,
+              184
+            ],
+            "lower": -0.06749668383639504,
+            "repairs": [
+              137,
+              74
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.07563775510204082,
+            "harms": [
+              135,
+              206
+            ],
+            "lower": -0.10555030703826168,
+            "repairs": [
+              131,
+              101
+            ]
+          }
+        },
+        {
+          "ba": 0.571187641723356,
+          "menu": "Q2",
+          "model": "LAST",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5441468253968254,
+          "menu": "Q2",
+          "model": "BAG",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.027040816326530603,
+            "harms": [
+              92,
+              192
+            ],
+            "lower": -0.04963144963144962,
+            "repairs": [
+              187,
+              60
+            ]
+          }
+        },
+        {
+          "ba": 0.5140306122448979,
+          "menu": "Q2",
+          "model": "WORD",
+          "vsFULL": {
+            "delta": -0.023214285714285715,
+            "harms": [
+              106,
+              97
+            ],
+            "lower": -0.04110239377799298,
+            "repairs": [
+              78,
+              91
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.05715702947845805,
+            "harms": [
+              169,
+              112
+            ],
+            "lower": -0.07898632094732544,
+            "repairs": [
+              86,
+              111
+            ]
+          }
+        },
+        {
+          "ba": 0.571187641723356,
+          "menu": "Q3",
+          "model": "LAST",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5441468253968254,
+          "menu": "Q3",
+          "model": "BAG",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.027040816326530603,
+            "harms": [
+              92,
+              192
+            ],
+            "lower": -0.04963144963144962,
+            "repairs": [
+              187,
+              60
+            ]
+          }
+        },
+        {
+          "ba": 0.5243622448979592,
+          "menu": "Q3",
+          "model": "WORD",
+          "vsFULL": {
+            "delta": -0.012882653061224488,
+            "harms": [
+              101,
+              121
+            ],
+            "lower": -0.03773048332054707,
+            "repairs": [
+              128,
+              76
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.046825396825396826,
+            "harms": [
+              164,
+              173
+            ],
+            "lower": -0.07695788709933414,
+            "repairs": [
+              136,
+              133
+            ]
+          }
+        },
+        {
+          "ba": 0.571187641723356,
+          "menu": "Q4",
+          "model": "LAST",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5441468253968254,
+          "menu": "Q4",
+          "model": "BAG",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.027040816326530603,
+            "harms": [
+              92,
+              192
+            ],
+            "lower": -0.04963144963144962,
+            "repairs": [
+              187,
+              60
+            ]
+          }
+        },
+        {
+          "ba": 0.5120606575963719,
+          "menu": "Q4",
+          "model": "WORD",
+          "vsFULL": {
+            "delta": -0.02518424036281179,
+            "harms": [
+              122,
+              104
+            ],
+            "lower": -0.04572274173917645,
+            "repairs": [
+              86,
+              103
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.05912698412698413,
+            "harms": [
+              177,
+              120
+            ],
+            "lower": -0.08234670386373172,
+            "repairs": [
+              86,
+              124
+            ]
+          }
+        },
+        {
+          "ba": 0.571187641723356,
+          "menu": "MIX",
+          "model": "LAST",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5441468253968254,
+          "menu": "MIX",
+          "model": "BAG",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.027040816326530603,
+            "harms": [
+              92,
+              192
+            ],
+            "lower": -0.04963144963144962,
+            "repairs": [
+              187,
+              60
+            ]
+          }
+        },
+        {
+          "ba": 0.5202522675736961,
+          "menu": "MIX",
+          "model": "WORD",
+          "vsFULL": {
+            "delta": -0.016992630385487532,
+            "harms": [
+              80,
+              172
+            ],
+            "lower": -0.04030772379912664,
+            "repairs": [
+              152,
+              77
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.050935374149659866,
+            "harms": [
+              120,
+              176
+            ],
+            "lower": -0.07520633205100105,
+            "repairs": [
+              137,
+              86
+            ]
+          }
+        },
+        {
+          "ba": 0.571187641723356,
+          "menu": "RANDOM",
+          "model": "LAST",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5441468253968254,
+          "menu": "RANDOM",
+          "model": "BAG",
+          "vsFULL": {
+            "delta": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.027040816326530603,
+            "harms": [
+              92,
+              192
+            ],
+            "lower": -0.04963144963144962,
+            "repairs": [
+              187,
+              60
+            ]
+          }
+        },
+        {
+          "ba": 0.5206916099773242,
+          "menu": "RANDOM",
+          "model": "WORD",
+          "vsFULL": {
+            "delta": -0.01655328798185941,
+            "harms": [
+              108,
+              106
+            ],
+            "lower": -0.037214843986212734,
+            "repairs": [
+              100,
+              90
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.05049603174603175,
+            "harms": [
+              155,
+              125
+            ],
+            "lower": -0.07544053071706562,
+            "repairs": [
+              92,
+              114
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
