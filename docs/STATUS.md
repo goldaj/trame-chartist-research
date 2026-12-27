@@ -546,6 +546,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [30 ajustements et 3900 diagnostics oracle séparés](../results/experiments/20261227_d1_word_collision_ceiling/REPORT.md). Mot12 oracle libre96,584 % récent, placebo même cardinalité p95 97,062 %,618/673 cellules singleton,338/731 origines inédites TRAIN,0 admissible≥20 TRAIN+TEST ; causal49,604 %. Mot4 oracle57,935 et714 admissibles, causal52,177 vs LAST57,362. Toutes fenêtres mot8/12 zéro admissible, oracle libre aucun au-dessus placebo p95. **110 lots,2436 ajustements/rejeux (36 H+1, 74 J+1/alternatives)**,968 synthétiques,410 rapports lus ; diagnostics oracle séparés. Réserve fermée.
 
+### 27 décembre 2026 · Transport H+1 du plafond de mémorisation
+
+- [5 ajustements,1290 diagnostics oracle séparés](../results/experiments/20261227_h1_word_collision_ceiling_transport/REPORT.md). Mot8 oracle63,375 % (>deux placebos libres) mais support≥20 seulement312/2858, oracle restreint56,605 sous placebos restreints, causal53,644 vs LAST55,987. Mot12 oracle86,122 sous placebo blocs86,874,0 admissible, causal49,518. Même piège qu'à J+1. **111 lots,2441 ajustements/rejeux (37 H+1, 74 J+1/alternatives)**,968 synthétiques,410 rapports lus. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
