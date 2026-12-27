@@ -714,6 +714,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [8 rejeux à parité](../research/glass_ceiling/20261227_h1_centroid_dependence_diagnostic/REPORT.md) : LAST SE iid 0,924 pp vs HAC24 0,900/HAC168 0,885, aucune inflation observée sur ce lot ; n_eff estimé ne mesure pas indépendance réelle. W-CROSS deux repairs, bornes gain 0 aux blocs1/24/168, absolues54,529–54,797 %. Sparse delta et score absolu diffèrent. 127 lots et 3063 ajustements marché inchangés.
 
+### 27 décembre · Flux et rotations de largeur multi-actifs
+
+[64 ajustements/rejeux](../results/experiments/20261227_world_d1_breadth_flow_grammar/REPORT.md) : BTC récent compte inchangé avec rotation 14/731, BOTH53,130 %, COUNT-DELTA52,539 %, LAST57,362 %, COUNT59,011 %. Dix états flux légaux/occupés, alphabet nominal28 préspécifié. ETH COUNT-DELTA57,468 mais pas borne positive vs COUNT ni transport. Total 128 lots et 3127 ajustements/rejeux (44 H+1, 84 J+1/autres), aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
