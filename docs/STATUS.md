@@ -590,6 +590,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [12 nouveaux PDF + relecture des32 précédents](../research/macro/20261227_treasury_auction_demand_gate/batch_003.md). Total44/182, **308/308 valeurs** (rendements, couverture, 4 montants d'acceptation), dates conformes. 138 documents restent ; première réception non confirmée. **114 lots,2539 ajustements,968 synthétiques,470 rapports inchangés**. Réserve fermée.
 
+### 27 décembre 2026 · Token monde H+1 par projection IPF
+
+- [7 ajustements](../results/experiments/20261227_h1_world_joint_token_ipf/REPORT.md),1452/1448,3 actifs. IPF-OWN top1 **35,290 % vs28,867 %**, NLL gain0,35235 borne+0,31630, mêmes4344 décisions marginales. ONLINE-IPF améliore encore NLL0,002244 (borne+0,000234), deux mois, top1 et direction inchangés. IPF-WORLD top136,326 mais BTC54,196 vs57,261. Réplication H+1 du bénéfice distributionnel J+1, pas direction. **115 lots,2546 ajustements/rejeux (40 H+1, 75 J+1/alternatives)**,968 synthétiques,470 rapports lus. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
