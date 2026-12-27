@@ -750,6 +750,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [Diagnostic exact](../research/glass_ceiling/20261227_world_quotient_prior_consistency/REPORT.md) : 5460 états,418 identités,69620 comparaisons de décisions synthétiques,244 discordances prior plat/projeté à masse identique ; 0 quand N0=N1. Pseudo-masse du quotient égale somme des masses ordonnées, pas uniforme sur classes. Lissage seul peut inverser une décision si effectifs de classes diffèrent, indépendamment de la nouvelle information. Ne pas traiter comme score marché. 131 lots et3259 ajustements inchangés.
 
+### 27 décembre · Lecture historique 030
+
+[20 rapports lus intégralement](../research/glass_ceiling/historical_report_review_20261227/batch_030.md), 600 historiques +50 reprise, 1371 chemins restants. Certificats triples, placements et périodes : nouveau champ variable ou constant ne change parfois aucune décision. Réalisabilité synthétique ≠ signal directionnel. Les ablations reproduisent souvent canon préexistant, distinguer variante et nouvelle grammaire. Aucun fit ; 131 lots et3259 ajustements marché inchangés.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
