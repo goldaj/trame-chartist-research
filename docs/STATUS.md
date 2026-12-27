@@ -698,6 +698,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [64 rejeux de parité](../research/glass_ceiling/20261227_d1_peer_count_activation_audit/REPORT.md) : BTC COUNT 2020 59,829 vs59,651 % (2/2); 2021 58,478 vs55,642 % (14/4). 22 flips tous en unanimité haussière des pairs; 1 cellule modifiée support TRAIN26, même direction deux demi-TRAIN. Bornes descriptives blocs7/30/90j +0,607/+0,670/+0,652 pp. 2019 support9, stabilité0/1, bornes négatives. Pas de 60 % confirmé ni réplication indépendante. 125 lots et 2951 ajustements marché inchangés.
 
+### 27 décembre · Retour de vérité du compte mondial
+
+[64 ajustements/rejeux](../results/experiments/20261227_d1_peer_count_prequential_feedback/REPORT.md) (32 fixes à parité exacte et 32 ONLINE) : BTC COUNT récent ONLINE58,762 % vs fixe59,011, borne−1,076 pp ; gain vs LAST online borne+.154 mais pas propre fixe. NLL gain.004224 borne−.000006. ETH COUNT online57,109 vs55,506 borne+.196 mais pas transport2019. Pas de nouveau gain confirmé. Total 126 lots et 3015 ajustements/rejeux (44 H+1, 82 J+1/autres), aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
