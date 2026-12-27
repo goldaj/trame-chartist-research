@@ -862,6 +862,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Positions 721–740](../research/glass_ceiling/historical_report_review_20261227/batch_037.md) : distinction TRAIN calendaire/admissible (extension filtre strict n'ajoute pratiquement rien), arbre peu profond avec probabilités identiques aux témoins, suppression d'alias non isolée, seuils et masques. **790 rapports (50+740), 1231 restants.** 143 lots et 3721 ajustements inchangés.
 
+### 27 décembre 2026 · Transport H+1 Walsh
+
+- [16 rejeux](../results/experiments/20261227_h1_walsh_sign_alphabet/REPORT.md), deux fenêtres de 1455 heures : HALF/ALT/CROSS strictement LAST 2910 fois ; WALSH3 54,685/56,386 %, PERM3 54,122/55,444 % sous LAST 54,903/57,119 %. 2108 tokens discordants, pas de gain. **144 lots, 3737 ajustements/rejeux (51 H+1, 93 autres), 968 synthétiques précédents, 790 rapports**, aucune promotion.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
