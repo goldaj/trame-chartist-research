@@ -1,0 +1,8 @@
+# Préenregistrement : transport à H+1 de la position de clôture d'un pair
+
+Suite du lot J+1 `20261227_world_d1_close_location_consensus`, mais deux actifs disponibles à l'heure : BTC/USD et LTC/USD. Chaque cible est traitée séparément avec l'autre comme pair, pas de majorité artificielle. Le test ne reproduit donc pas exactement les quatre actifs quotidiens.
+
+- Huit archives natives Bitstamp août/septembre/novembre/décembre 2019, mêmes SHA-256 que le lot `20261227_h1_crossed_level_btc_ltc`. TRAIN août/septembre, DEV novembre/décembre, deux marchés alignés, t−2,t−1,t,t+1 contigus et volumes strictement positifs sur t−2..t pour les deux. Aucune valeur future utilisée dans les entrées, aucun comblement d'octobre. Cible close suivant strictement supérieur à close t.
+- L=close(t)>close(t−1), M=2close(t)>high(t)+low(t) en fractions exactes, P=signe du pair, Q=position haute du pair. Sept bras identiques à structure J+1: LAST, OWN-LOC, PEER-SIGN, PEER-LOC, PEER-LOC-LAG (t−1), PEER-BOTH, OWN-PEER-LOC. Seuils fixes, fixtures d'invariance d'unité et égalité, KT +0,5 par classe/alphabet fixe, égalité non-up.
+- 14 ajustements (7×2), bootstrap apparié par journées UTC (1000 rééchantillonnages de journées entières à l'intérieur de chaque mois, stratifié pour éviter changement de régime), graine 20261227. BA, borne 5% vs LAST/PEER-SIGN/LAG, réparations, dommages, bascules et différences brutes P/Q. Deux exécutions identiques, budget monothread <60s.
+- Promotion seulement si gain contre LAST, signe du pair et retard reproductible; 60 % borne ≥60 % sur lot indépendant intact indisponible. CUT descriptif. Réserve 2022–26 fermée. Attribution Bitstamp et termes amont, aucun prix brut ni prédiction individuelle publié.
