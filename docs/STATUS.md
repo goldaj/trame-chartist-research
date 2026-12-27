@@ -106,6 +106,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [10 bras de décision dont oracle rétrospectif](../results/experiments/20261227_meta_d1_regime_oof_router/REPORT.md), 1826 OOF 2015–19, 731 MONITOR : oracle 89,548 %, GLOBAL 52,391 %, ROUTER 52,419 %, PLACEBO 52,085 %, ONLINE 52,005 % ; LAST 57,362 %. Complémentarité sans détectabilité par états testés. Total 30 lots, 314 bras/ajustements/replays (12 H+1, 18 J+1). Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Facteur crypto et résidu relatif J+1
+
+- [Six bras BTC/ETH/XRP/LTC](../results/experiments/20261227_d1_cross_asset_factor_residual/REPORT.md), 731 jours : LAST, FACTOR, RESID, BOTH 57,362 %, DISP 57,297 %, LAG 57,110 %. Aucun gain sur facteur normalisé retardé. Total 31 lots, 320 bras/ajustements/replays (12 H+1, 19 J+1). Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
