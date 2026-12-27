@@ -362,6 +362,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [18 rejeux, 6 routeurs, 12 oracles](../results/experiments/20261227_meta_d1_disagreement_state_ceiling/REPORT.md). Couverture libre des trois experts92,900 %, oracle limité aux votes57,432 %, +amplitude59,145 %. WEEK oracle61,888 %, pseudo-calendrier61,094 % ; min20 cas TEST plafonds58,447/58,113. Causal meilleur51,684 % vs LAST57,362. Ajouter états rares fabrique un plafond rétrospectif, pas un signal. **82 lots, 1450 ajustements/rejeux (29 H+1, 53 J+1/alternatives)**, 840 synthétiques et 170 rapports lus. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Effacement de boucles et résidu ouvert
+
+- [42 ajustements](../results/experiments/20261227_d1_loop_erased_flow_grammar/REPORT.md), fixture65536 chemins. 2020/21 727/731 ont au moins un cycle non trivial,359 scores de cycle non nuls. TOTAL56,164 %, CYCLE50,899 et permutation51,978, LAST57,362. Fréquence élevée ne suffit pas à la prédiction. **83 lots, 1492 ajustements/rejeux (29 H+1, 54 J+1/alternatives)**, 840 synthétiques et 170 rapports lus. Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
