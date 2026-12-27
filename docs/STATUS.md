@@ -318,6 +318,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Deux alphabets, six pondérations, six fenêtres](../results/experiments/20261227_d1_class_specific_recency/REPORT.md), 72 ajustements. 2020/21 LAST 57,362 %, BAGLAST-RECENT1 54,179 % contre BAGLAST-NONE 53,069 %. 2015 meilleur BAGLAST-SYM365 59,098 % face à LAST 44,059 %, sans transport ; en 2018 plusieurs oublis inversent les 365 décisions de LAST. Pas de nouvelle information établie, aucune promotion. **73 lots, 1 091 bras/ajustements marché/associés (27 H+1, 46 J+1/alternatives)**, 840 synthétiques et 130 rapports lus séparément. Réserve fermée.
 
+### 27 décembre 2026 · Relecture historique 005
+
+- [20 autres rapports (positions 81–100)](../research/glass_ceiling/historical_report_review_20261227/batch_005.md) : distinction réunion/annonce/révision macro, ordre des réceptions, ancre et confirmation, absence et double touche. Le maintien d'excursion échoue contre CUT, calendrier lunaire contre témoin. 150 rapports lus au total (50 reprise +100 historiques) ; 1871 chemins de la file historique restent. **73 lots de marché/associés, 1091 ajustements et 840 synthétiques inchangés**. Aucun accès réserve.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
