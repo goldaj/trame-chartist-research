@@ -302,6 +302,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [12 bras](../results/experiments/20261227_world_h1_quote_orientation_coupling/REPORT.md), 2157 TRAIN/2181 TEST Q2 : association propre négative dans les deux devises TRAIN/TEST, croisée contemporaine aussi mais moins forte TEST (USD −14,386 pp propre /−9,087 croisée, EUR−10,022/−7,980). LAST USD57,193 et EUR55,011 ; JOINT-LAG exactement les deux. Aucun gain, 329/2181 cibles discordantes. Même place, pas preuve de cause. Total 72 lots, 1019 bras marché/associés (27 H+1, 45 J+1/alternatives), 840 synthétiques et 110 rapports lus. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Audit historique, quatrième lot
+
+- [Rapports 61–80](../research/glass_ceiling/historical_report_review_20261227/batch_004.md) : 20 lus, 0 exclu, données Binance traitées documentaire sans recopier les chiffres dérivés. Exemple J+1 récent61,96% 2020 puis53,72% 2021, ajout d'ancien n'aide pas ; mélange fixe plafonne57,51% attendu ; oracle combinatoire agrégats72,08–82,02% non causal. Attribution non-hausses +26→−8. 130 rapports lus (50 récents +80 historiques), 1891 chemins restants. 72 lots, 1019 bras marché/associés +840 synthétiques inchangés. Aucun accès réserve.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.

@@ -1,0 +1,182 @@
+[
+  {
+    "n": 61,
+    "path": "results/experiments/20261219_d1_bitstamp_2013_2014_bridge/REPORT.md",
+    "sha": "6b40e6cb8d48b1a358c55c82f8c095126fceec2e",
+    "status": "read",
+    "family": "D",
+    "comparison": "730 jours natifs 2013–14 ; raccord 10 champs",
+    "finding": "Qualification corpus et horloge seulement."
+  },
+  {
+    "n": 62,
+    "path": "results/experiments/20261219_h1_q3_training_duration/REPORT.md",
+    "sha": "a01b52f5110c3efc3014cef276cc35e36cf29f98",
+    "status": "read",
+    "family": "M",
+    "comparison": "4200 TRAIN54,097 vs2100 53,299/53,038",
+    "finding": "Écarts à bornes négatives, taille/composition confondues."
+  },
+  {
+    "n": 63,
+    "path": "results/experiments/20261219_d1_native_training_duration/REPORT.md",
+    "sha": "c5e8bd887c291b1cd5753bcae3a4c956ef6a3578",
+    "status": "read",
+    "family": "M",
+    "comparison": "TRAIN récent61,96% en2020,53,72% en2021 ; combiné55,29%",
+    "finding": "Addition des anciennes données dégrade, score 2020 non confirmé."
+  },
+  {
+    "n": 64,
+    "path": "results/experiments/20261219_meta_daily_class_attribution/REPORT.md",
+    "sha": "76e22b70e3786ab14abda2e10f55271bd39a3dcb",
+    "status": "read",
+    "family": "M",
+    "comparison": "Fit récent non-hausses +26 net en2020,−8 en2021",
+    "finding": "Attribution par classe : stabilité non-hausses est le facteur manquant."
+  },
+  {
+    "n": 65,
+    "path": "results/experiments/20261219_meta_daily_fixed_mix_frontier/REPORT.md",
+    "sha": "a688775d27c7f7d1ff6c43f39613735defdc5a7c",
+    "status": "read",
+    "family": "M",
+    "comparison": "Mélange constant plafonne57,51% attendu au total",
+    "finding": "Conserver 2021 exige TWIN seul ; aucune combinaison constante gratuite."
+  },
+  {
+    "n": 66,
+    "path": "results/experiments/20261219_grammar_minute_first_passage_observability/REPORT.md",
+    "sha": "76293b5fe0fb1f8c09e6102bdb9399bd30b1c280",
+    "status": "read",
+    "family": "S",
+    "comparison": "Lecture documentaire uniquement, source Binance Vision",
+    "finding": "Distinction ordre/observabilité vs prédiction ; chiffres non republiés."
+  },
+  {
+    "n": 67,
+    "path": "results/experiments/20261219_grammar_firstpass_direction/REPORT.md",
+    "sha": "f7ce61b81df09d14834e1dc1c02225f02ae01001",
+    "status": "read",
+    "family": "S",
+    "comparison": "Lecture documentaire uniquement, source Binance Vision",
+    "finding": "Le gain d'observabilité ne prouve pas une amélioration directionnelle."
+  },
+  {
+    "n": 68,
+    "path": "results/experiments/20261219_grammar_cross_quote_agreement/REPORT.md",
+    "sha": "75c07fba815fdfac9bd978472b4e0e53b43bd3b3",
+    "status": "read",
+    "family": "D",
+    "comparison": "Accord USD/EUR56,30 vs contenu55,41 ; borne−0,79",
+    "finding": "Témoin retardé proche, pas de signal isolé."
+  },
+  {
+    "n": 69,
+    "path": "results/experiments/20261219_world_iea_oil_vintage_source/REPORT.md",
+    "sha": "8b8575c9dd393722990faf547f0b6f1be158598b",
+    "status": "read",
+    "family": "D",
+    "comparison": "Versions de stocks pétrole préliminaire/révisée ; date et reçu distincts",
+    "finding": "Ne pas soustraire des millésimes non comparables."
+  },
+  {
+    "n": 70,
+    "path": "results/experiments/20261219_world_pce_annual_vintage/REPORT.md",
+    "sha": "3bb50c27ec77cfaf8319da8553280eda9f117b50",
+    "status": "read",
+    "family": "D",
+    "comparison": "PCE première estimation vs révision, 35 jours",
+    "finding": "Accélération apparente n'est pas forcément nouveauté."
+  },
+  {
+    "n": 71,
+    "path": "results/experiments/20261219_world_vx_settlement_clocks/REPORT.md",
+    "sha": "904e5fe52e3a76a80ba0dcfcf608e0d04c3b47b9",
+    "status": "read",
+    "family": "D",
+    "comparison": "VX règlement quotidien, final et VIX cash : horloges distinctes",
+    "finding": "Ne pas joindre par date seule ni confondre changement de séance."
+  },
+  {
+    "n": 72,
+    "path": "results/experiments/20261219_h1_bitstamp_m1_first_trade_replication/REPORT.md",
+    "sha": "23d25812907676de7f3827874c828af2b9b26dbb",
+    "status": "read",
+    "family": "D",
+    "comparison": "48/48 H1 avec open première minute active vs47/48 première cellule",
+    "finding": "Cumul trois différences open, clôtures inchangées."
+  },
+  {
+    "n": 73,
+    "path": "results/experiments/20261219_grammar_first_positive_volume_open/REPORT.md",
+    "sha": "a5e357206ba61f1bf86523f00fc52a8a835bee07",
+    "status": "read",
+    "family": "S",
+    "comparison": "72 tokens identiques malgré open sans échange",
+    "finding": "Convention de source correcte ≠ amélioration de token."
+  },
+  {
+    "n": 74,
+    "path": "results/experiments/20261219_h1_q4_recency_control/REPORT.md",
+    "sha": "32bff9a7cf7a412a6e1d24e983580443b714bbd7",
+    "status": "read",
+    "family": "M",
+    "comparison": "T4 2018 récent55,45 vs 6300 exemples54,13",
+    "finding": "À taille égale remplacer ancien améliore le point ; plus de données pas forcément mieux."
+  },
+  {
+    "n": 75,
+    "path": "results/experiments/20261219_d1_volatility_era_router/REPORT.md",
+    "sha": "4cf409db899b8e3d95c6d602b49f32ee80814743",
+    "status": "read",
+    "family": "M",
+    "comparison": "Routeur volatilité47,92 vs moyenne51,71 et TWIN56,32 (2020/21)",
+    "finding": "Similarité de volatilité n'identifie pas la loi de réponse."
+  },
+  {
+    "n": 76,
+    "path": "results/experiments/20261219_meta_aggregate_oracle_bounds/REPORT.md",
+    "sha": "ec5798b5a51cfaa342bb14979337502e0832c451",
+    "status": "read",
+    "family": "M",
+    "comparison": "Oracle agrégats trois experts72,08–82,02% (731 jours)",
+    "finding": "Bornes combinatoires, pas intervalle de confiance ; pas de détecteur."
+  },
+  {
+    "n": 77,
+    "path": "results/experiments/20261219_d1_paxg_ratio_price_only/REPORT.md",
+    "sha": "ebb808a7368a4125fc0d5dd62819c1d95dacd689",
+    "status": "read",
+    "family": "D",
+    "comparison": "Lecture documentaire uniquement, source Binance Vision",
+    "finding": "Cible or et USD distinctes, prudence sur les mouvements proches de zéro."
+  },
+  {
+    "n": 78,
+    "path": "results/experiments/20261219_grammar_progressive_resolution/REPORT.md",
+    "sha": "70f2123183c3739ea847ff8f6328d230426c2f2e",
+    "status": "read",
+    "family": "S",
+    "comparison": "Lecture documentaire uniquement, source Binance Vision et Bitstamp",
+    "finding": "Cascade de lecture peut économiser du calcul logique sans amélioration prédictive."
+  },
+  {
+    "n": 79,
+    "path": "results/experiments/20261219_grammar_firstpass_information_age/REPORT.md",
+    "sha": "50a2b207dc74eb88e2c5ef65a104e589e43902b0",
+    "status": "read",
+    "family": "S",
+    "comparison": "Lecture documentaire uniquement, source Binance Vision et Bitstamp",
+    "finding": "Disponibilité du contenu après sous-bougie ≠ reçu effectif ni score prochain token."
+  },
+  {
+    "n": 80,
+    "path": "results/experiments/20261219_world_wti_signed_price_gate/REPORT.md",
+    "sha": "e4c3b1aaf89bcdd409d50146ab0cf3719cd05352",
+    "status": "read",
+    "family": "D",
+    "comparison": "WTI prix négatif : logarithme impossible, dénominateur peut inverser signe",
+    "finding": "Type de prix, échéance et transformée monotone doivent être explicites."
+  }
+]
