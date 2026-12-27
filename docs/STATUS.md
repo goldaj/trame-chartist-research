@@ -350,6 +350,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [7 bras, 731 jours](../results/experiments/20261227_world_d1_dependency_projection/REPORT.md). IPF-OWN top1 token entier **38,851 % vs26,813 %** (+12,038), 0/2924 directions modifiées ; BTC57,362 %. NLL2,015 vs OWN2,777, ROOT statique meilleur1,995. Online root après réponse NLL1,98605 vs1,99482 (gain +0,00876, borne+0,00214), mais direction BTC49,749 %. Apprentissage joint utile, pas gain directionnel. **79 lots, 1306 ajustements/rejeux (28 H+1, 51 J+1/alternatives)**, 840 synthétiques et 170 rapports lus séparés. Réserve fermée.
 
+### 27 décembre 2026 · Support du lissage H+1
+
+- [18 bras sur 8751/2910](../results/experiments/20261227_h1_conditional_order_support/REPORT.md). NOMINAL/LEGAL/EQUAL-MASS : 0 changement de décision chacun ; JOINTLAST redistribuer pseudo-masse à80 cellules possibles sur162 change 2896/2910 scores, max8,439 pp, BA55,346 % contre LAST56,004 %. Correction utile pour distribution des tokens, pas goulot directionnel ici. **80 lots, 1324 ajustements/rejeux (29 H+1, 51 J+1/alternatives)**, 840 synthétiques et 170 rapports lus. Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
