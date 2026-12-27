@@ -370,6 +370,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 121–140)](../research/glass_ceiling/historical_report_review_20261227/batch_007.md) : H+1 ×2,51 TRAIN ancien sans gain, GA/hasard 12 gagnants = CUT, GA J+1 menu oracle58,275 %. Deux votes oracle65,415 % en 2021 mais 35 réparations/34 dommages. Cinq anciens ports D1 corrigés pour horloge, leurs scores initiaux invalides. 190 rapports lus (50+140), 1831 chemins restent. **83 lots, 1492 ajustements et840 synthétiques inchangés**. Réserve fermée.
 
+### 27 décembre 2026 · Adaptation de densité sans nouveaux labels
+
+- [48 ajustements](../results/experiments/20261227_d1_unlabeled_density_adaptation/REPORT.md). 90 contextes récents, ratio signe/amplitude/volume ; 2020/21 tous LAST pondérés exactement57,362 %, taille effective2436→2232, FULL55,665 %. FULL-RATIO8=FULL par annulation algébrique. Seul témoin lag365 change quelques décisions anciennes sans gain. **84 lots, 1540 ajustements/rejeux (29 H+1, 55 J+1/alternatives)**, 840 synthétiques et190 rapports lus. Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
