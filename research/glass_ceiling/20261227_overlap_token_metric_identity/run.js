@@ -1,0 +1,11 @@
+function run(raw){
+const A=(x,m)=>{if(!x)throw Error(m)};let h=0xcbf29ce484222325n;for(let i=0;i<raw.length;i++)h=((h^BigInt(raw.charCodeAt(i)))*0x100000001b3n)&0xffffffffffffffffn;A(h.toString(16)==="8bc16902c74ab2e0","hash");
+const rows=raw.trimEnd().split("\n").slice(1).map(l=>{let a=l.split(",");return {d:Date.parse(a[0].replace(" ","T")),c:+a[4]}});A(rows.length===3653&&rows[0].d===Date.UTC(2012,0,1)&&rows.at(-1).d===Date.UTC(2021,11,31),"dates");A(rows.every((r,i)=>r.c>0&&(!i||r.d-rows[i-1].d===86400000)),"grid");
+function check(w,y,d){let real=w.slice(1).concat(y),pred=w.slice(1).concat(d),n=real.filter((v,i)=>v===pred[i]).length,exact=+(n===w.length);A(n===w.length-1+(y===d)&&exact===+(y===d),"identity");return [n,exact]}
+let checks=0;for(let L=2;L<=8;L++)for(let m=0;m<2**L;m++)for(let y of [0,1])for(let d of [0,1]){check(Array.from({length:L},(_,i)=>(m>>(L-i-1))&1),y,d);checks++}
+let s=rows.slice(1).map((r,i)=>+(r.c>rows[i].c)),cases=[];for(let t=15;t<s.length-1;t++)cases.push({w:s.slice(t-15,t+1),y:s[t+1],d:rows[t+2].d})
+let tr=cases.filter(x=>x.d<Date.UTC(2020,0,1)),te=cases.filter(x=>x.d>=Date.UTC(2020,0,1)),f=[[2,2],[2,2]];for(let x of tr)f[x.y][x.w[15]]++;let den=f.map(a=>a[0]+a[1]);let last=[0,1].map(k=>+(f[1][k]/den[1]>f[0][k]/den[0]));
+let out=[];for(let L of [2,4,8,16])for(let [name,predict] of [["ALWAYS0",x=>0],["ALWAYS1",x=>1],["PERSIST",x=>x.w[15]],["LAST",x=>last[x.w[15]]]]){let b=[0,0],n=[0,0],letter=0,matches=0;
+for(let x of te){let d=predict(x),[a,m]=check(x.w.slice(-L),x.y,d);letter+=a;matches+=m;n[x.y]++;b[x.y]+=m}
+A(letter===(L-1)*te.length+matches,"aggregate identity");out.push({L,name,n:te.length,newBA:(b[0]/n[0]+b[1]/n[1])/2,exact:matches/te.length,letterAcc:letter/(L*te.length),letterBalanced:((L-1)+(b[0]/n[0]+b[1]/n[1])/2)/L})}return {fixtures:"PASS",checks,train:tr.length,test:te.length,out}}
+if(typeof require!=="undefined"&&require.main===module)console.log(JSON.stringify(run(require("fs").readFileSync(process.argv[2],"utf8")),null,2));
