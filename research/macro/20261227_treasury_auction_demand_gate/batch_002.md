@@ -1,0 +1,5 @@
+# Extension de qualification des communiqués — lot 002
+
+Douze demandes bornées : deux PDF incomplets du [lot précédent](batch_001.md) repris séquentiellement plus de quatre minutes après, puis cinq nouveaux PDF chronologiques par catégorie. Sélection sur liste des succès, pas sur présence du fichier ; 12s pour les deux retries, 8s les autres, maximum deux requêtes concurrentes et 60s total. Les deux transferts auparavant partiels ont réussi. **12/12 PDF complets, 12/12 dates imprimées conformes, 36/36 valeurs comparées strictement égales.**
+
+Total cumulé **32/182 communiqués vérifiés, 96/96 valeurs concordantes**, aucune disparité constatée sur ces témoins. 150 communiqués non qualifiés. Les codes HTTP et SHA-256 sont dans [batch_002.json](batch_002.json) et [ledger.json](ledger.json). Version de [script](batch_002.py) avec entrée `{"verified": ["fichier.pdf",...]}`, seuls fichiers déjà qualifiés à exclure. Les deux premiers problèmes de transfert sont résolus, aucun utilisateur requis. Aucune preuve de première réception ou absence de correction sur la série complète. Pas de nouveau fit ni réserve.
