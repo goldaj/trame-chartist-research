@@ -1141,6 +1141,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 28 décembre 2026 · Consensus de dictionnaires mensuels H+1
 - [18 fits composites,36 évaluations](../results/experiments/20261228_h1_monthwise_dictionary_robustness/REPORT.md),8751/2910. LAST consensus actif sur2910 (J+1 zéro) mais exact LAST ; BAG zéro ; WORD128/166 activations,24/29 flips,55,076 vs54,903 puis56,644 vs57,119 bornes−0,320/−1,031. Plus de support sans transport. **193 lots,6084 ajustements/rejeux (65 H+1,128 autres),968 synthétiques précédents,1150 rapports**, réserve fermée.
 
+### 28 décembre 2026 · Robustesse des 59,893 % J+1
+- [70 diagnostics calendaires,6 bootstrap](../research/glass_ceiling/20261228_countstate_calendar_robustness/REPORT.md). **Exactitude brute COUNT/route58,276 % identique**,36 R classe0/36 H classe1 ; rappel0 67,267→78,078, rappel1 50,754→41,709. Route2020 58,950 vs59,829,2021 61,128 vs58,478. Bornes absolues blocs7/30/90 57,162/57,005/57,222 %, delta toutes négatives. 24 omissions positives nominalement mais dépendantes. Gain BA par redistribution de classes, pas davantage de réponses justes ; pas de confirmation. **193 lots/6084 ajustements marché** inchangé, diagnostic séparé,968 synthétiques précédents,1150 rapports. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
