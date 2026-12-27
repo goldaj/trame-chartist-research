@@ -622,6 +622,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [Audit détaillé](../research/glass_ceiling/historical_report_review_20261227/batch_022.md) : 440 rapports historiques + 50 de reprise = 490 lus. Quatre ports J+1 sans fit ; les invariants de complétion, pavage, connexité et ambiguïté ne démontrent pas un avantage directionnel. Prochaine tranche 441–460. Pas de nouvelle simulation ; total 118 lots et 2647 ajustements/rejeux inchangés.
 
+### 27 décembre · Biais de multiplicité sur un menu corrélé
+
+[Diagnostic synthétique](../research/glass_ceiling/20261227_multiplicity_correlated_menu/REPORT.md) : à 732 cas, 1024 candidats de vraie BA 55 %, 24/24 maxima TRAIN ≥60 % (moyenne 61,066 %) et 0/24 TEST (54,907 %) si indépendants. Corrélation 0,5625 : 4/24 ; 0,9025 : 0/24. À 17 520 cas, aucun franchissement dans les scénarios, optimisme résiduel. 432 diagnostics de sélection, distincts des ajustements marché et synthétiques ; 118 lots et 2647 ajustements marché inchangés. Pas de nouvelle archive, ni de retuning ni de réserve.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
