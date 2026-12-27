@@ -738,6 +738,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 [20 485 comparaisons synthétiques](../research/glass_ceiling/20261227_prefix_stability_gate/REPORT.md) : FIX2, DYN, RUN-CAUSAL 0 échec ; DYN-FLUSH 2100 et RUN-RETRO 1538. Reconstruction et fin≤émission passent partout : elles ne détectent pas l'antidatage. Critère exact de stabilité des événements selon préfixe et émission ; distinguer fin du token / disponibilité. Pas de score marché, total 129 lots et 3181 ajustements inchangés.
 
+### 27 décembre · Exposition H+1 inter-actifs
+
+[36 ajustements/rejeux](../results/experiments/20261227_h1_world_cell_exposure/REPORT.md), 1428 TRAIN/1418 DEV 2019 par cible,12 empreintes. BTC COUNT-EXPOSURE56,846 vs55,594 (+1,252 pp, borne+.391,42/25) **mais exactement LAST-UNIFORM** (0 décisions différentes). LAST-EXPOSURE inverse BTC et ETH, LTC COUNT-EXPOSURE perd. Pas de transport ni gain au-dessus de LAST. Total **130 lots, 3217 ajustements marché (45 H+1, 85 J+1/autres)**, aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
