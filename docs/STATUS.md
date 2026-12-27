@@ -478,6 +478,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 241–260)](../research/glass_ceiling/historical_report_review_20261227/batch_013.md) : cinq candidats principaux J+1 sans fit par support, extension de mots sans signal, réparation et alignement structurels, MLP non monotone. Distinguer signe littéral et direction marché. **310 rapports lus (50+260), 1711 chemins restent ; 101 lots,2019 ajustements et840 synthétiques inchangés**. Réserve fermée.
 
+### 27 décembre 2026 · Courbure Treasury 5/7/10 ans
+
+- [56 ajustements, cibles alternatives](../results/experiments/20261227_world_treasury_curve_curvature_target/REPORT.md),4755 séances, 3 origines frontière exclues. **Courbure réelle LAST63,722 % 2015–18 et62,175 % 2019–21 en brut**, 10 ans réel49,716/49,546. K=5*y7−3*y5−2*y10 est cible construite, rétrospective non point-in-time ; pas progrès BTC, pas 60% confirmé. 10 ans réel BOTH-K récent52,691, borne−0,134. Aucun progrès apparié confirmé. **102 lots,2075 ajustements/rejeux (34 H+1, 68 J+1/alternatives)**, 840 synthétiques et310 rapports lus. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
