@@ -98,6 +98,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Six bras VWAP inter-venue](../results/experiments/20261227_h1_minute_vwap_anchor/REPORT.md), 1451 heures DEV : VWAP 57,422 % vs LAST/PRICE 57,205 % (+0,217 pp, borne −1,486), aucun gain établi. Volume négocié distinct du milieu OHLC ; données Binance et cible Bitstamp, embargo dernière minute. Total 28 lots, 268 bras/ajustements (12 H+1, 16 J+1). Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Témoin géométrique de l'ancre J+1
+
+- [Six fenêtres, 30 ajustements + 6 replays déterministes](../results/experiments/20261227_d1_anchor_geometry_witness/REPORT.md) : le témoin géométrique sans apprentissage atteint 68,22–75,68 % sur l'ancre, au-dessus du 65,78 % auxiliaire appris en MONITOR. En comparant l'ancre suivante à la clôture actuelle, la BA témoin n'est plus que 46,33–55,75 % ; 2020/21 46,67 %. L'effet de référence explique descriptivement la facilité de cette cible ; clôture inchangée. Total 29 lots, 304 bras/ajustements et replays (12 H+1, 17 J+1). Aucun 60 % confirmé sur la clôture.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
