@@ -1,0 +1,86 @@
+{
+  "fixtures": "PASS",
+  "data_fnv1a64": "8bc16902c74ab2e0",
+  "train": 2913,
+  "monitor": 731,
+  "results": [
+    {
+      "name": "LAST",
+      "ba": 0.573618844975629,
+      "brier": 0.2469670190958215,
+      "logloss": 0.6870636416029001,
+      "delta": 0,
+      "lower": 0,
+      "repairs": 0,
+      "harms": 0,
+      "flips": 0,
+      "changedMass": 0,
+      "oracleRepairMass": 0
+    },
+    {
+      "name": "KT8",
+      "ba": 0.494193942686405,
+      "brier": 0.27036565277931807,
+      "logloss": 0.7417374436713746,
+      "delta": -0.079424902289224,
+      "lower": -0.11579676118234905,
+      "repairs": 149,
+      "harms": 205,
+      "flips": 354,
+      "changedMass": 0.4832231729216654,
+      "oracleRepairMass": 0.20189913531622072
+    },
+    {
+      "name": "CTW-FROZEN",
+      "ba": 0.573618844975629,
+      "brier": 0.24806770337829956,
+      "logloss": 0.6892779375336076,
+      "delta": 0,
+      "lower": 0,
+      "repairs": 0,
+      "harms": 0,
+      "flips": 0,
+      "changedMass": 0,
+      "oracleRepairMass": 0
+    },
+    {
+      "name": "CTW-ONLINE",
+      "ba": 0.49598970830126604,
+      "brier": 0.24804078341903318,
+      "logloss": 0.6892237845665904,
+      "delta": -0.07762913667436294,
+      "lower": -0.11147356580427445,
+      "repairs": 162,
+      "harms": 191,
+      "flips": 353,
+      "changedMass": 0.48760695368735574,
+      "oracleRepairMass": 0.20498890850649643
+    },
+    {
+      "name": "CTW-REVERSE",
+      "ba": 0.4827930946021398,
+      "brier": 0.24816170406366894,
+      "logloss": 0.6894679831236734,
+      "delta": -0.09082575037348917,
+      "lower": -0.13896501632371883,
+      "repairs": 158,
+      "harms": 218,
+      "flips": 376,
+      "changedMass": 0.5162562059546985,
+      "oracleRepairMass": 0.21271522779060464
+    },
+    {
+      "name": "KT0",
+      "ba": 0.5,
+      "brier": 0.24808062634639316,
+      "logloss": 0.6893039250234312,
+      "delta": -0.07361884497562898,
+      "lower": -0.10513498050197989,
+      "repairs": 125,
+      "harms": 208,
+      "flips": 333,
+      "changedMass": 0.4489942203510043,
+      "oracleRepairMass": 0.18768768768768768
+    }
+  ]
+}
