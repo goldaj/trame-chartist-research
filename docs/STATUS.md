@@ -1150,6 +1150,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 28 décembre 2026 · Transport J+1 des masques Pareto
 - [72 évaluations](../results/experiments/20261228_d1_pareto_token_correction_transport/REPORT.md),1087 fit/731 CAL. WORD365 et DIFFUSE337 désaccords, 1 état Pareto chacun. REFIT WORD-BA2019 57,704 vs51,005 et25 tokens justes supplémentaires (bornes BA+1,883/raw+2,192), récent53,118 vs57,362 et raw−3,420. Pareto récent55,744,78 flips,35R/43H. Aucun transport. **195 lots,6192 ajustements (66 H+1,129 autres),968 synthétiques précédents,1150 rapports**, réserve fermée.
 
+- [20 autres rapports (positions 1101–1120)](../research/glass_ceiling/historical_report_review_20261227/batch_056.md) : ANTIPHON/OPENSEMANTICS décodeur nul modifie choix sans émission, BALLOTNEXT accuracy classe majoritaire, AGEMATCH choix des dates, SIMPSONCUT témoin arbitraire, XAUBROKERCLOCK grille/fraîcheur/droits. **1170 rapports lus (50 reprise +1120 historiques),851 chemins restent ;195 lots/6192 ajustements,968 synthétiques précédents inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
