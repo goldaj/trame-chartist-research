@@ -1,0 +1,10 @@
+# Préenregistrement : calibration de rang conditionnelle à la classe J+1
+
+Hypothèse : si les erreurs d'orientation viennent d'une échelle de vraisemblance instable, comparer des rangs conditionnels à chaque classe sur un bloc de calibration passé pourrait améliorer le seuil, sans modifier la grammaire. Elle ne crée pas de nouvelle information. Ne pas appeler cela une garantie conformelle : série temporelle non échangeable; décision forcée à chaque origine, jamais abstention.
+
+CSV BTC/USD Bitstamp D1 épinglé, 2012–21 seulement lignes1–3654 FNV1a64 8bc16902c74ab2e0; strict hausse close-to-close, égalité non hausse; contexte 8 signes et prochain signe, support commun. TRAIN labels < 2015-01-01. Trois grammaires LAST dernier, BAG compte8, WORD mot8; vraisemblance conditionnelle à classe Jeffreys .5 par cellule nominale. Score s=log(P(z|1)/P(z|0)), fixe pour tout le reste. CAL labels 2015–16 uniquement, TEST 2017,2018,2019,2020–21. Toutes fenêtres exploratoires et règles fixées à l'avance. 4 bras par grammaire :
+- RAW s>0.
+- RANK-FIX : p1=(1+#{s_cal, y=1 ≤ s})/(n1+1), p0=(1+#{s_cal,y=0 ≥ s})/(n0+1), prévoir 1 si p1>p0 ; égalité0.
+- RANK-ONLINE : mêmes buffers, ajouter s et vrai y seulement après notation du cas (origine suivante), cumuler depuis CAL, pas de réentraînement de score. Repartir des buffers CAL au début de la séquence TEST 2017, continuer 2018–21 sans reset.
+- RANK-PERM : classe CAL tournée de 137 jours sur le bloc CAL (perm circulaire), scores inchangés, rank fixe; placebo temporel.
+3 fits, 48 bras/rejeux (3×4×4). Mesurer BA, changements/repairs/harms vs RAW et LAST-RAW, borne descriptive 1000 bootstrap blocs30 PCG xorshift seed20261227+année. Contrôler monotonicité de p1−p0 en s, pas de classement inversé en RANK-FIX, seuls seuils changent. Fixtures score unique et rangs avec égalités, buffers ajoutés après calcul, aucune étiquette TEST avant prédiction. Budget60s mono CPU. Données historiques personnelles, pas de prédictions/paramètres, aucune réserve. Aucun indépendant intact, aucune promotion, TWIN non apparié.
