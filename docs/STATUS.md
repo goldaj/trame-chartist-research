@@ -550,6 +550,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [5 ajustements,1290 diagnostics oracle séparés](../results/experiments/20261227_h1_word_collision_ceiling_transport/REPORT.md). Mot8 oracle63,375 % (>deux placebos libres) mais support≥20 seulement312/2858, oracle restreint56,605 sous placebos restreints, causal53,644 vs LAST55,987. Mot12 oracle86,122 sous placebo blocs86,874,0 admissible, causal49,518. Même piège qu'à J+1. **111 lots,2441 ajustements/rejeux (37 H+1, 74 J+1/alternatives)**,968 synthétiques,410 rapports lus. Réserve fermée.
 
+### 27 décembre 2026 · Identité de gain directionnel du raffinement
+
+- [Démonstration et 102400 fixtures entières](../research/glass_ceiling/20261227_refinement_direction_identity/REPORT.md). BA* fine−grossière = 1/2∑ min(masse positive,masse négative) par cellule grossière, sur support identique. Gain nul si pas de signes contradictoires dans les cellules ; probabilités plus précises n'impliquent pas gain de direction. Préfiltre TRAIN/support/transport, pas preuve de plafond réel. **111 lots,2441 ajustements,968 synthétiques,410 rapports inchangés** ; fixtures méthodologiques non comptées comme fits. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
