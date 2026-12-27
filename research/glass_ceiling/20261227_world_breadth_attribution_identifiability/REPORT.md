@@ -1,0 +1,7 @@
+# Identification de la direction d'un actif par la largeur du monde
+
+[Protocole](PROTOCOL.md) gelé au commit 283d8440672d5807bb1153305aa4e77268af969b. 508 configurations binaires N2–8, 816 multisets de trois vecteurs N4, 35 histogrammes, assertions exactes PASS.
+
+**Proposition.** Si l'on connaît seulement la loi de K=Σ_i Y_i, alors la probabilité de Y1=1 est comprise entre P(K=N) et 1−P(K=0). Les deux bornes sont atteignables : conditionnellement à chaque k intermédiaire, choisir une configuration de k hausses contenant Y1 (borne haute) ou l'excluant (borne basse). Toute mixture entre les deux conserve la loi de K. Si les actifs sont échangeables conditionnellement à K, toutes les espérances E(Y_i|K=k) valent k/N par symétrie et somme k ; alors E(Y1)=E(K)/N. Ce n'est pas une conséquence de la loi de K seule.
+
+Les 816 multisets N4 donnent 35 histogrammes ; 31 laissent au moins deux valeurs possibles de P(Y1=1), et 10 ont l'intervalle intégral [0,1]. Exemple : K=2 systématiquement, largeur prédite correctement à 100 %, mais le BTC peut toujours être en hausse ou toujours en baisse selon quels actifs constituent les deux hausses. L'hypothèse échangeable donnerait 0,5 dans cet exemple. Si le but est un token monde riche, il est nécessaire de conserver l'identité des actifs ou d'apprendre une attribution conditionnelle vérifiable ; améliorer le compte ne garantit pas la direction. **Résultat de construction, pas de performance du BTC.** [Code et agrégats](metrics.json), exécution `node run.js`, aucun fit ni réserve.

@@ -954,6 +954,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [16 rejeux](../results/experiments/20261227_d1_breadth_attribution_direction/REPORT.md) : EXACT=COUNT à1,11e−16 et même vecteur, K-EXCH/ATTR-GLOBAL mêmes décisions 59,011 % sur731. NLL ATTR-GLOBAL .678801 vs .689022, mais dégradation2019. COARSE57,558, LAG49,383. Pas gain directionnel ni transport de calibration. **155 lots, 4151 ajustements (53 H+1, 102 autres), 968 synthétiques précédents, 870 rapports**, aucune promotion.
 
+### 27 décembre 2026 · Identification par la largeur
+
+- [508 configurations et 816 multisets synthétiques](../research/glass_ceiling/20261227_world_breadth_attribution_identifiability/REPORT.md) : P(Y1=1)∈[P(K=N),1−P(K=0)] exact ; 31/35 histogrammes N4 ambigus, 10 intervalle[0,1]. Prédire K parfaitement ne suffit pas à attribuer direction, échangeabilité hypothèse supplémentaire. Total marché **155 lots, 4151 ajustements**, 968 synthétiques précédents, 870 rapports.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
