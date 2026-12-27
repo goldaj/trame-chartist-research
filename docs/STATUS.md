@@ -258,6 +258,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Six règles × six fenêtres](../results/experiments/20261227_d1_class_conditional_markov_grammar/REPORT.md), 36 bras : BAG 55,986 % vs LAST44,059 en 2015 (borne +7,380 pp) ; MARKOV 55,063 vs46,597 en 2017 (borne +1,780). 2018 tous perdent, 2020/21 LAST57,362 vs MARKOV48,286, inverse53,400 ; 213 décisions différentes entre deux versions Markov. Gain non transporté, classement instable. Total 63 lots marché/associés, 844 bras (23 H+1, 40 J+1/alternatives), 840 synthétiques distincts et 90 rapports lus. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Conditions de source avant nouvelle acquisition
+
+- [Contrôle Binance Vision version 1.1](../research/data/20261227_binance_vision_terms_gate/REPORT.md) : distinction recherche non commerciale, traitement par prestataire et redistribution des dérivés CC BY-NC-SA. SOL/USDT non acquis ; Coin Metrics CC BY-NC, non acquis. Réutilisation des lots Binance mise en attente de qualification des droits et de la rétention ; poursuivre les autres sources. 63 lots, 844 bras marché/associés + 840 synthétiques et 90 rapports lus inchangés. Aucun accès réserve.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.

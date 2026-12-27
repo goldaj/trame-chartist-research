@@ -24,4 +24,4 @@ Les études récentes S3.1C–G utilisent TRAIN avant 2020 et MONITOR 2020–202
 
 ## Licence
 
-La [licence MIT](LICENSE) couvre le code, les analyses et la documentation créés par goldaj. Les données de marché conservent leurs conditions d’origine. La [notice des données Bitstamp](research/data/PUBLIC_DATA_README_20261026.md) précise les segments concernés par CC BY-SA 4.0 et CC BY 4.0 et les attributions à conserver.
+La [licence MIT](LICENSE) couvre le code, les analyses et la documentation créés par goldaj. Les données de marché et les éléments dérivés soumis à des conditions tierces conservent les termes de leurs sources ; la MIT ne les relicencie pas. Voir [le contrôle Binance Vision du 27 décembre](research/data/20261227_binance_vision_terms_gate/REPORT.md) pour les limites de réutilisation des lots dépendant de cette source. La [notice des données Bitstamp](research/data/PUBLIC_DATA_README_20261026.md) précise les segments concernés par CC BY-SA 4.0 et CC BY 4.0 et les attributions à conserver.
