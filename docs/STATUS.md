@@ -70,6 +70,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Six bras emboîtés](../results/experiments/20261227_d1_dyadic_completed_tokens/REPORT.md), 731 jours : CLOSED 50,121 %, SHIFT 53,081 %, ROLL 51,288 %, LAST 57,362 %. Âge et segment partiel n'apportent pas de gain confirmé. Total 21 lots, 178 bras/ajustements (8 H+1, 13 J+1). Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Origine du signal par amplitude H+1
+
+- [Six bras et diagnostic d'amplitude](../results/experiments/20261227_h1_signal_size_decomposition/REPORT.md), 2878 heures DEV : LAST 55,977 %, BOTH 56,078 % (borne négative). 79,3 % de l'excès descriptif de BA au-dessus de 50 % vient des mouvements futurs 10–50 bp, non connus à l'origine ; quasi-égalités contribuent négativement. Aucun nouveau gain causal établi. Total 22 lots, 184 bras/ajustements (9 H+1, 13 J+1). Aucun 60 % confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
