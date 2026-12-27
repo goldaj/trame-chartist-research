@@ -1,0 +1,182 @@
+[
+  {
+    "n": 21,
+    "path": "results/experiments/20261219_grammar_h1_context_switch/REPORT.md",
+    "sha": "30a77153246a9e8181e0f56d81f80009d64769c3",
+    "status": "read",
+    "family": "S",
+    "comparison": "Dynamique54,937 vs quantiles55,553, fine55,663, inversée55,568",
+    "finding": "La sélection active n'apporte pas de correction nette (49/63)."
+  },
+  {
+    "n": 22,
+    "path": "results/experiments/20261219_h1_quantile_baseline_transport/REPORT.md",
+    "sha": "42cc7d83fb2effafb3de6ce8418865e42030fb38",
+    "status": "read",
+    "family": "M",
+    "comparison": "Long54,228 vs MATCH51,094 / récent51,786 ; CUT58,455",
+    "finding": "Taille/diversité aident ce témoin faible ; pas de gain sur CUT."
+  },
+  {
+    "n": 23,
+    "path": "results/experiments/20261219_meta_ltc_hint_breakdown/REPORT.md",
+    "sha": "8f2fcaae215f9bf4f7a85fe07559112c59f7e7bf",
+    "status": "read",
+    "family": "D",
+    "comparison": "LTC59,30 vs TWIN56,65 en 2020 ; 55,25 vs55,70 en 2021",
+    "finding": "20 décisions distinctes du BTC seul, 13 corrections/7 dommages. Transport négatif."
+  },
+  {
+    "n": 24,
+    "path": "results/experiments/20261219_d1_native_online_gradient/REPORT.md",
+    "sha": "1d9b19696c69799d879af0faf06c0ded83f2c626",
+    "status": "read",
+    "family": "M",
+    "comparison": "Online55,00 vs gelé56,27/TWIN56,32 ; retard54,24",
+    "finding": "Test de causalité 372 prédictions invariantes ; amélioration minime 2020, perte 2021."
+  },
+  {
+    "n": 25,
+    "path": "results/experiments/20261219_d1_sign_vs_magnitude/REPORT.md",
+    "sha": "c2d28a3a1d7ff7d191439bb15763d57b8e143316",
+    "status": "read",
+    "family": "R",
+    "comparison": "Ridge54,871, Huber54,438, logistique54,650, TWIN56,317",
+    "finding": "MAE amplitude meilleure ne garantit pas direction."
+  },
+  {
+    "n": 26,
+    "path": "results/experiments/20261219_h1_bitstamp_2018_source_gate/REPORT.md",
+    "sha": "56cd31cdf9a0b51482f24224fc493eb15839b09d",
+    "status": "read",
+    "family": "D",
+    "comparison": "4344/4344 heures ; 4343 labels concordants",
+    "finding": "Identité source seulement, pas d'indépendance du benchmark."
+  },
+  {
+    "n": 27,
+    "path": "results/experiments/20261219_h1_bitstamp_2020_source_gate/REPORT.md",
+    "sha": "a212844591a8ac174ef61a9e57063cd9fdf70029",
+    "status": "read",
+    "family": "D",
+    "comparison": "Trois tentatives sans fichier",
+    "finding": "Échec acquisition, aucun score ; ne pas répéter."
+  },
+  {
+    "n": 28,
+    "path": "results/experiments/20261219_d1_coinbase_label_identity/REPORT.md",
+    "sha": "98b794111b50241862915b102663913c89327d27",
+    "status": "read",
+    "family": "D",
+    "comparison": "Deux timeouts Coinbase",
+    "finding": "Identité de labels inconnue, pas de test."
+  },
+  {
+    "n": 29,
+    "path": "results/experiments/20261219_d1_xaut_source_gate/REPORT.md",
+    "sha": "153e5da0457861f65cd213d6db7208a92ddc800d",
+    "status": "read",
+    "family": "D",
+    "comparison": "Deux timeouts XAUt",
+    "finding": "Pas de conclusion sur cette cible."
+  },
+  {
+    "n": 30,
+    "path": "results/experiments/20261219_world_m2_vintage_feb2021/REPORT.md",
+    "sha": "5cf382fbb15564b6d9d80ece1d89c6429a566c26",
+    "status": "read",
+    "family": "D",
+    "comparison": "M1 reclassé de plus de 11000 Md, M2 quasi stable",
+    "finding": "Distinguer révision, définition et véritable publication ; pas de score."
+  },
+  {
+    "n": 31,
+    "path": "results/experiments/20261219_grammar_h1_echo_lag/REPORT.md",
+    "sha": "9b45db32273155d6285704cc998adf32963863f2",
+    "status": "read",
+    "family": "S",
+    "comparison": "Écho54,60 vs quantile55,55 et permuté54,70",
+    "finding": "Champ moyen redondant, 242 corrections/263 dommages."
+  },
+  {
+    "n": 32,
+    "path": "results/experiments/20261219_d1_local_analogs/REPORT.md",
+    "sha": "2bb9b998212fd8f7e9bb2df26bca1effda359afd",
+    "status": "read",
+    "family": "M",
+    "comparison": "41 analogues47,47 vs TWIN56,32 et retard53,59",
+    "finding": "Les voisins frais perdent face au témoin retardé."
+  },
+  {
+    "n": 33,
+    "path": "results/experiments/20261219_h1_cut_block_length/REPORT.md",
+    "sha": "5ee2a05ec932f5d7a3bfcd2849f08782f5d4e5a5",
+    "status": "read",
+    "family": "M",
+    "comparison": "CUT55,31 ; borne 54,54–54,72 selon blocs",
+    "finding": "Le choix de grain doit être fixé et incertitude explicitée."
+  },
+  {
+    "n": 34,
+    "path": "results/experiments/20261219_d1_twin_block_length/REPORT.md",
+    "sha": "6dcc25a290d535b3c5d86bc2460351fc53104f75",
+    "status": "read",
+    "family": "M",
+    "comparison": "TWIN56,32 ; bornes53,23–53,89",
+    "finding": "Plus long n'est pas forcément conservateur ; borne loin du seuil."
+  },
+  {
+    "n": 35,
+    "path": "results/experiments/20261219_meta_minimum_confirmation_size/REPORT.md",
+    "sha": "4ac9ad49b70995e76dda93ed3765f0534c00efa2",
+    "status": "read",
+    "family": "M",
+    "comparison": "BA vraie62%, puissance80% : ~3642 dates iid ou7284 D=2",
+    "finding": "Puissance limitée J+1 ; ne pas confondre point et borne."
+  },
+  {
+    "n": 36,
+    "path": "results/experiments/20261219_grammar_one_bit_dynamic_clock/REPORT.md",
+    "sha": "356a66b5575ef847b07e6b8f71a72e5988adcb16",
+    "status": "read",
+    "family": "S",
+    "comparison": "Synthétique routeur256/256 vs positions fixes192/256",
+    "finding": "État informatif peut indiquer où lire ; pas une preuve marché."
+  },
+  {
+    "n": 37,
+    "path": "results/experiments/20261219_world_retail_vintage/REPORT.md",
+    "sha": "de395a6beb1720f16667c9f9755e003274b1e483",
+    "status": "read",
+    "family": "D",
+    "comparison": "Ventes détail : UTC différent selon DST ; révision +1,0 puis−1,4 pt",
+    "finding": "Séparer avance/révision et disponibilité réelle."
+  },
+  {
+    "n": 38,
+    "path": "results/experiments/20261219_world_bls_real_wages_join/REPORT.md",
+    "sha": "39639bbabe1366f789ffde110ecff9a34dbf06bf",
+    "status": "read",
+    "family": "D",
+    "comparison": "CPI et salaires même embargo ; réel horaire octobre révisé−0,5→−0,6%",
+    "finding": "Non-indépendance des champs, disponibilité jointe max."
+  },
+  {
+    "n": 39,
+    "path": "results/experiments/20261219_d1_fred_coinbase_clock/REPORT.md",
+    "sha": "194f0928c20389739fe8126695229664df0c91dc",
+    "status": "read",
+    "family": "D",
+    "comparison": "FRED Coinbase 17h PST : date UTC ultérieure",
+    "finding": "Nom de date ne définit ni clôture ni disponibilité ; pas de valeur lue."
+  },
+  {
+    "n": 40,
+    "path": "results/experiments/20261219_d1_twin_ranking_ceiling/REPORT.md",
+    "sha": "3569abb6d9c054c79f8fba3c3d6c6a0d34f01fac",
+    "status": "read",
+    "family": "M",
+    "comparison": "TWIN56,32 ; plafond a posteriori 56,37 ; seuil2020→2021 54,24",
+    "finding": "Calibration monotone seule ne change pas le classement ; chercher information nouvelle."
+  }
+]

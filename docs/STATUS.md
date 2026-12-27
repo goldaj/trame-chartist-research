@@ -250,6 +250,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Gate 2018](../results/experiments/20261227_h1_zecbtc_longer_training/SOURCE_GATE.md) : 43 hors grille et 3 partielles, arrêté avant fit ; [nouveau protocole 36 ajustements](../results/experiments/20261227_h1_zecbtc_longer_training_grid_filtered/REPORT.md), 8653 heures valides 2018, SHORT1374/LONG9715/MATCH1374, DEV1337. BTC DETAIL SHORT57,069 %, LONG56,480 % identique LAST, MATCH51,839 %. LAG LONG revient à LAST ; ZEC/BTC OTHER LONG/MATCH revient à LAST53,487 %. Aucun gain face aux témoins forts. Total 62 lots marché/associés, 808 bras marché/associés, 840 synthétiques séparés, 23 H+1/39 J+1 et alternatives. Aucun 60 % confirmé.
 
+### 27 décembre 2026 · Audit historique, deuxième lot
+
+- [Rapports 21–40](../research/glass_ceiling/historical_report_review_20261227/batch_002.md), 20 lus, 0 exclu : coupe dynamique et échos perdent contre quantiles ; LTC proche de 60 % en 2020 ne transporte pas, seulement 20 décisions distinctes du BTC seul ; meilleur seuil rétrospectif TWIN 56,37 % vs 56,32 %, changement de classement nécessaire. 90 rapports lus au cumul (50 récents + 40 historiques), 1931 chemins historiques restants. 62 lots marché/associés, 808 bras marché/associés + 840 synthétiques séparés inchangés. Aucun accès réserve ni gain confirmé.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
