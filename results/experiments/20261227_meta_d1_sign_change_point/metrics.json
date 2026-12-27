@@ -1,0 +1,768 @@
+{
+  "fixtures": "PASS",
+  "data_fnv1a64": "8bc16902c74ab2e0",
+  "results": [
+    {
+      "period": "2015",
+      "train": 1094,
+      "n": 365,
+      "scores": [
+        {
+          "name": "PERSIST",
+          "ba": 0.4405878110349801,
+          "persistence": 365,
+          "switches": 0,
+          "vs": {
+            "PERSIST": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0
+            },
+            "FIXED": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0
+            }
+          }
+        },
+        {
+          "name": "FIXED",
+          "ba": 0.4405878110349801,
+          "persistence": 365,
+          "switches": 0,
+          "vs": {
+            "PERSIST": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0
+            },
+            "FIXED": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0
+            }
+          }
+        },
+        {
+          "name": "EWMA",
+          "ba": 0.5594121889650199,
+          "persistence": 0,
+          "switches": 0,
+          "vs": {
+            "PERSIST": {
+              "delta": 0.11882437793003975,
+              "lower": 0.03466438020578147,
+              "repairs": 204,
+              "harms": 161
+            },
+            "FIXED": {
+              "delta": 0.11882437793003975,
+              "lower": 0.03466438020578147,
+              "repairs": 204,
+              "harms": 161
+            }
+          }
+        },
+        {
+          "name": "BOCPD",
+          "ba": 0.5256791681692512,
+          "persistence": 68,
+          "switches": 44,
+          "vs": {
+            "PERSIST": {
+              "delta": 0.08509135713427107,
+              "lower": -0.005429864253393667,
+              "repairs": 164,
+              "harms": 133
+            },
+            "FIXED": {
+              "delta": 0.08509135713427107,
+              "lower": -0.005429864253393667,
+              "repairs": 164,
+              "harms": 133
+            }
+          }
+        },
+        {
+          "name": "LAG",
+          "ba": 0.5642354850342589,
+          "persistence": 46,
+          "switches": 37,
+          "vs": {
+            "PERSIST": {
+              "delta": 0.12364767399927878,
+              "lower": 0.046555969252942586,
+              "repairs": 182,
+              "harms": 137
+            },
+            "FIXED": {
+              "delta": 0.12364767399927878,
+              "lower": 0.046555969252942586,
+              "repairs": 182,
+              "harms": 137
+            }
+          }
+        },
+        {
+          "name": "ORACLE",
+          "ba": 1,
+          "persistence": 161,
+          "switches": 194,
+          "vs": {
+            "PERSIST": {
+              "delta": 0.5594121889650199,
+              "lower": 0.5173321901028907,
+              "repairs": 204,
+              "harms": 0
+            },
+            "FIXED": {
+              "delta": 0.5594121889650199,
+              "lower": 0.5173321901028907,
+              "repairs": 204,
+              "harms": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "period": "2016",
+      "train": 1459,
+      "n": 366,
+      "scores": [
+        {
+          "name": "PERSIST",
+          "ba": 0.4693223443223443,
+          "persistence": 366,
+          "switches": 0,
+          "vs": {
+            "PERSIST": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0
+            },
+            "FIXED": {
+              "delta": -0.06135531135531136,
+              "lower": -0.13805228558324417,
+              "repairs": 176,
+              "harms": 190
+            }
+          }
+        },
+        {
+          "name": "FIXED",
+          "ba": 0.5306776556776557,
+          "persistence": 0,
+          "switches": 0,
+          "vs": {
+            "PERSIST": {
+              "delta": 0.06135531135531136,
+              "lower": -0.0007585335018963357,
+              "repairs": 190,
+              "harms": 176
+            },
+            "FIXED": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0
+            }
+          }
+        },
+        {
+          "name": "EWMA",
+          "ba": 0.508058608058608,
+          "persistence": 55,
+          "switches": 12,
+          "vs": {
+            "PERSIST": {
+              "delta": 0.03873626373626371,
+              "lower": -0.022901696988228096,
+              "repairs": 160,
+              "harms": 151
+            },
+            "FIXED": {
+              "delta": -0.02261904761904765,
+              "lower": -0.04939009054325956,
+              "repairs": 25,
+              "harms": 30
+            }
+          }
+        },
+        {
+          "name": "BOCPD",
+          "ba": 0.49514652014652016,
+          "persistence": 112,
+          "switches": 51,
+          "vs": {
+            "PERSIST": {
+              "delta": 0.025824175824175843,
+              "lower": -0.0351080364489684,
+              "repairs": 130,
+              "harms": 124
+            },
+            "FIXED": {
+              "delta": -0.035531135531135516,
+              "lower": -0.08148148148148149,
+              "repairs": 52,
+              "harms": 60
+            }
+          }
+        },
+        {
+          "name": "LAG",
+          "ba": 0.5033882783882784,
+          "persistence": 122,
+          "switches": 54,
+          "vs": {
+            "PERSIST": {
+              "delta": 0.034065934065934056,
+              "lower": -0.0127342839207246,
+              "repairs": 125,
+              "harms": 119
+            },
+            "FIXED": {
+              "delta": -0.027289377289377303,
+              "lower": -0.08653846153846154,
+              "repairs": 57,
+              "harms": 65
+            }
+          }
+        },
+        {
+          "name": "ORACLE",
+          "ba": 1,
+          "persistence": 176,
+          "switches": 181,
+          "vs": {
+            "PERSIST": {
+              "delta": 0.5306776556776557,
+              "lower": 0.4996207332490519,
+              "repairs": 190,
+              "harms": 0
+            },
+            "FIXED": {
+              "delta": 0.4693223443223443,
+              "lower": 0.43097385720837794,
+              "repairs": 176,
+              "harms": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "period": "2017",
+      "train": 1825,
+      "n": 365,
+      "scores": [
+        {
+          "name": "PERSIST",
+          "ba": 0.5340328808070743,
+          "persistence": 365,
+          "switches": 0,
+          "vs": {
+            "PERSIST": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0
+            },
+            "FIXED": {
+              "delta": 0.06806576161414868,
+              "lower": 0.004909983633387877,
+              "repairs": 201,
+              "harms": 164
+            }
+          }
+        },
+        {
+          "name": "FIXED",
+          "ba": 0.46596711919292566,
+          "persistence": 0,
+          "switches": 0,
+          "vs": {
+            "PERSIST": {
+              "delta": -0.06806576161414868,
+              "lower": -0.12428119144537053,
+              "repairs": 164,
+              "harms": 201
+            },
+            "FIXED": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0
+            }
+          }
+        },
+        {
+          "name": "EWMA",
+          "ba": 0.5288018433179724,
+          "persistence": 313,
+          "switches": 5,
+          "vs": {
+            "PERSIST": {
+              "delta": -0.00523103748910192,
+              "lower": -0.02773064353946707,
+              "repairs": 23,
+              "harms": 29
+            },
+            "FIXED": {
+              "delta": 0.06283472412504676,
+              "lower": 0.006034482758620688,
+              "repairs": 172,
+              "harms": 141
+            }
+          }
+        },
+        {
+          "name": "BOCPD",
+          "ba": 0.4993149831859509,
+          "persistence": 285,
+          "switches": 54,
+          "vs": {
+            "PERSIST": {
+              "delta": -0.03471789762112343,
+              "lower": -0.07027657338063328,
+              "repairs": 32,
+              "harms": 48
+            },
+            "FIXED": {
+              "delta": 0.03334786399302525,
+              "lower": -0.031001155920883636,
+              "repairs": 153,
+              "harms": 132
+            }
+          }
+        },
+        {
+          "name": "LAG",
+          "ba": 0.5318688504172375,
+          "persistence": 268,
+          "switches": 59,
+          "vs": {
+            "PERSIST": {
+              "delta": -0.002164030389836813,
+              "lower": -0.03451797385620915,
+              "repairs": 45,
+              "harms": 52
+            },
+            "FIXED": {
+              "delta": 0.06590173122431187,
+              "lower": 0.01059952621028974,
+              "repairs": 149,
+              "harms": 119
+            }
+          }
+        },
+        {
+          "name": "ORACLE",
+          "ba": 1,
+          "persistence": 201,
+          "switches": 181,
+          "vs": {
+            "PERSIST": {
+              "delta": 0.46596711919292566,
+              "lower": 0.43785940427731473,
+              "repairs": 164,
+              "harms": 0
+            },
+            "FIXED": {
+              "delta": 0.5340328808070743,
+              "lower": 0.502454991816694,
+              "repairs": 201,
+              "harms": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "period": "2018",
+      "train": 2190,
+      "n": 365,
+      "scores": [
+        {
+          "name": "PERSIST",
+          "ba": 0.4436835465849702,
+          "persistence": 365,
+          "switches": 0,
+          "vs": {
+            "PERSIST": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0
+            },
+            "FIXED": {
+              "delta": -0.11263290683005955,
+              "lower": -0.18030075187969924,
+              "repairs": 162,
+              "harms": 203
+            }
+          }
+        },
+        {
+          "name": "FIXED",
+          "ba": 0.5563164534150298,
+          "persistence": 0,
+          "switches": 0,
+          "vs": {
+            "PERSIST": {
+              "delta": 0.11263290683005955,
+              "lower": 0.05225225225225225,
+              "repairs": 203,
+              "harms": 162
+            },
+            "FIXED": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0
+            }
+          }
+        },
+        {
+          "name": "EWMA",
+          "ba": 0.5179461764882561,
+          "persistence": 122,
+          "switches": 9,
+          "vs": {
+            "PERSIST": {
+              "delta": 0.07426262990328591,
+              "lower": 0.01251730155864476,
+              "repairs": 135,
+              "harms": 108
+            },
+            "FIXED": {
+              "delta": -0.03837027692677364,
+              "lower": -0.07631975867269986,
+              "repairs": 54,
+              "harms": 68
+            }
+          }
+        },
+        {
+          "name": "BOCPD",
+          "ba": 0.4763621072865982,
+          "persistence": 105,
+          "switches": 67,
+          "vs": {
+            "PERSIST": {
+              "delta": 0.032678560701628,
+              "lower": -0.04038946988820771,
+              "repairs": 136,
+              "harms": 124
+            },
+            "FIXED": {
+              "delta": -0.07995434612843155,
+              "lower": -0.12122445288478928,
+              "repairs": 38,
+              "harms": 67
+            }
+          }
+        },
+        {
+          "name": "LAG",
+          "ba": 0.5152580044452454,
+          "persistence": 133,
+          "switches": 65,
+          "vs": {
+            "PERSIST": {
+              "delta": 0.07157445786027516,
+              "lower": 0.00552453011469405,
+              "repairs": 129,
+              "harms": 103
+            },
+            "FIXED": {
+              "delta": -0.04105844896978439,
+              "lower": -0.07965465465465466,
+              "repairs": 59,
+              "harms": 74
+            }
+          }
+        },
+        {
+          "name": "ORACLE",
+          "ba": 1,
+          "persistence": 162,
+          "switches": 198,
+          "vs": {
+            "PERSIST": {
+              "delta": 0.5563164534150298,
+              "lower": 0.5261261261261261,
+              "repairs": 203,
+              "harms": 0
+            },
+            "FIXED": {
+              "delta": 0.4436835465849702,
+              "lower": 0.40984962406015035,
+              "repairs": 162,
+              "harms": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "period": "2019",
+      "train": 2555,
+      "n": 365,
+      "scores": [
+        {
+          "name": "PERSIST",
+          "ba": 0.48994771006130544,
+          "persistence": 365,
+          "switches": 0,
+          "vs": {
+            "PERSIST": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0
+            },
+            "FIXED": {
+              "delta": -0.020104579877389117,
+              "lower": -0.11305340301555836,
+              "repairs": 179,
+              "harms": 186
+            }
+          }
+        },
+        {
+          "name": "FIXED",
+          "ba": 0.5100522899386946,
+          "persistence": 0,
+          "switches": 0,
+          "vs": {
+            "PERSIST": {
+              "delta": 0.020104579877389117,
+              "lower": -0.0641025641025641,
+              "repairs": 186,
+              "harms": 179
+            },
+            "FIXED": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0
+            }
+          }
+        },
+        {
+          "name": "EWMA",
+          "ba": 0.4997445606443082,
+          "persistence": 138,
+          "switches": 16,
+          "vs": {
+            "PERSIST": {
+              "delta": 0.00979685058300278,
+              "lower": -0.062038205081996756,
+              "repairs": 115,
+              "harms": 112
+            },
+            "FIXED": {
+              "delta": -0.010307729294386336,
+              "lower": -0.05810810810810811,
+              "repairs": 67,
+              "harms": 71
+            }
+          }
+        },
+        {
+          "name": "BOCPD",
+          "ba": 0.5145450174299796,
+          "persistence": 184,
+          "switches": 46,
+          "vs": {
+            "PERSIST": {
+              "delta": 0.02459730736867416,
+              "lower": -0.03567536477568566,
+              "repairs": 95,
+              "harms": 86
+            },
+            "FIXED": {
+              "delta": 0.004492727491285042,
+              "lower": -0.051651651651651656,
+              "repairs": 93,
+              "harms": 91
+            }
+          }
+        },
+        {
+          "name": "LAG",
+          "ba": 0.5102175742276716,
+          "persistence": 176,
+          "switches": 42,
+          "vs": {
+            "PERSIST": {
+              "delta": 0.020269864166366114,
+              "lower": -0.035976086042179896,
+              "repairs": 98,
+              "harms": 91
+            },
+            "FIXED": {
+              "delta": 0.00016528428897699676,
+              "lower": -0.060851409000781106,
+              "repairs": 88,
+              "harms": 88
+            }
+          }
+        },
+        {
+          "name": "ORACLE",
+          "ba": 1,
+          "persistence": 179,
+          "switches": 179,
+          "vs": {
+            "PERSIST": {
+              "delta": 0.5100522899386946,
+              "lower": 0.46794871794871795,
+              "repairs": 186,
+              "harms": 0
+            },
+            "FIXED": {
+              "delta": 0.48994771006130544,
+              "lower": 0.44347329849222084,
+              "repairs": 179,
+              "harms": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "period": "2020–21",
+      "train": 2920,
+      "n": 731,
+      "scores": [
+        {
+          "name": "PERSIST",
+          "ba": 0.42638115502437113,
+          "persistence": 731,
+          "switches": 0,
+          "vs": {
+            "PERSIST": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0
+            },
+            "FIXED": {
+              "delta": -0.14723768995125786,
+              "lower": -0.21010230179028133,
+              "repairs": 315,
+              "harms": 416
+            }
+          }
+        },
+        {
+          "name": "FIXED",
+          "ba": 0.573618844975629,
+          "persistence": 0,
+          "switches": 0,
+          "vs": {
+            "PERSIST": {
+              "delta": 0.14723768995125786,
+              "lower": 0.08628511203775834,
+              "repairs": 416,
+              "harms": 315
+            },
+            "FIXED": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0
+            }
+          }
+        },
+        {
+          "name": "EWMA",
+          "ba": 0.573618844975629,
+          "persistence": 0,
+          "switches": 0,
+          "vs": {
+            "PERSIST": {
+              "delta": 0.14723768995125786,
+              "lower": 0.08628511203775834,
+              "repairs": 416,
+              "harms": 315
+            },
+            "FIXED": {
+              "delta": 0,
+              "lower": 0,
+              "repairs": 0,
+              "harms": 0
+            }
+          }
+        },
+        {
+          "name": "BOCPD",
+          "ba": 0.5601656933315224,
+          "persistence": 137,
+          "switches": 64,
+          "vs": {
+            "PERSIST": {
+              "delta": 0.1337845383071513,
+              "lower": 0.0807332771435139,
+              "repairs": 344,
+              "harms": 250
+            },
+            "FIXED": {
+              "delta": -0.013453151644106542,
+              "lower": -0.040631410987007066,
+              "repairs": 65,
+              "harms": 72
+            }
+          }
+        },
+        {
+          "name": "LAG",
+          "ba": 0.5569174702340531,
+          "persistence": 147,
+          "switches": 70,
+          "vs": {
+            "PERSIST": {
+              "delta": 0.130536315209682,
+              "lower": 0.0712106761134829,
+              "repairs": 338,
+              "harms": 246
+            },
+            "FIXED": {
+              "delta": -0.016701374741575847,
+              "lower": -0.04929300269476489,
+              "repairs": 69,
+              "harms": 78
+            }
+          }
+        },
+        {
+          "name": "ORACLE",
+          "ba": 1,
+          "persistence": 315,
+          "switches": 352,
+          "vs": {
+            "PERSIST": {
+              "delta": 0.5736188449756289,
+              "lower": 0.5431425560188792,
+              "repairs": 416,
+              "harms": 0
+            },
+            "FIXED": {
+              "delta": 0.426381155024371,
+              "lower": 0.39494884910485933,
+              "repairs": 315,
+              "harms": 0
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
