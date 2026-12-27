@@ -894,6 +894,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Positions 741–760](../research/glass_ceiling/historical_report_review_20261227/batch_038.md) : distinction vrai parser récursif/quorum précédent fixe, repli hors clôture, minute enrichit contexte sans ajouter de cibles J+1, profondeur/aire peuvent suffire aux mêmes décisions que mémoire détaillée. **810 rapports (50+760), 1211 restants.** 149 lots et 3943 ajustements inchangés.
 
+### 27 décembre 2026 · Routeur de regret observé préquentiel COUNT
+
+- [4 experts +6 routeurs, 30 rejeux](../results/experiments/20261227_d1_peer_count_prequential_regret_router/REPORT.md) : CUMGLOBAL exact OLD59,011 % sur731 ; CELL30 57,172 %, GLOBAL30 57,154 %, CUMCELL57,996 %. Témoin LAG30 59,308 % mais borne −1,603 pp. Réponse réelle réutilisée une fois après clôture, pas de détection utile. **150 lots, 3973 ajustements/rejeux (52 H+1, 98 autres), 968 synthétiques précédents, 810 rapports**, aucune promotion.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
