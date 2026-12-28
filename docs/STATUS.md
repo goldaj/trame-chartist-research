@@ -1668,6 +1668,11 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 1741–1760)](../research/glass_ceiling/historical_report_review_20261227/batch_088.md) : **GRAMMARPICK/GRAMMARROUT et DISPUTE oracle≠routeur déjà identifié**, FACTORTOKEN/FACTORPHRASE guide bonne grammaire, GRAMMARSHIFT/NESTEDCHILD/NESTEDDAY anciens parseurs conditionnels, ECBREGISTER/PULSE garde calendaire, ECBPACE rappel≠surprise. **1810 rapports lus (50+1760),211 chemins restent ;288 lots/9851 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
 
+
+### 28 décembre 2026 · Quotient trajectoires anonymes trois jours multi-actifs
+
+- [64 évaluations,4096 fixtures,28672 contrôles](../results/experiments/20261228_world_d1_three_day_trajectory_quotient/REPORT.md). **4096→960 (trajectoires)→512 (comptes par jour)**, BTC TRAIN326→227→212, DEV inconnues218→129→104; ROT95/731 distinct. TRAJ53,293/DAY53,195 vsCOUNT59,011−42 nettes ; 2019 TRAJ56,626 vs51,968 borne+.203→53,293. Prior égaux/orbitaux BA identiques, NLL différentes. Pas de transport. **289 lots,9915 évaluations (103 H+1,186 autres),17786 candidats internes,968 précédents,1810 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
