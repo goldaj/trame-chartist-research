@@ -1439,6 +1439,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 1501–1520)](../research/glass_ceiling/historical_report_review_20261227/batch_076.md) : DISAGREEMENTPARTS oracle≠routeur, GRAYBOOST seuils alias, MONOTONEPLURAL ambiguïté≠gain, WEATHERCLOCK/NEWSDISPERSION archives absentes, COTPROBABILITY épisodes, BITWITNESS log-perte inchangée direction. **1570 rapports lus (50+1520),451 chemins restent ;258 lots/8575 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
 
+### 28 décembre 2026 · Sélection honnête globale de profondeur J+1
+
+- [60 évaluations,515 fixtures](../results/experiments/20261228_d1_honest_global_prefix_selection/REPORT.md). Remplace Pareto local trop strict par B global, 4 profondeurs et borne 1,25 %. Profondeur8 gain B nominal 6/6 mais aucune des24 comparaisons passe ; profondeur0 sélectionnée6/6, refit exact LAST-FULL. Récent profondeur8 50,795 vs57,362,−47 nettes ; 2019 58,700 vs51,005 ne se transporte pas. **259 lots,8635 évaluations (93 H+1,166 autres),17786 candidats internes,968 précédents,1570 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
