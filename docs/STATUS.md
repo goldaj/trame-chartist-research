@@ -4390,3 +4390,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Chemin de rangs transversaux prix/activité](../results/experiments/20261228_world_cross_section_rank_path_area/REPORT.md) :64 évaluations,16 SHA,59049 fixtures (45240 aires non nulles),1944 vérifications permutation. XRP2019 ASSOC60,498 vsCOUNT56,689 borne+1,470 mais vsLAST58,100 borne−.917 ; 2020/21 ASSOC53,245 vsCOUNT57,538 borne−6,261. BTC COUNT59,011, AREA53,593, LAG55,272, JOINT50,713. Pas de transport, ni 60% BTC confirmé. **424 lots,17 372 évaluations/replays (150 H1,274 J1/autres),3 261 rapports,5 113 restant.** Réserve fermée.
+
+
+- [Feedback préquentiel aire H1](../results/experiments/20261228_h1_rank_area_prequential/REPORT.md) :56 évaluations, 14/14 BA fixes reproduites, 896 recomptages, 40 880 contrôles de préfixe. CUMUL : zéro bascule sur 14 combinaisons. RECENT-ROLL ASSOC novembre–décembre 56,492 contre 54,299 recent-fixed (borne +.970 pp) mais LAST57,207 (borne−1,597), ASSOC-AREA55,763 vs52,840 (+.865) mais LAST−2,740. Août–septembre dégradation. **425 lots,17 428 évaluations/replays (151 H1,274 J1/autres),3 261 rapports,5 113 restant.** Réserve fermée.
