@@ -1,0 +1,8 @@
+# Préenregistrement : dispersion relative des rendements entre pairs
+
+Différent de la rotation des rangs : le degré de divergence des trois pairs, normalisé par sa propre histoire courte, peut distinguer deux états de même nombre de hausses. Rendements bruts exacts `c_t/c_{t-1}>0` : dispersion max/min des trois pairs, indicateur au-dessus de la médiane des huit dispersions antérieures ; position cible sous/entre/au-dessus des rendements des pairs (égalité dans milieu). C'est une comparaison relative, pas de rendement futur.
+
+- BTC, ETH, XRP, LTC/USD Bitstamp D1 2018–21 existant, seize empreintes, support commun exige 10 jours d'entrée contigus à volume positif et cible lendemain. TRAIN 2018 puis 2018–19, DEV2019 puis2020/21.
+- LAST signe courant, COUNT signe cible et compte hausses pairs, DISP ajoute l'état de dispersion, POS ajoute position cible, JOINT ajoute les deux ; LAG-DISP/LAG-POS/LAG-JOINT utilisent ces champs de la veille mais gardent COUNT courant. Aucun seuil ajusté ; médiane strictement antérieure. Fréquences de classe, prior équilibré, concentration 4 sur alphabet nominal, seuil strict .5. 
+- 256 fixtures d'invariance des deux champs à multiplier tous les rendements par facteur positif, égalités incluses. 8×4×2=64 évaluations, 1000 bootstrap blocs de 30 jours respectant segments contigus, graines 20261228+année. Rapporter BA/NLL, réparations/dégradations par classe vs LAST/COUNT/retards, divergence des états.
+- Un CPU, <=60 s, aucune collecte ni dépense ; réserve fermée, DEV réutilisés. Gain transporté et borne positive contre meilleurs témoins nécessaires avant nouvelle étape, aucune promotion ici. Code et agrégats, jamais prix brut, poids ou résultat individuel.
