@@ -1689,6 +1689,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Certificat TRAIN mondial des priors de trajectoires](../research/glass_ceiling/20261228_world_trajectory_prior_full_decision_support/REPORT.md) : **zéro bascule sur 11 776 cellules** (16 tables), 11584 garanties par borne suffisante, 192 hors borne vérifiées exactes (DAY LTC ancien, XRP/LTC récent). 4096 fixtures,28672 contrôles, aucun seuil égal. Même direction pour priors égaux/orbitaux de chaque quotient figé, pas équivalence TRAJ/DAY. **290 lots,9929 évaluations,1850 rapports inchangés.** Réserve fermée.
 
+- [Horloge d'autorépétition du mot courant J1](../results/experiments/20261228_d1_self_border_clock/REPORT.md) : 60 évaluations, 6561 mots/262440 préfixes,614 durées exactes. BORDER130/112 vs MIRROR120/96, ANTI125/96, FIX4182 clôtures; BORDER50,795 vsCLOCK49,245 (borne−2,072), LAST57,362−47 nettes; EMIT2015 57,022 vs44,059→52,713. Pas de transport. **291 lots,9989 évaluations (104 H+1,187 autres),17786 candidats internes,968 précédents,1850 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
