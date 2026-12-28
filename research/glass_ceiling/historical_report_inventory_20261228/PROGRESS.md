@@ -59,3 +59,5 @@
 28 décembre 13 h 18 : [lot 029](batch_029.md), 580/6 353 relus, 5 773 restant, neuf qualifications sans backtest, aucun écart ni exclusion. Total de cette campagne 2 601 rapports. Pas de nouvelle simulation.
 
 28 décembre 13 h 25 : [lot 030](batch_030.md), 600/6 353 relus, 5 753 restant, neuf qualifications sans backtest, aucun écart ni exclusion. Total de cette campagne 2 621 rapports. Pas de nouvelle simulation.
+
+28 décembre 13 h 29 : [lot 031](batch_031.md), 620/6 353 relus, 5 733 restant, neuf qualifications sans backtest, aucun écart ni exclusion. Total de cette campagne 2 641 rapports. Pas de nouvelle simulation.

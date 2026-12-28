@@ -4104,3 +4104,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [Inventaire étendu 030](../research/glass_ceiling/historical_report_inventory_20261228/batch_030.md) : 600/6 353 supplémentaires, 5 753 restants, total 2 621 relus. KNOTWORD/NOVELWORD, TERNARYGATE/LOGITCLAUSE, SLOOS, correction TIC privé/officiel, capacité TRAIN. Aucun nouveau backtest.
 
 - [Régimes d'amplitude des pairs J+1](../results/experiments/20261228_world_d1_peer_range_excess_regime/REPORT.md) :96 évaluations,15 fixtures,16 SHA. BTC PEER-RANGE52,101−47 net, EXCESS51,362−48, COUNT59,011 ; 343/542 différences de code vs ABS. ETH RANGE58,490 local2019 +18 borne+1,109 vsCOUNT mais négative vsLAST, 2020/21 51,194−40. LTC retard supérieur au frais, pas de transfert. **360 lots,13 822 évaluations (129 H1,231 autres),2 621 rapports.**
+
+- [Inventaire étendu 031](../research/glass_ceiling/historical_report_inventory_20261228/batch_031.md) : 620/6 353 supplémentaires, 5 733 restants, total 2 641 relus. TYPEDSTACK, VOLUMEESCAPE/HULL, WIDTHTRANSPORT (réparation du contrôle NOVELWORD), WINDOWLATCH, trois études adjudications et limites de support macro. Aucun nouveau backtest.
