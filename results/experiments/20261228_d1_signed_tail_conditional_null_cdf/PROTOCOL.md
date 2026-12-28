@@ -1,0 +1,8 @@
+# Protocole gelé — token de contraste conditionnel au nul exact
+
+Le diagnostic `20261228_signed_amplitude_tail_exchangeability` indique REST asymétrique à histogramme fixé. Hypothèse : exprimer le contraste observé dans sa distribution combinatoire conditionnelle peut soustraire l'effet de composition. Ce n'est pas la p-valeur d'un test marché. 
+
+- BTC/USD Bitstamp CSV épinglé a8f2da91cb00fce75117ba5bf000384f240abd56, lignes 1–3654 FNV 8bc16902c74ab2e0, même support que `20261228_d1_signed_amplitude_tail_contrast`, amorce17, six fenêtres 2015–19/2020–21, cible t+1.
+- Garder 16 retours, top4/bottom4 rangs de module, H/L/S signes. Pour chaque histogramme (n−,n0,n+), énumération 10125 compositions pondérées, obtenir loi exacte H et H−L si les signes sont attribués uniformément aux positions. À l'histogramme actuel fixé, percentile médian F(x−)+0,5P(x), classe par tiers. REST-CDF utilise H dont 4H−S est monotone à S fixé; TAIL-CDF utilise H−L. Ni tirage ex post ni modèle ajusté pour CDF. 
+- LAST BAG TAIL-RAW REST-RAW reproduits, TAIL-CDF REST-CDF, JOINT BAG/REST-CDF, ROT/REVERSE réaffectent signes et recalculent CDF avec histogramme préservé, LAG CDF précédent/BAG actuel. Tous conditionnés dernier signe. Dictionnaire classe équilibrée masse4, seuil>.5. TRAIN antérieur, BA brut NLL R/H, bootstrap1000 blocs30j graine20261228+année, borne5% descriptive, 60 évaluations. Vérifier masses et symétrie du nul sur153 histogrammes, 4096 fixtures invariance croissante. Aucun choix selon DEV.
+- CPU <60s, code/agrégats uniquement. Aucun prix, poids, prévision individuelle. Aucune promotion ni réserve 2022–26, TWIN non apparié.
