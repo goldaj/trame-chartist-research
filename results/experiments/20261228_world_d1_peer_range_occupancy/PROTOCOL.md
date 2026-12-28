@@ -1,0 +1,8 @@
+# Préenregistrement : occupation de plage des pairs
+
+L'information recherchée n'est pas le rang de rendement entre actifs, ni le volume : chaque actif est décrit par sa position au-dessus du centre géométrique de ses huit clôtures strictement antérieures. Le token global encode combien de pairs se trouvent dans la moitié haute de leur propre plage, puis leur accord avec le dernier signe. Utiliser des clôtures Fraction exactes ; `c_t²>min(c_{t-8:t-1})·max(...)`, aucune comparaison d'unités différentes.
+
+- BTC, ETH, XRP, LTC/USD Bitstamp D1 natif 2018–21 existant, seize empreintes source vérifiées, dates communes et volume positif sur 10 jours d'entrée. Train 2018 puis 2018–19 ; DEV 2019 puis 2020/21. Support commun toutes cibles et variantes, cible close-to-close positive le lendemain.
+- LAST signe cible seul, COUNT couple signe cible/compte hausses des trois pairs ; OCC = COUNT + compte des pairs en moitié haute ; OWN = COUNT + état cible ; ALIGN = COUNT + nombre d'accords entre signe courant et état de plage du même pair ; LAG-OCC, LAG-ALIGN état de la veille ; ROT-ALIGN permute identités états entre trois pairs mais conserve leur nombre. Pas de seuil appris. Même concentration 4, prior classes équilibré, seuil strict .5. 
+- Fixtures combinatoires d'alignement et d'invariance d'échelle sur 125 triplets entiers. 8 bras × 4 cibles × 2 fenêtres, 64 évaluations. Bootstrap circulaire 30 jours respectant segments contigus, 1000 répétitions, graines 20261228+année. BA/NLL, réparations/dégradations par classe, comparaison aux témoins. 
+- Réserve fermée, aucune promotion sur DEV réutilisés ; un CPU <60 s, pas de dépense, pas de nouvelle acquisition, publication code et agrégats uniquement. Aucun prix brut, poids ou prévision individuelle.
