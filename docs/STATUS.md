@@ -4354,3 +4354,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Transport persistance topologique H1](../results/experiments/20261228_h1_excursion_persistence_transport/REPORT.md) :12 évaluations,16 SHA,15 625 fixtures parité JS +40 320 strictes (55 945),8751 TRAIN/1455+1455 DEV. STRONG54,534/56,939 vs LAST54,903/57,119,107/87 bascules, bornes−1,496/−1,091 ; TURNS et DOM exact LAST. Aucun transport. **416 lots,16 862 évaluations (148 H1,268 J1/autres),3 181 rapports,5 193 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Clôture causale persistance J1](../results/experiments/20261228_d1_persistence_first_closure/REPORT.md) :48 évaluations,15689 fixtures,286050 recalculs préfixes,2365 états horloges distincts. 2019 ROLL8 reproduit59,681 mais DYN52,765/SIMPLE54,843. 2020/21 DYN53,094 vsLAST57,362 borne−7,437,111 fermetures/46 forcées,477/731 codes distincts SIMPLE. Aucun transport. **417 lots,16 910 évaluations (148 H1,269 J1/autres),3 181 rapports,5 193 historiques supplémentaires restant.** Réserve fermée.
