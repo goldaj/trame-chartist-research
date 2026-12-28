@@ -1,0 +1,166 @@
+{
+  "snapshot": "2e8db81b333f3fc7afa33aa2eb24cf7d0d4778a4",
+  "reviewed": [
+    {
+      "position": 1281,
+      "path": "results/experiments/20261208_s3r_exotic_trainproof/REPORT.md",
+      "blob": "c65a8b6743ae4e5a287006b05651126702d22e51",
+      "read_complete": true,
+      "conclusion": "TRAINPROOF : chemins canoniques absents ne prouvent pas absence globale ; compter les origines contiguës et reconstruire prévisions hors pli, sans charger cibles réservées.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1282,
+      "path": "results/experiments/20261208_s3r_exotic_oofseed/REPORT.md",
+      "blob": "eb1f87ac20df26b53717eabe8eb1b9d2a199df8d",
+      "read_complete": true,
+      "conclusion": "OOFSEED H1 : bibliothèque pré-2017 hors pli, embargo et fit antérieur ; moyenne réduit Brier mais dégrade direction par rapport aux rangs ; pas comparable directement à CUT.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1283,
+      "path": "results/experiments/20261208_s3r_d1_scalelexicon/REPORT.md",
+      "blob": "3922589ba5c25906df59451ed4ca6c74f9fb1de9",
+      "read_complete": true,
+      "conclusion": "SCALELEXICON : transfert entre H1 et H2 change durée physique à nombre de symboles égal ; faible écart auxiliaire ne prouve ni équivalence ni signal J+1.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1284,
+      "path": "results/experiments/20261208_s3r_d1_trainingledger/REPORT.md",
+      "blob": "e28edb3f47172943f9ab2d2d8384d11d99f139ca",
+      "read_complete": true,
+      "conclusion": "TRAININGLEDGER : inspecter colonnes et dates sans ouvrir valeurs ; catalogue MONITOR utile pour alias mais impropre à devenir TRAIN sans perdre son rôle d'évaluation.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1285,
+      "path": "results/experiments/20261208_s3r_d1_oofseed/REPORT.md",
+      "blob": "1ce362664886c8c14c620b3b7fdabbffca5fa5a7",
+      "read_complete": true,
+      "conclusion": "OOFSEED D1 : presque même score rangs/volume mais vecteurs distincts ; complémentarité possible mais moyenne inférieure, aucune sélection indépendante.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1286,
+      "path": "results/experiments/20261208_s3r_exotic_roundtripstability/REPORT.md",
+      "blob": "7fa1a8f3f8cb5d1f03f368776e1a62d95d15b630",
+      "read_complete": true,
+      "conclusion": "ROUNDTRIPSTABILITY : fragilité d'arrondi est sensibilité de représentation, pas incertitude entre bourses ; contrôle de proximité au seuil et déphasage ne valident pas gain.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1287,
+      "path": "results/experiments/20261208_s3r_exotic_gridcarry/REPORT.md",
+      "blob": "0a88e4f703b3ab71346d800648ee9273e033609e",
+      "read_complete": true,
+      "conclusion": "GRIDCARRY : contenu constant et ordre permuté séparent effet de séquence ; témoin déphasé peut porter vrai signal, pas bruit pur. Brier et direction séparés.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1288,
+      "path": "results/experiments/20261208_s3r_exotic_volumeledge/REPORT.md",
+      "blob": "73b41d082c22c332c142096d245ca3801688f4ce",
+      "read_complete": true,
+      "conclusion": "VOLUMELEDGE : volume minute attribué à sa clôture est approximation, pas localisation des transactions ; normalisation après fermeture n'est pas lecture streaming, contrôle multiplicité invalide gain.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1289,
+      "path": "results/experiments/20261208_s3r_d1_transferlex/REPORT.md",
+      "blob": "c0d9b6ed92bf0ff756a999af4d8fa97efb5d97f4",
+      "read_complete": true,
+      "conclusion": "TRANSFERLEX : meilleure classification du corps auxiliaire n'implique pas meilleure log-loss ni cible J+1 ; cible auxiliaire déjà connue au moment du quotidien.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1290,
+      "path": "results/experiments/20261208_s3r_d1_trimmedpulse/REPORT.md",
+      "blob": "3103921d9b620ba711166d27cbbc714043236314",
+      "read_complete": true,
+      "conclusion": "TRIMMEDPULSE : PCE annualisé sur un mois distinct de glissement annuel ; heure de BEA ne qualifie pas Dallas, commentaire non daté exclu, révision ne remplace pas premier tirage.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1291,
+      "path": "results/experiments/20261208_s3r_exotic_disagreementrisk/REPORT.md",
+      "blob": "11b1581db368e380b85136159219b7b31365f6b4",
+      "read_complete": true,
+      "conclusion": "DISAGREEMENTRISK : faible fréquence d'arbitrage limite mais n'annule pas les torts ; seuil de flip doit tenir compte de la classe pour BA, Wilson ne suffit pas en dépendance.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1292,
+      "path": "results/experiments/20261208_s3r_exotic_votestability/REPORT.md",
+      "blob": "252c5e261cc9572b5d0167123890534eaf9cf807",
+      "read_complete": true,
+      "conclusion": "VOTESTABILITY : décomposer les réparations par classe et année, suppression d'expert avec seuil fixe ; exclusion des années et rejeu même support ne constituent pas validation.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1293,
+      "path": "results/experiments/20261208_s3r_exotic_etfdecisionclock/REPORT.md",
+      "blob": "57bfcb7aa0746ca3d64821f12292d4c85f20f0db",
+      "read_complete": true,
+      "conclusion": "ETFDECISIONCLOCK : date d'ordre, inspection publique, édition et première diffusion distinctes ; réexamen du même dossier non indépendant, inspection pas substitut à annonce initiale.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1294,
+      "path": "results/experiments/20261208_s3r_exotic_ismpretrain/REPORT.md",
+      "blob": "85b5a3678fb5e0fbfd02b29a133418ab1a0abf80",
+      "read_complete": true,
+      "conclusion": "ISMPRETRAIN : mois économique de décembre 2016 publié en 2017, non admissible dans TRAIN ; calendrier et heure locale, révision distincte, corroboration ne prouve pas première réception.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1295,
+      "path": "results/experiments/20261208_s3r_d1_rotationshelter/REPORT.md",
+      "blob": "21602e783cbcea92a1a0c152a8988cff38503418",
+      "read_complete": true,
+      "conclusion": "ROTATIONSHELTER : choisir bloc sur ETH/BTC plutôt que BTC seul ou décalé à même support ; ratio relatif ≠ flux net, mobilité de frontière n'établit pas gain.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1296,
+      "path": "results/experiments/20261208_s3r_d1_contextlattice/REPORT.md",
+      "blob": "6c0e9a39edde4fce363161605936fd18cd553fd8",
+      "read_complete": true,
+      "conclusion": "CONTEXTLATTICE : contexte quotidien disjoint décide durée ; inversion de rang change distribution des longueurs, donc comparaison de régime doit appairer cette distribution ; aucun gain fixe étayé.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1297,
+      "path": "results/experiments/20261208_s3r_d1_continuationfilter/REPORT.md",
+      "blob": "7e713c7884e605c495f66cf745030c3d6418bb0b",
+      "read_complete": true,
+      "conclusion": "CONTINUATIONFILTER : résidus d'une cible auxiliaire déjà observée ne multiplient pas les cibles quotidiennes. Même exactitude ternaire au seuil ne prouve pas équivalence de MSE.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1298,
+      "path": "results/experiments/20261208_s3r_d1_expectilebracket/REPORT.md",
+      "blob": "183b4e305d21d6b6241e94849ca02ef21fa6e5d0",
+      "read_complete": true,
+      "conclusion": "EXPECTILEBRACKET : deux expectiles séparés peuvent se croiser, ne sont ni bornes ordonnées ni intervalle de confiance ; porte peut s'activer sans changer direction.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1299,
+      "path": "results/experiments/20261208_s3r_exotic_flowcastsplit/REPORT.md",
+      "blob": "4c3acd574aaa1e76825986dd95d4c2cbec2e5f5a",
+      "read_complete": true,
+      "conclusion": "FLOWCASTSPLIT : taille moyenne = volume/nombre transactions, pas taille individuelle ; tags opposés, recouvrement et même effectif, pas de gain robuste. Sources non requalifiées.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1300,
+      "path": "results/experiments/20261208_s3r_exotic_bodystrobe/REPORT.md",
+      "blob": "13b5fee71d2cb5bbdf62a5469fe3a49b8eef01a0",
+      "read_complete": true,
+      "conclusion": "BODYSTROBE : même cardinalité des masques, séparer récence et déclenchement, déclenchements hors fenêtre comptés sans lire futur ; Brier meilleur mais direction non validée.",
+      "source_status": "lecture documentaire uniquement"
+    }
+  ],
+  "remaining": 671
+}

@@ -1255,6 +1255,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Efficacité du chemin J+1](../results/experiments/20261228_d1_path_efficiency_balance/REPORT.md) : 48 ajustements,390625 fixtures. HALVES2015 55,044 vs LAST44,059 borne+5,496; 2017 54,755 vs46,597 borne+2,119, mais récent47,397 vs57,362,−68 nettes borne−14,505 pp. EFF50,529 vs SIGN-EFF53,952, aucun transport. **222 lots,7194 ajustements (77 H+1,145 autres),968 synthétiques précédents,1330 rapports lus.** Réserve fermée.
 
+- [20 autres rapports (positions 1281–1300)](../research/glass_ceiling/historical_report_review_20261227/batch_065.md) : OOFSEED banques internes, TRAININGLEDGER absence chemin≠absence globale, VOTESTABILITY contributions par classe et année, EXPECTILEBRACKET croisements et zéro changement, CONTEXTLATTICE distribution des longueurs, ISMPRETRAIN date admissible. **1350 rapports lus (50 reprise +1300 historiques),671 chemins restent ;222 lots/7194 ajustements,968 synthétiques précédents inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
