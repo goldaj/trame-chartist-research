@@ -4288,3 +4288,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Attribution mèche H1](../results/experiments/20261228_h1_wick_refit_attribution/REPORT.md) :34 évaluations,16 SHA,525 fixtures,2/2 BA LAST,16/16 bornes de bascule. 18 codes TRAIN,4/2 DEV. MIRROR-JOINT→LOG exact MIRROR-JOINT57,080 seconde fenêtre ; refit LOG57,285 (3 bascules), borne vs LAST−.346. Pas de gain robuste. **400 lots,16 102 évaluations (142 H1,258 J1/autres),3 061 rapports,5 313 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Inventaire historique supplémentaire 053](../research/glass_ceiling/historical_report_inventory_20261228/batch_053.md) : 20 textes ; alias exact binaire, budget d'oracle avant fit, SYNDROME hors masque sous refit, TILEPARITY couverture ≠ diversité, TWOPARSE répétition non indépendante. **400 lots,16 102 évaluations,3 081 rapports,5 293 historiques supplémentaires restant.** Aucun fit, réserve fermée.
