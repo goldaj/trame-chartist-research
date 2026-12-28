@@ -1548,6 +1548,11 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [16 évaluations,32 fixtures](../results/experiments/20261228_h1_prequential_passive_aggressive_transport/REPORT.md). 8726 TRAIN,1430+1430 DEV. **1307/1268 actualisations riches mais 0/1 décision distincte de LAST pour ONLINE**, +0/+1 correctes nettes, borne0 ; LAST55,122/56,861, ONLINE55,122/56,932. Retard supplémentaire deux changements, une réparation/une dégradation. Moyennes/gelés exact LAST. **274 lots,9289 évaluations (98 H+1,176 autres),17786 candidats internes,968 précédents,1710 rapports.** Réserve fermée.
 
+
+### 28 décembre 2026 · Apprentissage préquentiel COUNT multi-actifs
+
+- [80 évaluations,32 fixtures](../results/experiments/20261228_world_d1_peer_prequential_pa_counts/REPORT.md). BTC récent COUNT-ONLINE59,063 vs COUNT59,011, +1 nette borne−.517 ; PA-CELL58,640−1 nette, AVG exact COUNT. ETH COUNT-ONLINE57,054 vs55,506 +10 borne+.399 mais AVG gelé58,394 +19 borne+1,209 >AVG online57,579. LTC COUNT-ONLINE53,088 <LAST53,245. Pas de transport démontré ni promotion. **275 lots,9369 évaluations (98 H+1,177 autres),17786 candidats internes,968 précédents,1710 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
