@@ -1761,6 +1761,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Relecture historique 099 et clôture de la file](../research/glass_ceiling/historical_report_review_20261227/batch_099.md) : **1 971/1 971 chemins historiques indexés lus, +50 rapports de reprise = 2 021 rapports**. [Synthèse scientifique](../research/glass_ceiling/historical_report_review_20261227/SYNTHESIS.md) : alias exacts, capacité sous nul, stabilité H1/J1, sensibilité de marque, auxiliaires et provenance. Ne pas prétendre avoir inventorié les rapports non indexés. **308 lots,10 859 évaluations** inchangés. Réserve fermée.
 
+- [Portes de stabilité collision J1](../results/experiments/20261228_d1_collision_stability_gates/REPORT.md) : 50 évaluations,12/12 parités. ABS 3 bras actifs (77/53/53 flips), chacun +1 net mais BA inférieure LAST, bornes négatives. REL actif UNDIRECTED−2 net/TOKEN−16. SUPPORT dirigé2019 56,787 puis54,859. **309 lots,10 909 évaluations,2 021 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
