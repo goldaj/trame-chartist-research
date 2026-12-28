@@ -4261,3 +4261,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Mémoire trajet S3 H1](../results/experiments/20261228_h1_noncommuting_path_memory/REPORT.md) :18 évaluations,16 SHA,6561 mots/52488 préfixes,77/31 ambiguïtés histogramme parité JS/Python,4/4 BA anciennes. AGE/OCC/DEPTH exact LAST55,058/56,932, RETURN57,032 second +2 nettes borne−.527, aucun gain robuste. **394 lots,15 738 évaluations (141 H1,253 J1/autres),3 021 rapports,5 353 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Inventaire historique supplémentaire 051](../research/glass_ceiling/historical_report_inventory_20261228/batch_051.md) : 20 textes, contrôle conjoint par marge, PERSPECTRUM quotient de fermeture ≠ âges, PHASECANCEL invariants, conductance seuil plus raide, comparaisons TRAIN de taille égale. **394 lots,15 738 évaluations,3 041 rapports,5 333 historiques supplémentaires restant.** Aucun fit, réserve fermée.
