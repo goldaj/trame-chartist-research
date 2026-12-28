@@ -1375,6 +1375,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [4 alphabets,8 évaluations,1000 permutations](../results/experiments/20261228_h1_joint_context_capacity_gate/REPORT.md),3969 fixtures. Max TRAIN WORD8 58,688 ; WORD8-AV63,977 et AVRP71,698, nuls médians58,480/63,949/71,397 (91,38/99,64/98,05% du gain vs LAST reproduits). AVRP4613/8726 cas rares≤5, DEV51,352/53,357 vs LAST55,122/56,861, −57/−51 nettes. Aucun signal confirmé ; augmenter alphabet augmente capacité de mémorisation même sans pouvoir de transport. **250 lots,8242 évaluations (90 H+1,160 autres),17786 candidats internes,968 précédents,1470 rapports.** Réserve fermée.
 
+### 28 décembre 2026 · Espérance exacte de l'optimisme des alphabets
+
+- [4 diagnostics](../research/glass_ceiling/20261228_partition_null_optimism_exact/REPORT.md),284 fixtures4096 permutations petites,12 archives TRAIN2018 seules. AVRP espérance nulle exacte71,410 vs max71,698,98,139% gain vs LAST; **75,56% de l'optimisme attendu provient des cellules ≤5**. WORD8-AV99,792%, WORD8 91,995%. Formule hypergéométrique, pas p-value de marché. **250 lots/8242 évaluations,1470 rapports inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
