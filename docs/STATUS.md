@@ -1301,6 +1301,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Horloge d'information causale J+1](../results/experiments/20261228_d1_information_clock_parser/REPORT.md) :54 évaluations,256 fixtures/2048 préfixes. Dictionnaire transitions 2012 gelé, clôture à4 bits cap8. 159/183/168/171 émissions INFO/FIXED/IID/REVERSE,600/731 tokens vs FIXED. JOINT49,649 vs LAST57,362 (−53 nettes), IID52,042 ; gain2015 sur faible témoin, pas transport. **236 lots,7656 évaluations (84 H+1,152 autres),17786 candidats internes,968 précédents,1370 rapports lus.** Réserve fermée.
 
+- [Transfert H+1 horloge d'information](../results/experiments/20261228_h1_information_clock_parser/REPORT.md) :18 évaluations,2158 paires calibrage T1 2018,6579 TRAIN,1443+1443 DEV,256 fixtures2048 préfixes. 330/361/361/340 puis327/361/361/343 fermetures. 5 bras exact LAST sur2886 ; JOINT55,227/56,684 vs55,099/56,902, +2/−3 nettes, bornes−0,491/−0,831. Pas de transport. **237 lots,7674 évaluations (85 H+1,152 autres),17786 candidats internes,968 précédents,1370 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.

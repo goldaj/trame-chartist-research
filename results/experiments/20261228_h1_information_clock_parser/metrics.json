@@ -1,0 +1,712 @@
+{
+  "calibrationPairs": 2158,
+  "checks": 2048,
+  "fixtures": 256,
+  "hashes": {
+    "2018-01": "007da2f49530adc43801bb53ea8965a80b2ec1e8cd6bd140a719bc86e8233d31",
+    "2018-02": "ebbca787208c4243d878d4e07c41ac4556ea3e5f58fa42bfc12672482a2e27be",
+    "2018-03": "74b794d2f2221925d3f62094b67de75989acd02a9094a027d7e69e253e35de0d",
+    "2018-04": "4922175b5b1702a71f4a15753ffe638d163f737c5878f7a9d2fe8923112d28d4",
+    "2018-05": "f8cd754629a336a713d871d752b9cd574d7871d8991c61d2ae4d73a7c205b5b9",
+    "2018-06": "cbbfcf080e1476ee9d88694774363b3b4ef428dec42e31102ca64ea3c5b4c31a",
+    "2018-07": "04a693658b7e06e172afebf06f31444c853688a0dd93193a05913c52f40d50fe",
+    "2018-08": "44512d29913715dbe653215516c27f162e7417f81450d0a96f3a47eeb6ff091b",
+    "2018-09": "262158769c85b18d66631cd40c3226fcedb4cdf5e1033b967f79f3d542d4da77",
+    "2018-10": "afe267689c5e5fe8dc683054a181439ffa6fb6730b26336bd9a3d48b5ed8d025",
+    "2018-11": "26956a649a77f091cf508f07c6c2640f3c640b78bf9730ae4aabef67a2d941da",
+    "2018-12": "a0cf4660c1a27fb54e7418bc72b32dcf226f91fee1b20d4af1e128a01bddfc15",
+    "2019-08": "221616f07d96e6a377e2e45422ede816bef930b075652a043e9f7523b99fb121",
+    "2019-09": "5d8dd5bac7ca82534f7de3f4303922843397bb3f8db2d7882eaed4d381f6cd2d",
+    "2019-11": "5fe3f9dbb257dd5e33e3a9a0f1f8c162dea3fd08bb4dad882d5bfb78e53997fd",
+    "2019-12": "ff3a4e886c00c7b72d98a1ff74a7656996a416a27ceb50e6e33fc882a3e84d79"
+  },
+  "train": 6579,
+  "windows": [
+    {
+      "classes": [
+        748,
+        695
+      ],
+      "discordance": {
+        "FIXED": 1026,
+        "IID": 1026,
+        "INFO-LAG": 330,
+        "REVERSE": 1221
+      },
+      "emissions": [
+        330,
+        361,
+        361,
+        340
+      ],
+      "mean_lengths": [
+        4.372727272727273,
+        4,
+        4,
+        4.2441176470588236
+      ],
+      "n": 1443,
+      "name": "2019AugSep",
+      "results": [
+        {
+          "ba": 0.5509858423421691,
+          "balanced_nll": 0.688363960342374,
+          "name": "LAST",
+          "raw": 0.5502425502425502,
+          "support": 2,
+          "vsFIXED": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5509858423421691,
+          "balanced_nll": 0.6884222823509945,
+          "name": "AGE",
+          "raw": 0.5502425502425502,
+          "support": 6,
+          "vsFIXED": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5509858423421691,
+          "balanced_nll": 0.6885445435861559,
+          "name": "LEN",
+          "raw": 0.5502425502425502,
+          "support": 4,
+          "vsFIXED": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5509858423421691,
+          "balanced_nll": 0.6908374875461782,
+          "name": "NET",
+          "raw": 0.5502425502425502,
+          "support": 6,
+          "vsFIXED": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5522717654753203,
+          "balanced_nll": 0.6935722592688716,
+          "name": "JOINT",
+          "raw": 0.5516285516285516,
+          "support": 30,
+          "vsFIXED": {
+            "delta": 0.0012859231331512331,
+            "flips": 28,
+            "harms": [
+              6,
+              7
+            ],
+            "lower": -0.0049107812265707,
+            "raw_delta": 0.001386001386001386,
+            "repairs": [
+              9,
+              6
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0012859231331512331,
+            "flips": 28,
+            "harms": [
+              6,
+              7
+            ],
+            "lower": -0.0049107812265707,
+            "raw_delta": 0.001386001386001386,
+            "repairs": [
+              9,
+              6
+            ]
+          }
+        },
+        {
+          "ba": 0.5509858423421691,
+          "balanced_nll": 0.6906482292048735,
+          "name": "FIXED",
+          "raw": 0.5502425502425502,
+          "support": 12,
+          "vsFIXED": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5509858423421691,
+          "balanced_nll": 0.6906482292048735,
+          "name": "IID",
+          "raw": 0.5502425502425502,
+          "support": 12,
+          "vsFIXED": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.549003577886354,
+          "balanced_nll": 0.6934785653173957,
+          "name": "REVERSE",
+          "raw": 0.5509355509355509,
+          "support": 30,
+          "vsFIXED": {
+            "delta": -0.001982264455815022,
+            "flips": 133,
+            "harms": [
+              6,
+              60
+            ],
+            "lower": -0.015586927651711994,
+            "raw_delta": 0.000693000693000693,
+            "repairs": [
+              59,
+              8
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.001982264455815022,
+            "flips": 133,
+            "harms": [
+              6,
+              60
+            ],
+            "lower": -0.015586927651711994,
+            "raw_delta": 0.000693000693000693,
+            "repairs": [
+              59,
+              8
+            ]
+          }
+        },
+        {
+          "ba": 0.5378265302196745,
+          "balanced_nll": 0.693103073072211,
+          "name": "INFO-LAG",
+          "raw": 0.5370755370755371,
+          "support": 20,
+          "vsFIXED": {
+            "delta": -0.013159312122494517,
+            "flips": 93,
+            "harms": [
+              32,
+              24
+            ],
+            "lower": -0.023689585929926604,
+            "raw_delta": -0.013167013167013167,
+            "repairs": [
+              22,
+              15
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.013159312122494517,
+            "flips": 93,
+            "harms": [
+              32,
+              24
+            ],
+            "lower": -0.023689585929926604,
+            "raw_delta": -0.013167013167013167,
+            "repairs": [
+              22,
+              15
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "classes": [
+        730,
+        713
+      ],
+      "discordance": {
+        "FIXED": 1076,
+        "IID": 1076,
+        "INFO-LAG": 327,
+        "REVERSE": 1207
+      },
+      "emissions": [
+        327,
+        361,
+        361,
+        343
+      ],
+      "mean_lengths": [
+        4.418960244648318,
+        4,
+        4,
+        4.206997084548105
+      ],
+      "n": 1443,
+      "name": "2019NovDec",
+      "results": [
+        {
+          "ba": 0.5690243808718707,
+          "balanced_nll": 0.6836116829945547,
+          "name": "LAST",
+          "raw": 0.568953568953569,
+          "support": 2,
+          "vsFIXED": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5690243808718707,
+          "balanced_nll": 0.6833560867418946,
+          "name": "AGE",
+          "raw": 0.568953568953569,
+          "support": 6,
+          "vsFIXED": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5690243808718707,
+          "balanced_nll": 0.6837846569646406,
+          "name": "LEN",
+          "raw": 0.568953568953569,
+          "support": 4,
+          "vsFIXED": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5690243808718707,
+          "balanced_nll": 0.6854743671229822,
+          "name": "NET",
+          "raw": 0.568953568953569,
+          "support": 6,
+          "vsFIXED": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5668389402293992,
+          "balanced_nll": 0.6839569480240633,
+          "name": "JOINT",
+          "raw": 0.5668745668745668,
+          "support": 30,
+          "vsFIXED": {
+            "delta": -0.0021854406424715173,
+            "flips": 33,
+            "harms": [
+              9,
+              9
+            ],
+            "lower": -0.008312170308243782,
+            "raw_delta": -0.002079002079002079,
+            "repairs": [
+              14,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0021854406424715173,
+            "flips": 33,
+            "harms": [
+              9,
+              9
+            ],
+            "lower": -0.008312170308243782,
+            "raw_delta": -0.002079002079002079,
+            "repairs": [
+              14,
+              1
+            ]
+          }
+        },
+        {
+          "ba": 0.5690243808718707,
+          "balanced_nll": 0.6834053007136194,
+          "name": "FIXED",
+          "raw": 0.568953568953569,
+          "support": 12,
+          "vsFIXED": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5690243808718707,
+          "balanced_nll": 0.6834053007136194,
+          "name": "IID",
+          "raw": 0.568953568953569,
+          "support": 12,
+          "vsFIXED": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5572489385002594,
+          "balanced_nll": 0.6829020790415055,
+          "name": "REVERSE",
+          "raw": 0.5578655578655579,
+          "support": 30,
+          "vsFIXED": {
+            "delta": -0.011775442371611364,
+            "flips": 118,
+            "harms": [
+              10,
+              57
+            ],
+            "lower": -0.0221328103088585,
+            "raw_delta": -0.011088011088011088,
+            "repairs": [
+              44,
+              7
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.011775442371611364,
+            "flips": 118,
+            "harms": [
+              10,
+              57
+            ],
+            "lower": -0.0221328103088585,
+            "raw_delta": -0.011088011088011088,
+            "repairs": [
+              44,
+              7
+            ]
+          }
+        },
+        {
+          "ba": 0.56473515341313,
+          "balanced_nll": 0.6853132072019142,
+          "name": "INFO-LAG",
+          "raw": 0.5647955647955648,
+          "support": 20,
+          "vsFIXED": {
+            "delta": -0.004289227458740802,
+            "flips": 98,
+            "harms": [
+              27,
+              25
+            ],
+            "lower": -0.01532086403909846,
+            "raw_delta": -0.004158004158004158,
+            "repairs": [
+              32,
+              14
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.004289227458740802,
+            "flips": 98,
+            "harms": [
+              27,
+              25
+            ],
+            "lower": -0.01532086403909846,
+            "raw_delta": -0.004158004158004158,
+            "repairs": [
+              32,
+              14
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
