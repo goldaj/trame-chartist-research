@@ -4237,3 +4237,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Horloge de retour non commutatif J1](../results/experiments/20261228_d1_noncommuting_return_clock/REPORT.md) : 48 évaluations, 6 561 mots/52 488 préfixes, 597 mots S3 dont343 avant cap, code distinct 497/731 vs ABEL. S3 49,603 vs LAST57,362, 148R192H borne−11,411 pp ; ABEL54,843, RANK51,240. Gain relatif ancien ne transporte pas. **389 lots,15 482 évaluations (139 H1,250 J1/autres),2 981 rapports,5 393 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Translation des extrêmes monde J1](../results/experiments/20261228_world_d1_peer_interval_translation/REPORT.md) : 96 évaluations,16 SHA,225 fixtures. D=BOTH/2 sans égalité, 42/4384 codes divergents ; BTC 2020/21 PEER-D54,279 vsCOUNT59,011,93R125H borne−7,878, 27 décisions vs BOTH à solde−1 ; LTC HIGH58,919 en2019 borne+2,046 mais50,927 ensuite. Aucun transport. **390 lots,15 578 évaluations (139 H1,251 J1/autres),2 981 rapports,5 393 historiques supplémentaires restant.** Réserve fermée.
