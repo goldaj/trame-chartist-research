@@ -93,3 +93,6 @@
 28 décembre 17 h 33 : [lot 046](batch_046.md), 920/6 353 relus, 5 433 restant, sept synthétiques, un précontrôle arrêté et douze historiques (conclusions qualitatives), aucun écart de taille ni exclusion. Total de cette campagne 2 941 rapports. Pas de nouvelle simulation.
 
 28 décembre 17 h 34 : [lot 047](batch_047.md), 940/6 353 relus, 5 413 restant, deux synthétiques et dix-huit historiques (conclusions qualitatives), aucun écart de taille ni exclusion. Total de cette campagne 2 961 rapports. Pas de nouvelle simulation.
+
+
+28 décembre 17 h 48 : [lot 048](batch_048.md), 960/6 353 relus, 5 393 restant, trois synthétiques et dix-sept historiques (conclusions qualitatives), aucun texte manquant. Total 2 981 rapports. Pas de nouvelle simulation.

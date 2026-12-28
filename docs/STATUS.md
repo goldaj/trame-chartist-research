@@ -4228,3 +4228,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Crédit de l'unanimité grossière hors pli](../research/glass_ceiling/20261228_world_coarse_unanimity_oof_gate/REPORT.md) : 136 évaluations (104 replays+32 portes),96/96 et 8/8 BA reproduites,16 SHA,deux sorties identiques. BTC2020/21 15 événements B, aucune porte active, COUNT59,011 reproduit malgré UNANIMITY60,524 exploratoire. 23/32 portes zéro changement, aucune borne positive vsCOUNT. **387 lots,15 386 évaluations (139 H1,248 J1/autres),2 961 rapports,5 413 historiques supplémentaires restant.** Aucun 60 % confirmé, réserve fermée.
+
+
+- [Inventaire historique supplémentaire 048](../research/glass_ceiling/historical_report_inventory_20261228/batch_048.md) : 20 textes par blob épinglé ; trois synthétiques dont Hall, unicité et ambiguïté à trois entrées ; résidualisation, recalage UTC, alias DUO, ex æquo et signatures de décisions. **387 lots,15 386 évaluations,2 981 rapports,5 393 historiques supplémentaires restant.** Aucun fit, réserve fermée.
