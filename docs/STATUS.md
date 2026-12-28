@@ -4088,3 +4088,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [Inventaire étendu 027](../research/glass_ceiling/historical_report_inventory_20261228/batch_027.md) : 540/6 353 supplémentaires, 5 813 restants, total 2 561 relus. Seize qualifications bande, MONITOR suffisant mais TRAIN non, TENSILE score≠vecteur, TICKSCAR concentration≠prédiction. Aucun nouveau backtest.
 
 - [Masses d'intervalles émission H+1](../results/experiments/20261228_h1_empirical_emission_interval_mass/REPORT.md) :14 causales+2 oracles,3124 fixtures,8728 TRAIN/1432+1432 DEV. EMP-TOP1-EXCL55,185/57,065+1/+3 net, LAG-SCALE mêmes agrégats, rappel7,35/7,38%. EMP-EXCL-ONLY élargit à794/815 sélections, rappel86,03/86,07% mais précision14,74/12,88%,−50/−60 net. Marginale exacte LAST. Oracle59,421/60,907 non causal. **355 lots,13 543 évaluations (127 H1,228 autres),2 561 rapports.**
+
+- [Inventaire étendu 028](../research/glass_ceiling/historical_report_inventory_20261228/batch_028.md) : 560/6 353 supplémentaires, 5 793 restants, total 2 581 relus. TYPECHECK/XORCLOCK, ALIASARCHIVE, BRACKETPOLYPHONY/CANDLEPARLIAMENT, qualifications macro. Aucun nouveau backtest.
