@@ -115,7 +115,7 @@ def run(roots):
     scales=np.array([scale(t) for t in valid],dtype=object)
     fixed=int(sorted(scales[tr])[len(tr)//2]);N=np.bincount(y[tr],minlength=2)
     D=[[sorted(Fraction(int(c[valid[i]+1])-int(c[valid[i]]),int(scales[i])) for i in tr if last[i]==l and y[i]==k) for k in (0,1)] for l in (0,1)]
-    f=np.stack([np.bincount(last[tr[y[tr]==k]],minlength=2)+2 for k in (0,1)]);f/=f.sum(axis=1,keepdims=True)
+    f=np.stack([np.bincount(last[tr[y[tr]==k]],minlength=2)+2.0 for k in (0,1)]);f/=f.sum(axis=1,keepdims=True)
     ref=f[1]/f.sum(axis=0)
     def pref(t):
         k,mode=map(int,st[t,[2,5]])
