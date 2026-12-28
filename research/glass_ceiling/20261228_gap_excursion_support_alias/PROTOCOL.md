@@ -1,0 +1,3 @@
+# Protocole gelé — support exact du comblement d'écart d'ouverture
+
+Après pilote J+1 négatif, vérifier dépendances logiques gap, excursion, comblement, contradiction du corps, comblement clôture, signe close-to-close. Énumérer tous (P,L,H,O,C) entiers 0–8 avec L≤O,C≤H. Gap nul séparé. FILL⇒EXCURSION, BODYCONTRA⇒EXCURSION, CLOSEFILL⇒FILL et BODYCONTRA. Hypothèse : CLOSEFILL déterminé par signe de gap et signe close-to-close, sauf égalité de clôture pour gap négatif. Vérifier support conjoint avec body et états imbriqués. Aucun marché, aucune estimation de fréquence réelle, aucune nouvelle simulation ni paramétrage. Réserve fermée.
