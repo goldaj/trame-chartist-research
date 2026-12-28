@@ -4216,3 +4216,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Horloge de robustesse par retraits contigus J1](../results/experiments/20261228_d1_splice_robustness_clock/REPORT.md) : 54 ajustements,15 625 mots/93 750 préfixes,5 568 frontières BOTH≠ONE/288≠ADJ,536 délais exacts,2 replays. 2020/21 BOTH51,136 vsLAST57,362 (151R199H,borne−10,406), vsADJ borne+.410 mais vsONE/CLOCK négatives. 2019 borne positive vsCLOCK seulement ; aucune promotion. **385 lots,15 232 évaluations (138 H1,247 J1/autres),2 921 rapports,5 453 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Horloge de robustesse par retraits contigus H1](../results/experiments/20261228_h1_splice_robustness_clock/REPORT.md) : 18 ajustements,15 625 mots/93 750 préfixes,parité JS/Python,16 SHA,8 740 TRAIN/1 444+1 444 DEV,deux replays exacts. BOTH53,818/55,970 vsLAST55,058/56,932 (41R57H,54R67H bornes−2,253/−2,111), négatif vsONE/ADJ/CLOCK. ANY2+1 et TOKEN-LAG+3 net second, bornes négatives. **386 lots,15 250 évaluations (139 H1,247 J1/autres),2 921 rapports,5 453 historiques supplémentaires restant.** Réserve fermée.
