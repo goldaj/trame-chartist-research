@@ -1,0 +1,2168 @@
+{
+  "fixtures": 14336,
+  "hashes": {
+    "2018-01": "007da2f49530adc43801bb53ea8965a80b2ec1e8cd6bd140a719bc86e8233d31",
+    "2018-02": "ebbca787208c4243d878d4e07c41ac4556ea3e5f58fa42bfc12672482a2e27be",
+    "2018-03": "74b794d2f2221925d3f62094b67de75989acd02a9094a027d7e69e253e35de0d",
+    "2018-04": "4922175b5b1702a71f4a15753ffe638d163f737c5878f7a9d2fe8923112d28d4",
+    "2018-05": "f8cd754629a336a713d871d752b9cd574d7871d8991c61d2ae4d73a7c205b5b9",
+    "2018-06": "cbbfcf080e1476ee9d88694774363b3b4ef428dec42e31102ca64ea3c5b4c31a",
+    "2018-07": "04a693658b7e06e172afebf06f31444c853688a0dd93193a05913c52f40d50fe",
+    "2018-08": "44512d29913715dbe653215516c27f162e7417f81450d0a96f3a47eeb6ff091b",
+    "2018-09": "262158769c85b18d66631cd40c3226fcedb4cdf5e1033b967f79f3d542d4da77",
+    "2018-10": "afe267689c5e5fe8dc683054a181439ffa6fb6730b26336bd9a3d48b5ed8d025",
+    "2018-11": "26956a649a77f091cf508f07c6c2640f3c640b78bf9730ae4aabef67a2d941da",
+    "2018-12": "a0cf4660c1a27fb54e7418bc72b32dcf226f91fee1b20d4af1e128a01bddfc15",
+    "2019-08": "221616f07d96e6a377e2e45422ede816bef930b075652a043e9f7523b99fb121",
+    "2019-09": "5d8dd5bac7ca82534f7de3f4303922843397bb3f8db2d7882eaed4d381f6cd2d",
+    "2019-11": "5fe3f9dbb257dd5e33e3a9a0f1f8c162dea3fd08bb4dad882d5bfb78e53997fd",
+    "2019-12": "ff3a4e886c00c7b72d98a1ff74a7656996a416a27ceb50e6e33fc882a3e84d79"
+  },
+  "train": 8691,
+  "windows": [
+    {
+      "availability": [
+        1394,
+        1394,
+        1394
+      ],
+      "classes": [
+        729,
+        666
+      ],
+      "consequent_differences": [
+        117,
+        560,
+        356,
+        703,
+        719
+      ],
+      "n": 1395,
+      "name": "2019AugSep",
+      "results": [
+        {
+          "ba": 0.5487895302710117,
+          "balanced_nll": 0.6887619061784381,
+          "name": "LAST",
+          "raw": 0.5476702508960574,
+          "support": 2,
+          "vsCONSEQ": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsDISJOINT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0006858710562414266,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0.0007168458781362007,
+            "repairs": [
+              1,
+              0
+            ]
+          },
+          "vsLAGSIGN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsROT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsWORD": {
+            "delta": 0.004365476587698813,
+            "flips": 109,
+            "harms": [
+              0,
+              49
+            ],
+            "lower": -0.006470160176292587,
+            "raw_delta": 0.007885304659498209,
+            "repairs": [
+              60,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5444240536833129,
+          "balanced_nll": 0.68973719498197,
+          "name": "WORD4",
+          "raw": 0.5397849462365591,
+          "support": 16,
+          "vsCONSEQ": {
+            "delta": -0.004365476587698813,
+            "flips": 109,
+            "harms": [
+              60,
+              0
+            ],
+            "lower": -0.015951563136752632,
+            "raw_delta": -0.007885304659498209,
+            "repairs": [
+              0,
+              49
+            ]
+          },
+          "vsDISJOINT": {
+            "delta": -0.004365476587698813,
+            "flips": 109,
+            "harms": [
+              60,
+              0
+            ],
+            "lower": -0.015951563136752632,
+            "raw_delta": -0.007885304659498209,
+            "repairs": [
+              0,
+              49
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.0036796055314573875,
+            "flips": 110,
+            "harms": [
+              60,
+              0
+            ],
+            "lower": -0.015364018870330232,
+            "raw_delta": -0.007168458781362007,
+            "repairs": [
+              1,
+              49
+            ]
+          },
+          "vsLAGSIGN": {
+            "delta": -0.004365476587698813,
+            "flips": 109,
+            "harms": [
+              60,
+              0
+            ],
+            "lower": -0.015951563136752632,
+            "raw_delta": -0.007885304659498209,
+            "repairs": [
+              0,
+              49
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.004365476587698813,
+            "flips": 109,
+            "harms": [
+              60,
+              0
+            ],
+            "lower": -0.015951563136752632,
+            "raw_delta": -0.007885304659498209,
+            "repairs": [
+              0,
+              49
+            ]
+          },
+          "vsROT": {
+            "delta": -0.004365476587698813,
+            "flips": 109,
+            "harms": [
+              60,
+              0
+            ],
+            "lower": -0.015951563136752632,
+            "raw_delta": -0.007885304659498209,
+            "repairs": [
+              0,
+              49
+            ]
+          },
+          "vsWORD": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5487895302710117,
+          "balanced_nll": 0.6891012297584753,
+          "name": "CONSEQUENT",
+          "raw": 0.5476702508960574,
+          "support": 4,
+          "vsCONSEQ": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsDISJOINT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0006858710562414266,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0.0007168458781362007,
+            "repairs": [
+              1,
+              0
+            ]
+          },
+          "vsLAGSIGN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsROT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsWORD": {
+            "delta": 0.004365476587698813,
+            "flips": 109,
+            "harms": [
+              0,
+              49
+            ],
+            "lower": -0.006470160176292587,
+            "raw_delta": 0.007885304659498209,
+            "repairs": [
+              60,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5487895302710117,
+          "balanced_nll": 0.6889772902970205,
+          "name": "DISJOINT",
+          "raw": 0.5476702508960574,
+          "support": 4,
+          "vsCONSEQ": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsDISJOINT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0006858710562414266,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0.0007168458781362007,
+            "repairs": [
+              1,
+              0
+            ]
+          },
+          "vsLAGSIGN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsROT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsWORD": {
+            "delta": 0.004365476587698813,
+            "flips": 109,
+            "harms": [
+              0,
+              49
+            ],
+            "lower": -0.006470160176292587,
+            "raw_delta": 0.007885304659498209,
+            "repairs": [
+              60,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5487895302710117,
+          "balanced_nll": 0.6886620279038907,
+          "name": "ROT-CONSEQUENT",
+          "raw": 0.5476702508960574,
+          "support": 4,
+          "vsCONSEQ": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsDISJOINT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0006858710562414266,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0.0007168458781362007,
+            "repairs": [
+              1,
+              0
+            ]
+          },
+          "vsLAGSIGN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsROT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsWORD": {
+            "delta": 0.004365476587698813,
+            "flips": 109,
+            "harms": [
+              0,
+              49
+            ],
+            "lower": -0.006470160176292587,
+            "raw_delta": 0.007885304659498209,
+            "repairs": [
+              60,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.548854409965521,
+          "balanced_nll": 0.6899379074289229,
+          "name": "MAJ3",
+          "raw": 0.5476702508960574,
+          "support": 6,
+          "vsCONSEQ": {
+            "delta": 0.00006487969450932418,
+            "flips": 2,
+            "harms": [
+              1,
+              0
+            ],
+            "lower": -0.0007002801120448179,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              1
+            ]
+          },
+          "vsDISJOINT": {
+            "delta": 0.00006487969450932418,
+            "flips": 2,
+            "harms": [
+              1,
+              0
+            ],
+            "lower": -0.0007002801120448179,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              1
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0007507507507507507,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0.0007168458781362007,
+            "repairs": [
+              0,
+              1
+            ]
+          },
+          "vsLAGSIGN": {
+            "delta": 0.00006487969450932418,
+            "flips": 2,
+            "harms": [
+              1,
+              0
+            ],
+            "lower": -0.0007002801120448179,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.00006487969450932418,
+            "flips": 2,
+            "harms": [
+              1,
+              0
+            ],
+            "lower": -0.0007002801120448179,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              1
+            ]
+          },
+          "vsROT": {
+            "delta": 0.00006487969450932418,
+            "flips": 2,
+            "harms": [
+              1,
+              0
+            ],
+            "lower": -0.0007002801120448179,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              1
+            ]
+          },
+          "vsWORD": {
+            "delta": 0.004430356282208135,
+            "flips": 111,
+            "harms": [
+              1,
+              49
+            ],
+            "lower": -0.0063762086939296025,
+            "raw_delta": 0.007885304659498209,
+            "repairs": [
+              60,
+              1
+            ]
+          }
+        },
+        {
+          "ba": 0.5487895302710117,
+          "balanced_nll": 0.68906078864119,
+          "name": "AGE-CONSEQUENT",
+          "raw": 0.5476702508960574,
+          "support": 12,
+          "vsCONSEQ": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsDISJOINT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0006858710562414266,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0.0007168458781362007,
+            "repairs": [
+              1,
+              0
+            ]
+          },
+          "vsLAGSIGN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsROT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsWORD": {
+            "delta": 0.004365476587698813,
+            "flips": 109,
+            "harms": [
+              0,
+              49
+            ],
+            "lower": -0.006470160176292587,
+            "raw_delta": 0.007885304659498209,
+            "repairs": [
+              60,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5312627442257072,
+          "balanced_nll": 0.6949462231815969,
+          "name": "WORD-AGE-CONSEQUENT",
+          "raw": 0.5311827956989247,
+          "support": 92,
+          "vsCONSEQ": {
+            "delta": -0.017526786045304565,
+            "flips": 193,
+            "harms": [
+              47,
+              61
+            ],
+            "lower": -0.036476374227626895,
+            "raw_delta": -0.016487455197132617,
+            "repairs": [
+              51,
+              34
+            ]
+          },
+          "vsDISJOINT": {
+            "delta": -0.017526786045304565,
+            "flips": 193,
+            "harms": [
+              47,
+              61
+            ],
+            "lower": -0.036476374227626895,
+            "raw_delta": -0.016487455197132617,
+            "repairs": [
+              51,
+              34
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.01684091498906314,
+            "flips": 192,
+            "harms": [
+              46,
+              61
+            ],
+            "lower": -0.0353776300853801,
+            "raw_delta": -0.015770609318996417,
+            "repairs": [
+              51,
+              34
+            ]
+          },
+          "vsLAGSIGN": {
+            "delta": -0.017526786045304565,
+            "flips": 193,
+            "harms": [
+              47,
+              61
+            ],
+            "lower": -0.036476374227626895,
+            "raw_delta": -0.016487455197132617,
+            "repairs": [
+              51,
+              34
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.017526786045304565,
+            "flips": 193,
+            "harms": [
+              47,
+              61
+            ],
+            "lower": -0.036476374227626895,
+            "raw_delta": -0.016487455197132617,
+            "repairs": [
+              51,
+              34
+            ]
+          },
+          "vsROT": {
+            "delta": -0.017526786045304565,
+            "flips": 193,
+            "harms": [
+              47,
+              61
+            ],
+            "lower": -0.036476374227626895,
+            "raw_delta": -0.016487455197132617,
+            "repairs": [
+              51,
+              34
+            ]
+          },
+          "vsWORD": {
+            "delta": -0.013161309457605755,
+            "flips": 198,
+            "harms": [
+              20,
+              85
+            ],
+            "lower": -0.03048893463715903,
+            "raw_delta": -0.008602150537634409,
+            "repairs": [
+              84,
+              9
+            ]
+          }
+        },
+        {
+          "ba": 0.5481036592147703,
+          "balanced_nll": 0.6888558620525829,
+          "name": "LAG-CONSEQUENT",
+          "raw": 0.5469534050179211,
+          "support": 4,
+          "vsCONSEQ": {
+            "delta": -0.0006858710562414266,
+            "flips": 1,
+            "harms": [
+              1,
+              0
+            ],
+            "lower": -0.0020161290322580645,
+            "raw_delta": -0.0007168458781362007,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsDISJOINT": {
+            "delta": -0.0006858710562414266,
+            "flips": 1,
+            "harms": [
+              1,
+              0
+            ],
+            "lower": -0.0020161290322580645,
+            "raw_delta": -0.0007168458781362007,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGSIGN": {
+            "delta": -0.0006858710562414266,
+            "flips": 1,
+            "harms": [
+              1,
+              0
+            ],
+            "lower": -0.0020161290322580645,
+            "raw_delta": -0.0007168458781362007,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0006858710562414266,
+            "flips": 1,
+            "harms": [
+              1,
+              0
+            ],
+            "lower": -0.0020161290322580645,
+            "raw_delta": -0.0007168458781362007,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsROT": {
+            "delta": -0.0006858710562414266,
+            "flips": 1,
+            "harms": [
+              1,
+              0
+            ],
+            "lower": -0.0020161290322580645,
+            "raw_delta": -0.0007168458781362007,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsWORD": {
+            "delta": 0.0036796055314573875,
+            "flips": 110,
+            "harms": [
+              1,
+              49
+            ],
+            "lower": -0.007014349967873208,
+            "raw_delta": 0.007168458781362007,
+            "repairs": [
+              60,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5487895302710117,
+          "balanced_nll": 0.6886311120913227,
+          "name": "LAG-SIGN",
+          "raw": 0.5476702508960574,
+          "support": 4,
+          "vsCONSEQ": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsDISJOINT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0006858710562414266,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0.0007168458781362007,
+            "repairs": [
+              1,
+              0
+            ]
+          },
+          "vsLAGSIGN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsROT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsWORD": {
+            "delta": 0.004365476587698813,
+            "flips": 109,
+            "harms": [
+              0,
+              49
+            ],
+            "lower": -0.006470160176292587,
+            "raw_delta": 0.007885304659498209,
+            "repairs": [
+              60,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "availability": [
+        1394,
+        1393,
+        1394
+      ],
+      "classes": [
+        708,
+        687
+      ],
+      "consequent_differences": [
+        127,
+        561,
+        362,
+        689,
+        715
+      ],
+      "n": 1395,
+      "name": "2019NovDec",
+      "results": [
+        {
+          "ba": 0.5685768386253176,
+          "balanced_nll": 0.6837832734083944,
+          "name": "LAST",
+          "raw": 0.5684587813620071,
+          "support": 2,
+          "vsCONSEQ": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsDISJOINT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGSIGN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsROT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsWORD": {
+            "delta": 0.013152863099203119,
+            "flips": 110,
+            "harms": [
+              0,
+              45
+            ],
+            "lower": 0.001171634121274412,
+            "raw_delta": 0.014336917562724014,
+            "repairs": [
+              65,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5554239755261146,
+          "balanced_nll": 0.6850883009812061,
+          "name": "WORD4",
+          "raw": 0.5541218637992832,
+          "support": 16,
+          "vsCONSEQ": {
+            "delta": -0.013152863099203119,
+            "flips": 110,
+            "harms": [
+              65,
+              0
+            ],
+            "lower": -0.02669762221893345,
+            "raw_delta": -0.014336917562724014,
+            "repairs": [
+              0,
+              45
+            ]
+          },
+          "vsDISJOINT": {
+            "delta": -0.013152863099203119,
+            "flips": 110,
+            "harms": [
+              65,
+              0
+            ],
+            "lower": -0.02669762221893345,
+            "raw_delta": -0.014336917562724014,
+            "repairs": [
+              0,
+              45
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.013152863099203119,
+            "flips": 110,
+            "harms": [
+              65,
+              0
+            ],
+            "lower": -0.02669762221893345,
+            "raw_delta": -0.014336917562724014,
+            "repairs": [
+              0,
+              45
+            ]
+          },
+          "vsLAGSIGN": {
+            "delta": -0.013152863099203119,
+            "flips": 110,
+            "harms": [
+              65,
+              0
+            ],
+            "lower": -0.02669762221893345,
+            "raw_delta": -0.014336917562724014,
+            "repairs": [
+              0,
+              45
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.013152863099203119,
+            "flips": 110,
+            "harms": [
+              65,
+              0
+            ],
+            "lower": -0.02669762221893345,
+            "raw_delta": -0.014336917562724014,
+            "repairs": [
+              0,
+              45
+            ]
+          },
+          "vsROT": {
+            "delta": -0.013152863099203119,
+            "flips": 110,
+            "harms": [
+              65,
+              0
+            ],
+            "lower": -0.02669762221893345,
+            "raw_delta": -0.014336917562724014,
+            "repairs": [
+              0,
+              45
+            ]
+          },
+          "vsWORD": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5685768386253176,
+          "balanced_nll": 0.6841655065396084,
+          "name": "CONSEQUENT",
+          "raw": 0.5684587813620071,
+          "support": 4,
+          "vsCONSEQ": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsDISJOINT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGSIGN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsROT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsWORD": {
+            "delta": 0.013152863099203119,
+            "flips": 110,
+            "harms": [
+              0,
+              45
+            ],
+            "lower": 0.001171634121274412,
+            "raw_delta": 0.014336917562724014,
+            "repairs": [
+              65,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5685768386253176,
+          "balanced_nll": 0.6848902781132482,
+          "name": "DISJOINT",
+          "raw": 0.5684587813620071,
+          "support": 4,
+          "vsCONSEQ": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsDISJOINT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGSIGN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsROT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsWORD": {
+            "delta": 0.013152863099203119,
+            "flips": 110,
+            "harms": [
+              0,
+              45
+            ],
+            "lower": 0.001171634121274412,
+            "raw_delta": 0.014336917562724014,
+            "repairs": [
+              65,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5685768386253176,
+          "balanced_nll": 0.6842193132618895,
+          "name": "ROT-CONSEQUENT",
+          "raw": 0.5684587813620071,
+          "support": 4,
+          "vsCONSEQ": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsDISJOINT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGSIGN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsROT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsWORD": {
+            "delta": 0.013152863099203119,
+            "flips": 110,
+            "harms": [
+              0,
+              45
+            ],
+            "lower": 0.001171634121274412,
+            "raw_delta": 0.014336917562724014,
+            "repairs": [
+              65,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5671644092467866,
+          "balanced_nll": 0.6844742054009272,
+          "name": "MAJ3",
+          "raw": 0.5670250896057347,
+          "support": 6,
+          "vsCONSEQ": {
+            "delta": -0.0014124293785310734,
+            "flips": 2,
+            "harms": [
+              2,
+              0
+            ],
+            "lower": -0.003443526170798898,
+            "raw_delta": -0.0014336917562724014,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsDISJOINT": {
+            "delta": -0.0014124293785310734,
+            "flips": 2,
+            "harms": [
+              2,
+              0
+            ],
+            "lower": -0.003443526170798898,
+            "raw_delta": -0.0014336917562724014,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.0014124293785310734,
+            "flips": 2,
+            "harms": [
+              2,
+              0
+            ],
+            "lower": -0.003443526170798898,
+            "raw_delta": -0.0014336917562724014,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGSIGN": {
+            "delta": -0.0014124293785310734,
+            "flips": 2,
+            "harms": [
+              2,
+              0
+            ],
+            "lower": -0.003443526170798898,
+            "raw_delta": -0.0014336917562724014,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0014124293785310734,
+            "flips": 2,
+            "harms": [
+              2,
+              0
+            ],
+            "lower": -0.003443526170798898,
+            "raw_delta": -0.0014336917562724014,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsROT": {
+            "delta": -0.0014124293785310734,
+            "flips": 2,
+            "harms": [
+              2,
+              0
+            ],
+            "lower": -0.003443526170798898,
+            "raw_delta": -0.0014336917562724014,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsWORD": {
+            "delta": 0.011740433720672044,
+            "flips": 112,
+            "harms": [
+              2,
+              45
+            ],
+            "lower": -0.00030244175424447295,
+            "raw_delta": 0.012903225806451613,
+            "repairs": [
+              65,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5685768386253176,
+          "balanced_nll": 0.6839113783962092,
+          "name": "AGE-CONSEQUENT",
+          "raw": 0.5684587813620071,
+          "support": 12,
+          "vsCONSEQ": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsDISJOINT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGSIGN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsROT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsWORD": {
+            "delta": 0.013152863099203119,
+            "flips": 110,
+            "harms": [
+              0,
+              45
+            ],
+            "lower": 0.001171634121274412,
+            "raw_delta": 0.014336917562724014,
+            "repairs": [
+              65,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5654713443367133,
+          "balanced_nll": 0.6870638150012859,
+          "name": "WORD-AGE-CONSEQUENT",
+          "raw": 0.5655913978494623,
+          "support": 92,
+          "vsCONSEQ": {
+            "delta": -0.0031054942886043473,
+            "flips": 184,
+            "harms": [
+              43,
+              51
+            ],
+            "lower": -0.0186523907207722,
+            "raw_delta": -0.002867383512544803,
+            "repairs": [
+              52,
+              38
+            ]
+          },
+          "vsDISJOINT": {
+            "delta": -0.0031054942886043473,
+            "flips": 184,
+            "harms": [
+              43,
+              51
+            ],
+            "lower": -0.0186523907207722,
+            "raw_delta": -0.002867383512544803,
+            "repairs": [
+              52,
+              38
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.0031054942886043473,
+            "flips": 184,
+            "harms": [
+              43,
+              51
+            ],
+            "lower": -0.0186523907207722,
+            "raw_delta": -0.002867383512544803,
+            "repairs": [
+              52,
+              38
+            ]
+          },
+          "vsLAGSIGN": {
+            "delta": -0.0031054942886043473,
+            "flips": 184,
+            "harms": [
+              43,
+              51
+            ],
+            "lower": -0.0186523907207722,
+            "raw_delta": -0.002867383512544803,
+            "repairs": [
+              52,
+              38
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0031054942886043473,
+            "flips": 184,
+            "harms": [
+              43,
+              51
+            ],
+            "lower": -0.0186523907207722,
+            "raw_delta": -0.002867383512544803,
+            "repairs": [
+              52,
+              38
+            ]
+          },
+          "vsROT": {
+            "delta": -0.0031054942886043473,
+            "flips": 184,
+            "harms": [
+              43,
+              51
+            ],
+            "lower": -0.0186523907207722,
+            "raw_delta": -0.002867383512544803,
+            "repairs": [
+              52,
+              38
+            ]
+          },
+          "vsWORD": {
+            "delta": 0.01004736881059877,
+            "flips": 184,
+            "harms": [
+              11,
+              73
+            ],
+            "lower": -0.0034917005280734395,
+            "raw_delta": 0.011469534050179211,
+            "repairs": [
+              85,
+              15
+            ]
+          }
+        },
+        {
+          "ba": 0.5685768386253176,
+          "balanced_nll": 0.6838729008453421,
+          "name": "LAG-CONSEQUENT",
+          "raw": 0.5684587813620071,
+          "support": 4,
+          "vsCONSEQ": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsDISJOINT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGSIGN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsROT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsWORD": {
+            "delta": 0.013152863099203119,
+            "flips": 110,
+            "harms": [
+              0,
+              45
+            ],
+            "lower": 0.001171634121274412,
+            "raw_delta": 0.014336917562724014,
+            "repairs": [
+              65,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5685768386253176,
+          "balanced_nll": 0.6833801261701966,
+          "name": "LAG-SIGN",
+          "raw": 0.5684587813620071,
+          "support": 4,
+          "vsCONSEQ": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsDISJOINT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGSIGN": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsROT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsWORD": {
+            "delta": 0.013152863099203119,
+            "flips": 110,
+            "harms": [
+              0,
+              45
+            ],
+            "lower": 0.001171634121274412,
+            "raw_delta": 0.014336917562724014,
+            "repairs": [
+              65,
+              0
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

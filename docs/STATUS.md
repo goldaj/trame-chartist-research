@@ -3948,3 +3948,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [Transport records alternés H+1](../results/experiments/20261228_h1_record_alternation_clock/REPORT.md) : 20 évaluations,1 577 durées exactes, TWO-SWITCH55,171/57,211 vsLAST55,058/56,932 +2/+4 correctes, bornes négatives; CLOCK-LAG différence+4/+4 non robuste. AGE/EMIT exact LAST. **319 lots,11 477 évaluations (114 H1,205 autres),2 101 rapports.**
 
 - [Mémoire du conséquent J+1](../results/experiments/20261228_d1_word_consequent_memory/REPORT.md) : 60 évaluations,14 336 contrôles ; mémoire disponible731/731, CONSEQUENT53,077 vsLAST57,362 (−14 nettes), MAJ3 48,549, ROT54,107. Aucun gain transporté. **320 lots,11 537 évaluations (114 H1,206 autres),2 101 rapports.**
+
+- [Transport mémoire du conséquent H+1](../results/experiments/20261228_h1_word_consequent_memory/REPORT.md) : 20 évaluations,14 336 contrôles ; 5 bras enrichis exact LAST sur2790 dates malgré différences de tokens. WORD-AGE-CONSEQ53,126/56,547 <LAST54,879/56,858. Aucun 60 % confirmé. **321 lots,11 557 évaluations (115 H1,206 autres),2 101 rapports.**
