@@ -4315,3 +4315,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Inventaire historique supplémentaire 055](../research/glass_ceiling/historical_report_inventory_20261228/batch_055.md) : 20 textes ; âge/qualité/édition distincts, alias de comptage par réindexation, ratios détruits par signes, projection de champ et persistance, coïncidence des erreurs ≠ calibration. **406 lots,16 536 évaluations,3 121 rapports,5 253 historiques supplémentaires restant.** Aucun fit, réserve fermée.
+
+
+- [Retour réponse analogues H1](../results/experiments/20261228_h1_disjoint_prequential_update/REPORT.md) :30 évaluations (10/10 BA replays,20 nouvelles),16 SHA,1 048 576 fixtures,768 feedback,900 recomptages. LAST/MIN/CLOSE/SIGNED décisions inchangées en ligne sur deux fenêtres. REVERSE-MIN-ROLL 10/3 bascules vs fixe,55,037/56,836 sous LAST55,099/56,902. Aucun transport. **407 lots,16 566 évaluations (144 H1,263 J1/autres),3 121 rapports,5 253 historiques supplémentaires restant.** Réserve fermée.
