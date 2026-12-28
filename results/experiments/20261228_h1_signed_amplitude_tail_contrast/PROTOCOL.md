@@ -1,0 +1,5 @@
+# Protocole gelé — transfert H+1 des contrastes signés d'amplitude
+
+Transfert des huit bras J+1 `20261228_d1_signed_amplitude_tail_contrast`, sans modification de seuil. 16 fichiers BTC/USD Bitstamp H1 natifs historiques SHA dans code, TRAIN2018, DEV août-septembre et novembre-décembre2019. Origines contiguës, amorce17h, cible signe clôture t+1. Aucun accès à réserve.
+
+16 derniers log-retours connus classés par module, ties index ancien d'abord. H signes top4, L bottom4, S total. BAG=sign(S), TAIL-LOW=sign(H−L), TAIL-REST=sign(4H−S), JOINT BAG/TAIL-LOW; ROT/REVERSE réaffectent signes seulement, LAG contraste précédent. Chaque bras conditionné signe actuel, LAST seul. Lissage total 4, seuil >1/2, TRAIN fixe. REST peut être asymétrique sous nul à histogramme fixé (diagnostic distinct), ne pas interpréter signe intrinsèquement équilibré. BA brut NLL R/H et bootstrap 1000 blocs24h graine20261228+j, borne5% descriptive. 4096 fixtures/invariance et inversion. CPU mono-thread <60s, code et agrégats seulement; aucune valeur prix, poids, prévision individuelle. Pas de sélection sur DEV, CUT non apparié, réserve fermée, aucune promotion.
