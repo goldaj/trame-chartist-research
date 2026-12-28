@@ -4258,3 +4258,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Retour S3 H1](../results/experiments/20261228_h1_noncommuting_return_clock/REPORT.md) :16 évaluations,16 SHA,6561 mots/52488 préfixes parité JS/Python. 1854 clôtures dont954 anticipées ; S3 54,372/56,190 vs LAST55,058/56,932 (28R39H/31R42H, bornes−1,633/−1,501). ABEL +4/+2 et CLOCK-LAG +4 second, bornes négatives. **393 lots,15 720 évaluations (140 H1,253 J1/autres),3 021 rapports,5 353 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Mémoire trajet S3 H1](../results/experiments/20261228_h1_noncommuting_path_memory/REPORT.md) :18 évaluations,16 SHA,6561 mots/52488 préfixes,77/31 ambiguïtés histogramme parité JS/Python,4/4 BA anciennes. AGE/OCC/DEPTH exact LAST55,058/56,932, RETURN57,032 second +2 nettes borne−.527, aucun gain robuste. **394 lots,15 738 évaluations (141 H1,253 J1/autres),3 021 rapports,5 353 historiques supplémentaires restant.** Réserve fermée.
