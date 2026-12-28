@@ -1182,6 +1182,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 1161–1180)](../research/glass_ceiling/historical_report_review_20261227/batch_059.md) : JOINTNULL/HASHPLACEBO/RESIDUALPLACEBO maxima corrélés et témoins arbitraires ; DAYFACTOR somme Ridge équivalente, TICKETFLOW combinaison linéaire, ANTICHAIN densité confondue, REPOTENOR flux/stock distincts. **1230 rapports lus (50 reprise +1180 historiques),791 chemins restent ;202 lots/6418 ajustements,968 synthétiques précédents inchangés.** Réserve fermée.
 
+### 28 décembre 2026 · Dispersion relative des rendements des pairs
+- [64 ajustements](../results/experiments/20261228_world_d1_peer_return_dispersion/REPORT.md),354/719 TRAIN,365/731 DEV,256 fixtures. BTC POS58,110 vs COUNT59,011 borne−2,466, JOINT52,753 borne−9,536. LTC DISP2019 56,441 vs LAST53,709 borne+.068 mais récent53,637 vs53,245 borne−1,214. Pas de transport. **203 lots,6482 ajustements (70 H+1,133 autres),968 synthétiques précédents,1230 rapports**, réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
