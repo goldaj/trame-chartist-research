@@ -4285,3 +4285,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Attribution du refit mèche J1](../results/experiments/20261228_d1_wick_refit_attribution/REPORT.md) :102 évaluations (54/54 BA anciennes,48 croisements),48/48 borne de bascules respectée,9/731 codes. **JOINT→LOG exact JOINT57,362,0 bascule contre même tête mais236 contre LOG-JOINT** ; perte expliquée par le refit à émission log. MIRROR-JOINT→LOG 3 bascules vs même tête,228 vs tête log. En2018 effet émission seul. **399 lots,16 068 évaluations (141 H1,258 J1/autres),3 061 rapports,5 313 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Attribution mèche H1](../results/experiments/20261228_h1_wick_refit_attribution/REPORT.md) :34 évaluations,16 SHA,525 fixtures,2/2 BA LAST,16/16 bornes de bascule. 18 codes TRAIN,4/2 DEV. MIRROR-JOINT→LOG exact MIRROR-JOINT57,080 seconde fenêtre ; refit LOG57,285 (3 bascules), borne vs LAST−.346. Pas de gain robuste. **400 lots,16 102 évaluations (142 H1,258 J1/autres),3 061 rapports,5 313 historiques supplémentaires restant.** Réserve fermée.
