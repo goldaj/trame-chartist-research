@@ -1729,6 +1729,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Collision de transitions H+1](../results/experiments/20261228_h1_transition_collision_clock/REPORT.md) : 20 évaluations, 2 581 durées décalées exactes. DIRECTED 55,053/56,932 % vs LAST 55,058/56,932 %, 3 réparations et 3 dommages puis zéro. Les 9 enrichissements exact LAST en seconde fenêtre malgré frontières distinctes, aucun gain brut sur les deux lots. **301 lots, 10 529 évaluations, 1 950 rapports.** Réserve fermée.
 
+- [Support légal collision J+1](../results/experiments/20261228_d1_transition_collision_legal_prior/REPORT.md) : 78 évaluations, 42/42 parités nominales, 6 561 identités distinct=n−2 si collision, n−1 sinon, 432 cap sans collision synthétiques. Enveloppes 36/46/24/12/84/36 sur108, zéro bascule 36/36, NLL 31/36 marginalement meilleure. **302 lots, 10 607 évaluations, 1 950 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.

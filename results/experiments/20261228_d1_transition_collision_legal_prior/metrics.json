@@ -1,0 +1,2994 @@
+{
+  "fixtures": 32805,
+  "checks": 262440,
+  "exact_delay_pairs": 819,
+  "trigger_checks": 6561,
+  "cap_only": 432,
+  "legal_sizes": [
+    36,
+    46,
+    24,
+    12,
+    84,
+    36
+  ],
+  "windows": [
+    {
+      "lo": 2015,
+      "hi": 2016,
+      "n": 365,
+      "any_vs_max": 328,
+      "any_vs_anti": 318,
+      "any_vs_clock": 186,
+      "clock_vs_token": 157,
+      "emissions": [
+        77,
+        98,
+        102,
+        91,
+        77
+      ],
+      "triggers": [
+        77,
+        98,
+        102,
+        64
+      ],
+      "classes": [
+        177,
+        188
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 1076,
+          "support": 2,
+          "ba": 0.4405878110349801,
+          "balanced_nll": 0.6980395175849086,
+          "vsLast": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "DIRECTED-NOMINAL",
+          "train": 1076,
+          "support": 30,
+          "ba": 0.5163481187642746,
+          "balanced_nll": 0.7003003432562509,
+          "vsLast": {
+            "delta": 0.07576030772929439,
+            "raw_delta": 0.07123287671232877,
+            "lower": 0.027392114436831344,
+            "repairs": [
+              76,
+              49
+            ],
+            "harms": [
+              36,
+              63
+            ],
+            "flips": 224
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "DIRECTED-LEGAL",
+          "train": 1076,
+          "support": 30,
+          "ba": 0.5163481187642746,
+          "balanced_nll": 0.7002013974094468,
+          "vsLast": {
+            "delta": 0.07576030772929439,
+            "raw_delta": 0.07123287671232877,
+            "lower": 0.027392114436831344,
+            "repairs": [
+              76,
+              49
+            ],
+            "harms": [
+              36,
+              63
+            ],
+            "flips": 224
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.001472643631711179
+        },
+        {
+          "name": "UNDIRECTED-NOMINAL",
+          "train": 1076,
+          "support": 28,
+          "ba": 0.49389950715230196,
+          "balanced_nll": 0.7025280377348457,
+          "vsLast": {
+            "delta": 0.0533116961173218,
+            "raw_delta": 0.04657534246575343,
+            "lower": 0.008258258258258266,
+            "repairs": [
+              60,
+              16
+            ],
+            "harms": [
+              11,
+              48
+            ],
+            "flips": 135
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "UNDIRECTED-LEGAL",
+          "train": 1076,
+          "support": 28,
+          "ba": 0.49389950715230196,
+          "balanced_nll": 0.7024655202967074,
+          "vsLast": {
+            "delta": 0.0533116961173218,
+            "raw_delta": 0.04657534246575343,
+            "lower": 0.008258258258258266,
+            "repairs": [
+              60,
+              16
+            ],
+            "harms": [
+              11,
+              48
+            ],
+            "flips": 135
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.0021327631943544034
+        },
+        {
+          "name": "VERTEX-NOMINAL",
+          "train": 1076,
+          "support": 15,
+          "ba": 0.4872881355932204,
+          "balanced_nll": 0.7084677382256661,
+          "vsLast": {
+            "delta": 0.04670032455824018,
+            "raw_delta": 0.04657534246575343,
+            "lower": -0.011561561561561559,
+            "repairs": [
+              55,
+              53
+            ],
+            "harms": [
+              46,
+              45
+            ],
+            "flips": 199
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "VERTEX-LEGAL",
+          "train": 1076,
+          "support": 15,
+          "ba": 0.4872881355932204,
+          "balanced_nll": 0.7083813488724651,
+          "vsLast": {
+            "delta": 0.04670032455824018,
+            "raw_delta": 0.04657534246575343,
+            "lower": -0.011561561561561559,
+            "repairs": [
+              55,
+              53
+            ],
+            "harms": [
+              46,
+              45
+            ],
+            "flips": 199
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.000733098160329626
+        },
+        {
+          "name": "FIX4-NOMINAL",
+          "train": 1076,
+          "support": 12,
+          "ba": 0.5138688544296189,
+          "balanced_nll": 0.7029907487136922,
+          "vsLast": {
+            "delta": 0.07328104339463878,
+            "raw_delta": 0.07123287671232877,
+            "lower": 0.0228582696274724,
+            "repairs": [
+              55,
+              42
+            ],
+            "harms": [
+              30,
+              41
+            ],
+            "flips": 168
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "FIX4-LEGAL",
+          "train": 1076,
+          "support": 12,
+          "ba": 0.5138688544296189,
+          "balanced_nll": 0.7028805804427636,
+          "vsLast": {
+            "delta": 0.07328104339463878,
+            "raw_delta": 0.07123287671232877,
+            "lower": 0.0228582696274724,
+            "repairs": [
+              55,
+              42
+            ],
+            "harms": [
+              30,
+              41
+            ],
+            "flips": 168
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.0009433659696583274
+        },
+        {
+          "name": "CLOCK-LAG-NOMINAL",
+          "train": 1076,
+          "support": 38,
+          "ba": 0.5195185719437432,
+          "balanced_nll": 0.696356613715537,
+          "vsLast": {
+            "delta": 0.07893076090876308,
+            "raw_delta": 0.07671232876712329,
+            "lower": 0.03236392100192678,
+            "repairs": [
+              66,
+              53
+            ],
+            "harms": [
+              39,
+              52
+            ],
+            "flips": 210
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "CLOCK-LAG-LEGAL",
+          "train": 1076,
+          "support": 38,
+          "ba": 0.5195185719437432,
+          "balanced_nll": 0.6963366931687585,
+          "vsLast": {
+            "delta": 0.07893076090876308,
+            "raw_delta": 0.07671232876712329,
+            "lower": 0.03236392100192678,
+            "repairs": [
+              66,
+              53
+            ],
+            "harms": [
+              39,
+              52
+            ],
+            "flips": 210
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.001078477947415668
+        },
+        {
+          "name": "TOKEN-LAG-NOMINAL",
+          "train": 1076,
+          "support": 28,
+          "ba": 0.5201797090996514,
+          "balanced_nll": 0.7039232279707359,
+          "vsLast": {
+            "delta": 0.07959189806467123,
+            "raw_delta": 0.07671232876712329,
+            "lower": 0.02096774193548387,
+            "repairs": [
+              76,
+              61
+            ],
+            "harms": [
+              45,
+              64
+            ],
+            "flips": 246
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "TOKEN-LAG-LEGAL",
+          "train": 1076,
+          "support": 28,
+          "ba": 0.5201797090996514,
+          "balanced_nll": 0.7036186578641384,
+          "vsLast": {
+            "delta": 0.07959189806467123,
+            "raw_delta": 0.07671232876712329,
+            "lower": 0.02096774193548387,
+            "repairs": [
+              76,
+              61
+            ],
+            "harms": [
+              45,
+              64
+            ],
+            "flips": 246
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.003226445076515816
+        }
+      ]
+    },
+    {
+      "lo": 2016,
+      "hi": 2017,
+      "n": 366,
+      "any_vs_max": 299,
+      "any_vs_anti": 296,
+      "any_vs_clock": 148,
+      "clock_vs_token": 95,
+      "emissions": [
+        81,
+        97,
+        104,
+        91,
+        81
+      ],
+      "triggers": [
+        81,
+        97,
+        104,
+        66
+      ],
+      "classes": [
+        156,
+        210
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 1441,
+          "support": 2,
+          "ba": 0.5306776556776557,
+          "balanced_nll": 0.6929613619139646,
+          "vsLast": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "DIRECTED-NOMINAL",
+          "train": 1441,
+          "support": 30,
+          "ba": 0.49212454212454215,
+          "balanced_nll": 0.6962341921783659,
+          "vsLast": {
+            "delta": -0.038553113553113555,
+            "raw_delta": -0.0546448087431694,
+            "lower": -0.0815934065934066,
+            "repairs": [
+              35,
+              29
+            ],
+            "harms": [
+              24,
+              60
+            ],
+            "flips": 148
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "DIRECTED-LEGAL",
+          "train": 1441,
+          "support": 30,
+          "ba": 0.49212454212454215,
+          "balanced_nll": 0.6962245727086344,
+          "vsLast": {
+            "delta": -0.038553113553113555,
+            "raw_delta": -0.0546448087431694,
+            "lower": -0.0815934065934066,
+            "repairs": [
+              35,
+              29
+            ],
+            "harms": [
+              24,
+              60
+            ],
+            "flips": 148
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.0010415084535080332
+        },
+        {
+          "name": "UNDIRECTED-NOMINAL",
+          "train": 1441,
+          "support": 30,
+          "ba": 0.5255494505494506,
+          "balanced_nll": 0.6889171970135836,
+          "vsLast": {
+            "delta": -0.005128205128205131,
+            "raw_delta": 0.00546448087431694,
+            "lower": -0.04993350446911824,
+            "repairs": [
+              38,
+              70
+            ],
+            "harms": [
+              50,
+              56
+            ],
+            "flips": 214
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "UNDIRECTED-LEGAL",
+          "train": 1441,
+          "support": 30,
+          "ba": 0.5255494505494506,
+          "balanced_nll": 0.6889328472872492,
+          "vsLast": {
+            "delta": -0.005128205128205131,
+            "raw_delta": 0.00546448087431694,
+            "lower": -0.04993350446911824,
+            "repairs": [
+              38,
+              70
+            ],
+            "harms": [
+              50,
+              56
+            ],
+            "flips": 214
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.0013082992111053127
+        },
+        {
+          "name": "VERTEX-NOMINAL",
+          "train": 1441,
+          "support": 15,
+          "ba": 0.4739010989010989,
+          "balanced_nll": 0.701465822853087,
+          "vsLast": {
+            "delta": -0.05677655677655677,
+            "raw_delta": -0.0273224043715847,
+            "lower": -0.1077470788704966,
+            "repairs": [
+              17,
+              71
+            ],
+            "harms": [
+              57,
+              41
+            ],
+            "flips": 186
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "VERTEX-LEGAL",
+          "train": 1441,
+          "support": 15,
+          "ba": 0.4739010989010989,
+          "balanced_nll": 0.7014276614028823,
+          "vsLast": {
+            "delta": -0.05677655677655677,
+            "raw_delta": -0.0273224043715847,
+            "lower": -0.1077470788704966,
+            "repairs": [
+              17,
+              71
+            ],
+            "harms": [
+              57,
+              41
+            ],
+            "flips": 186
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.0003173765445337873
+        },
+        {
+          "name": "FIX4-NOMINAL",
+          "train": 1441,
+          "support": 12,
+          "ba": 0.5233516483516484,
+          "balanced_nll": 0.6943670750253383,
+          "vsLast": {
+            "delta": -0.007326007326007328,
+            "raw_delta": 0.02185792349726776,
+            "lower": -0.059882168829973305,
+            "repairs": [
+              27,
+              74
+            ],
+            "harms": [
+              59,
+              34
+            ],
+            "flips": 194
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "FIX4-LEGAL",
+          "train": 1441,
+          "support": 12,
+          "ba": 0.5233516483516484,
+          "balanced_nll": 0.6943185306208433,
+          "vsLast": {
+            "delta": -0.007326007326007328,
+            "raw_delta": 0.02185792349726776,
+            "lower": -0.059882168829973305,
+            "repairs": [
+              27,
+              74
+            ],
+            "harms": [
+              59,
+              34
+            ],
+            "flips": 194
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.0004617918026371681
+        },
+        {
+          "name": "CLOCK-LAG-NOMINAL",
+          "train": 1441,
+          "support": 38,
+          "ba": 0.49752747252747254,
+          "balanced_nll": 0.7020010762938694,
+          "vsLast": {
+            "delta": -0.03315018315018314,
+            "raw_delta": -0.01912568306010929,
+            "lower": -0.0795093795093795,
+            "repairs": [
+              22,
+              58
+            ],
+            "harms": [
+              42,
+              45
+            ],
+            "flips": 167
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "CLOCK-LAG-LEGAL",
+          "train": 1441,
+          "support": 38,
+          "ba": 0.49752747252747254,
+          "balanced_nll": 0.7019780651498511,
+          "vsLast": {
+            "delta": -0.03315018315018314,
+            "raw_delta": -0.01912568306010929,
+            "lower": -0.0795093795093795,
+            "repairs": [
+              22,
+              58
+            ],
+            "harms": [
+              42,
+              45
+            ],
+            "flips": 167
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.0006500433543003004
+        },
+        {
+          "name": "TOKEN-LAG-NOMINAL",
+          "train": 1441,
+          "support": 28,
+          "ba": 0.5096153846153846,
+          "balanced_nll": 0.6936582179905278,
+          "vsLast": {
+            "delta": -0.021062271062271064,
+            "raw_delta": -0.01092896174863388,
+            "lower": -0.08133718133718135,
+            "repairs": [
+              34,
+              64
+            ],
+            "harms": [
+              48,
+              54
+            ],
+            "flips": 200
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "TOKEN-LAG-LEGAL",
+          "train": 1441,
+          "support": 28,
+          "ba": 0.5096153846153846,
+          "balanced_nll": 0.6936447937467908,
+          "vsLast": {
+            "delta": -0.021062271062271064,
+            "raw_delta": -0.01092896174863388,
+            "lower": -0.08133718133718135,
+            "repairs": [
+              34,
+              64
+            ],
+            "harms": [
+              48,
+              54
+            ],
+            "flips": 200
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.0007430372262242635
+        }
+      ]
+    },
+    {
+      "lo": 2017,
+      "hi": 2018,
+      "n": 365,
+      "any_vs_max": 258,
+      "any_vs_anti": 280,
+      "any_vs_clock": 136,
+      "clock_vs_token": 78,
+      "emissions": [
+        86,
+        102,
+        105,
+        91,
+        85
+      ],
+      "triggers": [
+        86,
+        102,
+        105,
+        63
+      ],
+      "classes": [
+        148,
+        217
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 1807,
+          "support": 2,
+          "ba": 0.46596711919292566,
+          "balanced_nll": 0.6941585200941391,
+          "vsLast": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "DIRECTED-NOMINAL",
+          "train": 1807,
+          "support": 30,
+          "ba": 0.45567629841823387,
+          "balanced_nll": 0.7206289552603569,
+          "vsLast": {
+            "delta": -0.010290820774691744,
+            "raw_delta": -0.010958904109589041,
+            "lower": -0.08082329317269077,
+            "repairs": [
+              34,
+              45
+            ],
+            "harms": [
+              35,
+              48
+            ],
+            "flips": 162
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "DIRECTED-LEGAL",
+          "train": 1807,
+          "support": 30,
+          "ba": 0.45567629841823387,
+          "balanced_nll": 0.7205198105036388,
+          "vsLast": {
+            "delta": -0.010290820774691744,
+            "raw_delta": -0.010958904109589041,
+            "lower": -0.08082329317269077,
+            "repairs": [
+              34,
+              45
+            ],
+            "harms": [
+              35,
+              48
+            ],
+            "flips": 162
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.0008896206421006303
+        },
+        {
+          "name": "UNDIRECTED-NOMINAL",
+          "train": 1807,
+          "support": 30,
+          "ba": 0.45002490970232906,
+          "balanced_nll": 0.7311820941963891,
+          "vsLast": {
+            "delta": -0.01594220949059659,
+            "raw_delta": 0.021917808219178082,
+            "lower": -0.08063492063492063,
+            "repairs": [
+              24,
+              85
+            ],
+            "harms": [
+              56,
+              45
+            ],
+            "flips": 210
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "UNDIRECTED-LEGAL",
+          "train": 1807,
+          "support": 30,
+          "ba": 0.45002490970232906,
+          "balanced_nll": 0.7309598477385266,
+          "vsLast": {
+            "delta": -0.01594220949059659,
+            "raw_delta": 0.021917808219178082,
+            "lower": -0.08063492063492063,
+            "repairs": [
+              24,
+              85
+            ],
+            "harms": [
+              56,
+              45
+            ],
+            "flips": 210
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.0012520689674774266
+        },
+        {
+          "name": "VERTEX-NOMINAL",
+          "train": 1807,
+          "support": 15,
+          "ba": 0.5011987794245858,
+          "balanced_nll": 0.6961175524942304,
+          "vsLast": {
+            "delta": 0.03523166023166022,
+            "raw_delta": 0.1095890410958904,
+            "lower": -0.013164654508091428,
+            "repairs": [
+              9,
+              109
+            ],
+            "harms": [
+              62,
+              16
+            ],
+            "flips": 196
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "VERTEX-LEGAL",
+          "train": 1807,
+          "support": 15,
+          "ba": 0.5011987794245858,
+          "balanced_nll": 0.6961021436507814,
+          "vsLast": {
+            "delta": 0.03523166023166022,
+            "raw_delta": 0.1095890410958904,
+            "lower": -0.013164654508091428,
+            "repairs": [
+              9,
+              109
+            ],
+            "harms": [
+              62,
+              16
+            ],
+            "flips": 196
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.0001634289932148647
+        },
+        {
+          "name": "FIX4-NOMINAL",
+          "train": 1807,
+          "support": 12,
+          "ba": 0.44803213351600446,
+          "balanced_nll": 0.7131156788556265,
+          "vsLast": {
+            "delta": -0.017934985676921172,
+            "raw_delta": 0.024657534246575342,
+            "lower": -0.06595111448834855,
+            "repairs": [
+              11,
+              74
+            ],
+            "harms": [
+              47,
+              29
+            ],
+            "flips": 161
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "FIX4-LEGAL",
+          "train": 1807,
+          "support": 12,
+          "ba": 0.44803213351600446,
+          "balanced_nll": 0.7130081848126878,
+          "vsLast": {
+            "delta": -0.017934985676921172,
+            "raw_delta": 0.024657534246575342,
+            "lower": -0.06595111448834855,
+            "repairs": [
+              11,
+              74
+            ],
+            "harms": [
+              47,
+              29
+            ],
+            "flips": 161
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.0004681280025568002
+        },
+        {
+          "name": "CLOCK-LAG-NOMINAL",
+          "train": 1807,
+          "support": 38,
+          "ba": 0.5403070120812056,
+          "balanced_nll": 0.7075223005026814,
+          "vsLast": {
+            "delta": 0.07433989288828,
+            "raw_delta": 0.07945205479452055,
+            "lower": 0.0176984126984127,
+            "repairs": [
+              35,
+              61
+            ],
+            "harms": [
+              28,
+              39
+            ],
+            "flips": 163
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "CLOCK-LAG-LEGAL",
+          "train": 1807,
+          "support": 38,
+          "ba": 0.5403070120812056,
+          "balanced_nll": 0.7075057146187533,
+          "vsLast": {
+            "delta": 0.07433989288828,
+            "raw_delta": 0.07945205479452055,
+            "lower": 0.0176984126984127,
+            "repairs": [
+              35,
+              61
+            ],
+            "harms": [
+              28,
+              39
+            ],
+            "flips": 163
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.00046475974999171665
+        },
+        {
+          "name": "TOKEN-LAG-NOMINAL",
+          "train": 1807,
+          "support": 28,
+          "ba": 0.4896313364055299,
+          "balanced_nll": 0.711453259204955,
+          "vsLast": {
+            "delta": 0.02366421721260431,
+            "raw_delta": 0.038356164383561646,
+            "lower": -0.028996865203761754,
+            "repairs": [
+              19,
+              52
+            ],
+            "harms": [
+              27,
+              30
+            ],
+            "flips": 128
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "TOKEN-LAG-LEGAL",
+          "train": 1807,
+          "support": 28,
+          "ba": 0.4896313364055299,
+          "balanced_nll": 0.7113630164798324,
+          "vsLast": {
+            "delta": 0.02366421721260431,
+            "raw_delta": 0.038356164383561646,
+            "lower": -0.028996865203761754,
+            "repairs": [
+              19,
+              52
+            ],
+            "harms": [
+              27,
+              30
+            ],
+            "flips": 128
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.0006240422326392325
+        }
+      ]
+    },
+    {
+      "lo": 2018,
+      "hi": 2019,
+      "n": 365,
+      "any_vs_max": 314,
+      "any_vs_anti": 296,
+      "any_vs_clock": 166,
+      "clock_vs_token": 122,
+      "emissions": [
+        81,
+        98,
+        101,
+        91,
+        81
+      ],
+      "triggers": [
+        81,
+        98,
+        101,
+        54
+      ],
+      "classes": [
+        186,
+        179
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 2172,
+          "support": 2,
+          "ba": 0.4436835465849702,
+          "balanced_nll": 0.6933266088083769,
+          "vsLast": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "DIRECTED-NOMINAL",
+          "train": 2172,
+          "support": 30,
+          "ba": 0.4821589475581186,
+          "balanced_nll": 0.693520056126067,
+          "vsLast": {
+            "delta": 0.03847540097314832,
+            "raw_delta": 0.038356164383561646,
+            "lower": -0.03664921465968586,
+            "repairs": [
+              55,
+              49
+            ],
+            "harms": [
+              49,
+              41
+            ],
+            "flips": 194
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "DIRECTED-LEGAL",
+          "train": 2172,
+          "support": 30,
+          "ba": 0.4821589475581186,
+          "balanced_nll": 0.6935206081610713,
+          "vsLast": {
+            "delta": 0.03847540097314832,
+            "raw_delta": 0.038356164383561646,
+            "lower": -0.03664921465968586,
+            "repairs": [
+              55,
+              49
+            ],
+            "harms": [
+              49,
+              41
+            ],
+            "flips": 194
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.00043233674964548996
+        },
+        {
+          "name": "UNDIRECTED-NOMINAL",
+          "train": 2172,
+          "support": 30,
+          "ba": 0.4758364870547246,
+          "balanced_nll": 0.696459246815644,
+          "vsLast": {
+            "delta": 0.03215294046975431,
+            "raw_delta": 0.03287671232876712,
+            "lower": -0.021996996996996997,
+            "repairs": [
+              50,
+              46
+            ],
+            "harms": [
+              37,
+              47
+            ],
+            "flips": 180
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "UNDIRECTED-LEGAL",
+          "train": 2172,
+          "support": 30,
+          "ba": 0.4758364870547246,
+          "balanced_nll": 0.6964570258041787,
+          "vsLast": {
+            "delta": 0.03215294046975431,
+            "raw_delta": 0.03287671232876712,
+            "lower": -0.021996996996996997,
+            "repairs": [
+              50,
+              46
+            ],
+            "harms": [
+              37,
+              47
+            ],
+            "flips": 180
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.00033416004757447215
+        },
+        {
+          "name": "VERTEX-NOMINAL",
+          "train": 2172,
+          "support": 15,
+          "ba": 0.4857932360185019,
+          "balanced_nll": 0.6979754268861258,
+          "vsLast": {
+            "delta": 0.042109689433531564,
+            "raw_delta": 0.0410958904109589,
+            "lower": 0.008575993247724123,
+            "repairs": [
+              38,
+              56
+            ],
+            "harms": [
+              40,
+              39
+            ],
+            "flips": 173
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "VERTEX-LEGAL",
+          "train": 2172,
+          "support": 15,
+          "ba": 0.4857932360185019,
+          "balanced_nll": 0.697969943952918,
+          "vsLast": {
+            "delta": 0.042109689433531564,
+            "raw_delta": 0.0410958904109589,
+            "lower": 0.008575993247724123,
+            "repairs": [
+              38,
+              56
+            ],
+            "harms": [
+              40,
+              39
+            ],
+            "flips": 173
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.0001437689089439642
+        },
+        {
+          "name": "FIX4-NOMINAL",
+          "train": 2172,
+          "support": 12,
+          "ba": 0.5424100438517451,
+          "balanced_nll": 0.6926060344126057,
+          "vsLast": {
+            "delta": 0.0987264972667748,
+            "raw_delta": 0.10136986301369863,
+            "lower": 0.04755679769203029,
+            "repairs": [
+              70,
+              51
+            ],
+            "harms": [
+              26,
+              58
+            ],
+            "flips": 205
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "FIX4-LEGAL",
+          "train": 2172,
+          "support": 12,
+          "ba": 0.5424100438517451,
+          "balanced_nll": 0.6926183036467817,
+          "vsLast": {
+            "delta": 0.0987264972667748,
+            "raw_delta": 0.10136986301369863,
+            "lower": 0.04755679769203029,
+            "repairs": [
+              70,
+              51
+            ],
+            "harms": [
+              26,
+              58
+            ],
+            "flips": 205
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.0003103896750240587
+        },
+        {
+          "name": "CLOCK-LAG-NOMINAL",
+          "train": 2172,
+          "support": 38,
+          "ba": 0.4923409623355559,
+          "balanced_nll": 0.7094253899382429,
+          "vsLast": {
+            "delta": 0.048657415750585686,
+            "raw_delta": 0.052054794520547946,
+            "lower": -0.00605214152700187,
+            "repairs": [
+              77,
+              40
+            ],
+            "harms": [
+              35,
+              63
+            ],
+            "flips": 215
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "CLOCK-LAG-LEGAL",
+          "train": 2172,
+          "support": 38,
+          "ba": 0.4923409623355559,
+          "balanced_nll": 0.7094171813138475,
+          "vsLast": {
+            "delta": 0.048657415750585686,
+            "raw_delta": 0.052054794520547946,
+            "lower": -0.00605214152700187,
+            "repairs": [
+              77,
+              40
+            ],
+            "harms": [
+              35,
+              63
+            ],
+            "flips": 215
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.00035904497840011373
+        },
+        {
+          "name": "TOKEN-LAG-NOMINAL",
+          "train": 2172,
+          "support": 28,
+          "ba": 0.5431909653391002,
+          "balanced_nll": 0.6973317754634155,
+          "vsLast": {
+            "delta": 0.09950741875412988,
+            "raw_delta": 0.09863013698630137,
+            "lower": 0.04227002343327525,
+            "repairs": [
+              65,
+              69
+            ],
+            "harms": [
+              55,
+              43
+            ],
+            "flips": 232
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "TOKEN-LAG-LEGAL",
+          "train": 2172,
+          "support": 28,
+          "ba": 0.5431909653391002,
+          "balanced_nll": 0.6973178456623393,
+          "vsLast": {
+            "delta": 0.09950741875412988,
+            "raw_delta": 0.09863013698630137,
+            "lower": 0.04227002343327525,
+            "repairs": [
+              65,
+              69
+            ],
+            "harms": [
+              55,
+              43
+            ],
+            "flips": 232
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.0005566419409593903
+        }
+      ]
+    },
+    {
+      "lo": 2019,
+      "hi": 2020,
+      "n": 365,
+      "any_vs_max": 249,
+      "any_vs_anti": 264,
+      "any_vs_clock": 152,
+      "clock_vs_token": 98,
+      "emissions": [
+        84,
+        101,
+        105,
+        91,
+        85
+      ],
+      "triggers": [
+        84,
+        101,
+        105,
+        70
+      ],
+      "classes": [
+        177,
+        188
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 2537,
+          "support": 2,
+          "ba": 0.5100522899386946,
+          "balanced_nll": 0.6929676467054295,
+          "vsLast": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "DIRECTED-NOMINAL",
+          "train": 2537,
+          "support": 30,
+          "ba": 0.5677064551027767,
+          "balanced_nll": 0.688500083922002,
+          "vsLast": {
+            "delta": 0.05765416516408223,
+            "raw_delta": 0.0547945205479452,
+            "lower": -0.005841893434252413,
+            "repairs": [
+              46,
+              35
+            ],
+            "harms": [
+              19,
+              42
+            ],
+            "flips": 142
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "DIRECTED-LEGAL",
+          "train": 2537,
+          "support": 30,
+          "ba": 0.5677064551027767,
+          "balanced_nll": 0.6884955937865955,
+          "vsLast": {
+            "delta": 0.05765416516408223,
+            "raw_delta": 0.0547945205479452,
+            "lower": -0.005841893434252413,
+            "repairs": [
+              46,
+              35
+            ],
+            "harms": [
+              19,
+              42
+            ],
+            "flips": 142
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.00036828372197472703
+        },
+        {
+          "name": "UNDIRECTED-NOMINAL",
+          "train": 2537,
+          "support": 30,
+          "ba": 0.5300066113715591,
+          "balanced_nll": 0.6934095910755527,
+          "vsLast": {
+            "delta": 0.019954321432864526,
+            "raw_delta": 0.021917808219178082,
+            "lower": -0.04376876876876877,
+            "repairs": [
+              32,
+              46
+            ],
+            "harms": [
+              40,
+              30
+            ],
+            "flips": 148
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "UNDIRECTED-LEGAL",
+          "train": 2537,
+          "support": 30,
+          "ba": 0.5300066113715591,
+          "balanced_nll": 0.6934059955093098,
+          "vsLast": {
+            "delta": 0.019954321432864526,
+            "raw_delta": 0.021917808219178082,
+            "lower": -0.04376876876876877,
+            "repairs": [
+              32,
+              46
+            ],
+            "harms": [
+              40,
+              30
+            ],
+            "flips": 148
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.00032175244387677715
+        },
+        {
+          "name": "VERTEX-NOMINAL",
+          "train": 2537,
+          "support": 15,
+          "ba": 0.5286693112152903,
+          "balanced_nll": 0.692138204150579,
+          "vsLast": {
+            "delta": 0.018617021276595744,
+            "raw_delta": 0.019178082191780823,
+            "lower": -0.037804878048780494,
+            "repairs": [
+              36,
+              46
+            ],
+            "harms": [
+              36,
+              39
+            ],
+            "flips": 157
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "VERTEX-LEGAL",
+          "train": 2537,
+          "support": 15,
+          "ba": 0.5286693112152903,
+          "balanced_nll": 0.6921358998597138,
+          "vsLast": {
+            "delta": 0.018617021276595744,
+            "raw_delta": 0.019178082191780823,
+            "lower": -0.037804878048780494,
+            "repairs": [
+              36,
+              46
+            ],
+            "harms": [
+              36,
+              39
+            ],
+            "flips": 157
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.00009595836105502631
+        },
+        {
+          "name": "FIX4-NOMINAL",
+          "train": 2537,
+          "support": 12,
+          "ba": 0.5007362663781705,
+          "balanced_nll": 0.6963948897550293,
+          "vsLast": {
+            "delta": -0.009316023560524099,
+            "raw_delta": -0.010958904109589041,
+            "lower": -0.08247763165795953,
+            "repairs": [
+              40,
+              41
+            ],
+            "harms": [
+              32,
+              53
+            ],
+            "flips": 166
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "FIX4-LEGAL",
+          "train": 2537,
+          "support": 12,
+          "ba": 0.5007362663781705,
+          "balanced_nll": 0.6963688629320928,
+          "vsLast": {
+            "delta": -0.009316023560524099,
+            "raw_delta": -0.010958904109589041,
+            "lower": -0.08247763165795953,
+            "repairs": [
+              40,
+              41
+            ],
+            "harms": [
+              32,
+              53
+            ],
+            "flips": 166
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.0003294652220451333
+        },
+        {
+          "name": "CLOCK-LAG-NOMINAL",
+          "train": 2537,
+          "support": 38,
+          "ba": 0.5177004447649958,
+          "balanced_nll": 0.6928116923491047,
+          "vsLast": {
+            "delta": 0.007648154826301238,
+            "raw_delta": 0.00821917808219178,
+            "lower": -0.06741573033707865,
+            "repairs": [
+              34,
+              44
+            ],
+            "harms": [
+              36,
+              39
+            ],
+            "flips": 153
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "CLOCK-LAG-LEGAL",
+          "train": 2537,
+          "support": 38,
+          "ba": 0.5177004447649958,
+          "balanced_nll": 0.6928074251692853,
+          "vsLast": {
+            "delta": 0.007648154826301238,
+            "raw_delta": 0.00821917808219178,
+            "lower": -0.06741573033707865,
+            "repairs": [
+              34,
+              44
+            ],
+            "harms": [
+              36,
+              39
+            ],
+            "flips": 153
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.000232184121741974
+        },
+        {
+          "name": "TOKEN-LAG-NOMINAL",
+          "train": 2537,
+          "support": 28,
+          "ba": 0.5265206154585887,
+          "balanced_nll": 0.69384372237618,
+          "vsLast": {
+            "delta": 0.016468325519894217,
+            "raw_delta": 0.019178082191780823,
+            "lower": -0.04195267341040462,
+            "repairs": [
+              19,
+              43
+            ],
+            "harms": [
+              32,
+              23
+            ],
+            "flips": 117
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "TOKEN-LAG-LEGAL",
+          "train": 2537,
+          "support": 28,
+          "ba": 0.5265206154585887,
+          "balanced_nll": 0.6938334768653402,
+          "vsLast": {
+            "delta": 0.016468325519894217,
+            "raw_delta": 0.019178082191780823,
+            "lower": -0.04195267341040462,
+            "repairs": [
+              19,
+              43
+            ],
+            "harms": [
+              32,
+              23
+            ],
+            "flips": 117
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.00026746520255699346
+        }
+      ]
+    },
+    {
+      "lo": 2020,
+      "hi": 2022,
+      "n": 731,
+      "any_vs_max": 587,
+      "any_vs_anti": 548,
+      "any_vs_clock": 302,
+      "clock_vs_token": 202,
+      "emissions": [
+        166,
+        200,
+        206,
+        182,
+        166
+      ],
+      "triggers": [
+        166,
+        200,
+        206,
+        134
+      ],
+      "classes": [
+        333,
+        398
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 2902,
+          "support": 2,
+          "ba": 0.573618844975629,
+          "balanced_nll": 0.6911874285918488,
+          "vsLast": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "DIRECTED-NOMINAL",
+          "train": 2902,
+          "support": 30,
+          "ba": 0.537311180527261,
+          "balanced_nll": 0.6904837103537236,
+          "vsLast": {
+            "delta": -0.03630766444836797,
+            "raw_delta": -0.04514363885088919,
+            "lower": -0.0702387208167555,
+            "repairs": [
+              64,
+              45
+            ],
+            "harms": [
+              43,
+              99
+            ],
+            "flips": 251
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "DIRECTED-LEGAL",
+          "train": 2902,
+          "support": 30,
+          "ba": 0.537311180527261,
+          "balanced_nll": 0.6904821817464804,
+          "vsLast": {
+            "delta": -0.03630766444836797,
+            "raw_delta": -0.04514363885088919,
+            "lower": -0.0702387208167555,
+            "repairs": [
+              64,
+              45
+            ],
+            "harms": [
+              43,
+              99
+            ],
+            "flips": 251
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.0003068853766438062
+        },
+        {
+          "name": "UNDIRECTED-NOMINAL",
+          "train": 2902,
+          "support": 30,
+          "ba": 0.5120535107972294,
+          "balanced_nll": 0.6888877856618215,
+          "vsLast": {
+            "delta": -0.0615653341783995,
+            "raw_delta": -0.04514363885088919,
+            "lower": -0.09654731457800511,
+            "repairs": [
+              34,
+              104
+            ],
+            "harms": [
+              116,
+              55
+            ],
+            "flips": 309
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "UNDIRECTED-LEGAL",
+          "train": 2902,
+          "support": 30,
+          "ba": 0.5120535107972294,
+          "balanced_nll": 0.6888929294257791,
+          "vsLast": {
+            "delta": -0.0615653341783995,
+            "raw_delta": -0.04514363885088919,
+            "lower": -0.09654731457800511,
+            "repairs": [
+              34,
+              104
+            ],
+            "harms": [
+              116,
+              55
+            ],
+            "flips": 309
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.00031460803016802874
+        },
+        {
+          "name": "VERTEX-NOMINAL",
+          "train": 2902,
+          "support": 15,
+          "ba": 0.4958161679267207,
+          "balanced_nll": 0.6923673442020696,
+          "vsLast": {
+            "delta": -0.07780267704890821,
+            "raw_delta": -0.06976744186046512,
+            "lower": -0.11296550475874448,
+            "repairs": [
+              53,
+              105
+            ],
+            "harms": [
+              109,
+              100
+            ],
+            "flips": 367
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "VERTEX-LEGAL",
+          "train": 2902,
+          "support": 15,
+          "ba": 0.4958161679267207,
+          "balanced_nll": 0.6923695930405509,
+          "vsLast": {
+            "delta": -0.07780267704890821,
+            "raw_delta": -0.06976744186046512,
+            "lower": -0.11296550475874448,
+            "repairs": [
+              53,
+              105
+            ],
+            "harms": [
+              109,
+              100
+            ],
+            "flips": 367
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.00007326180734856802
+        },
+        {
+          "name": "FIX4-NOMINAL",
+          "train": 2902,
+          "support": 12,
+          "ba": 0.5216170944814161,
+          "balanced_nll": 0.6936553140327835,
+          "vsLast": {
+            "delta": -0.05200175049421281,
+            "raw_delta": -0.04514363885088919,
+            "lower": -0.09108187134502924,
+            "repairs": [
+              43,
+              82
+            ],
+            "harms": [
+              86,
+              72
+            ],
+            "flips": 283
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "FIX4-LEGAL",
+          "train": 2902,
+          "support": 12,
+          "ba": 0.5216170944814161,
+          "balanced_nll": 0.6936510616516769,
+          "vsLast": {
+            "delta": -0.05200175049421281,
+            "raw_delta": -0.04514363885088919,
+            "lower": -0.09108187134502924,
+            "repairs": [
+              43,
+              82
+            ],
+            "harms": [
+              86,
+              72
+            ],
+            "flips": 283
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.0002123142269785383
+        },
+        {
+          "name": "CLOCK-LAG-NOMINAL",
+          "train": 2902,
+          "support": 38,
+          "ba": 0.5297093575988049,
+          "balanced_nll": 0.6954000636763007,
+          "vsLast": {
+            "delta": -0.04390948737682406,
+            "raw_delta": -0.04514363885088919,
+            "lower": -0.07327141382868937,
+            "repairs": [
+              46,
+              52
+            ],
+            "harms": [
+              56,
+              75
+            ],
+            "flips": 229
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "CLOCK-LAG-LEGAL",
+          "train": 2902,
+          "support": 38,
+          "ba": 0.5297093575988049,
+          "balanced_nll": 0.6953957268711319,
+          "vsLast": {
+            "delta": -0.04390948737682406,
+            "raw_delta": -0.04514363885088919,
+            "lower": -0.07327141382868937,
+            "repairs": [
+              46,
+              52
+            ],
+            "harms": [
+              56,
+              75
+            ],
+            "flips": 229
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.00016386031341120155
+        },
+        {
+          "name": "TOKEN-LAG-NOMINAL",
+          "train": 2902,
+          "support": 28,
+          "ba": 0.5097597597597597,
+          "balanced_nll": 0.6953376857876077,
+          "vsLast": {
+            "delta": -0.06385908521586914,
+            "raw_delta": -0.060191518467852256,
+            "lower": -0.10137569727121966,
+            "repairs": [
+              56,
+              75
+            ],
+            "harms": [
+              91,
+              84
+            ],
+            "flips": 306
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0
+        },
+        {
+          "name": "TOKEN-LAG-LEGAL",
+          "train": 2902,
+          "support": 28,
+          "ba": 0.5097597597597597,
+          "balanced_nll": 0.6953302479032462,
+          "vsLast": {
+            "delta": -0.06385908521586914,
+            "raw_delta": -0.060191518467852256,
+            "lower": -0.10137569727121966,
+            "repairs": [
+              56,
+              75
+            ],
+            "harms": [
+              91,
+              84
+            ],
+            "flips": 306
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "prob_shift_nominal": 0.00042967903895574366
+        }
+      ]
+    }
+  ],
+  "parity": 42
+}
