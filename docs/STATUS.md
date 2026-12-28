@@ -4213,3 +4213,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Transfert H1 de l'unanimité de dominance grossière](../results/experiments/20261228_h1_world_coarse_dominance_union/REPORT.md) : 42 évaluations, 16 807 fixtures/84 035 préfixes, 12 SHA, 1 429 TRAIN/DEV par actif. BTC UNANIMITY55,769 vsCOUNT55,510 (28R25H,borne−0,575 pp), vsLAST56,902 borne−2,238 ; LTC/ETH défavorables. Oracle union BTC67,227 non causal. Le résultat J1 local 60,524 % ne se transporte pas. **384 lots,15 178 évaluations (138 H1,246 J1/autres),2 921 rapports,5 453 historiques supplémentaires restant.** Aucun 60 % confirmé, réserve fermée.
+
+
+- [Horloge de robustesse par retraits contigus J1](../results/experiments/20261228_d1_splice_robustness_clock/REPORT.md) : 54 ajustements,15 625 mots/93 750 préfixes,5 568 frontières BOTH≠ONE/288≠ADJ,536 délais exacts,2 replays. 2020/21 BOTH51,136 vsLAST57,362 (151R199H,borne−10,406), vsADJ borne+.410 mais vsONE/CLOCK négatives. 2019 borne positive vsCLOCK seulement ; aucune promotion. **385 lots,15 232 évaluations (138 H1,247 J1/autres),2 921 rapports,5 453 historiques supplémentaires restant.** Réserve fermée.
