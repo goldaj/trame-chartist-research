@@ -1583,6 +1583,11 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [42 évaluations,26244 fixtures,209952 préfixes](../results/experiments/20261228_d1_predecessor_clock_content_factorial/REPORT.md). **1488 frontières appariées,12/12 BA reproduites**. CC≠CP324/731, PP≠PC330/731. CC50,372, CP48,803, PP55,281, PC52,018 vsLAST57,362. Effet contenu cyclique +1,569pp horloge C mais−3,263pp horloge P ; interaction, pas simple effet de phase. CP2017 51,808 vs46,597 borne+1,103→48,803. Aucun gain transporté. **280 lots,9555 évaluations (100 H+1,180 autres),17786 candidats internes,968 précédents,1710 rapports.** Réserve fermée.
 
+
+### 28 décembre 2026 · Relecture historique 084
+
+- [20 autres rapports (positions 1661–1680)](../research/glass_ceiling/historical_report_review_20261227/batch_084.md) : SLOOSVINTAGE/CLOCK PDF vs HTML vs réception ; CREDITSTATE/PULSE information répétée et nombre d'éditions ; WICKBRIDGE, NESTSPAN/FORK, RANGEBALLOT, COMMONGROUND structure≠sens, SHOCKGATE activation≠décision, SCALECHORUS accord imposé. **1730 rapports lus (50+1680),291 chemins restent ;280 lots/9555 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
