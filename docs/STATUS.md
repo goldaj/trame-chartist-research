@@ -1721,6 +1721,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Certificat TRAIN du rang conditionnel H1](../research/glass_ceiling/20261228_h1_conditioned_magnitude_full_decision_support/REPORT.md) :94 cellules,68 vues,14 différences. **ALL/COUNT exact LAST alphabet complet**, six autres alias seulement sur6 cellules vues par bras,1 inconnue divergente; JOINT8/32 différences dont1 vue (5/8725 TRAIN),7 non vues. Zéro tie. 4096 fixtures, pas nouveau backtest. **299 lots,10449 évaluations,1930 rapports inchangés.** Réserve fermée.
 
+- [Certificat TRAIN du rang conditionnel J1](../research/glass_ceiling/20261228_d1_conditioned_magnitude_full_decision_support/REPORT.md) : **53/54 enrichissements×fits diffèrent sur au moins cellule vue**, vs1/9 H1. Un seul LAG-SAME2015 sur vues alias, aucun complet; JOINT avant2020 6/18 vues diff,910/2887 origines (31,52%), OPP1631 (56,49%). 564 cellules,4096 fixtures, aucun tie. Changements fréquents mais pas transport confirmé. **299 lots,10449 évaluations,1930 rapports inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
