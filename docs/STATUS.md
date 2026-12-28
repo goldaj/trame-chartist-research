@@ -1287,6 +1287,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Frontière volume signé/prix J+1](../results/experiments/20261228_d1_signed_volume_discordance_boundary/REPORT.md) : 54 ajustements,32768 fixtures,163840 préfixes. 130/183/113/160 fermetures DYN/FIXED/UNIT/LAG en 2020/21, 633/731 tokens JOINT vs FIXED différents. JOINT52,422 % vs LAST57,362 (127R/163H), fixe53,059. Gain 2018 sur témoin inversé par amorçage t18, sans transport. **233 lots,7520 ajustements/replays (83 H+1,150 autres),17786 candidats internes séparés,968 synthétiques précédents,1350 rapports lus.** Réserve fermée.
 
+- [Transfert H+1 frontière prix/volume signé](../results/experiments/20261228_h1_signed_volume_discordance_boundary/REPORT.md) :18 évaluations,32768 fixtures,163840 préfixes. 264/363/231/315 puis275/363/228/329 fermetures ; quatre variantes exact LAST sur2906. JOINT54,584/56,756 vs LAST54,907/57,060, −4 bonnes réponses nettes à chaque fois ; UNIT55,581/56,824, pas de borne positive ni transport. **234 lots,7538 ajustements/replays (84 H+1,150 autres),17786 candidats internes séparés,968 synthétiques précédents,1350 rapports lus.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
