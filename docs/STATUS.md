@@ -1711,6 +1711,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Transport rang d'amplitude conditionnel H1](../results/experiments/20261228_h1_sign_conditioned_magnitude_rank/REPORT.md) : 20 évaluations,4096 fixtures,8725 TRAIN,1429+1429 DEV. **Huit bras enrichis exact LAST55,091/56,902 sur2858** malgré 179/210 rangs différents; JOINT 3 bascules deuxième, +1 nette,56,975 borne−.134. NLL améliorée mais pas de direction. **296 lots,10265 évaluations (106 H+1,190 autres),17786 candidats internes,968 précédents,1910 rapports.** Réserve fermée.
 
+- [Prior légal auto-bord J1](../results/experiments/20261228_d1_self_border_legal_prior/REPORT.md) : 78 évaluations (42/42 parité),36/72/64/12/78/36 cellules légales vs90. **35/36 comparaisons zéro bascule** ; seule FIX4 2018 change42 (−10 nettes,52,802→49,841), déplacement max .178pp. NLL améliorée31/36, écart probas max4,498pp BORDER2016 ; aucun changement2020/21. Pas de gain. **297 lots,10343 évaluations (106 H+1,191 autres),17786 candidats internes,968 précédents,1910 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
