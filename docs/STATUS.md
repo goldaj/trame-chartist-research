@@ -4336,3 +4336,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Birapport projectif J1](../results/experiments/20261228_d1_projective_quartet/REPORT.md) :36 évaluations,625 fixtures,75/75 ordres faibles,COARSE alias de l'ordre,9/12 codes fins synthétiques atteints. 2017 COARSE54,322 vs LAST46,597,bornes+3,299/+0,356/+3,349 vs LAST/ORDER/LAG. 2020/21 COARSE55,150 vs LAST57,362 borne−4,334 ; FINE52,554 et JOINT50,899. Aucun transport. **411 lots,16 698 évaluations (145 H1,266 J1/autres),3 161 rapports,5 213 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Transport birapport H1](../results/experiments/20261228_h1_projective_quartet_transport/REPORT.md) :12 évaluations,16 SHA,625+24 fixtures,12/12 codes fins atteints,75 ordres. 8755 TRAIN/1459+1459 DEV. FINE exact COARSE54,681/57,099 vs LAST54,818/57,236 ;4/2 bascules. ORDER-FINE54,128/56,719, bornes−2,783/−2,232. Aucun transport. **412 lots,16 710 évaluations (146 H1,266 J1/autres),3 161 rapports,5 213 historiques supplémentaires restant.** Réserve fermée.
