@@ -1,0 +1,1585 @@
+{
+  "fixtures": 8748,
+  "legal_count": 88,
+  "legal_joint": 130,
+  "windows": [
+    {
+      "lo": 2015,
+      "hi": 2016,
+      "n": 365,
+      "classes": [
+        177,
+        188
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 1085,
+          "support": 2,
+          "ba": 0.4405878110349801,
+          "balanced_nll": 0.6973334679219159,
+          "vsLast": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0
+        },
+        {
+          "name": "COUNT-NOM",
+          "train": 1085,
+          "support": 70,
+          "ba": 0.45953540088953,
+          "balanced_nll": 0.8013700553099798,
+          "vsLast": {
+            "delta": 0.018947589854549828,
+            "raw_delta": 0.019178082191780823,
+            "lower": -0.022865486512524083,
+            "repairs": [
+              32,
+              32
+            ],
+            "harms": [
+              30,
+              27
+            ],
+            "flips": 121
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0
+        },
+        {
+          "name": "COUNT-LEGAL",
+          "train": 1085,
+          "support": 70,
+          "ba": 0.45953540088953,
+          "balanced_nll": 0.791277339350273,
+          "vsLast": {
+            "delta": 0.018947589854549828,
+            "raw_delta": 0.019178082191780823,
+            "lower": -0.022865486512524083,
+            "repairs": [
+              32,
+              32
+            ],
+            "harms": [
+              30,
+              27
+            ],
+            "flips": 121
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0.020681562986017088
+        },
+        {
+          "name": "COUNT-EQUAL-CELL",
+          "train": 1085,
+          "support": 70,
+          "ba": 0.45953540088953,
+          "balanced_nll": 0.8013656160643969,
+          "vsLast": {
+            "delta": 0.018947589854549828,
+            "raw_delta": 0.019178082191780823,
+            "lower": -0.022865486512524083,
+            "repairs": [
+              32,
+              32
+            ],
+            "harms": [
+              30,
+              27
+            ],
+            "flips": 121
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0.00011875243518383316
+        },
+        {
+          "name": "JOINT-NOM",
+          "train": 1085,
+          "support": 91,
+          "ba": 0.45372039908642864,
+          "balanced_nll": 0.8707708203607201,
+          "vsLast": {
+            "delta": 0.01313258805144849,
+            "raw_delta": 0.0136986301369863,
+            "lower": -0.03020063675136661,
+            "repairs": [
+              32,
+              34
+            ],
+            "harms": [
+              33,
+              28
+            ],
+            "flips": 127
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0
+        },
+        {
+          "name": "JOINT-LEGAL",
+          "train": 1085,
+          "support": 91,
+          "ba": 0.45372039908642864,
+          "balanced_nll": 0.830993174924445,
+          "vsLast": {
+            "delta": 0.01313258805144849,
+            "raw_delta": 0.0136986301369863,
+            "lower": -0.03020063675136661,
+            "repairs": [
+              32,
+              34
+            ],
+            "harms": [
+              33,
+              28
+            ],
+            "flips": 127
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0.02391990948587941
+        },
+        {
+          "name": "JOINT-EQUAL-CELL",
+          "train": 1085,
+          "support": 91,
+          "ba": 0.45372039908642864,
+          "balanced_nll": 0.8707595963524517,
+          "vsLast": {
+            "delta": 0.01313258805144849,
+            "raw_delta": 0.0136986301369863,
+            "lower": -0.03020063675136661,
+            "repairs": [
+              32,
+              34
+            ],
+            "harms": [
+              33,
+              28
+            ],
+            "flips": 127
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0.0001908201549767341
+        }
+      ]
+    },
+    {
+      "lo": 2016,
+      "hi": 2017,
+      "n": 366,
+      "classes": [
+        156,
+        210
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 1450,
+          "support": 2,
+          "ba": 0.5306776556776557,
+          "balanced_nll": 0.6927774797786526,
+          "vsLast": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0
+        },
+        {
+          "name": "COUNT-NOM",
+          "train": 1450,
+          "support": 74,
+          "ba": 0.4562271062271062,
+          "balanced_nll": 0.7602356214040842,
+          "vsLast": {
+            "delta": -0.07445054945054944,
+            "raw_delta": -0.040983606557377046,
+            "lower": -0.13140161725067384,
+            "repairs": [
+              22,
+              74
+            ],
+            "harms": [
+              69,
+              42
+            ],
+            "flips": 207
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0
+        },
+        {
+          "name": "COUNT-LEGAL",
+          "train": 1450,
+          "support": 74,
+          "ba": 0.4562271062271062,
+          "balanced_nll": 0.7556139466706286,
+          "vsLast": {
+            "delta": -0.07445054945054944,
+            "raw_delta": -0.040983606557377046,
+            "lower": -0.13140161725067384,
+            "repairs": [
+              22,
+              74
+            ],
+            "harms": [
+              69,
+              42
+            ],
+            "flips": 207
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0.020296969621172223
+        },
+        {
+          "name": "COUNT-EQUAL-CELL",
+          "train": 1450,
+          "support": 74,
+          "ba": 0.4562271062271062,
+          "balanced_nll": 0.7602359019742324,
+          "vsLast": {
+            "delta": -0.07445054945054944,
+            "raw_delta": -0.040983606557377046,
+            "lower": -0.13140161725067384,
+            "repairs": [
+              22,
+              74
+            ],
+            "harms": [
+              69,
+              42
+            ],
+            "flips": 207
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0.00007610671029134597
+        },
+        {
+          "name": "JOINT-NOM",
+          "train": 1450,
+          "support": 97,
+          "ba": 0.4674908424908425,
+          "balanced_nll": 0.8445086527304491,
+          "vsLast": {
+            "delta": -0.06318681318681318,
+            "raw_delta": -0.03278688524590164,
+            "lower": -0.12082732082732082,
+            "repairs": [
+              27,
+              74
+            ],
+            "harms": [
+              69,
+              44
+            ],
+            "flips": 214
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0
+        },
+        {
+          "name": "JOINT-LEGAL",
+          "train": 1450,
+          "support": 97,
+          "ba": 0.4674908424908425,
+          "balanced_nll": 0.811592954445563,
+          "vsLast": {
+            "delta": -0.06318681318681318,
+            "raw_delta": -0.03278688524590164,
+            "lower": -0.12082732082732082,
+            "repairs": [
+              27,
+              74
+            ],
+            "harms": [
+              69,
+              44
+            ],
+            "flips": 214
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0.02345995511285104
+        },
+        {
+          "name": "JOINT-EQUAL-CELL",
+          "train": 1450,
+          "support": 97,
+          "ba": 0.4674908424908425,
+          "balanced_nll": 0.8445098814719216,
+          "vsLast": {
+            "delta": -0.06318681318681318,
+            "raw_delta": -0.03278688524590164,
+            "lower": -0.12082732082732082,
+            "repairs": [
+              27,
+              74
+            ],
+            "harms": [
+              69,
+              44
+            ],
+            "flips": 214
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0.00012223106047593024
+        }
+      ]
+    },
+    {
+      "lo": 2017,
+      "hi": 2018,
+      "n": 365,
+      "classes": [
+        148,
+        217
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 1816,
+          "support": 2,
+          "ba": 0.46596711919292566,
+          "balanced_nll": 0.6943647868490578,
+          "vsLast": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0
+        },
+        {
+          "name": "COUNT-NOM",
+          "train": 1816,
+          "support": 74,
+          "ba": 0.5120812056295927,
+          "balanced_nll": 0.72891211347816,
+          "vsLast": {
+            "delta": 0.046114086436667076,
+            "raw_delta": 0.09315068493150686,
+            "lower": -0.01484018264840184,
+            "repairs": [
+              20,
+              92
+            ],
+            "harms": [
+              50,
+              28
+            ],
+            "flips": 190
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0
+        },
+        {
+          "name": "COUNT-LEGAL",
+          "train": 1816,
+          "support": 74,
+          "ba": 0.5120812056295927,
+          "balanced_nll": 0.7241757559326063,
+          "vsLast": {
+            "delta": 0.046114086436667076,
+            "raw_delta": 0.09315068493150686,
+            "lower": -0.01484018264840184,
+            "repairs": [
+              20,
+              92
+            ],
+            "harms": [
+              50,
+              28
+            ],
+            "flips": 190
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0.015664430512146756
+        },
+        {
+          "name": "COUNT-EQUAL-CELL",
+          "train": 1816,
+          "support": 74,
+          "ba": 0.5120812056295927,
+          "balanced_nll": 0.7289072273399607,
+          "vsLast": {
+            "delta": 0.046114086436667076,
+            "raw_delta": 0.09315068493150686,
+            "lower": -0.01484018264840184,
+            "repairs": [
+              20,
+              92
+            ],
+            "harms": [
+              50,
+              28
+            ],
+            "flips": 190
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0.00007861615411786094
+        },
+        {
+          "name": "JOINT-NOM",
+          "train": 1816,
+          "support": 100,
+          "ba": 0.5163781292813552,
+          "balanced_nll": 0.7599421868193769,
+          "vsLast": {
+            "delta": 0.05041101008842945,
+            "raw_delta": 0.09315068493150686,
+            "lower": -0.021579518610738688,
+            "repairs": [
+              24,
+              90
+            ],
+            "harms": [
+              50,
+              30
+            ],
+            "flips": 194
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0
+        },
+        {
+          "name": "JOINT-LEGAL",
+          "train": 1816,
+          "support": 100,
+          "ba": 0.5163781292813552,
+          "balanced_nll": 0.7423729857264543,
+          "vsLast": {
+            "delta": 0.05041101008842945,
+            "raw_delta": 0.09315068493150686,
+            "lower": -0.021579518610738688,
+            "repairs": [
+              24,
+              90
+            ],
+            "harms": [
+              50,
+              30
+            ],
+            "flips": 194
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0.017967058337736305
+        },
+        {
+          "name": "JOINT-EQUAL-CELL",
+          "train": 1816,
+          "support": 100,
+          "ba": 0.5163781292813552,
+          "balanced_nll": 0.7599367617246038,
+          "vsLast": {
+            "delta": 0.05041101008842945,
+            "raw_delta": 0.09315068493150686,
+            "lower": -0.021579518610738688,
+            "repairs": [
+              24,
+              90
+            ],
+            "harms": [
+              50,
+              30
+            ],
+            "flips": 194
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0.00012622303165377158
+        }
+      ]
+    },
+    {
+      "lo": 2018,
+      "hi": 2019,
+      "n": 365,
+      "classes": [
+        186,
+        179
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 2181,
+          "support": 2,
+          "ba": 0.5563164534150298,
+          "balanced_nll": 0.6930872711434921,
+          "vsLast": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0
+        },
+        {
+          "name": "COUNT-NOM",
+          "train": 2181,
+          "support": 74,
+          "ba": 0.5243737610380249,
+          "balanced_nll": 0.7067849224349187,
+          "vsLast": {
+            "delta": -0.031942692377004867,
+            "raw_delta": -0.03287671232876712,
+            "lower": -0.07213848186404036,
+            "repairs": [
+              38,
+              48
+            ],
+            "harms": [
+              53,
+              45
+            ],
+            "flips": 184
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0
+        },
+        {
+          "name": "COUNT-LEGAL",
+          "train": 2181,
+          "support": 74,
+          "ba": 0.5243737610380249,
+          "balanced_nll": 0.7050903307596756,
+          "vsLast": {
+            "delta": -0.031942692377004867,
+            "raw_delta": -0.03287671232876712,
+            "lower": -0.07213848186404036,
+            "repairs": [
+              38,
+              48
+            ],
+            "harms": [
+              53,
+              45
+            ],
+            "flips": 184
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0.007979800306204377
+        },
+        {
+          "name": "COUNT-EQUAL-CELL",
+          "train": 2181,
+          "support": 74,
+          "ba": 0.5243737610380249,
+          "balanced_nll": 0.7067868312925998,
+          "vsLast": {
+            "delta": -0.031942692377004867,
+            "raw_delta": -0.03287671232876712,
+            "lower": -0.07213848186404036,
+            "repairs": [
+              38,
+              48
+            ],
+            "harms": [
+              53,
+              45
+            ],
+            "flips": 184
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0.00008134919388924633
+        },
+        {
+          "name": "JOINT-NOM",
+          "train": 2181,
+          "support": 100,
+          "ba": 0.5299603532167958,
+          "balanced_nll": 0.728191621967246,
+          "vsLast": {
+            "delta": -0.026356100198233916,
+            "raw_delta": -0.0273972602739726,
+            "lower": -0.06518796992481203,
+            "repairs": [
+              37,
+              48
+            ],
+            "harms": [
+              52,
+              43
+            ],
+            "flips": 180
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0
+        },
+        {
+          "name": "JOINT-LEGAL",
+          "train": 2181,
+          "support": 100,
+          "ba": 0.5299603532167958,
+          "balanced_nll": 0.7176755164200064,
+          "vsLast": {
+            "delta": -0.026356100198233916,
+            "raw_delta": -0.0273972602739726,
+            "lower": -0.06518796992481203,
+            "repairs": [
+              37,
+              48
+            ],
+            "harms": [
+              52,
+              43
+            ],
+            "flips": 180
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0.025145595078148952
+        },
+        {
+          "name": "JOINT-EQUAL-CELL",
+          "train": 2181,
+          "support": 100,
+          "ba": 0.5299603532167958,
+          "balanced_nll": 0.7281949642620662,
+          "vsLast": {
+            "delta": -0.026356100198233916,
+            "raw_delta": -0.0273972602739726,
+            "lower": -0.06518796992481203,
+            "repairs": [
+              37,
+              48
+            ],
+            "harms": [
+              52,
+              43
+            ],
+            "flips": 180
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0.0001305849139962012
+        }
+      ]
+    },
+    {
+      "lo": 2019,
+      "hi": 2020,
+      "n": 365,
+      "classes": [
+        177,
+        188
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 2546,
+          "support": 2,
+          "ba": 0.5100522899386946,
+          "balanced_nll": 0.6929573328739587,
+          "vsLast": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0
+        },
+        {
+          "name": "COUNT-NOM",
+          "train": 2546,
+          "support": 74,
+          "ba": 0.5135683375405697,
+          "balanced_nll": 0.6978859944966367,
+          "vsLast": {
+            "delta": 0.0035160476018752246,
+            "raw_delta": 0.00821917808219178,
+            "lower": -0.060986964618249526,
+            "repairs": [
+              32,
+              63
+            ],
+            "harms": [
+              59,
+              33
+            ],
+            "flips": 187
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0
+        },
+        {
+          "name": "COUNT-LEGAL",
+          "train": 2546,
+          "support": 74,
+          "ba": 0.5135683375405697,
+          "balanced_nll": 0.69780928820254,
+          "vsLast": {
+            "delta": 0.0035160476018752246,
+            "raw_delta": 0.00821917808219178,
+            "lower": -0.060986964618249526,
+            "repairs": [
+              32,
+              63
+            ],
+            "harms": [
+              59,
+              33
+            ],
+            "flips": 187
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0.01130703245829845
+        },
+        {
+          "name": "COUNT-EQUAL-CELL",
+          "train": 2546,
+          "support": 74,
+          "ba": 0.5135683375405697,
+          "balanced_nll": 0.6978866403938407,
+          "vsLast": {
+            "delta": 0.0035160476018752246,
+            "raw_delta": 0.00821917808219178,
+            "lower": -0.060986964618249526,
+            "repairs": [
+              32,
+              63
+            ],
+            "harms": [
+              59,
+              33
+            ],
+            "flips": 187
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0.000057592536291672936
+        },
+        {
+          "name": "JOINT-NOM",
+          "train": 2546,
+          "support": 100,
+          "ba": 0.51888748647674,
+          "balanced_nll": 0.724986870771814,
+          "vsLast": {
+            "delta": 0.008835196538045431,
+            "raw_delta": 0.0136986301369863,
+            "lower": -0.055230288836846206,
+            "repairs": [
+              28,
+              61
+            ],
+            "harms": [
+              55,
+              29
+            ],
+            "flips": 173
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0
+        },
+        {
+          "name": "JOINT-LEGAL",
+          "train": 2546,
+          "support": 100,
+          "ba": 0.51888748647674,
+          "balanced_nll": 0.7175406503347153,
+          "vsLast": {
+            "delta": 0.008835196538045431,
+            "raw_delta": 0.0136986301369863,
+            "lower": -0.055230288836846206,
+            "repairs": [
+              28,
+              61
+            ],
+            "harms": [
+              55,
+              29
+            ],
+            "flips": 173
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0.017896343469726572
+        },
+        {
+          "name": "JOINT-EQUAL-CELL",
+          "train": 2546,
+          "support": 100,
+          "ba": 0.51888748647674,
+          "balanced_nll": 0.7249876970062724,
+          "vsLast": {
+            "delta": 0.008835196538045431,
+            "raw_delta": 0.0136986301369863,
+            "lower": -0.055230288836846206,
+            "repairs": [
+              28,
+              61
+            ],
+            "harms": [
+              55,
+              29
+            ],
+            "flips": 173
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0.00009243594743879591
+        }
+      ]
+    },
+    {
+      "lo": 2020,
+      "hi": 2022,
+      "n": 731,
+      "classes": [
+        333,
+        398
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 2911,
+          "support": 2,
+          "ba": 0.573618844975629,
+          "balanced_nll": 0.6909797415346464,
+          "vsLast": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0
+        },
+        {
+          "name": "COUNT-NOM",
+          "train": 2911,
+          "support": 74,
+          "ba": 0.5351607889296331,
+          "balanced_nll": 0.7211950199827719,
+          "vsLast": {
+            "delta": -0.03845805604599574,
+            "raw_delta": -0.03146374829001368,
+            "lower": -0.0815046545885283,
+            "repairs": [
+              62,
+              95
+            ],
+            "harms": [
+              101,
+              79
+            ],
+            "flips": 337
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0
+        },
+        {
+          "name": "COUNT-LEGAL",
+          "train": 2911,
+          "support": 74,
+          "ba": 0.5351607889296331,
+          "balanced_nll": 0.7186093118919236,
+          "vsLast": {
+            "delta": -0.03845805604599574,
+            "raw_delta": -0.03146374829001368,
+            "lower": -0.0815046545885283,
+            "repairs": [
+              62,
+              95
+            ],
+            "harms": [
+              101,
+              79
+            ],
+            "flips": 337
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0.008400194087075617
+        },
+        {
+          "name": "COUNT-EQUAL-CELL",
+          "train": 2911,
+          "support": 74,
+          "ba": 0.5351607889296331,
+          "balanced_nll": 0.7211936682459599,
+          "vsLast": {
+            "delta": -0.03845805604599574,
+            "raw_delta": -0.03146374829001368,
+            "lower": -0.0815046545885283,
+            "repairs": [
+              62,
+              95
+            ],
+            "harms": [
+              101,
+              79
+            ],
+            "flips": 337
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0.0000464145302749297
+        },
+        {
+          "name": "JOINT-NOM",
+          "train": 2911,
+          "support": 101,
+          "ba": 0.5371829115547708,
+          "balanced_nll": 0.7381432260796378,
+          "vsLast": {
+            "delta": -0.03643593342085805,
+            "raw_delta": -0.028727770177838577,
+            "lower": -0.07541367420991614,
+            "repairs": [
+              53,
+              93
+            ],
+            "harms": [
+              94,
+              73
+            ],
+            "flips": 313
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0
+        },
+        {
+          "name": "JOINT-LEGAL",
+          "train": 2911,
+          "support": 101,
+          "ba": 0.5371829115547708,
+          "balanced_nll": 0.7292786915197935,
+          "vsLast": {
+            "delta": -0.03643593342085805,
+            "raw_delta": -0.028727770177838577,
+            "lower": -0.07541367420991614,
+            "repairs": [
+              53,
+              93
+            ],
+            "harms": [
+              94,
+              73
+            ],
+            "flips": 313
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0.018114444381945347
+        },
+        {
+          "name": "JOINT-EQUAL-CELL",
+          "train": 2911,
+          "support": 101,
+          "ba": 0.5371829115547708,
+          "balanced_nll": 0.7381412813886883,
+          "vsLast": {
+            "delta": -0.03643593342085805,
+            "raw_delta": -0.028727770177838577,
+            "lower": -0.07541367420991614,
+            "repairs": [
+              53,
+              93
+            ],
+            "harms": [
+              94,
+              73
+            ],
+            "flips": 313
+          },
+          "vsNOM": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change_vsNOM": 0.00007448719326463848
+        }
+      ]
+    }
+  ]
+}
