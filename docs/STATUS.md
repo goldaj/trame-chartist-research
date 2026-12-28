@@ -1202,6 +1202,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 28 décembre 2026 · Transport H+1 du spectre rétrospectif
 - [8 fits,16 évaluations](../results/experiments/20261228_h1_horizon_sign_spectrum_transport/REPORT.md),8750 TRAIN,1454+1454 DEV,256 fixtures. JOINT55,935/57,745 vs LAST54,871/57,089,14/9 prévisions correctes supplémentaires, bornes−0,607/−1,395. ROT57,923 au second mieux, aucune borne simultanément positive. **207 lots,6602 ajustements (72 H+1,135 autres),968 synthétiques précédents,1250 rapports**, réserve fermée.
 
+### 28 décembre 2026 · Puissance hypothétique de confirmation BA 60 %
+- [108 scénarios synthétiques,972 vérifications](../research/glass_ceiling/20261228_balanced_accuracy_confirmation_power/REPORT.md). Sous deux binomiales indépendantes, Hoeffding pondéré marge sqrt(log20·(1/n0+1/n1)/8). N731 équilibré, seuil descriptif64,527 %, vraie BA62 % passage8,136 %, vraie65 % passage61,278 %. N1462 17,908/92,874 %. Critère conservateur illustratif, **pas** règle TRAME réelle ni nombre de jours indépendants estimé. **207 lots/6602 ajustements,968 synthétiques précédents,1250 rapports** inchangés ; diagnostic séparé. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
