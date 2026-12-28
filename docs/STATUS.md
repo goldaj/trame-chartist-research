@@ -4231,3 +4231,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Inventaire historique supplémentaire 048](../research/glass_ceiling/historical_report_inventory_20261228/batch_048.md) : 20 textes par blob épinglé ; trois synthétiques dont Hall, unicité et ambiguïté à trois entrées ; résidualisation, recalage UTC, alias DUO, ex æquo et signatures de décisions. **387 lots,15 386 évaluations,2 981 rapports,5 393 historiques supplémentaires restant.** Aucun fit, réserve fermée.
+
+
+- [Reconnexion OHLC J1](../results/experiments/20261228_d1_interval_graph_reconnection/REPORT.md) : 48 évaluations, 7 776 mots /38 880 préfixes, deux replays exacts. Diagnostic sans fit : toutes les clôtures RECONNECT/MERGE à 8, OVERLAP à 4, aucune reconnexion anticipée. 2020/21 53,243 vs LAST57,362 (176R200H, borne−9,099). Les gains historiques locaux sont des durées fixes, pas la structure. **388 lots,15 434 évaluations (139 H1,249 J1/autres),2 981 rapports,5 393 historiques supplémentaires restant.** Réserve fermée.
