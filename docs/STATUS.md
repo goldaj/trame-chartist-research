@@ -4357,3 +4357,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Clôture causale persistance J1](../results/experiments/20261228_d1_persistence_first_closure/REPORT.md) :48 évaluations,15689 fixtures,286050 recalculs préfixes,2365 états horloges distincts. 2019 ROLL8 reproduit59,681 mais DYN52,765/SIMPLE54,843. 2020/21 DYN53,094 vsLAST57,362 borne−7,437,111 fermetures/46 forcées,477/731 codes distincts SIMPLE. Aucun transport. **417 lots,16 910 évaluations (148 H1,269 J1/autres),3 181 rapports,5 193 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Inventaire historique supplémentaire 059](../research/glass_ceiling/historical_report_inventory_20261228/batch_059.md) :20 textes ; état tenu≠zéro, horloges de deux jambes, ratio de sommes, borne temporelle et millésime, symétrie composition, reconstruction contemporaine≠prédiction. **417 lots,16 910 évaluations,3 201 rapports,5 173 historiques supplémentaires restant.** Aucun fit, réserve fermée.
