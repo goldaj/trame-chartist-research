@@ -4330,3 +4330,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Inventaire historique supplémentaire 057](../research/glass_ceiling/historical_report_inventory_20261228/batch_057.md) : 20 textes ; stabilité de fréquence ≠ intersection, cible halving dépend de réception, précision annuelle ≠ première édition, état/contenu argmax, M2 réel jointure même mois. **409 lots,16 644 évaluations,3 161 rapports,5 213 historiques supplémentaires restant.** Aucun fit, réserve fermée.
+
+
+- [Transport H1 des rangs disjoints](../results/experiments/20261228_h1_disjoint_return_rank_transport/REPORT.md) :18 évaluations,16 SHA,1250 fixtures parité JS/Python. 8751 TRAIN/1455+1455 DEV ; COUNT-LAST55,480/57,534 vs LAST54,903/57,119, bornes+.026/−.145pp,34/38 bascules. JOINT54,579/57,127 sous COUNT-LAST,4 bras exact LAST. Aucun transport du nouvel ordre. **410 lots,16 662 évaluations (145 H1,265 J1/autres),3 161 rapports,5 213 historiques supplémentaires restant.** Réserve fermée.
