@@ -5,6 +5,7 @@ import numpy as np
 import datetime as dt, json, calendar, hashlib, sys, math
 from pathlib import Path
 from fractions import Fraction
+import itertools
 from itertools import product,combinations
 HASHES=[
 ["bbbdafc4ed9c907508658897f0a8952d5a0ded98b2d6b5acd8b79ba49db981fe","ab042e9d8c852655ec208635db78b672100a3f78df446b8f7de083bac519d9ef","edaff15361d551c68b0d8b2cea1c60aff6605579378dab01f6456ded3a3c1cee","ff873b907b8c4d0866bbef1d04482c42eb9f1b55ee03a40b7bb642bca59bbafd"],
