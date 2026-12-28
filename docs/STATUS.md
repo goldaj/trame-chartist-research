@@ -4112,3 +4112,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [Inventaire étendu 032](../research/glass_ceiling/historical_report_inventory_20261228/batch_032.md) : 640/6 353 supplémentaires, 5 713 restants, total 2 661 relus. CHANNELWEAVE/INKTURNSTILE/LATTICERETURN, INTERVALPOSET/TENSE, EXCHANGEGAP source gelée, sept qualifications macro. Aucun nouveau backtest.
 
 - [Null exact des partitions d'amplitude monde](../research/glass_ceiling/20261228_world_range_partition_null/REPORT.md) :176 diagnostics,284 fixtures,16 SHA. BTC 2020/21 plafond COUNT59,495; JOINT-EXCESS oracle62,629 vs null63,079, PEER-EXCESS61,762 vs null61,232 (+.530 pp, positive dans 4 sous-cohortes mais causal51,362). 2/10 raffinements BTC au-dessus du null. Aucun nouveau backtest, pas de signal ni promotion.
+
+- [Inventaire étendu 033](../research/glass_ceiling/historical_report_inventory_20261228/batch_033.md) : 660/6 353 supplémentaires, 5 693 restants, total 2 681 relus. MINESCAPE, REPAIRLEDGER/SEAMWORD redondance exacte, SYNCWORD, PPI/claims simultanés et SIFMA. Aucun nouveau backtest.
