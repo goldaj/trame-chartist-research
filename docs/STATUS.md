@@ -1277,6 +1277,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Alias de mémoire observée à deux retards négatifs](../research/glass_ceiling/20261228_stationary_binary_second_order_alias/REPORT.md) : 439754 compositions,1378 stationnaires,193 deux covariances négatives ;14 mêmes BA,9 mêmes décisions sur support,179 gains stricts théoriques. Construction N30 toutes cellules positives et exact LAST malgré c1,c2<0 ; ne prouve pas un effet marché. **229 lots/7398 ajustements,1350 rapports lus** inchangés.
 
+- [Projection autorégressive des signes H+1](../results/experiments/20261228_h1_autoregressive_moment_projection/REPORT.md) : 14 évaluations,254 fixtures. AR1/3/8 et BAL3/8 exact LAST2906/2906, AR3/BAL3 NLL un peu meilleure. AR8-REV715/709 flips,51,529/53,827 vs54,907/57,060, −49/−47 nettes. Pas de gain de mémoire observée. **230 lots,7412 ajustements (82 H+1,148 autres),968 synthétiques précédents,1350 rapports lus.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
