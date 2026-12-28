@@ -1199,6 +1199,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 28 décembre 2026 · Spectre rétrospectif des signes J+1
 - [48 ajustements](../results/experiments/20261228_d1_horizon_sign_spectrum_grammar/REPORT.md),256 fixtures, somme=rang,348/731 états JOINT diffèrent de ROT. RANK2019 57,937 vs LAST51,005 borne+1,567 mais pas vs ROT, récent54,126. JOINT52,422 vs LAST57,362,179R/207H borne−9,867. Pas de transport. **206 lots,6586 ajustements (71 H+1,135 autres),968 synthétiques précédents,1250 rapports**, réserve fermée.
 
+### 28 décembre 2026 · Transport H+1 du spectre rétrospectif
+- [8 fits,16 évaluations](../results/experiments/20261228_h1_horizon_sign_spectrum_transport/REPORT.md),8750 TRAIN,1454+1454 DEV,256 fixtures. JOINT55,935/57,745 vs LAST54,871/57,089,14/9 prévisions correctes supplémentaires, bornes−0,607/−1,395. ROT57,923 au second mieux, aucune borne simultanément positive. **207 lots,6602 ajustements (72 H+1,135 autres),968 synthétiques précédents,1250 rapports**, réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
