@@ -112,3 +112,5 @@
 28 décembre 19 h 24 : [lot 054](batch_054.md), 1 080/6 353 relus, 5 273 restant, vingt historiques (conclusions qualitatives et identités analytiques). 20/20 SHA, aucun texte manquant. Total 3 101 rapports. Pas de nouvelle simulation.
 
 28 décembre 19 h 39 : [lot 055](batch_055.md), 1 100/6 353 relus, 5 253 restant, vingt historiques (conclusions qualitatives et identités analytiques), 20/20 SHA. Total 3 121 rapports. Pas de nouvelle simulation.
+
+28 décembre 22 h 26 : rattrapage des liens de progression, [056](batch_056.md), [057](batch_057.md), [058](batch_058.md), [059](batch_059.md), [060](batch_060.md), [061](batch_061.md), [062](batch_062.md), [063](batch_063.md), [064](batch_064.md), [065](batch_065.md) déjà documentés dans STATUS : 1 300/6 353, 5 053 restant, 3 321 rapports historiques au total. [066](batch_066.md) : 1 320/6 353, 5 033 restant, total 3 341. Aucune nouvelle simulation.
