@@ -4246,3 +4246,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Mémoire de trajet S3 à frontières fixées J1](../results/experiments/20261228_d1_noncommuting_path_memory/REPORT.md) : 54 évaluations,6561 mots/52488 préfixes,31 groupes de mots fermés même histogramme OCC ambigu,12/12 BA témoins reproduites. 2020/21 OCC53,234 DEPTH54,613 RETURN55,508 PARITY56,222 vs LAST57,362 ; plusieurs gains bornés contre CONTENT49,603 mais aucun contre LAST. **391 lots,15 632 évaluations (139 H1,252 J1/autres),3 001 rapports,5 373 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Qualification de reconnexion OHLC H1](../results/experiments/20261228_h1_interval_graph_qualification/REPORT.md) : 16 SHA,7 776 mots/38 880 préfixes, parité JS/Python. 2018 1/1095 fermeture anticipée mais5642/8740 codes déphasés ; 0/182 dans chaque segment DEV, codes exact FIX8. Critère préalable non atteint, aucun fit ni label lu. **391 lots,15 632 évaluations (139 H1,252 J1/autres),3 001 rapports,5 373 historiques supplémentaires restant.** Réserve fermée.
