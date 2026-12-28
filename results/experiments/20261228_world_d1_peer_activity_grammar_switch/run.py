@@ -89,6 +89,13 @@ def run(roots):
                     p=allp(r[:j],sg[:j],v[:j],lag[:j],own[:j])
                     for k in range(8):assert p[k][0][-1]==a[k][0][j-1];checks+=1
                 fixtures+=1
+    # Distinguishing fixture: two positive peers outweighed by the third, on a closing AREA word.
+    r=[-1,1,1,1,-1];sg=[(1,1,-1)]*5;v=[(Fraction(1),Fraction(1),Fraction(5))]*5;lag=v;own=[Fraction(1)]*5
+    a=allp(r,sg,v,lag,own);assert a[0][0][2][2]==0 and a[1][0][2][2]==1
+    distinct+=1;fixtures+=1
+    for j in range(1,6):
+        q=allp(r[:j],sg[:j],v[:j],lag[:j],own[:j])
+        for k in range(8):assert q[k][0][-1]==a[k][0][j-1];checks+=1
     assert distinct>0
     ts,d,trim=read(roots);c=d[:,:,0];vol=d[:,:,4];l=np.zeros((4,len(ts)),dtype=int);l[:,1:]=(c[:,1:]>c[:,:-1]).astype(int)
     start=31;V=np.empty((4,len(ts)),dtype=object)
