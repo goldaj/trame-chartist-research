@@ -4195,3 +4195,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Horloge de séparation des optima J1](../results/experiments/20261228_d1_optimal_split_interval_clock/REPORT.md) : 48 ajustements,16 384 fixtures/98 304 préfixes,5 090 frontières DISJOINT≠LEFT, deux replays exacts. 2020/21 DISJOINT52,729 vsLAST57,362 (94R134H,borne−8,769), vs LEFT et CLOCK bornes négatives, FIX4 supérieur ; aucun gain. **381 lots,15 008 évaluations (136 H1,245 J1/autres),2 861 rapports,5 513 historiques supplémentaires restant.** Aucun 60 % confirmé, réserve fermée.
+
+
+- [Null conditionnel de l'unanimité grossière](../research/glass_ceiling/20261228_world_coarse_unanimity_conditional_null/REPORT.md) : 96 replays +16 diagnostics (2000 tirages chacun), 8/8 deltas reproduits, 2 sorties exactes. BTC2020/21 observé +1,514 pp vs null direction −1,032 et mois×direction −0,532 ; 0,65 %/1,10 % tirages ≥ observé, descriptifs (sélection et dépendances). 2019 67,85 % au null mensuel. Effet intéressant mais non confirmé ; aucune promotion. **382 lots,15 120 évaluations (136 H1,246 J1/autres),2 861 rapports,5 513 historiques supplémentaires restant.** Réserve fermée.
