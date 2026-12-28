@@ -4399,3 +4399,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Transport H1 couverture des transitions](../results/experiments/20261228_h1_bigram_cover_clock/REPORT.md) :14 évaluations,16 SHA,65 536 fixtures Python/JS,8742 TRAIN/1446+1446 DEV. EDGE nov–déc **58,147** vsLAST/CLOCK56,922 (40R22H, borne+.478 pp) vsCOUNT+.732 et LAG+1,035 ; août–septembre54,298 vs54,976 (34R43H, borne−1,683). CLOCK/FIX8 exact LAST dans les deux fenêtres. Pas de transport ni promotion. **427 lots,17 484 évaluations/replays (152 H1,275 J1/autres),3 261 rapports,5 113 restant.** Réserve fermée.
+
+
+- [Inventaire historique supplémentaire 063](../research/glass_ceiling/historical_report_inventory_20261228/batch_063.md) :20 rapports ; collisions imposées, obstructions minimales, résidu à frontière fixe, égalité intermédiaire nécessaire, dépendance des préfixes et concentration calendaire. **427 lots,17 484 évaluations,3 281 rapports,5 093 historiques supplémentaires restant.** Aucun fit, réserve fermée.
