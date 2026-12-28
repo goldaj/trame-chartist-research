@@ -1169,6 +1169,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 28 décembre 2026 · Grammaire d'accélération ordinale J+1
 - [48 ajustements](../results/experiments/20261228_d1_return_acceleration_grammar/REPORT.md),19683 fixtures, JOINT2018 56,654 vs LAST55,632, borne−3,940. Récent ACC-LAST55,591/JOINT51,298 vs LAST57,362, respectivement20R/38H et142R/185H ; aucune variante transportée. Retour d'ordre structurellement discordant sur tout récent, non preuve de signal. **199 lots,6290 ajustements (69 H+1,130 autres),968 synthétiques précédents,1190 rapports**, réserve fermée.
 
+### 28 décembre 2026 · Transport H+1 des accélérations ordinales
+- [8 fits,16 évaluations](../results/experiments/20261228_h1_return_acceleration_transport/REPORT.md),8749 TRAIN,1453+1453 DEV,19683 fixtures. Trois bras exact LAST54,907/57,060 ; JOINT54,961/56,919, 7/4 flips, bornes−0,277/−0,365. Mot REV distinct partout, pas de gain direction. **200 lots,6306 ajustements (70 H+1,130 autres),968 synthétiques précédents,1190 rapports**, réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
