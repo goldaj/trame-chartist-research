@@ -1,0 +1,5 @@
+# Protocole gelé — contraintes légales et nul de permutation pour queues signées
+
+Diagnostic synthétique lié aux tests J+1 et monde du contraste des queues signées, sans cours de marché. Fixer n=16, k=4 plus forts et k=4 plus faibles modules (ordre distinct ou ties stabilisés); les 8 autres centraux. Signes ternaires −1/0/+1 librement attribués. H/L/M sommes, S=H+L+M. TAIL sign(H−L), REST sign(nH−kS), BAG sign(S).
+
+Énumérer compositions par groupe, pondérer par multinomiales afin d'obtenir exactement la distribution des 3^16 affectations. Calculer cellules légales BAG/TAIL/REST sur 27, ambiguïté à histogramme global constant, et pour chaque histogramme loi de TAIL/REST sous affectation uniforme. TAIL symétrique par échange H et L de taille égale; tester si REST l'est également, sans supposer moyenne et signe identiques. Vérifier masse multinomiale, masse totale, symétrie TAIL et parité exhaustive brute 3^8 (n8,k2). Montrer un contre-exemple synthétique maximal si asymétrie REST; ne pas en déduire une fréquence de marché ou un test statistique réel. CPU <60s, code et agrégats, aucune source de marché ni réserve ouverte. 
