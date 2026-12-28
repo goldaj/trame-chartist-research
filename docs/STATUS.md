@@ -1239,6 +1239,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Sensibilité au support légal J+1](../results/experiments/20261228_d1_interval_position_legal_prior/REPORT.md) : 42 replays, NOM reproduit BA/NLL 18/18 de chaque ; LEGAL/EQUAL-CELL zéro décision changée six fenêtres. LEGAL améliore NLL COUNT/JOINT 6/6, récent JOINT0,738143→0,729279 mais LAST0,690980. Max écart probabilité2,515 pp. Diagnostic H+1 transporté, pas direction. **216 lots,6954 ajustements (75 H+1,141 autres),968 synthétiques précédents,1310 rapports lus.** Réserve fermée.
 
+- [Ordre des extrêmes prix-volume J+1](../results/experiments/20261228_d1_volume_price_extremum_order/REPORT.md) : 48 ajustements,6561 fixtures. AFTER2017 53,512 vs LAST46,597, borne+2,094 pp et +44 nettes ; récent50,237 vs57,362. ORDER2018 57,144 borne négative puis52,866. JOINT récent50,810,−42 nettes ; 449/731 symboles vs ROT. Aucun transport. **217 lots,7002 ajustements (75 H+1,142 autres),968 synthétiques précédents,1310 rapports lus.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
