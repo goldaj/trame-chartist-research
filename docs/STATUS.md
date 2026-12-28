@@ -4186,3 +4186,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Dominance robuste aux ex æquo H+1](../results/experiments/20261228_h1_dominance_tie_robust_clock/REPORT.md) : 18 évaluations,16 807 fixtures,1 542 ROBUST≠COARSE,328 préfixes robustes,deux replays exacts. 8 725 TRAIN/1 429+1 429 DEV. ROBUST/COARSE/EXACT/SIGN/FIX4 exact LAST55,091/56,902 % malgré codes distincts 589/663 COARSE et572/604 EXACT ; aucun changement directionnel utile. **379 lots,14 848 évaluations (136 H1,243 J1/autres),2 841 rapports,5 533 historiques supplémentaires restant.** Aucune promotion ni réserve.
+
+
+- [Inventaire historique supplémentaire 042](../research/glass_ceiling/historical_report_inventory_20261228/batch_042.md) : 20 textes lus intégralement, blobs épinglés et tailles conformes. MEDIANMINOR/MEDNON alias exacts de motifs fixes, LEAK-FAST maintien d’un pas, LOSS-SPLIT/NOREPLI ensembles des optima, LOOP-RESTART nécessite pile initiale, MESH densités égales mais origines distinctes. **379 lots,14 848 évaluations,2 861 rapports,5 513 historiques supplémentaires restant.** Aucun nouveau fit ni réserve.
