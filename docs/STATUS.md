@@ -1309,6 +1309,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Routeur préquentiel des pairs](../results/experiments/20261228_world_d1_peer_prequential_selector/REPORT.md) :20 fits,80 évaluations,178 calibrage+184 sélection fixe. BTC AGREE30 58,434 % vs COUNT/LAST57,362 (+6 nettes, borne+0,027), STATIC58,223 (borne AGREE vs STATIC−1,229), ROLL30 57,429 (−2 nettes). 425 choix distincts STATIC,59 changements identité,20 flips COUNT. Oracle61,866 non causal,2/3 experts alias. AGREE2019 pas borne positive ; ancien COUNT59,011 autre TRAIN. **238 lots,7754 évaluations (85 H+1,153 autres),17786 candidats internes,968 précédents,1390 rapports.** Réserve fermée.
 
+- [20 autres rapports (positions 1341–1360)](../research/glass_ceiling/historical_report_review_20261227/batch_068.md) : STACKAMBIGUITY bornes de conventions mixtes, LYNDONSEAL horloge confirmation et cap=autre grammaire, CUSHINGPILOT horloge seule reproduit gain macro, TRAINABLEWIDTH déplacement poids≠décision, SUCCESSORQUOTIENT prochain bloc≠direction. **1410 rapports lus (50+1360),611 chemins restent ;238 lots/7754 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
