@@ -3928,3 +3928,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [Relecture étendue lot 001](../research/glass_ceiling/historical_report_inventory_20261228/batch_001.md) : 20/6 353 rapports supplémentaires, tous lus, SHA conformes, 2 041 rapports cumulés. CROSSMASK : le masque seul reproduit la dégradation du transfert H1→J1 ; ANCHORMARK/CENSOR et BIFURCATE déjà anciens, pas de chiffres réédités. 312 lots, 11 049 évaluations inchangés.
 
 - [Horloges écart/corps monde J+1](../results/experiments/20261228_world_d1_peer_gap_body_interleaved_clocks/REPORT.md) : 80 évaluations, BTC ASYNC 50,713 % vs COUNT 59,011 %, −60 décisions nettes ; 652/731 tokens distincts de FIX4. Pas de promotion. **313 lots, 11 129 évaluations.** Répartition : 112 H+1, 201 J+1/autres ; 2 041 rapports relus.
+
+- [Relecture étendue lot 002](../research/glass_ceiling/historical_report_inventory_20261228/batch_002.md) : 40/6 353 rapports supplémentaires, 2 061 cumulés ; GAPDAY antécédent factorisation écart/corps, LEDGER50 déduplication déjà pratiquée, GRAFT résolution/émission. 313 lots / 11 129 évaluations inchangés.
