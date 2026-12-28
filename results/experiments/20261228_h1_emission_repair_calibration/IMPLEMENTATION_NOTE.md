@@ -1,0 +1,1 @@
+Le premier lancement est allé jusqu'à json.dumps puis a échoué sur un scalaire NumPy int64 du comptage des cellules positives de calibration. Aucun score n'a été émis ni lu. Seule conversion int() de ce compteur pour sérialisation ; aucun changement de règle, cohortes, contrôle, seuil, modèle ou calcul.
