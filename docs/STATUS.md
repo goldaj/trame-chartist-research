@@ -1339,6 +1339,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [10 diagnostics TRAIN,1044 fixtures](../research/glass_ceiling/20261228_h1_last_orientation_deletion_margin/REPORT.md). LAST s2 exige966/8749 suppressions arbitraires (11,04 %) ou8474 consécutives (96,86 %) pour inverser strictement ; trimestres de tailles2149–2197 exigent199–275 arbitraires, vs J+1 fin2017 2/2181. Robustesse descriptive sous suppression, pas preuve de transport. **244 lots/8026 évaluations,1450 rapports inchangés.** Réserve fermée.
 
+### 28 décembre 2026 · Dominance de rang des amplitudes par signe J+1
+
+- [54 évaluations,15625 fixtures](../results/experiments/20261228_d1_signed_magnitude_rank_grammar/REPORT.md). PAIR distinct de NET205/731 et de ROT453/731, mais récent51,986 vs LAST57,362 %,−18 nettes borne−8,476 ; NET53,800, ROT54,735, JOINT50,550. PAIR2017 52,928 vs46,597, NET56,677 supérieur ; pas de transport. **245 lots,8080 évaluations (87 H+1,158 autres),17786 candidats internes,968 précédents,1450 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
