@@ -4339,3 +4339,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Transport birapport H1](../results/experiments/20261228_h1_projective_quartet_transport/REPORT.md) :12 évaluations,16 SHA,625+24 fixtures,12/12 codes fins atteints,75 ordres. 8755 TRAIN/1459+1459 DEV. FINE exact COARSE54,681/57,099 vs LAST54,818/57,236 ;4/2 bascules. ORDER-FINE54,128/56,719, bornes−2,783/−2,232. Aucun transport. **412 lots,16 710 évaluations (146 H1,266 J1/autres),3 161 rapports,5 213 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Jeton monde projectif J1](../results/experiments/20261228_world_projective_quartet/REPORT.md) :64 évaluations,16 SHA,625+24 quadruplets et216 triples. BTC COUNT59,011 vs LAST57,362 borne+.677 ; UNAN57,304,7R20H borne−3,072 vs COUNT ; PEER55,318 vs P-LAG51,601 borne+.814 mais sous COUNT. LTC OWN53,816 borne+.077 vs COUNT et négative vs LAST. Aucun transport. **413 lots,16 774 évaluations (146 H1,267 J1/autres),3 161 rapports,5 213 historiques supplémentaires restant.** Réserve fermée.
