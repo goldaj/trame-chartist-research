@@ -4240,3 +4240,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Translation des extrêmes monde J1](../results/experiments/20261228_world_d1_peer_interval_translation/REPORT.md) : 96 évaluations,16 SHA,225 fixtures. D=BOTH/2 sans égalité, 42/4384 codes divergents ; BTC 2020/21 PEER-D54,279 vsCOUNT59,011,93R125H borne−7,878, 27 décisions vs BOTH à solde−1 ; LTC HIGH58,919 en2019 borne+2,046 mais50,927 ensuite. Aucun transport. **390 lots,15 578 évaluations (139 H1,251 J1/autres),2 981 rapports,5 393 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Inventaire historique supplémentaire 049](../research/glass_ceiling/historical_report_inventory_20261228/batch_049.md) : 20 textes, alias EDIT/FAST-LEAK, état persistant FORMSTOP, contenu FREEWORD sous contrainte, neutralité de cotation PAXG, HARMONIC horloges TRAIN≠TEST. **390 lots,15 578 évaluations,3 001 rapports,5 373 historiques supplémentaires restant.** Aucun fit, réserve fermée.
