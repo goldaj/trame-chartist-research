@@ -4084,3 +4084,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [Inventaire étendu 026](../research/glass_ceiling/historical_report_inventory_20261228/batch_026.md) : 520/6 353 supplémentaires, 5 833 restants, total 2 541 relus. Douze qualifications bande Binance, biais du plafond, SUFFIXINK/SURVIVAL/SKYBRIDGE. Aucun nouveau backtest.
 
 - [Résidu beta mobile monde J+1](../results/experiments/20261228_world_d1_peer_rolling_beta_residual/REPORT.md) :88 évaluations,243 fixtures, BTC ROLL30 distinct UNIT168/731 mais52,076 vsCOUNT59,011−55 net borne−9,533 ; SHIFT-FIT58,909 −1 net et trois bascules. LTC simple PEER-MEAN54,379 borne+.766 vsCOUNT, pas de signal beta. **354 lots,13 529 évaluations (126 H1,228 autres),2 541 rapports.**
+
+- [Inventaire étendu 027](../research/glass_ceiling/historical_report_inventory_20261228/batch_027.md) : 540/6 353 supplémentaires, 5 813 restants, total 2 561 relus. Seize qualifications bande, MONITOR suffisant mais TRAIN non, TENSILE score≠vecteur, TICKSCAR concentration≠prédiction. Aucun nouveau backtest.
