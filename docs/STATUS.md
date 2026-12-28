@@ -1190,6 +1190,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 28 décembre 2026 · Quotient légal des positions entre pairs
 - [1296 configurations,5184 cellules,31104 permutations](../research/glass_ceiling/20261228_peer_position_legal_quotient/REPORT.md). 16/24 états cible légaux, JOINT dispersion au plus32/48 ; mot conjoint 128/1296 combinaisons nominales, preuve par minimum et maximum uniques avec égalités. Masse impossible du prior nominal au moins1/3 par cible, pas une fréquence de marché. **203 lots/6482 ajustements,968 synthétiques précédents,1250 rapports** inchangés ; diagnostic séparé. Réserve fermée.
 
+### 28 décembre 2026 · Course de sous-suites monotones J+1
+- [42 ajustements](../results/experiments/20261228_d1_subsequence_race_grammar/REPORT.md),256 fixtures,1/731 non fermée,628/731 vs REV. JOINT52,094 vs LAST57,362,164R/195H borne−9,587. Preuve après fixtures : BOTH impossible à première fermeture (une sous-suite monotone aurait pu se fermer à l'avant-dernier point de l'autre), au plus26/56 cellules JOINT légales. Pas de transport. **204 lots,6524 ajustements (70 H+1,134 autres),968 synthétiques précédents,1250 rapports**, réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
