@@ -4192,3 +4192,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Union des opportunités dominance grossière](../research/glass_ceiling/20261228_world_coarse_dominance_union/REPORT.md) : **BTC J+1 2020–21 UNANIMITY 60,524 % exploratoire**, COUNT 59,011 %, 30R16H (46 modifications), +1,514 pp borne −0,163. En 2019 52,102 vs51,968, borne négative ; effet asymétrique par classe, pas indépendant. Union causale 58,165 %, oracle non causal 75,569 % (124R potentiels/128H si tout appliqué), sept corrections parfaites descriptives pour 60 %. 96 replays +16 compositions, deux sorties identiques. **380 lots,14 960 évaluations (136 H1,244 J1/autres),2 861 rapports,5 513 historiques supplémentaires restant.** Aucun 60 % confirmé, aucune promotion ni réserve.
+
+
+- [Horloge de séparation des optima J1](../results/experiments/20261228_d1_optimal_split_interval_clock/REPORT.md) : 48 ajustements,16 384 fixtures/98 304 préfixes,5 090 frontières DISJOINT≠LEFT, deux replays exacts. 2020/21 DISJOINT52,729 vsLAST57,362 (94R134H,borne−8,769), vs LEFT et CLOCK bornes négatives, FIX4 supérieur ; aucun gain. **381 lots,15 008 évaluations (136 H1,245 J1/autres),2 861 rapports,5 513 historiques supplémentaires restant.** Aucun 60 % confirmé, réserve fermée.
