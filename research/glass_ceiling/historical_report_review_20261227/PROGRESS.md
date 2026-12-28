@@ -122,3 +122,5 @@ Snapshot `2e8db81b333f3fc7afa33aa2eb24cf7d0d4778a4`. 1971 liens REPORT.md explic
 - 28 décembre 07 h 13 : lot [089](batch_089.md), 20 lus, 0 indisponible/exclu. 191 chemins restent à contrôler. Prochain : positions 1781–1800 dans [queue.json](queue.json).
 
 - 28 décembre 07 h 14 : lot [090](batch_090.md), 20 lus, 0 indisponible/exclu. 171 chemins restent à contrôler. Prochain : positions 1801–1820 dans [queue.json](queue.json).
+
+- 28 décembre 07 h 25 : lot [091](batch_091.md), 20 lus, 0 indisponible/exclu. 151 chemins restent à contrôler. Prochain : positions 1821–1840 dans [queue.json](queue.json).
