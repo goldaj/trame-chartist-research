@@ -1573,6 +1573,11 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [392488 paires,3008380 vérifications](../research/glass_ceiling/20261228_cyclic_predecessor_phase_quotient/REPORT.md). Dédoublonnage des L rotations à la période minimale d sans perte. À mot de référence fixé, phase libre ne ferme jamais avant phase0, seuil absorbant ; **22318/130048 binaires et15390/262440 ternaires déclenchement phase0 seul**, jamais l'inverse, jusqu'à6/4 pas de retard. Pas d'ordre global lorsque mots de référence changent ; fréquences synthétiques, pas backtests. **278 lots,9495 évaluations,1710 rapports inchangés.** Réserve fermée.
 
+
+### 28 décembre 2026 · Phase cyclique libre H+1
+
+- [18 évaluations,26244 fixtures,209952 préfixes](../results/experiments/20261228_h1_predecessor_cyclic_phase_clock/REPORT.md). **1838 événements durées exactes**. CYCLIC230/230 fermetures vsPHASE0 359/378 ; CYCLIC≠CLOCK615/675. CYCLIC54,898/57,060 vsLAST54,907/57,060, zéro gain brut deux fenêtres, phase0 reproduite, AGE/LENGTH/FIX4 exact LAST. Phase libre retire gain local PHASE0 de seconde fenêtre. **279 lots,9513 évaluations (100 H+1,179 autres),17786 candidats internes,968 précédents,1710 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
