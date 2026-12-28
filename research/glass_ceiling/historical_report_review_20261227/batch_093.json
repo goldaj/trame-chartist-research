@@ -1,0 +1,152 @@
+{
+  "snapshot": "2e8db81b333f3fc7afa33aa2eb24cf7d0d4778a4",
+  "range": [
+    1841,
+    1860
+  ],
+  "reports": [
+    {
+      "path": "results/experiments/20261207_s3r_exotic_deepink/REPORT.md",
+      "sha": "8aaf5a71a0a4ae33ac0fb330ecb0a42b4c7cf711",
+      "lines": 16,
+      "status": "read",
+      "takeaway": "DEEPINK : largeur et durée factorisées à entrées constantes, checkpoints d'un même fit ; ni plus de paramètres ni plus de pas n'apportent un gain. Pas généralisation à nouvelle information ou architecture."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_phrasebook/REPORT.md",
+      "sha": "bfcd1f6616d5068a4153c788ef3c7864de95689f",
+      "lines": 7,
+      "status": "read",
+      "takeaway": "PHRASEBOOK : prototypes appris uniquement TRAIN, gain nominal mais bascules rares, témoin rotation non battu ; représentation utile sans gain confirmé."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_codegain/REPORT.md",
+      "sha": "9fc18df614df2efae3c1e06a1099ad67b8635571",
+      "lines": 14,
+      "status": "read",
+      "takeaway": "CODEGAIN : standardisation du même lexique multiplie les bascules mais dégrade direction ; Brier différent du sens. PHRASEBOOK reproduit bit à bit."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_weeknul/REPORT.md",
+      "sha": "2f797ec1a3d3ade1382a0737330c48d3184d7b56",
+      "lines": 9,
+      "status": "read",
+      "takeaway": "WEEKNUL : menu fixe et rotation intra-annuelle par multiples hebdomadaires, gain relatif sélectionné plus fréquent que gain absolu ; couture année casse jour de semaine. Pas p-value confirmatoire."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_printtape/REPORT.md",
+      "sha": "882b85e5ddd0eaf1b22e45f2d46f53cf643b0758",
+      "lines": 9,
+      "status": "read",
+      "takeaway": "PRINTTAPE : archive Binance sur une seule journée, agrégats et marqueurs maker ≠ ordres ni volume ; millisecondes égales et heure d'échange ≠ réception. Lecture documentaire de source restreinte."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_bookrecover/REPORT.md",
+      "sha": "c80f3dd77ca3c40e3ffa3d9f505c8e99f05bb171",
+      "lines": 15,
+      "status": "read",
+      "takeaway": "BOOKRECOVER : perte d'état sans snapshot de reprise ; propager dernier état invente disponibilité. Fenêtre ciblée non fréquence générale, aucun fit."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_prismfield/REPORT.md",
+      "sha": "8a91d5e72dfb8bab834320cca9400c5e252fa601",
+      "lines": 14,
+      "status": "read",
+      "takeaway": "PRISMFIELD : duplication des mêmes harmoniques conserve noyau/décisions, largeur véritable ne bat pas référence. Contrôle de dimension ≠ information nouvelle."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_atlasvote/REPORT.md",
+      "sha": "6b5d4d7951dde250cb0783f7196a2d4d723a1406",
+      "lines": 15,
+      "status": "read",
+      "takeaway": "ATLASVOTE : oracle menu de profils dédupliqués, filtrer quorum réduit les réparations disponibles ; vote effectif inférieur. Attribution des réparations ex post non routeur."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_dryadmap/REPORT.md",
+      "sha": "4973b38aa456e5927f3f9af05faef56a3024fdd5",
+      "lines": 15,
+      "status": "read",
+      "takeaway": "DRYADMAP : corpus trop lourd/conditions d'accès, schéma variable ; jointure de solde reculée d'un jour et normalisation globale non qualifiées point-in-time. Pas de contact ni collecte."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_confirmationclock/REPORT.md",
+      "sha": "6dde02d5c526983b371b0fb21a5a44c0de205873",
+      "lines": 9,
+      "status": "read",
+      "takeaway": "CONFIRMATIONCLOCK : annonce, inclusion et confirmations distinctes ; retard fixe ne garantit pas achèvement d'un groupe d'annonces. Fichier manifeste sans preuve de clé temporelle, aucun fit."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_milestone/REPORT.md",
+      "sha": "7d6223844469c0ffc6e14e4a8933e8c690f9de01",
+      "lines": 9,
+      "status": "read",
+      "takeaway": "MILESTONE : compteur cycles inclut audits/qualifications et variantes ; unicité de numéros/chemins ≠ grammaires uniques ou validations. Ancienne cible journalière différente."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_booktick/REPORT.md",
+      "sha": "61d14e3450f764352b727a5745e62384b7da1e25",
+      "lines": 9,
+      "status": "read",
+      "takeaway": "BOOKTICK : réception vs horodatage exchange effectivement divergent à une coupure, snapshot généré distinct. Une minute structurelle, pas couverture ni prédiction."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_bookreplay/REPORT.md",
+      "sha": "4c26f08ecf32b0b44b38129b01adf5e976e5e99b",
+      "lines": 13,
+      "status": "read",
+      "takeaway": "BOOKREPLAY : états reconstructibles et comparaisons de coupure, perte d'état en 2021 ; pas d'imputation. Constats sur coupures fixées, non fréquence marché."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_bookfault/REPORT.md",
+      "sha": "571dc5eb0be57658f9e63eb8b7c101389d987e60",
+      "lines": 7,
+      "status": "read",
+      "takeaway": "BOOKFAULT : carnet reconstruit croisé, cause amont inconnue, pas preuve du carnet réel ; état suspendu jusqu'au prochain snapshot."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_trustspan/REPORT.md",
+      "sha": "aee859e8fbb9d12d9590a5f4c42cc97439f13e74",
+      "lines": 12,
+      "status": "read",
+      "takeaway": "TRUSTSPAN : zéro émission déclaré ultérieurement n'est pas calendrier d'absence contemporain ; peu d'événements indépendants, pas de fit."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_calnet/REPORT.md",
+      "sha": "b17d54e24e732b4562cbbec5eb5418b9dffcdf5e",
+      "lines": 16,
+      "status": "read",
+      "takeaway": "CALNET : décodeur plus large ou long, mêmes trois marges et graines appariées, aucun gain directionnel ; ne conclut pas nouvelles données."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_augment/REPORT.md",
+      "sha": "2344f90b2e22bf6806388a430b54d8af5a9e958a",
+      "lines": 14,
+      "status": "read",
+      "takeaway": "AUGMENT : motifs à deux vitesses, témoin vitesse égale et phrase inversée, effet non établi malgré fixture."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_cotmargin/REPORT.md",
+      "sha": "c6ef75ec00beecdcd2a67e142dcd524eccc01a37",
+      "lines": 17,
+      "status": "read",
+      "takeaway": "COTMARGIN : contenu positions vs âge, retard d'édition et disponibilité prudente ; répétition de rapports, témoin âge rival, pas de gain."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_cotswing/REPORT.md",
+      "sha": "701f800d52e95e87556a8f1b6e98cdfaafd01810",
+      "lines": 15,
+      "status": "read",
+      "takeaway": "COTSWING : transfert quotidien négatif et retard garde conventionnelle ; calibration différente de direction, pas d'effet confirmé."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_rivet/REPORT.md",
+      "sha": "ceeb59f17a0644922399d58def65a03ad166d375",
+      "lines": 14,
+      "status": "read",
+      "takeaway": "RIVET : ancre de clôtures pondérées ≠ VWAP, témoin uniforme et volume déplacé ; faible masse de bascules limite oracle, aucun gain qualifié."
+    }
+  ],
+  "read": 20,
+  "unavailable": 0,
+  "excluded": 0
+}
