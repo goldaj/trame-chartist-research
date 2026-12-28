@@ -1638,6 +1638,11 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [768 scénarios,48960 tests exacts](../research/glass_ceiling/20261228_hamming_diffusion_spectral_attenuation/REPORT.md). **Walsh degré k multiplié par ((1−λ)/(1+λ))^k**, verrou d'un bit exclu du degré. Au degré8 λ=.25 conserve1,679616%, λ=.5 .015242%; degré12 .217678%/.000188%. Régularisation forte, calibration peut s'améliorer sans relation directionnelle nouvelle ; pas identité de log-odds ou BA. **286 lots,9795 évaluations,1770 rapports inchangés.** Réserve fermée.
 
+
+### 28 décembre 2026 · Diffusion Hamming du contexte riche H+1
+
+- [14 évaluations,504 fixtures](../results/experiments/20261228_h1_hamming_diffusion_joint_context/REPORT.md). 2584/4096 cellules TRAIN,185/138 DEV inconnues. LOOKUP NLL1,34869/1,34954→LOCK50 .687640/.682381 ; LOCK50/REV exact LAST sur2860, REV meilleure NLL. DIFF50 **55,597/57,072 vsLAST55,122/56,861**, +6/+3 nettes, bornes−.718/−.769. Pas de gain robuste. **287 lots,9809 évaluations (103 H+1,184 autres),17786 candidats internes,968 précédents,1770 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
