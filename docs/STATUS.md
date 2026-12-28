@@ -4378,3 +4378,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Transport H1 aire rang prix-volume](../results/experiments/20261228_h1_rank_path_signed_area/REPORT.md) :14 évaluations,16 SHA,59049 fixtures parité Python/JS,8754 TRAIN/1458+1458 DEV. 5 bras exact LAST54,853/57,207 ; ASSOC-AREA55,124/56,998,7R3H/6R9H, bornes−.078/−.684. Aucun transport. **421 lots,17 062 évaluations/replays (150 H1,271 J1/autres),3 241 rapports,5 133 restant.** Réserve fermée.
+
+
+- [Inventaire historique supplémentaire 062](../research/glass_ceiling/historical_report_inventory_20261228/batch_062.md) :20 textes ; transferts actions/ZEC, états de services, horloges de publication, absorption, ancres, dictionnaires et disponibilité réelle. **421 lots,17 062 évaluations,3 261 rapports,5 113 historiques supplémentaires restant.** Aucun fit, réserve fermée.
