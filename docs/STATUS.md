@@ -4384,3 +4384,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Feedback préquentiel aire rang prix-volume J1](../results/experiments/20261228_d1_rank_path_area_prequential/REPORT.md) :126 évaluations dont42/42 BA fixes,5376 fixtures,1281 recomptages. 2018 ASSOC-AREA-CUMUL56,343 vs50,751 borne+2,136 mais vsLAST−3,451 ; 2019 AREA-LAG-ROLL58,652 vs55,414 borne+.414 mais vsCOUNT-ROLL−.165. 2020/21 AREA-LAG-CUMUL54,870 vs49,070 borne+2,081 (237 bascules), ABS-AREA-CUMUL54,877, LAST57,362 inchangé. Feedback améliore des bras faibles, pas meilleur témoin. **422 lots,17 188 évaluations/replays (150 H1,272 J1/autres),3 261 rapports,5 113 restant.** Réserve fermée.
+
+
+- [Leave-asset-out aire rang prix-volume J1](../results/experiments/20261228_world_area_leave_asset_out/REPORT.md) :120 évaluations dont40/40 BA natives,16 SHA,59049 fixtures/27 votes. LTC 2020/21 COUNT-AREA natif54,254 vsCOUNT51,533 borne+1,272 ; donneur BTC51,859 vsCOUNT54,109 borne−5,067 ; pool53,378 vs53,656 borne−1,905. ETH COUNT donneur XRP58,684 vs55,506 natif borne+1,508, mais 2019 négatif ; aire externe non supérieure. BTC pool AREA58,015 vsCOUNT58,719, pas de transport. **423 lots,17 308 évaluations/replays (150 H1,273 J1/autres),3 261 rapports,5 113 restant.** Réserve fermée.
