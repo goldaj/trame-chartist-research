@@ -4351,3 +4351,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Persistance topologique J1](../results/experiments/20261228_d1_excursion_persistence_topology/REPORT.md) :36 évaluations,15 625 fixtures avec égalités,3 504 différences TURNS/STRONG, aire des composantes et invariances exactes. 2017 MAX55,983 vs LAST46,597 bornes+3,532/+1,598/+3,033 vs LAST/TURNS/LAG. 2019 STRONG59,681 vs LAST51,005 borne+3,732 mais vs TURNS−2,285. 2020/21 STRONG49,701 vs LAST57,362. Aucun transport. **415 lots,16 850 évaluations (147 H1,268 J1/autres),3 181 rapports,5 193 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Transport persistance topologique H1](../results/experiments/20261228_h1_excursion_persistence_transport/REPORT.md) :12 évaluations,16 SHA,15 625 fixtures parité JS +40 320 strictes (55 945),8751 TRAIN/1455+1455 DEV. STRONG54,534/56,939 vs LAST54,903/57,119,107/87 bascules, bornes−1,496/−1,091 ; TURNS et DOM exact LAST. Aucun transport. **416 lots,16 862 évaluations (148 H1,268 J1/autres),3 181 rapports,5 193 historiques supplémentaires restant.** Réserve fermée.
