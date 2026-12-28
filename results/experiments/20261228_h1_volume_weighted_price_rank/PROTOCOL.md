@@ -1,0 +1,5 @@
+# Protocole gelé — transfert H+1 du rang de clôture pondéré volume
+
+Même hypothèse/proxy et mêmes huit bras que `20261228_d1_volume_weighted_price_rank`, avec 16 heures historiques précédentes, jamais VWAP. H1 BTC/USD Bitstamp, 16 fichiers natifs historiques déjà présents et SHA-256 épinglés dans code, TRAIN2018, DEV août-septembre et novembre-décembre2019. Origines contiguës, amorce 17, cible signe clôture t+1. Aucun 2022–26.
+
+Rang pondéré par volumes des 16 clôtures antérieures, poids nul distinct, demi-égalités, trois classes fixées au tiers. LAST, COUNT-RANK, VOLUME-RANK, JOINT, ROT, REVERSE, LAG, DIFF. Même dictionnaire masse 4, seuil >1/2, comparaison à LAST, COUNT et témoins appariés. Bootstrap circulaire 1000 blocs 24h graine20261228+j, borne 5% descriptive, BA, brut, R/H et NLL. 4096 fixtures affine croissante, poids égaux et nuls ; CPU mono-thread <60s. Aucun choix selon DEV, publication code et agrégats seulement ; CUT non apparié, aucun prix, poids, prévision individuelle. Aucune promotion ni réserve ouverte.
