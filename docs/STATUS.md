@@ -1265,6 +1265,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Régimes cachés et émissions J+1](../results/experiments/20261228_d1_hidden_regime_emission/REPORT.md) : 42 ajustements,544 comparaisons forward exhaustives, HMM2 états filtrage après chaque label réel. SIGN-A2017 56,799 vs LAST46,597 borne+3,796/+55 nettes ; récent47,216 vs57,362,−71 nettes borne−15,649. SIGN-B inverse tous les vecteurs LAST2016–2021 ; JOINT50,906/50,480 récent. Aucun transport. **226 lots,7364 ajustements (78 H+1,148 autres),968 synthétiques précédents,1350 rapports lus.** Réserve fermée.
 
+- [Régimes cachés H+1](../results/experiments/20261228_h1_hidden_regime_emission/REPORT.md) : 14 évaluations,544 fixtures. OBS-JOINT exact LAST54,907/57,060 %, NLL meilleure seconde. HMM-SIGN-A48,918/49,503 (−108/−117 nettes), B45,093/42,940 inverse les 2906 décisions ; NLL TRAIN proche log2. Aucun transport. **227 lots,7378 ajustements (79 H+1,148 autres),968 synthétiques précédents,1350 rapports lus.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
