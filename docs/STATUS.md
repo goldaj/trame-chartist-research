@@ -1765,6 +1765,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Inventaire complémentaire historique](../research/glass_ceiling/historical_report_inventory_20261228/REPORT.md) : arbre complet 36 371 entrées, **8 401 REPORT.md** dans results/experiments, dont 8 324 sous dates6–19 déc : 1 971 déjà indexés et tous lus, **6 353 supplémentaires à qualifier**, pas 6 353 simulations. Première synthèse conservée, aucun contenu de réserve lu. **309 lots,10 909 évaluations,2 021 rapports relus** inchangés.
 
+- [Deux horloges écart/corps J+1](../results/experiments/20261228_d1_gap_body_interleaved_clocks/REPORT.md) : 60 évaluations,39366 fixtures,157464 contrôles,578/636 frontières croisées exactes. ASYNC51,586 vsLAST57,362,−37 net; 131/136 émissions,32 simultanées,592/731 tokens distincts fixe. **310 lots,10 969 évaluations,2 021 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
