@@ -1223,6 +1223,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 1241–1260)](../research/glass_ceiling/historical_report_review_20261227/batch_063.md) : METAHEADROOM plafonds de menu et détectabilité, SYMBOLSCORESWITCH auxiliaire≠direction, SECONDMENTION stabilité locale≠globale, REALCURVEVINTAGE/OILREBASE ruptures de méthode, SUPPLYCHAINVINTAGE rétropolation, ECBREFERENCEBRIDGE timeout. **1310 rapports lus (50 reprise +1260 historiques),711 chemins restent ;209 lots/6714 ajustements,968 synthétiques précédents inchangés.** Réserve fermée.
 
+- [Graphe d'intersection H+1](../results/experiments/20261228_h1_interval_graph_grammar/REPORT.md) : 14 évaluations, 8750 TRAIN, 1454+1454 DEV, 1296 fixtures. DEGREE/RUN/JOINT/LAG reproduisent LAST 54,871/57,089 % malgré 741/706 symboles discordants vs ROT. CLIQUE 3 puis 2 dégradations sans réparation. Pas de gain. **210 lots, 6728 ajustements (73 H+1, 137 autres), 968 synthétiques précédents, 1310 rapports lus.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
