@@ -1399,6 +1399,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 1441–1460)](../research/glass_ceiling/historical_report_review_20261227/batch_073.md) : TURNQUOTA/NOTCHCLOCK durée à témoin apparié, BRIDGECOST rare, PANELMAX correction locale seulement, PRINTMETER retard battu≠fixe, RELAYWITNESS graphe constant, AUCTIONPHASE statut≠demande, METRICMEMORY poids effectifs. **1510 rapports lus (50+1460),511 chemins restent ;253 lots/8362 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
 
+### 28 décembre 2026 · Attribution de la persistance locale ETH
+
+- [64 évaluations+32 diagnostics annuels](../results/experiments/20261228_world_d1_peer_persistence_ablation/REPORT.md),64 fixtures80 scores reproduits. **ETH STEP (compte égal à veille) exactement BREADTH-RUN sur731**,57,496 vs55,506 +16 nettes,+7 en2020/+9 en2021 ; durée longue≥4 seulement9 jours, pas attribution au rythme long. PREV57,468 et borne vs STEP négative,2019 STEP54,248 sousLAST56,510. BTC STEP exact BREADTH54,194 vs59,011, pas de transport. **254 lots,8426 évaluations (91 H+1,163 autres),17786 candidats internes,968 précédents,1510 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
