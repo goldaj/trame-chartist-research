@@ -4291,3 +4291,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Inventaire historique supplémentaire 053](../research/glass_ceiling/historical_report_inventory_20261228/batch_053.md) : 20 textes ; alias exact binaire, budget d'oracle avant fit, SYNDROME hors masque sous refit, TILEPARITY couverture ≠ diversité, TWOPARSE répétition non indépendante. **400 lots,16 102 évaluations,3 081 rapports,5 293 historiques supplémentaires restant.** Aucun fit, réserve fermée.
+
+
+- [Voisinage Hamming disjoint J1](../results/experiments/20261228_d1_disjoint_hamming_neighborhood/REPORT.md) :60 ajustements,1 048 576 fixtures,631 248 minima stricts,443 584 ex æquo. 2018 REVERSE-MIN55,674 vs LAST44,368, bornes +6,149/+1,713 vs LAST/FIRST ; 2020/21 REVERSE-MIN56,011 vs LAST57,362, borne−3,878. MIN55,434 borne−5,489. Aucun transport. **401 lots,16 162 évaluations (142 H1,259 J1/autres),3 081 rapports,5 293 historiques supplémentaires restant.** Réserve fermée.
