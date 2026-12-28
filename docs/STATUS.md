@@ -4297,3 +4297,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Vote des analogues disjoints J1](../results/experiments/20261228_d1_disjoint_analogue_vote/REPORT.md) :36 ajustements,1 048 576 fixtures contrôlées par deux calculs, 283 072 CLOSE≠ALL,233 712 SIGNED≠CLOSE. 2020/21 CLOSE54,259 vs LAST57,362, borne−5,558 et −2,148 vs ALL ; SIGNED exact LAST malgré174 votes différents de CLOSE. FIRST=plus ancien signe du mot courant, gain2018 non transporté. **402 lots,16 198 évaluations (142 H1,260 J1/autres),3 081 rapports,5 293 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Dialecte unanimité monde J1 hors actif](../results/experiments/20261228_world_coarse_unanimity_dialect_transport/REPORT.md) :96 évaluations (32/32 BA replays,64 nouvelles),16 SHA,16 807 fixtures. BTC native60,524, EX57,096, MATCH58,045 vs son COUNT56,461 (+1,584pp borne+.656) mais vs native COUNT59,011 borne−4,115 ; pas de transport2019. LTC EX COUNT53,656 borne+.702 vs native, EX UNAN53,943 sans gain incrémental établi. **403 lots,16 294 évaluations (142 H1,261 J1/autres),3 081 rapports,5 293 historiques supplémentaires restant.** Réserve fermée.
