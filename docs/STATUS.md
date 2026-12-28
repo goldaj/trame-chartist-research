@@ -1705,6 +1705,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 1841–1860)](../research/glass_ceiling/historical_report_review_20261227/batch_093.md) : **WEEKNUL avait déjà comparé gains relatifs sélectionnés sous rotations**, capacité/dimension DEEPINK/CALNET/CODEGAIN/PRISMFIELD, ATLASVOTE/RIVET plafond menu/masque, MILESTONE cycles≠grammaires, BOOKTICK/REPLAY/FAULT/RECOVER réception et état périmé, DRYADMAP jointure décalée. Aucune acquisition. **1910 rapports lus (50+1860),111 chemins restent ;295 lots/10245 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
 
+- [Certificat changement de masse des pairs](../research/glass_ceiling/20261228_world_peer_mass_full_decision_support/REPORT.md) : **PEERALL=PEERMASS en direction sur 11776/11776 états**, 16 tables; D(M) affine, toutes masses réelles effectives4–12 mêmes décisions figées, zéro égalité. 1503 cellules couvertes borne suffisante,10273 contrôlées directement. 32400 fixtures synthétiques864 bascules, donc pas règle universelle; 4096 mots/28672 contrôles. Aucun nouveau backtest. **295 lots,10245 évaluations,1910 rapports inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
