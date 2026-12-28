@@ -1,0 +1,152 @@
+{
+  "snapshot": "2e8db81b333f3fc7afa33aa2eb24cf7d0d4778a4",
+  "range": [
+    1821,
+    1840
+  ],
+  "reports": [
+    {
+      "path": "results/experiments/20261207_s3r_d1_multigate/REPORT.md",
+      "sha": "90bd9f0294691b65854ec1ab90921745aedc25a5",
+      "lines": 19,
+      "status": "read",
+      "takeaway": "MULTIGATE J1 : borne oracle propre au menu binaire fixé insuffisante pour ancien objectif ; unanimité causale faible activation, non validation. Ne pas traiter années isolées comme progrès global."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_tapemid/REPORT.md",
+      "sha": "f7effb6a27c17fc2cba13c046866ef595166de21",
+      "lines": 7,
+      "status": "read",
+      "takeaway": "TAPEMID : coût p90 avec faible marge, projet de couverture conditionnel, pas de réessai ni relèvement. Aucun modèle."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_firstpeak/REPORT.md",
+      "sha": "a44e3448b94ba76275b8c4e2d4a3cb6931981731",
+      "lines": 16,
+      "status": "read",
+      "takeaway": "FIRSTPEAK : ordre extrêmes non déterminé par OHLCV, permutation conserve bords ; changer départ médian change cible, donc diagnostic distinct. Pas de gain face à permutation ou référence."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_switchback/REPORT.md",
+      "sha": "c98440c3e68169b9ce1af4f2fec482a8493eaabf",
+      "lines": 9,
+      "status": "read",
+      "takeaway": "SWITCHBACK H1 : lexique choisi par état D1, témoin retardé et concaténation simple ; pas de bénéfice de synchronisation, Brier similaire au retard."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_switchback/REPORT.md",
+      "sha": "88162bc77a93dabac74a6a165815ab1e623da7fa",
+      "lines": 9,
+      "status": "read",
+      "takeaway": "SWITCHBACK J1 : trois lexiques conditionnels sur semaine close, mêmes champs, témoins retardés et concaténation. Pas de gain démontré."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_tapelot13/REPORT.md",
+      "sha": "37f385ac24ffd9f51a1ef0f486581051550b9ae6",
+      "lines": 7,
+      "status": "read",
+      "takeaway": "TAPELOT13 : qualification d'une date de source, divergence de rafales et ordre inversé, couverture TRAIN/MONITOR insuffisante. Pas de fit ni nouvelle collecte."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_tapegate/REPORT.md",
+      "sha": "e7cf12633fa05d034f9f1d3905b435e793019160",
+      "lines": 9,
+      "status": "read",
+      "takeaway": "TAPEGATE : calendrier hebdomadaire trop peu dense même sans pertes pour seuil TRAIN ; ne pas assimiler six heures sources à six origines D1 indépendantes, route en pause."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_wickchoir/REPORT.md",
+      "sha": "3a49a85f58e872973e1f6f80aff6525460a31eec",
+      "lines": 20,
+      "status": "read",
+      "takeaway": "WICKCHOIR H1 : champs propres conservés, interactions synchronisées vs retardées, duplication identique à concaténation, pas de gain directionnel."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_wickchoir/REPORT.md",
+      "sha": "24b6c200ac64cee374a688aeb7ffc8dd6909e7a1",
+      "lines": 20,
+      "status": "read",
+      "takeaway": "WICKCHOIR J1 : mêmes témoins, duplication et concaténation identiques, synchronisation n'apporte pas de gain établi."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_tapereview/REPORT.md",
+      "sha": "7203682d9ef581482f963be9e21d4e1f92aea5c2",
+      "lines": 7,
+      "status": "read",
+      "takeaway": "TAPEREVIEW : erratum d'attribution TRAIN/MONITOR antérieur à tout fit, partition figée conservée. Projection de coûts conditionnelle, aucune relance."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_sixtape/REPORT.md",
+      "sha": "88cffdc069d4c469b411cba0ec83d22cb35d192e",
+      "lines": 9,
+      "status": "read",
+      "takeaway": "SIXTAPE : un seul bloc Bitfinex/Binance comparé, pas exhaustivité ni réception, devises non agrégées. Lecture documentaire de source restreinte."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_lineage/REPORT.md",
+      "sha": "4a00c01c447c7168563c1ae6cb1654b4a49c7eb6",
+      "lines": 7,
+      "status": "read",
+      "takeaway": "LINEAGE : déduplication des profils de décisions déjà instaurée, nombreux vecteurs identiques ou très proches de TWIN. Nombre de profils ≠ grammaires ni confirmations indépendantes."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_tapelot9/REPORT.md",
+      "sha": "d26f5ed9e32a58cf7f46dd3bcc71cf3ad8d86a91",
+      "lines": 7,
+      "status": "read",
+      "takeaway": "TAPELOT9 : une date qualifiée, autre refusée à taille maximale, pas de substitution ; garde de couverture distincte du temps source. Lecture documentaire."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_twosidehour/REPORT.md",
+      "sha": "674dd520c4e9348816acfd9271c7e3459a02d32f",
+      "lines": 7,
+      "status": "read",
+      "takeaway": "TWOSIDEHOUR : correction de compteur sans effet sur comparaison ; concordance partielle par tranche, décalage sur petit effectif non concluant, pas de réception observée. Lecture documentaire."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_longrun/REPORT.md",
+      "sha": "a2efbd1913e7ba6f14036ff3bce47bc06fe55de0",
+      "lines": 7,
+      "status": "read",
+      "takeaway": "LONGRUN : persistance du flux sur bougies H1 signées, pas événements individuels ; faible gain non confirmé vs référence ou retard supplémentaire. Lecture documentaire."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_marginrun/REPORT.md",
+      "sha": "7676e6d1de6e0cf750d7124f7932403307d4b637",
+      "lines": 7,
+      "status": "read",
+      "takeaway": "MARGINRUN : ablation même support et reproduction bit à bit, les marges expliquent une partie de l'écart, persistance non attribuée. Lecture documentaire."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_longhour/REPORT.md",
+      "sha": "57870e1f2deef29b67b9261a3a5d9bbbad4de5f2",
+      "lines": 7,
+      "status": "read",
+      "takeaway": "LONGHOUR : absence de transfert H1 de la grammaire de persistance D1 ; délai conservateur, pas preuve sur rafales internes. Lecture documentaire."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_tapelot3/REPORT.md",
+      "sha": "e514d2c3029b270525356ded7a5017849bf63e8f",
+      "lines": 7,
+      "status": "read",
+      "takeaway": "TAPELOT3 : date source complète et refus de taille avant corps, ne pas confondre refus avec absence de marché ; pas de fit. Lecture documentaire."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_tapecalendar/REPORT.md",
+      "sha": "8934d9aa5e49ff6696235322fbf9deed59a6017c",
+      "lines": 9,
+      "status": "read",
+      "takeaway": "TAPECALENDAR : calendrier de jeudis préfixé, couverture et coût minimaux ; contrainte de jours ne couvre pas toute semaine, pas de sélection par oracle. Aucune reprise de collecte."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_runprint/REPORT.md",
+      "sha": "fa2fe344a72e4b7ff2ea5d2cb7681ba4c78114c7",
+      "lines": 14,
+      "status": "read",
+      "takeaway": "RUNPRINT : tuples signe/quantité permutés à temps et marges fixes, gestion des millisecondes influence le signe. Source d'exécution non réception, distinction à bougie identique sans gain prouvé. Lecture documentaire."
+    }
+  ],
+  "read": 20,
+  "unavailable": 0,
+  "excluded": 0
+}
