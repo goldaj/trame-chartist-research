@@ -1,0 +1,2449 @@
+{
+  "fixtures": 284,
+  "hashes": [
+    [
+      "bbbdafc4ed9c907508658897f0a8952d5a0ded98b2d6b5acd8b79ba49db981fe",
+      "ab042e9d8c852655ec208635db78b672100a3f78df446b8f7de083bac519d9ef",
+      "edaff15361d551c68b0d8b2cea1c60aff6605579378dab01f6456ded3a3c1cee",
+      "ff873b907b8c4d0866bbef1d04482c42eb9f1b55ee03a40b7bb642bca59bbafd"
+    ],
+    [
+      "2aa1f38e2566710a5e97f59df331fd7b1f00d55f59c422cc933b274abe3261e4",
+      "f4ada6dd9ca7b847d8b04ce91bb732572aef10b8bd14974fd3264ca7622488f2",
+      "08e90be96bc438f634979f93f6276078189d080108ab60b11a75519d65cb7014",
+      "7fd57a7236dda65f3d269c718cccd1158f97e48cf2b05efa5468e3c4aa77460c"
+    ],
+    [
+      "949b87768ec6823974f9eb16620488af3ecf25da7cf162ddf44db45ce0acb8b8",
+      "2dfe2c5fe5d91fce673348b5aba060e7c98749866103ab199003ca9c969cc6a2",
+      "a755baeda64476820f8197e69e46f7990bdda4008a48adbc825ac448305dbe56",
+      "ddb9fbfea386da265e129537ff7a6f9449321ac9e0a30dae44d2bde49569ffab"
+    ],
+    [
+      "e303e15323f565abdec36a3fed076f48fdb878e30498360d81b31a06f5d3f011",
+      "00f6e86a6daec6e3677dc9d2a682f9dbbf644615b71e16551bf431c4d6510c38",
+      "ce5bcd7e1f80b2dbc7567999f099527734331ea5995601e66899a89e43f28166",
+      "92c38c83d7b7cab7a5ef95d1efaa606298165d5192efdfc642e52782b570a951"
+    ]
+  ],
+  "trim": [
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2018
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2019
+    },
+    {
+      "asset": "LTC",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2021
+    }
+  ],
+  "windows": [
+    {
+      "asset": "BTC",
+      "classes": [
+        167,
+        163
+      ],
+      "count_oracle": 0.5664193086220197,
+      "hi": 2020,
+      "lo": 2019,
+      "n": 330,
+      "results": [
+        {
+          "cells": 8,
+          "cells_le5": 0,
+          "excess_pp": 0,
+          "increment_pp": 0,
+          "max_cell": 123,
+          "name": "COUNT",
+          "null_increment_pp": 0,
+          "null_mean_ba": 0.5664193086220197,
+          "oracle_ba": 0.5664193086220197,
+          "singletons": 0
+        },
+        {
+          "cells": 32,
+          "cells_le5": 18,
+          "excess_pp": 3.1553925463194896,
+          "increment_pp": 7.587891701260056,
+          "max_cell": 46,
+          "name": "PEER-RANGE",
+          "null_increment_pp": 4.432499154940568,
+          "null_mean_ba": 0.6107443001714254,
+          "oracle_ba": 0.6422982256346204,
+          "singletons": 6
+        },
+        {
+          "cells": 27,
+          "cells_le5": 12,
+          "excess_pp": 1.687642567953488,
+          "increment_pp": 5.477388780720767,
+          "max_cell": 56,
+          "name": "PEER-ABS",
+          "null_increment_pp": 3.789746212767279,
+          "null_mean_ba": 0.6043167707496926,
+          "oracle_ba": 0.6211931964292274,
+          "singletons": 3
+        },
+        {
+          "cells": 31,
+          "cells_le5": 17,
+          "excess_pp": 3.385927705736803,
+          "increment_pp": 7.602586238565813,
+          "max_cell": 47,
+          "name": "PEER-EXCESS",
+          "null_increment_pp": 4.216658532829011,
+          "null_mean_ba": 0.6085858939503098,
+          "oracle_ba": 0.642445171007678,
+          "singletons": 3
+        },
+        {
+          "cells": 31,
+          "cells_le5": 17,
+          "excess_pp": -0.3574447276510393,
+          "increment_pp": 3.980382792696815,
+          "max_cell": 49,
+          "name": "LAG-RANGE",
+          "null_increment_pp": 4.3378275203478545,
+          "null_mean_ba": 0.6097975838254983,
+          "oracle_ba": 0.606223136548988,
+          "singletons": 1
+        },
+        {
+          "cells": 30,
+          "cells_le5": 16,
+          "excess_pp": -2.928269988549141,
+          "increment_pp": 1.5117005253297087,
+          "max_cell": 40,
+          "name": "LAG-EXCESS",
+          "null_increment_pp": 4.43997051387885,
+          "null_mean_ba": 0.6108190137608083,
+          "oracle_ba": 0.5815363138753169,
+          "singletons": 3
+        },
+        {
+          "cells": 16,
+          "cells_le5": 4,
+          "excess_pp": 0.7703918710013978,
+          "increment_pp": 2.1692810697623157,
+          "max_cell": 67,
+          "name": "OWN-RANGE",
+          "null_increment_pp": 1.398889198760918,
+          "null_mean_ba": 0.5804082006096289,
+          "oracle_ba": 0.5881121193196429,
+          "singletons": 0
+        },
+        {
+          "cells": 15,
+          "cells_le5": 4,
+          "excess_pp": -0.2603340826087099,
+          "increment_pp": 1.067190771830572,
+          "max_cell": 75,
+          "name": "OWN-ABS",
+          "null_increment_pp": 1.327524854439282,
+          "null_mean_ba": 0.5796945571664126,
+          "oracle_ba": 0.5770912163403255,
+          "singletons": 2
+        },
+        {
+          "cells": 51,
+          "cells_le5": 34,
+          "excess_pp": 2.8033286553522636,
+          "increment_pp": 10.019837625362772,
+          "max_cell": 42,
+          "name": "JOINT-RANGE",
+          "null_increment_pp": 7.216508970010508,
+          "null_mean_ba": 0.6385843983221249,
+          "oracle_ba": 0.6666176848756474,
+          "singletons": 16
+        },
+        {
+          "cells": 52,
+          "cells_le5": 36,
+          "excess_pp": 1.2095105326846545,
+          "increment_pp": 8.581609786561845,
+          "max_cell": 38,
+          "name": "JOINT-EXCESS",
+          "null_increment_pp": 7.372099253877192,
+          "null_mean_ba": 0.6401403011607917,
+          "oracle_ba": 0.6522354064876382,
+          "singletons": 12
+        },
+        {
+          "cells": 54,
+          "cells_le5": 36,
+          "excess_pp": -3.1747684457307064,
+          "increment_pp": 4.996142683957239,
+          "max_cell": 27,
+          "name": "JOINT-LAG-EXCESS",
+          "null_increment_pp": 8.170911129687946,
+          "null_mean_ba": 0.6481284199188992,
+          "oracle_ba": 0.6163807354615921,
+          "singletons": 12
+        }
+      ],
+      "split": "TRAIN"
+    },
+    {
+      "asset": "BTC",
+      "classes": [
+        177,
+        188
+      ],
+      "count_oracle": 0.5396081259766798,
+      "hi": 2020,
+      "lo": 2019,
+      "n": 365,
+      "results": [
+        {
+          "cells": 8,
+          "cells_le5": 0,
+          "excess_pp": 0,
+          "increment_pp": 0,
+          "max_cell": 119,
+          "name": "COUNT",
+          "null_increment_pp": 0,
+          "null_mean_ba": 0.5396081259766798,
+          "oracle_ba": 0.5396081259766798,
+          "singletons": 0
+        },
+        {
+          "cells": 32,
+          "cells_le5": 13,
+          "excess_pp": -1.7405722682667522,
+          "increment_pp": 4.289878591176824,
+          "max_cell": 47,
+          "name": "PEER-RANGE",
+          "null_increment_pp": 6.030450859443577,
+          "null_mean_ba": 0.5999126345711157,
+          "oracle_ba": 0.5825069118884482,
+          "singletons": 2
+        },
+        {
+          "cells": 29,
+          "cells_le5": 12,
+          "excess_pp": -0.038106364928324955,
+          "increment_pp": 5.467904796249549,
+          "max_cell": 57,
+          "name": "PEER-ABS",
+          "null_increment_pp": 5.506011161177874,
+          "null_mean_ba": 0.5946682375884587,
+          "oracle_ba": 0.5942871739391754,
+          "singletons": 2
+        },
+        {
+          "cells": 32,
+          "cells_le5": 12,
+          "excess_pp": 1.6860386801427911,
+          "increment_pp": 8.06136554874384,
+          "max_cell": 39,
+          "name": "PEER-EXCESS",
+          "null_increment_pp": 6.375326868601048,
+          "null_mean_ba": 0.6033613946626903,
+          "oracle_ba": 0.6202217814641183,
+          "singletons": 0
+        },
+        {
+          "cells": 31,
+          "cells_le5": 12,
+          "excess_pp": 0.6202784133209943,
+          "increment_pp": 6.749609328044236,
+          "max_cell": 45,
+          "name": "LAG-RANGE",
+          "null_increment_pp": 6.1293309147232415,
+          "null_mean_ba": 0.6009014351239123,
+          "oracle_ba": 0.6071042192571222,
+          "singletons": 0
+        },
+        {
+          "cells": 31,
+          "cells_le5": 12,
+          "excess_pp": -0.0011225259681495986,
+          "increment_pp": 6.265777136675081,
+          "max_cell": 40,
+          "name": "LAG-EXCESS",
+          "null_increment_pp": 6.266899662643231,
+          "null_mean_ba": 0.6022771226031122,
+          "oracle_ba": 0.6022658973434307,
+          "singletons": 1
+        },
+        {
+          "cells": 16,
+          "cells_le5": 2,
+          "excess_pp": 0.3799895359080878,
+          "increment_pp": 3.242577232840486,
+          "max_cell": 64,
+          "name": "OWN-RANGE",
+          "null_increment_pp": 2.8625876969323976,
+          "null_mean_ba": 0.5682340029460039,
+          "oracle_ba": 0.5720338983050848,
+          "singletons": 1
+        },
+        {
+          "cells": 16,
+          "cells_le5": 4,
+          "excess_pp": 1.0784522969984163,
+          "increment_pp": 3.6272388508234163,
+          "max_cell": 76,
+          "name": "OWN-ABS",
+          "null_increment_pp": 2.548786553825,
+          "null_mean_ba": 0.5650959915149298,
+          "oracle_ba": 0.5758805144849141,
+          "singletons": 1
+        },
+        {
+          "cells": 55,
+          "cells_le5": 35,
+          "excess_pp": 0.1547164565584693,
+          "increment_pp": 9.491825940617863,
+          "max_cell": 45,
+          "name": "JOINT-RANGE",
+          "null_increment_pp": 9.337109484059393,
+          "null_mean_ba": 0.6329792208172739,
+          "oracle_ba": 0.6345263853828585,
+          "singletons": 12
+        },
+        {
+          "cells": 58,
+          "cells_le5": 39,
+          "excess_pp": 1.0713831560525517,
+          "increment_pp": 11.168710181512202,
+          "max_cell": 34,
+          "name": "JOINT-EXCESS",
+          "null_increment_pp": 10.097327025459649,
+          "null_mean_ba": 0.6405813962312764,
+          "oracle_ba": 0.6512952277918019,
+          "singletons": 8
+        },
+        {
+          "cells": 59,
+          "cells_le5": 37,
+          "excess_pp": -0.5697590615051421,
+          "increment_pp": 9.939596105301117,
+          "max_cell": 26,
+          "name": "JOINT-LAG-EXCESS",
+          "null_increment_pp": 10.50935516680626,
+          "null_mean_ba": 0.6447016776447425,
+          "oracle_ba": 0.639004087029691,
+          "singletons": 10
+        }
+      ],
+      "split": "DEV"
+    },
+    {
+      "asset": "ETH",
+      "classes": [
+        176,
+        154
+      ],
+      "count_oracle": 0.5844155844155844,
+      "hi": 2020,
+      "lo": 2019,
+      "n": 330,
+      "results": [
+        {
+          "cells": 8,
+          "cells_le5": 1,
+          "excess_pp": 0,
+          "increment_pp": 0,
+          "max_cell": 123,
+          "name": "COUNT",
+          "null_increment_pp": 0,
+          "null_mean_ba": 0.5844155844155844,
+          "oracle_ba": 0.5844155844155844,
+          "singletons": 0
+        },
+        {
+          "cells": 30,
+          "cells_le5": 14,
+          "excess_pp": 0.3103694363454948,
+          "increment_pp": 4.261363636363637,
+          "max_cell": 46,
+          "name": "PEER-RANGE",
+          "null_increment_pp": 3.9509942000181417,
+          "null_mean_ba": 0.6239255264157658,
+          "oracle_ba": 0.6270292207792207,
+          "singletons": 7
+        },
+        {
+          "cells": 25,
+          "cells_le5": 10,
+          "excess_pp": 0.10318275352934944,
+          "increment_pp": 3.1655844155844157,
+          "max_cell": 59,
+          "name": "PEER-ABS",
+          "null_increment_pp": 3.062401662055066,
+          "null_mean_ba": 0.6150396010361351,
+          "oracle_ba": 0.6160714285714286,
+          "singletons": 4
+        },
+        {
+          "cells": 29,
+          "cells_le5": 13,
+          "excess_pp": 0.7415525968129716,
+          "increment_pp": 4.50487012987013,
+          "max_cell": 45,
+          "name": "PEER-EXCESS",
+          "null_increment_pp": 3.763317533057158,
+          "null_mean_ba": 0.622048759746156,
+          "oracle_ba": 0.6294642857142857,
+          "singletons": 4
+        },
+        {
+          "cells": 30,
+          "cells_le5": 13,
+          "excess_pp": -0.17732513727723984,
+          "increment_pp": 3.814935064935065,
+          "max_cell": 48,
+          "name": "LAG-RANGE",
+          "null_increment_pp": 3.9922602022123046,
+          "null_mean_ba": 0.6243381864377074,
+          "oracle_ba": 0.622564935064935,
+          "singletons": 5
+        },
+        {
+          "cells": 29,
+          "cells_le5": 14,
+          "excess_pp": 0.9138642816825445,
+          "increment_pp": 4.707792207792208,
+          "max_cell": 39,
+          "name": "LAG-EXCESS",
+          "null_increment_pp": 3.793927926109663,
+          "null_mean_ba": 0.622354863676681,
+          "oracle_ba": 0.6314935064935064,
+          "singletons": 4
+        },
+        {
+          "cells": 16,
+          "cells_le5": 5,
+          "excess_pp": 0.17410928744854923,
+          "increment_pp": 1.8262987012987013,
+          "max_cell": 71,
+          "name": "OWN-RANGE",
+          "null_increment_pp": 1.652189413850152,
+          "null_mean_ba": 0.600937478554086,
+          "oracle_ba": 0.6026785714285714,
+          "singletons": 1
+        },
+        {
+          "cells": 15,
+          "cells_le5": 5,
+          "excess_pp": -0.9486505415776333,
+          "increment_pp": 0.3246753246753247,
+          "max_cell": 72,
+          "name": "OWN-ABS",
+          "null_increment_pp": 1.2733258662529578,
+          "null_mean_ba": 0.597148843078114,
+          "oracle_ba": 0.5876623376623377,
+          "singletons": 3
+        },
+        {
+          "cells": 47,
+          "cells_le5": 31,
+          "excess_pp": -0.4274367149702289,
+          "increment_pp": 5.965909090909091,
+          "max_cell": 42,
+          "name": "JOINT-RANGE",
+          "null_increment_pp": 6.393345805879321,
+          "null_mean_ba": 0.6483490424743776,
+          "oracle_ba": 0.6440746753246753,
+          "singletons": 12
+        },
+        {
+          "cells": 46,
+          "cells_le5": 29,
+          "excess_pp": 0.6126949250216817,
+          "increment_pp": 6.615259740259741,
+          "max_cell": 38,
+          "name": "JOINT-EXCESS",
+          "null_increment_pp": 6.002564815238059,
+          "null_mean_ba": 0.644441232567965,
+          "oracle_ba": 0.6505681818181818,
+          "singletons": 10
+        },
+        {
+          "cells": 51,
+          "cells_le5": 31,
+          "excess_pp": 0.985311078590223,
+          "increment_pp": 8.157467532467532,
+          "max_cell": 26,
+          "name": "JOINT-LAG-EXCESS",
+          "null_increment_pp": 7.17215645387731,
+          "null_mean_ba": 0.6561371489543575,
+          "oracle_ba": 0.6659902597402597,
+          "singletons": 12
+        }
+      ],
+      "split": "TRAIN"
+    },
+    {
+      "asset": "ETH",
+      "classes": [
+        189,
+        176
+      ],
+      "count_oracle": 0.5845809283309283,
+      "hi": 2020,
+      "lo": 2019,
+      "n": 365,
+      "results": [
+        {
+          "cells": 8,
+          "cells_le5": 0,
+          "excess_pp": 0,
+          "increment_pp": 0,
+          "max_cell": 119,
+          "name": "COUNT",
+          "null_increment_pp": 0,
+          "null_mean_ba": 0.5845809283309283,
+          "oracle_ba": 0.5845809283309283,
+          "singletons": 0
+        },
+        {
+          "cells": 30,
+          "cells_le5": 14,
+          "excess_pp": 0.8111865336839474,
+          "increment_pp": 4.235810485810486,
+          "max_cell": 48,
+          "name": "PEER-RANGE",
+          "null_increment_pp": 3.4246239521265385,
+          "null_mean_ba": 0.6188271678521937,
+          "oracle_ba": 0.6269390331890332,
+          "singletons": 4
+        },
+        {
+          "cells": 27,
+          "cells_le5": 10,
+          "excess_pp": -0.5192099812126847,
+          "increment_pp": 2.538780663780664,
+          "max_cell": 56,
+          "name": "PEER-ABS",
+          "null_increment_pp": 3.0579906449933483,
+          "null_mean_ba": 0.6151608347808618,
+          "oracle_ba": 0.6099687349687349,
+          "singletons": 5
+        },
+        {
+          "cells": 30,
+          "cells_le5": 12,
+          "excess_pp": -0.5163136787670888,
+          "increment_pp": 2.9506373256373255,
+          "max_cell": 37,
+          "name": "PEER-EXCESS",
+          "null_increment_pp": 3.4669510044044145,
+          "null_mean_ba": 0.6192504383749725,
+          "oracle_ba": 0.6140873015873016,
+          "singletons": 2
+        },
+        {
+          "cells": 31,
+          "cells_le5": 12,
+          "excess_pp": 1.4707574194355775,
+          "increment_pp": 5.095598845598846,
+          "max_cell": 44,
+          "name": "LAG-RANGE",
+          "null_increment_pp": 3.624841426163268,
+          "null_mean_ba": 0.6208293425925611,
+          "oracle_ba": 0.6355369167869168,
+          "singletons": 3
+        },
+        {
+          "cells": 32,
+          "cells_le5": 13,
+          "excess_pp": 1.4020329394547157,
+          "increment_pp": 5.106120731120731,
+          "max_cell": 37,
+          "name": "LAG-EXCESS",
+          "null_increment_pp": 3.704087791666015,
+          "null_mean_ba": 0.6216218062475884,
+          "oracle_ba": 0.6356421356421357,
+          "singletons": 4
+        },
+        {
+          "cells": 15,
+          "cells_le5": 3,
+          "excess_pp": 1.9370724027136788,
+          "increment_pp": 2.8724747474747474,
+          "max_cell": 62,
+          "name": "OWN-RANGE",
+          "null_increment_pp": 0.9354023447610688,
+          "null_mean_ba": 0.593934951778539,
+          "oracle_ba": 0.6133056758056759,
+          "singletons": 0
+        },
+        {
+          "cells": 15,
+          "cells_le5": 4,
+          "excess_pp": 2.676115071334299,
+          "increment_pp": 3.5774410774410774,
+          "max_cell": 81,
+          "name": "OWN-ABS",
+          "null_increment_pp": 0.9013260061067785,
+          "null_mean_ba": 0.5935941883919961,
+          "oracle_ba": 0.6203553391053391,
+          "singletons": 1
+        },
+        {
+          "cells": 44,
+          "cells_le5": 25,
+          "excess_pp": 1.6609677386851391,
+          "increment_pp": 6.997053872053872,
+          "max_cell": 45,
+          "name": "JOINT-RANGE",
+          "null_increment_pp": 5.336086133368733,
+          "null_mean_ba": 0.6379417896646157,
+          "oracle_ba": 0.654551467051467,
+          "singletons": 7
+        },
+        {
+          "cells": 51,
+          "cells_le5": 29,
+          "excess_pp": 2.5222037680605696,
+          "increment_pp": 8.985690235690235,
+          "max_cell": 34,
+          "name": "JOINT-EXCESS",
+          "null_increment_pp": 6.463486467629666,
+          "null_mean_ba": 0.649215793007225,
+          "oracle_ba": 0.6744378306878307,
+          "singletons": 10
+        },
+        {
+          "cells": 58,
+          "cells_le5": 35,
+          "excess_pp": 1.2901917171895616,
+          "increment_pp": 8.623436748436749,
+          "max_cell": 26,
+          "name": "JOINT-LAG-EXCESS",
+          "null_increment_pp": 7.333245031247188,
+          "null_mean_ba": 0.6579133786434002,
+          "oracle_ba": 0.6708152958152959,
+          "singletons": 12
+        }
+      ],
+      "split": "DEV"
+    },
+    {
+      "asset": "XRP",
+      "classes": [
+        177,
+        153
+      ],
+      "count_oracle": 0.591170931649496,
+      "hi": 2020,
+      "lo": 2019,
+      "n": 330,
+      "results": [
+        {
+          "cells": 8,
+          "cells_le5": 0,
+          "excess_pp": 0,
+          "increment_pp": 0,
+          "max_cell": 123,
+          "name": "COUNT",
+          "null_increment_pp": 0,
+          "null_mean_ba": 0.591170931649496,
+          "oracle_ba": 0.591170931649496,
+          "singletons": 0
+        },
+        {
+          "cells": 30,
+          "cells_le5": 15,
+          "excess_pp": -0.10776017197935282,
+          "increment_pp": 3.5559986706547027,
+          "max_cell": 49,
+          "name": "PEER-RANGE",
+          "null_increment_pp": 3.663758842634055,
+          "null_mean_ba": 0.6278085200758365,
+          "oracle_ba": 0.626730918356043,
+          "singletons": 3
+        },
+        {
+          "cells": 26,
+          "cells_le5": 11,
+          "excess_pp": -1.066740918013092,
+          "increment_pp": 1.9884790074221779,
+          "max_cell": 58,
+          "name": "PEER-ABS",
+          "null_increment_pp": 3.05521992543527,
+          "null_mean_ba": 0.6217231309038487,
+          "oracle_ba": 0.6110557217237177,
+          "singletons": 2
+        },
+        {
+          "cells": 30,
+          "cells_le5": 14,
+          "excess_pp": -0.7406005194123019,
+          "increment_pp": 2.835936634540822,
+          "max_cell": 47,
+          "name": "PEER-EXCESS",
+          "null_increment_pp": 3.5765371539531237,
+          "null_mean_ba": 0.6269363031890272,
+          "oracle_ba": 0.6195302979949042,
+          "singletons": 1
+        },
+        {
+          "cells": 30,
+          "cells_le5": 13,
+          "excess_pp": 1.9420324136604703,
+          "increment_pp": 5.660795391602969,
+          "max_cell": 51,
+          "name": "LAG-RANGE",
+          "null_increment_pp": 3.7187629779424984,
+          "null_mean_ba": 0.628358561428921,
+          "oracle_ba": 0.6477788855655257,
+          "singletons": 0
+        },
+        {
+          "cells": 32,
+          "cells_le5": 17,
+          "excess_pp": 0.9373608778523702,
+          "increment_pp": 4.901960784313726,
+          "max_cell": 42,
+          "name": "LAG-EXCESS",
+          "null_increment_pp": 3.964599906461355,
+          "null_mean_ba": 0.6308169307141095,
+          "oracle_ba": 0.6401905394926332,
+          "singletons": 3
+        },
+        {
+          "cells": 16,
+          "cells_le5": 3,
+          "excess_pp": -0.40586446643005164,
+          "increment_pp": 1.041320482995458,
+          "max_cell": 63,
+          "name": "OWN-RANGE",
+          "null_increment_pp": 1.4471849494255098,
+          "null_mean_ba": 0.605642781143751,
+          "oracle_ba": 0.6015841364794505,
+          "singletons": 0
+        },
+        {
+          "cells": 15,
+          "cells_le5": 4,
+          "excess_pp": 1.6162779869230544,
+          "increment_pp": 2.8691702669768473,
+          "max_cell": 77,
+          "name": "OWN-ABS",
+          "null_increment_pp": 1.2528922800537932,
+          "null_mean_ba": 0.6036998544500339,
+          "oracle_ba": 0.6198626343192645,
+          "singletons": 0
+        },
+        {
+          "cells": 51,
+          "cells_le5": 35,
+          "excess_pp": -1.5829905192866953,
+          "increment_pp": 5.1456740888445776,
+          "max_cell": 42,
+          "name": "JOINT-RANGE",
+          "null_increment_pp": 6.728664608131273,
+          "null_mean_ba": 0.6584575777308087,
+          "oracle_ba": 0.6426276725379417,
+          "singletons": 13
+        },
+        {
+          "cells": 49,
+          "cells_le5": 35,
+          "excess_pp": -1.2870274572087799,
+          "increment_pp": 4.913038661792401,
+          "max_cell": 38,
+          "name": "JOINT-EXCESS",
+          "null_increment_pp": 6.20006611900118,
+          "null_mean_ba": 0.6531715928395078,
+          "oracle_ba": 0.64030131826742,
+          "singletons": 9
+        },
+        {
+          "cells": 56,
+          "cells_le5": 38,
+          "excess_pp": 0.3187760804810823,
+          "increment_pp": 7.621579705328459,
+          "max_cell": 28,
+          "name": "JOINT-LAG-EXCESS",
+          "null_increment_pp": 7.302803624847377,
+          "null_mean_ba": 0.6641989678979697,
+          "oracle_ba": 0.6673867287027806,
+          "singletons": 13
+        }
+      ],
+      "split": "TRAIN"
+    },
+    {
+      "asset": "XRP",
+      "classes": [
+        195,
+        170
+      ],
+      "count_oracle": 0.6037707390648567,
+      "hi": 2020,
+      "lo": 2019,
+      "n": 365,
+      "results": [
+        {
+          "cells": 8,
+          "cells_le5": 0,
+          "excess_pp": 0,
+          "increment_pp": 0,
+          "max_cell": 119,
+          "name": "COUNT",
+          "null_increment_pp": 0,
+          "null_mean_ba": 0.6037707390648567,
+          "oracle_ba": 0.6037707390648567,
+          "singletons": 0
+        },
+        {
+          "cells": 30,
+          "cells_le5": 12,
+          "excess_pp": 1.709843564845596,
+          "increment_pp": 5.203619909502263,
+          "max_cell": 49,
+          "name": "PEER-RANGE",
+          "null_increment_pp": 3.4937763446566663,
+          "null_mean_ba": 0.6387085025114234,
+          "oracle_ba": 0.6558069381598793,
+          "singletons": 4
+        },
+        {
+          "cells": 28,
+          "cells_le5": 11,
+          "excess_pp": 0.21739096756416507,
+          "increment_pp": 3.340874811463047,
+          "max_cell": 55,
+          "name": "PEER-ABS",
+          "null_increment_pp": 3.1234838438988817,
+          "null_mean_ba": 0.6350055775038456,
+          "oracle_ba": 0.6371794871794871,
+          "singletons": 3
+        },
+        {
+          "cells": 32,
+          "cells_le5": 13,
+          "excess_pp": 1.1141052693153584,
+          "increment_pp": 4.984917043740573,
+          "max_cell": 40,
+          "name": "PEER-EXCESS",
+          "null_increment_pp": 3.8708117744252144,
+          "null_mean_ba": 0.6424788568091089,
+          "oracle_ba": 0.6536199095022625,
+          "singletons": 1
+        },
+        {
+          "cells": 32,
+          "cells_le5": 13,
+          "excess_pp": 0.506512525489247,
+          "increment_pp": 4.366515837104072,
+          "max_cell": 51,
+          "name": "LAG-RANGE",
+          "null_increment_pp": 3.860003311614826,
+          "null_mean_ba": 0.6423707721810049,
+          "oracle_ba": 0.6474358974358975,
+          "singletons": 2
+        },
+        {
+          "cells": 32,
+          "cells_le5": 12,
+          "excess_pp": 1.3136916530466418,
+          "increment_pp": 5.165912518853696,
+          "max_cell": 42,
+          "name": "LAG-EXCESS",
+          "null_increment_pp": 3.8522208658070536,
+          "null_mean_ba": 0.6422929477229272,
+          "oracle_ba": 0.6554298642533937,
+          "singletons": 1
+        },
+        {
+          "cells": 16,
+          "cells_le5": 3,
+          "excess_pp": -0.6108359034193137,
+          "increment_pp": 0.9276018099547512,
+          "max_cell": 68,
+          "name": "OWN-RANGE",
+          "null_increment_pp": 1.5384377133740648,
+          "null_mean_ba": 0.6191551161985973,
+          "oracle_ba": 0.6130467571644043,
+          "singletons": 0
+        },
+        {
+          "cells": 15,
+          "cells_le5": 2,
+          "excess_pp": -0.44358420700859513,
+          "increment_pp": 0.7013574660633484,
+          "max_cell": 88,
+          "name": "OWN-ABS",
+          "null_increment_pp": 1.1449416730719435,
+          "null_mean_ba": 0.6152201557955761,
+          "oracle_ba": 0.6107843137254902,
+          "singletons": 1
+        },
+        {
+          "cells": 51,
+          "cells_le5": 30,
+          "excess_pp": 1.1027994513246335,
+          "increment_pp": 7.104072398190045,
+          "max_cell": 45,
+          "name": "JOINT-RANGE",
+          "null_increment_pp": 6.001272946865412,
+          "null_mean_ba": 0.6637834685335108,
+          "oracle_ba": 0.6748114630467572,
+          "singletons": 10
+        },
+        {
+          "cells": 60,
+          "cells_le5": 37,
+          "excess_pp": 0.6570853987228731,
+          "increment_pp": 7.7526395173454,
+          "max_cell": 34,
+          "name": "JOINT-EXCESS",
+          "null_increment_pp": 7.095554118622527,
+          "null_mean_ba": 0.674726280251082,
+          "oracle_ba": 0.6812971342383107,
+          "singletons": 11
+        },
+        {
+          "cells": 61,
+          "cells_le5": 40,
+          "excess_pp": 0.45304639934899327,
+          "increment_pp": 7.9034690799396685,
+          "max_cell": 27,
+          "name": "JOINT-LAG-EXCESS",
+          "null_increment_pp": 7.450422680590675,
+          "null_mean_ba": 0.6782749658707634,
+          "oracle_ba": 0.6828054298642534,
+          "singletons": 12
+        }
+      ],
+      "split": "DEV"
+    },
+    {
+      "asset": "LTC",
+      "classes": [
+        186,
+        144
+      ],
+      "count_oracle": 0.5994623655913979,
+      "hi": 2020,
+      "lo": 2019,
+      "n": 330,
+      "results": [
+        {
+          "cells": 8,
+          "cells_le5": 1,
+          "excess_pp": 0,
+          "increment_pp": 0,
+          "max_cell": 123,
+          "name": "COUNT",
+          "null_increment_pp": 0,
+          "null_mean_ba": 0.5994623655913979,
+          "oracle_ba": 0.5994623655913979,
+          "singletons": 0
+        },
+        {
+          "cells": 29,
+          "cells_le5": 13,
+          "excess_pp": 0.2945267228081696,
+          "increment_pp": 3.60663082437276,
+          "max_cell": 45,
+          "name": "PEER-RANGE",
+          "null_increment_pp": 3.3121041015645907,
+          "null_mean_ba": 0.6325834066070437,
+          "oracle_ba": 0.6355286738351255,
+          "singletons": 3
+        },
+        {
+          "cells": 26,
+          "cells_le5": 12,
+          "excess_pp": -0.916535738832008,
+          "increment_pp": 1.8481182795698925,
+          "max_cell": 53,
+          "name": "PEER-ABS",
+          "null_increment_pp": 2.7646540184019006,
+          "null_mean_ba": 0.6271089057754169,
+          "oracle_ba": 0.6179435483870968,
+          "singletons": 4
+        },
+        {
+          "cells": 30,
+          "cells_le5": 16,
+          "excess_pp": 1.2308847551776434,
+          "increment_pp": 4.480286738351254,
+          "max_cell": 42,
+          "name": "PEER-EXCESS",
+          "null_increment_pp": 3.2494019831736107,
+          "null_mean_ba": 0.6319563854231339,
+          "oracle_ba": 0.6442652329749103,
+          "singletons": 0
+        },
+        {
+          "cells": 30,
+          "cells_le5": 13,
+          "excess_pp": 1.4416449084226037,
+          "increment_pp": 4.827508960573477,
+          "max_cell": 50,
+          "name": "LAG-RANGE",
+          "null_increment_pp": 3.3858640521508727,
+          "null_mean_ba": 0.6333210061129065,
+          "oracle_ba": 0.6477374551971327,
+          "singletons": 1
+        },
+        {
+          "cells": 31,
+          "cells_le5": 15,
+          "excess_pp": 0.47683050999066606,
+          "increment_pp": 3.886648745519713,
+          "max_cell": 39,
+          "name": "LAG-EXCESS",
+          "null_increment_pp": 3.4098182355290474,
+          "null_mean_ba": 0.6335605479466884,
+          "oracle_ba": 0.638328853046595,
+          "singletons": 3
+        },
+        {
+          "cells": 16,
+          "cells_le5": 5,
+          "excess_pp": 2.525768704698087,
+          "increment_pp": 3.673835125448029,
+          "max_cell": 66,
+          "name": "OWN-RANGE",
+          "null_increment_pp": 1.1480664207499418,
+          "null_mean_ba": 0.6109430297988973,
+          "oracle_ba": 0.6362007168458781,
+          "singletons": 0
+        },
+        {
+          "cells": 16,
+          "cells_le5": 5,
+          "excess_pp": -0.6780806165225606,
+          "increment_pp": 0.3920250896057348,
+          "max_cell": 76,
+          "name": "OWN-ABS",
+          "null_increment_pp": 1.0701057061282953,
+          "null_mean_ba": 0.6101634226526808,
+          "oracle_ba": 0.6033826164874552,
+          "singletons": 3
+        },
+        {
+          "cells": 48,
+          "cells_le5": 31,
+          "excess_pp": 2.614429570123106,
+          "increment_pp": 8.579749103942651,
+          "max_cell": 42,
+          "name": "JOINT-RANGE",
+          "null_increment_pp": 5.965319533819546,
+          "null_mean_ba": 0.6591155609295933,
+          "oracle_ba": 0.6852598566308243,
+          "singletons": 12
+        },
+        {
+          "cells": 52,
+          "cells_le5": 36,
+          "excess_pp": 1.5504797981496603,
+          "increment_pp": 7.594086021505376,
+          "max_cell": 38,
+          "name": "JOINT-EXCESS",
+          "null_increment_pp": 6.043606223355716,
+          "null_mean_ba": 0.659898427824955,
+          "oracle_ba": 0.6754032258064516,
+          "singletons": 16
+        },
+        {
+          "cells": 57,
+          "cells_le5": 38,
+          "excess_pp": 0.10642689571505742,
+          "increment_pp": 7.078853046594982,
+          "max_cell": 26,
+          "name": "JOINT-LAG-EXCESS",
+          "null_increment_pp": 6.972426150879925,
+          "null_mean_ba": 0.669186627100197,
+          "oracle_ba": 0.6702508960573477,
+          "singletons": 16
+        }
+      ],
+      "split": "TRAIN"
+    },
+    {
+      "asset": "LTC",
+      "classes": [
+        185,
+        180
+      ],
+      "count_oracle": 0.565015015015015,
+      "hi": 2020,
+      "lo": 2019,
+      "n": 365,
+      "results": [
+        {
+          "cells": 8,
+          "cells_le5": 0,
+          "excess_pp": 0,
+          "increment_pp": 0,
+          "max_cell": 119,
+          "name": "COUNT",
+          "null_increment_pp": 0,
+          "null_mean_ba": 0.565015015015015,
+          "oracle_ba": 0.565015015015015,
+          "singletons": 0
+        },
+        {
+          "cells": 30,
+          "cells_le5": 13,
+          "excess_pp": 2.400074475190123,
+          "increment_pp": 6.7342342342342345,
+          "max_cell": 46,
+          "name": "PEER-RANGE",
+          "null_increment_pp": 4.334159759044111,
+          "null_mean_ba": 0.6083566126054561,
+          "oracle_ba": 0.6323573573573573,
+          "singletons": 3
+        },
+        {
+          "cells": 30,
+          "cells_le5": 12,
+          "excess_pp": 2.3042395276321996,
+          "increment_pp": 6.193693693693693,
+          "max_cell": 61,
+          "name": "PEER-ABS",
+          "null_increment_pp": 3.889454166061494,
+          "null_mean_ba": 0.60390955667563,
+          "oracle_ba": 0.626951951951952,
+          "singletons": 6
+        },
+        {
+          "cells": 31,
+          "cells_le5": 12,
+          "excess_pp": 0.855445773110524,
+          "increment_pp": 5.465465465465465,
+          "max_cell": 38,
+          "name": "PEER-EXCESS",
+          "null_increment_pp": 4.610019692354942,
+          "null_mean_ba": 0.6111152119385644,
+          "oracle_ba": 0.6196696696696696,
+          "singletons": 1
+        },
+        {
+          "cells": 32,
+          "cells_le5": 12,
+          "excess_pp": 0.3385757105963494,
+          "increment_pp": 4.9474474474474475,
+          "max_cell": 45,
+          "name": "LAG-RANGE",
+          "null_increment_pp": 4.608871736851098,
+          "null_mean_ba": 0.611103732383526,
+          "oracle_ba": 0.6144894894894894,
+          "singletons": 2
+        },
+        {
+          "cells": 32,
+          "cells_le5": 13,
+          "excess_pp": -1.1811286286163558,
+          "increment_pp": 3.4534534534534536,
+          "max_cell": 36,
+          "name": "LAG-EXCESS",
+          "null_increment_pp": 4.63458208206981,
+          "null_mean_ba": 0.6113608358357131,
+          "oracle_ba": 0.5995495495495495,
+          "singletons": 1
+        },
+        {
+          "cells": 16,
+          "cells_le5": 3,
+          "excess_pp": 0.8004502480291988,
+          "increment_pp": 2.5375375375375375,
+          "max_cell": 68,
+          "name": "OWN-RANGE",
+          "null_increment_pp": 1.737087289508339,
+          "null_mean_ba": 0.5823858879100984,
+          "oracle_ba": 0.5903903903903904,
+          "singletons": 0
+        },
+        {
+          "cells": 16,
+          "cells_le5": 4,
+          "excess_pp": 0.06253946494119628,
+          "increment_pp": 1.5915915915915917,
+          "max_cell": 74,
+          "name": "OWN-ABS",
+          "null_increment_pp": 1.5290521266503954,
+          "null_mean_ba": 0.5803055362815189,
+          "oracle_ba": 0.580930930930931,
+          "singletons": 1
+        },
+        {
+          "cells": 54,
+          "cells_le5": 35,
+          "excess_pp": 1.8382925303826525,
+          "increment_pp": 9.474474474474475,
+          "max_cell": 45,
+          "name": "JOINT-RANGE",
+          "null_increment_pp": 7.636181944091821,
+          "null_mean_ba": 0.6413768344559332,
+          "oracle_ba": 0.6597597597597598,
+          "singletons": 16
+        },
+        {
+          "cells": 57,
+          "cells_le5": 37,
+          "excess_pp": 1.3375115480660604,
+          "increment_pp": 9.662162162162161,
+          "max_cell": 34,
+          "name": "JOINT-EXCESS",
+          "null_increment_pp": 8.324650614096102,
+          "null_mean_ba": 0.648261521155976,
+          "oracle_ba": 0.6616366366366366,
+          "singletons": 10
+        },
+        {
+          "cells": 60,
+          "cells_le5": 39,
+          "excess_pp": -0.696899313557311,
+          "increment_pp": 8.183183183183184,
+          "max_cell": 24,
+          "name": "JOINT-LAG-EXCESS",
+          "null_increment_pp": 8.880082496740496,
+          "null_mean_ba": 0.65381583998242,
+          "oracle_ba": 0.6468468468468469,
+          "singletons": 12
+        }
+      ],
+      "split": "DEV"
+    },
+    {
+      "asset": "BTC",
+      "classes": [
+        344,
+        351
+      ],
+      "count_oracle": 0.541438912078447,
+      "hi": 2022,
+      "lo": 2020,
+      "n": 695,
+      "results": [
+        {
+          "cells": 8,
+          "cells_le5": 0,
+          "excess_pp": 0,
+          "increment_pp": 0,
+          "max_cell": 242,
+          "name": "COUNT",
+          "null_increment_pp": 0,
+          "null_mean_ba": 0.541438912078447,
+          "oracle_ba": 0.541438912078447,
+          "singletons": 0
+        },
+        {
+          "cells": 32,
+          "cells_le5": 8,
+          "excess_pp": 1.856326747705719,
+          "increment_pp": 5.3634135029483865,
+          "max_cell": 93,
+          "name": "PEER-RANGE",
+          "null_increment_pp": 3.507086755242667,
+          "null_mean_ba": 0.5765097796308737,
+          "oracle_ba": 0.5950730471079309,
+          "singletons": 0
+        },
+        {
+          "cells": 30,
+          "cells_le5": 8,
+          "excess_pp": 0.18629725776813796,
+          "increment_pp": 3.4043099450076193,
+          "max_cell": 113,
+          "name": "PEER-ABS",
+          "null_increment_pp": 3.218012687239481,
+          "null_mean_ba": 0.5736190389508418,
+          "oracle_ba": 0.5754820115285232,
+          "singletons": 1
+        },
+        {
+          "cells": 32,
+          "cells_le5": 3,
+          "excess_pp": 2.957048092673549,
+          "increment_pp": 6.61647783740807,
+          "max_cell": 80,
+          "name": "PEER-EXCESS",
+          "null_increment_pp": 3.6594297447345205,
+          "null_mean_ba": 0.5780332095257922,
+          "oracle_ba": 0.6076036904525277,
+          "singletons": 0
+        },
+        {
+          "cells": 31,
+          "cells_le5": 3,
+          "excess_pp": 0.010663449958813392,
+          "increment_pp": 3.6482144040283577,
+          "max_cell": 94,
+          "name": "LAG-RANGE",
+          "null_increment_pp": 3.637550954069544,
+          "null_mean_ba": 0.5778144216191424,
+          "oracle_ba": 0.5779210561187306,
+          "singletons": 0
+        },
+        {
+          "cells": 31,
+          "cells_le5": 2,
+          "excess_pp": -0.727366016107416,
+          "increment_pp": 2.967849334128404,
+          "max_cell": 77,
+          "name": "LAG-EXCESS",
+          "null_increment_pp": 3.69521535023582,
+          "null_mean_ba": 0.5783910655808051,
+          "oracle_ba": 0.571117405419731,
+          "singletons": 0
+        },
+        {
+          "cells": 16,
+          "cells_le5": 1,
+          "excess_pp": 1.045590217810561,
+          "increment_pp": 2.461820049029351,
+          "max_cell": 131,
+          "name": "OWN-RANGE",
+          "null_increment_pp": 1.4162298312187904,
+          "null_mean_ba": 0.5556012103906348,
+          "oracle_ba": 0.5660571125687405,
+          "singletons": 0
+        },
+        {
+          "cells": 16,
+          "cells_le5": 3,
+          "excess_pp": 1.2819879814854929,
+          "increment_pp": 2.5409130060292853,
+          "max_cell": 151,
+          "name": "OWN-ABS",
+          "null_increment_pp": 1.2589250245437922,
+          "null_mean_ba": 0.5540281623238849,
+          "oracle_ba": 0.5668480421387398,
+          "singletons": 0
+        },
+        {
+          "cells": 60,
+          "cells_le5": 31,
+          "excess_pp": 2.259421408949443,
+          "increment_pp": 8.241403299542835,
+          "max_cell": 87,
+          "name": "JOINT-RANGE",
+          "null_increment_pp": 5.981981890593391,
+          "null_mean_ba": 0.6012587309843809,
+          "oracle_ba": 0.6238529450738753,
+          "singletons": 10
+        },
+        {
+          "cells": 63,
+          "cells_le5": 30,
+          "excess_pp": 2.2565464992072246,
+          "increment_pp": 8.625273305505864,
+          "max_cell": 68,
+          "name": "JOINT-EXCESS",
+          "null_increment_pp": 6.368726806298638,
+          "null_mean_ba": 0.6051261801414334,
+          "oracle_ba": 0.6276916451335056,
+          "singletons": 7
+        },
+        {
+          "cells": 61,
+          "cells_le5": 28,
+          "excess_pp": -1.4267853242711677,
+          "increment_pp": 5.244152918571523,
+          "max_cell": 50,
+          "name": "JOINT-LAG-EXCESS",
+          "null_increment_pp": 6.670938242842691,
+          "null_mean_ba": 0.6081482945068739,
+          "oracle_ba": 0.5938804412641622,
+          "singletons": 3
+        }
+      ],
+      "split": "TRAIN"
+    },
+    {
+      "asset": "BTC",
+      "classes": [
+        333,
+        398
+      ],
+      "count_oracle": 0.5949454479605233,
+      "hi": 2022,
+      "lo": 2020,
+      "n": 731,
+      "results": [
+        {
+          "cells": 8,
+          "cells_le5": 0,
+          "excess_pp": 0,
+          "increment_pp": 0,
+          "max_cell": 267,
+          "name": "COUNT",
+          "null_increment_pp": 0,
+          "null_mean_ba": 0.5949454479605233,
+          "oracle_ba": 0.5949454479605233,
+          "singletons": 0
+        },
+        {
+          "cells": 32,
+          "cells_le5": 7,
+          "excess_pp": -0.2699080380198325,
+          "increment_pp": 1.4034134637149713,
+          "max_cell": 95,
+          "name": "PEER-RANGE",
+          "null_increment_pp": 1.673321501734804,
+          "null_mean_ba": 0.6116786629778713,
+          "oracle_ba": 0.608979582597673,
+          "singletons": 0
+        },
+        {
+          "cells": 31,
+          "cells_le5": 8,
+          "excess_pp": -0.37841165536268323,
+          "increment_pp": 1.0906635278494574,
+          "max_cell": 99,
+          "name": "PEER-ABS",
+          "null_increment_pp": 1.4690751832121407,
+          "null_mean_ba": 0.6096361997926447,
+          "oracle_ba": 0.605852083239018,
+          "singletons": 1
+        },
+        {
+          "cells": 32,
+          "cells_le5": 7,
+          "excess_pp": 0.5297350893459536,
+          "increment_pp": 2.2673427196040263,
+          "max_cell": 116,
+          "name": "PEER-EXCESS",
+          "null_increment_pp": 1.7376076302580725,
+          "null_mean_ba": 0.612321524263104,
+          "oracle_ba": 0.6176188751565636,
+          "singletons": 0
+        },
+        {
+          "cells": 32,
+          "cells_le5": 4,
+          "excess_pp": 0.407290562523745,
+          "increment_pp": 2.108515550726606,
+          "max_cell": 85,
+          "name": "LAG-RANGE",
+          "null_increment_pp": 1.701224988202861,
+          "null_mean_ba": 0.6119576978425519,
+          "oracle_ba": 0.6160306034677894,
+          "singletons": 0
+        },
+        {
+          "cells": 32,
+          "cells_le5": 4,
+          "excess_pp": -0.0036343193552045325,
+          "increment_pp": 1.7338946987188193,
+          "max_cell": 79,
+          "name": "LAG-EXCESS",
+          "null_increment_pp": 1.7375290180740237,
+          "null_mean_ba": 0.6123207381412635,
+          "oracle_ba": 0.6122843949477116,
+          "singletons": 0
+        },
+        {
+          "cells": 16,
+          "cells_le5": 0,
+          "excess_pp": -0.15580390646218084,
+          "increment_pp": 0.34632622572321065,
+          "max_cell": 140,
+          "name": "OWN-RANGE",
+          "null_increment_pp": 0.5021301321853915,
+          "null_mean_ba": 0.5999667492823773,
+          "oracle_ba": 0.5984087102177554,
+          "singletons": 0
+        },
+        {
+          "cells": 15,
+          "cells_le5": 2,
+          "excess_pp": -0.402138816724035,
+          "increment_pp": 0,
+          "max_cell": 175,
+          "name": "OWN-ABS",
+          "null_increment_pp": 0.402138816724035,
+          "null_mean_ba": 0.5989668361277637,
+          "oracle_ba": 0.5949454479605233,
+          "singletons": 0
+        },
+        {
+          "cells": 62,
+          "cells_le5": 28,
+          "excess_pp": -0.5952554947564928,
+          "increment_pp": 2.9814990870267253,
+          "max_cell": 82,
+          "name": "JOINT-RANGE",
+          "null_increment_pp": 3.5767545817832183,
+          "null_mean_ba": 0.6307129937783555,
+          "oracle_ba": 0.6247604388307906,
+          "singletons": 10
+        },
+        {
+          "cells": 60,
+          "cells_le5": 27,
+          "excess_pp": -0.4501489997933257,
+          "increment_pp": 3.1346673306472304,
+          "max_cell": 100,
+          "name": "JOINT-EXCESS",
+          "null_increment_pp": 3.584816330440556,
+          "null_mean_ba": 0.6307936112649289,
+          "oracle_ba": 0.6262921212669956,
+          "singletons": 2
+        },
+        {
+          "cells": 62,
+          "cells_le5": 24,
+          "excess_pp": -0.5247238100411012,
+          "increment_pp": 3.2968898546787995,
+          "max_cell": 51,
+          "name": "JOINT-LAG-EXCESS",
+          "null_increment_pp": 3.8216136647199006,
+          "null_mean_ba": 0.6331615846077223,
+          "oracle_ba": 0.6279143465073114,
+          "singletons": 4
+        }
+      ],
+      "split": "DEV"
+    },
+    {
+      "asset": "ETH",
+      "classes": [
+        365,
+        330
+      ],
+      "count_oracle": 0.5679327521793275,
+      "hi": 2022,
+      "lo": 2020,
+      "n": 695,
+      "results": [
+        {
+          "cells": 8,
+          "cells_le5": 0,
+          "excess_pp": 0,
+          "increment_pp": 0,
+          "max_cell": 242,
+          "name": "COUNT",
+          "null_increment_pp": 0,
+          "null_mean_ba": 0.5679327521793275,
+          "oracle_ba": 0.5679327521793275,
+          "singletons": 0
+        },
+        {
+          "cells": 32,
+          "cells_le5": 9,
+          "excess_pp": 1.8280912958673357,
+          "increment_pp": 4.595267745952677,
+          "max_cell": 94,
+          "name": "PEER-RANGE",
+          "null_increment_pp": 2.7671764500853415,
+          "null_mean_ba": 0.5956045166801809,
+          "oracle_ba": 0.6138854296388543,
+          "singletons": 3
+        },
+        {
+          "cells": 29,
+          "cells_le5": 10,
+          "excess_pp": -0.4314946569829216,
+          "increment_pp": 1.8721461187214612,
+          "max_cell": 115,
+          "name": "PEER-ABS",
+          "null_increment_pp": 2.303640775704383,
+          "null_mean_ba": 0.5909691599363713,
+          "oracle_ba": 0.5866542133665421,
+          "singletons": 5
+        },
+        {
+          "cells": 31,
+          "cells_le5": 7,
+          "excess_pp": -0.2307359703733924,
+          "increment_pp": 2.5508509755085096,
+          "max_cell": 78,
+          "name": "PEER-EXCESS",
+          "null_increment_pp": 2.781586945881902,
+          "null_mean_ba": 0.5957486216381466,
+          "oracle_ba": 0.5934412619344126,
+          "singletons": 0
+        },
+        {
+          "cells": 32,
+          "cells_le5": 9,
+          "excess_pp": 0.10975972880418951,
+          "increment_pp": 3.00747198007472,
+          "max_cell": 92,
+          "name": "LAG-RANGE",
+          "null_increment_pp": 2.8977122512705304,
+          "null_mean_ba": 0.5969098746920328,
+          "oracle_ba": 0.5980074719800748,
+          "singletons": 2
+        },
+        {
+          "cells": 32,
+          "cells_le5": 9,
+          "excess_pp": -0.4151109784132797,
+          "increment_pp": 2.4802822748028226,
+          "max_cell": 73,
+          "name": "LAG-EXCESS",
+          "null_increment_pp": 2.8953932532161026,
+          "null_mean_ba": 0.5968866847114885,
+          "oracle_ba": 0.5927355749273557,
+          "singletons": 2
+        },
+        {
+          "cells": 16,
+          "cells_le5": 1,
+          "excess_pp": 1.0484244905010347,
+          "increment_pp": 2.220838522208385,
+          "max_cell": 133,
+          "name": "OWN-RANGE",
+          "null_increment_pp": 1.1724140317073504,
+          "null_mean_ba": 0.5796568924964011,
+          "oracle_ba": 0.5901411374014114,
+          "singletons": 0
+        },
+        {
+          "cells": 15,
+          "cells_le5": 3,
+          "excess_pp": 1.111747517154891,
+          "increment_pp": 1.9738480697384806,
+          "max_cell": 153,
+          "name": "OWN-ABS",
+          "null_increment_pp": 0.8621005525835896,
+          "null_mean_ba": 0.5765537577051634,
+          "oracle_ba": 0.5876712328767123,
+          "singletons": 0
+        },
+        {
+          "cells": 53,
+          "cells_le5": 24,
+          "excess_pp": 2.4423040824841604,
+          "increment_pp": 6.888750518887505,
+          "max_cell": 87,
+          "name": "JOINT-RANGE",
+          "null_increment_pp": 4.4464464364033445,
+          "null_mean_ba": 0.612397216543361,
+          "oracle_ba": 0.6368202573682026,
+          "singletons": 8
+        },
+        {
+          "cells": 55,
+          "cells_le5": 24,
+          "excess_pp": 0.4336478808138351,
+          "increment_pp": 5.209630552096305,
+          "max_cell": 68,
+          "name": "JOINT-EXCESS",
+          "null_increment_pp": 4.7759826712824704,
+          "null_mean_ba": 0.6156925788921522,
+          "oracle_ba": 0.6200290577002906,
+          "singletons": 8
+        },
+        {
+          "cells": 59,
+          "cells_le5": 25,
+          "excess_pp": 0.5440813506946497,
+          "increment_pp": 5.869655458696554,
+          "max_cell": 52,
+          "name": "JOINT-LAG-EXCESS",
+          "null_increment_pp": 5.325574108001905,
+          "null_mean_ba": 0.6211884932593466,
+          "oracle_ba": 0.626629306766293,
+          "singletons": 7
+        }
+      ],
+      "split": "TRAIN"
+    },
+    {
+      "asset": "ETH",
+      "classes": [
+        329,
+        402
+      ],
+      "count_oracle": 0.5868378472379743,
+      "hi": 2022,
+      "lo": 2020,
+      "n": 731,
+      "results": [
+        {
+          "cells": 8,
+          "cells_le5": 0,
+          "excess_pp": 0,
+          "increment_pp": 0,
+          "max_cell": 267,
+          "name": "COUNT",
+          "null_increment_pp": 0,
+          "null_mean_ba": 0.5868378472379743,
+          "oracle_ba": 0.5868378472379743,
+          "singletons": 0
+        },
+        {
+          "cells": 31,
+          "cells_le5": 8,
+          "excess_pp": -0.7840081664581096,
+          "increment_pp": 0.952683391552874,
+          "max_cell": 86,
+          "name": "PEER-RANGE",
+          "null_increment_pp": 1.7366915580109836,
+          "null_mean_ba": 0.6042047628180841,
+          "oracle_ba": 0.596364681153503,
+          "singletons": 0
+        },
+        {
+          "cells": 31,
+          "cells_le5": 11,
+          "excess_pp": 0.7803327809605878,
+          "increment_pp": 2.3491962679006186,
+          "max_cell": 100,
+          "name": "PEER-ABS",
+          "null_increment_pp": 1.5688634869400309,
+          "null_mean_ba": 0.6025264821073746,
+          "oracle_ba": 0.6103298099169805,
+          "singletons": 2
+        },
+        {
+          "cells": 31,
+          "cells_le5": 6,
+          "excess_pp": -0.0049881190704591,
+          "increment_pp": 1.6724886207261564,
+          "max_cell": 115,
+          "name": "PEER-EXCESS",
+          "null_increment_pp": 1.6774767397966155,
+          "null_mean_ba": 0.6036126146359404,
+          "oracle_ba": 0.6035627334452358,
+          "singletons": 2
+        },
+        {
+          "cells": 32,
+          "cells_le5": 5,
+          "excess_pp": -0.7245306439892384,
+          "increment_pp": 1.0241346459193394,
+          "max_cell": 82,
+          "name": "LAG-RANGE",
+          "null_increment_pp": 1.748665289908578,
+          "null_mean_ba": 0.6043245001370601,
+          "oracle_ba": 0.5970791936971677,
+          "singletons": 1
+        },
+        {
+          "cells": 32,
+          "cells_le5": 8,
+          "excess_pp": -0.41768927764124864,
+          "increment_pp": 1.2985981944381437,
+          "max_cell": 84,
+          "name": "LAG-EXCESS",
+          "null_increment_pp": 1.7162874720793924,
+          "null_mean_ba": 0.6040007219587682,
+          "oracle_ba": 0.5998238291823557,
+          "singletons": 0
+        },
+        {
+          "cells": 16,
+          "cells_le5": 1,
+          "excess_pp": -0.3126473546756896,
+          "increment_pp": 0.1795732583284187,
+          "max_cell": 139,
+          "name": "OWN-RANGE",
+          "null_increment_pp": 0.4922206130041083,
+          "null_mean_ba": 0.5917600533680153,
+          "oracle_ba": 0.5886335798212584,
+          "singletons": 1
+        },
+        {
+          "cells": 15,
+          "cells_le5": 3,
+          "excess_pp": -0.3859089143115192,
+          "increment_pp": 0,
+          "max_cell": 174,
+          "name": "OWN-ABS",
+          "null_increment_pp": 0.3859089143115192,
+          "null_mean_ba": 0.5906969363810894,
+          "oracle_ba": 0.5868378472379743,
+          "singletons": 0
+        },
+        {
+          "cells": 54,
+          "cells_le5": 22,
+          "excess_pp": -0.7397895627153706,
+          "increment_pp": 2.667891545312949,
+          "max_cell": 82,
+          "name": "JOINT-RANGE",
+          "null_increment_pp": 3.4076811080283194,
+          "null_mean_ba": 0.6209146583182574,
+          "oracle_ba": 0.6135167626911038,
+          "singletons": 5
+        },
+        {
+          "cells": 57,
+          "cells_le5": 25,
+          "excess_pp": -0.10580852068882823,
+          "increment_pp": 3.5237944018509277,
+          "max_cell": 100,
+          "name": "JOINT-EXCESS",
+          "null_increment_pp": 3.6296029225397564,
+          "null_mean_ba": 0.6231338764633718,
+          "oracle_ba": 0.6220757912564835,
+          "singletons": 8
+        },
+        {
+          "cells": 61,
+          "cells_le5": 25,
+          "excess_pp": -1.181369673167678,
+          "increment_pp": 2.6807452101196145,
+          "max_cell": 52,
+          "name": "JOINT-LAG-EXCESS",
+          "null_increment_pp": 3.8621148832872922,
+          "null_mean_ba": 0.6254589960708472,
+          "oracle_ba": 0.6136452993391704,
+          "singletons": 7
+        }
+      ],
+      "split": "DEV"
+    },
+    {
+      "asset": "XRP",
+      "classes": [
+        372,
+        323
+      ],
+      "count_oracle": 0.5878607809847198,
+      "hi": 2022,
+      "lo": 2020,
+      "n": 695,
+      "results": [
+        {
+          "cells": 8,
+          "cells_le5": 0,
+          "excess_pp": 0,
+          "increment_pp": 0,
+          "max_cell": 242,
+          "name": "COUNT",
+          "null_increment_pp": 0,
+          "null_mean_ba": 0.5878607809847198,
+          "oracle_ba": 0.5878607809847198,
+          "singletons": 0
+        },
+        {
+          "cells": 31,
+          "cells_le5": 6,
+          "excess_pp": 1.2853082778423797,
+          "increment_pp": 3.591997070475049,
+          "max_cell": 98,
+          "name": "PEER-RANGE",
+          "null_increment_pp": 2.3066887926326696,
+          "null_mean_ba": 0.6109276689110466,
+          "oracle_ba": 0.6237807516894703,
+          "singletons": 1
+        },
+        {
+          "cells": 30,
+          "cells_le5": 10,
+          "excess_pp": -0.3139734315935221,
+          "increment_pp": 1.7473118279569892,
+          "max_cell": 113,
+          "name": "PEER-ABS",
+          "null_increment_pp": 2.061285259550511,
+          "null_mean_ba": 0.608473633580225,
+          "oracle_ba": 0.6053338992642897,
+          "singletons": 2
+        },
+        {
+          "cells": 32,
+          "cells_le5": 6,
+          "excess_pp": -0.46046986933660927,
+          "increment_pp": 2.065231865241852,
+          "max_cell": 85,
+          "name": "PEER-EXCESS",
+          "null_increment_pp": 2.525701734578462,
+          "null_mean_ba": 0.6131177983305045,
+          "oracle_ba": 0.6085130996371384,
+          "singletons": 0
+        },
+        {
+          "cells": 32,
+          "cells_le5": 6,
+          "excess_pp": 0.2651998618181966,
+          "increment_pp": 2.8067678684376975,
+          "max_cell": 102,
+          "name": "LAG-RANGE",
+          "null_increment_pp": 2.541568006619501,
+          "null_mean_ba": 0.6132764610509148,
+          "oracle_ba": 0.6159284596690968,
+          "singletons": 0
+        },
+        {
+          "cells": 32,
+          "cells_le5": 6,
+          "excess_pp": 0.13754906444112325,
+          "increment_pp": 2.7077299510636172,
+          "max_cell": 84,
+          "name": "LAG-EXCESS",
+          "null_increment_pp": 2.570180886622494,
+          "null_mean_ba": 0.6135625898509448,
+          "oracle_ba": 0.614938080495356,
+          "singletons": 0
+        },
+        {
+          "cells": 16,
+          "cells_le5": 0,
+          "excess_pp": -0.15813938221340798,
+          "increment_pp": 0.8638769599520624,
+          "max_cell": 131,
+          "name": "OWN-RANGE",
+          "null_increment_pp": 1.0220163421654704,
+          "null_mean_ba": 0.5980809444063746,
+          "oracle_ba": 0.5964995505842405,
+          "singletons": 0
+        },
+        {
+          "cells": 15,
+          "cells_le5": 0,
+          "excess_pp": 0.8860130762078166,
+          "increment_pp": 1.6786510869203368,
+          "max_cell": 165,
+          "name": "OWN-ABS",
+          "null_increment_pp": 0.7926380107125205,
+          "null_mean_ba": 0.595787161091845,
+          "oracle_ba": 0.6046472918539232,
+          "singletons": 0
+        },
+        {
+          "cells": 58,
+          "cells_le5": 27,
+          "excess_pp": 1.0962234457925986,
+          "increment_pp": 5.306851093578348,
+          "max_cell": 87,
+          "name": "JOINT-RANGE",
+          "null_increment_pp": 4.210627647785749,
+          "null_mean_ba": 0.6299670574625773,
+          "oracle_ba": 0.6409292919205033,
+          "singletons": 9
+        },
+        {
+          "cells": 63,
+          "cells_le5": 29,
+          "excess_pp": 0.12035618384738599,
+          "increment_pp": 4.7255234861346915,
+          "max_cell": 68,
+          "name": "JOINT-EXCESS",
+          "null_increment_pp": 4.605167302287306,
+          "null_mean_ba": 0.6339124540075929,
+          "oracle_ba": 0.6351160158460668,
+          "singletons": 7
+        },
+        {
+          "cells": 64,
+          "cells_le5": 27,
+          "excess_pp": -0.16650870564769155,
+          "increment_pp": 4.700555943939546,
+          "max_cell": 55,
+          "name": "JOINT-LAG-EXCESS",
+          "null_increment_pp": 4.8670646495872365,
+          "null_mean_ba": 0.6365314274805922,
+          "oracle_ba": 0.6348663404241153,
+          "singletons": 5
+        }
+      ],
+      "split": "TRAIN"
+    },
+    {
+      "asset": "XRP",
+      "classes": [
+        345,
+        386
+      ],
+      "count_oracle": 0.5827814072238492,
+      "hi": 2022,
+      "lo": 2020,
+      "n": 731,
+      "results": [
+        {
+          "cells": 8,
+          "cells_le5": 0,
+          "excess_pp": 0,
+          "increment_pp": 0,
+          "max_cell": 267,
+          "name": "COUNT",
+          "null_increment_pp": 0,
+          "null_mean_ba": 0.5827814072238492,
+          "oracle_ba": 0.5827814072238492,
+          "singletons": 0
+        },
+        {
+          "cells": 32,
+          "cells_le5": 8,
+          "excess_pp": -1.4678287605771594,
+          "increment_pp": 0.32064278741458285,
+          "max_cell": 91,
+          "name": "PEER-RANGE",
+          "null_increment_pp": 1.7884715479917423,
+          "null_mean_ba": 0.6006661227037666,
+          "oracle_ba": 0.585987835097995,
+          "singletons": 0
+        },
+        {
+          "cells": 31,
+          "cells_le5": 8,
+          "excess_pp": 0.1328954251781518,
+          "increment_pp": 1.7620334910265074,
+          "max_cell": 108,
+          "name": "PEER-ABS",
+          "null_increment_pp": 1.6291380658483556,
+          "null_mean_ba": 0.5990727878823328,
+          "oracle_ba": 0.6004017421341142,
+          "singletons": 3
+        },
+        {
+          "cells": 32,
+          "cells_le5": 4,
+          "excess_pp": -0.48343000609040826,
+          "increment_pp": 1.4222422467522715,
+          "max_cell": 115,
+          "name": "PEER-EXCESS",
+          "null_increment_pp": 1.9056722528426797,
+          "null_mean_ba": 0.601838129752276,
+          "oracle_ba": 0.5970038296913719,
+          "singletons": 0
+        },
+        {
+          "cells": 32,
+          "cells_le5": 3,
+          "excess_pp": 0.10916304942853002,
+          "increment_pp": 1.9929413531576181,
+          "max_cell": 84,
+          "name": "LAG-RANGE",
+          "null_increment_pp": 1.8837783037290883,
+          "null_mean_ba": 0.6016191902611401,
+          "oracle_ba": 0.6027108207554254,
+          "singletons": 0
+        },
+        {
+          "cells": 32,
+          "cells_le5": 4,
+          "excess_pp": -0.43095431616949054,
+          "increment_pp": 1.4222422467522715,
+          "max_cell": 81,
+          "name": "LAG-EXCESS",
+          "null_increment_pp": 1.853196562921762,
+          "null_mean_ba": 0.6013133728530669,
+          "oracle_ba": 0.5970038296913719,
+          "singletons": 0
+        },
+        {
+          "cells": 16,
+          "cells_le5": 0,
+          "excess_pp": -0.2569351110221875,
+          "increment_pp": 0.2962378914169858,
+          "max_cell": 142,
+          "name": "OWN-RANGE",
+          "null_increment_pp": 0.5531730024391733,
+          "null_mean_ba": 0.588313137248241,
+          "oracle_ba": 0.585743786138019,
+          "singletons": 0
+        },
+        {
+          "cells": 16,
+          "cells_le5": 1,
+          "excess_pp": 0.21468491603911505,
+          "increment_pp": 0.7400315386348276,
+          "max_cell": 144,
+          "name": "OWN-ABS",
+          "null_increment_pp": 0.5253466225957126,
+          "null_mean_ba": 0.5880348734498063,
+          "oracle_ba": 0.5901817226101975,
+          "singletons": 0
+        },
+        {
+          "cells": 63,
+          "cells_le5": 31,
+          "excess_pp": -0.6593715710540562,
+          "increment_pp": 3.3333333333333335,
+          "max_cell": 82,
+          "name": "JOINT-RANGE",
+          "null_increment_pp": 3.9927049043873897,
+          "null_mean_ba": 0.6227084562677231,
+          "oracle_ba": 0.6161147405571825,
+          "singletons": 8
+        },
+        {
+          "cells": 64,
+          "cells_le5": 34,
+          "excess_pp": 0.9155412348446067,
+          "increment_pp": 5.017271157167531,
+          "max_cell": 100,
+          "name": "JOINT-EXCESS",
+          "null_increment_pp": 4.1017299223229235,
+          "null_mean_ba": 0.6237987064470785,
+          "oracle_ba": 0.6329541187955245,
+          "singletons": 7
+        },
+        {
+          "cells": 62,
+          "cells_le5": 24,
+          "excess_pp": -1.1592810501329063,
+          "increment_pp": 2.929338439588496,
+          "max_cell": 50,
+          "name": "JOINT-LAG-EXCESS",
+          "null_increment_pp": 4.088619489721402,
+          "null_mean_ba": 0.6236676021210632,
+          "oracle_ba": 0.6120747916197342,
+          "singletons": 4
+        }
+      ],
+      "split": "DEV"
+    },
+    {
+      "asset": "LTC",
+      "classes": [
+        371,
+        324
+      ],
+      "count_oracle": 0.5715783168613358,
+      "hi": 2022,
+      "lo": 2020,
+      "n": 695,
+      "results": [
+        {
+          "cells": 8,
+          "cells_le5": 0,
+          "excess_pp": 0,
+          "increment_pp": 0,
+          "max_cell": 242,
+          "name": "COUNT",
+          "null_increment_pp": 0,
+          "null_mean_ba": 0.5715783168613358,
+          "oracle_ba": 0.5715783168613358,
+          "singletons": 0
+        },
+        {
+          "cells": 30,
+          "cells_le5": 5,
+          "excess_pp": 1.7127526768163137,
+          "increment_pp": 4.0493660776679645,
+          "max_cell": 91,
+          "name": "PEER-RANGE",
+          "null_increment_pp": 2.336613400851651,
+          "null_mean_ba": 0.5949444508698523,
+          "oracle_ba": 0.6120719776380154,
+          "singletons": 1
+        },
+        {
+          "cells": 31,
+          "cells_le5": 10,
+          "excess_pp": 1.2813993067180138,
+          "increment_pp": 3.410452231206948,
+          "max_cell": 114,
+          "name": "PEER-ABS",
+          "null_increment_pp": 2.1290529244889345,
+          "null_mean_ba": 0.592868846106225,
+          "oracle_ba": 0.6056828391734053,
+          "singletons": 6
+        },
+        {
+          "cells": 31,
+          "cells_le5": 4,
+          "excess_pp": -0.3956749013484879,
+          "increment_pp": 2.129712821536721,
+          "max_cell": 80,
+          "name": "PEER-EXCESS",
+          "null_increment_pp": 2.525387722885209,
+          "null_mean_ba": 0.5968321940901878,
+          "oracle_ba": 0.592875445076703,
+          "singletons": 0
+        },
+        {
+          "cells": 32,
+          "cells_le5": 7,
+          "excess_pp": 0.17524605764393425,
+          "increment_pp": 2.8127183787561147,
+          "max_cell": 95,
+          "name": "LAG-RANGE",
+          "null_increment_pp": 2.63747232111218,
+          "null_mean_ba": 0.5979530400724575,
+          "oracle_ba": 0.5997055006488968,
+          "singletons": 0
+        },
+        {
+          "cells": 32,
+          "cells_le5": 6,
+          "excess_pp": -0.46343576379218215,
+          "increment_pp": 2.1430235266713256,
+          "max_cell": 73,
+          "name": "LAG-EXCESS",
+          "null_increment_pp": 2.6064592904635075,
+          "null_mean_ba": 0.5976429097659708,
+          "oracle_ba": 0.593008552128049,
+          "singletons": 0
+        },
+        {
+          "cells": 16,
+          "cells_le5": 1,
+          "excess_pp": -0.3478567196180661,
+          "increment_pp": 0.61312435526272,
+          "max_cell": 134,
+          "name": "OWN-RANGE",
+          "null_increment_pp": 0.9609810748807861,
+          "null_mean_ba": 0.5811881276101436,
+          "oracle_ba": 0.5777095604139629,
+          "singletons": 0
+        },
+        {
+          "cells": 16,
+          "cells_le5": 2,
+          "excess_pp": -0.5021452689177709,
+          "increment_pp": 0.3323516688296563,
+          "max_cell": 150,
+          "name": "OWN-ABS",
+          "null_increment_pp": 0.8344969377474272,
+          "null_mean_ba": 0.57992328623881,
+          "oracle_ba": 0.5749018335496323,
+          "singletons": 0
+        },
+        {
+          "cells": 56,
+          "cells_le5": 27,
+          "excess_pp": 2.43644667733117,
+          "increment_pp": 6.870403647133207,
+          "max_cell": 87,
+          "name": "JOINT-RANGE",
+          "null_increment_pp": 4.433956969802037,
+          "null_mean_ba": 0.6159178865593561,
+          "oracle_ba": 0.6402823533326678,
+          "singletons": 7
+        },
+        {
+          "cells": 59,
+          "cells_le5": 28,
+          "excess_pp": 0.44669112268525285,
+          "increment_pp": 5.162473794549266,
+          "max_cell": 68,
+          "name": "JOINT-EXCESS",
+          "null_increment_pp": 4.715782671864013,
+          "null_mean_ba": 0.6187361435799759,
+          "oracle_ba": 0.6232030548068284,
+          "singletons": 4
+        },
+        {
+          "cells": 62,
+          "cells_le5": 29,
+          "excess_pp": -0.031687238555448444,
+          "increment_pp": 5.105903297727197,
+          "max_cell": 50,
+          "name": "JOINT-LAG-EXCESS",
+          "null_increment_pp": 5.137590536282645,
+          "null_mean_ba": 0.6229542222241622,
+          "oracle_ba": 0.6226373498386077,
+          "singletons": 4
+        }
+      ],
+      "split": "TRAIN"
+    },
+    {
+      "asset": "LTC",
+      "classes": [
+        345,
+        386
+      ],
+      "count_oracle": 0.5471014492753623,
+      "hi": 2022,
+      "lo": 2020,
+      "n": 731,
+      "results": [
+        {
+          "cells": 8,
+          "cells_le5": 0,
+          "excess_pp": 0,
+          "increment_pp": 0,
+          "max_cell": 267,
+          "name": "COUNT",
+          "null_increment_pp": 0,
+          "null_mean_ba": 0.5471014492753623,
+          "oracle_ba": 0.5471014492753623,
+          "singletons": 0
+        },
+        {
+          "cells": 32,
+          "cells_le5": 9,
+          "excess_pp": 1.197639194131662,
+          "increment_pp": 4.237440865059698,
+          "max_cell": 90,
+          "name": "PEER-RANGE",
+          "null_increment_pp": 3.0398016709280364,
+          "null_mean_ba": 0.5774994659846426,
+          "oracle_ba": 0.5894758579259592,
+          "singletons": 2
+        },
+        {
+          "cells": 30,
+          "cells_le5": 10,
+          "excess_pp": 0.5444520482485173,
+          "increment_pp": 3.262746864909514,
+          "max_cell": 99,
+          "name": "PEER-ABS",
+          "null_increment_pp": 2.718294816660997,
+          "null_mean_ba": 0.5742843974419722,
+          "oracle_ba": 0.5797289179244575,
+          "singletons": 3
+        },
+        {
+          "cells": 32,
+          "cells_le5": 9,
+          "excess_pp": 0.1325723241327808,
+          "increment_pp": 3.2781407223849217,
+          "max_cell": 113,
+          "name": "PEER-EXCESS",
+          "null_increment_pp": 3.145568398252141,
+          "null_mean_ba": 0.5785571332578837,
+          "oracle_ba": 0.5798828564992116,
+          "singletons": 0
+        },
+        {
+          "cells": 32,
+          "cells_le5": 7,
+          "excess_pp": 0.43611884704562576,
+          "increment_pp": 3.560111136141774,
+          "max_cell": 83,
+          "name": "LAG-RANGE",
+          "null_increment_pp": 3.123992289096148,
+          "null_mean_ba": 0.5783413721663238,
+          "oracle_ba": 0.58270256063678,
+          "singletons": 1
+        },
+        {
+          "cells": 32,
+          "cells_le5": 7,
+          "excess_pp": -0.15361485350082973,
+          "increment_pp": 2.96500713373883,
+          "max_cell": 74,
+          "name": "LAG-EXCESS",
+          "null_increment_pp": 3.11862198723966,
+          "null_mean_ba": 0.5782876691477589,
+          "oracle_ba": 0.5767515206127506,
+          "singletons": 0
+        },
+        {
+          "cells": 16,
+          "cells_le5": 1,
+          "excess_pp": -0.2491315402690995,
+          "increment_pp": 0.9119921904332807,
+          "max_cell": 141,
+          "name": "OWN-RANGE",
+          "null_increment_pp": 1.1611237307023803,
+          "null_mean_ba": 0.5587126865823862,
+          "oracle_ba": 0.5562213711796952,
+          "singletons": 0
+        },
+        {
+          "cells": 16,
+          "cells_le5": 3,
+          "excess_pp": 0.13055401490819507,
+          "increment_pp": 1.226252158894646,
+          "max_cell": 168,
+          "name": "OWN-ABS",
+          "null_increment_pp": 1.0956981439864508,
+          "null_mean_ba": 0.5580584307152269,
+          "oracle_ba": 0.5593639708643088,
+          "singletons": 0
+        },
+        {
+          "cells": 59,
+          "cells_le5": 28,
+          "excess_pp": 1.0242290593601089,
+          "increment_pp": 6.4470226026882935,
+          "max_cell": 82,
+          "name": "JOINT-RANGE",
+          "null_increment_pp": 5.422793543328185,
+          "null_mean_ba": 0.6013293847086442,
+          "oracle_ba": 0.6115716753022452,
+          "singletons": 11
+        },
+        {
+          "cells": 60,
+          "cells_le5": 32,
+          "excess_pp": -0.6941023533253794,
+          "increment_pp": 4.78636329503642,
+          "max_cell": 100,
+          "name": "JOINT-EXCESS",
+          "null_increment_pp": 5.4804656483617995,
+          "null_mean_ba": 0.6019061057589803,
+          "oracle_ba": 0.5949650822257265,
+          "singletons": 6
+        },
+        {
+          "cells": 62,
+          "cells_le5": 25,
+          "excess_pp": -0.06156627129965971,
+          "increment_pp": 5.89059097394308,
+          "max_cell": 48,
+          "name": "JOINT-LAG-EXCESS",
+          "null_increment_pp": 5.9521572452427405,
+          "null_mean_ba": 0.6066230217277897,
+          "oracle_ba": 0.6060073590147931,
+          "singletons": 8
+        }
+      ],
+      "split": "DEV"
+    }
+  ]
+}
