@@ -38,10 +38,11 @@ function possibleFields(length,mode){
   if(mode==="FIX4")return length===4?allPairs:[];
   if(mode==="UNIT")return length>=6?allPairs:[];
   if(mode==="CLOCK")return allPairs;
+  if(mode==="ONE")return length===3||length===8?allPairs:[0,8];
   if(mode==="OWN")return length===8?allPairs:[0,8];
   throw Error("mode")
 }
-let supports=["OWN","OWN","UNIT","FIX4","CLOCK","OWN"].map(mode=>new Set(Array.from({length:6},(_,i)=>i+3).flatMap(n=>possibleFields(n,mode).flatMap(k=>[9*(n-3)+k,54+9*(n-3)+k]))));
+let supports=["OWN","ONE","UNIT","FIX4","CLOCK","OWN"].map(mode=>new Set(Array.from({length:6},(_,i)=>i+3).flatMap(n=>possibleFields(n,mode).flatMap(k=>[9*(n-3)+k,54+9*(n-3)+k]))));
 let trigger_checks=0,cap_only=0;
 for(let u=0;u<3**8;u++){let w=[],k=u;for(let j=0;j<8;j++){w.push(k%3-1);k=Math.floor(k/3)}
  let z=all(w);for(let j=0;j<5;j++)for(let q of z[j].states)if(q[0]){A(supports[j].has(9*(q[0]-3)+q[1]),"fixture envelope");trigger_checks++}
