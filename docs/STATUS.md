@@ -1251,6 +1251,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Identifiabilité du rapport étendue-volume](../research/glass_ceiling/20261228_range_volume_ratio_pairing_identity/REPORT.md) : 12 870 histogrammes/115830 comparaisons et invariances,2508/18225 groupes ambigus à marges complètes et paire actuelle fixées, 8/8 cellules R,V,Q réalisables. Contre-exemple médiane rapport2 vs1,5. Diagnostic synthétique, pas de gain marché ; **220 lots/7130 ajustements,1330 rapports lus** inchangés.
 
+- [Étendue par unité de volume H+1](../results/experiments/20261228_h1_range_per_volume_grammar/REPORT.md) : 16 évaluations,4096 fixtures. Six variantes exact LAST54,907/57,060 %, JOINT4/10 changements et−2 nettes chacune, RATIO655/674 symboles vs ROT et587/579 vs LAG, aucun transport. **221 lots,7146 ajustements (77 H+1,144 autres),968 synthétiques précédents,1330 rapports lus.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
