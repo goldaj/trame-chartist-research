@@ -1673,6 +1673,11 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [64 évaluations,4096 fixtures,28672 contrôles](../results/experiments/20261228_world_d1_three_day_trajectory_quotient/REPORT.md). **4096→960 (trajectoires)→512 (comptes par jour)**, BTC TRAIN326→227→212, DEV inconnues218→129→104; ROT95/731 distinct. TRAJ53,293/DAY53,195 vsCOUNT59,011−42 nettes ; 2019 TRAJ56,626 vs51,968 borne+.203→53,293. Prior égaux/orbitaux BA identiques, NLL différentes. Pas de transport. **289 lots,9915 évaluations (103 H+1,186 autres),17786 candidats internes,968 précédents,1810 rapports.** Réserve fermée.
 
+
+### 28 décembre 2026 · Invariance de décision, prior masse égale (synthétique)
+
+- [1 568 000 comparaisons,4 328 088 contrôles](../research/glass_ceiling/20261228_equal_mass_prior_decision_invariance/REPORT.md). **Décision signe strict A+αB**, A entier (M entier), B=N0−N1. max(α,β)|B|<1 garantit même décision dans toute cellule; 1179518 cas sûrs, 2790 bascules hors borne. TRAJ-EQ/ORBIT garantie déséquilibre≤170, DAY≤37, nominal/légal phases≤10; vérifier masses TRAIN. EQUALCELL masse totale différente hors théorème. **289 lots,9915 évaluations,1810 rapports inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
