@@ -4183,3 +4183,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Inventaire historique supplémentaire 041](../research/glass_ceiling/historical_report_inventory_20261228/batch_041.md) : 20 textes lus intégralement SHA conformes. FRUSTRATED-CLOCK minimum31 impossible24, HALL-EXPIRY et FORMCUBE-OPEN viabilité causale, HARMONIC-QUOTIENT contenu à frontière fixe, JOINT-ROUTE identité bornée réfutée longueur11, JOINCERT même cadence à origines distinctes, IDLE-GAP-CROSS temps du silence. **378 lots,14 830 évaluations,2 841 rapports,5 533 historiques supplémentaires restant.** Aucun nouveau fit ni réserve.
+
+
+- [Dominance robuste aux ex æquo H+1](../results/experiments/20261228_h1_dominance_tie_robust_clock/REPORT.md) : 18 évaluations,16 807 fixtures,1 542 ROBUST≠COARSE,328 préfixes robustes,deux replays exacts. 8 725 TRAIN/1 429+1 429 DEV. ROBUST/COARSE/EXACT/SIGN/FIX4 exact LAST55,091/56,902 % malgré codes distincts 589/663 COARSE et572/604 EXACT ; aucun changement directionnel utile. **379 lots,14 848 évaluations (136 H1,243 J1/autres),2 841 rapports,5 533 historiques supplémentaires restant.** Aucune promotion ni réserve.
