@@ -138,3 +138,5 @@ Snapshot `2e8db81b333f3fc7afa33aa2eb24cf7d0d4778a4`. 1971 liens REPORT.md explic
 - 28 décembre 08 h 24 : lot [097](batch_097.md), 20 lus, 0 indisponible/exclu. 31 chemins restent à contrôler. Prochain : positions 1941–1960 dans [queue.json](queue.json).
 
 - 28 décembre 08 h 39 : lot [098](batch_098.md), 20 lus, 0 indisponible/exclu. 11 chemins restent à contrôler. Prochain : positions 1961–1971 dans [queue.json](queue.json).
+
+- 28 décembre 08 h 44 : lot [099](batch_099.md), 11 lus, 0 indisponible/exclu. **File terminée : 1 971/1 971 chemins historiques indexés étudiés, +50 rapports de reprise étudiés séparément = 2 021.** [Synthèse](SYNTHESIS.md). Périmètre des liens explicites initialement recensés, pas encore tous les chemins du dépôt.
