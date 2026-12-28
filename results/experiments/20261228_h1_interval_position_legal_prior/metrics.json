@@ -1,0 +1,550 @@
+{
+  "fixtures": 8748,
+  "hashes": {
+    "2018-01": "007da2f49530adc43801bb53ea8965a80b2ec1e8cd6bd140a719bc86e8233d31",
+    "2018-02": "ebbca787208c4243d878d4e07c41ac4556ea3e5f58fa42bfc12672482a2e27be",
+    "2018-03": "74b794d2f2221925d3f62094b67de75989acd02a9094a027d7e69e253e35de0d",
+    "2018-04": "4922175b5b1702a71f4a15753ffe638d163f737c5878f7a9d2fe8923112d28d4",
+    "2018-05": "f8cd754629a336a713d871d752b9cd574d7871d8991c61d2ae4d73a7c205b5b9",
+    "2018-06": "cbbfcf080e1476ee9d88694774363b3b4ef428dec42e31102ca64ea3c5b4c31a",
+    "2018-07": "04a693658b7e06e172afebf06f31444c853688a0dd93193a05913c52f40d50fe",
+    "2018-08": "44512d29913715dbe653215516c27f162e7417f81450d0a96f3a47eeb6ff091b",
+    "2018-09": "262158769c85b18d66631cd40c3226fcedb4cdf5e1033b967f79f3d542d4da77",
+    "2018-10": "afe267689c5e5fe8dc683054a181439ffa6fb6730b26336bd9a3d48b5ed8d025",
+    "2018-11": "26956a649a77f091cf508f07c6c2640f3c640b78bf9730ae4aabef67a2d941da",
+    "2018-12": "a0cf4660c1a27fb54e7418bc72b32dcf226f91fee1b20d4af1e128a01bddfc15",
+    "2019-08": "221616f07d96e6a377e2e45422ede816bef930b075652a043e9f7523b99fb121",
+    "2019-09": "5d8dd5bac7ca82534f7de3f4303922843397bb3f8db2d7882eaed4d381f6cd2d",
+    "2019-11": "5fe3f9dbb257dd5e33e3a9a0f1f8c162dea3fd08bb4dad882d5bfb78e53997fd",
+    "2019-12": "ff3a4e886c00c7b72d98a1ff74a7656996a416a27ceb50e6e33fc882a3e84d79"
+  },
+  "legal_count": 88,
+  "legal_joint": 130,
+  "train": 8749,
+  "windows": [
+    {
+      "classes": [
+        749,
+        704
+      ],
+      "n": 1453,
+      "name": "2019AugSep",
+      "results": [
+        {
+          "ba": 0.5490682652627746,
+          "balanced_nll": 0.6886583123533849,
+          "max_probability_change_vsNOM": 0,
+          "name": "LAST",
+          "raw": 0.5485203028217481,
+          "support": 2,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsNOM": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5518665038232795,
+          "balanced_nll": 0.6882980103397014,
+          "max_probability_change_vsNOM": 0,
+          "name": "COUNT-NOM",
+          "raw": 0.5512732278045424,
+          "support": 74,
+          "vsLAST": {
+            "delta": 0.0027982385605049157,
+            "flips": 232,
+            "harms": [
+              60,
+              54
+            ],
+            "lower": -0.014987702398032383,
+            "raw_delta": 0.0027529249827942187,
+            "repairs": [
+              61,
+              57
+            ]
+          },
+          "vsNOM": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5518665038232795,
+          "balanced_nll": 0.6882881727549032,
+          "max_probability_change_vsNOM": 0.001254784754984306,
+          "name": "COUNT-LEGAL",
+          "raw": 0.5512732278045424,
+          "support": 74,
+          "vsLAST": {
+            "delta": 0.0027982385605049157,
+            "flips": 232,
+            "harms": [
+              60,
+              54
+            ],
+            "lower": -0.014987702398032383,
+            "raw_delta": 0.0027529249827942187,
+            "repairs": [
+              61,
+              57
+            ]
+          },
+          "vsNOM": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5518665038232795,
+          "balanced_nll": 0.6882980408765995,
+          "max_probability_change_vsNOM": 0.000001072654307376908,
+          "name": "COUNT-EQUAL-CELL",
+          "raw": 0.5512732278045424,
+          "support": 74,
+          "vsLAST": {
+            "delta": 0.0027982385605049157,
+            "flips": 232,
+            "harms": [
+              60,
+              54
+            ],
+            "lower": -0.014987702398032383,
+            "raw_delta": 0.0027529249827942187,
+            "repairs": [
+              61,
+              57
+            ]
+          },
+          "vsNOM": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5484860495812598,
+          "balanced_nll": 0.6900942407898423,
+          "max_probability_change_vsNOM": 0,
+          "name": "JOINT-NOM",
+          "raw": 0.5478320715760495,
+          "support": 104,
+          "vsLAST": {
+            "delta": -0.0005822156815147471,
+            "flips": 285,
+            "harms": [
+              76,
+              67
+            ],
+            "lower": -0.018935989472526556,
+            "raw_delta": -0.0006882312456985547,
+            "repairs": [
+              73,
+              69
+            ]
+          },
+          "vsNOM": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5484860495812598,
+          "balanced_nll": 0.6892345774777469,
+          "max_probability_change_vsNOM": 0.020682600714959087,
+          "name": "JOINT-LEGAL",
+          "raw": 0.5478320715760495,
+          "support": 104,
+          "vsLAST": {
+            "delta": -0.0005822156815147471,
+            "flips": 285,
+            "harms": [
+              76,
+              67
+            ],
+            "lower": -0.018935989472526556,
+            "raw_delta": -0.0006882312456985547,
+            "repairs": [
+              73,
+              69
+            ]
+          },
+          "vsNOM": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5484860495812598,
+          "balanced_nll": 0.6900942994813313,
+          "max_probability_change_vsNOM": 0.0000017205458741065272,
+          "name": "JOINT-EQUAL-CELL",
+          "raw": 0.5478320715760495,
+          "support": 104,
+          "vsLAST": {
+            "delta": -0.0005822156815147471,
+            "flips": 285,
+            "harms": [
+              76,
+              67
+            ],
+            "lower": -0.018935989472526556,
+            "raw_delta": -0.0006882312456985547,
+            "repairs": [
+              73,
+              69
+            ]
+          },
+          "vsNOM": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "classes": [
+        734,
+        719
+      ],
+      "n": 1453,
+      "name": "2019NovDec",
+      "results": [
+        {
+          "ba": 0.5705974086018653,
+          "balanced_nll": 0.6832965909687934,
+          "max_probability_change_vsNOM": 0,
+          "name": "LAST",
+          "raw": 0.5705437026841018,
+          "support": 2,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsNOM": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5809290833090162,
+          "balanced_nll": 0.6815021057203621,
+          "max_probability_change_vsNOM": 0,
+          "name": "COUNT-NOM",
+          "raw": 0.5808671713695802,
+          "support": 74,
+          "vsLAST": {
+            "delta": 0.010331674707150788,
+            "flips": 231,
+            "harms": [
+              57,
+              51
+            ],
+            "lower": -0.006102205547976353,
+            "raw_delta": 0.01032346868547832,
+            "repairs": [
+              64,
+              59
+            ]
+          },
+          "vsNOM": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5809290833090162,
+          "balanced_nll": 0.6815008843461947,
+          "max_probability_change_vsNOM": 0.001254784754984306,
+          "name": "COUNT-LEGAL",
+          "raw": 0.5808671713695802,
+          "support": 74,
+          "vsLAST": {
+            "delta": 0.010331674707150788,
+            "flips": 231,
+            "harms": [
+              57,
+              51
+            ],
+            "lower": -0.006102205547976353,
+            "raw_delta": 0.01032346868547832,
+            "repairs": [
+              64,
+              59
+            ]
+          },
+          "vsNOM": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5809290833090162,
+          "balanced_nll": 0.6815021287736838,
+          "max_probability_change_vsNOM": 0.000001072654307376908,
+          "name": "COUNT-EQUAL-CELL",
+          "raw": 0.5808671713695802,
+          "support": 74,
+          "vsLAST": {
+            "delta": 0.010331674707150788,
+            "flips": 231,
+            "harms": [
+              57,
+              51
+            ],
+            "lower": -0.006102205547976353,
+            "raw_delta": 0.01032346868547832,
+            "repairs": [
+              64,
+              59
+            ]
+          },
+          "vsNOM": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5795098399608902,
+          "balanced_nll": 0.6860935123586599,
+          "max_probability_change_vsNOM": 0,
+          "name": "JOINT-NOM",
+          "raw": 0.5794907088781831,
+          "support": 104,
+          "vsLAST": {
+            "delta": 0.008912431359024985,
+            "flips": 261,
+            "harms": [
+              64,
+              60
+            ],
+            "lower": -0.009873060648801129,
+            "raw_delta": 0.008947006194081212,
+            "repairs": [
+              73,
+              64
+            ]
+          },
+          "vsNOM": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5795098399608902,
+          "balanced_nll": 0.6860520041731666,
+          "max_probability_change_vsNOM": 0.0024552938909041533,
+          "name": "JOINT-LEGAL",
+          "raw": 0.5794907088781831,
+          "support": 104,
+          "vsLAST": {
+            "delta": 0.008912431359024985,
+            "flips": 261,
+            "harms": [
+              64,
+              60
+            ],
+            "lower": -0.009873060648801129,
+            "raw_delta": 0.008947006194081212,
+            "repairs": [
+              73,
+              64
+            ]
+          },
+          "vsNOM": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5795098399608902,
+          "balanced_nll": 0.6860935448385372,
+          "max_probability_change_vsNOM": 0.0000017205458741065272,
+          "name": "JOINT-EQUAL-CELL",
+          "raw": 0.5794907088781831,
+          "support": 104,
+          "vsLAST": {
+            "delta": 0.008912431359024985,
+            "flips": 261,
+            "harms": [
+              64,
+              60
+            ],
+            "lower": -0.009873060648801129,
+            "raw_delta": 0.008947006194081212,
+            "repairs": [
+              73,
+              64
+            ]
+          },
+          "vsNOM": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
