@@ -3956,3 +3956,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [Records alternés monde J+1](../results/experiments/20261228_world_d1_peer_record_alternation_clocks/REPORT.md) : 96 évaluations,784 durées exactes, BTC TWO51,384 vsCOUNT59,011 −57 nettes, LENGTH58,664 −1 nette. Aucun transport. **322 lots,11 653 évaluations (115 H1,207 autres),2 101 rapports.**
 
 - [Relecture étendue lot 005](../research/glass_ceiling/historical_report_inventory_20261228/batch_005.md) : 100/6 353 supplémentaires, 2 121 cumulés. ACCORDAGE identité courbure locale, BISPECTRE/BISCALE inertie/standardisation et diversité des décisions, ATLAS reconstruction≠direction. 322 lots / 11 653 évaluations inchangés.
+
+- [Prior légal records alternés J+1](../results/experiments/20261228_d1_record_alternation_legal_prior/REPORT.md) :78 évaluations/replays,42/42 BA parité, enveloppes34/44/42/14/84/34, zéro bascule36/36, NLL30/36 meilleure. Aucun gain directionnel. **323 lots,11 731 évaluations (115 H1,208 autres),2 121 rapports.**
