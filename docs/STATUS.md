@@ -1281,6 +1281,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Support booléen des projections AR H+1](../research/glass_ceiling/20261228_h1_ar_boolean_decision_support/REPORT.md) : 3125 fixtures et énumération exacte décisions des modèles gelés. AR1/3/8 et BAL3/8 zéro différence vs LAST pour **tous** mots possibles, 256/256 mots8 présents TRAIN ; AR8-REV128/256 différences. Donc alias global sur alphabet, non simple manque de données ; dédupliquer direction sans dédupliquer calibration. **230 lots/7412 ajustements,1350 rapports lus** inchangés.
 
+- [Optimisation directe de BA H+1](../results/experiments/20261228_h1_direct_boolean_accuracy_training/REPORT.md) : 12 évaluations,6400 fixtures ; 625/15625 candidats entiers TRAIN donnent104/5948 signatures. TRAIN LAST56,202 %, optimum libre mot3 exact LAST, mot5 56,314 et1 différence, mot8 **58,646 % max empirique** (60/256 mots différents), pas 60 même en TRAIN. Entiers3/5 exact LAST ; LOOKUP8 DEV54,116/53,661 vs54,907/57,060,−13/−50 nettes. Objectif direct non suffisant. **231 lots,7424 ajustements/replays (83 H+1,148 autres),16 250 candidats internes séparés,968 synthétiques précédents,1350 rapports lus.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
