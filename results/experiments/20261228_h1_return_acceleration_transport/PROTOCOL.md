@@ -1,0 +1,7 @@
+# Préenregistrement : transport H+1 de la grammaire des accélérations
+
+Transport sans retouche du [lot D1](../20261228_d1_return_acceleration_grammar/REPORT.md), négatif aux dates récentes. Hypothèse indépendante d'échelle : les signes ordinaux de huit différences entre neuf log-rendements décrivent une variation de vitesse, pas directement le signe futur. Vérifier si cela ajoute de l'information à l'heure malgré le résultat J+1 négatif.
+
+- BTC/USD Bitstamp H1 natif 2018 TRAIN, DEV août-septembre et novembre-décembre 2019, mêmes origines pour les 8 bras, dix rendements passés contigus et prochaine clôture. Cible strictement positive close-to-close suivante, autres cas classe0. Archives existantes vérifiées, aucune acquisition.
+- LAST signe courant ; ACC-LAST, ACC-COUNT, ACC-TURN, ACC-JOINT, REV (huit anciens rendements inversés, dernier inchangé), LAG (une heure de retard du mot d'accélération, signe courant), SIGN-COUNT (les huit derniers signes positifs). Équations, alphabet nominal, prior équilibré concentration 4, seuil strict .5 identiques au J1. Fixtures exactes sur 3^9 suites ternaires. 8 fits,16 évaluations ; 1000 bootstrap circulaires 24 heures graines 20261228/29, métriques BA/raw/NLL, réparations et dégradations par classe, comparaison aux quatre témoins.
+- Un seul CPU, budget <=60s, code et agrégats uniquement. DEV réemployés ; pas de promotion, réserve 2022–26 fermée, aucune sélection sur TEST. Seul un avantage transporté avec borne positive contre témoins puis 60 % borne indépendante justifierait une suite. 
