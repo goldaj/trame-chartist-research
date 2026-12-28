@@ -3954,3 +3954,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [Identité records alternés](../research/glass_ceiling/20261228_record_alternation_first_closure_identity/REPORT.md) : 6 162 243 mots,7 042 721 assertions synthétiques. Clôture stricte dernier côté=signe net; marche unitaire min6; 17/54 symboles d'émission légaux (11 en ternaire), pas d'ordre universel entre horloge amplitude/signe. 321 lots,11 557 évaluations,2 101 rapports inchangés.
 
 - [Records alternés monde J+1](../results/experiments/20261228_world_d1_peer_record_alternation_clocks/REPORT.md) : 96 évaluations,784 durées exactes, BTC TWO51,384 vsCOUNT59,011 −57 nettes, LENGTH58,664 −1 nette. Aucun transport. **322 lots,11 653 évaluations (115 H1,207 autres),2 101 rapports.**
+
+- [Relecture étendue lot 005](../research/glass_ceiling/historical_report_inventory_20261228/batch_005.md) : 100/6 353 supplémentaires, 2 121 cumulés. ACCORDAGE identité courbure locale, BISPECTRE/BISCALE inertie/standardisation et diversité des décisions, ATLAS reconstruction≠direction. 322 lots / 11 653 évaluations inchangés.
