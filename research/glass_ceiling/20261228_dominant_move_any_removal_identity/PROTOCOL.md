@@ -1,0 +1,5 @@
+# Protocole gelé — retrait du dominant global ou fragilité de toute lettre
+
+Diagnostic synthétique lié aux parsers `20261228_d1_dominant_move_removal_clock` et monde. Pour préfixe w, somme S, lettre m de module maximum (premier si égalité), P=max(0,lettres), N=min(0,lettres). MAX déclenche si S(S−m)<0. ANY si ∃x, S(S−x)<0 ; identité candidate ANY iff (S>0 & P>S) ou (S<0 & N<S). LAST retire dernière lettre. Toutes règles longueur min2 plafond8. Hypothèse MAX implique ANY mais réciproque fausse lorsqu'une lettre de même sens que S est plus grande que |S| sans être dominante en module.
+
+Énumérer 5^8 suites sur {-2,-1,0,1,2}, tous préfixes; comparaison ANY O(1) à brute force de retrait de chaque lettre, MAX équivalence, inclusions MAX/LAST, première clôture ANY jamais plus tard. Rapporter fréquence synthétique, premier contre-exemple et distributions de temps de clôture; pas de fréquence de marché. Aucun prix lu, aucun ajuste­ment, CPU <60s, code et agrégats. Ne pas changer rétroactivement MAX ; ANY est une nouvelle règle à préenregistrer si test futur.
