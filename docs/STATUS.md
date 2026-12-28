@@ -1733,6 +1733,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Relecture historique 096](../research/glass_ceiling/historical_report_review_20261227/batch_096.md) : **1 970 rapports lus**, 51 chemins restent. CIRCUIT oracle presque parfait déjà ancien, UNION/FORKTEST/ARBITER distinguent potentiel, sensibilité et bonnes réponses préservées ; NORMALFORM/PARALLAX calibration ou tâche auxiliaire sans bascules. Aucun nouveau backtest, **302 lots, 10 607 évaluations** inchangés. Réserve fermée.
 
+- [Certificat TRAIN collision H+1](../research/glass_ceiling/20261228_h1_collision_full_decision_support/REPORT.md) : 238 cellules légales, **zéro bascule nominal→légal sur l'enveloppe complète**, FIX4 alias LAST sur12/12 ; DIRECTED 9/8740 origines TRAIN dans cellules divergentes, CLOCK-LAG 31/8740. 13 552 contrôles exacts rationnels. **302 lots, 10 607 évaluations, 1 970 rapports inchangés**. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
