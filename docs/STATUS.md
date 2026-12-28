@@ -4165,3 +4165,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Cycle de parité H+1](../results/experiments/20261228_h1_cycle_parity_grammar/REPORT.md) : 18 évaluations, 16 384 fixtures, 5 256 différences PARITY/UNION, deux replays exacts. PARITY 54,630/57,271 % vs LAST 55,108/56,913 %, −6/+5 réponses nettes, bornes −1,313/−0,582 pp. Contrôle UNION local second +0,232 pp, pas de transport ; aucun nouveau 60 %. **374 lots,14 614 évaluations (134 H1,240 J1/autres),2 801 rapports,5 573 supplémentaires restant.** Réserve fermée.
+
+
+- [Cycle de parité J+1](../results/experiments/20261228_d1_cycle_parity_grammar/REPORT.md) : 54 évaluations, 16 384 fixtures, deux replays exacts. PARITY 51,554 vs LAST44,059 en 2015 (borne+4,420) mais UNION/TOKEN-LAG supérieurs et inversion LAST 55,941. 2020/21 49,882 vs57,362,162R211H borne−10,849, AGE57,972 borne−1,906. **375 lots,14 668 évaluations (134 H1,241 J1/autres),2 801 rapports,5 573 supplémentaires restant.** Aucun gain transporté, aucune réserve.
