@@ -4327,3 +4327,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Alphabet légal des rangs disjoints J1](../research/glass_ceiling/20261228_d1_disjoint_return_rank_legal/REPORT.md) :24 évaluations (12/12 anciens BA),2401 fixtures,37/49 couples légaux,74/98 codes ; 24,490% masse nominale impossible. LEGAL et REGIME-MASS changent 2534/2503 probabilités sur 2557 mais aucune décision vs JOINT nominal. 2020/21 tous51,769 vs LAST57,362. **409 lots,16 644 évaluations (144 H1,265 J1/autres),3 141 rapports,5 233 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Inventaire historique supplémentaire 057](../research/glass_ceiling/historical_report_inventory_20261228/batch_057.md) : 20 textes ; stabilité de fréquence ≠ intersection, cible halving dépend de réception, précision annuelle ≠ première édition, état/contenu argmax, M2 réel jointure même mois. **409 lots,16 644 évaluations,3 161 rapports,5 213 historiques supplémentaires restant.** Aucun fit, réserve fermée.
