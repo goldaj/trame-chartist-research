@@ -4396,3 +4396,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Frontière minimale de couverture des transitions J1](../results/experiments/20261228_d1_bigram_cover_clock/REPORT.md) :42 évaluations,65 536 fixtures,60 344 fermetures synthétiques ; CLOCK2015 50,718 vsLAST44,059 borne+2,695 pp, 2018+2,449, EDGE ne dépasse pas CLOCK. 2019 FIX8 58,254 mais borne négative vsCLOCK. 2020/21 MASK56,899 vsCLOCK53,342 borne+1,040 et COUNT52,895 +1,495 mais LAST57,362−1,606. 641/731 clôtures. Aucun transport. **426 lots,17 470 évaluations/replays (151 H1,275 J1/autres),3 261 rapports,5 113 restant.** Réserve fermée.
+
+
+- [Transport H1 couverture des transitions](../results/experiments/20261228_h1_bigram_cover_clock/REPORT.md) :14 évaluations,16 SHA,65 536 fixtures Python/JS,8742 TRAIN/1446+1446 DEV. EDGE nov–déc **58,147** vsLAST/CLOCK56,922 (40R22H, borne+.478 pp) vsCOUNT+.732 et LAG+1,035 ; août–septembre54,298 vs54,976 (34R43H, borne−1,683). CLOCK/FIX8 exact LAST dans les deux fenêtres. Pas de transport ni promotion. **427 lots,17 484 évaluations/replays (152 H1,275 J1/autres),3 261 rapports,5 113 restant.** Réserve fermée.
