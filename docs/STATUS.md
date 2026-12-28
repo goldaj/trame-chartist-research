@@ -1208,6 +1208,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 28 décembre 2026 · Null conjoint du menu spectre H+1
 - [2×10000 tirages,40000 vérifs duplication](../research/glass_ceiling/20261228_h1_spectrum_menu_block_null/REPORT.md), reproduit gains JOINT. Max des minima des deux fenêtres +0,655 pp, p95 nul24/168h +1,200/+1,024 pp, fréquence ≥obs18,77/17,65 %. Témoin symétrique conditionnel, pas p-value universelle ni échangeabilité établie. **207 lots/6602 ajustements,968 synthétiques précédents,1250 rapports** inchangés ; diagnostic séparé. Réserve fermée.
 
+### 28 décembre 2026 · Quotient du spectre signé
+- [8188 mots,14762 égalités](../research/glass_ceiling/20261228_horizon_spectrum_run_quotient/REPORT.md). Pour n8, JOINT(s,K,r)58/128 légaux,54,6875 % masse nominale impossible ; 128/1152 quadruplets avec rang B, multiplicité max6. Formule compositions exacte, distincte de fréquence marché. **207 lots/6602 ajustements,968 synthétiques précédents,1250 rapports** inchangés ; diagnostic séparé. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
