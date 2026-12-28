@@ -1471,6 +1471,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [64 évaluations,4096 fixtures](../results/experiments/20261228_world_d1_peer_signed_amplitude_tails/REPORT.md). BTC TAIL52,649 vsCOUNT59,011−44 nettes borne−10,102pp ; REST47,761−71, ROT/REVERSE devant TAIL. ETH REST56,972 en2019→54,456 vs55,506 récent. BTC TAIL≠BAG/ROT/REVERSE/LAG601/628/624/367 sur731. Pas de transport. **264 lots,8831 évaluations (95 H+1,169 autres),17786 candidats internes,968 précédents,1610 rapports.** Réserve fermée.
 
+### 28 décembre 2026 · Nul exact conditionnel des queues signées
+
+- [Diagnostic synthétique](../research/glass_ceiling/20261228_signed_amplitude_tail_exchangeability/REPORT.md),10125 compositions représentent43 046 721 affectations, parité brute6561 mots. TAIL symétrique conditionnel histogramme153/153, REST asymétrique140/153 malgré moyenne nulle; 15 signes+ et un0, REST signe+75%,−25% sans liaison prix/signe. 27/27 cellules légales,150/153 histogrammes ambiguës. Ne pas traiter signe REST comme nul symétrique. **264 lots/8831 évaluations,1610 rapports inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
