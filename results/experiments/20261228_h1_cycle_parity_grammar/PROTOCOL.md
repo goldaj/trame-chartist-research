@@ -1,0 +1,10 @@
+# H+1 — cycle de parité du graphe des états
+
+## Hypothèse préenregistrée
+Transporter le diagnostic synthétique CYCLE-PARITY (lot historique 039, rang780) vers quatre états causaux de bougie : 2×(variation clôture-à-clôture positive)+ (mèche haute > mèche basse). Les arêtes non orientées répétées s'annulent par XOR. À partir du dernier état de coupe, fermer au premier retour de l'ancre après au moins trois transitions avec résidu non nul, sinon à huit transitions. Le test porte sur l'ordre des annulations, pas une prédiction du prochain circuit.
+
+## Cohortes et bras
+Archives Bitstamp BTC/USD H1 déjà qualifiées, SHA dans le code, 2018 TRAIN intégral ; août-septembre puis novembre-décembre 2019 DEV distincts. Aucune réserve 2022–26, aucune reconstruction du trou octobre. Tous les cas ont 22 heures précédentes contiguës et cible suivante. LAST direction de dernière clôture, STATE quatre états, AGE dernière longueur PARITY, PARITY, UNION sans annulation pour le critère de coupe, RETURN simple, FIX4, CLOCK-LAG (fermetures PARITY décalées exactement d'une heure), TOKEN-LAG (contenu PARITY retardé). Sur les six horloges/contenus, même code résidu parité avec dernière direction ; mêmes prior et cible. Lissage masse totale 4 par classe, likelihood ratio, seuil strict .5, TRAIN seulement. Pas d'abstention. Les témoins horaires exacts CUT ne sont pas disponibles ici.
+
+## Contrôles et décision
+Exhaustion des 4^7 mots et vérification de tous préfixes, oracle indépendant par compte des arêtes et parité des sommets, contrôle des dates de coupe retardées. Deux exécutions identiques, CPU un thread, 60 s au plus par passe. BA et taux brut, changements et réparations/nuisances, bootstrap circulaire 1000 blocs 24 h (graines 20261228/29), comparaison LAST, UNION et CLOCK-LAG. Pas de promotion : candidat seulement si gains positifs et borne appariée >0 dans les deux DEV face aux témoins, cible indépendante BA ≥60% borne ≥60% restant à établir. Publier agrégats, pas de prix, de scores par origine ou de poids.
