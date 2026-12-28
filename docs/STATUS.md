@@ -4168,3 +4168,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Cycle de parité J+1](../results/experiments/20261228_d1_cycle_parity_grammar/REPORT.md) : 54 évaluations, 16 384 fixtures, deux replays exacts. PARITY 51,554 vs LAST44,059 en 2015 (borne+4,420) mais UNION/TOKEN-LAG supérieurs et inversion LAST 55,941. 2020/21 49,882 vs57,362,162R211H borne−10,849, AGE57,972 borne−1,906. **375 lots,14 668 évaluations (134 H1,241 J1/autres),2 801 rapports,5 573 supplémentaires restant.** Aucun gain transporté, aucune réserve.
+
+
+- [Factorisation cycle/syndrome H+1](../results/experiments/20261228_h1_cycle_syndrome_factorization/REPORT.md) : 12 évaluations dont 4 replays, 16 384 fixtures, 56/64 masques légaux, 2 882 reconstructions identiques. LEGAL exact PARITY en décisions, SYNDROME/CYCLE exact LAST. FACTOR 54,666/56,627 vs55,108/56,913, −6/−4 bonnes réponses, bornes−0,914/−0,559 pp. **376 lots,14 680 évaluations (135 H1,241 J1/autres),2 801 rapports,5 573 supplémentaires restant.** Aucun 60 % confirmé, réserve fermée.
