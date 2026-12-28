@@ -4092,3 +4092,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [Inventaire étendu 028](../research/glass_ceiling/historical_report_inventory_20261228/batch_028.md) : 560/6 353 supplémentaires, 5 793 restants, total 2 581 relus. TYPECHECK/XORCLOCK, ALIASARCHIVE, BRACKETPOLYPHONY/CANDLEPARLIAMENT, qualifications macro. Aucun nouveau backtest.
 
 - [Surprise du token monde résolu J+1](../results/experiments/20261228_world_d1_resolved_joint_token_surprise/REPORT.md) :88 évaluations,512 fixtures. BTC COND-CHANGE **59,507 vsCOUNT59,011**, +2 nettes (51R49H),100 bascules, borne−1,995; vsSTALE49,481 borne+6,549 mais vsLAG2 négative ; 2019 LAG2 témoin supérieur légère. Aucun gain confirmé. **356 lots,13 631 évaluations (127 H1,229 autres),2 581 rapports.**
+
+- [Transport surprise monde H+1](../results/experiments/20261228_h1_world_resolved_joint_token_surprise/REPORT.md) :33 évaluations,12 SHA,128 fixtures,1429 TRAIN/DEV. BTC COND-CHANGE54,696 vsCOUNT55,510−13 net borne−1,944 ; UNCOND57,341 +25 net borne+.900 vsCOUNT mais LAST56,902, +6 net borne-0,057 vsLAST. Aucun transfert. **357 lots,13 664 évaluations (128 H1,229 autres),2 581 rapports.**
