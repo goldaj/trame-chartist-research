@@ -4360,3 +4360,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Inventaire historique supplémentaire 059](../research/glass_ceiling/historical_report_inventory_20261228/batch_059.md) :20 textes ; état tenu≠zéro, horloges de deux jambes, ratio de sommes, borne temporelle et millésime, symétrie composition, reconstruction contemporaine≠prédiction. **417 lots,16 910 évaluations,3 201 rapports,5 173 historiques supplémentaires restant.** Aucun fit, réserve fermée.
+
+
+- [Inventaire historique supplémentaire 060](../research/glass_ceiling/historical_report_inventory_20261228/batch_060.md) :20 textes ; axes et couverture des taux, courbure locale/globale, cohérence des jambes, expiration VXST, nomenclature, millésimes et événements indépendants. **417 lots,16 910 évaluations,3 221 rapports,5 153 historiques supplémentaires restant.** Aucun fit, réserve fermée.
