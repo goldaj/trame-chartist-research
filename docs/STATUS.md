@@ -1709,6 +1709,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Identité du premier auto-bord synthétique](../research/glass_ceiling/20261228_self_border_first_closure_identity/REPORT.md) : **k≥3 implique bord2 sur préfixe n−k+2**, impossible à première clôture exacte ou propre antipodale ; miroir contre-exemple [-1,-1,1,1,-1,-1]. BORDER18/45 champs ternaires légaux, MIRROR36,ANTI32,FIX4 6. Histogrammes de première durée égaux sur tous256 binaires/6561 ternaires malgré 2592/3888 longueurs distinctes en ternaire. 83638 contrôles,1834 implications. Aucun marché ; **295 lots,10245 évaluations,1910 rapports inchangés.** Réserve fermée.
 
+- [Transport rang d'amplitude conditionnel H1](../results/experiments/20261228_h1_sign_conditioned_magnitude_rank/REPORT.md) : 20 évaluations,4096 fixtures,8725 TRAIN,1429+1429 DEV. **Huit bras enrichis exact LAST55,091/56,902 sur2858** malgré 179/210 rangs différents; JOINT 3 bascules deuxième, +1 nette,56,975 borne−.134. NLL améliorée mais pas de direction. **296 lots,10265 évaluations (106 H+1,190 autres),17786 candidats internes,968 précédents,1910 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
