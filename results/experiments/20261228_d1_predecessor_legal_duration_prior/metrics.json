@@ -1,0 +1,1670 @@
+{
+  "fixtures": 26244,
+  "checks": 209952,
+  "legal_cells": 42,
+  "windows": [
+    {
+      "lo": 2015,
+      "hi": 2016,
+      "n": 365,
+      "any_vs_max": 316,
+      "any_vs_clock": 158,
+      "clock_vs_token": 132,
+      "emissions": [
+        60,
+        95,
+        91,
+        60
+      ],
+      "triggers": [
+        49,
+        91,
+        34
+      ],
+      "classes": [
+        177,
+        188
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 1085,
+          "support": 2,
+          "ba": 0.4405878110349801,
+          "balanced_nll": 0.6973334679219159,
+          "vsLast": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0
+        },
+        {
+          "name": "C-NOMINAL",
+          "train": 1085,
+          "support": 38,
+          "ba": 0.48562026685899745,
+          "balanced_nll": 0.7279551805625158,
+          "vsLast": {
+            "delta": 0.045032455824017305,
+            "raw_delta": 0.043835616438356165,
+            "lower": -0.0043424690467604235,
+            "repairs": [
+              58,
+              54
+            ],
+            "harms": [
+              43,
+              53
+            ],
+            "flips": 208
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0
+        },
+        {
+          "name": "C-LEGAL",
+          "train": 1085,
+          "support": 38,
+          "ba": 0.48562026685899745,
+          "balanced_nll": 0.7273243958918632,
+          "vsLast": {
+            "delta": 0.045032455824017305,
+            "raw_delta": 0.043835616438356165,
+            "lower": -0.0043424690467604235,
+            "repairs": [
+              58,
+              54
+            ],
+            "harms": [
+              43,
+              53
+            ],
+            "flips": 208
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0.04727795287697449
+        },
+        {
+          "name": "C-EQUALCELL",
+          "train": 1085,
+          "support": 38,
+          "ba": 0.48562026685899745,
+          "balanced_nll": 0.7279608376639117,
+          "vsLast": {
+            "delta": 0.045032455824017305,
+            "raw_delta": 0.043835616438356165,
+            "lower": -0.0043424690467604235,
+            "repairs": [
+              58,
+              54
+            ],
+            "harms": [
+              43,
+              53
+            ],
+            "flips": 208
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0.00018449200879300243
+        },
+        {
+          "name": "P-NOMINAL",
+          "train": 1085,
+          "support": 38,
+          "ba": 0.4448852025483832,
+          "balanced_nll": 0.7467654707554396,
+          "vsLast": {
+            "delta": 0.004297391513403054,
+            "raw_delta": 0,
+            "lower": -0.045659144160808976,
+            "repairs": [
+              52,
+              20
+            ],
+            "harms": [
+              26,
+              46
+            ],
+            "flips": 144
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0
+        },
+        {
+          "name": "P-LEGAL",
+          "train": 1085,
+          "support": 38,
+          "ba": 0.4448852025483832,
+          "balanced_nll": 0.7398516753946949,
+          "vsLast": {
+            "delta": 0.004297391513403054,
+            "raw_delta": 0,
+            "lower": -0.045659144160808976,
+            "repairs": [
+              52,
+              20
+            ],
+            "harms": [
+              26,
+              46
+            ],
+            "flips": 144
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0.018202985687168716
+        },
+        {
+          "name": "P-EQUALCELL",
+          "train": 1085,
+          "support": 38,
+          "ba": 0.4448852025483832,
+          "balanced_nll": 0.74676203850218,
+          "vsLast": {
+            "delta": 0.004297391513403054,
+            "raw_delta": 0,
+            "lower": -0.045659144160808976,
+            "repairs": [
+              52,
+              20
+            ],
+            "harms": [
+              26,
+              46
+            ],
+            "flips": 144
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0.00018448871905712982
+        }
+      ]
+    },
+    {
+      "lo": 2016,
+      "hi": 2017,
+      "n": 366,
+      "any_vs_max": 339,
+      "any_vs_clock": 124,
+      "clock_vs_token": 96,
+      "emissions": [
+        52,
+        90,
+        91,
+        52
+      ],
+      "triggers": [
+        36,
+        89,
+        30
+      ],
+      "classes": [
+        156,
+        210
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 1450,
+          "support": 2,
+          "ba": 0.5306776556776557,
+          "balanced_nll": 0.6927774797786526,
+          "vsLast": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0
+        },
+        {
+          "name": "C-NOMINAL",
+          "train": 1450,
+          "support": 38,
+          "ba": 0.45869963369963374,
+          "balanced_nll": 0.7192668402998976,
+          "vsLast": {
+            "delta": -0.07197802197802199,
+            "raw_delta": -0.06557377049180328,
+            "lower": -0.1367111650485437,
+            "repairs": [
+              36,
+              63
+            ],
+            "harms": [
+              54,
+              69
+            ],
+            "flips": 222
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0
+        },
+        {
+          "name": "C-LEGAL",
+          "train": 1450,
+          "support": 38,
+          "ba": 0.45869963369963374,
+          "balanced_nll": 0.7191336010893856,
+          "vsLast": {
+            "delta": -0.07197802197802199,
+            "raw_delta": -0.06557377049180328,
+            "lower": -0.1367111650485437,
+            "repairs": [
+              36,
+              63
+            ],
+            "harms": [
+              54,
+              69
+            ],
+            "flips": 222
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0.0017586816470894773
+        },
+        {
+          "name": "C-EQUALCELL",
+          "train": 1450,
+          "support": 38,
+          "ba": 0.45869963369963374,
+          "balanced_nll": 0.7192632974569813,
+          "vsLast": {
+            "delta": -0.07197802197802199,
+            "raw_delta": -0.06557377049180328,
+            "lower": -0.1367111650485437,
+            "repairs": [
+              36,
+              63
+            ],
+            "harms": [
+              54,
+              69
+            ],
+            "flips": 222
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0.00011815399944098415
+        },
+        {
+          "name": "P-NOMINAL",
+          "train": 1450,
+          "support": 38,
+          "ba": 0.523076923076923,
+          "balanced_nll": 0.702078285576583,
+          "vsLast": {
+            "delta": -0.0076007326007326015,
+            "raw_delta": 0.030054644808743168,
+            "lower": -0.06583249496981891,
+            "repairs": [
+              31,
+              90
+            ],
+            "harms": [
+              72,
+              38
+            ],
+            "flips": 231
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0
+        },
+        {
+          "name": "P-LEGAL",
+          "train": 1450,
+          "support": 38,
+          "ba": 0.523076923076923,
+          "balanced_nll": 0.7018092504237564,
+          "vsLast": {
+            "delta": -0.0076007326007326015,
+            "raw_delta": 0.030054644808743168,
+            "lower": -0.06583249496981891,
+            "repairs": [
+              31,
+              90
+            ],
+            "harms": [
+              72,
+              38
+            ],
+            "flips": 231
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0.00377998395403889
+        },
+        {
+          "name": "P-EQUALCELL",
+          "train": 1450,
+          "support": 38,
+          "ba": 0.523076923076923,
+          "balanced_nll": 0.7020767274580435,
+          "vsLast": {
+            "delta": -0.0076007326007326015,
+            "raw_delta": 0.030054644808743168,
+            "lower": -0.06583249496981891,
+            "repairs": [
+              31,
+              90
+            ],
+            "harms": [
+              72,
+              38
+            ],
+            "flips": 231
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0.00011817937054847683
+        }
+      ]
+    },
+    {
+      "lo": 2017,
+      "hi": 2018,
+      "n": 365,
+      "any_vs_max": 337,
+      "any_vs_clock": 122,
+      "clock_vs_token": 91,
+      "emissions": [
+        56,
+        84,
+        91,
+        56
+      ],
+      "triggers": [
+        44,
+        82,
+        36
+      ],
+      "classes": [
+        148,
+        217
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 1816,
+          "support": 2,
+          "ba": 0.46596711919292566,
+          "balanced_nll": 0.6943647868490578,
+          "vsLast": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0
+        },
+        {
+          "name": "C-NOMINAL",
+          "train": 1816,
+          "support": 38,
+          "ba": 0.5151637812928136,
+          "balanced_nll": 0.6998789660273468,
+          "vsLast": {
+            "delta": 0.049196662099887906,
+            "raw_delta": 0.1095890410958904,
+            "lower": 0.0016536090418700078,
+            "repairs": [
+              11,
+              96
+            ],
+            "harms": [
+              51,
+              16
+            ],
+            "flips": 174
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0
+        },
+        {
+          "name": "C-LEGAL",
+          "train": 1816,
+          "support": 38,
+          "ba": 0.5151637812928136,
+          "balanced_nll": 0.6998604813664729,
+          "vsLast": {
+            "delta": 0.049196662099887906,
+            "raw_delta": 0.1095890410958904,
+            "lower": 0.0016536090418700078,
+            "repairs": [
+              11,
+              96
+            ],
+            "harms": [
+              51,
+              16
+            ],
+            "flips": 174
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0.0037664822174175994
+        },
+        {
+          "name": "C-EQUALCELL",
+          "train": 1816,
+          "support": 38,
+          "ba": 0.5151637812928136,
+          "balanced_nll": 0.6998687522962687,
+          "vsLast": {
+            "delta": 0.049196662099887906,
+            "raw_delta": 0.1095890410958904,
+            "lower": 0.0016536090418700078,
+            "repairs": [
+              11,
+              96
+            ],
+            "harms": [
+              51,
+              16
+            ],
+            "flips": 174
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0.0001220472119236038
+        },
+        {
+          "name": "P-NOMINAL",
+          "train": 1816,
+          "support": 38,
+          "ba": 0.45907024536056795,
+          "balanced_nll": 0.7086101231812869,
+          "vsLast": {
+            "delta": -0.006896873832357708,
+            "raw_delta": 0.010958904109589041,
+            "lower": -0.04946217065506406,
+            "repairs": [
+              31,
+              63
+            ],
+            "harms": [
+              46,
+              44
+            ],
+            "flips": 184
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0
+        },
+        {
+          "name": "P-LEGAL",
+          "train": 1816,
+          "support": 38,
+          "ba": 0.45907024536056795,
+          "balanced_nll": 0.7083711547878648,
+          "vsLast": {
+            "delta": -0.006896873832357708,
+            "raw_delta": 0.010958904109589041,
+            "lower": -0.04946217065506406,
+            "repairs": [
+              31,
+              63
+            ],
+            "harms": [
+              46,
+              44
+            ],
+            "flips": 184
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0.004645537435300495
+        },
+        {
+          "name": "P-EQUALCELL",
+          "train": 1816,
+          "support": 38,
+          "ba": 0.45907024536056795,
+          "balanced_nll": 0.7086117833488915,
+          "vsLast": {
+            "delta": -0.006896873832357708,
+            "raw_delta": 0.010958904109589041,
+            "lower": -0.04946217065506406,
+            "repairs": [
+              31,
+              63
+            ],
+            "harms": [
+              46,
+              44
+            ],
+            "flips": 184
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0.00012203307182601097
+        }
+      ]
+    },
+    {
+      "lo": 2018,
+      "hi": 2019,
+      "n": 365,
+      "any_vs_max": 336,
+      "any_vs_clock": 183,
+      "clock_vs_token": 153,
+      "emissions": [
+        62,
+        90,
+        91,
+        62
+      ],
+      "triggers": [
+        54,
+        85,
+        37
+      ],
+      "classes": [
+        186,
+        179
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 2181,
+          "support": 2,
+          "ba": 0.5563164534150298,
+          "balanced_nll": 0.6930872711434921,
+          "vsLast": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0
+        },
+        {
+          "name": "C-NOMINAL",
+          "train": 2181,
+          "support": 38,
+          "ba": 0.48400612723013153,
+          "balanced_nll": 0.7022306072408591,
+          "vsLast": {
+            "delta": -0.07231032618489819,
+            "raw_delta": -0.07123287671232877,
+            "lower": -0.11294439106413644,
+            "repairs": [
+              43,
+              29
+            ],
+            "harms": [
+              46,
+              52
+            ],
+            "flips": 170
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0
+        },
+        {
+          "name": "C-LEGAL",
+          "train": 2181,
+          "support": 38,
+          "ba": 0.48400612723013153,
+          "balanced_nll": 0.7021367391866348,
+          "vsLast": {
+            "delta": -0.07231032618489819,
+            "raw_delta": -0.07123287671232877,
+            "lower": -0.11294439106413644,
+            "repairs": [
+              43,
+              29
+            ],
+            "harms": [
+              46,
+              52
+            ],
+            "flips": 170
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0.004465720019686703
+        },
+        {
+          "name": "C-EQUALCELL",
+          "train": 2181,
+          "support": 38,
+          "ba": 0.48400612723013153,
+          "balanced_nll": 0.7022404006719981,
+          "vsLast": {
+            "delta": -0.07231032618489819,
+            "raw_delta": -0.07123287671232877,
+            "lower": -0.11294439106413644,
+            "repairs": [
+              43,
+              29
+            ],
+            "harms": [
+              46,
+              52
+            ],
+            "flips": 170
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0.0001262529774405663
+        },
+        {
+          "name": "P-NOMINAL",
+          "train": 2181,
+          "support": 38,
+          "ba": 0.5125698324022346,
+          "balanced_nll": 0.6980046167804664,
+          "vsLast": {
+            "delta": -0.0437466210127951,
+            "raw_delta": -0.043835616438356165,
+            "lower": -0.0893964012758019,
+            "repairs": [
+              41,
+              42
+            ],
+            "harms": [
+              50,
+              49
+            ],
+            "flips": 182
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0
+        },
+        {
+          "name": "P-LEGAL",
+          "train": 2181,
+          "support": 38,
+          "ba": 0.5125698324022346,
+          "balanced_nll": 0.697965513258946,
+          "vsLast": {
+            "delta": -0.0437466210127951,
+            "raw_delta": -0.043835616438356165,
+            "lower": -0.0893964012758019,
+            "repairs": [
+              41,
+              42
+            ],
+            "harms": [
+              50,
+              49
+            ],
+            "flips": 182
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0.001539546834346539
+        },
+        {
+          "name": "P-EQUALCELL",
+          "train": 2181,
+          "support": 38,
+          "ba": 0.5125698324022346,
+          "balanced_nll": 0.6980090037677686,
+          "vsLast": {
+            "delta": -0.0437466210127951,
+            "raw_delta": -0.043835616438356165,
+            "lower": -0.0893964012758019,
+            "repairs": [
+              41,
+              42
+            ],
+            "harms": [
+              50,
+              49
+            ],
+            "flips": 182
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0.00012626359953937794
+        }
+      ]
+    },
+    {
+      "lo": 2019,
+      "hi": 2020,
+      "n": 365,
+      "any_vs_max": 339,
+      "any_vs_clock": 172,
+      "clock_vs_token": 146,
+      "emissions": [
+        56,
+        92,
+        91,
+        56
+      ],
+      "triggers": [
+        42,
+        89,
+        31
+      ],
+      "classes": [
+        177,
+        188
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 2546,
+          "support": 2,
+          "ba": 0.5100522899386946,
+          "balanced_nll": 0.6929573328739587,
+          "vsLast": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0
+        },
+        {
+          "name": "C-NOMINAL",
+          "train": 2546,
+          "support": 38,
+          "ba": 0.4975808390431542,
+          "balanced_nll": 0.7125805627696651,
+          "vsLast": {
+            "delta": -0.01247145089554033,
+            "raw_delta": -0.0136986301369863,
+            "lower": -0.05978557978497236,
+            "repairs": [
+              40,
+              36
+            ],
+            "harms": [
+              35,
+              46
+            ],
+            "flips": 157
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0
+        },
+        {
+          "name": "C-LEGAL",
+          "train": 2546,
+          "support": 38,
+          "ba": 0.4975808390431542,
+          "balanced_nll": 0.7124510529246053,
+          "vsLast": {
+            "delta": -0.01247145089554033,
+            "raw_delta": -0.0136986301369863,
+            "lower": -0.05978557978497236,
+            "repairs": [
+              40,
+              36
+            ],
+            "harms": [
+              35,
+              46
+            ],
+            "flips": 157
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0.0017319093297610277
+        },
+        {
+          "name": "C-EQUALCELL",
+          "train": 2546,
+          "support": 38,
+          "ba": 0.4975808390431542,
+          "balanced_nll": 0.7125792195123645,
+          "vsLast": {
+            "delta": -0.01247145089554033,
+            "raw_delta": -0.0136986301369863,
+            "lower": -0.05978557978497236,
+            "repairs": [
+              40,
+              36
+            ],
+            "harms": [
+              35,
+              46
+            ],
+            "flips": 157
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0.00008937661726293733
+        },
+        {
+          "name": "P-NOMINAL",
+          "train": 2546,
+          "support": 38,
+          "ba": 0.5358216131746605,
+          "balanced_nll": 0.6874986274812845,
+          "vsLast": {
+            "delta": 0.02576932323596586,
+            "raw_delta": 0.0273972602739726,
+            "lower": -0.04105263157894737,
+            "repairs": [
+              36,
+              55
+            ],
+            "harms": [
+              41,
+              40
+            ],
+            "flips": 172
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0
+        },
+        {
+          "name": "P-LEGAL",
+          "train": 2546,
+          "support": 38,
+          "ba": 0.5358216131746605,
+          "balanced_nll": 0.6874869223473891,
+          "vsLast": {
+            "delta": 0.02576932323596586,
+            "raw_delta": 0.0273972602739726,
+            "lower": -0.04105263157894737,
+            "repairs": [
+              36,
+              55
+            ],
+            "harms": [
+              41,
+              40
+            ],
+            "flips": 172
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0.002460801471748958
+        },
+        {
+          "name": "P-EQUALCELL",
+          "train": 2546,
+          "support": 38,
+          "ba": 0.5358216131746605,
+          "balanced_nll": 0.6875016367341631,
+          "vsLast": {
+            "delta": 0.02576932323596586,
+            "raw_delta": 0.0273972602739726,
+            "lower": -0.04105263157894737,
+            "repairs": [
+              36,
+              55
+            ],
+            "harms": [
+              41,
+              40
+            ],
+            "flips": 172
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0.00008937768050065742
+        }
+      ]
+    },
+    {
+      "lo": 2020,
+      "hi": 2022,
+      "n": 731,
+      "any_vs_max": 665,
+      "any_vs_clock": 330,
+      "clock_vs_token": 271,
+      "emissions": [
+        116,
+        178,
+        182,
+        116
+      ],
+      "triggers": [
+        93,
+        170,
+        73
+      ],
+      "classes": [
+        333,
+        398
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 2911,
+          "support": 2,
+          "ba": 0.573618844975629,
+          "balanced_nll": 0.6909797415346464,
+          "vsLast": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0
+        },
+        {
+          "name": "C-NOMINAL",
+          "train": 2911,
+          "support": 38,
+          "ba": 0.5037198002022123,
+          "balanced_nll": 0.7011007501082351,
+          "vsLast": {
+            "delta": -0.06989904477341663,
+            "raw_delta": -0.0560875512995896,
+            "lower": -0.09962148576244657,
+            "repairs": [
+              22,
+              78
+            ],
+            "harms": [
+              97,
+              44
+            ],
+            "flips": 241
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0
+        },
+        {
+          "name": "C-LEGAL",
+          "train": 2911,
+          "support": 38,
+          "ba": 0.5037198002022123,
+          "balanced_nll": 0.7010950342733571,
+          "vsLast": {
+            "delta": -0.06989904477341663,
+            "raw_delta": -0.0560875512995896,
+            "lower": -0.09962148576244657,
+            "repairs": [
+              22,
+              78
+            ],
+            "harms": [
+              97,
+              44
+            ],
+            "flips": 241
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0.0006870344674158035
+        },
+        {
+          "name": "C-EQUALCELL",
+          "train": 2911,
+          "support": 38,
+          "ba": 0.5037198002022123,
+          "balanced_nll": 0.7011008385374626,
+          "vsLast": {
+            "delta": -0.06989904477341663,
+            "raw_delta": -0.0560875512995896,
+            "lower": -0.09962148576244657,
+            "repairs": [
+              22,
+              78
+            ],
+            "harms": [
+              97,
+              44
+            ],
+            "flips": 241
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0.00007202368015524208
+        },
+        {
+          "name": "P-NOMINAL",
+          "train": 2911,
+          "support": 38,
+          "ba": 0.5528090904975327,
+          "balanced_nll": 0.6902188424468003,
+          "vsLast": {
+            "delta": -0.02080975447809618,
+            "raw_delta": -0.009575923392612859,
+            "lower": -0.06806926955944077,
+            "repairs": [
+              62,
+              120
+            ],
+            "harms": [
+              111,
+              78
+            ],
+            "flips": 371
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0
+        },
+        {
+          "name": "P-LEGAL",
+          "train": 2911,
+          "support": 38,
+          "ba": 0.5528090904975327,
+          "balanced_nll": 0.6901808510800018,
+          "vsLast": {
+            "delta": -0.02080975447809618,
+            "raw_delta": -0.009575923392612859,
+            "lower": -0.06806926955944077,
+            "repairs": [
+              62,
+              120
+            ],
+            "harms": [
+              111,
+              78
+            ],
+            "flips": 371
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0.0018574981851135486
+        },
+        {
+          "name": "P-EQUALCELL",
+          "train": 2911,
+          "support": 38,
+          "ba": 0.5528090904975327,
+          "balanced_nll": 0.6902214804616413,
+          "vsLast": {
+            "delta": -0.02080975447809618,
+            "raw_delta": -0.009575923392612859,
+            "lower": -0.06806926955944077,
+            "repairs": [
+              62,
+              120
+            ],
+            "harms": [
+              111,
+              78
+            ],
+            "flips": 371
+          },
+          "vsNominal": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "max_probability_change": 0.00007200795063144749
+        }
+      ]
+    }
+  ],
+  "parity": 12
+}

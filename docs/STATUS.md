@@ -1603,6 +1603,11 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [14 évaluations,26244 fixtures,209952 préfixes](../results/experiments/20261228_h1_predecessor_legal_duration_prior/REPORT.md). **42/144 états admissibles,37/38 observés TRAIN,4/4 scores anciens reproduits**. LEGAL/EQUALCELL zéro décision différente du nominal sur2906×4 comparaisons, max déplacement probabilités .798pp C, .0217 P. Ni gain directionnel ni NLL supérieur à LAST. **282 lots,9633 évaluations (101 H+1,181 autres),17786 candidats internes,968 précédents,1730 rapports.** Réserve fermée.
 
+
+### 28 décembre 2026 · Prior admissible durée–désaccord J+1
+
+- [42 évaluations,26244 fixtures,209952 préfixes](../results/experiments/20261228_d1_predecessor_legal_duration_prior/REPORT.md). **42/144 états admissibles,38 observés TRAIN dans toutes fenêtres,12/12 BA anciennes reproduites**. LEGAL/EQUALCELL zéro changement de décision six fenêtres, max déplacement probabilités4,728pp (C2015), LEGAL NLL nominalement meilleure12/12 mais aucune amélioration de BA. P55,281 etC50,372 vsLAST57,362 récent. **283 lots,9675 évaluations (101 H+1,182 autres),17786 candidats internes,968 précédents,1730 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
