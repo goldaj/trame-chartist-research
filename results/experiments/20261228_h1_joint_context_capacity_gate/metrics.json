@@ -1,0 +1,371 @@
+{
+  "capacity": [
+    {
+      "name": "LAST",
+      "null_exceeds": 1,
+      "null_gain_fraction": null,
+      "null_med": 0.5627018624404001,
+      "null_q95": 0.5627018624404001,
+      "rare_cells": 0,
+      "rare_origins": 0,
+      "size": 2,
+      "support": 2,
+      "train_ba": 0.5627018624404001,
+      "train_flips": 0
+    },
+    {
+      "name": "WORD8",
+      "null_exceeds": 0.226,
+      "null_gain_fraction": 0.9138470395272807,
+      "null_med": 0.5848007432530402,
+      "null_q95": 0.5893203447920803,
+      "rare_cells": 2,
+      "rare_origins": 6,
+      "size": 256,
+      "support": 256,
+      "train_ba": 0.58688411598698,
+      "train_flips": 1959
+    },
+    {
+      "name": "WORD8-AV",
+      "null_exceeds": 0.469,
+      "null_gain_fraction": 0.9963517631099991,
+      "null_med": 0.6394888112784498,
+      "null_q95": 0.6443604677429862,
+      "rare_cells": 289,
+      "rare_origins": 975,
+      "size": 1024,
+      "support": 1003,
+      "train_ba": 0.6397699740061066,
+      "train_flips": 3052
+    },
+    {
+      "name": "WORD8-AVRP",
+      "null_exceeds": 0.174,
+      "null_gain_fraction": 0.9805316819238841,
+      "null_med": 0.713972426930262,
+      "null_q95": 0.7192110974172115,
+      "rare_cells": 2118,
+      "rare_origins": 4613,
+      "size": 4096,
+      "support": 2584,
+      "train_ba": 0.7169758826261187,
+      "train_flips": 3343
+    }
+  ],
+  "fixtures": 3969,
+  "hashes": {
+    "2018-01": "007da2f49530adc43801bb53ea8965a80b2ec1e8cd6bd140a719bc86e8233d31",
+    "2018-02": "ebbca787208c4243d878d4e07c41ac4556ea3e5f58fa42bfc12672482a2e27be",
+    "2018-03": "74b794d2f2221925d3f62094b67de75989acd02a9094a027d7e69e253e35de0d",
+    "2018-04": "4922175b5b1702a71f4a15753ffe638d163f737c5878f7a9d2fe8923112d28d4",
+    "2018-05": "f8cd754629a336a713d871d752b9cd574d7871d8991c61d2ae4d73a7c205b5b9",
+    "2018-06": "cbbfcf080e1476ee9d88694774363b3b4ef428dec42e31102ca64ea3c5b4c31a",
+    "2018-07": "04a693658b7e06e172afebf06f31444c853688a0dd93193a05913c52f40d50fe",
+    "2018-08": "44512d29913715dbe653215516c27f162e7417f81450d0a96f3a47eeb6ff091b",
+    "2018-09": "262158769c85b18d66631cd40c3226fcedb4cdf5e1033b967f79f3d542d4da77",
+    "2018-10": "afe267689c5e5fe8dc683054a181439ffa6fb6730b26336bd9a3d48b5ed8d025",
+    "2018-11": "26956a649a77f091cf508f07c6c2640f3c640b78bf9730ae4aabef67a2d941da",
+    "2018-12": "a0cf4660c1a27fb54e7418bc72b32dcf226f91fee1b20d4af1e128a01bddfc15",
+    "2019-08": "221616f07d96e6a377e2e45422ede816bef930b075652a043e9f7523b99fb121",
+    "2019-09": "5d8dd5bac7ca82534f7de3f4303922843397bb3f8db2d7882eaed4d381f6cd2d",
+    "2019-11": "5fe3f9dbb257dd5e33e3a9a0f1f8c162dea3fd08bb4dad882d5bfb78e53997fd",
+    "2019-12": "ff3a4e886c00c7b72d98a1ff74a7656996a416a27ceb50e6e33fc882a3e84d79"
+  },
+  "null_replays": 1000,
+  "train": 8726,
+  "windows": [
+    {
+      "classes": [
+        743,
+        687
+      ],
+      "n": 1430,
+      "name": "2019AugSep",
+      "results": [
+        {
+          "ba": 0.5512223743782337,
+          "name": "LAST",
+          "raw": 0.5503496503496503,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsWORD": {
+            "delta": 0.010562435227577723,
+            "flips": 347,
+            "harms": [
+              73,
+              92
+            ],
+            "lower": -0.008147287140260142,
+            "raw_delta": 0.011888111888111888,
+            "repairs": [
+              106,
+              76
+            ]
+          }
+        },
+        {
+          "ba": 0.540659939150656,
+          "name": "WORD8",
+          "raw": 0.5384615384615384,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.010562435227577723,
+            "flips": 347,
+            "harms": [
+              106,
+              76
+            ],
+            "lower": -0.029218498363106592,
+            "raw_delta": -0.011888111888111888,
+            "repairs": [
+              73,
+              92
+            ]
+          },
+          "vsWORD": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5058057640354126,
+          "name": "WORD8-AV",
+          "raw": 0.5034965034965035,
+          "unseen": 10,
+          "vsLAST": {
+            "delta": -0.04541661034282121,
+            "flips": 505,
+            "harms": [
+              159,
+              127
+            ],
+            "lower": -0.07105565437577907,
+            "raw_delta": -0.04685314685314685,
+            "repairs": [
+              98,
+              121
+            ]
+          },
+          "vsWORD": {
+            "delta": -0.03485417511524348,
+            "flips": 406,
+            "harms": [
+              115,
+              113
+            ],
+            "lower": -0.05598752789889304,
+            "raw_delta": -0.03496503496503497,
+            "repairs": [
+              87,
+              91
+            ]
+          }
+        },
+        {
+          "ba": 0.5135226206358815,
+          "name": "WORD8-AVRP",
+          "raw": 0.5104895104895105,
+          "unseen": 185,
+          "vsLAST": {
+            "delta": -0.0376997537423522,
+            "flips": 473,
+            "harms": [
+              162,
+              103
+            ],
+            "lower": -0.061724113608577075,
+            "raw_delta": -0.03986013986013986,
+            "repairs": [
+              93,
+              115
+            ]
+          },
+          "vsWORD": {
+            "delta": -0.02713731851477448,
+            "flips": 468,
+            "harms": [
+              143,
+              111
+            ],
+            "lower": -0.04794589050632539,
+            "raw_delta": -0.027972027972027972,
+            "repairs": [
+              107,
+              107
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "classes": [
+        724,
+        706
+      ],
+      "n": 1430,
+      "name": "2019NovDec",
+      "results": [
+        {
+          "ba": 0.5686127588311709,
+          "name": "LAST",
+          "raw": 0.5685314685314685,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsWORD": {
+            "delta": 0.036478957006244817,
+            "flips": 327,
+            "harms": [
+              48,
+              89
+            ],
+            "lower": 0.016420541130579884,
+            "raw_delta": 0.03706293706293706,
+            "repairs": [
+              108,
+              82
+            ]
+          }
+        },
+        {
+          "ba": 0.532133801824926,
+          "name": "WORD8",
+          "raw": 0.5314685314685315,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.036478957006244817,
+            "flips": 327,
+            "harms": [
+              108,
+              82
+            ],
+            "lower": -0.054290096226640244,
+            "raw_delta": -0.03706293706293706,
+            "repairs": [
+              48,
+              89
+            ]
+          },
+          "vsWORD": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5356572707495344,
+          "name": "WORD8-AV",
+          "raw": 0.534965034965035,
+          "unseen": 6,
+          "vsLAST": {
+            "delta": -0.03295548808163649,
+            "flips": 508,
+            "harms": [
+              155,
+              123
+            ],
+            "lower": -0.05740065421877201,
+            "raw_delta": -0.033566433566433566,
+            "repairs": [
+              96,
+              134
+            ]
+          },
+          "vsWORD": {
+            "delta": 0.0035234689246083297,
+            "flips": 409,
+            "harms": [
+              102,
+              100
+            ],
+            "lower": -0.018249325857878897,
+            "raw_delta": 0.0034965034965034965,
+            "repairs": [
+              103,
+              104
+            ]
+          }
+        },
+        {
+          "ba": 0.5335678399824707,
+          "name": "WORD8-AVRP",
+          "raw": 0.5328671328671328,
+          "unseen": 138,
+          "vsLAST": {
+            "delta": -0.035044918848700174,
+            "flips": 469,
+            "harms": [
+              150,
+              110
+            ],
+            "lower": -0.06153216600977795,
+            "raw_delta": -0.03566433566433566,
+            "repairs": [
+              89,
+              120
+            ]
+          },
+          "vsWORD": {
+            "delta": 0.0014340381575446452,
+            "flips": 460,
+            "harms": [
+              115,
+              114
+            ],
+            "lower": -0.024980430528375733,
+            "raw_delta": 0.0013986013986013986,
+            "repairs": [
+              114,
+              117
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
