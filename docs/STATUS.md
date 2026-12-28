@@ -4264,3 +4264,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Inventaire historique supplémentaire 051](../research/glass_ceiling/historical_report_inventory_20261228/batch_051.md) : 20 textes, contrôle conjoint par marge, PERSPECTRUM quotient de fermeture ≠ âges, PHASECANCEL invariants, conductance seuil plus raide, comparaisons TRAIN de taille égale. **394 lots,15 738 évaluations,3 041 rapports,5 333 historiques supplémentaires restant.** Aucun fit, réserve fermée.
+
+
+- [Relation de retour d'orbite J1](../results/experiments/20261228_d1_orbit_return_relation/REPORT.md) : 48 évaluations, 4096 mots/36864 préfixes, six orbites et huit masques relationnels, 599/731 retours non identiques récents. REL 52,582 vs LAST57,362 (109R141H borne-8,395), REL-AGE 52,802, REL-LAG 56,489. Gains anciens non transportés. **395 lots,15 786 évaluations (141 H1,254 J1/autres),3 041 rapports,5 333 historiques supplémentaires restant.** Réserve fermée.
