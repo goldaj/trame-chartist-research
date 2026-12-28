@@ -1731,6 +1731,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Support légal collision J+1](../results/experiments/20261228_d1_transition_collision_legal_prior/REPORT.md) : 78 évaluations, 42/42 parités nominales, 6 561 identités distinct=n−2 si collision, n−1 sinon, 432 cap sans collision synthétiques. Enveloppes 36/46/24/12/84/36 sur108, zéro bascule 36/36, NLL 31/36 marginalement meilleure. **302 lots, 10 607 évaluations, 1 950 rapports.** Réserve fermée.
 
+- [Relecture historique 096](../research/glass_ceiling/historical_report_review_20261227/batch_096.md) : **1 970 rapports lus**, 51 chemins restent. CIRCUIT oracle presque parfait déjà ancien, UNION/FORKTEST/ARBITER distinguent potentiel, sensibilité et bonnes réponses préservées ; NORMALFORM/PARALLAX calibration ou tâche auxiliaire sans bascules. Aucun nouveau backtest, **302 lots, 10 607 évaluations** inchangés. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
