@@ -4393,3 +4393,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Feedback préquentiel aire H1](../results/experiments/20261228_h1_rank_area_prequential/REPORT.md) :56 évaluations, 14/14 BA fixes reproduites, 896 recomptages, 40 880 contrôles de préfixe. CUMUL : zéro bascule sur 14 combinaisons. RECENT-ROLL ASSOC novembre–décembre 56,492 contre 54,299 recent-fixed (borne +.970 pp) mais LAST57,207 (borne−1,597), ASSOC-AREA55,763 vs52,840 (+.865) mais LAST−2,740. Août–septembre dégradation. **425 lots,17 428 évaluations/replays (151 H1,274 J1/autres),3 261 rapports,5 113 restant.** Réserve fermée.
+
+
+- [Frontière minimale de couverture des transitions J1](../results/experiments/20261228_d1_bigram_cover_clock/REPORT.md) :42 évaluations,65 536 fixtures,60 344 fermetures synthétiques ; CLOCK2015 50,718 vsLAST44,059 borne+2,695 pp, 2018+2,449, EDGE ne dépasse pas CLOCK. 2019 FIX8 58,254 mais borne négative vsCLOCK. 2020/21 MASK56,899 vsCLOCK53,342 borne+1,040 et COUNT52,895 +1,495 mais LAST57,362−1,606. 641/731 clôtures. Aucun transport. **426 lots,17 470 évaluations/replays (151 H1,275 J1/autres),3 261 rapports,5 113 restant.** Réserve fermée.
