@@ -1,0 +1,8 @@
+# Préenregistrement : spectre des signes aux horizons rétrospectifs J+1
+
+Hypothèse : lire à un instant donné les huit variations nettes finissant maintenant mais débutant à des échéances différentes fait apparaître une structure d'accord/désaccord entre horizons, non une trajectoire de prévisions multiples. La cible unique reste la prochaine clôture BTC/USD. À t, le mot u_k=1 ssi c_t>c_{t-k}, k=1..8, est causal ; la somme est exactement le rang de clôture parmi huit anciennes clôtures, pas un champ indépendant.
+
+- CSV D1 Bitstamp lignes1–3654 (2012–21) empreinte FNV1a64 vérifiée. Support commun dix clôtures passées, cible strictement positive prochaine variation. TRAIN expansif avant six fenêtres DEV2015–19 puis2020/21.
+- LAST=u1 ; BAG count des hausses des huit variations unitaires avec LAST, RANK count des huit comparaisons nettes avec LAST ; TURN nombre de changements dans l'ordre des horizons 1..8, RUN longueur du premier groupe d'accord avec u1 ; JOINT combine TURN/RUN et LAST. ROT tourne cycliquement les sept horizons anciens k2..8, garde u1 et le rang ; LAG calcule TURN/RUN sur fenêtre précédente avec vrai LAST. 
+- 256 fixtures ±1, identité rang, échelle et bornes. Dictionnaire fréquentiel par classe, concentration 4 sur alphabet nominal, seuil strict .5. 48 ajustements,1000 bootstrap blocs 30 jours graines 20261228+année, BA/NLL, réparations/dégradations par classe vs LAST/BAG/RANK/ROT/LAG. Aucun seuil appris ni ajustement sur DEV.
+- Budget JS <60s, code et agrégats, aucune nouvelle acquisition, prix brut, poids ou résultat individuel. Réserve fermée ; pas de promotion sur fenêtres réemployées ; vérifier transport contre les meilleurs témoins.
