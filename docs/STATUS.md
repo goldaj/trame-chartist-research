@@ -4381,3 +4381,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Inventaire historique supplémentaire 062](../research/glass_ceiling/historical_report_inventory_20261228/batch_062.md) :20 textes ; transferts actions/ZEC, états de services, horloges de publication, absorption, ancres, dictionnaires et disponibilité réelle. **421 lots,17 062 évaluations,3 261 rapports,5 113 historiques supplémentaires restant.** Aucun fit, réserve fermée.
+
+
+- [Feedback préquentiel aire rang prix-volume J1](../results/experiments/20261228_d1_rank_path_area_prequential/REPORT.md) :126 évaluations dont42/42 BA fixes,5376 fixtures,1281 recomptages. 2018 ASSOC-AREA-CUMUL56,343 vs50,751 borne+2,136 mais vsLAST−3,451 ; 2019 AREA-LAG-ROLL58,652 vs55,414 borne+.414 mais vsCOUNT-ROLL−.165. 2020/21 AREA-LAG-CUMUL54,870 vs49,070 borne+2,081 (237 bascules), ABS-AREA-CUMUL54,877, LAST57,362 inchangé. Feedback améliore des bras faibles, pas meilleur témoin. **422 lots,17 188 évaluations/replays (150 H1,272 J1/autres),3 261 rapports,5 113 restant.** Réserve fermée.
