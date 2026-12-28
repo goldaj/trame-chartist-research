@@ -1618,6 +1618,11 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [14 évaluations,26244 fixtures,209952 préfixes](../results/experiments/20261228_h1_predecessor_clock_content_factorial/REPORT.md). **4835 frontières appariées,4/4 BA anciennes reproduites**. CC≠CP706/764, PP≠PC687/770. CP54,585/55,482 vsLAST54,907/57,060 −7/−24 nettes, PC53,920/57,109 −13/+1; durées exact LAST. Croisés non redondants mais aucun gain transporté. **284 lots,9689 évaluations (102 H+1,182 autres),17786 candidats internes,968 précédents,1750 rapports.** Réserve fermée.
 
+
+### 28 décembre 2026 · Diffusion Hamming du contexte riche J+1
+
+- [42 évaluations,504 fixtures](../results/experiments/20261228_d1_hamming_diffusion_joint_context/REPORT.md). 1488/4096 cellules TRAIN,199/731 DEV inconnues. LOOKUP NLL1,904824→LOCK50 .692632/DIFF50 .692489 (LAST .691471), BA48,412→53,044/51,331 <LAST57,362. LOCK50 −25 nettes borne−8,124 ; REV53,770 rival. DIFF50 2017 55,262 vs46,597 borne+3,283→51,331. Gain calibration pas direction. **285 lots,9731 évaluations (102 H+1,183 autres),17786 candidats internes,968 précédents,1750 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
