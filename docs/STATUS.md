@@ -1699,6 +1699,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 1821–1840)](../research/glass_ceiling/historical_report_review_20261227/batch_092.md) : **LINEAGE ancienne déduplication empirique de décisions**, nouvelle certification alphabet entier distincte ; MULTIGATE oracle limité, FIRSTPEAK changement cible distinct, SWITCHBACK/WICKCHOIR/MARGINRUN contrôles synchronisation et marges ; TAPEREVIEW erratum avant fit, TAPEGATE couverture insuffisante. Sources restreintes documentaire seulement. **1890 rapports lus (50+1840),131 chemins restent ;293 lots/10165 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
 
+- [Transport auto-bord H1](../results/experiments/20261228_h1_self_border_clock/REPORT.md) : 20 évaluations,8740 TRAIN,1444+1444 DEV,262440 préfixes,1970 paires durées. BORDER239/245 fermetures, CLOCK même durée,935/946 entrées distinctes ; **AGE/LENGTH/EMIT/FIX4 exact LAST sur2888**. BORDER54,807/56,707 vsLAST55,058/56,932−3/−3 nettes, vsCLOCK−4/+8 bornes négatives. Pas de transport. **294 lots,10185 évaluations (105 H+1,189 autres),17786 candidats internes,968 précédents,1890 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
