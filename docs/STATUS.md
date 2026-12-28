@@ -4066,3 +4066,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [Inventaire étendu 024](../research/glass_ceiling/historical_report_inventory_20261228/batch_024.md) : 480/6 353 supplémentaires, 5 873 restants, total 2 501 relus. METALGATE droits GLD déjà fermés, PRINT horloges, MARGINPAIR/PAIRWISE classement≠décision, PRISM pénalité. Aucun nouveau backtest.
 
 - [Monde alphabet des transitions](../results/experiments/20261228_world_d1_peer_emission_support/REPORT.md) :96 évaluations,32/32 parités des témoins,1936 fixtures187792 vérifications,5808 couples futurs admissibles. BTC ASYM49,750 vsCOUNT59,011 −62 net borne−13,195,498/731 diff de retard. ETH SUPPORT2019 +10 borne+.253 mais LAST supérieur, LTC LAG2020/21 +19 borne+.039 mais LAST borne−2,359. Aucun transfert. **349 lots,13 199 évaluations (125 H1,224 autres),2 501 rapports.**
+
+- [Inventaire étendu 025](../research/glass_ceiling/historical_report_inventory_20261228/batch_025.md) : 500/6 353 supplémentaires, 5 853 restants, total 2 521 relus. SESSIONDICT ancrage immuable, PRISM-PATH normalisation, vintage repo/RRP, SIEVE-BLOCK distinct. Aucun nouveau backtest.
