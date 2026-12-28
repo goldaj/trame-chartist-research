@@ -1363,6 +1363,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [54 évaluations,10657 fixtures231192 préfixes](../results/experiments/20261228_d1_rank_dominance_sequential_clock/REPORT.md). DYN20/10/FIX8 96/93/91 fermetures, DYN20 ≠ FIX8 280/731. DYN10 54,110 vs FIX8 50,841 mais LAST57,362,−5 nettes borne−6,030. DYN20 50,727 ; JOINT49,962. FIX8 57,018 en2018 vs LAST44,368 fragilisé par amorce t18, ne transporte pas. **248 lots,8216 évaluations (88 H+1,160 autres),17786 candidats internes,968 précédents,1470 rapports.** Réserve fermée.
 
+### 28 décembre 2026 · Dominance de rang fixe16 H+1
+
+- [18 évaluations,15625 fixtures](../results/experiments/20261228_h1_signed_magnitude_rank_grammar/REPORT.md), parité synthétique J+1. 8741 TRAIN/2890 DEV; PAIR distinct NET484/386,ROT845/775 mais sept bras enrichis exactement LAST55,017/56,962. JOINT3 flips chaque fenêtre,+1/−1 nettes, bornes négatives. Pas de gain. **249 lots,8234 évaluations (89 H+1,160 autres),17786 candidats internes,968 précédents,1470 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
