@@ -1297,6 +1297,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [État minimal du parseur prix/volume signé](../research/glass_ceiling/20261228_signed_volume_parser_minimal_state/REPORT.md) :887 états ouverts/7096 transitions,393 classes minimales vs45 classes signes/longueur insuffisantes (séparateur 1 lettre). Fermeture avant8 implique opposition non nulle ; longueur3 impossible sur alphabet synthétique choisi, pas sur réels. Aucun backtest ; **235 lots,7602 évaluations,17786 candidats internes,968 précédents,1370 rapports inchangés.** Réserve fermée.
 
+- [Dépendance synthétique des cibles monde](../research/glass_ceiling/20261228_world_clustered_target_validation/REPORT.md) :20 scénarios,17604 contrôles,731×4 p58% ; dépassement descriptif60% 1,394→13,819% de rho0 à rho1, N effectif2924→731 ; seuil naïf0,883% vs cluster0,0165% (rho1). Exactitude brute simulée, pas règle BA ni corrélation observée. Aucun backtest ; **235 lots,7602 évaluations,17786 candidats internes,968 précédents,1370 rapports inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
