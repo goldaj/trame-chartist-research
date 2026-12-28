@@ -4000,3 +4000,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [Relecture étendue lot 011](../research/glass_ceiling/historical_report_inventory_20261228/batch_011.md) : 220/6 353 supplémentaires, 2 241 cumulés. SIEVE témoin linéaire dégénéré, SYLLABLE lettre≠direction, SUFFIX rareté, SILENCE/TACET prix stable≠inactivité, SPINE non-infériorité. 334 lots / 12 341 évaluations inchangés.
 
 - [Transport clôture/plages pairs H+1](../results/experiments/20261228_h1_world_cross_range_settlement/REPORT.md) :30 évaluations,1000×3 fixtures,1458 TRAIN/DEV. |OUT|=2−INSIDE échoue21/1/9 fois; groupes ambigus8/6/7 sur18, décisions divergentes83/18/0. BTC INSIDE56,142 +3 vsCOUNT55,858 mais borne−.807 et LAST57,207; aucun transport. **335 lots,12 371 évaluations (120 H1,215 autres),2 241 rapports.**
+
+- [Relecture étendue lot 012](../research/glass_ceiling/historical_report_inventory_20261228/batch_012.md) : 240/6 353 supplémentaires, 2 261 cumulés. TESSERACT bonne couverture≠signal, TESSERA marges classe, TAIL données disponibles seulement au close, TIDE-CHECK sélection rétrospective, ADSRANGE hors budget. 335 lots / 12 371 évaluations inchangés.
