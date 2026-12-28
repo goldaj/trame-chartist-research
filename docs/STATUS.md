@@ -1289,6 +1289,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Transfert H+1 frontière prix/volume signé](../results/experiments/20261228_h1_signed_volume_discordance_boundary/REPORT.md) :18 évaluations,32768 fixtures,163840 préfixes. 264/363/231/315 puis275/363/228/329 fermetures ; quatre variantes exact LAST sur2906. JOINT54,584/56,756 vs LAST54,907/57,060, −4 bonnes réponses nettes à chaque fois ; UNIT55,581/56,824, pas de borne positive ni transport. **234 lots,7538 ajustements/replays (84 H+1,150 autres),17786 candidats internes séparés,968 synthétiques précédents,1350 rapports lus.** Réserve fermée.
 
+- [Plafond TRAIN J+1 sous null conditionnel](../research/glass_ceiling/20261228_d1_direct_boolean_train_null/REPORT.md) :6400 fixtures,132000 contrôles,12000 diagnostics séparés. Mot8 gain empirique fin2019+12,460pp ; null permuté médian+10,974, rotation+11,117 (88–89 % de l'écart), dépassements0,5/3,5 %. Rotation dépassée dans 1/6 menus, pas p-value marché. Rareté183→22 cellules≤5. Aucun nouveau backtest ; **234 lots,7538 évaluations,17786 candidats internes,968 précédents,1350 rapports lus inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
