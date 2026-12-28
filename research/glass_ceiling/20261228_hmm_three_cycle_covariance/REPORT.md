@@ -1,0 +1,8 @@
+# HMM stationnaire à trois états cycliques
+Protocole 903b19b8e600c0d6b3531b1d54eed0011e98ac71. **2 125 configurations, 38 250 égalités et tests de signe exacts**, neuf retards, aucun marché.
+ 
+Soit P une permutation cyclique des trois états, U une matrice uniforme, T=ρP+(1−ρ)U, π uniforme. Puisque PU=UP=U et U²=U, T^k=ρ^k P^k+(1−ρ^k)U. Pour p vecteur des probabilités d'émission Bernoulli, poser μ=moyenne(p), q=p−μ et V=Σq_i²/3. Avec émissions conditionnellement indépendantes, Cov(Y_t,Y_{t+k})=q^T T^k q/3. Comme Uq=0, reste ρ^k q^T P^k q/3. Si k multiple de 3, P^k=I, le terme vaut ρ^k V. Sinon les produits croisés sont q0q1+q1q2+q2q0=−Σq_i²/2, parce que Σq_i=0. Donc covariance **−ρ^k V/2 aux retards 1 et 2 modulo 3, +ρ^k V aux multiples de 3**.
+ 
+Les 17 280 cellules strictement non dégénérées suivent (-,-,+) répété ; 1 845 cellules dégénérées sont nulles. Exemple construit ρ=3/4, p=(1,0,0), V=2/9 : c1=−1/12, c2=−1/16, c3=3/32. Le modèle peut représenter les signes empiriques observés dans les deux DEV H+1 ; ne pas en conclure que les moments de marché satisfont les rapports quantitatifs imposés ni que la périodicité existe. TRAIN avait un troisième signe négatif, que ce cycle ne représente pas exactement. Le modèle à deux états stationnaires ne représentait déjà pas le signe négatif à retard 2.
+ 
+**Usage utile :** qualifier sur TRAIN la faisabilité des moments de ce modèle (par exemple ρ=c2/c1 si c1,c2<0 ; c3 est témoin non ajusté), avant toute tentative de prédiction. C'est une famille de modèles différente, pas une resélection de l'EM à deux états. Aucune preuve de performance, aucun fit, aucun score, aucune donnée marché publiée. Reproduction `node run.js`.
