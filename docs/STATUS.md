@@ -1395,6 +1395,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [64 évaluations,4096 fixtures](../results/experiments/20261228_world_d1_peer_consensus_persistence/REPORT.md). BTC BREADTH-RUN54,194 vs COUNT59,011,−44 nettes borne−8,312 ; compte constant avec changement d'identités14/731. ETH BREADTH-RUN57,496 vs55,506,+16 nettes borne+.594 et vsLAST+.342 ; 2019 sous LAST et borne négative vsCOUNT. Pas transport BTC/temps. **253 lots,8362 évaluations (91 H+1,162 autres),17786 candidats internes,968 précédents,1490 rapports.** Réserve fermée.
 
+### 28 décembre 2026 · Relecture historique 073
+
+- [20 autres rapports (positions 1441–1460)](../research/glass_ceiling/historical_report_review_20261227/batch_073.md) : TURNQUOTA/NOTCHCLOCK durée à témoin apparié, BRIDGECOST rare, PANELMAX correction locale seulement, PRINTMETER retard battu≠fixe, RELAYWITNESS graphe constant, AUCTIONPHASE statut≠demande, METRICMEMORY poids effectifs. **1510 rapports lus (50+1460),511 chemins restent ;253 lots/8362 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
