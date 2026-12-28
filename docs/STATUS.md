@@ -1593,6 +1593,11 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [64 évaluations,19683 fixtures,157464 préfixes](../results/experiments/20261228_world_d1_peer_predecessor_clocks/REPORT.md). BTC344/555/546 fermetures CYCLIC/PHASE0/FIX4, 240/320/145/26 jours0/1/2/3 pairs frais. CYCLIC58,085 vsCOUNT59,011, +2 nettes mais borne BA−4,433. XRP DISAGREE59,096 vs57,029 +20 borne+.269 mais 2019−8. LTC FRESH58,881 en2019 borne+2,501→52,536 <LAST53,245. Pas de transport. **281 lots,9619 évaluations (100 H+1,181 autres),17786 candidats internes,968 précédents,1730 rapports.** Réserve fermée.
 
+
+### 28 décembre 2026 · Alias exact durée–désaccord (synthétique)
+
+- [4 723 920 paires-mode,14 171 760 vérifications](../research/glass_ceiling/20261228_predecessor_emission_length_alias/REPORT.md). **q=signe(4−longueur) pour tout token clos sur sa propre horloge C ou P**, seuil2 atteint exactement, cap8 même signe. États(n,s,q) 21/63 légaux, au plus42 après dernier signe (144 nominal). Contenu croisé CP/PC réellement distinct : 42/33 états et 1071174/1467720 q différents sur 2361960 par mode. Pas de fréquence de marché ou refit ; réduire alphabet légal à vérifier. **281 lots,9619 évaluations,1730 rapports inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
