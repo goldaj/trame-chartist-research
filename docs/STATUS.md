@@ -4108,3 +4108,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [Inventaire étendu 031](../research/glass_ceiling/historical_report_inventory_20261228/batch_031.md) : 620/6 353 supplémentaires, 5 733 restants, total 2 641 relus. TYPEDSTACK, VOLUMEESCAPE/HULL, WIDTHTRANSPORT (réparation du contrôle NOVELWORD), WINDOWLATCH, trois études adjudications et limites de support macro. Aucun nouveau backtest.
 
 - [Transport H+1 régimes d'amplitude pairs](../results/experiments/20261228_h1_world_peer_range_excess_regime/REPORT.md) :36 évaluations,12 SHA,15 fixtures,1429 TRAIN/DEV. BTC PEER-EXCESS55,599 vsCOUNT55,510 mais−2 net borne−1,496; OWN-RANGE56,163+9 vsCOUNT borne+.098 mais sous LAST56,902. ETH JOINT-RANGE55,630 +18 vsCOUNT, retard55,973; LTC OWN-ABS +34 borne−.276. **361 lots,13 858 évaluations (130 H1,231 autres),2 641 rapports.**
+
+- [Inventaire étendu 032](../research/glass_ceiling/historical_report_inventory_20261228/batch_032.md) : 640/6 353 supplémentaires, 5 713 restants, total 2 661 relus. CHANNELWEAVE/INKTURNSTILE/LATTICERETURN, INTERVALPOSET/TENSE, EXCHANGEGAP source gelée, sept qualifications macro. Aucun nouveau backtest.
