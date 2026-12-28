@@ -1715,6 +1715,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 1861–1880)](../research/glass_ceiling/historical_report_review_20261227/batch_094.md) : **CENSUSMAP identifiant canonique de grammaire distinct de cycle, évaluation, signature**, COVERAGE/ROLLCALL/GAPMAP oracle vs sélection, DAYRELAY/HOURRELAY horizons croisés déjà expérimentés, WIDEBAND duplication, REED/OFFBEAT/MASSWALK/HEMIOLA/PINWHEEL contrôles ordre, CFTC/GBTC date publication vs situation. Pas de nouvelle acquisition. **1930 rapports lus (50+1880),91 chemins restent ;297 lots/10343 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
 
+- [Transport rang conditionnel des pairs J1](../results/experiments/20261228_world_d1_peer_sign_conditioned_magnitude_rank/REPORT.md) : 80 évaluations,4096 fixtures. BTC SAME≠ALL237/731, ROT307, OPP ROT310; GROUP56,694 vsCOUNT59,011−20 nettes, OPP56,265. **XRP OPP60,083 en2019 (+10 nettes, borne−1,108) puis56,471 vsCOUNT57,029**. ETH témoin ROT-OPP57,910 +14 nettes mais borne−.586. Pas de transport. **298 lots,10423 évaluations (106 H+1,192 autres),17786 candidats internes,968 précédents,1930 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
