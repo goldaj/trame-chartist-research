@@ -1305,6 +1305,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Identité d'ordre de l'horloge en bits J+1](../research/glass_ceiling/20261228_d1_information_clock_order_identity/REPORT.md) :512 suites,16384 produits rationnels, première fermeture INFO uniquement4/5 (256/256), IID352/160, REVERSE320/192. 31/74 groupes à histogramme de transitions identique et initial fixé ont deux durées ; ordre des préfixes réel mais cap8 inutilisé. Aucun nouveau backtest ; **237 lots,7674 évaluations,17786 candidats internes,968 précédents,1370 rapports inchangés.** Réserve fermée.
 
+- [20 autres rapports (positions 1321–1340)](../research/glass_ceiling/historical_report_review_20261227/batch_067.md) : CODECOSTDIALECT prochaine lettre vs direction, ERASURESYNTAX fragilité formelle, BOJREALIZED stock/flux/horloge, FUNDCLOCK ordre vs exécution, TICREGIME privé/officiel, VENUESTATUSCLOCK premier bulletin vs récit. **1390 rapports lus (50 reprise+1340 historiques),631 chemins restent ;237 lots/7674 ajustements,968 synthétiques précédents inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
