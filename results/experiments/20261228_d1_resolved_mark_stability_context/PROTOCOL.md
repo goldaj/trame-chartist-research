@@ -1,0 +1,11 @@
+# Protocole préenregistré — transfert J+1 du contexte des marques résolues
+
+Hypothèse : désaccord sur la direction du mouvement déjà clôturé entre marques alternatives (milieu H/L au départ, à l'arrivée, les deux) informe la prochaine direction. Transfert exact du pilote H1 du 28 décembre, distinct de la pondération des étiquettes TRAIN et des horloges. Pas de choix après score.
+
+Données : CSV Bitstamp BTC/USD D1 épinglé, lignes 1–3654 exclusivement, FNV64 8bc16902c74ab2e0 ; dates 2012–2021. Numéraire USD et clôture UTC fixe, cible hausse strictement positive de clôture à clôture suivante ; égalités classe 0. Tous les bras ont la même origine, cible et support ; pas de réserve 2022–2026. TRAIN croissant jusqu'à fin de l'année précédente (date de cible), DEV 2015, 2016, 2017, 2018, 2019, 2020–21. Prix convertis en centimes exacts. Début t=3 (historique RICH).
+
+Variables : LAST signe déjà résolu, START et ARRIVE bits d'accord du signe de clôture avec respectivement départ et arrivée alternatifs, JOINT masque des trois, COUNT somme, LAG-JOINT/LAG-COUNT mêmes variables une journée plus anciennes. BODY corps strictement positif. RICH = LAST, BODY, clôture au-dessus du milieu H/L, clôture au-dessus de celle d'il y a trois jours. RICH-COUNT et RICH-LAG-COUNT. 11 tables catégorielles à masse prior 4 uniformément distribuée sur alphabet nominal, classes équiprobables, décision p>0,5. Pas de réentrée ni d'optimisation.
+
+Fixtures 2500 paires OHLC légales de niveaux entiers 1–4, invariance affine croissante et START/ARRIVE non identiques. Prévisions fixes issues uniquement de TRAIN. Mesures : BA, précision brute, NLL équilibrée, bascules réparations/dégradations par classe, limite inférieure appariée (1000 blocs circulaires de 30 jours, seed xorshift 20261228+année). Comparaison LAST, BODY, RICH, LAG-JOINT, LAG-COUNT, RICH-LAG-COUNT. Candidate uniquement si gain directionnel robuste et transport inter-époques face aux témoins pertinents. Aucun 60 % confirmé sur ces lots DEV, aucune promotion. TWIN gelé descriptif sans vecteurs appariés.
+
+Budget fini 66 évaluations, un calcul <60 s, aucune recherche de seuil, aucune publication prix/prédictions/poids. Code et agrégats seulement.
