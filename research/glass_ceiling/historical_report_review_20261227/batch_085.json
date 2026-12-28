@@ -1,0 +1,149 @@
+{
+  "snapshot": "2e8db81b333f3fc7afa33aa2eb24cf7d0d4778a4",
+  "range": [
+    1681,
+    1700
+  ],
+  "reports": [
+    {
+      "path": "results/experiments/20261208_s3r_d1_auctionfixed/REPORT.md",
+      "sha": "6b0e2d9915a5a417950b1f37c65995ac0b391a97",
+      "lines": 8,
+      "status": "read",
+      "takeaway": "AUCTIONFIXED : séparer nominal fixe des notes à taux variable avant comparaison, disponibilité J+2 et âge max sont des hypothèses; maturités ne forment pas un choc simultané."
+    },
+    {
+      "path": "results/experiments/20261208_s3r_exotic_auctionpairone/REPORT.md",
+      "sha": "46d05b935a7fdf8520089c8270953309681f9da5",
+      "lines": 8,
+      "status": "read",
+      "takeaway": "AUCTIONPAIRONE : deux titres de produits distincts le même jour; horodatages bruts distincts mais fuseau non qualifié, insuffisant pour UTC."
+    },
+    {
+      "path": "results/experiments/20261208_s3r_exotic_gaprepair/REPORT.md",
+      "sha": "95b4a5e2353f43290cf70ac8c33736ea212b8957",
+      "lines": 16,
+      "status": "read",
+      "takeaway": "GAPREPAIR : gap touché par mèche et comblé à clôture distincts; fenêtres chevauchantes ne sont pas événements indépendants; clôture seule rivalise."
+    },
+    {
+      "path": "results/experiments/20261208_s3r_exotic_weektransfer/REPORT.md",
+      "sha": "9ea36ee7d8133ec66ed341977c03920f2b634009",
+      "lines": 15,
+      "status": "read",
+      "takeaway": "WEEKTRANSFER : appariement tailles et heures UTC laisse différences de dates, ne démontre pas transférabilité semaine/week-end; aucune commutation justifiée."
+    },
+    {
+      "path": "results/experiments/20261208_s3r_exotic_grammarduel/REPORT.md",
+      "sha": "38cc25d9583e09e50354a80874573b1410560d65",
+      "lines": 15,
+      "status": "read",
+      "takeaway": "GRAMMARDUEL : tables transitions conditionnées par cible affectent très peu de décisions; correction à poids fixe n'est pas impossibilité du langage."
+    },
+    {
+      "path": "results/experiments/20261208_s3r_d1_hourskill/REPORT.md",
+      "sha": "3950d8d3a352e9fe516293cbcc3c181ad52c57dc",
+      "lines": 15,
+      "status": "read",
+      "takeaway": "HOURSKILL : poids appris sur H+1 changent peu le vote J+1, rotation et uniforme rivalisent; mesure d'une règle pas limite du transfert."
+    },
+    {
+      "path": "results/experiments/20261208_s3r_d1_clockaudit/REPORT.md",
+      "sha": "317a062c699cc8446798b2433392870bc3abdbe8",
+      "lines": 8,
+      "status": "read",
+      "takeaway": "CLOCKAUDIT : classements de créneaux partiellement stables, conversion en prévision J+1 presque inactive; distinguer détectabilité et effet de décision."
+    },
+    {
+      "path": "results/experiments/20261208_s3r_d1_volumevoucher/REPORT.md",
+      "sha": "8c1432f1aba10b9be3ac0b6c57f734924a20932a",
+      "lines": 16,
+      "status": "read",
+      "takeaway": "VOLUMEVOUCHER : durée de validité augmente appariements mais permutation rivalise; consommation unique et état ouvert, pas de signal isolé."
+    },
+    {
+      "path": "results/experiments/20261208_s3r_exotic_parentpath/REPORT.md",
+      "sha": "735236cee05c25701d401f00c4ff5c3a9ff2a73d",
+      "lines": 16,
+      "status": "read",
+      "takeaway": "PARENTPATH : profondeur/racines et lien local vs extrême réellement distincts; permutation et marges rivalisent, pas conclusion prédictive."
+    },
+    {
+      "path": "results/experiments/20261208_s3r_d1_blockparent/REPORT.md",
+      "sha": "bd8ba70a525bf7de2348906d889c5ff7696ee7d4",
+      "lines": 16,
+      "status": "read",
+      "takeaway": "BLOCKPARENT : pic horaire et mouvement net de bloc donnent liens différents, Brier descriptif n'implique pas direction; désynchronisé témoin incertain."
+    },
+    {
+      "path": "results/experiments/20261208_s3r_exotic_interlace/REPORT.md",
+      "sha": "c2a9a1340f6cd51b2effa46e46110fc4df299985",
+      "lines": 16,
+      "status": "read",
+      "takeaway": "INTERLACE : proportions proches ne garantissent pas symboles identiques; clauses intercalées changent décisions sans gain."
+    },
+    {
+      "path": "results/experiments/20261208_s3r_exotic_agreekernel/REPORT.md",
+      "sha": "dac441824abce5042980592732b11703498f1842",
+      "lines": 15,
+      "status": "read",
+      "takeaway": "AGREEKERNEL : interactions contemporaines vs contexte retardé sur même masque et additif; pas de gain, Brier similaire."
+    },
+    {
+      "path": "results/experiments/20261208_s3r_d1_claimclock/REPORT.md",
+      "sha": "55dc32447f144b654a9ef0193d37e06fca71a35c",
+      "lines": 16,
+      "status": "read",
+      "takeaway": "CLAIMCLOCK : confirmer à arrivée volume change durée et fréquence; permutation ne contrôle pas durée exactement; première confirmation plus rapide n'améliore pas direction."
+    },
+    {
+      "path": "results/experiments/20261208_s3r_d1_cycletype/REPORT.md",
+      "sha": "806b40076b6972fca555e69b1ed6776690097c66",
+      "lines": 15,
+      "status": "read",
+      "takeaway": "CYCLETYPE : tournoi cyclique encode contradiction sans classement, rareté et volume permuté rivalisent; conditions synthétiques satisfaites sans gain de direction."
+    },
+    {
+      "path": "results/experiments/20261208_s3r_d1_wpsrpairs/REPORT.md",
+      "sha": "2bd8dbed4a0459eff0074811151bd6635fb1e27d",
+      "lines": 8,
+      "status": "read",
+      "takeaway": "WPSRPAIRS : éditions autour des jours fériés, stocks commerciaux séparés de réserve, corpus discontinu; J+2 règle de prudence non réception observée."
+    },
+    {
+      "path": "results/experiments/20261208_s3r_d1_auctionyear/REPORT.md",
+      "sha": "365a6eee40a6eb3c3c3923d749c0aeb909641e50",
+      "lines": 8,
+      "status": "read",
+      "takeaway": "AUCTIONYEAR : nominales vs indexées inflation, initiales vs réouvertures; reconstitution ratios exclut SOMA, concordance de deux cas ne valide pas toutes les heures."
+    },
+    {
+      "path": "results/experiments/20261208_s3r_exotic_auctionzone/REPORT.md",
+      "sha": "ad2065c640490af98c2ae16d33a83aa48646ebb0",
+      "lines": 8,
+      "status": "read",
+      "takeaway": "AUCTIONZONE : XSD décrit HH:MM mais pas fuseau ReleaseTime; ET plausible seulement, ne pas joindre UTC sur cette base."
+    },
+    {
+      "path": "results/experiments/20261208_s3r_exotic_polarlearn/REPORT.md",
+      "sha": "09d30c197147856d43aa6ff9b1767c0a5fd2a393",
+      "lines": 16,
+      "status": "read",
+      "takeaway": "POLARLEARN : symétrie du token dans deux sens ne signifie pas symétrie de relation à la cible; même effectif, transfert baisse/hausse perd."
+    },
+    {
+      "path": "results/experiments/20261208_s3r_exotic_loopnest/REPORT.md",
+      "sha": "37199071c4028026840b6add9273ef044cb9bd4d",
+      "lines": 16,
+      "status": "read",
+      "takeaway": "LOOPNEST : excursions emboîtées closes après confirmation sans flush du fragment ouvert, fenêtres chevauchent; détecteur local et marges rivalisent."
+    },
+    {
+      "path": "results/experiments/20261208_s3r_d1_rareclause/REPORT.md",
+      "sha": "4f39bcb24623f187a2df25caece8a86d5ca0ef41",
+      "lines": 16,
+      "status": "read",
+      "takeaway": "RARECLAUSE : mots rares à sous-fragments fréquents deviennent très peu actifs; qualité du filtre synthétique ≠ gain réel, permutation et marges même score."
+    }
+  ]
+}
