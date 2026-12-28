@@ -1273,6 +1273,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [HMM stationnaire à cycle trois états](../research/glass_ceiling/20261228_hmm_three_cycle_covariance/REPORT.md) : 2125 configurations,38250 vérifications exactes. Covariance ρ^kV aux multiples de3, −ρ^kV/2 sinon : motif (-,-,+) réalisable, contrairement aux HMM2 états pour retard pair. Concorde en signe avec deux DEV H1 mais TRAIN signe3 négatif, pas preuve de périodicité ni gain. Diagnostic synthétique, **228 lots/7386 ajustements,1350 rapports lus** inchangés.
 
+- [HMM cyclique 3 états H+1](../results/experiments/20261228_h1_three_cycle_hidden_regime/REPORT.md) : 12 évaluations,48 fixtures. CYCLE-A53,751/55,634 vs LAST54,907/57,060, −23 nettes chacune ; B53,689/55,775,−13/−17. Mieux que HMM2 signe mais sous LAST. MOM symétrique infaisable, OBS2 exact LAST malgré NLL meilleure. **229 lots,7398 ajustements (81 H+1,148 autres),968 synthétiques précédents,1350 rapports lus.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
