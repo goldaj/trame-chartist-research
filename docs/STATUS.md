@@ -1463,6 +1463,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [48 évaluations,4096 fixtures](../results/experiments/20261228_d1_signed_amplitude_tail_contrast/REPORT.md). TAIL-LOW2018 55,331 vs44,368 +40 nettes borne+5,002, puis51,475 vs57,362 −41 nettes. TAIL-REST53,503 récent,−11 nettes ; JOINT50,810, ROT50,841. Contrastes vs ROT/REVERSE/LAG537/534/149 sur731. Pas de transport. **263 lots,8767 évaluations (95 H+1,168 autres),17786 candidats internes,968 précédents,1590 rapports.** Réserve fermée.
 
+### 28 décembre 2026 · Relecture historique 078
+
+- [20 autres rapports (positions 1541–1560)](../research/glass_ceiling/historical_report_review_20261227/batch_078.md) : ORTHOSUPPORT soutien incrémental faible près seuil, PHASEALIAS conflits≠erreurs, PARSEBREADTH fenêtre close≠streaming, INVERTIBLECOMPAND recodage et distances, FIATPEG unités et lancement, STRESSVERSIONS/TEXASWINTER versions et réception. **1610 rapports lus (50+1560),411 chemins restent ;263 lots/8767 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
