@@ -1221,6 +1221,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 28 décembre 2026 · Spectre de majorité des pairs
 - [64 ajustements](../results/experiments/20261228_world_d1_peer_horizon_spectrum/REPORT.md),355/720 TRAIN,365/731 DEV,256 fixtures. BTC TURN57,644 vs COUNT59,011 borne−3,830 ; JOINT53,192 borne−9,512, LAG2019 57,489 puis52,704. Pas de transport. **209 lots,6714 ajustements (72 H+1,137 autres),968 synthétiques précédents,1290 rapports**, réserve fermée.
 
+- [20 autres rapports (positions 1241–1260)](../research/glass_ceiling/historical_report_review_20261227/batch_063.md) : METAHEADROOM plafonds de menu et détectabilité, SYMBOLSCORESWITCH auxiliaire≠direction, SECONDMENTION stabilité locale≠globale, REALCURVEVINTAGE/OILREBASE ruptures de méthode, SUPPLYCHAINVINTAGE rétropolation, ECBREFERENCEBRIDGE timeout. **1310 rapports lus (50 reprise +1260 historiques),711 chemins restent ;209 lots/6714 ajustements,968 synthétiques précédents inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
