@@ -3992,3 +3992,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [Relecture étendue lot 009](../research/glass_ceiling/historical_report_inventory_20261228/batch_009.md) : 180/6 353 supplémentaires, 2 201 cumulés. ORBIT duplication/pénalité, MOSAIC occupation rare, OCCUPANCY fractions alias, PIVOT témoin fort, PAV reconstruction≠direction. 332 lots / 12 225 évaluations inchangés.
 
 - [Transport rang enveloppes H+1 monde](../results/experiments/20261228_h1_world_endpoint_interval_rank/REPORT.md) :36 évaluations,1458 TRAIN/DEV,2732/2916 (93,69%) intersections communes. BTC BODY code distinct557/1458 mais52,751 vsCOUNT55,858−45 nettes, LAST57,207. LTC BODY-LO+9 borne−.280, ETH FULL+6 borne−.354. GAP quotient confirmé. **333 lots,12 261 évaluations (119 H1,214 autres),2 201 rapports.**
+
+- [Relecture étendue lot 010](../research/glass_ceiling/historical_report_inventory_20261228/batch_010.md) : 200/6 353 supplémentaires, 2 221 cumulés. SEAM/RIFT terminal/ordre, RESERVOIR/SEQUENCE capacité effective, PRISM/REACT/REFRACT combinaisons historiques, POLYRHYTHM coïncidences chevauchantes. 333 lots / 12 261 évaluations inchangés.

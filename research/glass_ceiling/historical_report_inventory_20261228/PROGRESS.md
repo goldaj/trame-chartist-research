@@ -17,3 +17,5 @@
 28 décembre 10 h 40 : [lot 008](batch_008.md), 160/6 353 relus, 6 193 restant, aucun écart ni exclusion. Total 2 181 rapports. Pas de nouvelle simulation.
 
 28 décembre 10 h 45 : [lot 009](batch_009.md), 180/6 353 relus, 6 173 restant, aucun écart ni exclusion. Total 2 201 rapports. Pas de nouvelle simulation.
+
+28 décembre 10 h 50 : [lot 010](batch_010.md), 200/6 353 relus, 6 153 restant, aucun écart ni exclusion. Total 2 221 rapports. Pas de nouvelle simulation.
