@@ -4348,3 +4348,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Transport inter-actifs NB-CANDLE H1](../results/experiments/20261228_h1_factorized_candle_cross_asset/REPORT.md) :40 évaluations (8/8 BA BTC),24 SHA,164480 normalisations,8726 TRAIN long/1430+1430 DEV. LTC nov–déc NB-CANDLE54,751 vs LAST53,314 borne+.149; NB-ALL56,055 borne+1,178 (109R72H), ETH NB-CANDLE56,398 vs55,120 borne−.056. BTC58,346 déjà connu. Les trois actifs perdent NB-CANDLE août–septembre ; BTC court vs natif à dates communes ne dépasse pas natif. Transport partiel même époque, pas de confirmation. **414 lots,16 814 évaluations (147 H1,267 J1/autres),3 181 rapports,5 193 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Persistance topologique J1](../results/experiments/20261228_d1_excursion_persistence_topology/REPORT.md) :36 évaluations,15 625 fixtures avec égalités,3 504 différences TURNS/STRONG, aire des composantes et invariances exactes. 2017 MAX55,983 vs LAST46,597 bornes+3,532/+1,598/+3,033 vs LAST/TURNS/LAG. 2019 STRONG59,681 vs LAST51,005 borne+3,732 mais vs TURNS−2,285. 2020/21 STRONG49,701 vs LAST57,362. Aucun transport. **415 lots,16 850 évaluations (147 H1,268 J1/autres),3 181 rapports,5 193 historiques supplémentaires restant.** Réserve fermée.
