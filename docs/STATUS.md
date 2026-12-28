@@ -1387,6 +1387,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [42 évaluations](../results/experiments/20261228_d1_factorized_joint_context/REPORT.md),150912 normalisations/ordre, fixture duplication parité H1. LOOKUP TRAIN80,829%, DEV49,643 (199/731 clés inédites) ; NB-CANDLE51,399 vs LAST57,362,−42 nettes borne−9,786 ; NB-ALL51,561 et TREE49,906. TREE2017 54,524 vs46,597 puis échec. Pas de transport. **252 lots,8298 évaluations (91 H+1,161 autres),17786 candidats internes,968 précédents,1470 rapports.** Réserve fermée.
 
+### 28 décembre 2026 · Relecture historique 072
+
+- [20 autres rapports (positions 1421–1440)](../research/glass_ceiling/historical_report_review_20261227/batch_072.md) : AMPLITUDEMIX auxiliaire insuffisant, DUALVENUE labels non indépendants, MASKEDRHYMES dimension redondante, ECHOINSIDE confirmation close, PPIFUSION/CONCORD épisodes communs≠indépendance, MARGINTHERMOSTAT ablations plus fortes. **1490 rapports lus (50+1440),531 chemins restent ;252 lots/8298 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
