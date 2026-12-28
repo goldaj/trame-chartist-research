@@ -1628,6 +1628,11 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 1701–1720)](../research/glass_ceiling/historical_report_review_20261227/batch_086.md) : MARGINLEDGER Brier confiance/bascule, SIGNGATE gain volume auxiliaire, DIRHINGE perte directionnelle sans nouveau signal, FIBPHRASE retard cadence ancien témoin, PUTCALLCHECK droits/horloge, HOURVOICESAUDIT meilleur témoin apparié. **1770 rapports lus (50+1720),251 chemins restent ;285 lots/9731 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
 
+
+### 28 décembre 2026 · Diffusion du cube 12 signes multi-actifs
+
+- [64 évaluations,504 fixtures](../results/experiments/20261228_world_d1_three_day_sign_cube_diffusion/REPORT.md). 326/4096 cellules TRAIN,218/731 DEV absentes. BTC LOOKUP NLL1,37181→DIFF50 .68703/LOCK50 .68686, COUNT .68845 ; BA53,406/54,512/54,944 <COUNT59,011, LOCK50−31 nettes borne−6,196 ; REV55,772 rival. ETH LOCK50 2019 57,000 vs53,396 borne+.479→55,008, pas de transport. **286 lots,9795 évaluations (102 H+1,184 autres),17786 candidats internes,968 précédents,1770 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
