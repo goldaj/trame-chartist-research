@@ -4171,3 +4171,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Factorisation cycle/syndrome H+1](../results/experiments/20261228_h1_cycle_syndrome_factorization/REPORT.md) : 12 évaluations dont 4 replays, 16 384 fixtures, 56/64 masques légaux, 2 882 reconstructions identiques. LEGAL exact PARITY en décisions, SYNDROME/CYCLE exact LAST. FACTOR 54,666/56,627 vs55,108/56,913, −6/−4 bonnes réponses, bornes−0,914/−0,559 pp. **376 lots,14 680 évaluations (135 H1,241 J1/autres),2 801 rapports,5 573 supplémentaires restant.** Aucun 60 % confirmé, réserve fermée.
+
+
+- [Inventaire historique supplémentaire 040](../research/glass_ceiling/historical_report_inventory_20261228/batch_040.md) : 20 textes lus intégralement SHA conformes. DEADLINE unique vs faisable, dominance ex æquo par rangs moyens, DUO alterné signe inverse exact mais frontière distincte, FORMCUBE palier3 alias centres, FORMCUBE-STOP échec causal, DIAGONAL-CORNERS champ à frontière fixe. **376 lots,14 680 évaluations,2 821 rapports,5 553 historiques supplémentaires restant.** Aucun nouveau fit ni réserve.
