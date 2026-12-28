@@ -1,0 +1,243 @@
+{
+  "fixture": {
+    "indep_sd": 0.1633589615815544,
+    "sync_equal": true,
+    "sync_sd": 0.2925832805890434
+  },
+  "hashes": {
+    "2018-01": "007da2f49530adc43801bb53ea8965a80b2ec1e8cd6bd140a719bc86e8233d31",
+    "2018-02": "ebbca787208c4243d878d4e07c41ac4556ea3e5f58fa42bfc12672482a2e27be",
+    "2018-03": "74b794d2f2221925d3f62094b67de75989acd02a9094a027d7e69e253e35de0d",
+    "2018-04": "4922175b5b1702a71f4a15753ffe638d163f737c5878f7a9d2fe8923112d28d4",
+    "2018-05": "f8cd754629a336a713d871d752b9cd574d7871d8991c61d2ae4d73a7c205b5b9",
+    "2018-06": "cbbfcf080e1476ee9d88694774363b3b4ef428dec42e31102ca64ea3c5b4c31a",
+    "2018-07": "04a693658b7e06e172afebf06f31444c853688a0dd93193a05913c52f40d50fe",
+    "2018-08": "44512d29913715dbe653215516c27f162e7417f81450d0a96f3a47eeb6ff091b",
+    "2018-09": "262158769c85b18d66631cd40c3226fcedb4cdf5e1033b967f79f3d542d4da77",
+    "2018-10": "afe267689c5e5fe8dc683054a181439ffa6fb6730b26336bd9a3d48b5ed8d025",
+    "2018-11": "26956a649a77f091cf508f07c6c2640f3c640b78bf9730ae4aabef67a2d941da",
+    "2018-12": "a0cf4660c1a27fb54e7418bc72b32dcf226f91fee1b20d4af1e128a01bddfc15",
+    "2019-08": "221616f07d96e6a377e2e45422ede816bef930b075652a043e9f7523b99fb121",
+    "2019-09": "5d8dd5bac7ca82534f7de3f4303922843397bb3f8db2d7882eaed4d381f6cd2d",
+    "2019-11": "5fe3f9dbb257dd5e33e3a9a0f1f8c162dea3fd08bb4dad882d5bfb78e53997fd",
+    "2019-12": "ff3a4e886c00c7b72d98a1ff74a7656996a416a27ceb50e6e33fc882a3e84d79"
+  },
+  "normalization_checks": 98688,
+  "parity": 24,
+  "peer_hashes": {
+    "ETH": {
+      "2019-08": "abea507410fc259e2fbfdf2c792da56a288ecfbb27abd430458f37af6b98442d",
+      "2019-09": "f7fc2ce03792f4d4a1f565013f07eb3af05bbfabec669ebeeee9b119fe616d14",
+      "2019-11": "e69d3ed044f8995de15c22f639368c02715673b4d164487f0e21dce5a45d12a1",
+      "2019-12": "1556ea3774b4cf9c27a9e165e88af632a7888b9de514fcb0a591ded94cf89ccd"
+    },
+    "LTC": {
+      "2019-08": "baa0f06a3a36976f0e9a54809f30460cffdabb6df4974d21bedb522cdaf9023b",
+      "2019-09": "36dd5d174dc1b58ecfbb657b2d7e559b5498fa2da63a094b5447e8d4e6306dac",
+      "2019-11": "0059645573760d4b0abf8f996dadfa2e7d61cc87d1a81cef239e3a6161a7dbd9",
+      "2019-12": "a50272c8e98d905d327b9ab5c9f705beb78b64285c8d2841f90f1192a8a49497"
+    }
+  },
+  "windows": [
+    {
+      "arms": [
+        {
+          "asset_deltas": [
+            -0.0019679061830848235,
+            -0.005712878601329723,
+            -0.016270102511050502
+          ],
+          "delta_mean": -0.00798362909848835,
+          "independent": {
+            "lower": -0.015468341347214023,
+            "mean": -0.008022224588989624,
+            "sd": 0.004676490653237712,
+            "upper": -0.00023446906348641738
+          },
+          "name": "NB-CANDLE",
+          "pairs": [
+            {
+              "both_harm": 9,
+              "both_repair": 7,
+              "corr": 0.05819470262097321,
+              "expected_harm": 3.8265734265734266,
+              "expected_repair": 2.702097902097902,
+              "pair": "BTC/LTC"
+            },
+            {
+              "both_harm": 15,
+              "both_repair": 9,
+              "corr": 0.10648039037905947,
+              "expected_harm": 4.304895104895105,
+              "expected_repair": 2.6055944055944056,
+              "pair": "BTC/ETH"
+            },
+            {
+              "both_harm": 11,
+              "both_repair": 5,
+              "corr": 0.0892198681320063,
+              "expected_harm": 4.078321678321679,
+              "expected_repair": 2.114685314685315,
+              "pair": "LTC/ETH"
+            }
+          ],
+          "synchronous": {
+            "lower": -0.016645750885839583,
+            "mean": -0.007973403440483582,
+            "sd": 0.005351561162914781,
+            "upper": 0.0008102887999286365
+          }
+        },
+        {
+          "asset_deltas": [
+            -0.002282340172517487,
+            0.004136912090618075,
+            -0.01723604188219066
+          ],
+          "delta_mean": -0.005127156654696691,
+          "independent": {
+            "lower": -0.014766568974034467,
+            "mean": -0.005400550451686362,
+            "sd": 0.005692225544727562,
+            "upper": 0.0039601911801101924
+          },
+          "name": "NB-ALL",
+          "pairs": [
+            {
+              "both_harm": 15,
+              "both_repair": 11,
+              "corr": 0.0611305780432152,
+              "expected_harm": 5.8545454545454545,
+              "expected_repair": 5.468531468531468,
+              "pair": "BTC/LTC"
+            },
+            {
+              "both_harm": 15,
+              "both_repair": 12,
+              "corr": 0.05977603649268086,
+              "expected_harm": 6.872727272727273,
+              "expected_repair": 4.814685314685315,
+              "pair": "BTC/ETH"
+            },
+            {
+              "both_harm": 18,
+              "both_repair": 5,
+              "corr": 0.05369658788225141,
+              "expected_harm": 6.9482517482517485,
+              "expected_repair": 5.211188811188811,
+              "pair": "LTC/ETH"
+            }
+          ],
+          "synchronous": {
+            "lower": -0.01531063491401304,
+            "mean": -0.005080168293267441,
+            "sd": 0.006226117557234965,
+            "upper": 0.005115183009774693
+          }
+        }
+      ],
+      "n": 1430,
+      "window": "2019AugSep"
+    },
+    {
+      "arms": [
+        {
+          "asset_deltas": [
+            0.014851000892116509,
+            0.01437099227066773,
+            0.012771948086506835
+          ],
+          "delta_mean": 0.013997980416430357,
+          "independent": {
+            "lower": 0.00680900497026134,
+            "mean": 0.013808877137494863,
+            "sd": 0.004374034626001975,
+            "upper": 0.021188804358226798
+          },
+          "name": "NB-CANDLE",
+          "pairs": [
+            {
+              "both_harm": 9,
+              "both_repair": 13,
+              "corr": 0.11168183646058424,
+              "expected_harm": 2.265734265734266,
+              "expected_repair": 3.9846153846153847,
+              "pair": "BTC/LTC"
+            },
+            {
+              "both_harm": 9,
+              "both_repair": 15,
+              "corr": 0.14194332886013622,
+              "expected_harm": 2.265734265734266,
+              "expected_repair": 3.9846153846153847,
+              "pair": "BTC/ETH"
+            },
+            {
+              "both_harm": 5,
+              "both_repair": 15,
+              "corr": 0.08624329698754166,
+              "expected_harm": 2.5174825174825175,
+              "expected_repair": 4.1461538461538465,
+              "pair": "LTC/ETH"
+            }
+          ],
+          "synchronous": {
+            "lower": 0.005535720467544609,
+            "mean": 0.014052289421140361,
+            "sd": 0.005236432675041333,
+            "upper": 0.02254514550175865
+          }
+        },
+        {
+          "asset_deltas": [
+            0.0096469879329504,
+            0.02741130081683207,
+            0.007152486592144885
+          ],
+          "delta_mean": 0.014736925113975785,
+          "independent": {
+            "lower": 0.0062624138637259776,
+            "mean": 0.014543513418935474,
+            "sd": 0.005156059398356102,
+            "upper": 0.02307108525482976
+          },
+          "name": "NB-ALL",
+          "pairs": [
+            {
+              "both_harm": 12,
+              "both_repair": 11,
+              "corr": 0.0668890173831,
+              "expected_harm": 3.9272727272727272,
+              "expected_repair": 6.9363636363636365,
+              "pair": "BTC/LTC"
+            },
+            {
+              "both_harm": 13,
+              "both_repair": 17,
+              "corr": 0.11006246102960163,
+              "expected_harm": 4.527272727272727,
+              "expected_repair": 5.8545454545454545,
+              "pair": "BTC/ETH"
+            },
+            {
+              "both_harm": 11,
+              "both_repair": 13,
+              "corr": 0.07193776543055626,
+              "expected_harm": 4.179020979020979,
+              "expected_repair": 7.012587412587413,
+              "pair": "LTC/ETH"
+            }
+          ],
+          "synchronous": {
+            "lower": 0.005743860449514801,
+            "mean": 0.014710772797596573,
+            "sd": 0.0054963723179654745,
+            "upper": 0.023648827195740785
+          }
+        }
+      ],
+      "n": 1430,
+      "window": "2019NovDec"
+    }
+  ]
+}

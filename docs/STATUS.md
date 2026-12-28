@@ -4363,3 +4363,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Inventaire historique supplémentaire 060](../research/glass_ceiling/historical_report_inventory_20261228/batch_060.md) :20 textes ; axes et couverture des taux, courbure locale/globale, cohérence des jambes, expiration VXST, nomenclature, millésimes et événements indépendants. **417 lots,16 910 évaluations,3 221 rapports,5 153 historiques supplémentaires restant.** Aucun fit, réserve fermée.
+
+
+- [Dépendance calendaire du transfert H1](../research/glass_ceiling/20261228_h1_factorized_candle_calendar_dependence/REPORT.md) :24 BA rejouées exactes, 4 diagnostics ; 24 SHA, 98 688 normalisations. NB-CANDLE nov–déc moyenne +1,400 pp, borne synchrone +0,554 vs naïve +0,681, corrélations .086–.142 et 13/15/15 réparations simultanées vs 3,98/3,98/4,15 attendues ; août–septembre −0,798 pp. NB-ALL nov–déc +1,474 pp borne synchrone +0,574, août–septembre −0,513. Les quatre écarts-types synchrones dépassent les indépendants. Pas de transport temporel ni validation indépendante. **418 lots,16 934 évaluations/replays (149 H1,269 J1/autres),3 221 rapports,5 153 restant.** Réserve fermée.
