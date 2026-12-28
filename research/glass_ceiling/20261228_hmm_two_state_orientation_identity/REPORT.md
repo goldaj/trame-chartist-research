@@ -1,0 +1,11 @@
+# Identité d'orientation du HMM stationnaire à deux états
+Protocole d8180176199209928a032d01a8ff76bb3f39460a, erratum exact 94752206bc7d2a8c85470dfca5a38d745e1156e7. **73 984 configurations, 1 771 520 vérifications par produits croisés entiers**, huit retards. Le test flottant initial a bloqué aux cas conditionnels près des extrêmes ; le correctif est arithmétique, sans changement du domaine. 4096 cellules conditionnelles dégénérées (μ=0 ou1) exclues du seul contraste conditionnel, pas du test de covariance.
+ 
+Soit H_t∈{0,1} caché, a=P(0→1), b=P(1→0), π=(b,a)/(a+b), λ=1−a−b, émission Y_t∈{0,1} avec probabilité p_{H_t}, indépendance conditionnelle des émissions sachant les états. Stationnarité supposée. Alors E(H_{t+k}−π1|H_t)=λ^k(H_t−π1) par itération de la transition. E(Y_t|H_t)=p0+(p1−p0)H_t ; pour k≥1 l'indépendance conditionnelle élimine la covariance résiduelle. D'où
+`Cov(Y_t,Y_{t+k}) = π0 π1 (p1−p0)^2 λ^k`.
+ 
+Pour μ=E(Y_t)∈(0,1), la différence des probabilités conditionnelles P(Y_{t+k}=1 | Y_t=1)−P(Y_{t+k}=1 | Y_t=0) vaut Cov/[μ(1−μ)] par développement du tableau conjoint. Les produits croisés du programme le vérifient indépendamment sur le domaine entier.
+ 
+**Conséquence :** à retard 1, l'association stationnaire non nulle a le signe de λ, indépendamment de la permutation des noms des états. Un HMM stationnaire à transitions persistantes (a+b<1) ne peut donc pas représenter une association de signe négative à retard 1. À retard pair, covariance toujours non négative ; un HMM alternant (a+b>1) peut représenter contraste négatif au retard 1, mais avec alternance de signe imposée aux retards. Cela ne contraint pas tous les HMM de plus de deux états, émissions dépendantes, non-stationnarité, ni toutes les décisions d'un filtre conditionné à l'historique complet.
+ 
+Sur la grille synthétique : 28 560 covariances positives au retard1, 36 992 négatives, 8 432 nulles ; ces fréquences sont combinatoires, pas probabilités de marché. Nos initialisations HMM-A/B étaient persistantes au départ, mais nous n'avons pas publié ni déduit le signe final de λ des modèles ajustés ; l'EM peut modifier les transitions. Le diagnostic indique un mécanisme à contrôler, ne démontre pas à lui seul la cause des inversions observées. Aucun fit, score marché, promotion, ni modification de seuil. Reproduction `node run.js`.

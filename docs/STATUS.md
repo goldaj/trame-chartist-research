@@ -1267,6 +1267,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Régimes cachés H+1](../results/experiments/20261228_h1_hidden_regime_emission/REPORT.md) : 14 évaluations,544 fixtures. OBS-JOINT exact LAST54,907/57,060 %, NLL meilleure seconde. HMM-SIGN-A48,918/49,503 (−108/−117 nettes), B45,093/42,940 inverse les 2906 décisions ; NLL TRAIN proche log2. Aucun transport. **227 lots,7378 ajustements (79 H+1,148 autres),968 synthétiques précédents,1350 rapports lus.** Réserve fermée.
 
+- [Identité d'orientation HMM stationnaire deux états](../research/glass_ceiling/20261228_hmm_two_state_orientation_identity/REPORT.md) : 73 984 configurations,1 771 520 vérifications exactes après erratum numérique. Covariance à retard k=π0π1(p1−p0)^2(1−a−b)^k ; persistance positive ne représente pas une association négative au retard1, tous retards pairs covariance≥0. Ne conclut pas sur λ ajusté ni filtre complet. Diagnostic sans fit ; **227 lots/7378 ajustements,1350 rapports lus** inchangés.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
