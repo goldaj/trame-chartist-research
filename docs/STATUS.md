@@ -4309,3 +4309,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Mise à jour préquentielle analogues J1](../results/experiments/20261228_d1_disjoint_prequential_update/REPORT.md) :90 évaluations (30/30 BA replays,60 nouvelles),3840 fixtures,915 recomptages,30/30 premières décisions/probas. CLOSE-CUMUL2019 55,456 vs fixe51,005 borne+.927 ; 2020/21 54,583 vs LAST57,362 borne−4,368. REVERSE-MIN-ROLL56,724 vs 56,011 borne−.653, SIGNED-CUMUL exact LAST. Aucun transport. **405 lots,16 416 évaluations (143 H1,262 J1/autres),3 101 rapports,5 273 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Retour de réponse monde J1](../results/experiments/20261228_world_coarse_unanimity_prequential/REPORT.md) :120 évaluations (40/40 BA replays,80 nouvelles),16 SHA,768 fixtures feedback,1200 recomptages,32/32 première proba. BTC fixe60,524, CUMUL59,623 (−.901pp vs fixe borne−2,098 ; vs LAST57,362 borne+.493, vs COUNT borne−.409), ROLL58,891. ETH CUMUL COUNT57,316 borne+.438 vs fixe, XRP ROLL UNAN58,072 borne+.197 vs COUNT mais pas LAST. Pas de transport du seuil. **406 lots,16 536 évaluations (143 H1,263 J1/autres),3 101 rapports,5 273 historiques supplémentaires restant.** Réserve fermée.
