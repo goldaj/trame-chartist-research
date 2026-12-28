@@ -1558,6 +1558,11 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [54 évaluations,26244 fixtures,209952 préfixes](../results/experiments/20261228_d1_predecessor_edit_clock/REPORT.md). **906 événements durées exactes retardées**. REPEAT178/170 fermetures/déclenchements vsREVERSE192/186, CLOCK179/134. REPEAT55,281 vs CLOCK49,925 +44 correctes nettes borne+2,301, TOKEN51,356 +33 borne+1,791 ; FIX4 52,309 borne−1,083. Mais LAST57,362, REPEAT−7 nettes borne−6,807. Contrôle de placement/contenu intéressant, pas de promotion. **276 lots,9423 évaluations (98 H+1,178 autres),17786 candidats internes,968 précédents,1710 rapports.** Réserve fermée.
 
+
+### 28 décembre 2026 · Horloge du mot précédent H+1
+
+- [18 évaluations,26244 fixtures,209952 préfixes](../results/experiments/20261228_h1_predecessor_edit_clock/REPORT.md). **2995 événements durées exactes**, REPEAT≠CLOCK931/946, CLOCK≠TOKEN805/821. REPEAT54,313/57,528 vsLAST54,907/57,060, −8/+7 bonnes nettes, bornes−1,079/+.033. VsCLOCK +8/+12 nettes mais bornes négatives, pas de transport du gain J+1. AGE/LENGTH/EMIT/FIX4 exact LAST. **277 lots,9441 évaluations (99 H+1,178 autres),17786 candidats internes,968 précédents,1710 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
