@@ -1503,6 +1503,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [64 évaluations,62500 fixtures,375000 préfixes](../results/experiments/20261228_world_d1_peer_dominant_move_clocks/REPORT.md). BTC MAX598 fermetures pairs502 déclenchées, co-clôtures321/260/112/38; FRESH≠vote473/731. MAX56,200 vsCOUNT59,011−13 nettes, FRESH53,691−32. LTC MAX53,726 vsCOUNT51,533 +18 nettes borne+.106 mais LAST53,245 borne négative; pas de transport. **268 lots,9025 évaluations (96 H+1,172 autres),17786 candidats internes,968 précédents,1650 rapports.** Réserve fermée.
 
+### 28 décembre 2026 · Identité de fragilité de toute lettre
+
+- [Diagnostic synthétique](../research/glass_ceiling/20261228_dominant_move_any_removal_identity/REPORT.md),390625 mots/3125000 préfixes. MAX implique ANY, pas réciproque ; ANY iff S>0 et P>S ou S<0 et N<S. 18718 mots avec déclenchement ANY seul,23830 premières clôtures plus tôt, jamais plus tard; 142536 préfixes ANY non MAX, dominant signe opposé. Exemple[2,−1,−2]. Pas de fréquence marché ni backtest ; **268 lots/9025 évaluations,1650 rapports inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
