@@ -4306,3 +4306,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Transport analogues H1](../results/experiments/20261228_h1_disjoint_analogue_transport/REPORT.md) :32 évaluations (30 nouveaux bras +2 replays de contrôle),16 SHA,1 048 576 fixtures et7/7 décomptes exacts JS/Python. 8739 TRAIN/1443+1443 DEV, LAST55,099/56,902, anciens55,058/56,932 reproduits sur ancien support. Les cinq votes exact LAST malgré centaines d'émissions différentes ; MIN-NEAREST55,217 première borne−.140. Aucun transfert. **404 lots,16 326 évaluations (143 H1,261 J1/autres),3 101 rapports,5 273 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Mise à jour préquentielle analogues J1](../results/experiments/20261228_d1_disjoint_prequential_update/REPORT.md) :90 évaluations (30/30 BA replays,60 nouvelles),3840 fixtures,915 recomptages,30/30 premières décisions/probas. CLOSE-CUMUL2019 55,456 vs fixe51,005 borne+.927 ; 2020/21 54,583 vs LAST57,362 borne−4,368. REVERSE-MIN-ROLL56,724 vs 56,011 borne−.653, SIGNED-CUMUL exact LAST. Aucun transport. **405 lots,16 416 évaluations (143 H1,262 J1/autres),3 101 rapports,5 273 historiques supplémentaires restant.** Réserve fermée.
