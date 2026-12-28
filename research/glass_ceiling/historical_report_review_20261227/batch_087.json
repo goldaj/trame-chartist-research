@@ -1,0 +1,149 @@
+{
+  "snapshot": "2e8db81b333f3fc7afa33aa2eb24cf7d0d4778a4",
+  "range": [
+    1721,
+    1740
+  ],
+  "reports": [
+    {
+      "path": "results/experiments/20261207_s3r_d1_debtclause/REPORT.md",
+      "sha": "0cb40bae5618fff77f8244daff8f975683a0ad6f",
+      "lines": 16,
+      "status": "read",
+      "takeaway": "DEBTCLAUSE : conserver le dépassement crée des frontières et durées différentes ; même frontières résumé classique rivalise, pas de gain."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_wardphrase/REPORT.md",
+      "sha": "c19793da6e771e4cbcd11f54a2606834ca40fe21",
+      "lines": 16,
+      "status": "read",
+      "takeaway": "WARDPHRASE : fusion après clôture de fenêtre (pas flux immuable) ; frontière fixe ou retours permutés rivalisent malgré Brier nominal."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_volumeecho/REPORT.md",
+      "sha": "191600193bae0cf4be742655d23fbe522b54ff73",
+      "lines": 17,
+      "status": "read",
+      "takeaway": "VOLUMEECHO : volume avant réponse vs pendant réponse, fragment ouvert non fictif ; non-linéaire tanh ne bat pas linéaire, ordre réel ne bat pas repère."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_rrprevbound/REPORT.md",
+      "sha": "4102fceb24fe858da44e210b799aaba67b4d3b98",
+      "lines": 8,
+      "status": "read",
+      "takeaway": "RRPREVBOUND : millésimes ALFRED sondés négatifs même plus tard, ne pas interpoler ni assimiler registres ; pas de nouvelles requêtes."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_fedsheetjan/REPORT.md",
+      "sha": "117b669b7605fa10fbbf56a0ac405742cedffcd9",
+      "lines": 8,
+      "status": "read",
+      "takeaway": "FEDSHEETJAN : deltas de moyennes entre deux éditions contrôlées ; quelques transitions janvier, pas saisonnalité prouvée, agrégé RRP ≠ ON RRP."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_fedsheetnotice/REPORT.md",
+      "sha": "f0879f0a9fa1da79170b45e12172ec44b8a6a7ac",
+      "lines": 8,
+      "status": "read",
+      "takeaway": "FEDSHEETNOTICE : entête différente normalisée après date vérifiée, regroupement sous-postes interdit équivalence implicite, heure annoncée ≠ accès mesuré."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_hourvoices/REPORT.md",
+      "sha": "bdc04a3d6f22f4e919c6a13e6360332b3bd98f04",
+      "lines": 14,
+      "status": "read",
+      "takeaway": "HOURVOICES : grammaire sur prévisions effectivement émises non résultats futurs; pool rétrospectif, marges simples rivalisent, divergences rares."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_dayvoices/REPORT.md",
+      "sha": "1dbdecb3671fbeb88430d05c51be79fc26b6dca0",
+      "lines": 15,
+      "status": "read",
+      "takeaway": "DAYVOICES : unique prévision D1 répétée sur beaucoup d'heures ≠ observations indépendantes, délai après émission, prix courant/marge retardée rivalisent."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_jointletter/REPORT.md",
+      "sha": "6e1f4dc6b4f0b26331a19145e230e001e746bb95",
+      "lines": 14,
+      "status": "read",
+      "takeaway": "JOINTLETTER : lettre conjointe et direction positive identifiée, agrégation masse hausse; gain de lettre ≠ gain directionnel, ancien précurseur de la décomposition récente."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_lettergap/REPORT.md",
+      "sha": "f0a53b7dfad5776f1e6661783c38fdeb388fddc8",
+      "lines": 15,
+      "status": "read",
+      "takeaway": "LETTERGAP : prévision symbolique intra-jour différente de cible J+1 ; deux apprentissages et embargo, surprise ne prédit pas mieux lendemain."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_fixedshare/REPORT.md",
+      "sha": "6c5e3d629fbef80cece0dbc04a323390759ccf69",
+      "lines": 15,
+      "status": "read",
+      "takeaway": "FIXEDSHARE H1 : mélange actualisé sous délai d'étiquette, beaucoup d'experts effectifs; calibration nominalement mieux sans direction."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_fixedshare/REPORT.md",
+      "sha": "44da2985d65215a7352e7e3f842eb255ddcc3d01",
+      "lines": 15,
+      "status": "read",
+      "takeaway": "FIXEDSHARE D1 : poids de probabilité conditionnels sous délai conservateur, pas gain directionnel ; ne pas retuner."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_fedsheetcal/REPORT.md",
+      "sha": "23775c03b07acbf34de7d7d2021129a9a887d0d5",
+      "lines": 7,
+      "status": "read",
+      "takeaway": "FEDSHEETCAL : éditions jours fériés non déductibles du mercredi comptable, indice officiel des dates sans première diffusion ; ne pas avancer l'information."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_fedsheethol/REPORT.md",
+      "sha": "8025ba545476b50432ddc17285bea1d729c06648",
+      "lines": 12,
+      "status": "read",
+      "takeaway": "FEDSHEETHOL : observation du mercredi vs édition retardée, heure affichée partielle; deltas moyenne != mercredi et RRP agrégé != ON."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_rrpvintagewed/REPORT.md",
+      "sha": "e4a60122a424fb730ac4aa97bd2c4dcf7730915d",
+      "lines": 7,
+      "status": "read",
+      "takeaway": "RRPVINTAGEWED : concordances jour même et absences précédentes sur petits lots, ALFRED disponibilité non équivalente à opérateur et heure inconnue."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_reentry/REPORT.md",
+      "sha": "1d2653c4b63a66d416a83920799820901a2c04af",
+      "lines": 14,
+      "status": "read",
+      "takeaway": "REENTRY : témoin niveaux permutés préserve extrêmes mais change nombre de franchissements, demande un témoin apparié en nombre et durée."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_reentryorder/REPORT.md",
+      "sha": "f300e8662521528a18dd3dff505b5976a2bf8785",
+      "lines": 14,
+      "status": "read",
+      "takeaway": "REENTRYORDER : ancien contrôle exact nombre, longueurs par signe, ordre des signes, marges et ouverts; permute affectation durées entre fragments même signe, pas reconstruire prix. Pas gain."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_corridorroute/REPORT.md",
+      "sha": "97b13322d303f3ab193a528b92de17d070d51f32",
+      "lines": 14,
+      "status": "read",
+      "takeaway": "CORRIDORROUTE : pool fixe, contexte appris passé, oracle complémentarité non prévision, sélecteur global meilleur que couloir actuel."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_exotic_novelphrase/REPORT.md",
+      "sha": "c0efbd7905afed4a07c8f415f9177255465add22",
+      "lines": 15,
+      "status": "read",
+      "takeaway": "NOVELPHRASE : décomposition LZ78 reconstructible, préfixes immuables à ancre fixe mais fenêtre roulante n'est pas journal global; nombre phrases ≠ coût bits ni précision."
+    },
+    {
+      "path": "results/experiments/20261207_s3r_d1_clockrace/REPORT.md",
+      "sha": "53d77bae96dbcaf89fabdcf4cf10b7b62daa424d",
+      "lines": 15,
+      "status": "read",
+      "takeaway": "CLOCKRACE : fermeture budgets prix/volume, cap et état ouvert, permutation cadence approchée mais types fermeture changent; pas attribution directionnelle."
+    }
+  ]
+}

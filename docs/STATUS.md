@@ -1648,6 +1648,11 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [42 évaluations,504 fixtures](../results/experiments/20261228_d1_hamming_block_factorial/REPORT.md). **18/18 BA anciennes reproduites**. Récent LOOKUP48,412, HISTORY48,546, CANDLE50,280, BOTH-LOCK53,044 vsLAST57,362 ; NLL1,90482→.70873/.81415/.69263. HISTORY-REV52,511 rival. CANDLE2016/18 gains locaux bornes+2,303/+3,848 puis échec. Pas de transport. **288 lots,9851 évaluations (103 H+1,185 autres),17786 candidats internes,968 précédents,1770 rapports.** Réserve fermée.
 
+
+### 28 décembre 2026 · Relecture historique 087
+
+- [20 autres rapports (positions 1721–1740)](../research/glass_ceiling/historical_report_review_20261227/batch_087.md) : **REENTRYORDER ancien témoin à durées exactement appariées par signe** et permutation des résumés, distinct du nouveau CLOCK-LAG en flux ; JOINTLETTER/LETTERGAP lettre≠direction, FIXEDSHARE calibration≠sens, NOVELPHRASE ancre≠journal, HOURVOICES/DAYVOICES dépendance, FEDSHEET/RRP vintage. **1790 rapports lus (50+1740),231 chemins restent ;288 lots/9851 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
