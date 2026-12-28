@@ -1,0 +1,7 @@
+# Préenregistrement : puissance de confirmation BA 60 % sous indépendance (diagnostic synthétique)
+
+Objectif TRAME : borne inférieure unilatérale 95 % >=60 % sur lot intact indépendant, non pas maximum DEV. Pour comprendre la quantité d'évidence nécessaire, poser un modèle *artificiel* où les prédictions correctes sont des Bernoulli indépendantes à l'intérieur des deux classes, avec tailles n0,n1 fixes. Aucun marché, aucune estimation de taille effective réelle, aucun changement de protocole de promotion par blocs.
+
+La BA empirique = (X0/n0+X1/n1)/2. Hoeffding sur variables indépendantes bornées pondérées donne P(BA_emp−BA_vraie≥e)≤exp(-8 e²/(1/n0+1/n1)), donc marge e95=sqrt(log20·(1/n0+1/n1)/8). Ce seuil conservateur, non une nouvelle règle de sélection, permet de calculer puissance exacte numérique via deux binomiales sous alternatives connues. Comparer n=500,731,1462,3650,10000,15000, classe approximativement équilibrée ou45/55 ; BA vraie .60/.62/.65, rappels égaux ou écart±.15 de la BA entre classes. 
+- Vérification par énumération directe pour n0,n1 entre1 et6, probabilités .25/.5/.75, seuils .5/.6/.75. Normalisation PMF calculée depuis mode, tests de masse et taux de passage sous BA=.60 <=5 %. 
+- Rapporter seuil descriptif et probabilité de passage, écart raw/BA ; discuter le coût de la dépendance temporelle, sans extrapoler aux données BTC. 108 scénarios artificiels, 972 checks, budget JS <60s, aucune réserve ni fit ni source externe.
