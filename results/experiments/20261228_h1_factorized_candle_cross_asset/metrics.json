@@ -1,0 +1,1115 @@
+{
+  "duplicate_fixture": {
+    "chain_abs_logodds": 1.3857378796112945,
+    "nb_abs_logodds": 2.7356645965603104
+  },
+  "hashes": {
+    "2018-01": "007da2f49530adc43801bb53ea8965a80b2ec1e8cd6bd140a719bc86e8233d31",
+    "2018-02": "ebbca787208c4243d878d4e07c41ac4556ea3e5f58fa42bfc12672482a2e27be",
+    "2018-03": "74b794d2f2221925d3f62094b67de75989acd02a9094a027d7e69e253e35de0d",
+    "2018-04": "4922175b5b1702a71f4a15753ffe638d163f737c5878f7a9d2fe8923112d28d4",
+    "2018-05": "f8cd754629a336a713d871d752b9cd574d7871d8991c61d2ae4d73a7c205b5b9",
+    "2018-06": "cbbfcf080e1476ee9d88694774363b3b4ef428dec42e31102ca64ea3c5b4c31a",
+    "2018-07": "04a693658b7e06e172afebf06f31444c853688a0dd93193a05913c52f40d50fe",
+    "2018-08": "44512d29913715dbe653215516c27f162e7417f81450d0a96f3a47eeb6ff091b",
+    "2018-09": "262158769c85b18d66631cd40c3226fcedb4cdf5e1033b967f79f3d542d4da77",
+    "2018-10": "afe267689c5e5fe8dc683054a181439ffa6fb6730b26336bd9a3d48b5ed8d025",
+    "2018-11": "26956a649a77f091cf508f07c6c2640f3c640b78bf9730ae4aabef67a2d941da",
+    "2018-12": "a0cf4660c1a27fb54e7418bc72b32dcf226f91fee1b20d4af1e128a01bddfc15",
+    "2019-08": "221616f07d96e6a377e2e45422ede816bef930b075652a043e9f7523b99fb121",
+    "2019-09": "5d8dd5bac7ca82534f7de3f4303922843397bb3f8db2d7882eaed4d381f6cd2d",
+    "2019-11": "5fe3f9dbb257dd5e33e3a9a0f1f8c162dea3fd08bb4dad882d5bfb78e53997fd",
+    "2019-12": "ff3a4e886c00c7b72d98a1ff74a7656996a416a27ceb50e6e33fc882a3e84d79"
+  },
+  "normalization_checks": 164480,
+  "peer_hashes": {
+    "ETH": {
+      "2019-08": "abea507410fc259e2fbfdf2c792da56a288ecfbb27abd430458f37af6b98442d",
+      "2019-09": "f7fc2ce03792f4d4a1f565013f07eb3af05bbfabec669ebeeee9b119fe616d14",
+      "2019-11": "e69d3ed044f8995de15c22f639368c02715673b4d164487f0e21dce5a45d12a1",
+      "2019-12": "1556ea3774b4cf9c27a9e165e88af632a7888b9de514fcb0a591ded94cf89ccd"
+    },
+    "LTC": {
+      "2019-08": "baa0f06a3a36976f0e9a54809f30460cffdabb6df4974d21bedb522cdaf9023b",
+      "2019-09": "36dd5d174dc1b58ecfbb657b2d7e559b5498fa2da63a094b5447e8d4e6306dac",
+      "2019-11": "0059645573760d4b0abf8f996dadfa2e7d61cc87d1a81cef239e3a6161a7dbd9",
+      "2019-12": "a50272c8e98d905d327b9ab5c9f705beb78b64285c8d2841f90f1192a8a49497"
+    }
+  },
+  "windows": [
+    {
+      "asset": "BTC",
+      "classes": [
+        743,
+        687
+      ],
+      "n": 1430,
+      "ntrain": 8726,
+      "results": [
+        {
+          "ba": 0.5512223743782337,
+          "balanced_nll": 0.6881532644070776,
+          "name": "LAST",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsNATIVE": null
+        },
+        {
+          "ba": 0.5492544681951489,
+          "balanced_nll": 0.6887511658647653,
+          "name": "NB-CANDLE",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.0019679061830848235,
+            "flips": 145,
+            "harms": 76,
+            "lower": -0.01416622143417702,
+            "repairs": 69
+          },
+          "vsNATIVE": null
+        },
+        {
+          "ba": 0.5489400342057162,
+          "balanced_nll": 0.6898007185055937,
+          "name": "NB-ALL",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.002282340172517487,
+            "flips": 176,
+            "harms": 91,
+            "lower": -0.02000101851144552,
+            "repairs": 85
+          },
+          "vsNATIVE": null
+        },
+        {
+          "ba": 0.5500116565871472,
+          "balanced_nll": 0.6877597634692134,
+          "name": "TREE-ALL",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.0012107177910865297,
+            "flips": 200,
+            "harms": 102,
+            "lower": -0.018970588235294114,
+            "repairs": 98
+          },
+          "vsNATIVE": null
+        }
+      ],
+      "train_mode": "BTC2018",
+      "window": "2019AugSep"
+    },
+    {
+      "asset": "BTC",
+      "classes": [
+        724,
+        706
+      ],
+      "n": 1430,
+      "ntrain": 8726,
+      "results": [
+        {
+          "ba": 0.5686127588311709,
+          "balanced_nll": 0.6837724003581545,
+          "name": "LAST",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsNATIVE": null
+        },
+        {
+          "ba": 0.5834637597232875,
+          "balanced_nll": 0.679259878760637,
+          "name": "NB-CANDLE",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0.014851000892116509,
+            "flips": 128,
+            "harms": 54,
+            "lower": 0.002255952718990935,
+            "repairs": 74
+          },
+          "vsNATIVE": null
+        },
+        {
+          "ba": 0.5782597467641213,
+          "balanced_nll": 0.6803359163601044,
+          "name": "NB-ALL",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0.0096469879329504,
+            "flips": 169,
+            "harms": 78,
+            "lower": -0.003328239554982477,
+            "repairs": 91
+          },
+          "vsNATIVE": null
+        },
+        {
+          "ba": 0.5725412016965865,
+          "balanced_nll": 0.6825976539822514,
+          "name": "TREE-ALL",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0.003928442865415618,
+            "flips": 169,
+            "harms": 82,
+            "lower": -0.008852543675874253,
+            "repairs": 87
+          },
+          "vsNATIVE": null
+        }
+      ],
+      "train_mode": "BTC2018",
+      "window": "2019NovDec"
+    },
+    {
+      "asset": "LTC",
+      "classes": [
+        775,
+        655
+      ],
+      "n": 1430,
+      "ntrain": 8726,
+      "results": [
+        {
+          "ba": 0.5500861856685545,
+          "balanced_nll": 0.6884350252441404,
+          "name": "LAST",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsNATIVE": null
+        },
+        {
+          "ba": 0.5443733070672248,
+          "balanced_nll": 0.6859764388541074,
+          "name": "NB-CANDLE",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.005712878601329723,
+            "flips": 128,
+            "harms": 72,
+            "lower": -0.02020771077254691,
+            "repairs": 56
+          },
+          "vsNATIVE": null
+        },
+        {
+          "ba": 0.5542230977591727,
+          "balanced_nll": 0.684606550435224,
+          "name": "NB-ALL",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0.004136912090618075,
+            "flips": 184,
+            "harms": 92,
+            "lower": -0.011870211683149254,
+            "repairs": 92
+          },
+          "vsNATIVE": null
+        },
+        {
+          "ba": 0.5465254863334155,
+          "balanced_nll": 0.6842241619346794,
+          "name": "TREE-ALL",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.0035606993351391305,
+            "flips": 191,
+            "harms": 100,
+            "lower": -0.019358974358974358,
+            "repairs": 91
+          },
+          "vsNATIVE": null
+        }
+      ],
+      "train_mode": "BTC2018",
+      "window": "2019AugSep"
+    },
+    {
+      "asset": "LTC",
+      "classes": [
+        746,
+        684
+      ],
+      "n": 1430,
+      "ntrain": 8726,
+      "results": [
+        {
+          "ba": 0.533139708072684,
+          "balanced_nll": 0.6927116165581696,
+          "name": "LAST",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5475107003433517,
+          "balanced_nll": 0.6870260576310734,
+          "name": "NB-CANDLE",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0.01437099227066773,
+            "flips": 137,
+            "harms": 60,
+            "lower": 0.001487675780638291,
+            "repairs": 77
+          },
+          "vsNATIVE": {
+            "delta": 0.0029004593700515807,
+            "flips": 380,
+            "harms": 194,
+            "lower": -0.018000293642636916,
+            "repairs": 186
+          }
+        },
+        {
+          "ba": 0.560551008889516,
+          "balanced_nll": 0.6854845380902235,
+          "name": "NB-ALL",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0.02741130081683207,
+            "flips": 181,
+            "harms": 72,
+            "lower": 0.011776707138400028,
+            "repairs": 109
+          },
+          "vsNATIVE": {
+            "delta": 0.008701378110154742,
+            "flips": 363,
+            "harms": 178,
+            "lower": -0.011256301081583708,
+            "repairs": 185
+          }
+        },
+        {
+          "ba": 0.5423349481836853,
+          "balanced_nll": 0.6877562167992569,
+          "name": "TREE-ALL",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0.009195240111001363,
+            "flips": 199,
+            "harms": 94,
+            "lower": -0.006607964103238523,
+            "repairs": 105
+          },
+          "vsNATIVE": {
+            "delta": 0.002430114607340512,
+            "flips": 434,
+            "harms": 217,
+            "lower": -0.018762207581287552,
+            "repairs": 217
+          }
+        }
+      ],
+      "train_mode": "BTC2018",
+      "window": "2019NovDec"
+    },
+    {
+      "asset": "LTC",
+      "classes": [
+        746,
+        684
+      ],
+      "n": 1430,
+      "ntrain": 1430,
+      "results": [
+        {
+          "ba": 0.533139708072684,
+          "balanced_nll": 0.6915555873952275,
+          "name": "LAST",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5446102409733001,
+          "balanced_nll": 0.6904588217387702,
+          "name": "NB-CANDLE",
+          "vsBTC2018": {
+            "delta": -0.0029004593700515807,
+            "flips": 380,
+            "harms": 186,
+            "lower": -0.02392739435502665,
+            "repairs": 194
+          },
+          "vsLAST": {
+            "delta": 0.011470532900616143,
+            "flips": 337,
+            "harms": 156,
+            "lower": -0.006947545685793491,
+            "repairs": 181
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5518496307793612,
+          "balanced_nll": 0.6931262135540257,
+          "name": "NB-ALL",
+          "vsBTC2018": {
+            "delta": -0.008701378110154742,
+            "flips": 363,
+            "harms": 185,
+            "lower": -0.028950108740628595,
+            "repairs": 178
+          },
+          "vsLAST": {
+            "delta": 0.01870992270667733,
+            "flips": 382,
+            "harms": 176,
+            "lower": -0.00023165598693303258,
+            "repairs": 206
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5399048335763448,
+          "balanced_nll": 0.7006331300018751,
+          "name": "TREE-ALL",
+          "vsBTC2018": {
+            "delta": -0.002430114607340512,
+            "flips": 434,
+            "harms": 217,
+            "lower": -0.02626486390140809,
+            "repairs": 217
+          },
+          "vsLAST": {
+            "delta": 0.006765125503660851,
+            "flips": 399,
+            "harms": 194,
+            "lower": -0.01750262612747428,
+            "repairs": 205
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        }
+      ],
+      "train_mode": "NATIVE-AUGSEP",
+      "window": "2019NovDec"
+    },
+    {
+      "asset": "LTC",
+      "classes": [
+        746,
+        684
+      ],
+      "n": 1430,
+      "ntrain": 1430,
+      "results": [
+        {
+          "ba": 0.533139708072684,
+          "balanced_nll": 0.6915999950232969,
+          "name": "LAST",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5317306335543954,
+          "balanced_nll": 0.6905552707163785,
+          "name": "NB-CANDLE",
+          "vsBTC2018": {
+            "delta": -0.015780066788956305,
+            "flips": 191,
+            "harms": 107,
+            "lower": -0.03015226895823911,
+            "repairs": 84
+          },
+          "vsLAST": {
+            "delta": -0.001409074518288575,
+            "flips": 92,
+            "harms": 49,
+            "lower": -0.012450980392156863,
+            "repairs": 43
+          },
+          "vsNATIVE": {
+            "delta": -0.012879607418904732,
+            "flips": 291,
+            "harms": 161,
+            "lower": -0.02883327027964311,
+            "repairs": 130
+          }
+        },
+        {
+          "ba": 0.5439850743928634,
+          "balanced_nll": 0.6900754737895212,
+          "name": "NB-ALL",
+          "vsBTC2018": {
+            "delta": -0.01656593449665271,
+            "flips": 341,
+            "harms": 181,
+            "lower": -0.038554457461470994,
+            "repairs": 160
+          },
+          "vsLAST": {
+            "delta": 0.010845366320179357,
+            "flips": 328,
+            "harms": 156,
+            "lower": -0.01026770420398375,
+            "repairs": 172
+          },
+          "vsNATIVE": {
+            "delta": -0.00786455638649797,
+            "flips": 340,
+            "harms": 177,
+            "lower": -0.02960083309843716,
+            "repairs": 163
+          }
+        },
+        {
+          "ba": 0.539840161171472,
+          "balanced_nll": 0.6973613910826532,
+          "name": "TREE-ALL",
+          "vsBTC2018": {
+            "delta": -0.0024947870122132842,
+            "flips": 390,
+            "harms": 196,
+            "lower": -0.023928215353938184,
+            "repairs": 194
+          },
+          "vsLAST": {
+            "delta": 0.006700453098788078,
+            "flips": 367,
+            "harms": 179,
+            "lower": -0.016296183128357903,
+            "repairs": 188
+          },
+          "vsNATIVE": {
+            "delta": -0.00006467240487277245,
+            "flips": 448,
+            "harms": 225,
+            "lower": -0.02316549329600505,
+            "repairs": 223
+          }
+        }
+      ],
+      "train_mode": "BTC-AUGSEP",
+      "window": "2019NovDec"
+    },
+    {
+      "asset": "ETH",
+      "classes": [
+        744,
+        686
+      ],
+      "n": 1430,
+      "ntrain": 8726,
+      "results": [
+        {
+          "ba": 0.5751003166243456,
+          "balanced_nll": 0.682133653383604,
+          "name": "LAST",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsNATIVE": null
+        },
+        {
+          "ba": 0.558830214113295,
+          "balanced_nll": 0.6818308625449361,
+          "name": "NB-CANDLE",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.016270102511050502,
+            "flips": 135,
+            "harms": 81,
+            "lower": -0.02947512730121426,
+            "repairs": 54
+          },
+          "vsNATIVE": null
+        },
+        {
+          "ba": 0.5578642747421549,
+          "balanced_nll": 0.6824929904494973,
+          "name": "NB-ALL",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.01723604188219066,
+            "flips": 189,
+            "harms": 108,
+            "lower": -0.032296095068414216,
+            "repairs": 81
+          },
+          "vsNATIVE": null
+        },
+        {
+          "ba": 0.5584128812815449,
+          "balanced_nll": 0.6821961463644903,
+          "name": "TREE-ALL",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.016687435342800715,
+            "flips": 205,
+            "harms": 115,
+            "lower": -0.03461526384375049,
+            "repairs": 90
+          },
+          "vsNATIVE": null
+        }
+      ],
+      "train_mode": "BTC2018",
+      "window": "2019AugSep"
+    },
+    {
+      "asset": "ETH",
+      "classes": [
+        727,
+        703
+      ],
+      "n": 1430,
+      "ntrain": 8726,
+      "results": [
+        {
+          "ba": 0.5512042122481564,
+          "balanced_nll": 0.688160312285115,
+          "name": "LAST",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5639761603346632,
+          "balanced_nll": 0.6851136014144192,
+          "name": "NB-CANDLE",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0.012771948086506835,
+            "flips": 137,
+            "harms": 60,
+            "lower": -0.000557593543653704,
+            "repairs": 77
+          },
+          "vsNATIVE": {
+            "delta": 0.010396590755672785,
+            "flips": 173,
+            "harms": 80,
+            "lower": -0.002562492542364264,
+            "repairs": 93
+          }
+        },
+        {
+          "ba": 0.5583566988403013,
+          "balanced_nll": 0.6848861339445453,
+          "name": "NB-ALL",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0.007152486592144885,
+            "flips": 175,
+            "harms": 83,
+            "lower": -0.008872901678657074,
+            "repairs": 92
+          },
+          "vsNATIVE": {
+            "delta": 0.011124459723605457,
+            "flips": 293,
+            "harms": 140,
+            "lower": -0.008721277099336691,
+            "repairs": 153
+          }
+        },
+        {
+          "ba": 0.5265153664487625,
+          "balanced_nll": 0.6879521028159832,
+          "name": "TREE-ALL",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.024688845799393837,
+            "flips": 192,
+            "harms": 114,
+            "lower": -0.041403242465024574,
+            "repairs": 78
+          },
+          "vsNATIVE": {
+            "delta": -0.02719823276545205,
+            "flips": 425,
+            "harms": 232,
+            "lower": -0.05115473735136099,
+            "repairs": 193
+          }
+        }
+      ],
+      "train_mode": "BTC2018",
+      "window": "2019NovDec"
+    },
+    {
+      "asset": "ETH",
+      "classes": [
+        727,
+        703
+      ],
+      "n": 1430,
+      "ntrain": 1430,
+      "results": [
+        {
+          "ba": 0.5512042122481564,
+          "balanced_nll": 0.6890704058972845,
+          "name": "LAST",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5535795695789905,
+          "balanced_nll": 0.688332717453779,
+          "name": "NB-CANDLE",
+          "vsBTC2018": {
+            "delta": -0.010396590755672785,
+            "flips": 173,
+            "harms": 93,
+            "lower": -0.02345837027295198,
+            "repairs": 80
+          },
+          "vsLAST": {
+            "delta": 0.0023753573308340544,
+            "flips": 82,
+            "harms": 39,
+            "lower": -0.00834434493221749,
+            "repairs": 43
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5472322391166958,
+          "balanced_nll": 0.6895438674587204,
+          "name": "NB-ALL",
+          "vsBTC2018": {
+            "delta": -0.011124459723605457,
+            "flips": 293,
+            "harms": 153,
+            "lower": -0.029966096787509222,
+            "repairs": 140
+          },
+          "vsLAST": {
+            "delta": -0.003971973131460575,
+            "flips": 220,
+            "harms": 112,
+            "lower": -0.020671864969389515,
+            "repairs": 108
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5537135992142146,
+          "balanced_nll": 0.6948524481611424,
+          "name": "TREE-ALL",
+          "vsBTC2018": {
+            "delta": 0.02719823276545205,
+            "flips": 425,
+            "harms": 193,
+            "lower": 0.0026182525124249408,
+            "repairs": 232
+          },
+          "vsLAST": {
+            "delta": 0.0025093869660582184,
+            "flips": 315,
+            "harms": 156,
+            "lower": -0.022486813891975647,
+            "repairs": 159
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        }
+      ],
+      "train_mode": "NATIVE-AUGSEP",
+      "window": "2019NovDec"
+    },
+    {
+      "asset": "ETH",
+      "classes": [
+        727,
+        703
+      ],
+      "n": 1430,
+      "ntrain": 1430,
+      "results": [
+        {
+          "ba": 0.5512042122481564,
+          "balanced_nll": 0.6878960100411946,
+          "name": "LAST",
+          "vsBTC2018": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5507678821947989,
+          "balanced_nll": 0.6874201847837001,
+          "name": "NB-CANDLE",
+          "vsBTC2018": {
+            "delta": -0.013208278139864327,
+            "flips": 173,
+            "harms": 96,
+            "lower": -0.028017355260299547,
+            "repairs": 77
+          },
+          "vsLAST": {
+            "delta": -0.0004363300533574907,
+            "flips": 82,
+            "harms": 42,
+            "lower": -0.010595377986682336,
+            "repairs": 40
+          },
+          "vsNATIVE": {
+            "delta": -0.002811687384191547,
+            "flips": 118,
+            "harms": 62,
+            "lower": -0.014677452177452179,
+            "repairs": 56
+          }
+        },
+        {
+          "ba": 0.5403478117949992,
+          "balanced_nll": 0.6911464807610387,
+          "name": "NB-ALL",
+          "vsBTC2018": {
+            "delta": -0.01800888704530202,
+            "flips": 370,
+            "harms": 197,
+            "lower": -0.04215628672150411,
+            "repairs": 173
+          },
+          "vsLAST": {
+            "delta": -0.01085640045315713,
+            "flips": 315,
+            "harms": 165,
+            "lower": -0.03131528504662833,
+            "repairs": 150
+          },
+          "vsNATIVE": {
+            "delta": -0.00688442732169656,
+            "flips": 201,
+            "harms": 106,
+            "lower": -0.02166079122600862,
+            "repairs": 95
+          }
+        },
+        {
+          "ba": 0.5253345360128825,
+          "balanced_nll": 0.700847598901089,
+          "name": "TREE-ALL",
+          "vsBTC2018": {
+            "delta": -0.0011808304358800273,
+            "flips": 363,
+            "harms": 182,
+            "lower": -0.02347890390698821,
+            "repairs": 181
+          },
+          "vsLAST": {
+            "delta": -0.02586967623527386,
+            "flips": 351,
+            "harms": 194,
+            "lower": -0.05051342510108761,
+            "repairs": 157
+          },
+          "vsNATIVE": {
+            "delta": -0.028379063201332076,
+            "flips": 332,
+            "harms": 186,
+            "lower": -0.05104024850163529,
+            "repairs": 146
+          }
+        }
+      ],
+      "train_mode": "BTC-AUGSEP",
+      "window": "2019NovDec"
+    }
+  ]
+}

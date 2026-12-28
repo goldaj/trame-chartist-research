@@ -4345,3 +4345,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Inventaire historique supplémentaire 058](../research/glass_ceiling/historical_report_inventory_20261228/batch_058.md) :20 textes ; marges fixées bornent signal, rang intra-case, couplage vs décalage, calendrier dealer observation/remise/publication, numéraire relatif alias, relation jointe ≠ BTC. **413 lots,16 774 évaluations,3 181 rapports,5 193 historiques supplémentaires restant.** Aucun fit, réserve fermée.
+
+
+- [Transport inter-actifs NB-CANDLE H1](../results/experiments/20261228_h1_factorized_candle_cross_asset/REPORT.md) :40 évaluations (8/8 BA BTC),24 SHA,164480 normalisations,8726 TRAIN long/1430+1430 DEV. LTC nov–déc NB-CANDLE54,751 vs LAST53,314 borne+.149; NB-ALL56,055 borne+1,178 (109R72H), ETH NB-CANDLE56,398 vs55,120 borne−.056. BTC58,346 déjà connu. Les trois actifs perdent NB-CANDLE août–septembre ; BTC court vs natif à dates communes ne dépasse pas natif. Transport partiel même époque, pas de confirmation. **414 lots,16 814 évaluations (147 H1,267 J1/autres),3 181 rapports,5 193 historiques supplémentaires restant.** Réserve fermée.
