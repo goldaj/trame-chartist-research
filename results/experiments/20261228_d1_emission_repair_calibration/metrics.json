@@ -1,0 +1,6215 @@
+{
+  "fixtures": 3124,
+  "windows": [
+    {
+      "lo": 2015,
+      "hi": 2016,
+      "n": 365,
+      "classes": [
+        177,
+        188
+      ],
+      "density_train": 531,
+      "calibration": 532,
+      "full_train": 1063,
+      "calibration_flip_cases": 182,
+      "calibration_cells": [
+        {
+          "observed": 2,
+          "eligible": 2,
+          "positive": 0
+        },
+        {
+          "observed": 6,
+          "eligible": 6,
+          "positive": 2
+        },
+        {
+          "observed": 6,
+          "eligible": 4,
+          "positive": 2
+        },
+        {
+          "observed": 15,
+          "eligible": 5,
+          "positive": 3
+        },
+        {
+          "observed": 14,
+          "eligible": 5,
+          "positive": 2
+        }
+      ],
+      "actualExclusive": 24,
+      "exclusive_selected": 196,
+      "flip_opportunities": 109,
+      "results": [
+        {
+          "name": "LAST-A",
+          "causal": true,
+          "ba": 0.4405878110349801,
+          "raw": 0.4410958904109589,
+          "vsLAST": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsFULL": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsTOP1": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.0016678687342228625,
+            "raw_delta": 0.0027397260273972603,
+            "lower": -0.045714285714285714,
+            "repairs": [
+              23,
+              32
+            ],
+            "harms": [
+              29,
+              25
+            ],
+            "flips": 109
+          },
+          "vsSIGN": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": 0.007978723404255319,
+            "raw_delta": 0.00821917808219178,
+            "lower": -0.011274686897880538,
+            "repairs": [
+              7,
+              11
+            ],
+            "harms": [
+              7,
+              8
+            ],
+            "flips": 33
+          }
+        },
+        {
+          "name": "LAST-FULL",
+          "causal": true,
+          "ba": 0.4405878110349801,
+          "raw": 0.4410958904109589,
+          "vsLAST": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsFULL": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsTOP1": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.0016678687342228625,
+            "raw_delta": 0.0027397260273972603,
+            "lower": -0.045714285714285714,
+            "repairs": [
+              23,
+              32
+            ],
+            "harms": [
+              29,
+              25
+            ],
+            "flips": 109
+          },
+          "vsSIGN": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": 0.007978723404255319,
+            "raw_delta": 0.00821917808219178,
+            "lower": -0.011274686897880538,
+            "repairs": [
+              7,
+              11
+            ],
+            "harms": [
+              7,
+              8
+            ],
+            "flips": 33
+          }
+        },
+        {
+          "name": "TOP1",
+          "causal": true,
+          "ba": 0.4405878110349801,
+          "raw": 0.4410958904109589,
+          "vsLAST": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsFULL": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsTOP1": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.0016678687342228625,
+            "raw_delta": 0.0027397260273972603,
+            "lower": -0.045714285714285714,
+            "repairs": [
+              23,
+              32
+            ],
+            "harms": [
+              29,
+              25
+            ],
+            "flips": 109
+          },
+          "vsSIGN": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": 0.007978723404255319,
+            "raw_delta": 0.00821917808219178,
+            "lower": -0.011274686897880538,
+            "repairs": [
+              7,
+              11
+            ],
+            "harms": [
+              7,
+              8
+            ],
+            "flips": 33
+          }
+        },
+        {
+          "name": "EXCLUSIVE",
+          "causal": true,
+          "ba": 0.4389199423007573,
+          "raw": 0.4383561643835616,
+          "vsLAST": {
+            "delta": -0.0016678687342228625,
+            "raw_delta": -0.0027397260273972603,
+            "lower": -0.050765877580674454,
+            "repairs": [
+              29,
+              25
+            ],
+            "harms": [
+              23,
+              32
+            ],
+            "flips": 109
+          },
+          "vsFULL": {
+            "delta": -0.0016678687342228625,
+            "raw_delta": -0.0027397260273972603,
+            "lower": -0.050765877580674454,
+            "repairs": [
+              29,
+              25
+            ],
+            "harms": [
+              23,
+              32
+            ],
+            "flips": 109
+          },
+          "vsTOP1": {
+            "delta": -0.0016678687342228625,
+            "raw_delta": -0.0027397260273972603,
+            "lower": -0.050765877580674454,
+            "repairs": [
+              29,
+              25
+            ],
+            "harms": [
+              23,
+              32
+            ],
+            "flips": 109
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsSIGN": {
+            "delta": -0.0016678687342228625,
+            "raw_delta": -0.0027397260273972603,
+            "lower": -0.050765877580674454,
+            "repairs": [
+              29,
+              25
+            ],
+            "harms": [
+              23,
+              32
+            ],
+            "flips": 109
+          },
+          "vsLAG": {
+            "delta": 0.006310854670032456,
+            "raw_delta": 0.005479452054794521,
+            "lower": -0.033897521272660006,
+            "repairs": [
+              22,
+              17
+            ],
+            "harms": [
+              16,
+              21
+            ],
+            "flips": 76
+          }
+        },
+        {
+          "name": "GATE-SIGN",
+          "causal": true,
+          "ba": 0.4405878110349801,
+          "raw": 0.4410958904109589,
+          "vsLAST": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsFULL": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsTOP1": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.0016678687342228625,
+            "raw_delta": 0.0027397260273972603,
+            "lower": -0.045714285714285714,
+            "repairs": [
+              23,
+              32
+            ],
+            "harms": [
+              29,
+              25
+            ],
+            "flips": 109
+          },
+          "vsSIGN": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": 0.007978723404255319,
+            "raw_delta": 0.00821917808219178,
+            "lower": -0.011274686897880538,
+            "repairs": [
+              7,
+              11
+            ],
+            "harms": [
+              7,
+              8
+            ],
+            "flips": 33
+          }
+        },
+        {
+          "name": "GATE-MASS",
+          "causal": true,
+          "ba": 0.45505769924269746,
+          "raw": 0.4575342465753425,
+          "vsLAST": {
+            "delta": 0.014469888207717274,
+            "raw_delta": 0.01643835616438356,
+            "lower": -0.0051072522982635316,
+            "repairs": [
+              2,
+              18
+            ],
+            "harms": [
+              11,
+              3
+            ],
+            "flips": 34
+          },
+          "vsFULL": {
+            "delta": 0.014469888207717274,
+            "raw_delta": 0.01643835616438356,
+            "lower": -0.0051072522982635316,
+            "repairs": [
+              2,
+              18
+            ],
+            "harms": [
+              11,
+              3
+            ],
+            "flips": 34
+          },
+          "vsTOP1": {
+            "delta": 0.014469888207717274,
+            "raw_delta": 0.01643835616438356,
+            "lower": -0.0051072522982635316,
+            "repairs": [
+              2,
+              18
+            ],
+            "harms": [
+              11,
+              3
+            ],
+            "flips": 34
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.01613775694194014,
+            "raw_delta": 0.019178082191780823,
+            "lower": -0.021153495717669925,
+            "repairs": [
+              12,
+              29
+            ],
+            "harms": [
+              27,
+              7
+            ],
+            "flips": 75
+          },
+          "vsSIGN": {
+            "delta": 0.014469888207717274,
+            "raw_delta": 0.01643835616438356,
+            "lower": -0.0051072522982635316,
+            "repairs": [
+              2,
+              18
+            ],
+            "harms": [
+              11,
+              3
+            ],
+            "flips": 34
+          },
+          "vsLAG": {
+            "delta": 0.02244861161197259,
+            "raw_delta": 0.024657534246575342,
+            "lower": 0.001006731578314702,
+            "repairs": [
+              3,
+              20
+            ],
+            "harms": [
+              12,
+              2
+            ],
+            "flips": 37
+          }
+        },
+        {
+          "name": "GATE-TYPE",
+          "causal": true,
+          "ba": 0.4186350522899387,
+          "raw": 0.41643835616438357,
+          "vsLAST": {
+            "delta": -0.02195275874504147,
+            "raw_delta": -0.024657534246575342,
+            "lower": -0.057607779383429675,
+            "repairs": [
+              21,
+              5
+            ],
+            "harms": [
+              9,
+              26
+            ],
+            "flips": 61
+          },
+          "vsFULL": {
+            "delta": -0.02195275874504147,
+            "raw_delta": -0.024657534246575342,
+            "lower": -0.057607779383429675,
+            "repairs": [
+              21,
+              5
+            ],
+            "harms": [
+              9,
+              26
+            ],
+            "flips": 61
+          },
+          "vsTOP1": {
+            "delta": -0.02195275874504147,
+            "raw_delta": -0.024657534246575342,
+            "lower": -0.057607779383429675,
+            "repairs": [
+              21,
+              5
+            ],
+            "harms": [
+              9,
+              26
+            ],
+            "flips": 61
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.020284890010818606,
+            "raw_delta": -0.021917808219178082,
+            "lower": -0.04222262291140762,
+            "repairs": [
+              14,
+              6
+            ],
+            "harms": [
+              8,
+              20
+            ],
+            "flips": 48
+          },
+          "vsSIGN": {
+            "delta": -0.02195275874504147,
+            "raw_delta": -0.024657534246575342,
+            "lower": -0.057607779383429675,
+            "repairs": [
+              21,
+              5
+            ],
+            "harms": [
+              9,
+              26
+            ],
+            "flips": 61
+          },
+          "vsLAG": {
+            "delta": -0.013974035340786152,
+            "raw_delta": -0.01643835616438356,
+            "lower": -0.04719057092904082,
+            "repairs": [
+              18,
+              7
+            ],
+            "harms": [
+              6,
+              25
+            ],
+            "flips": 56
+          }
+        },
+        {
+          "name": "GATE-JOINT",
+          "causal": true,
+          "ba": 0.47167628320711624,
+          "raw": 0.473972602739726,
+          "vsLAST": {
+            "delta": 0.031088472172136075,
+            "raw_delta": 0.03287671232876712,
+            "lower": 0.010121943893794678,
+            "repairs": [
+              6,
+              18
+            ],
+            "harms": [
+              11,
+              1
+            ],
+            "flips": 36
+          },
+          "vsFULL": {
+            "delta": 0.031088472172136075,
+            "raw_delta": 0.03287671232876712,
+            "lower": 0.010121943893794678,
+            "repairs": [
+              6,
+              18
+            ],
+            "harms": [
+              11,
+              1
+            ],
+            "flips": 36
+          },
+          "vsTOP1": {
+            "delta": 0.031088472172136075,
+            "raw_delta": 0.03287671232876712,
+            "lower": 0.010121943893794678,
+            "repairs": [
+              6,
+              18
+            ],
+            "harms": [
+              11,
+              1
+            ],
+            "flips": 36
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.03275634090635893,
+            "raw_delta": 0.03561643835616438,
+            "lower": -0.004744547535847694,
+            "repairs": [
+              12,
+              31
+            ],
+            "harms": [
+              23,
+              7
+            ],
+            "flips": 73
+          },
+          "vsSIGN": {
+            "delta": 0.031088472172136075,
+            "raw_delta": 0.03287671232876712,
+            "lower": 0.010121943893794678,
+            "repairs": [
+              6,
+              18
+            ],
+            "harms": [
+              11,
+              1
+            ],
+            "flips": 36
+          },
+          "vsLAG": {
+            "delta": 0.03906719557639139,
+            "raw_delta": 0.0410958904109589,
+            "lower": 0.016227119460500965,
+            "repairs": [
+              8,
+              22
+            ],
+            "harms": [
+              13,
+              2
+            ],
+            "flips": 45
+          }
+        },
+        {
+          "name": "GATE-LAG",
+          "causal": true,
+          "ba": 0.4326090876307248,
+          "raw": 0.4328767123287671,
+          "vsLAST": {
+            "delta": -0.007978723404255319,
+            "raw_delta": -0.00821917808219178,
+            "lower": -0.027624309392265192,
+            "repairs": [
+              7,
+              8
+            ],
+            "harms": [
+              7,
+              11
+            ],
+            "flips": 33
+          },
+          "vsFULL": {
+            "delta": -0.007978723404255319,
+            "raw_delta": -0.00821917808219178,
+            "lower": -0.027624309392265192,
+            "repairs": [
+              7,
+              8
+            ],
+            "harms": [
+              7,
+              11
+            ],
+            "flips": 33
+          },
+          "vsTOP1": {
+            "delta": -0.007978723404255319,
+            "raw_delta": -0.00821917808219178,
+            "lower": -0.027624309392265192,
+            "repairs": [
+              7,
+              8
+            ],
+            "harms": [
+              7,
+              11
+            ],
+            "flips": 33
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.006310854670032456,
+            "raw_delta": -0.005479452054794521,
+            "lower": -0.04389129389129389,
+            "repairs": [
+              16,
+              21
+            ],
+            "harms": [
+              22,
+              17
+            ],
+            "flips": 76
+          },
+          "vsSIGN": {
+            "delta": -0.007978723404255319,
+            "raw_delta": -0.00821917808219178,
+            "lower": -0.027624309392265192,
+            "repairs": [
+              7,
+              8
+            ],
+            "harms": [
+              7,
+              11
+            ],
+            "flips": 33
+          },
+          "vsLAG": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          }
+        },
+        {
+          "name": "ORACLE-CANDIDATE",
+          "causal": false,
+          "ba": 0.5889980766919101,
+          "raw": 0.589041095890411,
+          "vsLAST": {
+            "delta": 0.1484102656569299,
+            "raw_delta": 0.14794520547945206,
+            "lower": 0.1202791461412151,
+            "repairs": [
+              29,
+              25
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 54
+          },
+          "vsFULL": {
+            "delta": 0.1484102656569299,
+            "raw_delta": 0.14794520547945206,
+            "lower": 0.1202791461412151,
+            "repairs": [
+              29,
+              25
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 54
+          },
+          "vsTOP1": {
+            "delta": 0.1484102656569299,
+            "raw_delta": 0.14794520547945206,
+            "lower": 0.1202791461412151,
+            "repairs": [
+              29,
+              25
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 54
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.15007813439115278,
+            "raw_delta": 0.1506849315068493,
+            "lower": 0.10957485137813007,
+            "repairs": [
+              23,
+              32
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 55
+          },
+          "vsSIGN": {
+            "delta": 0.1484102656569299,
+            "raw_delta": 0.14794520547945206,
+            "lower": 0.1202791461412151,
+            "repairs": [
+              29,
+              25
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 54
+          },
+          "vsLAG": {
+            "delta": 0.15638898906118523,
+            "raw_delta": 0.15616438356164383,
+            "lower": 0.12322844102810473,
+            "repairs": [
+              29,
+              28
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 57
+          }
+        },
+        {
+          "name": "ORACLE-E",
+          "causal": false,
+          "ba": 0.4708348359177786,
+          "raw": 0.4712328767123288,
+          "vsLAST": {
+            "delta": 0.030247024882798415,
+            "raw_delta": 0.030136986301369864,
+            "lower": 0.01726998491704374,
+            "repairs": [
+              6,
+              5
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 11
+          },
+          "vsFULL": {
+            "delta": 0.030247024882798415,
+            "raw_delta": 0.030136986301369864,
+            "lower": 0.01726998491704374,
+            "repairs": [
+              6,
+              5
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 11
+          },
+          "vsTOP1": {
+            "delta": 0.030247024882798415,
+            "raw_delta": 0.030136986301369864,
+            "lower": 0.01726998491704374,
+            "repairs": [
+              6,
+              5
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 11
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.031914893617021274,
+            "raw_delta": 0.03287671232876712,
+            "lower": -0.011750015044833605,
+            "repairs": [
+              24,
+              34
+            ],
+            "harms": [
+              24,
+              22
+            ],
+            "flips": 104
+          },
+          "vsSIGN": {
+            "delta": 0.030247024882798415,
+            "raw_delta": 0.030136986301369864,
+            "lower": 0.01726998491704374,
+            "repairs": [
+              6,
+              5
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 11
+          },
+          "vsLAG": {
+            "delta": 0.03822574828705373,
+            "raw_delta": 0.038356164383561646,
+            "lower": 0.01775147928994083,
+            "repairs": [
+              10,
+              16
+            ],
+            "harms": [
+              4,
+              8
+            ],
+            "flips": 38
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2016,
+      "hi": 2017,
+      "n": 366,
+      "classes": [
+        156,
+        210
+      ],
+      "density_train": 714,
+      "calibration": 714,
+      "full_train": 1428,
+      "calibration_flip_cases": 227,
+      "calibration_cells": [
+        {
+          "observed": 2,
+          "eligible": 2,
+          "positive": 2
+        },
+        {
+          "observed": 6,
+          "eligible": 6,
+          "positive": 3
+        },
+        {
+          "observed": 6,
+          "eligible": 4,
+          "positive": 3
+        },
+        {
+          "observed": 15,
+          "eligible": 6,
+          "positive": 3
+        },
+        {
+          "observed": 14,
+          "eligible": 7,
+          "positive": 4
+        }
+      ],
+      "actualExclusive": 35,
+      "exclusive_selected": 207,
+      "flip_opportunities": 108,
+      "results": [
+        {
+          "name": "LAST-A",
+          "causal": true,
+          "ba": 0.4693223443223443,
+          "raw": 0.4808743169398907,
+          "vsLAST": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsFULL": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsTOP1": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.04899267399267399,
+            "raw_delta": -0.03825136612021858,
+            "lower": -0.09348868666994589,
+            "repairs": [
+              13,
+              34
+            ],
+            "harms": [
+              32,
+              29
+            ],
+            "flips": 108
+          },
+          "vsSIGN": {
+            "delta": -0.04899267399267399,
+            "raw_delta": -0.03825136612021858,
+            "lower": -0.09348868666994589,
+            "repairs": [
+              13,
+              34
+            ],
+            "harms": [
+              32,
+              29
+            ],
+            "flips": 108
+          },
+          "vsLAG": {
+            "delta": -0.019963369963369962,
+            "raw_delta": -0.01912568306010929,
+            "lower": -0.048630052070419046,
+            "repairs": [
+              7,
+              11
+            ],
+            "harms": [
+              11,
+              14
+            ],
+            "flips": 43
+          }
+        },
+        {
+          "name": "LAST-FULL",
+          "causal": true,
+          "ba": 0.4693223443223443,
+          "raw": 0.4808743169398907,
+          "vsLAST": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsFULL": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsTOP1": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.04899267399267399,
+            "raw_delta": -0.03825136612021858,
+            "lower": -0.09348868666994589,
+            "repairs": [
+              13,
+              34
+            ],
+            "harms": [
+              32,
+              29
+            ],
+            "flips": 108
+          },
+          "vsSIGN": {
+            "delta": -0.04899267399267399,
+            "raw_delta": -0.03825136612021858,
+            "lower": -0.09348868666994589,
+            "repairs": [
+              13,
+              34
+            ],
+            "harms": [
+              32,
+              29
+            ],
+            "flips": 108
+          },
+          "vsLAG": {
+            "delta": -0.019963369963369962,
+            "raw_delta": -0.01912568306010929,
+            "lower": -0.048630052070419046,
+            "repairs": [
+              7,
+              11
+            ],
+            "harms": [
+              11,
+              14
+            ],
+            "flips": 43
+          }
+        },
+        {
+          "name": "TOP1",
+          "causal": true,
+          "ba": 0.4693223443223443,
+          "raw": 0.4808743169398907,
+          "vsLAST": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsFULL": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsTOP1": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.04899267399267399,
+            "raw_delta": -0.03825136612021858,
+            "lower": -0.09348868666994589,
+            "repairs": [
+              13,
+              34
+            ],
+            "harms": [
+              32,
+              29
+            ],
+            "flips": 108
+          },
+          "vsSIGN": {
+            "delta": -0.04899267399267399,
+            "raw_delta": -0.03825136612021858,
+            "lower": -0.09348868666994589,
+            "repairs": [
+              13,
+              34
+            ],
+            "harms": [
+              32,
+              29
+            ],
+            "flips": 108
+          },
+          "vsLAG": {
+            "delta": -0.019963369963369962,
+            "raw_delta": -0.01912568306010929,
+            "lower": -0.048630052070419046,
+            "repairs": [
+              7,
+              11
+            ],
+            "harms": [
+              11,
+              14
+            ],
+            "flips": 43
+          }
+        },
+        {
+          "name": "EXCLUSIVE",
+          "causal": true,
+          "ba": 0.5183150183150182,
+          "raw": 0.5191256830601093,
+          "vsLAST": {
+            "delta": 0.04899267399267399,
+            "raw_delta": 0.03825136612021858,
+            "lower": 0.0028216019417475757,
+            "repairs": [
+              32,
+              29
+            ],
+            "harms": [
+              13,
+              34
+            ],
+            "flips": 108
+          },
+          "vsFULL": {
+            "delta": 0.04899267399267399,
+            "raw_delta": 0.03825136612021858,
+            "lower": 0.0028216019417475757,
+            "repairs": [
+              32,
+              29
+            ],
+            "harms": [
+              13,
+              34
+            ],
+            "flips": 108
+          },
+          "vsTOP1": {
+            "delta": 0.04899267399267399,
+            "raw_delta": 0.03825136612021858,
+            "lower": 0.0028216019417475757,
+            "repairs": [
+              32,
+              29
+            ],
+            "harms": [
+              13,
+              34
+            ],
+            "flips": 108
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsSIGN": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": 0.02902930402930403,
+            "raw_delta": 0.01912568306010929,
+            "lower": -0.006665017165125412,
+            "repairs": [
+              21,
+              15
+            ],
+            "harms": [
+              6,
+              23
+            ],
+            "flips": 65
+          }
+        },
+        {
+          "name": "GATE-SIGN",
+          "causal": true,
+          "ba": 0.5183150183150182,
+          "raw": 0.5191256830601093,
+          "vsLAST": {
+            "delta": 0.04899267399267399,
+            "raw_delta": 0.03825136612021858,
+            "lower": 0.0028216019417475757,
+            "repairs": [
+              32,
+              29
+            ],
+            "harms": [
+              13,
+              34
+            ],
+            "flips": 108
+          },
+          "vsFULL": {
+            "delta": 0.04899267399267399,
+            "raw_delta": 0.03825136612021858,
+            "lower": 0.0028216019417475757,
+            "repairs": [
+              32,
+              29
+            ],
+            "harms": [
+              13,
+              34
+            ],
+            "flips": 108
+          },
+          "vsTOP1": {
+            "delta": 0.04899267399267399,
+            "raw_delta": 0.03825136612021858,
+            "lower": 0.0028216019417475757,
+            "repairs": [
+              32,
+              29
+            ],
+            "harms": [
+              13,
+              34
+            ],
+            "flips": 108
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsSIGN": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": 0.02902930402930403,
+            "raw_delta": 0.01912568306010929,
+            "lower": -0.006665017165125412,
+            "repairs": [
+              21,
+              15
+            ],
+            "harms": [
+              6,
+              23
+            ],
+            "flips": 65
+          }
+        },
+        {
+          "name": "GATE-MASS",
+          "causal": true,
+          "ba": 0.4897435897435897,
+          "raw": 0.48633879781420764,
+          "vsLAST": {
+            "delta": 0.020421245421245418,
+            "raw_delta": 0.00546448087431694,
+            "lower": -0.016388888888888897,
+            "repairs": [
+              25,
+              11
+            ],
+            "harms": [
+              6,
+              28
+            ],
+            "flips": 70
+          },
+          "vsFULL": {
+            "delta": 0.020421245421245418,
+            "raw_delta": 0.00546448087431694,
+            "lower": -0.016388888888888897,
+            "repairs": [
+              25,
+              11
+            ],
+            "harms": [
+              6,
+              28
+            ],
+            "flips": 70
+          },
+          "vsTOP1": {
+            "delta": 0.020421245421245418,
+            "raw_delta": 0.00546448087431694,
+            "lower": -0.016388888888888897,
+            "repairs": [
+              25,
+              11
+            ],
+            "harms": [
+              6,
+              28
+            ],
+            "flips": 70
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.02857142857142857,
+            "raw_delta": -0.03278688524590164,
+            "lower": -0.056185489902767394,
+            "repairs": [
+              7,
+              6
+            ],
+            "harms": [
+              7,
+              18
+            ],
+            "flips": 38
+          },
+          "vsSIGN": {
+            "delta": -0.02857142857142857,
+            "raw_delta": -0.03278688524590164,
+            "lower": -0.056185489902767394,
+            "repairs": [
+              7,
+              6
+            ],
+            "harms": [
+              7,
+              18
+            ],
+            "flips": 38
+          },
+          "vsLAG": {
+            "delta": 0.0004578754578754632,
+            "raw_delta": -0.01366120218579235,
+            "lower": -0.03216892439852222,
+            "repairs": [
+              20,
+              9
+            ],
+            "harms": [
+              5,
+              29
+            ],
+            "flips": 63
+          }
+        },
+        {
+          "name": "GATE-TYPE",
+          "causal": true,
+          "ba": 0.5048534798534798,
+          "raw": 0.5027322404371585,
+          "vsLAST": {
+            "delta": 0.03553113553113553,
+            "raw_delta": 0.02185792349726776,
+            "lower": -0.0068681318681318645,
+            "repairs": [
+              29,
+              22
+            ],
+            "harms": [
+              9,
+              34
+            ],
+            "flips": 94
+          },
+          "vsFULL": {
+            "delta": 0.03553113553113553,
+            "raw_delta": 0.02185792349726776,
+            "lower": -0.0068681318681318645,
+            "repairs": [
+              29,
+              22
+            ],
+            "harms": [
+              9,
+              34
+            ],
+            "flips": 94
+          },
+          "vsTOP1": {
+            "delta": 0.03553113553113553,
+            "raw_delta": 0.02185792349726776,
+            "lower": -0.0068681318681318645,
+            "repairs": [
+              29,
+              22
+            ],
+            "harms": [
+              9,
+              34
+            ],
+            "flips": 94
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.013461538461538462,
+            "raw_delta": -0.01639344262295082,
+            "lower": -0.029723419540229886,
+            "repairs": [
+              4,
+              0
+            ],
+            "harms": [
+              3,
+              7
+            ],
+            "flips": 14
+          },
+          "vsSIGN": {
+            "delta": -0.013461538461538462,
+            "raw_delta": -0.01639344262295082,
+            "lower": -0.029723419540229886,
+            "repairs": [
+              4,
+              0
+            ],
+            "harms": [
+              3,
+              7
+            ],
+            "flips": 14
+          },
+          "vsLAG": {
+            "delta": 0.015567765567765568,
+            "raw_delta": 0.00273224043715847,
+            "lower": -0.022264730784910147,
+            "repairs": [
+              24,
+              10
+            ],
+            "harms": [
+              8,
+              25
+            ],
+            "flips": 67
+          }
+        },
+        {
+          "name": "GATE-JOINT",
+          "causal": true,
+          "ba": 0.48095238095238096,
+          "raw": 0.4781420765027322,
+          "vsLAST": {
+            "delta": 0.01163003663003663,
+            "raw_delta": -0.00273224043715847,
+            "lower": -0.02136075949367089,
+            "repairs": [
+              22,
+              7
+            ],
+            "harms": [
+              5,
+              25
+            ],
+            "flips": 59
+          },
+          "vsFULL": {
+            "delta": 0.01163003663003663,
+            "raw_delta": -0.00273224043715847,
+            "lower": -0.02136075949367089,
+            "repairs": [
+              22,
+              7
+            ],
+            "harms": [
+              5,
+              25
+            ],
+            "flips": 59
+          },
+          "vsTOP1": {
+            "delta": 0.01163003663003663,
+            "raw_delta": -0.00273224043715847,
+            "lower": -0.02136075949367089,
+            "repairs": [
+              22,
+              7
+            ],
+            "harms": [
+              5,
+              25
+            ],
+            "flips": 59
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.03736263736263736,
+            "raw_delta": -0.040983606557377046,
+            "lower": -0.07011621306724823,
+            "repairs": [
+              8,
+              9
+            ],
+            "harms": [
+              10,
+              22
+            ],
+            "flips": 49
+          },
+          "vsSIGN": {
+            "delta": -0.03736263736263736,
+            "raw_delta": -0.040983606557377046,
+            "lower": -0.07011621306724823,
+            "repairs": [
+              8,
+              9
+            ],
+            "harms": [
+              10,
+              22
+            ],
+            "flips": 49
+          },
+          "vsLAG": {
+            "delta": -0.008333333333333338,
+            "raw_delta": -0.02185792349726776,
+            "lower": -0.04454384493523437,
+            "repairs": [
+              21,
+              9
+            ],
+            "harms": [
+              8,
+              30
+            ],
+            "flips": 68
+          }
+        },
+        {
+          "name": "GATE-LAG",
+          "causal": true,
+          "ba": 0.4892857142857143,
+          "raw": 0.5,
+          "vsLAST": {
+            "delta": 0.019963369963369962,
+            "raw_delta": 0.01912568306010929,
+            "lower": -0.008239402107326634,
+            "repairs": [
+              11,
+              14
+            ],
+            "harms": [
+              7,
+              11
+            ],
+            "flips": 43
+          },
+          "vsFULL": {
+            "delta": 0.019963369963369962,
+            "raw_delta": 0.01912568306010929,
+            "lower": -0.008239402107326634,
+            "repairs": [
+              11,
+              14
+            ],
+            "harms": [
+              7,
+              11
+            ],
+            "flips": 43
+          },
+          "vsTOP1": {
+            "delta": 0.019963369963369962,
+            "raw_delta": 0.01912568306010929,
+            "lower": -0.008239402107326634,
+            "repairs": [
+              11,
+              14
+            ],
+            "harms": [
+              7,
+              11
+            ],
+            "flips": 43
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.02902930402930403,
+            "raw_delta": -0.01912568306010929,
+            "lower": -0.06521217933349317,
+            "repairs": [
+              6,
+              23
+            ],
+            "harms": [
+              21,
+              15
+            ],
+            "flips": 65
+          },
+          "vsSIGN": {
+            "delta": -0.02902930402930403,
+            "raw_delta": -0.01912568306010929,
+            "lower": -0.06521217933349317,
+            "repairs": [
+              6,
+              23
+            ],
+            "harms": [
+              21,
+              15
+            ],
+            "flips": 65
+          },
+          "vsLAG": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          }
+        },
+        {
+          "name": "ORACLE-CANDIDATE",
+          "causal": false,
+          "ba": 0.6409340659340659,
+          "raw": 0.6475409836065574,
+          "vsLAST": {
+            "delta": 0.1716117216117216,
+            "raw_delta": 0.16666666666666666,
+            "lower": 0.14817961165048543,
+            "repairs": [
+              32,
+              29
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 61
+          },
+          "vsFULL": {
+            "delta": 0.1716117216117216,
+            "raw_delta": 0.16666666666666666,
+            "lower": 0.14817961165048543,
+            "repairs": [
+              32,
+              29
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 61
+          },
+          "vsTOP1": {
+            "delta": 0.1716117216117216,
+            "raw_delta": 0.16666666666666666,
+            "lower": 0.14817961165048543,
+            "repairs": [
+              32,
+              29
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 61
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.12261904761904763,
+            "raw_delta": 0.1284153005464481,
+            "lower": 0.0863237332511936,
+            "repairs": [
+              13,
+              34
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 47
+          },
+          "vsSIGN": {
+            "delta": 0.12261904761904763,
+            "raw_delta": 0.1284153005464481,
+            "lower": 0.0863237332511936,
+            "repairs": [
+              13,
+              34
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 47
+          },
+          "vsLAG": {
+            "delta": 0.15164835164835166,
+            "raw_delta": 0.14754098360655737,
+            "lower": 0.12092592592592594,
+            "repairs": [
+              28,
+              26
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 54
+          }
+        },
+        {
+          "name": "ORACLE-E",
+          "causal": false,
+          "ba": 0.5204212454212455,
+          "raw": 0.5300546448087432,
+          "vsLAST": {
+            "delta": 0.0510989010989011,
+            "raw_delta": 0.04918032786885246,
+            "lower": 0.03278688524590164,
+            "repairs": [
+              10,
+              8
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 18
+          },
+          "vsFULL": {
+            "delta": 0.0510989010989011,
+            "raw_delta": 0.04918032786885246,
+            "lower": 0.03278688524590164,
+            "repairs": [
+              10,
+              8
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 18
+          },
+          "vsTOP1": {
+            "delta": 0.0510989010989011,
+            "raw_delta": 0.04918032786885246,
+            "lower": 0.03278688524590164,
+            "repairs": [
+              10,
+              8
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 18
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.0021062271062271057,
+            "raw_delta": 0.01092896174863388,
+            "lower": -0.04046242774566474,
+            "repairs": [
+              15,
+              35
+            ],
+            "harms": [
+              24,
+              22
+            ],
+            "flips": 96
+          },
+          "vsSIGN": {
+            "delta": 0.0021062271062271057,
+            "raw_delta": 0.01092896174863388,
+            "lower": -0.04046242774566474,
+            "repairs": [
+              15,
+              35
+            ],
+            "harms": [
+              24,
+              22
+            ],
+            "flips": 96
+          },
+          "vsLAG": {
+            "delta": 0.031135531135531136,
+            "raw_delta": 0.030054644808743168,
+            "lower": 0.004807692307692308,
+            "repairs": [
+              13,
+              16
+            ],
+            "harms": [
+              7,
+              11
+            ],
+            "flips": 47
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2017,
+      "hi": 2018,
+      "n": 365,
+      "classes": [
+        148,
+        217
+      ],
+      "density_train": 897,
+      "calibration": 897,
+      "full_train": 1794,
+      "calibration_flip_cases": 275,
+      "calibration_cells": [
+        {
+          "observed": 2,
+          "eligible": 2,
+          "positive": 2
+        },
+        {
+          "observed": 6,
+          "eligible": 6,
+          "positive": 5
+        },
+        {
+          "observed": 6,
+          "eligible": 4,
+          "positive": 2
+        },
+        {
+          "observed": 16,
+          "eligible": 7,
+          "positive": 6
+        },
+        {
+          "observed": 14,
+          "eligible": 9,
+          "positive": 6
+        }
+      ],
+      "actualExclusive": 33,
+      "exclusive_selected": 214,
+      "flip_opportunities": 122,
+      "results": [
+        {
+          "name": "LAST-A",
+          "causal": true,
+          "ba": 0.5340328808070743,
+          "raw": 0.5506849315068493,
+          "vsLAST": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsFULL": {
+            "delta": 0.0680657616141487,
+            "raw_delta": 0.10136986301369863,
+            "lower": 0.0040777712533437704,
+            "repairs": [
+              66,
+              135
+            ],
+            "harms": [
+              82,
+              82
+            ],
+            "flips": 365
+          },
+          "vsTOP1": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.03180657616141487,
+            "raw_delta": 0.049315068493150684,
+            "lower": -0.021689497716894976,
+            "repairs": [
+              24,
+              46
+            ],
+            "harms": [
+              33,
+              19
+            ],
+            "flips": 122
+          },
+          "vsSIGN": {
+            "delta": 0.03180657616141487,
+            "raw_delta": 0.049315068493150684,
+            "lower": -0.021689497716894976,
+            "repairs": [
+              24,
+              46
+            ],
+            "harms": [
+              33,
+              19
+            ],
+            "flips": 122
+          },
+          "vsLAG": {
+            "delta": 0.010602192053804957,
+            "raw_delta": 0.01643835616438356,
+            "lower": -0.033103492306710086,
+            "repairs": [
+              12,
+              19
+            ],
+            "harms": [
+              15,
+              10
+            ],
+            "flips": 56
+          }
+        },
+        {
+          "name": "LAST-FULL",
+          "causal": true,
+          "ba": 0.46596711919292566,
+          "raw": 0.44931506849315067,
+          "vsLAST": {
+            "delta": -0.0680657616141487,
+            "raw_delta": -0.10136986301369863,
+            "lower": -0.12561576354679804,
+            "repairs": [
+              82,
+              82
+            ],
+            "harms": [
+              66,
+              135
+            ],
+            "flips": 365
+          },
+          "vsFULL": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsTOP1": {
+            "delta": -0.0680657616141487,
+            "raw_delta": -0.10136986301369863,
+            "lower": -0.12561576354679804,
+            "repairs": [
+              82,
+              82
+            ],
+            "harms": [
+              66,
+              135
+            ],
+            "flips": 365
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.036259185452733836,
+            "raw_delta": -0.052054794520547946,
+            "lower": -0.08494039817761968,
+            "repairs": [
+              49,
+              63
+            ],
+            "harms": [
+              42,
+              89
+            ],
+            "flips": 243
+          },
+          "vsSIGN": {
+            "delta": -0.036259185452733836,
+            "raw_delta": -0.052054794520547946,
+            "lower": -0.08494039817761968,
+            "repairs": [
+              49,
+              63
+            ],
+            "harms": [
+              42,
+              89
+            ],
+            "flips": 243
+          },
+          "vsLAG": {
+            "delta": -0.05746356956034376,
+            "raw_delta": -0.08493150684931507,
+            "lower": -0.11212730639085743,
+            "repairs": [
+              67,
+              72
+            ],
+            "harms": [
+              54,
+              116
+            ],
+            "flips": 309
+          }
+        },
+        {
+          "name": "TOP1",
+          "causal": true,
+          "ba": 0.5340328808070743,
+          "raw": 0.5506849315068493,
+          "vsLAST": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsFULL": {
+            "delta": 0.0680657616141487,
+            "raw_delta": 0.10136986301369863,
+            "lower": 0.0040777712533437704,
+            "repairs": [
+              66,
+              135
+            ],
+            "harms": [
+              82,
+              82
+            ],
+            "flips": 365
+          },
+          "vsTOP1": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.03180657616141487,
+            "raw_delta": 0.049315068493150684,
+            "lower": -0.021689497716894976,
+            "repairs": [
+              24,
+              46
+            ],
+            "harms": [
+              33,
+              19
+            ],
+            "flips": 122
+          },
+          "vsSIGN": {
+            "delta": 0.03180657616141487,
+            "raw_delta": 0.049315068493150684,
+            "lower": -0.021689497716894976,
+            "repairs": [
+              24,
+              46
+            ],
+            "harms": [
+              33,
+              19
+            ],
+            "flips": 122
+          },
+          "vsLAG": {
+            "delta": 0.010602192053804957,
+            "raw_delta": 0.01643835616438356,
+            "lower": -0.033103492306710086,
+            "repairs": [
+              12,
+              19
+            ],
+            "harms": [
+              15,
+              10
+            ],
+            "flips": 56
+          }
+        },
+        {
+          "name": "EXCLUSIVE",
+          "causal": true,
+          "ba": 0.5022263046456595,
+          "raw": 0.5013698630136987,
+          "vsLAST": {
+            "delta": -0.03180657616141487,
+            "raw_delta": -0.049315068493150684,
+            "lower": -0.08045924295236348,
+            "repairs": [
+              33,
+              19
+            ],
+            "harms": [
+              24,
+              46
+            ],
+            "flips": 122
+          },
+          "vsFULL": {
+            "delta": 0.036259185452733836,
+            "raw_delta": 0.052054794520547946,
+            "lower": -0.01607051117390188,
+            "repairs": [
+              42,
+              89
+            ],
+            "harms": [
+              49,
+              63
+            ],
+            "flips": 243
+          },
+          "vsTOP1": {
+            "delta": -0.03180657616141487,
+            "raw_delta": -0.049315068493150684,
+            "lower": -0.08045924295236348,
+            "repairs": [
+              33,
+              19
+            ],
+            "harms": [
+              24,
+              46
+            ],
+            "flips": 122
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsSIGN": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": -0.021204384107609914,
+            "raw_delta": -0.03287671232876712,
+            "lower": -0.056137390972178014,
+            "repairs": [
+              18,
+              9
+            ],
+            "harms": [
+              12,
+              27
+            ],
+            "flips": 66
+          }
+        },
+        {
+          "name": "GATE-SIGN",
+          "causal": true,
+          "ba": 0.5022263046456595,
+          "raw": 0.5013698630136987,
+          "vsLAST": {
+            "delta": -0.03180657616141487,
+            "raw_delta": -0.049315068493150684,
+            "lower": -0.08045924295236348,
+            "repairs": [
+              33,
+              19
+            ],
+            "harms": [
+              24,
+              46
+            ],
+            "flips": 122
+          },
+          "vsFULL": {
+            "delta": 0.036259185452733836,
+            "raw_delta": 0.052054794520547946,
+            "lower": -0.01607051117390188,
+            "repairs": [
+              42,
+              89
+            ],
+            "harms": [
+              49,
+              63
+            ],
+            "flips": 243
+          },
+          "vsTOP1": {
+            "delta": -0.03180657616141487,
+            "raw_delta": -0.049315068493150684,
+            "lower": -0.08045924295236348,
+            "repairs": [
+              33,
+              19
+            ],
+            "harms": [
+              24,
+              46
+            ],
+            "flips": 122
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsSIGN": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": -0.021204384107609914,
+            "raw_delta": -0.03287671232876712,
+            "lower": -0.056137390972178014,
+            "repairs": [
+              18,
+              9
+            ],
+            "harms": [
+              12,
+              27
+            ],
+            "flips": 66
+          }
+        },
+        {
+          "name": "GATE-MASS",
+          "causal": true,
+          "ba": 0.49808506663345375,
+          "raw": 0.5041095890410959,
+          "vsLAST": {
+            "delta": -0.035947814173620626,
+            "raw_delta": -0.04657534246575343,
+            "lower": -0.07954545454545454,
+            "repairs": [
+              27,
+              19
+            ],
+            "harms": [
+              24,
+              39
+            ],
+            "flips": 109
+          },
+          "vsFULL": {
+            "delta": 0.03211794744052809,
+            "raw_delta": 0.0547945205479452,
+            "lower": -0.01465116279069767,
+            "repairs": [
+              42,
+              96
+            ],
+            "harms": [
+              55,
+              63
+            ],
+            "flips": 256
+          },
+          "vsTOP1": {
+            "delta": -0.035947814173620626,
+            "raw_delta": -0.04657534246575343,
+            "lower": -0.07954545454545454,
+            "repairs": [
+              27,
+              19
+            ],
+            "harms": [
+              24,
+              39
+            ],
+            "flips": 109
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.004141238012205756,
+            "raw_delta": 0.0027397260273972603,
+            "lower": -0.022498022151898736,
+            "repairs": [
+              0,
+              7
+            ],
+            "harms": [
+              6,
+              0
+            ],
+            "flips": 13
+          },
+          "vsSIGN": {
+            "delta": -0.004141238012205756,
+            "raw_delta": 0.0027397260273972603,
+            "lower": -0.022498022151898736,
+            "repairs": [
+              0,
+              7
+            ],
+            "harms": [
+              6,
+              0
+            ],
+            "flips": 13
+          },
+          "vsLAG": {
+            "delta": -0.02534562211981567,
+            "raw_delta": -0.030136986301369864,
+            "lower": -0.06379310344827586,
+            "repairs": [
+              17,
+              12
+            ],
+            "harms": [
+              17,
+              23
+            ],
+            "flips": 69
+          }
+        },
+        {
+          "name": "GATE-TYPE",
+          "causal": true,
+          "ba": 0.5143853530950305,
+          "raw": 0.5452054794520548,
+          "vsLAST": {
+            "delta": -0.019647527712043842,
+            "raw_delta": -0.005479452054794521,
+            "lower": -0.04948319613789688,
+            "repairs": [
+              2,
+              12
+            ],
+            "harms": [
+              16,
+              0
+            ],
+            "flips": 30
+          },
+          "vsFULL": {
+            "delta": 0.048418233902104854,
+            "raw_delta": 0.0958904109589041,
+            "lower": -0.015302694349257545,
+            "repairs": [
+              50,
+              135
+            ],
+            "harms": [
+              80,
+              70
+            ],
+            "flips": 335
+          },
+          "vsTOP1": {
+            "delta": -0.019647527712043842,
+            "raw_delta": -0.005479452054794521,
+            "lower": -0.04948319613789688,
+            "repairs": [
+              2,
+              12
+            ],
+            "harms": [
+              16,
+              0
+            ],
+            "flips": 30
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.012159048449371032,
+            "raw_delta": 0.043835616438356165,
+            "lower": -0.03509722769675469,
+            "repairs": [
+              8,
+              46
+            ],
+            "harms": [
+              31,
+              7
+            ],
+            "flips": 92
+          },
+          "vsSIGN": {
+            "delta": 0.012159048449371032,
+            "raw_delta": 0.043835616438356165,
+            "lower": -0.03509722769675469,
+            "repairs": [
+              8,
+              46
+            ],
+            "harms": [
+              31,
+              7
+            ],
+            "flips": 92
+          },
+          "vsLAG": {
+            "delta": -0.009045335658238889,
+            "raw_delta": 0.010958904109589041,
+            "lower": -0.057164634146341466,
+            "repairs": [
+              5,
+              26
+            ],
+            "harms": [
+              22,
+              5
+            ],
+            "flips": 58
+          }
+        },
+        {
+          "name": "GATE-JOINT",
+          "causal": true,
+          "ba": 0.5128284966994645,
+          "raw": 0.5178082191780822,
+          "vsLAST": {
+            "delta": -0.021204384107609914,
+            "raw_delta": -0.03287671232876712,
+            "lower": -0.06574500768049155,
+            "repairs": [
+              23,
+              18
+            ],
+            "harms": [
+              17,
+              36
+            ],
+            "flips": 94
+          },
+          "vsFULL": {
+            "delta": 0.04686137750653879,
+            "raw_delta": 0.0684931506849315,
+            "lower": -0.002965387606948394,
+            "repairs": [
+              49,
+              99
+            ],
+            "harms": [
+              59,
+              64
+            ],
+            "flips": 271
+          },
+          "vsTOP1": {
+            "delta": -0.021204384107609914,
+            "raw_delta": -0.03287671232876712,
+            "lower": -0.06574500768049155,
+            "repairs": [
+              23,
+              18
+            ],
+            "harms": [
+              17,
+              36
+            ],
+            "flips": 94
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.010602192053804957,
+            "raw_delta": 0.01643835616438356,
+            "lower": -0.019761904761904762,
+            "repairs": [
+              7,
+              10
+            ],
+            "harms": [
+              10,
+              1
+            ],
+            "flips": 28
+          },
+          "vsSIGN": {
+            "delta": 0.010602192053804957,
+            "raw_delta": 0.01643835616438356,
+            "lower": -0.019761904761904762,
+            "repairs": [
+              7,
+              10
+            ],
+            "harms": [
+              10,
+              1
+            ],
+            "flips": 28
+          },
+          "vsLAG": {
+            "delta": -0.010602192053804957,
+            "raw_delta": -0.01643835616438356,
+            "lower": -0.058095116826892466,
+            "repairs": [
+              20,
+              14
+            ],
+            "harms": [
+              17,
+              23
+            ],
+            "flips": 74
+          }
+        },
+        {
+          "name": "GATE-LAG",
+          "causal": true,
+          "ba": 0.5234306887532694,
+          "raw": 0.5342465753424658,
+          "vsLAST": {
+            "delta": -0.010602192053804957,
+            "raw_delta": -0.01643835616438356,
+            "lower": -0.05037987296051812,
+            "repairs": [
+              15,
+              10
+            ],
+            "harms": [
+              12,
+              19
+            ],
+            "flips": 56
+          },
+          "vsFULL": {
+            "delta": 0.05746356956034376,
+            "raw_delta": 0.08493150684931507,
+            "lower": -0.005023334197562873,
+            "repairs": [
+              54,
+              116
+            ],
+            "harms": [
+              67,
+              72
+            ],
+            "flips": 309
+          },
+          "vsTOP1": {
+            "delta": -0.010602192053804957,
+            "raw_delta": -0.01643835616438356,
+            "lower": -0.05037987296051812,
+            "repairs": [
+              15,
+              10
+            ],
+            "harms": [
+              12,
+              19
+            ],
+            "flips": 56
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.021204384107609914,
+            "raw_delta": 0.03287671232876712,
+            "lower": -0.01815045490627099,
+            "repairs": [
+              12,
+              27
+            ],
+            "harms": [
+              18,
+              9
+            ],
+            "flips": 66
+          },
+          "vsSIGN": {
+            "delta": 0.021204384107609914,
+            "raw_delta": 0.03287671232876712,
+            "lower": -0.01815045490627099,
+            "repairs": [
+              12,
+              27
+            ],
+            "harms": [
+              18,
+              9
+            ],
+            "flips": 66
+          },
+          "vsLAG": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          }
+        },
+        {
+          "name": "ORACLE-CANDIDATE",
+          "causal": false,
+          "ba": 0.6892981691368789,
+          "raw": 0.6931506849315069,
+          "vsLAST": {
+            "delta": 0.15526528832980446,
+            "raw_delta": 0.14246575342465753,
+            "lower": 0.12823301909596324,
+            "repairs": [
+              33,
+              19
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 52
+          },
+          "vsFULL": {
+            "delta": 0.22333104994395317,
+            "raw_delta": 0.24383561643835616,
+            "lower": 0.17059719115088243,
+            "repairs": [
+              66,
+              135
+            ],
+            "harms": [
+              49,
+              63
+            ],
+            "flips": 313
+          },
+          "vsTOP1": {
+            "delta": 0.15526528832980446,
+            "raw_delta": 0.14246575342465753,
+            "lower": 0.12823301909596324,
+            "repairs": [
+              33,
+              19
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 52
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.18707186449121932,
+            "raw_delta": 0.1917808219178082,
+            "lower": 0.148458837300039,
+            "repairs": [
+              24,
+              46
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 70
+          },
+          "vsSIGN": {
+            "delta": 0.18707186449121932,
+            "raw_delta": 0.1917808219178082,
+            "lower": 0.148458837300039,
+            "repairs": [
+              24,
+              46
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 70
+          },
+          "vsLAG": {
+            "delta": 0.16586748038360943,
+            "raw_delta": 0.1589041095890411,
+            "lower": 0.12943928109804886,
+            "repairs": [
+              30,
+              28
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 58
+          }
+        },
+        {
+          "name": "ORACLE-E",
+          "causal": false,
+          "ba": 0.5736548760742309,
+          "raw": 0.5863013698630137,
+          "vsLAST": {
+            "delta": 0.03962199526715656,
+            "raw_delta": 0.03561643835616438,
+            "lower": 0.023972602739726026,
+            "repairs": [
+              9,
+              4
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 13
+          },
+          "vsFULL": {
+            "delta": 0.10768775688130525,
+            "raw_delta": 0.136986301369863,
+            "lower": 0.042656691497559726,
+            "repairs": [
+              66,
+              135
+            ],
+            "harms": [
+              73,
+              78
+            ],
+            "flips": 352
+          },
+          "vsTOP1": {
+            "delta": 0.03962199526715656,
+            "raw_delta": 0.03561643835616438,
+            "lower": 0.023972602739726026,
+            "repairs": [
+              9,
+              4
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 13
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.07142857142857142,
+            "raw_delta": 0.08493150684931507,
+            "lower": 0.018003273322422256,
+            "repairs": [
+              24,
+              46
+            ],
+            "harms": [
+              24,
+              15
+            ],
+            "flips": 109
+          },
+          "vsSIGN": {
+            "delta": 0.07142857142857142,
+            "raw_delta": 0.08493150684931507,
+            "lower": 0.018003273322422256,
+            "repairs": [
+              24,
+              46
+            ],
+            "harms": [
+              24,
+              15
+            ],
+            "flips": 109
+          },
+          "vsLAG": {
+            "delta": 0.05022418732096151,
+            "raw_delta": 0.052054794520547946,
+            "lower": 0.0045000000000000005,
+            "repairs": [
+              13,
+              21
+            ],
+            "harms": [
+              7,
+              8
+            ],
+            "flips": 49
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2018,
+      "hi": 2019,
+      "n": 365,
+      "classes": [
+        186,
+        179
+      ],
+      "density_train": 1079,
+      "calibration": 1080,
+      "full_train": 2159,
+      "calibration_flip_cases": 333,
+      "calibration_cells": [
+        {
+          "observed": 2,
+          "eligible": 2,
+          "positive": 1
+        },
+        {
+          "observed": 6,
+          "eligible": 6,
+          "positive": 3
+        },
+        {
+          "observed": 6,
+          "eligible": 5,
+          "positive": 3
+        },
+        {
+          "observed": 16,
+          "eligible": 7,
+          "positive": 4
+        },
+        {
+          "observed": 15,
+          "eligible": 11,
+          "positive": 6
+        }
+      ],
+      "actualExclusive": 37,
+      "exclusive_selected": 213,
+      "flip_opportunities": 112,
+      "results": [
+        {
+          "name": "LAST-A",
+          "causal": true,
+          "ba": 0.4436835465849702,
+          "raw": 0.4438356164383562,
+          "vsLAST": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsFULL": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsTOP1": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.06693398209887667,
+            "raw_delta": -0.06575342465753424,
+            "lower": -0.10674157303370786,
+            "repairs": [
+              27,
+              17
+            ],
+            "harms": [
+              28,
+              40
+            ],
+            "flips": 112
+          },
+          "vsSIGN": {
+            "delta": -0.027782783684748007,
+            "raw_delta": -0.030136986301369864,
+            "lower": -0.04908827436299963,
+            "repairs": [
+              0,
+              17
+            ],
+            "harms": [
+              28,
+              0
+            ],
+            "flips": 45
+          },
+          "vsLAG": {
+            "delta": -0.02119000420496186,
+            "raw_delta": -0.021917808219178082,
+            "lower": -0.04922832092241172,
+            "repairs": [
+              6,
+              12
+            ],
+            "harms": [
+              17,
+              9
+            ],
+            "flips": 44
+          }
+        },
+        {
+          "name": "LAST-FULL",
+          "causal": true,
+          "ba": 0.4436835465849702,
+          "raw": 0.4438356164383562,
+          "vsLAST": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsFULL": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsTOP1": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.06693398209887667,
+            "raw_delta": -0.06575342465753424,
+            "lower": -0.10674157303370786,
+            "repairs": [
+              27,
+              17
+            ],
+            "harms": [
+              28,
+              40
+            ],
+            "flips": 112
+          },
+          "vsSIGN": {
+            "delta": -0.027782783684748007,
+            "raw_delta": -0.030136986301369864,
+            "lower": -0.04908827436299963,
+            "repairs": [
+              0,
+              17
+            ],
+            "harms": [
+              28,
+              0
+            ],
+            "flips": 45
+          },
+          "vsLAG": {
+            "delta": -0.02119000420496186,
+            "raw_delta": -0.021917808219178082,
+            "lower": -0.04922832092241172,
+            "repairs": [
+              6,
+              12
+            ],
+            "harms": [
+              17,
+              9
+            ],
+            "flips": 44
+          }
+        },
+        {
+          "name": "TOP1",
+          "causal": true,
+          "ba": 0.4436835465849702,
+          "raw": 0.4438356164383562,
+          "vsLAST": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsFULL": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsTOP1": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.06693398209887667,
+            "raw_delta": -0.06575342465753424,
+            "lower": -0.10674157303370786,
+            "repairs": [
+              27,
+              17
+            ],
+            "harms": [
+              28,
+              40
+            ],
+            "flips": 112
+          },
+          "vsSIGN": {
+            "delta": -0.027782783684748007,
+            "raw_delta": -0.030136986301369864,
+            "lower": -0.04908827436299963,
+            "repairs": [
+              0,
+              17
+            ],
+            "harms": [
+              28,
+              0
+            ],
+            "flips": 45
+          },
+          "vsLAG": {
+            "delta": -0.02119000420496186,
+            "raw_delta": -0.021917808219178082,
+            "lower": -0.04922832092241172,
+            "repairs": [
+              6,
+              12
+            ],
+            "harms": [
+              17,
+              9
+            ],
+            "flips": 44
+          }
+        },
+        {
+          "name": "EXCLUSIVE",
+          "causal": true,
+          "ba": 0.5106175286838469,
+          "raw": 0.5095890410958904,
+          "vsLAST": {
+            "delta": 0.06693398209887667,
+            "raw_delta": 0.06575342465753424,
+            "lower": 0.025176918889493742,
+            "repairs": [
+              28,
+              40
+            ],
+            "harms": [
+              27,
+              17
+            ],
+            "flips": 112
+          },
+          "vsFULL": {
+            "delta": 0.06693398209887667,
+            "raw_delta": 0.06575342465753424,
+            "lower": 0.025176918889493742,
+            "repairs": [
+              28,
+              40
+            ],
+            "harms": [
+              27,
+              17
+            ],
+            "flips": 112
+          },
+          "vsTOP1": {
+            "delta": 0.06693398209887667,
+            "raw_delta": 0.06575342465753424,
+            "lower": 0.025176918889493742,
+            "repairs": [
+              28,
+              40
+            ],
+            "harms": [
+              27,
+              17
+            ],
+            "flips": 112
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsSIGN": {
+            "delta": 0.03915119841412866,
+            "raw_delta": 0.03561643835616438,
+            "lower": 0.014259526385382859,
+            "repairs": [
+              0,
+              40
+            ],
+            "harms": [
+              27,
+              0
+            ],
+            "flips": 67
+          },
+          "vsLAG": {
+            "delta": 0.04574397789391482,
+            "raw_delta": 0.043835616438356165,
+            "lower": 0.016678676514742093,
+            "repairs": [
+              11,
+              31
+            ],
+            "harms": [
+              21,
+              5
+            ],
+            "flips": 68
+          }
+        },
+        {
+          "name": "GATE-SIGN",
+          "causal": true,
+          "ba": 0.4714663302697183,
+          "raw": 0.473972602739726,
+          "vsLAST": {
+            "delta": 0.027782783684748007,
+            "raw_delta": 0.030136986301369864,
+            "lower": 0.004654654654654644,
+            "repairs": [
+              28,
+              0
+            ],
+            "harms": [
+              0,
+              17
+            ],
+            "flips": 45
+          },
+          "vsFULL": {
+            "delta": 0.027782783684748007,
+            "raw_delta": 0.030136986301369864,
+            "lower": 0.004654654654654644,
+            "repairs": [
+              28,
+              0
+            ],
+            "harms": [
+              0,
+              17
+            ],
+            "flips": 45
+          },
+          "vsTOP1": {
+            "delta": 0.027782783684748007,
+            "raw_delta": 0.030136986301369864,
+            "lower": 0.004654654654654644,
+            "repairs": [
+              28,
+              0
+            ],
+            "harms": [
+              0,
+              17
+            ],
+            "flips": 45
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.03915119841412866,
+            "raw_delta": -0.03561643835616438,
+            "lower": -0.06413533834586466,
+            "repairs": [
+              27,
+              0
+            ],
+            "harms": [
+              0,
+              40
+            ],
+            "flips": 67
+          },
+          "vsSIGN": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": 0.006592779479786148,
+            "raw_delta": 0.00821917808219178,
+            "lower": -0.015403555128513088,
+            "repairs": [
+              17,
+              0
+            ],
+            "harms": [
+              0,
+              14
+            ],
+            "flips": 31
+          }
+        },
+        {
+          "name": "GATE-MASS",
+          "causal": true,
+          "ba": 0.5018171442301916,
+          "raw": 0.5013698630136987,
+          "vsLAST": {
+            "delta": 0.058133597645221365,
+            "raw_delta": 0.057534246575342465,
+            "lower": 0.03301405236608215,
+            "repairs": [
+              19,
+              25
+            ],
+            "harms": [
+              14,
+              9
+            ],
+            "flips": 67
+          },
+          "vsFULL": {
+            "delta": 0.058133597645221365,
+            "raw_delta": 0.057534246575342465,
+            "lower": 0.03301405236608215,
+            "repairs": [
+              19,
+              25
+            ],
+            "harms": [
+              14,
+              9
+            ],
+            "flips": 67
+          },
+          "vsTOP1": {
+            "delta": 0.058133597645221365,
+            "raw_delta": 0.057534246575342465,
+            "lower": 0.03301405236608215,
+            "repairs": [
+              19,
+              25
+            ],
+            "harms": [
+              14,
+              9
+            ],
+            "flips": 67
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.008800384453655313,
+            "raw_delta": -0.00821917808219178,
+            "lower": -0.04393091412408979,
+            "repairs": [
+              13,
+              8
+            ],
+            "harms": [
+              9,
+              15
+            ],
+            "flips": 45
+          },
+          "vsSIGN": {
+            "delta": 0.030350813960473358,
+            "raw_delta": 0.0273972602739726,
+            "lower": 0.00036042530185619037,
+            "repairs": [
+              0,
+              33
+            ],
+            "harms": [
+              23,
+              0
+            ],
+            "flips": 56
+          },
+          "vsLAG": {
+            "delta": 0.036943593440259506,
+            "raw_delta": 0.03561643835616438,
+            "lower": 0.004118566618566619,
+            "repairs": [
+              12,
+              25
+            ],
+            "harms": [
+              18,
+              6
+            ],
+            "flips": 61
+          }
+        },
+        {
+          "name": "GATE-TYPE",
+          "causal": true,
+          "ba": 0.4763020364029555,
+          "raw": 0.473972602739726,
+          "vsLAST": {
+            "delta": 0.03261848981798522,
+            "raw_delta": 0.030136986301369864,
+            "lower": 0.006782419967444386,
+            "repairs": [
+              5,
+              31
+            ],
+            "harms": [
+              23,
+              2
+            ],
+            "flips": 61
+          },
+          "vsFULL": {
+            "delta": 0.03261848981798522,
+            "raw_delta": 0.030136986301369864,
+            "lower": 0.006782419967444386,
+            "repairs": [
+              5,
+              31
+            ],
+            "harms": [
+              23,
+              2
+            ],
+            "flips": 61
+          },
+          "vsTOP1": {
+            "delta": 0.03261848981798522,
+            "raw_delta": 0.030136986301369864,
+            "lower": 0.006782419967444386,
+            "repairs": [
+              5,
+              31
+            ],
+            "harms": [
+              23,
+              2
+            ],
+            "flips": 61
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.03431549228089145,
+            "raw_delta": -0.03561643835616438,
+            "lower": -0.05998317105421325,
+            "repairs": [
+              4,
+              15
+            ],
+            "harms": [
+              23,
+              9
+            ],
+            "flips": 51
+          },
+          "vsSIGN": {
+            "delta": 0.004835706133237222,
+            "raw_delta": 0,
+            "lower": -0.01977833843935843,
+            "repairs": [
+              0,
+              46
+            ],
+            "harms": [
+              46,
+              0
+            ],
+            "flips": 92
+          },
+          "vsLAG": {
+            "delta": 0.01142848561302337,
+            "raw_delta": 0.00821917808219178,
+            "lower": -0.016357392456922512,
+            "repairs": [
+              4,
+              37
+            ],
+            "harms": [
+              33,
+              5
+            ],
+            "flips": 79
+          }
+        },
+        {
+          "name": "GATE-JOINT",
+          "causal": true,
+          "ba": 0.4576500270318976,
+          "raw": 0.4575342465753425,
+          "vsLAST": {
+            "delta": 0.013966480446927373,
+            "raw_delta": 0.0136986301369863,
+            "lower": -0.012833243064331708,
+            "repairs": [
+              14,
+              14
+            ],
+            "harms": [
+              14,
+              9
+            ],
+            "flips": 51
+          },
+          "vsFULL": {
+            "delta": 0.013966480446927373,
+            "raw_delta": 0.0136986301369863,
+            "lower": -0.012833243064331708,
+            "repairs": [
+              14,
+              14
+            ],
+            "harms": [
+              14,
+              9
+            ],
+            "flips": 51
+          },
+          "vsTOP1": {
+            "delta": 0.013966480446927373,
+            "raw_delta": 0.0136986301369863,
+            "lower": -0.012833243064331708,
+            "repairs": [
+              14,
+              14
+            ],
+            "harms": [
+              14,
+              9
+            ],
+            "flips": 51
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.0529675016519493,
+            "raw_delta": -0.052054794520547946,
+            "lower": -0.09175827476422178,
+            "repairs": [
+              13,
+              8
+            ],
+            "harms": [
+              14,
+              26
+            ],
+            "flips": 61
+          },
+          "vsSIGN": {
+            "delta": -0.013816303237820633,
+            "raw_delta": -0.01643835616438356,
+            "lower": -0.03913161220436901,
+            "repairs": [
+              0,
+              22
+            ],
+            "harms": [
+              28,
+              0
+            ],
+            "flips": 50
+          },
+          "vsLAG": {
+            "delta": -0.0072235237580344815,
+            "raw_delta": -0.00821917808219178,
+            "lower": -0.04162905458265631,
+            "repairs": [
+              8,
+              19
+            ],
+            "harms": [
+              19,
+              11
+            ],
+            "flips": 57
+          }
+        },
+        {
+          "name": "GATE-LAG",
+          "causal": true,
+          "ba": 0.4648735507899321,
+          "raw": 0.4657534246575342,
+          "vsLAST": {
+            "delta": 0.02119000420496186,
+            "raw_delta": 0.021917808219178082,
+            "lower": -0.0073954693336546595,
+            "repairs": [
+              17,
+              9
+            ],
+            "harms": [
+              6,
+              12
+            ],
+            "flips": 44
+          },
+          "vsFULL": {
+            "delta": 0.02119000420496186,
+            "raw_delta": 0.021917808219178082,
+            "lower": -0.0073954693336546595,
+            "repairs": [
+              17,
+              9
+            ],
+            "harms": [
+              6,
+              12
+            ],
+            "flips": 44
+          },
+          "vsTOP1": {
+            "delta": 0.02119000420496186,
+            "raw_delta": 0.021917808219178082,
+            "lower": -0.0073954693336546595,
+            "repairs": [
+              17,
+              9
+            ],
+            "harms": [
+              6,
+              12
+            ],
+            "flips": 44
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.04574397789391482,
+            "raw_delta": -0.043835616438356165,
+            "lower": -0.07613199615661784,
+            "repairs": [
+              21,
+              5
+            ],
+            "harms": [
+              11,
+              31
+            ],
+            "flips": 68
+          },
+          "vsSIGN": {
+            "delta": -0.006592779479786148,
+            "raw_delta": -0.00821917808219178,
+            "lower": -0.026466165413533832,
+            "repairs": [
+              0,
+              14
+            ],
+            "harms": [
+              17,
+              0
+            ],
+            "flips": 31
+          },
+          "vsLAG": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          }
+        },
+        {
+          "name": "ORACLE-CANDIDATE",
+          "causal": false,
+          "ba": 0.6306842073646903,
+          "raw": 0.6301369863013698,
+          "vsLAST": {
+            "delta": 0.18700066077972005,
+            "raw_delta": 0.1863013698630137,
+            "lower": 0.15467397227099353,
+            "repairs": [
+              28,
+              40
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 68
+          },
+          "vsFULL": {
+            "delta": 0.18700066077972005,
+            "raw_delta": 0.1863013698630137,
+            "lower": 0.15467397227099353,
+            "repairs": [
+              28,
+              40
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 68
+          },
+          "vsTOP1": {
+            "delta": 0.18700066077972005,
+            "raw_delta": 0.1863013698630137,
+            "lower": 0.15467397227099353,
+            "repairs": [
+              28,
+              40
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 68
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.12006667868084339,
+            "raw_delta": 0.12054794520547946,
+            "lower": 0.09293455227946963,
+            "repairs": [
+              27,
+              17
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 44
+          },
+          "vsSIGN": {
+            "delta": 0.15921787709497207,
+            "raw_delta": 0.15616438356164383,
+            "lower": 0.13387978142076504,
+            "repairs": [
+              0,
+              57
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 57
+          },
+          "vsLAG": {
+            "delta": 0.16581065657475821,
+            "raw_delta": 0.1643835616438356,
+            "lower": 0.1321913283689647,
+            "repairs": [
+              17,
+              43
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 60
+          }
+        },
+        {
+          "name": "ORACLE-E",
+          "causal": false,
+          "ba": 0.48785066378326425,
+          "raw": 0.4876712328767123,
+          "vsLAST": {
+            "delta": 0.044167117198293984,
+            "raw_delta": 0.043835616438356165,
+            "lower": 0.030099681739026003,
+            "repairs": [
+              5,
+              11
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 16
+          },
+          "vsFULL": {
+            "delta": 0.044167117198293984,
+            "raw_delta": 0.043835616438356165,
+            "lower": 0.030099681739026003,
+            "repairs": [
+              5,
+              11
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 16
+          },
+          "vsTOP1": {
+            "delta": 0.044167117198293984,
+            "raw_delta": 0.043835616438356165,
+            "lower": 0.030099681739026003,
+            "repairs": [
+              5,
+              11
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 16
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.022766864900582686,
+            "raw_delta": -0.021917808219178082,
+            "lower": -0.0603344742689005,
+            "repairs": [
+              29,
+              18
+            ],
+            "harms": [
+              25,
+              30
+            ],
+            "flips": 102
+          },
+          "vsSIGN": {
+            "delta": 0.016384333513545984,
+            "raw_delta": 0.0136986301369863,
+            "lower": -0.005164234672431392,
+            "repairs": [
+              2,
+              28
+            ],
+            "harms": [
+              25,
+              0
+            ],
+            "flips": 55
+          },
+          "vsLAG": {
+            "delta": 0.022977112993332133,
+            "raw_delta": 0.021917808219178082,
+            "lower": -0.002254689754689754,
+            "repairs": [
+              9,
+              21
+            ],
+            "harms": [
+              15,
+              7
+            ],
+            "flips": 52
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2019,
+      "hi": 2020,
+      "n": 365,
+      "classes": [
+        177,
+        188
+      ],
+      "density_train": 1262,
+      "calibration": 1262,
+      "full_train": 2524,
+      "calibration_flip_cases": 399,
+      "calibration_cells": [
+        {
+          "observed": 2,
+          "eligible": 2,
+          "positive": 2
+        },
+        {
+          "observed": 6,
+          "eligible": 6,
+          "positive": 4
+        },
+        {
+          "observed": 6,
+          "eligible": 4,
+          "positive": 3
+        },
+        {
+          "observed": 16,
+          "eligible": 7,
+          "positive": 2
+        },
+        {
+          "observed": 15,
+          "eligible": 10,
+          "positive": 6
+        }
+      ],
+      "actualExclusive": 35,
+      "exclusive_selected": 190,
+      "flip_opportunities": 114,
+      "results": [
+        {
+          "name": "LAST-A",
+          "causal": true,
+          "ba": 0.48994771006130544,
+          "raw": 0.4904109589041096,
+          "vsLAST": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsFULL": {
+            "delta": -0.02010457987738911,
+            "raw_delta": -0.019178082191780823,
+            "lower": -0.1186399951943293,
+            "repairs": [
+              84,
+              95
+            ],
+            "harms": [
+              93,
+              93
+            ],
+            "flips": 365
+          },
+          "vsTOP1": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.031914893617021274,
+            "raw_delta": 0.03287671232876712,
+            "lower": -0.013525725991083263,
+            "repairs": [
+              29,
+              34
+            ],
+            "harms": [
+              29,
+              22
+            ],
+            "flips": 114
+          },
+          "vsSIGN": {
+            "delta": 0.031914893617021274,
+            "raw_delta": 0.03287671232876712,
+            "lower": -0.013525725991083263,
+            "repairs": [
+              29,
+              34
+            ],
+            "harms": [
+              29,
+              22
+            ],
+            "flips": 114
+          },
+          "vsLAG": {
+            "delta": 0.0015176102896982818,
+            "raw_delta": 0.005479452054794521,
+            "lower": -0.028032557857012697,
+            "repairs": [
+              2,
+              30
+            ],
+            "harms": [
+              25,
+              5
+            ],
+            "flips": 62
+          }
+        },
+        {
+          "name": "LAST-FULL",
+          "causal": true,
+          "ba": 0.5100522899386946,
+          "raw": 0.5095890410958904,
+          "vsLAST": {
+            "delta": 0.02010457987738911,
+            "raw_delta": 0.019178082191780823,
+            "lower": -0.06345177664974619,
+            "repairs": [
+              93,
+              93
+            ],
+            "harms": [
+              84,
+              95
+            ],
+            "flips": 365
+          },
+          "vsFULL": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsTOP1": {
+            "delta": 0.02010457987738911,
+            "raw_delta": 0.019178082191780823,
+            "lower": -0.06345177664974619,
+            "repairs": [
+              93,
+              93
+            ],
+            "harms": [
+              84,
+              95
+            ],
+            "flips": 365
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.052019473494410384,
+            "raw_delta": 0.052054794520547946,
+            "lower": -0.022630748695546658,
+            "repairs": [
+              64,
+              71
+            ],
+            "harms": [
+              55,
+              61
+            ],
+            "flips": 251
+          },
+          "vsSIGN": {
+            "delta": 0.052019473494410384,
+            "raw_delta": 0.052054794520547946,
+            "lower": -0.022630748695546658,
+            "repairs": [
+              64,
+              71
+            ],
+            "harms": [
+              55,
+              61
+            ],
+            "flips": 251
+          },
+          "vsLAG": {
+            "delta": 0.021622190167087385,
+            "raw_delta": 0.024657534246575342,
+            "lower": -0.054447667391829824,
+            "repairs": [
+              68,
+              88
+            ],
+            "harms": [
+              82,
+              65
+            ],
+            "flips": 303
+          }
+        },
+        {
+          "name": "TOP1",
+          "causal": true,
+          "ba": 0.48994771006130544,
+          "raw": 0.4904109589041096,
+          "vsLAST": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsFULL": {
+            "delta": -0.02010457987738911,
+            "raw_delta": -0.019178082191780823,
+            "lower": -0.1186399951943293,
+            "repairs": [
+              84,
+              95
+            ],
+            "harms": [
+              93,
+              93
+            ],
+            "flips": 365
+          },
+          "vsTOP1": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.031914893617021274,
+            "raw_delta": 0.03287671232876712,
+            "lower": -0.013525725991083263,
+            "repairs": [
+              29,
+              34
+            ],
+            "harms": [
+              29,
+              22
+            ],
+            "flips": 114
+          },
+          "vsSIGN": {
+            "delta": 0.031914893617021274,
+            "raw_delta": 0.03287671232876712,
+            "lower": -0.013525725991083263,
+            "repairs": [
+              29,
+              34
+            ],
+            "harms": [
+              29,
+              22
+            ],
+            "flips": 114
+          },
+          "vsLAG": {
+            "delta": 0.0015176102896982818,
+            "raw_delta": 0.005479452054794521,
+            "lower": -0.028032557857012697,
+            "repairs": [
+              2,
+              30
+            ],
+            "harms": [
+              25,
+              5
+            ],
+            "flips": 62
+          }
+        },
+        {
+          "name": "EXCLUSIVE",
+          "causal": true,
+          "ba": 0.4580328164442842,
+          "raw": 0.4575342465753425,
+          "vsLAST": {
+            "delta": -0.031914893617021274,
+            "raw_delta": -0.03287671232876712,
+            "lower": -0.06483150117138223,
+            "repairs": [
+              29,
+              22
+            ],
+            "harms": [
+              29,
+              34
+            ],
+            "flips": 114
+          },
+          "vsFULL": {
+            "delta": -0.052019473494410384,
+            "raw_delta": -0.052054794520547946,
+            "lower": -0.12710575928966733,
+            "repairs": [
+              55,
+              61
+            ],
+            "harms": [
+              64,
+              71
+            ],
+            "flips": 251
+          },
+          "vsTOP1": {
+            "delta": -0.031914893617021274,
+            "raw_delta": -0.03287671232876712,
+            "lower": -0.06483150117138223,
+            "repairs": [
+              29,
+              22
+            ],
+            "harms": [
+              29,
+              34
+            ],
+            "flips": 114
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsSIGN": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": -0.030397283327322992,
+            "raw_delta": -0.0273972602739726,
+            "lower": -0.056885136366397374,
+            "repairs": [
+              4,
+              17
+            ],
+            "harms": [
+              27,
+              4
+            ],
+            "flips": 52
+          }
+        },
+        {
+          "name": "GATE-SIGN",
+          "causal": true,
+          "ba": 0.4580328164442842,
+          "raw": 0.4575342465753425,
+          "vsLAST": {
+            "delta": -0.031914893617021274,
+            "raw_delta": -0.03287671232876712,
+            "lower": -0.06483150117138223,
+            "repairs": [
+              29,
+              22
+            ],
+            "harms": [
+              29,
+              34
+            ],
+            "flips": 114
+          },
+          "vsFULL": {
+            "delta": -0.052019473494410384,
+            "raw_delta": -0.052054794520547946,
+            "lower": -0.12710575928966733,
+            "repairs": [
+              55,
+              61
+            ],
+            "harms": [
+              64,
+              71
+            ],
+            "flips": 251
+          },
+          "vsTOP1": {
+            "delta": -0.031914893617021274,
+            "raw_delta": -0.03287671232876712,
+            "lower": -0.06483150117138223,
+            "repairs": [
+              29,
+              22
+            ],
+            "harms": [
+              29,
+              34
+            ],
+            "flips": 114
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsSIGN": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": -0.030397283327322992,
+            "raw_delta": -0.0273972602739726,
+            "lower": -0.056885136366397374,
+            "repairs": [
+              4,
+              17
+            ],
+            "harms": [
+              27,
+              4
+            ],
+            "flips": 52
+          }
+        },
+        {
+          "name": "GATE-MASS",
+          "causal": true,
+          "ba": 0.4571913691549465,
+          "raw": 0.4547945205479452,
+          "vsLAST": {
+            "delta": -0.03275634090635893,
+            "raw_delta": -0.03561643835616438,
+            "lower": -0.06358708966193044,
+            "repairs": [
+              29,
+              10
+            ],
+            "harms": [
+              18,
+              34
+            ],
+            "flips": 91
+          },
+          "vsFULL": {
+            "delta": -0.052860920783748044,
+            "raw_delta": -0.0547945205479452,
+            "lower": -0.13488709093104698,
+            "repairs": [
+              66,
+              61
+            ],
+            "harms": [
+              64,
+              83
+            ],
+            "flips": 274
+          },
+          "vsTOP1": {
+            "delta": -0.03275634090635893,
+            "raw_delta": -0.03561643835616438,
+            "lower": -0.06358708966193044,
+            "repairs": [
+              29,
+              10
+            ],
+            "harms": [
+              18,
+              34
+            ],
+            "flips": 91
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.0008414472893376566,
+            "raw_delta": -0.0027397260273972603,
+            "lower": -0.02224150529777128,
+            "repairs": [
+              11,
+              0
+            ],
+            "harms": [
+              0,
+              12
+            ],
+            "flips": 23
+          },
+          "vsSIGN": {
+            "delta": -0.0008414472893376566,
+            "raw_delta": -0.0027397260273972603,
+            "lower": -0.02224150529777128,
+            "repairs": [
+              11,
+              0
+            ],
+            "harms": [
+              0,
+              12
+            ],
+            "flips": 23
+          },
+          "vsLAG": {
+            "delta": -0.031238730616660656,
+            "raw_delta": -0.030136986301369864,
+            "lower": -0.05223163332732625,
+            "repairs": [
+              6,
+              9
+            ],
+            "harms": [
+              18,
+              8
+            ],
+            "flips": 41
+          }
+        },
+        {
+          "name": "GATE-TYPE",
+          "causal": true,
+          "ba": 0.4781674480105782,
+          "raw": 0.4821917808219178,
+          "vsLAST": {
+            "delta": -0.011780262050727248,
+            "raw_delta": -0.00821917808219178,
+            "lower": -0.0387017354230469,
+            "repairs": [
+              3,
+              21
+            ],
+            "harms": [
+              26,
+              1
+            ],
+            "flips": 51
+          },
+          "vsFULL": {
+            "delta": -0.03188484192811636,
+            "raw_delta": -0.0273972602739726,
+            "lower": -0.11929119473876508,
+            "repairs": [
+              58,
+              94
+            ],
+            "harms": [
+              90,
+              72
+            ],
+            "flips": 314
+          },
+          "vsTOP1": {
+            "delta": -0.011780262050727248,
+            "raw_delta": -0.00821917808219178,
+            "lower": -0.0387017354230469,
+            "repairs": [
+              3,
+              21
+            ],
+            "harms": [
+              26,
+              1
+            ],
+            "flips": 51
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.020134631566294026,
+            "raw_delta": 0.024657534246575342,
+            "lower": -0.009616540449573274,
+            "repairs": [
+              3,
+              33
+            ],
+            "harms": [
+              26,
+              1
+            ],
+            "flips": 63
+          },
+          "vsSIGN": {
+            "delta": 0.020134631566294026,
+            "raw_delta": 0.024657534246575342,
+            "lower": -0.009616540449573274,
+            "repairs": [
+              3,
+              33
+            ],
+            "harms": [
+              26,
+              1
+            ],
+            "flips": 63
+          },
+          "vsLAG": {
+            "delta": -0.01026265176102896,
+            "raw_delta": -0.0027397260273972603,
+            "lower": -0.04469164715066354,
+            "repairs": [
+              0,
+              46
+            ],
+            "harms": [
+              46,
+              1
+            ],
+            "flips": 93
+          }
+        },
+        {
+          "name": "GATE-JOINT",
+          "causal": true,
+          "ba": 0.46303642264695277,
+          "raw": 0.4657534246575342,
+          "vsLAST": {
+            "delta": -0.02691128741435269,
+            "raw_delta": -0.024657534246575342,
+            "lower": -0.04464929137641124,
+            "repairs": [
+              0,
+              9
+            ],
+            "harms": [
+              18,
+              0
+            ],
+            "flips": 27
+          },
+          "vsFULL": {
+            "delta": -0.0470158672917418,
+            "raw_delta": -0.043835616438356165,
+            "lower": -0.13934943233014957,
+            "repairs": [
+              66,
+              95
+            ],
+            "harms": [
+              93,
+              84
+            ],
+            "flips": 338
+          },
+          "vsTOP1": {
+            "delta": -0.02691128741435269,
+            "raw_delta": -0.024657534246575342,
+            "lower": -0.04464929137641124,
+            "repairs": [
+              0,
+              9
+            ],
+            "harms": [
+              18,
+              0
+            ],
+            "flips": 27
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.005003606202668584,
+            "raw_delta": 0.00821917808219178,
+            "lower": -0.030335365853658536,
+            "repairs": [
+              11,
+              34
+            ],
+            "harms": [
+              29,
+              13
+            ],
+            "flips": 87
+          },
+          "vsSIGN": {
+            "delta": 0.005003606202668584,
+            "raw_delta": 0.00821917808219178,
+            "lower": -0.030335365853658536,
+            "repairs": [
+              11,
+              34
+            ],
+            "harms": [
+              29,
+              13
+            ],
+            "flips": 87
+          },
+          "vsLAG": {
+            "delta": -0.0253936771246544,
+            "raw_delta": -0.019178082191780823,
+            "lower": -0.05533033033033033,
+            "repairs": [
+              2,
+              38
+            ],
+            "harms": [
+              43,
+              4
+            ],
+            "flips": 87
+          }
+        },
+        {
+          "name": "GATE-LAG",
+          "causal": true,
+          "ba": 0.4884300997716071,
+          "raw": 0.4849315068493151,
+          "vsLAST": {
+            "delta": -0.0015176102896982818,
+            "raw_delta": -0.005479452054794521,
+            "lower": -0.026554131311307697,
+            "repairs": [
+              25,
+              5
+            ],
+            "harms": [
+              2,
+              30
+            ],
+            "flips": 62
+          },
+          "vsFULL": {
+            "delta": -0.021622190167087385,
+            "raw_delta": -0.024657534246575342,
+            "lower": -0.10474373610526949,
+            "repairs": [
+              82,
+              65
+            ],
+            "harms": [
+              68,
+              88
+            ],
+            "flips": 303
+          },
+          "vsTOP1": {
+            "delta": -0.0015176102896982818,
+            "raw_delta": -0.005479452054794521,
+            "lower": -0.026554131311307697,
+            "repairs": [
+              25,
+              5
+            ],
+            "harms": [
+              2,
+              30
+            ],
+            "flips": 62
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.030397283327322992,
+            "raw_delta": 0.0273972602739726,
+            "lower": -0.00006124448799608127,
+            "repairs": [
+              27,
+              4
+            ],
+            "harms": [
+              4,
+              17
+            ],
+            "flips": 52
+          },
+          "vsSIGN": {
+            "delta": 0.030397283327322992,
+            "raw_delta": 0.0273972602739726,
+            "lower": -0.00006124448799608127,
+            "repairs": [
+              27,
+              4
+            ],
+            "harms": [
+              4,
+              17
+            ],
+            "flips": 52
+          },
+          "vsLAG": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          }
+        },
+        {
+          "name": "ORACLE-CANDIDATE",
+          "causal": false,
+          "ba": 0.6303792523139801,
+          "raw": 0.6301369863013698,
+          "vsLAST": {
+            "delta": 0.1404315422526746,
+            "raw_delta": 0.13972602739726028,
+            "lower": 0.11711385061638868,
+            "repairs": [
+              29,
+              22
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 51
+          },
+          "vsFULL": {
+            "delta": 0.12032696237528548,
+            "raw_delta": 0.12054794520547946,
+            "lower": 0.02730739206149042,
+            "repairs": [
+              84,
+              95
+            ],
+            "harms": [
+              64,
+              71
+            ],
+            "flips": 314
+          },
+          "vsTOP1": {
+            "delta": 0.1404315422526746,
+            "raw_delta": 0.13972602739726028,
+            "lower": 0.11711385061638868,
+            "repairs": [
+              29,
+              22
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 51
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.1723464358696959,
+            "raw_delta": 0.1726027397260274,
+            "lower": 0.1351010101010101,
+            "repairs": [
+              29,
+              34
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 63
+          },
+          "vsSIGN": {
+            "delta": 0.1723464358696959,
+            "raw_delta": 0.1726027397260274,
+            "lower": 0.1351010101010101,
+            "repairs": [
+              29,
+              34
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 63
+          },
+          "vsLAG": {
+            "delta": 0.1419491525423729,
+            "raw_delta": 0.14520547945205478,
+            "lower": 0.11335840518559286,
+            "repairs": [
+              6,
+              47
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 53
+          }
+        },
+        {
+          "name": "ORACLE-E",
+          "causal": false,
+          "ba": 0.5394728933766078,
+          "raw": 0.5397260273972603,
+          "vsLAST": {
+            "delta": 0.04952518331530232,
+            "raw_delta": 0.049315068493150684,
+            "lower": 0.030647880539499038,
+            "repairs": [
+              10,
+              8
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 18
+          },
+          "vsFULL": {
+            "delta": 0.02942060343791321,
+            "raw_delta": 0.030136986301369864,
+            "lower": -0.06470588235294118,
+            "repairs": [
+              84,
+              95
+            ],
+            "harms": [
+              83,
+              85
+            ],
+            "flips": 347
+          },
+          "vsTOP1": {
+            "delta": 0.04952518331530232,
+            "raw_delta": 0.049315068493150684,
+            "lower": 0.030647880539499038,
+            "repairs": [
+              10,
+              8
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 18
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.0814400769323236,
+            "raw_delta": 0.0821917808219178,
+            "lower": 0.03725490196078431,
+            "repairs": [
+              31,
+              35
+            ],
+            "harms": [
+              21,
+              15
+            ],
+            "flips": 102
+          },
+          "vsSIGN": {
+            "delta": 0.0814400769323236,
+            "raw_delta": 0.0821917808219178,
+            "lower": 0.03725490196078431,
+            "repairs": [
+              31,
+              35
+            ],
+            "harms": [
+              21,
+              15
+            ],
+            "flips": 102
+          },
+          "vsLAG": {
+            "delta": 0.0510427936050006,
+            "raw_delta": 0.0547945205479452,
+            "lower": 0.013735933080580132,
+            "repairs": [
+              6,
+              37
+            ],
+            "harms": [
+              19,
+              4
+            ],
+            "flips": 66
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2020,
+      "hi": 2022,
+      "n": 731,
+      "classes": [
+        333,
+        398
+      ],
+      "density_train": 1444,
+      "calibration": 1445,
+      "full_train": 2889,
+      "calibration_flip_cases": 450,
+      "calibration_cells": [
+        {
+          "observed": 2,
+          "eligible": 2,
+          "positive": 2
+        },
+        {
+          "observed": 6,
+          "eligible": 6,
+          "positive": 5
+        },
+        {
+          "observed": 6,
+          "eligible": 5,
+          "positive": 5
+        },
+        {
+          "observed": 17,
+          "eligible": 8,
+          "positive": 6
+        },
+        {
+          "observed": 15,
+          "eligible": 11,
+          "positive": 6
+        }
+      ],
+      "actualExclusive": 79,
+      "exclusive_selected": 393,
+      "flip_opportunities": 227,
+      "results": [
+        {
+          "name": "LAST-A",
+          "causal": true,
+          "ba": 0.42638115502437113,
+          "raw": 0.43091655266757867,
+          "vsLAST": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsFULL": {
+            "delta": -0.1472376899512578,
+            "raw_delta": -0.1381668946648427,
+            "lower": -0.2102621722846442,
+            "repairs": [
+              125,
+              190
+            ],
+            "harms": [
+              208,
+              208
+            ],
+            "flips": 731
+          },
+          "vsTOP1": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.06530022484796354,
+            "raw_delta": -0.058823529411764705,
+            "lower": -0.09950768764674695,
+            "repairs": [
+              31,
+              61
+            ],
+            "harms": [
+              77,
+              58
+            ],
+            "flips": 227
+          },
+          "vsSIGN": {
+            "delta": -0.06530022484796354,
+            "raw_delta": -0.058823529411764705,
+            "lower": -0.09950768764674695,
+            "repairs": [
+              31,
+              61
+            ],
+            "harms": [
+              77,
+              58
+            ],
+            "flips": 227
+          },
+          "vsLAG": {
+            "delta": -0.03107504489414037,
+            "raw_delta": -0.019151846785225718,
+            "lower": -0.052052052052052045,
+            "repairs": [
+              7,
+              50
+            ],
+            "harms": [
+              62,
+              9
+            ],
+            "flips": 128
+          }
+        },
+        {
+          "name": "LAST-FULL",
+          "causal": true,
+          "ba": 0.573618844975629,
+          "raw": 0.5690834473324213,
+          "vsLAST": {
+            "delta": 0.1472376899512578,
+            "raw_delta": 0.1381668946648427,
+            "lower": 0.08356447781779175,
+            "repairs": [
+              208,
+              208
+            ],
+            "harms": [
+              125,
+              190
+            ],
+            "flips": 731
+          },
+          "vsFULL": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsTOP1": {
+            "delta": 0.1472376899512578,
+            "raw_delta": 0.1381668946648427,
+            "lower": 0.08356447781779175,
+            "repairs": [
+              208,
+              208
+            ],
+            "harms": [
+              125,
+              190
+            ],
+            "flips": 731
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.08193746510329425,
+            "raw_delta": 0.07934336525307797,
+            "lower": 0.029097279097279095,
+            "repairs": [
+              131,
+              150
+            ],
+            "harms": [
+              94,
+              129
+            ],
+            "flips": 504
+          },
+          "vsSIGN": {
+            "delta": 0.08193746510329425,
+            "raw_delta": 0.07934336525307797,
+            "lower": 0.029097279097279095,
+            "repairs": [
+              131,
+              150
+            ],
+            "harms": [
+              94,
+              129
+            ],
+            "flips": 504
+          },
+          "vsLAG": {
+            "delta": 0.11616264505711743,
+            "raw_delta": 0.11901504787961696,
+            "lower": 0.06008282045437277,
+            "repairs": [
+              146,
+              199
+            ],
+            "harms": [
+              118,
+              140
+            ],
+            "flips": 603
+          }
+        },
+        {
+          "name": "TOP1",
+          "causal": true,
+          "ba": 0.42638115502437113,
+          "raw": 0.43091655266757867,
+          "vsLAST": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsFULL": {
+            "delta": -0.1472376899512578,
+            "raw_delta": -0.1381668946648427,
+            "lower": -0.2102621722846442,
+            "repairs": [
+              125,
+              190
+            ],
+            "harms": [
+              208,
+              208
+            ],
+            "flips": 731
+          },
+          "vsTOP1": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.06530022484796354,
+            "raw_delta": -0.058823529411764705,
+            "lower": -0.09950768764674695,
+            "repairs": [
+              31,
+              61
+            ],
+            "harms": [
+              77,
+              58
+            ],
+            "flips": 227
+          },
+          "vsSIGN": {
+            "delta": -0.06530022484796354,
+            "raw_delta": -0.058823529411764705,
+            "lower": -0.09950768764674695,
+            "repairs": [
+              31,
+              61
+            ],
+            "harms": [
+              77,
+              58
+            ],
+            "flips": 227
+          },
+          "vsLAG": {
+            "delta": -0.03107504489414037,
+            "raw_delta": -0.019151846785225718,
+            "lower": -0.052052052052052045,
+            "repairs": [
+              7,
+              50
+            ],
+            "harms": [
+              62,
+              9
+            ],
+            "flips": 128
+          }
+        },
+        {
+          "name": "EXCLUSIVE",
+          "causal": true,
+          "ba": 0.4916813798723346,
+          "raw": 0.4897400820793434,
+          "vsLAST": {
+            "delta": 0.06530022484796354,
+            "raw_delta": 0.058823529411764705,
+            "lower": 0.030333789537712902,
+            "repairs": [
+              77,
+              58
+            ],
+            "harms": [
+              31,
+              61
+            ],
+            "flips": 227
+          },
+          "vsFULL": {
+            "delta": -0.08193746510329425,
+            "raw_delta": -0.07934336525307797,
+            "lower": -0.1373532103095928,
+            "repairs": [
+              94,
+              129
+            ],
+            "harms": [
+              131,
+              150
+            ],
+            "flips": 504
+          },
+          "vsTOP1": {
+            "delta": 0.06530022484796354,
+            "raw_delta": 0.058823529411764705,
+            "lower": 0.030333789537712902,
+            "repairs": [
+              77,
+              58
+            ],
+            "harms": [
+              31,
+              61
+            ],
+            "flips": 227
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsSIGN": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": 0.03422517995382317,
+            "raw_delta": 0.03967168262653899,
+            "lower": 0.011796216093002052,
+            "repairs": [
+              15,
+              49
+            ],
+            "harms": [
+              24,
+              11
+            ],
+            "flips": 99
+          }
+        },
+        {
+          "name": "GATE-SIGN",
+          "causal": true,
+          "ba": 0.4916813798723346,
+          "raw": 0.4897400820793434,
+          "vsLAST": {
+            "delta": 0.06530022484796354,
+            "raw_delta": 0.058823529411764705,
+            "lower": 0.030333789537712902,
+            "repairs": [
+              77,
+              58
+            ],
+            "harms": [
+              31,
+              61
+            ],
+            "flips": 227
+          },
+          "vsFULL": {
+            "delta": -0.08193746510329425,
+            "raw_delta": -0.07934336525307797,
+            "lower": -0.1373532103095928,
+            "repairs": [
+              94,
+              129
+            ],
+            "harms": [
+              131,
+              150
+            ],
+            "flips": 504
+          },
+          "vsTOP1": {
+            "delta": 0.06530022484796354,
+            "raw_delta": 0.058823529411764705,
+            "lower": 0.030333789537712902,
+            "repairs": [
+              77,
+              58
+            ],
+            "harms": [
+              31,
+              61
+            ],
+            "flips": 227
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsSIGN": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": 0.03422517995382317,
+            "raw_delta": 0.03967168262653899,
+            "lower": 0.011796216093002052,
+            "repairs": [
+              15,
+              49
+            ],
+            "harms": [
+              24,
+              11
+            ],
+            "flips": 99
+          }
+        },
+        {
+          "name": "GATE-MASS",
+          "causal": true,
+          "ba": 0.48763713462205927,
+          "raw": 0.4842681258549932,
+          "vsLAST": {
+            "delta": 0.06125597959768814,
+            "raw_delta": 0.0533515731874145,
+            "lower": 0.028801281073661734,
+            "repairs": [
+              77,
+              50
+            ],
+            "harms": [
+              27,
+              61
+            ],
+            "flips": 215
+          },
+          "vsFULL": {
+            "delta": -0.08598171035356965,
+            "raw_delta": -0.08481532147742818,
+            "lower": -0.14104010980631387,
+            "repairs": [
+              98,
+              129
+            ],
+            "harms": [
+              131,
+              158
+            ],
+            "flips": 516
+          },
+          "vsTOP1": {
+            "delta": 0.06125597959768814,
+            "raw_delta": 0.0533515731874145,
+            "lower": 0.028801281073661734,
+            "repairs": [
+              77,
+              50
+            ],
+            "harms": [
+              27,
+              61
+            ],
+            "flips": 215
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.004044245250275401,
+            "raw_delta": -0.005471956224350205,
+            "lower": -0.01033163457057382,
+            "repairs": [
+              4,
+              0
+            ],
+            "harms": [
+              0,
+              8
+            ],
+            "flips": 12
+          },
+          "vsSIGN": {
+            "delta": -0.004044245250275401,
+            "raw_delta": -0.005471956224350205,
+            "lower": -0.01033163457057382,
+            "repairs": [
+              4,
+              0
+            ],
+            "harms": [
+              0,
+              8
+            ],
+            "flips": 12
+          },
+          "vsLAG": {
+            "delta": 0.030180934703547765,
+            "raw_delta": 0.03419972640218878,
+            "lower": 0.008813919914900084,
+            "repairs": [
+              16,
+              42
+            ],
+            "harms": [
+              21,
+              12
+            ],
+            "flips": 91
+          }
+        },
+        {
+          "name": "GATE-TYPE",
+          "causal": true,
+          "ba": 0.4936733215627688,
+          "raw": 0.4911080711354309,
+          "vsLAST": {
+            "delta": 0.06729216653839769,
+            "raw_delta": 0.060191518467852256,
+            "lower": 0.03397256985084481,
+            "repairs": [
+              77,
+              56
+            ],
+            "harms": [
+              28,
+              61
+            ],
+            "flips": 222
+          },
+          "vsFULL": {
+            "delta": -0.0799455234128601,
+            "raw_delta": -0.07797537619699042,
+            "lower": -0.13391899040278094,
+            "repairs": [
+              97,
+              129
+            ],
+            "harms": [
+              131,
+              152
+            ],
+            "flips": 509
+          },
+          "vsTOP1": {
+            "delta": 0.06729216653839769,
+            "raw_delta": 0.060191518467852256,
+            "lower": 0.03397256985084481,
+            "repairs": [
+              77,
+              56
+            ],
+            "harms": [
+              28,
+              61
+            ],
+            "flips": 222
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.0019919416904341527,
+            "raw_delta": 0.0013679890560875513,
+            "lower": -0.0031546934576045516,
+            "repairs": [
+              3,
+              0
+            ],
+            "harms": [
+              0,
+              2
+            ],
+            "flips": 5
+          },
+          "vsSIGN": {
+            "delta": 0.0019919416904341527,
+            "raw_delta": 0.0013679890560875513,
+            "lower": -0.0031546934576045516,
+            "repairs": [
+              3,
+              0
+            ],
+            "harms": [
+              0,
+              2
+            ],
+            "flips": 5
+          },
+          "vsLAG": {
+            "delta": 0.036217121644257326,
+            "raw_delta": 0.04103967168262654,
+            "lower": 0.01369196869538789,
+            "repairs": [
+              15,
+              47
+            ],
+            "harms": [
+              21,
+              11
+            ],
+            "flips": 94
+          }
+        },
+        {
+          "name": "GATE-JOINT",
+          "causal": true,
+          "ba": 0.4645034481717899,
+          "raw": 0.4582763337893297,
+          "vsLAST": {
+            "delta": 0.03812229314741877,
+            "raw_delta": 0.027359781121751026,
+            "lower": 0.012642225031605572,
+            "repairs": [
+              66,
+              26
+            ],
+            "harms": [
+              13,
+              59
+            ],
+            "flips": 164
+          },
+          "vsFULL": {
+            "delta": -0.10911539680383901,
+            "raw_delta": -0.11080711354309165,
+            "lower": -0.16812136325852037,
+            "repairs": [
+              112,
+              131
+            ],
+            "harms": [
+              142,
+              182
+            ],
+            "flips": 567
+          },
+          "vsTOP1": {
+            "delta": 0.03812229314741877,
+            "raw_delta": 0.027359781121751026,
+            "lower": 0.012642225031605572,
+            "repairs": [
+              66,
+              26
+            ],
+            "harms": [
+              13,
+              59
+            ],
+            "flips": 164
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.027177931700544763,
+            "raw_delta": -0.03146374829001368,
+            "lower": -0.04551877881054938,
+            "repairs": [
+              18,
+              2
+            ],
+            "harms": [
+              11,
+              32
+            ],
+            "flips": 63
+          },
+          "vsSIGN": {
+            "delta": -0.027177931700544763,
+            "raw_delta": -0.03146374829001368,
+            "lower": -0.04551877881054938,
+            "repairs": [
+              18,
+              2
+            ],
+            "harms": [
+              11,
+              32
+            ],
+            "flips": 63
+          },
+          "vsLAG": {
+            "delta": 0.007047248253278404,
+            "raw_delta": 0.008207934336525308,
+            "lower": -0.008620689655172414,
+            "repairs": [
+              18,
+              23
+            ],
+            "harms": [
+              20,
+              15
+            ],
+            "flips": 76
+          }
+        },
+        {
+          "name": "GATE-LAG",
+          "causal": true,
+          "ba": 0.4574561999185115,
+          "raw": 0.45006839945280436,
+          "vsLAST": {
+            "delta": 0.03107504489414037,
+            "raw_delta": 0.019151846785225718,
+            "lower": 0.008524068405744128,
+            "repairs": [
+              62,
+              9
+            ],
+            "harms": [
+              7,
+              50
+            ],
+            "flips": 128
+          },
+          "vsFULL": {
+            "delta": -0.11616264505711743,
+            "raw_delta": -0.11901504787961696,
+            "lower": -0.17597994874114276,
+            "repairs": [
+              118,
+              140
+            ],
+            "harms": [
+              146,
+              199
+            ],
+            "flips": 603
+          },
+          "vsTOP1": {
+            "delta": 0.03107504489414037,
+            "raw_delta": 0.019151846785225718,
+            "lower": 0.008524068405744128,
+            "repairs": [
+              62,
+              9
+            ],
+            "harms": [
+              7,
+              50
+            ],
+            "flips": 128
+          },
+          "vsEXCLUSIVE": {
+            "delta": -0.03422517995382317,
+            "raw_delta": -0.03967168262653899,
+            "lower": -0.05803101800366685,
+            "repairs": [
+              24,
+              11
+            ],
+            "harms": [
+              15,
+              49
+            ],
+            "flips": 99
+          },
+          "vsSIGN": {
+            "delta": -0.03422517995382317,
+            "raw_delta": -0.03967168262653899,
+            "lower": -0.05803101800366685,
+            "repairs": [
+              24,
+              11
+            ],
+            "harms": [
+              15,
+              49
+            ],
+            "flips": 99
+          },
+          "vsLAG": {
+            "delta": 0,
+            "raw_delta": 0,
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 0
+          }
+        },
+        {
+          "name": "ORACLE-CANDIDATE",
+          "causal": false,
+          "ba": 0.6148610922480269,
+          "raw": 0.615595075239398,
+          "vsLAST": {
+            "delta": 0.1884799372236558,
+            "raw_delta": 0.18467852257181944,
+            "lower": 0.1708656330749354,
+            "repairs": [
+              77,
+              58
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 135
+          },
+          "vsFULL": {
+            "delta": 0.04124224727239803,
+            "raw_delta": 0.046511627906976744,
+            "lower": -0.01961228372135157,
+            "repairs": [
+              125,
+              190
+            ],
+            "harms": [
+              131,
+              150
+            ],
+            "flips": 596
+          },
+          "vsTOP1": {
+            "delta": 0.1884799372236558,
+            "raw_delta": 0.18467852257181944,
+            "lower": 0.1708656330749354,
+            "repairs": [
+              77,
+              58
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 135
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.12317971237569228,
+            "raw_delta": 0.12585499316005472,
+            "lower": 0.09689084961435732,
+            "repairs": [
+              31,
+              61
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 92
+          },
+          "vsSIGN": {
+            "delta": 0.12317971237569228,
+            "raw_delta": 0.12585499316005472,
+            "lower": 0.09689084961435732,
+            "repairs": [
+              31,
+              61
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 92
+          },
+          "vsLAG": {
+            "delta": 0.15740489232951543,
+            "raw_delta": 0.16552667578659372,
+            "lower": 0.13922390992216427,
+            "repairs": [
+              22,
+              99
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 121
+          }
+        },
+        {
+          "name": "ORACLE-E",
+          "causal": false,
+          "ba": 0.49606138802118704,
+          "raw": 0.4993160054719562,
+          "vsLAST": {
+            "delta": 0.06968023299681592,
+            "raw_delta": 0.06839945280437756,
+            "lower": 0.05586712683347714,
+            "repairs": [
+              28,
+              22
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 50
+          },
+          "vsFULL": {
+            "delta": -0.07755745695444188,
+            "raw_delta": -0.06976744186046512,
+            "lower": -0.13662790697674418,
+            "repairs": [
+              125,
+              190
+            ],
+            "harms": [
+              180,
+              186
+            ],
+            "flips": 681
+          },
+          "vsTOP1": {
+            "delta": 0.06968023299681592,
+            "raw_delta": 0.06839945280437756,
+            "lower": 0.05586712683347714,
+            "repairs": [
+              28,
+              22
+            ],
+            "harms": [
+              0,
+              0
+            ],
+            "flips": 50
+          },
+          "vsEXCLUSIVE": {
+            "delta": 0.004380008148852366,
+            "raw_delta": 0.009575923392612859,
+            "lower": -0.02822768629220242,
+            "repairs": [
+              33,
+              66
+            ],
+            "harms": [
+              51,
+              41
+            ],
+            "flips": 191
+          },
+          "vsSIGN": {
+            "delta": 0.004380008148852366,
+            "raw_delta": 0.009575923392612859,
+            "lower": -0.02822768629220242,
+            "repairs": [
+              33,
+              66
+            ],
+            "harms": [
+              51,
+              41
+            ],
+            "flips": 191
+          },
+          "vsLAG": {
+            "delta": 0.03860518810267553,
+            "raw_delta": 0.049247606019151846,
+            "lower": 0.018008998875140604,
+            "repairs": [
+              13,
+              69
+            ],
+            "harms": [
+              40,
+              6
+            ],
+            "flips": 128
+          }
+        }
+      ]
+    }
+  ]
+}
