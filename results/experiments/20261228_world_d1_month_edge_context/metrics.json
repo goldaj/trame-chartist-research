@@ -1,0 +1,2753 @@
+{
+  "fixtures": 10227,
+  "hashes": [
+    [
+      "bbbdafc4ed9c907508658897f0a8952d5a0ded98b2d6b5acd8b79ba49db981fe",
+      "ab042e9d8c852655ec208635db78b672100a3f78df446b8f7de083bac519d9ef",
+      "edaff15361d551c68b0d8b2cea1c60aff6605579378dab01f6456ded3a3c1cee",
+      "ff873b907b8c4d0866bbef1d04482c42eb9f1b55ee03a40b7bb642bca59bbafd"
+    ],
+    [
+      "2aa1f38e2566710a5e97f59df331fd7b1f00d55f59c422cc933b274abe3261e4",
+      "f4ada6dd9ca7b847d8b04ce91bb732572aef10b8bd14974fd3264ca7622488f2",
+      "08e90be96bc438f634979f93f6276078189d080108ab60b11a75519d65cb7014",
+      "7fd57a7236dda65f3d269c718cccd1158f97e48cf2b05efa5468e3c4aa77460c"
+    ],
+    [
+      "949b87768ec6823974f9eb16620488af3ecf25da7cf162ddf44db45ce0acb8b8",
+      "2dfe2c5fe5d91fce673348b5aba060e7c98749866103ab199003ca9c969cc6a2",
+      "a755baeda64476820f8197e69e46f7990bdda4008a48adbc825ac448305dbe56",
+      "ddb9fbfea386da265e129537ff7a6f9449321ac9e0a30dae44d2bde49569ffab"
+    ],
+    [
+      "e303e15323f565abdec36a3fed076f48fdb878e30498360d81b31a06f5d3f011",
+      "00f6e86a6daec6e3677dc9d2a682f9dbbf644615b71e16551bf431c4d6510c38",
+      "ce5bcd7e1f80b2dbc7567999f099527734331ea5995601e66899a89e43f28166",
+      "92c38c83d7b7cab7a5ef95d1efaa606298165d5192efdfc642e52782b570a951"
+    ]
+  ],
+  "trim": [
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2018
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2019
+    },
+    {
+      "asset": "LTC",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2021
+    }
+  ],
+  "windows": [
+    {
+      "asset": "BTC",
+      "edges": 72,
+      "hi": 2020,
+      "lo": 2019,
+      "n": 365,
+      "results": [
+        {
+          "NLL_bal": 0.6972601383736059,
+          "ba": 0.5100522899386946,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": -0.009631566294025725,
+            "flips": 17,
+            "harms": 10,
+            "lower": -0.029405577593460755,
+            "repairs": 7
+          },
+          "vsEDGE": {
+            "delta": -0.03690347397523741,
+            "flips": 36,
+            "harms": 25,
+            "lower": -0.06192798651252408,
+            "repairs": 11
+          },
+          "vsLAG": {
+            "delta": 0.015927395119605725,
+            "flips": 134,
+            "harms": 65,
+            "lower": -0.03547378547378547,
+            "repairs": 69
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsWEEK": {
+            "delta": -0.03141904075009016,
+            "flips": 182,
+            "harms": 97,
+            "lower": -0.09375,
+            "repairs": 85
+          }
+        },
+        {
+          "NLL_bal": 0.6991463653406761,
+          "ba": 0.5196838562327203,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsEDGE": {
+            "delta": -0.027271907681211682,
+            "flips": 49,
+            "harms": 30,
+            "lower": -0.05655105387839398,
+            "repairs": 19
+          },
+          "vsLAG": {
+            "delta": 0.025558961413631454,
+            "flips": 123,
+            "harms": 58,
+            "lower": -0.012659938727698689,
+            "repairs": 65
+          },
+          "vsLAST": {
+            "delta": 0.009631566294025725,
+            "flips": 17,
+            "harms": 7,
+            "lower": -0.009643738340253956,
+            "repairs": 10
+          },
+          "vsWEEK": {
+            "delta": -0.02178747445606443,
+            "flips": 187,
+            "harms": 98,
+            "lower": -0.07779846264712947,
+            "repairs": 89
+          }
+        },
+        {
+          "NLL_bal": 0.6862897846255768,
+          "ba": 0.546955763913932,
+          "name": "EDGE",
+          "vsCOUNT": {
+            "delta": 0.027271907681211682,
+            "flips": 49,
+            "harms": 19,
+            "lower": -0.0004805670691415895,
+            "repairs": 30
+          },
+          "vsEDGE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0.05283086909484313,
+            "flips": 140,
+            "harms": 61,
+            "lower": 0.007836896468892626,
+            "repairs": 79
+          },
+          "vsLAST": {
+            "delta": 0.03690347397523741,
+            "flips": 36,
+            "harms": 11,
+            "lower": 0.010732779383429671,
+            "repairs": 25
+          },
+          "vsWEEK": {
+            "delta": 0.005484433225147254,
+            "flips": 182,
+            "harms": 90,
+            "lower": -0.0492854140395124,
+            "repairs": 92
+          }
+        },
+        {
+          "NLL_bal": 0.7371232783188975,
+          "ba": 0.5434697680009617,
+          "name": "COUNT-EDGE",
+          "vsCOUNT": {
+            "delta": 0.02378591176824138,
+            "flips": 54,
+            "harms": 22,
+            "lower": -0.016654454417781038,
+            "repairs": 32
+          },
+          "vsEDGE": {
+            "delta": -0.003485995912970309,
+            "flips": 51,
+            "harms": 26,
+            "lower": -0.034228873662699846,
+            "repairs": 25
+          },
+          "vsLAG": {
+            "delta": 0.04934487318187282,
+            "flips": 141,
+            "harms": 62,
+            "lower": 0.0034549059664723894,
+            "repairs": 79
+          },
+          "vsLAST": {
+            "delta": 0.033417478062267095,
+            "flips": 65,
+            "harms": 26,
+            "lower": -0.013730632422981854,
+            "repairs": 39
+          },
+          "vsWEEK": {
+            "delta": 0.0019984373121769445,
+            "flips": 179,
+            "harms": 89,
+            "lower": -0.05421052631578947,
+            "repairs": 90
+          }
+        },
+        {
+          "NLL_bal": 0.8370520886884812,
+          "ba": 0.5414713306887847,
+          "name": "COUNT-WEEKDAY",
+          "vsCOUNT": {
+            "delta": 0.02178747445606443,
+            "flips": 187,
+            "harms": 89,
+            "lower": -0.03739932684216853,
+            "repairs": 98
+          },
+          "vsEDGE": {
+            "delta": -0.005484433225147254,
+            "flips": 182,
+            "harms": 92,
+            "lower": -0.06277023780927216,
+            "repairs": 90
+          },
+          "vsLAG": {
+            "delta": 0.04734643586969587,
+            "flips": 170,
+            "harms": 77,
+            "lower": -0.0036484093545826463,
+            "repairs": 93
+          },
+          "vsLAST": {
+            "delta": 0.03141904075009016,
+            "flips": 182,
+            "harms": 85,
+            "lower": -0.03488721804511278,
+            "repairs": 97
+          },
+          "vsWEEK": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "NLL_bal": 0.7521875941403668,
+          "ba": 0.49412489481908883,
+          "name": "COUNT-LAG7",
+          "vsCOUNT": {
+            "delta": -0.025558961413631454,
+            "flips": 123,
+            "harms": 65,
+            "lower": -0.06851954618325318,
+            "repairs": 58
+          },
+          "vsEDGE": {
+            "delta": -0.05283086909484313,
+            "flips": 140,
+            "harms": 79,
+            "lower": -0.09992492492492493,
+            "repairs": 61
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.015927395119605725,
+            "flips": 134,
+            "harms": 69,
+            "lower": -0.06718928335435813,
+            "repairs": 65
+          },
+          "vsWEEK": {
+            "delta": -0.04734643586969587,
+            "flips": 170,
+            "harms": 93,
+            "lower": -0.0973777697495183,
+            "repairs": 77
+          }
+        },
+        {
+          "NLL_bal": 0.7057395533441023,
+          "ba": 0.5168589974756581,
+          "name": "COUNT-QUARTER",
+          "vsCOUNT": {
+            "delta": -0.002824858757062147,
+            "flips": 1,
+            "harms": 1,
+            "lower": -0.008670520231213872,
+            "repairs": 0
+          },
+          "vsEDGE": {
+            "delta": -0.030096766438273827,
+            "flips": 48,
+            "harms": 30,
+            "lower": -0.05828276152136033,
+            "repairs": 18
+          },
+          "vsLAG": {
+            "delta": 0.022734102656569305,
+            "flips": 124,
+            "harms": 59,
+            "lower": -0.015298462647129474,
+            "repairs": 65
+          },
+          "vsLAST": {
+            "delta": 0.00680670753696358,
+            "flips": 16,
+            "harms": 7,
+            "lower": -0.012734826589595375,
+            "repairs": 9
+          },
+          "vsWEEK": {
+            "delta": -0.02461233321312658,
+            "flips": 186,
+            "harms": 98,
+            "lower": -0.08064516129032258,
+            "repairs": 88
+          }
+        },
+        {
+          "NLL_bal": 0.7875366404553418,
+          "ba": 0.5157170332972714,
+          "name": "COUNT-EDGE-WEEKEND",
+          "vsCOUNT": {
+            "delta": -0.003966822935448977,
+            "flips": 72,
+            "harms": 36,
+            "lower": -0.05279409093661076,
+            "repairs": 36
+          },
+          "vsEDGE": {
+            "delta": -0.031238730616660656,
+            "flips": 67,
+            "harms": 39,
+            "lower": -0.07260636697358128,
+            "repairs": 28
+          },
+          "vsLAG": {
+            "delta": 0.021592138478182477,
+            "flips": 143,
+            "harms": 68,
+            "lower": -0.030742877749729537,
+            "repairs": 75
+          },
+          "vsLAST": {
+            "delta": 0.0056647433585767515,
+            "flips": 83,
+            "harms": 40,
+            "lower": -0.049019607843137254,
+            "repairs": 43
+          },
+          "vsWEEK": {
+            "delta": -0.025754297391513404,
+            "flips": 171,
+            "harms": 90,
+            "lower": -0.07795408101935328,
+            "repairs": 81
+          }
+        }
+      ],
+      "train": 330
+    },
+    {
+      "asset": "BTC",
+      "edges": 144,
+      "hi": 2022,
+      "lo": 2020,
+      "n": 731,
+      "results": [
+        {
+          "NLL_bal": 0.6857486797562161,
+          "ba": 0.573618844975629,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": -0.01648633558181297,
+            "flips": 22,
+            "harms": 16,
+            "lower": -0.027070860174308452,
+            "repairs": 6
+          },
+          "vsEDGE": {
+            "delta": 0.014034134637149712,
+            "flips": 72,
+            "harms": 31,
+            "lower": -0.006760123199565178,
+            "repairs": 41
+          },
+          "vsLAG": {
+            "delta": 0.012989119773039376,
+            "flips": 150,
+            "harms": 67,
+            "lower": -0.017347329706535894,
+            "repairs": 83
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsWEEK": {
+            "delta": 0.02191135859477568,
+            "flips": 263,
+            "harms": 126,
+            "lower": -0.02147617965613876,
+            "repairs": 137
+          }
+        },
+        {
+          "NLL_bal": 0.6889297827045187,
+          "ba": 0.5901051805574419,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsEDGE": {
+            "delta": 0.03052047021896268,
+            "flips": 86,
+            "harms": 33,
+            "lower": 0.010898024804777216,
+            "repairs": 53
+          },
+          "vsLAG": {
+            "delta": 0.029475455354852336,
+            "flips": 128,
+            "harms": 51,
+            "lower": 0.002460971706374368,
+            "repairs": 77
+          },
+          "vsLAST": {
+            "delta": 0.01648633558181297,
+            "flips": 22,
+            "harms": 6,
+            "lower": 0.006767076471744619,
+            "repairs": 16
+          },
+          "vsWEEK": {
+            "delta": 0.03839769417658864,
+            "flips": 261,
+            "harms": 120,
+            "lower": -0.00010123734533182965,
+            "repairs": 141
+          }
+        },
+        {
+          "NLL_bal": 0.6948413267082068,
+          "ba": 0.5595847103384792,
+          "name": "EDGE",
+          "vsCOUNT": {
+            "delta": -0.03052047021896268,
+            "flips": 86,
+            "harms": 53,
+            "lower": -0.04975465922391285,
+            "repairs": 33
+          },
+          "vsEDGE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": -0.0010450148641103427,
+            "flips": 196,
+            "harms": 95,
+            "lower": -0.0321669317579338,
+            "repairs": 101
+          },
+          "vsLAST": {
+            "delta": -0.014034134637149712,
+            "flips": 72,
+            "harms": 41,
+            "lower": -0.03600515345327382,
+            "repairs": 31
+          },
+          "vsWEEK": {
+            "delta": 0.007877223957625967,
+            "flips": 283,
+            "harms": 141,
+            "lower": -0.03634940797532096,
+            "repairs": 142
+          }
+        },
+        {
+          "NLL_bal": 0.7045871083153694,
+          "ba": 0.576346446949462,
+          "name": "COUNT-EDGE",
+          "vsCOUNT": {
+            "delta": -0.013758733607979839,
+            "flips": 73,
+            "harms": 41,
+            "lower": -0.02869341797022595,
+            "repairs": 32
+          },
+          "vsEDGE": {
+            "delta": 0.016761736610982843,
+            "flips": 35,
+            "harms": 12,
+            "lower": 0.005939149238609384,
+            "repairs": 23
+          },
+          "vsLAG": {
+            "delta": 0.015716721746872504,
+            "flips": 183,
+            "harms": 83,
+            "lower": -0.010964212445862775,
+            "repairs": 100
+          },
+          "vsLAST": {
+            "delta": 0.0027276019738331292,
+            "flips": 87,
+            "harms": 43,
+            "lower": -0.016688707883742597,
+            "repairs": 44
+          },
+          "vsWEEK": {
+            "delta": 0.024638960568608807,
+            "flips": 276,
+            "harms": 132,
+            "lower": -0.015418719211822661,
+            "repairs": 144
+          }
+        },
+        {
+          "NLL_bal": 0.7462408797812333,
+          "ba": 0.5517074863808532,
+          "name": "COUNT-WEEKDAY",
+          "vsCOUNT": {
+            "delta": -0.03839769417658864,
+            "flips": 261,
+            "harms": 141,
+            "lower": -0.07960035631246792,
+            "repairs": 120
+          },
+          "vsEDGE": {
+            "delta": -0.007877223957625967,
+            "flips": 283,
+            "harms": 142,
+            "lower": -0.05118563221018302,
+            "repairs": 141
+          },
+          "vsLAG": {
+            "delta": -0.008922238821736303,
+            "flips": 311,
+            "harms": 153,
+            "lower": -0.05561928325086221,
+            "repairs": 158
+          },
+          "vsLAST": {
+            "delta": -0.02191135859477568,
+            "flips": 263,
+            "harms": 137,
+            "lower": -0.06603481595555152,
+            "repairs": 126
+          },
+          "vsWEEK": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "NLL_bal": 0.7033544348146821,
+          "ba": 0.5606297252025895,
+          "name": "COUNT-LAG7",
+          "vsCOUNT": {
+            "delta": -0.029475455354852336,
+            "flips": 128,
+            "harms": 77,
+            "lower": -0.0538878363016294,
+            "repairs": 51
+          },
+          "vsEDGE": {
+            "delta": 0.0010450148641103427,
+            "flips": 196,
+            "harms": 101,
+            "lower": -0.02917660101140488,
+            "repairs": 95
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.012989119773039376,
+            "flips": 150,
+            "harms": 83,
+            "lower": -0.041392399343264705,
+            "repairs": 67
+          },
+          "vsWEEK": {
+            "delta": 0.008922238821736303,
+            "flips": 311,
+            "harms": 158,
+            "lower": -0.0369315571887919,
+            "repairs": 153
+          }
+        },
+        {
+          "NLL_bal": 0.6899180002689312,
+          "ba": 0.5888488991504067,
+          "name": "COUNT-QUARTER",
+          "vsCOUNT": {
+            "delta": -0.001256281407035176,
+            "flips": 1,
+            "harms": 1,
+            "lower": -0.003740648379052369,
+            "repairs": 0
+          },
+          "vsEDGE": {
+            "delta": 0.029264188811927504,
+            "flips": 87,
+            "harms": 34,
+            "lower": 0.010204928546637088,
+            "repairs": 53
+          },
+          "vsLAG": {
+            "delta": 0.028219173947817162,
+            "flips": 127,
+            "harms": 51,
+            "lower": 0.001657421187931267,
+            "repairs": 76
+          },
+          "vsLAST": {
+            "delta": 0.015230054174777793,
+            "flips": 23,
+            "harms": 7,
+            "lower": 0.004964763758733608,
+            "repairs": 16
+          },
+          "vsWEEK": {
+            "delta": 0.03714141276955347,
+            "flips": 262,
+            "harms": 121,
+            "lower": -0.001982085577679593,
+            "repairs": 141
+          }
+        },
+        {
+          "NLL_bal": 0.7180711114011842,
+          "ba": 0.505074169647034,
+          "name": "COUNT-EDGE-WEEKEND",
+          "vsCOUNT": {
+            "delta": -0.08503101091040789,
+            "flips": 329,
+            "harms": 196,
+            "lower": -0.12912530690325205,
+            "repairs": 133
+          },
+          "vsEDGE": {
+            "delta": -0.05451054069144522,
+            "flips": 291,
+            "harms": 167,
+            "lower": -0.09817772317772318,
+            "repairs": 124
+          },
+          "vsLAG": {
+            "delta": -0.05555555555555555,
+            "flips": 353,
+            "harms": 195,
+            "lower": -0.09347271225883944,
+            "repairs": 158
+          },
+          "vsLAST": {
+            "delta": -0.06854467532859493,
+            "flips": 343,
+            "harms": 198,
+            "lower": -0.11605277500227087,
+            "repairs": 145
+          },
+          "vsWEEK": {
+            "delta": -0.04663331673381925,
+            "flips": 312,
+            "harms": 177,
+            "lower": -0.09849171120572515,
+            "repairs": 135
+          }
+        }
+      ],
+      "train": 695
+    },
+    {
+      "asset": "ETH",
+      "edges": 72,
+      "hi": 2020,
+      "lo": 2019,
+      "n": 365,
+      "results": [
+        {
+          "NLL_bal": 0.6847211258940156,
+          "ba": 0.5651004088504088,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": 0.031144781144781142,
+            "flips": 90,
+            "harms": 40,
+            "lower": -0.0035054462297646957,
+            "repairs": 50
+          },
+          "vsEDGE": {
+            "delta": 0.020186988936988934,
+            "flips": 18,
+            "harms": 5,
+            "lower": 0.0075159657790095195,
+            "repairs": 13
+          },
+          "vsLAG": {
+            "delta": 0.01978114478114478,
+            "flips": 90,
+            "harms": 42,
+            "lower": -0.023873873873873876,
+            "repairs": 48
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsWEEK": {
+            "delta": 0.04575517075517076,
+            "flips": 137,
+            "harms": 60,
+            "lower": 0.001055806938159879,
+            "repairs": 77
+          }
+        },
+        {
+          "NLL_bal": 0.703355212792053,
+          "ba": 0.5339556277056277,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsEDGE": {
+            "delta": -0.010957792207792208,
+            "flips": 104,
+            "harms": 53,
+            "lower": -0.04767356658728705,
+            "repairs": 51
+          },
+          "vsLAG": {
+            "delta": -0.011363636363636364,
+            "flips": 34,
+            "harms": 19,
+            "lower": -0.03085918710918711,
+            "repairs": 15
+          },
+          "vsLAST": {
+            "delta": -0.031144781144781142,
+            "flips": 90,
+            "harms": 50,
+            "lower": -0.0692841687702849,
+            "repairs": 40
+          },
+          "vsWEEK": {
+            "delta": 0.014610389610389608,
+            "flips": 155,
+            "harms": 74,
+            "lower": -0.02685838307107976,
+            "repairs": 81
+          }
+        },
+        {
+          "NLL_bal": 0.6906327950089837,
+          "ba": 0.5449134199134199,
+          "name": "EDGE",
+          "vsCOUNT": {
+            "delta": 0.010957792207792208,
+            "flips": 104,
+            "harms": 51,
+            "lower": -0.02284752284752284,
+            "repairs": 53
+          },
+          "vsEDGE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": -0.00040584415584414557,
+            "flips": 104,
+            "harms": 53,
+            "lower": -0.04086885838150289,
+            "repairs": 51
+          },
+          "vsLAST": {
+            "delta": -0.020186988936988934,
+            "flips": 18,
+            "harms": 13,
+            "lower": -0.03386123680241328,
+            "repairs": 5
+          },
+          "vsWEEK": {
+            "delta": 0.02556818181818182,
+            "flips": 139,
+            "harms": 65,
+            "lower": -0.01832579185520362,
+            "repairs": 74
+          }
+        },
+        {
+          "NLL_bal": 0.7505143491927171,
+          "ba": 0.47703222703222703,
+          "name": "COUNT-EDGE",
+          "vsCOUNT": {
+            "delta": -0.05692340067340067,
+            "flips": 39,
+            "harms": 30,
+            "lower": -0.0787296142504664,
+            "repairs": 9
+          },
+          "vsEDGE": {
+            "delta": -0.06788119288119289,
+            "flips": 67,
+            "harms": 45,
+            "lower": -0.10351304243298473,
+            "repairs": 22
+          },
+          "vsLAG": {
+            "delta": -0.06828703703703703,
+            "flips": 61,
+            "harms": 43,
+            "lower": -0.09195488721804512,
+            "repairs": 18
+          },
+          "vsLAST": {
+            "delta": -0.08806818181818182,
+            "flips": 79,
+            "harms": 55,
+            "lower": -0.13163923554590945,
+            "repairs": 24
+          },
+          "vsWEEK": {
+            "delta": -0.042313011063011066,
+            "flips": 154,
+            "harms": 84,
+            "lower": -0.08235294117647059,
+            "repairs": 70
+          }
+        },
+        {
+          "NLL_bal": 0.8359550108488535,
+          "ba": 0.5193452380952381,
+          "name": "COUNT-WEEKDAY",
+          "vsCOUNT": {
+            "delta": -0.014610389610389608,
+            "flips": 155,
+            "harms": 81,
+            "lower": -0.05735267615786629,
+            "repairs": 74
+          },
+          "vsEDGE": {
+            "delta": -0.02556818181818182,
+            "flips": 139,
+            "harms": 74,
+            "lower": -0.07120338677715726,
+            "repairs": 65
+          },
+          "vsLAG": {
+            "delta": -0.02597402597402597,
+            "flips": 155,
+            "harms": 83,
+            "lower": -0.06513427263969171,
+            "repairs": 72
+          },
+          "vsLAST": {
+            "delta": -0.04575517075517076,
+            "flips": 137,
+            "harms": 77,
+            "lower": -0.09218062337975523,
+            "repairs": 60
+          },
+          "vsWEEK": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "NLL_bal": 0.7382690077968156,
+          "ba": 0.5453192640692641,
+          "name": "COUNT-LAG7",
+          "vsCOUNT": {
+            "delta": 0.011363636363636364,
+            "flips": 34,
+            "harms": 15,
+            "lower": -0.011049723756906077,
+            "repairs": 19
+          },
+          "vsEDGE": {
+            "delta": 0.00040584415584414557,
+            "flips": 104,
+            "harms": 51,
+            "lower": -0.04501742997956485,
+            "repairs": 53
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.01978114478114478,
+            "flips": 90,
+            "harms": 48,
+            "lower": -0.06821593706839608,
+            "repairs": 42
+          },
+          "vsWEEK": {
+            "delta": 0.02597402597402597,
+            "flips": 155,
+            "harms": 72,
+            "lower": -0.016189103141707226,
+            "repairs": 83
+          }
+        },
+        {
+          "NLL_bal": 0.7134300608814755,
+          "ba": 0.5212241462241463,
+          "name": "COUNT-QUARTER",
+          "vsCOUNT": {
+            "delta": -0.012731481481481483,
+            "flips": 20,
+            "harms": 12,
+            "lower": -0.026390977443609024,
+            "repairs": 8
+          },
+          "vsEDGE": {
+            "delta": -0.02368927368927369,
+            "flips": 90,
+            "harms": 48,
+            "lower": -0.060298713787714876,
+            "repairs": 42
+          },
+          "vsLAG": {
+            "delta": -0.024095117845117843,
+            "flips": 42,
+            "harms": 25,
+            "lower": -0.04632798895093977,
+            "repairs": 17
+          },
+          "vsLAST": {
+            "delta": -0.043876262626262624,
+            "flips": 72,
+            "harms": 43,
+            "lower": -0.08095854922279794,
+            "repairs": 29
+          },
+          "vsWEEK": {
+            "delta": 0.0018789081289081189,
+            "flips": 153,
+            "harms": 75,
+            "lower": -0.04340748779164405,
+            "repairs": 78
+          }
+        },
+        {
+          "NLL_bal": 0.8279695360614194,
+          "ba": 0.5090638528138528,
+          "name": "COUNT-EDGE-WEEKEND",
+          "vsCOUNT": {
+            "delta": -0.02489177489177489,
+            "flips": 60,
+            "harms": 35,
+            "lower": -0.04834834834834835,
+            "repairs": 25
+          },
+          "vsEDGE": {
+            "delta": -0.0358495670995671,
+            "flips": 64,
+            "harms": 38,
+            "lower": -0.07142857142857142,
+            "repairs": 26
+          },
+          "vsLAG": {
+            "delta": -0.03625541125541125,
+            "flips": 76,
+            "harms": 45,
+            "lower": -0.06184012066365007,
+            "repairs": 31
+          },
+          "vsLAST": {
+            "delta": -0.05603655603655604,
+            "flips": 68,
+            "harms": 44,
+            "lower": -0.09641484506365602,
+            "repairs": 24
+          },
+          "vsWEEK": {
+            "delta": -0.01028138528138528,
+            "flips": 135,
+            "harms": 69,
+            "lower": -0.04129363696448957,
+            "repairs": 66
+          }
+        }
+      ],
+      "train": 330
+    },
+    {
+      "asset": "ETH",
+      "edges": 144,
+      "hi": 2022,
+      "lo": 2020,
+      "n": 731,
+      "results": [
+        {
+          "NLL_bal": 0.6878785539198962,
+          "ba": 0.5527075866866277,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": -0.00235524505133905,
+            "flips": 33,
+            "harms": 19,
+            "lower": -0.013092877840475827,
+            "repairs": 14
+          },
+          "vsEDGE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0.0027673184230821574,
+            "flips": 94,
+            "harms": 45,
+            "lower": -0.015147723481056814,
+            "repairs": 49
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsWEEK": {
+            "delta": 0.014641836410651908,
+            "flips": 182,
+            "harms": 87,
+            "lower": -0.012654833836858006,
+            "repairs": 95
+          }
+        },
+        {
+          "NLL_bal": 0.6914385994350508,
+          "ba": 0.5550628317379667,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsEDGE": {
+            "delta": 0.00235524505133905,
+            "flips": 33,
+            "harms": 14,
+            "lower": -0.007501438217216216,
+            "repairs": 19
+          },
+          "vsLAG": {
+            "delta": 0.005122563474421207,
+            "flips": 79,
+            "harms": 35,
+            "lower": -0.009737021083654498,
+            "repairs": 44
+          },
+          "vsLAST": {
+            "delta": 0.00235524505133905,
+            "flips": 33,
+            "harms": 14,
+            "lower": -0.007501438217216216,
+            "repairs": 19
+          },
+          "vsWEEK": {
+            "delta": 0.016997081461990957,
+            "flips": 167,
+            "harms": 77,
+            "lower": -0.01176175796139653,
+            "repairs": 90
+          }
+        },
+        {
+          "NLL_bal": 0.6943415526526227,
+          "ba": 0.5527075866866277,
+          "name": "EDGE",
+          "vsCOUNT": {
+            "delta": -0.00235524505133905,
+            "flips": 33,
+            "harms": 19,
+            "lower": -0.013092877840475827,
+            "repairs": 14
+          },
+          "vsEDGE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0.0027673184230821574,
+            "flips": 94,
+            "harms": 45,
+            "lower": -0.015147723481056814,
+            "repairs": 49
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsWEEK": {
+            "delta": 0.014641836410651908,
+            "flips": 182,
+            "harms": 87,
+            "lower": -0.012654833836858006,
+            "repairs": 95
+          }
+        },
+        {
+          "NLL_bal": 0.6942594562478237,
+          "ba": 0.5494072192230337,
+          "name": "COUNT-EDGE",
+          "vsCOUNT": {
+            "delta": -0.005655612514932934,
+            "flips": 93,
+            "harms": 46,
+            "lower": -0.021495503665079723,
+            "repairs": 47
+          },
+          "vsEDGE": {
+            "delta": -0.003300367463593884,
+            "flips": 126,
+            "harms": 60,
+            "lower": -0.01925346486715488,
+            "repairs": 66
+          },
+          "vsLAG": {
+            "delta": -0.0005330490405117266,
+            "flips": 132,
+            "harms": 61,
+            "lower": -0.021483491632745363,
+            "repairs": 71
+          },
+          "vsLAST": {
+            "delta": -0.003300367463593884,
+            "flips": 126,
+            "harms": 60,
+            "lower": -0.01925346486715488,
+            "repairs": 66
+          },
+          "vsWEEK": {
+            "delta": 0.011341468947058023,
+            "flips": 194,
+            "harms": 90,
+            "lower": -0.01825335397316822,
+            "repairs": 104
+          }
+        },
+        {
+          "NLL_bal": 0.7693885337164243,
+          "ba": 0.5380657502759758,
+          "name": "COUNT-WEEKDAY",
+          "vsCOUNT": {
+            "delta": -0.016997081461990957,
+            "flips": 167,
+            "harms": 90,
+            "lower": -0.044956140350877194,
+            "repairs": 77
+          },
+          "vsEDGE": {
+            "delta": -0.014641836410651908,
+            "flips": 182,
+            "harms": 95,
+            "lower": -0.041468358231364015,
+            "repairs": 87
+          },
+          "vsLAG": {
+            "delta": -0.01187451798756975,
+            "flips": 214,
+            "harms": 109,
+            "lower": -0.04464973928814328,
+            "repairs": 105
+          },
+          "vsLAST": {
+            "delta": -0.014641836410651908,
+            "flips": 182,
+            "harms": 95,
+            "lower": -0.041468358231364015,
+            "repairs": 87
+          },
+          "vsWEEK": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "NLL_bal": 0.6985489557665585,
+          "ba": 0.5499402682635455,
+          "name": "COUNT-LAG7",
+          "vsCOUNT": {
+            "delta": -0.005122563474421207,
+            "flips": 79,
+            "harms": 44,
+            "lower": -0.021257964187577374,
+            "repairs": 35
+          },
+          "vsEDGE": {
+            "delta": -0.0027673184230821574,
+            "flips": 94,
+            "harms": 49,
+            "lower": -0.0212203302373581,
+            "repairs": 45
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.0027673184230821574,
+            "flips": 94,
+            "harms": 49,
+            "lower": -0.0212203302373581,
+            "repairs": 45
+          },
+          "vsWEEK": {
+            "delta": 0.01187451798756975,
+            "flips": 214,
+            "harms": 105,
+            "lower": -0.022739843894044622,
+            "repairs": 109
+          }
+        },
+        {
+          "NLL_bal": 0.6930178620361951,
+          "ba": 0.5565825885768725,
+          "name": "COUNT-QUARTER",
+          "vsCOUNT": {
+            "delta": 0.001519756838905775,
+            "flips": 1,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 1
+          },
+          "vsEDGE": {
+            "delta": 0.0038750018902448252,
+            "flips": 34,
+            "harms": 14,
+            "lower": -0.006294172960839627,
+            "repairs": 20
+          },
+          "vsLAG": {
+            "delta": 0.006642320313326983,
+            "flips": 78,
+            "harms": 34,
+            "lower": -0.0074170634021008125,
+            "repairs": 44
+          },
+          "vsLAST": {
+            "delta": 0.0038750018902448252,
+            "flips": 34,
+            "harms": 14,
+            "lower": -0.006294172960839627,
+            "repairs": 20
+          },
+          "vsWEEK": {
+            "delta": 0.018516838300896732,
+            "flips": 168,
+            "harms": 77,
+            "lower": -0.010458507010231148,
+            "repairs": 91
+          }
+        },
+        {
+          "NLL_bal": 0.7274644233976466,
+          "ba": 0.5434567285154773,
+          "name": "COUNT-EDGE-WEEKEND",
+          "vsCOUNT": {
+            "delta": -0.011606103222489377,
+            "flips": 128,
+            "harms": 68,
+            "lower": -0.03222573839662447,
+            "repairs": 60
+          },
+          "vsEDGE": {
+            "delta": -0.009250858171150327,
+            "flips": 121,
+            "harms": 62,
+            "lower": -0.026800976800976803,
+            "repairs": 59
+          },
+          "vsLAG": {
+            "delta": -0.006483539748068166,
+            "flips": 167,
+            "harms": 83,
+            "lower": -0.03196629213483146,
+            "repairs": 84
+          },
+          "vsLAST": {
+            "delta": -0.009250858171150327,
+            "flips": 121,
+            "harms": 62,
+            "lower": -0.026800976800976803,
+            "repairs": 59
+          },
+          "vsWEEK": {
+            "delta": 0.00539097823950158,
+            "flips": 175,
+            "harms": 85,
+            "lower": -0.02813106029856131,
+            "repairs": 90
+          }
+        }
+      ],
+      "train": 695
+    },
+    {
+      "asset": "XRP",
+      "edges": 72,
+      "hi": 2020,
+      "lo": 2019,
+      "n": 365,
+      "results": [
+        {
+          "NLL_bal": 0.68040178066536,
+          "ba": 0.5809954751131221,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": 0.014102564102564108,
+            "flips": 49,
+            "harms": 23,
+            "lower": -0.014576906792475655,
+            "repairs": 26
+          },
+          "vsEDGE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0.009577677224736042,
+            "flips": 98,
+            "harms": 50,
+            "lower": -0.023487501509479536,
+            "repairs": 48
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsWEEK": {
+            "delta": 0.038461538461538464,
+            "flips": 119,
+            "harms": 52,
+            "lower": -0.0009628693506649813,
+            "repairs": 67
+          }
+        },
+        {
+          "NLL_bal": 0.6931654488292163,
+          "ba": 0.566892911010558,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsEDGE": {
+            "delta": -0.014102564102564108,
+            "flips": 49,
+            "harms": 26,
+            "lower": -0.03940241920924355,
+            "repairs": 23
+          },
+          "vsLAG": {
+            "delta": -0.004524886877828052,
+            "flips": 65,
+            "harms": 35,
+            "lower": -0.04188757681648391,
+            "repairs": 30
+          },
+          "vsLAST": {
+            "delta": -0.014102564102564108,
+            "flips": 49,
+            "harms": 26,
+            "lower": -0.03940241920924355,
+            "repairs": 23
+          },
+          "vsWEEK": {
+            "delta": 0.024358974358974356,
+            "flips": 116,
+            "harms": 52,
+            "lower": -0.01955560937216201,
+            "repairs": 64
+          }
+        },
+        {
+          "NLL_bal": 0.683107322907062,
+          "ba": 0.5809954751131221,
+          "name": "EDGE",
+          "vsCOUNT": {
+            "delta": 0.014102564102564108,
+            "flips": 49,
+            "harms": 23,
+            "lower": -0.014576906792475655,
+            "repairs": 26
+          },
+          "vsEDGE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0.009577677224736042,
+            "flips": 98,
+            "harms": 50,
+            "lower": -0.023487501509479536,
+            "repairs": 48
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsWEEK": {
+            "delta": 0.038461538461538464,
+            "flips": 119,
+            "harms": 52,
+            "lower": -0.0009628693506649813,
+            "repairs": 67
+          }
+        },
+        {
+          "NLL_bal": 0.7339077430522006,
+          "ba": 0.5453242835595777,
+          "name": "COUNT-EDGE",
+          "vsCOUNT": {
+            "delta": -0.021568627450980392,
+            "flips": 35,
+            "harms": 22,
+            "lower": -0.04947209653092006,
+            "repairs": 13
+          },
+          "vsEDGE": {
+            "delta": -0.0356711915535445,
+            "flips": 64,
+            "harms": 38,
+            "lower": -0.06031946195880622,
+            "repairs": 26
+          },
+          "vsLAG": {
+            "delta": -0.026093514328808437,
+            "flips": 82,
+            "harms": 48,
+            "lower": -0.06519491576962841,
+            "repairs": 34
+          },
+          "vsLAST": {
+            "delta": -0.0356711915535445,
+            "flips": 64,
+            "harms": 38,
+            "lower": -0.06031946195880622,
+            "repairs": 26
+          },
+          "vsWEEK": {
+            "delta": 0.002790346907993964,
+            "flips": 123,
+            "harms": 60,
+            "lower": -0.04354440294011326,
+            "repairs": 63
+          }
+        },
+        {
+          "NLL_bal": 0.8343617489630799,
+          "ba": 0.5425339366515838,
+          "name": "COUNT-WEEKDAY",
+          "vsCOUNT": {
+            "delta": -0.024358974358974356,
+            "flips": 116,
+            "harms": 64,
+            "lower": -0.07150883800036445,
+            "repairs": 52
+          },
+          "vsEDGE": {
+            "delta": -0.038461538461538464,
+            "flips": 119,
+            "harms": 67,
+            "lower": -0.08094348716712857,
+            "repairs": 52
+          },
+          "vsLAG": {
+            "delta": -0.028883861236802408,
+            "flips": 151,
+            "harms": 84,
+            "lower": -0.08050821851583273,
+            "repairs": 67
+          },
+          "vsLAST": {
+            "delta": -0.038461538461538464,
+            "flips": 119,
+            "harms": 67,
+            "lower": -0.08094348716712857,
+            "repairs": 52
+          },
+          "vsWEEK": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "NLL_bal": 0.7082379051779366,
+          "ba": 0.5714177978883861,
+          "name": "COUNT-LAG7",
+          "vsCOUNT": {
+            "delta": 0.004524886877828052,
+            "flips": 65,
+            "harms": 30,
+            "lower": -0.03956228956228956,
+            "repairs": 35
+          },
+          "vsEDGE": {
+            "delta": -0.009577677224736042,
+            "flips": 98,
+            "harms": 48,
+            "lower": -0.052981127539367706,
+            "repairs": 50
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.009577677224736042,
+            "flips": 98,
+            "harms": 48,
+            "lower": -0.052981127539367706,
+            "repairs": 50
+          },
+          "vsWEEK": {
+            "delta": 0.028883861236802408,
+            "flips": 151,
+            "harms": 67,
+            "lower": -0.025168695023496807,
+            "repairs": 84
+          }
+        },
+        {
+          "NLL_bal": 0.7068917907661096,
+          "ba": 0.5592006033182504,
+          "name": "COUNT-QUARTER",
+          "vsCOUNT": {
+            "delta": -0.007692307692307693,
+            "flips": 3,
+            "harms": 3,
+            "lower": -0.01366120218579235,
+            "repairs": 0
+          },
+          "vsEDGE": {
+            "delta": -0.021794871794871797,
+            "flips": 50,
+            "harms": 28,
+            "lower": -0.045150451050432895,
+            "repairs": 22
+          },
+          "vsLAG": {
+            "delta": -0.012217194570135745,
+            "flips": 68,
+            "harms": 38,
+            "lower": -0.04805265055896142,
+            "repairs": 30
+          },
+          "vsLAST": {
+            "delta": -0.021794871794871797,
+            "flips": 50,
+            "harms": 28,
+            "lower": -0.045150451050432895,
+            "repairs": 22
+          },
+          "vsWEEK": {
+            "delta": 0.016666666666666663,
+            "flips": 115,
+            "harms": 53,
+            "lower": -0.025695447976878616,
+            "repairs": 62
+          }
+        },
+        {
+          "NLL_bal": 0.7772510254859537,
+          "ba": 0.5469834087481147,
+          "name": "COUNT-EDGE-WEEKEND",
+          "vsCOUNT": {
+            "delta": -0.019909502262443438,
+            "flips": 107,
+            "harms": 59,
+            "lower": -0.06151553852703279,
+            "repairs": 48
+          },
+          "vsEDGE": {
+            "delta": -0.034012066365007546,
+            "flips": 94,
+            "harms": 54,
+            "lower": -0.06418306967757517,
+            "repairs": 40
+          },
+          "vsLAG": {
+            "delta": -0.02443438914027149,
+            "flips": 148,
+            "harms": 82,
+            "lower": -0.07618918430095858,
+            "repairs": 66
+          },
+          "vsLAST": {
+            "delta": -0.034012066365007546,
+            "flips": 94,
+            "harms": 54,
+            "lower": -0.06418306967757517,
+            "repairs": 40
+          },
+          "vsWEEK": {
+            "delta": 0.00444947209653092,
+            "flips": 109,
+            "harms": 54,
+            "lower": -0.03677578826792066,
+            "repairs": 55
+          }
+        }
+      ],
+      "train": 330
+    },
+    {
+      "asset": "XRP",
+      "edges": 144,
+      "hi": 2022,
+      "lo": 2020,
+      "n": 731,
+      "results": [
+        {
+          "NLL_bal": 0.6844832465473429,
+          "ba": 0.566839378238342,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": -0.003450476834121797,
+            "flips": 109,
+            "harms": 55,
+            "lower": -0.02435011393619573,
+            "repairs": 54
+          },
+          "vsEDGE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": -0.005027408575504993,
+            "flips": 90,
+            "harms": 47,
+            "lower": -0.027378277153558055,
+            "repairs": 43
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsWEEK": {
+            "delta": -0.0009874596380566193,
+            "flips": 101,
+            "harms": 51,
+            "lower": -0.022448320413436692,
+            "repairs": 50
+          }
+        },
+        {
+          "NLL_bal": 0.6844719000123186,
+          "ba": 0.5702898550724638,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsEDGE": {
+            "delta": 0.003450476834121797,
+            "flips": 109,
+            "harms": 54,
+            "lower": -0.021674258482538823,
+            "repairs": 55
+          },
+          "vsLAG": {
+            "delta": -0.0015769317413831946,
+            "flips": 47,
+            "harms": 25,
+            "lower": -0.01501348516631705,
+            "repairs": 22
+          },
+          "vsLAST": {
+            "delta": 0.003450476834121797,
+            "flips": 109,
+            "harms": 54,
+            "lower": -0.021674258482538823,
+            "repairs": 55
+          },
+          "vsWEEK": {
+            "delta": 0.0024630171960651794,
+            "flips": 98,
+            "harms": 49,
+            "lower": -0.02110254666364392,
+            "repairs": 49
+          }
+        },
+        {
+          "NLL_bal": 0.686151586430177,
+          "ba": 0.566839378238342,
+          "name": "EDGE",
+          "vsCOUNT": {
+            "delta": -0.003450476834121797,
+            "flips": 109,
+            "harms": 55,
+            "lower": -0.02435011393619573,
+            "repairs": 54
+          },
+          "vsEDGE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": -0.005027408575504993,
+            "flips": 90,
+            "harms": 47,
+            "lower": -0.027378277153558055,
+            "repairs": 43
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsWEEK": {
+            "delta": -0.0009874596380566193,
+            "flips": 101,
+            "harms": 51,
+            "lower": -0.022448320413436692,
+            "repairs": 50
+          }
+        },
+        {
+          "NLL_bal": 0.6967857529922663,
+          "ba": 0.5673011939626043,
+          "name": "COUNT-EDGE",
+          "vsCOUNT": {
+            "delta": -0.002988661109859578,
+            "flips": 57,
+            "harms": 29,
+            "lower": -0.0211602798053528,
+            "repairs": 28
+          },
+          "vsEDGE": {
+            "delta": 0.00046181572426222135,
+            "flips": 116,
+            "harms": 58,
+            "lower": -0.025066774706641457,
+            "repairs": 58
+          },
+          "vsLAG": {
+            "delta": -0.004565592851242773,
+            "flips": 82,
+            "harms": 43,
+            "lower": -0.023316062176165803,
+            "repairs": 39
+          },
+          "vsLAST": {
+            "delta": 0.00046181572426222135,
+            "flips": 116,
+            "harms": 58,
+            "lower": -0.025066774706641457,
+            "repairs": 58
+          },
+          "vsWEEK": {
+            "delta": -0.0005256439137943979,
+            "flips": 109,
+            "harms": 55,
+            "lower": -0.027315327724047073,
+            "repairs": 54
+          }
+        },
+        {
+          "NLL_bal": 0.7394591470774494,
+          "ba": 0.5678268378763986,
+          "name": "COUNT-WEEKDAY",
+          "vsCOUNT": {
+            "delta": -0.0024630171960651794,
+            "flips": 98,
+            "harms": 49,
+            "lower": -0.02541033935364064,
+            "repairs": 49
+          },
+          "vsEDGE": {
+            "delta": 0.0009874596380566193,
+            "flips": 101,
+            "harms": 50,
+            "lower": -0.02233196530314647,
+            "repairs": 51
+          },
+          "vsLAG": {
+            "delta": -0.004039948937448374,
+            "flips": 103,
+            "harms": 53,
+            "lower": -0.027649994738345434,
+            "repairs": 50
+          },
+          "vsLAST": {
+            "delta": 0.0009874596380566193,
+            "flips": 101,
+            "harms": 50,
+            "lower": -0.02233196530314647,
+            "repairs": 51
+          },
+          "vsWEEK": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "NLL_bal": 0.7266579063351428,
+          "ba": 0.571866786813847,
+          "name": "COUNT-LAG7",
+          "vsCOUNT": {
+            "delta": 0.0015769317413831946,
+            "flips": 47,
+            "harms": 22,
+            "lower": -0.010382034923772727,
+            "repairs": 25
+          },
+          "vsEDGE": {
+            "delta": 0.005027408575504993,
+            "flips": 90,
+            "harms": 43,
+            "lower": -0.018263238112484346,
+            "repairs": 47
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0.005027408575504993,
+            "flips": 90,
+            "harms": 43,
+            "lower": -0.018263238112484346,
+            "repairs": 47
+          },
+          "vsWEEK": {
+            "delta": 0.004039948937448374,
+            "flips": 103,
+            "harms": 50,
+            "lower": -0.020833333333333332,
+            "repairs": 53
+          }
+        },
+        {
+          "NLL_bal": 0.6851032277080407,
+          "ba": 0.5727265900728392,
+          "name": "COUNT-QUARTER",
+          "vsCOUNT": {
+            "delta": 0.00243673500037546,
+            "flips": 6,
+            "harms": 2,
+            "lower": -0.0018935133108361453,
+            "repairs": 4
+          },
+          "vsEDGE": {
+            "delta": 0.005887211834497261,
+            "flips": 103,
+            "harms": 50,
+            "lower": -0.0185196297574221,
+            "repairs": 53
+          },
+          "vsLAG": {
+            "delta": 0.0008598032589922644,
+            "flips": 49,
+            "harms": 25,
+            "lower": -0.012366195074481624,
+            "repairs": 24
+          },
+          "vsLAST": {
+            "delta": 0.005887211834497261,
+            "flips": 103,
+            "harms": 50,
+            "lower": -0.0185196297574221,
+            "repairs": 53
+          },
+          "vsWEEK": {
+            "delta": 0.004899752196440638,
+            "flips": 100,
+            "harms": 49,
+            "lower": -0.020123932592760522,
+            "repairs": 51
+          }
+        },
+        {
+          "NLL_bal": 0.719589351288037,
+          "ba": 0.5706615604115041,
+          "name": "COUNT-EDGE-WEEKEND",
+          "vsCOUNT": {
+            "delta": 0.00037170533904032355,
+            "flips": 81,
+            "harms": 40,
+            "lower": -0.014578005115089516,
+            "repairs": 41
+          },
+          "vsEDGE": {
+            "delta": 0.003822182173162124,
+            "flips": 130,
+            "harms": 64,
+            "lower": -0.017499698994642106,
+            "repairs": 66
+          },
+          "vsLAG": {
+            "delta": -0.001205226402342871,
+            "flips": 94,
+            "harms": 48,
+            "lower": -0.016835205992509365,
+            "repairs": 46
+          },
+          "vsLAST": {
+            "delta": 0.003822182173162124,
+            "flips": 130,
+            "harms": 64,
+            "lower": -0.017499698994642106,
+            "repairs": 66
+          },
+          "vsWEEK": {
+            "delta": 0.0028347225351055046,
+            "flips": 113,
+            "harms": 56,
+            "lower": -0.021095476480404093,
+            "repairs": 57
+          }
+        }
+      ],
+      "train": 695
+    },
+    {
+      "asset": "LTC",
+      "edges": 72,
+      "hi": 2020,
+      "lo": 2019,
+      "n": 365,
+      "results": [
+        {
+          "NLL_bal": 0.6915764839089948,
+          "ba": 0.5370870870870871,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": -0.006231231231231232,
+            "flips": 79,
+            "harms": 41,
+            "lower": -0.040629800307219674,
+            "repairs": 38
+          },
+          "vsEDGE": {
+            "delta": 0.016066066066066066,
+            "flips": 36,
+            "harms": 15,
+            "lower": -0.017192192192192188,
+            "repairs": 21
+          },
+          "vsLAG": {
+            "delta": 0.018618618618618618,
+            "flips": 96,
+            "harms": 45,
+            "lower": -0.023633188824662817,
+            "repairs": 51
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsWEEK": {
+            "delta": 0.01644144144144144,
+            "flips": 158,
+            "harms": 76,
+            "lower": -0.03462766598385347,
+            "repairs": 82
+          }
+        },
+        {
+          "NLL_bal": 0.7078573714164449,
+          "ba": 0.5433183183183183,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsEDGE": {
+            "delta": 0.022297297297297305,
+            "flips": 95,
+            "harms": 43,
+            "lower": -0.026722734671730877,
+            "repairs": 52
+          },
+          "vsLAG": {
+            "delta": 0.02484984984984985,
+            "flips": 35,
+            "harms": 13,
+            "lower": -0.0031761801541425817,
+            "repairs": 22
+          },
+          "vsLAST": {
+            "delta": 0.006231231231231232,
+            "flips": 79,
+            "harms": 38,
+            "lower": -0.028382628682029884,
+            "repairs": 41
+          },
+          "vsWEEK": {
+            "delta": 0.02267267267267268,
+            "flips": 135,
+            "harms": 63,
+            "lower": -0.022196191505977056,
+            "repairs": 72
+          }
+        },
+        {
+          "NLL_bal": 0.7016225201347306,
+          "ba": 0.5210210210210211,
+          "name": "EDGE",
+          "vsCOUNT": {
+            "delta": -0.022297297297297305,
+            "flips": 95,
+            "harms": 52,
+            "lower": -0.06487493987493986,
+            "repairs": 43
+          },
+          "vsEDGE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0.002552552552552545,
+            "flips": 112,
+            "harms": 56,
+            "lower": -0.05197633207184477,
+            "repairs": 56
+          },
+          "vsLAST": {
+            "delta": -0.016066066066066066,
+            "flips": 36,
+            "harms": 21,
+            "lower": -0.04820526695526695,
+            "repairs": 15
+          },
+          "vsWEEK": {
+            "delta": 0.00037537537537537385,
+            "flips": 162,
+            "harms": 81,
+            "lower": -0.05754218459136492,
+            "repairs": 81
+          }
+        },
+        {
+          "NLL_bal": 0.7211622579443583,
+          "ba": 0.5557807807807809,
+          "name": "COUNT-EDGE",
+          "vsCOUNT": {
+            "delta": 0.012462462462462458,
+            "flips": 40,
+            "harms": 18,
+            "lower": -0.014236799423319513,
+            "repairs": 22
+          },
+          "vsEDGE": {
+            "delta": 0.03475975975975976,
+            "flips": 61,
+            "harms": 24,
+            "lower": -0.0013513513513513514,
+            "repairs": 37
+          },
+          "vsLAG": {
+            "delta": 0.037312312312312315,
+            "flips": 69,
+            "harms": 28,
+            "lower": -0.003662506782419965,
+            "repairs": 41
+          },
+          "vsLAST": {
+            "delta": 0.018693693693693697,
+            "flips": 73,
+            "harms": 33,
+            "lower": -0.024210526315789474,
+            "repairs": 40
+          },
+          "vsWEEK": {
+            "delta": 0.03513513513513514,
+            "flips": 141,
+            "harms": 64,
+            "lower": -0.015873015873015872,
+            "repairs": 77
+          }
+        },
+        {
+          "NLL_bal": 0.804859409755081,
+          "ba": 0.5206456456456456,
+          "name": "COUNT-WEEKDAY",
+          "vsCOUNT": {
+            "delta": -0.02267267267267268,
+            "flips": 135,
+            "harms": 72,
+            "lower": -0.0713963963963964,
+            "repairs": 63
+          },
+          "vsEDGE": {
+            "delta": -0.00037537537537537385,
+            "flips": 162,
+            "harms": 81,
+            "lower": -0.057680686487793086,
+            "repairs": 81
+          },
+          "vsLAG": {
+            "delta": 0.002177177177177178,
+            "flips": 148,
+            "harms": 74,
+            "lower": -0.051450711839971165,
+            "repairs": 74
+          },
+          "vsLAST": {
+            "delta": -0.01644144144144144,
+            "flips": 158,
+            "harms": 82,
+            "lower": -0.0777838593930548,
+            "repairs": 76
+          },
+          "vsWEEK": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "NLL_bal": 0.7863970532579214,
+          "ba": 0.5184684684684685,
+          "name": "COUNT-LAG7",
+          "vsCOUNT": {
+            "delta": -0.02484984984984985,
+            "flips": 35,
+            "harms": 22,
+            "lower": -0.053626333875926926,
+            "repairs": 13
+          },
+          "vsEDGE": {
+            "delta": -0.002552552552552545,
+            "flips": 112,
+            "harms": 56,
+            "lower": -0.06587152630622994,
+            "repairs": 56
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.018618618618618618,
+            "flips": 96,
+            "harms": 51,
+            "lower": -0.06561242265873732,
+            "repairs": 45
+          },
+          "vsWEEK": {
+            "delta": -0.002177177177177178,
+            "flips": 148,
+            "harms": 74,
+            "lower": -0.05417569845857419,
+            "repairs": 74
+          }
+        },
+        {
+          "NLL_bal": 0.7110002654366279,
+          "ba": 0.5406156156156157,
+          "name": "COUNT-QUARTER",
+          "vsCOUNT": {
+            "delta": -0.002702702702702703,
+            "flips": 1,
+            "harms": 1,
+            "lower": -0.007853403141361256,
+            "repairs": 0
+          },
+          "vsEDGE": {
+            "delta": 0.019594594594594603,
+            "flips": 96,
+            "harms": 44,
+            "lower": -0.027503313652247244,
+            "repairs": 52
+          },
+          "vsLAG": {
+            "delta": 0.022147147147147148,
+            "flips": 36,
+            "harms": 14,
+            "lower": -0.005714285714285714,
+            "repairs": 22
+          },
+          "vsLAST": {
+            "delta": 0.0035285285285285295,
+            "flips": 80,
+            "harms": 39,
+            "lower": -0.03166286331972135,
+            "repairs": 41
+          },
+          "vsWEEK": {
+            "delta": 0.019969969969969976,
+            "flips": 134,
+            "harms": 63,
+            "lower": -0.024604516362758122,
+            "repairs": 71
+          }
+        },
+        {
+          "NLL_bal": 0.7318699916053489,
+          "ba": 0.5560810810810811,
+          "name": "COUNT-EDGE-WEEKEND",
+          "vsCOUNT": {
+            "delta": 0.012762762762762753,
+            "flips": 48,
+            "harms": 22,
+            "lower": -0.012781954887218047,
+            "repairs": 26
+          },
+          "vsEDGE": {
+            "delta": 0.035060060060060065,
+            "flips": 85,
+            "harms": 36,
+            "lower": -0.0010526315789473675,
+            "repairs": 49
+          },
+          "vsLAG": {
+            "delta": 0.0376126126126126,
+            "flips": 79,
+            "harms": 33,
+            "lower": -0.0026225357207451602,
+            "repairs": 46
+          },
+          "vsLAST": {
+            "delta": 0.018993993993993995,
+            "flips": 91,
+            "harms": 42,
+            "lower": -0.0213903743315508,
+            "repairs": 49
+          },
+          "vsWEEK": {
+            "delta": 0.03543543543543544,
+            "flips": 129,
+            "harms": 58,
+            "lower": -0.0046580117802620495,
+            "repairs": 71
+          }
+        }
+      ],
+      "train": 330
+    },
+    {
+      "asset": "LTC",
+      "edges": 144,
+      "hi": 2022,
+      "lo": 2020,
+      "n": 731,
+      "results": [
+        {
+          "NLL_bal": 0.6914727000103842,
+          "ba": 0.5324547570774198,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": 0.017120973192160396,
+            "flips": 149,
+            "harms": 67,
+            "lower": -0.002440944881889763,
+            "repairs": 82
+          },
+          "vsEDGE": {
+            "delta": -0.006296463167380039,
+            "flips": 43,
+            "harms": 25,
+            "lower": -0.021106659235716762,
+            "repairs": 18
+          },
+          "vsLAG": {
+            "delta": 0.017710445295486973,
+            "flips": 167,
+            "harms": 75,
+            "lower": -0.003514537233883286,
+            "repairs": 92
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsWEEK": {
+            "delta": 0.014710520387474658,
+            "flips": 293,
+            "harms": 141,
+            "lower": -0.018953880764904386,
+            "repairs": 152
+          }
+        },
+        {
+          "NLL_bal": 0.6971912783020806,
+          "ba": 0.5153337838852594,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsEDGE": {
+            "delta": -0.02341743635954044,
+            "flips": 178,
+            "harms": 100,
+            "lower": -0.051067889410096684,
+            "repairs": 78
+          },
+          "vsLAG": {
+            "delta": 0.0005894721033265736,
+            "flips": 60,
+            "harms": 29,
+            "lower": -0.01435668828049952,
+            "repairs": 31
+          },
+          "vsLAST": {
+            "delta": -0.017120973192160396,
+            "flips": 149,
+            "harms": 82,
+            "lower": -0.03870641169853768,
+            "repairs": 67
+          },
+          "vsWEEK": {
+            "delta": -0.002410452804685742,
+            "flips": 234,
+            "harms": 119,
+            "lower": -0.028425043164927558,
+            "repairs": 115
+          }
+        },
+        {
+          "NLL_bal": 0.6907099275132507,
+          "ba": 0.5387512202447999,
+          "name": "EDGE",
+          "vsCOUNT": {
+            "delta": 0.02341743635954044,
+            "flips": 178,
+            "harms": 78,
+            "lower": -0.003095337904602209,
+            "repairs": 100
+          },
+          "vsEDGE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0.024006908462867016,
+            "flips": 196,
+            "harms": 86,
+            "lower": -0.0024172359432475116,
+            "repairs": 110
+          },
+          "vsLAST": {
+            "delta": 0.006296463167380039,
+            "flips": 43,
+            "harms": 18,
+            "lower": -0.007285769910444186,
+            "repairs": 25
+          },
+          "vsWEEK": {
+            "delta": 0.021006983554854697,
+            "flips": 300,
+            "harms": 141,
+            "lower": -0.015073943397642817,
+            "repairs": 159
+          }
+        },
+        {
+          "NLL_bal": 0.7093582204903104,
+          "ba": 0.5308778253360367,
+          "name": "COUNT-EDGE",
+          "vsCOUNT": {
+            "delta": 0.015544041450777202,
+            "flips": 90,
+            "harms": 39,
+            "lower": -0.004711310149980464,
+            "repairs": 51
+          },
+          "vsEDGE": {
+            "delta": -0.00787339490876323,
+            "flips": 102,
+            "harms": 56,
+            "lower": -0.02815890715638243,
+            "repairs": 46
+          },
+          "vsLAG": {
+            "delta": 0.016133513554103775,
+            "flips": 126,
+            "harms": 56,
+            "lower": -0.005236248764859116,
+            "repairs": 70
+          },
+          "vsLAST": {
+            "delta": -0.0015769317413831946,
+            "flips": 141,
+            "harms": 72,
+            "lower": -0.02559885860178719,
+            "repairs": 69
+          },
+          "vsWEEK": {
+            "delta": 0.013133588646091461,
+            "flips": 260,
+            "harms": 126,
+            "lower": -0.020835205992509362,
+            "repairs": 134
+          }
+        },
+        {
+          "NLL_bal": 0.7897101050414734,
+          "ba": 0.5177442366899452,
+          "name": "COUNT-WEEKDAY",
+          "vsCOUNT": {
+            "delta": 0.002410452804685742,
+            "flips": 234,
+            "harms": 115,
+            "lower": -0.023099481163997293,
+            "repairs": 119
+          },
+          "vsEDGE": {
+            "delta": -0.021006983554854697,
+            "flips": 300,
+            "harms": 159,
+            "lower": -0.056585292344786015,
+            "repairs": 141
+          },
+          "vsLAG": {
+            "delta": 0.002999924908012312,
+            "flips": 236,
+            "harms": 115,
+            "lower": -0.025234372660017365,
+            "repairs": 121
+          },
+          "vsLAST": {
+            "delta": -0.014710520387474658,
+            "flips": 293,
+            "harms": 152,
+            "lower": -0.04676993275696446,
+            "repairs": 141
+          },
+          "vsWEEK": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "NLL_bal": 0.7080722350439477,
+          "ba": 0.5147443117819328,
+          "name": "COUNT-LAG7",
+          "vsCOUNT": {
+            "delta": -0.0005894721033265736,
+            "flips": 60,
+            "harms": 31,
+            "lower": -0.014158594277990539,
+            "repairs": 29
+          },
+          "vsEDGE": {
+            "delta": -0.024006908462867016,
+            "flips": 196,
+            "harms": 110,
+            "lower": -0.050387596899224806,
+            "repairs": 86
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.017710445295486973,
+            "flips": 167,
+            "harms": 92,
+            "lower": -0.04005356982083372,
+            "repairs": 75
+          },
+          "vsWEEK": {
+            "delta": -0.002999924908012312,
+            "flips": 236,
+            "harms": 121,
+            "lower": -0.03158155751254846,
+            "repairs": 115
+          }
+        },
+        {
+          "NLL_bal": 0.7005394112978237,
+          "ba": 0.5127431103101299,
+          "name": "COUNT-QUARTER",
+          "vsCOUNT": {
+            "delta": -0.0025906735751295338,
+            "flips": 4,
+            "harms": 3,
+            "lower": -0.006834446207743211,
+            "repairs": 1
+          },
+          "vsEDGE": {
+            "delta": -0.026008109934669968,
+            "flips": 176,
+            "harms": 100,
+            "lower": -0.05290999323257388,
+            "repairs": 76
+          },
+          "vsLAG": {
+            "delta": -0.002001201471802959,
+            "flips": 64,
+            "harms": 32,
+            "lower": -0.016449101886565187,
+            "repairs": 32
+          },
+          "vsLAST": {
+            "delta": -0.019711646767289932,
+            "flips": 147,
+            "harms": 82,
+            "lower": -0.04006849828379573,
+            "repairs": 65
+          },
+          "vsWEEK": {
+            "delta": -0.0050011263798152746,
+            "flips": 238,
+            "harms": 122,
+            "lower": -0.03217476165453044,
+            "repairs": 116
+          }
+        },
+        {
+          "NLL_bal": 0.7391732648132643,
+          "ba": 0.5342381917849366,
+          "name": "COUNT-EDGE-WEEKEND",
+          "vsCOUNT": {
+            "delta": 0.018904407899677105,
+            "flips": 92,
+            "harms": 39,
+            "lower": 0,
+            "repairs": 53
+          },
+          "vsEDGE": {
+            "delta": -0.00451302845986333,
+            "flips": 154,
+            "harms": 81,
+            "lower": -0.03137432188065099,
+            "repairs": 73
+          },
+          "vsLAG": {
+            "delta": 0.01949388000300368,
+            "flips": 128,
+            "harms": 56,
+            "lower": -0.003825935019355617,
+            "repairs": 72
+          },
+          "vsLAST": {
+            "delta": 0.0017834347075167088,
+            "flips": 171,
+            "harms": 86,
+            "lower": -0.023873058947685814,
+            "repairs": 85
+          },
+          "vsWEEK": {
+            "delta": 0.016493955094991363,
+            "flips": 250,
+            "harms": 120,
+            "lower": -0.015225763910743456,
+            "repairs": 130
+          }
+        }
+      ],
+      "train": 695
+    }
+  ]
+}
