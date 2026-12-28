@@ -1329,6 +1329,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Marge exacte de suppression LAST J+1](../research/glass_ceiling/20261228_d1_last_orientation_deletion_margin/REPORT.md) :1044 fixtures,12 diagnostics TRAIN. Fin2017 orientation inversable avec **2/2181 observations (0,092%)**, bloc contigu2/préfixe4 ; fin2015 10 arbitraires/bloc12/préfixe14 ; fin2019 45/bloc134/préfixe2558. Lissage s2 presque aucun effet. Diagnostic adversarial, pas nouvelle prévision. **243 lots,7962 évaluations,17786 candidats internes,968 précédents,1430 rapports.** Réserve fermée.
 
+- [20 autres rapports (positions 1381–1400)](../research/glass_ceiling/historical_report_review_20261227/batch_070.md) : DIALECTSWITCH distribution des alphabets et rétroaction, CERTAINTYCLAUSE certitude syntaxique, CESRESTOREDSUPPORT latest sorti≠dernier validé, JOBFLOWRESOLUTION taux arrondis vs effectifs, WORDDIFFUSION gain sur faible témoin, BARRIERBOUNDS limites intrabar. **1450 rapports lus (50+1400),571 chemins restent ;243 lots/7962 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
