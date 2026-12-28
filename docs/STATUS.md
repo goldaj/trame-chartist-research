@@ -1725,6 +1725,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Relecture historique 095](../research/glass_ceiling/historical_report_review_20261227/batch_095.md) : **1 950 rapports lus**, 71 chemins restent. CORRECTIONAUDIT déjà potentiel de correction et multiplicité; RESERVOIR/SPECTRALCUT/COVWORD/RESIDUALNET capacité à entrées constantes, RUBATO/TIMBRE/STRINGENDO témoins d'ordre, annonces à support trop faible. Aucun nouveau backtest, **299 lots, 10 449 évaluations** inchangés. Réserve fermée.
 
+- [Collision de transitions J+1](../results/experiments/20261228_d1_transition_collision_clock/REPORT.md) : 60 évaluations, 32 805 fixtures, 262 440 contrôles de préfixe et 819 durées décalées exactes. 166/200/206/182 clôtures, DIRECTED 53,731 % vs LAST 57,362 %, −33 bonnes réponses nettes; 2019 56,771 % sans borne positive. **300 lots, 10 509 évaluations, 1 950 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
