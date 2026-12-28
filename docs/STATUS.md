@@ -4207,3 +4207,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Inventaire historique supplémentaire 044](../research/glass_ceiling/historical_report_inventory_20261228/batch_044.md) : 20 textes lus intégralement, blobs et tailles conformes. RATIONAL-FLAT et RECENT-RUNS alias exacts, RECURRENCE-DISJOINT impossibilité avec initialisation alignée, RANKVOTE égalités, ROTATION-SEAM contact/écart et ROUTESHAPE histogrammes égaux sans égalité d'origines. **383 lots,15 136 évaluations,2 901 rapports,5 473 historiques supplémentaires restant.** Aucun nouveau fit ni réserve.
+
+
+- [Inventaire historique supplémentaire 045](../research/glass_ceiling/historical_report_inventory_20261228/batch_045.md) : 20 textes lus intégralement, blobs et tailles conformes. SIMPSON-PREFIX fenêtre18 impossible, SHEAR-VOICES rang1 impossible modulo3, TWOPARSE intervalle compact/4 ambiguïtés, TOUR­NAMENT-FLUX un degré libre, SPLICE-INCOMPARABLE robustesses distinctes. **383 lots,15 136 évaluations,2 921 rapports,5 453 historiques supplémentaires restant.** Aucun nouveau fit ni réserve.
