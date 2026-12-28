@@ -4342,3 +4342,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Jeton monde projectif J1](../results/experiments/20261228_world_projective_quartet/REPORT.md) :64 évaluations,16 SHA,625+24 quadruplets et216 triples. BTC COUNT59,011 vs LAST57,362 borne+.677 ; UNAN57,304,7R20H borne−3,072 vs COUNT ; PEER55,318 vs P-LAG51,601 borne+.814 mais sous COUNT. LTC OWN53,816 borne+.077 vs COUNT et négative vs LAST. Aucun transport. **413 lots,16 774 évaluations (146 H1,267 J1/autres),3 161 rapports,5 213 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Inventaire historique supplémentaire 058](../research/glass_ceiling/historical_report_inventory_20261228/batch_058.md) :20 textes ; marges fixées bornent signal, rang intra-case, couplage vs décalage, calendrier dealer observation/remise/publication, numéraire relatif alias, relation jointe ≠ BTC. **413 lots,16 774 évaluations,3 181 rapports,5 193 historiques supplémentaires restant.** Aucun fit, réserve fermée.
