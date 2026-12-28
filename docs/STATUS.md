@@ -4062,3 +4062,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [Inventaire étendu 023](../research/glass_ceiling/historical_report_inventory_20261228/batch_023.md) : 460/6 353 supplémentaires, 5 893 restants, total 2 481 relus. HAMMING, GRAYTURN, INERTIA, HYSTERESIS, LENS et limites des horodatages. Aucun nouveau backtest.
 
 - [Commutation conditionnelle monde J+1](../results/experiments/20261228_world_d1_peer_conditional_switch/REPORT.md) :112 évaluations,5526 mots,176603 contrôles,1054 durées exactes. BTC ROUTE56,167 vs INVERSE49,898 borne+2,718 et deux règles permanentes positives, mais vsCOUNT59,011−24 nettes borne−5,164 ; MODE58,480−5. LTC ROUTE53,511+18 vsCOUNT, borne−.814. Aucun transfert. **348 lots,13 103 évaluations (125 H1,223 autres),2 481 rapports.**
+
+- [Inventaire étendu 024](../research/glass_ceiling/historical_report_inventory_20261228/batch_024.md) : 480/6 353 supplémentaires, 5 873 restants, total 2 501 relus. METALGATE droits GLD déjà fermés, PRINT horloges, MARGINPAIR/PAIRWISE classement≠décision, PRISM pénalité. Aucun nouveau backtest.
