@@ -1,0 +1,1370 @@
+{
+  "fixtures": 3124,
+  "hashes": {
+    "2018-01": "007da2f49530adc43801bb53ea8965a80b2ec1e8cd6bd140a719bc86e8233d31",
+    "2018-02": "ebbca787208c4243d878d4e07c41ac4556ea3e5f58fa42bfc12672482a2e27be",
+    "2018-03": "74b794d2f2221925d3f62094b67de75989acd02a9094a027d7e69e253e35de0d",
+    "2018-04": "4922175b5b1702a71f4a15753ffe638d163f737c5878f7a9d2fe8923112d28d4",
+    "2018-05": "f8cd754629a336a713d871d752b9cd574d7871d8991c61d2ae4d73a7c205b5b9",
+    "2018-06": "cbbfcf080e1476ee9d88694774363b3b4ef428dec42e31102ca64ea3c5b4c31a",
+    "2018-07": "04a693658b7e06e172afebf06f31444c853688a0dd93193a05913c52f40d50fe",
+    "2018-08": "44512d29913715dbe653215516c27f162e7417f81450d0a96f3a47eeb6ff091b",
+    "2018-09": "262158769c85b18d66631cd40c3226fcedb4cdf5e1033b967f79f3d542d4da77",
+    "2018-10": "afe267689c5e5fe8dc683054a181439ffa6fb6730b26336bd9a3d48b5ed8d025",
+    "2018-11": "26956a649a77f091cf508f07c6c2640f3c640b78bf9730ae4aabef67a2d941da",
+    "2018-12": "a0cf4660c1a27fb54e7418bc72b32dcf226f91fee1b20d4af1e128a01bddfc15",
+    "2019-08": "221616f07d96e6a377e2e45422ede816bef930b075652a043e9f7523b99fb121",
+    "2019-09": "5d8dd5bac7ca82534f7de3f4303922843397bb3f8db2d7882eaed4d381f6cd2d",
+    "2019-11": "5fe3f9dbb257dd5e33e3a9a0f1f8c162dea3fd08bb4dad882d5bfb78e53997fd",
+    "2019-12": "ff3a4e886c00c7b72d98a1ff74a7656996a416a27ceb50e6e33fc882a3e84d79"
+  },
+  "train": 8728,
+  "windows": [
+    {
+      "actualEvents": [
+        1167,
+        151,
+        114
+      ],
+      "actualExclusive": 136,
+      "attribution": [
+        {
+          "baseWrong": 11,
+          "correctE": 10,
+          "correctY": 11,
+          "name": "EMP-TOP1-EXCL",
+          "selected": 21,
+          "top1": 1261
+        },
+        {
+          "baseWrong": 361,
+          "correctE": 117,
+          "correctY": 383,
+          "name": "EMP-EXCL-ONLY",
+          "selected": 794,
+          "top1": 117
+        },
+        {
+          "baseWrong": 11,
+          "correctE": 11,
+          "correctY": 12,
+          "name": "LAG-SCALE",
+          "selected": 22,
+          "top1": 1261
+        },
+        {
+          "baseWrong": 11,
+          "correctE": 15,
+          "correctY": 18,
+          "name": "FIXED-SCALE",
+          "selected": 25,
+          "top1": 1270
+        },
+        {
+          "baseWrong": 19,
+          "correctE": 14,
+          "correctY": 23,
+          "name": "LAG-PREFIX",
+          "selected": 48,
+          "top1": 1015
+        }
+      ],
+      "classes": [
+        745,
+        687
+      ],
+      "direction_marginal_checks": 1432,
+      "n": 1432,
+      "name": "2019AugSep",
+      "results": [
+        {
+          "ba": 0.5511835331125505,
+          "causal": true,
+          "name": "LAST",
+          "raw": 0.5502793296089385,
+          "vsFIXSCALE": {
+            "delta": -0.0027412248566376527,
+            "flips": 4,
+            "harms": [
+              3,
+              1
+            ],
+            "lower": -0.0048863556564687155,
+            "raw_delta": -0.002793296089385475,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGPREFIX": {
+            "delta": 0.004253490030577455,
+            "flips": 8,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": 0.001303780964797914,
+            "raw_delta": 0.004189944134078212,
+            "repairs": [
+              2,
+              5
+            ]
+          },
+          "vsLAGSCALE": {
+            "delta": -0.0006711409395973154,
+            "flips": 3,
+            "harms": [
+              1,
+              1
+            ],
+            "lower": -0.002794364438200055,
+            "raw_delta": -0.0006983240223463687,
+            "repairs": [
+              0,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsTOP1": {
+            "delta": -0.0006711409395973154,
+            "flips": 3,
+            "harms": [
+              1,
+              1
+            ],
+            "lower": -0.002794364438200055,
+            "raw_delta": -0.0006983240223463687,
+            "repairs": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "ba": 0.5511835331125505,
+          "causal": true,
+          "name": "EMP-DIRECT",
+          "raw": 0.5502793296089385,
+          "vsFIXSCALE": {
+            "delta": -0.0027412248566376527,
+            "flips": 4,
+            "harms": [
+              3,
+              1
+            ],
+            "lower": -0.0048863556564687155,
+            "raw_delta": -0.002793296089385475,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGPREFIX": {
+            "delta": 0.004253490030577455,
+            "flips": 8,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": 0.001303780964797914,
+            "raw_delta": 0.004189944134078212,
+            "repairs": [
+              2,
+              5
+            ]
+          },
+          "vsLAGSCALE": {
+            "delta": -0.0006711409395973154,
+            "flips": 3,
+            "harms": [
+              1,
+              1
+            ],
+            "lower": -0.002794364438200055,
+            "raw_delta": -0.0006983240223463687,
+            "repairs": [
+              0,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsTOP1": {
+            "delta": -0.0006711409395973154,
+            "flips": 3,
+            "harms": [
+              1,
+              1
+            ],
+            "lower": -0.002794364438200055,
+            "raw_delta": -0.0006983240223463687,
+            "repairs": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "ba": 0.5518546740521477,
+          "causal": true,
+          "name": "EMP-TOP1-EXCL",
+          "raw": 0.5509776536312849,
+          "vsFIXSCALE": {
+            "delta": -0.002070083917040337,
+            "flips": 3,
+            "harms": [
+              2,
+              1
+            ],
+            "lower": -0.004130162703379224,
+            "raw_delta": -0.002094972067039106,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGPREFIX": {
+            "delta": 0.0049246309701747705,
+            "flips": 9,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": 0.0014134219814754862,
+            "raw_delta": 0.004888268156424581,
+            "repairs": [
+              3,
+              5
+            ]
+          },
+          "vsLAGSCALE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0006711409395973154,
+            "flips": 3,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": -0.0014184397163120568,
+            "raw_delta": 0.0006983240223463687,
+            "repairs": [
+              1,
+              1
+            ]
+          },
+          "vsTOP1": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5158699920869846,
+          "causal": true,
+          "name": "EMP-EXCL-ONLY",
+          "raw": 0.5153631284916201,
+          "vsFIXSCALE": {
+            "delta": -0.03805476588220353,
+            "flips": 316,
+            "harms": [
+              90,
+              95
+            ],
+            "lower": -0.05742776458632584,
+            "raw_delta": -0.03770949720670391,
+            "repairs": [
+              68,
+              63
+            ]
+          },
+          "vsLAGPREFIX": {
+            "delta": -0.031060050994988424,
+            "flips": 308,
+            "harms": [
+              86,
+              90
+            ],
+            "lower": -0.05052970350298845,
+            "raw_delta": -0.030726256983240222,
+            "repairs": [
+              69,
+              63
+            ]
+          },
+          "vsLAGSCALE": {
+            "delta": -0.0359846819651632,
+            "flips": 313,
+            "harms": [
+              88,
+              94
+            ],
+            "lower": -0.05565123494758136,
+            "raw_delta": -0.0356145251396648,
+            "repairs": [
+              68,
+              63
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.03531354102556588,
+            "flips": 316,
+            "harms": [
+              88,
+              95
+            ],
+            "lower": -0.054841448774631804,
+            "raw_delta": -0.034916201117318434,
+            "repairs": [
+              69,
+              64
+            ]
+          },
+          "vsTOP1": {
+            "delta": -0.0359846819651632,
+            "flips": 313,
+            "harms": [
+              88,
+              94
+            ],
+            "lower": -0.05565123494758136,
+            "raw_delta": -0.0356145251396648,
+            "repairs": [
+              68,
+              63
+            ]
+          }
+        },
+        {
+          "ba": 0.5518546740521477,
+          "causal": true,
+          "name": "LAG-SCALE",
+          "raw": 0.5509776536312849,
+          "vsFIXSCALE": {
+            "delta": -0.002070083917040337,
+            "flips": 3,
+            "harms": [
+              2,
+              1
+            ],
+            "lower": -0.004130162703379224,
+            "raw_delta": -0.002094972067039106,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGPREFIX": {
+            "delta": 0.0049246309701747705,
+            "flips": 9,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": 0.0014134219814754862,
+            "raw_delta": 0.004888268156424581,
+            "repairs": [
+              3,
+              5
+            ]
+          },
+          "vsLAGSCALE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0006711409395973154,
+            "flips": 3,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": -0.0014184397163120568,
+            "raw_delta": 0.0006983240223463687,
+            "repairs": [
+              1,
+              1
+            ]
+          },
+          "vsTOP1": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.553924757969188,
+          "causal": true,
+          "name": "FIXED-SCALE",
+          "raw": 0.553072625698324,
+          "vsFIXSCALE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGPREFIX": {
+            "delta": 0.006994714887215107,
+            "flips": 12,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": 0.002886002886002886,
+            "raw_delta": 0.006983240223463687,
+            "repairs": [
+              5,
+              6
+            ]
+          },
+          "vsLAGSCALE": {
+            "delta": 0.002070083917040337,
+            "flips": 3,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0006485084306095979,
+            "raw_delta": 0.002094972067039106,
+            "repairs": [
+              2,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0027412248566376527,
+            "flips": 4,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0006765899864682003,
+            "raw_delta": 0.002793296089385475,
+            "repairs": [
+              3,
+              1
+            ]
+          },
+          "vsTOP1": {
+            "delta": 0.002070083917040337,
+            "flips": 3,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0006485084306095979,
+            "raw_delta": 0.002094972067039106,
+            "repairs": [
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "ba": 0.546930043081973,
+          "causal": true,
+          "name": "LAG-PREFIX",
+          "raw": 0.5460893854748603,
+          "vsFIXSCALE": {
+            "delta": -0.006994714887215107,
+            "flips": 12,
+            "harms": [
+              5,
+              6
+            ],
+            "lower": -0.011181074100949573,
+            "raw_delta": -0.006983240223463687,
+            "repairs": [
+              0,
+              1
+            ]
+          },
+          "vsLAGPREFIX": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGSCALE": {
+            "delta": -0.0049246309701747705,
+            "flips": 9,
+            "harms": [
+              3,
+              5
+            ],
+            "lower": -0.008541927409261577,
+            "raw_delta": -0.004888268156424581,
+            "repairs": [
+              0,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.004253490030577455,
+            "flips": 8,
+            "harms": [
+              2,
+              5
+            ],
+            "lower": -0.007705933764085277,
+            "raw_delta": -0.004189944134078212,
+            "repairs": [
+              0,
+              1
+            ]
+          },
+          "vsTOP1": {
+            "delta": -0.0049246309701747705,
+            "flips": 9,
+            "harms": [
+              3,
+              5
+            ],
+            "lower": -0.008541927409261577,
+            "raw_delta": -0.004888268156424581,
+            "repairs": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "ba": 0.5942107988237938,
+          "causal": false,
+          "name": "ORACLE-EXCL",
+          "raw": 0.5935754189944135,
+          "vsFIXSCALE": {
+            "delta": 0.040286040854605666,
+            "flips": 58,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.032471797438067745,
+            "raw_delta": 0.040502793296089384,
+            "repairs": [
+              34,
+              24
+            ]
+          },
+          "vsLAGPREFIX": {
+            "delta": 0.04728075574182078,
+            "flips": 68,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.03867333115701364,
+            "raw_delta": 0.04748603351955307,
+            "repairs": [
+              39,
+              29
+            ]
+          },
+          "vsLAGSCALE": {
+            "delta": 0.042356124771646006,
+            "flips": 61,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.03419111118916187,
+            "raw_delta": 0.04259776536312849,
+            "repairs": [
+              36,
+              25
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.04302726571124332,
+            "flips": 62,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.03492353879350783,
+            "raw_delta": 0.04329608938547486,
+            "repairs": [
+              37,
+              25
+            ]
+          },
+          "vsTOP1": {
+            "delta": 0.042356124771646006,
+            "flips": 61,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.03419111118916187,
+            "raw_delta": 0.04259776536312849,
+            "repairs": [
+              36,
+              25
+            ]
+          }
+        }
+      ],
+      "zero_true_event_mass": [
+        0,
+        0,
+        0,
+        240
+      ]
+    },
+    {
+      "actualEvents": [
+        1174,
+        143,
+        115
+      ],
+      "actualExclusive": 122,
+      "attribution": [
+        {
+          "baseWrong": 6,
+          "correctE": 9,
+          "correctY": 11,
+          "name": "EMP-TOP1-EXCL",
+          "selected": 14,
+          "top1": 1292
+        },
+        {
+          "baseWrong": 345,
+          "correctE": 105,
+          "correctY": 410,
+          "name": "EMP-EXCL-ONLY",
+          "selected": 815,
+          "top1": 105
+        },
+        {
+          "baseWrong": 7,
+          "correctE": 10,
+          "correctY": 12,
+          "name": "LAG-SCALE",
+          "selected": 16,
+          "top1": 1293
+        },
+        {
+          "baseWrong": 7,
+          "correctE": 9,
+          "correctY": 10,
+          "name": "FIXED-SCALE",
+          "selected": 17,
+          "top1": 1285
+        },
+        {
+          "baseWrong": 20,
+          "correctE": 9,
+          "correctY": 28,
+          "name": "LAG-PREFIX",
+          "selected": 50,
+          "top1": 1008
+        }
+      ],
+      "classes": [
+        725,
+        707
+      ],
+      "direction_marginal_checks": 1432,
+      "n": 1432,
+      "name": "2019NovDec",
+      "results": [
+        {
+          "ba": 0.5685255816222017,
+          "causal": true,
+          "name": "LAST",
+          "raw": 0.5684357541899442,
+          "vsFIXSCALE": {
+            "delta": -0.000017558406086914187,
+            "flips": 6,
+            "harms": [
+              1,
+              2
+            ],
+            "lower": -0.0021645021645021645,
+            "raw_delta": 0,
+            "repairs": [
+              2,
+              1
+            ]
+          },
+          "vsLAGPREFIX": {
+            "delta": 0.0014144271570014145,
+            "flips": 10,
+            "harms": [
+              3,
+              1
+            ],
+            "lower": -0.0020891364902506965,
+            "raw_delta": 0.0013966480446927375,
+            "repairs": [
+              3,
+              3
+            ]
+          },
+          "vsLAGSCALE": {
+            "delta": -0.0021216407355021216,
+            "flips": 3,
+            "harms": [
+              0,
+              3
+            ],
+            "lower": -0.004231311706629055,
+            "raw_delta": -0.002094972067039106,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsTOP1": {
+            "delta": -0.0021216407355021216,
+            "flips": 3,
+            "harms": [
+              0,
+              3
+            ],
+            "lower": -0.004231311706629055,
+            "raw_delta": -0.002094972067039106,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5685255816222017,
+          "causal": true,
+          "name": "EMP-DIRECT",
+          "raw": 0.5684357541899442,
+          "vsFIXSCALE": {
+            "delta": -0.000017558406086914187,
+            "flips": 6,
+            "harms": [
+              1,
+              2
+            ],
+            "lower": -0.0021645021645021645,
+            "raw_delta": 0,
+            "repairs": [
+              2,
+              1
+            ]
+          },
+          "vsLAGPREFIX": {
+            "delta": 0.0014144271570014145,
+            "flips": 10,
+            "harms": [
+              3,
+              1
+            ],
+            "lower": -0.0020891364902506965,
+            "raw_delta": 0.0013966480446927375,
+            "repairs": [
+              3,
+              3
+            ]
+          },
+          "vsLAGSCALE": {
+            "delta": -0.0021216407355021216,
+            "flips": 3,
+            "harms": [
+              0,
+              3
+            ],
+            "lower": -0.004231311706629055,
+            "raw_delta": -0.002094972067039106,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsTOP1": {
+            "delta": -0.0021216407355021216,
+            "flips": 3,
+            "harms": [
+              0,
+              3
+            ],
+            "lower": -0.004231311706629055,
+            "raw_delta": -0.002094972067039106,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5706472223577037,
+          "causal": true,
+          "name": "EMP-TOP1-EXCL",
+          "raw": 0.5705307262569832,
+          "vsFIXSCALE": {
+            "delta": 0.0021040823294152075,
+            "flips": 5,
+            "harms": [
+              1,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0.002094972067039106,
+            "repairs": [
+              2,
+              2
+            ]
+          },
+          "vsLAGPREFIX": {
+            "delta": 0.003536067892503536,
+            "flips": 13,
+            "harms": [
+              3,
+              1
+            ],
+            "lower": -0.0007122507122507123,
+            "raw_delta": 0.0034916201117318434,
+            "repairs": [
+              3,
+              6
+            ]
+          },
+          "vsLAGSCALE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0021216407355021216,
+            "flips": 3,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0006915629322268327,
+            "raw_delta": 0.002094972067039106,
+            "repairs": [
+              0,
+              3
+            ]
+          },
+          "vsTOP1": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5263034677852021,
+          "causal": true,
+          "name": "EMP-EXCL-ONLY",
+          "raw": 0.526536312849162,
+          "vsFIXSCALE": {
+            "delta": -0.04223967224308638,
+            "flips": 356,
+            "harms": [
+              93,
+              115
+            ],
+            "lower": -0.06569488350310268,
+            "raw_delta": -0.04189944134078212,
+            "repairs": [
+              82,
+              66
+            ]
+          },
+          "vsLAGPREFIX": {
+            "delta": -0.04080768667999805,
+            "flips": 358,
+            "harms": [
+              92,
+              116
+            ],
+            "lower": -0.0630877987814404,
+            "raw_delta": -0.040502793296089384,
+            "repairs": [
+              80,
+              70
+            ]
+          },
+          "vsLAGSCALE": {
+            "delta": -0.04434375457250159,
+            "flips": 359,
+            "harms": [
+              95,
+              116
+            ],
+            "lower": -0.06761113062482925,
+            "raw_delta": -0.04399441340782123,
+            "repairs": [
+              83,
+              65
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.04222211383699946,
+            "flips": 362,
+            "harms": [
+              95,
+              116
+            ],
+            "lower": -0.06575797833427949,
+            "raw_delta": -0.04189944134078212,
+            "repairs": [
+              83,
+              68
+            ]
+          },
+          "vsTOP1": {
+            "delta": -0.04434375457250159,
+            "flips": 359,
+            "harms": [
+              95,
+              116
+            ],
+            "lower": -0.06761113062482925,
+            "raw_delta": -0.04399441340782123,
+            "repairs": [
+              83,
+              65
+            ]
+          }
+        },
+        {
+          "ba": 0.5706472223577037,
+          "causal": true,
+          "name": "LAG-SCALE",
+          "raw": 0.5705307262569832,
+          "vsFIXSCALE": {
+            "delta": 0.0021040823294152075,
+            "flips": 5,
+            "harms": [
+              1,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0.002094972067039106,
+            "repairs": [
+              2,
+              2
+            ]
+          },
+          "vsLAGPREFIX": {
+            "delta": 0.003536067892503536,
+            "flips": 13,
+            "harms": [
+              3,
+              1
+            ],
+            "lower": -0.0007122507122507123,
+            "raw_delta": 0.0034916201117318434,
+            "repairs": [
+              3,
+              6
+            ]
+          },
+          "vsLAGSCALE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0021216407355021216,
+            "flips": 3,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0006915629322268327,
+            "raw_delta": 0.002094972067039106,
+            "repairs": [
+              0,
+              3
+            ]
+          },
+          "vsTOP1": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5685431400282885,
+          "causal": true,
+          "name": "FIXED-SCALE",
+          "raw": 0.5684357541899442,
+          "vsFIXSCALE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGPREFIX": {
+            "delta": 0.0014319855630883286,
+            "flips": 16,
+            "harms": [
+              5,
+              2
+            ],
+            "lower": -0.002781787678982482,
+            "raw_delta": 0.0013966480446927375,
+            "repairs": [
+              4,
+              5
+            ]
+          },
+          "vsLAGSCALE": {
+            "delta": -0.0021040823294152075,
+            "flips": 5,
+            "harms": [
+              2,
+              2
+            ],
+            "lower": -0.004881075007023129,
+            "raw_delta": -0.002094972067039106,
+            "repairs": [
+              1,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.000017558406086914187,
+            "flips": 6,
+            "harms": [
+              2,
+              1
+            ],
+            "lower": -0.0021255313828457117,
+            "raw_delta": 0,
+            "repairs": [
+              1,
+              2
+            ]
+          },
+          "vsTOP1": {
+            "delta": -0.0021040823294152075,
+            "flips": 5,
+            "harms": [
+              2,
+              2
+            ],
+            "lower": -0.004881075007023129,
+            "raw_delta": -0.002094972067039106,
+            "repairs": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5671111544652002,
+          "causal": true,
+          "name": "LAG-PREFIX",
+          "raw": 0.5670391061452514,
+          "vsFIXSCALE": {
+            "delta": -0.0014319855630883286,
+            "flips": 16,
+            "harms": [
+              4,
+              5
+            ],
+            "lower": -0.005577111021377951,
+            "raw_delta": -0.0013966480446927375,
+            "repairs": [
+              5,
+              2
+            ]
+          },
+          "vsLAGPREFIX": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGSCALE": {
+            "delta": -0.003536067892503536,
+            "flips": 13,
+            "harms": [
+              3,
+              6
+            ],
+            "lower": -0.008349720635515185,
+            "raw_delta": -0.0034916201117318434,
+            "repairs": [
+              3,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0014144271570014145,
+            "flips": 10,
+            "harms": [
+              3,
+              3
+            ],
+            "lower": -0.00490632318501171,
+            "raw_delta": -0.0013966480446927375,
+            "repairs": [
+              3,
+              1
+            ]
+          },
+          "vsTOP1": {
+            "delta": -0.003536067892503536,
+            "flips": 13,
+            "harms": [
+              3,
+              6
+            ],
+            "lower": -0.008349720635515185,
+            "raw_delta": -0.0034916201117318434,
+            "repairs": [
+              3,
+              1
+            ]
+          }
+        },
+        {
+          "ba": 0.6090698922108959,
+          "causal": false,
+          "name": "ORACLE-EXCL",
+          "raw": 0.6089385474860335,
+          "vsFIXSCALE": {
+            "delta": 0.04052675218260743,
+            "flips": 58,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.03295963074904524,
+            "raw_delta": 0.040502793296089384,
+            "repairs": [
+              28,
+              30
+            ]
+          },
+          "vsLAGPREFIX": {
+            "delta": 0.04195873774569575,
+            "flips": 64,
+            "harms": [
+              1,
+              1
+            ],
+            "lower": 0.03358664039778591,
+            "raw_delta": 0.04189944134078212,
+            "repairs": [
+              28,
+              34
+            ]
+          },
+          "vsLAGSCALE": {
+            "delta": 0.03842266985319222,
+            "flips": 55,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.030711712854953485,
+            "raw_delta": 0.03840782122905028,
+            "repairs": [
+              27,
+              28
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.040544310588694336,
+            "flips": 58,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0327899728124567,
+            "raw_delta": 0.040502793296089384,
+            "repairs": [
+              27,
+              31
+            ]
+          },
+          "vsTOP1": {
+            "delta": 0.03842266985319222,
+            "flips": 55,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.030711712854953485,
+            "raw_delta": 0.03840782122905028,
+            "repairs": [
+              27,
+              28
+            ]
+          }
+        }
+      ],
+      "zero_true_event_mass": [
+        0,
+        0,
+        0,
+        243
+      ]
+    }
+  ]
+}
