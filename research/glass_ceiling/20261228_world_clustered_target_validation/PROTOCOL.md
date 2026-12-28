@@ -1,0 +1,7 @@
+# Protocole gelé — validation simultanée de quatre cibles corrélées
+
+Objectif : éviter d'interpréter 4 actifs × mêmes jours comme 4 fois plus de preuves indépendantes en TRAME. Qualification synthétique sans aucun prix ni score marché, distincte du placebo par blocs temporels : correlation entre cibles au même jour, jours indépendants par construction.
+
+Modèle : pour chaque jour, avec probabilité rho, un tirage Bernoulli(p) commun aux m actifs, sinon m tirages IID Bernoulli(p). Chaque actif a succès p, paire corrélation rho ; le compte K a distribution rho*((1-p)δ0+pδm)+(1-rho)*Bin(m,p). Pour D jours indépendants, total S est somme de D comptes. Variance mD p(1-p)[1+(m-1)rho], effectif descriptif équivalent mD/[1+(m-1)rho]. Ne pas extrapoler cette loi aux marchés. 
+
+Grille gelée : m=4, D=365 ou731, p=0,55 ou0,58 ; rho=0,0.25,0.5,0.75,1. Calcul exact numérique via convolution positive (D répétitions), vérification de masse, moyenne et variance de S, contrôle rho=0 équivalent à binomiale mD, rho=1 équivalent D Bernoulli de poids m. Mesurer probabilité S/(mD)≥0,60 et seuil naïf utilisant marge Hoeffding indépendante sqrt(log20/(2*mD)), ainsi que seuil cluster-conservateur sqrt(log20/(2*D)) valable pour K/m∈[0,1] et jours indépendants ; **illustration en exactitude brute**, pas BA par classe (sauf symétrie spécifiée, elle ne l'est pas ici). Aucun test réel de confirmation, aucun nouveau backtest, pas de réserve ni données individuelles. Budget60s un thread, code/agrégats reproductibles.
