@@ -3960,3 +3960,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [Prior légal records alternés J+1](../results/experiments/20261228_d1_record_alternation_legal_prior/REPORT.md) :78 évaluations/replays,42/42 BA parité, enveloppes34/44/42/14/84/34, zéro bascule36/36, NLL30/36 meilleure. Aucun gain directionnel. **323 lots,11 731 évaluations (115 H1,208 autres),2 121 rapports.**
 
 - [Certificat TRAIN H1 records alternés](../research/glass_ceiling/20261228_h1_record_alternation_full_decision_support/REPORT.md) : 298 cellules, zéro bascule prior légal/nominal et zéro égalité ; AGE exact LAST complet, TWO5/34 différentes dont 2 vues (198/8740 origines TRAIN). Aucun nouveau backtest ;323 lots /11 731 évaluations,2 121 rapports inchangés.
+
+- [Attribution masque LAG30](../research/glass_ceiling/20261228_d1_lag_reliability_mask_attribution/REPORT.md) :20 replays,8000 placebos,20/20 parité. +5/+7 brutes 2020/21, +12 total concentrées états4/5. Nul annuel médiane0, mensuel+6;4,3/5,0% puis12,9/11,9% égalent/dépassent. 2019 négatif en BA. Diagnostic seulement, 323 lots/11 731 évaluations de marché et2 121 rapports inchangés.
