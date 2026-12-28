@@ -1687,6 +1687,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 1781–1800)](../research/glass_ceiling/historical_report_review_20261227/batch_090.md) : **BOUNDARY_GRAMMARS/INTRABAR déjà cinq familles, calendrier de coupures retardé avec contenu frais, témoins fins périodiques ; WHOLEFUSION mélange des sorties ≠ end-to-end ; CHRONOGATE/TWOPULSE factoriels segmentation-décodeur ; M2ARRIVAL arrivée ≠ révision.** Ancien contrôle d'intégrité sur fichier complet déclaré, non relancé, scores antérieurs à 2022. **1850 rapports lus (50+1800),171 chemins restent ;290 lots/9929 évaluations,968 synthétiques précédents inchangés.** Réserve non consultée.
 
+- [Certificat TRAIN mondial des priors de trajectoires](../research/glass_ceiling/20261228_world_trajectory_prior_full_decision_support/REPORT.md) : **zéro bascule sur 11 776 cellules** (16 tables), 11584 garanties par borne suffisante, 192 hors borne vérifiées exactes (DAY LTC ancien, XRP/LTC récent). 4096 fixtures,28672 contrôles, aucun seuil égal. Même direction pour priors égaux/orbitaux de chaque quotient figé, pas équivalence TRAJ/DAY. **290 lots,9929 évaluations,1850 rapports inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
