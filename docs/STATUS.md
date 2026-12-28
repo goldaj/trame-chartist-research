@@ -3952,3 +3952,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [Transport mémoire du conséquent H+1](../results/experiments/20261228_h1_word_consequent_memory/REPORT.md) : 20 évaluations,14 336 contrôles ; 5 bras enrichis exact LAST sur2790 dates malgré différences de tokens. WORD-AGE-CONSEQ53,126/56,547 <LAST54,879/56,858. Aucun 60 % confirmé. **321 lots,11 557 évaluations (115 H1,206 autres),2 101 rapports.**
 
 - [Identité records alternés](../research/glass_ceiling/20261228_record_alternation_first_closure_identity/REPORT.md) : 6 162 243 mots,7 042 721 assertions synthétiques. Clôture stricte dernier côté=signe net; marche unitaire min6; 17/54 symboles d'émission légaux (11 en ternaire), pas d'ordre universel entre horloge amplitude/signe. 321 lots,11 557 évaluations,2 101 rapports inchangés.
+
+- [Records alternés monde J+1](../results/experiments/20261228_world_d1_peer_record_alternation_clocks/REPORT.md) : 96 évaluations,784 durées exactes, BTC TWO51,384 vsCOUNT59,011 −57 nettes, LENGTH58,664 −1 nette. Aucun transport. **322 lots,11 653 évaluations (115 H1,207 autres),2 101 rapports.**
