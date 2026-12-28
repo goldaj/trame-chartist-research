@@ -4234,3 +4234,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Reconnexion OHLC J1](../results/experiments/20261228_d1_interval_graph_reconnection/REPORT.md) : 48 évaluations, 7 776 mots /38 880 préfixes, deux replays exacts. Diagnostic sans fit : toutes les clôtures RECONNECT/MERGE à 8, OVERLAP à 4, aucune reconnexion anticipée. 2020/21 53,243 vs LAST57,362 (176R200H, borne−9,099). Les gains historiques locaux sont des durées fixes, pas la structure. **388 lots,15 434 évaluations (139 H1,249 J1/autres),2 981 rapports,5 393 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Horloge de retour non commutatif J1](../results/experiments/20261228_d1_noncommuting_return_clock/REPORT.md) : 48 évaluations, 6 561 mots/52 488 préfixes, 597 mots S3 dont343 avant cap, code distinct 497/731 vs ABEL. S3 49,603 vs LAST57,362, 148R192H borne−11,411 pp ; ABEL54,843, RANK51,240. Gain relatif ancien ne transporte pas. **389 lots,15 482 évaluations (139 H1,250 J1/autres),2 981 rapports,5 393 historiques supplémentaires restant.** Réserve fermée.
