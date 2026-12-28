@@ -116,3 +116,5 @@
 28 décembre 22 h 26 : rattrapage des liens de progression, [056](batch_056.md), [057](batch_057.md), [058](batch_058.md), [059](batch_059.md), [060](batch_060.md), [061](batch_061.md), [062](batch_062.md), [063](batch_063.md), [064](batch_064.md), [065](batch_065.md) déjà documentés dans STATUS : 1 300/6 353, 5 053 restant, 3 321 rapports historiques au total. [066](batch_066.md) : 1 320/6 353, 5 033 restant, total 3 341. Aucune nouvelle simulation.
 
 28 décembre 22 h 40 : [lot 067](batch_067.md), 1 340/6 353 ; 5 013 restant, total 3 361 rapports historiques relus. 20/20 SHA. Aucun nouveau backtest.
+
+28 décembre 22 h 46 : [lot 068](batch_068.md), 1 360/6 353 ; 4 993 restant, total 3 381 rapports. 20/20 SHA et tailles. Aucun nouveau backtest.
