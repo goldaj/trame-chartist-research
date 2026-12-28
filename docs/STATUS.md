@@ -1351,6 +1351,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [64 évaluations,729 fixtures](../results/experiments/20261228_world_d1_peer_extreme_age/REPORT.md). BTC AGE53,200 vs COUNT59,011,−24 correctes borne−8,736pp. AGE/REVERSE votes opposés 2924/2924 sur4 actifs récents, **zéro décision changée** (renversement=renommage sauf égalités) ; DIST et LAG plus pertinents. LTC LAG54,667 vs COUNT51,533 borne+.500 mais négative face à LAST et en2019. Pas de transport. **246 lots,8144 évaluations (87 H+1,159 autres),17786 candidats internes,968 précédents,1470 rapports.** Réserve fermée.
 
+### 28 décembre 2026 · Horloge séquentielle de dominance de rang
+
+- [Diagnostic exact](../research/glass_ceiling/20261228_rank_dominance_sequential_clock/REPORT.md),510 mots et92160 énumérations indépendantes de contrôle. Sous nul signe IID/module continu, seuil20% atteint au moins une fois24,8605% vs lecture unique14,8438%; seuil10% 9,5424 vs6,2500%. Fermetures précoces20,6845/7,5893%, durées7,5015/7,8929. Rythme sous hasard ≠ signal ; pas de marché. **246 lots/8144 évaluations,1470 rapports inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
