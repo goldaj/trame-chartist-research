@@ -4225,3 +4225,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Inventaire historique supplémentaire 047](../research/glass_ceiling/historical_report_inventory_20261228/batch_047.md) : 20 textes lus intégralement, blobs et tailles conformes. BOUNDARY-CEILINGS budgets oracle, BOWFLIP erratum géométrique, CROSSING-COUPLING support joint, CONSENSUS-ORDER faux placebo, CPI-EDITION dépendance publication. **386 lots,15 250 évaluations,2 961 rapports,5 413 historiques supplémentaires restant.** Aucun nouveau fit ni réserve.
+
+
+- [Crédit de l'unanimité grossière hors pli](../research/glass_ceiling/20261228_world_coarse_unanimity_oof_gate/REPORT.md) : 136 évaluations (104 replays+32 portes),96/96 et 8/8 BA reproduites,16 SHA,deux sorties identiques. BTC2020/21 15 événements B, aucune porte active, COUNT59,011 reproduit malgré UNANIMITY60,524 exploratoire. 23/32 portes zéro changement, aucune borne positive vsCOUNT. **387 lots,15 386 évaluations (139 H1,248 J1/autres),2 961 rapports,5 413 historiques supplémentaires restant.** Aucun 60 % confirmé, réserve fermée.
