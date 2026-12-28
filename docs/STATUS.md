@@ -1293,6 +1293,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 1301–1320)](../research/glass_ceiling/historical_report_review_20261227/batch_066.md) : FROZENCAPTION compression≠direction, REPAIRATTRIBUTION oracle aléatoire, INKHIERARCHY profondeur réellement observée, SUPPLYRELAY horloges distinctes, GRIDCLOCK imputation par prévision. **1370 rapports lus (50 reprise +1320 historiques),651 chemins restent ;234 lots/7538 ajustements,968 synthétiques précédents inchangés.** Réserve fermée.
 
+- [Quorum monde de frontières prix/volume signé](../results/experiments/20261228_world_d1_peer_volume_discordance_closures/REPORT.md) :64 évaluations,32768 fixtures,163840 préfixes,384 permutations. BTC CLOSE58,857 vs COUNT59,011 (−2 nettes, borne−1,933), JOINT56,250 (−21 nettes) ; 408/549/332/479 clôtures pairs. XRP DISCORD59,811 en2019 puis54,501 vs COUNT57,538, pas de transport. **235 lots,7602 ajustements (84 H+1,151 autres),17786 candidats internes,968 précédents,1370 rapports lus.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
