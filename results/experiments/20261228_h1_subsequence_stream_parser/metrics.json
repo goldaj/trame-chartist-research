@@ -1,0 +1,690 @@
+{
+  "fixtures": 256,
+  "hashes": {
+    "2018-01": "007da2f49530adc43801bb53ea8965a80b2ec1e8cd6bd140a719bc86e8233d31",
+    "2018-02": "ebbca787208c4243d878d4e07c41ac4556ea3e5f58fa42bfc12672482a2e27be",
+    "2018-03": "74b794d2f2221925d3f62094b67de75989acd02a9094a027d7e69e253e35de0d",
+    "2018-04": "4922175b5b1702a71f4a15753ffe638d163f737c5878f7a9d2fe8923112d28d4",
+    "2018-05": "f8cd754629a336a713d871d752b9cd574d7871d8991c61d2ae4d73a7c205b5b9",
+    "2018-06": "cbbfcf080e1476ee9d88694774363b3b4ef428dec42e31102ca64ea3c5b4c31a",
+    "2018-07": "04a693658b7e06e172afebf06f31444c853688a0dd93193a05913c52f40d50fe",
+    "2018-08": "44512d29913715dbe653215516c27f162e7417f81450d0a96f3a47eeb6ff091b",
+    "2018-09": "262158769c85b18d66631cd40c3226fcedb4cdf5e1033b967f79f3d542d4da77",
+    "2018-10": "afe267689c5e5fe8dc683054a181439ffa6fb6730b26336bd9a3d48b5ed8d025",
+    "2018-11": "26956a649a77f091cf508f07c6c2640f3c640b78bf9730ae4aabef67a2d941da",
+    "2018-12": "a0cf4660c1a27fb54e7418bc72b32dcf226f91fee1b20d4af1e128a01bddfc15",
+    "2019-08": "221616f07d96e6a377e2e45422ede816bef930b075652a043e9f7523b99fb121",
+    "2019-09": "5d8dd5bac7ca82534f7de3f4303922843397bb3f8db2d7882eaed4d381f6cd2d",
+    "2019-11": "5fe3f9dbb257dd5e33e3a9a0f1f8c162dea3fd08bb4dad882d5bfb78e53997fd",
+    "2019-12": "ff3a4e886c00c7b72d98a1ff74a7656996a416a27ceb50e6e33fc882a3e84d79"
+  },
+  "prefix_checks": 2048,
+  "segments": 3,
+  "train": 8742,
+  "windows": [
+    {
+      "classes": [
+        748,
+        698
+      ],
+      "emissions": [
+        306,
+        305,
+        361
+      ],
+      "n": 1446,
+      "name": "2019AugSep",
+      "race_vs_fixed": 1184,
+      "race_vs_lag": 1446,
+      "results": [
+        {
+          "ba": 0.5497582857055299,
+          "balanced_nll": 0.6884915528116539,
+          "name": "LAST",
+          "support": 2,
+          "vsFIXED": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.000524799656773363,
+            "flips": 7,
+            "harms": [
+              0,
+              3
+            ],
+            "lower": -0.002820081120379582,
+            "repairs": [
+              4,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5418786295450715,
+          "balanced_nll": 0.6938870958882857,
+          "name": "RACE",
+          "support": 32,
+          "vsFIXED": {
+            "delta": -0.007879656160458453,
+            "flips": 55,
+            "harms": [
+              13,
+              20
+            ],
+            "lower": -0.015820387235019516,
+            "repairs": [
+              13,
+              9
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.00735485650368509,
+            "flips": 62,
+            "harms": [
+              13,
+              23
+            ],
+            "lower": -0.01594462369194535,
+            "repairs": [
+              17,
+              9
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.007879656160458453,
+            "flips": 55,
+            "harms": [
+              13,
+              20
+            ],
+            "lower": -0.015820387235019516,
+            "repairs": [
+              13,
+              9
+            ]
+          }
+        },
+        {
+          "ba": 0.5424072598562739,
+          "balanced_nll": 0.690600833307268,
+          "name": "OPEN-AGE",
+          "support": 16,
+          "vsFIXED": {
+            "delta": -0.007351025849256086,
+            "flips": 40,
+            "harms": [
+              26,
+              0
+            ],
+            "lower": -0.014618414621289811,
+            "repairs": [
+              0,
+              14
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.006826226192482724,
+            "flips": 43,
+            "harms": [
+              25,
+              2
+            ],
+            "lower": -0.014030102902779912,
+            "repairs": [
+              3,
+              13
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.007351025849256086,
+            "flips": 40,
+            "harms": [
+              26,
+              0
+            ],
+            "lower": -0.014618414621289811,
+            "repairs": [
+              0,
+              14
+            ]
+          }
+        },
+        {
+          "ba": 0.5497582857055299,
+          "balanced_nll": 0.6869502033889363,
+          "name": "FIX4",
+          "support": 16,
+          "vsFIXED": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.000524799656773363,
+            "flips": 7,
+            "harms": [
+              0,
+              3
+            ],
+            "lower": -0.002820081120379582,
+            "repairs": [
+              4,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5492334860487565,
+          "balanced_nll": 0.6930067233961257,
+          "name": "LAG-RACE",
+          "support": 32,
+          "vsFIXED": {
+            "delta": -0.000524799656773363,
+            "flips": 7,
+            "harms": [
+              4,
+              0
+            ],
+            "lower": -0.003955537081484064,
+            "repairs": [
+              0,
+              3
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.000524799656773363,
+            "flips": 7,
+            "harms": [
+              4,
+              0
+            ],
+            "lower": -0.003955537081484064,
+            "repairs": [
+              0,
+              3
+            ]
+          }
+        },
+        {
+          "ba": 0.5497582857055299,
+          "balanced_nll": 0.6889046709365189,
+          "name": "CLOSED-SIGN",
+          "support": 4,
+          "vsFIXED": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.000524799656773363,
+            "flips": 7,
+            "harms": [
+              0,
+              3
+            ],
+            "lower": -0.002820081120379582,
+            "repairs": [
+              4,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5490879211804545,
+          "balanced_nll": 0.6893040988238102,
+          "name": "CLOSED-REASON",
+          "support": 12,
+          "vsFIXED": {
+            "delta": -0.0006703645250754654,
+            "flips": 32,
+            "harms": [
+              1,
+              15
+            ],
+            "lower": -0.006334368973644739,
+            "repairs": [
+              15,
+              1
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.00014556486830210116,
+            "flips": 39,
+            "harms": [
+              1,
+              18
+            ],
+            "lower": -0.006566908541397446,
+            "repairs": [
+              19,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0006703645250754654,
+            "flips": 32,
+            "harms": [
+              1,
+              15
+            ],
+            "lower": -0.006334368973644739,
+            "repairs": [
+              15,
+              1
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "classes": [
+        731,
+        715
+      ],
+      "emissions": [
+        306,
+        306,
+        361
+      ],
+      "n": 1446,
+      "name": "2019NovDec",
+      "race_vs_fixed": 1206,
+      "race_vs_lag": 1446,
+      "results": [
+        {
+          "ba": 0.5692183329666229,
+          "balanced_nll": 0.6836370665370453,
+          "name": "LAST",
+          "support": 2,
+          "vsFIXED": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0006533821855299283,
+            "flips": 7,
+            "harms": [
+              0,
+              3
+            ],
+            "lower": -0.002300437083045779,
+            "repairs": [
+              3,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5698411028096391,
+          "balanced_nll": 0.6830156816614843,
+          "name": "RACE",
+          "support": 32,
+          "vsFIXED": {
+            "delta": 0.000622769843016081,
+            "flips": 49,
+            "harms": [
+              9,
+              15
+            ],
+            "lower": -0.008360228270580606,
+            "repairs": [
+              14,
+              11
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0012761520285460093,
+            "flips": 56,
+            "harms": [
+              9,
+              18
+            ],
+            "lower": -0.007785640902020881,
+            "repairs": [
+              17,
+              12
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.000622769843016081,
+            "flips": 49,
+            "harms": [
+              9,
+              15
+            ],
+            "lower": -0.008360228270580606,
+            "repairs": [
+              14,
+              11
+            ]
+          }
+        },
+        {
+          "ba": 0.5674418604651162,
+          "balanced_nll": 0.6838850578385809,
+          "name": "OPEN-AGE",
+          "support": 16,
+          "vsFIXED": {
+            "delta": -0.0017764725015067002,
+            "flips": 39,
+            "harms": [
+              21,
+              0
+            ],
+            "lower": -0.00875561754222842,
+            "repairs": [
+              0,
+              18
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.0011230903159767727,
+            "flips": 46,
+            "harms": [
+              21,
+              3
+            ],
+            "lower": -0.008938825511063472,
+            "repairs": [
+              3,
+              19
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0017764725015067002,
+            "flips": 39,
+            "harms": [
+              21,
+              0
+            ],
+            "lower": -0.00875561754222842,
+            "repairs": [
+              0,
+              18
+            ]
+          }
+        },
+        {
+          "ba": 0.5692183329666229,
+          "balanced_nll": 0.6843694581331237,
+          "name": "FIX4",
+          "support": 16,
+          "vsFIXED": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0006533821855299283,
+            "flips": 7,
+            "harms": [
+              0,
+              3
+            ],
+            "lower": -0.002300437083045779,
+            "repairs": [
+              3,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.568564950781093,
+          "balanced_nll": 0.6838556441660668,
+          "name": "LAG-RACE",
+          "support": 32,
+          "vsFIXED": {
+            "delta": -0.0006533821855299283,
+            "flips": 7,
+            "harms": [
+              3,
+              1
+            ],
+            "lower": -0.00411522633744856,
+            "repairs": [
+              0,
+              3
+            ]
+          },
+          "vsLAG": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0006533821855299283,
+            "flips": 7,
+            "harms": [
+              3,
+              1
+            ],
+            "lower": -0.00411522633744856,
+            "repairs": [
+              0,
+              3
+            ]
+          }
+        },
+        {
+          "ba": 0.5692183329666229,
+          "balanced_nll": 0.6821435909908806,
+          "name": "CLOSED-SIGN",
+          "support": 4,
+          "vsFIXED": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": 0.0006533821855299283,
+            "flips": 7,
+            "harms": [
+              0,
+              3
+            ],
+            "lower": -0.002300437083045779,
+            "repairs": [
+              3,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5647929362019649,
+          "balanced_nll": 0.6826363492579972,
+          "name": "CLOSED-REASON",
+          "support": 12,
+          "vsFIXED": {
+            "delta": -0.00442539676465805,
+            "flips": 36,
+            "harms": [
+              0,
+              21
+            ],
+            "lower": -0.010981165301278614,
+            "repairs": [
+              15,
+              0
+            ]
+          },
+          "vsLAG": {
+            "delta": -0.003772014579128121,
+            "flips": 43,
+            "harms": [
+              0,
+              24
+            ],
+            "lower": -0.011126255819652046,
+            "repairs": [
+              18,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.00442539676465805,
+            "flips": 36,
+            "harms": [
+              0,
+              21
+            ],
+            "lower": -0.010981165301278614,
+            "repairs": [
+              15,
+              0
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

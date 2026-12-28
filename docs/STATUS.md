@@ -1193,6 +1193,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 28 décembre 2026 · Course de sous-suites monotones J+1
 - [42 ajustements](../results/experiments/20261228_d1_subsequence_race_grammar/REPORT.md),256 fixtures,1/731 non fermée,628/731 vs REV. JOINT52,094 vs LAST57,362,164R/195H borne−9,587. Preuve après fixtures : BOTH impossible à première fermeture (une sous-suite monotone aurait pu se fermer à l'avant-dernier point de l'autre), au plus26/56 cellules JOINT légales. Pas de transport. **204 lots,6524 ajustements (70 H+1,134 autres),968 synthétiques précédents,1250 rapports**, réserve fermée.
 
+### 28 décembre 2026 · Parseur streaming de course monotone H+1
+- [7 fits,14 évaluations](../results/experiments/20261228_h1_subsequence_stream_parser/REPORT.md),8742 TRAIN,1446+1446 DEV,256 fixtures2048 préfixes. 306 émissions vs361 FIX4 chacun, RACE54,188/56,984 vs LAST54,976/56,922,55/49 flips, bornes−1,582/−0,836. FIX4 et CLOSED-SIGN exact LAST. Aucun transport. **205 lots,6538 ajustements (71 H+1,134 autres),968 synthétiques précédents,1250 rapports**, réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
