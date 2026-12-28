@@ -4372,3 +4372,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Inventaire historique supplémentaire 061](../research/glass_ceiling/historical_report_inventory_20261228/batch_061.md) :20 textes ; Z.1 éditions et nomenclature, bornes de couverture, garde des options/DVOL/base, prime GBTC vs proxy d'excès, synchronisation actions. **419 lots,16 976 évaluations,3 241 rapports,5 133 historiques supplémentaires restant.** Aucun fit, réserve fermée.
+
+
+- [Transport monde aire rang prix-volume](../results/experiments/20261228_world_rank_path_signed_area/REPORT.md) :72 évaluations,16 SHA,59049 fixtures et27 votes. BTC COUNT59,011, COUNT-PEER58,201 vsP-LAG53,364 borne+1,666 mais vsCOUNT−3,066 (45R45H), UNAN58,860. LTC COUNT-AREA54,254 vsCOUNT51,533 borne+1,272 (33R12H), vsCOUNT-ASSOC+.694, vsLAST−1,007 ; 2019 négatif vsCOUNT. Aucun transport temporel ou promotion. **420 lots,17 048 évaluations/replays (149 H1,271 J1/autres),3 241 rapports,5 133 restant.** Réserve fermée.
