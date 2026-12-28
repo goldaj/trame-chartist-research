@@ -4276,3 +4276,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Budget de qualification absolue monde J1](../research/glass_ceiling/20261228_world_absolute_qualification_budget/REPORT.md) : agrégats épinglés, 8/8 BA exactes. BTC Unanimité60,524, rappels64,264/56,784, **borne IID CP-Bonferroni 55,307 %** (hypothèse non vérifiée). Approximation normale illustrative à effet constant : 23 514 origines indépendantes pour borne attendue au seuil et 53 732 pour puissance80 %. Ce ne sont ni des validations ni des tailles garanties ; viser une marge au-dessus de 60 %. **397 lots,15 912 évaluations,3 041 rapports,5 333 historiques supplémentaires restant.** Aucun fit, réserve fermée.
+
+
+- [Mèche multiplicative invariante à la réciprocité J1](../results/experiments/20261228_d1_reciprocal_wick_pooling/REPORT.md) :54 évaluations (30 replays exacts,24 nouvelles),525 fixtures,65 distinctes,27/27 codes légaux. 2020/21 9/731 codes nouveaux mais236 décisions LOG-JOINT vs JOINT par effet fit ; BA51,155 vs LAST57,362, borne−9,146. MIRROR-LOG-JOINT52,308 vs56,106 arithmétique borne−6,800, gain2017 non incrémental. **398 lots,15 966 évaluations (141 H1,257 J1/autres),3 041 rapports,5 333 historiques supplémentaires restant.** Réserve fermée.
