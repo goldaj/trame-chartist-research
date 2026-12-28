@@ -1633,6 +1633,11 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [64 évaluations,504 fixtures](../results/experiments/20261228_world_d1_three_day_sign_cube_diffusion/REPORT.md). 326/4096 cellules TRAIN,218/731 DEV absentes. BTC LOOKUP NLL1,37181→DIFF50 .68703/LOCK50 .68686, COUNT .68845 ; BA53,406/54,512/54,944 <COUNT59,011, LOCK50−31 nettes borne−6,196 ; REV55,772 rival. ETH LOCK50 2019 57,000 vs53,396 borne+.479→55,008, pas de transport. **286 lots,9795 évaluations (102 H+1,184 autres),17786 candidats internes,968 précédents,1770 rapports.** Réserve fermée.
 
+
+### 28 décembre 2026 · Atténuation spectrale de la diffusion Hamming (synthétique)
+
+- [768 scénarios,48960 tests exacts](../research/glass_ceiling/20261228_hamming_diffusion_spectral_attenuation/REPORT.md). **Walsh degré k multiplié par ((1−λ)/(1+λ))^k**, verrou d'un bit exclu du degré. Au degré8 λ=.25 conserve1,679616%, λ=.5 .015242%; degré12 .217678%/.000188%. Régularisation forte, calibration peut s'améliorer sans relation directionnelle nouvelle ; pas identité de log-odds ou BA. **286 lots,9795 évaluations,1770 rapports inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
