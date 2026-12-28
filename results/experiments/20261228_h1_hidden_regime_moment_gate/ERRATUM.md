@@ -1,0 +1,1 @@
+Première exécution arrêtée avant calcul du score sur la division en place du tableau entier LAST (NumPy refuse le cast). Convertir le pseudo-compte 2 en 2.0, sans aucun changement mathématique, de données, de modèle ou de seuil. Aucune mesure obtenue avant correction.

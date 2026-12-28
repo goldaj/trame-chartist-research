@@ -83,7 +83,7 @@ def run(roots):
     stamp=lambda y,m:int(dt.datetime(y,m,1,tzinfo=dt.timezone.utc).timestamp())
     tr=np.flatnonzero(tt<stamp(2019,1));assert np.all(np.diff(tt[tr])==3600);seq=y[tr].tolist()
     prior=float(np.mean(seq));assert 0<prior<1
-    f=np.stack([np.bincount(last[tr[y[tr]==cls]],minlength=2)+2 for cls in range(2)]);f/=f.sum(axis=1,keepdims=True)
+    f=np.stack([np.bincount(last[tr[y[tr]==cls]],minlength=2)+2.0 for cls in range(2)]);f/=f.sum(axis=1,keepdims=True)
     base=(f[1]/f.sum(axis=0))[last]
     names=["LAST","IID","MOM1","MOM2"];models=[gate(seq,mode) for mode in names[2:]]
     out=[]
