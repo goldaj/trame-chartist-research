@@ -1745,6 +1745,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Écart d'ouverture H+1](../results/experiments/20261228_h1_open_gap_body_factorization/REPORT.md) : 20 évaluations, 1 176 fixtures exactes. GAP alias LAST; JOINT alias BODY, REL-RANGE 55,369/57,299 vs LAST54,783/57,266 (+10/+1 net, bornes négatives). Gap/corps opposés693/611, dominance157/173. Aucun gain robuste. **303 lots, 10 627 évaluations, 1 990 rapports.** Réserve fermée.
 
+- [Opposition écart/corps J+1](../results/experiments/20261228_d1_gap_body_discordance_clock/REPORT.md) : 60 évaluations,295245 fixtures,1476225 contrôles,868 durées lag exactes. DYNAMIC51,871 vsLAST57,362 %, −40 net, borne−9,076; LAG-GAP2017 54,602 vs46,597, borne+2,335 puis50,320 %. **304 lots,10 687 évaluations,1 990 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
