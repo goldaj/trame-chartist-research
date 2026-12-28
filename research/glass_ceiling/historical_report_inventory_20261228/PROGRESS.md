@@ -99,3 +99,6 @@
 
 
 28 décembre 18 h 00 : [lot 049](batch_049.md), 980/6 353 relus, 5 373 restant, un synthétique et dix-neuf historiques (conclusions qualitatives), aucun texte manquant. Total 3 001 rapports. Pas de nouvelle simulation.
+
+
+28 décembre 18 h 14 : [lot 050](batch_050.md), 1 000/6 353 relus, 5 353 restant, un synthétique et dix-neuf historiques (conclusions qualitatives), aucun texte manquant. Total 3 021 rapports. Pas de nouvelle simulation.

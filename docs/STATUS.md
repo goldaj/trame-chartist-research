@@ -4252,3 +4252,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Identité du pair minoritaire J1](../results/experiments/20261228_world_d1_minority_identity_factor/REPORT.md) :72 évaluations,16 SHA,16/16 masques légaux,8/8 COUNT exact, UNIFORM zéro bascule. BTC FULL57,193 vsCOUNT59,011 (19R28H borne−3,290), FULL=MASK décisions sur4 cibles récentes, NLL distincte. LTC POOL53,090 vsCOUNT51,533 borne−.148, ROTATE53,199. Aucun gain robuste. **392 lots,15 704 évaluations (139 H1,253 J1/autres),3 001 rapports,5 373 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Inventaire historique supplémentaire 050](../research/glass_ceiling/historical_report_inventory_20261228/batch_050.md) : 20 textes, M1 2012 pauvreté d'impulsions et provenance zéro, MIDNIGHT horloge UTC, alias MEDIANMINOR, MEDNON effet fit hors coupe, MULTIMETRIC calibration≠direction. **392 lots,15 704 évaluations,3 021 rapports,5 353 historiques supplémentaires restant.** Aucun fit, réserve fermée.
