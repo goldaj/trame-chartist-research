@@ -1755,6 +1755,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Factorisation prochain token écart/corps J+1](../results/experiments/20261228_d1_next_gap_body_factorized_target/REPORT.md) : 48 causales+6 oracles,729 fixtures. G top1 99,590 % exactement classe majoritaire (728/731), 4 mélanges exact LAST 57,362 %, oracle G vrai49,623 % (399 flips,−21 net), non causal. Amorce3 change LAST 2018 vs amorce19. **307 lots,10 779 évaluations,1 990 rapports.** Réserve fermée.
 
+- [Relecture historique 098](../research/glass_ceiling/historical_report_review_20261227/batch_098.md) : **2 010 rapports lus**, 11 chemins restent. PERSISTENCE/PATHDECAY/BINANCEMARK sensibilité marque départ/horizon déjà ancienne, sans mécanisme causal prouvé ; SPLINEGATE/COMPRESS témoins capacité et ordre. EUROVIEW/TRICOLOUR et réseau cohorte non indépendante. **307 lots, 10 779 évaluations** inchangés. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
