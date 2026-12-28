@@ -1347,6 +1347,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 1401–1420)](../research/glass_ceiling/historical_report_review_20261227/batch_071.md) : JOBFLOWSUPPORT dernier CES qualifié≠même mois, RANKCYCLE/QUOTIENTPHASE/EULERORDER réversibilité≠direction, REVERSALBUDGET signe interne, EDITCLAUSE témoin histogramme non total, VENUEAGGREGATION majorité≠label. **1470 rapports lus (50+1420),551 chemins restent ;245 lots/8080 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
 
+### 28 décembre 2026 · Âge des extrêmes de clôture des pairs
+
+- [64 évaluations,729 fixtures](../results/experiments/20261228_world_d1_peer_extreme_age/REPORT.md). BTC AGE53,200 vs COUNT59,011,−24 correctes borne−8,736pp. AGE/REVERSE votes opposés 2924/2924 sur4 actifs récents, **zéro décision changée** (renversement=renommage sauf égalités) ; DIST et LAG plus pertinents. LTC LAG54,667 vs COUNT51,533 borne+.500 mais négative face à LAST et en2019. Pas de transport. **246 lots,8144 évaluations (87 H+1,159 autres),17786 candidats internes,968 précédents,1470 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
