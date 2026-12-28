@@ -4249,3 +4249,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Qualification de reconnexion OHLC H1](../results/experiments/20261228_h1_interval_graph_qualification/REPORT.md) : 16 SHA,7 776 mots/38 880 préfixes, parité JS/Python. 2018 1/1095 fermeture anticipée mais5642/8740 codes déphasés ; 0/182 dans chaque segment DEV, codes exact FIX8. Critère préalable non atteint, aucun fit ni label lu. **391 lots,15 632 évaluations (139 H1,252 J1/autres),3 001 rapports,5 373 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Identité du pair minoritaire J1](../results/experiments/20261228_world_d1_minority_identity_factor/REPORT.md) :72 évaluations,16 SHA,16/16 masques légaux,8/8 COUNT exact, UNIFORM zéro bascule. BTC FULL57,193 vsCOUNT59,011 (19R28H borne−3,290), FULL=MASK décisions sur4 cibles récentes, NLL distincte. LTC POOL53,090 vsCOUNT51,533 borne−.148, ROTATE53,199. Aucun gain robuste. **392 lots,15 704 évaluations (139 H1,253 J1/autres),3 001 rapports,5 373 historiques supplémentaires restant.** Réserve fermée.
