@@ -4174,3 +4174,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Inventaire historique supplémentaire 040](../research/glass_ceiling/historical_report_inventory_20261228/batch_040.md) : 20 textes lus intégralement SHA conformes. DEADLINE unique vs faisable, dominance ex æquo par rangs moyens, DUO alterné signe inverse exact mais frontière distincte, FORMCUBE palier3 alias centres, FORMCUBE-STOP échec causal, DIAGONAL-CORNERS champ à frontière fixe. **376 lots,14 680 évaluations,2 821 rapports,5 553 historiques supplémentaires restant.** Aucun nouveau fit ni réserve.
+
+
+- [Dominance robuste aux ex æquo J+1](../results/experiments/20261228_d1_dominance_tie_robust_clock/REPORT.md) : 54 évaluations, 16 807 fixtures (correction alphabet avant score), 1542 codes distincts, 457 fermetures retardées, replays exacts. ROBUST55,161 % en2019 bornes+1,909/+1,449 vsCOARSE/CLOCK mais −1,992 vsLAST ; 2020/21 51,163 vs57,362,158R197H borne−9,655. EXACT +14 raw mais BA56,767 <LAST. **377 lots,14 734 évaluations (135 H1,242 J1/autres),2 821 rapports,5 553 historiques supplémentaires restant.** Aucune promotion ni réserve.
