@@ -1211,6 +1211,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 28 décembre 2026 · Quotient du spectre signé
 - [8188 mots,14762 égalités](../research/glass_ceiling/20261228_horizon_spectrum_run_quotient/REPORT.md). Pour n8, JOINT(s,K,r)58/128 légaux,54,6875 % masse nominale impossible ; 128/1152 quadruplets avec rang B, multiplicité max6. Formule compositions exacte, distincte de fréquence marché. **207 lots/6602 ajustements,968 synthétiques précédents,1250 rapports** inchangés ; diagnostic séparé. Réserve fermée.
 
+- [20 autres rapports (positions 1201–1220)](../research/glass_ceiling/historical_report_review_20261227/batch_061.md) : BLINDSPOTLEDGER H1/D1 oracle et corrections exclusives, RELAYGATE zéro activation ; RANKBOOST/MUXBOOST XOR synthétique ≠ signal, INVENTORY/JOLTS éditions, événements et repli. **1270 rapports lus (50 reprise +1220 historiques),751 chemins restent ;207 lots/6602 ajustements,968 synthétiques précédents inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
