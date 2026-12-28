@@ -55,7 +55,7 @@ def run(roots):
     n=0
     for a,b,q,z in product(range(1,5),repeat=4):
         x=list(map(Fraction,(a,b,q)));s=Fraction(z);assert max(x)/min(x)==max(7*v for v in x)/min(7*v for v in x);pos=0 if s<min(x) else 2 if s>max(x) else 1;assert pos==(0 if 7*s<min(7*v for v in x) else 2 if 7*s>max(7*v for v in x) else 1);n+=1
-    rot=0
+    fixtures=int(n)
     stamp=lambda y,m:int(dt.datetime(y,m,1,tzinfo=dt.timezone.utc).timestamp())
     for lo,hi in [(2019,2020),(2020,2022)]:
         tr=valid[ts[valid+1]<stamp(lo,1)];te=valid[(ts[valid+1]>=stamp(lo,1))&(ts[valid+1]<stamp(hi,1))]
@@ -82,5 +82,5 @@ def run(roots):
 
             result=[dict(name=n,ba=ba(dec[j]==y),support=int(len(set(keys[j][tr]))),balanced_nll=ba(-np.log(np.where(y,probs[j],1-probs[j]))),vsLAST=cmp(dec[j],dec[0]),vsCOUNT=cmp(dec[j],dec[1]),vsLAGDISP=cmp(dec[j],dec[5]),vsLAGPOS=cmp(dec[j],dec[6]),vsLAGJOINT=cmp(dec[j],dec[7])) for j,n in enumerate(names)]
             out.append(dict(asset=asset,lo=lo,hi=hi,train=len(tr),test=len(te),classes=[int((y==k).sum()) for k in (0,1)],disp_vs_lag=int((dispersion[te]!=lagdisp[te]).sum()),pos_vs_lag=int((pos[te]!=lagpos[te]).sum()),joint_vs_lag=int((joint[te]!=lagjoint[te]).sum()),results=result))
-    return dict(fixtures=n,hashes=HASHES,trim=trim,windows=out)
+    return dict(fixtures=fixtures,hashes=HASHES,trim=trim,windows=out)
 if __name__=="__main__":print(json.dumps(run(sys.argv[1:]),sort_keys=True,indent=2))
