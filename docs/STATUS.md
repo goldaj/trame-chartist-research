@@ -4162,3 +4162,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Inventaire historique supplémentaire 039](../research/glass_ceiling/historical_report_inventory_20261228/batch_039.md) : 20 textes lus intégralement, SHA concordants. CAPACITY-ECHO et CROSSING-RESIDUE impossibles, CHORD-EQUIVALENCE alias, CONSENSUS-COLUMNS redondance ; CENTERED-RETURN témoin quatre impulsions/gaps, COUPEPHASE quatre départs vrais retards, CYCLE-PARITY nouvelle frontière à comptes fixes. **373 lots,14 596 évaluations,2 801 rapports,5 573 historiques supplémentaires restant.** Aucun nouveau fit ni réserve.
+
+
+- [Cycle de parité H+1](../results/experiments/20261228_h1_cycle_parity_grammar/REPORT.md) : 18 évaluations, 16 384 fixtures, 5 256 différences PARITY/UNION, deux replays exacts. PARITY 54,630/57,271 % vs LAST 55,108/56,913 %, −6/+5 réponses nettes, bornes −1,313/−0,582 pp. Contrôle UNION local second +0,232 pp, pas de transport ; aucun nouveau 60 %. **374 lots,14 614 évaluations (134 H1,240 J1/autres),2 801 rapports,5 573 supplémentaires restant.** Réserve fermée.
