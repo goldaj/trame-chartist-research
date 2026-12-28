@@ -4369,3 +4369,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Aire orientée rang prix-volume J1](../results/experiments/20261228_d1_rank_path_signed_area/REPORT.md) :42 évaluations,59 049 fixtures,47 510 aires non nulles,9/9 couples association/aire. 2017 AREA53,279 vsLAST46,597, bornes+2,409/+0,768/+2,814/+2,306 vsLAST/COUNT/ASSOC/LAG. 2019 AREA55,741 vs51,005, pas de borne positive vsLAST/LAG. 2020/21 AREA50,918 vs57,362,137R184H borne−10,304, aucune amélioration de jointure. Aucun transport. **419 lots,16 976 évaluations/replays (149 H1,270 J1/autres),3 221 rapports,5 153 restant.** Réserve fermée.
+
+
+- [Inventaire historique supplémentaire 061](../research/glass_ceiling/historical_report_inventory_20261228/batch_061.md) :20 textes ; Z.1 éditions et nomenclature, bornes de couverture, garde des options/DVOL/base, prime GBTC vs proxy d'excès, synchronisation actions. **419 lots,16 976 évaluations,3 241 rapports,5 133 historiques supplémentaires restant.** Aucun fit, réserve fermée.
