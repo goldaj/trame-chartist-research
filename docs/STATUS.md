@@ -1495,6 +1495,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [54 évaluations,62500 fixtures,375000 préfixes](../results/experiments/20261228_d1_dominant_move_removal_clock/REPORT.md). MAX212/186 fermetures/déclenchements, FIXED182, LAST-REMOVE139/83, UNIT91/0 (inversion stricte impossible par retrait ±1 unitaire). JOINT721/731 différent FIXED mais53,143 vs57,362,−41 nettes ; LENGTH56,204 −10 borne négative. Aucun transport. **267 lots,8961 évaluations (96 H+1,171 autres),17786 candidats internes,968 précédents,1630 rapports.** Réserve fermée.
 
+### 28 décembre 2026 · Relecture historique 080
+
+- [20 autres rapports (positions 1581–1600)](../research/glass_ceiling/historical_report_review_20261227/batch_080.md) : FINEROBUST rappel par classe et année, ORDERFIT/DAYORDERFIT identifiabilité≠direction et refit hors masque, THREEJUDGES juges redondants, ASYNCMINUTES absence≠zéro, CUBICDAY largeur/durée sans gain. **1650 rapports lus (50+1600),371 chemins restent ;267 lots/8961 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
