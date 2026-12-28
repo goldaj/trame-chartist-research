@@ -1663,6 +1663,11 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [122880 comparaisons exactes,504 fixtures](../research/glass_ceiling/20261228_d1_hamming_full_decision_support/REPORT.md). **LOCK50 distinct LAST durant6/6 fits**,1131–2065/4096 mots, fin2019 1625 dont585 vus/1040 non vus TRAIN,1206/2888 cas TRAIN associés ; marge min−13,437% sur2p−1. DIFF50 1885 dont1240 non vus. Contraste H1 alias intégral, J1 vrai changement mais pas gain démontré. **288 lots,9851 évaluations,1790 rapports inchangés.** Réserve fermée.
 
+
+### 28 décembre 2026 · Relecture historique 088
+
+- [20 autres rapports (positions 1741–1760)](../research/glass_ceiling/historical_report_review_20261227/batch_088.md) : **GRAMMARPICK/GRAMMARROUT et DISPUTE oracle≠routeur déjà identifié**, FACTORTOKEN/FACTORPHRASE guide bonne grammaire, GRAMMARSHIFT/NESTEDCHILD/NESTEDDAY anciens parseurs conditionnels, ECBREGISTER/PULSE garde calendaire, ECBPACE rappel≠surprise. **1810 rapports lus (50+1760),211 chemins restent ;288 lots/9851 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
