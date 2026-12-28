@@ -1216,6 +1216,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 28 décembre 2026 · Orientation J+1 par paires de contextes opposés
 - [48 ajustements](../results/experiments/20261228_d1_matched_orientation_pairs/REPORT.md),649 tables. PAIR2 inverse2015 LAST44,059→55,941 puis exact LAST5/5 ; phase1 inverse5/6 (récent42,638 vs57,362 borne−21,026). SUBSET=PAIR sur18/18. **Adjacence biaisée par identité y_t=x_{t+1} : vote persistant positif impossible quand x opposés**, preuve et0 votes+ dans six TRAIN. Aucun transport. **208 lots,6650 ajustements (72 H+1,136 autres),968 synthétiques précédents,1270 rapports**, réserve fermée.
 
+- [20 autres rapports (positions 1221–1240)](../research/glass_ceiling/historical_report_review_20261227/batch_062.md) : ORDERCALPARTS niveau vs forme du Brier, ERRORCOVSEAL moment non centré, BREATHBEAT budget d'alignement, SUFFIXINHERIT couverture≠gain, VOLMATURITYCLOCK lancement/droits, STORMDISPATCH heure du bulletin. **1290 rapports lus (50 reprise +1240 historiques),731 chemins restent ;208 lots/6650 ajustements,968 synthétiques précédents inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
