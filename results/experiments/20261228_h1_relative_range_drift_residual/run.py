@@ -89,13 +89,13 @@ def run(roots):
                 # SAMESIDE variants keep their parent mass and cannot flip its decision.
                 parent=X[1];co=np.array([np.bincount(parent[tr&(y==q)],minlength=8) for q in (0,1)])+4/8;co/=co.sum(axis=1)[:,None]
                 cond=counts.reshape(2,8,2).astype(float)
-                for k in range(8):
-                    a=(k//2)%2;b=k%2
+                for cell in range(8):
+                    a=(cell//2)%2;b=cell%2
                     if a!=b and j in (4,5,7):
                         allowed=a if j==4 else 0
-                        assert not cond[:,k,1-allowed].any()
-                        cond[:,k,allowed]+=4
-                    else:cond[:,k,:]+=2
+                        assert not cond[:,cell,1-allowed].any()
+                        cond[:,cell,allowed]+=4
+                    else:cond[:,cell,:]+=2
                 cond/=cond.sum(axis=2)[:,:,None]
                 f=(co[:,:,None]*cond).reshape(2,16)
                 pr=f[1,x[te]]/(f[0,x[te]]+f[1,x[te]])
