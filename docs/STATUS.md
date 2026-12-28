@@ -3930,3 +3930,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [Horloges écart/corps monde J+1](../results/experiments/20261228_world_d1_peer_gap_body_interleaved_clocks/REPORT.md) : 80 évaluations, BTC ASYNC 50,713 % vs COUNT 59,011 %, −60 décisions nettes ; 652/731 tokens distincts de FIX4. Pas de promotion. **313 lots, 11 129 évaluations.** Répartition : 112 H+1, 201 J+1/autres ; 2 041 rapports relus.
 
 - [Relecture étendue lot 002](../research/glass_ceiling/historical_report_inventory_20261228/batch_002.md) : 40/6 353 rapports supplémentaires, 2 061 cumulés ; GAPDAY antécédent factorisation écart/corps, LEDGER50 déduplication déjà pratiquée, GRAFT résolution/émission. 313 lots / 11 129 évaluations inchangés.
+
+- [Fiabilité préquentielle monde](../results/experiments/20261228_world_d1_peer_causal_reliability/REPORT.md) : 80 évaluations, BTC LAG30 59,954 % vs COUNT apparié raccourci 57,901 %, +14 nettes, borne −0,007 point, 2019 négatif. W30 50,906 %. COUNT complet 59,011 % nécessite contrôle exact. Aucun 60 % confirmé. **314 lots, 11 209 évaluations (112 H1, 202 autres), 2 061 rapports.**

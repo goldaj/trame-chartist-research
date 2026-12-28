@@ -1,0 +1,12 @@
+# Fiabilité préquentielle directionnelle des pairs
+
+[Protocole avant calcul](https://github.com/goldaj/trame-chartist-research/blob/a2ccf9466e23af631b2a3da2b5d21e40b7bf279f/results/experiments/20261228_world_d1_peer_causal_reliability/PROTOCOL.md). 80 évaluations, 8 704 contrôles synthétiques, 16 SHA natifs, 272/637 TRAIN et 365/731 DEV, aucun accès après 2021. Les votes W/BEST utilisent à chaque origine seulement les labels résolus ; STATIC est un témoin supervisé ajusté sur TRAIN, non un signal évalué hors TRAIN pendant son ajustement. Pas de publication de poids ni de décisions par origine.
+
+| Cible (2020–21) | LAST | COUNT | W30 | ROT30 | W90 | BEST90 | LAG30 | STATIC |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| BTC | 57.362 % | 57.901 % | 50.906 % | 50.241 % | 49.524 % | 50.799 % | 59.954 % | 57.052 % |
+| ETH | 55.271 % | 55.506 % | 52.398 % | 52.784 % | 55.838 % | 53.503 % | 55.948 % | 55.506 % |
+| XRP | 56.684 % | 57.538 % | 55.417 % | 55.753 % | 57.169 % | 57.332 % | 54.812 % | 57.538 % |
+| LTC | 53.245 % | 51.533 % | 50.420 % | 53.652 % | 52.890 % | 52.813 % | 52.243 % | 51.533 % |
+
+**BTC LAG30 : 59,954 %** contre COUNT apparié 57,901 %, +2,053 points, 41 réparations / 27 dommages (+14 correctes, 68 décisions changées), borne unilatérale descriptive −0,007 point. Contre LAST 57,362 %, +22 correctes nettes, borne +0,862 point. Score brut 59,918 % vs COUNT 58,003 %. Ce point est proche de 60 %, mais ne franchit pas le seuil et ne démontre pas de gain contre COUNT. En 2019, LAG30 51,474 % vs COUNT 51,968 % : aucun transfert. Le témoin **COUNT sur le TRAIN plus complet du lot précédent atteint 59,011 %** sur les mêmes 731 dates, comparaison directe appariée non effectuée dans ce lot ; ne pas créditer l'écart contre un COUNT raccourci sans audit. Si le signal retardé semblait intéressant, le vote contemporain W30 (50,906 %) et la rotation (50,241 %) sont nettement inférieurs au socle et W90/BEST90 également. LAG30 est un témoin préinscrit, pas une découverte causale de la fiabilité contemporaine. LAG30 et W30 diffèrent sur 406/731 votes, pas 406 décisions. LTC ROT30 surpasse ponctuellement COUNT faible, mais pas de preuve face à LAST. Aucun 60 % confirmé, aucune promotion. Résultats complets [metrics.json](metrics.json). Prochaine vérification : comparaison appariée au COUNT complet et décomposition du gain LAG30 en consensus retardé non pondéré et poids retardés, avec même budget et sans retuner le test.
