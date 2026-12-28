@@ -1,0 +1,166 @@
+{
+  "snapshot": "2e8db81b333f3fc7afa33aa2eb24cf7d0d4778a4",
+  "reviewed": [
+    {
+      "position": 1261,
+      "path": "results/experiments/20261209_s3r_d1_fimausage/REPORT.md",
+      "blob": "79f783f501b05bd032a0587bbe164e1044364e63",
+      "read_complete": true,
+      "conclusion": "FIMAUSAGE : disponibilité annoncée, première ligne distinguée, encours mercredi et moyenne hebdomadaire sont quatre informations différentes ; zéro arrondi ne prouve pas l'absence de transaction.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1262,
+      "path": "results/experiments/20261209_s3r_d1_phaseinherit/REPORT.md",
+      "blob": "553861bbdb7573ea87c2beb0c783db570c686484",
+      "read_complete": true,
+      "conclusion": "PHASEINHERIT : choisir rotation sur deux anciens jours, appliquer au plus récent sans lire celui-ci dans le choix ; décalage opposé et fixe n'établissent aucun avantage spécifique.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1263,
+      "path": "results/experiments/20261209_s3r_d1_stumpphrase/REPORT.md",
+      "blob": "a3d1e79e6f38676dd421414fe604a79e37f46dc8",
+      "read_complete": true,
+      "conclusion": "STUMPPHRASE : quatre souches contre Ridge à représentation identique et inventaire trié ; échec du micro-modèle, pas réfutation de toute architecture non bayésienne.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1264,
+      "path": "results/experiments/20261209_s3r_exotic_priorpartition/REPORT.md",
+      "blob": "a921d8b6b84032708f6dc30356c49e0ac07f210b",
+      "read_complete": true,
+      "conclusion": "PRIORPARTITION : décomposition exacte Brier contre prévalence figée = covariance des moyennes mensuelles + covariance intra-mois − coût du carré ; gain de calibration ne prouve pas discrimination, pas décomposition log-loss.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1265,
+      "path": "results/experiments/20261209_s3r_exotic_rankpartition/REPORT.md",
+      "blob": "2fc43aaf777ad861884e08ea5b48ddc44154fcad",
+      "read_complete": true,
+      "conclusion": "RANKPARTITION : AUROC intra-mois invariant à intercept constant du mois ; rangs discriminent mieux que corps/mèches sur TRAIN hors pli, mais AUROC ne signifie pas BA au seuil ni validation indépendante.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1266,
+      "path": "results/experiments/20261209_s3r_exotic_priorshift/REPORT.md",
+      "blob": "3bf86395223ea989316016f44a75414230d1fc12",
+      "read_complete": true,
+      "conclusion": "PRIORSHIFT : feedback de calibration calculé uniquement après clôture, fenêtre courante et retardée ; Brier baisse descriptivement mais direction ne progresse pas. Fallback commun.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1267,
+      "path": "results/experiments/20261209_s3r_exotic_fimaclock/REPORT.md",
+      "blob": "ca28d53f6afd6953fba9eb4058e2e6538c99a101",
+      "read_complete": true,
+      "conclusion": "FIMACLOCK : annonces conjointes et disponibilité distincte de l'usage, actif repo différent de reverse repo passif, publication jeudi distincte d'arrêté mercredi ; première réception non mesurée.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1268,
+      "path": "results/experiments/20261209_s3r_d1_fuzzymemory/REPORT.md",
+      "blob": "385d4f038c71f406ee68c3e7b7388c83eff292de",
+      "read_complete": true,
+      "conclusion": "FUZZYMEMORY : analogues Hamming avec résidus passés, contrôle inventaire et récence ; voisins différents mais pas d'attribution de direction à l'ordre, pas d'analogue exact.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1269,
+      "path": "results/experiments/20261209_s3r_d1_fuzzymatched/REPORT.md",
+      "blob": "9899c0f79334b72211e1e54c558fd5b03ba46f2a",
+      "read_complete": true,
+      "conclusion": "FUZZYMATCHED : mêmes effectifs par tranche d'âge pour contrôle sans forme, espérance ou unique tirage ; même candidat et mêmes dates, pas réplication indépendante.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1270,
+      "path": "results/experiments/20261209_s3r_d1_venuelexicon/REPORT.md",
+      "blob": "c78ab24390fe8ed96a66eaf2a837ce0cbaeef77d",
+      "read_complete": true,
+      "conclusion": "VENUELEXICON : transfert syntaxique Bitstamp–Binance sur mêmes origines distinct de transfert directionnel ; marges seules devant. Sources non requalifiées.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1271,
+      "path": "results/experiments/20261209_s3r_d1_switchear/REPORT.md",
+      "blob": "116a8206b0472ebdfe0953aa7809469147c9210c",
+      "read_complete": true,
+      "conclusion": "SWITCHEAR : canal le moins changeant du préfixe choisi avant suffixe ; route réellement variable mais pas de gain, une règle déterministe testée, pas tout routage appris.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1272,
+      "path": "results/experiments/20261208_s3r_exotic_portfoliobudget/REPORT.md",
+      "blob": "9d24fb9a22562292707d1274e16826feb09ec74a",
+      "read_complete": true,
+      "conclusion": "PORTFOLIOBUDGET H1 : sélectionner avant MONITOR par log-loss et pénalité de redondance ne sélectionne pas nécessairement meilleure direction ; pénalités ne changent pas le choix, pas effet causal isolé.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1273,
+      "path": "results/experiments/20261209_s3r_exotic_venueglyph/REPORT.md",
+      "blob": "b0e9e6f841e93cc61b2854a293c7e9ff52788136",
+      "read_complete": true,
+      "conclusion": "VENUEGLYPH : accord des signes entre places distinct de non-neutralité et rotation ; même support indispensable, rotation n'est pas nouvelle cote indépendante. Sources non requalifiées.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1274,
+      "path": "results/experiments/20261208_s3r_exotic_copyedit/REPORT.md",
+      "blob": "c3dd26e5d8aac0233c37d74fdcca6de5a4ab4656",
+      "read_complete": true,
+      "conclusion": "COPYEDIT : effacement seulement dans représentation observable à pivot faible ; témoin alternances sans filtre et coût déplacé ; pas d'attribution au pivot.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1275,
+      "path": "results/experiments/20261209_s3r_exotic_anchordialect/REPORT.md",
+      "blob": "f0280e69a6ed2f3e1c482a2e3088e728a4f461f4",
+      "read_complete": true,
+      "conclusion": "ANCHORDIALECT : ancre fixée dans préfixe et transformation du suffixe ; rotation de fragments est contrôle en fenêtre achevée, non un parseur en temps réel.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1276,
+      "path": "results/experiments/20261208_s3r_d1_portfoliobudget/REPORT.md",
+      "blob": "4c5d43b9c92dc446ae67200526eb85149c8351f8",
+      "read_complete": true,
+      "conclusion": "PORTFOLIOBUDGET D1 : sélection avant MONITOR puis embargo et coefficients gelés ; aucune resélection du meilleur singleton après coup ; pénalité sans effet.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1277,
+      "path": "results/experiments/20261208_s3r_d1_petrocrown/REPORT.md",
+      "blob": "654eb0b9b2595899dfcc9a6ba75a21f50323d5cb",
+      "read_complete": true,
+      "conclusion": "PETROCROWN : révisions en cours de mois, date d'annonce≠effet ; cellule mensuelle rétrospective ne représente pas montant connu à chaque origine ; conversion gouvernementale ≠ intervention de politique monétaire.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1278,
+      "path": "results/experiments/20261208_s3r_d1_crownflip/REPORT.md",
+      "blob": "5a7ca85c44d27624d42865dee943dc4aef876bd6",
+      "read_complete": true,
+      "conclusion": "CROWNFLIP : annonces successives neutres puis ventes ne sont pas événements de transition indépendants ; date de fin explicite, non-couverture n'est pas flux nul ; calendrier Oslo et changement d'heure.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1279,
+      "path": "results/experiments/20261209_s3r_d1_parleyclose/REPORT.md",
+      "blob": "cbf96c4672e8f40852ac64bf3289257326b395f0",
+      "read_complete": true,
+      "conclusion": "PARLEYCLOSE : aucune ouverture / ouvert censuré / fermé doivent rester distincts ; comparer inversion de seule règle de frontières en conservant le contenu ; pas d'attribution établie.",
+      "source_status": "lecture documentaire uniquement"
+    },
+    {
+      "position": 1280,
+      "path": "results/experiments/20261208_s3r_exotic_cutstability/REPORT.md",
+      "blob": "7033129349882ff8ce74b9a73ce3f155c9199637",
+      "read_complete": true,
+      "conclusion": "CUTSTABILITY : accord discret sous trois phases contre proximité continue et permutation ; meilleure calibration descriptive ne signifie pas gain de direction ni preuve d'effet de l'accord.",
+      "source_status": "lecture documentaire uniquement"
+    }
+  ],
+  "remaining": 691
+}
