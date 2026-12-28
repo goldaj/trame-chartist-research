@@ -4333,3 +4333,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Transport H1 des rangs disjoints](../results/experiments/20261228_h1_disjoint_return_rank_transport/REPORT.md) :18 évaluations,16 SHA,1250 fixtures parité JS/Python. 8751 TRAIN/1455+1455 DEV ; COUNT-LAST55,480/57,534 vs LAST54,903/57,119, bornes+.026/−.145pp,34/38 bascules. JOINT54,579/57,127 sous COUNT-LAST,4 bras exact LAST. Aucun transport du nouvel ordre. **410 lots,16 662 évaluations (145 H1,265 J1/autres),3 161 rapports,5 213 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Birapport projectif J1](../results/experiments/20261228_d1_projective_quartet/REPORT.md) :36 évaluations,625 fixtures,75/75 ordres faibles,COARSE alias de l'ordre,9/12 codes fins synthétiques atteints. 2017 COARSE54,322 vs LAST46,597,bornes+3,299/+0,356/+3,349 vs LAST/ORDER/LAG. 2020/21 COARSE55,150 vs LAST57,362 borne−4,334 ; FINE52,554 et JOINT50,899. Aucun transport. **411 lots,16 698 évaluations (145 H1,266 J1/autres),3 161 rapports,5 213 historiques supplémentaires restant.** Réserve fermée.
