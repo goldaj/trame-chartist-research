@@ -1,0 +1,7 @@
+# Préenregistrement : diagnostic de multiplicité du spectre H+1
+
+Le [spectre des signes H+1](../../../results/experiments/20261228_h1_horizon_sign_spectrum_transport/REPORT.md) a montré des gains nominaux dans ses deux fenêtres déjà explorées sans borne positive. Vérifier si le meilleur gain **minimum des deux fenêtres** parmi sept bras paraît surprenant sous un témoin conjoint de fluctuations symétriques par bloc. C'est un diagnostic conditionnel au menu et à un nul hypothétique, non une nouvelle validation, non une règle de sélection.
+
+- Rejouer exactement les 8 fits du lot publié sur les mêmes archives et mêmes paramètres. Vérifier support et delta JOINT aux valeurs publiées. Aucune modification du modèle ou recherche de seuil/bras. 
+- Différence d'indicatrice correcte versus LAST, pondération BA .5/n_classe. Agréger par blocs disjoints de 24 et 168 heures à partir du premier cas de chaque fenêtre, dernier bloc partiel conservé, 10 000 tirages de signes uniformes indépendants par bloc et fenêtre, mêmes signes pour les sept bras d'une fenêtre. Pas de recentrage ni prétention d'exchangeabilité réelle. Calculer maximum sur bras du min des deux gains ; queue empirique, médiane, 95e centile. Contrôler identité de somme et duplication d'une colonne. Les vecteurs par origine restent privés.
+- Un CPU <60s, données pré-2022, pas de nouveau backtest compté, publication agrégats seulement. Réserve fermée. Comparer à l'observé sans p-value universelle ni modification de seuil.
