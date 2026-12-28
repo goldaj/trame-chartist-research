@@ -1331,6 +1331,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 1381–1400)](../research/glass_ceiling/historical_report_review_20261227/batch_070.md) : DIALECTSWITCH distribution des alphabets et rétroaction, CERTAINTYCLAUSE certitude syntaxique, CESRESTOREDSUPPORT latest sorti≠dernier validé, JOBFLOWRESOLUTION taux arrondis vs effectifs, WORDDIFFUSION gain sur faible témoin, BARRIERBOUNDS limites intrabar. **1450 rapports lus (50+1400),571 chemins restent ;243 lots/7962 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
 
+### 28 décembre 2026 · Contrôle des corrélations des pairs à masque identique
+
+- [64 évaluations](../results/experiments/20261228_world_d1_directed_lag_matched_activation/REPORT.md),6561 fixtures,80 scores témoins reproduits. BTC MATCH-R 51,469 vs COUNT59,011,−53 nettes, borne-11,469 pp. LEAD/REVERSE diffèrent731/731 par parité des masques disjoints, LEAD/MATCH-R 293/731 ; 135 jours sans activation. ETH MATCH-R57,510 vs55,506 borne−0,413, ne se transporte pas depuis2019. **244 lots,8026 évaluations (87 H+1,157 autres),17786 candidats internes,968 précédents,1450 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
