@@ -1249,6 +1249,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Vote des ratios étendue-volume des pairs](../results/experiments/20261228_world_d1_peer_range_volume_ratio/REPORT.md) : 64 ajustements,4096 fixtures. BTC RATIO53,799 en2019 vs COUNT51,968 borne négative, puis54,145 vs59,011,−36 nettes borne−7,921 pp. ALIGN53,284, VOLUME57,488. 523/731 votes discordants vs LAG, aucun transport. **220 lots,7130 ajustements (76 H+1,144 autres),968 synthétiques précédents,1330 rapports lus.** Réserve fermée.
 
+- [Identifiabilité du rapport étendue-volume](../research/glass_ceiling/20261228_range_volume_ratio_pairing_identity/REPORT.md) : 12 870 histogrammes/115830 comparaisons et invariances,2508/18225 groupes ambigus à marges complètes et paire actuelle fixées, 8/8 cellules R,V,Q réalisables. Contre-exemple médiane rapport2 vs1,5. Diagnostic synthétique, pas de gain marché ; **220 lots/7130 ajustements,1330 rapports lus** inchangés.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
