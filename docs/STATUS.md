@@ -4255,3 +4255,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Inventaire historique supplémentaire 050](../research/glass_ceiling/historical_report_inventory_20261228/batch_050.md) : 20 textes, M1 2012 pauvreté d'impulsions et provenance zéro, MIDNIGHT horloge UTC, alias MEDIANMINOR, MEDNON effet fit hors coupe, MULTIMETRIC calibration≠direction. **392 lots,15 704 évaluations,3 021 rapports,5 353 historiques supplémentaires restant.** Aucun fit, réserve fermée.
+
+
+- [Retour S3 H1](../results/experiments/20261228_h1_noncommuting_return_clock/REPORT.md) :16 évaluations,16 SHA,6561 mots/52488 préfixes parité JS/Python. 1854 clôtures dont954 anticipées ; S3 54,372/56,190 vs LAST55,058/56,932 (28R39H/31R42H, bornes−1,633/−1,501). ABEL +4/+2 et CLOCK-LAG +4 second, bornes négatives. **393 lots,15 720 évaluations (140 H1,253 J1/autres),3 021 rapports,5 353 historiques supplémentaires restant.** Réserve fermée.
