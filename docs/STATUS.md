@@ -4303,3 +4303,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Inventaire historique supplémentaire 054](../research/glass_ceiling/historical_report_inventory_20261228/batch_054.md) : 20 textes ; placebo à marge appariée, rang conjoint ≥ produit des rangs, horloges et dénominateurs macro distincts, âge grossier redondant des quarts. **403 lots,16 294 évaluations,3 101 rapports,5 273 historiques supplémentaires restant.** Aucun fit, réserve fermée.
+
+
+- [Transport analogues H1](../results/experiments/20261228_h1_disjoint_analogue_transport/REPORT.md) :32 évaluations (30 nouveaux bras +2 replays de contrôle),16 SHA,1 048 576 fixtures et7/7 décomptes exacts JS/Python. 8739 TRAIN/1443+1443 DEV, LAST55,099/56,902, anciens55,058/56,932 reproduits sur ancien support. Les cinq votes exact LAST malgré centaines d'émissions différentes ; MIN-NEAREST55,217 première borne−.140. Aucun transfert. **404 lots,16 326 évaluations (143 H1,261 J1/autres),3 101 rapports,5 273 historiques supplémentaires restant.** Réserve fermée.
