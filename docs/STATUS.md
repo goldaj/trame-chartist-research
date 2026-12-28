@@ -1695,6 +1695,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 1801–1820)](../research/glass_ceiling/historical_report_review_20261227/batch_091.md) : **COMMONMISS/COLDVOTE/MULTIGATE anciens oracles et routeurs sans gain**, ISLANDFLOOD activation minime, BENDTIME fixture ≠ prédiction, SUPPLYMAP/CLOCK/VINTAGE heure réelle et révision, TAPELOT28 garde budgétaire finale. Sources restreintes lues documentaire seulement, aucune collecte. **1870 rapports lus (50+1820),151 chemins restent ;292 lots/10069 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
 
+- [Dialecte partagé de trajectoires monde](../results/experiments/20261228_world_d1_trajectory_dialect_pooling/REPORT.md) : 96 évaluations,4096 fixtures/28672 contrôles,16 BA NATIVE reproduites. **BTC TRAJ support227→405, inconnus129→74, BA53,293→51,785** POOLMASS; DAY inconnus104→46 mais53,195→52,533. ROTMATCH55,287 vsCOUNT59,011−15 nettes. ETH ROTMATCH56,820 vsNATIVE52,496 borne+1,666 mais COUNT55,506 borne−1,533 et 2019 LAST supérieur. PEERALL/PEERMASS scores agrégés identiques, pas certificat vecteurs. Pas de transport. **293 lots,10165 évaluations (104 H+1,189 autres),17786 candidats internes,968 précédents,1870 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
