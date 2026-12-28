@@ -4321,3 +4321,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Inventaire historique supplémentaire 056](../research/glass_ceiling/historical_report_inventory_20261228/batch_056.md) : 20 textes ; jambes FX synchrones, base de variation par édition, révision distincte du choc, extrêmes non synchrones bornés, chemin du numéraire et granularité. **407 lots,16 566 évaluations,3 141 rapports,5 233 historiques supplémentaires restant.** Aucun fit, réserve fermée.
+
+
+- [Rang des rendements disjoints J1](../results/experiments/20261228_d1_disjoint_return_rank/REPORT.md) :54 évaluations,1 250 fixtures d'échelle/inversion,610 égalités. 2015 JOINT54,246 vs LAST44,059, borne+3,856 mais négative vs COUNT-LAST/FIRST-RANK. 2020/21 JOINT51,769 vs LAST57,362,173R/206H, borne−10,856 ; NEAR exact LAST. Aucun transport. **408 lots,16 620 évaluations (144 H1,264 J1/autres),3 141 rapports,5 233 historiques supplémentaires restant.** Réserve fermée.
