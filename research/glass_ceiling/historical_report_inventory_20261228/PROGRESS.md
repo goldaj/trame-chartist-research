@@ -13,3 +13,5 @@
 28 décembre 10 h 12 : [lot 006](batch_006.md), 120/6 353 relus, 6 233 restant, un synthétique dans ce lot, aucun écart ni exclusion. Total 2 141 rapports. Pas de nouvelle simulation.
 
 28 décembre 10 h 25 : [lot 007](batch_007.md), 140/6 353 relus, 6 213 restant, aucun écart ni exclusion. Total 2 161 rapports. Pas de nouvelle simulation.
+
+28 décembre 10 h 40 : [lot 008](batch_008.md), 160/6 353 relus, 6 193 restant, aucun écart ni exclusion. Total 2 181 rapports. Pas de nouvelle simulation.
