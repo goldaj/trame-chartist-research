@@ -1,0 +1,9 @@
+# Alphabet ordinal légal : une correction distributive, pas directionnelle
+
+[Protocole avant calcul](PROTOCOL.md) · [Code](run.js) · [Agrégats](metrics.json) · [Gel](https://github.com/goldaj/trame-chartist-research/commit/0d31e953aa080d9934be716b6e6e628a16990995)
+
+Pour le rang signé et le rang absolu du même rendement terminal, chaque régime (positif, négatif, nul) admet respectivement 25, 25, 10 couples après trois comparaisons. Leur union contient **37 couples, 74 codes avec le dernier signe quotidien**, contre 98 nominaux. Les 24 autres codes sont impossibles, soit 24,490 % de la masse symétrique nominale. L'énumération indépendante des 2 401 quadruplets de rapports reproduit exactement l'ensemble abstrait. Les cinq catégories par signe et la construction du prix intermédiaire établissent la complétude pour des prix positifs, pas la fréquence de réalisation sur le marché. 29 codes sont effectivement observés en TRAIN dans les six fenêtres, et tous les cas de marché sont légaux.
+
+24 évaluations, dont **12/12 BA de référence reproduites exactement** (LAST et JOINT nominal). Lissage uniformément légal et réparti par régime changent les probabilités dans respectivement 2534/2557 et 2503/2557 origines DEV, sans **aucune bascule de décision** par rapport au JOINT nominal dans les six fenêtres. Ainsi, 2020/21 : NOMINAL, LEGAL et REGIME-MASS 51,769 % chacun, LAST 57,362 %. Les trois conservent 173 réparations, 206 dégradations et borne −10,856 pp contre LAST. NLL descriptive 0,6990766 nominal, 0,6990722 légal, 0,6990767 masse par régime.
+
+L'élimination des impossibles est mathématiquement correcte mais ne résout pas la dégradation de cette grammaire. Le petit gain en perte logarithmique n'est pas une amélioration directionnelle ni une calibration confirmée. Pas de nouvelle optimisation de la masse ni des rangs sur le même support. Réserve fermée, aucune promotion.
