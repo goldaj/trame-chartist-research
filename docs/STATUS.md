@@ -1313,6 +1313,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Audit routeur pairs vs COUNT complet apparié](../research/glass_ceiling/20261228_world_peer_router_vs_full_count/REPORT.md) :88 scores reproduits,40 rejeux diagnostiques. BTC AGREE58,434 vs COUNT complet59,011,7R/11H,−4 nettes, borne−1,505 ; oracle des deux **59,988 %** non causal, insuffisant même avec réponses connues à ce menu. Écart récent vs témoin faible ne survit pas. Aucun nouveau backtest ; **238 lots,7754 évaluations,17786 candidats internes,968 précédents,1410 rapports inchangés.** Réserve fermée.
 
+- [Grammaire translation/déformation de l'enveloppe J+1](../results/experiments/20261228_d1_envelope_deformation_parser/REPORT.md) :54 évaluations,15625 fixtures/93750 préfixes,36 affine/réflexion. 156/183/165 fermetures DYN/FIXED/LAGLOW,662/731 tokens différents. JOINT49,539 vs LAST57,362 (−49 nettes), COUNT53,630 ; NET53,020 vs46,597 en2017 (borne+1,964) puis49,748 récent, pas transport. **239 lots,7808 évaluations (85 H+1,154 autres),17786 candidats internes,968 précédents,1410 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.

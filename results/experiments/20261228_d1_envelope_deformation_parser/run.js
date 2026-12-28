@@ -1,0 +1,26 @@
+function run(raw){
+const A=(x,m)=>{if(!x)throw Error(m)};let h=0xcbf29ce484222325n;for(let i=0;i<raw.length;i++)h=((h^BigInt(raw.charCodeAt(i)))*0x100000001b3n)&0xffffffffffffffffn;A(h.toString(16)==="8bc16902c74ab2e0","hash");
+const rows=raw.trimEnd().split("\n").slice(1).map(l=>{let a=l.split(",");return {d:Date.parse(a[0].replace(" ","T")),o:+a[1],h:+a[2],l:+a[3],c:+a[4],v:+a[5]}});A(rows.length===3653&&rows[0].d===Date.UTC(2012,0,1)&&rows.at(-1).d===Date.UTC(2021,11,31),"dates");A(rows.every((r,i)=>Number.isFinite(r.v)&&r.v>=0&&r.l>0&&r.l<=Math.min(r.o,r.c)&&Math.max(r.o,r.c)<=r.h&&(!i||r.d-rows[i-1].d===86400000)),"grid");
+
+const sum=a=>a.reduce((x,y)=>x+y,0);function rng(seed){return()=>{seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return(seed>>>0)/4294967296}}
+
+let opp=[1,0,3,2],reflect=[1,0,2,3,4];function sym(h,l){if(h===0||l===0)return 4;return h>0?(l>0?0:2):(l>0?3:1)}
+function parse(seq,mode){let start=-1,n=0,up=0,down=0,last=null;let states=[],tokens=[];
+ for(let i=0;i<seq.length;i++){let x=seq[i];if(n===0)start=x;n++;up+=+(x===0);down+=+(x===1);
+ let flag=mode==="fixed"?n===4:n>=8||(n>=2&&(start===4?x!==4:x===opp[start]));
+ if(flag){last={i,start,end:x,net:Math.sign(up-down),up,down,n};tokens.push(last);start=-1;n=up=down=0}states.push(last)}return{states,tokens}}
+let fixtures=0;for(let j=0;j<5**6;j++){let q=j,a=[];for(let i=0;i<6;i++){a.push(q%5);q=Math.floor(q/5)}let x=parse(a,"dyn").tokens,y=parse(a.map(k=>reflect[k]),"dyn").tokens;
+ for(let i=1;i<=6;i++)A(JSON.stringify(parse(a.slice(0,i),"dyn").tokens)===JSON.stringify(x.filter(t=>t.i<i)),"prefix");
+ A(x.length===y.length&&x.every((z,i)=>z.i===y[i].i&&reflect[z.start]===y[i].start&&reflect[z.end]===y[i].end&&z.net===-y[i].net&&z.up===y[i].down&&z.down===y[i].up),"reflection");fixtures++}
+let affineChecks=0;for(let h=0;h<3;h++)for(let l=0;l<=h;l++)for(let h2=0;h2<3;h2++)for(let l2=0;l2<=h2;l2++){let a=sym(h2-h,l2-l);A(sym((2*h2+7)-(2*h+7),(2*l2+7)-(2*l+7))===a,"affine");A(sym(l-l2,h-h2)===reflect[a],"reflect OHLC");affineChecks++}
+A(parse(Array(8).fill(0),"dyn").tokens[0].n===8,"cap");A(parse([4,0],"dyn").tokens[0].n===2,"neutral");A(parse([0],"dyn").tokens.length===0,"no flush");
+let x=[],z=[];for(let t=2;t<rows.length;t++){let h=rows[t].h-rows[t-1].h,l=rows[t].l-rows[t-1].l,ll=rows[t-1].l-rows[t-2].l;x.push(sym(h,l));z.push(sym(h,ll))}
+let ss=[parse(x,"dyn"),parse(x,"fixed"),parse(z,"dyn")];let cases=[];for(let t=10;t<rows.length-1;t++){let j=t-2,v=ss.map(s=>s.states[j]),last=+(rows[t].c>rows[t-1].c);A(v.every(s=>s&&s.i<=j),"warmup");let a=v[0],age=s=>j-s.i===0?0:j-s.i<=3?1:2,joint=s=>75*last+15*s.start+3*s.end+s.net+1,cnt=s=>27*last+9*Math.min(2,s.up)+3*Math.min(2,s.down)+s.net+1;
+ let k=[last,5*last+x[j],3*last+a.net+1,3*last+age(a),25*last+5*a.start+a.end,...v.map(joint),cnt(a)];cases.push({k,y:+(rows[t+1].c>rows[t].c),d:rows[t+1].d,close:v.map(s=>s.i===j),length:v.map(s=>s.n)})}
+let names=["LAST","SYMBOL","NET","AGE","TYPE","JOINT","FIXED","LAGLOW","COUNT"],sizes=[2,10,6,6,50,150,150,150,54];
+function fit(xs,j){let f=[0,1].map(y=>{let a=Array(sizes[j]).fill(4/sizes[j]);for(let x of xs)if(x.y===y)a[x.k[j]]++;let n=sum(a);return a.map(v=>v/n)});return f[1].map((v,i)=>v/(v+f[0][i]))}
+let out=[];for(let lo of [2015,2016,2017,2018,2019,2020]){let hi=lo===2020?2022:lo+1,tr=cases.filter(x=>x.d<Date.UTC(lo,0,1)),te=cases.filter(x=>x.d>=Date.UTC(lo,0,1)&&x.d<Date.UTC(hi,0,1));let probs=names.map((_,j)=>{let p=fit(tr,j);return te.map(x=>p[x.k[j]])}),y=te.map(x=>x.y),ix=y.map((_,i)=>i),dec=probs.map(p=>p.map(v=>+(v>.5)));let r=rng(20261228+lo);
+function ba(v,ii){let n=[0,0],k=[0,0];for(let i of ii){n[y[i]]++;k[y[i]]+=v[i]}return(k[0]/n[0]+k[1]/n[1])/2}
+let boots=Array.from({length:1000},()=>{let ii=[];while(ii.length<y.length){let k=Math.floor(r()*y.length);for(let z=0;z<30&&ii.length<y.length;z++)ii.push((k+z)%y.length)}return ii});
+let results=names.map((name,j)=>{let ok=dec[j].map((v,i)=>+(v===y[i]));function cmp(b){let diff=ok.map((v,i)=>v-+(dec[b][i]===y[i])),bt=boots.map(ii=>ba(diff,ii)).filter(Number.isFinite).sort((a,b)=>a-b);return {delta:ba(diff,ix),raw_delta:sum(diff)/diff.length,lower:bt[Math.floor(bt.length*.05)],repairs:[0,1].map(k=>diff.filter((v,i)=>v===1&&y[i]===k).length),harms:[0,1].map(k=>diff.filter((v,i)=>v===-1&&y[i]===k).length),flips:dec[j].filter((v,i)=>v!==dec[b][i]).length}}return {name,train:tr.length,support:new Set(tr.map(x=>x.k[j])).size,ba:ba(ok,ix),balanced_nll:ba(probs[j].map((p,i)=>-Math.log(y[i]?p:1-p)),ix),vsLast:cmp(0),vsFixed:cmp(6)}});out.push({lo,hi,n:y.length,joint_vs_fixed:te.filter(x=>x.k[5]!==x.k[6]).length,joint_vs_lag:te.filter(x=>x.k[5]!==x.k[7]).length,closures:[0,1,2].map(j=>te.filter(x=>x.close[j]).length),meanLengths:[0,1,2].map(j=>{let z=te.filter(x=>x.close[j]);return sum(z.map(x=>x.length[j]))/z.length}),classes:[0,1].map(k=>y.filter(v=>v===k).length),results})}return {fixtures,prefixChecks:fixtures*6,affineChecks,windows:out}}
+if(typeof require!=="undefined"&&require.main===module)console.log(JSON.stringify(run(require("fs").readFileSync(process.argv[2],"utf8")),null,2));
