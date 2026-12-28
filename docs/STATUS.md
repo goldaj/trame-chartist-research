@@ -4279,3 +4279,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Mèche multiplicative invariante à la réciprocité J1](../results/experiments/20261228_d1_reciprocal_wick_pooling/REPORT.md) :54 évaluations (30 replays exacts,24 nouvelles),525 fixtures,65 distinctes,27/27 codes légaux. 2020/21 9/731 codes nouveaux mais236 décisions LOG-JOINT vs JOINT par effet fit ; BA51,155 vs LAST57,362, borne−9,146. MIRROR-LOG-JOINT52,308 vs56,106 arithmétique borne−6,800, gain2017 non incrémental. **398 lots,15 966 évaluations (141 H1,257 J1/autres),3 041 rapports,5 333 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Inventaire historique supplémentaire 052](../research/glass_ceiling/historical_report_inventory_20261228/batch_052.md) : 20 textes, QUORUM-TREE décodeur ignore coupe, RETRO-SURROGATE ordre≠amplitude Brier, RING-REACH qualification, ROUTE-WARMUP état persistant malgré plafond, contrôles durée/masque. **398 lots,15 966 évaluations,3 061 rapports,5 313 historiques supplémentaires restant.** Aucun fit, réserve fermée.
