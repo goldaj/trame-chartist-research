@@ -1523,6 +1523,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 1621–1640)](../research/glass_ceiling/historical_report_review_20261227/batch_082.md) : ALIASCLOCK/ALIASLEGACY déduplication stricte, SEAMPENALTY pénalité induite redondance, NECKLACE/NECKLEX couverture et interaction phase, FRONTIER500 maximum et placebo partagé, CROWDCARRY/ROTATIONCROWD interaction quasi alias. **1690 rapports lus (50+1640),331 chemins restent ;269 lots/9089 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
 
+### 28 décembre 2026 · Vote multi-actifs des rangs prix pondérés volume
+
+- [64 évaluations,4096 fixtures](../results/experiments/20261228_world_d1_peer_volume_weighted_price_ranks/REPORT.md). BTC VOLUME53,388 vsCOUNT59,011−43 nettes, PRICE55,609/LAG56,351. Votes VOLUME≠PRICE/ROT/REVERSE/LAG169/120/219/370. ETH PRICE56,777/VOLUME56,722 +11 nettes chacun vsLAST55,271 mais bornes négatives; LTC REVERSE55,246 et DIFF54,301 gains vsCOUNT non robustes vsLAST53,245. Pas de transport. **270 lots,9153 évaluations (96 H+1,174 autres),17786 candidats internes,968 précédents,1690 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
