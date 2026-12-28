@@ -4300,3 +4300,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Dialecte unanimité monde J1 hors actif](../results/experiments/20261228_world_coarse_unanimity_dialect_transport/REPORT.md) :96 évaluations (32/32 BA replays,64 nouvelles),16 SHA,16 807 fixtures. BTC native60,524, EX57,096, MATCH58,045 vs son COUNT56,461 (+1,584pp borne+.656) mais vs native COUNT59,011 borne−4,115 ; pas de transport2019. LTC EX COUNT53,656 borne+.702 vs native, EX UNAN53,943 sans gain incrémental établi. **403 lots,16 294 évaluations (142 H1,261 J1/autres),3 081 rapports,5 293 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Inventaire historique supplémentaire 054](../research/glass_ceiling/historical_report_inventory_20261228/batch_054.md) : 20 textes ; placebo à marge appariée, rang conjoint ≥ produit des rangs, horloges et dénominateurs macro distincts, âge grossier redondant des quarts. **403 lots,16 294 évaluations,3 101 rapports,5 273 historiques supplémentaires restant.** Aucun fit, réserve fermée.
