@@ -1367,6 +1367,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [18 évaluations,15625 fixtures](../results/experiments/20261228_h1_signed_magnitude_rank_grammar/REPORT.md), parité synthétique J+1. 8741 TRAIN/2890 DEV; PAIR distinct NET484/386,ROT845/775 mais sept bras enrichis exactement LAST55,017/56,962. JOINT3 flips chaque fenêtre,+1/−1 nettes, bornes négatives. Pas de gain. **249 lots,8234 évaluations (89 H+1,160 autres),17786 candidats internes,968 précédents,1470 rapports.** Réserve fermée.
 
+### 28 décembre 2026 · Quantification avant frontière de rang
+
+- [Identité exacte](../research/glass_ceiling/20261228_rank_clock_quantization_identity/REPORT.md),28 scénarios,7 498 344 vérifications mot×seuil. Seuil20% impossible avec≤4 niveaux,10% avec≤5 ; m8 sous nul discret2,9712/0,3309% vs continu24,8605/9,5424. Trop quantifier avant frontière peut supprimer sa dynamique par construction. Conserver rangs avant émission, pas preuve de marché. **249 lots/8234 évaluations,1470 rapports inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
