@@ -1407,6 +1407,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [24 diagnostics TRAIN](../research/glass_ceiling/20261228_d1_partition_null_optimism_exact/REPORT.md),284 fixtures4096 permutations,6 scores lookup reproduits. AVRP max TRAIN80,829 vs nul exact80,123,97,666% gain vs LAST reproduit ; cellules≤5 2497/2888 et 93,478% du gain attendu. Nul proche ou supérieur dans anciennes fenêtres. H1 même mécanisme98,139%. Pas de nouvelle prévision. **254 lots/8426 évaluations,1510 rapports inchangés.** Réserve fermée.
 
+### 28 décembre 2026 · Transport H+1 de la persistance des pairs
+
+- [21 évaluations,256 fixtures](../results/experiments/20261228_h1_peer_persistence_transport/REPORT.md),1455 TRAIN/1455 DEV par actif BTC/LTC/ETH. ETH STEP54,604 vsCOUNT54,789/LAST55,407,−2 nettes borne−.895pp ; BTC STEP56,047 vsCOUNT55,833,+2 nettes borne−1,009 mais LAST57,119 ; aucun transport J1. **255 lots,8447 évaluations (92 H+1,163 autres),17786 candidats internes,968 précédents,1510 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
