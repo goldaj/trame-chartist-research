@@ -1,6 +1,6 @@
 # Protocole · Union des opportunités de réparation par dominance grossière multi-actifs
 
-Préenregistrement le 28/12/2026, après l'étude [dominance](../../../../results/experiments/20261228_world_d1_peer_dominance_tie_context/REPORT.md), avant calcul de la nouvelle partition. Cette réplication exploratoire ne constitue pas un nouveau test indépendant des scores déjà connus. Aucun réglage dérivé de DEV.
+Préenregistrement le 28/12/2026, après l'étude [dominance](../../../results/experiments/20261228_world_d1_peer_dominance_tie_context/REPORT.md), avant calcul de la nouvelle partition. Cette réplication exploratoire ne constitue pas un nouveau test indépendant des scores déjà connus. Aucun réglage dérivé de DEV.
 
 - Hypothèse : les erreurs du témoin COUNT corrigibles par OWN-COARSE et PEER-COARSE sont complémentaires plutôt que deux vues des mêmes origines ; l'union pourrait être une cible de diagnostic pour un futur sélecteur. L'oracle connaît la réponse, donc n'est jamais un prédicteur.
 - Rejouer exactement les 12 bras de la source, avec les mêmes 16 archives Bitstamp clôturées, mêmes SHA, 2018 TRAIN puis 2019 DEV, 2018–19 TRAIN puis 2020–21 DEV, les quatre actifs, même support. Ne rien ouvrir après 2021. Aucun nouvel ajustement, seuil ou donnée.

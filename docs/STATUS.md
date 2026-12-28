@@ -4189,3 +4189,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Inventaire historique supplémentaire 042](../research/glass_ceiling/historical_report_inventory_20261228/batch_042.md) : 20 textes lus intégralement, blobs épinglés et tailles conformes. MEDIANMINOR/MEDNON alias exacts de motifs fixes, LEAK-FAST maintien d’un pas, LOSS-SPLIT/NOREPLI ensembles des optima, LOOP-RESTART nécessite pile initiale, MESH densités égales mais origines distinctes. **379 lots,14 848 évaluations,2 861 rapports,5 513 historiques supplémentaires restant.** Aucun nouveau fit ni réserve.
+
+
+- [Union des opportunités dominance grossière](../research/glass_ceiling/20261228_world_coarse_dominance_union/REPORT.md) : **BTC J+1 2020–21 UNANIMITY 60,524 % exploratoire**, COUNT 59,011 %, 30R16H (46 modifications), +1,514 pp borne −0,163. En 2019 52,102 vs51,968, borne négative ; effet asymétrique par classe, pas indépendant. Union causale 58,165 %, oracle non causal 75,569 % (124R potentiels/128H si tout appliqué), sept corrections parfaites descriptives pour 60 %. 96 replays +16 compositions, deux sorties identiques. **380 lots,14 960 évaluations (136 H1,244 J1/autres),2 861 rapports,5 513 historiques supplémentaires restant.** Aucun 60 % confirmé, aucune promotion ni réserve.
