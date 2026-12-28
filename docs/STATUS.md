@@ -1359,6 +1359,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [18 évaluations](../results/experiments/20261228_h1_rank_dominance_sequential_clock/REPORT.md),10657 fixtures231192 préfixes; 8741 TRAIN/1445+1445 DEV. DYN20/DYN10/FIX8 196/184/180 puis192/183/180 fermetures. 7 bras enrichis exact LAST55,017/56,962 sur2890, JOINT20 +1/−3 nettes bornes négatives. Frontières distinctes, aucun gain. **247 lots,8162 évaluations (88 H+1,159 autres),17786 candidats internes,968 précédents,1470 rapports.** Réserve fermée.
 
+### 28 décembre 2026 · Horloge séquentielle de rang J+1
+
+- [54 évaluations,10657 fixtures231192 préfixes](../results/experiments/20261228_d1_rank_dominance_sequential_clock/REPORT.md). DYN20/10/FIX8 96/93/91 fermetures, DYN20 ≠ FIX8 280/731. DYN10 54,110 vs FIX8 50,841 mais LAST57,362,−5 nettes borne−6,030. DYN20 50,727 ; JOINT49,962. FIX8 57,018 en2018 vs LAST44,368 fragilisé par amorce t18, ne transporte pas. **248 lots,8216 évaluations (88 H+1,160 autres),17786 candidats internes,968 précédents,1470 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
