@@ -1511,6 +1511,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 1601–1620)](../research/glass_ceiling/historical_report_review_20261227/batch_081.md) : SWITCHBUDGET/FLIPFIRST/NEWSUPPORT oracle, quota, routeur unilatéral ; UNIONDEPTH enveloppe quasi alias ; CROSSTONGUE durée rotation non appariée ; TAPESHUT retrait canal, pas frontière ; SHAPEBIGRAM symbole≠sens. **1670 rapports lus (50+1620),351 chemins restent ;268 lots/9025 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
 
+### 28 décembre 2026 · Horloges ANY intercalées multi-actifs
+
+- [64 évaluations,46875 fixtures,281250 préfixes](../results/experiments/20261228_world_d1_peer_any_removal_clocks/REPORT.md),32 scores MAX/COUNT/FIX4/LAST reproduits. BTC ANY640 fermetures562 déclenchées vsMAX598/502, votes différents198/731, ANY55,070 vsMAX56,200/COUNT59,011−30 nettes. ETH56,308 vs55,506+6 borne−.973 ; LTC53,492 vs51,533+15 borne+.123 mais **zéro gain brut vsLAST53,245**, 16 réparations nettes baisse/16 dommages hausse. Pas de transport. **269 lots,9089 évaluations (96 H+1,173 autres),17786 candidats internes,968 précédents,1670 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
