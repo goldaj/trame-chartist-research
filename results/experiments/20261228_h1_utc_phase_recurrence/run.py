@@ -74,7 +74,7 @@ def run(roots):
     fx=fixture();rows=read(roots);ts=sorted(rows);cc=[rows[t][0] for t in ts];dd=[int(y>x) for x,y in zip(cc,cc[1:])];cases=[]
     for i in range(25,len(ts)-1):
         if ts[i+1]-ts[i-25]!=26*3600:continue
-        k=key(ts[i+1],dd[i-8:i],dd[i-25]);assert all(0<=v<s for v,s in zip(k,SIZES))
+        k=key(ts[i+1],dd[i-8:i],dd[i-24]);assert all(0<=v<s for v,s in zip(k,SIZES))
         cases.append((ts[i+1],dd[i],k))
     T=np.array([r[0] for r in cases]);y=np.array([r[1] for r in cases]);X=np.array([r[2] for r in cases]).T
     stamp=lambda a,b:int(dt.datetime(a,b,1,tzinfo=dt.timezone.utc).timestamp())
