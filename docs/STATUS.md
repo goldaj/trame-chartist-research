@@ -4387,3 +4387,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Leave-asset-out aire rang prix-volume J1](../results/experiments/20261228_world_area_leave_asset_out/REPORT.md) :120 évaluations dont40/40 BA natives,16 SHA,59049 fixtures/27 votes. LTC 2020/21 COUNT-AREA natif54,254 vsCOUNT51,533 borne+1,272 ; donneur BTC51,859 vsCOUNT54,109 borne−5,067 ; pool53,378 vs53,656 borne−1,905. ETH COUNT donneur XRP58,684 vs55,506 natif borne+1,508, mais 2019 négatif ; aire externe non supérieure. BTC pool AREA58,015 vsCOUNT58,719, pas de transport. **423 lots,17 308 évaluations/replays (150 H1,273 J1/autres),3 261 rapports,5 113 restant.** Réserve fermée.
+
+
+- [Chemin de rangs transversaux prix/activité](../results/experiments/20261228_world_cross_section_rank_path_area/REPORT.md) :64 évaluations,16 SHA,59049 fixtures (45240 aires non nulles),1944 vérifications permutation. XRP2019 ASSOC60,498 vsCOUNT56,689 borne+1,470 mais vsLAST58,100 borne−.917 ; 2020/21 ASSOC53,245 vsCOUNT57,538 borne−6,261. BTC COUNT59,011, AREA53,593, LAG55,272, JOINT50,713. Pas de transport, ni 60% BTC confirmé. **424 lots,17 372 évaluations/replays (150 H1,274 J1/autres),3 261 rapports,5 113 restant.** Réserve fermée.
