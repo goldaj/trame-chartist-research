@@ -4050,3 +4050,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [Transport méta-grammaire conditionnelle H+1](../results/experiments/20261228_h1_median_chord_conditional_switch/REPORT.md) :22 évaluations,16 SHA,2161 durées exactes. ROUTE267/260 fermetures182/163 strictes, AREA504/530 origines. ROUTE53,993/56,541 vsLAST55,058/56,932−16/−6 nettes, bornes−2,105/−1,658. MODE/LENGTH/FIX4 exact LAST ; aucun transfert. **344 lots,12 853 évaluations (123 H1,221 autres),2 441 rapports.**
 
 - [Inventaire étendu 022](../research/glass_ceiling/historical_report_inventory_20261228/batch_022.md) : 440/6 353 supplémentaires, 5 913 restants, total 2 461 relus. GRAMMARBRAID et FOLDBACK antécédents précis ; aucun nouveau backtest.
+
+- [Transport monde aire/corde](../results/experiments/20261228_world_d1_peer_chord_area_clocks/REPORT.md) : 96 évaluations, 32 805 fixtures de grammaire, BTC AREA 52,674 % vs COUNT 59,011 % sur 731 jours (−44 réponses justes, borne −9,426) ; 464 votes distincts de REVERSE. Pas de transfert. Total 345 lots 12 949 évaluations, 123 H+1 /222 J+1 ou alternatives, 2 461 rapports relus.
