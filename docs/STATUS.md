@@ -1519,6 +1519,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Diagnostic combinatoire](../research/glass_ceiling/20261228_signed_tail_conditional_cdf_alias/REPORT.md),10125 compositions153 histogrammes. **TAIL-RAW et TAIL-CDF identiques sur 65536/65536 mots binaires**,113/113 cellules légales. Avec zéro 8205040/42981185 affectations différentes (zéros1–6), REST diffère même binaire14016/65536. Explique quasi-alias historique, sans déduire fréquence marché. **269 lots/9089 évaluations,1670 rapports inchangés.** Réserve fermée.
 
+### 28 décembre 2026 · Relecture historique 082
+
+- [20 autres rapports (positions 1621–1640)](../research/glass_ceiling/historical_report_review_20261227/batch_082.md) : ALIASCLOCK/ALIASLEGACY déduplication stricte, SEAMPENALTY pénalité induite redondance, NECKLACE/NECKLEX couverture et interaction phase, FRONTIER500 maximum et placebo partagé, CROWDCARRY/ROTATIONCROWD interaction quasi alias. **1690 rapports lus (50+1640),331 chemins restent ;269 lots/9089 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
