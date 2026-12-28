@@ -1653,6 +1653,11 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 1721–1740)](../research/glass_ceiling/historical_report_review_20261227/batch_087.md) : **REENTRYORDER ancien témoin à durées exactement appariées par signe** et permutation des résumés, distinct du nouveau CLOCK-LAG en flux ; JOINTLETTER/LETTERGAP lettre≠direction, FIXEDSHARE calibration≠sens, NOVELPHRASE ancre≠journal, HOURVOICES/DAYVOICES dépendance, FEDSHEET/RRP vintage. **1790 rapports lus (50+1740),231 chemins restent ;288 lots/9851 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
 
+
+### 28 décembre 2026 · Certificat cube entier du noyau H1 (TRAIN seul)
+
+- [4096 mots,504 fixtures exactes](../research/glass_ceiling/20261228_h1_hamming_full_decision_support/REPORT.md). **LOCK50 exact LAST sur4096/4096**,2584 vus,1512 non vus ; marge minimale alignée1,334569% sur2p−1 (distance .667285pp du seuil). REV-LOCK50 exact aussi. DIFF50 863/4096 changements,490 non vus TRAIN,766 cas TRAIN. Aucun nouveau backtest ; certificat pour fit gelé, pas réentraînement. **288 lots,9851 évaluations,1790 rapports inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
