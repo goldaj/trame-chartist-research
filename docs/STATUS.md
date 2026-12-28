@@ -3926,3 +3926,5 @@ Décision du propriétaire du 29/11 : recommencer le processus scientifique depu
 Les anciennes dates et consignes sont historiques : [archive](archive/README.md). Toute suite est dans [BACKLOG.md](BACKLOG.md).
 
 - [Relecture étendue lot 001](../research/glass_ceiling/historical_report_inventory_20261228/batch_001.md) : 20/6 353 rapports supplémentaires, tous lus, SHA conformes, 2 041 rapports cumulés. CROSSMASK : le masque seul reproduit la dégradation du transfert H1→J1 ; ANCHORMARK/CENSOR et BIFURCATE déjà anciens, pas de chiffres réédités. 312 lots, 11 049 évaluations inchangés.
+
+- [Horloges écart/corps monde J+1](../results/experiments/20261228_world_d1_peer_gap_body_interleaved_clocks/REPORT.md) : 80 évaluations, BTC ASYNC 50,713 % vs COUNT 59,011 %, −60 décisions nettes ; 652/731 tokens distincts de FIX4. Pas de promotion. **313 lots, 11 129 évaluations.** Répartition : 112 H+1, 201 J+1/autres ; 2 041 rapports relus.
