@@ -4156,3 +4156,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Contexte robuste des pairs J+1](../results/experiments/20261228_world_d1_peer_robustness_context/REPORT.md) : 96 évaluations, 15625 fixtures, 1990 ROB≠UNIT ; deux replays exacts. BTC COUNT59,011, PEER-ROB52,689 (122R/169H, borne−10,619), OWN-NET59,357 (+1 net, borne−2,248). XRP OWN-ROB58,774 borne−.555 ; ETH/LTC PEER-NET gains localisés non confirmés vs LAST. **373 lots,14 596 évaluations (133 H1,240 J1/autres),2 761 rapports**, réserve fermée, aucun 60% confirmé.
+
+
+- [Inventaire historique supplémentaire 038](../research/glass_ceiling/historical_report_inventory_20261228/batch_038.md) : 20 textes lus intégralement, SHA concordants, 6 historiques et 14 synthétiques sans fit ; BITGAIN seuil de rapport sous référence, BLOC-QUORUM dénominateur censuré, bande courte disjonction forcée, BRAIDREAD première frontière vs point final. WORLDFACTOR/WORLDSUFFIX fragmentation et cible auxiliaire. **373 lots,14 596 évaluations,2 781 rapports,5 593 historiques supplémentaires restant.** Aucun nouveau fit ni réserve.
