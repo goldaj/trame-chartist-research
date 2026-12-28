@@ -4048,3 +4048,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [Relecture étendue lot 021](../research/glass_ceiling/historical_report_inventory_20261228/batch_021.md) : 420/6 353 supplémentaires, 2 441 cumulés. COLLIDEFIX stabilité éclatement, BLOCKCLOCK durée appariée, CHORDLENS moment temporel de l'aire, BOOKSTATE réception vs temps exchange, CORRECTIONPORT oracle≠routeur. 343 lots / 12 831 évaluations inchangés.
 
 - [Transport méta-grammaire conditionnelle H+1](../results/experiments/20261228_h1_median_chord_conditional_switch/REPORT.md) :22 évaluations,16 SHA,2161 durées exactes. ROUTE267/260 fermetures182/163 strictes, AREA504/530 origines. ROUTE53,993/56,541 vsLAST55,058/56,932−16/−6 nettes, bornes−2,105/−1,658. MODE/LENGTH/FIX4 exact LAST ; aucun transfert. **344 lots,12 853 évaluations (123 H1,221 autres),2 441 rapports.**
+
+- [Inventaire étendu 022](../research/glass_ceiling/historical_report_inventory_20261228/batch_022.md) : 440/6 353 supplémentaires, 5 913 restants, total 2 461 relus. GRAMMARBRAID et FOLDBACK antécédents précis ; aucun nouveau backtest.
