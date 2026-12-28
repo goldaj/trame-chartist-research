@@ -1315,6 +1315,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Grammaire translation/déformation de l'enveloppe J+1](../results/experiments/20261228_d1_envelope_deformation_parser/REPORT.md) :54 évaluations,15625 fixtures/93750 préfixes,36 affine/réflexion. 156/183/165 fermetures DYN/FIXED/LAGLOW,662/731 tokens différents. JOINT49,539 vs LAST57,362 (−49 nettes), COUNT53,630 ; NET53,020 vs46,597 en2017 (borne+1,964) puis49,748 récent, pas transport. **239 lots,7808 évaluations (85 H+1,154 autres),17786 candidats internes,968 précédents,1410 rapports.** Réserve fermée.
 
+- [Transfert H+1 translation/déformation enveloppe](../results/experiments/20261228_h1_envelope_deformation_parser/REPORT.md) :18 évaluations,15625 fixtures93750 préfixes,36 affine. 316/363/327 puis334/363/328 fermetures,1345/1372 tokens vs FIXED différents. SYMBOL/NET/AGE exact LAST2906 ; JOINT53,712/56,519 vs54,907/57,060, −17/−8 nettes. Pas de transport. **240 lots,7826 évaluations (86 H+1,154 autres),17786 candidats internes,968 précédents,1410 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
