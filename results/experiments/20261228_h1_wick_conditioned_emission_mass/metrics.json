@@ -1,0 +1,1576 @@
+{
+  "fixtures": 3124,
+  "hashes": {
+    "2018-01": "007da2f49530adc43801bb53ea8965a80b2ec1e8cd6bd140a719bc86e8233d31",
+    "2018-02": "ebbca787208c4243d878d4e07c41ac4556ea3e5f58fa42bfc12672482a2e27be",
+    "2018-03": "74b794d2f2221925d3f62094b67de75989acd02a9094a027d7e69e253e35de0d",
+    "2018-04": "4922175b5b1702a71f4a15753ffe638d163f737c5878f7a9d2fe8923112d28d4",
+    "2018-05": "f8cd754629a336a713d871d752b9cd574d7871d8991c61d2ae4d73a7c205b5b9",
+    "2018-06": "cbbfcf080e1476ee9d88694774363b3b4ef428dec42e31102ca64ea3c5b4c31a",
+    "2018-07": "04a693658b7e06e172afebf06f31444c853688a0dd93193a05913c52f40d50fe",
+    "2018-08": "44512d29913715dbe653215516c27f162e7417f81450d0a96f3a47eeb6ff091b",
+    "2018-09": "262158769c85b18d66631cd40c3226fcedb4cdf5e1033b967f79f3d542d4da77",
+    "2018-10": "afe267689c5e5fe8dc683054a181439ffa6fb6730b26336bd9a3d48b5ed8d025",
+    "2018-11": "26956a649a77f091cf508f07c6c2640f3c640b78bf9730ae4aabef67a2d941da",
+    "2018-12": "a0cf4660c1a27fb54e7418bc72b32dcf226f91fee1b20d4af1e128a01bddfc15",
+    "2019-08": "221616f07d96e6a377e2e45422ede816bef930b075652a043e9f7523b99fb121",
+    "2019-09": "5d8dd5bac7ca82534f7de3f4303922843397bb3f8db2d7882eaed4d381f6cd2d",
+    "2019-11": "5fe3f9dbb257dd5e33e3a9a0f1f8c162dea3fd08bb4dad882d5bfb78e53997fd",
+    "2019-12": "ff3a4e886c00c7b72d98a1ff74a7656996a416a27ceb50e6e33fc882a3e84d79"
+  },
+  "train": 8728,
+  "windows": [
+    {
+      "actualEvents": [
+        1167,
+        151,
+        114
+      ],
+      "actualExclusive": 136,
+      "attribution": [
+        {
+          "baseWrong": 11,
+          "correctE": 10,
+          "correctY": 11,
+          "name": "POOL-TOP1",
+          "selected": 21,
+          "top1": 1261
+        },
+        {
+          "baseWrong": 361,
+          "correctE": 117,
+          "correctY": 383,
+          "name": "POOL-EXCLUSIVE",
+          "selected": 794,
+          "top1": 117
+        },
+        {
+          "baseWrong": 11,
+          "correctE": 11,
+          "correctY": 12,
+          "name": "WICK-TOP1",
+          "selected": 22,
+          "top1": 1260
+        },
+        {
+          "baseWrong": 361,
+          "correctE": 117,
+          "correctY": 382,
+          "name": "WICK-EXCLUSIVE",
+          "selected": 794,
+          "top1": 117
+        },
+        {
+          "baseWrong": 11,
+          "correctE": 10,
+          "correctY": 11,
+          "name": "LAGWICK-TOP1",
+          "selected": 21,
+          "top1": 1260
+        },
+        {
+          "baseWrong": 361,
+          "correctE": 117,
+          "correctY": 384,
+          "name": "LAGWICK-EXCLUSIVE",
+          "selected": 794,
+          "top1": 117
+        },
+        {
+          "baseWrong": 11,
+          "correctE": 10,
+          "correctY": 11,
+          "name": "BODY-TOP1",
+          "selected": 21,
+          "top1": 1260
+        },
+        {
+          "baseWrong": 361,
+          "correctE": 117,
+          "correctY": 382,
+          "name": "BODY-EXCLUSIVE",
+          "selected": 794,
+          "top1": 117
+        }
+      ],
+      "classes": [
+        745,
+        687
+      ],
+      "direction_marginal_checks": 4296,
+      "n": 1432,
+      "name": "2019AugSep",
+      "results": [
+        {
+          "ba": 0.5511835331125505,
+          "causal": true,
+          "name": "LAST",
+          "raw": 0.5502793296089385,
+          "vsBODY": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGWICK": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsPOOL": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5518546740521477,
+          "causal": true,
+          "name": "POOL-TOP1",
+          "raw": 0.5509776536312849,
+          "vsBODY": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGWICK": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0006711409395973154,
+            "flips": 3,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": -0.0014184397163120568,
+            "raw_delta": 0.0006983240223463687,
+            "repairs": [
+              1,
+              1
+            ]
+          },
+          "vsPOOL": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5158699920869846,
+          "causal": true,
+          "name": "POOL-EXCLUSIVE",
+          "raw": 0.5153631284916201,
+          "vsBODY": {
+            "delta": 0.0006711409395973154,
+            "flips": 3,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": -0.0014705882352941176,
+            "raw_delta": 0.0006983240223463687,
+            "repairs": [
+              1,
+              1
+            ]
+          },
+          "vsLAGWICK": {
+            "delta": -0.000727802037845706,
+            "flips": 3,
+            "harms": [
+              1,
+              1
+            ],
+            "lower": -0.002800775298413611,
+            "raw_delta": -0.0006983240223463687,
+            "repairs": [
+              1,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.03531354102556588,
+            "flips": 316,
+            "harms": [
+              88,
+              95
+            ],
+            "lower": -0.054841448774631804,
+            "raw_delta": -0.034916201117318434,
+            "repairs": [
+              69,
+              64
+            ]
+          },
+          "vsPOOL": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5518546740521477,
+          "causal": true,
+          "name": "WICK-TOP1",
+          "raw": 0.5509776536312849,
+          "vsBODY": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGWICK": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0006711409395973154,
+            "flips": 3,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": -0.0014184397163120568,
+            "raw_delta": 0.0006983240223463687,
+            "repairs": [
+              1,
+              1
+            ]
+          },
+          "vsPOOL": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5151988511473873,
+          "causal": true,
+          "name": "WICK-EXCLUSIVE",
+          "raw": 0.5146648044692738,
+          "vsBODY": {
+            "delta": 0,
+            "flips": 2,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": -0.0015128593040847202,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              1
+            ]
+          },
+          "vsLAGWICK": {
+            "delta": -0.0013989429774430213,
+            "flips": 2,
+            "harms": [
+              1,
+              1
+            ],
+            "lower": -0.0029553352563029757,
+            "raw_delta": -0.0013966480446927375,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0359846819651632,
+            "flips": 315,
+            "harms": [
+              88,
+              95
+            ],
+            "lower": -0.05531851712928232,
+            "raw_delta": -0.0356145251396648,
+            "repairs": [
+              68,
+              64
+            ]
+          },
+          "vsPOOL": {
+            "delta": -0.0006711409395973154,
+            "flips": 1,
+            "harms": [
+              1,
+              0
+            ],
+            "lower": -0.002005347593582888,
+            "raw_delta": -0.0006983240223463687,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5518546740521477,
+          "causal": true,
+          "name": "LAGWICK-TOP1",
+          "raw": 0.5509776536312849,
+          "vsBODY": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGWICK": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0006711409395973154,
+            "flips": 3,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": -0.0014184397163120568,
+            "raw_delta": 0.0006983240223463687,
+            "repairs": [
+              1,
+              1
+            ]
+          },
+          "vsPOOL": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5165977941248303,
+          "causal": true,
+          "name": "LAGWICK-EXCLUSIVE",
+          "raw": 0.5160614525139665,
+          "vsBODY": {
+            "delta": 0.0013989429774430213,
+            "flips": 2,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0.0013966480446927375,
+            "repairs": [
+              1,
+              1
+            ]
+          },
+          "vsLAGWICK": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.034585738987720174,
+            "flips": 317,
+            "harms": [
+              88,
+              95
+            ],
+            "lower": -0.054346742459931936,
+            "raw_delta": -0.034217877094972066,
+            "repairs": [
+              69,
+              65
+            ]
+          },
+          "vsPOOL": {
+            "delta": 0.000727802037845706,
+            "flips": 3,
+            "harms": [
+              1,
+              0
+            ],
+            "lower": -0.0013333333333333333,
+            "raw_delta": 0.0006983240223463687,
+            "repairs": [
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "ba": 0.5518546740521477,
+          "causal": true,
+          "name": "BODY-TOP1",
+          "raw": 0.5509776536312849,
+          "vsBODY": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGWICK": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0006711409395973154,
+            "flips": 3,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": -0.0014184397163120568,
+            "raw_delta": 0.0006983240223463687,
+            "repairs": [
+              1,
+              1
+            ]
+          },
+          "vsPOOL": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5151988511473873,
+          "causal": true,
+          "name": "BODY-EXCLUSIVE",
+          "raw": 0.5146648044692738,
+          "vsBODY": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGWICK": {
+            "delta": -0.0013989429774430213,
+            "flips": 2,
+            "harms": [
+              1,
+              1
+            ],
+            "lower": -0.0029075295801433178,
+            "raw_delta": -0.0013966480446927375,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.0359846819651632,
+            "flips": 317,
+            "harms": [
+              88,
+              96
+            ],
+            "lower": -0.056416966099047026,
+            "raw_delta": -0.0356145251396648,
+            "repairs": [
+              68,
+              65
+            ]
+          },
+          "vsPOOL": {
+            "delta": -0.0006711409395973154,
+            "flips": 3,
+            "harms": [
+              1,
+              1
+            ],
+            "lower": -0.0028034071576936103,
+            "raw_delta": -0.0006983240223463687,
+            "repairs": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "ba": 0.5518546740521477,
+          "causal": true,
+          "name": "WICK-DIRECT",
+          "raw": 0.5509776536312849,
+          "vsBODY": {
+            "delta": 0.0006711409395973154,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0.0006983240223463687,
+            "repairs": [
+              1,
+              0
+            ]
+          },
+          "vsLAGWICK": {
+            "delta": 0.0006711409395973154,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0.0006983240223463687,
+            "repairs": [
+              1,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0006711409395973154,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0.0006983240223463687,
+            "repairs": [
+              1,
+              0
+            ]
+          },
+          "vsPOOL": {
+            "delta": 0.0006711409395973154,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0.0006983240223463687,
+            "repairs": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5942107988237938,
+          "causal": false,
+          "name": "ORACLE",
+          "raw": 0.5935754189944135,
+          "vsBODY": {
+            "delta": 0.04302726571124332,
+            "flips": 62,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.03492353879350783,
+            "raw_delta": 0.04329608938547486,
+            "repairs": [
+              37,
+              25
+            ]
+          },
+          "vsLAGWICK": {
+            "delta": 0.04302726571124332,
+            "flips": 62,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.03492353879350783,
+            "raw_delta": 0.04329608938547486,
+            "repairs": [
+              37,
+              25
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.04302726571124332,
+            "flips": 62,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.03492353879350783,
+            "raw_delta": 0.04329608938547486,
+            "repairs": [
+              37,
+              25
+            ]
+          },
+          "vsPOOL": {
+            "delta": 0.04302726571124332,
+            "flips": 62,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.03492353879350783,
+            "raw_delta": 0.04329608938547486,
+            "repairs": [
+              37,
+              25
+            ]
+          }
+        }
+      ],
+      "wick_sign_counts": [
+        717,
+        1,
+        714
+      ],
+      "zero_true_event_mass": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "actualEvents": [
+        1174,
+        143,
+        115
+      ],
+      "actualExclusive": 122,
+      "attribution": [
+        {
+          "baseWrong": 6,
+          "correctE": 9,
+          "correctY": 11,
+          "name": "POOL-TOP1",
+          "selected": 14,
+          "top1": 1292
+        },
+        {
+          "baseWrong": 345,
+          "correctE": 105,
+          "correctY": 410,
+          "name": "POOL-EXCLUSIVE",
+          "selected": 815,
+          "top1": 105
+        },
+        {
+          "baseWrong": 6,
+          "correctE": 9,
+          "correctY": 11,
+          "name": "WICK-TOP1",
+          "selected": 14,
+          "top1": 1292
+        },
+        {
+          "baseWrong": 345,
+          "correctE": 106,
+          "correctY": 411,
+          "name": "WICK-EXCLUSIVE",
+          "selected": 815,
+          "top1": 106
+        },
+        {
+          "baseWrong": 6,
+          "correctE": 9,
+          "correctY": 11,
+          "name": "LAGWICK-TOP1",
+          "selected": 14,
+          "top1": 1292
+        },
+        {
+          "baseWrong": 345,
+          "correctE": 106,
+          "correctY": 412,
+          "name": "LAGWICK-EXCLUSIVE",
+          "selected": 815,
+          "top1": 106
+        },
+        {
+          "baseWrong": 6,
+          "correctE": 9,
+          "correctY": 11,
+          "name": "BODY-TOP1",
+          "selected": 14,
+          "top1": 1291
+        },
+        {
+          "baseWrong": 345,
+          "correctE": 105,
+          "correctY": 411,
+          "name": "BODY-EXCLUSIVE",
+          "selected": 815,
+          "top1": 105
+        }
+      ],
+      "classes": [
+        725,
+        707
+      ],
+      "direction_marginal_checks": 4296,
+      "n": 1432,
+      "name": "2019NovDec",
+      "results": [
+        {
+          "ba": 0.5685255816222017,
+          "causal": true,
+          "name": "LAST",
+          "raw": 0.5684357541899442,
+          "vsBODY": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGWICK": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsPOOL": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5706472223577037,
+          "causal": true,
+          "name": "POOL-TOP1",
+          "raw": 0.5705307262569832,
+          "vsBODY": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGWICK": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0021216407355021216,
+            "flips": 3,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0006915629322268327,
+            "raw_delta": 0.002094972067039106,
+            "repairs": [
+              0,
+              3
+            ]
+          },
+          "vsPOOL": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5263034677852021,
+          "causal": true,
+          "name": "POOL-EXCLUSIVE",
+          "raw": 0.526536312849162,
+          "vsBODY": {
+            "delta": -0.000689655172413793,
+            "flips": 3,
+            "harms": [
+              1,
+              1
+            ],
+            "lower": -0.0027954772613693153,
+            "raw_delta": -0.0006983240223463687,
+            "repairs": [
+              0,
+              1
+            ]
+          },
+          "vsLAGWICK": {
+            "delta": -0.0014144271570014145,
+            "flips": 2,
+            "harms": [
+              0,
+              2
+            ],
+            "lower": -0.002911208151382824,
+            "raw_delta": -0.0013966480446927375,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.04222211383699946,
+            "flips": 362,
+            "harms": [
+              95,
+              116
+            ],
+            "lower": -0.06575797833427949,
+            "raw_delta": -0.04189944134078212,
+            "repairs": [
+              83,
+              68
+            ]
+          },
+          "vsPOOL": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5706472223577037,
+          "causal": true,
+          "name": "WICK-TOP1",
+          "raw": 0.5705307262569832,
+          "vsBODY": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGWICK": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0021216407355021216,
+            "flips": 3,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0006915629322268327,
+            "raw_delta": 0.002094972067039106,
+            "repairs": [
+              0,
+              3
+            ]
+          },
+          "vsPOOL": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5270106813637029,
+          "causal": true,
+          "name": "WICK-EXCLUSIVE",
+          "raw": 0.5272346368715084,
+          "vsBODY": {
+            "delta": 0.000017558406086914187,
+            "flips": 2,
+            "harms": [
+              1,
+              0
+            ],
+            "lower": -0.0006954102920723226,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              1
+            ]
+          },
+          "vsLAGWICK": {
+            "delta": -0.0007072135785007072,
+            "flips": 3,
+            "harms": [
+              0,
+              2
+            ],
+            "lower": -0.0028169014084507044,
+            "raw_delta": -0.0006983240223463687,
+            "repairs": [
+              0,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.04151490025849876,
+            "flips": 363,
+            "harms": [
+              95,
+              116
+            ],
+            "lower": -0.06406406406406406,
+            "raw_delta": -0.04120111731843575,
+            "repairs": [
+              83,
+              69
+            ]
+          },
+          "vsPOOL": {
+            "delta": 0.0007072135785007072,
+            "flips": 3,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": -0.001394700139470014,
+            "raw_delta": 0.0006983240223463687,
+            "repairs": [
+              0,
+              2
+            ]
+          }
+        },
+        {
+          "ba": 0.5706472223577037,
+          "causal": true,
+          "name": "LAGWICK-TOP1",
+          "raw": 0.5705307262569832,
+          "vsBODY": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGWICK": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0021216407355021216,
+            "flips": 3,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0006915629322268327,
+            "raw_delta": 0.002094972067039106,
+            "repairs": [
+              0,
+              3
+            ]
+          },
+          "vsPOOL": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5277178949422036,
+          "causal": true,
+          "name": "LAGWICK-EXCLUSIVE",
+          "raw": 0.5279329608938548,
+          "vsBODY": {
+            "delta": 0.0007247719845876214,
+            "flips": 5,
+            "harms": [
+              1,
+              1
+            ],
+            "lower": -0.0013982190282768319,
+            "raw_delta": 0.0006983240223463687,
+            "repairs": [
+              0,
+              3
+            ]
+          },
+          "vsLAGWICK": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.04080768667999805,
+            "flips": 360,
+            "harms": [
+              95,
+              114
+            ],
+            "lower": -0.06335185087621735,
+            "raw_delta": -0.040502793296089384,
+            "repairs": [
+              83,
+              68
+            ]
+          },
+          "vsPOOL": {
+            "delta": 0.0014144271570014145,
+            "flips": 2,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0.0013966480446927375,
+            "repairs": [
+              0,
+              2
+            ]
+          }
+        },
+        {
+          "ba": 0.5706472223577037,
+          "causal": true,
+          "name": "BODY-TOP1",
+          "raw": 0.5705307262569832,
+          "vsBODY": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGWICK": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0021216407355021216,
+            "flips": 3,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0006915629322268327,
+            "raw_delta": 0.002094972067039106,
+            "repairs": [
+              0,
+              3
+            ]
+          },
+          "vsPOOL": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5269931229576159,
+          "causal": true,
+          "name": "BODY-EXCLUSIVE",
+          "raw": 0.5272346368715084,
+          "vsBODY": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGWICK": {
+            "delta": -0.0007247719845876214,
+            "flips": 5,
+            "harms": [
+              0,
+              3
+            ],
+            "lower": -0.002844950213371266,
+            "raw_delta": -0.0006983240223463687,
+            "repairs": [
+              1,
+              1
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.04153245866458567,
+            "flips": 363,
+            "harms": [
+              94,
+              117
+            ],
+            "lower": -0.06406406406406406,
+            "raw_delta": -0.04120111731843575,
+            "repairs": [
+              83,
+              69
+            ]
+          },
+          "vsPOOL": {
+            "delta": 0.000689655172413793,
+            "flips": 3,
+            "harms": [
+              0,
+              1
+            ],
+            "lower": -0.0014005602240896359,
+            "raw_delta": 0.0006983240223463687,
+            "repairs": [
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "ba": 0.5685255816222017,
+          "causal": true,
+          "name": "WICK-DIRECT",
+          "raw": 0.5684357541899442,
+          "vsBODY": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAGWICK": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsPOOL": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.6090698922108959,
+          "causal": false,
+          "name": "ORACLE",
+          "raw": 0.6089385474860335,
+          "vsBODY": {
+            "delta": 0.040544310588694336,
+            "flips": 58,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0327899728124567,
+            "raw_delta": 0.040502793296089384,
+            "repairs": [
+              27,
+              31
+            ]
+          },
+          "vsLAGWICK": {
+            "delta": 0.040544310588694336,
+            "flips": 58,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0327899728124567,
+            "raw_delta": 0.040502793296089384,
+            "repairs": [
+              27,
+              31
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.040544310588694336,
+            "flips": 58,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0327899728124567,
+            "raw_delta": 0.040502793296089384,
+            "repairs": [
+              27,
+              31
+            ]
+          },
+          "vsPOOL": {
+            "delta": 0.040544310588694336,
+            "flips": 58,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0.0327899728124567,
+            "raw_delta": 0.040502793296089384,
+            "repairs": [
+              27,
+              31
+            ]
+          }
+        }
+      ],
+      "wick_sign_counts": [
+        722,
+        3,
+        707
+      ],
+      "zero_true_event_mass": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}
