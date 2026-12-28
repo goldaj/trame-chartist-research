@@ -4153,3 +4153,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 28 décembre 2026 · Transfert de l'horloge de stabilité H+1
 
 - [Robustesse au retrait](../results/experiments/20261228_h1_leave_one_variation_stability_clock/REPORT.md), 20 évaluations, 15 625 fixtures et deux relectures identiques. Identité : transition fragile→robuste de même signe implique dernier mouvement de ce signe ; inverse impose signe opposé. TRANSITION 55,130/56,186 % vs LAST 55,099/56,902 %, bornes −0,929/−1,787 pp ; UNIT 55,500/57,036 %, bornes LAST négatives. Aucun gain transporté. **372 lots, 14 500 évaluations/bras/replays, 133 H+1, 239 J+1/autres ; 968 synthétiques distincts et 2 761 rapports historiques/actuels lus (5 613 restants).** Aucun 60 % confirmé, réserve fermée.
+
+
+- [Contexte robuste des pairs J+1](../results/experiments/20261228_world_d1_peer_robustness_context/REPORT.md) : 96 évaluations, 15625 fixtures, 1990 ROB≠UNIT ; deux replays exacts. BTC COUNT59,011, PEER-ROB52,689 (122R/169H, borne−10,619), OWN-NET59,357 (+1 net, borne−2,248). XRP OWN-ROB58,774 borne−.555 ; ETH/LTC PEER-NET gains localisés non confirmés vs LAST. **373 lots,14 596 évaluations (133 H1,240 J1/autres),2 761 rapports**, réserve fermée, aucun 60% confirmé.
