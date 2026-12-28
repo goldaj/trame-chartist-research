@@ -1643,6 +1643,11 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [14 évaluations,504 fixtures](../results/experiments/20261228_h1_hamming_diffusion_joint_context/REPORT.md). 2584/4096 cellules TRAIN,185/138 DEV inconnues. LOOKUP NLL1,34869/1,34954→LOCK50 .687640/.682381 ; LOCK50/REV exact LAST sur2860, REV meilleure NLL. DIFF50 **55,597/57,072 vsLAST55,122/56,861**, +6/+3 nettes, bornes−.718/−.769. Pas de gain robuste. **287 lots,9809 évaluations (103 H+1,184 autres),17786 candidats internes,968 précédents,1770 rapports.** Réserve fermée.
 
+
+### 28 décembre 2026 · Factoriel diffusion historique/bougie J+1
+
+- [42 évaluations,504 fixtures](../results/experiments/20261228_d1_hamming_block_factorial/REPORT.md). **18/18 BA anciennes reproduites**. Récent LOOKUP48,412, HISTORY48,546, CANDLE50,280, BOTH-LOCK53,044 vsLAST57,362 ; NLL1,90482→.70873/.81415/.69263. HISTORY-REV52,511 rival. CANDLE2016/18 gains locaux bornes+2,303/+3,848 puis échec. Pas de transport. **288 lots,9851 évaluations (103 H+1,185 autres),17786 candidats internes,968 précédents,1770 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
