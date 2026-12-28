@@ -1175,6 +1175,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 28 décembre 2026 · Ambiguïté de squelettes OHLC J+1
 - [48 ajustements](../results/experiments/20261228_d1_ohlc_skeleton_ambiguity/REPORT.md),336 fixtures exactes, min/max=2R∓B ; ordre non observé, 237/731 ambiguïtés. AMBIG48,080 vs LAST57,362,217R/270H borne−15,052. MIN2019 55,143 mais borne négative puis49,245. Pas de transport. **201 lots,6354 ajustements (70 H+1,131 autres),968 synthétiques précédents,1190 rapports**, réserve fermée.
 
+- [20 autres rapports (positions 1141–1160)](../research/glass_ceiling/historical_report_review_20261227/batch_058.md) : SPARSECLAUSE rappelle redistribution entre rappels et BA≠corrections nettes, AMPLITUDEHEAD témoin auxiliaire décalé, CLOCKAUGMENT/VENUEINVARIANT mêmes labels, OILTEACHER durée calendrier, HNFRONT titre initial/exhaustivité, EURHOURPANEL non-réplication. **1210 rapports lus (50 reprise +1160 historiques),811 chemins restent ;201 lots/6354 ajustements,968 synthétiques précédents inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
