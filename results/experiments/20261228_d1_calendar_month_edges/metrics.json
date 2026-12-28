@@ -1,0 +1,1967 @@
+{
+  "fixtures": 10227,
+  "quarter": 336,
+  "hist": [
+    1008,
+    8211,
+    1008
+  ],
+  "windows": [
+    {
+      "lo": 2015,
+      "hi": 2016,
+      "n": 365,
+      "train": 1087,
+      "closed": 72,
+      "durations": [
+        36,
+        293,
+        36,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "classes": [
+        177,
+        188
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.4405878110349801,
+          "nll": 0.6970803326662771,
+          "trainSupport": 2,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsWEEKEND": {
+            "delta": -0.02673097728092319,
+            "lower": -0.05203619909502262,
+            "repairs": 25,
+            "harms": 33,
+            "flips": 58
+          },
+          "vsWEEKDAY": {
+            "delta": -0.025093160235605243,
+            "lower": -0.08237749219312995,
+            "repairs": 82,
+            "harms": 91,
+            "flips": 173
+          },
+          "vsEDGE": {
+            "delta": 0.008144007693232359,
+            "lower": -0.02736744130186753,
+            "repairs": 22,
+            "harms": 19,
+            "flips": 41
+          },
+          "vsLAG": {
+            "delta": -0.0011720158672917404,
+            "lower": -0.02387817624797261,
+            "repairs": 9,
+            "harms": 10,
+            "flips": 19
+          }
+        },
+        {
+          "name": "WEEKEND",
+          "ba": 0.46731878831590334,
+          "nll": 0.698823362251832,
+          "trainSupport": 4,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.02673097728092319,
+            "lower": 0.0004203446826397672,
+            "repairs": 33,
+            "harms": 25,
+            "flips": 58
+          },
+          "vsWEEKEND": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsWEEKDAY": {
+            "delta": 0.0016378170453179436,
+            "lower": -0.04600913571342709,
+            "repairs": 57,
+            "harms": 58,
+            "flips": 115
+          },
+          "vsEDGE": {
+            "delta": 0.03487498497415555,
+            "lower": -0.005015918784165324,
+            "repairs": 51,
+            "harms": 40,
+            "flips": 91
+          },
+          "vsLAG": {
+            "delta": 0.025558961413631454,
+            "lower": -0.00965639454556376,
+            "repairs": 42,
+            "harms": 35,
+            "flips": 77
+          }
+        },
+        {
+          "name": "WEEKDAY",
+          "ba": 0.4656809712705854,
+          "nll": 0.7201662035872222,
+          "trainSupport": 14,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.025093160235605243,
+            "lower": -0.026371499425391638,
+            "repairs": 91,
+            "harms": 82,
+            "flips": 173
+          },
+          "vsWEEKEND": {
+            "delta": -0.0016378170453179436,
+            "lower": -0.047799237149603435,
+            "repairs": 58,
+            "harms": 57,
+            "flips": 115
+          },
+          "vsWEEKDAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEDGE": {
+            "delta": 0.0332371679288376,
+            "lower": -0.023928979150393558,
+            "repairs": 96,
+            "harms": 84,
+            "flips": 180
+          },
+          "vsLAG": {
+            "delta": 0.0239211443683135,
+            "lower": -0.030385241454150842,
+            "repairs": 92,
+            "harms": 84,
+            "flips": 176
+          }
+        },
+        {
+          "name": "MONTH-EDGE",
+          "ba": 0.4324438033417478,
+          "nll": 0.7047416410098094,
+          "trainSupport": 6,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.008144007693232359,
+            "lower": -0.04269843191862929,
+            "repairs": 19,
+            "harms": 22,
+            "flips": 41
+          },
+          "vsWEEKEND": {
+            "delta": -0.03487498497415555,
+            "lower": -0.07487347873237739,
+            "repairs": 40,
+            "harms": 51,
+            "flips": 91
+          },
+          "vsWEEKDAY": {
+            "delta": -0.0332371679288376,
+            "lower": -0.09572965500661137,
+            "repairs": 84,
+            "harms": 96,
+            "flips": 180
+          },
+          "vsEDGE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": -0.009316023560524099,
+            "lower": -0.04736842105263158,
+            "repairs": 28,
+            "harms": 32,
+            "flips": 60
+          }
+        },
+        {
+          "name": "EDGE-WEEK",
+          "ba": 0.47149597307368674,
+          "nll": 0.7067219883411889,
+          "trainSupport": 12,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.030908162038706576,
+            "lower": -0.01728539676818646,
+            "repairs": 76,
+            "harms": 65,
+            "flips": 141
+          },
+          "vsWEEKEND": {
+            "delta": 0.004177184757783392,
+            "lower": -0.030259669839739725,
+            "repairs": 43,
+            "harms": 40,
+            "flips": 83
+          },
+          "vsWEEKDAY": {
+            "delta": 0.005815001803101334,
+            "lower": -0.03999509262667157,
+            "repairs": 60,
+            "harms": 58,
+            "flips": 118
+          },
+          "vsEDGE": {
+            "delta": 0.03905216973193894,
+            "lower": 0.0019054878048780505,
+            "repairs": 57,
+            "harms": 43,
+            "flips": 100
+          },
+          "vsLAG": {
+            "delta": 0.029736146171414832,
+            "lower": -0.023400959727874635,
+            "repairs": 83,
+            "harms": 73,
+            "flips": 156
+          }
+        },
+        {
+          "name": "EDGE-LAG7",
+          "ba": 0.4417598269022719,
+          "nll": 0.7025884724052057,
+          "trainSupport": 6,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.0011720158672917404,
+            "lower": -0.024736842105263158,
+            "repairs": 10,
+            "harms": 9,
+            "flips": 19
+          },
+          "vsWEEKEND": {
+            "delta": -0.025558961413631454,
+            "lower": -0.06283783783783783,
+            "repairs": 35,
+            "harms": 42,
+            "flips": 77
+          },
+          "vsWEEKDAY": {
+            "delta": -0.0239211443683135,
+            "lower": -0.09016934902714388,
+            "repairs": 84,
+            "harms": 92,
+            "flips": 176
+          },
+          "vsEDGE": {
+            "delta": 0.009316023560524099,
+            "lower": -0.030105973025048166,
+            "repairs": 32,
+            "harms": 28,
+            "flips": 60
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "QUARTER",
+          "ba": 0.4625255439355692,
+          "nll": 0.6957327980086497,
+          "trainSupport": 4,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.021937732900589015,
+            "lower": 0.00553030303030303,
+            "repairs": 10,
+            "harms": 2,
+            "flips": 12
+          },
+          "vsWEEKEND": {
+            "delta": -0.004793244380334169,
+            "lower": -0.030245689914098636,
+            "repairs": 33,
+            "harms": 33,
+            "flips": 66
+          },
+          "vsWEEKDAY": {
+            "delta": -0.003155427335016228,
+            "lower": -0.05544542560221061,
+            "repairs": 86,
+            "harms": 87,
+            "flips": 173
+          },
+          "vsEDGE": {
+            "delta": 0.03008174059382137,
+            "lower": -0.002627627627627628,
+            "repairs": 26,
+            "harms": 15,
+            "flips": 41
+          },
+          "vsLAG": {
+            "delta": 0.020765717033297274,
+            "lower": -0.010121943893794678,
+            "repairs": 19,
+            "harms": 12,
+            "flips": 31
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2016,
+      "hi": 2017,
+      "n": 366,
+      "train": 1452,
+      "closed": 72,
+      "durations": [
+        36,
+        294,
+        36,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "classes": [
+        156,
+        210
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5306776556776557,
+          "nll": 0.6928138258419221,
+          "trainSupport": 2,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsWEEKEND": {
+            "delta": 0.012545787545787529,
+            "lower": -0.03573043871551333,
+            "repairs": 87,
+            "harms": 98,
+            "flips": 185
+          },
+          "vsWEEKDAY": {
+            "delta": 0.0391025641025641,
+            "lower": -0.021346284165349005,
+            "repairs": 117,
+            "harms": 112,
+            "flips": 229
+          },
+          "vsEDGE": {
+            "delta": 0.044871794871794865,
+            "lower": 0.01305970149253731,
+            "repairs": 87,
+            "harms": 55,
+            "flips": 142
+          },
+          "vsLAG": {
+            "delta": 0.01282051282051282,
+            "lower": -0.013888888888888888,
+            "repairs": 18,
+            "harms": 14,
+            "flips": 32
+          }
+        },
+        {
+          "name": "WEEKEND",
+          "ba": 0.5181318681318681,
+          "nll": 0.695764817772242,
+          "trainSupport": 4,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.012545787545787529,
+            "lower": -0.06594691857849752,
+            "repairs": 98,
+            "harms": 87,
+            "flips": 185
+          },
+          "vsWEEKEND": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsWEEKDAY": {
+            "delta": 0.026556776556776553,
+            "lower": -0.016601323205096788,
+            "repairs": 54,
+            "harms": 38,
+            "flips": 92
+          },
+          "vsEDGE": {
+            "delta": 0.03232600732600738,
+            "lower": -0.003958390868084305,
+            "repairs": 141,
+            "harms": 98,
+            "flips": 239
+          },
+          "vsLAG": {
+            "delta": 0.00027472527472527375,
+            "lower": -0.052285583244152264,
+            "repairs": 97,
+            "harms": 82,
+            "flips": 179
+          }
+        },
+        {
+          "name": "WEEKDAY",
+          "ba": 0.4915750915750916,
+          "nll": 0.695211732610328,
+          "trainSupport": 14,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.0391025641025641,
+            "lower": -0.09775772491112934,
+            "repairs": 112,
+            "harms": 117,
+            "flips": 229
+          },
+          "vsWEEKEND": {
+            "delta": -0.026556776556776553,
+            "lower": -0.06897846394136906,
+            "repairs": 38,
+            "harms": 54,
+            "flips": 92
+          },
+          "vsWEEKDAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEDGE": {
+            "delta": 0.0057692307692307765,
+            "lower": -0.0351805728518057,
+            "repairs": 121,
+            "harms": 94,
+            "flips": 215
+          },
+          "vsLAG": {
+            "delta": -0.026282051282051286,
+            "lower": -0.08686537234527392,
+            "repairs": 107,
+            "harms": 108,
+            "flips": 215
+          }
+        },
+        {
+          "name": "MONTH-EDGE",
+          "ba": 0.4858058608058608,
+          "nll": 0.6961364816582066,
+          "trainSupport": 6,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.044871794871794865,
+            "lower": -0.07890092502434275,
+            "repairs": 55,
+            "harms": 87,
+            "flips": 142
+          },
+          "vsWEEKEND": {
+            "delta": -0.03232600732600738,
+            "lower": -0.06938037087290816,
+            "repairs": 98,
+            "harms": 141,
+            "flips": 239
+          },
+          "vsWEEKDAY": {
+            "delta": -0.0057692307692307765,
+            "lower": -0.052104018912529554,
+            "repairs": 94,
+            "harms": 121,
+            "flips": 215
+          },
+          "vsEDGE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": -0.03205128205128205,
+            "lower": -0.07115384615384614,
+            "repairs": 59,
+            "harms": 87,
+            "flips": 146
+          }
+        },
+        {
+          "name": "EDGE-WEEK",
+          "ba": 0.46684981684981686,
+          "nll": 0.6988266868859729,
+          "trainSupport": 12,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.06382783882783882,
+            "lower": -0.1236216613575104,
+            "repairs": 119,
+            "harms": 142,
+            "flips": 261
+          },
+          "vsWEEKEND": {
+            "delta": -0.051282051282051266,
+            "lower": -0.08616610260864357,
+            "repairs": 36,
+            "harms": 70,
+            "flips": 106
+          },
+          "vsWEEKDAY": {
+            "delta": -0.02472527472527472,
+            "lower": -0.05768991282689913,
+            "repairs": 36,
+            "harms": 54,
+            "flips": 90
+          },
+          "vsEDGE": {
+            "delta": -0.018956043956043944,
+            "lower": -0.05528322440087144,
+            "repairs": 71,
+            "harms": 62,
+            "flips": 133
+          },
+          "vsLAG": {
+            "delta": -0.051007326007326007,
+            "lower": -0.11065426170468187,
+            "repairs": 109,
+            "harms": 128,
+            "flips": 237
+          }
+        },
+        {
+          "name": "EDGE-LAG7",
+          "ba": 0.5178571428571429,
+          "nll": 0.6941737678279497,
+          "trainSupport": 6,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.01282051282051282,
+            "lower": -0.03713592233009709,
+            "repairs": 14,
+            "harms": 18,
+            "flips": 32
+          },
+          "vsWEEKEND": {
+            "delta": -0.00027472527472527375,
+            "lower": -0.05516036247796369,
+            "repairs": 82,
+            "harms": 97,
+            "flips": 179
+          },
+          "vsWEEKDAY": {
+            "delta": 0.026282051282051286,
+            "lower": -0.036052303860523036,
+            "repairs": 108,
+            "harms": 107,
+            "flips": 215
+          },
+          "vsEDGE": {
+            "delta": 0.03205128205128205,
+            "lower": -0.005781996215420665,
+            "repairs": 87,
+            "harms": 59,
+            "flips": 146
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "QUARTER",
+          "ba": 0.5306776556776557,
+          "nll": 0.6934319233364309,
+          "trainSupport": 4,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsWEEKEND": {
+            "delta": 0.012545787545787529,
+            "lower": -0.03573043871551333,
+            "repairs": 87,
+            "harms": 98,
+            "flips": 185
+          },
+          "vsWEEKDAY": {
+            "delta": 0.0391025641025641,
+            "lower": -0.021346284165349005,
+            "repairs": 117,
+            "harms": 112,
+            "flips": 229
+          },
+          "vsEDGE": {
+            "delta": 0.044871794871794865,
+            "lower": 0.01305970149253731,
+            "repairs": 87,
+            "harms": 55,
+            "flips": 142
+          },
+          "vsLAG": {
+            "delta": 0.01282051282051282,
+            "lower": -0.013888888888888888,
+            "repairs": 18,
+            "harms": 14,
+            "flips": 32
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2017,
+      "hi": 2018,
+      "n": 365,
+      "train": 1818,
+      "closed": 72,
+      "durations": [
+        36,
+        293,
+        36,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "classes": [
+        148,
+        217
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.46596711919292566,
+          "nll": 0.694773688293765,
+          "trainSupport": 2,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsWEEKEND": {
+            "delta": -0.04212853406401795,
+            "lower": -0.08378837519718481,
+            "repairs": 85,
+            "harms": 121,
+            "flips": 206
+          },
+          "vsWEEKDAY": {
+            "delta": -0.06053057665960891,
+            "lower": -0.11038838612368025,
+            "repairs": 93,
+            "harms": 123,
+            "flips": 216
+          },
+          "vsEDGE": {
+            "delta": 0.02103312990409765,
+            "lower": 0.013015873015873015,
+            "repairs": 11,
+            "harms": 7,
+            "flips": 18
+          },
+          "vsLAG": {
+            "delta": 0.016891891891891893,
+            "lower": -0.0009181864235055723,
+            "repairs": 19,
+            "harms": 14,
+            "flips": 33
+          }
+        },
+        {
+          "name": "WEEKEND",
+          "ba": 0.5080956532569436,
+          "nll": 0.6945499648980613,
+          "trainSupport": 4,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.04212853406401795,
+            "lower": -0.0006897910918407524,
+            "repairs": 121,
+            "harms": 85,
+            "flips": 206
+          },
+          "vsWEEKEND": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsWEEKDAY": {
+            "delta": -0.018402042595590987,
+            "lower": -0.05707762557077625,
+            "repairs": 56,
+            "harms": 50,
+            "flips": 106
+          },
+          "vsEDGE": {
+            "delta": 0.06316166396811558,
+            "lower": 0.020522270522270514,
+            "repairs": 117,
+            "harms": 77,
+            "flips": 194
+          },
+          "vsLAG": {
+            "delta": 0.05902042595590984,
+            "lower": 0.009126984126984122,
+            "repairs": 122,
+            "harms": 81,
+            "flips": 203
+          }
+        },
+        {
+          "name": "WEEKDAY",
+          "ba": 0.5264976958525346,
+          "nll": 0.6963998788072346,
+          "trainSupport": 14,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.06053057665960891,
+            "lower": 0.008864591055102546,
+            "repairs": 123,
+            "harms": 93,
+            "flips": 216
+          },
+          "vsWEEKEND": {
+            "delta": 0.018402042595590987,
+            "lower": -0.022167186448969617,
+            "repairs": 50,
+            "harms": 56,
+            "flips": 106
+          },
+          "vsWEEKDAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEDGE": {
+            "delta": 0.08156370656370657,
+            "lower": 0.02962702106810387,
+            "repairs": 123,
+            "harms": 89,
+            "flips": 212
+          },
+          "vsLAG": {
+            "delta": 0.07742246855150081,
+            "lower": 0.02214004868002247,
+            "repairs": 122,
+            "harms": 87,
+            "flips": 209
+          }
+        },
+        {
+          "name": "MONTH-EDGE",
+          "ba": 0.444933989288828,
+          "nll": 0.693817075179141,
+          "trainSupport": 6,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.02103312990409765,
+            "lower": -0.02902766602710899,
+            "repairs": 7,
+            "harms": 11,
+            "flips": 18
+          },
+          "vsWEEKEND": {
+            "delta": -0.06316166396811558,
+            "lower": -0.10416926142732594,
+            "repairs": 77,
+            "harms": 117,
+            "flips": 194
+          },
+          "vsWEEKDAY": {
+            "delta": -0.08156370656370657,
+            "lower": -0.13111651381793563,
+            "repairs": 89,
+            "harms": 123,
+            "flips": 212
+          },
+          "vsEDGE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": -0.004141238012205756,
+            "lower": -0.025123882040125695,
+            "repairs": 26,
+            "harms": 25,
+            "flips": 51
+          }
+        },
+        {
+          "name": "EDGE-WEEK",
+          "ba": 0.5080956532569436,
+          "nll": 0.6980778854816966,
+          "trainSupport": 12,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.04212853406401795,
+            "lower": -0.0006897910918407524,
+            "repairs": 121,
+            "harms": 85,
+            "flips": 206
+          },
+          "vsWEEKEND": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsWEEKDAY": {
+            "delta": -0.018402042595590987,
+            "lower": -0.05707762557077625,
+            "repairs": 56,
+            "harms": 50,
+            "flips": 106
+          },
+          "vsEDGE": {
+            "delta": 0.06316166396811558,
+            "lower": 0.020522270522270514,
+            "repairs": 117,
+            "harms": 77,
+            "flips": 194
+          },
+          "vsLAG": {
+            "delta": 0.05902042595590984,
+            "lower": 0.009126984126984122,
+            "repairs": 122,
+            "harms": 81,
+            "flips": 203
+          }
+        },
+        {
+          "name": "EDGE-LAG7",
+          "ba": 0.4490752273010338,
+          "nll": 0.6971671527040149,
+          "trainSupport": 6,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.016891891891891893,
+            "lower": -0.03694460755529458,
+            "repairs": 14,
+            "harms": 19,
+            "flips": 33
+          },
+          "vsWEEKEND": {
+            "delta": -0.05902042595590984,
+            "lower": -0.10928124802627423,
+            "repairs": 81,
+            "harms": 122,
+            "flips": 203
+          },
+          "vsWEEKDAY": {
+            "delta": -0.07742246855150081,
+            "lower": -0.13224806201550388,
+            "repairs": 87,
+            "harms": 122,
+            "flips": 209
+          },
+          "vsEDGE": {
+            "delta": 0.004141238012205756,
+            "lower": -0.019318181818181818,
+            "repairs": 25,
+            "harms": 26,
+            "flips": 51
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "QUARTER",
+          "ba": 0.46596711919292566,
+          "nll": 0.6924717341095898,
+          "trainSupport": 4,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsWEEKEND": {
+            "delta": -0.04212853406401795,
+            "lower": -0.08378837519718481,
+            "repairs": 85,
+            "harms": 121,
+            "flips": 206
+          },
+          "vsWEEKDAY": {
+            "delta": -0.06053057665960891,
+            "lower": -0.11038838612368025,
+            "repairs": 93,
+            "harms": 123,
+            "flips": 216
+          },
+          "vsEDGE": {
+            "delta": 0.02103312990409765,
+            "lower": 0.013015873015873015,
+            "repairs": 11,
+            "harms": 7,
+            "flips": 18
+          },
+          "vsLAG": {
+            "delta": 0.016891891891891893,
+            "lower": -0.0009181864235055723,
+            "repairs": 19,
+            "harms": 14,
+            "flips": 33
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2018,
+      "hi": 2019,
+      "n": 365,
+      "train": 2183,
+      "closed": 72,
+      "durations": [
+        36,
+        293,
+        36,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "classes": [
+        186,
+        179
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5563164534150298,
+          "nll": 0.6929875890881732,
+          "trainSupport": 2,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsWEEKEND": {
+            "delta": 0.1056346488856851,
+            "lower": 0.06230783143425575,
+            "repairs": 105,
+            "harms": 65,
+            "flips": 170
+          },
+          "vsWEEKDAY": {
+            "delta": 0.05708235718147414,
+            "lower": 0.010121943893794678,
+            "repairs": 129,
+            "harms": 108,
+            "flips": 237
+          },
+          "vsEDGE": {
+            "delta": 0.03703369976572357,
+            "lower": -0.005359716550564497,
+            "repairs": 92,
+            "harms": 81,
+            "flips": 173
+          },
+          "vsLAG": {
+            "delta": 0.041764281852586044,
+            "lower": -0.0036199095022624306,
+            "repairs": 101,
+            "harms": 83,
+            "flips": 184
+          }
+        },
+        {
+          "name": "WEEKEND",
+          "ba": 0.45068180452934464,
+          "nll": 0.6986424984646411,
+          "trainSupport": 4,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.1056346488856851,
+            "lower": -0.14864417989417988,
+            "repairs": 65,
+            "harms": 105,
+            "flips": 170
+          },
+          "vsWEEKEND": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsWEEKDAY": {
+            "delta": -0.048552291704210965,
+            "lower": -0.08333333333333333,
+            "repairs": 43,
+            "harms": 62,
+            "flips": 105
+          },
+          "vsEDGE": {
+            "delta": -0.06860094911996156,
+            "lower": -0.11524599026851684,
+            "repairs": 105,
+            "harms": 134,
+            "flips": 239
+          },
+          "vsLAG": {
+            "delta": -0.06387036703309906,
+            "lower": -0.1093093093093093,
+            "repairs": 50,
+            "harms": 72,
+            "flips": 122
+          }
+        },
+        {
+          "name": "WEEKDAY",
+          "ba": 0.49923409623355564,
+          "nll": 0.6977525425747121,
+          "trainSupport": 14,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.05708235718147414,
+            "lower": -0.10887218045112781,
+            "repairs": 108,
+            "harms": 129,
+            "flips": 237
+          },
+          "vsWEEKEND": {
+            "delta": 0.048552291704210965,
+            "lower": 0.009551270499189038,
+            "repairs": 62,
+            "harms": 43,
+            "flips": 105
+          },
+          "vsWEEKDAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEDGE": {
+            "delta": -0.02004865741575057,
+            "lower": -0.0810701195697891,
+            "repairs": 95,
+            "harms": 105,
+            "flips": 200
+          },
+          "vsLAG": {
+            "delta": -0.01531807532888807,
+            "lower": -0.04925471811515805,
+            "repairs": 82,
+            "harms": 85,
+            "flips": 167
+          }
+        },
+        {
+          "name": "MONTH-EDGE",
+          "ba": 0.5192827536493062,
+          "nll": 0.6913027612099099,
+          "trainSupport": 6,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.03703369976572357,
+            "lower": -0.081203007518797,
+            "repairs": 81,
+            "harms": 92,
+            "flips": 173
+          },
+          "vsWEEKEND": {
+            "delta": 0.06860094911996156,
+            "lower": 0.020322270322270353,
+            "repairs": 134,
+            "harms": 105,
+            "flips": 239
+          },
+          "vsWEEKDAY": {
+            "delta": 0.02004865741575057,
+            "lower": -0.03616541353383457,
+            "repairs": 105,
+            "harms": 95,
+            "flips": 200
+          },
+          "vsEDGE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": 0.0047305820868625,
+            "lower": -0.04513699872981308,
+            "repairs": 141,
+            "harms": 134,
+            "flips": 275
+          }
+        },
+        {
+          "name": "EDGE-WEEK",
+          "ba": 0.4564936625217757,
+          "nll": 0.7004557651769399,
+          "trainSupport": 12,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.09982279089325403,
+            "lower": -0.15488721804511277,
+            "repairs": 125,
+            "harms": 161,
+            "flips": 286
+          },
+          "vsWEEKEND": {
+            "delta": 0.005811857992431058,
+            "lower": -0.02603415103415105,
+            "repairs": 65,
+            "harms": 61,
+            "flips": 126
+          },
+          "vsWEEKDAY": {
+            "delta": -0.0427404337117799,
+            "lower": -0.08269276963728081,
+            "repairs": 36,
+            "harms": 51,
+            "flips": 87
+          },
+          "vsEDGE": {
+            "delta": -0.06278909112753049,
+            "lower": -0.0964696223316913,
+            "repairs": 44,
+            "harms": 69,
+            "flips": 113
+          },
+          "vsLAG": {
+            "delta": -0.058058509040668005,
+            "lower": -0.10161929940515532,
+            "repairs": 85,
+            "harms": 103,
+            "flips": 188
+          }
+        },
+        {
+          "name": "EDGE-LAG7",
+          "ba": 0.5145521715624437,
+          "nll": 0.6932743402193555,
+          "trainSupport": 6,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.041764281852586044,
+            "lower": -0.08995916406437665,
+            "repairs": 83,
+            "harms": 101,
+            "flips": 184
+          },
+          "vsWEEKEND": {
+            "delta": 0.06387036703309906,
+            "lower": 0.02118007570750466,
+            "repairs": 72,
+            "harms": 50,
+            "flips": 122
+          },
+          "vsWEEKDAY": {
+            "delta": 0.01531807532888807,
+            "lower": -0.01697976878612717,
+            "repairs": 85,
+            "harms": 82,
+            "flips": 167
+          },
+          "vsEDGE": {
+            "delta": -0.0047305820868625,
+            "lower": -0.05413811756220699,
+            "repairs": 134,
+            "harms": 141,
+            "flips": 275
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "QUARTER",
+          "ba": 0.5048507238541479,
+          "nll": 0.6908938393846733,
+          "trainSupport": 4,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.05146572956088183,
+            "lower": -0.0890140079700519,
+            "repairs": 79,
+            "harms": 101,
+            "flips": 180
+          },
+          "vsWEEKEND": {
+            "delta": 0.05416891932480328,
+            "lower": 0.021689360163875168,
+            "repairs": 61,
+            "harms": 43,
+            "flips": 104
+          },
+          "vsWEEKDAY": {
+            "delta": 0.005616627620592285,
+            "lower": -0.022486931442648572,
+            "repairs": 85,
+            "harms": 86,
+            "flips": 171
+          },
+          "vsEDGE": {
+            "delta": -0.014432029795158285,
+            "lower": -0.05331070119569792,
+            "repairs": 150,
+            "harms": 161,
+            "flips": 311
+          },
+          "vsLAG": {
+            "delta": -0.009701447708295792,
+            "lower": -0.03870550745550745,
+            "repairs": 22,
+            "harms": 26,
+            "flips": 48
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2019,
+      "hi": 2020,
+      "n": 365,
+      "train": 2548,
+      "closed": 72,
+      "durations": [
+        36,
+        293,
+        36,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "classes": [
+        177,
+        188
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5100522899386946,
+          "nll": 0.6929296249838902,
+          "trainSupport": 2,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsWEEKEND": {
+            "delta": 0.02371078254597908,
+            "lower": -0.016742424242424253,
+            "repairs": 63,
+            "harms": 58,
+            "flips": 121
+          },
+          "vsWEEKDAY": {
+            "delta": 0.018617021276595744,
+            "lower": -0.042987804878048784,
+            "repairs": 102,
+            "harms": 95,
+            "flips": 197
+          },
+          "vsEDGE": {
+            "delta": -0.038901911287414354,
+            "lower": -0.058281287533029066,
+            "repairs": 6,
+            "harms": 21,
+            "flips": 27
+          },
+          "vsLAG": {
+            "delta": 0.01630304123091717,
+            "lower": -0.0030728306732709584,
+            "repairs": 21,
+            "harms": 14,
+            "flips": 35
+          }
+        },
+        {
+          "name": "WEEKEND",
+          "ba": 0.4863415073927155,
+          "nll": 0.6969614921786466,
+          "trainSupport": 4,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.02371078254597908,
+            "lower": -0.07127749576988157,
+            "repairs": 58,
+            "harms": 63,
+            "flips": 121
+          },
+          "vsWEEKEND": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsWEEKDAY": {
+            "delta": -0.005093761269383323,
+            "lower": -0.043980225477783824,
+            "repairs": 65,
+            "harms": 63,
+            "flips": 128
+          },
+          "vsEDGE": {
+            "delta": -0.06261269383339342,
+            "lower": -0.1047348599890664,
+            "repairs": 47,
+            "harms": 67,
+            "flips": 114
+          },
+          "vsLAG": {
+            "delta": -0.007407741315061889,
+            "lower": -0.046090225563909765,
+            "repairs": 79,
+            "harms": 77,
+            "flips": 156
+          }
+        },
+        {
+          "name": "WEEKDAY",
+          "ba": 0.49143526866209886,
+          "nll": 0.7005759707182171,
+          "trainSupport": 14,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.018617021276595744,
+            "lower": -0.09016738921001927,
+            "repairs": 95,
+            "harms": 102,
+            "flips": 197
+          },
+          "vsWEEKEND": {
+            "delta": 0.005093761269383323,
+            "lower": -0.03931724013691226,
+            "repairs": 63,
+            "harms": 65,
+            "flips": 128
+          },
+          "vsWEEKDAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEDGE": {
+            "delta": -0.0575189325640101,
+            "lower": -0.12864823348694315,
+            "repairs": 87,
+            "harms": 109,
+            "flips": 196
+          },
+          "vsLAG": {
+            "delta": -0.0023139800456785722,
+            "lower": -0.06962976319269143,
+            "repairs": 96,
+            "harms": 96,
+            "flips": 192
+          }
+        },
+        {
+          "name": "MONTH-EDGE",
+          "ba": 0.5489542012261089,
+          "nll": 0.6861838508019172,
+          "trainSupport": 6,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.038901911287414354,
+            "lower": 0.019787412923372567,
+            "repairs": 21,
+            "harms": 6,
+            "flips": 27
+          },
+          "vsWEEKEND": {
+            "delta": 0.06261269383339342,
+            "lower": 0.02598905723905723,
+            "repairs": 67,
+            "harms": 47,
+            "flips": 114
+          },
+          "vsWEEKDAY": {
+            "delta": 0.0575189325640101,
+            "lower": -0.0007094553797850484,
+            "repairs": 109,
+            "harms": 87,
+            "flips": 196
+          },
+          "vsEDGE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": 0.055204952518331525,
+            "lower": 0.038863636363636364,
+            "repairs": 42,
+            "harms": 20,
+            "flips": 62
+          }
+        },
+        {
+          "name": "EDGE-WEEK",
+          "ba": 0.5142144488520255,
+          "nll": 0.6921620124483536,
+          "trainSupport": 12,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.004162158913330927,
+            "lower": -0.07393963128087722,
+            "repairs": 124,
+            "harms": 122,
+            "flips": 246
+          },
+          "vsWEEKEND": {
+            "delta": 0.02787294145931002,
+            "lower": -0.013442811347002953,
+            "repairs": 66,
+            "harms": 59,
+            "flips": 125
+          },
+          "vsWEEKDAY": {
+            "delta": 0.02277918018992667,
+            "lower": -0.01511599951917298,
+            "repairs": 65,
+            "harms": 56,
+            "flips": 121
+          },
+          "vsEDGE": {
+            "delta": -0.03473975237408342,
+            "lower": -0.10668202764976958,
+            "repairs": 103,
+            "harms": 116,
+            "flips": 219
+          },
+          "vsLAG": {
+            "delta": 0.02046520014424811,
+            "lower": -0.047211203269623754,
+            "repairs": 121,
+            "harms": 112,
+            "flips": 233
+          }
+        },
+        {
+          "name": "EDGE-LAG7",
+          "ba": 0.49374924870777737,
+          "nll": 0.6943088319610318,
+          "trainSupport": 6,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.01630304123091717,
+            "lower": -0.035705636616819025,
+            "repairs": 14,
+            "harms": 21,
+            "flips": 35
+          },
+          "vsWEEKEND": {
+            "delta": 0.007407741315061889,
+            "lower": -0.02435642370531141,
+            "repairs": 77,
+            "harms": 79,
+            "flips": 156
+          },
+          "vsWEEKDAY": {
+            "delta": 0.0023139800456785722,
+            "lower": -0.05414781297134238,
+            "repairs": 96,
+            "harms": 96,
+            "flips": 192
+          },
+          "vsEDGE": {
+            "delta": -0.055204952518331525,
+            "lower": -0.0716582521937733,
+            "repairs": 20,
+            "harms": 42,
+            "flips": 62
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "QUARTER",
+          "ba": 0.5100522899386946,
+          "nll": 0.6955032443934973,
+          "trainSupport": 4,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsWEEKEND": {
+            "delta": 0.02371078254597908,
+            "lower": -0.016742424242424253,
+            "repairs": 63,
+            "harms": 58,
+            "flips": 121
+          },
+          "vsWEEKDAY": {
+            "delta": 0.018617021276595744,
+            "lower": -0.042987804878048784,
+            "repairs": 102,
+            "harms": 95,
+            "flips": 197
+          },
+          "vsEDGE": {
+            "delta": -0.038901911287414354,
+            "lower": -0.058281287533029066,
+            "repairs": 6,
+            "harms": 21,
+            "flips": 27
+          },
+          "vsLAG": {
+            "delta": 0.01630304123091717,
+            "lower": -0.0030728306732709584,
+            "repairs": 21,
+            "harms": 14,
+            "flips": 35
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2020,
+      "hi": 2022,
+      "n": 731,
+      "train": 2913,
+      "closed": 144,
+      "durations": [
+        72,
+        587,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "classes": [
+        333,
+        398
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.573618844975629,
+          "nll": 0.690930047559291,
+          "trainSupport": 2,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsWEEKEND": {
+            "delta": 0.053880513679508635,
+            "lower": 0.021420992800303157,
+            "repairs": 148,
+            "harms": 134,
+            "flips": 282
+          },
+          "vsWEEKDAY": {
+            "delta": 0.07804412452653658,
+            "lower": 0.03598014888337469,
+            "repairs": 207,
+            "harms": 148,
+            "flips": 355
+          },
+          "vsEDGE": {
+            "delta": 0.005915463201895361,
+            "lower": -0.007072737401568878,
+            "repairs": 19,
+            "harms": 18,
+            "flips": 37
+          },
+          "vsLAG": {
+            "delta": 0.014950880528769979,
+            "lower": 0.0014849240535026106,
+            "repairs": 37,
+            "harms": 21,
+            "flips": 58
+          }
+        },
+        {
+          "name": "WEEKEND",
+          "ba": 0.5197383312961202,
+          "nll": 0.6916901683015104,
+          "trainSupport": 4,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.053880513679508635,
+            "lower": -0.08395872420262662,
+            "repairs": 134,
+            "harms": 148,
+            "flips": 282
+          },
+          "vsWEEKEND": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsWEEKDAY": {
+            "delta": 0.024163610847027922,
+            "lower": -0.005336102719033231,
+            "repairs": 177,
+            "harms": 132,
+            "flips": 309
+          },
+          "vsEDGE": {
+            "delta": -0.04796505047761329,
+            "lower": -0.07775595047740874,
+            "repairs": 129,
+            "harms": 142,
+            "flips": 271
+          },
+          "vsLAG": {
+            "delta": -0.03892963315073869,
+            "lower": -0.06645507443512433,
+            "repairs": 171,
+            "harms": 169,
+            "flips": 340
+          }
+        },
+        {
+          "name": "WEEKDAY",
+          "ba": 0.49557472044909234,
+          "nll": 0.6954671916386769,
+          "trainSupport": 14,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.07804412452653658,
+            "lower": -0.12124666114027817,
+            "repairs": 148,
+            "harms": 207,
+            "flips": 355
+          },
+          "vsWEEKEND": {
+            "delta": -0.024163610847027922,
+            "lower": -0.05274169184290031,
+            "repairs": 132,
+            "harms": 177,
+            "flips": 309
+          },
+          "vsWEEKDAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEDGE": {
+            "delta": -0.07212866132464123,
+            "lower": -0.11418516471707962,
+            "repairs": 152,
+            "harms": 210,
+            "flips": 362
+          },
+          "vsLAG": {
+            "delta": -0.06309324399776661,
+            "lower": -0.10468433300803243,
+            "repairs": 155,
+            "harms": 198,
+            "flips": 353
+          }
+        },
+        {
+          "name": "MONTH-EDGE",
+          "ba": 0.5677033817737336,
+          "nll": 0.6929797363485359,
+          "trainSupport": 6,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.005915463201895361,
+            "lower": -0.020025282344748235,
+            "repairs": 18,
+            "harms": 19,
+            "flips": 37
+          },
+          "vsWEEKEND": {
+            "delta": 0.04796505047761329,
+            "lower": 0.017811934900542503,
+            "repairs": 142,
+            "harms": 129,
+            "flips": 271
+          },
+          "vsWEEKDAY": {
+            "delta": 0.07212866132464123,
+            "lower": 0.032134092175196104,
+            "repairs": 210,
+            "harms": 152,
+            "flips": 362
+          },
+          "vsEDGE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": 0.009035417326874608,
+            "lower": -0.010947039072039075,
+            "repairs": 55,
+            "harms": 40,
+            "flips": 95
+          }
+        },
+        {
+          "name": "EDGE-WEEK",
+          "ba": 0.5368245129551662,
+          "nll": 0.6922963936918584,
+          "trainSupport": 12,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.03679433202046267,
+            "lower": -0.06449984054427554,
+            "repairs": 97,
+            "harms": 138,
+            "flips": 235
+          },
+          "vsWEEKEND": {
+            "delta": 0.017086181659046018,
+            "lower": -0.011583929703777474,
+            "repairs": 221,
+            "harms": 248,
+            "flips": 469
+          },
+          "vsWEEKDAY": {
+            "delta": 0.04124979250607391,
+            "lower": 0.003916795583462251,
+            "repairs": 170,
+            "harms": 152,
+            "flips": 322
+          },
+          "vsEDGE": {
+            "delta": -0.030878868818567315,
+            "lower": -0.05518619026081713,
+            "repairs": 79,
+            "harms": 119,
+            "flips": 198
+          },
+          "vsLAG": {
+            "delta": -0.0218434514916927,
+            "lower": -0.04842831298055179,
+            "repairs": 91,
+            "harms": 116,
+            "flips": 207
+          }
+        },
+        {
+          "name": "EDGE-LAG7",
+          "ba": 0.558667964446859,
+          "nll": 0.6918008702034021,
+          "trainSupport": 6,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.014950880528769979,
+            "lower": -0.02951342030289399,
+            "repairs": 21,
+            "harms": 37,
+            "flips": 58
+          },
+          "vsWEEKEND": {
+            "delta": 0.03892963315073869,
+            "lower": 0.009223426212590313,
+            "repairs": 169,
+            "harms": 171,
+            "flips": 340
+          },
+          "vsWEEKDAY": {
+            "delta": 0.06309324399776661,
+            "lower": 0.021669311569560947,
+            "repairs": 198,
+            "harms": 155,
+            "flips": 353
+          },
+          "vsEDGE": {
+            "delta": -0.009035417326874608,
+            "lower": -0.028611945278611953,
+            "repairs": 40,
+            "harms": 55,
+            "flips": 95
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "QUARTER",
+          "ba": 0.573618844975629,
+          "nll": 0.6929511851772309,
+          "trainSupport": 4,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsWEEKEND": {
+            "delta": 0.053880513679508635,
+            "lower": 0.021420992800303157,
+            "repairs": 148,
+            "harms": 134,
+            "flips": 282
+          },
+          "vsWEEKDAY": {
+            "delta": 0.07804412452653658,
+            "lower": 0.03598014888337469,
+            "repairs": 207,
+            "harms": 148,
+            "flips": 355
+          },
+          "vsEDGE": {
+            "delta": 0.005915463201895361,
+            "lower": -0.007072737401568878,
+            "repairs": 19,
+            "harms": 18,
+            "flips": 37
+          },
+          "vsLAG": {
+            "delta": 0.014950880528769979,
+            "lower": 0.0014849240535026106,
+            "repairs": 37,
+            "harms": 21,
+            "flips": 58
+          }
+        }
+      ]
+    }
+  ]
+}
