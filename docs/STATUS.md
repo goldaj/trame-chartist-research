@@ -4177,3 +4177,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Dominance robuste aux ex æquo J+1](../results/experiments/20261228_d1_dominance_tie_robust_clock/REPORT.md) : 54 évaluations, 16 807 fixtures (correction alphabet avant score), 1542 codes distincts, 457 fermetures retardées, replays exacts. ROBUST55,161 % en2019 bornes+1,909/+1,449 vsCOARSE/CLOCK mais −1,992 vsLAST ; 2020/21 51,163 vs57,362,158R197H borne−9,655. EXACT +14 raw mais BA56,767 <LAST. **377 lots,14 734 évaluations (135 H1,242 J1/autres),2 821 rapports,5 553 historiques supplémentaires restant.** Aucune promotion ni réserve.
+
+
+- [Contexte monde dominance robuste aux ex æquo](../results/experiments/20261228_world_d1_peer_dominance_tie_context/REPORT.md) : 96 évaluations,16 807 fixtures,6000 ROB≠COARSE,16 SHA,deux replays exacts. BTC2020/21 PEER-COARSE59,415 vsCOUNT59,011 (99R95H,borne−2,835), OWN-COARSE59,274 (borne−2,228), PEER-ROB53,265 (132R167H,borne−10,337). BTC2019 PEER-LAG56,906 borne+1,766 vsCOUNT et+2,041 vsLAST mais ne transporte pas. **378 lots,14 830 évaluations (135 H1,243 J1/autres),2 821 rapports,5 553 historiques supplémentaires restant.** Aucun 60 % confirmé, réserve fermée.
