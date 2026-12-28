@@ -17,7 +17,7 @@
 | LTC | 2019 | 54,332 | 54,692 | 53,303 | 54,392 | -1,659 | 53,604 | 72,875 | 21 |
 | LTC | 2020–21 | 51,533 | 52,449 | 51,581 | 51,663 | -1,714 | 52,367 | 66,000 | 62 |
 
-Les colonnes sont des pourcentages BA sauf le nombre final et la borne en points. L'oracle connaît la vraie réponse, donc ne constitue pas un modèle prédictif. 2019 : 330 TRAIN et 365 DEV ; 2020–21 : 695 TRAIN et 731 DEV. COUNT/OWN/PEER reprennent les mêmes résultats à vérifier par comparaison d'agrégats de l'étude source. L'union causale, au contraire de l'unanimité, applique tous les désaccords.
+Les colonnes sont des pourcentages BA sauf le nombre final et la borne en points. L'oracle connaît la vraie réponse, donc ne constitue pas un modèle prédictif. 2019 : 330 TRAIN et 365 DEV ; 2020–21 : 695 TRAIN et 731 DEV. COUNT/OWN/PEER reproduisent exactement les 24 BA correspondantes du pilote d'origine (écart nul sur les huit fenêtres et les trois bras). L'union causale, au contraire de l'unanimité, applique tous les désaccords.
 
 ## Diagnostic BTC 2020–21
 
