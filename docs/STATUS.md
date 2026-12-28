@@ -1757,6 +1757,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Relecture historique 098](../research/glass_ceiling/historical_report_review_20261227/batch_098.md) : **2 010 rapports lus**, 11 chemins restent. PERSISTENCE/PATHDECAY/BINANCEMARK sensibilité marque départ/horizon déjà ancienne, sans mécanisme causal prouvé ; SPLINEGATE/COMPRESS témoins capacité et ordre. EUROVIEW/TRICOLOUR et réseau cohorte non indépendante. **307 lots, 10 779 évaluations** inchangés. Réserve fermée.
 
+- [Écart d'ouverture des pairs J+1](../results/experiments/20261228_world_d1_peer_open_gap_body/REPORT.md) : 80 évaluations,1176 fixtures. BTC BODY58,450 vsCOUNT59,011 %, +1 net mais BA inférieure borne−2,601. GAP-VOTE53,017−44 net, OPPOSE53,568. BODY-NET-DELTA bijectif avec BODY lorsque COUNT connu, lissage nominal peut différer. **308 lots,10 859 évaluations,2 010 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
