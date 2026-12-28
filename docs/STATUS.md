@@ -1177,6 +1177,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 1141–1160)](../research/glass_ceiling/historical_report_review_20261227/batch_058.md) : SPARSECLAUSE rappelle redistribution entre rappels et BA≠corrections nettes, AMPLITUDEHEAD témoin auxiliaire décalé, CLOCKAUGMENT/VENUEINVARIANT mêmes labels, OILTEACHER durée calendrier, HNFRONT titre initial/exhaustivité, EURHOURPANEL non-réplication. **1210 rapports lus (50 reprise +1160 historiques),811 chemins restent ;201 lots/6354 ajustements,968 synthétiques précédents inchangés.** Réserve fermée.
 
+### 28 décembre 2026 · Occupation relative de plage multi-actifs
+- [64 ajustements](../results/experiments/20261228_world_d1_peer_range_occupancy/REPORT.md),355/720 TRAIN,365/731 DEV,384+125 fixtures. BTC OCC55,863/ALIGN55,765 vs COUNT59,011, bornes−5,496/−5,877. ETH ALIGN57,633 vs55,506 borne−0,134 ; LTC OWN53,859 vs COUNT51,533 borne+.428 mais négative vs LAST. Pas de transport. **202 lots,6418 ajustements (70 H+1,132 autres),968 synthétiques précédents,1210 rapports**, réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
