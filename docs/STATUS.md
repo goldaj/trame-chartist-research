@@ -4222,3 +4222,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Inventaire historique supplémentaire 046](../research/glass_ceiling/historical_report_inventory_20261228/batch_046.md) : 20 textes lus intégralement, blobs et tailles conformes. VOTE-CYCLE alias trois votes mais pas cinq, XOR-TEMPORAL identité de deux changements, BAND-HOLE frontière identique sur marché, BITGAIN transfert déjà traité défavorable, MEDIANEXCEPT v1 sans fit. **386 lots,15 250 évaluations,2 941 rapports,5 433 historiques supplémentaires restant.** Aucun nouveau fit ni réserve.
+
+
+- [Inventaire historique supplémentaire 047](../research/glass_ceiling/historical_report_inventory_20261228/batch_047.md) : 20 textes lus intégralement, blobs et tailles conformes. BOUNDARY-CEILINGS budgets oracle, BOWFLIP erratum géométrique, CROSSING-COUPLING support joint, CONSENSUS-ORDER faux placebo, CPI-EDITION dépendance publication. **386 lots,15 250 évaluations,2 961 rapports,5 413 historiques supplémentaires restant.** Aucun nouveau fit ni réserve.
