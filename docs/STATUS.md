@@ -1233,6 +1233,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Mot de position dans les enveloppes J+1](../results/experiments/20261228_d1_interval_position_word/REPORT.md) : 48 ajustements, 6480 fixtures. COUNT53,516 vs LAST57,362 %, −23 nettes borne−8,150 pp ; JOINT53,718, RANK54,126, aucun transport. RANK2019 57,937 % est le même champ que spectre horizon, pas une découverte indépendante. **214 lots,6898 ajustements (74 H+1,140 autres),968 synthétiques précédents,1310 rapports lus.** Réserve fermée.
 
+- [Quotient exact du mot de position](../research/glass_ceiling/20261228_interval_position_word_quotient/REPORT.md) : 88 572 mots,369 055 constructions de rang,5430 vérifications. A,B,S : 73/243 cellules légales à n8, 69,959 % impossibles, rang strict A≤K≤8−B, 249 états avec rang, avant dernier signe. Diagnostic synthétique, pas de nouveau backtest ; **214 lots/6898 ajustements,1310 rapports lus** inchangés.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
