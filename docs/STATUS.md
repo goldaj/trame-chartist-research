@@ -4180,3 +4180,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Contexte monde dominance robuste aux ex æquo](../results/experiments/20261228_world_d1_peer_dominance_tie_context/REPORT.md) : 96 évaluations,16 807 fixtures,6000 ROB≠COARSE,16 SHA,deux replays exacts. BTC2020/21 PEER-COARSE59,415 vsCOUNT59,011 (99R95H,borne−2,835), OWN-COARSE59,274 (borne−2,228), PEER-ROB53,265 (132R167H,borne−10,337). BTC2019 PEER-LAG56,906 borne+1,766 vsCOUNT et+2,041 vsLAST mais ne transporte pas. **378 lots,14 830 évaluations (135 H1,243 J1/autres),2 821 rapports,5 553 historiques supplémentaires restant.** Aucun 60 % confirmé, réserve fermée.
+
+
+- [Inventaire historique supplémentaire 041](../research/glass_ceiling/historical_report_inventory_20261228/batch_041.md) : 20 textes lus intégralement SHA conformes. FRUSTRATED-CLOCK minimum31 impossible24, HALL-EXPIRY et FORMCUBE-OPEN viabilité causale, HARMONIC-QUOTIENT contenu à frontière fixe, JOINT-ROUTE identité bornée réfutée longueur11, JOINCERT même cadence à origines distinctes, IDLE-GAP-CROSS temps du silence. **378 lots,14 830 évaluations,2 841 rapports,5 533 historiques supplémentaires restant.** Aucun nouveau fit ni réserve.
