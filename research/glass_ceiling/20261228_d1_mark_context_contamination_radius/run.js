@@ -1,0 +1,19 @@
+function run(raw){
+const A=(x,m)=>{if(!x)throw Error(m)};let h=0xcbf29ce484222325n;for(let i=0;i<raw.length;i++)h=((h^BigInt(raw.charCodeAt(i)))*0x100000001b3n)&0xffffffffffffffffn;A(h.toString(16)==="8bc16902c74ab2e0","hash");
+function cents(s){A(/^\d+(?:\.\d{1,2})?$/.test(s),"decimal");let [a,b=""]=s.split(".");return 100*Number(a)+Number((b+"00").slice(0,2))}
+const rows=raw.trimEnd().split("\n").slice(1).map(l=>{let a=l.split(",");return {d:Date.parse(a[0].replace(" ","T")),o:cents(a[1]),h:cents(a[2]),l:cents(a[3]),c:cents(a[4])}});A(rows.length===3653&&rows[0].d===Date.UTC(2012,0,1)&&rows.at(-1).d===Date.UTC(2021,11,31),"dates");A(rows.every((r,i)=>r.l>0&&r.l<=Math.min(r.o,r.c)&&Math.max(r.o,r.c)<=r.h&&(!i||r.d-rows[i-1].d===86400000)),"grid");
+const sum=a=>a.reduce((x,y)=>x+y,0);function rng(seed){return()=>{seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return(seed>>>0)/4294967296}}
+function mark(a,b){let y=+(b.c>a.c);return [+(y===+(2*b.c>a.h+a.l)),+(y===+(b.h+b.l>2*a.c)),+(y===+(b.h+b.l>a.h+a.l))]}
+let candles=[];for(let o=1;o<=4;o++)for(let c=1;c<=4;c++)for(let l=1;l<=4;l++)for(let h=1;h<=4;h++)if(l<=Math.min(o,c)&&h>=Math.max(o,c))candles.push({o,c,l,h});
+let fixtures=0,distinct=0;let aff=a=>Object.fromEntries(Object.entries(a).map(([k,v])=>[k,3*v+5]));for(let a of candles)for(let b of candles){let w=mark(a,b);A(String(w)===String(mark(aff(a),aff(b))),"fixture");fixtures++;distinct+=+(w[0]!==w[1])}A(fixtures===2500&&distinct>0,"count");
+const names=["LAST","START","ARRIVE","JOINT","COUNT","LAG-JOINT","LAG-COUNT","RICH","RICH-COUNT","RICH-LAG-COUNT","BODY"],sizes=[2,4,4,16,8,16,8,16,64,64,4];
+const mask=x=>4*x[0]+2*x[1]+x[2];let cases=[];for(let t=3;t<rows.length-1;t++){let a=rows[t],b=rows[t+1],last=+(a.c>rows[t-1].c),body=+(a.c>a.o),rich=8*last+4*body+2* +(2*a.c>a.h+a.l)+ +(a.c>rows[t-3].c);let m=mark(rows[t-1],a),l=mark(rows[t-2],rows[t-1]);cases.push({d:b.d,y:+(b.c>a.c),m,l,x:[last,2*last+m[0],2*last+m[1],8*last+mask(m),4*last+sum(m),8*last+mask(l),4*last+sum(l),rich,4*rich+sum(m),4*rich+sum(l),2*last+body]})}
+function D(n0,n1,N0,N1,K){return (K*n1+4)*(N0+4)-(K*n0+4)*(N1+4)}
+function radius(n0,n1,N0,N1,K){let d=D(n0,n1,N0,N1,K),need=d>0?d:1-d;let moves=d>0?[[K*(N0+4),n1],[K*(N1+4),N0-n0]]:[[K*(N0+4),N1-n1],[K*(N1+4),n0]];moves.sort((a,b)=>b[0]-a[0]);let used=0;for(let [g,c] of moves){let n=Math.min(c,Math.ceil(need/g));used+=n;need-=n*g;if(need<=0)return used}return Infinity}
+let checks=0;for(let K of [2,4,8,16,64])for(let N0=1;N0<=8;N0++)for(let N1=1;N1<=8;N1++)for(let n0=0;n0<=N0;n0++)for(let n1=0;n1<=N1;n1++){let d=D(n0,n1,N0,N1,K)>0,r=Infinity;for(let a=0;a<=N0;a++)for(let b=0;b<=N1;b++)if((D(a,b,N0,N1,K)>0)!==d)r=Math.min(r,Math.abs(a-n0)+Math.abs(b-n1));A(r===radius(n0,n1,N0,N1,K),"radius");checks++}
+let windows=[];for(let lo of [2015,2016,2017,2018,2019,2020]){let tr=cases.filter(x=>x.d<Date.UTC(lo,0,1)),N=[tr.filter(x=>x.y===0).length,tr.filter(x=>x.y===1).length];
+let cells=names.map((_,j)=>{let K=sizes[j],a=Array.from({length:K},()=>[0,0]);for(let r of tr)a[r.x[j]][r.y]++;return a.map(([n0,n1],i)=>({mass:n0+n1,rad:radius(n0,n1,...N,K),pred:+(D(n0,n1,...N,K)>0),last:Math.floor(i/(K/2))}))});
+let dist=(r)=>{let a=r.filter(x=>x.mass>0),m=sum(a.map(x=>x.mass));return {cells:a.length,mass:m,min:a.length?Math.min(...a.map(x=>x.rad)):null,cell_counts:[1,2,5,10].map(k=>a.filter(x=>x.rad<=k).length),train_mass:[1,2,5,10].map(k=>sum(a.filter(x=>x.rad<=k).map(x=>x.mass))),median_radius:a.length?a.map(x=>x.rad).sort((a,b)=>a-b)[Math.floor((a.length-1)/2)]:null,inf:a.filter(x=>x.rad===Infinity).length}}
+windows.push({lo,N,results:names.map((name,j)=>({name,all:dist(cells[j]),divergent:dist(cells[j].filter(x=>x.pred!==cells[0][x.last].pred))}))})}
+return {checks,mark_fixtures:fixtures,windows}}
+if(typeof require!=="undefined"&&require.main===module)console.log(JSON.stringify(run(require("fs").readFileSync(process.argv[2],"utf8")),null,2));
