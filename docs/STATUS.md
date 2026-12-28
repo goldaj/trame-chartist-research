@@ -1321,6 +1321,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 1361–1380)](../research/glass_ceiling/historical_report_review_20261227/batch_069.md) : CLAUSECART décodeur seul, QUOTELEXICON couverture≠prédiction, QUOTEAHEAD classe majoritaire, ACCENTTIES/STREAM égalités et mémoire persistante, EXPECTATIONJOBCLOCK annonces as-of et support. **1430 rapports lus (50+1380),591 chemins restent ;241 lots/7880 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
 
+- [Vote monde de décalage local](../results/experiments/20261228_world_d1_peer_directed_lag_vote/REPORT.md) :64 évaluations,6561 fixtures. BTC LEAD55,594 vs COUNT59,011 (−19 nettes, borne−6,643),1300 sélections/2193,596/731 jours actifs. LEAD/REVERSE différents731/731 mais parités opposées si 3 votes non nuls répartis. LTC ALL53,662 vs51,533 mais pas vs LAST ni transport. **242 lots,7944 évaluations (86 H+1,156 autres),17786 candidats internes,968 précédents,1430 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
