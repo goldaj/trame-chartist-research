@@ -1275,6 +1275,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [HMM cyclique 3 états H+1](../results/experiments/20261228_h1_three_cycle_hidden_regime/REPORT.md) : 12 évaluations,48 fixtures. CYCLE-A53,751/55,634 vs LAST54,907/57,060, −23 nettes chacune ; B53,689/55,775,−13/−17. Mieux que HMM2 signe mais sous LAST. MOM symétrique infaisable, OBS2 exact LAST malgré NLL meilleure. **229 lots,7398 ajustements (81 H+1,148 autres),968 synthétiques précédents,1350 rapports lus.** Réserve fermée.
 
+- [Alias de mémoire observée à deux retards négatifs](../research/glass_ceiling/20261228_stationary_binary_second_order_alias/REPORT.md) : 439754 compositions,1378 stationnaires,193 deux covariances négatives ;14 mêmes BA,9 mêmes décisions sur support,179 gains stricts théoriques. Construction N30 toutes cellules positives et exact LAST malgré c1,c2<0 ; ne prouve pas un effet marché. **229 lots/7398 ajustements,1350 rapports lus** inchangés.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
