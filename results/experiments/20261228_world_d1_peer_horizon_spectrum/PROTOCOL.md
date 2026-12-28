@@ -1,0 +1,8 @@
+# Préenregistrement : spectre de majorité des pairs à horizons rétrospectifs
+
+Le token monde ne doit pas seulement compter les pairs en hausse à t. Hypothèse : une majorité à plusieurs durées finissant au présent peut distinguer les situations de même COUNT, via changements et continuité du vote selon l'horizon. La cible unique reste le sens à la prochaine clôture, pas huit prévisions. 
+
+- BTC/ETH/XRP/LTC/USD Bitstamp D1 2018–21 existant, seize empreintes, support commun dix clôtures précédentes contiguës, volume positif, prochaine clôture. TRAIN 2018 puis 2018–19 ; DEV2019 puis2020/21. Pour chaque cible, m[k]=majorité strictement positive des trois pairs sur le rendement net c_t-c_{t-k}, k1..8. m1 est exactement fonction du COUNT ; données exactes Fraction.
+- LAST signe cible seul, COUNT signe cible et compte hausses pairs courantes ; MAJ-COUNT ajoute nombre de majorités positives, TURN nombre de transitions entre horizons, RUN longueur du premier run−1, JOINT TURN/RUN ; ROT tourne les sept horizons anciens du mot m, conserve m1 et total ; LAG prend TURN/RUN de la veille avec COUNT actuel. Ni seuil appris ni retouche. Alphabet nominal, concentration 4 sur états, prior classes équilibré, seuil strict .5. 
+- 256 fixtures de rotation, invariance du total et m1 ; 64 ajustements,1000 bootstrap blocs 30 jours respectant segments contigus, graines20261228+année. BA/NLL, réparations/dégradations par classe vs LAST/COUNT/ROT/LAG, divergences de tokens. 
+- Un CPU <60s, pas de nouveau téléchargement, marché pré-2022, réserve fermée, DEV réutilisés ; aucun résultat individuel, poids ou prix brut. Aucune promotion. Exiger transport et avantage contre meilleur témoin.
