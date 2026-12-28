@@ -1323,6 +1323,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Vote monde de décalage local](../results/experiments/20261228_world_d1_peer_directed_lag_vote/REPORT.md) :64 évaluations,6561 fixtures. BTC LEAD55,594 vs COUNT59,011 (−19 nettes, borne−6,643),1300 sélections/2193,596/731 jours actifs. LEAD/REVERSE différents731/731 mais parités opposées si 3 votes non nuls répartis. LTC ALL53,662 vs51,533 mais pas vs LAST ni transport. **242 lots,7944 évaluations (86 H+1,156 autres),17786 candidats internes,968 précédents,1430 rapports.** Réserve fermée.
 
+- [Alphabet légal du parseur haut/bas](../research/glass_ceiling/20261228_envelope_parser_legal_output/REPORT.md) :390625 suites réalisables,4687500 contrôles, énumération directe concordante. JOINT DYN47/75 (37,33% prior nominal impossible), FIXED73/75 ; longueur incluse DYN125/525 (76,19% impossible). COUNT11/27 vs9/27. Initial U interdit net− et D net+. Pas nouveau backtest ; **242 lots,7944 évaluations,17786 candidats internes,968 précédents,1430 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
