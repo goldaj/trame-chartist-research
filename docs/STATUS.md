@@ -1423,6 +1423,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [64 évaluations](../results/experiments/20261228_world_d1_interleaved_rank_clock/REPORT.md),10657 fixtures231192 préfixes. BTC 292/278/273 fermetures DYN20/10/FIX8 ; seulement1 jour de 3 fermetures simultanées,299/731 sans pair frais, FRESH distinct vote complet589/731, mais53,090 vsCOUNT59,011,−36 nettes borne−9,378 pp ; retard56,225 meilleur sans gain. Pas de transport. **257 lots,8559 évaluations (92 H+1,165 autres),17786 candidats internes,968 précédents,1530 rapports.** Réserve fermée.
 
+### 28 décembre 2026 · Relecture historique 075
+
+- [20 autres rapports (positions 1481–1500)](../research/glass_ceiling/historical_report_review_20261227/batch_075.md) : RECOVERABLEBASIS axes muets TRAIN, ETHSWITCHCLOCK longueur recode signe, PAYROLLVINTAGELEVELS reconstruction conditionnelle, BRANCH/SPECTRALBUDGET Brier≠BA, REFUGECLOSE horaires et données GLD non qualifiées, TRIFAMILYTOKEN absence≠zéro. **1550 rapports lus (50+1500),471 chemins restent ;257 lots/8559 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
