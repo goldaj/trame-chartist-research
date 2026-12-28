@@ -1455,6 +1455,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 1521–1540)](../research/glass_ceiling/historical_report_review_20261227/batch_077.md) : PRINTBUDGET/ORDINALQUOTA frontières, INVFANOUT/INVPAIRCLOCK réception et recouvrement, SPANPHANTOM arcs chevauchants, RELAYRANK recodage, VENUERELAY leadership non établi, QUOTALOSS décodeur seul. **1590 rapports lus (50+1540),431 chemins restent ;261 lots/8703 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
 
+### 28 décembre 2026 · Rang de clôture pondéré par le volume H+1
+
+- [16 évaluations,4096 fixtures](../results/experiments/20261228_h1_volume_weighted_price_rank/REPORT.md). **6 bras enrichis exact LAST sur2892** malgré615 rangs pondérés distincts du compte. ROT seul 148/150 flips,+8/+8 nettes, 55,175/57,360 vs54,976/56,922, bornes négatives; aucun effet de l'appariement réel. **262 lots,8719 évaluations (95 H+1,167 autres),17786 candidats internes,968 précédents,1590 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
