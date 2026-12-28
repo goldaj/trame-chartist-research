@@ -1,0 +1,1792 @@
+{
+  "fixtures": 525,
+  "legal": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "windows": [
+    {
+      "lo": 2015,
+      "hi": 2016,
+      "n": 365,
+      "trainZero": 23,
+      "testZero": 3,
+      "classes": [
+        177,
+        188
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 1076,
+          "support": 2,
+          "ba": 0.4405878110349801,
+          "raw": 0.4410958904109589,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": -0.03143406659454261,
+            "lower": -0.057653030576079775,
+            "repairs": 20,
+            "harms": 33,
+            "flips": 53
+          },
+          "vsDUP": {
+            "delta": -0.03143406659454261,
+            "lower": -0.057653030576079775,
+            "repairs": 20,
+            "harms": 33,
+            "flips": 53
+          }
+        },
+        {
+          "name": "TERNARY",
+          "train": 1076,
+          "support": 3,
+          "ba": 0.43759766798894095,
+          "raw": 0.4383561643835616,
+          "vsLAST": {
+            "delta": -0.0029901430460391874,
+            "lower": -0.008805144849140523,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          },
+          "vsNATIVE": {
+            "delta": -0.03442420964058179,
+            "lower": -0.06270676691729324,
+            "repairs": 21,
+            "harms": 35,
+            "flips": 56
+          },
+          "vsDUP": {
+            "delta": -0.03442420964058179,
+            "lower": -0.06270676691729324,
+            "repairs": 21,
+            "harms": 35,
+            "flips": 56
+          }
+        },
+        {
+          "name": "BODY",
+          "train": 1076,
+          "support": 6,
+          "ba": 0.43759766798894095,
+          "raw": 0.4383561643835616,
+          "vsLAST": {
+            "delta": -0.0029901430460391874,
+            "lower": -0.008805144849140523,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          },
+          "vsNATIVE": {
+            "delta": -0.03442420964058179,
+            "lower": -0.06270676691729324,
+            "repairs": 21,
+            "harms": 35,
+            "flips": 56
+          },
+          "vsDUP": {
+            "delta": -0.03442420964058179,
+            "lower": -0.06270676691729324,
+            "repairs": 21,
+            "harms": 35,
+            "flips": 56
+          }
+        },
+        {
+          "name": "WICK",
+          "train": 1076,
+          "support": 8,
+          "ba": 0.4691970188724606,
+          "raw": 0.473972602739726,
+          "vsLAST": {
+            "delta": 0.028609207837480465,
+            "lower": 0.003381234150464915,
+            "repairs": 32,
+            "harms": 20,
+            "flips": 52
+          },
+          "vsNATIVE": {
+            "delta": -0.002824858757062147,
+            "lower": -0.008522727272727272,
+            "repairs": 0,
+            "harms": 1,
+            "flips": 1
+          },
+          "vsDUP": {
+            "delta": -0.002824858757062147,
+            "lower": -0.008522727272727272,
+            "repairs": 0,
+            "harms": 1,
+            "flips": 1
+          }
+        },
+        {
+          "name": "JOINT",
+          "train": 1076,
+          "support": 14,
+          "ba": 0.47202187762952275,
+          "raw": 0.4767123287671233,
+          "vsLAST": {
+            "delta": 0.03143406659454261,
+            "lower": 0.0072064752963832135,
+            "repairs": 33,
+            "harms": 20,
+            "flips": 53
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-LAST",
+          "train": 1076,
+          "support": 3,
+          "ba": 0.4405878110349801,
+          "raw": 0.4410958904109589,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": 0.0029901430460391874,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 1,
+            "flips": 3
+          },
+          "vsDUP": {
+            "delta": -0.03143406659454261,
+            "lower": -0.057653030576079775,
+            "repairs": 20,
+            "harms": 33,
+            "flips": 53
+          }
+        },
+        {
+          "name": "MIRROR-BODY",
+          "train": 1076,
+          "support": 6,
+          "ba": 0.4405878110349801,
+          "raw": 0.4410958904109589,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": 0.0029901430460391874,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 1,
+            "flips": 3
+          },
+          "vsDUP": {
+            "delta": -0.03143406659454261,
+            "lower": -0.057653030576079775,
+            "repairs": 20,
+            "harms": 33,
+            "flips": 53
+          }
+        },
+        {
+          "name": "MIRROR-WICK",
+          "train": 1076,
+          "support": 8,
+          "ba": 0.43759766798894095,
+          "raw": 0.4383561643835616,
+          "vsLAST": {
+            "delta": -0.0029901430460391874,
+            "lower": -0.008805144849140523,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          },
+          "vsNATIVE": {
+            "delta": -0.031599350883519645,
+            "lower": -0.06133633633633634,
+            "repairs": 21,
+            "harms": 34,
+            "flips": 55
+          },
+          "vsDUP": {
+            "delta": -0.03442420964058179,
+            "lower": -0.06270676691729324,
+            "repairs": 21,
+            "harms": 35,
+            "flips": 56
+          }
+        },
+        {
+          "name": "MIRROR-JOINT",
+          "train": 1076,
+          "support": 14,
+          "ba": 0.43759766798894095,
+          "raw": 0.4383561643835616,
+          "vsLAST": {
+            "delta": -0.0029901430460391874,
+            "lower": -0.008805144849140523,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          },
+          "vsNATIVE": {
+            "delta": -0.03442420964058179,
+            "lower": -0.06270676691729324,
+            "repairs": 21,
+            "harms": 35,
+            "flips": 56
+          },
+          "vsDUP": {
+            "delta": -0.03442420964058179,
+            "lower": -0.06270676691729324,
+            "repairs": 21,
+            "harms": 35,
+            "flips": 56
+          }
+        },
+        {
+          "name": "MIRROR-JOINT-DUP",
+          "train": 1076,
+          "support": 14,
+          "ba": 0.47202187762952275,
+          "raw": 0.4767123287671233,
+          "vsLAST": {
+            "delta": 0.03143406659454261,
+            "lower": 0.0072064752963832135,
+            "repairs": 33,
+            "harms": 20,
+            "flips": 53
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2016,
+      "hi": 2017,
+      "n": 366,
+      "trainZero": 26,
+      "testZero": 0,
+      "classes": [
+        156,
+        210
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 1441,
+          "support": 2,
+          "ba": 0.5306776556776557,
+          "raw": 0.5191256830601093,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": 0.06492673992673993,
+            "lower": 0.003430531732418529,
+            "repairs": 125,
+            "harms": 96,
+            "flips": 221
+          },
+          "vsDUP": {
+            "delta": 0.06492673992673993,
+            "lower": 0.003430531732418529,
+            "repairs": 125,
+            "harms": 96,
+            "flips": 221
+          }
+        },
+        {
+          "name": "TERNARY",
+          "train": 1441,
+          "support": 3,
+          "ba": 0.5,
+          "raw": 0.4262295081967213,
+          "vsLAST": {
+            "delta": -0.03067765567765568,
+            "lower": -0.06815856777493606,
+            "repairs": 61,
+            "harms": 95,
+            "flips": 156
+          },
+          "vsNATIVE": {
+            "delta": 0.03424908424908424,
+            "lower": -0.0015621171281548496,
+            "repairs": 56,
+            "harms": 61,
+            "flips": 117
+          },
+          "vsDUP": {
+            "delta": 0.03424908424908424,
+            "lower": -0.0015621171281548496,
+            "repairs": 56,
+            "harms": 61,
+            "flips": 117
+          }
+        },
+        {
+          "name": "BODY",
+          "train": 1441,
+          "support": 6,
+          "ba": 0.5259157509157508,
+          "raw": 0.5136612021857924,
+          "vsLAST": {
+            "delta": -0.004761904761904762,
+            "lower": -0.010101010101010102,
+            "repairs": 0,
+            "harms": 2,
+            "flips": 2
+          },
+          "vsNATIVE": {
+            "delta": 0.06016483516483517,
+            "lower": -0.004196275422690514,
+            "repairs": 123,
+            "harms": 96,
+            "flips": 219
+          },
+          "vsDUP": {
+            "delta": 0.06016483516483517,
+            "lower": -0.004196275422690514,
+            "repairs": 123,
+            "harms": 96,
+            "flips": 219
+          }
+        },
+        {
+          "name": "WICK",
+          "train": 1441,
+          "support": 9,
+          "ba": 0.46575091575091576,
+          "raw": 0.43989071038251365,
+          "vsLAST": {
+            "delta": -0.06492673992673993,
+            "lower": -0.1260322822822823,
+            "repairs": 96,
+            "harms": 125,
+            "flips": 221
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "JOINT",
+          "train": 1441,
+          "support": 15,
+          "ba": 0.46575091575091576,
+          "raw": 0.43989071038251365,
+          "vsLAST": {
+            "delta": -0.06492673992673993,
+            "lower": -0.1260322822822823,
+            "repairs": 96,
+            "harms": 125,
+            "flips": 221
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-LAST",
+          "train": 1441,
+          "support": 3,
+          "ba": 0.4693223443223443,
+          "raw": 0.4808743169398907,
+          "vsLAST": {
+            "delta": -0.06135531135531136,
+            "lower": -0.13631713554987213,
+            "repairs": 176,
+            "harms": 190,
+            "flips": 366
+          },
+          "vsNATIVE": {
+            "delta": -0.030677655677655624,
+            "lower": -0.06815856777493606,
+            "repairs": 115,
+            "harms": 95,
+            "flips": 210
+          },
+          "vsDUP": {
+            "delta": 0.0035714285714285587,
+            "lower": -0.033603881517865156,
+            "repairs": 80,
+            "harms": 65,
+            "flips": 145
+          }
+        },
+        {
+          "name": "MIRROR-BODY",
+          "train": 1441,
+          "support": 6,
+          "ba": 0.49523809523809526,
+          "raw": 0.5683060109289617,
+          "vsLAST": {
+            "delta": -0.035439560439560425,
+            "lower": -0.07150412523799451,
+            "repairs": 115,
+            "harms": 97,
+            "flips": 212
+          },
+          "vsNATIVE": {
+            "delta": -0.030677655677655624,
+            "lower": -0.06815856777493606,
+            "repairs": 115,
+            "harms": 95,
+            "flips": 210
+          },
+          "vsDUP": {
+            "delta": 0.029487179487179438,
+            "lower": -0.007042253521126751,
+            "repairs": 147,
+            "harms": 100,
+            "flips": 247
+          }
+        },
+        {
+          "name": "MIRROR-WICK",
+          "train": 1441,
+          "support": 9,
+          "ba": 0.46895604395604396,
+          "raw": 0.4426229508196721,
+          "vsLAST": {
+            "delta": -0.061721611721611724,
+            "lower": -0.1212742685261143,
+            "repairs": 96,
+            "harms": 124,
+            "flips": 220
+          },
+          "vsNATIVE": {
+            "delta": 0.003205128205128205,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          },
+          "vsDUP": {
+            "delta": 0.003205128205128205,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          }
+        },
+        {
+          "name": "MIRROR-JOINT",
+          "train": 1441,
+          "support": 15,
+          "ba": 0.5163003663003664,
+          "raw": 0.5300546448087432,
+          "vsLAST": {
+            "delta": -0.014377289377289382,
+            "lower": -0.05164348925410871,
+            "repairs": 61,
+            "harms": 57,
+            "flips": 118
+          },
+          "vsNATIVE": {
+            "delta": 0.050549450549450536,
+            "lower": -0.011394266111247248,
+            "repairs": 94,
+            "harms": 61,
+            "flips": 155
+          },
+          "vsDUP": {
+            "delta": 0.050549450549450536,
+            "lower": -0.011394266111247248,
+            "repairs": 94,
+            "harms": 61,
+            "flips": 155
+          }
+        },
+        {
+          "name": "MIRROR-JOINT-DUP",
+          "train": 1441,
+          "support": 15,
+          "ba": 0.46575091575091576,
+          "raw": 0.43989071038251365,
+          "vsLAST": {
+            "delta": -0.06492673992673993,
+            "lower": -0.1260322822822823,
+            "repairs": 96,
+            "harms": 125,
+            "flips": 221
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2017,
+      "hi": 2018,
+      "n": 365,
+      "trainZero": 26,
+      "testZero": 0,
+      "classes": [
+        148,
+        217
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 1807,
+          "support": 2,
+          "ba": 0.46596711919292566,
+          "raw": 0.44931506849315067,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": -0.004452609291318969,
+            "lower": -0.013076969918402143,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          },
+          "vsDUP": {
+            "delta": -0.004452609291318969,
+            "lower": -0.013076969918402143,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          }
+        },
+        {
+          "name": "TERNARY",
+          "train": 1807,
+          "support": 3,
+          "ba": 0.46596711919292566,
+          "raw": 0.44931506849315067,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": -0.004452609291318969,
+            "lower": -0.013076969918402143,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          },
+          "vsDUP": {
+            "delta": -0.004452609291318969,
+            "lower": -0.013076969918402143,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          }
+        },
+        {
+          "name": "BODY",
+          "train": 1807,
+          "support": 6,
+          "ba": 0.4704197284842446,
+          "raw": 0.4520547945205479,
+          "vsLAST": {
+            "delta": 0.004452609291318969,
+            "lower": -0.0038074978419040573,
+            "repairs": 2,
+            "harms": 1,
+            "flips": 3
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "WICK",
+          "train": 1807,
+          "support": 9,
+          "ba": 0.46596711919292566,
+          "raw": 0.44931506849315067,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": -0.004452609291318969,
+            "lower": -0.013076969918402143,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          },
+          "vsDUP": {
+            "delta": -0.004452609291318969,
+            "lower": -0.013076969918402143,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          }
+        },
+        {
+          "name": "JOINT",
+          "train": 1807,
+          "support": 15,
+          "ba": 0.4704197284842446,
+          "raw": 0.4520547945205479,
+          "vsLAST": {
+            "delta": 0.004452609291318969,
+            "lower": -0.0038074978419040573,
+            "repairs": 2,
+            "harms": 1,
+            "flips": 3
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-LAST",
+          "train": 1807,
+          "support": 3,
+          "ba": 0.46596711919292566,
+          "raw": 0.44931506849315067,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": -0.004452609291318969,
+            "lower": -0.013076969918402143,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          }
+        },
+        {
+          "name": "MIRROR-BODY",
+          "train": 1807,
+          "support": 6,
+          "ba": 0.46827126665836344,
+          "raw": 0.4520547945205479,
+          "vsLAST": {
+            "delta": 0.002304147465437788,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          },
+          "vsNATIVE": {
+            "delta": -0.002148461825881181,
+            "lower": -0.011311864195219372,
+            "repairs": 2,
+            "harms": 2,
+            "flips": 4
+          },
+          "vsDUP": {
+            "delta": -0.002148461825881181,
+            "lower": -0.011311864195219372,
+            "repairs": 2,
+            "harms": 2,
+            "flips": 4
+          }
+        },
+        {
+          "name": "MIRROR-WICK",
+          "train": 1807,
+          "support": 9,
+          "ba": 0.5223564578403288,
+          "raw": 0.5342465753424658,
+          "vsLAST": {
+            "delta": 0.056389338647403156,
+            "lower": 0.013642131979695438,
+            "repairs": 91,
+            "harms": 60,
+            "flips": 151
+          },
+          "vsNATIVE": {
+            "delta": 0.056389338647403156,
+            "lower": 0.013642131979695438,
+            "repairs": 91,
+            "harms": 60,
+            "flips": 151
+          },
+          "vsDUP": {
+            "delta": 0.05193672935608419,
+            "lower": 0.00977272727272728,
+            "repairs": 90,
+            "harms": 60,
+            "flips": 150
+          }
+        },
+        {
+          "name": "MIRROR-JOINT",
+          "train": 1807,
+          "support": 15,
+          "ba": 0.5223564578403288,
+          "raw": 0.5342465753424658,
+          "vsLAST": {
+            "delta": 0.056389338647403156,
+            "lower": 0.01452320058458166,
+            "repairs": 90,
+            "harms": 59,
+            "flips": 149
+          },
+          "vsNATIVE": {
+            "delta": 0.05193672935608419,
+            "lower": 0.009365079365079368,
+            "repairs": 90,
+            "harms": 60,
+            "flips": 150
+          },
+          "vsDUP": {
+            "delta": 0.05193672935608419,
+            "lower": 0.009365079365079368,
+            "repairs": 90,
+            "harms": 60,
+            "flips": 150
+          }
+        },
+        {
+          "name": "MIRROR-JOINT-DUP",
+          "train": 1807,
+          "support": 15,
+          "ba": 0.4704197284842446,
+          "raw": 0.4520547945205479,
+          "vsLAST": {
+            "delta": 0.004452609291318969,
+            "lower": -0.0038074978419040573,
+            "repairs": 2,
+            "harms": 1,
+            "flips": 3
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2018,
+      "hi": 2019,
+      "n": 365,
+      "trainZero": 26,
+      "testZero": 0,
+      "classes": [
+        186,
+        179
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 2172,
+          "support": 2,
+          "ba": 0.4436835465849702,
+          "raw": 0.4438356164383562,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": -0.03616267195290443,
+            "lower": -0.08618618618618619,
+            "repairs": 71,
+            "harms": 85,
+            "flips": 156
+          },
+          "vsDUP": {
+            "delta": -0.03616267195290443,
+            "lower": -0.08618618618618619,
+            "repairs": 71,
+            "harms": 85,
+            "flips": 156
+          }
+        },
+        {
+          "name": "TERNARY",
+          "train": 2172,
+          "support": 3,
+          "ba": 0.4436835465849702,
+          "raw": 0.4438356164383562,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": -0.03616267195290443,
+            "lower": -0.08618618618618619,
+            "repairs": 71,
+            "harms": 85,
+            "flips": 156
+          },
+          "vsDUP": {
+            "delta": -0.03616267195290443,
+            "lower": -0.08618618618618619,
+            "repairs": 71,
+            "harms": 85,
+            "flips": 156
+          }
+        },
+        {
+          "name": "BODY",
+          "train": 2172,
+          "support": 6,
+          "ba": 0.5,
+          "raw": 0.4904109589041096,
+          "vsLAST": {
+            "delta": 0.05631645341502975,
+            "lower": 0.02650558961413632,
+            "repairs": 101,
+            "harms": 84,
+            "flips": 185
+          },
+          "vsNATIVE": {
+            "delta": 0.02015378146212532,
+            "lower": -0.014735925013519224,
+            "repairs": 115,
+            "harms": 112,
+            "flips": 227
+          },
+          "vsDUP": {
+            "delta": 0.02015378146212532,
+            "lower": -0.014735925013519224,
+            "repairs": 115,
+            "harms": 112,
+            "flips": 227
+          }
+        },
+        {
+          "name": "WICK",
+          "train": 2172,
+          "support": 9,
+          "ba": 0.4798462185378747,
+          "raw": 0.4821917808219178,
+          "vsLAST": {
+            "delta": 0.03616267195290443,
+            "lower": -0.01095384060584205,
+            "repairs": 85,
+            "harms": 71,
+            "flips": 156
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "JOINT",
+          "train": 2172,
+          "support": 15,
+          "ba": 0.4798462185378747,
+          "raw": 0.4821917808219178,
+          "vsLAST": {
+            "delta": 0.03616267195290443,
+            "lower": -0.01095384060584205,
+            "repairs": 85,
+            "harms": 71,
+            "flips": 156
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-LAST",
+          "train": 2172,
+          "support": 3,
+          "ba": 0.4436835465849702,
+          "raw": 0.4438356164383562,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": -0.03616267195290443,
+            "lower": -0.08618618618618619,
+            "repairs": 71,
+            "harms": 85,
+            "flips": 156
+          }
+        },
+        {
+          "name": "MIRROR-BODY",
+          "train": 2172,
+          "support": 6,
+          "ba": 0.4436835465849702,
+          "raw": 0.4438356164383562,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": -0.05631645341502975,
+            "lower": -0.08926426426426429,
+            "repairs": 84,
+            "harms": 101,
+            "flips": 185
+          },
+          "vsDUP": {
+            "delta": -0.03616267195290443,
+            "lower": -0.08618618618618619,
+            "repairs": 71,
+            "harms": 85,
+            "flips": 156
+          }
+        },
+        {
+          "name": "MIRROR-WICK",
+          "train": 2172,
+          "support": 9,
+          "ba": 0.5027632606475642,
+          "raw": 0.5013698630136987,
+          "vsLAST": {
+            "delta": 0.05907971406259385,
+            "lower": 0.006848080735267617,
+            "repairs": 124,
+            "harms": 103,
+            "flips": 227
+          },
+          "vsNATIVE": {
+            "delta": 0.022917042109689423,
+            "lower": -0.026887047378850656,
+            "repairs": 96,
+            "harms": 89,
+            "flips": 185
+          },
+          "vsDUP": {
+            "delta": 0.022917042109689423,
+            "lower": -0.026887047378850656,
+            "repairs": 96,
+            "harms": 89,
+            "flips": 185
+          }
+        },
+        {
+          "name": "MIRROR-JOINT",
+          "train": 2172,
+          "support": 15,
+          "ba": 0.5027632606475642,
+          "raw": 0.5013698630136987,
+          "vsLAST": {
+            "delta": 0.05907971406259385,
+            "lower": 0.006848080735267617,
+            "repairs": 124,
+            "harms": 103,
+            "flips": 227
+          },
+          "vsNATIVE": {
+            "delta": 0.022917042109689423,
+            "lower": -0.026887047378850656,
+            "repairs": 96,
+            "harms": 89,
+            "flips": 185
+          },
+          "vsDUP": {
+            "delta": 0.022917042109689423,
+            "lower": -0.026887047378850656,
+            "repairs": 96,
+            "harms": 89,
+            "flips": 185
+          }
+        },
+        {
+          "name": "MIRROR-JOINT-DUP",
+          "train": 2172,
+          "support": 15,
+          "ba": 0.4798462185378747,
+          "raw": 0.4821917808219178,
+          "vsLAST": {
+            "delta": 0.03616267195290443,
+            "lower": -0.01095384060584205,
+            "repairs": 85,
+            "harms": 71,
+            "flips": 156
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2019,
+      "hi": 2020,
+      "n": 365,
+      "trainZero": 26,
+      "testZero": 0,
+      "classes": [
+        177,
+        188
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 2537,
+          "support": 2,
+          "ba": 0.5100522899386946,
+          "raw": 0.5095890410958904,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "TERNARY",
+          "train": 2537,
+          "support": 3,
+          "ba": 0.5100522899386946,
+          "raw": 0.5095890410958904,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "BODY",
+          "train": 2537,
+          "support": 6,
+          "ba": 0.5100522899386946,
+          "raw": 0.5095890410958904,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "WICK",
+          "train": 2537,
+          "support": 9,
+          "ba": 0.5100522899386946,
+          "raw": 0.5095890410958904,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "JOINT",
+          "train": 2537,
+          "support": 15,
+          "ba": 0.5100522899386946,
+          "raw": 0.5095890410958904,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-LAST",
+          "train": 2537,
+          "support": 3,
+          "ba": 0.5100522899386946,
+          "raw": 0.5095890410958904,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-BODY",
+          "train": 2537,
+          "support": 6,
+          "ba": 0.5100522899386946,
+          "raw": 0.5095890410958904,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-WICK",
+          "train": 2537,
+          "support": 9,
+          "ba": 0.44109868974636374,
+          "raw": 0.4438356164383562,
+          "vsLAST": {
+            "delta": -0.06895360019233081,
+            "lower": -0.12423340548340547,
+            "repairs": 52,
+            "harms": 76,
+            "flips": 128
+          },
+          "vsNATIVE": {
+            "delta": -0.06895360019233081,
+            "lower": -0.12423340548340547,
+            "repairs": 52,
+            "harms": 76,
+            "flips": 128
+          },
+          "vsDUP": {
+            "delta": -0.06895360019233081,
+            "lower": -0.12423340548340547,
+            "repairs": 52,
+            "harms": 76,
+            "flips": 128
+          }
+        },
+        {
+          "name": "MIRROR-JOINT",
+          "train": 2537,
+          "support": 15,
+          "ba": 0.44109868974636374,
+          "raw": 0.4438356164383562,
+          "vsLAST": {
+            "delta": -0.06895360019233081,
+            "lower": -0.12423340548340547,
+            "repairs": 52,
+            "harms": 76,
+            "flips": 128
+          },
+          "vsNATIVE": {
+            "delta": -0.06895360019233081,
+            "lower": -0.12423340548340547,
+            "repairs": 52,
+            "harms": 76,
+            "flips": 128
+          },
+          "vsDUP": {
+            "delta": -0.06895360019233081,
+            "lower": -0.12423340548340547,
+            "repairs": 52,
+            "harms": 76,
+            "flips": 128
+          }
+        },
+        {
+          "name": "MIRROR-JOINT-DUP",
+          "train": 2537,
+          "support": 15,
+          "ba": 0.5100522899386946,
+          "raw": 0.5095890410958904,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2020,
+      "hi": 2022,
+      "n": 731,
+      "trainZero": 26,
+      "testZero": 0,
+      "classes": [
+        333,
+        398
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 2902,
+          "support": 2,
+          "ba": 0.573618844975629,
+          "raw": 0.5690834473324213,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "TERNARY",
+          "train": 2902,
+          "support": 3,
+          "ba": 0.573618844975629,
+          "raw": 0.5690834473324213,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "BODY",
+          "train": 2902,
+          "support": 6,
+          "ba": 0.573618844975629,
+          "raw": 0.5690834473324213,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "WICK",
+          "train": 2902,
+          "support": 9,
+          "ba": 0.5125590414535138,
+          "raw": 0.4801641586867305,
+          "vsLAST": {
+            "delta": -0.0610598035221151,
+            "lower": -0.09017553581859303,
+            "repairs": 84,
+            "harms": 149,
+            "flips": 233
+          },
+          "vsNATIVE": {
+            "delta": -0.0610598035221151,
+            "lower": -0.09017553581859303,
+            "repairs": 84,
+            "harms": 149,
+            "flips": 233
+          },
+          "vsDUP": {
+            "delta": -0.0610598035221151,
+            "lower": -0.09017553581859303,
+            "repairs": 84,
+            "harms": 149,
+            "flips": 233
+          }
+        },
+        {
+          "name": "JOINT",
+          "train": 2902,
+          "support": 15,
+          "ba": 0.573618844975629,
+          "raw": 0.5690834473324213,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-LAST",
+          "train": 2902,
+          "support": 3,
+          "ba": 0.573618844975629,
+          "raw": 0.5690834473324213,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-BODY",
+          "train": 2902,
+          "support": 6,
+          "ba": 0.5748751263826641,
+          "raw": 0.5704514363885089,
+          "vsLAST": {
+            "delta": 0.001256281407035176,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          },
+          "vsNATIVE": {
+            "delta": 0.001256281407035176,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          },
+          "vsDUP": {
+            "delta": 0.001256281407035176,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          }
+        },
+        {
+          "name": "MIRROR-WICK",
+          "train": 2902,
+          "support": 9,
+          "ba": 0.561059803522115,
+          "raw": 0.5444596443228454,
+          "vsLAST": {
+            "delta": -0.012559041453513817,
+            "lower": -0.033066465256797586,
+            "repairs": 41,
+            "harms": 59,
+            "flips": 100
+          },
+          "vsNATIVE": {
+            "delta": 0.048500762068601266,
+            "lower": 0.008888437889926187,
+            "repairs": 190,
+            "harms": 143,
+            "flips": 333
+          },
+          "vsDUP": {
+            "delta": -0.012559041453513817,
+            "lower": -0.033066465256797586,
+            "repairs": 41,
+            "harms": 59,
+            "flips": 100
+          }
+        },
+        {
+          "name": "MIRROR-JOINT",
+          "train": 2902,
+          "support": 15,
+          "ba": 0.561059803522115,
+          "raw": 0.5444596443228454,
+          "vsLAST": {
+            "delta": -0.012559041453513817,
+            "lower": -0.033066465256797586,
+            "repairs": 41,
+            "harms": 59,
+            "flips": 100
+          },
+          "vsNATIVE": {
+            "delta": -0.012559041453513817,
+            "lower": -0.033066465256797586,
+            "repairs": 41,
+            "harms": 59,
+            "flips": 100
+          },
+          "vsDUP": {
+            "delta": -0.012559041453513817,
+            "lower": -0.033066465256797586,
+            "repairs": 41,
+            "harms": 59,
+            "flips": 100
+          }
+        },
+        {
+          "name": "MIRROR-JOINT-DUP",
+          "train": 2902,
+          "support": 15,
+          "ba": 0.573618844975629,
+          "raw": 0.5690834473324213,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNATIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDUP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    }
+  ]
+}

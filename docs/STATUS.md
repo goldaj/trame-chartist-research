@@ -4270,3 +4270,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Retour d'orbite disjoint J1](../results/experiments/20261228_d1_orbit_disjoint_return/REPORT.md) : 66 évaluations (48 replays,18 nouvelles),48/48 BA anciennes,4096 mots/36864 préfixes,303/731 masques différents. DIS-REL 52,138 vs LAST57,362 (101R142H borne−8,574), vs REL borne−2,685 ; DIS-AGE56,213 et DIS-REL-AGE50,835. Ancien gain non transporté. **396 lots,15 852 évaluations (141 H1,255 J1/autres),3 041 rapports,5 333 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Mutualisation par miroir OHLC J1](../results/experiments/20261228_d1_mirror_candle_pooling/REPORT.md) :60 évaluations,525 fixtures,27/27 codes légaux,6/6 BA LAST. 2017 MIRROR-JOINT52,236 vsLAST46,597,90R59H borne+1,452 et+.937 vs JOINT/DUP ; récent56,106 vs57,362 (41R59H borne−3,307), MIRROR-BODY57,488 +1 nette borne0. Gain non transporté. **397 lots,15 912 évaluations (141 H1,256 J1/autres),3 041 rapports,5 333 historiques supplémentaires restant.** Réserve fermée.
