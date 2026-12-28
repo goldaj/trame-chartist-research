@@ -3996,3 +3996,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [Relecture étendue lot 010](../research/glass_ceiling/historical_report_inventory_20261228/batch_010.md) : 200/6 353 supplémentaires, 2 221 cumulés. SEAM/RIFT terminal/ordre, RESERVOIR/SEQUENCE capacité effective, PRISM/REACT/REFRACT combinaisons historiques, POLYRHYTHM coïncidences chevauchantes. 333 lots / 12 261 évaluations inchangés.
 
 - [Clôture contre plages pairs J+1](../results/experiments/20261228_world_d1_cross_range_settlement/REPORT.md) :80 évaluations,10000×4 fixtures,5704 cas |OUT|=3−INSIDE sans exception, 1/127 groupes COUNT×INSIDE ambigus. BTC INSIDE58,737 vsCOUNT59,011 +7 brutes mais BA/borne négatives, OUT diffère 1 décision; autres cohortes exact INSIDE. **334 lots,12 341 évaluations (119 H1,215 autres),2 221 rapports.**
+
+- [Relecture étendue lot 011](../research/glass_ceiling/historical_report_inventory_20261228/batch_011.md) : 220/6 353 supplémentaires, 2 241 cumulés. SIEVE témoin linéaire dégénéré, SYLLABLE lettre≠direction, SUFFIX rareté, SILENCE/TACET prix stable≠inactivité, SPINE non-infériorité. 334 lots / 12 341 évaluations inchangés.
