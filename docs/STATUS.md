@@ -1269,6 +1269,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Identité d'orientation HMM stationnaire deux états](../research/glass_ceiling/20261228_hmm_two_state_orientation_identity/REPORT.md) : 73 984 configurations,1 771 520 vérifications exactes après erratum numérique. Covariance à retard k=π0π1(p1−p0)^2(1−a−b)^k ; persistance positive ne représente pas une association négative au retard1, tous retards pairs covariance≥0. Ne conclut pas sur λ ajusté ni filtre complet. Diagnostic sans fit ; **227 lots/7378 ajustements,1350 rapports lus** inchangés.
 
+- [Garde de faisabilité HMM par moments H+1](../results/experiments/20261228_h1_hidden_regime_moment_gate/REPORT.md) : 8 évaluations, 24 fixtures. Covariances empiriques de signe retards1/2/3 TRAIN(-,-,-), DEV(-,-,+) les deux. Retard2 négatif non représentable exactement par HMM stationnaire 2 états ; MOM2 fallback LAST. MOM1 faisable et exact LAST2906/2906, NLL un peu pire. Pas de preuve de signe de population. **228 lots,7386 ajustements (80 H+1,148 autres),968 synthétiques précédents,1350 rapports lus.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
