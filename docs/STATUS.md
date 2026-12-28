@@ -1166,6 +1166,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 ### 28 décembre 2026 · Surprise de portée saisonnière H+1
 - [7 fits,14 évaluations](../results/experiments/20261228_h1_seasonal_range_surprise/REPORT.md),8735 TRAIN,1439+1439 DEV. Cinq variantes portée exactement LAST55,046/56,924 malgré 77/60 divergences du seuil global et110/87 du témoin phase. NLL saisonnière moins bonne que phase opposée ; HOUR54,855/56,328, bornes−0,853/−1,202. **198 lots,6242 ajustements (69 H+1,129 autres),968 synthétiques précédents,1190 rapports**, aucune promotion.
 
+### 28 décembre 2026 · Grammaire d'accélération ordinale J+1
+- [48 ajustements](../results/experiments/20261228_d1_return_acceleration_grammar/REPORT.md),19683 fixtures, JOINT2018 56,654 vs LAST55,632, borne−3,940. Récent ACC-LAST55,591/JOINT51,298 vs LAST57,362, respectivement20R/38H et142R/185H ; aucune variante transportée. Retour d'ordre structurellement discordant sur tout récent, non preuve de signal. **199 lots,6290 ajustements (69 H+1,130 autres),968 synthétiques précédents,1190 rapports**, réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
