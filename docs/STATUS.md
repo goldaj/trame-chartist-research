@@ -4159,3 +4159,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Inventaire historique supplémentaire 038](../research/glass_ceiling/historical_report_inventory_20261228/batch_038.md) : 20 textes lus intégralement, SHA concordants, 6 historiques et 14 synthétiques sans fit ; BITGAIN seuil de rapport sous référence, BLOC-QUORUM dénominateur censuré, bande courte disjonction forcée, BRAIDREAD première frontière vs point final. WORLDFACTOR/WORLDSUFFIX fragmentation et cible auxiliaire. **373 lots,14 596 évaluations,2 781 rapports,5 593 historiques supplémentaires restant.** Aucun nouveau fit ni réserve.
+
+
+- [Inventaire historique supplémentaire 039](../research/glass_ceiling/historical_report_inventory_20261228/batch_039.md) : 20 textes lus intégralement, SHA concordants. CAPACITY-ECHO et CROSSING-RESIDUE impossibles, CHORD-EQUIVALENCE alias, CONSENSUS-COLUMNS redondance ; CENTERED-RETURN témoin quatre impulsions/gaps, COUPEPHASE quatre départs vrais retards, CYCLE-PARITY nouvelle frontière à comptes fixes. **373 lots,14 596 évaluations,2 801 rapports,5 573 historiques supplémentaires restant.** Aucun nouveau fit ni réserve.
