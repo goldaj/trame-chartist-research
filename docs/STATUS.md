@@ -4204,3 +4204,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Horloge de séparation des optima H1](../results/experiments/20261228_h1_optimal_split_interval_clock/REPORT.md) : 16 ajustements, fixtures 16 384/98 304, parité JS/Python 5 090 différences et 6 160 déclenchements, deux replays exacts. Tous les bras reproduisent LAST55,091/56,902 % sur 1 429+1 429 origines, malgré 758/674 codes distincts de LEFT. **383 lots,15 136 évaluations (137 H1,246 J1/autres),2 881 rapports,5 493 historiques supplémentaires restant.** Aucune promotion ni réserve.
+
+
+- [Inventaire historique supplémentaire 044](../research/glass_ceiling/historical_report_inventory_20261228/batch_044.md) : 20 textes lus intégralement, blobs et tailles conformes. RATIONAL-FLAT et RECENT-RUNS alias exacts, RECURRENCE-DISJOINT impossibilité avec initialisation alignée, RANKVOTE égalités, ROTATION-SEAM contact/écart et ROUTESHAPE histogrammes égaux sans égalité d'origines. **383 lots,15 136 évaluations,2 901 rapports,5 473 historiques supplémentaires restant.** Aucun nouveau fit ni réserve.

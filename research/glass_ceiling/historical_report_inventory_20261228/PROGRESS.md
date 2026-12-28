@@ -85,3 +85,5 @@
 28 décembre 16 h 36 : [lot 042](batch_042.md), 840/6 353 relus, 5 513 restant, 20 synthétiques, aucun écart de taille ni exclusion. Total de cette campagne 2 861 rapports. Pas de nouvelle simulation.
 
 28 décembre 16 h 52 : [lot 043](batch_043.md), 860/6 353 relus, 5 493 restant, 20 synthétiques, aucun écart de taille ni exclusion. Total de cette campagne 2 881 rapports. Pas de nouvelle simulation.
+
+28 décembre 17 h 11 : [lot 044](batch_044.md), 880/6 353 relus, 5 473 restant, 20 synthétiques, aucun écart de taille ni exclusion. Total de cette campagne 2 901 rapports. Pas de nouvelle simulation.
