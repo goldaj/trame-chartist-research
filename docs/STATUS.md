@@ -1327,6 +1327,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Transfert H+1 covariance locale](../results/experiments/20261228_h1_local_return_covariance_regime/REPORT.md) :18 évaluations,31250 fixtures,8726 TRAIN,1430+1430 DEV. Six tables enrichies exactement LAST55,122/56,861 sur2860 malgré545/326 divergences tokens MAG/SIGN. DIRECT50,703/53,649 (−62/−46 nettes), DIRECT-SIGN52,591/54,613 (−35/−32). Pas transport. **243 lots,7962 évaluations (87 H+1,156 autres),17786 candidats internes,968 précédents,1430 rapports.** Réserve fermée.
 
+- [Marge exacte de suppression LAST J+1](../research/glass_ceiling/20261228_d1_last_orientation_deletion_margin/REPORT.md) :1044 fixtures,12 diagnostics TRAIN. Fin2017 orientation inversable avec **2/2181 observations (0,092%)**, bloc contigu2/préfixe4 ; fin2015 10 arbitraires/bloc12/préfixe14 ; fin2019 45/bloc134/préfixe2558. Lissage s2 presque aucun effet. Diagnostic adversarial, pas nouvelle prévision. **243 lots,7962 évaluations,17786 candidats internes,968 précédents,1430 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
