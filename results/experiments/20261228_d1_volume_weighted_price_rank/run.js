@@ -1,0 +1,20 @@
+function run(raw){
+const A=(x,m)=>{if(!x)throw Error(m)};let h=0xcbf29ce484222325n;for(let i=0;i<raw.length;i++)h=((h^BigInt(raw.charCodeAt(i)))*0x100000001b3n)&0xffffffffffffffffn;A(h.toString(16)==="8bc16902c74ab2e0","hash");
+const rows=raw.trimEnd().split("\n").slice(1).map(l=>{let a=l.split(",");return {d:Date.parse(a[0].replace(" ","T")),o:+a[1],h:+a[2],l:+a[3],c:+a[4],v:+a[5]}});A(rows.length===3653&&rows[0].d===Date.UTC(2012,0,1)&&rows.at(-1).d===Date.UTC(2021,11,31),"dates");A(rows.every((r,i)=>Number.isFinite(r.v)&&r.v>=0&&r.l>0&&r.l<=Math.min(r.o,r.c)&&Math.max(r.o,r.c)<=r.h&&(!i||r.d-rows[i-1].d===86400000)),"grid");
+
+const sum=a=>a.reduce((x,y)=>x+y,0);function rng(seed){return()=>{seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return(seed>>>0)/4294967296}}
+
+function fields(c,v){let x=c[16],pos=0,eq=0,wp=0,we=0,tot=0;for(let i=0;i<16;i++){pos+= +(c[i]<x);eq+= +(c[i]===x);wp+=v[i]* +(c[i]<x);we+=v[i]* +(c[i]===x);tot+=v[i]}
+ let q=p=>Math.min(2,Math.floor(3*p)),rank=q((pos+.5*eq)/16),wt=tot>0?q((wp+.5*we)/tot):3;return [rank,wt]}
+let fixtures=0;for(let i=0;i<256;i++)for(let j=0;j<16;j++){let c=Array.from({length:17},(_,k)=>1+((i>>(k%8))&1)),v=Array.from({length:16},(_,k)=>1+((j>>(k%4))&1));let a=fields(c,v);A(String(a)===String(fields(c.map(x=>4*x+1),v.map(x=>2*x))),"scale");let b=fields(c,v.map(()=>1));A(b[0]===b[1],"equal");A(fields(c,v.map(()=>0))[1]===3,"empty");fixtures++}
+function key(t){let c=rows.slice(t-16,t+1).map(z=>z.c),v=rows.slice(t-16,t).map(z=>z.v),a=fields(c,v),rot=fields(c,[v[15],...v.slice(0,15)]),rev=fields(c,v.slice().reverse()),lag=fields(rows.slice(t-17,t).map(z=>z.c),rows.slice(t-17,t-1).map(z=>z.v)),x=+(rows[t].c>rows[t-1].c);
+return [x,3*x+a[0],4*x+a[1],12*x+4*a[0]+a[1],4*x+rot[1],4*x+rev[1],4*x+lag[1],3*x+(a[1]===3?1:1+Math.sign(a[1]-a[0]))]}
+let cases=[];for(let t=17;t<rows.length-1;t++){cases.push({k:key(t),y:+(rows[t+1].c>rows[t].c),d:rows[t+1].d})}
+let names=["LAST","COUNT-RANK","VOLUME-RANK","JOINT","ROT","REVERSE","LAG","DIFF"],sizes=[2,6,8,24,8,8,8,6];
+function fit(xs,j){let f=[0,1].map(y=>{let a=Array(sizes[j]).fill(4/sizes[j]);for(let x of xs)if(x.y===y)a[x.k[j]]++;let n=sum(a);return a.map(v=>v/n)});return f[1].map((v,i)=>v/(v+f[0][i]))}
+let out=[];for(let lo of [2015,2016,2017,2018,2019,2020]){let hi=lo===2020?2022:lo+1,tr=cases.filter(x=>x.d<Date.UTC(lo,0,1)),te=cases.filter(x=>x.d>=Date.UTC(lo,0,1)&&x.d<Date.UTC(hi,0,1));let probs=names.map((_,j)=>{let p=fit(tr,j);return te.map(x=>p[x.k[j]])}),y=te.map(x=>x.y),ix=y.map((_,i)=>i),dec=probs.map(p=>p.map(v=>+(v>.5)));let r=rng(20261228+lo);
+function ba(v,ii){let n=[0,0],k=[0,0];for(let i of ii){n[y[i]]++;k[y[i]]+=v[i]}return(k[0]/n[0]+k[1]/n[1])/2}
+let boots=Array.from({length:1000},()=>{let ii=[];while(ii.length<y.length){let k=Math.floor(r()*y.length);for(let z=0;z<30&&ii.length<y.length;z++)ii.push((k+z)%y.length)}return ii});
+
+let results=names.map((name,j)=>{let ok=dec[j].map((v,i)=>+(v===y[i]));function cmp(b){let diff=ok.map((v,i)=>v-+(dec[b][i]===y[i])),bt=boots.map(ii=>ba(diff,ii)).filter(Number.isFinite).sort((a,b)=>a-b);return {delta:ba(diff,ix),raw_delta:sum(diff)/diff.length,lower:bt[Math.floor(bt.length*.05)],repairs:[0,1].map(k=>diff.filter((v,i)=>v===1&&y[i]===k).length),harms:[0,1].map(k=>diff.filter((v,i)=>v===-1&&y[i]===k).length),flips:dec[j].filter((v,i)=>v!==dec[b][i]).length}}return {name,train:tr.length,support:new Set(tr.map(x=>x.k[j])).size,ba:ba(ok,ix),balanced_nll:ba(probs[j].map((p,i)=>-Math.log(y[i]?p:1-p)),ix),vsLast:cmp(0),vsCount:cmp(1),vsRot:cmp(4),vsRev:cmp(5),vsLag:cmp(6)}});out.push({lo,hi,n:y.length,weighted_vs_count:te.filter(x=>x.k[2]%4!==x.k[1]%3).length,weighted_vs_rot:te.filter(x=>x.k[2]!==x.k[4]).length,weighted_vs_rev:te.filter(x=>x.k[2]!==x.k[5]).length,weighted_vs_lag:te.filter(x=>x.k[2]!==x.k[6]).length,unknown:te.filter(x=>x.k[2]%4===3).length,classes:[0,1].map(k=>y.filter(v=>v===k).length),results})}return {fixtures,windows:out}}
+if(typeof require!=="undefined"&&require.main===module)console.log(JSON.stringify(run(require("fs").readFileSync(process.argv[2],"utf8")),null,2));
