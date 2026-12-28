@@ -4198,3 +4198,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Null conditionnel de l'unanimité grossière](../research/glass_ceiling/20261228_world_coarse_unanimity_conditional_null/REPORT.md) : 96 replays +16 diagnostics (2000 tirages chacun), 8/8 deltas reproduits, 2 sorties exactes. BTC2020/21 observé +1,514 pp vs null direction −1,032 et mois×direction −0,532 ; 0,65 %/1,10 % tirages ≥ observé, descriptifs (sélection et dépendances). 2019 67,85 % au null mensuel. Effet intéressant mais non confirmé ; aucune promotion. **382 lots,15 120 évaluations (136 H1,246 J1/autres),2 861 rapports,5 513 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Inventaire historique supplémentaire 043](../research/glass_ceiling/historical_report_inventory_20261228/batch_043.md) : 20 textes lus intégralement, blobs et tailles conformes. PAIR-TOURNAMENT et PAIREDPIVOT-SYNC impossibilités exactes, PARSE-RUN-FACTOR et PHASE-STATE mémoire compacte, PARITY-ORDER alias, QUARTET-DELETION stabilité stricte distincte, PERSPECTRUM-GUARD rareté. **382 lots,15 120 évaluations,2 881 rapports,5 493 historiques supplémentaires restant.** Aucun nouveau fit ni réserve.
