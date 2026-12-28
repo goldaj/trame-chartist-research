@@ -1415,6 +1415,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [48 évaluations,630 fixtures](../results/experiments/20261228_d1_honest_prefix_tree/REPORT.md),6 scores LOOKUP reproduits. **Les 6 arbres élagués convergent à 2 feuilles LAST-A et REFIT exact LAST-FULL**; récent 125→2,448/963 décisions B changées. A-PREFIX2019 58,700 vs51,005 borne+.846 mais non retenu B, puis50,795 vs57,362. Garde-fou évite pertes récentes, pas de gain transportable. **256 lots,8495 évaluations (92 H+1,164 autres),17786 candidats internes,968 précédents,1510 rapports.** Réserve fermée.
 
+### 28 décembre 2026 · Relecture historique 074
+
+- [20 autres rapports (positions 1461–1480)](../research/glass_ceiling/historical_report_review_20261227/batch_074.md) : SYNTHETICMONTH rotations alias, INDUSTRYEPISODE âge optimisé interdit, GROUPSTRESS témoin groupes faciles, AFFINEGLYPH pente redondante, FUSIONFOOTPRINT refit hors masque, SUFFIXECHO couverture distincte, CLAIMSHOCK épisodes. **1530 rapports lus (50+1480),491 chemins restent ;256 lots/8495 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
