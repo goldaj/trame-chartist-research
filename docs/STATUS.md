@@ -1229,6 +1229,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Graphe d'intersection J+1](../results/experiments/20261228_d1_interval_graph_grammar/REPORT.md) : 42 ajustements, 1296 fixtures. RUN deux états TRAIN, décisions exactement LAST toutes fenêtres. JOINT 14 états comme DEGREE, même score, récent52,346 vs57,362 % (37 prévisions nettes perdues), borne−8,995 pp. Aucun transport. **212 lots,6834 ajustements (73 H+1,139 autres),968 synthétiques précédents,1310 rapports lus.** Réserve fermée.
 
+- [Mot de position dans les enveloppes antérieures H+1](../results/experiments/20261228_h1_interval_position_word/REPORT.md) : 16 évaluations, 6480 fixtures. COUNT55,187/58,093 vs LAST54,907/57,060 %, +4/+15 prévisions nettes, bornes−1,499/−0,610 pp. JOINT54,849/57,951, ROT58,087 second ; RUN exact LAST malgré 16 états TRAIN. Pas de gain confirmé. **213 lots,6850 ajustements (74 H+1,139 autres),968 synthétiques précédents,1310 rapports lus.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
