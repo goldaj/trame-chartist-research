@@ -1,0 +1,3581 @@
+{
+  "fixtures": 525,
+  "different": 65,
+  "legal": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "windows": [
+    {
+      "lo": 2015,
+      "hi": 2016,
+      "n": 365,
+      "trainDifferent": 27,
+      "testDifferent": 5,
+      "classes": [
+        177,
+        188
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 1076,
+          "support": 2,
+          "ba": 0.4405878110349801,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "WICK",
+          "train": 1076,
+          "support": 8,
+          "ba": 0.4691970188724606,
+          "vsLAST": {
+            "delta": 0.028609207837480465,
+            "lower": 0.003381234150464915,
+            "repairs": 32,
+            "harms": 20,
+            "flips": 52
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "JOINT",
+          "train": 1076,
+          "support": 14,
+          "ba": 0.47202187762952275,
+          "vsLAST": {
+            "delta": 0.03143406659454261,
+            "lower": 0.0072064752963832135,
+            "repairs": 33,
+            "harms": 20,
+            "flips": 53
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-WICK",
+          "train": 1076,
+          "support": 8,
+          "ba": 0.43759766798894095,
+          "vsLAST": {
+            "delta": -0.0029901430460391874,
+            "lower": -0.008805144849140523,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-JOINT",
+          "train": 1076,
+          "support": 14,
+          "ba": 0.43759766798894095,
+          "vsLAST": {
+            "delta": -0.0029901430460391874,
+            "lower": -0.008805144849140523,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "LOG-WICK",
+          "train": 1076,
+          "support": 8,
+          "ba": 0.46387786993629043,
+          "vsLAST": {
+            "delta": 0.023290058901310258,
+            "lower": -0.0019016071647650554,
+            "repairs": 30,
+            "harms": 20,
+            "flips": 50
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": -0.005319148936170213,
+            "lower": -0.011627906976744186,
+            "repairs": 0,
+            "harms": 2,
+            "flips": 2
+          }
+        },
+        {
+          "name": "LOG-JOINT",
+          "train": 1076,
+          "support": 14,
+          "ba": 0.4667027286933526,
+          "vsLAST": {
+            "delta": 0.026114917658372407,
+            "lower": 0.0014459573442583418,
+            "repairs": 31,
+            "harms": 20,
+            "flips": 51
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": -0.005319148936170213,
+            "lower": -0.011627906976744186,
+            "repairs": 0,
+            "harms": 2,
+            "flips": 2
+          }
+        },
+        {
+          "name": "MIRROR-LOG-WICK",
+          "train": 1076,
+          "support": 8,
+          "ba": 0.43759766798894095,
+          "vsLAST": {
+            "delta": -0.0029901430460391874,
+            "lower": -0.008805144849140523,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-LOG-JOINT",
+          "train": 1076,
+          "support": 14,
+          "ba": 0.44042252674600313,
+          "vsLAST": {
+            "delta": -0.00016528428897704056,
+            "lower": -0.0075976409700908715,
+            "repairs": 2,
+            "harms": 2,
+            "flips": 4
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0.002824858757062147,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          }
+        },
+        {
+          "name": "WICK→LOG",
+          "train": 1076,
+          "support": 8,
+          "ba": 0.46387786993629043,
+          "vsLAST": {
+            "delta": 0.023290058901310258,
+            "lower": -0.0019016071647650554,
+            "repairs": 30,
+            "harms": 20,
+            "flips": 50
+          },
+          "vsTrain": {
+            "delta": -0.005319148936170213,
+            "lower": -0.011627906976744186,
+            "repairs": 0,
+            "harms": 2,
+            "flips": 2
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": -0.005319148936170213,
+            "lower": -0.011627906976744186,
+            "repairs": 0,
+            "harms": 2,
+            "flips": 2
+          }
+        },
+        {
+          "name": "LOG-WICK→ABS",
+          "train": 1076,
+          "support": 8,
+          "ba": 0.4745161678086309,
+          "vsLAST": {
+            "delta": 0.033928356773650685,
+            "lower": 0.007490806052933022,
+            "repairs": 34,
+            "harms": 20,
+            "flips": 54
+          },
+          "vsTrain": {
+            "delta": 0.010638297872340425,
+            "lower": 0.002702702702702703,
+            "repairs": 4,
+            "harms": 0,
+            "flips": 4
+          },
+          "vsEmit": {
+            "delta": 0.005319148936170213,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 0,
+            "flips": 2
+          },
+          "vsArithmetic": {
+            "delta": 0.005319148936170213,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 0,
+            "flips": 2
+          }
+        },
+        {
+          "name": "JOINT→LOG",
+          "train": 1076,
+          "support": 14,
+          "ba": 0.4667027286933526,
+          "vsLAST": {
+            "delta": 0.026114917658372407,
+            "lower": 0.0014459573442583418,
+            "repairs": 31,
+            "harms": 20,
+            "flips": 51
+          },
+          "vsTrain": {
+            "delta": -0.005319148936170213,
+            "lower": -0.011627906976744186,
+            "repairs": 0,
+            "harms": 2,
+            "flips": 2
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": -0.005319148936170213,
+            "lower": -0.011627906976744186,
+            "repairs": 0,
+            "harms": 2,
+            "flips": 2
+          }
+        },
+        {
+          "name": "LOG-JOINT→ABS",
+          "train": 1076,
+          "support": 14,
+          "ba": 0.477341026565693,
+          "vsLAST": {
+            "delta": 0.036753215530712834,
+            "lower": 0.010598690926559774,
+            "repairs": 35,
+            "harms": 20,
+            "flips": 55
+          },
+          "vsTrain": {
+            "delta": 0.010638297872340425,
+            "lower": 0.002702702702702703,
+            "repairs": 4,
+            "harms": 0,
+            "flips": 4
+          },
+          "vsEmit": {
+            "delta": 0.005319148936170213,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 0,
+            "flips": 2
+          },
+          "vsArithmetic": {
+            "delta": 0.005319148936170213,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 0,
+            "flips": 2
+          }
+        },
+        {
+          "name": "MIRROR-WICK→LOG",
+          "train": 1076,
+          "support": 8,
+          "ba": 0.43759766798894095,
+          "vsLAST": {
+            "delta": -0.0029901430460391874,
+            "lower": -0.008805144849140523,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-LOG-WICK→ABS",
+          "train": 1076,
+          "support": 8,
+          "ba": 0.4429168169251112,
+          "vsLAST": {
+            "delta": 0.0023290058901310248,
+            "lower": -0.006165413533834587,
+            "repairs": 3,
+            "harms": 2,
+            "flips": 5
+          },
+          "vsTrain": {
+            "delta": 0.005319148936170213,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 0,
+            "flips": 2
+          },
+          "vsEmit": {
+            "delta": 0.005319148936170213,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 0,
+            "flips": 2
+          },
+          "vsArithmetic": {
+            "delta": 0.005319148936170213,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 0,
+            "flips": 2
+          }
+        },
+        {
+          "name": "MIRROR-JOINT→LOG",
+          "train": 1076,
+          "support": 14,
+          "ba": 0.43759766798894095,
+          "vsLAST": {
+            "delta": -0.0029901430460391874,
+            "lower": -0.008805144849140523,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": -0.002824858757062147,
+            "lower": -0.008522727272727272,
+            "repairs": 0,
+            "harms": 1,
+            "flips": 1
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-LOG-JOINT→ABS",
+          "train": 1076,
+          "support": 14,
+          "ba": 0.4457416756821733,
+          "vsLAST": {
+            "delta": 0.005153864647193172,
+            "lower": -0.003855886251355585,
+            "repairs": 4,
+            "harms": 2,
+            "flips": 6
+          },
+          "vsTrain": {
+            "delta": 0.005319148936170213,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 0,
+            "flips": 2
+          },
+          "vsEmit": {
+            "delta": 0.008144007693232359,
+            "lower": 0,
+            "repairs": 3,
+            "harms": 0,
+            "flips": 3
+          },
+          "vsArithmetic": {
+            "delta": 0.008144007693232359,
+            "lower": 0,
+            "repairs": 3,
+            "harms": 0,
+            "flips": 3
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2016,
+      "hi": 2017,
+      "n": 366,
+      "trainDifferent": 32,
+      "testDifferent": 2,
+      "classes": [
+        156,
+        210
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 1441,
+          "support": 2,
+          "ba": 0.5306776556776557,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "WICK",
+          "train": 1441,
+          "support": 9,
+          "ba": 0.46575091575091576,
+          "vsLAST": {
+            "delta": -0.06492673992673993,
+            "lower": -0.1260322822822823,
+            "repairs": 96,
+            "harms": 125,
+            "flips": 221
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "JOINT",
+          "train": 1441,
+          "support": 15,
+          "ba": 0.46575091575091576,
+          "vsLAST": {
+            "delta": -0.06492673992673993,
+            "lower": -0.1260322822822823,
+            "repairs": 96,
+            "harms": 125,
+            "flips": 221
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-WICK",
+          "train": 1441,
+          "support": 9,
+          "ba": 0.46895604395604396,
+          "vsLAST": {
+            "delta": -0.061721611721611724,
+            "lower": -0.1212742685261143,
+            "repairs": 96,
+            "harms": 124,
+            "flips": 220
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-JOINT",
+          "train": 1441,
+          "support": 15,
+          "ba": 0.5163003663003664,
+          "vsLAST": {
+            "delta": -0.014377289377289382,
+            "lower": -0.05164348925410871,
+            "repairs": 61,
+            "harms": 57,
+            "flips": 118
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "LOG-WICK",
+          "train": 1441,
+          "support": 9,
+          "ba": 0.48214285714285715,
+          "vsLAST": {
+            "delta": -0.04853479853479853,
+            "lower": -0.11413025824265063,
+            "repairs": 116,
+            "harms": 135,
+            "flips": 251
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0.01639194139194139,
+            "lower": -0.02904354229954892,
+            "repairs": 110,
+            "harms": 100,
+            "flips": 210
+          }
+        },
+        {
+          "name": "LOG-JOINT",
+          "train": 1441,
+          "support": 15,
+          "ba": 0.48534798534798534,
+          "vsLAST": {
+            "delta": -0.04532967032967033,
+            "lower": -0.11244112392398896,
+            "repairs": 116,
+            "harms": 134,
+            "flips": 250
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0.019597069597069597,
+            "lower": -0.026716163583252187,
+            "repairs": 108,
+            "harms": 97,
+            "flips": 205
+          }
+        },
+        {
+          "name": "MIRROR-LOG-WICK",
+          "train": 1441,
+          "support": 9,
+          "ba": 0.4693223443223443,
+          "vsLAST": {
+            "delta": -0.06135531135531136,
+            "lower": -0.13631713554987213,
+            "repairs": 176,
+            "harms": 190,
+            "flips": 366
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0.000366300366300365,
+            "lower": -0.03763997078870497,
+            "repairs": 80,
+            "harms": 66,
+            "flips": 146
+          }
+        },
+        {
+          "name": "MIRROR-LOG-JOINT",
+          "train": 1441,
+          "support": 15,
+          "ba": 0.5067765567765568,
+          "vsLAST": {
+            "delta": -0.023901098901098927,
+            "lower": -0.06845605271868324,
+            "repairs": 126,
+            "harms": 108,
+            "flips": 234
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": -0.009523809523809518,
+            "lower": -0.04486128722976526,
+            "repairs": 66,
+            "harms": 52,
+            "flips": 118
+          }
+        },
+        {
+          "name": "WICK→LOG",
+          "train": 1441,
+          "support": 9,
+          "ba": 0.47216117216117215,
+          "vsLAST": {
+            "delta": -0.05851648351648352,
+            "lower": -0.11640203577850242,
+            "repairs": 97,
+            "harms": 124,
+            "flips": 221
+          },
+          "vsTrain": {
+            "delta": 0.00641025641025641,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 0,
+            "flips": 2
+          },
+          "vsEmit": {
+            "delta": -0.009981684981684981,
+            "lower": -0.062269503546099295,
+            "repairs": 101,
+            "harms": 109,
+            "flips": 210
+          },
+          "vsArithmetic": {
+            "delta": 0.00641025641025641,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 0,
+            "flips": 2
+          }
+        },
+        {
+          "name": "LOG-WICK→ABS",
+          "train": 1441,
+          "support": 9,
+          "ba": 0.48214285714285715,
+          "vsLAST": {
+            "delta": -0.04853479853479853,
+            "lower": -0.11379629629629631,
+            "repairs": 115,
+            "harms": 134,
+            "flips": 249
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": -0.006711409395973154,
+            "repairs": 1,
+            "harms": 1,
+            "flips": 2
+          },
+          "vsEmit": {
+            "delta": 0.01639194139194139,
+            "lower": -0.03152341739577971,
+            "repairs": 110,
+            "harms": 100,
+            "flips": 210
+          },
+          "vsArithmetic": {
+            "delta": 0.01639194139194139,
+            "lower": -0.03152341739577971,
+            "repairs": 110,
+            "harms": 100,
+            "flips": 210
+          }
+        },
+        {
+          "name": "JOINT→LOG",
+          "train": 1441,
+          "support": 15,
+          "ba": 0.47216117216117215,
+          "vsLAST": {
+            "delta": -0.05851648351648352,
+            "lower": -0.11640203577850242,
+            "repairs": 97,
+            "harms": 124,
+            "flips": 221
+          },
+          "vsTrain": {
+            "delta": 0.00641025641025641,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 0,
+            "flips": 2
+          },
+          "vsEmit": {
+            "delta": -0.013186813186813189,
+            "lower": -0.06623899064395208,
+            "repairs": 98,
+            "harms": 107,
+            "flips": 205
+          },
+          "vsArithmetic": {
+            "delta": 0.00641025641025641,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 0,
+            "flips": 2
+          }
+        },
+        {
+          "name": "LOG-JOINT→ABS",
+          "train": 1441,
+          "support": 15,
+          "ba": 0.48534798534798534,
+          "vsLAST": {
+            "delta": -0.04532967032967033,
+            "lower": -0.11566786338948726,
+            "repairs": 115,
+            "harms": 133,
+            "flips": 248
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": -0.006711409395973154,
+            "repairs": 1,
+            "harms": 1,
+            "flips": 2
+          },
+          "vsEmit": {
+            "delta": 0.019597069597069597,
+            "lower": -0.028810770381451013,
+            "repairs": 108,
+            "harms": 97,
+            "flips": 205
+          },
+          "vsArithmetic": {
+            "delta": 0.019597069597069597,
+            "lower": -0.028810770381451013,
+            "repairs": 108,
+            "harms": 97,
+            "flips": 205
+          }
+        },
+        {
+          "name": "MIRROR-WICK→LOG",
+          "train": 1441,
+          "support": 9,
+          "ba": 0.47216117216117215,
+          "vsLAST": {
+            "delta": -0.05851648351648352,
+            "lower": -0.11640203577850242,
+            "repairs": 97,
+            "harms": 124,
+            "flips": 221
+          },
+          "vsTrain": {
+            "delta": 0.003205128205128205,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          },
+          "vsEmit": {
+            "delta": 0.0028388278388278565,
+            "lower": -0.03258730939498278,
+            "repairs": 66,
+            "harms": 79,
+            "flips": 145
+          },
+          "vsArithmetic": {
+            "delta": 0.003205128205128205,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          }
+        },
+        {
+          "name": "MIRROR-LOG-WICK→ABS",
+          "train": 1441,
+          "support": 9,
+          "ba": 0.4725274725274725,
+          "vsLAST": {
+            "delta": -0.05815018315018315,
+            "lower": -0.131176116375622,
+            "repairs": 176,
+            "harms": 189,
+            "flips": 365
+          },
+          "vsTrain": {
+            "delta": 0.003205128205128205,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          },
+          "vsEmit": {
+            "delta": 0.0035714285714285587,
+            "lower": -0.033603881517865156,
+            "repairs": 80,
+            "harms": 65,
+            "flips": 145
+          },
+          "vsArithmetic": {
+            "delta": 0.0035714285714285587,
+            "lower": -0.033603881517865156,
+            "repairs": 80,
+            "harms": 65,
+            "flips": 145
+          }
+        },
+        {
+          "name": "MIRROR-JOINT→LOG",
+          "train": 1441,
+          "support": 15,
+          "ba": 0.5130952380952382,
+          "vsLAST": {
+            "delta": -0.01758241758241759,
+            "lower": -0.052962460425147,
+            "repairs": 60,
+            "harms": 57,
+            "flips": 117
+          },
+          "vsTrain": {
+            "delta": -0.003205128205128205,
+            "lower": -0.009146341463414634,
+            "repairs": 0,
+            "harms": 1,
+            "flips": 1
+          },
+          "vsEmit": {
+            "delta": 0.006318681318681324,
+            "lower": -0.02862333853950849,
+            "repairs": 51,
+            "harms": 66,
+            "flips": 117
+          },
+          "vsArithmetic": {
+            "delta": -0.003205128205128205,
+            "lower": -0.009146341463414634,
+            "repairs": 0,
+            "harms": 1,
+            "flips": 1
+          }
+        },
+        {
+          "name": "MIRROR-LOG-JOINT→ABS",
+          "train": 1441,
+          "support": 15,
+          "ba": 0.5131868131868133,
+          "vsLAST": {
+            "delta": -0.017490842490842484,
+            "lower": -0.061123959991589843,
+            "repairs": 127,
+            "harms": 107,
+            "flips": 234
+          },
+          "vsTrain": {
+            "delta": 0.00641025641025641,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 0,
+            "flips": 2
+          },
+          "vsEmit": {
+            "delta": -0.0031135531135531302,
+            "lower": -0.03669625460056289,
+            "repairs": 66,
+            "harms": 50,
+            "flips": 116
+          },
+          "vsArithmetic": {
+            "delta": -0.0031135531135531302,
+            "lower": -0.03669625460056289,
+            "repairs": 66,
+            "harms": 50,
+            "flips": 116
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2017,
+      "hi": 2018,
+      "n": 365,
+      "trainDifferent": 34,
+      "testDifferent": 6,
+      "classes": [
+        148,
+        217
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 1807,
+          "support": 2,
+          "ba": 0.46596711919292566,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "WICK",
+          "train": 1807,
+          "support": 9,
+          "ba": 0.46596711919292566,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "JOINT",
+          "train": 1807,
+          "support": 15,
+          "ba": 0.4704197284842446,
+          "vsLAST": {
+            "delta": 0.004452609291318969,
+            "lower": -0.0038074978419040573,
+            "repairs": 2,
+            "harms": 1,
+            "flips": 3
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-WICK",
+          "train": 1807,
+          "support": 9,
+          "ba": 0.5223564578403288,
+          "vsLAST": {
+            "delta": 0.056389338647403156,
+            "lower": 0.013642131979695438,
+            "repairs": 91,
+            "harms": 60,
+            "flips": 151
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-JOINT",
+          "train": 1807,
+          "support": 15,
+          "ba": 0.5223564578403288,
+          "vsLAST": {
+            "delta": 0.056389338647403156,
+            "lower": 0.01452320058458166,
+            "repairs": 90,
+            "harms": 59,
+            "flips": 149
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "LOG-WICK",
+          "train": 1807,
+          "support": 9,
+          "ba": 0.4910013700336281,
+          "vsLAST": {
+            "delta": 0.025034250840702453,
+            "lower": -0.034869431643625194,
+            "repairs": 111,
+            "harms": 102,
+            "flips": 213
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0.025034250840702453,
+            "lower": -0.034869431643625194,
+            "repairs": 111,
+            "harms": 102,
+            "flips": 213
+          }
+        },
+        {
+          "name": "LOG-JOINT",
+          "train": 1807,
+          "support": 15,
+          "ba": 0.48869722256819026,
+          "vsLAST": {
+            "delta": 0.022730103375264668,
+            "lower": -0.03606819720563796,
+            "repairs": 110,
+            "harms": 102,
+            "flips": 212
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0.018277494083945696,
+            "lower": -0.040952380952380955,
+            "repairs": 110,
+            "harms": 103,
+            "flips": 213
+          }
+        },
+        {
+          "name": "MIRROR-LOG-WICK",
+          "train": 1807,
+          "support": 9,
+          "ba": 0.5248162909453232,
+          "vsLAST": {
+            "delta": 0.05884917175239755,
+            "lower": 0.011513687600644126,
+            "repairs": 91,
+            "harms": 58,
+            "flips": 149
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0.002459833104994395,
+            "lower": -0.009615384615384616,
+            "repairs": 4,
+            "harms": 2,
+            "flips": 6
+          }
+        },
+        {
+          "name": "MIRROR-LOG-JOINT",
+          "train": 1807,
+          "support": 15,
+          "ba": 0.5248162909453232,
+          "vsLAST": {
+            "delta": 0.05884917175239755,
+            "lower": 0.011164765361680068,
+            "repairs": 90,
+            "harms": 57,
+            "flips": 147
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0.002459833104994395,
+            "lower": -0.009615384615384616,
+            "repairs": 4,
+            "harms": 2,
+            "flips": 6
+          }
+        },
+        {
+          "name": "WICK→LOG",
+          "train": 1807,
+          "support": 9,
+          "ba": 0.46596711919292566,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": -0.025034250840702453,
+            "lower": -0.08217088055797733,
+            "repairs": 102,
+            "harms": 111,
+            "flips": 213
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "LOG-WICK→ABS",
+          "train": 1807,
+          "support": 9,
+          "ba": 0.506974716652136,
+          "vsLAST": {
+            "delta": 0.041007597459210364,
+            "lower": -0.02074268793811941,
+            "repairs": 111,
+            "harms": 96,
+            "flips": 207
+          },
+          "vsTrain": {
+            "delta": 0.01597334661850791,
+            "lower": 0.005714285714285714,
+            "repairs": 6,
+            "harms": 0,
+            "flips": 6
+          },
+          "vsEmit": {
+            "delta": 0.041007597459210364,
+            "lower": -0.02074268793811941,
+            "repairs": 111,
+            "harms": 96,
+            "flips": 207
+          },
+          "vsArithmetic": {
+            "delta": 0.041007597459210364,
+            "lower": -0.02074268793811941,
+            "repairs": 111,
+            "harms": 96,
+            "flips": 207
+          }
+        },
+        {
+          "name": "JOINT→LOG",
+          "train": 1807,
+          "support": 15,
+          "ba": 0.4704197284842446,
+          "vsLAST": {
+            "delta": 0.004452609291318969,
+            "lower": -0.0038074978419040573,
+            "repairs": 2,
+            "harms": 1,
+            "flips": 3
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": -0.018277494083945696,
+            "lower": -0.07541412380122058,
+            "repairs": 103,
+            "harms": 110,
+            "flips": 213
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "LOG-JOINT→ABS",
+          "train": 1807,
+          "support": 15,
+          "ba": 0.5046705691866982,
+          "vsLAST": {
+            "delta": 0.03870344999377258,
+            "lower": -0.022868217054263566,
+            "repairs": 110,
+            "harms": 96,
+            "flips": 206
+          },
+          "vsTrain": {
+            "delta": 0.01597334661850791,
+            "lower": 0.005714285714285714,
+            "repairs": 6,
+            "harms": 0,
+            "flips": 6
+          },
+          "vsEmit": {
+            "delta": 0.03425084070245361,
+            "lower": -0.02803379416282642,
+            "repairs": 110,
+            "harms": 97,
+            "flips": 207
+          },
+          "vsArithmetic": {
+            "delta": 0.03425084070245361,
+            "lower": -0.02803379416282642,
+            "repairs": 110,
+            "harms": 97,
+            "flips": 207
+          }
+        },
+        {
+          "name": "MIRROR-WICK→LOG",
+          "train": 1807,
+          "support": 9,
+          "ba": 0.5248162909453232,
+          "vsLAST": {
+            "delta": 0.05884917175239755,
+            "lower": 0.011513687600644126,
+            "repairs": 91,
+            "harms": 58,
+            "flips": 149
+          },
+          "vsTrain": {
+            "delta": 0.002459833104994395,
+            "lower": -0.009615384615384616,
+            "repairs": 4,
+            "harms": 2,
+            "flips": 6
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0.002459833104994395,
+            "lower": -0.009615384615384616,
+            "repairs": 4,
+            "harms": 2,
+            "flips": 6
+          }
+        },
+        {
+          "name": "MIRROR-LOG-WICK→ABS",
+          "train": 1807,
+          "support": 9,
+          "ba": 0.5223564578403288,
+          "vsLAST": {
+            "delta": 0.056389338647403156,
+            "lower": 0.013642131979695438,
+            "repairs": 91,
+            "harms": 60,
+            "flips": 151
+          },
+          "vsTrain": {
+            "delta": -0.002459833104994395,
+            "lower": -0.01469046738192132,
+            "repairs": 2,
+            "harms": 4,
+            "flips": 6
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-JOINT→LOG",
+          "train": 1807,
+          "support": 15,
+          "ba": 0.5248162909453232,
+          "vsLAST": {
+            "delta": 0.05884917175239755,
+            "lower": 0.011164765361680068,
+            "repairs": 90,
+            "harms": 57,
+            "flips": 147
+          },
+          "vsTrain": {
+            "delta": 0.002459833104994395,
+            "lower": -0.009615384615384616,
+            "repairs": 4,
+            "harms": 2,
+            "flips": 6
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0.002459833104994395,
+            "lower": -0.009615384615384616,
+            "repairs": 4,
+            "harms": 2,
+            "flips": 6
+          }
+        },
+        {
+          "name": "MIRROR-LOG-JOINT→ABS",
+          "train": 1807,
+          "support": 15,
+          "ba": 0.5223564578403288,
+          "vsLAST": {
+            "delta": 0.056389338647403156,
+            "lower": 0.01452320058458166,
+            "repairs": 90,
+            "harms": 59,
+            "flips": 149
+          },
+          "vsTrain": {
+            "delta": -0.002459833104994395,
+            "lower": -0.01469046738192132,
+            "repairs": 2,
+            "harms": 4,
+            "flips": 6
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2018,
+      "hi": 2019,
+      "n": 365,
+      "trainDifferent": 40,
+      "testDifferent": 4,
+      "classes": [
+        186,
+        179
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 2172,
+          "support": 2,
+          "ba": 0.4436835465849702,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "WICK",
+          "train": 2172,
+          "support": 9,
+          "ba": 0.4798462185378747,
+          "vsLAST": {
+            "delta": 0.03616267195290443,
+            "lower": -0.01095384060584205,
+            "repairs": 85,
+            "harms": 71,
+            "flips": 156
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "JOINT",
+          "train": 2172,
+          "support": 15,
+          "ba": 0.4798462185378747,
+          "vsLAST": {
+            "delta": 0.03616267195290443,
+            "lower": -0.01095384060584205,
+            "repairs": 85,
+            "harms": 71,
+            "flips": 156
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-WICK",
+          "train": 2172,
+          "support": 9,
+          "ba": 0.5027632606475642,
+          "vsLAST": {
+            "delta": 0.05907971406259385,
+            "lower": 0.006848080735267617,
+            "repairs": 124,
+            "harms": 103,
+            "flips": 227
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-JOINT",
+          "train": 2172,
+          "support": 15,
+          "ba": 0.5027632606475642,
+          "vsLAST": {
+            "delta": 0.05907971406259385,
+            "lower": 0.006848080735267617,
+            "repairs": 124,
+            "harms": 103,
+            "flips": 227
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "LOG-WICK",
+          "train": 2172,
+          "support": 9,
+          "ba": 0.4852225626238962,
+          "vsLAST": {
+            "delta": 0.04153901603892593,
+            "lower": -0.003246753246753248,
+            "repairs": 84,
+            "harms": 68,
+            "flips": 152
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0.005376344086021506,
+            "lower": -0.0004381194102006285,
+            "repairs": 3,
+            "harms": 1,
+            "flips": 4
+          }
+        },
+        {
+          "name": "LOG-JOINT",
+          "train": 2172,
+          "support": 15,
+          "ba": 0.4852225626238962,
+          "vsLAST": {
+            "delta": 0.04153901603892593,
+            "lower": -0.003246753246753248,
+            "repairs": 84,
+            "harms": 68,
+            "flips": 152
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0.005376344086021506,
+            "lower": -0.0004381194102006285,
+            "repairs": 3,
+            "harms": 1,
+            "flips": 4
+          }
+        },
+        {
+          "name": "MIRROR-LOG-WICK",
+          "train": 2172,
+          "support": 9,
+          "ba": 0.5029735087403135,
+          "vsLAST": {
+            "delta": 0.05928996215534331,
+            "lower": 0.007633128981848786,
+            "repairs": 125,
+            "harms": 104,
+            "flips": 229
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0.0002102480927494441,
+            "lower": -0.005235602094240838,
+            "repairs": 2,
+            "harms": 2,
+            "flips": 4
+          }
+        },
+        {
+          "name": "MIRROR-LOG-JOINT",
+          "train": 2172,
+          "support": 15,
+          "ba": 0.5029735087403135,
+          "vsLAST": {
+            "delta": 0.05928996215534331,
+            "lower": 0.007633128981848786,
+            "repairs": 125,
+            "harms": 104,
+            "flips": 229
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0.0002102480927494441,
+            "lower": -0.005235602094240838,
+            "repairs": 2,
+            "harms": 2,
+            "flips": 4
+          }
+        },
+        {
+          "name": "WICK→LOG",
+          "train": 2172,
+          "support": 9,
+          "ba": 0.4852225626238962,
+          "vsLAST": {
+            "delta": 0.04153901603892593,
+            "lower": -0.003246753246753248,
+            "repairs": 84,
+            "harms": 68,
+            "flips": 152
+          },
+          "vsTrain": {
+            "delta": 0.005376344086021506,
+            "lower": -0.0004381194102006285,
+            "repairs": 3,
+            "harms": 1,
+            "flips": 4
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0.005376344086021506,
+            "lower": -0.0004381194102006285,
+            "repairs": 3,
+            "harms": 1,
+            "flips": 4
+          }
+        },
+        {
+          "name": "LOG-WICK→ABS",
+          "train": 2172,
+          "support": 9,
+          "ba": 0.4798462185378747,
+          "vsLAST": {
+            "delta": 0.03616267195290443,
+            "lower": -0.01095384060584205,
+            "repairs": 85,
+            "harms": 71,
+            "flips": 156
+          },
+          "vsTrain": {
+            "delta": -0.005376344086021506,
+            "lower": -0.013706239116075183,
+            "repairs": 1,
+            "harms": 3,
+            "flips": 4
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "JOINT→LOG",
+          "train": 2172,
+          "support": 15,
+          "ba": 0.4852225626238962,
+          "vsLAST": {
+            "delta": 0.04153901603892593,
+            "lower": -0.003246753246753248,
+            "repairs": 84,
+            "harms": 68,
+            "flips": 152
+          },
+          "vsTrain": {
+            "delta": 0.005376344086021506,
+            "lower": -0.0004381194102006285,
+            "repairs": 3,
+            "harms": 1,
+            "flips": 4
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0.005376344086021506,
+            "lower": -0.0004381194102006285,
+            "repairs": 3,
+            "harms": 1,
+            "flips": 4
+          }
+        },
+        {
+          "name": "LOG-JOINT→ABS",
+          "train": 2172,
+          "support": 15,
+          "ba": 0.4798462185378747,
+          "vsLAST": {
+            "delta": 0.03616267195290443,
+            "lower": -0.01095384060584205,
+            "repairs": 85,
+            "harms": 71,
+            "flips": 156
+          },
+          "vsTrain": {
+            "delta": -0.005376344086021506,
+            "lower": -0.013706239116075183,
+            "repairs": 1,
+            "harms": 3,
+            "flips": 4
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-WICK→LOG",
+          "train": 2172,
+          "support": 9,
+          "ba": 0.5029735087403135,
+          "vsLAST": {
+            "delta": 0.05928996215534331,
+            "lower": 0.007633128981848786,
+            "repairs": 125,
+            "harms": 104,
+            "flips": 229
+          },
+          "vsTrain": {
+            "delta": 0.0002102480927494441,
+            "lower": -0.005235602094240838,
+            "repairs": 2,
+            "harms": 2,
+            "flips": 4
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0.0002102480927494441,
+            "lower": -0.005235602094240838,
+            "repairs": 2,
+            "harms": 2,
+            "flips": 4
+          }
+        },
+        {
+          "name": "MIRROR-LOG-WICK→ABS",
+          "train": 2172,
+          "support": 9,
+          "ba": 0.5027632606475642,
+          "vsLAST": {
+            "delta": 0.05907971406259385,
+            "lower": 0.006848080735267617,
+            "repairs": 124,
+            "harms": 103,
+            "flips": 227
+          },
+          "vsTrain": {
+            "delta": -0.0002102480927494441,
+            "lower": -0.005888361473292075,
+            "repairs": 2,
+            "harms": 2,
+            "flips": 4
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-JOINT→LOG",
+          "train": 2172,
+          "support": 15,
+          "ba": 0.5029735087403135,
+          "vsLAST": {
+            "delta": 0.05928996215534331,
+            "lower": 0.007633128981848786,
+            "repairs": 125,
+            "harms": 104,
+            "flips": 229
+          },
+          "vsTrain": {
+            "delta": 0.0002102480927494441,
+            "lower": -0.005235602094240838,
+            "repairs": 2,
+            "harms": 2,
+            "flips": 4
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0.0002102480927494441,
+            "lower": -0.005235602094240838,
+            "repairs": 2,
+            "harms": 2,
+            "flips": 4
+          }
+        },
+        {
+          "name": "MIRROR-LOG-JOINT→ABS",
+          "train": 2172,
+          "support": 15,
+          "ba": 0.5027632606475642,
+          "vsLAST": {
+            "delta": 0.05907971406259385,
+            "lower": 0.006848080735267617,
+            "repairs": 124,
+            "harms": 103,
+            "flips": 227
+          },
+          "vsTrain": {
+            "delta": -0.0002102480927494441,
+            "lower": -0.005888361473292075,
+            "repairs": 2,
+            "harms": 2,
+            "flips": 4
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2019,
+      "hi": 2020,
+      "n": 365,
+      "trainDifferent": 44,
+      "testDifferent": 1,
+      "classes": [
+        177,
+        188
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 2537,
+          "support": 2,
+          "ba": 0.5100522899386946,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "WICK",
+          "train": 2537,
+          "support": 9,
+          "ba": 0.5100522899386946,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "JOINT",
+          "train": 2537,
+          "support": 15,
+          "ba": 0.5100522899386946,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-WICK",
+          "train": 2537,
+          "support": 9,
+          "ba": 0.44109868974636374,
+          "vsLAST": {
+            "delta": -0.06895360019233081,
+            "lower": -0.12423340548340547,
+            "repairs": 52,
+            "harms": 76,
+            "flips": 128
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-JOINT",
+          "train": 2537,
+          "support": 15,
+          "ba": 0.44109868974636374,
+          "vsLAST": {
+            "delta": -0.06895360019233081,
+            "lower": -0.12423340548340547,
+            "repairs": 52,
+            "harms": 76,
+            "flips": 128
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "LOG-WICK",
+          "train": 2537,
+          "support": 9,
+          "ba": 0.4866570501262171,
+          "vsLAST": {
+            "delta": -0.02339523981247746,
+            "lower": -0.05987770176182114,
+            "repairs": 39,
+            "harms": 45,
+            "flips": 84
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": -0.02339523981247746,
+            "lower": -0.05987770176182114,
+            "repairs": 39,
+            "harms": 45,
+            "flips": 84
+          }
+        },
+        {
+          "name": "LOG-JOINT",
+          "train": 2537,
+          "support": 15,
+          "ba": 0.4866570501262171,
+          "vsLAST": {
+            "delta": -0.02339523981247746,
+            "lower": -0.05987770176182114,
+            "repairs": 39,
+            "harms": 45,
+            "flips": 84
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": -0.02339523981247746,
+            "lower": -0.05987770176182114,
+            "repairs": 39,
+            "harms": 45,
+            "flips": 84
+          }
+        },
+        {
+          "name": "MIRROR-LOG-WICK",
+          "train": 2537,
+          "support": 9,
+          "ba": 0.44375826421444886,
+          "vsLAST": {
+            "delta": -0.0662940257242457,
+            "lower": -0.12302588122260252,
+            "repairs": 53,
+            "harms": 76,
+            "flips": 129
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0.0026595744680851063,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          }
+        },
+        {
+          "name": "MIRROR-LOG-JOINT",
+          "train": 2537,
+          "support": 15,
+          "ba": 0.44375826421444886,
+          "vsLAST": {
+            "delta": -0.0662940257242457,
+            "lower": -0.12302588122260252,
+            "repairs": 53,
+            "harms": 76,
+            "flips": 129
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0.0026595744680851063,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          }
+        },
+        {
+          "name": "WICK→LOG",
+          "train": 2537,
+          "support": 9,
+          "ba": 0.5100522899386946,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0.02339523981247746,
+            "lower": -0.014352771258349883,
+            "repairs": 45,
+            "harms": 39,
+            "flips": 84
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "LOG-WICK→ABS",
+          "train": 2537,
+          "support": 9,
+          "ba": 0.483997475658132,
+          "vsLAST": {
+            "delta": -0.02605481428056257,
+            "lower": -0.06082988050201166,
+            "repairs": 38,
+            "harms": 45,
+            "flips": 83
+          },
+          "vsTrain": {
+            "delta": -0.0026595744680851063,
+            "lower": -0.007177033492822967,
+            "repairs": 0,
+            "harms": 1,
+            "flips": 1
+          },
+          "vsEmit": {
+            "delta": -0.02605481428056257,
+            "lower": -0.06082988050201166,
+            "repairs": 38,
+            "harms": 45,
+            "flips": 83
+          },
+          "vsArithmetic": {
+            "delta": -0.02605481428056257,
+            "lower": -0.06082988050201166,
+            "repairs": 38,
+            "harms": 45,
+            "flips": 83
+          }
+        },
+        {
+          "name": "JOINT→LOG",
+          "train": 2537,
+          "support": 15,
+          "ba": 0.5100522899386946,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0.02339523981247746,
+            "lower": -0.014352771258349883,
+            "repairs": 45,
+            "harms": 39,
+            "flips": 84
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "LOG-JOINT→ABS",
+          "train": 2537,
+          "support": 15,
+          "ba": 0.483997475658132,
+          "vsLAST": {
+            "delta": -0.02605481428056257,
+            "lower": -0.06082988050201166,
+            "repairs": 38,
+            "harms": 45,
+            "flips": 83
+          },
+          "vsTrain": {
+            "delta": -0.0026595744680851063,
+            "lower": -0.007177033492822967,
+            "repairs": 0,
+            "harms": 1,
+            "flips": 1
+          },
+          "vsEmit": {
+            "delta": -0.02605481428056257,
+            "lower": -0.06082988050201166,
+            "repairs": 38,
+            "harms": 45,
+            "flips": 83
+          },
+          "vsArithmetic": {
+            "delta": -0.02605481428056257,
+            "lower": -0.06082988050201166,
+            "repairs": 38,
+            "harms": 45,
+            "flips": 83
+          }
+        },
+        {
+          "name": "MIRROR-WICK→LOG",
+          "train": 2537,
+          "support": 9,
+          "ba": 0.44375826421444886,
+          "vsLAST": {
+            "delta": -0.0662940257242457,
+            "lower": -0.12302588122260252,
+            "repairs": 53,
+            "harms": 76,
+            "flips": 129
+          },
+          "vsTrain": {
+            "delta": 0.0026595744680851063,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0.0026595744680851063,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          }
+        },
+        {
+          "name": "MIRROR-LOG-WICK→ABS",
+          "train": 2537,
+          "support": 9,
+          "ba": 0.44109868974636374,
+          "vsLAST": {
+            "delta": -0.06895360019233081,
+            "lower": -0.12423340548340547,
+            "repairs": 52,
+            "harms": 76,
+            "flips": 128
+          },
+          "vsTrain": {
+            "delta": -0.0026595744680851063,
+            "lower": -0.007177033492822967,
+            "repairs": 0,
+            "harms": 1,
+            "flips": 1
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-JOINT→LOG",
+          "train": 2537,
+          "support": 15,
+          "ba": 0.44375826421444886,
+          "vsLAST": {
+            "delta": -0.0662940257242457,
+            "lower": -0.12302588122260252,
+            "repairs": 53,
+            "harms": 76,
+            "flips": 129
+          },
+          "vsTrain": {
+            "delta": 0.0026595744680851063,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0.0026595744680851063,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          }
+        },
+        {
+          "name": "MIRROR-LOG-JOINT→ABS",
+          "train": 2537,
+          "support": 15,
+          "ba": 0.44109868974636374,
+          "vsLAST": {
+            "delta": -0.06895360019233081,
+            "lower": -0.12423340548340547,
+            "repairs": 52,
+            "harms": 76,
+            "flips": 128
+          },
+          "vsTrain": {
+            "delta": -0.0026595744680851063,
+            "lower": -0.007177033492822967,
+            "repairs": 0,
+            "harms": 1,
+            "flips": 1
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2020,
+      "hi": 2022,
+      "n": 731,
+      "trainDifferent": 45,
+      "testDifferent": 9,
+      "classes": [
+        333,
+        398
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "train": 2902,
+          "support": 2,
+          "ba": 0.573618844975629,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "WICK",
+          "train": 2902,
+          "support": 9,
+          "ba": 0.5125590414535138,
+          "vsLAST": {
+            "delta": -0.0610598035221151,
+            "lower": -0.09017553581859303,
+            "repairs": 84,
+            "harms": 149,
+            "flips": 233
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "JOINT",
+          "train": 2902,
+          "support": 15,
+          "ba": 0.573618844975629,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-WICK",
+          "train": 2902,
+          "support": 9,
+          "ba": 0.561059803522115,
+          "vsLAST": {
+            "delta": -0.012559041453513817,
+            "lower": -0.033066465256797586,
+            "repairs": 41,
+            "harms": 59,
+            "flips": 100
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "MIRROR-JOINT",
+          "train": 2902,
+          "support": 15,
+          "ba": 0.561059803522115,
+          "vsLAST": {
+            "delta": -0.012559041453513817,
+            "lower": -0.033066465256797586,
+            "repairs": 41,
+            "harms": 59,
+            "flips": 100
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "LOG-WICK",
+          "train": 2902,
+          "support": 9,
+          "ba": 0.511547980140945,
+          "vsLAST": {
+            "delta": -0.06207086483468391,
+            "lower": -0.09146304423757386,
+            "repairs": 85,
+            "harms": 151,
+            "flips": 236
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": -0.0010110613125688503,
+            "lower": -0.004975124378109453,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          }
+        },
+        {
+          "name": "LOG-JOINT",
+          "train": 2902,
+          "support": 15,
+          "ba": 0.511547980140945,
+          "vsLAST": {
+            "delta": -0.06207086483468391,
+            "lower": -0.09146304423757386,
+            "repairs": 85,
+            "harms": 151,
+            "flips": 236
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": -0.06207086483468391,
+            "lower": -0.09146304423757386,
+            "repairs": 85,
+            "harms": 151,
+            "flips": 236
+          }
+        },
+        {
+          "name": "MIRROR-LOG-WICK",
+          "train": 2902,
+          "support": 9,
+          "ba": 0.5243409238384112,
+          "vsLAST": {
+            "delta": -0.049277921137217615,
+            "lower": -0.08819084141664786,
+            "repairs": 151,
+            "harms": 175,
+            "flips": 326
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": -0.0367188796837038,
+            "lower": -0.06734716896007219,
+            "repairs": 113,
+            "harms": 119,
+            "flips": 232
+          }
+        },
+        {
+          "name": "MIRROR-LOG-JOINT",
+          "train": 2902,
+          "support": 15,
+          "ba": 0.5230846424313761,
+          "vsLAST": {
+            "delta": -0.050534202544252796,
+            "lower": -0.08938734516237026,
+            "repairs": 150,
+            "harms": 175,
+            "flips": 325
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": -0.03797516109073898,
+            "lower": -0.06800369182351873,
+            "repairs": 112,
+            "harms": 119,
+            "flips": 231
+          }
+        },
+        {
+          "name": "WICK→LOG",
+          "train": 2902,
+          "support": 9,
+          "ba": 0.511547980140945,
+          "vsLAST": {
+            "delta": -0.06207086483468391,
+            "lower": -0.09146304423757386,
+            "repairs": 85,
+            "harms": 151,
+            "flips": 236
+          },
+          "vsTrain": {
+            "delta": -0.0010110613125688503,
+            "lower": -0.004975124378109453,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": -0.0010110613125688503,
+            "lower": -0.004975124378109453,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          }
+        },
+        {
+          "name": "LOG-WICK→ABS",
+          "train": 2902,
+          "support": 9,
+          "ba": 0.5125590414535138,
+          "vsLAST": {
+            "delta": -0.0610598035221151,
+            "lower": -0.09017553581859303,
+            "repairs": 84,
+            "harms": 149,
+            "flips": 233
+          },
+          "vsTrain": {
+            "delta": 0.0010110613125688503,
+            "lower": -0.002976190476190476,
+            "repairs": 2,
+            "harms": 1,
+            "flips": 3
+          },
+          "vsEmit": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "JOINT→LOG",
+          "train": 2902,
+          "support": 15,
+          "ba": 0.573618844975629,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsTrain": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsEmit": {
+            "delta": 0.06207086483468391,
+            "lower": 0.03206856557562249,
+            "repairs": 151,
+            "harms": 85,
+            "flips": 236
+          },
+          "vsArithmetic": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "LOG-JOINT→ABS",
+          "train": 2902,
+          "support": 15,
+          "ba": 0.5125590414535138,
+          "vsLAST": {
+            "delta": -0.0610598035221151,
+            "lower": -0.09017553581859303,
+            "repairs": 84,
+            "harms": 149,
+            "flips": 233
+          },
+          "vsTrain": {
+            "delta": 0.0010110613125688503,
+            "lower": -0.002976190476190476,
+            "repairs": 2,
+            "harms": 1,
+            "flips": 3
+          },
+          "vsEmit": {
+            "delta": -0.0610598035221151,
+            "lower": -0.09017553581859303,
+            "repairs": 84,
+            "harms": 149,
+            "flips": 233
+          },
+          "vsArithmetic": {
+            "delta": -0.0610598035221151,
+            "lower": -0.09017553581859303,
+            "repairs": 84,
+            "harms": 149,
+            "flips": 233
+          }
+        },
+        {
+          "name": "MIRROR-WICK→LOG",
+          "train": 2902,
+          "support": 9,
+          "ba": 0.5620708648346839,
+          "vsLAST": {
+            "delta": -0.01154798014094497,
+            "lower": -0.03142846322805423,
+            "repairs": 40,
+            "harms": 57,
+            "flips": 97
+          },
+          "vsTrain": {
+            "delta": 0.0010110613125688503,
+            "lower": -0.002976190476190476,
+            "repairs": 2,
+            "harms": 1,
+            "flips": 3
+          },
+          "vsEmit": {
+            "delta": 0.037729940996272665,
+            "lower": 0.006009705393382941,
+            "repairs": 118,
+            "harms": 111,
+            "flips": 229
+          },
+          "vsArithmetic": {
+            "delta": 0.0010110613125688503,
+            "lower": -0.002976190476190476,
+            "repairs": 2,
+            "harms": 1,
+            "flips": 3
+          }
+        },
+        {
+          "name": "MIRROR-LOG-WICK→ABS",
+          "train": 2902,
+          "support": 9,
+          "ba": 0.5185499569921681,
+          "vsLAST": {
+            "delta": -0.055068887983460844,
+            "lower": -0.09340746444424314,
+            "repairs": 147,
+            "harms": 176,
+            "flips": 323
+          },
+          "vsTrain": {
+            "delta": -0.005790966846243228,
+            "lower": -0.013580246913580247,
+            "repairs": 2,
+            "harms": 7,
+            "flips": 9
+          },
+          "vsEmit": {
+            "delta": -0.04250984652994705,
+            "lower": -0.07151760907111211,
+            "repairs": 106,
+            "harms": 117,
+            "flips": 223
+          },
+          "vsArithmetic": {
+            "delta": -0.04250984652994705,
+            "lower": -0.07151760907111211,
+            "repairs": 106,
+            "harms": 117,
+            "flips": 223
+          }
+        },
+        {
+          "name": "MIRROR-JOINT→LOG",
+          "train": 2902,
+          "support": 15,
+          "ba": 0.5620708648346839,
+          "vsLAST": {
+            "delta": -0.01154798014094497,
+            "lower": -0.03142846322805423,
+            "repairs": 40,
+            "harms": 57,
+            "flips": 97
+          },
+          "vsTrain": {
+            "delta": 0.0010110613125688503,
+            "lower": -0.002976190476190476,
+            "repairs": 2,
+            "harms": 1,
+            "flips": 3
+          },
+          "vsEmit": {
+            "delta": 0.038986222403307846,
+            "lower": 0.008299412030755293,
+            "repairs": 118,
+            "harms": 110,
+            "flips": 228
+          },
+          "vsArithmetic": {
+            "delta": 0.0010110613125688503,
+            "lower": -0.002976190476190476,
+            "repairs": 2,
+            "harms": 1,
+            "flips": 3
+          }
+        },
+        {
+          "name": "MIRROR-LOG-JOINT→ABS",
+          "train": 2902,
+          "support": 15,
+          "ba": 0.5172936755851328,
+          "vsLAST": {
+            "delta": -0.05632516939049602,
+            "lower": -0.09391993957703926,
+            "repairs": 146,
+            "harms": 176,
+            "flips": 322
+          },
+          "vsTrain": {
+            "delta": -0.005790966846243228,
+            "lower": -0.013580246913580247,
+            "repairs": 2,
+            "harms": 7,
+            "flips": 9
+          },
+          "vsEmit": {
+            "delta": -0.04376612793698223,
+            "lower": -0.07270088949193426,
+            "repairs": 105,
+            "harms": 117,
+            "flips": 222
+          },
+          "vsArithmetic": {
+            "delta": -0.04376612793698223,
+            "lower": -0.07270088949193426,
+            "repairs": 105,
+            "harms": 117,
+            "flips": 222
+          }
+        }
+      ]
+    }
+  ]
+}
