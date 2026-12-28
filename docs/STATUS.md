@@ -1431,6 +1431,10 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [16 évaluations,630 fixtures](../results/experiments/20261228_h1_honest_prefix_tree/REPORT.md). A5817/B2909, FULL525 feuilles, A367, élagué2/refit2 ;884 décisions B changées, **exact LAST sur2860 DEV**. A-PREFIX52,741/52,219 vs LAST55,122/56,861,−30/−65 nettes. Même collapse que J+1, règle stricte n'exclut pas toute grammaire. **258 lots,8575 évaluations (93 H+1,165 autres),17786 candidats internes,968 précédents,1550 rapports.** Réserve fermée.
 
+### 28 décembre 2026 · Pureté exigée par l'élagage Pareto local J+1
+
+- [Identité/audit](../research/glass_ceiling/20261228_d1_constant_node_pareto_gate/REPORT.md),174760 fixtures,6 parités exactes. Sur parent constant, Pareto par classe équivaut à **aucune dégradation parmi flips**. 116 nœuds de support suffisant et gain BA B>0, tous impurs ; 100 gains bruts >0 tous impurs ; 0 accepté. Ne pas confondre collapse arbres et impossibilité d'enrichir ; nouveaux critères à préenregistrer, validation B non indépendante. **258 lots/8575 évaluations,1550 rapports inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
