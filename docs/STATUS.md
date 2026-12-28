@@ -4267,3 +4267,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Relation de retour d'orbite J1](../results/experiments/20261228_d1_orbit_return_relation/REPORT.md) : 48 évaluations, 4096 mots/36864 préfixes, six orbites et huit masques relationnels, 599/731 retours non identiques récents. REL 52,582 vs LAST57,362 (109R141H borne-8,395), REL-AGE 52,802, REL-LAG 56,489. Gains anciens non transportés. **395 lots,15 786 évaluations (141 H1,254 J1/autres),3 041 rapports,5 333 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Retour d'orbite disjoint J1](../results/experiments/20261228_d1_orbit_disjoint_return/REPORT.md) : 66 évaluations (48 replays,18 nouvelles),48/48 BA anciennes,4096 mots/36864 préfixes,303/731 masques différents. DIS-REL 52,138 vs LAST57,362 (101R142H borne−8,574), vs REL borne−2,685 ; DIS-AGE56,213 et DIS-REL-AGE50,835. Ancien gain non transporté. **396 lots,15 852 évaluations (141 H1,255 J1/autres),3 041 rapports,5 333 historiques supplémentaires restant.** Réserve fermée.
