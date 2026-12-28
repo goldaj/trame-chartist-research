@@ -4219,3 +4219,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Horloge de robustesse par retraits contigus H1](../results/experiments/20261228_h1_splice_robustness_clock/REPORT.md) : 18 ajustements,15 625 mots/93 750 préfixes,parité JS/Python,16 SHA,8 740 TRAIN/1 444+1 444 DEV,deux replays exacts. BOTH53,818/55,970 vsLAST55,058/56,932 (41R57H,54R67H bornes−2,253/−2,111), négatif vsONE/ADJ/CLOCK. ANY2+1 et TOKEN-LAG+3 net second, bornes négatives. **386 lots,15 250 évaluations (139 H1,247 J1/autres),2 921 rapports,5 453 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Inventaire historique supplémentaire 046](../research/glass_ceiling/historical_report_inventory_20261228/batch_046.md) : 20 textes lus intégralement, blobs et tailles conformes. VOTE-CYCLE alias trois votes mais pas cinq, XOR-TEMPORAL identité de deux changements, BAND-HOLE frontière identique sur marché, BITGAIN transfert déjà traité défavorable, MEDIANEXCEPT v1 sans fit. **386 lots,15 250 évaluations,2 941 rapports,5 433 historiques supplémentaires restant.** Aucun nouveau fit ni réserve.
