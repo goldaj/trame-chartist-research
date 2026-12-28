@@ -1187,6 +1187,9 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [20 autres rapports (positions 1181–1200)](../research/glass_ceiling/historical_report_review_20261227/batch_060.md) : TICRELEASE H1 gain local puis TICTRANSPORT mêmes décisions que net, D1 non-réplication ; révisions successives, calendrier/édition ; CANCELPYRAMID télescopage, VIEWCONTRACT témoin amplitude, DVOLCLOCK provenance/droits. **1250 rapports lus (50 reprise +1200 historiques),771 chemins restent ;203 lots/6482 ajustements,968 synthétiques précédents inchangés.** Réserve fermée.
 
+### 28 décembre 2026 · Quotient légal des positions entre pairs
+- [1296 configurations,5184 cellules,31104 permutations](../research/glass_ceiling/20261228_peer_position_legal_quotient/REPORT.md). 16/24 états cible légaux, JOINT dispersion au plus32/48 ; mot conjoint 128/1296 combinaisons nominales, preuve par minimum et maximum uniques avec égalités. Masse impossible du prior nominal au moins1/3 par cible, pas une fréquence de marché. **203 lots/6482 ajustements,968 synthétiques précédents,1250 rapports** inchangés ; diagnostic séparé. Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
