@@ -1319,6 +1319,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Régime local covariance des rendements J+1](../results/experiments/20261228_d1_local_return_covariance_regime/REPORT.md) :54 évaluations,31250 fixtures retard1/2. 2020/21 231/324/132/44 états (--,-+,+-,++), MAG/SIGN exact LAST malgré123 divergences de tokens. DIRECT54,635 vs57,362 (−18 nettes), DIRECT-SIGN56,789 (−3 nettes), BOTH53,868. Pas de transport ; amorçage t33 inverse LAST2016/18. **241 lots,7880 évaluations (86 H+1,155 autres),17786 candidats internes,968 précédents,1410 rapports.** Réserve fermée.
 
+- [20 autres rapports (positions 1361–1380)](../research/glass_ceiling/historical_report_review_20261227/batch_069.md) : CLAUSECART décodeur seul, QUOTELEXICON couverture≠prédiction, QUOTEAHEAD classe majoritaire, ACCENTTIES/STREAM égalités et mémoire persistante, EXPECTATIONJOBCLOCK annonces as-of et support. **1430 rapports lus (50+1380),591 chemins restent ;241 lots/7880 évaluations,968 synthétiques précédents inchangés.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
