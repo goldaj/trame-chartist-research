@@ -1,0 +1,985 @@
+{
+  "fixtures": 729,
+  "hashes": {
+    "2018-01": "007da2f49530adc43801bb53ea8965a80b2ec1e8cd6bd140a719bc86e8233d31",
+    "2018-02": "ebbca787208c4243d878d4e07c41ac4556ea3e5f58fa42bfc12672482a2e27be",
+    "2018-03": "74b794d2f2221925d3f62094b67de75989acd02a9094a027d7e69e253e35de0d",
+    "2018-04": "4922175b5b1702a71f4a15753ffe638d163f737c5878f7a9d2fe8923112d28d4",
+    "2018-05": "f8cd754629a336a713d871d752b9cd574d7871d8991c61d2ae4d73a7c205b5b9",
+    "2018-06": "cbbfcf080e1476ee9d88694774363b3b4ef428dec42e31102ca64ea3c5b4c31a",
+    "2018-07": "04a693658b7e06e172afebf06f31444c853688a0dd93193a05913c52f40d50fe",
+    "2018-08": "44512d29913715dbe653215516c27f162e7417f81450d0a96f3a47eeb6ff091b",
+    "2018-09": "262158769c85b18d66631cd40c3226fcedb4cdf5e1033b967f79f3d542d4da77",
+    "2018-10": "afe267689c5e5fe8dc683054a181439ffa6fb6730b26336bd9a3d48b5ed8d025",
+    "2018-11": "26956a649a77f091cf508f07c6c2640f3c640b78bf9730ae4aabef67a2d941da",
+    "2018-12": "a0cf4660c1a27fb54e7418bc72b32dcf226f91fee1b20d4af1e128a01bddfc15",
+    "2019-08": "221616f07d96e6a377e2e45422ede816bef930b075652a043e9f7523b99fb121",
+    "2019-09": "5d8dd5bac7ca82534f7de3f4303922843397bb3f8db2d7882eaed4d381f6cd2d",
+    "2019-11": "5fe3f9dbb257dd5e33e3a9a0f1f8c162dea3fd08bb4dad882d5bfb78e53997fd",
+    "2019-12": "ff3a4e886c00c7b72d98a1ff74a7656996a416a27ceb50e6e33fc882a3e84d79"
+  },
+  "train": 8756,
+  "train_group_counts": [
+    8215,
+    14,
+    527
+  ],
+  "windows": [
+    {
+      "classes": [
+        753,
+        707
+      ],
+      "group_counts": [
+        1301,
+        2,
+        157
+      ],
+      "group_predictions": [
+        {
+          "balanced_target_nll": 0.3705065966662904,
+          "name": "MIX-LAST",
+          "top1": 0.8910958904109589
+        },
+        {
+          "balanced_target_nll": 0.3699692316253981,
+          "name": "MIX-REL",
+          "top1": 0.8910958904109589
+        },
+        {
+          "balanced_target_nll": 0.3723366891888991,
+          "name": "MIX-FULL",
+          "top1": 0.8910958904109589
+        },
+        {
+          "balanced_target_nll": 0.37309203344714503,
+          "name": "MIX-LAG",
+          "top1": 0.8910958904109589
+        }
+      ],
+      "n": 1460,
+      "name": "2019AugSep",
+      "results": [
+        {
+          "ba": 0.5478256704441076,
+          "balanced_nll": 0.6889749180683737,
+          "causal": true,
+          "name": "LAST",
+          "raw": 0.5472602739726027,
+          "vsDIRECT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMIXLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5536881235078546,
+          "balanced_nll": 0.6870683018522297,
+          "causal": true,
+          "name": "REL-DIRECT",
+          "raw": 0.5541095890410959,
+          "vsDIRECT": {
+            "delta": 0.0058624530637468985,
+            "flips": 46,
+            "harms": [
+              0,
+              18
+            ],
+            "lower": -0.001753147782474528,
+            "raw_delta": 0.00684931506849315,
+            "repairs": [
+              28,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0058624530637468985,
+            "flips": 46,
+            "harms": [
+              0,
+              18
+            ],
+            "lower": -0.001753147782474528,
+            "raw_delta": 0.00684931506849315,
+            "repairs": [
+              28,
+              0
+            ]
+          },
+          "vsMIXLAST": {
+            "delta": 0.0058624530637468985,
+            "flips": 46,
+            "harms": [
+              0,
+              18
+            ],
+            "lower": -0.001753147782474528,
+            "raw_delta": 0.00684931506849315,
+            "repairs": [
+              28,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5451583576115153,
+          "balanced_nll": 0.6901942267537273,
+          "causal": true,
+          "name": "FULL-DIRECT",
+          "raw": 0.5458904109589041,
+          "vsDIRECT": {
+            "delta": -0.002667312832592309,
+            "flips": 60,
+            "harms": [
+              0,
+              31
+            ],
+            "lower": -0.012559913202246663,
+            "raw_delta": -0.0013698630136986301,
+            "repairs": [
+              29,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.002667312832592309,
+            "flips": 60,
+            "harms": [
+              0,
+              31
+            ],
+            "lower": -0.012559913202246663,
+            "raw_delta": -0.0013698630136986301,
+            "repairs": [
+              29,
+              0
+            ]
+          },
+          "vsMIXLAST": {
+            "delta": -0.002667312832592309,
+            "flips": 60,
+            "harms": [
+              0,
+              31
+            ],
+            "lower": -0.012559913202246663,
+            "raw_delta": -0.0013698630136986301,
+            "repairs": [
+              29,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5509137424840947,
+          "balanced_nll": 0.6927659278546776,
+          "causal": true,
+          "name": "LAG-DIRECT",
+          "raw": 0.55,
+          "vsDIRECT": {
+            "delta": 0.0030880720399871515,
+            "flips": 46,
+            "harms": [
+              16,
+              5
+            ],
+            "lower": -0.004249547410511355,
+            "raw_delta": 0.0027397260273972603,
+            "repairs": [
+              10,
+              15
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0030880720399871515,
+            "flips": 46,
+            "harms": [
+              16,
+              5
+            ],
+            "lower": -0.004249547410511355,
+            "raw_delta": 0.0027397260273972603,
+            "repairs": [
+              10,
+              15
+            ]
+          },
+          "vsMIXLAST": {
+            "delta": 0.0030880720399871515,
+            "flips": 46,
+            "harms": [
+              16,
+              5
+            ],
+            "lower": -0.004249547410511355,
+            "raw_delta": 0.0027397260273972603,
+            "repairs": [
+              10,
+              15
+            ]
+          }
+        },
+        {
+          "ba": 0.5478256704441076,
+          "balanced_nll": 0.6889762021105836,
+          "causal": true,
+          "name": "MIX-LAST",
+          "raw": 0.5472602739726027,
+          "vsDIRECT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMIXLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5478256704441076,
+          "balanced_nll": 0.6888582665430675,
+          "causal": true,
+          "name": "MIX-REL",
+          "raw": 0.5472602739726027,
+          "vsDIRECT": {
+            "delta": -0.0058624530637468985,
+            "flips": 46,
+            "harms": [
+              28,
+              0
+            ],
+            "lower": -0.013322105626808307,
+            "raw_delta": -0.00684931506849315,
+            "repairs": [
+              0,
+              18
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMIXLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5478256704441076,
+          "balanced_nll": 0.6886622502183514,
+          "causal": true,
+          "name": "MIX-FULL",
+          "raw": 0.5472602739726027,
+          "vsDIRECT": {
+            "delta": 0.002667312832592309,
+            "flips": 60,
+            "harms": [
+              29,
+              0
+            ],
+            "lower": -0.007032182510190756,
+            "raw_delta": 0.0013698630136986301,
+            "repairs": [
+              0,
+              31
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMIXLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5478256704441076,
+          "balanced_nll": 0.6888717477643811,
+          "causal": true,
+          "name": "MIX-LAG",
+          "raw": 0.5472602739726027,
+          "vsDIRECT": {
+            "delta": -0.0030880720399871515,
+            "flips": 46,
+            "harms": [
+              10,
+              15
+            ],
+            "lower": -0.010288642005206756,
+            "raw_delta": -0.0027397260273972603,
+            "repairs": [
+              16,
+              5
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMIXLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5484896810682776,
+          "balanced_nll": 0.6892115021201692,
+          "causal": false,
+          "name": "ORACLE-GROUP",
+          "raw": 0.547945205479452,
+          "vsDIRECT": {
+            "delta": 0.0006640106241699867,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0.0006849315068493151,
+            "repairs": [
+              1,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0006640106241699867,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0.0006849315068493151,
+            "repairs": [
+              1,
+              0
+            ]
+          },
+          "vsMIXLAST": {
+            "delta": 0.0006640106241699867,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0.0006849315068493151,
+            "repairs": [
+              1,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "classes": [
+        737,
+        723
+      ],
+      "group_counts": [
+        1286,
+        1,
+        173
+      ],
+      "group_predictions": [
+        {
+          "balanced_target_nll": 0.39439268709390085,
+          "name": "MIX-LAST",
+          "top1": 0.8808219178082192
+        },
+        {
+          "balanced_target_nll": 0.3943188023374572,
+          "name": "MIX-REL",
+          "top1": 0.8808219178082192
+        },
+        {
+          "balanced_target_nll": 0.39636744888996006,
+          "name": "MIX-FULL",
+          "top1": 0.8808219178082192
+        },
+        {
+          "balanced_target_nll": 0.40080920412315846,
+          "name": "MIX-LAG",
+          "top1": 0.8808219178082192
+        }
+      ],
+      "n": 1460,
+      "name": "2019NovDec",
+      "results": [
+        {
+          "ba": 0.5726553952230549,
+          "balanced_nll": 0.6827785354334646,
+          "causal": true,
+          "name": "LAST",
+          "raw": 0.5726027397260274,
+          "vsDIRECT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMIXLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5729922623772874,
+          "balanced_nll": 0.6833998860825456,
+          "causal": true,
+          "name": "REL-DIRECT",
+          "raw": 0.5732876712328767,
+          "vsDIRECT": {
+            "delta": 0.00033686715423261043,
+            "flips": 53,
+            "harms": [
+              0,
+              26
+            ],
+            "lower": -0.005760680165835485,
+            "raw_delta": 0.0006849315068493151,
+            "repairs": [
+              27,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.00033686715423261043,
+            "flips": 53,
+            "harms": [
+              0,
+              26
+            ],
+            "lower": -0.005760680165835485,
+            "raw_delta": 0.0006849315068493151,
+            "repairs": [
+              27,
+              0
+            ]
+          },
+          "vsMIXLAST": {
+            "delta": 0.00033686715423261043,
+            "flips": 53,
+            "harms": [
+              0,
+              26
+            ],
+            "lower": -0.005760680165835485,
+            "raw_delta": 0.0006849315068493151,
+            "repairs": [
+              27,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5722350150417284,
+          "balanced_nll": 0.6845402286623239,
+          "causal": true,
+          "name": "FULL-DIRECT",
+          "raw": 0.5726027397260274,
+          "vsDIRECT": {
+            "delta": -0.00042038018132649,
+            "flips": 64,
+            "harms": [
+              0,
+              32
+            ],
+            "lower": -0.007554243298473373,
+            "raw_delta": 0,
+            "repairs": [
+              32,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": -0.00042038018132649,
+            "flips": 64,
+            "harms": [
+              0,
+              32
+            ],
+            "lower": -0.007554243298473373,
+            "raw_delta": 0,
+            "repairs": [
+              32,
+              0
+            ]
+          },
+          "vsMIXLAST": {
+            "delta": -0.00042038018132649,
+            "flips": 64,
+            "harms": [
+              0,
+              32
+            ],
+            "lower": -0.007554243298473373,
+            "raw_delta": 0,
+            "repairs": [
+              32,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5733338212746153,
+          "balanced_nll": 0.6874246465706441,
+          "causal": true,
+          "name": "LAG-DIRECT",
+          "raw": 0.5732876712328767,
+          "vsDIRECT": {
+            "delta": 0.0006784260515603799,
+            "flips": 43,
+            "harms": [
+              11,
+              10
+            ],
+            "lower": -0.005483166491092671,
+            "raw_delta": 0.0006849315068493151,
+            "repairs": [
+              12,
+              10
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0006784260515603799,
+            "flips": 43,
+            "harms": [
+              11,
+              10
+            ],
+            "lower": -0.005483166491092671,
+            "raw_delta": 0.0006849315068493151,
+            "repairs": [
+              12,
+              10
+            ]
+          },
+          "vsMIXLAST": {
+            "delta": 0.0006784260515603799,
+            "flips": 43,
+            "harms": [
+              11,
+              10
+            ],
+            "lower": -0.005483166491092671,
+            "raw_delta": 0.0006849315068493151,
+            "repairs": [
+              12,
+              10
+            ]
+          }
+        },
+        {
+          "ba": 0.5726553952230549,
+          "balanced_nll": 0.682777822330774,
+          "causal": true,
+          "name": "MIX-LAST",
+          "raw": 0.5726027397260274,
+          "vsDIRECT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMIXLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5726553952230549,
+          "balanced_nll": 0.6827117139491311,
+          "causal": true,
+          "name": "MIX-REL",
+          "raw": 0.5726027397260274,
+          "vsDIRECT": {
+            "delta": -0.00033686715423261043,
+            "flips": 53,
+            "harms": [
+              27,
+              0
+            ],
+            "lower": -0.007028338742637336,
+            "raw_delta": -0.0006849315068493151,
+            "repairs": [
+              0,
+              26
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMIXLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5726553952230549,
+          "balanced_nll": 0.6826226371502147,
+          "causal": true,
+          "name": "MIX-FULL",
+          "raw": 0.5726027397260274,
+          "vsDIRECT": {
+            "delta": 0.00042038018132649,
+            "flips": 64,
+            "harms": [
+              32,
+              0
+            ],
+            "lower": -0.005875575172082478,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              32
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMIXLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5726553952230549,
+          "balanced_nll": 0.6827333782452103,
+          "causal": true,
+          "name": "MIX-LAG",
+          "raw": 0.5726027397260274,
+          "vsDIRECT": {
+            "delta": -0.0006784260515603799,
+            "flips": 43,
+            "harms": [
+              12,
+              10
+            ],
+            "lower": -0.007567440769411213,
+            "raw_delta": -0.0006849315068493151,
+            "repairs": [
+              11,
+              10
+            ]
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          },
+          "vsMIXLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0,
+            "repairs": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ba": 0.5733338212746153,
+          "balanced_nll": 0.6826887467295708,
+          "causal": false,
+          "name": "ORACLE-GROUP",
+          "raw": 0.5732876712328767,
+          "vsDIRECT": {
+            "delta": 0.0006784260515603799,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0.0006849315068493151,
+            "repairs": [
+              1,
+              0
+            ]
+          },
+          "vsLAST": {
+            "delta": 0.0006784260515603799,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0.0006849315068493151,
+            "repairs": [
+              1,
+              0
+            ]
+          },
+          "vsMIXLAST": {
+            "delta": 0.0006784260515603799,
+            "flips": 1,
+            "harms": [
+              0,
+              0
+            ],
+            "lower": 0,
+            "raw_delta": 0.0006849315068493151,
+            "repairs": [
+              1,
+              0
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

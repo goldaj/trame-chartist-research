@@ -1751,6 +1751,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Quotient de l'opposition écart-corps](../research/glass_ceiling/20261228_gap_body_discordance_quotient/REPORT.md) : 701 140 contrôles, **GB<0 iff |G−B|>|G+B|**, quatre cellules de signes ambiguës. Magnitude/SIGN exact sur 59 049 mots unitaires, plus tôt dans les deux sens sur alphabet élargi (2 384/416). Préserver ratio à la fermeture, éviter alias de coordonnée. **305 lots,10 707 évaluations,1 990 rapports inchangés.** Réserve fermée.
 
+- [Factorisation prochain token écart/corps H+1](../results/experiments/20261228_h1_next_gap_body_factorized_target/REPORT.md) : 16 évaluations causales+2 oracles,729 fixtures. G top1 89,110/88,082 exactement classe majoritaire, **4 mélanges exact LAST sur2920 décisions** ; oracle G vrai +1/+1 net seulement, non causal. **306 lots,10 725 évaluations,1 990 rapports.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
