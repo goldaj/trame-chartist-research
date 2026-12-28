@@ -4312,3 +4312,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Retour de réponse monde J1](../results/experiments/20261228_world_coarse_unanimity_prequential/REPORT.md) :120 évaluations (40/40 BA replays,80 nouvelles),16 SHA,768 fixtures feedback,1200 recomptages,32/32 première proba. BTC fixe60,524, CUMUL59,623 (−.901pp vs fixe borne−2,098 ; vs LAST57,362 borne+.493, vs COUNT borne−.409), ROLL58,891. ETH CUMUL COUNT57,316 borne+.438 vs fixe, XRP ROLL UNAN58,072 borne+.197 vs COUNT mais pas LAST. Pas de transport du seuil. **406 lots,16 536 évaluations (143 H1,263 J1/autres),3 101 rapports,5 273 historiques supplémentaires restant.** Réserve fermée.
+
+
+- [Inventaire historique supplémentaire 055](../research/glass_ceiling/historical_report_inventory_20261228/batch_055.md) : 20 textes ; âge/qualité/édition distincts, alias de comptage par réindexation, ratios détruits par signes, projection de champ et persistance, coïncidence des erreurs ≠ calibration. **406 lots,16 536 évaluations,3 121 rapports,5 253 historiques supplémentaires restant.** Aucun fit, réserve fermée.
