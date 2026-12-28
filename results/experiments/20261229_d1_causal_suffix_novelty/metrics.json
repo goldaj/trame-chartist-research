@@ -1,0 +1,2785 @@
+{
+  "fixtures": 1024,
+  "prefixes": 10240,
+  "different": 972,
+  "windows": [
+    {
+      "lo": 2015,
+      "hi": 2016,
+      "n": 365,
+      "train": 1022,
+      "novelReverseDiff": 214,
+      "novelBagDiff": 279,
+      "novelLagDiff": 263,
+      "classes": [
+        177,
+        188
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.4405878110349801,
+          "nll": 0.7009976935581015,
+          "trainSupport": 2,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.10548142805625675,
+            "lower": -0.15517189566053613,
+            "repairs": 76,
+            "harms": 111,
+            "flips": 187
+          },
+          "vsNOVEL": {
+            "delta": -0.04836819329246304,
+            "lower": -0.09772398843930635,
+            "repairs": 40,
+            "harms": 58,
+            "flips": 98
+          },
+          "vsREVERSE": {
+            "delta": -0.031238730616660656,
+            "lower": -0.07956798654088806,
+            "repairs": 46,
+            "harms": 57,
+            "flips": 103
+          },
+          "vsBAG": {
+            "delta": -0.0026595744680851063,
+            "lower": -0.007936507936507936,
+            "repairs": 0,
+            "harms": 1,
+            "flips": 1
+          },
+          "vsLAG": {
+            "delta": -0.03128380815001802,
+            "lower": -0.05965276524041643,
+            "repairs": 37,
+            "harms": 51,
+            "flips": 88
+          },
+          "vsGAP": {
+            "delta": -0.05102776776054814,
+            "lower": -0.09902402402402402,
+            "repairs": 40,
+            "harms": 59,
+            "flips": 99
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.546069239091237,
+          "nll": 0.6866199396361029,
+          "trainSupport": 16,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.10548142805625675,
+            "lower": 0.05006962523460676,
+            "repairs": 111,
+            "harms": 76,
+            "flips": 187
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNOVEL": {
+            "delta": 0.057113234763793735,
+            "lower": 0.008120300751879694,
+            "repairs": 103,
+            "harms": 86,
+            "flips": 189
+          },
+          "vsREVERSE": {
+            "delta": 0.0742426974395961,
+            "lower": 0.011473538775755382,
+            "repairs": 103,
+            "harms": 79,
+            "flips": 182
+          },
+          "vsBAG": {
+            "delta": 0.10282185358817164,
+            "lower": 0.046914816163086986,
+            "repairs": 111,
+            "harms": 77,
+            "flips": 188
+          },
+          "vsLAG": {
+            "delta": 0.07419761990623872,
+            "lower": 0.015390390390390363,
+            "repairs": 129,
+            "harms": 108,
+            "flips": 237
+          },
+          "vsGAP": {
+            "delta": 0.05445366029570864,
+            "lower": 0.007732732732732728,
+            "repairs": 103,
+            "harms": 87,
+            "flips": 190
+          }
+        },
+        {
+          "name": "NOVEL",
+          "ba": 0.48895600432744324,
+          "nll": 0.7067440258293428,
+          "trainSupport": 13,
+          "unseen": 1,
+          "vsLAST": {
+            "delta": 0.04836819329246304,
+            "lower": -0.004025716517454786,
+            "repairs": 58,
+            "harms": 40,
+            "flips": 98
+          },
+          "vsCOUNT": {
+            "delta": -0.057113234763793735,
+            "lower": -0.10503759398496242,
+            "repairs": 86,
+            "harms": 103,
+            "flips": 189
+          },
+          "vsNOVEL": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": 0.017129462675802377,
+            "lower": -0.045680208270267,
+            "repairs": 64,
+            "harms": 57,
+            "flips": 121
+          },
+          "vsBAG": {
+            "delta": 0.045708618824377927,
+            "lower": -0.006564321336297543,
+            "repairs": 58,
+            "harms": 41,
+            "flips": 99
+          },
+          "vsLAG": {
+            "delta": 0.017084385142445008,
+            "lower": -0.043400588482555694,
+            "repairs": 56,
+            "harms": 52,
+            "flips": 108
+          },
+          "vsGAP": {
+            "delta": -0.0026595744680851063,
+            "lower": -0.010256410256410256,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          }
+        },
+        {
+          "name": "REVERSE",
+          "ba": 0.47182654165164084,
+          "nll": 0.7144063649158078,
+          "trainSupport": 13,
+          "unseen": 1,
+          "vsLAST": {
+            "delta": 0.031238730616660656,
+            "lower": -0.014895983645983645,
+            "repairs": 57,
+            "harms": 46,
+            "flips": 103
+          },
+          "vsCOUNT": {
+            "delta": -0.0742426974395961,
+            "lower": -0.1392938908302205,
+            "repairs": 79,
+            "harms": 103,
+            "flips": 182
+          },
+          "vsNOVEL": {
+            "delta": -0.017129462675802377,
+            "lower": -0.08010752688172043,
+            "repairs": 57,
+            "harms": 64,
+            "flips": 121
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsBAG": {
+            "delta": 0.02857915614857555,
+            "lower": -0.019020749908991625,
+            "repairs": 57,
+            "harms": 47,
+            "flips": 104
+          },
+          "vsLAG": {
+            "delta": -0.000045077533357362753,
+            "lower": -0.04428725896557939,
+            "repairs": 67,
+            "harms": 70,
+            "flips": 137
+          },
+          "vsGAP": {
+            "delta": -0.019789037143887488,
+            "lower": -0.08138584488708603,
+            "repairs": 58,
+            "harms": 66,
+            "flips": 124
+          }
+        },
+        {
+          "name": "BAG",
+          "ba": 0.44324738550306525,
+          "nll": 0.6988041215398354,
+          "trainSupport": 6,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.0026595744680851063,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          },
+          "vsCOUNT": {
+            "delta": -0.10282185358817164,
+            "lower": -0.1525250705578574,
+            "repairs": 77,
+            "harms": 111,
+            "flips": 188
+          },
+          "vsNOVEL": {
+            "delta": -0.045708618824377927,
+            "lower": -0.09346846846846847,
+            "repairs": 41,
+            "harms": 58,
+            "flips": 99
+          },
+          "vsREVERSE": {
+            "delta": -0.02857915614857555,
+            "lower": -0.07816723734006127,
+            "repairs": 47,
+            "harms": 57,
+            "flips": 104
+          },
+          "vsBAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": -0.028624233681932926,
+            "lower": -0.05738936988936991,
+            "repairs": 37,
+            "harms": 50,
+            "flips": 87
+          },
+          "vsGAP": {
+            "delta": -0.04836819329246304,
+            "lower": -0.09545946921827045,
+            "repairs": 40,
+            "harms": 58,
+            "flips": 98
+          }
+        },
+        {
+          "name": "JOINT",
+          "ba": 0.49178086308450536,
+          "nll": 0.700750777266208,
+          "trainSupport": 23,
+          "unseen": 2,
+          "vsLAST": {
+            "delta": 0.051193052049525185,
+            "lower": -0.0006021194605009619,
+            "repairs": 59,
+            "harms": 40,
+            "flips": 99
+          },
+          "vsCOUNT": {
+            "delta": -0.05428837600673159,
+            "lower": -0.10093748115994453,
+            "repairs": 87,
+            "harms": 103,
+            "flips": 190
+          },
+          "vsNOVEL": {
+            "delta": 0.002824858757062147,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          },
+          "vsREVERSE": {
+            "delta": 0.019954321432864526,
+            "lower": -0.04165405339952776,
+            "repairs": 65,
+            "harms": 57,
+            "flips": 122
+          },
+          "vsBAG": {
+            "delta": 0.048533477581440075,
+            "lower": -0.002882363538101243,
+            "repairs": 59,
+            "harms": 41,
+            "flips": 100
+          },
+          "vsLAG": {
+            "delta": 0.019909243899507156,
+            "lower": -0.0406833603554915,
+            "repairs": 57,
+            "harms": 52,
+            "flips": 109
+          },
+          "vsGAP": {
+            "delta": 0.00016528428897704056,
+            "lower": -0.008287292817679558,
+            "repairs": 2,
+            "harms": 2,
+            "flips": 4
+          }
+        },
+        {
+          "name": "LAG",
+          "ba": 0.4718716191849982,
+          "nll": 0.7025269022839667,
+          "trainSupport": 13,
+          "unseen": 1,
+          "vsLAST": {
+            "delta": 0.03128380815001802,
+            "lower": 0.004285714285714282,
+            "repairs": 51,
+            "harms": 37,
+            "flips": 88
+          },
+          "vsCOUNT": {
+            "delta": -0.07419761990623872,
+            "lower": -0.12831140746080374,
+            "repairs": 108,
+            "harms": 129,
+            "flips": 237
+          },
+          "vsNOVEL": {
+            "delta": -0.017084385142445008,
+            "lower": -0.07658429533429534,
+            "repairs": 52,
+            "harms": 56,
+            "flips": 108
+          },
+          "vsREVERSE": {
+            "delta": 0.000045077533357362753,
+            "lower": -0.04857142857142857,
+            "repairs": 70,
+            "harms": 67,
+            "flips": 137
+          },
+          "vsBAG": {
+            "delta": 0.028624233681932926,
+            "lower": 0.0011261261261261146,
+            "repairs": 50,
+            "harms": 37,
+            "flips": 87
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsGAP": {
+            "delta": -0.019743959610530104,
+            "lower": -0.07646048109965635,
+            "repairs": 51,
+            "harms": 56,
+            "flips": 107
+          }
+        },
+        {
+          "name": "GAP",
+          "ba": 0.4916155787955283,
+          "nll": 0.7050987312283618,
+          "trainSupport": 13,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.05102776776054814,
+            "lower": -0.00019593657683728005,
+            "repairs": 59,
+            "harms": 40,
+            "flips": 99
+          },
+          "vsCOUNT": {
+            "delta": -0.05445366029570864,
+            "lower": -0.10074604048186876,
+            "repairs": 87,
+            "harms": 103,
+            "flips": 190
+          },
+          "vsNOVEL": {
+            "delta": 0.0026595744680851063,
+            "lower": -0.005376344086021506,
+            "repairs": 2,
+            "harms": 1,
+            "flips": 3
+          },
+          "vsREVERSE": {
+            "delta": 0.019789037143887488,
+            "lower": -0.041561485755499464,
+            "repairs": 66,
+            "harms": 58,
+            "flips": 124
+          },
+          "vsBAG": {
+            "delta": 0.04836819329246304,
+            "lower": -0.0029969122722043953,
+            "repairs": 58,
+            "harms": 40,
+            "flips": 98
+          },
+          "vsLAG": {
+            "delta": 0.019743959610530104,
+            "lower": -0.040682612362935286,
+            "repairs": 56,
+            "harms": 51,
+            "flips": 107
+          },
+          "vsGAP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2016,
+      "hi": 2017,
+      "n": 366,
+      "train": 1387,
+      "novelReverseDiff": 173,
+      "novelBagDiff": 255,
+      "novelLagDiff": 248,
+      "classes": [
+        156,
+        210
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.4693223443223443,
+          "nll": 0.6935809194081011,
+          "trainSupport": 2,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.08324175824175825,
+            "lower": -0.13657407407407407,
+            "repairs": 99,
+            "harms": 126,
+            "flips": 225
+          },
+          "vsNOVEL": {
+            "delta": -0.046886446886446886,
+            "lower": -0.0777589954117363,
+            "repairs": 72,
+            "harms": 82,
+            "flips": 154
+          },
+          "vsREVERSE": {
+            "delta": -0.03827838827838828,
+            "lower": -0.07887345919800282,
+            "repairs": 56,
+            "harms": 70,
+            "flips": 126
+          },
+          "vsBAG": {
+            "delta": -0.029761904761904767,
+            "lower": -0.07087659985510747,
+            "repairs": 113,
+            "harms": 94,
+            "flips": 207
+          },
+          "vsLAG": {
+            "delta": -0.04917582417582418,
+            "lower": -0.08689264837781832,
+            "repairs": 80,
+            "harms": 92,
+            "flips": 172
+          },
+          "vsGAP": {
+            "delta": -0.05256410256410256,
+            "lower": -0.08551538147950705,
+            "repairs": 71,
+            "harms": 82,
+            "flips": 153
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5525641025641026,
+          "nll": 0.6885482779516279,
+          "trainSupport": 16,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.08324175824175825,
+            "lower": 0.03049547283702213,
+            "repairs": 126,
+            "harms": 99,
+            "flips": 225
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNOVEL": {
+            "delta": 0.03635531135531136,
+            "lower": -0.011355105105105102,
+            "repairs": 94,
+            "harms": 77,
+            "flips": 171
+          },
+          "vsREVERSE": {
+            "delta": 0.04496336996336996,
+            "lower": -0.009599853716514797,
+            "repairs": 96,
+            "harms": 83,
+            "flips": 179
+          },
+          "vsBAG": {
+            "delta": 0.053479853479853456,
+            "lower": 0.0133588384709461,
+            "repairs": 117,
+            "harms": 71,
+            "flips": 188
+          },
+          "vsLAG": {
+            "delta": 0.03406593406593407,
+            "lower": -0.0073635057471264365,
+            "repairs": 96,
+            "harms": 81,
+            "flips": 177
+          },
+          "vsGAP": {
+            "delta": 0.030677655677655673,
+            "lower": -0.014529914529914527,
+            "repairs": 94,
+            "harms": 78,
+            "flips": 172
+          }
+        },
+        {
+          "name": "NOVEL",
+          "ba": 0.5162087912087912,
+          "nll": 0.6973466041233124,
+          "trainSupport": 14,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.046886446886446886,
+            "lower": 0.014969226486870997,
+            "repairs": 82,
+            "harms": 72,
+            "flips": 154
+          },
+          "vsCOUNT": {
+            "delta": -0.03635531135531136,
+            "lower": -0.07927710843373494,
+            "repairs": 77,
+            "harms": 94,
+            "flips": 171
+          },
+          "vsNOVEL": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": 0.008608058608058605,
+            "lower": -0.03398516096579477,
+            "repairs": 72,
+            "harms": 76,
+            "flips": 148
+          },
+          "vsBAG": {
+            "delta": 0.01712454212454212,
+            "lower": -0.013888888888888867,
+            "repairs": 95,
+            "harms": 66,
+            "flips": 161
+          },
+          "vsLAG": {
+            "delta": -0.002289377289377288,
+            "lower": -0.034676833696441534,
+            "repairs": 59,
+            "harms": 61,
+            "flips": 120
+          },
+          "vsGAP": {
+            "delta": -0.0056776556776556774,
+            "lower": -0.015201465201465201,
+            "repairs": 4,
+            "harms": 5,
+            "flips": 9
+          }
+        },
+        {
+          "name": "REVERSE",
+          "ba": 0.5076007326007326,
+          "nll": 0.6949618751772064,
+          "trainSupport": 14,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.03827838827838828,
+            "lower": -0.005278128950695323,
+            "repairs": 70,
+            "harms": 56,
+            "flips": 126
+          },
+          "vsCOUNT": {
+            "delta": -0.04496336996336996,
+            "lower": -0.09822297955209347,
+            "repairs": 83,
+            "harms": 96,
+            "flips": 179
+          },
+          "vsNOVEL": {
+            "delta": -0.008608058608058605,
+            "lower": -0.059475836994394786,
+            "repairs": 76,
+            "harms": 72,
+            "flips": 148
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsBAG": {
+            "delta": 0.008516483516483542,
+            "lower": -0.030294162944709657,
+            "repairs": 121,
+            "harms": 88,
+            "flips": 209
+          },
+          "vsLAG": {
+            "delta": -0.010897435897435893,
+            "lower": -0.058225258026660245,
+            "repairs": 81,
+            "harms": 79,
+            "flips": 160
+          },
+          "vsGAP": {
+            "delta": -0.014285714285714277,
+            "lower": -0.06549756052655804,
+            "repairs": 78,
+            "harms": 75,
+            "flips": 153
+          }
+        },
+        {
+          "name": "BAG",
+          "ba": 0.4990842490842491,
+          "nll": 0.6964576301847528,
+          "trainSupport": 6,
+          "unseen": 1,
+          "vsLAST": {
+            "delta": 0.029761904761904767,
+            "lower": -0.007996487817115594,
+            "repairs": 94,
+            "harms": 113,
+            "flips": 207
+          },
+          "vsCOUNT": {
+            "delta": -0.053479853479853456,
+            "lower": -0.09064814814814812,
+            "repairs": 71,
+            "harms": 117,
+            "flips": 188
+          },
+          "vsNOVEL": {
+            "delta": -0.01712454212454212,
+            "lower": -0.04897098933796182,
+            "repairs": 66,
+            "harms": 95,
+            "flips": 161
+          },
+          "vsREVERSE": {
+            "delta": -0.008516483516483542,
+            "lower": -0.045606826801517064,
+            "repairs": 88,
+            "harms": 121,
+            "flips": 209
+          },
+          "vsBAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": -0.019413919413919428,
+            "lower": -0.051948051948051965,
+            "repairs": 67,
+            "harms": 98,
+            "flips": 165
+          },
+          "vsGAP": {
+            "delta": -0.022802197802197804,
+            "lower": -0.05285409081334816,
+            "repairs": 65,
+            "harms": 95,
+            "flips": 160
+          }
+        },
+        {
+          "name": "JOINT",
+          "ba": 0.5186813186813187,
+          "nll": 0.7394484746244631,
+          "trainSupport": 25,
+          "unseen": 1,
+          "vsLAST": {
+            "delta": 0.04935897435897435,
+            "lower": 0.015832139700728366,
+            "repairs": 82,
+            "harms": 72,
+            "flips": 154
+          },
+          "vsCOUNT": {
+            "delta": -0.03388278388278388,
+            "lower": -0.07751750784834581,
+            "repairs": 78,
+            "harms": 95,
+            "flips": 173
+          },
+          "vsNOVEL": {
+            "delta": 0.0024725274725274733,
+            "lower": -0.008545699583435432,
+            "repairs": 3,
+            "harms": 3,
+            "flips": 6
+          },
+          "vsREVERSE": {
+            "delta": 0.011080586080586083,
+            "lower": -0.031211712815486403,
+            "repairs": 74,
+            "harms": 78,
+            "flips": 152
+          },
+          "vsBAG": {
+            "delta": 0.019597069597069583,
+            "lower": -0.008960359012715025,
+            "repairs": 94,
+            "harms": 65,
+            "flips": 159
+          },
+          "vsLAG": {
+            "delta": 0.0001831501831501825,
+            "lower": -0.031189320388349515,
+            "repairs": 59,
+            "harms": 61,
+            "flips": 120
+          },
+          "vsGAP": {
+            "delta": -0.003205128205128205,
+            "lower": -0.011002886002886004,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          }
+        },
+        {
+          "name": "LAG",
+          "ba": 0.5184981684981685,
+          "nll": 0.6942532106584486,
+          "trainSupport": 14,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.04917582417582418,
+            "lower": 0.008858854150333974,
+            "repairs": 92,
+            "harms": 80,
+            "flips": 172
+          },
+          "vsCOUNT": {
+            "delta": -0.03406593406593407,
+            "lower": -0.07492036265621171,
+            "repairs": 81,
+            "harms": 96,
+            "flips": 177
+          },
+          "vsNOVEL": {
+            "delta": 0.002289377289377288,
+            "lower": -0.03100443357284819,
+            "repairs": 61,
+            "harms": 59,
+            "flips": 120
+          },
+          "vsREVERSE": {
+            "delta": 0.010897435897435893,
+            "lower": -0.03233622216009691,
+            "repairs": 79,
+            "harms": 81,
+            "flips": 160
+          },
+          "vsBAG": {
+            "delta": 0.019413919413919428,
+            "lower": -0.014971716674864716,
+            "repairs": 98,
+            "harms": 67,
+            "flips": 165
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsGAP": {
+            "delta": -0.0033882783882783866,
+            "lower": -0.03413217138707335,
+            "repairs": 62,
+            "harms": 61,
+            "flips": 123
+          }
+        },
+        {
+          "name": "GAP",
+          "ba": 0.5218864468864469,
+          "nll": 0.6950629718757739,
+          "trainSupport": 13,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.05256410256410256,
+            "lower": 0.018223443223443228,
+            "repairs": 82,
+            "harms": 71,
+            "flips": 153
+          },
+          "vsCOUNT": {
+            "delta": -0.030677655677655673,
+            "lower": -0.07493981044098376,
+            "repairs": 78,
+            "harms": 94,
+            "flips": 172
+          },
+          "vsNOVEL": {
+            "delta": 0.0056776556776556774,
+            "lower": -0.005103295622233153,
+            "repairs": 5,
+            "harms": 4,
+            "flips": 9
+          },
+          "vsREVERSE": {
+            "delta": 0.014285714285714277,
+            "lower": -0.029257737777917146,
+            "repairs": 75,
+            "harms": 78,
+            "flips": 153
+          },
+          "vsBAG": {
+            "delta": 0.022802197802197804,
+            "lower": -0.00789109657947687,
+            "repairs": 95,
+            "harms": 65,
+            "flips": 160
+          },
+          "vsLAG": {
+            "delta": 0.0033882783882783866,
+            "lower": -0.02549294486941151,
+            "repairs": 61,
+            "harms": 62,
+            "flips": 123
+          },
+          "vsGAP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2017,
+      "hi": 2018,
+      "n": 365,
+      "train": 1753,
+      "novelReverseDiff": 205,
+      "novelBagDiff": 276,
+      "novelLagDiff": 256,
+      "classes": [
+        148,
+        217
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.46596711919292566,
+          "nll": 0.693561722391606,
+          "trainSupport": 2,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.02582824760244115,
+            "lower": -0.07250384024577573,
+            "repairs": 65,
+            "harms": 86,
+            "flips": 151
+          },
+          "vsNOVEL": {
+            "delta": -0.007223813675426578,
+            "lower": -0.05967928081151673,
+            "repairs": 101,
+            "harms": 106,
+            "flips": 207
+          },
+          "vsREVERSE": {
+            "delta": -0.05930066010711172,
+            "lower": -0.11912315687696398,
+            "repairs": 103,
+            "harms": 132,
+            "flips": 235
+          },
+          "vsBAG": {
+            "delta": -0.007005853780047339,
+            "lower": -0.0354420731707317,
+            "repairs": 85,
+            "harms": 61,
+            "flips": 146
+          },
+          "vsLAG": {
+            "delta": 0.019476273508531566,
+            "lower": -0.016586151368760058,
+            "repairs": 84,
+            "harms": 90,
+            "flips": 174
+          },
+          "vsGAP": {
+            "delta": -0.011676422966745547,
+            "lower": -0.06672988921001927,
+            "repairs": 102,
+            "harms": 108,
+            "flips": 210
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.4917953667953668,
+          "nll": 0.7049033852367645,
+          "trainSupport": 16,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.02582824760244115,
+            "lower": -0.027443949085740132,
+            "repairs": 86,
+            "harms": 65,
+            "flips": 151
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNOVEL": {
+            "delta": 0.018604433927014573,
+            "lower": -0.044402599769179374,
+            "repairs": 91,
+            "harms": 75,
+            "flips": 166
+          },
+          "vsREVERSE": {
+            "delta": -0.03347241250467057,
+            "lower": -0.0865203761755486,
+            "repairs": 87,
+            "harms": 95,
+            "flips": 182
+          },
+          "vsBAG": {
+            "delta": 0.018822393822393813,
+            "lower": -0.034381382682428685,
+            "repairs": 128,
+            "harms": 83,
+            "flips": 211
+          },
+          "vsLAG": {
+            "delta": 0.045304521110972724,
+            "lower": -0.023349436392914657,
+            "repairs": 87,
+            "harms": 72,
+            "flips": 159
+          },
+          "vsGAP": {
+            "delta": 0.0141518246356956,
+            "lower": -0.0515018157198252,
+            "repairs": 91,
+            "harms": 76,
+            "flips": 167
+          }
+        },
+        {
+          "name": "NOVEL",
+          "ba": 0.47319093286835223,
+          "nll": 0.7003448839278836,
+          "trainSupport": 14,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.007223813675426578,
+            "lower": -0.05442176870748299,
+            "repairs": 106,
+            "harms": 101,
+            "flips": 207
+          },
+          "vsCOUNT": {
+            "delta": -0.018604433927014573,
+            "lower": -0.0789440081721254,
+            "repairs": 75,
+            "harms": 91,
+            "flips": 166
+          },
+          "vsNOVEL": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": -0.05207684643168514,
+            "lower": -0.10515226968013791,
+            "repairs": 56,
+            "harms": 80,
+            "flips": 136
+          },
+          "vsBAG": {
+            "delta": 0.00021795989537926053,
+            "lower": -0.047958260644827805,
+            "repairs": 94,
+            "harms": 65,
+            "flips": 159
+          },
+          "vsLAG": {
+            "delta": 0.02670008718395815,
+            "lower": -0.03438228438228438,
+            "repairs": 77,
+            "harms": 78,
+            "flips": 155
+          },
+          "vsGAP": {
+            "delta": -0.004452609291318969,
+            "lower": -0.012651515151515151,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          }
+        },
+        {
+          "name": "REVERSE",
+          "ba": 0.5252677793000373,
+          "nll": 0.6935625987548283,
+          "trainSupport": 14,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.05930066010711172,
+            "lower": -0.007829457364341083,
+            "repairs": 132,
+            "harms": 103,
+            "flips": 235
+          },
+          "vsCOUNT": {
+            "delta": 0.03347241250467057,
+            "lower": -0.021225509028044563,
+            "repairs": 95,
+            "harms": 87,
+            "flips": 182
+          },
+          "vsNOVEL": {
+            "delta": 0.05207684643168514,
+            "lower": -0.00030991061525412547,
+            "repairs": 80,
+            "harms": 56,
+            "flips": 136
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsBAG": {
+            "delta": 0.052294806327064375,
+            "lower": -0.0002724465702003964,
+            "repairs": 123,
+            "harms": 70,
+            "flips": 193
+          },
+          "vsLAG": {
+            "delta": 0.0787769336156433,
+            "lower": 0.0060041826890642885,
+            "repairs": 110,
+            "harms": 87,
+            "flips": 197
+          },
+          "vsGAP": {
+            "delta": 0.04762423714036617,
+            "lower": -0.005126804999393275,
+            "repairs": 81,
+            "harms": 58,
+            "flips": 139
+          }
+        },
+        {
+          "name": "BAG",
+          "ba": 0.47297297297297297,
+          "nll": 0.70167883635721,
+          "trainSupport": 7,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.007005853780047339,
+            "lower": -0.026014109347442665,
+            "repairs": 61,
+            "harms": 85,
+            "flips": 146
+          },
+          "vsCOUNT": {
+            "delta": -0.018822393822393813,
+            "lower": -0.0656349206349206,
+            "repairs": 83,
+            "harms": 128,
+            "flips": 211
+          },
+          "vsNOVEL": {
+            "delta": -0.00021795989537926053,
+            "lower": -0.042595298989160896,
+            "repairs": 65,
+            "harms": 94,
+            "flips": 159
+          },
+          "vsREVERSE": {
+            "delta": -0.052294806327064375,
+            "lower": -0.09656972408650263,
+            "repairs": 70,
+            "harms": 123,
+            "flips": 193
+          },
+          "vsBAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": 0.026482127288578905,
+            "lower": -0.014339398734177222,
+            "repairs": 91,
+            "harms": 121,
+            "flips": 212
+          },
+          "vsGAP": {
+            "delta": -0.004670569186698198,
+            "lower": -0.050802302792748666,
+            "repairs": 65,
+            "harms": 95,
+            "flips": 160
+          }
+        },
+        {
+          "name": "JOINT",
+          "ba": 0.4708867854029144,
+          "nll": 0.7158040511928346,
+          "trainSupport": 26,
+          "unseen": 4,
+          "vsLAST": {
+            "delta": 0.00491966620998879,
+            "lower": -0.05613747954173487,
+            "repairs": 107,
+            "harms": 103,
+            "flips": 210
+          },
+          "vsCOUNT": {
+            "delta": -0.02090858139245235,
+            "lower": -0.08010191399453144,
+            "repairs": 75,
+            "harms": 92,
+            "flips": 167
+          },
+          "vsNOVEL": {
+            "delta": -0.002304147465437788,
+            "lower": -0.011497511497511497,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          },
+          "vsREVERSE": {
+            "delta": -0.05438099389712293,
+            "lower": -0.107981220657277,
+            "repairs": 57,
+            "harms": 82,
+            "flips": 139
+          },
+          "vsBAG": {
+            "delta": -0.0020861875700585453,
+            "lower": -0.04813892613164786,
+            "repairs": 93,
+            "harms": 65,
+            "flips": 158
+          },
+          "vsLAG": {
+            "delta": 0.02439593971852036,
+            "lower": -0.033897521272660006,
+            "repairs": 76,
+            "harms": 78,
+            "flips": 154
+          },
+          "vsGAP": {
+            "delta": -0.006756756756756757,
+            "lower": -0.014814814814814815,
+            "repairs": 1,
+            "harms": 3,
+            "flips": 4
+          }
+        },
+        {
+          "name": "LAG",
+          "ba": 0.446490845684394,
+          "nll": 0.7039326632690018,
+          "trainSupport": 14,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.019476273508531566,
+            "lower": -0.05968253968253967,
+            "repairs": 90,
+            "harms": 84,
+            "flips": 174
+          },
+          "vsCOUNT": {
+            "delta": -0.045304521110972724,
+            "lower": -0.10217035217035217,
+            "repairs": 72,
+            "harms": 87,
+            "flips": 159
+          },
+          "vsNOVEL": {
+            "delta": -0.02670008718395815,
+            "lower": -0.08063853975873177,
+            "repairs": 78,
+            "harms": 77,
+            "flips": 155
+          },
+          "vsREVERSE": {
+            "delta": -0.0787769336156433,
+            "lower": -0.14273146462807912,
+            "repairs": 87,
+            "harms": 110,
+            "flips": 197
+          },
+          "vsBAG": {
+            "delta": -0.026482127288578905,
+            "lower": -0.06286821705426354,
+            "repairs": 121,
+            "harms": 91,
+            "flips": 212
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsGAP": {
+            "delta": -0.031152696475277117,
+            "lower": -0.08473073686741195,
+            "repairs": 79,
+            "harms": 79,
+            "flips": 158
+          }
+        },
+        {
+          "name": "GAP",
+          "ba": 0.4776435421596712,
+          "nll": 0.6990897956668203,
+          "trainSupport": 13,
+          "unseen": 1,
+          "vsLAST": {
+            "delta": 0.011676422966745547,
+            "lower": -0.05183766713700194,
+            "repairs": 108,
+            "harms": 102,
+            "flips": 210
+          },
+          "vsCOUNT": {
+            "delta": -0.0141518246356956,
+            "lower": -0.07524067971829167,
+            "repairs": 76,
+            "harms": 91,
+            "flips": 167
+          },
+          "vsNOVEL": {
+            "delta": 0.004452609291318969,
+            "lower": -0.004081632653061225,
+            "repairs": 2,
+            "harms": 1,
+            "flips": 3
+          },
+          "vsREVERSE": {
+            "delta": -0.04762423714036617,
+            "lower": -0.10140227328885595,
+            "repairs": 58,
+            "harms": 81,
+            "flips": 139
+          },
+          "vsBAG": {
+            "delta": 0.004670569186698198,
+            "lower": -0.04483282674772035,
+            "repairs": 95,
+            "harms": 65,
+            "flips": 160
+          },
+          "vsLAG": {
+            "delta": 0.031152696475277117,
+            "lower": -0.02964152964152964,
+            "repairs": 79,
+            "harms": 79,
+            "flips": 158
+          },
+          "vsGAP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2018,
+      "hi": 2019,
+      "n": 365,
+      "train": 2118,
+      "novelReverseDiff": 232,
+      "novelBagDiff": 287,
+      "novelLagDiff": 271,
+      "classes": [
+        186,
+        179
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.4436835465849702,
+          "nll": 0.6942217647598695,
+          "trainSupport": 2,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.06251877215113834,
+            "lower": -0.10919436416184972,
+            "repairs": 114,
+            "harms": 138,
+            "flips": 252
+          },
+          "vsNOVEL": {
+            "delta": -0.045488676638433354,
+            "lower": -0.10259540604087539,
+            "repairs": 55,
+            "harms": 72,
+            "flips": 127
+          },
+          "vsREVERSE": {
+            "delta": 0.01037724514927614,
+            "lower": -0.03921450876771559,
+            "repairs": 74,
+            "harms": 71,
+            "flips": 145
+          },
+          "vsBAG": {
+            "delta": -0.002793296089385475,
+            "lower": -0.008426966292134831,
+            "repairs": 0,
+            "harms": 1,
+            "flips": 1
+          },
+          "vsLAG": {
+            "delta": -0.07816723734006127,
+            "lower": -0.12158790283790283,
+            "repairs": 69,
+            "harms": 98,
+            "flips": 167
+          },
+          "vsGAP": {
+            "delta": -0.048176848681444104,
+            "lower": -0.10690601073129559,
+            "repairs": 54,
+            "harms": 72,
+            "flips": 126
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5062023187361085,
+          "nll": 0.6986915456530797,
+          "trainSupport": 16,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.06251877215113834,
+            "lower": 0.01764034138718596,
+            "repairs": 138,
+            "harms": 114,
+            "flips": 252
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNOVEL": {
+            "delta": 0.01703009551270499,
+            "lower": -0.03333935126677499,
+            "repairs": 103,
+            "harms": 96,
+            "flips": 199
+          },
+          "vsREVERSE": {
+            "delta": 0.07289601730041449,
+            "lower": 0.02658839779005525,
+            "repairs": 105,
+            "harms": 78,
+            "flips": 183
+          },
+          "vsBAG": {
+            "delta": 0.059725476061752866,
+            "lower": 0.01382876382876383,
+            "repairs": 138,
+            "harms": 115,
+            "flips": 253
+          },
+          "vsLAG": {
+            "delta": -0.015648465188922926,
+            "lower": -0.05056179775280899,
+            "repairs": 84,
+            "harms": 89,
+            "flips": 173
+          },
+          "vsGAP": {
+            "delta": 0.014341923469694241,
+            "lower": -0.03587942112532277,
+            "repairs": 102,
+            "harms": 96,
+            "flips": 198
+          }
+        },
+        {
+          "name": "NOVEL",
+          "ba": 0.4891722232234036,
+          "nll": 0.6968397934430105,
+          "trainSupport": 14,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.045488676638433354,
+            "lower": -0.005003918731536744,
+            "repairs": 72,
+            "harms": 55,
+            "flips": 127
+          },
+          "vsCOUNT": {
+            "delta": -0.01703009551270499,
+            "lower": -0.06398496240601505,
+            "repairs": 96,
+            "harms": 103,
+            "flips": 199
+          },
+          "vsNOVEL": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": 0.055865921787709494,
+            "lower": 0.01791614104643479,
+            "repairs": 73,
+            "harms": 53,
+            "flips": 126
+          },
+          "vsBAG": {
+            "delta": 0.04269538054904788,
+            "lower": -0.008391881342701014,
+            "repairs": 72,
+            "harms": 56,
+            "flips": 128
+          },
+          "vsLAG": {
+            "delta": -0.032678560701627925,
+            "lower": -0.08486458896294961,
+            "repairs": 55,
+            "harms": 67,
+            "flips": 122
+          },
+          "vsGAP": {
+            "delta": -0.002688172043010753,
+            "lower": -0.007853403141361256,
+            "repairs": 0,
+            "harms": 1,
+            "flips": 1
+          }
+        },
+        {
+          "name": "REVERSE",
+          "ba": 0.4333063014356941,
+          "nll": 0.7068805584393213,
+          "trainSupport": 14,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.01037724514927614,
+            "lower": -0.05612674362674362,
+            "repairs": 71,
+            "harms": 74,
+            "flips": 145
+          },
+          "vsCOUNT": {
+            "delta": -0.07289601730041449,
+            "lower": -0.12252252252252252,
+            "repairs": 78,
+            "harms": 105,
+            "flips": 183
+          },
+          "vsNOVEL": {
+            "delta": -0.055865921787709494,
+            "lower": -0.09641484506365602,
+            "repairs": 53,
+            "harms": 73,
+            "flips": 126
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsBAG": {
+            "delta": -0.013170541238661619,
+            "lower": -0.06114016107705253,
+            "repairs": 71,
+            "harms": 75,
+            "flips": 146
+          },
+          "vsLAG": {
+            "delta": -0.08854448248933741,
+            "lower": -0.1346153846153846,
+            "repairs": 65,
+            "harms": 97,
+            "flips": 162
+          },
+          "vsGAP": {
+            "delta": -0.058554093830720244,
+            "lower": -0.10005709820891935,
+            "repairs": 52,
+            "harms": 73,
+            "flips": 125
+          }
+        },
+        {
+          "name": "BAG",
+          "ba": 0.4464768426743557,
+          "nll": 0.6929651332630926,
+          "trainSupport": 7,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.002793296089385475,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          },
+          "vsCOUNT": {
+            "delta": -0.059725476061752866,
+            "lower": -0.10696248196248195,
+            "repairs": 115,
+            "harms": 138,
+            "flips": 253
+          },
+          "vsNOVEL": {
+            "delta": -0.04269538054904788,
+            "lower": -0.09917405196840899,
+            "repairs": 56,
+            "harms": 72,
+            "flips": 128
+          },
+          "vsREVERSE": {
+            "delta": 0.013170541238661619,
+            "lower": -0.03780868833743916,
+            "repairs": 75,
+            "harms": 71,
+            "flips": 146
+          },
+          "vsBAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": -0.0753739412506758,
+            "lower": -0.11850883519653804,
+            "repairs": 70,
+            "harms": 98,
+            "flips": 168
+          },
+          "vsGAP": {
+            "delta": -0.04538355259205863,
+            "lower": -0.10293233082706767,
+            "repairs": 55,
+            "harms": 72,
+            "flips": 127
+          }
+        },
+        {
+          "name": "JOINT",
+          "ba": 0.49454856730942515,
+          "nll": 0.7062706857962878,
+          "trainSupport": 29,
+          "unseen": 1,
+          "vsLAST": {
+            "delta": 0.050865020724454854,
+            "lower": -0.0018018018018018042,
+            "repairs": 73,
+            "harms": 54,
+            "flips": 127
+          },
+          "vsCOUNT": {
+            "delta": -0.011653751426683491,
+            "lower": -0.060109289617486336,
+            "repairs": 97,
+            "harms": 102,
+            "flips": 199
+          },
+          "vsNOVEL": {
+            "delta": 0.005376344086021506,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 0,
+            "flips": 2
+          },
+          "vsREVERSE": {
+            "delta": 0.061242265873731,
+            "lower": 0.0219630096679277,
+            "repairs": 74,
+            "harms": 52,
+            "flips": 126
+          },
+          "vsBAG": {
+            "delta": 0.04807172463506938,
+            "lower": -0.004504504504504507,
+            "repairs": 73,
+            "harms": 55,
+            "flips": 128
+          },
+          "vsLAG": {
+            "delta": -0.027302216615606417,
+            "lower": -0.08183620741452863,
+            "repairs": 56,
+            "harms": 66,
+            "flips": 122
+          },
+          "vsGAP": {
+            "delta": 0.002688172043010753,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          }
+        },
+        {
+          "name": "LAG",
+          "ba": 0.5218507839250315,
+          "nll": 0.6930262639858136,
+          "trainSupport": 14,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.07816723734006127,
+            "lower": 0.03341450216450216,
+            "repairs": 98,
+            "harms": 69,
+            "flips": 167
+          },
+          "vsCOUNT": {
+            "delta": 0.015648465188922926,
+            "lower": -0.02012012012012012,
+            "repairs": 89,
+            "harms": 84,
+            "flips": 173
+          },
+          "vsNOVEL": {
+            "delta": 0.032678560701627925,
+            "lower": -0.017125557296059767,
+            "repairs": 67,
+            "harms": 55,
+            "flips": 122
+          },
+          "vsREVERSE": {
+            "delta": 0.08854448248933741,
+            "lower": 0.04343124887367093,
+            "repairs": 97,
+            "harms": 65,
+            "flips": 162
+          },
+          "vsBAG": {
+            "delta": 0.0753739412506758,
+            "lower": 0.03153302741214829,
+            "repairs": 98,
+            "harms": 70,
+            "flips": 168
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsGAP": {
+            "delta": 0.029990388658617168,
+            "lower": -0.022764154345474217,
+            "repairs": 66,
+            "harms": 55,
+            "flips": 121
+          }
+        },
+        {
+          "name": "GAP",
+          "ba": 0.49186039526641434,
+          "nll": 0.6954831196475846,
+          "trainSupport": 14,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.048176848681444104,
+            "lower": -0.0034380254624069156,
+            "repairs": 72,
+            "harms": 54,
+            "flips": 126
+          },
+          "vsCOUNT": {
+            "delta": -0.014341923469694241,
+            "lower": -0.06191448474657699,
+            "repairs": 96,
+            "harms": 102,
+            "flips": 198
+          },
+          "vsNOVEL": {
+            "delta": 0.002688172043010753,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          },
+          "vsREVERSE": {
+            "delta": 0.058554093830720244,
+            "lower": 0.018796540956041316,
+            "repairs": 73,
+            "harms": 52,
+            "flips": 125
+          },
+          "vsBAG": {
+            "delta": 0.04538355259205863,
+            "lower": -0.006702614772864199,
+            "repairs": 72,
+            "harms": 55,
+            "flips": 127
+          },
+          "vsLAG": {
+            "delta": -0.029990388658617168,
+            "lower": -0.08426493568938574,
+            "repairs": 55,
+            "harms": 66,
+            "flips": 121
+          },
+          "vsGAP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2019,
+      "hi": 2020,
+      "n": 365,
+      "train": 2483,
+      "novelReverseDiff": 184,
+      "novelBagDiff": 269,
+      "novelLagDiff": 273,
+      "classes": [
+        177,
+        188
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5100522899386946,
+          "nll": 0.6930181541675967,
+          "trainSupport": 2,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": 0.0049885803582161315,
+            "lower": -0.0271969696969697,
+            "repairs": 52,
+            "harms": 50,
+            "flips": 102
+          },
+          "vsNOVEL": {
+            "delta": 0.009466282005048687,
+            "lower": -0.03831141536059569,
+            "repairs": 91,
+            "harms": 88,
+            "flips": 179
+          },
+          "vsREVERSE": {
+            "delta": 0.004492727491285009,
+            "lower": -0.05778720587350304,
+            "repairs": 127,
+            "harms": 125,
+            "flips": 252
+          },
+          "vsBAG": {
+            "delta": -0.0026595744680851063,
+            "lower": -0.010678997469574647,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          },
+          "vsLAG": {
+            "delta": -0.02461233321312658,
+            "lower": -0.06904503526858383,
+            "repairs": 76,
+            "harms": 86,
+            "flips": 162
+          },
+          "vsGAP": {
+            "delta": 0.012125856473133792,
+            "lower": -0.03516493420657334,
+            "repairs": 92,
+            "harms": 88,
+            "flips": 180
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5050637095804784,
+          "nll": 0.6977215701635896,
+          "trainSupport": 16,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.0049885803582161315,
+            "lower": -0.04469637343343222,
+            "repairs": 50,
+            "harms": 52,
+            "flips": 102
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNOVEL": {
+            "delta": 0.004477701646832553,
+            "lower": -0.03285714285714286,
+            "repairs": 84,
+            "harms": 83,
+            "flips": 167
+          },
+          "vsREVERSE": {
+            "delta": -0.0004958528669311221,
+            "lower": -0.05050781487563097,
+            "repairs": 100,
+            "harms": 100,
+            "flips": 200
+          },
+          "vsBAG": {
+            "delta": -0.007648154826301238,
+            "lower": -0.048348629392585434,
+            "repairs": 49,
+            "harms": 52,
+            "flips": 101
+          },
+          "vsLAG": {
+            "delta": -0.02960091357134271,
+            "lower": -0.07362036870233592,
+            "repairs": 72,
+            "harms": 84,
+            "flips": 156
+          },
+          "vsGAP": {
+            "delta": 0.00713727611491766,
+            "lower": -0.027925051210989277,
+            "repairs": 86,
+            "harms": 84,
+            "flips": 170
+          }
+        },
+        {
+          "name": "NOVEL",
+          "ba": 0.5005860079336458,
+          "nll": 0.6902860824121582,
+          "trainSupport": 14,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.009466282005048687,
+            "lower": -0.06680021689360163,
+            "repairs": 88,
+            "harms": 91,
+            "flips": 179
+          },
+          "vsCOUNT": {
+            "delta": -0.004477701646832553,
+            "lower": -0.044395791522228306,
+            "repairs": 83,
+            "harms": 84,
+            "flips": 167
+          },
+          "vsNOVEL": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": -0.0049735545137636755,
+            "lower": -0.06308610400682012,
+            "repairs": 81,
+            "harms": 82,
+            "flips": 163
+          },
+          "vsBAG": {
+            "delta": -0.012125856473133792,
+            "lower": -0.0663341945562699,
+            "repairs": 86,
+            "harms": 90,
+            "flips": 176
+          },
+          "vsLAG": {
+            "delta": -0.03407861521817526,
+            "lower": -0.08278284890703819,
+            "repairs": 70,
+            "harms": 83,
+            "flips": 153
+          },
+          "vsGAP": {
+            "delta": 0.0026595744680851063,
+            "lower": -0.0013719512195121955,
+            "repairs": 2,
+            "harms": 1,
+            "flips": 3
+          }
+        },
+        {
+          "name": "REVERSE",
+          "ba": 0.5055595624474095,
+          "nll": 0.6921784297688048,
+          "trainSupport": 14,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.004492727491285009,
+            "lower": -0.07881273839074893,
+            "repairs": 125,
+            "harms": 127,
+            "flips": 252
+          },
+          "vsCOUNT": {
+            "delta": 0.0004958528669311221,
+            "lower": -0.05523343147269122,
+            "repairs": 100,
+            "harms": 100,
+            "flips": 200
+          },
+          "vsNOVEL": {
+            "delta": 0.0049735545137636755,
+            "lower": -0.052257851438179306,
+            "repairs": 82,
+            "harms": 81,
+            "flips": 163
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsBAG": {
+            "delta": -0.007152301959370116,
+            "lower": -0.08208618824377929,
+            "repairs": 125,
+            "harms": 128,
+            "flips": 253
+          },
+          "vsLAG": {
+            "delta": -0.029105060704411587,
+            "lower": -0.086253612716763,
+            "repairs": 86,
+            "harms": 98,
+            "flips": 184
+          },
+          "vsGAP": {
+            "delta": 0.007633128981848786,
+            "lower": -0.049858875810713424,
+            "repairs": 83,
+            "harms": 81,
+            "flips": 164
+          }
+        },
+        {
+          "name": "BAG",
+          "ba": 0.5127118644067796,
+          "nll": 0.6938458643748275,
+          "trainSupport": 7,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.0026595744680851063,
+            "lower": -0.005917159763313609,
+            "repairs": 2,
+            "harms": 1,
+            "flips": 3
+          },
+          "vsCOUNT": {
+            "delta": 0.007648154826301238,
+            "lower": -0.028359826589595377,
+            "repairs": 52,
+            "harms": 49,
+            "flips": 101
+          },
+          "vsNOVEL": {
+            "delta": 0.012125856473133792,
+            "lower": -0.03831371607014172,
+            "repairs": 90,
+            "harms": 86,
+            "flips": 176
+          },
+          "vsREVERSE": {
+            "delta": 0.007152301959370116,
+            "lower": -0.05712121212121212,
+            "repairs": 128,
+            "harms": 125,
+            "flips": 253
+          },
+          "vsBAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": -0.02195275874504147,
+            "lower": -0.06576096768369742,
+            "repairs": 76,
+            "harms": 85,
+            "flips": 161
+          },
+          "vsGAP": {
+            "delta": 0.014785430941218898,
+            "lower": -0.03557917492343722,
+            "repairs": 92,
+            "harms": 87,
+            "flips": 179
+          }
+        },
+        {
+          "name": "JOINT",
+          "ba": 0.5005860079336458,
+          "nll": 0.6937901061801425,
+          "trainSupport": 30,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.009466282005048687,
+            "lower": -0.06680021689360163,
+            "repairs": 88,
+            "harms": 91,
+            "flips": 179
+          },
+          "vsCOUNT": {
+            "delta": -0.004477701646832553,
+            "lower": -0.044395791522228306,
+            "repairs": 83,
+            "harms": 84,
+            "flips": 167
+          },
+          "vsNOVEL": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": -0.0049735545137636755,
+            "lower": -0.06308610400682012,
+            "repairs": 81,
+            "harms": 82,
+            "flips": 163
+          },
+          "vsBAG": {
+            "delta": -0.012125856473133792,
+            "lower": -0.0663341945562699,
+            "repairs": 86,
+            "harms": 90,
+            "flips": 176
+          },
+          "vsLAG": {
+            "delta": -0.03407861521817526,
+            "lower": -0.08278284890703819,
+            "repairs": 70,
+            "harms": 83,
+            "flips": 153
+          },
+          "vsGAP": {
+            "delta": 0.0026595744680851063,
+            "lower": -0.0013719512195121955,
+            "repairs": 2,
+            "harms": 1,
+            "flips": 3
+          }
+        },
+        {
+          "name": "LAG",
+          "ba": 0.5346646231518211,
+          "nll": 0.6962825084763344,
+          "trainSupport": 14,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0.02461233321312658,
+            "lower": -0.02926074945952438,
+            "repairs": 86,
+            "harms": 76,
+            "flips": 162
+          },
+          "vsCOUNT": {
+            "delta": 0.02960091357134271,
+            "lower": -0.01762879064669346,
+            "repairs": 84,
+            "harms": 72,
+            "flips": 156
+          },
+          "vsNOVEL": {
+            "delta": 0.03407861521817526,
+            "lower": -0.007759784075573546,
+            "repairs": 83,
+            "harms": 70,
+            "flips": 153
+          },
+          "vsREVERSE": {
+            "delta": 0.029105060704411587,
+            "lower": -0.02457435080842724,
+            "repairs": 98,
+            "harms": 86,
+            "flips": 184
+          },
+          "vsBAG": {
+            "delta": 0.02195275874504147,
+            "lower": -0.031144781144781142,
+            "repairs": 85,
+            "harms": 76,
+            "flips": 161
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsGAP": {
+            "delta": 0.03673818968626037,
+            "lower": -0.006008960464975479,
+            "repairs": 84,
+            "harms": 70,
+            "flips": 154
+          }
+        },
+        {
+          "name": "GAP",
+          "ba": 0.49792643346556076,
+          "nll": 0.6901089066814526,
+          "trainSupport": 14,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.012125856473133792,
+            "lower": -0.06676454561966459,
+            "repairs": 88,
+            "harms": 92,
+            "flips": 180
+          },
+          "vsCOUNT": {
+            "delta": -0.00713727611491766,
+            "lower": -0.04580199351800893,
+            "repairs": 84,
+            "harms": 86,
+            "flips": 170
+          },
+          "vsNOVEL": {
+            "delta": -0.0026595744680851063,
+            "lower": -0.008088323894445113,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          },
+          "vsREVERSE": {
+            "delta": -0.007633128981848786,
+            "lower": -0.06504395472061657,
+            "repairs": 81,
+            "harms": 83,
+            "flips": 164
+          },
+          "vsBAG": {
+            "delta": -0.014785430941218898,
+            "lower": -0.0681203007518797,
+            "repairs": 87,
+            "harms": 92,
+            "flips": 179
+          },
+          "vsLAG": {
+            "delta": -0.03673818968626037,
+            "lower": -0.08550024021138601,
+            "repairs": 70,
+            "harms": 84,
+            "flips": 154
+          },
+          "vsGAP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2020,
+      "hi": 2022,
+      "n": 731,
+      "train": 2848,
+      "novelReverseDiff": 387,
+      "novelBagDiff": 551,
+      "novelLagDiff": 542,
+      "classes": [
+        333,
+        398
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.573618844975629,
+          "nll": 0.6919498619127857,
+          "trainSupport": 2,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": 0.05395596601626753,
+            "lower": 0.016977500801906242,
+            "repairs": 183,
+            "harms": 134,
+            "flips": 317
+          },
+          "vsNOVEL": {
+            "delta": 0.05114159385516169,
+            "lower": 0.017513793051609314,
+            "repairs": 190,
+            "harms": 153,
+            "flips": 343
+          },
+          "vsREVERSE": {
+            "delta": 0.10341874537854437,
+            "lower": 0.05443898098010528,
+            "repairs": 238,
+            "harms": 167,
+            "flips": 405
+          },
+          "vsBAG": {
+            "delta": 0.006006006006006006,
+            "lower": -0.0018059855521155828,
+            "repairs": 9,
+            "harms": 5,
+            "flips": 14
+          },
+          "vsLAG": {
+            "delta": 0.027336381607738394,
+            "lower": -0.00877729917630167,
+            "repairs": 161,
+            "harms": 149,
+            "flips": 310
+          },
+          "vsGAP": {
+            "delta": 0.04308328428931444,
+            "lower": 0.009277871685930528,
+            "repairs": 182,
+            "harms": 152,
+            "flips": 334
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5196628789593614,
+          "nll": 0.6963919883632235,
+          "trainSupport": 16,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.05395596601626753,
+            "lower": -0.094435813511516,
+            "repairs": 134,
+            "harms": 183,
+            "flips": 317
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNOVEL": {
+            "delta": -0.0028143721611058325,
+            "lower": -0.042719533033918546,
+            "repairs": 165,
+            "harms": 177,
+            "flips": 342
+          },
+          "vsREVERSE": {
+            "delta": 0.04946277936227686,
+            "lower": 0.009052434456928826,
+            "repairs": 193,
+            "harms": 171,
+            "flips": 364
+          },
+          "vsBAG": {
+            "delta": -0.04794996001026152,
+            "lower": -0.08771929824561403,
+            "repairs": 134,
+            "harms": 179,
+            "flips": 313
+          },
+          "vsLAG": {
+            "delta": -0.02661958440852913,
+            "lower": -0.06266643466682806,
+            "repairs": 172,
+            "harms": 209,
+            "flips": 381
+          },
+          "vsGAP": {
+            "delta": -0.01087268172695309,
+            "lower": -0.05047054225108616,
+            "repairs": 163,
+            "harms": 182,
+            "flips": 345
+          }
+        },
+        {
+          "name": "NOVEL",
+          "ba": 0.5224772511204672,
+          "nll": 0.6978648679658404,
+          "trainSupport": 14,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.05114159385516169,
+            "lower": -0.08570472045530633,
+            "repairs": 153,
+            "harms": 190,
+            "flips": 343
+          },
+          "vsCOUNT": {
+            "delta": 0.0028143721611058325,
+            "lower": -0.03437476331136863,
+            "repairs": 177,
+            "harms": 165,
+            "flips": 342
+          },
+          "vsNOVEL": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": 0.05227715152338268,
+            "lower": 0.013576863846362894,
+            "repairs": 166,
+            "harms": 132,
+            "flips": 298
+          },
+          "vsBAG": {
+            "delta": -0.04513558784915569,
+            "lower": -0.07955873539106983,
+            "repairs": 156,
+            "harms": 189,
+            "flips": 345
+          },
+          "vsLAG": {
+            "delta": -0.023805212247423303,
+            "lower": -0.052522342693825705,
+            "repairs": 97,
+            "harms": 122,
+            "flips": 219
+          },
+          "vsGAP": {
+            "delta": -0.008058309565847254,
+            "lower": -0.01489424074324629,
+            "repairs": 4,
+            "harms": 11,
+            "flips": 15
+          }
+        },
+        {
+          "name": "REVERSE",
+          "ba": 0.47020009959708453,
+          "nll": 0.6981543413871119,
+          "trainSupport": 14,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.10341874537854437,
+            "lower": -0.15683518476535932,
+            "repairs": 167,
+            "harms": 238,
+            "flips": 405
+          },
+          "vsCOUNT": {
+            "delta": -0.04946277936227686,
+            "lower": -0.08595773687798226,
+            "repairs": 171,
+            "harms": 193,
+            "flips": 364
+          },
+          "vsNOVEL": {
+            "delta": -0.05227715152338268,
+            "lower": -0.09365119369472574,
+            "repairs": 132,
+            "harms": 166,
+            "flips": 298
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsBAG": {
+            "delta": -0.09741273937253837,
+            "lower": -0.1492994016511399,
+            "repairs": 172,
+            "harms": 239,
+            "flips": 411
+          },
+          "vsLAG": {
+            "delta": -0.07608236377080599,
+            "lower": -0.1179757005386431,
+            "repairs": 137,
+            "harms": 196,
+            "flips": 333
+          },
+          "vsGAP": {
+            "delta": -0.060335461089229936,
+            "lower": -0.10138395600113895,
+            "repairs": 125,
+            "harms": 166,
+            "flips": 291
+          }
+        },
+        {
+          "name": "BAG",
+          "ba": 0.5676128389696229,
+          "nll": 0.6931505287155003,
+          "trainSupport": 7,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.006006006006006006,
+            "lower": -0.01527904501216545,
+            "repairs": 5,
+            "harms": 9,
+            "flips": 14
+          },
+          "vsCOUNT": {
+            "delta": 0.04794996001026152,
+            "lower": 0.011370711779981474,
+            "repairs": 179,
+            "harms": 134,
+            "flips": 313
+          },
+          "vsNOVEL": {
+            "delta": 0.04513558784915569,
+            "lower": 0.010869565217391304,
+            "repairs": 189,
+            "harms": 156,
+            "flips": 345
+          },
+          "vsREVERSE": {
+            "delta": 0.09741273937253837,
+            "lower": 0.048323449077217924,
+            "repairs": 239,
+            "harms": 172,
+            "flips": 411
+          },
+          "vsBAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": 0.021330375601732385,
+            "lower": -0.014219194951127535,
+            "repairs": 161,
+            "harms": 153,
+            "flips": 314
+          },
+          "vsGAP": {
+            "delta": 0.03707727828330844,
+            "lower": 0.0027304400515034462,
+            "repairs": 183,
+            "harms": 157,
+            "flips": 340
+          }
+        },
+        {
+          "name": "JOINT",
+          "ba": 0.5194742481174642,
+          "nll": 0.708193396191525,
+          "trainSupport": 30,
+          "unseen": 2,
+          "vsLAST": {
+            "delta": -0.054144596858164695,
+            "lower": -0.09004392940998257,
+            "repairs": 154,
+            "harms": 193,
+            "flips": 347
+          },
+          "vsCOUNT": {
+            "delta": -0.00018863084189717216,
+            "lower": -0.03617895371626715,
+            "repairs": 174,
+            "harms": 164,
+            "flips": 338
+          },
+          "vsNOVEL": {
+            "delta": -0.003003003003003003,
+            "lower": -0.0078125,
+            "repairs": 1,
+            "harms": 3,
+            "flips": 4
+          },
+          "vsREVERSE": {
+            "delta": 0.049274148520379674,
+            "lower": 0.012296324365289883,
+            "repairs": 167,
+            "harms": 135,
+            "flips": 302
+          },
+          "vsBAG": {
+            "delta": -0.04813859085215869,
+            "lower": -0.08155645524066577,
+            "repairs": 153,
+            "harms": 188,
+            "flips": 341
+          },
+          "vsLAG": {
+            "delta": -0.026808215250426308,
+            "lower": -0.05530149433055494,
+            "repairs": 97,
+            "harms": 124,
+            "flips": 221
+          },
+          "vsGAP": {
+            "delta": -0.011061312568850259,
+            "lower": -0.019498020085219146,
+            "repairs": 5,
+            "harms": 14,
+            "flips": 19
+          }
+        },
+        {
+          "name": "LAG",
+          "ba": 0.5462824633678905,
+          "nll": 0.6930487137048067,
+          "trainSupport": 14,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.027336381607738394,
+            "lower": -0.06843127512534442,
+            "repairs": 149,
+            "harms": 161,
+            "flips": 310
+          },
+          "vsCOUNT": {
+            "delta": 0.02661958440852913,
+            "lower": -0.012008220341553674,
+            "repairs": 209,
+            "harms": 172,
+            "flips": 381
+          },
+          "vsNOVEL": {
+            "delta": 0.023805212247423303,
+            "lower": -0.005513452065176207,
+            "repairs": 122,
+            "harms": 97,
+            "flips": 219
+          },
+          "vsREVERSE": {
+            "delta": 0.07608236377080599,
+            "lower": 0.033180692140229714,
+            "repairs": 196,
+            "harms": 137,
+            "flips": 333
+          },
+          "vsBAG": {
+            "delta": -0.021330375601732385,
+            "lower": -0.06153100775193799,
+            "repairs": 153,
+            "harms": 161,
+            "flips": 314
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsGAP": {
+            "delta": 0.015746902681576046,
+            "lower": -0.015620720090087348,
+            "repairs": 121,
+            "harms": 103,
+            "flips": 224
+          }
+        },
+        {
+          "name": "GAP",
+          "ba": 0.5305355606863145,
+          "nll": 0.697695558791918,
+          "trainSupport": 14,
+          "unseen": 0,
+          "vsLAST": {
+            "delta": -0.04308328428931444,
+            "lower": -0.07730080250067627,
+            "repairs": 152,
+            "harms": 182,
+            "flips": 334
+          },
+          "vsCOUNT": {
+            "delta": 0.01087268172695309,
+            "lower": -0.026375922668711194,
+            "repairs": 182,
+            "harms": 163,
+            "flips": 345
+          },
+          "vsNOVEL": {
+            "delta": 0.008058309565847254,
+            "lower": 0.001458756297465974,
+            "repairs": 11,
+            "harms": 4,
+            "flips": 15
+          },
+          "vsREVERSE": {
+            "delta": 0.060335461089229936,
+            "lower": 0.02282861647023497,
+            "repairs": 166,
+            "harms": 125,
+            "flips": 291
+          },
+          "vsBAG": {
+            "delta": -0.03707727828330844,
+            "lower": -0.0731162101037938,
+            "repairs": 157,
+            "harms": 183,
+            "flips": 340
+          },
+          "vsLAG": {
+            "delta": -0.015746902681576046,
+            "lower": -0.04613880742913001,
+            "repairs": 103,
+            "harms": 121,
+            "flips": 224
+          },
+          "vsGAP": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    }
+  ]
+}
