@@ -1,0 +1,837 @@
+{
+  "distinct": 6000,
+  "fixtures": 16807,
+  "hashes": {
+    "BTC": {
+      "2019-08": "221616f07d96e6a377e2e45422ede816bef930b075652a043e9f7523b99fb121",
+      "2019-09": "5d8dd5bac7ca82534f7de3f4303922843397bb3f8db2d7882eaed4d381f6cd2d",
+      "2019-11": "5fe3f9dbb257dd5e33e3a9a0f1f8c162dea3fd08bb4dad882d5bfb78e53997fd",
+      "2019-12": "ff3a4e886c00c7b72d98a1ff74a7656996a416a27ceb50e6e33fc882a3e84d79"
+    },
+    "ETH": {
+      "2019-08": "abea507410fc259e2fbfdf2c792da56a288ecfbb27abd430458f37af6b98442d",
+      "2019-09": "f7fc2ce03792f4d4a1f565013f07eb3af05bbfabec669ebeeee9b119fe616d14",
+      "2019-11": "e69d3ed044f8995de15c22f639368c02715673b4d164487f0e21dce5a45d12a1",
+      "2019-12": "1556ea3774b4cf9c27a9e165e88af632a7888b9de514fcb0a591ded94cf89ccd"
+    },
+    "LTC": {
+      "2019-08": "baa0f06a3a36976f0e9a54809f30460cffdabb6df4974d21bedb522cdaf9023b",
+      "2019-09": "36dd5d174dc1b58ecfbb657b2d7e559b5498fa2da63a094b5447e8d4e6306dac",
+      "2019-11": "0059645573760d4b0abf8f996dadfa2e7d61cc87d1a81cef239e3a6161a7dbd9",
+      "2019-12": "a50272c8e98d905d327b9ab5c9f705beb78b64285c8d2841f90f1192a8a49497"
+    }
+  },
+  "prefix_checks": 84035,
+  "windows": [
+    {
+      "asset": "BTC",
+      "classes": [
+        724,
+        705
+      ],
+      "groups": {
+        "both": 53,
+        "neither": 1061,
+        "own_only": 83,
+        "peer_only": 232
+      },
+      "n": 1429,
+      "oracle_union": 0.6722728341365933,
+      "results": [
+        {
+          "ba": 0.5690206104776458,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": 0.013921868265350103,
+            "flips": 67,
+            "harms": 24,
+            "lower": 0.005981920957107353,
+            "repairs": 43
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5550987422122957,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.013921868265350103,
+            "flips": 67,
+            "harms": 43,
+            "lower": -0.02294289845871689,
+            "repairs": 24
+          }
+        },
+        {
+          "ba": 0.5654558990635163,
+          "name": "OWN-ROB",
+          "vsCOUNT": {
+            "delta": 0.010357156851220562,
+            "flips": 60,
+            "harms": 23,
+            "lower": 0.00006170324461124942,
+            "repairs": 37
+          },
+          "vsLAST": {
+            "delta": -0.0035647114141295405,
+            "flips": 97,
+            "harms": 51,
+            "lower": -0.015965166908563134,
+            "repairs": 46
+          }
+        },
+        {
+          "ba": 0.5591640217859801,
+          "name": "OWN-COARSE",
+          "vsCOUNT": {
+            "delta": 0.0040652795736844174,
+            "flips": 136,
+            "harms": 66,
+            "lower": -0.009792744083999369,
+            "repairs": 70
+          },
+          "vsLAST": {
+            "delta": -0.009856588691665686,
+            "flips": 121,
+            "harms": 68,
+            "lower": -0.023998832526287744,
+            "repairs": 53
+          }
+        },
+        {
+          "ba": 0.5511784412836487,
+          "name": "OWN-EXACT",
+          "vsCOUNT": {
+            "delta": -0.003920300928646996,
+            "flips": 30,
+            "harms": 18,
+            "lower": -0.00999157655539884,
+            "repairs": 12
+          },
+          "vsLAST": {
+            "delta": -0.0178421691939971,
+            "flips": 75,
+            "harms": 50,
+            "lower": -0.02785923753665689,
+            "repairs": 25
+          }
+        },
+        {
+          "ba": 0.5528368794326242,
+          "name": "PEER-ROB",
+          "vsCOUNT": {
+            "delta": -0.002261862779671643,
+            "flips": 229,
+            "harms": 117,
+            "lower": -0.022040963440051402,
+            "repairs": 112
+          },
+          "vsLAST": {
+            "delta": -0.016183731045021747,
+            "flips": 232,
+            "harms": 128,
+            "lower": -0.034023216441190766,
+            "repairs": 104
+          }
+        },
+        {
+          "ba": 0.5302015986834372,
+          "name": "PEER-COARSE",
+          "vsCOUNT": {
+            "delta": -0.024897143528858585,
+            "flips": 285,
+            "harms": 160,
+            "lower": -0.044313306822856474,
+            "repairs": 125
+          },
+          "vsLAST": {
+            "delta": -0.03881901179420869,
+            "flips": 324,
+            "harms": 189,
+            "lower": -0.05747223256087289,
+            "repairs": 135
+          }
+        },
+        {
+          "ba": 0.5204400297793974,
+          "name": "PEER-EXACT",
+          "vsCOUNT": {
+            "delta": -0.0346587124328984,
+            "flips": 327,
+            "harms": 188,
+            "lower": -0.05623454152767924,
+            "repairs": 139
+          },
+          "vsLAST": {
+            "delta": -0.0485805806982485,
+            "flips": 384,
+            "harms": 226,
+            "lower": -0.07181335579541226,
+            "repairs": 158
+          }
+        },
+        {
+          "ba": 0.5384310959601897,
+          "name": "PEER-LAG",
+          "vsCOUNT": {
+            "delta": -0.016667646252106108,
+            "flips": 298,
+            "harms": 161,
+            "lower": -0.03566615344232495,
+            "repairs": 137
+          },
+          "vsLAST": {
+            "delta": -0.030589514517456215,
+            "flips": 293,
+            "harms": 168,
+            "lower": -0.04783264746227709,
+            "repairs": 125
+          }
+        },
+        {
+          "ba": 0.5418449512166451,
+          "name": "JOINT-ROB",
+          "vsCOUNT": {
+            "delta": -0.013253790995650643,
+            "flips": 220,
+            "harms": 120,
+            "lower": -0.028232235973500386,
+            "repairs": 100
+          },
+          "vsLAST": {
+            "delta": -0.027175659261000743,
+            "flips": 241,
+            "harms": 140,
+            "lower": -0.04389914188315505,
+            "repairs": 101
+          }
+        },
+        {
+          "ba": 0.5308716351240155,
+          "name": "JOINT-COARSE",
+          "vsCOUNT": {
+            "delta": -0.02422710708828024,
+            "flips": 397,
+            "harms": 216,
+            "lower": -0.04600213908771435,
+            "repairs": 181
+          },
+          "vsLAST": {
+            "delta": -0.03814897535363034,
+            "flips": 386,
+            "harms": 220,
+            "lower": -0.058943615062105714,
+            "repairs": 166
+          }
+        },
+        {
+          "ba": 0.5400356569099957,
+          "name": "JOINT-LAG",
+          "vsCOUNT": {
+            "delta": -0.015063085302300067,
+            "flips": 334,
+            "harms": 178,
+            "lower": -0.03813675548589342,
+            "repairs": 156
+          },
+          "vsLAST": {
+            "delta": -0.02898495356765017,
+            "flips": 331,
+            "harms": 186,
+            "lower": -0.050021550879667726,
+            "repairs": 145
+          }
+        },
+        {
+          "ba": 0.5316739155989185,
+          "name": "UNION",
+          "vsCOUNT": {
+            "delta": -0.02342482661337722,
+            "flips": 368,
+            "harms": 201,
+            "lower": -0.04710414650487605,
+            "repairs": 167
+          },
+          "vsLAST": {
+            "delta": -0.03734669487872732,
+            "flips": 347,
+            "harms": 200,
+            "lower": -0.05978311978370754,
+            "repairs": 147
+          }
+        },
+        {
+          "ba": 0.5576917048704988,
+          "name": "UNANIMITY",
+          "vsCOUNT": {
+            "delta": 0.0025929626582030484,
+            "flips": 53,
+            "harms": 25,
+            "lower": -0.005754310344827585,
+            "repairs": 28
+          },
+          "vsLAST": {
+            "delta": -0.011328905607147055,
+            "flips": 98,
+            "harms": 57,
+            "lower": -0.022379513812501965,
+            "repairs": 41
+          }
+        }
+      ],
+      "train": 1429
+    },
+    {
+      "asset": "LTC",
+      "classes": [
+        746,
+        683
+      ],
+      "groups": {
+        "both": 16,
+        "neither": 1028,
+        "own_only": 125,
+        "peer_only": 260
+      },
+      "n": 1429,
+      "oracle_union": 0.6629814844617854,
+      "results": [
+        {
+          "ba": 0.5335464105291667,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5335464105291667,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5278361117762278,
+          "name": "OWN-ROB",
+          "vsCOUNT": {
+            "delta": -0.005710298752939054,
+            "flips": 266,
+            "harms": 135,
+            "lower": -0.026569228172508137,
+            "repairs": 131
+          },
+          "vsLAST": {
+            "delta": -0.005710298752939054,
+            "flips": 266,
+            "harms": 135,
+            "lower": -0.026569228172508137,
+            "repairs": 131
+          }
+        },
+        {
+          "ba": 0.5387974517092624,
+          "name": "OWN-COARSE",
+          "vsCOUNT": {
+            "delta": 0.0052510411800957,
+            "flips": 141,
+            "harms": 64,
+            "lower": -0.00617516216904776,
+            "repairs": 77
+          },
+          "vsLAST": {
+            "delta": 0.0052510411800957,
+            "flips": 141,
+            "harms": 64,
+            "lower": -0.00617516216904776,
+            "repairs": 77
+          }
+        },
+        {
+          "ba": 0.52881252477832,
+          "name": "OWN-EXACT",
+          "vsCOUNT": {
+            "delta": -0.004733885750846878,
+            "flips": 81,
+            "harms": 45,
+            "lower": -0.016828801030122444,
+            "repairs": 36
+          },
+          "vsLAST": {
+            "delta": -0.004733885750846878,
+            "flips": 81,
+            "harms": 45,
+            "lower": -0.016828801030122444,
+            "repairs": 36
+          }
+        },
+        {
+          "ba": 0.5285132223002916,
+          "name": "PEER-ROB",
+          "vsCOUNT": {
+            "delta": -0.005033188228875132,
+            "flips": 226,
+            "harms": 118,
+            "lower": -0.02183709246643841,
+            "repairs": 108
+          },
+          "vsLAST": {
+            "delta": -0.005033188228875132,
+            "flips": 226,
+            "harms": 118,
+            "lower": -0.02183709246643841,
+            "repairs": 108
+          }
+        },
+        {
+          "ba": 0.5061155837477773,
+          "name": "PEER-COARSE",
+          "vsCOUNT": {
+            "delta": -0.027430826781389472,
+            "flips": 276,
+            "harms": 161,
+            "lower": -0.04429271159874608,
+            "repairs": 115
+          },
+          "vsLAST": {
+            "delta": -0.027430826781389472,
+            "flips": 276,
+            "harms": 161,
+            "lower": -0.04429271159874608,
+            "repairs": 115
+          }
+        },
+        {
+          "ba": 0.5042412633116004,
+          "name": "PEER-EXACT",
+          "vsCOUNT": {
+            "delta": -0.029305147217566406,
+            "flips": 306,
+            "harms": 175,
+            "lower": -0.048809903555718334,
+            "repairs": 131
+          },
+          "vsLAST": {
+            "delta": -0.029305147217566406,
+            "flips": 306,
+            "harms": 175,
+            "lower": -0.048809903555718334,
+            "repairs": 131
+          }
+        },
+        {
+          "ba": 0.5304326834380728,
+          "name": "PEER-LAG",
+          "vsCOUNT": {
+            "delta": -0.003113727091093936,
+            "flips": 202,
+            "harms": 103,
+            "lower": -0.019280853483948146,
+            "repairs": 99
+          },
+          "vsLAST": {
+            "delta": -0.003113727091093936,
+            "flips": 202,
+            "harms": 103,
+            "lower": -0.019280853483948146,
+            "repairs": 99
+          }
+        },
+        {
+          "ba": 0.4973337546465483,
+          "name": "JOINT-ROB",
+          "vsCOUNT": {
+            "delta": -0.036212655882618475,
+            "flips": 394,
+            "harms": 223,
+            "lower": -0.06159529938884194,
+            "repairs": 171
+          },
+          "vsLAST": {
+            "delta": -0.036212655882618475,
+            "flips": 394,
+            "harms": 223,
+            "lower": -0.06159529938884194,
+            "repairs": 171
+          }
+        },
+        {
+          "ba": 0.5089329523196433,
+          "name": "JOINT-COARSE",
+          "vsCOUNT": {
+            "delta": -0.02461345820952351,
+            "flips": 449,
+            "harms": 243,
+            "lower": -0.04582527363653519,
+            "repairs": 206
+          },
+          "vsLAST": {
+            "delta": -0.02461345820952351,
+            "flips": 449,
+            "harms": 243,
+            "lower": -0.04582527363653519,
+            "repairs": 206
+          }
+        },
+        {
+          "ba": 0.5011991725513132,
+          "name": "JOINT-LAG",
+          "vsCOUNT": {
+            "delta": -0.03234723797785358,
+            "flips": 421,
+            "harms": 235,
+            "lower": -0.055834856197206295,
+            "repairs": 186
+          },
+          "vsLAST": {
+            "delta": -0.03234723797785358,
+            "flips": 421,
+            "harms": 235,
+            "lower": -0.055834856197206295,
+            "repairs": 186
+          }
+        },
+        {
+          "ba": 0.5129544000408228,
+          "name": "UNION",
+          "vsCOUNT": {
+            "delta": -0.020592010488343887,
+            "flips": 401,
+            "harms": 216,
+            "lower": -0.04028487560941199,
+            "repairs": 185
+          },
+          "vsLAST": {
+            "delta": -0.020592010488343887,
+            "flips": 401,
+            "harms": 216,
+            "lower": -0.04028487560941199,
+            "repairs": 185
+          }
+        },
+        {
+          "ba": 0.5319586354162169,
+          "name": "UNANIMITY",
+          "vsCOUNT": {
+            "delta": -0.001587775112949886,
+            "flips": 16,
+            "harms": 9,
+            "lower": -0.005942734717420904,
+            "repairs": 7
+          },
+          "vsLAST": {
+            "delta": -0.001587775112949886,
+            "flips": 16,
+            "harms": 9,
+            "lower": -0.005942734717420904,
+            "repairs": 7
+          }
+        }
+      ],
+      "train": 1429
+    },
+    {
+      "asset": "ETH",
+      "classes": [
+        727,
+        702
+      ],
+      "groups": {
+        "both": 18,
+        "neither": 1298,
+        "own_only": 87,
+        "peer_only": 26
+      },
+      "n": 1429,
+      "oracle_union": 0.5919567594258104,
+      "results": [
+        {
+          "ba": 0.5516033968578673,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": 0.007687801016549297,
+            "flips": 153,
+            "harms": 71,
+            "lower": -0.006830295904369978,
+            "repairs": 82
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.543915595841318,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.007687801016549297,
+            "flips": 153,
+            "harms": 82,
+            "lower": -0.021033962412056365,
+            "repairs": 71
+          }
+        },
+        {
+          "ba": 0.5405688992346489,
+          "name": "OWN-ROB",
+          "vsCOUNT": {
+            "delta": -0.003346696606669086,
+            "flips": 184,
+            "harms": 96,
+            "lower": -0.019518605235865363,
+            "repairs": 88
+          },
+          "vsLAST": {
+            "delta": -0.01103449762321839,
+            "flips": 233,
+            "harms": 126,
+            "lower": -0.030699692464398347,
+            "repairs": 107
+          }
+        },
+        {
+          "ba": 0.5470075672964256,
+          "name": "OWN-COARSE",
+          "vsCOUNT": {
+            "delta": 0.003091971455107631,
+            "flips": 105,
+            "harms": 51,
+            "lower": -0.007398323295062428,
+            "repairs": 54
+          },
+          "vsLAST": {
+            "delta": -0.004595829561441663,
+            "flips": 164,
+            "harms": 86,
+            "lower": -0.019117497117669666,
+            "repairs": 78
+          }
+        },
+        {
+          "ba": 0.5488278724179687,
+          "name": "OWN-EXACT",
+          "vsCOUNT": {
+            "delta": 0.004912276576650717,
+            "flips": 25,
+            "harms": 9,
+            "lower": -0.0006436405957937058,
+            "repairs": 16
+          },
+          "vsLAST": {
+            "delta": -0.00277552443989858,
+            "flips": 128,
+            "harms": 66,
+            "lower": -0.01431373318165771,
+            "repairs": 62
+          }
+        },
+        {
+          "ba": 0.5454155350991665,
+          "name": "PEER-ROB",
+          "vsCOUNT": {
+            "delta": 0.001499939257848474,
+            "flips": 81,
+            "harms": 39,
+            "lower": -0.008407339881197434,
+            "repairs": 42
+          },
+          "vsLAST": {
+            "delta": -0.006187861758700824,
+            "flips": 140,
+            "harms": 74,
+            "lower": -0.019658849616460465,
+            "repairs": 66
+          }
+        },
+        {
+          "ba": 0.5439890742504223,
+          "name": "PEER-COARSE",
+          "vsCOUNT": {
+            "delta": 0.00007347840910426921,
+            "flips": 44,
+            "harms": 22,
+            "lower": -0.00777895314214073,
+            "repairs": 22
+          },
+          "vsLAST": {
+            "delta": -0.007614322607445028,
+            "flips": 109,
+            "harms": 60,
+            "lower": -0.019552186177715092,
+            "repairs": 49
+          }
+        },
+        {
+          "ba": 0.5354871324609977,
+          "name": "PEER-EXACT",
+          "vsCOUNT": {
+            "delta": -0.008428463380320328,
+            "flips": 184,
+            "harms": 99,
+            "lower": -0.022024337064023028,
+            "repairs": 85
+          },
+          "vsLAST": {
+            "delta": -0.01611626439686962,
+            "flips": 241,
+            "harms": 133,
+            "lower": -0.03224716460010578,
+            "repairs": 108
+          }
+        },
+        {
+          "ba": 0.5472035097207038,
+          "name": "PEER-LAG",
+          "vsCOUNT": {
+            "delta": 0.003287913879385679,
+            "flips": 173,
+            "harms": 85,
+            "lower": -0.01209491012803034,
+            "repairs": 88
+          },
+          "vsLAST": {
+            "delta": -0.004399887137163619,
+            "flips": 204,
+            "harms": 106,
+            "lower": -0.020295904369978447,
+            "repairs": 98
+          }
+        },
+        {
+          "ba": 0.538166645113,
+          "name": "JOINT-ROB",
+          "vsCOUNT": {
+            "delta": -0.005748950728317992,
+            "flips": 307,
+            "harms": 158,
+            "lower": -0.02735762856761908,
+            "repairs": 149
+          },
+          "vsLAST": {
+            "delta": -0.01343675174486729,
+            "flips": 330,
+            "harms": 175,
+            "lower": -0.03721244925575101,
+            "repairs": 155
+          }
+        },
+        {
+          "ba": 0.5502259216151926,
+          "name": "JOINT-COARSE",
+          "vsCOUNT": {
+            "delta": 0.006310325773874605,
+            "flips": 256,
+            "harms": 124,
+            "lower": -0.009912555314942095,
+            "repairs": 132
+          },
+          "vsLAST": {
+            "delta": -0.0013774752426746924,
+            "flips": 291,
+            "harms": 147,
+            "lower": -0.019685186129825897,
+            "repairs": 144
+          }
+        },
+        {
+          "ba": 0.5435442849473111,
+          "name": "JOINT-LAG",
+          "vsCOUNT": {
+            "delta": -0.0003713108940069064,
+            "flips": 252,
+            "harms": 127,
+            "lower": -0.01860340295162763,
+            "repairs": 125
+          },
+          "vsLAST": {
+            "delta": -0.0080591119105562,
+            "flips": 249,
+            "harms": 131,
+            "lower": -0.02622243378034782,
+            "repairs": 118
+          }
+        },
+        {
+          "ba": 0.5483096047057533,
+          "name": "UNION",
+          "vsCOUNT": {
+            "delta": 0.004394008864435271,
+            "flips": 131,
+            "harms": 63,
+            "lower": -0.006963872888993378,
+            "repairs": 68
+          },
+          "vsLAST": {
+            "delta": -0.003293792152114023,
+            "flips": 138,
+            "harms": 72,
+            "lower": -0.015791690336735296,
+            "repairs": 66
+          }
+        },
+        {
+          "ba": 0.5426870368410945,
+          "name": "UNANIMITY",
+          "vsCOUNT": {
+            "delta": -0.001228559000223374,
+            "flips": 18,
+            "harms": 10,
+            "lower": -0.006995945231239349,
+            "repairs": 8
+          },
+          "vsLAST": {
+            "delta": -0.008916360016772672,
+            "flips": 135,
+            "harms": 74,
+            "lower": -0.022356974921630093,
+            "repairs": 61
+          }
+        }
+      ],
+      "train": 1429
+    }
+  ]
+}

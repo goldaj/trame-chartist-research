@@ -4210,3 +4210,6 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Inventaire historique supplémentaire 045](../research/glass_ceiling/historical_report_inventory_20261228/batch_045.md) : 20 textes lus intégralement, blobs et tailles conformes. SIMPSON-PREFIX fenêtre18 impossible, SHEAR-VOICES rang1 impossible modulo3, TWOPARSE intervalle compact/4 ambiguïtés, TOUR­NAMENT-FLUX un degré libre, SPLICE-INCOMPARABLE robustesses distinctes. **383 lots,15 136 évaluations,2 921 rapports,5 453 historiques supplémentaires restant.** Aucun nouveau fit ni réserve.
+
+
+- [Transfert H1 de l'unanimité de dominance grossière](../results/experiments/20261228_h1_world_coarse_dominance_union/REPORT.md) : 42 évaluations, 16 807 fixtures/84 035 préfixes, 12 SHA, 1 429 TRAIN/DEV par actif. BTC UNANIMITY55,769 vsCOUNT55,510 (28R25H,borne−0,575 pp), vsLAST56,902 borne−2,238 ; LTC/ETH défavorables. Oracle union BTC67,227 non causal. Le résultat J1 local 60,524 % ne se transporte pas. **384 lots,15 178 évaluations (138 H1,246 J1/autres),2 921 rapports,5 453 historiques supplémentaires restant.** Aucun 60 % confirmé, réserve fermée.
