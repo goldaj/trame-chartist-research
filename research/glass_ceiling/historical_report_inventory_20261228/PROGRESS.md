@@ -23,3 +23,5 @@
 28 décembre 10 h 55 : [lot 011](batch_011.md), 220/6 353 relus, 6 133 restant, aucun écart ni exclusion. Total 2 241 rapports. Pas de nouvelle simulation.
 
 28 décembre 11 h 00 : [lot 012](batch_012.md), 240/6 353 relus, 6 113 restant, une qualification sans marché, aucun écart ni exclusion. Total 2 261 rapports. Pas de nouvelle simulation.
+ 
+28 décembre 11 h 12 : [lot 013](batch_013.md), 260/6 353 relus, 6 093 restant, trois qualifications sans backtest, aucun écart ni exclusion. Total de cette campagne 2 281 rapports. Pas de nouvelle simulation.
