@@ -1253,6 +1253,8 @@ Total depuis reprise de ce matin : **10 lots, 88 bras/ajustements** (pas 88 gram
 
 - [Étendue par unité de volume H+1](../results/experiments/20261228_h1_range_per_volume_grammar/REPORT.md) : 16 évaluations,4096 fixtures. Six variantes exact LAST54,907/57,060 %, JOINT4/10 changements et−2 nettes chacune, RATIO655/674 symboles vs ROT et587/579 vs LAG, aucun transport. **221 lots,7146 ajustements (77 H+1,144 autres),968 synthétiques précédents,1330 rapports lus.** Réserve fermée.
 
+- [Efficacité du chemin J+1](../results/experiments/20261228_d1_path_efficiency_balance/REPORT.md) : 48 ajustements,390625 fixtures. HALVES2015 55,044 vs LAST44,059 borne+5,496; 2017 54,755 vs46,597 borne+2,119, mais récent47,397 vs57,362,−68 nettes borne−14,505 pp. EFF50,529 vs SIGN-EFF53,952, aucun transport. **222 lots,7194 ajustements (77 H+1,145 autres),968 synthétiques précédents,1330 rapports lus.** Réserve fermée.
+
 ## Point de reprise du 19 décembre, cinq volets
 
 La référence de comparaison demeure **55,308 % H+1 (CUT, 17 520 h)** et **56,317 % J+1 (TWIN, 731 j)** sur BTC 2020/21. **60 % non confirmé** aux deux horizons. Réserve 2022–2026 fermée. La cadence est de cinq réveils distincts décalés d'une minute, pas une promesse de calcul ininterrompu. Le rapport est consolidé à 8 h Strasbourg.
