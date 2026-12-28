@@ -4402,3 +4402,9 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 
 
 - [Inventaire historique supplémentaire 063](../research/glass_ceiling/historical_report_inventory_20261228/batch_063.md) :20 rapports ; collisions imposées, obstructions minimales, résidu à frontière fixe, égalité intermédiaire nécessaire, dépendance des préfixes et concentration calendaire. **427 lots,17 484 évaluations,3 281 rapports,5 093 historiques supplémentaires restant.** Aucun fit, réserve fermée.
+
+
+### 28 décembre 2026 · Diagnostics H1 après la couverture des transitions
+
+- [Stabilité EDGE](../results/experiments/20261228_h1_bigram_edge_stability/REPORT.md) :18 évaluations dont 14 témoins réexécutés, 8 742 TRAIN/1 446+1 446 DEV. Gate stable 58,004 % contre LAST 56,922 % en nov.–déc. (24R/8H, borne +0,556 pp), contre 54,565 % vs 54,976 % en août–sept. (borne −1,074). Pas de transport.
+- [Récence relative des transitions](../results/experiments/20261228_h1_transition_recency/REPORT.md) :12 évaluations, 65 536 fixtures, 4 326 TRAIN, 2 208+2 208 Q3/Q4 2018. FLIP-AGE redondant avec dernier signe (sauf absence) ; tous identiques à LAST en Q3, STAY/JOINT −0,042 pp en Q4. LAG +0,049 pp, borne nulle. **429 lots,17 514 évaluations/replays (154 H1,275 J1/autres),3 281 rapports historiques lus,5 093 restant.** Réserve fermée.
