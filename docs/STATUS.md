@@ -5072,3 +5072,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Pile des dernières transitions J1
 
 - [54 scores](../results/experiments/20261229_d1_transition_recency_stack/REPORT.md), 12/12 BA reprises, 42 nouveaux, 65 536 mots/116 préfixes/deux replays. 28 codes RECENT réalisables, 18 observés TRAIN ; récent ordre différent FIRST714/731, ROT485/731. RECENT49,579 vs LAST57,362 (137R189D, borne−11,633), MASK56,899. FIRST2019 56,571 vs48,995 borne+1,900, puis51,635 récent borne−9,262. Aucune promotion. **580 lots, 29 616 évaluations (200 H1,380 autres), 4 601 rapports lus, 3 773 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Veto causal de désaccord du feedback multi-actifs
+
+- [224 scores +8 oracles](../results/experiments/20261229_world_peer_delay_veto/REPORT.md),160/160 BA et8/8 oracles repris,64 nouveaux,3 329 fixtures/184 préfixes/16 SHA/deux replays. BTC récent 333 non-hausses/398 hausses, nominal27R16D, veto parfait rétrospectif61,146 avec au moins8 dommages retirés. Veto1/7 retire1R0D : 58,765 borne+.106 vsLAST mais−.373 vs nominal ; intersection retire2R1D :58,790 borne+.128 vsLAST,−.515 vs nominal. Pas de transport 2019 ni gain robuste vs PEER/RAW. **581 lots, 29 848 évaluations (200 H1,381 autres), 4 601 rapports lus, 3 773 restant.** Réserve fermée.
