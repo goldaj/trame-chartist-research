@@ -4872,3 +4872,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Rareté conditionnelle des runs H1
 
 - [16 scores + 2 oracles](../results/experiments/20261229_h1_run_conditioned_rarity/REPORT.md), deux replays, 16 SHA, 4096 mots/364 préfixes. COUNT-RARE 54,024/56,225 vs LAST54,954/57,019 (36R49D/40R51D), bornes −1,869/−2,059 ; COUNT-RUN53,723/55,220. Aucune robustesse contre rotation. Oracle91,112/92,276 %, non prédictif. **540 lots,26 956 évaluations (188 H1,352 autres),4 281 rapports lus,4 093 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Support géométrique des rangs J1
+
+- [78 scores + 24 oracles](../results/experiments/20261229_d1_rank_support_geometry/REPORT.md), deux replays, 10 fixtures/116 préfixes ; 48 scores et 18 oracles sont des témoins du lot précédent. 2020–21 RANK-JOINT et RANK-EUCLID52,064 vs LAST57,362, 133R174D (borne−8,895), 307 bascules ; RANK-MARG53,299, RANK-LAG52,190. RANK-EUCLID2019 53,615 vs48,995, borne+1,053, inférieure aux comparateurs robustes. Pas de transport ; 2018 géométries dissociées. **541 lots,27 058 évaluations (188 H1,353 autres),4 281 rapports lus,4 093 restant.** Réserve fermée.
