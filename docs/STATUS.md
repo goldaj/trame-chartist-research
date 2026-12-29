@@ -4672,3 +4672,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Récence des extrema de la marche binaire H1
 
 - [20 évaluations](../results/experiments/20261229_h1_signed_walk_extreme_transfer/REPORT.md), deux replays, 16 SHA, 256 mots synthétiques, 376 préfixes. ORDER/REVERSE/AGE-REV/PREV/ROUTER exactement LAST55,099/56,902 malgré 237/258 différences d'ordre et 479/510 d'âge ; COUNT enrichi reproduit COUNT8. TIES57,253 vs56,902 en novembre–décembre (33R28D, borne−0,561 pp), août–septembre54,883 vs55,099. Aucun gain robuste. **500 lots,21 500 évaluations (177 H1,323 autres),3 881 rapports lus,4 493 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Retour aux niveaux de référence de la marche H1
+
+- [20 évaluations](../results/experiments/20261229_h1_walk_return_occupation/REPORT.md), deux replays, 16 SHA, 256 mots/70 fermés, 376 préfixes. Six bras visites/âge/balance reproduisent LAST55,099/56,902 malgré 862/814 différences de visites. RETURN-COUNT55,786 vs55,099 (41R33D,bornes−0,110 vsLAST et−0,364 vsCOUNT), puis56,782 vs56,902 (21R23D). Routeur actif430/403 mais exactement COUNT8. Aucun gain robuste. **501 lots,21 520 évaluations (177 H1,324 autres),3 881 rapports lus,4 493 restant.** Réserve fermée.
