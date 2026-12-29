@@ -4574,3 +4574,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Couverture d’experts hétérogènes J1
 
 - [72 évaluations](../results/experiments/20261229_d1_diverse_expert_coverage/REPORT.md), deux replays exacts, 8 experts distincts et 4 agrégations, TRAIN disjoint. Oracle 96,121–100 % (non prédictif : deux orientations suffisent), dernier 97,236 ; paire LAST/RANGEVOL 82,176 (418 désaccords/731), CLOSELOCATION/RANGEVOL 187 réparations union,8 communes vs LAST. Réel LAST57,362, CLOSELOCATION57,132 borne −1,507, VOTE56,507 borne−2,352, SIGNATURE52,527 ; 87 origines inédites sur731. Pas de routeur robuste ni de promotion. **479 lots,19 776 évaluations (171 H1,308 autres),3 741 rapports lus,4 633 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Couverture d’experts hétérogènes H1
+
+- [24 évaluations](../results/experiments/20261229_h1_diverse_expert_coverage/REPORT.md), deux replays,16 SHA,376 contrôles de préfixe,4 323+4 416 TRAIN disjoints,1 443+1 443 DEV. Six bras exact LAST55,099/56,902 ; oracle79,185/79,877 contre J1 ≈97 %, meilleure paire inclut WEEKDAY ≈50 %. 12 signatures TRAIN/11 DEV,0 inédite. SIGNATURE54,775/56,687, aucun avantage robuste. **480 lots,19 800 évaluations (172 H1,308 autres),3 741 rapports lus,4 633 restant.** Réserve fermée.
