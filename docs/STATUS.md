@@ -5180,3 +5180,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relations topologiques des plages J1
 
 - [54 scores](../results/experiments/20261229_d1_interval_relation_grammar/REPORT.md),12/12 BA parent exactes,441 fixtures/116 préfixes/deux replays exacts. REL-SWAP 731/731 codes changés récent mais0 décisions. REL52,720 vsLAST57,362 (110R145D,b−8,210), SHAPE49,261 b+.467, OLDER48,430 b+1,203, mais CENTER56,103 b−6,180. Aucun transport. COARSE quasi constant, pas de signal. **598 lots,32 118 évaluations (204 H1,394 autres),4 781 rapports lus,3 593 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Retrait d'années TRAIN J1
+
+- [270 scores](../results/experiments/20261229_d1_decoder_year_omission/REPORT.md),54/54 BA parent exactes,8249 fixtures/116 préfixes/deux replays exacts. CHRON12 599 non unanimes vs MATCH8 175 sur23 013, 9 873 différences votes. Récent CLOSELOC CHRON49,991 vsMATCH57,132 etWICK53,111 vs57,488 ; RANGE53,454 vs49,370 mais sousLAST57,362. LAG7 2016 50,632 vs46,932 b+.338 contre tous, récent48,279. Aucun transport/60%. **599 lots,32 388 évaluations (204 H1,395 autres),4 781 rapports lus,3 593 restant.** Réserve fermée.
