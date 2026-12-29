@@ -4654,3 +4654,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Fonction de perte magnitude H1
 
 - [20 évaluations](../results/experiments/20261229_h1_magnitude_weighted_token_loss/REPORT.md), deux replays,16 SHA,376 préfixes,4323 TRAIN et4416 inutilisées. Les quatre LAST pondérés sont exactement LAST55,099/56,902 ; COUNT-MEAN53,775/55,233 sous les témoins. COUNT-RANKMAG contre COUNT8 +0,035/+0,085 pp, bornes−0,588/−0,297 pp ; COUNT-EVENTMED56,987 vsLAST56,902 borne−0,297 pp. Aucun gain robuste. **496 lots,21 186 évaluations (176 H1,320 autres),3 861 rapports lus,4 513 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Stress réception et âge multi-actifs
+
+- [168 évaluations](../results/experiments/20261229_world_reception_state_stress/REPORT.md), deux replays,16 SHA,564 préfixes,160 TRAIN par actif ; délais artificiels 0/1, hebdomadaire et 0–2 jours. BTC CARRY fixe51,611 vs LAST57,362, borne−10,175 ; hebdomadaire56,945 vs57,362, borne−2,365. UNKNOWN exact ZERO 12/24 ; AGE ne suffit pas. XRP 2019 CARRY décalé60,649 vs58,100, bornes positives contre LAST/COUNT/ZERO/FULL, mais 2020–21 55,912 vs56,684 borne−2,737. Stress test artificiel, pas confirmation BTC. **497 lots,21 354 évaluations (176 H1,321 autres),3 861 rapports lus,4 513 restant.** Réserve fermée.
