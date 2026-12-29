@@ -4938,3 +4938,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [96 scores + 8 oracles](../results/experiments/20261229_world_local_asset_memory/REPORT.md),16 SHA,1 299 fixtures/184 préfixes, deux replays. Contre-exemple avant fit : reset conjoint peut rendre mémoire ultérieure plus longue. 122/365 et 189/731 origines avec âge local plus court,205/254 axes ; resets locaux1731/3388 vs conjoints3008/6076. BTC LAST-LOCAL51,866/51,997 vsLAST51,005/57,362 (77R76D/124R171D,bornes−6,036/−9,198), pas transport. **553 lots,27 846 évaluations (192 H1,361 autres),4 401 rapports lus,3 973 restant.** Réserve fermée.
 
 - [Lecture historique 120](../research/glass_ceiling/historical_report_inventory_20261228/batch_120.md) : 20/20 SHA et tailles ; 4 421 rapports lus, 3 953 restant. Équivalence des bases après blanchiment, IQR SOFR +0,171 puis −0,142 pp malgré sens stable, initialisation carnet et horloge, oracle pile61,382 mais échec réel. **553 lots,27 846 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Inversion d'âge local vs conjoint J1
+
+- [60 scores + 12 oracles](../results/experiments/20261229_d1_local_age_inversion/REPORT.md),1 298 fixtures/116 préfixes, deux replays. 101/731 inversions réelles vs143 rotation,218 codes changés ; oracle62,654 vs65,816. LAST-REL50,213 vsLAST57,362 (182R227D,b.−12,242), LAST-INVERSION54,396 (22R46D,b.−4,833). ROT-INVERSION57,880 borne−1,147. Pas de transport. **554 lots,27 918 évaluations (192 H1,362 autres),4 421 rapports lus,3 953 restant.** Réserve fermée.
