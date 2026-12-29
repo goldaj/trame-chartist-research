@@ -5312,3 +5312,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Transport H1 du certificat TRAIN
 
 - [164 scores](../results/experiments/20261229_h1_train_label_swap_certificate/REPORT.md),20/20 BA parent exactes,16 SHA/19 683 et4 704 fixtures/364 préfixes/deux reprises exactes. 32/36 CERT=LAST,30/36=donneur,4 actifs ; E+NET B1 54,839/57,258 (4R6D/7R4D,b−0,471/−0,142), B2=LAST supprime10/11 choix. COUNT8 CERT0/4 et0/2 interventions, témoins SUPPORT/LAG/INVERSE reproduisent4R0D (six comparaisons redondantes). 0/36 bornes positives LAST ; pas de transport. **621 lots,35 906 évaluations (211 H1,410 autres),4 981 rapports historiques lus,3 393 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 149
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_149.md), 20/20 SHA et tailles ; 5 001 lus, 3 373 restant. Contrôle positif triple50→100 % synthétique ; perte signe/auxiliaire distinctes, graphe=compteur expiré5592/6561, tirage non uniforme615/1578. Densité H1 active 28,71→93,46 %, appariement écart1,87→0,87 point. Oracle parfait ≤50 minutes actives récent58,680 %, encore562 corrections actives nécessaires. Motif robuste 53,582 vsCUT53,741. **621 lots,35 906 évaluations inchangés.** Réserve fermée.
