@@ -1,0 +1,132 @@
+# Pondération de magnitude inter-actifs — transfert J1
+
+Protocole [gelé](PROTOCOL.md), commit 86a4a1dd5c6457b3cce086fc111da4d8d3b029a5. Deux replays identiques (SHA-256 agrégat 0338113736a7841f69079b1ff4712765e482785dbd6a85e99ac5377a72fcbc9b), 16 SHA, 188 préfixes, 160 TRAIN par actif et 365/731 origines DEV-monitor. 120 évaluations, 24 témoins / 96 pondérées. BA %, bornes en points, réparations/pertes vs LAST.
+
+| Actif | Début | Bras | BA | Borne vs LAST | vs COUNT | vs PEER | R/P |
+|---|---:|---|---:|---:|---:|---:|---:|
+| BTC | 2019 | LAST | 51.005 | 0.000 | 0.140 | 0.000 | 0/0 |
+| BTC | 2019 | COUNT8 | 47.367 | -6.787 | 0.000 | -6.787 | 26/38 |
+| BTC | 2019 | PEERCOUNT | 51.005 | 0.000 | 0.140 | 0.000 | 0/0 |
+| BTC | 2019 | LAST-MEAN | 51.005 | 0.000 | 0.140 | 0.000 | 0/0 |
+| BTC | 2019 | COUNT-MEAN | 49.956 | -7.429 | -3.738 | -7.429 | 64/69 |
+| BTC | 2019 | PEER-MEAN | 50.688 | -2.734 | -0.853 | -2.734 | 13/15 |
+| BTC | 2019 | LAST-CLIP | 51.005 | 0.000 | 0.140 | 0.000 | 0/0 |
+| BTC | 2019 | COUNT-CLIP | 49.956 | -7.429 | -3.738 | -7.429 | 64/69 |
+| BTC | 2019 | PEER-CLIP | 50.688 | -2.734 | -0.853 | -2.734 | 13/15 |
+| BTC | 2019 | LAST-RANKMAG | 51.005 | 0.000 | 0.140 | 0.000 | 0/0 |
+| BTC | 2019 | COUNT-RANKMAG | 48.927 | -7.347 | -3.754 | -7.347 | 50/58 |
+| BTC | 2019 | PEER-RANKMAG | 51.651 | -2.309 | 0.475 | -2.309 | 23/22 |
+| BTC | 2019 | LAST-EVENTMED | 51.005 | 0.000 | 0.140 | 0.000 | 0/0 |
+| BTC | 2019 | COUNT-EVENTMED | 47.848 | -8.470 | -4.910 | -8.470 | 64/75 |
+| BTC | 2019 | PEER-EVENTMED | 52.285 | -1.854 | 1.435 | -1.854 | 25/20 |
+| BTC | 2020 | LAST | 57.362 | 0.000 | -1.190 | 0.000 | 0/0 |
+| BTC | 2020 | COUNT8 | 55.636 | -4.650 | 0.000 | -4.650 | 75/78 |
+| BTC | 2020 | PEERCOUNT | 57.362 | 0.000 | -1.190 | 0.000 | 0/0 |
+| BTC | 2020 | LAST-MEAN | 57.362 | 0.000 | -1.190 | 0.000 | 0/0 |
+| BTC | 2020 | COUNT-MEAN | 48.865 | -12.684 | -11.723 | -12.684 | 127/196 |
+| BTC | 2020 | PEER-MEAN | 55.717 | -3.276 | -2.994 | -3.276 | 20/37 |
+| BTC | 2020 | LAST-CLIP | 57.362 | 0.000 | -1.190 | 0.000 | 0/0 |
+| BTC | 2020 | COUNT-CLIP | 48.865 | -12.684 | -11.723 | -12.684 | 127/196 |
+| BTC | 2020 | PEER-CLIP | 55.717 | -3.276 | -2.994 | -3.276 | 20/37 |
+| BTC | 2020 | LAST-RANKMAG | 57.362 | 0.000 | -1.190 | 0.000 | 0/0 |
+| BTC | 2020 | COUNT-RANKMAG | 50.612 | -10.369 | -9.329 | -10.369 | 106/157 |
+| BTC | 2020 | PEER-RANKMAG | 57.365 | -1.952 | -1.548 | -1.952 | 36/43 |
+| BTC | 2020 | LAST-EVENTMED | 57.362 | 0.000 | -1.190 | 0.000 | 0/0 |
+| BTC | 2020 | COUNT-EVENTMED | 49.144 | -11.744 | -10.696 | -11.744 | 123/181 |
+| BTC | 2020 | PEER-EVENTMED | 57.901 | -2.115 | -1.235 | -2.115 | 49/41 |
+| ETH | 2019 | LAST | 56.510 | 0.000 | -0.270 | 0.528 | 0/0 |
+| ETH | 2019 | COUNT8 | 51.904 | -9.641 | 0.000 | -5.959 | 29/47 |
+| ETH | 2019 | PEERCOUNT | 52.652 | -7.129 | -4.736 | 0.000 | 29/41 |
+| ETH | 2019 | LAST-MEAN | 50.000 | -9.730 | -6.055 | -5.953 | 86/103 |
+| ETH | 2019 | COUNT-MEAN | 52.034 | -10.161 | -5.454 | -5.428 | 103/118 |
+| ETH | 2019 | PEER-MEAN | 52.652 | -7.129 | -4.736 | 0.000 | 29/41 |
+| ETH | 2019 | LAST-CLIP | 50.000 | -9.730 | -6.055 | -5.953 | 86/103 |
+| ETH | 2019 | COUNT-CLIP | 52.034 | -10.161 | -5.454 | -5.428 | 103/118 |
+| ETH | 2019 | PEER-CLIP | 52.652 | -7.129 | -4.736 | 0.000 | 29/41 |
+| ETH | 2019 | LAST-RANKMAG | 56.510 | 0.000 | -0.270 | 0.528 | 0/0 |
+| ETH | 2019 | COUNT-RANKMAG | 53.044 | -8.539 | -3.717 | -4.377 | 87/97 |
+| ETH | 2019 | PEER-RANKMAG | 52.652 | -7.129 | -4.736 | 0.000 | 29/41 |
+| ETH | 2019 | LAST-EVENTMED | 50.000 | -9.730 | -6.055 | -5.953 | 86/103 |
+| ETH | 2019 | COUNT-EVENTMED | 52.172 | -10.877 | -3.884 | -6.567 | 104/117 |
+| ETH | 2019 | PEER-EVENTMED | 45.232 | -16.242 | -13.536 | -10.587 | 69/112 |
+| ETH | 2020 | LAST | 55.271 | 0.000 | 0.643 | -4.131 | 0/0 |
+| ETH | 2020 | COUNT8 | 51.169 | -7.821 | 0.000 | -10.176 | 100/121 |
+| ETH | 2020 | PEERCOUNT | 57.356 | -0.102 | 2.121 | 0.000 | 67/60 |
+| ETH | 2020 | LAST-MEAN | 50.000 | -8.047 | -3.970 | -9.964 | 129/200 |
+| ETH | 2020 | COUNT-MEAN | 47.740 | -12.285 | -7.030 | -14.794 | 174/229 |
+| ETH | 2020 | PEER-MEAN | 57.356 | -0.102 | 2.121 | 0.000 | 67/60 |
+| ETH | 2020 | LAST-CLIP | 50.000 | -8.047 | -3.970 | -9.964 | 129/200 |
+| ETH | 2020 | COUNT-CLIP | 47.740 | -12.285 | -7.030 | -14.794 | 174/229 |
+| ETH | 2020 | PEER-CLIP | 57.356 | -0.102 | 2.121 | 0.000 | 67/60 |
+| ETH | 2020 | LAST-RANKMAG | 55.271 | 0.000 | 0.643 | -4.131 | 0/0 |
+| ETH | 2020 | COUNT-RANKMAG | 49.881 | -10.008 | -4.231 | -12.329 | 157/201 |
+| ETH | 2020 | PEER-RANKMAG | 57.356 | -0.102 | 2.121 | 0.000 | 67/60 |
+| ETH | 2020 | LAST-EVENTMED | 50.000 | -8.047 | -3.970 | -9.964 | 129/200 |
+| ETH | 2020 | COUNT-EVENTMED | 46.731 | -14.313 | -7.648 | -16.479 | 217/283 |
+| ETH | 2020 | PEER-EVENTMED | 52.151 | -7.133 | -3.063 | -7.830 | 195/199 |
+| XRP | 2019 | LAST | 58.100 | 0.000 | 1.549 | -1.278 | 0/0 |
+| XRP | 2019 | COUNT8 | 53.899 | -6.960 | 0.000 | -6.400 | 42/60 |
+| XRP | 2019 | PEERCOUNT | 56.267 | -4.955 | -1.870 | 0.000 | 42/44 |
+| XRP | 2019 | LAST-MEAN | 58.100 | 0.000 | 1.549 | -1.278 | 0/0 |
+| XRP | 2019 | COUNT-MEAN | 47.541 | -17.227 | -12.138 | -16.051 | 95/130 |
+| XRP | 2019 | PEER-MEAN | 47.700 | -15.809 | -11.730 | -13.670 | 67/108 |
+| XRP | 2019 | LAST-CLIP | 58.100 | 0.000 | 1.549 | -1.278 | 0/0 |
+| XRP | 2019 | COUNT-CLIP | 46.335 | -18.534 | -13.612 | -17.763 | 97/137 |
+| XRP | 2019 | PEER-CLIP | 56.893 | -4.291 | -1.218 | -1.149 | 32/32 |
+| XRP | 2019 | LAST-RANKMAG | 58.100 | 0.000 | 1.549 | -1.278 | 0/0 |
+| XRP | 2019 | COUNT-RANKMAG | 48.597 | -15.917 | -10.539 | -15.063 | 89/119 |
+| XRP | 2019 | PEER-RANKMAG | 56.893 | -4.291 | -1.218 | -1.149 | 32/32 |
+| XRP | 2019 | LAST-EVENTMED | 50.000 | -11.907 | -7.310 | -10.909 | 90/106 |
+| XRP | 2019 | COUNT-EVENTMED | 48.771 | -13.308 | -8.597 | -13.304 | 77/100 |
+| XRP | 2019 | PEER-EVENTMED | 56.893 | -4.291 | -1.218 | -1.149 | 32/32 |
+| XRP | 2020 | LAST | 56.684 | 0.000 | 2.415 | -1.261 | 0/0 |
+| XRP | 2020 | COUNT8 | 51.982 | -7.148 | 0.000 | -6.477 | 59/89 |
+| XRP | 2020 | PEERCOUNT | 55.998 | -2.941 | 1.428 | 0.000 | 71/82 |
+| XRP | 2020 | LAST-MEAN | 56.684 | 0.000 | 2.415 | -1.261 | 0/0 |
+| XRP | 2020 | COUNT-MEAN | 47.111 | -14.127 | -8.364 | -12.872 | 157/229 |
+| XRP | 2020 | PEER-MEAN | 50.565 | -10.529 | -5.556 | -8.763 | 164/199 |
+| XRP | 2020 | LAST-CLIP | 56.684 | 0.000 | 2.415 | -1.261 | 0/0 |
+| XRP | 2020 | COUNT-CLIP | 46.630 | -14.581 | -8.797 | -13.326 | 160/235 |
+| XRP | 2020 | PEER-CLIP | 54.404 | -4.131 | -0.241 | -2.819 | 37/59 |
+| XRP | 2020 | LAST-RANKMAG | 56.684 | 0.000 | 2.415 | -1.261 | 0/0 |
+| XRP | 2020 | COUNT-RANKMAG | 47.443 | -13.476 | -7.290 | -12.167 | 126/199 |
+| XRP | 2020 | PEER-RANKMAG | 54.404 | -4.131 | -0.241 | -2.819 | 37/59 |
+| XRP | 2020 | LAST-EVENTMED | 50.000 | -10.299 | -4.978 | -8.865 | 138/206 |
+| XRP | 2020 | COUNT-EVENTMED | 49.314 | -10.678 | -5.135 | -9.372 | 97/164 |
+| XRP | 2020 | PEER-EVENTMED | 54.404 | -4.131 | -0.241 | -2.819 | 37/59 |
+| LTC | 2019 | LAST | 53.709 | 0.000 | -2.146 | -1.186 | 0/0 |
+| LTC | 2019 | COUNT8 | 54.032 | -1.874 | 0.000 | -1.468 | 33/31 |
+| LTC | 2019 | PEERCOUNT | 53.311 | -2.020 | -2.848 | 0.000 | 16/17 |
+| LTC | 2019 | LAST-MEAN | 53.709 | 0.000 | -2.146 | -1.186 | 0/0 |
+| LTC | 2019 | COUNT-MEAN | 51.254 | -7.267 | -6.662 | -6.522 | 59/68 |
+| LTC | 2019 | PEER-MEAN | 54.692 | -2.817 | -2.932 | -1.602 | 53/49 |
+| LTC | 2019 | LAST-CLIP | 53.709 | 0.000 | -2.146 | -1.186 | 0/0 |
+| LTC | 2019 | COUNT-CLIP | 51.494 | -6.968 | -6.102 | -5.720 | 55/63 |
+| LTC | 2019 | PEER-CLIP | 54.692 | -2.817 | -2.932 | -1.602 | 53/49 |
+| LTC | 2019 | LAST-RANKMAG | 53.709 | 0.000 | -2.146 | -1.186 | 0/0 |
+| LTC | 2019 | COUNT-RANKMAG | 51.494 | -6.968 | -6.102 | -5.720 | 55/63 |
+| LTC | 2019 | PEER-RANKMAG | 54.692 | -2.817 | -2.932 | -1.602 | 53/49 |
+| LTC | 2019 | LAST-EVENTMED | 53.709 | 0.000 | -2.146 | -1.186 | 0/0 |
+| LTC | 2019 | COUNT-EVENTMED | 51.156 | -7.614 | -6.411 | -6.461 | 82/92 |
+| LTC | 2019 | PEER-EVENTMED | 54.692 | -2.817 | -2.932 | -1.602 | 53/49 |
+| LTC | 2020 | LAST | 53.245 | 0.000 | -3.696 | -2.439 | 0/0 |
+| LTC | 2020 | COUNT8 | 55.104 | -0.024 | 0.000 | -1.089 | 68/59 |
+| LTC | 2020 | PEERCOUNT | 54.096 | -0.757 | -3.036 | 0.000 | 30/27 |
+| LTC | 2020 | LAST-MEAN | 53.245 | 0.000 | -3.696 | -2.439 | 0/0 |
+| LTC | 2020 | COUNT-MEAN | 53.107 | -2.982 | -3.842 | -3.875 | 113/113 |
+| LTC | 2020 | PEER-MEAN | 50.993 | -5.405 | -7.329 | -5.388 | 89/109 |
+| LTC | 2020 | LAST-CLIP | 53.245 | 0.000 | -3.696 | -2.439 | 0/0 |
+| LTC | 2020 | COUNT-CLIP | 53.184 | -2.977 | -3.801 | -4.047 | 108/108 |
+| LTC | 2020 | PEER-CLIP | 50.993 | -5.405 | -7.329 | -5.388 | 89/109 |
+| LTC | 2020 | LAST-RANKMAG | 53.245 | 0.000 | -3.696 | -2.439 | 0/0 |
+| LTC | 2020 | COUNT-RANKMAG | 53.184 | -2.977 | -3.801 | -4.047 | 108/108 |
+| LTC | 2020 | PEER-RANKMAG | 50.993 | -5.405 | -7.329 | -5.388 | 89/109 |
+| LTC | 2020 | LAST-EVENTMED | 53.245 | 0.000 | -3.696 | -2.439 | 0/0 |
+| LTC | 2020 | COUNT-EVENTMED | 51.480 | -5.136 | -5.854 | -6.197 | 181/185 |
+| LTC | 2020 | PEER-EVENTMED | 50.993 | -5.405 | -7.329 | -5.388 | 89/109 |
+
+## Conclusions
+
+- BTC : PEER-EVENTMED s'améliore descriptivement sur deux fenêtres, 52,285 vs 51,005 (25R20P) puis 57,901 vs 57,362 (49R41P), mais bornes −1,854 et −2,115 contre LAST/PEERCOUNT ; la borne contre COUNT8 est également négative sur monitor. Aucun gain confirmé. LAST pondéré reste LAST sur les deux fenêtres (à la différence du TRAIN long 2012–18 du pilote mono-actif) ; ne pas agréger les preuves comme si les supports TRAIN étaient identiques.
+- ETH : PEER-MEAN/CLIP/RANKMAG reproduisent le score et les changements PEERCOUNT, 57,356 % récent ; LAST-MEAN, CLIP et EVENTMED se réduisent à une décision constante. XRP PEER-MEAN récent 50,565 vs LAST56,684, 164R199P. LTC PEER-MEAN 2019 54,692 vs LAST53,709 (borne −2,817) puis 50,993 vs 53,245. Pas de transport démontré.
+- Aucun des 96 bras pondérés n'a de borne positive contre les trois témoins dans les huit fenêtres. Comparer les erreurs nouvelles réellement corrigées à leurs prévalences de classe, pas seulement la magnitude. Ne pas retuner les quantiles sur les mêmes périodes. Pas de rendement, conseil ni promotion. Réserve fermée ; TWIN non apparié.

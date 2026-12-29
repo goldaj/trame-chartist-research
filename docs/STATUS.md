@@ -4644,3 +4644,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Fonction de perte magnitude J1
 
 - [60 évaluations](../results/experiments/20261229_d1_magnitude_weighted_token_loss/REPORT.md), deux replays,12 témoins/48 bras pondérés. LAST-MEAN inverse 365/365 décisions2017,2018 puis731/731 récentes (42,638 vs57,362, borne−20,933,315R416P), clip même inversion récente. COUNT-MEAN2015 55,427 vs55,274 borne−2,855 ; COUNT-CLIP2017 positif vsCOUNT mais négatif vsLAST. Rangs/événement parfois constants50 %. Aucun gain robuste, direction ≠ amplitude. **494 lots,21 046 évaluations (175 H1,319 autres),3 841 rapports lus,4 533 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Fonction de perte magnitude multi-actifs
+
+- [120 évaluations](../results/experiments/20261229_world_magnitude_weighted_token_loss/REPORT.md), deux replays,16 SHA,188 préfixes,160 TRAIN par actif. BTC PEER-EVENTMED52,285/57,901 vs51,005/57,362 (25R20P,49R41P), bornes−1,854/−2,115 contre LAST/PEER ; pas de gain robuste. ETH moyenne/rang peer reproduisent PEERCOUNT, LAST moyen constant, XRP/LTC échec récent. Aucun des96 bras pondérés positif contre trois témoins ; direction≠magnitude. **495 lots,21 166 évaluations (175 H1,320 autres),3 841 rapports lus,4 533 restant.** Réserve fermée.
