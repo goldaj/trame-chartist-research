@@ -214,3 +214,5 @@
 29 décembre 09 h 00 : [lot 115](batch_115.md), 2 300/6 353 ; 4 053 restant, total 4 321 rapports. 20/20 SHA et tailles. Aucun nouveau backtest.
 
 29 décembre 09 h 11 : [lot 116](batch_116.md), 2 320/6 353 relus, 4 033 restant, aucun écart ni exclusion. Total de cette campagne 4 341 rapports. Pas de nouvelle simulation.
+
+29 décembre 09 h 32 : [lot 117](batch_117.md), 2 340/6 353 relus, 4 013 restant, aucun écart ni exclusion. Total de cette campagne 4 361 rapports. Pas de nouvelle simulation.

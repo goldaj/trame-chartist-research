@@ -4910,3 +4910,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Rang monde après effacement
 
 - [112 scores + 8 oracles](../results/experiments/20261229_world_source_erasure_rank/REPORT.md),16 SHA,6 561 fixtures/184 préfixes, deux replays. 229/440 rang2,77/141 robustes ; rotation change11/34 masques. BTC LAST-ROBUST49,026/56,467 vsLAST51,005/57,362 (9R17D/25R37D, bornes−4,532/−2,410). BTC récent dépasse ROT borne+.311 mais pas LAST ; les 8 armements robustes sont sous LAST. ETH PEERS déjà vu57,646 mais pas transport. **548 lots,27 536 évaluations (190 H1,358 autres),4 341 rapports lus,4 033 restant.** Réserve fermée.
+
+- [Lecture historique 117](../research/glass_ceiling/historical_report_inventory_20261228/batch_117.md) : 20/20 SHA et tailles ; 4 361 rapports lus, 4 013 restant. Intercept reproduit 75,74% des bascules ; permutation globale ridge ≠ contrôle négatif, couverture CFTC/Deribit plafond<60%, unités et éditions. **548 lots,27 536 évaluations inchangés.** Réserve fermée.
