@@ -4588,3 +4588,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Routeurs additifs d'erreurs des experts J1
 
 - [90 évaluations](../results/experiments/20261229_d1_additive_expert_repair/REPORT.md),72/72 parité+18 nouvelles,2 replays. GROUP exact BITS (7 groupes singleton). PROB2015 55,692 vsLAST44,059 borne+5,747 mais vsCOUNT55,274 borne−2,996 ; inverse toutes décisions2016/2018/2019,2018 44,368 vs55,632. 2020/21 exact LAST57,362, BITS51,681 (110R148H,borne−9,427). Régression erreur surtout choix d'orientation, pas réparation fine. **482 lots,19 994 évaluations (172 H1,310 autres),3 761 rapports lus,4 613 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Rotation causale par performance récente J1
+
+- [102 évaluations](../results/experiments/20261229_d1_rolling_expert_regret/REPORT.md), deux replays,36 invariances d'étiquette future, 8 experts figés, fenêtres 30/90/365. SOFT30 2019 54,179 vs LAST48,995 borne+0,154 mais vsCOUNT−0,365. Récent SOFT36555,401 vsLAST57,362 (22R38H borne−3,640), HARD30 retard53,581 contre52,428 immédiat. Gain sur STATIC sans gain robuste commun aux témoins ; pas de promotion. **483 lots,20 096 évaluations (172 H1,311 autres),3 761 rapports lus,4 613 restant.** Réserve fermée.
