@@ -4578,3 +4578,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Couverture d’experts hétérogènes H1
 
 - [24 évaluations](../results/experiments/20261229_h1_diverse_expert_coverage/REPORT.md), deux replays,16 SHA,376 contrôles de préfixe,4 323+4 416 TRAIN disjoints,1 443+1 443 DEV. Six bras exact LAST55,099/56,902 ; oracle79,185/79,877 contre J1 ≈97 %, meilleure paire inclut WEEKDAY ≈50 %. 12 signatures TRAIN/11 DEV,0 inédite. SIGNATURE54,775/56,687, aucun avantage robuste. **480 lots,19 800 évaluations (172 H1,308 autres),3 741 rapports lus,4 633 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Couverture d’experts hétérogènes multi-actifs J1
+
+- [104 évaluations](../results/experiments/20261229_world_diverse_expert_coverage/REPORT.md), deux replays,16 SHA,188 contrôles,160+184 TRAIN. Oracle des 8 propres 91,857–98,356 %, neuvième peer ≤0,794 pp additionnel, BTC zéro. Réel BTC GAPBODY57,488 vsLAST57,362 1R0H borne0, SIGNATURE52,009 (76R111H borne−8,150). LTC CLOSELOCATION2019 56,697 vs53,709 borne+.649, 2020/21 52,013 borne−3,511. Aucun gain transporté. **481 lots,19 904 évaluations (172 H1,309 autres),3 741 rapports lus,4 633 restant.** Réserve fermée.

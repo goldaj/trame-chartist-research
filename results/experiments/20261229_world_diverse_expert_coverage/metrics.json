@@ -1,0 +1,5154 @@
+{
+  "fixtures": 188,
+  "hashes": [
+    [
+      "bbbdafc4ed9c907508658897f0a8952d5a0ded98b2d6b5acd8b79ba49db981fe",
+      "ab042e9d8c852655ec208635db78b672100a3f78df446b8f7de083bac519d9ef",
+      "edaff15361d551c68b0d8b2cea1c60aff6605579378dab01f6456ded3a3c1cee",
+      "ff873b907b8c4d0866bbef1d04482c42eb9f1b55ee03a40b7bb642bca59bbafd"
+    ],
+    [
+      "2aa1f38e2566710a5e97f59df331fd7b1f00d55f59c422cc933b274abe3261e4",
+      "f4ada6dd9ca7b847d8b04ce91bb732572aef10b8bd14974fd3264ca7622488f2",
+      "08e90be96bc438f634979f93f6276078189d080108ab60b11a75519d65cb7014",
+      "7fd57a7236dda65f3d269c718cccd1158f97e48cf2b05efa5468e3c4aa77460c"
+    ],
+    [
+      "949b87768ec6823974f9eb16620488af3ecf25da7cf162ddf44db45ce0acb8b8",
+      "2dfe2c5fe5d91fce673348b5aba060e7c98749866103ab199003ca9c969cc6a2",
+      "a755baeda64476820f8197e69e46f7990bdda4008a48adbc825ac448305dbe56",
+      "ddb9fbfea386da265e129537ff7a6f9449321ac9e0a30dae44d2bde49569ffab"
+    ],
+    [
+      "e303e15323f565abdec36a3fed076f48fdb878e30498360d81b31a06f5d3f011",
+      "00f6e86a6daec6e3677dc9d2a682f9dbbf644615b71e16551bf431c4d6510c38",
+      "ce5bcd7e1f80b2dbc7567999f099527734331ea5995601e66899a89e43f28166",
+      "92c38c83d7b7cab7a5ef95d1efaa606298165d5192efdfc642e52782b570a951"
+    ]
+  ],
+  "trim": [
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2018
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2019
+    },
+    {
+      "asset": "LTC",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2021
+    }
+  ],
+  "windows": [
+    {
+      "asset": "BTC",
+      "baseTrain": 160,
+      "hi": 2020,
+      "lo": 2019,
+      "n": 365,
+      "oracle": 0.9185749489121289,
+      "oracleOwn": 0.9185749489121289,
+      "pairs": [
+        {
+          "a": "LAST",
+          "b": "COUNT8",
+          "discord": 64,
+          "oracle": 0.5798623632648154,
+          "repOverlap": 0,
+          "repUnion": 26
+        },
+        {
+          "a": "LAST",
+          "b": "CLOSELOCATION",
+          "discord": 0,
+          "oracle": 0.5100522899386946,
+          "repOverlap": 0,
+          "repUnion": 0
+        },
+        {
+          "a": "LAST",
+          "b": "GAPBODY",
+          "discord": 0,
+          "oracle": 0.5100522899386946,
+          "repOverlap": 0,
+          "repUnion": 0
+        },
+        {
+          "a": "LAST",
+          "b": "RANGEVOL",
+          "discord": 32,
+          "oracle": 0.5467754537805025,
+          "repOverlap": 0,
+          "repUnion": 13
+        },
+        {
+          "a": "LAST",
+          "b": "TREND20",
+          "discord": 150,
+          "oracle": 0.7341026565692992,
+          "repOverlap": 0,
+          "repUnion": 83
+        },
+        {
+          "a": "LAST",
+          "b": "VOLUMESHIFT",
+          "discord": 152,
+          "oracle": 0.6977100613054454,
+          "repOverlap": 0,
+          "repUnion": 70
+        },
+        {
+          "a": "LAST",
+          "b": "WEEKDAY",
+          "discord": 206,
+          "oracle": 0.7686620988099531,
+          "repOverlap": 0,
+          "repUnion": 95
+        },
+        {
+          "a": "LAST",
+          "b": "PEERCOUNT",
+          "discord": 0,
+          "oracle": 0.5100522899386946,
+          "repOverlap": 0,
+          "repUnion": 0
+        },
+        {
+          "a": "COUNT8",
+          "b": "CLOSELOCATION",
+          "discord": 64,
+          "oracle": 0.5798623632648154,
+          "repOverlap": 0,
+          "repUnion": 26
+        },
+        {
+          "a": "COUNT8",
+          "b": "GAPBODY",
+          "discord": 64,
+          "oracle": 0.5798623632648154,
+          "repOverlap": 0,
+          "repUnion": 26
+        },
+        {
+          "a": "COUNT8",
+          "b": "RANGEVOL",
+          "discord": 94,
+          "oracle": 0.6139259526385383,
+          "repOverlap": 0,
+          "repUnion": 39
+        },
+        {
+          "a": "COUNT8",
+          "b": "TREND20",
+          "discord": 170,
+          "oracle": 0.7434186801298233,
+          "repOverlap": 10,
+          "repUnion": 99
+        },
+        {
+          "a": "COUNT8",
+          "b": "VOLUMESHIFT",
+          "discord": 152,
+          "oracle": 0.6792733501622792,
+          "repOverlap": 12,
+          "repUnion": 84
+        },
+        {
+          "a": "COUNT8",
+          "b": "WEEKDAY",
+          "discord": 198,
+          "oracle": 0.7397523740834235,
+          "repOverlap": 12,
+          "repUnion": 109
+        },
+        {
+          "a": "COUNT8",
+          "b": "PEERCOUNT",
+          "discord": 64,
+          "oracle": 0.5798623632648154,
+          "repOverlap": 0,
+          "repUnion": 26
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "GAPBODY",
+          "discord": 0,
+          "oracle": 0.5100522899386946,
+          "repOverlap": 0,
+          "repUnion": 0
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "RANGEVOL",
+          "discord": 32,
+          "oracle": 0.5467754537805025,
+          "repOverlap": 0,
+          "repUnion": 13
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "TREND20",
+          "discord": 150,
+          "oracle": 0.7341026565692992,
+          "repOverlap": 0,
+          "repUnion": 83
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "VOLUMESHIFT",
+          "discord": 152,
+          "oracle": 0.6977100613054454,
+          "repOverlap": 0,
+          "repUnion": 70
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "WEEKDAY",
+          "discord": 206,
+          "oracle": 0.7686620988099531,
+          "repOverlap": 0,
+          "repUnion": 95
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "PEERCOUNT",
+          "discord": 0,
+          "oracle": 0.5100522899386946,
+          "repOverlap": 0,
+          "repUnion": 0
+        },
+        {
+          "a": "GAPBODY",
+          "b": "RANGEVOL",
+          "discord": 32,
+          "oracle": 0.5467754537805025,
+          "repOverlap": 0,
+          "repUnion": 13
+        },
+        {
+          "a": "GAPBODY",
+          "b": "TREND20",
+          "discord": 150,
+          "oracle": 0.7341026565692992,
+          "repOverlap": 0,
+          "repUnion": 83
+        },
+        {
+          "a": "GAPBODY",
+          "b": "VOLUMESHIFT",
+          "discord": 152,
+          "oracle": 0.6977100613054454,
+          "repOverlap": 0,
+          "repUnion": 70
+        },
+        {
+          "a": "GAPBODY",
+          "b": "WEEKDAY",
+          "discord": 206,
+          "oracle": 0.7686620988099531,
+          "repOverlap": 0,
+          "repUnion": 95
+        },
+        {
+          "a": "GAPBODY",
+          "b": "PEERCOUNT",
+          "discord": 0,
+          "oracle": 0.5100522899386946,
+          "repOverlap": 0,
+          "repUnion": 0
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "TREND20",
+          "discord": 168,
+          "oracle": 0.7515476619786032,
+          "repOverlap": 4,
+          "repUnion": 92
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "VOLUMESHIFT",
+          "discord": 166,
+          "oracle": 0.7101664863565332,
+          "repOverlap": 2,
+          "repUnion": 81
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "WEEKDAY",
+          "discord": 200,
+          "oracle": 0.7538616420242819,
+          "repOverlap": 6,
+          "repUnion": 102
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "PEERCOUNT",
+          "discord": 32,
+          "oracle": 0.5467754537805025,
+          "repOverlap": 0,
+          "repUnion": 13
+        },
+        {
+          "a": "TREND20",
+          "b": "VOLUMESHIFT",
+          "discord": 152,
+          "oracle": 0.7173338141603558,
+          "repOverlap": 40,
+          "repUnion": 113
+        },
+        {
+          "a": "TREND20",
+          "b": "WEEKDAY",
+          "discord": 184,
+          "oracle": 0.757377689626157,
+          "repOverlap": 50,
+          "repUnion": 128
+        },
+        {
+          "a": "TREND20",
+          "b": "PEERCOUNT",
+          "discord": 150,
+          "oracle": 0.7341026565692992,
+          "repOverlap": 0,
+          "repUnion": 83
+        },
+        {
+          "a": "VOLUMESHIFT",
+          "b": "WEEKDAY",
+          "discord": 176,
+          "oracle": 0.7068608005769925,
+          "repOverlap": 43,
+          "repUnion": 122
+        },
+        {
+          "a": "VOLUMESHIFT",
+          "b": "PEERCOUNT",
+          "discord": 152,
+          "oracle": 0.6977100613054454,
+          "repOverlap": 0,
+          "repUnion": 70
+        },
+        {
+          "a": "WEEKDAY",
+          "b": "PEERCOUNT",
+          "discord": 206,
+          "oracle": 0.7686620988099531,
+          "repOverlap": 0,
+          "repUnion": 95
+        }
+      ],
+      "results": [
+        {
+          "ba": 0.5100522899386946,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": 0.03637756941940137,
+            "flips": 64,
+            "harms": 26,
+            "lower": 0.0013999277456647405,
+            "repairs": 38
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.4736747205192932,
+          "name": "COUNT8",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.03637756941940137,
+            "flips": 64,
+            "harms": 38,
+            "lower": -0.06786946782103287,
+            "repairs": 26
+          },
+          "vsPEER": {
+            "delta": -0.03637756941940137,
+            "flips": 64,
+            "harms": 38,
+            "lower": -0.06786946782103287,
+            "repairs": 26
+          }
+        },
+        {
+          "ba": 0.5100522899386946,
+          "name": "CLOSELOCATION",
+          "vsCOUNT": {
+            "delta": 0.03637756941940137,
+            "flips": 64,
+            "harms": 26,
+            "lower": 0.0013999277456647405,
+            "repairs": 38
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5100522899386946,
+          "name": "GAPBODY",
+          "vsCOUNT": {
+            "delta": 0.03637756941940137,
+            "flips": 64,
+            "harms": 26,
+            "lower": 0.0013999277456647405,
+            "repairs": 38
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.49624353888688544,
+          "name": "RANGEVOL",
+          "vsCOUNT": {
+            "delta": 0.022568818367592253,
+            "flips": 94,
+            "harms": 44,
+            "lower": -0.01166707496325331,
+            "repairs": 50
+          },
+          "vsLAST": {
+            "delta": -0.013808751051809107,
+            "flips": 32,
+            "harms": 19,
+            "lower": -0.03333954760129257,
+            "repairs": 13
+          },
+          "vsPEER": {
+            "delta": -0.013808751051809107,
+            "flips": 32,
+            "harms": 19,
+            "lower": -0.03333954760129257,
+            "repairs": 13
+          }
+        },
+        {
+          "ba": 0.5479775213366991,
+          "name": "TREND20",
+          "vsCOUNT": {
+            "delta": 0.07430280081740594,
+            "flips": 170,
+            "harms": 71,
+            "lower": 0.020526315789473684,
+            "repairs": 99
+          },
+          "vsLAST": {
+            "delta": 0.037925231398004564,
+            "flips": 150,
+            "harms": 67,
+            "lower": -0.015789155899046017,
+            "repairs": 83
+          },
+          "vsPEER": {
+            "delta": 0.037925231398004564,
+            "flips": 150,
+            "harms": 67,
+            "lower": -0.015789155899046017,
+            "repairs": 83
+          }
+        },
+        {
+          "ba": 0.46937732900589013,
+          "name": "VOLUMESHIFT",
+          "vsCOUNT": {
+            "delta": -0.004297391513403054,
+            "flips": 152,
+            "harms": 76,
+            "lower": -0.062319624819624816,
+            "repairs": 76
+          },
+          "vsLAST": {
+            "delta": -0.04067496093280443,
+            "flips": 152,
+            "harms": 82,
+            "lower": -0.09040440512727929,
+            "repairs": 70
+          },
+          "vsPEER": {
+            "delta": -0.04067496093280443,
+            "flips": 152,
+            "harms": 82,
+            "lower": -0.09040440512727929,
+            "repairs": 70
+          }
+        },
+        {
+          "ba": 0.4635322755138839,
+          "name": "WEEKDAY",
+          "vsCOUNT": {
+            "delta": -0.010142445005409303,
+            "flips": 198,
+            "harms": 101,
+            "lower": -0.0631305548883017,
+            "repairs": 97
+          },
+          "vsLAST": {
+            "delta": -0.04652001442481067,
+            "flips": 206,
+            "harms": 111,
+            "lower": -0.10787053732419762,
+            "repairs": 95
+          },
+          "vsPEER": {
+            "delta": -0.04652001442481067,
+            "flips": 206,
+            "harms": 111,
+            "lower": -0.10787053732419762,
+            "repairs": 95
+          }
+        },
+        {
+          "ba": 0.5100522899386946,
+          "name": "PEERCOUNT",
+          "vsCOUNT": {
+            "delta": 0.03637756941940137,
+            "flips": 64,
+            "harms": 26,
+            "lower": 0.0013999277456647405,
+            "repairs": 38
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5100522899386946,
+          "name": "VOTE",
+          "vsCOUNT": {
+            "delta": 0.03637756941940137,
+            "flips": 64,
+            "harms": 26,
+            "lower": 0.0013999277456647405,
+            "repairs": 38
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5047331410025244,
+          "name": "MEAN",
+          "vsCOUNT": {
+            "delta": 0.03105842048323116,
+            "flips": 62,
+            "harms": 26,
+            "lower": -0.0036831300567564326,
+            "repairs": 36
+          },
+          "vsLAST": {
+            "delta": -0.005319148936170213,
+            "flips": 2,
+            "harms": 2,
+            "lower": -0.010471204188481676,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": -0.005319148936170213,
+            "flips": 2,
+            "harms": 2,
+            "lower": -0.010471204188481676,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.49624353888688544,
+          "name": "VOTE-CAL",
+          "vsCOUNT": {
+            "delta": 0.022568818367592253,
+            "flips": 84,
+            "harms": 39,
+            "lower": -0.005180180180180183,
+            "repairs": 45
+          },
+          "vsLAST": {
+            "delta": -0.013808751051809107,
+            "flips": 50,
+            "harms": 28,
+            "lower": -0.040302496507319444,
+            "repairs": 22
+          },
+          "vsPEER": {
+            "delta": -0.013808751051809107,
+            "flips": 50,
+            "harms": 28,
+            "lower": -0.040302496507319444,
+            "repairs": 22
+          }
+        },
+        {
+          "ba": 0.46501983411467723,
+          "name": "SIGNATURE",
+          "vsCOUNT": {
+            "delta": -0.008654886404615938,
+            "flips": 108,
+            "harms": 56,
+            "lower": -0.0494205248303609,
+            "repairs": 52
+          },
+          "vsLAST": {
+            "delta": -0.045032455824017305,
+            "flips": 96,
+            "harms": 56,
+            "lower": -0.08664303310701196,
+            "repairs": 40
+          },
+          "vsPEER": {
+            "delta": -0.045032455824017305,
+            "flips": 96,
+            "harms": 56,
+            "lower": -0.08664303310701196,
+            "repairs": 40
+          }
+        }
+      ],
+      "routerTrain": 184,
+      "testSignatures": 35,
+      "trainSignatures": 29,
+      "unseen": 18
+    },
+    {
+      "asset": "BTC",
+      "baseTrain": 160,
+      "hi": 2022,
+      "lo": 2020,
+      "n": 731,
+      "oracle": 0.943678603226342,
+      "oracleOwn": 0.943678603226342,
+      "pairs": [
+        {
+          "a": "LAST",
+          "b": "COUNT8",
+          "discord": 153,
+          "oracle": 0.6698017112589978,
+          "repOverlap": 0,
+          "repUnion": 75
+        },
+        {
+          "a": "LAST",
+          "b": "CLOSELOCATION",
+          "discord": 0,
+          "oracle": 0.573618844975629,
+          "repOverlap": 0,
+          "repUnion": 0
+        },
+        {
+          "a": "LAST",
+          "b": "GAPBODY",
+          "discord": 1,
+          "oracle": 0.5748751263826641,
+          "repOverlap": 0,
+          "repUnion": 1
+        },
+        {
+          "a": "LAST",
+          "b": "RANGEVOL",
+          "discord": 70,
+          "oracle": 0.6111563825131665,
+          "repOverlap": 0,
+          "repUnion": 25
+        },
+        {
+          "a": "LAST",
+          "b": "TREND20",
+          "discord": 326,
+          "oracle": 0.7666598759563583,
+          "repOverlap": 0,
+          "repUnion": 148
+        },
+        {
+          "a": "LAST",
+          "b": "VOLUMESHIFT",
+          "discord": 327,
+          "oracle": 0.776219687023707,
+          "repOverlap": 0,
+          "repUnion": 156
+        },
+        {
+          "a": "LAST",
+          "b": "WEEKDAY",
+          "discord": 382,
+          "oracle": 0.7969049451461512,
+          "repOverlap": 0,
+          "repUnion": 167
+        },
+        {
+          "a": "LAST",
+          "b": "PEERCOUNT",
+          "discord": 0,
+          "oracle": 0.573618844975629,
+          "repOverlap": 0,
+          "repUnion": 0
+        },
+        {
+          "a": "COUNT8",
+          "b": "CLOSELOCATION",
+          "discord": 153,
+          "oracle": 0.6698017112589978,
+          "repOverlap": 0,
+          "repUnion": 75
+        },
+        {
+          "a": "COUNT8",
+          "b": "GAPBODY",
+          "discord": 154,
+          "oracle": 0.6710579926660329,
+          "repOverlap": 0,
+          "repUnion": 76
+        },
+        {
+          "a": "COUNT8",
+          "b": "RANGEVOL",
+          "discord": 201,
+          "oracle": 0.6925392729412829,
+          "repOverlap": 4,
+          "repUnion": 96
+        },
+        {
+          "a": "COUNT8",
+          "b": "TREND20",
+          "discord": 339,
+          "oracle": 0.7655846801575446,
+          "repOverlap": 34,
+          "repUnion": 189
+        },
+        {
+          "a": "COUNT8",
+          "b": "VOLUMESHIFT",
+          "discord": 302,
+          "oracle": 0.7498038239244269,
+          "repOverlap": 44,
+          "repUnion": 187
+        },
+        {
+          "a": "COUNT8",
+          "b": "WEEKDAY",
+          "discord": 355,
+          "oracle": 0.7699684609232348,
+          "repOverlap": 44,
+          "repUnion": 198
+        },
+        {
+          "a": "COUNT8",
+          "b": "PEERCOUNT",
+          "discord": 153,
+          "oracle": 0.6698017112589978,
+          "repOverlap": 0,
+          "repUnion": 75
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "GAPBODY",
+          "discord": 1,
+          "oracle": 0.5748751263826641,
+          "repOverlap": 0,
+          "repUnion": 1
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "RANGEVOL",
+          "discord": 70,
+          "oracle": 0.6111563825131665,
+          "repOverlap": 0,
+          "repUnion": 25
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "TREND20",
+          "discord": 326,
+          "oracle": 0.7666598759563583,
+          "repOverlap": 0,
+          "repUnion": 148
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "VOLUMESHIFT",
+          "discord": 327,
+          "oracle": 0.776219687023707,
+          "repOverlap": 0,
+          "repUnion": 156
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "WEEKDAY",
+          "discord": 382,
+          "oracle": 0.7969049451461512,
+          "repOverlap": 0,
+          "repUnion": 167
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "PEERCOUNT",
+          "discord": 0,
+          "oracle": 0.573618844975629,
+          "repOverlap": 0,
+          "repUnion": 0
+        },
+        {
+          "a": "GAPBODY",
+          "b": "RANGEVOL",
+          "discord": 71,
+          "oracle": 0.6124126639202017,
+          "repOverlap": 0,
+          "repUnion": 26
+        },
+        {
+          "a": "GAPBODY",
+          "b": "TREND20",
+          "discord": 325,
+          "oracle": 0.7666598759563583,
+          "repOverlap": 1,
+          "repUnion": 148
+        },
+        {
+          "a": "GAPBODY",
+          "b": "VOLUMESHIFT",
+          "discord": 326,
+          "oracle": 0.776219687023707,
+          "repOverlap": 1,
+          "repUnion": 156
+        },
+        {
+          "a": "GAPBODY",
+          "b": "WEEKDAY",
+          "discord": 381,
+          "oracle": 0.7969049451461512,
+          "repOverlap": 1,
+          "repUnion": 167
+        },
+        {
+          "a": "GAPBODY",
+          "b": "PEERCOUNT",
+          "discord": 1,
+          "oracle": 0.5748751263826641,
+          "repOverlap": 0,
+          "repUnion": 1
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "TREND20",
+          "discord": 362,
+          "oracle": 0.782104969290899,
+          "repOverlap": 3,
+          "repUnion": 170
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "VOLUMESHIFT",
+          "discord": 349,
+          "oracle": 0.7811542698477372,
+          "repOverlap": 10,
+          "repUnion": 171
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "WEEKDAY",
+          "discord": 384,
+          "oracle": 0.7895219339942958,
+          "repOverlap": 9,
+          "repUnion": 183
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "PEERCOUNT",
+          "discord": 70,
+          "oracle": 0.6111563825131665,
+          "repOverlap": 0,
+          "repUnion": 25
+        },
+        {
+          "a": "TREND20",
+          "b": "VOLUMESHIFT",
+          "discord": 273,
+          "oracle": 0.7062904613155869,
+          "repOverlap": 95,
+          "repUnion": 209
+        },
+        {
+          "a": "TREND20",
+          "b": "WEEKDAY",
+          "discord": 350,
+          "oracle": 0.7437374560490138,
+          "repOverlap": 82,
+          "repUnion": 233
+        },
+        {
+          "a": "TREND20",
+          "b": "PEERCOUNT",
+          "discord": 326,
+          "oracle": 0.7666598759563583,
+          "repOverlap": 0,
+          "repUnion": 148
+        },
+        {
+          "a": "VOLUMESHIFT",
+          "b": "WEEKDAY",
+          "discord": 329,
+          "oracle": 0.7380068510721778,
+          "repOverlap": 92,
+          "repUnion": 231
+        },
+        {
+          "a": "VOLUMESHIFT",
+          "b": "PEERCOUNT",
+          "discord": 327,
+          "oracle": 0.776219687023707,
+          "repOverlap": 0,
+          "repUnion": 156
+        },
+        {
+          "a": "WEEKDAY",
+          "b": "PEERCOUNT",
+          "discord": 382,
+          "oracle": 0.7969049451461512,
+          "repOverlap": 0,
+          "repUnion": 167
+        }
+      ],
+      "results": [
+        {
+          "ba": 0.573618844975629,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": 0.01725594941675343,
+            "flips": 153,
+            "harms": 75,
+            "lower": -0.011900981415112886,
+            "repairs": 78
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5563628955588755,
+          "name": "COUNT8",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.01725594941675343,
+            "flips": 153,
+            "harms": 78,
+            "lower": -0.046501796660325515,
+            "repairs": 75
+          },
+          "vsPEER": {
+            "delta": -0.01725594941675343,
+            "flips": 153,
+            "harms": 78,
+            "lower": -0.046501796660325515,
+            "repairs": 75
+          }
+        },
+        {
+          "ba": 0.573618844975629,
+          "name": "CLOSELOCATION",
+          "vsCOUNT": {
+            "delta": 0.01725594941675343,
+            "flips": 153,
+            "harms": 75,
+            "lower": -0.011900981415112886,
+            "repairs": 78
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5748751263826641,
+          "name": "GAPBODY",
+          "vsCOUNT": {
+            "delta": 0.01851223082378861,
+            "flips": 154,
+            "harms": 75,
+            "lower": -0.011214721529259716,
+            "repairs": 79
+          },
+          "vsLAST": {
+            "delta": 0.001256281407035176,
+            "flips": 1,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 1
+          },
+          "vsPEER": {
+            "delta": 0.001256281407035176,
+            "flips": 1,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 1
+          }
+        },
+        {
+          "ba": 0.5546237191965835,
+          "name": "RANGEVOL",
+          "vsCOUNT": {
+            "delta": -0.0017391763622919415,
+            "flips": 201,
+            "harms": 109,
+            "lower": -0.029879101899827287,
+            "repairs": 92
+          },
+          "vsLAST": {
+            "delta": -0.01899512577904538,
+            "flips": 70,
+            "harms": 45,
+            "lower": -0.03952794561933534,
+            "repairs": 25
+          },
+          "vsPEER": {
+            "delta": -0.01899512577904538,
+            "flips": 70,
+            "harms": 45,
+            "lower": -0.03952794561933534,
+            "repairs": 25
+          }
+        },
+        {
+          "ba": 0.5123892736958063,
+          "name": "TREND20",
+          "vsCOUNT": {
+            "delta": -0.0439736218630691,
+            "flips": 339,
+            "harms": 183,
+            "lower": -0.0894507324077044,
+            "repairs": 156
+          },
+          "vsLAST": {
+            "delta": -0.06122957127982254,
+            "flips": 326,
+            "harms": 178,
+            "lower": -0.10518378173550587,
+            "repairs": 148
+          },
+          "vsPEER": {
+            "delta": -0.06122957127982254,
+            "flips": 326,
+            "harms": 178,
+            "lower": -0.10518378173550587,
+            "repairs": 148
+          }
+        },
+        {
+          "ba": 0.5280456335732717,
+          "name": "VOLUMESHIFT",
+          "vsCOUNT": {
+            "delta": -0.0283172619856037,
+            "flips": 302,
+            "harms": 157,
+            "lower": -0.06352320389663103,
+            "repairs": 145
+          },
+          "vsLAST": {
+            "delta": -0.045573211402357136,
+            "flips": 327,
+            "harms": 171,
+            "lower": -0.0826589813140446,
+            "repairs": 156
+          },
+          "vsPEER": {
+            "delta": -0.045573211402357136,
+            "flips": 327,
+            "harms": 171,
+            "lower": -0.0826589813140446,
+            "repairs": 156
+          }
+        },
+        {
+          "ba": 0.497132811203163,
+          "name": "WEEKDAY",
+          "vsCOUNT": {
+            "delta": -0.05923008435571249,
+            "flips": 355,
+            "harms": 200,
+            "lower": -0.10428430212530142,
+            "repairs": 155
+          },
+          "vsLAST": {
+            "delta": -0.07648603377246593,
+            "flips": 382,
+            "harms": 215,
+            "lower": -0.12554703361154973,
+            "repairs": 167
+          },
+          "vsPEER": {
+            "delta": -0.07648603377246593,
+            "flips": 382,
+            "harms": 215,
+            "lower": -0.12554703361154973,
+            "repairs": 167
+          }
+        },
+        {
+          "ba": 0.573618844975629,
+          "name": "PEERCOUNT",
+          "vsCOUNT": {
+            "delta": 0.01725594941675343,
+            "flips": 153,
+            "harms": 75,
+            "lower": -0.011900981415112886,
+            "repairs": 78
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.573618844975629,
+          "name": "VOTE",
+          "vsCOUNT": {
+            "delta": 0.01725594941675343,
+            "flips": 153,
+            "harms": 75,
+            "lower": -0.011900981415112886,
+            "repairs": 78
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5660509755987143,
+          "name": "MEAN",
+          "vsCOUNT": {
+            "delta": 0.009688080039838828,
+            "flips": 146,
+            "harms": 75,
+            "lower": -0.017320851191818934,
+            "repairs": 71
+          },
+          "vsLAST": {
+            "delta": -0.0075678693769146025,
+            "flips": 23,
+            "harms": 15,
+            "lower": -0.01718809038011033,
+            "repairs": 8
+          },
+          "vsPEER": {
+            "delta": -0.0075678693769146025,
+            "flips": 23,
+            "harms": 15,
+            "lower": -0.01718809038011033,
+            "repairs": 8
+          }
+        },
+        {
+          "ba": 0.5363906620188027,
+          "name": "VOTE-CAL",
+          "vsCOUNT": {
+            "delta": -0.019972233540072742,
+            "flips": 178,
+            "harms": 103,
+            "lower": -0.04983715822161629,
+            "repairs": 75
+          },
+          "vsLAST": {
+            "delta": -0.03722818295682617,
+            "flips": 99,
+            "harms": 65,
+            "lower": -0.06320797123164519,
+            "repairs": 34
+          },
+          "vsPEER": {
+            "delta": -0.03722818295682617,
+            "flips": 99,
+            "harms": 65,
+            "lower": -0.06320797123164519,
+            "repairs": 34
+          }
+        },
+        {
+          "ba": 0.520085412045211,
+          "name": "SIGNATURE",
+          "vsCOUNT": {
+            "delta": -0.036277483513664416,
+            "flips": 218,
+            "harms": 125,
+            "lower": -0.06822110975811423,
+            "repairs": 93
+          },
+          "vsLAST": {
+            "delta": -0.05353343293041785,
+            "flips": 187,
+            "harms": 111,
+            "lower": -0.08150265598271361,
+            "repairs": 76
+          },
+          "vsPEER": {
+            "delta": -0.05353343293041785,
+            "flips": 187,
+            "harms": 111,
+            "lower": -0.08150265598271361,
+            "repairs": 76
+          }
+        }
+      ],
+      "routerTrain": 184,
+      "testSignatures": 41,
+      "trainSignatures": 29,
+      "unseen": 55
+    },
+    {
+      "asset": "ETH",
+      "baseTrain": 160,
+      "hi": 2020,
+      "lo": 2019,
+      "n": 365,
+      "oracle": 0.9778589466089466,
+      "oracleOwn": 0.9699224386724387,
+      "pairs": [
+        {
+          "a": "LAST",
+          "b": "COUNT8",
+          "discord": 76,
+          "oracle": 0.645923520923521,
+          "repOverlap": 0,
+          "repUnion": 29
+        },
+        {
+          "a": "LAST",
+          "b": "CLOSELOCATION",
+          "discord": 70,
+          "oracle": 0.6546416546416547,
+          "repOverlap": 0,
+          "repUnion": 32
+        },
+        {
+          "a": "LAST",
+          "b": "GAPBODY",
+          "discord": 94,
+          "oracle": 0.6658249158249159,
+          "repOverlap": 0,
+          "repUnion": 38
+        },
+        {
+          "a": "LAST",
+          "b": "RANGEVOL",
+          "discord": 81,
+          "oracle": 0.6735660173160173,
+          "repOverlap": 0,
+          "repUnion": 41
+        },
+        {
+          "a": "LAST",
+          "b": "TREND20",
+          "discord": 155,
+          "oracle": 0.7549603174603174,
+          "repOverlap": 0,
+          "repUnion": 68
+        },
+        {
+          "a": "LAST",
+          "b": "VOLUMESHIFT",
+          "discord": 84,
+          "oracle": 0.6565055315055315,
+          "repOverlap": 0,
+          "repUnion": 33
+        },
+        {
+          "a": "LAST",
+          "b": "WEEKDAY",
+          "discord": 189,
+          "oracle": 0.8104256854256854,
+          "repOverlap": 0,
+          "repUnion": 90
+        },
+        {
+          "a": "LAST",
+          "b": "PEERCOUNT",
+          "discord": 70,
+          "oracle": 0.642015392015392,
+          "repOverlap": 0,
+          "repUnion": 29
+        },
+        {
+          "a": "COUNT8",
+          "b": "CLOSELOCATION",
+          "discord": 92,
+          "oracle": 0.6624729437229437,
+          "repOverlap": 8,
+          "repUnion": 53
+        },
+        {
+          "a": "COUNT8",
+          "b": "GAPBODY",
+          "discord": 148,
+          "oracle": 0.7165704665704665,
+          "repOverlap": 4,
+          "repUnion": 63
+        },
+        {
+          "a": "COUNT8",
+          "b": "RANGEVOL",
+          "discord": 141,
+          "oracle": 0.7326388888888888,
+          "repOverlap": 5,
+          "repUnion": 65
+        },
+        {
+          "a": "COUNT8",
+          "b": "TREND20",
+          "discord": 115,
+          "oracle": 0.6774591149591149,
+          "repOverlap": 20,
+          "repUnion": 77
+        },
+        {
+          "a": "COUNT8",
+          "b": "VOLUMESHIFT",
+          "discord": 118,
+          "oracle": 0.6802098364598365,
+          "repOverlap": 6,
+          "repUnion": 56
+        },
+        {
+          "a": "COUNT8",
+          "b": "WEEKDAY",
+          "discord": 191,
+          "oracle": 0.7894570707070707,
+          "repOverlap": 15,
+          "repUnion": 104
+        },
+        {
+          "a": "COUNT8",
+          "b": "PEERCOUNT",
+          "discord": 124,
+          "oracle": 0.6927609427609427,
+          "repOverlap": 3,
+          "repUnion": 55
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "GAPBODY",
+          "discord": 154,
+          "oracle": 0.7419432419432419,
+          "repOverlap": 3,
+          "repUnion": 67
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "RANGEVOL",
+          "discord": 143,
+          "oracle": 0.7525252525252526,
+          "repOverlap": 4,
+          "repUnion": 69
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "TREND20",
+          "discord": 135,
+          "oracle": 0.7219366281866282,
+          "repOverlap": 17,
+          "repUnion": 83
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "VOLUMESHIFT",
+          "discord": 110,
+          "oracle": 0.686477873977874,
+          "repOverlap": 9,
+          "repUnion": 56
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "WEEKDAY",
+          "discord": 193,
+          "oracle": 0.8091480278980279,
+          "repOverlap": 19,
+          "repUnion": 103
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "PEERCOUNT",
+          "discord": 120,
+          "oracle": 0.7047107984607984,
+          "repOverlap": 4,
+          "repUnion": 57
+        },
+        {
+          "a": "GAPBODY",
+          "b": "RANGEVOL",
+          "discord": 97,
+          "oracle": 0.6666215728715729,
+          "repOverlap": 16,
+          "repUnion": 63
+        },
+        {
+          "a": "GAPBODY",
+          "b": "TREND20",
+          "discord": 201,
+          "oracle": 0.7898478835978836,
+          "repOverlap": 10,
+          "repUnion": 96
+        },
+        {
+          "a": "GAPBODY",
+          "b": "VOLUMESHIFT",
+          "discord": 150,
+          "oracle": 0.7184343434343434,
+          "repOverlap": 6,
+          "repUnion": 65
+        },
+        {
+          "a": "GAPBODY",
+          "b": "WEEKDAY",
+          "discord": 185,
+          "oracle": 0.7762445887445888,
+          "repOverlap": 19,
+          "repUnion": 109
+        },
+        {
+          "a": "GAPBODY",
+          "b": "PEERCOUNT",
+          "discord": 104,
+          "oracle": 0.6594666907166907,
+          "repOverlap": 10,
+          "repUnion": 57
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "TREND20",
+          "discord": 208,
+          "oracle": 0.8252164502164503,
+          "repOverlap": 8,
+          "repUnion": 101
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "VOLUMESHIFT",
+          "discord": 125,
+          "oracle": 0.7101070226070225,
+          "repOverlap": 10,
+          "repUnion": 64
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "WEEKDAY",
+          "discord": 180,
+          "oracle": 0.7957401394901396,
+          "repOverlap": 24,
+          "repUnion": 107
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "PEERCOUNT",
+          "discord": 75,
+          "oracle": 0.6456529581529581,
+          "repOverlap": 16,
+          "repUnion": 54
+        },
+        {
+          "a": "TREND20",
+          "b": "VOLUMESHIFT",
+          "discord": 147,
+          "oracle": 0.720959595959596,
+          "repOverlap": 19,
+          "repUnion": 82
+        },
+        {
+          "a": "TREND20",
+          "b": "WEEKDAY",
+          "discord": 208,
+          "oracle": 0.8133567821067822,
+          "repOverlap": 33,
+          "repUnion": 125
+        },
+        {
+          "a": "TREND20",
+          "b": "PEERCOUNT",
+          "discord": 177,
+          "oracle": 0.7662337662337663,
+          "repOverlap": 10,
+          "repUnion": 87
+        },
+        {
+          "a": "VOLUMESHIFT",
+          "b": "WEEKDAY",
+          "discord": 195,
+          "oracle": 0.7939664502164503,
+          "repOverlap": 17,
+          "repUnion": 106
+        },
+        {
+          "a": "VOLUMESHIFT",
+          "b": "PEERCOUNT",
+          "discord": 134,
+          "oracle": 0.7059884559884559,
+          "repOverlap": 4,
+          "repUnion": 58
+        },
+        {
+          "a": "WEEKDAY",
+          "b": "PEERCOUNT",
+          "discord": 187,
+          "oracle": 0.7883898508898509,
+          "repOverlap": 14,
+          "repUnion": 105
+        }
+      ],
+      "results": [
+        {
+          "ba": 0.5651004088504088,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": 0.04605579605579605,
+            "flips": 76,
+            "harms": 29,
+            "lower": -0.002703839452021871,
+            "repairs": 47
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": 0.038585257335257334,
+            "flips": 70,
+            "harms": 29,
+            "lower": 0.005275974025974031,
+            "repairs": 41
+          }
+        },
+        {
+          "ba": 0.5190446127946128,
+          "name": "COUNT8",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.04605579605579605,
+            "flips": 76,
+            "harms": 47,
+            "lower": -0.09640581800697198,
+            "repairs": 29
+          },
+          "vsPEER": {
+            "delta": -0.007470538720538711,
+            "flips": 124,
+            "harms": 65,
+            "lower": -0.05958743694451116,
+            "repairs": 59
+          }
+        },
+        {
+          "ba": 0.5533309283309283,
+          "name": "CLOSELOCATION",
+          "vsCOUNT": {
+            "delta": 0.03428631553631554,
+            "flips": 92,
+            "harms": 40,
+            "lower": -0.013574660633484163,
+            "repairs": 52
+          },
+          "vsLAST": {
+            "delta": -0.011769480519480513,
+            "flips": 70,
+            "harms": 38,
+            "lower": -0.04162410623084781,
+            "repairs": 32
+          },
+          "vsPEER": {
+            "delta": 0.02681577681577682,
+            "flips": 120,
+            "harms": 57,
+            "lower": -0.012493956973652395,
+            "repairs": 63
+          }
+        },
+        {
+          "ba": 0.5073202260702261,
+          "name": "GAPBODY",
+          "vsCOUNT": {
+            "delta": -0.01172438672438672,
+            "flips": 148,
+            "harms": 74,
+            "lower": -0.060869433321198874,
+            "repairs": 74
+          },
+          "vsLAST": {
+            "delta": -0.05778018278018279,
+            "flips": 94,
+            "harms": 56,
+            "lower": -0.08943052802306721,
+            "repairs": 38
+          },
+          "vsPEER": {
+            "delta": -0.019194925444925445,
+            "flips": 104,
+            "harms": 55,
+            "lower": -0.05885357207234272,
+            "repairs": 49
+          }
+        },
+        {
+          "ba": 0.5599296536796536,
+          "name": "RANGEVOL",
+          "vsCOUNT": {
+            "delta": 0.040885040885040885,
+            "flips": 141,
+            "harms": 61,
+            "lower": -0.018061065031854784,
+            "repairs": 80
+          },
+          "vsLAST": {
+            "delta": -0.005170755170755173,
+            "flips": 81,
+            "harms": 40,
+            "lower": -0.03710407239819005,
+            "repairs": 41
+          },
+          "vsPEER": {
+            "delta": 0.03341450216450216,
+            "flips": 75,
+            "harms": 31,
+            "lower": -0.005175422759824275,
+            "repairs": 44
+          }
+        },
+        {
+          "ba": 0.5208934583934584,
+          "name": "TREND20",
+          "vsCOUNT": {
+            "delta": 0.0018488455988455998,
+            "flips": 115,
+            "harms": 58,
+            "lower": -0.04552089034847656,
+            "repairs": 57
+          },
+          "vsLAST": {
+            "delta": -0.044206950456950445,
+            "flips": 155,
+            "harms": 87,
+            "lower": -0.09001501501501502,
+            "repairs": 68
+          },
+          "vsPEER": {
+            "delta": -0.005621693121693111,
+            "flips": 177,
+            "harms": 92,
+            "lower": -0.05128629955416314,
+            "repairs": 85
+          }
+        },
+        {
+          "ba": 0.5180675805675805,
+          "name": "VOLUMESHIFT",
+          "vsCOUNT": {
+            "delta": -0.0009770322270322273,
+            "flips": 118,
+            "harms": 59,
+            "lower": -0.06172839506172839,
+            "repairs": 59
+          },
+          "vsLAST": {
+            "delta": -0.04703282828282828,
+            "flips": 84,
+            "harms": 51,
+            "lower": -0.08189239667429811,
+            "repairs": 33
+          },
+          "vsPEER": {
+            "delta": -0.00844757094757094,
+            "flips": 134,
+            "harms": 70,
+            "lower": -0.057113046634004724,
+            "repairs": 64
+          }
+        },
+        {
+          "ba": 0.5371873496873497,
+          "name": "WEEKDAY",
+          "vsCOUNT": {
+            "delta": 0.01814273689273689,
+            "flips": 191,
+            "harms": 91,
+            "lower": -0.032481203007518805,
+            "repairs": 100
+          },
+          "vsLAST": {
+            "delta": -0.027913059163059167,
+            "flips": 189,
+            "harms": 99,
+            "lower": -0.07134895770574767,
+            "repairs": 90
+          },
+          "vsPEER": {
+            "delta": 0.010672198172198173,
+            "flips": 187,
+            "harms": 92,
+            "lower": -0.037918473025048166,
+            "repairs": 95
+          }
+        },
+        {
+          "ba": 0.5265151515151515,
+          "name": "PEERCOUNT",
+          "vsCOUNT": {
+            "delta": 0.007470538720538711,
+            "flips": 124,
+            "harms": 59,
+            "lower": -0.0473638383474449,
+            "repairs": 65
+          },
+          "vsLAST": {
+            "delta": -0.038585257335257334,
+            "flips": 70,
+            "harms": 41,
+            "lower": -0.07128870948307026,
+            "repairs": 29
+          },
+          "vsPEER": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5478595478595478,
+          "name": "VOTE",
+          "vsCOUNT": {
+            "delta": 0.028814935064935064,
+            "flips": 74,
+            "harms": 31,
+            "lower": -0.01806992076453154,
+            "repairs": 43
+          },
+          "vsLAST": {
+            "delta": -0.01724086099086099,
+            "flips": 16,
+            "harms": 11,
+            "lower": -0.03456741776117605,
+            "repairs": 5
+          },
+          "vsPEER": {
+            "delta": 0.021344396344396346,
+            "flips": 62,
+            "harms": 28,
+            "lower": -0.013138138138138133,
+            "repairs": 34
+          }
+        },
+        {
+          "ba": 0.5283639971139971,
+          "name": "MEAN",
+          "vsCOUNT": {
+            "delta": 0.009319384319384318,
+            "flips": 77,
+            "harms": 36,
+            "lower": -0.03505339157869191,
+            "repairs": 41
+          },
+          "vsLAST": {
+            "delta": -0.036736411736411734,
+            "flips": 45,
+            "harms": 29,
+            "lower": -0.058877465127465126,
+            "repairs": 16
+          },
+          "vsPEER": {
+            "delta": 0.0018488455988455998,
+            "flips": 61,
+            "harms": 31,
+            "lower": -0.029924812030075187,
+            "repairs": 30
+          }
+        },
+        {
+          "ba": 0.5461159211159211,
+          "name": "VOTE-CAL",
+          "vsCOUNT": {
+            "delta": 0.0270713083213083,
+            "flips": 128,
+            "harms": 57,
+            "lower": -0.0234984984984985,
+            "repairs": 71
+          },
+          "vsLAST": {
+            "delta": -0.018984487734487743,
+            "flips": 82,
+            "harms": 43,
+            "lower": -0.044085827623512444,
+            "repairs": 39
+          },
+          "vsPEER": {
+            "delta": 0.019600769600769598,
+            "flips": 58,
+            "harms": 25,
+            "lower": -0.007440476190476192,
+            "repairs": 33
+          }
+        },
+        {
+          "ba": 0.5461159211159211,
+          "name": "SIGNATURE",
+          "vsCOUNT": {
+            "delta": 0.0270713083213083,
+            "flips": 128,
+            "harms": 57,
+            "lower": -0.0234984984984985,
+            "repairs": 71
+          },
+          "vsLAST": {
+            "delta": -0.018984487734487743,
+            "flips": 82,
+            "harms": 43,
+            "lower": -0.044085827623512444,
+            "repairs": 39
+          },
+          "vsPEER": {
+            "delta": 0.019600769600769598,
+            "flips": 58,
+            "harms": 25,
+            "lower": -0.007440476190476192,
+            "repairs": 33
+          }
+        }
+      ],
+      "routerTrain": 184,
+      "testSignatures": 103,
+      "trainSignatures": 80,
+      "unseen": 81
+    },
+    {
+      "asset": "ETH",
+      "baseTrain": 160,
+      "hi": 2022,
+      "lo": 2020,
+      "n": 731,
+      "oracle": 0.9788595018826838,
+      "oracleOwn": 0.9743002313659666,
+      "pairs": [
+        {
+          "a": "LAST",
+          "b": "COUNT8",
+          "discord": 221,
+          "oracle": 0.6842610654932026,
+          "repOverlap": 0,
+          "repUnion": 100
+        },
+        {
+          "a": "LAST",
+          "b": "CLOSELOCATION",
+          "discord": 106,
+          "oracle": 0.6285744529631477,
+          "repOverlap": 0,
+          "repUnion": 59
+        },
+        {
+          "a": "LAST",
+          "b": "GAPBODY",
+          "discord": 185,
+          "oracle": 0.6726322793328192,
+          "repOverlap": 0,
+          "repUnion": 80
+        },
+        {
+          "a": "LAST",
+          "b": "RANGEVOL",
+          "discord": 123,
+          "oracle": 0.6362942128264453,
+          "repOverlap": 0,
+          "repUnion": 55
+        },
+        {
+          "a": "LAST",
+          "b": "TREND20",
+          "discord": 423,
+          "oracle": 0.8140263726957915,
+          "repOverlap": 0,
+          "repUnion": 203
+        },
+        {
+          "a": "LAST",
+          "b": "VOLUMESHIFT",
+          "discord": 166,
+          "oracle": 0.6669880082868334,
+          "repOverlap": 0,
+          "repUnion": 87
+        },
+        {
+          "a": "LAST",
+          "b": "WEEKDAY",
+          "discord": 348,
+          "oracle": 0.7592848825779914,
+          "repOverlap": 0,
+          "repUnion": 151
+        },
+        {
+          "a": "LAST",
+          "b": "PEERCOUNT",
+          "discord": 127,
+          "oracle": 0.6490117800057463,
+          "repOverlap": 0,
+          "repUnion": 67
+        },
+        {
+          "a": "COUNT8",
+          "b": "CLOSELOCATION",
+          "discord": 255,
+          "oracle": 0.7106602247123048,
+          "repOverlap": 20,
+          "repUnion": 139
+        },
+        {
+          "a": "COUNT8",
+          "b": "GAPBODY",
+          "discord": 326,
+          "oracle": 0.7494669509594882,
+          "repOverlap": 18,
+          "repUnion": 162
+        },
+        {
+          "a": "COUNT8",
+          "b": "RANGEVOL",
+          "discord": 306,
+          "oracle": 0.742008044881973,
+          "repOverlap": 8,
+          "repUnion": 147
+        },
+        {
+          "a": "COUNT8",
+          "b": "TREND20",
+          "discord": 332,
+          "oracle": 0.7291959654614466,
+          "repOverlap": 75,
+          "repUnion": 228
+        },
+        {
+          "a": "COUNT8",
+          "b": "VOLUMESHIFT",
+          "discord": 281,
+          "oracle": 0.7254457197296194,
+          "repOverlap": 25,
+          "repUnion": 162
+        },
+        {
+          "a": "COUNT8",
+          "b": "WEEKDAY",
+          "discord": 347,
+          "oracle": 0.7387038969287303,
+          "repOverlap": 53,
+          "repUnion": 198
+        },
+        {
+          "a": "COUNT8",
+          "b": "PEERCOUNT",
+          "discord": 284,
+          "oracle": 0.7385564578324184,
+          "repOverlap": 17,
+          "repUnion": 150
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "GAPBODY",
+          "discord": 265,
+          "oracle": 0.7309501126585916,
+          "repOverlap": 5,
+          "repUnion": 134
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "RANGEVOL",
+          "discord": 213,
+          "oracle": 0.7011069273692329,
+          "repOverlap": 4,
+          "repUnion": 110
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "TREND20",
+          "discord": 385,
+          "oracle": 0.7917857520906109,
+          "repOverlap": 42,
+          "repUnion": 220
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "VOLUMESHIFT",
+          "discord": 218,
+          "oracle": 0.7059610760785737,
+          "repOverlap": 14,
+          "repUnion": 132
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "WEEKDAY",
+          "discord": 354,
+          "oracle": 0.767995130729332,
+          "repOverlap": 28,
+          "repUnion": 182
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "PEERCOUNT",
+          "discord": 189,
+          "oracle": 0.6953076562476372,
+          "repOverlap": 16,
+          "repUnion": 110
+        },
+        {
+          "a": "GAPBODY",
+          "b": "RANGEVOL",
+          "discord": 162,
+          "oracle": 0.6560397102632733,
+          "repOverlap": 34,
+          "repUnion": 101
+        },
+        {
+          "a": "GAPBODY",
+          "b": "TREND20",
+          "discord": 508,
+          "oracle": 0.8651385927505331,
+          "repOverlap": 27,
+          "repUnion": 256
+        },
+        {
+          "a": "GAPBODY",
+          "b": "VOLUMESHIFT",
+          "discord": 291,
+          "oracle": 0.7454596319315278,
+          "repOverlap": 16,
+          "repUnion": 151
+        },
+        {
+          "a": "GAPBODY",
+          "b": "WEEKDAY",
+          "discord": 343,
+          "oracle": 0.7491834142358118,
+          "repOverlap": 42,
+          "repUnion": 189
+        },
+        {
+          "a": "GAPBODY",
+          "b": "PEERCOUNT",
+          "discord": 188,
+          "oracle": 0.6838187482042675,
+          "repOverlap": 31,
+          "repUnion": 116
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "TREND20",
+          "discord": 462,
+          "oracle": 0.8409585809554054,
+          "repOverlap": 16,
+          "repUnion": 242
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "VOLUMESHIFT",
+          "discord": 235,
+          "oracle": 0.7134048601974927,
+          "repOverlap": 13,
+          "repUnion": 129
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "WEEKDAY",
+          "discord": 347,
+          "oracle": 0.7577537842701386,
+          "repOverlap": 29,
+          "repUnion": 177
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "PEERCOUNT",
+          "discord": 140,
+          "oracle": 0.6581189795702339,
+          "repOverlap": 22,
+          "repUnion": 100
+        },
+        {
+          "a": "TREND20",
+          "b": "VOLUMESHIFT",
+          "discord": 357,
+          "oracle": 0.7688495213900104,
+          "repOverlap": 62,
+          "repUnion": 228
+        },
+        {
+          "a": "TREND20",
+          "b": "WEEKDAY",
+          "discord": 393,
+          "oracle": 0.7617951277049404,
+          "repOverlap": 88,
+          "repUnion": 266
+        },
+        {
+          "a": "TREND20",
+          "b": "PEERCOUNT",
+          "discord": 450,
+          "oracle": 0.8448298023560012,
+          "repOverlap": 28,
+          "repUnion": 242
+        },
+        {
+          "a": "VOLUMESHIFT",
+          "b": "WEEKDAY",
+          "discord": 356,
+          "oracle": 0.7650954951685343,
+          "repOverlap": 38,
+          "repUnion": 200
+        },
+        {
+          "a": "VOLUMESHIFT",
+          "b": "PEERCOUNT",
+          "discord": 245,
+          "oracle": 0.7304057221491328,
+          "repOverlap": 17,
+          "repUnion": 137
+        },
+        {
+          "a": "WEEKDAY",
+          "b": "PEERCOUNT",
+          "discord": 349,
+          "oracle": 0.770331473332426,
+          "repOverlap": 29,
+          "repUnion": 189
+        }
+      ],
+      "results": [
+        {
+          "ba": 0.5527075866866277,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": 0.041022093181508866,
+            "flips": 221,
+            "harms": 100,
+            "lower": 0.006430466085638499,
+            "repairs": 121
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": -0.020849400414341662,
+            "flips": 127,
+            "harms": 67,
+            "lower": -0.041310422960725075,
+            "repairs": 60
+          }
+        },
+        {
+          "ba": 0.5116854935051187,
+          "name": "COUNT8",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.041022093181508866,
+            "flips": 221,
+            "harms": 121,
+            "lower": -0.0782089938629753,
+            "repairs": 100
+          },
+          "vsPEER": {
+            "delta": -0.06187149359585052,
+            "flips": 284,
+            "harms": 156,
+            "lower": -0.10176344282516331,
+            "repairs": 128
+          }
+        },
+        {
+          "ba": 0.5604575904671173,
+          "name": "CLOSELOCATION",
+          "vsCOUNT": {
+            "delta": 0.048772096961998516,
+            "flips": 255,
+            "harms": 111,
+            "lower": 0.01517805684472351,
+            "repairs": 144
+          },
+          "vsLAST": {
+            "delta": 0.0077500037804896504,
+            "flips": 106,
+            "harms": 47,
+            "lower": -0.01798906954915675,
+            "repairs": 59
+          },
+          "vsPEER": {
+            "delta": -0.013099396633852012,
+            "flips": 189,
+            "harms": 92,
+            "lower": -0.040763716988868465,
+            "repairs": 97
+          }
+        },
+        {
+          "ba": 0.5403794099411756,
+          "name": "GAPBODY",
+          "vsCOUNT": {
+            "delta": 0.028693916436056788,
+            "flips": 326,
+            "harms": 165,
+            "lower": -0.012316182021318345,
+            "repairs": 161
+          },
+          "vsLAST": {
+            "delta": -0.012328176745452071,
+            "flips": 185,
+            "harms": 105,
+            "lower": -0.03985605038236617,
+            "repairs": 80
+          },
+          "vsPEER": {
+            "delta": -0.03317757715979374,
+            "flips": 188,
+            "harms": 110,
+            "lower": -0.05856553147574819,
+            "repairs": 78
+          }
+        },
+        {
+          "ba": 0.5517170983985846,
+          "name": "RANGEVOL",
+          "vsCOUNT": {
+            "delta": 0.0400316048934658,
+            "flips": 306,
+            "harms": 149,
+            "lower": 0.004632412611583675,
+            "repairs": 157
+          },
+          "vsLAST": {
+            "delta": -0.0009904882880430732,
+            "flips": 123,
+            "harms": 68,
+            "lower": -0.02068424072228764,
+            "repairs": 55
+          },
+          "vsPEER": {
+            "delta": -0.021839888702384732,
+            "flips": 140,
+            "harms": 80,
+            "lower": -0.04264939786412179,
+            "repairs": 60
+          }
+        },
+        {
+          "ba": 0.4934786553554416,
+          "name": "TREND20",
+          "vsCOUNT": {
+            "delta": -0.018206838149677135,
+            "flips": 332,
+            "harms": 164,
+            "lower": -0.04808896061780722,
+            "repairs": 168
+          },
+          "vsLAST": {
+            "delta": -0.05922893133118601,
+            "flips": 423,
+            "harms": 220,
+            "lower": -0.09581072935503315,
+            "repairs": 203
+          },
+          "vsPEER": {
+            "delta": -0.0800783317455277,
+            "flips": 450,
+            "harms": 237,
+            "lower": -0.11588634603410833,
+            "repairs": 213
+          }
+        },
+        {
+          "ba": 0.5529986843896022,
+          "name": "VOLUMESHIFT",
+          "vsCOUNT": {
+            "delta": 0.04131319088448336,
+            "flips": 281,
+            "harms": 126,
+            "lower": 0.004761904761904762,
+            "repairs": 155
+          },
+          "vsLAST": {
+            "delta": 0.0002910977029744882,
+            "flips": 166,
+            "harms": 79,
+            "lower": -0.026475173902614533,
+            "repairs": 87
+          },
+          "vsPEER": {
+            "delta": -0.020558302711367174,
+            "flips": 245,
+            "harms": 122,
+            "lower": -0.047951007326007336,
+            "repairs": 123
+          }
+        },
+        {
+          "ba": 0.4913540201726928,
+          "name": "WEEKDAY",
+          "vsCOUNT": {
+            "delta": -0.020331473332426013,
+            "flips": 347,
+            "harms": 186,
+            "lower": -0.05608304800977391,
+            "repairs": 161
+          },
+          "vsLAST": {
+            "delta": -0.06135356651393488,
+            "flips": 348,
+            "harms": 197,
+            "lower": -0.09953549848942597,
+            "repairs": 151
+          },
+          "vsPEER": {
+            "delta": -0.08220296692827656,
+            "flips": 349,
+            "harms": 201,
+            "lower": -0.12122349622349622,
+            "repairs": 148
+          }
+        },
+        {
+          "ba": 0.5735569871009694,
+          "name": "PEERCOUNT",
+          "vsCOUNT": {
+            "delta": 0.06187149359585052,
+            "flips": 284,
+            "harms": 128,
+            "lower": 0.021214497956228595,
+            "repairs": 156
+          },
+          "vsLAST": {
+            "delta": 0.020849400414341662,
+            "flips": 127,
+            "harms": 60,
+            "lower": -0.0010202993893431989,
+            "repairs": 67
+          },
+          "vsPEER": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5623780792088191,
+          "name": "VOTE",
+          "vsCOUNT": {
+            "delta": 0.05069258570370034,
+            "flips": 219,
+            "harms": 96,
+            "lower": 0.01403790725398766,
+            "repairs": 123
+          },
+          "vsLAST": {
+            "delta": 0.009670492522191473,
+            "flips": 32,
+            "harms": 13,
+            "lower": -0.0030560863894197226,
+            "repairs": 19
+          },
+          "vsPEER": {
+            "delta": -0.011178907892150189,
+            "flips": 119,
+            "harms": 60,
+            "lower": -0.03224267211997273,
+            "repairs": 59
+          }
+        },
+        {
+          "ba": 0.5661056420027522,
+          "name": "MEAN",
+          "vsCOUNT": {
+            "delta": 0.054420148497633415,
+            "flips": 236,
+            "harms": 104,
+            "lower": 0.015984654731457805,
+            "repairs": 132
+          },
+          "vsLAST": {
+            "delta": 0.013398055316124544,
+            "flips": 77,
+            "harms": 35,
+            "lower": -0.005345150532230801,
+            "repairs": 42
+          },
+          "vsPEER": {
+            "delta": -0.00745134509821712,
+            "flips": 106,
+            "harms": 53,
+            "lower": -0.02689628482972136,
+            "repairs": 53
+          }
+        },
+        {
+          "ba": 0.5518494155363003,
+          "name": "VOTE-CAL",
+          "vsCOUNT": {
+            "delta": 0.04016392203118149,
+            "flips": 285,
+            "harms": 140,
+            "lower": 0.010560944431912161,
+            "repairs": 145
+          },
+          "vsLAST": {
+            "delta": -0.0008581711503273942,
+            "flips": 154,
+            "harms": 85,
+            "lower": -0.023624828996226643,
+            "repairs": 69
+          },
+          "vsPEER": {
+            "delta": -0.021707571564669056,
+            "flips": 115,
+            "harms": 69,
+            "lower": -0.04130936675461741,
+            "repairs": 46
+          }
+        },
+        {
+          "ba": 0.5518494155363003,
+          "name": "SIGNATURE",
+          "vsCOUNT": {
+            "delta": 0.04016392203118149,
+            "flips": 285,
+            "harms": 140,
+            "lower": 0.010560944431912161,
+            "repairs": 145
+          },
+          "vsLAST": {
+            "delta": -0.0008581711503273942,
+            "flips": 154,
+            "harms": 85,
+            "lower": -0.023624828996226643,
+            "repairs": 69
+          },
+          "vsPEER": {
+            "delta": -0.021707571564669056,
+            "flips": 115,
+            "harms": 69,
+            "lower": -0.04130936675461741,
+            "repairs": 46
+          }
+        }
+      ],
+      "routerTrain": 184,
+      "testSignatures": 149,
+      "trainSignatures": 80,
+      "unseen": 194
+    },
+    {
+      "asset": "XRP",
+      "baseTrain": 160,
+      "hi": 2020,
+      "lo": 2019,
+      "n": 365,
+      "oracle": 0.9797888386123681,
+      "oracleOwn": 0.9797888386123681,
+      "pairs": [
+        {
+          "a": "LAST",
+          "b": "COUNT8",
+          "discord": 102,
+          "oracle": 0.6992458521870286,
+          "repOverlap": 0,
+          "repUnion": 42
+        },
+        {
+          "a": "LAST",
+          "b": "CLOSELOCATION",
+          "discord": 98,
+          "oracle": 0.7143288084464555,
+          "repOverlap": 0,
+          "repUnion": 52
+        },
+        {
+          "a": "LAST",
+          "b": "GAPBODY",
+          "discord": 3,
+          "oracle": 0.5861236802413273,
+          "repOverlap": 0,
+          "repUnion": 2
+        },
+        {
+          "a": "LAST",
+          "b": "RANGEVOL",
+          "discord": 109,
+          "oracle": 0.7243589743589743,
+          "repOverlap": 0,
+          "repUnion": 54
+        },
+        {
+          "a": "LAST",
+          "b": "TREND20",
+          "discord": 62,
+          "oracle": 0.666289592760181,
+          "repOverlap": 0,
+          "repUnion": 29
+        },
+        {
+          "a": "LAST",
+          "b": "VOLUMESHIFT",
+          "discord": 61,
+          "oracle": 0.6457013574660633,
+          "repOverlap": 0,
+          "repUnion": 22
+        },
+        {
+          "a": "LAST",
+          "b": "WEEKDAY",
+          "discord": 210,
+          "oracle": 0.8365761689291101,
+          "repOverlap": 0,
+          "repUnion": 96
+        },
+        {
+          "a": "LAST",
+          "b": "PEERCOUNT",
+          "discord": 86,
+          "oracle": 0.6898190045248869,
+          "repOverlap": 0,
+          "repUnion": 42
+        },
+        {
+          "a": "COUNT8",
+          "b": "CLOSELOCATION",
+          "discord": 170,
+          "oracle": 0.7911010558069382,
+          "repOverlap": 7,
+          "repUnion": 87
+        },
+        {
+          "a": "COUNT8",
+          "b": "GAPBODY",
+          "discord": 103,
+          "oracle": 0.7018099547511312,
+          "repOverlap": 0,
+          "repUnion": 44
+        },
+        {
+          "a": "COUNT8",
+          "b": "RANGEVOL",
+          "discord": 159,
+          "oracle": 0.7710407239819004,
+          "repOverlap": 12,
+          "repUnion": 84
+        },
+        {
+          "a": "COUNT8",
+          "b": "TREND20",
+          "discord": 112,
+          "oracle": 0.7125942684766214,
+          "repOverlap": 14,
+          "repUnion": 57
+        },
+        {
+          "a": "COUNT8",
+          "b": "VOLUMESHIFT",
+          "discord": 113,
+          "oracle": 0.696078431372549,
+          "repOverlap": 10,
+          "repUnion": 54
+        },
+        {
+          "a": "COUNT8",
+          "b": "WEEKDAY",
+          "discord": 202,
+          "oracle": 0.8021116138763198,
+          "repOverlap": 26,
+          "repUnion": 112
+        },
+        {
+          "a": "COUNT8",
+          "b": "PEERCOUNT",
+          "discord": 156,
+          "oracle": 0.7644042232277526,
+          "repOverlap": 7,
+          "repUnion": 77
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "GAPBODY",
+          "discord": 97,
+          "oracle": 0.7143288084464555,
+          "repOverlap": 2,
+          "repUnion": 52
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "RANGEVOL",
+          "discord": 121,
+          "oracle": 0.7406485671191554,
+          "repOverlap": 25,
+          "repUnion": 81
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "TREND20",
+          "discord": 160,
+          "oracle": 0.7996229260935144,
+          "repOverlap": 0,
+          "repUnion": 81
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "VOLUMESHIFT",
+          "discord": 159,
+          "oracle": 0.7790346907993967,
+          "repOverlap": 0,
+          "repUnion": 74
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "WEEKDAY",
+          "discord": 170,
+          "oracle": 0.7812971342383107,
+          "repOverlap": 38,
+          "repUnion": 110
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "PEERCOUNT",
+          "discord": 84,
+          "oracle": 0.6866515837104072,
+          "repOverlap": 28,
+          "repUnion": 66
+        },
+        {
+          "a": "GAPBODY",
+          "b": "RANGEVOL",
+          "discord": 110,
+          "oracle": 0.7269230769230769,
+          "repOverlap": 1,
+          "repUnion": 55
+        },
+        {
+          "a": "GAPBODY",
+          "b": "TREND20",
+          "discord": 65,
+          "oracle": 0.6714177978883862,
+          "repOverlap": 0,
+          "repUnion": 31
+        },
+        {
+          "a": "GAPBODY",
+          "b": "VOLUMESHIFT",
+          "discord": 64,
+          "oracle": 0.6508295625942685,
+          "repOverlap": 0,
+          "repUnion": 24
+        },
+        {
+          "a": "GAPBODY",
+          "b": "WEEKDAY",
+          "discord": 209,
+          "oracle": 0.8365761689291101,
+          "repOverlap": 2,
+          "repUnion": 96
+        },
+        {
+          "a": "GAPBODY",
+          "b": "PEERCOUNT",
+          "discord": 83,
+          "oracle": 0.6872549019607843,
+          "repOverlap": 2,
+          "repUnion": 42
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "TREND20",
+          "discord": 151,
+          "oracle": 0.7828808446455505,
+          "repOverlap": 3,
+          "repUnion": 80
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "VOLUMESHIFT",
+          "discord": 132,
+          "oracle": 0.7365761689291102,
+          "repOverlap": 10,
+          "repUnion": 66
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "WEEKDAY",
+          "discord": 185,
+          "oracle": 0.7964555052790347,
+          "repOverlap": 34,
+          "repUnion": 116
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "PEERCOUNT",
+          "discord": 103,
+          "oracle": 0.707315233785822,
+          "repOverlap": 23,
+          "repUnion": 73
+        },
+        {
+          "a": "TREND20",
+          "b": "VOLUMESHIFT",
+          "discord": 97,
+          "oracle": 0.6965309200603318,
+          "repOverlap": 3,
+          "repUnion": 48
+        },
+        {
+          "a": "TREND20",
+          "b": "WEEKDAY",
+          "discord": 214,
+          "oracle": 0.8418552036199095,
+          "repOverlap": 15,
+          "repUnion": 110
+        },
+        {
+          "a": "TREND20",
+          "b": "PEERCOUNT",
+          "discord": 140,
+          "oracle": 0.7637254901960784,
+          "repOverlap": 3,
+          "repUnion": 68
+        },
+        {
+          "a": "VOLUMESHIFT",
+          "b": "WEEKDAY",
+          "discord": 237,
+          "oracle": 0.8558069381598794,
+          "repOverlap": 5,
+          "repUnion": 113
+        },
+        {
+          "a": "VOLUMESHIFT",
+          "b": "PEERCOUNT",
+          "discord": 141,
+          "oracle": 0.7468325791855204,
+          "repOverlap": 0,
+          "repUnion": 64
+        },
+        {
+          "a": "WEEKDAY",
+          "b": "PEERCOUNT",
+          "discord": 188,
+          "oracle": 0.7967571644042233,
+          "repOverlap": 29,
+          "repUnion": 109
+        }
+      ],
+      "results": [
+        {
+          "ba": 0.5809954751131221,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": 0.04200603318250377,
+            "flips": 102,
+            "harms": 42,
+            "lower": 0.015489278989248609,
+            "repairs": 60
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": 0.01832579185520361,
+            "flips": 86,
+            "harms": 42,
+            "lower": -0.012781954887218047,
+            "repairs": 44
+          }
+        },
+        {
+          "ba": 0.5389894419306184,
+          "name": "COUNT8",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.04200603318250377,
+            "flips": 102,
+            "harms": 60,
+            "lower": -0.06960124909920731,
+            "repairs": 42
+          },
+          "vsPEER": {
+            "delta": -0.02368024132730015,
+            "flips": 156,
+            "harms": 86,
+            "lower": -0.0639959004039308,
+            "repairs": 70
+          }
+        },
+        {
+          "ba": 0.5790346907993967,
+          "name": "CLOSELOCATION",
+          "vsCOUNT": {
+            "delta": 0.040045248868778305,
+            "flips": 170,
+            "harms": 73,
+            "lower": 0.00131962140516928,
+            "repairs": 97
+          },
+          "vsLAST": {
+            "delta": -0.0019607843137254832,
+            "flips": 98,
+            "harms": 46,
+            "lower": -0.03223142977241339,
+            "repairs": 52
+          },
+          "vsPEER": {
+            "delta": 0.016365007541478127,
+            "flips": 84,
+            "harms": 38,
+            "lower": -0.01086236986218933,
+            "repairs": 46
+          }
+        },
+        {
+          "ba": 0.5835595776772247,
+          "name": "GAPBODY",
+          "vsCOUNT": {
+            "delta": 0.044570135746606336,
+            "flips": 103,
+            "harms": 42,
+            "lower": 0.016294227188081933,
+            "repairs": 61
+          },
+          "vsLAST": {
+            "delta": 0.002564102564102564,
+            "flips": 3,
+            "harms": 1,
+            "lower": -0.005319148936170213,
+            "repairs": 2
+          },
+          "vsPEER": {
+            "delta": 0.02088989441930618,
+            "flips": 83,
+            "harms": 40,
+            "lower": -0.009965416818347284,
+            "repairs": 43
+          }
+        },
+        {
+          "ba": 0.5686274509803921,
+          "name": "RANGEVOL",
+          "vsCOUNT": {
+            "delta": 0.02963800904977376,
+            "flips": 159,
+            "harms": 71,
+            "lower": -0.014487031525238406,
+            "repairs": 88
+          },
+          "vsLAST": {
+            "delta": -0.012368024132730027,
+            "flips": 109,
+            "harms": 55,
+            "lower": -0.05610859728506787,
+            "repairs": 54
+          },
+          "vsPEER": {
+            "delta": 0.0059577677224736045,
+            "flips": 103,
+            "harms": 51,
+            "lower": -0.052040079436721426,
+            "repairs": 52
+          }
+        },
+        {
+          "ba": 0.5816742081447963,
+          "name": "TREND20",
+          "vsCOUNT": {
+            "delta": 0.04268476621417798,
+            "flips": 112,
+            "harms": 49,
+            "lower": 0.007681606484001697,
+            "repairs": 63
+          },
+          "vsLAST": {
+            "delta": 0.0006787330316742057,
+            "flips": 62,
+            "harms": 33,
+            "lower": -0.023800937612693834,
+            "repairs": 29
+          },
+          "vsPEER": {
+            "delta": 0.019004524886877816,
+            "flips": 140,
+            "harms": 71,
+            "lower": -0.01714845663890252,
+            "repairs": 69
+          }
+        },
+        {
+          "ba": 0.5457013574660634,
+          "name": "VOLUMESHIFT",
+          "vsCOUNT": {
+            "delta": 0.006711915535444951,
+            "flips": 113,
+            "harms": 56,
+            "lower": -0.028279511038131727,
+            "repairs": 57
+          },
+          "vsLAST": {
+            "delta": -0.03529411764705882,
+            "flips": 61,
+            "harms": 39,
+            "lower": -0.06872618399564506,
+            "repairs": 22
+          },
+          "vsPEER": {
+            "delta": -0.016968325791855227,
+            "flips": 141,
+            "harms": 78,
+            "lower": -0.06669972352446207,
+            "repairs": 63
+          }
+        },
+        {
+          "ba": 0.514102564102564,
+          "name": "WEEKDAY",
+          "vsCOUNT": {
+            "delta": -0.024886877828054293,
+            "flips": 202,
+            "harms": 101,
+            "lower": -0.0830140485312899,
+            "repairs": 101
+          },
+          "vsLAST": {
+            "delta": -0.06689291101055808,
+            "flips": 210,
+            "harms": 114,
+            "lower": -0.12771508312098045,
+            "repairs": 96
+          },
+          "vsPEER": {
+            "delta": -0.04856711915535445,
+            "flips": 188,
+            "harms": 102,
+            "lower": -0.11909922928709056,
+            "repairs": 86
+          }
+        },
+        {
+          "ba": 0.5626696832579186,
+          "name": "PEERCOUNT",
+          "vsCOUNT": {
+            "delta": 0.02368024132730015,
+            "flips": 156,
+            "harms": 70,
+            "lower": -0.01870286576168928,
+            "repairs": 86
+          },
+          "vsLAST": {
+            "delta": -0.01832579185520361,
+            "flips": 86,
+            "harms": 44,
+            "lower": -0.049548872180451134,
+            "repairs": 42
+          },
+          "vsPEER": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5835595776772247,
+          "name": "VOTE",
+          "vsCOUNT": {
+            "delta": 0.044570135746606336,
+            "flips": 101,
+            "harms": 41,
+            "lower": 0.01858404403314584,
+            "repairs": 60
+          },
+          "vsLAST": {
+            "delta": 0.002564102564102564,
+            "flips": 3,
+            "harms": 1,
+            "lower": -0.005877224627224627,
+            "repairs": 2
+          },
+          "vsPEER": {
+            "delta": 0.02088989441930618,
+            "flips": 85,
+            "harms": 41,
+            "lower": -0.009022556390977446,
+            "repairs": 44
+          }
+        },
+        {
+          "ba": 0.5798642533936651,
+          "name": "MEAN",
+          "vsCOUNT": {
+            "delta": 0.04087481146304676,
+            "flips": 106,
+            "harms": 44,
+            "lower": 0.010432484966288035,
+            "repairs": 62
+          },
+          "vsLAST": {
+            "delta": -0.001131221719457013,
+            "flips": 30,
+            "harms": 15,
+            "lower": -0.021020333394394578,
+            "repairs": 15
+          },
+          "vsPEER": {
+            "delta": 0.0171945701357466,
+            "flips": 76,
+            "harms": 37,
+            "lower": -0.014370494655729565,
+            "repairs": 39
+          }
+        },
+        {
+          "ba": 0.5364253393665158,
+          "name": "VOTE-CAL",
+          "vsCOUNT": {
+            "delta": -0.002564102564102569,
+            "flips": 148,
+            "harms": 72,
+            "lower": -0.05461501385709121,
+            "repairs": 76
+          },
+          "vsLAST": {
+            "delta": -0.04457013574660633,
+            "flips": 144,
+            "harms": 79,
+            "lower": -0.08722192078133478,
+            "repairs": 65
+          },
+          "vsPEER": {
+            "delta": -0.02624434389140272,
+            "flips": 142,
+            "harms": 77,
+            "lower": -0.08408939696364846,
+            "repairs": 65
+          }
+        },
+        {
+          "ba": 0.554449472096531,
+          "name": "SIGNATURE",
+          "vsCOUNT": {
+            "delta": 0.01546003016591252,
+            "flips": 140,
+            "harms": 65,
+            "lower": -0.02657413676371022,
+            "repairs": 75
+          },
+          "vsLAST": {
+            "delta": -0.02654600301659125,
+            "flips": 136,
+            "harms": 72,
+            "lower": -0.06686046511627906,
+            "repairs": 64
+          },
+          "vsPEER": {
+            "delta": -0.008220211161387624,
+            "flips": 134,
+            "harms": 70,
+            "lower": -0.06657355679702048,
+            "repairs": 64
+          }
+        }
+      ],
+      "routerTrain": 184,
+      "testSignatures": 67,
+      "trainSignatures": 49,
+      "unseen": 39
+    },
+    {
+      "asset": "XRP",
+      "baseTrain": 160,
+      "hi": 2022,
+      "lo": 2020,
+      "n": 731,
+      "oracle": 0.9422354884733799,
+      "oracleOwn": 0.9367462641736126,
+      "pairs": [
+        {
+          "a": "LAST",
+          "b": "COUNT8",
+          "discord": 148,
+          "oracle": 0.6452654501764661,
+          "repOverlap": 0,
+          "repUnion": 59
+        },
+        {
+          "a": "LAST",
+          "b": "CLOSELOCATION",
+          "discord": 179,
+          "oracle": 0.6740857550499362,
+          "repOverlap": 0,
+          "repUnion": 74
+        },
+        {
+          "a": "LAST",
+          "b": "GAPBODY",
+          "discord": 7,
+          "oracle": 0.5695839903882256,
+          "repOverlap": 0,
+          "repUnion": 2
+        },
+        {
+          "a": "LAST",
+          "b": "RANGEVOL",
+          "discord": 170,
+          "oracle": 0.688462116092213,
+          "repOverlap": 0,
+          "repUnion": 87
+        },
+        {
+          "a": "LAST",
+          "b": "TREND20",
+          "discord": 84,
+          "oracle": 0.6147668393782384,
+          "repOverlap": 0,
+          "repUnion": 37
+        },
+        {
+          "a": "LAST",
+          "b": "VOLUMESHIFT",
+          "discord": 136,
+          "oracle": 0.6536269430051813,
+          "repOverlap": 0,
+          "repUnion": 67
+        },
+        {
+          "a": "LAST",
+          "b": "WEEKDAY",
+          "discord": 352,
+          "oracle": 0.7713524066982054,
+          "repOverlap": 0,
+          "repUnion": 146
+        },
+        {
+          "a": "LAST",
+          "b": "PEERCOUNT",
+          "discord": 153,
+          "oracle": 0.6675827889164226,
+          "repOverlap": 0,
+          "repUnion": 71
+        },
+        {
+          "a": "COUNT8",
+          "b": "CLOSELOCATION",
+          "discord": 289,
+          "oracle": 0.7269767965758054,
+          "repOverlap": 6,
+          "repUnion": 127
+        },
+        {
+          "a": "COUNT8",
+          "b": "GAPBODY",
+          "discord": 147,
+          "oracle": 0.6422129608770744,
+          "repOverlap": 0,
+          "repUnion": 61
+        },
+        {
+          "a": "COUNT8",
+          "b": "RANGEVOL",
+          "discord": 256,
+          "oracle": 0.7244236689945183,
+          "repOverlap": 13,
+          "repUnion": 133
+        },
+        {
+          "a": "COUNT8",
+          "b": "TREND20",
+          "discord": 178,
+          "oracle": 0.6557558008560487,
+          "repOverlap": 11,
+          "repUnion": 85
+        },
+        {
+          "a": "COUNT8",
+          "b": "VOLUMESHIFT",
+          "discord": 212,
+          "oracle": 0.6824960576706465,
+          "repOverlap": 17,
+          "repUnion": 109
+        },
+        {
+          "a": "COUNT8",
+          "b": "WEEKDAY",
+          "discord": 386,
+          "oracle": 0.7713261245025156,
+          "repOverlap": 18,
+          "repUnion": 187
+        },
+        {
+          "a": "COUNT8",
+          "b": "PEERCOUNT",
+          "discord": 257,
+          "oracle": 0.7159720657805813,
+          "repOverlap": 8,
+          "repUnion": 122
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "GAPBODY",
+          "discord": 186,
+          "oracle": 0.6768303671998198,
+          "repOverlap": 0,
+          "repUnion": 76
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "RANGEVOL",
+          "discord": 227,
+          "oracle": 0.7126905459187505,
+          "repOverlap": 26,
+          "repUnion": 135
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "TREND20",
+          "discord": 263,
+          "oracle": 0.7220132161898325,
+          "repOverlap": 0,
+          "repUnion": 111
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "VOLUMESHIFT",
+          "discord": 315,
+          "oracle": 0.7608733198167755,
+          "repOverlap": 0,
+          "repUnion": 141
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "WEEKDAY",
+          "discord": 279,
+          "oracle": 0.7069197266651648,
+          "repOverlap": 55,
+          "repUnion": 165
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "PEERCOUNT",
+          "discord": 152,
+          "oracle": 0.6520913118570248,
+          "repOverlap": 40,
+          "repUnion": 105
+        },
+        {
+          "a": "GAPBODY",
+          "b": "RANGEVOL",
+          "discord": 173,
+          "oracle": 0.6883081775174589,
+          "repOverlap": 1,
+          "repUnion": 88
+        },
+        {
+          "a": "GAPBODY",
+          "b": "TREND20",
+          "discord": 87,
+          "oracle": 0.6147668393782384,
+          "repOverlap": 1,
+          "repUnion": 38
+        },
+        {
+          "a": "GAPBODY",
+          "b": "VOLUMESHIFT",
+          "discord": 143,
+          "oracle": 0.656371555155065,
+          "repOverlap": 0,
+          "repUnion": 69
+        },
+        {
+          "a": "GAPBODY",
+          "b": "WEEKDAY",
+          "discord": 353,
+          "oracle": 0.7699031313358864,
+          "repOverlap": 2,
+          "repUnion": 146
+        },
+        {
+          "a": "GAPBODY",
+          "b": "PEERCOUNT",
+          "discord": 154,
+          "oracle": 0.6659795749793498,
+          "repOverlap": 1,
+          "repUnion": 72
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "TREND20",
+          "discord": 232,
+          "oracle": 0.7210633025456183,
+          "repOverlap": 4,
+          "repUnion": 120
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "VOLUMESHIFT",
+          "discord": 250,
+          "oracle": 0.7365172336111737,
+          "repOverlap": 12,
+          "repUnion": 142
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "WEEKDAY",
+          "discord": 348,
+          "oracle": 0.7733536081700083,
+          "repOverlap": 46,
+          "repUnion": 187
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "PEERCOUNT",
+          "discord": 203,
+          "oracle": 0.7070211008485394,
+          "repOverlap": 29,
+          "repUnion": 129
+        },
+        {
+          "a": "TREND20",
+          "b": "VOLUMESHIFT",
+          "discord": 162,
+          "oracle": 0.6619884358338965,
+          "repOverlap": 16,
+          "repUnion": 88
+        },
+        {
+          "a": "TREND20",
+          "b": "WEEKDAY",
+          "discord": 388,
+          "oracle": 0.7860366448899903,
+          "repOverlap": 10,
+          "repUnion": 173
+        },
+        {
+          "a": "TREND20",
+          "b": "PEERCOUNT",
+          "discord": 225,
+          "oracle": 0.707122475031914,
+          "repOverlap": 2,
+          "repUnion": 106
+        },
+        {
+          "a": "VOLUMESHIFT",
+          "b": "WEEKDAY",
+          "discord": 428,
+          "oracle": 0.8162010963430202,
+          "repOverlap": 10,
+          "repUnion": 203
+        },
+        {
+          "a": "VOLUMESHIFT",
+          "b": "PEERCOUNT",
+          "discord": 265,
+          "oracle": 0.7382105579334686,
+          "repOverlap": 8,
+          "repUnion": 130
+        },
+        {
+          "a": "WEEKDAY",
+          "b": "PEERCOUNT",
+          "discord": 321,
+          "oracle": 0.7466133513554103,
+          "repOverlap": 43,
+          "repUnion": 174
+        }
+      ],
+      "results": [
+        {
+          "ba": 0.566839378238342,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": 0.047018848088908924,
+            "flips": 148,
+            "harms": 59,
+            "lower": 0.02414858348402653,
+            "repairs": 89
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": 0.006859653075016889,
+            "flips": 153,
+            "harms": 71,
+            "lower": -0.012609230031326357,
+            "repairs": 82
+          }
+        },
+        {
+          "ba": 0.5198205301494331,
+          "name": "COUNT8",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.047018848088908924,
+            "flips": 148,
+            "harms": 89,
+            "lower": -0.07148337595907929,
+            "repairs": 59
+          },
+          "vsPEER": {
+            "delta": -0.04015919501389202,
+            "flips": 257,
+            "harms": 138,
+            "lower": -0.06477461178953715,
+            "repairs": 119
+          }
+        },
+        {
+          "ba": 0.5380753923556356,
+          "name": "CLOSELOCATION",
+          "vsCOUNT": {
+            "delta": 0.018254862206202593,
+            "flips": 289,
+            "harms": 145,
+            "lower": -0.009910601408705061,
+            "repairs": 144
+          },
+          "vsLAST": {
+            "delta": -0.02876398588270633,
+            "flips": 179,
+            "harms": 105,
+            "lower": -0.06321412505623031,
+            "repairs": 74
+          },
+          "vsPEER": {
+            "delta": -0.021904332807689414,
+            "flips": 152,
+            "harms": 86,
+            "lower": -0.049001108215772596,
+            "repairs": 66
+          }
+        },
+        {
+          "ba": 0.5623376135766314,
+          "name": "GAPBODY",
+          "vsCOUNT": {
+            "delta": 0.042517083427198316,
+            "flips": 147,
+            "harms": 60,
+            "lower": 0.020144620334039895,
+            "repairs": 87
+          },
+          "vsLAST": {
+            "delta": -0.004501764661710595,
+            "flips": 7,
+            "harms": 5,
+            "lower": -0.010188769844842592,
+            "repairs": 2
+          },
+          "vsPEER": {
+            "delta": 0.0023578884133062944,
+            "flips": 154,
+            "harms": 73,
+            "lower": -0.017263532806347875,
+            "repairs": 81
+          }
+        },
+        {
+          "ba": 0.5771006983554855,
+          "name": "RANGEVOL",
+          "vsCOUNT": {
+            "delta": 0.05728016820605242,
+            "flips": 256,
+            "harms": 111,
+            "lower": 0.02290222382281444,
+            "repairs": 145
+          },
+          "vsLAST": {
+            "delta": 0.0102613201171435,
+            "flips": 170,
+            "harms": 83,
+            "lower": -0.017218870982263438,
+            "repairs": 87
+          },
+          "vsPEER": {
+            "delta": 0.017120973192160396,
+            "flips": 203,
+            "harms": 94,
+            "lower": -0.010399151707945163,
+            "repairs": 109
+          }
+        },
+        {
+          "ba": 0.5466508973492529,
+          "name": "TREND20",
+          "vsCOUNT": {
+            "delta": 0.02683036719981978,
+            "flips": 178,
+            "harms": 79,
+            "lower": -0.000735660283398977,
+            "repairs": 99
+          },
+          "vsLAST": {
+            "delta": -0.020188480889089137,
+            "flips": 84,
+            "harms": 47,
+            "lower": -0.037123735782239424,
+            "repairs": 37
+          },
+          "vsPEER": {
+            "delta": -0.013328827814072242,
+            "flips": 225,
+            "harms": 112,
+            "lower": -0.03540253634580545,
+            "repairs": 113
+          }
+        },
+        {
+          "ba": 0.5536269430051813,
+          "name": "VOLUMESHIFT",
+          "vsCOUNT": {
+            "delta": 0.03380641285574829,
+            "flips": 212,
+            "harms": 92,
+            "lower": -0.00002254215382765934,
+            "repairs": 120
+          },
+          "vsLAST": {
+            "delta": -0.013212435233160624,
+            "flips": 136,
+            "harms": 69,
+            "lower": -0.04190829806142585,
+            "repairs": 67
+          },
+          "vsPEER": {
+            "delta": -0.006352782158143722,
+            "flips": 265,
+            "harms": 128,
+            "lower": -0.037070449951336376,
+            "repairs": 137
+          }
+        },
+        {
+          "ba": 0.4949688368251108,
+          "name": "WEEKDAY",
+          "vsCOUNT": {
+            "delta": -0.0248516933243223,
+            "flips": 386,
+            "harms": 208,
+            "lower": -0.06187421894996763,
+            "repairs": 178
+          },
+          "vsLAST": {
+            "delta": -0.07187054141323121,
+            "flips": 352,
+            "harms": 206,
+            "lower": -0.11506206730116594,
+            "repairs": 146
+          },
+          "vsPEER": {
+            "delta": -0.0650108883382143,
+            "flips": 321,
+            "harms": 185,
+            "lower": -0.10625842696629213,
+            "repairs": 136
+          }
+        },
+        {
+          "ba": 0.5599797251633251,
+          "name": "PEERCOUNT",
+          "vsCOUNT": {
+            "delta": 0.04015919501389202,
+            "flips": 257,
+            "harms": 119,
+            "lower": 0.014275003748687967,
+            "repairs": 138
+          },
+          "vsLAST": {
+            "delta": -0.006859653075016889,
+            "flips": 153,
+            "harms": 82,
+            "lower": -0.029405132368195558,
+            "repairs": 71
+          },
+          "vsPEER": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.56005481715101,
+          "name": "VOTE",
+          "vsCOUNT": {
+            "delta": 0.040234287001576934,
+            "flips": 143,
+            "harms": 59,
+            "lower": 0.017071924498812778,
+            "repairs": 84
+          },
+          "vsLAST": {
+            "delta": -0.006784561087331982,
+            "flips": 5,
+            "harms": 5,
+            "lower": -0.012185799721210486,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": 0.00007509198768490544,
+            "flips": 150,
+            "harms": 72,
+            "lower": -0.020178665265370474,
+            "repairs": 78
+          }
+        },
+        {
+          "ba": 0.5573102050011264,
+          "name": "MEAN",
+          "vsCOUNT": {
+            "delta": 0.03748967485169333,
+            "flips": 153,
+            "harms": 65,
+            "lower": 0.014223899145068802,
+            "repairs": 88
+          },
+          "vsLAST": {
+            "delta": -0.00952917323721559,
+            "flips": 39,
+            "harms": 23,
+            "lower": -0.024652263097216607,
+            "repairs": 16
+          },
+          "vsPEER": {
+            "delta": -0.0026695201621986936,
+            "flips": 144,
+            "harms": 70,
+            "lower": -0.025494912257039662,
+            "repairs": 74
+          }
+        },
+        {
+          "ba": 0.5255425396110235,
+          "name": "VOTE-CAL",
+          "vsCOUNT": {
+            "delta": 0.00572200946159046,
+            "flips": 336,
+            "harms": 169,
+            "lower": -0.023509268833640545,
+            "repairs": 167
+          },
+          "vsLAST": {
+            "delta": -0.04129683862731846,
+            "flips": 270,
+            "harms": 151,
+            "lower": -0.07255272269436575,
+            "repairs": 119
+          },
+          "vsPEER": {
+            "delta": -0.03443718555230157,
+            "flips": 273,
+            "harms": 147,
+            "lower": -0.06172769740807716,
+            "repairs": 126
+          }
+        },
+        {
+          "ba": 0.5437410828264624,
+          "name": "SIGNATURE",
+          "vsCOUNT": {
+            "delta": 0.02392055267702936,
+            "flips": 305,
+            "harms": 146,
+            "lower": -0.004174593109279222,
+            "repairs": 159
+          },
+          "vsLAST": {
+            "delta": -0.02309829541187955,
+            "flips": 239,
+            "harms": 128,
+            "lower": -0.05238977482410477,
+            "repairs": 111
+          },
+          "vsPEER": {
+            "delta": -0.016238642336862646,
+            "flips": 242,
+            "harms": 124,
+            "lower": -0.04118217054263566,
+            "repairs": 118
+          }
+        }
+      ],
+      "routerTrain": 184,
+      "testSignatures": 77,
+      "trainSignatures": 49,
+      "unseen": 74
+    },
+    {
+      "asset": "LTC",
+      "baseTrain": 160,
+      "hi": 2020,
+      "lo": 2019,
+      "n": 365,
+      "oracle": 0.9862612612612612,
+      "oracleOwn": 0.9835585585585586,
+      "pairs": [
+        {
+          "a": "LAST",
+          "b": "COUNT8",
+          "discord": 64,
+          "oracle": 0.6262762762762762,
+          "repOverlap": 0,
+          "repUnion": 33
+        },
+        {
+          "a": "LAST",
+          "b": "CLOSELOCATION",
+          "discord": 92,
+          "oracle": 0.6777777777777778,
+          "repOverlap": 0,
+          "repUnion": 52
+        },
+        {
+          "a": "LAST",
+          "b": "GAPBODY",
+          "discord": 7,
+          "oracle": 0.5563813813813814,
+          "repOverlap": 0,
+          "repUnion": 7
+        },
+        {
+          "a": "LAST",
+          "b": "RANGEVOL",
+          "discord": 190,
+          "oracle": 0.8027777777777778,
+          "repOverlap": 0,
+          "repUnion": 97
+        },
+        {
+          "a": "LAST",
+          "b": "TREND20",
+          "discord": 90,
+          "oracle": 0.6593093093093093,
+          "repOverlap": 0,
+          "repUnion": 44
+        },
+        {
+          "a": "LAST",
+          "b": "VOLUMESHIFT",
+          "discord": 90,
+          "oracle": 0.6529279279279279,
+          "repOverlap": 0,
+          "repUnion": 42
+        },
+        {
+          "a": "LAST",
+          "b": "WEEKDAY",
+          "discord": 197,
+          "oracle": 0.8031531531531532,
+          "repOverlap": 0,
+          "repUnion": 97
+        },
+        {
+          "a": "LAST",
+          "b": "PEERCOUNT",
+          "discord": 33,
+          "oracle": 0.5803303303303303,
+          "repOverlap": 0,
+          "repUnion": 16
+        },
+        {
+          "a": "COUNT8",
+          "b": "CLOSELOCATION",
+          "discord": 104,
+          "oracle": 0.6963213213213213,
+          "repOverlap": 20,
+          "repUnion": 65
+        },
+        {
+          "a": "COUNT8",
+          "b": "GAPBODY",
+          "discord": 69,
+          "oracle": 0.6428678678678679,
+          "repOverlap": 1,
+          "repUnion": 39
+        },
+        {
+          "a": "COUNT8",
+          "b": "RANGEVOL",
+          "discord": 188,
+          "oracle": 0.8018018018018018,
+          "repOverlap": 19,
+          "repUnion": 111
+        },
+        {
+          "a": "COUNT8",
+          "b": "TREND20",
+          "discord": 150,
+          "oracle": 0.743093093093093,
+          "repOverlap": 0,
+          "repUnion": 77
+        },
+        {
+          "a": "COUNT8",
+          "b": "VOLUMESHIFT",
+          "discord": 146,
+          "oracle": 0.7312312312312312,
+          "repOverlap": 3,
+          "repUnion": 72
+        },
+        {
+          "a": "COUNT8",
+          "b": "WEEKDAY",
+          "discord": 201,
+          "oracle": 0.8105105105105106,
+          "repOverlap": 18,
+          "repUnion": 112
+        },
+        {
+          "a": "COUNT8",
+          "b": "PEERCOUNT",
+          "discord": 75,
+          "oracle": 0.6393393393393394,
+          "repOverlap": 5,
+          "repUnion": 44
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "GAPBODY",
+          "discord": 93,
+          "oracle": 0.6888138138138138,
+          "repOverlap": 3,
+          "repUnion": 56
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "RANGEVOL",
+          "discord": 172,
+          "oracle": 0.7930930930930931,
+          "repOverlap": 31,
+          "repUnion": 118
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "TREND20",
+          "discord": 174,
+          "oracle": 0.789114114114114,
+          "repOverlap": 1,
+          "repUnion": 95
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "VOLUMESHIFT",
+          "discord": 154,
+          "oracle": 0.7552552552552553,
+          "repOverlap": 7,
+          "repUnion": 87
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "WEEKDAY",
+          "discord": 197,
+          "oracle": 0.8181681681681682,
+          "repOverlap": 28,
+          "repUnion": 121
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "PEERCOUNT",
+          "discord": 89,
+          "oracle": 0.6718468468468468,
+          "repOverlap": 11,
+          "repUnion": 57
+        },
+        {
+          "a": "GAPBODY",
+          "b": "RANGEVOL",
+          "discord": 187,
+          "oracle": 0.8082582582582583,
+          "repOverlap": 5,
+          "repUnion": 99
+        },
+        {
+          "a": "GAPBODY",
+          "b": "TREND20",
+          "discord": 93,
+          "oracle": 0.6730480480480481,
+          "repOverlap": 2,
+          "repUnion": 49
+        },
+        {
+          "a": "GAPBODY",
+          "b": "VOLUMESHIFT",
+          "discord": 91,
+          "oracle": 0.6638888888888889,
+          "repOverlap": 3,
+          "repUnion": 46
+        },
+        {
+          "a": "GAPBODY",
+          "b": "WEEKDAY",
+          "discord": 196,
+          "oracle": 0.8114114114114115,
+          "repOverlap": 4,
+          "repUnion": 100
+        },
+        {
+          "a": "GAPBODY",
+          "b": "PEERCOUNT",
+          "discord": 36,
+          "oracle": 0.5942192192192193,
+          "repOverlap": 2,
+          "repUnion": 21
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "TREND20",
+          "discord": 196,
+          "oracle": 0.8099099099099099,
+          "repOverlap": 21,
+          "repUnion": 120
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "VOLUMESHIFT",
+          "discord": 114,
+          "oracle": 0.6911411411411412,
+          "repOverlap": 40,
+          "repUnion": 99
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "WEEKDAY",
+          "discord": 175,
+          "oracle": 0.7786036036036036,
+          "repOverlap": 56,
+          "repUnion": 138
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "PEERCOUNT",
+          "discord": 181,
+          "oracle": 0.7883633633633633,
+          "repOverlap": 9,
+          "repUnion": 104
+        },
+        {
+          "a": "TREND20",
+          "b": "VOLUMESHIFT",
+          "discord": 126,
+          "oracle": 0.7012012012012012,
+          "repOverlap": 13,
+          "repUnion": 73
+        },
+        {
+          "a": "TREND20",
+          "b": "WEEKDAY",
+          "discord": 175,
+          "oracle": 0.7720720720720721,
+          "repOverlap": 26,
+          "repUnion": 115
+        },
+        {
+          "a": "TREND20",
+          "b": "PEERCOUNT",
+          "discord": 123,
+          "oracle": 0.7025525525525526,
+          "repOverlap": 0,
+          "repUnion": 60
+        },
+        {
+          "a": "VOLUMESHIFT",
+          "b": "WEEKDAY",
+          "discord": 167,
+          "oracle": 0.7545795795795796,
+          "repOverlap": 28,
+          "repUnion": 111
+        },
+        {
+          "a": "VOLUMESHIFT",
+          "b": "PEERCOUNT",
+          "discord": 115,
+          "oracle": 0.6851351351351351,
+          "repOverlap": 1,
+          "repUnion": 57
+        },
+        {
+          "a": "WEEKDAY",
+          "b": "PEERCOUNT",
+          "discord": 206,
+          "oracle": 0.8135135135135135,
+          "repOverlap": 6,
+          "repUnion": 107
+        }
+      ],
+      "results": [
+        {
+          "ba": 0.5370870870870871,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": -0.0032282282282282276,
+            "flips": 64,
+            "harms": 33,
+            "lower": -0.02146032318135399,
+            "repairs": 31
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": 0.003978978978978975,
+            "flips": 33,
+            "harms": 16,
+            "lower": -0.011863999519432934,
+            "repairs": 17
+          }
+        },
+        {
+          "ba": 0.5403153153153153,
+          "name": "COUNT8",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0.0032282282282282276,
+            "flips": 64,
+            "harms": 31,
+            "lower": -0.018735362997658087,
+            "repairs": 33
+          },
+          "vsPEER": {
+            "delta": 0.00720720720720721,
+            "flips": 75,
+            "harms": 36,
+            "lower": -0.01468375759764097,
+            "repairs": 39
+          }
+        },
+        {
+          "ba": 0.566966966966967,
+          "name": "CLOSELOCATION",
+          "vsCOUNT": {
+            "delta": 0.026651651651651655,
+            "flips": 104,
+            "harms": 47,
+            "lower": 0.0014264264264264234,
+            "repairs": 57
+          },
+          "vsLAST": {
+            "delta": 0.02987987987987989,
+            "flips": 92,
+            "harms": 40,
+            "lower": 0.006485707422531822,
+            "repairs": 52
+          },
+          "vsPEER": {
+            "delta": 0.033858858858858865,
+            "flips": 89,
+            "harms": 38,
+            "lower": 0.007896475109589865,
+            "repairs": 51
+          }
+        },
+        {
+          "ba": 0.5563813813813814,
+          "name": "GAPBODY",
+          "vsCOUNT": {
+            "delta": 0.01606606606606606,
+            "flips": 69,
+            "harms": 32,
+            "lower": -0.00812458701267496,
+            "repairs": 37
+          },
+          "vsLAST": {
+            "delta": 0.019294294294294294,
+            "flips": 7,
+            "harms": 0,
+            "lower": 0.005263157894736842,
+            "repairs": 7
+          },
+          "vsPEER": {
+            "delta": 0.02327327327327327,
+            "flips": 36,
+            "harms": 14,
+            "lower": 0.0023718878414309905,
+            "repairs": 22
+          }
+        },
+        {
+          "ba": 0.5478228228228228,
+          "name": "RANGEVOL",
+          "vsCOUNT": {
+            "delta": 0.007507507507507505,
+            "flips": 188,
+            "harms": 93,
+            "lower": -0.04615059986736601,
+            "repairs": 95
+          },
+          "vsLAST": {
+            "delta": 0.010735735735735736,
+            "flips": 190,
+            "harms": 93,
+            "lower": -0.046691088157578664,
+            "repairs": 97
+          },
+          "vsPEER": {
+            "delta": 0.014714714714714715,
+            "flips": 181,
+            "harms": 88,
+            "lower": -0.04188686043718473,
+            "repairs": 93
+          }
+        },
+        {
+          "ba": 0.534984984984985,
+          "name": "TREND20",
+          "vsCOUNT": {
+            "delta": -0.005330330330330341,
+            "flips": 150,
+            "harms": 77,
+            "lower": -0.035757193488316213,
+            "repairs": 73
+          },
+          "vsLAST": {
+            "delta": -0.002102102102102113,
+            "flips": 90,
+            "harms": 46,
+            "lower": -0.029210241615578794,
+            "repairs": 44
+          },
+          "vsPEER": {
+            "delta": 0.0018768768768768762,
+            "flips": 123,
+            "harms": 62,
+            "lower": -0.028423499577345746,
+            "repairs": 61
+          }
+        },
+        {
+          "ba": 0.5222222222222223,
+          "name": "VOLUMESHIFT",
+          "vsCOUNT": {
+            "delta": -0.018093093093093093,
+            "flips": 146,
+            "harms": 77,
+            "lower": -0.05210405739434498,
+            "repairs": 69
+          },
+          "vsLAST": {
+            "delta": -0.014864864864864866,
+            "flips": 90,
+            "harms": 48,
+            "lower": -0.047436360353854484,
+            "repairs": 42
+          },
+          "vsPEER": {
+            "delta": -0.01088588588588589,
+            "flips": 115,
+            "harms": 60,
+            "lower": -0.044817073170731705,
+            "repairs": 55
+          }
+        },
+        {
+          "ba": 0.5297297297297298,
+          "name": "WEEKDAY",
+          "vsCOUNT": {
+            "delta": -0.010585585585585588,
+            "flips": 201,
+            "harms": 103,
+            "lower": -0.05909473178350452,
+            "repairs": 98
+          },
+          "vsLAST": {
+            "delta": -0.007357357357357361,
+            "flips": 197,
+            "harms": 100,
+            "lower": -0.07078729281767956,
+            "repairs": 97
+          },
+          "vsPEER": {
+            "delta": -0.0033783783783783855,
+            "flips": 206,
+            "harms": 104,
+            "lower": -0.06493506493506493,
+            "repairs": 102
+          }
+        },
+        {
+          "ba": 0.5331081081081082,
+          "name": "PEERCOUNT",
+          "vsCOUNT": {
+            "delta": -0.00720720720720721,
+            "flips": 75,
+            "harms": 39,
+            "lower": -0.028478100846521893,
+            "repairs": 36
+          },
+          "vsLAST": {
+            "delta": -0.003978978978978975,
+            "flips": 33,
+            "harms": 17,
+            "lower": -0.020195195195195192,
+            "repairs": 16
+          },
+          "vsPEER": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5424924924924925,
+          "name": "VOTE",
+          "vsCOUNT": {
+            "delta": 0.002177177177177178,
+            "flips": 64,
+            "harms": 32,
+            "lower": -0.02065817919769397,
+            "repairs": 32
+          },
+          "vsLAST": {
+            "delta": 0.005405405405405406,
+            "flips": 6,
+            "harms": 2,
+            "lower": -0.005917159763313609,
+            "repairs": 4
+          },
+          "vsPEER": {
+            "delta": 0.009384384384384381,
+            "flips": 31,
+            "harms": 14,
+            "lower": -0.007846320346320344,
+            "repairs": 17
+          }
+        },
+        {
+          "ba": 0.5616366366366367,
+          "name": "MEAN",
+          "vsCOUNT": {
+            "delta": 0.02132132132132132,
+            "flips": 67,
+            "harms": 30,
+            "lower": -0.005944874797333827,
+            "repairs": 37
+          },
+          "vsLAST": {
+            "delta": 0.02454954954954955,
+            "flips": 39,
+            "harms": 15,
+            "lower": -0.006264063735328097,
+            "repairs": 24
+          },
+          "vsPEER": {
+            "delta": 0.028528528528528524,
+            "flips": 58,
+            "harms": 24,
+            "lower": -0.007258701330255725,
+            "repairs": 34
+          }
+        },
+        {
+          "ba": 0.5228978978978979,
+          "name": "VOTE-CAL",
+          "vsCOUNT": {
+            "delta": -0.017417417417417425,
+            "flips": 142,
+            "harms": 75,
+            "lower": -0.058703658978384254,
+            "repairs": 67
+          },
+          "vsLAST": {
+            "delta": -0.014189189189189197,
+            "flips": 100,
+            "harms": 53,
+            "lower": -0.06166666666666667,
+            "repairs": 47
+          },
+          "vsPEER": {
+            "delta": -0.010210210210210222,
+            "flips": 123,
+            "harms": 64,
+            "lower": -0.056622375925251794,
+            "repairs": 59
+          }
+        },
+        {
+          "ba": 0.514039039039039,
+          "name": "SIGNATURE",
+          "vsCOUNT": {
+            "delta": -0.026276276276276295,
+            "flips": 159,
+            "harms": 85,
+            "lower": -0.06887218045112782,
+            "repairs": 74
+          },
+          "vsLAST": {
+            "delta": -0.023048048048048053,
+            "flips": 117,
+            "harms": 63,
+            "lower": -0.07087087087087086,
+            "repairs": 54
+          },
+          "vsPEER": {
+            "delta": -0.019069069069069078,
+            "flips": 140,
+            "harms": 74,
+            "lower": -0.06693665817255186,
+            "repairs": 66
+          }
+        }
+      ],
+      "routerTrain": 184,
+      "testSignatures": 65,
+      "trainSignatures": 55,
+      "unseen": 42
+    },
+    {
+      "asset": "LTC",
+      "baseTrain": 160,
+      "hi": 2022,
+      "lo": 2020,
+      "n": 731,
+      "oracle": 0.9685139295637155,
+      "oracleOwn": 0.9656153788390779,
+      "pairs": [
+        {
+          "a": "LAST",
+          "b": "COUNT8",
+          "discord": 127,
+          "oracle": 0.6291582188180521,
+          "repOverlap": 0,
+          "repUnion": 68
+        },
+        {
+          "a": "LAST",
+          "b": "CLOSELOCATION",
+          "discord": 165,
+          "oracle": 0.6389314410152437,
+          "repOverlap": 0,
+          "repUnion": 74
+        },
+        {
+          "a": "LAST",
+          "b": "GAPBODY",
+          "discord": 16,
+          "oracle": 0.5408425321018248,
+          "repOverlap": 0,
+          "repUnion": 6
+        },
+        {
+          "a": "LAST",
+          "b": "RANGEVOL",
+          "discord": 369,
+          "oracle": 0.7634377111962154,
+          "repOverlap": 0,
+          "repUnion": 170
+        },
+        {
+          "a": "LAST",
+          "b": "TREND20",
+          "discord": 210,
+          "oracle": 0.6619884358338965,
+          "repOverlap": 0,
+          "repUnion": 100
+        },
+        {
+          "a": "LAST",
+          "b": "VOLUMESHIFT",
+          "discord": 185,
+          "oracle": 0.6495231658782008,
+          "repOverlap": 0,
+          "repUnion": 88
+        },
+        {
+          "a": "LAST",
+          "b": "WEEKDAY",
+          "discord": 397,
+          "oracle": 0.7882030487347,
+          "repOverlap": 0,
+          "repUnion": 189
+        },
+        {
+          "a": "LAST",
+          "b": "PEERCOUNT",
+          "discord": 57,
+          "oracle": 0.575933017946985,
+          "repOverlap": 0,
+          "repUnion": 30
+        },
+        {
+          "a": "COUNT8",
+          "b": "CLOSELOCATION",
+          "discord": 204,
+          "oracle": 0.6750994968836825,
+          "repOverlap": 23,
+          "repUnion": 119
+        },
+        {
+          "a": "COUNT8",
+          "b": "GAPBODY",
+          "discord": 139,
+          "oracle": 0.6348013816925734,
+          "repOverlap": 1,
+          "repUnion": 73
+        },
+        {
+          "a": "COUNT8",
+          "b": "RANGEVOL",
+          "discord": 372,
+          "oracle": 0.7749042577157017,
+          "repOverlap": 31,
+          "repUnion": 207
+        },
+        {
+          "a": "COUNT8",
+          "b": "TREND20",
+          "discord": 301,
+          "oracle": 0.7339903882255763,
+          "repOverlap": 9,
+          "repUnion": 159
+        },
+        {
+          "a": "COUNT8",
+          "b": "VOLUMESHIFT",
+          "discord": 272,
+          "oracle": 0.7184726289704888,
+          "repOverlap": 10,
+          "repUnion": 146
+        },
+        {
+          "a": "COUNT8",
+          "b": "WEEKDAY",
+          "discord": 398,
+          "oracle": 0.7977585041676053,
+          "repOverlap": 35,
+          "repUnion": 222
+        },
+        {
+          "a": "COUNT8",
+          "b": "PEERCOUNT",
+          "discord": 158,
+          "oracle": 0.6544116542764886,
+          "repOverlap": 9,
+          "repUnion": 89
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "GAPBODY",
+          "discord": 171,
+          "oracle": 0.6402267778028083,
+          "repOverlap": 2,
+          "repUnion": 78
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "RANGEVOL",
+          "discord": 368,
+          "oracle": 0.7567057145002628,
+          "repOverlap": 35,
+          "repUnion": 209
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "TREND20",
+          "discord": 367,
+          "oracle": 0.7631298340467072,
+          "repOverlap": 3,
+          "repUnion": 171
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "VOLUMESHIFT",
+          "discord": 298,
+          "oracle": 0.7203198918675378,
+          "repOverlap": 12,
+          "repUnion": 150
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "WEEKDAY",
+          "discord": 392,
+          "oracle": 0.778880378463618,
+          "repOverlap": 38,
+          "repUnion": 225
+        },
+        {
+          "a": "CLOSELOCATION",
+          "b": "PEERCOUNT",
+          "discord": 164,
+          "oracle": 0.6426897949988736,
+          "repOverlap": 14,
+          "repUnion": 90
+        },
+        {
+          "a": "GAPBODY",
+          "b": "RANGEVOL",
+          "discord": 355,
+          "oracle": 0.7508560486596081,
+          "repOverlap": 6,
+          "repUnion": 170
+        },
+        {
+          "a": "GAPBODY",
+          "b": "TREND20",
+          "discord": 222,
+          "oracle": 0.6676315987084178,
+          "repOverlap": 1,
+          "repUnion": 105
+        },
+        {
+          "a": "GAPBODY",
+          "b": "VOLUMESHIFT",
+          "discord": 191,
+          "oracle": 0.6511263798152738,
+          "repOverlap": 2,
+          "repUnion": 92
+        },
+        {
+          "a": "GAPBODY",
+          "b": "WEEKDAY",
+          "discord": 403,
+          "oracle": 0.7898062626717729,
+          "repOverlap": 3,
+          "repUnion": 192
+        },
+        {
+          "a": "GAPBODY",
+          "b": "PEERCOUNT",
+          "discord": 63,
+          "oracle": 0.5773822933093039,
+          "repOverlap": 3,
+          "repUnion": 33
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "TREND20",
+          "discord": 389,
+          "oracle": 0.7623714049710896,
+          "repOverlap": 46,
+          "repUnion": 224
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "VOLUMESHIFT",
+          "discord": 232,
+          "oracle": 0.6594878726439889,
+          "repOverlap": 73,
+          "repUnion": 185
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "WEEKDAY",
+          "discord": 372,
+          "oracle": 0.7489186753773373,
+          "repOverlap": 87,
+          "repUnion": 272
+        },
+        {
+          "a": "RANGEVOL",
+          "b": "PEERCOUNT",
+          "discord": 346,
+          "oracle": 0.7520237290681084,
+          "repOverlap": 20,
+          "repUnion": 180
+        },
+        {
+          "a": "TREND20",
+          "b": "VOLUMESHIFT",
+          "discord": 281,
+          "oracle": 0.7002966133513554,
+          "repOverlap": 25,
+          "repUnion": 163
+        },
+        {
+          "a": "TREND20",
+          "b": "WEEKDAY",
+          "discord": 345,
+          "oracle": 0.7380416009611774,
+          "repOverlap": 66,
+          "repUnion": 223
+        },
+        {
+          "a": "TREND20",
+          "b": "PEERCOUNT",
+          "discord": 267,
+          "oracle": 0.7054666967034617,
+          "repOverlap": 0,
+          "repUnion": 130
+        },
+        {
+          "a": "VOLUMESHIFT",
+          "b": "WEEKDAY",
+          "discord": 348,
+          "oracle": 0.7443268003304047,
+          "repOverlap": 54,
+          "repUnion": 223
+        },
+        {
+          "a": "VOLUMESHIFT",
+          "b": "PEERCOUNT",
+          "discord": 226,
+          "oracle": 0.6815611624239694,
+          "repOverlap": 7,
+          "repUnion": 111
+        },
+        {
+          "a": "WEEKDAY",
+          "b": "PEERCOUNT",
+          "discord": 394,
+          "oracle": 0.7898963730569948,
+          "repOverlap": 19,
+          "repUnion": 200
+        }
+      ],
+      "results": [
+        {
+          "ba": 0.5324547570774198,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": -0.01858526695201622,
+            "flips": 127,
+            "harms": 68,
+            "lower": -0.03695750965689616,
+            "repairs": 59
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": -0.008504167605316512,
+            "flips": 57,
+            "harms": 30,
+            "lower": -0.024386304909560723,
+            "repairs": 27
+          }
+        },
+        {
+          "ba": 0.5510400240294361,
+          "name": "COUNT8",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0.01858526695201622,
+            "flips": 127,
+            "harms": 59,
+            "lower": -0.00024429110479712995,
+            "repairs": 68
+          },
+          "vsPEER": {
+            "delta": 0.010081099346699707,
+            "flips": 158,
+            "harms": 76,
+            "lower": -0.010885716858789625,
+            "repairs": 82
+          }
+        },
+        {
+          "ba": 0.5201321618983255,
+          "name": "CLOSELOCATION",
+          "vsCOUNT": {
+            "delta": -0.030907862131110613,
+            "flips": 204,
+            "harms": 115,
+            "lower": -0.055727961287607826,
+            "repairs": 89
+          },
+          "vsLAST": {
+            "delta": -0.012322595179094384,
+            "flips": 165,
+            "harms": 91,
+            "lower": -0.03511301344146579,
+            "repairs": 74
+          },
+          "vsPEER": {
+            "delta": -0.020826762784410896,
+            "flips": 164,
+            "harms": 92,
+            "lower": -0.048042744656917886,
+            "repairs": 72
+          }
+        },
+        {
+          "ba": 0.5269655327776526,
+          "name": "GAPBODY",
+          "vsCOUNT": {
+            "delta": -0.024074491251783438,
+            "flips": 139,
+            "harms": 76,
+            "lower": -0.04217999818824169,
+            "repairs": 63
+          },
+          "vsLAST": {
+            "delta": -0.005489224299767215,
+            "flips": 16,
+            "harms": 10,
+            "lower": -0.013334287306632123,
+            "repairs": 6
+          },
+          "vsPEER": {
+            "delta": -0.013993391905083731,
+            "flips": 63,
+            "harms": 35,
+            "lower": -0.03262273901808785,
+            "repairs": 28
+          }
+        },
+        {
+          "ba": 0.48904032439738676,
+          "name": "RANGEVOL",
+          "vsCOUNT": {
+            "delta": -0.061999699632049265,
+            "flips": 372,
+            "harms": 205,
+            "lower": -0.09481105935566972,
+            "repairs": 167
+          },
+          "vsLAST": {
+            "delta": -0.04341443268003304,
+            "flips": 369,
+            "harms": 199,
+            "lower": -0.07465168539325842,
+            "repairs": 170
+          },
+          "vsPEER": {
+            "delta": -0.05191860028534956,
+            "flips": 346,
+            "harms": 189,
+            "lower": -0.08167051451187335,
+            "repairs": 157
+          }
+        },
+        {
+          "ba": 0.502568145978824,
+          "name": "TREND20",
+          "vsCOUNT": {
+            "delta": -0.04847187805061201,
+            "flips": 301,
+            "harms": 160,
+            "lower": -0.07540860698755436,
+            "repairs": 141
+          },
+          "vsLAST": {
+            "delta": -0.029886611098595778,
+            "flips": 210,
+            "harms": 110,
+            "lower": -0.05192220714608775,
+            "repairs": 100
+          },
+          "vsPEER": {
+            "delta": -0.038390778703912304,
+            "flips": 267,
+            "harms": 140,
+            "lower": -0.06510729092317272,
+            "repairs": 127
+          }
+        },
+        {
+          "ba": 0.5130997972516332,
+          "name": "VOLUMESHIFT",
+          "vsCOUNT": {
+            "delta": -0.037940226777802816,
+            "flips": 272,
+            "harms": 145,
+            "lower": -0.06796675191815857,
+            "repairs": 127
+          },
+          "vsLAST": {
+            "delta": -0.01935495982578659,
+            "flips": 185,
+            "harms": 97,
+            "lower": -0.04690431519699813,
+            "repairs": 88
+          },
+          "vsPEER": {
+            "delta": -0.02785912743110311,
+            "flips": 226,
+            "harms": 119,
+            "lower": -0.0564043799337917,
+            "repairs": 107
+          }
+        },
+        {
+          "ba": 0.5007621836750019,
+          "name": "WEEKDAY",
+          "vsCOUNT": {
+            "delta": -0.05027784035443418,
+            "flips": 398,
+            "harms": 213,
+            "lower": -0.09635710736708974,
+            "repairs": 185
+          },
+          "vsLAST": {
+            "delta": -0.03169257340241796,
+            "flips": 397,
+            "harms": 208,
+            "lower": -0.073757122025286,
+            "repairs": 189
+          },
+          "vsPEER": {
+            "delta": -0.040196741007734474,
+            "flips": 394,
+            "harms": 208,
+            "lower": -0.08298437994246034,
+            "repairs": 186
+          }
+        },
+        {
+          "ba": 0.5409589246827363,
+          "name": "PEERCOUNT",
+          "vsCOUNT": {
+            "delta": -0.010081099346699707,
+            "flips": 158,
+            "harms": 82,
+            "lower": -0.030359174751467242,
+            "repairs": 76
+          },
+          "vsLAST": {
+            "delta": 0.008504167605316512,
+            "flips": 57,
+            "harms": 27,
+            "lower": -0.00756821950851802,
+            "repairs": 30
+          },
+          "vsPEER": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5413043478260869,
+          "name": "VOTE",
+          "vsCOUNT": {
+            "delta": -0.0097356762033491,
+            "flips": 119,
+            "harms": 61,
+            "lower": -0.02858527131782946,
+            "repairs": 58
+          },
+          "vsLAST": {
+            "delta": 0.008849590748667117,
+            "flips": 14,
+            "harms": 4,
+            "lower": 0.0005526731333182948,
+            "repairs": 10
+          },
+          "vsPEER": {
+            "delta": 0.00034542314335060664,
+            "flips": 57,
+            "harms": 27,
+            "lower": -0.015388898922400817,
+            "repairs": 30
+          }
+        },
+        {
+          "ba": 0.5285687467147255,
+          "name": "MEAN",
+          "vsCOUNT": {
+            "delta": -0.02247127731471052,
+            "flips": 132,
+            "harms": 72,
+            "lower": -0.04333248323557209,
+            "repairs": 60
+          },
+          "vsLAST": {
+            "delta": -0.0038860103626943004,
+            "flips": 69,
+            "harms": 36,
+            "lower": -0.023239415375797524,
+            "repairs": 33
+          },
+          "vsPEER": {
+            "delta": -0.012390177968010813,
+            "flips": 100,
+            "harms": 53,
+            "lower": -0.033408068363680286,
+            "repairs": 47
+          }
+        },
+        {
+          "ba": 0.5094953818427573,
+          "name": "VOTE-CAL",
+          "vsCOUNT": {
+            "delta": -0.041544642186678665,
+            "flips": 251,
+            "harms": 135,
+            "lower": -0.06798716012084592,
+            "repairs": 116
+          },
+          "vsLAST": {
+            "delta": -0.02295937523466246,
+            "flips": 190,
+            "harms": 100,
+            "lower": -0.047314578005115085,
+            "repairs": 90
+          },
+          "vsPEER": {
+            "delta": -0.03146354283997897,
+            "flips": 219,
+            "harms": 116,
+            "lower": -0.05759520302966546,
+            "repairs": 103
+          }
+        },
+        {
+          "ba": 0.49518284899001275,
+          "name": "SIGNATURE",
+          "vsCOUNT": {
+            "delta": -0.05585717503942331,
+            "flips": 279,
+            "harms": 155,
+            "lower": -0.08481439820022497,
+            "repairs": 124
+          },
+          "vsLAST": {
+            "delta": -0.03727190808740707,
+            "flips": 218,
+            "harms": 120,
+            "lower": -0.0641524864199754,
+            "repairs": 98
+          },
+          "vsPEER": {
+            "delta": -0.045776075692723586,
+            "flips": 247,
+            "harms": 136,
+            "lower": -0.07474308479333605,
+            "repairs": 111
+          }
+        }
+      ],
+      "routerTrain": 184,
+      "testSignatures": 89,
+      "trainSignatures": 55,
+      "unseen": 98
+    }
+  ],
+  "replays": 2
+}
