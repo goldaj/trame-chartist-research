@@ -5464,3 +5464,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Structure des séries terminales J1
 
 - [312 scores/rejeux](../results/experiments/20261229_d1_terminal_run_structure/REPORT.md), 264/264 BA parent, 48 nouveaux, 27 338 fixtures/116 préfixes/deux reprises identiques. Récent RUN48,738, TRANS48,853, RUN-COUNT52,701, meilleur témoin retardé54,966 vs LAST57,362 ;524/464 codes différents rotation/retard,8 vecteurs dans chaque fenêtre. 6/48 bornes positives LAST,0 vs LAST+COUNT,0 nominal≥60. **644 lots,41 115 évaluations/rejeux (218 H1,426 autres),5 201 rapports relus,3 173 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 160
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_160.md),20/20 SHA et tailles ; 5 221 lus,3 153 restant. Union H1 543 réparations parfaites oracle60,009, une manquée sous60 ; seuil brut 42–90 % bascules fictives, recentrage Brier explique tout le gain. Lettre prix-volume : gain surtout volume. UTC LATTICE 101R121D contre83R59D, baisse2,449pt. Puissance conjointe 80% par horizon garantit seulement60%; contrat inverse radié et ordre de réception distincts. **644 lots,41 115 évaluations/rejeux inchangés.** Réserve fermée.
