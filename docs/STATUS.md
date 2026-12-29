@@ -4610,3 +4610,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Magnitude ordinale multi-actifs J1
 
 - [88 évaluations](../results/experiments/20261229_world_magnitude_ordinal/REPORT.md), deux replays,16 SHA,188 préfixes. BTC DOMINANT2019 55,013 vs51,005 borne−.959, récent54,613 vs57,362 borne−6,945 ; PEER-EXTREME exact LAST. XRP récent PEER-EXTREME56,979 vs56,684 borne−1,367. Aucun des 8 nouveaux bras n'a de borne positive contre les trois témoins dans les 8 fenêtres. **487 lots,20 490 évaluations (173 H1,314 autres),3 781 rapports lus,4 593 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Magnitude ordinale H1
+
+- [20 évaluations](../results/experiments/20261229_h1_magnitude_ordinal/REPORT.md), deux replays,16 SHA,376 préfixes,4323 TRAIN/4416 inutilisées,1443+1443 DEV. Six bras exact LAST. DOMINANT55,500/57,610 contre LAST55,099/56,902 (56R50H et62R52H), bornes−.732/−.377 ; vsCOUNT−1,040/−.283. Petit gain descriptif cohérent deux fenêtres, non confirmé. **488 lots,20 510 évaluations (174 H1,314 autres),3 781 rapports lus,4 593 restant.** Réserve fermée.
