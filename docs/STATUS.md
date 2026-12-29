@@ -5256,3 +5256,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 143
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_143.md),20/20 SHA et tailles ; 4 881 lus,3 493 restant. Brut/agrégé mêmes1386 passages, solde perd219 et inverse314/1167 ; 42 cas de budget épuisé résolus par monotonie ; ordre adjacent supprime83,9% de coupes de la fixture ; Brier calibré peut perdre5,2 pp BA, même information de durée témoin TV1,8→20,2%, topologie rare16/13208. Écran de support et certification avant fit, pas de relecture de données marché. **612 lots,34 594 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Triangle des corps J1
+
+- [102 scores](../results/experiments/20261229_d1_body_interval_triangle_grammar/REPORT.md),54/54 BA parent exactes,25 137 fixtures/116 préfixes/deux replays exacts. BTRI2019 54,490 vsLAST48,995 (99R83D,b+.909) vsTRI47,920 b+3,237 mais−.372 COUNT ; récent56,942 vsLAST57,362 (76R85D,b−4,118),374 codes BTRI/TRI différents et155 BPAIR/PAIR,22 codes TRAIN,18 test,0 inconnu récent. BSWAP/BLEGAL exact BTRI, BCENTER=LAST, MASK récent55,900. Aucun transport/60%. **613 lots,34 696 évaluations (209 H1,404 autres),4 881 rapports lus,3 493 restant.** Réserve fermée.
