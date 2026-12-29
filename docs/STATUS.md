@@ -5484,3 +5484,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Transport H1 des séries terminales
 
 - [116 scores/rejeux](../results/experiments/20261229_h1_terminal_run_structure/REPORT.md),84/84 BA parent,32 nouveaux,16 SHA/60 106 fixtures/364 préfixes/deux reprises. TRANS récent57,682 vs LAST57,019 (9R classe0,0D,b+.298 LAST/+.291 COUNT,abs55,357), précédent54,761 (5R7D, b−.567 LAST), pas de transport. Prior légal zéro changement sur5 340 comparaisons corrigées,2/32 b positives LAST+COUNT mais un seul vecteur dupliqué.0≥60. **647 lots,42 239 évaluations/rejeux (219 H1,428 autres),5 241 rapports relus,3 133 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Consensus de réparations entre sous-époques TRAIN
+
+- [396 scores/rejeux valides](../results/experiments/20261229_d1_cross_era_stable_repairs/REPORT.md),360/360 BA parent,36 nouveaux ; une première version avec référence au signe brut invalide et archivée hors compteur. Deux relectures identiques/60 106 fixtures/116 préfixes/12 inclusions de quorum. ERA3-QUORUM3 récent 56,605 contre LAST57,362 (12R7D classe0/5R17D classe1,b−2,099 LAST,+.340 COUNT), 41 bascules ; ANY2 46,625,568 bascules. 5/36 b positives LAST, 0/36 LAST+COUNT,0≥60. **648 lots,42 635 évaluations/rejeux (219 H1,429 autres),5 241 rapports relus,3 133 restant.** Réserve fermée.
