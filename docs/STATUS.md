@@ -4730,3 +4730,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Grammaire relative des sept phases J1
 
 - [60 évaluations](../results/experiments/20261229_d1_phase_relative_grammar/REPORT.md), 18/18 parité, deux replays,78 125 fixtures /185 signatures,116 préfixes. 2019 COUNT28 58,784 vsLAST48,995 borne+2,319 mais vsP7−1,885 ; JOINT0 56,125 borne+0,263 vsLAST/+0,569 vsCOUNT8, mais vsCOUNT28−7,495. Récent EXT0 57,540 (25R23D) vsLAST57,362 borne−1,355, cinq autres témoins positifs ; REL0 54,551, JOINT0 50,078. REL-INVERSE exact. Aucun transport. **512 lots,22 728 évaluations (180 H1,332 autres),3 981 rapports lus,4 393 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Récurrence des pairs sur quatre semaines J1
+
+- [96 évaluations](../results/experiments/20261229_world_peer_weekly_recurrence/REPORT.md), deux replays,16 SHA,507 fixtures/184 préfixes,148 TRAIN/184 inutilisées par actif. BTC PEER7 48,463/52,625, REL7 exactement LAST51,005/57,362. XRP REL7 2019 59,276 vsLAST58,100 (4R0D, six bornes positives dont PEER seulement+0,032 pp) puis56,721 vs56,684 (7R6D, borne−0,862 vsLAST/−1,459 vsPEER). LTC REL7 exact LAST deux fenêtres. Aucun transport. **513 lots,22 824 évaluations (180 H1,333 autres),3 981 rapports lus,4 393 restant.** Réserve fermée.
