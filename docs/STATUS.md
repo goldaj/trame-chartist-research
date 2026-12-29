@@ -5400,3 +5400,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 155
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_155.md), 20/20 SHA et tailles ; 5 121 lus, 3 253 restant. Persistance/reset : 1 vote de lecture vs 36 d'ajustement ; pulsation 4 votes locaux vs 631 conjoints. Ancres larges taux d'erreurs identique dedans/dehors, polygone 8 erreurs propres/an. SEP rang3 pour 4 effets, 72 lignes ≠ 72 annonces ; SPF oracle30j68,179 mais réel54,207 vs CUT55,714. À la dernière minute, 5 s retirées retournent 10/72 signes et groupe ms dominant 16/72, ex post. **634 lots, 38 135 évaluations/rejeux inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Routage en ligne des experts J1
+
+- [270 scores/rejeux](../results/experiments/20261229_d1_online_balanced_expert_regret/REPORT.md),222/222 BA parent,48 nouveaux,26 825 fixtures/116 préfixes/504 contrôles causaux/deux reprises. 25–27 signatures TRAIN/CAL dédoublonnées. Récent LAST57,362, vote égal56,173, CAL figé56,942, EWA immédiat56,532/56,835 ; EWA-97 retard7 57,432 (12R4D classe0/6R15D classe1,b−1,800,abs54,660), WIN-97 54,766.9/48 bornes positives LAST anciennes,0 vsLAST+COUNT,0 score≥60. Retour du vrai token seul n'est pas suffisant pour sélectionner les réparations. **635 lots,38 405 évaluations (215 H1,420 autres),5 121 rapports lus,3 253 restant.** Réserve fermée.
