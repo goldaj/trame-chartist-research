@@ -5172,3 +5172,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 138
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_138.md),20/20 SHA et tailles ; 4 781 lus,3 593 restant. Native oracle73,97 mais meilleure tête53,52, masques63,216 vs votes56,783 ; témoin eulérien préserve transitions ; financement début/fin +28/−20 ; Kraken 9 exécutions appariées, seconde vide≠minute vide ; pause M1 ample sans score ; cycle robuste aucune erreur. **596 lots,31 722 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Rang relatif de marge J1
+
+- [294 scores +48 plafonds](../results/experiments/20261229_d1_cal_relative_rank_margin/REPORT.md),54/54 BA et48/48 oracles parent exacts,3 292 fixtures/116 préfixes/deux replays exacts. Sur6 704 désaccords,2 489 états RANK≠RAW,820 décisions changées dans7/48 paires. RANK LAG7 récent53,885 vs RAW48,279 (borne+2,792) mais exact même témoin retardé, sousLAST57,362. WICK2017 b+.846 vs RAW mais négatif vsLAST/lag. COUNT8 récent55,734, RANGE54,803 au témoin retardé, aucun gain robuste. **597 lots,32 064 évaluations (204 H1,393 autres),4 781 rapports lus,3 593 restant.** Réserve fermée.
