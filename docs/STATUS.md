@@ -5108,3 +5108,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 133
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_133.md), 20/20 SHA et tailles ; 4 681 lus, 3 693 restant. Dénominateurs d'adjudication (2/2 inversions), 104 résultats/52 jours, composantes USDt non indépendantes, 3 dépassements/2 épisodes, garde VIX et lancement. Accès logs USDC/VX/ZEC bloqués, pas d'imputation. **585 lots, 30 340 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Désaccords multi-lags et triplets H1
+
+- [30 scores](../results/experiments/20261229_h1_lag_mismatch_grammar/REPORT.md),4 témoins reproduits au millième,26 nouveaux,16 SHA/65 536 mots/364 préfixes/deux replays exacts. LAG1 55,139/57,025 vs LAST54,954/57,019 (8R6D/2R2D, bornes−.274/−.207). LAG12 récent56,429 (129R138D,b−2,719), LAG12352,033 (208R276D,b−7,445), aucun gain vs témoins appariés. 739 triplets TRAIN observés,90/58 hors support TEST ; BAG/LOCAL23=LAST. **586 lots, 30 370 évaluations (202 H1,384 autres),4 681 rapports lus,3 693 restant.** Réserve fermée.
