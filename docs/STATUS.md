@@ -5320,3 +5320,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Interaction ternaire corps/mèche/volume J1
 
 - [102 scores](../results/experiments/20261229_d1_body_wick_volume_triple_parity/REPORT.md),12/12 BA parent,18 fixtures, décodeur positif8/8 vs paires4/8,116 préfixes/deux reprises exactes. BTC TRIPLE50,645 vsLAST57,362 (153R201D,b−10,834) ; 2019 49,444 b−5,511. 4/4 états vus, aucun inédit ; 298/341/357 codes modifiés par décalage d'une clause. TRIPLE/WV une seule décision différente récente, exacte en 2018. JOINT51,399, trois bornes positives LAST (témoins),0/90 vsLAST etCOUNT. Pas de transport. **622 lots,36 008 évaluations (211 H1,411 autres),5 001 rapports historiques lus,3 373 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Transport H1 du triangle corps/étendue
+
+- [34 scores](../results/experiments/20261229_h1_body_interval_triangle/REPORT.md),4/4 BA parent,16 SHA/25 137 fixtures/364 préfixes/deux reprises exactes. BTRI54,200/56,023 vsLAST54,954/57,019 (84R99D,80R95D,b−2,487/−2,370), contre TRI b−2,177/−2,206. 750/735 codes distincts, BOLDER1099/1077 ;1/2 occurrences BTRI non vues. BSWAP/BLEGAL exact BTRI, BCENTER/MASK exact LAST. Seulement6 vecteurs distincts sur17. 0/30 borne positive LAST, pas de transport. **623 lots,36 042 évaluations (212 H1,411 autres),5 001 rapports historiques lus,3 373 restant.** Réserve fermée.
