@@ -5384,3 +5384,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 154
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_154.md),20/20 SHA et tailles ; 5 101 lus,3 273 restant. Trois jours certificat ms ambiguïtés241104→114, pas réception. Quorum45,4→45,8% corrections,370→168 interventions ; fractures oracle62,426% mais réel53,529. Double cycle13 occasions oracle53,887. Seuil rangs10725 choix vs cohorte278. OI valeur/quantité suit mark corr.0,999991 sur21 changements. OKX+BitMEX oracle58,723, rythme56,810 et joint partiel56,365. **632 lots,37 843 évaluations/rejeux inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Excursion hors range et rentrée J1
+
+- [222 scores/rejeux](../results/experiments/20261229_d1_range_excursion_reentry/REPORT.md),162/162 BA parent,60 nouveaux,26 825 fixtures/116 préfixes/deux reprises. Récent 583/731 sorties,249 rentrées,85 deux bords. OUT-CLOSE45,234,REENTRY45,307 vsLAST57,362, EXTENT-DOM54,540 (54R0D classe0/0R87D classe1,b−5,150), OVERLAP=LAST. 450/447 codes diff retards1/7. 3/60 b positives LAST (2015–16),0 vsLAST+COUNT,0 absolue≥60. **633 lots,38 065 évaluations (214 H1,419 autres),5 101 rapports lus,3 273 restant.** Réserve fermée.
