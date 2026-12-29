@@ -5472,3 +5472,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Prior des états légaux J1
 
 - [360 scores/rejeux](../results/experiments/20261229_d1_terminal_run_legal_prior/REPORT.md),312/312 BA parent,48 contrôles nouveaux ;60 106 fixtures dont32 768 mots exhaustifs/116 préfixes/deux reprises identiques. RUN-COUNT58/144 et RUN-TRANS58/128 états légaux, six autres produits exhaustifs. Aucun changement sur5 114 décisions des deux priors corrigés (0/20 456 toutes variantes), aucune nouvelle signature,0/48 contre LAST+COUNT. **645 lots,41 475 évaluations/rejeux (218 H1,427 autres),5 221 rapports relus,3 153 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 161
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_161.md),20/20 SHA et tailles ; 5 241 lus,3 133 restant. Multi-échelle oracle menu55,722/56,794 malgré masque62,426/66,717 ; manque≥370/12 votes parfaits. ORBITAGE besoin78/90 réparations sans dégâts ; pool4 voix oracle63,403 vs témoin63,551. Ponctuation54 nouvelles réparations toutes hausse,0 baisse. Critère direction vs log-loss ancien +4,759pts, cohorte non transportée. Quorum toutes phases alias seuil brut, activité des boucles identité. **645 lots,41 475 évaluations/rejeux inchangés.** Réserve fermée.
