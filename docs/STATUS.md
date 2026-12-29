@@ -4554,3 +4554,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Routeur J1 sur erreurs du décodeur gelé
 
 - [42 évaluations](../results/experiments/20261229_d1_residual_feedback_router/REPORT.md), 1 024 fixtures, deux replays identiques. DELAY2018 54,502 vsSTATIC50,000 borne+2,301 mais sous LAST55,632, vsCOUNT borne−0,123. 2020/21 LAST57,362, COUNT8 52,992 ; ERR8 48,475 (173R199H), DELAY47,740 (170R204H), STREAK51,357. Aucun bras d'erreurs avec borne positive vsCOUNT8 en six fenêtres. **475 lots,19 536 évaluations (170 H1,305 autres),3 701 rapports lus,4 673 restants.** Réserve fermée.
+
+### 29 décembre 2026 · Retour d'erreurs multi-actifs J1
+
+- [72 évaluations](../results/experiments/20261229_world_peer_error_feedback/REPORT.md), 16 SHA,32 fixtures,2 replays,179+182 TRAIN disjoints. BTC PEERCOUNT50,964 vsCOUNT57,362 (115R163H, borne−10,315), PEERIDENT50,584, JOINT53,166. Codes ≠ PEERLAG/PEERSIGN 512/324 sur731. PEERSIGN connu59,011, borne+.609 vsCOUNT mais 2019 négatif. Aucun bras d'erreurs avec borne positive sur les huit fenêtres. **476 lots,19 608 évaluations (170 H1,306 autres),3 701 rapports lus,4 673 restants.** Réserve fermée.
