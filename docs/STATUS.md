@@ -5124,3 +5124,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 134
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_134.md), 20/20 SHA et tailles ; 4 701 lus, 3 673 restant. Capacité insuffisante ADS/Livre beige/GLI/inventaire Binance, union onze réparations contre quinze sommées, émission ANTIPHON et or asynchrone sans gain, cycles temporels simulés, puissance de confirmation conditionnelle. **588 lots, 30 794 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Alignement plage-volume H1
+
+- [24 scores](../results/experiments/20261229_h1_range_volume_align/REPORT.md),4/4 BA parent reprises exactement,20 nouveaux. 16 SHA,65 536 couples/364 préfixes/deux replays exacts. ALIGN et ROT/REV réalisables46/54,42 codes TRAIN,0/1 TEST inédit. ALIGN54,681/56,477 vsLAST54,954/57,019 (32R37D/38R46D,b−1,308/−1,689) ; LEAD55,282/56,877 (b0/−.380), MISMATCH-OLDER=LAST. Aucun transport. **589 lots, 30 818 évaluations (203 H1,386 autres),4 701 rapports lus,3 673 restant.** Réserve fermée.
