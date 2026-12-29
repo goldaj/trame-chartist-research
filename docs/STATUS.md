@@ -4892,3 +4892,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [22 scores + 2 oracles](../results/experiments/20261229_h1_signed_volume_mass_control/REPORT.md), deux replays,16 SHA,45 864 fixtures/364 préfixes. Masse plate positive TRAIN16/4215, TEST8/1335 dans chaque fenêtre ; rotations diffèrent sur 8/2 tokens et 2/1 décisions. LAST-CONTRAST exactement LAST54,954/57,019 ; ajout masse54,889/56,646 (1R2D/1R6D), bornes−.194/−1,043. COUNT +4 nets première fenêtre borne+.078, pas transport. Aucun gain robuste. **544 lots,27 242 évaluations (189 H1,355 autres),4 301 rapports lus,4 073 restant.** Réserve fermée.
 
 - [Lecture historique 115](../research/glass_ceiling/historical_report_inventory_20261228/batch_115.md) : 20/20 SHA et tailles ; 4 321 rapports lus, 4 053 restant. Retrait source et rang géométrique, resynchronisation d'ordre OHLC partielle, état de tickets ambigu ; midpoint et horizon roulé non identifiables. **544 lots,27 242 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Resynchronisation des touches J1
+
+- [60 scores + 6 oracles](../results/experiments/20261229_d1_barrier_resynchronization/REPORT.md), deux replays,65 536 mots/116 préfixes. 2020–21 55/731 ambiguës,47 récupérations,9 derniers inconnus,14 premier inconnu/dernier certain. LAST-RESYNC51,704 vsLAST57,362, naïf51,481 ; masque seul57,441 (15R13D,borne−.838). LAG2019 55,459 vs48,995 borne+.132 mais récent54,085. Aucun gain transporté. **545 lots,27 308 évaluations (189 H1,356 autres),4 321 rapports lus,4 053 restant.** Réserve fermée.

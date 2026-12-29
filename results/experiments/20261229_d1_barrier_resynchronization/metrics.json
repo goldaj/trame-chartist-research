@@ -1,0 +1,2911 @@
+{
+  "origins": 3620,
+  "fixtures": 65536,
+  "prefix": 116,
+  "windows": [
+    {
+      "lo": 2015,
+      "hi": 2016,
+      "n": 365,
+      "train": 698,
+      "unused": 365,
+      "ambiguous": 8,
+      "recovered": 7,
+      "lastStillUnknown": 1,
+      "firstUnknownLastCertain": 4,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.4405878110349801,
+          "active": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.11215290299314823,
+            "lower": -0.17382154882154882,
+            "repairs": 100,
+            "harms": 139,
+            "flips": 239
+          },
+          "vsTOUCH": {
+            "delta": -0.0661137155908162,
+            "lower": -0.10814260827776775,
+            "repairs": 39,
+            "harms": 61,
+            "flips": 100
+          },
+          "vsAMBIG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNAIVE": {
+            "delta": -0.06013342949873783,
+            "lower": -0.10157470849861763,
+            "repairs": 37,
+            "harms": 57,
+            "flips": 94
+          },
+          "vsLAG": {
+            "delta": -0.028564130304123102,
+            "lower": -0.059246554733104646,
+            "repairs": 36,
+            "harms": 45,
+            "flips": 81
+          }
+        },
+        {
+          "name": "COUNT",
+          "ba": 0.5527407140281284,
+          "active": 239,
+          "vsLAST": {
+            "delta": 0.11215290299314823,
+            "lower": 0.04539800995024876,
+            "repairs": 139,
+            "harms": 100,
+            "flips": 239
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsTOUCH": {
+            "delta": 0.04603918740233201,
+            "lower": -0.005449468564222662,
+            "repairs": 92,
+            "harms": 75,
+            "flips": 167
+          },
+          "vsAMBIG": {
+            "delta": 0.11215290299314823,
+            "lower": 0.04539800995024876,
+            "repairs": 139,
+            "harms": 100,
+            "flips": 239
+          },
+          "vsNAIVE": {
+            "delta": 0.052019473494410384,
+            "lower": 0.00022522522522522466,
+            "repairs": 95,
+            "harms": 76,
+            "flips": 171
+          },
+          "vsLAG": {
+            "delta": 0.08358877268902512,
+            "lower": 0.02511278195488722,
+            "repairs": 110,
+            "harms": 80,
+            "flips": 190
+          }
+        },
+        {
+          "name": "TOUCH-COUNT",
+          "ba": 0.5000601033778098,
+          "active": 158,
+          "vsLAST": {
+            "delta": 0.059472292342829663,
+            "lower": 0.014511278195488725,
+            "repairs": 89,
+            "harms": 69,
+            "flips": 158
+          },
+          "vsCOUNT": {
+            "delta": -0.05268061065031855,
+            "lower": -0.10992364117364117,
+            "repairs": 74,
+            "harms": 93,
+            "flips": 167
+          },
+          "vsTOUCH": {
+            "delta": -0.006641423247986538,
+            "lower": -0.05945121951219512,
+            "repairs": 65,
+            "harms": 67,
+            "flips": 132
+          },
+          "vsAMBIG": {
+            "delta": 0.059472292342829663,
+            "lower": 0.014511278195488725,
+            "repairs": 89,
+            "harms": 69,
+            "flips": 158
+          },
+          "vsNAIVE": {
+            "delta": -0.0006611371559081623,
+            "lower": -0.055487804878048774,
+            "repairs": 69,
+            "harms": 69,
+            "flips": 138
+          },
+          "vsLAG": {
+            "delta": 0.030908162038706576,
+            "lower": -0.008128612716763007,
+            "repairs": 74,
+            "harms": 63,
+            "flips": 137
+          }
+        },
+        {
+          "name": "AMBIG",
+          "ba": 0.48969227070561366,
+          "active": 171,
+          "vsLAST": {
+            "delta": 0.04910445967063348,
+            "lower": 0.01041729939865152,
+            "repairs": 97,
+            "harms": 74,
+            "flips": 171
+          },
+          "vsCOUNT": {
+            "delta": -0.06304844332251469,
+            "lower": -0.10120120120120124,
+            "repairs": 112,
+            "harms": 128,
+            "flips": 240
+          },
+          "vsTOUCH": {
+            "delta": -0.01700925592018271,
+            "lower": -0.0515837240052891,
+            "repairs": 120,
+            "harms": 119,
+            "flips": 239
+          },
+          "vsAMBIG": {
+            "delta": 0.04910445967063348,
+            "lower": 0.01041729939865152,
+            "repairs": 97,
+            "harms": 74,
+            "flips": 171
+          },
+          "vsNAIVE": {
+            "delta": -0.011028969828104362,
+            "lower": -0.04590518536321575,
+            "repairs": 118,
+            "harms": 115,
+            "flips": 233
+          },
+          "vsLAG": {
+            "delta": 0.0205403293665104,
+            "lower": -0.01994022461055428,
+            "repairs": 116,
+            "harms": 102,
+            "flips": 218
+          }
+        },
+        {
+          "name": "LAST-TOUCH",
+          "ba": 0.5067015266257964,
+          "active": 100,
+          "vsLAST": {
+            "delta": 0.0661137155908162,
+            "lower": 0.02586466165413534,
+            "repairs": 61,
+            "harms": 39,
+            "flips": 100
+          },
+          "vsCOUNT": {
+            "delta": -0.04603918740233201,
+            "lower": -0.0943512506012506,
+            "repairs": 75,
+            "harms": 92,
+            "flips": 167
+          },
+          "vsTOUCH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsAMBIG": {
+            "delta": 0.0661137155908162,
+            "lower": 0.02586466165413534,
+            "repairs": 61,
+            "harms": 39,
+            "flips": 100
+          },
+          "vsNAIVE": {
+            "delta": 0.005980286092078375,
+            "lower": -0.002254689754689754,
+            "repairs": 4,
+            "harms": 2,
+            "flips": 6
+          },
+          "vsLAG": {
+            "delta": 0.03754958528669312,
+            "lower": -0.0007518796992481216,
+            "repairs": 58,
+            "harms": 45,
+            "flips": 103
+          }
+        },
+        {
+          "name": "FIRST-LAST",
+          "ba": 0.503080298112754,
+          "active": 163,
+          "vsLAST": {
+            "delta": 0.06249248707777377,
+            "lower": 0.005257432922407539,
+            "repairs": 93,
+            "harms": 70,
+            "flips": 163
+          },
+          "vsCOUNT": {
+            "delta": -0.04966041591537444,
+            "lower": -0.11083078032077852,
+            "repairs": 77,
+            "harms": 93,
+            "flips": 170
+          },
+          "vsTOUCH": {
+            "delta": -0.003621228513042432,
+            "lower": -0.037710922956824613,
+            "repairs": 54,
+            "harms": 53,
+            "flips": 107
+          },
+          "vsAMBIG": {
+            "delta": 0.06249248707777377,
+            "lower": 0.005257432922407539,
+            "repairs": 93,
+            "harms": 70,
+            "flips": 163
+          },
+          "vsNAIVE": {
+            "delta": 0.002359057579035942,
+            "lower": -0.03205705705705705,
+            "repairs": 52,
+            "harms": 49,
+            "flips": 101
+          },
+          "vsLAG": {
+            "delta": 0.033928356773650685,
+            "lower": -0.022628921745402097,
+            "repairs": 82,
+            "harms": 68,
+            "flips": 150
+          }
+        },
+        {
+          "name": "LAST-RESYNC",
+          "ba": 0.500721240533718,
+          "active": 94,
+          "vsLAST": {
+            "delta": 0.06013342949873783,
+            "lower": 0.020278795890164042,
+            "repairs": 57,
+            "harms": 37,
+            "flips": 94
+          },
+          "vsCOUNT": {
+            "delta": -0.052019473494410384,
+            "lower": -0.09934163059163059,
+            "repairs": 76,
+            "harms": 95,
+            "flips": 171
+          },
+          "vsTOUCH": {
+            "delta": -0.005980286092078375,
+            "lower": -0.014736873795761078,
+            "repairs": 2,
+            "harms": 4,
+            "flips": 6
+          },
+          "vsAMBIG": {
+            "delta": 0.06013342949873783,
+            "lower": 0.020278795890164042,
+            "repairs": 57,
+            "harms": 37,
+            "flips": 94
+          },
+          "vsNAIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": 0.03156929919461474,
+            "lower": -0.005359394703656997,
+            "repairs": 56,
+            "harms": 45,
+            "flips": 101
+          }
+        },
+        {
+          "name": "LAST-NAIVE",
+          "ba": 0.500721240533718,
+          "active": 94,
+          "vsLAST": {
+            "delta": 0.06013342949873783,
+            "lower": 0.020278795890164042,
+            "repairs": 57,
+            "harms": 37,
+            "flips": 94
+          },
+          "vsCOUNT": {
+            "delta": -0.052019473494410384,
+            "lower": -0.09934163059163059,
+            "repairs": 76,
+            "harms": 95,
+            "flips": 171
+          },
+          "vsTOUCH": {
+            "delta": -0.005980286092078375,
+            "lower": -0.014736873795761078,
+            "repairs": 2,
+            "harms": 4,
+            "flips": 6
+          },
+          "vsAMBIG": {
+            "delta": 0.06013342949873783,
+            "lower": 0.020278795890164042,
+            "repairs": 57,
+            "harms": 37,
+            "flips": 94
+          },
+          "vsNAIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": 0.03156929919461474,
+            "lower": -0.005359394703656997,
+            "repairs": 56,
+            "harms": 45,
+            "flips": 101
+          }
+        },
+        {
+          "name": "LAST-AMBIG",
+          "ba": 0.4405878110349801,
+          "active": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.11215290299314823,
+            "lower": -0.17382154882154882,
+            "repairs": 100,
+            "harms": 139,
+            "flips": 239
+          },
+          "vsTOUCH": {
+            "delta": -0.0661137155908162,
+            "lower": -0.10814260827776775,
+            "repairs": 39,
+            "harms": 61,
+            "flips": 100
+          },
+          "vsAMBIG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNAIVE": {
+            "delta": -0.06013342949873783,
+            "lower": -0.10157470849861763,
+            "repairs": 37,
+            "harms": 57,
+            "flips": 94
+          },
+          "vsLAG": {
+            "delta": -0.028564130304123102,
+            "lower": -0.059246554733104646,
+            "repairs": 36,
+            "harms": 45,
+            "flips": 81
+          }
+        },
+        {
+          "name": "LAG-RESYNC",
+          "ba": 0.4691519413391032,
+          "active": 81,
+          "vsLAST": {
+            "delta": 0.028564130304123102,
+            "lower": -0.005126111413536562,
+            "repairs": 45,
+            "harms": 36,
+            "flips": 81
+          },
+          "vsCOUNT": {
+            "delta": -0.08358877268902512,
+            "lower": -0.14021856936416185,
+            "repairs": 80,
+            "harms": 110,
+            "flips": 190
+          },
+          "vsTOUCH": {
+            "delta": -0.03754958528669312,
+            "lower": -0.07785576575491024,
+            "repairs": 45,
+            "harms": 58,
+            "flips": 103
+          },
+          "vsAMBIG": {
+            "delta": 0.028564130304123102,
+            "lower": -0.005126111413536562,
+            "repairs": 45,
+            "harms": 36,
+            "flips": 81
+          },
+          "vsNAIVE": {
+            "delta": -0.03156929919461474,
+            "lower": -0.07336956521739131,
+            "repairs": 45,
+            "harms": 56,
+            "flips": 101
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ],
+      "oracle": 0.980391272989542
+    },
+    {
+      "lo": 2016,
+      "hi": 2017,
+      "n": 366,
+      "train": 1063,
+      "unused": 365,
+      "ambiguous": 35,
+      "recovered": 29,
+      "lastStillUnknown": 7,
+      "firstUnknownLastCertain": 6,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.4693223443223443,
+          "active": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.08021978021978021,
+            "lower": -0.13005780346820808,
+            "repairs": 94,
+            "harms": 118,
+            "flips": 212
+          },
+          "vsTOUCH": {
+            "delta": -0.04304029304029304,
+            "lower": -0.09843971631205674,
+            "repairs": 77,
+            "harms": 93,
+            "flips": 170
+          },
+          "vsAMBIG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNAIVE": {
+            "delta": -0.030494505494505483,
+            "lower": -0.06932218309859155,
+            "repairs": 52,
+            "harms": 52,
+            "flips": 104
+          },
+          "vsLAG": {
+            "delta": 0.005219780219780229,
+            "lower": -0.050018111567254275,
+            "repairs": 65,
+            "harms": 50,
+            "flips": 115
+          }
+        },
+        {
+          "name": "COUNT",
+          "ba": 0.5495421245421246,
+          "active": 212,
+          "vsLAST": {
+            "delta": 0.08021978021978021,
+            "lower": 0.02702287260206592,
+            "repairs": 118,
+            "harms": 94,
+            "flips": 212
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsTOUCH": {
+            "delta": 0.03717948717948718,
+            "lower": -0.012984082087082113,
+            "repairs": 74,
+            "harms": 66,
+            "flips": 140
+          },
+          "vsAMBIG": {
+            "delta": 0.08021978021978021,
+            "lower": 0.02702287260206592,
+            "repairs": 118,
+            "harms": 94,
+            "flips": 212
+          },
+          "vsNAIVE": {
+            "delta": 0.04972527472527472,
+            "lower": 0.0008433734939759033,
+            "repairs": 90,
+            "harms": 66,
+            "flips": 156
+          },
+          "vsLAG": {
+            "delta": 0.08543956043956044,
+            "lower": 0.0359308810532411,
+            "repairs": 108,
+            "harms": 69,
+            "flips": 177
+          }
+        },
+        {
+          "name": "TOUCH-COUNT",
+          "ba": 0.5131868131868131,
+          "active": 181,
+          "vsLAST": {
+            "delta": 0.04386446886446886,
+            "lower": -0.009600978443663047,
+            "repairs": 94,
+            "harms": 87,
+            "flips": 181
+          },
+          "vsCOUNT": {
+            "delta": -0.03635531135531136,
+            "lower": -0.07376752600633198,
+            "repairs": 65,
+            "harms": 82,
+            "flips": 147
+          },
+          "vsTOUCH": {
+            "delta": 0.0008241758241758212,
+            "lower": -0.037221289858547106,
+            "repairs": 57,
+            "harms": 66,
+            "flips": 123
+          },
+          "vsAMBIG": {
+            "delta": 0.04386446886446886,
+            "lower": -0.009600978443663047,
+            "repairs": 94,
+            "harms": 87,
+            "flips": 181
+          },
+          "vsNAIVE": {
+            "delta": 0.013369963369963371,
+            "lower": -0.03594771241830065,
+            "repairs": 75,
+            "harms": 68,
+            "flips": 143
+          },
+          "vsLAG": {
+            "delta": 0.04908424908424909,
+            "lower": 0.00021063400836517782,
+            "repairs": 96,
+            "harms": 74,
+            "flips": 170
+          }
+        },
+        {
+          "name": "AMBIG",
+          "ba": 0.5076007326007326,
+          "active": 199,
+          "vsLAST": {
+            "delta": 0.03827838827838825,
+            "lower": 0.002795815295815296,
+            "repairs": 93,
+            "harms": 106,
+            "flips": 199
+          },
+          "vsCOUNT": {
+            "delta": -0.04194139194139193,
+            "lower": -0.08785425101214575,
+            "repairs": 73,
+            "harms": 110,
+            "flips": 183
+          },
+          "vsTOUCH": {
+            "delta": -0.004761904761904745,
+            "lower": -0.041284403669724745,
+            "repairs": 85,
+            "harms": 114,
+            "flips": 199
+          },
+          "vsAMBIG": {
+            "delta": 0.03827838827838825,
+            "lower": 0.002795815295815296,
+            "repairs": 93,
+            "harms": 106,
+            "flips": 199
+          },
+          "vsNAIVE": {
+            "delta": 0.007783882783882784,
+            "lower": -0.031114718614718623,
+            "repairs": 64,
+            "harms": 77,
+            "flips": 141
+          },
+          "vsLAG": {
+            "delta": 0.043498168498168496,
+            "lower": 0.0008778684737409392,
+            "repairs": 62,
+            "harms": 60,
+            "flips": 122
+          }
+        },
+        {
+          "name": "LAST-TOUCH",
+          "ba": 0.5123626373626373,
+          "active": 170,
+          "vsLAST": {
+            "delta": 0.04304029304029304,
+            "lower": -0.015260922330097088,
+            "repairs": 93,
+            "harms": 77,
+            "flips": 170
+          },
+          "vsCOUNT": {
+            "delta": -0.03717948717948718,
+            "lower": -0.08508403361344538,
+            "repairs": 66,
+            "harms": 74,
+            "flips": 140
+          },
+          "vsTOUCH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsAMBIG": {
+            "delta": 0.04304029304029304,
+            "lower": -0.015260922330097088,
+            "repairs": 93,
+            "harms": 77,
+            "flips": 170
+          },
+          "vsNAIVE": {
+            "delta": 0.012545787545787557,
+            "lower": -0.02984752810719235,
+            "repairs": 53,
+            "harms": 37,
+            "flips": 90
+          },
+          "vsLAG": {
+            "delta": 0.04826007326007327,
+            "lower": -0.0054388832997987885,
+            "repairs": 102,
+            "harms": 71,
+            "flips": 173
+          }
+        },
+        {
+          "name": "FIRST-LAST",
+          "ba": 0.5223443223443224,
+          "active": 165,
+          "vsLAST": {
+            "delta": 0.05302197802197802,
+            "lower": -0.012545018007202882,
+            "repairs": 90,
+            "harms": 75,
+            "flips": 165
+          },
+          "vsCOUNT": {
+            "delta": -0.0271978021978022,
+            "lower": -0.07756394490900148,
+            "repairs": 63,
+            "harms": 72,
+            "flips": 135
+          },
+          "vsTOUCH": {
+            "delta": 0.009981684981684981,
+            "lower": -0.019662659584381695,
+            "repairs": 24,
+            "harms": 25,
+            "flips": 49
+          },
+          "vsAMBIG": {
+            "delta": 0.05302197802197802,
+            "lower": -0.012545018007202882,
+            "repairs": 90,
+            "harms": 75,
+            "flips": 165
+          },
+          "vsNAIVE": {
+            "delta": 0.02252747252747253,
+            "lower": -0.030952380952380946,
+            "repairs": 53,
+            "harms": 38,
+            "flips": 91
+          },
+          "vsLAG": {
+            "delta": 0.05824175824175824,
+            "lower": 0.00298201472369769,
+            "repairs": 100,
+            "harms": 70,
+            "flips": 170
+          }
+        },
+        {
+          "name": "LAST-RESYNC",
+          "ba": 0.4902014652014652,
+          "active": 101,
+          "vsLAST": {
+            "delta": 0.020879120879120874,
+            "lower": -0.018068341394913395,
+            "repairs": 49,
+            "harms": 52,
+            "flips": 101
+          },
+          "vsCOUNT": {
+            "delta": -0.05934065934065934,
+            "lower": -0.09942004971002485,
+            "repairs": 66,
+            "harms": 93,
+            "flips": 159
+          },
+          "vsTOUCH": {
+            "delta": -0.022161172161172166,
+            "lower": -0.058961612814139745,
+            "repairs": 34,
+            "harms": 53,
+            "flips": 87
+          },
+          "vsAMBIG": {
+            "delta": 0.020879120879120874,
+            "lower": -0.018068341394913395,
+            "repairs": 49,
+            "harms": 52,
+            "flips": 101
+          },
+          "vsNAIVE": {
+            "delta": -0.009615384615384616,
+            "lower": -0.02108433734939759,
+            "repairs": 0,
+            "harms": 3,
+            "flips": 3
+          },
+          "vsLAG": {
+            "delta": 0.026098901098901096,
+            "lower": -0.02154126213592233,
+            "repairs": 65,
+            "harms": 53,
+            "flips": 118
+          }
+        },
+        {
+          "name": "LAST-NAIVE",
+          "ba": 0.4998168498168498,
+          "active": 104,
+          "vsLAST": {
+            "delta": 0.030494505494505483,
+            "lower": -0.010496453900709218,
+            "repairs": 52,
+            "harms": 52,
+            "flips": 104
+          },
+          "vsCOUNT": {
+            "delta": -0.04972527472527472,
+            "lower": -0.09243137891830437,
+            "repairs": 66,
+            "harms": 90,
+            "flips": 156
+          },
+          "vsTOUCH": {
+            "delta": -0.012545787545787557,
+            "lower": -0.050058967902336396,
+            "repairs": 37,
+            "harms": 53,
+            "flips": 90
+          },
+          "vsAMBIG": {
+            "delta": 0.030494505494505483,
+            "lower": -0.010496453900709218,
+            "repairs": 52,
+            "harms": 52,
+            "flips": 104
+          },
+          "vsNAIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": 0.03571428571428571,
+            "lower": -0.014862159248421377,
+            "repairs": 68,
+            "harms": 53,
+            "flips": 121
+          }
+        },
+        {
+          "name": "LAST-AMBIG",
+          "ba": 0.4693223443223443,
+          "active": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.08021978021978021,
+            "lower": -0.13005780346820808,
+            "repairs": 94,
+            "harms": 118,
+            "flips": 212
+          },
+          "vsTOUCH": {
+            "delta": -0.04304029304029304,
+            "lower": -0.09843971631205674,
+            "repairs": 77,
+            "harms": 93,
+            "flips": 170
+          },
+          "vsAMBIG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNAIVE": {
+            "delta": -0.030494505494505483,
+            "lower": -0.06932218309859155,
+            "repairs": 52,
+            "harms": 52,
+            "flips": 104
+          },
+          "vsLAG": {
+            "delta": 0.005219780219780229,
+            "lower": -0.050018111567254275,
+            "repairs": 65,
+            "harms": 50,
+            "flips": 115
+          }
+        },
+        {
+          "name": "LAG-RESYNC",
+          "ba": 0.4641025641025641,
+          "active": 115,
+          "vsLAST": {
+            "delta": -0.005219780219780229,
+            "lower": -0.05687690773368793,
+            "repairs": 50,
+            "harms": 65,
+            "flips": 115
+          },
+          "vsCOUNT": {
+            "delta": -0.08543956043956044,
+            "lower": -0.13096479791395044,
+            "repairs": 69,
+            "harms": 108,
+            "flips": 177
+          },
+          "vsTOUCH": {
+            "delta": -0.04826007326007327,
+            "lower": -0.0968200580950925,
+            "repairs": 71,
+            "harms": 102,
+            "flips": 173
+          },
+          "vsAMBIG": {
+            "delta": -0.005219780219780229,
+            "lower": -0.05687690773368793,
+            "repairs": 50,
+            "harms": 65,
+            "flips": 115
+          },
+          "vsNAIVE": {
+            "delta": -0.03571428571428571,
+            "lower": -0.08807118807118808,
+            "repairs": 53,
+            "harms": 68,
+            "flips": 121
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ],
+      "oracle": 0.9619047619047619
+    },
+    {
+      "lo": 2017,
+      "hi": 2018,
+      "n": 365,
+      "train": 1428,
+      "unused": 366,
+      "ambiguous": 48,
+      "recovered": 41,
+      "lastStillUnknown": 7,
+      "firstUnknownLastCertain": 9,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5340328808070743,
+          "active": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": 0.04223751401170756,
+            "lower": -0.014117909212453046,
+            "repairs": 115,
+            "harms": 99,
+            "flips": 214
+          },
+          "vsTOUCH": {
+            "delta": 0.006289699838086936,
+            "lower": -0.04603718804052384,
+            "repairs": 84,
+            "harms": 85,
+            "flips": 169
+          },
+          "vsAMBIG": {
+            "delta": 0.03155747913812432,
+            "lower": -0.011833855799373044,
+            "repairs": 121,
+            "harms": 77,
+            "flips": 198
+          },
+          "vsNAIVE": {
+            "delta": 0.007862124797608672,
+            "lower": -0.02080661903889601,
+            "repairs": 48,
+            "harms": 32,
+            "flips": 80
+          },
+          "vsLAG": {
+            "delta": -0.015521858263793743,
+            "lower": -0.06137479541734861,
+            "repairs": 77,
+            "harms": 87,
+            "flips": 164
+          }
+        },
+        {
+          "name": "COUNT",
+          "ba": 0.4917953667953668,
+          "active": 214,
+          "vsLAST": {
+            "delta": -0.04223751401170756,
+            "lower": -0.10027212132330458,
+            "repairs": 99,
+            "harms": 115,
+            "flips": 214
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsTOUCH": {
+            "delta": -0.035947814173620626,
+            "lower": -0.09523377487449344,
+            "repairs": 46,
+            "harms": 63,
+            "flips": 109
+          },
+          "vsAMBIG": {
+            "delta": -0.010680034873583266,
+            "lower": -0.07235254069443584,
+            "repairs": 124,
+            "harms": 96,
+            "flips": 220
+          },
+          "vsNAIVE": {
+            "delta": -0.0343753892140989,
+            "lower": -0.08979252299862986,
+            "repairs": 84,
+            "harms": 84,
+            "flips": 168
+          },
+          "vsLAG": {
+            "delta": -0.057759372275501306,
+            "lower": -0.10568117223520496,
+            "repairs": 73,
+            "harms": 99,
+            "flips": 172
+          }
+        },
+        {
+          "name": "TOUCH-COUNT",
+          "ba": 0.47658487981068626,
+          "active": 178,
+          "vsLAST": {
+            "delta": -0.057448000996388096,
+            "lower": -0.11613624578688099,
+            "repairs": 77,
+            "harms": 101,
+            "flips": 178
+          },
+          "vsCOUNT": {
+            "delta": -0.015210486984680534,
+            "lower": -0.08445683173450869,
+            "repairs": 65,
+            "harms": 73,
+            "flips": 138
+          },
+          "vsTOUCH": {
+            "delta": -0.05115830115830115,
+            "lower": -0.10368359710464974,
+            "repairs": 42,
+            "harms": 67,
+            "flips": 109
+          },
+          "vsAMBIG": {
+            "delta": -0.025890521858263793,
+            "lower": -0.0864990864990865,
+            "repairs": 109,
+            "harms": 89,
+            "flips": 198
+          },
+          "vsNAIVE": {
+            "delta": -0.049585876198779424,
+            "lower": -0.09908984145625367,
+            "repairs": 69,
+            "harms": 77,
+            "flips": 146
+          },
+          "vsLAG": {
+            "delta": -0.07296985926018185,
+            "lower": -0.12742946708463948,
+            "repairs": 69,
+            "harms": 103,
+            "flips": 172
+          }
+        },
+        {
+          "name": "AMBIG",
+          "ba": 0.5092321584257068,
+          "active": 200,
+          "vsLAST": {
+            "delta": -0.024800722381367574,
+            "lower": -0.06495636566194216,
+            "repairs": 79,
+            "harms": 121,
+            "flips": 200
+          },
+          "vsCOUNT": {
+            "delta": 0.017436791630340037,
+            "lower": -0.03418380801687765,
+            "repairs": 97,
+            "harms": 123,
+            "flips": 220
+          },
+          "vsTOUCH": {
+            "delta": -0.018511022543280575,
+            "lower": -0.06935975609756101,
+            "repairs": 93,
+            "harms": 136,
+            "flips": 229
+          },
+          "vsAMBIG": {
+            "delta": 0.006756756756756757,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 0,
+            "flips": 2
+          },
+          "vsNAIVE": {
+            "delta": -0.016938597583758874,
+            "lower": -0.05903933900604269,
+            "repairs": 67,
+            "harms": 93,
+            "flips": 160
+          },
+          "vsLAG": {
+            "delta": -0.04032258064516131,
+            "lower": -0.08609498845409724,
+            "repairs": 77,
+            "harms": 129,
+            "flips": 206
+          }
+        },
+        {
+          "name": "LAST-TOUCH",
+          "ba": 0.5277431809689874,
+          "active": 169,
+          "vsLAST": {
+            "delta": -0.006289699838086936,
+            "lower": -0.05698541021916251,
+            "repairs": 85,
+            "harms": 84,
+            "flips": 169
+          },
+          "vsCOUNT": {
+            "delta": 0.035947814173620626,
+            "lower": -0.023831717623663935,
+            "repairs": 63,
+            "harms": 46,
+            "flips": 109
+          },
+          "vsTOUCH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsAMBIG": {
+            "delta": 0.025267779300037346,
+            "lower": -0.0280378206328403,
+            "repairs": 137,
+            "harms": 92,
+            "flips": 229
+          },
+          "vsNAIVE": {
+            "delta": 0.0015724249595217288,
+            "lower": -0.03424657534246575,
+            "repairs": 63,
+            "harms": 46,
+            "flips": 109
+          },
+          "vsLAG": {
+            "delta": -0.021811558101880683,
+            "lower": -0.06691719825680541,
+            "repairs": 79,
+            "harms": 88,
+            "flips": 167
+          }
+        },
+        {
+          "name": "FIRST-LAST",
+          "ba": 0.5228235147589986,
+          "active": 165,
+          "vsLAST": {
+            "delta": -0.011209366048075726,
+            "lower": -0.06834599576535061,
+            "repairs": 81,
+            "harms": 84,
+            "flips": 165
+          },
+          "vsCOUNT": {
+            "delta": 0.031028147963631836,
+            "lower": -0.03262800097991181,
+            "repairs": 67,
+            "harms": 54,
+            "flips": 121
+          },
+          "vsTOUCH": {
+            "delta": -0.00491966620998879,
+            "lower": -0.03142118544962147,
+            "repairs": 21,
+            "harms": 25,
+            "flips": 46
+          },
+          "vsAMBIG": {
+            "delta": 0.02034811309004858,
+            "lower": -0.036786922890983814,
+            "repairs": 137,
+            "harms": 96,
+            "flips": 233
+          },
+          "vsNAIVE": {
+            "delta": -0.0033472412504670507,
+            "lower": -0.03981687014428413,
+            "repairs": 55,
+            "harms": 42,
+            "flips": 97
+          },
+          "vsLAG": {
+            "delta": -0.026731224311869473,
+            "lower": -0.07838731823004431,
+            "repairs": 81,
+            "harms": 94,
+            "flips": 175
+          }
+        },
+        {
+          "name": "LAST-RESYNC",
+          "ba": 0.4767405654502429,
+          "active": 133,
+          "vsLAST": {
+            "delta": -0.057292315356831484,
+            "lower": -0.10070850202429149,
+            "repairs": 55,
+            "harms": 78,
+            "flips": 133
+          },
+          "vsCOUNT": {
+            "delta": -0.015054801345123926,
+            "lower": -0.06517909571344686,
+            "repairs": 74,
+            "harms": 81,
+            "flips": 155
+          },
+          "vsTOUCH": {
+            "delta": -0.05100261551874455,
+            "lower": -0.11351766513056835,
+            "repairs": 63,
+            "harms": 87,
+            "flips": 150
+          },
+          "vsAMBIG": {
+            "delta": -0.025734836218707202,
+            "lower": -0.07154793587918551,
+            "repairs": 110,
+            "harms": 89,
+            "flips": 199
+          },
+          "vsNAIVE": {
+            "delta": -0.04943019055922281,
+            "lower": -0.08259952302329847,
+            "repairs": 24,
+            "harms": 31,
+            "flips": 55
+          },
+          "vsLAG": {
+            "delta": -0.07281417362062523,
+            "lower": -0.1389191314341015,
+            "repairs": 76,
+            "harms": 109,
+            "flips": 185
+          }
+        },
+        {
+          "name": "LAST-NAIVE",
+          "ba": 0.5261707560094657,
+          "active": 80,
+          "vsLAST": {
+            "delta": -0.007862124797608672,
+            "lower": -0.038217747949291586,
+            "repairs": 32,
+            "harms": 48,
+            "flips": 80
+          },
+          "vsCOUNT": {
+            "delta": 0.0343753892140989,
+            "lower": -0.020916666666666674,
+            "repairs": 84,
+            "harms": 84,
+            "flips": 168
+          },
+          "vsTOUCH": {
+            "delta": -0.0015724249595217288,
+            "lower": -0.04012196594614176,
+            "repairs": 46,
+            "harms": 63,
+            "flips": 109
+          },
+          "vsAMBIG": {
+            "delta": 0.023695354340515645,
+            "lower": -0.0204907704907705,
+            "repairs": 94,
+            "harms": 66,
+            "flips": 160
+          },
+          "vsNAIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": -0.023383983061402422,
+            "lower": -0.07314307314307314,
+            "repairs": 84,
+            "harms": 110,
+            "flips": 194
+          }
+        },
+        {
+          "name": "LAST-AMBIG",
+          "ba": 0.50247540166895,
+          "active": 198,
+          "vsLAST": {
+            "delta": -0.03155747913812432,
+            "lower": -0.07054073670840136,
+            "repairs": 77,
+            "harms": 121,
+            "flips": 198
+          },
+          "vsCOUNT": {
+            "delta": 0.010680034873583266,
+            "lower": -0.042916666666666686,
+            "repairs": 96,
+            "harms": 124,
+            "flips": 220
+          },
+          "vsTOUCH": {
+            "delta": -0.025267779300037346,
+            "lower": -0.07560975609756099,
+            "repairs": 92,
+            "harms": 137,
+            "flips": 229
+          },
+          "vsAMBIG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNAIVE": {
+            "delta": -0.023695354340515645,
+            "lower": -0.0644186046511628,
+            "repairs": 66,
+            "harms": 94,
+            "flips": 160
+          },
+          "vsLAG": {
+            "delta": -0.04707933740191805,
+            "lower": -0.09161663675187226,
+            "repairs": 75,
+            "harms": 129,
+            "flips": 204
+          }
+        },
+        {
+          "name": "LAG-RESYNC",
+          "ba": 0.549554739070868,
+          "active": 164,
+          "vsLAST": {
+            "delta": 0.015521858263793743,
+            "lower": -0.03462121212121212,
+            "repairs": 87,
+            "harms": 77,
+            "flips": 164
+          },
+          "vsCOUNT": {
+            "delta": 0.057759372275501306,
+            "lower": 0.008493649031939825,
+            "repairs": 99,
+            "harms": 73,
+            "flips": 172
+          },
+          "vsTOUCH": {
+            "delta": 0.021811558101880683,
+            "lower": -0.01964645539476094,
+            "repairs": 88,
+            "harms": 79,
+            "flips": 167
+          },
+          "vsAMBIG": {
+            "delta": 0.04707933740191805,
+            "lower": -0.003424657534246589,
+            "repairs": 129,
+            "harms": 75,
+            "flips": 204
+          },
+          "vsNAIVE": {
+            "delta": 0.023383983061402422,
+            "lower": -0.03017449583383648,
+            "repairs": 110,
+            "harms": 84,
+            "flips": 194
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ],
+      "oracle": 1
+    },
+    {
+      "lo": 2018,
+      "hi": 2019,
+      "n": 365,
+      "train": 1794,
+      "unused": 365,
+      "ambiguous": 14,
+      "recovered": 11,
+      "lastStillUnknown": 3,
+      "firstUnknownLastCertain": 4,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5563164534150298,
+          "active": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": 0.04284555775815462,
+            "lower": 0.009609609609609604,
+            "repairs": 55,
+            "harms": 40,
+            "flips": 95
+          },
+          "vsTOUCH": {
+            "delta": 0.005015918784165324,
+            "lower": -0.0318796992481203,
+            "repairs": 42,
+            "harms": 39,
+            "flips": 81
+          },
+          "vsAMBIG": {
+            "delta": 0.002583047996636031,
+            "lower": -0.011428571428571429,
+            "repairs": 4,
+            "harms": 3,
+            "flips": 7
+          },
+          "vsNAIVE": {
+            "delta": 0.002012374602030395,
+            "lower": -0.03558558558558558,
+            "repairs": 44,
+            "harms": 42,
+            "flips": 86
+          },
+          "vsLAG": {
+            "delta": 0.08659217877094973,
+            "lower": 0.040225563909774435,
+            "repairs": 90,
+            "harms": 59,
+            "flips": 149
+          }
+        },
+        {
+          "name": "COUNT",
+          "ba": 0.5134708956568751,
+          "active": 95,
+          "vsLAST": {
+            "delta": -0.04284555775815462,
+            "lower": -0.07593984962406015,
+            "repairs": 40,
+            "harms": 55,
+            "flips": 95
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsTOUCH": {
+            "delta": -0.03782963897398932,
+            "lower": -0.06798654088806104,
+            "repairs": 57,
+            "harms": 69,
+            "flips": 126
+          },
+          "vsAMBIG": {
+            "delta": -0.040262509761518586,
+            "lower": -0.0737927292457949,
+            "repairs": 42,
+            "harms": 56,
+            "flips": 98
+          },
+          "vsNAIVE": {
+            "delta": -0.040833183156124234,
+            "lower": -0.07090739851068942,
+            "repairs": 59,
+            "harms": 72,
+            "flips": 131
+          },
+          "vsLAG": {
+            "delta": 0.0437466210127951,
+            "lower": -0.0018768768768768797,
+            "repairs": 88,
+            "harms": 72,
+            "flips": 160
+          }
+        },
+        {
+          "name": "TOUCH-COUNT",
+          "ba": 0.503093650507599,
+          "active": 176,
+          "vsLAST": {
+            "delta": -0.05322280290743077,
+            "lower": -0.10451841615093434,
+            "repairs": 79,
+            "harms": 97,
+            "flips": 176
+          },
+          "vsCOUNT": {
+            "delta": -0.01037724514927614,
+            "lower": -0.058480586608967426,
+            "repairs": 79,
+            "harms": 82,
+            "flips": 161
+          },
+          "vsTOUCH": {
+            "delta": -0.04820688412326546,
+            "lower": -0.0940070858103645,
+            "repairs": 82,
+            "harms": 97,
+            "flips": 179
+          },
+          "vsAMBIG": {
+            "delta": -0.05063975491079474,
+            "lower": -0.09477840499639681,
+            "repairs": 78,
+            "harms": 95,
+            "flips": 173
+          },
+          "vsNAIVE": {
+            "delta": -0.051210428305400374,
+            "lower": -0.09750495406233112,
+            "repairs": 84,
+            "harms": 100,
+            "flips": 184
+          },
+          "vsLAG": {
+            "delta": 0.03336937586351896,
+            "lower": -0.011780262050727248,
+            "repairs": 91,
+            "harms": 78,
+            "flips": 169
+          }
+        },
+        {
+          "name": "AMBIG",
+          "ba": 0.48687451192407044,
+          "active": 184,
+          "vsLAST": {
+            "delta": -0.06944194149095931,
+            "lower": -0.10801467051467054,
+            "repairs": 81,
+            "harms": 103,
+            "flips": 184
+          },
+          "vsCOUNT": {
+            "delta": -0.026596383732804707,
+            "lower": -0.06329570021619024,
+            "repairs": 75,
+            "harms": 82,
+            "flips": 157
+          },
+          "vsTOUCH": {
+            "delta": -0.06442602270679398,
+            "lower": -0.10013218770654331,
+            "repairs": 110,
+            "harms": 129,
+            "flips": 239
+          },
+          "vsAMBIG": {
+            "delta": -0.06685889349432331,
+            "lower": -0.10058869465969847,
+            "repairs": 78,
+            "harms": 99,
+            "flips": 177
+          },
+          "vsNAIVE": {
+            "delta": -0.06742956688892893,
+            "lower": -0.10240040858018384,
+            "repairs": 114,
+            "harms": 134,
+            "flips": 248
+          },
+          "vsLAG": {
+            "delta": 0.017150237279990405,
+            "lower": -0.01954887218045112,
+            "repairs": 83,
+            "harms": 74,
+            "flips": 157
+          }
+        },
+        {
+          "name": "LAST-TOUCH",
+          "ba": 0.5513005346308644,
+          "active": 81,
+          "vsLAST": {
+            "delta": -0.005015918784165324,
+            "lower": -0.044016939989187244,
+            "repairs": 39,
+            "harms": 42,
+            "flips": 81
+          },
+          "vsCOUNT": {
+            "delta": 0.03782963897398932,
+            "lower": 0.003984962406015036,
+            "repairs": 69,
+            "harms": 57,
+            "flips": 126
+          },
+          "vsTOUCH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsAMBIG": {
+            "delta": -0.0024328707875292815,
+            "lower": -0.04063832342520868,
+            "repairs": 40,
+            "harms": 42,
+            "flips": 82
+          },
+          "vsNAIVE": {
+            "delta": -0.0030035441821349186,
+            "lower": -0.014367816091954023,
+            "repairs": 5,
+            "harms": 6,
+            "flips": 11
+          },
+          "vsLAG": {
+            "delta": 0.08157625998678439,
+            "lower": 0.03103230843141966,
+            "repairs": 93,
+            "harms": 65,
+            "flips": 158
+          }
+        },
+        {
+          "name": "FIRST-LAST",
+          "ba": 0.5063524959452154,
+          "active": 184,
+          "vsLAST": {
+            "delta": -0.04996395746981438,
+            "lower": -0.10502344877344877,
+            "repairs": 83,
+            "harms": 101,
+            "flips": 184
+          },
+          "vsCOUNT": {
+            "delta": -0.007118399711659756,
+            "lower": -0.052402402402402404,
+            "repairs": 92,
+            "harms": 95,
+            "flips": 187
+          },
+          "vsTOUCH": {
+            "delta": -0.04494803868564906,
+            "lower": -0.08591907094901106,
+            "repairs": 44,
+            "harms": 59,
+            "flips": 103
+          },
+          "vsAMBIG": {
+            "delta": -0.04738090947317835,
+            "lower": -0.09596444871486909,
+            "repairs": 80,
+            "harms": 97,
+            "flips": 177
+          },
+          "vsNAIVE": {
+            "delta": -0.04795158286778399,
+            "lower": -0.08681744458460983,
+            "repairs": 42,
+            "harms": 58,
+            "flips": 100
+          },
+          "vsLAG": {
+            "delta": 0.03662822130113534,
+            "lower": -0.016107705253035225,
+            "repairs": 91,
+            "harms": 78,
+            "flips": 169
+          }
+        },
+        {
+          "name": "LAST-RESYNC",
+          "ba": 0.5514056586772391,
+          "active": 87,
+          "vsLAST": {
+            "delta": -0.0049107947377906025,
+            "lower": -0.042382588774341354,
+            "repairs": 42,
+            "harms": 45,
+            "flips": 87
+          },
+          "vsCOUNT": {
+            "delta": 0.03793476302036404,
+            "lower": 0.0034378190115895157,
+            "repairs": 71,
+            "harms": 59,
+            "flips": 130
+          },
+          "vsTOUCH": {
+            "delta": 0.00010512404637472205,
+            "lower": -0.010362694300518135,
+            "repairs": 6,
+            "harms": 6,
+            "flips": 12
+          },
+          "vsAMBIG": {
+            "delta": -0.00232774674115456,
+            "lower": -0.037800996817390256,
+            "repairs": 43,
+            "harms": 45,
+            "flips": 88
+          },
+          "vsNAIVE": {
+            "delta": -0.002898420135760197,
+            "lower": -0.011494252873563218,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          },
+          "vsLAG": {
+            "delta": 0.08168138403315911,
+            "lower": 0.03094222916166227,
+            "repairs": 95,
+            "harms": 67,
+            "flips": 162
+          }
+        },
+        {
+          "name": "LAST-NAIVE",
+          "ba": 0.5543040788129994,
+          "active": 86,
+          "vsLAST": {
+            "delta": -0.002012374602030395,
+            "lower": -0.039111955145595956,
+            "repairs": 42,
+            "harms": 44,
+            "flips": 86
+          },
+          "vsCOUNT": {
+            "delta": 0.040833183156124234,
+            "lower": 0.0077341262689974155,
+            "repairs": 72,
+            "harms": 59,
+            "flips": 131
+          },
+          "vsTOUCH": {
+            "delta": 0.0030035441821349186,
+            "lower": -0.007545695045695045,
+            "repairs": 6,
+            "harms": 5,
+            "flips": 11
+          },
+          "vsAMBIG": {
+            "delta": 0.0005706733946056336,
+            "lower": -0.03634480273824535,
+            "repairs": 45,
+            "harms": 46,
+            "flips": 91
+          },
+          "vsNAIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": 0.08457980416891933,
+            "lower": 0.034753565625564184,
+            "repairs": 96,
+            "harms": 67,
+            "flips": 163
+          }
+        },
+        {
+          "name": "LAST-AMBIG",
+          "ba": 0.5537334054183937,
+          "active": 7,
+          "vsLAST": {
+            "delta": -0.002583047996636031,
+            "lower": -0.016573833020524308,
+            "repairs": 3,
+            "harms": 4,
+            "flips": 7
+          },
+          "vsCOUNT": {
+            "delta": 0.040262509761518586,
+            "lower": 0.005354449472096533,
+            "repairs": 56,
+            "harms": 42,
+            "flips": 98
+          },
+          "vsTOUCH": {
+            "delta": 0.0024328707875292815,
+            "lower": -0.03271126337300155,
+            "repairs": 42,
+            "harms": 40,
+            "flips": 82
+          },
+          "vsAMBIG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNAIVE": {
+            "delta": -0.0005706733946056336,
+            "lower": -0.03706766917293233,
+            "repairs": 46,
+            "harms": 45,
+            "flips": 91
+          },
+          "vsLAG": {
+            "delta": 0.0840091307743137,
+            "lower": 0.0376984126984127,
+            "repairs": 92,
+            "harms": 62,
+            "flips": 154
+          }
+        },
+        {
+          "name": "LAG-RESYNC",
+          "ba": 0.46972427464407995,
+          "active": 149,
+          "vsLAST": {
+            "delta": -0.08659217877094973,
+            "lower": -0.1336429773929774,
+            "repairs": 59,
+            "harms": 90,
+            "flips": 149
+          },
+          "vsCOUNT": {
+            "delta": -0.0437466210127951,
+            "lower": -0.08837864018889628,
+            "repairs": 72,
+            "harms": 88,
+            "flips": 160
+          },
+          "vsTOUCH": {
+            "delta": -0.08157625998678439,
+            "lower": -0.129788838612368,
+            "repairs": 65,
+            "harms": 93,
+            "flips": 158
+          },
+          "vsAMBIG": {
+            "delta": -0.0840091307743137,
+            "lower": -0.131481704019708,
+            "repairs": 62,
+            "harms": 92,
+            "flips": 154
+          },
+          "vsNAIVE": {
+            "delta": -0.08457980416891933,
+            "lower": -0.13251636931579264,
+            "repairs": 67,
+            "harms": 96,
+            "flips": 163
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ],
+      "oracle": 0.9189944134078212
+    },
+    {
+      "lo": 2019,
+      "hi": 2020,
+      "n": 365,
+      "train": 2159,
+      "unused": 365,
+      "ambiguous": 43,
+      "recovered": 39,
+      "lastStillUnknown": 4,
+      "firstUnknownLastCertain": 9,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.48994771006130544,
+          "active": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.012441399206635423,
+            "lower": -0.07324400648921468,
+            "repairs": 113,
+            "harms": 116,
+            "flips": 229
+          },
+          "vsTOUCH": {
+            "delta": -0.031238730616660656,
+            "lower": -0.08195095564370718,
+            "repairs": 86,
+            "harms": 97,
+            "flips": 183
+          },
+          "vsAMBIG": {
+            "delta": 0.012366269984373124,
+            "lower": -0.0394223263075722,
+            "repairs": 100,
+            "harms": 91,
+            "flips": 191
+          },
+          "vsNAIVE": {
+            "delta": -0.012291140762110832,
+            "lower": -0.06531531531531531,
+            "repairs": 82,
+            "harms": 86,
+            "flips": 168
+          },
+          "vsLAG": {
+            "delta": -0.0646411828344753,
+            "lower": -0.12423637573338173,
+            "repairs": 70,
+            "harms": 93,
+            "flips": 163
+          }
+        },
+        {
+          "name": "COUNT",
+          "ba": 0.5023891092679409,
+          "active": 229,
+          "vsLAST": {
+            "delta": 0.012441399206635423,
+            "lower": -0.05216405216405217,
+            "repairs": 116,
+            "harms": 113,
+            "flips": 229
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsTOUCH": {
+            "delta": -0.018797331410025243,
+            "lower": -0.05778238155287335,
+            "repairs": 49,
+            "harms": 57,
+            "flips": 106
+          },
+          "vsAMBIG": {
+            "delta": 0.024807669191008533,
+            "lower": -0.015183746454556668,
+            "repairs": 81,
+            "harms": 69,
+            "flips": 150
+          },
+          "vsNAIVE": {
+            "delta": 0.00015025844452458414,
+            "lower": -0.03813126763946435,
+            "repairs": 58,
+            "harms": 59,
+            "flips": 117
+          },
+          "vsLAG": {
+            "delta": -0.05219978362783989,
+            "lower": -0.0924812030075188,
+            "repairs": 79,
+            "harms": 99,
+            "flips": 178
+          }
+        },
+        {
+          "name": "TOUCH-COUNT",
+          "ba": 0.5112092799615339,
+          "active": 169,
+          "vsLAST": {
+            "delta": 0.021261569900228393,
+            "lower": -0.022758772758772756,
+            "repairs": 88,
+            "harms": 81,
+            "flips": 169
+          },
+          "vsCOUNT": {
+            "delta": 0.00882017069359298,
+            "lower": -0.03946103466923031,
+            "repairs": 68,
+            "harms": 64,
+            "flips": 132
+          },
+          "vsTOUCH": {
+            "delta": -0.009977160716432263,
+            "lower": -0.04441930618401206,
+            "repairs": 35,
+            "harms": 39,
+            "flips": 74
+          },
+          "vsAMBIG": {
+            "delta": 0.033627839884601496,
+            "lower": -0.0063262195121951414,
+            "repairs": 89,
+            "harms": 73,
+            "flips": 162
+          },
+          "vsNAIVE": {
+            "delta": 0.008970429138117563,
+            "lower": -0.026395173453996983,
+            "repairs": 42,
+            "harms": 39,
+            "flips": 81
+          },
+          "vsLAG": {
+            "delta": -0.04337961293424691,
+            "lower": -0.09102161574689047,
+            "repairs": 73,
+            "harms": 89,
+            "flips": 162
+          }
+        },
+        {
+          "name": "AMBIG",
+          "ba": 0.4775814400769323,
+          "active": 191,
+          "vsLAST": {
+            "delta": -0.012366269984373124,
+            "lower": -0.06209360814623971,
+            "repairs": 91,
+            "harms": 100,
+            "flips": 191
+          },
+          "vsCOUNT": {
+            "delta": -0.024807669191008533,
+            "lower": -0.06319870176703929,
+            "repairs": 69,
+            "harms": 81,
+            "flips": 150
+          },
+          "vsTOUCH": {
+            "delta": -0.04360500060103378,
+            "lower": -0.07581238319165612,
+            "repairs": 71,
+            "harms": 91,
+            "flips": 162
+          },
+          "vsAMBIG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNAIVE": {
+            "delta": -0.02465741074648395,
+            "lower": -0.061385335975499916,
+            "repairs": 79,
+            "harms": 92,
+            "flips": 171
+          },
+          "vsLAG": {
+            "delta": -0.07700745281884841,
+            "lower": -0.10946969696969697,
+            "repairs": 63,
+            "harms": 95,
+            "flips": 158
+          }
+        },
+        {
+          "name": "LAST-TOUCH",
+          "ba": 0.521186440677966,
+          "active": 183,
+          "vsLAST": {
+            "delta": 0.031238730616660656,
+            "lower": -0.019659200385356453,
+            "repairs": 97,
+            "harms": 86,
+            "flips": 183
+          },
+          "vsCOUNT": {
+            "delta": 0.018797331410025243,
+            "lower": -0.02287198894695741,
+            "repairs": 57,
+            "harms": 49,
+            "flips": 106
+          },
+          "vsTOUCH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsAMBIG": {
+            "delta": 0.04360500060103378,
+            "lower": 0.006935668291508712,
+            "repairs": 91,
+            "harms": 71,
+            "flips": 162
+          },
+          "vsNAIVE": {
+            "delta": 0.018947589854549828,
+            "lower": 0.0003163031690565127,
+            "repairs": 19,
+            "harms": 12,
+            "flips": 31
+          },
+          "vsLAG": {
+            "delta": -0.03340245221781464,
+            "lower": -0.07984922208205683,
+            "repairs": 88,
+            "harms": 100,
+            "flips": 188
+          }
+        },
+        {
+          "name": "FIRST-LAST",
+          "ba": 0.5301718956605361,
+          "active": 175,
+          "vsLAST": {
+            "delta": 0.040224185599230675,
+            "lower": -0.0054913642655112236,
+            "repairs": 95,
+            "harms": 80,
+            "flips": 175
+          },
+          "vsCOUNT": {
+            "delta": 0.027782786392595266,
+            "lower": -0.00874031357001262,
+            "repairs": 71,
+            "harms": 59,
+            "flips": 130
+          },
+          "vsTOUCH": {
+            "delta": 0.008985454982570019,
+            "lower": -0.019335855401429174,
+            "repairs": 23,
+            "harms": 19,
+            "flips": 42
+          },
+          "vsAMBIG": {
+            "delta": 0.052590455583603785,
+            "lower": 0.01567671661551423,
+            "repairs": 99,
+            "harms": 75,
+            "flips": 174
+          },
+          "vsNAIVE": {
+            "delta": 0.027933044837119843,
+            "lower": 0.00583002764755379,
+            "repairs": 26,
+            "harms": 15,
+            "flips": 41
+          },
+          "vsLAG": {
+            "delta": -0.024416997235244618,
+            "lower": -0.07141354016354017,
+            "repairs": 85,
+            "harms": 93,
+            "flips": 178
+          }
+        },
+        {
+          "name": "LAST-RESYNC",
+          "ba": 0.49957927635533117,
+          "active": 169,
+          "vsLAST": {
+            "delta": 0.009631566294025725,
+            "lower": -0.04471150935399891,
+            "repairs": 86,
+            "harms": 83,
+            "flips": 169
+          },
+          "vsCOUNT": {
+            "delta": -0.0028098329126096874,
+            "lower": -0.04376921685657442,
+            "repairs": 58,
+            "harms": 58,
+            "flips": 116
+          },
+          "vsTOUCH": {
+            "delta": -0.02160716432263493,
+            "lower": -0.04227002343327525,
+            "repairs": 11,
+            "harms": 19,
+            "flips": 30
+          },
+          "vsAMBIG": {
+            "delta": 0.021997836278398852,
+            "lower": -0.0189003436426117,
+            "repairs": 91,
+            "harms": 79,
+            "flips": 170
+          },
+          "vsNAIVE": {
+            "delta": -0.0026595744680851063,
+            "lower": -0.0078125,
+            "repairs": 0,
+            "harms": 1,
+            "flips": 1
+          },
+          "vsLAG": {
+            "delta": -0.05500961654044957,
+            "lower": -0.10383458646616542,
+            "repairs": 86,
+            "harms": 106,
+            "flips": 192
+          }
+        },
+        {
+          "name": "LAST-NAIVE",
+          "ba": 0.5022388508234162,
+          "active": 168,
+          "vsLAST": {
+            "delta": 0.012291140762110832,
+            "lower": -0.04290786543900824,
+            "repairs": 86,
+            "harms": 82,
+            "flips": 168
+          },
+          "vsCOUNT": {
+            "delta": -0.00015025844452458414,
+            "lower": -0.039503828299270516,
+            "repairs": 59,
+            "harms": 58,
+            "flips": 117
+          },
+          "vsTOUCH": {
+            "delta": -0.018947589854549828,
+            "lower": -0.0384488349747778,
+            "repairs": 12,
+            "harms": 19,
+            "flips": 31
+          },
+          "vsAMBIG": {
+            "delta": 0.02465741074648395,
+            "lower": -0.01657869190632205,
+            "repairs": 92,
+            "harms": 79,
+            "flips": 171
+          },
+          "vsNAIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": -0.05235004207236447,
+            "lower": -0.10180443426918906,
+            "repairs": 87,
+            "harms": 106,
+            "flips": 193
+          }
+        },
+        {
+          "name": "LAST-AMBIG",
+          "ba": 0.4775814400769323,
+          "active": 191,
+          "vsLAST": {
+            "delta": -0.012366269984373124,
+            "lower": -0.06209360814623971,
+            "repairs": 91,
+            "harms": 100,
+            "flips": 191
+          },
+          "vsCOUNT": {
+            "delta": -0.024807669191008533,
+            "lower": -0.06319870176703929,
+            "repairs": 69,
+            "harms": 81,
+            "flips": 150
+          },
+          "vsTOUCH": {
+            "delta": -0.04360500060103378,
+            "lower": -0.07581238319165612,
+            "repairs": 71,
+            "harms": 91,
+            "flips": 162
+          },
+          "vsAMBIG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNAIVE": {
+            "delta": -0.02465741074648395,
+            "lower": -0.061385335975499916,
+            "repairs": 79,
+            "harms": 92,
+            "flips": 171
+          },
+          "vsLAG": {
+            "delta": -0.07700745281884841,
+            "lower": -0.10946969696969697,
+            "repairs": 63,
+            "harms": 95,
+            "flips": 158
+          }
+        },
+        {
+          "name": "LAG-RESYNC",
+          "ba": 0.5545888928957807,
+          "active": 163,
+          "vsLAST": {
+            "delta": 0.0646411828344753,
+            "lower": 0.0013222743118163245,
+            "repairs": 93,
+            "harms": 70,
+            "flips": 163
+          },
+          "vsCOUNT": {
+            "delta": 0.05219978362783989,
+            "lower": 0.0034849486270504115,
+            "repairs": 99,
+            "harms": 79,
+            "flips": 178
+          },
+          "vsTOUCH": {
+            "delta": 0.03340245221781464,
+            "lower": -0.01608903405310591,
+            "repairs": 100,
+            "harms": 88,
+            "flips": 188
+          },
+          "vsAMBIG": {
+            "delta": 0.07700745281884841,
+            "lower": 0.0422490661525485,
+            "repairs": 95,
+            "harms": 63,
+            "flips": 158
+          },
+          "vsNAIVE": {
+            "delta": 0.05235004207236447,
+            "lower": -0.001141761052246986,
+            "repairs": 106,
+            "harms": 87,
+            "flips": 193
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ],
+      "oracle": 0.9441489361702128
+    },
+    {
+      "lo": 2020,
+      "hi": 2022,
+      "n": 731,
+      "train": 2524,
+      "unused": 365,
+      "ambiguous": 55,
+      "recovered": 47,
+      "lastStillUnknown": 9,
+      "firstUnknownLastCertain": 14,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.573618844975629,
+          "active": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": 0.04369444821706128,
+            "lower": 0.010561525495153812,
+            "repairs": 133,
+            "harms": 99,
+            "flips": 232
+          },
+          "vsTOUCH": {
+            "delta": 0.06110884754100833,
+            "lower": 0.03312550805993958,
+            "repairs": 131,
+            "harms": 105,
+            "flips": 236
+          },
+          "vsAMBIG": {
+            "delta": -0.000796022152806072,
+            "lower": -0.009997420020639834,
+            "repairs": 13,
+            "harms": 15,
+            "flips": 28
+          },
+          "vsNAIVE": {
+            "delta": 0.05881132388670078,
+            "lower": 0.03160036166365282,
+            "repairs": 137,
+            "harms": 114,
+            "flips": 251
+          },
+          "vsLAG": {
+            "delta": 0.03276517723753905,
+            "lower": 0.0006108689422163194,
+            "repairs": 112,
+            "harms": 107,
+            "flips": 219
+          }
+        },
+        {
+          "name": "COUNT",
+          "ba": 0.5299243967585676,
+          "active": 232,
+          "vsLAST": {
+            "delta": -0.04369444821706128,
+            "lower": -0.07870843989769821,
+            "repairs": 99,
+            "harms": 133,
+            "flips": 232
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsTOUCH": {
+            "delta": 0.01741439932394709,
+            "lower": -0.011450066757677152,
+            "repairs": 127,
+            "harms": 135,
+            "flips": 262
+          },
+          "vsAMBIG": {
+            "delta": -0.04449047036986735,
+            "lower": -0.07844033232628399,
+            "repairs": 104,
+            "harms": 140,
+            "flips": 244
+          },
+          "vsNAIVE": {
+            "delta": 0.015116875669639485,
+            "lower": -0.010478124281664225,
+            "repairs": 129,
+            "harms": 140,
+            "flips": 269
+          },
+          "vsLAG": {
+            "delta": -0.010929270979522232,
+            "lower": -0.04520430172400791,
+            "repairs": 151,
+            "harms": 180,
+            "flips": 331
+          }
+        },
+        {
+          "name": "TOUCH-COUNT",
+          "ba": 0.4771266241115487,
+          "active": 375,
+          "vsLAST": {
+            "delta": -0.09649222086408016,
+            "lower": -0.14690810599921972,
+            "repairs": 153,
+            "harms": 222,
+            "flips": 375
+          },
+          "vsCOUNT": {
+            "delta": -0.05279777264701888,
+            "lower": -0.0953400066431138,
+            "repairs": 143,
+            "harms": 178,
+            "flips": 321
+          },
+          "vsTOUCH": {
+            "delta": -0.03538337332307183,
+            "lower": -0.07276214833759592,
+            "repairs": 114,
+            "harms": 157,
+            "flips": 271
+          },
+          "vsAMBIG": {
+            "delta": -0.09728824301688624,
+            "lower": -0.14481178520033328,
+            "repairs": 153,
+            "harms": 224,
+            "flips": 377
+          },
+          "vsNAIVE": {
+            "delta": -0.03768089697737939,
+            "lower": -0.07216735568825601,
+            "repairs": 119,
+            "harms": 165,
+            "flips": 284
+          },
+          "vsLAG": {
+            "delta": -0.06372704362654111,
+            "lower": -0.11242628093938069,
+            "repairs": 157,
+            "harms": 221,
+            "flips": 378
+          }
+        },
+        {
+          "name": "AMBIG",
+          "ba": 0.501131785051383,
+          "active": 330,
+          "vsLAST": {
+            "delta": -0.07248705992424584,
+            "lower": -0.10597370210836546,
+            "repairs": 126,
+            "harms": 204,
+            "flips": 330
+          },
+          "vsCOUNT": {
+            "delta": -0.028792611707184557,
+            "lower": -0.061064741709903,
+            "repairs": 133,
+            "harms": 177,
+            "flips": 310
+          },
+          "vsTOUCH": {
+            "delta": -0.011378212383237496,
+            "lower": -0.04096081194531065,
+            "repairs": 226,
+            "harms": 278,
+            "flips": 504
+          },
+          "vsAMBIG": {
+            "delta": -0.07328308207705195,
+            "lower": -0.10406782238442822,
+            "repairs": 111,
+            "harms": 191,
+            "flips": 302
+          },
+          "vsNAIVE": {
+            "delta": -0.013675736037545072,
+            "lower": -0.04312015503875971,
+            "repairs": 234,
+            "harms": 289,
+            "flips": 523
+          },
+          "vsLAG": {
+            "delta": -0.039721882686706844,
+            "lower": -0.07389138576779025,
+            "repairs": 218,
+            "harms": 291,
+            "flips": 509
+          }
+        },
+        {
+          "name": "LAST-TOUCH",
+          "ba": 0.5125099974346206,
+          "active": 236,
+          "vsLAST": {
+            "delta": -0.06110884754100833,
+            "lower": -0.094478707121635,
+            "repairs": 105,
+            "harms": 131,
+            "flips": 236
+          },
+          "vsCOUNT": {
+            "delta": -0.01741439932394709,
+            "lower": -0.04728744016412126,
+            "repairs": 135,
+            "harms": 127,
+            "flips": 262
+          },
+          "vsTOUCH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsAMBIG": {
+            "delta": -0.061904869693814424,
+            "lower": -0.09458962780719782,
+            "repairs": 102,
+            "harms": 130,
+            "flips": 232
+          },
+          "vsNAIVE": {
+            "delta": -0.0022975236543075744,
+            "lower": -0.015681226192089375,
+            "repairs": 18,
+            "harms": 21,
+            "flips": 39
+          },
+          "vsLAG": {
+            "delta": -0.0283436703034693,
+            "lower": -0.06390861027190332,
+            "repairs": 87,
+            "harms": 108,
+            "flips": 195
+          }
+        },
+        {
+          "name": "FIRST-LAST",
+          "ba": 0.47136206558317106,
+          "active": 403,
+          "vsLAST": {
+            "delta": -0.10225677939245778,
+            "lower": -0.145239710538218,
+            "repairs": 169,
+            "harms": 234,
+            "flips": 403
+          },
+          "vsCOUNT": {
+            "delta": -0.0585623311753965,
+            "lower": -0.09313534420724395,
+            "repairs": 144,
+            "harms": 175,
+            "flips": 319
+          },
+          "vsTOUCH": {
+            "delta": -0.04114793185144944,
+            "lower": -0.06868218806509946,
+            "repairs": 71,
+            "harms": 110,
+            "flips": 181
+          },
+          "vsAMBIG": {
+            "delta": -0.10305280154526386,
+            "lower": -0.1453644823283573,
+            "repairs": 161,
+            "harms": 228,
+            "flips": 389
+          },
+          "vsNAIVE": {
+            "delta": -0.04344545550575702,
+            "lower": -0.0685046448906203,
+            "repairs": 61,
+            "harms": 103,
+            "flips": 164
+          },
+          "vsLAG": {
+            "delta": -0.06949160215491873,
+            "lower": -0.1123598472844704,
+            "repairs": 133,
+            "harms": 193,
+            "flips": 326
+          }
+        },
+        {
+          "name": "LAST-RESYNC",
+          "ba": 0.5170446828738287,
+          "active": 256,
+          "vsLAST": {
+            "delta": -0.0565741621018003,
+            "lower": -0.08608865200174654,
+            "repairs": 117,
+            "harms": 139,
+            "flips": 256
+          },
+          "vsCOUNT": {
+            "delta": -0.012879713884739019,
+            "lower": -0.03945979438222877,
+            "repairs": 139,
+            "harms": 127,
+            "flips": 266
+          },
+          "vsTOUCH": {
+            "delta": 0.004534685439208052,
+            "lower": -0.008577289531423763,
+            "repairs": 25,
+            "harms": 21,
+            "flips": 46
+          },
+          "vsAMBIG": {
+            "delta": -0.057370184254606355,
+            "lower": -0.08614012968299711,
+            "repairs": 111,
+            "harms": 135,
+            "flips": 246
+          },
+          "vsNAIVE": {
+            "delta": 0.0022371617849004785,
+            "lower": -0.003228282463427849,
+            "repairs": 4,
+            "harms": 3,
+            "flips": 7
+          },
+          "vsLAG": {
+            "delta": -0.023808984864261244,
+            "lower": -0.05503547274397867,
+            "repairs": 94,
+            "harms": 111,
+            "flips": 205
+          }
+        },
+        {
+          "name": "LAST-NAIVE",
+          "ba": 0.5148075210889281,
+          "active": 251,
+          "vsLAST": {
+            "delta": -0.05881132388670078,
+            "lower": -0.08826836866499506,
+            "repairs": 114,
+            "harms": 137,
+            "flips": 251
+          },
+          "vsCOUNT": {
+            "delta": -0.015116875669639485,
+            "lower": -0.04086900246824393,
+            "repairs": 140,
+            "harms": 129,
+            "flips": 269
+          },
+          "vsTOUCH": {
+            "delta": 0.0022975236543075744,
+            "lower": -0.010161457223727062,
+            "repairs": 21,
+            "harms": 18,
+            "flips": 39
+          },
+          "vsAMBIG": {
+            "delta": -0.059607346039506834,
+            "lower": -0.0887230576630115,
+            "repairs": 113,
+            "harms": 138,
+            "flips": 251
+          },
+          "vsNAIVE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": -0.026046146649161727,
+            "lower": -0.05933267186818804,
+            "repairs": 90,
+            "harms": 108,
+            "flips": 198
+          }
+        },
+        {
+          "name": "LAST-AMBIG",
+          "ba": 0.574414867128435,
+          "active": 28,
+          "vsLAST": {
+            "delta": 0.000796022152806072,
+            "lower": -0.008377629707269596,
+            "repairs": 15,
+            "harms": 13,
+            "flips": 28
+          },
+          "vsCOUNT": {
+            "delta": 0.04449047036986735,
+            "lower": 0.01316531950587159,
+            "repairs": 140,
+            "harms": 104,
+            "flips": 244
+          },
+          "vsTOUCH": {
+            "delta": 0.061904869693814424,
+            "lower": 0.03243760261489101,
+            "repairs": 130,
+            "harms": 102,
+            "flips": 232
+          },
+          "vsAMBIG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsNAIVE": {
+            "delta": 0.059607346039506834,
+            "lower": 0.03293399638336347,
+            "repairs": 138,
+            "harms": 113,
+            "flips": 251
+          },
+          "vsLAG": {
+            "delta": 0.03356119939034512,
+            "lower": 0.003572127617929133,
+            "repairs": 111,
+            "harms": 104,
+            "flips": 215
+          }
+        },
+        {
+          "name": "LAG-RESYNC",
+          "ba": 0.5408536677380898,
+          "active": 219,
+          "vsLAST": {
+            "delta": -0.03276517723753905,
+            "lower": -0.06460571567702467,
+            "repairs": 107,
+            "harms": 112,
+            "flips": 219
+          },
+          "vsCOUNT": {
+            "delta": 0.010929270979522232,
+            "lower": -0.018437476501992622,
+            "repairs": 180,
+            "harms": 151,
+            "flips": 331
+          },
+          "vsTOUCH": {
+            "delta": 0.0283436703034693,
+            "lower": -0.005346988642362629,
+            "repairs": 108,
+            "harms": 87,
+            "flips": 195
+          },
+          "vsAMBIG": {
+            "delta": -0.03356119939034512,
+            "lower": -0.06350289683623016,
+            "repairs": 104,
+            "harms": 111,
+            "flips": 215
+          },
+          "vsNAIVE": {
+            "delta": 0.026046146649161727,
+            "lower": -0.0061305336727469914,
+            "repairs": 108,
+            "harms": 90,
+            "flips": 198
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ],
+      "oracle": 0.9304140824241327
+    }
+  ]
+}
