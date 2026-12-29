@@ -4806,3 +4806,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Feedback conditionnel du contexte J1
 
 - [48 évaluations](../results/experiments/20261229_d1_context_conditional_feedback/REPORT.md), deux replays,288 fixtures/116 préfixes. SIGN 2019 56,174 vsLAST48,995 (97R71D,borne+1,045 pp), récent55,529 vs57,362 borne−3,571. COUNT-BIN récent54,068 (147 activations,49R68D,borne−5,351), RECENT même masque57,524 (+.162 pp,borne−1,146), LAG55,771. Raffiner contexte ne transporte pas. **527 lots,23 566 évaluations (184 H1,343 autres),4 141 rapports lus,4 233 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Porte du transfert monde par trois blocs
+
+- [96 évaluations](../results/experiments/20261229_world_donor_block_gate/REPORT.md), deux replays,16 SHA,256 mots/125 fixtures/184 préfixes. BTC récent GATE3 56,259 vsLAST57,362 (10R18D,borne−2,041),111 activations28 flips, même oracle58,692%. ETH55,658 vs55,271 borne−1,583, oracle61,005 ; XRP2019 58,469 vs58,100 borne−1,103, oracle61,403 puis récent56,425 sous56,684. LTC porte53,825 vsCOUNT55,104. **528 lots,23 662 évaluations (184 H1,344 autres),4 141 rapports lus,4 233 restant.** Aucun 60% confirmé, réserve fermée.
