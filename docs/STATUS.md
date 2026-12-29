@@ -5512,3 +5512,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 163
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_163.md), 20/20 SHA et tailles ; 5 281 lus, 3 093 restant. TIC72h oracle J1 58,869, H1 exige96,23 % des réparations parfaites ; SPF+.127 annulé au retrait d'une édition. Témoin fracture deux derniers couples96,10 % ; double silence deux bits identiques ; rotation entière2/32≥réel. Volume10pb phase : sensibilité binaire36,94 pts contre0,14 volume ; 2 journées stress horloge, extrêmes insuffisants. Pénalité copies et normalisation, mémoire tête fixe sous TWIN. **649 lots,43 347 évaluations/rejeux inchangés.** Réserve fermée.
+
+### 30 décembre 2026 · Position dans l'enveloppe antérieure J1
+
+- [414 scores/rejeux](../results/experiments/20261230_d1_prior_envelope_position/REPORT.md),360/360 BA parent,54 nouveaux,60 106 fixtures parent/11 340 nouvelles/116 préfixes/deux reprises identiques. Récent EXT54,365 vs LAST57,362 (0R71D classe0/61R0D classe1,b−5,130 LAST,−1,196 COUNT,+.620 LAG). POS50,957/PATH48,482 ; 2019 POS56,823 et CLOSE-PATH57,337, non transportés. 13/54 b positives LAST,3/54 LAST+COUNT,0≥60. **650 lots,43 761 évaluations/rejeux (219 H1,431 autres),5 281 rapports historiques relus,3 093 restant.** Réserve fermée.
