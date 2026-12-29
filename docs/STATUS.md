@@ -5396,3 +5396,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Capacité marginale de la grammaire d'excursion J1
 
 - [Oracle diagnostique](../results/experiments/20261229_d1_range_excursion_reentry/CAPACITY_REPORT.md),222/222 BA identiques, 6 fenêtres et 48 témoins décalés. Récent LAST315 erreurs,314 déjà réparables par 27 parents ; dix ajouts n'apportent qu'une correction classe1 hors masque de sortie, zéro dans rentrées, zéro classe0. Plafond99,874→100% rétrospectif, les huit rotations récentes aussi. 46/48 témoins ≥ ajout réel. Ne pas confondre menu et sélection. **634 lots,38 135 évaluations/rejeux,5 101 rapports** inchangés. Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 155
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_155.md), 20/20 SHA et tailles ; 5 121 lus, 3 253 restant. Persistance/reset : 1 vote de lecture vs 36 d'ajustement ; pulsation 4 votes locaux vs 631 conjoints. Ancres larges taux d'erreurs identique dedans/dehors, polygone 8 erreurs propres/an. SEP rang3 pour 4 effets, 72 lignes ≠ 72 annonces ; SPF oracle30j68,179 mais réel54,207 vs CUT55,714. À la dernière minute, 5 s retirées retournent 10/72 signes et groupe ms dominant 16/72, ex post. **634 lots, 38 135 évaluations/rejeux inchangés.** Réserve fermée.
