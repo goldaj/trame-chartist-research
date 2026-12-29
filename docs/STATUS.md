@@ -4614,3 +4614,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Magnitude ordinale H1
 
 - [20 évaluations](../results/experiments/20261229_h1_magnitude_ordinal/REPORT.md), deux replays,16 SHA,376 préfixes,4323 TRAIN/4416 inutilisées,1443+1443 DEV. Six bras exact LAST. DOMINANT55,500/57,610 contre LAST55,099/56,902 (56R50H et62R52H), bornes−.732/−.377 ; vsCOUNT−1,040/−.283. Petit gain descriptif cohérent deux fenêtres, non confirmé. **488 lots,20 510 évaluations (174 H1,314 autres),3 781 rapports lus,4 593 restant.** Réserve fermée.
+
+- [Lecture historique 089](../research/glass_ceiling/historical_report_inventory_20261228/batch_089.md) : 20/20 SHA et tailles ; 3 801 rapports lus, 4 573 restant. D1 masque cadence +.671 pp nominal vsTWIN, histogramme simple meilleur que token complexe, dispersion glissante proche ; post-sélection, pas gain confirmé. SPX deux flux 1258 signes identiques malgré8 écarts de niveau ; split mémoire à rebaser. Phase parité96,42%, alias pile/médiane/parités, grappes iid. **488 lots,20 510 évaluations.** Aucun fit, réserve fermée.
