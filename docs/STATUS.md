@@ -5300,3 +5300,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 147
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_147.md), 20/20 SHA et tailles ; 4 961 lus, 3 413 restants. Alias deux involutions/rythme, 24 suppressions=seuil d'aire sur six pas, 1 562 consensus=range brut ; 63,3 % de changements quand préfixe oublié et ancre non robuste à dernière inversion. Bijection de rang préserve corpus uniforme non fréquences réelles ; ponctuation seconde +0,468 bit temporel vs +0,043 bit signe, non gain prédictif ; 633 vs670 lettres à délai égal. **619 lots, 35 590 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Rang de durée des excursions des pairs
+
+- [152 scores](../results/experiments/20261229_world_peer_excursion_duration_rank/REPORT.md),104/104 BA parent et48 nouveaux,16 SHA/25 815 fixtures/188 préfixes/deux reprises exactes. BTC DURATION57,016 vsLAST57,362 (50R59D, b−3,339), TIME58,205 et BODY59,335 supérieurs ; 2019 51,004. Codes DURATION/TIME63/731, SHORT/ROT/LAG146/149/159,37 occurrences hors TRAIN. DUR-LAG58,027 b−1,743 ; aucune borne nouvelle positive vsLAST (0/48). **620 lots,35 742 évaluations (210 H1,410 autres),4 961 rapports historiques lus,3 413 restant.** Réserve fermée.
