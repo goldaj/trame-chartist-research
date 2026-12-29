@@ -5240,3 +5240,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Transport H1 de la marge ajustée du soutien
 
 - [146 scores +16 plafonds](../results/experiments/20261229_h1_cal_support_adjusted_margin/REPORT.md),18/18 BA et16/16 paires parent exactes,16 SHA/8 281 fixtures/364 préfixes et deux replays identiques. Z/RAW650 états différents/213 décisions sur6 127 désaccords, Z/SUPPORT zéro différence d'état. CLOSELOC Z=LAST54,954/57,019, RAW54,859/56,700 (56R60D/46R51D), bornes Z−RAW négatives ; BODY seul actif Z54,388/56,814 b−1,610/−1,230 vsLAST. Aucun bras Z positif vs six contrôles. **610 lots,34 422 évaluations (208 H1,402 autres),4 841 rapports lus,3 533 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Cohérence nette/brute des pairs J1
+
+- [112 scores](../results/experiments/20261229_world_peer_net_gross_coherence/REPORT.md),48/48 BA parent,16 SHA/1 029 fixtures/188 préfixes/deux replays exacts. BTC NET5 récent **59,280%** vsLAST57,362 (27R17D,b+.259), vsCOUNT b+.248, ROT b+1,179 et LAG b+2,274, mais sous BODY-POS59,335 (b−1,251), premier2019 50,639 b−2,609 vsLAST. NET/ROT76/153 états différents, NET/LAG214/442 ; NET-SIGN et ABS-COHERENCE=LAST BTC. ETH récent57,412 b−.046 vsLAST, XRP57,627 b−.792 ; LTC54,019 b−.619. Aucun transport/60%, ne pas retuner. **611 lots,34 534 évaluations (208 H1,403 autres),4 841 rapports lus,3 533 restant.** Réserve fermée.
