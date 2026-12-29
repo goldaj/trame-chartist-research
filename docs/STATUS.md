@@ -5200,3 +5200,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Garde à deux moitiés de désaccord CAL H1
 
 - [98 scores +16 plafonds](../results/experiments/20261229_h1_cal_disagreement_split_guard/REPORT.md),18/18 BA et16/16 oracles parent exacts,16 SHA/8 447 fixtures/364 préfixes/deux replays exacts. CHRON actif2/16, POOL4, MATCH0 ;370 choix changés vs POOL,62 vs MATCH. BODY55,162/56,973 vsLAST54,954/57,019 (15R11D/18R18D,b−.394/−.775 pp). CLOSELOC POOL récent58,071 (65R53D,b+.00449 pp vsLAST mais−.052 vsDONOR), premier54,263 b−2,097 ; CHRON=LAST. Aucun transport/60%. **603 lots,32 992 évaluations (206 H1,397 autres),4 781 rapports lus,3 593 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 139
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_139.md),20/20 SHA et tailles ; 4 801 lus,3 573 restant. Copie PRODUCTBANK119 pénalité équivalente restaure exactement TWIN, 244 bascules supprimées ; cycles46 oracle59,375, joint partiel38 plafond55,224, GLI/OI attesté seulement2 erreurs additionnelles ; états M1 309/12 choix, aires1826/68 ; conversion quote 14→20 désaccords, attribution d'extrémité non invariante ; amplitude/pente partagée sous signe seul. **603 lots,32 992 évaluations inchangés.** Réserve fermée.
