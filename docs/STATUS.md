@@ -5432,3 +5432,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Routeur de vraisemblances continues H1
 
 - [98 scores/rejeux](../results/experiments/20261229_h1_soft_likelihood_router/REPORT.md),86/86 BA parent,12 nouveaux ;16 SHA/26 825 fixtures/364 préfixes/132 contrôles parent/88 préfixes logit/deux reprises identiques. 32 signatures continues TRAIN/CAL vs19 binaires. Quatre bras réels (moyennes/logits soft et hard) reproduisent exactement LAST54,954/57,019 sur2 670 heures,0R0D. Consensus sur944/927 origines ; témoins CAL décalés7 chutent44,646/42,897 soft,45,455/43,094 hard ; récent377R550D sur les seules unanimité.0/12 b positives LAST,0 nominal≥60. **639 lots,39 351 évaluations/rejeux (217 H1,422 autres),5 161 rapports lus,3 213 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Fiabilité passée des pairs pour l’actif cible
+
+- [520 scores/rejeux](../results/experiments/20261229_world_target_peer_reliability/REPORT.md),456/456 BA parent,64 nouveaux ;16 SHA/283 fixtures nouvelles/188 nouveaux préfixes/deux reprises exactes. BTC REL7-FORWARD récent57,543 vsLAST57,362 (40R7D classe0/13R51D classe1,b−2,342),2019 49,425 vs51,005 ; 21j56,565. ETH7 récent57,896,b+0,281 LAST mais−0,961 COUNT,−1,180 BODY,−2,184 VOL,−1,007 SAME,−0,376 rotation,−0,908 retard ; 2019 négatif. XRP retard2019 59,600 sans borne positive.1/64 b positive LAST,0 vsLAST+COUNT,0 nominal≥60. **640 lots,39 871 évaluations/rejeux (217 H1,423 autres),5 161 rapports lus,3 213 restant.** Réserve fermée.
