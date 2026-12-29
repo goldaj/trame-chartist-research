@@ -4916,3 +4916,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Ablation intercept du décodeur J1
 
 - [102 scores](../results/experiments/20261229_d1_decoder_intercept_ablation/REPORT.md),1 333 fixtures/116 préfixes/deux replays. LAST+P constant hausse BA50 sur six fenêtres ; récent 398 flips (190R208D,borne−10,466), rappels0/100 vs62,462/52,261. LOCAL NATURAL 326 flips vs EQUAL, BA50,273 vs52,616, 329/361 bascules recouvrent prior. CENTER vs EQUAL seulement11 changements sur18 couples, zéro en2020–21 ; demi-rang53,633 vs LAST57,362, borne−8,547. **549 lots,27 638 évaluations (190 H1,359 autres),4 361 rapports lus,4 013 restant.** Réserve fermée.
+
+- [Lecture historique 118](../research/glass_ceiling/historical_report_inventory_20261228/batch_118.md) : 20/20 SHA et tailles ; 4 381 rapports lus, 3 993 restant. Perte information OHLCV ≠ gain ; ordre à égalité, robustesse quantité, quatre horloges, plafonds oracle H1 or/monnaie55,659 et ancêtre56,462. **549 lots,27 638 évaluations inchangés.** Réserve fermée.
