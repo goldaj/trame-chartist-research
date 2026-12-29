@@ -4830,3 +4830,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Désaccords OHLCV et stabilité CAL
 
 - [48 prédictifs et 18 oracles](../results/experiments/20261229_d1_ohlcv_disagreement_calibration/REPORT.md), deux replays, 117 fixtures,116 préfixes. 2020–21 GATE2=GATE3 56,464 vsLAST57,362 (30R43D, borne−2,983), RETARD56,244. Masque73 bascules, oracle61,866 %, 30 réparations toutes non-hausses ; gain requis58,6 % sans dégâts. Union libre88,807 %. **532 lots,23 874 évaluations (185 H1,347 autres),4 181 rapports lus,4 193 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Alphabets OHLCV complémentaires H1
+
+- [18 prédictifs et 6 oracles](../results/experiments/20261229_h1_independent_ohlcv_alphabet/REPORT.md), deux replays,16 SHA,9 fixtures,364 préfixes. Oracle union92,454/92,100 %, 494/466 réparations inédites parmi603/574 erreurs LAST; minimum hors un jour92,291/91,927. Prédicteurs RLOC55,701 vs54,954, LOC57,863 vs57,019, bornes−1,562/−0,882. Aucun gain transporté. **533 lots,23 898 évaluations (186 H1,347 autres),4 181 rapports lus,4 193 restant.** Réserve fermée.
