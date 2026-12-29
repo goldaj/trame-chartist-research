@@ -5188,3 +5188,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Rang de la plage historique des pairs
 
 - [104 scores](../results/experiments/20261229_world_peer_rolling_range_rank/REPORT.md),24/24 BA parent exactes,16 SHA/300 fixtures/188 préfixes/deux replays exacts. BTC récent RANGE-POS58,793 vsLAST57,362 (47R36D,b−.632), REV58,995. BODY-POS59,335 (31R19D,b+.161 vsLAST,+.300 vsCOUNT mais−.074 vsPEER), 2019 non robuste. XRP2019 POS-SIGN60,558 brut,b−.701 vsLAST, récent55,136. Aucun transport. **600 lots,32 492 évaluations (204 H1,396 autres),4 781 rapports lus,3 593 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Écran CAL des enveloppes H1
+
+- [26 scores +18 plafonds](../results/experiments/20261229_h1_cal_envelope_screen/REPORT.md),4/4 BA parent exactes,16 SHA/256 fixtures/364 préfixes/deux replays exacts. CAL BODY166 désaccords, WICK2476 vsCOUNT8 6. MAX-BA BODY, MAX-ORACLE/MAX-EXCESS WICK, FIXED LAST. WICK plafonds80,101/78,756 mais BA51,960/49,755 (bornes−6,522/−10,479 pp vsLAST), BODY plafond57,756 dans premier lot ; union panel97,454/97,636 à réponses connues, non prédictive. Aucun transport/60%, capacité distincte réelle, arbitrage nouveau nécessaire. **601 lots,32 536 évaluations (205 H1,396 autres),4 781 rapports lus,3 593 restant.** Réserve fermée.
