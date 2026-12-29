@@ -4668,3 +4668,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Routeur de preuve sur désaccords J1
 
 - [66 évaluations](../results/experiments/20261229_d1_disagreement_evidence_gate/REPORT.md), deux replays,10 fixtures,144 invariances de labels. 2015/16 CUSUM-BOTH exact COUNT8 ; 2020/21 quatre bras seuil10 zéro activation, exact LAST57,362. CLOSE3 actif708/731 mais36 flips (16R20D),56,982 borne−1,759 ; BOTH3 actif708,56 flips,56,510. ROLL90 56,311. Aucun gain robuste, preuve heuristique non garantie statistiquement. **499 lots,21 480 évaluations (176 H1,323 autres),3 881 rapports lus,4 493 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Récence des extrema de la marche binaire H1
+
+- [20 évaluations](../results/experiments/20261229_h1_signed_walk_extreme_transfer/REPORT.md), deux replays, 16 SHA, 256 mots synthétiques, 376 préfixes. ORDER/REVERSE/AGE-REV/PREV/ROUTER exactement LAST55,099/56,902 malgré 237/258 différences d'ordre et 479/510 d'âge ; COUNT enrichi reproduit COUNT8. TIES57,253 vs56,902 en novembre–décembre (33R28D, borne−0,561 pp), août–septembre54,883 vs55,099. Aucun gain robuste. **500 lots,21 500 évaluations (177 H1,323 autres),3 881 rapports lus,4 493 restant.** Réserve fermée.
