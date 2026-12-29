@@ -1,0 +1,3751 @@
+{
+  "fixtures": 1024,
+  "prefixes": 10240,
+  "different": 972,
+  "windows": [
+    {
+      "lo": 2015,
+      "hi": 2016,
+      "n": 365,
+      "train": 1022,
+      "classes": [
+        177,
+        188
+      ],
+      "results": [
+        {
+          "name": "LAST-FIX",
+          "ba": 0.4405878110349801,
+          "nll": 0.7009976935581015,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.10548142805625675,
+            "lower": -0.15568181818181817,
+            "repairs": 76,
+            "harms": 111,
+            "flips": 187
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "LAST-ONLINE",
+          "ba": 0.4405878110349801,
+          "nll": 0.6975612917836624,
+          "updates": 365,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.13376006731578316,
+            "lower": -0.19810606060606062,
+            "repairs": 97,
+            "harms": 144,
+            "flips": 241
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "LAST-DELAY",
+          "ba": 0.4405878110349801,
+          "nll": 0.6975096651220454,
+          "updates": 363,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.13376006731578316,
+            "lower": -0.1995286134630397,
+            "repairs": 98,
+            "harms": 145,
+            "flips": 243
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "COUNT8-FIX",
+          "ba": 0.546069239091237,
+          "nll": 0.6866199396361029,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0.10548142805625675,
+            "lower": 0.050054063795278436,
+            "repairs": 111,
+            "harms": 76,
+            "flips": 187
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": -0.028278639259526388,
+            "lower": -0.06455505279034691,
+            "repairs": 22,
+            "harms": 34,
+            "flips": 56
+          }
+        },
+        {
+          "name": "COUNT8-ONLINE",
+          "ba": 0.5743478783507633,
+          "nll": 0.6872422764603949,
+          "updates": 365,
+          "vsLAST": {
+            "delta": 0.13376006731578316,
+            "lower": 0.06593984962406016,
+            "repairs": 144,
+            "harms": 97,
+            "flips": 241
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsFIX": {
+            "delta": 0.028278639259526388,
+            "lower": -0.004603719082866942,
+            "repairs": 34,
+            "harms": 22,
+            "flips": 56
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": -0.006289308176100629,
+            "repairs": 2,
+            "harms": 2,
+            "flips": 4
+          }
+        },
+        {
+          "name": "COUNT8-DELAY",
+          "ba": 0.5743478783507633,
+          "nll": 0.6867262797407597,
+          "updates": 363,
+          "vsLAST": {
+            "delta": 0.13376006731578316,
+            "lower": 0.06203459043958684,
+            "repairs": 145,
+            "harms": 98,
+            "flips": 243
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsFIX": {
+            "delta": 0.028278639259526388,
+            "lower": -0.00390343502282009,
+            "repairs": 34,
+            "harms": 22,
+            "flips": 56
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "NOVEL-FIX",
+          "ba": 0.48895600432744324,
+          "nll": 0.7067440258293428,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0.04836819329246304,
+            "lower": -0.007746817199135239,
+            "repairs": 58,
+            "harms": 40,
+            "flips": 98
+          },
+          "vsCOUNT": {
+            "delta": -0.057113234763793735,
+            "lower": -0.1049978937232954,
+            "repairs": 86,
+            "harms": 103,
+            "flips": 189
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": -0.015611852386104103,
+            "lower": -0.03533016883975244,
+            "repairs": 9,
+            "harms": 14,
+            "flips": 23
+          }
+        },
+        {
+          "name": "NOVEL-ONLINE",
+          "ba": 0.5073927154706095,
+          "nll": 0.6998094948964094,
+          "updates": 365,
+          "vsLAST": {
+            "delta": 0.06680490443562928,
+            "lower": 0.010424803220573216,
+            "repairs": 73,
+            "harms": 49,
+            "flips": 122
+          },
+          "vsCOUNT": {
+            "delta": -0.06695516288015388,
+            "lower": -0.11463046757164405,
+            "repairs": 88,
+            "harms": 111,
+            "flips": 199
+          },
+          "vsFIX": {
+            "delta": 0.018436711143166244,
+            "lower": 0.00010584890824411747,
+            "repairs": 15,
+            "harms": 9,
+            "flips": 24
+          },
+          "vsDELAY": {
+            "delta": 0.002824858757062147,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          }
+        },
+        {
+          "name": "NOVEL-DELAY",
+          "ba": 0.5045678567135473,
+          "nll": 0.699797847954395,
+          "updates": 363,
+          "vsLAST": {
+            "delta": 0.06398004567856713,
+            "lower": 0.008121659761004024,
+            "repairs": 72,
+            "harms": 49,
+            "flips": 121
+          },
+          "vsCOUNT": {
+            "delta": -0.06978002163721603,
+            "lower": -0.11745631417762566,
+            "repairs": 89,
+            "harms": 113,
+            "flips": 202
+          },
+          "vsFIX": {
+            "delta": 0.015611852386104103,
+            "lower": -0.0020574277647624206,
+            "repairs": 14,
+            "harms": 9,
+            "flips": 23
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "BAG-FIX",
+          "ba": 0.44324738550306525,
+          "nll": 0.6988041215398354,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0.0026595744680851063,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          },
+          "vsCOUNT": {
+            "delta": -0.10282185358817164,
+            "lower": -0.15318181818181817,
+            "repairs": 77,
+            "harms": 111,
+            "flips": 188
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0.029435629282365677,
+            "lower": 0.00015037593984962294,
+            "repairs": 27,
+            "harms": 15,
+            "flips": 42
+          }
+        },
+        {
+          "name": "BAG-ONLINE",
+          "ba": 0.4192961894458469,
+          "nll": 0.6955265493699666,
+          "updates": 365,
+          "vsLAST": {
+            "delta": -0.02129162158913331,
+            "lower": -0.050303030303030294,
+            "repairs": 17,
+            "harms": 26,
+            "flips": 43
+          },
+          "vsCOUNT": {
+            "delta": -0.15505168890491644,
+            "lower": -0.22175917445197532,
+            "repairs": 86,
+            "harms": 142,
+            "flips": 228
+          },
+          "vsFIX": {
+            "delta": -0.02395119605721842,
+            "lower": -0.05251169288708012,
+            "repairs": 16,
+            "harms": 26,
+            "flips": 42
+          },
+          "vsDELAY": {
+            "delta": 0.005484433225147254,
+            "lower": -0.005555555555555556,
+            "repairs": 6,
+            "harms": 4,
+            "flips": 10
+          }
+        },
+        {
+          "name": "BAG-DELAY",
+          "ba": 0.4138117562206996,
+          "nll": 0.6954759483386479,
+          "updates": 363,
+          "vsLAST": {
+            "delta": -0.026776054814280567,
+            "lower": -0.05815369626111315,
+            "repairs": 16,
+            "harms": 27,
+            "flips": 43
+          },
+          "vsCOUNT": {
+            "delta": -0.1605361221300637,
+            "lower": -0.23413705583756345,
+            "repairs": 87,
+            "harms": 145,
+            "flips": 232
+          },
+          "vsFIX": {
+            "delta": -0.029435629282365677,
+            "lower": -0.061079888808315205,
+            "repairs": 15,
+            "harms": 27,
+            "flips": 42
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "JOINT-FIX",
+          "ba": 0.49178086308450536,
+          "nll": 0.700750777266208,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0.051193052049525185,
+            "lower": -0.004219979575899559,
+            "repairs": 59,
+            "harms": 40,
+            "flips": 99
+          },
+          "vsCOUNT": {
+            "delta": -0.05428837600673159,
+            "lower": -0.09962406015037592,
+            "repairs": 87,
+            "harms": 103,
+            "flips": 190
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": -0.01361341507392716,
+            "lower": -0.03854473352160067,
+            "repairs": 14,
+            "harms": 18,
+            "flips": 32
+          }
+        },
+        {
+          "name": "JOINT-ONLINE",
+          "ba": 0.5053942781584324,
+          "nll": 0.6948249140594095,
+          "updates": 365,
+          "vsLAST": {
+            "delta": 0.06480646712345234,
+            "lower": 0.010633484162895928,
+            "repairs": 77,
+            "harms": 54,
+            "flips": 131
+          },
+          "vsCOUNT": {
+            "delta": -0.06895360019233081,
+            "lower": -0.11732120338677715,
+            "repairs": 85,
+            "harms": 109,
+            "flips": 194
+          },
+          "vsFIX": {
+            "delta": 0.01361341507392716,
+            "lower": -0.008324317826661855,
+            "repairs": 18,
+            "harms": 14,
+            "flips": 32
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": -0.005555555555555556,
+            "repairs": 1,
+            "harms": 1,
+            "flips": 2
+          }
+        },
+        {
+          "name": "JOINT-DELAY",
+          "ba": 0.5053942781584324,
+          "nll": 0.6948102020968886,
+          "updates": 363,
+          "vsLAST": {
+            "delta": 0.06480646712345234,
+            "lower": 0.010375939849624063,
+            "repairs": 77,
+            "harms": 54,
+            "flips": 131
+          },
+          "vsCOUNT": {
+            "delta": -0.06895360019233081,
+            "lower": -0.11657758827768437,
+            "repairs": 85,
+            "harms": 109,
+            "flips": 194
+          },
+          "vsFIX": {
+            "delta": 0.01361341507392716,
+            "lower": -0.00915073927154706,
+            "repairs": 18,
+            "harms": 14,
+            "flips": 32
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "GAP-FIX",
+          "ba": 0.4916155787955283,
+          "nll": 0.7050987312283618,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0.05102776776054814,
+            "lower": -0.0028673512280069646,
+            "repairs": 59,
+            "harms": 40,
+            "flips": 99
+          },
+          "vsCOUNT": {
+            "delta": -0.05445366029570864,
+            "lower": -0.10077285352010627,
+            "repairs": 87,
+            "harms": 103,
+            "flips": 190
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": -0.0029751172015867328,
+            "lower": -0.029596560846560843,
+            "repairs": 18,
+            "harms": 18,
+            "flips": 36
+          }
+        },
+        {
+          "name": "GAP-ONLINE",
+          "ba": 0.5000751292222623,
+          "nll": 0.6998865350597925,
+          "updates": 365,
+          "vsLAST": {
+            "delta": 0.05948731818728213,
+            "lower": 0.002882363538101243,
+            "repairs": 76,
+            "harms": 55,
+            "flips": 131
+          },
+          "vsCOUNT": {
+            "delta": -0.07427274912850101,
+            "lower": -0.12102102102102102,
+            "repairs": 82,
+            "harms": 108,
+            "flips": 190
+          },
+          "vsFIX": {
+            "delta": 0.008459550426733978,
+            "lower": -0.015511223445868687,
+            "repairs": 19,
+            "harms": 17,
+            "flips": 36
+          },
+          "vsDELAY": {
+            "delta": 0.005484433225147254,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 0,
+            "flips": 2
+          }
+        },
+        {
+          "name": "GAP-DELAY",
+          "ba": 0.494590695997115,
+          "nll": 0.6998034462969667,
+          "updates": 363,
+          "vsLAST": {
+            "delta": 0.05400288496213487,
+            "lower": -0.0021021021021021026,
+            "repairs": 75,
+            "harms": 56,
+            "flips": 131
+          },
+          "vsCOUNT": {
+            "delta": -0.07975718235364827,
+            "lower": -0.1270093062605753,
+            "repairs": 82,
+            "harms": 110,
+            "flips": 192
+          },
+          "vsFIX": {
+            "delta": 0.0029751172015867328,
+            "lower": -0.021243694451116985,
+            "repairs": 18,
+            "harms": 18,
+            "flips": 36
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2016,
+      "hi": 2017,
+      "n": 366,
+      "train": 1387,
+      "classes": [
+        156,
+        210
+      ],
+      "results": [
+        {
+          "name": "LAST-FIX",
+          "ba": 0.4693223443223443,
+          "nll": 0.6935809194081011,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.08324175824175825,
+            "lower": -0.13863051052870778,
+            "repairs": 99,
+            "harms": 126,
+            "flips": 225
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": -0.013827838827838827,
+            "lower": -0.043726410752094255,
+            "repairs": 64,
+            "harms": 66,
+            "flips": 130
+          }
+        },
+        {
+          "name": "LAST-ONLINE",
+          "ba": 0.48717948717948717,
+          "nll": 0.6935154285943611,
+          "updates": 366,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.06538461538461537,
+            "lower": -0.1244205423420694,
+            "repairs": 81,
+            "harms": 105,
+            "flips": 186
+          },
+          "vsFIX": {
+            "delta": 0.017857142857142856,
+            "lower": -0.010456188569892153,
+            "repairs": 67,
+            "harms": 64,
+            "flips": 131
+          },
+          "vsDELAY": {
+            "delta": 0.004029304029304029,
+            "lower": 0,
+            "repairs": 3,
+            "harms": 2,
+            "flips": 5
+          }
+        },
+        {
+          "name": "LAST-DELAY",
+          "ba": 0.48315018315018315,
+          "nll": 0.6935220326416868,
+          "updates": 364,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.06941391941391942,
+            "lower": -0.1290799378295188,
+            "repairs": 82,
+            "harms": 107,
+            "flips": 189
+          },
+          "vsFIX": {
+            "delta": 0.013827838827838827,
+            "lower": -0.013463855421686747,
+            "repairs": 66,
+            "harms": 64,
+            "flips": 130
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "COUNT8-FIX",
+          "ba": 0.5525641025641026,
+          "nll": 0.6885482779516279,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0.08324175824175825,
+            "lower": 0.026282696177062376,
+            "repairs": 126,
+            "harms": 99,
+            "flips": 225
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "COUNT8-ONLINE",
+          "ba": 0.5525641025641026,
+          "nll": 0.6874555847133741,
+          "updates": 366,
+          "vsLAST": {
+            "delta": 0.06538461538461537,
+            "lower": 0.002125365778530723,
+            "repairs": 105,
+            "harms": 81,
+            "flips": 186
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "COUNT8-DELAY",
+          "ba": 0.5525641025641026,
+          "nll": 0.6873522485902775,
+          "updates": 364,
+          "vsLAST": {
+            "delta": 0.06941391941391942,
+            "lower": 0.004280585473626071,
+            "repairs": 107,
+            "harms": 82,
+            "flips": 189
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "NOVEL-FIX",
+          "ba": 0.5162087912087912,
+          "nll": 0.6973466041233124,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0.046886446886446886,
+            "lower": 0.014130534843045196,
+            "repairs": 82,
+            "harms": 72,
+            "flips": 154
+          },
+          "vsCOUNT": {
+            "delta": -0.03635531135531136,
+            "lower": -0.07972015097118659,
+            "repairs": 77,
+            "harms": 94,
+            "flips": 171
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": -0.00641025641025641,
+            "lower": -0.013245033112582781,
+            "repairs": 0,
+            "harms": 2,
+            "flips": 2
+          }
+        },
+        {
+          "name": "NOVEL-ONLINE",
+          "ba": 0.5226190476190476,
+          "nll": 0.6977100501331182,
+          "updates": 366,
+          "vsLAST": {
+            "delta": 0.03543956043956044,
+            "lower": -0.0019385342789598123,
+            "repairs": 91,
+            "harms": 82,
+            "flips": 173
+          },
+          "vsCOUNT": {
+            "delta": -0.029945054945054946,
+            "lower": -0.07183063742925186,
+            "repairs": 78,
+            "harms": 93,
+            "flips": 171
+          },
+          "vsFIX": {
+            "delta": 0.00641025641025641,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 0,
+            "flips": 2
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "NOVEL-DELAY",
+          "ba": 0.5226190476190476,
+          "nll": 0.6976126298532297,
+          "updates": 364,
+          "vsLAST": {
+            "delta": 0.03946886446886447,
+            "lower": 0.002127659574468088,
+            "repairs": 91,
+            "harms": 81,
+            "flips": 172
+          },
+          "vsCOUNT": {
+            "delta": -0.029945054945054946,
+            "lower": -0.07183063742925186,
+            "repairs": 78,
+            "harms": 93,
+            "flips": 171
+          },
+          "vsFIX": {
+            "delta": 0.00641025641025641,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 0,
+            "flips": 2
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "BAG-FIX",
+          "ba": 0.4990842490842491,
+          "nll": 0.6964576301847528,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0.029761904761904767,
+            "lower": -0.009344660194174736,
+            "repairs": 94,
+            "harms": 113,
+            "flips": 207
+          },
+          "vsCOUNT": {
+            "delta": -0.053479853479853456,
+            "lower": -0.08927435237085293,
+            "repairs": 71,
+            "harms": 117,
+            "flips": 188
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0.014652014652014655,
+            "lower": 0.0010452533202164292,
+            "repairs": 12,
+            "harms": 10,
+            "flips": 22
+          }
+        },
+        {
+          "name": "BAG-ONLINE",
+          "ba": 0.48040293040293036,
+          "nll": 0.6967313646382999,
+          "updates": 366,
+          "vsLAST": {
+            "delta": -0.00677655677655678,
+            "lower": -0.04749306728715774,
+            "repairs": 70,
+            "harms": 95,
+            "flips": 165
+          },
+          "vsCOUNT": {
+            "delta": -0.07216117216117215,
+            "lower": -0.11410865716149471,
+            "repairs": 64,
+            "harms": 113,
+            "flips": 177
+          },
+          "vsFIX": {
+            "delta": -0.01868131868131868,
+            "lower": -0.037389380530973446,
+            "repairs": 11,
+            "harms": 14,
+            "flips": 25
+          },
+          "vsDELAY": {
+            "delta": -0.004029304029304029,
+            "lower": -0.015370370370370371,
+            "repairs": 6,
+            "harms": 7,
+            "flips": 13
+          }
+        },
+        {
+          "name": "BAG-DELAY",
+          "ba": 0.48443223443223443,
+          "nll": 0.6967450052089489,
+          "updates": 364,
+          "vsLAST": {
+            "delta": 0.0012820512820512775,
+            "lower": -0.03844404742569432,
+            "repairs": 74,
+            "harms": 97,
+            "flips": 171
+          },
+          "vsCOUNT": {
+            "delta": -0.06813186813186814,
+            "lower": -0.10896370394995317,
+            "repairs": 66,
+            "harms": 114,
+            "flips": 180
+          },
+          "vsFIX": {
+            "delta": -0.014652014652014655,
+            "lower": -0.029598108747044917,
+            "repairs": 10,
+            "harms": 12,
+            "flips": 22
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "JOINT-FIX",
+          "ba": 0.5186813186813187,
+          "nll": 0.7394484746244631,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0.04935897435897435,
+            "lower": 0.016364955121037195,
+            "repairs": 82,
+            "harms": 72,
+            "flips": 154
+          },
+          "vsCOUNT": {
+            "delta": -0.03388278388278388,
+            "lower": -0.07737273313081101,
+            "repairs": 78,
+            "harms": 95,
+            "flips": 173
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": -0.002380952380952381,
+            "lower": -0.007246376811594203,
+            "repairs": 0,
+            "harms": 1,
+            "flips": 1
+          }
+        },
+        {
+          "name": "JOINT-ONLINE",
+          "ba": 0.5210622710622711,
+          "nll": 0.7304239746524033,
+          "updates": 366,
+          "vsLAST": {
+            "delta": 0.03388278388278389,
+            "lower": -0.004408146528157464,
+            "repairs": 90,
+            "harms": 82,
+            "flips": 172
+          },
+          "vsCOUNT": {
+            "delta": -0.0315018315018315,
+            "lower": -0.07351847260104141,
+            "repairs": 78,
+            "harms": 94,
+            "flips": 172
+          },
+          "vsFIX": {
+            "delta": 0.002380952380952381,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "JOINT-DELAY",
+          "ba": 0.5210622710622711,
+          "nll": 0.7303223134910006,
+          "updates": 364,
+          "vsLAST": {
+            "delta": 0.0379120879120879,
+            "lower": -0.00003099429704934986,
+            "repairs": 90,
+            "harms": 81,
+            "flips": 171
+          },
+          "vsCOUNT": {
+            "delta": -0.0315018315018315,
+            "lower": -0.07351847260104141,
+            "repairs": 78,
+            "harms": 94,
+            "flips": 172
+          },
+          "vsFIX": {
+            "delta": 0.002380952380952381,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "GAP-FIX",
+          "ba": 0.5218864468864469,
+          "nll": 0.6950629718757739,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0.05256410256410256,
+            "lower": 0.018296627136916682,
+            "repairs": 82,
+            "harms": 71,
+            "flips": 153
+          },
+          "vsCOUNT": {
+            "delta": -0.030677655677655673,
+            "lower": -0.07579558161322494,
+            "repairs": 78,
+            "harms": 94,
+            "flips": 172
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "GAP-ONLINE",
+          "ba": 0.5218864468864469,
+          "nll": 0.694943516116087,
+          "updates": 366,
+          "vsLAST": {
+            "delta": 0.03470695970695971,
+            "lower": -0.00501677294569192,
+            "repairs": 89,
+            "harms": 81,
+            "flips": 170
+          },
+          "vsCOUNT": {
+            "delta": -0.030677655677655673,
+            "lower": -0.07579558161322494,
+            "repairs": 78,
+            "harms": 94,
+            "flips": 172
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "GAP-DELAY",
+          "ba": 0.5218864468864469,
+          "nll": 0.6948489501184852,
+          "updates": 364,
+          "vsLAST": {
+            "delta": 0.03873626373626374,
+            "lower": -0.00003099429704934986,
+            "repairs": 89,
+            "harms": 80,
+            "flips": 169
+          },
+          "vsCOUNT": {
+            "delta": -0.030677655677655673,
+            "lower": -0.07579558161322494,
+            "repairs": 78,
+            "harms": 94,
+            "flips": 172
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2017,
+      "hi": 2018,
+      "n": 365,
+      "train": 1753,
+      "classes": [
+        148,
+        217
+      ],
+      "results": [
+        {
+          "name": "LAST-FIX",
+          "ba": 0.46596711919292566,
+          "nll": 0.693561722391606,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.02582824760244115,
+            "lower": -0.07243244973748239,
+            "repairs": 65,
+            "harms": 86,
+            "flips": 151
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": -0.01198779424585876,
+            "lower": -0.06663914878004037,
+            "repairs": 101,
+            "harms": 109,
+            "flips": 210
+          }
+        },
+        {
+          "name": "LAST-ONLINE",
+          "ba": 0.4813332918171628,
+          "nll": 0.6932370549552563,
+          "updates": 365,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.011224934612031383,
+            "lower": -0.08087955927051671,
+            "repairs": 83,
+            "harms": 93,
+            "flips": 176
+          },
+          "vsFIX": {
+            "delta": 0.015366172624237139,
+            "lower": -0.05078636959370904,
+            "repairs": 110,
+            "harms": 101,
+            "flips": 211
+          },
+          "vsDELAY": {
+            "delta": 0.0033783783783783786,
+            "lower": -0.022410390271853313,
+            "repairs": 11,
+            "harms": 10,
+            "flips": 21
+          }
+        },
+        {
+          "name": "LAST-DELAY",
+          "ba": 0.4779549134387844,
+          "nll": 0.6932321454008914,
+          "updates": 363,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.010150703699090796,
+            "lower": -0.07876175548589343,
+            "repairs": 87,
+            "harms": 97,
+            "flips": 184
+          },
+          "vsFIX": {
+            "delta": 0.01198779424585876,
+            "lower": -0.043417882478918486,
+            "repairs": 109,
+            "harms": 101,
+            "flips": 210
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "COUNT8-FIX",
+          "ba": 0.4917953667953668,
+          "nll": 0.7049033852367645,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0.02582824760244115,
+            "lower": -0.03028584392014519,
+            "repairs": 86,
+            "harms": 65,
+            "flips": 151
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0.0036897496574915933,
+            "lower": -0.004977004977004977,
+            "repairs": 6,
+            "harms": 3,
+            "flips": 9
+          }
+        },
+        {
+          "name": "COUNT8-ONLINE",
+          "ba": 0.49255822642919417,
+          "nll": 0.6990262398766837,
+          "updates": 365,
+          "vsLAST": {
+            "delta": 0.011224934612031383,
+            "lower": -0.05711823721302395,
+            "repairs": 93,
+            "harms": 83,
+            "flips": 176
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsFIX": {
+            "delta": 0.0007628596338273771,
+            "lower": -0.00966183574879227,
+            "repairs": 5,
+            "harms": 7,
+            "flips": 12
+          },
+          "vsDELAY": {
+            "delta": 0.004452609291318969,
+            "lower": -0.0033151080945198596,
+            "repairs": 2,
+            "harms": 1,
+            "flips": 3
+          }
+        },
+        {
+          "name": "COUNT8-DELAY",
+          "ba": 0.4881056171378752,
+          "nll": 0.6988442642983893,
+          "updates": 363,
+          "vsLAST": {
+            "delta": 0.010150703699090796,
+            "lower": -0.06040848123560494,
+            "repairs": 97,
+            "harms": 87,
+            "flips": 184
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsFIX": {
+            "delta": -0.0036897496574915933,
+            "lower": -0.013730632422981854,
+            "repairs": 3,
+            "harms": 6,
+            "flips": 9
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "NOVEL-FIX",
+          "ba": 0.47319093286835223,
+          "nll": 0.7003448839278836,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0.007223813675426578,
+            "lower": -0.05426261636452719,
+            "repairs": 106,
+            "harms": 101,
+            "flips": 207
+          },
+          "vsCOUNT": {
+            "delta": -0.018604433927014573,
+            "lower": -0.0789330430048993,
+            "repairs": 75,
+            "harms": 91,
+            "flips": 166
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0.0033783783783783786,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          }
+        },
+        {
+          "name": "NOVEL-ONLINE",
+          "ba": 0.46981255448997383,
+          "nll": 0.699155551657705,
+          "updates": 365,
+          "vsLAST": {
+            "delta": -0.01152073732718894,
+            "lower": -0.08087774294670846,
+            "repairs": 97,
+            "harms": 102,
+            "flips": 199
+          },
+          "vsCOUNT": {
+            "delta": -0.02274567193922032,
+            "lower": -0.08447488584474885,
+            "repairs": 71,
+            "harms": 86,
+            "flips": 157
+          },
+          "vsFIX": {
+            "delta": -0.0033783783783783786,
+            "lower": -0.010344827586206896,
+            "repairs": 0,
+            "harms": 1,
+            "flips": 1
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "NOVEL-DELAY",
+          "ba": 0.46981255448997383,
+          "nll": 0.6990950749324806,
+          "updates": 363,
+          "vsLAST": {
+            "delta": -0.008142358948810562,
+            "lower": -0.06858678955453149,
+            "repairs": 95,
+            "harms": 99,
+            "flips": 194
+          },
+          "vsCOUNT": {
+            "delta": -0.018293062647901356,
+            "lower": -0.08104907471736246,
+            "repairs": 73,
+            "harms": 87,
+            "flips": 160
+          },
+          "vsFIX": {
+            "delta": -0.0033783783783783786,
+            "lower": -0.010344827586206896,
+            "repairs": 0,
+            "harms": 1,
+            "flips": 1
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "BAG-FIX",
+          "ba": 0.47297297297297297,
+          "nll": 0.70167883635721,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0.007005853780047339,
+            "lower": -0.024912987726689845,
+            "repairs": 61,
+            "harms": 85,
+            "flips": 146
+          },
+          "vsCOUNT": {
+            "delta": -0.018822393822393813,
+            "lower": -0.06781906403626384,
+            "repairs": 83,
+            "harms": 128,
+            "flips": 211
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": -0.020285838834225932,
+            "lower": -0.06047819971870604,
+            "repairs": 11,
+            "harms": 24,
+            "flips": 35
+          }
+        },
+        {
+          "name": "BAG-ONLINE",
+          "ba": 0.48988043342882054,
+          "nll": 0.6970747428362807,
+          "updates": 365,
+          "vsLAST": {
+            "delta": 0.008547141611657733,
+            "lower": -0.03244210949002811,
+            "repairs": 55,
+            "harms": 76,
+            "flips": 131
+          },
+          "vsCOUNT": {
+            "delta": -0.0026777930003736294,
+            "lower": -0.050051412326861444,
+            "repairs": 75,
+            "harms": 106,
+            "flips": 181
+          },
+          "vsFIX": {
+            "delta": 0.016907460455847553,
+            "lower": -0.010231794353565339,
+            "repairs": 24,
+            "harms": 12,
+            "flips": 36
+          },
+          "vsDELAY": {
+            "delta": -0.0033783783783783786,
+            "lower": -0.02110068313860691,
+            "repairs": 3,
+            "harms": 4,
+            "flips": 7
+          }
+        },
+        {
+          "name": "BAG-DELAY",
+          "ba": 0.4932588118071989,
+          "nll": 0.6970785963496223,
+          "updates": 363,
+          "vsLAST": {
+            "delta": 0.015303898368414476,
+            "lower": -0.01968814464264046,
+            "repairs": 56,
+            "harms": 75,
+            "flips": 131
+          },
+          "vsCOUNT": {
+            "delta": 0.00515319466932368,
+            "lower": -0.04515873015873015,
+            "repairs": 78,
+            "harms": 107,
+            "flips": 185
+          },
+          "vsFIX": {
+            "delta": 0.020285838834225932,
+            "lower": -0.01057378079436903,
+            "repairs": 24,
+            "harms": 11,
+            "flips": 35
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "JOINT-FIX",
+          "ba": 0.4708867854029144,
+          "nll": 0.7158040511928346,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0.00491966620998879,
+            "lower": -0.055371821217570005,
+            "repairs": 107,
+            "harms": 103,
+            "flips": 210
+          },
+          "vsCOUNT": {
+            "delta": -0.02090858139245235,
+            "lower": -0.07528881630678039,
+            "repairs": 75,
+            "harms": 92,
+            "flips": 167
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0.004452609291318969,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 1,
+            "flips": 3
+          }
+        },
+        {
+          "name": "JOINT-ONLINE",
+          "ba": 0.46643417611159543,
+          "nll": 0.7108879656963374,
+          "updates": 365,
+          "vsLAST": {
+            "delta": -0.014899115705567319,
+            "lower": -0.08064263322884013,
+            "repairs": 95,
+            "harms": 101,
+            "flips": 196
+          },
+          "vsCOUNT": {
+            "delta": -0.0261240503175987,
+            "lower": -0.08240360148757095,
+            "repairs": 71,
+            "harms": 87,
+            "flips": 158
+          },
+          "vsFIX": {
+            "delta": -0.004452609291318969,
+            "lower": -0.012640901771336555,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "JOINT-DELAY",
+          "ba": 0.46643417611159543,
+          "nll": 0.7107979657021534,
+          "updates": 363,
+          "vsLAST": {
+            "delta": -0.01152073732718894,
+            "lower": -0.06884355460114949,
+            "repairs": 93,
+            "harms": 98,
+            "flips": 191
+          },
+          "vsCOUNT": {
+            "delta": -0.021671441026279735,
+            "lower": -0.08032915360501566,
+            "repairs": 73,
+            "harms": 88,
+            "flips": 161
+          },
+          "vsFIX": {
+            "delta": -0.004452609291318969,
+            "lower": -0.012640901771336555,
+            "repairs": 1,
+            "harms": 2,
+            "flips": 3
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "GAP-FIX",
+          "ba": 0.4776435421596712,
+          "nll": 0.6990897956668203,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0.011676422966745547,
+            "lower": -0.05063521471580759,
+            "repairs": 108,
+            "harms": 102,
+            "flips": 210
+          },
+          "vsCOUNT": {
+            "delta": -0.0141518246356956,
+            "lower": -0.07380906646177487,
+            "repairs": 76,
+            "harms": 91,
+            "flips": 167
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0.0033783783783783786,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          }
+        },
+        {
+          "name": "GAP-ONLINE",
+          "ba": 0.4742651637812928,
+          "nll": 0.698338378586053,
+          "updates": 365,
+          "vsLAST": {
+            "delta": -0.007068128035869972,
+            "lower": -0.07310997633578278,
+            "repairs": 97,
+            "harms": 101,
+            "flips": 198
+          },
+          "vsCOUNT": {
+            "delta": -0.018293062647901356,
+            "lower": -0.07695835626490552,
+            "repairs": 72,
+            "harms": 86,
+            "flips": 158
+          },
+          "vsFIX": {
+            "delta": -0.0033783783783783786,
+            "lower": -0.010344827586206896,
+            "repairs": 0,
+            "harms": 1,
+            "flips": 1
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "GAP-DELAY",
+          "ba": 0.4742651637812928,
+          "nll": 0.6982713005616837,
+          "updates": 363,
+          "vsLAST": {
+            "delta": -0.0036897496574915933,
+            "lower": -0.06285319804777806,
+            "repairs": 96,
+            "harms": 99,
+            "flips": 195
+          },
+          "vsCOUNT": {
+            "delta": -0.013840453356582384,
+            "lower": -0.07616666666666667,
+            "repairs": 74,
+            "harms": 87,
+            "flips": 161
+          },
+          "vsFIX": {
+            "delta": -0.0033783783783783786,
+            "lower": -0.010344827586206896,
+            "repairs": 0,
+            "harms": 1,
+            "flips": 1
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2018,
+      "hi": 2019,
+      "n": 365,
+      "train": 2118,
+      "classes": [
+        186,
+        179
+      ],
+      "results": [
+        {
+          "name": "LAST-FIX",
+          "ba": 0.4436835465849702,
+          "nll": 0.6942217647598695,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.06251877215113834,
+            "lower": -0.10827528224837857,
+            "repairs": 114,
+            "harms": 138,
+            "flips": 252
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": -0.04406199315191926,
+            "lower": -0.09470933043268068,
+            "repairs": 84,
+            "harms": 100,
+            "flips": 184
+          }
+        },
+        {
+          "name": "LAST-ONLINE",
+          "ba": 0.49022346368715086,
+          "nll": 0.6934755252622714,
+          "updates": 365,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.030470955727758757,
+            "lower": -0.06659441233140656,
+            "repairs": 83,
+            "harms": 95,
+            "flips": 178
+          },
+          "vsFIX": {
+            "delta": 0.04653991710218057,
+            "lower": -0.0055248618784530384,
+            "repairs": 101,
+            "harms": 84,
+            "flips": 185
+          },
+          "vsDELAY": {
+            "delta": 0.002477923950261308,
+            "lower": -0.0012788108563519286,
+            "repairs": 3,
+            "harms": 2,
+            "flips": 5
+          }
+        },
+        {
+          "name": "LAST-DELAY",
+          "ba": 0.4877455397368895,
+          "nll": 0.6934373475167398,
+          "updates": 363,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.03305400372439478,
+            "lower": -0.06548369663123761,
+            "repairs": 86,
+            "harms": 99,
+            "flips": 185
+          },
+          "vsFIX": {
+            "delta": 0.04406199315191926,
+            "lower": -0.006315789473684209,
+            "repairs": 100,
+            "harms": 84,
+            "flips": 184
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "COUNT8-FIX",
+          "ba": 0.5062023187361085,
+          "nll": 0.6986915456530797,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0.06251877215113834,
+            "lower": 0.01517835695411962,
+            "repairs": 138,
+            "harms": 114,
+            "flips": 252
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": -0.014597224725175707,
+            "lower": -0.03712722462722463,
+            "repairs": 13,
+            "harms": 18,
+            "flips": 31
+          }
+        },
+        {
+          "name": "COUNT8-ONLINE",
+          "ba": 0.5206944194149096,
+          "nll": 0.6965502716785293,
+          "updates": 365,
+          "vsLAST": {
+            "delta": 0.030470955727758757,
+            "lower": -0.00638138138138139,
+            "repairs": 95,
+            "harms": 83,
+            "flips": 178
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsFIX": {
+            "delta": 0.014492100678800983,
+            "lower": -0.01109409715967093,
+            "repairs": 20,
+            "harms": 15,
+            "flips": 35
+          },
+          "vsDELAY": {
+            "delta": -0.00010512404637472205,
+            "lower": -0.008152173913043478,
+            "repairs": 2,
+            "harms": 2,
+            "flips": 4
+          }
+        },
+        {
+          "name": "COUNT8-DELAY",
+          "ba": 0.5207995434612843,
+          "nll": 0.6963192837046065,
+          "updates": 363,
+          "vsLAST": {
+            "delta": 0.03305400372439478,
+            "lower": 0.00040584415584414557,
+            "repairs": 99,
+            "harms": 86,
+            "flips": 185
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsFIX": {
+            "delta": 0.014597224725175707,
+            "lower": -0.00882335257335257,
+            "repairs": 18,
+            "harms": 13,
+            "flips": 31
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "NOVEL-FIX",
+          "ba": 0.4891722232234036,
+          "nll": 0.6968397934430105,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0.045488676638433354,
+            "lower": -0.010623272027887966,
+            "repairs": 72,
+            "harms": 55,
+            "flips": 127
+          },
+          "vsCOUNT": {
+            "delta": -0.01703009551270499,
+            "lower": -0.06335997115904585,
+            "repairs": 96,
+            "harms": 103,
+            "flips": 199
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0.0014717366492461095,
+            "lower": -0.017102159317728183,
+            "repairs": 20,
+            "harms": 20,
+            "flips": 40
+          }
+        },
+        {
+          "name": "NOVEL-ONLINE",
+          "ba": 0.49328707875292843,
+          "nll": 0.6965767276876782,
+          "updates": 365,
+          "vsLAST": {
+            "delta": 0.003063615065777618,
+            "lower": -0.04574525582512612,
+            "repairs": 89,
+            "harms": 87,
+            "flips": 176
+          },
+          "vsCOUNT": {
+            "delta": -0.02740734066198114,
+            "lower": -0.06954887218045112,
+            "repairs": 87,
+            "harms": 97,
+            "flips": 184
+          },
+          "vsFIX": {
+            "delta": 0.004114855529524841,
+            "lower": -0.014134754335260118,
+            "repairs": 22,
+            "harms": 20,
+            "flips": 42
+          },
+          "vsDELAY": {
+            "delta": 0.00558659217877095,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 0,
+            "flips": 2
+          }
+        },
+        {
+          "name": "NOVEL-DELAY",
+          "ba": 0.48770048657415754,
+          "nll": 0.6965520487176771,
+          "updates": 363,
+          "vsLAST": {
+            "delta": -0.00004505316273202553,
+            "lower": -0.05045664844078592,
+            "repairs": 90,
+            "harms": 89,
+            "flips": 179
+          },
+          "vsCOUNT": {
+            "delta": -0.03309905688712681,
+            "lower": -0.07597597597597598,
+            "repairs": 87,
+            "harms": 99,
+            "flips": 186
+          },
+          "vsFIX": {
+            "delta": -0.0014717366492461095,
+            "lower": -0.018990572269260795,
+            "repairs": 20,
+            "harms": 20,
+            "flips": 40
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "BAG-FIX",
+          "ba": 0.4464768426743557,
+          "nll": 0.6929651332630926,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0.002793296089385475,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          },
+          "vsCOUNT": {
+            "delta": -0.059725476061752866,
+            "lower": -0.1066950021100862,
+            "repairs": 115,
+            "harms": 138,
+            "flips": 253
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": -0.026461224244608637,
+            "lower": -0.0792598605098605,
+            "repairs": 81,
+            "harms": 91,
+            "flips": 172
+          }
+        },
+        {
+          "name": "BAG-ONLINE",
+          "ba": 0.4784195350513606,
+          "nll": 0.6924239016470604,
+          "updates": 365,
+          "vsLAST": {
+            "delta": -0.011803928635790231,
+            "lower": -0.03425111459211953,
+            "repairs": 8,
+            "harms": 12,
+            "flips": 20
+          },
+          "vsCOUNT": {
+            "delta": -0.04227488436354899,
+            "lower": -0.08774436090225564,
+            "repairs": 82,
+            "harms": 98,
+            "flips": 180
+          },
+          "vsFIX": {
+            "delta": 0.031942692377004867,
+            "lower": -0.022369685323084313,
+            "repairs": 92,
+            "harms": 80,
+            "flips": 172
+          },
+          "vsDELAY": {
+            "delta": 0.005481468132396227,
+            "lower": -0.010777417027417028,
+            "repairs": 9,
+            "harms": 7,
+            "flips": 16
+          }
+        },
+        {
+          "name": "BAG-DELAY",
+          "ba": 0.47293806691896434,
+          "nll": 0.6923926730042584,
+          "updates": 363,
+          "vsLAST": {
+            "delta": -0.014807472817925153,
+            "lower": -0.02932582238823955,
+            "repairs": 9,
+            "harms": 14,
+            "flips": 23
+          },
+          "vsCOUNT": {
+            "delta": -0.04786147654231994,
+            "lower": -0.08446067821067821,
+            "repairs": 80,
+            "harms": 98,
+            "flips": 178
+          },
+          "vsFIX": {
+            "delta": 0.026461224244608637,
+            "lower": -0.024360902255639097,
+            "repairs": 91,
+            "harms": 81,
+            "flips": 172
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "JOINT-FIX",
+          "ba": 0.49454856730942515,
+          "nll": 0.7062706857962878,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0.050865020724454854,
+            "lower": -0.006231231231231229,
+            "repairs": 73,
+            "harms": 54,
+            "flips": 127
+          },
+          "vsCOUNT": {
+            "delta": -0.011653751426683491,
+            "lower": -0.05878378378378379,
+            "repairs": 97,
+            "harms": 102,
+            "flips": 199
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0.00943112873190365,
+            "lower": -0.010060060060060064,
+            "repairs": 20,
+            "harms": 17,
+            "flips": 37
+          }
+        },
+        {
+          "name": "JOINT-ONLINE",
+          "ba": 0.4905989067099177,
+          "nll": 0.706356590644477,
+          "updates": 365,
+          "vsLAST": {
+            "delta": 0.00037544302276686786,
+            "lower": -0.04846264712947394,
+            "repairs": 88,
+            "harms": 87,
+            "flips": 175
+          },
+          "vsCOUNT": {
+            "delta": -0.03009551270499189,
+            "lower": -0.07394894894894895,
+            "repairs": 86,
+            "harms": 97,
+            "flips": 183
+          },
+          "vsFIX": {
+            "delta": -0.003949660599507417,
+            "lower": -0.0220981204587762,
+            "repairs": 19,
+            "harms": 20,
+            "flips": 39
+          },
+          "vsDELAY": {
+            "delta": 0.005481468132396227,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 0,
+            "flips": 2
+          }
+        },
+        {
+          "name": "JOINT-DELAY",
+          "ba": 0.4851174385775215,
+          "nll": 0.7063318796417681,
+          "updates": 363,
+          "vsLAST": {
+            "delta": -0.0026281011593680542,
+            "lower": -0.05243799915931064,
+            "repairs": 88,
+            "harms": 88,
+            "flips": 176
+          },
+          "vsCOUNT": {
+            "delta": -0.03568210488376284,
+            "lower": -0.08183701657458564,
+            "repairs": 87,
+            "harms": 100,
+            "flips": 187
+          },
+          "vsFIX": {
+            "delta": -0.00943112873190365,
+            "lower": -0.027819548872180452,
+            "repairs": 17,
+            "harms": 20,
+            "flips": 37
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "GAP-FIX",
+          "ba": 0.49186039526641434,
+          "nll": 0.6954831196475846,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0.048176848681444104,
+            "lower": -0.009177635551261925,
+            "repairs": 72,
+            "harms": 54,
+            "flips": 126
+          },
+          "vsCOUNT": {
+            "delta": -0.014341923469694241,
+            "lower": -0.061861861861861864,
+            "repairs": 96,
+            "harms": 102,
+            "flips": 198
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": -0.001847179672012974,
+            "lower": -0.02977443609022556,
+            "repairs": 27,
+            "harms": 28,
+            "flips": 55
+          }
+        },
+        {
+          "name": "GAP-ONLINE",
+          "ba": 0.4965008710278128,
+          "nll": 0.6954752840160372,
+          "updates": 365,
+          "vsLAST": {
+            "delta": 0.0062774073406619835,
+            "lower": -0.0461644740794137,
+            "repairs": 85,
+            "harms": 82,
+            "flips": 167
+          },
+          "vsCOUNT": {
+            "delta": -0.024193548387096774,
+            "lower": -0.07252252252252252,
+            "repairs": 87,
+            "harms": 96,
+            "flips": 183
+          },
+          "vsFIX": {
+            "delta": 0.004640475761398449,
+            "lower": -0.01997356881119721,
+            "repairs": 29,
+            "harms": 27,
+            "flips": 56
+          },
+          "vsDELAY": {
+            "delta": 0.002793296089385475,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          }
+        },
+        {
+          "name": "GAP-DELAY",
+          "ba": 0.4937075749384273,
+          "nll": 0.695433406023786,
+          "updates": 363,
+          "vsLAST": {
+            "delta": 0.005962035201537819,
+            "lower": -0.046718309013390975,
+            "repairs": 85,
+            "harms": 82,
+            "flips": 167
+          },
+          "vsCOUNT": {
+            "delta": -0.027091968522856974,
+            "lower": -0.07790346907993967,
+            "repairs": 88,
+            "harms": 98,
+            "flips": 186
+          },
+          "vsFIX": {
+            "delta": 0.001847179672012974,
+            "lower": -0.0234375,
+            "repairs": 28,
+            "harms": 27,
+            "flips": 55
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2019,
+      "hi": 2020,
+      "n": 365,
+      "train": 2483,
+      "classes": [
+        177,
+        188
+      ],
+      "results": [
+        {
+          "name": "LAST-FIX",
+          "ba": 0.5100522899386946,
+          "nll": 0.6930181541675967,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": 0.0049885803582161315,
+            "lower": -0.03011469404912028,
+            "repairs": 52,
+            "harms": 50,
+            "flips": 102
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "LAST-ONLINE",
+          "ba": 0.5100522899386946,
+          "nll": 0.6932266237670531,
+          "updates": 365,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": 0.0049885803582161315,
+            "lower": -0.03011469404912028,
+            "repairs": 52,
+            "harms": 50,
+            "flips": 102
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "LAST-DELAY",
+          "ba": 0.5100522899386946,
+          "nll": 0.6932271058231702,
+          "updates": 363,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": 0.0049885803582161315,
+            "lower": -0.03011469404912028,
+            "repairs": 52,
+            "harms": 50,
+            "flips": 102
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "COUNT8-FIX",
+          "ba": 0.5050637095804784,
+          "nll": 0.6977215701635896,
+          "updates": 0,
+          "vsLAST": {
+            "delta": -0.0049885803582161315,
+            "lower": -0.04483457327768705,
+            "repairs": 50,
+            "harms": 52,
+            "flips": 102
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "COUNT8-ONLINE",
+          "ba": 0.5050637095804784,
+          "nll": 0.6978472107127324,
+          "updates": 365,
+          "vsLAST": {
+            "delta": -0.0049885803582161315,
+            "lower": -0.04483457327768705,
+            "repairs": 50,
+            "harms": 52,
+            "flips": 102
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "COUNT8-DELAY",
+          "ba": 0.5050637095804784,
+          "nll": 0.6976733927071274,
+          "updates": 363,
+          "vsLAST": {
+            "delta": -0.0049885803582161315,
+            "lower": -0.04483457327768705,
+            "repairs": 50,
+            "harms": 52,
+            "flips": 102
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "NOVEL-FIX",
+          "ba": 0.5005860079336458,
+          "nll": 0.6902860824121582,
+          "updates": 0,
+          "vsLAST": {
+            "delta": -0.009466282005048687,
+            "lower": -0.06727454182544002,
+            "repairs": 88,
+            "harms": 91,
+            "flips": 179
+          },
+          "vsCOUNT": {
+            "delta": -0.004477701646832553,
+            "lower": -0.04488219737949273,
+            "repairs": 83,
+            "harms": 84,
+            "flips": 167
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": -0.010473013583363385,
+            "lower": -0.05143692011085673,
+            "repairs": 32,
+            "harms": 36,
+            "flips": 68
+          }
+        },
+        {
+          "name": "NOVEL-ONLINE",
+          "ba": 0.5137185959850943,
+          "nll": 0.688780566504422,
+          "updates": 365,
+          "vsLAST": {
+            "delta": 0.0036663060463998053,
+            "lower": -0.057437098420704984,
+            "repairs": 88,
+            "harms": 86,
+            "flips": 174
+          },
+          "vsCOUNT": {
+            "delta": 0.008654886404615938,
+            "lower": -0.03494623655913978,
+            "repairs": 84,
+            "harms": 80,
+            "flips": 164
+          },
+          "vsFIX": {
+            "delta": 0.01313258805144849,
+            "lower": -0.024324324324324326,
+            "repairs": 37,
+            "harms": 32,
+            "flips": 69
+          },
+          "vsDELAY": {
+            "delta": 0.0026595744680851063,
+            "lower": -0.005649717514124294,
+            "repairs": 2,
+            "harms": 1,
+            "flips": 3
+          }
+        },
+        {
+          "name": "NOVEL-DELAY",
+          "ba": 0.5110590215170092,
+          "nll": 0.6889558088457045,
+          "updates": 363,
+          "vsLAST": {
+            "delta": 0.001006731578314702,
+            "lower": -0.062432220749487885,
+            "repairs": 88,
+            "harms": 87,
+            "flips": 175
+          },
+          "vsCOUNT": {
+            "delta": 0.005995311936530835,
+            "lower": -0.04203007518796992,
+            "repairs": 83,
+            "harms": 80,
+            "flips": 163
+          },
+          "vsFIX": {
+            "delta": 0.010473013583363385,
+            "lower": -0.02857915614857555,
+            "repairs": 36,
+            "harms": 32,
+            "flips": 68
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "BAG-FIX",
+          "ba": 0.5127118644067796,
+          "nll": 0.6938458643748275,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0.0026595744680851063,
+            "lower": -0.005988023952095809,
+            "repairs": 2,
+            "harms": 1,
+            "flips": 3
+          },
+          "vsCOUNT": {
+            "delta": 0.007648154826301238,
+            "lower": -0.029242424242424243,
+            "repairs": 52,
+            "harms": 49,
+            "flips": 101
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "BAG-ONLINE",
+          "ba": 0.5127118644067796,
+          "nll": 0.6941609117885877,
+          "updates": 365,
+          "vsLAST": {
+            "delta": 0.0026595744680851063,
+            "lower": -0.005988023952095809,
+            "repairs": 2,
+            "harms": 1,
+            "flips": 3
+          },
+          "vsCOUNT": {
+            "delta": 0.007648154826301238,
+            "lower": -0.029242424242424243,
+            "repairs": 52,
+            "harms": 49,
+            "flips": 101
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "BAG-DELAY",
+          "ba": 0.5127118644067796,
+          "nll": 0.694165875433968,
+          "updates": 363,
+          "vsLAST": {
+            "delta": 0.0026595744680851063,
+            "lower": -0.005988023952095809,
+            "repairs": 2,
+            "harms": 1,
+            "flips": 3
+          },
+          "vsCOUNT": {
+            "delta": 0.007648154826301238,
+            "lower": -0.029242424242424243,
+            "repairs": 52,
+            "harms": 49,
+            "flips": 101
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "JOINT-FIX",
+          "ba": 0.5005860079336458,
+          "nll": 0.6937901061801425,
+          "updates": 0,
+          "vsLAST": {
+            "delta": -0.009466282005048687,
+            "lower": -0.06727454182544002,
+            "repairs": 88,
+            "harms": 91,
+            "flips": 179
+          },
+          "vsCOUNT": {
+            "delta": -0.004477701646832553,
+            "lower": -0.04488219737949273,
+            "repairs": 83,
+            "harms": 84,
+            "flips": 167
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": -0.00649116480346195,
+            "lower": -0.052748683174910695,
+            "repairs": 40,
+            "harms": 43,
+            "flips": 83
+          }
+        },
+        {
+          "name": "JOINT-ONLINE",
+          "ba": 0.5125616059622551,
+          "nll": 0.6929326743257285,
+          "updates": 365,
+          "vsLAST": {
+            "delta": 0.002509316023560519,
+            "lower": -0.0610049284769804,
+            "repairs": 92,
+            "harms": 90,
+            "flips": 182
+          },
+          "vsCOUNT": {
+            "delta": 0.007497896381776656,
+            "lower": -0.03863636363636363,
+            "repairs": 87,
+            "harms": 83,
+            "flips": 170
+          },
+          "vsFIX": {
+            "delta": 0.01197559802860921,
+            "lower": -0.03164081289081289,
+            "repairs": 44,
+            "harms": 39,
+            "flips": 83
+          },
+          "vsDELAY": {
+            "delta": 0.005484433225147254,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 0,
+            "flips": 2
+          }
+        },
+        {
+          "name": "JOINT-DELAY",
+          "ba": 0.5070771727371078,
+          "nll": 0.6929869852378828,
+          "updates": 363,
+          "vsLAST": {
+            "delta": -0.0029751172015867328,
+            "lower": -0.06625145020455517,
+            "repairs": 91,
+            "harms": 91,
+            "flips": 182
+          },
+          "vsCOUNT": {
+            "delta": 0.002013463156629404,
+            "lower": -0.048923856031832164,
+            "repairs": 86,
+            "harms": 84,
+            "flips": 170
+          },
+          "vsFIX": {
+            "delta": 0.00649116480346195,
+            "lower": -0.03813126763946435,
+            "repairs": 43,
+            "harms": 40,
+            "flips": 83
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "GAP-FIX",
+          "ba": 0.49792643346556076,
+          "nll": 0.6901089066814526,
+          "updates": 0,
+          "vsLAST": {
+            "delta": -0.012125856473133792,
+            "lower": -0.06902255639097744,
+            "repairs": 88,
+            "harms": 92,
+            "flips": 180
+          },
+          "vsCOUNT": {
+            "delta": -0.00713727611491766,
+            "lower": -0.046798780487804885,
+            "repairs": 84,
+            "harms": 86,
+            "flips": 170
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": -0.024777617502103614,
+            "lower": -0.06125698491858439,
+            "repairs": 31,
+            "harms": 41,
+            "flips": 72
+          }
+        },
+        {
+          "name": "GAP-ONLINE",
+          "ba": 0.5227040509676644,
+          "nll": 0.6889028538261435,
+          "updates": 365,
+          "vsLAST": {
+            "delta": 0.012651761028969831,
+            "lower": -0.044237817701135614,
+            "repairs": 86,
+            "harms": 80,
+            "flips": 166
+          },
+          "vsCOUNT": {
+            "delta": 0.01764034138718596,
+            "lower": -0.027286933525664137,
+            "repairs": 87,
+            "harms": 79,
+            "flips": 166
+          },
+          "vsFIX": {
+            "delta": 0.024777617502103614,
+            "lower": -0.01273466642206323,
+            "repairs": 41,
+            "harms": 31,
+            "flips": 72
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "GAP-DELAY",
+          "ba": 0.5227040509676644,
+          "nll": 0.688936145066504,
+          "updates": 363,
+          "vsLAST": {
+            "delta": 0.012651761028969831,
+            "lower": -0.044237817701135614,
+            "repairs": 86,
+            "harms": 80,
+            "flips": 166
+          },
+          "vsCOUNT": {
+            "delta": 0.01764034138718596,
+            "lower": -0.027286933525664137,
+            "repairs": 87,
+            "harms": 79,
+            "flips": 166
+          },
+          "vsFIX": {
+            "delta": 0.024777617502103614,
+            "lower": -0.01273466642206323,
+            "repairs": 41,
+            "harms": 31,
+            "flips": 72
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2020,
+      "hi": 2022,
+      "n": 731,
+      "train": 2848,
+      "classes": [
+        333,
+        398
+      ],
+      "results": [
+        {
+          "name": "LAST-FIX",
+          "ba": 0.573618844975629,
+          "nll": 0.6919498619127857,
+          "updates": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": 0.05395596601626753,
+            "lower": 0.016226518246290754,
+            "repairs": 183,
+            "harms": 134,
+            "flips": 317
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "LAST-ONLINE",
+          "ba": 0.573618844975629,
+          "nll": 0.6901495900628674,
+          "updates": 731,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": 0.045441169813029106,
+            "lower": 0.013259471592804925,
+            "repairs": 132,
+            "harms": 97,
+            "flips": 229
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "LAST-DELAY",
+          "ba": 0.573618844975629,
+          "nll": 0.6901579994923065,
+          "updates": 729,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": 0.04418488840599393,
+            "lower": 0.012737096652308622,
+            "repairs": 131,
+            "harms": 97,
+            "flips": 228
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "COUNT8-FIX",
+          "ba": 0.5196628789593614,
+          "nll": 0.6963919883632235,
+          "updates": 0,
+          "vsLAST": {
+            "delta": -0.05395596601626753,
+            "lower": -0.09127846439404229,
+            "repairs": 134,
+            "harms": 183,
+            "flips": 317
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": -0.009771077610273599,
+            "lower": -0.02670283349058039,
+            "repairs": 37,
+            "harms": 52,
+            "flips": 89
+          }
+        },
+        {
+          "name": "COUNT8-ONLINE",
+          "ba": 0.5281776751625997,
+          "nll": 0.6948528087990921,
+          "updates": 731,
+          "vsLAST": {
+            "delta": -0.045441169813029106,
+            "lower": -0.08042235630358843,
+            "repairs": 97,
+            "harms": 132,
+            "flips": 229
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsFIX": {
+            "delta": 0.008514796203238417,
+            "lower": -0.006780145686593221,
+            "repairs": 51,
+            "harms": 37,
+            "flips": 88
+          },
+          "vsDELAY": {
+            "delta": -0.001256281407035176,
+            "lower": -0.0037593984962406013,
+            "repairs": 0,
+            "harms": 1,
+            "flips": 1
+          }
+        },
+        {
+          "name": "COUNT8-DELAY",
+          "ba": 0.529433956569635,
+          "nll": 0.6948424202628348,
+          "updates": 729,
+          "vsLAST": {
+            "delta": -0.04418488840599393,
+            "lower": -0.07949124986579549,
+            "repairs": 97,
+            "harms": 131,
+            "flips": 228
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsFIX": {
+            "delta": 0.009771077610273599,
+            "lower": -0.006066517043486118,
+            "repairs": 52,
+            "harms": 37,
+            "flips": 89
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "NOVEL-FIX",
+          "ba": 0.5224772511204672,
+          "nll": 0.6978648679658404,
+          "updates": 0,
+          "vsLAST": {
+            "delta": -0.05114159385516169,
+            "lower": -0.08528481012658228,
+            "repairs": 153,
+            "harms": 190,
+            "flips": 343
+          },
+          "vsCOUNT": {
+            "delta": 0.0028143721611058325,
+            "lower": -0.03319855695002828,
+            "repairs": 177,
+            "harms": 165,
+            "flips": 342
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": -0.02399007047248253,
+            "lower": -0.04044954044954045,
+            "repairs": 20,
+            "harms": 43,
+            "flips": 63
+          }
+        },
+        {
+          "name": "NOVEL-ONLINE",
+          "ba": 0.5464673215929498,
+          "nll": 0.6942598550108402,
+          "updates": 731,
+          "vsLAST": {
+            "delta": -0.027151523382679163,
+            "lower": -0.059791798774043545,
+            "repairs": 133,
+            "harms": 147,
+            "flips": 280
+          },
+          "vsCOUNT": {
+            "delta": 0.01828964643034995,
+            "lower": -0.018914956011730197,
+            "repairs": 179,
+            "harms": 158,
+            "flips": 337
+          },
+          "vsFIX": {
+            "delta": 0.02399007047248253,
+            "lower": 0.0061008861622358565,
+            "repairs": 43,
+            "harms": 20,
+            "flips": 63
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "NOVEL-DELAY",
+          "ba": 0.5464673215929498,
+          "nll": 0.6942376629816724,
+          "updates": 729,
+          "vsLAST": {
+            "delta": -0.027151523382679163,
+            "lower": -0.059791798774043545,
+            "repairs": 133,
+            "harms": 147,
+            "flips": 280
+          },
+          "vsCOUNT": {
+            "delta": 0.01703336502331477,
+            "lower": -0.020076794403892942,
+            "repairs": 179,
+            "harms": 159,
+            "flips": 338
+          },
+          "vsFIX": {
+            "delta": 0.02399007047248253,
+            "lower": 0.0061008861622358565,
+            "repairs": 43,
+            "harms": 20,
+            "flips": 63
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "BAG-FIX",
+          "ba": 0.5676128389696229,
+          "nll": 0.6931505287155003,
+          "updates": 0,
+          "vsLAST": {
+            "delta": -0.006006006006006006,
+            "lower": -0.015157378740970073,
+            "repairs": 5,
+            "harms": 9,
+            "flips": 14
+          },
+          "vsCOUNT": {
+            "delta": 0.04794996001026152,
+            "lower": 0.011235489220563853,
+            "repairs": 179,
+            "harms": 134,
+            "flips": 313
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": -0.006496446194938657,
+            "lower": -0.013513513513513514,
+            "repairs": 2,
+            "harms": 6,
+            "flips": 8
+          }
+        },
+        {
+          "name": "BAG-ONLINE",
+          "ba": 0.5741092851645615,
+          "nll": 0.691018157059623,
+          "updates": 731,
+          "vsLAST": {
+            "delta": 0.0004904401889326512,
+            "lower": -0.004901960784313725,
+            "repairs": 3,
+            "harms": 3,
+            "flips": 6
+          },
+          "vsCOUNT": {
+            "delta": 0.04593161000196176,
+            "lower": 0.01263469989765818,
+            "repairs": 132,
+            "harms": 97,
+            "flips": 229
+          },
+          "vsFIX": {
+            "delta": 0.006496446194938657,
+            "lower": 0.00005287009063444179,
+            "repairs": 6,
+            "harms": 2,
+            "flips": 8
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "BAG-DELAY",
+          "ba": 0.5741092851645615,
+          "nll": 0.6910277288872737,
+          "updates": 729,
+          "vsLAST": {
+            "delta": 0.0004904401889326512,
+            "lower": -0.004901960784313725,
+            "repairs": 3,
+            "harms": 3,
+            "flips": 6
+          },
+          "vsCOUNT": {
+            "delta": 0.04467532859492659,
+            "lower": 0.011679007886340376,
+            "repairs": 131,
+            "harms": 97,
+            "flips": 228
+          },
+          "vsFIX": {
+            "delta": 0.006496446194938657,
+            "lower": 0.00005287009063444179,
+            "repairs": 6,
+            "harms": 2,
+            "flips": 8
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "JOINT-FIX",
+          "ba": 0.5194742481174642,
+          "nll": 0.708193396191525,
+          "updates": 0,
+          "vsLAST": {
+            "delta": -0.054144596858164695,
+            "lower": -0.08891238670694865,
+            "repairs": 154,
+            "harms": 193,
+            "flips": 347
+          },
+          "vsCOUNT": {
+            "delta": -0.00018863084189717216,
+            "lower": -0.03708042351881055,
+            "repairs": 174,
+            "harms": 164,
+            "flips": 338
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": -0.026993073475485532,
+            "lower": -0.04347247566909976,
+            "repairs": 20,
+            "harms": 45,
+            "flips": 65
+          }
+        },
+        {
+          "name": "JOINT-ONLINE",
+          "ba": 0.5464673215929498,
+          "nll": 0.7081935327501239,
+          "updates": 731,
+          "vsLAST": {
+            "delta": -0.027151523382679163,
+            "lower": -0.060274934323761215,
+            "repairs": 134,
+            "harms": 148,
+            "flips": 282
+          },
+          "vsCOUNT": {
+            "delta": 0.01828964643034995,
+            "lower": -0.0180306905370844,
+            "repairs": 176,
+            "harms": 155,
+            "flips": 331
+          },
+          "vsFIX": {
+            "delta": 0.026993073475485532,
+            "lower": 0.008220853338164684,
+            "repairs": 45,
+            "harms": 20,
+            "flips": 65
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "JOINT-DELAY",
+          "ba": 0.5464673215929498,
+          "nll": 0.7081718032822002,
+          "updates": 729,
+          "vsLAST": {
+            "delta": -0.027151523382679163,
+            "lower": -0.060274934323761215,
+            "repairs": 134,
+            "harms": 148,
+            "flips": 282
+          },
+          "vsCOUNT": {
+            "delta": 0.01703336502331477,
+            "lower": -0.019309462915601025,
+            "repairs": 176,
+            "harms": 156,
+            "flips": 332
+          },
+          "vsFIX": {
+            "delta": 0.026993073475485532,
+            "lower": 0.008220853338164684,
+            "repairs": 45,
+            "harms": 20,
+            "flips": 65
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "GAP-FIX",
+          "ba": 0.5305355606863145,
+          "nll": 0.697695558791918,
+          "updates": 0,
+          "vsLAST": {
+            "delta": -0.04308328428931444,
+            "lower": -0.07876847290640394,
+            "repairs": 152,
+            "harms": 182,
+            "flips": 334
+          },
+          "vsCOUNT": {
+            "delta": 0.01087268172695309,
+            "lower": -0.02575853350189633,
+            "repairs": 182,
+            "harms": 163,
+            "flips": 345
+          },
+          "vsFIX": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDELAY": {
+            "delta": -0.022733789065447357,
+            "lower": -0.03942367154859047,
+            "repairs": 20,
+            "harms": 42,
+            "flips": 62
+          }
+        },
+        {
+          "name": "GAP-ONLINE",
+          "ba": 0.5520130683447266,
+          "nll": 0.693247578980163,
+          "updates": 731,
+          "vsLAST": {
+            "delta": -0.021605776630902254,
+            "lower": -0.054983127109111365,
+            "repairs": 132,
+            "harms": 141,
+            "flips": 273
+          },
+          "vsCOUNT": {
+            "delta": 0.02383539318212685,
+            "lower": -0.01450251165042668,
+            "repairs": 179,
+            "harms": 153,
+            "flips": 332
+          },
+          "vsFIX": {
+            "delta": 0.021477507658412182,
+            "lower": 0.002544824898057088,
+            "repairs": 41,
+            "harms": 20,
+            "flips": 61
+          },
+          "vsDELAY": {
+            "delta": -0.001256281407035176,
+            "lower": -0.003740648379052369,
+            "repairs": 0,
+            "harms": 1,
+            "flips": 1
+          }
+        },
+        {
+          "name": "GAP-DELAY",
+          "ba": 0.5532693497517618,
+          "nll": 0.693243954907262,
+          "updates": 729,
+          "vsLAST": {
+            "delta": -0.02034949522386708,
+            "lower": -0.05356677249651068,
+            "repairs": 132,
+            "harms": 140,
+            "flips": 272
+          },
+          "vsCOUNT": {
+            "delta": 0.02383539318212685,
+            "lower": -0.013850133486176266,
+            "repairs": 179,
+            "harms": 153,
+            "flips": 332
+          },
+          "vsFIX": {
+            "delta": 0.022733789065447357,
+            "lower": 0.0045219638242894045,
+            "repairs": 42,
+            "harms": 20,
+            "flips": 62
+          },
+          "vsDELAY": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    }
+  ]
+}
