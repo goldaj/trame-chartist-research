@@ -4726,3 +4726,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Récurrence des signes à la même heure H1
 
 - [20 évaluations](../results/experiments/20261229_h1_same_hour_sign_recurrence/REPORT.md), deux replays,16 SHA,367 préfixes,16 fixtures. 4 243 TRAIN,4 416 inutilisées,1 363+1 363 DEV. P24 diffère de P23/P25 sur1028/1016 puis989/984 codes, pourtant CONTIG4/P23/P24/P25/OLD24 exact LAST54,996/56,800 %. WORD24 55,633 (42R37D, borne−0,275 vsLAST/−0,662 vsCOUNT8), puis56,315 (41R49D, borne−1,748). WORD/REV identiques. Aucun transport. **511 lots,22 668 évaluations (180 H1,331 autres),3 981 rapports lus,4 393 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Grammaire relative des sept phases J1
+
+- [60 évaluations](../results/experiments/20261229_d1_phase_relative_grammar/REPORT.md), 18/18 parité, deux replays,78 125 fixtures /185 signatures,116 préfixes. 2019 COUNT28 58,784 vsLAST48,995 borne+2,319 mais vsP7−1,885 ; JOINT0 56,125 borne+0,263 vsLAST/+0,569 vsCOUNT8, mais vsCOUNT28−7,495. Récent EXT0 57,540 (25R23D) vsLAST57,362 borne−1,355, cinq autres témoins positifs ; REL0 54,551, JOINT0 50,078. REL-INVERSE exact. Aucun transport. **512 lots,22 728 évaluations (180 H1,332 autres),3 981 rapports lus,4 393 restant.** Réserve fermée.
