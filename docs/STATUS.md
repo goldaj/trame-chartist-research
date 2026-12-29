@@ -4662,3 +4662,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Récence des extrema de la marche binaire J1
 
 - [60 évaluations](../results/experiments/20261229_d1_signed_walk_extreme_recency/REPORT.md), deux replays,256 mots,117 préfixes,150 répétitions d'extrema,88 discordances ordre/âge au renversement. ORDER2017 54,004 vs LAST46,597 borne+.716 mais négative vsCOUNT/REV. Récent 46,962 vs57,362 (193R259D borne−14,925), AGE-REV51,953 ; route54,567 (71R87D). Aucun transport. **498 lots,21 414 évaluations (176 H1,322 autres),3 861 rapports lus,4 513 restant.** Réserve fermée.
+
+- [Lecture historique 093](../research/glass_ceiling/historical_report_inventory_20261228/batch_093.md) : 20/20 SHA et tailles ; 3 881 rapports lus, 4 493 restant. CFE roulement masque choc et même effet versions distinctes ; réseau retard 2→3j seulement14,11 % mêmes mots, CSX zéro/N-A/seuil différents ; bloc BTC–ETH50,931 vsTWIN56,473, rondes8/203 un seul sens ; fusion même actif sous source unique et alias orthogonal ; DPR même mois cible et projections distincts. **498 lots,21 414 évaluations.** Aucun fit, réserve fermée.
