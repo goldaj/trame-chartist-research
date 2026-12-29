@@ -1,0 +1,3 @@
+# Rectification avant exécution
+
+Précision arithmétique : les données de prix sont en cents entiers, la largeur médiane est entière ou demi-entière. Échelle ×20 pour comparer exactement les touches aux extrémités 90/110% (18d et 22d) et au nominal 20d ; les milieux d'intervalles peuvent être demi-entiers et restent représentables. La fixture intérieure utilise des distances décroissantes dans le temps (9,8 ; 9,6 ; 9,2), de façon qu'un dernier contact différent apparaisse entre deux seuils de la grille; le premier exemple avait une dernière touche dominante. Aucun score n'a été exécuté ni observé avant cette rectification, aucun bras ni critère changé.

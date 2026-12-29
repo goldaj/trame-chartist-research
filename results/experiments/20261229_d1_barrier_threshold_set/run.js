@@ -25,9 +25,9 @@ function code(word,last){let z=word.findLastIndex(Boolean),a=z<0?8:7-z,age=a===8
 function possible(dist,d,last,rotate=false){
  // Threshold is real in [.9d,1.1d]. Equality counts as a touch.
  // All transition points and all open intervals are represented.
- let lo=.9*d,hi=1.1*d,cut=[...new Set([lo,hi,...dist.flat().filter(x=>x>=lo&&x<=hi)])].sort((a,b)=>a-b);
+ let lo=18*d,hi=22*d,nominal=20*d;dist=dist.map(v=>v.map(x=>Math.round(x*20)));let cut=[...new Set([lo,hi,...dist.flat().filter(x=>x>=lo&&x<=hi)])].sort((a,b)=>a-b);
  function at(v){let w=dist.map(([l,h])=>+(l>=v)+2*+(h>=v));if(rotate)w=[...w.slice(1),w[0]];return code(w,last)}
- let knots=[...cut,...cut.slice(1).map((b,j)=>(b+cut[j])/2)],all=[...new Set(knots.map(at))].sort((a,b)=>a-b),ends=[...new Set([at(lo),at(d),at(hi)])].sort((a,b)=>a-b),nom=at(d);
+ let knots=[...cut,...cut.slice(1).map((b,j)=>(b+cut[j])/2)],all=[...new Set(knots.map(at))].sort((a,b)=>a-b),ends=[...new Set([at(lo),at(nominal),at(hi)])].sort((a,b)=>a-b),nom=at(nominal);
  A(ends.every(x=>all.includes(x))&&all.includes(nom),"support subset");return{nom,all,ends}
 }
 function f(i,rs){
@@ -36,7 +36,7 @@ function f(i,rs){
 }
 let fixtures=0,interior=0;for(let i=0;i<6561;i++){let x=i,w=[];for(let j=0;j<4;j++){w.push([9+x%3]);x=Math.floor(x/3);w[j].push(9+x%3);x=Math.floor(x/3)}let z=[...w,...w];let a=possible(z,10,1),b=possible(z,10,1,true);for(let t of [9,9.25,9.5,9.75,10,10.25,10.5,10.75,11])A(a.all.includes(code(z.map(([l,h])=>+(l>=t)+2*+(h>=t)),1)),"grid");A(b.all.every(k=>k>=20&&k<40),"range");fixtures++}
 // Construct intermediate class that the endpoints and nominal need not cover.
-let z=[[9.2,0],[0,9.4],[0,0],[9.6,0],[0,0],[0,0],[0,0],[0,0]];let witness=possible(z,10,0);A(witness.all.some(k=>!witness.ends.includes(k)),"interior witness");fixtures++;
+let z=[[9.8,0],[0,9.6],[0,0],[9.2,0],[0,0],[0,0],[0,0],[0,0]];let witness=possible(z,10,0);A(witness.all.some(k=>!witness.ends.includes(k)),"interior witness");fixtures++;
 let cases=[],prefix=0;for(let i=32;i<rows.length-1;i++){let v=f(i,rows);if(i%31===0){A(JSON.stringify(v)===JSON.stringify(f(i,rows.slice(0,i+1))),"prefix");prefix++}cases.push({d:rows[i+1].d,y:+(rows[i+1].c>rows[i].c),...v})}
 function fit(tr,key,size,kind,field){
  let n=[0,0],c=Array.from({length:2},()=>Array(size).fill(0));
