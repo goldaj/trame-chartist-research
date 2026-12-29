@@ -5076,3 +5076,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Veto causal de désaccord du feedback multi-actifs
 
 - [224 scores +8 oracles](../results/experiments/20261229_world_peer_delay_veto/REPORT.md),160/160 BA et8/8 oracles repris,64 nouveaux,3 329 fixtures/184 préfixes/16 SHA/deux replays. BTC récent 333 non-hausses/398 hausses, nominal27R16D, veto parfait rétrospectif61,146 avec au moins8 dommages retirés. Veto1/7 retire1R0D : 58,765 borne+.106 vsLAST mais−.373 vs nominal ; intersection retire2R1D :58,790 borne+.128 vsLAST,−.515 vs nominal. Pas de transport 2019 ni gain robuste vs PEER/RAW. **581 lots, 29 848 évaluations (200 H1,381 autres), 4 601 rapports lus, 3 773 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 130
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_130.md), 20/20 SHA et tailles ; 4 621 rapports lus, 3 753 restant. DTS et H.15 date de mesure≠réception, fériés 24–48h, H.4.1 stock/moyenne et JOLTS révisions changent signes, GLD NAV dépendant, Kraken autre lieu. **581 lots, 29 848 évaluations inchangés.** Réserve fermée.
