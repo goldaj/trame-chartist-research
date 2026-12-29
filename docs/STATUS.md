@@ -4952,3 +4952,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [20 scores + 4 oracles](../results/experiments/20261229_h1_local_age_inversion/REPORT.md),16 SHA,1 297 fixtures/364 préfixes, deux replays. 228/197 inversions sur1 335, rotation183/183 et 358/345 codes changés ; huit variantes mémoire zéro bascule, exactement LAST54,954/57,019. Oracle masque62,876/63,574 vs rotation60,560/62,701, budgets distincts. COUNT4R0D puis1R1D, pas transport. **556 lots,28 030 évaluations (193 H1,363 autres),4 421 rapports lus,3 953 restant.** Réserve fermée.
 
 - [Lecture historique 121](../research/glass_ceiling/historical_report_inventory_20261228/batch_121.md) : 20/20 SHA et tailles ; 4 441 rapports lus, 3 933 restant. Corrections pondérées par classe, ancre origine inverse contraste, groupe amplitude finale non causal, poids édition et horloges, inversion tubes conserve frontières. **556 lots,28 030 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Ordre du volume dans une séquence complète J1
+
+- [54 scores + 6 oracles](../results/experiments/20261229_d1_completed_run_volume_order/REPORT.md),4 178 fixtures/116 préfixes, deux replays. 727 runs complets/731,316 longueur≥2,186 ordres changés à durée et sac préservés. LAST-FULL46,388 vsLAST57,362 (168R237D,b.−15,044), ROT46,922, LEN-BAG47,182. 2015 gain vs LAST mais rotation/COUNT meilleurs ; 2019 même BA FULL/ROT malgré divergences R/D. Oracle76,323 non prédictif. **557 lots,28 090 évaluations (193 H1,364 autres),4 441 rapports lus,3 933 restant.** Réserve fermée.
