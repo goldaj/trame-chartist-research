@@ -18,3 +18,5 @@
 **Plafonds de sélection.** Opposition disponible sur 1 106/1 335 et 1 107/1 335 fenêtres, oracle libre 92,454 / 92,100 % ; sur les seules cellules qualifiées, oracle 57,813 / 60,810 %. Même une sélection parfaite dans le premier masque ne peut pas atteindre60 %. La rotation qualifiée inactive ne contrôle pas un même nombre de bascules ; elle constitue un témoin de contenu en calibration, pas une comparaison à budget d'action égal en TEST. Un vote binaire opposable n'est pas une nouvelle source d'information. Aucun accès réserve, aucun signal promu.
 
 Rejeu sur les quatre dossiers horaires déjà admis : `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python run.py DOSSIER_2018_S1 DOSSIER_2018_T3 DOSSIER_2018_T4 DOSSIER_2019`. 
+
+**Erratum de référence** : le contrôle de regret cité au protocole est [le lot H1 local expert regret](../20261229_h1_local_expert_regret/REPORT.md). Aucun changement au protocole préenregistré ni au calcul.
