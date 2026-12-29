@@ -5460,3 +5460,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Résidence du désaccord des pairs
 
 - [584 scores/rejeux](../results/experiments/20261229_world_peer_disagreement_residence/REPORT.md),520/520 BA parent,64 nouveaux ;16 SHA/344 fixtures nouvelles/188 nouveaux préfixes/deux reprises identiques. BTC RES-RANK58,628 vsLAST57,362 (b−0,078), sousCOUNT/BODY/VOL et témoins en borne ; inverse58,428. DIS-RANK alias exact COUNT, somme rangs dépend seulement du nombre de pairs haussiers et LAST ;1 024 fixtures après calcul. LTC54,232 b+.880 COUNT/+0,821 VOL mais−0,849 LAST,2019 sans transport. 1/64 b positives LAST,0 vsLAST+COUNT,0 nominal≥60. **643 lots,40 803 évaluations/rejeux (218 H1,425 autres),5 201 rapports relus,3 173 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Structure des séries terminales J1
+
+- [312 scores/rejeux](../results/experiments/20261229_d1_terminal_run_structure/REPORT.md), 264/264 BA parent, 48 nouveaux, 27 338 fixtures/116 préfixes/deux reprises identiques. Récent RUN48,738, TRANS48,853, RUN-COUNT52,701, meilleur témoin retardé54,966 vs LAST57,362 ;524/464 codes différents rotation/retard,8 vecteurs dans chaque fenêtre. 6/48 bornes positives LAST,0 vs LAST+COUNT,0 nominal≥60. **644 lots,41 115 évaluations/rejeux (218 H1,426 autres),5 201 rapports relus,3 173 restant.** Réserve fermée.
