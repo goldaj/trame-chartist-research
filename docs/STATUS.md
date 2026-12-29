@@ -5048,3 +5048,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Robustesse du feedback multi-actifs
 
 - [160 scores +8 oracles](../results/experiments/20261229_world_peer_online_balance_robustness/REPORT.md),112/112 BA reprises,48 nouveaux,2 305 fixtures/184 préfixes/16 SHA/deux replays. BTC nominal58,891 borne+.178 vsLAST ; retard1/7 deux choix changés58,615 borne−.185 ; classe seule retard7 un choix58,741 borne−.106. Demi-CAL ancienne59,072 borne−.172, récente58,762 borne+.175 mais aucune borne positive vsRAW/PEER. Pas de transport 2019, aucun meilleur confirmé. **575 lots, 29 352 évaluations (197 H1,378 autres), 4 581 rapports lus, 3 793 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Effacement d'expert H1
+
+- [22 scores +4 oracles](../results/experiments/20261229_h1_signature_expert_erasure/REPORT.md),10/10 BA reprises,12 nouveaux,16 SHA/956 fixtures/364 préfixes/deux replays. 4/4/3/0/2/2 cellules ; ALL=LAST, MAJ=EXACT décisions identiques dans les deux fenêtres. ANY52,971/58,172 vs LAST54,954/57,019 (45R75D,63R49D,borne récente−.204), 19/22 différences vsEXACT. Rotation inactive, pas de transport. **576 lots, 29 378 évaluations (198 H1,378 autres), 4 581 rapports lus, 3 793 restant.** Réserve fermée.
