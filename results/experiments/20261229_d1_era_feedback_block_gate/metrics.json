@@ -1,0 +1,3019 @@
+{
+  "origins": 3620,
+  "synthetic": 125,
+  "prefix": 116,
+  "windows": [
+    {
+      "lo": 2015,
+      "hi": 2016,
+      "n": 365,
+      "train": 698,
+      "models": [
+        "FULL-COUNT",
+        "2012-0",
+        "2012-1",
+        "2013-0",
+        "2013-1"
+      ],
+      "maskCount": 262,
+      "support": 150,
+      "results": [
+        {
+          "name": "LAST-FULL",
+          "ba": 0.4405878110349801,
+          "active": 0,
+          "switches": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.11215290299314823,
+            "lower": -0.17382154882154882,
+            "repairs": 100,
+            "harms": 139,
+            "flips": 239
+          },
+          "vsBEST": {
+            "delta": -0.08970429138117561,
+            "lower": -0.1476692497146633,
+            "repairs": 89,
+            "harms": 119,
+            "flips": 208
+          },
+          "vsLAG": {
+            "delta": -0.03604700084144729,
+            "lower": -0.08985560004853779,
+            "repairs": 67,
+            "harms": 79,
+            "flips": 146
+          },
+          "vsANTI": {
+            "delta": -0.007828464959730733,
+            "lower": -0.0681053643299093,
+            "repairs": 54,
+            "harms": 58,
+            "flips": 112
+          },
+          "vsRECENT": {
+            "delta": -0.08887786993629043,
+            "lower": -0.13988686285129687,
+            "repairs": 48,
+            "harms": 78,
+            "flips": 126
+          }
+        },
+        {
+          "name": "COUNT-FULL",
+          "ba": 0.5527407140281284,
+          "active": 365,
+          "switches": 0,
+          "vsLAST": {
+            "delta": 0.11215290299314823,
+            "lower": 0.04539800995024876,
+            "repairs": 139,
+            "harms": 100,
+            "flips": 239
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsBEST": {
+            "delta": 0.02244861161197259,
+            "lower": -0.012589818536110095,
+            "repairs": 28,
+            "harms": 19,
+            "flips": 47
+          },
+          "vsLAG": {
+            "delta": 0.07610590215170093,
+            "lower": 0.0381859756097561,
+            "repairs": 60,
+            "harms": 33,
+            "flips": 93
+          },
+          "vsANTI": {
+            "delta": 0.10432443803341748,
+            "lower": 0.03484247234247234,
+            "repairs": 170,
+            "harms": 135,
+            "flips": 305
+          },
+          "vsRECENT": {
+            "delta": 0.023275033056857797,
+            "lower": -0.03292675599351078,
+            "repairs": 84,
+            "harms": 75,
+            "flips": 159
+          }
+        },
+        {
+          "name": "BEST90",
+          "ba": 0.5302921024161558,
+          "active": 365,
+          "switches": 30,
+          "vsLAST": {
+            "delta": 0.08970429138117561,
+            "lower": 0.02496240601503759,
+            "repairs": 119,
+            "harms": 89,
+            "flips": 208
+          },
+          "vsCOUNT": {
+            "delta": -0.02244861161197259,
+            "lower": -0.05646616541353384,
+            "repairs": 19,
+            "harms": 28,
+            "flips": 47
+          },
+          "vsBEST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": 0.053657290539728335,
+            "lower": 0.0008560100919084573,
+            "repairs": 70,
+            "harms": 52,
+            "flips": 122
+          },
+          "vsANTI": {
+            "delta": 0.08187582642144489,
+            "lower": 0.0017725169741032165,
+            "repairs": 170,
+            "harms": 144,
+            "flips": 314
+          },
+          "vsRECENT": {
+            "delta": 0.0008264214448852024,
+            "lower": -0.05163239538239538,
+            "repairs": 60,
+            "harms": 60,
+            "flips": 120
+          }
+        },
+        {
+          "name": "WORST90",
+          "ba": 0.4578675321553071,
+          "active": 365,
+          "switches": 12,
+          "vsLAST": {
+            "delta": 0.01727972112032696,
+            "lower": 0.0020020472061657024,
+            "repairs": 18,
+            "harms": 12,
+            "flips": 30
+          },
+          "vsCOUNT": {
+            "delta": -0.09487318187282126,
+            "lower": -0.1532107887307022,
+            "repairs": 88,
+            "harms": 121,
+            "flips": 209
+          },
+          "vsBEST": {
+            "delta": -0.07242457026084867,
+            "lower": -0.12631975867269984,
+            "repairs": 84,
+            "harms": 108,
+            "flips": 192
+          },
+          "vsLAG": {
+            "delta": -0.018767279721120328,
+            "lower": -0.07631578947368421,
+            "repairs": 77,
+            "harms": 83,
+            "flips": 160
+          },
+          "vsANTI": {
+            "delta": 0.009451256160596229,
+            "lower": -0.053747297621907275,
+            "repairs": 72,
+            "harms": 70,
+            "flips": 142
+          },
+          "vsRECENT": {
+            "delta": -0.07159814881596346,
+            "lower": -0.13105144870315252,
+            "repairs": 66,
+            "harms": 90,
+            "flips": 156
+          }
+        },
+        {
+          "name": "GATE-3",
+          "ba": 0.505048683736026,
+          "active": 262,
+          "switches": 44,
+          "vsLAST": {
+            "delta": 0.06446087270104581,
+            "lower": 0.0062644096590219606,
+            "repairs": 86,
+            "harms": 64,
+            "flips": 150
+          },
+          "vsCOUNT": {
+            "delta": -0.047692030292102415,
+            "lower": -0.0929069278375293,
+            "repairs": 43,
+            "harms": 60,
+            "flips": 103
+          },
+          "vsBEST": {
+            "delta": -0.025243418680129824,
+            "lower": -0.05922711986548161,
+            "repairs": 31,
+            "harms": 39,
+            "flips": 70
+          },
+          "vsLAG": {
+            "delta": 0.02841387185959851,
+            "lower": -0.013200870985302121,
+            "repairs": 52,
+            "harms": 42,
+            "flips": 94
+          },
+          "vsANTI": {
+            "delta": 0.056632407741315074,
+            "lower": -0.016828945786753216,
+            "repairs": 140,
+            "harms": 122,
+            "flips": 262
+          },
+          "vsRECENT": {
+            "delta": -0.024416997235244618,
+            "lower": -0.06591155560910952,
+            "repairs": 27,
+            "harms": 35,
+            "flips": 62
+          }
+        },
+        {
+          "name": "GATE-2",
+          "ba": 0.5246423849020314,
+          "active": 357,
+          "switches": 41,
+          "vsLAST": {
+            "delta": 0.08405457386705131,
+            "lower": 0.02226130351130351,
+            "repairs": 115,
+            "harms": 87,
+            "flips": 202
+          },
+          "vsCOUNT": {
+            "delta": -0.028098329126096885,
+            "lower": -0.06301180154142581,
+            "repairs": 19,
+            "harms": 30,
+            "flips": 49
+          },
+          "vsBEST": {
+            "delta": -0.005649717514124294,
+            "lower": -0.01612273109748768,
+            "repairs": 3,
+            "harms": 5,
+            "flips": 8
+          },
+          "vsLAG": {
+            "delta": 0.04800757302560404,
+            "lower": -0.0012030075187969905,
+            "repairs": 66,
+            "harms": 50,
+            "flips": 116
+          },
+          "vsANTI": {
+            "delta": 0.0762261089073206,
+            "lower": -0.0013706470659115566,
+            "repairs": 166,
+            "harms": 142,
+            "flips": 308
+          },
+          "vsRECENT": {
+            "delta": -0.004823296069239091,
+            "lower": -0.05352082956532224,
+            "repairs": 56,
+            "harms": 58,
+            "flips": 114
+          }
+        },
+        {
+          "name": "GATE-1",
+          "ba": 0.5246423849020314,
+          "active": 363,
+          "switches": 32,
+          "vsLAST": {
+            "delta": 0.08405457386705131,
+            "lower": 0.022719076812116823,
+            "repairs": 117,
+            "harms": 89,
+            "flips": 206
+          },
+          "vsCOUNT": {
+            "delta": -0.028098329126096885,
+            "lower": -0.06272579479768786,
+            "repairs": 19,
+            "harms": 30,
+            "flips": 49
+          },
+          "vsBEST": {
+            "delta": -0.005649717514124294,
+            "lower": -0.01488095238095238,
+            "repairs": 0,
+            "harms": 2,
+            "flips": 2
+          },
+          "vsLAG": {
+            "delta": 0.04800757302560404,
+            "lower": -0.0009022556390977515,
+            "repairs": 68,
+            "harms": 52,
+            "flips": 120
+          },
+          "vsANTI": {
+            "delta": 0.0762261089073206,
+            "lower": -0.0011261261261261146,
+            "repairs": 168,
+            "harms": 144,
+            "flips": 312
+          },
+          "vsRECENT": {
+            "delta": -0.004823296069239091,
+            "lower": -0.05322822822822823,
+            "repairs": 58,
+            "harms": 60,
+            "flips": 118
+          }
+        },
+        {
+          "name": "GATE-3-LAG30",
+          "ba": 0.4766348118764274,
+          "active": 255,
+          "switches": 48,
+          "vsLAST": {
+            "delta": 0.03604700084144729,
+            "lower": -0.013939065510597301,
+            "repairs": 79,
+            "harms": 67,
+            "flips": 146
+          },
+          "vsCOUNT": {
+            "delta": -0.07610590215170093,
+            "lower": -0.1122020056446286,
+            "repairs": 33,
+            "harms": 60,
+            "flips": 93
+          },
+          "vsBEST": {
+            "delta": -0.053657290539728335,
+            "lower": -0.10318676037724514,
+            "repairs": 52,
+            "harms": 70,
+            "flips": 122
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsANTI": {
+            "delta": 0.02821853588171655,
+            "lower": -0.028003003003002985,
+            "repairs": 113,
+            "harms": 105,
+            "flips": 218
+          },
+          "vsRECENT": {
+            "delta": -0.05283086909484313,
+            "lower": -0.09457013574660633,
+            "repairs": 54,
+            "harms": 72,
+            "flips": 126
+          }
+        },
+        {
+          "name": "GATE-3-ANTI",
+          "ba": 0.4484162759947109,
+          "active": 262,
+          "switches": 44,
+          "vsLAST": {
+            "delta": 0.007828464959730733,
+            "lower": -0.046719256405552495,
+            "repairs": 58,
+            "harms": 54,
+            "flips": 112
+          },
+          "vsCOUNT": {
+            "delta": -0.10432443803341748,
+            "lower": -0.17201104906022938,
+            "repairs": 135,
+            "harms": 170,
+            "flips": 305
+          },
+          "vsBEST": {
+            "delta": -0.08187582642144489,
+            "lower": -0.1579407157488854,
+            "repairs": 144,
+            "harms": 170,
+            "flips": 314
+          },
+          "vsLAG": {
+            "delta": -0.02821853588171655,
+            "lower": -0.09153925494478825,
+            "repairs": 105,
+            "harms": 113,
+            "flips": 218
+          },
+          "vsANTI": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsRECENT": {
+            "delta": -0.0810494049765597,
+            "lower": -0.14835016227912012,
+            "repairs": 87,
+            "harms": 113,
+            "flips": 200
+          }
+        },
+        {
+          "name": "GATE-3-RECENT",
+          "ba": 0.5294656809712706,
+          "active": 262,
+          "switches": 9,
+          "vsLAST": {
+            "delta": 0.08887786993629043,
+            "lower": 0.0350375939849624,
+            "repairs": 78,
+            "harms": 48,
+            "flips": 126
+          },
+          "vsCOUNT": {
+            "delta": -0.023275033056857797,
+            "lower": -0.07668351688030331,
+            "repairs": 75,
+            "harms": 84,
+            "flips": 159
+          },
+          "vsBEST": {
+            "delta": -0.0008264214448852024,
+            "lower": -0.05135338345864662,
+            "repairs": 60,
+            "harms": 60,
+            "flips": 120
+          },
+          "vsLAG": {
+            "delta": 0.05283086909484313,
+            "lower": 0.01302921703213266,
+            "repairs": 72,
+            "harms": 54,
+            "flips": 126
+          },
+          "vsANTI": {
+            "delta": 0.0810494049765597,
+            "lower": 0.019592241172231573,
+            "repairs": 113,
+            "harms": 87,
+            "flips": 200
+          },
+          "vsRECENT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2016,
+      "hi": 2017,
+      "n": 366,
+      "train": 1063,
+      "models": [
+        "FULL-COUNT",
+        "2012-0",
+        "2012-1",
+        "2013-0",
+        "2013-1",
+        "2014-0",
+        "2014-1"
+      ],
+      "maskCount": 259,
+      "support": 185,
+      "results": [
+        {
+          "name": "LAST-FULL",
+          "ba": 0.4693223443223443,
+          "active": 0,
+          "switches": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.08021978021978021,
+            "lower": -0.13005780346820808,
+            "repairs": 94,
+            "harms": 118,
+            "flips": 212
+          },
+          "vsBEST": {
+            "delta": -0.06135531135531136,
+            "lower": -0.10722596633322251,
+            "repairs": 122,
+            "harms": 136,
+            "flips": 258
+          },
+          "vsLAG": {
+            "delta": -0.026190476190476188,
+            "lower": -0.07454001495886312,
+            "repairs": 84,
+            "harms": 86,
+            "flips": 170
+          },
+          "vsANTI": {
+            "delta": 0.0001831501831501825,
+            "lower": -0.04718063269741609,
+            "repairs": 36,
+            "harms": 38,
+            "flips": 74
+          },
+          "vsRECENT": {
+            "delta": -0.0467948717948718,
+            "lower": -0.0927749380664179,
+            "repairs": 65,
+            "harms": 76,
+            "flips": 141
+          }
+        },
+        {
+          "name": "COUNT-FULL",
+          "ba": 0.5495421245421246,
+          "active": 366,
+          "switches": 0,
+          "vsLAST": {
+            "delta": 0.08021978021978021,
+            "lower": 0.02702287260206592,
+            "repairs": 118,
+            "harms": 94,
+            "flips": 212
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsBEST": {
+            "delta": 0.018864468864468867,
+            "lower": -0.02010796221322537,
+            "repairs": 42,
+            "harms": 32,
+            "flips": 74
+          },
+          "vsLAG": {
+            "delta": 0.054029304029304025,
+            "lower": 0.003588026243849095,
+            "repairs": 68,
+            "harms": 46,
+            "flips": 114
+          },
+          "vsANTI": {
+            "delta": 0.08040293040293041,
+            "lower": 0.017417290509538746,
+            "repairs": 140,
+            "harms": 118,
+            "flips": 258
+          },
+          "vsRECENT": {
+            "delta": 0.033424908424908424,
+            "lower": -0.0062786766481526205,
+            "repairs": 53,
+            "harms": 40,
+            "flips": 93
+          }
+        },
+        {
+          "name": "BEST90",
+          "ba": 0.5306776556776557,
+          "active": 366,
+          "switches": 29,
+          "vsLAST": {
+            "delta": 0.06135531135531136,
+            "lower": 0.011203901443916753,
+            "repairs": 136,
+            "harms": 122,
+            "flips": 258
+          },
+          "vsCOUNT": {
+            "delta": -0.018864468864468867,
+            "lower": -0.05344748509402233,
+            "repairs": 32,
+            "harms": 42,
+            "flips": 74
+          },
+          "vsBEST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": 0.035164835164835165,
+            "lower": 0.0017724587183760038,
+            "repairs": 56,
+            "harms": 44,
+            "flips": 100
+          },
+          "vsANTI": {
+            "delta": 0.06153846153846153,
+            "lower": 0.0062577833125778415,
+            "repairs": 159,
+            "harms": 147,
+            "flips": 306
+          },
+          "vsRECENT": {
+            "delta": 0.014560439560439562,
+            "lower": -0.021709633649932156,
+            "repairs": 65,
+            "harms": 62,
+            "flips": 127
+          }
+        },
+        {
+          "name": "WORST90",
+          "ba": 0.49496336996337,
+          "active": 366,
+          "switches": 27,
+          "vsLAST": {
+            "delta": 0.02564102564102564,
+            "lower": -0.004786891282334529,
+            "repairs": 48,
+            "harms": 40,
+            "flips": 88
+          },
+          "vsCOUNT": {
+            "delta": -0.05457875457875457,
+            "lower": -0.10371168951178192,
+            "repairs": 82,
+            "harms": 98,
+            "flips": 180
+          },
+          "vsBEST": {
+            "delta": -0.03571428571428571,
+            "lower": -0.08292168674698797,
+            "repairs": 116,
+            "harms": 122,
+            "flips": 238
+          },
+          "vsLAG": {
+            "delta": -0.0005494505494505544,
+            "lower": -0.05141207676704634,
+            "repairs": 87,
+            "harms": 81,
+            "flips": 168
+          },
+          "vsANTI": {
+            "delta": 0.025824175824175823,
+            "lower": -0.025737602008788447,
+            "repairs": 68,
+            "harms": 62,
+            "flips": 130
+          },
+          "vsRECENT": {
+            "delta": -0.021153846153846155,
+            "lower": -0.0786111111111111,
+            "repairs": 89,
+            "harms": 92,
+            "flips": 181
+          }
+        },
+        {
+          "name": "GATE-3",
+          "ba": 0.5105311355311355,
+          "active": 259,
+          "switches": 66,
+          "vsLAST": {
+            "delta": 0.041208791208791215,
+            "lower": -0.013110632183908039,
+            "repairs": 97,
+            "harms": 88,
+            "flips": 185
+          },
+          "vsCOUNT": {
+            "delta": -0.03901098901098901,
+            "lower": -0.08143753074274471,
+            "repairs": 49,
+            "harms": 64,
+            "flips": 113
+          },
+          "vsBEST": {
+            "delta": -0.020146520146520144,
+            "lower": -0.04936538748693445,
+            "repairs": 34,
+            "harms": 39,
+            "flips": 73
+          },
+          "vsLAG": {
+            "delta": 0.015018315018315019,
+            "lower": -0.02653194263363755,
+            "repairs": 37,
+            "harms": 30,
+            "flips": 67
+          },
+          "vsANTI": {
+            "delta": 0.0413919413919414,
+            "lower": -0.023829531812725097,
+            "repairs": 133,
+            "harms": 126,
+            "flips": 259
+          },
+          "vsRECENT": {
+            "delta": -0.005586080586080586,
+            "lower": -0.03186237162100387,
+            "repairs": 28,
+            "harms": 30,
+            "flips": 58
+          }
+        },
+        {
+          "name": "GATE-2",
+          "ba": 0.5362637362637362,
+          "active": 366,
+          "switches": 31,
+          "vsLAST": {
+            "delta": 0.06694139194139195,
+            "lower": 0.015765765765765757,
+            "repairs": 136,
+            "harms": 120,
+            "flips": 256
+          },
+          "vsCOUNT": {
+            "delta": -0.013278388278388276,
+            "lower": -0.0461131369195521,
+            "repairs": 33,
+            "harms": 41,
+            "flips": 74
+          },
+          "vsBEST": {
+            "delta": 0.005586080586080586,
+            "lower": 0,
+            "repairs": 2,
+            "harms": 0,
+            "flips": 2
+          },
+          "vsLAG": {
+            "delta": 0.04075091575091575,
+            "lower": 0.008058608058608058,
+            "repairs": 56,
+            "harms": 42,
+            "flips": 98
+          },
+          "vsANTI": {
+            "delta": 0.06712454212454214,
+            "lower": 0.012621359223300974,
+            "repairs": 159,
+            "harms": 145,
+            "flips": 304
+          },
+          "vsRECENT": {
+            "delta": 0.020146520146520144,
+            "lower": -0.01380614657210402,
+            "repairs": 65,
+            "harms": 60,
+            "flips": 125
+          }
+        },
+        {
+          "name": "GATE-1",
+          "ba": 0.5306776556776557,
+          "active": 366,
+          "switches": 29,
+          "vsLAST": {
+            "delta": 0.06135531135531136,
+            "lower": 0.011203901443916753,
+            "repairs": 136,
+            "harms": 122,
+            "flips": 258
+          },
+          "vsCOUNT": {
+            "delta": -0.018864468864468867,
+            "lower": -0.05344748509402233,
+            "repairs": 32,
+            "harms": 42,
+            "flips": 74
+          },
+          "vsBEST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": 0.035164835164835165,
+            "lower": 0.0017724587183760038,
+            "repairs": 56,
+            "harms": 44,
+            "flips": 100
+          },
+          "vsANTI": {
+            "delta": 0.06153846153846153,
+            "lower": 0.0062577833125778415,
+            "repairs": 159,
+            "harms": 147,
+            "flips": 306
+          },
+          "vsRECENT": {
+            "delta": 0.014560439560439562,
+            "lower": -0.021709633649932156,
+            "repairs": 65,
+            "harms": 62,
+            "flips": 127
+          }
+        },
+        {
+          "name": "GATE-3-LAG30",
+          "ba": 0.49551282051282053,
+          "active": 264,
+          "switches": 63,
+          "vsLAST": {
+            "delta": 0.026190476190476188,
+            "lower": -0.029030732860520096,
+            "repairs": 86,
+            "harms": 84,
+            "flips": 170
+          },
+          "vsCOUNT": {
+            "delta": -0.054029304029304025,
+            "lower": -0.09807692307692309,
+            "repairs": 46,
+            "harms": 68,
+            "flips": 114
+          },
+          "vsBEST": {
+            "delta": -0.035164835164835165,
+            "lower": -0.06816484993280574,
+            "repairs": 44,
+            "harms": 56,
+            "flips": 100
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsANTI": {
+            "delta": 0.026373626373626363,
+            "lower": -0.023598181424550765,
+            "repairs": 114,
+            "harms": 114,
+            "flips": 228
+          },
+          "vsRECENT": {
+            "delta": -0.020604395604395604,
+            "lower": -0.05939081733505046,
+            "repairs": 44,
+            "harms": 53,
+            "flips": 97
+          }
+        },
+        {
+          "name": "GATE-3-ANTI",
+          "ba": 0.46913919413919414,
+          "active": 259,
+          "switches": 66,
+          "vsLAST": {
+            "delta": -0.0001831501831501825,
+            "lower": -0.04375481287540428,
+            "repairs": 38,
+            "harms": 36,
+            "flips": 74
+          },
+          "vsCOUNT": {
+            "delta": -0.08040293040293041,
+            "lower": -0.1335728481883504,
+            "repairs": 118,
+            "harms": 140,
+            "flips": 258
+          },
+          "vsBEST": {
+            "delta": -0.06153846153846153,
+            "lower": -0.11602548395001225,
+            "repairs": 147,
+            "harms": 159,
+            "flips": 306
+          },
+          "vsLAG": {
+            "delta": -0.026373626373626363,
+            "lower": -0.06873315363881402,
+            "repairs": 114,
+            "harms": 114,
+            "flips": 228
+          },
+          "vsANTI": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsRECENT": {
+            "delta": -0.04697802197802197,
+            "lower": -0.10006640907993239,
+            "repairs": 96,
+            "harms": 105,
+            "flips": 201
+          }
+        },
+        {
+          "name": "GATE-3-RECENT",
+          "ba": 0.5161172161172162,
+          "active": 259,
+          "switches": 38,
+          "vsLAST": {
+            "delta": 0.0467948717948718,
+            "lower": 0.0039612676056338045,
+            "repairs": 76,
+            "harms": 65,
+            "flips": 141
+          },
+          "vsCOUNT": {
+            "delta": -0.033424908424908424,
+            "lower": -0.07125103562551782,
+            "repairs": 40,
+            "harms": 53,
+            "flips": 93
+          },
+          "vsBEST": {
+            "delta": -0.014560439560439562,
+            "lower": -0.04702251270878721,
+            "repairs": 62,
+            "harms": 65,
+            "flips": 127
+          },
+          "vsLAG": {
+            "delta": 0.020604395604395604,
+            "lower": -0.01981348417673139,
+            "repairs": 53,
+            "harms": 44,
+            "flips": 97
+          },
+          "vsANTI": {
+            "delta": 0.04697802197802197,
+            "lower": -0.010149439601494396,
+            "repairs": 105,
+            "harms": 96,
+            "flips": 201
+          },
+          "vsRECENT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2017,
+      "hi": 2018,
+      "n": 365,
+      "train": 1428,
+      "models": [
+        "FULL-COUNT",
+        "2012-0",
+        "2012-1",
+        "2013-0",
+        "2013-1",
+        "2014-0",
+        "2014-1",
+        "2015-0",
+        "2015-1"
+      ],
+      "maskCount": 81,
+      "support": 56,
+      "results": [
+        {
+          "name": "LAST-FULL",
+          "ba": 0.5340328808070743,
+          "active": 0,
+          "switches": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": 0.04223751401170756,
+            "lower": -0.014117909212453046,
+            "repairs": 115,
+            "harms": 99,
+            "flips": 214
+          },
+          "vsBEST": {
+            "delta": 0.014914684269522978,
+            "lower": -0.04180468654152865,
+            "repairs": 94,
+            "harms": 81,
+            "flips": 175
+          },
+          "vsLAG": {
+            "delta": -0.005059783285589738,
+            "lower": -0.044950578748862005,
+            "repairs": 36,
+            "harms": 34,
+            "flips": 70
+          },
+          "vsANTI": {
+            "delta": 0.03962199526715656,
+            "lower": 0.005878008247676495,
+            "repairs": 19,
+            "harms": 6,
+            "flips": 25
+          },
+          "vsRECENT": {
+            "delta": 0.03210237887657243,
+            "lower": 0.004266612914063024,
+            "repairs": 33,
+            "harms": 20,
+            "flips": 53
+          }
+        },
+        {
+          "name": "COUNT-FULL",
+          "ba": 0.4917953667953668,
+          "active": 365,
+          "switches": 0,
+          "vsLAST": {
+            "delta": -0.04223751401170756,
+            "lower": -0.10027212132330458,
+            "repairs": 99,
+            "harms": 115,
+            "flips": 214
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsBEST": {
+            "delta": -0.027322829742184578,
+            "lower": -0.06940418679549112,
+            "repairs": 56,
+            "harms": 59,
+            "flips": 115
+          },
+          "vsLAG": {
+            "delta": -0.0472972972972973,
+            "lower": -0.10742781155015198,
+            "repairs": 84,
+            "harms": 98,
+            "flips": 182
+          },
+          "vsANTI": {
+            "delta": -0.0026155187445510014,
+            "lower": -0.0761245088741363,
+            "repairs": 107,
+            "harms": 110,
+            "flips": 217
+          },
+          "vsRECENT": {
+            "delta": -0.010135135135135136,
+            "lower": -0.060476004682013265,
+            "repairs": 79,
+            "harms": 82,
+            "flips": 161
+          }
+        },
+        {
+          "name": "BEST90",
+          "ba": 0.5191181965375514,
+          "active": 365,
+          "switches": 20,
+          "vsLAST": {
+            "delta": -0.014914684269522978,
+            "lower": -0.06785714285714287,
+            "repairs": 81,
+            "harms": 94,
+            "flips": 175
+          },
+          "vsCOUNT": {
+            "delta": 0.027322829742184578,
+            "lower": -0.014190643961636327,
+            "repairs": 59,
+            "harms": 56,
+            "flips": 115
+          },
+          "vsBEST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": -0.019974467555112715,
+            "lower": -0.06074248058980884,
+            "repairs": 54,
+            "harms": 65,
+            "flips": 119
+          },
+          "vsANTI": {
+            "delta": 0.024707310997633576,
+            "lower": -0.04219600725952813,
+            "repairs": 98,
+            "harms": 98,
+            "flips": 196
+          },
+          "vsRECENT": {
+            "delta": 0.01718769460704945,
+            "lower": -0.03239059518680372,
+            "repairs": 71,
+            "harms": 71,
+            "flips": 142
+          }
+        },
+        {
+          "name": "WORST90",
+          "ba": 0.4899271391206875,
+          "active": 365,
+          "switches": 51,
+          "vsLAST": {
+            "delta": -0.044105741686386854,
+            "lower": -0.10314039408866996,
+            "repairs": 96,
+            "harms": 124,
+            "flips": 220
+          },
+          "vsCOUNT": {
+            "delta": -0.0018682276746792847,
+            "lower": -0.044000000000000004,
+            "repairs": 47,
+            "harms": 59,
+            "flips": 106
+          },
+          "vsBEST": {
+            "delta": -0.02919105741686387,
+            "lower": -0.08905947700180991,
+            "repairs": 94,
+            "harms": 109,
+            "flips": 203
+          },
+          "vsLAG": {
+            "delta": -0.049165524971976585,
+            "lower": -0.12156246146257245,
+            "repairs": 98,
+            "harms": 124,
+            "flips": 222
+          },
+          "vsANTI": {
+            "delta": -0.004483746419230286,
+            "lower": -0.08534439416792358,
+            "repairs": 102,
+            "harms": 117,
+            "flips": 219
+          },
+          "vsRECENT": {
+            "delta": -0.012003362809814427,
+            "lower": -0.0702142234400299,
+            "repairs": 93,
+            "harms": 108,
+            "flips": 201
+          }
+        },
+        {
+          "name": "GATE-3",
+          "ba": 0.5277276124050317,
+          "active": 81,
+          "switches": 31,
+          "vsLAST": {
+            "delta": -0.006305268402042593,
+            "lower": -0.036775260562940774,
+            "repairs": 25,
+            "harms": 31,
+            "flips": 56
+          },
+          "vsCOUNT": {
+            "delta": 0.035932245609664966,
+            "lower": -0.008137031408308005,
+            "repairs": 98,
+            "harms": 88,
+            "flips": 186
+          },
+          "vsBEST": {
+            "delta": 0.008609415867480381,
+            "lower": -0.03564509293455228,
+            "repairs": 66,
+            "harms": 59,
+            "flips": 125
+          },
+          "vsLAG": {
+            "delta": -0.011365051687632334,
+            "lower": -0.04634920634920635,
+            "repairs": 28,
+            "harms": 32,
+            "flips": 60
+          },
+          "vsANTI": {
+            "delta": 0.033316726865113964,
+            "lower": -0.015517241379310348,
+            "repairs": 44,
+            "harms": 37,
+            "flips": 81
+          },
+          "vsRECENT": {
+            "delta": 0.02579711047452983,
+            "lower": 0.006578947368421052,
+            "repairs": 16,
+            "harms": 9,
+            "flips": 25
+          }
+        },
+        {
+          "name": "GATE-2",
+          "ba": 0.5123614397807946,
+          "active": 236,
+          "switches": 50,
+          "vsLAST": {
+            "delta": -0.021671441026279735,
+            "lower": -0.07338103100348559,
+            "repairs": 67,
+            "harms": 82,
+            "flips": 149
+          },
+          "vsCOUNT": {
+            "delta": 0.020566072985427827,
+            "lower": -0.01512084406821249,
+            "repairs": 65,
+            "harms": 64,
+            "flips": 129
+          },
+          "vsBEST": {
+            "delta": -0.006756756756756757,
+            "lower": -0.023887536666042566,
+            "repairs": 13,
+            "harms": 15,
+            "flips": 28
+          },
+          "vsLAG": {
+            "delta": -0.026731224311869473,
+            "lower": -0.06758037011305501,
+            "repairs": 48,
+            "harms": 61,
+            "flips": 109
+          },
+          "vsANTI": {
+            "delta": 0.01795055424087682,
+            "lower": -0.050706812803587,
+            "repairs": 84,
+            "harms": 86,
+            "flips": 170
+          },
+          "vsRECENT": {
+            "delta": 0.010430937850292692,
+            "lower": -0.03474796145292809,
+            "repairs": 56,
+            "harms": 58,
+            "flips": 114
+          }
+        },
+        {
+          "name": "GATE-1",
+          "ba": 0.5203481130900486,
+          "active": 266,
+          "switches": 26,
+          "vsLAST": {
+            "delta": -0.01368476771702578,
+            "lower": -0.06416395326565792,
+            "repairs": 78,
+            "harms": 90,
+            "flips": 168
+          },
+          "vsCOUNT": {
+            "delta": 0.028552746294681783,
+            "lower": -0.012505512505512505,
+            "repairs": 60,
+            "harms": 56,
+            "flips": 116
+          },
+          "vsBEST": {
+            "delta": 0.0012299165524971975,
+            "lower": -0.002913305160711999,
+            "repairs": 4,
+            "harms": 3,
+            "flips": 7
+          },
+          "vsLAG": {
+            "delta": -0.018744551002615517,
+            "lower": -0.05860325781688823,
+            "repairs": 57,
+            "harms": 67,
+            "flips": 124
+          },
+          "vsANTI": {
+            "delta": 0.02593722755013078,
+            "lower": -0.04064039408866996,
+            "repairs": 95,
+            "harms": 94,
+            "flips": 189
+          },
+          "vsRECENT": {
+            "delta": 0.018417611159546647,
+            "lower": -0.028257575757575756,
+            "repairs": 68,
+            "harms": 67,
+            "flips": 135
+          }
+        },
+        {
+          "name": "GATE-3-LAG30",
+          "ba": 0.5390926640926641,
+          "active": 100,
+          "switches": 36,
+          "vsLAST": {
+            "delta": 0.005059783285589738,
+            "lower": -0.030037682233753398,
+            "repairs": 34,
+            "harms": 36,
+            "flips": 70
+          },
+          "vsCOUNT": {
+            "delta": 0.0472972972972973,
+            "lower": -0.004975124378109453,
+            "repairs": 98,
+            "harms": 84,
+            "flips": 182
+          },
+          "vsBEST": {
+            "delta": 0.019974467555112715,
+            "lower": -0.020727188513200556,
+            "repairs": 65,
+            "harms": 54,
+            "flips": 119
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsANTI": {
+            "delta": 0.0446817785527463,
+            "lower": -0.006742247205204322,
+            "repairs": 52,
+            "harms": 41,
+            "flips": 93
+          },
+          "vsRECENT": {
+            "delta": 0.037162162162162164,
+            "lower": -0.0006912442396313362,
+            "repairs": 42,
+            "harms": 31,
+            "flips": 73
+          }
+        },
+        {
+          "name": "GATE-3-ANTI",
+          "ba": 0.49441088553991785,
+          "active": 81,
+          "switches": 31,
+          "vsLAST": {
+            "delta": -0.03962199526715656,
+            "lower": -0.07579853343276162,
+            "repairs": 6,
+            "harms": 19,
+            "flips": 25
+          },
+          "vsCOUNT": {
+            "delta": 0.0026155187445510014,
+            "lower": -0.07711123341282945,
+            "repairs": 110,
+            "harms": 107,
+            "flips": 217
+          },
+          "vsBEST": {
+            "delta": -0.024707310997633576,
+            "lower": -0.09938879766465973,
+            "repairs": 98,
+            "harms": 98,
+            "flips": 196
+          },
+          "vsLAG": {
+            "delta": -0.0446817785527463,
+            "lower": -0.09777777777777778,
+            "repairs": 41,
+            "harms": 52,
+            "flips": 93
+          },
+          "vsANTI": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsRECENT": {
+            "delta": -0.007519616390584134,
+            "lower": -0.05514705882352941,
+            "repairs": 28,
+            "harms": 28,
+            "flips": 56
+          }
+        },
+        {
+          "name": "GATE-3-RECENT",
+          "ba": 0.5019305019305019,
+          "active": 81,
+          "switches": 31,
+          "vsLAST": {
+            "delta": -0.03210237887657243,
+            "lower": -0.05842617492636701,
+            "repairs": 20,
+            "harms": 33,
+            "flips": 53
+          },
+          "vsCOUNT": {
+            "delta": 0.010135135135135136,
+            "lower": -0.033061848592648074,
+            "repairs": 82,
+            "harms": 79,
+            "flips": 161
+          },
+          "vsBEST": {
+            "delta": -0.01718769460704945,
+            "lower": -0.07027292299898683,
+            "repairs": 71,
+            "harms": 71,
+            "flips": 142
+          },
+          "vsLAG": {
+            "delta": -0.037162162162162164,
+            "lower": -0.08140242048288025,
+            "repairs": 31,
+            "harms": 42,
+            "flips": 73
+          },
+          "vsANTI": {
+            "delta": 0.007519616390584134,
+            "lower": -0.03514645630771113,
+            "repairs": 28,
+            "harms": 28,
+            "flips": 56
+          },
+          "vsRECENT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2018,
+      "hi": 2019,
+      "n": 365,
+      "train": 1794,
+      "models": [
+        "FULL-COUNT",
+        "2012-0",
+        "2012-1",
+        "2013-0",
+        "2013-1",
+        "2014-0",
+        "2014-1",
+        "2015-0",
+        "2015-1",
+        "2016-0",
+        "2016-1"
+      ],
+      "maskCount": 24,
+      "support": 20,
+      "results": [
+        {
+          "name": "LAST-FULL",
+          "ba": 0.5563164534150298,
+          "active": 0,
+          "switches": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": 0.04284555775815462,
+            "lower": 0.009609609609609604,
+            "repairs": 55,
+            "harms": 40,
+            "flips": 95
+          },
+          "vsBEST": {
+            "delta": 0.030305760797741336,
+            "lower": 0.003155427335016228,
+            "repairs": 50,
+            "harms": 39,
+            "flips": 89
+          },
+          "vsLAG": {
+            "delta": 0.027722712801105304,
+            "lower": 0.006268037518037518,
+            "repairs": 20,
+            "harms": 10,
+            "flips": 30
+          },
+          "vsANTI": {
+            "delta": 0.010857812218417733,
+            "lower": 0,
+            "repairs": 4,
+            "harms": 0,
+            "flips": 4
+          },
+          "vsRECENT": {
+            "delta": 0.00010512404637472205,
+            "lower": -0.00039081289081289126,
+            "repairs": 1,
+            "harms": 1,
+            "flips": 2
+          }
+        },
+        {
+          "name": "COUNT-FULL",
+          "ba": 0.5134708956568751,
+          "active": 365,
+          "switches": 0,
+          "vsLAST": {
+            "delta": -0.04284555775815462,
+            "lower": -0.07593984962406015,
+            "repairs": 40,
+            "harms": 55,
+            "flips": 95
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsBEST": {
+            "delta": -0.01253979696041329,
+            "lower": -0.05181895093062605,
+            "repairs": 59,
+            "harms": 63,
+            "flips": 122
+          },
+          "vsLAG": {
+            "delta": -0.015122844957049318,
+            "lower": -0.053282873791073465,
+            "repairs": 52,
+            "harms": 57,
+            "flips": 109
+          },
+          "vsANTI": {
+            "delta": -0.03198774553973689,
+            "lower": -0.0684766214177979,
+            "repairs": 44,
+            "harms": 55,
+            "flips": 99
+          },
+          "vsRECENT": {
+            "delta": -0.0427404337117799,
+            "lower": -0.07582582582582582,
+            "repairs": 39,
+            "harms": 54,
+            "flips": 93
+          }
+        },
+        {
+          "name": "BEST90",
+          "ba": 0.5260106926172884,
+          "active": 365,
+          "switches": 18,
+          "vsLAST": {
+            "delta": -0.030305760797741336,
+            "lower": -0.05804296804477342,
+            "repairs": 39,
+            "harms": 50,
+            "flips": 89
+          },
+          "vsCOUNT": {
+            "delta": 0.01253979696041329,
+            "lower": -0.026362434657213243,
+            "repairs": 63,
+            "harms": 59,
+            "flips": 122
+          },
+          "vsBEST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": -0.002583047996636031,
+            "lower": -0.024962292609351434,
+            "repairs": 32,
+            "harms": 33,
+            "flips": 65
+          },
+          "vsANTI": {
+            "delta": -0.019447948579323603,
+            "lower": -0.051613290873039716,
+            "repairs": 43,
+            "harms": 50,
+            "flips": 93
+          },
+          "vsRECENT": {
+            "delta": -0.03020063675136661,
+            "lower": -0.05804296804477342,
+            "repairs": 38,
+            "harms": 49,
+            "flips": 87
+          }
+        },
+        {
+          "name": "WORST90",
+          "ba": 0.5196882321138945,
+          "active": 365,
+          "switches": 37,
+          "vsLAST": {
+            "delta": -0.03662822130113534,
+            "lower": -0.11021021021021021,
+            "repairs": 115,
+            "harms": 128,
+            "flips": 243
+          },
+          "vsCOUNT": {
+            "delta": 0.006217336457019284,
+            "lower": -0.05359079407157489,
+            "repairs": 87,
+            "harms": 85,
+            "flips": 172
+          },
+          "vsBEST": {
+            "delta": -0.0063224605033940055,
+            "lower": -0.08360379853347757,
+            "repairs": 137,
+            "harms": 139,
+            "flips": 276
+          },
+          "vsLAG": {
+            "delta": -0.008905508500030036,
+            "lower": -0.0878573144367043,
+            "repairs": 130,
+            "harms": 133,
+            "flips": 263
+          },
+          "vsANTI": {
+            "delta": -0.025770409082717605,
+            "lower": -0.10055295107585047,
+            "repairs": 118,
+            "harms": 127,
+            "flips": 245
+          },
+          "vsRECENT": {
+            "delta": -0.03652309725476061,
+            "lower": -0.11013513513513513,
+            "repairs": 114,
+            "harms": 127,
+            "flips": 241
+          }
+        },
+        {
+          "name": "GATE-3",
+          "ba": 0.5399771730642158,
+          "active": 24,
+          "switches": 13,
+          "vsLAST": {
+            "delta": -0.016339280350813962,
+            "lower": -0.0355963247657939,
+            "repairs": 7,
+            "harms": 13,
+            "flips": 20
+          },
+          "vsCOUNT": {
+            "delta": 0.026506277407340663,
+            "lower": -0.0046757164404223235,
+            "repairs": 55,
+            "harms": 46,
+            "flips": 101
+          },
+          "vsBEST": {
+            "delta": 0.013966480446927373,
+            "lower": -0.014450519738027998,
+            "repairs": 37,
+            "harms": 32,
+            "flips": 69
+          },
+          "vsLAG": {
+            "delta": 0.011383432450291343,
+            "lower": -0.00788193610377132,
+            "repairs": 18,
+            "harms": 14,
+            "flips": 32
+          },
+          "vsANTI": {
+            "delta": -0.005481468132396227,
+            "lower": -0.027804554765634412,
+            "repairs": 11,
+            "harms": 13,
+            "flips": 24
+          },
+          "vsRECENT": {
+            "delta": -0.016234156304439237,
+            "lower": -0.03531022446891738,
+            "repairs": 6,
+            "harms": 12,
+            "flips": 18
+          }
+        },
+        {
+          "name": "GATE-2",
+          "ba": 0.5180513005346309,
+          "active": 116,
+          "switches": 40,
+          "vsLAST": {
+            "delta": -0.038265152880398876,
+            "lower": -0.06979298308960703,
+            "repairs": 32,
+            "harms": 46,
+            "flips": 78
+          },
+          "vsCOUNT": {
+            "delta": 0.004580404877755753,
+            "lower": -0.035261058738216104,
+            "repairs": 60,
+            "harms": 59,
+            "flips": 119
+          },
+          "vsBEST": {
+            "delta": -0.007959392082657536,
+            "lower": -0.02791801899266739,
+            "repairs": 6,
+            "harms": 9,
+            "flips": 15
+          },
+          "vsLAG": {
+            "delta": -0.010542440079293565,
+            "lower": -0.029675016519493003,
+            "repairs": 24,
+            "harms": 28,
+            "flips": 52
+          },
+          "vsANTI": {
+            "delta": -0.02740734066198114,
+            "lower": -0.06377765752765752,
+            "repairs": 36,
+            "harms": 46,
+            "flips": 82
+          },
+          "vsRECENT": {
+            "delta": -0.03816002883402415,
+            "lower": -0.06906866281866281,
+            "repairs": 31,
+            "harms": 45,
+            "flips": 76
+          }
+        },
+        {
+          "name": "GATE-1",
+          "ba": 0.5260106926172884,
+          "active": 149,
+          "switches": 20,
+          "vsLAST": {
+            "delta": -0.030305760797741336,
+            "lower": -0.05804296804477342,
+            "repairs": 39,
+            "harms": 50,
+            "flips": 89
+          },
+          "vsCOUNT": {
+            "delta": 0.01253979696041329,
+            "lower": -0.026362434657213243,
+            "repairs": 63,
+            "harms": 59,
+            "flips": 122
+          },
+          "vsBEST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": -0.002583047996636031,
+            "lower": -0.024962292609351434,
+            "repairs": 32,
+            "harms": 33,
+            "flips": 65
+          },
+          "vsANTI": {
+            "delta": -0.019447948579323603,
+            "lower": -0.051613290873039716,
+            "repairs": 43,
+            "harms": 50,
+            "flips": 93
+          },
+          "vsRECENT": {
+            "delta": -0.03020063675136661,
+            "lower": -0.05804296804477342,
+            "repairs": 38,
+            "harms": 49,
+            "flips": 87
+          }
+        },
+        {
+          "name": "GATE-3-LAG30",
+          "ba": 0.5285937406139244,
+          "active": 39,
+          "switches": 20,
+          "vsLAST": {
+            "delta": -0.027722712801105304,
+            "lower": -0.050831202046035806,
+            "repairs": 10,
+            "harms": 20,
+            "flips": 30
+          },
+          "vsCOUNT": {
+            "delta": 0.015122844957049318,
+            "lower": -0.025620231873610864,
+            "repairs": 57,
+            "harms": 52,
+            "flips": 109
+          },
+          "vsBEST": {
+            "delta": 0.002583047996636031,
+            "lower": -0.024199363095595745,
+            "repairs": 33,
+            "harms": 32,
+            "flips": 65
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsANTI": {
+            "delta": -0.01686490058268757,
+            "lower": -0.04346846846846847,
+            "repairs": 14,
+            "harms": 20,
+            "flips": 34
+          },
+          "vsRECENT": {
+            "delta": -0.027617588754730582,
+            "lower": -0.049933802732141784,
+            "repairs": 9,
+            "harms": 19,
+            "flips": 28
+          }
+        },
+        {
+          "name": "GATE-3-ANTI",
+          "ba": 0.545458641196612,
+          "active": 24,
+          "switches": 13,
+          "vsLAST": {
+            "delta": -0.010857812218417733,
+            "lower": -0.02469525010508617,
+            "repairs": 0,
+            "harms": 4,
+            "flips": 4
+          },
+          "vsCOUNT": {
+            "delta": 0.03198774553973689,
+            "lower": -0.01084732502858518,
+            "repairs": 55,
+            "harms": 44,
+            "flips": 99
+          },
+          "vsBEST": {
+            "delta": 0.019447948579323603,
+            "lower": -0.015451044111452126,
+            "repairs": 50,
+            "harms": 43,
+            "flips": 93
+          },
+          "vsLAG": {
+            "delta": 0.01686490058268757,
+            "lower": -0.008377372087436944,
+            "repairs": 20,
+            "harms": 14,
+            "flips": 34
+          },
+          "vsANTI": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsRECENT": {
+            "delta": -0.010752688172043012,
+            "lower": -0.024774774774774775,
+            "repairs": 1,
+            "harms": 5,
+            "flips": 6
+          }
+        },
+        {
+          "name": "GATE-3-RECENT",
+          "ba": 0.556211329368655,
+          "active": 24,
+          "switches": 13,
+          "vsLAST": {
+            "delta": -0.00010512404637472205,
+            "lower": -0.001131221719457013,
+            "repairs": 1,
+            "harms": 1,
+            "flips": 2
+          },
+          "vsCOUNT": {
+            "delta": 0.0427404337117799,
+            "lower": 0.009548872180451126,
+            "repairs": 54,
+            "harms": 39,
+            "flips": 93
+          },
+          "vsBEST": {
+            "delta": 0.03020063675136661,
+            "lower": 0.00481203007518797,
+            "repairs": 49,
+            "harms": 38,
+            "flips": 87
+          },
+          "vsLAG": {
+            "delta": 0.027617588754730582,
+            "lower": 0.007978723404255319,
+            "repairs": 19,
+            "harms": 9,
+            "flips": 28
+          },
+          "vsANTI": {
+            "delta": 0.010752688172043012,
+            "lower": 0,
+            "repairs": 5,
+            "harms": 1,
+            "flips": 6
+          },
+          "vsRECENT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2019,
+      "hi": 2020,
+      "n": 365,
+      "train": 2159,
+      "models": [
+        "FULL-COUNT",
+        "2012-0",
+        "2012-1",
+        "2013-0",
+        "2013-1",
+        "2014-0",
+        "2014-1",
+        "2015-0",
+        "2015-1",
+        "2016-0",
+        "2016-1",
+        "2017-0",
+        "2017-1"
+      ],
+      "maskCount": 172,
+      "support": 155,
+      "results": [
+        {
+          "name": "LAST-FULL",
+          "ba": 0.48994771006130544,
+          "active": 0,
+          "switches": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.012441399206635423,
+            "lower": -0.07324400648921468,
+            "repairs": 113,
+            "harms": 116,
+            "flips": 229
+          },
+          "vsBEST": {
+            "delta": -0.031238730616660656,
+            "lower": -0.11814024390243902,
+            "repairs": 107,
+            "harms": 118,
+            "flips": 225
+          },
+          "vsLAG": {
+            "delta": -0.024251712946267583,
+            "lower": -0.07589769851789373,
+            "repairs": 61,
+            "harms": 69,
+            "flips": 130
+          },
+          "vsANTI": {
+            "delta": -0.0029901430460391874,
+            "lower": -0.019657808518383692,
+            "repairs": 8,
+            "harms": 9,
+            "flips": 17
+          },
+          "vsRECENT": {
+            "delta": -0.03987859117682414,
+            "lower": -0.07666486030828516,
+            "repairs": 19,
+            "harms": 33,
+            "flips": 52
+          }
+        },
+        {
+          "name": "COUNT-FULL",
+          "ba": 0.5023891092679409,
+          "active": 365,
+          "switches": 0,
+          "vsLAST": {
+            "delta": 0.012441399206635423,
+            "lower": -0.05216405216405217,
+            "repairs": 116,
+            "harms": 113,
+            "flips": 229
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsBEST": {
+            "delta": -0.018797331410025243,
+            "lower": -0.07419568622725631,
+            "repairs": 75,
+            "harms": 83,
+            "flips": 158
+          },
+          "vsLAG": {
+            "delta": -0.011810313739632164,
+            "lower": -0.06681818181818183,
+            "repairs": 97,
+            "harms": 102,
+            "flips": 199
+          },
+          "vsANTI": {
+            "delta": 0.009451256160596229,
+            "lower": -0.052777777777777785,
+            "repairs": 115,
+            "harms": 113,
+            "flips": 228
+          },
+          "vsRECENT": {
+            "delta": -0.027437191970188724,
+            "lower": -0.09042553191489362,
+            "repairs": 103,
+            "harms": 114,
+            "flips": 217
+          }
+        },
+        {
+          "name": "BEST90",
+          "ba": 0.521186440677966,
+          "active": 365,
+          "switches": 46,
+          "vsLAST": {
+            "delta": 0.031238730616660656,
+            "lower": -0.052122740647330815,
+            "repairs": 118,
+            "harms": 107,
+            "flips": 225
+          },
+          "vsCOUNT": {
+            "delta": 0.018797331410025243,
+            "lower": -0.03469805214630274,
+            "repairs": 83,
+            "harms": 75,
+            "flips": 158
+          },
+          "vsBEST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": 0.006987017670393076,
+            "lower": -0.04751261935169981,
+            "repairs": 59,
+            "harms": 56,
+            "flips": 115
+          },
+          "vsANTI": {
+            "delta": 0.02824858757062147,
+            "lower": -0.04939668174962292,
+            "repairs": 118,
+            "harms": 108,
+            "flips": 226
+          },
+          "vsRECENT": {
+            "delta": -0.00863986056016348,
+            "lower": -0.07766917293233083,
+            "repairs": 85,
+            "harms": 88,
+            "flips": 173
+          }
+        },
+        {
+          "name": "WORST90",
+          "ba": 0.48312597667988944,
+          "active": 365,
+          "switches": 31,
+          "vsLAST": {
+            "delta": -0.006821733381416034,
+            "lower": -0.05405405405405406,
+            "repairs": 61,
+            "harms": 64,
+            "flips": 125
+          },
+          "vsCOUNT": {
+            "delta": -0.01926313258805145,
+            "lower": -0.0756390977443609,
+            "repairs": 68,
+            "harms": 74,
+            "flips": 142
+          },
+          "vsBEST": {
+            "delta": -0.03806046399807669,
+            "lower": -0.1293380657687174,
+            "repairs": 132,
+            "harms": 146,
+            "flips": 278
+          },
+          "vsLAG": {
+            "delta": -0.031073446327683617,
+            "lower": -0.0921004732435384,
+            "repairs": 109,
+            "harms": 120,
+            "flips": 229
+          },
+          "vsANTI": {
+            "delta": -0.009811876427455223,
+            "lower": -0.0590909090909091,
+            "repairs": 65,
+            "harms": 69,
+            "flips": 134
+          },
+          "vsRECENT": {
+            "delta": -0.04670032455824018,
+            "lower": -0.09984756097560976,
+            "repairs": 72,
+            "harms": 89,
+            "flips": 161
+          }
+        },
+        {
+          "name": "GATE-3",
+          "ba": 0.542958889289578,
+          "active": 172,
+          "switches": 45,
+          "vsLAST": {
+            "delta": 0.05301117922827263,
+            "lower": -0.003106060606060612,
+            "repairs": 87,
+            "harms": 68,
+            "flips": 155
+          },
+          "vsCOUNT": {
+            "delta": 0.04056978002163721,
+            "lower": -0.010356454720616574,
+            "repairs": 103,
+            "harms": 87,
+            "flips": 190
+          },
+          "vsBEST": {
+            "delta": 0.021772448611611973,
+            "lower": -0.0197981133209157,
+            "repairs": 39,
+            "harms": 31,
+            "flips": 70
+          },
+          "vsLAG": {
+            "delta": 0.02875946628200505,
+            "lower": -0.00844171704219332,
+            "repairs": 42,
+            "harms": 31,
+            "flips": 73
+          },
+          "vsANTI": {
+            "delta": 0.05002103618223344,
+            "lower": -0.0033029065577708377,
+            "repairs": 95,
+            "harms": 77,
+            "flips": 172
+          },
+          "vsRECENT": {
+            "delta": 0.01313258805144849,
+            "lower": -0.03571648785300283,
+            "repairs": 54,
+            "harms": 49,
+            "flips": 103
+          }
+        },
+        {
+          "name": "GATE-2",
+          "ba": 0.5374744560644309,
+          "active": 254,
+          "switches": 43,
+          "vsLAST": {
+            "delta": 0.04752674600312538,
+            "lower": -0.03076923076923077,
+            "repairs": 116,
+            "harms": 99,
+            "flips": 215
+          },
+          "vsCOUNT": {
+            "delta": 0.03508534679648997,
+            "lower": -0.011904761904761904,
+            "repairs": 89,
+            "harms": 75,
+            "flips": 164
+          },
+          "vsBEST": {
+            "delta": 0.016288015386464717,
+            "lower": 0.001954887218045112,
+            "repairs": 8,
+            "harms": 2,
+            "flips": 10
+          },
+          "vsLAG": {
+            "delta": 0.023275033056857797,
+            "lower": -0.026349807599807602,
+            "repairs": 57,
+            "harms": 48,
+            "flips": 105
+          },
+          "vsANTI": {
+            "delta": 0.04453660295708619,
+            "lower": -0.030295207434853914,
+            "repairs": 117,
+            "harms": 101,
+            "flips": 218
+          },
+          "vsRECENT": {
+            "delta": 0.007648154826301238,
+            "lower": -0.06147415482606565,
+            "repairs": 83,
+            "harms": 80,
+            "flips": 163
+          }
+        },
+        {
+          "name": "GATE-1",
+          "ba": 0.521186440677966,
+          "active": 265,
+          "switches": 46,
+          "vsLAST": {
+            "delta": 0.031238730616660656,
+            "lower": -0.052122740647330815,
+            "repairs": 118,
+            "harms": 107,
+            "flips": 225
+          },
+          "vsCOUNT": {
+            "delta": 0.018797331410025243,
+            "lower": -0.03469805214630274,
+            "repairs": 83,
+            "harms": 75,
+            "flips": 158
+          },
+          "vsBEST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": 0.006987017670393076,
+            "lower": -0.04751261935169981,
+            "repairs": 59,
+            "harms": 56,
+            "flips": 115
+          },
+          "vsANTI": {
+            "delta": 0.02824858757062147,
+            "lower": -0.04939668174962292,
+            "repairs": 118,
+            "harms": 108,
+            "flips": 226
+          },
+          "vsRECENT": {
+            "delta": -0.00863986056016348,
+            "lower": -0.07766917293233083,
+            "repairs": 85,
+            "harms": 88,
+            "flips": 173
+          }
+        },
+        {
+          "name": "GATE-3-LAG30",
+          "ba": 0.514199423007573,
+          "active": 166,
+          "switches": 53,
+          "vsLAST": {
+            "delta": 0.024251712946267583,
+            "lower": -0.024635200864709064,
+            "repairs": 69,
+            "harms": 61,
+            "flips": 130
+          },
+          "vsCOUNT": {
+            "delta": 0.011810313739632164,
+            "lower": -0.046286248266714895,
+            "repairs": 102,
+            "harms": 97,
+            "flips": 199
+          },
+          "vsBEST": {
+            "delta": -0.006987017670393076,
+            "lower": -0.07045618463757664,
+            "repairs": 56,
+            "harms": 59,
+            "flips": 115
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsANTI": {
+            "delta": 0.021261569900228393,
+            "lower": -0.022367152668996262,
+            "repairs": 71,
+            "harms": 64,
+            "flips": 135
+          },
+          "vsRECENT": {
+            "delta": -0.015626878230556557,
+            "lower": -0.04922644163150492,
+            "repairs": 44,
+            "harms": 50,
+            "flips": 94
+          }
+        },
+        {
+          "name": "GATE-3-ANTI",
+          "ba": 0.4929378531073446,
+          "active": 172,
+          "switches": 45,
+          "vsLAST": {
+            "delta": 0.0029901430460391874,
+            "lower": -0.011509146341463414,
+            "repairs": 9,
+            "harms": 8,
+            "flips": 17
+          },
+          "vsCOUNT": {
+            "delta": -0.009451256160596229,
+            "lower": -0.06711652006265816,
+            "repairs": 113,
+            "harms": 115,
+            "flips": 228
+          },
+          "vsBEST": {
+            "delta": -0.02824858757062147,
+            "lower": -0.11160284200385356,
+            "repairs": 108,
+            "harms": 118,
+            "flips": 226
+          },
+          "vsLAG": {
+            "delta": -0.021261569900228393,
+            "lower": -0.06591897113875135,
+            "repairs": 64,
+            "harms": 71,
+            "flips": 135
+          },
+          "vsANTI": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsRECENT": {
+            "delta": -0.03688844813078496,
+            "lower": -0.07053829479768786,
+            "repairs": 28,
+            "harms": 41,
+            "flips": 69
+          }
+        },
+        {
+          "name": "GATE-3-RECENT",
+          "ba": 0.5298263012381296,
+          "active": 172,
+          "switches": 26,
+          "vsLAST": {
+            "delta": 0.03987859117682414,
+            "lower": 0.005787037037037035,
+            "repairs": 33,
+            "harms": 19,
+            "flips": 52
+          },
+          "vsCOUNT": {
+            "delta": 0.027437191970188724,
+            "lower": -0.038755093352794506,
+            "repairs": 114,
+            "harms": 103,
+            "flips": 217
+          },
+          "vsBEST": {
+            "delta": 0.00863986056016348,
+            "lower": -0.07767722473604827,
+            "repairs": 88,
+            "harms": 85,
+            "flips": 173
+          },
+          "vsLAG": {
+            "delta": 0.015626878230556557,
+            "lower": -0.020367364117364117,
+            "repairs": 50,
+            "harms": 44,
+            "flips": 94
+          },
+          "vsANTI": {
+            "delta": 0.03688844813078496,
+            "lower": 0.004566484407859159,
+            "repairs": 41,
+            "harms": 28,
+            "flips": 69
+          },
+          "vsRECENT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2020,
+      "hi": 2022,
+      "n": 731,
+      "train": 2524,
+      "models": [
+        "FULL-COUNT",
+        "2012-0",
+        "2012-1",
+        "2013-0",
+        "2013-1",
+        "2014-0",
+        "2014-1",
+        "2015-0",
+        "2015-1",
+        "2016-0",
+        "2016-1",
+        "2017-0",
+        "2017-1",
+        "2018-0",
+        "2018-1"
+      ],
+      "maskCount": 51,
+      "support": 32,
+      "results": [
+        {
+          "name": "LAST-FULL",
+          "ba": 0.573618844975629,
+          "active": 0,
+          "switches": 0,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": 0.04369444821706128,
+            "lower": 0.010561525495153812,
+            "repairs": 133,
+            "harms": 99,
+            "flips": 232
+          },
+          "vsBEST": {
+            "delta": 0.03153153153153153,
+            "lower": 0.007495033411594727,
+            "repairs": 92,
+            "harms": 71,
+            "flips": 163
+          },
+          "vsLAG": {
+            "delta": 0.012777853230114537,
+            "lower": -0.001272264631043257,
+            "repairs": 17,
+            "harms": 8,
+            "flips": 25
+          },
+          "vsANTI": {
+            "delta": 0.013023073324580864,
+            "lower": 0.0025188916876574307,
+            "repairs": 14,
+            "harms": 5,
+            "flips": 19
+          },
+          "vsRECENT": {
+            "delta": 0.004994944693437156,
+            "lower": -0.0012180678819860877,
+            "repairs": 9,
+            "harms": 6,
+            "flips": 15
+          }
+        },
+        {
+          "name": "COUNT-FULL",
+          "ba": 0.5299243967585676,
+          "active": 731,
+          "switches": 0,
+          "vsLAST": {
+            "delta": -0.04369444821706128,
+            "lower": -0.07870843989769821,
+            "repairs": 99,
+            "harms": 133,
+            "flips": 232
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsBEST": {
+            "delta": -0.012162916685529747,
+            "lower": -0.045151856017997746,
+            "repairs": 105,
+            "harms": 118,
+            "flips": 223
+          },
+          "vsLAG": {
+            "delta": -0.030916594986946745,
+            "lower": -0.06677968655816757,
+            "repairs": 106,
+            "harms": 131,
+            "flips": 237
+          },
+          "vsANTI": {
+            "delta": -0.03067137489248042,
+            "lower": -0.06482618982618982,
+            "repairs": 106,
+            "harms": 131,
+            "flips": 237
+          },
+          "vsRECENT": {
+            "delta": -0.038699503523624126,
+            "lower": -0.07383753332630405,
+            "repairs": 104,
+            "harms": 135,
+            "flips": 239
+          }
+        },
+        {
+          "name": "BEST90",
+          "ba": 0.5420873134440973,
+          "active": 731,
+          "switches": 62,
+          "vsLAST": {
+            "delta": -0.03153153153153153,
+            "lower": -0.05684143222506394,
+            "repairs": 71,
+            "harms": 92,
+            "flips": 163
+          },
+          "vsCOUNT": {
+            "delta": 0.012162916685529747,
+            "lower": -0.01992900456292027,
+            "repairs": 118,
+            "harms": 105,
+            "flips": 223
+          },
+          "vsBEST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsLAG": {
+            "delta": -0.018753678301416995,
+            "lower": -0.044744264619375855,
+            "repairs": 76,
+            "harms": 88,
+            "flips": 164
+          },
+          "vsANTI": {
+            "delta": -0.01850845820695067,
+            "lower": -0.04538430940578912,
+            "repairs": 83,
+            "harms": 95,
+            "flips": 178
+          },
+          "vsRECENT": {
+            "delta": -0.026536586838094376,
+            "lower": -0.05292791082628438,
+            "repairs": 65,
+            "harms": 83,
+            "flips": 148
+          }
+        },
+        {
+          "name": "WORST90",
+          "ba": 0.46370365340214587,
+          "active": 731,
+          "switches": 47,
+          "vsLAST": {
+            "delta": -0.10991519157348303,
+            "lower": -0.1704660856384994,
+            "repairs": 268,
+            "harms": 343,
+            "flips": 611
+          },
+          "vsCOUNT": {
+            "delta": -0.06622074335642175,
+            "lower": -0.11445244410761653,
+            "repairs": 190,
+            "harms": 231,
+            "flips": 421
+          },
+          "vsBEST": {
+            "delta": -0.0783836600419515,
+            "lower": -0.1414690332326284,
+            "repairs": 248,
+            "harms": 302,
+            "flips": 550
+          },
+          "vsLAG": {
+            "delta": -0.09713733834336849,
+            "lower": -0.1597746079641567,
+            "repairs": 266,
+            "harms": 332,
+            "flips": 598
+          },
+          "vsANTI": {
+            "delta": -0.09689211824890218,
+            "lower": -0.16124668435013262,
+            "repairs": 267,
+            "harms": 333,
+            "flips": 600
+          },
+          "vsRECENT": {
+            "delta": -0.10492024688004588,
+            "lower": -0.1650956869465867,
+            "repairs": 264,
+            "harms": 336,
+            "flips": 600
+          }
+        },
+        {
+          "name": "GATE-3",
+          "ba": 0.5643646158721536,
+          "active": 51,
+          "switches": 35,
+          "vsLAST": {
+            "delta": -0.009254229103475335,
+            "lower": -0.022283107082187042,
+            "repairs": 13,
+            "harms": 19,
+            "flips": 32
+          },
+          "vsCOUNT": {
+            "delta": 0.03444021911358595,
+            "lower": 0.00015869417365676694,
+            "repairs": 137,
+            "harms": 109,
+            "flips": 246
+          },
+          "vsBEST": {
+            "delta": 0.022277302428056197,
+            "lower": -0.0007247033245765012,
+            "repairs": 76,
+            "harms": 61,
+            "flips": 137
+          },
+          "vsLAG": {
+            "delta": 0.003523624126639202,
+            "lower": -0.011970764220252974,
+            "repairs": 24,
+            "harms": 21,
+            "flips": 45
+          },
+          "vsANTI": {
+            "delta": 0.0037688442211055275,
+            "lower": -0.01250843644544432,
+            "repairs": 27,
+            "harms": 24,
+            "flips": 51
+          },
+          "vsRECENT": {
+            "delta": -0.004259284410038179,
+            "lower": -0.014676511529383283,
+            "repairs": 8,
+            "harms": 11,
+            "flips": 19
+          }
+        },
+        {
+          "name": "GATE-2",
+          "ba": 0.5385636893174581,
+          "active": 312,
+          "switches": 81,
+          "vsLAST": {
+            "delta": -0.03505515565817073,
+            "lower": -0.05984082793681535,
+            "repairs": 62,
+            "harms": 86,
+            "flips": 148
+          },
+          "vsCOUNT": {
+            "delta": 0.008639292558890552,
+            "lower": -0.026762920953269025,
+            "repairs": 118,
+            "harms": 108,
+            "flips": 226
+          },
+          "vsBEST": {
+            "delta": -0.003523624126639202,
+            "lower": -0.014863649985016481,
+            "repairs": 20,
+            "harms": 23,
+            "flips": 43
+          },
+          "vsLAG": {
+            "delta": -0.022277302428056197,
+            "lower": -0.04792940144041639,
+            "repairs": 66,
+            "harms": 81,
+            "flips": 147
+          },
+          "vsANTI": {
+            "delta": -0.022032082333589872,
+            "lower": -0.048877374784110535,
+            "repairs": 74,
+            "harms": 89,
+            "flips": 163
+          },
+          "vsRECENT": {
+            "delta": -0.030060210964733575,
+            "lower": -0.05634038921653789,
+            "repairs": 56,
+            "harms": 77,
+            "flips": 133
+          }
+        },
+        {
+          "name": "GATE-1",
+          "ba": 0.5368169677214902,
+          "active": 373,
+          "switches": 66,
+          "vsLAST": {
+            "delta": -0.03680187725413856,
+            "lower": -0.062357583714367636,
+            "repairs": 67,
+            "harms": 92,
+            "flips": 159
+          },
+          "vsCOUNT": {
+            "delta": 0.006892570962922721,
+            "lower": -0.026013071895424837,
+            "repairs": 116,
+            "harms": 107,
+            "flips": 223
+          },
+          "vsBEST": {
+            "delta": -0.005270345722607029,
+            "lower": -0.010820413436692506,
+            "repairs": 0,
+            "harms": 4,
+            "flips": 4
+          },
+          "vsLAG": {
+            "delta": -0.024024024024024024,
+            "lower": -0.0501786800486618,
+            "repairs": 72,
+            "harms": 88,
+            "flips": 160
+          },
+          "vsANTI": {
+            "delta": -0.023778803929557696,
+            "lower": -0.05025842696629214,
+            "repairs": 79,
+            "harms": 95,
+            "flips": 174
+          },
+          "vsRECENT": {
+            "delta": -0.031806932560701405,
+            "lower": -0.058236266569599904,
+            "repairs": 61,
+            "harms": 83,
+            "flips": 144
+          }
+        },
+        {
+          "name": "GATE-3-LAG30",
+          "ba": 0.5608409917455144,
+          "active": 51,
+          "switches": 35,
+          "vsLAST": {
+            "delta": -0.012777853230114537,
+            "lower": -0.0334915611814346,
+            "repairs": 8,
+            "harms": 17,
+            "flips": 25
+          },
+          "vsCOUNT": {
+            "delta": 0.030916594986946745,
+            "lower": -0.003139333784495081,
+            "repairs": 131,
+            "harms": 106,
+            "flips": 237
+          },
+          "vsBEST": {
+            "delta": 0.018753678301416995,
+            "lower": -0.00848893888263967,
+            "repairs": 88,
+            "harms": 76,
+            "flips": 164
+          },
+          "vsLAG": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsANTI": {
+            "delta": 0.0002452200944663256,
+            "lower": -0.023451627486437615,
+            "repairs": 22,
+            "harms": 22,
+            "flips": 44
+          },
+          "vsRECENT": {
+            "delta": -0.007782908536677381,
+            "lower": -0.030189959294436908,
+            "repairs": 12,
+            "harms": 18,
+            "flips": 30
+          }
+        },
+        {
+          "name": "GATE-3-ANTI",
+          "ba": 0.5605957716510481,
+          "active": 51,
+          "switches": 35,
+          "vsLAST": {
+            "delta": -0.013023073324580864,
+            "lower": -0.027089156700117613,
+            "repairs": 5,
+            "harms": 14,
+            "flips": 19
+          },
+          "vsCOUNT": {
+            "delta": 0.03067137489248042,
+            "lower": -0.0012820706194663599,
+            "repairs": 131,
+            "harms": 106,
+            "flips": 237
+          },
+          "vsBEST": {
+            "delta": 0.01850845820695067,
+            "lower": -0.008088490500550802,
+            "repairs": 95,
+            "harms": 83,
+            "flips": 178
+          },
+          "vsLAG": {
+            "delta": -0.0002452200944663256,
+            "lower": -0.020323396948289628,
+            "repairs": 22,
+            "harms": 22,
+            "flips": 44
+          },
+          "vsANTI": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsRECENT": {
+            "delta": -0.008028128631143706,
+            "lower": -0.023777877900428023,
+            "repairs": 13,
+            "harms": 19,
+            "flips": 32
+          }
+        },
+        {
+          "name": "GATE-3-RECENT",
+          "ba": 0.5686239002821918,
+          "active": 51,
+          "switches": 26,
+          "vsLAST": {
+            "delta": -0.004994944693437156,
+            "lower": -0.014106583072100314,
+            "repairs": 6,
+            "harms": 9,
+            "flips": 15
+          },
+          "vsCOUNT": {
+            "delta": 0.038699503523624126,
+            "lower": 0.006254340670954494,
+            "repairs": 135,
+            "harms": 104,
+            "flips": 239
+          },
+          "vsBEST": {
+            "delta": 0.026536586838094376,
+            "lower": 0.002294197031039136,
+            "repairs": 83,
+            "harms": 65,
+            "flips": 148
+          },
+          "vsLAG": {
+            "delta": 0.007782908536677381,
+            "lower": -0.00967741935483871,
+            "repairs": 18,
+            "harms": 12,
+            "flips": 30
+          },
+          "vsANTI": {
+            "delta": 0.008028128631143706,
+            "lower": -0.006496446194938657,
+            "repairs": 19,
+            "harms": 13,
+            "flips": 32
+          },
+          "vsRECENT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    }
+  ]
+}

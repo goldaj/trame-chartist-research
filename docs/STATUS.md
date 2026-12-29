@@ -4784,3 +4784,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Routage monde par feedback des donneurs
 
 - [96 évaluations](../results/experiments/20261229_world_donor_feedback_router/REPORT.md), deux replays,16 SHA,256 mots/184 préfixes. Six LAST exacts sur 4 actifs×2 fenêtres. BTC récent COUNT-BEST56,617 vsLAST57,362 (76R79D, borne−3,463 pp), vsWORST51,766 borne+.842 ; EXPOOL57,313 (2R2D, borne−.354), POOL55,636 vsCOUNT52,943 borne+.479 mais perd LAST. ETH POOL56,129 vsLAST55,271 borne−1,840, LTC natif55,104 borne−.024 vsLAST, BEST49,218. Pas de transport. **523 lots,23 408 évaluations (183 H1,340 autres),4 081 rapports lus,4 293 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Porte du feedback sur trois blocs J1
+
+- [60 évaluations](../results/experiments/20261229_d1_era_feedback_block_gate/REPORT.md), deux replays,125 fixtures/116 préfixes. GATE-3 actif262/259/81/24/172/51, changements150/185/56/20/155/32. 2020/21 56,436 vsLAST57,362 (13R19D borne−2,228), BEST90 54,209, vsBEST borne−.072, vsLAG−1,197, vsRECENT−1,468. 2019 GATE-3 54,296 vs48,995 (87R68D, borne−.311) ; RECENT même masque52,983 borne+.579 vsLAST mais autres contrôles négatifs. Masque limite exposition, pas de transport. **524 lots,23 468 évaluations (183 H1,341 autres),4 081 rapports lus,4 293 restant.** Réserve fermée.
