@@ -5164,3 +5164,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 137
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_137.md),20/20 SHA et tailles ; 4 761 lus,3 613 restant. Quatrième état oracle16/16 nécessaires, calendrier nominal96,05% poids, PAXG transfert non transporté, XAU sans recouvrement, résidus CUT 541 activations/11 décisions, horloges mêmes champs TEST mais17 décisions fit seul. **595 lots,31 596 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Filtrage CAL d'enveloppes de paires J1
+
+- [78 scores +48 plafonds TEST](../results/experiments/20261229_d1_cal_envelope_screen/REPORT.md),12/12 BA parent exactes,16 fixtures/116 préfixes/deux replays exacts. MAX-ORACLE=MAX-EXCESS sur 6 fenêtres. Récent LAG7 plafond78,633 vs COUNT8 71,001, mais causal48,279 vs FIXED=LAST57,362 (158R218D,borne−14,025 pp). 2018 plafond80,019 mais BA53,397 sous LAST55,632. MAX-BA ne fait pas mieux robustement. Plafond CAL utile pour rejeter les paires incapables, pas pour optimiser le choix. **596 lots,31 722 évaluations (204 H1,392 autres),4 761 rapports lus,3 613 restant.** Réserve fermée.
