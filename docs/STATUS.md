@@ -5204,3 +5204,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 139
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_139.md),20/20 SHA et tailles ; 4 801 lus,3 573 restant. Copie PRODUCTBANK119 pénalité équivalente restaure exactement TWIN, 244 bascules supprimées ; cycles46 oracle59,375, joint partiel38 plafond55,224, GLI/OI attesté seulement2 erreurs additionnelles ; états M1 309/12 choix, aires1826/68 ; conversion quote 14→20 désaccords, attribution d'extrémité non invariante ; amplitude/pente partagée sous signe seul. **603 lots,32 992 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 140
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_140.md),20/20 SHA et tailles ; 4 821 lus,3 553 restant. Courbure réelle/nominale 197/199 oppositions non certifiables, SEP prématuré14/21 jours ; seuil mensuel/annuel différent1671/1826 ; SOFTEDGE uniforme corrigé restaure référence, recross autonome oracle82,09 mais BA51,682, portes unilatérales non transportées ; quartiles1807/91 choix. **603 lots,32 992 évaluations inchangés.** Réserve fermée.
