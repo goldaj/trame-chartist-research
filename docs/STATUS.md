@@ -5116,3 +5116,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Extensions causales des désaccords inactifs
 
 - [344 scores +8 oracles](../results/experiments/20261229_world_dormant_candle_context/REPORT.md),280/280 BA et8/8 oracles repris exactement,64 nouveaux,16 plafonds diagnostiques non comptés comme modèles. 16 SHA/4 867 fixtures/372 préfixes/deux replays exacts. BTC2019 71 dormants38R33D, plafond ajouts seuls61,393, combiné64,151 ; récent132 dormants59R73D, plafond66,793/69,049. JOINT2019 51,587 (6R4D,b−.548 vsnominal), récent57,671 (29R35D), ALL=nominal58,891. Aucune borne positive vsnominal pour64 bras ; témoins polarité inverse parfois meilleurs, pas de transport. **587 lots, 30 722 évaluations (202 H1,385 autres),4 681 rapports lus,3 693 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Alignement des expansions plage-volume J1
+
+- [72 scores](../results/experiments/20261229_d1_range_volume_align/REPORT.md),12/12 BA parent replays exacts,60 nouveaux,65 536 couples/116 préfixes/deux replays exacts. ALIGN et témoins46/54 codes possibles. Récent37 codes ALIGN vus TRAIN, zéro inédit ;Nombre élevé d'écarts de codes (721 ROT,645 REV,691 OLDER), mais ALIGN47,507 vsLAST57,362 (128R192D,b−13,127). OLDER2019 55,127 b+.880 vsLAST mais−2,833 vsCOUNTS, récent53,581. Aucun transport. **588 lots, 30 794 évaluations (202 H1,386 autres),4 681 rapports lus,3 693 restant.** Réserve fermée.
