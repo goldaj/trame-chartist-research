@@ -5452,3 +5452,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Amplitude moyenne par signe J1
 
 - [264 scores/rejeux](../results/experiments/20261229_d1_conditional_return_magnitude/REPORT.md),222/222 BA parent,42 nouveaux ;27 082 fixtures/116 préfixes/deux reprises identiques. Récent MEAN-MAG54,566 vsLAST57,362 (borne−5,951), MED49,848, MEAN-COUNT52,297 ;440/375 codes différents rotation/retard,104 moyenne/médiane,4 classes absentes,7 vecteurs. 2015 médiane54,578 mais sousCOUNT ;2019 moyenne54,978 sans borne positive vsCOUNT/rotation/retard. 10/42 positives LAST,0 contre LAST+COUNT,0≥60. **641 lots,40 135 évaluations/rejeux (217 H1,424 autres),5 201 rapports relus,3 173 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Transport amplitude conditionnelle H1
+
+- [84 scores/rejeux](../results/experiments/20261229_h1_conditional_return_magnitude/REPORT.md),70/70 BA parent,14 nouveaux ;16 SHA/27 082 fixtures/364 préfixes/deux reprises identiques. Sept bras exactement LAST54,954/57,019 sur2 670 heures,0R0D toutes classes ; codes moyenne/rotation700/681, retard690/644, médiane266/246,2/0 classes absentes. Une signature de décision dans chaque lot. 0/14 borne positive LAST ou nominal≥60. **642 lots,40 219 évaluations/rejeux (218 H1,424 autres),5 201 rapports relus,3 173 restant.** Réserve fermée.
