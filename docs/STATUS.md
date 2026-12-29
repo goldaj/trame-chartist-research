@@ -5508,3 +5508,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Support TRAIN des dissidences J1
 
 - [Diagnostic par classe](../results/experiments/20261230_d1_repair_state_support/REPORT.md), 270/270 BA et six partitions de capacité parent, deux reprises identiques/26 825 fixtures/116 préfixes. Récent : même ≥50 exemples TRAIN de chaque classe ou ≥100 total, 315/315 réparations possibles (295 minoritaires) et 413/416 bonnes décisions exposées, contre 414/416 sans filtre. Oracle 100 % rétrospectif ; seuil de support seul non discriminant. Aucun score/lot supplémentaire. **649 lots,43 347 évaluations/rejeux,5 261 rapports historiques relus,3 113 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 163
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_163.md), 20/20 SHA et tailles ; 5 281 lus, 3 093 restant. TIC72h oracle J1 58,869, H1 exige96,23 % des réparations parfaites ; SPF+.127 annulé au retrait d'une édition. Témoin fracture deux derniers couples96,10 % ; double silence deux bits identiques ; rotation entière2/32≥réel. Volume10pb phase : sensibilité binaire36,94 pts contre0,14 volume ; 2 journées stress horloge, extrêmes insuffisants. Pénalité copies et normalisation, mémoire tête fixe sous TWIN. **649 lots,43 347 évaluations/rejeux inchangés.** Réserve fermée.
