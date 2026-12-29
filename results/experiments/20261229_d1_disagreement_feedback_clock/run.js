@@ -1,0 +1,27 @@
+function run(raw){
+const A=(x,m)=>{if(!x)throw Error(m)};let h=0xcbf29ce484222325n;for(let i=0;i<raw.length;i++)h=((h^BigInt(raw.charCodeAt(i)))*0x100000001b3n)&0xffffffffffffffffn;A(h.toString(16)==="8bc16902c74ab2e0","hash");
+let rows=raw.trimEnd().split("\n").slice(1).map(l=>{let a=l.split(",");return {d:Date.parse(a[0].replace(" ","T")),c:Math.round(Number(a[4])*100)}});A(rows.length===3653&&rows[0].d===Date.UTC(2012,0,1)&&rows.at(-1).d===Date.UTC(2021,11,31),"dates");A(rows.every((r,i)=>Number.isSafeInteger(r.c)&&r.c>0&&(!i||r.d-rows[i-1].d===86400000)),"grid");
+const sum=x=>x.reduce((a,b)=>a+b,0);function rng(seed){return()=>{seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return(seed>>>0)/4294967296}}
+let cases=[];for(let i=32;i<rows.length-1;i++){let p=Array.from({length:8},(_,j)=>+(rows[i-7+j].c>rows[i-8+j].c));cases.push({d:rows[i+1].d,y:+(rows[i+1].c>rows[i].c),v:[p.at(-1),9*p.at(-1)+sum(p)]})}
+function fit(tr,j){let size=[2,18][j],n=[0,0],c=Array.from({length:2},()=>Array(size).fill(0));for(let z of tr){n[z.y]++;c[z.y][z.v[j]]++}A(c.every((a,y)=>sum(a)===n[y]),"mass");return c[0].map((x,k)=>+((c[1][k]+4/size)/(n[1]+4)>(x+4/size)/(n[0]+4)))}
+function state(events,days){
+let a=events.at(-1),b=events.at(-2),c=events.at(-3),d=events.at(-4),x=days.at(-1),y=days.at(-2);
+return [0,a===undefined?-1:a,a===undefined||b===undefined?-1:2*b+a,a===undefined||b===undefined?-1:a+b,b===undefined?-1:b,c===undefined||d===undefined?-1:2*d+c,x===undefined||y===undefined?-1:3*(y+1)+(x+1)];
+}
+function stream(seq,b,d){let ev=[],days=[],out=[];for(let i=0;i<seq.length;i++){let z=seq[i],l=b[z.v[0]],r=d[z.v[1]],contest=l!==r,keys=state(ev,days);out.push({y:z.y,l,r,contest,keys,d:z.d});let win=+(z.y===r);if(contest)ev.push(win);days.push(contest?(win?1:-1):0)}return out}
+const names=["LAST","COUNT8","GLOBAL","E1","E2","BAG2","SECOND","E2-LAG2","DAY2","E2-INVERSE","E2-ONLINE","DAY2-ONLINE"];
+function newTable(){return {n:[0,0],maps:Array.from({length:7},()=>new Map())}}
+function update(t,z){t.n[z.y]++;if(!z.contest)return;let win=+(z.r===z.y);z.keys.forEach((k,j)=>{if(k<0)return;let a=t.maps[j].get(k)||[0,0,0,0];a[z.y*2+win]++;t.maps[j].set(k,a)})}
+function gate(t,j,key,inv=false){if(key<0)return false;let a=t.maps[j].get(key);if(!a||sum(a)<12||!t.n.every(x=>x>0))return false;let diff=(a[1]-a[0])*t.n[1]+(a[3]-a[2])*t.n[0];return inv?diff<0:diff>0}
+let fixtures=0;for(let length=0;length<=6;length++)for(let w=0;w<3**length;w++){let a=Array.from({length},(_,i)=>Math.floor(w/3**i)%3-1),e=a.filter(x=>x!==0).map(x=>+(x===1)),k=state(e,a);A(k[0]===0&&k[1]>=-1&&k[1]<=1&&k[2]>=-1&&k[2]<=3&&k[3]>=-1&&k[3]<=2&&k[6]>=-1&&k[6]<=8,"fixture");if(e.length>=2){A(k[3]===(k[2]>>1)+(k[2]&1),"bag");}fixtures++}
+let windows=[],prefix=0;for(let lo=2015;lo<=2020;lo++){const hi=lo===2020?2022:lo+1,bound=Date.UTC(lo-1,0,1),start=Date.UTC(lo,0,1),end=Date.UTC(hi,0,1),tr=cases.filter(x=>x.d<bound),cal=cases.filter(x=>x.d>=bound&&x.d<start),te=cases.filter(x=>x.d>=start&&x.d<end);A(tr.at(-1).d<cal[0].d&&cal.at(-1).d<te[0].d,"split");let b=fit(tr,0),d=fit(tr,1),seq=cal.concat(te),s=stream(seq,b,d),cs=s.slice(0,cal.length),ts=s.slice(cal.length);
+for(let i=0;i<s.length;i+=31){A(JSON.stringify(stream(seq.slice(0,i+1),b,d).at(-1))===JSON.stringify(s[i]),"prefix");prefix++}
+let fixed=newTable(),online=newTable();for(let z of cs){update(fixed,z);update(online,z)}
+let all=names.map(()=>[]),eligible=ts.filter(z=>z.contest).length,unseen=Array(7).fill(0),admitted=Array(7).fill(0),sameEvent=0,evDiff=0,bagDist=0;for(let z of ts){let g=z.keys.map((k,j)=>gate(fixed,j,k));if(z.contest){z.keys.forEach((k,j)=>{if(k<0||!fixed.maps[j].has(k))unseen[j]++;else if(sum(fixed.maps[j].get(k))>=12)admitted[j]++});if(z.keys[2]>=0&&z.keys[5]>=0){sameEvent++;evDiff+=+(z.keys[2]!==z.keys[5])}bagDist+=+(g[2]!==g[3])}
+let choices=[false,true,g[0],g[1],g[2],g[3],g[4],g[5],g[6],gate(fixed,2,z.keys[2],true),gate(online,2,z.keys[2]),gate(online,6,z.keys[6])];
+choices.forEach((g,j)=>all[j].push(g?z.r:z.l));update(online,z)}
+let y=te.map(z=>z.y),n=y.length,cls=[y.filter(x=>x===0).length,y.filter(x=>x===1).length],rd=rng(20261229+lo),ix=y.map((_,i)=>i),boots=Array.from({length:1000},()=>{let ii=[];while(ii.length<n){let k=Math.floor(rd()*n);for(let j=0;j<30&&ii.length<n;j++)ii.push((k+j)%n)}let ns=[0,0],a=new Float64Array(n);for(let i of ii){a[i]++;ns[y[i]]++}A(ns.every(x=>x>0),"nonexistent class");for(let i=0;i<n;i++)a[i]/=2*ns[y[i]];return a});
+ const ba=v=>v.reduce((a,x,i)=>a+x/(2*cls[y[i]]),0);
+let results=all.map((d,j)=>{let ok=d.map((v,i)=>+(v===y[i]));function compare(b){let dd=ok.map((v,i)=>v-+(all[b][i]===y[i])),pos=ix.filter(i=>dd[i]===1),neg=ix.filter(i=>dd[i]===-1);let bt=boots.map(w=>{let s=0;for(let i of pos)s+=w[i];for(let i of neg)s-=w[i];return s}).sort((a,b)=>a-b);return{delta:ba(dd),lower:bt[50],repairs:pos.length,harms:neg.length,flips:pos.length+neg.length}}return{name:names[j],ba:ba(ok),vsLAST:compare(0),vsDONOR:compare(1),vsGLOBAL:compare(2),vsE1:compare(3),vsE2:compare(4),vsBAG:compare(5),vsLAG:compare(7),vsDAY:compare(8)}})
+let ideal=ts.map(z=>+(z.contest||z.y===z.l));windows.push({lo,hi,n,train:tr.length,cal:cal.length,calContests:cs.filter(z=>z.contest).length,eligible,oracle:ba(ideal),diag:{unseen,admitted,sameEvent,evDiff,bagDist},results})}return{fixtures,prefix,windows}}
+if(typeof require!=="undefined"&&require.main===module)console.log(JSON.stringify(run(require("fs").readFileSync(process.argv[2],"utf8")),null,2));
