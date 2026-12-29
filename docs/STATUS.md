@@ -4710,3 +4710,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Vote directionnel par rang de volume H1
 
 - [20 évaluations](../results/experiments/20261229_h1_volume_rank_vote/REPORT.md), deux replays,16 SHA,768 fixtures,376 préfixes. 432/470 codes réel/réversé distincts,758/684 extrema opposés. VOTE/MAX/MIN/ROUTER exactement LAST55,099/56,902, zéro flip. JOINT-COUNT55,397 vs55,099 (8R4D, borne−0,130 vsLAST/−0,308 vsCOUNT), puis56,354 (2R10D). LAG récent56,940 (23R23D, borne−0,586). Pas de transport. **508 lots,22 516 évaluations (179 H1,329 autres),3 941 rapports lus,4 433 restant.** Réserve fermée.
+
+- [Lecture historique 097](../research/glass_ceiling/historical_report_inventory_20261228/batch_097.md) : 20/20 SHA et tailles ; 3 961 rapports lus, 4 413 restant. M1 +223 % même date mais nouvelle définition, M2 horizons opposés, H.8 benchmark et révisions non indépendants, 8 origines H.8/PMMS mixtes ; or/PAXG décalé 49 tokens changés malgré mêmes 72 oppositions, LMCI rétropolation/horloge non attestées. **508 lots,22 516 évaluations.** Aucun fit, réserve fermée.
