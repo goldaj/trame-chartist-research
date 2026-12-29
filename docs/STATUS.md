@@ -4854,3 +4854,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Regret local des experts H1
 
 - [18 scores](../results/experiments/20261229_h1_local_expert_regret/REPORT.md), deux replays,16 SHA,95 fixtures/364 préfixes. REGRET24 52,705/53,619 contre LAST54,954/57,019 ; REGRET168 54,479/56,961, bornes−2,647/−1,483,113R124D/90R93D. CAL ne retient aucune fenêtre, FIXED=LAST, routeur zéro bascule. **537 lots,26 800 évaluations (187 H1,350 autres),4 221 rapports lus,4 153 restant.** Réserve fermée.
+
+- [Lecture historique 111](../research/glass_ceiling/historical_report_inventory_20261228/batch_111.md) : 20/20 SHA et tailles ; 4 241 rapports lus, 4 133 restant. Causes de coupe distinctes à frontières identiques, censure incluse dans témoin durée ; volume première rencontre/revisite distinct du profil ; H4 phases alias exact. **537 lots,26 800 évaluations inchangés.** Réserve fermée.
