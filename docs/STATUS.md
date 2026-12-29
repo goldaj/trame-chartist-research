@@ -5480,3 +5480,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Écart du rendement relatif aux pairs
 
 - [648 scores/rejeux](../results/experiments/20261229_world_relative_return_dislocation/REPORT.md),584/584 BA parent,64 nouveaux,16 SHA/625 nouvelles fixtures/188 préfixes/deux reprises. BTC récent NEAR58,150 (37R10D classe0/11R37D classe1,b−1,247 LAST), FAR58,186 ; REL-POS/MEAN/MEDIAN=LAST dans2 fenêtres. ETH retard58,241 b+.295 LAST mais sousCOUNT/BODY/VOL ; LTC NEAR54,408 b+1,338 COUNT et +1,119 VOL mais−.994 LAST. 1/64 positives LAST,0 contre LAST+COUNT,0≥60. **646 lots,42 123 évaluations/rejeux (218 H1,428 autres),5 241 rapports relus,3 133 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Transport H1 des séries terminales
+
+- [116 scores/rejeux](../results/experiments/20261229_h1_terminal_run_structure/REPORT.md),84/84 BA parent,32 nouveaux,16 SHA/60 106 fixtures/364 préfixes/deux reprises. TRANS récent57,682 vs LAST57,019 (9R classe0,0D,b+.298 LAST/+.291 COUNT,abs55,357), précédent54,761 (5R7D, b−.567 LAST), pas de transport. Prior légal zéro changement sur5 340 comparaisons corrigées,2/32 b positives LAST+COUNT mais un seul vecteur dupliqué.0≥60. **647 lots,42 239 évaluations/rejeux (219 H1,428 autres),5 241 rapports relus,3 133 restant.** Réserve fermée.
