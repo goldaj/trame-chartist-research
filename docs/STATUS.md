@@ -5476,3 +5476,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 161
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_161.md),20/20 SHA et tailles ; 5 241 lus,3 133 restant. Multi-échelle oracle menu55,722/56,794 malgré masque62,426/66,717 ; manque≥370/12 votes parfaits. ORBITAGE besoin78/90 réparations sans dégâts ; pool4 voix oracle63,403 vs témoin63,551. Ponctuation54 nouvelles réparations toutes hausse,0 baisse. Critère direction vs log-loss ancien +4,759pts, cohorte non transportée. Quorum toutes phases alias seuil brut, activité des boucles identité. **645 lots,41 475 évaluations/rejeux inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Écart du rendement relatif aux pairs
+
+- [648 scores/rejeux](../results/experiments/20261229_world_relative_return_dislocation/REPORT.md),584/584 BA parent,64 nouveaux,16 SHA/625 nouvelles fixtures/188 préfixes/deux reprises. BTC récent NEAR58,150 (37R10D classe0/11R37D classe1,b−1,247 LAST), FAR58,186 ; REL-POS/MEAN/MEDIAN=LAST dans2 fenêtres. ETH retard58,241 b+.295 LAST mais sousCOUNT/BODY/VOL ; LTC NEAR54,408 b+1,338 COUNT et +1,119 VOL mais−.994 LAST. 1/64 positives LAST,0 contre LAST+COUNT,0≥60. **646 lots,42 123 évaluations/rejeux (218 H1,428 autres),5 241 rapports relus,3 133 restant.** Réserve fermée.
