@@ -4932,3 +4932,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Regret en ligne conditionnel H1
 
 - [20 scores + 4 oracles](../results/experiments/20261229_h1_online_conditional_regret/REPORT.md),16 SHA,364 préfixes/274 contrôles, deux replays. Support EXACT168 321/357, COARSE813/780, EXACT24 zéro ; EXACT53,875/55,317 vsLAST54,954/57,019 (53R66D/39R61D,bornes−2,321/−2,636). HIER51,444/53,640 ; ROT54,068/55,452, support identique mais actions différentes. FIXED58,077 récent uniquement, b.−.417 ; oracle bascules réelles58,865/59,912 <60. **552 lots,27 742 évaluations (192 H1,360 autres),4 401 rapports lus,3 973 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Mémoire locale des quatre actifs
+
+- [96 scores + 8 oracles](../results/experiments/20261229_world_local_asset_memory/REPORT.md),16 SHA,1 299 fixtures/184 préfixes, deux replays. Contre-exemple avant fit : reset conjoint peut rendre mémoire ultérieure plus longue. 122/365 et 189/731 origines avec âge local plus court,205/254 axes ; resets locaux1731/3388 vs conjoints3008/6076. BTC LAST-LOCAL51,866/51,997 vsLAST51,005/57,362 (77R76D/124R171D,bornes−6,036/−9,198), pas transport. **553 lots,27 846 évaluations (192 H1,361 autres),4 401 rapports lus,3 973 restant.** Réserve fermée.
