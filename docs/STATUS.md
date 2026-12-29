@@ -4970,3 +4970,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Âge de l'écart de rendement face aux pairs
 
 - [80 scores + 8 oracles](../results/experiments/20261229_world_relative_run_age/REPORT.md),16 SHA,6 562 fixtures/184 préfixes deux replays. BTC durées relatives/propre distinctes220/365 et447/731 ; rotation599/731 codes. LAST-REL-AGE50,995 vsLAST57,362 (81R135D,b.−10,320), signe et âge propre exactement LAST en décisions. LTC2019 gain non robuste puis échec, ETH PEER-SIGN déjà vu. Oracles85,446–95,778 % non prédictifs. **560 lots,28 346 évaluations (193 H1,367 autres),4 461 rapports lus,3 913 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Ordre du volume d'un run terminé H1
+
+- [18 scores + 2 oracles](../results/experiments/20261229_h1_completed_run_volume_order/REPORT.md),16 SHA,4 178 fixtures/364 préfixes deux replays. 1 334/1 335 et1 335/1 335 runs complets, rotation375/324 ordres ; masques oracle100 % tautologiques à couverture quasi totale. LAST-FULL54,482/56,341 vsLAST54,954/57,019 (54R60D/44R53D,b.−1,728/−1,693). Bornes vs ROT et LEN-BAG négatives. COUNT4R0D puis1R1D. **561 lots,28 366 évaluations (194 H1,367 autres),4 461 rapports lus,3 913 restant.** Réserve fermée.
