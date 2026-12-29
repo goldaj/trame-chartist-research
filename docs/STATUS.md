@@ -5236,3 +5236,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Marge corrigée du soutien TRAIN J1
 
 - [438 scores +48 plafonds](../results/experiments/20261229_d1_cal_support_adjusted_margin/REPORT.md),54/54 statistiques parent et96/96 BA GLOBAL/RAW,8 297 fixtures/116 préfixes/deux replays exacts. Z vs RAW1 356 états/520 décisions sur6 704 désaccords ; COUNT8 récent 5 états distincts/232 mais227 choix,53,069 b−7,757 vsLAST57,362. LAG7 Z53,885 vsRAW/SUPPORT48,279 b+2,792 mais−5,831 LAST. CLOSELOC37 états différents, zéro décision vsRAW. Aucun Z à borne positive vs tous six contrôles. **609 lots,34 260 évaluations (207 H1,402 autres),4 841 rapports lus,3 533 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Transport H1 de la marge ajustée du soutien
+
+- [146 scores +16 plafonds](../results/experiments/20261229_h1_cal_support_adjusted_margin/REPORT.md),18/18 BA et16/16 paires parent exactes,16 SHA/8 281 fixtures/364 préfixes et deux replays identiques. Z/RAW650 états différents/213 décisions sur6 127 désaccords, Z/SUPPORT zéro différence d'état. CLOSELOC Z=LAST54,954/57,019, RAW54,859/56,700 (56R60D/46R51D), bornes Z−RAW négatives ; BODY seul actif Z54,388/56,814 b−1,610/−1,230 vsLAST. Aucun bras Z positif vs six contrôles. **610 lots,34 422 évaluations (208 H1,402 autres),4 841 rapports lus,3 533 restant.** Réserve fermée.
