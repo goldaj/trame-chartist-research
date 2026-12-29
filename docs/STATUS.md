@@ -5060,3 +5060,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 129
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_129.md), 20/20 SHA et tailles ; 4 601 rapports lus, 3 773 restant. Métadonnées XDR vs réception, horaires MTP/ICE/BSEE, ruptures de signe énergie, vides historiques et Cleveland insuffisant. **577 lots, 29 498 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Mesure de largeur de barrière H1
+
+- [40 scores](../results/experiments/20261229_h1_barrier_threshold_measure/REPORT.md), 24/24 BA reprises et 16 nouveaux ; 6 564 fixtures, 364 préfixes, 16 SHA, deux replays. Zéro code de masse nulle sur 2 670 origines chacune REAL/ROT. LENGTH-NOM = RAW en score, LENGTH-ALL = ALL ; REAL-LENGTH-VOTE 54,532/56,819 vs LAST 54,954/57,019, 2R8D et 9R12D, bornes négatives contre LAST/ROT. Aucun gain transporté. **578 lots, 29 538 évaluations (199 H1,379 autres), 4 601 rapports lus, 3 773 restant.** Réserve fermée.
