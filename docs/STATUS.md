@@ -5144,3 +5144,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Horloge du feedback de désaccord J1
 
 - [72 scores +6 plafonds](../results/experiments/20261229_d1_disagreement_feedback_clock/REPORT.md),12/12 BA parent exactes,60 nouveaux,1 093 fixtures/156 préfixes/deux replays exacts. Récent 232 désaccords, plafond oracle71,001 ; E2 et témoin décalé159/232 états différents, E2/BAG2 53 choix différents. E2 54,623 vsLAST57,362 (79R101D,borne−6,091 pp), BAG2 55,876, E2-ONLINE55,983 (18R28D,borne−3,028). E2-ONLINE2019 47,431 ; aucune promotion. **592 lots,31 402 évaluations (203 H1,389 autres),4 721 rapports lus,3 653 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Horloge du feedback de désaccord H1
+
+- [24 scores +2 plafonds](../results/experiments/20261229_h1_disagreement_feedback_clock/REPORT.md),4/4 BA parent exactes,20 nouveaux,16 SHA/1 093 fixtures/364+88 préfixes/deux replays exacts. Seulement 6 désaccords sur 4 416 CAL, puis 4 et 2 sur 1 335 TEST ; garde 12 ne s'active jamais, les dix sélecteurs =LAST exact. Plafond oracle 55,268/57,096 %, incapable 60 %, même avec réponses connues. H1 recherche d'experts réellement distincts avant nouvel arbitre, aucun retune/promotion. **593 lots,31 428 évaluations (204 H1,389 autres),4 721 rapports lus,3 653 restant.** Réserve fermée.
