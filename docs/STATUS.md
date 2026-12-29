@@ -5244,3 +5244,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Cohérence nette/brute des pairs J1
 
 - [112 scores](../results/experiments/20261229_world_peer_net_gross_coherence/REPORT.md),48/48 BA parent,16 SHA/1 029 fixtures/188 préfixes/deux replays exacts. BTC NET5 récent **59,280%** vsLAST57,362 (27R17D,b+.259), vsCOUNT b+.248, ROT b+1,179 et LAG b+2,274, mais sous BODY-POS59,335 (b−1,251), premier2019 50,639 b−2,609 vsLAST. NET/ROT76/153 états différents, NET/LAG214/442 ; NET-SIGN et ABS-COHERENCE=LAST BTC. ETH récent57,412 b−.046 vsLAST, XRP57,627 b−.792 ; LTC54,019 b−.619. Aucun transport/60%, ne pas retuner. **611 lots,34 534 évaluations (208 H1,403 autres),4 841 rapports lus,3 533 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 142
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_142.md),20/20 SHA et tailles ; 4 861 lus,3 513 restant. Résidu semaine −3,420 pp malgré 2019 positif ; âge/coupes mieux réparties mais pas direction, raccord circulaire artificiel H4 ; 16/25 parents aire fine de signe ambigu, 419/512 histoires ambiguës malgré seuil parfois certain, 112/729 coévénements ordre ambigu, 147/455 majorités non identifiées. Ridge pénalité transportée rétablit alias, quatre logits XOR capacité sans donnée. **611 lots,34 534 évaluations inchangés.** Réserve fermée.
