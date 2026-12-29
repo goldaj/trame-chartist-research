@@ -4716,3 +4716,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Atteignabilité du vote par rang de volume J1
 
 - [72 évaluations](../results/experiments/20261229_d1_rank_vote_attainability/REPORT.md), 36/36 parité, deux replays,1024 fixtures et117 préfixes. n≤2/n≥6 force le signe si rangs distincts ; extrema exacts prouvés même avec égalités ; zéro différence réelle/réversée hors masque sur six fenêtres. Couverture553/731, AMBIG-JOINT/REV et COUNT-MASK exact témoins. AMBIG-VOTE49,061 vsLAST57,362 (170R223D borne−12,888), AMBIG-MASK51,509 ; 2019 53,596 borne−2,678. Aucun transport. **509 lots,22 588 évaluations (179 H1,330 autres),3 961 rapports lus,4 413 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Récurrence du même jour de semaine J1
+
+- [60 évaluations](../results/experiments/20261229_d1_same_weekday_sign_recurrence/REPORT.md), deux replays,16 fixtures,116 préfixes. P7 2019 55,524 vsLAST48,995 borne−1,126, contre P6+4,645 mais vsCOUNT8−0,215 et P8−3,104. Récent P7 54,692 vsLAST57,362 (82R89D borne−5,219), vsP6+0,172, vsCONTIG4+0,861 ; P8−0,032. WORD/REV exact relabel. Douze origines TRAIN anciennes retirées inversent LAST2017 : comparaison appariée seulement. Aucun transport. **510 lots,22 648 évaluations (179 H1,331 autres),3 961 rapports lus,4 413 restant.** Réserve fermée.
