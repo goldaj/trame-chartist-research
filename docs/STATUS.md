@@ -4822,3 +4822,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [Lecture historique 107](../research/glass_ceiling/historical_report_inventory_20261228/batch_107.md) : 20/20 SHA et tailles ; 4 161 rapports lus, 4 213 restant. Pool prix oracle58,309%, taux enrichissent union63,480% (+99 réparations), vote54,461 sousTWIN et seuil75% zéro activation. Planning puissance à62% vrai =3 687 jours idéal ; ordres distincts sans gain, courbe réelle signes identiques1001/1002. **530 lots,23 736 évaluations inchangés.** Réserve fermée.
 
 - [Lecture historique 108](../research/glass_ceiling/historical_report_inventory_20261228/batch_108.md) : 20/20 SHA et tailles ; 4 181 rapports lus, 4 193 restant. SOFR extrapolation 352/352 et 288 saturations, IQR oracle local67,518 mais transfert55,501 sous56,652 ; provenance du pool requise, 380 routes/52 bascules ; SPF nécessite12 jours d'exposition oracle. **530 lots,23 736 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Alphabets OHLCV complémentaires J1
+
+- [54 évaluations et 18 oracles](../results/experiments/20261229_d1_independent_ohlcv_alphabet/REPORT.md), deux replays, 9 fixtures, 116 préfixes. 2020–21 : LAST57,362, LOC53,781 (75R116D, borne−6,243), COMB52,064, ROT51,430. Oracle COUNT70,700, union91,240 ; **151 réparations inédites** parmi315 erreurs LAST, sans sélection causale. RANGE2018 54,974 vs44,368 borne+5,864, ne transporte pas. **531 lots,23 808 évaluations (185 H1,346 autres),4 181 rapports lus,4 193 restant.** Réserve fermée.
