@@ -5052,3 +5052,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Effacement d'expert H1
 
 - [22 scores +4 oracles](../results/experiments/20261229_h1_signature_expert_erasure/REPORT.md),10/10 BA reprises,12 nouveaux,16 SHA/956 fixtures/364 préfixes/deux replays. 4/4/3/0/2/2 cellules ; ALL=LAST, MAJ=EXACT décisions identiques dans les deux fenêtres. ANY52,971/58,172 vs LAST54,954/57,019 (45R75D,63R49D,borne récente−.204), 19/22 différences vsEXACT. Rotation inactive, pas de transport. **576 lots, 29 378 évaluations (198 H1,378 autres), 4 581 rapports lus, 3 793 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Mesure de largeur de barrière J1
+
+- [120 scores](../results/experiments/20261229_d1_barrier_threshold_measure/REPORT.md),72/72 BA reprises,48 nouveaux,6 564 fixtures/116 préfixes/deux replays. Code à masse nulle possible en fixture, zéro sur2 557 origines chacune REAL/ROT ; fit longueur vs uniforme change32/12 choix récents. REAL-LENGTH-VOTE50,461 vsRAW49,254 borne+.295 mais vsLAST57,362 borne−11,142 pp et rotation−1,013. Pas de transport ; **577 lots, 29 498 évaluations (198 H1,379 autres), 4 581 rapports lus, 3 793 restant.** Réserve fermée.
