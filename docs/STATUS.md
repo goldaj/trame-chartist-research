@@ -4548,3 +4548,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Routeur H1 sur erreurs du décodeur, apprentissage disjoint
 
 - [14 évaluations](../results/experiments/20261229_h1_residual_feedback_router/REPORT.md), deux replays identiques, 16 SHA, 1 024 fixtures. 4 335 TRAIN décodeur + 4 416 TRAIN routeur ; 1 425+1 425 DEV. STATIC/ERR1/STREAK exact COUNT8 55,370/56,944 ; ERR8 5R8H/6R8H, DELAY 3R11H/8R5H, deuxième 57,141 vs COUNT8 56,944, borne −0,151 pp. Pas de transport. **474 lots,19 494 évaluations (170 H1,304 autres),3 681 rapports lus,4 693 restants.** Réserve fermée.
+
+- [Lecture historique 084](../research/glass_ceiling/historical_report_inventory_20261228/batch_084.md) : 20/20 SHA et tailles, 3 701 rapports relus, 4 673 restants. 75/212 signes Kraken dépendent de la convention d'âge ; LMCI 60/43 800 origines corrigées. Oracle lobes <56,369/54,995 ; compromis strict 57,052/55,944. Matching/corridor, CRT et fusion Lyndon alias ; 125/156 fermetures →87/103 disjointes avec calibration. Localité et disponibilité à distinguer. Pas de nouveau fit. **474 lots,19 494 évaluations.** Réserve fermée.
