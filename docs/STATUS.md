@@ -5488,3 +5488,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Consensus de réparations entre sous-époques TRAIN
 
 - [396 scores/rejeux valides](../results/experiments/20261229_d1_cross_era_stable_repairs/REPORT.md),360/360 BA parent,36 nouveaux ; une première version avec référence au signe brut invalide et archivée hors compteur. Deux relectures identiques/60 106 fixtures/116 préfixes/12 inclusions de quorum. ERA3-QUORUM3 récent 56,605 contre LAST57,362 (12R7D classe0/5R17D classe1,b−2,099 LAST,+.340 COUNT), 41 bascules ; ANY2 46,625,568 bascules. 5/36 b positives LAST, 0/36 LAST+COUNT,0≥60. **648 lots,42 635 évaluations/rejeux (219 H1,429 autres),5 241 rapports relus,3 133 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 162
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_162.md), 20/20 SHA et tailles ; 5 261 lus, 3 113 restant. Oracle quota J1 seul sens 57,359 %, sens inverse 60,421; manque ≥52 réparations parfaites. Union H1 56,596 plafond menu. Recross 96,5 % hausse oracle expliquée par placebo. Numéraire/horloges : 18 168 classements possibles par paires mais non conjointement ; unités ETH expliquent 36/36 divergences. Quota égal n'implique pas mêmes dates ; 139/764 désaccords exclusifs. **648 lots,42 635 évaluations/rejeux inchangés.** Réserve fermée.
