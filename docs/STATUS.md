@@ -4596,3 +4596,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Rotation d'experts multi-actifs J1
 
 - [216 évaluations](../results/experiments/20261229_world_rolling_expert_peer/REPORT.md), deux replays, 16 SHA,188 préfixes,48 invariances causales. BTC SOFT365-PEER exact LAST57,362 ; SOFT30-OWN57,193 borne−1,274. LTC SOFT365-PEER54,130 vs LAST53,245 borne+.055 mais COUNT55,104 borne−2,859 ; ETH HARD365-PEER56,639 sous PEER57,356. Aucun des 12 routeurs n'a de borne positive contre les trois témoins dans les 8 fenêtres. **484 lots,20 312 évaluations (172 H1,312 autres),3 761 rapports lus,4 613 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Routeur additif H1 et experts redondants
+
+- [30 évaluations](../results/experiments/20261229_h1_additive_expert_repair/REPORT.md), deux replays,16 SHA,376 préfixes; 4 groupes (1/4/1/1). BITS/GROUP/PROB reproduisent LAST55,099/56,902, zéro changement sur 2 886 origines par bras. Aucun gain vsCOUNT (bornes−0,630/−0,071). Réduction des doublons sans gain de direction. **485 lots,20 342 évaluations (173 H1,312 autres),3 761 rapports lus,4 613 restant.** Réserve fermée.
