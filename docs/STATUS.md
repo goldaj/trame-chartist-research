@@ -5420,3 +5420,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 156
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_156.md),20/20 SHA et tailles ; 5 141 lus,3 233 restant. AFFINE/BITGAIN 88/90 réparations distinctes mais oracle55,915 ; anagrammes232/256 communes et oracle68,361, votes sous TWIN. Union trois masques oracle71,315 et placebo71,658,1 731 bons CUT exposés. Retard artificiel croisements42×/117× ; 90–96% reproduits sur une place. Cordes55% fermetures, zéro clé contrastée interannuelle. Résidus même phase53,270 vs CUT55,714. **637 lots,38 947 évaluations/rejeux inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 157
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_157.md),20/20 SHA et tailles ; 5 161 lus,3 213 restant. H1-763 désaccords : voix isolée 1 849R/2 014D, oracle59,931 ; toutes voix exigent56,13 % réparations pondérées si10 % mauvais poids admis, majorité pureté52,47→49,36.0/20 trimestres atteint60 même oracle ; 62% J1 exige environ10,1 années IID pour puissance80%. Ordres arbitraires corps/mèches, phase des couleurs et arrondi sur le 10 ans commun ne produisent pas une information indépendante. **637 lots,38 947 évaluations/rejeux inchangés.** Réserve fermée.
