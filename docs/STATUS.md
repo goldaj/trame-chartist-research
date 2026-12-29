@@ -4886,3 +4886,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Contraste signé et masse plate J1
 
 - [66 scores + 6 oracles](../results/experiments/20261229_d1_signed_volume_mass_control/REPORT.md), 45 864 fixtures/116 préfixes, deux replays. 0/2 557 fenêtres TEST avec volume plat positif ; rotations conditionnelle et globale identiques en TEST, mass-only BA50. En 2020–21 contraste47,823, LAST-CONTRAST55,147 vs LAST57,362 (96R115D,borne−5,518), rotation54,644. 2019 interaction53,844 vs48,995, borne−1,335, rotation53,777. La fixture est vraie mais manque de support réel J1. **543 lots,27 218 évaluations (188 H1,355 autres),4 301 rapports lus,4 073 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Support du volume plat H1
+
+- [22 scores + 2 oracles](../results/experiments/20261229_h1_signed_volume_mass_control/REPORT.md), deux replays,16 SHA,45 864 fixtures/364 préfixes. Masse plate positive TRAIN16/4215, TEST8/1335 dans chaque fenêtre ; rotations diffèrent sur 8/2 tokens et 2/1 décisions. LAST-CONTRAST exactement LAST54,954/57,019 ; ajout masse54,889/56,646 (1R2D/1R6D), bornes−.194/−1,043. COUNT +4 nets première fenêtre borne+.078, pas transport. Aucun gain robuste. **544 lots,27 242 évaluations (189 H1,355 autres),4 301 rapports lus,4 073 restant.** Réserve fermée.
