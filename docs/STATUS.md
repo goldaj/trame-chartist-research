@@ -5340,3 +5340,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 150
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_150.md), 20/20 SHA et tailles ; 5 021 lus, 3 353 restant. Multiplicité : volume naïf +51,27 % sur une journée, signe0/24 ; rang interne impossible sur121190 paquets. 40 746 fermetures→≤966 décisions : plafond57,983 %, manque859 réparations. Livre beige72h plafond58,287 %, 861/999 calendriers >= ; vrai gap53,761 vsCUT53,807 quoique rotation53,437. Horloge, classe, couverture et union des interventions avant fit, pas nombre de tokens. **626 lots,36 568 évaluations/replays inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Écart d’ouverture et corps H1 natif
+
+- [50 scores](../results/experiments/20261229_h1_native_gap_body_interaction/REPORT.md),34/34 BA parent,16 nouveautés,16 SHA/25 649 fixtures/364 préfixes/deux reprises. 1153/1099 gaps non nuls mais GAP3/COUNT/ABS=LAST, GAP-BODY=BODY3 exactement55,162/57,049 vsLAST54,954/57,019 (15R11D/18R17D, toutes réparations classe0, b−0,397/−0,631). 782/742 et808/860 codes distincts lag1/7,0 inédit. DOM54,286/57,509, b−1,672/−0,535. 10 vecteurs/25,0/16 bornes positives LAST. Pas d’information directionnelle nouvelle démontrée. **627 lots,36 618 évaluations (213 H1,414 autres),5 021 rapports historiques lus,3 353 restant.** Réserve fermée.
