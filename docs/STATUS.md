@@ -5028,3 +5028,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Ensemble de codes sous variation de largeur J1
 
 - [72 scores](../results/experiments/20261229_d1_barrier_threshold_set/REPORT.md),24 reprises/48 nouveaux,6 562 fixtures/116 préfixes/deux replays. 30 origines réelles avec code intérieur absent des trois points,7 faux certificats END ; récent119/731 multicode,8 intérieurs,1 faux certificat. REAL-SHARED-ALL51,089 vsRAW49,254 (borne+.072), LAST57,362 (borne−10,394). ROT-SHARED-NOM59,811 en2018, témoin négatif sans borne positive. **572 lots, 29 082 évaluations (196 H1,376 autres), 4 541 rapports lus, 3 833 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 127
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_127.md) : 20/20 SHA et tailles; 4 561 rapports lus, 3 813 restant. Réception vs ordre, identité sous arrondi, masse d'erreur des taux, masques appariés et lectures confirmatoires multiples. **572 lots, 29 082 évaluations inchangés.** Réserve fermée.
