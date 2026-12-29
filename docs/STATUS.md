@@ -5368,3 +5368,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Transport H1 du rang du gap des pairs
 
 - [87 scores/rejeux](../results/experiments/20261229_h1_world_peer_native_gap_rank/REPORT.md),60/60 BA parent,27 nouveaux,12 SHA/624 fixtures/276 préfixes/deux reprises. BTC GAP-LAG7 55,510 exact COUNT/GAP/BODY/INV-ROT/JOINT/SHARE-LAG, LAST56,902 (24R classe0/43D classe1,b−2,294),165 changements code retard,366 rotation. LTC retard53,135 (0R3D),ETH54,256 (72R85D). GAP-MAX=LAST sur3 actifs, 0/27 b positives LAST. Sept bougies H1≠sept jours J1, pas de transport de gain. **631 lots,37 459 évaluations (214 H1,417 autres),5 061 rapports historiques lus,3 313 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Diagnostic absolu exhaustif du rang du gap
+
+- [304 bornes absolues](../results/experiments/20261229_world_peer_native_gap_rank/ABSOLUTE_REPORT.md),304/304 BA parent identiques,16 SHA,deux reprises identiques. **BTC GAP-LAG 60,080 % nominal, borne absolue 57,071 %**, 1/304 BA ≥60 %, 0/304 bornes ≥60 %. Aucun nouveau candidat ni score ajouté ; **631 lots,37 459 évaluations/rejeux,5 061 rapports historiques lus** inchangés. Réserve fermée.
