@@ -5112,3 +5112,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Désaccords multi-lags et triplets H1
 
 - [30 scores](../results/experiments/20261229_h1_lag_mismatch_grammar/REPORT.md),4 témoins reproduits au millième,26 nouveaux,16 SHA/65 536 mots/364 préfixes/deux replays exacts. LAG1 55,139/57,025 vs LAST54,954/57,019 (8R6D/2R2D, bornes−.274/−.207). LAG12 récent56,429 (129R138D,b−2,719), LAG12352,033 (208R276D,b−7,445), aucun gain vs témoins appariés. 739 triplets TRAIN observés,90/58 hors support TEST ; BAG/LOCAL23=LAST. **586 lots, 30 370 évaluations (202 H1,384 autres),4 681 rapports lus,3 693 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Extensions causales des désaccords inactifs
+
+- [344 scores +8 oracles](../results/experiments/20261229_world_dormant_candle_context/REPORT.md),280/280 BA et8/8 oracles repris exactement,64 nouveaux,16 plafonds diagnostiques non comptés comme modèles. 16 SHA/4 867 fixtures/372 préfixes/deux replays exacts. BTC2019 71 dormants38R33D, plafond ajouts seuls61,393, combiné64,151 ; récent132 dormants59R73D, plafond66,793/69,049. JOINT2019 51,587 (6R4D,b−.548 vsnominal), récent57,671 (29R35D), ALL=nominal58,891. Aucune borne positive vsnominal pour64 bras ; témoins polarité inverse parfois meilleurs, pas de transport. **587 lots, 30 722 évaluations (202 H1,385 autres),4 681 rapports lus,3 693 restant.** Réserve fermée.
