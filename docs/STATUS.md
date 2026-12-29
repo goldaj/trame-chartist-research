@@ -4794,3 +4794,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Porte du feedback sur trois blocs H1
 
 - [20 évaluations](../results/experiments/20261229_h1_era_feedback_block_gate/REPORT.md), deux replays,16 SHA,125 fixtures/364 préfixes,4 215 TRAIN/4 416 inutilisées/1 335+1 335 DEV (chauffe128h). GATE-3 première56,176 vsLAST54,954 (34R19D,borne+.302), vsANTI+2,293/RECENT+.499 mais vsCOUNT−.027/BEST−.269/LAG−.116. 343 activations,53 flips. Seconde56,730 vsLAST57,019 (22R26D,borne−.938),238 activations48 flips, LAG57,274. Pas de transport. **525 lots,23 488 évaluations (184 H1,341 autres),4 101 rapports lus,4 273 restant.** Réserve fermée.
+
+- [Lecture historique 105](../research/glass_ceiling/historical_report_inventory_20261228/batch_105.md) : 20/20 SHA et tailles ; 4 121 rapports lus, 4 253 restant. Plafonds BSEE57,453%, CME micro59,809%, Deribit56,089% ; unités CFTC inversent le signe, consensus d'époques 2 réparations/9 dégâts ; oracle momentum61,902% local mais59,290% sans octobre. **525 lots,23 488 évaluations inchangés.** Réserve fermée.
