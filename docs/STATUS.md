@@ -5220,3 +5220,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Transport H1 de la récurrence des désaccords
 
 - [114 scores +16 plafonds](../results/experiments/20261229_h1_cal_disagreement_recurrence/REPORT.md),18/18 BA et16/16 couples parent exacts,16 SHA/18 691 fixtures/364 préfixes/deux replays exacts. FAST/SAME actifs4/6 sur16,316/382 décisions vsPOOL,834 états SAME distincts FAST. CLOSELOC FAST55,668/57,903 (32R23D/35R23D,b−.191/+.00101 contre LAST), récent b−1,455 vsPOOL/LAG58,071 et −.476 donneur. BODY55,118/56,780. Aucun gain transporté. **606 lots,33 616 évaluations (207 H1,399 autres),4 821 rapports lus,3 553 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Triangle de relations J1
+
+- [54 scores](../results/experiments/20261229_d1_interval_triangle_grammar/REPORT.md),12/12 BA parent,9 261 fixtures/116 préfixes/deux replays exacts. 19/27 triangles légaux généraux, PAIR/CHAIN/REL-CENTER exact LAST, 6 codes TRI sur toutes fenêtres, TRI/SWAP/LEGAL exact décisions. Récent TRI56,124 vsLAST57,362 (11R23D,b−2,452), 152 codes distincts CENTER/34 choix ; OLDER51,237. 2019 TRI47,920 (97R97D) vsLAST48,995. Aucun transport. **607 lots,33 670 évaluations (207 H1,400 autres),4 821 rapports lus,3 553 restant.** Réserve fermée.
