@@ -5436,3 +5436,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Fiabilité passée des pairs pour l’actif cible
 
 - [520 scores/rejeux](../results/experiments/20261229_world_target_peer_reliability/REPORT.md),456/456 BA parent,64 nouveaux ;16 SHA/283 fixtures nouvelles/188 nouveaux préfixes/deux reprises exactes. BTC REL7-FORWARD récent57,543 vsLAST57,362 (40R7D classe0/13R51D classe1,b−2,342),2019 49,425 vs51,005 ; 21j56,565. ETH7 récent57,896,b+0,281 LAST mais−0,961 COUNT,−1,180 BODY,−2,184 VOL,−1,007 SAME,−0,376 rotation,−0,908 retard ; 2019 négatif. XRP retard2019 59,600 sans borne positive.1/64 b positive LAST,0 vsLAST+COUNT,0 nominal≥60. **640 lots,39 871 évaluations/rejeux (217 H1,423 autres),5 161 rapports lus,3 213 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 158
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_158.md),20/20 SHA et tailles ; 5 181 lus,3 193 restant. Brier chirality93,7% gain sur sens inchangés ; choc contigu97% gain nominal vs permutation certificat identique ; decay61% token identique. Courant14 bascules/1 304 différences ; médiane gain à valeur zéro. Risque amplitude AUC64,73% mais réparation51,32%,37R59D ; contexte DAILY17R30D. Union Pareto oracle59,021, lexical66,393–74,958 sans sélection. Fragilité +0,427 dépend2019,25,7% inversions par trimestre≥réel. **640 lots,39 871 évaluations/rejeux inchangés.** Réserve fermée.
