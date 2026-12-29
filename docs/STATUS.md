@@ -4810,3 +4810,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Porte du transfert monde par trois blocs
 
 - [96 évaluations](../results/experiments/20261229_world_donor_block_gate/REPORT.md), deux replays,16 SHA,256 mots/125 fixtures/184 préfixes. BTC récent GATE3 56,259 vsLAST57,362 (10R18D,borne−2,041),111 activations28 flips, même oracle58,692%. ETH55,658 vs55,271 borne−1,583, oracle61,005 ; XRP2019 58,469 vs58,100 borne−1,103, oracle61,403 puis récent56,425 sous56,684. LTC porte53,825 vsCOUNT55,104. **528 lots,23 662 évaluations (184 H1,344 autres),4 141 rapports lus,4 233 restant.** Aucun 60% confirmé, réserve fermée.
+
+### 29 décembre 2026 · Couverture des experts d'époque H1
+
+- [14 évaluations de plafond](../results/experiments/20261229_h1_era_candidate_union_ceiling/REPORT.md), deux replays,16 SHA,125 fixtures/364 préfixes. Union LAST mensuels exacte LAST, COUNT oracle78,743/81,498 ; porte3 oracle57,649/58,904 (35/25 réparations), impossible60. Porte2 oracle62,517/65,450 (98/112 réparations), minimum sans jour61,988/65,047, gain requis66,72/35,35%. 14 candidats réf comprise,8 signatures. **529 lots,23 676 évaluations (185 H1,344 autres),4 141 rapports lus,4 233 restant.** Oracle ≠ prévision ; réserve fermée.
