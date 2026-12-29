@@ -5192,3 +5192,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Écran CAL des enveloppes H1
 
 - [26 scores +18 plafonds](../results/experiments/20261229_h1_cal_envelope_screen/REPORT.md),4/4 BA parent exactes,16 SHA/256 fixtures/364 préfixes/deux replays exacts. CAL BODY166 désaccords, WICK2476 vsCOUNT8 6. MAX-BA BODY, MAX-ORACLE/MAX-EXCESS WICK, FIXED LAST. WICK plafonds80,101/78,756 mais BA51,960/49,755 (bornes−6,522/−10,479 pp vsLAST), BODY plafond57,756 dans premier lot ; union panel97,454/97,636 à réponses connues, non prédictive. Aucun transport/60%, capacité distincte réelle, arbitrage nouveau nécessaire. **601 lots,32 536 évaluations (205 H1,396 autres),4 781 rapports lus,3 593 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Garde à deux moitiés de désaccord CAL J1
+
+- [294 scores +48 plafonds](../results/experiments/20261229_d1_cal_disagreement_split_guard/REPORT.md),54/54 BA et48/48 oracles parent exacts,8 207 fixtures/116 préfixes/deux replays exacts. CHRON actif25/48, POOL36, MATCH28 ; 2 048 décisions différentes de POOL (17 paires),1 626 de MATCH (15). Aucune borne positive de CHRON contre tous LAST/donneur/POOL/MATCH. Récent RANGE CHRON=LAST57,362 vsPOOL/MATCH53,278 (173 choix supprimés,b+1,540 pp), LAG7 CHRON=POOL=MATCH53,885, b−5,831 vsLAST. Stabilité améliore parfois un sélecteur mauvais, sans réparation additionnelle robuste. **602 lots,32 878 évaluations (205 H1,397 autres),4 781 rapports lus,3 593 restant.** Réserve fermée.
