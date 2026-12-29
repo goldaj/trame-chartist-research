@@ -1,0 +1,557 @@
+{
+  "baseTrain": 4323,
+  "fixtures": 376,
+  "hashes": {
+    "2018-01": "007da2f49530adc43801bb53ea8965a80b2ec1e8cd6bd140a719bc86e8233d31",
+    "2018-02": "ebbca787208c4243d878d4e07c41ac4556ea3e5f58fa42bfc12672482a2e27be",
+    "2018-03": "74b794d2f2221925d3f62094b67de75989acd02a9094a027d7e69e253e35de0d",
+    "2018-04": "4922175b5b1702a71f4a15753ffe638d163f737c5878f7a9d2fe8923112d28d4",
+    "2018-05": "f8cd754629a336a713d871d752b9cd574d7871d8991c61d2ae4d73a7c205b5b9",
+    "2018-06": "cbbfcf080e1476ee9d88694774363b3b4ef428dec42e31102ca64ea3c5b4c31a",
+    "2018-07": "04a693658b7e06e172afebf06f31444c853688a0dd93193a05913c52f40d50fe",
+    "2018-08": "44512d29913715dbe653215516c27f162e7417f81450d0a96f3a47eeb6ff091b",
+    "2018-09": "262158769c85b18d66631cd40c3226fcedb4cdf5e1033b967f79f3d542d4da77",
+    "2018-10": "afe267689c5e5fe8dc683054a181439ffa6fb6730b26336bd9a3d48b5ed8d025",
+    "2018-11": "26956a649a77f091cf508f07c6c2640f3c640b78bf9730ae4aabef67a2d941da",
+    "2018-12": "a0cf4660c1a27fb54e7418bc72b32dcf226f91fee1b20d4af1e128a01bddfc15",
+    "2019-08": "221616f07d96e6a377e2e45422ede816bef930b075652a043e9f7523b99fb121",
+    "2019-09": "5d8dd5bac7ca82534f7de3f4303922843397bb3f8db2d7882eaed4d381f6cd2d",
+    "2019-11": "5fe3f9dbb257dd5e33e3a9a0f1f8c162dea3fd08bb4dad882d5bfb78e53997fd",
+    "2019-12": "ff3a4e886c00c7b72d98a1ff74a7656996a416a27ceb50e6e33fc882a3e84d79"
+  },
+  "synthetic": {
+    "cases": 768,
+    "legal": 49,
+    "reverseDifferent": 180,
+    "uniform": 256
+  },
+  "unused": 4416,
+  "windows": [
+    {
+      "classes": [
+        748,
+        695
+      ],
+      "coverage": 758,
+      "extreme_diff": 758,
+      "n": 1443,
+      "results": [
+        {
+          "ba": 0.5509858423421691,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": -0.0028267225791559266,
+            "flips": 6,
+            "harms": 5,
+            "lower": -0.006301972056133663,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsREVERSE": {
+            "delta": 0.0025266417881737394,
+            "flips": 37,
+            "harms": 16,
+            "lower": -0.0036555034993348383,
+            "repairs": 21
+          }
+        },
+        {
+          "ba": 0.553812564921325,
+          "name": "COUNT8",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0.0028267225791559266,
+            "flips": 6,
+            "harms": 1,
+            "lower": 0,
+            "repairs": 5
+          },
+          "vsREVERSE": {
+            "delta": 0.005353364367329666,
+            "flips": 43,
+            "harms": 17,
+            "lower": -0.0014828818203891925,
+            "repairs": 26
+          }
+        },
+        {
+          "ba": 0.5509858423421691,
+          "name": "VOTE",
+          "vsCOUNT": {
+            "delta": -0.0028267225791559266,
+            "flips": 6,
+            "harms": 5,
+            "lower": -0.006301972056133663,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsREVERSE": {
+            "delta": 0.0025266417881737394,
+            "flips": 37,
+            "harms": 16,
+            "lower": -0.0036555034993348383,
+            "repairs": 21
+          }
+        },
+        {
+          "ba": 0.5484592005539953,
+          "name": "REVERSED",
+          "vsCOUNT": {
+            "delta": -0.005353364367329666,
+            "flips": 43,
+            "harms": 26,
+            "lower": -0.01165581867700688,
+            "repairs": 17
+          },
+          "vsLAST": {
+            "delta": -0.0025266417881737394,
+            "flips": 37,
+            "harms": 21,
+            "lower": -0.007965240487326058,
+            "repairs": 16
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5509858423421691,
+          "name": "MAX",
+          "vsCOUNT": {
+            "delta": -0.0028267225791559266,
+            "flips": 6,
+            "harms": 5,
+            "lower": -0.006301972056133663,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsREVERSE": {
+            "delta": 0.0025266417881737394,
+            "flips": 37,
+            "harms": 16,
+            "lower": -0.0036555034993348383,
+            "repairs": 21
+          }
+        },
+        {
+          "ba": 0.5509858423421691,
+          "name": "MIN",
+          "vsCOUNT": {
+            "delta": -0.0028267225791559266,
+            "flips": 6,
+            "harms": 5,
+            "lower": -0.006301972056133663,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsREVERSE": {
+            "delta": 0.0025266417881737394,
+            "flips": 37,
+            "harms": 16,
+            "lower": -0.0036555034993348383,
+            "repairs": 21
+          }
+        },
+        {
+          "ba": 0.553965490709037,
+          "name": "JOINT-COUNT",
+          "vsCOUNT": {
+            "delta": 0.00015292578771207606,
+            "flips": 6,
+            "harms": 3,
+            "lower": -0.003079887483507512,
+            "repairs": 3
+          },
+          "vsLAST": {
+            "delta": 0.0029796483668680027,
+            "flips": 12,
+            "harms": 4,
+            "lower": -0.0013045568159969238,
+            "repairs": 8
+          },
+          "vsREVERSE": {
+            "delta": 0.005506290155041742,
+            "flips": 49,
+            "harms": 20,
+            "lower": -0.0017425320056898997,
+            "repairs": 29
+          }
+        },
+        {
+          "ba": 0.5484139960758665,
+          "name": "JOINT-REVERSED",
+          "vsCOUNT": {
+            "delta": -0.005398568845458392,
+            "flips": 52,
+            "harms": 30,
+            "lower": -0.012530838023282708,
+            "repairs": 22
+          },
+          "vsLAST": {
+            "delta": -0.0025718462663024662,
+            "flips": 58,
+            "harms": 31,
+            "lower": -0.01033966033966034,
+            "repairs": 27
+          },
+          "vsREVERSE": {
+            "delta": -0.000045204478128725925,
+            "flips": 37,
+            "harms": 18,
+            "lower": -0.006756756756756756,
+            "repairs": 19
+          }
+        },
+        {
+          "ba": 0.5496374023775632,
+          "name": "LAG-VOTE",
+          "vsCOUNT": {
+            "delta": -0.004175162543761782,
+            "flips": 58,
+            "harms": 33,
+            "lower": -0.011463633010037043,
+            "repairs": 25
+          },
+          "vsLAST": {
+            "delta": -0.0013484399646058569,
+            "flips": 56,
+            "harms": 30,
+            "lower": -0.008369384487483452,
+            "repairs": 26
+          },
+          "vsREVERSE": {
+            "delta": 0.0011782018235678843,
+            "flips": 91,
+            "harms": 45,
+            "lower": -0.007894736842105263,
+            "repairs": 46
+          }
+        },
+        {
+          "ba": 0.5509858423421691,
+          "name": "ROUTER",
+          "vsCOUNT": {
+            "delta": -0.0028267225791559266,
+            "flips": 6,
+            "harms": 5,
+            "lower": -0.006301972056133663,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsREVERSE": {
+            "delta": 0.0025266417881737394,
+            "flips": 37,
+            "harms": 16,
+            "lower": -0.0036555034993348383,
+            "repairs": 21
+          }
+        }
+      ],
+      "vote_diff": 432,
+      "window": "2019AugSep"
+    },
+    {
+      "classes": [
+        730,
+        713
+      ],
+      "coverage": 684,
+      "extreme_diff": 684,
+      "n": 1443,
+      "results": [
+        {
+          "ba": 0.5690243808718707,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": 0.0013861937789390766,
+            "flips": 4,
+            "harms": 1,
+            "lower": -0.000708215297450425,
+            "repairs": 3
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsREVERSE": {
+            "delta": 0.003065380698956753,
+            "flips": 49,
+            "harms": 22,
+            "lower": -0.00435530019844017,
+            "repairs": 27
+          }
+        },
+        {
+          "ba": 0.5676381870929317,
+          "name": "COUNT8",
+          "vsCOUNT": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.0013861937789390766,
+            "flips": 4,
+            "harms": 3,
+            "lower": -0.0034929832920887194,
+            "repairs": 1
+          },
+          "vsREVERSE": {
+            "delta": 0.0016791869200176758,
+            "flips": 53,
+            "harms": 25,
+            "lower": -0.005786276611685511,
+            "repairs": 28
+          }
+        },
+        {
+          "ba": 0.5690243808718707,
+          "name": "VOTE",
+          "vsCOUNT": {
+            "delta": 0.0013861937789390766,
+            "flips": 4,
+            "harms": 1,
+            "lower": -0.000708215297450425,
+            "repairs": 3
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsREVERSE": {
+            "delta": 0.003065380698956753,
+            "flips": 49,
+            "harms": 22,
+            "lower": -0.00435530019844017,
+            "repairs": 27
+          }
+        },
+        {
+          "ba": 0.565959000172914,
+          "name": "REVERSED",
+          "vsCOUNT": {
+            "delta": -0.0016791869200176758,
+            "flips": 53,
+            "harms": 28,
+            "lower": -0.010064196999011467,
+            "repairs": 25
+          },
+          "vsLAST": {
+            "delta": -0.003065380698956753,
+            "flips": 49,
+            "harms": 27,
+            "lower": -0.011059201401562156,
+            "repairs": 22
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5690243808718707,
+          "name": "MAX",
+          "vsCOUNT": {
+            "delta": 0.0013861937789390766,
+            "flips": 4,
+            "harms": 1,
+            "lower": -0.000708215297450425,
+            "repairs": 3
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsREVERSE": {
+            "delta": 0.003065380698956753,
+            "flips": 49,
+            "harms": 22,
+            "lower": -0.00435530019844017,
+            "repairs": 27
+          }
+        },
+        {
+          "ba": 0.5690243808718707,
+          "name": "MIN",
+          "vsCOUNT": {
+            "delta": 0.0013861937789390766,
+            "flips": 4,
+            "harms": 1,
+            "lower": -0.000708215297450425,
+            "repairs": 3
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsREVERSE": {
+            "delta": 0.003065380698956753,
+            "flips": 49,
+            "harms": 22,
+            "lower": -0.00435530019844017,
+            "repairs": 27
+          }
+        },
+        {
+          "ba": 0.5635449288170762,
+          "name": "JOINT-COUNT",
+          "vsCOUNT": {
+            "delta": -0.004093258275855444,
+            "flips": 8,
+            "harms": 7,
+            "lower": -0.007742971764091056,
+            "repairs": 1
+          },
+          "vsLAST": {
+            "delta": -0.005479452054794521,
+            "flips": 12,
+            "harms": 10,
+            "lower": -0.009696251359108041,
+            "repairs": 2
+          },
+          "vsREVERSE": {
+            "delta": -0.0024140713558377675,
+            "flips": 61,
+            "harms": 32,
+            "lower": -0.010206691020957507,
+            "repairs": 29
+          }
+        },
+        {
+          "ba": 0.5663826394359162,
+          "name": "JOINT-REVERSED",
+          "vsCOUNT": {
+            "delta": -0.0012555476570155046,
+            "flips": 62,
+            "harms": 32,
+            "lower": -0.011875624375624375,
+            "repairs": 30
+          },
+          "vsLAST": {
+            "delta": -0.002641741435954581,
+            "flips": 66,
+            "harms": 35,
+            "lower": -0.013780283963188533,
+            "repairs": 31
+          },
+          "vsREVERSE": {
+            "delta": 0.0004236392630021721,
+            "flips": 37,
+            "harms": 18,
+            "lower": -0.007797791490244595,
+            "repairs": 19
+          }
+        },
+        {
+          "ba": 0.569399988472401,
+          "name": "LAG-VOTE",
+          "vsCOUNT": {
+            "delta": 0.0017618013794693452,
+            "flips": 46,
+            "harms": 22,
+            "lower": -0.004713284026510422,
+            "repairs": 24
+          },
+          "vsLAST": {
+            "delta": 0.0003756076005302679,
+            "flips": 46,
+            "harms": 23,
+            "lower": -0.005861372812920592,
+            "repairs": 23
+          },
+          "vsREVERSE": {
+            "delta": 0.003440988299487022,
+            "flips": 91,
+            "harms": 43,
+            "lower": -0.005520977408944213,
+            "repairs": 48
+          }
+        },
+        {
+          "ba": 0.5690243808718707,
+          "name": "ROUTER",
+          "vsCOUNT": {
+            "delta": 0.0013861937789390766,
+            "flips": 4,
+            "harms": 1,
+            "lower": -0.000708215297450425,
+            "repairs": 3
+          },
+          "vsLAST": {
+            "delta": 0,
+            "flips": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsREVERSE": {
+            "delta": 0.003065380698956753,
+            "flips": 49,
+            "harms": 22,
+            "lower": -0.00435530019844017,
+            "repairs": 27
+          }
+        }
+      ],
+      "vote_diff": 470,
+      "window": "2019NovDec"
+    }
+  ]
+}
