@@ -5216,3 +5216,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Récurrence des désaccords CAL J1
 
 - [342 scores +48 plafonds](../results/experiments/20261229_d1_cal_disagreement_recurrence/REPORT.md),54/54 statistiques parent exactes,18 450 fixtures/116 préfixes/deux replays exacts. FAST/SAME actifs37/38 sur48 ;576/1 366 décisions différentes de POOL, 687 états SAME distincts FAST. Récent COUNT8 FAST55,382 SAME56,072 ; RANGE FAST53,103 (62R108D,b−6,789 pp) sous LAST57,362. GAP PARITY57,640 b−1,829 ; FAST55,305. Aucun FAST/SAME à borne positive vs tous contrôles. **605 lots,33 486 évaluations (206 H1,399 autres),4 821 rapports lus,3 553 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Transport H1 de la récurrence des désaccords
+
+- [114 scores +16 plafonds](../results/experiments/20261229_h1_cal_disagreement_recurrence/REPORT.md),18/18 BA et16/16 couples parent exacts,16 SHA/18 691 fixtures/364 préfixes/deux replays exacts. FAST/SAME actifs4/6 sur16,316/382 décisions vsPOOL,834 états SAME distincts FAST. CLOSELOC FAST55,668/57,903 (32R23D/35R23D,b−.191/+.00101 contre LAST), récent b−1,455 vsPOOL/LAG58,071 et −.476 donneur. BODY55,118/56,780. Aucun gain transporté. **606 lots,33 616 évaluations (207 H1,399 autres),4 821 rapports lus,3 553 restant.** Réserve fermée.
