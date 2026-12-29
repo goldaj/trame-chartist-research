@@ -4740,3 +4740,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Rang de rendement et dénominateur J1
 
 - [60 évaluations](../results/experiments/20261229_d1_return_denominator_rank/REPORT.md), deux replays,625 fixtures,116 préfixes. S=L/(2+L), rangs exacts. S-MAX 2019 54,580 vsLAST48,995 borne+1,307, vsA-MAX+0,249, vsCOUNT−0,732. Récent8/731 MAX et3/731 vote diffèrent ; S-MAX53,424 vsLAST57,362 (207R228D, borne−8,840), S-VOTE46,983. Aucun transport. **514 lots,22 884 évaluations (180 H1,334 autres),4 001 rapports lus,4 373 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Pair dominant selon plage journalière J1
+
+- [80 évaluations](../results/experiments/20261229_world_peer_return_range_leader/REPORT.md), deux replays,16 SHA,216 fixtures/184 préfixes. 0 plage nulle. BTC A/S/R-MAX et R-MIN exactement LAST51,005/57,362 malgré76/163 différences MAX/MIN. ETH R-MIN57,910 récent (97R76D) borne+0,167 vsLAST/+2,737 vsCOUNT/+0,574 vsA, mais −1,378 vsPEER et 2019 sousLAST. LTC R-MAX54,127 récent trois bornes positives mais −0,602 vsLAST/−2,965 vsCOUNT. Aucun transport. **515 lots,22 964 évaluations (180 H1,335 autres),4 001 rapports lus,4 373 restant.** Réserve fermée.
