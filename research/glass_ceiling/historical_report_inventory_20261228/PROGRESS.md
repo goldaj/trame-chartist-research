@@ -172,3 +172,5 @@
 29 décembre 04 h 26 : [lot 094](batch_094.md), 1 880/6 353 ; 4 473 restant, total 3 901 rapports. 20/20 SHA et tailles. Aucun nouveau backtest.
 
 29 décembre 04 h 45 : [lot 095](batch_095.md), 1 900/6 353 ; 4 453 restant, total 3 921 rapports. 20/20 SHA et tailles. Aucun nouveau backtest.
+
+29 décembre 04 h 58 : [lot 096](batch_096.md), 1 920/6 353 ; 4 433 restant, total 3 941 rapports. 20/20 SHA et tailles. Aucun nouveau backtest.
