@@ -5120,3 +5120,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Alignement des expansions plage-volume J1
 
 - [72 scores](../results/experiments/20261229_d1_range_volume_align/REPORT.md),12/12 BA parent replays exacts,60 nouveaux,65 536 couples/116 préfixes/deux replays exacts. ALIGN et témoins46/54 codes possibles. Récent37 codes ALIGN vus TRAIN, zéro inédit ;Nombre élevé d'écarts de codes (721 ROT,645 REV,691 OLDER), mais ALIGN47,507 vsLAST57,362 (128R192D,b−13,127). OLDER2019 55,127 b+.880 vsLAST mais−2,833 vsCOUNTS, récent53,581. Aucun transport. **588 lots, 30 794 évaluations (202 H1,386 autres),4 681 rapports lus,3 693 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 134
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_134.md), 20/20 SHA et tailles ; 4 701 lus, 3 673 restant. Capacité insuffisante ADS/Livre beige/GLI/inventaire Binance, union onze réparations contre quinze sommées, émission ANTIPHON et or asynchrone sans gain, cycles temporels simulés, puissance de confirmation conditionnelle. **588 lots, 30 794 évaluations inchangés.** Réserve fermée.
