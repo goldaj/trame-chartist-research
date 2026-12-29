@@ -5056,3 +5056,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Mesure de largeur de barrière J1
 
 - [120 scores](../results/experiments/20261229_d1_barrier_threshold_measure/REPORT.md),72/72 BA reprises,48 nouveaux,6 564 fixtures/116 préfixes/deux replays. Code à masse nulle possible en fixture, zéro sur2 557 origines chacune REAL/ROT ; fit longueur vs uniforme change32/12 choix récents. REAL-LENGTH-VOTE50,461 vsRAW49,254 borne+.295 mais vsLAST57,362 borne−11,142 pp et rotation−1,013. Pas de transport ; **577 lots, 29 498 évaluations (198 H1,379 autres), 4 581 rapports lus, 3 793 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 129
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_129.md), 20/20 SHA et tailles ; 4 601 rapports lus, 3 773 restant. Métadonnées XDR vs réception, horaires MTP/ICE/BSEE, ruptures de signe énergie, vides historiques et Cleveland insuffisant. **577 lots, 29 498 évaluations inchangés.** Réserve fermée.
