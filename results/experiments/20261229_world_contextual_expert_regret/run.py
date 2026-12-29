@@ -228,7 +228,7 @@ def run(roots):
             pt=pred[ids][:,te].T
             variants=[("EQUAL",np.array([vote(p,np.ones(len(ids))) for p in pt],dtype=int)),("CAL-BEST",pt[:,best])]
             checks=0
-            specs=[("GLOBAL","GLOBAL",0),("SIDE","SIDE",0),("COUNT","COUNT",0),("ACTIVE","ACTIVE",0),("ACT-COUNT","ACT-COUNT",0),("ACT-COUNT-DELAY7","ACT-COUNT",7),("ACT-COUNT-LAG7","ACT-COUNT-LAG7",0)]
+            specs=[("GLOBAL","GLOBAL",0),("SIDE","SIDE",0),("CTX-COUNT","COUNT",0),("ACTIVE","ACTIVE",0),("ACT-COUNT","ACT-COUNT",0),("ACT-COUNT-DELAY7","ACT-COUNT",7),("ACT-COUNT-LAG7","ACT-COUNT-LAG7",0)]
             for name,key,lag in specs:
                 sc=states[key][cal];st=states[key][te]
                 v=select(pc,yc,sc,pt,y2,st,lag,key)
