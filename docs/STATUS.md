@@ -5372,3 +5372,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Diagnostic absolu exhaustif du rang du gap
 
 - [304 bornes absolues](../results/experiments/20261229_world_peer_native_gap_rank/ABSOLUTE_REPORT.md),304/304 BA parent identiques,16 SHA,deux reprises identiques. **BTC GAP-LAG 60,080 % nominal, borne absolue 57,071 %**, 1/304 BA ≥60 %, 0/304 bornes ≥60 %. Aucun nouveau candidat ni score ajouté ; **631 lots,37 459 évaluations/rejeux,5 061 rapports historiques lus** inchangés. Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 153
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_153.md),20/20 SHA et tailles ; 5 081 lus,3 293 restant. M30 ancien 54,24% moitiés opposées, couplage 508 choix différents mais BA sous CUT ; 594/660 réparations déjà aux marges. Oracle 61,1044%, réel +0,071pt. HARMONIC tête35 bascules, lecture0. Funding calendrier/permutation battent vrai spread ; Kraken 4h et réception distincte, 69 passages de minute spot sur journée, ordres≠trades. Masque dernière minute étendu oracle56,41% ; capacité insuffisante. **631 lots,37 459 évaluations/rejeux inchangés.** Réserve fermée.
