@@ -5184,3 +5184,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Retrait d'années TRAIN J1
 
 - [270 scores](../results/experiments/20261229_d1_decoder_year_omission/REPORT.md),54/54 BA parent exactes,8249 fixtures/116 préfixes/deux replays exacts. CHRON12 599 non unanimes vs MATCH8 175 sur23 013, 9 873 différences votes. Récent CLOSELOC CHRON49,991 vsMATCH57,132 etWICK53,111 vs57,488 ; RANGE53,454 vs49,370 mais sousLAST57,362. LAG7 2016 50,632 vs46,932 b+.338 contre tous, récent48,279. Aucun transport/60%. **599 lots,32 388 évaluations (204 H1,395 autres),4 781 rapports lus,3 593 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Rang de la plage historique des pairs
+
+- [104 scores](../results/experiments/20261229_world_peer_rolling_range_rank/REPORT.md),24/24 BA parent exactes,16 SHA/300 fixtures/188 préfixes/deux replays exacts. BTC récent RANGE-POS58,793 vsLAST57,362 (47R36D,b−.632), REV58,995. BODY-POS59,335 (31R19D,b+.161 vsLAST,+.300 vsCOUNT mais−.074 vsPEER), 2019 non robuste. XRP2019 POS-SIGN60,558 brut,b−.701 vsLAST, récent55,136. Aucun transport. **600 lots,32 492 évaluations (204 H1,396 autres),4 781 rapports lus,3 593 restant.** Réserve fermée.
