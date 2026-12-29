@@ -4922,3 +4922,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Routeur H1 par signature de désaccord
 
 - [16 scores + 4 oracles](../results/experiments/20261229_h1_disagreement_signature_router/REPORT.md),16 SHA,364 préfixes/188 fixtures, deux replays. 31 signatures exactes/10 grossières, 5→4/1→0 après CAL-B ; rotation change897/859 codes, aucun groupe qualifié. EXACT53,129/57,844 vsLAST54,954/57,019 (37R64D/50R40D,bornes−3,282/−.392). EXACT-RAW58,365 dernière fenêtre seulement ; oracle masque qualifié57,813/60,810, libre92,454/92,100. Pas transport ni60. **550 lots,27 658 évaluations (191 H1,359 autres),4 381 rapports lus,3 993 restant.** Réserve fermée.
+
+- [Lecture historique 119](../research/glass_ceiling/historical_report_inventory_20261228/batch_119.md) : 20/20 SHA et tailles ; 4 401 rapports lus, 3 973 restant. Boucles et momentum oracle<60 %, appariement des espacements, petites amplitudes≠réparations, taux absent des titres entièrement non servis SOMA. **550 lots,27 658 évaluations inchangés.** Réserve fermée.

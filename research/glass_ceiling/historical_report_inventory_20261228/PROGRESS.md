@@ -218,3 +218,5 @@
 29 décembre 09 h 32 : [lot 117](batch_117.md), 2 340/6 353 relus, 4 013 restant, aucun écart ni exclusion. Total de cette campagne 4 361 rapports. Pas de nouvelle simulation.
 
 29 décembre 09 h 47 : [lot 118](batch_118.md), 2 360/6 353 relus, 3 993 restant ; 20/20 SHA et tailles. Total 4 381 rapports historiques. Pas de nouvelle simulation.
+
+29 décembre 09 h 55 : [lot 119](batch_119.md), 2 380/6 353 relus, 3 973 restant ; 20/20 SHA et tailles. Total 4 401 rapports historiques. Pas de nouvelle simulation.
