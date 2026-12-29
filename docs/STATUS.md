@@ -5440,3 +5440,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 158
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_158.md),20/20 SHA et tailles ; 5 181 lus,3 193 restant. Brier chirality93,7% gain sur sens inchangés ; choc contigu97% gain nominal vs permutation certificat identique ; decay61% token identique. Courant14 bascules/1 304 différences ; médiane gain à valeur zéro. Risque amplitude AUC64,73% mais réparation51,32%,37R59D ; contexte DAILY17R30D. Union Pareto oracle59,021, lexical66,393–74,958 sans sélection. Fragilité +0,427 dépend2019,25,7% inversions par trimestre≥réel. **640 lots,39 871 évaluations/rejeux inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Frontière exacte de dommages J1
+
+- [Diagnostic agrégé](../results/experiments/20261229_d1_online_balanced_expert_regret/DAMAGE_REPORT.md), six fenêtres, trois fixtures synthétiques, deux calculs identiques. Récent plafond sans minorité60,267 %, au plus deux dommages (classe1 uniquement si deux). Avec 1/5/10/20 % de bons LAST exposés endommagés, minimum4/19/37/76 corrections minoritaires ; huit sélecteurs observés sous leur minimum optimiste. En2015–16, minorité nécessaire même sans dommage. **640 lots,39 871 évaluations/rejeux inchangés,5 181 rapports lus.** Réserve fermée.
