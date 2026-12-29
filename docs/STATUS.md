@@ -5356,3 +5356,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 152
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_152.md),20/20 SHA et tailles ; 5 061 lus,3 313 restant. CUT ancien >60% sur 56h peu actives mais55,710% sur7291h denses. Composition TRAIN écart0,614pt vs quadruplement +0,048pt. Intervalles réels39 décisions changées dont13 sur code différent. Certificat marges oracle55,743%, quatre états57,591%, FOMC54,841%. Horodatage1–47ms après créneau : arrondi avance1091 admissions mais change674 valeurs. Ne pas confondre temps, âge, valeur et réception. **628 lots,36 780 évaluations/replays inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Filtre calibré d'intervention J1
+
+- [288 scores/rejeux](../results/experiments/20261229_d1_gap_calibrated_intervention/REPORT.md),162/162 BA parent exactes,126 nouveautés,25 649 fixtures/116 préfixes/deux reprises. 21 filtres actifs dont2 placebos,105 exact LAST ;0/126 borne positive LAST. Récent14 réels fermés BA57,362 exact LAST, seul SHIFT7 actif49,609 (146R196D,b−11,796). 2017 GAP-LAG-SIDE53,631 vsparent49,349 (b+1,572) mais30R classe0/43D classe1,b−2,740 vsLAST. 25 bornes positives parent dont22 replis. Aucun gain transporté. **629 lots,37 068 évaluations (213 H1,416 autres),5 061 rapports historiques lus,3 313 restant.** Réserve fermée.
