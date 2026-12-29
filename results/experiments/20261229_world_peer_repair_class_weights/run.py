@@ -1,0 +1,119 @@
+"""Relative gap to peers and their dispersion; causal closed-day data."""
+import os
+for k in ("OPENBLAS_NUM_THREADS","OMP_NUM_THREADS","MKL_NUM_THREADS"):os.environ[k]="1"
+import numpy as np
+import datetime as dt, json, calendar, hashlib, sys, math
+from pathlib import Path
+from fractions import Fraction
+from itertools import product,combinations
+HASHES=[
+["bbbdafc4ed9c907508658897f0a8952d5a0ded98b2d6b5acd8b79ba49db981fe","ab042e9d8c852655ec208635db78b672100a3f78df446b8f7de083bac519d9ef","edaff15361d551c68b0d8b2cea1c60aff6605579378dab01f6456ded3a3c1cee","ff873b907b8c4d0866bbef1d04482c42eb9f1b55ee03a40b7bb642bca59bbafd"],
+["2aa1f38e2566710a5e97f59df331fd7b1f00d55f59c422cc933b274abe3261e4","f4ada6dd9ca7b847d8b04ce91bb732572aef10b8bd14974fd3264ca7622488f2","08e90be96bc438f634979f93f6276078189d080108ab60b11a75519d65cb7014","7fd57a7236dda65f3d269c718cccd1158f97e48cf2b05efa5468e3c4aa77460c"],
+["949b87768ec6823974f9eb16620488af3ecf25da7cf162ddf44db45ce0acb8b8","2dfe2c5fe5d91fce673348b5aba060e7c98749866103ab199003ca9c969cc6a2","a755baeda64476820f8197e69e46f7990bdda4008a48adbc825ac448305dbe56","ddb9fbfea386da265e129537ff7a6f9449321ac9e0a30dae44d2bde49569ffab"],
+["e303e15323f565abdec36a3fed076f48fdb878e30498360d81b31a06f5d3f011","00f6e86a6daec6e3677dc9d2a682f9dbbf644615b71e16551bf431c4d6510c38","ce5bcd7e1f80b2dbc7567999f099527734331ea5995601e66899a89e43f28166","92c38c83d7b7cab7a5ef95d1efaa606298165d5192efdfc642e52782b570a951"]]
+def read(roots):
+    ts=[];vals=[];trim=[]
+    for i,coin in enumerate(["BTC","ETH","XRP","LTC"]):
+        days=[];v=[]
+        for j,y in enumerate(range(2018,2022)):
+            d=roots[2*i+(j>=2)] if i<2 else roots[i+2]
+            raw=(Path(d)/f"{y}.json").read_bytes()
+            assert hashlib.sha256(raw).hexdigest()==HASHES[i][j],(coin,y)
+            a=json.loads(raw)["data"];assert a["pair"]==coin+"/USD"
+            start=int(dt.datetime(y,1,1,tzinfo=dt.timezone.utc).timestamp());n=365+calendar.isleap(y);end=start+n*86400
+            z=a["ohlc"];keep=[r for r in z if start<=int(r["timestamp"])<end];trim.append({"asset":coin,"year":y,"outside":len(z)-len(keep)})
+            assert len(keep)==n
+            for k,row in enumerate(keep):
+                t=int(row["timestamp"]);assert t==start+k*86400
+                o,h,l,c,vol=[float(row[k]) for k in ("open","high","low","close","volume")];assert 0<l<=min(o,c)<=max(o,c)<=h and vol>=0 and all(map(math.isfinite,(o,h,l,c,vol)))
+                days.append(t);v.append([Fraction(row['close']),Fraction(row['high']),Fraction(row['low']),Fraction(row['open']),Fraction(row['volume'])])
+        if i==0:ts=days
+        else:assert ts==days
+        vals.append(v)
+    return np.array(ts),np.array(vals,dtype=object),trim
+
+
+def fit(x,y,k):
+    f=np.stack([np.bincount(x[y==a],minlength=k)+4/k for a in range(2)]);f/=f.sum(axis=1,keepdims=True)
+    return f[1]/(f[0]+f[1])
+
+
+
+
+
+
+
+
+
+def BA(v,y):return .5*(v[...,y==0].mean(axis=-1)+v[...,y==1].mean(axis=-1))
+
+NAMES=["LAST","PEER-SIGN","ALL-RAW","LAST-RAW","EXACT-RAW","ALL-WEIGHTED","LAST-WEIGHTED","EXACT-WEIGHTED","LAG-WEIGHTED"]
+def features(d,i,g):
+    ps=[h for h in range(4) if h!=g]
+    last=int(d[g,i,0]>d[g,i-1,0])
+    count=sum(d[h,i,0]>d[h,i-1,0] for h in ps)
+    lag=sum(d[h,i-7,0]>d[h,i-8,0] for h in ps)
+    return last,count,lag
+
+def route(base,donor,context,y,initial,update=True,weights=(1,1)):
+    # All labels in initial CAL are resolved before first TEST origin.
+    # After forecasting index i, update using its resolved target, for i+1 only.
+    hist={};res=[];supported=0;flips=0
+    def add(i):
+        if base[i]==donor[i]:return
+        k=int(context[i]);n,r,m=hist.get(k,(0,0,0));w=weights[int(y[i])];hist[k]=(n+1,r+w*int(donor[i]==y[i]),m+w)
+    for i in initial:add(i)
+    for i in range(initial[-1]+1,len(y)):
+        n,r,m=hist.get(int(context[i]),(0,0,0));disagree=base[i]!=donor[i]
+        active=disagree and n>=12
+        if active:supported+=1
+        switch=active and 2*r>m
+        res.append(int(donor[i] if switch else base[i]));flips+=switch
+        if update:add(i)
+    return np.array(res),supported,flips
+
+def check():
+    # Exhaustive short sequences: changing an unobserved label cannot affect its own or earlier output.
+    fixtures=0
+    for y in product(range(2),repeat=8):
+        y=np.array(y);b=np.zeros(8,dtype=int);p=1-b;c=np.zeros(8,dtype=int)
+        # 12 initial disagreements are required; fixture replicates known CAL history only
+        yy=np.concatenate([np.ones(12,dtype=int),y]);bb=np.zeros(20,dtype=int);pp=1-bb;cc=np.zeros(20,dtype=int)
+        r,_,_=route(bb,pp,cc,yy,np.arange(12));assert r[0]==1
+        for j in range(8):
+            zz=yy.copy();zz[12+j]=1-zz[12+j]
+            v,_,_=route(bb,pp,cc,zz,np.arange(12));assert np.array_equal(v[:j+1],r[:j+1])
+        fixtures+=1
+    yy=np.array([1]*7+[0]*5+[1]);b=np.zeros(13,dtype=int);p=1-b;cc=b.copy();ini=np.arange(12)
+    assert route(b,p,cc,yy,ini)[0][0]==1 and route(b,p,cc,yy,ini,weights=(3,1))[0][0]==0
+    return fixtures+1
+
+def run(roots):
+    ts,d,trim=read(roots);stamp=lambda y,m=1:int(dt.datetime(y,m,1,tzinfo=dt.timezone.utc).timestamp())
+    ix=np.arange(32,len(ts)-1);T=ts[ix+1];tr=T<stamp(2018,7);cal=(T>=stamp(2018,7))&(T<stamp(2019))
+    Y=(d[:,ix+1,0]>d[:,ix,0]).astype(int);prefix=0
+    K=[]
+    for g in range(4):
+        K.append([features(d,i,g) for i in ix])
+        for i in ix:
+            if i%31==0:assert features(d,i,g)==features(d[:,:i+1],i,g);prefix+=1
+    K=np.array(K);fixtures=check();out=[]
+    for g,asset in enumerate(["BTC","ETH","XRP","LTC"]):
+        k=K[g];y=Y[g];base=(fit(k[tr,0],y[tr],2)[k[:,0]]>.5).astype(int);donor=(fit(k[tr,1],y[tr],4)[k[:,1]]>.5).astype(int)
+        # lagged donor uses identical frozen model and replaces only its temporal input
+        lag=(fit(k[tr,1],y[tr],4)[k[:,2]]>.5).astype(int)
+        mask=T>=stamp(2018,7);b=base[mask];p=donor[mask];l=lag[mask];yy=y[mask];z=k[mask];nc=int(cal.sum());ini=np.arange(nc)
+        w=tuple(int((y[tr]==1-a).sum()) for a in range(2));assert min(w)>0
+        contexts=[np.zeros(len(yy),dtype=int),z[:,0],4*z[:,0]+z[:,1]]
+        rr=[route(b,p,cc,yy,ini) for cc in contexts]+[route(b,p,cc,yy,ini,weights=w) for cc in contexts]+[route(b,l,4*z[:,0]+z[:,2],yy,ini,weights=w)]
+        pred=np.stack([b[nc:],p[nc:]]+[r[0] for r in rr]);testT=T[T>=stamp(2019)];testY=yy[nc:]
+        for j,(lo,hi) in enumerate([(2019,2020),(2020,2022)]):
+            te=(testT>=stamp(lo))&(testT<stamp(hi));y2=testY[te];n=len(y2);ok=(pred[:,te]==y2).astype(int)
+            rng=np.random.default_rng(20261229+g*2+j);bi=((rng.integers(0,n,size=(1000,math.ceil(n/30)))[:,:,None]+np.arange(30))%n).reshape(1000,-1)[:,:n]
+            def cmp(a,b):
+                diff=ok[a]-ok[b];qy=y2[bi];v=diff[bi];n0=(qy==0).sum(axis=1);n1=(qy==1).sum(axis=1);good=(n0>0)&(n1>0);ba=.5*((v*(qy==0)).sum(axis=1)[good]/n0[good]+(v*(qy==1)).sum(axis=1)[good]/n1[good]);return dict(delta=float(BA(diff,y2)),lower=float(np.sort(ba)[int(.05*len(ba))]),repairs=int((diff==1).sum()),harms=int((diff==-1).sum()))
+            res=[dict(name=name,ba=float(BA(ok[i],y2)),vsLAST=cmp(i,0),vsPEER=cmp(i,1),vsALL=cmp(i,2),vsRAW=cmp(i,4),vsLAG=cmp(i,8)) for i,name in enumerate(NAMES)]
+            dis=pred[0,te]!=pred[1,te]
+            out.append(dict(asset=asset,lo=lo,hi=hi,n=n,train=int(tr.sum()),cal=nc,disagreements=int(dis.sum()),trainClassWeights=list(w),results=res,oracle=float(BA(ok[:2].any(axis=0),y2))))
+    return dict(prefix=prefix,fixtures=fixtures,hashes=HASHES,trim=trim,windows=out)
+if __name__=="__main__":print(json.dumps(run(sys.argv[1:]),sort_keys=True,indent=2))
