@@ -1,0 +1,8 @@
+# J+1 · Contrôle de frontière du témoin OLDER
+
+Le 29 décembre, 15 h 04 (Europe/Paris), avant tout calcul. Diagnostic de reproductibilité, non nouvelle sélection de délai. Dans le [parent](../20261229_d1_range_volume_align/REPORT.md), la fenêtre de volume dite OLDER utilise i−14..i−7 inclus alors que la plage courante et le volume courant emploient i−7..i. Il y a donc une expansion commune à leur bord, et OLDER ne représente pas exactement le bloc strictement précédent. Le témoin H1 utilise bien i−15..i−8, disjoint des huit expansions courantes. Tester prospectivement la sensibilité à cette différence unique de convention.
+
+- Conserver les 12 bras du parent J1, toutes dates, apprentissage et témoins exacts, aucun accès après 2021. Rejouer leurs BA exactement ; si écart, diagnostic avant interprétation.
+- Ajouter ALIGN-DISJOINT (volume i−15..i−8), et deux croisements de têtes OVERLAPFIT-DISJOINT, DISJOINTFIT-OVERLAP. La tête est ajustée uniquement sur TRAIN correspondant ; croisement appliqué sur TEST sans refit. Distinguer modifications de codes, effet sur décisions à fit fixe et effet du refit à émission fixe.
+- Les deux contrôles à fit fixe ne peuvent modifier plus de décisions que le nombre de codes modifiés sur TEST. Même validation 65 536 couples, 116 préfixes, deux replays, mêmes blocs circulaires de 30 jours et mêmes graines. 18 nouveaux croisements/mesures sur six cohortes, 72 reprises.
+- Ne pas choisir un délai par son résultat. Si le nouveau témoin change le diagnostic, le documenter, sinon confirmer l'absence de transport. Les mesures de profit et la réserve restent hors scope.
