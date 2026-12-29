@@ -4844,3 +4844,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Oracle à changements limités, null circulaire J1
 
 - [16 points oracle,2 libres,240 courbes nulles (1920 points)](../results/experiments/20261229_d1_switch_oracle_cardinality_null/REPORT.md), deux replays,329 fixtures/116 préfixes. 2020–21 K2 réel60,104 %, null synchrones12/60 et indépendants18/60 ≥ réel ; K64 réel77,868 vs78,665/81,662 moyennes nulles. 2019 K2 réel61,475 vs58,703/60,017, 10/60 indépendants ≥ réel ; non transport. **535 lots,26 716 évaluations (186 H1,349 autres),4 201 rapports lus,4 173 restant.** 1920 points de courbes ne sont pas des modèles. Réserve fermée.
+
+- [Lecture historique 110](../research/glass_ceiling/historical_report_inventory_20261228/batch_110.md) : 20/20 SHA et tailles ; 4 221 rapports lus, 4 153 restant. Ordre hebdomadaire54,225 reste sous TWIN54,521 malgré témoin permuté51,801 ; appariement rétrospectif invalide65,625 % sur cible indépendante. Distinguer invariances, ambiguïté et budget causal. **535 lots,26 716 évaluations inchangés.** Réserve fermée.
