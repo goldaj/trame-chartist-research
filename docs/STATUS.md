@@ -5408,3 +5408,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Transport H1 du routage en ligne
 
 - [86 scores/rejeux](../results/experiments/20261229_h1_online_balanced_expert_regret/REPORT.md),70/70 BA parent exactes,16 nouvelles,16 SHA/26 825 fixtures/364 préfixes/132 contrôles causaux/deux reprises. 19 signatures TRAIN/CAL. EQUAL et les quatre EWA = LAST (54,954/57,019, zéro vote différent sur2 670). CAL-BEST récent57,164 b−0,531 ; WIN-97 récent57,123 (4R44D classe0/43R3D classe1,b−0,976), retard57,148 (3R53D/54R4D,b−1,069), première fenêtre53,479/54,022.0/16 b positives LAST,0 nominal≥60. **636 lots,38 491 évaluations (216 H1,420 autres),5 121 rapports lus,3 253 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Routage contextuel inter-actifs J1
+
+- [456 scores/rejeux](../results/experiments/20261229_world_contextual_expert_regret/REPORT.md),384/384 BA parent,72 nouveaux,16 SHA/6 344 fixtures/188 préfixes/252 causalité/deux reprises et correction de libellé rejouée. 46–47 signatures TRAIN/CAL. BTC récent CAL-BEST=BODY59,335 ; CTX-COUNT59,256 vsLAST57,362 (29R3D classe0/1R17D classe1,b+0,0367 LAST/+0,454 COUNT/−1,255 BODY/−0,192 VOL,abs56,343). GLOBAL58,220,ACT-COUNT59,130,contexte retard59,198,feedback retard58,854 ; CTX-COUNT2019 52,068 b−1,323 LAST.2/72 b positives LAST+COUNT (dont un expert fixe),0 vs quatre témoins,0 nominal≥60. **637 lots,38 947 évaluations (216 H1,421 autres),5 121 rapports lus,3 253 restant.** Réserve fermée.

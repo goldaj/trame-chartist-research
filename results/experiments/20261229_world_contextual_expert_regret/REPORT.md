@@ -1,0 +1,18 @@
+# J+1 · Sélecteur de contexte : le meilleur bras reste un expert fixe
+
+[Protocole avant calcul](PROTOCOL.md) · [Code](run.py) · [Agrégats](metrics.json). 456 scores/rejeux (384/384 parent identiques, 72 nouveautés), 16 SHA, 6 344 fixtures, 188 préfixes des caractéristiques, 252 tests du routeur avec label courant inversé. 46–47 signatures distinctes par actif au TRAIN/CAL. Deux replays initiaux identiques 9,318/9,267 s, deux replays de contrôle 10,073/10,155 s après correction du seul libellé CTX-COUNT (qui évite la collision avec COUNT parent) : tous les agrégats identiques modulo ce libellé. Pas de scores supplémentaires pour ces deux vérifications. Réserve fermée.
+
+| Actif / période | LAST | COUNT | BODY | EQUAL | CAL-BEST | GLOBAL | SIDE | CTX-COUNT | ACTIVE | ACT-COUNT | ACT-COUNT-DELAY7 | ACT-COUNT-LAG7 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| BTC 2019 | 51,005 | 51,651 | 53,032 | 52,150 | 53,032 | 51,053 | 51,319 | 52,068 | 51,070 | 52,101 | 51,552 | 51,868 |
+| BTC 2020–21 | 57,362 | 57,365 | 59,335 | 58,821 | 59,335 | 58,220 | 58,949 | 59,256 | 58,897 | 59,130 | 58,854 | 59,198 |
+| ETH 2019 | 56,510 | 52,652 | 56,363 | 54,463 | 52,288 | 53,650 | 54,198 | 54,424 | 54,669 | 54,972 | 54,101 | 54,482 |
+| ETH 2020–21 | 55,271 | 57,356 | 57,164 | 57,260 | 57,330 | 56,501 | 56,114 | 55,671 | 56,597 | 54,635 | 56,003 | 57,357 |
+| XRP 2019 | 58,100 | 56,267 | 56,199 | 55,581 | 58,560 | 55,694 | 56,244 | 56,463 | 56,757 | 57,270 | 57,232 | 56,463 |
+| XRP 2020–21 | 56,684 | 55,998 | 54,731 | 56,652 | 57,115 | 56,720 | 56,658 | 56,147 | 56,994 | 56,276 | 56,551 | 56,461 |
+| LTC 2019 | 53,709 | 54,557 | 53,649 | 53,581 | 54,332 | 53,851 | 53,581 | 53,303 | 53,303 | 53,566 | 53,581 | 54,129 |
+| LTC 2020–21 | 53,245 | 51,372 | 52,936 | 52,625 | 51,973 | 53,692 | 53,257 | 53,196 | 53,806 | 52,792 | 53,112 | 53,723 |
+
+**BTC 2020–21.** Le meilleur nouveau bras est CAL-BEST, 59,335 %, qui sélectionne exactement BODY-POS sans changement de décision par rapport à ce parent (borne absolue 56,348 %). CTX-COUNT fait 59,256 %, 29R/3D en classe 0 et 1R/17D en classe 1 par rapport à LAST, borne +0,0367 point vs LAST et +0,454 vs COUNT, mais −1,255 contre BODY, −0,192 contre VOL-RANK et −2,236 contre PEER-GAP-LAG (parent nominal 60,080 %, non confirmé). Sa borne absolue est 56,343 %. Le global seul fait 58,220 %, ACT-COUNT 59,130 %, contexte retardé sept jours 59,198 % et feedback retardé sept jours 58,854 %. Aucun de ces bras ne prouve de gain du contexte contre le global dans cette fenêtre. En 2019 CTX-COUNT fait 52,068 %, borne −1,323 contre LAST, donc pas de transport. Les deux seules bornes strictement positives contre LAST et COUNT sur 72 nouveautés sont BTC récent CAL-BEST et CTX-COUNT ; zéro contre LAST, COUNT, BODY et VOL simultanément, zéro score nominal ou borne absolue ≥60 %. XRP 2019 ACT-COUNT améliore le global, mais recule face à LAST ; retard du feedback donne une amélioration similaire. Aucun autre actif ne réplique l'avantage BTC.
+
+Le principe « noter le token, révéler la réponse, réutiliser cette réponse » est bien respecté ; l'adaptation par contexte n'est pas ici une nouvelle source d'information. La correction nette de la classe 0 chez BTC s'accompagne de pertes sur la classe 1 ; les poids adaptatifs et la diversité des votes ne suffisent pas à trouver les réparations fiables. Ne pas retoucher la décroissance, la température ou le masque au vu de ces résultats. Mieux vaut rechercher un mécanisme réellement différent pour la classe déficitaire. Aucun candidat promu, aucun ordre, prix ou prédiction individuelle publié.
