@@ -5348,3 +5348,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 151
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_151.md),20/20 SHA et tailles ; 5 041 lus,3 333 restant. Oracle union59,997456% strictement sous60% ; même BA vraie62%, illustration puissance196/364j et plancher560j à28j. Petite marge20,36% erreurs vs20,15% hachage, TRAIN48,47% donc aucun déclenchement ; inversion dégrade. Courbures répétées oracle60,577 mais garde arrondi54,036. Transport pauses asymétrique par classe, état transmis59R70D vs1079 erreurs accessibles. **627 lots,36 618 évaluations/replays inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Transport J1 de l’écart d’ouverture natif
+
+- [162 scores](../results/experiments/20261229_d1_native_gap_body_interaction/REPORT.md),102/102 BA parent,60 nouveaux,25 649 fixtures/116 préfixes/deux reprises. GAP-BODY=GAP3 exact2017–21 ; récent53,220 vsLAST57,362 (62R102D,51/11 réparations classe0/1,b−6,926), 402/408 codes distincts lag1/7. GAP-LAG témoin2019 55,593 b+0,803 LAST/+0,512 COUNT, récent49,609. OPEN-LOC quatre sorties,0 retour ; 217 choix modifiés2017 pour une seule sortie, réajustement états usuels. 4/60 b positives LAST,1 vsLAST+COUNT (témoin), pas de transport. **628 lots,36 780 évaluations (213 H1,415 autres),5 041 rapports historiques lus,3 333 restant.** Réserve fermée.
