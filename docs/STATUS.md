@@ -5248,3 +5248,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 142
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_142.md),20/20 SHA et tailles ; 4 861 lus,3 513 restant. Résidu semaine −3,420 pp malgré 2019 positif ; âge/coupes mieux réparties mais pas direction, raccord circulaire artificiel H4 ; 16/25 parents aire fine de signe ambigu, 419/512 histoires ambiguës malgré seuil parfois certain, 112/729 coévénements ordre ambigu, 147/455 majorités non identifiées. Ridge pénalité transportée rétablit alias, quatre logits XOR capacité sans donnée. **611 lots,34 534 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Transport H1 de la cohérence nette/brute des pairs
+
+- [60 scores](../results/experiments/20261229_h1_world_peer_net_gross_coherence/REPORT.md),36/36 BA parent,12 SHA/96 fixtures/276 préfixes/deux replays exacts. BTC NET5 53,548 vsLAST56,902 (52R99D,b−4,643), NET/ROT383 codes et NET/LAG885 ; NET-SIGN/ABS-COHERENCE=LAST. ETH NET5=LAST55,160, LTC NET5=ROT5 en BA/R/D52,779 malgré298 états, retard54,700. Aucune confirmation du signal J1. [Borne J1 2019](../results/experiments/20261229_world_peer_net_gross_coherence/ORACLE_BOUND.md) : masques NET5/BODY overlap18, réparations communes≥7, union≤21, plafond majoré56,937% même oracle libre, 32 réparations nécessaires. **612 lots,34 594 évaluations (209 H1,403 autres),4 861 rapports lus,3 513 restant.** Réserve fermée.
