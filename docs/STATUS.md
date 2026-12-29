@@ -5376,3 +5376,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 153
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_153.md),20/20 SHA et tailles ; 5 081 lus,3 293 restant. M30 ancien 54,24% moitiés opposées, couplage 508 choix différents mais BA sous CUT ; 594/660 réparations déjà aux marges. Oracle 61,1044%, réel +0,071pt. HARMONIC tête35 bascules, lecture0. Funding calendrier/permutation battent vrai spread ; Kraken 4h et réception distincte, 69 passages de minute spot sur journée, ordres≠trades. Masque dernière minute étendu oracle56,41% ; capacité insuffisante. **631 lots,37 459 évaluations/rejeux inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Signes gap/corps et opposition des pairs J1
+
+- [384 scores/rejeux](../results/experiments/20261229_world_signed_gap_alignment/REPORT.md),304/304 BA parent exactes,80 nouveautés,16 SHA/6 344 fixtures/188 préfixes/deux reprises. BTC opposition courante57,770 (48R16D classe0/19R54D classe1,b−2,322 LAST), rotation57,923, retard58,726 (40R10D/6R31D,b−0,698 LAST,+0,213 COUNT,−2,153 BODY ; absolue56,139). 301/596 jours au moins un pair opposé ; 58/123 codes rotation,83/161 lag. 1/80 borne positive LAST (ETH retard +0,0068 pt),0 vsLAST+COUNT,0 absolue≥60. **632 lots,37 843 évaluations (214 H1,418 autres),5 081 rapports lus,3 293 restant.** Réserve fermée.
