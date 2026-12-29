@@ -5168,3 +5168,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Filtrage CAL d'enveloppes de paires J1
 
 - [78 scores +48 plafonds TEST](../results/experiments/20261229_d1_cal_envelope_screen/REPORT.md),12/12 BA parent exactes,16 fixtures/116 préfixes/deux replays exacts. MAX-ORACLE=MAX-EXCESS sur 6 fenêtres. Récent LAG7 plafond78,633 vs COUNT8 71,001, mais causal48,279 vs FIXED=LAST57,362 (158R218D,borne−14,025 pp). 2018 plafond80,019 mais BA53,397 sous LAST55,632. MAX-BA ne fait pas mieux robustement. Plafond CAL utile pour rejeter les paires incapables, pas pour optimiser le choix. **596 lots,31 722 évaluations (204 H1,392 autres),4 761 rapports lus,3 613 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 138
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_138.md),20/20 SHA et tailles ; 4 781 lus,3 593 restant. Native oracle73,97 mais meilleure tête53,52, masques63,216 vs votes56,783 ; témoin eulérien préserve transitions ; financement début/fin +28/−20 ; Kraken 9 exécutions appariées, seconde vide≠minute vide ; pause M1 ample sans score ; cycle robuste aucune erreur. **596 lots,31 722 évaluations inchangés.** Réserve fermée.
