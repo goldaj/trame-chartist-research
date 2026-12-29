@@ -5040,3 +5040,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 128
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_128.md) : 20/20 SHA et tailles ; 4 581 rapports lus, 3 793 restant. Premier paquet ≠ premier échange, alias Cboe/FRED, périmètre Baker Hughes, sélection multiple et bornes de cibles manquantes. **573 lots, 29 106 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Effacement d'expert de la signature J1
+
+- [66 scores +12 oracles](../results/experiments/20261229_d1_signature_expert_erasure/REPORT.md),30 reprises/36 nouveaux,4 410 fixtures/116 préfixes/deux replays. ALL/MAJ = EXACT 2015–18 ; 2019 MAJ51,769 vsLAST48,995 (23R14D,borne+.089) mais vsEXACT−1,150 pp, vsCOARSE−2,465 pp, vsROT-MAJ+.852, budget différent. Récent tous bras LAST57,362, aucun déclenchement ; même oracle MAJ <60 partout. **574 lots, 29 184 évaluations (197 H1,377 autres), 4 581 rapports lus, 3 793 restant.** Réserve fermée.
