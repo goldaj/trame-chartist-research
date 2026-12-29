@@ -41,3 +41,14 @@ LAG7 exact LAST ; COUNT8 garde12 impossible. Les listes CHRON et MATCH ont les m
 Sur 16 paires-fenêtres, CHRON actif 2, POOL 4, MATCH 0. CHRON modifie réellement 370 choix vs POOL sur quatre paires-fenêtres, 62 vs MATCH sur deux. BODY CHRON 55,162 / 56,973 % vs LAST 54,954 / 57,019 %, 15R11D et18R18D (bornes −0,394 et−0,775 pp). CLOSELOC POOL récent 58,071 % vs LAST 57,019 % (65R53D, borne +0,00449 pp), mais borne −0,052 pp vs donneur et premier lot 54,263 % (64R80D, borne−2,097 pp). Pas de transport ; CHRON exact LAST pour CLOSELOC, 118 choix retirés dans le lot récent. Aucun CHRON à borne positive face aux quatre témoins. INVERSE ne confirme aucun gain, même si les oracles des donneurs étaient élevés.
 
 98 scores de modèles dont18 reprises,16 plafonds diagnostiques, soit114 évaluations du lot. Les doublons sont visibles, pas 98 modèles indépendants. Les plafonds ne sont pas des décisions causales. Ne pas retuner les scissions, chercher un nouvel état informatif sur les désaccords. CUT historique55,308 % descriptif seulement ; aucune promotion, aucun accès à la réserve 2022–26.
+
+## Complément : plafond exact des quatre arbitres statiques CLOSELOC
+
+Diagnostic dérivé des agrégats publiés, sans aucun fit ni accès aux données. Dans chaque désaccord, une règle statique dont le seul état est le signe de LAST a quatre possibilités : aucune substitution (LAST), substitution si LAST=0 (POOL), substitution si LAST=1, substitution toujours (CLOSELOC). Les deux masques sont disjoints et BA est linéaire en corrections à dénominateurs de classes fixes. Ainsi BA(flip1) = BA(LAST)+BA(CLOSELOC)−BA(POOL), à précision numérique près.
+
+|Lot|LAST %|POOL LAST=0 %|LAST=1 %|CLOSELOC %|Maximum des quatre %|Oracle par cas %|
+|---|---:|---:|---:|---:|---:|---:|
+|2019AugSep|54,954|54,263|54,500|53,809|54,954|64,563|
+|2019NovDec|57,019|58,071|56,023|57,075|58,071|66,466|
+
+Même avec sélection a posteriori différente par lot, cette classe entière plafonne sous 60 %. L'oracle par cas plus élevé montre que l'information requise doit distinguer réparations et dégradations **au sein** d'une direction de LAST, pas simplement régler le poids global d'une direction. Ce sont des bornes historiques et non des prévisions supplémentaires. Aucun score de modèle ni nouvelle simulation ajouté.
