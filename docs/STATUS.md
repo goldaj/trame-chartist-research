@@ -4866,3 +4866,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Support conjoint OHLCV J1
 
 - [48 prédictifs et 18 oracles](../results/experiments/20261229_d1_joint_support_gate/REPORT.md), deux replays,10 fixtures/116 préfixes. 2020–21 JOINT52,995 vsLAST57,362 (130R163D,borne−8,089), MARG53,277 EUCLID54,353 retard52,766, inverse56,430 (3R11D). Oracle75,165 %. CAL75% →293/307 bascules (égalités et transfert). MARG/EUCLID2019 bornes positives mais pas transport. **539 lots,26 938 évaluations (187 H1,352 autres),4 261 rapports lus,4 113 restant.** Réserve fermée.
+
+- [Lecture historique 113](../research/glass_ceiling/historical_report_inventory_20261228/batch_113.md) : 20/20 SHA et tailles ; 4 281 rapports lus, 4 093 restant. Rareté d'ordre dépend des runs à comptes égaux ; Pareto pair alias marginal, chaînes3 distinctes ; amplitudes continues inversibles, signes non. **539 lots,26 938 évaluations inchangés.** Réserve fermée.
