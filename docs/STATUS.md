@@ -5152,3 +5152,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 136
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_136.md),20/20 SHA et tailles ; 4 741 lus,3 633 restant. Factoriel long TRAIN : normalisation2020 regagne3,22 pp, sans gain robuste ; jetons vs décisions (296/6,184/9,67/0), dénominateurs et facteurs log, capacité oracle insuffisante certificat/FOMC, unités documents/horizons. **593 lots,31 428 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Rang de l'activité notionnelle des pairs
+
+- [96 scores](../results/experiments/20261229_world_peer_turnover_rank/REPORT.md),16/16 BA parent exactes,80 nouveaux,216 fixtures/188 préfixes/16 SHA/deux replays exacts. TURNOVER vs VOLUME code diff seulement6/26 BTC, rotation100/200, inversion73/140. BTC récent57,693 vsLAST57,362 (47R51D,b−1,567), rotation57,926 et inversion58,474 ; 2019 50,222. ETH ONLY récent57,909 b+.302 vsLAST mais−1,291 vsCOUNT, pas transport ; XRP b+.307 vsVOLUME, sous inversion. Aucun gain robuste. **594 lots,31 524 évaluations (204 H1,390 autres),4 741 rapports lus,3 633 restant.** Réserve fermée.
