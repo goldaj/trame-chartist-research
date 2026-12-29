@@ -5392,3 +5392,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Transport H1 des excursions et rentrées
 
 - [70 scores/rejeux](../results/experiments/20261229_h1_range_excursion_reentry/REPORT.md),50/50 BA parent,20 nouveaux,16 SHA/26 825 fixtures/364 préfixes/deux reprises. 1059/1049 sorties,553/545 rentrées,139/138 deux bords. OUT-MASK/CLOSE/REENTRY mêmes décisions55,122/57,319 vsLAST54,954/57,019 ; WIDTH/OVERLAP/DOM-LAG7=LAST. EXTENT-DOM récent57,424 (0R68D classe0/71R0D classe1,b−0,919), asymétrie inverse J1. DOM-LAG1 57,887 b−0,764, premier53,989, absolue55,551. 15 vecteurs/35,0/20 bornes LAST et absolues≥60. **634 lots,38 135 évaluations (215 H1,419 autres),5 101 rapports lus,3 273 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Capacité marginale de la grammaire d'excursion J1
+
+- [Oracle diagnostique](../results/experiments/20261229_d1_range_excursion_reentry/CAPACITY_REPORT.md),222/222 BA identiques, 6 fenêtres et 48 témoins décalés. Récent LAST315 erreurs,314 déjà réparables par 27 parents ; dix ajouts n'apportent qu'une correction classe1 hors masque de sortie, zéro dans rentrées, zéro classe0. Plafond99,874→100% rétrospectif, les huit rotations récentes aussi. 46/48 témoins ≥ ajout réel. Ne pas confondre menu et sélection. **634 lots,38 135 évaluations/rejeux,5 101 rapports** inchangés. Réserve fermée.
