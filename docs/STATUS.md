@@ -4748,3 +4748,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Transfert H1 du dénominateur de rendement
 
 - [20 évaluations](../results/experiments/20261229_h1_return_denominator_rank/REPORT.md), deux replays,16 SHA,625 fixtures/367 préfixes,4 243 TRAIN/4 416 inutilisées/1 363+1 363 DEV. Les huit bras exact LAST54,996/56,800, zéro flip malgré2/1 codes MAX différents ; votes identiques. COUNT8 5R0D puis1R3D. Aucune valeur ajoutée ni transport. **516 lots,22 984 évaluations (181 H1,335 autres),4 001 rapports lus,4 373 restant.** Réserve fermée.
+
+- [Lecture historique 100](../research/glass_ceiling/historical_report_inventory_20261228/batch_100.md) : 20/20 SHA et tailles ; 4 021 rapports lus, 4 353 restant. Mempool 56 recharges isolées/2 116 blocs, seuil40 fixe quasi éteint 2021, couverture et densité≠indépendance ; composition56,212 vs CUT apparié57,500 sur840 h. M2 absence d'édition96,71 % ≠ direction, tri-actifs marginales3,948 bits vs transition4,157. NVDA split/unité vs réception de clôture, CFD non qualifié. **516 lots,22 984 évaluations inchangés.** Aucun fit, réserve fermée.
