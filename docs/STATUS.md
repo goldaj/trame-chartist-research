@@ -4986,3 +4986,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Ablation du côté resynchronisé à table commune
 
 - [24 scores + 6 oracles](../results/experiments/20261229_d1_resync_shared_decoder/REPORT.md), 65 538 fixtures/116 préfixes/deux replays. 46/46 supports récents ; REAL/MASK/INVERT mêmes 21 bascules, 10R11D, 56,967 vs LAST57,362 (borne−1,199 pp). REAL ne bat MASK dans aucune fenêtre. Oracle masque 60,120 %, nécessite près de 95,7 % de sa masse d'erreurs sans dommage. **563 lots, 28 468 évaluations (194 H1,369 autres),4 501 rapports lus,3 873 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Routeur de réparation conditionnel aux pairs
+
+- [56 scores + 8 oracles](../results/experiments/20261229_world_peer_conditional_repair/REPORT.md),16 SHA,256 fixtures de futur/184 préfixes/deux replays. BTC EXACT58,094 vsLAST57,362 (35R28D, borne−1,040), 2019 +.515 pp borne−1,689, OFFLINE=LAST. ETH LAST-CONTEXT56,611 vs55,271 (12R1D,b.+.519), sous PEER57,646, pas transport2019. Aucun gain robuste contre tous témoins. **564 lots,28 532 évaluations (194 H1,370 autres),4 501 rapports lus,3 873 restant.** Réserve fermée.
