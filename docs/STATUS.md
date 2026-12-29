@@ -5224,3 +5224,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Triangle de relations J1
 
 - [54 scores](../results/experiments/20261229_d1_interval_triangle_grammar/REPORT.md),12/12 BA parent,9 261 fixtures/116 préfixes/deux replays exacts. 19/27 triangles légaux généraux, PAIR/CHAIN/REL-CENTER exact LAST, 6 codes TRI sur toutes fenêtres, TRI/SWAP/LEGAL exact décisions. Récent TRI56,124 vsLAST57,362 (11R23D,b−2,452), 152 codes distincts CENTER/34 choix ; OLDER51,237. 2019 TRI47,920 (97R97D) vsLAST48,995. Aucun transport. **607 lots,33 670 évaluations (207 H1,400 autres),4 821 rapports lus,3 553 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 141
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_141.md),20/20 SHA et tailles. 4 841 lus,3 533 restant. Oracle union76,998 vs témoin mois×sens76,964, marge76,638 ; faible marge47/365, placebo union76,745 > réel73,215 ; filtre labels stables perd5,196 pp vs taille/classe/trimestre appariés. Horloge : 7 bougies incomplètes, 15 replis, retard une heure multiplie croisements16,6/33,2 ; conversion retardée17 vs9 vraie, aucune fermeture2020/21. Inversion médianes simple signe de colonne ; pause D1 −4,086 vsTWIN et asymétrie de classe. **607 lots,33 670 évaluations inchangés.** Réserve fermée.
