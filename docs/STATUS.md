@@ -5228,3 +5228,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 141
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_141.md),20/20 SHA et tailles. 4 841 lus,3 533 restant. Oracle union76,998 vs témoin mois×sens76,964, marge76,638 ; faible marge47/365, placebo union76,745 > réel73,215 ; filtre labels stables perd5,196 pp vs taille/classe/trimestre appariés. Horloge : 7 bougies incomplètes, 15 replis, retard une heure multiplie croisements16,6/33,2 ; conversion retardée17 vs9 vraie, aucune fermeture2020/21. Inversion médianes simple signe de colonne ; pause D1 −4,086 vsTWIN et asymétrie de classe. **607 lots,33 670 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Précédence orientée des pairs J1
+
+- [104 scores](../results/experiments/20261229_world_peer_lead_graph/REPORT.md),48/48 BA parent,16 SHA/4 396 fixtures/188 préfixes/deux replays exacts. BTC LEAD distinct CENTRAL65/142 codes, récent55,367 (47R66D,b−4,428) sous LAST57,362. ETH récent58,049 b+.172 LAST mais−1,157 COUNT, inverse exact décisions deux fenêtres malgré92/150 codes distincts. XRP MAX59,766/57,901 b−.611/−.122 vsLAST; LTC lag récent53,896 >LEAD51,564. Zéro bras à borne positive vs tous quatre repères. **608 lots,33 774 évaluations (207 H1,401 autres),4 841 rapports lus,3 533 restant.** Réserve fermée.
