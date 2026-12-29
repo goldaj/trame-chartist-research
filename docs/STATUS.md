@@ -4658,3 +4658,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Stress réception et âge multi-actifs
 
 - [168 évaluations](../results/experiments/20261229_world_reception_state_stress/REPORT.md), deux replays,16 SHA,564 préfixes,160 TRAIN par actif ; délais artificiels 0/1, hebdomadaire et 0–2 jours. BTC CARRY fixe51,611 vs LAST57,362, borne−10,175 ; hebdomadaire56,945 vs57,362, borne−2,365. UNKNOWN exact ZERO 12/24 ; AGE ne suffit pas. XRP 2019 CARRY décalé60,649 vs58,100, bornes positives contre LAST/COUNT/ZERO/FULL, mais 2020–21 55,912 vs56,684 borne−2,737. Stress test artificiel, pas confirmation BTC. **497 lots,21 354 évaluations (176 H1,321 autres),3 861 rapports lus,4 513 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Récence des extrema de la marche binaire J1
+
+- [60 évaluations](../results/experiments/20261229_d1_signed_walk_extreme_recency/REPORT.md), deux replays,256 mots,117 préfixes,150 répétitions d'extrema,88 discordances ordre/âge au renversement. ORDER2017 54,004 vs LAST46,597 borne+.716 mais négative vsCOUNT/REV. Récent 46,962 vs57,362 (193R259D borne−14,925), AGE-REV51,953 ; route54,567 (71R87D). Aucun transport. **498 lots,21 414 évaluations (176 H1,322 autres),3 861 rapports lus,4 513 restant.** Réserve fermée.

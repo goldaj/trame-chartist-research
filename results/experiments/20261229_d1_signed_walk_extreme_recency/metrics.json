@@ -1,0 +1,1576 @@
+{
+  "origins": 3632,
+  "synthetic": 256,
+  "reverseDifferent": 88,
+  "ties": 150,
+  "legal": 10,
+  "prefix": 117,
+  "windows": [
+    {
+      "lo": 2015,
+      "hi": 2016,
+      "n": 365,
+      "train": 710,
+      "coverage": 223,
+      "tokenOrderDiff": 53,
+      "tokenAgeDiff": 124,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.4405878110349801,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.11215290299314823,
+            "lower": -0.17382154882154882,
+            "repairs": 100,
+            "harms": 139,
+            "flips": 239
+          },
+          "vsREVERSE": {
+            "delta": -0.06997535761509796,
+            "lower": -0.14142324798653685,
+            "repairs": 77,
+            "harms": 103,
+            "flips": 180
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5527407140281284,
+          "vsLAST": {
+            "delta": 0.11215290299314823,
+            "lower": 0.04539800995024876,
+            "repairs": 139,
+            "harms": 100,
+            "flips": 239
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": 0.04217754537805024,
+            "lower": -0.015161077052530364,
+            "repairs": 78,
+            "harms": 65,
+            "flips": 143
+          }
+        },
+        {
+          "name": "EXTREME-ORDER",
+          "ba": 0.47661978603197497,
+          "vsLAST": {
+            "delta": 0.03603197499699483,
+            "lower": -0.0026438240270727636,
+            "repairs": 41,
+            "harms": 30,
+            "flips": 71
+          },
+          "vsCOUNT": {
+            "delta": -0.07612092799615339,
+            "lower": -0.1341880855152534,
+            "repairs": 75,
+            "harms": 103,
+            "flips": 178
+          },
+          "vsREVERSE": {
+            "delta": -0.03394338261810312,
+            "lower": -0.08228228228228229,
+            "repairs": 55,
+            "harms": 70,
+            "flips": 125
+          }
+        },
+        {
+          "name": "EXTREME-REVERSE",
+          "ba": 0.5105631686500781,
+          "vsLAST": {
+            "delta": 0.06997535761509796,
+            "lower": 0.003996983408748114,
+            "repairs": 103,
+            "harms": 77,
+            "flips": 180
+          },
+          "vsCOUNT": {
+            "delta": -0.04217754537805024,
+            "lower": -0.09486848426615421,
+            "repairs": 65,
+            "harms": 78,
+            "flips": 143
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "EXTREME-AGE",
+          "ba": 0.47329907440798175,
+          "vsLAST": {
+            "delta": 0.03271126337300155,
+            "lower": -0.007553694939934463,
+            "repairs": 41,
+            "harms": 31,
+            "flips": 72
+          },
+          "vsCOUNT": {
+            "delta": -0.07944163962014666,
+            "lower": -0.13723723723723724,
+            "repairs": 76,
+            "harms": 105,
+            "flips": 181
+          },
+          "vsREVERSE": {
+            "delta": -0.037264094242096396,
+            "lower": -0.08676355539507734,
+            "repairs": 58,
+            "harms": 74,
+            "flips": 132
+          }
+        },
+        {
+          "name": "EXTREME-AGE-REV",
+          "ba": 0.49340365428537086,
+          "vsLAST": {
+            "delta": 0.05281584325039067,
+            "lower": 0.0032045495576818878,
+            "repairs": 60,
+            "harms": 43,
+            "flips": 103
+          },
+          "vsCOUNT": {
+            "delta": -0.05933705974275755,
+            "lower": -0.10384638481864039,
+            "repairs": 64,
+            "harms": 86,
+            "flips": 150
+          },
+          "vsREVERSE": {
+            "delta": -0.017159514364707293,
+            "lower": -0.05864327344829659,
+            "repairs": 48,
+            "harms": 57,
+            "flips": 105
+          }
+        },
+        {
+          "name": "EXTREME-TIES",
+          "ba": 0.4671685298713788,
+          "vsLAST": {
+            "delta": 0.026580718836398606,
+            "lower": -0.01193798449612403,
+            "repairs": 46,
+            "harms": 37,
+            "flips": 83
+          },
+          "vsCOUNT": {
+            "delta": -0.08557218415674961,
+            "lower": -0.14424693730482824,
+            "repairs": 77,
+            "harms": 107,
+            "flips": 184
+          },
+          "vsREVERSE": {
+            "delta": -0.043394638778699354,
+            "lower": -0.1060906685906686,
+            "repairs": 74,
+            "harms": 91,
+            "flips": 165
+          }
+        },
+        {
+          "name": "EXTREME-COUNT",
+          "ba": 0.5308180069719919,
+          "vsLAST": {
+            "delta": 0.09023019593701166,
+            "lower": 0.02352340323259028,
+            "repairs": 119,
+            "harms": 87,
+            "flips": 206
+          },
+          "vsCOUNT": {
+            "delta": -0.021922707056136553,
+            "lower": -0.044748899740760836,
+            "repairs": 13,
+            "harms": 20,
+            "flips": 33
+          },
+          "vsREVERSE": {
+            "delta": 0.020254838321913694,
+            "lower": -0.04622336203211821,
+            "repairs": 84,
+            "harms": 78,
+            "flips": 162
+          }
+        },
+        {
+          "name": "EXTREME-PREV",
+          "ba": 0.4781073446327684,
+          "vsLAST": {
+            "delta": 0.0375195335977882,
+            "lower": -0.00234332752508562,
+            "repairs": 50,
+            "harms": 39,
+            "flips": 89
+          },
+          "vsCOUNT": {
+            "delta": -0.07463336939536003,
+            "lower": -0.12563055488830172,
+            "repairs": 66,
+            "harms": 94,
+            "flips": 160
+          },
+          "vsREVERSE": {
+            "delta": -0.03245582401730979,
+            "lower": -0.0802190527772763,
+            "repairs": 49,
+            "harms": 64,
+            "flips": 113
+          }
+        },
+        {
+          "name": "ORDER-ROUTER",
+          "ba": 0.5002404135112393,
+          "vsLAST": {
+            "delta": 0.05965260247625916,
+            "lower": 0.008121659761004024,
+            "repairs": 83,
+            "harms": 62,
+            "flips": 145
+          },
+          "vsCOUNT": {
+            "delta": -0.05250030051688906,
+            "lower": -0.0925,
+            "repairs": 38,
+            "harms": 56,
+            "flips": 94
+          },
+          "vsREVERSE": {
+            "delta": -0.010322755138838798,
+            "lower": -0.08051994944935909,
+            "repairs": 81,
+            "harms": 86,
+            "flips": 167
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2016,
+      "hi": 2017,
+      "n": 366,
+      "train": 1075,
+      "coverage": 230,
+      "tokenOrderDiff": 50,
+      "tokenAgeDiff": 103,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.4693223443223443,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.08021978021978021,
+            "lower": -0.13005780346820808,
+            "repairs": 94,
+            "harms": 118,
+            "flips": 212
+          },
+          "vsREVERSE": {
+            "delta": -0.01282051282051283,
+            "lower": -0.034669733815313825,
+            "repairs": 35,
+            "harms": 30,
+            "flips": 65
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5495421245421246,
+          "vsLAST": {
+            "delta": 0.08021978021978021,
+            "lower": 0.02702287260206592,
+            "repairs": 118,
+            "harms": 94,
+            "flips": 212
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": 0.0673992673992674,
+            "lower": 0.015202702702702704,
+            "repairs": 89,
+            "harms": 60,
+            "flips": 149
+          }
+        },
+        {
+          "name": "EXTREME-ORDER",
+          "ba": 0.516941391941392,
+          "vsLAST": {
+            "delta": 0.047619047619047616,
+            "lower": 0.0037625797092689407,
+            "repairs": 78,
+            "harms": 58,
+            "flips": 136
+          },
+          "vsCOUNT": {
+            "delta": -0.0326007326007326,
+            "lower": -0.08130649520082006,
+            "repairs": 63,
+            "harms": 67,
+            "flips": 130
+          },
+          "vsREVERSE": {
+            "delta": 0.0347985347985348,
+            "lower": 0.0011111111111111044,
+            "repairs": 64,
+            "harms": 39,
+            "flips": 103
+          }
+        },
+        {
+          "name": "EXTREME-REVERSE",
+          "ba": 0.48214285714285715,
+          "vsLAST": {
+            "delta": 0.01282051282051283,
+            "lower": -0.013262764632627655,
+            "repairs": 30,
+            "harms": 35,
+            "flips": 65
+          },
+          "vsCOUNT": {
+            "delta": -0.0673992673992674,
+            "lower": -0.1211524024024024,
+            "repairs": 60,
+            "harms": 89,
+            "flips": 149
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "EXTREME-AGE",
+          "ba": 0.49404761904761907,
+          "vsLAST": {
+            "delta": 0.024725274725274735,
+            "lower": -0.006313131313131312,
+            "repairs": 30,
+            "harms": 30,
+            "flips": 60
+          },
+          "vsCOUNT": {
+            "delta": -0.0554945054945055,
+            "lower": -0.10322224944866454,
+            "repairs": 67,
+            "harms": 91,
+            "flips": 158
+          },
+          "vsREVERSE": {
+            "delta": 0.011904761904761904,
+            "lower": -0.012980551786521936,
+            "repairs": 21,
+            "harms": 16,
+            "flips": 37
+          }
+        },
+        {
+          "name": "EXTREME-AGE-REV",
+          "ba": 0.5013736263736264,
+          "vsLAST": {
+            "delta": 0.03205128205128206,
+            "lower": 0.006070983810709835,
+            "repairs": 36,
+            "harms": 35,
+            "flips": 71
+          },
+          "vsCOUNT": {
+            "delta": -0.04816849816849817,
+            "lower": -0.10290766566402333,
+            "repairs": 62,
+            "harms": 85,
+            "flips": 147
+          },
+          "vsREVERSE": {
+            "delta": 0.019230769230769232,
+            "lower": 0.0069124423963133645,
+            "repairs": 11,
+            "harms": 5,
+            "flips": 16
+          }
+        },
+        {
+          "name": "EXTREME-TIES",
+          "ba": 0.47884615384615387,
+          "vsLAST": {
+            "delta": 0.009523809523809518,
+            "lower": -0.026953886122537345,
+            "repairs": 43,
+            "harms": 48,
+            "flips": 91
+          },
+          "vsCOUNT": {
+            "delta": -0.0706959706959707,
+            "lower": -0.1326162702620815,
+            "repairs": 59,
+            "harms": 88,
+            "flips": 147
+          },
+          "vsREVERSE": {
+            "delta": -0.0032967032967032954,
+            "lower": -0.028549190535491903,
+            "repairs": 25,
+            "harms": 25,
+            "flips": 50
+          }
+        },
+        {
+          "name": "EXTREME-COUNT",
+          "ba": 0.5451465201465202,
+          "vsLAST": {
+            "delta": 0.07582417582417583,
+            "lower": 0.018498417005879692,
+            "repairs": 104,
+            "harms": 77,
+            "flips": 181
+          },
+          "vsCOUNT": {
+            "delta": -0.004395604395604394,
+            "lower": -0.0249001291562791,
+            "repairs": 17,
+            "harms": 14,
+            "flips": 31
+          },
+          "vsREVERSE": {
+            "delta": 0.063003663003663,
+            "lower": 0.004794210764360013,
+            "repairs": 98,
+            "harms": 66,
+            "flips": 164
+          }
+        },
+        {
+          "name": "EXTREME-PREV",
+          "ba": 0.4918498168498169,
+          "vsLAST": {
+            "delta": 0.02252747252747253,
+            "lower": -0.013933133331271455,
+            "repairs": 36,
+            "harms": 39,
+            "flips": 75
+          },
+          "vsCOUNT": {
+            "delta": -0.05769230769230769,
+            "lower": -0.1082378156742149,
+            "repairs": 56,
+            "harms": 83,
+            "flips": 139
+          },
+          "vsREVERSE": {
+            "delta": 0.009706959706959707,
+            "lower": -0.004580668962124938,
+            "repairs": 7,
+            "harms": 5,
+            "flips": 12
+          }
+        },
+        {
+          "name": "ORDER-ROUTER",
+          "ba": 0.5055860805860806,
+          "vsLAST": {
+            "delta": 0.03626373626373627,
+            "lower": -0.0009384384384384381,
+            "repairs": 56,
+            "harms": 47,
+            "flips": 103
+          },
+          "vsCOUNT": {
+            "delta": -0.04395604395604395,
+            "lower": -0.07510729613733906,
+            "repairs": 47,
+            "harms": 62,
+            "flips": 109
+          },
+          "vsREVERSE": {
+            "delta": 0.023443223443223443,
+            "lower": -0.020753012048192764,
+            "repairs": 75,
+            "harms": 61,
+            "flips": 136
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2017,
+      "hi": 2018,
+      "n": 365,
+      "train": 1440,
+      "coverage": 238,
+      "tokenOrderDiff": 45,
+      "tokenAgeDiff": 104,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.46596711919292566,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.02582824760244115,
+            "lower": -0.07243244973748239,
+            "repairs": 65,
+            "harms": 86,
+            "flips": 151
+          },
+          "vsREVERSE": {
+            "delta": -0.04564702951799726,
+            "lower": -0.09532529082292115,
+            "repairs": 119,
+            "harms": 150,
+            "flips": 269
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.4917953667953668,
+          "vsLAST": {
+            "delta": 0.02582824760244115,
+            "lower": -0.03028584392014519,
+            "repairs": 86,
+            "harms": 65,
+            "flips": 151
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": -0.019818781915556107,
+            "lower": -0.07144395888471719,
+            "repairs": 76,
+            "harms": 86,
+            "flips": 162
+          }
+        },
+        {
+          "name": "EXTREME-ORDER",
+          "ba": 0.5400423464939594,
+          "vsLAST": {
+            "delta": 0.07407522730103373,
+            "lower": 0.0071606884772040524,
+            "repairs": 143,
+            "harms": 95,
+            "flips": 238
+          },
+          "vsCOUNT": {
+            "delta": 0.0482469796985926,
+            "lower": -0.021026271026271026,
+            "repairs": 87,
+            "harms": 60,
+            "flips": 147
+          },
+          "vsREVERSE": {
+            "delta": 0.028428197783036492,
+            "lower": -0.022897966660560546,
+            "repairs": 85,
+            "harms": 68,
+            "flips": 153
+          }
+        },
+        {
+          "name": "EXTREME-REVERSE",
+          "ba": 0.5116141487109229,
+          "vsLAST": {
+            "delta": 0.04564702951799726,
+            "lower": -0.010052503521577674,
+            "repairs": 150,
+            "harms": 119,
+            "flips": 269
+          },
+          "vsCOUNT": {
+            "delta": 0.019818781915556107,
+            "lower": -0.02820827820827821,
+            "repairs": 86,
+            "harms": 76,
+            "flips": 162
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "EXTREME-AGE",
+          "ba": 0.5203792502179599,
+          "vsLAST": {
+            "delta": 0.054412131025034255,
+            "lower": -0.015179084466577258,
+            "repairs": 133,
+            "harms": 94,
+            "flips": 227
+          },
+          "vsCOUNT": {
+            "delta": 0.028583883422593104,
+            "lower": -0.04545454545454546,
+            "repairs": 80,
+            "harms": 62,
+            "flips": 142
+          },
+          "vsREVERSE": {
+            "delta": 0.008765101507036986,
+            "lower": -0.044532041540020266,
+            "repairs": 91,
+            "harms": 83,
+            "flips": 174
+          }
+        },
+        {
+          "name": "EXTREME-AGE-REV",
+          "ba": 0.5214379125669448,
+          "vsLAST": {
+            "delta": 0.055470793374019174,
+            "lower": -0.0010114307731826366,
+            "repairs": 144,
+            "harms": 112,
+            "flips": 256
+          },
+          "vsCOUNT": {
+            "delta": 0.02964254577157803,
+            "lower": -0.017380952380952382,
+            "repairs": 83,
+            "harms": 72,
+            "flips": 155
+          },
+          "vsREVERSE": {
+            "delta": 0.009823763856021921,
+            "lower": -0.006563503829997531,
+            "repairs": 8,
+            "harms": 7,
+            "flips": 15
+          }
+        },
+        {
+          "name": "EXTREME-TIES",
+          "ba": 0.5074884792626728,
+          "vsLAST": {
+            "delta": 0.04152136006974716,
+            "lower": -0.02029283329052145,
+            "repairs": 113,
+            "harms": 74,
+            "flips": 187
+          },
+          "vsCOUNT": {
+            "delta": 0.01569311246730601,
+            "lower": -0.05507769145394008,
+            "repairs": 74,
+            "harms": 56,
+            "flips": 130
+          },
+          "vsREVERSE": {
+            "delta": -0.004125669448250088,
+            "lower": -0.055990652434788096,
+            "repairs": 78,
+            "harms": 70,
+            "flips": 148
+          }
+        },
+        {
+          "name": "EXTREME-COUNT",
+          "ba": 0.4917953667953668,
+          "vsLAST": {
+            "delta": 0.02582824760244115,
+            "lower": -0.03028584392014519,
+            "repairs": 86,
+            "harms": 65,
+            "flips": 151
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": -0.019818781915556107,
+            "lower": -0.07144395888471719,
+            "repairs": 76,
+            "harms": 86,
+            "flips": 162
+          }
+        },
+        {
+          "name": "EXTREME-PREV",
+          "ba": 0.5366639681155809,
+          "vsLAST": {
+            "delta": 0.07069684892265536,
+            "lower": 0.014006493919908325,
+            "repairs": 130,
+            "harms": 83,
+            "flips": 213
+          },
+          "vsCOUNT": {
+            "delta": 0.044868601320214224,
+            "lower": -0.014640474425500372,
+            "repairs": 83,
+            "harms": 57,
+            "flips": 140
+          },
+          "vsREVERSE": {
+            "delta": 0.025049819404658114,
+            "lower": -0.015318290221977619,
+            "repairs": 85,
+            "harms": 69,
+            "flips": 154
+          }
+        },
+        {
+          "name": "ORDER-ROUTER",
+          "ba": 0.4888840453356582,
+          "vsLAST": {
+            "delta": 0.022916926142732594,
+            "lower": -0.031240310077519373,
+            "repairs": 72,
+            "harms": 49,
+            "flips": 121
+          },
+          "vsCOUNT": {
+            "delta": -0.0029113214597085574,
+            "lower": -0.030821917808219176,
+            "repairs": 16,
+            "harms": 14,
+            "flips": 30
+          },
+          "vsREVERSE": {
+            "delta": -0.022730103375264668,
+            "lower": -0.06716394860390412,
+            "repairs": 80,
+            "harms": 88,
+            "flips": 168
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2018,
+      "hi": 2019,
+      "n": 365,
+      "train": 1806,
+      "coverage": 217,
+      "tokenOrderDiff": 57,
+      "tokenAgeDiff": 128,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5563164534150298,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": 0.04284555775815462,
+            "lower": 0.009609609609609604,
+            "repairs": 55,
+            "harms": 40,
+            "flips": 95
+          },
+          "vsREVERSE": {
+            "delta": 0.06609298972787889,
+            "lower": 0.01911067075001501,
+            "repairs": 107,
+            "harms": 83,
+            "flips": 190
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5134708956568751,
+          "vsLAST": {
+            "delta": -0.04284555775815462,
+            "lower": -0.07593984962406015,
+            "repairs": 40,
+            "harms": 55,
+            "flips": 95
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": 0.023247431969724272,
+            "lower": -0.0238997113997114,
+            "repairs": 110,
+            "harms": 101,
+            "flips": 211
+          }
+        },
+        {
+          "name": "EXTREME-ORDER",
+          "ba": 0.4540157385715144,
+          "vsLAST": {
+            "delta": -0.10230071484351536,
+            "lower": -0.15053747297621906,
+            "repairs": 90,
+            "harms": 127,
+            "flips": 217
+          },
+          "vsCOUNT": {
+            "delta": -0.05945515708536073,
+            "lower": -0.11636500754147812,
+            "repairs": 88,
+            "harms": 110,
+            "flips": 198
+          },
+          "vsREVERSE": {
+            "delta": -0.03620772511563645,
+            "lower": -0.07861521817526146,
+            "repairs": 22,
+            "harms": 35,
+            "flips": 57
+          }
+        },
+        {
+          "name": "EXTREME-REVERSE",
+          "ba": 0.49022346368715086,
+          "vsLAST": {
+            "delta": -0.06609298972787889,
+            "lower": -0.11634169826081722,
+            "repairs": 83,
+            "harms": 107,
+            "flips": 190
+          },
+          "vsCOUNT": {
+            "delta": -0.023247431969724272,
+            "lower": -0.07309124767225327,
+            "repairs": 101,
+            "harms": 110,
+            "flips": 211
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "EXTREME-AGE",
+          "ba": 0.46756172283294284,
+          "vsLAST": {
+            "delta": -0.08875473058208687,
+            "lower": -0.1369498556998557,
+            "repairs": 91,
+            "harms": 123,
+            "flips": 214
+          },
+          "vsCOUNT": {
+            "delta": -0.04590917282393224,
+            "lower": -0.09812030075187969,
+            "repairs": 89,
+            "harms": 106,
+            "flips": 195
+          },
+          "vsREVERSE": {
+            "delta": -0.022661740854207964,
+            "lower": -0.07137280807110256,
+            "repairs": 31,
+            "harms": 39,
+            "flips": 70
+          }
+        },
+        {
+          "name": "EXTREME-AGE-REV",
+          "ba": 0.48547786387937764,
+          "vsLAST": {
+            "delta": -0.07083858953565207,
+            "lower": -0.12628401513786267,
+            "repairs": 75,
+            "harms": 101,
+            "flips": 176
+          },
+          "vsCOUNT": {
+            "delta": -0.027993031777497443,
+            "lower": -0.08312297151099893,
+            "repairs": 94,
+            "harms": 105,
+            "flips": 199
+          },
+          "vsREVERSE": {
+            "delta": -0.004745599807773174,
+            "lower": -0.028073819845857415,
+            "repairs": 17,
+            "harms": 19,
+            "flips": 36
+          }
+        },
+        {
+          "name": "EXTREME-TIES",
+          "ba": 0.46955907971406263,
+          "vsLAST": {
+            "delta": -0.08675737370096714,
+            "lower": -0.1344105434193898,
+            "repairs": 47,
+            "harms": 79,
+            "flips": 126
+          },
+          "vsCOUNT": {
+            "delta": -0.04391181594281252,
+            "lower": -0.10092776076382634,
+            "repairs": 63,
+            "harms": 80,
+            "flips": 143
+          },
+          "vsREVERSE": {
+            "delta": -0.020664383973088247,
+            "lower": -0.0724154502312729,
+            "repairs": 51,
+            "harms": 59,
+            "flips": 110
+          }
+        },
+        {
+          "name": "EXTREME-COUNT",
+          "ba": 0.5134708956568751,
+          "vsLAST": {
+            "delta": -0.04284555775815462,
+            "lower": -0.07593984962406015,
+            "repairs": 40,
+            "harms": 55,
+            "flips": 95
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": 0.023247431969724272,
+            "lower": -0.0238997113997114,
+            "repairs": 110,
+            "harms": 101,
+            "flips": 211
+          }
+        },
+        {
+          "name": "EXTREME-PREV",
+          "ba": 0.46218537874692134,
+          "vsLAST": {
+            "delta": -0.09413107466810838,
+            "lower": -0.13701201201201202,
+            "repairs": 66,
+            "harms": 100,
+            "flips": 166
+          },
+          "vsCOUNT": {
+            "delta": -0.05128551690995375,
+            "lower": -0.09682020177756426,
+            "repairs": 86,
+            "harms": 105,
+            "flips": 191
+          },
+          "vsREVERSE": {
+            "delta": -0.02803808494022947,
+            "lower": -0.04721204109835967,
+            "repairs": 9,
+            "harms": 19,
+            "flips": 28
+          }
+        },
+        {
+          "name": "ORDER-ROUTER",
+          "ba": 0.5091457920346008,
+          "vsLAST": {
+            "delta": -0.047170661380428906,
+            "lower": -0.07435558493060146,
+            "repairs": 20,
+            "harms": 37,
+            "flips": 57
+          },
+          "vsCOUNT": {
+            "delta": -0.0043251036222742845,
+            "lower": -0.03790835935623348,
+            "repairs": 18,
+            "harms": 20,
+            "flips": 38
+          },
+          "vsREVERSE": {
+            "delta": 0.01892232834744999,
+            "lower": -0.03849506974506975,
+            "repairs": 94,
+            "harms": 87,
+            "flips": 181
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2019,
+      "hi": 2020,
+      "n": 365,
+      "train": 2171,
+      "coverage": 226,
+      "tokenOrderDiff": 57,
+      "tokenAgeDiff": 117,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.48994771006130544,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.012441399206635423,
+            "lower": -0.07324400648921468,
+            "repairs": 113,
+            "harms": 116,
+            "flips": 229
+          },
+          "vsREVERSE": {
+            "delta": -0.04453660295708619,
+            "lower": -0.09331797235023041,
+            "repairs": 76,
+            "harms": 92,
+            "flips": 168
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5023891092679409,
+          "vsLAST": {
+            "delta": 0.012441399206635423,
+            "lower": -0.05216405216405217,
+            "repairs": 116,
+            "harms": 113,
+            "flips": 229
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": -0.032095203750450774,
+            "lower": -0.0714700666544365,
+            "repairs": 68,
+            "harms": 81,
+            "flips": 149
+          }
+        },
+        {
+          "name": "EXTREME-ORDER",
+          "ba": 0.5201947349441038,
+          "vsLAST": {
+            "delta": 0.030247024882798415,
+            "lower": -0.02355072463768116,
+            "repairs": 75,
+            "harms": 64,
+            "flips": 139
+          },
+          "vsCOUNT": {
+            "delta": 0.017805625676163,
+            "lower": -0.03605956884645409,
+            "repairs": 81,
+            "harms": 73,
+            "flips": 154
+          },
+          "vsREVERSE": {
+            "delta": -0.014289578074287775,
+            "lower": -0.044609270719572866,
+            "repairs": 26,
+            "harms": 31,
+            "flips": 57
+          }
+        },
+        {
+          "name": "EXTREME-REVERSE",
+          "ba": 0.5344843130183916,
+          "vsLAST": {
+            "delta": 0.04453660295708619,
+            "lower": -0.01234756097560976,
+            "repairs": 92,
+            "harms": 76,
+            "flips": 168
+          },
+          "vsCOUNT": {
+            "delta": 0.032095203750450774,
+            "lower": -0.01688884885606197,
+            "repairs": 81,
+            "harms": 68,
+            "flips": 149
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "EXTREME-AGE",
+          "ba": 0.5196988820771727,
+          "vsLAST": {
+            "delta": 0.029751172015867293,
+            "lower": -0.02308223703970685,
+            "repairs": 72,
+            "harms": 61,
+            "flips": 133
+          },
+          "vsCOUNT": {
+            "delta": 0.017309772809231877,
+            "lower": -0.03803041230917177,
+            "repairs": 84,
+            "harms": 76,
+            "flips": 160
+          },
+          "vsREVERSE": {
+            "delta": -0.014785430941218898,
+            "lower": -0.05161290322580645,
+            "repairs": 29,
+            "harms": 34,
+            "flips": 63
+          }
+        },
+        {
+          "name": "EXTREME-AGE-REV",
+          "ba": 0.5326511599951917,
+          "vsLAST": {
+            "delta": 0.042703449933886285,
+            "lower": -0.01486754370156785,
+            "repairs": 95,
+            "harms": 80,
+            "flips": 175
+          },
+          "vsCOUNT": {
+            "delta": 0.030262050727250873,
+            "lower": -0.019859180357465245,
+            "repairs": 78,
+            "harms": 66,
+            "flips": 144
+          },
+          "vsREVERSE": {
+            "delta": -0.0018331530231999026,
+            "lower": -0.018618618618618618,
+            "repairs": 8,
+            "harms": 9,
+            "flips": 17
+          }
+        },
+        {
+          "name": "EXTREME-TIES",
+          "ba": 0.5413060463998076,
+          "vsLAST": {
+            "delta": 0.051358336338502224,
+            "lower": -0.014631764631764632,
+            "repairs": 108,
+            "harms": 89,
+            "flips": 197
+          },
+          "vsCOUNT": {
+            "delta": 0.0389169371318668,
+            "lower": -0.0017436267436267555,
+            "repairs": 74,
+            "harms": 58,
+            "flips": 132
+          },
+          "vsREVERSE": {
+            "delta": 0.006821733381416034,
+            "lower": -0.029004434185749862,
+            "repairs": 47,
+            "harms": 44,
+            "flips": 91
+          }
+        },
+        {
+          "name": "EXTREME-COUNT",
+          "ba": 0.48362182954682054,
+          "vsLAST": {
+            "delta": -0.0063258805144849155,
+            "lower": -0.0689914098636391,
+            "repairs": 99,
+            "harms": 102,
+            "flips": 201
+          },
+          "vsCOUNT": {
+            "delta": -0.018767279721120328,
+            "lower": -0.04194499608834327,
+            "repairs": 11,
+            "harms": 17,
+            "flips": 28
+          },
+          "vsREVERSE": {
+            "delta": -0.0508624834715711,
+            "lower": -0.09879709348476522,
+            "repairs": 75,
+            "harms": 94,
+            "flips": 169
+          }
+        },
+        {
+          "name": "EXTREME-PREV",
+          "ba": 0.5283387426373363,
+          "vsLAST": {
+            "delta": 0.03839103257603077,
+            "lower": -0.016234756097560976,
+            "repairs": 95,
+            "harms": 81,
+            "flips": 176
+          },
+          "vsCOUNT": {
+            "delta": 0.025949633369395354,
+            "lower": -0.028278639259526388,
+            "repairs": 81,
+            "harms": 70,
+            "flips": 151
+          },
+          "vsREVERSE": {
+            "delta": -0.006145570381055416,
+            "lower": -0.02814320898660419,
+            "repairs": 11,
+            "harms": 13,
+            "flips": 24
+          }
+        },
+        {
+          "name": "ORDER-ROUTER",
+          "ba": 0.4804664022118043,
+          "vsLAST": {
+            "delta": -0.009481307849501141,
+            "lower": -0.05365831681384033,
+            "repairs": 59,
+            "harms": 63,
+            "flips": 122
+          },
+          "vsCOUNT": {
+            "delta": -0.021922707056136553,
+            "lower": -0.06476660410486165,
+            "repairs": 50,
+            "harms": 57,
+            "flips": 107
+          },
+          "vsREVERSE": {
+            "delta": -0.054017910806587334,
+            "lower": -0.11052056125857984,
+            "repairs": 112,
+            "harms": 132,
+            "flips": 244
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2020,
+      "hi": 2022,
+      "n": 731,
+      "train": 2536,
+      "coverage": 452,
+      "tokenOrderDiff": 142,
+      "tokenAgeDiff": 256,
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.573618844975629,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": 0.04369444821706128,
+            "lower": 0.010561525495153812,
+            "repairs": 133,
+            "harms": 99,
+            "flips": 232
+          },
+          "vsREVERSE": {
+            "delta": 0.07844779452819653,
+            "lower": 0.03585782752449419,
+            "repairs": 214,
+            "harms": 166,
+            "flips": 380
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5299243967585676,
+          "vsLAST": {
+            "delta": -0.04369444821706128,
+            "lower": -0.07870843989769821,
+            "repairs": 99,
+            "harms": 133,
+            "flips": 232
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": 0.03475334631113526,
+            "lower": -0.0016543621139821774,
+            "repairs": 188,
+            "harms": 174,
+            "flips": 362
+          }
+        },
+        {
+          "name": "EXTREME-ORDER",
+          "ba": 0.4696153439872033,
+          "vsLAST": {
+            "delta": -0.10400350098842562,
+            "lower": -0.1492459815784721,
+            "repairs": 193,
+            "harms": 259,
+            "flips": 452
+          },
+          "vsCOUNT": {
+            "delta": -0.060309052771364335,
+            "lower": -0.09771971031513016,
+            "repairs": 168,
+            "harms": 200,
+            "flips": 368
+          },
+          "vsREVERSE": {
+            "delta": -0.025555706460229075,
+            "lower": -0.0551858391054371,
+            "repairs": 62,
+            "harms": 80,
+            "flips": 142
+          }
+        },
+        {
+          "name": "EXTREME-REVERSE",
+          "ba": 0.49517105044743237,
+          "vsLAST": {
+            "delta": -0.07844779452819653,
+            "lower": -0.12110198061525496,
+            "repairs": 166,
+            "harms": 214,
+            "flips": 380
+          },
+          "vsCOUNT": {
+            "delta": -0.03475334631113526,
+            "lower": -0.07221751497912002,
+            "repairs": 174,
+            "harms": 188,
+            "flips": 362
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "EXTREME-AGE",
+          "ba": 0.47013596511083944,
+          "vsLAST": {
+            "delta": -0.10348287986478943,
+            "lower": -0.14944539762807776,
+            "repairs": 197,
+            "harms": 262,
+            "flips": 459
+          },
+          "vsCOUNT": {
+            "delta": -0.05978843164772814,
+            "lower": -0.09707172342621259,
+            "repairs": 172,
+            "harms": 203,
+            "flips": 375
+          },
+          "vsREVERSE": {
+            "delta": -0.025035085336592874,
+            "lower": -0.05372630054751957,
+            "repairs": 66,
+            "harms": 83,
+            "flips": 149
+          }
+        },
+        {
+          "name": "EXTREME-AGE-REV",
+          "ba": 0.5195270647531954,
+          "vsLAST": {
+            "delta": -0.054091780222433494,
+            "lower": -0.08825659830684957,
+            "repairs": 112,
+            "harms": 133,
+            "flips": 245
+          },
+          "vsCOUNT": {
+            "delta": -0.010397332005372212,
+            "lower": -0.04133391469310324,
+            "repairs": 146,
+            "harms": 133,
+            "flips": 279
+          },
+          "vsREVERSE": {
+            "delta": 0.02435601430576305,
+            "lower": 0.003656479236018015,
+            "repairs": 87,
+            "harms": 60,
+            "flips": 147
+          }
+        },
+        {
+          "name": "EXTREME-TIES",
+          "ba": 0.49609156895589057,
+          "vsLAST": {
+            "delta": -0.07752727601973833,
+            "lower": -0.11813658977838082,
+            "repairs": 157,
+            "harms": 207,
+            "flips": 364
+          },
+          "vsCOUNT": {
+            "delta": -0.03383282780267705,
+            "lower": -0.06426877944839592,
+            "repairs": 126,
+            "harms": 142,
+            "flips": 268
+          },
+          "vsREVERSE": {
+            "delta": 0.0009205185084582082,
+            "lower": -0.03317191100935396,
+            "repairs": 99,
+            "harms": 101,
+            "flips": 200
+          }
+        },
+        {
+          "name": "EXTREME-COUNT",
+          "ba": 0.5393898924049678,
+          "vsLAST": {
+            "delta": -0.03422895257066111,
+            "lower": -0.07512574131071241,
+            "repairs": 140,
+            "harms": 161,
+            "flips": 301
+          },
+          "vsCOUNT": {
+            "delta": 0.009465495646400167,
+            "lower": -0.007609516616314205,
+            "repairs": 41,
+            "harms": 28,
+            "flips": 69
+          },
+          "vsREVERSE": {
+            "delta": 0.04421884195753542,
+            "lower": 0.0006935021860394984,
+            "repairs": 215,
+            "harms": 188,
+            "flips": 403
+          }
+        },
+        {
+          "name": "EXTREME-PREV",
+          "ba": 0.48891982434696,
+          "vsLAST": {
+            "delta": -0.08469902062866888,
+            "lower": -0.12657600864553314,
+            "repairs": 149,
+            "harms": 201,
+            "flips": 350
+          },
+          "vsCOUNT": {
+            "delta": -0.041004572411607584,
+            "lower": -0.08069053708439898,
+            "repairs": 168,
+            "harms": 186,
+            "flips": 354
+          },
+          "vsREVERSE": {
+            "delta": -0.006251226100472331,
+            "lower": -0.02184722410853064,
+            "repairs": 29,
+            "harms": 33,
+            "flips": 62
+          }
+        },
+        {
+          "name": "ORDER-ROUTER",
+          "ba": 0.5456712994401436,
+          "vsLAST": {
+            "delta": -0.027947545535485233,
+            "lower": -0.056566616868124406,
+            "repairs": 71,
+            "harms": 87,
+            "flips": 158
+          },
+          "vsCOUNT": {
+            "delta": 0.015746902681576046,
+            "lower": -0.0012653568306262367,
+            "repairs": 46,
+            "harms": 28,
+            "flips": 74
+          },
+          "vsREVERSE": {
+            "delta": 0.0505002489927113,
+            "lower": 0.013984770036636687,
+            "repairs": 177,
+            "harms": 145,
+            "flips": 322
+          }
+        }
+      ]
+    }
+  ]
+}
