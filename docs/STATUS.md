@@ -5268,3 +5268,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Excursions ordonnées des clôtures J1
 
 - [60 scores](../results/experiments/20261229_d1_ordered_excursion_extrema/REPORT.md), 12/12 BA parent exactes, 19 683 fixtures,116 préfixes/deux replays exacts. E 2020–21 54,346 vsLAST57,362 (123R123D,b−5,898),65/731 états distincts NET,517 ROT,343 LAG. E-REVERSE=E ; AGE 113 fins anciennes/618 récentes. E-ABS2019 56,039 (97R73D,b+1,145 LAST) mais −2,413 vs LAG, récent49,368. Aucun gain transporté/60%. **615 lots,34 870 évaluations (209 H1,406 autres),4 881 rapports lus,3 493 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Transport H1 des excursions ordonnées
+
+- [20 scores](../results/experiments/20261229_h1_ordered_excursion_extrema/REPORT.md),4/4 BA parent,16 SHA/19 683 fixtures/364 préfixes/deux replays exacts. E, NET, AGE, E-LAG7, E-REVERSE, E-ABS exact LAST54,954/57,019 sur 2670 origines malgré102/111 états E vsNET,953/945 ROT. E+NET54,839/57,258 (4R6D/7R4D,b−.471/−.142). Aucun transport ni 60%. **616 lots,34 890 évaluations (210 H1,406 autres),4 881 rapports lus,3 493 restant.** Réserve fermée.
