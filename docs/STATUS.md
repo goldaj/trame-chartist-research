@@ -4980,3 +4980,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Retour causal du label et pondération des épisodes J1
 
 - [72 scores](../results/experiments/20261229_d1_online_episode_mass/REPORT.md),4 180 fixtures/116 préfixes/84 mutations,2 557 mises à jour après réponse (1 190 épisodes déjà partagés), deux replays. Même historique initial incluant CAL pour tous. FULL-ONLINE-EPISODE57,337 vsLAST57,362 (2R2D,b.−.279) et STATIC-EPISODE57,463 (2R1D,b.0). NORMALIZED=EPISODE 12/12 paires, SHRINK=ORIGIN sauf3 bascules. LAST online 2018 gain vs static mais inférieur à épisode, autres fenêtres pas de transport. **562 lots,28 438 évaluations (194 H1,368 autres),4 481 rapports lus,3 893 restant.** Réserve fermée.
+
+- [Lecture historique 124](../research/glass_ceiling/historical_report_inventory_20261228/batch_124.md) : 20/20 SHA et tailles ; 4 501 rapports lus, 3 873 restant. Marginale vs mode joint, invariance de base, budget pondéré et exemples résolus, couverture des replis et classement apparié. **562 lots, 28 438 évaluations inchangés.** Réserve fermée.
