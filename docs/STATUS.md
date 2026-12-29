@@ -4946,3 +4946,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Position relative et dispersion des pairs
 
 - [80 scores + 8 oracles](../results/experiments/20261229_world_peer_gap_span/REPORT.md),16 SHA,626 fixtures/184 préfixes, deux replays. Aucun code médian ni égalité de dispersion sur TEST ; LAST-RANK/GAP mêmes BA et R/D huit fenêtres. BTC récent GAP-SPAN54,874 vsLAST57,362 (83R111D,b.−5,128), contre SPAN +.999 pp borne−.965 ; désynchronisation change557/731 codes. ETH PEER-SIGN déjà vu, pas transport. **555 lots,28 006 évaluations (192 H1,363 autres),4 421 rapports lus,3 953 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Inversion d'âge local vs conjoint H1
+
+- [20 scores + 4 oracles](../results/experiments/20261229_h1_local_age_inversion/REPORT.md),16 SHA,1 297 fixtures/364 préfixes, deux replays. 228/197 inversions sur1 335, rotation183/183 et 358/345 codes changés ; huit variantes mémoire zéro bascule, exactement LAST54,954/57,019. Oracle masque62,876/63,574 vs rotation60,560/62,701, budgets distincts. COUNT4R0D puis1R1D, pas transport. **556 lots,28 030 évaluations (193 H1,363 autres),4 421 rapports lus,3 953 restant.** Réserve fermée.
