@@ -5504,3 +5504,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Attribution de TRANS H1
 
 - [Contrôle par état](../results/experiments/20261230_h1_trans_state_attribution/REPORT.md), 4/4 BA parent,16 SHA/364 préfixes/deux reprises identiques. Les 9R/0D récents proviennent du seul état alternance stricte dernier signe0, TRAIN15/14, sens d'ajustement inverse entre moitiés : CAL14R19D, ancien5R7D, récent9R0D. 21/2670 origines MONITOR ; code8 absent TRAIN, lissage seul. LAST ajusté inverse brut sur2670/2670. Audit sans score ni lot ajouté. **649 lots,43 347 évaluations/rejeux,5 261 rapports historiques relus,3 113 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Support TRAIN des dissidences J1
+
+- [Diagnostic par classe](../results/experiments/20261230_d1_repair_state_support/REPORT.md), 270/270 BA et six partitions de capacité parent, deux reprises identiques/26 825 fixtures/116 préfixes. Récent : même ≥50 exemples TRAIN de chaque classe ou ≥100 total, 315/315 réparations possibles (295 minoritaires) et 413/416 bonnes décisions exposées, contre 414/416 sans filtre. Oracle 100 % rétrospectif ; seuil de support seul non discriminant. Aucun score/lot supplémentaire. **649 lots,43 347 évaluations/rejeux,5 261 rapports historiques relus,3 113 restant.** Réserve fermée.
