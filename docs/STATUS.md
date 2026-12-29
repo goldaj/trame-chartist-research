@@ -4860,3 +4860,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Route donneurs par désaccord monde
 
 - [64 scores et 8 oracles](../results/experiments/20261229_world_donor_disagreement_route/REPORT.md), deux replays,16 SHA,9 fixtures/184 préfixes. BTC récent CONTEXT53,939 vsLAST57,362 (122R143D,borne−6,872), FIXED53,164 et PEERS55,199, LAG54,852, REVERSE56,954 non retenu. XRP2019 58,235 vs58,100 borne−2,359 puis récent56,008 vs56,684. LTC repli exact LAST. Oracle trois donneurs85,046–93,763 %, non prédictif. **538 lots,26 872 évaluations (187 H1,351 autres),4 241 rapports lus,4 133 restant.** Réserve fermée.
+
+- [Lecture historique 112](../research/glass_ceiling/historical_report_inventory_20261228/batch_112.md) : 20/20 SHA et tailles ; 4 261 rapports lus, 4 113 restant. Piste support conjoint Mahalanobis TRAIN vs marges ; modal token peut diverger du signe marginal ; taux réel/compensation certifiés71/250 vs34 indépendantes, horloge à qualifier. **538 lots,26 872 évaluations inchangés.** Réserve fermée.
