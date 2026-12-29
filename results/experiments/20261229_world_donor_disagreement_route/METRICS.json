@@ -1,0 +1,2178 @@
+{
+  "fixtures": 9,
+  "hashes": [
+    [
+      "bbbdafc4ed9c907508658897f0a8952d5a0ded98b2d6b5acd8b79ba49db981fe",
+      "ab042e9d8c852655ec208635db78b672100a3f78df446b8f7de083bac519d9ef",
+      "edaff15361d551c68b0d8b2cea1c60aff6605579378dab01f6456ded3a3c1cee",
+      "ff873b907b8c4d0866bbef1d04482c42eb9f1b55ee03a40b7bb642bca59bbafd"
+    ],
+    [
+      "2aa1f38e2566710a5e97f59df331fd7b1f00d55f59c422cc933b274abe3261e4",
+      "f4ada6dd9ca7b847d8b04ce91bb732572aef10b8bd14974fd3264ca7622488f2",
+      "08e90be96bc438f634979f93f6276078189d080108ab60b11a75519d65cb7014",
+      "7fd57a7236dda65f3d269c718cccd1158f97e48cf2b05efa5468e3c4aa77460c"
+    ],
+    [
+      "949b87768ec6823974f9eb16620488af3ecf25da7cf162ddf44db45ce0acb8b8",
+      "2dfe2c5fe5d91fce673348b5aba060e7c98749866103ab199003ca9c969cc6a2",
+      "a755baeda64476820f8197e69e46f7990bdda4008a48adbc825ac448305dbe56",
+      "ddb9fbfea386da265e129537ff7a6f9449321ac9e0a30dae44d2bde49569ffab"
+    ],
+    [
+      "e303e15323f565abdec36a3fed076f48fdb878e30498360d81b31a06f5d3f011",
+      "00f6e86a6daec6e3677dc9d2a682f9dbbf644615b71e16551bf431c4d6510c38",
+      "ce5bcd7e1f80b2dbc7567999f099527734331ea5995601e66899a89e43f28166",
+      "92c38c83d7b7cab7a5ef95d1efaa606298165d5192efdfc642e52782b570a951"
+    ]
+  ],
+  "prefix": 184,
+  "trim": [
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2018
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2019
+    },
+    {
+      "asset": "LTC",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2021
+    }
+  ],
+  "windows": [
+    {
+      "asset": "BTC",
+      "baseTrain": 148,
+      "cal": 184,
+      "fixedid": 1,
+      "hi": 2020,
+      "lagCounts": [
+        146,
+        101,
+        118,
+        0
+      ],
+      "lo": 2019,
+      "n": 365,
+      "oracle": 0.9262080778939776,
+      "results": [
+        {
+          "ba": 0.5100522899386946,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": 0.05667748527467244,
+            "harms": 47,
+            "lower": 0.0020574277647624206,
+            "repairs": 68
+          },
+          "vsFIXED": {
+            "delta": 0.013974035340786152,
+            "harms": 80,
+            "lower": -0.04060572754472737,
+            "repairs": 86
+          },
+          "vsLAG": {
+            "delta": -0.009631566294025725,
+            "harms": 42,
+            "lower": -0.0383278946096205,
+            "repairs": 39
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.45337480466402214,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsFIXED": {
+            "delta": -0.042703449933886285,
+            "harms": 98,
+            "lower": -0.08865476628634524,
+            "repairs": 83
+          },
+          "vsLAG": {
+            "delta": -0.06630905156869815,
+            "harms": 81,
+            "lower": -0.12888463175819498,
+            "repairs": 57
+          },
+          "vsLAST": {
+            "delta": -0.05667748527467244,
+            "harms": 68,
+            "lower": -0.11121845187779253,
+            "repairs": 47
+          }
+        },
+        {
+          "ba": 0.5241765837240053,
+          "name": "OWN",
+          "vsCOUNT": {
+            "delta": 0.07080177905998317,
+            "harms": 63,
+            "lower": 0.011186186186186185,
+            "repairs": 89
+          },
+          "vsFIXED": {
+            "delta": 0.028098329126096885,
+            "harms": 69,
+            "lower": -0.010206859009254221,
+            "repairs": 80
+          },
+          "vsLAG": {
+            "delta": 0.004492727491285009,
+            "harms": 72,
+            "lower": -0.062454960365121305,
+            "repairs": 74
+          },
+          "vsLAST": {
+            "delta": 0.014124293785310734,
+            "harms": 61,
+            "lower": -0.04555052790346908,
+            "repairs": 66
+          }
+        },
+        {
+          "ba": 0.5215170092559201,
+          "name": "PEERS",
+          "vsCOUNT": {
+            "delta": 0.06814220459189807,
+            "harms": 76,
+            "lower": 0.00708361082521039,
+            "repairs": 101
+          },
+          "vsFIXED": {
+            "delta": 0.02543875465801178,
+            "harms": 58,
+            "lower": -0.02476259165765116,
+            "repairs": 68
+          },
+          "vsLAG": {
+            "delta": 0.0018331530231999026,
+            "harms": 85,
+            "lower": -0.060405006920623464,
+            "repairs": 86
+          },
+          "vsLAST": {
+            "delta": 0.011464719317225628,
+            "harms": 69,
+            "lower": -0.04586466165413534,
+            "repairs": 73
+          }
+        },
+        {
+          "ba": 0.4960782545979084,
+          "name": "FIXED",
+          "vsCOUNT": {
+            "delta": 0.042703449933886285,
+            "harms": 83,
+            "lower": -0.010883924818351048,
+            "repairs": 98
+          },
+          "vsFIXED": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": -0.023605601634811877,
+            "harms": 89,
+            "lower": -0.09509803921568627,
+            "repairs": 80
+          },
+          "vsLAST": {
+            "delta": -0.013974035340786152,
+            "harms": 86,
+            "lower": -0.07597640970090871,
+            "repairs": 80
+          }
+        },
+        {
+          "ba": 0.5004207236446688,
+          "name": "CONTEXT",
+          "vsCOUNT": {
+            "delta": 0.04704591898064671,
+            "harms": 76,
+            "lower": 0.0003761208401035082,
+            "repairs": 94
+          },
+          "vsFIXED": {
+            "delta": 0.0043424690467604235,
+            "harms": 51,
+            "lower": -0.038108563519287486,
+            "repairs": 54
+          },
+          "vsLAG": {
+            "delta": -0.01926313258805145,
+            "harms": 77,
+            "lower": -0.07109389079113354,
+            "repairs": 71
+          },
+          "vsLAST": {
+            "delta": -0.009631566294025725,
+            "harms": 67,
+            "lower": -0.04838022165387894,
+            "repairs": 64
+          }
+        },
+        {
+          "ba": 0.5196838562327203,
+          "name": "CONTEXT-LAG",
+          "vsCOUNT": {
+            "delta": 0.06630905156869815,
+            "harms": 57,
+            "lower": 0.006324244475903244,
+            "repairs": 81
+          },
+          "vsFIXED": {
+            "delta": 0.023605601634811877,
+            "harms": 80,
+            "lower": -0.040655598126862494,
+            "repairs": 89
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0.009631566294025725,
+            "harms": 39,
+            "lower": -0.0242986724334715,
+            "repairs": 42
+          }
+        },
+        {
+          "ba": 0.5487738910926794,
+          "name": "CONTEXT-REVERSE",
+          "vsCOUNT": {
+            "delta": 0.0953990864286573,
+            "harms": 65,
+            "lower": 0.03303649271391207,
+            "repairs": 100
+          },
+          "vsFIXED": {
+            "delta": 0.052695636494771006,
+            "harms": 57,
+            "lower": -0.0060975609756097615,
+            "repairs": 77
+          },
+          "vsLAG": {
+            "delta": 0.029090034859959125,
+            "harms": 64,
+            "lower": -0.018777925371331966,
+            "repairs": 75
+          },
+          "vsLAST": {
+            "delta": 0.038721601153984854,
+            "harms": 43,
+            "lower": -0.016654641654641655,
+            "repairs": 57
+          }
+        }
+      ],
+      "route": [
+        -1,
+        1,
+        0,
+        -1,
+        -1,
+        1,
+        0,
+        -1
+      ],
+      "routeCounts": [
+        117,
+        101,
+        147,
+        0
+      ]
+    },
+    {
+      "asset": "BTC",
+      "baseTrain": 148,
+      "cal": 184,
+      "fixedid": 1,
+      "hi": 2022,
+      "lagCounts": [
+        252,
+        247,
+        232,
+        0
+      ],
+      "lo": 2020,
+      "n": 731,
+      "oracle": 0.9084121810252463,
+      "results": [
+        {
+          "ba": 0.573618844975629,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": 0.04418488840599393,
+            "harms": 120,
+            "lower": 0.0023723588239717274,
+            "repairs": 154
+          },
+          "vsFIXED": {
+            "delta": 0.041977907555797,
+            "harms": 138,
+            "lower": -0.0020516889594196326,
+            "repairs": 172
+          },
+          "vsLAG": {
+            "delta": 0.02509544720599997,
+            "harms": 77,
+            "lower": -0.0039939370973853736,
+            "repairs": 96
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.529433956569635,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsFIXED": {
+            "delta": -0.002206980850196931,
+            "harms": 171,
+            "lower": -0.042608920766899656,
+            "repairs": 171
+          },
+          "vsLAG": {
+            "delta": -0.019089441199993964,
+            "harms": 175,
+            "lower": -0.06680560818491853,
+            "repairs": 160
+          },
+          "vsLAST": {
+            "delta": -0.04418488840599393,
+            "harms": 154,
+            "lower": -0.08727784026996625,
+            "repairs": 120
+          }
+        },
+        {
+          "ba": 0.527102479363786,
+          "name": "OWN",
+          "vsCOUNT": {
+            "delta": -0.0023314772058490654,
+            "harms": 174,
+            "lower": -0.04376614987080103,
+            "repairs": 178
+          },
+          "vsFIXED": {
+            "delta": -0.004538458056045996,
+            "harms": 164,
+            "lower": -0.04584750245598126,
+            "repairs": 168
+          },
+          "vsLAG": {
+            "delta": -0.021420918405843026,
+            "harms": 152,
+            "lower": -0.060327359510086456,
+            "repairs": 141
+          },
+          "vsLAST": {
+            "delta": -0.046516365611843004,
+            "harms": 135,
+            "lower": -0.08307975292942138,
+            "repairs": 105
+          }
+        },
+        {
+          "ba": 0.551986660026861,
+          "name": "PEERS",
+          "vsCOUNT": {
+            "delta": 0.02255270345722607,
+            "harms": 150,
+            "lower": -0.01968772487407052,
+            "repairs": 166
+          },
+          "vsFIXED": {
+            "delta": 0.02034572260702914,
+            "harms": 121,
+            "lower": -0.013116308470290772,
+            "repairs": 137
+          },
+          "vsLAG": {
+            "delta": 0.003463262257232107,
+            "harms": 156,
+            "lower": -0.043058209724876395,
+            "repairs": 157
+          },
+          "vsLAST": {
+            "delta": -0.021632184948767865,
+            "harms": 141,
+            "lower": -0.06062411217522797,
+            "repairs": 123
+          }
+        },
+        {
+          "ba": 0.5316409374198319,
+          "name": "FIXED",
+          "vsCOUNT": {
+            "delta": 0.002206980850196931,
+            "harms": 171,
+            "lower": -0.039796181630546955,
+            "repairs": 171
+          },
+          "vsFIXED": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": -0.016882460349797034,
+            "harms": 174,
+            "lower": -0.0617007672634271,
+            "repairs": 159
+          },
+          "vsLAST": {
+            "delta": -0.041977907555797,
+            "harms": 172,
+            "lower": -0.08618651851182679,
+            "repairs": 138
+          }
+        },
+        {
+          "ba": 0.5393898924049678,
+          "name": "CONTEXT",
+          "vsCOUNT": {
+            "delta": 0.009955935835332816,
+            "harms": 161,
+            "lower": -0.033580275055087,
+            "repairs": 174
+          },
+          "vsFIXED": {
+            "delta": 0.007748954985135885,
+            "harms": 92,
+            "lower": -0.017350361197110427,
+            "repairs": 105
+          },
+          "vsLAG": {
+            "delta": -0.009133505364661149,
+            "harms": 152,
+            "lower": -0.04891246684350133,
+            "repairs": 150
+          },
+          "vsLAST": {
+            "delta": -0.03422895257066111,
+            "harms": 143,
+            "lower": -0.06871540227126119,
+            "repairs": 122
+          }
+        },
+        {
+          "ba": 0.5485233977696289,
+          "name": "CONTEXT-LAG",
+          "vsCOUNT": {
+            "delta": 0.019089441199993964,
+            "harms": 160,
+            "lower": -0.0294571368370357,
+            "repairs": 175
+          },
+          "vsFIXED": {
+            "delta": 0.016882460349797034,
+            "harms": 159,
+            "lower": -0.026001291989664083,
+            "repairs": 174
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.02509544720599997,
+            "harms": 96,
+            "lower": -0.05587855297157623,
+            "repairs": 77
+          }
+        },
+        {
+          "ba": 0.56954441879065,
+          "name": "CONTEXT-REVERSE",
+          "vsCOUNT": {
+            "delta": 0.040110462221014984,
+            "harms": 141,
+            "lower": 0.0040217505912123995,
+            "repairs": 170
+          },
+          "vsFIXED": {
+            "delta": 0.03790348137081805,
+            "harms": 91,
+            "lower": 0.00595793142455325,
+            "repairs": 120
+          },
+          "vsLAG": {
+            "delta": 0.021021021021021023,
+            "harms": 128,
+            "lower": -0.017721518987341773,
+            "repairs": 142
+          },
+          "vsLAST": {
+            "delta": -0.004074426184978948,
+            "harms": 98,
+            "lower": -0.0394351638070231,
+            "repairs": 93
+          }
+        }
+      ],
+      "route": [
+        -1,
+        1,
+        0,
+        -1,
+        -1,
+        1,
+        0,
+        -1
+      ],
+      "routeCounts": [
+        222,
+        221,
+        288,
+        0
+      ]
+    },
+    {
+      "asset": "ETH",
+      "baseTrain": 148,
+      "cal": 184,
+      "fixedid": -1,
+      "hi": 2020,
+      "lagCounts": [
+        266,
+        22,
+        77,
+        0
+      ],
+      "lo": 2019,
+      "n": 365,
+      "oracle": 0.8685215247715248,
+      "results": [
+        {
+          "ba": 0.5651004088504088,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": 0.04605579605579605,
+            "harms": 29,
+            "lower": -0.002703839452021871,
+            "repairs": 47
+          },
+          "vsFIXED": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0.05454846079846079,
+            "harms": 32,
+            "lower": 0.02528919146885167,
+            "repairs": 49
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5190446127946128,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsFIXED": {
+            "delta": -0.04605579605579605,
+            "harms": 47,
+            "lower": -0.09640581800697198,
+            "repairs": 29
+          },
+          "vsLAG": {
+            "delta": 0.008492664742664746,
+            "harms": 69,
+            "lower": -0.040486805639233625,
+            "repairs": 68
+          },
+          "vsLAST": {
+            "delta": -0.04605579605579605,
+            "harms": 47,
+            "lower": -0.09640581800697198,
+            "repairs": 29
+          }
+        },
+        {
+          "ba": 0.5201268638768639,
+          "name": "OWN",
+          "vsCOUNT": {
+            "delta": 0.0010822510822510803,
+            "harms": 63,
+            "lower": -0.049467893217893216,
+            "repairs": 64
+          },
+          "vsFIXED": {
+            "delta": -0.04497354497354497,
+            "harms": 69,
+            "lower": -0.09121784808597996,
+            "repairs": 52
+          },
+          "vsLAG": {
+            "delta": 0.00957491582491582,
+            "harms": 77,
+            "lower": -0.035772211209226884,
+            "repairs": 77
+          },
+          "vsLAST": {
+            "delta": -0.04497354497354497,
+            "harms": 69,
+            "lower": -0.09121784808597996,
+            "repairs": 52
+          }
+        },
+        {
+          "ba": 0.5000601250601251,
+          "name": "PEERS",
+          "vsCOUNT": {
+            "delta": -0.018984487734487743,
+            "harms": 96,
+            "lower": -0.08921017645636935,
+            "repairs": 92
+          },
+          "vsFIXED": {
+            "delta": -0.06504028379028379,
+            "harms": 88,
+            "lower": -0.11640355652331699,
+            "repairs": 66
+          },
+          "vsLAG": {
+            "delta": -0.01049182299182299,
+            "harms": 76,
+            "lower": -0.06713631984585743,
+            "repairs": 71
+          },
+          "vsLAST": {
+            "delta": -0.06504028379028379,
+            "harms": 88,
+            "lower": -0.11640355652331699,
+            "repairs": 66
+          }
+        },
+        {
+          "ba": 0.5651004088504088,
+          "name": "FIXED",
+          "vsCOUNT": {
+            "delta": 0.04605579605579605,
+            "harms": 29,
+            "lower": -0.002703839452021871,
+            "repairs": 47
+          },
+          "vsFIXED": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0.05454846079846079,
+            "harms": 32,
+            "lower": 0.02528919146885167,
+            "repairs": 49
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5426887926887927,
+          "name": "CONTEXT",
+          "vsCOUNT": {
+            "delta": 0.023644179894179884,
+            "harms": 70,
+            "lower": -0.039269944958567726,
+            "repairs": 83
+          },
+          "vsFIXED": {
+            "delta": -0.02241161616161616,
+            "harms": 47,
+            "lower": -0.05444947209653092,
+            "repairs": 42
+          },
+          "vsLAG": {
+            "delta": 0.03213684463684464,
+            "harms": 42,
+            "lower": -0.019104737854737854,
+            "repairs": 54
+          },
+          "vsLAST": {
+            "delta": -0.02241161616161616,
+            "harms": 47,
+            "lower": -0.05444947209653092,
+            "repairs": 42
+          }
+        },
+        {
+          "ba": 0.510551948051948,
+          "name": "CONTEXT-LAG",
+          "vsCOUNT": {
+            "delta": -0.008492664742664746,
+            "harms": 68,
+            "lower": -0.05841065188576938,
+            "repairs": 69
+          },
+          "vsFIXED": {
+            "delta": -0.05454846079846079,
+            "harms": 49,
+            "lower": -0.08339340421697604,
+            "repairs": 32
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.05454846079846079,
+            "harms": 49,
+            "lower": -0.08339340421697604,
+            "repairs": 32
+          }
+        },
+        {
+          "ba": 0.5527597402597402,
+          "name": "CONTEXT-REVERSE",
+          "vsCOUNT": {
+            "delta": 0.03371512746512746,
+            "harms": 34,
+            "lower": -0.01480302666346385,
+            "repairs": 48
+          },
+          "vsFIXED": {
+            "delta": -0.012340668590668593,
+            "harms": 9,
+            "lower": -0.02205308352849336,
+            "repairs": 5
+          },
+          "vsLAG": {
+            "delta": 0.04220779220779221,
+            "harms": 37,
+            "lower": 0.015557359307359311,
+            "repairs": 50
+          },
+          "vsLAST": {
+            "delta": -0.012340668590668593,
+            "harms": 9,
+            "lower": -0.02205308352849336,
+            "repairs": 5
+          }
+        }
+      ],
+      "route": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        0
+      ],
+      "routeCounts": [
+        262,
+        61,
+        42,
+        0
+      ]
+    },
+    {
+      "asset": "ETH",
+      "baseTrain": 148,
+      "cal": 184,
+      "fixedid": -1,
+      "hi": 2022,
+      "lagCounts": [
+        553,
+        45,
+        133,
+        0
+      ],
+      "lo": 2020,
+      "n": 731,
+      "oracle": 0.8622313962104371,
+      "results": [
+        {
+          "ba": 0.5527075866866277,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": 0.041022093181508866,
+            "harms": 100,
+            "lower": 0.006430466085638499,
+            "repairs": 121
+          },
+          "vsFIXED": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0.010940737044261975,
+            "harms": 55,
+            "lower": -0.008520365752285944,
+            "repairs": 76
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5116854935051187,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsFIXED": {
+            "delta": -0.041022093181508866,
+            "harms": 121,
+            "lower": -0.0782089938629753,
+            "repairs": 100
+          },
+          "vsLAG": {
+            "delta": -0.030081356137246912,
+            "harms": 150,
+            "lower": -0.06963799816593756,
+            "repairs": 150
+          },
+          "vsLAST": {
+            "delta": -0.041022093181508866,
+            "harms": 121,
+            "lower": -0.0782089938629753,
+            "repairs": 100
+          }
+        },
+        {
+          "ba": 0.5491199020097083,
+          "name": "OWN",
+          "vsCOUNT": {
+            "delta": 0.03743440850458951,
+            "harms": 144,
+            "lower": 0.004391562195030403,
+            "repairs": 165
+          },
+          "vsFIXED": {
+            "delta": -0.0035876846769193546,
+            "harms": 111,
+            "lower": -0.036571207430340556,
+            "repairs": 111
+          },
+          "vsLAG": {
+            "delta": 0.0073530523673426135,
+            "harms": 134,
+            "lower": -0.02730177171071739,
+            "repairs": 155
+          },
+          "vsLAST": {
+            "delta": -0.0035876846769193546,
+            "harms": 111,
+            "lower": -0.036571207430340556,
+            "repairs": 111
+          }
+        },
+        {
+          "ba": 0.544961363395787,
+          "name": "PEERS",
+          "vsCOUNT": {
+            "delta": 0.03327586989066825,
+            "harms": 176,
+            "lower": -0.004507857733664189,
+            "repairs": 187
+          },
+          "vsFIXED": {
+            "delta": -0.007746223290840629,
+            "harms": 143,
+            "lower": -0.03941355101549933,
+            "repairs": 133
+          },
+          "vsLAG": {
+            "delta": 0.003194513753421342,
+            "harms": 135,
+            "lower": -0.0331922811440233,
+            "repairs": 146
+          },
+          "vsLAST": {
+            "delta": -0.007746223290840629,
+            "harms": 143,
+            "lower": -0.03941355101549933,
+            "repairs": 133
+          }
+        },
+        {
+          "ba": 0.5527075866866277,
+          "name": "FIXED",
+          "vsCOUNT": {
+            "delta": 0.041022093181508866,
+            "harms": 100,
+            "lower": 0.006430466085638499,
+            "repairs": 121
+          },
+          "vsFIXED": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0.010940737044261975,
+            "harms": 55,
+            "lower": -0.008520365752285944,
+            "repairs": 76
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5504695368144081,
+          "name": "CONTEXT",
+          "vsCOUNT": {
+            "delta": 0.03878404330928942,
+            "harms": 157,
+            "lower": 0.00629356941746842,
+            "repairs": 162
+          },
+          "vsFIXED": {
+            "delta": -0.0022380498722194553,
+            "harms": 80,
+            "lower": -0.023749322737944736,
+            "repairs": 64
+          },
+          "vsLAG": {
+            "delta": 0.008702687172042523,
+            "harms": 73,
+            "lower": -0.018630803130461213,
+            "repairs": 78
+          },
+          "vsLAST": {
+            "delta": -0.0022380498722194553,
+            "harms": 80,
+            "lower": -0.023749322737944736,
+            "repairs": 64
+          }
+        },
+        {
+          "ba": 0.5417668496423657,
+          "name": "CONTEXT-LAG",
+          "vsCOUNT": {
+            "delta": 0.030081356137246912,
+            "harms": 150,
+            "lower": -0.003880149021855517,
+            "repairs": 150
+          },
+          "vsFIXED": {
+            "delta": -0.010940737044261975,
+            "harms": 76,
+            "lower": -0.030013307323564553,
+            "repairs": 55
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.010940737044261975,
+            "harms": 76,
+            "lower": -0.030013307323564553,
+            "repairs": 55
+          }
+        },
+        {
+          "ba": 0.5531158795687218,
+          "name": "CONTEXT-REVERSE",
+          "vsCOUNT": {
+            "delta": 0.041430386063602956,
+            "harms": 110,
+            "lower": 0.006791292713360084,
+            "repairs": 128
+          },
+          "vsFIXED": {
+            "delta": 0.0004082928820940898,
+            "harms": 18,
+            "lower": -0.012335078375597651,
+            "repairs": 15
+          },
+          "vsLAG": {
+            "delta": 0.011349029926356065,
+            "harms": 62,
+            "lower": -0.013050706566916044,
+            "repairs": 80
+          },
+          "vsLAST": {
+            "delta": 0.0004082928820940898,
+            "harms": 18,
+            "lower": -0.012335078375597651,
+            "repairs": 15
+          }
+        }
+      ],
+      "route": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        0
+      ],
+      "routeCounts": [
+        566,
+        73,
+        92,
+        0
+      ]
+    },
+    {
+      "asset": "XRP",
+      "baseTrain": 148,
+      "cal": 184,
+      "fixedid": -1,
+      "hi": 2020,
+      "lagCounts": [
+        298,
+        67,
+        0,
+        0
+      ],
+      "lo": 2019,
+      "n": 365,
+      "oracle": 0.93763197586727,
+      "results": [
+        {
+          "ba": 0.5809954751131221,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": 0.04200603318250377,
+            "harms": 42,
+            "lower": 0.015489278989248609,
+            "repairs": 60
+          },
+          "vsFIXED": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0.02473604826546003,
+            "harms": 11,
+            "lower": 0.0115451597405717,
+            "repairs": 18
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5389894419306184,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsFIXED": {
+            "delta": -0.04200603318250377,
+            "harms": 60,
+            "lower": -0.06960124909920731,
+            "repairs": 42
+          },
+          "vsLAG": {
+            "delta": -0.017269984917043735,
+            "harms": 64,
+            "lower": -0.04765193370165746,
+            "repairs": 53
+          },
+          "vsLAST": {
+            "delta": -0.04200603318250377,
+            "harms": 60,
+            "lower": -0.06960124909920731,
+            "repairs": 42
+          }
+        },
+        {
+          "ba": 0.5509049773755657,
+          "name": "OWN",
+          "vsCOUNT": {
+            "delta": 0.011915535444947209,
+            "harms": 81,
+            "lower": -0.035548102489726854,
+            "repairs": 88
+          },
+          "vsFIXED": {
+            "delta": -0.030090497737556562,
+            "harms": 85,
+            "lower": -0.07344632768361582,
+            "repairs": 74
+          },
+          "vsLAG": {
+            "delta": -0.005354449472096526,
+            "harms": 86,
+            "lower": -0.05198019801980198,
+            "repairs": 82
+          },
+          "vsLAST": {
+            "delta": -0.030090497737556562,
+            "harms": 85,
+            "lower": -0.07344632768361582,
+            "repairs": 74
+          }
+        },
+        {
+          "ba": 0.5305429864253394,
+          "name": "PEERS",
+          "vsCOUNT": {
+            "delta": -0.008446455505279032,
+            "harms": 87,
+            "lower": -0.05711870547035382,
+            "repairs": 89
+          },
+          "vsFIXED": {
+            "delta": -0.05045248868778281,
+            "harms": 82,
+            "lower": -0.1074195291856834,
+            "repairs": 66
+          },
+          "vsLAG": {
+            "delta": -0.025716440422322774,
+            "harms": 77,
+            "lower": -0.08039215686274509,
+            "repairs": 68
+          },
+          "vsLAST": {
+            "delta": -0.05045248868778281,
+            "harms": 82,
+            "lower": -0.1074195291856834,
+            "repairs": 66
+          }
+        },
+        {
+          "ba": 0.5809954751131221,
+          "name": "FIXED",
+          "vsCOUNT": {
+            "delta": 0.04200603318250377,
+            "harms": 42,
+            "lower": 0.015489278989248609,
+            "repairs": 60
+          },
+          "vsFIXED": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0.02473604826546003,
+            "harms": 11,
+            "lower": 0.0115451597405717,
+            "repairs": 18
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5823529411764705,
+          "name": "CONTEXT",
+          "vsCOUNT": {
+            "delta": 0.043363499245852186,
+            "harms": 48,
+            "lower": 0.015375819943431429,
+            "repairs": 68
+          },
+          "vsFIXED": {
+            "delta": 0.0013574660633484184,
+            "harms": 10,
+            "lower": -0.023590575790359423,
+            "repairs": 12
+          },
+          "vsLAG": {
+            "delta": 0.026093514328808447,
+            "harms": 18,
+            "lower": -0.0025822723997117464,
+            "repairs": 27
+          },
+          "vsLAST": {
+            "delta": 0.0013574660633484184,
+            "harms": 10,
+            "lower": -0.023590575790359423,
+            "repairs": 12
+          }
+        },
+        {
+          "ba": 0.5562594268476622,
+          "name": "CONTEXT-LAG",
+          "vsCOUNT": {
+            "delta": 0.017269984917043735,
+            "harms": 53,
+            "lower": -0.01289592760180995,
+            "repairs": 64
+          },
+          "vsFIXED": {
+            "delta": -0.02473604826546003,
+            "harms": 18,
+            "lower": -0.038763434367829974,
+            "repairs": 11
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.02473604826546003,
+            "harms": 18,
+            "lower": -0.038763434367829974,
+            "repairs": 11
+          }
+        },
+        {
+          "ba": 0.5641779788838612,
+          "name": "CONTEXT-REVERSE",
+          "vsCOUNT": {
+            "delta": 0.02518853695324283,
+            "harms": 66,
+            "lower": -0.014459040321109284,
+            "repairs": 82
+          },
+          "vsFIXED": {
+            "delta": -0.01681749622926093,
+            "harms": 31,
+            "lower": -0.04732083858953566,
+            "repairs": 29
+          },
+          "vsLAG": {
+            "delta": 0.007918552036199095,
+            "harms": 30,
+            "lower": -0.02737556561085973,
+            "repairs": 35
+          },
+          "vsLAST": {
+            "delta": -0.01681749622926093,
+            "harms": 31,
+            "lower": -0.04732083858953566,
+            "repairs": 29
+          }
+        }
+      ],
+      "route": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        0,
+        -1,
+        -1
+      ],
+      "routeCounts": [
+        299,
+        66,
+        0,
+        0
+      ]
+    },
+    {
+      "asset": "XRP",
+      "baseTrain": 148,
+      "cal": 184,
+      "fixedid": -1,
+      "hi": 2022,
+      "lagCounts": [
+        602,
+        129,
+        0,
+        0
+      ],
+      "lo": 2020,
+      "n": 731,
+      "oracle": 0.9181234512277541,
+      "results": [
+        {
+          "ba": 0.566839378238342,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": 0.047018848088908924,
+            "harms": 59,
+            "lower": 0.02414858348402653,
+            "repairs": 89
+          },
+          "vsFIXED": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0.012773147105203875,
+            "harms": 18,
+            "lower": -0.0017928858290304078,
+            "repairs": 30
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5198205301494331,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsFIXED": {
+            "delta": -0.047018848088908924,
+            "harms": 89,
+            "lower": -0.07148337595907929,
+            "repairs": 59
+          },
+          "vsLAG": {
+            "delta": -0.03424570098370504,
+            "harms": 99,
+            "lower": -0.06201942533387293,
+            "repairs": 81
+          },
+          "vsLAST": {
+            "delta": -0.047018848088908924,
+            "harms": 89,
+            "lower": -0.07148337595907929,
+            "repairs": 59
+          }
+        },
+        {
+          "ba": 0.5128444844935045,
+          "name": "OWN",
+          "vsCOUNT": {
+            "delta": -0.006976045655928513,
+            "harms": 184,
+            "lower": -0.04958010335917312,
+            "repairs": 176
+          },
+          "vsFIXED": {
+            "delta": -0.05399489374483742,
+            "harms": 187,
+            "lower": -0.10610465116279069,
+            "repairs": 149
+          },
+          "vsLAG": {
+            "delta": -0.04122174663963356,
+            "harms": 183,
+            "lower": -0.08726439888863859,
+            "repairs": 157
+          },
+          "vsLAST": {
+            "delta": -0.05399489374483742,
+            "harms": 187,
+            "lower": -0.10610465116279069,
+            "repairs": 149
+          }
+        },
+        {
+          "ba": 0.5458061124877975,
+          "name": "PEERS",
+          "vsCOUNT": {
+            "delta": 0.025985582338364503,
+            "harms": 153,
+            "lower": -0.010933176064963933,
+            "repairs": 167
+          },
+          "vsFIXED": {
+            "delta": -0.021033265750544414,
+            "harms": 139,
+            "lower": -0.05855491675649779,
+            "repairs": 123
+          },
+          "vsLAG": {
+            "delta": -0.008260118645340542,
+            "harms": 143,
+            "lower": -0.045318441776207447,
+            "repairs": 139
+          },
+          "vsLAST": {
+            "delta": -0.021033265750544414,
+            "harms": 139,
+            "lower": -0.05855491675649779,
+            "repairs": 123
+          }
+        },
+        {
+          "ba": 0.566839378238342,
+          "name": "FIXED",
+          "vsCOUNT": {
+            "delta": 0.047018848088908924,
+            "harms": 59,
+            "lower": 0.02414858348402653,
+            "repairs": 89
+          },
+          "vsFIXED": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0.012773147105203875,
+            "harms": 18,
+            "lower": -0.0017928858290304078,
+            "repairs": 30
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5600810993466997,
+          "name": "CONTEXT",
+          "vsCOUNT": {
+            "delta": 0.04026056919726666,
+            "harms": 80,
+            "lower": 0.01489961651251974,
+            "repairs": 103
+          },
+          "vsFIXED": {
+            "delta": -0.006758278891642263,
+            "harms": 22,
+            "lower": -0.018268562973699307,
+            "repairs": 15
+          },
+          "vsLAG": {
+            "delta": 0.006014868213561613,
+            "harms": 37,
+            "lower": -0.007095571165396079,
+            "repairs": 42
+          },
+          "vsLAST": {
+            "delta": -0.006758278891642263,
+            "harms": 22,
+            "lower": -0.018268562973699307,
+            "repairs": 15
+          }
+        },
+        {
+          "ba": 0.5540662311331381,
+          "name": "CONTEXT-LAG",
+          "vsCOUNT": {
+            "delta": 0.03424570098370504,
+            "harms": 81,
+            "lower": 0.008988662541216857,
+            "repairs": 99
+          },
+          "vsFIXED": {
+            "delta": -0.012773147105203875,
+            "harms": 30,
+            "lower": -0.027573278800272667,
+            "repairs": 18
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.012773147105203875,
+            "harms": 30,
+            "lower": -0.027573278800272667,
+            "repairs": 18
+          }
+        },
+        {
+          "ba": 0.545858676879177,
+          "name": "CONTEXT-REVERSE",
+          "vsCOUNT": {
+            "delta": 0.026038146729743944,
+            "harms": 102,
+            "lower": -0.0011571638964864295,
+            "repairs": 112
+          },
+          "vsFIXED": {
+            "delta": -0.02098070135916498,
+            "harms": 52,
+            "lower": -0.03861672121751459,
+            "repairs": 32
+          },
+          "vsLAG": {
+            "delta": -0.008207554253961104,
+            "harms": 62,
+            "lower": -0.027766546870320458,
+            "repairs": 54
+          },
+          "vsLAST": {
+            "delta": -0.02098070135916498,
+            "harms": 52,
+            "lower": -0.03861672121751459,
+            "repairs": 32
+          }
+        }
+      ],
+      "route": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        0,
+        -1,
+        -1
+      ],
+      "routeCounts": [
+        601,
+        130,
+        0,
+        0
+      ]
+    },
+    {
+      "asset": "LTC",
+      "baseTrain": 148,
+      "cal": 184,
+      "fixedid": -1,
+      "hi": 2020,
+      "lagCounts": [
+        365,
+        0,
+        0,
+        0
+      ],
+      "lo": 2019,
+      "n": 365,
+      "oracle": 0.8873123123123123,
+      "results": [
+        {
+          "ba": 0.5370870870870871,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": -0.0032282282282282276,
+            "harms": 33,
+            "lower": -0.02146032318135399,
+            "repairs": 31
+          },
+          "vsFIXED": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5403153153153153,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsFIXED": {
+            "delta": 0.0032282282282282276,
+            "harms": 31,
+            "lower": -0.018735362997658087,
+            "repairs": 33
+          },
+          "vsLAG": {
+            "delta": 0.0032282282282282276,
+            "harms": 31,
+            "lower": -0.018735362997658087,
+            "repairs": 33
+          },
+          "vsLAST": {
+            "delta": 0.0032282282282282276,
+            "harms": 31,
+            "lower": -0.018735362997658087,
+            "repairs": 33
+          }
+        },
+        {
+          "ba": 0.5457207207207208,
+          "name": "OWN",
+          "vsCOUNT": {
+            "delta": 0.005405405405405406,
+            "harms": 88,
+            "lower": -0.0461807439561102,
+            "repairs": 89
+          },
+          "vsFIXED": {
+            "delta": 0.008633633633633633,
+            "harms": 79,
+            "lower": -0.042105263157894736,
+            "repairs": 82
+          },
+          "vsLAG": {
+            "delta": 0.008633633633633633,
+            "harms": 79,
+            "lower": -0.042105263157894736,
+            "repairs": 82
+          },
+          "vsLAST": {
+            "delta": 0.008633633633633633,
+            "harms": 79,
+            "lower": -0.042105263157894736,
+            "repairs": 82
+          }
+        },
+        {
+          "ba": 0.5653153153153153,
+          "name": "PEERS",
+          "vsCOUNT": {
+            "delta": 0.025,
+            "harms": 57,
+            "lower": -0.022865486512524083,
+            "repairs": 66
+          },
+          "vsFIXED": {
+            "delta": 0.028228228228228236,
+            "harms": 53,
+            "lower": -0.019591064673031885,
+            "repairs": 64
+          },
+          "vsLAG": {
+            "delta": 0.028228228228228236,
+            "harms": 53,
+            "lower": -0.019591064673031885,
+            "repairs": 64
+          },
+          "vsLAST": {
+            "delta": 0.028228228228228236,
+            "harms": 53,
+            "lower": -0.019591064673031885,
+            "repairs": 64
+          }
+        },
+        {
+          "ba": 0.5370870870870871,
+          "name": "FIXED",
+          "vsCOUNT": {
+            "delta": -0.0032282282282282276,
+            "harms": 33,
+            "lower": -0.02146032318135399,
+            "repairs": 31
+          },
+          "vsFIXED": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5370870870870871,
+          "name": "CONTEXT",
+          "vsCOUNT": {
+            "delta": -0.0032282282282282276,
+            "harms": 33,
+            "lower": -0.02146032318135399,
+            "repairs": 31
+          },
+          "vsFIXED": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5370870870870871,
+          "name": "CONTEXT-LAG",
+          "vsCOUNT": {
+            "delta": -0.0032282282282282276,
+            "harms": 33,
+            "lower": -0.02146032318135399,
+            "repairs": 31
+          },
+          "vsFIXED": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5370870870870871,
+          "name": "CONTEXT-REVERSE",
+          "vsCOUNT": {
+            "delta": -0.0032282282282282276,
+            "harms": 33,
+            "lower": -0.02146032318135399,
+            "repairs": 31
+          },
+          "vsFIXED": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        }
+      ],
+      "route": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "routeCounts": [
+        365,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "asset": "LTC",
+      "baseTrain": 148,
+      "cal": 184,
+      "fixedid": -1,
+      "hi": 2022,
+      "lagCounts": [
+        731,
+        0,
+        0,
+        0
+      ],
+      "lo": 2020,
+      "n": 731,
+      "oracle": 0.850458061124878,
+      "results": [
+        {
+          "ba": 0.5324547570774198,
+          "name": "LAST",
+          "vsCOUNT": {
+            "delta": -0.01858526695201622,
+            "harms": 68,
+            "lower": -0.03695750965689616,
+            "repairs": 59
+          },
+          "vsFIXED": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5510400240294361,
+          "name": "COUNT",
+          "vsCOUNT": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsFIXED": {
+            "delta": 0.01858526695201622,
+            "harms": 59,
+            "lower": -0.00024429110479712995,
+            "repairs": 68
+          },
+          "vsLAG": {
+            "delta": 0.01858526695201622,
+            "harms": 59,
+            "lower": -0.00024429110479712995,
+            "repairs": 68
+          },
+          "vsLAST": {
+            "delta": 0.01858526695201622,
+            "harms": 59,
+            "lower": -0.00024429110479712995,
+            "repairs": 68
+          }
+        },
+        {
+          "ba": 0.5192310580461065,
+          "name": "OWN",
+          "vsCOUNT": {
+            "delta": -0.03180896598332958,
+            "harms": 193,
+            "lower": -0.0729524810449666,
+            "repairs": 177
+          },
+          "vsFIXED": {
+            "delta": -0.013223699031313364,
+            "harms": 177,
+            "lower": -0.05679753772239321,
+            "repairs": 170
+          },
+          "vsLAG": {
+            "delta": -0.013223699031313364,
+            "harms": 177,
+            "lower": -0.05679753772239321,
+            "repairs": 170
+          },
+          "vsLAST": {
+            "delta": -0.013223699031313364,
+            "harms": 177,
+            "lower": -0.05679753772239321,
+            "repairs": 170
+          }
+        },
+        {
+          "ba": 0.5099346699707141,
+          "name": "PEERS",
+          "vsCOUNT": {
+            "delta": -0.041105354058721934,
+            "harms": 142,
+            "lower": -0.08010861423220975,
+            "repairs": 113
+          },
+          "vsFIXED": {
+            "delta": -0.022520087106705715,
+            "harms": 123,
+            "lower": -0.05749321880650995,
+            "repairs": 103
+          },
+          "vsLAG": {
+            "delta": -0.022520087106705715,
+            "harms": 123,
+            "lower": -0.05749321880650995,
+            "repairs": 103
+          },
+          "vsLAST": {
+            "delta": -0.022520087106705715,
+            "harms": 123,
+            "lower": -0.05749321880650995,
+            "repairs": 103
+          }
+        },
+        {
+          "ba": 0.5324547570774198,
+          "name": "FIXED",
+          "vsCOUNT": {
+            "delta": -0.01858526695201622,
+            "harms": 68,
+            "lower": -0.03695750965689616,
+            "repairs": 59
+          },
+          "vsFIXED": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5324547570774198,
+          "name": "CONTEXT",
+          "vsCOUNT": {
+            "delta": -0.01858526695201622,
+            "harms": 68,
+            "lower": -0.03695750965689616,
+            "repairs": 59
+          },
+          "vsFIXED": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5324547570774198,
+          "name": "CONTEXT-LAG",
+          "vsCOUNT": {
+            "delta": -0.01858526695201622,
+            "harms": 68,
+            "lower": -0.03695750965689616,
+            "repairs": 59
+          },
+          "vsFIXED": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5324547570774198,
+          "name": "CONTEXT-REVERSE",
+          "vsCOUNT": {
+            "delta": -0.01858526695201622,
+            "harms": 68,
+            "lower": -0.03695750965689616,
+            "repairs": 59
+          },
+          "vsFIXED": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        }
+      ],
+      "route": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "routeCounts": [
+        731,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

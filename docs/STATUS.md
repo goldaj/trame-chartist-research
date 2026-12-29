@@ -4856,3 +4856,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [18 scores](../results/experiments/20261229_h1_local_expert_regret/REPORT.md), deux replays,16 SHA,95 fixtures/364 préfixes. REGRET24 52,705/53,619 contre LAST54,954/57,019 ; REGRET168 54,479/56,961, bornes−2,647/−1,483,113R124D/90R93D. CAL ne retient aucune fenêtre, FIXED=LAST, routeur zéro bascule. **537 lots,26 800 évaluations (187 H1,350 autres),4 221 rapports lus,4 153 restant.** Réserve fermée.
 
 - [Lecture historique 111](../research/glass_ceiling/historical_report_inventory_20261228/batch_111.md) : 20/20 SHA et tailles ; 4 241 rapports lus, 4 133 restant. Causes de coupe distinctes à frontières identiques, censure incluse dans témoin durée ; volume première rencontre/revisite distinct du profil ; H4 phases alias exact. **537 lots,26 800 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Route donneurs par désaccord monde
+
+- [64 scores et 8 oracles](../results/experiments/20261229_world_donor_disagreement_route/REPORT.md), deux replays,16 SHA,9 fixtures/184 préfixes. BTC récent CONTEXT53,939 vsLAST57,362 (122R143D,borne−6,872), FIXED53,164 et PEERS55,199, LAG54,852, REVERSE56,954 non retenu. XRP2019 58,235 vs58,100 borne−2,359 puis récent56,008 vs56,684. LTC repli exact LAST. Oracle trois donneurs85,046–93,763 %, non prédictif. **538 lots,26 872 évaluations (187 H1,351 autres),4 241 rapports lus,4 133 restant.** Réserve fermée.
