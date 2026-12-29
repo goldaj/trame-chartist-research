@@ -4942,3 +4942,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Inversion d'âge local vs conjoint J1
 
 - [60 scores + 12 oracles](../results/experiments/20261229_d1_local_age_inversion/REPORT.md),1 298 fixtures/116 préfixes, deux replays. 101/731 inversions réelles vs143 rotation,218 codes changés ; oracle62,654 vs65,816. LAST-REL50,213 vsLAST57,362 (182R227D,b.−12,242), LAST-INVERSION54,396 (22R46D,b.−4,833). ROT-INVERSION57,880 borne−1,147. Pas de transport. **554 lots,27 918 évaluations (192 H1,362 autres),4 421 rapports lus,3 953 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Position relative et dispersion des pairs
+
+- [80 scores + 8 oracles](../results/experiments/20261229_world_peer_gap_span/REPORT.md),16 SHA,626 fixtures/184 préfixes, deux replays. Aucun code médian ni égalité de dispersion sur TEST ; LAST-RANK/GAP mêmes BA et R/D huit fenêtres. BTC récent GAP-SPAN54,874 vsLAST57,362 (83R111D,b.−5,128), contre SPAN +.999 pp borne−.965 ; désynchronisation change557/731 codes. ETH PEER-SIGN déjà vu, pas transport. **555 lots,28 006 évaluations (192 H1,363 autres),4 421 rapports lus,3 953 restant.** Réserve fermée.
