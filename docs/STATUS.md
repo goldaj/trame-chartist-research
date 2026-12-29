@@ -5160,3 +5160,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Co-transitions prix et expansion de plage J1
 
 - [72 scores](../results/experiments/20261229_d1_price_range_cotransitions/REPORT.md),12/12 BA parent exactes,60 nouveaux,65 536 couples/116 préfixes/deux replays exacts. JOINT/ROT/REV60/240 codes réalisables, récent45 vus TRAIN/3 inédits ; 656/588/658 différences vs rotation/inversion/disjoint. JOINT47,403 vsLAST57,362 (134R200D,b−13,781 pp), témoins ROT51,766,REV50,890,OLDER52,003, aucun avantage synchronie ni transport. **595 lots,31 596 évaluations (204 H1,391 autres),4 741 rapports lus,3 633 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 137
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_137.md),20/20 SHA et tailles ; 4 761 lus,3 613 restant. Quatrième état oracle16/16 nécessaires, calendrier nominal96,05% poids, PAXG transfert non transporté, XAU sans recouvrement, résidus CUT 541 activations/11 décisions, horloges mêmes champs TEST mais17 décisions fit seul. **595 lots,31 596 évaluations inchangés.** Réserve fermée.
