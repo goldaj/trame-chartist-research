@@ -143,7 +143,7 @@ def run(roots):
                     q=tab[list(val)];p.append(q[0] if np.all(q==q[0]) else last[i])
                 pred.append(np.array(p))
             pred.extend([np.array([vote(v[3],m,last[i]) for i,v in enumerate(a)]),np.array([l[v[0]] for v in a]),np.array([vote(v[3],l,last[i]) for i,v in enumerate(a)]),np.array([l[v[1][0]] if np.all(l[list(v[1])]==l[v[1][0]]) else last[i] for i,v in enumerate(a)])])
-            diag[str(j)]=dict(zeroMass=sum(len(full)>sum(bool(x) for x in mass) for _,full,_,mass in a),lengthFitChanges=sum(l[nom]!=u[nom] for nom,_,_,_ in a),multi=sum(len(full)>1 for _,full,_,_ in a),extraInterior=sum(len(full)>len(ends) for _,full,ends,_ in a),gateConflict=sum(all(m[x]==m[nom] for x in ends) and not all(m[x]==m[nom] for x in full) for nom,full,ends,_ in a),nominalFitChanges=sum(u[nom]!=m[nom] for nom,_,_ in a))
+            diag[str(j)]=dict(zeroMass=sum(len(full)>sum(bool(x) for x in mass) for _,full,_,mass in a),lengthFitChanges=sum(l[nom]!=u[nom] for nom,_,_,_ in a),multi=sum(len(full)>1 for _,full,_,_ in a),extraInterior=sum(len(full)>len(ends) for _,full,ends,_ in a),gateConflict=sum(all(m[x]==m[nom] for x in ends) and not all(m[x]==m[nom] for x in full) for nom,full,ends,_ in a),nominalFitChanges=sum(u[nom]!=m[nom] for nom,_,_,_ in a))
         d=np.stack(pred);ok=(d==y[None,:]).astype(int);rng=np.random.default_rng(20261229+k);ix=((rng.integers(0,n,(1000,math.ceil(n/24)))[:,:,None]+np.arange(24))%n).reshape(1000,-1)[:,:n]
         res=[]
         for j,name in enumerate(NAMES):
