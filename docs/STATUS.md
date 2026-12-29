@@ -4620,3 +4620,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Masques de régime simples et cadence J1
 
 - [114 évaluations](../results/experiments/20261229_d1_simple_regime_mask_cadence/REPORT.md), deux replays, quatre masques calibrés au tiers + retards 7/14/28 et calendrier. VOL 2017 zéro/365 dates ! 2016 231/366, récent132/731 ; fréquence TRAIN ne transporte pas. DISP-LAG14 2015 54,195 vsLAST44,059 borne+5,412 mais COUNT55,274 borne−5,461. Récent DOM-LAG14 57,062 vs LAST57,362 borne−2,508. Aucun bras positif contre les deux témoins. **489 lots,20 624 évaluations (174 H1,315 autres),3 801 rapports lus,4 573 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Transport de fréquence des masques J1
+
+- [210 évaluations](../results/experiments/20261229_d1_rolling_regime_mask_cadence/REPORT.md),114/114 parité+96 nouveaux,2 replays. VOL2017 fixe0→glissant15/365, DISP8→21 ; récent VOL132→220/731 mais56,259→56,130 vsLAST57,362. DISP139→204 baisse56,133→54,953. DISP-ROLL-LAG7 2019 52,733 vsLAST48,995 borne+.813 mais COUNT−3,704. Récent DOM-ROLL-LAG14 57,114 borne−2,133. Aucun nouveau bras positif contre les deux témoins. **490 lots,20 834 évaluations (174 H1,316 autres),3 801 rapports lus,4 573 restant.** Réserve fermée.
