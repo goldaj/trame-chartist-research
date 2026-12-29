@@ -4898,3 +4898,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 - [60 scores + 6 oracles](../results/experiments/20261229_d1_barrier_resynchronization/REPORT.md), deux replays,65 536 mots/116 préfixes. 2020–21 55/731 ambiguës,47 récupérations,9 derniers inconnus,14 premier inconnu/dernier certain. LAST-RESYNC51,704 vsLAST57,362, naïf51,481 ; masque seul57,441 (15R13D,borne−.838). LAG2019 55,459 vs48,995 borne+.132 mais récent54,085. Aucun gain transporté. **545 lots,27 308 évaluations (189 H1,356 autres),4 321 rapports lus,4 053 restant.** Réserve fermée.
 
 - [Lecture historique 116](../research/glass_ceiling/historical_report_inventory_20261228/batch_116.md) : 20/20 SHA et tailles ; 4 341 rapports lus, 4 033 restant. Ordre M1 plus complet sans gain, mémoire locale vs coupe monde, identité d’édition/silence/reprise, fragilité à la marque et plafond BSEE <60%. **545 lots,27 308 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Mémoire locale vs coupure conjointe J1
+
+- [72 scores + 6 oracles](../results/experiments/20261229_d1_local_vs_joint_memory/REPORT.md), 1 297 fixtures, 116 préfixes, deux replays. 2020–21 : 182 centres et 374 âges différents sur731, 1 463/1 286 frontières intra-fenêtre,1 835/2 572 resets d'axes ; LAST-LOCAL-CENTER52,616 vsLAST57,362 (130R167D, borne−8,781), JOINT53,997, ROT48,163. En 2019 +1,029 pp borne−5,005, pas de transport. **546 lots,27 386 évaluations (189 H1,357 autres),4 341 rapports lus,4 033 restant.** Réserve fermée.
