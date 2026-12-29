@@ -5096,3 +5096,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Veto en ombre des corrections activées multi-actifs
 
 - [280 scores +8 oracles](../results/experiments/20261229_world_shadow_switch_veto/REPORT.md),224/224 BA et8/8 oracles parent repris,56 nouveaux,3714 fixtures/184 préfixes/16 SHA/deux replays. BTC récent nominal58,891 (27R16D) ; TWO58,765 retire3R2D, borne+.081 vsLAST mais−.639 vsnominal et −.903 vsPEER. Les six bras erreur retirent max5 dommages, jamais sans perdre de bonnes réparations. Contrôle GOOD retire16R11D. XRP2019 TWO +.496 pp vsnominal mais−2,680 vsLAST. Aucun transport. **584 lots, 30 268 évaluations (201 H1,383 autres),4 641 rapports lus,3 733 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Désaccords multi-lags J1
+
+- [72 scores](../results/experiments/20261229_d1_lag_mismatch_grammar/REPORT.md),12/12 BA parent reprises,60 nouveaux,65 536 mots/116 préfixes/deux replays. 614 triplets,1 228/6 720 codes ; LAG12 et ROT/REVERSE228/480. Récent LAG12 51,065 vsLAST57,362 (133R180D,borne−10,247), ROT51,969 ; LAG12352,662 avec110/731 états nouveaux. LOCAL23 et LAG1 même BA55,269 mais R/D différents. Aucun transport. **585 lots, 30 340 évaluations (201 H1,384 autres),4 641 rapports lus,3 733 restant.** Réserve fermée.
