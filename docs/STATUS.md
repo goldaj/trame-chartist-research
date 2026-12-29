@@ -5276,3 +5276,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 144
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_144.md),20/20 SHA et tailles ; 4 901 lus,3 473 restant. 198/368 premières compressions non persistantes ; 46,78 % d'émissions dictionnaire après dernière lettre ; seuil synthétique 20/80 exige couverture≥1/3 même détecteur parfait ; quotient sept états et contrôles K_TT/K_ST, délais et omission distincts, cumul de lacune disponible à réouverture seulement. Macro : erreur commune 10 ans non indépendante, composition et mouvement interne séparés. **616 lots,34 890 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Cohérence des excursions des pairs J1
+
+- [104 scores](../results/experiments/20261229_world_peer_excursion_coherence/REPORT.md),48/48 BA parent,16 SHA/20 712 fixtures/188 préfixes/deux replays exacts. BTC récent COH5 57,126 vsLAST57,362 (16R21D,b−1,502),NETCOMP55,450 b+.041,ROT51,083 b+3,178 mais BODY59,335 b−4,433,2019 50,107. COH codes distincts NET103,ROT603,LAG413. ETH49,233 et XRP53,724 sous LAST. LTC NETCOMP53,952 b+.088 COUNT mais−.327 LAST. Aucun transport/60%. **617 lots,34 994 évaluations (210 H1,407 autres),4 901 rapports lus,3 473 restant.** Réserve fermée.
