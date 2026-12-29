@@ -5044,3 +5044,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Effacement d'expert de la signature J1
 
 - [66 scores +12 oracles](../results/experiments/20261229_d1_signature_expert_erasure/REPORT.md),30 reprises/36 nouveaux,4 410 fixtures/116 préfixes/deux replays. ALL/MAJ = EXACT 2015–18 ; 2019 MAJ51,769 vsLAST48,995 (23R14D,borne+.089) mais vsEXACT−1,150 pp, vsCOARSE−2,465 pp, vsROT-MAJ+.852, budget différent. Récent tous bras LAST57,362, aucun déclenchement ; même oracle MAJ <60 partout. **574 lots, 29 184 évaluations (197 H1,377 autres), 4 581 rapports lus, 3 793 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Robustesse du feedback multi-actifs
+
+- [160 scores +8 oracles](../results/experiments/20261229_world_peer_online_balance_robustness/REPORT.md),112/112 BA reprises,48 nouveaux,2 305 fixtures/184 préfixes/16 SHA/deux replays. BTC nominal58,891 borne+.178 vsLAST ; retard1/7 deux choix changés58,615 borne−.185 ; classe seule retard7 un choix58,741 borne−.106. Demi-CAL ancienne59,072 borne−.172, récente58,762 borne+.175 mais aucune borne positive vsRAW/PEER. Pas de transport 2019, aucun meilleur confirmé. **575 lots, 29 352 évaluations (197 H1,378 autres), 4 581 rapports lus, 3 793 restant.** Réserve fermée.
