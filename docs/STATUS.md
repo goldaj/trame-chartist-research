@@ -5176,3 +5176,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Rang relatif de marge J1
 
 - [294 scores +48 plafonds](../results/experiments/20261229_d1_cal_relative_rank_margin/REPORT.md),54/54 BA et48/48 oracles parent exacts,3 292 fixtures/116 préfixes/deux replays exacts. Sur6 704 désaccords,2 489 états RANK≠RAW,820 décisions changées dans7/48 paires. RANK LAG7 récent53,885 vs RAW48,279 (borne+2,792) mais exact même témoin retardé, sousLAST57,362. WICK2017 b+.846 vs RAW mais négatif vsLAST/lag. COUNT8 récent55,734, RANGE54,803 au témoin retardé, aucun gain robuste. **597 lots,32 064 évaluations (204 H1,393 autres),4 781 rapports lus,3 593 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Relations topologiques des plages J1
+
+- [54 scores](../results/experiments/20261229_d1_interval_relation_grammar/REPORT.md),12/12 BA parent exactes,441 fixtures/116 préfixes/deux replays exacts. REL-SWAP 731/731 codes changés récent mais0 décisions. REL52,720 vsLAST57,362 (110R145D,b−8,210), SHAPE49,261 b+.467, OLDER48,430 b+1,203, mais CENTER56,103 b−6,180. Aucun transport. COARSE quasi constant, pas de signal. **598 lots,32 118 évaluations (204 H1,394 autres),4 781 rapports lus,3 593 restant.** Réserve fermée.

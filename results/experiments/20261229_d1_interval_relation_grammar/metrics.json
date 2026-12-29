@@ -1,0 +1,3696 @@
+{
+  "fixtures": 441,
+  "prefix": 116,
+  "windows": [
+    {
+      "lo": 2015,
+      "hi": 2016,
+      "n": 365,
+      "train": 698,
+      "cal": 365,
+      "cls": [
+        177,
+        188
+      ],
+      "support": [
+        {
+          "name": "LAST",
+          "train": 2,
+          "test": 2,
+          "unseen": 0
+        },
+        {
+          "name": "COUNT8",
+          "train": 14,
+          "test": 13,
+          "unseen": 0
+        },
+        {
+          "name": "REL",
+          "train": 18,
+          "test": 12,
+          "unseen": 4
+        },
+        {
+          "name": "SHAPE",
+          "train": 19,
+          "test": 10,
+          "unseen": 4
+        },
+        {
+          "name": "WIDTH",
+          "train": 6,
+          "test": 5,
+          "unseen": 0
+        },
+        {
+          "name": "CENTER",
+          "train": 6,
+          "test": 5,
+          "unseen": 0
+        },
+        {
+          "name": "COARSE",
+          "train": 2,
+          "test": 4,
+          "unseen": 4
+        },
+        {
+          "name": "REL-OLDER",
+          "train": 19,
+          "test": 14,
+          "unseen": 4
+        },
+        {
+          "name": "REL-SWAP",
+          "train": 18,
+          "test": 12,
+          "unseen": 4
+        }
+      ],
+      "diag": {
+        "relShape": 212,
+        "relOlder": 255,
+        "relSwap": 361,
+        "degenerate": 4
+      },
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.44058781103498007,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.11215290299314826,
+            "lower": -0.1738215488215488,
+            "repairs": 100,
+            "harms": 139,
+            "flips": 239
+          },
+          "vsREL": {
+            "delta": -0.006641423247986533,
+            "lower": -0.05535305458488975,
+            "repairs": 37,
+            "harms": 39,
+            "flips": 76
+          },
+          "vsSHAPE": {
+            "delta": -0.022899386945546323,
+            "lower": -0.07612685803695002,
+            "repairs": 58,
+            "harms": 64,
+            "flips": 122
+          },
+          "vsWIDTH": {
+            "delta": -0.05164382738309902,
+            "lower": -0.0900612723013155,
+            "repairs": 39,
+            "harms": 55,
+            "flips": 94
+          },
+          "vsCENTER": {
+            "delta": -0.0069569659814881606,
+            "lower": -0.03783369408369408,
+            "repairs": 27,
+            "harms": 28,
+            "flips": 55
+          },
+          "vsCOARSE": {
+            "delta": -0.002824858757062147,
+            "lower": -0.008152173913043478,
+            "repairs": 0,
+            "harms": 1,
+            "flips": 1
+          },
+          "vsOLDER": {
+            "delta": -0.02114136314460873,
+            "lower": -0.05922711986548162,
+            "repairs": 35,
+            "harms": 45,
+            "flips": 80
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5527407140281279,
+          "vsLAST": {
+            "delta": 0.11215290299314826,
+            "lower": 0.045398009950248924,
+            "repairs": 139,
+            "harms": 100,
+            "flips": 239
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREL": {
+            "delta": 0.1055114797451617,
+            "lower": 0.052595134874759156,
+            "repairs": 125,
+            "harms": 88,
+            "flips": 213
+          },
+          "vsSHAPE": {
+            "delta": 0.08925351604760187,
+            "lower": 0.022869464860596378,
+            "repairs": 105,
+            "harms": 72,
+            "flips": 177
+          },
+          "vsWIDTH": {
+            "delta": 0.060509075610049236,
+            "lower": 0.002674600312537362,
+            "repairs": 100,
+            "harms": 77,
+            "flips": 177
+          },
+          "vsCENTER": {
+            "delta": 0.10519593701166008,
+            "lower": 0.05196294257934335,
+            "repairs": 121,
+            "harms": 83,
+            "flips": 204
+          },
+          "vsCOARSE": {
+            "delta": 0.10932804423608611,
+            "lower": 0.04280266634638509,
+            "repairs": 138,
+            "harms": 100,
+            "flips": 238
+          },
+          "vsOLDER": {
+            "delta": 0.09101153984853948,
+            "lower": 0.030992357224529005,
+            "repairs": 133,
+            "harms": 104,
+            "flips": 237
+          }
+        },
+        {
+          "name": "REL",
+          "ba": 0.4472292342829663,
+          "vsLAST": {
+            "delta": 0.006641423247986533,
+            "lower": -0.038643292682926836,
+            "repairs": 39,
+            "harms": 37,
+            "flips": 76
+          },
+          "vsCOUNT": {
+            "delta": -0.1055114797451617,
+            "lower": -0.15664164194466323,
+            "repairs": 88,
+            "harms": 125,
+            "flips": 213
+          },
+          "vsREL": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsSHAPE": {
+            "delta": -0.01625796369755979,
+            "lower": -0.061449075186163826,
+            "repairs": 56,
+            "harms": 60,
+            "flips": 116
+          },
+          "vsWIDTH": {
+            "delta": -0.045002404135112466,
+            "lower": -0.09493328525063104,
+            "repairs": 54,
+            "harms": 68,
+            "flips": 122
+          },
+          "vsCENTER": {
+            "delta": -0.0003155427335016182,
+            "lower": -0.02805429864253393,
+            "repairs": 32,
+            "harms": 31,
+            "flips": 63
+          },
+          "vsCOARSE": {
+            "delta": 0.0038165644909243916,
+            "lower": -0.04138065992292869,
+            "repairs": 38,
+            "harms": 37,
+            "flips": 75
+          },
+          "vsOLDER": {
+            "delta": -0.014499939896622186,
+            "lower": -0.06669396917849772,
+            "repairs": 58,
+            "harms": 66,
+            "flips": 124
+          }
+        },
+        {
+          "name": "SHAPE",
+          "ba": 0.4634871979805257,
+          "vsLAST": {
+            "delta": 0.022899386945546323,
+            "lower": -0.03110917502854045,
+            "repairs": 64,
+            "harms": 58,
+            "flips": 122
+          },
+          "vsCOUNT": {
+            "delta": -0.08925351604760187,
+            "lower": -0.15037593984962408,
+            "repairs": 72,
+            "harms": 105,
+            "flips": 177
+          },
+          "vsREL": {
+            "delta": 0.01625796369755979,
+            "lower": -0.030625112592325608,
+            "repairs": 60,
+            "harms": 56,
+            "flips": 116
+          },
+          "vsSHAPE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsWIDTH": {
+            "delta": -0.02874444043755256,
+            "lower": -0.08506006006006007,
+            "repairs": 55,
+            "harms": 65,
+            "flips": 120
+          },
+          "vsCENTER": {
+            "delta": 0.015942420964058172,
+            "lower": -0.02391604612058614,
+            "repairs": 44,
+            "harms": 39,
+            "flips": 83
+          },
+          "vsCOARSE": {
+            "delta": 0.020074528188484174,
+            "lower": -0.033753102863716154,
+            "repairs": 63,
+            "harms": 58,
+            "flips": 121
+          },
+          "vsOLDER": {
+            "delta": 0.0017580238009375997,
+            "lower": -0.05545880374729748,
+            "repairs": 88,
+            "harms": 92,
+            "flips": 180
+          }
+        },
+        {
+          "name": "WIDTH",
+          "ba": 0.4922316384180781,
+          "vsLAST": {
+            "delta": 0.05164382738309902,
+            "lower": 0.013076507326447238,
+            "repairs": 55,
+            "harms": 39,
+            "flips": 94
+          },
+          "vsCOUNT": {
+            "delta": -0.060509075610049236,
+            "lower": -0.11179057717797329,
+            "repairs": 77,
+            "harms": 100,
+            "flips": 177
+          },
+          "vsREL": {
+            "delta": 0.045002404135112466,
+            "lower": -0.005422700234332776,
+            "repairs": 68,
+            "harms": 54,
+            "flips": 122
+          },
+          "vsSHAPE": {
+            "delta": 0.02874444043755256,
+            "lower": -0.026639220197372325,
+            "repairs": 65,
+            "harms": 55,
+            "flips": 120
+          },
+          "vsWIDTH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCENTER": {
+            "delta": 0.0446868614016108,
+            "lower": 0.016108208731159576,
+            "repairs": 39,
+            "harms": 24,
+            "flips": 63
+          },
+          "vsCOARSE": {
+            "delta": 0.04881896862603687,
+            "lower": 0.01146304675716444,
+            "repairs": 55,
+            "harms": 40,
+            "flips": 95
+          },
+          "vsOLDER": {
+            "delta": 0.030502464238490273,
+            "lower": -0.007495643814216078,
+            "repairs": 89,
+            "harms": 83,
+            "flips": 172
+          }
+        },
+        {
+          "name": "CENTER",
+          "ba": 0.4475447770164678,
+          "vsLAST": {
+            "delta": 0.0069569659814881606,
+            "lower": -0.02552986512524086,
+            "repairs": 28,
+            "harms": 27,
+            "flips": 55
+          },
+          "vsCOUNT": {
+            "delta": -0.10519593701166008,
+            "lower": -0.15618756432766254,
+            "repairs": 83,
+            "harms": 121,
+            "flips": 204
+          },
+          "vsREL": {
+            "delta": 0.0003155427335016182,
+            "lower": -0.031531531531531536,
+            "repairs": 31,
+            "harms": 32,
+            "flips": 63
+          },
+          "vsSHAPE": {
+            "delta": -0.015942420964058172,
+            "lower": -0.054498737829066016,
+            "repairs": 39,
+            "harms": 44,
+            "flips": 83
+          },
+          "vsWIDTH": {
+            "delta": -0.0446868614016108,
+            "lower": -0.07659794441403636,
+            "repairs": 24,
+            "harms": 39,
+            "flips": 63
+          },
+          "vsCENTER": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOARSE": {
+            "delta": 0.004132107224426019,
+            "lower": -0.028084964950447176,
+            "repairs": 28,
+            "harms": 28,
+            "flips": 56
+          },
+          "vsOLDER": {
+            "delta": -0.014184397163120576,
+            "lower": -0.05356821048837627,
+            "repairs": 63,
+            "harms": 72,
+            "flips": 135
+          }
+        },
+        {
+          "name": "COARSE",
+          "ba": 0.4434126697920422,
+          "vsLAST": {
+            "delta": 0.002824858757062147,
+            "lower": 0,
+            "repairs": 1,
+            "harms": 0,
+            "flips": 1
+          },
+          "vsCOUNT": {
+            "delta": -0.10932804423608611,
+            "lower": -0.17082882557999776,
+            "repairs": 100,
+            "harms": 138,
+            "flips": 238
+          },
+          "vsREL": {
+            "delta": -0.0038165644909243916,
+            "lower": -0.05137667188817926,
+            "repairs": 37,
+            "harms": 38,
+            "flips": 75
+          },
+          "vsSHAPE": {
+            "delta": -0.020074528188484174,
+            "lower": -0.07255885178957483,
+            "repairs": 58,
+            "harms": 63,
+            "flips": 121
+          },
+          "vsWIDTH": {
+            "delta": -0.04881896862603687,
+            "lower": -0.0867892775573987,
+            "repairs": 40,
+            "harms": 55,
+            "flips": 95
+          },
+          "vsCENTER": {
+            "delta": -0.004132107224426019,
+            "lower": -0.03370870870870873,
+            "repairs": 28,
+            "harms": 28,
+            "flips": 56
+          },
+          "vsCOARSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsOLDER": {
+            "delta": -0.018316504387546596,
+            "lower": -0.056165413533834564,
+            "repairs": 36,
+            "harms": 45,
+            "flips": 81
+          }
+        },
+        {
+          "name": "REL-OLDER",
+          "ba": 0.46172917417958936,
+          "vsLAST": {
+            "delta": 0.02114136314460873,
+            "lower": -0.01385702209878034,
+            "repairs": 45,
+            "harms": 35,
+            "flips": 80
+          },
+          "vsCOUNT": {
+            "delta": -0.09101153984853948,
+            "lower": -0.145690335904756,
+            "repairs": 104,
+            "harms": 133,
+            "flips": 237
+          },
+          "vsREL": {
+            "delta": 0.014499939896622186,
+            "lower": -0.03783783783783791,
+            "repairs": 66,
+            "harms": 58,
+            "flips": 124
+          },
+          "vsSHAPE": {
+            "delta": -0.0017580238009375997,
+            "lower": -0.053167420814479734,
+            "repairs": 92,
+            "harms": 88,
+            "flips": 180
+          },
+          "vsWIDTH": {
+            "delta": -0.030502464238490273,
+            "lower": -0.06398496240601521,
+            "repairs": 83,
+            "harms": 89,
+            "flips": 172
+          },
+          "vsCENTER": {
+            "delta": 0.014184397163120576,
+            "lower": -0.019498268845289463,
+            "repairs": 72,
+            "harms": 63,
+            "flips": 135
+          },
+          "vsCOARSE": {
+            "delta": 0.018316504387546596,
+            "lower": -0.015514592933947791,
+            "repairs": 45,
+            "harms": 36,
+            "flips": 81
+          },
+          "vsOLDER": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "REL-SWAP",
+          "ba": 0.4472292342829663,
+          "vsLAST": {
+            "delta": 0.006641423247986533,
+            "lower": -0.038643292682926836,
+            "repairs": 39,
+            "harms": 37,
+            "flips": 76
+          },
+          "vsCOUNT": {
+            "delta": -0.1055114797451617,
+            "lower": -0.15664164194466323,
+            "repairs": 88,
+            "harms": 125,
+            "flips": 213
+          },
+          "vsREL": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsSHAPE": {
+            "delta": -0.01625796369755979,
+            "lower": -0.061449075186163826,
+            "repairs": 56,
+            "harms": 60,
+            "flips": 116
+          },
+          "vsWIDTH": {
+            "delta": -0.045002404135112466,
+            "lower": -0.09493328525063104,
+            "repairs": 54,
+            "harms": 68,
+            "flips": 122
+          },
+          "vsCENTER": {
+            "delta": -0.0003155427335016182,
+            "lower": -0.02805429864253393,
+            "repairs": 32,
+            "harms": 31,
+            "flips": 63
+          },
+          "vsCOARSE": {
+            "delta": 0.0038165644909243916,
+            "lower": -0.04138065992292869,
+            "repairs": 38,
+            "harms": 37,
+            "flips": 75
+          },
+          "vsOLDER": {
+            "delta": -0.014499939896622186,
+            "lower": -0.06669396917849772,
+            "repairs": 58,
+            "harms": 66,
+            "flips": 124
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2016,
+      "hi": 2017,
+      "n": 366,
+      "train": 1063,
+      "cal": 365,
+      "cls": [
+        156,
+        210
+      ],
+      "support": [
+        {
+          "name": "LAST",
+          "train": 2,
+          "test": 2,
+          "unseen": 0
+        },
+        {
+          "name": "COUNT8",
+          "train": 16,
+          "test": 16,
+          "unseen": 0
+        },
+        {
+          "name": "REL",
+          "train": 19,
+          "test": 13,
+          "unseen": 0
+        },
+        {
+          "name": "SHAPE",
+          "train": 19,
+          "test": 8,
+          "unseen": 0
+        },
+        {
+          "name": "WIDTH",
+          "train": 6,
+          "test": 4,
+          "unseen": 0
+        },
+        {
+          "name": "CENTER",
+          "train": 6,
+          "test": 5,
+          "unseen": 0
+        },
+        {
+          "name": "COARSE",
+          "train": 2,
+          "test": 2,
+          "unseen": 0
+        },
+        {
+          "name": "REL-OLDER",
+          "train": 19,
+          "test": 13,
+          "unseen": 0
+        },
+        {
+          "name": "REL-SWAP",
+          "train": 19,
+          "test": 13,
+          "unseen": 0
+        }
+      ],
+      "diag": {
+        "relShape": 220,
+        "relOlder": 250,
+        "relSwap": 366,
+        "degenerate": 0
+      },
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.46932234432234327,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.08021978021978023,
+            "lower": -0.13005780346820792,
+            "repairs": 94,
+            "harms": 118,
+            "flips": 212
+          },
+          "vsREL": {
+            "delta": -0.012728937728937729,
+            "lower": -0.03132460938680528,
+            "repairs": 11,
+            "harms": 16,
+            "flips": 27
+          },
+          "vsSHAPE": {
+            "delta": -0.013003663003662994,
+            "lower": -0.04922067268252668,
+            "repairs": 60,
+            "harms": 53,
+            "flips": 113
+          },
+          "vsWIDTH": {
+            "delta": -0.007142857142857133,
+            "lower": -0.03990451255197921,
+            "repairs": 67,
+            "harms": 52,
+            "flips": 119
+          },
+          "vsCENTER": {
+            "delta": 0.014468864468864475,
+            "lower": -0.01143704166016539,
+            "repairs": 33,
+            "harms": 20,
+            "flips": 53
+          },
+          "vsCOARSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsOLDER": {
+            "delta": -0.028663003663003665,
+            "lower": -0.06811286407766994,
+            "repairs": 34,
+            "harms": 36,
+            "flips": 70
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5495421245421231,
+          "vsLAST": {
+            "delta": 0.08021978021978023,
+            "lower": 0.02702287260206611,
+            "repairs": 118,
+            "harms": 94,
+            "flips": 212
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREL": {
+            "delta": 0.06749084249084254,
+            "lower": 0.01531309816789717,
+            "repairs": 113,
+            "harms": 94,
+            "flips": 207
+          },
+          "vsSHAPE": {
+            "delta": 0.06721611721611724,
+            "lower": 0.009166666666666982,
+            "repairs": 99,
+            "harms": 68,
+            "flips": 167
+          },
+          "vsWIDTH": {
+            "delta": 0.07307692307692312,
+            "lower": 0.023779060695895974,
+            "repairs": 118,
+            "harms": 79,
+            "flips": 197
+          },
+          "vsCENTER": {
+            "delta": 0.09468864468864473,
+            "lower": 0.04308202154101066,
+            "repairs": 113,
+            "harms": 76,
+            "flips": 189
+          },
+          "vsCOARSE": {
+            "delta": 0.08021978021978023,
+            "lower": 0.02702287260206611,
+            "repairs": 118,
+            "harms": 94,
+            "flips": 212
+          },
+          "vsOLDER": {
+            "delta": 0.051556776556776526,
+            "lower": -0.0005962391071703851,
+            "repairs": 110,
+            "harms": 88,
+            "flips": 198
+          }
+        },
+        {
+          "name": "REL",
+          "ba": 0.48205128205128095,
+          "vsLAST": {
+            "delta": 0.012728937728937729,
+            "lower": -0.00532957608429307,
+            "repairs": 16,
+            "harms": 11,
+            "flips": 27
+          },
+          "vsCOUNT": {
+            "delta": -0.06749084249084254,
+            "lower": -0.11274810095564815,
+            "repairs": 94,
+            "harms": 113,
+            "flips": 207
+          },
+          "vsREL": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsSHAPE": {
+            "delta": -0.00027472527472524946,
+            "lower": -0.03803370615304904,
+            "repairs": 65,
+            "harms": 53,
+            "flips": 118
+          },
+          "vsWIDTH": {
+            "delta": 0.005586080586080619,
+            "lower": -0.024888341290620678,
+            "repairs": 81,
+            "harms": 61,
+            "flips": 142
+          },
+          "vsCENTER": {
+            "delta": 0.027197802197802202,
+            "lower": -0.002014629308207283,
+            "repairs": 42,
+            "harms": 24,
+            "flips": 66
+          },
+          "vsCOARSE": {
+            "delta": 0.012728937728937729,
+            "lower": -0.00532957608429307,
+            "repairs": 16,
+            "harms": 11,
+            "flips": 27
+          },
+          "vsOLDER": {
+            "delta": -0.01593406593406592,
+            "lower": -0.05231975207364874,
+            "repairs": 44,
+            "harms": 41,
+            "flips": 85
+          }
+        },
+        {
+          "name": "SHAPE",
+          "ba": 0.48232600732600617,
+          "vsLAST": {
+            "delta": 0.013003663003662994,
+            "lower": -0.022710210210210177,
+            "repairs": 53,
+            "harms": 60,
+            "flips": 113
+          },
+          "vsCOUNT": {
+            "delta": -0.06721611721611724,
+            "lower": -0.11862827322709901,
+            "repairs": 68,
+            "harms": 99,
+            "flips": 167
+          },
+          "vsREL": {
+            "delta": 0.00027472527472524946,
+            "lower": -0.03756916498993964,
+            "repairs": 53,
+            "harms": 65,
+            "flips": 118
+          },
+          "vsSHAPE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsWIDTH": {
+            "delta": 0.005860805860805859,
+            "lower": -0.03472222222222225,
+            "repairs": 69,
+            "harms": 61,
+            "flips": 130
+          },
+          "vsCENTER": {
+            "delta": 0.027472527472527465,
+            "lower": -0.005870196771391768,
+            "repairs": 42,
+            "harms": 36,
+            "flips": 78
+          },
+          "vsCOARSE": {
+            "delta": 0.013003663003662994,
+            "lower": -0.022710210210210177,
+            "repairs": 53,
+            "harms": 60,
+            "flips": 113
+          },
+          "vsOLDER": {
+            "delta": -0.015659340659340687,
+            "lower": -0.06208791208791217,
+            "repairs": 60,
+            "harms": 69,
+            "flips": 129
+          }
+        },
+        {
+          "name": "WIDTH",
+          "ba": 0.4764652014652003,
+          "vsLAST": {
+            "delta": 0.007142857142857133,
+            "lower": -0.02515723270440241,
+            "repairs": 52,
+            "harms": 67,
+            "flips": 119
+          },
+          "vsCOUNT": {
+            "delta": -0.07307692307692312,
+            "lower": -0.11328581269280305,
+            "repairs": 79,
+            "harms": 118,
+            "flips": 197
+          },
+          "vsREL": {
+            "delta": -0.005586080586080619,
+            "lower": -0.03825136612021861,
+            "repairs": 61,
+            "harms": 81,
+            "flips": 142
+          },
+          "vsSHAPE": {
+            "delta": -0.005860805860805859,
+            "lower": -0.0478520103959639,
+            "repairs": 61,
+            "harms": 69,
+            "flips": 130
+          },
+          "vsWIDTH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCENTER": {
+            "delta": 0.021611721611721604,
+            "lower": -0.009470151042915351,
+            "repairs": 41,
+            "harms": 43,
+            "flips": 84
+          },
+          "vsCOARSE": {
+            "delta": 0.007142857142857133,
+            "lower": -0.02515723270440241,
+            "repairs": 52,
+            "harms": 67,
+            "flips": 119
+          },
+          "vsOLDER": {
+            "delta": -0.021520146520146534,
+            "lower": -0.0545634920634921,
+            "repairs": 43,
+            "harms": 60,
+            "flips": 103
+          }
+        },
+        {
+          "name": "CENTER",
+          "ba": 0.4548534798534788,
+          "vsLAST": {
+            "delta": -0.014468864468864475,
+            "lower": -0.042023382122802155,
+            "repairs": 20,
+            "harms": 33,
+            "flips": 53
+          },
+          "vsCOUNT": {
+            "delta": -0.09468864468864473,
+            "lower": -0.144244561319627,
+            "repairs": 76,
+            "harms": 113,
+            "flips": 189
+          },
+          "vsREL": {
+            "delta": -0.027197802197802202,
+            "lower": -0.05518860778669899,
+            "repairs": 24,
+            "harms": 42,
+            "flips": 66
+          },
+          "vsSHAPE": {
+            "delta": -0.027472527472527465,
+            "lower": -0.059900015149219825,
+            "repairs": 36,
+            "harms": 42,
+            "flips": 78
+          },
+          "vsWIDTH": {
+            "delta": -0.021611721611721604,
+            "lower": -0.05468142968142959,
+            "repairs": 43,
+            "harms": 41,
+            "flips": 84
+          },
+          "vsCENTER": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOARSE": {
+            "delta": -0.014468864468864475,
+            "lower": -0.042023382122802155,
+            "repairs": 20,
+            "harms": 33,
+            "flips": 53
+          },
+          "vsOLDER": {
+            "delta": -0.043131868131868145,
+            "lower": -0.07051435406698568,
+            "repairs": 38,
+            "harms": 53,
+            "flips": 91
+          }
+        },
+        {
+          "name": "COARSE",
+          "ba": 0.46932234432234327,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.08021978021978023,
+            "lower": -0.13005780346820792,
+            "repairs": 94,
+            "harms": 118,
+            "flips": 212
+          },
+          "vsREL": {
+            "delta": -0.012728937728937729,
+            "lower": -0.03132460938680528,
+            "repairs": 11,
+            "harms": 16,
+            "flips": 27
+          },
+          "vsSHAPE": {
+            "delta": -0.013003663003662994,
+            "lower": -0.04922067268252668,
+            "repairs": 60,
+            "harms": 53,
+            "flips": 113
+          },
+          "vsWIDTH": {
+            "delta": -0.007142857142857133,
+            "lower": -0.03990451255197921,
+            "repairs": 67,
+            "harms": 52,
+            "flips": 119
+          },
+          "vsCENTER": {
+            "delta": 0.014468864468864475,
+            "lower": -0.01143704166016539,
+            "repairs": 33,
+            "harms": 20,
+            "flips": 53
+          },
+          "vsCOARSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsOLDER": {
+            "delta": -0.028663003663003665,
+            "lower": -0.06811286407766994,
+            "repairs": 34,
+            "harms": 36,
+            "flips": 70
+          }
+        },
+        {
+          "name": "REL-OLDER",
+          "ba": 0.49798534798534677,
+          "vsLAST": {
+            "delta": 0.028663003663003665,
+            "lower": -0.011494252873563236,
+            "repairs": 36,
+            "harms": 34,
+            "flips": 70
+          },
+          "vsCOUNT": {
+            "delta": -0.051556776556776526,
+            "lower": -0.09553418279833373,
+            "repairs": 88,
+            "harms": 110,
+            "flips": 198
+          },
+          "vsREL": {
+            "delta": 0.01593406593406592,
+            "lower": -0.022702087513851905,
+            "repairs": 41,
+            "harms": 44,
+            "flips": 85
+          },
+          "vsSHAPE": {
+            "delta": 0.015659340659340687,
+            "lower": -0.030274403958614457,
+            "repairs": 69,
+            "harms": 60,
+            "flips": 129
+          },
+          "vsWIDTH": {
+            "delta": 0.021520146520146534,
+            "lower": -0.013049645390071002,
+            "repairs": 60,
+            "harms": 43,
+            "flips": 103
+          },
+          "vsCENTER": {
+            "delta": 0.043131868131868145,
+            "lower": 0.017154420921544206,
+            "repairs": 53,
+            "harms": 38,
+            "flips": 91
+          },
+          "vsCOARSE": {
+            "delta": 0.028663003663003665,
+            "lower": -0.011494252873563236,
+            "repairs": 36,
+            "harms": 34,
+            "flips": 70
+          },
+          "vsOLDER": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "REL-SWAP",
+          "ba": 0.48205128205128095,
+          "vsLAST": {
+            "delta": 0.012728937728937729,
+            "lower": -0.00532957608429307,
+            "repairs": 16,
+            "harms": 11,
+            "flips": 27
+          },
+          "vsCOUNT": {
+            "delta": -0.06749084249084254,
+            "lower": -0.11274810095564815,
+            "repairs": 94,
+            "harms": 113,
+            "flips": 207
+          },
+          "vsREL": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsSHAPE": {
+            "delta": -0.00027472527472524946,
+            "lower": -0.03803370615304904,
+            "repairs": 65,
+            "harms": 53,
+            "flips": 118
+          },
+          "vsWIDTH": {
+            "delta": 0.005586080586080619,
+            "lower": -0.024888341290620678,
+            "repairs": 81,
+            "harms": 61,
+            "flips": 142
+          },
+          "vsCENTER": {
+            "delta": 0.027197802197802202,
+            "lower": -0.002014629308207283,
+            "repairs": 42,
+            "harms": 24,
+            "flips": 66
+          },
+          "vsCOARSE": {
+            "delta": 0.012728937728937729,
+            "lower": -0.00532957608429307,
+            "repairs": 16,
+            "harms": 11,
+            "flips": 27
+          },
+          "vsOLDER": {
+            "delta": -0.01593406593406592,
+            "lower": -0.05231975207364874,
+            "repairs": 44,
+            "harms": 41,
+            "flips": 85
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2017,
+      "hi": 2018,
+      "n": 365,
+      "train": 1428,
+      "cal": 366,
+      "cls": [
+        148,
+        217
+      ],
+      "support": [
+        {
+          "name": "LAST",
+          "train": 2,
+          "test": 2,
+          "unseen": 0
+        },
+        {
+          "name": "COUNT8",
+          "train": 16,
+          "test": 15,
+          "unseen": 0
+        },
+        {
+          "name": "REL",
+          "train": 21,
+          "test": 10,
+          "unseen": 0
+        },
+        {
+          "name": "SHAPE",
+          "train": 21,
+          "test": 8,
+          "unseen": 0
+        },
+        {
+          "name": "WIDTH",
+          "train": 6,
+          "test": 4,
+          "unseen": 0
+        },
+        {
+          "name": "CENTER",
+          "train": 6,
+          "test": 4,
+          "unseen": 0
+        },
+        {
+          "name": "COARSE",
+          "train": 4,
+          "test": 2,
+          "unseen": 0
+        },
+        {
+          "name": "REL-OLDER",
+          "train": 21,
+          "test": 10,
+          "unseen": 0
+        },
+        {
+          "name": "REL-SWAP",
+          "train": 21,
+          "test": 10,
+          "unseen": 0
+        }
+      ],
+      "diag": {
+        "relShape": 205,
+        "relOlder": 234,
+        "relSwap": 365,
+        "degenerate": 0
+      },
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5340328808070743,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": 0.04223751401170757,
+            "lower": -0.014117909212453157,
+            "repairs": 115,
+            "harms": 99,
+            "flips": 214
+          },
+          "vsREL": {
+            "delta": 0.02793000373645535,
+            "lower": -0.016587170549746302,
+            "repairs": 71,
+            "harms": 71,
+            "flips": 142
+          },
+          "vsSHAPE": {
+            "delta": 0.06745858761987787,
+            "lower": 0.03367480383609418,
+            "repairs": 119,
+            "harms": 79,
+            "flips": 198
+          },
+          "vsWIDTH": {
+            "delta": 0.04578714659359819,
+            "lower": 0.004858934169278949,
+            "repairs": 106,
+            "harms": 81,
+            "flips": 187
+          },
+          "vsCENTER": {
+            "delta": 0.03411072362685266,
+            "lower": 0.0099828515433611,
+            "repairs": 28,
+            "harms": 9,
+            "flips": 37
+          },
+          "vsCOARSE": {
+            "delta": 0.03403288080707434,
+            "lower": 0.0008390324214792196,
+            "repairs": 66,
+            "harms": 82,
+            "flips": 148
+          },
+          "vsOLDER": {
+            "delta": 0.0302497197658488,
+            "lower": -0.027823727916363474,
+            "repairs": 100,
+            "harms": 92,
+            "flips": 192
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.4917953667953665,
+          "vsLAST": {
+            "delta": -0.04223751401170757,
+            "lower": -0.1002721213233046,
+            "repairs": 99,
+            "harms": 115,
+            "flips": 214
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREL": {
+            "delta": -0.014307510275252218,
+            "lower": -0.06731175016579252,
+            "repairs": 82,
+            "harms": 98,
+            "flips": 180
+          },
+          "vsSHAPE": {
+            "delta": 0.025221073608170323,
+            "lower": -0.030208530208530267,
+            "repairs": 107,
+            "harms": 83,
+            "flips": 190
+          },
+          "vsWIDTH": {
+            "delta": 0.003549632581890654,
+            "lower": -0.05436255249966131,
+            "repairs": 92,
+            "harms": 83,
+            "flips": 175
+          },
+          "vsCENTER": {
+            "delta": -0.008126790384854898,
+            "lower": -0.06150366221456278,
+            "repairs": 105,
+            "harms": 102,
+            "flips": 207
+          },
+          "vsCOARSE": {
+            "delta": -0.008204633204633107,
+            "lower": -0.05689393939393948,
+            "repairs": 61,
+            "harms": 93,
+            "flips": 154
+          },
+          "vsOLDER": {
+            "delta": -0.011987794245858767,
+            "lower": -0.06572544499935969,
+            "repairs": 76,
+            "harms": 84,
+            "flips": 160
+          }
+        },
+        {
+          "name": "REL",
+          "ba": 0.5061028770706184,
+          "vsLAST": {
+            "delta": -0.02793000373645535,
+            "lower": -0.07106446301925015,
+            "repairs": 71,
+            "harms": 71,
+            "flips": 142
+          },
+          "vsCOUNT": {
+            "delta": 0.014307510275252218,
+            "lower": -0.03300360261342124,
+            "repairs": 98,
+            "harms": 82,
+            "flips": 180
+          },
+          "vsREL": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsSHAPE": {
+            "delta": 0.03952858388342243,
+            "lower": 0.0042077859175393825,
+            "repairs": 91,
+            "harms": 51,
+            "flips": 142
+          },
+          "vsWIDTH": {
+            "delta": 0.01785714285714287,
+            "lower": -0.022717056254816327,
+            "repairs": 75,
+            "harms": 50,
+            "flips": 125
+          },
+          "vsCENTER": {
+            "delta": 0.0061807198903973196,
+            "lower": -0.04012863534675602,
+            "repairs": 80,
+            "harms": 61,
+            "flips": 141
+          },
+          "vsCOARSE": {
+            "delta": 0.006102877070619,
+            "lower": -0.02620155038759691,
+            "repairs": 40,
+            "harms": 56,
+            "flips": 96
+          },
+          "vsOLDER": {
+            "delta": 0.0023197160293934524,
+            "lower": -0.04694559633595345,
+            "repairs": 84,
+            "harms": 76,
+            "flips": 160
+          }
+        },
+        {
+          "name": "SHAPE",
+          "ba": 0.4665742931871966,
+          "vsLAST": {
+            "delta": -0.06745858761987787,
+            "lower": -0.10147286821705417,
+            "repairs": 79,
+            "harms": 119,
+            "flips": 198
+          },
+          "vsCOUNT": {
+            "delta": -0.025221073608170323,
+            "lower": -0.07440005274261614,
+            "repairs": 83,
+            "harms": 107,
+            "flips": 190
+          },
+          "vsREL": {
+            "delta": -0.03952858388342243,
+            "lower": -0.07182417723139964,
+            "repairs": 51,
+            "harms": 91,
+            "flips": 142
+          },
+          "vsSHAPE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsWIDTH": {
+            "delta": -0.021671441026279742,
+            "lower": -0.05745663650075423,
+            "repairs": 62,
+            "harms": 77,
+            "flips": 139
+          },
+          "vsCENTER": {
+            "delta": -0.03334786399302527,
+            "lower": -0.07118902439024391,
+            "repairs": 70,
+            "harms": 91,
+            "flips": 161
+          },
+          "vsCOARSE": {
+            "delta": -0.033425706812803324,
+            "lower": -0.06452634245187394,
+            "repairs": 89,
+            "harms": 145,
+            "flips": 234
+          },
+          "vsOLDER": {
+            "delta": -0.03720886785402905,
+            "lower": -0.09040117237589294,
+            "repairs": 81,
+            "harms": 113,
+            "flips": 194
+          }
+        },
+        {
+          "name": "WIDTH",
+          "ba": 0.4882457342134761,
+          "vsLAST": {
+            "delta": -0.04578714659359819,
+            "lower": -0.08401253918495283,
+            "repairs": 81,
+            "harms": 106,
+            "flips": 187
+          },
+          "vsCOUNT": {
+            "delta": -0.003549632581890654,
+            "lower": -0.05537310709724476,
+            "repairs": 83,
+            "harms": 92,
+            "flips": 175
+          },
+          "vsREL": {
+            "delta": -0.01785714285714287,
+            "lower": -0.05732384696998061,
+            "repairs": 50,
+            "harms": 75,
+            "flips": 125
+          },
+          "vsSHAPE": {
+            "delta": 0.021671441026279742,
+            "lower": -0.013121084960165529,
+            "repairs": 77,
+            "harms": 62,
+            "flips": 139
+          },
+          "vsWIDTH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCENTER": {
+            "delta": -0.011676422966745547,
+            "lower": -0.05405613344001968,
+            "repairs": 83,
+            "harms": 89,
+            "flips": 172
+          },
+          "vsCOARSE": {
+            "delta": -0.011754265786523794,
+            "lower": -0.046731704314642464,
+            "repairs": 77,
+            "harms": 118,
+            "flips": 195
+          },
+          "vsOLDER": {
+            "delta": -0.015537426827749407,
+            "lower": -0.06966639078118038,
+            "repairs": 80,
+            "harms": 97,
+            "flips": 177
+          }
+        },
+        {
+          "name": "CENTER",
+          "ba": 0.49992215718022176,
+          "vsLAST": {
+            "delta": -0.03411072362685266,
+            "lower": -0.05784980784980786,
+            "repairs": 9,
+            "harms": 28,
+            "flips": 37
+          },
+          "vsCOUNT": {
+            "delta": 0.008126790384854898,
+            "lower": -0.04809061088073292,
+            "repairs": 102,
+            "harms": 105,
+            "flips": 207
+          },
+          "vsREL": {
+            "delta": -0.0061807198903973196,
+            "lower": -0.06048918776371311,
+            "repairs": 61,
+            "harms": 80,
+            "flips": 141
+          },
+          "vsSHAPE": {
+            "delta": 0.03334786399302527,
+            "lower": -0.00995297805642631,
+            "repairs": 91,
+            "harms": 70,
+            "flips": 161
+          },
+          "vsWIDTH": {
+            "delta": 0.011676422966745547,
+            "lower": -0.040154766549616486,
+            "repairs": 89,
+            "harms": 83,
+            "flips": 172
+          },
+          "vsCENTER": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOARSE": {
+            "delta": -0.0000778428197782048,
+            "lower": -0.04441860465116275,
+            "repairs": 75,
+            "harms": 110,
+            "flips": 185
+          },
+          "vsOLDER": {
+            "delta": -0.003861003861003863,
+            "lower": -0.06262664640324203,
+            "repairs": 93,
+            "harms": 104,
+            "flips": 197
+          }
+        },
+        {
+          "name": "COARSE",
+          "ba": 0.49999999999999845,
+          "vsLAST": {
+            "delta": -0.03403288080707434,
+            "lower": -0.06168554378273061,
+            "repairs": 82,
+            "harms": 66,
+            "flips": 148
+          },
+          "vsCOUNT": {
+            "delta": 0.008204633204633107,
+            "lower": -0.0351525931473509,
+            "repairs": 93,
+            "harms": 61,
+            "flips": 154
+          },
+          "vsREL": {
+            "delta": -0.006102877070619,
+            "lower": -0.03446054750402573,
+            "repairs": 56,
+            "harms": 40,
+            "flips": 96
+          },
+          "vsSHAPE": {
+            "delta": 0.033425706812803324,
+            "lower": 0.004935941078170379,
+            "repairs": 145,
+            "harms": 89,
+            "flips": 234
+          },
+          "vsWIDTH": {
+            "delta": 0.011754265786523794,
+            "lower": -0.023412698412698517,
+            "repairs": 118,
+            "harms": 77,
+            "flips": 195
+          },
+          "vsCENTER": {
+            "delta": 0.0000778428197782048,
+            "lower": -0.03609855478449083,
+            "repairs": 110,
+            "harms": 75,
+            "flips": 185
+          },
+          "vsCOARSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsOLDER": {
+            "delta": -0.003783161041225544,
+            "lower": -0.043560606060605966,
+            "repairs": 79,
+            "harms": 55,
+            "flips": 134
+          }
+        },
+        {
+          "name": "REL-OLDER",
+          "ba": 0.5037831610412252,
+          "vsLAST": {
+            "delta": -0.0302497197658488,
+            "lower": -0.08150470219435743,
+            "repairs": 92,
+            "harms": 100,
+            "flips": 192
+          },
+          "vsCOUNT": {
+            "delta": 0.011987794245858767,
+            "lower": -0.032416666666666774,
+            "repairs": 84,
+            "harms": 76,
+            "flips": 160
+          },
+          "vsREL": {
+            "delta": -0.0023197160293934524,
+            "lower": -0.04746031746031765,
+            "repairs": 76,
+            "harms": 84,
+            "flips": 160
+          },
+          "vsSHAPE": {
+            "delta": 0.03720886785402905,
+            "lower": -0.008189571622406995,
+            "repairs": 113,
+            "harms": 81,
+            "flips": 194
+          },
+          "vsWIDTH": {
+            "delta": 0.015537426827749407,
+            "lower": -0.032936507936507986,
+            "repairs": 97,
+            "harms": 80,
+            "flips": 177
+          },
+          "vsCENTER": {
+            "delta": 0.003861003861003863,
+            "lower": -0.045066873425082504,
+            "repairs": 104,
+            "harms": 93,
+            "flips": 197
+          },
+          "vsCOARSE": {
+            "delta": 0.003783161041225544,
+            "lower": -0.036507062924234154,
+            "repairs": 55,
+            "harms": 79,
+            "flips": 134
+          },
+          "vsOLDER": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "REL-SWAP",
+          "ba": 0.5061028770706184,
+          "vsLAST": {
+            "delta": -0.02793000373645535,
+            "lower": -0.07106446301925015,
+            "repairs": 71,
+            "harms": 71,
+            "flips": 142
+          },
+          "vsCOUNT": {
+            "delta": 0.014307510275252218,
+            "lower": -0.03300360261342124,
+            "repairs": 98,
+            "harms": 82,
+            "flips": 180
+          },
+          "vsREL": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsSHAPE": {
+            "delta": 0.03952858388342243,
+            "lower": 0.0042077859175393825,
+            "repairs": 91,
+            "harms": 51,
+            "flips": 142
+          },
+          "vsWIDTH": {
+            "delta": 0.01785714285714287,
+            "lower": -0.022717056254816327,
+            "repairs": 75,
+            "harms": 50,
+            "flips": 125
+          },
+          "vsCENTER": {
+            "delta": 0.0061807198903973196,
+            "lower": -0.04012863534675602,
+            "repairs": 80,
+            "harms": 61,
+            "flips": 141
+          },
+          "vsCOARSE": {
+            "delta": 0.006102877070619,
+            "lower": -0.02620155038759691,
+            "repairs": 40,
+            "harms": 56,
+            "flips": 96
+          },
+          "vsOLDER": {
+            "delta": 0.0023197160293934524,
+            "lower": -0.04694559633595345,
+            "repairs": 84,
+            "harms": 76,
+            "flips": 160
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2018,
+      "hi": 2019,
+      "n": 365,
+      "train": 1794,
+      "cal": 365,
+      "cls": [
+        186,
+        179
+      ],
+      "support": [
+        {
+          "name": "LAST",
+          "train": 2,
+          "test": 2,
+          "unseen": 0
+        },
+        {
+          "name": "COUNT8",
+          "train": 16,
+          "test": 13,
+          "unseen": 0
+        },
+        {
+          "name": "REL",
+          "train": 21,
+          "test": 9,
+          "unseen": 0
+        },
+        {
+          "name": "SHAPE",
+          "train": 21,
+          "test": 8,
+          "unseen": 0
+        },
+        {
+          "name": "WIDTH",
+          "train": 6,
+          "test": 4,
+          "unseen": 0
+        },
+        {
+          "name": "CENTER",
+          "train": 6,
+          "test": 4,
+          "unseen": 0
+        },
+        {
+          "name": "COARSE",
+          "train": 4,
+          "test": 2,
+          "unseen": 0
+        },
+        {
+          "name": "REL-OLDER",
+          "train": 21,
+          "test": 9,
+          "unseen": 0
+        },
+        {
+          "name": "REL-SWAP",
+          "train": 21,
+          "test": 9,
+          "unseen": 0
+        }
+      ],
+      "diag": {
+        "relShape": 203,
+        "relOlder": 249,
+        "relSwap": 365,
+        "degenerate": 0
+      },
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5563164534150308,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": 0.042845557758154615,
+            "lower": 0.009609609609609597,
+            "repairs": 55,
+            "harms": 40,
+            "flips": 95
+          },
+          "vsREL": {
+            "delta": 0.0472307322640716,
+            "lower": 0.0024169819251786445,
+            "repairs": 59,
+            "harms": 41,
+            "flips": 100
+          },
+          "vsSHAPE": {
+            "delta": 0.035246590977353255,
+            "lower": -0.012050911716916616,
+            "repairs": 77,
+            "harms": 66,
+            "flips": 143
+          },
+          "vsWIDTH": {
+            "delta": 0.028353457079353633,
+            "lower": -0.02673796791443856,
+            "repairs": 88,
+            "harms": 78,
+            "flips": 166
+          },
+          "vsCENTER": {
+            "delta": 0.010902865381149754,
+            "lower": -0.01112813119480989,
+            "repairs": 27,
+            "harms": 24,
+            "flips": 51
+          },
+          "vsCOARSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsOLDER": {
+            "delta": 0.012029194449450359,
+            "lower": -0.017220153735287014,
+            "repairs": 46,
+            "harms": 40,
+            "flips": 86
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5134708956568756,
+          "vsLAST": {
+            "delta": -0.042845557758154615,
+            "lower": -0.07593984962406014,
+            "repairs": 40,
+            "harms": 55,
+            "flips": 95
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREL": {
+            "delta": 0.0043851745059169875,
+            "lower": -0.031402054424220595,
+            "repairs": 72,
+            "harms": 69,
+            "flips": 141
+          },
+          "vsSHAPE": {
+            "delta": -0.007598966780801353,
+            "lower": -0.04338244173409031,
+            "repairs": 73,
+            "harms": 77,
+            "flips": 150
+          },
+          "vsWIDTH": {
+            "delta": -0.014492100678800985,
+            "lower": -0.05787593081912079,
+            "repairs": 88,
+            "harms": 93,
+            "flips": 181
+          },
+          "vsCENTER": {
+            "delta": -0.03194269237700487,
+            "lower": -0.06416035581199662,
+            "repairs": 52,
+            "harms": 64,
+            "flips": 116
+          },
+          "vsCOARSE": {
+            "delta": -0.042845557758154615,
+            "lower": -0.07593984962406014,
+            "repairs": 40,
+            "harms": 55,
+            "flips": 95
+          },
+          "vsOLDER": {
+            "delta": -0.030816363308704253,
+            "lower": -0.07002763260647557,
+            "repairs": 71,
+            "harms": 80,
+            "flips": 151
+          }
+        },
+        {
+          "name": "REL",
+          "ba": 0.5090857211509593,
+          "vsLAST": {
+            "delta": -0.0472307322640716,
+            "lower": -0.09285113793310515,
+            "repairs": 41,
+            "harms": 59,
+            "flips": 100
+          },
+          "vsCOUNT": {
+            "delta": -0.0043851745059169875,
+            "lower": -0.039860076867643576,
+            "repairs": 69,
+            "harms": 72,
+            "flips": 141
+          },
+          "vsREL": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsSHAPE": {
+            "delta": -0.01198414128671835,
+            "lower": -0.05337837837837814,
+            "repairs": 88,
+            "harms": 95,
+            "flips": 183
+          },
+          "vsWIDTH": {
+            "delta": -0.018877275184717986,
+            "lower": -0.06744360902255635,
+            "repairs": 90,
+            "harms": 98,
+            "flips": 188
+          },
+          "vsCENTER": {
+            "delta": -0.036327866882921875,
+            "lower": -0.07781884841928113,
+            "repairs": 52,
+            "harms": 67,
+            "flips": 119
+          },
+          "vsCOARSE": {
+            "delta": -0.0472307322640716,
+            "lower": -0.09285113793310515,
+            "repairs": 41,
+            "harms": 59,
+            "flips": 100
+          },
+          "vsOLDER": {
+            "delta": -0.035201537814621243,
+            "lower": -0.0717293233082707,
+            "repairs": 52,
+            "harms": 64,
+            "flips": 116
+          }
+        },
+        {
+          "name": "SHAPE",
+          "ba": 0.5210698624376768,
+          "vsLAST": {
+            "delta": -0.035246590977353255,
+            "lower": -0.08138138138138144,
+            "repairs": 66,
+            "harms": 77,
+            "flips": 143
+          },
+          "vsCOUNT": {
+            "delta": 0.007598966780801353,
+            "lower": -0.03338737764967277,
+            "repairs": 77,
+            "harms": 73,
+            "flips": 150
+          },
+          "vsREL": {
+            "delta": 0.01198414128671835,
+            "lower": -0.029772727272727124,
+            "repairs": 95,
+            "harms": 88,
+            "flips": 183
+          },
+          "vsSHAPE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsWIDTH": {
+            "delta": -0.006893133897999623,
+            "lower": -0.06120026445486229,
+            "repairs": 61,
+            "harms": 62,
+            "flips": 123
+          },
+          "vsCENTER": {
+            "delta": -0.02434372559620351,
+            "lower": -0.06250375443022765,
+            "repairs": 44,
+            "harms": 52,
+            "flips": 96
+          },
+          "vsCOARSE": {
+            "delta": -0.035246590977353255,
+            "lower": -0.08138138138138144,
+            "repairs": 66,
+            "harms": 77,
+            "flips": 143
+          },
+          "vsOLDER": {
+            "delta": -0.02321739652790289,
+            "lower": -0.07297110590496782,
+            "repairs": 101,
+            "harms": 106,
+            "flips": 207
+          }
+        },
+        {
+          "name": "WIDTH",
+          "ba": 0.527962996335677,
+          "vsLAST": {
+            "delta": -0.028353457079353633,
+            "lower": -0.07897897897897899,
+            "repairs": 78,
+            "harms": 88,
+            "flips": 166
+          },
+          "vsCOUNT": {
+            "delta": 0.014492100678800985,
+            "lower": -0.024597307368673958,
+            "repairs": 93,
+            "harms": 88,
+            "flips": 181
+          },
+          "vsREL": {
+            "delta": 0.018877275184717986,
+            "lower": -0.02616541353383442,
+            "repairs": 98,
+            "harms": 90,
+            "flips": 188
+          },
+          "vsSHAPE": {
+            "delta": 0.006893133897999623,
+            "lower": -0.043187018304431675,
+            "repairs": 62,
+            "harms": 61,
+            "flips": 123
+          },
+          "vsWIDTH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCENTER": {
+            "delta": -0.017450591698203885,
+            "lower": -0.06558878280189756,
+            "repairs": 64,
+            "harms": 71,
+            "flips": 135
+          },
+          "vsCOARSE": {
+            "delta": -0.028353457079353633,
+            "lower": -0.07897897897897899,
+            "repairs": 78,
+            "harms": 88,
+            "flips": 166
+          },
+          "vsOLDER": {
+            "delta": -0.016324262629903257,
+            "lower": -0.06307442782483327,
+            "repairs": 84,
+            "harms": 88,
+            "flips": 172
+          }
+        },
+        {
+          "name": "CENTER",
+          "ba": 0.5454135880338807,
+          "vsLAST": {
+            "delta": -0.010902865381149754,
+            "lower": -0.033458646616541354,
+            "repairs": 24,
+            "harms": 27,
+            "flips": 51
+          },
+          "vsCOUNT": {
+            "delta": 0.03194269237700487,
+            "lower": -0.002867351228006965,
+            "repairs": 64,
+            "harms": 52,
+            "flips": 116
+          },
+          "vsREL": {
+            "delta": 0.036327866882921875,
+            "lower": -0.0070797258297259245,
+            "repairs": 67,
+            "harms": 52,
+            "flips": 119
+          },
+          "vsSHAPE": {
+            "delta": 0.02434372559620351,
+            "lower": -0.01493993993993996,
+            "repairs": 52,
+            "harms": 44,
+            "flips": 96
+          },
+          "vsWIDTH": {
+            "delta": 0.017450591698203885,
+            "lower": -0.033708708708708734,
+            "repairs": 71,
+            "harms": 64,
+            "flips": 135
+          },
+          "vsCENTER": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOARSE": {
+            "delta": -0.010902865381149754,
+            "lower": -0.033458646616541354,
+            "repairs": 24,
+            "harms": 27,
+            "flips": 51
+          },
+          "vsOLDER": {
+            "delta": 0.0011263290683006118,
+            "lower": -0.0347573458574181,
+            "repairs": 69,
+            "harms": 66,
+            "flips": 135
+          }
+        },
+        {
+          "name": "COARSE",
+          "ba": 0.5563164534150308,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": 0.042845557758154615,
+            "lower": 0.009609609609609597,
+            "repairs": 55,
+            "harms": 40,
+            "flips": 95
+          },
+          "vsREL": {
+            "delta": 0.0472307322640716,
+            "lower": 0.0024169819251786445,
+            "repairs": 59,
+            "harms": 41,
+            "flips": 100
+          },
+          "vsSHAPE": {
+            "delta": 0.035246590977353255,
+            "lower": -0.012050911716916616,
+            "repairs": 77,
+            "harms": 66,
+            "flips": 143
+          },
+          "vsWIDTH": {
+            "delta": 0.028353457079353633,
+            "lower": -0.02673796791443856,
+            "repairs": 88,
+            "harms": 78,
+            "flips": 166
+          },
+          "vsCENTER": {
+            "delta": 0.010902865381149754,
+            "lower": -0.01112813119480989,
+            "repairs": 27,
+            "harms": 24,
+            "flips": 51
+          },
+          "vsCOARSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsOLDER": {
+            "delta": 0.012029194449450359,
+            "lower": -0.017220153735287014,
+            "repairs": 46,
+            "harms": 40,
+            "flips": 86
+          }
+        },
+        {
+          "name": "REL-OLDER",
+          "ba": 0.544287258965581,
+          "vsLAST": {
+            "delta": -0.012029194449450359,
+            "lower": -0.043205428451330075,
+            "repairs": 40,
+            "harms": 46,
+            "flips": 86
+          },
+          "vsCOUNT": {
+            "delta": 0.030816363308704253,
+            "lower": -0.01022952592681606,
+            "repairs": 80,
+            "harms": 71,
+            "flips": 151
+          },
+          "vsREL": {
+            "delta": 0.035201537814621243,
+            "lower": 0.00018037518037515056,
+            "repairs": 64,
+            "harms": 52,
+            "flips": 116
+          },
+          "vsSHAPE": {
+            "delta": 0.02321739652790289,
+            "lower": -0.027842889770405353,
+            "repairs": 106,
+            "harms": 101,
+            "flips": 207
+          },
+          "vsWIDTH": {
+            "delta": 0.016324262629903257,
+            "lower": -0.031212466970934563,
+            "repairs": 88,
+            "harms": 84,
+            "flips": 172
+          },
+          "vsCENTER": {
+            "delta": -0.0011263290683006118,
+            "lower": -0.039189189189189205,
+            "repairs": 66,
+            "harms": 69,
+            "flips": 135
+          },
+          "vsCOARSE": {
+            "delta": -0.012029194449450359,
+            "lower": -0.043205428451330075,
+            "repairs": 40,
+            "harms": 46,
+            "flips": 86
+          },
+          "vsOLDER": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "REL-SWAP",
+          "ba": 0.5090857211509593,
+          "vsLAST": {
+            "delta": -0.0472307322640716,
+            "lower": -0.09285113793310515,
+            "repairs": 41,
+            "harms": 59,
+            "flips": 100
+          },
+          "vsCOUNT": {
+            "delta": -0.0043851745059169875,
+            "lower": -0.039860076867643576,
+            "repairs": 69,
+            "harms": 72,
+            "flips": 141
+          },
+          "vsREL": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsSHAPE": {
+            "delta": -0.01198414128671835,
+            "lower": -0.05337837837837814,
+            "repairs": 88,
+            "harms": 95,
+            "flips": 183
+          },
+          "vsWIDTH": {
+            "delta": -0.018877275184717986,
+            "lower": -0.06744360902255635,
+            "repairs": 90,
+            "harms": 98,
+            "flips": 188
+          },
+          "vsCENTER": {
+            "delta": -0.036327866882921875,
+            "lower": -0.07781884841928113,
+            "repairs": 52,
+            "harms": 67,
+            "flips": 119
+          },
+          "vsCOARSE": {
+            "delta": -0.0472307322640716,
+            "lower": -0.09285113793310515,
+            "repairs": 41,
+            "harms": 59,
+            "flips": 100
+          },
+          "vsOLDER": {
+            "delta": -0.035201537814621243,
+            "lower": -0.0717293233082707,
+            "repairs": 52,
+            "harms": 64,
+            "flips": 116
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2019,
+      "hi": 2020,
+      "n": 365,
+      "train": 2159,
+      "cal": 365,
+      "cls": [
+        177,
+        188
+      ],
+      "support": [
+        {
+          "name": "LAST",
+          "train": 2,
+          "test": 2,
+          "unseen": 0
+        },
+        {
+          "name": "COUNT8",
+          "train": 16,
+          "test": 14,
+          "unseen": 0
+        },
+        {
+          "name": "REL",
+          "train": 21,
+          "test": 8,
+          "unseen": 0
+        },
+        {
+          "name": "SHAPE",
+          "train": 21,
+          "test": 8,
+          "unseen": 0
+        },
+        {
+          "name": "WIDTH",
+          "train": 6,
+          "test": 4,
+          "unseen": 0
+        },
+        {
+          "name": "CENTER",
+          "train": 6,
+          "test": 4,
+          "unseen": 0
+        },
+        {
+          "name": "COARSE",
+          "train": 4,
+          "test": 2,
+          "unseen": 0
+        },
+        {
+          "name": "REL-OLDER",
+          "train": 21,
+          "test": 8,
+          "unseen": 0
+        },
+        {
+          "name": "REL-SWAP",
+          "train": 21,
+          "test": 8,
+          "unseen": 0
+        }
+      ],
+      "diag": {
+        "relShape": 209,
+        "relOlder": 255,
+        "relSwap": 365,
+        "degenerate": 0
+      },
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.48994771006130433,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.012441399206635402,
+            "lower": -0.07324400648921459,
+            "repairs": 113,
+            "harms": 116,
+            "flips": 229
+          },
+          "vsREL": {
+            "delta": -0.014334655607645132,
+            "lower": -0.0503514991287629,
+            "repairs": 63,
+            "harms": 71,
+            "flips": 134
+          },
+          "vsSHAPE": {
+            "delta": -0.016738790720038442,
+            "lower": -0.07719319489011309,
+            "repairs": 105,
+            "harms": 108,
+            "flips": 213
+          },
+          "vsWIDTH": {
+            "delta": -0.039713306887847064,
+            "lower": -0.09034950756665863,
+            "repairs": 85,
+            "harms": 99,
+            "flips": 184
+          },
+          "vsCENTER": {
+            "delta": 0.00226890251232118,
+            "lower": -0.03046060167601139,
+            "repairs": 62,
+            "harms": 65,
+            "flips": 127
+          },
+          "vsCOARSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsOLDER": {
+            "delta": -0.002809832912609681,
+            "lower": -0.0612030075187969,
+            "repairs": 88,
+            "harms": 88,
+            "flips": 176
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5023891092679392,
+          "vsLAST": {
+            "delta": 0.012441399206635402,
+            "lower": -0.05216405216405195,
+            "repairs": 116,
+            "harms": 113,
+            "flips": 229
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREL": {
+            "delta": -0.0018932564010097266,
+            "lower": -0.05631575746518234,
+            "repairs": 105,
+            "harms": 110,
+            "flips": 215
+          },
+          "vsSHAPE": {
+            "delta": -0.004297391513403056,
+            "lower": -0.041418963550110904,
+            "repairs": 67,
+            "harms": 67,
+            "flips": 134
+          },
+          "vsWIDTH": {
+            "delta": -0.027271907681211703,
+            "lower": -0.075686416184971,
+            "repairs": 84,
+            "harms": 95,
+            "flips": 179
+          },
+          "vsCENTER": {
+            "delta": 0.014710301718956693,
+            "lower": -0.03531073446327711,
+            "repairs": 112,
+            "harms": 112,
+            "flips": 224
+          },
+          "vsCOARSE": {
+            "delta": 0.012441399206635402,
+            "lower": -0.05216405216405195,
+            "repairs": 116,
+            "harms": 113,
+            "flips": 229
+          },
+          "vsOLDER": {
+            "delta": 0.009631566294025708,
+            "lower": -0.05200282173966392,
+            "repairs": 85,
+            "harms": 82,
+            "flips": 167
+          }
+        },
+        {
+          "name": "REL",
+          "ba": 0.5042823656689507,
+          "vsLAST": {
+            "delta": 0.014334655607645132,
+            "lower": -0.017304572492939933,
+            "repairs": 71,
+            "harms": 63,
+            "flips": 134
+          },
+          "vsCOUNT": {
+            "delta": 0.0018932564010097266,
+            "lower": -0.04917293233082694,
+            "repairs": 110,
+            "harms": 105,
+            "flips": 215
+          },
+          "vsREL": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsSHAPE": {
+            "delta": -0.002404135112393493,
+            "lower": -0.045819014891179614,
+            "repairs": 106,
+            "harms": 101,
+            "flips": 207
+          },
+          "vsWIDTH": {
+            "delta": -0.02537865128020194,
+            "lower": -0.06299933922027995,
+            "repairs": 78,
+            "harms": 84,
+            "flips": 162
+          },
+          "vsCENTER": {
+            "delta": 0.01660355811996634,
+            "lower": -0.00642565457602692,
+            "repairs": 24,
+            "harms": 19,
+            "flips": 43
+          },
+          "vsCOARSE": {
+            "delta": 0.014334655607645132,
+            "lower": -0.017304572492939933,
+            "repairs": 71,
+            "harms": 63,
+            "flips": 134
+          },
+          "vsOLDER": {
+            "delta": 0.011524822695035465,
+            "lower": -0.04407878933461462,
+            "repairs": 102,
+            "harms": 94,
+            "flips": 196
+          }
+        },
+        {
+          "name": "SHAPE",
+          "ba": 0.5066865007813425,
+          "vsLAST": {
+            "delta": 0.016738790720038442,
+            "lower": -0.04124687061122296,
+            "repairs": 108,
+            "harms": 105,
+            "flips": 213
+          },
+          "vsCOUNT": {
+            "delta": 0.004297391513403056,
+            "lower": -0.029627063501626617,
+            "repairs": 67,
+            "harms": 67,
+            "flips": 134
+          },
+          "vsREL": {
+            "delta": 0.002404135112393493,
+            "lower": -0.04364341085271288,
+            "repairs": 101,
+            "harms": 106,
+            "flips": 207
+          },
+          "vsSHAPE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsWIDTH": {
+            "delta": -0.022974516167808576,
+            "lower": -0.05464513796842989,
+            "repairs": 54,
+            "harms": 65,
+            "flips": 119
+          },
+          "vsCENTER": {
+            "delta": 0.019007693232359867,
+            "lower": -0.02473189540908525,
+            "repairs": 117,
+            "harms": 117,
+            "flips": 234
+          },
+          "vsCOARSE": {
+            "delta": 0.016738790720038442,
+            "lower": -0.04124687061122296,
+            "repairs": 108,
+            "harms": 105,
+            "flips": 213
+          },
+          "vsOLDER": {
+            "delta": 0.013928957807428772,
+            "lower": -0.04395604395604391,
+            "repairs": 86,
+            "harms": 83,
+            "flips": 169
+          }
+        },
+        {
+          "name": "WIDTH",
+          "ba": 0.5296610169491517,
+          "vsLAST": {
+            "delta": 0.039713306887847064,
+            "lower": -0.011235955056179622,
+            "repairs": 99,
+            "harms": 85,
+            "flips": 184
+          },
+          "vsCOUNT": {
+            "delta": 0.027271907681211703,
+            "lower": -0.018099547511312146,
+            "repairs": 95,
+            "harms": 84,
+            "flips": 179
+          },
+          "vsREL": {
+            "delta": 0.02537865128020194,
+            "lower": -0.014785675529028722,
+            "repairs": 84,
+            "harms": 78,
+            "flips": 162
+          },
+          "vsSHAPE": {
+            "delta": 0.022974516167808576,
+            "lower": -0.006502890173410393,
+            "repairs": 65,
+            "harms": 54,
+            "flips": 119
+          },
+          "vsWIDTH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCENTER": {
+            "delta": 0.04198220940016829,
+            "lower": 0.006575391821293269,
+            "repairs": 87,
+            "harms": 76,
+            "flips": 163
+          },
+          "vsCOARSE": {
+            "delta": 0.039713306887847064,
+            "lower": -0.011235955056179622,
+            "repairs": 99,
+            "harms": 85,
+            "flips": 184
+          },
+          "vsOLDER": {
+            "delta": 0.03690347397523742,
+            "lower": -0.02165999271933022,
+            "repairs": 101,
+            "harms": 87,
+            "flips": 188
+          }
+        },
+        {
+          "name": "CENTER",
+          "ba": 0.4876788075489848,
+          "vsLAST": {
+            "delta": -0.00226890251232118,
+            "lower": -0.03181982307275662,
+            "repairs": 65,
+            "harms": 62,
+            "flips": 127
+          },
+          "vsCOUNT": {
+            "delta": -0.014710301718956693,
+            "lower": -0.060500841750841715,
+            "repairs": 112,
+            "harms": 112,
+            "flips": 224
+          },
+          "vsREL": {
+            "delta": -0.01660355811996634,
+            "lower": -0.041531434066594555,
+            "repairs": 19,
+            "harms": 24,
+            "flips": 43
+          },
+          "vsSHAPE": {
+            "delta": -0.019007693232359867,
+            "lower": -0.06137102601156073,
+            "repairs": 117,
+            "harms": 117,
+            "flips": 234
+          },
+          "vsWIDTH": {
+            "delta": -0.04198220940016829,
+            "lower": -0.08056812468577161,
+            "repairs": 76,
+            "harms": 87,
+            "flips": 163
+          },
+          "vsCENTER": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOARSE": {
+            "delta": -0.00226890251232118,
+            "lower": -0.03181982307275662,
+            "repairs": 65,
+            "harms": 62,
+            "flips": 127
+          },
+          "vsOLDER": {
+            "delta": -0.005078735424930923,
+            "lower": -0.05653848468435917,
+            "repairs": 105,
+            "harms": 102,
+            "flips": 207
+          }
+        },
+        {
+          "name": "COARSE",
+          "ba": 0.48994771006130433,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.012441399206635402,
+            "lower": -0.07324400648921459,
+            "repairs": 113,
+            "harms": 116,
+            "flips": 229
+          },
+          "vsREL": {
+            "delta": -0.014334655607645132,
+            "lower": -0.0503514991287629,
+            "repairs": 63,
+            "harms": 71,
+            "flips": 134
+          },
+          "vsSHAPE": {
+            "delta": -0.016738790720038442,
+            "lower": -0.07719319489011309,
+            "repairs": 105,
+            "harms": 108,
+            "flips": 213
+          },
+          "vsWIDTH": {
+            "delta": -0.039713306887847064,
+            "lower": -0.09034950756665863,
+            "repairs": 85,
+            "harms": 99,
+            "flips": 184
+          },
+          "vsCENTER": {
+            "delta": 0.00226890251232118,
+            "lower": -0.03046060167601139,
+            "repairs": 62,
+            "harms": 65,
+            "flips": 127
+          },
+          "vsCOARSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsOLDER": {
+            "delta": -0.002809832912609681,
+            "lower": -0.0612030075187969,
+            "repairs": 88,
+            "harms": 88,
+            "flips": 176
+          }
+        },
+        {
+          "name": "REL-OLDER",
+          "ba": 0.4927575429739139,
+          "vsLAST": {
+            "delta": 0.002809832912609681,
+            "lower": -0.045970453999519593,
+            "repairs": 88,
+            "harms": 88,
+            "flips": 176
+          },
+          "vsCOUNT": {
+            "delta": -0.009631566294025708,
+            "lower": -0.0704515392015392,
+            "repairs": 82,
+            "harms": 85,
+            "flips": 167
+          },
+          "vsREL": {
+            "delta": -0.011524822695035465,
+            "lower": -0.06546546546546539,
+            "repairs": 94,
+            "harms": 102,
+            "flips": 196
+          },
+          "vsSHAPE": {
+            "delta": -0.013928957807428772,
+            "lower": -0.07287157287157281,
+            "repairs": 83,
+            "harms": 86,
+            "flips": 169
+          },
+          "vsWIDTH": {
+            "delta": -0.03690347397523742,
+            "lower": -0.09223527218493652,
+            "repairs": 87,
+            "harms": 101,
+            "flips": 188
+          },
+          "vsCENTER": {
+            "delta": 0.005078735424930923,
+            "lower": -0.043064574314574285,
+            "repairs": 102,
+            "harms": 105,
+            "flips": 207
+          },
+          "vsCOARSE": {
+            "delta": 0.002809832912609681,
+            "lower": -0.045970453999519593,
+            "repairs": 88,
+            "harms": 88,
+            "flips": 176
+          },
+          "vsOLDER": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "REL-SWAP",
+          "ba": 0.5042823656689507,
+          "vsLAST": {
+            "delta": 0.014334655607645132,
+            "lower": -0.017304572492939933,
+            "repairs": 71,
+            "harms": 63,
+            "flips": 134
+          },
+          "vsCOUNT": {
+            "delta": 0.0018932564010097266,
+            "lower": -0.04917293233082694,
+            "repairs": 110,
+            "harms": 105,
+            "flips": 215
+          },
+          "vsREL": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsSHAPE": {
+            "delta": -0.002404135112393493,
+            "lower": -0.045819014891179614,
+            "repairs": 106,
+            "harms": 101,
+            "flips": 207
+          },
+          "vsWIDTH": {
+            "delta": -0.02537865128020194,
+            "lower": -0.06299933922027995,
+            "repairs": 78,
+            "harms": 84,
+            "flips": 162
+          },
+          "vsCENTER": {
+            "delta": 0.01660355811996634,
+            "lower": -0.00642565457602692,
+            "repairs": 24,
+            "harms": 19,
+            "flips": 43
+          },
+          "vsCOARSE": {
+            "delta": 0.014334655607645132,
+            "lower": -0.017304572492939933,
+            "repairs": 71,
+            "harms": 63,
+            "flips": 134
+          },
+          "vsOLDER": {
+            "delta": 0.011524822695035465,
+            "lower": -0.04407878933461462,
+            "repairs": 102,
+            "harms": 94,
+            "flips": 196
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2020,
+      "hi": 2022,
+      "n": 731,
+      "train": 2524,
+      "cal": 365,
+      "cls": [
+        333,
+        398
+      ],
+      "support": [
+        {
+          "name": "LAST",
+          "train": 2,
+          "test": 2,
+          "unseen": 0
+        },
+        {
+          "name": "COUNT8",
+          "train": 16,
+          "test": 14,
+          "unseen": 0
+        },
+        {
+          "name": "REL",
+          "train": 21,
+          "test": 9,
+          "unseen": 0
+        },
+        {
+          "name": "SHAPE",
+          "train": 21,
+          "test": 8,
+          "unseen": 0
+        },
+        {
+          "name": "WIDTH",
+          "train": 6,
+          "test": 4,
+          "unseen": 0
+        },
+        {
+          "name": "CENTER",
+          "train": 6,
+          "test": 4,
+          "unseen": 0
+        },
+        {
+          "name": "COARSE",
+          "train": 4,
+          "test": 2,
+          "unseen": 0
+        },
+        {
+          "name": "REL-OLDER",
+          "train": 21,
+          "test": 9,
+          "unseen": 1
+        },
+        {
+          "name": "REL-SWAP",
+          "train": 21,
+          "test": 9,
+          "unseen": 0
+        }
+      ],
+      "diag": {
+        "relShape": 417,
+        "relOlder": 498,
+        "relSwap": 731,
+        "degenerate": 0
+      },
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5736188449756288,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": 0.04369444821706126,
+            "lower": 0.010561525495153663,
+            "repairs": 133,
+            "harms": 99,
+            "flips": 232
+          },
+          "vsREL": {
+            "delta": 0.04642205019089438,
+            "lower": 0.011243356369604145,
+            "repairs": 145,
+            "harms": 110,
+            "flips": 255
+          },
+          "vsSHAPE": {
+            "delta": 0.08101317397799833,
+            "lower": 0.03814798071127192,
+            "repairs": 221,
+            "harms": 153,
+            "flips": 374
+          },
+          "vsWIDTH": {
+            "delta": 0.07035553141080778,
+            "lower": 0.025029504327301264,
+            "repairs": 209,
+            "harms": 161,
+            "flips": 370
+          },
+          "vsCENTER": {
+            "delta": 0.012589222388217285,
+            "lower": -0.01117134691285215,
+            "repairs": 65,
+            "harms": 46,
+            "flips": 111
+          },
+          "vsCOARSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsOLDER": {
+            "delta": 0.08932047625514983,
+            "lower": 0.048334592145015315,
+            "repairs": 249,
+            "harms": 182,
+            "flips": 431
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5299243967585683,
+          "vsLAST": {
+            "delta": -0.04369444821706126,
+            "lower": -0.07870843989769825,
+            "repairs": 99,
+            "harms": 133,
+            "flips": 232
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREL": {
+            "delta": 0.002727601973833137,
+            "lower": -0.03660167762412156,
+            "repairs": 166,
+            "harms": 165,
+            "flips": 331
+          },
+          "vsSHAPE": {
+            "delta": 0.037318725760936755,
+            "lower": -0.002193488801662405,
+            "repairs": 184,
+            "harms": 150,
+            "flips": 334
+          },
+          "vsWIDTH": {
+            "delta": 0.026661083193746563,
+            "lower": -0.010462588094167212,
+            "repairs": 190,
+            "harms": 176,
+            "flips": 366
+          },
+          "vsCENTER": {
+            "delta": -0.0311052258288439,
+            "lower": -0.06693539872396263,
+            "repairs": 116,
+            "harms": 131,
+            "flips": 247
+          },
+          "vsCOARSE": {
+            "delta": -0.04369444821706126,
+            "lower": -0.07870843989769825,
+            "repairs": 99,
+            "harms": 133,
+            "flips": 232
+          },
+          "vsOLDER": {
+            "delta": 0.045626028038088316,
+            "lower": 0.008754003355193015,
+            "repairs": 203,
+            "harms": 170,
+            "flips": 373
+          }
+        },
+        {
+          "name": "REL",
+          "ba": 0.5271967947847347,
+          "vsLAST": {
+            "delta": -0.04642205019089438,
+            "lower": -0.08210309592801573,
+            "repairs": 110,
+            "harms": 145,
+            "flips": 255
+          },
+          "vsCOUNT": {
+            "delta": -0.002727601973833137,
+            "lower": -0.03890138302429466,
+            "repairs": 165,
+            "harms": 166,
+            "flips": 331
+          },
+          "vsREL": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsSHAPE": {
+            "delta": 0.03459112378710362,
+            "lower": 0.004666225842325243,
+            "repairs": 140,
+            "harms": 107,
+            "flips": 247
+          },
+          "vsWIDTH": {
+            "delta": 0.023933481219913393,
+            "lower": -0.007022746040087186,
+            "repairs": 153,
+            "harms": 140,
+            "flips": 293
+          },
+          "vsCENTER": {
+            "delta": -0.03383282780267711,
+            "lower": -0.06180270111567827,
+            "repairs": 70,
+            "harms": 86,
+            "flips": 156
+          },
+          "vsCOARSE": {
+            "delta": -0.04642205019089438,
+            "lower": -0.08210309592801573,
+            "repairs": 110,
+            "harms": 145,
+            "flips": 255
+          },
+          "vsOLDER": {
+            "delta": 0.04289842606425516,
+            "lower": 0.012026751303559022,
+            "repairs": 204,
+            "harms": 172,
+            "flips": 376
+          }
+        },
+        {
+          "name": "SHAPE",
+          "ba": 0.49260567099763203,
+          "vsLAST": {
+            "delta": -0.08101317397799833,
+            "lower": -0.1267367389993974,
+            "repairs": 153,
+            "harms": 221,
+            "flips": 374
+          },
+          "vsCOUNT": {
+            "delta": -0.037318725760936755,
+            "lower": -0.07218670076726329,
+            "repairs": 150,
+            "harms": 184,
+            "flips": 334
+          },
+          "vsREL": {
+            "delta": -0.03459112378710362,
+            "lower": -0.06676415448068984,
+            "repairs": 107,
+            "harms": 140,
+            "flips": 247
+          },
+          "vsSHAPE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsWIDTH": {
+            "delta": -0.010657642567190291,
+            "lower": -0.04968878890138748,
+            "repairs": 153,
+            "harms": 173,
+            "flips": 326
+          },
+          "vsCENTER": {
+            "delta": -0.06842395158978072,
+            "lower": -0.10029124601988923,
+            "repairs": 108,
+            "harms": 157,
+            "flips": 265
+          },
+          "vsCOARSE": {
+            "delta": -0.08101317397799833,
+            "lower": -0.1267367389993974,
+            "repairs": 153,
+            "harms": 221,
+            "flips": 374
+          },
+          "vsOLDER": {
+            "delta": 0.008307302277151526,
+            "lower": -0.02943776921333025,
+            "repairs": 175,
+            "harms": 176,
+            "flips": 351
+          }
+        },
+        {
+          "name": "WIDTH",
+          "ba": 0.5032633135648211,
+          "vsLAST": {
+            "delta": -0.07035553141080778,
+            "lower": -0.11509101585437437,
+            "repairs": 161,
+            "harms": 209,
+            "flips": 370
+          },
+          "vsCOUNT": {
+            "delta": -0.026661083193746563,
+            "lower": -0.06048008836167763,
+            "repairs": 176,
+            "harms": 190,
+            "flips": 366
+          },
+          "vsREL": {
+            "delta": -0.023933481219913393,
+            "lower": -0.052141653121425616,
+            "repairs": 140,
+            "harms": 153,
+            "flips": 293
+          },
+          "vsSHAPE": {
+            "delta": 0.010657642567190291,
+            "lower": -0.029492231906025016,
+            "repairs": 173,
+            "harms": 153,
+            "flips": 326
+          },
+          "vsWIDTH": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCENTER": {
+            "delta": -0.057766309022590556,
+            "lower": -0.09311332127787808,
+            "repairs": 134,
+            "harms": 163,
+            "flips": 297
+          },
+          "vsCOARSE": {
+            "delta": -0.07035553141080778,
+            "lower": -0.11509101585437437,
+            "repairs": 161,
+            "harms": 209,
+            "flips": 370
+          },
+          "vsOLDER": {
+            "delta": 0.01896494484434178,
+            "lower": -0.015253026543349143,
+            "repairs": 182,
+            "harms": 163,
+            "flips": 345
+          }
+        },
+        {
+          "name": "CENTER",
+          "ba": 0.5610296225874126,
+          "vsLAST": {
+            "delta": -0.012589222388217285,
+            "lower": -0.03754531722054379,
+            "repairs": 46,
+            "harms": 65,
+            "flips": 111
+          },
+          "vsCOUNT": {
+            "delta": 0.0311052258288439,
+            "lower": -0.0026854219948852067,
+            "repairs": 131,
+            "harms": 116,
+            "flips": 247
+          },
+          "vsREL": {
+            "delta": 0.03383282780267711,
+            "lower": 0.008496822326609536,
+            "repairs": 86,
+            "harms": 70,
+            "flips": 156
+          },
+          "vsSHAPE": {
+            "delta": 0.06842395158978072,
+            "lower": 0.0361163298660435,
+            "repairs": 157,
+            "harms": 108,
+            "flips": 265
+          },
+          "vsWIDTH": {
+            "delta": 0.057766309022590556,
+            "lower": 0.019539010294383086,
+            "repairs": 163,
+            "harms": 134,
+            "flips": 297
+          },
+          "vsCENTER": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOARSE": {
+            "delta": -0.012589222388217285,
+            "lower": -0.03754531722054379,
+            "repairs": 46,
+            "harms": 65,
+            "flips": 111
+          },
+          "vsOLDER": {
+            "delta": 0.07673125386693222,
+            "lower": 0.04060674157303335,
+            "repairs": 215,
+            "harms": 167,
+            "flips": 382
+          }
+        },
+        {
+          "name": "COARSE",
+          "ba": 0.5736188449756288,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": 0.04369444821706126,
+            "lower": 0.010561525495153663,
+            "repairs": 133,
+            "harms": 99,
+            "flips": 232
+          },
+          "vsREL": {
+            "delta": 0.04642205019089438,
+            "lower": 0.011243356369604145,
+            "repairs": 145,
+            "harms": 110,
+            "flips": 255
+          },
+          "vsSHAPE": {
+            "delta": 0.08101317397799833,
+            "lower": 0.03814798071127192,
+            "repairs": 221,
+            "harms": 153,
+            "flips": 374
+          },
+          "vsWIDTH": {
+            "delta": 0.07035553141080778,
+            "lower": 0.025029504327301264,
+            "repairs": 209,
+            "harms": 161,
+            "flips": 370
+          },
+          "vsCENTER": {
+            "delta": 0.012589222388217285,
+            "lower": -0.01117134691285215,
+            "repairs": 65,
+            "harms": 46,
+            "flips": 111
+          },
+          "vsCOARSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsOLDER": {
+            "delta": 0.08932047625514983,
+            "lower": 0.048334592145015315,
+            "repairs": 249,
+            "harms": 182,
+            "flips": 431
+          }
+        },
+        {
+          "name": "REL-OLDER",
+          "ba": 0.48429836872048015,
+          "vsLAST": {
+            "delta": -0.08932047625514983,
+            "lower": -0.13275193798449642,
+            "repairs": 182,
+            "harms": 249,
+            "flips": 431
+          },
+          "vsCOUNT": {
+            "delta": -0.045626028038088316,
+            "lower": -0.07915632754342423,
+            "repairs": 170,
+            "harms": 203,
+            "flips": 373
+          },
+          "vsREL": {
+            "delta": -0.04289842606425516,
+            "lower": -0.07459011448136478,
+            "repairs": 172,
+            "harms": 204,
+            "flips": 376
+          },
+          "vsSHAPE": {
+            "delta": -0.008307302277151526,
+            "lower": -0.0491535763306387,
+            "repairs": 176,
+            "harms": 175,
+            "flips": 351
+          },
+          "vsWIDTH": {
+            "delta": -0.01896494484434178,
+            "lower": -0.05455268449326242,
+            "repairs": 163,
+            "harms": 182,
+            "flips": 345
+          },
+          "vsCENTER": {
+            "delta": -0.07673125386693222,
+            "lower": -0.11514148103552081,
+            "repairs": 167,
+            "harms": 215,
+            "flips": 382
+          },
+          "vsCOARSE": {
+            "delta": -0.08932047625514983,
+            "lower": -0.13275193798449642,
+            "repairs": 182,
+            "harms": 249,
+            "flips": 431
+          },
+          "vsOLDER": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "REL-SWAP",
+          "ba": 0.5271967947847347,
+          "vsLAST": {
+            "delta": -0.04642205019089438,
+            "lower": -0.08210309592801573,
+            "repairs": 110,
+            "harms": 145,
+            "flips": 255
+          },
+          "vsCOUNT": {
+            "delta": -0.002727601973833137,
+            "lower": -0.03890138302429466,
+            "repairs": 165,
+            "harms": 166,
+            "flips": 331
+          },
+          "vsREL": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsSHAPE": {
+            "delta": 0.03459112378710362,
+            "lower": 0.004666225842325243,
+            "repairs": 140,
+            "harms": 107,
+            "flips": 247
+          },
+          "vsWIDTH": {
+            "delta": 0.023933481219913393,
+            "lower": -0.007022746040087186,
+            "repairs": 153,
+            "harms": 140,
+            "flips": 293
+          },
+          "vsCENTER": {
+            "delta": -0.03383282780267711,
+            "lower": -0.06180270111567827,
+            "repairs": 70,
+            "harms": 86,
+            "flips": 156
+          },
+          "vsCOARSE": {
+            "delta": -0.04642205019089438,
+            "lower": -0.08210309592801573,
+            "repairs": 110,
+            "harms": 145,
+            "flips": 255
+          },
+          "vsOLDER": {
+            "delta": 0.04289842606425516,
+            "lower": 0.012026751303559022,
+            "repairs": 204,
+            "harms": 172,
+            "flips": 376
+          }
+        }
+      ]
+    }
+  ]
+}
