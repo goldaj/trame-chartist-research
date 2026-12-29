@@ -4630,3 +4630,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Dislocation des rangs multi-actifs
 
 - [72 évaluations](../results/experiments/20261229_world_rank_dislocation_mask/REPORT.md), deux replays, 16 SHA, 184 préfixes. TRAIN commun 146, 365+731 origines par actif. BTC masque rare 6/365 et 19/731, 2R1P dans chaque fenêtre, 51,304/57,537 vs LAST51,005/57,362, borne0/−0,125. XRP PEERHIGH2019 59,638 vs58,100, bornes positives contre trois témoins ; non transporté (56,357 vs56,684, 8R11P). ETH récent PEERHIGH sous PEERCOUNT, conjonction rare. Aucune promotion. **491 lots,20 906 évaluations (174 H1,317 autres),3 821 rapports lus,4 553 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Déplacement des bornes horaires
+
+- [20 évaluations](../results/experiments/20261229_h1_boundary_displacement/REPORT.md), deux replays, 16 SHA,376 préfixes,4323 TRAIN,4416 inutilisées,1443+1443 DEV. RELATION exact LAST55,099/56,902 ; DOMINANCE=AGREE par relabel bijectif. GAPREL55,691 vs55,099 borne−1,510 puis54,026 vs56,902 borne−5,062. Masques ~32–33 % mais trois/zéro changements pour désaccord ; aucun gain robuste. **492 lots,20 926 évaluations (175 H1,317 autres),3 821 rapports lus,4 553 restant.** Réserve fermée.
