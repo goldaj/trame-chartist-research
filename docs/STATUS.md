@@ -5012,3 +5012,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Stabilité des décisions par suppression d'épisode H1
 
 - [34 scores](../results/experiments/20261229_h1_episode_deletion_stability/REPORT.md), 10 reprises et 24 nouveaux ; 16 SHA, 4 191 contrôles/364 préfixes, deux replays identiques. FULL : 59 cellules observées, 52 stables par origine, 47 par épisode, 46 intersection. FULL-BOTH 54,996/56,506 contre LAST 54,954/57,019, 17R17D puis 7R14D, bornes −0,569/−1,049 pp. Rotation profite aussi du filtre. Aucune promotion. **569 lots, 28 788 évaluations (196 H1, 373 autres), 4 521 rapports lus, 3 853 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 126
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_126.md) ; 20/20 SHA et tailles, 4 541 rapports lus, 3 833 restant. Pseudo-réplication des cibles, alias télescopique OHLC, bornes différentielles sous cibles inconnues, Brier vs décisions, momentum local non transporté. **569 lots, 28 788 évaluations inchangés.** Réserve fermée.
