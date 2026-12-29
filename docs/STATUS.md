@@ -4774,3 +4774,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Rapprochement H1 des mois non étiquetés
 
 - [20 évaluations](../results/experiments/20261229_h1_unlabeled_era_matching/REPORT.md), deux replays,16 SHA,256 mots/367 préfixes,4 243 TRAIN/4 416 inutilisées/1 363+1 363 DEV. 1 030/996 mois NEARCOUNT/NEARWORD distincts, mais cinq LAST exacts 54,996/56,800. COUNT-NEARCOUNT 53,408 vsLAST54,996 (285R303D, borne−4,699), puis51,674 (235R303D, borne−7,828). COUNT-NEARWORD 52,478 récent, borne+.574 vsFAR seulement. COUNT8 simple, sans dernier signe joint. Pas de transport. **521 lots,23 240 évaluations (183 H1,338 autres),4 061 rapports lus,4 313 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Feedback causal du choix d'époque J1
+
+- [72 évaluations](../results/experiments/20261229_d1_era_feedback_selection/REPORT.md), deux replays,256 fixtures/116 préfixes. 90 réponses passées pour sélectionner un décodeur figé, aucun label courant. COUNT-JOINT-RANK récent56,850 vsCOUNT52,992 borne+1,465 et vsANTIBA+0,996, mais vsLAST57,362 borne−3,423 et vsNEARWORD−0,689. 113R112D,63 changements d'époque,344/731 choix distincts NEARWORD. LAST-PASTBA55,085 (32R47D), vsANTI44,915 borne+2,545 mais perd vsLAST. 2017 COUNT-PASTBA52,189 borne+.034 vsCOUNT, pas transport. **522 lots,23 312 évaluations (183 H1,339 autres),4 061 rapports lus,4 313 restant.** Réserve fermée.
