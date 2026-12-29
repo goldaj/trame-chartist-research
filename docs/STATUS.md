@@ -4896,3 +4896,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Resynchronisation des touches J1
 
 - [60 scores + 6 oracles](../results/experiments/20261229_d1_barrier_resynchronization/REPORT.md), deux replays,65 536 mots/116 préfixes. 2020–21 55/731 ambiguës,47 récupérations,9 derniers inconnus,14 premier inconnu/dernier certain. LAST-RESYNC51,704 vsLAST57,362, naïf51,481 ; masque seul57,441 (15R13D,borne−.838). LAG2019 55,459 vs48,995 borne+.132 mais récent54,085. Aucun gain transporté. **545 lots,27 308 évaluations (189 H1,356 autres),4 321 rapports lus,4 053 restant.** Réserve fermée.
+
+- [Lecture historique 116](../research/glass_ceiling/historical_report_inventory_20261228/batch_116.md) : 20/20 SHA et tailles ; 4 341 rapports lus, 4 033 restant. Ordre M1 plus complet sans gain, mémoire locale vs coupe monde, identité d’édition/silence/reprise, fragilité à la marque et plafond BSEE <60%. **545 lots,27 308 évaluations inchangés.** Réserve fermée.
