@@ -4880,3 +4880,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Migration des rangs relatifs monde
 
 - [80 scores + 8 oracles](../results/experiments/20261229_world_relative_rank_migration/REPORT.md), deux replays, 16 SHA, 1429 contrôles/184 préfixes. BTC2019 MIGRATION54,344 vs51,005, borne−2,486 ; POS-MIGRATION53,364 dépasse rotation borne+.137 mais pas LAST. BTC récent MIGRATION48,415, LAST-MIGRATION55,671 vs57,362 ; PEER-SIGN56,740. ETH PEER-SIGN57,646 vs55,271 (73R65D,borne+.184), mais 2019 échoue. Oracle96,099–99,735 %, non prédictif. **542 lots,27 146 évaluations (188 H1,354 autres),4 281 rapports lus,4 093 restant.** Réserve fermée.
+
+- [Lecture historique 114](../research/glass_ceiling/historical_report_inventory_20261228/batch_114.md) : 20/20 SHA et tailles ; 4 301 rapports lus, 4 073 restant. Cadence égale peut cacher désynchronisation ; frontière certifiée ≠ cause certifiée. Contraste signé et masse volume plate à isoler par permutation conditionnelle ; deux horloges des révisions et pivot commun. **542 lots,27 146 évaluations inchangés.** Réserve fermée.
