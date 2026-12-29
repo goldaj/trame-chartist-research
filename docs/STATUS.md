@@ -5520,3 +5520,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Déséquilibre des mèches entre pairs
 
 - [776 scores/rejeux](../results/experiments/20261230_world_peer_wick_imbalance/REPORT.md),712/712 BA parent,64 nouveaux,16 SHA/336 fixtures nouvelles/188 préfixes/deux reprises identiques. BTC récent rang57,405 vs LAST57,362,b−2,860 ; témoin rotation58,677, retard57,947. ETH ABS58,545 b+1,319 LAST mais sous COUNT/BODY/VOL/TOTAL et non transporté. 2/64 b positives LAST,0/64 LAST+COUNT,0≥60. **651 lots,44 537 évaluations/rejeux (219 H1,432 autres),5 281 rapports historiques relus,3 093 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Rang et alignement des mèches H1
+
+- [132 scores/rejeux](../results/experiments/20261230_h1_native_wick_context/REPORT.md),116/116 BA parent,16 nouveaux,16 SHA/26 581 nouvelles fixtures/364 préfixes/deux reprises identiques. Quatre rangs exactement LAST sur2 670 heures malgré >1 000 codes différents par lot ; TOTAL récent57,559 vs57,019 (38R classe1/32D classe0,b−.404 LAST), ancien54,271. ALIGN réel54,790/56,725, rotation55,849/56,650. 1/16 positives LAST (rotation),0/16 LAST+COUNT,0≥60. **652 lots,44 669 évaluations/rejeux (220 H1,432 autres),5 281 rapports historiques relus,3 093 restant.** Réserve fermée.
