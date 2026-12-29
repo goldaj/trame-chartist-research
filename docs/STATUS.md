@@ -4592,3 +4592,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Rotation causale par performance récente J1
 
 - [102 évaluations](../results/experiments/20261229_d1_rolling_expert_regret/REPORT.md), deux replays,36 invariances d'étiquette future, 8 experts figés, fenêtres 30/90/365. SOFT30 2019 54,179 vs LAST48,995 borne+0,154 mais vsCOUNT−0,365. Récent SOFT36555,401 vsLAST57,362 (22R38H borne−3,640), HARD30 retard53,581 contre52,428 immédiat. Gain sur STATIC sans gain robuste commun aux témoins ; pas de promotion. **483 lots,20 096 évaluations (172 H1,311 autres),3 761 rapports lus,4 613 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Rotation d'experts multi-actifs J1
+
+- [216 évaluations](../results/experiments/20261229_world_rolling_expert_peer/REPORT.md), deux replays, 16 SHA,188 préfixes,48 invariances causales. BTC SOFT365-PEER exact LAST57,362 ; SOFT30-OWN57,193 borne−1,274. LTC SOFT365-PEER54,130 vs LAST53,245 borne+.055 mais COUNT55,104 borne−2,859 ; ETH HARD365-PEER56,639 sous PEER57,356. Aucun des 12 routeurs n'a de borne positive contre les trois témoins dans les 8 fenêtres. **484 lots,20 312 évaluations (172 H1,312 autres),3 761 rapports lus,4 613 restant.** Réserve fermée.
