@@ -5496,3 +5496,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Audit LAST brut/ajusté
 
 - [Contrôle exact](../results/experiments/20261229_d1_last_semantics_audit/REPORT.md), deux replays identiques/122 500 tableaux/116 préfixes ; LAST ajuste le sens via signe d'un produit croisé, inversion complète en 2018 et 2020–21 (1 096/2 557 décisions MONITOR). Récent BA brute42,638 vs ajustée57,362 avec marge TRAIN0,531 pt sur50. Ne pas confondre persistance brute et modèle appris ni prendre une inversion totale pour information nouvelle. Audit sans score ni lot ajouté. **648 lots,42 635 évaluations/rejeux,5 261 rapports historiques relus,3 113 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Rang du rendement dans l'historique propre des pairs
+
+- [712 scores/rejeux](../results/experiments/20261230_world_self_relative_return_rank/REPORT.md),648/648 BA parent,64 nouveaux,16 SHA/6 561 nouvelles fixtures/188 préfixes/deux reprises identiques. BTC récent rang7 58,122 (31R0D classe0/0R31D classe1,b−.861 LAST/−.890 COUNT), retard58,422 ; 2019 rang49,591. ETH rang21 récent57,441 sous LAST/COUNT ; XRP 2019 59,811 abs55,683 vs récent54,969. 0/64 b positives LAST,0≥60. **649 lots,43 347 évaluations/rejeux (219 H1,430 autres),5 261 rapports relus,3 113 restant.** Réserve fermée.
