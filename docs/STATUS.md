@@ -5468,3 +5468,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 160
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_160.md),20/20 SHA et tailles ; 5 221 lus,3 153 restant. Union H1 543 réparations parfaites oracle60,009, une manquée sous60 ; seuil brut 42–90 % bascules fictives, recentrage Brier explique tout le gain. Lettre prix-volume : gain surtout volume. UTC LATTICE 101R121D contre83R59D, baisse2,449pt. Puissance conjointe 80% par horizon garantit seulement60%; contrat inverse radié et ordre de réception distincts. **644 lots,41 115 évaluations/rejeux inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Prior des états légaux J1
+
+- [360 scores/rejeux](../results/experiments/20261229_d1_terminal_run_legal_prior/REPORT.md),312/312 BA parent,48 contrôles nouveaux ;60 106 fixtures dont32 768 mots exhaustifs/116 préfixes/deux reprises identiques. RUN-COUNT58/144 et RUN-TRANS58/128 états légaux, six autres produits exhaustifs. Aucun changement sur5 114 décisions des deux priors corrigés (0/20 456 toutes variantes), aucune nouvelle signature,0/48 contre LAST+COUNT. **645 lots,41 475 évaluations/rejeux (218 H1,427 autres),5 221 rapports relus,3 153 restant.** Réserve fermée.
