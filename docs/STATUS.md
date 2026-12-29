@@ -5324,3 +5324,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Transport H1 du triangle corps/étendue
 
 - [34 scores](../results/experiments/20261229_h1_body_interval_triangle/REPORT.md),4/4 BA parent,16 SHA/25 137 fixtures/364 préfixes/deux reprises exactes. BTRI54,200/56,023 vsLAST54,954/57,019 (84R99D,80R95D,b−2,487/−2,370), contre TRI b−2,177/−2,206. 750/735 codes distincts, BOLDER1099/1077 ;1/2 occurrences BTRI non vues. BSWAP/BLEGAL exact BTRI, BCENTER/MASK exact LAST. Seulement6 vecteurs distincts sur17. 0/30 borne positive LAST, pas de transport. **623 lots,36 042 évaluations (212 H1,411 autres),5 001 rapports historiques lus,3 373 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Résidu d’aire signe-volume J1
+
+- [78 scores](../results/experiments/20261229_d1_signed_area_time_volume_residual/REPORT.md),12/12 BA parent,59 049 fixtures,32 628 différences résidu rotation,116 préfixes/deux reprises exactes. 2019 RESIDUAL56,357 vsLAST48,995 (112R85D,b+0,549),COUNT b+1,411 maisTIME−3,923,AREA−2,635,LAG7−1,451. Récent49,521 vsLAST57,362 (153R208D,b−13,437), TIME51,488, ASSOC55,692, joint50,584. 328/406 codes distincts AREA/TIME et503/457/303 ROT/REV/LAG;6/6 états vus,13 vecteurs distincts. Pas de transport. **624 lots,36 120 évaluations (212 H1,412 autres),5 001 rapports historiques lus,3 373 restant.** Réserve fermée.
