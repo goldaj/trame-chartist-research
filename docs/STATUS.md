@@ -5296,3 +5296,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Certificat de robustesse des labels TRAIN J1
 
 - [492 scores](../results/experiments/20261229_d1_train_label_swap_certificate/REPORT.md),60/60 BA fixes exacts,19 683+4 704 fixtures/116 préfixes/deux replays exacts. 78/108 CERT exact donneur,30 actifs,18 bornes LAST positives anciennes,0/108 vs cinq témoins. E-LAG7 récent CERT53,237 vs48,445 (123R71D,b+1,932 donneur) mais LAST57,362 b−7,109 ; réparations de classe1 uniquement vs donneur. 224 actifs vs418 SUPPORT et312 LAG. E-ROT51,257 b+1,510 donneur mais−8,923 LAST. E-ABS2019 stable mais récent49,368. Aucun transport/60%. **619 lots,35 590 évaluations (210 H1,409 autres),4 941 rapports lus,3 433 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 147
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_147.md), 20/20 SHA et tailles ; 4 961 lus, 3 413 restants. Alias deux involutions/rythme, 24 suppressions=seuil d'aire sur six pas, 1 562 consensus=range brut ; 63,3 % de changements quand préfixe oublié et ancre non robuste à dernière inversion. Bijection de rang préserve corpus uniforme non fréquences réelles ; ponctuation seconde +0,468 bit temporel vs +0,043 bit signe, non gain prédictif ; 633 vs670 lettres à délai égal. **619 lots, 35 590 évaluations inchangés.** Réserve fermée.
