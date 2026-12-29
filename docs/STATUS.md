@@ -5000,3 +5000,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Âge des touches de barrière J1
 
 - [54 scores + 6 oracles](../results/experiments/20261229_d1_barrier_recency/REPORT.md),65 536 fixtures/116 préfixes/deux replays. 544/731 contacts au jour courant, rotation427 âges changés. SIDE+AGE49,254 vsLAST57,362 (150R204D,borne−12,309). Âge unique vs tout :7 codes distincts mais au moins242 décisions différentes d'après distances au repère, au moins235 sur codes identiques ; effet d'ajustement à isoler. Pas de transport. **566 lots,28 672 évaluations (194 H1,372 autres),4 521 rapports lus,3 853 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Episodes de runs horaires et masses par classe
+
+- [40 scores](../results/experiments/20261229_h1_run_episode_mass/REPORT.md),16 SHA,4 179 fixtures/364 préfixes/deux replays. 4 215 TRAIN/2 380 épisodes (1 107 répétés). EPISODE=LAST pour toutes les décisions cinq familles/deux fenêtres. FULL-NORMALIZED et ROT-NORMALIZED mêmes décisions, une dégradation seule vsLAST première, aucune seconde. SHRINK ≈ORIGIN, effet intra-classe. FULL-EPISODE vsFULL-ORIGIN +.472/+.678 pp bornes−.660/−.303 ; pas de gain sur LAST. **567 lots,28 712 évaluations (195 H1,372 autres),4 521 rapports lus,3 853 restant.** Réserve fermée.
