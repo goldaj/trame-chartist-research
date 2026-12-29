@@ -4682,3 +4682,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Identités des pairs et fraîcheur multi-actifs
 
 - [288 évaluations](../results/experiments/20261229_world_reception_identity/REPORT.md), 168/168 parités historiques et 120 nouveaux bras, deux replays, 16 SHA,564 préfixes. BTC FRESH-ID hebdo48,592 vsLAST57,362 borne−12,276 ; CARRY-ID décalé56,725 vsCARRY55,391 borne−0,610. LTC FULL-ID 59,084 en2019, positif vs témoins mais même décision trois scénarios, puis52,539 sousCOUNT55,104. XRP CARRY-ID décalé56,855/51,526 sousCARRY60,649/55,912. Aucun gain transporté ni réception réelle qualifiée. **502 lots,21 808 évaluations (177 H1,325 autres),3 901 rapports lus,4 473 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Retour aux niveaux de référence J1
+
+- [60 évaluations](../results/experiments/20261229_d1_walk_return_occupation/REPORT.md), deux replays, 256 mots,117 préfixes. RETURN-COUNT2015 59,014 vsLAST44,059 bornes+8,964/+1,878/+2,992 vs LAST/COUNT8/REV ; 2016/2018 perd vsCOUNT. END-VISITS2019 56,557 vs48,995 trois bornes positives, récent52,863 vs57,362 borne−8,244. BALANCE=REV exact ; route209/731,32 flips,56,265 sousLAST. Aucun transport. **503 lots,21 868 évaluations (177 H1,326 autres),3 901 rapports lus,4 473 restant.** Réserve fermée.
