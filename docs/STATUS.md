@@ -5100,3 +5100,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Désaccords multi-lags J1
 
 - [72 scores](../results/experiments/20261229_d1_lag_mismatch_grammar/REPORT.md),12/12 BA parent reprises,60 nouveaux,65 536 mots/116 préfixes/deux replays. 614 triplets,1 228/6 720 codes ; LAG12 et ROT/REVERSE228/480. Récent LAG12 51,065 vsLAST57,362 (133R180D,borne−10,247), ROT51,969 ; LAG12352,662 avec110/731 états nouveaux. LOCAL23 et LAG1 même BA55,269 mais R/D différents. Aucun transport. **585 lots, 30 340 évaluations (201 H1,384 autres),4 641 rapports lus,3 733 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 132
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_132.md), 20/20 SHA et tailles ; 4 661 lus, 3 713 restant. Calendriers repo spécifiques, SPF 22 920 rangs intra-édition invariants, seulement2/749 transitions changées ; horizon CPI/PCE, numéraire stablecoins et catégorie vs erreur numérique. **585 lots, 30 340 évaluations inchangés.** Réserve fermée.
