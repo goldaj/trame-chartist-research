@@ -5524,3 +5524,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Rang et alignement des mèches H1
 
 - [132 scores/rejeux](../results/experiments/20261230_h1_native_wick_context/REPORT.md),116/116 BA parent,16 nouveaux,16 SHA/26 581 nouvelles fixtures/364 préfixes/deux reprises identiques. Quatre rangs exactement LAST sur2 670 heures malgré >1 000 codes différents par lot ; TOTAL récent57,559 vs57,019 (38R classe1/32D classe0,b−.404 LAST), ancien54,271. ALIGN réel54,790/56,725, rotation55,849/56,650. 1/16 positives LAST (rotation),0/16 LAST+COUNT,0≥60. **652 lots,44 669 évaluations/rejeux (220 H1,432 autres),5 281 rapports historiques relus,3 093 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Désaccord collectif et volume relatif J1
+
+- [300 scores/rejeux](../results/experiments/20261230_d1_disagreement_volume_gate/REPORT.md),270/270 BA parent et30 nouveaux ;26 825 fixtures parent/19 683 grilles de rang/116 préfixes/420 contrôles, deux reprises identiques. Récent volume seul53,859 vs LAST57,362 (b−7,523 pp) ; compte+volume51,509 (153R191D,b−10,641 LAST,−2,660 retard,−.490 décalage), compte seul49,735. Zéro origine hors support sur récent, mais pas de sélection robuste. 7/30 b positives LAST,0/30 LAST+COUNT,0≥60. **653 lots,44 969 évaluations/rejeux (220 H1,433 autres),5 281 rapports historiques relus,3 093 restant.** Réserve fermée.
