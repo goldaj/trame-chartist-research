@@ -4814,3 +4814,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Couverture des experts d'époque H1
 
 - [14 évaluations de plafond](../results/experiments/20261229_h1_era_candidate_union_ceiling/REPORT.md), deux replays,16 SHA,125 fixtures/364 préfixes. Union LAST mensuels exacte LAST, COUNT oracle78,743/81,498 ; porte3 oracle57,649/58,904 (35/25 réparations), impossible60. Porte2 oracle62,517/65,450 (98/112 réparations), minimum sans jour61,988/65,047, gain requis66,72/35,35%. 14 candidats réf comprise,8 signatures. **529 lots,23 676 évaluations (185 H1,344 autres),4 141 rapports lus,4 233 restant.** Oracle ≠ prévision ; réserve fermée.
+
+### 29 décembre 2026 · Grammaire des erreurs réelles passées J1
+
+- [60 évaluations](../results/experiments/20261229_d1_error_feedback_grammar/REPORT.md), deux replays,256 fixtures/116 préfixes/82 vérifications labels. Calibration année intermédiaire. ERR-LAST inverse tout en2016–19 et revient à LAST exact en2020–21. ERR-RUN2016 55,101% vsLAST46,932 borne+1,616 mais vsCOUNT−5,119 ; récent ERR-COUNT50,467 (126R176D,borne−11,216), sign51,402 vsLAST57,362. Fraîcheur meilleure que lag sans progrès. **530 lots,23 736 évaluations (185 H1,345 autres),4 141 rapports lus,4 233 restant.** Réserve fermée.
