@@ -5360,3 +5360,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Filtre calibré d'intervention J1
 
 - [288 scores/rejeux](../results/experiments/20261229_d1_gap_calibrated_intervention/REPORT.md),162/162 BA parent exactes,126 nouveautés,25 649 fixtures/116 préfixes/deux reprises. 21 filtres actifs dont2 placebos,105 exact LAST ;0/126 borne positive LAST. Récent14 réels fermés BA57,362 exact LAST, seul SHIFT7 actif49,609 (146R196D,b−11,796). 2017 GAP-LAG-SIDE53,631 vsparent49,349 (b+1,572) mais30R classe0/43D classe1,b−2,740 vsLAST. 25 bornes positives parent dont22 replis. Aucun gain transporté. **629 lots,37 068 évaluations (213 H1,416 autres),5 061 rapports historiques lus,3 313 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Rang du gap natif des pairs J1
+
+- [304 évaluations/rejeux](../results/experiments/20261229_world_peer_native_gap_rank/REPORT.md),224/224 BA parent,80 nouvelles,16 SHA/32 888 fixtures/188 préfixes/deux reprises. **BTC témoin GAP-LAG 60,080% en 2020–21** vsLAST57,362 (34R classe0/19D classe1,b+1,003),COUNT b+1,294, BODY-POS59,335 b−0,741 ; 2019 52,367 b−1,872 LAST. Direct GAP-RANK56,970 b−3,378 ; 71/131 codes différents lag,9/13 inédits ; GAP-SHARE58,523, SHARE-LAG59,541 b−0,306. 3/80 b positives LAST,1 vsLAST+COUNT,0 vsLAST/COUNT/BODY/VOL. Témoin nominalement >60, aucune confirmation indépendante ni promotion. **630 lots,37 372 évaluations (213 H1,417 autres),5 061 rapports historiques lus,3 313 restant.** Réserve fermée.
