@@ -4964,3 +4964,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Contrôle de masse des épisodes J1
 
 - [96 scores (48 témoins rejoués)](../results/experiments/20261229_d1_episode_mass_control/REPORT.md),4 180 fixtures/116 préfixes/deux replays. 24/24 famille-fenêtre NORMALIZED=EPISODE et SHRINK=ORIGIN à l'égalité des décisions (pas des probabilités). Le changement de masse de classe seul n'explique pas les bascules. FULL-NORMALIZED57,316 vsSHRINK46,388 (+10,927 pp,b.+6,730) mais LAST57,362 (8R hausse/7D non-hausse,b.−.636). Orientation instable, pas promotion. **559 lots,28 258 évaluations (193 H1,366 autres),4 441 rapports lus,3 933 restant.** Réserve fermée.
+
+- [Lecture historique 122](../research/glass_ceiling/historical_report_inventory_20261228/batch_122.md) : 20/20 SHA et tailles ; 4 461 rapports lus, 3 913 restant. Horloges règlement/session/fichier, Brier sans décision, groupes d'éditions/fermetures, rappel pondéré et masque accessible, ablation même poids du signe rétabli. **559 lots,28 258 évaluations inchangés.** Réserve fermée.
