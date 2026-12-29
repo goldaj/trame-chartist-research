@@ -4754,3 +4754,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Frontière locale de volume J1
 
 - [60 évaluations](../results/experiments/20261229_d1_local_volume_turn_boundary/REPORT.md), deux replays,6 561 fixtures/4 420 différences inversion temporelle,116 préfixes. 7 durées possibles,12/731 sans pic,632/731 codes pic vs renversement,731/731 vs creux. PEAK-MAJOR récent57,383 vsLAST57,362 (28R29D, borne−1,762 pp ; cinq autres bornes positives). 2019 TROUGH-COUNT54,446 vsLAST48,995 borne−1,381 et vsCOUNT−0,529. Pas de transport. **517 lots,23 044 évaluations (181 H1,336 autres),4 021 rapports lus,4 353 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Transfert H1 du retournement local de volume
+
+- [20 évaluations](../results/experiments/20261229_h1_local_volume_turn_boundary/REPORT.md), deux replays,16 SHA,6 561 fixtures/367 préfixes,4 243 TRAIN/4 416 inutilisées/1 363+1 363 DEV. PEAK-MAJOR/FIX4/PEAK-END exactement LAST54,996/56,800 ; PEAK-COUNT55,329 (37R34D, borne−0,629 vsLAST/+0,119 vsREV/−1,497 vsOLD) puis55,660 (26R42D). AGE56,861 récent borne−0,303. 1 072/1 118 codes reverse différents, creux tous distincts. Aucun transport. **518 lots,23 064 évaluations (182 H1,336 autres),4 021 rapports lus,4 353 restant.** Réserve fermée.
