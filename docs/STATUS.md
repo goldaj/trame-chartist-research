@@ -4558,3 +4558,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Retour d'erreurs multi-actifs J1
 
 - [72 évaluations](../results/experiments/20261229_world_peer_error_feedback/REPORT.md), 16 SHA,32 fixtures,2 replays,179+182 TRAIN disjoints. BTC PEERCOUNT50,964 vsCOUNT57,362 (115R163H, borne−10,315), PEERIDENT50,584, JOINT53,166. Codes ≠ PEERLAG/PEERSIGN 512/324 sur731. PEERSIGN connu59,011, borne+.609 vsCOUNT mais 2019 négatif. Aucun bras d'erreurs avec borne positive sur les huit fenêtres. **476 lots,19 608 évaluations (170 H1,306 autres),3 701 rapports lus,4 673 restants.** Réserve fermée.
+
+### 29 décembre 2026 · Calibration équilibrée des résidus J1
+
+- [72 évaluations](../results/experiments/20261229_d1_balanced_error_feedback/REPORT.md), 42/42 parité +30 nouvelles,1 024 fixtures et16 200 comparaisons exactes. STATIC-BAL2015 55,274 vs50,000, borne+1,335 mais exact COUNT8 ; 2018 inverse les365 décisions 48,653 vs51,347 borne−8,302. 2020/21 STATIC-BAL52,992 vs50,000 (+.097 borne), 424 changements mais exact COUNT8 ; autres ≤51,400, témoins LAST57,362. Aucun gain robuste vsCOUNT. **477 lots,19 680 évaluations (170 H1,307 autres),3 701 rapports lus,4 673 restants.** Réserve fermée.
