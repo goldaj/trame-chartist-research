@@ -4834,3 +4834,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Alphabets OHLCV complémentaires H1
 
 - [18 prédictifs et 6 oracles](../results/experiments/20261229_h1_independent_ohlcv_alphabet/REPORT.md), deux replays,16 SHA,9 fixtures,364 préfixes. Oracle union92,454/92,100 %, 494/466 réparations inédites parmi603/574 erreurs LAST; minimum hors un jour92,291/91,927. Prédicteurs RLOC55,701 vs54,954, LOC57,863 vs57,019, bornes−1,562/−0,882. Aucun gain transporté. **533 lots,23 898 évaluations (186 H1,347 autres),4 181 rapports lus,4 193 restant.** Réserve fermée.
+
+- [Lecture historique 109](../research/glass_ceiling/historical_report_inventory_20261228/batch_109.md) : 20/20 SHA et tailles ; 4 201 rapports lus, 4 173 restant. Demande/servi Treasury57,408 vs56,403 sur730, oracle61,199 sur1826, horloge à qualifier. 63,095 stablecoin sur26 jours ne transporte pas ; ordre M1 14 égalités levées sans changement directionnel. **533 lots,23 898 évaluations inchangés.** Réserve fermée.
