@@ -193,7 +193,7 @@ def run(roots):
             return int(p[0]) if abs(score)<1e-12 else int(score>0)
         def select(pc,yc,sc,pt,yt,st,lag,mode):
             # One independent CAL warm start per MONITOR block; no feedback across absent periods.
-            k=int(max(sc.max(),st.max()))+1
+            k=16;assert np.all((0<=sc)&(sc<k)) and np.all((0<=st)&(st<k))
             L=np.zeros(len(ids));n=0.;LS=np.zeros((k,len(ids)));ns=np.zeros(k)
             def update(p,label,s):
                 nonlocal n
