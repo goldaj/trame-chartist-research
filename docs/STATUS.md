@@ -4876,3 +4876,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Support géométrique des rangs J1
 
 - [78 scores + 24 oracles](../results/experiments/20261229_d1_rank_support_geometry/REPORT.md), deux replays, 10 fixtures/116 préfixes ; 48 scores et 18 oracles sont des témoins du lot précédent. 2020–21 RANK-JOINT et RANK-EUCLID52,064 vs LAST57,362, 133R174D (borne−8,895), 307 bascules ; RANK-MARG53,299, RANK-LAG52,190. RANK-EUCLID2019 53,615 vs48,995, borne+1,053, inférieure aux comparateurs robustes. Pas de transport ; 2018 géométries dissociées. **541 lots,27 058 évaluations (188 H1,353 autres),4 281 rapports lus,4 093 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Migration des rangs relatifs monde
+
+- [80 scores + 8 oracles](../results/experiments/20261229_world_relative_rank_migration/REPORT.md), deux replays, 16 SHA, 1429 contrôles/184 préfixes. BTC2019 MIGRATION54,344 vs51,005, borne−2,486 ; POS-MIGRATION53,364 dépasse rotation borne+.137 mais pas LAST. BTC récent MIGRATION48,415, LAST-MIGRATION55,671 vs57,362 ; PEER-SIGN56,740. ETH PEER-SIGN57,646 vs55,271 (73R65D,borne+.184), mais 2019 échoue. Oracle96,099–99,735 %, non prédictif. **542 lots,27 146 évaluations (188 H1,354 autres),4 281 rapports lus,4 093 restant.** Réserve fermée.
