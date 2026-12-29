@@ -142,4 +142,4 @@ def run(roots):
             res.append(dict(name=name,ba=float(ba(ok[j],y)),vsLAST=cmp(0),vsRAW=cmp(j if j<2 else 2 if j<7 else 7),vsROT=cmp(j if j<2 else 7+(j-2)%5)))
         out.append(dict(window=['2019AugSep','2019NovDec'][k],n=n,diag=diag,results=res))
     return dict(prefix=prefix,fixtures=fixtures,hashes=HASHES,train=int(tr.sum()),windows=out)
-if __name__=="__main__":print(json.dumps(run(sys.argv[1:]),sort_keys=True,indent=2))
+if __name__=="__main__":print(json.dumps(run(sys.argv[1:]),sort_keys=True,indent=2,default=lambda x:x.item() if isinstance(x,np.generic) else x))
