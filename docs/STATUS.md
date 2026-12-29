@@ -5156,3 +5156,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Rang de l'activité notionnelle des pairs
 
 - [96 scores](../results/experiments/20261229_world_peer_turnover_rank/REPORT.md),16/16 BA parent exactes,80 nouveaux,216 fixtures/188 préfixes/16 SHA/deux replays exacts. TURNOVER vs VOLUME code diff seulement6/26 BTC, rotation100/200, inversion73/140. BTC récent57,693 vsLAST57,362 (47R51D,b−1,567), rotation57,926 et inversion58,474 ; 2019 50,222. ETH ONLY récent57,909 b+.302 vsLAST mais−1,291 vsCOUNT, pas transport ; XRP b+.307 vsVOLUME, sous inversion. Aucun gain robuste. **594 lots,31 524 évaluations (204 H1,390 autres),4 741 rapports lus,3 633 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Co-transitions prix et expansion de plage J1
+
+- [72 scores](../results/experiments/20261229_d1_price_range_cotransitions/REPORT.md),12/12 BA parent exactes,60 nouveaux,65 536 couples/116 préfixes/deux replays exacts. JOINT/ROT/REV60/240 codes réalisables, récent45 vus TRAIN/3 inédits ; 656/588/658 différences vs rotation/inversion/disjoint. JOINT47,403 vsLAST57,362 (134R200D,b−13,781 pp), témoins ROT51,766,REV50,890,OLDER52,003, aucun avantage synchronie ni transport. **595 lots,31 596 évaluations (204 H1,391 autres),4 741 rapports lus,3 633 restant.** Réserve fermée.
