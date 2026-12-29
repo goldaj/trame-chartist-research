@@ -1,0 +1,9 @@
+# Protocole préenregistré · Grammaires de volume, amplitude et position
+
+29 décembre 2026, 07 h 37 Strasbourg. Hypothèse : une information OHLCV différente des huit derniers signes pourrait couvrir des erreurs inédites, plutôt que multiplier les routeurs du même mot. Source Bitstamp D1 déjà épinglée, 2012–2021 seulement, FNV64 8bc16902c74ab2e0. Réserve 2022–26 fermée.
+
+Cible commune : hausse de clôture UTC suivante, égalités non-hausses. Origines dès la disponibilité des 32 jours précédents ; aucun ajustement sur TEST. Six fenêtres TEST : 2015, 2016, 2017, 2018, 2019, 2020–21 ; TRAIN toutes les origines antérieures à la fenêtre. Score BA, bootstrap circulaire 30 jours, 1000 tirages fixes, borne 5% appariée. Laplace par classe (masse 4), seuil 0,5 ; les cellules vides sont lissées. 
+
+LAST et COUNT (8 signes) témoins. RANGE : dernier range (high-low)/close comparé aux 16 derniers ranges, tertiles fixes de rang ; VOLUME : rang analogue de volume ; LOC : position clôture dans range en trois bandes ; RV : couple RANGE/VOLUME ; RLOC : couple RANGE/LOC. Les égalités de rang valent un demi ; range nul LOC milieu. COMB : moyenne des probabilités RANGE/VOLUME/LOC/RV/RLOC. ROT : même ensemble sur informations OHLCV retardées de sept jours, sans déplacer cible ni support. Les cinq alphabets ne dépendent pas de LAST ; tester un oracle union de leurs corrections et les corrections inédites par rapport à COUNT. Oracle connaît la réponse, ne compte pas comme prédicteur. Pas de sélection sur TEST. Une amélioration n'est retenue que si borne positive contre LAST, COUNT et ROT en 2020–21 et précédentes fenêtres, avec stabilité ; sinon diagnostic seulement.
+
+Fixtures : rang constant, bornes, range nul, préfixes, causalité et deux relectures identiques. Aucun prix brut, prédiction individuelle ou poids publié.
