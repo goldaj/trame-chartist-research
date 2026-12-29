@@ -5328,3 +5328,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Résidu d’aire signe-volume J1
 
 - [78 scores](../results/experiments/20261229_d1_signed_area_time_volume_residual/REPORT.md),12/12 BA parent,59 049 fixtures,32 628 différences résidu rotation,116 préfixes/deux reprises exactes. 2019 RESIDUAL56,357 vsLAST48,995 (112R85D,b+0,549),COUNT b+1,411 maisTIME−3,923,AREA−2,635,LAG7−1,451. Récent49,521 vsLAST57,362 (153R208D,b−13,437), TIME51,488, ASSOC55,692, joint50,584. 328/406 codes distincts AREA/TIME et503/457/303 ROT/REV/LAG;6/6 états vus,13 vecteurs distincts. Pas de transport. **624 lots,36 120 évaluations (212 H1,412 autres),5 001 rapports historiques lus,3 373 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Rang relatif de volume et régime actif, panel J1
+
+- [224 scores](../results/experiments/20261229_world_peer_volume_rank_activity/REPORT.md),152/152 BA parent,72 nouveautés,16 SHA/32 376 fixtures/188 préfixes/deux reprises exactes. BTC VOL-JOINT récent58,554 vsLAST57,362 (23R18D,b−0,094),COUNT−0,177,BODY−2,088 ; 2019 50,987. VOL-RANK57,647 vsINVERSE58,297 etLAG58,018. ACTIVE-BODY57,475 vsBODY59,335,331/731 actifs,345 différences retardées,145 codes VOL/BODY distincts,36 occurrences inédites. ETH VOL-RANK57,772 b+0,164 LAST mais−1,193 COUNT, seule borne positive LAST sur72. Aucun transport. **625 lots,36 344 évaluations (212 H1,413 autres),5 001 rapports historiques lus,3 373 restant.** Réserve fermée.
