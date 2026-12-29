@@ -4764,3 +4764,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Synchronie locale de volume entre actifs J1
 
 - [96 évaluations](../results/experiments/20261229_world_local_volume_turn_synchrony/REPORT.md), deux replays,16 SHA,2 401 fixtures/184 préfixes. BTC SAME2019 52,936 vsLAST51,005 borne−3,277 ; récent574/731 synchronies,481/501 codes différents creux/reverse mais54,469 vsLAST57,362 (131R139D, borne−6,877). ETH OWNAGE59,360 2019 borne−1,035 puis51,639. XRP NEAR58,514 puis54,928, LTC SAME55,450 2019 borne−0,142 puis50,546. Pas de transport. **519 lots,23 160 évaluations (182 H1,337 autres),4 041 rapports lus,4 333 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Sélection J1 par ressemblance non étiquetée d'époque
+
+- [60 évaluations](../results/experiments/20261229_d1_unlabeled_era_matching/REPORT.md), deux replays,256 fixtures/116 préfixes. 2019 LAST-NEARWORD57,570 vsLAST48,995 (125R94D, quatre bornes positives min+2,468 pp) et LAST-NEARCOUNT55,792 min+0,153. 2020/21 LAST-NEARWORD56,286 vsLAST57,362 (57R64D borne−2,988), COUNT-NEARWORD55,410 borne+.311 vsCOUNT8-FULL mais−5,135 vsLAST. 436/731 choix count/word distincts,51/29 changements, aucune promotion. **520 lots,23 220 évaluations (182 H1,338 autres),4 041 rapports lus,4 333 restant.** Réserve fermée.
