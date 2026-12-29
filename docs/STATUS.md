@@ -4974,3 +4974,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Ordre du volume d'un run terminé H1
 
 - [18 scores + 2 oracles](../results/experiments/20261229_h1_completed_run_volume_order/REPORT.md),16 SHA,4 178 fixtures/364 préfixes deux replays. 1 334/1 335 et1 335/1 335 runs complets, rotation375/324 ordres ; masques oracle100 % tautologiques à couverture quasi totale. LAST-FULL54,482/56,341 vsLAST54,954/57,019 (54R60D/44R53D,b.−1,728/−1,693). Bornes vs ROT et LEN-BAG négatives. COUNT4R0D puis1R1D. **561 lots,28 366 évaluations (194 H1,367 autres),4 461 rapports lus,3 913 restant.** Réserve fermée.
+
+- [Lecture historique 123](../research/glass_ceiling/historical_report_inventory_20261228/batch_123.md) : 20/20 SHA et tailles ; 4 481 rapports lus, 3 893 restant. Masque accessible, horloge échange/réception, calendrier CFTC, CUT 2020 quatre volumes nuls et 24 cibles absentes, Brier/choix, alias micro, puissance/indépendance. **561 lots,28 366 évaluations inchangés.** Réserve fermée.
