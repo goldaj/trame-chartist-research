@@ -5140,3 +5140,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 135
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_135.md),20/20 SHA et tailles ; 4 721 lus, 3 653 restant. Oracles d'union et persistance non sélectifs ; COT CME première édition attestée 117j après lancement, 5 vs1 BTC, micro exige99,77% des erreurs ; CFNAI/GLI recouvrement, composition TRAIN et labels auxiliaires. **591 lots,31 324 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Horloge du feedback de désaccord J1
+
+- [72 scores +6 plafonds](../results/experiments/20261229_d1_disagreement_feedback_clock/REPORT.md),12/12 BA parent exactes,60 nouveaux,1 093 fixtures/156 préfixes/deux replays exacts. Récent 232 désaccords, plafond oracle71,001 ; E2 et témoin décalé159/232 états différents, E2/BAG2 53 choix différents. E2 54,623 vsLAST57,362 (79R101D,borne−6,091 pp), BAG2 55,876, E2-ONLINE55,983 (18R28D,borne−3,028). E2-ONLINE2019 47,431 ; aucune promotion. **592 lots,31 402 évaluations (203 H1,389 autres),4 721 rapports lus,3 653 restant.** Réserve fermée.
