@@ -5132,3 +5132,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Frontière du témoin OLDER J1
 
 - [90 scores](../results/experiments/20261229_d1_older_alignment_disjoint/REPORT.md),72/72 BA parent reproduites exactement,18 nouveaux,65 536 couples/116 préfixes/deux replays exacts. OLDER chevauche un indice ; DISJOINT i−15..i−8. 2019 OLDER55,127 vsDISJOINT48,630 (borne vsLAST+.880/−5,383), croisements49,228/45,407. Récent695/731 codes changés TEST,2390 TRAIN,352/375 bascules à tête fixe ; DISJOINT49,305 vsOLDER53,581 etLAST57,362. Convention précisée dans le rapport parent ; aucun transport ni retune. **590 lots, 30 908 évaluations (203 H1,387 autres),4 701 rapports lus,3 673 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Persistance des pairs sur désaccords inactifs
+
+- [408 scores +8 oracles](../results/experiments/20261229_world_dormant_peer_persistence/REPORT.md),344/344 BA et8/8 oracles parent exacts,64 nouveaux,16 SHA/8 963 fixtures/560 préfixes/deux replays exacts. BTC2019 MAJ/JOINT51,620 vsnominal51,022 (14R12D,b−.953/−1,707), récent MAJ58,364 etJOINT58,514 vs58,891. DIVERGE=nominal, MAJ-LAG7 même BA mais1R1D. ETH récent inverse57,964 b−.279 pp, aucun bras à borne positive vsnominal, pas de transport. **591 lots, 31 324 évaluations (203 H1,388 autres),4 701 rapports lus,3 673 restant.** Réserve fermée.
