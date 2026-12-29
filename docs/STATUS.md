@@ -5416,3 +5416,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · La minorité correcte et la capacité du menu J1
 
 - [Diagnostic](../results/experiments/20261229_d1_online_balanced_expert_regret/CAPACITY_REPORT.md),270/270 résultats exacts, deux reprises ; récent315/315 erreurs LAST réparables mais295/315 (93,65%) par minorité (109/125 classe0,186/190 classe1), seulement20 par majorité.729/731 origines en désaccord,414/416 bons LAST exposés aux dommages ; vote égal20R32D. Le meilleur EWA retardé ne capte que9/295 corrections minoritaires ; WIN97 en capte89 mais115 dégâts globaux. Uniforme aléatoire BA attendue52,868%. 2019 minorité113/185 ; concentration variable. Diagnostic a posteriori, pas stratégie. **637 lots,38 947 évaluations/rejeux,5 121 rapports historiques lus** inchangés. Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 156
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_156.md),20/20 SHA et tailles ; 5 141 lus,3 233 restant. AFFINE/BITGAIN 88/90 réparations distinctes mais oracle55,915 ; anagrammes232/256 communes et oracle68,361, votes sous TWIN. Union trois masques oracle71,315 et placebo71,658,1 731 bons CUT exposés. Retard artificiel croisements42×/117× ; 90–96% reproduits sur une place. Cordes55% fermetures, zéro clé contrastée interannuelle. Résidus même phase53,270 vs CUT55,714. **637 lots,38 947 évaluations/rejeux inchangés.** Réserve fermée.
