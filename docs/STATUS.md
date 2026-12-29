@@ -5264,3 +5264,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Consensus des huit triangles mixtes J1
 
 - [102 scores +12 plafonds](../results/experiments/20261229_d1_mixed_body_range_consensus/REPORT.md),24/24 BA parent exactes,9 517 fixtures/116 préfixes/deux replays exacts. M1012019 56,321 vsLAST48,995 (99R74D,b+1,891) vsCOUNT +1,100 mais−1,459 BODY, récent54,846 b−6,358. Récent 8 sorties distinctes,498 origines opposées,21 unanimes, MAJ57,380 (35R37D,b−2,204), CALCOUNT55,505 b−4,169, LAG52,621, GLOBAL48,983. Oracle union2019 98,404 et récent87,433 non prédictif, aucun transport. **614 lots,34 810 évaluations (209 H1,405 autres),4 881 rapports lus,3 493 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Excursions ordonnées des clôtures J1
+
+- [60 scores](../results/experiments/20261229_d1_ordered_excursion_extrema/REPORT.md), 12/12 BA parent exactes, 19 683 fixtures,116 préfixes/deux replays exacts. E 2020–21 54,346 vsLAST57,362 (123R123D,b−5,898),65/731 états distincts NET,517 ROT,343 LAG. E-REVERSE=E ; AGE 113 fins anciennes/618 récentes. E-ABS2019 56,039 (97R73D,b+1,145 LAST) mais −2,413 vs LAG, récent49,368. Aucun gain transporté/60%. **615 lots,34 870 évaluations (209 H1,406 autres),4 881 rapports lus,3 493 restant.** Réserve fermée.
