@@ -5136,3 +5136,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Persistance des pairs sur désaccords inactifs
 
 - [408 scores +8 oracles](../results/experiments/20261229_world_dormant_peer_persistence/REPORT.md),344/344 BA et8/8 oracles parent exacts,64 nouveaux,16 SHA/8 963 fixtures/560 préfixes/deux replays exacts. BTC2019 MAJ/JOINT51,620 vsnominal51,022 (14R12D,b−.953/−1,707), récent MAJ58,364 etJOINT58,514 vs58,891. DIVERGE=nominal, MAJ-LAG7 même BA mais1R1D. ETH récent inverse57,964 b−.279 pp, aucun bras à borne positive vsnominal, pas de transport. **591 lots, 31 324 évaluations (203 H1,388 autres),4 701 rapports lus,3 673 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 135
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_135.md),20/20 SHA et tailles ; 4 721 lus, 3 653 restant. Oracles d'union et persistance non sélectifs ; COT CME première édition attestée 117j après lancement, 5 vs1 BTC, micro exige99,77% des erreurs ; CFNAI/GLI recouvrement, composition TRAIN et labels auxiliaires. **591 lots,31 324 évaluations inchangés.** Réserve fermée.
