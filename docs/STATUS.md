@@ -5084,3 +5084,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Pile des transitions et support réalisable H1
 
 - [24 scores](../results/experiments/20261229_h1_transition_legal_support/REPORT.md),4 témoins reproduits au millième,20 nouveaux,16 SHA,65 536 fixtures/364 préfixes/deux replays. Support RECENT 28/1 250 nominal, FIRST46/1 250. 10/10 paires légal/nominal zéro changement exact de décision. RECENT54,248/57,528 vs LAST54,954/57,019 (48R54D/50R42D, bornes−2,207/−.461 pp). ROT=LAST. Pas de transport ni promotion. **582 lots, 29 872 évaluations (201 H1,381 autres),4 621 rapports lus,3 753 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Mesure des préimages de transitions J1
+
+- [108 scores](../results/experiments/20261229_d1_transition_preimage_prior/REPORT.md),36/36 BA parent reproduites (écart max 2,11e−15),72 nouveaux,65 536 mots/116 préfixes/deux replays. 72/72 paires LEGAL/WORD/TRAIN-MARGINAL vs NOM zéro décision différente, même avec mesure combinatoire et marginale TRAIN. RECENT récent49,579 vs LAST57,362, borne−11,633 pp ; FIRST2019 56,571 puis51,635 récent. Aucun transport. **583 lots, 29 980 évaluations (201 H1,382 autres),4 621 rapports lus,3 753 restant.** Réserve fermée.
