@@ -1,6 +1,6 @@
 # H+1 — rang historique et alignement des mèches natives
 
-**Négatif ; aucune promotion.** [Préenregistrement](PREREG.md) · [Code](run.py) · [Agrégats](metrics.json). 132 scores/rejeux, 116/116 BA parent, 16 scores supplémentaires. 16 archives SHA-256, 60 106 fixtures parent, 26 581 nouvelles, 364 préfixes des caractéristiques. Deux reprises identiques : 7,413 et 6,732 secondes, SHA-256 de la sortie complète `c5f13fe557e50e8c03073321a2f4495b0ada408f63d7b740bfedd487b3388569`. TRAIN4 215, CAL4 416, deux fenêtres de 1 335 heures. Réserve fermée.
+**Négatif ; aucune promotion.** [Préenregistrement](PREREG.md) · [Code](run.py) · [Agrégats](METRICS.json). 132 scores/rejeux, 116/116 BA parent, 16 scores supplémentaires. 16 archives SHA-256, 60 106 fixtures parent, 26 581 nouvelles, 364 préfixes des caractéristiques. Deux reprises identiques : 7,413 et 6,732 secondes, SHA-256 de la sortie complète `c5f13fe557e50e8c03073321a2f4495b0ada408f63d7b740bfedd487b3388569`. TRAIN4 215, CAL4 416, deux fenêtres de 1 335 heures. Réserve fermée.
 
 | Fenêtre | Bras | BA % | Borne absolue % | b vs LAST | b vs COUNT | b vs BODY | b vs CLOSEPOS | b vs TOTAL | b vs LAG7 | b vs ROT | R/D 0 ; 1 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
