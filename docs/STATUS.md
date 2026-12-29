@@ -4928,3 +4928,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Routeur J1 par signature de désaccord
 
 - [48 scores + 12 oracles](../results/experiments/20261229_d1_disagreement_signature_router/REPORT.md),3 642 contrôles/116 préfixes, deux replays. EXACT 2015 50,404 vs LAST44,059 (46R25D,b.+3,477), bat COARSE/ROT avec bornes+.561/+1,027 ; 2019 51,022 vs48,995 (10R3D,b.+.602), pas borne vsCOARSE. 2020–21 aucune cellule qualifiée, exactement LAST57,362 ; COARSE-RAW54,285 (52R64D,b.−4,845). Oracle libre96,185–98,621 mais qualifié <60 partout. **551 lots,27 718 évaluations (191 H1,360 autres),4 401 rapports lus,3 973 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Regret en ligne conditionnel H1
+
+- [20 scores + 4 oracles](../results/experiments/20261229_h1_online_conditional_regret/REPORT.md),16 SHA,364 préfixes/274 contrôles, deux replays. Support EXACT168 321/357, COARSE813/780, EXACT24 zéro ; EXACT53,875/55,317 vsLAST54,954/57,019 (53R66D/39R61D,bornes−2,321/−2,636). HIER51,444/53,640 ; ROT54,068/55,452, support identique mais actions différentes. FIXED58,077 récent uniquement, b.−.417 ; oracle bascules réelles58,865/59,912 <60. **552 lots,27 742 évaluations (192 H1,360 autres),4 401 rapports lus,3 973 restant.** Réserve fermée.
