@@ -5316,3 +5316,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 149
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_149.md), 20/20 SHA et tailles ; 5 001 lus, 3 373 restant. Contrôle positif triple50→100 % synthétique ; perte signe/auxiliaire distinctes, graphe=compteur expiré5592/6561, tirage non uniforme615/1578. Densité H1 active 28,71→93,46 %, appariement écart1,87→0,87 point. Oracle parfait ≤50 minutes actives récent58,680 %, encore562 corrections actives nécessaires. Motif robuste 53,582 vsCUT53,741. **621 lots,35 906 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Interaction ternaire corps/mèche/volume J1
+
+- [102 scores](../results/experiments/20261229_d1_body_wick_volume_triple_parity/REPORT.md),12/12 BA parent,18 fixtures, décodeur positif8/8 vs paires4/8,116 préfixes/deux reprises exactes. BTC TRIPLE50,645 vsLAST57,362 (153R201D,b−10,834) ; 2019 49,444 b−5,511. 4/4 états vus, aucun inédit ; 298/341/357 codes modifiés par décalage d'une clause. TRIPLE/WV une seule décision différente récente, exacte en 2018. JOINT51,399, trois bornes positives LAST (témoins),0/90 vsLAST etCOUNT. Pas de transport. **622 lots,36 008 évaluations (211 H1,411 autres),5 001 rapports historiques lus,3 373 restant.** Réserve fermée.
