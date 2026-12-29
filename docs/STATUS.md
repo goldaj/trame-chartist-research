@@ -5284,3 +5284,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 145
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_145.md),20/20 SHA et tailles ; 4 921 lus,3 453 restant. Enveloppe brute 20 452 erreurs de seuil mobile, corrections exactes ; 116/287 causes ambiguës à minute 1pb ; 159/441 inversions par extrema finaux ; 160/31 faux certificats effacement gros paquet ; 55/1461 signatures homométriques avec un exemple de chaque état et aucun ≥4. Même marges/covariance synthétiques signe20/80. **617 lots,34 994 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Rang temporel des fins d'excursion des pairs
+
+- [104 scores](../results/experiments/20261229_world_peer_excursion_endtime_rank/REPORT.md),48/48 BA parent,16 SHA/25 815 fixtures/188 préfixes/deux reprises exactes. BTC TIME58,205 vs LAST57,362 (43R40D,b−.995),COUNT57,365 b−.910,ROT58,551 etBODY59,335 supérieurs ; 2019 TIME49,358. Codes TIME/OLD/ROT/LAG différents147/145/164 sur731,36 inconnus. MAX=JOINT BTC, LTC TIME=OLD exact décisions malgré87/176 codes distincts. Aucun transport/60%. **618 lots,35 098 évaluations (210 H1,408 autres),4 921 rapports lus,3 453 restant.** Réserve fermée.
