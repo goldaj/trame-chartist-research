@@ -5500,3 +5500,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Rang du rendement dans l'historique propre des pairs
 
 - [712 scores/rejeux](../results/experiments/20261230_world_self_relative_return_rank/REPORT.md),648/648 BA parent,64 nouveaux,16 SHA/6 561 nouvelles fixtures/188 préfixes/deux reprises identiques. BTC récent rang7 58,122 (31R0D classe0/0R31D classe1,b−.861 LAST/−.890 COUNT), retard58,422 ; 2019 rang49,591. ETH rang21 récent57,441 sous LAST/COUNT ; XRP 2019 59,811 abs55,683 vs récent54,969. 0/64 b positives LAST,0≥60. **649 lots,43 347 évaluations/rejeux (219 H1,430 autres),5 261 rapports relus,3 113 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Attribution de TRANS H1
+
+- [Contrôle par état](../results/experiments/20261230_h1_trans_state_attribution/REPORT.md), 4/4 BA parent,16 SHA/364 préfixes/deux reprises identiques. Les 9R/0D récents proviennent du seul état alternance stricte dernier signe0, TRAIN15/14, sens d'ajustement inverse entre moitiés : CAL14R19D, ancien5R7D, récent9R0D. 21/2670 origines MONITOR ; code8 absent TRAIN, lissage seul. LAST ajusté inverse brut sur2670/2670. Audit sans score ni lot ajouté. **649 lots,43 347 évaluations/rejeux,5 261 rapports historiques relus,3 113 restant.** Réserve fermée.
