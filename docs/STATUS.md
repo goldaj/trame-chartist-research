@@ -4640,3 +4640,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Transfert J1 du déplacement des bornes
 
 - [60 évaluations](../results/experiments/20261229_d1_boundary_displacement/REPORT.md), deux replays identiques, hash entrée et préfixes vérifiés. GAPREL/BOUNDARY-LAG2015 bornes vsLAST+1,258/+2,309 mais sousCOUNT55,274 ; récent GAPREL51,292 vsLAST57,362 borne−9,731. DOMINANCE=AGREE, RELATION non identique à LAST en J1 (24R48P récent). Routes désaccord/containment couvrent211/233 jours, 56,400/55,827 vs57,362. Aucun gain robuste. **493 lots,20 986 évaluations (175 H1,318 autres),3 841 rapports lus,4 533 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Fonction de perte magnitude J1
+
+- [60 évaluations](../results/experiments/20261229_d1_magnitude_weighted_token_loss/REPORT.md), deux replays,12 témoins/48 bras pondérés. LAST-MEAN inverse 365/365 décisions2017,2018 puis731/731 récentes (42,638 vs57,362, borne−20,933,315R416P), clip même inversion récente. COUNT-MEAN2015 55,427 vs55,274 borne−2,855 ; COUNT-CLIP2017 positif vsCOUNT mais négatif vsLAST. Rangs/événement parfois constants50 %. Aucun gain robuste, direction ≠ amplitude. **494 lots,21 046 évaluations (175 H1,319 autres),3 841 rapports lus,4 533 restant.** Réserve fermée.
