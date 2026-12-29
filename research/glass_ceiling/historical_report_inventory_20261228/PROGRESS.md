@@ -252,3 +252,5 @@
 29 décembre 14 h 54 : [lot 134](batch_134.md), 2 680/6 353 relus, 3 673 restant ; 20/20 SHA et tailles. Total 4 701 rapports historiques. Pas de nouvelle simulation.
 
 29 décembre 15 h 14 : [lot 135](batch_135.md), 2 700/6 353 relus, 3 653 restant ; 20/20 SHA et tailles. Total 4 721 rapports historiques. Pas de nouvelle simulation.
+
+29 décembre 15 h 39 : [lot 136](batch_136.md), 2 720/6 353 relus, 3 633 restant ; 20/20 SHA et tailles. Total 4 741 rapports historiques. Pas de nouvelle simulation.

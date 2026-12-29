@@ -5148,3 +5148,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Horloge du feedback de désaccord H1
 
 - [24 scores +2 plafonds](../results/experiments/20261229_h1_disagreement_feedback_clock/REPORT.md),4/4 BA parent exactes,20 nouveaux,16 SHA/1 093 fixtures/364+88 préfixes/deux replays exacts. Seulement 6 désaccords sur 4 416 CAL, puis 4 et 2 sur 1 335 TEST ; garde 12 ne s'active jamais, les dix sélecteurs =LAST exact. Plafond oracle 55,268/57,096 %, incapable 60 %, même avec réponses connues. H1 recherche d'experts réellement distincts avant nouvel arbitre, aucun retune/promotion. **593 lots,31 428 évaluations (204 H1,389 autres),4 721 rapports lus,3 653 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 136
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_136.md),20/20 SHA et tailles ; 4 741 lus,3 633 restant. Factoriel long TRAIN : normalisation2020 regagne3,22 pp, sans gain robuste ; jetons vs décisions (296/6,184/9,67/0), dénominateurs et facteurs log, capacité oracle insuffisante certificat/FOMC, unités documents/horizons. **593 lots,31 428 évaluations inchangés.** Réserve fermée.
