@@ -5080,3 +5080,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 130
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_130.md), 20/20 SHA et tailles ; 4 621 rapports lus, 3 753 restant. DTS et H.15 date de mesure≠réception, fériés 24–48h, H.4.1 stock/moyenne et JOLTS révisions changent signes, GLD NAV dépendant, Kraken autre lieu. **581 lots, 29 848 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Pile des transitions et support réalisable H1
+
+- [24 scores](../results/experiments/20261229_h1_transition_legal_support/REPORT.md),4 témoins reproduits au millième,20 nouveaux,16 SHA,65 536 fixtures/364 préfixes/deux replays. Support RECENT 28/1 250 nominal, FIRST46/1 250. 10/10 paires légal/nominal zéro changement exact de décision. RECENT54,248/57,528 vs LAST54,954/57,019 (48R54D/50R42D, bornes−2,207/−.461 pp). ROT=LAST. Pas de transport ni promotion. **582 lots, 29 872 évaluations (201 H1,381 autres),4 621 rapports lus,3 753 restant.** Réserve fermée.
