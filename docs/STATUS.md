@@ -5208,3 +5208,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 140
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_140.md),20/20 SHA et tailles ; 4 821 lus,3 553 restant. Courbure réelle/nominale 197/199 oppositions non certifiables, SEP prématuré14/21 jours ; seuil mensuel/annuel différent1671/1826 ; SOFTEDGE uniforme corrigé restaure référence, recross autonome oracle82,09 mais BA51,682, portes unilatérales non transportées ; quartiles1807/91 choix. **603 lots,32 992 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Centralité d'accord passée des pairs
+
+- [104 scores](../results/experiments/20261229_world_peer_graph_centrality/REPORT.md),40/40 BA parent exactes,16 SHA/4 396 fixtures/188 préfixes/deux replays exacts. CENTRAL distinct COUNT80/153 origines BTC, graphe réel57,267 récent vsLAST57,362 (68R75D,b−3,364), inverse57,420, ONLY57,904 b−2,914 ; MAJ/MIN=LAST. ETH récent MAJ57,344 b+.104 vsLAST mais−1,902 COUNT ; XRP MAJ57,291 b−1,057 vsLAST ; LTC2019 rotation57,515 >CENTRAL56,411, récent rotation51,814. Aucun transport. **604 lots,33 096 évaluations (206 H1,398 autres),4 821 rapports lus,3 553 restant.** Réserve fermée.
