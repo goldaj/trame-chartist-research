@@ -4960,3 +4960,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Pondération égale des épisodes de runs J1
 
 - [72 scores (24 replays)](../results/experiments/20261229_d1_completed_run_episode_weight/REPORT.md),4 179 fixtures/116 préfixes/deux replays. 2 521 origines TRAIN /1 270 épisodes,633 répétés. FULL-EPISODE57,316 vsFULL-ORIGIN46,388 (+10,927 pp,b.+6,730) mais LAST57,362 (8R hausse/7D non-hausse,b.−.636). COUNT/LEN-BAG-EPISODE exactement LAST ; 2015/16/17/19 LAST-EPISODE inverse toutes les décisions, pas transport. Masse totale lissage modifiée, témoin futur séparé. **558 lots,28 162 évaluations (193 H1,365 autres),4 441 rapports lus,3 933 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Contrôle de masse des épisodes J1
+
+- [96 scores (48 témoins rejoués)](../results/experiments/20261229_d1_episode_mass_control/REPORT.md),4 180 fixtures/116 préfixes/deux replays. 24/24 famille-fenêtre NORMALIZED=EPISODE et SHRINK=ORIGIN à l'égalité des décisions (pas des probabilités). Le changement de masse de classe seul n'explique pas les bascules. FULL-NORMALIZED57,316 vsSHRINK46,388 (+10,927 pp,b.+6,730) mais LAST57,362 (8R hausse/7D non-hausse,b.−.636). Orientation instable, pas promotion. **559 lots,28 258 évaluations (193 H1,366 autres),4 441 rapports lus,3 933 restant.** Réserve fermée.
