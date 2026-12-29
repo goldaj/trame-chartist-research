@@ -5104,3 +5104,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 132
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_132.md), 20/20 SHA et tailles ; 4 661 lus, 3 713 restant. Calendriers repo spécifiques, SPF 22 920 rangs intra-édition invariants, seulement2/749 transitions changées ; horizon CPI/PCE, numéraire stablecoins et catégorie vs erreur numérique. **585 lots, 30 340 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 133
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_133.md), 20/20 SHA et tailles ; 4 681 lus, 3 693 restant. Dénominateurs d'adjudication (2/2 inversions), 104 résultats/52 jours, composantes USDt non indépendantes, 3 dépassements/2 épisodes, garde VIX et lancement. Accès logs USDC/VX/ZEC bloqués, pas d'imputation. **585 lots, 30 340 évaluations inchangés.** Réserve fermée.
