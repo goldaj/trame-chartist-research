@@ -35,3 +35,5 @@ Protocole gelé `a9b19e3e7357c8cb7fe8491b70edf6f34a9230d1`. FNV vérifiée, 65 5
 Aucun gain robuste commun aux témoins et aucune généralisation. Ne pas retuner les deux séquences ou les lags sur ces dates. Chercher une information distincte ou un mécanisme d'identification causale des réparations disponibles. TWIN gelé non apparié, aucune inférence de rentabilité, réserve fermée.
 
 Rejouer `node run.js <CSV strictement borné aux lignes 1–3654>`, agrégats seulement.
+
+**Précision de convention (29 décembre, contrôle ultérieur).** OLDER utilise exactement les expansions de volume i−14..i−7, donc un indice d'expansion commun au mot courant i−7..i. Ce n'est pas le bloc disjoint i−15..i−8 employé en H1. [Contrôle de frontière et croisements de têtes](../20261229_d1_older_alignment_disjoint/REPORT.md) : les 72 BA originales sont reproduites sans changement, mais le gain local 2019 ne survit pas à la convention disjointe. Ne pas interpréter le résultat comme validation du retard intégral ni retuner ce retard.

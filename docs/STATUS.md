@@ -5128,3 +5128,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Alignement plage-volume H1
 
 - [24 scores](../results/experiments/20261229_h1_range_volume_align/REPORT.md),4/4 BA parent reprises exactement,20 nouveaux. 16 SHA,65 536 couples/364 préfixes/deux replays exacts. ALIGN et ROT/REV réalisables46/54,42 codes TRAIN,0/1 TEST inédit. ALIGN54,681/56,477 vsLAST54,954/57,019 (32R37D/38R46D,b−1,308/−1,689) ; LEAD55,282/56,877 (b0/−.380), MISMATCH-OLDER=LAST. Aucun transport. **589 lots, 30 818 évaluations (203 H1,386 autres),4 701 rapports lus,3 673 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Frontière du témoin OLDER J1
+
+- [90 scores](../results/experiments/20261229_d1_older_alignment_disjoint/REPORT.md),72/72 BA parent reproduites exactement,18 nouveaux,65 536 couples/116 préfixes/deux replays exacts. OLDER chevauche un indice ; DISJOINT i−15..i−8. 2019 OLDER55,127 vsDISJOINT48,630 (borne vsLAST+.880/−5,383), croisements49,228/45,407. Récent695/731 codes changés TEST,2390 TRAIN,352/375 bascules à tête fixe ; DISJOINT49,305 vsOLDER53,581 etLAST57,362. Convention précisée dans le rapport parent ; aucun transport ni retune. **590 lots, 30 908 évaluations (203 H1,387 autres),4 701 rapports lus,3 673 restant.** Réserve fermée.

@@ -1,0 +1,7104 @@
+{
+  "fixtures": 65536,
+  "reverseInvariant": 65536,
+  "legal": [
+    2,
+    18,
+    18,
+    18,
+    162,
+    18,
+    16,
+    16,
+    46,
+    46,
+    46,
+    46,
+    46,
+    46,
+    46
+  ],
+  "prefix": 116,
+  "windows": [
+    {
+      "lo": 2015,
+      "hi": 2016,
+      "n": 365,
+      "train": 698,
+      "diag": {
+        "trainDistinct": [
+          2,
+          14,
+          12,
+          13,
+          52,
+          14,
+          15,
+          16,
+          36,
+          41,
+          46,
+          46,
+          44,
+          44,
+          46
+        ],
+        "testDistinct": [
+          2,
+          13,
+          12,
+          12,
+          43,
+          14,
+          13,
+          16,
+          31,
+          33,
+          44,
+          42,
+          41,
+          41,
+          42
+        ],
+        "testUnseen": [
+          0,
+          0,
+          4,
+          0,
+          5,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rotChanged": 352,
+        "revChanged": 331,
+        "olderChanged": 345,
+        "disjointChanged": 336,
+        "trainDisjointChanged": 664,
+        "sameFitFlip": [
+          157,
+          188
+        ]
+      },
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.44058781103498007,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.11215290299314826,
+            "lower": -0.1738215488215488,
+            "repairs": 100,
+            "harms": 139,
+            "flips": 239
+          },
+          "vsCOUNTS": {
+            "delta": -0.06183134992186556,
+            "lower": -0.11483390607101947,
+            "repairs": 76,
+            "harms": 99,
+            "flips": 175
+          },
+          "vsM0": {
+            "delta": -0.05748888087510519,
+            "lower": -0.11165413533834584,
+            "repairs": 61,
+            "harms": 81,
+            "flips": 142
+          },
+          "vsROT": {
+            "delta": -0.03591176824137513,
+            "lower": -0.08147669949555605,
+            "repairs": 41,
+            "harms": 55,
+            "flips": 96
+          },
+          "vsREVERSE": {
+            "delta": -0.07942661377569422,
+            "lower": -0.12964298593580964,
+            "repairs": 64,
+            "harms": 92,
+            "flips": 156
+          },
+          "vsOLDER": {
+            "delta": -0.05401791080658732,
+            "lower": -0.12032696237528556,
+            "repairs": 71,
+            "harms": 91,
+            "flips": 162
+          },
+          "vsDISJOINT": {
+            "delta": -0.023755860079336437,
+            "lower": -0.0782540543799361,
+            "repairs": 79,
+            "harms": 87,
+            "flips": 166
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.07346135352806829,
+            "lower": -0.1243075626204239,
+            "repairs": 66,
+            "harms": 93,
+            "flips": 159
+          },
+          "vsDISJOINTFIT": {
+            "delta": -0.016618583964418822,
+            "lower": -0.08061947966111886,
+            "repairs": 88,
+            "harms": 94,
+            "flips": 182
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5527407140281279,
+          "vsLAST": {
+            "delta": 0.11215290299314826,
+            "lower": 0.045398009950248924,
+            "repairs": 139,
+            "harms": 100,
+            "flips": 239
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNTS": {
+            "delta": 0.050321553071282665,
+            "lower": -0.0031394580304032957,
+            "repairs": 100,
+            "harms": 84,
+            "flips": 184
+          },
+          "vsM0": {
+            "delta": 0.05466402211804304,
+            "lower": -0.0029503853564546685,
+            "repairs": 92,
+            "harms": 73,
+            "flips": 165
+          },
+          "vsROT": {
+            "delta": 0.07624113475177308,
+            "lower": 0.017400312274802186,
+            "repairs": 124,
+            "harms": 99,
+            "flips": 223
+          },
+          "vsREVERSE": {
+            "delta": 0.032726289217454005,
+            "lower": -0.04277623810097594,
+            "repairs": 93,
+            "harms": 82,
+            "flips": 175
+          },
+          "vsOLDER": {
+            "delta": 0.058134992186560944,
+            "lower": 0.00003094633904802708,
+            "repairs": 110,
+            "harms": 91,
+            "flips": 201
+          },
+          "vsDISJOINT": {
+            "delta": 0.08839704291381173,
+            "lower": 0.03335735302948394,
+            "repairs": 105,
+            "harms": 74,
+            "flips": 179
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.03869154946507993,
+            "lower": -0.008799171842650238,
+            "repairs": 103,
+            "harms": 91,
+            "flips": 194
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.0955343190287295,
+            "lower": 0.038270676691729615,
+            "repairs": 109,
+            "harms": 76,
+            "flips": 185
+          }
+        },
+        {
+          "name": "RCOUNT",
+          "ba": 0.5050787354249311,
+          "vsLAST": {
+            "delta": 0.0644909243899507,
+            "lower": -0.00900048082702245,
+            "repairs": 97,
+            "harms": 73,
+            "flips": 170
+          },
+          "vsCOUNT": {
+            "delta": -0.0476619786031975,
+            "lower": -0.11268768768768775,
+            "repairs": 89,
+            "harms": 104,
+            "flips": 193
+          },
+          "vsCOUNTS": {
+            "delta": 0.0026595744680851055,
+            "lower": -0.039548872180451125,
+            "repairs": 36,
+            "harms": 35,
+            "flips": 71
+          },
+          "vsM0": {
+            "delta": 0.007002043514845563,
+            "lower": -0.058079286661043526,
+            "repairs": 91,
+            "harms": 87,
+            "flips": 178
+          },
+          "vsROT": {
+            "delta": 0.028579156148575497,
+            "lower": -0.042810693641618436,
+            "repairs": 89,
+            "harms": 79,
+            "flips": 168
+          },
+          "vsREVERSE": {
+            "delta": -0.014935689385743479,
+            "lower": -0.09607524942901788,
+            "repairs": 85,
+            "harms": 89,
+            "flips": 174
+          },
+          "vsOLDER": {
+            "delta": 0.010473013583363328,
+            "lower": -0.05563900739049457,
+            "repairs": 95,
+            "harms": 91,
+            "flips": 186
+          },
+          "vsDISJOINT": {
+            "delta": 0.04073506431061418,
+            "lower": -0.018271426854189254,
+            "repairs": 97,
+            "harms": 81,
+            "flips": 178
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.00897042913811755,
+            "lower": -0.0682706766917291,
+            "repairs": 87,
+            "harms": 90,
+            "flips": 177
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.04787234042553187,
+            "lower": -0.004011900468806331,
+            "repairs": 82,
+            "harms": 64,
+            "flips": 146
+          }
+        },
+        {
+          "name": "VCOUNT",
+          "ba": 0.5137336218295468,
+          "vsLAST": {
+            "delta": 0.07314581079456658,
+            "lower": 0.041027653665016366,
+            "repairs": 59,
+            "harms": 31,
+            "flips": 90
+          },
+          "vsCOUNT": {
+            "delta": -0.03900709219858164,
+            "lower": -0.10580693815987909,
+            "repairs": 106,
+            "harms": 117,
+            "flips": 223
+          },
+          "vsCOUNTS": {
+            "delta": 0.011314460872701035,
+            "lower": -0.04058973425555157,
+            "repairs": 65,
+            "harms": 60,
+            "flips": 125
+          },
+          "vsM0": {
+            "delta": 0.015656929919461476,
+            "lower": -0.05062015503875962,
+            "repairs": 87,
+            "harms": 79,
+            "flips": 166
+          },
+          "vsROT": {
+            "delta": 0.03723404255319149,
+            "lower": -0.014279676367588381,
+            "repairs": 72,
+            "harms": 58,
+            "flips": 130
+          },
+          "vsREVERSE": {
+            "delta": -0.0062808029811275545,
+            "lower": -0.05828498912255256,
+            "repairs": 85,
+            "harms": 85,
+            "flips": 170
+          },
+          "vsOLDER": {
+            "delta": 0.019127899987979268,
+            "lower": -0.05733003260475788,
+            "repairs": 91,
+            "harms": 83,
+            "flips": 174
+          },
+          "vsDISJOINT": {
+            "delta": 0.049389950715230085,
+            "lower": -0.01675381656449112,
+            "repairs": 104,
+            "harms": 84,
+            "flips": 188
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.00031554273350163035,
+            "lower": -0.06463260516338673,
+            "repairs": 86,
+            "harms": 85,
+            "flips": 171
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.05652722683014785,
+            "lower": -0.011729323308270822,
+            "repairs": 105,
+            "harms": 83,
+            "flips": 188
+          }
+        },
+        {
+          "name": "COUNTS",
+          "ba": 0.5024191609568458,
+          "vsLAST": {
+            "delta": 0.06183134992186556,
+            "lower": 0.009146341463414639,
+            "repairs": 99,
+            "harms": 76,
+            "flips": 175
+          },
+          "vsCOUNT": {
+            "delta": -0.050321553071282665,
+            "lower": -0.10446969696969692,
+            "repairs": 84,
+            "harms": 100,
+            "flips": 184
+          },
+          "vsCOUNTS": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsM0": {
+            "delta": 0.004342469046760439,
+            "lower": -0.05420173154931274,
+            "repairs": 84,
+            "harms": 81,
+            "flips": 165
+          },
+          "vsROT": {
+            "delta": 0.02591958168049042,
+            "lower": -0.028909068672414925,
+            "repairs": 85,
+            "harms": 76,
+            "flips": 161
+          },
+          "vsREVERSE": {
+            "delta": -0.01759526385382858,
+            "lower": -0.08142501366701087,
+            "repairs": 81,
+            "harms": 86,
+            "flips": 167
+          },
+          "vsOLDER": {
+            "delta": 0.007813439115278252,
+            "lower": -0.05463829266801198,
+            "repairs": 87,
+            "harms": 84,
+            "flips": 171
+          },
+          "vsDISJOINT": {
+            "delta": 0.03807548984252908,
+            "lower": -0.013345943673812779,
+            "repairs": 99,
+            "harms": 84,
+            "flips": 183
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.011630003606202659,
+            "lower": -0.06820502041796783,
+            "repairs": 85,
+            "harms": 89,
+            "flips": 174
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.04521276595744677,
+            "lower": 0.0006611371559081419,
+            "repairs": 94,
+            "harms": 77,
+            "flips": 171
+          }
+        },
+        {
+          "name": "M0",
+          "ba": 0.49807669191008463,
+          "vsLAST": {
+            "delta": 0.05748888087510519,
+            "lower": -0.001426683486514025,
+            "repairs": 81,
+            "harms": 61,
+            "flips": 142
+          },
+          "vsCOUNT": {
+            "delta": -0.05466402211804304,
+            "lower": -0.10840840840840847,
+            "repairs": 73,
+            "harms": 92,
+            "flips": 165
+          },
+          "vsCOUNTS": {
+            "delta": -0.004342469046760439,
+            "lower": -0.06235304756737206,
+            "repairs": 81,
+            "harms": 84,
+            "flips": 165
+          },
+          "vsM0": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsROT": {
+            "delta": 0.021577112633730043,
+            "lower": -0.028720273840980026,
+            "repairs": 74,
+            "harms": 68,
+            "flips": 142
+          },
+          "vsREVERSE": {
+            "delta": -0.021937732900589008,
+            "lower": -0.08934583934583934,
+            "repairs": 79,
+            "harms": 87,
+            "flips": 166
+          },
+          "vsOLDER": {
+            "delta": 0.003470970068517917,
+            "lower": -0.07342030043179461,
+            "repairs": 96,
+            "harms": 96,
+            "flips": 192
+          },
+          "vsDISJOINT": {
+            "delta": 0.03373302079576873,
+            "lower": -0.029874497087611883,
+            "repairs": 91,
+            "harms": 79,
+            "flips": 170
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.01597247265296311,
+            "lower": -0.07373700967141222,
+            "repairs": 85,
+            "harms": 92,
+            "flips": 177
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.04087029691068637,
+            "lower": -0.01897669949555602,
+            "repairs": 98,
+            "harms": 84,
+            "flips": 182
+          }
+        },
+        {
+          "name": "LEAD",
+          "ba": 0.4510307729294378,
+          "vsLAST": {
+            "delta": 0.010442961894458508,
+            "lower": -0.029066274109235214,
+            "repairs": 62,
+            "harms": 60,
+            "flips": 122
+          },
+          "vsCOUNT": {
+            "delta": -0.10170994109868979,
+            "lower": -0.1587179949513163,
+            "repairs": 79,
+            "harms": 116,
+            "flips": 195
+          },
+          "vsCOUNTS": {
+            "delta": -0.05138838802740702,
+            "lower": -0.09763091520538068,
+            "repairs": 80,
+            "harms": 101,
+            "flips": 181
+          },
+          "vsM0": {
+            "delta": -0.04704591898064668,
+            "lower": -0.09305941311435824,
+            "repairs": 70,
+            "harms": 88,
+            "flips": 158
+          },
+          "vsROT": {
+            "delta": -0.02546880634691667,
+            "lower": -0.07235528942115771,
+            "repairs": 69,
+            "harms": 81,
+            "flips": 150
+          },
+          "vsREVERSE": {
+            "delta": -0.06898365188123572,
+            "lower": -0.12310218098566093,
+            "repairs": 65,
+            "harms": 91,
+            "flips": 156
+          },
+          "vsOLDER": {
+            "delta": -0.04357494891212878,
+            "lower": -0.11746204560575808,
+            "repairs": 85,
+            "harms": 103,
+            "flips": 188
+          },
+          "vsDISJOINT": {
+            "delta": -0.013312898184877978,
+            "lower": -0.07319819819819831,
+            "repairs": 86,
+            "harms": 92,
+            "flips": 178
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.06301839163360977,
+            "lower": -0.11410512308715892,
+            "repairs": 75,
+            "harms": 100,
+            "flips": 175
+          },
+          "vsDISJOINTFIT": {
+            "delta": -0.006175622069960323,
+            "lower": -0.05916122794295385,
+            "repairs": 90,
+            "harms": 94,
+            "flips": 184
+          }
+        },
+        {
+          "name": "LAG",
+          "ba": 0.46967784589493905,
+          "vsLAST": {
+            "delta": 0.02909003485995912,
+            "lower": -0.007749143989908104,
+            "repairs": 60,
+            "harms": 49,
+            "flips": 109
+          },
+          "vsCOUNT": {
+            "delta": -0.08306286813318911,
+            "lower": -0.13625841750841744,
+            "repairs": 91,
+            "harms": 119,
+            "flips": 210
+          },
+          "vsCOUNTS": {
+            "delta": -0.032741315061906445,
+            "lower": -0.08671842089426494,
+            "repairs": 80,
+            "harms": 92,
+            "flips": 172
+          },
+          "vsM0": {
+            "delta": -0.028398846015146122,
+            "lower": -0.08306922694506569,
+            "repairs": 76,
+            "harms": 85,
+            "flips": 161
+          },
+          "vsROT": {
+            "delta": -0.006821733381416029,
+            "lower": -0.056917293233082734,
+            "repairs": 62,
+            "harms": 65,
+            "flips": 127
+          },
+          "vsREVERSE": {
+            "delta": -0.05033657891573514,
+            "lower": -0.10738971030171901,
+            "repairs": 77,
+            "harms": 94,
+            "flips": 171
+          },
+          "vsOLDER": {
+            "delta": -0.02492787594662822,
+            "lower": -0.08727756374977069,
+            "repairs": 73,
+            "harms": 82,
+            "flips": 155
+          },
+          "vsDISJOINT": {
+            "delta": 0.005334174780622679,
+            "lower": -0.05602721579961454,
+            "repairs": 97,
+            "harms": 94,
+            "flips": 191
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.04437131866810916,
+            "lower": -0.09023268398268397,
+            "repairs": 74,
+            "harms": 90,
+            "flips": 164
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.012471450895540328,
+            "lower": -0.04463802130348446,
+            "repairs": 90,
+            "harms": 85,
+            "flips": 175
+          }
+        },
+        {
+          "name": "ALIGN",
+          "ba": 0.483952398124774,
+          "vsLAST": {
+            "delta": 0.04336458708979445,
+            "lower": -0.019468014683757646,
+            "repairs": 80,
+            "harms": 65,
+            "flips": 145
+          },
+          "vsCOUNT": {
+            "delta": -0.06878831590335374,
+            "lower": -0.117422412752083,
+            "repairs": 79,
+            "harms": 103,
+            "flips": 182
+          },
+          "vsCOUNTS": {
+            "delta": -0.018466762832071163,
+            "lower": -0.07759398496240599,
+            "repairs": 85,
+            "harms": 93,
+            "flips": 178
+          },
+          "vsM0": {
+            "delta": -0.014124293785310736,
+            "lower": -0.04301075268817205,
+            "repairs": 30,
+            "harms": 35,
+            "flips": 65
+          },
+          "vsROT": {
+            "delta": 0.007452818848419293,
+            "lower": -0.0443693693693694,
+            "repairs": 81,
+            "harms": 80,
+            "flips": 161
+          },
+          "vsREVERSE": {
+            "delta": -0.03606202668589974,
+            "lower": -0.10641557037304013,
+            "repairs": 76,
+            "harms": 89,
+            "flips": 165
+          },
+          "vsOLDER": {
+            "delta": -0.010653323716792859,
+            "lower": -0.08071187054703544,
+            "repairs": 81,
+            "harms": 86,
+            "flips": 167
+          },
+          "vsDISJOINT": {
+            "delta": 0.019608727010457953,
+            "lower": -0.04227002343327532,
+            "repairs": 93,
+            "harms": 86,
+            "flips": 179
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.030096766438273848,
+            "lower": -0.08509488349747764,
+            "repairs": 82,
+            "harms": 94,
+            "flips": 176
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.026746003125375645,
+            "lower": -0.03126503126503129,
+            "repairs": 101,
+            "harms": 92,
+            "flips": 193
+          }
+        },
+        {
+          "name": "ALIGN-ROT",
+          "ba": 0.4764995792763554,
+          "vsLAST": {
+            "delta": 0.03591176824137513,
+            "lower": -0.0042901011560693425,
+            "repairs": 55,
+            "harms": 41,
+            "flips": 96
+          },
+          "vsCOUNT": {
+            "delta": -0.07624113475177308,
+            "lower": -0.13067564303828014,
+            "repairs": 99,
+            "harms": 124,
+            "flips": 223
+          },
+          "vsCOUNTS": {
+            "delta": -0.02591958168049042,
+            "lower": -0.0748885407880468,
+            "repairs": 76,
+            "harms": 85,
+            "flips": 161
+          },
+          "vsM0": {
+            "delta": -0.021577112633730043,
+            "lower": -0.06934602450156135,
+            "repairs": 68,
+            "harms": 74,
+            "flips": 142
+          },
+          "vsROT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": -0.04351484553431908,
+            "lower": -0.09749278499278502,
+            "repairs": 74,
+            "harms": 88,
+            "flips": 162
+          },
+          "vsOLDER": {
+            "delta": -0.0181061425652122,
+            "lower": -0.08597560975609753,
+            "repairs": 88,
+            "harms": 94,
+            "flips": 182
+          },
+          "vsDISJOINT": {
+            "delta": 0.012155908162038646,
+            "lower": -0.05099951830443162,
+            "repairs": 94,
+            "harms": 88,
+            "flips": 182
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.03754958528669312,
+            "lower": -0.09761518591938488,
+            "repairs": 78,
+            "harms": 91,
+            "flips": 169
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.019293184276956372,
+            "lower": -0.038075489842529134,
+            "repairs": 89,
+            "harms": 81,
+            "flips": 170
+          }
+        },
+        {
+          "name": "ALIGN-REVERSE",
+          "ba": 0.5200144248106737,
+          "vsLAST": {
+            "delta": 0.07942661377569422,
+            "lower": 0.02951704890183241,
+            "repairs": 92,
+            "harms": 64,
+            "flips": 156
+          },
+          "vsCOUNT": {
+            "delta": -0.032726289217454005,
+            "lower": -0.10534401735148802,
+            "repairs": 82,
+            "harms": 93,
+            "flips": 175
+          },
+          "vsCOUNTS": {
+            "delta": 0.01759526385382858,
+            "lower": -0.044091154746892444,
+            "repairs": 86,
+            "harms": 81,
+            "flips": 167
+          },
+          "vsM0": {
+            "delta": 0.021937732900589008,
+            "lower": -0.03924242424242439,
+            "repairs": 87,
+            "harms": 79,
+            "flips": 166
+          },
+          "vsROT": {
+            "delta": 0.04351484553431908,
+            "lower": -0.01066834956124527,
+            "repairs": 88,
+            "harms": 74,
+            "flips": 162
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsOLDER": {
+            "delta": 0.025408702969106883,
+            "lower": -0.06579832446645882,
+            "repairs": 99,
+            "harms": 91,
+            "flips": 190
+          },
+          "vsDISJOINT": {
+            "delta": 0.055670753696357794,
+            "lower": -0.01832840054260689,
+            "repairs": 103,
+            "harms": 83,
+            "flips": 186
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.005965260247625944,
+            "lower": -0.05938292476754011,
+            "repairs": 94,
+            "harms": 93,
+            "flips": 187
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.06280802981127548,
+            "lower": 0.006933140411165342,
+            "repairs": 96,
+            "harms": 74,
+            "flips": 170
+          }
+        },
+        {
+          "name": "ALIGN-OLDER",
+          "ba": 0.4946057218415673,
+          "vsLAST": {
+            "delta": 0.05401791080658732,
+            "lower": -0.019247038917089666,
+            "repairs": 91,
+            "harms": 71,
+            "flips": 162
+          },
+          "vsCOUNT": {
+            "delta": -0.058134992186560944,
+            "lower": -0.11132154882154885,
+            "repairs": 91,
+            "harms": 110,
+            "flips": 201
+          },
+          "vsCOUNTS": {
+            "delta": -0.007813439115278252,
+            "lower": -0.06853119558037594,
+            "repairs": 84,
+            "harms": 87,
+            "flips": 171
+          },
+          "vsM0": {
+            "delta": -0.003470970068517917,
+            "lower": -0.09073940269749524,
+            "repairs": 96,
+            "harms": 96,
+            "flips": 192
+          },
+          "vsROT": {
+            "delta": 0.0181061425652122,
+            "lower": -0.06338684463684463,
+            "repairs": 94,
+            "harms": 88,
+            "flips": 182
+          },
+          "vsREVERSE": {
+            "delta": -0.025408702969106883,
+            "lower": -0.1191528379028379,
+            "repairs": 91,
+            "harms": 99,
+            "flips": 190
+          },
+          "vsOLDER": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDISJOINT": {
+            "delta": 0.03026205072725088,
+            "lower": -0.028523084360647776,
+            "repairs": 79,
+            "harms": 67,
+            "flips": 146
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.019443442721480932,
+            "lower": -0.08723723723723716,
+            "repairs": 75,
+            "harms": 82,
+            "flips": 157
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.03739932684216851,
+            "lower": -0.03591160220994474,
+            "repairs": 118,
+            "harms": 104,
+            "flips": 222
+          }
+        },
+        {
+          "name": "ALIGN-DISJOINT",
+          "ba": 0.46434367111431657,
+          "vsLAST": {
+            "delta": 0.023755860079336437,
+            "lower": -0.02931818181818196,
+            "repairs": 87,
+            "harms": 79,
+            "flips": 166
+          },
+          "vsCOUNT": {
+            "delta": -0.08839704291381173,
+            "lower": -0.13905325443786976,
+            "repairs": 74,
+            "harms": 105,
+            "flips": 179
+          },
+          "vsCOUNTS": {
+            "delta": -0.03807548984252908,
+            "lower": -0.08610400682011934,
+            "repairs": 84,
+            "harms": 99,
+            "flips": 183
+          },
+          "vsM0": {
+            "delta": -0.03373302079576873,
+            "lower": -0.10464836223506749,
+            "repairs": 79,
+            "harms": 91,
+            "flips": 170
+          },
+          "vsROT": {
+            "delta": -0.012155908162038646,
+            "lower": -0.0821812596006144,
+            "repairs": 88,
+            "harms": 94,
+            "flips": 182
+          },
+          "vsREVERSE": {
+            "delta": -0.055670753696357794,
+            "lower": -0.1292298892100192,
+            "repairs": 83,
+            "harms": 103,
+            "flips": 186
+          },
+          "vsOLDER": {
+            "delta": -0.03026205072725088,
+            "lower": -0.08545686203130687,
+            "repairs": 67,
+            "harms": 79,
+            "flips": 146
+          },
+          "vsDISJOINT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.04970549344873179,
+            "lower": -0.09470333893826556,
+            "repairs": 94,
+            "harms": 113,
+            "flips": 207
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.007137276114917665,
+            "lower": -0.061294139060793645,
+            "repairs": 95,
+            "harms": 93,
+            "flips": 188
+          }
+        },
+        {
+          "name": "OVERLAPFIT-DISJOINT",
+          "ba": 0.5140491645630477,
+          "vsLAST": {
+            "delta": 0.07346135352806829,
+            "lower": 0.018712121212121274,
+            "repairs": 93,
+            "harms": 66,
+            "flips": 159
+          },
+          "vsCOUNT": {
+            "delta": -0.03869154946507993,
+            "lower": -0.0918144941575345,
+            "repairs": 91,
+            "harms": 103,
+            "flips": 194
+          },
+          "vsCOUNTS": {
+            "delta": 0.011630003606202659,
+            "lower": -0.04464723174914249,
+            "repairs": 89,
+            "harms": 85,
+            "flips": 174
+          },
+          "vsM0": {
+            "delta": 0.01597247265296311,
+            "lower": -0.04732621932838967,
+            "repairs": 92,
+            "harms": 85,
+            "flips": 177
+          },
+          "vsROT": {
+            "delta": 0.03754958528669312,
+            "lower": -0.03073049387210302,
+            "repairs": 91,
+            "harms": 78,
+            "flips": 169
+          },
+          "vsREVERSE": {
+            "delta": -0.005965260247625944,
+            "lower": -0.07875375375375375,
+            "repairs": 93,
+            "harms": 94,
+            "flips": 187
+          },
+          "vsOLDER": {
+            "delta": 0.019443442721480932,
+            "lower": -0.044973544973544964,
+            "repairs": 82,
+            "harms": 75,
+            "flips": 157
+          },
+          "vsDISJOINT": {
+            "delta": 0.04970549344873179,
+            "lower": 0.0024774774774773208,
+            "repairs": 113,
+            "harms": 94,
+            "flips": 207
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.056842769563649455,
+            "lower": -0.003678678678678971,
+            "repairs": 118,
+            "harms": 97,
+            "flips": 215
+          }
+        },
+        {
+          "name": "DISJOINTFIT-OVERLAP",
+          "ba": 0.457206394999399,
+          "vsLAST": {
+            "delta": 0.016618583964418822,
+            "lower": -0.0483427085223493,
+            "repairs": 94,
+            "harms": 88,
+            "flips": 182
+          },
+          "vsCOUNT": {
+            "delta": -0.0955343190287295,
+            "lower": -0.15242048288025312,
+            "repairs": 76,
+            "harms": 109,
+            "flips": 185
+          },
+          "vsCOUNTS": {
+            "delta": -0.04521276595744677,
+            "lower": -0.08813753927967134,
+            "repairs": 77,
+            "harms": 94,
+            "flips": 171
+          },
+          "vsM0": {
+            "delta": -0.04087029691068637,
+            "lower": -0.1048837628401514,
+            "repairs": 84,
+            "harms": 98,
+            "flips": 182
+          },
+          "vsROT": {
+            "delta": -0.019293184276956372,
+            "lower": -0.07380479287090565,
+            "repairs": 81,
+            "harms": 89,
+            "flips": 170
+          },
+          "vsREVERSE": {
+            "delta": -0.06280802981127548,
+            "lower": -0.12330745621953418,
+            "repairs": 74,
+            "harms": 96,
+            "flips": 170
+          },
+          "vsOLDER": {
+            "delta": -0.03739932684216851,
+            "lower": -0.1126524390243903,
+            "repairs": 104,
+            "harms": 118,
+            "flips": 222
+          },
+          "vsDISJOINT": {
+            "delta": -0.007137276114917665,
+            "lower": -0.07707468255401079,
+            "repairs": 93,
+            "harms": 95,
+            "flips": 188
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.056842769563649455,
+            "lower": -0.11438923395445166,
+            "repairs": 97,
+            "harms": 118,
+            "flips": 215
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2016,
+      "hi": 2017,
+      "n": 366,
+      "train": 1063,
+      "diag": {
+        "trainDistinct": [
+          2,
+          16,
+          13,
+          14,
+          56,
+          14,
+          16,
+          16,
+          37,
+          44,
+          46,
+          46,
+          45,
+          45,
+          46
+        ],
+        "testDistinct": [
+          2,
+          16,
+          12,
+          14,
+          48,
+          12,
+          16,
+          12,
+          28,
+          30,
+          45,
+          41,
+          42,
+          42,
+          41
+        ],
+        "testUnseen": [
+          0,
+          0,
+          1,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "rotChanged": 360,
+        "revChanged": 324,
+        "olderChanged": 356,
+        "disjointChanged": 352,
+        "trainDisjointChanged": 1017,
+        "sameFitFlip": [
+          180,
+          210
+        ]
+      },
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.46932234432234327,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.08021978021978023,
+            "lower": -0.13005780346820792,
+            "repairs": 94,
+            "harms": 118,
+            "flips": 212
+          },
+          "vsCOUNTS": {
+            "delta": -0.052380952380952375,
+            "lower": -0.10566785810831102,
+            "repairs": 65,
+            "harms": 78,
+            "flips": 143
+          },
+          "vsM0": {
+            "delta": 0.01813186813186809,
+            "lower": -0.042332976609081155,
+            "repairs": 85,
+            "harms": 76,
+            "flips": 161
+          },
+          "vsROT": {
+            "delta": -0.01831501831501832,
+            "lower": -0.07405289922667228,
+            "repairs": 54,
+            "harms": 52,
+            "flips": 106
+          },
+          "vsREVERSE": {
+            "delta": -0.02426739926739927,
+            "lower": -0.06586150372684241,
+            "repairs": 73,
+            "harms": 78,
+            "flips": 151
+          },
+          "vsOLDER": {
+            "delta": -0.032783882783882855,
+            "lower": -0.09680611785874939,
+            "repairs": 101,
+            "harms": 103,
+            "flips": 204
+          },
+          "vsDISJOINT": {
+            "delta": -0.008699633699633686,
+            "lower": -0.06349633949228288,
+            "repairs": 90,
+            "harms": 85,
+            "flips": 175
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.05119047619047621,
+            "lower": -0.10894578313253014,
+            "repairs": 91,
+            "harms": 99,
+            "flips": 190
+          },
+          "vsDISJOINTFIT": {
+            "delta": -0.016758241758241747,
+            "lower": -0.05567616463138871,
+            "repairs": 89,
+            "harms": 86,
+            "flips": 175
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5495421245421231,
+          "vsLAST": {
+            "delta": 0.08021978021978023,
+            "lower": 0.02702287260206611,
+            "repairs": 118,
+            "harms": 94,
+            "flips": 212
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNTS": {
+            "delta": 0.027838827838827844,
+            "lower": -0.037690274359675494,
+            "repairs": 97,
+            "harms": 86,
+            "flips": 183
+          },
+          "vsM0": {
+            "delta": 0.09835164835164836,
+            "lower": 0.034519725557461384,
+            "repairs": 114,
+            "harms": 81,
+            "flips": 195
+          },
+          "vsROT": {
+            "delta": 0.06190476190476185,
+            "lower": 0.010402654470451137,
+            "repairs": 104,
+            "harms": 78,
+            "flips": 182
+          },
+          "vsREVERSE": {
+            "delta": 0.055952380952380885,
+            "lower": -0.001871528616276234,
+            "repairs": 108,
+            "harms": 89,
+            "flips": 197
+          },
+          "vsOLDER": {
+            "delta": 0.04743589743589743,
+            "lower": -0.015557396667587148,
+            "repairs": 110,
+            "harms": 88,
+            "flips": 198
+          },
+          "vsDISJOINT": {
+            "delta": 0.07152014652014652,
+            "lower": 0.004259707649538182,
+            "repairs": 111,
+            "harms": 82,
+            "flips": 193
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.029029304029303996,
+            "lower": -0.03040448416906519,
+            "repairs": 97,
+            "harms": 81,
+            "flips": 178
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.0634615384615384,
+            "lower": 0.010949887808526574,
+            "repairs": 100,
+            "harms": 73,
+            "flips": 173
+          }
+        },
+        {
+          "name": "RCOUNT",
+          "ba": 0.5174908424908412,
+          "vsLAST": {
+            "delta": 0.048168498168498164,
+            "lower": 0.009123649459783698,
+            "repairs": 69,
+            "harms": 64,
+            "flips": 133
+          },
+          "vsCOUNT": {
+            "delta": -0.032051282051282035,
+            "lower": -0.07768691588785052,
+            "repairs": 83,
+            "harms": 102,
+            "flips": 185
+          },
+          "vsCOUNTS": {
+            "delta": -0.0042124542124542174,
+            "lower": -0.03711201079622132,
+            "repairs": 33,
+            "harms": 41,
+            "flips": 74
+          },
+          "vsM0": {
+            "delta": 0.0663003663003664,
+            "lower": 0.010653087128653068,
+            "repairs": 98,
+            "harms": 84,
+            "flips": 182
+          },
+          "vsROT": {
+            "delta": 0.029853479853479865,
+            "lower": -0.008195727920012177,
+            "repairs": 72,
+            "harms": 65,
+            "flips": 137
+          },
+          "vsREVERSE": {
+            "delta": 0.02390109890109889,
+            "lower": -0.01283163897842781,
+            "repairs": 86,
+            "harms": 86,
+            "flips": 172
+          },
+          "vsOLDER": {
+            "delta": 0.015384615384615382,
+            "lower": -0.03362082242414917,
+            "repairs": 88,
+            "harms": 85,
+            "flips": 173
+          },
+          "vsDISJOINT": {
+            "delta": 0.03946886446886441,
+            "lower": -0.00836687478211261,
+            "repairs": 94,
+            "harms": 84,
+            "flips": 178
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.0030219780219780234,
+            "lower": -0.05219087635054014,
+            "repairs": 77,
+            "harms": 80,
+            "flips": 157
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.03141025641025639,
+            "lower": -0.005366034701388741,
+            "repairs": 86,
+            "harms": 78,
+            "flips": 164
+          }
+        },
+        {
+          "name": "VCOUNT",
+          "ba": 0.47527472527472414,
+          "vsLAST": {
+            "delta": 0.005952380952380956,
+            "lower": -0.026902279449108293,
+            "repairs": 44,
+            "harms": 37,
+            "flips": 81
+          },
+          "vsCOUNT": {
+            "delta": -0.07426739926739925,
+            "lower": -0.13059163059163054,
+            "repairs": 82,
+            "harms": 99,
+            "flips": 181
+          },
+          "vsCOUNTS": {
+            "delta": -0.046428571428571465,
+            "lower": -0.10666303558460416,
+            "repairs": 62,
+            "harms": 68,
+            "flips": 130
+          },
+          "vsM0": {
+            "delta": 0.024084249084249075,
+            "lower": -0.03423301844354473,
+            "repairs": 88,
+            "harms": 72,
+            "flips": 160
+          },
+          "vsROT": {
+            "delta": -0.012362637362637369,
+            "lower": -0.07153836694540093,
+            "repairs": 77,
+            "harms": 68,
+            "flips": 145
+          },
+          "vsREVERSE": {
+            "delta": -0.018315018315018312,
+            "lower": -0.07271386874492217,
+            "repairs": 90,
+            "harms": 88,
+            "flips": 178
+          },
+          "vsOLDER": {
+            "delta": -0.026831501831501896,
+            "lower": -0.09071906354515043,
+            "repairs": 108,
+            "harms": 103,
+            "flips": 211
+          },
+          "vsDISJOINT": {
+            "delta": -0.0027472527472527297,
+            "lower": -0.060458839406207804,
+            "repairs": 100,
+            "harms": 88,
+            "flips": 188
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.04523809523809529,
+            "lower": -0.10893803969095596,
+            "repairs": 98,
+            "harms": 99,
+            "flips": 197
+          },
+          "vsDISJOINTFIT": {
+            "delta": -0.010805860805860795,
+            "lower": -0.0524454567250061,
+            "repairs": 96,
+            "harms": 86,
+            "flips": 182
+          }
+        },
+        {
+          "name": "COUNTS",
+          "ba": 0.5217032967032954,
+          "vsLAST": {
+            "delta": 0.052380952380952375,
+            "lower": -0.0009274495138368718,
+            "repairs": 78,
+            "harms": 65,
+            "flips": 143
+          },
+          "vsCOUNT": {
+            "delta": -0.027838827838827844,
+            "lower": -0.08469498910675383,
+            "repairs": 86,
+            "harms": 97,
+            "flips": 183
+          },
+          "vsCOUNTS": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsM0": {
+            "delta": 0.07051282051282061,
+            "lower": 0.00796373437882875,
+            "repairs": 106,
+            "harms": 84,
+            "flips": 190
+          },
+          "vsROT": {
+            "delta": 0.0340659340659341,
+            "lower": -0.017703994119088462,
+            "repairs": 99,
+            "harms": 84,
+            "flips": 183
+          },
+          "vsREVERSE": {
+            "delta": 0.02811355311355314,
+            "lower": -0.017099990681204054,
+            "repairs": 97,
+            "harms": 89,
+            "flips": 186
+          },
+          "vsOLDER": {
+            "delta": 0.019597069597069597,
+            "lower": -0.027062623475179546,
+            "repairs": 102,
+            "harms": 91,
+            "flips": 193
+          },
+          "vsDISJOINT": {
+            "delta": 0.04368131868131861,
+            "lower": -0.01277216112572503,
+            "repairs": 99,
+            "harms": 81,
+            "flips": 180
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.0011904761904761958,
+            "lower": -0.04785340314136129,
+            "repairs": 83,
+            "harms": 78,
+            "flips": 161
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.035622710622710635,
+            "lower": -0.0053038774214997355,
+            "repairs": 96,
+            "harms": 80,
+            "flips": 176
+          }
+        },
+        {
+          "name": "M0",
+          "ba": 0.45119047619047514,
+          "vsLAST": {
+            "delta": -0.01813186813186809,
+            "lower": -0.0741626794258372,
+            "repairs": 76,
+            "harms": 85,
+            "flips": 161
+          },
+          "vsCOUNT": {
+            "delta": -0.09835164835164836,
+            "lower": -0.15214233841684832,
+            "repairs": 81,
+            "harms": 114,
+            "flips": 195
+          },
+          "vsCOUNTS": {
+            "delta": -0.07051282051282061,
+            "lower": -0.1311475409836067,
+            "repairs": 84,
+            "harms": 106,
+            "flips": 190
+          },
+          "vsM0": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsROT": {
+            "delta": -0.036446886446886456,
+            "lower": -0.08561475811990972,
+            "repairs": 79,
+            "harms": 86,
+            "flips": 165
+          },
+          "vsREVERSE": {
+            "delta": -0.042399267399267394,
+            "lower": -0.08710493046776241,
+            "repairs": 85,
+            "harms": 99,
+            "flips": 184
+          },
+          "vsOLDER": {
+            "delta": -0.05091575091575098,
+            "lower": -0.10182320607935615,
+            "repairs": 91,
+            "harms": 102,
+            "flips": 193
+          },
+          "vsDISJOINT": {
+            "delta": -0.026831501831501858,
+            "lower": -0.08905780780780773,
+            "repairs": 92,
+            "harms": 96,
+            "flips": 188
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.06932234432234446,
+            "lower": -0.12166666666666665,
+            "repairs": 89,
+            "harms": 106,
+            "flips": 195
+          },
+          "vsDISJOINTFIT": {
+            "delta": -0.0348901098901099,
+            "lower": -0.08250300120048033,
+            "repairs": 92,
+            "harms": 98,
+            "flips": 190
+          }
+        },
+        {
+          "name": "LEAD",
+          "ba": 0.4852564102564091,
+          "vsLAST": {
+            "delta": 0.015934065934065923,
+            "lower": -0.037245066530501934,
+            "repairs": 56,
+            "harms": 59,
+            "flips": 115
+          },
+          "vsCOUNT": {
+            "delta": -0.06428571428571425,
+            "lower": -0.11446916529789461,
+            "repairs": 79,
+            "harms": 106,
+            "flips": 185
+          },
+          "vsCOUNTS": {
+            "delta": -0.03644688644688644,
+            "lower": -0.08455083313209369,
+            "repairs": 72,
+            "harms": 88,
+            "flips": 160
+          },
+          "vsM0": {
+            "delta": 0.03406593406593406,
+            "lower": -0.018900126422250287,
+            "repairs": 83,
+            "harms": 77,
+            "flips": 160
+          },
+          "vsROT": {
+            "delta": -0.0023809523809523734,
+            "lower": -0.041656553398058245,
+            "repairs": 47,
+            "harms": 48,
+            "flips": 95
+          },
+          "vsREVERSE": {
+            "delta": -0.008333333333333349,
+            "lower": -0.054548192771084386,
+            "repairs": 81,
+            "harms": 89,
+            "flips": 170
+          },
+          "vsOLDER": {
+            "delta": -0.016849816849816877,
+            "lower": -0.07320103014694747,
+            "repairs": 91,
+            "harms": 96,
+            "flips": 187
+          },
+          "vsDISJOINT": {
+            "delta": 0.007234432234432218,
+            "lower": -0.04237695078031198,
+            "repairs": 86,
+            "harms": 84,
+            "flips": 170
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.03525641025641029,
+            "lower": -0.09384954667973539,
+            "repairs": 86,
+            "harms": 97,
+            "flips": 183
+          },
+          "vsDISJOINTFIT": {
+            "delta": -0.0008241758241758204,
+            "lower": -0.040895037133841176,
+            "repairs": 83,
+            "harms": 83,
+            "flips": 166
+          }
+        },
+        {
+          "name": "LAG",
+          "ba": 0.46135531135531027,
+          "vsLAST": {
+            "delta": -0.007967032967032966,
+            "lower": -0.025695322376738307,
+            "repairs": 10,
+            "harms": 13,
+            "flips": 23
+          },
+          "vsCOUNT": {
+            "delta": -0.08818681318681323,
+            "lower": -0.13425356615838666,
+            "repairs": 86,
+            "harms": 113,
+            "flips": 199
+          },
+          "vsCOUNTS": {
+            "delta": -0.060347985347985335,
+            "lower": -0.11849841700587971,
+            "repairs": 69,
+            "harms": 85,
+            "flips": 154
+          },
+          "vsM0": {
+            "delta": 0.010164835164835158,
+            "lower": -0.05403663812943023,
+            "repairs": 86,
+            "harms": 80,
+            "flips": 166
+          },
+          "vsROT": {
+            "delta": -0.02628205128205128,
+            "lower": -0.07699060526721095,
+            "repairs": 57,
+            "harms": 58,
+            "flips": 115
+          },
+          "vsREVERSE": {
+            "delta": -0.03223443223443225,
+            "lower": -0.0844755890959495,
+            "repairs": 75,
+            "harms": 83,
+            "flips": 158
+          },
+          "vsOLDER": {
+            "delta": -0.04075091575091581,
+            "lower": -0.10157570635112302,
+            "repairs": 96,
+            "harms": 101,
+            "flips": 197
+          },
+          "vsDISJOINT": {
+            "delta": -0.01666666666666666,
+            "lower": -0.07817879980324655,
+            "repairs": 87,
+            "harms": 85,
+            "flips": 172
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.05915750915750916,
+            "lower": -0.12334822116125063,
+            "repairs": 87,
+            "harms": 98,
+            "flips": 185
+          },
+          "vsDISJOINTFIT": {
+            "delta": -0.02472527472527472,
+            "lower": -0.06950067476383272,
+            "repairs": 90,
+            "harms": 90,
+            "flips": 180
+          }
+        },
+        {
+          "name": "ALIGN",
+          "ba": 0.4402930402930393,
+          "vsLAST": {
+            "delta": -0.029029304029304002,
+            "lower": -0.07162309368191716,
+            "repairs": 57,
+            "harms": 64,
+            "flips": 121
+          },
+          "vsCOUNT": {
+            "delta": -0.1092490842490843,
+            "lower": -0.15272447036779582,
+            "repairs": 79,
+            "harms": 110,
+            "flips": 189
+          },
+          "vsCOUNTS": {
+            "delta": -0.08141025641025651,
+            "lower": -0.12975903614457823,
+            "repairs": 80,
+            "harms": 100,
+            "flips": 180
+          },
+          "vsM0": {
+            "delta": -0.010897435897435892,
+            "lower": -0.048938273083949824,
+            "repairs": 47,
+            "harms": 45,
+            "flips": 92
+          },
+          "vsROT": {
+            "delta": -0.047344322344322363,
+            "lower": -0.0785085544259857,
+            "repairs": 72,
+            "harms": 77,
+            "flips": 149
+          },
+          "vsREVERSE": {
+            "delta": -0.05329670329670328,
+            "lower": -0.09559974224431546,
+            "repairs": 87,
+            "harms": 99,
+            "flips": 186
+          },
+          "vsOLDER": {
+            "delta": -0.061813186813186864,
+            "lower": -0.10220919338753076,
+            "repairs": 89,
+            "harms": 98,
+            "flips": 187
+          },
+          "vsDISJOINT": {
+            "delta": -0.03772893772893774,
+            "lower": -0.09029913335197091,
+            "repairs": 92,
+            "harms": 94,
+            "flips": 186
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.08021978021978032,
+            "lower": -0.132700567686901,
+            "repairs": 90,
+            "harms": 105,
+            "flips": 195
+          },
+          "vsDISJOINTFIT": {
+            "delta": -0.04578754578754579,
+            "lower": -0.0803643422427952,
+            "repairs": 90,
+            "harms": 94,
+            "flips": 184
+          }
+        },
+        {
+          "name": "ALIGN-ROT",
+          "ba": 0.48763736263736146,
+          "vsLAST": {
+            "delta": 0.01831501831501832,
+            "lower": -0.031919406150583245,
+            "repairs": 52,
+            "harms": 54,
+            "flips": 106
+          },
+          "vsCOUNT": {
+            "delta": -0.06190476190476185,
+            "lower": -0.10815624245351366,
+            "repairs": 78,
+            "harms": 104,
+            "flips": 182
+          },
+          "vsCOUNTS": {
+            "delta": -0.0340659340659341,
+            "lower": -0.08920187793427228,
+            "repairs": 84,
+            "harms": 99,
+            "flips": 183
+          },
+          "vsM0": {
+            "delta": 0.036446886446886456,
+            "lower": -0.01223222979552081,
+            "repairs": 86,
+            "harms": 79,
+            "flips": 165
+          },
+          "vsROT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": -0.005952380952380958,
+            "lower": -0.05482636040470332,
+            "repairs": 75,
+            "harms": 82,
+            "flips": 157
+          },
+          "vsOLDER": {
+            "delta": -0.01446886446886448,
+            "lower": -0.05902767389678377,
+            "repairs": 91,
+            "harms": 95,
+            "flips": 186
+          },
+          "vsDISJOINT": {
+            "delta": 0.009615384615384623,
+            "lower": -0.04843073593073596,
+            "repairs": 95,
+            "harms": 92,
+            "flips": 187
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.0328754578754579,
+            "lower": -0.09884559884559865,
+            "repairs": 87,
+            "harms": 97,
+            "flips": 184
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.0015567765567765452,
+            "lower": -0.042914979757085046,
+            "repairs": 91,
+            "harms": 90,
+            "flips": 181
+          }
+        },
+        {
+          "name": "ALIGN-REVERSE",
+          "ba": 0.4935897435897424,
+          "vsLAST": {
+            "delta": 0.02426739926739927,
+            "lower": -0.013048157115953748,
+            "repairs": 78,
+            "harms": 73,
+            "flips": 151
+          },
+          "vsCOUNT": {
+            "delta": -0.055952380952380885,
+            "lower": -0.10326086956521736,
+            "repairs": 89,
+            "harms": 108,
+            "flips": 197
+          },
+          "vsCOUNTS": {
+            "delta": -0.02811355311355314,
+            "lower": -0.0784283980582524,
+            "repairs": 89,
+            "harms": 97,
+            "flips": 186
+          },
+          "vsM0": {
+            "delta": 0.042399267399267394,
+            "lower": -0.006227106227106298,
+            "repairs": 99,
+            "harms": 85,
+            "flips": 184
+          },
+          "vsROT": {
+            "delta": 0.005952380952380958,
+            "lower": -0.04448198198198195,
+            "repairs": 82,
+            "harms": 75,
+            "flips": 157
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsOLDER": {
+            "delta": -0.008516483516483556,
+            "lower": -0.06241369787351554,
+            "repairs": 88,
+            "harms": 85,
+            "flips": 173
+          },
+          "vsDISJOINT": {
+            "delta": 0.015567765567765571,
+            "lower": -0.026861336187127407,
+            "repairs": 94,
+            "harms": 84,
+            "flips": 178
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.02692307692307694,
+            "lower": -0.07399878640776707,
+            "repairs": 94,
+            "harms": 97,
+            "flips": 191
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.007509157509157514,
+            "lower": -0.030006523157208097,
+            "repairs": 103,
+            "harms": 95,
+            "flips": 198
+          }
+        },
+        {
+          "name": "ALIGN-OLDER",
+          "ba": 0.5021062271062259,
+          "vsLAST": {
+            "delta": 0.032783882783882855,
+            "lower": -0.024030110017371042,
+            "repairs": 103,
+            "harms": 101,
+            "flips": 204
+          },
+          "vsCOUNT": {
+            "delta": -0.04743589743589743,
+            "lower": -0.10014184397163121,
+            "repairs": 88,
+            "harms": 110,
+            "flips": 198
+          },
+          "vsCOUNTS": {
+            "delta": -0.019597069597069597,
+            "lower": -0.06469489414694897,
+            "repairs": 91,
+            "harms": 102,
+            "flips": 193
+          },
+          "vsM0": {
+            "delta": 0.05091575091575098,
+            "lower": -0.00515511368866819,
+            "repairs": 102,
+            "harms": 91,
+            "flips": 193
+          },
+          "vsROT": {
+            "delta": 0.01446886446886448,
+            "lower": -0.026193853427896013,
+            "repairs": 95,
+            "harms": 91,
+            "flips": 186
+          },
+          "vsREVERSE": {
+            "delta": 0.008516483516483556,
+            "lower": -0.04287366114897738,
+            "repairs": 85,
+            "harms": 88,
+            "flips": 173
+          },
+          "vsOLDER": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDISJOINT": {
+            "delta": 0.024084249084249096,
+            "lower": -0.03782181307536284,
+            "repairs": 81,
+            "harms": 74,
+            "flips": 155
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.018406593406593404,
+            "lower": -0.074397517039922,
+            "repairs": 87,
+            "harms": 93,
+            "flips": 180
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.016025641025641024,
+            "lower": -0.03269617706237414,
+            "repairs": 107,
+            "harms": 102,
+            "flips": 209
+          }
+        },
+        {
+          "name": "ALIGN-DISJOINT",
+          "ba": 0.4780219780219768,
+          "vsLAST": {
+            "delta": 0.008699633699633686,
+            "lower": -0.040615106286748075,
+            "repairs": 85,
+            "harms": 90,
+            "flips": 175
+          },
+          "vsCOUNT": {
+            "delta": -0.07152014652014652,
+            "lower": -0.12430415550807922,
+            "repairs": 82,
+            "harms": 111,
+            "flips": 193
+          },
+          "vsCOUNTS": {
+            "delta": -0.04368131868131861,
+            "lower": -0.09803117309269883,
+            "repairs": 81,
+            "harms": 99,
+            "flips": 180
+          },
+          "vsM0": {
+            "delta": 0.026831501831501858,
+            "lower": -0.038226347643388094,
+            "repairs": 96,
+            "harms": 92,
+            "flips": 188
+          },
+          "vsROT": {
+            "delta": -0.009615384615384623,
+            "lower": -0.06346457179970923,
+            "repairs": 92,
+            "harms": 95,
+            "flips": 187
+          },
+          "vsREVERSE": {
+            "delta": -0.015567765567765571,
+            "lower": -0.054368521260842025,
+            "repairs": 84,
+            "harms": 94,
+            "flips": 178
+          },
+          "vsOLDER": {
+            "delta": -0.024084249084249096,
+            "lower": -0.0846758047127676,
+            "repairs": 74,
+            "harms": 81,
+            "flips": 155
+          },
+          "vsDISJOINT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.04249084249084245,
+            "lower": -0.09986431478968802,
+            "repairs": 92,
+            "harms": 105,
+            "flips": 197
+          },
+          "vsDISJOINTFIT": {
+            "delta": -0.008058608058608054,
+            "lower": -0.05458131067961171,
+            "repairs": 104,
+            "harms": 106,
+            "flips": 210
+          }
+        },
+        {
+          "name": "OVERLAPFIT-DISJOINT",
+          "ba": 0.5205128205128192,
+          "vsLAST": {
+            "delta": 0.05119047619047621,
+            "lower": -0.008372061235647817,
+            "repairs": 99,
+            "harms": 91,
+            "flips": 190
+          },
+          "vsCOUNT": {
+            "delta": -0.029029304029303996,
+            "lower": -0.08718676122931435,
+            "repairs": 81,
+            "harms": 97,
+            "flips": 178
+          },
+          "vsCOUNTS": {
+            "delta": -0.0011904761904761958,
+            "lower": -0.051647811116576445,
+            "repairs": 78,
+            "harms": 83,
+            "flips": 161
+          },
+          "vsM0": {
+            "delta": 0.06932234432234446,
+            "lower": 0.009608232085296438,
+            "repairs": 106,
+            "harms": 89,
+            "flips": 195
+          },
+          "vsROT": {
+            "delta": 0.0328754578754579,
+            "lower": -0.03301886792452829,
+            "repairs": 97,
+            "harms": 87,
+            "flips": 184
+          },
+          "vsREVERSE": {
+            "delta": 0.02692307692307694,
+            "lower": -0.0194882196910596,
+            "repairs": 97,
+            "harms": 94,
+            "flips": 191
+          },
+          "vsOLDER": {
+            "delta": 0.018406593406593404,
+            "lower": -0.038766191408070055,
+            "repairs": 93,
+            "harms": 87,
+            "flips": 180
+          },
+          "vsDISJOINT": {
+            "delta": 0.04249084249084245,
+            "lower": -0.02359338061465728,
+            "repairs": 105,
+            "harms": 92,
+            "flips": 197
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.03443223443223443,
+            "lower": -0.014921171171171217,
+            "repairs": 97,
+            "harms": 86,
+            "flips": 183
+          }
+        },
+        {
+          "name": "DISJOINTFIT-OVERLAP",
+          "ba": 0.4860805860805849,
+          "vsLAST": {
+            "delta": 0.016758241758241747,
+            "lower": -0.021857923497267718,
+            "repairs": 86,
+            "harms": 89,
+            "flips": 175
+          },
+          "vsCOUNT": {
+            "delta": -0.0634615384615384,
+            "lower": -0.1104529616724739,
+            "repairs": 73,
+            "harms": 100,
+            "flips": 173
+          },
+          "vsCOUNTS": {
+            "delta": -0.035622710622710635,
+            "lower": -0.08015303082567657,
+            "repairs": 80,
+            "harms": 96,
+            "flips": 176
+          },
+          "vsM0": {
+            "delta": 0.0348901098901099,
+            "lower": -0.015555828824397414,
+            "repairs": 98,
+            "harms": 92,
+            "flips": 190
+          },
+          "vsROT": {
+            "delta": -0.0015567765567765452,
+            "lower": -0.04971002485501241,
+            "repairs": 90,
+            "harms": 91,
+            "flips": 181
+          },
+          "vsREVERSE": {
+            "delta": -0.007509157509157514,
+            "lower": -0.046601387679091694,
+            "repairs": 95,
+            "harms": 103,
+            "flips": 198
+          },
+          "vsOLDER": {
+            "delta": -0.016025641025641024,
+            "lower": -0.06695955158309354,
+            "repairs": 102,
+            "harms": 107,
+            "flips": 209
+          },
+          "vsDISJOINT": {
+            "delta": 0.008058608058608054,
+            "lower": -0.04493940584484277,
+            "repairs": 106,
+            "harms": 104,
+            "flips": 210
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.03443223443223443,
+            "lower": -0.07836257309941522,
+            "repairs": 86,
+            "harms": 97,
+            "flips": 183
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2017,
+      "hi": 2018,
+      "n": 365,
+      "train": 1428,
+      "diag": {
+        "trainDistinct": [
+          2,
+          16,
+          14,
+          14,
+          58,
+          14,
+          16,
+          16,
+          37,
+          44,
+          46,
+          46,
+          45,
+          45,
+          46
+        ],
+        "testDistinct": [
+          2,
+          15,
+          12,
+          12,
+          44,
+          10,
+          14,
+          14,
+          22,
+          36,
+          41,
+          41,
+          42,
+          42,
+          41
+        ],
+        "testUnseen": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "rotChanged": 356,
+        "revChanged": 333,
+        "olderChanged": 349,
+        "disjointChanged": 342,
+        "trainDisjointChanged": 1353,
+        "sameFitFlip": [
+          161,
+          200
+        ]
+      },
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5340328808070743,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": 0.04223751401170757,
+            "lower": -0.014117909212453157,
+            "repairs": 115,
+            "harms": 99,
+            "flips": 214
+          },
+          "vsCOUNTS": {
+            "delta": 0.07172437414372897,
+            "lower": 0.02679782903663504,
+            "repairs": 94,
+            "harms": 68,
+            "flips": 162
+          },
+          "vsM0": {
+            "delta": 0.011365051687632334,
+            "lower": -0.02681812289344041,
+            "repairs": 79,
+            "harms": 75,
+            "flips": 154
+          },
+          "vsROT": {
+            "delta": -0.021484618258811802,
+            "lower": -0.06612403100775195,
+            "repairs": 71,
+            "harms": 71,
+            "flips": 142
+          },
+          "vsREVERSE": {
+            "delta": 0.017981691368788143,
+            "lower": -0.027575330720235228,
+            "repairs": 81,
+            "harms": 69,
+            "flips": 150
+          },
+          "vsOLDER": {
+            "delta": 0.04563146095404158,
+            "lower": -0.0034302249967487868,
+            "repairs": 111,
+            "harms": 87,
+            "flips": 198
+          },
+          "vsDISJOINT": {
+            "delta": 0.06437601195665708,
+            "lower": 0.015448922097011262,
+            "repairs": 109,
+            "harms": 75,
+            "flips": 184
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.07021422344002981,
+            "lower": 0.013490853658536492,
+            "repairs": 132,
+            "harms": 95,
+            "flips": 227
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.022449869224062783,
+            "lower": -0.02499698104093714,
+            "repairs": 107,
+            "harms": 87,
+            "flips": 194
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.4917953667953665,
+          "vsLAST": {
+            "delta": -0.04223751401170757,
+            "lower": -0.1002721213233046,
+            "repairs": 99,
+            "harms": 115,
+            "flips": 214
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNTS": {
+            "delta": 0.029486860132021436,
+            "lower": -0.026833333333333195,
+            "repairs": 97,
+            "harms": 87,
+            "flips": 184
+          },
+          "vsM0": {
+            "delta": -0.030872462324075232,
+            "lower": -0.10299153582735655,
+            "repairs": 89,
+            "harms": 101,
+            "flips": 190
+          },
+          "vsROT": {
+            "delta": -0.06372213227051941,
+            "lower": -0.1414323591071649,
+            "repairs": 94,
+            "harms": 110,
+            "flips": 204
+          },
+          "vsREVERSE": {
+            "delta": -0.024255822642919412,
+            "lower": -0.0909848484848485,
+            "repairs": 95,
+            "harms": 99,
+            "flips": 194
+          },
+          "vsOLDER": {
+            "delta": 0.0033939469423340455,
+            "lower": -0.06253581205831792,
+            "repairs": 93,
+            "harms": 85,
+            "flips": 178
+          },
+          "vsDISJOINT": {
+            "delta": 0.02213849794494957,
+            "lower": -0.036140157769216724,
+            "repairs": 106,
+            "harms": 88,
+            "flips": 194
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.02797670942832231,
+            "lower": -0.027982026143790903,
+            "repairs": 94,
+            "harms": 73,
+            "flips": 167
+          },
+          "vsDISJOINTFIT": {
+            "delta": -0.019787644787644786,
+            "lower": -0.07916980894922078,
+            "repairs": 99,
+            "harms": 95,
+            "flips": 194
+          }
+        },
+        {
+          "name": "RCOUNT",
+          "ba": 0.5186822767467927,
+          "vsLAST": {
+            "delta": -0.015350604060281482,
+            "lower": -0.05707762557077625,
+            "repairs": 68,
+            "harms": 70,
+            "flips": 138
+          },
+          "vsCOUNT": {
+            "delta": 0.026886909951426084,
+            "lower": -0.019783172720533794,
+            "repairs": 98,
+            "harms": 84,
+            "flips": 182
+          },
+          "vsCOUNTS": {
+            "delta": 0.05637377008344747,
+            "lower": 0.026290027158466494,
+            "repairs": 52,
+            "harms": 28,
+            "flips": 80
+          },
+          "vsM0": {
+            "delta": -0.003985552372649144,
+            "lower": -0.05796005796005783,
+            "repairs": 89,
+            "harms": 87,
+            "flips": 176
+          },
+          "vsROT": {
+            "delta": -0.03683522231909329,
+            "lower": -0.0960772905438512,
+            "repairs": 88,
+            "harms": 90,
+            "flips": 178
+          },
+          "vsREVERSE": {
+            "delta": 0.0026310873085066654,
+            "lower": -0.04459719731686237,
+            "repairs": 90,
+            "harms": 80,
+            "flips": 170
+          },
+          "vsOLDER": {
+            "delta": 0.0302808568937601,
+            "lower": -0.02163149099461533,
+            "repairs": 107,
+            "harms": 85,
+            "flips": 192
+          },
+          "vsDISJOINT": {
+            "delta": 0.0490254078963756,
+            "lower": 0.0028023415120187784,
+            "repairs": 106,
+            "harms": 74,
+            "flips": 180
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.05486361937974833,
+            "lower": 0.005909090909090841,
+            "repairs": 121,
+            "harms": 86,
+            "flips": 207
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.0070992651637812945,
+            "lower": -0.05102733087807675,
+            "repairs": 108,
+            "harms": 90,
+            "flips": 198
+          }
+        },
+        {
+          "name": "VCOUNT",
+          "ba": 0.4999532943081325,
+          "vsLAST": {
+            "delta": -0.03407958649894134,
+            "lower": -0.06672864878971753,
+            "repairs": 38,
+            "harms": 43,
+            "flips": 81
+          },
+          "vsCOUNT": {
+            "delta": 0.00815792751276621,
+            "lower": -0.04165879165879147,
+            "repairs": 96,
+            "harms": 85,
+            "flips": 181
+          },
+          "vsCOUNTS": {
+            "delta": 0.03764478764478761,
+            "lower": 0.0010317460317459913,
+            "repairs": 68,
+            "harms": 47,
+            "flips": 115
+          },
+          "vsM0": {
+            "delta": -0.022714534811309008,
+            "lower": -0.07237841945288744,
+            "repairs": 77,
+            "harms": 78,
+            "flips": 155
+          },
+          "vsROT": {
+            "delta": -0.05556420475775318,
+            "lower": -0.10621737509321391,
+            "repairs": 72,
+            "harms": 77,
+            "flips": 149
+          },
+          "vsREVERSE": {
+            "delta": -0.016097895130153188,
+            "lower": -0.06878192897150257,
+            "repairs": 82,
+            "harms": 75,
+            "flips": 157
+          },
+          "vsOLDER": {
+            "delta": 0.011551874455100274,
+            "lower": -0.03973380309258198,
+            "repairs": 103,
+            "harms": 84,
+            "flips": 187
+          },
+          "vsDISJOINT": {
+            "delta": 0.0302964254577158,
+            "lower": -0.015192936148818423,
+            "repairs": 110,
+            "harms": 81,
+            "flips": 191
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.03613463694108848,
+            "lower": -0.028154042398104834,
+            "repairs": 120,
+            "harms": 88,
+            "flips": 208
+          },
+          "vsDISJOINTFIT": {
+            "delta": -0.011629717274878625,
+            "lower": -0.07318579027355637,
+            "repairs": 108,
+            "harms": 93,
+            "flips": 201
+          }
+        },
+        {
+          "name": "COUNTS",
+          "ba": 0.46230850666334494,
+          "vsLAST": {
+            "delta": -0.07172437414372897,
+            "lower": -0.1125292884449377,
+            "repairs": 68,
+            "harms": 94,
+            "flips": 162
+          },
+          "vsCOUNT": {
+            "delta": -0.029486860132021436,
+            "lower": -0.0770996776743905,
+            "repairs": 87,
+            "harms": 97,
+            "flips": 184
+          },
+          "vsCOUNTS": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsM0": {
+            "delta": -0.06035932245609665,
+            "lower": -0.10863366096347535,
+            "repairs": 77,
+            "harms": 99,
+            "flips": 176
+          },
+          "vsROT": {
+            "delta": -0.0932089924025407,
+            "lower": -0.1449771689497717,
+            "repairs": 68,
+            "harms": 94,
+            "flips": 162
+          },
+          "vsREVERSE": {
+            "delta": -0.05374268277494085,
+            "lower": -0.10172413793103456,
+            "repairs": 76,
+            "harms": 90,
+            "flips": 166
+          },
+          "vsOLDER": {
+            "delta": -0.02609291318968738,
+            "lower": -0.07328859491394812,
+            "repairs": 93,
+            "harms": 95,
+            "flips": 188
+          },
+          "vsDISJOINT": {
+            "delta": -0.007348362187071862,
+            "lower": -0.05280856893760126,
+            "repairs": 93,
+            "harms": 85,
+            "flips": 178
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.0015101507036990977,
+            "lower": -0.05255813953488376,
+            "repairs": 100,
+            "harms": 89,
+            "flips": 189
+          },
+          "vsDISJOINTFIT": {
+            "delta": -0.049274504919666236,
+            "lower": -0.1112746902220586,
+            "repairs": 92,
+            "harms": 98,
+            "flips": 190
+          }
+        },
+        {
+          "name": "M0",
+          "ba": 0.5226678291194419,
+          "vsLAST": {
+            "delta": -0.011365051687632334,
+            "lower": -0.04589371980676331,
+            "repairs": 75,
+            "harms": 79,
+            "flips": 154
+          },
+          "vsCOUNT": {
+            "delta": 0.030872462324075232,
+            "lower": -0.036725637000362125,
+            "repairs": 101,
+            "harms": 89,
+            "flips": 190
+          },
+          "vsCOUNTS": {
+            "delta": 0.06035932245609665,
+            "lower": 0.008765101507036875,
+            "repairs": 99,
+            "harms": 77,
+            "flips": 176
+          },
+          "vsM0": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsROT": {
+            "delta": -0.03284966994644414,
+            "lower": -0.08117956883880464,
+            "repairs": 88,
+            "harms": 92,
+            "flips": 180
+          },
+          "vsREVERSE": {
+            "delta": 0.006616639681155811,
+            "lower": -0.040182345127400085,
+            "repairs": 97,
+            "harms": 89,
+            "flips": 186
+          },
+          "vsOLDER": {
+            "delta": 0.034266409266409274,
+            "lower": -0.020608770210680995,
+            "repairs": 105,
+            "harms": 85,
+            "flips": 190
+          },
+          "vsDISJOINT": {
+            "delta": 0.05301096026902479,
+            "lower": -0.005235359525574678,
+            "repairs": 117,
+            "harms": 87,
+            "flips": 204
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.058849171752397504,
+            "lower": -0.006309624441492455,
+            "repairs": 116,
+            "harms": 83,
+            "flips": 199
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.011084817536430439,
+            "lower": -0.042272699139691554,
+            "repairs": 99,
+            "harms": 83,
+            "flips": 182
+          }
+        },
+        {
+          "name": "LEAD",
+          "ba": 0.5166739319965125,
+          "vsLAST": {
+            "delta": -0.017358948810561704,
+            "lower": -0.06774919418597586,
+            "repairs": 66,
+            "harms": 74,
+            "flips": 140
+          },
+          "vsCOUNT": {
+            "delta": 0.02487856520114585,
+            "lower": -0.04116328309876711,
+            "repairs": 96,
+            "harms": 88,
+            "flips": 184
+          },
+          "vsCOUNTS": {
+            "delta": 0.054365425333167273,
+            "lower": -0.0045817455997096725,
+            "repairs": 95,
+            "harms": 77,
+            "flips": 172
+          },
+          "vsM0": {
+            "delta": -0.005993897122929354,
+            "lower": -0.06497310795236264,
+            "repairs": 81,
+            "harms": 85,
+            "flips": 166
+          },
+          "vsROT": {
+            "delta": -0.03884356706937355,
+            "lower": -0.08968430139351338,
+            "repairs": 54,
+            "harms": 62,
+            "flips": 116
+          },
+          "vsREVERSE": {
+            "delta": 0.000622742558226432,
+            "lower": -0.052746802746802726,
+            "repairs": 88,
+            "harms": 84,
+            "flips": 172
+          },
+          "vsOLDER": {
+            "delta": 0.028272512143479884,
+            "lower": -0.03488890303686244,
+            "repairs": 99,
+            "harms": 83,
+            "flips": 182
+          },
+          "vsDISJOINT": {
+            "delta": 0.047017063146095404,
+            "lower": -0.017084639498432586,
+            "repairs": 107,
+            "harms": 81,
+            "flips": 188
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.05285527462946816,
+            "lower": -0.0061184456345746985,
+            "repairs": 108,
+            "harms": 79,
+            "flips": 187
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.005090920413501062,
+            "lower": -0.058314124727877906,
+            "repairs": 101,
+            "harms": 89,
+            "flips": 190
+          }
+        },
+        {
+          "name": "LAG",
+          "ba": 0.48116203761365073,
+          "vsLAST": {
+            "delta": -0.052870843193423764,
+            "lower": -0.10721003134796239,
+            "repairs": 95,
+            "harms": 131,
+            "flips": 226
+          },
+          "vsCOUNT": {
+            "delta": -0.010633329181716267,
+            "lower": -0.07296110014643162,
+            "repairs": 82,
+            "harms": 102,
+            "flips": 184
+          },
+          "vsCOUNTS": {
+            "delta": 0.018853530950305137,
+            "lower": -0.042814571550203497,
+            "repairs": 100,
+            "harms": 110,
+            "flips": 210
+          },
+          "vsM0": {
+            "delta": -0.04150579150579147,
+            "lower": -0.09349529780564252,
+            "repairs": 81,
+            "harms": 113,
+            "flips": 194
+          },
+          "vsROT": {
+            "delta": -0.07435546145223554,
+            "lower": -0.13803434642945397,
+            "repairs": 86,
+            "harms": 122,
+            "flips": 208
+          },
+          "vsREVERSE": {
+            "delta": -0.03488915182463566,
+            "lower": -0.08597178683385562,
+            "repairs": 83,
+            "harms": 107,
+            "flips": 190
+          },
+          "vsOLDER": {
+            "delta": -0.0072393822393822214,
+            "lower": -0.05316832290516515,
+            "repairs": 76,
+            "harms": 88,
+            "flips": 164
+          },
+          "vsDISJOINT": {
+            "delta": 0.011505168763233275,
+            "lower": -0.05564728184430997,
+            "repairs": 87,
+            "harms": 89,
+            "flips": 176
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.017343380246606054,
+            "lower": -0.021675285705164887,
+            "repairs": 73,
+            "harms": 72,
+            "flips": 145
+          },
+          "vsDISJOINTFIT": {
+            "delta": -0.03042097396936107,
+            "lower": -0.06929103519136917,
+            "repairs": 79,
+            "harms": 95,
+            "flips": 174
+          }
+        },
+        {
+          "name": "ALIGN",
+          "ba": 0.5427824137501558,
+          "vsLAST": {
+            "delta": 0.008749532943081331,
+            "lower": -0.023779206723117022,
+            "repairs": 52,
+            "harms": 51,
+            "flips": 103
+          },
+          "vsCOUNT": {
+            "delta": 0.0509870469547889,
+            "lower": -0.01455051863234716,
+            "repairs": 110,
+            "harms": 93,
+            "flips": 203
+          },
+          "vsCOUNTS": {
+            "delta": 0.08047390708681028,
+            "lower": 0.027400976668475296,
+            "repairs": 102,
+            "harms": 75,
+            "flips": 177
+          },
+          "vsM0": {
+            "delta": 0.020114584630713663,
+            "lower": -0.020666666666666642,
+            "repairs": 38,
+            "harms": 33,
+            "flips": 71
+          },
+          "vsROT": {
+            "delta": -0.012735085315730494,
+            "lower": -0.06491444127560277,
+            "repairs": 68,
+            "harms": 67,
+            "flips": 135
+          },
+          "vsREVERSE": {
+            "delta": 0.026731224311869483,
+            "lower": -0.025064306712395894,
+            "repairs": 94,
+            "harms": 81,
+            "flips": 175
+          },
+          "vsOLDER": {
+            "delta": 0.05438099389712292,
+            "lower": -0.006443135764944461,
+            "repairs": 109,
+            "harms": 84,
+            "flips": 193
+          },
+          "vsDISJOINT": {
+            "delta": 0.07312554489973838,
+            "lower": 0.013184312675679374,
+            "repairs": 114,
+            "harms": 79,
+            "flips": 193
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.07896375638311118,
+            "lower": 0.012479226934203305,
+            "repairs": 124,
+            "harms": 86,
+            "flips": 210
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.031199402167144123,
+            "lower": -0.024670529063474878,
+            "repairs": 105,
+            "harms": 84,
+            "flips": 189
+          }
+        },
+        {
+          "name": "ALIGN-ROT",
+          "ba": 0.5555174990658869,
+          "vsLAST": {
+            "delta": 0.021484618258811802,
+            "lower": -0.018137377008344724,
+            "repairs": 71,
+            "harms": 71,
+            "flips": 142
+          },
+          "vsCOUNT": {
+            "delta": 0.06372213227051941,
+            "lower": -0.007395261678490325,
+            "repairs": 110,
+            "harms": 94,
+            "flips": 204
+          },
+          "vsCOUNTS": {
+            "delta": 0.0932089924025407,
+            "lower": 0.03832288401253924,
+            "repairs": 94,
+            "harms": 68,
+            "flips": 162
+          },
+          "vsM0": {
+            "delta": 0.03284966994644414,
+            "lower": -0.01244794218520317,
+            "repairs": 92,
+            "harms": 88,
+            "flips": 180
+          },
+          "vsROT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": 0.03946630962759997,
+            "lower": -0.015162813820532042,
+            "repairs": 86,
+            "harms": 74,
+            "flips": 160
+          },
+          "vsOLDER": {
+            "delta": 0.0671160792128534,
+            "lower": 0.013833333333333139,
+            "repairs": 111,
+            "harms": 87,
+            "flips": 198
+          },
+          "vsDISJOINT": {
+            "delta": 0.08586063021546889,
+            "lower": 0.023489621942179576,
+            "repairs": 112,
+            "harms": 78,
+            "flips": 190
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.09169884169884157,
+            "lower": 0.028174432202868065,
+            "repairs": 107,
+            "harms": 70,
+            "flips": 177
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.043934487482874526,
+            "lower": -0.019522219368096456,
+            "repairs": 105,
+            "harms": 85,
+            "flips": 190
+          }
+        },
+        {
+          "name": "ALIGN-REVERSE",
+          "ba": 0.5160511894382864,
+          "vsLAST": {
+            "delta": -0.017981691368788143,
+            "lower": -0.057077625570776266,
+            "repairs": 69,
+            "harms": 81,
+            "flips": 150
+          },
+          "vsCOUNT": {
+            "delta": 0.024255822642919412,
+            "lower": -0.0346825396825398,
+            "repairs": 99,
+            "harms": 95,
+            "flips": 194
+          },
+          "vsCOUNTS": {
+            "delta": 0.05374268277494085,
+            "lower": 0.00857142857142876,
+            "repairs": 90,
+            "harms": 76,
+            "flips": 166
+          },
+          "vsM0": {
+            "delta": -0.006616639681155811,
+            "lower": -0.05275229357798139,
+            "repairs": 89,
+            "harms": 97,
+            "flips": 186
+          },
+          "vsROT": {
+            "delta": -0.03946630962759997,
+            "lower": -0.09198412698412721,
+            "repairs": 74,
+            "harms": 86,
+            "flips": 160
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsOLDER": {
+            "delta": 0.027649769585253454,
+            "lower": -0.0215079365079366,
+            "repairs": 94,
+            "harms": 82,
+            "flips": 176
+          },
+          "vsDISJOINT": {
+            "delta": 0.04639432058786896,
+            "lower": 0.004821194532859157,
+            "repairs": 108,
+            "harms": 86,
+            "flips": 194
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.052232532071241726,
+            "lower": -0.00040566685389773274,
+            "repairs": 108,
+            "harms": 83,
+            "flips": 191
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.004468177855274633,
+            "lower": -0.042340900857384414,
+            "repairs": 90,
+            "harms": 82,
+            "flips": 172
+          }
+        },
+        {
+          "name": "ALIGN-OLDER",
+          "ba": 0.4884014198530328,
+          "vsLAST": {
+            "delta": -0.04563146095404158,
+            "lower": -0.09079136241652638,
+            "repairs": 87,
+            "harms": 111,
+            "flips": 198
+          },
+          "vsCOUNT": {
+            "delta": -0.0033939469423340455,
+            "lower": -0.056974921630094016,
+            "repairs": 85,
+            "harms": 93,
+            "flips": 178
+          },
+          "vsCOUNTS": {
+            "delta": 0.02609291318968738,
+            "lower": -0.019631288974995442,
+            "repairs": 95,
+            "harms": 93,
+            "flips": 188
+          },
+          "vsM0": {
+            "delta": -0.034266409266409274,
+            "lower": -0.08795731707317066,
+            "repairs": 85,
+            "harms": 105,
+            "flips": 190
+          },
+          "vsROT": {
+            "delta": -0.0671160792128534,
+            "lower": -0.12408536585365863,
+            "repairs": 87,
+            "harms": 111,
+            "flips": 198
+          },
+          "vsREVERSE": {
+            "delta": -0.027649769585253454,
+            "lower": -0.0763719512195123,
+            "repairs": 82,
+            "harms": 94,
+            "flips": 176
+          },
+          "vsOLDER": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDISJOINT": {
+            "delta": 0.018744551002615524,
+            "lower": -0.021635346347990008,
+            "repairs": 88,
+            "harms": 78,
+            "flips": 166
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.024582762485988265,
+            "lower": -0.02106393274057953,
+            "repairs": 87,
+            "harms": 74,
+            "flips": 161
+          },
+          "vsDISJOINTFIT": {
+            "delta": -0.023181591729978825,
+            "lower": -0.07123732123732125,
+            "repairs": 91,
+            "harms": 95,
+            "flips": 186
+          }
+        },
+        {
+          "name": "ALIGN-DISJOINT",
+          "ba": 0.46965686885041724,
+          "vsLAST": {
+            "delta": -0.06437601195665708,
+            "lower": -0.11047909729929706,
+            "repairs": 75,
+            "harms": 109,
+            "flips": 184
+          },
+          "vsCOUNT": {
+            "delta": -0.02213849794494957,
+            "lower": -0.07128319441752269,
+            "repairs": 88,
+            "harms": 106,
+            "flips": 194
+          },
+          "vsCOUNTS": {
+            "delta": 0.007348362187071862,
+            "lower": -0.03767123287671226,
+            "repairs": 85,
+            "harms": 93,
+            "flips": 178
+          },
+          "vsM0": {
+            "delta": -0.05301096026902479,
+            "lower": -0.11111618560467679,
+            "repairs": 87,
+            "harms": 117,
+            "flips": 204
+          },
+          "vsROT": {
+            "delta": -0.08586063021546889,
+            "lower": -0.14774230399230398,
+            "repairs": 78,
+            "harms": 112,
+            "flips": 190
+          },
+          "vsREVERSE": {
+            "delta": -0.04639432058786896,
+            "lower": -0.09235109137994832,
+            "repairs": 86,
+            "harms": 108,
+            "flips": 194
+          },
+          "vsOLDER": {
+            "delta": -0.018744551002615524,
+            "lower": -0.059682260063939466,
+            "repairs": 78,
+            "harms": 88,
+            "flips": 166
+          },
+          "vsDISJOINT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.005838211483372775,
+            "lower": -0.05023255813953479,
+            "repairs": 92,
+            "harms": 89,
+            "flips": 181
+          },
+          "vsDISJOINTFIT": {
+            "delta": -0.04192614273259435,
+            "lower": -0.10223335223335228,
+            "repairs": 93,
+            "harms": 107,
+            "flips": 200
+          }
+        },
+        {
+          "name": "OVERLAPFIT-DISJOINT",
+          "ba": 0.46381865736704453,
+          "vsLAST": {
+            "delta": -0.07021422344002981,
+            "lower": -0.12671232876712324,
+            "repairs": 95,
+            "harms": 132,
+            "flips": 227
+          },
+          "vsCOUNT": {
+            "delta": -0.02797670942832231,
+            "lower": -0.08021463951568507,
+            "repairs": 73,
+            "harms": 94,
+            "flips": 167
+          },
+          "vsCOUNTS": {
+            "delta": 0.0015101507036990977,
+            "lower": -0.05424081208340986,
+            "repairs": 89,
+            "harms": 100,
+            "flips": 189
+          },
+          "vsM0": {
+            "delta": -0.058849171752397504,
+            "lower": -0.11653605015673975,
+            "repairs": 83,
+            "harms": 116,
+            "flips": 199
+          },
+          "vsROT": {
+            "delta": -0.09169884169884157,
+            "lower": -0.15552164261931187,
+            "repairs": 70,
+            "harms": 107,
+            "flips": 177
+          },
+          "vsREVERSE": {
+            "delta": -0.052232532071241726,
+            "lower": -0.1148325358851676,
+            "repairs": 83,
+            "harms": 108,
+            "flips": 191
+          },
+          "vsOLDER": {
+            "delta": -0.024582762485988265,
+            "lower": -0.07240853658536586,
+            "repairs": 74,
+            "harms": 87,
+            "flips": 161
+          },
+          "vsDISJOINT": {
+            "delta": -0.005838211483372775,
+            "lower": -0.0676495570925859,
+            "repairs": 89,
+            "harms": 92,
+            "flips": 181
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDISJOINTFIT": {
+            "delta": -0.04776435421596711,
+            "lower": -0.09925144300144305,
+            "repairs": 81,
+            "harms": 98,
+            "flips": 179
+          }
+        },
+        {
+          "name": "DISJOINTFIT-OVERLAP",
+          "ba": 0.5115830115830118,
+          "vsLAST": {
+            "delta": -0.022449869224062783,
+            "lower": -0.06361315232282985,
+            "repairs": 87,
+            "harms": 107,
+            "flips": 194
+          },
+          "vsCOUNT": {
+            "delta": 0.019787644787644786,
+            "lower": -0.031790484397119276,
+            "repairs": 95,
+            "harms": 99,
+            "flips": 194
+          },
+          "vsCOUNTS": {
+            "delta": 0.049274504919666236,
+            "lower": -0.008400176845828534,
+            "repairs": 98,
+            "harms": 92,
+            "flips": 190
+          },
+          "vsM0": {
+            "delta": -0.011084817536430439,
+            "lower": -0.0668217054263565,
+            "repairs": 83,
+            "harms": 99,
+            "flips": 182
+          },
+          "vsROT": {
+            "delta": -0.043934487482874526,
+            "lower": -0.11027788001472208,
+            "repairs": 85,
+            "harms": 105,
+            "flips": 190
+          },
+          "vsREVERSE": {
+            "delta": -0.004468177855274633,
+            "lower": -0.05112457868809961,
+            "repairs": 82,
+            "harms": 90,
+            "flips": 172
+          },
+          "vsOLDER": {
+            "delta": 0.023181591729978825,
+            "lower": -0.02493917274939182,
+            "repairs": 95,
+            "harms": 91,
+            "flips": 186
+          },
+          "vsDISJOINT": {
+            "delta": 0.04192614273259435,
+            "lower": -0.012078900709219744,
+            "repairs": 107,
+            "harms": 93,
+            "flips": 200
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.04776435421596711,
+            "lower": 0.0011415525114155944,
+            "repairs": 98,
+            "harms": 81,
+            "flips": 179
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2018,
+      "hi": 2019,
+      "n": 365,
+      "train": 1794,
+      "diag": {
+        "trainDistinct": [
+          2,
+          16,
+          14,
+          14,
+          63,
+          14,
+          16,
+          16,
+          37,
+          45,
+          46,
+          46,
+          46,
+          46,
+          46
+        ],
+        "testDistinct": [
+          2,
+          13,
+          9,
+          12,
+          42,
+          12,
+          14,
+          14,
+          30,
+          35,
+          46,
+          41,
+          41,
+          41,
+          41
+        ],
+        "testUnseen": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rotChanged": 358,
+        "revChanged": 327,
+        "olderChanged": 341,
+        "disjointChanged": 343,
+        "trainDisjointChanged": 1705,
+        "sameFitFlip": [
+          178,
+          192
+        ]
+      },
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5563164534150308,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": 0.042845557758154615,
+            "lower": 0.009609609609609597,
+            "repairs": 55,
+            "harms": 40,
+            "flips": 95
+          },
+          "vsCOUNTS": {
+            "delta": 0.06487655433411423,
+            "lower": -0.002344877344877769,
+            "repairs": 116,
+            "harms": 93,
+            "flips": 209
+          },
+          "vsM0": {
+            "delta": 0.08707274584009127,
+            "lower": 0.031544793606921556,
+            "repairs": 126,
+            "harms": 94,
+            "flips": 220
+          },
+          "vsROT": {
+            "delta": 0.04105844896978434,
+            "lower": -0.025273470369034618,
+            "repairs": 121,
+            "harms": 106,
+            "flips": 227
+          },
+          "vsREVERSE": {
+            "delta": 0.07984922208205679,
+            "lower": 0.027954545454545385,
+            "repairs": 123,
+            "harms": 94,
+            "flips": 217
+          },
+          "vsOLDER": {
+            "delta": 0.050279329608938536,
+            "lower": 0.007813439115278346,
+            "repairs": 90,
+            "harms": 72,
+            "flips": 162
+          },
+          "vsDISJOINT": {
+            "delta": 0.05723253439058086,
+            "lower": 0.018144069326593324,
+            "repairs": 105,
+            "harms": 85,
+            "flips": 190
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.01686490058268757,
+            "lower": -0.019291976939706863,
+            "repairs": 81,
+            "harms": 75,
+            "flips": 156
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.0784225385955427,
+            "lower": 0.026726726726726782,
+            "repairs": 104,
+            "harms": 76,
+            "flips": 180
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5134708956568756,
+          "vsLAST": {
+            "delta": -0.042845557758154615,
+            "lower": -0.07593984962406014,
+            "repairs": 40,
+            "harms": 55,
+            "flips": 95
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNTS": {
+            "delta": 0.022030996575959638,
+            "lower": -0.028248587570621552,
+            "repairs": 97,
+            "harms": 89,
+            "flips": 186
+          },
+          "vsM0": {
+            "delta": 0.04422718808193669,
+            "lower": -0.0030493300486690196,
+            "repairs": 103,
+            "harms": 86,
+            "flips": 189
+          },
+          "vsROT": {
+            "delta": -0.00178710878837027,
+            "lower": -0.053603603603603604,
+            "repairs": 99,
+            "harms": 99,
+            "flips": 198
+          },
+          "vsREVERSE": {
+            "delta": 0.03700366432390221,
+            "lower": -0.010411024854065084,
+            "repairs": 110,
+            "harms": 96,
+            "flips": 206
+          },
+          "vsOLDER": {
+            "delta": 0.0074337718507839325,
+            "lower": -0.033883279240293274,
+            "repairs": 88,
+            "harms": 85,
+            "flips": 173
+          },
+          "vsDISJOINT": {
+            "delta": 0.014386976632426263,
+            "lower": -0.0264665099174052,
+            "repairs": 90,
+            "harms": 85,
+            "flips": 175
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.02598065717546705,
+            "lower": -0.06445406445406443,
+            "repairs": 75,
+            "harms": 84,
+            "flips": 159
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.03557698083738812,
+            "lower": -0.004172189420412173,
+            "repairs": 96,
+            "harms": 83,
+            "flips": 179
+          }
+        },
+        {
+          "name": "RCOUNT",
+          "ba": 0.5268516849882873,
+          "vsLAST": {
+            "delta": -0.029464768426743566,
+            "lower": -0.09016516516516523,
+            "repairs": 102,
+            "harms": 113,
+            "flips": 215
+          },
+          "vsCOUNT": {
+            "delta": 0.013380789331411048,
+            "lower": -0.043759398496240484,
+            "repairs": 104,
+            "harms": 100,
+            "flips": 204
+          },
+          "vsCOUNTS": {
+            "delta": 0.035411785907370694,
+            "lower": 0.00043561857838136497,
+            "repairs": 40,
+            "harms": 28,
+            "flips": 68
+          },
+          "vsM0": {
+            "delta": 0.05760797741334773,
+            "lower": -0.006668473025048126,
+            "repairs": 108,
+            "harms": 87,
+            "flips": 195
+          },
+          "vsROT": {
+            "delta": 0.011593680543040785,
+            "lower": -0.07018184029678293,
+            "repairs": 91,
+            "harms": 87,
+            "flips": 178
+          },
+          "vsREVERSE": {
+            "delta": 0.05038445365531326,
+            "lower": -0.025252525252525273,
+            "repairs": 102,
+            "harms": 84,
+            "flips": 186
+          },
+          "vsOLDER": {
+            "delta": 0.020814561182194987,
+            "lower": -0.05142642642642645,
+            "repairs": 99,
+            "harms": 92,
+            "flips": 191
+          },
+          "vsDISJOINT": {
+            "delta": 0.027767765963837315,
+            "lower": -0.024660633484162815,
+            "repairs": 95,
+            "harms": 86,
+            "flips": 181
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.01259986784405599,
+            "lower": -0.08151584528256416,
+            "repairs": 95,
+            "harms": 100,
+            "flips": 195
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.04895777016879916,
+            "lower": -0.007443609022556367,
+            "repairs": 104,
+            "harms": 87,
+            "flips": 191
+          }
+        },
+        {
+          "name": "VCOUNT",
+          "ba": 0.463762239442543,
+          "vsLAST": {
+            "delta": -0.09255421397248749,
+            "lower": -0.14805140214976273,
+            "repairs": 89,
+            "harms": 123,
+            "flips": 212
+          },
+          "vsCOUNT": {
+            "delta": -0.04970865621433291,
+            "lower": -0.10759778886018145,
+            "repairs": 87,
+            "harms": 106,
+            "flips": 193
+          },
+          "vsCOUNTS": {
+            "delta": -0.027677659638373292,
+            "lower": -0.08655116502522218,
+            "repairs": 73,
+            "harms": 84,
+            "flips": 157
+          },
+          "vsM0": {
+            "delta": -0.005481468132396223,
+            "lower": -0.056681681681681695,
+            "repairs": 84,
+            "harms": 86,
+            "flips": 170
+          },
+          "vsROT": {
+            "delta": -0.051495765002703184,
+            "lower": -0.11674776235958424,
+            "repairs": 85,
+            "harms": 104,
+            "flips": 189
+          },
+          "vsREVERSE": {
+            "delta": -0.01270499189043071,
+            "lower": -0.07586175834734554,
+            "repairs": 96,
+            "harms": 101,
+            "flips": 197
+          },
+          "vsOLDER": {
+            "delta": -0.04227488436354899,
+            "lower": -0.09877155042950678,
+            "repairs": 81,
+            "harms": 97,
+            "flips": 178
+          },
+          "vsDISJOINT": {
+            "delta": -0.03532167958190666,
+            "lower": -0.08013879709187037,
+            "repairs": 84,
+            "harms": 98,
+            "flips": 182
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.07568931338979994,
+            "lower": -0.1396745331171562,
+            "repairs": 80,
+            "harms": 108,
+            "flips": 188
+          },
+          "vsDISJOINTFIT": {
+            "delta": -0.014131675376944805,
+            "lower": -0.06985028860028857,
+            "repairs": 95,
+            "harms": 101,
+            "flips": 196
+          }
+        },
+        {
+          "name": "COUNTS",
+          "ba": 0.4914398990809161,
+          "vsLAST": {
+            "delta": -0.06487655433411423,
+            "lower": -0.13174803338737756,
+            "repairs": 93,
+            "harms": 116,
+            "flips": 209
+          },
+          "vsCOUNT": {
+            "delta": -0.022030996575959638,
+            "lower": -0.07601819496324869,
+            "repairs": 89,
+            "harms": 97,
+            "flips": 186
+          },
+          "vsCOUNTS": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsM0": {
+            "delta": 0.022196191505977063,
+            "lower": -0.04192219817219814,
+            "repairs": 100,
+            "harms": 91,
+            "flips": 191
+          },
+          "vsROT": {
+            "delta": -0.02381810536432991,
+            "lower": -0.09434132276085783,
+            "repairs": 75,
+            "harms": 83,
+            "flips": 158
+          },
+          "vsREVERSE": {
+            "delta": 0.014972667747942585,
+            "lower": -0.06646938652887102,
+            "repairs": 98,
+            "harms": 92,
+            "flips": 190
+          },
+          "vsOLDER": {
+            "delta": -0.014597224725175703,
+            "lower": -0.08324268793811937,
+            "repairs": 81,
+            "harms": 86,
+            "flips": 167
+          },
+          "vsDISJOINT": {
+            "delta": -0.007644019943533371,
+            "lower": -0.06850209560833379,
+            "repairs": 83,
+            "harms": 86,
+            "flips": 169
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.04801165375142665,
+            "lower": -0.119039006450835,
+            "repairs": 87,
+            "harms": 104,
+            "flips": 191
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.013545984261428484,
+            "lower": -0.0421732292989778,
+            "repairs": 96,
+            "harms": 91,
+            "flips": 187
+          }
+        },
+        {
+          "name": "M0",
+          "ba": 0.4692437075749392,
+          "vsLAST": {
+            "delta": -0.08707274584009127,
+            "lower": -0.14652790292545198,
+            "repairs": 94,
+            "harms": 126,
+            "flips": 220
+          },
+          "vsCOUNT": {
+            "delta": -0.04422718808193669,
+            "lower": -0.09129129129129128,
+            "repairs": 86,
+            "harms": 103,
+            "flips": 189
+          },
+          "vsCOUNTS": {
+            "delta": -0.022196191505977063,
+            "lower": -0.08710482029090029,
+            "repairs": 91,
+            "harms": 100,
+            "flips": 191
+          },
+          "vsM0": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsROT": {
+            "delta": -0.04601429687030696,
+            "lower": -0.1030966540517811,
+            "repairs": 66,
+            "harms": 83,
+            "flips": 149
+          },
+          "vsREVERSE": {
+            "delta": -0.007223523758034482,
+            "lower": -0.06652825419750864,
+            "repairs": 91,
+            "harms": 94,
+            "flips": 185
+          },
+          "vsOLDER": {
+            "delta": -0.03679341623115276,
+            "lower": -0.0905636003124436,
+            "repairs": 86,
+            "harms": 100,
+            "flips": 186
+          },
+          "vsDISJOINT": {
+            "delta": -0.02984021144951044,
+            "lower": -0.08716216216216226,
+            "repairs": 79,
+            "harms": 91,
+            "flips": 170
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.07020784525740371,
+            "lower": -0.129964549660518,
+            "repairs": 82,
+            "harms": 108,
+            "flips": 190
+          },
+          "vsDISJOINTFIT": {
+            "delta": -0.008650207244548576,
+            "lower": -0.06726726726726716,
+            "repairs": 94,
+            "harms": 98,
+            "flips": 192
+          }
+        },
+        {
+          "name": "LEAD",
+          "ba": 0.5019222682765672,
+          "vsLAST": {
+            "delta": -0.05439418513846337,
+            "lower": -0.10288195696598146,
+            "repairs": 87,
+            "harms": 107,
+            "flips": 194
+          },
+          "vsCOUNT": {
+            "delta": -0.011548627380308766,
+            "lower": -0.04256756756756743,
+            "repairs": 91,
+            "harms": 96,
+            "flips": 187
+          },
+          "vsCOUNTS": {
+            "delta": 0.01048236919565086,
+            "lower": -0.04135338345864625,
+            "repairs": 97,
+            "harms": 94,
+            "flips": 191
+          },
+          "vsM0": {
+            "delta": 0.03267856070162793,
+            "lower": -0.010121943893794626,
+            "repairs": 92,
+            "harms": 80,
+            "flips": 172
+          },
+          "vsROT": {
+            "delta": -0.013335736168679044,
+            "lower": -0.061121792945983404,
+            "repairs": 87,
+            "harms": 92,
+            "flips": 179
+          },
+          "vsREVERSE": {
+            "delta": 0.025455036943593443,
+            "lower": -0.02656634829098343,
+            "repairs": 95,
+            "harms": 86,
+            "flips": 181
+          },
+          "vsOLDER": {
+            "delta": -0.004114855529524842,
+            "lower": -0.04539969834087481,
+            "repairs": 97,
+            "harms": 99,
+            "flips": 196
+          },
+          "vsDISJOINT": {
+            "delta": 0.0028383492521174914,
+            "lower": -0.04697351828499363,
+            "repairs": 87,
+            "harms": 87,
+            "flips": 174
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.03752928455577582,
+            "lower": -0.08484957665285522,
+            "repairs": 78,
+            "harms": 92,
+            "flips": 170
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.024028353457079356,
+            "lower": -0.016152782786392383,
+            "repairs": 87,
+            "harms": 79,
+            "flips": 166
+          }
+        },
+        {
+          "name": "LAG",
+          "ba": 0.5174656094191158,
+          "vsLAST": {
+            "delta": -0.038850843995915194,
+            "lower": -0.09011889749594669,
+            "repairs": 59,
+            "harms": 74,
+            "flips": 133
+          },
+          "vsCOUNT": {
+            "delta": 0.003994713762239426,
+            "lower": -0.04053323725454867,
+            "repairs": 83,
+            "harms": 83,
+            "flips": 166
+          },
+          "vsCOUNTS": {
+            "delta": 0.026025710338199053,
+            "lower": -0.037759947109027574,
+            "repairs": 109,
+            "harms": 101,
+            "flips": 210
+          },
+          "vsM0": {
+            "delta": 0.048221901844176115,
+            "lower": -0.006541353383458468,
+            "repairs": 105,
+            "harms": 88,
+            "flips": 193
+          },
+          "vsROT": {
+            "delta": 0.0022076049738691595,
+            "lower": -0.05509699963851086,
+            "repairs": 95,
+            "harms": 95,
+            "flips": 190
+          },
+          "vsREVERSE": {
+            "delta": 0.04099837808614164,
+            "lower": -0.014393939393939273,
+            "repairs": 101,
+            "harms": 87,
+            "flips": 188
+          },
+          "vsOLDER": {
+            "delta": 0.01142848561302335,
+            "lower": -0.03379925292203883,
+            "repairs": 82,
+            "harms": 79,
+            "flips": 161
+          },
+          "vsDISJOINT": {
+            "delta": 0.018381690394665685,
+            "lower": -0.03842105263157885,
+            "repairs": 106,
+            "harms": 101,
+            "flips": 207
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.021985943413227613,
+            "lower": -0.06857142857142848,
+            "repairs": 84,
+            "harms": 93,
+            "flips": 177
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.03957169459962755,
+            "lower": -0.0015463607975019673,
+            "repairs": 104,
+            "harms": 91,
+            "flips": 195
+          }
+        },
+        {
+          "name": "ALIGN",
+          "ba": 0.5188922929056295,
+          "vsLAST": {
+            "delta": -0.037424160509401096,
+            "lower": -0.08280780780780778,
+            "repairs": 75,
+            "harms": 89,
+            "flips": 164
+          },
+          "vsCOUNT": {
+            "delta": 0.005421397248753517,
+            "lower": -0.03335735302948406,
+            "repairs": 85,
+            "harms": 84,
+            "flips": 169
+          },
+          "vsCOUNTS": {
+            "delta": 0.027452393824713157,
+            "lower": -0.03856936154820046,
+            "repairs": 95,
+            "harms": 86,
+            "flips": 181
+          },
+          "vsM0": {
+            "delta": 0.049648585330690206,
+            "lower": 0.0064811457577954356,
+            "repairs": 75,
+            "harms": 57,
+            "flips": 132
+          },
+          "vsROT": {
+            "delta": 0.003634288460383247,
+            "lower": -0.04871794871794882,
+            "repairs": 62,
+            "harms": 61,
+            "flips": 123
+          },
+          "vsREVERSE": {
+            "delta": 0.042425061572655715,
+            "lower": -0.002326908064613132,
+            "repairs": 102,
+            "harms": 87,
+            "flips": 189
+          },
+          "vsOLDER": {
+            "delta": 0.012855169099537444,
+            "lower": -0.03529394103164593,
+            "repairs": 90,
+            "harms": 86,
+            "flips": 176
+          },
+          "vsDISJOINT": {
+            "delta": 0.019808373881179783,
+            "lower": -0.025220680958385668,
+            "repairs": 93,
+            "harms": 87,
+            "flips": 180
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.02055925992671353,
+            "lower": -0.06247746123332138,
+            "repairs": 85,
+            "harms": 93,
+            "flips": 178
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.04099837808614163,
+            "lower": -0.0002104377104377624,
+            "repairs": 96,
+            "harms": 82,
+            "flips": 178
+          }
+        },
+        {
+          "name": "ALIGN-ROT",
+          "ba": 0.5152580044452462,
+          "vsLAST": {
+            "delta": -0.04105844896978434,
+            "lower": -0.1089393939393939,
+            "repairs": 106,
+            "harms": 121,
+            "flips": 227
+          },
+          "vsCOUNT": {
+            "delta": 0.00178710878837027,
+            "lower": -0.04671717171717166,
+            "repairs": 99,
+            "harms": 99,
+            "flips": 198
+          },
+          "vsCOUNTS": {
+            "delta": 0.02381810536432991,
+            "lower": -0.04121853031304432,
+            "repairs": 83,
+            "harms": 75,
+            "flips": 158
+          },
+          "vsM0": {
+            "delta": 0.04601429687030696,
+            "lower": -0.0025525525525526803,
+            "repairs": 83,
+            "harms": 66,
+            "flips": 149
+          },
+          "vsROT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": 0.038790773112272484,
+            "lower": -0.024099099099099137,
+            "repairs": 93,
+            "harms": 79,
+            "flips": 172
+          },
+          "vsOLDER": {
+            "delta": 0.009220880639154206,
+            "lower": -0.04248513245629841,
+            "repairs": 102,
+            "harms": 99,
+            "flips": 201
+          },
+          "vsDISJOINT": {
+            "delta": 0.016174085420796534,
+            "lower": -0.04738650750587804,
+            "repairs": 91,
+            "harms": 86,
+            "flips": 177
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.024193548387096774,
+            "lower": -0.08990474467956838,
+            "repairs": 88,
+            "harms": 97,
+            "flips": 185
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.037364089625758386,
+            "lower": -0.016634464436662517,
+            "repairs": 91,
+            "harms": 78,
+            "flips": 169
+          }
+        },
+        {
+          "name": "ALIGN-REVERSE",
+          "ba": 0.47646723133297364,
+          "vsLAST": {
+            "delta": -0.07984922208205679,
+            "lower": -0.13146279949558637,
+            "repairs": 94,
+            "harms": 123,
+            "flips": 217
+          },
+          "vsCOUNT": {
+            "delta": -0.03700366432390221,
+            "lower": -0.08633633633633636,
+            "repairs": 96,
+            "harms": 110,
+            "flips": 206
+          },
+          "vsCOUNTS": {
+            "delta": -0.014972667747942585,
+            "lower": -0.08924812030075184,
+            "repairs": 92,
+            "harms": 98,
+            "flips": 190
+          },
+          "vsM0": {
+            "delta": 0.007223523758034482,
+            "lower": -0.049750645917202456,
+            "repairs": 94,
+            "harms": 91,
+            "flips": 185
+          },
+          "vsROT": {
+            "delta": -0.038790773112272484,
+            "lower": -0.10190470468064652,
+            "repairs": 79,
+            "harms": 93,
+            "flips": 172
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsOLDER": {
+            "delta": -0.029569892473118285,
+            "lower": -0.07945666546459905,
+            "repairs": 87,
+            "harms": 98,
+            "flips": 185
+          },
+          "vsDISJOINT": {
+            "delta": -0.02261668769147596,
+            "lower": -0.07863024401971386,
+            "repairs": 88,
+            "harms": 97,
+            "flips": 185
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.06298432149936924,
+            "lower": -0.1100498588334234,
+            "repairs": 85,
+            "harms": 108,
+            "flips": 193
+          },
+          "vsDISJOINTFIT": {
+            "delta": -0.001426683486514091,
+            "lower": -0.05840391662161351,
+            "repairs": 95,
+            "harms": 96,
+            "flips": 191
+          }
+        },
+        {
+          "name": "ALIGN-OLDER",
+          "ba": 0.506037123806092,
+          "vsLAST": {
+            "delta": -0.050279329608938536,
+            "lower": -0.09335918710918706,
+            "repairs": 72,
+            "harms": 90,
+            "flips": 162
+          },
+          "vsCOUNT": {
+            "delta": -0.0074337718507839325,
+            "lower": -0.050450450450450386,
+            "repairs": 85,
+            "harms": 88,
+            "flips": 173
+          },
+          "vsCOUNTS": {
+            "delta": 0.014597224725175703,
+            "lower": -0.053921568627451,
+            "repairs": 86,
+            "harms": 81,
+            "flips": 167
+          },
+          "vsM0": {
+            "delta": 0.03679341623115276,
+            "lower": -0.012723066754791902,
+            "repairs": 100,
+            "harms": 86,
+            "flips": 186
+          },
+          "vsROT": {
+            "delta": -0.009220880639154206,
+            "lower": -0.06356418306967762,
+            "repairs": 99,
+            "harms": 102,
+            "flips": 201
+          },
+          "vsREVERSE": {
+            "delta": 0.029569892473118285,
+            "lower": -0.022929438634451158,
+            "repairs": 98,
+            "harms": 87,
+            "flips": 185
+          },
+          "vsOLDER": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDISJOINT": {
+            "delta": 0.006953204781642336,
+            "lower": -0.0444691328368965,
+            "repairs": 97,
+            "harms": 95,
+            "flips": 192
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.03341442902625098,
+            "lower": -0.0853200816718712,
+            "repairs": 83,
+            "harms": 95,
+            "flips": 178
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.028143208986604194,
+            "lower": -0.032833893826567484,
+            "repairs": 120,
+            "harms": 110,
+            "flips": 230
+          }
+        },
+        {
+          "name": "ALIGN-DISJOINT",
+          "ba": 0.4990839190244492,
+          "vsLAST": {
+            "delta": -0.05723253439058086,
+            "lower": -0.09701537352870532,
+            "repairs": 85,
+            "harms": 105,
+            "flips": 190
+          },
+          "vsCOUNT": {
+            "delta": -0.014386976632426263,
+            "lower": -0.058258258258258096,
+            "repairs": 85,
+            "harms": 90,
+            "flips": 175
+          },
+          "vsCOUNTS": {
+            "delta": 0.007644019943533371,
+            "lower": -0.05202138523457678,
+            "repairs": 86,
+            "harms": 83,
+            "flips": 169
+          },
+          "vsM0": {
+            "delta": 0.02984021144951044,
+            "lower": -0.02214599506529467,
+            "repairs": 91,
+            "harms": 79,
+            "flips": 170
+          },
+          "vsROT": {
+            "delta": -0.016174085420796534,
+            "lower": -0.08310810810810823,
+            "repairs": 86,
+            "harms": 91,
+            "flips": 177
+          },
+          "vsREVERSE": {
+            "delta": 0.02261668769147596,
+            "lower": -0.03540527549119766,
+            "repairs": 97,
+            "harms": 88,
+            "flips": 185
+          },
+          "vsOLDER": {
+            "delta": -0.006953204781642336,
+            "lower": -0.06072844102810472,
+            "repairs": 95,
+            "harms": 97,
+            "flips": 192
+          },
+          "vsDISJOINT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.0403676338078933,
+            "lower": -0.08913017360485362,
+            "repairs": 98,
+            "harms": 112,
+            "flips": 210
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.02119000420496185,
+            "lower": -0.02578947368421066,
+            "repairs": 100,
+            "harms": 92,
+            "flips": 192
+          }
+        },
+        {
+          "name": "OVERLAPFIT-DISJOINT",
+          "ba": 0.5394515528323431,
+          "vsLAST": {
+            "delta": -0.01686490058268757,
+            "lower": -0.054879879879879905,
+            "repairs": 75,
+            "harms": 81,
+            "flips": 156
+          },
+          "vsCOUNT": {
+            "delta": 0.02598065717546705,
+            "lower": -0.012284495704931902,
+            "repairs": 84,
+            "harms": 75,
+            "flips": 159
+          },
+          "vsCOUNTS": {
+            "delta": 0.04801165375142665,
+            "lower": -0.02212814507896474,
+            "repairs": 104,
+            "harms": 87,
+            "flips": 191
+          },
+          "vsM0": {
+            "delta": 0.07020784525740371,
+            "lower": 0.01040723981900483,
+            "repairs": 108,
+            "harms": 82,
+            "flips": 190
+          },
+          "vsROT": {
+            "delta": 0.024193548387096774,
+            "lower": -0.04479786147654233,
+            "repairs": 97,
+            "harms": 88,
+            "flips": 185
+          },
+          "vsREVERSE": {
+            "delta": 0.06298432149936924,
+            "lower": 0.011750015044833608,
+            "repairs": 108,
+            "harms": 85,
+            "flips": 193
+          },
+          "vsOLDER": {
+            "delta": 0.03341442902625098,
+            "lower": -0.019540473451595104,
+            "repairs": 95,
+            "harms": 83,
+            "flips": 178
+          },
+          "vsDISJOINT": {
+            "delta": 0.0403676338078933,
+            "lower": -0.006894267822735923,
+            "repairs": 112,
+            "harms": 98,
+            "flips": 210
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.06155763801285514,
+            "lower": 0.015860344619833704,
+            "repairs": 95,
+            "harms": 73,
+            "flips": 168
+          }
+        },
+        {
+          "name": "DISJOINTFIT-OVERLAP",
+          "ba": 0.47789391481948756,
+          "vsLAST": {
+            "delta": -0.0784225385955427,
+            "lower": -0.12852810473216428,
+            "repairs": 76,
+            "harms": 104,
+            "flips": 180
+          },
+          "vsCOUNT": {
+            "delta": -0.03557698083738812,
+            "lower": -0.07711263373001558,
+            "repairs": 83,
+            "harms": 96,
+            "flips": 179
+          },
+          "vsCOUNTS": {
+            "delta": -0.013545984261428484,
+            "lower": -0.06663962014665233,
+            "repairs": 91,
+            "harms": 96,
+            "flips": 187
+          },
+          "vsM0": {
+            "delta": 0.008650207244548576,
+            "lower": -0.050234487734487715,
+            "repairs": 98,
+            "harms": 94,
+            "flips": 192
+          },
+          "vsROT": {
+            "delta": -0.037364089625758386,
+            "lower": -0.09041050607044118,
+            "repairs": 78,
+            "harms": 91,
+            "flips": 169
+          },
+          "vsREVERSE": {
+            "delta": 0.001426683486514091,
+            "lower": -0.05143692011085671,
+            "repairs": 96,
+            "harms": 95,
+            "flips": 191
+          },
+          "vsOLDER": {
+            "delta": -0.028143208986604194,
+            "lower": -0.08224178333233183,
+            "repairs": 110,
+            "harms": 120,
+            "flips": 230
+          },
+          "vsDISJOINT": {
+            "delta": -0.02119000420496185,
+            "lower": -0.07313885717719146,
+            "repairs": 92,
+            "harms": 100,
+            "flips": 192
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.06155763801285514,
+            "lower": -0.11004684122027379,
+            "repairs": 73,
+            "harms": 95,
+            "flips": 168
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2019,
+      "hi": 2020,
+      "n": 365,
+      "train": 2159,
+      "diag": {
+        "trainDistinct": [
+          2,
+          16,
+          14,
+          14,
+          65,
+          14,
+          16,
+          16,
+          37,
+          45,
+          46,
+          46,
+          46,
+          46,
+          46
+        ],
+        "testDistinct": [
+          2,
+          14,
+          12,
+          11,
+          43,
+          12,
+          15,
+          14,
+          29,
+          39,
+          45,
+          44,
+          38,
+          38,
+          44
+        ],
+        "testUnseen": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rotChanged": 349,
+        "revChanged": 318,
+        "olderChanged": 328,
+        "disjointChanged": 351,
+        "trainDisjointChanged": 2047,
+        "sameFitFlip": [
+          185,
+          169
+        ]
+      },
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.48994771006130433,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": -0.012441399206635402,
+            "lower": -0.07324400648921459,
+            "repairs": 113,
+            "harms": 116,
+            "flips": 229
+          },
+          "vsCOUNTS": {
+            "delta": -0.03804543815362423,
+            "lower": -0.0905607645149657,
+            "repairs": 72,
+            "harms": 85,
+            "flips": 157
+          },
+          "vsM0": {
+            "delta": 0.014469888207717269,
+            "lower": -0.015460030165912504,
+            "repairs": 48,
+            "harms": 42,
+            "flips": 90
+          },
+          "vsROT": {
+            "delta": 0.010638297872340432,
+            "lower": -0.02739911121787183,
+            "repairs": 65,
+            "harms": 61,
+            "flips": 126
+          },
+          "vsREVERSE": {
+            "delta": -0.008820170693592989,
+            "lower": -0.08101879744547562,
+            "repairs": 89,
+            "harms": 93,
+            "flips": 182
+          },
+          "vsOLDER": {
+            "delta": -0.06132047121048205,
+            "lower": -0.11644042232277527,
+            "repairs": 91,
+            "harms": 113,
+            "flips": 204
+          },
+          "vsDISJOINT": {
+            "delta": 0.0036512802019473536,
+            "lower": -0.04939024390243901,
+            "repairs": 77,
+            "harms": 76,
+            "flips": 153
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.002329005890131016,
+            "lower": -0.0726744186046512,
+            "repairs": 109,
+            "harms": 110,
+            "flips": 219
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.03588171655247031,
+            "lower": -0.024942901791080677,
+            "repairs": 81,
+            "harms": 69,
+            "flips": 150
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5023891092679392,
+          "vsLAST": {
+            "delta": 0.012441399206635402,
+            "lower": -0.05216405216405195,
+            "repairs": 116,
+            "harms": 113,
+            "flips": 229
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNTS": {
+            "delta": -0.025604038946988823,
+            "lower": -0.08669663058765988,
+            "repairs": 76,
+            "harms": 86,
+            "flips": 162
+          },
+          "vsM0": {
+            "delta": 0.026911287414352628,
+            "lower": -0.027307392061490438,
+            "repairs": 111,
+            "harms": 102,
+            "flips": 213
+          },
+          "vsROT": {
+            "delta": 0.02307969707897583,
+            "lower": -0.04472664527456568,
+            "repairs": 98,
+            "harms": 91,
+            "flips": 189
+          },
+          "vsREVERSE": {
+            "delta": 0.003621228513042427,
+            "lower": -0.048879408760439905,
+            "repairs": 94,
+            "harms": 95,
+            "flips": 189
+          },
+          "vsOLDER": {
+            "delta": -0.048879072003846516,
+            "lower": -0.09231950844854067,
+            "repairs": 79,
+            "harms": 98,
+            "flips": 177
+          },
+          "vsDISJOINT": {
+            "delta": 0.016092679408582763,
+            "lower": -0.045248868778280625,
+            "repairs": 96,
+            "harms": 92,
+            "flips": 188
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.01011239331650438,
+            "lower": -0.042667758767140025,
+            "repairs": 91,
+            "harms": 89,
+            "flips": 180
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.04832311575910572,
+            "lower": -0.008228840125391608,
+            "repairs": 109,
+            "harms": 94,
+            "flips": 203
+          }
+        },
+        {
+          "name": "RCOUNT",
+          "ba": 0.48811455703810436,
+          "vsLAST": {
+            "delta": -0.0018331530231999052,
+            "lower": -0.03551912568306013,
+            "repairs": 42,
+            "harms": 43,
+            "flips": 85
+          },
+          "vsCOUNT": {
+            "delta": -0.014274552229835287,
+            "lower": -0.07173965279029257,
+            "repairs": 96,
+            "harms": 100,
+            "flips": 196
+          },
+          "vsCOUNTS": {
+            "delta": -0.03987859117682415,
+            "lower": -0.08208820339799976,
+            "repairs": 31,
+            "harms": 45,
+            "flips": 76
+          },
+          "vsM0": {
+            "delta": 0.012636735184517356,
+            "lower": -0.025187969924812065,
+            "repairs": 75,
+            "harms": 70,
+            "flips": 145
+          },
+          "vsROT": {
+            "delta": 0.008805144849140524,
+            "lower": -0.03953049930061422,
+            "repairs": 86,
+            "harms": 83,
+            "flips": 169
+          },
+          "vsREVERSE": {
+            "delta": -0.010653323716792883,
+            "lower": -0.07711823695430256,
+            "repairs": 86,
+            "harms": 91,
+            "flips": 177
+          },
+          "vsOLDER": {
+            "delta": -0.06315362423368194,
+            "lower": -0.11566714836223514,
+            "repairs": 83,
+            "harms": 106,
+            "flips": 189
+          },
+          "vsDISJOINT": {
+            "delta": 0.0018181271787474475,
+            "lower": -0.05144088744197268,
+            "repairs": 82,
+            "harms": 82,
+            "flips": 164
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.0041621589133309135,
+            "lower": -0.061996634210842706,
+            "repairs": 93,
+            "harms": 95,
+            "flips": 188
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.03404856352927038,
+            "lower": -0.013107707210752296,
+            "repairs": 92,
+            "harms": 81,
+            "flips": 173
+          }
+        },
+        {
+          "name": "VCOUNT",
+          "ba": 0.502073566534438,
+          "vsLAST": {
+            "delta": 0.012125856473133788,
+            "lower": -0.04069767441860473,
+            "repairs": 73,
+            "harms": 69,
+            "flips": 142
+          },
+          "vsCOUNT": {
+            "delta": -0.00031554273350163035,
+            "lower": -0.0519179894179894,
+            "repairs": 85,
+            "harms": 84,
+            "flips": 169
+          },
+          "vsCOUNTS": {
+            "delta": -0.025919581680490432,
+            "lower": -0.07004504504504505,
+            "repairs": 48,
+            "harms": 57,
+            "flips": 105
+          },
+          "vsM0": {
+            "delta": 0.026595744680851033,
+            "lower": -0.02199303428811624,
+            "repairs": 86,
+            "harms": 76,
+            "flips": 162
+          },
+          "vsROT": {
+            "delta": 0.02276415434547422,
+            "lower": -0.03690497683095624,
+            "repairs": 91,
+            "harms": 83,
+            "flips": 174
+          },
+          "vsREVERSE": {
+            "delta": 0.003305685779540803,
+            "lower": -0.06387817809374624,
+            "repairs": 92,
+            "harms": 92,
+            "flips": 184
+          },
+          "vsOLDER": {
+            "delta": -0.04919461473734821,
+            "lower": -0.10611488185017616,
+            "repairs": 84,
+            "harms": 102,
+            "flips": 186
+          },
+          "vsDISJOINT": {
+            "delta": 0.01577713667508113,
+            "lower": -0.03388899657556375,
+            "repairs": 89,
+            "harms": 84,
+            "flips": 173
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.009796850583002774,
+            "lower": -0.05337078651685411,
+            "repairs": 95,
+            "harms": 92,
+            "flips": 187
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.0480075730256041,
+            "lower": -0.017921475239665342,
+            "repairs": 96,
+            "harms": 80,
+            "flips": 176
+          }
+        },
+        {
+          "name": "COUNTS",
+          "ba": 0.5279931482149289,
+          "vsLAST": {
+            "delta": 0.03804543815362423,
+            "lower": -0.012047106891786338,
+            "repairs": 85,
+            "harms": 72,
+            "flips": 157
+          },
+          "vsCOUNT": {
+            "delta": 0.025604038946988823,
+            "lower": -0.03300186264495597,
+            "repairs": 86,
+            "harms": 76,
+            "flips": 162
+          },
+          "vsCOUNTS": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsM0": {
+            "delta": 0.05251532636134146,
+            "lower": 0.0014875586007934774,
+            "repairs": 98,
+            "harms": 79,
+            "flips": 177
+          },
+          "vsROT": {
+            "delta": 0.048683736025964645,
+            "lower": -0.00775872479169191,
+            "repairs": 98,
+            "harms": 81,
+            "flips": 179
+          },
+          "vsREVERSE": {
+            "delta": 0.029225267460031273,
+            "lower": -0.03305357903059039,
+            "repairs": 93,
+            "harms": 84,
+            "flips": 177
+          },
+          "vsOLDER": {
+            "delta": -0.02327503305685779,
+            "lower": -0.07456828885400313,
+            "repairs": 88,
+            "harms": 97,
+            "flips": 185
+          },
+          "vsDISJOINT": {
+            "delta": 0.04169671835557159,
+            "lower": -0.014399325219906018,
+            "repairs": 97,
+            "harms": 83,
+            "flips": 180
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.035716432263493254,
+            "lower": -0.019007439666122304,
+            "repairs": 92,
+            "harms": 80,
+            "flips": 172
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.07392715470609452,
+            "lower": 0.021464808630875944,
+            "repairs": 107,
+            "harms": 82,
+            "flips": 189
+          }
+        },
+        {
+          "name": "M0",
+          "ba": 0.4754778218535867,
+          "vsLAST": {
+            "delta": -0.014469888207717269,
+            "lower": -0.04737237237237238,
+            "repairs": 42,
+            "harms": 48,
+            "flips": 90
+          },
+          "vsCOUNT": {
+            "delta": -0.026911287414352628,
+            "lower": -0.0779936343982704,
+            "repairs": 102,
+            "harms": 111,
+            "flips": 213
+          },
+          "vsCOUNTS": {
+            "delta": -0.05251532636134146,
+            "lower": -0.10837104072398202,
+            "repairs": 79,
+            "harms": 98,
+            "flips": 177
+          },
+          "vsM0": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsROT": {
+            "delta": -0.0038315903353768445,
+            "lower": -0.051179886335557166,
+            "repairs": 53,
+            "harms": 55,
+            "flips": 108
+          },
+          "vsREVERSE": {
+            "delta": -0.023290058901310178,
+            "lower": -0.08243022340618744,
+            "repairs": 92,
+            "harms": 102,
+            "flips": 194
+          },
+          "vsOLDER": {
+            "delta": -0.07579035941819938,
+            "lower": -0.12249999999999991,
+            "repairs": 79,
+            "harms": 107,
+            "flips": 186
+          },
+          "vsDISJOINT": {
+            "delta": -0.010818608005769855,
+            "lower": -0.06334841628959281,
+            "repairs": 86,
+            "harms": 91,
+            "flips": 177
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.016798894097848245,
+            "lower": -0.07563732563732564,
+            "repairs": 92,
+            "harms": 99,
+            "flips": 191
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.02141182834475298,
+            "lower": -0.03221541050607048,
+            "repairs": 90,
+            "harms": 84,
+            "flips": 174
+          }
+        },
+        {
+          "name": "LEAD",
+          "ba": 0.5170393076090867,
+          "vsLAST": {
+            "delta": 0.027091597547782162,
+            "lower": -0.010442073170731855,
+            "repairs": 84,
+            "harms": 74,
+            "flips": 158
+          },
+          "vsCOUNT": {
+            "delta": 0.014650198341146727,
+            "lower": -0.04977477477477478,
+            "repairs": 91,
+            "harms": 84,
+            "flips": 175
+          },
+          "vsCOUNTS": {
+            "delta": -0.010953840605842044,
+            "lower": -0.06007575757575765,
+            "repairs": 91,
+            "harms": 94,
+            "flips": 185
+          },
+          "vsM0": {
+            "delta": 0.0415614857554994,
+            "lower": -0.0030793727092470885,
+            "repairs": 89,
+            "harms": 73,
+            "flips": 162
+          },
+          "vsROT": {
+            "delta": 0.037729895420122575,
+            "lower": -0.0036090225563910213,
+            "repairs": 65,
+            "harms": 51,
+            "flips": 116
+          },
+          "vsREVERSE": {
+            "delta": 0.018271426854189213,
+            "lower": -0.05434782608695645,
+            "repairs": 91,
+            "harms": 85,
+            "flips": 176
+          },
+          "vsOLDER": {
+            "delta": -0.03422887366269991,
+            "lower": -0.09175804313772733,
+            "repairs": 71,
+            "harms": 83,
+            "flips": 154
+          },
+          "vsDISJOINT": {
+            "delta": 0.030742877749729523,
+            "lower": -0.02978014056586774,
+            "repairs": 98,
+            "harms": 87,
+            "flips": 185
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.024762591657651167,
+            "lower": -0.03861236802413308,
+            "repairs": 98,
+            "harms": 89,
+            "flips": 187
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.06297331410025242,
+            "lower": 0.007507507507507581,
+            "repairs": 103,
+            "harms": 81,
+            "flips": 184
+          }
+        },
+        {
+          "name": "LAG",
+          "ba": 0.4864617141483342,
+          "vsLAST": {
+            "delta": -0.003485995912970317,
+            "lower": -0.060926893734606836,
+            "repairs": 80,
+            "harms": 81,
+            "flips": 161
+          },
+          "vsCOUNT": {
+            "delta": -0.015927395119605683,
+            "lower": -0.06302010569155063,
+            "repairs": 85,
+            "harms": 89,
+            "flips": 174
+          },
+          "vsCOUNTS": {
+            "delta": -0.04153143406659452,
+            "lower": -0.1089937640007265,
+            "repairs": 86,
+            "harms": 100,
+            "flips": 186
+          },
+          "vsM0": {
+            "delta": 0.010983892294746962,
+            "lower": -0.03518796992481192,
+            "repairs": 87,
+            "harms": 82,
+            "flips": 169
+          },
+          "vsROT": {
+            "delta": 0.007152301959370109,
+            "lower": -0.060744469301516224,
+            "repairs": 95,
+            "harms": 92,
+            "flips": 187
+          },
+          "vsREVERSE": {
+            "delta": -0.012306166606563274,
+            "lower": -0.08214285714285734,
+            "repairs": 88,
+            "harms": 93,
+            "flips": 181
+          },
+          "vsOLDER": {
+            "delta": -0.06480646712345231,
+            "lower": -0.12292960662525898,
+            "repairs": 83,
+            "harms": 106,
+            "flips": 189
+          },
+          "vsDISJOINT": {
+            "delta": 0.00016528428897705878,
+            "lower": -0.06311175163634185,
+            "repairs": 81,
+            "harms": 81,
+            "flips": 162
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.005815001803101306,
+            "lower": -0.06383458646616538,
+            "repairs": 92,
+            "harms": 94,
+            "flips": 186
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.03239572063949996,
+            "lower": -0.02863232023721265,
+            "repairs": 98,
+            "harms": 87,
+            "flips": 185
+          }
+        },
+        {
+          "name": "ALIGN",
+          "ba": 0.48528969828104257,
+          "vsLAST": {
+            "delta": -0.004658011780262084,
+            "lower": -0.06244716821639911,
+            "repairs": 101,
+            "harms": 103,
+            "flips": 204
+          },
+          "vsCOUNT": {
+            "delta": -0.01709941098689744,
+            "lower": -0.06273644388398494,
+            "repairs": 87,
+            "harms": 92,
+            "flips": 179
+          },
+          "vsCOUNTS": {
+            "delta": -0.042703449933886264,
+            "lower": -0.09040685354483247,
+            "repairs": 89,
+            "harms": 104,
+            "flips": 193
+          },
+          "vsM0": {
+            "delta": 0.009811876427455226,
+            "lower": -0.03265004226542691,
+            "repairs": 75,
+            "harms": 71,
+            "flips": 146
+          },
+          "vsROT": {
+            "delta": 0.005980286092078379,
+            "lower": -0.05741663123367554,
+            "repairs": 78,
+            "harms": 76,
+            "flips": 154
+          },
+          "vsREVERSE": {
+            "delta": -0.013478182473854997,
+            "lower": -0.06675408452402477,
+            "repairs": 87,
+            "harms": 93,
+            "flips": 180
+          },
+          "vsOLDER": {
+            "delta": -0.06597848299074409,
+            "lower": -0.11717153504026924,
+            "repairs": 77,
+            "harms": 101,
+            "flips": 178
+          },
+          "vsDISJOINT": {
+            "delta": -0.001006731578314663,
+            "lower": -0.06024170674559129,
+            "repairs": 90,
+            "harms": 91,
+            "flips": 181
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.00698701767039306,
+            "lower": -0.05434128131021188,
+            "repairs": 84,
+            "harms": 87,
+            "flips": 171
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.03122370477220819,
+            "lower": -0.017743112570698924,
+            "repairs": 100,
+            "harms": 90,
+            "flips": 190
+          }
+        },
+        {
+          "name": "ALIGN-ROT",
+          "ba": 0.479309412188964,
+          "vsLAST": {
+            "delta": -0.010638297872340432,
+            "lower": -0.04617117117117119,
+            "repairs": 61,
+            "harms": 65,
+            "flips": 126
+          },
+          "vsCOUNT": {
+            "delta": -0.02307969707897583,
+            "lower": -0.09016096943389412,
+            "repairs": 91,
+            "harms": 98,
+            "flips": 189
+          },
+          "vsCOUNTS": {
+            "delta": -0.048683736025964645,
+            "lower": -0.10845057720057717,
+            "repairs": 81,
+            "harms": 98,
+            "flips": 179
+          },
+          "vsM0": {
+            "delta": 0.0038315903353768445,
+            "lower": -0.042914261664261655,
+            "repairs": 55,
+            "harms": 53,
+            "flips": 108
+          },
+          "vsROT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": -0.019458468565933393,
+            "lower": -0.09510004205972472,
+            "repairs": 88,
+            "harms": 96,
+            "flips": 184
+          },
+          "vsOLDER": {
+            "delta": -0.07195876908282246,
+            "lower": -0.1295079973240892,
+            "repairs": 79,
+            "harms": 105,
+            "flips": 184
+          },
+          "vsDISJOINT": {
+            "delta": -0.006987017670393067,
+            "lower": -0.07334723229393275,
+            "repairs": 94,
+            "harms": 97,
+            "flips": 191
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.012967303762471462,
+            "lower": -0.07274181862093948,
+            "repairs": 88,
+            "harms": 93,
+            "flips": 181
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.02524341868012984,
+            "lower": -0.02705195669267537,
+            "repairs": 95,
+            "harms": 87,
+            "flips": 182
+          }
+        },
+        {
+          "name": "ALIGN-REVERSE",
+          "ba": 0.49876788075489786,
+          "vsLAST": {
+            "delta": 0.008820170693592989,
+            "lower": -0.06843829632326182,
+            "repairs": 93,
+            "harms": 89,
+            "flips": 182
+          },
+          "vsCOUNT": {
+            "delta": -0.003621228513042427,
+            "lower": -0.05279232111692858,
+            "repairs": 95,
+            "harms": 94,
+            "flips": 189
+          },
+          "vsCOUNTS": {
+            "delta": -0.029225267460031273,
+            "lower": -0.0957079353637292,
+            "repairs": 84,
+            "harms": 93,
+            "flips": 177
+          },
+          "vsM0": {
+            "delta": 0.023290058901310178,
+            "lower": -0.038438438438438464,
+            "repairs": 102,
+            "harms": 92,
+            "flips": 194
+          },
+          "vsROT": {
+            "delta": 0.019458468565933393,
+            "lower": -0.06270811890779203,
+            "repairs": 96,
+            "harms": 88,
+            "flips": 184
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsOLDER": {
+            "delta": -0.05250030051688904,
+            "lower": -0.11078572715804645,
+            "repairs": 78,
+            "harms": 96,
+            "flips": 174
+          },
+          "vsDISJOINT": {
+            "delta": 0.012471450895540337,
+            "lower": -0.059733012701936115,
+            "repairs": 99,
+            "harms": 94,
+            "flips": 193
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.0064911648034619495,
+            "lower": -0.0515285550941806,
+            "repairs": 86,
+            "harms": 83,
+            "flips": 169
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.04470188724606322,
+            "lower": -0.009844653179190754,
+            "repairs": 92,
+            "harms": 76,
+            "flips": 168
+          }
+        },
+        {
+          "name": "ALIGN-OLDER",
+          "ba": 0.5512681812717872,
+          "vsLAST": {
+            "delta": 0.06132047121048205,
+            "lower": 0.008796992481203095,
+            "repairs": 113,
+            "harms": 91,
+            "flips": 204
+          },
+          "vsCOUNT": {
+            "delta": 0.048879072003846516,
+            "lower": 0.009661617982930738,
+            "repairs": 98,
+            "harms": 79,
+            "flips": 177
+          },
+          "vsCOUNTS": {
+            "delta": 0.02327503305685779,
+            "lower": -0.02832972061657018,
+            "repairs": 97,
+            "harms": 88,
+            "flips": 185
+          },
+          "vsM0": {
+            "delta": 0.07579035941819938,
+            "lower": 0.03090208822290438,
+            "repairs": 107,
+            "harms": 79,
+            "flips": 186
+          },
+          "vsROT": {
+            "delta": 0.07195876908282246,
+            "lower": 0.019991582491582782,
+            "repairs": 105,
+            "harms": 79,
+            "flips": 184
+          },
+          "vsREVERSE": {
+            "delta": 0.05250030051688904,
+            "lower": -0.007132132132132242,
+            "repairs": 96,
+            "harms": 78,
+            "flips": 174
+          },
+          "vsOLDER": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDISJOINT": {
+            "delta": 0.06497175141242939,
+            "lower": 0.003589235297651169,
+            "repairs": 110,
+            "harms": 87,
+            "flips": 197
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.05899146532035101,
+            "lower": -0.0010822510822511237,
+            "repairs": 103,
+            "harms": 82,
+            "flips": 185
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.09720218776295235,
+            "lower": 0.04465096567173217,
+            "repairs": 146,
+            "harms": 112,
+            "flips": 258
+          }
+        },
+        {
+          "name": "ALIGN-DISJOINT",
+          "ba": 0.48629642985935734,
+          "vsLAST": {
+            "delta": -0.0036512802019473536,
+            "lower": -0.053829479768786125,
+            "repairs": 76,
+            "harms": 77,
+            "flips": 153
+          },
+          "vsCOUNT": {
+            "delta": -0.016092679408582763,
+            "lower": -0.07579096727448373,
+            "repairs": 92,
+            "harms": 96,
+            "flips": 188
+          },
+          "vsCOUNTS": {
+            "delta": -0.04169671835557159,
+            "lower": -0.09610639706324833,
+            "repairs": 83,
+            "harms": 97,
+            "flips": 180
+          },
+          "vsM0": {
+            "delta": 0.010818608005769855,
+            "lower": -0.037162162162162164,
+            "repairs": 91,
+            "harms": 86,
+            "flips": 177
+          },
+          "vsROT": {
+            "delta": 0.006987017670393067,
+            "lower": -0.05829879257523881,
+            "repairs": 97,
+            "harms": 94,
+            "flips": 191
+          },
+          "vsREVERSE": {
+            "delta": -0.012471450895540337,
+            "lower": -0.08076923076923073,
+            "repairs": 94,
+            "harms": 99,
+            "flips": 193
+          },
+          "vsOLDER": {
+            "delta": -0.06497175141242939,
+            "lower": -0.12236572736030836,
+            "repairs": 87,
+            "harms": 110,
+            "flips": 197
+          },
+          "vsDISJOINT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.0059802860920783844,
+            "lower": -0.07850678733031655,
+            "repairs": 106,
+            "harms": 108,
+            "flips": 214
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.03223043635052291,
+            "lower": -0.030933887283237062,
+            "repairs": 90,
+            "harms": 79,
+            "flips": 169
+          }
+        },
+        {
+          "name": "OVERLAPFIT-DISJOINT",
+          "ba": 0.4922767159514358,
+          "vsLAST": {
+            "delta": 0.002329005890131016,
+            "lower": -0.0691431833203148,
+            "repairs": 110,
+            "harms": 109,
+            "flips": 219
+          },
+          "vsCOUNT": {
+            "delta": -0.01011239331650438,
+            "lower": -0.06052805876685929,
+            "repairs": 89,
+            "harms": 91,
+            "flips": 180
+          },
+          "vsCOUNTS": {
+            "delta": -0.035716432263493254,
+            "lower": -0.09312473392933157,
+            "repairs": 80,
+            "harms": 92,
+            "flips": 172
+          },
+          "vsM0": {
+            "delta": 0.016798894097848245,
+            "lower": -0.039671247805291486,
+            "repairs": 99,
+            "harms": 92,
+            "flips": 191
+          },
+          "vsROT": {
+            "delta": 0.012967303762471462,
+            "lower": -0.05213110744205946,
+            "repairs": 93,
+            "harms": 88,
+            "flips": 181
+          },
+          "vsREVERSE": {
+            "delta": -0.0064911648034619495,
+            "lower": -0.05966472390794933,
+            "repairs": 83,
+            "harms": 86,
+            "flips": 169
+          },
+          "vsOLDER": {
+            "delta": -0.05899146532035101,
+            "lower": -0.11736411736411731,
+            "repairs": 82,
+            "harms": 103,
+            "flips": 185
+          },
+          "vsDISJOINT": {
+            "delta": 0.0059802860920783844,
+            "lower": -0.06183977529462048,
+            "repairs": 108,
+            "harms": 106,
+            "flips": 214
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.03821072244260131,
+            "lower": -0.009756097560975622,
+            "repairs": 102,
+            "harms": 89,
+            "flips": 191
+          }
+        },
+        {
+          "name": "DISJOINTFIT-OVERLAP",
+          "ba": 0.4540659935088348,
+          "vsLAST": {
+            "delta": -0.03588171655247031,
+            "lower": -0.09094636457510769,
+            "repairs": 69,
+            "harms": 81,
+            "flips": 150
+          },
+          "vsCOUNT": {
+            "delta": -0.04832311575910572,
+            "lower": -0.10049858833423432,
+            "repairs": 94,
+            "harms": 109,
+            "flips": 203
+          },
+          "vsCOUNTS": {
+            "delta": -0.07392715470609452,
+            "lower": -0.12753807106598983,
+            "repairs": 82,
+            "harms": 107,
+            "flips": 189
+          },
+          "vsM0": {
+            "delta": -0.02141182834475298,
+            "lower": -0.07079579579579576,
+            "repairs": 84,
+            "harms": 90,
+            "flips": 174
+          },
+          "vsROT": {
+            "delta": -0.02524341868012984,
+            "lower": -0.07632337919846179,
+            "repairs": 87,
+            "harms": 95,
+            "flips": 182
+          },
+          "vsREVERSE": {
+            "delta": -0.04470188724606322,
+            "lower": -0.0937500000000001,
+            "repairs": 76,
+            "harms": 92,
+            "flips": 168
+          },
+          "vsOLDER": {
+            "delta": -0.09720218776295235,
+            "lower": -0.14869340077071277,
+            "repairs": 112,
+            "harms": 146,
+            "flips": 258
+          },
+          "vsDISJOINT": {
+            "delta": -0.03223043635052291,
+            "lower": -0.09892822736030835,
+            "repairs": 79,
+            "harms": 90,
+            "flips": 169
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.03821072244260131,
+            "lower": -0.08180451127819552,
+            "repairs": 89,
+            "harms": 102,
+            "flips": 191
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2020,
+      "hi": 2022,
+      "n": 731,
+      "train": 2524,
+      "diag": {
+        "trainDistinct": [
+          2,
+          16,
+          14,
+          14,
+          66,
+          14,
+          16,
+          16,
+          37,
+          46,
+          46,
+          46,
+          46,
+          46,
+          46
+        ],
+        "testDistinct": [
+          2,
+          14,
+          11,
+          13,
+          49,
+          13,
+          14,
+          15,
+          32,
+          40,
+          46,
+          43,
+          42,
+          42,
+          43
+        ],
+        "testUnseen": [
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rotChanged": 721,
+        "revChanged": 645,
+        "olderChanged": 691,
+        "disjointChanged": 695,
+        "trainDisjointChanged": 2390,
+        "sameFitFlip": [
+          352,
+          375
+        ]
+      },
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5736188449756288,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNT": {
+            "delta": 0.04369444821706126,
+            "lower": 0.010561525495153663,
+            "repairs": 133,
+            "harms": 99,
+            "flips": 232
+          },
+          "vsCOUNTS": {
+            "delta": 0.03762808034164816,
+            "lower": -0.0013794663048393612,
+            "repairs": 175,
+            "harms": 147,
+            "flips": 322
+          },
+          "vsM0": {
+            "delta": 0.08872063017791632,
+            "lower": 0.05160443844654356,
+            "repairs": 212,
+            "harms": 173,
+            "flips": 385
+          },
+          "vsROT": {
+            "delta": 0.09514539665293435,
+            "lower": 0.04083867521367512,
+            "repairs": 277,
+            "harms": 212,
+            "flips": 489
+          },
+          "vsREVERSE": {
+            "delta": 0.08929406793728398,
+            "lower": 0.04799117299117313,
+            "repairs": 211,
+            "harms": 153,
+            "flips": 364
+          },
+          "vsOLDER": {
+            "delta": 0.037812938566707394,
+            "lower": 0.0022905364677516336,
+            "repairs": 156,
+            "harms": 130,
+            "flips": 286
+          },
+          "vsDISJOINT": {
+            "delta": 0.08056423257428275,
+            "lower": 0.04005075133375141,
+            "repairs": 226,
+            "harms": 181,
+            "flips": 407
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.07096669533855464,
+            "lower": 0.04175191815856772,
+            "repairs": 153,
+            "harms": 101,
+            "flips": 254
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.09119546682360728,
+            "lower": 0.046275472737286626,
+            "repairs": 218,
+            "harms": 162,
+            "flips": 380
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5299243967585683,
+          "vsLAST": {
+            "delta": -0.04369444821706126,
+            "lower": -0.07870843989769825,
+            "repairs": 99,
+            "harms": 133,
+            "flips": 232
+          },
+          "vsCOUNT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsCOUNTS": {
+            "delta": -0.00606636787541314,
+            "lower": -0.04477233891333623,
+            "repairs": 155,
+            "harms": 161,
+            "flips": 316
+          },
+          "vsM0": {
+            "delta": 0.04502618196085553,
+            "lower": 0.010754310019759059,
+            "repairs": 204,
+            "harms": 199,
+            "flips": 403
+          },
+          "vsROT": {
+            "delta": 0.051450948435873084,
+            "lower": 0.0027627016432987973,
+            "repairs": 210,
+            "harms": 179,
+            "flips": 389
+          },
+          "vsREVERSE": {
+            "delta": 0.04559961972022277,
+            "lower": 0.006824767424126843,
+            "repairs": 192,
+            "harms": 168,
+            "flips": 360
+          },
+          "vsOLDER": {
+            "delta": -0.005881509650353868,
+            "lower": -0.050036217121644376,
+            "repairs": 146,
+            "harms": 154,
+            "flips": 300
+          },
+          "vsDISJOINT": {
+            "delta": 0.03686978435722165,
+            "lower": 0.0011459129106183644,
+            "repairs": 193,
+            "harms": 182,
+            "flips": 375
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.02727224712149334,
+            "lower": -0.0044047565357268215,
+            "repairs": 164,
+            "harms": 146,
+            "flips": 310
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.047501018606546354,
+            "lower": -0.00011655011654983748,
+            "repairs": 204,
+            "harms": 182,
+            "flips": 386
+          }
+        },
+        {
+          "name": "RCOUNT",
+          "ba": 0.5402198681093158,
+          "vsLAST": {
+            "delta": -0.03339897686631351,
+            "lower": -0.07565769670700166,
+            "repairs": 133,
+            "harms": 159,
+            "flips": 292
+          },
+          "vsCOUNT": {
+            "delta": 0.010295471350747744,
+            "lower": -0.02816901408450717,
+            "repairs": 149,
+            "harms": 141,
+            "flips": 290
+          },
+          "vsCOUNTS": {
+            "delta": 0.0042291034753346255,
+            "lower": -0.014344323885666187,
+            "repairs": 46,
+            "harms": 44,
+            "flips": 90
+          },
+          "vsM0": {
+            "delta": 0.055321653311603235,
+            "lower": 0.01930081226473959,
+            "repairs": 210,
+            "harms": 197,
+            "flips": 407
+          },
+          "vsROT": {
+            "delta": 0.061746419786620814,
+            "lower": 0.018804894527437943,
+            "repairs": 212,
+            "harms": 173,
+            "flips": 385
+          },
+          "vsREVERSE": {
+            "delta": 0.055895091070970494,
+            "lower": 0.012334304000970815,
+            "repairs": 196,
+            "harms": 164,
+            "flips": 360
+          },
+          "vsOLDER": {
+            "delta": 0.004413961700393909,
+            "lower": -0.037692423218442545,
+            "repairs": 160,
+            "harms": 160,
+            "flips": 320
+          },
+          "vsDISJOINT": {
+            "delta": 0.047165255707969346,
+            "lower": 0.008596936812129509,
+            "repairs": 195,
+            "harms": 176,
+            "flips": 371
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.03756771847224108,
+            "lower": 0.0017435320584928858,
+            "repairs": 179,
+            "harms": 153,
+            "flips": 332
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.05779648995729408,
+            "lower": 0.016998191681735657,
+            "repairs": 206,
+            "harms": 176,
+            "flips": 382
+          }
+        },
+        {
+          "name": "VCOUNT",
+          "ba": 0.5491043807626721,
+          "vsLAST": {
+            "delta": -0.024514464212956694,
+            "lower": -0.050928843672158684,
+            "repairs": 71,
+            "harms": 87,
+            "flips": 158
+          },
+          "vsCOUNT": {
+            "delta": 0.019179984004104585,
+            "lower": -0.011453408570992491,
+            "repairs": 157,
+            "harms": 139,
+            "flips": 296
+          },
+          "vsCOUNTS": {
+            "delta": 0.013113616128691472,
+            "lower": -0.02301065518023128,
+            "repairs": 123,
+            "harms": 111,
+            "flips": 234
+          },
+          "vsM0": {
+            "delta": 0.06420616596496012,
+            "lower": 0.031777493606138185,
+            "repairs": 193,
+            "harms": 170,
+            "flips": 363
+          },
+          "vsROT": {
+            "delta": 0.07063093243997765,
+            "lower": 0.02205882352941198,
+            "repairs": 238,
+            "harms": 189,
+            "flips": 427
+          },
+          "vsREVERSE": {
+            "delta": 0.06477960372432735,
+            "lower": 0.02277862296464777,
+            "repairs": 208,
+            "harms": 166,
+            "flips": 374
+          },
+          "vsOLDER": {
+            "delta": 0.013298474353750728,
+            "lower": -0.029339853300733406,
+            "repairs": 163,
+            "harms": 153,
+            "flips": 316
+          },
+          "vsDISJOINT": {
+            "delta": 0.05604976836132623,
+            "lower": 0.01638286893704888,
+            "repairs": 211,
+            "harms": 182,
+            "flips": 393
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.04645223112559792,
+            "lower": 0.01193229048590661,
+            "repairs": 168,
+            "harms": 132,
+            "flips": 300
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.06668100261065094,
+            "lower": 0.02131042296072484,
+            "repairs": 201,
+            "harms": 161,
+            "flips": 362
+          }
+        },
+        {
+          "name": "COUNTS",
+          "ba": 0.5359907646339812,
+          "vsLAST": {
+            "delta": -0.03762808034164816,
+            "lower": -0.07946799667497924,
+            "repairs": 147,
+            "harms": 175,
+            "flips": 322
+          },
+          "vsCOUNT": {
+            "delta": 0.00606636787541314,
+            "lower": -0.03226292778531582,
+            "repairs": 161,
+            "harms": 155,
+            "flips": 316
+          },
+          "vsCOUNTS": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsM0": {
+            "delta": 0.05109254983626851,
+            "lower": 0.015700373512377165,
+            "repairs": 194,
+            "harms": 183,
+            "flips": 377
+          },
+          "vsROT": {
+            "delta": 0.057517316311286176,
+            "lower": 0.01343959934636578,
+            "repairs": 196,
+            "harms": 159,
+            "flips": 355
+          },
+          "vsREVERSE": {
+            "delta": 0.051665987595635864,
+            "lower": 0.0065618875320367686,
+            "repairs": 195,
+            "harms": 165,
+            "flips": 360
+          },
+          "vsOLDER": {
+            "delta": 0.00018485822505923902,
+            "lower": -0.04429574176444891,
+            "repairs": 170,
+            "harms": 172,
+            "flips": 342
+          },
+          "vsDISJOINT": {
+            "delta": 0.04293615223263469,
+            "lower": 0.005791942563236027,
+            "repairs": 192,
+            "harms": 175,
+            "flips": 367
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.03333861499690646,
+            "lower": -0.007218203737191043,
+            "repairs": 184,
+            "harms": 160,
+            "flips": 344
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.05356738648195944,
+            "lower": 0.010600009111755623,
+            "repairs": 199,
+            "harms": 171,
+            "flips": 370
+          }
+        },
+        {
+          "name": "M0",
+          "ba": 0.4848982147977101,
+          "vsLAST": {
+            "delta": -0.08872063017791632,
+            "lower": -0.12422271406417007,
+            "repairs": 173,
+            "harms": 212,
+            "flips": 385
+          },
+          "vsCOUNT": {
+            "delta": -0.04502618196085553,
+            "lower": -0.07705816453204953,
+            "repairs": 199,
+            "harms": 204,
+            "flips": 403
+          },
+          "vsCOUNTS": {
+            "delta": -0.05109254983626851,
+            "lower": -0.08463571073670861,
+            "repairs": 183,
+            "harms": 194,
+            "flips": 377
+          },
+          "vsM0": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsROT": {
+            "delta": 0.006424766475017671,
+            "lower": -0.02378575182043416,
+            "repairs": 178,
+            "harms": 152,
+            "flips": 330
+          },
+          "vsREVERSE": {
+            "delta": 0.0005734377593673836,
+            "lower": -0.039276257722859954,
+            "repairs": 172,
+            "harms": 153,
+            "flips": 325
+          },
+          "vsOLDER": {
+            "delta": -0.05090769161120945,
+            "lower": -0.08808164990790239,
+            "repairs": 175,
+            "harms": 188,
+            "flips": 363
+          },
+          "vsDISJOINT": {
+            "delta": -0.00815639760363377,
+            "lower": -0.03947527780300961,
+            "repairs": 139,
+            "harms": 133,
+            "flips": 272
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.01775393483936196,
+            "lower": -0.051499137187230176,
+            "repairs": 202,
+            "harms": 189,
+            "flips": 391
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.002474836645690935,
+            "lower": -0.027829503133799643,
+            "repairs": 169,
+            "harms": 152,
+            "flips": 321
+          }
+        },
+        {
+          "name": "LEAD",
+          "ba": 0.47350868456396095,
+          "vsLAST": {
+            "delta": -0.10011016041166779,
+            "lower": -0.15827098919368238,
+            "repairs": 184,
+            "harms": 251,
+            "flips": 435
+          },
+          "vsCOUNT": {
+            "delta": -0.05641571219460669,
+            "lower": -0.10030276099956295,
+            "repairs": 179,
+            "harms": 212,
+            "flips": 391
+          },
+          "vsCOUNTS": {
+            "delta": -0.06248208007001983,
+            "lower": -0.10058309037900852,
+            "repairs": 158,
+            "harms": 197,
+            "flips": 355
+          },
+          "vsM0": {
+            "delta": -0.011389530233751133,
+            "lower": -0.050245522601636075,
+            "repairs": 162,
+            "harms": 190,
+            "flips": 352
+          },
+          "vsROT": {
+            "delta": -0.004964763758733603,
+            "lower": -0.034911995422858645,
+            "repairs": 105,
+            "harms": 107,
+            "flips": 212
+          },
+          "vsREVERSE": {
+            "delta": -0.010816092474383917,
+            "lower": -0.055522905364677536,
+            "repairs": 182,
+            "harms": 191,
+            "flips": 373
+          },
+          "vsOLDER": {
+            "delta": -0.06229722184496056,
+            "lower": -0.10896216444726277,
+            "repairs": 170,
+            "harms": 211,
+            "flips": 381
+          },
+          "vsDISJOINT": {
+            "delta": -0.019545927837385048,
+            "lower": -0.053427038464445,
+            "repairs": 167,
+            "harms": 189,
+            "flips": 356
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.029143465073113356,
+            "lower": -0.0773070147703147,
+            "repairs": 198,
+            "harms": 213,
+            "flips": 411
+          },
+          "vsDISJOINTFIT": {
+            "delta": -0.008914693588060376,
+            "lower": -0.05086242020915387,
+            "repairs": 181,
+            "harms": 192,
+            "flips": 373
+          }
+        },
+        {
+          "name": "LAG",
+          "ba": 0.5514924472210898,
+          "vsLAST": {
+            "delta": -0.02212639775453852,
+            "lower": -0.06091701402046224,
+            "repairs": 129,
+            "harms": 139,
+            "flips": 268
+          },
+          "vsCOUNT": {
+            "delta": 0.021568050462522793,
+            "lower": -0.02303056716059046,
+            "repairs": 171,
+            "harms": 147,
+            "flips": 318
+          },
+          "vsCOUNTS": {
+            "delta": 0.015501682587109673,
+            "lower": -0.018339609055041384,
+            "repairs": 185,
+            "harms": 167,
+            "flips": 352
+          },
+          "vsM0": {
+            "delta": 0.06659423242337828,
+            "lower": 0.03139107611548529,
+            "repairs": 183,
+            "harms": 154,
+            "flips": 337
+          },
+          "vsROT": {
+            "delta": 0.0730189988983959,
+            "lower": 0.028742762613730488,
+            "repairs": 224,
+            "harms": 169,
+            "flips": 393
+          },
+          "vsREVERSE": {
+            "delta": 0.06716767018274554,
+            "lower": 0.023821339950372174,
+            "repairs": 218,
+            "harms": 170,
+            "flips": 388
+          },
+          "vsOLDER": {
+            "delta": 0.015686540812168942,
+            "lower": -0.028533201040304358,
+            "repairs": 169,
+            "harms": 153,
+            "flips": 322
+          },
+          "vsDISJOINT": {
+            "delta": 0.05843783481974439,
+            "lower": 0.016995144244501284,
+            "repairs": 193,
+            "harms": 158,
+            "flips": 351
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.048840297584016104,
+            "lower": 0.003132992327365582,
+            "repairs": 192,
+            "harms": 150,
+            "flips": 342
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.0690690690690691,
+            "lower": 0.028465532246931446,
+            "repairs": 196,
+            "harms": 150,
+            "flips": 346
+          }
+        },
+        {
+          "name": "ALIGN",
+          "ba": 0.47507054793486875,
+          "vsLAST": {
+            "delta": -0.09854829704075901,
+            "lower": -0.13126598465473147,
+            "repairs": 128,
+            "harms": 192,
+            "flips": 320
+          },
+          "vsCOUNT": {
+            "delta": -0.054853848823698155,
+            "lower": -0.08939301509836786,
+            "repairs": 163,
+            "harms": 193,
+            "flips": 356
+          },
+          "vsCOUNTS": {
+            "delta": -0.06092021669911126,
+            "lower": -0.09535588772078027,
+            "repairs": 156,
+            "harms": 192,
+            "flips": 348
+          },
+          "vsM0": {
+            "delta": -0.009827666862842683,
+            "lower": -0.03950529239546588,
+            "repairs": 98,
+            "harms": 123,
+            "flips": 221
+          },
+          "vsROT": {
+            "delta": -0.0034029003878250043,
+            "lower": -0.050015878056525985,
+            "repairs": 176,
+            "harms": 175,
+            "flips": 351
+          },
+          "vsREVERSE": {
+            "delta": -0.009254229103475335,
+            "lower": -0.055051764528073595,
+            "repairs": 165,
+            "harms": 171,
+            "flips": 336
+          },
+          "vsOLDER": {
+            "delta": -0.060735358474052,
+            "lower": -0.1039778108510351,
+            "repairs": 149,
+            "harms": 187,
+            "flips": 336
+          },
+          "vsDISJOINT": {
+            "delta": -0.017984064466476518,
+            "lower": -0.05164706769184374,
+            "repairs": 159,
+            "harms": 178,
+            "flips": 337
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.02758160170220479,
+            "lower": -0.05934851017058926,
+            "repairs": 184,
+            "harms": 196,
+            "flips": 380
+          },
+          "vsDISJOINTFIT": {
+            "delta": -0.007352830217151814,
+            "lower": -0.04969847731041765,
+            "repairs": 178,
+            "harms": 186,
+            "flips": 364
+          }
+        },
+        {
+          "name": "ALIGN-ROT",
+          "ba": 0.47847344832269467,
+          "vsLAST": {
+            "delta": -0.09514539665293435,
+            "lower": -0.1482503976369005,
+            "repairs": 212,
+            "harms": 277,
+            "flips": 489
+          },
+          "vsCOUNT": {
+            "delta": -0.051450948435873084,
+            "lower": -0.09458268689090044,
+            "repairs": 179,
+            "harms": 210,
+            "flips": 389
+          },
+          "vsCOUNTS": {
+            "delta": -0.057517316311286176,
+            "lower": -0.09836834066748343,
+            "repairs": 159,
+            "harms": 196,
+            "flips": 355
+          },
+          "vsM0": {
+            "delta": -0.006424766475017671,
+            "lower": -0.03717250637264502,
+            "repairs": 152,
+            "harms": 178,
+            "flips": 330
+          },
+          "vsROT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": -0.005851328715650297,
+            "lower": -0.05094838660923432,
+            "repairs": 177,
+            "harms": 184,
+            "flips": 361
+          },
+          "vsOLDER": {
+            "delta": -0.057332458086226924,
+            "lower": -0.1010289461781999,
+            "repairs": 173,
+            "harms": 212,
+            "flips": 385
+          },
+          "vsDISJOINT": {
+            "delta": -0.014581164078651471,
+            "lower": -0.05095907928388757,
+            "repairs": 166,
+            "harms": 186,
+            "flips": 352
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.0241787013143797,
+            "lower": -0.07218992248062026,
+            "repairs": 206,
+            "harms": 219,
+            "flips": 425
+          },
+          "vsDISJOINTFIT": {
+            "delta": -0.003949929829326804,
+            "lower": -0.043051756785188265,
+            "repairs": 169,
+            "harms": 178,
+            "flips": 347
+          }
+        },
+        {
+          "name": "ALIGN-REVERSE",
+          "ba": 0.48432477703834426,
+          "vsLAST": {
+            "delta": -0.08929406793728398,
+            "lower": -0.12950811046467892,
+            "repairs": 153,
+            "harms": 211,
+            "flips": 364
+          },
+          "vsCOUNT": {
+            "delta": -0.04559961972022277,
+            "lower": -0.08127060842856496,
+            "repairs": 168,
+            "harms": 192,
+            "flips": 360
+          },
+          "vsCOUNTS": {
+            "delta": -0.051665987595635864,
+            "lower": -0.09628095432115508,
+            "repairs": 165,
+            "harms": 195,
+            "flips": 360
+          },
+          "vsM0": {
+            "delta": -0.0005734377593673836,
+            "lower": -0.03648497743975188,
+            "repairs": 153,
+            "harms": 172,
+            "flips": 325
+          },
+          "vsROT": {
+            "delta": 0.005851328715650297,
+            "lower": -0.035122863247863415,
+            "repairs": 184,
+            "harms": 177,
+            "flips": 361
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsOLDER": {
+            "delta": -0.05148112937057664,
+            "lower": -0.0898208814875479,
+            "repairs": 168,
+            "harms": 200,
+            "flips": 368
+          },
+          "vsDISJOINT": {
+            "delta": -0.0087298353630012,
+            "lower": -0.04843933154999873,
+            "repairs": 165,
+            "harms": 178,
+            "flips": 343
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.018327372598729425,
+            "lower": -0.06020439176354381,
+            "repairs": 170,
+            "harms": 176,
+            "flips": 346
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.0019013988863235203,
+            "lower": -0.034846547314577814,
+            "repairs": 186,
+            "harms": 188,
+            "flips": 374
+          }
+        },
+        {
+          "name": "ALIGN-OLDER",
+          "ba": 0.5358059064089218,
+          "vsLAST": {
+            "delta": -0.037812938566707394,
+            "lower": -0.07462299078923605,
+            "repairs": 130,
+            "harms": 156,
+            "flips": 286
+          },
+          "vsCOUNT": {
+            "delta": 0.005881509650353868,
+            "lower": -0.03719297453494648,
+            "repairs": 154,
+            "harms": 146,
+            "flips": 300
+          },
+          "vsCOUNTS": {
+            "delta": -0.00018485822505923902,
+            "lower": -0.04109851905363884,
+            "repairs": 172,
+            "harms": 170,
+            "flips": 342
+          },
+          "vsM0": {
+            "delta": 0.05090769161120945,
+            "lower": 0.018264600429049472,
+            "repairs": 188,
+            "harms": 175,
+            "flips": 363
+          },
+          "vsROT": {
+            "delta": 0.057332458086226924,
+            "lower": 0.01505390978239506,
+            "repairs": 212,
+            "harms": 173,
+            "flips": 385
+          },
+          "vsREVERSE": {
+            "delta": 0.05148112937057664,
+            "lower": 0.01596650047447604,
+            "repairs": 200,
+            "harms": 168,
+            "flips": 368
+          },
+          "vsOLDER": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDISJOINT": {
+            "delta": 0.04275129400757553,
+            "lower": 0.009692372524231094,
+            "repairs": 181,
+            "harms": 162,
+            "flips": 343
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0.033153756771847204,
+            "lower": -0.0015479876160990266,
+            "repairs": 189,
+            "harms": 163,
+            "flips": 352
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.05338252825690022,
+            "lower": 0.018598942598187184,
+            "repairs": 208,
+            "harms": 178,
+            "flips": 386
+          }
+        },
+        {
+          "name": "ALIGN-DISJOINT",
+          "ba": 0.49305461240134507,
+          "vsLAST": {
+            "delta": -0.08056423257428275,
+            "lower": -0.12154183279057747,
+            "repairs": 181,
+            "harms": 226,
+            "flips": 407
+          },
+          "vsCOUNT": {
+            "delta": -0.03686978435722165,
+            "lower": -0.069054591875047,
+            "repairs": 182,
+            "harms": 193,
+            "flips": 375
+          },
+          "vsCOUNTS": {
+            "delta": -0.04293615223263469,
+            "lower": -0.08028350123261412,
+            "repairs": 175,
+            "harms": 192,
+            "flips": 367
+          },
+          "vsM0": {
+            "delta": 0.00815639760363377,
+            "lower": -0.024347570886761975,
+            "repairs": 133,
+            "harms": 139,
+            "flips": 272
+          },
+          "vsROT": {
+            "delta": 0.014581164078651471,
+            "lower": -0.027332940162409572,
+            "repairs": 186,
+            "harms": 166,
+            "flips": 352
+          },
+          "vsREVERSE": {
+            "delta": 0.0087298353630012,
+            "lower": -0.03104964001515741,
+            "repairs": 178,
+            "harms": 165,
+            "flips": 343
+          },
+          "vsOLDER": {
+            "delta": -0.04275129400757553,
+            "lower": -0.07997936405127341,
+            "repairs": 162,
+            "harms": 181,
+            "flips": 343
+          },
+          "vsDISJOINT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.009597537235728175,
+            "lower": -0.044181585677749484,
+            "repairs": 189,
+            "harms": 182,
+            "flips": 371
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.010631234249324713,
+            "lower": -0.03218524251806006,
+            "repairs": 193,
+            "harms": 182,
+            "flips": 375
+          }
+        },
+        {
+          "name": "OVERLAPFIT-DISJOINT",
+          "ba": 0.5026521496370747,
+          "vsLAST": {
+            "delta": -0.07096669533855464,
+            "lower": -0.09971126814071885,
+            "repairs": 101,
+            "harms": 153,
+            "flips": 254
+          },
+          "vsCOUNT": {
+            "delta": -0.02727224712149334,
+            "lower": -0.05729464097863005,
+            "repairs": 146,
+            "harms": 164,
+            "flips": 310
+          },
+          "vsCOUNTS": {
+            "delta": -0.03333861499690646,
+            "lower": -0.07071231762952294,
+            "repairs": 160,
+            "harms": 184,
+            "flips": 344
+          },
+          "vsM0": {
+            "delta": 0.01775393483936196,
+            "lower": -0.015550532526243218,
+            "repairs": 189,
+            "harms": 202,
+            "flips": 391
+          },
+          "vsROT": {
+            "delta": 0.0241787013143797,
+            "lower": -0.024616368286444965,
+            "repairs": 219,
+            "harms": 206,
+            "flips": 425
+          },
+          "vsREVERSE": {
+            "delta": 0.018327372598729425,
+            "lower": -0.02149953196243619,
+            "repairs": 176,
+            "harms": 170,
+            "flips": 346
+          },
+          "vsOLDER": {
+            "delta": -0.033153756771847204,
+            "lower": -0.0674026247667206,
+            "repairs": 163,
+            "harms": 189,
+            "flips": 352
+          },
+          "vsDISJOINT": {
+            "delta": 0.009597537235728175,
+            "lower": -0.02257181423848057,
+            "repairs": 182,
+            "harms": 189,
+            "flips": 371
+          },
+          "vsOVERLAPFIT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0.020228771485052914,
+            "lower": -0.022935048368236528,
+            "repairs": 203,
+            "harms": 199,
+            "flips": 402
+          }
+        },
+        {
+          "name": "DISJOINTFIT-OVERLAP",
+          "ba": 0.48242337815202024,
+          "vsLAST": {
+            "delta": -0.09119546682360728,
+            "lower": -0.13362068965517204,
+            "repairs": 162,
+            "harms": 218,
+            "flips": 380
+          },
+          "vsCOUNT": {
+            "delta": -0.047501018606546354,
+            "lower": -0.09098520687842614,
+            "repairs": 182,
+            "harms": 204,
+            "flips": 386
+          },
+          "vsCOUNTS": {
+            "delta": -0.05356738648195944,
+            "lower": -0.09538202247191027,
+            "repairs": 171,
+            "harms": 199,
+            "flips": 370
+          },
+          "vsM0": {
+            "delta": -0.002474836645690935,
+            "lower": -0.029927760577915453,
+            "repairs": 152,
+            "harms": 169,
+            "flips": 321
+          },
+          "vsROT": {
+            "delta": 0.003949929829326804,
+            "lower": -0.032335365668698934,
+            "repairs": 178,
+            "harms": 169,
+            "flips": 347
+          },
+          "vsREVERSE": {
+            "delta": -0.0019013988863235203,
+            "lower": -0.03716221324986018,
+            "repairs": 188,
+            "harms": 186,
+            "flips": 374
+          },
+          "vsOLDER": {
+            "delta": -0.05338252825690022,
+            "lower": -0.09110401459854016,
+            "repairs": 178,
+            "harms": 208,
+            "flips": 386
+          },
+          "vsDISJOINT": {
+            "delta": -0.010631234249324713,
+            "lower": -0.04865801968038101,
+            "repairs": 182,
+            "harms": 193,
+            "flips": 375
+          },
+          "vsOVERLAPFIT": {
+            "delta": -0.020228771485052914,
+            "lower": -0.05940216562452361,
+            "repairs": 199,
+            "harms": 203,
+            "flips": 402
+          },
+          "vsDISJOINTFIT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        }
+      ]
+    }
+  ]
+}
