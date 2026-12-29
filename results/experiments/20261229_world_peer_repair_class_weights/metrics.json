@@ -1,0 +1,2690 @@
+{
+  "fixtures": 257,
+  "hashes": [
+    [
+      "bbbdafc4ed9c907508658897f0a8952d5a0ded98b2d6b5acd8b79ba49db981fe",
+      "ab042e9d8c852655ec208635db78b672100a3f78df446b8f7de083bac519d9ef",
+      "edaff15361d551c68b0d8b2cea1c60aff6605579378dab01f6456ded3a3c1cee",
+      "ff873b907b8c4d0866bbef1d04482c42eb9f1b55ee03a40b7bb642bca59bbafd"
+    ],
+    [
+      "2aa1f38e2566710a5e97f59df331fd7b1f00d55f59c422cc933b274abe3261e4",
+      "f4ada6dd9ca7b847d8b04ce91bb732572aef10b8bd14974fd3264ca7622488f2",
+      "08e90be96bc438f634979f93f6276078189d080108ab60b11a75519d65cb7014",
+      "7fd57a7236dda65f3d269c718cccd1158f97e48cf2b05efa5468e3c4aa77460c"
+    ],
+    [
+      "949b87768ec6823974f9eb16620488af3ecf25da7cf162ddf44db45ce0acb8b8",
+      "2dfe2c5fe5d91fce673348b5aba060e7c98749866103ab199003ca9c969cc6a2",
+      "a755baeda64476820f8197e69e46f7990bdda4008a48adbc825ac448305dbe56",
+      "ddb9fbfea386da265e129537ff7a6f9449321ac9e0a30dae44d2bde49569ffab"
+    ],
+    [
+      "e303e15323f565abdec36a3fed076f48fdb878e30498360d81b31a06f5d3f011",
+      "00f6e86a6daec6e3677dc9d2a682f9dbbf644615b71e16551bf431c4d6510c38",
+      "ce5bcd7e1f80b2dbc7567999f099527734331ea5995601e66899a89e43f28166",
+      "92c38c83d7b7cab7a5ef95d1efaa606298165d5192efdfc642e52782b570a951"
+    ]
+  ],
+  "prefix": 184,
+  "trim": [
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "BTC",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "ETH",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2018
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2019
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "XRP",
+      "outside": 0,
+      "year": 2021
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2018
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2019
+    },
+    {
+      "asset": "LTC",
+      "outside": 0,
+      "year": 2020
+    },
+    {
+      "asset": "LTC",
+      "outside": 1,
+      "year": 2021
+    }
+  ],
+  "windows": [
+    {
+      "asset": "BTC",
+      "cal": 184,
+      "disagreements": 91,
+      "hi": 2020,
+      "lo": 2019,
+      "n": 365,
+      "oracle": 0.6415134030532516,
+      "results": [
+        {
+          "ba": 0.5100522899386946,
+          "name": "LAST",
+          "vsALL": {
+            "delta": 0.010307729294386343,
+            "harms": 17,
+            "lower": -0.01426154218032391,
+            "repairs": 21
+          },
+          "vsLAG": {
+            "delta": 0.01993929558841207,
+            "harms": 1,
+            "lower": 0.005917159763313609,
+            "repairs": 8
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": -0.013628440918379612,
+            "harms": 48,
+            "lower": -0.055494739402785376,
+            "repairs": 43
+          },
+          "vsRAW": {
+            "delta": -0.005153864647193172,
+            "harms": 13,
+            "lower": -0.02698281660857335,
+            "repairs": 11
+          }
+        },
+        {
+          "ba": 0.5236807308570741,
+          "name": "PEER-SIGN",
+          "vsALL": {
+            "delta": 0.023936170212765957,
+            "harms": 22,
+            "lower": -0.006390546813769819,
+            "repairs": 31
+          },
+          "vsLAG": {
+            "delta": 0.03356773650679168,
+            "harms": 41,
+            "lower": -0.007598452224926666,
+            "repairs": 53
+          },
+          "vsLAST": {
+            "delta": 0.013628440918379612,
+            "harms": 43,
+            "lower": -0.03054298642533937,
+            "repairs": 48
+          },
+          "vsPEER": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsRAW": {
+            "delta": 0.00847457627118644,
+            "harms": 32,
+            "lower": -0.023540459667664097,
+            "repairs": 35
+          }
+        },
+        {
+          "ba": 0.4997445606443082,
+          "name": "ALL-RAW",
+          "vsALL": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0.009631566294025725,
+            "harms": 19,
+            "lower": -0.009962134871979805,
+            "repairs": 22
+          },
+          "vsLAST": {
+            "delta": -0.010307729294386343,
+            "harms": 21,
+            "lower": -0.03752928455577582,
+            "repairs": 17
+          },
+          "vsPEER": {
+            "delta": -0.023936170212765957,
+            "harms": 31,
+            "lower": -0.05479410699190919,
+            "repairs": 22
+          },
+          "vsRAW": {
+            "delta": -0.015461593941579517,
+            "harms": 14,
+            "lower": -0.034759358288770054,
+            "repairs": 8
+          }
+        },
+        {
+          "ba": 0.5010818608005769,
+          "name": "LAST-RAW",
+          "vsALL": {
+            "delta": 0.0013373001562687822,
+            "harms": 12,
+            "lower": -0.02084960644114643,
+            "repairs": 13
+          },
+          "vsLAG": {
+            "delta": 0.010968866450294507,
+            "harms": 12,
+            "lower": -0.00803030303030303,
+            "repairs": 16
+          },
+          "vsLAST": {
+            "delta": -0.008970429138117563,
+            "harms": 14,
+            "lower": -0.0249278759466282,
+            "repairs": 11
+          },
+          "vsPEER": {
+            "delta": -0.022598870056497175,
+            "harms": 37,
+            "lower": -0.06097005406062078,
+            "repairs": 29
+          },
+          "vsRAW": {
+            "delta": -0.014124293785310734,
+            "harms": 11,
+            "lower": -0.02993634398270478,
+            "repairs": 6
+          }
+        },
+        {
+          "ba": 0.5152061545858877,
+          "name": "EXACT-RAW",
+          "vsALL": {
+            "delta": 0.015461593941579517,
+            "harms": 8,
+            "lower": -0.003098409174990751,
+            "repairs": 14
+          },
+          "vsLAG": {
+            "delta": 0.025093160235605243,
+            "harms": 9,
+            "lower": 0.00228310502283105,
+            "repairs": 18
+          },
+          "vsLAST": {
+            "delta": 0.005153864647193172,
+            "harms": 11,
+            "lower": -0.01689291101055807,
+            "repairs": 13
+          },
+          "vsPEER": {
+            "delta": -0.00847457627118644,
+            "harms": 35,
+            "lower": -0.045032455824017305,
+            "repairs": 32
+          },
+          "vsRAW": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.4997445606443082,
+          "name": "ALL-WEIGHTED",
+          "vsALL": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0.009631566294025725,
+            "harms": 19,
+            "lower": -0.009962134871979805,
+            "repairs": 22
+          },
+          "vsLAST": {
+            "delta": -0.010307729294386343,
+            "harms": 21,
+            "lower": -0.03752928455577582,
+            "repairs": 17
+          },
+          "vsPEER": {
+            "delta": -0.023936170212765957,
+            "harms": 31,
+            "lower": -0.05479410699190919,
+            "repairs": 22
+          },
+          "vsRAW": {
+            "delta": -0.015461593941579517,
+            "harms": 14,
+            "lower": -0.034759358288770054,
+            "repairs": 8
+          }
+        },
+        {
+          "ba": 0.5010818608005769,
+          "name": "LAST-WEIGHTED",
+          "vsALL": {
+            "delta": 0.0013373001562687822,
+            "harms": 12,
+            "lower": -0.02084960644114643,
+            "repairs": 13
+          },
+          "vsLAG": {
+            "delta": 0.010968866450294507,
+            "harms": 12,
+            "lower": -0.00803030303030303,
+            "repairs": 16
+          },
+          "vsLAST": {
+            "delta": -0.008970429138117563,
+            "harms": 14,
+            "lower": -0.0249278759466282,
+            "repairs": 11
+          },
+          "vsPEER": {
+            "delta": -0.022598870056497175,
+            "harms": 37,
+            "lower": -0.06097005406062078,
+            "repairs": 29
+          },
+          "vsRAW": {
+            "delta": -0.014124293785310734,
+            "harms": 11,
+            "lower": -0.02993634398270478,
+            "repairs": 6
+          }
+        },
+        {
+          "ba": 0.5152061545858877,
+          "name": "EXACT-WEIGHTED",
+          "vsALL": {
+            "delta": 0.015461593941579517,
+            "harms": 8,
+            "lower": -0.003098409174990751,
+            "repairs": 14
+          },
+          "vsLAG": {
+            "delta": 0.025093160235605243,
+            "harms": 9,
+            "lower": 0.00228310502283105,
+            "repairs": 18
+          },
+          "vsLAST": {
+            "delta": 0.005153864647193172,
+            "harms": 11,
+            "lower": -0.01689291101055807,
+            "repairs": 13
+          },
+          "vsPEER": {
+            "delta": -0.00847457627118644,
+            "harms": 35,
+            "lower": -0.045032455824017305,
+            "repairs": 32
+          },
+          "vsRAW": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.4901129943502825,
+          "name": "LAG-WEIGHTED",
+          "vsALL": {
+            "delta": -0.009631566294025725,
+            "harms": 22,
+            "lower": -0.028995310245310248,
+            "repairs": 19
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.01993929558841207,
+            "harms": 8,
+            "lower": -0.03446969696969697,
+            "repairs": 1
+          },
+          "vsPEER": {
+            "delta": -0.03356773650679168,
+            "harms": 53,
+            "lower": -0.0734092411223938,
+            "repairs": 41
+          },
+          "vsRAW": {
+            "delta": -0.025093160235605243,
+            "harms": 18,
+            "lower": -0.04917043740573152,
+            "repairs": 9
+          }
+        }
+      ],
+      "train": 148,
+      "trainClassWeights": [
+        74,
+        74
+      ]
+    },
+    {
+      "asset": "BTC",
+      "cal": 184,
+      "disagreements": 175,
+      "hi": 2022,
+      "lo": 2020,
+      "n": 731,
+      "oracle": 0.6904869693814417,
+      "results": [
+        {
+          "ba": 0.573618844975629,
+          "name": "LAST",
+          "vsALL": {
+            "delta": 0.0027577829085366776,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 2
+          },
+          "vsLAG": {
+            "delta": 0.014343489217861077,
+            "harms": 34,
+            "lower": -0.004041210462287101,
+            "repairs": 38
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": 0.006221045165768784,
+            "harms": 86,
+            "lower": -0.032152661278023485,
+            "repairs": 89
+          },
+          "vsRAW": {
+            "delta": -0.007322649282448279,
+            "harms": 35,
+            "lower": -0.025942258404944973,
+            "repairs": 28
+          }
+        },
+        {
+          "ba": 0.56739779980986,
+          "name": "PEER-SIGN",
+          "vsALL": {
+            "delta": -0.003463262257232107,
+            "harms": 87,
+            "lower": -0.03653556359252562,
+            "repairs": 86
+          },
+          "vsLAG": {
+            "delta": 0.008122444052092295,
+            "harms": 106,
+            "lower": -0.02361498754539179,
+            "repairs": 107
+          },
+          "vsLAST": {
+            "delta": -0.006221045165768784,
+            "harms": 89,
+            "lower": -0.039289481615430985,
+            "repairs": 86
+          },
+          "vsPEER": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsRAW": {
+            "delta": -0.013543694448217061,
+            "harms": 61,
+            "lower": -0.03788084669505088,
+            "repairs": 51
+          }
+        },
+        {
+          "ba": 0.5708610620670922,
+          "name": "ALL-RAW",
+          "vsALL": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0.011585706309324394,
+            "harms": 36,
+            "lower": -0.008224105944282717,
+            "repairs": 38
+          },
+          "vsLAST": {
+            "delta": -0.0027577829085366776,
+            "harms": 2,
+            "lower": -0.008244980825625987,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": 0.003463262257232107,
+            "harms": 86,
+            "lower": -0.0350087944797727,
+            "repairs": 87
+          },
+          "vsRAW": {
+            "delta": -0.010080432190984954,
+            "harms": 36,
+            "lower": -0.027430055235350623,
+            "repairs": 27
+          }
+        },
+        {
+          "ba": 0.5652813617637737,
+          "name": "LAST-RAW",
+          "vsALL": {
+            "delta": -0.005579700303318391,
+            "harms": 33,
+            "lower": -0.020132796358954395,
+            "repairs": 35
+          },
+          "vsLAG": {
+            "delta": 0.006006006006006006,
+            "harms": 55,
+            "lower": -0.014248704663212436,
+            "repairs": 59
+          },
+          "vsLAST": {
+            "delta": -0.008337483211855075,
+            "harms": 34,
+            "lower": -0.02302636509435376,
+            "repairs": 34
+          },
+          "vsPEER": {
+            "delta": -0.002116438046086286,
+            "harms": 52,
+            "lower": -0.02988570569215731,
+            "repairs": 55
+          },
+          "vsRAW": {
+            "delta": -0.015660132494303352,
+            "harms": 35,
+            "lower": -0.028341621458710067,
+            "repairs": 28
+          }
+        },
+        {
+          "ba": 0.5809414942580772,
+          "name": "EXACT-RAW",
+          "vsALL": {
+            "delta": 0.010080432190984954,
+            "harms": 27,
+            "lower": -0.0060599148418491455,
+            "repairs": 36
+          },
+          "vsLAG": {
+            "delta": 0.021666138500309354,
+            "harms": 55,
+            "lower": -0.003461740632274536,
+            "repairs": 66
+          },
+          "vsLAST": {
+            "delta": 0.007322649282448279,
+            "harms": 28,
+            "lower": -0.0104014598540146,
+            "repairs": 35
+          },
+          "vsPEER": {
+            "delta": 0.013543694448217061,
+            "harms": 51,
+            "lower": -0.011857001747587569,
+            "repairs": 61
+          },
+          "vsRAW": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5708610620670922,
+          "name": "ALL-WEIGHTED",
+          "vsALL": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0.011585706309324394,
+            "harms": 36,
+            "lower": -0.008224105944282717,
+            "repairs": 38
+          },
+          "vsLAST": {
+            "delta": -0.0027577829085366776,
+            "harms": 2,
+            "lower": -0.008244980825625987,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": 0.003463262257232107,
+            "harms": 86,
+            "lower": -0.0350087944797727,
+            "repairs": 87
+          },
+          "vsRAW": {
+            "delta": -0.010080432190984954,
+            "harms": 36,
+            "lower": -0.027430055235350623,
+            "repairs": 27
+          }
+        },
+        {
+          "ba": 0.5652813617637737,
+          "name": "LAST-WEIGHTED",
+          "vsALL": {
+            "delta": -0.005579700303318391,
+            "harms": 33,
+            "lower": -0.020132796358954395,
+            "repairs": 35
+          },
+          "vsLAG": {
+            "delta": 0.006006006006006006,
+            "harms": 55,
+            "lower": -0.014248704663212436,
+            "repairs": 59
+          },
+          "vsLAST": {
+            "delta": -0.008337483211855075,
+            "harms": 34,
+            "lower": -0.02302636509435376,
+            "repairs": 34
+          },
+          "vsPEER": {
+            "delta": -0.002116438046086286,
+            "harms": 52,
+            "lower": -0.02988570569215731,
+            "repairs": 55
+          },
+          "vsRAW": {
+            "delta": -0.015660132494303352,
+            "harms": 35,
+            "lower": -0.028341621458710067,
+            "repairs": 28
+          }
+        },
+        {
+          "ba": 0.5809414942580772,
+          "name": "EXACT-WEIGHTED",
+          "vsALL": {
+            "delta": 0.010080432190984954,
+            "harms": 27,
+            "lower": -0.0060599148418491455,
+            "repairs": 36
+          },
+          "vsLAG": {
+            "delta": 0.021666138500309354,
+            "harms": 55,
+            "lower": -0.003461740632274536,
+            "repairs": 66
+          },
+          "vsLAST": {
+            "delta": 0.007322649282448279,
+            "harms": 28,
+            "lower": -0.0104014598540146,
+            "repairs": 35
+          },
+          "vsPEER": {
+            "delta": 0.013543694448217061,
+            "harms": 51,
+            "lower": -0.011857001747587569,
+            "repairs": 61
+          },
+          "vsRAW": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5592753557577679,
+          "name": "LAG-WEIGHTED",
+          "vsALL": {
+            "delta": -0.011585706309324394,
+            "harms": 38,
+            "lower": -0.0302018972023031,
+            "repairs": 36
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.014343489217861077,
+            "harms": 38,
+            "lower": -0.03201923805195789,
+            "repairs": 34
+          },
+          "vsPEER": {
+            "delta": -0.008122444052092295,
+            "harms": 107,
+            "lower": -0.04185758139394215,
+            "repairs": 106
+          },
+          "vsRAW": {
+            "delta": -0.021666138500309354,
+            "harms": 66,
+            "lower": -0.04411144737040215,
+            "repairs": 55
+          }
+        }
+      ],
+      "train": 148,
+      "trainClassWeights": [
+        74,
+        74
+      ]
+    },
+    {
+      "asset": "ETH",
+      "cal": 184,
+      "disagreements": 76,
+      "hi": 2020,
+      "lo": 2019,
+      "n": 365,
+      "oracle": 0.6499518999519,
+      "results": [
+        {
+          "ba": 0.5651004088504088,
+          "name": "LAST",
+          "vsALL": {
+            "delta": 0.014790764790764792,
+            "harms": 3,
+            "lower": 0.003963947669861939,
+            "repairs": 8
+          },
+          "vsLAG": {
+            "delta": 0.009108946608946608,
+            "harms": 3,
+            "lower": 0,
+            "repairs": 6
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": 0.03917147667147668,
+            "harms": 32,
+            "lower": 0.005619665825219375,
+            "repairs": 44
+          },
+          "vsRAW": {
+            "delta": 0.02105880230880231,
+            "harms": 6,
+            "lower": 0.0031630316905651296,
+            "repairs": 13
+          }
+        },
+        {
+          "ba": 0.5259289321789322,
+          "name": "PEER-SIGN",
+          "vsALL": {
+            "delta": -0.024380711880711878,
+            "harms": 36,
+            "lower": -0.06032338308457712,
+            "repairs": 29
+          },
+          "vsLAG": {
+            "delta": -0.03006253006253007,
+            "harms": 42,
+            "lower": -0.0667399686709242,
+            "repairs": 33
+          },
+          "vsLAST": {
+            "delta": -0.03917147667147668,
+            "harms": 44,
+            "lower": -0.07375565610859727,
+            "repairs": 32
+          },
+          "vsPEER": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsRAW": {
+            "delta": -0.018112674362674372,
+            "harms": 31,
+            "lower": -0.051351351351351354,
+            "repairs": 26
+          }
+        },
+        {
+          "ba": 0.550309644059644,
+          "name": "ALL-RAW",
+          "vsALL": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": -0.005681818181818182,
+            "harms": 7,
+            "lower": -0.017241379310344827,
+            "repairs": 5
+          },
+          "vsLAST": {
+            "delta": -0.014790764790764792,
+            "harms": 8,
+            "lower": -0.026390977443609024,
+            "repairs": 3
+          },
+          "vsPEER": {
+            "delta": 0.024380711880711878,
+            "harms": 29,
+            "lower": -0.010553653996276946,
+            "repairs": 36
+          },
+          "vsRAW": {
+            "delta": 0.006268037518037518,
+            "harms": 8,
+            "lower": -0.012539940917586062,
+            "repairs": 10
+          }
+        },
+        {
+          "ba": 0.551782708032708,
+          "name": "LAST-RAW",
+          "vsALL": {
+            "delta": 0.0014730639730639733,
+            "harms": 6,
+            "lower": -0.013361758347345664,
+            "repairs": 7
+          },
+          "vsLAG": {
+            "delta": -0.00420875420875421,
+            "harms": 12,
+            "lower": -0.02098144354741535,
+            "repairs": 11
+          },
+          "vsLAST": {
+            "delta": -0.013317700817700819,
+            "harms": 14,
+            "lower": -0.030363155363155363,
+            "repairs": 10
+          },
+          "vsPEER": {
+            "delta": 0.02585377585377585,
+            "harms": 22,
+            "lower": -0.001515151515151518,
+            "repairs": 30
+          },
+          "vsRAW": {
+            "delta": 0.0077411014911014904,
+            "harms": 10,
+            "lower": -0.006158745418494262,
+            "repairs": 13
+          }
+        },
+        {
+          "ba": 0.5440416065416065,
+          "name": "EXACT-RAW",
+          "vsALL": {
+            "delta": -0.006268037518037518,
+            "harms": 10,
+            "lower": -0.023667928155223165,
+            "repairs": 8
+          },
+          "vsLAG": {
+            "delta": -0.0119498556998557,
+            "harms": 12,
+            "lower": -0.03142857142857143,
+            "repairs": 8
+          },
+          "vsLAST": {
+            "delta": -0.02105880230880231,
+            "harms": 13,
+            "lower": -0.04204204204204204,
+            "repairs": 6
+          },
+          "vsPEER": {
+            "delta": 0.018112674362674372,
+            "harms": 26,
+            "lower": -0.01006006006006005,
+            "repairs": 31
+          },
+          "vsRAW": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.550309644059644,
+          "name": "ALL-WEIGHTED",
+          "vsALL": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": -0.005681818181818182,
+            "harms": 7,
+            "lower": -0.017241379310344827,
+            "repairs": 5
+          },
+          "vsLAST": {
+            "delta": -0.014790764790764792,
+            "harms": 8,
+            "lower": -0.026390977443609024,
+            "repairs": 3
+          },
+          "vsPEER": {
+            "delta": 0.024380711880711878,
+            "harms": 29,
+            "lower": -0.010553653996276946,
+            "repairs": 36
+          },
+          "vsRAW": {
+            "delta": 0.006268037518037518,
+            "harms": 8,
+            "lower": -0.012539940917586062,
+            "repairs": 10
+          }
+        },
+        {
+          "ba": 0.551782708032708,
+          "name": "LAST-WEIGHTED",
+          "vsALL": {
+            "delta": 0.0014730639730639733,
+            "harms": 6,
+            "lower": -0.013361758347345664,
+            "repairs": 7
+          },
+          "vsLAG": {
+            "delta": -0.00420875420875421,
+            "harms": 12,
+            "lower": -0.02098144354741535,
+            "repairs": 11
+          },
+          "vsLAST": {
+            "delta": -0.013317700817700819,
+            "harms": 14,
+            "lower": -0.030363155363155363,
+            "repairs": 10
+          },
+          "vsPEER": {
+            "delta": 0.02585377585377585,
+            "harms": 22,
+            "lower": -0.001515151515151518,
+            "repairs": 30
+          },
+          "vsRAW": {
+            "delta": 0.0077411014911014904,
+            "harms": 10,
+            "lower": -0.006158745418494262,
+            "repairs": 13
+          }
+        },
+        {
+          "ba": 0.5440416065416065,
+          "name": "EXACT-WEIGHTED",
+          "vsALL": {
+            "delta": -0.006268037518037518,
+            "harms": 10,
+            "lower": -0.023667928155223165,
+            "repairs": 8
+          },
+          "vsLAG": {
+            "delta": -0.0119498556998557,
+            "harms": 12,
+            "lower": -0.03142857142857143,
+            "repairs": 8
+          },
+          "vsLAST": {
+            "delta": -0.02105880230880231,
+            "harms": 13,
+            "lower": -0.04204204204204204,
+            "repairs": 6
+          },
+          "vsPEER": {
+            "delta": 0.018112674362674372,
+            "harms": 26,
+            "lower": -0.01006006006006005,
+            "repairs": 31
+          },
+          "vsRAW": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5559914622414622,
+          "name": "LAG-WEIGHTED",
+          "vsALL": {
+            "delta": 0.005681818181818182,
+            "harms": 5,
+            "lower": -0.005714285714285714,
+            "repairs": 7
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.009108946608946608,
+            "harms": 6,
+            "lower": -0.019381717183914987,
+            "repairs": 3
+          },
+          "vsPEER": {
+            "delta": 0.03006253006253007,
+            "harms": 33,
+            "lower": -0.0037227949599083626,
+            "repairs": 42
+          },
+          "vsRAW": {
+            "delta": 0.0119498556998557,
+            "harms": 8,
+            "lower": -0.005405405405405406,
+            "repairs": 12
+          }
+        }
+      ],
+      "train": 148,
+      "trainClassWeights": [
+        73,
+        75
+      ]
+    },
+    {
+      "asset": "ETH",
+      "cal": 184,
+      "disagreements": 138,
+      "hi": 2022,
+      "lo": 2020,
+      "n": 731,
+      "oracle": 0.6581303210391809,
+      "results": [
+        {
+          "ba": 0.5527075866866277,
+          "name": "LAST",
+          "vsALL": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": -0.0237490359751395,
+            "harms": 73,
+            "lower": -0.045214138286893704,
+            "repairs": 65
+          },
+          "vsRAW": {
+            "delta": -0.008706467661691543,
+            "harms": 13,
+            "lower": -0.016864355231143553,
+            "repairs": 6
+          }
+        },
+        {
+          "ba": 0.5764566226617671,
+          "name": "PEER-SIGN",
+          "vsALL": {
+            "delta": 0.0237490359751395,
+            "harms": 65,
+            "lower": 0.0018409425625920406,
+            "repairs": 73
+          },
+          "vsLAG": {
+            "delta": 0.0237490359751395,
+            "harms": 65,
+            "lower": 0.0018409425625920406,
+            "repairs": 73
+          },
+          "vsLAST": {
+            "delta": 0.0237490359751395,
+            "harms": 65,
+            "lower": 0.0018409425625920406,
+            "repairs": 73
+          },
+          "vsPEER": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsRAW": {
+            "delta": 0.015042568313447954,
+            "harms": 59,
+            "lower": -0.006415460244441437,
+            "repairs": 60
+          }
+        },
+        {
+          "ba": 0.5527075866866277,
+          "name": "ALL-RAW",
+          "vsALL": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": -0.0237490359751395,
+            "harms": 73,
+            "lower": -0.045214138286893704,
+            "repairs": 65
+          },
+          "vsRAW": {
+            "delta": -0.008706467661691543,
+            "harms": 13,
+            "lower": -0.016864355231143553,
+            "repairs": 6
+          }
+        },
+        {
+          "ba": 0.5661132029820503,
+          "name": "LAST-RAW",
+          "vsALL": {
+            "delta": 0.013405616295422583,
+            "harms": 1,
+            "lower": 0.005194805194805195,
+            "repairs": 12
+          },
+          "vsLAG": {
+            "delta": 0.013405616295422583,
+            "harms": 1,
+            "lower": 0.005194805194805195,
+            "repairs": 12
+          },
+          "vsLAST": {
+            "delta": 0.013405616295422583,
+            "harms": 1,
+            "lower": 0.005194805194805195,
+            "repairs": 12
+          },
+          "vsPEER": {
+            "delta": -0.010343419679716914,
+            "harms": 61,
+            "lower": -0.03174016778265221,
+            "repairs": 64
+          },
+          "vsRAW": {
+            "delta": 0.004699148633731041,
+            "harms": 1,
+            "lower": -0.00029277081300202673,
+            "repairs": 5
+          }
+        },
+        {
+          "ba": 0.5614140543483193,
+          "name": "EXACT-RAW",
+          "vsALL": {
+            "delta": 0.008706467661691543,
+            "harms": 6,
+            "lower": 0.0010652393212581119,
+            "repairs": 13
+          },
+          "vsLAG": {
+            "delta": 0.008706467661691543,
+            "harms": 6,
+            "lower": 0.0010652393212581119,
+            "repairs": 13
+          },
+          "vsLAST": {
+            "delta": 0.008706467661691543,
+            "harms": 6,
+            "lower": 0.0010652393212581119,
+            "repairs": 13
+          },
+          "vsPEER": {
+            "delta": -0.015042568313447954,
+            "harms": 60,
+            "lower": -0.03624347084532566,
+            "repairs": 59
+          },
+          "vsRAW": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5527075866866277,
+          "name": "ALL-WEIGHTED",
+          "vsALL": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": -0.0237490359751395,
+            "harms": 73,
+            "lower": -0.045214138286893704,
+            "repairs": 65
+          },
+          "vsRAW": {
+            "delta": -0.008706467661691543,
+            "harms": 13,
+            "lower": -0.016864355231143553,
+            "repairs": 6
+          }
+        },
+        {
+          "ba": 0.5673569840765775,
+          "name": "LAST-WEIGHTED",
+          "vsALL": {
+            "delta": 0.014649397389949945,
+            "harms": 1,
+            "lower": 0.006127450980392157,
+            "repairs": 13
+          },
+          "vsLAG": {
+            "delta": 0.014649397389949945,
+            "harms": 1,
+            "lower": 0.006127450980392157,
+            "repairs": 13
+          },
+          "vsLAST": {
+            "delta": 0.014649397389949945,
+            "harms": 1,
+            "lower": 0.006127450980392157,
+            "repairs": 13
+          },
+          "vsPEER": {
+            "delta": -0.009099638585189557,
+            "harms": 60,
+            "lower": -0.030408605060208357,
+            "repairs": 64
+          },
+          "vsRAW": {
+            "delta": 0.005942929728258404,
+            "harms": 1,
+            "lower": 0.000561891600479886,
+            "repairs": 6
+          }
+        },
+        {
+          "ba": 0.5626578354428465,
+          "name": "EXACT-WEIGHTED",
+          "vsALL": {
+            "delta": 0.009950248756218905,
+            "harms": 6,
+            "lower": 0.001597444089456869,
+            "repairs": 14
+          },
+          "vsLAG": {
+            "delta": 0.009950248756218905,
+            "harms": 6,
+            "lower": 0.001597444089456869,
+            "repairs": 14
+          },
+          "vsLAST": {
+            "delta": 0.009950248756218905,
+            "harms": 6,
+            "lower": 0.001597444089456869,
+            "repairs": 14
+          },
+          "vsPEER": {
+            "delta": -0.01379878721892059,
+            "harms": 59,
+            "lower": -0.034894220846233226,
+            "repairs": 59
+          },
+          "vsRAW": {
+            "delta": 0.0012437810945273632,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 1
+          }
+        },
+        {
+          "ba": 0.5527075866866277,
+          "name": "LAG-WEIGHTED",
+          "vsALL": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": -0.0237490359751395,
+            "harms": 73,
+            "lower": -0.045214138286893704,
+            "repairs": 65
+          },
+          "vsRAW": {
+            "delta": -0.008706467661691543,
+            "harms": 13,
+            "lower": -0.016864355231143553,
+            "repairs": 6
+          }
+        }
+      ],
+      "train": 148,
+      "trainClassWeights": [
+        73,
+        75
+      ]
+    },
+    {
+      "asset": "XRP",
+      "cal": 184,
+      "disagreements": 86,
+      "hi": 2020,
+      "lo": 2019,
+      "n": 365,
+      "oracle": 0.6898190045248869,
+      "results": [
+        {
+          "ba": 0.5809954751131221,
+          "name": "LAST",
+          "vsALL": {
+            "delta": 0.01832579185520361,
+            "harms": 42,
+            "lower": -0.012781954887218047,
+            "repairs": 44
+          },
+          "vsLAG": {
+            "delta": 0.01244343891402715,
+            "harms": 1,
+            "lower": 0.002577319587628866,
+            "repairs": 6
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": 0.01832579185520361,
+            "harms": 42,
+            "lower": -0.012781954887218047,
+            "repairs": 44
+          },
+          "vsRAW": {
+            "delta": 0.03733031674208144,
+            "harms": 21,
+            "lower": 0.008853033599226498,
+            "repairs": 31
+          }
+        },
+        {
+          "ba": 0.5626696832579186,
+          "name": "PEER-SIGN",
+          "vsALL": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": -0.005882352941176464,
+            "harms": 45,
+            "lower": -0.03790619159582806,
+            "repairs": 48
+          },
+          "vsLAST": {
+            "delta": -0.01832579185520361,
+            "harms": 44,
+            "lower": -0.049548872180451134,
+            "repairs": 42
+          },
+          "vsPEER": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsRAW": {
+            "delta": 0.01900452488687783,
+            "harms": 13,
+            "lower": -0.00807334428024083,
+            "repairs": 21
+          }
+        },
+        {
+          "ba": 0.5626696832579186,
+          "name": "ALL-RAW",
+          "vsALL": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": -0.005882352941176464,
+            "harms": 45,
+            "lower": -0.03790619159582806,
+            "repairs": 48
+          },
+          "vsLAST": {
+            "delta": -0.01832579185520361,
+            "harms": 44,
+            "lower": -0.049548872180451134,
+            "repairs": 42
+          },
+          "vsPEER": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsRAW": {
+            "delta": 0.01900452488687783,
+            "harms": 13,
+            "lower": -0.00807334428024083,
+            "repairs": 21
+          }
+        },
+        {
+          "ba": 0.5692307692307692,
+          "name": "LAST-RAW",
+          "vsALL": {
+            "delta": 0.00656108597285068,
+            "harms": 3,
+            "lower": -0.0045795933321121085,
+            "repairs": 6
+          },
+          "vsLAG": {
+            "delta": 0.0006787330316742196,
+            "harms": 39,
+            "lower": -0.026144680336297105,
+            "repairs": 45
+          },
+          "vsLAST": {
+            "delta": -0.011764705882352941,
+            "harms": 38,
+            "lower": -0.03993902439024391,
+            "repairs": 39
+          },
+          "vsPEER": {
+            "delta": 0.00656108597285068,
+            "harms": 3,
+            "lower": -0.0045795933321121085,
+            "repairs": 6
+          },
+          "vsRAW": {
+            "delta": 0.02556561085972851,
+            "harms": 7,
+            "lower": 0.005795099687725198,
+            "repairs": 18
+          }
+        },
+        {
+          "ba": 0.5436651583710408,
+          "name": "EXACT-RAW",
+          "vsALL": {
+            "delta": -0.01900452488687783,
+            "harms": 21,
+            "lower": -0.04255222799178843,
+            "repairs": 13
+          },
+          "vsLAG": {
+            "delta": -0.024886877828054293,
+            "harms": 32,
+            "lower": -0.05594742870923011,
+            "repairs": 27
+          },
+          "vsLAST": {
+            "delta": -0.03733031674208144,
+            "harms": 31,
+            "lower": -0.06901433907699722,
+            "repairs": 21
+          },
+          "vsPEER": {
+            "delta": -0.01900452488687783,
+            "harms": 21,
+            "lower": -0.04255222799178843,
+            "repairs": 13
+          },
+          "vsRAW": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5613122171945701,
+          "name": "ALL-WEIGHTED",
+          "vsALL": {
+            "delta": -0.0013574660633484184,
+            "harms": 19,
+            "lower": -0.019789037143887488,
+            "repairs": 17
+          },
+          "vsLAG": {
+            "delta": -0.007239819004524889,
+            "harms": 28,
+            "lower": -0.03864726963493896,
+            "repairs": 29
+          },
+          "vsLAST": {
+            "delta": -0.019683257918552036,
+            "harms": 27,
+            "lower": -0.05081888246628131,
+            "repairs": 23
+          },
+          "vsPEER": {
+            "delta": -0.0013574660633484184,
+            "harms": 19,
+            "lower": -0.019789037143887488,
+            "repairs": 17
+          },
+          "vsRAW": {
+            "delta": 0.01764705882352941,
+            "harms": 15,
+            "lower": -0.011532423620335706,
+            "repairs": 21
+          }
+        },
+        {
+          "ba": 0.5496229260935144,
+          "name": "LAST-WEIGHTED",
+          "vsALL": {
+            "delta": -0.013046757164404219,
+            "harms": 25,
+            "lower": -0.03863208406730244,
+            "repairs": 18
+          },
+          "vsLAG": {
+            "delta": -0.01892911010558069,
+            "harms": 27,
+            "lower": -0.05165735903440821,
+            "repairs": 23
+          },
+          "vsLAST": {
+            "delta": -0.03137254901960785,
+            "harms": 26,
+            "lower": -0.06125278832820884,
+            "repairs": 17
+          },
+          "vsPEER": {
+            "delta": -0.013046757164404219,
+            "harms": 25,
+            "lower": -0.03863208406730244,
+            "repairs": 18
+          },
+          "vsRAW": {
+            "delta": 0.0059577677224736045,
+            "harms": 20,
+            "lower": -0.023117827314786996,
+            "repairs": 21
+          }
+        },
+        {
+          "ba": 0.5456259426847663,
+          "name": "EXACT-WEIGHTED",
+          "vsALL": {
+            "delta": -0.017043740573152333,
+            "harms": 30,
+            "lower": -0.041191897268945565,
+            "repairs": 21
+          },
+          "vsLAG": {
+            "delta": -0.02292609351432881,
+            "harms": 24,
+            "lower": -0.047337278106508875,
+            "repairs": 18
+          },
+          "vsLAST": {
+            "delta": -0.03536953242835596,
+            "harms": 23,
+            "lower": -0.0576219512195122,
+            "repairs": 12
+          },
+          "vsPEER": {
+            "delta": -0.017043740573152333,
+            "harms": 30,
+            "lower": -0.041191897268945565,
+            "repairs": 21
+          },
+          "vsRAW": {
+            "delta": 0.00196078431372549,
+            "harms": 13,
+            "lower": -0.021101939992770213,
+            "repairs": 12
+          }
+        },
+        {
+          "ba": 0.568552036199095,
+          "name": "LAG-WEIGHTED",
+          "vsALL": {
+            "delta": 0.005882352941176464,
+            "harms": 48,
+            "lower": -0.025559971098265896,
+            "repairs": 45
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.01244343891402715,
+            "harms": 6,
+            "lower": -0.022849219268101524,
+            "repairs": 1
+          },
+          "vsPEER": {
+            "delta": 0.005882352941176464,
+            "harms": 48,
+            "lower": -0.025559971098265896,
+            "repairs": 45
+          },
+          "vsRAW": {
+            "delta": 0.024886877828054293,
+            "harms": 27,
+            "lower": -0.005115941151540834,
+            "repairs": 32
+          }
+        }
+      ],
+      "train": 148,
+      "trainClassWeights": [
+        69,
+        79
+      ]
+    },
+    {
+      "asset": "XRP",
+      "cal": 184,
+      "disagreements": 153,
+      "hi": 2022,
+      "lo": 2020,
+      "n": 731,
+      "oracle": 0.6675827889164226,
+      "results": [
+        {
+          "ba": 0.566839378238342,
+          "name": "LAST",
+          "vsALL": {
+            "delta": 0.0021926860403994886,
+            "harms": 14,
+            "lower": -0.004667519181585679,
+            "repairs": 17
+          },
+          "vsLAG": {
+            "delta": 0.020496358038597284,
+            "harms": 39,
+            "lower": 0.0003678402522333188,
+            "repairs": 49
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": 0.006859653075016889,
+            "harms": 71,
+            "lower": -0.012609230031326357,
+            "repairs": 82
+          },
+          "vsRAW": {
+            "delta": -0.0022452504317789293,
+            "harms": 26,
+            "lower": -0.0149120437079731,
+            "repairs": 27
+          }
+        },
+        {
+          "ba": 0.5599797251633251,
+          "name": "PEER-SIGN",
+          "vsALL": {
+            "delta": -0.004666967034617407,
+            "harms": 65,
+            "lower": -0.027022756005056887,
+            "repairs": 57
+          },
+          "vsLAG": {
+            "delta": 0.013636704963580382,
+            "harms": 115,
+            "lower": -0.010342882923528085,
+            "repairs": 114
+          },
+          "vsLAST": {
+            "delta": -0.006859653075016889,
+            "harms": 82,
+            "lower": -0.029405132368195558,
+            "repairs": 71
+          },
+          "vsPEER": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsRAW": {
+            "delta": -0.009104903506795825,
+            "harms": 55,
+            "lower": -0.030464979930546157,
+            "repairs": 45
+          }
+        },
+        {
+          "ba": 0.5646466921979425,
+          "name": "ALL-RAW",
+          "vsALL": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0.018303671998197796,
+            "harms": 55,
+            "lower": -0.0015617977528089855,
+            "repairs": 62
+          },
+          "vsLAST": {
+            "delta": -0.0021926860403994886,
+            "harms": 17,
+            "lower": -0.009391952983725136,
+            "repairs": 14
+          },
+          "vsPEER": {
+            "delta": 0.004666967034617407,
+            "harms": 57,
+            "lower": -0.013438880706921938,
+            "repairs": 65
+          },
+          "vsRAW": {
+            "delta": -0.00443793647217842,
+            "harms": 22,
+            "lower": -0.019502477820120802,
+            "repairs": 20
+          }
+        },
+        {
+          "ba": 0.5649545693474506,
+          "name": "LAST-RAW",
+          "vsALL": {
+            "delta": 0.0003078771495081474,
+            "harms": 5,
+            "lower": -0.007874015748031496,
+            "repairs": 5
+          },
+          "vsLAG": {
+            "delta": 0.018611549147705936,
+            "harms": 57,
+            "lower": -0.0007546744762333829,
+            "repairs": 64
+          },
+          "vsLAST": {
+            "delta": -0.0018848088908913416,
+            "harms": 19,
+            "lower": -0.011676400119796348,
+            "repairs": 16
+          },
+          "vsPEER": {
+            "delta": 0.004974844184125547,
+            "harms": 55,
+            "lower": -0.012480288353232713,
+            "repairs": 63
+          },
+          "vsRAW": {
+            "delta": -0.004130059322670271,
+            "harms": 19,
+            "lower": -0.017845647129276145,
+            "repairs": 17
+          }
+        },
+        {
+          "ba": 0.5690846286701209,
+          "name": "EXACT-RAW",
+          "vsALL": {
+            "delta": 0.00443793647217842,
+            "harms": 20,
+            "lower": -0.01083025719516221,
+            "repairs": 22
+          },
+          "vsLAG": {
+            "delta": 0.022741608470376207,
+            "harms": 65,
+            "lower": 0.0002327851618232346,
+            "repairs": 74
+          },
+          "vsLAST": {
+            "delta": 0.0022452504317789293,
+            "harms": 27,
+            "lower": -0.010509761224273769,
+            "repairs": 26
+          },
+          "vsPEER": {
+            "delta": 0.009104903506795825,
+            "harms": 45,
+            "lower": -0.009813805006949852,
+            "repairs": 55
+          },
+          "vsRAW": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.566839378238342,
+          "name": "ALL-WEIGHTED",
+          "vsALL": {
+            "delta": 0.0021926860403994886,
+            "harms": 14,
+            "lower": -0.004667519181585679,
+            "repairs": 17
+          },
+          "vsLAG": {
+            "delta": 0.020496358038597284,
+            "harms": 39,
+            "lower": 0.0003678402522333188,
+            "repairs": 49
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": 0.006859653075016889,
+            "harms": 71,
+            "lower": -0.012609230031326357,
+            "repairs": 82
+          },
+          "vsRAW": {
+            "delta": -0.0022452504317789293,
+            "harms": 26,
+            "lower": -0.0149120437079731,
+            "repairs": 27
+          }
+        },
+        {
+          "ba": 0.5710970939400766,
+          "name": "LAST-WEIGHTED",
+          "vsALL": {
+            "delta": 0.0064504017421341125,
+            "harms": 20,
+            "lower": -0.0037200018146350336,
+            "repairs": 27
+          },
+          "vsLAG": {
+            "delta": 0.02475407374033191,
+            "harms": 40,
+            "lower": 0.004535498489425985,
+            "repairs": 54
+          },
+          "vsLAST": {
+            "delta": 0.004257715701734624,
+            "harms": 6,
+            "lower": -0.0033418753465509748,
+            "repairs": 10
+          },
+          "vsPEER": {
+            "delta": 0.011117368776751513,
+            "harms": 61,
+            "lower": -0.0066456409101148944,
+            "repairs": 76
+          },
+          "vsRAW": {
+            "delta": 0.0020124652699556947,
+            "harms": 29,
+            "lower": -0.01194783657470224,
+            "repairs": 34
+          }
+        },
+        {
+          "ba": 0.5714950814748067,
+          "name": "EXACT-WEIGHTED",
+          "vsALL": {
+            "delta": 0.006848389276864158,
+            "harms": 28,
+            "lower": -0.009028693931398418,
+            "repairs": 34
+          },
+          "vsLAG": {
+            "delta": 0.025152061275061956,
+            "harms": 52,
+            "lower": 0.001915177500599663,
+            "repairs": 65
+          },
+          "vsLAST": {
+            "delta": 0.00465570323646467,
+            "harms": 18,
+            "lower": -0.008968558978393755,
+            "repairs": 21
+          },
+          "vsPEER": {
+            "delta": 0.01151535631148156,
+            "harms": 50,
+            "lower": -0.007655735250074874,
+            "repairs": 64
+          },
+          "vsRAW": {
+            "delta": 0.002410452804685742,
+            "harms": 18,
+            "lower": -0.010204923566210115,
+            "repairs": 22
+          }
+        },
+        {
+          "ba": 0.5463430201997447,
+          "name": "LAG-WEIGHTED",
+          "vsALL": {
+            "delta": -0.018303671998197796,
+            "harms": 62,
+            "lower": -0.03880672624718354,
+            "repairs": 55
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.020496358038597284,
+            "harms": 49,
+            "lower": -0.04255959094668772,
+            "repairs": 39
+          },
+          "vsPEER": {
+            "delta": -0.013636704963580382,
+            "harms": 114,
+            "lower": -0.037514983518130054,
+            "repairs": 115
+          },
+          "vsRAW": {
+            "delta": -0.022741608470376207,
+            "harms": 74,
+            "lower": -0.047169740590793235,
+            "repairs": 65
+          }
+        }
+      ],
+      "train": 148,
+      "trainClassWeights": [
+        69,
+        79
+      ]
+    },
+    {
+      "asset": "LTC",
+      "cal": 184,
+      "disagreements": 79,
+      "hi": 2020,
+      "lo": 2019,
+      "n": 365,
+      "oracle": 0.6483483483483483,
+      "results": [
+        {
+          "ba": 0.5370870870870871,
+          "name": "LAST",
+          "vsALL": {
+            "delta": -0.006231231231231232,
+            "harms": 41,
+            "lower": -0.03799483390400672,
+            "repairs": 38
+          },
+          "vsLAG": {
+            "delta": 0.038438438438438444,
+            "harms": 16,
+            "lower": 0.009499759499759501,
+            "repairs": 30
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": -0.006231231231231232,
+            "harms": 41,
+            "lower": -0.03799483390400672,
+            "repairs": 38
+          },
+          "vsRAW": {
+            "delta": 0.009684684684684683,
+            "harms": 21,
+            "lower": -0.014212474214294384,
+            "repairs": 24
+          }
+        },
+        {
+          "ba": 0.5433183183183183,
+          "name": "PEER-SIGN",
+          "vsALL": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0.044669669669669676,
+            "harms": 42,
+            "lower": 0.0054364149696642106,
+            "repairs": 59
+          },
+          "vsLAST": {
+            "delta": 0.006231231231231232,
+            "harms": 38,
+            "lower": -0.030008453085376155,
+            "repairs": 41
+          },
+          "vsPEER": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsRAW": {
+            "delta": 0.015915915915915915,
+            "harms": 14,
+            "lower": -0.0028735632183908046,
+            "repairs": 20
+          }
+        },
+        {
+          "ba": 0.5433183183183183,
+          "name": "ALL-RAW",
+          "vsALL": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0.044669669669669676,
+            "harms": 42,
+            "lower": 0.0054364149696642106,
+            "repairs": 59
+          },
+          "vsLAST": {
+            "delta": 0.006231231231231232,
+            "harms": 38,
+            "lower": -0.030008453085376155,
+            "repairs": 41
+          },
+          "vsPEER": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsRAW": {
+            "delta": 0.015915915915915915,
+            "harms": 14,
+            "lower": -0.0028735632183908046,
+            "repairs": 20
+          }
+        },
+        {
+          "ba": 0.5429429429429429,
+          "name": "LAST-RAW",
+          "vsALL": {
+            "delta": -0.00037537537537537385,
+            "harms": 5,
+            "lower": -0.01509139009139009,
+            "repairs": 5
+          },
+          "vsLAG": {
+            "delta": 0.0442942942942943,
+            "harms": 38,
+            "lower": 0.008737164474869386,
+            "repairs": 55
+          },
+          "vsLAST": {
+            "delta": 0.005855855855855865,
+            "harms": 33,
+            "lower": -0.022781954887218042,
+            "repairs": 36
+          },
+          "vsPEER": {
+            "delta": -0.00037537537537537385,
+            "harms": 5,
+            "lower": -0.01509139009139009,
+            "repairs": 5
+          },
+          "vsRAW": {
+            "delta": 0.015540540540540541,
+            "harms": 9,
+            "lower": -0.00012163230554034649,
+            "repairs": 15
+          }
+        },
+        {
+          "ba": 0.5274024024024024,
+          "name": "EXACT-RAW",
+          "vsALL": {
+            "delta": -0.015915915915915915,
+            "harms": 20,
+            "lower": -0.03425111459211953,
+            "repairs": 14
+          },
+          "vsLAG": {
+            "delta": 0.02875375375375376,
+            "harms": 32,
+            "lower": -0.005634691669671836,
+            "repairs": 43
+          },
+          "vsLAST": {
+            "delta": -0.009684684684684683,
+            "harms": 24,
+            "lower": -0.03469553206822004,
+            "repairs": 21
+          },
+          "vsPEER": {
+            "delta": -0.015915915915915915,
+            "harms": 20,
+            "lower": -0.03425111459211953,
+            "repairs": 14
+          },
+          "vsRAW": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5433183183183183,
+          "name": "ALL-WEIGHTED",
+          "vsALL": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": 0.044669669669669676,
+            "harms": 42,
+            "lower": 0.0054364149696642106,
+            "repairs": 59
+          },
+          "vsLAST": {
+            "delta": 0.006231231231231232,
+            "harms": 38,
+            "lower": -0.030008453085376155,
+            "repairs": 41
+          },
+          "vsPEER": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsRAW": {
+            "delta": 0.015915915915915915,
+            "harms": 14,
+            "lower": -0.0028735632183908046,
+            "repairs": 20
+          }
+        },
+        {
+          "ba": 0.5429429429429429,
+          "name": "LAST-WEIGHTED",
+          "vsALL": {
+            "delta": -0.00037537537537537385,
+            "harms": 5,
+            "lower": -0.01509139009139009,
+            "repairs": 5
+          },
+          "vsLAG": {
+            "delta": 0.0442942942942943,
+            "harms": 38,
+            "lower": 0.008737164474869386,
+            "repairs": 55
+          },
+          "vsLAST": {
+            "delta": 0.005855855855855865,
+            "harms": 33,
+            "lower": -0.022781954887218042,
+            "repairs": 36
+          },
+          "vsPEER": {
+            "delta": -0.00037537537537537385,
+            "harms": 5,
+            "lower": -0.01509139009139009,
+            "repairs": 5
+          },
+          "vsRAW": {
+            "delta": 0.015540540540540541,
+            "harms": 9,
+            "lower": -0.00012163230554034649,
+            "repairs": 15
+          }
+        },
+        {
+          "ba": 0.5412912912912913,
+          "name": "EXACT-WEIGHTED",
+          "vsALL": {
+            "delta": -0.002027027027027027,
+            "harms": 20,
+            "lower": -0.0213963963963964,
+            "repairs": 19
+          },
+          "vsLAG": {
+            "delta": 0.04264264264264264,
+            "harms": 29,
+            "lower": 0.006756756756756757,
+            "repairs": 45
+          },
+          "vsLAST": {
+            "delta": 0.004204204204204205,
+            "harms": 19,
+            "lower": -0.020664383973088247,
+            "repairs": 21
+          },
+          "vsPEER": {
+            "delta": -0.002027027027027027,
+            "harms": 20,
+            "lower": -0.0213963963963964,
+            "repairs": 19
+          },
+          "vsRAW": {
+            "delta": 0.013888888888888888,
+            "harms": 0,
+            "lower": 0.005319148936170213,
+            "repairs": 5
+          }
+        },
+        {
+          "ba": 0.49864864864864866,
+          "name": "LAG-WEIGHTED",
+          "vsALL": {
+            "delta": -0.044669669669669676,
+            "harms": 59,
+            "lower": -0.07932923892100194,
+            "repairs": 42
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": -0.038438438438438444,
+            "harms": 30,
+            "lower": -0.06893788181213331,
+            "repairs": 16
+          },
+          "vsPEER": {
+            "delta": -0.044669669669669676,
+            "harms": 59,
+            "lower": -0.07932923892100194,
+            "repairs": 42
+          },
+          "vsRAW": {
+            "delta": -0.02875375375375376,
+            "harms": 43,
+            "lower": -0.05991412958626073,
+            "repairs": 32
+          }
+        }
+      ],
+      "train": 148,
+      "trainClassWeights": [
+        69,
+        79
+      ]
+    },
+    {
+      "asset": "LTC",
+      "cal": 184,
+      "disagreements": 142,
+      "hi": 2022,
+      "lo": 2020,
+      "n": 731,
+      "oracle": 0.6225275963054742,
+      "results": [
+        {
+          "ba": 0.5324547570774198,
+          "name": "LAST",
+          "vsALL": {
+            "delta": 0.012720582713824424,
+            "harms": 63,
+            "lower": -0.010941370767960368,
+            "repairs": 79
+          },
+          "vsLAG": {
+            "delta": -0.013952091311857026,
+            "harms": 60,
+            "lower": -0.03420933904804873,
+            "repairs": 44
+          },
+          "vsLAST": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsPEER": {
+            "delta": 0.012720582713824424,
+            "harms": 63,
+            "lower": -0.010941370767960368,
+            "repairs": 79
+          },
+          "vsRAW": {
+            "delta": 0.0017045881204475477,
+            "harms": 42,
+            "lower": -0.018044176345247742,
+            "repairs": 47
+          }
+        },
+        {
+          "ba": 0.5197341743635954,
+          "name": "PEER-SIGN",
+          "vsALL": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": -0.026672674025681464,
+            "harms": 135,
+            "lower": -0.0511936040837775,
+            "repairs": 103
+          },
+          "vsLAST": {
+            "delta": -0.012720582713824424,
+            "harms": 79,
+            "lower": -0.03533146437994723,
+            "repairs": 63
+          },
+          "vsPEER": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsRAW": {
+            "delta": -0.011015994593376887,
+            "harms": 32,
+            "lower": -0.027138418377351092,
+            "repairs": 21
+          }
+        },
+        {
+          "ba": 0.5197341743635954,
+          "name": "ALL-RAW",
+          "vsALL": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAG": {
+            "delta": -0.026672674025681464,
+            "harms": 135,
+            "lower": -0.0511936040837775,
+            "repairs": 103
+          },
+          "vsLAST": {
+            "delta": -0.012720582713824424,
+            "harms": 79,
+            "lower": -0.03533146437994723,
+            "repairs": 63
+          },
+          "vsPEER": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsRAW": {
+            "delta": -0.011015994593376887,
+            "harms": 32,
+            "lower": -0.027138418377351092,
+            "repairs": 21
+          }
+        },
+        {
+          "ba": 0.5228504918525194,
+          "name": "LAST-RAW",
+          "vsALL": {
+            "delta": 0.003116317488923932,
+            "harms": 5,
+            "lower": -0.0034841506773278935,
+            "repairs": 8
+          },
+          "vsLAG": {
+            "delta": -0.023556356536757528,
+            "harms": 127,
+            "lower": -0.04856574303521814,
+            "repairs": 98
+          },
+          "vsLAST": {
+            "delta": -0.009604265224900502,
+            "harms": 71,
+            "lower": -0.03107416879795396,
+            "repairs": 58
+          },
+          "vsPEER": {
+            "delta": 0.003116317488923932,
+            "harms": 5,
+            "lower": -0.0034841506773278935,
+            "repairs": 8
+          },
+          "vsRAW": {
+            "delta": -0.007899677104452954,
+            "harms": 28,
+            "lower": -0.02295838020247469,
+            "repairs": 20
+          }
+        },
+        {
+          "ba": 0.5307501689569722,
+          "name": "EXACT-RAW",
+          "vsALL": {
+            "delta": 0.011015994593376887,
+            "harms": 21,
+            "lower": -0.0060058028533201,
+            "repairs": 32
+          },
+          "vsLAG": {
+            "delta": -0.015656679432304574,
+            "harms": 103,
+            "lower": -0.04042210226420752,
+            "repairs": 82
+          },
+          "vsLAST": {
+            "delta": -0.0017045881204475477,
+            "harms": 47,
+            "lower": -0.020837396300574566,
+            "repairs": 42
+          },
+          "vsPEER": {
+            "delta": 0.011015994593376887,
+            "harms": 21,
+            "lower": -0.0060058028533201,
+            "repairs": 32
+          },
+          "vsRAW": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          }
+        },
+        {
+          "ba": 0.5235939025306,
+          "name": "ALL-WEIGHTED",
+          "vsALL": {
+            "delta": 0.00385972816700458,
+            "harms": 22,
+            "lower": -0.011246661264667931,
+            "repairs": 27
+          },
+          "vsLAG": {
+            "delta": -0.022812945858676867,
+            "harms": 109,
+            "lower": -0.04701950027729064,
+            "repairs": 82
+          },
+          "vsLAST": {
+            "delta": -0.008860854546819848,
+            "harms": 52,
+            "lower": -0.028968722560329424,
+            "repairs": 41
+          },
+          "vsPEER": {
+            "delta": 0.00385972816700458,
+            "harms": 22,
+            "lower": -0.011246661264667931,
+            "repairs": 27
+          },
+          "vsRAW": {
+            "delta": -0.007156266426372305,
+            "harms": 16,
+            "lower": -0.021071991592222804,
+            "repairs": 10
+          }
+        },
+        {
+          "ba": 0.5367650371705339,
+          "name": "LAST-WEIGHTED",
+          "vsALL": {
+            "delta": 0.017030862806938496,
+            "harms": 24,
+            "lower": 0.0017441686379016108,
+            "repairs": 40
+          },
+          "vsLAG": {
+            "delta": -0.009641811218742968,
+            "harms": 95,
+            "lower": -0.03388187182157032,
+            "repairs": 79
+          },
+          "vsLAST": {
+            "delta": 0.004310280093114065,
+            "harms": 39,
+            "lower": -0.014097347799879444,
+            "repairs": 39
+          },
+          "vsPEER": {
+            "delta": 0.017030862806938496,
+            "harms": 24,
+            "lower": 0.0017441686379016108,
+            "repairs": 40
+          },
+          "vsRAW": {
+            "delta": 0.006014868213561613,
+            "harms": 7,
+            "lower": -0.00355297157622739,
+            "repairs": 12
+          }
+        },
+        {
+          "ba": 0.5401892318089659,
+          "name": "EXACT-WEIGHTED",
+          "vsALL": {
+            "delta": 0.020455057445370572,
+            "harms": 27,
+            "lower": 0.004347826086956524,
+            "repairs": 46
+          },
+          "vsLAG": {
+            "delta": -0.006217616580310878,
+            "harms": 89,
+            "lower": -0.030598303430673365,
+            "repairs": 76
+          },
+          "vsLAST": {
+            "delta": 0.007734474731546145,
+            "harms": 33,
+            "lower": -0.00795772854596384,
+            "repairs": 36
+          },
+          "vsPEER": {
+            "delta": 0.020455057445370572,
+            "harms": 27,
+            "lower": 0.004347826086956524,
+            "repairs": 46
+          },
+          "vsRAW": {
+            "delta": 0.00943906285199369,
+            "harms": 6,
+            "lower": -0.002076773129404708,
+            "repairs": 14
+          }
+        },
+        {
+          "ba": 0.5464068483892769,
+          "name": "LAG-WEIGHTED",
+          "vsALL": {
+            "delta": 0.026672674025681464,
+            "harms": 103,
+            "lower": 0.0005389718076285466,
+            "repairs": 135
+          },
+          "vsLAG": {
+            "delta": 0,
+            "harms": 0,
+            "lower": 0,
+            "repairs": 0
+          },
+          "vsLAST": {
+            "delta": 0.013952091311857026,
+            "harms": 44,
+            "lower": -0.00570692194403534,
+            "repairs": 60
+          },
+          "vsPEER": {
+            "delta": 0.026672674025681464,
+            "harms": 103,
+            "lower": 0.0005389718076285466,
+            "repairs": 135
+          },
+          "vsRAW": {
+            "delta": 0.015656679432304574,
+            "harms": 82,
+            "lower": -0.00969897154868253,
+            "repairs": 103
+          }
+        }
+      ],
+      "train": 148,
+      "trainClassWeights": [
+        69,
+        79
+      ]
+    }
+  ]
+}
