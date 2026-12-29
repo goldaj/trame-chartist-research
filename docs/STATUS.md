@@ -5444,3 +5444,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Frontière exacte de dommages J1
 
 - [Diagnostic agrégé](../results/experiments/20261229_d1_online_balanced_expert_regret/DAMAGE_REPORT.md), six fenêtres, trois fixtures synthétiques, deux calculs identiques. Récent plafond sans minorité60,267 %, au plus deux dommages (classe1 uniquement si deux). Avec 1/5/10/20 % de bons LAST exposés endommagés, minimum4/19/37/76 corrections minoritaires ; huit sélecteurs observés sous leur minimum optimiste. En2015–16, minorité nécessaire même sans dommage. **640 lots,39 871 évaluations/rejeux inchangés,5 181 rapports lus.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 159
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_159.md),20/20 SHA et tailles ; 5 201 lus,3 173 restant. Erreur précédente déficits témoins−1,138/−1,159pt; familiarité19/32 placebo supérieurs. Reset altère25,39%, synchronisation4 impulsions54,32 vs89,79 synthétique. Funding arrondi814 écarts; 13 votes H1 oracle60,445 global, deux trimestres sous60 et borne59,656 ; huit votes56,069. Deux portes H1 plafonnent sous60 faute de vote. **640 lots,39 871 évaluations/rejeux inchangés.** Réserve fermée.
