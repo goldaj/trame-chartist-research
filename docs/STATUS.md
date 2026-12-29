@@ -5232,3 +5232,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Précédence orientée des pairs J1
 
 - [104 scores](../results/experiments/20261229_world_peer_lead_graph/REPORT.md),48/48 BA parent,16 SHA/4 396 fixtures/188 préfixes/deux replays exacts. BTC LEAD distinct CENTRAL65/142 codes, récent55,367 (47R66D,b−4,428) sous LAST57,362. ETH récent58,049 b+.172 LAST mais−1,157 COUNT, inverse exact décisions deux fenêtres malgré92/150 codes distincts. XRP MAX59,766/57,901 b−.611/−.122 vsLAST; LTC lag récent53,896 >LEAD51,564. Zéro bras à borne positive vs tous quatre repères. **608 lots,33 774 évaluations (207 H1,401 autres),4 841 rapports lus,3 533 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Marge corrigée du soutien TRAIN J1
+
+- [438 scores +48 plafonds](../results/experiments/20261229_d1_cal_support_adjusted_margin/REPORT.md),54/54 statistiques parent et96/96 BA GLOBAL/RAW,8 297 fixtures/116 préfixes/deux replays exacts. Z vs RAW1 356 états/520 décisions sur6 704 désaccords ; COUNT8 récent 5 états distincts/232 mais227 choix,53,069 b−7,757 vsLAST57,362. LAG7 Z53,885 vsRAW/SUPPORT48,279 b+2,792 mais−5,831 LAST. CLOSELOC37 états différents, zéro décision vsRAW. Aucun Z à borne positive vs tous six contrôles. **609 lots,34 260 évaluations (207 H1,402 autres),4 841 rapports lus,3 533 restant.** Réserve fermée.
