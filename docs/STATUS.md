@@ -5448,3 +5448,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 159
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_159.md),20/20 SHA et tailles ; 5 201 lus,3 173 restant. Erreur précédente déficits témoins−1,138/−1,159pt; familiarité19/32 placebo supérieurs. Reset altère25,39%, synchronisation4 impulsions54,32 vs89,79 synthétique. Funding arrondi814 écarts; 13 votes H1 oracle60,445 global, deux trimestres sous60 et borne59,656 ; huit votes56,069. Deux portes H1 plafonnent sous60 faute de vote. **640 lots,39 871 évaluations/rejeux inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Amplitude moyenne par signe J1
+
+- [264 scores/rejeux](../results/experiments/20261229_d1_conditional_return_magnitude/REPORT.md),222/222 BA parent,42 nouveaux ;27 082 fixtures/116 préfixes/deux reprises identiques. Récent MEAN-MAG54,566 vsLAST57,362 (borne−5,951), MED49,848, MEAN-COUNT52,297 ;440/375 codes différents rotation/retard,104 moyenne/médiane,4 classes absentes,7 vecteurs. 2015 médiane54,578 mais sousCOUNT ;2019 moyenne54,978 sans borne positive vsCOUNT/rotation/retard. 10/42 positives LAST,0 contre LAST+COUNT,0≥60. **641 lots,40 135 évaluations/rejeux (217 H1,424 autres),5 201 rapports relus,3 173 restant.** Réserve fermée.
