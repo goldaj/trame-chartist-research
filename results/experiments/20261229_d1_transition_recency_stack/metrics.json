@@ -1,0 +1,2389 @@
+{
+  "fixtures": 65536,
+  "possibleRecent": 28,
+  "prefix": 116,
+  "windows": [
+    {
+      "lo": 2015,
+      "hi": 2016,
+      "n": 365,
+      "train": 698,
+      "diag": {
+        "trainDistinct": [
+          2,
+          14,
+          6,
+          6,
+          18,
+          32,
+          17,
+          16,
+          29
+        ],
+        "testDistinct": [
+          2,
+          13,
+          6,
+          6,
+          18,
+          34,
+          18,
+          18,
+          25
+        ],
+        "testUnseen": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          2,
+          6,
+          0
+        ],
+        "orderChanged": 357,
+        "rotChanged": 231,
+        "reverseChanged": 287
+      },
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.4405878110349801,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsMASK": {
+            "delta": -0.06307849501141963,
+            "lower": -0.10153481107707094,
+            "repairs": 74,
+            "harms": 92,
+            "flips": 166
+          },
+          "vsFIRST": {
+            "delta": -0.06249248707777377,
+            "lower": -0.11786164655017115,
+            "repairs": 56,
+            "harms": 79,
+            "flips": 135
+          },
+          "vsROT": {
+            "delta": -0.07875045077533357,
+            "lower": -0.14829159911127127,
+            "repairs": 91,
+            "harms": 118,
+            "flips": 209
+          },
+          "vsREVERSE": {
+            "delta": -0.05996814520976079,
+            "lower": -0.11656552304272066,
+            "repairs": 73,
+            "harms": 93,
+            "flips": 166
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5527407140281284,
+          "vsLAST": {
+            "delta": 0.11215290299314823,
+            "lower": 0.04539800995024876,
+            "repairs": 139,
+            "harms": 100,
+            "flips": 239
+          },
+          "vsMASK": {
+            "delta": 0.04907440798172856,
+            "lower": 0.007057057057057059,
+            "repairs": 73,
+            "harms": 52,
+            "flips": 125
+          },
+          "vsFIRST": {
+            "delta": 0.04966041591537444,
+            "lower": -0.0012761229882296415,
+            "repairs": 104,
+            "harms": 88,
+            "flips": 192
+          },
+          "vsROT": {
+            "delta": 0.03340245221781464,
+            "lower": -0.010746951219512194,
+            "repairs": 77,
+            "harms": 65,
+            "flips": 142
+          },
+          "vsREVERSE": {
+            "delta": 0.05218475778338742,
+            "lower": 0.00954934329437282,
+            "repairs": 85,
+            "harms": 66,
+            "flips": 151
+          }
+        },
+        {
+          "name": "MASK",
+          "ba": 0.5036663060463998,
+          "vsLAST": {
+            "delta": 0.06307849501141963,
+            "lower": 0.02580868205868206,
+            "repairs": 92,
+            "harms": 74,
+            "flips": 166
+          },
+          "vsMASK": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsFIRST": {
+            "delta": 0.0005860079336458823,
+            "lower": -0.043304483711984615,
+            "repairs": 89,
+            "harms": 94,
+            "flips": 183
+          },
+          "vsROT": {
+            "delta": -0.01567195576391392,
+            "lower": -0.06827055925992671,
+            "repairs": 54,
+            "harms": 63,
+            "flips": 117
+          },
+          "vsREVERSE": {
+            "delta": 0.0031103498016588627,
+            "lower": -0.04131635839538794,
+            "repairs": 56,
+            "harms": 58,
+            "flips": 114
+          }
+        },
+        {
+          "name": "NEW2",
+          "ba": 0.4457416756821733,
+          "vsLAST": {
+            "delta": 0.005153864647193172,
+            "lower": -0.03855631686500781,
+            "repairs": 51,
+            "harms": 49,
+            "flips": 100
+          },
+          "vsMASK": {
+            "delta": -0.05792463036422649,
+            "lower": -0.10256564321336298,
+            "repairs": 83,
+            "harms": 99,
+            "flips": 182
+          },
+          "vsFIRST": {
+            "delta": -0.0573386224305806,
+            "lower": -0.0986664263831321,
+            "repairs": 69,
+            "harms": 90,
+            "flips": 159
+          },
+          "vsROT": {
+            "delta": -0.0735965861281404,
+            "lower": -0.1186936936936937,
+            "repairs": 70,
+            "harms": 95,
+            "flips": 165
+          },
+          "vsREVERSE": {
+            "delta": -0.054814280562567624,
+            "lower": -0.09255730962317789,
+            "repairs": 76,
+            "harms": 94,
+            "flips": 170
+          }
+        },
+        {
+          "name": "RECENT",
+          "ba": 0.49307308570741676,
+          "vsLAST": {
+            "delta": 0.05248527467243659,
+            "lower": 0.0020416741728217225,
+            "repairs": 94,
+            "harms": 77,
+            "flips": 171
+          },
+          "vsMASK": {
+            "delta": -0.01059322033898305,
+            "lower": -0.04745306671558734,
+            "repairs": 49,
+            "harms": 50,
+            "flips": 99
+          },
+          "vsFIRST": {
+            "delta": -0.010007212405337168,
+            "lower": -0.050841557183507885,
+            "repairs": 84,
+            "harms": 90,
+            "flips": 174
+          },
+          "vsROT": {
+            "delta": -0.02626517610289698,
+            "lower": -0.06693032242482792,
+            "repairs": 57,
+            "harms": 67,
+            "flips": 124
+          },
+          "vsREVERSE": {
+            "delta": -0.007482870537324196,
+            "lower": -0.0425,
+            "repairs": 75,
+            "harms": 78,
+            "flips": 153
+          }
+        },
+        {
+          "name": "FIRST",
+          "ba": 0.503080298112754,
+          "vsLAST": {
+            "delta": 0.06249248707777377,
+            "lower": 0.007913582475777815,
+            "repairs": 79,
+            "harms": 56,
+            "flips": 135
+          },
+          "vsMASK": {
+            "delta": -0.0005860079336458823,
+            "lower": -0.04514201645349189,
+            "repairs": 94,
+            "harms": 89,
+            "flips": 183
+          },
+          "vsFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsROT": {
+            "delta": -0.016257963697559802,
+            "lower": -0.06991435339853004,
+            "repairs": 66,
+            "harms": 70,
+            "flips": 136
+          },
+          "vsREVERSE": {
+            "delta": 0.0025243418680129803,
+            "lower": -0.02528919146885167,
+            "repairs": 48,
+            "harms": 45,
+            "flips": 93
+          }
+        },
+        {
+          "name": "ROT",
+          "ba": 0.5193382618103137,
+          "vsLAST": {
+            "delta": 0.07875045077533357,
+            "lower": 0.010538641686182668,
+            "repairs": 118,
+            "harms": 91,
+            "flips": 209
+          },
+          "vsMASK": {
+            "delta": 0.01567195576391392,
+            "lower": -0.03198080544250742,
+            "repairs": 63,
+            "harms": 54,
+            "flips": 117
+          },
+          "vsFIRST": {
+            "delta": 0.016257963697559802,
+            "lower": -0.027847835224884404,
+            "repairs": 70,
+            "harms": 66,
+            "flips": 136
+          },
+          "vsROT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": 0.018782305565572782,
+            "lower": -0.019659200385356453,
+            "repairs": 54,
+            "harms": 47,
+            "flips": 101
+          }
+        },
+        {
+          "name": "REVERSE-PREFIX",
+          "ba": 0.5005559562447409,
+          "vsLAST": {
+            "delta": 0.05996814520976079,
+            "lower": 0.00043708928679085657,
+            "repairs": 93,
+            "harms": 73,
+            "flips": 166
+          },
+          "vsMASK": {
+            "delta": -0.0031103498016588627,
+            "lower": -0.04895400012057635,
+            "repairs": 58,
+            "harms": 56,
+            "flips": 114
+          },
+          "vsFIRST": {
+            "delta": -0.0025243418680129803,
+            "lower": -0.029200696613019453,
+            "repairs": 45,
+            "harms": 48,
+            "flips": 93
+          },
+          "vsROT": {
+            "delta": -0.018782305565572782,
+            "lower": -0.0603448275862069,
+            "repairs": 47,
+            "harms": 54,
+            "flips": 101
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "AGE",
+          "ba": 0.4901129943502825,
+          "vsLAST": {
+            "delta": 0.04952518331530232,
+            "lower": -0.006553853605376282,
+            "repairs": 120,
+            "harms": 102,
+            "flips": 222
+          },
+          "vsMASK": {
+            "delta": -0.013553311696117315,
+            "lower": -0.05876843123036016,
+            "repairs": 95,
+            "harms": 95,
+            "flips": 190
+          },
+          "vsFIRST": {
+            "delta": -0.01296730376247145,
+            "lower": -0.06707765918292234,
+            "repairs": 91,
+            "harms": 96,
+            "flips": 187
+          },
+          "vsROT": {
+            "delta": -0.029225267460031255,
+            "lower": -0.07141347663325685,
+            "repairs": 79,
+            "harms": 88,
+            "flips": 167
+          },
+          "vsREVERSE": {
+            "delta": -0.010442961894458466,
+            "lower": -0.053386980542877736,
+            "repairs": 89,
+            "harms": 91,
+            "flips": 180
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2016,
+      "hi": 2017,
+      "n": 366,
+      "train": 1063,
+      "diag": {
+        "trainDistinct": [
+          2,
+          16,
+          6,
+          6,
+          18,
+          35,
+          18,
+          18,
+          30
+        ],
+        "testDistinct": [
+          2,
+          16,
+          6,
+          6,
+          18,
+          34,
+          18,
+          18,
+          27
+        ],
+        "testUnseen": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "orderChanged": 361,
+        "rotChanged": 225,
+        "reverseChanged": 265
+      },
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.4693223443223443,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsMASK": {
+            "delta": -0.05521978021978022,
+            "lower": -0.08704758971199753,
+            "repairs": 93,
+            "harms": 93,
+            "flips": 186
+          },
+          "vsFIRST": {
+            "delta": -0.009065934065934065,
+            "lower": -0.052824000240724575,
+            "repairs": 49,
+            "harms": 49,
+            "flips": 98
+          },
+          "vsROT": {
+            "delta": -0.010805860805860809,
+            "lower": -0.05139865370231862,
+            "repairs": 56,
+            "harms": 64,
+            "flips": 120
+          },
+          "vsREVERSE": {
+            "delta": 0.016208791208791207,
+            "lower": -0.019164759725400455,
+            "repairs": 43,
+            "harms": 40,
+            "flips": 83
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5495421245421246,
+          "vsLAST": {
+            "delta": 0.08021978021978021,
+            "lower": 0.02702287260206592,
+            "repairs": 118,
+            "harms": 94,
+            "flips": 212
+          },
+          "vsMASK": {
+            "delta": 0.024999999999999994,
+            "lower": -0.012642225031605558,
+            "repairs": 81,
+            "harms": 57,
+            "flips": 138
+          },
+          "vsFIRST": {
+            "delta": 0.07115384615384615,
+            "lower": 0.010436605596572782,
+            "repairs": 109,
+            "harms": 85,
+            "flips": 194
+          },
+          "vsROT": {
+            "delta": 0.06941391941391942,
+            "lower": 0.015370370370370368,
+            "repairs": 85,
+            "harms": 69,
+            "flips": 154
+          },
+          "vsREVERSE": {
+            "delta": 0.09642857142857143,
+            "lower": 0.036191486138463874,
+            "repairs": 115,
+            "harms": 88,
+            "flips": 203
+          }
+        },
+        {
+          "name": "MASK",
+          "ba": 0.5245421245421246,
+          "vsLAST": {
+            "delta": 0.05521978021978022,
+            "lower": 0.019314632109609375,
+            "repairs": 93,
+            "harms": 93,
+            "flips": 186
+          },
+          "vsMASK": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsFIRST": {
+            "delta": 0.046153846153846156,
+            "lower": 0.0006569069069068956,
+            "repairs": 78,
+            "harms": 78,
+            "flips": 156
+          },
+          "vsROT": {
+            "delta": 0.04441391941391942,
+            "lower": -0.0006313131313131493,
+            "repairs": 84,
+            "harms": 92,
+            "flips": 176
+          },
+          "vsREVERSE": {
+            "delta": 0.07142857142857142,
+            "lower": 0.034065934065934056,
+            "repairs": 99,
+            "harms": 96,
+            "flips": 195
+          }
+        },
+        {
+          "name": "NEW2",
+          "ba": 0.4665750915750916,
+          "vsLAST": {
+            "delta": -0.0027472527472527444,
+            "lower": -0.024267399267399264,
+            "repairs": 14,
+            "harms": 20,
+            "flips": 34
+          },
+          "vsMASK": {
+            "delta": -0.05796703296703297,
+            "lower": -0.09093406593406594,
+            "repairs": 73,
+            "harms": 79,
+            "flips": 152
+          },
+          "vsFIRST": {
+            "delta": -0.011813186813186813,
+            "lower": -0.05539605306899574,
+            "repairs": 52,
+            "harms": 58,
+            "flips": 110
+          },
+          "vsROT": {
+            "delta": -0.013553113553113547,
+            "lower": -0.06325220247872182,
+            "repairs": 50,
+            "harms": 64,
+            "flips": 114
+          },
+          "vsREVERSE": {
+            "delta": 0.01346153846153847,
+            "lower": -0.022144558191321564,
+            "repairs": 53,
+            "harms": 56,
+            "flips": 109
+          }
+        },
+        {
+          "name": "RECENT",
+          "ba": 0.48315018315018315,
+          "vsLAST": {
+            "delta": 0.01382783882783882,
+            "lower": -0.025362318840579712,
+            "repairs": 55,
+            "harms": 62,
+            "flips": 117
+          },
+          "vsMASK": {
+            "delta": -0.0413919413919414,
+            "lower": -0.07543572984749455,
+            "repairs": 40,
+            "harms": 47,
+            "flips": 87
+          },
+          "vsFIRST": {
+            "delta": 0.004761904761904759,
+            "lower": -0.05910411252102125,
+            "repairs": 66,
+            "harms": 73,
+            "flips": 139
+          },
+          "vsROT": {
+            "delta": 0.0030219780219780112,
+            "lower": -0.057902973395931145,
+            "repairs": 55,
+            "harms": 70,
+            "flips": 125
+          },
+          "vsREVERSE": {
+            "delta": 0.03003663003663004,
+            "lower": -0.024154888194723667,
+            "repairs": 77,
+            "harms": 81,
+            "flips": 158
+          }
+        },
+        {
+          "name": "FIRST",
+          "ba": 0.4783882783882784,
+          "vsLAST": {
+            "delta": 0.009065934065934065,
+            "lower": -0.03201006429969248,
+            "repairs": 49,
+            "harms": 49,
+            "flips": 98
+          },
+          "vsMASK": {
+            "delta": -0.046153846153846156,
+            "lower": -0.0861766750279549,
+            "repairs": 78,
+            "harms": 78,
+            "flips": 156
+          },
+          "vsFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsROT": {
+            "delta": -0.0017399267399267476,
+            "lower": -0.039859114525228695,
+            "repairs": 58,
+            "harms": 66,
+            "flips": 124
+          },
+          "vsREVERSE": {
+            "delta": 0.025274725274725275,
+            "lower": -0.0005229296738820388,
+            "repairs": 28,
+            "harms": 25,
+            "flips": 53
+          }
+        },
+        {
+          "name": "ROT",
+          "ba": 0.4801282051282051,
+          "vsLAST": {
+            "delta": 0.010805860805860809,
+            "lower": -0.031013829220107248,
+            "repairs": 64,
+            "harms": 56,
+            "flips": 120
+          },
+          "vsMASK": {
+            "delta": -0.04441391941391942,
+            "lower": -0.08438115437054988,
+            "repairs": 92,
+            "harms": 84,
+            "flips": 176
+          },
+          "vsFIRST": {
+            "delta": 0.0017399267399267476,
+            "lower": -0.040056749577396765,
+            "repairs": 66,
+            "harms": 58,
+            "flips": 124
+          },
+          "vsROT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": 0.027014652014652012,
+            "lower": -0.02118758434547908,
+            "repairs": 58,
+            "harms": 47,
+            "flips": 105
+          }
+        },
+        {
+          "name": "REVERSE-PREFIX",
+          "ba": 0.45311355311355317,
+          "vsLAST": {
+            "delta": -0.016208791208791207,
+            "lower": -0.04838508347636136,
+            "repairs": 40,
+            "harms": 43,
+            "flips": 83
+          },
+          "vsMASK": {
+            "delta": -0.07142857142857142,
+            "lower": -0.10466774113563104,
+            "repairs": 96,
+            "harms": 99,
+            "flips": 195
+          },
+          "vsFIRST": {
+            "delta": -0.025274725274725275,
+            "lower": -0.05282612043739411,
+            "repairs": 25,
+            "harms": 28,
+            "flips": 53
+          },
+          "vsROT": {
+            "delta": -0.027014652014652012,
+            "lower": -0.07092592592592592,
+            "repairs": 47,
+            "harms": 58,
+            "flips": 105
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "AGE",
+          "ba": 0.5021062271062271,
+          "vsLAST": {
+            "delta": 0.032783882783882785,
+            "lower": -0.023511256354393606,
+            "repairs": 76,
+            "harms": 65,
+            "flips": 141
+          },
+          "vsMASK": {
+            "delta": -0.02243589743589744,
+            "lower": -0.0689156626506024,
+            "repairs": 98,
+            "harms": 87,
+            "flips": 185
+          },
+          "vsFIRST": {
+            "delta": 0.023717948717948717,
+            "lower": -0.039444531128101104,
+            "repairs": 81,
+            "harms": 70,
+            "flips": 151
+          },
+          "vsROT": {
+            "delta": 0.021978021978021983,
+            "lower": -0.03571428571428571,
+            "repairs": 73,
+            "harms": 70,
+            "flips": 143
+          },
+          "vsREVERSE": {
+            "delta": 0.04899267399267399,
+            "lower": -0.008932640597940023,
+            "repairs": 86,
+            "harms": 72,
+            "flips": 158
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2017,
+      "hi": 2018,
+      "n": 365,
+      "train": 1428,
+      "diag": {
+        "trainDistinct": [
+          2,
+          16,
+          6,
+          6,
+          18,
+          36,
+          18,
+          18,
+          30
+        ],
+        "testDistinct": [
+          2,
+          15,
+          6,
+          6,
+          18,
+          32,
+          18,
+          17,
+          26
+        ],
+        "testUnseen": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "orderChanged": 362,
+        "rotChanged": 199,
+        "reverseChanged": 257
+      },
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5340328808070743,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsMASK": {
+            "delta": 0.0314017934985677,
+            "lower": -0.003917050691244234,
+            "repairs": 124,
+            "harms": 81,
+            "flips": 205
+          },
+          "vsFIRST": {
+            "delta": 0.02042595590982688,
+            "lower": -0.021620953792933037,
+            "repairs": 53,
+            "harms": 46,
+            "flips": 99
+          },
+          "vsROT": {
+            "delta": 0.037800473284344244,
+            "lower": -0.019916650513665445,
+            "repairs": 115,
+            "harms": 93,
+            "flips": 208
+          },
+          "vsREVERSE": {
+            "delta": 0.06792564453854777,
+            "lower": 0.011838180462341558,
+            "repairs": 154,
+            "harms": 111,
+            "flips": 265
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.4917953667953668,
+          "vsLAST": {
+            "delta": -0.04223751401170756,
+            "lower": -0.10027212132330458,
+            "repairs": 99,
+            "harms": 115,
+            "flips": 214
+          },
+          "vsMASK": {
+            "delta": -0.010835720513139885,
+            "lower": -0.05624999999999997,
+            "repairs": 99,
+            "harms": 72,
+            "flips": 171
+          },
+          "vsFIRST": {
+            "delta": -0.021811558101880683,
+            "lower": -0.07081291961531483,
+            "repairs": 93,
+            "harms": 102,
+            "flips": 195
+          },
+          "vsROT": {
+            "delta": -0.004437040727363312,
+            "lower": -0.07210526315789474,
+            "repairs": 74,
+            "harms": 68,
+            "flips": 142
+          },
+          "vsREVERSE": {
+            "delta": 0.0256881305268402,
+            "lower": -0.02469360514500668,
+            "repairs": 96,
+            "harms": 69,
+            "flips": 165
+          }
+        },
+        {
+          "name": "MASK",
+          "ba": 0.5026310873085067,
+          "vsLAST": {
+            "delta": -0.0314017934985677,
+            "lower": -0.06533513879485445,
+            "repairs": 81,
+            "harms": 124,
+            "flips": 205
+          },
+          "vsMASK": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsFIRST": {
+            "delta": -0.010975837588740822,
+            "lower": -0.05910093091621754,
+            "repairs": 80,
+            "harms": 116,
+            "flips": 196
+          },
+          "vsROT": {
+            "delta": 0.006398679785776545,
+            "lower": -0.06173630271974773,
+            "repairs": 61,
+            "harms": 82,
+            "flips": 143
+          },
+          "vsREVERSE": {
+            "delta": 0.036523851039980085,
+            "lower": -0.016374749133369823,
+            "repairs": 46,
+            "harms": 46,
+            "flips": 92
+          }
+        },
+        {
+          "name": "NEW2",
+          "ba": 0.45709303773819904,
+          "vsLAST": {
+            "delta": -0.07693984306887533,
+            "lower": -0.11603721948549534,
+            "repairs": 75,
+            "harms": 100,
+            "flips": 175
+          },
+          "vsMASK": {
+            "delta": -0.045538049570307604,
+            "lower": -0.07725773951273127,
+            "repairs": 117,
+            "harms": 99,
+            "flips": 216
+          },
+          "vsFIRST": {
+            "delta": -0.056513887159048454,
+            "lower": -0.10818525981559504,
+            "repairs": 79,
+            "harms": 97,
+            "flips": 176
+          },
+          "vsROT": {
+            "delta": -0.03913936978453108,
+            "lower": -0.10318844189811932,
+            "repairs": 90,
+            "harms": 93,
+            "flips": 183
+          },
+          "vsREVERSE": {
+            "delta": -0.00901419853032756,
+            "lower": -0.06763285024154589,
+            "repairs": 109,
+            "harms": 91,
+            "flips": 200
+          }
+        },
+        {
+          "name": "RECENT",
+          "ba": 0.4985209864242123,
+          "vsLAST": {
+            "delta": -0.03551189438286213,
+            "lower": -0.07888888888888888,
+            "repairs": 69,
+            "harms": 97,
+            "flips": 166
+          },
+          "vsMASK": {
+            "delta": -0.004110100884294435,
+            "lower": -0.037903667214012046,
+            "repairs": 64,
+            "harms": 49,
+            "flips": 113
+          },
+          "vsFIRST": {
+            "delta": -0.015085938473035243,
+            "lower": -0.0729223911583318,
+            "repairs": 83,
+            "harms": 104,
+            "flips": 187
+          },
+          "vsROT": {
+            "delta": 0.0022885789014821314,
+            "lower": -0.06246447293627235,
+            "repairs": 60,
+            "harms": 66,
+            "flips": 126
+          },
+          "vsREVERSE": {
+            "delta": 0.032413750155685636,
+            "lower": -0.030337941628264205,
+            "repairs": 82,
+            "harms": 67,
+            "flips": 149
+          }
+        },
+        {
+          "name": "FIRST",
+          "ba": 0.5136069248972475,
+          "vsLAST": {
+            "delta": -0.02042595590982688,
+            "lower": -0.06061915738250736,
+            "repairs": 46,
+            "harms": 53,
+            "flips": 99
+          },
+          "vsMASK": {
+            "delta": 0.010975837588740822,
+            "lower": -0.03526279735957155,
+            "repairs": 116,
+            "harms": 80,
+            "flips": 196
+          },
+          "vsFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsROT": {
+            "delta": 0.017374517374517368,
+            "lower": -0.03425534639518504,
+            "repairs": 78,
+            "harms": 63,
+            "flips": 141
+          },
+          "vsREVERSE": {
+            "delta": 0.04749968862872089,
+            "lower": 0.007088414634146334,
+            "repairs": 105,
+            "harms": 69,
+            "flips": 174
+          }
+        },
+        {
+          "name": "ROT",
+          "ba": 0.49623240752273007,
+          "vsLAST": {
+            "delta": -0.037800473284344244,
+            "lower": -0.08923997951082085,
+            "repairs": 93,
+            "harms": 115,
+            "flips": 208
+          },
+          "vsMASK": {
+            "delta": -0.006398679785776545,
+            "lower": -0.06622360482654602,
+            "repairs": 82,
+            "harms": 61,
+            "flips": 143
+          },
+          "vsFIRST": {
+            "delta": -0.017374517374517368,
+            "lower": -0.06205348965011906,
+            "repairs": 63,
+            "harms": 78,
+            "flips": 141
+          },
+          "vsROT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": 0.030125171254203505,
+            "lower": -0.0056102900930487115,
+            "repairs": 55,
+            "harms": 34,
+            "flips": 89
+          }
+        },
+        {
+          "name": "REVERSE-PREFIX",
+          "ba": 0.46610723626852657,
+          "vsLAST": {
+            "delta": -0.06792564453854777,
+            "lower": -0.11947869772297255,
+            "repairs": 111,
+            "harms": 154,
+            "flips": 265
+          },
+          "vsMASK": {
+            "delta": -0.036523851039980085,
+            "lower": -0.0871120637604154,
+            "repairs": 46,
+            "harms": 46,
+            "flips": 92
+          },
+          "vsFIRST": {
+            "delta": -0.04749968862872089,
+            "lower": -0.08164774785653907,
+            "repairs": 69,
+            "harms": 105,
+            "flips": 174
+          },
+          "vsROT": {
+            "delta": -0.030125171254203505,
+            "lower": -0.06314343459862312,
+            "repairs": 34,
+            "harms": 55,
+            "flips": 89
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "AGE",
+          "ba": 0.4787489102005231,
+          "vsLAST": {
+            "delta": -0.055283970606551255,
+            "lower": -0.0958904109589041,
+            "repairs": 84,
+            "harms": 101,
+            "flips": 185
+          },
+          "vsMASK": {
+            "delta": -0.023882177107983543,
+            "lower": -0.06534883720930235,
+            "repairs": 117,
+            "harms": 91,
+            "flips": 208
+          },
+          "vsFIRST": {
+            "delta": -0.03485801469672438,
+            "lower": -0.0848975292089638,
+            "repairs": 91,
+            "harms": 101,
+            "flips": 192
+          },
+          "vsROT": {
+            "delta": -0.017483497322206998,
+            "lower": -0.07632028875379938,
+            "repairs": 95,
+            "harms": 90,
+            "flips": 185
+          },
+          "vsREVERSE": {
+            "delta": 0.0126416739319965,
+            "lower": -0.04294610926131459,
+            "repairs": 111,
+            "harms": 85,
+            "flips": 196
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2018,
+      "hi": 2019,
+      "n": 365,
+      "train": 1794,
+      "diag": {
+        "trainDistinct": [
+          2,
+          16,
+          6,
+          6,
+          18,
+          36,
+          18,
+          18,
+          30
+        ],
+        "testDistinct": [
+          2,
+          13,
+          6,
+          6,
+          16,
+          28,
+          16,
+          17,
+          26
+        ],
+        "testUnseen": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "orderChanged": 357,
+        "rotChanged": 248,
+        "reverseChanged": 291
+      },
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5563164534150298,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsMASK": {
+            "delta": 0.05589595722953086,
+            "lower": 0.020447994234926742,
+            "repairs": 99,
+            "harms": 82,
+            "flips": 181
+          },
+          "vsFIRST": {
+            "delta": 0.07647023487715504,
+            "lower": 0.022430865837459235,
+            "repairs": 98,
+            "harms": 71,
+            "flips": 169
+          },
+          "vsROT": {
+            "delta": 0.0471105904967862,
+            "lower": 0.0006006006006006037,
+            "repairs": 78,
+            "harms": 62,
+            "flips": 140
+          },
+          "vsREVERSE": {
+            "delta": 0.039887066738751725,
+            "lower": -0.00751292222622911,
+            "repairs": 50,
+            "harms": 37,
+            "flips": 87
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5134708956568751,
+          "vsLAST": {
+            "delta": -0.04284555775815462,
+            "lower": -0.07593984962406015,
+            "repairs": 40,
+            "harms": 55,
+            "flips": 95
+          },
+          "vsMASK": {
+            "delta": 0.013050399471376234,
+            "lower": -0.01487719930342879,
+            "repairs": 76,
+            "harms": 74,
+            "flips": 150
+          },
+          "vsFIRST": {
+            "delta": 0.033624677119000426,
+            "lower": -0.007245501750996256,
+            "repairs": 90,
+            "harms": 78,
+            "flips": 168
+          },
+          "vsROT": {
+            "delta": 0.0042650327386315814,
+            "lower": -0.03380659552661723,
+            "repairs": 71,
+            "harms": 70,
+            "flips": 141
+          },
+          "vsREVERSE": {
+            "delta": -0.0029584910194028896,
+            "lower": -0.05030165912518854,
+            "repairs": 64,
+            "harms": 66,
+            "flips": 130
+          }
+        },
+        {
+          "name": "MASK",
+          "ba": 0.5004204961854989,
+          "vsLAST": {
+            "delta": -0.05589595722953086,
+            "lower": -0.09420093795093795,
+            "repairs": 82,
+            "harms": 99,
+            "flips": 181
+          },
+          "vsMASK": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsFIRST": {
+            "delta": 0.020574277647624206,
+            "lower": -0.011190891065312736,
+            "repairs": 71,
+            "harms": 61,
+            "flips": 132
+          },
+          "vsROT": {
+            "delta": -0.008785366732744632,
+            "lower": -0.046450876771558985,
+            "repairs": 59,
+            "harms": 60,
+            "flips": 119
+          },
+          "vsREVERSE": {
+            "delta": -0.01600889049077911,
+            "lower": -0.0587059742757543,
+            "repairs": 46,
+            "harms": 50,
+            "flips": 96
+          }
+        },
+        {
+          "name": "NEW2",
+          "ba": 0.5645311467531687,
+          "vsLAST": {
+            "delta": 0.008214693338139012,
+            "lower": -0.022372372372372384,
+            "repairs": 27,
+            "harms": 25,
+            "flips": 52
+          },
+          "vsMASK": {
+            "delta": 0.06411065056766985,
+            "lower": 0.03230556557278519,
+            "repairs": 125,
+            "harms": 106,
+            "flips": 231
+          },
+          "vsFIRST": {
+            "delta": 0.08468492821529405,
+            "lower": 0.03220140515222482,
+            "repairs": 103,
+            "harms": 74,
+            "flips": 177
+          },
+          "vsROT": {
+            "delta": 0.055325283834925215,
+            "lower": 0.012910586681078473,
+            "repairs": 84,
+            "harms": 66,
+            "flips": 150
+          },
+          "vsREVERSE": {
+            "delta": 0.04810176007689074,
+            "lower": -0.009611341382831734,
+            "repairs": 76,
+            "harms": 61,
+            "flips": 137
+          }
+        },
+        {
+          "name": "RECENT",
+          "ba": 0.49402294707755157,
+          "vsLAST": {
+            "delta": -0.06229350633747822,
+            "lower": -0.12491683300066535,
+            "repairs": 90,
+            "harms": 112,
+            "flips": 202
+          },
+          "vsMASK": {
+            "delta": -0.006397549107947376,
+            "lower": -0.052244861161197254,
+            "repairs": 71,
+            "harms": 76,
+            "flips": 147
+          },
+          "vsFIRST": {
+            "delta": 0.014176728539676818,
+            "lower": -0.043954720616570325,
+            "repairs": 89,
+            "harms": 84,
+            "flips": 173
+          },
+          "vsROT": {
+            "delta": -0.015182915840692014,
+            "lower": -0.07737556561085973,
+            "repairs": 82,
+            "harms": 88,
+            "flips": 170
+          },
+          "vsREVERSE": {
+            "delta": -0.022406439598726492,
+            "lower": -0.09161556036556036,
+            "repairs": 78,
+            "harms": 87,
+            "flips": 165
+          }
+        },
+        {
+          "name": "FIRST",
+          "ba": 0.4798462185378747,
+          "vsLAST": {
+            "delta": -0.07647023487715504,
+            "lower": -0.12785251020898392,
+            "repairs": 71,
+            "harms": 98,
+            "flips": 169
+          },
+          "vsMASK": {
+            "delta": -0.020574277647624206,
+            "lower": -0.052777777777777785,
+            "repairs": 61,
+            "harms": 71,
+            "flips": 132
+          },
+          "vsFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsROT": {
+            "delta": -0.02935964438036883,
+            "lower": -0.07428777497295347,
+            "repairs": 65,
+            "harms": 76,
+            "flips": 141
+          },
+          "vsREVERSE": {
+            "delta": -0.036583168138403316,
+            "lower": -0.07454059572423732,
+            "repairs": 52,
+            "harms": 66,
+            "flips": 118
+          }
+        },
+        {
+          "name": "ROT",
+          "ba": 0.5092058629182435,
+          "vsLAST": {
+            "delta": -0.0471105904967862,
+            "lower": -0.09497357674753784,
+            "repairs": 62,
+            "harms": 78,
+            "flips": 140
+          },
+          "vsMASK": {
+            "delta": 0.008785366732744632,
+            "lower": -0.03469927296761402,
+            "repairs": 60,
+            "harms": 59,
+            "flips": 119
+          },
+          "vsFIRST": {
+            "delta": 0.02935964438036883,
+            "lower": -0.025125097968288417,
+            "repairs": 76,
+            "harms": 65,
+            "flips": 141
+          },
+          "vsROT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": -0.0072235237580344815,
+            "lower": -0.0705417267917268,
+            "repairs": 60,
+            "harms": 63,
+            "flips": 123
+          }
+        },
+        {
+          "name": "REVERSE-PREFIX",
+          "ba": 0.516429386676278,
+          "vsLAST": {
+            "delta": -0.039887066738751725,
+            "lower": -0.08372471098265896,
+            "repairs": 37,
+            "harms": 50,
+            "flips": 87
+          },
+          "vsMASK": {
+            "delta": 0.01600889049077911,
+            "lower": -0.0254028379028379,
+            "repairs": 50,
+            "harms": 46,
+            "flips": 96
+          },
+          "vsFIRST": {
+            "delta": 0.036583168138403316,
+            "lower": -0.004804227720393947,
+            "repairs": 66,
+            "harms": 52,
+            "flips": 118
+          },
+          "vsROT": {
+            "delta": 0.0072235237580344815,
+            "lower": -0.05544542560221061,
+            "repairs": 63,
+            "harms": 60,
+            "flips": 123
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "AGE",
+          "ba": 0.49581005586592175,
+          "vsLAST": {
+            "delta": -0.06050639754910795,
+            "lower": -0.09940229470775515,
+            "repairs": 93,
+            "harms": 115,
+            "flips": 208
+          },
+          "vsMASK": {
+            "delta": -0.004610440319577108,
+            "lower": -0.034431228112546786,
+            "repairs": 89,
+            "harms": 94,
+            "flips": 183
+          },
+          "vsFIRST": {
+            "delta": 0.01596383732804709,
+            "lower": -0.027782783684748007,
+            "repairs": 100,
+            "harms": 95,
+            "flips": 195
+          },
+          "vsROT": {
+            "delta": -0.01339580705232174,
+            "lower": -0.061539154455921216,
+            "repairs": 84,
+            "harms": 90,
+            "flips": 174
+          },
+          "vsREVERSE": {
+            "delta": -0.020619330810356218,
+            "lower": -0.06914414414414413,
+            "repairs": 101,
+            "harms": 110,
+            "flips": 211
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2019,
+      "hi": 2020,
+      "n": 365,
+      "train": 2159,
+      "diag": {
+        "trainDistinct": [
+          2,
+          16,
+          6,
+          6,
+          18,
+          36,
+          18,
+          18,
+          30
+        ],
+        "testDistinct": [
+          2,
+          14,
+          6,
+          6,
+          18,
+          35,
+          18,
+          18,
+          26
+        ],
+        "testUnseen": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "orderChanged": 360,
+        "rotChanged": 220,
+        "reverseChanged": 283
+      },
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.48994771006130544,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsMASK": {
+            "delta": -0.015055896141363129,
+            "lower": -0.0651132666586336,
+            "repairs": 93,
+            "harms": 94,
+            "flips": 187
+          },
+          "vsFIRST": {
+            "delta": -0.07576030772929439,
+            "lower": -0.12909085450069058,
+            "repairs": 64,
+            "harms": 90,
+            "flips": 154
+          },
+          "vsROT": {
+            "delta": 0.0021637216011539846,
+            "lower": -0.04697986577181208,
+            "repairs": 80,
+            "harms": 79,
+            "flips": 159
+          },
+          "vsREVERSE": {
+            "delta": -0.028714388748647665,
+            "lower": -0.08113452481584349,
+            "repairs": 95,
+            "harms": 103,
+            "flips": 198
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5023891092679409,
+          "vsLAST": {
+            "delta": 0.012441399206635423,
+            "lower": -0.05216405216405217,
+            "repairs": 116,
+            "harms": 113,
+            "flips": 229
+          },
+          "vsMASK": {
+            "delta": -0.0026144969347277336,
+            "lower": -0.036741600193376855,
+            "repairs": 69,
+            "harms": 67,
+            "flips": 136
+          },
+          "vsFIRST": {
+            "delta": -0.06331890852265898,
+            "lower": -0.10837149054102904,
+            "repairs": 68,
+            "harms": 91,
+            "flips": 159
+          },
+          "vsROT": {
+            "delta": 0.014605120807789397,
+            "lower": -0.03546120586115782,
+            "repairs": 91,
+            "harms": 87,
+            "flips": 178
+          },
+          "vsREVERSE": {
+            "delta": -0.016272989542012263,
+            "lower": -0.06869803590794071,
+            "repairs": 74,
+            "harms": 79,
+            "flips": 153
+          }
+        },
+        {
+          "name": "MASK",
+          "ba": 0.5050036062026686,
+          "vsLAST": {
+            "delta": 0.015055896141363129,
+            "lower": -0.03403662420382167,
+            "repairs": 94,
+            "harms": 93,
+            "flips": 187
+          },
+          "vsMASK": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsFIRST": {
+            "delta": -0.060704411587931245,
+            "lower": -0.09022171345945296,
+            "repairs": 41,
+            "harms": 66,
+            "flips": 107
+          },
+          "vsROT": {
+            "delta": 0.01721961774251715,
+            "lower": -0.026336501786038635,
+            "repairs": 76,
+            "harms": 74,
+            "flips": 150
+          },
+          "vsREVERSE": {
+            "delta": -0.013658492607284536,
+            "lower": -0.05112133237133237,
+            "repairs": 34,
+            "harms": 41,
+            "flips": 75
+          }
+        },
+        {
+          "name": "NEW2",
+          "ba": 0.4925622069960332,
+          "vsLAST": {
+            "delta": 0.0026144969347277336,
+            "lower": -0.05410122164048865,
+            "repairs": 91,
+            "harms": 93,
+            "flips": 184
+          },
+          "vsMASK": {
+            "delta": -0.012441399206635423,
+            "lower": -0.046182562620423896,
+            "repairs": 47,
+            "harms": 50,
+            "flips": 97
+          },
+          "vsFIRST": {
+            "delta": -0.07314581079456665,
+            "lower": -0.12498493794433063,
+            "repairs": 67,
+            "harms": 95,
+            "flips": 162
+          },
+          "vsROT": {
+            "delta": 0.004778218535881715,
+            "lower": -0.051432174382994036,
+            "repairs": 67,
+            "harms": 68,
+            "flips": 135
+          },
+          "vsREVERSE": {
+            "delta": -0.026099891813919945,
+            "lower": -0.08247531310211946,
+            "repairs": 62,
+            "harms": 72,
+            "flips": 134
+          }
+        },
+        {
+          "name": "RECENT",
+          "ba": 0.481638418079096,
+          "vsLAST": {
+            "delta": -0.0083092919822094,
+            "lower": -0.0573386224305806,
+            "repairs": 62,
+            "harms": 65,
+            "flips": 127
+          },
+          "vsMASK": {
+            "delta": -0.02336518812357255,
+            "lower": -0.06472648230889988,
+            "repairs": 76,
+            "harms": 80,
+            "flips": 156
+          },
+          "vsFIRST": {
+            "delta": -0.0840695997115038,
+            "lower": -0.14073106265393165,
+            "repairs": 67,
+            "harms": 96,
+            "flips": 163
+          },
+          "vsROT": {
+            "delta": -0.006145570381055416,
+            "lower": -0.04455296316392355,
+            "repairs": 60,
+            "harms": 62,
+            "flips": 122
+          },
+          "vsREVERSE": {
+            "delta": -0.03702368073085707,
+            "lower": -0.08759860576041092,
+            "repairs": 79,
+            "harms": 90,
+            "flips": 169
+          }
+        },
+        {
+          "name": "FIRST",
+          "ba": 0.5657080177905998,
+          "vsLAST": {
+            "delta": 0.07576030772929439,
+            "lower": 0.01900452488687783,
+            "repairs": 90,
+            "harms": 64,
+            "flips": 154
+          },
+          "vsMASK": {
+            "delta": 0.060704411587931245,
+            "lower": 0.028149972961605485,
+            "repairs": 66,
+            "harms": 41,
+            "flips": 107
+          },
+          "vsFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsROT": {
+            "delta": 0.07792402933044837,
+            "lower": 0.020024822909729373,
+            "repairs": 96,
+            "harms": 69,
+            "flips": 165
+          },
+          "vsREVERSE": {
+            "delta": 0.04704591898064671,
+            "lower": 0.0062410285215003455,
+            "repairs": 57,
+            "harms": 39,
+            "flips": 96
+          }
+        },
+        {
+          "name": "ROT",
+          "ba": 0.4877839884601515,
+          "vsLAST": {
+            "delta": -0.0021637216011539846,
+            "lower": -0.05319148936170213,
+            "repairs": 79,
+            "harms": 80,
+            "flips": 159
+          },
+          "vsMASK": {
+            "delta": -0.01721961774251715,
+            "lower": -0.060010812759055676,
+            "repairs": 74,
+            "harms": 76,
+            "flips": 150
+          },
+          "vsFIRST": {
+            "delta": -0.07792402933044837,
+            "lower": -0.13467987804878048,
+            "repairs": 69,
+            "harms": 96,
+            "flips": 165
+          },
+          "vsROT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": -0.03087811034980166,
+            "lower": -0.07415254237288135,
+            "repairs": 53,
+            "harms": 62,
+            "flips": 115
+          }
+        },
+        {
+          "name": "REVERSE-PREFIX",
+          "ba": 0.5186620988099531,
+          "vsLAST": {
+            "delta": 0.028714388748647665,
+            "lower": -0.022747747747747737,
+            "repairs": 103,
+            "harms": 95,
+            "flips": 198
+          },
+          "vsMASK": {
+            "delta": 0.013658492607284536,
+            "lower": -0.021209657996146436,
+            "repairs": 41,
+            "harms": 34,
+            "flips": 75
+          },
+          "vsFIRST": {
+            "delta": -0.04704591898064671,
+            "lower": -0.08494109868974636,
+            "repairs": 39,
+            "harms": 57,
+            "flips": 96
+          },
+          "vsROT": {
+            "delta": 0.03087811034980166,
+            "lower": -0.012711606381683102,
+            "repairs": 62,
+            "harms": 53,
+            "flips": 115
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "AGE",
+          "ba": 0.47732600072124054,
+          "vsLAST": {
+            "delta": -0.012621709340064912,
+            "lower": -0.048436832142639066,
+            "repairs": 79,
+            "harms": 83,
+            "flips": 162
+          },
+          "vsMASK": {
+            "delta": -0.027677605481428058,
+            "lower": -0.07091163413002494,
+            "repairs": 97,
+            "harms": 102,
+            "flips": 199
+          },
+          "vsFIRST": {
+            "delta": -0.0883820170693593,
+            "lower": -0.13887877684746996,
+            "repairs": 77,
+            "harms": 107,
+            "flips": 184
+          },
+          "vsROT": {
+            "delta": -0.010457987738910927,
+            "lower": -0.045444966281310215,
+            "repairs": 87,
+            "harms": 90,
+            "flips": 177
+          },
+          "vsREVERSE": {
+            "delta": -0.04133609808871257,
+            "lower": -0.0875,
+            "repairs": 92,
+            "harms": 104,
+            "flips": 196
+          }
+        }
+      ]
+    },
+    {
+      "lo": 2020,
+      "hi": 2022,
+      "n": 731,
+      "train": 2524,
+      "diag": {
+        "trainDistinct": [
+          2,
+          16,
+          6,
+          6,
+          18,
+          36,
+          18,
+          18,
+          30
+        ],
+        "testDistinct": [
+          2,
+          14,
+          6,
+          6,
+          18,
+          36,
+          18,
+          18,
+          30
+        ],
+        "testUnseen": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "orderChanged": 714,
+        "rotChanged": 485,
+        "reverseChanged": 569
+      },
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.573618844975629,
+          "vsLAST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsMASK": {
+            "delta": 0.0046290008601566415,
+            "lower": -0.00501515859967722,
+            "repairs": 24,
+            "harms": 25,
+            "flips": 49
+          },
+          "vsFIRST": {
+            "delta": 0.057272096216819834,
+            "lower": 0.02585532746823069,
+            "repairs": 166,
+            "harms": 129,
+            "flips": 295
+          },
+          "vsROT": {
+            "delta": 0.10439962575640968,
+            "lower": 0.06318565400843881,
+            "repairs": 235,
+            "harms": 164,
+            "flips": 399
+          },
+          "vsREVERSE": {
+            "delta": 0.07368675207871188,
+            "lower": 0.047020123839009276,
+            "repairs": 175,
+            "harms": 106,
+            "flips": 281
+          }
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5299243967585676,
+          "vsLAST": {
+            "delta": -0.04369444821706128,
+            "lower": -0.07870843989769821,
+            "repairs": 99,
+            "harms": 133,
+            "flips": 232
+          },
+          "vsMASK": {
+            "delta": -0.039065447356904634,
+            "lower": -0.07076320525034402,
+            "repairs": 96,
+            "harms": 131,
+            "flips": 227
+          },
+          "vsFIRST": {
+            "delta": 0.013577647999758552,
+            "lower": -0.026070132646762126,
+            "repairs": 170,
+            "harms": 167,
+            "flips": 337
+          },
+          "vsROT": {
+            "delta": 0.060705177539348384,
+            "lower": 0.022442455242966744,
+            "repairs": 204,
+            "harms": 167,
+            "flips": 371
+          },
+          "vsREVERSE": {
+            "delta": 0.029992303861650596,
+            "lower": -0.001819914745437079,
+            "repairs": 159,
+            "harms": 124,
+            "flips": 283
+          }
+        },
+        {
+          "name": "MASK",
+          "ba": 0.5689898441154723,
+          "vsLAST": {
+            "delta": -0.0046290008601566415,
+            "lower": -0.01630664652567976,
+            "repairs": 25,
+            "harms": 24,
+            "flips": 49
+          },
+          "vsMASK": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsFIRST": {
+            "delta": 0.0526430953566632,
+            "lower": 0.022389240506329115,
+            "repairs": 149,
+            "harms": 111,
+            "flips": 260
+          },
+          "vsROT": {
+            "delta": 0.09977062489625303,
+            "lower": 0.0627877820834283,
+            "repairs": 211,
+            "harms": 139,
+            "flips": 350
+          },
+          "vsREVERSE": {
+            "delta": 0.06905775121855523,
+            "lower": 0.04527625152625153,
+            "repairs": 151,
+            "harms": 81,
+            "flips": 232
+          }
+        },
+        {
+          "name": "NEW2",
+          "ba": 0.5413780614785639,
+          "vsLAST": {
+            "delta": -0.03224078349706491,
+            "lower": -0.05784417052345385,
+            "repairs": 58,
+            "harms": 70,
+            "flips": 128
+          },
+          "vsMASK": {
+            "delta": -0.027611782636908264,
+            "lower": -0.05102767450227873,
+            "repairs": 60,
+            "harms": 73,
+            "flips": 133
+          },
+          "vsFIRST": {
+            "delta": 0.02503131271975493,
+            "lower": -0.006385173051839714,
+            "repairs": 165,
+            "harms": 140,
+            "flips": 305
+          },
+          "vsROT": {
+            "delta": 0.07215884225934477,
+            "lower": 0.04038954189270645,
+            "repairs": 166,
+            "harms": 107,
+            "flips": 273
+          },
+          "vsREVERSE": {
+            "delta": 0.04144596858164698,
+            "lower": 0.013726975093323546,
+            "repairs": 210,
+            "harms": 153,
+            "flips": 363
+          }
+        },
+        {
+          "name": "RECENT",
+          "ba": 0.49578598699201715,
+          "vsLAST": {
+            "delta": -0.07783285798361175,
+            "lower": -0.11633368918712826,
+            "repairs": 137,
+            "harms": 189,
+            "flips": 326
+          },
+          "vsMASK": {
+            "delta": -0.07320385712345512,
+            "lower": -0.10760869565217392,
+            "repairs": 112,
+            "harms": 165,
+            "flips": 277
+          },
+          "vsFIRST": {
+            "delta": -0.02056076176679192,
+            "lower": -0.05032672289339716,
+            "repairs": 158,
+            "harms": 173,
+            "flips": 331
+          },
+          "vsROT": {
+            "delta": 0.02656676777279792,
+            "lower": -0.008569175235841903,
+            "repairs": 153,
+            "harms": 134,
+            "flips": 287
+          },
+          "vsREVERSE": {
+            "delta": -0.004146105904899888,
+            "lower": -0.03273657289002557,
+            "repairs": 173,
+            "harms": 156,
+            "flips": 329
+          }
+        },
+        {
+          "name": "FIRST",
+          "ba": 0.516346748758809,
+          "vsLAST": {
+            "delta": -0.057272096216819834,
+            "lower": -0.09262220538082606,
+            "repairs": 129,
+            "harms": 166,
+            "flips": 295
+          },
+          "vsMASK": {
+            "delta": -0.0526430953566632,
+            "lower": -0.08403824521934758,
+            "repairs": 111,
+            "harms": 149,
+            "flips": 260
+          },
+          "vsFIRST": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsROT": {
+            "delta": 0.047127529539589846,
+            "lower": 0.015516825291482525,
+            "repairs": 167,
+            "harms": 133,
+            "flips": 300
+          },
+          "vsREVERSE": {
+            "delta": 0.016414655861892058,
+            "lower": -0.008426667072465532,
+            "repairs": 144,
+            "harms": 112,
+            "flips": 256
+          }
+        },
+        {
+          "name": "ROT",
+          "ba": 0.4692192192192192,
+          "vsLAST": {
+            "delta": -0.10439962575640968,
+            "lower": -0.14529789060029813,
+            "repairs": 164,
+            "harms": 235,
+            "flips": 399
+          },
+          "vsMASK": {
+            "delta": -0.09977062489625303,
+            "lower": -0.13743540051679587,
+            "repairs": 139,
+            "harms": 211,
+            "flips": 350
+          },
+          "vsFIRST": {
+            "delta": -0.047127529539589846,
+            "lower": -0.08268535262206148,
+            "repairs": 133,
+            "harms": 167,
+            "flips": 300
+          },
+          "vsROT": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          },
+          "vsREVERSE": {
+            "delta": -0.03071287367769779,
+            "lower": -0.05840100409805077,
+            "repairs": 124,
+            "harms": 126,
+            "flips": 250
+          }
+        },
+        {
+          "name": "REVERSE-PREFIX",
+          "ba": 0.499932092896917,
+          "vsLAST": {
+            "delta": -0.07368675207871188,
+            "lower": -0.10275194148455842,
+            "repairs": 106,
+            "harms": 175,
+            "flips": 281
+          },
+          "vsMASK": {
+            "delta": -0.06905775121855523,
+            "lower": -0.09320312262227227,
+            "repairs": 81,
+            "harms": 151,
+            "flips": 232
+          },
+          "vsFIRST": {
+            "delta": -0.016414655861892058,
+            "lower": -0.04439452772259346,
+            "repairs": 112,
+            "harms": 144,
+            "flips": 256
+          },
+          "vsROT": {
+            "delta": 0.03071287367769779,
+            "lower": 0.004518275412489309,
+            "repairs": 126,
+            "harms": 124,
+            "flips": 250
+          },
+          "vsREVERSE": {
+            "delta": 0,
+            "lower": 0,
+            "repairs": 0,
+            "harms": 0,
+            "flips": 0
+          }
+        },
+        {
+          "name": "AGE",
+          "ba": 0.4978986524212655,
+          "vsLAST": {
+            "delta": -0.07572019255436341,
+            "lower": -0.12001011565057221,
+            "repairs": 183,
+            "harms": 230,
+            "flips": 413
+          },
+          "vsMASK": {
+            "delta": -0.07109119169420676,
+            "lower": -0.1123244694490113,
+            "repairs": 172,
+            "harms": 220,
+            "flips": 392
+          },
+          "vsFIRST": {
+            "delta": -0.018448096337543574,
+            "lower": -0.06061492752318358,
+            "repairs": 190,
+            "harms": 200,
+            "flips": 390
+          },
+          "vsROT": {
+            "delta": 0.028679433202046266,
+            "lower": -0.012287104622871046,
+            "repairs": 203,
+            "harms": 179,
+            "flips": 382
+          },
+          "vsREVERSE": {
+            "delta": -0.0020334404756515434,
+            "lower": -0.035870772185708694,
+            "repairs": 210,
+            "harms": 188,
+            "flips": 398
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -5068,3 +5068,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Volume conditionné à l'heure UTC H1
 
 - [24 scores](../results/experiments/20261229_h1_clock_conditioned_volume/REPORT.md), 4/4 BA reprises, 20 nouveaux, 201 fixtures, 16 SHA, deux replays. LOCAL varie du global 163/99 origines mais LOCAL/RAW/CLOCK/LAG/phase exactement LAST ; CLOCK-LOCAL 53,549/55,711 vs LAST54,954/57,019, 65R78D/70R85D, bornes−2,695/−2,629. CLOCK-RAW57,088 récent, borne−0,392. **579 lots, 29 562 évaluations (200 H1,379 autres), 4 601 rapports lus, 3 773 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Pile des dernières transitions J1
+
+- [54 scores](../results/experiments/20261229_d1_transition_recency_stack/REPORT.md), 12/12 BA reprises, 42 nouveaux, 65 536 mots/116 préfixes/deux replays. 28 codes RECENT réalisables, 18 observés TRAIN ; récent ordre différent FIRST714/731, ROT485/731. RECENT49,579 vs LAST57,362 (137R189D, borne−11,633), MASK56,899. FIRST2019 56,571 vs48,995 borne+1,900, puis51,635 récent borne−9,262. Aucune promotion. **580 lots, 29 616 évaluations (200 H1,380 autres), 4 601 rapports lus, 3 773 restant.** Réserve fermée.
