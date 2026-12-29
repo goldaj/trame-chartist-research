@@ -4634,3 +4634,5 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Déplacement des bornes horaires
 
 - [20 évaluations](../results/experiments/20261229_h1_boundary_displacement/REPORT.md), deux replays, 16 SHA,376 préfixes,4323 TRAIN,4416 inutilisées,1443+1443 DEV. RELATION exact LAST55,099/56,902 ; DOMINANCE=AGREE par relabel bijectif. GAPREL55,691 vs55,099 borne−1,510 puis54,026 vs56,902 borne−5,062. Masques ~32–33 % mais trois/zéro changements pour désaccord ; aucun gain robuste. **492 lots,20 926 évaluations (175 H1,317 autres),3 821 rapports lus,4 553 restant.** Réserve fermée.
+
+- [Lecture historique 091](../research/glass_ceiling/historical_report_inventory_20261228/batch_091.md) : 20/20 SHA et tailles ; 3 841 rapports lus, 4 533 restant. Deux bras ZEC plafond H1 59,101 %, J1 56,063 % même oracle ; inversion post hoc non validée. Adjudications 21→57 événements TRAIN, 50,453 % sous TWIN54,521 ; couverture calendaire ≠ annonces. AAR semaine53, ACM hebdomadaire, BRI périmètres et vintages ; support fenêtre amplifie trous, anciens rapports Binance seulement. **492 lots,20 926 évaluations.** Aucun fit, réserve fermée.
