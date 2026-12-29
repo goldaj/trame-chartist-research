@@ -5272,3 +5272,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Transport H1 des excursions ordonnées
 
 - [20 scores](../results/experiments/20261229_h1_ordered_excursion_extrema/REPORT.md),4/4 BA parent,16 SHA/19 683 fixtures/364 préfixes/deux replays exacts. E, NET, AGE, E-LAG7, E-REVERSE, E-ABS exact LAST54,954/57,019 sur 2670 origines malgré102/111 états E vsNET,953/945 ROT. E+NET54,839/57,258 (4R6D/7R4D,b−.471/−.142). Aucun transport ni 60%. **616 lots,34 890 évaluations (210 H1,406 autres),4 881 rapports lus,3 493 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 144
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_144.md),20/20 SHA et tailles ; 4 901 lus,3 473 restant. 198/368 premières compressions non persistantes ; 46,78 % d'émissions dictionnaire après dernière lettre ; seuil synthétique 20/80 exige couverture≥1/3 même détecteur parfait ; quotient sept états et contrôles K_TT/K_ST, délais et omission distincts, cumul de lacune disponible à réouverture seulement. Macro : erreur commune 10 ans non indépendante, composition et mouvement interne séparés. **616 lots,34 890 évaluations inchangés.** Réserve fermée.
