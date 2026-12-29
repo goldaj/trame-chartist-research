@@ -5092,3 +5092,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 131
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_131.md), 20/20 SHA et tailles ; 4 641 lus, 3 733 restant. Taux6 dimensions/9 champs, 248 éditions vs8610 heures ; SCE 59 éditions/36 et41 blocs, plateau301 jours ; contingence SOFR NA, queue seule26/45, changement exposition USO et horloge SEP. **583 lots, 29 980 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Veto en ombre des corrections activées multi-actifs
+
+- [280 scores +8 oracles](../results/experiments/20261229_world_shadow_switch_veto/REPORT.md),224/224 BA et8/8 oracles parent repris,56 nouveaux,3714 fixtures/184 préfixes/16 SHA/deux replays. BTC récent nominal58,891 (27R16D) ; TWO58,765 retire3R2D, borne+.081 vsLAST mais−.639 vsnominal et −.903 vsPEER. Les six bras erreur retirent max5 dommages, jamais sans perdre de bonnes réparations. Contrôle GOOD retire16R11D. XRP2019 TWO +.496 pp vsnominal mais−2,680 vsLAST. Aucun transport. **584 lots, 30 268 évaluations (201 H1,383 autres),4 641 rapports lus,3 733 restant.** Réserve fermée.
