@@ -4686,3 +4686,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Retour aux niveaux de référence J1
 
 - [60 évaluations](../results/experiments/20261229_d1_walk_return_occupation/REPORT.md), deux replays, 256 mots,117 préfixes. RETURN-COUNT2015 59,014 vsLAST44,059 bornes+8,964/+1,878/+2,992 vs LAST/COUNT8/REV ; 2016/2018 perd vsCOUNT. END-VISITS2019 56,557 vs48,995 trois bornes positives, récent52,863 vs57,362 borne−8,244. BALANCE=REV exact ; route209/731,32 flips,56,265 sousLAST. Aucun transport. **503 lots,21 868 évaluations (177 H1,326 autres),3 901 rapports lus,4 473 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Routeur de preuve sur désaccords H1
+
+- [22 évaluations](../results/experiments/20261229_h1_disagreement_evidence_gate/REPORT.md), deux replays,16 SHA,376 préfixes,10 fixtures,48 invariances. CLOSELOCATION exact LAST, COUNT8 six/quatre différences seulement. Sept bras CUSUM zéro activation, exact LAST55,099/56,902 %. ROLL90 actif373/21 mais seulement1/1 flip (1R0D puis0R1D),55,171/56,834, aucune borne strictement positive vs témoins. Déficit de diversité plutôt que de routeur. **504 lots,21 890 évaluations (178 H1,326 autres),3 901 rapports lus,4 473 restant.** Réserve fermée.
