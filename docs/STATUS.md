@@ -5004,3 +5004,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Episodes de runs horaires et masses par classe
 
 - [40 scores](../results/experiments/20261229_h1_run_episode_mass/REPORT.md),16 SHA,4 179 fixtures/364 préfixes/deux replays. 4 215 TRAIN/2 380 épisodes (1 107 répétés). EPISODE=LAST pour toutes les décisions cinq familles/deux fenêtres. FULL-NORMALIZED et ROT-NORMALIZED mêmes décisions, une dégradation seule vsLAST première, aucune seconde. SHRINK ≈ORIGIN, effet intra-classe. FULL-EPISODE vsFULL-ORIGIN +.472/+.678 pp bornes−.660/−.303 ; pas de gain sur LAST. **567 lots,28 712 évaluations (195 H1,372 autres),4 521 rapports lus,3 853 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Age de contact à table identique
+
+- [42 scores](../results/experiments/20261229_d1_shared_barrier_age/REPORT.md),65 536 fixtures/116 préfixes/deux replays. 22 codes TRAIN distincts,7 TEST, changement de fit à lecture ANY identique déplace259 décisions, UNIQUE253 ; contenu à table fixe7/1/1. 2017 10 codes TRAIN et140 décisions fit seul. SHARED-ANY récent50,969 vsLAST57,362, borne−9,350 pp. Effet de fit isolé, aucun gain. **568 lots,28 754 évaluations (195 H1,373 autres),4 521 rapports lus,3 853 restant.** Réserve fermée.
