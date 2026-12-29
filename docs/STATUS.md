@@ -5304,3 +5304,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Rang de durée des excursions des pairs
 
 - [152 scores](../results/experiments/20261229_world_peer_excursion_duration_rank/REPORT.md),104/104 BA parent et48 nouveaux,16 SHA/25 815 fixtures/188 préfixes/deux reprises exactes. BTC DURATION57,016 vsLAST57,362 (50R59D, b−3,339), TIME58,205 et BODY59,335 supérieurs ; 2019 51,004. Codes DURATION/TIME63/731, SHORT/ROT/LAG146/149/159,37 occurrences hors TRAIN. DUR-LAG58,027 b−1,743 ; aucune borne nouvelle positive vsLAST (0/48). **620 lots,35 742 évaluations (210 H1,410 autres),4 961 rapports historiques lus,3 413 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 148
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_148.md), 20/20 SHA et tailles ; 4 981 lus, 3 393 restant. Balise externe 1,89 % d'écarts versus2,32 % sans reset ; ancre 60,03 % couverture conditionnelle 2021 et non BA, médiane36 min ; 64/224 et208/224 clôtures certaines identiques à budget de pile voisin/éloigné. Fenêtres communes annulées, fin seule sous-estime302/441 ; trois axes 0/2970 collisions contre témoin complet, 2172 fractures triples disparaissent après convexification ; macro révision ≠ nouvelle variation. **620 lots,35 742 évaluations inchangés.** Réserve fermée.
