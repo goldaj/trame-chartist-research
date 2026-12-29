@@ -5016,3 +5016,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 126
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_126.md) ; 20/20 SHA et tailles, 4 541 rapports lus, 3 833 restant. Pseudo-réplication des cibles, alias télescopique OHLC, bornes différentielles sous cibles inconnues, Brier vs décisions, momentum local non transporté. **569 lots, 28 788 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Suppression jour/mois TRAIN du décodeur J1
+
+- [102 scores](../results/experiments/20261229_d1_leave_month_barrier_stability/REPORT.md), 30 reprises, 72 nouveaux ; 65 536 mots +18 refits/116 préfixes/deux replays. 24/24 familles×fenêtres cellule MONTH incluse dans DAY sur cellules vues. ANY-MONTH récent52,026 vsRAW46,864 (borne +2,433 pp), LAST57,362 (borne −8,557). SHARED même agrégat, pas de transport. **570 lots, 28 890 évaluations (196 H1, 374 autres), 4 541 rapports lus, 3 833 restant.** Réserve fermée.
