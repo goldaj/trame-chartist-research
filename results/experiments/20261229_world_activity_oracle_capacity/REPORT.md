@@ -55,3 +55,18 @@ La BA plafonnée vaut BA(LAST) + ½(R0/N0 + R1/N1), où R0/R1 sont les erreurs d
 - Le résultat historique H1 concernant les minutes effectivement actives n'est donc ni confirmé ni infirmé par ce proxy J1. Rechercher une source indépendante de réparations de classe 0, et comparer sur même support et mêmes origines, pas choisir les têtes d'après ces erreurs observées. Aucune promotion, aucun score de prévision à 60 % confirmé.
 
 Détails des effectifs, erreurs non réparables et contrôles décalés dans [metrics.json](metrics.json).
+
+### Contrôle complémentaire : concentration des réparations parmi les erreurs de chaque classe
+
+Les plafonds précédents pondèrent les réparations par le nombre total de cas de chaque classe dans la fenêtre. Une autre question est la proportion d'erreurs de LAST réparables *dans chaque régime*, moyenne non pondérée des deux proportions par classe. Vérifiée directement à partir des agrégats du même JSON (pas de nouvelle exécution ou sélection).
+
+| BTC | Régime | R0 / erreurs0 | R1 / erreurs1 | Moyenne des deux taux |
+|---|---|---:|---:|---:|
+| 2019 | Actif | 12/32 | 35/45 | 57,64 % |
+| 2019 | Inactif | 29/52 | 37/50 | 64,88 % |
+| 2019 | Retard 7 j | 19/42 | 43/45 | 70,40 % |
+| 2020–21 | Actif | 26/54 | 73/91 | 64,18 % |
+| 2020–21 | Inactif | 40/71 | 66/99 | 61,50 % |
+| 2020–21 | Retard 7 j | 33/63 | 86/86 | 76,19 % |
+
+Le proxy actif présente donc une concentration conditionnelle légèrement supérieure à l'inactif sur la fenêtre récente, malgré une contribution à la BA globale plus basse (70,437 % contre 71,659 % avec repli LAST). Elle ne se transporte pas en 2019, demeure inférieure au témoin retardé dans les deux fenêtres et ne bénéficie pas à la classe non-haussière : 48,15 % contre 56,34 % récemment, 37,50 % contre 55,77 % en 2019. Conserver les deux dénominateurs et classer ce constat comme diagnostic oracle, non capacité de routage causal validée. Pas de nouveau score prédictif ni changement du verdict.
