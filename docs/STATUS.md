@@ -5196,3 +5196,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Garde à deux moitiés de désaccord CAL J1
 
 - [294 scores +48 plafonds](../results/experiments/20261229_d1_cal_disagreement_split_guard/REPORT.md),54/54 BA et48/48 oracles parent exacts,8 207 fixtures/116 préfixes/deux replays exacts. CHRON actif25/48, POOL36, MATCH28 ; 2 048 décisions différentes de POOL (17 paires),1 626 de MATCH (15). Aucune borne positive de CHRON contre tous LAST/donneur/POOL/MATCH. Récent RANGE CHRON=LAST57,362 vsPOOL/MATCH53,278 (173 choix supprimés,b+1,540 pp), LAG7 CHRON=POOL=MATCH53,885, b−5,831 vsLAST. Stabilité améliore parfois un sélecteur mauvais, sans réparation additionnelle robuste. **602 lots,32 878 évaluations (205 H1,397 autres),4 781 rapports lus,3 593 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Garde à deux moitiés de désaccord CAL H1
+
+- [98 scores +16 plafonds](../results/experiments/20261229_h1_cal_disagreement_split_guard/REPORT.md),18/18 BA et16/16 oracles parent exacts,16 SHA/8 447 fixtures/364 préfixes/deux replays exacts. CHRON actif2/16, POOL4, MATCH0 ;370 choix changés vs POOL,62 vs MATCH. BODY55,162/56,973 vsLAST54,954/57,019 (15R11D/18R18D,b−.394/−.775 pp). CLOSELOC POOL récent58,071 (65R53D,b+.00449 pp vsLAST mais−.052 vsDONOR), premier54,263 b−2,097 ; CHRON=LAST. Aucun transport/60%. **603 lots,32 992 évaluations (206 H1,397 autres),4 781 rapports lus,3 593 restant.** Réserve fermée.
