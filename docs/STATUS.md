@@ -5308,3 +5308,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 148
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_148.md), 20/20 SHA et tailles ; 4 981 lus, 3 393 restant. Balise externe 1,89 % d'écarts versus2,32 % sans reset ; ancre 60,03 % couverture conditionnelle 2021 et non BA, médiane36 min ; 64/224 et208/224 clôtures certaines identiques à budget de pile voisin/éloigné. Fenêtres communes annulées, fin seule sous-estime302/441 ; trois axes 0/2970 collisions contre témoin complet, 2172 fractures triples disparaissent après convexification ; macro révision ≠ nouvelle variation. **620 lots,35 742 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Transport H1 du certificat TRAIN
+
+- [164 scores](../results/experiments/20261229_h1_train_label_swap_certificate/REPORT.md),20/20 BA parent exactes,16 SHA/19 683 et4 704 fixtures/364 préfixes/deux reprises exactes. 32/36 CERT=LAST,30/36=donneur,4 actifs ; E+NET B1 54,839/57,258 (4R6D/7R4D,b−0,471/−0,142), B2=LAST supprime10/11 choix. COUNT8 CERT0/4 et0/2 interventions, témoins SUPPORT/LAG/INVERSE reproduisent4R0D (six comparaisons redondantes). 0/36 bornes positives LAST ; pas de transport. **621 lots,35 906 évaluations (211 H1,410 autres),4 981 rapports historiques lus,3 393 restant.** Réserve fermée.
