@@ -4850,3 +4850,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Filtrage par marge du masque OHLCV J1
 
 - [48 prédictifs et 18 oracles](../results/experiments/20261229_d1_ohlcv_mask_margin_rank/REPORT.md), deux replays,117 fixtures/116 préfixes. 2020–21 MARGIN exact GATE2 56,464 vsLAST57,362 (30R43D, borne−2,983), CAL garde100 % pour classe1. Retard57,206 (9R12D), seuil contraire57,687 sur4 bascules borne−0,092, pas promotion. 4/6 fenêtres MARGIN=GATE2. **536 lots,26 782 évaluations (186 H1,350 autres),4 221 rapports lus,4 153 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Regret local des experts H1
+
+- [18 scores](../results/experiments/20261229_h1_local_expert_regret/REPORT.md), deux replays,16 SHA,95 fixtures/364 préfixes. REGRET24 52,705/53,619 contre LAST54,954/57,019 ; REGRET168 54,479/56,961, bornes−2,647/−1,483,113R124D/90R93D. CAL ne retient aucune fenêtre, FIXED=LAST, routeur zéro bascule. **537 lots,26 800 évaluations (187 H1,350 autres),4 221 rapports lus,4 153 restant.** Réserve fermée.
