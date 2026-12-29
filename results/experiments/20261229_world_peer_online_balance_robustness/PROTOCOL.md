@@ -1,0 +1,11 @@
+# Protocole avant score — robustesse de l'équilibrage préquentiel des pairs
+
+Le bras EXACT-ONLINE-BAL du [lot précédent](../20261229_world_peer_online_class_balance/REPORT.md) a obtenu 58,891 % vs LAST 57,362 en 2020/21, positif contre LAST mais pas contre EXACT-RAW/PEER ni en 2019. Hypothèse : si l'information de réparation est stable, perdre certains retours de vérité résolus ne devrait pas faire disparaître son écart ; sinon on isole une sensibilité de frontière. Ne pas optimiser le retard.
+
+Mêmes 16 archives Bitstamp BTC/ETH/XRP/LTC USD, empreintes et 184 contrôles de préfixe, aucune acquisition nouvelle, mêmes données 2018–21. TRAIN avant juillet 2018, CAL juillet–décembre 2018, fenêtres 2019 et 2020–21. Même base et donneur gelés, signature exact LAST × compteur des trois pairs, minimum 12 désaccords, inférence du gain équilibré par produits croisés. Tous les cas gardés, repli LAST. Aucun seuil modifié.
+
+Les 14 bras précédents rejoués. Six nouvelles perturbations de EXACT-ONLINE-BAL, annoncées avant scores :
+- DELAY1/7/30 : dates TEST reçoivent leur réponse respectivement 1/7/30 jours plus tard que le retour nominal ; classe et mémoire conditionnelle sont mises à jour ensemble. CAL intégralement résolue comme au départ du parent ; perturbation des nouvelles réponses uniquement.
+- CAL-EARLY/ CAL-LATE : conserver seulement la première / seconde moitié chronologique de CAL (coupe floor(n/2)) pour les effectifs de classe **et** les cellules ; même début TEST, aucune autre date remplacée, retour immédiat ensuite.
+- CLASS-DELAY7 : mémoire de désaccord actualisée nominalement, mais effectifs globaux de classe retardés de sept jours, contrôle d'attribution ; les deux horloges restent causales. Aucun recours aux étiquettes futures. 
+Mesurer BA, corrections, dégradations, bascules face à EXACT-ONLINE-BAL et autres témoins, support et histogramme agrégé des changements. 160 scores (112 replays, 48 nouveaux), 8 oracles déjà connus (diagnostics, pas de nouveau choix). Bootstrap apparié circulaire 30 jours/1000 tirages, graine du parent `20261229+g*2+j`. Deux replays exacts. Contrôles de mutation d'étiquette future pour chaque retard, exclusion de moitié CAL explicitement testée, parité avec version nominale. Budget un fil CPU, ≤60 s par calcul. TWIN gelé descriptif seulement, pas de promotion ni réserve 2022–26.
