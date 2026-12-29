@@ -5292,3 +5292,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 146
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_146.md),20/20 SHA et tailles ; 4 941 lus,3 433 restant. 697/2187 frontières Lyndon rétractables ; témoin triplets seulement12/6561 boucles modifiables ; alias double cycle net/premier sens nécessaire ≤7 lettres, joint Pareto intégral records+bit exact ; 426/486 cycles masqués discordent du complet. Censure, rang, excès, instant de publication distincts, absorption synthétique Pareto limite même horizon infini. **618 lots,35 098 évaluations inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Certificat de robustesse des labels TRAIN J1
+
+- [492 scores](../results/experiments/20261229_d1_train_label_swap_certificate/REPORT.md),60/60 BA fixes exacts,19 683+4 704 fixtures/116 préfixes/deux replays exacts. 78/108 CERT exact donneur,30 actifs,18 bornes LAST positives anciennes,0/108 vs cinq témoins. E-LAG7 récent CERT53,237 vs48,445 (123R71D,b+1,932 donneur) mais LAST57,362 b−7,109 ; réparations de classe1 uniquement vs donneur. 224 actifs vs418 SUPPORT et312 LAG. E-ROT51,257 b+1,510 donneur mais−8,923 LAST. E-ABS2019 stable mais récent49,368. Aucun transport/60%. **619 lots,35 590 évaluations (210 H1,409 autres),4 941 rapports lus,3 433 restant.** Réserve fermée.
