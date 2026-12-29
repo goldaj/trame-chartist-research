@@ -5036,3 +5036,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Ensemble de codes sous variation de largeur H1
 
 - [24 scores](../results/experiments/20261229_h1_barrier_threshold_set/REPORT.md),4 replays/20 nouveaux,16 SHA,6 562 fixtures/364 préfixes/deux replays. 30 codes intérieurs omis et2 fausses unanimités REAL (ROT36/4), END et ALL même score. REAL-SHARED-NOM récent57,253 vsLAST57,019 (6R3D,borne−.079), ROT57,251 (5R2D,borne−.002). Pas de gain robuste. **573 lots, 29 106 évaluations (197 H1,376 autres),4 561 rapports lus,3 813 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Relecture historique 128
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_128.md) : 20/20 SHA et tailles ; 4 581 rapports lus, 3 793 restant. Premier paquet ≠ premier échange, alias Cboe/FRED, périmètre Baker Hughes, sélection multiple et bornes de cibles manquantes. **573 lots, 29 106 évaluations inchangés.** Réserve fermée.
