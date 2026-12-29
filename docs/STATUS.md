@@ -4902,3 +4902,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Mémoire locale vs coupure conjointe J1
 
 - [72 scores + 6 oracles](../results/experiments/20261229_d1_local_vs_joint_memory/REPORT.md), 1 297 fixtures, 116 préfixes, deux replays. 2020–21 : 182 centres et 374 âges différents sur731, 1 463/1 286 frontières intra-fenêtre,1 835/2 572 resets d'axes ; LAST-LOCAL-CENTER52,616 vsLAST57,362 (130R167D, borne−8,781), JOINT53,997, ROT48,163. En 2019 +1,029 pp borne−5,005, pas de transport. **546 lots,27 386 évaluations (189 H1,357 autres),4 341 rapports lus,4 033 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Chaînes de Pareto H1
+
+- [24 scores + 6 oracles](../results/experiments/20261229_h1_pareto_triplets/REPORT.md),16 SHA,6 562 fixtures/364 préfixes, deux replays. 22/571 groupes exacts paires ont des triplets distincts,604/599 fenêtres actives. LAST-FULL54,384/54,217 vsLAST54,954/57,019 (119R124D/88R125D, bornes−2,427/−4,677). FULL vsMP +1,366/+.315 mais bornes−.611/−1,910 ; contrôle LAST-MP supérieur dans les deux fenêtres. **547 lots,27 416 évaluations (190 H1,357 autres),4 341 rapports lus,4 033 restant.** Réserve fermée.
