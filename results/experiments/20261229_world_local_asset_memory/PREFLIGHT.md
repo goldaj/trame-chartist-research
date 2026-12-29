@@ -1,0 +1,5 @@
+# Précontrôle : contre-exemple à une hypothèse de fixture
+
+Première exécution arrêtée par assertion avant tout ajustement ou score : l'âge local n'est **pas** toujours supérieur ou égal à l'âge conjoint. Contre-exemple à trois instants : quatre intervalles initialement [0,0] ; au deuxième instant, actif A [2,2], B [0,1], C et D [0,0] ; au troisième, A [2,2], B [1,1], C et D [0,0]. A force une réinitialisation conjointe au deuxième instant ; B conserve [0,0] en local, mais [0,1] en conjoint. À l'instant suivant, B doit se réinitialiser localement tandis que la mémoire conjointe garde B pendant deux instants. Ainsi l'âge local peut être plus petit. C'est un effet de déphasage des ruptures, pas une erreur de calcul.
+
+Remplacer l'assertion générale fausse par un compteur descriptif d'âges locaux plus petits, et ajouter la fixture ci-dessus. Les autres contrôles restent identiques : la relation est vraie à deux instants seulement. Aucun changement de source, de modèle, d'alphabet, de bras ni de seuil ; le protocole original est conservé. Pas encore de score.
