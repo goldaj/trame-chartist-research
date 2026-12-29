@@ -5404,3 +5404,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Routage en ligne des experts J1
 
 - [270 scores/rejeux](../results/experiments/20261229_d1_online_balanced_expert_regret/REPORT.md),222/222 BA parent,48 nouveaux,26 825 fixtures/116 préfixes/504 contrôles causaux/deux reprises. 25–27 signatures TRAIN/CAL dédoublonnées. Récent LAST57,362, vote égal56,173, CAL figé56,942, EWA immédiat56,532/56,835 ; EWA-97 retard7 57,432 (12R4D classe0/6R15D classe1,b−1,800,abs54,660), WIN-97 54,766.9/48 bornes positives LAST anciennes,0 vsLAST+COUNT,0 score≥60. Retour du vrai token seul n'est pas suffisant pour sélectionner les réparations. **635 lots,38 405 évaluations (215 H1,420 autres),5 121 rapports lus,3 253 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Transport H1 du routage en ligne
+
+- [86 scores/rejeux](../results/experiments/20261229_h1_online_balanced_expert_regret/REPORT.md),70/70 BA parent exactes,16 nouvelles,16 SHA/26 825 fixtures/364 préfixes/132 contrôles causaux/deux reprises. 19 signatures TRAIN/CAL. EQUAL et les quatre EWA = LAST (54,954/57,019, zéro vote différent sur2 670). CAL-BEST récent57,164 b−0,531 ; WIN-97 récent57,123 (4R44D classe0/43R3D classe1,b−0,976), retard57,148 (3R53D/54R4D,b−1,069), première fenêtre53,479/54,022.0/16 b positives LAST,0 nominal≥60. **636 lots,38 491 évaluations (216 H1,420 autres),5 121 rapports lus,3 253 restant.** Réserve fermée.
