@@ -4956,3 +4956,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Ordre du volume dans une séquence complète J1
 
 - [54 scores + 6 oracles](../results/experiments/20261229_d1_completed_run_volume_order/REPORT.md),4 178 fixtures/116 préfixes, deux replays. 727 runs complets/731,316 longueur≥2,186 ordres changés à durée et sac préservés. LAST-FULL46,388 vsLAST57,362 (168R237D,b.−15,044), ROT46,922, LEN-BAG47,182. 2015 gain vs LAST mais rotation/COUNT meilleurs ; 2019 même BA FULL/ROT malgré divergences R/D. Oracle76,323 non prédictif. **557 lots,28 090 évaluations (193 H1,364 autres),4 441 rapports lus,3 933 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Pondération égale des épisodes de runs J1
+
+- [72 scores (24 replays)](../results/experiments/20261229_d1_completed_run_episode_weight/REPORT.md),4 179 fixtures/116 préfixes/deux replays. 2 521 origines TRAIN /1 270 épisodes,633 répétés. FULL-EPISODE57,316 vsFULL-ORIGIN46,388 (+10,927 pp,b.+6,730) mais LAST57,362 (8R hausse/7D non-hausse,b.−.636). COUNT/LEN-BAG-EPISODE exactement LAST ; 2015/16/17/19 LAST-EPISODE inverse toutes les décisions, pas transport. Masse totale lissage modifiée, témoin futur séparé. **558 lots,28 162 évaluations (193 H1,365 autres),4 441 rapports lus,3 933 restant.** Réserve fermée.
