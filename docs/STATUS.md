@@ -4702,3 +4702,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Vote directionnel par rang de volume J1
 
 - [60 évaluations](../results/experiments/20261229_d1_volume_rank_vote/REPORT.md), deux replays,768 fixtures,117 préfixes. 217/731 divergences code réel/réversé,339 extrema opposés. VOTE récent47,951 vsLAST57,362 (180R243D borne−13,785 pp), REVERSED2017 56,814 positif vsLAST/COUNT mais récent50,363 ; MAX54,263, JOINT53,341, ROUTER339 actifs/178 flips 52,251. Pas de transport ; ordre volume distinct mais attribution non stable. **506 lots,22 016 évaluations (178 H1,328 autres),3 941 rapports lus,4 433 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Pooling des identités de réception monde
+
+- [480 évaluations](../results/experiments/20261229_world_reception_identity_pooling/REPORT.md), 288/288 parité et192 nouvelles, 16 SHA,564 préfixes, deux replays. 50/192 exact parent,12/192 enfant ; aucune borne positive contre tous. BTC FRESH-ID-POOL16 hebdo53,927 vs enfant48,592 borne+2,459 mais vsLAST57,362−5,930 ; 53/731 signatures sans support. XRP CARRY-POOL4 décalé2019 61,961 (borne−0,864 vsCARRY) puis53,216 (−6,070 vsLAST), retard synthétique. LTC FULL-POOL4 54,887 sousFULL-ID59,084, récent53,762 sousCOUNT. Aucun transport. **507 lots,22 496 évaluations (178 H1,329 autres),3 941 rapports lus,4 433 restant.** Réserve fermée.
