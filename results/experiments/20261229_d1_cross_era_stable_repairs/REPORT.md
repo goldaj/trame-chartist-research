@@ -46,3 +46,7 @@
 5/36 b positives contre LAST (dont 3/24 réels) ; 0/36 contre LAST et COUNT ; 0/36 BA nominales ≥60 %, 0/36 bornes absolues ≥60 %. Aucune indépendance supposée entre les quinze têtes. Les b vs décalage sont appariées à l'ANY de la même partition, pas un placebo de quorum égal ; ne pas leur donner une interprétation causale. En 2020–21, ERA3-QUORUM3 intervient seulement 41 fois (12R/7D classe 0, 5R/17D classe 1), BA 56,605 % contre LAST 57,362 %, borne comparative −2,099 points, contre COUNT +0,340 mais insuffisant ; ERA2-ANY 46,625 %, 568 interventions ; le quorum restreint les erreurs, sans procurer les bonnes corrections de façon prospective. Les décalages donnent une quasi-inversion de LAST dans la fenêtre récente (731/730 interventions), non preuve d'un signal stable. 2015 certains bras positifs vs LAST mais tous sous COUNT ; les critères ne se transportent pas. Le mécanisme de réparation conditionnel sur plusieurs époques n'ouvre pas le plafond. Prochain axe : chercher une source indépendante de sélectivité minoritaire plutôt que raffiner le quorum des mêmes têtes.
 
 [Code](run.js) · [Mesures agrégées](metrics.json). Aucun retour brut ou décision individuelle publié.
+
+## Contrôle de sémantique complémentaire
+
+[L'audit exact de LAST](../20261229_d1_last_semantics_audit/REPORT.md) confirme que la tête ajustée inverse le signe brut en 2018 et 2020–21 (1 096/2 557 cibles), ce qui explique pourquoi la version invalide n'était pas un ensemble d'interventions du même modèle. Aucune valeur du présent résultat corrigé n'est modifiée.

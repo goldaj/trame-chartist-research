@@ -5492,3 +5492,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Relecture historique 162
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_162.md), 20/20 SHA et tailles ; 5 261 lus, 3 113 restant. Oracle quota J1 seul sens 57,359 %, sens inverse 60,421; manque ≥52 réparations parfaites. Union H1 56,596 plafond menu. Recross 96,5 % hausse oracle expliquée par placebo. Numéraire/horloges : 18 168 classements possibles par paires mais non conjointement ; unités ETH expliquent 36/36 divergences. Quota égal n'implique pas mêmes dates ; 139/764 désaccords exclusifs. **648 lots,42 635 évaluations/rejeux inchangés.** Réserve fermée.
+
+### 29 décembre 2026 · Audit LAST brut/ajusté
+
+- [Contrôle exact](../results/experiments/20261229_d1_last_semantics_audit/REPORT.md), deux replays identiques/122 500 tableaux/116 préfixes ; LAST ajuste le sens via signe d'un produit croisé, inversion complète en 2018 et 2020–21 (1 096/2 557 décisions MONITOR). Récent BA brute42,638 vs ajustée57,362 avec marge TRAIN0,531 pt sur50. Ne pas confondre persistance brute et modèle appris ni prendre une inversion totale pour information nouvelle. Audit sans score ni lot ajouté. **648 lots,42 635 évaluations/rejeux,5 261 rapports historiques relus,3 113 restant.** Réserve fermée.
