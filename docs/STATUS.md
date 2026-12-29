@@ -4600,3 +4600,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Routeur additif H1 et experts redondants
 
 - [30 évaluations](../results/experiments/20261229_h1_additive_expert_repair/REPORT.md), deux replays,16 SHA,376 préfixes; 4 groupes (1/4/1/1). BITS/GROUP/PROB reproduisent LAST55,099/56,902, zéro changement sur 2 886 origines par bras. Aucun gain vsCOUNT (bornes−0,630/−0,071). Réduction des doublons sans gain de direction. **485 lots,20 342 évaluations (173 H1,312 autres),3 761 rapports lus,4 613 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Magnitude ordinale J1
+
+- [60 évaluations](../results/experiments/20261229_d1_magnitude_ordinal_grammar/REPORT.md), deux replays, huit grammaires enrichies (rangs d'amplitude relative, âge/signe des extrêmes, balance, récence et série). DOMINANT-LAG 2017 54,923 vs LAST46,597 (130R92H borne+2,969), vsCOUNT borne+.549 ; 2018 51,194 vs55,632, récent51,276 vs57,362 borne−10,483. ABS-RANK récent56,175 vsLAST borne−3,496, vsCOUNT+.166. Gain local non transporté. **486 lots,20 402 évaluations (173 H1,313 autres),3 761 rapports lus,4 613 restant.** Réserve fermée.
