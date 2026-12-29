@@ -5260,3 +5260,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 29 décembre 2026 · Triangle des corps J1
 
 - [102 scores](../results/experiments/20261229_d1_body_interval_triangle_grammar/REPORT.md),54/54 BA parent exactes,25 137 fixtures/116 préfixes/deux replays exacts. BTRI2019 54,490 vsLAST48,995 (99R83D,b+.909) vsTRI47,920 b+3,237 mais−.372 COUNT ; récent56,942 vsLAST57,362 (76R85D,b−4,118),374 codes BTRI/TRI différents et155 BPAIR/PAIR,22 codes TRAIN,18 test,0 inconnu récent. BSWAP/BLEGAL exact BTRI, BCENTER=LAST, MASK récent55,900. Aucun transport/60%. **613 lots,34 696 évaluations (209 H1,404 autres),4 881 rapports lus,3 493 restant.** Réserve fermée.
+
+### 29 décembre 2026 · Consensus des huit triangles mixtes J1
+
+- [102 scores +12 plafonds](../results/experiments/20261229_d1_mixed_body_range_consensus/REPORT.md),24/24 BA parent exactes,9 517 fixtures/116 préfixes/deux replays exacts. M1012019 56,321 vsLAST48,995 (99R74D,b+1,891) vsCOUNT +1,100 mais−1,459 BODY, récent54,846 b−6,358. Récent 8 sorties distinctes,498 origines opposées,21 unanimes, MAJ57,380 (35R37D,b−2,204), CALCOUNT55,505 b−4,169, LAG52,621, GLOBAL48,983. Oracle union2019 98,404 et récent87,433 non prédictif, aucun transport. **614 lots,34 810 évaluations (209 H1,405 autres),4 881 rapports lus,3 493 restant.** Réserve fermée.
