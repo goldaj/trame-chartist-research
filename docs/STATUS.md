@@ -5588,3 +5588,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Mémoire causale des erreurs J1
 
 - [366 scores/rejeux](../results/experiments/20261230_d1_baseline_error_memory/REPORT.md),312/312 BA parent,54 nouveaux ;136 fixtures/756 préfixes causaux avec mutation du label courant/deux reprises. ERR3 récent55,425 contre LAST57,362 (51R67D,b−4,497),731/731 supportées,326 codes distincts du retard, b+.746 retard mais négatif LAST/COUNT. ERR7 49,872,ERR21 51,437. 2015 ERR21 56,224,b+3,165 LAST mais−5,025 COUNT ; 2019 48,014. 4/54 b positives LAST,0/54 LAST+COUNT,0/54≥60. **662 lots,48 123 évaluations/rejeux (222 H1,440 autres),5 341 rapports historiques relus,3 033 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Couverture de Hamming des signatures J1
+
+- [366 scores/rejeux](../results/experiments/20261230_d1_hamming_signature_cover/REPORT.md),312/312 BA parent,54 nouveaux ;72 fixtures/756 préfixes/deux reprises. HAM16 récent57,867%,b−1,544 LAST,+1,650 COUNT,+4,407 retard,+5,936 shift (59R46D, tout0→1). 635/731 couvertes,1 inconnue CAL,728 origines mixtes. **Score = plafond oracle restreint57,867%; libre59,028% <60**. HAM4/8 plafonds libres57,564/57,362 ; 2019 HAM16 52,733,b−2,187 LAST. 7/54 b positives LAST,0/54 LAST+COUNT,0/54≥60. **663 lots,48 489 évaluations/rejeux (222 H1,441 autres),5 341 rapports historiques relus,3 033 restant.** Réserve fermée.
