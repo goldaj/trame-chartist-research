@@ -5736,3 +5736,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Transport de semi-variation multi-actifs J1
 
 - [112 scores/rejeux](../results/experiments/20261230_world_semivariance_transport/REPORT.md),16/16 BA refs exactes,96 nouveaux,16 SHA/1314 fixtures/188 préfixes/deux reprises. PEER-Q/L/ROT/LAG7 32/32 exact LAST malgré230/481 support. BTC récent Q-DATE57,301 vs native49,793/match48,901/shift52,529 b+3,158/+4,008/+.711, mais−2,588 LAST57,362 et−2,647 COUNT,59Rcls0/71Dcls1,731 support. 2019 50,903 b−2,157 LAST. Q-HALF-DATE récent51,806,550support,87R124D.0/96 b positives LAST/≥60. **689 lots,56 697 évaluations/rejeux (228 H1,461 autres),5 521 historiques relus,2 853 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Énergie résiduelle au facteur marché J1
+
+- [192 scores/rejeux](../results/experiments/20261230_world_common_market_residual_energy/REPORT.md),112/112 BA parent,80 nouveaux,16 SHA/6561 nouvelles fixtures/188 préfixes/2 reprises. BTC récent RES-Q 498 codes différents,731 support,exact LAST57,362 et oracle identique, b+4,159 vs Q faible49,793. 10 plafonds soutenus BTC récent exactement LAST. XRP2019 RES-COUNT oracle61,350 libre/59,563 support (229/365), réel53,454 b−7,854 LAST ; LTC RES-FACTOR60,998 libre/53,904 support.10/80 aliasLAST,0/80 b positives LAST/≥60,plafond support max59,563. **690 lots,56 889 évaluations/rejeux (228 H1,462 autres),5 521 historiques relus,2 853 restant.** Réserve fermée.
