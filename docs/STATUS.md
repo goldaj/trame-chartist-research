@@ -5688,3 +5688,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Transition de label lors du retour dans une cellule H1
 
 - [182 évaluations/rejeux](../results/experiments/20261230_h1_same_cell_label_transition/REPORT.md),166/166 BA parents,16 nouveaux scores,16 SHA,256 fixtures de mémoire/20 préfixes,2 reprises exactes. COUNT PAIR-RETURN 57,134% nov–déc vs CELL56,076,117 changements,b−.341 CELL/−1,841 LAST, puis comparaison août–septembre54,388 b−1,572 CELL. SEVENTH témoin +.180 CELL ancien, négatif LAST/COUNT. COMPACT PAIR support348/389 contre971/1027. Aucun score ≥60 ou b positive LAST. **681 lots,54 751 évaluations/rejeux (227 H1,454 autres),5 441 historiques relus,2 933 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 172
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_172.md),20/20 SHA et tailles. Calendrier oracle69,879 vs témoin69,870 ; mémoire90j57R56D mais BA54,394 ; timeout11 quatre signes différents zéro décisions ; certification BTC–ETH plafond55,410 ; CFNAI 3j plafond57,368 vs témoin médiane57,072 ; routeur proximité régime49,204 vs oracle80,568 ; décodeur corde avec token perd3,322 points face témoin, recombinaison places zéro activation nouvelle. **681 lots,54 751 évaluations/rejeux inchangés,5 461 historiques relus,2 913 restant.** Réserve fermée.
