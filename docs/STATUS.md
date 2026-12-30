@@ -5700,3 +5700,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Mesure de couverture des intervalles J1
 
 - [684 évaluations/rejeux](../results/experiments/20261230_d1_interval_coverage_measure/REPORT.md),618/618 BA parent,66 nouveaux,1296 fixtures/fenêtre/924 préfixes/2 reprises exactes. JOINT récent50,094% 156R216D,b−11,515 LAST/−6,075 COUNT8 ;634 support/18 cellules/417 codes distincts range ; oracle57,843/57,362. RANGE-JOINT54,314 b−5,735 LAST. Max réel RANGE-NEW2015 54,547 b+2,932 LAST/−5,153 COUNT8. JOINT oracle libre2019 60,975 même SHIFT, support58,532 ; max support59,068 ancien.8/66 positives LAST,0 LAST+COUNT8/≥60. **683 lots,55 699 évaluations/rejeux (227 H1,456 autres),5 461 historiques relus,2 913 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Prior estimé par covariables J1
+
+- [72 évaluations/rejeux](../results/experiments/20261230_d1_covariate_prior_shift/REPORT.md),12/12 BA LAST/COUNT8 et12/12 STATIC exactes,60 scores,896 fixtures/300 préfixes,2 reprises. En2015 COUNT8 CAL90 57,785% b+.564 COUNT8/+.701 STATIC, LAG7-90 58,168 b+.578/+.661, meilleurs que ONLINE90 ; 2016 51,035/49,652. Récent ONLINE180 COUNT8 53,890%,64 changements,b−.699 STATIC/−7,440 LAST, prior estimé53,712 vs réel54,446. COMPACT 50,863 b+.154 STATIC mais−10,433 LAST.10/60 positives LAST,2 LAST+COUNT8+STATIC uniquement2015,0≥60. **684 lots,55 771 évaluations/rejeux (227 H1,457 autres),5 461 historiques relus,2 913 restant.** Réserve fermée.
