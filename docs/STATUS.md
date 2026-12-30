@@ -5584,3 +5584,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Capacité des signatures multi-actifs
 
 - [Diagnostic](../results/experiments/20261230_world_signature_support_ceiling/REPORT.md),16 SHA/14 tables exhaustives/188 préfixes/deux reprises. Triplet BODY+VOL+SPAN BTC récent oracle libre64,336%, mais57,362 support natif,57,846 pool étranger444 lignes,57,362 apparié148. 125/731 inconnues TRAIN natif,87 pool,509 supportées pool,670 cellules contradictoires (origines). SPAN seul plafond pool58,324 (645 supportées), meilleur BTC récent. 2019 triplet libre60,407/pool52,114 ; aucun plafond restreint BTC≥60. Commun 4 actifs triplet62,055/60,568 inférieur aux moyennes séparées65,728/62,540. Pas un score ; **661 lots,47 757 évaluations/rejeux,5 341 rapports historiques relus,3 033 restant** inchangés. Réserve fermée.
+
+### 30 décembre 2026 · Mémoire causale des erreurs J1
+
+- [366 scores/rejeux](../results/experiments/20261230_d1_baseline_error_memory/REPORT.md),312/312 BA parent,54 nouveaux ;136 fixtures/756 préfixes causaux avec mutation du label courant/deux reprises. ERR3 récent55,425 contre LAST57,362 (51R67D,b−4,497),731/731 supportées,326 codes distincts du retard, b+.746 retard mais négatif LAST/COUNT. ERR7 49,872,ERR21 51,437. 2015 ERR21 56,224,b+3,165 LAST mais−5,025 COUNT ; 2019 48,014. 4/54 b positives LAST,0/54 LAST+COUNT,0/54≥60. **662 lots,48 123 évaluations/rejeux (222 H1,440 autres),5 341 rapports historiques relus,3 033 restant.** Réserve fermée.
