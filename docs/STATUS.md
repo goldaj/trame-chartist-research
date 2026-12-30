@@ -5748,3 +5748,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Transport H1 natif de semi-variation signée
 
 - [24 scores/rejeux](../results/experiments/20261230_h1_native_signed_semivariance/REPORT.md),4/4 BA parent,20 nouveaux,16 SHA/1875 fixtures/364 préfixes/deux reprises.14/20 exact LAST. Q-COUNT55,525/56,601 (20R14D/9R15D,b−.119/−.874 LAST),Q-HALF55,375/56,235 (60R56D/52R63D,b−.775/−2,154 LAST). Max réel B57,119,plafond libre/dual max Q-HALF58,597,0/20 b positives LAST/≥60. **691 lots,56 913 évaluations/rejeux (229 H1,462 autres),5 541 historiques relus,2 833 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Redistribution du volume notionnel approché J1
+
+- [96 scores/rejeux](../results/experiments/20261230_world_turnover_share_grammar/REPORT.md),24/24 BA parent,72 nouveaux,16 SHA/256 fixtures/188 préfixes/deux reprises. BTC récent 7/9 exact LAST57,362 ; SHARE-HHI591 codes distincts,630/731 support,0 décisions ; SHARE-MED55,487 (67R95D,b−4,474 LAST),HHI-DAY53,857 b−6,006. Tous les plafonds BTC récent exactement LAST ; XRP2019 meilleur plafond59,246, réel58,002 b−2,439 LAST. 32/72 alias,0/72 b positives LAST/≥60. **692 lots,57 009 évaluations/rejeux (229 H1,463 autres),5 541 historiques relus,2 833 restant.** Réserve fermée.
