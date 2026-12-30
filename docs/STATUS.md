@@ -5528,3 +5528,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Désaccord collectif et volume relatif J1
 
 - [300 scores/rejeux](../results/experiments/20261230_d1_disagreement_volume_gate/REPORT.md),270/270 BA parent et30 nouveaux ;26 825 fixtures parent/19 683 grilles de rang/116 préfixes/420 contrôles, deux reprises identiques. Récent volume seul53,859 vs LAST57,362 (b−7,523 pp) ; compte+volume51,509 (153R191D,b−10,641 LAST,−2,660 retard,−.490 décalage), compte seul49,735. Zéro origine hors support sur récent, mais pas de sélection robuste. 7/30 b positives LAST,0/30 LAST+COUNT,0≥60. **653 lots,44 969 évaluations/rejeux (220 H1,433 autres),5 281 rapports historiques relus,3 093 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 164
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_164.md),20/20 SHA et tailles ; 5 301 lus,3 073 restant. Vote H1 : 4 strates à gain négatif, borne identité54,678 % non score. Zigzag local54,334 vs retard54,944 sur315 fermetures appariées. ADS 35 lignes/27 éditions, lissage et révisions à date identique distincts ; ATSIX deux degrés linéaires et millésime réel, rupture Baltic Dry peut inverser le signe. Paquets Binance égaux à la milliseconde, pas horloge de réception ; checksum et présence d'objet non publication. **653 lots,44 969 évaluations/rejeux inchangés.** Réserve fermée.
