@@ -5944,3 +5944,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Amplitudes frontales J1
 
 - [120 scores/rejeux](../results/experiments/20261230_d1_boundary_amplitude_contrast/REPORT.md),72/72 BA parent,48 nouvelles,19 683 fixtures/116 préfixes/deux runs. 344/731 END-AMP/rang distincts,445 END/MID ; END51,442 vsLAST57,362,100R152D (cl0 66R41D/cl1 34R111D),capLAST. MID53,480 ; SIGNED54,650 ; FLUX-AMPMAG50,464,capLAST. END2019 56,138 b+1,380/+1,663 LAST/COUNT, REV exact 6/6 alias : une seule règle indépendante, non transportée. 6/48 posLAST,2 COUNT,2 deux (alias),0≥60 ; max cap soutenu59,846 (2015). **728 lots,60 079 évaluations/rejeux (238 H1,490 autres),5 761 historiques relus,2 613 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Retour causal du label sur amplitudes J1
+
+- [288 scores/rejeux](../results/experiments/20261230_d1_boundary_amplitude_online_feedback/REPORT.md),120/120 BA parent,168 modes,19 683 fixtures/116 préfixes/120 perturbations/deux runs. END EXPAND récent54,365 vs gel51,442,b+.270 propre,87R61D ; b−5,531 LAST,−1,999 COUNT. MID EXPAND52,984 vs gel50,023,b+.479 ; ROLL54,077 et DELAY54,203 bornes propres négatives. SIGNED DELAY57,423,b−1,691 LAST,−2,074 gel ; ROLL56,673. 22/126 pos gel,1/126 posLAST+COUNT (END EXPAND2019 55,841 mais−2,600 gel),0 les trois/0/168≥60. **729 lots,60 367 évaluations/rejeux (238 H1,491 autres),5 761 historiques relus,2 613 restant.** Réserve fermée.
