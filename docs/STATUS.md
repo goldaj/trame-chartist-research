@@ -5532,3 +5532,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 164
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_164.md),20/20 SHA et tailles ; 5 301 lus,3 073 restant. Vote H1 : 4 strates à gain négatif, borne identité54,678 % non score. Zigzag local54,334 vs retard54,944 sur315 fermetures appariées. ADS 35 lignes/27 éditions, lissage et révisions à date identique distincts ; ATSIX deux degrés linéaires et millésime réel, rupture Baltic Dry peut inverser le signe. Paquets Binance égaux à la milliseconde, pas horloge de réception ; checksum et présence d'objet non publication. **653 lots,44 969 évaluations/rejeux inchangés.** Réserve fermée.
+
+### 30 décembre 2026 · Syntaxe étendue-volume J1
+
+- [450 scores/rejeux](../results/experiments/20261230_d1_relative_range_volume_syntax/REPORT.md),414/414 BA parent,36 nouveaux ;60 106 fixtures parent/11 340 enveloppes/19 737 nouvelles/116 préfixes/deux reprises identiques. Récent DIFF55,437 vsLAST57,362 (62R74D,b−4,219 pp), mieux que RANGE52,271 (b+.443), VOL49,502 (b+2,673), DIFF-LAG50,581 (b+1,122) mais COUNT b−.249 ; 2019 DIFF50,221 b−2,702 LAST. Paire52,410 vs retard54,417. 456/731 codes diff retard, 2015 VOL alias LAST. 4/36 b positives LAST,0/36 LAST+COUNT,0≥60. **654 lots,45 419 évaluations/rejeux (220 H1,434 autres),5 301 rapports historiques relus,3 073 restant.** Réserve fermée.
