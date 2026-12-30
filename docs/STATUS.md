@@ -5961,3 +5961,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Null d'oracle à marges LAST et soutien constants
 
 - [6 552 diagnostics/rejeux](../results/experiments/20261230_world_matched_support_oracle_null/REPORT.md), 152/152 BA/plafonds/soutiens parent, 32 plafonds réels,6 368 rotations, 16 SHA/6 561 fixtures/188 préfixes/deux runs. BTC récent quatre plafonds = LAST57,362 ; 796/796 rotations ≥ réel ; zéro BTC≥60 parmi1 592 nulls, max59,121. XRP2019 RES-AMP plafond60,339 mais BA56,086,22/199 nulls≥réel et23≥60. JOINT-AMP58,507 seul strictement >Q95 null (7/199), non transporté. 34/6 368 nulls≥60 ; zéro nouvelle stratégie. **731 lots,66 955 évaluations/rejeux (239 H1,492 autres),5 781 historiques relus,2 593 restant.** Réserve fermée.
+
+
+### 30 décembre 2026 · Null d'oracle grammatical sur double soutien
+
+- [4 920 diagnostics/rejeux](../results/experiments/20261230_d1_dual_support_oracle_null/REPORT.md),120/120 objets parent exacts,24 plafonds et4 776 rotations,19 683 fixtures/116 préfixes/deux runs. BTC récent les quatre plafonds = LAST57,362, END soutien complet731/731,796/796 rotations ≥ réel, une ≥60. 2019 MID et FLUX dépassent Q95 descriptif (1/199 et3/199 ≥ réel), plafonds55,459/59,233 puis = LAST. Maximum59,846 (2015 FLUX,41/199 ≥ réel) ; 80/4 776 nulls≥60,0/24 réels. Zéro nouvelle stratégie. **732 lots,71 875 évaluations/rejeux (239 H1,493 autres),5 781 historiques relus,2 593 restant.** Réserve fermée.

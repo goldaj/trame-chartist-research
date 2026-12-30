@@ -1,0 +1,1313 @@
+{
+  "fixtures": 19683,
+  "disagree": 10626,
+  "changed": 8748,
+  "expired": 4374,
+  "incoming": 4374,
+  "both": 10935,
+  "prefix": 116,
+  "windows": [
+    {
+      "lo": 2015,
+      "hi": 2016,
+      "n": 365,
+      "train": 698,
+      "cal": 365,
+      "cls": [
+        177,
+        188
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.44058781103498007
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5527407140281279
+        },
+        {
+          "name": "SUM-CERT",
+          "ba": 0.4807819449453053,
+          "restricted": 0.5594121889650199,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "RUN-CERT",
+          "ba": 0.46184938093520816,
+          "restricted": 0.5594121889650199,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "ABS-FLUX",
+          "ba": 0.4786332491886039,
+          "restricted": 0.5758354369515567,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "SIGNED-FLUX",
+          "ba": 0.45073025604038935,
+          "restricted": 0.5620717634331048,
+          "covered": 359,
+          "coveredDual": 352
+        },
+        {
+          "name": "ABS-PAIR",
+          "ba": 0.47000841447289327,
+          "restricted": 0.5602536362543574,
+          "covered": 353,
+          "coveredDual": 307
+        },
+        {
+          "name": "SIGNED-PAIR",
+          "ba": 0.47947469647794166,
+          "restricted": 0.5820411107104219,
+          "covered": 349,
+          "coveredDual": 319
+        },
+        {
+          "name": "JOINT",
+          "ba": 0.5037564611131146,
+          "restricted": 0.5569178987859118,
+          "covered": 365,
+          "coveredDual": 328
+        },
+        {
+          "name": "ROT-FLUX",
+          "ba": 0.44139920663541243,
+          "restricted": 0.5836639019112875,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "LAG7-FLUX",
+          "ba": 0.4844933285250634,
+          "restricted": 0.5700204351484554,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "REV-FLUX",
+          "ba": 0.4786332491886039,
+          "restricted": 0.5758354369515567,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "END-AMP",
+          "ba": 0.45899447048924047,
+          "restricted": 0.5853467964899628,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "MID-AMP",
+          "ba": 0.44058781103498007,
+          "restricted": 0.5461143166245943,
+          "covered": 354,
+          "coveredDual": 354
+        },
+        {
+          "name": "SIGNED-AMP",
+          "ba": 0.43992667387907186,
+          "restricted": 0.5772027887967304,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "FLUX-AMPMAG",
+          "ba": 0.49459069599711447,
+          "restricted": 0.598464358696959,
+          "covered": 357,
+          "coveredDual": 310
+        },
+        {
+          "name": "AMP-PAIR",
+          "ba": 0.48894097848299034,
+          "restricted": 0.5700354609929078,
+          "covered": 365,
+          "coveredDual": 346
+        },
+        {
+          "name": "ROT-AMP",
+          "ba": 0.4561846375766312,
+          "restricted": 0.5620567375886526,
+          "covered": 363,
+          "coveredDual": 363
+        },
+        {
+          "name": "LAG-AMP",
+          "ba": 0.4784379132107214,
+          "restricted": 0.5594121889650199,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "REV-AMP",
+          "ba": 0.45899447048924047,
+          "restricted": 0.5853467964899628,
+          "covered": 365,
+          "coveredDual": 365
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "END-AMP",
+          "support": 365,
+          "groups": [
+            0,
+            177,
+            0,
+            188
+          ],
+          "actual": 0.5853467964899628,
+          "median": 0.568893496814521,
+          "q95": 0.5918529871378773,
+          "max": 0.6101244139920664,
+          "geActual": 19,
+          "ge60": 4,
+          "n": 199
+        },
+        {
+          "name": "MID-AMP",
+          "support": 354,
+          "groups": [
+            8,
+            169,
+            3,
+            185
+          ],
+          "actual": 0.5461143166245942,
+          "median": 0.5461143166245943,
+          "q95": 0.5614406779661016,
+          "max": 0.575189325640101,
+          "geActual": 199,
+          "ge60": 0,
+          "n": 199
+        },
+        {
+          "name": "FLUX-AMPMAG",
+          "support": 310,
+          "groups": [
+            17,
+            160,
+            38,
+            150
+          ],
+          "actual": 0.5984643586969588,
+          "median": 0.5893586969587691,
+          "q95": 0.6115969467484073,
+          "max": 0.62322695035461,
+          "geActual": 41,
+          "ge60": 36,
+          "n": 199
+        },
+        {
+          "name": "AMP-PAIR",
+          "support": 346,
+          "groups": [
+            19,
+            158,
+            0,
+            188
+          ],
+          "actual": 0.5700354609929078,
+          "median": 0.5685779540810193,
+          "q95": 0.5889529991585527,
+          "max": 0.6159243899507152,
+          "geActual": 93,
+          "ge60": 2,
+          "n": 199
+        }
+      ]
+    },
+    {
+      "lo": 2016,
+      "hi": 2017,
+      "n": 366,
+      "train": 1063,
+      "cal": 365,
+      "cls": [
+        156,
+        210
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.46932234432234327
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5495421245421231
+        },
+        {
+          "name": "SUM-CERT",
+          "ba": 0.49212454212454093,
+          "restricted": 0.5436813186813186,
+          "covered": 366,
+          "coveredDual": 366
+        },
+        {
+          "name": "RUN-CERT",
+          "ba": 0.5147435897435885,
+          "restricted": 0.5372710622710622,
+          "covered": 366,
+          "coveredDual": 366
+        },
+        {
+          "name": "ABS-FLUX",
+          "ba": 0.4672161172161161,
+          "restricted": 0.5536630036630036,
+          "covered": 366,
+          "coveredDual": 366
+        },
+        {
+          "name": "SIGNED-FLUX",
+          "ba": 0.480128205128204,
+          "restricted": 0.5448717948717948,
+          "covered": 366,
+          "coveredDual": 349
+        },
+        {
+          "name": "ABS-PAIR",
+          "ba": 0.4843406593406582,
+          "restricted": 0.5571428571428572,
+          "covered": 366,
+          "coveredDual": 340
+        },
+        {
+          "name": "SIGNED-PAIR",
+          "ba": 0.5054945054945043,
+          "restricted": 0.5732600732600733,
+          "covered": 356,
+          "coveredDual": 331
+        },
+        {
+          "name": "JOINT",
+          "ba": 0.4978937728937717,
+          "restricted": 0.5504578754578754,
+          "covered": 366,
+          "coveredDual": 324
+        },
+        {
+          "name": "ROT-FLUX",
+          "ba": 0.5085164835164823,
+          "restricted": 0.5821428571428572,
+          "covered": 366,
+          "coveredDual": 366
+        },
+        {
+          "name": "LAG7-FLUX",
+          "ba": 0.48141025641025526,
+          "restricted": 0.5716117216117216,
+          "covered": 366,
+          "coveredDual": 366
+        },
+        {
+          "name": "REV-FLUX",
+          "ba": 0.4672161172161161,
+          "restricted": 0.5536630036630036,
+          "covered": 366,
+          "coveredDual": 366
+        },
+        {
+          "name": "END-AMP",
+          "ba": 0.4534798534798524,
+          "restricted": 0.5538461538461539,
+          "covered": 366,
+          "coveredDual": 366
+        },
+        {
+          "name": "MID-AMP",
+          "ba": 0.46932234432234327,
+          "restricted": 0.5327838827838827,
+          "covered": 363,
+          "coveredDual": 345
+        },
+        {
+          "name": "SIGNED-AMP",
+          "ba": 0.47005494505494394,
+          "restricted": 0.5641941391941393,
+          "covered": 366,
+          "coveredDual": 359
+        },
+        {
+          "name": "FLUX-AMPMAG",
+          "ba": 0.47509157509157396,
+          "restricted": 0.5688644688644688,
+          "covered": 361,
+          "coveredDual": 344
+        },
+        {
+          "name": "AMP-PAIR",
+          "ba": 0.5067765567765555,
+          "restricted": 0.5512820512820513,
+          "covered": 366,
+          "coveredDual": 348
+        },
+        {
+          "name": "ROT-AMP",
+          "ba": 0.5285714285714272,
+          "restricted": 0.5675824175824176,
+          "covered": 366,
+          "coveredDual": 366
+        },
+        {
+          "name": "LAG-AMP",
+          "ba": 0.49624542124542004,
+          "restricted": 0.5406593406593406,
+          "covered": 366,
+          "coveredDual": 366
+        },
+        {
+          "name": "REV-AMP",
+          "ba": 0.4534798534798524,
+          "restricted": 0.5538461538461539,
+          "covered": 366,
+          "coveredDual": 366
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "END-AMP",
+          "support": 366,
+          "groups": [
+            0,
+            156,
+            0,
+            210
+          ],
+          "actual": 0.5538461538461538,
+          "median": 0.5566849816849817,
+          "q95": 0.5873626373626373,
+          "max": 0.6031135531135531,
+          "geActual": 118,
+          "ge60": 2,
+          "n": 199
+        },
+        {
+          "name": "MID-AMP",
+          "support": 345,
+          "groups": [
+            7,
+            149,
+            14,
+            196
+          ],
+          "actual": 0.5327838827838828,
+          "median": 0.5181318681318682,
+          "q95": 0.5453296703296704,
+          "max": 0.5607142857142857,
+          "geActual": 31,
+          "ge60": 0,
+          "n": 199
+        },
+        {
+          "name": "FLUX-AMPMAG",
+          "support": 344,
+          "groups": [
+            11,
+            145,
+            11,
+            199
+          ],
+          "actual": 0.5688644688644688,
+          "median": 0.5743589743589744,
+          "q95": 0.5996336996336996,
+          "max": 0.6072344322344323,
+          "geActual": 134,
+          "ge60": 9,
+          "n": 199
+        },
+        {
+          "name": "AMP-PAIR",
+          "support": 348,
+          "groups": [
+            18,
+            138,
+            0,
+            210
+          ],
+          "actual": 0.5512820512820512,
+          "median": 0.54496336996337,
+          "q95": 0.5781135531135532,
+          "max": 0.6015567765567765,
+          "geActual": 67,
+          "ge60": 1,
+          "n": 199
+        }
+      ]
+    },
+    {
+      "lo": 2017,
+      "hi": 2018,
+      "n": 365,
+      "train": 1428,
+      "cal": 366,
+      "cls": [
+        148,
+        217
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5340328808070743
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.4917953667953665
+        },
+        {
+          "name": "SUM-CERT",
+          "ba": 0.543265039232781,
+          "restricted": 0.5432650392327811,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "RUN-CERT",
+          "ba": 0.5401513264416496,
+          "restricted": 0.5510960269024785,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "ABS-FLUX",
+          "ba": 0.5093100012454849,
+          "restricted": 0.579026030638934,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "SIGNED-FLUX",
+          "ba": 0.4976491468426948,
+          "restricted": 0.5509092041350107,
+          "covered": 365,
+          "coveredDual": 349
+        },
+        {
+          "name": "ABS-PAIR",
+          "ba": 0.5335346867604939,
+          "restricted": 0.6032818532818532,
+          "covered": 365,
+          "coveredDual": 318
+        },
+        {
+          "name": "SIGNED-PAIR",
+          "ba": 0.47213227051936707,
+          "restricted": 0.549243367791755,
+          "covered": 354,
+          "coveredDual": 324
+        },
+        {
+          "name": "JOINT",
+          "ba": 0.48810561713787515,
+          "restricted": 0.5568719641300286,
+          "covered": 365,
+          "coveredDual": 353
+        },
+        {
+          "name": "ROT-FLUX",
+          "ba": 0.48625295802715157,
+          "restricted": 0.5607329679910326,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "LAG7-FLUX",
+          "ba": 0.507924399053431,
+          "restricted": 0.5593629343629344,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "REV-FLUX",
+          "ba": 0.5093100012454849,
+          "restricted": 0.579026030638934,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "END-AMP",
+          "ba": 0.5228235147589987,
+          "restricted": 0.5483092539544152,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "MID-AMP",
+          "ba": 0.500233528459335,
+          "restricted": 0.5340328808070745,
+          "covered": 365,
+          "coveredDual": 356
+        },
+        {
+          "name": "SIGNED-AMP",
+          "ba": 0.5004359197907576,
+          "restricted": 0.5392016440403536,
+          "covered": 365,
+          "coveredDual": 348
+        },
+        {
+          "name": "FLUX-AMPMAG",
+          "ba": 0.4592259310001244,
+          "restricted": 0.5789948935110224,
+          "covered": 360,
+          "coveredDual": 306
+        },
+        {
+          "name": "AMP-PAIR",
+          "ba": 0.4948779424585872,
+          "restricted": 0.5441057416863869,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "ROT-AMP",
+          "ba": 0.5252677793000373,
+          "restricted": 0.5424710424710425,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "LAG-AMP",
+          "ba": 0.5303275625856274,
+          "restricted": 0.5403537177730726,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "REV-AMP",
+          "ba": 0.5228235147589987,
+          "restricted": 0.5483092539544152,
+          "covered": 365,
+          "coveredDual": 365
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "END-AMP",
+          "support": 365,
+          "groups": [
+            0,
+            148,
+            0,
+            217
+          ],
+          "actual": 0.5483092539544153,
+          "median": 0.5539917797982314,
+          "q95": 0.5761147091792254,
+          "max": 0.6201893137377009,
+          "geActual": 129,
+          "ge60": 2,
+          "n": 199
+        },
+        {
+          "name": "MID-AMP",
+          "support": 356,
+          "groups": [
+            2,
+            146,
+            7,
+            210
+          ],
+          "actual": 0.5340328808070743,
+          "median": 0.5340328808070745,
+          "q95": 0.5570587868974967,
+          "max": 0.5770176858886537,
+          "geActual": 199,
+          "ge60": 0,
+          "n": 199
+        },
+        {
+          "name": "FLUX-AMPMAG",
+          "support": 306,
+          "groups": [
+            30,
+            118,
+            29,
+            188
+          ],
+          "actual": 0.5789948935110225,
+          "median": 0.5734991904346742,
+          "q95": 0.6003705318221446,
+          "max": 0.6148025906090422,
+          "geActual": 64,
+          "ge60": 11,
+          "n": 199
+        },
+        {
+          "name": "AMP-PAIR",
+          "support": 365,
+          "groups": [
+            0,
+            148,
+            0,
+            217
+          ],
+          "actual": 0.5441057416863868,
+          "median": 0.5564516129032258,
+          "q95": 0.5828558973720264,
+          "max": 0.5982376385602193,
+          "geActual": 162,
+          "ge60": 0,
+          "n": 199
+        }
+      ]
+    },
+    {
+      "lo": 2018,
+      "hi": 2019,
+      "n": 365,
+      "train": 1794,
+      "cal": 365,
+      "cls": [
+        186,
+        179
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5563164534150308
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5134708956568756
+        },
+        {
+          "name": "SUM-CERT",
+          "ba": 0.5190574878356468,
+          "restricted": 0.5563164534150298,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "RUN-CERT",
+          "ba": 0.5214302877395334,
+          "restricted": 0.560641557037304,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "ABS-FLUX",
+          "ba": 0.4912747041508989,
+          "restricted": 0.5649065897759356,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "SIGNED-FLUX",
+          "ba": 0.51578362467712,
+          "restricted": 0.5602661140145372,
+          "covered": 365,
+          "coveredDual": 359
+        },
+        {
+          "name": "ABS-PAIR",
+          "ba": 0.4971316153060617,
+          "restricted": 0.5609419114555175,
+          "covered": 365,
+          "coveredDual": 319
+        },
+        {
+          "name": "SIGNED-PAIR",
+          "ba": 0.5268516849882872,
+          "restricted": 0.5729711059049679,
+          "covered": 363,
+          "coveredDual": 326
+        },
+        {
+          "name": "JOINT",
+          "ba": 0.487850663783265,
+          "restricted": 0.5690214453054605,
+          "covered": 365,
+          "coveredDual": 285
+        },
+        {
+          "name": "ROT-FLUX",
+          "ba": 0.5191475941611116,
+          "restricted": 0.6001681984741994,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "LAG7-FLUX",
+          "ba": 0.4585961434492709,
+          "restricted": 0.5918934342524178,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "REV-FLUX",
+          "ba": 0.4912747041508989,
+          "restricted": 0.5649065897759356,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "END-AMP",
+          "ba": 0.48875172703790526,
+          "restricted": 0.5563164534150298,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "MID-AMP",
+          "ba": 0.5377245149276149,
+          "restricted": 0.5563164534150298,
+          "covered": 365,
+          "coveredDual": 356
+        },
+        {
+          "name": "SIGNED-AMP",
+          "ba": 0.5156334474680129,
+          "restricted": 0.5563164534150297,
+          "covered": 365,
+          "coveredDual": 323
+        },
+        {
+          "name": "FLUX-AMPMAG",
+          "ba": 0.4667657836246779,
+          "restricted": 0.5663332732624495,
+          "covered": 365,
+          "coveredDual": 339
+        },
+        {
+          "name": "AMP-PAIR",
+          "ba": 0.4923259446146463,
+          "restricted": 0.5563164534150297,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "ROT-AMP",
+          "ba": 0.5449330209647394,
+          "restricted": 0.5563164534150297,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "LAG-AMP",
+          "ba": 0.5076740553853554,
+          "restricted": 0.5690064275845499,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "REV-AMP",
+          "ba": 0.48875172703790526,
+          "restricted": 0.5563164534150298,
+          "covered": 365,
+          "coveredDual": 365
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "END-AMP",
+          "support": 365,
+          "groups": [
+            0,
+            180,
+            0,
+            185
+          ],
+          "actual": 0.5563164534150298,
+          "median": 0.5659127770769509,
+          "q95": 0.5869375863518953,
+          "max": 0.6074968462786088,
+          "geActual": 199,
+          "ge60": 1,
+          "n": 199
+        },
+        {
+          "name": "MID-AMP",
+          "support": 356,
+          "groups": [
+            0,
+            180,
+            9,
+            176
+          ],
+          "actual": 0.5563164534150298,
+          "median": 0.5563164534150298,
+          "q95": 0.5707184477683667,
+          "max": 0.5805100018021265,
+          "geActual": 199,
+          "ge60": 0,
+          "n": 199
+        },
+        {
+          "name": "FLUX-AMPMAG",
+          "support": 339,
+          "groups": [
+            5,
+            175,
+            21,
+            164
+          ],
+          "actual": 0.5663332732624496,
+          "median": 0.5783474499909893,
+          "q95": 0.5981708415930798,
+          "max": 0.6161921066858893,
+          "geActual": 168,
+          "ge60": 6,
+          "n": 199
+        },
+        {
+          "name": "AMP-PAIR",
+          "support": 365,
+          "groups": [
+            0,
+            180,
+            0,
+            185
+          ],
+          "actual": 0.5563164534150298,
+          "median": 0.5667988226106806,
+          "q95": 0.5924791253679341,
+          "max": 0.6034871147954587,
+          "geActual": 199,
+          "ge60": 3,
+          "n": 199
+        }
+      ]
+    },
+    {
+      "lo": 2019,
+      "hi": 2020,
+      "n": 365,
+      "train": 2159,
+      "cal": 365,
+      "cls": [
+        177,
+        188
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.48994771006130433
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5023891092679392
+        },
+        {
+          "name": "SUM-CERT",
+          "ba": 0.4951015747084975,
+          "restricted": 0.5183766077653563,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "RUN-CERT",
+          "ba": 0.5399236687101799,
+          "restricted": 0.5532365668950595,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "ABS-FLUX",
+          "ba": 0.5107585046279601,
+          "restricted": 0.5662489481908883,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "SIGNED-FLUX",
+          "ba": 0.49774612333213003,
+          "restricted": 0.5344843130183916,
+          "covered": 365,
+          "coveredDual": 349
+        },
+        {
+          "name": "ABS-PAIR",
+          "ba": 0.5525904555836031,
+          "restricted": 0.5973223945185719,
+          "covered": 365,
+          "coveredDual": 324
+        },
+        {
+          "name": "SIGNED-PAIR",
+          "ba": 0.5248527467243651,
+          "restricted": 0.5688784709700684,
+          "covered": 365,
+          "coveredDual": 337
+        },
+        {
+          "name": "JOINT",
+          "ba": 0.47203690347397526,
+          "restricted": 0.5653924750570981,
+          "covered": 365,
+          "coveredDual": 335
+        },
+        {
+          "name": "ROT-FLUX",
+          "ba": 0.46553071282606034,
+          "restricted": 0.5858276235124414,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "LAG7-FLUX",
+          "ba": 0.4575369635773526,
+          "restricted": 0.5843250390671956,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "REV-FLUX",
+          "ba": 0.5107585046279601,
+          "restricted": 0.5662489481908883,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "END-AMP",
+          "ba": 0.5613805745882908,
+          "restricted": 0.5643857434787835,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "MID-AMP",
+          "ba": 0.5413360980887126,
+          "restricted": 0.5545888928957807,
+          "covered": 365,
+          "coveredDual": 344
+        },
+        {
+          "name": "SIGNED-AMP",
+          "ba": 0.5193532876547653,
+          "restricted": 0.5584204832311577,
+          "covered": 365,
+          "coveredDual": 343
+        },
+        {
+          "name": "FLUX-AMPMAG",
+          "ba": 0.4971150378651276,
+          "restricted": 0.5923338141603558,
+          "covered": 363,
+          "coveredDual": 347
+        },
+        {
+          "name": "AMP-PAIR",
+          "ba": 0.5180610650318546,
+          "restricted": 0.5572484673638658,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "ROT-AMP",
+          "ba": 0.49310313739632083,
+          "restricted": 0.5679168169251112,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "LAG-AMP",
+          "ba": 0.4577022478663292,
+          "restricted": 0.556106503185479,
+          "covered": 365,
+          "coveredDual": 365
+        },
+        {
+          "name": "REV-AMP",
+          "ba": 0.5613805745882908,
+          "restricted": 0.5643857434787835,
+          "covered": 365,
+          "coveredDual": 365
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "END-AMP",
+          "support": 365,
+          "groups": [
+            0,
+            177,
+            0,
+            188
+          ],
+          "actual": 0.5643857434787835,
+          "median": 0.549254718115158,
+          "q95": 0.582371679288376,
+          "max": 0.6090876307248467,
+          "geActual": 47,
+          "ge60": 1,
+          "n": 199
+        },
+        {
+          "name": "MID-AMP",
+          "support": 344,
+          "groups": [
+            11,
+            166,
+            10,
+            178
+          ],
+          "actual": 0.5545888928957808,
+          "median": 0.5147103017189566,
+          "q95": 0.5421324678446929,
+          "max": 0.5600733261209281,
+          "geActual": 1,
+          "ge60": 0,
+          "n": 199
+        },
+        {
+          "name": "FLUX-AMPMAG",
+          "support": 347,
+          "groups": [
+            6,
+            171,
+            12,
+            176
+          ],
+          "actual": 0.5923338141603558,
+          "median": 0.5567676403413871,
+          "q95": 0.5848509436230316,
+          "max": 0.59712705854069,
+          "geActual": 3,
+          "ge60": 0,
+          "n": 199
+        },
+        {
+          "name": "AMP-PAIR",
+          "support": 365,
+          "groups": [
+            0,
+            177,
+            0,
+            188
+          ],
+          "actual": 0.5572484673638659,
+          "median": 0.5462796009135713,
+          "q95": 0.5720639499939897,
+          "max": 0.601454501742998,
+          "geActual": 45,
+          "ge60": 1,
+          "n": 199
+        }
+      ]
+    },
+    {
+      "lo": 2020,
+      "hi": 2022,
+      "n": 731,
+      "train": 2524,
+      "cal": 365,
+      "cls": [
+        333,
+        398
+      ],
+      "results": [
+        {
+          "name": "LAST",
+          "ba": 0.5736188449756288
+        },
+        {
+          "name": "COUNT8",
+          "ba": 0.5299243967585683
+        },
+        {
+          "name": "SUM-CERT",
+          "ba": 0.483374077595183,
+          "restricted": 0.5736188449756289,
+          "covered": 731,
+          "coveredDual": 731
+        },
+        {
+          "name": "RUN-CERT",
+          "ba": 0.549225104501486,
+          "restricted": 0.5736188449756289,
+          "covered": 731,
+          "coveredDual": 731
+        },
+        {
+          "name": "ABS-FLUX",
+          "ba": 0.5151810101558839,
+          "restricted": 0.5736188449756289,
+          "covered": 731,
+          "coveredDual": 731
+        },
+        {
+          "name": "SIGNED-FLUX",
+          "ba": 0.5170560007243432,
+          "restricted": 0.5892752048530943,
+          "covered": 731,
+          "coveredDual": 710
+        },
+        {
+          "name": "ABS-PAIR",
+          "ba": 0.5066963948873503,
+          "restricted": 0.5763162660147585,
+          "covered": 731,
+          "coveredDual": 663
+        },
+        {
+          "name": "SIGNED-PAIR",
+          "ba": 0.5013317337437937,
+          "restricted": 0.5808207705192628,
+          "covered": 728,
+          "coveredDual": 676
+        },
+        {
+          "name": "JOINT",
+          "ba": 0.5288114747913724,
+          "restricted": 0.5862080673638461,
+          "covered": 731,
+          "coveredDual": 629
+        },
+        {
+          "name": "ROT-FLUX",
+          "ba": 0.5269779830081331,
+          "restricted": 0.5736188449756289,
+          "covered": 731,
+          "coveredDual": 731
+        },
+        {
+          "name": "LAG7-FLUX",
+          "ba": 0.5162260250199948,
+          "restricted": 0.5770481536813196,
+          "covered": 731,
+          "coveredDual": 731
+        },
+        {
+          "name": "REV-FLUX",
+          "ba": 0.5151810101558839,
+          "restricted": 0.5736188449756289,
+          "covered": 731,
+          "coveredDual": 731
+        },
+        {
+          "name": "END-AMP",
+          "ba": 0.514422714171459,
+          "restricted": 0.5736188449756289,
+          "covered": 731,
+          "coveredDual": 731
+        },
+        {
+          "name": "MID-AMP",
+          "ba": 0.5348023903300303,
+          "restricted": 0.5736188449756289,
+          "covered": 731,
+          "coveredDual": 711
+        },
+        {
+          "name": "SIGNED-AMP",
+          "ba": 0.5465012751444915,
+          "restricted": 0.5768029335868531,
+          "covered": 731,
+          "coveredDual": 706
+        },
+        {
+          "name": "FLUX-AMPMAG",
+          "ba": 0.5046403187106702,
+          "restricted": 0.5736188449756289,
+          "covered": 729,
+          "coveredDual": 689
+        },
+        {
+          "name": "AMP-PAIR",
+          "ba": 0.5245861439328765,
+          "restricted": 0.573618844975629,
+          "covered": 731,
+          "coveredDual": 687
+        },
+        {
+          "name": "ROT-AMP",
+          "ba": 0.514754704453197,
+          "restricted": 0.5736188449756289,
+          "covered": 731,
+          "coveredDual": 731
+        },
+        {
+          "name": "LAG-AMP",
+          "ba": 0.47816786635882125,
+          "restricted": 0.5768029335868532,
+          "covered": 731,
+          "coveredDual": 731
+        },
+        {
+          "name": "REV-AMP",
+          "ba": 0.514422714171459,
+          "restricted": 0.5736188449756289,
+          "covered": 731,
+          "coveredDual": 731
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "END-AMP",
+          "support": 731,
+          "groups": [
+            0,
+            398,
+            0,
+            333
+          ],
+          "actual": 0.573618844975629,
+          "median": 0.573618844975629,
+          "q95": 0.5823486803386301,
+          "max": 0.5931044109436069,
+          "geActual": 199,
+          "ge60": 0,
+          "n": 199
+        },
+        {
+          "name": "MID-AMP",
+          "support": 711,
+          "groups": [
+            11,
+            387,
+            9,
+            324
+          ],
+          "actual": 0.5736188449756289,
+          "median": 0.5736188449756289,
+          "q95": 0.573618844975629,
+          "max": 0.5754032927399761,
+          "geActual": 199,
+          "ge60": 0,
+          "n": 199
+        },
+        {
+          "name": "FLUX-AMPMAG",
+          "support": 689,
+          "groups": [
+            22,
+            376,
+            20,
+            313
+          ],
+          "actual": 0.5736188449756289,
+          "median": 0.5792589071483545,
+          "q95": 0.593964567582658,
+          "max": 0.6001856127484269,
+          "geActual": 199,
+          "ge60": 1,
+          "n": 199
+        },
+        {
+          "name": "AMP-PAIR",
+          "support": 687,
+          "groups": [
+            0,
+            398,
+            44,
+            289
+          ],
+          "actual": 0.5736188449756289,
+          "median": 0.573618844975629,
+          "q95": 0.5850461013777597,
+          "max": 0.5952208489896933,
+          "geActual": 199,
+          "ge60": 0,
+          "n": 199
+        }
+      ]
+    }
+  ]
+}
