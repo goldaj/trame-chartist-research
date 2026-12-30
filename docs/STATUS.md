@@ -5788,3 +5788,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Décodage continu des barycentres J1
 
 - [114 scores/rejeux](../results/experiments/20261230_d1_continuous_barycentre_decoder/REPORT.md),66/66 BA parent,48 nouveaux,6561 mots/116 préfixes/116 perturbations futures/deux reprises. LR-CENTRE=LR-REV probabilités exactes, 6/6 LR-LAST réplique LAST. Récent CENTRE50,531 vsMASS50,421 b−1,687,vsLAST57,362 b−10,455 ; JOINT52,201 vsdiscret53,997 b−3,796,vsLAST b−8,607 (132R160D,classe0 34R101D). LAG7 NLL0,690123 meilleure que LAST0,691685 mais BA53,584. 6/48 b positives LAST,0 LAST+COUNT/≥60. **699 lots,57 571 évaluations/rejeux (231 H1,468 autres),5 581 historiques relus,2 793 restant.** Réserve fermée.
+
+
+### 30 décembre 2026 · Barycentres résiduels WORLD
+
+- [96 scores/rejeux](../results/experiments/20261230_world_residual_mass_centers/REPORT.md),24/24 BA parent,72 nouveaux,16 SHA/6561 fixtures/188 préfixes/deux reprises. BTC récent RES-CENTER373 codes distincts/726 support, exact LAST57,362 ; plafond soutenu57,362. JOINT57,206,542 support/50R classe0/61D classe1,b−2,016 LAST/−1,880 COUNT,plafond57,956. XRP2019 FACTOR58,937 b−2,877 LAST,2020–21 55,634 sous LAST56,684. REV exact sur8/8.32/72 alias,0/72 b positives LAST/≥60,5 positives COUNT dont3 alias. Plafond max59,495. **700 lots,57 667 évaluations/rejeux (231 H1,469 autres),5 581 historiques relus,2 793 restant.** Réserve fermée.
