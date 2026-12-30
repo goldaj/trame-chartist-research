@@ -5976,3 +5976,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Null d'oracle H1 à double soutien
 
 - [1 636 diagnostics/rejeux](../results/experiments/20261230_h1_dual_support_oracle_null/REPORT.md),36/36 BA/soutiens/plafonds parent,8 plafonds,1 592 rotations,16 SHA/19 683 fixtures/364 préfixes/deux runs. Couverture1 335/1 335 partout, toutes décisions = LAST54,954/57,019. FLUX-AMPMAG meilleur plafond56,656/57,740 mais30/199 et38/199 nulls≥réel, Q95 57,030/58,162. Aucun plafond strictement au-dessus Q95 ;0/8 réels,0/1 592 nulls≥60, max nul58,854. Zéro nouvelle stratégie. **734 lots,73 943 évaluations/rejeux (240 H1,494 autres),5 781 historiques relus,2 593 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 189
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_189.md), 20/20 SHA et tailles (25 868 o). Sommes de paires : 5 852 fausses clôtures ; signe de l'écart restaure les gestes. Départage symétrique 2 680 divergences TRAIN ; numéraire commun nécessaire au rang ; aire non invariante. Échec précoce certifiable mais disponibilité distincte. Allocation adaptative de deux lectures 21,07 % contre 16,56 % fixe sur fixture. Écho ordinal support null 40,754 %, proche marché H1 ; deux fenêtres disjointes ne garantissent pas accord strict/indépendance. **734 lots,73 943 évaluations/rejeux inchangés,5 801 historiques relus,2 573 restant.** Réserve fermée.
