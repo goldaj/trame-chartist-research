@@ -5720,3 +5720,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 174
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_174.md), 20/20 SHA et tailles. Ajout de juillet fait 60,064→57,595 % à modèle et anciennes sorties gelés ; taux de réparations du témoin somme 72,06→33,33 % même composition ; vote dominant réduit au signe du second ; ancre mobile 57 émissions propres mais zéro changement de décision. Demi-journées marginalisées +1,567 pp face au modèle binaire, sous TWIN ; premier passage +1,305 pp 2020–21, non transféré en 2019. **686 lots,56 381 évaluations/rejeux inchangés,5 501 historiques relus,2 873 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Semi-variation signée J1
+
+- [72 scores/rejeux](../results/experiments/20261230_d1_signed_semivariance_grammar/REPORT.md),12/12 BA parent,60 nouveaux,1875 fixtures/116 préfixes/deux reprises identiques. Récent Q55,890 vs LAST57,362 (109R101D,210 bascules toutes0→1,b−4,349 LAST/+0,209 COUNT/+1,159 L/+2,533 ROT),731/731 support,plafond57,362. Q-HALF2019 55,307 b+.320 LAST/+.204 COUNT mais vsQ et témoins négatives, récent51,135 b−9,529 LAST. Max réel56,035,plafond libre59,780,dual59,219.13/60 bornes positives LAST,1/60 deux références uniquement2019,0≥60. **687 lots,56 453 évaluations/rejeux (228 H1,459 autres),5 501 historiques relus,2 873 restant.** Réserve fermée.
