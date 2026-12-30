@@ -5656,3 +5656,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Retour causal multi-actifs par date
 
 - [480 scores/rejeux](../results/experiments/20261230_world_rolling_date_feedback/REPORT.md), 96/96 BA parent, 384 nouveaux, 16 SHA,64 fixtures/4 608 préfixes décisionnels et deux reprises. BTC COUNT natif 56,182% (555/731), pool 53,967% (671/731) ; SPAN pool 2019 54,494% (38R26D,b+.758 LAST/−.364 COUNT) mais 2020–21 54,999%,36R55D,b−3.821 LAST. Maximum ONLINE XRP 2019 58,100%, zéro changement LAST ; maximum global ETH SHIFT59,088%. 14/384 positives LAST,2 LAST+COUNT (SHIFT et gelé),0 vrai ONLINE LAST+COUNT/≥60. **674 lots,52 837 évaluations/rejeux (225 H1,449 autres),5 421 historiques relus,2 953 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Couture temporelle des intervalles J1
+
+- [552 scores/rejeux](../results/experiments/20261230_d1_interval_temporal_seam/REPORT.md),486/486 BA parent,66 nouveaux,1 298 fixtures/fenêtre/924 préfixes/deux reprises. JOINT récent53,356% (130R149D,b−7,739 LAST,−3,184 COUNT),527/731 support,24 cellules,560 codes différents range ; plafond libre59,415%/supporté59,081%. JOINT-REV exact décisions six fenêtres. 2019 plafond supporté60,996% mais BA49,010%, même plafond SHIFT. Maximum prédictif56,236% EDGE2016,9/66 b positives LAST,0 LAST+COUNT/BA≥60. **675 lots,53 389 évaluations/rejeux (225 H1,450 autres),5 421 rapports historiques relus,2 953 restant.** Réserve fermée.
