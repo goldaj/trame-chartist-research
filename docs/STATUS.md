@@ -6282,3 +6282,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Décalage orienté mèches-corps J1
 
 - [360 scores/rejeux](../results/experiments/20261230_d1_tail_body_crosslag/REPORT.md),324/324 BA parent,36 nouveaux,20 bougies/6 561 mots/116 préfixes/deux reprises. TAIL-LEADS-BODY récent42,516 vsLAST57,362,183R292D (cl0 86R133D/cl1 97R159D),b−20,091 LAST/−14,597 COUNT/−12,260 rotation50,976,731/731 double. BODY-LEADS53,029 vs rotation53,002, NET45,525 cap59,813. Max réel 55,157, cap59,813 ; 8/36 b positives LAST,1 COUNT,0 deux,0 BA/cap≥60,0 alias. **789 lots,94 007 évaluations/rejeux (252 H1,537 autres),6 221 historiques relus,2 153 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Paires miroir des désaccords J1
+
+- [360 scores/rejeux](../results/experiments/20261230_gram_d1_mirror_disagreement/REPORT.md),324/324 BA parent,36 nouveaux,6 561 mots/3 240–3 240–1 944 distinctions/116 préfixes/deux reprises. SAME récent52,300 vsLAST57,362,191R227D (cl0 81R103D/cl1 110R124D),b−9,549 LAST/−4,354 COUNT/−.819 permutation49,741. OPP47,424 vs51,968 permuté,220R287D. SILENCE52,649 vs50,924, b−1,075 permutation. Max56,076 MIRROR-NONZERO-SAME-PERM 2019, cap58,601 MIRROR-SILENCE 2015, aucun transport. 6/36 b positives LAST,2 COUNT,1 deux (témoin),0 BA/cap≥60,0 alias. **790 lots,94 367 évaluations/rejeux (252 H1,538 autres),6 221 historiques relus,2 153 restant.** Réserve fermée.
