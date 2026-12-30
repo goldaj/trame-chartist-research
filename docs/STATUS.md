@@ -5812,3 +5812,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Stabilité des cellules du contraste d'amplitude à J1
 
 - [156 scores/rejeux](../results/experiments/20261230_d1_amplitude_association_stability/REPORT.md),60/60 BA parent,96 nouveaux,78125 fixtures/116 préfixes/deux reprises. ASSOC2019 ALL revient à LAST (0 couvert) ; récent ALL52,857 vs49,297 parent et LAST57,362, borne−7,346 LAST (98R112D). Cellule6 admise détruit4,505 points. JOINT ALL54,233,475/731 support,105R126D, b−6,962 LAST/−2,429 COUNT ; 0/96 b positive LAST ou ≥60,34 alias. **703 lots,57 907 évaluations/rejeux (232 H1,471 autres),5 601 historiques relus,2 773 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Persistance des rangs relatifs WORLD
+
+- [88 scores/rejeux](../results/experiments/20261230_world_pairwise_rank_persistence/REPORT.md),24/24 BA parent,64 nouveaux,16 SHA/6561 fixtures/188 préfixes/deux reprises. BTC récent JOINT729 codes différents de DOM,573 support,alias LAST57,362,plafond soutenu identique ; 7/8 codes alias, LAG7 seul56,473 b−2,124. ETH STABLE 2019 b+.772 COUNT mais−1,366 LAST ; XRP JOINT2019 plafond58,152,réel53,054 b−8,962 LAST. Max libre59,623 (témoin retardé),36/64 alias,0/64 positives LAST ou ≥60. **704 lots,57 995 évaluations/rejeux (232 H1,472 autres),5 601 historiques relus,2 773 restant.** Réserve fermée.
