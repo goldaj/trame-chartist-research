@@ -5864,3 +5864,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Transport H1 des demi-motifs ordinaux
 
 - [20 scores/rejeux](../results/experiments/20261230_h1_native_half_motif_recurrence/REPORT.md),4/4 BA parent,16 nouveaux,16 SHA/6561 fixtures/364 préfixes/deux reprises. 14/16 alias LAST54,954/57,019 ; tous supports1335/1335. JOINT1261/1252 codes différents,33/33 modifications (15R18D et11R22D),BA54,739/56,202,b−.966/−1,422 LAST,plafond55,694/57,243. 0/16 positifs LAST/COUNT/≥60. **713 lots,58 631 évaluations/rejeux (235 H1,478 autres),5 661 historiques relus,2 713 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Retour causal du label sur demi-motifs J1
+
+- [180 scores/rejeux](../results/experiments/20261230_d1_half_motif_online_feedback/REPORT.md),60/60 BA parent,120 nouveaux,6561 fixtures/116 préfixes/120 coupes+perturbations/deux reprises. AGREE EXPAND récent55,468 vs gel44,722,b+6,121,mais sous LAST57,362,b−4,349 et COUNT b−.716 ;19R37D,731 support. SIGNAGREE56,549 gel=EXPAND, JOINT51,672 et fenêtre180/retard sans gain robuste. 12/90 actualisés b+ sur gel propre,0/90 b+ LAST+COUNT, seul COUNT8 gel2015 double positif,0/120≥60. **714 lots,58 811 évaluations/rejeux (235 H1,479 autres),5 661 historiques relus,2 713 restant.** Réserve fermée.
