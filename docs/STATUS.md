@@ -5612,3 +5612,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Syntaxe des phrases LZ78 J1
 
 - [420 scores/rejeux](../results/experiments/20261230_d1_lz78_phrase_grammar/REPORT.md),366/366 BA parent,54 nouveaux,256 mots/756 préfixes/deux reprises. LZ-JOINT 2017 57,412%,bornes+1,003 LAST/+1,951 COUNT mais−3,773 inversion (57,580%); 2020–21 LZ16 51,107% (151R168D,b−8,973 LAST),723 couvertes,181 codes diff inversion ; joint 52,449 (135R154D,b−8,640 LAST),501 couvertes. 12/54 b positives LAST,2/54 LAST+COUNT (dont contrôle inversion),0≥60 et pas transport. **665 lots,49 205 évaluations/rejeux (222 H1,443 autres),5 381 rapports historiques relus,2 993 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Hiérarchie compacte stable J1
+
+- [420 scores/rejeux](../results/experiments/20261230_d1_compact_stable_hierarchy/REPORT.md),366/366 BA parent,54 nouveaux,54 triplets/756 préfixes/deux reprises. BACKOFF récent51,803% (119R157D) ; STABLE56,550 (13R22D,b−2,017 LAST,+.203 COUNT,+.299 retard,+4,888 shift),450 repli/137 C/53 CB/91 CBO. STABLE-SWAP exactement LAST57,362 malgré246 origines supportées. 2019 STABLE46,367,b−7,885 LAST. 8/54 b positives LAST,0 LAST+COUNT/≥60. **666 lots,49 625 évaluations/rejeux (222 H1,444 autres),5 381 rapports historiques relus,2 993 restant.** Réserve fermée.
