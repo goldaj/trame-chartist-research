@@ -6322,3 +6322,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Branchement des transitions ternaires J1
 
 - [396 évaluations/rejeux](../results/experiments/20261230_gram_d1_transition_branching/REPORT.md),360/360 BA parent,36 nouveaux,6 561 mots/1854–1374–1920 distinctions/116 préfixes/deux reprises. REPEAT récent54,453 vsLAST57,362 COUNT52,992 perm49,398,98R103D (cl0 6R99D/cl1 92R4D),b−5,951 LAST/−1,264 COUNT/+2,009 perm ; support699/731 cap57,380. AMBIG51,571, LAST47,207. Max54,453 cap58,404 (AMBIG2015 réel46,723),7/36 b posLAST,0 COUNT,0 deux,1 alias,0 BA/cap≥60. **796 lots,96 647 évaluations/rejeux (253 H1,543 autres),6 281 historiques relus,2 093 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique lot 214
+
+- [20 nouveaux rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_214.md), positions4 261–4 280,20/20 SHA/tailles. 3382 seuils conjoint H1 aucun dépasse CUT ; amplitude AUC .679/.615 sans gain direction ; 80,6% erreurs hors marge basse du menu ; arbre élargit oracle74,086/72,267 mais joué52,278/52,715 ; bande volume105 faux accords, cap robuste59,598 ; veto interannuel zéro bascule. **796 lots,96 647 évaluations/rejeux inchangés,6 301 historiques relus,2 073 restant.** Réserve fermée.
