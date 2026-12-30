@@ -6306,3 +6306,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique lot 212
 
 - [20 nouveaux rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_212.md), positions4 221–4 240, 20/20 SHA/tailles. Oracle votes périmés et placebo souvent supérieur, rang de correction même seuil annuel idéal max56,079/56,111 ; 10 experts couvrent98,70/93,83% réparations mais majorité55,809/54,452 ; funding nominal naïf720/8760 H et240/365 J trop tôt. **793 lots,95 311 évaluations/rejeux inchangés,6 261 historiques relus,2 113 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Décalage mèches-corps entre actifs WORLD
+
+- [472 évaluations/rejeux](../results/experiments/20261230_world_peer_tail_body_crosslag/REPORT.md),424/424 BA parent,48 nouveaux,16 SHA/105 bougies/6 561 mots +6 561 complément/188 préfixes/deux reprises. BTC PEER-TAIL-OWN-BODY récent55,713 vsLAST57,362 et COUNT57,365,55R cl1/57D cl0,b−3,631/−4,224/−2,436 rotation. OWN-TAIL-PEER-BODY alias LAST deux fenêtres. Max58,137 XRP2019 cap59,804, récent52,305. 0/48 b positives LAST ou COUNT,0 BA/cap≥60,2 alias. **794 lots,95 783 évaluations/rejeux (253 H1,541 autres),6 261 historiques relus,2 113 restant.** Réserve fermée.
