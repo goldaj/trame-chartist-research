@@ -5904,3 +5904,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Transport H1 du renouvellement du panier top3
 
 - [20 scores/rejeux](../results/experiments/20261230_h1_native_extreme_basket_turnover/REPORT.md),4/4 BA parent,16 nouveaux,16 SHA/19683 fixtures+9 rotations/364 préfixes/deux reprises. 788/804 renouvellements sur1335, 0/2670 diff PAIR/OLD, 16/16 alias LAST54,954/57,019 ; tous dual1335/1335. Plafond JOINT55,330/57,829,0 décision modifiée. 0/16 positifs LAST/COUNT/≥60. **721 lots,59 219 évaluations/rejeux (237 H1,484 autres),5 701 historiques relus,2 673 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Retour causal du label sur renouvellement top3 J1
+
+- [192 scores/rejeux](../results/experiments/20261230_d1_extreme_basket_online_feedback/REPORT.md),72/72 BA parent,120 nouveaux,19683 fixtures+9 rotations/116 préfixes/120 coupes+perturbations/deux reprises. JOINT ROLL180 récent56,458 vs gel50,296 b+2,099 propre,195R144D,388/731 soutien ; b+0,283 COUNT8 mais−2,091 LAST57,362. PAIR EXPAND54,876,73R56D b−1,717 gel/−5,023 LAST. 9/90 b+ gel, seul MODE EXPAND2019 56,787 b+ LAST/COUNT mais−0,302 gel ; 0/90 les trois,0/120≥60. **722 lots,59 411 évaluations/rejeux (237 H1,485 autres),5 701 historiques relus,2 673 restant.** Réserve fermée.
