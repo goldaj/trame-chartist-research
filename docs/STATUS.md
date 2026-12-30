@@ -5848,3 +5848,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Chiralité et factorisation H1 native
 
 - [36 scores/rejeux](../results/experiments/20261230_h1_native_factorized_chirality/REPORT.md),4/4 BA parent,32 nouveaux,16 SHA/78125 fixtures/364 préfixes/deux reprises. 30/32 alias LAST,16/16 factorisés exact LAST54,954/57,019 malgré support 1335/1335. JOINT1307/1306 codes différents,28/29 modifications,14R0/14D1 puis16R0/13D1, BA54,855/57,207, b−.722/−.414 LAST ; plafond55,952/57,550. 0/32 b positives LAST/COUNT ou≥60. **710 lots,58 463 évaluations/rejeux (234 H1,476 autres),5 641 historiques relus,2 733 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Projection du marché de pairs antérieure au token WORLD
+
+- [88 scores/rejeux](../results/experiments/20261230_world_antecedent_market_projection/REPORT.md),24/24 BA parent,64 nouveaux,16 SHA/6561 fixtures/188 préfixes/deux reprises. BTC BETA-Q récent246 codes différents/731 support,52,444 vsLAST57,362,143R172D,b−8,670 ; AFF-Q52,088,b−9,604. BETA-CAT489 codes différents,657 support,alias LAST. JOINT700 codes,657 support,53,243,b−7,757,cap libre58,110/soutenu57,362. Tous plafonds soutenus BTC récent égaux LAST. Max cap58,635 XRP ROT2019,alias LAST.18/64 alias,0 positifs LAST/≥60,1 COUNT alias. **711 lots,58 551 évaluations/rejeux (234 H1,477 autres),5 641 historiques relus,2 733 restant.** Réserve fermée.
