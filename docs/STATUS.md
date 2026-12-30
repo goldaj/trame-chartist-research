@@ -6004,3 +6004,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Visibilité horizontale des rendements GRAM J1
 
 - [72 scores/rejeux](../results/experiments/20261230_gram_d1_return_visibility_graph/REPORT.md),12/12 BA parent,60 nouveaux,6 561 fixtures (2 247 distinctions abs,3 016 rev),116 préfixes/deux runs. VIS-SIGNED récent55,783 vsLAST57,362,104R99D (cl0 6R96D/cl1 98R3D),b−4,062 LAST,−0,893 rang ;448/731 codes différents du rang. b+0,994 ABS/+1,137 SIGN, mais contrôles d'ordre négatifs. Deux positifs LAST2019 concernent REV/ROT ;6/60 posLAST,1 COUNT,0 deux/≥60. Max BA56,016 2018,cap58,900. **740 lots,74 327 évaluations/rejeux (241 H1,499 autres),5 801 historiques relus,2 573 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Deux lectures synchronisées WORLD J1
+
+- [88 scores/rejeux](../results/experiments/20261230_world_joint_two_read/REPORT.md),24/24 BA parent,64 neufs,16 SHA/6 561 fixtures/188 préfixes/deux runs. BTC SYNC/ASYNC/SAME exact LAST51,005/57,362,140/381 codes différents récents ; FIX4 55,775 (48R cl0/70D cl1), OWN54,745,PEER53,103.14/64 alias,0 bornes positives LAST ou COUNT et0 BA≥60. Max BA58,100 alias XRP2019 ; trois caps horsBTC ≥60 (XRP OWN60,460, LTC SAME61,164, **XRP ROT64,118 réel54,729**), pas de prévision. **741 lots,74 415 évaluations/rejeux (241 H1,500 autres),5 801 historiques relus,2 573 restant.** Réserve fermée.
