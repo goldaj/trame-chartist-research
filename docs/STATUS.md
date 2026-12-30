@@ -6112,3 +6112,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Transport H1 de la concordance ordinale prix-volume
 
 - [20 scores/rejeux](../results/experiments/20261230_h1_volume_kendall/REPORT.md), 4/4 BA parent,16 nouveaux,16 SHA/6 561 fixtures/364 préfixes/deux reprises. 14/16 alias LAST54,954/57,019 malgré SIGNED/ROT 985/994 codes distincts et support complet. RANGE55,040/56,244,10R8D puis5R15D (classe0 R, classe1 D),b−0,513/−1,298 LAST ; aucune borne positive aux témoins, cap dual max56,154 ancien, récent tous57,019. **757 lots,88 251 évaluations/rejeux (245 H1,512 autres),6 001 historiques relus,2 373 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 200
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_200.md), 20/20 SHA et tailles (24528 octets). H.4.1 plafond calendrier T1 55,997 %, transfert cumulé 56,533 %, témoins similaires. Reset386/406 reprises →9/12 bascules, placebos égalent. Horloges décalées ±1 h renversent90,8 % signes, venue BTC change680/289 verdicts, pas de transport. Pondération séance24 h = poids heure, doublons non indépendants. Natif Kraken b+0,012 en2020,−0,217 en2021. **757 lots,88 251 évaluations/rejeux inchangés,6 021 historiques relus,2 353 restant.** Réserve fermée.
