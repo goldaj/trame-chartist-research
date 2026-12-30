@@ -6172,3 +6172,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Âge des franchissements prix-volume H1
 
 - [48 scores/rejeux](../results/experiments/20261230_h1_causal_volume_crossing_age/REPORT.md),36/36 BA parent,12 nouveaux,16 SHA/6 561 fixtures/364 préfixes/deux reprises. 12/12 nouveaux alias LAST54,954/57,019, zéro R/D, 986–1082 codes différents SIGNED sur1335, double appui complet. Maximum plafond dual55,694 ancien ENTER-ROT/57,510 récent AGE-ROT ;0 bornes positives ou BA/cap≥60. **768 lots,89 427 évaluations/rejeux (247 H1,521 autres),6 081 historiques relus,2 293 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Blocs de désaccord prix-volume GRAM
+
+- [180 scores/rejeux](../results/experiments/20261230_gram_d1_causal_disagreement_blocks/REPORT.md),144/144 BA parent,36 nouveaux,65 536 fixtures binaires +6 561 ternaires/116 préfixes/deux reprises. MAX récent53,598 vsLAST57,362,131R135D (cl0 1R134D/cl1 130R1D),b−6,406 LAST/−2,269 COUNT,702/731 double appui. LATE53,731 vsROT48,944,b−0,564 contre rotation. Max BA54,710 BAL-ROT2018, max cap59,054 LATE-ROT récent réel48,944. 3/36 b positives LAST,0 COUNT,0 deux ou BA/cap≥60,0 alias. **769 lots,89 607 évaluations/rejeux (247 H1,522 autres),6 081 historiques relus,2 293 restant.** Réserve fermée.
