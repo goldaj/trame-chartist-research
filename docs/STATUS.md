@@ -6246,3 +6246,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Écart d'ouverture et corps H1
 
 - [100 scores/rejeux](../results/experiments/20261230_h1_open_gap_body_contrast/REPORT.md),88/88 BA parent,12 nouveaux,16 SHA/125 géométries/6 561 mots/364 préfixes/deux reprises. GAP et CONFLICT exact LAST deux fenêtres,8/12 alias, tous double1 335/1 335. BODY récent56,395 vsLAST57,019,15R classe1/24D classe0,b−1,301 LAST/−1,321 COUNT/−1,648 rotation. BODY-ROT57,076 mais b−.811 LAST. Cap double max57,947 GAP réel57,019.0/12 bornes positives LAST ou COUNT,0 BA/cap≥60. **783 lots,92 223 évaluations/rejeux (251 H1,532 autres),6 161 historiques relus,2 213 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 208
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_208.md),20/20 SHA et tailles (28 605 octets). H1 2 359/J1 25 erreurs unanimement hors menu, cap correction exclusive65,093/57,376 ; USDC130 nouvelles vs115 placebo médian, canal+5,115 pp = médiane ; tresse pondérée vs masquée une décision, 2018–19 sous TWIN à activation stable. Cascade expansive62,219 printemps (10R10D) mais52,793 S2 vs55,738 ; retard66,301 printemps. Tous les75 mots synthétiques nouveaux réalisables avec une seule substitution de place. **783 lots,92 223 évaluations/rejeux inchangés,6 181 historiques relus,2 193 restant.** Réserve fermée.
