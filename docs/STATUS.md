@@ -5912,3 +5912,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 185
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_185.md),20/20 SHA et tailles (27 119 o). Déclencheur fort709/710 clôtures TRAIN ; certificat suppression = barrière±3 +60 veto ; aire du retour96,78 % opposée dernier mouvement. Codeur uniforme plus de fronts, surprise 2,38 %, mémoire augmente aussi fronts IID. Accord partagé croît mais fiabilité décroît ; âge élimine41 664 accords naïfs, pagination fabrique908 fronts. Routeur anticipé7 108R0D, après retard1 2 736R2 736D. Distinguer maturité, couverture, décision différente, transport. **722 lots,59 411 évaluations/rejeux inchangés,5 721 historiques relus,2 653 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Flux de rang aux frontières J1
+
+- [72 scores/rejeux](../results/experiments/20261230_d1_rank_boundary_flux/REPORT.md),24/24 BA parent,48 nouveaux,19 683 fixtures/116 préfixes/deux reprises. ABS-FLUX récent 51,518 vs LAST57,362,731 dual et plafond identique; SIGNED-FLUX51,706,166R212D,b−10,344 LAST,710 dual,cap58,928. ABS-PAIR2017 cap libre61,511/dual60,328 (318/365),réel53,353; 2019 55,259,b+1,098/+1,188 LAST/COUNT, récent50,670; REV exact 6/6. 5/48 positifs LAST,1 COUNT,1 les deux,0≥60. **723 lots,59 483 évaluations/rejeux (237 H1,486 autres),5 721 historiques relus,2 653 restant.** Réserve fermée.
