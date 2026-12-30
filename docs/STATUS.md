@@ -5940,3 +5940,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Transport du contraste d'amplitude frontal WORLD
 
 - [152 scores/rejeux](../results/experiments/20261230_world_boundary_amplitude_contrast/REPORT.md), 88/88 BA parent,64 neufs,16 SHA/6 561 fixtures/188 préfixes/deux runs. BTC 383/731 amplitude propre/pairs distinctes,344 amplitude/rang ; DIFF-AMP55,422 vsLAST57,362,73R74D séparées par classe,b−4,491. FLUX-AMPMAG56,075,317 support,capLAST. Retard56,933,42R38D mais b−2,128 LAST. ETH2019 PEER-AMP58,705 (52,742 récent), XRP2019 cap RES-AMP60,339 réel56,086. 2/64 alias,0 posLAST,3 COUNT,0 les deux/≥60. **727 lots,59 959 évaluations/rejeux (238 H1,489 autres),5 761 historiques relus,2 613 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Amplitudes frontales J1
+
+- [120 scores/rejeux](../results/experiments/20261230_d1_boundary_amplitude_contrast/REPORT.md),72/72 BA parent,48 nouvelles,19 683 fixtures/116 préfixes/deux runs. 344/731 END-AMP/rang distincts,445 END/MID ; END51,442 vsLAST57,362,100R152D (cl0 66R41D/cl1 34R111D),capLAST. MID53,480 ; SIGNED54,650 ; FLUX-AMPMAG50,464,capLAST. END2019 56,138 b+1,380/+1,663 LAST/COUNT, REV exact 6/6 alias : une seule règle indépendante, non transportée. 6/48 posLAST,2 COUNT,2 deux (alias),0≥60 ; max cap soutenu59,846 (2015). **728 lots,60 079 évaluations/rejeux (238 H1,490 autres),5 761 historiques relus,2 613 restant.** Réserve fermée.
