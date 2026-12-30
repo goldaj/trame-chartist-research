@@ -6180,3 +6180,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Chocs bornés de volume WORLD
 
 - [232 scores/rejeux](../results/experiments/20261230_world_bounded_volume_shock/REPORT.md),184/184 BA parent,48 nouveaux,16 SHA/6 561 fixtures nouvelles/188 préfixes/deux reprises. BTC trois bras réels LAST exact57,362,545–584 codes nouveaux,620–720 appui ; HALF contre rotation52,822 b+1,762 mais rotation dégradée. ENERGY-ROT57,427,59Rcl0/70Dcl1,b−2,376 LAST. Max BA58,100 XRP alias LAST, cap58,742 ETH-ROT2019 réel45,558.18/48 alias,0 bornes positives LAST/COUNT ou BA/cap≥60. **770 lots,89 839 évaluations/rejeux (247 H1,523 autres),6 081 historiques relus,2 293 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 204
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_204.md),20/20 SHA et tailles (25001 octets). Proxy réel résidu 104→11 oppositions certifiées, cap24h66,890→55,123, cap1h53,830 ; écho504h mais21 éditions, coefficient nul. Réentrée cap75,31 réel53,396 ; tresse cap69,442 16R21D ; certificat suppression cap67,035 8R7D. Horloge, certification et activations ≠ gain réel ; mémoire +8,87 % tokens mais409R513D. **770 lots,89 839 évaluations/rejeux inchangés,6 101 historiques relus,2 273 restant.** Réserve fermée.
