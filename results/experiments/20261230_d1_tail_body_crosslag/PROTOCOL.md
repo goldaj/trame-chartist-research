@@ -1,0 +1,13 @@
+# J+1 — Décalage orienté entre mèches et corps
+
+Préenregistrement du 30 décembre 2026 à 22 h 52 Europe/Paris. Parent [recouvrement du corps et de la fourchette](../20261230_d1_consecutive_body_range_reuse/REPORT.md), 324 scores attendus à l'identique. Question distincte : la succession pression des mèches puis corps signé est-elle plus informative que l'ordre inverse, même avec marges fixes ? Ne pas confondre avec causalité intrabougie ou exécution d'un ordre.
+
+## Données, transformées et témoins
+
+Bitstamp BTC/USD D1, source publique épinglée `17f987a290a2470940c07cc83e5f6fa05072f56a` ; fichier `research/data/reference/btcusd-bitstamp-d1-2012-2026H1.csv` **lignes 1–3654 seulement**, LF terminal, FNV-1a 64 `8bc16902c74ab2e0`. Aucun prix ou vecteur individuel publié, aucune donnée ultérieure à 2021. Une bougie est complète à l'origine, cible clôture suivante strictement positive; égalité classe 0. Entiers centimes.
+
+Sur 8 bougies closes, a = signe(mèche basse moins haute), b = signe(clôture moins ouverture). Trois compteurs : somme a[t−1]b[t], somme b[t−1]a[t], différence. Les sept liens internes seulement; ni retour circulaire réel, ni interprétation de l'ordre des extrêmes d'une bougie. Signes conjoints invariants à la réflexion; la réflexion inverse les deux signes, pas leurs produits. Le contrôle fait tourner b d'un cran dans la fenêtre fermée, même alphabet et marges. Les mêmes classes −fort, −faible, 0, +faible, +fort (bornes −3, 0, +3) et stratification par dernier signe net que le parent, 10 états par bras, six nouveaux bras. Comparateur LAST ajusté TRAIN et COUNT8 appariés, ainsi que rotation propre. Aucun nouveau choix de seuil sur résultat.
+
+Six origines : tests 2015, 2016, 2017, 2018, 2019, 2020–21. TRAIN antérieur à l'année de CAL précédant le test; 5 observations de chaque classe pour activer; lissage 4; repli LAST si insuffisant. Plafond rétrospectif des cellules doublement supportées TRAIN et CAL, pas une prévision. TWIN gelé descriptif56,317% seulement, pas comparateur apparié. Bootstrap circulaire 1000 blocs de 30, graines 20261229+année, borne unilatérale95%, aucune promotion en cas d'échec face à un témoin, absence de transport, ou en deçà de 60% et borne absolue60% sur lot indépendant intact. La réserve 2022–26 reste fermée.
+
+Tests synthétiques : 20 bougies, 6561 mots ternaires et invariance affine, réflexion conjointe, échange/reversal, distinctions de rotation; vérifications de préfixes; 2 replays indépendants déterministes mono-exécution ≤60s chacun. Publication code et agrégats, pas de sortie par origine. Le nouveau test est exploratoire, n'est pas une validation indépendante (mêmes fenêtres déjà étudiées). 36 nouveaux scores +324 replays =360, résultats négatifs inclus.
