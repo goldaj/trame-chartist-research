@@ -6136,3 +6136,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 201
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_201.md),20/20 SHA et tailles (23569 octets). Garde Kraken 629R630D, résidus récents925R1137D, trois erreurs765R1035D/plafond57,454. Refrain6 771 tokens→148 décisions, traversées4 868 rangs→192 décisions. Contraste après retour en partie mécanique, séjour cap60,365 exige92,14 % réparations idéales sans dommage, réel50,217. Petit arbre ignore ordre/retour, quatre décisions identiques. M2 cinq éditions/an. **761 lots,88 655 évaluations/rejeux inchangés,6 041 historiques relus,2 333 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Déplacement ordinal prix-volume GRAM
+
+- [108 scores/rejeux](../results/experiments/20261230_gram_d1_rank_displacement/REPORT.md),72/72 BA parent,36 nouveaux,6 561 fixtures/116 préfixes/deux reprises. L2 récent56,415 vsLAST57,362,9R14D (classe0 1R14D/classe1 8R0D),b−2,012 LAST/+0,172 COUNT,513 codes distincts/701 double appui,cap LAST. L1 46,864 vsROT50,091 ; MOMENT53,464 vsROT50,609. Max cap dual59,110 MOMENT-ROT2018 réel55,421 ; récent57,981.3/36 bornes positives LAST,2 COUNT,0 deux ou BA/cap≥60. **762 lots,88 763 évaluations/rejeux (245 H1,517 autres),6 041 historiques relus,2 333 restant.** Réserve fermée.
