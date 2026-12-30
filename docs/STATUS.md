@@ -5728,3 +5728,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Ablation de stabilité semi-variation J1
 
 - [132 scores/rejeux](../results/experiments/20261230_d1_semivariance_stability_ablation/REPORT.md),72/72 BA parent,60 nouveaux,1875 fixtures/116 préfixes codes/840 portes/2 reprises. Q récent exact direction parent pour toutes portes malgré731→456 support ; Q-HALF2019 parent55,307, SUPPORT54,975 b+.113 LAST/−.616 COUNT, BOTH52,248, récent BOTH54,944 b−5,206 LAST. Cell26 récent accord TRAIN halves+CAL,56Rcls1/68Dcls0 contribution−3,175pp, portes incapables détecter.13/60 positives LAST,1 deux refs seulement placebo2017,0/48 vrai,0≥60. **688 lots,56 585 évaluations/rejeux (228 H1,460 autres),5 501 historiques relus,2 873 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 175
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_175.md),20/20 SHA et tailles. Flux Bitfinex 3 erreurs inédites +.161pp oracle ; rang168h gain2020 borne+.078 puis non transporté, fréquences stables mais Jaccard fronts40%; filtre chaîne2 nettes au lieu6 ; D1 PAXG-taux une unique réparation, H.4.1 plafonds55,385/55,089 ; quatre bras nominal/réel coefficients zéro. **688 lots,56 585 évaluations/rejeux inchangés,5 521 historiques relus,2 853 restant.** Réserve fermée.
