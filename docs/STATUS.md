@@ -5803,3 +5803,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 179
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_179.md),20/20 SHA et tailles. Rang volatilité bas47→193 mais aucune bascule expert ; routeur28j57,925 vs fixe58,791,27 décisions malgré199 usages ; course volume oracle96,416 mais53,799 sousTWIN55,698, couverture/horloge confondues ; ordre ABA modifie cadence ; boucle365 tokens/6 décisions ; persistance masquée alias dernier signe ; flux stablecoin calme battu par témoin hasard. **701 lots,57 691 évaluations/rejeux inchangés,5 601 historiques relus,2 773 restant.** Réserve fermée.
+
+
+### 30 décembre 2026 · Expansion et contraction d'amplitude J1
+
+- [60 scores/rejeux](../results/experiments/20261230_d1_amplitude_acceleration_direction/REPORT.md),12/12 BA parent,48 nouveaux,78125 fixtures/116 préfixes/deux reprises. ASSOC2019 54,279 b−.792 LAST/−3,262 COUNT,récent49,297 (168R224D,b−13,427 LAST),722 dual/plafond57,362. JOINT54,059 b+1,981 vsASSOC mais−7,180 LAST/−2,682 COUNT/−2,758 LAG7,106R128D,plafond57,435. 1/48 b positive LAST uniquement2015 sous COUNT,0 LAST+COUNT/≥60,3 alias ; plafond max libre57,985/dual57,497. **702 lots,57 751 évaluations/rejeux (232 H1,470 autres),5 601 historiques relus,2 773 restant.** Réserve fermée.
