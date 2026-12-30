@@ -1,0 +1,8 @@
+# Préenregistrement — Récurrence des demi-motifs ordinaux H1 natif
+
+30 décembre 2026. Transport de la représentation des demi-motifs de J1 (résultat négatif) à une autre fréquence, sans modifier l'alphabet ni ses seuils. Hypothèse : une répétition ou inversion de l'ordre des rendements entre deux sous-fenêtres peut être plus utile en horaire.
+
+- BTC/USD Bitstamp H1 natives et 16 hashes du lot h1_native_factorized_chirality : TRAIN 4 215, CAL 4 416 en 2018, deux fenêtres DEV 2019 août–sept et nov–déc de 1 335 origines chacune. Bougies closes, 8 rendements ppm, préchauffage 128, mêmes cibles t+1 et mêmes segments non comblés.
+- Exactement mêmes AGREE, TIE, TERMINAL, SIGNAGREE, JOINT, ROT, REV et LAG7 que J1 ordinal_half_motif_recurrence ; comparaisons ordinales des six paires entre deux moitiés de 4 rendements, support de 5 par classe TRAIN, lissage 4/K, repli LAST, plafonds libre et dual TRAIN/CAL. LAST et COUNT8 parents, 4 replays et 16 nouveaux scores =20 total. 
+- 6 561 mots ternaires exhaustifs (produits de différences, invariances affines séparées, échange, renversement, absence, terminal), 364 préfixes recalculés, 16 SHA, deux reprises identiques. Bootstrap 1000 blocs 24 h graines 20261229+k. Un CPU <=60s/exécution. BA, borne, R/D par classe, support, capacité et alias exact REV. 
+- Comparaisons appariées, pas de tuning ; une piste doit battre LAST, COUNT8 et contrôles sur les deux fenêtres, puis confirmer une borne BA ≥60 % sur un lot indépendant autorisé. Aucun accès réserve 2022–26, pas de CUT par origine apparié, aucun ordre, PnL, poids ou résultat individuel publié.
