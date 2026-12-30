@@ -5620,3 +5620,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Tables compactes causales H1
 
 - [202 scores/rejeux](../results/experiments/20261230_h1_compact_causal_tables/REPORT.md),166/166 BA parent,24 nouveaux MONITOR et12 développement ;16 SHA/364 préfixes/deux reprises. FULL-STABLE 54,703/57,558%,15R19D puis23R16D, bornes LAST −0,927/−0,206 pt et COUNT −1,300/−0,229; couverture336/409 sur1335, vs971/1027 au plafond oracle double. SHALLOW exactement LAST, HIER=FULL hors témoins. Seuls témoins SHIFT positifs LAST+COUNT,0 vrais bras positifs,0≥60. **667 lots,49 827 évaluations/rejeux (223 H1,444 autres),5 381 rapports historiques relus,2 993 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Voisinage des tokens natifs J1
+
+- [492 scores/rejeux](../results/experiments/20261230_d1_token_neighbor_kernel/REPORT.md),420/420 BA parent,72 nouveaux,512 triplets/fenêtre/1008 préfixes/deux reprises. KNN16 récent49,839% (151R198D),731/731 supportées,541 correspondances exactes,25,41 voisins/rayon1,85 ; KNN64 pondéré50,758 (192R235D,b−11,126 LAST). Maximum du lot = retard2018 55,774%, max récent = retard55,103. 5/72 b positives LAST dont4 témoins,0 LAST+COUNT/≥60. **668 lots,50 319 évaluations/rejeux (223 H1,445 autres),5 381 rapports historiques relus,2 993 restant.** Réserve fermée.
