@@ -6222,3 +6222,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relations à la fourchette précédente J1
 
 - [216 scores/rejeux](../results/experiments/20261230_d1_prior_range_event_contrast/REPORT.md),180/180 BA parent,36 nouveaux,6 561 ternaires/525 géométries/116 préfixes/deux reprises. SHIFT récent53,038 vsLAST57,362,111R138D (cl0 41R79D/cl1 70R59D),b−7,256 LAST,−3,437 COUNT,+.213 rotation ; REJECT52,983 b+1,155 rotation mais sous témoins ; CLOSEOUT49,634 <rot55,269. Cap SHIFT/REJECT récent exact LAST. Max56,427 SHIFT-ROT2017 et cap59,197 en2015 réel48,978.3/36 b positives LAST,2 COUNT,0 deux ou BA/cap≥60,0 alias. **778 lots,91 167 évaluations/rejeux (249 H1,529 autres),6 141 historiques relus,2 233 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Transport horaire des fourchettes successives
+
+- [88 scores/rejeux](../results/experiments/20261230_h1_prior_range_event_transport/REPORT.md),76/76 BA parent,12 nouveaux,16 SHA/6 561 ternaires/525 géométries/364 préfixes/deux reprises. 6/6 réels = LAST exact54,954/57,019 ; 10/12 alias, tous double1 335/1 335,1049–1117 codes distincts SIGNED. REJECT-ROT seul change30 puis41 décisions (15R15D,13R28D), réel b+.465 face à rotation récente car dégradation témoin. Max cap58,213 REJECT récent, réel57,019.0/12 b positives LAST/COUNT ou BA/cap≥60. **779 lots,91 255 évaluations/rejeux (250 H1,529 autres),6 141 historiques relus,2 233 restant.** Réserve fermée.
