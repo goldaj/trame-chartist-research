@@ -5992,3 +5992,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Deux lectures adaptatives d'amplitude GRAM J1
 
 - [72 scores/rejeux](../results/experiments/20261230_gram_d1_two_read_adaptive_budget/REPORT.md),12/12 témoins exacts,60 nouveaux,6 561 fixtures/116 préfixes/deux reprises. OPP récent48,589,66R129D,b−11,433 LAST ; 0/18 b positives vs lectures fixes, AGE55,052 b+3,723 vsOPP,ROT53,630 b+2,239. SAME2018 58,931 b−0,810 LAST puis50,326 ; OPP-SIGN2019 55,028 seul b positives LAST+COUNT puis48,328.7/60 b posLAST,0≥60,cap dual max58,931. **737 lots,74 159 évaluations/rejeux (240 H1,497 autres),5 801 historiques relus,2 573 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Transport H1 à deux lectures d'amplitude
+
+- [24 scores/rejeux](../results/experiments/20261230_h1_two_read_adaptive_budget/REPORT.md),4/4 BA parent,20 nouveaux,16 SHA/6 561 fixtures/364 préfixes/deux reprises. 18/20 = LAST54,954/57,019 ; soutien OPP intégral, SAME582/588 codes différents,0 décision. AGE23R28D/13R21D entièrement asymétrique par classe,b−1,057/−1,191 LAST. Max cap dual55,411 AGE/57,473 ALL8 hors budget.0/20 b positives LAST/COUNT/≥60. **738 lots,74 183 évaluations/rejeux (241 H1,497 autres),5 801 historiques relus,2 573 restant.** Réserve fermée.
