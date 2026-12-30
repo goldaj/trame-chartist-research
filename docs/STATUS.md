@@ -6024,3 +6024,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Null conditionnel de visibilité WORLD
 
 - [12 888 diagnostics/rejeux](../results/experiments/20261230_world_visibility_matched_null/REPORT.md),88/88 BA/soutiens/caps parent,64 caps+12 736 rotations,16 SHA/6 561 fixtures/188 préfixes/deux runs. **XRP2019 RES-VIS61,161 cap et BA ; 3/199 caps≥réel,2/199 scores gelés≥réel,15/199 caps et8/199 gelés≥60 ; XRP récent53,088 BA,110/199≥réel.** 3/64 caps et5/64 BA >Q95 descriptif,98/12 736 caps et17 scores gelés nulls≥60 ; BTC2 caps/0 gelés (max cap60,763), récent0. BTC récent RES56,731,Q95 gelé57,834,cap58,076<Q9558,223. Diagnostic postérieur, zéro stratégie. **743 lots,87 391 évaluations/rejeux (241 H1,502 autres),5 841 historiques relus,2 533 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 192
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_192.md), 20/20 SHA et tailles (24 551 o). 8 332 émissions d'aire perdent le seuil terminal ; fusion compressée exacte mais date ambiguë dans 54/149 groupes ; 8 238 clôtures changent avec véto local. Les deux signes et le net favorisent des cibles distinctes. À deux lectures, DP n'améliore pas la certification des traversées ; 60,27 % de certification globale à ±6 mais zéro vraie traversée. Trois lectures adaptatives donnent seulement 49 retours vrais supplémentaires devant l'alternance fixe. **743 lots,87 391 évaluations/rejeux inchangés,5 861 historiques relus,2 513 restant.** Réserve fermée.
