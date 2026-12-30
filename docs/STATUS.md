@@ -5680,3 +5680,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Couverture minimale d'intervalles J1
 
 - [618 évaluations/rejeux](../results/experiments/20261230_d1_interval_stabbing_grammar/REPORT.md),552/552 BA parent,66 nouveaux,1296 fixtures/fenêtre/924 préfixes/deux reprises. JOINT corps récent49,965% (139R193D,b−11,608 LAST/−6,095 COUNT8),683/731 support,14 cellules,628 codes distincts range ; plafond libre57,613%/supporté57,362%. RANGE-N55,925% b−4,270 LAST/+0,150 COUNT8,plafond supporté58,943%. Max candidat56,978% RANGE-JOINT2016 b+2,206 LAST/−4,000 COUNT8 puis51,107%2019. Max oracle libre59,469%/supporté58,943%.9/66 positives LAST,0 LAST+COUNT/≥60. **679 lots,54 497 évaluations/rejeux (226 H1,453 autres),5 441 historiques relus,2 933 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Transition de label lors du retour dans une cellule J1
+
+- [72 évaluations/rejeux](../results/experiments/20261230_d1_same_cell_label_transition/REPORT.md),12/12 BA parents,60 scores,128 fixtures mémoire/60 préfixes,2 reprises exactes. COUNT8 LAST-RETURN récent51,194% vs CELL53,020,108 changements b−4,173 CELL/−10,770 LAST. COMPACT PAIR-RETURN51,503%,69 changements,b−.219 CELL/−9,217 LAST. GLOBAL-LAST exact CELL 12/12. Max56,638% en2015,9/60 positives LAST,0 LAST+COUNT8/≥60. **680 lots,54 569 évaluations/rejeux (226 H1,454 autres),5 441 historiques relus,2 933 restant.** Réserve fermée.
