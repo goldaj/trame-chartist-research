@@ -5776,3 +5776,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Transport H1 des excursions contiguës
 
 - [24 scores/rejeux](../results/experiments/20261230_h1_native_contiguous_excursions/REPORT.md),4/4 BA parent,20 nouveaux,16 SHA/6561 fixtures/364 préfixes/deux reprises. ORDER878/893 codes distincts d'EXC,1333/1335 puis1335/1335 dual,0 décisions. JOINT54,425/57,592 vsLAST54,954/57,019 (64R71D/74R67D,b−1,945/−.606 LAST), récent R31/D46 classe0 et R43/D21 classe1. 18/20 alias,0/20 b positives LAST/COUNT/≥60,plafond max libre/dual58,213. **697 lots,57 391 évaluations/rejeux (231 H1,466 autres),5 561 historiques relus,2 813 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Barycentres temporels des masses signées J1
+
+- [66 scores/rejeux](../results/experiments/20261230_d1_signed_mass_barycentre/REPORT.md),18/18 BA parent dont BAG,48 nouveaux,6561 mots×3/116 préfixes/deux reprises. MASS-REV renommage exact,727 codes distincts mais0 décisions récent. MASS50,421 (96R145D,b−10,193 LAST57,362) ; SEPARATION55,692 b+1,701 MASS mais −5,209 LAST/−.473 COUNT,114R123D. JOINT53,997,plafond58,250. 5/54 b positives LAST dont témoins/rejeu,0 LAST+COUNT/≥60,plafond max libre59,080/dual58,798 ROT2019. **698 lots,57 457 évaluations/rejeux (231 H1,467 autres),5 561 historiques relus,2 813 restant.** Réserve fermée.
