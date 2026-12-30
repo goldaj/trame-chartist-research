@@ -6314,3 +6314,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Support et accord de calibration J1
 
 - [468 évaluations/rejeux](../results/experiments/20261230_d1_joint_calibration_agreement/REPORT.md),396/396 BA parent,72 nouvelles politiques DUAL/AGREE,116 préfixes/deux reprises. LEADS récent parent50,473→54,460→56,115 ; support342→121/731,31R38D,b+2,428 vs parent mais −2,942 LAST/−0,044 COUNT/−.910 rot. TAIL-REUSE2019 54,479→52,584→49,244 ; récent AGREE53,737. Max57,362 alias LAST,3/72 b positives LAST,7 COUNT,0 deux,5 alias,0 BA≥60. **795 lots,96 251 évaluations/rejeux (253 H1,542 autres),6 261 historiques relus,2 113 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique lot 213
+
+- [20 nouveaux rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_213.md), positions4 241–4 260,20/20 SHA/tailles. CENSOR coupes oracle73,662 vs rotation72,672, majorité54,501<CUT55,714 ; meilleur seuil rétrospectif FX max57,813 vs oracle68,499 ; Brier2021 gain uniquement directions inchangées ; reconstruction PAXG zéro bascule malgré repère brut16H/1J. **795 lots,96 251 évaluations/rejeux inchangés,6 281 historiques relus,2 093 restant.** Réserve fermée.
