@@ -5752,3 +5752,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Redistribution du volume notionnel approché J1
 
 - [96 scores/rejeux](../results/experiments/20261230_world_turnover_share_grammar/REPORT.md),24/24 BA parent,72 nouveaux,16 SHA/256 fixtures/188 préfixes/deux reprises. BTC récent 7/9 exact LAST57,362 ; SHARE-HHI591 codes distincts,630/731 support,0 décisions ; SHARE-MED55,487 (67R95D,b−4,474 LAST),HHI-DAY53,857 b−6,006. Tous les plafonds BTC récent exactement LAST ; XRP2019 meilleur plafond59,246, réel58,002 b−2,439 LAST. 32/72 alias,0/72 b positives LAST/≥60. **692 lots,57 009 évaluations/rejeux (229 H1,463 autres),5 541 historiques relus,2 833 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Rang natif des déplacements par volume H1
+
+- [22 scores/rejeux](../results/experiments/20261230_h1_native_impact_rank/REPORT.md),4/4 BA parent,18 nouveaux,16 SHA/6561 fixtures/364 préfixes/deux reprises. 16/18 alias LAST malgré centaines de codes divergents et support complet. IMPACT-JOINT54,459/57,605 vsLAST54,954/57,019 (21R30D puis27R20D, toutes R classe1/D classe0,b−1,310/−.263 LAST/−1,618/−.271 COUNT),plafond max58,090.0/18 b positives LAST/COUNT/≥60. **693 lots,57 031 évaluations/rejeux (230 H1,463 autres),5 541 historiques relus,2 833 restant.** Réserve fermée.
