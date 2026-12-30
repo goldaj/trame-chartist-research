@@ -5793,3 +5793,8 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Barycentres résiduels WORLD
 
 - [96 scores/rejeux](../results/experiments/20261230_world_residual_mass_centers/REPORT.md),24/24 BA parent,72 nouveaux,16 SHA/6561 fixtures/188 préfixes/deux reprises. BTC récent RES-CENTER373 codes distincts/726 support, exact LAST57,362 ; plafond soutenu57,362. JOINT57,206,542 support/50R classe0/61D classe1,b−2,016 LAST/−1,880 COUNT,plafond57,956. XRP2019 FACTOR58,937 b−2,877 LAST,2020–21 55,634 sous LAST56,684. REV exact sur8/8.32/72 alias,0/72 b positives LAST/≥60,5 positives COUNT dont3 alias. Plafond max59,495. **700 lots,57 667 évaluations/rejeux (231 H1,469 autres),5 581 historiques relus,2 793 restant.** Réserve fermée.
+
+
+### 30 décembre 2026 · Transport H1 des barycentres signés
+
+- [24 scores/rejeux](../results/experiments/20261230_h1_native_signed_mass_centers/REPORT.md),4/4 BA parent,20 nouveaux,16 SHA/19683 fixtures/364 préfixes/deux reprises. JOINT1209/1195 codes distincts de CENTRE,1333/1335 puis1335/1335 dual,0 décisions. COUNT-CENTRE54,726/56,140 vsLAST54,954/57,019,21R0/22D1 et16R0/27D1,b−.923/−1,672 LAST.18/20 alias,0/20 b positives LAST/COUNT/≥60,plafond max libre/dual57,245. **701 lots,57 691 évaluations/rejeux (232 H1,469 autres),5 581 historiques relus,2 793 restant.** Réserve fermée.
