@@ -6266,3 +6266,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Rang de volume conditionnel à la polarité H1
 
 - [112 scores/rejeux](../results/experiments/20261230_h1_polarity_volume_rank_residual/REPORT.md),100/100 BA parent,12 nouveaux,16 SHA/6 561 fixtures/364 préfixes/deux reprises. POL-VOLUME vrai/rotation exact LAST 2 670 heures, support double1 319/1 335 puis1 321/1 335. AMPLITUDE récent56,218 vsLAST57,019,39R51D (cl0 1R45D/cl1 38R6D),b−1,832 LAST/−1,835 COUNT/−1,832 rotation. DIFFERENCE56,712 1R5D,b−.697 LAST,cap57,683 max.0/12 b positives LAST ou COUNT,0 BA/cap≥60,6 alias. **787 lots,93 323 évaluations/rejeux (252 H1,535 autres),6 181 historiques relus,2 193 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 209
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_209.md),20/20 SHA et tailles (25767 octets). Oracle huit J1 97,462 vs placebo conjoint97,749, rotations70,97 % ≥ réel vs permutations70,95 %. Trio gelé S1 couvre91,616 % masse réparable S2, mais vote huit55,081 vsTWIN55,738. Rang causal 118 bascules54,013,63,1 % placebo≥. Amplitude même connue ne cible pas mieux; M2 zéro réparation nouvelle. Paquets mêmes365 décisions, deux frontières expliquent petit gain Brier. Parité mixte8/10 corrections nettes T1. **787 lots,93 323 évaluations/rejeux inchangés,6 201 historiques relus,2 173 restant.** Réserve fermée.
