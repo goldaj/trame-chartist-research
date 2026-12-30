@@ -5548,3 +5548,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 165
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_165.md), 20/20 SHA et tailles ; 5 321 lus, 3 053 restant. Flux Binance brut/agrégé 1 440/1 440 identiques à la minute ; Bitfinex te/tu double volume, crée des franchissements et décale jusqu'à 7,20 s. GLI et calendrier bancaire distincts de six jours ; échéances swap nominales non constantes. Taux réel canadien long et roll de six ans, pas 10 ans ; faux appariement 65–71 pb. CES reconstruit ≠ édition originale. **656 lots,46 407 évaluations/rejeux inchangés.** Réserve fermée.
+
+### 30 décembre 2026 · Accord de réparations hors actif WORLD
+
+- [168 évaluations/rejeux](../results/experiments/20261230_world_cross_asset_repair_consensus/REPORT.md), 40/40 BA parent, 128 nouveaux, 16 SHA/256 fixtures/188 préfixes/deux reprises identiques. TRAIN 148 origines ; accord 2/3 et 3/3 identiques, 24/24 BODY/VOL/SPAN couple-fenêtre sans changement, COUNT BTC récent 55,717 % (20R37D, b−3,276 LAST), BODY natif 59,335 ramené à LAST57,362. SPAN étranger58,551 b−1,446 LAST, 2019 49,841 ; 0/128 b positives LAST et 0≥60. **657 lots,46 575 évaluations/rejeux (221 H1,436 autres),5 321 rapports historiques relus,3 053 restant.** Réserve fermée.
