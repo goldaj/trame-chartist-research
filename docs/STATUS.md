@@ -5756,3 +5756,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Rang natif des déplacements par volume H1
 
 - [22 scores/rejeux](../results/experiments/20261230_h1_native_impact_rank/REPORT.md),4/4 BA parent,18 nouveaux,16 SHA/6561 fixtures/364 préfixes/deux reprises. 16/18 alias LAST malgré centaines de codes divergents et support complet. IMPACT-JOINT54,459/57,605 vsLAST54,954/57,019 (21R30D puis27R20D, toutes R classe1/D classe0,b−1,310/−.263 LAST/−1,618/−.271 COUNT),plafond max58,090.0/18 b positives LAST/COUNT/≥60. **693 lots,57 031 évaluations/rejeux (230 H1,463 autres),5 541 historiques relus,2 833 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Syntaxe des excursions contiguës J1
+
+- [72 scores/rejeux](../results/experiments/20261230_d1_contiguous_excursion_grammar/REPORT.md),18/18 parent,54 nouveaux,6561 mots/116 préfixes/deux reprises. ORDER2019 56,293 vsLAST48,995/COUNT50,239,101R73D,b+2,735/+1,045 mais−2,188 BAG/−3,483 inversion/−3,792 retard. Récent50,782 vsLAST57,362 (186R221D,b−11,382),joint50,265.11/54 b positives LAST,3 LAST+COUNT seulement2019 dont retard,0≥60. Max plafond soutenu59,050 EXC-ROT2015. **694 lots,57 103 évaluations/rejeux (230 H1,464 autres),5 541 historiques relus,2 833 restant.** Réserve fermée.
