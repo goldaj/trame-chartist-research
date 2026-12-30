@@ -6250,3 +6250,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 208
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_208.md),20/20 SHA et tailles (28 605 octets). H1 2 359/J1 25 erreurs unanimement hors menu, cap correction exclusive65,093/57,376 ; USDC130 nouvelles vs115 placebo médian, canal+5,115 pp = médiane ; tresse pondérée vs masquée une décision, 2018–19 sous TWIN à activation stable. Cascade expansive62,219 printemps (10R10D) mais52,793 S2 vs55,738 ; retard66,301 printemps. Tous les75 mots synthétiques nouveaux réalisables avec une seule substitution de place. **783 lots,92 223 évaluations/rejeux inchangés,6 181 historiques relus,2 193 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Transport J1 ouverture et corps
+
+- [288 scores/rejeux](../results/experiments/20261230_d1_open_gap_body_contrast/REPORT.md),252/252 BA parent,36 nouveaux,125 géométries/6 561 mots/116 préfixes/deux reprises. GAP récent54,077 vsLAST57,362,67R91D,b−6,036 LAST/−2,394 COUNT/+2,392 rotation48,639,cap LAST et731/731 support. BODY49,140,146R197D (cl0 44R118D/cl1 102R79D),b−12,086 LAST ; CONFLICT50,713 sous témoins. Max BA54,585 BODY2017 ; cap59,615 GAP-ROT2015 réel48,963.2/36 b positives LAST,0 COUNT,0 BA/cap≥60,0 alias. **784 lots,92 511 évaluations/rejeux (251 H1,533 autres),6 181 historiques relus,2 193 restant.** Réserve fermée.
