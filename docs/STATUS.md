@@ -5676,3 +5676,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Recouvrement relatif inter-actifs
 
 - [168 évaluations/rejeux](../results/experiments/20261230_world_relative_interval_overlap/REPORT.md),96/96 BA parent,72 nouveaux,16 SHA/796 fixtures/188 nouveaux préfixes/2 reprises exactes. BTC récent RANGE et BODY exact LAST57,362% (481/540 support), SEP55,717% 20R37D b−3,276 LAST/−2,749 COUNT,606 support. RANGE et témoins exact LAST 24/24, SEP=ROT=LAG7 exact huit fenêtres. Max58,100% XRP2019 alias LAST.0/72 positives LAST/≥60. **678 lots,53 879 évaluations/rejeux (226 H1,452 autres),5 441 historiques relus,2 933 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Couverture minimale d'intervalles J1
+
+- [618 évaluations/rejeux](../results/experiments/20261230_d1_interval_stabbing_grammar/REPORT.md),552/552 BA parent,66 nouveaux,1296 fixtures/fenêtre/924 préfixes/deux reprises. JOINT corps récent49,965% (139R193D,b−11,608 LAST/−6,095 COUNT8),683/731 support,14 cellules,628 codes distincts range ; plafond libre57,613%/supporté57,362%. RANGE-N55,925% b−4,270 LAST/+0,150 COUNT8,plafond supporté58,943%. Max candidat56,978% RANGE-JOINT2016 b+2,206 LAST/−4,000 COUNT8 puis51,107%2019. Max oracle libre59,469%/supporté58,943%.9/66 positives LAST,0 LAST+COUNT/≥60. **679 lots,54 497 évaluations/rejeux (226 H1,453 autres),5 441 historiques relus,2 933 restant.** Réserve fermée.
