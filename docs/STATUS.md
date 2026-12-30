@@ -6318,3 +6318,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique lot 213
 
 - [20 nouveaux rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_213.md), positions4 241–4 260,20/20 SHA/tailles. CENSOR coupes oracle73,662 vs rotation72,672, majorité54,501<CUT55,714 ; meilleur seuil rétrospectif FX max57,813 vs oracle68,499 ; Brier2021 gain uniquement directions inchangées ; reconstruction PAXG zéro bascule malgré repère brut16H/1J. **795 lots,96 251 évaluations/rejeux inchangés,6 281 historiques relus,2 093 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Branchement des transitions ternaires J1
+
+- [396 évaluations/rejeux](../results/experiments/20261230_gram_d1_transition_branching/REPORT.md),360/360 BA parent,36 nouveaux,6 561 mots/1854–1374–1920 distinctions/116 préfixes/deux reprises. REPEAT récent54,453 vsLAST57,362 COUNT52,992 perm49,398,98R103D (cl0 6R99D/cl1 92R4D),b−5,951 LAST/−1,264 COUNT/+2,009 perm ; support699/731 cap57,380. AMBIG51,571, LAST47,207. Max54,453 cap58,404 (AMBIG2015 réel46,723),7/36 b posLAST,0 COUNT,0 deux,1 alias,0 BA/cap≥60. **796 lots,96 647 évaluations/rejeux (253 H1,543 autres),6 281 historiques relus,2 093 restant.** Réserve fermée.
