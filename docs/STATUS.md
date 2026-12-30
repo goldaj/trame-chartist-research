@@ -6164,3 +6164,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Âge relatif des franchissements J1
 
 - [144 scores/rejeux](../results/experiments/20261230_d1_relative_age_crossings/REPORT.md),108/108 BA parent,36 nouveaux,6 561 fixtures/116 préfixes/deux reprises. AGE récent49,704 vsLAST57,362,149R200D (classe0 50R101D/classe1 99R99D),b−11,040 LAST/−6,394 COUNT. ENTRY réel51,025 contreROT56,402, b rotation+2,031 vs réel/+0,696 COUNT/−4,161 LAST. Max BA57,465 EXIT-ROT2018, cap maximal60,275 ENTRY-ROT2018 réel44,795 b−15,104 LAST, récent cap59,038 rotation.6/36 bornes positives LAST,2 COUNT,0 deux ou BA≥60,1 plafond non causal≥60,0 alias. **767 lots,89 379 évaluations/rejeux (246 H1,521 autres),6 061 historiques relus,2 313 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 203
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_203.md),20/20 SHA et tailles (25274 octets). Âge FIFO≠LIFO 4 337 émissions mais coefficient nul ; premier retour 4 084 support,1839R2063D ; consensus quatre têtes 8 313 origines,1610R1796D. Agrégation minute perd67/145 et30/120, rangs simultanés non ordonnables. Taux réel10a extrême 0/248 TRAIN,1/230 MONITOR ; divergence34 éditions/816 répétitions, aucune décision changée. **767 lots,89 379 évaluations/rejeux inchangés,6 081 historiques relus,2 293 restant.** Réserve fermée.
