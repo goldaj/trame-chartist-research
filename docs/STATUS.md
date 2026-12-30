@@ -6218,3 +6218,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Relecture historique 206
 
 - [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_206.md),20/20 SHA et tailles (26198 octets). Réentrée cap75,307 dans intervalle placebo74,90–75,56 ; WEI 2021 cap66,319 mais82,62 % placebos≥. USDC 53 signes BTC vs761 bases,11 communs ; visibilité1727 lettres→62 décisions ; volume2425 inversions→46R45D. Jaccard groupes H1 1,11→1,37, b négative H1 et J1 dégradé ; six mouvements864 inversions strictes même à moitiés actives (fixtures). **777 lots,90 951 évaluations/rejeux inchangés,6 141 historiques relus,2 233 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relations à la fourchette précédente J1
+
+- [216 scores/rejeux](../results/experiments/20261230_d1_prior_range_event_contrast/REPORT.md),180/180 BA parent,36 nouveaux,6 561 ternaires/525 géométries/116 préfixes/deux reprises. SHIFT récent53,038 vsLAST57,362,111R138D (cl0 41R79D/cl1 70R59D),b−7,256 LAST,−3,437 COUNT,+.213 rotation ; REJECT52,983 b+1,155 rotation mais sous témoins ; CLOSEOUT49,634 <rot55,269. Cap SHIFT/REJECT récent exact LAST. Max56,427 SHIFT-ROT2017 et cap59,197 en2015 réel48,978.3/36 b positives LAST,2 COUNT,0 deux ou BA/cap≥60,0 alias. **778 lots,91 167 évaluations/rejeux (249 H1,529 autres),6 141 historiques relus,2 233 restant.** Réserve fermée.
