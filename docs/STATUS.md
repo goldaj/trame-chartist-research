@@ -6132,3 +6132,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Rang transversal variations de volume WORLD
 
 - [136 scores/rejeux](../results/experiments/20261230_world_cross_section_volume_rank/REPORT.md),88/88 BA parent,48 nouveaux,16 SHA/6 561 fixtures/188 préfixes/deux reprises. BTC XSEC récent55,581 vsLAST57,362,42R classe1/47D classe0,b−3,990 LAST/−4,515 COUNT,613/731 appui,cap58,943. ADJ55,674 vsROT56,418,49R classe0/72D classe1. OWN-CHANGE ancien53,662 puis54,203. XRP2019 OWN-CHANGE cap60,513 mais réel49,917,b−11,431 LAST. Max BA58,100 XRP ROT alias LAST.6/48 alias,0 b posLAST,1 COUNT alias,0 deux ou BA≥60. **761 lots,88 655 évaluations/rejeux (245 H1,516 autres),6 021 historiques relus,2 353 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Relecture historique 201
+
+- [20 rapports](../research/glass_ceiling/historical_report_inventory_20261228/batch_201.md),20/20 SHA et tailles (23569 octets). Garde Kraken 629R630D, résidus récents925R1137D, trois erreurs765R1035D/plafond57,454. Refrain6 771 tokens→148 décisions, traversées4 868 rangs→192 décisions. Contraste après retour en partie mécanique, séjour cap60,365 exige92,14 % réparations idéales sans dommage, réel50,217. Petit arbre ignore ordre/retour, quatre décisions identiques. M2 cinq éditions/an. **761 lots,88 655 évaluations/rejeux inchangés,6 041 historiques relus,2 333 restant.** Réserve fermée.
