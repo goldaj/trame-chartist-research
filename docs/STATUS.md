@@ -5896,3 +5896,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Coïncidence WORLD des jours extrêmes
 
 - [88 scores/rejeux](../results/experiments/20261230_world_extreme_day_overlap/REPORT.md),24/24 BA parent,64 nouveaux,16 SHA/6561 fixtures/188 préfixes/deux reprises. BTC OVERLAP récent600/731 support, exact LAST57,362, plafond libre58,609 mais soutenu57,362 ; OWN51,374,PEER54,516 (53R86D, classe0 53R0D/classe1 0R86D), INTER54,801 (723 support), JOINT53,997 (471 support), tous plafonds soutenus LAST. XRP2019 cap libre60,920 OVERLAP/JOINT, soutenu58,100 ; 16/64 alias,0 positifs LAST/COUNT/≥60. **719 lots,59 127 évaluations/rejeux (236 H1,483 autres),5 701 historiques relus,2 673 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Renouvellement causal des trois amplitudes extrêmes J1
+
+- [72 scores/rejeux](../results/experiments/20261230_d1_extreme_basket_turnover/REPORT.md),24/24 BA parent,48 nouveaux,19683 fixtures/9 rotations distinctes/116 préfixes/deux reprises. 14 616/19 683 départages PAIR diffèrent synthétiquement,0/2557 marché. 422/731 renouvellements récents ; PAIR55,780 b−4,130 LAST/−0,075 COUNT8,64R68D (classe0 9R53D/classe1 55R15D),678 dual,cap LAST57,362. JOINT52,355 cap dual57,497 ; MODE2019 55,221 positif deux témoins mais récent54,356 sousLAST. 2/48 posLAST,3 COUNT,1 les deux,0≥60 ; max BA56,199 ROT2017, cap dual59,815 JOINT2019, libre60,844. **720 lots,59 199 évaluations/rejeux (236 H1,484 autres),5 701 historiques relus,2 673 restant.** Réserve fermée.
