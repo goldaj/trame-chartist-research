@@ -5876,3 +5876,7 @@ Les anciennes dates et consignes sont historiques : [archive](archive/README.md)
 ### 30 décembre 2026 · Transport WORLD de demi-motifs résiduels
 
 - [88 scores/rejeux](../results/experiments/20261230_world_residual_half_motif_recurrence/REPORT.md),24/24 BA parent,64 nouveaux,16 SHA/6561 fixtures/188 préfixes/deux reprises. BTC RES357 codes distincts NAT/521 support,exact LAST57,362. SIGN731 support,48,745,103R163D,b−12,391. JOINT716 codes,363 support,alias LAST,cap libre58,651/soutenu57,515. XRP2019 cap libre61,833 JOINT mais173/365 support,cap soutenu58,514,alias LAST58,100 ; max soutenu58,816 NAT. REV=RES8/8,26/64 alias,0 positifs LAST/≥60,4 COUNT (3 alias et1 retard). **715 lots,58 899 évaluations/rejeux (235 H1,480 autres),5 681 historiques relus,2 693 restant.** Réserve fermée.
+
+### 30 décembre 2026 · Flèche binaire d'ordre quatre, J1
+
+- [60 scores/rejeux](../results/experiments/20261230_d1_tetragram_boundary_arrow/REPORT.md),12/12 BA parent,48 nouveaux,4096 fixtures/116 préfixes/deux reprises. 816 mots synthétiques non nuls malgré bords nuls ; ARROW4 récent55,689 vsBOUND3 51,269,b+1,098 mais−4,301 LAST/−.955 COUNT,89R99D,731 dual,cap57,441. B4 56,390 b+1,465 BOUND3 mais−3,784 LAST/−.092 COUNT. JOINT721 codes distincts,673 dual,54,077,b−6,093 LAST,cap58,425. Max libre59,247 JOINT2015/dual59,181 ROT2015. REV alias6/6,6/48 positifs LAST sousCOUNT,0 COUNT/≥60. **716 lots,58 959 évaluations/rejeux (235 H1,481 autres),5 681 historiques relus,2 693 restant.** Réserve fermée.
